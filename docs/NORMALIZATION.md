@@ -9,8 +9,8 @@ silent convention in a frozen theorem.
 | Configuration | labeled `z_N` | `Fin N → PhasePoint d` | candidate |
 | Lebesgue measure `dz_N` | standard Lebesgue measure on labeled `ℝ^(2dN)` | mathlib `volume` on `Configuration d N` | exact product and raw-coordinate measure-preserving bridges proved |
 | Non-overlap domain | pair distances at least `ε` | `Boltzmann.nonoverlapSet d N ε` | formula encoded; closedness and measurability proved |
-| Collision convention | equation (1.14) | `HardSphere.collisionMap` | formula, momentum, energy, sign reversal, continuity, measurability, involutivity, fixed-unit-normal volume preservation, and integral change of variables proved; sphere-measure bridge pending |
-| Sphere measure | paper `dω` | mathlib surface measure to be identified | unresolved; scalar bridge required |
+| Collision convention | equations (1.2) and (1.14) | `HardSphere.phaseCollisionMap`, `HardSphere.collisionMap` | formula, momentum, energy, sign reversal, continuity, measurability, involutivity, fixed-unit-normal velocity and full phase-space volume preservation, and integral change of variables proved |
+| Sphere measure | paper's ordinary, unnormalized `dω` on `S^(d-1)` | `HardSphere.collisionSphereMeasure d = volume.toSphere` on `HardSphere.CollisionNormal d` | exact polar-cone characterization and total mass `d * volume (ball 0 1)` proved |
 | Grand-canonical factorial | exact `1/N!` factors in (1.6)-(1.11) | not yet encoded | pending exact formula review |
 | Boltzmann-Grad scaling | equation (1.12) | not yet encoded | pending exact formula review |
 | Correlation rescaling | equations (1.7)-(1.11) | not yet encoded | pending exact formula review |

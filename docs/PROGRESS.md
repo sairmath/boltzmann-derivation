@@ -65,3 +65,33 @@ Next frontier: formalize the literal admissible-path predicate without
 conflating discreteness with finite collision counts, then state the regular
 O/E/T execution interfaces with their exact null-set dependencies. In
 parallel, freeze the molecule incidence representation before beginning M1.
+
+## 2026-08-06 - M0 checkpoint 3
+
+- Formalized the literal admissible-trajectory layer on nonnegative time,
+  retaining incoming left-continuous velocity values and separate outgoing
+  right limits, and proved collision-time/discontinuity-time equality and
+  uniqueness of the colliding pair up to order.
+- Kept bare discrete event sets separate from regular finite-horizon and
+  global collision-count witnesses. Encoded the exact ordinary BFK and
+  extended-dynamics bounds as trajectory predicates without asserting the
+  cited inputs.
+- Proved that the complete two-phase-point collision jump preserves product
+  Lebesgue volume, including both unchanged position coordinates.
+- Fixed the paper's `dω` convention as the ordinary unnormalized Euclidean
+  sphere measure induced by ambient Lebesgue volume, and proved its polar-cone
+  formula, total mass, and nonvanishing in positive dimension.
+- Completed the source audit for molecule Definitions 3.1-3.19 and implemented
+  the first faithful incidence layer with distinct finite atom, edge, port,
+  line, and link identities. Parallel bonds, fixed ends, empty ends, local
+  top/bottom incidences, and raw particle-line ownership remain explicit.
+- Added Definition 3.6's exact edge sets, including empty ends in the free,
+  top-end, and bottom-end sets, together with arity, partition, disjointness,
+  and cardinality lemmas.
+- `scripts/verify.sh` passed all ten checks: 8672 build jobs, 16 modules,
+  17 trust-scanned Lean files, 37 axiom-audited declarations, 13 English-only
+  documents, 10 local documentation links, and 231 checked declarations.
+
+Next frontier: certify particle-line paths, seriality, and the two end-line
+bijections; in parallel, freeze and encode the exact ensemble and kinetic
+definitions in equations (1.3)-(1.15).
