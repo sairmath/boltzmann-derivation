@@ -95,3 +95,36 @@ parallel, freeze the molecule incidence representation before beginning M1.
 Next frontier: certify particle-line paths, seriality, and the two end-line
 bijections; in parallel, freeze and encode the exact ensemble and kinetic
 definitions in equations (1.3)-(1.15).
+
+## 2026-08-06 - M0 checkpoint 4
+
+- Encoded equation (1.3) as particle-local free flight: position has the same
+  constant velocity as its affine slope, including across collisions that
+  involve only other particle labels. This law remains separate from the
+  weaker admissible-trajectory definition.
+- Added configuration concatenation and measure-preserving particle
+  relabeling, with non-overlap invariance under every finite permutation.
+- Encoded equations (1.6)-(1.8) with the factorial in the sector law and
+  partition term, but not inside `W_0,N`. The vacuum sector is explicit, and
+  the total initial grand-canonical mass is proved equal to one whenever the
+  partition function is finite.
+- Encoded equation (1.11) as a rescaled grand-canonical factorial
+  correlation: the `(s+n)` density is integrated over the final `n`
+  coordinates with coefficient `1/n!` and rescaling `epsilon^((d-1)s)`.
+- Encoded equations (1.13)-(1.14) using the full unit sphere, unnormalized
+  surface measure, positive-part hard-sphere kernel, and separate nonnegative
+  gain/loss integrals. The real collision operator requires explicit
+  finiteness evidence and contains no `1/2` or diameter factor.
+- Completed the molecule end/seriality slice and proved both Definition 3.6
+  bijections between particle lines and bottom/top ends. Empty ends remain in
+  both endpoint classes, while oriented path connectivity is still a separate
+  certificate.
+- Recorded the unresolved ball-versus-cube geometry in equation (1.15)
+  without freezing a silent interpretation.
+- `scripts/verify.sh` passed all ten checks: 8679 build jobs, 23 modules,
+  24 trust-scanned Lean files, 58 axiom-audited declarations, 14 English-only
+  documents, 10 local documentation links, and 360 checked declarations.
+
+Next frontier: formalize the oriented particle-line path and layer/root
+certificates, then define the regular original-flow transport used by
+equations (1.9)-(1.10).

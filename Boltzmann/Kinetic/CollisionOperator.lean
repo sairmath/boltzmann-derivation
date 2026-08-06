@@ -1,0 +1,163 @@
+import Boltzmann.HardSphere.Collision
+import Boltzmann.HardSphere.SphereMeasure
+
+/-!
+# Hard-sphere Boltzmann collision operator
+
+This file encodes the collision term in equations (1.13)-(1.14).  The gain
+and loss terms are first defined as nonnegative extended integrals.  A
+real-valued gain-minus-loss operator can only be formed from an explicit
+finiteness certificate, so nonintegrable expressions are not silently mapped
+to zero.
+-/
+
+namespace Boltzmann.Kinetic
+
+open MeasureTheory
+open scoped ENNReal InnerProductSpace
+
+noncomputable section
+
+/-- The positive-part hard-sphere collision kernel
+`((v-v₁) · ω)₊` from equation (1.13). -/
+def collisionKernel {d : ℕ} (v v₁ : Boltzmann.Velocity d)
+    (ω : Boltzmann.HardSphere.CollisionNormal d) : ℝ :=
+  max (Boltzmann.HardSphere.collisionCoefficient v v₁ (ω : Boltzmann.Velocity d)) 0
+
+/-- The collision kernel as an extended nonnegative number for use in
+`lintegral`. -/
+def collisionKernelENNReal {d : ℕ} (v v₁ : Boltzmann.Velocity d)
+    (ω : Boltzmann.HardSphere.CollisionNormal d) : ℝ≥0∞ :=
+  ENNReal.ofReal (collisionKernel v v₁ ω)
+
+theorem collisionKernel_nonneg {d : ℕ} (v v₁ : Boltzmann.Velocity d)
+    (ω : Boltzmann.HardSphere.CollisionNormal d) :
+    0 ≤ collisionKernel v v₁ ω :=
+  le_max_right _ _
+
+/-- The real positive-part kernel is jointly continuous in all integration
+variables. -/
+theorem continuous_collisionKernel {d : ℕ} :
+    Continuous (fun p :
+      (Boltzmann.Velocity d × Boltzmann.Velocity d) ×
+        Boltzmann.HardSphere.CollisionNormal d =>
+      collisionKernel p.1.1 p.1.2 p.2) := by
+  unfold collisionKernel Boltzmann.HardSphere.collisionCoefficient
+  fun_prop
+
+/-- The extended nonnegative collision kernel is jointly measurable. -/
+theorem measurable_collisionKernelENNReal {d : ℕ} :
+    Measurable (fun p :
+      (Boltzmann.Velocity d × Boltzmann.Velocity d) ×
+        Boltzmann.HardSphere.CollisionNormal d =>
+      collisionKernelENNReal p.1.1 p.1.2 p.2) := by
+  exact ENNReal.measurable_ofReal.comp continuous_collisionKernel.measurable
+
+/-- A nonnegative one-particle phase density used by the gain and loss
+integrals. -/
+abbrev NonnegativePhaseDensity (d : ℕ) := Boltzmann.PhasePoint d → ℝ≥0∞
+
+/-- The pointwise gain integrand before integration in `v₁` and `ω`. -/
+def collisionGainIntegrand {d : ℕ} (f : NonnegativePhaseDensity d)
+    (x : Boltzmann.Position d) (v v₁ : Boltzmann.Velocity d)
+    (ω : Boltzmann.HardSphere.CollisionNormal d) : ℝ≥0∞ :=
+  collisionKernelENNReal v v₁ ω *
+    f (x, Boltzmann.HardSphere.postVelocity v v₁ (ω : Boltzmann.Velocity d)) *
+    f (x, Boltzmann.HardSphere.postPartnerVelocity v v₁ (ω : Boltzmann.Velocity d))
+
+/-- The pointwise loss integrand before integration in `v₁` and `ω`. -/
+def collisionLossIntegrand {d : ℕ} (f : NonnegativePhaseDensity d)
+    (x : Boltzmann.Position d) (v v₁ : Boltzmann.Velocity d)
+    (ω : Boltzmann.HardSphere.CollisionNormal d) : ℝ≥0∞ :=
+  collisionKernelENNReal v v₁ ω * f (x, v) * f (x, v₁)
+
+/-- Joint measurability of the gain integrand for a measurable density. -/
+theorem measurable_collisionGainIntegrand {d : ℕ}
+    {f : NonnegativePhaseDensity d} (hf : Measurable f)
+    (x : Boltzmann.Position d) (v : Boltzmann.Velocity d) :
+    Measurable (fun p :
+      Boltzmann.Velocity d × Boltzmann.HardSphere.CollisionNormal d =>
+      collisionGainIntegrand f x v p.1 p.2) := by
+  have hk : Measurable (fun p :
+      Boltzmann.Velocity d × Boltzmann.HardSphere.CollisionNormal d =>
+      collisionKernelENNReal v p.1 p.2) := by
+    unfold collisionKernelENNReal collisionKernel
+      Boltzmann.HardSphere.collisionCoefficient
+    fun_prop
+  have hfirst : Measurable (fun p :
+      Boltzmann.Velocity d × Boltzmann.HardSphere.CollisionNormal d =>
+      (x, Boltzmann.HardSphere.postVelocity v p.1
+        (p.2 : Boltzmann.Velocity d))) := by
+    unfold Boltzmann.HardSphere.postVelocity Boltzmann.HardSphere.collisionCoefficient
+    fun_prop
+  have hsecond : Measurable (fun p :
+      Boltzmann.Velocity d × Boltzmann.HardSphere.CollisionNormal d =>
+      (x, Boltzmann.HardSphere.postPartnerVelocity v p.1
+        (p.2 : Boltzmann.Velocity d))) := by
+    unfold Boltzmann.HardSphere.postPartnerVelocity
+      Boltzmann.HardSphere.collisionCoefficient
+    fun_prop
+  exact (hk.mul (hf.comp hfirst)).mul (hf.comp hsecond)
+
+/-- Joint measurability of the loss integrand for a measurable density. -/
+theorem measurable_collisionLossIntegrand {d : ℕ}
+    {f : NonnegativePhaseDensity d} (hf : Measurable f)
+    (x : Boltzmann.Position d) (v : Boltzmann.Velocity d) :
+    Measurable (fun p :
+      Boltzmann.Velocity d × Boltzmann.HardSphere.CollisionNormal d =>
+      collisionLossIntegrand f x v p.1 p.2) := by
+  have hk : Measurable (fun p :
+      Boltzmann.Velocity d × Boltzmann.HardSphere.CollisionNormal d =>
+      collisionKernelENNReal v p.1 p.2) := by
+    unfold collisionKernelENNReal collisionKernel
+      Boltzmann.HardSphere.collisionCoefficient
+    fun_prop
+  have hv₁ : Measurable (fun p :
+      Boltzmann.Velocity d × Boltzmann.HardSphere.CollisionNormal d =>
+      (x, p.1)) := by
+    fun_prop
+  exact (hk.mul measurable_const).mul (hf.comp hv₁)
+
+/-- The nonnegative gain integral in equation (1.13), with outer `v₁`
+integration and inner integration over the full unit sphere. -/
+def collisionGain {d : ℕ} (f : NonnegativePhaseDensity d)
+    (x : Boltzmann.Position d) (v : Boltzmann.Velocity d) : ℝ≥0∞ :=
+  ∫⁻ v₁ : Boltzmann.Velocity d,
+    ∫⁻ ω : Boltzmann.HardSphere.CollisionNormal d,
+      collisionGainIntegrand f x v v₁ ω
+      ∂Boltzmann.HardSphere.collisionSphereMeasure d
+    ∂volume
+
+/-- The nonnegative loss integral in equation (1.13), with exactly the same
+kernel and measures as the gain integral. -/
+def collisionLoss {d : ℕ} (f : NonnegativePhaseDensity d)
+    (x : Boltzmann.Position d) (v : Boltzmann.Velocity d) : ℝ≥0∞ :=
+  ∫⁻ v₁ : Boltzmann.Velocity d,
+    ∫⁻ ω : Boltzmann.HardSphere.CollisionNormal d,
+      collisionLossIntegrand f x v v₁ ω
+      ∂Boltzmann.HardSphere.collisionSphereMeasure d
+    ∂volume
+
+/-- Finiteness evidence needed to form the real gain-minus-loss expression. -/
+structure CollisionIntegralsFinite {d : ℕ} (f : NonnegativePhaseDensity d)
+    (x : Boltzmann.Position d) (v : Boltzmann.Velocity d) : Prop where
+  gain_ne_top : collisionGain f x v ≠ ⊤
+  loss_ne_top : collisionLoss f x v ≠ ⊤
+
+/-- The real-valued hard-sphere collision operator from equation (1.13).
+There is no factor `1/2` and no factor involving `ε`. -/
+def collisionOperator {d : ℕ} (f : NonnegativePhaseDensity d)
+    (x : Boltzmann.Position d) (v : Boltzmann.Velocity d)
+    (_h : CollisionIntegralsFinite f x v) : ℝ :=
+  (collisionGain f x v).toReal - (collisionLoss f x v).toReal
+
+theorem collisionOperator_eq_gain_sub_loss {d : ℕ}
+    (f : NonnegativePhaseDensity d) (x : Boltzmann.Position d)
+    (v : Boltzmann.Velocity d) (h : CollisionIntegralsFinite f x v) :
+    collisionOperator f x v h =
+      (collisionGain f x v).toReal - (collisionLoss f x v).toReal :=
+  rfl
+
+end
+
+end Boltzmann.Kinetic
