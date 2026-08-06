@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""Check the project import DAG, layer order, and abstract-cutting boundary."""
+
+from pathlib import Path
+import re
+import sys
+from typing import Dict, List, Optional, Set
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE_ROOT = ROOT / "Boltzmann"
+IMPORT = re.compile(r"^\s*import\s+([^\s]+)", re.MULTILINE)
+
+# Equal ranks may import one another; cycles are checked separately.  Spikes
+# and examples sit above the production library, so production modules cannot
+# acquire a dependency on them accidentally.
+TOP_LEVEL_RANK = {
+    "Basic": 0,
+    "Combinatorics": 0,
+    "ForMathlib": 0,
+    "HardSphere": 3,
+    "Kinetic": 1,
+    "Molecule": 2,
+    "Statistical": 3,
+    "Expansion": 4,
+    "Integral": 5,
+    "Cutting": 6,
+    "Estimates": 7,
+    "Approximation": 7,
+    "Error": 7,
+    "Main": 8,
+    "Spikes": 9,
+    "Examples": 9,
+}
+
+HARD_SPHERE_FOUNDATIONS = {"Collision", "Configuration", "Geometry"}
+ABSTRACT_CUTTING_PREFIX = "Boltzmann.Cutting.Abstract"
+ABSTRACT_FORBIDDEN_PREFIXES = (
+    "Boltzmann.HardSphere.Flow",
+    "Boltzmann.Statistical",
+    "Boltzmann.Integral.Realization",
+    "Boltzmann.Estimates",
+    "Boltzmann.Approximation",
+    "Boltzmann.Error",
+    "Boltzmann.Main",
+    "Boltzmann.Spikes",
+)
+
+
+def module_name(path: Path) -> str:
+    return ".".join(path.relative_to(ROOT).with_suffix("").parts)
+
+
+def source_files() -> List[Path]:
+    return sorted(SOURCE_ROOT.rglob("*.lean"))
+
+
+def internal_imports(path: Path) -> List[str]:
+    text = path.read_text(encoding="utf-8")
+    return [name for name in IMPORT.findall(text) if name.startswith("Boltzmann.")]
+
+
+def layer(module: str) -> Optional[int]:
+    parts = module.split(".")
+    if len(parts) < 2 or parts[0] != "Boltzmann":
+        return None
+    top = parts[1]
+    if top == "HardSphere" and len(parts) >= 3:
+        return 1 if parts[2] in HARD_SPHERE_FOUNDATIONS else 3
+    return TOP_LEVEL_RANK.get(top)
+
+
+def is_prefix(module: str, prefix: str) -> bool:
+    return module == prefix or module.startswith(prefix + ".")
+
+
+def find_cycle(graph: Dict[str, List[str]]) -> Optional[List[str]]:
+    state: Dict[str, int] = {}
+    stack: List[str] = []
+
+    def visit(node: str) -> Optional[List[str]]:
+        state[node] = 1
+        stack.append(node)
+        for neighbor in graph.get(node, []):
+            if neighbor not in graph:
+                continue
+            if state.get(neighbor, 0) == 0:
+                cycle = visit(neighbor)
+                if cycle is not None:
+                    return cycle
+            elif state.get(neighbor) == 1:
+                start = stack.index(neighbor)
+                return stack[start:] + [neighbor]
+        stack.pop()
+        state[node] = 2
+        return None
+
+    for node in sorted(graph):
+        if state.get(node, 0) == 0:
+            cycle = visit(node)
+            if cycle is not None:
+                return cycle
+    return None
+
+
+def transitive_imports(start: str, graph: Dict[str, List[str]]) -> Set[str]:
+    seen: Set[str] = set()
+    pending = list(graph.get(start, []))
+    while pending:
+        module = pending.pop()
+        if module in seen:
+            continue
+        seen.add(module)
+        pending.extend(graph.get(module, []))
+    return seen
+
+
+def main() -> int:
+    files = source_files()
+    paths = {module_name(path): path for path in files}
+    graph = {module: internal_imports(path) for module, path in paths.items()}
+    failures: List[str] = []
+
+    for module, path in sorted(paths.items()):
+        source_layer = layer(module)
+        if source_layer is None:
+            failures.append(
+                "%s: no layer is assigned to module %s"
+                % (path.relative_to(ROOT), module)
+            )
+            continue
+        for dependency in graph[module]:
+            if dependency not in paths:
+                failures.append(
+                    "%s: internal import has no source file: %s"
+                    % (path.relative_to(ROOT), dependency)
+                )
+                continue
+            dependency_layer = layer(dependency)
+            if dependency_layer is None:
+                failures.append(
+                    "%s: imported module has no layer: %s"
+                    % (path.relative_to(ROOT), dependency)
+                )
+            elif dependency_layer > source_layer:
+                failures.append(
+                    "%s: layer %d module imports higher layer %d module %s"
+                    % (path.relative_to(ROOT), source_layer, dependency_layer, dependency)
+                )
+            if module.startswith("Boltzmann.ForMathlib.") and not dependency.startswith(
+                "Boltzmann.ForMathlib."
+            ):
+                failures.append(
+                    "%s: ForMathlib module imports project-specific module %s"
+                    % (path.relative_to(ROOT), dependency)
+                )
+
+    cycle = find_cycle(graph)
+    if cycle is not None:
+        failures.append("import cycle: " + " -> ".join(cycle))
+
+    for module, path in sorted(paths.items()):
+        if not is_prefix(module, ABSTRACT_CUTTING_PREFIX):
+            continue
+        for dependency in sorted(transitive_imports(module, graph)):
+            if any(is_prefix(dependency, prefix) for prefix in ABSTRACT_FORBIDDEN_PREFIXES):
+                failures.append(
+                    "%s: abstract cutting transitively imports forbidden module %s"
+                    % (path.relative_to(ROOT), dependency)
+                )
+
+    if failures:
+        for failure in failures:
+            print("ERROR: " + failure)
+        print("Layer check failed with %d error(s)." % len(failures))
+        return 1
+
+    edge_count = sum(len(imports) for imports in graph.values())
+    print(
+        "Import-layer check passed (%d modules, %d internal edges)."
+        % (len(graph), edge_count)
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
