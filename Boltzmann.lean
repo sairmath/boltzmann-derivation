@@ -1,6 +1,10 @@
+import Boltzmann.Basic.Measure
 import Boltzmann.Basic.PhaseSpace
 import Boltzmann.HardSphere.Collision
 import Boltzmann.HardSphere.CollisionBounds
+import Boltzmann.HardSphere.CollisionMeasure
+import Boltzmann.HardSphere.Contact
+import Boltzmann.HardSphere.Trajectory
 import Boltzmann.Main.StatementCandidate
 import Boltzmann.Spikes.CollisionKernel
 import Boltzmann.Spikes.FlowTotalization

@@ -4,7 +4,17 @@ import Boltzmann
 #print axioms Boltzmann.HardSphere.postCollision_energy
 #print axioms Boltzmann.HardSphere.collisionCoefficient_post
 #print axioms Boltzmann.HardSphere.collisionMap_twice
+#print axioms Boltzmann.HardSphere.contactAtNormal_dist
+#print axioms Boltzmann.HardSphere.phaseCollisionMap_isPostcollisional
+#print axioms Boltzmann.HardSphere.phaseCollisionMap_twice
+#print axioms Boltzmann.HardSphere.CollisionAtPair.swap
+#print axioms Boltzmann.HardSphere.CollisionAtPair.not_overlapAtPair
+#print axioms Boltzmann.HardSphere.measurePreserving_collisionMap_fixedNormal
+#print axioms Boltzmann.HardSphere.lintegral_collisionMap
+#print axioms Boltzmann.HardSphere.integral_collisionMap
 #print axioms Boltzmann.measurableSet_nonoverlapSet
 #print axioms Boltzmann.isClosed_nonoverlapSet
+#print axioms Boltzmann.measurePreserving_phaseCoordinates
+#print axioms Boltzmann.measurePreserving_configurationCoordinates
 #print axioms Boltzmann.paperTheta_pos
 #print axioms Boltzmann.mainConditionalStatement_implies_existential
