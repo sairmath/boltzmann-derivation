@@ -33,6 +33,31 @@ def collisionMap {d : ℕ}
     Boltzmann.Velocity d × Boltzmann.Velocity d :=
   (postVelocity v v₁ ω, postPartnerVelocity v v₁ ω)
 
+/-- The collision coefficient is jointly continuous in both velocities and
+the normal. -/
+theorem continuous_collisionCoefficient {d : ℕ} :
+    Continuous (fun p :
+      (Boltzmann.Velocity d × Boltzmann.Velocity d) × Boltzmann.Velocity d =>
+        collisionCoefficient p.1.1 p.1.2 p.2) := by
+  unfold collisionCoefficient
+  fun_prop
+
+/-- Equation (1.14) is jointly continuous in both velocities and the normal. -/
+theorem continuous_collisionMap {d : ℕ} :
+    Continuous (fun p :
+      (Boltzmann.Velocity d × Boltzmann.Velocity d) × Boltzmann.Velocity d =>
+        collisionMap p.1.1 p.1.2 p.2) := by
+  unfold collisionMap postVelocity postPartnerVelocity collisionCoefficient
+  fun_prop
+
+/-- Equation (1.14) is jointly Borel measurable in both velocities and the
+normal. -/
+theorem measurable_collisionMap {d : ℕ} :
+    Measurable (fun p :
+      (Boltzmann.Velocity d × Boltzmann.Velocity d) × Boltzmann.Velocity d =>
+        collisionMap p.1.1 p.1.2 p.2) :=
+  continuous_collisionMap.measurable
+
 /-- For a fixed collision normal, equation (1.14) is continuous in both velocities. -/
 theorem continuous_collisionMap_fixedNormal {d : ℕ}
     (ω : Boltzmann.Velocity d) :

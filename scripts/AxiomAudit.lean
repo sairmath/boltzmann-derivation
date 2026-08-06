@@ -2,6 +2,8 @@ import Boltzmann
 
 #print axioms Boltzmann.HardSphere.postCollision_momentum
 #print axioms Boltzmann.HardSphere.postCollision_energy
+#print axioms Boltzmann.HardSphere.continuous_collisionMap
+#print axioms Boltzmann.HardSphere.measurable_collisionMap
 #print axioms Boltzmann.HardSphere.collisionCoefficient_post
 #print axioms Boltzmann.HardSphere.collisionMap_twice
 #print axioms Boltzmann.HardSphere.contactAtNormal_dist
@@ -14,6 +16,9 @@ import Boltzmann
 #print axioms Boltzmann.HardSphere.RegularTrajectoryOn.collisionCount_eq_card
 #print axioms Boltzmann.HardSphere.GlobalCollisionBound.bound_nonneg
 #print axioms Boltzmann.HardSphere.GlobalCollisionBound.regularTrajectoryOn
+#print axioms Boltzmann.HardSphere.particleCollisionAt_iff_exists_second
+#print axioms Boltzmann.HardSphere.particleCollisionTimes_subset_collisionTimes
+#print axioms Boltzmann.HardSphere.FreeFlightTrajectory.piecewiseAffineParticle
 #print axioms Boltzmann.HardSphere.measurePreserving_collisionMap_fixedNormal
 #print axioms Boltzmann.HardSphere.measurePreserving_phasePairReorder
 #print axioms Boltzmann.HardSphere.measurePreserving_phaseCollisionMap_fixedNormal
@@ -31,6 +36,22 @@ import Boltzmann
 #print axioms Boltzmann.Molecule.RawIncidence.edgeForm_partition
 #print axioms Boltzmann.Molecule.RawIncidence.atomKind_partition
 #print axioms Boltzmann.Molecule.RawIncidence.portsOfEdge_eq_empty_of_emptyEnd
+#print axioms Boltzmann.Molecule.RawIncidence.isEndOnSide_nonemptyEnd_iff_existsUnique_port
+#print axioms Boltzmann.Molecule.RawIncidence.LineEndWellFormed.bottomEndOf_lineOfEdge
+#print axioms Boltzmann.Molecule.RawIncidence.LineEndWellFormed.topEndOf_lineOfEdge
+#print axioms Boltzmann.Molecule.RawIncidence.LineEndWellFormed.bottomEndOf_eq_topEndOf_of_emptyEnd
+#print axioms Boltzmann.Statistical.measurePreserving_relabelConfiguration
+#print axioms Boltzmann.Statistical.nonoverlap_relabelConfiguration_iff
+#print axioms Boltzmann.Statistical.permutationInvariant_productDensity
+#print axioms Boltzmann.Statistical.partitionSectorTerm_zero
+#print axioms Boltzmann.Statistical.tsum_partitionSectorTerm
+#print axioms Boltzmann.Statistical.totalInitialGrandCanonicalMass_eq_one
+#print axioms Boltzmann.Statistical.permutationInvariant_initialSectorDensity
+#print axioms Boltzmann.Statistical.rescaledCorrelation_eq
+#print axioms Boltzmann.Kinetic.continuous_collisionKernel
+#print axioms Boltzmann.Kinetic.measurable_collisionGainIntegrand
+#print axioms Boltzmann.Kinetic.measurable_collisionLossIntegrand
+#print axioms Boltzmann.Kinetic.collisionOperator_eq_gain_sub_loss
 #print axioms Boltzmann.measurableSet_nonoverlapSet
 #print axioms Boltzmann.isClosed_nonoverlapSet
 #print axioms Boltzmann.measurePreserving_phaseCoordinates

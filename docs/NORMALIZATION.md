@@ -11,10 +11,10 @@ silent convention in a frozen theorem.
 | Non-overlap domain | pair distances at least `ε` | `Boltzmann.nonoverlapSet d N ε` | formula encoded; closedness and measurability proved |
 | Collision convention | equations (1.2) and (1.14) | `HardSphere.phaseCollisionMap`, `HardSphere.collisionMap` | formula, momentum, energy, sign reversal, continuity, measurability, involutivity, fixed-unit-normal velocity and full phase-space volume preservation, and integral change of variables proved |
 | Sphere measure | paper's ordinary, unnormalized `dω` on `S^(d-1)` | `HardSphere.collisionSphereMeasure d = volume.toSphere` on `HardSphere.CollisionNormal d` | exact polar-cone characterization and total mass `d * volume (ball 0 1)` proved |
-| Grand-canonical factorial | exact `1/N!` factors in (1.6)-(1.11) | not yet encoded | pending exact formula review |
-| Boltzmann-Grad scaling | equation (1.12) | not yet encoded | pending exact formula review |
-| Correlation rescaling | equations (1.7)-(1.11) | not yet encoded | pending exact formula review |
-| Weighted norm | equation (1.15), a sum of local spatial suprema | not yet encoded | pending |
+| Grand-canonical factorial | `1/N!` multiplies the sector law and partition term, but is not inside `W_0,N`; `1/n!` occurs in (1.11) | `Statistical.inverseFactorial`, `Statistical.sectorMeasure`, `Statistical.partitionSectorTerm`, `Statistical.correlationSummand` | exact coefficients encoded; total initial mass proved under explicit partition finiteness |
+| Boltzmann-Grad scaling | activity `ε^(-(d-1))`; (1.12) gives only an unspecified `O(ε)` approximation | `Statistical.boltzmannGradActivity` | exact activity encoded; no unjustified quantitative reading of (1.12) |
+| Correlation rescaling | `ε^((d-1)s)` in (1.11) | `Statistical.correlationRescaling`, `Statistical.rescaledCorrelation` | exact grand-canonical factorial correlation encoded |
+| Weighted norm | equation (1.15), a lattice sum of pointwise local suprema; display/prose do not fix ball-versus-cube geometry consistently | not yet frozen | explicit source ambiguity recorded in `ENSEMBLE_KINETIC_SCOPE.md` |
 | Main error norm | `L¹(ℝ^(2ds))` in (1.18) | nonnegative real boundary over an `ENNReal` integral | planned; bridge required |
 | Real exponent | `ε^θ` | `Real.rpow ε θ` | fixed |
 | BFK collision function | `(32 N^(3/2))^(N^2)` | `HardSphere.bFKCollisionBound N` with both powers realized by `Real.rpow` | formula encoded; cited estimate not assumed here |

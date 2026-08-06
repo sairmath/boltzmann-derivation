@@ -32,7 +32,12 @@ TOP_LEVEL_RANK = {
     "Examples": 9,
 }
 
-HARD_SPHERE_FOUNDATIONS = {"Collision", "Configuration", "Geometry"}
+HARD_SPHERE_FOUNDATIONS = {
+    "Collision",
+    "Configuration",
+    "Geometry",
+    "SphereMeasure",
+}
 ABSTRACT_CUTTING_PREFIX = "Boltzmann.Cutting.Abstract"
 ABSTRACT_FORBIDDEN_PREFIXES = (
     "Boltzmann.HardSphere.Flow",
