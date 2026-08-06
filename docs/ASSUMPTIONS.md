@@ -1,0 +1,355 @@
+# Assumption and external-input ledger
+
+Status: M0 proof-body citation audit completed for arXiv:2408.07818v3.
+This ledger records the trust boundary of the first conditional release. It
+must be revised if inspection of the original cited sources changes any source
+specification below.
+
+## 1. Trust policy
+
+Every cited result actually used in a proof receives an entry with its exact
+source, invocation locations, quantifiers, and transitive role. A bibliography
+citation that supplies only historical context, motivation, or a comparison is
+not an external formalization input.
+
+Project-added external inputs must be ordinary, explicit theorem arguments or
+witness structures. They may not be declared as Lean axioms, installed as
+hidden instances, supplied by global choice, or hidden behind an opaque
+definition. Every public theorem that transitively uses one must expose that
+dependency. Until all such inputs are discharged, the paper-level result is
+named `main_conditional` or `main_of_external_inputs`; there is no
+unconditional `main` declaration.
+
+An assumption already present in paper Theorem 1 is a paper hypothesis, not
+formalization debt. Conversely, a theorem cited by the paper without proof is
+a project-added external input until it has been separately formalized.
+Citations whose needed arguments are reproduced in this paper remain internal
+proof obligations and do not enter the external-input signature.
+
+## 2. Summary ledger
+
+| ID | Input | Status | Principal paper use | Formalization policy |
+|---|---|---|---|---|
+| PAPER-INITIAL-DATA | Dimension, normalized nonnegative initial density, and bound (1.17) | hypothesis of Theorem 1 | Theorem 1, Section 1.5 | Retain exactly as premises of the faithful theorem. |
+| PAPER-SOLUTION | Existence of the stated Boltzmann solution on `[0,T]` with initial value `f_0` and bound (1.16) | hypothesis of Theorem 1 | Theorem 1, Proposition A.1, Sections 6 and 14 | Retain as a premise; do not import a general Boltzmann existence theorem. |
+| EXT-ALEXANDER-ORIGINAL | Almost-everywhere regularity and flow properties of ordinary hard-sphere dynamics | project-added external input | Proposition 1.2 and Definition 1.3 | Expose an explicit `OriginalHardSphereRegularityInput`. |
+| EXT-ALEXANDER-MODIFIED | Almost-everywhere regularity of the concrete extended and truncated dynamics | project-added external input | Remark 3.16 and Proposition 4.5(1) | Expose an explicit `ModifiedHardSphereRegularityInput` until the transfer argument is formalized. |
+| EXT-BFK-ORDINARY | Uniform collision-count bound for ordinary hard balls | project-added external input | Proposition 4.5(6) and Section 15 | Expose an explicit `OrdinaryCollisionCountInput`. |
+| EXT-BFK-SUBCOLLECTION | The same reflection bound for billiard tables formed from a subcollection of pair-exclusion constraints | project-added external input | Appendix A and Proposition 15.2 | Expose an explicit `SubcollectionCollisionCountInput` until the BFK proof transfer is formalized. |
+
+The four `EXT-*` rows are the complete project-added external-input list found
+by the M0 audit of the paper proof. They are deliberately narrower than the
+paper's informal phrases "as in [1]" and "the same proof in [15] carries over."
+
+## 3. Paper hypotheses
+
+### PAPER-INITIAL-DATA
+
+Paper Theorem 1 fixes:
+
+- a dimension `d >= 2` and a parameter `beta > 0`;
+- a nonnegative function
+  `f_0 : R^d_x x R^d_v -> R` with integral one;
+- a finite constant `B_0` such that
+
+  ```text
+  ||f_0||_{Bol_(2 beta)} + ||grad_x f_0||_{Bol_(2 beta)} <= B_0.   (1.17)
+  ```
+
+These assumptions remain in the final theorem. The exact derivative notion is
+part of the solution-interface review and must not be silently strengthened.
+
+### PAPER-SOLUTION
+
+Theorem 1 assumes that a solution `f(t,x,v)` of the hard-sphere Boltzmann
+equation (1.13), with `f(0) = f_0`, exists on `[0,T]` and satisfies
+
+```text
+||exp(2 beta |v|^2) f(t)||_L-infinity <= A
+```
+
+for every `t` in `[0,T]`; this is (1.16). The paper does not invoke references
+[30], [36], [56], or [57] to produce this solution. Those references occur only
+in the solution-theory background.
+
+The paper does not specify whether "solution" means classical, strong, mild,
+or weak. The first Lean implementation may use a reviewed mild/Duhamel
+predicate, but the precise formal predicate must be documented, and adapters
+from sufficiently regular classical solutions must be separate theorems.
+
+The paper uses nonnegativity and conservation of mass in the proof on page 62.
+Mass conservation is therefore an internal kinetic theorem, or an explicit
+field of the reviewed paper-solution interface; it is not a project-added
+external input.
+
+For the final quantifier order, `theta` depends only on `d`, while the smallness
+threshold `epsilon_0` may depend only on `(d,T,beta,A,B_0)`, not on the
+particular `f_0` or `f` satisfying these uniform bounds.
+
+## 4. EXT-ALEXANDER-ORIGINAL
+
+### Source
+
+R. K. Alexander, *The infinite hard sphere system*, Ph.D. Thesis,
+Department of Mathematics, University of California at Berkeley (1975),
+reference [1].
+
+### Invocation locations
+
+- Page 3, Definition 1.1, whose title cites [1]. The definition itself is
+  restated in the paper and is not an external theorem.
+- Page 4, Proposition 1.2. Its entire proof is the sentence "This is proved in
+  Alexander [1]."
+- Equations (1.9)-(1.10), where the evolved grand canonical densities use the
+  measure-preserving hard-sphere flow.
+- All later trajectory, transport, correlation, and topological-reduction
+  constructions that require the original dynamics to exist almost
+  everywhere.
+
+### Required interface
+
+For every dimension `d >= 2`, particle number `N`, and diameter `epsilon > 0`,
+with
+
+```text
+D_N^epsilon = {z_N : |x_i - x_j| >= epsilon for all i != j},
+```
+
+the input must supply a closed set `Z` contained in `D_N^epsilon` whose
+Lebesgue measure is zero, such that on `D_N^epsilon \ Z`:
+
+1. the ordinary hard-sphere trajectory exists and is unique;
+2. no two collisions occur at the same time;
+3. for every `t >= 0`, the map `H_N(t)` is a measure-preserving
+   diffeomorphism of the regular domain to itself;
+4. for all `t,s >= 0`,
+   `H_N(t+s) = H_N(t) composed with H_N(s)`;
+5. the trajectory has the collision semantics of Definition 1.1.
+
+Proposition 1.2 also includes a finite collision-count assertion. The project
+may discharge that field using `EXT-BFK-ORDINARY` rather than duplicating it in
+the Alexander input.
+
+### Lean status
+
+`project-added external input` until Alexander's result is separately
+formalized. The thesis is not included in the workspace, and the paper gives no
+theorem number, so this specification must not be strengthened on the basis of
+an unaudited recollection of [1].
+
+## 5. EXT-ALEXANDER-MODIFIED
+
+### Source and invocation locations
+
+This is attributed indirectly to the proof method of [1]:
+
+- Page 30, Remark 3.16 states that modified dynamics are well-defined up to
+  Lebesgue-null sets "just as Definition 1.1."
+- Page 35, Proposition 4.5(1) applies the assertion to E- and T-dynamics.
+- Page 187, Appendix A says only: "This follows from the same proof as in
+  [1]."
+
+### Required interface
+
+For each concrete E-dynamics and `(Lambda,Gamma)`-truncated dynamics used by
+the paper, and for every fixed finite observation interval and fixed time, the
+input must give a conull set of initial configurations on which the trajectory
+is well-defined and admissible. Equivalently, the following exceptional initial
+configurations must form Lebesgue-null sets:
+
+1. configurations producing two simultaneous collisions;
+2. configurations producing infinitely many collisions in a finite time
+   interval;
+3. configurations producing a collision at the prescribed fixed time.
+
+The interface must be parameterized by the concrete governing rule and its
+parameters. It must not assert this result for an arbitrary history-dependent
+predicate `Pro` without measurability, determinism, and non-Zeno hypotheses.
+
+The semigroup law for E-dynamics, its agreement with O-dynamics on `D_N`, and
+the cluster bounds for T-dynamics are proved in Appendix A from the concrete
+definitions and should remain internal. Molecule-prescribed dynamics have only
+a finite prescribed collision pattern and should also receive a direct
+project-internal construction rather than being hidden inside this external
+input.
+
+### Lean status
+
+`project-added external input` in the first conditional release. It can be
+removed once the Alexander exceptional-set argument has been formally adapted
+to each concrete modified dynamics.
+
+## 6. EXT-BFK-ORDINARY
+
+### Source
+
+D. Burago, S. Ferleger, and A. Kononenko, *Uniform Estimates on the Number of
+Collisions in Semi-Dispersing Billiards*, Annals of Mathematics 147 (1998),
+no. 3, 695-708, reference [15].
+
+### Invocation locations and exact bound
+
+- Page 179, opening of Section 15.1 and proof of Proposition 15.2.
+- Page 187, Appendix A, proof of Proposition 4.5(6).
+
+For an ordinary regular hard-sphere trajectory with `N` particles, the paper
+uses the uniform bound
+
+```text
+B(N) = (32 N^(3/2))^(N^2)
+```
+
+on the total number of collisions. The bound is used independently of the
+initial state, elapsed time, and diameter `epsilon`.
+
+### Lean status
+
+`project-added external input`. Its initial specification should quantify over
+the regular trajectories to which the billiard theorem applies. The paper does
+not provide the original BFK theorem number, so singular-trajectory extensions
+or stronger variants must not be inferred without inspecting [15].
+
+## 7. EXT-BFK-SUBCOLLECTION
+
+### Invocation locations
+
+- Pages 187-188, Appendix A, proof of Proposition 4.5(6).
+- Page 179, Proposition 15.2 and footnote 17.
+
+### Required interface
+
+Let `J` be any subcollection of unordered particle pairs and set
+
+```text
+D_J = intersection over (i,j) in J of
+      {z : |x_i - x_j| >= epsilon}.
+```
+
+For every regular billiard trajectory reflecting on the active boundaries of
+`D_J`, the input must give the same reflection bound
+
+```text
+(32 N^(3/2))^(N^2)
+```
+
+as in the ordinary full hard-ball table.
+
+The paper uses this with `J = K^c`, where `K` is the set of particle pairs at
+distance less than `epsilon` during a fixed interval of E-dynamics. Each pair
+can make at most one transition from distance less than `epsilon` to distance
+at least `epsilon`; the paper therefore derives internally the E-dynamics
+bound
+
+```text
+G_0(d,N) = choose(N,2) * (32 N^(3/2))^(N^2).
+```
+
+The interval decomposition is supplied by the paper, but the assertion that
+the geometric proof of [15] still applies to every subcollection table is only
+stated as "the same proof in [15] carries over."
+
+### Lean status
+
+`project-added external input` until that geometric transfer is proved. It
+must not be derived silently from an input whose conclusion concerns only the
+ordinary full exclusion table.
+
+## 8. Proposition 15.2 remains internal
+
+Proposition 15.2 is a paper theorem conditional on the BFK input, not an
+additional external assumption.
+
+Let `M` be a full C-molecule and let `A` be a set of atoms that is convex along
+each particle line:
+
+```text
+n_1 < n_2 < n_3 and n_1,n_3 in A  implies  n_2 in A.
+```
+
+Let `q` be the number of bottom edges at atoms of `A` that are not bonds
+between two atoms of `A`. The paper proves
+
+```text
+|A| <= G(q),
+G(q) = (2q+1) * choose(q,2) * (32 q^(3/2))^(q^2).
+```
+
+It does so by dividing the relevant history into at most `2q+1` intervals and
+applying the extended/subcollection collision bound to at most `q` active
+particle lines on each interval. Proposition 15.2 is then used on pages
+185-186 to obtain the connection lower bound needed by MAINTRUP, hence
+
+```text
+Proposition 15.2
+  -> Proposition 15.1
+  -> Proposition 6.3
+  -> Theorem 1.
+```
+
+Lean policy: prove Proposition 15.2 internally with
+`EXT-BFK-SUBCOLLECTION` as an explicit premise. Never place Proposition 15.2
+itself in the external-input structure.
+
+## 9. Citation-inspired arguments proved internally
+
+| Citation | Invocation | Exact role | Paper closure | Lean status |
+|---|---|---|---|---|
+| [8] T. Bodineau, I. Gallagher, L. Saint-Raymond, and S. Simonella, *Statistical dynamics of a hard sphere gas: fluctuating Boltzmann equation and large deviations* | Section 2.1.2; Section 5.2, especially pages 40, 43, and 46 and the comparison with [8, Proposition 2.3.3] | Penrose forest construction and the map `pi` | Proposition 5.10 constructs the map and proves the required properties on pages 42-48 | Internal project theorem; no external premise. |
+| [49] M. Pulvirenti and S. Simonella, *The Boltzmann-Grad limit of a hard sphere system: analysis of the correlation error* | Section 1.3 and page 54, where the proof is called an adaptation of [49, Proposition A.1] | Initial cumulant expansion generated by the hard-core indicator | Proposition 5.18 is proved on pages 54-56 | Internal project theorem; no external premise. |
+| [7] T. Bodineau, I. Gallagher, L. Saint-Raymond, and S. Simonella, *Cluster expansion for a dilute hard sphere gas dynamics* | Section 1.3 and page 170 | Sign-reversing cancellation of non-descendant tree molecules | Proposition 14.2 constructs the involution and proves (14.5) | Internal project theorem; no external premise. |
+
+Lanford [40] and [49] are mentioned on page 10 to explain the short-time
+picture, but the actual induction starts at layer zero with Proposition 5.18;
+Lanford's theorem is not a proof input. References [20] and [23] supply ideas
+and analogies, and the paper explicitly describes its proof as self-contained.
+The remaining citations in Sections 1.2, 1.4, and 2.5 are historical,
+comparative, future-work, or solution-theory background.
+
+After page 24, the only numerical literature citations in proof text are [8],
+[49], [7], [15], and [1]. The first three are closed internally as described
+above; only [1] and [15] contribute to the external trust boundary.
+
+## 10. Uncited background and internal obligations
+
+These are proof dependencies, but not bibliography-supplied external inputs.
+
+| Result | Main use | Status |
+|---|---|---|
+| Fubini, Tonelli, and reordering finite or nonnegative countable sums | Grand canonical correlations, equations (5.67)-(5.69), Proposition 8.14 | Background mathlib results. |
+| Change of variables, polar and spherical integration, and Jacobian formulas | Proposition 7.5, Propositions 9.1-9.3, and Section 14 | Background measure theory plus project-local collision-kernel lemmas. |
+| Multinomial and binomial identities | Sections 5.3-5.5 | Background mathlib results. |
+| Tree and forest enumeration bounds | Proposition 7.2 and page 172 | Internal finite-combinatorics theorems built from mathlib primitives. |
+| Euclidean packing bound used in the initial cumulants | Equation (5.80) and its proof | Internal geometry lemma. |
+| Generalized Gronwall estimate with kernel `(t-s)^(-1/2)` | Proposition A.1, page 189 | Background analysis lemma; project-local if absent from mathlib. |
+| Boltzmann mass conservation | Proof of Theorem 1 on page 62 | Internal kinetic theorem or reviewed solution-interface field. |
+| Piecewise injectivity and volume preservation of E/T collision strata | Appendix A, equations (A.1)-(A.2) | Internal hard-sphere theorem once the regularity and finite-collision inputs are supplied. |
+| Dirac-localized integral calculus | Definition 7.3 through Section 9 | Project-local measure-kernel or pushforward development; Dirac deltas may not be multiplied as ordinary real functions. |
+
+## 11. Source ambiguities and audit notes
+
+1. Reference [1] is a thesis, is not stored in this workspace, and is cited
+   without a theorem number.
+2. The E/T exceptional-set result is justified only by saying that the proof
+   of [1] applies; it is not a quoted theorem from [1].
+3. The subcollection-billiard extension of [15] is asserted to have the same
+   proof but is not established in detail.
+4. Proposition 4.5 has five numbered items on page 35, with collision finiteness
+   appended to item (5), while Appendix A treats collision finiteness as item
+   (6).
+5. Appendix A says that the T-dynamics collision bound follows "directly from
+   (5)." This is a numbering or shorthand ambiguity and requires an explicit
+   Lean argument.
+6. The bibliography prints the page range of reference [49] as `1135-1127`,
+   which appears reversed and must be checked before reproducing publication
+   metadata elsewhere.
+7. The solution class in Theorem 1 is not specified. The selected Lean
+   solution predicate and every regularity fact used to justify Duhamel,
+   differentiation, or mass conservation must be recorded explicitly.
+
+## 12. Release condition
+
+The first complete paper formalization may be released conditionally on the
+four `EXT-*` interfaces above, provided all are visible in the transitive
+signature of the main theorem and the axiom audit reports no hidden
+project-specific assumptions. An unconditional paper theorem may be exposed
+only after every `EXT-*` interface has been discharged by Lean proofs.

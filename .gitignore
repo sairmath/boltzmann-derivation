@@ -1,0 +1,14 @@
+/.lake/
+/build/
+/blueprint/web/
+/blueprint/print/
+/blueprint/src/*.aux
+/blueprint/src/*.fdb_latexmk
+/blueprint/src/*.fls
+/blueprint/src/*.log
+/Scratch*.lean
+/tmp/
+__pycache__/
+.DS_Store
+*.olean
+*.ilean
