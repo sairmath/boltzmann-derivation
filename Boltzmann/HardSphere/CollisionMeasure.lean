@@ -1,4 +1,4 @@
-import Boltzmann.HardSphere.Collision
+import Boltzmann.HardSphere.Contact
 
 /-!
 # Measure preservation of the hard-sphere collision map
@@ -122,6 +122,137 @@ theorem measurePreserving_collisionMeasurableEquiv {d : ℕ}
   change MeasurePreserving
     (fun p : Boltzmann.Velocity d × Boltzmann.Velocity d => collisionMap p.1 p.2 ω)
   exact measurePreserving_collisionMap_fixedNormal ω hω
+
+private def phasePairTailReorder {d : ℕ} :
+    Boltzmann.Velocity d × (Boltzmann.Position d × Boltzmann.Velocity d) ≃ᵐ
+      Boltzmann.Position d × (Boltzmann.Velocity d × Boltzmann.Velocity d) :=
+  (MeasurableEquiv.prodAssoc.symm :
+      Boltzmann.Velocity d × (Boltzmann.Position d × Boltzmann.Velocity d) ≃ᵐ
+        (Boltzmann.Velocity d × Boltzmann.Position d) × Boltzmann.Velocity d) |>.trans
+    (MeasurableEquiv.prodCongr MeasurableEquiv.prodComm
+      (MeasurableEquiv.refl (Boltzmann.Velocity d))) |>.trans
+    MeasurableEquiv.prodAssoc
+
+/-- Reorder two phase points into their two positions followed by their two
+velocities. -/
+def phasePairReorder {d : ℕ} :
+    (Boltzmann.PhasePoint d × Boltzmann.PhasePoint d) ≃ᵐ
+      ((Boltzmann.Position d × Boltzmann.Position d) ×
+        (Boltzmann.Velocity d × Boltzmann.Velocity d)) :=
+  (MeasurableEquiv.prodAssoc :
+      (Boltzmann.Position d × Boltzmann.Velocity d) ×
+          (Boltzmann.Position d × Boltzmann.Velocity d) ≃ᵐ
+        Boltzmann.Position d ×
+          (Boltzmann.Velocity d ×
+            (Boltzmann.Position d × Boltzmann.Velocity d))) |>.trans
+    (MeasurableEquiv.prodCongr (MeasurableEquiv.refl (Boltzmann.Position d))
+      phasePairTailReorder) |>.trans
+    MeasurableEquiv.prodAssoc.symm
+
+@[simp]
+theorem phasePairReorder_apply {d : ℕ}
+    (p : Boltzmann.PhasePoint d × Boltzmann.PhasePoint d) :
+    phasePairReorder p = ((p.1.1, p.2.1), (p.1.2, p.2.2)) := rfl
+
+private theorem measurePreserving_phasePairTailReorder {d : ℕ} :
+    MeasurePreserving (phasePairTailReorder (d := d)) := by
+  have h₁ :=
+    (measurePreserving_prodAssoc
+      (volume : Measure (Boltzmann.Velocity d))
+      (volume : Measure (Boltzmann.Position d))
+      (volume : Measure (Boltzmann.Velocity d))).symm
+      (MeasurableEquiv.prodAssoc :
+        (Boltzmann.Velocity d × Boltzmann.Position d) × Boltzmann.Velocity d ≃ᵐ
+          Boltzmann.Velocity d ×
+            (Boltzmann.Position d × Boltzmann.Velocity d))
+  have hswap : MeasurePreserving
+      (MeasurableEquiv.prodComm :
+        Boltzmann.Velocity d × Boltzmann.Position d ≃ᵐ
+          Boltzmann.Position d × Boltzmann.Velocity d)
+      ((volume : Measure (Boltzmann.Velocity d)).prod
+        (volume : Measure (Boltzmann.Position d)))
+      ((volume : Measure (Boltzmann.Position d)).prod
+        (volume : Measure (Boltzmann.Velocity d))) :=
+    MeasureTheory.Measure.measurePreserving_swap
+  have h₂ : MeasurePreserving
+      (MeasurableEquiv.prodCongr
+        (MeasurableEquiv.prodComm :
+          Boltzmann.Velocity d × Boltzmann.Position d ≃ᵐ
+            Boltzmann.Position d × Boltzmann.Velocity d)
+        (MeasurableEquiv.refl (Boltzmann.Velocity d))) :=
+    hswap.prod (MeasurePreserving.id (volume : Measure (Boltzmann.Velocity d)))
+  have h₃ := measurePreserving_prodAssoc
+    (volume : Measure (Boltzmann.Position d))
+    (volume : Measure (Boltzmann.Velocity d))
+    (volume : Measure (Boltzmann.Velocity d))
+  simpa only [phasePairTailReorder, Measure.volume_eq_prod] using
+    (h₁.trans h₂ |>.trans h₃)
+
+/-- Reordering phase-pair coordinates preserves the exact product Lebesgue
+volume. -/
+theorem measurePreserving_phasePairReorder {d : ℕ} :
+    MeasurePreserving (phasePairReorder (d := d)) := by
+  have h₁ := measurePreserving_prodAssoc
+    (volume : Measure (Boltzmann.Position d))
+    (volume : Measure (Boltzmann.Velocity d))
+    ((volume : Measure (Boltzmann.Position d)).prod
+      (volume : Measure (Boltzmann.Velocity d)))
+  have h₂ : MeasurePreserving
+      (MeasurableEquiv.prodCongr (MeasurableEquiv.refl (Boltzmann.Position d))
+        (phasePairTailReorder (d := d))) :=
+    (MeasurePreserving.id (volume : Measure (Boltzmann.Position d))).prod
+      measurePreserving_phasePairTailReorder
+  have h₃ :=
+    (measurePreserving_prodAssoc
+      (volume : Measure (Boltzmann.Position d))
+      (volume : Measure (Boltzmann.Position d))
+      ((volume : Measure (Boltzmann.Velocity d)).prod
+        (volume : Measure (Boltzmann.Velocity d)))).symm
+      (MeasurableEquiv.prodAssoc :
+        (Boltzmann.Position d × Boltzmann.Position d) ×
+            (Boltzmann.Velocity d × Boltzmann.Velocity d) ≃ᵐ
+          Boltzmann.Position d ×
+            (Boltzmann.Position d ×
+              (Boltzmann.Velocity d × Boltzmann.Velocity d)))
+  simpa only [phasePairReorder, Measure.volume_eq_prod] using
+    (h₁.trans h₂ |>.trans h₃)
+
+private def reorderedPhaseCollisionMap {d : ℕ} (ω : Boltzmann.Velocity d) :
+    ((Boltzmann.Position d × Boltzmann.Position d) ×
+        (Boltzmann.Velocity d × Boltzmann.Velocity d)) →
+      ((Boltzmann.Position d × Boltzmann.Position d) ×
+        (Boltzmann.Velocity d × Boltzmann.Velocity d)) :=
+  fun p => (p.1, collisionMap p.2.1 p.2.2 ω)
+
+private theorem measurePreserving_reorderedPhaseCollisionMap {d : ℕ}
+    (ω : Boltzmann.Velocity d) (hω : ‖ω‖ = 1) :
+    MeasurePreserving (reorderedPhaseCollisionMap ω) := by
+  have h :=
+    (MeasurePreserving.id
+      (volume : Measure (Boltzmann.Position d × Boltzmann.Position d))).prod
+      (measurePreserving_collisionMap_fixedNormal ω hω)
+  change MeasurePreserving
+    (Prod.map
+      (id : (Boltzmann.Position d × Boltzmann.Position d) →
+        (Boltzmann.Position d × Boltzmann.Position d))
+      (fun p : Boltzmann.Velocity d × Boltzmann.Velocity d =>
+        collisionMap p.1 p.2 ω))
+  simpa only [Measure.volume_eq_prod] using h
+
+/-- The complete two-particle phase-space jump in equation (1.2) preserves
+Lebesgue volume, including both unchanged positions. -/
+theorem measurePreserving_phaseCollisionMap_fixedNormal {d : ℕ}
+    (ω : Boltzmann.Velocity d) (hω : ‖ω‖ = 1) :
+    MeasurePreserving
+      (fun p : Boltzmann.PhasePoint d × Boltzmann.PhasePoint d =>
+        phaseCollisionMap p.1 p.2 ω) := by
+  have h := (measurePreserving_phasePairReorder (d := d)).symm phasePairReorder |>.comp
+    ((measurePreserving_reorderedPhaseCollisionMap ω hω).comp
+      measurePreserving_phasePairReorder)
+  refine h.congr (measurable_phaseCollisionMap_fixedNormal ω) ?_
+  filter_upwards [] with p
+  rcases p with ⟨⟨x, v⟩, ⟨x₁, v₁⟩⟩
+  rfl
 
 /-- Pushforward by a fixed-unit-normal collision leaves product Lebesgue volume unchanged. -/
 theorem map_collisionMap_volume {d : ℕ} (ω : Boltzmann.Velocity d)

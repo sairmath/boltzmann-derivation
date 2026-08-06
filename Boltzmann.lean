@@ -4,8 +4,11 @@ import Boltzmann.HardSphere.Collision
 import Boltzmann.HardSphere.CollisionBounds
 import Boltzmann.HardSphere.CollisionMeasure
 import Boltzmann.HardSphere.Contact
+import Boltzmann.HardSphere.RegularTrajectory
+import Boltzmann.HardSphere.SphereMeasure
 import Boltzmann.HardSphere.Trajectory
 import Boltzmann.Main.StatementCandidate
+import Boltzmann.Molecule.Incidence
 import Boltzmann.Spikes.CollisionKernel
 import Boltzmann.Spikes.FlowTotalization
 import Boltzmann.Spikes.GrandCanonical
