@@ -36,3 +36,32 @@ expand the exact external-input and source-node ledgers.
 Next frontier: make the phase-space measure convention explicit, complete the
 collision-map measure-preservation bridge, and draft concrete external-input
 interfaces against the reviewed trajectory semantics.
+
+## 2026-08-06 - M0 checkpoint 2
+
+- Proved that mathlib `volume` on one-particle and labeled configuration
+  spaces is exactly the product Lebesgue measure used by the paper, including
+  measure-preserving raw-coordinate identifications with no scalar factor.
+- Upgraded the fixed-unit-normal collision map to an explicit real linear
+  isometry and proved product-volume preservation, pushforward invariance,
+  measurable-set invariance, and nonnegative and Bochner integral change of
+  variables.
+- Encoded equation (1.2) on phase points together with the oriented contact
+  normal and the non-strict pre-collisional sign from Definition 3.7(2).
+- Proved particle-order symmetry, incoming-to-outgoing sign reversal,
+  involutivity, continuity, and measurability of the phase-space jump.
+- Completed a source-level trajectory audit covering Definitions 1.1, 3.7,
+  3.15, and 3.17, Definitions 4.1 and 4.3, Proposition 4.5, Appendix A, all
+  one-sided endpoint conventions, and the exceptional-set quantifier order.
+- Added raw trajectory accessors and separate path-level predicates for
+  incoming values, outgoing right limits, exactly two discontinuous
+  velocities, collisions, and overlaps. The collision and overlap predicates
+  retain the paper's distinct discontinuity and continuity requirements.
+- `scripts/verify.sh` passed all ten checks: 8669 build jobs, 13 modules,
+  14 trust-scanned Lean files, 18 axiom-audited declarations, 12 English-only
+  documents, 10 local documentation links, and 103 checked declarations.
+
+Next frontier: formalize the literal admissible-path predicate without
+conflating discreteness with finite collision counts, then state the regular
+O/E/T execution interfaces with their exact null-set dependencies. In
+parallel, freeze the molecule incidence representation before beginning M1.

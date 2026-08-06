@@ -7,8 +7,9 @@ silent convention in a frozen theorem.
 |---|---|---|---|
 | Phase point | `z = (x,v) ∈ ℝ^d × ℝ^d` | `PhasePoint d = EuclideanSpace ℝ (Fin d) × EuclideanSpace ℝ (Fin d)` | candidate |
 | Configuration | labeled `z_N` | `Fin N → PhasePoint d` | candidate |
+| Lebesgue measure `dz_N` | standard Lebesgue measure on labeled `ℝ^(2dN)` | mathlib `volume` on `Configuration d N` | exact product and raw-coordinate measure-preserving bridges proved |
 | Non-overlap domain | pair distances at least `ε` | `Boltzmann.nonoverlapSet d N ε` | formula encoded; closedness and measurability proved |
-| Collision convention | equation (1.14) | `HardSphere.collisionMap` | formula, momentum, energy, sign reversal, continuity, measurability, and involutivity checked; sphere-measure bridge pending |
+| Collision convention | equation (1.14) | `HardSphere.collisionMap` | formula, momentum, energy, sign reversal, continuity, measurability, involutivity, fixed-unit-normal volume preservation, and integral change of variables proved; sphere-measure bridge pending |
 | Sphere measure | paper `dω` | mathlib surface measure to be identified | unresolved; scalar bridge required |
 | Grand-canonical factorial | exact `1/N!` factors in (1.6)-(1.11) | not yet encoded | pending exact formula review |
 | Boltzmann-Grad scaling | equation (1.12) | not yet encoded | pending exact formula review |
