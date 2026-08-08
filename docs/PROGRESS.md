@@ -1927,3 +1927,19 @@ and thereby construct
 - The deterministic umbrella has 339 imports, the blueprint registry has
   4,727 declarations, and the axiom registry has 2,577 declarations.
   `lake build Boltzmann` completes in 8,995 jobs.
+
+## 2026-08-08 - Factorwise naturality of the uniform equation-(5.10) family
+
+- Assembled the complete factorwise naturality of the uniform certified
+  equation-(5.10) factor family from an explicit per-relabeling coherence
+  boundary.  The exact deleted-cluster index transport is derived from the
+  incidence isomorphism of every order-preserving non-root relabeling via
+  the proved deleted-cluster equivalence; the joined-pair transport and the
+  three factor-kind covariance laws remain explicit boundary fields, since
+  each relates the per-molecule carrier boundaries chosen at two different
+  molecules, which the bare uniform boundary family does not constrain.
+  Covariance of the complete equation-(5.10) multiplier follows from the
+  assembled naturality.  No coherence inhabitant is asserted.
+- The deterministic umbrella has 340 imports, the blueprint registry has
+  4,735 declarations, and the axiom registry has 2,585 declarations.
+  `lake build Boltzmann` completes in 8,996 jobs.
