@@ -2738,3 +2738,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition55CanonicalComponentMolecule
 #print axioms Boltzmann.HardSphere.definition55ExactComponentRealization_canonical
 #print axioms Boltzmann.HardSphere.definition55ExactComponentRealization_surjective
+#print axioms Boltzmann.HardSphere.definition55CanonicalComponentMolecule_connected
