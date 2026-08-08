@@ -2293,3 +2293,18 @@ and thereby construct
   the remaining source-quotient pieces.
 - The blueprint registry has 4,844 declarations and the axiom registry has
   2,694 declarations.  `lake build Boltzmann` completes in 9,014 jobs.
+
+## 2026-08-08 - The source-quotient deleted-edge equivalence
+
+- Assembled the interface's deleted-edge equivalence for the canonical
+  cluster reconstruction with no boundary consumed: cluster ownership is
+  constant on every maximal ov-segment, so segment membership in a cluster
+  transports along the complete deletion through any representative, with
+  ownership commuting by the proved chain naturality; segments collapse to
+  raw edges at both C-molecule ends of the chain.  Together with the
+  C-atom equivalence and the line equivalence conditional on the
+  bottom-end transport, all three source-quotient equivalences of the
+  reconstruction interface are now assembled; the incidence clauses and
+  the final structure assembly remain.
+- The blueprint registry has 4,848 declarations and the axiom registry has
+  2,698 declarations.  `lake build Boltzmann` completes in 9,015 jobs.
