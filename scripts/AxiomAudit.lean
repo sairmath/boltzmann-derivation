@@ -2745,3 +2745,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition55AmbientComponentCount
 #print axioms Boltzmann.HardSphere.definition55AmbientComponentEnumeration
 #print axioms Boltzmann.HardSphere.definition55CanonicalIndexedComponentFamily
+#print axioms Boltzmann.HardSphere.definition57ExactClusterTargetComponent
+#print axioms Boltzmann.HardSphere.definition57ExactClusterReconstructionData
+#print axioms Boltzmann.HardSphere.definition57ExactClusterReconstructionData_wellFormed
+#print axioms Boltzmann.HardSphere.definition57ExactClusterReconstructionData_isCMolecule
+#print axioms Boltzmann.HardSphere.definition57ExactClusterReconstructionData_realization
