@@ -2079,3 +2079,18 @@ and thereby construct
 - The deterministic umbrella has 345 imports, the blueprint registry has
   4,777 declarations, and the axiom registry has 2,627 declarations.
   `lake build Boltzmann` completes in 9,001 jobs.
+
+## 2026-08-08 - Reduction-witness independence stated exactly
+
+- Stated the reduction-witness independence law of the Definition-5.3(3)
+  events as a named boundary: at each disjoint molecule pair and initial
+  configuration, the noninteraction event does not depend on which
+  admissible reduction witnesses the context carries.  Under the law the
+  noninteraction and interaction indicators are proved to be functions of
+  the shared trajectory data alone.  Discharging the law is exactly the
+  time-window half of Remark 3.9's uniqueness of C-molecule reductions,
+  which remains an open boundary; after the canonical-window repair this
+  is the only residual choice inside an interaction context.
+- The deterministic umbrella has 346 imports, the blueprint registry has
+  4,780 declarations, and the axiom registry has 2,630 declarations.
+  `lake build Boltzmann` completes in 9,002 jobs.
