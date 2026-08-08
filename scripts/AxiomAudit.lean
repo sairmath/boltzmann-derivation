@@ -2803,3 +2803,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition57ExactClusterSourceDeletedEdgeTargetEquiv_map
 #print axioms Boltzmann.HardSphere.definition57AllODeletion_lineOfEdge_map
 #print axioms Boltzmann.HardSphere.definition57AllODeletion_deletedEdgeOnLine_map_iff
+#print axioms Boltzmann.HardSphere.definition57DeletedEdgeOnLine_iff_of_isCMolecule
+#print axioms Boltzmann.HardSphere.definition57DeletedEdgeOnLine_of_mem_of_isCMolecule
