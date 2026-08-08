@@ -1957,3 +1957,21 @@ and thereby construct
 - The deterministic umbrella has 341 imports, the blueprint registry has
   4,743 declarations, and the axiom registry has 2,593 declarations.
   `lake build Boltzmann` completes in 8,997 jobs.
+
+## 2026-08-08 - Joined cluster-edge pair transport
+
+- Completed the joined-pair half of the uniform equation-(5.10) index
+  transport along raw incidence isomorphisms of one-layer molecules: layer
+  O-atoms transport through the raw O-atom equivalence, bottom-branch port
+  pairs transport by port-membership preservation and the two-port
+  exhaustiveness law, the unordered O-atom cluster-edge pair commutes with
+  transport independently of the classical branch-port presentation, and
+  distinctness plus the joining-atom witness transport.  The resulting
+  multiplicity-free joined-pair equivalence removes the `pairEquiv` data
+  field of the uniform factor coherence boundary: the derived constructor
+  consumes only the three factor-kind covariance laws, which remain the
+  open cross-molecule obligations.  Everything else is proved with no
+  boundary.
+- The deterministic umbrella has 342 imports, the blueprint registry has
+  4,754 declarations, and the axiom registry has 2,604 declarations.
+  `lake build Boltzmann` completes in 8,998 jobs.
