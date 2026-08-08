@@ -18,6 +18,7 @@ import Boltzmann.Combinatorics.RootedTruncatedPenroseRegime
 import Boltzmann.Combinatorics.RootedTruncatedPenroseReverse
 import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
 import Boltzmann.HardSphere.ClusterExpansion
+import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentFamily
 import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentMolecule
 import Boltzmann.HardSphere.ClusterExpansionExactComponentRealization
 import Boltzmann.HardSphere.Collision

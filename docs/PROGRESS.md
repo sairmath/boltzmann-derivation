@@ -2137,3 +2137,20 @@ and thereby construct
   and counting clauses is the remaining assembly step.
 - The blueprint registry has 4,788 declarations and the axiom registry has
   2,638 declarations.  `lake build Boltzmann` completes in 9,004 jobs.
+
+## 2026-08-08 - The canonical indexed component family
+
+- Assembled the complete concrete Lemma-5.5 indexed component family at
+  the canonical realization predicate: components are enumerated by their
+  finite carrier through one-based particle labels; each index carries its
+  canonical component molecule with the proved realization and
+  connectedness; membership in each component's particle set is
+  characterized exactly as carrying a line of the selected ambient
+  component; the particle sets are nonempty, pairwise disjoint, and cover
+  the full particle set; and the component count is bounded by the
+  particle count through the witness-line injection.  Every clause of the
+  interface is proved with no boundary, so downstream Lemma-5.5/5.6
+  consumers can be instantiated at this concrete family.
+- The deterministic umbrella has 349 imports, the blueprint registry has
+  4,794 declarations, and the axiom registry has 2,644 declarations.
+  `lake build Boltzmann` completes in 9,005 jobs.
