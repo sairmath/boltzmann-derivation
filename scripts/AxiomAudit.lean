@@ -2705,3 +2705,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePairProperty_map
 #print axioms Boltzmann.HardSphere.definition57ExactJoinedClusterEdgePairEquiv
 #print axioms Boltzmann.HardSphere.Definition57ExactEquation510UniformFactorCoherenceBoundary.ofDerivedPairEquiv
+#print axioms Boltzmann.HardSphere.definition48Equation49_of_eq
+#print axioms Boltzmann.HardSphere.Lemma56FullToComponentPartialFlowClaimAE
+#print axioms Boltzmann.HardSphere.lemma56FullToComponentPartialFlowClaimAE_of_pointwise

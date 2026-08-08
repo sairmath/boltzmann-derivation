@@ -631,7 +631,15 @@ def Definition56PartialToMoleculeFlowBridge
 /-- The first three proof parts of Lemma 5.6 imply that the full truncated
 flow is the concrete product of its component partial flows on `S`.  The
 first/next-collision continuation and topological uniqueness arguments are
-the missing content named by this claim. -/
+the missing content named by this claim.
+
+This claim is pointwise on all of `S`, which is stronger than the paper's
+proof: the paper establishes the factorization only up to a Lebesgue null
+set.  The pointwise form is retained because the downstream fiber-sum
+operator algebra of equation (5.7) currently consumes pointwise flow
+equality; the honest paper-strength statement is
+`Lemma56FullToComponentPartialFlowClaimAE` below, and discharging this
+pointwise claim may require restricting `S` by a null set first. -/
 def Lemma56FullToComponentPartialFlowClaim
     {d N ell k : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
     {rule : Definition51ModifiedEvolutionRule d N epsilon}
@@ -646,6 +654,40 @@ def Lemma56FullToComponentPartialFlowClaim
       ∀ time : ℝ≥0, time ∈ Set.Icc 0 tau →
         definition56TruncatedFullFlowMap truncated time z0 =
           definition56ComponentPartialProductFlowMap truncated family time z0
+
+/-- The paper-strength form of the full-to-component factorization: almost
+every initial configuration of `S` factorizes.  This matches what the
+Lemma-5.6 proof parts actually establish; the pointwise claim above is
+strictly stronger. -/
+def Lemma56FullToComponentPartialFlowClaimAE
+    {d N ell k : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
+    {rule : Definition51ModifiedEvolutionRule d N epsilon}
+    (truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule)
+    {IsComponent : Definition55ComponentRealizationPredicate N ell}
+    {ambient : Definition55FullOneLayerCMolecule N ell}
+    (family : Definition55IndexedComponentFamily (k := k)
+      IsComponent ambient) : Prop :=
+  ∀ᵐ z0 : Definition51FullConfiguration d N ∂volume,
+    z0 ∈ definition56InitialSet truncated family →
+      ∀ time : ℝ≥0, time ∈ Set.Icc 0 tau →
+        definition56TruncatedFullFlowMap truncated time z0 =
+          definition56ComponentPartialProductFlowMap truncated family time z0
+
+/-- The pointwise factorization implies its paper-strength
+almost-everywhere form. -/
+theorem lemma56FullToComponentPartialFlowClaimAE_of_pointwise
+    {d N ell k : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
+    {rule : Definition51ModifiedEvolutionRule d N epsilon}
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    {IsComponent : Definition55ComponentRealizationPredicate N ell}
+    {ambient : Definition55FullOneLayerCMolecule N ell}
+    {family : Definition55IndexedComponentFamily (k := k)
+      IsComponent ambient}
+    (h : Lemma56FullToComponentPartialFlowClaim truncated family) :
+    Lemma56FullToComponentPartialFlowClaimAE truncated family :=
+  Filter.Eventually.of_forall h
 
 /-- The componentwise bridge implies equality of the two concrete ambient
 products on `S`. -/
