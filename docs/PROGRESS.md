@@ -2186,3 +2186,19 @@ and thereby construct
 - The deterministic umbrella has 351 imports, the blueprint registry has
   4,803 declarations, and the axiom registry has 2,653 declarations.
   `lake build Boltzmann` completes in 9,007 jobs.
+
+## 2026-08-08 - Carrier bridges for the cluster reconstruction interface
+
+- Proved that on a C-molecule cluster ownership of an edge is component
+  ownership, and assembled the seven carrier bridges between the
+  target-cluster subtypes of the equation-(5.10) reconstruction interface
+  and the component-restriction subtypes of the canonical restriction:
+  edges, ports, atoms, lines, bottom ends, top ends, and internal initial
+  links, each as a subtype equivalence over the membership equivalence.
+  The canonical restriction namings can now serve as the target-side
+  equivalences of the reconstruction interface; composing them with the
+  naming laws to discharge the interface's commuting clauses is the
+  remaining stage.
+- The deterministic umbrella has 352 imports, the blueprint registry has
+  4,811 declarations, and the axiom registry has 2,661 declarations.
+  `lake build Boltzmann` completes in 9,008 jobs.
