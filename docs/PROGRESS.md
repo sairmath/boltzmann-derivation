@@ -2267,3 +2267,15 @@ and thereby construct
   bridge's underlying line.
 - The blueprint registry has 4,840 declarations and the axiom registry has
   2,690 declarations.  `lake build Boltzmann` completes in 9,012 jobs.
+
+## 2026-08-08 - Chain transport of exact-cluster C-atom membership
+
+- Composed the one-step transport of exact-cluster C-atom membership along
+  the complete all-O-deletion sequence.  The membership sets read only the
+  underlying molecule data, so the chain intermediates are wrapped with an
+  arbitrary injective labeling while the endpoints accept the genuine
+  labeled molecules; the chain law follows by induction from the existing
+  one-step equivalence.  This is the membership half of the C-atom
+  source-quotient equivalence of the canonical cluster reconstruction.
+- The blueprint registry has 4,842 declarations and the axiom registry has
+  2,692 declarations.  `lake build Boltzmann` completes in 9,013 jobs.
