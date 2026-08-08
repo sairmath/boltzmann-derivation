@@ -2253,3 +2253,17 @@ and thereby construct
   transport along one deletion step is the next ingredient.
 - The blueprint registry has 4,835 declarations and the axiom registry has
   2,685 declarations.  `lake build Boltzmann` completes in 9,011 jobs.
+
+## 2026-08-08 - The source-quotient line equivalence
+
+- Reduced the source-quotient line alignment of the canonical cluster
+  reconstruction to a single named boundary: the bottom-end transport
+  along the complete deletion, pending the one-step end analysis of the
+  merge surgery.  Under that law, cluster-of-line commutes with the
+  deletion through the proved chain cluster naturality, the source-quotient
+  cluster lines are equivalent to the reconstructed carrier's lines, and
+  the interface's label clause holds definitionally for the canonical
+  reconstruction, since the stage-two label construction reads exactly the
+  bridge's underlying line.
+- The blueprint registry has 4,840 declarations and the axiom registry has
+  2,690 declarations.  `lake build Boltzmann` completes in 9,012 jobs.
