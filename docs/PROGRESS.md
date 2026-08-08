@@ -2242,3 +2242,14 @@ and thereby construct
   equivalences and their clauses are the remaining stage.
 - The blueprint registry has 4,834 declarations and the axiom registry has
   2,684 declarations.  `lake build Boltzmann` completes in 9,010 jobs.
+
+## 2026-08-08 - Cluster naturality along the deletion chain
+
+- Proved that cluster ownership commutes with the complete all-O-deletion
+  edge map: the one-step deleted-cluster transport commutes definitionally
+  with the one-step edge map, and the law composes by induction along the
+  deletion sequence.  This is the first ingredient of the source-quotient
+  equivalences of the canonical cluster reconstruction; the bottom-end
+  transport along one deletion step is the next ingredient.
+- The blueprint registry has 4,835 declarations and the axiom registry has
+  2,685 declarations.  `lake build Boltzmann` completes in 9,011 jobs.
