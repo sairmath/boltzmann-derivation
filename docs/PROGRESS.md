@@ -2125,3 +2125,15 @@ and thereby construct
 - The deterministic umbrella has 348 imports, the blueprint registry has
   4,787 declarations, and the axiom registry has 2,637 declarations.
   `lake build Boltzmann` completes in 9,004 jobs.
+
+## 2026-08-08 - Connectedness of the canonical component molecule
+
+- Proved that the canonical component molecule is connected: through the
+  canonical restriction realization its component carrier is equivalent to
+  the selected singleton, so any two edges lie in the same component.
+  With the realization inhabitant and the particle-label equivalence this
+  closes the third clause of the concrete Lemma-5.5 indexed component
+  family; the enumeration of all components with the disjointness, cover,
+  and counting clauses is the remaining assembly step.
+- The blueprint registry has 4,788 declarations and the axiom registry has
+  2,638 declarations.  `lake build Boltzmann` completes in 9,004 jobs.

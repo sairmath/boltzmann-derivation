@@ -1,4 +1,5 @@
 import Boltzmann.HardSphere.ClusterExpansionExactComponentRealization
+import Boltzmann.HardSphere.RootedPenroseComponentExtraction
 import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 
 /-!
@@ -114,6 +115,41 @@ theorem definition55ExactComponentRealization_canonical
     ambient.1.particleLabel line.1
   unfold definition55CanonicalComponentLabel
   rw [Equiv.symm_apply_apply]
+
+/-- The canonical component molecule is connected: through the canonical
+restriction realization its component carrier is equivalent to the selected
+singleton, so any two edges lie in the same component. -/
+theorem definition55CanonicalComponentMolecule_connected
+    (ambient : Definition55FullOneLayerCMolecule N ell)
+    (component : ambient.1.data.incidence.MoleculeComponent) :
+    Definition55MoleculeConnected
+      (definition55CanonicalComponentMolecule ambient component) := by
+  intro first second
+  have equiv :=
+    Definition510RetainedDiscardedRestrictionRealization.componentEquivSelectedSource
+      (canonicalComponentRestrictionRealization
+        ambient.1.wellFormed {component})
+  have hcomp :
+      (definition55CanonicalComponentMolecule
+          ambient component).data.incidence.moleculeComponentOfEdge first =
+        (definition55CanonicalComponentMolecule
+          ambient component).data.incidence.moleculeComponentOfEdge
+          second := by
+    apply equiv.injective
+    apply Subtype.ext
+    have hfirst := (equiv
+      ((definition55CanonicalComponentMolecule
+        ambient component).data.incidence.moleculeComponentOfEdge
+        first)).2
+    have hsecond := (equiv
+      ((definition55CanonicalComponentMolecule
+        ambient component).data.incidence.moleculeComponentOfEdge
+        second)).2
+    rw [Finset.mem_singleton] at hfirst hsecond
+    rw [hfirst, hsecond]
+  exact ((definition55CanonicalComponentMolecule
+    ambient component).data.incidence.moleculeComponentOfEdge_eq_iff
+      first second).mp hcomp
 
 /-- Every component of a full one-layer C-molecule has a realizing
 component molecule at the canonical predicate. -/
