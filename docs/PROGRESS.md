@@ -2362,3 +2362,18 @@ and thereby construct
   reconstruction family are the remaining steps.
 - The blueprint registry has 4,856 declarations and the axiom registry has
   2,706 declarations.  `lake build Boltzmann` completes in 9,019 jobs.
+
+## 2026-08-08 - The conditional canonical reconstruction family
+
+- Bundled the per-cluster clause hypotheses of the conditional canonical
+  reconstruction into one named boundary and assembled the canonical
+  reconstruction family: under the bundled clauses, the bottom-end
+  transport, and the two ambient-label conditions, every exact cluster of
+  a one-layer molecule is reconstructed simultaneously over the shared
+  all-O-deleted target, with the shared-deletion clause holding by
+  construction, and reconstructibility of every exact cluster follows.
+  The family inhabits exactly the interface consumed by the
+  equation-(5.10) carrier boundary's cluster field; the ambient and
+  joined-pair fields of the carrier boundary are the remaining assembly.
+- The blueprint registry has 4,864 declarations and the axiom registry has
+  2,714 declarations.  `lake build Boltzmann` completes in 9,020 jobs.
