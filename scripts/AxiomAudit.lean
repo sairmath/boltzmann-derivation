@@ -2799,3 +2799,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition57AllODeletion_belongs_map_iff
 #print axioms Boltzmann.HardSphere.definition57ExactClusterTargetEdgeSegmentEquiv
 #print axioms Boltzmann.HardSphere.definition57ExactClusterReconstructionDeletedEdgeEquiv
+#print axioms Boltzmann.HardSphere.definition57ExactClusterSourceDeletedEdgeTargetEquiv
+#print axioms Boltzmann.HardSphere.definition57ExactClusterSourceDeletedEdgeTargetEquiv_map

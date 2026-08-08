@@ -2308,3 +2308,16 @@ and thereby construct
   the final structure assembly remain.
 - The blueprint registry has 4,848 declarations and the axiom registry has
   2,698 declarations.  `lake build Boltzmann` completes in 9,015 jobs.
+
+## 2026-08-08 - Source-to-target deleted-edge transport
+
+- Assembled the interface's source-to-target deleted-edge equivalence from
+  the chain segment transport and the singleton-segment collapse of the
+  C-molecule target, and proved its representative clause: any two members
+  of a transported segment coincide on the C-molecule target, so the
+  canonically chosen representative is the chain image of the source
+  representative.  No boundary is consumed.  The three incidence clauses,
+  the two source-target coherence laws, and the final structure assembly
+  remain.
+- The blueprint registry has 4,850 declarations and the axiom registry has
+  2,700 declarations.  `lake build Boltzmann` completes in 9,016 jobs.
