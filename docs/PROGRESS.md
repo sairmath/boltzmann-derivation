@@ -1877,3 +1877,32 @@ and thereby construct
   edges, and declaration, axiom, English-documentation, documentation-link,
   generated-import, and whitespace checks pass.  The axiom audit uses only
   `Classical.choice`, `Quot.sound`, and `propext`.
+
+## 2026-08-08 - Removal of the raw-index chart-compatibility path
+
+- Deleted the superseded raw-index physical chart-compatibility family and
+  every consumer, so exactly one Lean realization of the physical
+  equation-(5.32) class term remains: the chart-conjugated path.  Removed
+  modules: the chart-family criterion, the Definition-5.11 tail-residual
+  equation-(5.32) consumer, the non-charted physical equation-(5.34)
+  descent, the compatible-covariance lemmas, and the classwise domination
+  file for the signed surrogate.  The physical raw-term module keeps the
+  integrable families, raw terms, and normalization lemmas consumed by the
+  active raw-term bridges; its compat definitions, compat-conditional
+  invariance theorems, and non-charted class terms are removed.  The signed
+  exact-error post-`L1` orbit sub-path was excised from the orbit endpoint
+  module; the regular charted endpoint and the actual-error path are
+  untouched.
+- No surviving module referenced any removed declaration, verified by a
+  repo-wide search over all removed names before deletion; the
+  Proposition-5.12 endpoint chain was already compatibility-free, so no
+  mathematical content of the active conditional theorem changed.  Sixty-three
+  entries were removed from each audit registry, and the paper-to-Lean map
+  rows now point only at the charted realization.
+- The deterministic umbrella has 338 imports, the blueprint registry has
+  4,713 declarations, and the axiom registry has 2,563 declarations.
+  `lake build Boltzmann` completes in 8,994 jobs.  The trust scan covers
+  339 Lean files, the layer audit covers 338 modules and 632 internal
+  edges, and declaration, axiom, English-documentation, documentation-link,
+  generated-import, and whitespace checks pass.  The axiom audit uses only
+  `Classical.choice`, `Quot.sound`, and `propext`.
