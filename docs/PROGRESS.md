@@ -2279,3 +2279,17 @@ and thereby construct
   source-quotient equivalence of the canonical cluster reconstruction.
 - The blueprint registry has 4,842 declarations and the axiom registry has
   2,692 declarations.  `lake build Boltzmann` completes in 9,013 jobs.
+
+## 2026-08-08 - The source-quotient C-atom equivalence
+
+- Assembled the interface's C-atom equivalence for the canonical cluster
+  reconstruction: the reconstructed carrier and the O-deleted target are
+  C-molecules, so their C-atoms are their atoms; the target-side atom
+  equivalence composes with the membership conversion between
+  target-cluster atoms and exact-cluster C-atoms, and with the chain
+  membership transport, into an equivalence between the reconstructed
+  carrier's C-atoms and the molecule's exact-cluster C-atoms.  No boundary
+  is consumed.  The deleted-edge equivalence and the incidence clauses are
+  the remaining source-quotient pieces.
+- The blueprint registry has 4,844 declarations and the axiom registry has
+  2,694 declarations.  `lake build Boltzmann` completes in 9,014 jobs.
