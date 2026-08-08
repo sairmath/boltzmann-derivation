@@ -1975,3 +1975,22 @@ and thereby construct
 - The deterministic umbrella has 342 imports, the blueprint registry has
   4,754 declarations, and the axiom registry has 2,604 declarations.
   `lake build Boltzmann` completes in 8,998 jobs.
+
+## 2026-08-08 - Almost-everywhere quantifiers for equation (4.9) and Lemma 5.6
+
+- Corrected the statement strength of the equation-(4.9) interface: its O/E
+  comparison conjunct is now almost-everywhere equality of the transported
+  densities, matching what the paper can supply, since Proposition 4.5(1)
+  defines the E-dynamics only up to a Lebesgue null set and the statistical
+  hard-sphere evolution provides the original-flow density only as an
+  almost-everywhere representative.  The E-semigroup iteration conjunct
+  between the concrete total fiber-sum operators is unchanged, and an
+  everywhere-to-almost-everywhere constructor is provided.  The interface
+  had no consumers, so no downstream statement changed.
+- Added the paper-strength almost-everywhere form of the Lemma-5.6
+  full-to-component flow factorization next to the pointwise claim, with
+  the implication from the pointwise form.  The pointwise claim's
+  docstring now discloses that it exceeds the paper's proof and why the
+  downstream equation-(5.7) fiber-sum algebra currently consumes it.
+- The blueprint registry has 4,757 declarations and the axiom registry has
+  2,607 declarations.  `lake build Boltzmann` completes in 8,998 jobs.

@@ -770,12 +770,19 @@ def definition48ExtendedPositiveTransportAt
 /-- Equation (4.9), with `W_N(t_fin) = S_N(t_fin) W_(0,N)` represented by
 `originalEvolvedSectorDensity` from the statistical hard-sphere evolution.
 
-The first conjunct is the O/E comparison on the supported initial law.  The
-second is the E-semigroup iteration.  Both remain explicit propositions;
-this definition does not assert Proposition 4.5(2)-(3).  Deriving it from
-the existing real-valued Proposition-4.5 specifications additionally needs
-the positive/signed fiber-sum compatibility isolated below; no such bridge
-is silently assumed here. -/
+The first conjunct is the O/E comparison on the supported initial law.  It
+is stated almost everywhere: Proposition 4.5(1) defines the E-dynamics only
+up to a Lebesgue null set of initial configurations, and the statistical
+hard-sphere evolution supplies `originalEvolvedSectorDensity` only as an
+almost-everywhere representative, so the paper's derivation of (4.9) from
+Proposition 4.5(2) cannot give more than almost-everywhere equality of the
+transported densities.  The second conjunct is the E-semigroup iteration
+between the concrete total fiber-sum operators of this formalization.  Both
+remain explicit propositions; this definition does not assert
+Proposition 4.5(2)-(3).  Deriving it from the existing real-valued
+Proposition-4.5 specifications additionally needs the positive/signed
+fiber-sum compatibility isolated below; no such bridge is silently assumed
+here. -/
 def Definition48Equation49
     {d N : ℕ} {parameters : Definition48Parameters} {originalBound : ℝ}
     (dynamics : Definition48SectorDynamics d N parameters)
@@ -783,13 +790,34 @@ def Definition48Equation49
       d N parameters.epsilon originalBound)
     (initial : Definition48InitialSectorDensity d N) : Prop :=
   Statistical.originalEvolvedSectorDensity original parameters.finalTime
-        initial.positive =
+        initial.positive =ᵐ[volume]
       definition48ExtendedPositiveTransportAt dynamics parameters.finalTime
         initial.positive ∧
     definition48ExtendedPositiveTransportAt dynamics parameters.finalTime
         initial.positive =
       definition48IterateOperator dynamics.extendedPositiveTransport
         parameters.L initial.positive
+
+/-- Everywhere equality of the transported densities is strictly stronger
+than the almost-everywhere comparison that equation (4.9) requires. -/
+theorem definition48Equation49_of_eq
+    {d N : ℕ} {parameters : Definition48Parameters} {originalBound : ℝ}
+    {dynamics : Definition48SectorDynamics d N parameters}
+    {original : OriginalHardSphereFlowCertificate
+      d N parameters.epsilon originalBound}
+    {initial : Definition48InitialSectorDensity d N}
+    (hcompare :
+      Statistical.originalEvolvedSectorDensity original parameters.finalTime
+          initial.positive =
+        definition48ExtendedPositiveTransportAt dynamics
+          parameters.finalTime initial.positive)
+    (hiterate :
+      definition48ExtendedPositiveTransportAt dynamics parameters.finalTime
+          initial.positive =
+        definition48IterateOperator dynamics.extendedPositiveTransport
+          parameters.L initial.positive) :
+    Definition48Equation49 dynamics original initial :=
+  ⟨Filter.EventuallyEq.of_eq hcompare, hiterate⟩
 
 /-- The raw telescoping remainder in the first equality of (4.13). -/
 def definition48TelescopingRemainder
