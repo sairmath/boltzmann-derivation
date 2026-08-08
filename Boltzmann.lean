@@ -286,6 +286,7 @@ import Boltzmann.Molecule.CMoleculeReduction
 import Boltzmann.Molecule.Classification
 import Boltzmann.Molecule.Clusters
 import Boltzmann.Molecule.ComponentRestriction
+import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 import Boltzmann.Molecule.ComponentRestrictionConstruction
 import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 import Boltzmann.Molecule.ComponentRestrictionLinePathWellFormed
