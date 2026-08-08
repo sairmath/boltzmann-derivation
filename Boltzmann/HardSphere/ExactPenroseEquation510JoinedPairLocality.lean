@@ -159,11 +159,8 @@ theorem definition57ExactJoinedPairInteractionEvent_dependsOnly_ambient
             (Definition51SubsetLabel molecules.unionParticleSet)))
         (firstReduction : ReductionPackage firstMolecule firstGamma)
         (secondReduction : ReductionPackage secondMolecule secondGamma)
-        (absoluteComposedTrajectory : RawTrajectory d
-          (Fintype.card
-            (Definition51SubsetLabel molecules.unionParticleSet)))
-        (absoluteComposedAdmissible :
-          AdmissibleTrajectory epsilon absoluteComposedTrajectory) : Prop :=
+        (composedAdmissible :
+          AdmissibleTrajectory epsilon composedGamma) : Prop :=
       let firstPiece :=
         (firstReduction.fst.segmentPieceEquiv
           (molecules.first.data.incidence.maximalOvSegmentOf
@@ -183,10 +180,9 @@ theorem definition57ExactJoinedPairInteractionEvent_dependsOnly_ambient
       let governingValue := fun elapsed : ℝ≥0 ↦
         definition43GoverningProperty truncated.reading
           ((truncated.truncationContext molecules.unionParticleSet).toDefinition43TruncationContext)
-          (definition53AbsoluteTime ell tau elapsed)
-          (admissibleHistoryOfTrajectory absoluteComposedTrajectory
-            absoluteComposedAdmissible
-            (definition53AbsoluteTime ell tau elapsed))
+          elapsed
+          (admissibleHistoryOfTrajectory composedGamma
+            composedAdmissible elapsed)
           (molecules.edgeParticlePair
             (boundary.joinedPair pair).firstEdge
             (boundary.joinedPair pair).secondEdge)
@@ -202,18 +198,10 @@ theorem definition57ExactJoinedPairInteractionEvent_dependsOnly_ambient
       PSigma fun firstReduction : ReductionPackage firstMolecule firstGamma ↦
         PSigma fun secondReduction :
             ReductionPackage secondMolecule secondGamma ↦
-          PSigma fun absoluteComposedTrajectory : RawTrajectory d
-              (Fintype.card
-                (Definition51SubsetLabel molecules.unionParticleSet)) ↦
-            PSigma fun absoluteComposedAdmissible :
-                AdmissibleTrajectory epsilon absoluteComposedTrajectory ↦
-              ((∀ elapsed : ℝ≥0, elapsed ∈ Set.Icc 0 tau →
-                  absoluteComposedTrajectory
-                      (definition53AbsoluteTime ell tau elapsed) =
-                    composedGamma elapsed) ∧
-                ExactEdgeInteraction firstGamma secondGamma composedGamma
-                  firstReduction secondReduction absoluteComposedTrajectory
-                    absoluteComposedAdmissible)
+          PSigma fun composedAdmissible :
+              AdmissibleTrajectory epsilon composedGamma ↦
+            ExactEdgeInteraction firstGamma secondGamma composedGamma
+              firstReduction secondReduction composedAdmissible
     let sourceFirstPackage : ReductionPackage firstMolecule
         (definition53MoleculePartialTrajectory
           truncated firstMolecule source) :=
@@ -226,15 +214,12 @@ theorem definition57ExactJoinedPairInteractionEvent_dependsOnly_ambient
       ⟨witness.context.secondReduction.reduction,
         witness.context.secondReduction.particleLines,
         witness.context.secondReduction.noUnexpectedPrecollisions⟩
-    have sourceAgreement : ∀ elapsed : ℝ≥0,
-        elapsed ∈ Set.Icc 0 tau →
-        witness.context.absoluteComposedTrajectory
-            (definition53AbsoluteTime ell tau elapsed) =
-          definition53ComposedUnionTrajectory
-            truncated molecules source elapsed := by
-      intro elapsed helapsed
+    have sourceComposedAdmissible :
+        AdmissibleTrajectory epsilon
+          (definition53ComposedUnionTrajectory
+            truncated molecules source) := by
       simpa [molecules, firstMolecule, secondMolecule] using
-        witness.context.agreesWithElapsedComposition elapsed helapsed
+        witness.context.composedAdmissible
     have sourceExactInteraction :
         ExactEdgeInteraction
           (definition53MoleculePartialTrajectory
@@ -243,8 +228,7 @@ theorem definition57ExactJoinedPairInteractionEvent_dependsOnly_ambient
             truncated secondMolecule source)
           (definition53ComposedUnionTrajectory truncated molecules source)
           sourceFirstPackage sourceSecondPackage
-          witness.context.absoluteComposedTrajectory
-          witness.context.absoluteComposedAdmissible := by
+          sourceComposedAdmissible := by
       change Definition53EdgeInteraction
         witness.context.toDefinition53InteractionContext
         (boundary.joinedPair pair).firstEdge
@@ -257,9 +241,7 @@ theorem definition57ExactJoinedPairInteractionEvent_dependsOnly_ambient
           truncated secondMolecule source)
         (definition53ComposedUnionTrajectory truncated molecules source) :=
       ⟨sourceFirstPackage, sourceSecondPackage,
-        witness.context.absoluteComposedTrajectory,
-        witness.context.absoluteComposedAdmissible,
-        sourceAgreement, sourceExactInteraction⟩
+        sourceComposedAdmissible, sourceExactInteraction⟩
     let firstTransportedPackage : InteractionPackage
         (definition53MoleculePartialTrajectory
           truncated firstMolecule target)
@@ -283,8 +265,7 @@ theorem definition57ExactJoinedPairInteractionEvent_dependsOnly_ambient
       composedTrajectory ▸ secondTransportedPackage
     let targetFirstPackage := targetPackage.fst
     let targetSecondPackage := targetPackage.snd.fst
-    let targetAbsoluteTrajectory := targetPackage.snd.snd.fst
-    let targetAbsoluteAdmissible := targetPackage.snd.snd.snd.fst
+    let targetComposedAdmissible := targetPackage.snd.snd.fst
     let targetFirstReduction :
         Definition53MoleculeReductionWitness truncated firstMolecule target := {
       reduction := targetFirstPackage.fst
@@ -300,15 +281,13 @@ theorem definition57ExactJoinedPairInteractionEvent_dependsOnly_ambient
       particleSets_disjoint := witness.context.particleSets_disjoint
       firstReduction := targetFirstReduction
       secondReduction := targetSecondReduction
-      absoluteComposedTrajectory := targetAbsoluteTrajectory
-      absoluteComposedAdmissible := targetAbsoluteAdmissible
-      agreesWithElapsedComposition := by
-        intro elapsed helapsed
-        exact targetPackage.snd.snd.snd.snd.1 elapsed helapsed }
+      composedAdmissible := by
+        simpa [molecules, firstMolecule, secondMolecule] using
+          targetComposedAdmissible }
     refine ⟨{
       context := targetContext
       interaction := ?_ }⟩
-    have targetInteraction := targetPackage.snd.snd.snd.snd.2
+    have targetInteraction := targetPackage.snd.snd.snd
     change Definition53EdgeInteraction
       targetContext.toDefinition53InteractionContext
       (boundary.joinedPair pair).firstEdge

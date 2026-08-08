@@ -1102,10 +1102,11 @@ theorem lemma55_equation54
 
 /-! ## Lemma 5.5(3): equation (5.5) -/
 
-/-- The absolute composed trajectory data needed to construct the exact
+/-- The admissibility datum needed to construct the exact
 Definition-5.3(3) context for a fixed disjoint pair.  The two reduction
 witnesses are supplied separately by membership in the intersection of the
-two molecule-indicator supports. -/
+two molecule-indicator supports.  No free trajectory is carried: the paper's
+`gamma` is the canonical composed window trajectory itself. -/
 structure Definition55ComposedHistoryRealization
     {d N ell : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
     {rule : Definition51ModifiedEvolutionRule d N epsilon}
@@ -1113,16 +1114,9 @@ structure Definition55ComposedHistoryRealization
       d N epsilon tau Lambda Gamma rule)
     (molecules : Definition53DisjointMoleculePair N ell)
     (z0 : Definition51FullConfiguration d N) where
-  absoluteComposedTrajectory : RawTrajectory d
-    (Fintype.card
-      (Definition51SubsetLabel molecules.unionParticleSet))
-  absoluteComposedAdmissible :
-    AdmissibleTrajectory epsilon absoluteComposedTrajectory
-  agreesWithElapsedComposition : ∀ elapsed : ℝ≥0,
-    elapsed ∈ Set.Icc 0 tau →
-      absoluteComposedTrajectory
-          (definition53AbsoluteTime ell tau elapsed) =
-        definition53ComposedUnionTrajectory truncated molecules z0 elapsed
+  composedAdmissible :
+    AdmissibleTrajectory epsilon
+      (definition53ComposedUnionTrajectory truncated molecules z0)
 
 namespace Definition55ComposedHistoryRealization
 
@@ -1147,9 +1141,7 @@ noncomputable def toInteractionContext
   initialConfiguration := z0
   firstReduction := Classical.choice firstEvent
   secondReduction := Classical.choice secondEvent
-  absoluteComposedTrajectory := history.absoluteComposedTrajectory
-  absoluteComposedAdmissible := history.absoluteComposedAdmissible
-  agreesWithElapsedComposition := history.agreesWithElapsedComposition
+  composedAdmissible := history.composedAdmissible
 
 end Definition55ComposedHistoryRealization
 

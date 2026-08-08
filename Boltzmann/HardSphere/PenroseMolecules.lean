@@ -400,19 +400,11 @@ structure Definition57FixedInteractionContext
   particleSets_disjoint : Disjoint first.particleSet second.particleSet
   firstReduction : Definition53MoleculeReductionWitness truncated first z0
   secondReduction : Definition53MoleculeReductionWitness truncated second z0
-  absoluteComposedTrajectory : RawTrajectory d
-    (Fintype.card (Definition51SubsetLabel
-      (definition57DisjointMoleculePair first second
-        particleSets_disjoint).unionParticleSet))
-  absoluteComposedAdmissible :
-    AdmissibleTrajectory epsilon absoluteComposedTrajectory
-  agreesWithElapsedComposition : ∀ elapsed : ℝ≥0,
-    elapsed ∈ Set.Icc 0 tau →
-      absoluteComposedTrajectory
-          (definition53AbsoluteTime ell tau elapsed) =
-        definition53ComposedUnionTrajectory truncated
-          (definition57DisjointMoleculePair first second
-            particleSets_disjoint) z0 elapsed
+  composedAdmissible :
+    AdmissibleTrajectory epsilon
+      (definition53ComposedUnionTrajectory truncated
+        (definition57DisjointMoleculePair first second
+          particleSets_disjoint) z0)
 
 namespace Definition57FixedInteractionContext
 
@@ -432,9 +424,7 @@ def toDefinition53InteractionContext
   initialConfiguration := z0
   firstReduction := context.firstReduction
   secondReduction := context.secondReduction
-  absoluteComposedTrajectory := context.absoluteComposedTrajectory
-  absoluteComposedAdmissible := context.absoluteComposedAdmissible
-  agreesWithElapsedComposition := context.agreesWithElapsedComposition
+  composedAdmissible := context.composedAdmissible
 
 end Definition57FixedInteractionContext
 
