@@ -2108,3 +2108,20 @@ and thereby construct
 - The deterministic umbrella has 347 imports, the blueprint registry has
   4,782 declarations, and the axiom registry has 2,632 declarations.
   `lake build Boltzmann` completes in 9,003 jobs.
+
+## 2026-08-08 - Canonical component molecule and predicate inhabitant
+
+- Assembled the canonical component molecule: the canonical restriction of
+  a full one-layer C-molecule to one connected component is a one-layer
+  C-molecule, with atom kinds transported along the canonical naming, the
+  layer bounds unchanged, and the physical labels of the component's lines
+  supplying the particle set and its label equivalence.
+- Proved that the canonical component molecule realizes the canonical
+  component-realization predicate through the canonical restriction
+  realization, so every ambient component has a concrete realizing
+  molecule.  This is the first complete inhabitant of the Lemma-5.5
+  component-realization layer; enumerating the components of one ambient
+  molecule into a concrete indexed family is the next step.
+- The deterministic umbrella has 348 imports, the blueprint registry has
+  4,787 declarations, and the axiom registry has 2,637 declarations.
+  `lake build Boltzmann` completes in 9,004 jobs.
