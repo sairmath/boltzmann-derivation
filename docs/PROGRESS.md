@@ -2060,3 +2060,22 @@ and thereby construct
 - The deterministic umbrella has 344 imports, the blueprint registry has
   4,773 declarations, and the axiom registry has 2,623 declarations.
   `lake build Boltzmann` completes in 9,000 jobs.
+
+## 2026-08-08 - Canonical component realization for Lemma 5.5
+
+- Supplied the canonical concrete instantiation of the previously abstract
+  component-realization predicate of the Lemma-5.5 component families: a
+  child molecule realizes an ambient connected component exactly when a
+  component-restriction realization of the ambient carrier onto the child
+  carrier exists for that single component, with matching physical particle
+  labels along the restriction line equivalence.  The identical canonical
+  instance is provided for the subset-local refinement.
+- Proved that any child realizing the canonical predicate has exactly the
+  ambient labels of the component's lines as its particle set, so an
+  indexed family instantiated at this predicate carries the ambient
+  component partition and can no longer enumerate unrelated molecules.
+  Instantiating the existing family consumers at the canonical predicate
+  is the remaining integration step.
+- The deterministic umbrella has 345 imports, the blueprint registry has
+  4,777 declarations, and the axiom registry has 2,627 declarations.
+  `lake build Boltzmann` completes in 9,001 jobs.
