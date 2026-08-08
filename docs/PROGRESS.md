@@ -2094,3 +2094,17 @@ and thereby construct
 - The deterministic umbrella has 346 imports, the blueprint registry has
   4,780 declarations, and the axiom registry has 2,630 declarations.
   `lake build Boltzmann` completes in 9,002 jobs.
+
+## 2026-08-08 - Canonical restriction realization inhabitant
+
+- Proved that the canonically named component restriction of a well-formed
+  molecule is a genuine component-restriction realization of its source:
+  the carrier equivalences are the canonical namings, and every transport
+  law of the realization interface is one of the proved naming lemmas,
+  with the layer laws closing by the naming inverses.  This inhabits the
+  previously interface-only realizability relation and is the keystone for
+  assembling canonical component molecules and discharging the canonical
+  component-realization predicate of the Lemma-5.5 families.
+- The deterministic umbrella has 347 imports, the blueprint registry has
+  4,782 declarations, and the axiom registry has 2,632 declarations.
+  `lake build Boltzmann` completes in 9,003 jobs.
