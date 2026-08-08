@@ -2791,3 +2791,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition57ExactClusterSourceLineBridge
 #print axioms Boltzmann.HardSphere.definition57ExactClusterReconstructionLineEquiv
 #print axioms Boltzmann.HardSphere.definition57ExactClusterReconstruction_label_eq
+#print axioms Boltzmann.HardSphere.definition57CanonicalJunkLineLabeling
+#print axioms Boltzmann.HardSphere.definition57AllODeletion_mem_exactClusterCAtoms_map_iff
