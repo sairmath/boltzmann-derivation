@@ -2202,3 +2202,17 @@ and thereby construct
 - The deterministic umbrella has 352 imports, the blueprint registry has
   4,811 declarations, and the axiom registry has 2,661 declarations.
   `lake build Boltzmann` completes in 9,008 jobs.
+
+## 2026-08-08 - Target-side equivalences of the canonical reconstruction
+
+- Composed the canonical restriction namings with the carrier bridges into
+  all seven target-side equivalences demanded by the equation-(5.10)
+  reconstruction interface — atoms, edges, ports, lines, bottom ends, top
+  ends, and internal initial links — each preserving the underlying
+  identity, and proved the first batch of commuting laws: atom kinds, edge
+  forms, port sides, port-to-edge incidence, and layer bounds.  The
+  remaining commuting laws and the source-quotient equivalences are the
+  later stages.
+- The deterministic umbrella has 353 imports, the blueprint registry has
+  4,823 declarations, and the axiom registry has 2,673 declarations.
+  `lake build Boltzmann` completes in 9,009 jobs.
