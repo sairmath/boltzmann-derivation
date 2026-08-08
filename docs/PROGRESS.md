@@ -2039,3 +2039,24 @@ and thereby construct
   edge time windows.
 - `lake build Boltzmann` completes in 8,999 jobs; registries are unchanged
   because the replaced structure fields were not individually registered.
+
+## 2026-08-08 - Uniform family wired into the factorized realization
+
+- Wired the uniform certified equation-(5.10) factor family into the
+  factorized carrier-exact equation-(5.29) realization: the realization's
+  truncated factors are now supplied by the uniform family, and through
+  each molecule's carrier chart the truncated multiplier is proved equal to
+  the certified equation-(5.10) indicator, so the factorized presentation
+  carries the genuine Definition-5.3 semantics rather than an arbitrary
+  multiplier.  Factorized naturality, and hence equation (5.15) for the
+  assembled artificial Penrose operator, are derived from the chart-free
+  ambient coherence boundary, flow-map conjugacy of the associated
+  transports, and naturality of the supplied `AL'(F)` family.
+- After this wiring the open equation-(5.29) inputs are exactly: the
+  per-molecule equation-(5.10) carrier boundaries, their ambient
+  coherence, a global `AL'(F)` factor family with its naturality, and the
+  per-molecule associated transport realizations with flow-map conjugacy.
+  No inhabitant of any of these is asserted.
+- The deterministic umbrella has 344 imports, the blueprint registry has
+  4,773 declarations, and the axiom registry has 2,623 declarations.
+  `lake build Boltzmann` completes in 9,000 jobs.
