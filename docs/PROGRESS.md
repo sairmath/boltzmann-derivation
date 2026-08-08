@@ -1943,3 +1943,17 @@ and thereby construct
 - The deterministic umbrella has 340 imports, the blueprint registry has
   4,735 declarations, and the axiom registry has 2,585 declarations.
   `lake build Boltzmann` completes in 8,996 jobs.
+
+## 2026-08-08 - Cluster-owned post-deletion edge transport
+
+- Proved that cluster ownership of a post-deletion C-skeleton edge
+  transports along every raw incidence isomorphism, and assembled the
+  equivalence of cluster-owned edges as a dependent-pair transport over the
+  existing deleted-cluster and C-skeleton edge equivalences, commuting with
+  the cluster-owned edge of a raw edge.  No boundary is introduced.  This
+  is the first half of the joined cluster-edge pair transport of the
+  uniform equation-(5.10) family; the layer O-atom transport and the
+  naturality of the O-atom bottom-branch edge pair remain open.
+- The deterministic umbrella has 341 imports, the blueprint registry has
+  4,743 declarations, and the axiom registry has 2,593 declarations.
+  `lake build Boltzmann` completes in 8,997 jobs.
