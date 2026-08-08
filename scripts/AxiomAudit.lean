@@ -2750,3 +2750,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition57ExactClusterReconstructionData_wellFormed
 #print axioms Boltzmann.HardSphere.definition57ExactClusterReconstructionData_isCMolecule
 #print axioms Boltzmann.HardSphere.definition57ExactClusterReconstructionData_realization
+#print axioms Boltzmann.Molecule.AllODeletion.bounds_eq
+#print axioms Boltzmann.HardSphere.definition57ExactClusterSourceLine
+#print axioms Boltzmann.HardSphere.definition57ExactClusterSourceLine_injective
+#print axioms Boltzmann.HardSphere.definition57ExactClusterReconstructionMolecule
