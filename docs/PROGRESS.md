@@ -1906,3 +1906,24 @@ and thereby construct
   edges, and declaration, axiom, English-documentation, documentation-link,
   generated-import, and whitespace checks pass.  The axiom audit uses only
   `Classical.choice`, `Quot.sound`, and `propext`.
+
+## 2026-08-08 - Uniform certified equation-(5.10) factor family
+
+- Lifted the single-molecule certified equation-(5.10) factor slice to a
+  factor family over every one-layer molecule, in exactly the shape
+  consumed by the factorized equation-(5.15) machinery.  The only input is
+  one certified equation-(5.10) carrier boundary per molecule, introduced
+  as the explicit uniform boundary type; its per-molecule inhabitants
+  (cluster reconstruction, ambient realization, and joined-pair carrier
+  data for every molecule) remain the open construction, and the bare
+  family asserts no cross-molecule coherence, no factorwise naturality,
+  and no equation-(5.15) consequence.
+- Proved molecule-pointwise: the three literal finite equation-(5.10)
+  carriers, ambient locality of every factor, the product identity with
+  the certified truncated indicator, exact recovery of ambient factor and
+  multiplier values through each molecule's normalized carrier chart, and
+  definitional agreement of the slice at a retained equation-(5.29)
+  boundary with the existing retained factor family.
+- The deterministic umbrella has 339 imports, the blueprint registry has
+  4,727 declarations, and the axiom registry has 2,577 declarations.
+  `lake build Boltzmann` completes in 8,995 jobs.
