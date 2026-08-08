@@ -1,0 +1,1315 @@
+# Fable 5 handoff: Boltzmann formalization
+
+Snapshot date: 2026-08-06  
+Repository: `/Users/alan/Documents/lean/Boltzmann/boltzmann`  
+Branch: `main`  
+Last committed checkpoint: `8c0f05f Formalize grand-canonical and collision operator definitions`
+
+## 1. Project identity and final objective
+
+This is an independent Lean 4 formalization of Yu Deng, Zaher Hani, and
+Xiao Ma, *Long time derivation of the Boltzmann equation from hard sphere
+dynamics*.
+
+- Locked source: arXiv:2408.07818v3, 192 pages.
+- Local PDF: `../paper/2408.07818v3.pdf`.
+- PDF SHA-256:
+  `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+- Final target: the paper's Theorem 1, in particular the original uniform
+  `L1` estimate (1.18), with the printed quantifier dependencies,
+  Boltzmann--Grad scaling, particle-number range, and normalizations.
+- Lean and mathlib: 4.32.1.
+
+Anderson4D is only an engineering-workflow reference. This package has its
+own Lake project, namespace, mathematical architecture, blueprint, source
+map, and trust audit, and it does not import Anderson4D.
+
+The authoritative scope and fidelity requirements are in `../PLAN.md`.
+Every source-facing statement must preserve the printed domains,
+quantifier order, normalizations, indicators, signs, finite carriers, and
+almost-everywhere qualifications. A compiling abstract proposition is not
+accepted as the paper theorem unless the representation bridge has also
+been proved.
+
+## 2. Trust model
+
+The library deliberately contains no project `axiom`, `sorry`, `unsafe`,
+`partial`, or native-decision shortcut. Results imported by the paper,
+notably Alexander's hard-sphere regularity input and the
+Burago--Ferleger--Kononenko collision-count input, are represented as
+ordinary explicit hypotheses until separately formalized.
+
+Three different statuses must not be conflated:
+
+1. **Encoded definition/specification**: Lean checks the type and internal
+   consistency, but no inhabitant or proof of the source claim is asserted.
+2. **Conditional theorem**: Lean proves the conclusion from named analytic,
+   dynamical, reconstruction, convergence, or external-input hypotheses.
+3. **Closed theorem**: Lean proves the source-facing conclusion without an
+   unresolved paper-internal premise, except for explicitly accepted
+   external results.
+
+Several current files intentionally use structures named `Claim`,
+`Boundary`, `Realization`, `Specification`, or `Input`. These make missing
+mathematics visible; their mere existence is not a proof that the paper's
+object exists.
+
+## 3. Current repository snapshot
+
+- The generated umbrella imports 242 project modules, and the trust scan covers
+  243 Lean files including the umbrella.
+- The current worktree is intentionally dirty and contains the active
+  formalization, including generated integration changes. Do not reset or
+  clean it.
+- A fresh `lake build Boltzmann` succeeds with 8,898 jobs.
+- `python3 scripts/check_trust.py` passes on all 243 Lean files.
+- `python3 scripts/check_layers.py` passes on 242 modules and 439 internal
+  import edges.
+- `python3 scripts/check_axioms.py` passes for all 1,161 declarations currently
+  listed in `scripts/AxiomAudit.lean`; only `Classical.choice`, `Quot.sound`,
+  and `propext` occur. The current Section 5 theorems are included.
+- The umbrella-import, English-only documentation, documentation-link,
+  declaration-existence, and whitespace checks pass. The English scan covers
+  15 documents, the link scan covers 15 documents and 10 local links, and the
+  blueprint declaration check resolves 3,311 indexed declarations.
+- `scripts/verify.sh` passes its build and semantic/audit gates through step
+  9. Step 10 reports that `Boltzmann.lean` and `blueprint/lean_decls` differ
+  from Git `HEAD`, as expected for the intended uncommitted generated
+  integration changes. This is a clean-baseline worktree check, not a Lean
+  compilation, trust, axiom, or semantic failure.
+
+## 4. Implemented mathematical layers
+
+### 4.1 Hard-sphere and measure foundations
+
+The project has exact finite-dimensional phase spaces, labeled
+configurations, the non-overlap domain, product Lebesgue measure conventions,
+the collision map, and fixed-normal measure preservation. It proves the
+collision algebra used by the paper: momentum and kinetic-energy
+conservation, incoming/outgoing sign reversal, involutivity, symmetry,
+continuity, measurability, pushforward invariance, and integral
+change-of-variables statements.
+
+The trajectory layer separates incoming left-continuous velocities from
+outgoing right limits, collisions from overlaps, discreteness from finite
+collision counts, and ordinary from modified dynamics. Original-flow
+existence/uniqueness and collision-count results retain their external-input
+boundaries rather than being installed as axioms.
+
+Primary files:
+
+- `Boltzmann/Basic/PhaseSpace.lean`
+- `Boltzmann/Basic/Measure.lean`
+- `Boltzmann/HardSphere/Collision.lean`
+- `Boltzmann/HardSphere/CollisionMeasure.lean`
+- `Boltzmann/HardSphere/Trajectory.lean`
+- `Boltzmann/HardSphere/OriginalFlow.lean`
+- `Boltzmann/HardSphere/CollisionQuotient.lean`
+
+### 4.2 Grand-canonical and kinetic definitions
+
+Equations (1.6)--(1.11) are represented with the vacuum sector, activity,
+the external `1/N!` sector coefficient, non-overlap restriction, original
+flow pushforward, and the exact rescaled factorial correlation. The initial
+and evolved total masses are proved under the stated regular-flow data.
+
+Equations (1.13)--(1.14) use the full unit sphere, unnormalized surface
+measure, positive-part collision kernel, and separate gain/loss integrals,
+with no silent `1/2` or diameter factor. Equation (1.15) still has an
+explicit ball-versus-cube localization ambiguity and is not frozen.
+
+Primary files:
+
+- `Boltzmann/Statistical/GrandCanonical.lean`
+- `Boltzmann/Statistical/HardSphereEvolution.lean`
+- `Boltzmann/Statistical/Correlation.lean`
+- `Boltzmann/Kinetic/CollisionOperator.lean`
+
+### 4.3 Molecule combinatorics and associated operators
+
+The finite identity-preserving molecule core represents atoms, ports, edge
+forms, parallel bonds, particle lines, oriented line traversals, maximal
+ov-segments, layers, roots, initial links, parent reachability, clusters,
+recollision ranks, label equivalence, carrier isomorphisms, O-deletion and
+O-creation, submolecules, and topological reductions. Empty ends and empty
+particle lines are retained explicitly.
+
+Definitions 3.18--3.23 and all five Definition 3.20 families have
+source-facing representations. The associated transport and molecule
+integrals keep their time shift, O-atom parity, epsilon powers, initial-link
+factor, coordinate split, and convergence data visible. Proposition 3.25
+and equations (3.14)--(3.20) are encoded as conditional interfaces; this is
+not yet a closed proof of Proposition 3.25.
+
+Important unresolved bridges include:
+
+- full Remark 3.9 existence and uniqueness of C-molecule reductions;
+- the history-locality/outgoing-germ bridge in Definition 3.17;
+- carrier renumbering between associated and ordinary topological
+  reductions;
+- canonical carrier-level O-surgery constructors and relevant existence
+  results;
+- finite enumeration and convergence witnesses used by Proposition 3.25.
+
+Primary directory: `Boltzmann/Molecule/`.
+
+### 4.4 Truncation, correlations, and the current Section 5 layer
+
+Definitions 4.1, 4.3, 4.6, and 4.8 and Propositions 4.5 and 4.7 have explicit
+interfaces. Equations (4.11), (4.13), and (4.16) are proved from named
+comparison, integrability, and summability inputs. Equations (4.9)--(4.18)
+retain the distinction between nonnegative `ENNReal` correlations and signed
+real error series.
+
+The following Section 5 items are present:
+
+- Definition 5.1 and equation (5.1): particle-subset partial dynamics,
+  ambient extension, fiber-sum operators, and disjoint products.
+- Definition 5.3, Footnote 7, and Remark 5.4: truncated molecule events,
+  cross-collision noninteraction, edge noninteraction, and the natural
+  overlap upper bound. Clause (3b) uses existence of a rejected
+  pre-collisional time and does not add a first-time condition.
+- Definition 5.14 and Remark 5.15: root descent through the complete atom
+  set, including the equality case for an empty line.
+- Lemma 5.5, equations (5.2)--(5.6): exact conditional finite and operator
+  identities over duplicate-free unordered component families, with all
+  reduction, almost-everywhere, reconstruction, support, first-event, and
+  summability premises exposed.
+- Lemma 5.6 and equation (5.7): a concrete componentwise flow framework and
+  a proved operator factorization from explicit almost-everywhere,
+  continuation, realization, support, and summability hypotheses.
+- Definition 5.7: exact deleted-cluster, reconstruction, joined-edge, overlap
+  schedule, and representative carriers, including empty clusters. The exact
+  equation-(5.10) product and its `= 1` characterization are proved at an
+  explicit physical geometric boundary whose realization is not yet
+  constructed universally. The signed and unsigned operator algebra,
+  associated-transport bridges, one-O-atom creation carriers, and
+  carrier-exact variable renaming are also present.
+- Proposition 5.10, part 4: an exact rooted and capacity-truncated graph
+  construction instantiated on the base molecule's complete
+  possible-overlap carrier, with both forbidden-set cases, all six page-47
+  clauses, both directions of (5.20), equations (5.21)--(5.24), the exact
+  finite index split underlying (5.27), and graph/component transfer for every
+  supplied creation trace. The conditional physical form of (5.27) now uses
+  full singleton component restrictions, exact transported source edges and
+  line labels, and support-dependent Definition-5.3 contexts to prove both
+  pointwise and multiplication-operator forms. Exact retained/discarded
+  component, cluster, and particle-line carriers are constructed without a
+  standalone molecule.
+- Proposition 5.10 creation/deletion transport: every supplied trace reverses
+  to an exact all-O deletion back to the fixed base C-molecule. Its deletion
+  sites are exactly the target O-atoms, its full-line equivalence agrees with
+  creation ancestry, and it preserves physical labels. Target-cluster
+  particle counts are exactly the corresponding base-component line counts.
+  Exact C-skeleton bond-multigraph transport also proves the corresponding
+  recollision equality while retaining loops, parallel bonds, and empty
+  carriers.
+- Whole-component extraction foundation: `ComponentRestrictionRealization`
+  gives exact atom, edge, port, full-line, internal-link, layer, endpoint, and
+  traversal transport for a supplied standalone restriction, including
+  atom-free lines. It deliberately asserts neither target existence nor the
+  extra label, component, and cross-initial-link coherence needed to identify
+  the retained/discarded pair in equations (5.25)--(5.28).
+- Definition 3.20 and Definition 5.7 at one layer: a canonical exact-carrier
+  bridge, including the printed no-initial-link condition present only in the
+  Definition-3.20 `T` class and the exact `T^err` creation characterization.
+- Equation (5.29): in the regular selection case, the exact artificial
+  operator, `AL'(F)` noninteraction product, parity sign, support-dependent
+  Definition-5.3 contexts, and common ambient/retained coordinate transport at
+  an explicit retained-molecule extraction boundary.
+- Equation (5.17): exact signed-series reindexing through the equation-
+  (5.25)/(5.26) pair carrier, disjoint regular/error splitting, retained-
+  representative fiber collapse, literal ambient-complement carriers, the
+  physical complementary partial-flow operator, cap-locked finite regular and
+  error expansion boundaries, exact active-subset family/molecule carrier
+  transport, and a conditional retained-only assembly. The global `O_1`
+  consequence keeps majorant-family summability explicit.
+
+Primary files:
+
+- `Boltzmann/HardSphere/PartialDynamics.lean`
+- `Boltzmann/HardSphere/InteractionIndicators.lean`
+- `Boltzmann/HardSphere/TruncatedCorrelation.lean`
+- `Boltzmann/HardSphere/ClusterExpansion.lean`
+- `Boltzmann/HardSphere/PenroseMolecules.lean`
+- `Boltzmann/HardSphere/ExactPenroseClusters.lean`
+- `Boltzmann/HardSphere/ExactPenroseEquation510.lean`
+- `Boltzmann/HardSphere/ExactPenroseEquation527.lean`
+- `Boltzmann/HardSphere/ExactPenroseEquation529.lean`
+- `Boltzmann/HardSphere/ExactPenroseEquation517Series.lean`
+- `Boltzmann/HardSphere/ExactPenroseEquation517RetainedFibers.lean`
+- `Boltzmann/HardSphere/ExactPenroseEquation517PhysicalCarriers.lean`
+- `Boltzmann/HardSphere/ExactPenroseEquation517ComplementExpansionBoundary.lean`
+- `Boltzmann/HardSphere/ExactPenroseEquation517ErrorExpansionBoundary.lean`
+- `Boltzmann/HardSphere/ExactPenroseEquation517ConditionalAssembly.lean`
+- `Boltzmann/HardSphere/ExactPenroseEquation517SubsetLocalEquation56.lean`
+- `Boltzmann/HardSphere/PartialToMoleculeOperatorBridge.lean`
+- `Boltzmann/HardSphere/RootedPenroseEquation528Equation510Bridge.lean`
+- `Boltzmann/HardSphere/RootedPenroseEquation528PrescribedBridge.lean`
+- `Boltzmann/HardSphere/ExactDefinition57Definition320Bridge.lean`
+- `Boltzmann/HardSphere/PenroseOperatorBridge.lean`
+- `Boltzmann/HardSphere/RootedPenroseCreationTrace.lean`
+- `Boltzmann/HardSphere/RootedPenroseCreationClassification.lean`
+- `Boltzmann/HardSphere/RootedPenroseCreationDeletion.lean`
+- `Boltzmann/HardSphere/RootedPenroseCreationClusterCounts.lean`
+- `Boltzmann/HardSphere/RootedPenroseRetainedCarrier.lean`
+- `Boltzmann/HardSphere/RootedPenroseMolecule.lean`
+- `Boltzmann/Combinatorics/RootedTruncatedPenrose.lean`
+- `Boltzmann/Combinatorics/RootedTruncatedPenroseFiber.lean`
+- `Boltzmann/Combinatorics/RootedTruncatedPenroseFiberReverse.lean`
+- `Boltzmann/Combinatorics/RootedTruncatedPenroseReverse.lean`
+- `Boltzmann/Combinatorics/RootedTruncatedPenroseBridge.lean`
+- `Boltzmann/Molecule/DeletedClusters.lean`
+- `Boltzmann/Molecule/DeletedClusterGraph.lean`
+- `Boltzmann/Molecule/DeletedClusterGraphComponents.lean`
+- `Boltzmann/Molecule/ComponentRestriction.lean`
+- `Boltzmann/Molecule/ExactDefinition320.lean`
+- `Boltzmann/Molecule/ExactDefinition320TError.lean`
+- `Boltzmann/Molecule/OCreationDeletedClusters.lean`
+- `Boltzmann/Molecule/OCreationDeletedClusterGraph.lean`
+- `Boltzmann/Molecule/RootDescent.lean`
+
+## 5. Exact active frontier and known correctness risks
+
+### 5.1 Lemma 5.5, equations (5.2)--(5.6)
+
+`ClusterExpansion.lean` now proves all five displayed identities. Equation
+(5.2) uses an explicit unique bounded C-reduction claim and an exact finite
+enumeration. Equations (5.3)--(5.5) preserve the source's almost-everywhere
+and support qualifications and isolate the first-cross-event bridge. Equation
+(5.6) sums over a duplicate-free enumeration of unordered component families
+and applies the concrete component-product dynamics; it introduces no
+ordering factorial or duplicate canonical ordering.
+
+These are conditional source-facing theorems, not unconditional dynamics
+existence results. The unique reduction, standalone component realizations,
+representative support transfer, first-cross-event comparison, and signed
+fiber summability remain explicit premises and should be audited against the
+paper rather than inferred from the theorem names.
+
+### 5.2 Definition 5.7(1) and equation (5.10)
+
+`DeletedClusters.lean` and `DeletedClusterGraph.lean` now provide the exact
+source carrier: raw edges are quotiented by the connectivity that survives
+deletion of every O-atom, and every original O-atom is an auxiliary-graph
+edge between the owners of its two serial branches. This retains isolated
+empty ends, C-free branches, loops, and parallel O-atoms.
+
+`ExactPenroseEquation510.lean` supplies the source-facing replacement. Its
+cluster reconstruction family is indexed by `Definition57ExactCluster`, its
+joined-edge carrier is multiplicity-free, and its certified overlap schedule
+retains literal O-atom identities for physical time ordering. The
+equation-(5.10) product and its `= 1` characterization are exact relative to
+`Definition57ExactEquation510CarrierBoundary`.
+
+The newer equation-(5.10) modules split this certified product into the
+reconstructed-cluster multiplier and the joined-pair/order middle. They prove
+that all reconstructed cluster supports cover the exact ambient support and
+that the complete middle depends only on those retained coordinates. The
+full-reduction schedule implies the paper's literal `1_prec` order, but the
+converse or redundancy of its additional reduction data on the support of the
+other factors is not proved. Thus the current product is exact for the
+certified boundary indicator, not yet unconditionally for the literal printed
+`1_prec` factor.
+
+The remaining distinction is theorem status, not carrier fidelity: the files
+do not construct the geometric reconstruction or dynamics contexts for every
+molecule. Those fields remain an explicit realization boundary, and the open
+literal-order converse must not be mistaken for an unconditional equivalence.
+
+### 5.3 Definition 5.7(2), equations (5.11)--(5.15)
+
+`PenroseOperatorBridge.lean` currently proves:
+
+- the one-layer Definition 3.22 transport duration is exactly `tau`;
+- a concrete real-linear modified-flow transport from universal signed-fiber
+  summability;
+- pointwise equality of the algebraic signed/unsigned operators with the
+  existing associated transport operators.
+
+`ExactPenroseEquation529.lean` now constructs the paper's artificial Penrose
+operator in the regular selection case at an explicit retained-molecule
+boundary. It proves the exact `AL'(F)` noninteraction product,
+`(-1)^|M|_O = (-1)^|F|`, right-to-left composition order,
+coordinate-expanded associated transport, and the pointwise zero-one product
+error estimate. Definition-5.3 contexts are required only when both
+reconstructed cluster events hold; interaction and noninteraction are
+totalized by `False` and `1` off support. Equations (5.12)--(5.13) remain
+properties/specifications rather than proved transport bounds because
+positivity or domination of the associated transport has not been supplied.
+Carrier-level disconnected union in (5.14) remains conditional on its exact
+realization boundary. Equation (5.15) now has a carrier-exact configuration
+equivalence, renamed-function formula, and conjugacy statement induced by a
+complete `MoleculeDataIso`; it is no longer an arbitrary phase-renaming input.
+The retained molecule in (5.29) is deliberately separate from the full
+creation target `M_F`; constructing it by discarding root-free components is
+still open.
+
+Equation (5.13) now uses `Definition57CanonicalJoinableEdgePair`: the first
+edge is on the particle line with the smaller physical label. Hence every
+valid cross-line unordered possible overlap occurs once, same-line pairs are
+excluded, and no factor of two is introduced. The retained ordered-pair type
+is marked as a legacy audit carrier and is not the source summation domain.
+
+### 5.4 Definition 5.7(3) and its relation to Definition 3.20
+
+`ExactPenroseClusters.lean` defines source-exact representative conditions
+for `F_Lambda` and `F_Lambda^err`. Cluster particle counts use exact line
+fibers; recollision counts use the literal post-deletion C-bond multigraph;
+component cluster counts include empty clusters; and the forest clause uses
+the intrinsic deleted-cluster graph. `PenroseClasses.lean` now quotients
+these corrected representative subtypes for Definition 5.11.
+
+`ExactDefinition320.lean` migrates the Definition-3.20 layer clusters and
+auxiliary graphs to the exact edge-based carriers, including C-empty lines.
+`ExactDefinition57Definition320Bridge.lean` then proves the canonical
+one-layer cluster, component, bond-graph, particle-count, recollision-count,
+and forest equivalences. The source predicates differ literally: Definition
+3.20's `T` class requires no initial links, while Definition 5.7's `F` class
+at `s = 1` does not. The bridge exposes this condition and proves the exact
+combined equivalence. `ExactDefinition320TError.lean` gives the exact
+one-O-creation characterization of `T^err`.
+
+### 5.5 Proposition 5.10 and the Penrose construction
+
+`Combinatorics/PenroseExpansion.lean` proves the finite algebra behind
+(5.19), the exact fiber description (5.20), allowed-set factorization, and a
+generic regrouped form of (5.23). It deliberately assumes a
+`PenroseMapSpecification`.
+
+The new rooted/truncated modules remove that abstract map premise at the graph
+level. They formalize the exact page-47 selection, the two truncation cases,
+all six forbidden-edge clauses, component and distance reconstruction, and
+the Case-2 final selected edge. They prove every output is a forest and prove
+both directions of (5.20). `RootedTruncatedPenroseBridge.lean` consequently
+derives (5.23) for the concrete rooted selection; its certificate stores only
+the numerical condition `2 <= Lambda`, not a forest theorem or fiber axiom.
+
+`RootedPenroseMolecule.lean` now supplies the static molecule-level adapter.
+Its base cluster carrier is canonically equivalent to the exact deleted
+clusters of the fixed C-molecule. Its edge type contains every unordered
+cross-component source-edge pair exactly once. The installed order is the
+printed lexicographic order on the two particle labels followed by the two
+descendant-to-ancestor edge positions. The root carrier is the externally
+fixed literal `[s]`, embedded into `[N]`; it is not the base molecule's
+intrinsic root-line set. The specialized forest theorem and equations (5.20)
+and (5.23) are proved on this carrier.
+
+`OCreationDeletedClusters.lean` proves exact cluster transport through one
+certified O-creation, and `OCreationDeletedClusterGraph.lean` proves that the
+inserted auxiliary edge has precisely the two selected source cluster owners
+as endpoints. The Figure-6 boundary in `OSurgery.lean` now includes
+`free/free -> emptyEnd`.
+
+`RootedPenroseCreationTrace.lean` defines the dependent `G`-tracked chain. For
+every supplied trace, it proves a canonical O-atom/selected-edge equivalence,
+the exact endpoint law, and a concrete auxiliary-graph isomorphism with
+`graphAt G`. The canonical schedule here is only the finite combinatorial
+enumeration of selected possible-overlap indices; it is not equation (5.10)'s
+certified physical overlap-time schedule. The file does not yet prove that a
+certified O-creation trace exists for every selected forest.
+
+`DeletedClusterGraphComponents.lean` identifies auxiliary-graph components
+with complete molecule components, including empty ends, loops, and parallel
+edges. `RootedPenroseCreationClassification.lean` transfers the exact forest
+condition and the Case-1/Case-2 component bounds to every trace target.
+`RootedPenroseRetainedCarrier.lean` defines the exact retained/discarded
+component, all-O-deleted-cluster, and particle-line carriers, preserving empty
+clusters and atom-free lines. It proves that every retained component contains
+a line with external physical label in `[s]`, explicitly without asserting
+intrinsic root-line status; every selected O-atom is retained; discarded
+component cluster fibers are singleton; and the Case-1/Case-2 bounds persist.
+`RootedPenroseMolecule.lean` also proves equations (5.21)--(5.24) and the
+finite interaction-index split underlying (5.27).
+
+`ExactPenroseEquation527.lean` upgrades that split to a conditional physical
+statement. Every standalone component is related to the exact singleton base
+component by a complete `ComponentRestrictionRealization`; the paper's source
+edge is mapped by the restriction edge equivalence, not replaced by an
+arbitrary edge on the same particle line. Physical line labels are transported
+explicitly. Conditional Definition-5.3 contexts give literal interaction and
+noninteraction factors on simultaneous component support, while `False`/`1`
+totalization yields total pointwise multipliers and the exact multiplication-
+operator composition. Inhabitants of this restriction/context boundary are
+not constructed universally.
+
+The retained/discarded restriction interface packages supplied standalone
+molecules and proves their exact incidence, label, deleted-cluster,
+recollision, auxiliary-graph, sign, and representative properties. It also
+constructs a local equation-(5.26) split witness. A later carrier audit found
+that the current unrestricted global equation-(5.26) boundary is not merely
+unproved: a one-layer base with an initial link crossing the retained and
+discarded complete-component partition makes `initialLinkPartition`
+impossible. The compiled counterexample is `tmp/CarrierAudit.lean`.
+
+The faithful physical carrier for Sections 5.1--5.2 must impose
+`linkCount = 0`. Topological reduction does not read initial links,
+equations (5.2)--(5.31) contain no initial-link factor, and initial links enter
+separately in Proposition 5.18. Preservation by O-creation and component
+restriction is checked in `tmp/NoInitialLinkAudit.lean`. The old unrestricted
+boundary must therefore be treated only as a conditional audit interface,
+not as the paper's physical bijection. Equation (5.25) has a separate carrier
+rigidity issue: equality of raw finite identity names is stronger than the
+paper's structural correspondence, so the corrected boundary must quotient
+by an isomorphism preserving every physical particle label. Definition-3.3
+equivalence is too coarse because it preserves only root labels.
+
+The equation-(5.28) carrier bridge is deliberately narrower than the printed
+identity. It reindexes the certified equation-(5.10) middle by the selected
+forest, derives retained-coordinate locality, and proves a conditional
+regular-family regrouping using Definition-5.1 partial-flow factors. The
+bridge now includes full singleton component restrictions and physical
+line-label compatibility for every retained and discarded indexed component,
+so any supplied bridge physically aligns all displayed factors. It does not
+prove the initial `S_{M_F} o 1_{M_F}` equality and does not cover the error
+family. `PartialToMoleculeOperatorBridge.lean` proves the required
+Lemma-5.6 identification for one localized component only after the exact
+Definition-5.3 indicator and under explicit summability for both flows; bare
+flows are not equated. `RootedPenroseEquation528PrescribedBridge.lean`
+assembles those equalities over arbitrary ordered lists. Its final theorem is
+`definition510Equation528_regularDefinition317Regrouping`, specialized
+to `definition56Definition317ExtensionInvariantComponentPrescriptionPredicates`
+for explicit Definition-3.17 C-molecule component contexts. Each entry
+contains the literal governing equality and the strongest available
+extension-invariance certificate. Because the retained molecule may contain
+O-atoms, the theorem separately takes a `GeneralMoleculePrescriptionContext`
+and a proof of
+`definition317ExtensionInvariantGeneralMoleculePrescriptionPredicate` for the
+retained associated dynamics; this contains the literal general governing
+equality and transported extension invariance. Both context families are
+oracle-bearing explicit boundary data. Their construction, all extension-
+invariance witnesses, the retained strengthened-predicate proof, Lemma-5.6
+`flowBridge`, summability and both Fubini orders, retained-transport
+compatibility, and the carrier-bridge inhabitant remain assumptions.
+
+The certified-versus-literal `1_prec` gap and the initial and error-family
+parts of (5.28) remain open.
+
+### 5.6 Equation (5.17): exact conditional retained-series assembly
+
+`ExactPenroseEquation517Series.lean` defines pointwise summability for the
+signed Definition-5.7 operator families and the pointwise operator lifting of
+Definition 1.6(7)'s `O_1` relation. It transports the source series through
+the exact equation-(5.25)/(5.26) equivalence and splits the untagged pair
+carrier into the disjoint regular and error branches.
+
+`ExactPenroseEquation517RetainedFibers.lean` proves exact equivalences from
+each pair branch to a retained representative and its discarded-complement
+fiber. Pair-family summability already transports through this equivalence
+and supplies the sigma-series interchange, so the collapse boundary stores
+only the per-retained inner-series identity; it does not duplicate Fubini or
+summability assumptions.
+
+The carrier modules prove that the discarded molecule's particle set is the
+literal complement of the retained particle set inside the original `Fin N`
+ambient carrier. The physical complementary map is
+`definition51ExtendedPartialFlowMap` on that subset and therefore freezes the
+retained coordinates. Relabeling to `Fin (card lambda)` without a complete
+dynamical conjugacy would be invalid and is not used.
+
+`ExactPenroseEquation517SubsetLocalEquation56.lean` formalizes bounded
+one-layer C-molecules on an arbitrary literal active subset, unordered
+component families covering exactly that subset with `k <= active.card`, and
+an exact finite equivalence from family indices to active molecules. On the
+retained complement, these molecules are exactly the discarded fiber. A
+cap-locked subset-local expansion therefore constructs the complement
+equation-(5.6) boundary by finite reindexing. The expansion still assumes its
+physical family blocks, universal summability, and operator identity.
+
+`ExactPenroseEquation517SubsetLocalLemma56.lean` adds an exact one-based
+indexing tied to the selected unordered family, the two local Lemma-5.6
+conditions, the almost-everywhere reduction claim, and the two pointwise flow
+bridges. These imply only the trajectory-map half of equations (5.7)--(5.8);
+the AE field is not used to claim a pointwise reduction equivalence.
+`ExactPenroseEquation517SubsetLocalDefinition317.lean` fixes every generic
+component predicate definitionally to an explicit Definition-3.17 context,
+with a separate extension-invariant specialization. It constructs no context,
+oracle, or certified dynamics.
+
+`ExactPenroseEquation517SubsetLocalEmpty.lean` proves that the empty active
+flow, both zero-component products, and the full-retained complementary flow
+are identity maps with universally summable fibers; the corresponding
+physical operators are identities where stated.
+`ExactPenroseEquation517SubsetLocalEmptyCarrier.lean` constructs the literal
+empty one-layer C-molecule and genuine zero-member unordered and indexed
+families. It proves existence only. The remaining localized obligations are
+the supported-density operator equality in (5.7), support transfer, the typed
+Definition-5.3 family block, nonempty physical family realization, and the
+subset-local equation-(5.6) identity.
+
+The regular and error expansion-boundary modules lock the truncation caps to
+`parameters.Lambda/Gamma` and use duplicate-free finite enumerations of the
+discarded fiber. The regular boundary preserves the printed operator order
+`penroseBlock.comp complementFlow`. The error boundary retains the actual
+error operators, builds the unsigned physical majorant, and lifts finite
+termwise `O_1` domination without assuming positivity that has not been
+proved.
+
+`definition510Equation517_conditionalPhysicalRetainedAssembly` derives pair,
+branch, and retained-family summability from source summability and proves
+the exact conditional identity
+
+```text
+source series = regular physical-retained series
+              + retained actual-error series.
+```
+
+This theorem is not the completed Proposition 5.10 identity. The source and
+pair operator families, their physical compatibility, both global equation-
+(5.25)/(5.26) boundaries, every physical subset-local equation-(5.6)
+inhabitant and its localized AE/support/block data, the
+regular Penrose block, the unsigned error block and domination witness, and
+their physical inhabitants remain concrete construction obligations. The
+conditional assembly already has the exact theorem
+`definition510Equation517_conditionalPhysicalRetainedAssembly_atTau`.
+The separate global error-series `O_1` theorem additionally
+requires pointwise summability of the retained physical-majorant family and
+must not be described as the paper's termwise `O_1` notation.
+
+### 5.7 Equations (5.35)--(5.39) and conditional equation (5.33)
+
+`Proposition512Equation535RealCorrelation.lean` proves the real signed form
+of equation (5.35), including the positive current layer and literal
+`PaperConfiguration` coordinates. The conversion from the nonnegative
+Section-4 correlation is conditional on
+`Definition48GrandCanonicalPositiveSignedCompatibility` and
+`Definition48Equation535RealCorrelationBoundary`. The latter requires
+integrability of every fixed-root signed tail slice and summability of the
+real factorial series. These are genuine analytic hypotheses, not consequences
+of global sector integrability.
+
+`Proposition512Equation537Factorial.lean` proves the binomial/factorial
+coefficient in both multiplication orders. It represents the printed
+`n - m + s` by `n - (m - s)` in `Nat`; direct `(n - m) + s` would truncate at
+the wrong intermediate point. Under `s <= m` and `m - s <= n`,
+`definition537_nonrootComplement_cast_eq_paperExpression` proves that the
+chosen natural complement has exactly the printed value after coercion to
+`Int`.
+
+`Proposition512Equation538PostL1Series.lean` defines the genuine convergent
+post-L1 signed factorial tail series. Its inverse epsilon-rescaling theorem,
+preceding-layer forms, and paper-coordinate forms recover the preceding
+truncated correlation with the exact factor printed after the L1 step. The
+molecule theorem
+`definition538_rootRescaling_mul_postL1Series_eq_associatedFactor_paperCoordinates`
+then matches the outer root rescaling to
+`associatedIntegralEpsilonFactor`. This module begins only after the tail has
+already been reindexed and the complementary flow has already been collapsed
+by L1 invariance. It proves neither operation and does not establish the
+pre-collapse equation (5.38).
+
+`Proposition512Equation533Parameters.lean` connects the Section-4 current
+target and preceding snapshot to the current Definition-5.7 caps, layer
+`i + 1`, and positive width. Its theorem
+`definition533_epsilon_prefactors_mul_eq_associatedIntegralEpsilonFactor`
+uses the literal root-label condition to prove the exact equation-(5.39)
+epsilon factor.
+
+`Remark513Equation532ClasswiseDomination.lean` proves the representative and
+Definition-5.11 classwise inequalities from a signed Penrose equation-(5.32)
+term to the unsigned upper term. Equation (5.12), chart compatibility,
+integrability, realization naturality, density covariance, and positive
+epsilon remain explicit. These theorems do not control the actual `Err` in
+equation (5.33); they control a signed Penrose error-class term only.
+
+The actual residual is kept separate in
+`Proposition512Equation533ActualErrorOrbit.lean` as
+`Definition512Equation533IntegratedActualErrorOrbit`. Given explicit
+orbitwise domination, upper-orbit summability implies actual-orbit
+summability, and the actual sum is bounded by the direct unsigned
+Definition-5.11 error-class `tsum`. The orbit is supplied data: its concrete
+equation-(5.17) `O1` provenance is not constructed in that module.
+
+Finally, `Proposition512Equation533Conditional.lean` defines
+`Definition512Equation539IntegratedBoundary` and proves
+`definition512Equation533_of_integratedBoundary`. The theorem uses the
+Section-4 target and preceding snapshot, current caps and layer, the regular
+physical equation-(5.32) class term flattened through
+`definition511FEquation532PhysicalSignedTerm_equation534_orbitSum`, and the
+actual `O1` residual. It yields both displayed statements of equation (5.33)
+only from the full integrated equation-(5.39) identity and explicit equation-
+(5.15), physical-chart, density, realization, naturality, integrability,
+domination, and regular/upper summability hypotheses. It never substitutes
+the signed Penrose error class for the actual residual.
+
+Proposition 5.12 is not closed. The concrete frontier is the equations-
+(5.36)--(5.39) bridge: equation-(5.17) provenance for the actual orbit,
+physical identification of its terms with the full-flow series, concrete
+subset and grand-canonical reindexing, use of the fixed-slice L1 theorem
+inside the retained projection fibers, Fubini, and construction of every
+analytic, naturality, integrability, domination, and summability inhabitant.
+
+### 5.8 Current-layer transport, strict retained fibers, and fixed-slice L1
+
+`Proposition512Equation536CurrentLayerBridge.lean` proves a carrier-exact
+conjugacy between the Section-4 zero-based current-layer transport and the
+literal one-based Section-5 full flow. Its fiber equivalence transfers the
+Proposition-4.5(4) signed summability witness and identifies the flow
+operators. `Definition512CurrentLayerPartialSectorCompatibility` keeps full
+flow agreement and agreement on every selected particle subset as separate
+obligations. The corresponding partial-flow operator bridge is available for
+each selected subset. These declarations do not apply equation (5.17).
+
+`Proposition512SubsetConfigurationMeasure.lean` equips the canonical full,
+selected, complementary, and selected/complement split carriers with
+measurable equivalences. The full and block reindexings, split, and merge maps
+preserve the exact product phase measures, with integrability and integral
+transport corollaries. This is the measure-theoretic carrier layer needed by
+the L1 argument; it is not a product Fubini theorem.
+
+`Proposition512Equation536CurrentSignedSector.lean` specializes the conjugacy
+to the exact preceding signed sector density. It rewrites one fixed `(s,n)`
+tail integral from equation (5.35) as a Section-5 full-flow operator and
+transfers the fixed-tail integrability premise.
+`Proposition512Equation536GrandCanonicalFullFlow.lean` packages a compatible
+Definition-5.3 realization in every particle sector and performs the same
+substitution termwise throughout the grand-canonical equation-(5.35) series.
+The rewritten summand family has genuine `Summable` and `HasSum` theorems
+inherited from `Definition48Equation535RealCorrelationBoundary`. No
+integral/series exchange, equation-(5.17) expansion, or equation (5.36) is
+claimed.
+
+`ExactPenrosePhysicalEquation517RetainedFibers.lean` defines the strict
+physical retained quotient with separate regular and literal
+`F_Lambda^err` branches. A strict pair class is canonically equivalent to its
+retained quotient class together with the actual fiber of the quotient-level
+projection. Consequently, each pointwise-summable regular/error pair-operator
+series has an exact iterated sigma-`tsum` form. This construction deliberately
+does not choose a raw representative, introduce an independent discarded
+quotient, or collapse a projection fiber to a retained-only term.
+
+`Proposition512Equation537PhysicalTailSubsets.lean` descends the retained
+physical label set, root-label set, and particle count to the strict quotient.
+For ambient size `s + n`, its canonical nonroot tail subset of `Fin n` maps
+back exactly to `p(M) \ [1,s]`, has cardinality `|M|_p - s`, and belongs to
+the required `powersetCard` family. The module compiles, but it proves no
+equivalence with normalized molecule orbits and no constancy of physical
+operator terms.
+
+`Proposition512Equation537SubsetNormalization.lean` proves the exact
+fixed-cardinality powerset count and combines it with the already audited
+factorial arithmetic. The subset sum collapses only under the explicit
+`Definition537SubsetTermConstant` premise. Fable5 should therefore reject any
+interpretation of this theorem as having established physical relabeling or
+permutation invariance for the equation-(5.17) integrand.
+
+`Proposition512PartialFlowFiberBridge.lean` identifies the full extended-flow
+fiber with the selected partial-flow fiber and identifies the corresponding
+full, ambient, and fixed-complement slice operators.
+`Proposition512Equation538ComplementFlowL1.lean` combines that result with the
+measure-preserving carrier bridge and Proposition 4.5(4). It proves integral
+preservation for each explicitly integrable fixed slice under explicit
+full-fiber summability and current-layer compatibility, including the exact
+equation-(5.17) complement subset `[N] \ p(M)`.
+
+`Proposition512Equation538ConfigurationFubini.lean` applies Bochner Fubini to
+the exact selected/complementary product measure. Under explicit
+integrability of the complete input density, the complete flowed density,
+and every selected-coordinate slice, it proves that the equation-(5.17)
+complement flow preserves the integral over the complete one-based
+`N`-particle carrier. It does not apply this identity inside the strict
+retained projection fibers, establish their series-level operator collapse,
+or interchange an integral with an infinite operator series.
+
+The remaining Proposition-5.12 gap is therefore not “all complement-flow L1.”
+The fixed-slice and complete-carrier theorems are proved at their explicit
+integrability, summability, and compatibility boundaries. What remains is
+their concrete use in the reindexed physical operator family, together with
+actual equation-(5.17) provenance, physical subset-term
+constancy/permutation invariance, strict retained-fiber collapse, the outer
+subset and grand-canonical reindexings, integral/`tsum` or norm-majorant
+justifications, the full equations-(5.36)--(5.39) assembly, and a theorem
+closing Proposition 5.12.
+
+### Physical-carrier correction completed after the initial handoff snapshot
+
+An independent semantic audit rejected the temporary attempt to put
+`linkCount = 0` inside `Definition53MoleculeReductionWitness`. Definition 3.8
+topological reduction is link-agnostic, so Definition 5.3 is now correctly
+link-agnostic as well; Footnote 7 remains the explicit
+`noUnexpectedPrecollisions` field. The no-initial-link condition is imposed
+only by the separate physical Section-5.1--5.2 carrier.
+
+The following correction layer is now implemented and independently target-
+built:
+
+- `ExactPenrosePhysicalOneLayerCarriers.lean` defines physical one-layer,
+  full, bounded, finite-enumeration, exact regular, exact error, and retained
+  carriers. A physical Definition-5.3 event is the ordinary event conjoined
+  with an independently supplied zero-link certificate.
+- `ExactPenrosePhysicalEquation52.lean` retains the raw-presentation theorem
+  only as a stronger conditional audit interface. The faithful theorem
+  `lemma55_physical_equation52_classes` instead sums over bounded physical
+  molecules modulo Definition-3.3 isomorphism, preserving root labels while
+  forgetting non-root labels as required by Remark 3.4. Following Definition
+  1.6(6), its event is descended by `Quotient.lift` from an explicit raw-event
+  invariance hypothesis, not by existential saturation. That invariance, the
+  finite class enumeration, and class-level unique reduction remain explicit
+  hypotheses.
+- `ExactClusterIsomorphism.lean` and
+  `ExactPenrosePhysicalIsoTransport.lean` construct complete-component and
+  deleted-cluster quotient equivalences, their owner square, line and cluster
+  fibers, component counts, roots, and label-set transport.
+- `DeletedClusterGraphIsomorphism.lean` and
+  `ExactClusterRecollisionIsomorphism.lean` construct literal multigraph
+  isomorphisms. They preserve edge identities, loops, parallel O-atoms, both
+  endpoint slots, and parallel bonds; foresthood and circuit-rank
+  recollision numbers follow from those exact graph isomorphisms.
+- The literal exact Definition-5.7 regular and error predicates, including
+  the unique saturated component, are invariant under the stricter physical
+  isomorphism. Their physical dynamical subcarriers and quotient classes are
+  now defined. Do not conflate these subcarriers with the literal
+  Definition-5.7 predicates, which do not explicitly state zero initial
+  links.
+- `ExactPenrosePhysicalEquation526Carrier.lean` defines the strict physical
+  printed pair and its componentwise all-label-preserving presentation
+  quotient. It adds
+  no interface or cross-link data and proves no split or bijection.
+- `ExactPenrosePhysicalEquation525Carrier.lean` defines the physical bounded
+  source, proposition-valued forest/schedule/creation realizability, the
+  image-defined created representative, and its all-label-preserving quotient.
+  Trace preservation proves that every created target has zero links. The raw
+  and class forgetful maps are surjective.
+- `ExactPenrosePhysicalEquation525SourceIsomorphism.lean` defines a strict
+  source relation which transports the base, target, both possible-overlap
+  slots, physical order, selected forest, schedules, edge ancestry, and final
+  O-atom ownership. Identity, inverse, composition, a source setoid and class,
+  and surjectivity to created classes are proved. The witness transports remain
+  explicit boundary data; injectivity and bijectivity are not claimed.
+- `ExactPenrosePhysicalEquation525ExtensionalSource.lean` supplies the
+  paper-facing structural quotient of `(M, F, prec)`. It preserves base,
+  target, both overlap endpoints, physical order, and the selected forest,
+  while deliberately imposing no relation on hidden schedule/trace witness
+  spaces. The old trace-transport quotient projects surjectively onto it; its
+  forget map is surjective; and its raw uniqueness criterion is exactly
+  quotient injectivity. Its boundary remains uninhabited.
+- `ExactPenrosePhysicalEquation526SplitBoundary.lean` packages an explicit
+  schedule, certified creation trace, whole-component restriction realization,
+  and `2 <= Lambda`. It derives no-link certificates for both pieces and the
+  exact physical regular/error classification, then constructs the strict
+  physical pair and class. It asserts neither boundary existence nor
+  choice independence.
+- `ExactPenrosePhysicalEquation525BijectionBoundary.lean` proves that the raw
+  uniqueness criterion is exactly equivalent to injectivity of the strict
+  source-class forgetful map. An explicit proposition-valued boundary then
+  yields the conditional class equivalence and both recovery laws. It has no
+  inhabitant, proves no equality of raw representatives, and does not descend
+  to the later Definition-3.3 quotient. This boundary belongs to the stronger
+  trace-transport auxiliary quotient; the extensional module contains the
+  paper-facing analogue.
+- `ExactPenrosePhysicalEquation525Sums.lean` makes both representative-level
+  summand invariance obligations explicit, descends the source and target
+  terms with `Quotient.lift`, and proves the conditional strict-class
+  summability and `tsum` reindexing. It supplies no boundary inhabitant and no
+  non-root-label averaging theorem.
+- `ExactPenrosePhysicalEquation525Reconstruction.lean` reuses the existing
+  exact all-O trace reversal, recovers the literal selected-overlap finset
+  from final O-atoms, and transports the selected-overlap subtype across
+  target isomorphisms. It also factors raw uniqueness into base
+  deletion-normal-form uniqueness and source coherence. Deletion-order
+  independence, edge-endpoint/order compatibility, and both factor
+  inhabitants remain open.
+- `ExactPenrosePhysicalEquation526BijectionBoundary.lean` defines the exact
+  created/pair split span. Surjectivity of both projections plus equality of
+  fibers is equivalent to the split relation being the graph of a quotient
+  equivalence. All graph, recovery, and uniqueness laws are conditional; the
+  boundary has no inhabitant and adds no coordinate to the printed pair.
+- `ExactPenrosePhysicalEquation526Sums.lean` descends invariant raw pair terms
+  to the componentwise quotient and turns raw equality on every certified
+  split into class-level compatibility. A supplied split-span boundary then
+  transports signed summability and `tsum`; no physical term or non-root-label
+  averaging result is constructed.
+- `ExactPenrosePhysicalEquation525526Sums.lean` composes both conditional
+  strict equivalences and both signed-series transports from source classes
+  to printed pair classes. Both boundaries, all quotient invariance data, and
+  both raw summand compatibilities remain visible hypotheses.
+- `ExactPenrosePhysicalEquation517Series.lean` migrates the source-to-pair
+  linear-operator series reindexing to the corrected strict physical
+  quotients. It includes exact raw operator invariance, quotient descent,
+  two-step compatibility, pointwise summability transport, and operator-series
+  equality. It does not instantiate the paper's operator terms; the physical
+  regular/error class split is supplied by the next module.
+- `ExactPenrosePhysicalEquation526RegularError.lean` proves that regular/error
+  membership descends to strict pair classes, is exhaustive and disjoint,
+  and yields a multiplicity-free sum equivalence plus exact signed-series
+  splitting. It is not the later Definition-3.3 class split.
+- `ExactPenrosePhysicalEquation517RegularError.lean` lifts that split to
+  pointwise-summable linear-operator families and conditionally identifies the
+  source operator series with the regular plus error physical pair-class
+  series. Concrete operator terms and complement-fiber collapse remain open.
+- `ExactPenrosePhysicalEquation525ExtensionalSums.lean` and
+  `ExactPenrosePhysicalEquation525526ExtensionalSums.lean` provide the scalar
+  equation-(5.25) and composite source-to-pair reindexings on the paper-facing
+  structural quotient. They require structural source invariance, not hidden
+  trace-witness transport.
+- `ExactPenrosePhysicalEquation517ExtensionalSeries.lean` and
+  `ExactPenrosePhysicalEquation517ExtensionalRegularError.lean` provide the
+  corresponding pointwise-summable operator-series reindexing and
+  regular/error split. Both boundaries, concrete operator terms, and all
+  compatibility data remain explicit.
+- `Molecule/AllODeletionNormalForm.lean` proves the unconditional normal form
+  visible at the C-skeleton level. Complete all-O deletions canonically
+  transport C-atoms and maximal edge classes; terminal comparisons preserve
+  side-resolved incidence, raw port arity, and, for full terminal molecules,
+  exact raw edge form. The same results hold across exactly isomorphic source
+  molecules. A terminating Newman-style theorem proves complete terminal
+  molecule-data uniqueness from an explicit local terminal-diamond criterion,
+  but does not inhabit that criterion.
+- `ExactPenrosePhysicalEquation525DeletionNormalForm.lean` maps the generic
+  line-coherent complete all-O normal-form criterion to the physical
+  equation-(5.25) base-normal-form criterion. It does not prove the missing
+  line/port/layer/link lift or source coherence, and therefore does not inhabit
+  the equation-(5.25) bijection boundary.
+- `ExactPenrosePhysicalEquation526RestrictionChoiceIndependence.lean` proves
+  that two whole-component restriction realizations over the same physical
+  source, schedule, and certified trace are physically isomorphic through the
+  common source carriers. The retained isomorphism is preserved by the common
+  external-root rerooting, and the resulting strict physical equation-(5.26)
+  pair classes are equal. This is genuine restriction-choice independence at
+  fixed trace. The later canonical modules prove restriction existence and
+  created coverage, and the still-later naturality module proves forward
+  independence across schedules and traces. Broad pair coverage remains a
+  separate stronger condition.
+- `ExactPenrosePhysicalEquation525SourceCoherence.lean` proves that a physical
+  base isomorphism canonically and uniquely determines the possible-overlap
+  equivalence, preserves both endpoint slots, and preserves the printed
+  four-coordinate physical order. For fixed base and target isomorphisms, the
+  paper-facing structural source equivalence is exactly the single law that
+  this canonical map carries the first selected forest to the second. Two
+  supplied traces and a target isomorphism give a second selected-overlap map;
+  pointwise agreement with the base-induced map implies that forest law. No
+  agreement or forest-law inhabitant, trace transport, or global equation-
+  (5.25) injectivity is claimed.
+- `ExactPenrosePhysicalEquation525ExtensionalReconstruction.lean` packages the
+  exact remaining reconstruction statement: target physical equivalence must
+  admit a base physical isomorphism satisfying canonical forest compatibility.
+  This existential criterion is equivalent to paper-facing raw uniqueness and
+  quotient injectivity and is interchangeable with the existing bijection
+  boundary. No inhabitant or uniqueness of the chosen base isomorphism is
+  asserted.
+- `ExactPenrosePhysicalEquation525SourceCoherenceNaturality.lean` proves that
+  the remaining selected-overlap compatibility is equivalent to a square
+  indexed by final O-atoms and, in turn, to two ordered base-edge ancestry
+  equations for every final O-atom. The first and second edge slots commute
+  separately through both trace reconstructions and the base/target physical
+  isomorphisms. This is an exact reformulation only: the naturality law is not
+  inhabited and trace independence is not claimed.
+- `Molecule/ComponentRestrictionConstruction.lean` replaces the abstract
+  whole-component target carriers by a canonical construction. It exactly
+  renames the retained atom, edge, port, line, and internal-link subtypes;
+  transports raw incidence, layers, link ends, bottom/top ends, and recursive
+  traversals; and preserves empty ends, atom-free lines, loops, parallel edges,
+  and diagonal link pairs. Given `CanonicalRestrictionWellFormed`, it produces
+  a full `ComponentRestrictionRealization`. That condition is literally the
+  standard `MoleculeData.WellFormed` predicate for the already-fixed target,
+  not a hidden carrier choice; the next two modules inhabit it.
+- `Molecule/ComponentRestrictionWellFormed.lean` proves all non-path fields of
+  that target certificate without extra assumptions: both atom-valence laws,
+  parent acyclicity, layer well-formedness, and initial-link well-formedness.
+  It proves full canonical well-formedness equivalent to the exact
+  `RawIncidence.LinePathWellFormed` proposition.
+- `Molecule/ComponentRestrictionLinePathWellFormed.lean` inhabits that final
+  proposition. It preserves exact full and side-resolved port fibers, bond
+  orientation, all end arities, unique endpoints, the empty-line alternative,
+  recursive traversal, both ordered-list `Nodup` laws, and equality with the
+  full target edge fiber. Combined with the previous module, arbitrary finite
+  families of complete components now have unconditional canonical
+  `ComponentRestrictionRealization`s, including empty selections and atom-free
+  lines.
+- `RootedPenroseCanonicalComponentRestrictions.lean` canonically pulls the
+  physical line labels back through the retained-line naming equivalence and
+  packages the two canonical restrictions into the exact local equation-
+  (5.26) realization. The low-level builder keeps the two ordinary target
+  well-formedness certificates and the no-cross-link equality explicit. The
+  final builders discharge well-formedness canonically and, on a no-link base,
+  derive the link partition along the fixed trace. They make no claim about
+  different schedules or traces by themselves; that comparison belongs to the
+  later physical naturality module. They make no global bijection claim.
+- `ExactPenrosePhysicalEquation526CanonicalRestriction.lean` combines those
+  results on the physical source carrier. It retains the two-line-path-premise
+  constructor as an audit interface, then proves a premise-free canonical
+  split-boundary constructor for every supplied schedule and trace. It also
+  proves the corresponding local physical split-relation witness, without
+  schedule/trace existence or a global bijection. This constructor alone is
+  not the later cross-trace naturality theorem.
+- `ExactPenrosePhysicalEquation526CanonicalCoverage.lean` closes one exact
+  clause of the global span: under `2 ≤ Lambda`, the created projection is
+  surjective and the split relation is left-total. The proof selects a raw
+  source presentation and its proposition-valued schedule/trace witnesses,
+  then uses the canonical split boundary. The later naturality and forward-map
+  modules close the unique-output direction across traces. Reverse
+  faithfulness and broad pair coverage remain open.
+
+The old equation-(5.25)/(5.26) declarations remain conditional audit
+interfaces. No unconditional global physical bijection has been proved. The
+active work is structural extensional uniqueness for (5.25), forward-map
+injectivity and concrete off-range-zero for (5.26), and the normalized
+Definition-3.3 averaging step. Broad pair coverage is tracked separately and
+is not required by the realized-range summation route.
+
+## 6. Recommended correctness-review order
+
+The highest-value review is semantic, not stylistic:
+
+1. Audit the retained-component extraction boundary. Verify that it selects
+   exactly the complete components containing an external root and does not
+   identify the retained molecule with the full creation target.
+2. Audit `RootedPenroseCreationTrace.lean`: check snoc ordering, the inserted
+   `Fin.last` edge, endpoint orientation, and preservation of loops and
+   parallel O-atoms. Treat trace existence as open unless it is constructed.
+3. Check equations (5.21)--(5.29) together, with particular attention to the
+   `AL(F)`/`AL'(F)` partition, the retained/discarded component split, parity,
+   coordinate carriers, and right-to-left operator composition.
+4. Audit the equation-(5.17) carrier chain and distinguish the exact
+   conditional assembly from physical instantiation. Check the literal
+   complement inside `Fin N`, finite versus infinite sum interchanges,
+   regular/error composition order, termwise versus global `O_1`, cap locking,
+   and the still-uninhabited localized equation-(5.6) boundaries.
+5. Audit the equations-(5.35)--(5.39) chain against pages 48--49. In
+   particular, keep the actual `O1` orbit distinct from the signed Penrose
+   error class, verify that `n - (m - s)` is used before casting, and treat the
+   post-L1 series as downstream of concrete tail reindexing and the
+   series-level application of the proved fixed-slice complement-flow
+   identity. The integrated equation-(5.39) boundary is an open premise, not
+   a proved recurrence identity.
+6. Review equation (5.10), including empty clusters, multiplicity-free joined
+   edge pairs, and literal O-atom identities. Check that the full-reduction
+   schedule is used only as a sufficient refinement of `1_prec`; its converse
+   or redundancy remains open. Keep the geometric and dynamics realization
+   boundary explicit.
+7. Review the Definition-3.20/Definition-5.7 bridge and the implicit physical
+   no-initial-link restriction in Sections 5.1--5.2. Confirm that syntactic
+   Definition-5.7 predicates remain distinct from the corrected dynamical
+   carriers, and audit exact `T^err` creation and all quotient relations.
+8. Compare the two `RootedTruncatedPenroseData.selection` cases and every
+   forbidden-set clause with page 47, including the Case-2 final edge and
+   unique saturated component.
+9. Review Lemma 5.5's exact unordered summation carrier, almost-everywhere and
+   support hypotheses, first-event bridge, and equations (5.2)--(5.6).
+10. Audit the exact Definition 3.20 families and Proposition 3.25 interfaces
+   against every printed clause and epsilon exponent.
+11. After each semantic change, regenerate the umbrella and declaration index,
+   extend `scripts/AxiomAudit.lean`, update the paper crosswalk, and rerun the
+   complete verification gate without resetting unrelated worktree changes.
+
+Useful commands:
+
+```sh
+cd /Users/alan/Documents/lean/Boltzmann/boltzmann
+lake build
+python3 scripts/check_trust.py
+python3 scripts/check_layers.py
+python3 scripts/check_axioms.py
+python3 scripts/generate_imports.py --check
+python3 scripts/check_decls.py
+bash scripts/verify.sh
+```
+
+The individual build and audit commands pass at this snapshot. The complete
+verification command reaches its final clean-baseline check and then reports
+the intended uncommitted differences in `Boltzmann.lean` and
+`blueprint/lean_decls`; do not interpret that Git-state result as a failed
+theorem or revert the generated integration to silence it.
+
+## 7. Documentation map
+
+- Project plan and fidelity contract: `../PLAN.md`
+- Paper-to-Lean declaration crosswalk: `docs/PAPER_TO_LEAN.md`
+- External inputs and assumptions: `docs/ASSUMPTIONS.md`
+- Normalizations: `docs/NORMALIZATION.md`
+- Source statement review ledger: `docs/STATEMENT_FREEZE.md`
+- Molecule design scope: `docs/MOLECULE_SCOPE.md`
+- Trajectory design scope: `docs/TRAJECTORY_SCOPE.md`
+- Progress log: `docs/PROGRESS.md`
+- Roadmap: `docs/ROADMAP.md`
+
+No current status should be summarized as “the paper is formalized.” The
+project has a substantial mechanically checked foundation, exact deleted
+clusters and their auxiliary graph, conditional source-facing
+cluster-expansion theorems, the rooted Penrose selection, exact graph transfer
+for every supplied creation trace, boundary-relative equation (5.29), exact
+equation-(5.25)--(5.26) index boundaries and local realization, a conditional
+physical pointwise/operator equation-(5.27) split, and a conditional regular
+Definition-3.17 equation-(5.28) regrouping with physically aligned component
+carriers. It also has exact equation-(5.17) series reindexing, literal
+retained-complement carriers, cap-locked regular/error expansion boundaries,
+and a conditional retained-only physical-shape assembly. The audited
+Proposition-5.12 layer additionally has the real signed equation-(5.35)
+series, exact equation-(5.37) factorial arithmetic, the genuine
+already-reindexed post-L1 series used after equation (5.38), the
+equation-(5.39) scalar prefactor bridge, classwise signed-Penrose domination,
+a separately supplied
+actual `O1` orbit with conditional upper domination, and conditional
+equation-(5.33) assembly from the full integrated equation-(5.39) boundary.
+None of those conditional boundaries closes Proposition 5.12. Creation-trace
+existence for arbitrary selected forests, global equation-(5.25) uniqueness,
+equation-(5.26) forward injectivity and concrete off-range-zero,
+equation-(5.27) boundary inhabitants, the initial and
+error-family parts of (5.28), its retained general-molecule and component
+C-molecule Definition-3.17 contexts and oracle data, extension-invariance
+witnesses, retained strengthened-prescription proof, flow bridge, analytic
+and carrier-bridge witnesses, physical source/pair instantiation, localized
+equation-(5.6) inhabitants, the literal `1_prec` converse, completion of the
+physical equation-(5.17) identity, the concrete subset/grand-canonical
+reindexing, application of the proved fixed-slice complement-flow identity
+inside the retained projection fibers, strict fiber collapse, Fubini and the
+integrated equation-(5.39) identity, the cutting algorithm, the main analytic
+estimates, and the final derivation of Theorem 1 remain future work.
+
+## 8. Continuation after the handoff snapshot
+
+The equation-(5.26) forward side has advanced materially beyond the snapshot
+described above:
+
+- Canonical complete-component restrictions are physically natural under an
+  arbitrary all-label-preserving isomorphism of creation targets. This proves
+  quotient-level forward choice independence across source presentations,
+  forests, schedules, traces, and restriction witnesses.
+- Under `2 <= Lambda`, created-side coverage and that naturality define a total
+  forward map from strict created classes to strict printed-pair classes. The
+  split relation is exactly its graph and has a unique output for every
+  created class.
+- Forward surjectivity is equivalent to broad pair coverage. Forward
+  injectivity is equivalent to reverse split faithfulness. Neither is proved.
+  The broad error carrier omits the necessary Case-2 singleton-frontier
+  condition, so broad pair coverage may be stronger than the paper's actual
+  summation requirement.
+- Unconditional fiberwise `tsum` transport is proved along the total forward
+  map. Under injectivity, established split-term compatibility gives agreement
+  on the realized image; an explicit off-range-zero proof then gives the full
+  scalar and pointwise linear-operator series identities without broad pair
+  coverage. Off-range vanishing is a genuine premise and must not be inferred
+  for an arbitrary printed term.
+- Created classes are equivalent to the subtype of the actual forward range
+  under the explicit injectivity premise. This is the exact current meaning of
+  “one-to-one with realized pairs.”
+- The strict created quotient maps surjectively to the coarser Definition-3.3
+  quotient on the same representatives. Strict regular/error pair branches
+  have canonical one-way projections to `Definition511F` and
+  `Definition511FError`. No reverse map or injectivity is claimed.
+- The finite subgroup of line permutations fixing every root line pointwise
+  is formalized and proved equivalent to permutations of the non-root-line
+  subtype, hence has cardinality `nonrootLineNumber.factorial`. Its induced
+  relabeling preserves Definition-3.3 equivalence. It is not identified with
+  a quotient fiber.
+- The fixed-carrier Remark-5.13 orbit sum and normalized real average are now
+  defined. Their denominator is proved to equal both the root-stabilizer
+  cardinality and `(particleLineNumber - s).factorial` under the printed
+  root-label condition. Reindexing by another fixed-carrier non-root
+  permutation preserves the sum and average. Every exact regular/error
+  representative now has an increasing normalized representative in the same
+  Definition-5.11 class, and root-fixing permutations are proved equivalent
+  to the entire fixed-carrier family with unchanged full and root label sets.
+- Under the explicit sufficient hypothesis `Remark513PhysicalInvariant` on an
+  abstract raw term, normalized-orbit transport proves representative
+  independence and defines `definition511FRemark513Average` and its error
+  analogue by `Quotient.lift`. These class functions have exact
+  `(particleLineNumber - s)!` formulas and now lift pointwise to arbitrary
+  external parameter types.
+- Positivity of the paper's physical labels is explicit in the canonical
+  normalization bridge. Under that premise, increasing normalization is an
+  order-preserving Definition-5.7(2c) relabeling, and carrier-exact equation
+  (5.15) gives pointwise equality of the Penrose operator before and after
+  normalization. The premise prevents a natural-number label `0` from
+  reversing cross root/non-root order.
+- The two equation-(5.32) expressions are defined on exact root/non-root line
+  carriers. They use the exact preceding-layer time, integer epsilon power,
+  signed Penrose operator, concrete unsigned associated operator, and explicit
+  integrability. Signed integrability and the complete signed term transport
+  to the normalized representative. Positive normalized labels now give the
+  exact physical chart `j - 1`, and `PaperConfiguration d s` is converted to
+  the exact root carrier. Separately, the canonical internal line chart is
+  covariant under physical molecule isomorphisms, conditional on density
+  renaming and carrier-exact equation (5.15); integrability, the non-root
+  integral, and the epsilon prefactor all transport exactly. Ordinary finite-
+  coordinate permutation symmetry implies the required density-renaming law.
+  With explicit regular/error integrability families, these canonical-chart
+  raw terms descend to `Definition511F` and `Definition511FError` and retain
+  exact normalized-permutation formulas with the printed factorial divisor.
+- The abstract equation-(5.34) outer sum is now a dependent Sigma `tsum` over
+  each Definition-5.11 class and the non-root permutations of a chosen
+  normalized representative. The nested class/fiber sum flattens under an
+  explicit `Summable` premise. The theorem is specialized to the concrete
+  regular and error canonical-coordinate class functions and to their literal
+  physical-coordinate signed counterparts. Compatibility of normalized
+  physical `j - 1` charts is characterized exactly by
+  `lineFinEquiv = finCongr lineCount_eq.symm`; it is not automatic from
+  physical-label preservation. Under an explicit compatibility family and
+  normalized-only integrability family, zero extension gives physical
+  Definition-5.11 descent with the exact factorial formulas. A supplied
+  `Finite` instance for either quotient carrier implies outer summability, but
+  no finiteness or analytic summability theorem is asserted. These physical
+  error results remain signed analogues and are kept separate from the
+  paper's upper/absolute error-bound term.
+- The upper equation-(5.32) term is now formalized independently with the
+  unsigned associated operator applied to the absolute density, the exact
+  epsilon power and preceding-layer time, literal paper root coordinates, and
+  explicit integrability. Under an explicit family of realizations together
+  with stored-chart compatibility, unsigned-operator covariance, and density
+  invariance for every Definition-3.3 isomorphism, the upper raw term on exact
+  error representatives is invariant and descends directly to
+  `Definition511FError`. Its representative theorem has no normalization or
+  factorial factor, exactly reflecting that invariance.
+- The Remark-5.13 normalized average of the upper raw term is proved equal to
+  the direct quotient lift. The outer upper error-class sum is defined on an
+  explicit pointwise `Summable` domain, is nonnegative for `0 < epsilon`, and
+  has the equation-(5.34) dependent factorial-orbit expansion as a consistency
+  identity. A supplied finite error quotient is sufficient for summability.
+  This upper-term layer by itself claims no recurrence decomposition,
+  equation-(5.33) inequality, analytic summability, or inhabitant of the
+  realization/naturality/integrability families. The later conditional
+  assembly uses all of those missing inhabitants as explicit hypotheses.
+- The audited Proposition-5.12 scalar layer now proves the conditional real
+  equation-(5.35) series, equation-(5.37) factorial coefficient, post-L1
+  tail-series algebra used after equation (5.38), and equation-(5.39) epsilon
+  prefactor. A supplied actual `O1` orbit has conditional summability and
+  upper domination, and the full integrated equation-(5.39) boundary implies
+  both displayed claims in equation (5.33). The later carrier layer proves
+  both the fixed-slice and complete-configuration complement-flow integral
+  identities, but their use inside strict retained fibers, physical term
+  constancy, outer reindexing, integral/series interchange, actual
+  equation-(5.17) provenance, and all concrete inhabitants remain open, so
+  Proposition 5.12 is not closed.
+- Canonically unrooting a printed retained coordinate is proved to be a
+  section of rerooting by `[1,s]`. It is not identified with an arbitrary
+  historical pre-split restriction. The separate reroot-stability theorem
+  gives the exact condition for such recovery.
+- A full finite-carrier disjoint union now constructs well-formed labeled
+  molecules with exact incidence, layers, initial links, traversals, and
+  disjoint labels. Applied to a physical equation-(5.26) pair after canonical
+  unrooting, it gives a one-layer no-link glued candidate with label set
+  `[1,N]` and exactly `N` particle lines. The candidate is not yet certified by
+  a selected forest and O-creation trace. Componentwise physical pair
+  equivalence does produce a physical isomorphism of glued candidates, so the
+  candidate construction is well-defined on the strict pair quotient.
+- The complete components of a disjoint union are now classified exactly as
+  the disjoint, exhaustive images of the two source component carriers. The
+  canonical restriction to either image recovers the source molecule data,
+  and the hard-sphere wrapper upgrades both recoveries to physical labeled-
+  molecule isomorphisms.
+- For the glued candidate, components owning a label in `[1,s]` are exactly
+  the left image. Hence any certified creation trace with that literal target
+  has precisely the expected retained/discarded partition. Under the explicit
+  creation certificate and `2 <= Lambda`, an explicit canonical split recovers
+  the requested pair class and proves that it belongs to the realized forward
+  range. Certified all-O deletions can now be reversed into literal labeled
+  O-creation chains, and the new certificate packages the base, selected
+  forest, schedule, label law, and per-step ancestry into the required trace.
+  Existence of those fields and broad surjectivity are not claimed.
+
+The immediate Proposition-5.12 frontier is now the concrete equations-
+(5.36)--(5.39) bridge. It must connect the real equation-(5.35) series and
+the retained equation-(5.17) decomposition to
+`Definition512Equation539IntegratedBoundary` by proving actual `O1`
+provenance, physical term identification and permutation invariance, strict
+retained-fiber operator collapse using the proved complete-carrier L1
+identity, subset and grand-canonical reindexing, the remaining
+integral/series interchanges, and the required analytic,
+naturality, integrability, domination, and summability inhabitants.
+`Proposition512Equation538PostL1Series.lean` can be used only
+after that concrete reindexing and series-level fiber collapse have been
+established.
+
+The equation-(5.26) forward-map injectivity and concrete off-range-zero
+theorem, physical-chart compatibility construction, concrete orbit
+summability, and broad-pair glued-candidate certificate construction remain
+parallel obligations. Full broad pair-carrier surjectivity must not be used as
+a substitute for the more precise realized-range requirements.
+
+## 9. Current audit delta after the handoff snapshot
+
+The repository has advanced beyond the metrics and equation-(5.38) frontier
+recorded in Sections 3 and 8.  The current verified checkpoint has an
+8,944-job umbrella build, 289 Lean files in the trust scan, 288 project
+modules and 529 internal import edges, 4,104 declarations in the blueprint
+index, and 1,954 declarations in the axiom audit.  The permitted axiom set is
+still exactly `Classical.choice`, `Quot.sound`, and `propext`; the umbrella
+also compiles with `--trust=0`.
+
+The following new modules deserve priority review:
+
+- `Proposition512Equation537Definition511TailResidualEquation532Upper.lean`
+  pulls the direct unsigned upper error term to honest residual-placement
+  fibers.  Its permutation-family factorial identity is unconditional, while
+  equality with the actual residual `tsum` explicitly requires `Faithful`.
+- `Proposition512Equation537PhysicalTailPermutation.lean` and
+  `Proposition512Equation537PhysicalRetainedNormalizationPermutation.lean`
+  construct the root-fixed normalization of actual quotient-descended tail
+  subsets and retained physical labels.  They prove exact set mapping and
+  full-configuration volume preservation, but no molecule, density, or
+  Penrose covariance.
+- `ExactPenrosePhysicalEquation525AllowedFactorNaturality.lean` separates
+  equation-(5.25) `AL(F)` naturality into allowed-set membership and
+  individual Definition-5.3 factor laws.  The finite-product and complete
+  source-operator naturality theorems are derived from those local premises;
+  the premises themselves are not constructed from geometry.
+- `Proposition512Equation538PhysicalMarginalTailBridge.lean` is the corrected
+  equation-(5.38) carrier.  Every residual-placement contribution contains
+  the concrete retained Penrose operator applied to the normalized
+  pushforward of the quotient marginal.  The earlier marginal-only scalar
+  formulation was rejected.  The surviving `termwise` premise now exposes
+  the exact missing covariance and factorial collapse, and no Penrose operator
+  is commuted with an infinite `tsum`.
+- `Proposition512Equation539PhysicalIntegratedBridge.lean` proves the regular
+  fixed-class, fixed-representative integration bridge.  Fixed-`k` operator
+  placement, pointwise signed-tail input identification, and whole-series
+  Penrose--`tsum` compatibility are three separate hypotheses.  Explicit
+  term integrability and an integrated-norm majorant justify the nonroot
+  integral--series interchange and yield the root-scaled signed
+  equation-(5.32) term.
+- `Proposition512Equation538PhysicalRetainedNormalizationCoordinates.lean`
+  restricts the root-fixed ambient permutation to retained and discarded
+  label carriers, lifts both restrictions to measure-preserving configuration
+  equivalences, and proves exact split/merge commutation.  It contains no
+  physical covariance claim.
+- `Proposition512Equation538PhysicalTailFactorialCollapse.lean` proves the
+  exact `1/k!` coefficient for the concrete coupled regular and signed-error
+  terms under explicit per-subset anchors, `Faithful`, placement constancy,
+  anchor identification, and subset constancy.  Those inhabitants remain
+  unproved and must not be treated as automatic consequences of Remark 5.13.
+- `Proposition512Equation538PhysicalTailOrbitFactorialCollapse.lean` is the
+  paper-faithful main route.  It assumes no individual placement-term
+  constancy.  Under explicit anchors and `Faithful`, each residual `tsum`
+  becomes its full permutation numerator; covariance is required only for
+  those complete numerators across tail subsets.  The conclusion retains
+  `1/(|M|_p-s)! * orbitNumerator` and therefore matches equations
+  (5.34), (5.37), and (5.38).  The term-constant module above is only a
+  stronger sufficient special case.
+- `Proposition512Equation538PhysicalMarginalNormalizationCoordinates.lean`
+  gives the direct source-to-normalized discarded and retained configuration
+  equivalences for the actual marginal split.  It proves the inverse full-map
+  merge formula and exact volume/integral transport, but no integrand
+  covariance.
+- `Proposition512Equation538PhysicalTailOrbitCovarianceBoundary.lean` replaces
+  the earlier opaque aggregate covariance premise by explicit per-subset
+  anchor carriers, `Faithful`, permutation transports to the chosen normalized
+  representative, and termwise covariance along `permutationToFiber`.  It
+  derives the complete orbit numerator and factorial average without any
+  placement-term constancy.  The physical inhabitants remain unconstructed.
+- `Proposition512Equation539PostL1Orbit.lean` constructs each normalized
+  post-L1 orbit integral once per dependent class/permutation index and proves
+  it equals the matching physical equation-(5.32) orbit term.  Its outer
+  theorem uses equation (5.34) in the correct direction; no class aggregate is
+  repeated once per permutation.  The `SignedError` branch remains separate
+  from both upper and actual recurrence errors.
+- `Proposition512Equation539PhysicalOrbitAssembly.lean` packages the remaining
+  global equation-(5.39) identity on the regular post-L1 orbit plus the supplied
+  actual `O1` orbit.  Both series carry genuine summability fields.  The module
+  proves conversion to `Definition512Equation539IntegratedBoundary` and the
+  regular Definition-5.11 class-sum form, while leaving the actual orbit
+  syntactically unchanged.  The global identity itself is still a field, not a
+  proved theorem from the physical expansion.
+- `Proposition512Equation539PhysicalErrorIntegratedBridge.lean` and the two
+  physical raw-term bridge modules provide the signed-error fixed-class
+  analogue and identify normalized regular/error representatives with their
+  literal physical raw equation-(5.32) terms.  The error result is signed and
+  is neither the upper error nor the actual recurrence error.
+
+The most important semantic boundary is unchanged: none of these results
+constructs `Definition512Equation539IntegratedBoundary`.  The exact finite
+factorial algebra is now available conditionally, but its physical full-orbit
+covariance and placement-faithfulness inhabitants remain open, as do the outer
+tail-to-post-L1 identification, actual equation-(5.17) error-orbit provenance,
+and construction of the global grand-canonical/integral--series equality.
+The signed exact-error post-L1 branch must not be identified with either the
+direct unsigned upper error term or the actual recurrence error.

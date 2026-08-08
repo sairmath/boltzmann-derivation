@@ -24,7 +24,12 @@ arbitrary algebraic operator is asserted.
 The tail-integrability and non-root integral--series fields below are the
 analytic inputs already required by the target post-`L1` boundary.  They are
 unrelated to the new cross-carrier identification and cannot be derived from
-the equation-(5.35) pointwise series alone.
+the equation-(5.35) pointwise series alone.  Every field is indexed by the
+normalized no-link physical support predicate; a linked normalized exact
+error representative creates no sector, chart, or analytic obligation.  The
+local sector's Definition-1.6(7) estimate remains an explicit conditional
+boundary here; the next strict source-coherence module must derive it from the
+physical complement-collapse boundary.
 -/
 
 namespace Boltzmann.HardSphere
@@ -248,31 +253,43 @@ structure Definition538Equation517ActualErrorPostL1ConstructorBoundary
     (i : Fin parameters.L)
     (family :
       Definition512CurrentLayerGrandCanonicalPartialRealization data i)
-    (sectors : Definition538Equation517NormalizedActualErrorSectorFamily
+    (sectors : Definition538Equation517PhysicalActualErrorSectorFamily
       (s := s) data i family)
     (realizations :
       Definition57ExactFErrorEquation532UpperRealizationFamily
         d (i.1 + 1) (parameters.definition57ParametersAt i) s
         parameters.epsilon parameters.positiveLayerWidth) : Prop where
-  realization_chart : ∀ M normalized,
+  realization_chart : ∀
+      (M : Definition57ExactFError
+        (parameters.definition57ParametersAt i) (i.1 + 1) s)
+      (support : Definition538Equation517ActualErrorPhysicalSupport M),
     (realizations M).flow.dynamics.labels =
-      remark513PhysicalNormalizedLineLabeling M.1 normalized
-  tail_integrable : ∀ M normalized k,
+      remark513PhysicalNormalizedLineLabeling M.1 support.1
+  tail_integrable : ∀
+      (M : Definition57ExactFError
+        (parameters.definition57ParametersAt i) (i.1 + 1) s)
+      (support : Definition538Equation517ActualErrorPhysicalSupport M) k,
     Definition538Equation517ActualErrorTailIntegralBoundary
-      (sectors M normalized k)
+      (sectors M support k)
   fixedTailMajorant_eq_unsignedPreviousFactorialTail :
-    ∀ M normalized k configuration,
+    ∀ (M : Definition57ExactFError
+        (parameters.definition57ParametersAt i) (i.1 + 1) s)
+      (support : Definition538Equation517ActualErrorPhysicalSupport M)
+      k configuration,
       definition538Equation517PhysicalMajorantFactorialTailTerm
-          sectors M normalized k configuration =
+          sectors M support k configuration =
         (realizations M).unsignedOperator
           (definition538Equation535PreviousFactorialTailTerm data i
             M.1.data.incidence.lineCount k)
           configuration
-  nonroot_integral_tsum : ∀ M normalized
+  nonroot_integral_tsum : ∀
+      (M : Definition57ExactFError
+        (parameters.definition57ParametersAt i) (i.1 + 1) s)
+      (support : Definition538Equation517ActualErrorPhysicalSupport M)
       (root : MoleculeRootConfiguration d M.1.data),
     Definition538IntegralTsumBoundary volume
       (definition538Equation517ActualErrorFactorialTailNonrootTerm
-        sectors M normalized root)
+        sectors M support root)
 
 namespace Definition538Equation517ActualErrorPostL1ConstructorBoundary
 
@@ -285,7 +302,7 @@ variable {d s : ℕ} {parameters : Definition48Parameters}
   {i : Fin parameters.L}
   {family :
     Definition512CurrentLayerGrandCanonicalPartialRealization data i}
-  {sectors : Definition538Equation517NormalizedActualErrorSectorFamily
+  {sectors : Definition538Equation517PhysicalActualErrorSectorFamily
     (s := s) data i family}
   {realizations :
     Definition57ExactFErrorEquation532UpperRealizationFamily
@@ -305,9 +322,9 @@ theorem toActualErrorPostL1Boundary
   realization_chart := boundary.realization_chart
   tail_integrable := boundary.tail_integrable
   physicalMajorant_hasSum := by
-    intro M normalized configuration
+    intro M support configuration
     simpa only [boundary.fixedTailMajorant_eq_unsignedPreviousFactorialTail
-      M normalized] using
+      M support] using
         definition538Equation535UnsignedPreviousFactorialTailTerm_hasSum
           data decomposition analytic compatibility realBoundary i
             realizations M configuration

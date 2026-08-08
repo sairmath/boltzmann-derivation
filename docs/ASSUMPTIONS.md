@@ -33,9 +33,9 @@ proof obligations and do not enter the external-input signature.
 | PAPER-INITIAL-DATA | Dimension, normalized nonnegative initial density, and bound (1.17) | hypothesis of Theorem 1 | Theorem 1, Section 1.5 | Retain exactly as premises of the faithful theorem. |
 | PAPER-SOLUTION | Existence of the stated Boltzmann solution on `[0,T]` with initial value `f_0` and bound (1.16) | hypothesis of Theorem 1 | Theorem 1, Proposition A.1, Sections 6 and 14 | Retain as a premise; do not import a general Boltzmann existence theorem. |
 | EXT-ALEXANDER-ORIGINAL | Almost-everywhere regularity and flow properties of ordinary hard-sphere dynamics | project-added external input | Proposition 1.2 and Definition 1.3 | Expose an explicit `OriginalHardSphereRegularityInput`. |
-| EXT-ALEXANDER-MODIFIED | Almost-everywhere regularity of the concrete extended and truncated dynamics | project-added external input | Remark 3.16 and Proposition 4.5(1) | Expose an explicit `ModifiedHardSphereRegularityInput` until the transfer argument is formalized. |
-| EXT-BFK-ORDINARY | Uniform collision-count bound for ordinary hard balls | project-added external input | Proposition 4.5(6) and Section 15 | Expose an explicit `OrdinaryCollisionCountInput`. |
-| EXT-BFK-SUBCOLLECTION | The same reflection bound for billiard tables formed from a subcollection of pair-exclusion constraints | project-added external input | Appendix A and Proposition 15.2 | Expose an explicit `SubcollectionCollisionCountInput` until the BFK proof transfer is formalized. |
+| EXT-ALEXANDER-MODIFIED | Almost-everywhere regularity of the concrete extended and truncated dynamics | project-added external input | Remark 3.16 and Proposition 4.5(1) | Expose `Proposition45AlexanderRegularityInput` for supplied E/T realizations until the transfer argument is formalized. |
+| EXT-BFK-ORDINARY | Uniform collision-count bound for ordinary hard balls | project-added external input | last sentence of Proposition 4.5(5) and Section 15 | Expose the exact ordinary field of `Proposition45BFKTypeCollisionInput`. |
+| EXT-BFK-SUBCOLLECTION | The same reflection bound for billiard tables formed from a subcollection of pair-exclusion constraints | project-added external input | Appendix A and Proposition 15.2 | Expose the E subcollection field of `Proposition45BFKTypeCollisionInput` until the BFK proof transfer is formalized. |
 
 The four `EXT-*` rows are the complete project-added external-input list found
 by the M0 audit of the paper proof. They are deliberately narrower than the
@@ -108,7 +108,8 @@ reference [1].
 
 ### Required interface
 
-For every dimension `d >= 2`, particle number `N`, and diameter `epsilon > 0`,
+For every dimension `d >= 2`, positive particle number `N`, and diameter
+`epsilon > 0`,
 with
 
 ```text
@@ -132,10 +133,45 @@ the Alexander input.
 
 ### Lean status
 
-`project-added external input` until Alexander's result is separately
-formalized. The thesis is not included in the workspace, and the paper gives no
-theorem number, so this specification must not be strengthened on the basis of
-an unaudited recollection of [1].
+`Boltzmann.HardSphere.OriginalHardSphereRegularityInput` is the explicit
+project-added external-input type. It supplies a certificate for every
+`d >= 2`, `N >= 1`, and `epsilon > 0`; no inhabitant is postulated. The
+zero-particle sector is constructed internally as the identity flow with no
+collisions or exceptional states. The positive-sector certificate keeps the
+single closed null set and the literal subtype `D_N^epsilon \ Z`, uses
+Definition 1.1 collision events without importing Definition 3.7's later sign
+condition, separates the no-simultaneous conclusion from the trajectory
+definition, and includes the uniform collision bound, measurable equivalence,
+exact measure preservation, and semigroup law.
+
+The inverse-pullback operator and its mass-preservation theorem are derived
+from that certificate. The exceptional set is not definitionally erased;
+instead, the project proves that deleting it leaves the ambient restricted
+Lebesgue measure unchanged. The input remains external until Alexander's
+result is separately formalized. Alexander's primary thesis has now been
+source-audited: its finite-system construction glues incoming and outgoing
+momenta at collision boundary points and proves local diffeomorphism
+statements on the resulting quotient manifold. Therefore the current
+raw-domain certificate deliberately does not require ambient local
+`C-infinity` extensions of the paper's left-continuous representative.
+`HardSphere/CollisionQuotient.lean` retains a clearly named raw reflection
+quotient for algebraic use and also constructs Alexander's exact wall-free
+ordinary-locus quotient. The singular set consists of grazing contacts and
+contacts in which one particle belongs to two simultaneous pairs; separated
+simultaneous pairs are retained because their orthogonal reflections commute.
+The singular set is proved closed and Borel, its complement is open and
+Borel, and elastic reflection is proved to preserve the ordinary locus. The
+quotient smooth atlas, flow descent, and smooth-equivalence proof remain a
+separately tracked part of Proposition 1.2(3), not an additional external
+axiom.
+
+The internal bridge to this carrier is now proved: Definition 1.1 turns every
+active contact into a collision, no-simultaneity makes the active-contact
+graph a matching, and a grazing collision would contradict the required
+velocity discontinuity. Hence every state selected by an
+`OriginalHardSphereFlowCertificate` lies in Alexander's ordinary locus. This
+removes no part of the remaining external obligation to construct the
+certificate or the smooth quotient atlas.
 
 ## 5. EXT-ALEXANDER-MODIFIED
 
@@ -175,9 +211,17 @@ input.
 
 ### Lean status
 
-`project-added external input` in the first conditional release. It can be
-removed once the Alexander exceptional-set argument has been formally adapted
-to each concrete modified dynamics.
+`Boltzmann.HardSphere.Proposition45AlexanderRegularityInput` is the explicit
+project-added input for supplied total E- and T-realizations. One common null
+set controls well-definedness and finite collision counts on every bounded
+interval. Fixed-time collision nullity remains a separate `forall t` field,
+so it is not strengthened to a single exceptional set containing collisions
+at all times. The exact Definition-3.7 representation proves internally that
+two distinct collision pairs cannot occur simultaneously; the substantive
+external content is therefore realization/uniqueness, finite-time
+nonaccumulation, and fixed-time nullity. The input implies exactly
+`Proposition45Part1Claim` and can be removed once the Alexander argument has
+been adapted formally.
 
 ## 6. EXT-BFK-ORDINARY
 
@@ -190,7 +234,8 @@ no. 3, 695-708, reference [15].
 ### Invocation locations and exact bound
 
 - Page 179, opening of Section 15.1 and proof of Proposition 15.2.
-- Page 187, Appendix A, proof of Proposition 4.5(6).
+- Page 187, Appendix A, proof of the collision-bound sentence in Proposition
+  4.5(5), which Appendix A labels as part (6).
 
 For an ordinary regular hard-sphere trajectory with `N` particles, the paper
 uses the uniform bound
@@ -204,16 +249,19 @@ initial state, elapsed time, and diameter `epsilon`.
 
 ### Lean status
 
-`project-added external input`. Its initial specification should quantify over
-the regular trajectories to which the billiard theorem applies. The paper does
+`Proposition45BFKTypeCollisionInput.ordinary_bFK` is the explicit
+project-added premise, quantified over the supplied ordinary regular-flow
+certificate. The structure keeps the exact numerical `bFKCollisionBound` and
+requires a separate comparison with the common `(d,N)` bound. The paper does
 not provide the original BFK theorem number, so singular-trajectory extensions
-or stronger variants must not be inferred without inspecting [15].
+or stronger variants are not inferred.
 
 ## 7. EXT-BFK-SUBCOLLECTION
 
 ### Invocation locations
 
-- Pages 187-188, Appendix A, proof of Proposition 4.5(6).
+- Pages 187-188, Appendix A, proof of the collision-bound sentence in
+  Proposition 4.5(5), which Appendix A labels as part (6).
 - Page 179, Proposition 15.2 and footnote 17.
 
 ### Required interface
@@ -250,9 +298,13 @@ stated as "the same proof in [15] carries over."
 
 ### Lean status
 
-`project-added external input` until that geometric transfer is proved. It
-must not be derived silently from an input whose conclusion concerns only the
-ordinary full exclusion table.
+`Proposition45BFKTypeCollisionInput.extended_subcollection_bFK` is the
+explicit project-added premise until that geometric transfer is proved. The
+same structure keeps the T-dynamics uniform bound and the common dominating
+function explicit because deriving them from the cluster invariant has not
+yet been formalized. `Proposition45BFKTypeCollisionInput.collisionBoundSpec`
+only assembles these premises; it does not silently derive the subcollection
+result from the ordinary full exclusion table.
 
 ## 8. Proposition 15.2 remains internal
 
@@ -323,6 +375,17 @@ These are proof dependencies, but not bibliography-supplied external inputs.
 | Generalized Gronwall estimate with kernel `(t-s)^(-1/2)` | Proposition A.1, page 189 | Background analysis lemma; project-local if absent from mathlib. |
 | Boltzmann mass conservation | Proof of Theorem 1 on page 62 | Internal kinetic theorem or reviewed solution-interface field. |
 | Piecewise injectivity and volume preservation of E/T collision strata | Appendix A, equations (A.1)-(A.2) | Internal hard-sphere theorem once the regularity and finite-collision inputs are supplied. |
+| Semantic realization of the Definition-3.17 history reduction | Definition 3.17 and Footnote 6 | `Definition317ReductionOracleExtensionInvariant` defines a strong extension-invariance target, not a completed bridge. No inhabitant is constructed, and the event primitives still inspect the terminal outgoing germ; a history-local event reformulation, finite reconstruction, empty-line completion, and uniqueness are internal open obligations, not an external citation input. |
+| Completeness and extension independence of the Definition-4.3 reduction oracle | Definition 3.17, Remark 3.9, and Definition 4.3 | `Definition43ReductionRelationSemanticallySound` is only one-way: each accepted view has a genuine reduction witness on some global extension. It does not classify every reduction candidate or relate all admissible extensions. Those stronger properties remain internal open obligations and are not supplied by `SemanticallyCertifiedDefinition43TruncationContext`. |
+| Atom-count/particle-line gate equivalence in Definition 4.3 | Equation (4.2), Proposition 4.5(5), and Definition 4.6 | `Definition43AtomParticleSizeNotationBridge` is explicit and unproved; it must be established from the source semantics rather than assumed silently. |
+| Final-time cluster bounds imply all-prefix E-history bounds | Definition 4.6 and proof of Proposition 4.7 | Isolated as `Definition46FinalBoundsImplyPrefixBoundsClaim`; requires time consistency/monotonicity of semantic C-reductions and remains an internal theorem target. |
+| E/T coincidence on the truncated domain | Proposition 4.7 | `Proposition47SourceStatement` is exact but unproved; its two operator consequences are proved conditionally from the trajectory claim and explicit summability. |
+| E/O comparison, E semigroup, transport-integral preservation, and T-cluster invariant | Proposition 4.5(2)-(5) | Exact fields of `Proposition45SourceStatement`; they remain internal theorem targets after the Alexander/BFK inputs are supplied, not additional bibliography assumptions. |
+| Positive equation (4.9) and positive/signed flow compatibility | Equations (4.9) and (4.13)-(4.16) | `Definition48Equation49` and `Definition48PositiveSignedCompatibility` are explicit and unproved. The signed telescope is proved conditionally, but it is not silently identified with the nonnegative E/T fiber sums. |
+| Measurability, finiteness, and convergence for truncated/error correlations | Equations (4.11), (4.17), and (4.18) | Error-domain restriction integrability, finiteness of the positive `ENNReal` correlation, signed tail integrability, and signed series summability are fields of `Definition48DecompositionBoundary` and `Definition48CorrelationAnalyticBoundary`; no existence theorem is asserted. |
+| Restriction and restart compatibility for partial dynamics | Definition 5.1, Definition 5.3, and Remark 5.2 | The subset-indexed rule family, agreement of the `[N]` member with a chosen full dynamics, and agreement of elapsed composed flow with an absolute admissible history are explicit inputs. They are not automatic for an arbitrary history-dependent governing predicate. |
+| Cluster and Penrose decomposition from the Definition-5.3 indicators | Lemmas 5.5-5.6, Definition 5.7, and Proposition 5.10 | Lemmas 5.5-5.6 are proved conditionally from explicit reduction, almost-everywhere, reconstruction, support, continuation, and summability inputs. Exact deleted clusters, the certified boundary product (5.10), the static possible-overlap graph, equations (5.20)--(5.24), target-graph identification for every supplied creation trace, retained/discarded carriers, reverse all-O deletion, target-cluster bound transport, and the regular retained-boundary operator (5.29) are constructed. Supplied whole-component restrictions transport the exact incidence, cluster, recollision, graph, label, O-count, sign, and discarded-C-molecule data; rerooting then proves the complete retained regular/error representative disjunction. The current literal equation-(5.25)--(5.26) carriers, local split witnesses, signed-series reindexing, and disjoint regular/error split are formalized only as conditional audit interfaces. A compiled counterexample proves the unrestricted equation-(5.26) boundary impossible when an initial link crosses the retained/discarded partition. The physical Sections-5.1--5.2 carriers must instead impose `linkCount = 0`, and equation (5.25) must identify raw representatives up to an isomorphism preserving every physical label. These are definition-level corrections, not external assumptions. The conditional physical equation-(5.27) boundary supplies a full singleton `ComponentRestrictionRealization` for every base component, derives each exact target edge and physical line label, totalizes Definition-5.3 factors off component support, and proves the pointwise and multiplication-operator product split. For (5.28), signed partial-flow composition and commutation require explicit universal summability and both Fubini orders. The rooted partition, Definition-5.3 indicator locality, selected-forest reindexing of the certified middle, retained-coordinate locality, and the conditional regular retained-block identification with equation (5.10) are proved. The carrier bridge physically aligns every retained and discarded indexed component by full singleton restrictions and transported labels. The event-supported Lemma-5.6 operator bridge identifies each localized partial-flow factor with its molecule-prescribed counterpart only after the indicator and under explicit summability, never as a bare-flow equality. The final theorem `definition510Equation528_regularDefinition317Regrouping` is specialized to `definition56Definition317ExtensionInvariantComponentPrescriptionPredicates`, whose entries combine the literal Definition-3.17 C-molecule governing equality with the strongest available extension-invariance certificate. Since the retained molecule may contain O-atoms, the theorem also requires a `GeneralMoleculePrescriptionContext` and proof of `definition317ExtensionInvariantGeneralMoleculePrescriptionPredicate` for the retained associated dynamics. Both context families contain explicit reduction-oracle data; neither their construction nor the extension-invariance witnesses are proved unconditionally. Further obligations are the corrected no-link/isomorphism carrier construction, inhabitants of the equation-(5.27) component-restriction/context boundary, both kinds of Definition-3.17 oracle-bearing contexts, all extension-invariance witnesses, the retained strengthened-prescription proof, the Lemma-5.6 flow bridge, universal summability and both Fubini orders, retained-transport compatibility, the equation-(5.28) carrier-bridge inhabitant, unconditional creation traces and restrictions, the initial `S_{M_F} o 1_{M_F}` equality and error-family part of (5.28), the Penrose transport bounds, and the full identity (5.17). |
+| Physical instantiation of the retained equation-(5.17) series | Proposition 5.10 and equation (5.17) | Exact conditional signed-series reindexing, regular/error splitting, retained/discarded fiber equivalences, the literal ambient-complement carrier, the extended complementary partial flow, active-subset molecule and unordered/indexed-family carriers, exact finite transport from a subset-local expansion to the complement boundary, the conditional retained-series assembly, and its exact `time = tau` specialization are internal theorems. The subset-local Lemma-5.6 layer now states the AE reduction equivalence separately and derives the pointwise trajectory-map factorization from explicit physical continuation and partial-to-molecule bridges. Exact Definition-3.17 predicate locking is constructed, while its contexts and oracles remain inputs. The empty active flow, zero-component products, literal empty molecule, and empty component families are constructed. The global assembly still requires the corrected no-link/isomorphism-based equation-(5.25)/(5.26) carriers, compatible physical source and pair operator families, and concrete regular/error complement boundaries. The subset-local expansion still requires supported physical family blocks, universal flow summability, and the equation-(5.6) identity; supported-density transport in (5.7), support transfer, and the typed Definition-5.3 block remain open. Identification of the regular block with equation (5.29), construction and domination of the unsigned error block, and convergence of any global majorant series likewise remain internal obligations, not external assumptions or completed consequences of the boundary structures. |
 | Dirac-localized integral calculus | Definition 7.3 through Section 9 | Project-local measure-kernel or pushforward development; Dirac deltas may not be multiplied as ordinary real functions. |
 
 ## 11. Source ambiguities and audit notes

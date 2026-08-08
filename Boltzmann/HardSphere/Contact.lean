@@ -129,6 +129,26 @@ theorem contactAtNormal_dist {d : ℕ} {ε : ℝ}
   rw [dist_eq_norm, h.1, norm_smul, h.2, mul_one, Real.norm_eq_abs,
     abs_of_nonneg hε]
 
+/-- For positive diameter, the scalar contact equation printed in Definition
+1.1 is equivalent to the existence of an oriented unit collision normal.
+The reverse implication uses the canonical normal `ε⁻¹ • (x - x₁)`. -/
+theorem exists_contactAtNormal_iff_dist_eq {d : ℕ} {ε : ℝ}
+    (hε : 0 < ε) (x x₁ : Boltzmann.Position d) :
+    (∃ ω : Boltzmann.Velocity d, ContactAtNormal ε x x₁ ω) ↔
+      dist x x₁ = ε := by
+  constructor
+  · rintro ⟨ω, hcontact⟩
+    exact contactAtNormal_dist hε.le hcontact
+  · intro hdist
+    let ω : Boltzmann.Velocity d := ε⁻¹ • (x - x₁)
+    refine ⟨ω, ?_, ?_⟩
+    · dsimp [ω]
+      rw [smul_smul, mul_inv_cancel₀ hε.ne']
+      simp
+    · dsimp [ω]
+      rw [norm_smul, Real.norm_eq_abs, abs_of_pos (inv_pos.mpr hε),
+        ← dist_eq_norm, hdist, inv_mul_cancel₀ hε.ne']
+
 /-- A collision jump reverses the sign in the pre-collisional condition. -/
 theorem phaseCollisionMap_isPostcollisional {d : ℕ} {ε : ℝ}
     {z z₁ : Boltzmann.PhasePoint d} {ω : Boltzmann.Velocity d}

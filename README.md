@@ -4,9 +4,12 @@ Lean 4 formalization project for Yu Deng, Zaher Hani, and Xiao Ma,
 *Long time derivation of the Boltzmann equation from hard sphere dynamics*
 (arXiv:2408.07818v3).
 
-Status: M0 is in progress. The current Lean declarations are representation
-spikes and a reviewed quantifier-skeleton candidate. No current declaration is
-advertised as a completed formalization of paper Theorem 1.
+Status: M0 source review remains active, while the M1 molecule foundation,
+M3 hard-sphere, ensemble, and kinetic foundations, and M4 cumulant/truncation
+interfaces are under implementation. The library contains proved paper-level
+definitions and conditional bridge theorems through the first Section-5
+interfaces, but paper Theorem 1, Lemmas 5.5-5.6, and the analytic estimates
+are not yet formalized completely.
 
 The project is mathematically independent of Anderson4D. That repository is
 used only as an engineering-workflow reference.
@@ -35,4 +38,3 @@ explicit ordinary hypotheses until separately formalized.
 - [Paper-to-Lean crosswalk](docs/PAPER_TO_LEAN.md)
 - [Progress log](docs/PROGRESS.md)
 - [Roadmap](docs/ROADMAP.md)
-
