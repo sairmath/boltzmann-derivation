@@ -2228,3 +2228,17 @@ and thereby construct
   for the next stages.
 - The blueprint registry has 4,829 declarations and the axiom registry has
   2,679 declarations.  `lake build Boltzmann` completes in 9,009 jobs.
+
+## 2026-08-08 - Link, precedence, and root-line laws
+
+- Proved the final batch of target-side commuting laws of the canonical
+  cluster reconstruction: initial-link ends commute through the
+  attached-end presentation of the link naming, root lines commute through
+  the finish-layer naming, and precedence commutes in both directions,
+  using that a parent step shares one edge with both atoms so membership
+  in the selected component propagates along every parent chain.  All
+  fourteen target-side clauses of the reconstruction interface are now
+  proved for the canonical reconstruction; the source-quotient
+  equivalences and their clauses are the remaining stage.
+- The blueprint registry has 4,834 declarations and the axiom registry has
+  2,684 declarations.  `lake build Boltzmann` completes in 9,010 jobs.
