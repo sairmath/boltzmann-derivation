@@ -2154,3 +2154,19 @@ and thereby construct
 - The deterministic umbrella has 349 imports, the blueprint registry has
   4,794 declarations, and the axiom registry has 2,644 declarations.
   `lake build Boltzmann` completes in 9,005 jobs.
+
+## 2026-08-08 - Canonical cluster reconstruction carrier
+
+- Started the per-molecule equation-(5.10) carrier boundary inhabitants:
+  for a one-layer molecule with a chosen all-O-deletion normal form, every
+  exact deleted cluster selects a connected component of the O-deleted
+  target, on which deleted clusters and complete components coincide, and
+  the canonical restriction of the target to that component supplies the
+  reconstructed cluster's underlying carrier.  The carrier is proved
+  well-formed and a C-molecule, and carries the canonical
+  component-restriction realization.  The ambient-label assembly into a
+  one-layer C-molecule and the equivalence clauses of the reconstruction
+  interface are the remaining stages.
+- The deterministic umbrella has 350 imports, the blueprint registry has
+  4,799 declarations, and the axiom registry has 2,649 declarations.
+  `lake build Boltzmann` completes in 9,006 jobs.
