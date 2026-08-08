@@ -2333,3 +2333,14 @@ and thereby construct
   incidence clauses follow.
 - The blueprint registry has 4,852 declarations and the axiom registry has
   2,702 declarations.  `lake build Boltzmann` completes in 9,017 jobs.
+
+## 2026-08-08 - Singleton reduction of edge-on-line on C-molecules
+
+- Proved that on a C-molecule the edge-on-line relation of a post-deletion
+  edge reduces to line ownership of its unique representative, in both the
+  canonical-representative and arbitrary-member forms.  Both ends of the
+  canonical reconstruction are C-molecules, so these reductions convert
+  the interface's edge-on-line clauses into plain line-ownership equations
+  for the coming composition.
+- The blueprint registry has 4,854 declarations and the axiom registry has
+  2,704 declarations.  `lake build Boltzmann` completes in 9,018 jobs.
