@@ -2774,3 +2774,9 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition57ExactClusterTargetPortSide_map
 #print axioms Boltzmann.HardSphere.definition57ExactClusterTargetPortEdge_map
 #print axioms Boltzmann.HardSphere.definition57ExactClusterTargetBounds_eq
+#print axioms Boltzmann.HardSphere.definition57ExactClusterTargetAtomLayer_map
+#print axioms Boltzmann.HardSphere.definition57ExactClusterTargetStartLayer_map
+#print axioms Boltzmann.HardSphere.definition57ExactClusterTargetFinishLayer_map
+#print axioms Boltzmann.HardSphere.definition57ExactClusterTargetBottomEnd_edge_map
+#print axioms Boltzmann.HardSphere.definition57ExactClusterTargetTopEnd_edge_map
+#print axioms Boltzmann.HardSphere.definition57ExactClusterTargetLineOfEdge_map

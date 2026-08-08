@@ -2216,3 +2216,15 @@ and thereby construct
 - The deterministic umbrella has 353 imports, the blueprint registry has
   4,823 declarations, and the axiom registry has 2,673 declarations.
   `lake build Boltzmann` completes in 9,009 jobs.
+
+## 2026-08-08 - Remaining layer, end, and ownership commuting laws
+
+- Proved the second batch of target-side commuting laws of the canonical
+  cluster reconstruction: atom layers, start and finish layers, bottom-end
+  and top-end edge identities, and line ownership all commute with the
+  composed target-side equivalences, each reduced to the corresponding
+  restriction naming lemma.  The initial-link ends law, the precedence and
+  root-line equivalence laws, and the source-quotient equivalences remain
+  for the next stages.
+- The blueprint registry has 4,829 declarations and the axiom registry has
+  2,679 declarations.  `lake build Boltzmann` completes in 9,009 jobs.
