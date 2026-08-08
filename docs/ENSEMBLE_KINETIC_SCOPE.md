@@ -1,11 +1,13 @@
 # Grand-canonical and kinetic source scope
 
-Status: equations (1.6)-(1.14) are frozen at the definition level; the
-geometric interpretation of equation (1.15) remains under explicit review.
+Status: equations (1.6)-(1.14) and Section 4.3's equations (4.9)-(4.18) are
+frozen at the definition level; the geometric interpretation of equation
+(1.15) remains under explicit review.
 
-This note records the exact source conventions used by the first statistical
-and kinetic modules. The source is arXiv:2408.07818v3, printed pages 5-6, in
-the file `../paper/2408.07818v3.pdf` relative to the independent project root.
+This note records the exact source conventions used by the statistical and
+kinetic modules. The source is arXiv:2408.07818v3, principally printed pages
+5-6 and 36-37, in the file `../paper/2408.07818v3.pdf` relative to the
+independent project root.
 
 ## 1. Grand-canonical sector law
 
@@ -45,9 +47,12 @@ equation (1.11) literal. The sector measure applies `1/N!` to the measure with
 density `W_0,N`.
 
 The partition function is an extended nonnegative number. Its nonvanishing is
-proved from the vacuum term. Finiteness remains an explicit analytic
-predicate, and that predicate is sufficient to prove that the sum of all
-initial sector masses equals one.
+proved from the vacuum term. For `epsilon > 0`, finiteness is now derived from
+the normalization of `f_0`: Tonelli's theorem gives unit integral for every
+unconstrained finite product, the non-overlap indicator can only decrease a
+sector integral, and the resulting terms are dominated by the exponential
+series with activity `epsilon^(-(d-1))`. Thus total initial mass one has no
+additional partition-function hypothesis.
 
 ## 2. Correlation function
 
@@ -64,6 +69,51 @@ This is a rescaled grand-canonical factorial correlation. It is not a
 fixed-particle-number marginal. There is no additional `s!`, binomial
 coefficient, or normalization factor. The append operation retains the first
 `s` labels and places the integrated labels in the final `n` coordinates.
+
+### 2.1 Truncated and error correlations
+
+**Source:** Section 4.3 and Definition 4.8, printed pages 36-37, equations
+(4.9)-(4.18).
+
+Equation (4.9) first identifies the original final density with E-evolution
+of the supported initial density and then writes final E-evolution as `L`
+applications of the time-`tau` E-operator. For every positive layer `ell`,
+(4.10) partitions configuration space into the truncated and error domains.
+Proposition 4.7 gives the domain-restricted E/T comparison used in (4.11),
+and (4.12) defines the signed error operator
+
+```text
+S_(ell,N)^err(tau)
+  = (S_N^E(tau) - S_N^ell(tau)) composed with 1_(E_N^ell).
+```
+
+The ordered products in (4.13)-(4.14) put larger layer numbers on the left.
+Equation (4.13) telescopes E-evolution into the ordered truncated evolution
+plus the propagated error terms; (4.15) selects the terminal layer and (4.16)
+names their signed sum.
+
+Definition 4.8 applies the same rescaled grand-canonical tail construction as
+(1.11). Equation (4.17) uses the nonnegative truncated sector density at an
+arbitrary layer, whereas (4.18) uses the signed final error density. The
+factor is exactly `epsilon^(s*(d-1))`, each tail has coefficient `1/n!`, and
+the integrated labels occupy the final `n` coordinates.
+
+`HardSphere/TruncatedCorrelation.lean` keeps the two numeric domains
+separate. Truncated sector densities and (4.17) use `ENNReal`; conversion to a
+real truncated correlation requires an explicit finiteness witness. Error
+sector densities and (4.18) are real-valued; every Bochner tail integral and
+the resulting series carry explicit integrability and summability evidence.
+No sign condition is imposed on the error correlation.
+
+Equation (4.10), the ordered-product identities (4.14)-(4.15), and the finite
+telescope are proved. Equation (4.11) is proved conditionally from a supplied
+Proposition-4.7 comparison and error-domain integrability. Equations (4.13)
+and (4.16) then follow in the signed realization from those per-layer inputs.
+Equation (4.9) remains an unproved proposition because its positive O/E and
+E-semigroup statements are not supplied by the existing real-valued
+Proposition-4.5 interfaces. `Definition48PositiveSignedCompatibility` keeps
+the required identification between nonnegative and signed fiber sums as a
+separate unproved boundary.
 
 ## 3. Boltzmann-Grad scaling statement
 
@@ -148,9 +198,17 @@ Boltzmann.Statistical.ConfigurationAppend
 Boltzmann.Statistical.SymmetricDensity
 Boltzmann.Statistical.GrandCanonical
 Boltzmann.Statistical.Correlation
+Boltzmann.Statistical.HardSphereEvolution
+Boltzmann.HardSphere.TruncatedCorrelation
 Boltzmann.Kinetic.CollisionOperator
 ```
 
-Flow transport in equations (1.9)-(1.10), the quantitative form of (1.12),
-the final geometry of (1.15), and a reviewed Boltzmann solution predicate are
-separate obligations.
+Flow transport in equations (1.9)-(1.10) is implemented on the explicit
+regular domain, with inverse pullback, ambient zero-extension only as an
+almost-everywhere representative, exact pushforward sector laws, and the
+external `1/N!` coefficient unchanged. Trajectory uniqueness also proves that
+the ambient evolved density is independent almost everywhere of the selected
+Alexander certificate and that the resulting sector measure is independent
+exactly. The quantitative form of (1.12), the final geometry of (1.15), the
+Section-4.3 positive/signed compatibility and analytic boundaries, and a
+reviewed Boltzmann solution predicate remain separate obligations.

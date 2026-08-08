@@ -15,15 +15,6 @@ open scoped NNReal
 
 noncomputable section
 
-/-- Equation (1.3) for one labeled particle on a set of nonnegative times.
-The same velocity is both the slope of the affine position and the constant
-value of the velocity path. -/
-def ParticleFreeFlightOn {d N : ℕ} (γ : RawTrajectory d N) (i : Fin N)
-    (s : Set ℝ≥0) : Prop :=
-  ∃ (x₀ : Boltzmann.Position d) (v : Boltzmann.Velocity d),
-    Set.EqOn (trajectoryPosition γ i) (fun t => x₀ + (t : ℝ) • v) s ∧
-    Set.EqOn (trajectoryVelocity γ i) (fun _ => v) s
-
 /-- The exact free-flight formula is a special case of the older generic
 phase-affine representation, with phase slope `(v, 0)`. -/
 theorem ParticleFreeFlightOn.phaseAffineOn {d N : ℕ}
@@ -134,7 +125,7 @@ theorem FreeFlightTrajectory.piecewiseAffineParticle {d N : ℕ} {ε : ℝ}
     PiecewiseAffineParticle γ i := by
   refine ⟨collisionTimes ε γ, hDiscrete, ?_⟩
   intro a b hab hNoCollision
-  exact h.phaseAffineOn ⟨hab, hNoCollision⟩ i
+  exact h i (CollisionFreeInterval.particle ⟨hab, hNoCollision⟩ i)
 
 end
 

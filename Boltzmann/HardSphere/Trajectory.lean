@@ -187,14 +187,27 @@ def PhaseAffineOn {d N : ℕ} (γ : RawTrajectory d N) (i : Fin N)
   ∃ z₀ w : Boltzmann.PhasePoint d,
     Set.EqOn (fun t => γ t i) (fun t => z₀ + (t : ℝ) • w) s
 
-/-- A literal piecewise-affine realization of “piecewise linear” in
-Definition 3.7(1).  The auxiliary break set is only discrete: it is not
-assumed finite on bounded intervals and need not equal the collision set. -/
+/-- Exact linear free flight of one particle on a specified time set.
+
+The same velocity is both the constant velocity-path value and the slope of
+the affine position path.  This is the source-facing meaning of a linear
+piece in Definitions 3.7--3.8 and equation (1.3); `PhaseAffineOn` above is
+retained only as a more general derived helper. -/
+def ParticleFreeFlightOn {d N : ℕ} (γ : RawTrajectory d N) (i : Fin N)
+    (s : Set ℝ≥0) : Prop :=
+  ∃ (x₀ : Boltzmann.Position d) (v : Boltzmann.Velocity d),
+    Set.EqOn (trajectoryPosition γ i) (fun t => x₀ + (t : ℝ) • v) s ∧
+    Set.EqOn (trajectoryVelocity γ i) (fun _ => v) s
+
+/-- A literal realization of “piecewise linear” in Definition 3.7(1), with
+constant velocity and position slope equal to that velocity on each piece.
+The auxiliary break set is only discrete: it is not assumed finite on bounded
+intervals and need not equal the collision set. -/
 def PiecewiseAffineParticle {d N : ℕ} (γ : RawTrajectory d N)
     (i : Fin N) : Prop :=
   ∃ breakTimes : Set ℝ≥0, IsDiscrete breakTimes ∧
     ∀ a b : ℝ≥0, a < b → Disjoint (Set.Ioo a b) breakTimes →
-      PhaseAffineOn γ i (Set.Ioo a b)
+      ParticleFreeFlightOn γ i (Set.Ioo a b)
 
 /-- Paper Definition 3.7 on the nonnegative time axis.  In particular, the
 discrete collision-time condition remains distinct from the stronger finite

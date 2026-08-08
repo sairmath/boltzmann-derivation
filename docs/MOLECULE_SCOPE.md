@@ -1,7 +1,39 @@
 # Molecule finite-combinatorics scope
 
-Status: source semantics frozen; implementation step 1 (finite incidence
-identities and edge forms) is complete.
+Status: source semantics frozen; finite incidence identities, edge forms,
+oriented particle-line paths, line-end bijections, parent reachability,
+physical layer/root data, initial links, finite particle-line labelings, and
+the basic full/C-molecule classifications are implemented. The maximal
+ov-segment partition and Definition 3.13's component and recollision-number
+foundation are also implemented, including exact maximal oriented path/class
+equivalence, component-preserving path representatives, and Remark 3.14's
+nonnegativity theorem. Definition 3.19's four connectivity predicates are
+implemented over the induced bond components. Definition 3.10 has a certified
+one-step deletion relation and its exact reverse creation relation, with all
+unsupported boundary cases kept out of the source-facing constructors.
+Definition 3.20's five molecule classes are implemented as exact
+representative predicates and Definition-3.3 quotients over edge-identity
+multigraph layer structures.
+Definition 3.17's shifted-window certificates and combinatorial governing gate
+are implemented, including its zero-layer and all-O-deletion branches. A
+strong semantic soundness target specifies how every genuine reduction of
+every admissible extension would have to classify into one
+extension-independent relative view. No inhabitant is constructed, and the
+terminal event primitives still inspect an outgoing germ, so this target is
+not yet a completed history-local semantics bridge.
+Definition 3.22's prescribed transport, reduction indicator, signed operator,
+and unsigned operator and Definition 3.23's associated integrals are
+implemented with explicit typed dynamics and convergence inputs. A fixed
+local-clock shifted reduction certificate is defined, but its carrier-level
+renumbering equivalence to Definition 3.8 remains open; equation (3.9)'s
+printed boundary overlap is retained exactly.
+Proposition 3.25's equations (3.14)-(3.20) are implemented as a single exact
+specification over the five Definition-3.20 quotient families, with all
+existence, finiteness, oracle, and integer-interpretation dependencies kept
+explicit. Definition 8.1(3)'s atom-incidence sub-molecule core is implemented;
+the source does not determine its empty-line, initial-link, or layer-data
+completion. Definition 5.14's root-descent predicate and Remark 5.15's
+Definition-3.19 reformulation are implemented exactly.
 
 This note fixes the finite combinatorial content of molecules in
 arXiv:2408.07818v3. Page references are printed page numbers in the source
@@ -28,8 +60,15 @@ The principal sources are:
 - Definition 3.8, Figure 5, and Remark 3.9, printed page 28;
 - Definition 3.10, printed pages 28-29, and Figure 6 on page 29;
 - Definitions 3.11-3.13, Remark 3.14, and Figure 7, printed page 29;
+- Definition 3.17 and its footnote, printed page 30;
 - Figure 8 and Definition 3.18, equations (3.5)-(3.6), printed page 31;
 - Definition 3.19, printed page 31, and Figure 9, printed page 32;
+- Definition 3.20 and Remark 3.21, printed pages 31-32;
+- Definition 3.22, equations (3.8)-(3.10), printed pages 32-33;
+- Definition 3.23 and Remark 3.24, equations (3.11)-(3.13), printed page 33;
+- Proposition 3.25, equations (3.14)-(3.20), printed page 34;
+- Definition 5.14 and Remark 5.15, printed page 49;
+- Definition 8.1(3), printed pages 67-68;
 - Table 3 in Appendix B, printed page 189.
 
 The paper writes a layered molecule as
@@ -226,6 +265,26 @@ forest. Definition 3.20 later imposes a forest condition only on the special
 molecule classes used there. Those later restrictions must not be installed
 as invariants of every molecule.
 
+The pair is unordered: the factor indexed by `(e_1,e_2) in L` in equation
+(3.9) is symmetric in its endpoints, and later graph constructions treat
+`L` extensionally as an edge set. Distinct stored link identities must
+therefore represent distinct unordered pairs; otherwise both the product over
+`L` and `|L|` would be spuriously multiplied. Bare Definition 3.1 does not
+state `e != e'`, so diagonal pairs remain representable until a later forest
+or loopless-graph predicate excludes them.
+
+Definition 3.22(2), equation (3.9), assigns one factor to each initial link
+and takes their product. Its exponent is the real number
+
+```text
+upsilon = 3^(-d-1).
+```
+
+The PDF prints the value `1` under `distance <= epsilon` and the value
+`epsilon^upsilon` under `distance >= epsilon`. Both displayed conditions hold
+at equality. This source fact must be retained explicitly; it does not justify
+silently replacing either inequality by a strict one.
+
 ### 1.7 Ov-segments
 
 **Source:** Definition 3.1(4), printed page 26; Definition 3.8 and Figure 5,
@@ -245,6 +304,26 @@ Table 3 interprets an ov-segment as a linear trajectory piece with possible
 overlaps in between. Definition 3.8 uses a bijection from maximal ov-segments
 to maximal linear trajectory pieces. Therefore a representation must be able
 to recover maximal ov-segments from line ownership and O-atom traversal.
+
+The implemented foundational slice derives `OSerialNext` from serial passage
+through an O-atom and defines `SameMaximalOvSegment` as the equivalence closure
+of its symmetric form. Its finite equivalence classes are proved to be
+nonempty, pairwise disjoint, exhaustive over all edge identities, and unique
+for each edge. The sole edge of an empty line is proved to form a singleton
+class. The source-facing `OvSegment` is a nonempty nodup oriented edge list;
+every bond has a singleton instance, and every represented path is proved to
+lie in the generated class of its first edge.
+
+The converse is now proved from `LinePathWellFormed`: every generated class
+has a maximal oriented representative, and an oriented ov-segment is maximal
+exactly when its edge finset is the generated class of its first edge. The
+certified bottom-to-top orientation makes `OSerialNext` acyclic, so two nodup
+oriented segments with the same edge finset are equal. Consequently
+`maximalOrientedOvSegmentEquiv` is an actual equivalence between literal
+maximal oriented paths and finite maximal edge classes. The proof also
+supplies first/last edge non-extension lemmas and preserves the singleton
+empty-line convention. This equivalence is the bridge used by Definition
+3.8's trajectory-piece bijection.
 
 ### 1.8 Global molecule invariants
 
@@ -418,7 +497,8 @@ edge is not an adequate description.
 **Source:** Definition 3.11 and Figure 7, printed page 29; Definition 3.12 on
 the same page.
 
-Delete every O-atom as in Definition 3.10, leaving only C-atoms. The connected
+Delete every O-atom as in Definition 3.10, leaving a molecule with no O-atoms
+but possibly retaining atom-free edges and particle lines. The connected
 components `(M_1,...,M_k)` of the resulting molecule are the clusters of the
 original molecule. Definition 3.12 calls a molecule with only C-atoms a
 C-molecule and states that clusters are C-molecules.
@@ -488,6 +568,14 @@ rho(A) = #bond(A) + #comp(A) - |A|,
 together with a proof that `|A| <= #bond(A) + #comp(A)`, or equivalently an
 integer-valued definition followed by a nonnegativity theorem.
 
+The implementation follows the latter route. It retains bond identities in
+`bondsWithin`, proves the finite multigraph inequality
+`|A| <= #bond(A) + #comp(A)` by a rooted spanning-forest injection, and then
+derives `recollisionNumber_nonneg`. Parallel bonds and loops contribute to the
+bond count, while connectivity is computed in the underlying induced simple
+graph. No parent-acyclicity hypothesis is needed for this graph-theoretic
+inequality.
+
 ### 1.15 Particle lines occurring in and crossing a layer
 
 **Source:** Definition 3.18, printed page 31, equations (3.5)-(3.6); Figure 3,
@@ -546,6 +634,81 @@ Connectivity here is connectivity of the atom-bond subgraph on `A`. It must
 not be replaced by equality of particle-line owners or by connectivity in the
 cluster graph.
 
+`RawIncidence.LineIntersectsAtomSet` and `LinesConnectedVia` encode the first
+two bullets directly. `connectedComponentAtomsAt` recovers the exact induced
+component of a chosen anchor and is proved independent of the anchor inside a
+component; `LineConnectedToCycleWithin` tests the recollision number of that
+particular component. `MoleculeData.FormsInitialLinkWithin` uses the unique
+bottom-end/line bijection and introduces no matching assumption on initial
+links.
+
+### 1.17 Sub-molecules
+
+**Source:** Definition 8.1(3), printed pages 67-68.
+
+For an atom subset `M' subseteq M`, the paper regards `M'` as a molecule by
+turning every bond between an atom of `M'` and an atom of `M\M'` into a free
+end at its retained endpoint. Thus the printed operation determines the
+retained atom incidences and the boundary form of every crossing bond.
+
+Definition 8.1(3) does not say how empty particle lines are distributed, how
+initial links are restricted, what layer bounds the resulting molecule has,
+or how the start and finish layers of its particle-line fragments are chosen.
+Definition 8.3 later gives an explicit empty-end allocation for cutting, but
+that additional convention is not part of Definition 8.1(3). None of these
+unspecified data may be inferred merely from the atom subset.
+
+### 1.18 Proposition 3.25
+
+**Source:** Proposition 3.25, printed page 34, equations (3.14)-(3.20);
+equation (1.32), printed page 14.
+
+Proposition 3.25 assumes the equation-(1.7) initial density and states that
+suitable truncated correlations, cumulants, error terms, and an approximate
+one-particle density can be defined so that all seven displayed relations
+hold. Their source-facing ranges and terms are distinct:
+
+- (3.14) is the final-time decomposition for positive `s <= A_L`;
+- (3.15) is the subset cumulant expansion for every `ell in [0:L]`,
+  positive `s <= A_ell`, and `H subseteq [s]`;
+- (3.16) gives the initial value and the signed `T_{Lambda_ell}` recurrence,
+  with its `T_{Lambda_ell}^{err}` bound and the factor
+  `|log epsilon|^Cstar`;
+- (3.17) is the positive-layer cumulant estimate with the exact root-label
+  filter `r(M)=H`; the `ell=0` case is delegated to Proposition 5.18;
+- (3.18) decomposes `Err=Err1+Err2`, gives `Err(0)=0`, and bounds `Err1` by
+  the `F_{Lambda_ell}^{err}` sum with `r(M)=[s]`;
+- (3.19) bounds the `L1` norm of `Err2` using the complete exponent
+  `-2(d-1)Lambda_ell^2 A_ell`;
+- (3.20) sums the individual `L1` norms over
+  `F_{Lambda_ell}^{trc.err}` and uses the complete exponent
+  `-8(d-1)Lambda_ell` on the preceding-layer error.
+
+The notation `[s]` is one-based. Equation (1.32) sets the real quantity
+`A_L=|log epsilon|` while later using `A_ell` as cardinality bounds; it gives
+no floor, ceiling, or other integer-rounding convention. A faithful formal
+statement must expose that interpretation rather than choose one silently.
+The implemented range equivalence
+`s <= A_L ↔ (s : Real) <= |log epsilon|` records exactly which natural
+particle numbers the printed real bound admits.
+
+### 1.19 Root descent into a particle-line set
+
+**Source:** Definition 5.14 and Remark 5.15, printed page 49.
+
+For a molecule `M` and a subset `H subseteq p(M)`, the notation
+`r(M) descends into H` requires every root particle line to belong to a
+component containing either another root particle line or a particle line of
+`H`. "Another" applies only to the root alternative. A root which itself
+belongs to `H` satisfies the second alternative.
+
+Remark 5.15 expands the condition using Definition 3.19: each root is either
+connected through the complete molecule to a distinct root, connected through
+the complete molecule to a line in `H`, or itself belongs to `H`. This is
+ordinary molecule-component connectivity, not connectivity in the auxiliary
+cluster graph. Proposition 5.16 later uses the predicate, but it is not part
+of Definition 5.14.
+
 ## 2. Source boundaries and forbidden inferences
 
 ### 2.1 Formal layer convention versus overview wording
@@ -568,9 +731,11 @@ layer would create atoms and event times not present in the paper.
 
 Definition 3.1 calls `[ell_1[p]:ell_2[p]]` an interval but does not separately
 print `ell_1[p] <= ell_2[p]`. For an atom-bearing line the inequality follows
-from Definition 3.1(5c). For an empty line it does not. Requiring the inequality
-for every line is the conservative elaboration of the word "lifespan", and its
-status as an elaboration should remain documented.
+from Definition 3.1(5c). For an empty line it does not. The source-exact layer
+certificate therefore derives ordered endpoints only for lines containing an
+atom and leaves empty-line endpoint ordering unconstrained. Any downstream
+use that needs ordered endpoints for every line must state that additional
+elaboration explicitly.
 
 ### 2.2 A simple graph is not faithful
 
@@ -628,20 +793,23 @@ particle-line paths, or any other molecule structure.
 
 ### 2.5 Initial-link multiplicity and incidence
 
-The base definition calls `L` a collection of pairs but does not specify
-ordered versus unordered pairs, distinct endpoints, absence of duplicate
-links, or a matching condition. The drawing and physical meaning are
-symmetric. A first Lean model should retain link identities with two endpoint
-maps, or use unordered pairs only after the required no-loop/no-duplicate
-properties are proved for the paper classes. It must not assume every line is
-in at most one initial link.
+The implemented model retains a finite link identity type and maps it
+injectively to `Sym2 BottomEnd`. This presents an extensional finite set of
+unordered pairs while preserving a concrete identity for graph incidence and
+later products. It does not require the two endpoints of one pair to be
+different. It also does not require the endpoint-incidence relation to be
+injective: one bottom end may occur in several distinct links. Proposition
+10.1 and Proposition 10.4(8) later explicitly use degree-one and degree-two
+initial-link incidence, so a matching invariant would be incorrect.
 
 ### 2.6 Underspecified boundary cases in O-operations
 
 Definition 3.10 explicitly handles a missing external atom when an incident
-edge is a free end. It does not explicitly describe:
+edge is a free end, and Figure 6 states that every displayed external atom
+may be absent. The implemented splice relation therefore sends a serial pair
+of two free ends to one empty end. The source still does not explicitly
+describe:
 
-- a serial pair for which both external atoms are absent;
 - a fixed end incident to the O-atom;
 - the layer assigned to a newly created O-atom;
 - whether the two selected edges for creation may coincide;
@@ -654,26 +822,36 @@ well-formedness proofs. For deletion, cases not justified by the paper should
 be hypotheses or separately reviewed extensions, not arbitrary behavior
 hidden inside a total function.
 
-The natural extension of a serial pair with no external atom is an empty free
-end, but that is an implementation completion inferred from the line
-invariants; it is not printed in Definition 3.10.
+The free/free-to-empty case is the unique result compatible with the particle
+line convention and Figure 6. It is formalized as an explicit constructor,
+not hidden inside a total creation function.
 
 ### 2.7 Empty components and clusters
 
 Deleting O-atoms preserves empty particle lines. Definition 3.11 calls the
-connected components of the remaining C-molecule clusters, but does not spell
-out whether an empty-end-only component belongs to the enumerated cluster
-list. Later passages sometimes separate possible empty ends from a connected
-layer and, still later, explicitly say that empty ends are being allowed as
-clusters for convenience. The base implementation should distinguish
-atom-bearing C-components from empty-line components. Any theorem treating an
-empty line as a cluster must state that convention explicitly.
+connected components of the remaining C-molecule clusters, and later source
+uses explicitly allow empty ends as clusters. The exact implementation uses
+raw edges modulo the connectivity that survives O-deletion. This retains an
+empty-end-only cluster and a C-free serial branch, while providing every edge
+and particle line with a total cluster owner. The older C-atom quotient is
+retained only as a legacy nonempty-cluster interface.
 
 ### 2.8 Same-layer order
 
 Layer monotonicity uses `>=`, so layer values alone do not determine event
 order or descendants. The parent reachability relation remains necessary
 inside each layer. Sorting atoms only by layer would lose source information.
+
+### 2.9 Overlapping cases in equation (3.9)
+
+The two non-strict conditions printed in equation (3.9) overlap at
+`distance = epsilon`, while their displayed values need not agree. The exact
+source-facing Lean object is therefore a relation admitting either printed
+value at that boundary. A deterministic evaluator may be used only after an
+explicit boundary convention is supplied. Off the boundary, the relation is
+proved single-valued. This distinction is measure-theoretically negligible in
+later integrals only after the relevant boundary-null statement is proved; it
+is not a definitional equality.
 
 ## 3. Conservative Lean representation proposal
 
@@ -699,7 +877,7 @@ portSide   : Port -> Side
 edgeForm   : Edge -> bond | end EndStatus | empty
 lineOfEdge : Edge -> Line
 startLayer finishLayer : Line -> Nat
-linkEnds   : Link -> BottomEnd x BottomEnd
+linkEnds   : Link -> Sym2 BottomEnd
 ```
 
 `Port` is a finite type of atomic edge incidences. It is necessary because two
@@ -711,6 +889,53 @@ have identical atom endpoints.
 The implemented incidence layer uses canonical finite identities wrapped by
 a phantom `CarrierKind` tag. Thus atom, edge, port, line, and link identities
 remain different Lean types even when two carrier counts happen to be equal.
+
+The implemented orientation layer derives each bond's unique bottom and top
+ports from `BondOrientationWellFormed`. It then derives the parent and child
+atoms from those ports. No endpoint map is duplicated in `RawIncidence`, and
+distinct parallel bond identities remain distinct witnesses even though the
+derived `Parent` relation is proposition-valued. `ParentAcyclic` supplies
+well-founded induction for `Parent`, `Child`, and the strict descendant order.
+
+The implemented layer slice stores assignments in `LayerData` and keeps their
+requirements in `LayerData.WellFormed`. `AtomLayer` contains only physical
+indices in `[ell_lo, ell_hi]`; `FinishLayer.rootSentinel` is a different type
+constructor. The numerical value `ell_hi + 1` is exposed only by the explicit
+`FinishLayer.endpointIndex` bridge.
+
+The implemented path certificate distinguishes the singleton empty-line case
+from a nonempty bottom-to-top `LineTraversal`. Every traversal step contains
+both a local `SerialAt` witness and the actual oriented parent bond, and the
+traversed edge finset is required to equal the complete ownership fiber. The
+nodup condition and exact fiber equality rule out cycles, branches, and
+disconnected extra edges without collapsing parallel edge identities.
+
+`InitialLinkData.WellFormed` requires its `Sym2 BottomEnd` endpoint map to be
+injective and requires both incident lines to start at physical layer `1`.
+The existence of any link also forces `ell_lo = 1`. Diagonal pairs and shared
+endpoints remain permitted at this foundational level; later forest and
+degree predicates must state their additional restrictions explicitly.
+
+`MoleculeData` dependently bundles one `RawIncidence`, its `LayerData`, and its
+`InitialLinkData`. `MoleculeData.WellFormed` is the integrated certificate for
+the currently implemented Definition 3.1 clauses. It combines exact line
+paths, both atom-valence clauses, parent acyclicity, the source-exact layer
+conditions, and initial-link conditions. The full edge-arity predicate is
+proved from these fields rather than stored a second time. The ov-segment
+equivalence classes, finite partition, exact maximal oriented-path
+equivalence, and endpoint API are derived from the integrated certificate.
+This bundle is the current finite-incidence molecule core; reduction and
+dynamics realization remain downstream obligations.
+
+`LineLabeling` keeps the paper's physical particle labels separate from the
+internal finite `Line` carrier. It is an embedding into a generic ambient
+label type; `Exhaustive` is the additional hypothesis needed to identify the
+ambient particle count with `|M|_p`. `RootEquivalent` compares two labelings
+of one fixed structure pointwise on root lines. For exhaustive representatives
+this relation is proved equivalent to relabeling by an ambient permutation
+that fixes every assigned root label. Thus the quotient retains the root
+assignment, not merely its image set, while all structural molecule data stay
+definitionally unchanged.
 
 An alternative dependent `EdgeShape` representation is acceptable if it
 retains edge identity and all of the same incidence information. Do not use
@@ -731,11 +956,12 @@ The certificate should include at least:
    incidence, so seriality is equality of line owner;
 7. the derived parent relation is acyclic;
 8. parent layers are non-increasing toward children;
-9. start and finish values lie in the printed ranges, with
-   `startLayer <= finishLayer`;
+9. start and finish values lie in the printed ranges, and an atom-bearing
+   line has `startLayer <= finishLayer` as a consequence of item 10;
 10. every atom on a line lies in that line's lifespan;
-11. initial-link endpoints are bottom ends of lines starting at layer `1`, and
-    initial links are absent unless `ell_lo = 1`;
+11. initial-link identities inject into unordered bottom-end pairs, their
+    endpoint lines start at layer `1`, and links are absent unless
+    `ell_lo = 1`;
 12. all stored atom, edge, line, and link data are finite.
 
 Do not replace item 5 with mere connectedness. A connected degree-two
@@ -823,6 +1049,15 @@ automorphism factors. The first implementation should use canonical finite
 carriers or a separately audited structure-isomorphism quotient, rather than
 mixing the two quotients in one opaque equality relation.
 
+`Molecule/Isomorphism.lean` implements the exact carrier-renaming layer. Its
+isomorphisms preserve every raw incidence field, all layer bounds and values,
+initial-link endpoint pairs, and the full well-formedness certificate; the
+file also proves transport for root labels. It deliberately introduces no
+quotient and does not identify carrier isomorphism with Definition 3.3's
+non-root relabeling relation. Any implementation of Definition 3.20's `[M]`
+must combine these notions explicitly and keep the automorphism accounting
+visible.
+
 ### 3.6 O-suppression and creation
 
 Define one-step O-deletion as a structure-preserving relation or a partial
@@ -848,27 +1083,50 @@ edge twice without source justification, violates the four-incidence rule, or
 creates a parent cycle. The theorem that creation and deletion are inverse
 should state the exact supported boundary hypotheses.
 
+`Molecule/OSurgery.lean` implements this interface as a partial certified
+relation. `ODeletionSite` identifies exactly four distinct incident edges and
+the two serial particle-line strands. `ODeletion` records the edge quotient,
+the retained-carrier equivalences, local sides, edge forms, particle lines,
+layers, ends, initial links, and maximal ov-segment preservation. Its splice
+relation contains exactly the four Figure-6 cases: bond/bond gives a bond,
+bond/free and free/bond give a free nonempty end, and free/free gives an empty
+end. It has no constructor for a fixed end at the deleted atom.
+`OCreation source target` is
+definitionally `ODeletion target source`, so the inverse laws are exact.
+Source and target well-formedness are explicit certificate fields; the file
+does not yet construct a target from arbitrary admissible source data or prove
+independence of a sequence of deletions.
+
 ### 3.7 Cluster representation
 
-Construct the C-skeleton by certified O-suppression. Define clusters first as
-the connected components containing C-atoms. Track empty-line components in a
-separate finite set until a theorem explicitly adopts the later convenience
-of calling them clusters.
+Construct the exact all-O-deleted cluster carrier before choosing a standalone
+C-molecule realization. Raw edge identities are quotiented by connectivity
+through C-atoms and O-serial continuation after every O-atom is removed. This
+retains atom-bearing C-components, C-free serial branches, and isolated empty
+ends in one uniform carrier.
 
 Define the auxiliary cluster graph as an edge-identified multigraph:
 
 ```text
-ClusterVertex := atom-bearing C-components
-ClusterEdge   := O-atoms that reach a C-component on each of their two lines
+ClusterVertex := all exact all-O-deleted edge components
+ClusterEdge   := all original O-atom identities
 ```
 
-The endpoint map records the two reached clusters. It may produce parallel
-edges; do not quotient by endpoint pair. If an O-atom does not reach C-atoms
-on both strands, keep that as a separately classified O-atom rather than
-inventing a cluster endpoint.
+The endpoint map records the exact deleted-cluster owners of the two serial
+strands. It is total, may be a loop, and may produce parallel edges; never
+quotient by endpoint pair.
 
 The predicate that a cluster graph is a forest belongs to downstream molecule
 classes such as Definition 3.20, not to `Molecule` itself.
+
+`Molecule/DeletedClusters.lean` implements the source-facing edge quotient,
+and `Molecule/DeletedClusterGraph.lean` implements its exact auxiliary
+multigraph. `Molecule/Clusters.lean` retains the earlier C-atom-bearing API for
+legacy consumers only; it is not the final source carrier for Definitions
+3.11, 3.20, or 5.7. The simultaneous exact quotient remains separate from
+`Molecule/OSurgery.lean`'s one-step carrier-explicit relation. A canonical
+all-O suppression as a full `MoleculeData`, agreement with repeated one-step
+deletions, and deletion-order independence remain separate obligations.
 
 ### 3.8 Exact recollision arithmetic
 
@@ -920,6 +1178,21 @@ This identity explains why parallel cluster edges and exact O-atom identities
 matter. It should be proved from the incidence representation before use, not
 taken as part of Definition 3.11.
 
+`Molecule/RecollisionMultigraph.lean` now packages the literal induced raw
+bond multigraph and proves that its circuit rank is exactly the existing
+Definition-3.13 recollision number. `Molecule/ODeletionCSkeleton.lean` and
+`HardSphere/ODeletionExactClusterRecollision.lean` prove that one certified
+O-deletion preserves the exact cluster C-skeleton multigraph, including both
+endpoint slots. `Molecule/CMoleculeCSkeleton.lean` and
+`HardSphere/CMoleculeExactClusterRecollision.lean` identify an exact cluster
+inside a C-molecule with the induced raw bond multigraph of its complete
+component. Iteration in
+`HardSphere/RootedPenroseCreationRecollisionCounts.lean` yields exact
+target-cluster/base-component recollision equality and transfers the
+`Gamma` bound for every supplied certified creation trace. It introduces no
+trace-existence claim and retains loops, parallel bonds, C-atom-free clusters,
+and atom-free components.
+
 ### 3.9 Per-layer induced structures
 
 When later code needs `M_k` as a molecule rather than only an atom set, define
@@ -937,7 +1210,406 @@ For `rho(M_k)`, use only bonds between atoms in `M_k`, exactly as Definition
 `p(M_k)` and `r(M_k)`, use the lifespan formulas instead of inferring the sets
 from which restricted edges happen to remain.
 
-### 3.10 Relationship to the current M0 spike
+### 3.10 Definition 3.20 molecule classes
+
+`Combinatorics/FiniteMultigraph.lean` separates finite vertex and edge
+carriers and maps each edge identity to an unordered endpoint pair. Its
+connectivity relation forgets edge identity, but its rank and forest predicate
+count every loop and parallel edge. A proved injection gives
+`V <= E + C`, hence the integer circuit rank `E - V + C` is nonnegative;
+rank zero is equivalent to the explicit rooted-forest bijection.
+
+`Molecule/Definition320.lean` supplies the original layer C-skeleton APIs.
+The source-facing layer is now `Molecule/ExactDefinition320.lean`: its cluster
+carrier is the exact edge quotient after deletion of every O-atom, so
+C-empty lines and atom-free branches are not lost. Its layer auxiliary graph
+retains literal O-atom identities, including loops and parallel edges, and
+the cluster formula `rho = E - V + 1` and forest clauses are proved on the
+corresponding restricted multigraphs.
+
+The exact module defines representative predicates for `F_Lambda_ell`,
+`F_Lambda_ell^err`, `T_Lambda_ell`, and
+`F_Lambda_ell^trc.err`, including clauses (1a)-(1d), both forest conditions,
+the top-layer replacements, and equation (3.7), and forms their
+Definition-3.3 quotients. The globally fixed `A_ell` used by the single-layer
+class is retained explicitly; its root bound follows from the unique root and
+`1 <= A_ell`. `Molecule/ExactDefinition320TError.lean` characterizes
+`T_Lambda_ell^err` by one certified O-creation from an exact
+`T_Lambda_ell` representative and transports every particle-line label along
+the exact line equivalence.
+
+`HardSphere/ExactDefinition57Definition320Bridge.lean` constructs the
+canonical one-layer carrier equivalences to Definition 5.7. It proves the
+cluster, component, bond-graph, particle-count, recollision-count, and forest
+translations rather than postulating them. The printed predicates are not
+literally identical: Definition 3.20's `T` condition requires no initial
+links, while Definition 5.7's `F` condition at one external root does not.
+The bridge exposes this condition and proves the exact equivalence after it is
+included.
+
+### 3.11 C-molecule reduction specification
+
+`Molecule/CMoleculeReduction.lean` records Remark 3.9 without promoting its
+existence assertion to a theorem. A candidate fixes the trajectory, highest
+layer, diameter, and layer width, carries a genuine `TopologicalReduction`,
+and proves that its molecule contains only C-atoms. Candidate isomorphism uses
+the complete carrier-renaming structure, and the file proves that pairwise
+isomorphism is equivalent to the quotient being subsingleton.
+
+The public `Remark39CMoleculeReductionClaim` is a proposition, not a proved
+declaration. Constructing the finite maximal-piece molecule and proving
+rigidity remain open. The literal whole-molecule reading also preserves
+initial links, which Definition 3.8 does not constrain; this gap is recorded
+rather than hidden behind an ad hoc link-erasing equivalence. Closed adjacent
+layer windows create a second explicit boundary-rigidity obligation.
+
+### 3.12 Molecule-prescribed governing gate
+
+`Molecule/Governing.lean` records Footnote 6 with closed overlapping terminal
+bands, a separate exact zero-layer certificate, and the positive-layer
+`PrescribedTopologicalReduction`. The printed gate is encoded literally: the
+selected reduction must be an ambient atom-submolecule, the two selected lines
+meet at a new C-atom, and every proper descendant of that atom is already in
+the selected submolecule. Crossing bonds have the free-end form required by
+Definition 8.1(3). A finite `AllODeletion` sequence expresses the final
+general-molecule paragraph of Definition 3.17.
+
+The Boolean remains conditional on `UniqueCMoleculePrefixReductionOracle`.
+`Molecule/GoverningSoundness.lean` defines a strong additional certificate
+target intended to identify its selected relative view with the paper's
+reduction.
+Existence of a globally admissible extension prevents vacuity. For every such
+extension, at least one Footnote-6 C-reduction candidate must exist, and every
+candidate at the selected layer index must classify to the same view. This is
+the desired extension-independence and relative-view uniqueness obligation.
+It does not establish that obligation: the underlying collision and overlap
+events still inspect an outgoing germ at the terminal time, so two extensions
+of the same closed history need not yet be definitionally indistinguishable.
+
+A positive internal classification contains an `AtomSubmoleculeRealization`,
+a completion of every target particle line including atom-free lines,
+agreement with physical trajectory labels, and the translated ambient atom
+layers used by the gate. A positive `outsideAmbient` classification instead
+contains the same physical-line evidence and a universal proof that no ambient
+atom subset has such a complete realization; Definition 3.17 then correctly
+makes the gate false. The zero-layer view is the empty submolecule.
+
+`Definition317ReductionOracleExtensionInvariant` requires this classification
+at every terminal time and history, and the conditionally certified C- and
+general-molecule prescription predicates conjoin it with the exact Boolean
+gate. No inhabitant is constructed. A history-local event reformulation,
+finite reconstruction, submolecule and empty-line completion, extension
+independence, and uniqueness remain visible proof obligations rather than a
+hidden theorem.
+
+### 3.13 Associated transport operators
+
+`Molecule/AssociatedTransport.lean` implements Definition 3.22(1), equation
+(3.8), and equation (3.10). The number of particle coordinates is the exact
+particle-line count, transported through a normalized labeling. The duration
+is `(ellHi - ellLo + 1) * tau`, and the signed operator contains precisely the
+factor `(-1)^|M|_O`. The notation with outer bars is implemented as the
+unsigned transport of `1_M * f`, not as an additional pointwise absolute
+value.
+
+The construction remains honest about its dependencies. The Definition-3.17
+oracle context and total flow realization are supplied as typed inputs.
+The real preimage series also carries an explicit fiberwise summability proof.
+None of these inputs is replaced by an existence assertion.
+
+`Molecule/AssociatedTopologicalReduction.lean` defines a canonical candidate
+for the shifted-reduction predicate. Its certificate
+copies Definition 3.8's maximal-piece bijection, collision/overlap
+correspondence, side incidence, strict event order, and particle ownership,
+but translates physical layer `r` to the local closed window
+`[(r-ellLo)*tau,(r-ellLo+1)*tau]` on the exact associated horizon. For
+`ellLo=1`, both the horizon and every layer window are proved equal to the
+ordinary Definition-3.8 versions. A carrier-level renumbering construction is
+still open, as is equivalence with the original Definition-3.8 certificate;
+therefore the module does not by itself close the Definition-3.22 bridge.
+
+### 3.14 Associated integrals
+
+`Molecule/AssociatedIntegral.lean` implements equations (3.11)-(3.13). A
+proved coordinate equivalence splits the normalized full configuration into
+root and non-root particle-line coordinates. The two integrals hold the final
+root coordinates fixed, assemble each final non-root configuration, evaluate
+the signed or unsigned associated operator, and integrate against the exact
+finite product phase-space volume. The prefactor uses the literal integer
+power `epsilon^(-(d-1)|M|_(p\r))`.
+
+The input `Q` retains the product over all particle lines, the time
+`(ell1[p]-1) * tau`, and the spatial shift
+`x'_p + (ell1[p]-ellLo) * tau * v'_p`. The domain proof `1 <= ellLo` prevents
+natural-number subtraction from silently saturating. An admissible initial
+link factor is a measurable selection from the exact relational semantics of
+equation (3.9), and all real fiber sums and Bochner integrals carry explicit
+convergence data.
+
+### 3.15 Definition 8.1(3) atom-incidence realization
+
+`Molecule/Submolecule.lean` represents the literal atom subset, all ambient
+ports based at selected atoms, and all ambient edges meeting those atoms.
+`AtomSubmoleculeInducedEdgeForm` has three disjoint cases: an internal bond
+remains a bond, a crossing bond becomes a free nonempty end, and a retained
+existing non-bond edge keeps its form. The existence-and-uniqueness theorem
+proves that these cases determine the form of every retained edge.
+
+`AtomSubmoleculeRealization` then gives carrier equivalences for the selected
+atoms, retained incident edges, and retained ports. It preserves atom kind,
+edge form, port incidence and side, seriality, and maps each nonempty target
+line fragment back to its ambient owner. The certificate intentionally ranges
+only over atom-incident target edges. Additional empty target lines, initial
+links, layer bounds, and fragment lifespans remain outside it because the
+printed definition does not determine them. In particular, no equality of
+ambient and target layer bounds is asserted.
+
+`CMoleculeReductionRealizesAtomSubmolecule` packages this core with a genuine
+C-molecule reduction candidate. It derives that every selected ambient atom
+is a C-atom and that the selected-atom cardinality equals the target atom
+count. Constructing such a realization for the history-local oracle in
+Definition 3.17 remains open.
+
+### 3.16 Proposition 3.25 formula specification
+
+`Molecule/CumulantFormula.lean` uses the literal one-based carrier
+`Finset.Icc 1 s` and proves that its reindexing to `Fin s` preserves product
+Lebesgue volume. It instantiates all five exact Definition-3.20 quotient
+families and proves the singleton root-label property needed for the two
+`T`-families.
+
+Every quotient-class integral is supplied for all representatives together
+with signed and unsigned representative-independence proofs. The molecule
+sums therefore use descended class values rather than an arbitrary chosen
+representative. The governing oracle in each representative realization
+remains a conditional input. The fixed local-clock
+`AssociatedTopologicalReduction` records the intended Definition-3.22
+interpretation, but its carrier-renumbering equivalence is not yet proved. The
+strong Definition-3.17 soundness target above likewise has no constructed
+inhabitant; convergence remains explicit data.
+
+`Proposition325Equation314` through `Proposition325Equation320` encode the
+seven displayed relations, and `Proposition325Formulae` collects them with
+the exact `L1` finiteness domain. `Proposition325InitialLaw` contains only the
+printed equation-(1.7) input; the Alexander regularity needed to realize the
+original correlation is separate. `Proposition325Parameters` exposes the
+exact range semantics of the natural cap in equation (1.32):
+`s <= A_L` if and only if `(s : Real) <= |log epsilon|`. This is the floor-cap
+characterization without an implicit rounding convention. Explicit finite
+enumerations stand in for the not-yet-proved finiteness of the five quotient
+types. Consequently `Proposition325Existence` is a named unproved proposition,
+not a construction of the Section 4-5 quantities.
+
+### 3.17 Definition 5.14 root descent
+
+`Molecule/RootDescent.lean` represents `H` as a finite subset of the
+molecule's own particle-line carrier, so the source inclusion `H subseteq
+p(M)` is enforced by typing. `Definition514LinesShareComponent` is equality
+or `LinesConnectedVia` the complete atom set. The equality branch is
+necessary for an empty particle line, which may meet no atom but still shares
+its own component.
+
+`Definition514RootDescendsInto` requires either Definition-3.19 connectivity
+to a distinct root or component sharing with a line in `H`.
+`definition514RootDescendsInto_iff_remark515` proves the exact three-way
+Remark-5.15 formulation. Membership of a root in `H` and monotonicity under
+enlarging `H` are proved. No recurrence, cumulant, or Proposition-5.16 claim
+is introduced.
+
+### 3.18 Whole-component restriction interface
+
+`Molecule/ComponentRestriction.lean` defines the exact finite carriers of a
+restriction to a selected set of complete edge-incidence components. Atoms
+are retained through a selected incidence, ports through their owner edge,
+edges through their complete-component owner, and particle lines through the
+component of their certified bottom end. The line carrier therefore includes
+an atom-free one-edge line. An initial link is retained only when both members
+of its unordered bottom-end pair lie in selected components.
+
+`ComponentRestrictionRealization` relates an already supplied standalone
+target molecule to those source subtypes. It contains equivalences for all
+five identity carriers and exact commuting laws for atom kinds, edge forms,
+ports, line ownership, layer bounds and assignments, bottom and top ends, and
+unordered initial-link endpoints. The derived layer proves incidence,
+seriality, parent-bond structure, complete ordered line-traversal transport,
+exhaustion of each target line fiber, root-line preservation, and exact
+carrier cardinalities.
+
+No target molecule is constructed and no unconditional existence theorem is
+stated. The generic interface itself does not transport physical labels.
+`HardSphere/RootedPenroseComponentExtraction.lean` adds the exact conditional
+boundary needed after equation (5.24): two supplied standalone labeled
+molecules, their restriction realizations, label commuting laws, and an
+explicit partition saying that every initial link is internal to one side.
+It derives equivalences with the selected source components, exact line and
+label partitions, retained O-atom counts and signs, and the discarded
+C-molecule property. It preserves and reflects intrinsic root-line status but
+does not infer that an externally selected label in `[1,s]` already had
+intrinsic root status in the creation target.
+
+`HardSphere/SingleLayerRerooting.lean` supplies that separate source step
+explicitly: incidence, atom layers, start layers, links, and physical labels
+are unchanged, while a line finishes at the root sentinel exactly when its
+label belongs to the prescribed finite root set. Missing prescribed labels
+are exposed by the exact intersection formula for the new root-label set.
+`HardSphere/RootedPenroseRetainedRerooting.lean` proves every label in `[1,s]`
+occurs in the retained restriction and therefore derives the literal
+Definition-5.7 identity `r(M)=[s]` and an intrinsic root in every retained
+component, including an atom-free component. Both modules are conditional on
+the supplied trace and restriction realization and passed independent source
+audits.
+
+`Molecule/ComponentRestrictionDeletedClusters.lean` completes the exact
+post-deletion transport for any such supplied restriction. It constructs
+equivalences on complete components, deleted clusters, cluster-line fibers,
+C-atoms, and literal maximal-segment bonds, proves lower and upper endpoint
+commutation separately, identifies the bond multigraph and recollision rank,
+and transports the auxiliary deleted-cluster graph and its forest property.
+Loops, parallel bonds, empty-end clusters, C-atom-free clusters, atom-free
+lines, and singleton maximal segments remain distinct. The HardSphere bridge
+then identifies these generic carriers with the public Definition-5.7 exact
+cluster carriers. Combined with rerooting, this proves the full exact regular
+or error representative classification for the retained molecule and all
+printed bounded-C-molecule clauses for the discarded molecule. A local
+equation-(5.26) pair and split-relation witness are constructed from the same
+supplied data. A compiled audit subsequently showed that the current
+unrestricted global equation-(5.26) boundary is impossible: an initial link
+can cross the retained/discarded complete-component partition and then belongs
+to neither internal restriction. The physical Sections-5.1--5.2 carrier must
+impose `linkCount = 0`, which O-creation and component restriction preserve.
+Equation (5.25) must additionally quotient harmless internal carrier naming
+by an isomorphism preserving every physical label. The existing
+Definition-3.3 root-label equivalence is too coarse. Until those corrected
+carriers are installed, the literal equation-(5.25)/(5.26) structures are
+only overstrong conditional presentation interfaces.
+
+`HardSphere/RootedPenroseEquation528ComponentSupports.lean` separately
+transports the rooted base-component partition through the exact one-based
+component enumeration used in Lemma 5.5. The retained and discarded label
+sets are literal complements, the full list is a permutation of retained
+followed by discarded, and the retained particle-support union is disjoint
+from every discarded support supplied by the indexed family. The localized
+operator layer uses `S_j o 1_j`, rather than a bare flow. The exact
+Definition-5.3 indicator is proved to depend only on the coordinates in
+`p(M_j)`, and
+`HardSphere/RootedPenroseEquation528TruncatedIndicators.lean` fixes every
+local factor to the Definition-5.1 partial-flow form
+`S_{p(M_j)}^{Lambda,Gamma}(tau) o 1_{M_j}^{Lambda,Gamma}`.
+
+`HardSphere/ExactPenroseEquation510Middle.lean` separates the certified
+equation-(5.10) cluster product from its joined-pair/order middle, while the
+joined-pair and order locality modules prove that this middle depends only on
+the retained ambient particle support. The full-reduction order schedule is
+a sufficient certificate for the paper's literal `1_prec`; the converse or
+redundancy of the additional reduction data on the support of the other
+factors is still open.
+
+`HardSphere/RootedPenroseEquation528Equation510Bridge.lean` reindexes that
+middle by the selected forest, derives the retained support equality, and
+proves the conditional regular-family retained regrouping. Its carrier bridge
+requires a full singleton `ComponentRestrictionRealization` and transported
+physical line labels for every retained and discarded indexed component.
+Thus every displayed component in a supplied bridge is physically aligned
+with the corresponding exact base component; constructing an inhabitant of
+the bridge remains open. The intermediate theorem uses partial-flow factors
+only. It neither proves the initial equation-(5.28) equality from
+`S_{M_F} o 1_{M_F}` nor covers the error family. The separate
+`HardSphere/PartialToMoleculeOperatorBridge.lean` proves the faithful
+event-supported Lemma-5.6 equality between one partial-flow localized factor
+and its molecule-prescribed counterpart after multiplication by the exact
+indicator and under explicit summability for both maps; it does not equate
+bare flows. `HardSphere/RootedPenroseEquation528PrescribedBridge.lean` then
+lifts this equality to arbitrary ordered component lists. Its final theorem,
+`definition510Equation528_regularDefinition317Regrouping`, is specialized
+to `definition56Definition317ExtensionInvariantComponentPrescriptionPredicates`
+for the supplied Definition-3.17 C-molecule component contexts and proves the
+conditional regular regrouping with those localized factors on both the full
+and discarded lists. Every such predicate contains the literal governing
+equality plus `Definition317ReductionOracleExtensionInvariant`. Since the
+retained molecule can contain O-atoms, the same theorem also requires a
+`GeneralMoleculePrescriptionContext` and a proof that the retained associated
+dynamics satisfies
+`definition317ExtensionInvariantGeneralMoleculePrescriptionPredicate`, whose
+two conjuncts are the literal general governing equality and the transported
+extension-invariance certificate.
+
+`HardSphere/ExactPenroseEquation527.lean` provides the conditional physical
+form of equation (5.27). Each possible-overlap source edge is carried into its
+standalone component by the exact edge equivalence of a full singleton
+component restriction, with edge form and physical line-label ancestry
+derived from that restriction. Conditional Definition-5.3 contexts give the
+literal factors on simultaneous component support; neutral totalization gives
+a total pointwise multiplier, and the `AL(F)` decomposition is proved both
+pointwise and as a composition of multiplication operators.
+
+The equation-(5.17) series layer now keeps all three carrier changes exact.
+It first reindexes the source carrier through the equation-(5.25)/(5.26)
+pair carrier and splits the disjoint regular/error branches. Each branch is
+then reindexed as a retained representative together with its literal
+discarded-complement fiber. The discarded particle set is proved equal to
+the complement of the retained particle set inside the original `Fin N`
+carrier, including the transported physical labels. Its complementary flow
+is therefore the Definition-5.1 extended partial flow on that subset, not a
+full flow on a relabeled `Fin (card lambda)` carrier.
+
+`HardSphere/ExactPenroseEquation517SubsetLocalEquation56.lean` supplies the
+corresponding exact finite carrier algebra. It defines bounded one-layer
+C-molecules whose label set is precisely an arbitrary active subset,
+unordered component families that cover that subset with
+`k <= active.card`, and a duplicate-free family/molecule equivalence. On the
+literal retained complement, this is exactly equivalent to the discarded
+fiber. A supplied cap-locked subset-local expansion is therefore transported
+to the complement boundary by finite reindexing without changing the ambient
+configuration type. The expansion still stores its physical blocks,
+universal summability, and equation-(5.6) operator identity.
+
+`HardSphere/ExactPenroseEquation517SubsetLocalLemma56.lean` fixes a
+one-based indexing of exactly the selected unordered family, formalizes the
+two local conditions and the separate almost-everywhere reduction claim, and
+constructs both active component-flow products on the original ambient
+configuration. Explicit pointwise continuation and partial-to-molecule
+bridges imply the trajectory-map factorization in (5.7)--(5.8); the AE field
+is not used to assert a pointwise reduction theorem.
+
+`HardSphere/ExactPenroseEquation517SubsetLocalDefinition317.lean` then fixes
+every component prescription predicate definitionally to a supplied exact
+Definition-3.17 context, with a separate extension-invariant form. No context,
+oracle, or certified flow is constructed by this packaging module.
+`HardSphere/ExactPenroseEquation517SubsetLocalEmpty.lean` proves identity-map,
+universal-summability, and linear-operator results for the empty active flow,
+zero-component products, and the full-retained complement.
+`HardSphere/ExactPenroseEquation517SubsetLocalEmptyCarrier.lean` constructs
+the literal empty one-layer C-molecule and genuine empty unordered/indexed
+families. It claims existence, not uniqueness.
+
+`HardSphere/ExactPenroseEquation517ComplementExpansionBoundary.lean` and
+`HardSphere/ExactPenroseEquation517ErrorExpansionBoundary.lean` isolate the
+remaining localized equation-(5.6) construction as cap-locked finite data.
+They prove the regular composition order, build the retained actual-error
+operator, and lift finite termwise `O_1` domination to its physical majorant.
+`HardSphere/ExactPenroseEquation517ConditionalAssembly.lean` then derives
+all pair, branch, and retained summability from source summability and proves
+the exact conditional retained-only series identity. Its global `O_1`
+corollary deliberately has an additional majorant-summability hypothesis and
+is not a restatement of the paper's termwise notation.
+
+The component restrictions and Definition-5.3 contexts for (5.27), the
+retained general-molecule and component C-molecule Definition-3.17 contexts
+with their reduction oracles, all extension-invariance witnesses, the retained
+strengthened-prescription proof, the Lemma-5.6 flow bridge, universal
+summability, both Fubini orders, their compatibility with the retained
+associated transport, the carrier-bridge inhabitant, the error-family
+realization, the physical source/pair instantiation, the corrected no-link and
+physical-isomorphism equation-(5.25)/(5.26) carriers, physical subset-local
+equation-(5.6) inhabitants, supported-density transport and support/block
+specifications, the Penrose/error block
+identifications, and error domination remain open as
+concrete construction obligations. The conditional retained assembly already
+has an exact specialization at `time = tau`.
+The certified order event also remains only a sufficient refinement of the
+paper's literal `1_prec` condition.
+
+### 3.19 Relationship to the current M0 spike
 
 `Boltzmann/Spikes/MoleculeRepresentation.lean` explicitly says that its
 prototype is not yet Definition 3.1. A faithful replacement needs, at minimum,
@@ -951,10 +1623,10 @@ belongs to particle lines, not atoms.
 
 ## 4. Initial implementation order and non-goals
 
-The finite-combinatorics track should proceed in this order:
+The finite-combinatorics track proceeds in this dependency order:
 
 1. finite incidence identities and edge forms;
-2. the particle-line path certificate and end-line bijections;
+2. line-end bijections, followed by the full particle-line path certificate;
 3. parent, descendants, layers, lifespans, and roots;
 4. ov-segments and exact topological structure isomorphisms;
 5. label permutations and root-labeled quotient classes;

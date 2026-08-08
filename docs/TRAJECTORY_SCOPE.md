@@ -1,6 +1,9 @@
 # Hard-sphere trajectory scope
 
-Status: source semantics frozen for the first trajectory implementation.
+Status: source semantics frozen; the original, modified, extended, and
+conditional truncated-dynamics interfaces, Proposition 4.5 specification,
+Definition-4.6/Proposition-4.7 domain interface, partial dynamics, and
+Definition-5.3 interaction indicators are implemented.
 
 This note fixes the trajectory, collision, modified-dynamics, and exceptional-set
 interface that the Lean development must preserve. It is based on
@@ -373,7 +376,41 @@ Proposition 4.5 asserts all of the following.
    `rho(M_j) <= Gamma`. For O-, E-, and T-dynamics, the number of collisions
    has an absolute upper bound depending only on `d` and `N`.
 
-### 1.9 Modified exceptional sets
+### 1.9 Truncated and error domains and the E/T comparison
+
+**Sources:** Definition 4.6, equations (4.5)-(4.6), and Proposition 4.7,
+equation (4.7), printed pages 35-36.
+
+For fixed `(Lambda,Gamma)`, equation (4.5) unions over `k in [1:N]` and over
+unordered partitions `{lambda_1,...,lambda_k}` of the literal one-based label
+set `[N]`, subject to `|lambda_j| <= Lambda`. For an initial configuration,
+let `M_j` be the components of the unique C-molecule reduction of its
+E-trajectory on the closed interval `[0,tau]`. Membership in
+`D_N^(Lambda,Gamma)` requires exactly
+
+```text
+p(M_j) = lambda_j,
+rho(M_j) <= Gamma
+```
+
+for every block/component. Thus the cardinality bound in (4.5) is the
+particle-line bound `|M_j|_p <= Lambda`, not the unsubscripted atom count in
+the visible equation (4.2). Equation (4.6) defines
+`E_N^(Lambda,Gamma)` as the full ambient complement and prints the indicator
+identity `1_E = 1 - 1_D`.
+
+Proposition 4.7 states that for `z0 in D_N^(Lambda,Gamma)` and every
+`t in [0,tau]`, the T- and E-flow maps agree. It then states equality of the
+two transport operators for inputs supported in the truncated domain and,
+for a general input, equation (4.7) after multiplication by its indicator.
+
+The proof says that the terminal definition of the domain ensures the cluster
+bounds throughout the whole E-history. That final-time-to-all-prefix
+monotonicity is not a printed clause of Definition 4.6 and requires a theorem
+about time-consistent semantic C-reductions. The formalization must isolate
+that implication rather than silently build it into domain membership.
+
+### 1.10 Modified exceptional sets
 
 **Source:** proof of Proposition 4.5 in Appendix A, printed pages 186-188;
 the exceptional-set statement and equations (A.1)-(A.2) are on printed page
@@ -411,6 +448,45 @@ an arbitrary fiber sum is measurable or integrable.
 The paper's use of reference [1] and the collision-count sources is tracked in
 `docs/ASSUMPTIONS.md`; those results remain explicit external inputs until
 formalized.
+
+### 1.11 Partial dynamics and interaction indicators
+
+**Sources:** Definition 5.1, equation (5.1), Remark 5.2, Definition 5.3,
+Footnote 7, and Remark 5.4, printed pages 37-38.
+
+For a literal subset `lambda subseteq [N]`, Definition 5.1 evolves only the
+particles in `lambda` according to the same modified rule and freezes the
+coordinates in its complement. The two displays in (5.1) sum over all
+preimages of the partial flow, first for a function of `z_lambda` and then for
+a function of the full configuration with `z_(lambda^c)` held fixed. When
+`lambda=[s]`, the paper writes `z_s`, `H_s`, and `S_s`. For pairwise disjoint
+subsets, the composed partial dynamics has the coordinatewise product flow
+`product_j H_(lambda_j)(t)`.
+
+Remark 5.2 warns that partial evolution is generally not the restriction of
+the full evolution: cross-boundary collisions have been removed. In a
+composition of disjoint partial dynamics, every pre-collision between two
+different blocks is ignored.
+
+Definition 5.3 fixes two one-layer C-molecules during the absolute interval
+`[(ell-1)tau,ell*tau]` and introduces three indicator families.
+
+1. `1_M^(Lambda,Gamma)` says that the truncated partial trajectory on `p(M)`
+   reduces to `M`. Footnote 7 additionally excludes every pre-collisional
+   configuration not represented by `M`.
+2. `1_(M not~ M')` says that truncated partial dynamics on
+   `p(M) union p(M')` has no cross-molecule collision.
+3. `1_((M,e) not~ (M',e'))` uses the composition of the separate partial
+   dynamics. It holds either when the two edge segments never become
+   pre-collisional or when they become pre-collisional at some time `t_*` and
+   the union-particle truncated governing predicate is false on the composed
+   history through `t_*`.
+
+Clause (3b) is existential. It does not say that `t_*` is the first such time
+or that the set of such times has a minimum. The indicator is defined only
+under the two molecule-reduction prerequisites. Remark 5.4 defines the
+opposite interaction relation as the complement and uses it only as a more
+restrictive upper bound than raw geometric overlap.
 
 ## 2. Edge conditions that the formalization must preserve
 
@@ -596,6 +672,109 @@ The T state used to evaluate the rule includes the unique C-molecule reduction
 of the prefix. This historical state must not be discarded when restarting a
 trajectory, which prevents an unjustified T semigroup theorem.
 
+`HardSphere/ModifiedDynamics.lean` implements the Definition 3.15 interface
+with a literal restricted function on `[0,t]`. An admissible history stores
+only this prefix and the proposition that it has an admissible global
+extension; the extension is not data available to the governing rule.
+Prefix-equivalent admissible extensions are proved to give identical rule
+inputs. The collision gate retains the printed non-strict pre-collisional
+condition. The certificate stores the literal pointwise within-derivative
+equation (1.3) whenever a particle has no enabled partner; the affine formula
+on collision-free open intervals is proved from that field rather than stored
+as a weaker replacement. A separate theorem shows that an actual Definition
+3.7 collision is automatically strict, so an authorized purely grazing
+identity update may prevent a certificate from existing; the module does not
+promote Remark 3.16's broad almost-everywhere claim to a theorem for arbitrary
+rules.
+
+`Molecule/Governing.lean` implements Definition 3.17's combinatorial gate and
+Footnote-6 time windows. Its `UniqueCMoleculePrefixReductionOracle` is named as
+an unresolved low-level dependency rather than a constructed reduction.
+`Molecule/GoverningSoundness.lean` now defines a strong certificate target for
+connecting the selected relative view to the paper semantics. A global
+admissible extension must exist; every extension must admit a matching
+Footnote-6 C-reduction; and every matching candidate must classify to the same
+view. An internal classification carries the Definition-8.1 realization,
+complete line identities, translated atom layers, and physical-label
+agreement. An `outsideAmbient` classification instead proves universally that
+no such ambient submolecule realization exists, which makes the gate false.
+The conditionally certified prescription predicates require this evidence
+explicitly. No inhabitant is constructed. Moreover, the terminal collision
+and overlap primitives still inspect an outgoing germ, so extension
+independence is not yet established and this is not a completed history-local
+semantics theorem.
+
+`HardSphere/ExtendedDynamics.lean` implements Definition 4.1 by the literally
+constant-true governing property. For every supplied modified-dynamics
+certificate it proves collision if and only if the pre-collisional condition
+and excludes overlap events. Total realization, almost-everywhere
+well-definedness, separation preservation, and comparison with ordinary
+dynamics remain the later Remark-4.2 and Proposition-4.5 obligations.
+
+`HardSphere/TruncatedDynamics.lean` implements Definition 4.3 relative to an
+explicit selected C-reduction of each history. The reduction oracle proves
+existence and uniqueness only for its own relation; a separate semantic
+soundness predicate requires a genuine positive- or zero-layer reduction
+witness on some global extension for every accepted view.
+`SemanticallyCertifiedDefinition43TruncationContext` packages this one-way
+soundness evidence without asserting that such a context exists. It does not
+prove completeness, extension independence, or Remark-3.9 uniqueness across
+all admissible extensions.
+The same-component threshold is represented over integers as
+`rho <= Gamma-1`, so `Gamma=0` is not silently changed by natural-number
+subtraction.
+
+The visible equation (4.2) uses the atom-count notation `|M_i|`, whereas
+Proposition 4.5(5) uses particle-line size. The module
+therefore supplies separate atom-count and particle-line governing properties
+and proves them equal only from an explicit gate-equivalence bridge. For each
+supplied Definition-3.15 certificate, the selected rule is proved equivalent
+to the complete two-branch collision gate. Total realization,
+almost-everywhere well-definedness, both Remark-4.4 cluster invariants, and the
+notation bridge remain named propositions or explicit inputs; no T semigroup
+law is introduced.
+
+`HardSphere/Proposition45.lean` records all five numbered parts of Proposition
+4.5. `Proposition45SourceStatement` uses the particle-line T-rule required by
+part (5), while requiring the exact atom-count/particle-line gate bridge so
+that equation (4.2) is not silently edited. It also requires a semantically
+certified reduction context in the limited one-way sense above; it does not
+upgrade that context to extension independence. The package contains almost-everywhere E/T
+well-definedness; E/O trajectory, flow, and supported-transport agreement on
+the non-strict domain `D_N`; both E semigroup identities (4.3); both exact
+real-integral identities (4.4); the T-cluster bounds; and one common collision
+bound for O, E, and T.
+
+The file does not prove the source statement from the dynamics definitions.
+`Proposition45AlexanderRegularityInput` supplies one common null set for E/T
+well-definedness and bounded-interval collision finiteness, while fixed-time
+collision nullity retains the separate `forall t` quantifier from Appendix A.
+Distinct simultaneous Definition-3.7 collision pairs are ruled out internally.
+`Proposition45BFKTypeCollisionInput` exposes the ordinary BFK bound, the
+subcollection E-bound, a T-bound, and domination by a common function.
+Parts (2)-(4), the cluster invariant, total realizations, fiber summability,
+and integrability remain independent exact inputs. In particular, equation
+(4.4) is equality of integrals, not an unprinted norm identity, and the
+Appendix-A strict/non-strict separation mismatch is not used to prove part
+(2).
+
+`HardSphere/TruncatedDomain.lean` implements Definition 4.6 with the literal
+one-based label carrier and an unordered `Finpartition`. A
+`Definition46ClusterPartitionWitness` bijects selected C-components with the
+nonempty partition blocks and stores the exact particle-set equality and both
+bounds. The cardinality of each physical particle-label set is proved equal
+to the component particle-line count. The error domain is the exact ambient
+complement, and the two indicator functions satisfy the printed identity. Its
+context inherits only Definition 4.3's one-way reduction soundness, not
+extension independence or a complete history-local reduction theorem.
+
+`Proposition47SourceStatement` is the exact E/T trajectory-coincidence claim
+on `[0,tau]`, not a constructed proof. Conditional on it, the supported-input
+operator equality and equation (4.7) are proved directly from the full fiber
+sums, with summability kept explicit. Definition 4.6 directly gives only the
+cluster bounds at `tau`; the proof's required all-prefix strengthening is
+isolated as `Definition46FinalBoundsImplyPrefixBoundsClaim` and remains open.
+
 ### 3.5 Layer endpoints and topological-reduction certificates
 
 The paper-facing certificate should use closed membership
@@ -612,15 +791,76 @@ An internal half-open convention may be introduced only as a derived adapter:
 The second approach is the conservative default for overlaps. It preserves
 Remark 3.9's non-uniqueness rather than manufacturing a canonical O-reduction.
 
+`Molecule/TopologicalReduction.lean` implements this certificate using exact
+free-flight pieces. A relevant maximal piece is a global nonnegative-time
+piece whose closure meets the closed horizon. This retains the outgoing germ
+of a collision at the terminal endpoint. Molecular bottom incidences must
+approach from strict past times, except that an initial incoming piece may
+contain time zero; top incidences must approach from strict future times.
+The source domain fields require `d >= 2`, lowest layer `1`, positive
+diameter, and positive layer width. The atom correspondence is bijective on
+collisions and only injective on selected overlaps. The existence and
+uniqueness assertion of Remark 3.9 is now stated exactly in
+`Molecule/CMoleculeReduction.lean`. Its candidates carry genuine reduction
+certificates and its uniqueness relation is complete molecule-data
+isomorphism; the equivalent nonempty-subsingleton quotient interface is
+proved. The claim itself remains an unproved specification because finite
+reconstruction and rigidity are not yet available. In particular, Definition
+3.8 gives no semantics for initial links even though the literal whole-molecule
+isomorphism preserves them, and its closed layer windows require a separate
+boundary-rigidity argument.
+
 ### 3.6 Exceptional sets and flow maps
 
 Represent the regular domains explicitly. For O-dynamics, the interface for
 Proposition 1.2 should provide the single closed null set `Z`, invariant flow
 on `D_N \ Z`, uniqueness, absence of simultaneous collisions, the uniform
-collision bound, measure preservation, diffeomorphism, and the pointwise
-semigroup law on that domain. If an early proof needs only a measurable
-measure-preserving equivalence, derive it from the full interface; do not label
-the weaker projection as the formalization of Proposition 1.2(3).
+collision bound, measure preservation, and the pointwise semigroup law on that
+domain. The printed diffeomorphism clause needs a separate
+differential-topological realization, described below; a measurable
+equivalence alone must not be labeled as that clause.
+
+This interface is implemented in `HardSphere/OriginalFlow.lean`.
+`OriginalCollisionAtPair` uses the contact trigger and equation (1.2) without
+Definition 3.7's later sign or exactly-two clauses. The no-simultaneous field
+is therefore a genuine Proposition 1.2 conclusion. The flow certificate uses
+a measurable equivalence for transport and exact measure preservation. The
+global collision bound counts these Definition 1.1 collision times. Equation
+(1.3) is represented pointwise by a derivative within nonnegative real time;
+the separate interval-affine predicate is retained only as a derived target
+once local finiteness of collisions is available.
+
+The smoothness interpretation was checked against Alexander's primary
+source. Alexander removes singular collision states and forms a manifold by
+identifying incoming and outgoing momenta at ordinary collision boundary
+points. His local diffeomorphisms are maps on that glued manifold. On the
+paper's literal left-continuous representative in the unglued ambient phase
+space, a fixed-time map generally jumps across the hypersurface of initial
+states colliding exactly at that observation time. Consequently, requiring a
+smooth ambient extension at every point of `D_N \ Z` would be an unjustified
+strengthening, not a faithful formalization of the cited construction.
+
+`HardSphere/CollisionQuotient.lean` constructs both the raw full-boundary
+reflection quotient and Alexander's exact wall-free ordinary-locus quotient.
+The latter first removes grazing states and simultaneous contact strata in
+which a particle belongs to more than one contact pair, while retaining
+separated simultaneous collisions. The bad set is proved closed and Borel,
+the ordinary locus open and Borel, and elastic reflection is proved to
+preserve that locus before the quotient is formed. Its smooth atlas, descent
+of the flow, and a commuting smooth equivalence remain explicit obligations.
+Until those are complete, the project records Proposition 1.2's
+diffeomorphism clause as partially formalized rather than silently replacing
+its topology.
+
+`HardSphere/OrdinaryLocus.lean` proves the missing path-to-quotient carrier
+bridge. Along every Definition 1.1 trajectory satisfying Proposition 1.2's
+no-simultaneous-collision clause, active contacts form a matching and every
+active contact is non-grazing. The non-grazing proof uses the equation-(1.2)
+right limit: a zero collision coefficient would combine with left continuity
+to make the allegedly colliding velocity continuous. Consequently every
+regular-flow state canonically lifts to the ordinary non-overlap carrier and
+projects to the set-level Alexander quotient. This still does not supply the
+quotient topology or smooth atlas.
 
 For E/T, keep separate:
 
@@ -639,8 +879,19 @@ subtype with the ambient space definitionally.
 For O-dynamics, construct the operator from the regular measure-preserving
 equivalence, retaining equation (1.5) on the regular domain.
 
+`Statistical/HardSphereEvolution.lean` implements the corresponding
+equations (1.9)-(1.10). It restricts an ambient sector density to the literal
+regular subtype, applies the inverse-flow pullback, and uses a canonical zero
+extension only as an ambient density representative. The sector law is proved
+equal to the pushforward of the regular initial law, with `1/N!` outside the
+density. Time-zero density equality is only almost everywhere, while the
+sector measures are exactly equal.
+
 For a non-injective modified flow, equation (3.4) requires controlled fibers
-and measurability. The initial implementation should either:
+and measurability. `HardSphere/ModifiedDynamics.lean` exposes the literal
+fiber, a general series operator with an explicit fiberwise summability
+certificate, and a separate `ENNReal` generalized nonnegative fiber sum. The
+next analytic implementation should either:
 
 1. prove finite or countable fibers on the collision strata used in Appendix
    A and define the sum with those proofs; or
@@ -650,6 +901,60 @@ and measurability. The initial implementation should either:
 It must not form an unqualified sum over an arbitrary set-valued fiber of an
 arbitrary history rule. Semigroup declarations are allowed for O and E only
 at this stage; T and general modified dynamics carry no such field.
+
+`Molecule/AssociatedTransport.lean` specializes this interface to Definition
+3.22. It keeps the Definition 3.17 prescription as a typed dependency, uses
+the literal `(ellHi - ellLo + 1) * tau` duration, multiplies by the
+equation-(3.8) indicator before transport, and applies the exact
+`(-1)^|M|_O` sign only to the signed operator.
+`Molecule/AssociatedTopologicalReduction.lean` provides a fixed local-clock
+candidate for the shifted reduction at every positive `ellLo`. Its horizon and
+closed layer windows are proved to reduce to the ordinary ones when
+`ellLo=1`, but a carrier-level layer-renumbering equivalence with Definition
+3.8 remains open. The Proposition-3.25 realization therefore keeps the
+governing and shifted-reduction semantics conditional. Existence of a
+certificate for a concrete trajectory and the real preimage summability
+obligation remain explicit; no finite-fiber claim is inferred from the
+molecule diagram alone.
+
+### 3.8 Partial dynamics and Definition-5.3 indicators
+
+`HardSphere/PartialDynamics.lean` implements Definition 5.1 over literal
+one-based particle subsets. A full configuration is split by an exact
+equivalence into the selected and complementary coordinates. The selected
+partial flow is extended by freezing the complement, and both sums in (5.1)
+range over the exact partial-flow fiber. Signed or otherwise general sums
+carry explicit fiberwise summability. Initial segments `[s]` are proved to
+have cardinality `s` under `s <= N`, and pairwise-disjoint families have both
+product-space and ambient coordinatewise flow maps.
+
+The source phrase "the same evolution rule" is not canonical for an
+arbitrary history-dependent governing predicate. The implementation therefore
+takes one explicit subset-indexed family of rules and a realization for each
+subset. `Definition51AgreesWithGivenFullDynamics` separately states agreement
+of its `[N]` member with a chosen full dynamics; no restriction or restart
+theorem is assumed automatically.
+
+`HardSphere/InteractionIndicators.lean` specializes this family to truncated
+partial dynamics and implements Definition 5.3. One-layer molecules carry
+their literal ambient particle set and a line-label equivalence. The molecule
+reduction witness includes Footnote 7's universal exclusion of unexpected
+pre-collisions. Cross-collision testing uses the union partial dynamics;
+edge-level testing uses the composed dynamics and checks membership in the
+two selected linear-piece time carriers.
+
+Definition 5.3 prints an absolute history but Definition 5.1 supplies an
+elapsed-time flow. The interaction context therefore carries a separate
+admissible absolute trajectory and exact state agreement on the layer
+interval. This is data, not a proved restart or semigroup bridge. The
+governing value is proved equal to the selected union-subset rule. The
+truncated-overlap predicate retains an arbitrary existential event time; the
+first-event predicate is only an auxiliary definition and is not used to
+strengthen clause (3b). Remark 5.4's interaction-implies-natural-overlap
+theorem and the corresponding pointwise indicator bound are proved. The
+underlying Definition-4.3 context still has only
+one-way semantic soundness, and the associated-reduction carrier-renumbering
+gap remains open. No statement of Lemma 5.5 or Lemma 5.6 is present.
 
 ## 4. Initial proof obligations and non-goals
 

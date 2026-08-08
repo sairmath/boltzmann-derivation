@@ -19,7 +19,11 @@ TOP_LEVEL_RANK = {
     "ForMathlib": 0,
     "HardSphere": 3,
     "Kinetic": 1,
-    "Molecule": 2,
+    # Molecule reductions consume hard-sphere trajectory semantics, while the
+    # truncated and partial hard-sphere dynamics consume molecule reductions.
+    # They therefore form one coupled source layer; acyclicity is enforced
+    # separately below on the module-level import graph.
+    "Molecule": 3,
     "Statistical": 3,
     "Expansion": 4,
     "Integral": 5,
