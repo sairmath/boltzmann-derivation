@@ -2321,3 +2321,15 @@ and thereby construct
   remain.
 - The blueprint registry has 4,850 declarations and the axiom registry has
   2,700 declarations.  `lake build Boltzmann` completes in 9,016 jobs.
+
+## 2026-08-08 - Line ownership transport for post-deletion edges
+
+- Proved that line ownership commutes with the complete deletion edge map,
+  and that the edge-on-line relation of post-deletion edges transports
+  along the complete deletion through any representative, using the
+  existing constancy of line ownership on maximal ov-segments.  This is
+  the chain-level half of the reconstruction interface's
+  edge-on-line clause; the restriction-side half and the remaining
+  incidence clauses follow.
+- The blueprint registry has 4,852 declarations and the axiom registry has
+  2,702 declarations.  `lake build Boltzmann` completes in 9,017 jobs.
