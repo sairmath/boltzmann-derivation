@@ -2344,3 +2344,21 @@ and thereby construct
   for the coming composition.
 - The blueprint registry has 4,854 declarations and the axiom registry has
   2,704 declarations.  `lake build Boltzmann` completes in 9,018 jobs.
+
+## 2026-08-08 - Conditional assembly of the canonical cluster reconstruction
+
+- Assembled all proved components of the canonical cluster reconstruction
+  into an inhabitant of the equation-(5.10) reconstruction interface,
+  proving on the way the last outstanding target commuting law
+  (port-to-atom incidence).  The explicit inputs are exactly eight honest
+  named hypotheses: the two ambient-label conditions, the bottom-end
+  transport law, the three incidence-transport clauses, and the two
+  source-target coherence laws.  Everything else — the three
+  source-quotient equivalences, the seven target-side equivalences, all
+  fifteen target commuting laws, the label clause, and the representative
+  clause — is supplied by proved theorems.  This is the first complete
+  conditional inhabitant of the per-molecule equation-(5.10) carrier
+  boundary layer; discharging the named hypotheses and assembling the
+  reconstruction family are the remaining steps.
+- The blueprint registry has 4,856 declarations and the axiom registry has
+  2,706 declarations.  `lake build Boltzmann` completes in 9,019 jobs.
