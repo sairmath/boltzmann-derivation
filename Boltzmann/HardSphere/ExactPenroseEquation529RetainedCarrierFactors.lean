@@ -22,14 +22,13 @@ The `AL'(F)` family uses the literal subtype
 multiplier in equation (5.29).  The current retained boundary, however,
 chooses a Definition-5.3 interaction context separately at every ambient
 configuration.  It does not imply that these choices are local in the
-retained coordinates.  Nor does factorwise locality pin the factor's value:
-two admissible contexts agreeing on the current layer window may differ in
-the free pre-window trajectory segment and change the noninteraction
-indicator, so the `AL'(F)` factors below are exact relative to the
-boundary's context choice, not yet to the paper's canonical noninteraction
-predicate.  Faithful normalization of the individual `AL'(F)` factors is
-therefore made relative to the exact factorwise locality predicate stated
-below.
+retained coordinates.  The governing gate itself now reads only the
+canonical composed window trajectory, so the residual context freedom is
+the choice of reduction witnesses, which select the edge time windows of
+the pre-collision clause; the `AL'(F)` factors below are exact relative to
+that witness choice.  Faithful normalization of the individual `AL'(F)`
+factors is therefore made relative to the exact factorwise locality
+predicate stated below.
 
 Everything here is pointwise in one supplied retained boundary.  No global
 family over all one-layer molecules, no cross-molecule index equivalence,

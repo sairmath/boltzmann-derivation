@@ -468,14 +468,17 @@ theorem definition53NoCrossCollisionIndicator_eq_one_iff
   classical
   simp [definition53NoCrossCollisionIndicator]
 
-/-! ## The absolute composed history required by Definition 5.3(3) -/
+/-! ## The composed window history required by Definition 5.3(3) -/
 
 /-- The complete context for the edge-level indicators.
 
 The two reduction witnesses are exactly the well-definedness prerequisite in
-the final sentence of Definition 5.3.  The absolute trajectory supplies the
-history `gamma|_[0,t_*]` on which Definition 4.3's `Pro` is evaluated.  Its
-agreement field is the explicit bridge to the elapsed-time composition from
+the final sentence of Definition 5.3.  The paper's `gamma` in
+Definition 5.3(3b) is the trajectory of the composed partial dynamics up to
+`t_*`, started at the layer window: it contains no pre-window content, and
+Definition 4.3's `Pro` reads it on the dynamics' own clock.  The context
+therefore carries no free trajectory data; its only analytic field is
+admissibility of the canonical composed union trajectory from
 Definition 5.1(3). -/
 structure Definition53InteractionContext
     (d N ell : ℕ) (epsilon : ℝ) (tau : ℝ≥0) (Lambda Gamma : ℕ)
@@ -488,22 +491,17 @@ structure Definition53InteractionContext
     molecules.first initialConfiguration
   secondReduction : Definition53MoleculeReductionWitness truncated
     molecules.second initialConfiguration
-  absoluteComposedTrajectory : RawTrajectory d
-    (Fintype.card
-      (Definition51SubsetLabel molecules.unionParticleSet))
-  absoluteComposedAdmissible :
-    AdmissibleTrajectory epsilon absoluteComposedTrajectory
-  agreesWithElapsedComposition : ∀ elapsed : ℝ≥0,
-    elapsed ∈ Set.Icc 0 tau →
-      absoluteComposedTrajectory
-          (definition53AbsoluteTime ell tau elapsed) =
-        definition53ComposedUnionTrajectory truncated molecules
-          initialConfiguration elapsed
+  composedAdmissible :
+    AdmissibleTrajectory epsilon
+      (definition53ComposedUnionTrajectory truncated molecules
+        initialConfiguration)
 
 namespace Definition53InteractionContext
 
-/-- The exact absolute prefix of the composed partial trajectory supplied to
-the Definition-4.3 governing property at elapsed time `t`. -/
+/-- The window prefix of the canonical composed partial trajectory supplied
+to the Definition-4.3 governing property, on the composed dynamics' own
+clock: the history runs from the layer window start, exactly the paper's
+`gamma` up to `t_*`. -/
 def composedHistory
     {d N ell : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
     {rule : Definition51ModifiedEvolutionRule d N epsilon}
@@ -513,10 +511,11 @@ def composedHistory
     AdmissibleHistory d
       (Fintype.card
         (Definition51SubsetLabel context.molecules.unionParticleSet))
-      epsilon (definition53AbsoluteTime ell tau elapsed) :=
-  admissibleHistoryOfTrajectory context.absoluteComposedTrajectory
-    context.absoluteComposedAdmissible
-    (definition53AbsoluteTime ell tau elapsed)
+      epsilon elapsed :=
+  admissibleHistoryOfTrajectory
+    (definition53ComposedUnionTrajectory context.truncated
+      context.molecules context.initialConfiguration)
+    context.composedAdmissible elapsed
 
 /-- The linear piece represented by an edge of the first molecule. -/
 def firstEdgePiece
@@ -637,8 +636,9 @@ def Definition53NoOverlap
 
 /-! ## Definition 5.3(3b): truncated overlap -/
 
-/-- Definition 4.3's Boolean evaluated on the correct composed absolute
-history and on the physical particles containing the two edges. -/
+/-- Definition 4.3's Boolean evaluated on the canonical composed window
+history, on the composed dynamics' own clock, and on the physical particles
+containing the two edges. -/
 def definition53ComposedGoverningValue
     {d N ell : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
     {rule : Definition51ModifiedEvolutionRule d N epsilon}
@@ -650,7 +650,7 @@ def definition53ComposedGoverningValue
   definition43GoverningProperty context.truncated.reading
     ((context.truncated.truncationContext
       context.molecules.unionParticleSet).toDefinition43TruncationContext)
-    (definition53AbsoluteTime ell tau elapsed)
+    elapsed
     (context.composedHistory elapsed)
     (context.molecules.edgeParticlePair firstEdge secondEdge)
 
@@ -666,7 +666,7 @@ theorem definition53ComposedGoverningValue_eq_rule
     (elapsed : ℝ≥0) :
     definition53ComposedGoverningValue context firstEdge secondEdge elapsed =
       rule context.molecules.unionParticleSet
-        (definition53AbsoluteTime ell tau elapsed)
+        elapsed
         (context.composedHistory elapsed)
         (context.molecules.edgeParticlePair firstEdge secondEdge) := by
   rw [context.truncated.rule_eq_truncated]
@@ -674,7 +674,7 @@ theorem definition53ComposedGoverningValue_eq_rule
 
 /-- Definition 5.3(3b): the edge pieces enter a pre-collisional configuration
 at some `t_*`, but the union-particle truncated governing property is false on
-the composed history through the corresponding absolute time.
+the canonical composed window history up to that elapsed time.
 
 No first-time or minimum condition is folded into this source predicate. -/
 def Definition53TruncatedOverlap

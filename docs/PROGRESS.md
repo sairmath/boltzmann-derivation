@@ -2016,3 +2016,26 @@ and thereby construct
 - The deterministic umbrella has 343 imports, the blueprint registry has
   4,769 declarations, and the axiom registry has 2,619 declarations.
   `lake build Boltzmann` completes in 8,999 jobs.
+
+## 2026-08-08 - Canonical window history for Definition 5.3(3b)
+
+- Pinned the Definition-5.3(3b) governing evaluation to the paper's
+  semantics.  The printed `gamma` is the trajectory of the composed partial
+  dynamics up to `t_*`, started at the layer window, so Definition 4.3's
+  gate must read the window-only history on the dynamics' own clock.  The
+  interaction context no longer carries a free absolute trajectory with a
+  window-agreement clause; its only analytic field is admissibility of the
+  canonical composed union trajectory, and the governing value is evaluated
+  at the elapsed time on the canonical window history.  The former free
+  pre-window segment, which an earlier audit showed could flip the gate and
+  which no robustness law could repair, no longer exists.
+- The same replacement was applied to the composed-history realization of
+  the Lemma-5.5 layer and to the fixed-carrier interaction context of the
+  Definition-5.7 layer, and the joined-pair locality transfer simplified:
+  the interaction package no longer transports a free trajectory, and
+  admissibility transports along the proved equality of canonical composed
+  trajectories.  The retained-boundary documentation now states the
+  residual context freedom exactly: the reduction witnesses selecting the
+  edge time windows.
+- `lake build Boltzmann` completes in 8,999 jobs; registries are unchanged
+  because the replaced structure fields were not individually registered.

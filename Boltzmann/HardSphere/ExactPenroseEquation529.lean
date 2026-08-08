@@ -102,15 +102,13 @@ does not use equation (5.29); it is bounded by `O_1(1)` in the paper.
 The remaining fields carry the source-facing data: equation (5.10)
 supplies `1_M^{Lambda,Gamma}`, Definition 3.22 supplies `S_M`, and a fixed
 Definition-5.3 context supplies each noninteraction factor on the support of
-the two corresponding reconstructed cluster events.  The noninteraction
-factor is exact only relative to the boundary's context choice: a
-`Definition53InteractionContext` constrains its composed trajectory on the
-current layer window alone, so two admissible choices differing in the free
-pre-window segment may yield different factor values at the same ambient
-configuration.  Pinning the factor to the canonical paper indicator
-`1_{(M_j,e) ~/~ (M_j',e')}` requires a context-robustness law that is not
-stated here.  Constructing these fields from the selected forest after
-deleting non-root components is outside the present algebraic layer. -/
+the two corresponding reconstructed cluster events.  The governing gate of
+that factor now reads only the canonical composed window trajectory, so no
+free trajectory data enters it; the remaining context choice is the pair of
+reduction witnesses, which select the edge time windows of the
+pre-collision clause.  Constructing these fields from the selected forest
+after deleting non-root components is outside the present algebraic
+layer. -/
 structure Definition510Equation529RetainedBoundary
     {N ell s d : ℕ} (base : Definition55FullOneLayerCMolecule N ell)
     (s_le_N : s ≤ N) (Lambda : ℕ) (two_le_Lambda : 2 ≤ Lambda)
