@@ -1994,3 +1994,25 @@ and thereby construct
   downstream equation-(5.7) fiber-sum algebra currently consumes it.
 - The blueprint registry has 4,757 declarations and the axiom registry has
   2,607 declarations.  `lake build Boltzmann` completes in 8,998 jobs.
+
+## 2026-08-08 - Ambient coherence and derived equation-(5.10) covariance
+
+- Derived all three normalized covariance laws of the uniform
+  equation-(5.10) factor family from a strictly weaker chart-free ambient
+  coherence boundary whose clauses state the paper's representation
+  independence directly: equal ambient particle sets, intertwined line
+  labels, equal reconstructed standalone cluster molecules, and equivalent
+  joined-pair and certified overlap-order events at every shared ambient
+  configuration.  The reconstructed-molecule clause is a plain equality
+  because the reconstruction type does not depend on the molecule.
+- Proved the underlying chart computation: with equal particle sets and
+  intertwined labels the two zero-filled merged configurations produced by
+  the normalized carrier charts agree pointwise, so every normalized
+  factor value reduces to one common ambient value.  Combined with the
+  derived joined-pair transport, the complete factorwise naturality and
+  multiplier covariance of the uniform family now follow from ambient
+  coherence alone.  The ambient clauses remain the named open boundary; no
+  inhabitant is asserted.
+- The deterministic umbrella has 343 imports, the blueprint registry has
+  4,769 declarations, and the axiom registry has 2,619 declarations.
+  `lake build Boltzmann` completes in 8,999 jobs.
