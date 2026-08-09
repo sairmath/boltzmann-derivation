@@ -2386,5 +2386,14 @@ and thereby construct
   bottom-end transport, and the bundled reconstruction clauses, and it
   lifts to the uniform per-molecule carrier boundary family under
   per-molecule versions of the same inputs.
-- The blueprint registry has 4,868 declarations and the axiom registry has
-  2,718 declarations.  `lake build Boltzmann` completes in 9,021 jobs.
+- Discharged three of the five bundled reconstruction clauses: both
+  source-target coherence laws hold by equivalence algebra (both sides
+  factor through the same subtype equivalence over the complete deletion,
+  so the composites cancel), and the edge-on-line clause composes the
+  singleton reductions at the two C-molecule ends with the line-ownership
+  naming of the component restriction and the proved chain transport of
+  the edge-on-line relation.  The conditional canonical carrier boundary
+  now consumes five named inputs: the two ambient-label conditions, the
+  bottom-end transport, and the two remaining incidence transports.
+- The blueprint registry has 4,873 declarations and the axiom registry has
+  2,723 declarations.  `lake build Boltzmann` completes in 9,022 jobs.
