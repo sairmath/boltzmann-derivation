@@ -1,6 +1,7 @@
 import Boltzmann.HardSphere.InteractionIndicators
 import Boltzmann.HardSphere.PartialDynamicsRelabelCovariance
 import Boltzmann.HardSphere.PenroseOperatorBridge
+import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 import Boltzmann.Molecule.AssociatedReductionIsoTransport
 
 /-!
@@ -218,6 +219,62 @@ theorem definition53MoleculePartialTrajectory_trajectoryConjugate
       (truncated := truncated) iso hset hlabel z0) t) index
   rw [hvalue, definition57MoleculeDataIsoConfigurationEquiv_apply]
   rfl
+
+/-- Matching particle lines transfers to the transported reduction: the
+transported segment-piece assignment reads the second molecule's edge
+particles through the line-index conjugation. -/
+theorem definition53ReductionMatchesParticleLines_isoTransport
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    {first second : Definition53OneLayerCMolecule N ell}
+    (iso : MoleculeDataIso first.data second.data)
+    (hset : second.particleSet = first.particleSet)
+    (hlabel : ∀ line : first.data.incidence.Line,
+      (second.lineLabelEquiv (iso.incidenceIso.lineEquiv line)).1 =
+        (first.lineLabelEquiv line).1)
+    (z0 : Definition51FullConfiguration d N)
+    {reduction : AssociatedTopologicalReduction first.data epsilon
+      (definition53MoleculePartialTrajectory truncated first z0) tau}
+    (hmatch : Definition53ReductionMatchesParticleLines first reduction) :
+    Definition53ReductionMatchesParticleLines second
+      (reduction.isoTransport iso
+        (definition53MoleculePartialTrajectory_trajectoryConjugate
+          iso hset hlabel z0)
+        second.wellFormed) := by
+  intro edge₂
+  have hseg : iso.incidenceIso.cSkeletonEdgeEquiv.symm
+      (second.data.incidence.maximalOvSegmentOf edge₂) =
+    first.data.incidence.maximalOvSegmentOf
+      (iso.incidenceIso.edgeEquiv.symm edge₂) := by
+    apply iso.incidenceIso.cSkeletonEdgeEquiv.injective
+    rw [Equiv.apply_symm_apply,
+      RawIncidenceIso.cSkeletonEdgeEquiv_maximalOvSegmentOf,
+      Equiv.apply_symm_apply]
+  show ((iso.incidenceIso.cSkeletonEdgeEquiv.symm.trans
+      (reduction.segmentPieceEquiv.trans
+        ((definition53MoleculePartialTrajectory_trajectoryConjugate
+          iso hset hlabel z0).maximalPieceEquiv.trans
+          (maximalPieceHorizonCast
+            (associatedTransportTime_eq_of_bounds
+              iso.bounds_eq tau)))))
+      (second.data.incidence.maximalOvSegmentOf edge₂)).1.particle =
+    second.edgeParticle edge₂
+  simp only [Equiv.trans_apply, maximalPieceHorizonCast_particle,
+    TrajectoryConjugate.maximalPieceEquiv_particle]
+  rw [hseg, hmatch (iso.incidenceIso.edgeEquiv.symm edge₂)]
+  have hline := iso.incidenceIso.lineOfEdge_map
+    (iso.incidenceIso.edgeEquiv.symm edge₂)
+  rw [Equiv.apply_symm_apply] at hline
+  show iso.incidenceIso.lineIndexEquiv
+      (Identity.equivFin (first.data.incidence.lineOfEdge
+        (iso.incidenceIso.edgeEquiv.symm edge₂))) =
+    Identity.equivFin (second.data.incidence.lineOfEdge edge₂)
+  rw [hline]
+  show Identity.equivFin (iso.incidenceIso.lineEquiv
+      (Identity.equivFin.symm (Identity.equivFin
+        (first.data.incidence.lineOfEdge
+          (iso.incidenceIso.edgeEquiv.symm edge₂))))) = _
+  rw [Equiv.symm_apply_apply]
 
 end
 
