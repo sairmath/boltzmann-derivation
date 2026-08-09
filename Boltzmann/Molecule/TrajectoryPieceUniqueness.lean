@@ -156,6 +156,119 @@ theorem maximalTrajectoryLinearPiece_separated_of_ne {d N : ℕ}
     (maximalTrajectoryLinearPiece_times_disjoint_of_ne
       first second hparticle hne)
 
+/-- A bottom approach yields a carrier time at or below the event. -/
+theorem TrajectoryLinearPiece.exists_le_of_approaches_bottom {d N : ℕ}
+    {gamma : RawTrajectory d N} {horizon : ℝ≥0}
+    {piece : TrajectoryLinearPiece gamma horizon} {t : ℝ≥0}
+    (h : piece.ApproachesTimeFromSide .bottom t) :
+    ∃ s ∈ piece.times, s ≤ t := by
+  rcases h with hclosure | ⟨heq, hmem⟩
+  · rcases (piece.times ∩ Set.Iio t).eq_empty_or_nonempty with hempty | hsome
+    · rw [hempty, closure_empty] at hclosure
+      exact absurd hclosure (Set.notMem_empty _)
+    · obtain ⟨s, hsmem, hslt⟩ := hsome
+      exact ⟨s, hsmem, le_of_lt hslt⟩
+  · exact ⟨t, hmem, le_refl t⟩
+
+/-- A top approach yields a carrier time strictly above the event. -/
+theorem TrajectoryLinearPiece.exists_lt_of_approaches_top {d N : ℕ}
+    {gamma : RawTrajectory d N} {horizon : ℝ≥0}
+    {piece : TrajectoryLinearPiece gamma horizon} {t : ℝ≥0}
+    (h : piece.ApproachesTimeFromSide .top t) :
+    ∃ s ∈ piece.times, t < s := by
+  have hclosure : t ∈ closure (piece.times ∩ Set.Ioi t) := h
+  rcases (piece.times ∩ Set.Ioi t).eq_empty_or_nonempty with hempty | hsome
+  · rw [hempty, closure_empty] at hclosure
+    exact absurd hclosure (Set.notMem_empty _)
+  · obtain ⟨s, hsmem, hsgt⟩ := hsome
+    exact ⟨s, hsmem, hsgt⟩
+
+/-- If one maximal piece approaches an event from below and a distinct
+same-particle piece approaches it from above, the first lies entirely
+below the second. -/
+theorem maximalTrajectoryLinearPiece_forall_lt_of_approaches {d N : ℕ}
+    {gamma : RawTrajectory d N} {horizon : ℝ≥0}
+    (first second : MaximalTrajectoryLinearPiece gamma horizon)
+    (hparticle : first.1.particle = second.1.particle)
+    (hne : first ≠ second) {t : ℝ≥0}
+    (hbottom : first.1.ApproachesTimeFromSide .bottom t)
+    (htop : second.1.ApproachesTimeFromSide .top t) :
+    ∀ s ∈ first.1.times, ∀ u ∈ second.1.times, s < u := by
+  rcases maximalTrajectoryLinearPiece_separated_of_ne
+    first second hparticle hne with h | h
+  · exact h
+  · exfalso
+    obtain ⟨s₀, hs₀, hs₀le⟩ :=
+      TrajectoryLinearPiece.exists_le_of_approaches_bottom hbottom
+    obtain ⟨u₀, hu₀, hu₀gt⟩ :=
+      TrajectoryLinearPiece.exists_lt_of_approaches_top htop
+    exact lt_asymm (h s₀ hs₀ u₀ hu₀) (hs₀le.trans_lt hu₀gt)
+
+/-- Two maximal pieces of one particle approaching the same event from
+below are equal: for a positive event both carriers accumulate at the
+event from strictly below, so order-connectedness forces a shared time;
+at time zero both carriers contain zero. -/
+theorem maximalTrajectoryLinearPiece_eq_of_approaches_bottom {d N : ℕ}
+    {gamma : RawTrajectory d N} {horizon : ℝ≥0}
+    (first second : MaximalTrajectoryLinearPiece gamma horizon)
+    (hparticle : first.1.particle = second.1.particle) {t : ℝ≥0}
+    (h1 : first.1.ApproachesTimeFromSide .bottom t)
+    (h2 : second.1.ApproachesTimeFromSide .bottom t) :
+    first = second := by
+  rcases h1 with h1c | ⟨rfl, h1m⟩
+  · rcases h2 with h2c | ⟨rfl, h2m⟩
+    · have hS1 : (first.1.times ∩ Set.Iio t).Nonempty := by
+        rcases (first.1.times ∩ Set.Iio t).eq_empty_or_nonempty with
+          hempty | hsome
+        · rw [hempty, closure_empty] at h1c
+          exact absurd h1c (Set.notMem_empty _)
+        · exact hsome
+      obtain ⟨s₁, hs₁mem, hs₁lt⟩ := hS1
+      obtain ⟨u, huIoi, hu2, huLt⟩ :=
+        (mem_closure_iff.mp h2c (Set.Ioi s₁) isOpen_Ioi hs₁lt)
+      obtain ⟨s₂, hs₂Ioi, hs₂1, _⟩ :=
+        (mem_closure_iff.mp h1c (Set.Ioi u) isOpen_Ioi huLt)
+      have humem1 : u ∈ first.1.times :=
+        first.1.ordConnected.out hs₁mem hs₂1
+          ⟨le_of_lt huIoi, le_of_lt hs₂Ioi⟩
+      exact maximalTrajectoryLinearPiece_eq_of_mem
+        first second hparticle humem1 hu2
+    · have hempty : (first.1.times ∩ Set.Iio (0 : ℝ≥0)) = ∅ := by
+        ext time
+        simp
+      rw [hempty, closure_empty] at h1c
+      exact absurd h1c (Set.notMem_empty _)
+  · rcases h2 with h2c | ⟨-, h2m⟩
+    · have hempty : (second.1.times ∩ Set.Iio (0 : ℝ≥0)) = ∅ := by
+        ext time
+        simp
+      rw [hempty, closure_empty] at h2c
+      exact absurd h2c (Set.notMem_empty _)
+    · exact maximalTrajectoryLinearPiece_eq_of_mem
+        first second hparticle h1m h2m
+
+/-- Two maximal pieces of one particle approaching the same event from
+above are equal: both carriers accumulate at the event from strictly
+above, so order-connectedness forces a shared time. -/
+theorem maximalTrajectoryLinearPiece_eq_of_approaches_top {d N : ℕ}
+    {gamma : RawTrajectory d N} {horizon : ℝ≥0}
+    (first second : MaximalTrajectoryLinearPiece gamma horizon)
+    (hparticle : first.1.particle = second.1.particle) {t : ℝ≥0}
+    (h1 : first.1.ApproachesTimeFromSide .top t)
+    (h2 : second.1.ApproachesTimeFromSide .top t) :
+    first = second := by
+  obtain ⟨s₁, hs₁mem, hs₁gt⟩ :=
+    TrajectoryLinearPiece.exists_lt_of_approaches_top h1
+  obtain ⟨u, huIio, hu2, huGt⟩ :=
+    (mem_closure_iff.mp h2 (Set.Iio s₁) isOpen_Iio hs₁gt)
+  obtain ⟨s₂, hs₂Iio, hs₂1, _⟩ :=
+    (mem_closure_iff.mp h1 (Set.Iio u) isOpen_Iio huGt)
+  have humem1 : u ∈ first.1.times :=
+    first.1.ordConnected.out hs₂1 hs₁mem
+      ⟨le_of_lt hs₂Iio, le_of_lt huIio⟩
+  exact maximalTrajectoryLinearPiece_eq_of_mem
+    first second hparticle humem1 hu2
+
 end
 
 end Boltzmann.Molecule

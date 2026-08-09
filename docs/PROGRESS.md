@@ -2526,5 +2526,13 @@ and thereby construct
   totally separated.  This is the order structure over which the
   reduction-witness assignments will be compared as monotone bijections
   in the remaining steps of the Remark-3.9 uniqueness argument.
-- The blueprint registry has 4,933 declarations and the axiom registry has
-  2,783 declarations.  `lake build Boltzmann` completes in 9,030 jobs.
+- Proved the side-approach direction laws of the Remark-3.9 argument: a
+  bottom approach yields a carrier time at or below the event and a top
+  approach one strictly above, so a piece approaching an event from
+  below lies entirely below a distinct same-particle piece approaching
+  it from above; and two same-particle maximal pieces approaching one
+  event from the same side are equal, because both carriers accumulate
+  at the event on that side and order-connectedness forces a shared
+  time.
+- The blueprint registry has 4,938 declarations and the axiom registry has
+  2,788 declarations.  `lake build Boltzmann` completes in 9,030 jobs.
