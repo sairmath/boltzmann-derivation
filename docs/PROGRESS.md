@@ -2714,5 +2714,11 @@ and thereby construct
   per-block covariance inside a block and by freezing outside every
   block.  This is the root fact for transporting the joined-pair
   interaction events of the permuted coherence boundary.
-- The blueprint registry has 5,033 declarations and the axiom registry has
-  2,882 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
+- Proved the relabel conjugacy of the composed union trajectory: the
+  relabeled pair's two-block family is the image family, the union
+  subset labels correspond along the permutation, and the composed union
+  trajectory of the relabeled pair is conjugate to that of the original
+  pair at the pulled-back configuration.  This connects the joined-pair
+  interaction context to the trajectory-conjugation transport interface.
+- The blueprint registry has 5,040 declarations and the axiom registry has
+  2,889 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
