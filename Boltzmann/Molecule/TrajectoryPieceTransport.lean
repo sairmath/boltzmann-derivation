@@ -204,6 +204,92 @@ theorem collisionAt_iff
 
 end TrajectoryConjugate
 
+/-- Congruence of unordered pairs along an equivalence. -/
+def sym2CongrEquiv {α β : Type*} (e : α ≃ β) : Sym2 α ≃ Sym2 β where
+  toFun := Sym2.map e
+  invFun := Sym2.map e.symm
+  left_inv pair := by
+    refine Sym2.ind (fun a b => ?_) pair
+    simp
+  right_inv pair := by
+    refine Sym2.ind (fun a b => ?_) pair
+    simp
+
+namespace TrajectoryConjugate
+
+variable {d n n' : ℕ} {gamma : RawTrajectory d n}
+  {gamma' : RawTrajectory d n'} {e : Fin n ≃ Fin n'}
+
+/-- The ordered overlap clause transfers along the conjugation. -/
+theorem overlapAtPair_iff
+    (h : TrajectoryConjugate gamma gamma' e) (epsilon : ℝ) (t : ℝ≥0)
+    (i j : Fin n) (omega : Boltzmann.Velocity d) :
+    OverlapAtPair epsilon gamma t i j omega ↔
+      OverlapAtPair epsilon gamma' t (e i) (e j) omega := by
+  constructor
+  · rintro ⟨hpre, hfirst, hsecond⟩
+    refine ⟨(h.precollisionalAt_iff epsilon t i j omega).mp hpre, ?_, ?_⟩
+    · unfold VelocityContinuousAt
+      rw [← h.velocity_eq i]
+      exact hfirst
+    · unfold VelocityContinuousAt
+      rw [← h.velocity_eq j]
+      exact hsecond
+  · rintro ⟨hpre, hfirst, hsecond⟩
+    refine ⟨(h.precollisionalAt_iff epsilon t i j omega).mpr hpre, ?_, ?_⟩
+    · unfold VelocityContinuousAt
+      rw [h.velocity_eq i]
+      exact hfirst
+    · unfold VelocityContinuousAt
+      rw [h.velocity_eq j]
+      exact hsecond
+
+/-- The unordered overlap clause transfers along the conjugation. -/
+theorem overlapAtUnorderedPair_iff
+    (h : TrajectoryConjugate gamma gamma' e) (epsilon : ℝ) (t : ℝ≥0)
+    (pair : Sym2 (Fin n)) :
+    OverlapAtUnorderedPair epsilon gamma t pair ↔
+      OverlapAtUnorderedPair epsilon gamma' t (Sym2.map e pair) := by
+  constructor
+  · rintro ⟨i, j, omega, rfl, hover⟩
+    exact ⟨e i, e j, omega, by rw [Sym2.map_mk],
+      (h.overlapAtPair_iff epsilon t i j omega).mp hover⟩
+  · rintro ⟨i, j, omega, hpair, hover⟩
+    refine ⟨e.symm i, e.symm j, omega, ?_, ?_⟩
+    · have hpull := congrArg (Sym2.map e.symm) hpair
+      rw [Sym2.map_map, Sym2.map_mk] at hpull
+      rw [← hpull]
+      refine (Sym2.ind (fun a b => ?_) pair)
+      rw [Sym2.map_mk]
+      simp
+    · have hback := (h.overlapAtPair_iff epsilon t
+        (e.symm i) (e.symm j) omega).mpr
+      rw [e.apply_symm_apply, e.apply_symm_apply] at hback
+      exact hback hover
+
+/-- Collision occurrences correspond along the conjugation: the collision
+times agree. -/
+def collisionOccurrenceEquiv {horizon : ℝ≥0}
+    (h : TrajectoryConjugate gamma gamma' e) (epsilon : ℝ) :
+    CollisionOccurrenceOn epsilon gamma horizon ≃
+      CollisionOccurrenceOn epsilon gamma' horizon :=
+  Equiv.subtypeEquivRight fun t =>
+    and_congr Iff.rfl (h.collisionAt_iff epsilon t)
+
+/-- Overlap occurrences correspond along the conjugation: times agree and
+the unordered pair is carried by the index equivalence. -/
+def overlapOccurrenceEquiv {horizon : ℝ≥0}
+    (h : TrajectoryConjugate gamma gamma' e) (epsilon : ℝ) :
+    OverlapOccurrenceOn epsilon gamma horizon ≃
+      OverlapOccurrenceOn epsilon gamma' horizon :=
+  Equiv.subtypeEquiv
+    (Equiv.prodCongr (Equiv.refl ℝ≥0) (sym2CongrEquiv e))
+    (fun event =>
+      and_congr Iff.rfl
+        (h.overlapAtUnorderedPair_iff epsilon event.1 event.2))
+
+end TrajectoryConjugate
+
 end
 
 end Boltzmann.Molecule

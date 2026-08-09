@@ -2948,3 +2948,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.TrajectoryConjugate.hasOutgoingPhasePairAt_iff
 #print axioms Boltzmann.Molecule.TrajectoryConjugate.collisionAtPair_iff
 #print axioms Boltzmann.Molecule.TrajectoryConjugate.collisionAt_iff
+#print axioms Boltzmann.Molecule.sym2CongrEquiv
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.overlapAtPair_iff
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.overlapAtUnorderedPair_iff
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.collisionOccurrenceEquiv
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.overlapOccurrenceEquiv
