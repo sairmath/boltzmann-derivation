@@ -2549,5 +2549,11 @@ and thereby construct
   entirely below the outgoing one.  Together with the unique order
   isomorphism between finite linear orders this prepares the per-line
   monotone comparison of two reduction witnesses.
-- The blueprint registry has 4,946 declarations and the axiom registry has
-  2,796 declarations.  `lake build Boltzmann` completes in 9,031 jobs.
+- Established the strict time order on maximal pieces — transitive,
+  irreflexive, vacuously antisymmetric, and total on distinct
+  same-particle pieces — and proved that consecutive edges of a line
+  traversal are serial at some atom.  The per-line witness comparison
+  will map each traversal to a sorted duplicate-free list of pieces, and
+  two sorted lists enumerating the same finite piece set coincide.
+- The blueprint registry has 4,953 declarations and the axiom registry has
+  2,803 declarations.  `lake build Boltzmann` completes in 9,031 jobs.
