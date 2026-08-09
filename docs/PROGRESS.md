@@ -2753,5 +2753,11 @@ and thereby construct
   isomorphisms with matching particle sets and labels: witnesses,
   composed admissibility, piece time carriers, and the union
   coordinates of edges all carry over onto the isomorphic image edges.
-- The blueprint registry has 5,070 declarations and the axiom registry has
-  2,919 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
+- Completed the isomorphism-side edge-interaction transport, mirroring
+  the relabeling side: at the transported context the image edges keep
+  their time carriers, and under rule equivariance the pre-collision
+  clause, governing value, noninteraction subcases, and interaction
+  relation transfer between the contexts.  Both sides of the joined-pair
+  transport now rest on the same conjugation interface.
+- The blueprint registry has 5,078 declarations and the axiom registry has
+  2,927 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
