@@ -367,6 +367,76 @@ theorem definition53TruncatedMoleculeEvent_isoMap
   h.elim fun w =>
     ⟨definition53MoleculeReductionWitness_isoMap iso hset hlabel z0 w⟩
 
+/-- The image family of pairwise disjoint particle subsets under a label
+permutation. -/
+def definition51RelabelDisjointParticleSubsets
+    (sigma : Equiv.Perm (Definition46ParticleLabel N)) {k : ℕ}
+    (subsets : Definition51DisjointParticleSubsets N k) :
+    Definition51DisjointParticleSubsets N k where
+  subset j := (subsets.subset j).image sigma
+  pairwise_disjoint i j hij :=
+    (Finset.disjoint_image sigma.injective).mpr
+      (subsets.pairwise_disjoint i j hij)
+
+/-- Under relabel covariance, the composed ambient flow at the image
+family, read at a permuted label, is the composed flow of the pulled-back
+configuration at the original label: inside a block this is the
+covariance of that block's partial flow, and outside every block both
+sides freeze the initial datum. -/
+theorem definition51AmbientComposedPartialFlowMap_relabel
+    {family : Definition51PartialDynamicsRealization d N epsilon rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance family)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N)) {k : ℕ}
+    (subsets : Definition51DisjointParticleSubsets N k) (t : ℝ≥0)
+    (z0 : Definition51FullConfiguration d N)
+    (label : Definition46ParticleLabel N) :
+    definition51AmbientComposedPartialFlowMap family
+        (definition51RelabelDisjointParticleSubsets sigma subsets) t z0
+        (sigma label) =
+      definition51AmbientComposedPartialFlowMap family subsets t
+        (fun current => z0 (sigma current)) label := by
+  classical
+  by_cases hactive : ∃ j : Fin k, label ∈ subsets.subset j
+  · obtain ⟨j, hj⟩ := hactive
+    have hj' : sigma label ∈
+        (definition51RelabelDisjointParticleSubsets sigma
+          subsets).subset j :=
+      Finset.mem_image_of_mem sigma hj
+    rw [definition51AmbientComposedPartialFlowMap_apply_mem family _ t z0
+        j (sigma label) hj',
+      definition51AmbientComposedPartialFlowMap_apply_mem family subsets
+        t _ j label hj]
+    show definition51PartialFlowMap family
+        ((subsets.subset j).image sigma) t
+        (definition51RestrictConfiguration
+          ((subsets.subset j).image sigma) z0)
+        ⟨sigma label, hj'⟩ = _
+    rw [definition51RestrictConfiguration_image sigma (subsets.subset j)
+        z0,
+      definition51PartialFlowMap_relabel hcovariant sigma
+        (subsets.subset j) t]
+    show definition51PartialFlowMap family (subsets.subset j) t
+        (definition51RestrictConfiguration (subsets.subset j)
+          (fun current => z0 (sigma current)))
+        ((definition51SubsetLabelRelabelEquiv sigma
+          (subsets.subset j)).symm ⟨sigma label, hj'⟩) = _
+    rw [show (definition51SubsetLabelRelabelEquiv sigma
+        (subsets.subset j)).symm ⟨sigma label, hj'⟩ =
+          ⟨label, hj⟩ from Subtype.ext (sigma.symm_apply_apply label)]
+  · have hall : ∀ j : Fin k, label ∉ subsets.subset j :=
+      fun j hj => hactive ⟨j, hj⟩
+    have hall' : ∀ j : Fin k, sigma label ∉
+        (definition51RelabelDisjointParticleSubsets sigma
+          subsets).subset j := by
+      intro j hj
+      rcases Finset.mem_image.mp hj with ⟨current, hcurrent, hvalue⟩
+      rw [sigma.injective hvalue] at hcurrent
+      exact hall j hcurrent
+    rw [definition51AmbientComposedPartialFlowMap_apply_not_mem family _
+        t z0 (sigma label) hall',
+      definition51AmbientComposedPartialFlowMap_apply_not_mem family
+        subsets t _ label hall]
+
 end
 
 end Boltzmann.HardSphere

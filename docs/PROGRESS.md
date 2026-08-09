@@ -2708,5 +2708,11 @@ and thereby construct
   clauses.  Discharging the docking data at the canonical family still
   needs the compatibility of the global-deletion choices with the
   relabeling.
-- The blueprint registry has 5,031 declarations and the axiom registry has
-  2,880 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
+- Proved the relabel covariance of the composed ambient flow: the
+  composed flow of the image family of disjoint blocks at a permuted
+  label is the composed flow of the pulled-back configuration, by the
+  per-block covariance inside a block and by freezing outside every
+  block.  This is the root fact for transporting the joined-pair
+  interaction events of the permuted coherence boundary.
+- The blueprint registry has 5,033 declarations and the axiom registry has
+  2,882 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
