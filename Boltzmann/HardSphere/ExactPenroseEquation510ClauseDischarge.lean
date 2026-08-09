@@ -3,21 +3,25 @@ import Boltzmann.Molecule.ComponentRestrictionCanonicalRealization
 import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 
 /-!
-# Discharge of the coherence and edge-on-line clauses
+# Discharge of the reconstruction clause bundle
 
-Four of the five bundled reconstruction clauses are proved outright.  The
-two source-target coherence laws hold by equivalence algebra: both sides
-of each law factor through the same subtype equivalence over the complete
+All five bundled reconstruction clauses are proved outright.  The two
+source-target coherence laws hold by equivalence algebra: both sides of
+each law factor through the same subtype equivalence over the complete
 deletion, so the composites cancel.  The edge-on-line clause holds by
 composing the singleton reductions at the two C-molecule ends with the
 line-ownership naming of the component restriction and the proved chain
 transport of the edge-on-line relation.  The C-atom incidence clause holds
 by converting endpoint membership to unoriented retained incidence at both
 ends and transporting through the restriction realization of the
-reconstructed carrier and along the complete deletion chain.
+reconstructed carrier and along the complete deletion chain.  The
+atom-on-line clause factors through an incident post-deletion edge on both
+carriers, transports each conjunct by the two proved incidence clauses,
+and matches the segment quantifiers because every source edge incident to
+a cluster C-atom is cluster-owned.
 
-Everything here is proved; the remaining named clause is the atom-on-line
-transport.
+Everything here is proved; the clause bundle of the canonical
+reconstruction holds outright under the bottom-end transport.
 -/
 
 namespace Boltzmann.HardSphere
@@ -287,6 +291,149 @@ theorem definition57ExactCluster_cAtomIncident_iff
           cluster}).cSkeletonEdgeIncidentAtOnSide_iff edge atom side).mp
         hside⟩
 
+/-- An atom lies on a line exactly when some post-deletion edge incident to
+it does: the atom's port selects the containing maximal ov-segment, and
+conversely line ownership is constant on every maximal ov-segment. -/
+theorem definition57AtomOnLine_iff_exists_deletedEdge
+    (data : MoleculeData) (atom : data.incidence.Atom)
+    (line : data.incidence.Line) :
+    data.incidence.AtomOnLine atom line ↔
+      ∃ segment : data.incidence.CSkeletonEdge,
+        data.incidence.CSkeletonEdgeIncidentAt segment atom ∧
+          Definition57DeletedEdgeOnLine data segment line := by
+  constructor
+  · rintro ⟨port, hatom, hline⟩
+    exact ⟨data.incidence.maximalOvSegmentOf (data.incidence.portEdge port),
+      ⟨data.incidence.portSide port, data.incidence.portEdge port,
+        data.incidence.mem_maximalOvSegmentOf _,
+        port,
+        Finset.mem_filter.mpr
+          ⟨data.incidence.mem_portFinset port, hatom, rfl⟩, rfl⟩,
+      data.incidence.portEdge port,
+      data.incidence.mem_maximalOvSegmentOf _, hline⟩
+  · rintro ⟨segment, ⟨side, edge, hmem, port, hport, hportEdge⟩,
+      representative, hrepresentative, hline⟩
+    rcases Finset.mem_filter.mp hport with ⟨-, hportAtom, -⟩
+    refine ⟨port, hportAtom, ?_⟩
+    rw [hportEdge,
+      data.incidence.lineOfEdge_eq_of_sameMaximalOvSegment
+        (data.incidence.sameMaximalOvSegment_of_mem_maximalOvSegment
+          segment hmem hrepresentative)]
+    exact hline
+
+/-- Every edge incident to a retained C-atom of an exact cluster is owned
+by that cluster: incidence at a C-atom is one surviving connectivity step
+to the membership anchor. -/
+theorem definition57ExactClusterOfEdge_eq_of_edgeAtAtomOnSide
+    (molecule : LabeledMolecule)
+    (cluster : Definition57ExactCluster molecule)
+    (atom : molecule.data.incidence.CAtom)
+    (hatom : atom ∈ definition57ExactClusterCAtoms molecule cluster)
+    {edge : molecule.data.incidence.Edge} {side : Side}
+    (hincidence : molecule.data.incidence.EdgeAtAtomOnSide atom.1 side edge) :
+    definition57ExactClusterOfEdge molecule edge = cluster := by
+  rcases (definition57_mem_exactClusterCAtoms_iff molecule cluster atom).mp
+    hatom with ⟨anchor, anchorSide, howner, hanchor⟩
+  rw [← howner]
+  unfold definition57ExactClusterOfEdge
+  exact (molecule.data.incidence.deletedClusterOfEdge_eq_iff
+      edge anchor).mpr
+    (Relation.EqvGen.rel _ _
+      (Or.inl ⟨atom.1, side, anchorSide, atom.2, hincidence, hanchor⟩))
+
+/-- The atom-on-line clause of the reconstruction interface holds for the
+canonical reconstruction: on both carriers the relation factors through an
+incident post-deletion edge, the two proved incidence clauses transport
+each conjunct, and every source edge incident to a cluster C-atom is
+cluster-owned, so the segment quantifiers correspond exactly. -/
+theorem definition57ExactCluster_atomOnLine_iff
+    (htransport : Definition57AllODeletionBottomEndTransport
+      globalDeletion.deletion M.molecule.wellFormed
+      globalDeletion.wellFormed)
+    (atom : (definition57ExactClusterReconstructionData
+      M globalDeletion cluster).incidence.CAtom)
+    (line : (definition57ExactClusterReconstructionData
+      M globalDeletion cluster).incidence.Line) :
+    (definition57ExactClusterReconstructionData
+        M globalDeletion cluster).incidence.AtomOnLine atom.1 line ↔
+      M.molecule.data.incidence.AtomOnLine
+        ((definition57ExactClusterReconstructionCAtomEquiv
+          M globalDeletion cluster) atom).1.1
+        ((definition57ExactClusterReconstructionLineEquiv
+          M globalDeletion cluster htransport) line).1 := by
+  rw [definition57AtomOnLine_iff_exists_deletedEdge,
+    definition57AtomOnLine_iff_exists_deletedEdge]
+  constructor
+  · rintro ⟨segment, hincident, honline⟩
+    refine ⟨((definition57ExactClusterReconstructionDeletedEdgeEquiv
+        M globalDeletion cluster) segment).1, ?_,
+      (definition57ExactCluster_deletedEdgeOnLine_iff
+        M globalDeletion cluster htransport segment line).mp honline⟩
+    have hmem : Definition57CAtomIncidentToDeletedEdge M.molecule.data
+        M.molecule.wellFormed
+        ((definition57ExactClusterReconstructionCAtomEquiv
+          M globalDeletion cluster) atom).1
+        ((definition57ExactClusterReconstructionDeletedEdgeEquiv
+          M globalDeletion cluster) segment).1 :=
+      (definition57ExactCluster_cAtomIncident_iff
+        M globalDeletion cluster atom segment).mp
+        (((definition57ExactClusterReconstructionData
+            M globalDeletion
+            cluster).incidence.mem_cSkeletonEndpoints_iff_cSkeletonEdgeIncidentAt
+          _ segment atom).mpr hincident)
+    exact (M.molecule.data.incidence.mem_cSkeletonEndpoints_iff_cSkeletonEdgeIncidentAt
+      _ _ _).mp hmem
+  · rintro ⟨segment, hincident, honline⟩
+    have howner : Definition57ExactDeletedEdgeBelongsToCluster M cluster
+        segment := by
+      rcases hincident with ⟨side, edge, hmem, hedgeAt⟩
+      exact ⟨edge, hmem,
+        definition57ExactClusterOfEdge_eq_of_edgeAtAtomOnSide M.molecule
+          cluster
+          ((definition57ExactClusterReconstructionCAtomEquiv
+            M globalDeletion cluster) atom).1
+          ((definition57ExactClusterReconstructionCAtomEquiv
+            M globalDeletion cluster) atom).2 hedgeAt⟩
+    have hval : ((definition57ExactClusterReconstructionDeletedEdgeEquiv
+        M globalDeletion cluster)
+          ((definition57ExactClusterReconstructionDeletedEdgeEquiv
+            M globalDeletion cluster).symm ⟨segment, howner⟩)).1 =
+        segment :=
+      congrArg Subtype.val
+        (Equiv.apply_symm_apply
+          (definition57ExactClusterReconstructionDeletedEdgeEquiv
+            M globalDeletion cluster) ⟨segment, howner⟩)
+    refine ⟨(definition57ExactClusterReconstructionDeletedEdgeEquiv
+        M globalDeletion cluster).symm ⟨segment, howner⟩, ?_, ?_⟩
+    · have hsource : Definition57CAtomIncidentToDeletedEdge M.molecule.data
+          M.molecule.wellFormed
+          ((definition57ExactClusterReconstructionCAtomEquiv
+            M globalDeletion cluster) atom).1
+          ((definition57ExactClusterReconstructionDeletedEdgeEquiv
+            M globalDeletion cluster)
+              ((definition57ExactClusterReconstructionDeletedEdgeEquiv
+                M globalDeletion cluster).symm ⟨segment, howner⟩)).1 := by
+        rw [hval]
+        exact (M.molecule.data.incidence.mem_cSkeletonEndpoints_iff_cSkeletonEdgeIncidentAt
+          _ _ _).mpr hincident
+      exact ((definition57ExactClusterReconstructionData
+          M globalDeletion
+          cluster).incidence.mem_cSkeletonEndpoints_iff_cSkeletonEdgeIncidentAt
+        _ _ _).mp
+        ((definition57ExactCluster_cAtomIncident_iff
+          M globalDeletion cluster atom _).mpr hsource)
+    · have hsource : Definition57DeletedEdgeOnLine M.molecule.data
+          ((definition57ExactClusterReconstructionDeletedEdgeEquiv
+            M globalDeletion cluster)
+              ((definition57ExactClusterReconstructionDeletedEdgeEquiv
+                M globalDeletion cluster).symm ⟨segment, howner⟩)).1
+          ((definition57ExactClusterReconstructionLineEquiv
+            M globalDeletion cluster htransport) line).1 := by
+        rw [hval]
+        exact honline
+      exact (definition57ExactCluster_deletedEdgeOnLine_iff
+        M globalDeletion cluster htransport _ line).mpr hsource
+
 /-- Assemble the bundled clause hypotheses from the two remaining named
 incidence clauses: the edge-on-line clause and both coherence laws are
 supplied by the discharge theorems. -/
@@ -361,6 +508,20 @@ theorem definition57ExactClusterReconstructionClauseHypotheses_of_atomOnLine
     M globalDeletion htransport atomOnLine_iff
     (fun cluster => definition57ExactCluster_cAtomIncident_iff
       M globalDeletion cluster)
+
+/-- All five bundled reconstruction clauses are proved: the clause
+hypotheses of the canonical reconstruction hold outright under the
+bottom-end transport. -/
+theorem definition57ExactClusterReconstructionClauseHypotheses_proved
+    (htransport : Definition57AllODeletionBottomEndTransport
+      globalDeletion.deletion M.molecule.wellFormed
+      globalDeletion.wellFormed) :
+    Definition57ExactClusterReconstructionClauseHypotheses
+      M globalDeletion htransport :=
+  definition57ExactClusterReconstructionClauseHypotheses_of_atomOnLine
+    M globalDeletion htransport
+    (fun cluster => definition57ExactCluster_atomOnLine_iff
+      M globalDeletion cluster htransport)
 
 end
 

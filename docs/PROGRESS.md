@@ -2404,5 +2404,15 @@ and thereby construct
   clauses are now proved, so the conditional canonical carrier boundary
   consumes four named inputs: the two ambient-label conditions, the
   bottom-end transport, and the atom-on-line transport.
-- The blueprint registry has 4,876 declarations and the axiom registry has
-  2,726 declarations.  `lake build Boltzmann` completes in 9,022 jobs.
+- Discharged the atom-on-line clause, completing the reconstruction
+  clause bundle: on both carriers the relation factors through an
+  incident post-deletion edge, the two proved incidence clauses
+  transport each conjunct, and every source edge incident to a cluster
+  C-atom is cluster-owned, so the segment quantifiers correspond
+  exactly.  All five bundled reconstruction clauses now hold outright
+  under the bottom-end transport, and the conditional canonical carrier
+  boundary, cluster reconstructibility, and the uniform per-molecule
+  family consume only the three residual named inputs: the two
+  ambient-label conditions and the bottom-end transport.
+- The blueprint registry has 4,883 declarations and the axiom registry has
+  2,733 declarations.  `lake build Boltzmann` completes in 9,022 jobs.
