@@ -2503,5 +2503,14 @@ and thereby construct
   preserves the base labels along the reverse deletion.  This supplies
   the retained-component-equals-reconstruction field of the
   equation-(5.28) bridge at the canonical choices.
-- The blueprint registry has 4,923 declarations and the axiom registry has
-  2,773 declarations.  `lake build Boltzmann` completes in 9,029 jobs.
+- Constructed the cluster-component correspondence at creation-trace
+  molecules: the exact clusters of the created molecule are the
+  connected components of the base through the deletion chain, the
+  reconstruction's selected target component is definitionally the
+  value of this correspondence, and in component-indexed form the
+  cluster selected by a base component reconstructs to exactly the
+  canonical component molecule of that component — the indexing shape
+  consumed by the equation-(5.28) bridge's retained-cluster
+  correspondence.
+- The blueprint registry has 4,926 declarations and the axiom registry has
+  2,776 declarations.  `lake build Boltzmann` completes in 9,029 jobs.
