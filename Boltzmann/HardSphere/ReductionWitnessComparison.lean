@@ -1,5 +1,6 @@
 import Boltzmann.HardSphere.InteractionIndicators
 import Boltzmann.HardSphere.InteractionIndicatorsWitnessIndependence
+import Boltzmann.HardSphere.PenroseMolecules
 import Boltzmann.Molecule.AssociatedReductionAdjacency
 import Boltzmann.Molecule.ODeletionCSkeleton
 
@@ -296,6 +297,32 @@ theorem definition53EdgeNoninteractionIndicator_witnessIndependent_proved
     (definition53ReductionWitnessIndependence_proved truncated molecules z0)
     firstWitness firstWitness' secondWitness secondWitness' admissible
     firstEdge secondEdge
+
+/-- Any two fixed interaction contexts over the same molecules and
+initial configuration generate the same Definition-5.3 edge-interaction
+event: the witness fields do not matter. -/
+theorem definition57FixedInteractionContext_edgeInteraction_iff
+    {d₀ N₀ ell₀ : ℕ} {epsilon₀ : ℝ} {tau₀ : ℝ≥0} {Lambda Gamma : ℕ}
+    {rule : Definition51ModifiedEvolutionRule d₀ N₀ epsilon₀}
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d₀ N₀ epsilon₀ tau₀ Lambda Gamma rule}
+    {first second : Definition53OneLayerCMolecule N₀ ell₀}
+    {z0 : Definition51FullConfiguration d₀ N₀}
+    (context context' : Definition57FixedInteractionContext
+      truncated first second z0)
+    (firstEdge : first.data.incidence.Edge)
+    (secondEdge : second.data.incidence.Edge) :
+    Definition53EdgeInteraction
+        context.toDefinition53InteractionContext firstEdge secondEdge ↔
+      Definition53EdgeInteraction
+        context'.toDefinition53InteractionContext firstEdge secondEdge :=
+  definition53EdgeInteraction_witnessIndependent_iff
+    (definition53ReductionWitnessIndependence_proved truncated
+      (definition57DisjointMoleculePair first second
+        context.particleSets_disjoint) z0)
+    context.firstReduction context'.firstReduction
+    context.secondReduction context'.secondReduction
+    context.composedAdmissible firstEdge secondEdge
 
 end
 

@@ -2916,3 +2916,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition53Reduction_edgePiece_eq
 #print axioms Boltzmann.HardSphere.definition53ReductionWitnessIndependence_proved
 #print axioms Boltzmann.HardSphere.definition53EdgeNoninteractionIndicator_witnessIndependent_proved
+#print axioms Boltzmann.HardSphere.definition57FixedInteractionContext_edgeInteraction_iff

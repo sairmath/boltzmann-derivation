@@ -10,11 +10,13 @@ The paper treats these windows as determined by the trajectory: this is
 Remark 3.9's uniqueness of C-molecule topological reductions, which is an
 open boundary of this development.
 
-This file states the exact independence law as a named boundary and derives
-from it that the Definition-5.3(3) noninteraction and interaction
-indicators are functions of the shared trajectory data alone.  No
-inhabitant is asserted: discharging the law is precisely the time-window
-half of the Remark-3.9 uniqueness boundary.
+This file states the exact independence law as a named interface and
+derives from it that the Definition-5.3(3) noninteraction and interaction
+indicators are functions of the shared trajectory data alone.  The law is
+proved for every context by
+`definition53ReductionWitnessIndependence_proved` in
+`ReductionWitnessComparison`; it remains a named interface so consumers
+state exactly which independence they use.
 -/
 
 namespace Boltzmann.HardSphere
@@ -32,7 +34,8 @@ and initial configuration: the Definition-5.3(3) noninteraction event does
 not depend on which admissible reduction witnesses the context carries.
 
 This is exactly the time-window content of Remark 3.9's uniqueness of
-C-molecule reductions; it remains an open boundary. -/
+C-molecule reductions; it is proved outright by
+`definition53ReductionWitnessIndependence_proved`. -/
 def Definition53ReductionWitnessIndependence
     (truncated : Definition53TruncatedPartialDynamicsRealization
       d N epsilon tau Lambda Gamma rule)
