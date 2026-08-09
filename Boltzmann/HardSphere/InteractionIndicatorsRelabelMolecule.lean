@@ -17,6 +17,7 @@ Everything here is proved; no boundary is consumed.
 
 namespace Boltzmann.HardSphere
 
+open Boltzmann.Molecule
 open scoped NNReal
 
 noncomputable section
@@ -64,6 +65,65 @@ theorem definition51RestrictConfiguration_image
     z0 (sigma ((definition51SubsetLabelRelabelEquiv sigma
       lambda).symm label).1)
   exact congrArg z0 (sigma.apply_symm_apply label.1).symm
+
+variable {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
+  {rule : Definition51ModifiedEvolutionRule d N epsilon}
+
+/-- The molecule partial trajectory read at one line index is the selected
+partial trajectory read at the line's subset label. -/
+theorem definition53MoleculePartialTrajectory_eq_partialTrajectory
+    (truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule)
+    (M : Definition53OneLayerCMolecule N ell)
+    (z0 : Definition51FullConfiguration d N) (t : ℝ≥0)
+    (index : Fin M.data.incidence.lineCount) :
+    definition53MoleculePartialTrajectory truncated M z0 t index =
+      definition51PartialTrajectory truncated.partialDynamics
+        M.particleSet
+        (definition51RestrictConfiguration M.particleSet z0) t
+        (M.lineLabelEquiv (Identity.equivFin.symm index)) :=
+  rfl
+
+/-- Under relabel covariance, the molecule partial trajectory of the
+relabeled molecule is the molecule partial trajectory of the original
+molecule at the pulled-back ambient configuration. -/
+theorem definition53MoleculePartialTrajectory_relabel
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (M : Definition53OneLayerCMolecule N ell)
+    (z0 : Definition51FullConfiguration d N) :
+    definition53MoleculePartialTrajectory truncated
+        (definition53RelabelOneLayerCMolecule sigma M) z0 =
+      definition53MoleculePartialTrajectory truncated M
+        (fun label => z0 (sigma label)) := by
+  funext t index
+  rw [definition53MoleculePartialTrajectory_eq_partialTrajectory,
+    definition53MoleculePartialTrajectory_eq_partialTrajectory]
+  show definition51PartialTrajectory truncated.partialDynamics
+      (M.particleSet.image sigma)
+      (definition51RestrictConfiguration (M.particleSet.image sigma)
+        z0) t
+      ((definition51SubsetLabelRelabelEquiv sigma M.particleSet)
+        (M.lineLabelEquiv (Identity.equivFin.symm index))) =
+    definition51PartialTrajectory truncated.partialDynamics M.particleSet
+      (definition51RestrictConfiguration M.particleSet
+        (fun label => z0 (sigma label))) t
+      (M.lineLabelEquiv (Identity.equivFin.symm index))
+  rw [definition51RestrictConfiguration_image sigma M.particleSet z0,
+    hcovariant sigma M.particleSet
+      (definition51RestrictConfiguration M.particleSet
+        (fun label => z0 (sigma label))) t]
+  show definition51PartialTrajectory truncated.partialDynamics
+      M.particleSet
+      (definition51RestrictConfiguration M.particleSet
+        (fun label => z0 (sigma label))) t
+      ((definition51SubsetLabelRelabelEquiv sigma M.particleSet).symm
+        ((definition51SubsetLabelRelabelEquiv sigma M.particleSet)
+          (M.lineLabelEquiv (Identity.equivFin.symm index)))) = _
+  rw [Equiv.symm_apply_apply]
 
 end
 
