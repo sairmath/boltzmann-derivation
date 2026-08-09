@@ -125,6 +125,40 @@ theorem definition53MoleculePartialTrajectory_relabel
           (M.lineLabelEquiv (Identity.equivFin.symm index)))) = _
   rw [Equiv.symm_apply_apply]
 
+/-- Under relabel covariance, the truncated molecule event of the
+relabeled molecule is the truncated molecule event of the original
+molecule at the pulled-back ambient configuration: every clause of a
+reduction witness reads the molecule only through its carrier data and
+its partial trajectory. -/
+theorem definition53TruncatedMoleculeEvent_relabel
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (M : Definition53OneLayerCMolecule N ell)
+    (z0 : Definition51FullConfiguration d N) :
+    Definition53TruncatedMoleculeEvent truncated
+        (definition53RelabelOneLayerCMolecule sigma M) z0 ↔
+      Definition53TruncatedMoleculeEvent truncated M
+        (fun label => z0 (sigma label)) := by
+  have htraj := definition53MoleculePartialTrajectory_relabel
+    hcovariant sigma M z0
+  constructor
+  · rintro ⟨red, plines, noune⟩
+    generalize hg : definition53MoleculePartialTrajectory truncated
+      (definition53RelabelOneLayerCMolecule sigma M) z0 = gammaVar
+      at red noune
+    rw [hg] at htraj
+    subst htraj
+    exact ⟨red, plines, noune⟩
+  · rintro ⟨red, plines, noune⟩
+    generalize hg : definition53MoleculePartialTrajectory truncated M
+      (fun label => z0 (sigma label)) = gammaVar at red noune
+    rw [hg] at htraj
+    subst htraj
+    exact ⟨red, plines, noune⟩
+
 end
 
 end Boltzmann.HardSphere

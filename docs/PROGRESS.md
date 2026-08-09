@@ -2623,5 +2623,11 @@ and thereby construct
   trajectory at the pulled-back ambient configuration.  This is the
   trajectory-level core from which the truncated-event covariance and
   the permuted ambient coherence of the canonical family are staged.
-- The blueprint registry has 4,982 declarations and the axiom registry has
-  2,832 declarations.  `lake build Boltzmann` completes in 9,036 jobs.
+- Proved the relabel covariance of the truncated molecule event: under
+  the relabel-covariance premise, the event of the relabeled molecule
+  holds exactly when the event of the original molecule holds at the
+  pulled-back ambient configuration, because every clause of a reduction
+  witness reads the molecule only through its carrier data and its
+  partial trajectory.
+- The blueprint registry has 4,983 declarations and the axiom registry has
+  2,833 declarations.  `lake build Boltzmann` completes in 9,036 jobs.
