@@ -1,4 +1,5 @@
 import Boltzmann.HardSphere.InteractionIndicators
+import Boltzmann.HardSphere.InteractionIndicatorsWitnessIndependence
 import Boltzmann.Molecule.AssociatedReductionAdjacency
 import Boltzmann.Molecule.ODeletionCSkeleton
 
@@ -137,6 +138,164 @@ theorem definition53Reduction_piece_eq
   List.map_eq_map_iff.mp
     (definition53Reduction_walkPieces_eq hmatch hmatch' walk howner hcover)
     edge hedge
+
+/-- On a line whose edge fiber is a single edge, two matching reductions
+assign that edge the same piece: the coverage lemma leaves no other
+segment on the line's particle coordinate. -/
+theorem definition53Reduction_piece_eq_of_singleton
+    {reduction reduction' :
+      AssociatedTopologicalReduction M.data epsilon gamma tau}
+    (hmatch : Definition53ReductionMatchesParticleLines M reduction)
+    (hmatch' : Definition53ReductionMatchesParticleLines M reduction')
+    {edge : M.data.incidence.Edge} {line : M.data.incidence.Line}
+    (howner : M.data.incidence.lineOfEdge edge = line)
+    (hsingleton : M.data.incidence.edgesOfLine line = {edge}) :
+    reduction.segmentPieceEquiv
+        (M.data.incidence.maximalOvSegmentOf edge) =
+      reduction'.segmentPieceEquiv
+        (M.data.incidence.maximalOvSegmentOf edge) := by
+  have hparticle' : (reduction'.segmentPieceEquiv
+      (M.data.incidence.maximalOvSegmentOf edge)).1.particle =
+        Identity.equivFin line := by
+    rw [hmatch' edge]
+    exact congrArg Identity.equivFin howner
+  obtain ⟨edge₀, hline₀, hpiece₀⟩ :=
+    definition53Reduction_piece_coverage hmatch _ hparticle'
+  have hedge₀ : edge₀ = edge := by
+    have hmem : edge₀ ∈ M.data.incidence.edgesOfLine line := by
+      rw [M.data.incidence.mem_edgesOfLine]
+      exact hline₀
+    rw [hsingleton] at hmem
+    exact Finset.mem_singleton.mp hmem
+  exact hedge₀ ▸ hpiece₀
+
+/-- Two matching reductions assign the same piece to every edge of a
+well-formed C-molecule: over a traversed line by the sorted-list
+comparison, and over a single-edge line by the coverage lemma. -/
+theorem definition53Reduction_edgePiece_eq
+    (hwf : M.data.WellFormed)
+    {reduction reduction' :
+      AssociatedTopologicalReduction M.data epsilon gamma tau}
+    (hmatch : Definition53ReductionMatchesParticleLines M reduction)
+    (hmatch' : Definition53ReductionMatchesParticleLines M reduction')
+    (edge : M.data.incidence.Edge) :
+    reduction.segmentPieceEquiv
+        (M.data.incidence.maximalOvSegmentOf edge) =
+      reduction'.segmentPieceEquiv
+        (M.data.incidence.maximalOvSegmentOf edge) := by
+  rcases hwf.formsOrientedLinePath
+    (M.data.incidence.lineOfEdge edge) with
+    ⟨-, hsingleton⟩ | ⟨-, -, startAtom, walk, -, -, hcover⟩
+  · have hmem : edge ∈ M.data.incidence.edgesOfLine
+        (M.data.incidence.lineOfEdge edge) := by
+      rw [M.data.incidence.mem_edgesOfLine]
+    rw [hsingleton] at hmem
+    have hedge := Finset.mem_singleton.mp hmem
+    refine definition53Reduction_piece_eq_of_singleton hmatch hmatch'
+      rfl ?_
+    exact hsingleton.trans
+      (congrArg (fun current => ({current} : Finset _)) hedge.symm)
+  · have howner : M.data.incidence.lineOfEdge
+        (hwf.lineEndWellFormed.bottomEndOf
+          (M.data.incidence.lineOfEdge edge)).1 =
+        M.data.incidence.lineOfEdge edge :=
+      hwf.lineEndWellFormed.lineOfEdge_bottomEndOf _
+    have hedgemem : edge ∈ walk.edges := by
+      rw [← List.mem_toFinset, hcover,
+        M.data.incidence.mem_edgesOfLine]
+    exact definition53Reduction_piece_eq hmatch hmatch' walk howner
+      hcover hedgemem
+
+/-- Remark 3.9's reduction-witness independence, proved: the
+Definition-5.3(3) noninteraction event does not depend on which
+admissible reduction witnesses the interaction context carries, because
+matching reductions assign every edge the same linear piece and the
+governing clause reads only the shared trajectory data. -/
+theorem definition53ReductionWitnessIndependence_proved
+    {d₀ N₀ ell₀ : ℕ} {epsilon₀ : ℝ} {tau₀ : ℝ≥0} {Lambda Gamma : ℕ}
+    {rule : Definition51ModifiedEvolutionRule d₀ N₀ epsilon₀}
+    (truncated : Definition53TruncatedPartialDynamicsRealization
+      d₀ N₀ epsilon₀ tau₀ Lambda Gamma rule)
+    (molecules : Definition53DisjointMoleculePair N₀ ell₀)
+    (z0 : Definition51FullConfiguration d₀ N₀) :
+    Definition53ReductionWitnessIndependence truncated molecules z0 := by
+  intro firstWitness firstWitness' secondWitness secondWitness'
+    admissible firstEdge secondEdge
+  have hfirst : (⟨truncated, molecules, z0, firstWitness, secondWitness,
+        admissible⟩ : Definition53InteractionContext
+        d₀ N₀ ell₀ epsilon₀ tau₀ Lambda Gamma rule).firstEdgePiece
+        firstEdge =
+      (⟨truncated, molecules, z0, firstWitness', secondWitness',
+        admissible⟩ : Definition53InteractionContext
+        d₀ N₀ ell₀ epsilon₀ tau₀ Lambda Gamma rule).firstEdgePiece
+        firstEdge :=
+    congrArg Subtype.val
+      (definition53Reduction_edgePiece_eq molecules.first.wellFormed
+        firstWitness.particleLines firstWitness'.particleLines firstEdge)
+  have hsecond : (⟨truncated, molecules, z0, firstWitness, secondWitness,
+        admissible⟩ : Definition53InteractionContext
+        d₀ N₀ ell₀ epsilon₀ tau₀ Lambda Gamma rule).secondEdgePiece
+        secondEdge =
+      (⟨truncated, molecules, z0, firstWitness', secondWitness',
+        admissible⟩ : Definition53InteractionContext
+        d₀ N₀ ell₀ epsilon₀ tau₀ Lambda Gamma rule).secondEdgePiece
+        secondEdge :=
+    congrArg Subtype.val
+      (definition53Reduction_edgePiece_eq molecules.second.wellFormed
+        secondWitness.particleLines secondWitness'.particleLines
+        secondEdge)
+  have hprec : ∀ time : ℝ≥0,
+      Definition53EdgePrecollisionAt
+          ⟨truncated, molecules, z0, firstWitness, secondWitness,
+            admissible⟩ firstEdge secondEdge time ↔
+        Definition53EdgePrecollisionAt
+          ⟨truncated, molecules, z0, firstWitness', secondWitness',
+            admissible⟩ firstEdge secondEdge time := by
+    intro time
+    constructor
+    · rintro ⟨hicc, hf, hs, hp⟩
+      exact ⟨hicc, hfirst ▸ hf, hsecond ▸ hs, hp⟩
+    · rintro ⟨hicc, hf, hs, hp⟩
+      exact ⟨hicc, hfirst ▸ hf, hsecond ▸ hs, hp⟩
+  constructor
+  · rintro (hno | hover)
+    · exact Or.inl (fun time hcontact =>
+        hno time ((hprec time).mpr hcontact))
+    · rcases hover with ⟨time, hcontact, hgoverning⟩
+      exact Or.inr ⟨time, (hprec time).mp hcontact, hgoverning⟩
+  · rintro (hno | hover)
+    · exact Or.inl (fun time hcontact =>
+        hno time ((hprec time).mp hcontact))
+    · rcases hover with ⟨time, hcontact, hgoverning⟩
+      exact Or.inr ⟨time, (hprec time).mpr hcontact, hgoverning⟩
+
+/-- The Definition-5.3(3) noninteraction indicator is a function of the
+shared trajectory data alone, unconditionally. -/
+theorem definition53EdgeNoninteractionIndicator_witnessIndependent_proved
+    {d₀ N₀ ell₀ : ℕ} {epsilon₀ : ℝ} {tau₀ : ℝ≥0} {Lambda Gamma : ℕ}
+    {rule : Definition51ModifiedEvolutionRule d₀ N₀ epsilon₀}
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d₀ N₀ epsilon₀ tau₀ Lambda Gamma rule}
+    {molecules : Definition53DisjointMoleculePair N₀ ell₀}
+    {z0 : Definition51FullConfiguration d₀ N₀}
+    (firstWitness firstWitness' : Definition53MoleculeReductionWitness
+      truncated molecules.first z0)
+    (secondWitness secondWitness' : Definition53MoleculeReductionWitness
+      truncated molecules.second z0)
+    (admissible : AdmissibleTrajectory epsilon₀
+      (definition53ComposedUnionTrajectory truncated molecules z0))
+    (firstEdge : molecules.first.data.incidence.Edge)
+    (secondEdge : molecules.second.data.incidence.Edge) :
+    definition53EdgeNoninteractionIndicator
+        ⟨truncated, molecules, z0, firstWitness, secondWitness, admissible⟩
+        firstEdge secondEdge =
+      definition53EdgeNoninteractionIndicator
+        ⟨truncated, molecules, z0, firstWitness', secondWitness',
+          admissible⟩ firstEdge secondEdge :=
+  definition53EdgeNoninteractionIndicator_witnessIndependent
+    (definition53ReductionWitnessIndependence_proved truncated molecules z0)
+    firstWitness firstWitness' secondWitness secondWitness' admissible
+    firstEdge secondEdge
 
 end
 

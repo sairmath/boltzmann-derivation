@@ -2571,5 +2571,12 @@ and thereby construct
   piece order, hence equal.  The remaining assembly is the per-edge
   application over the traversals supplied by the line-path certificate,
   including the single-edge line alternative.
-- The blueprint registry has 4,961 declarations and the axiom registry has
-  2,811 declarations.  `lake build Boltzmann` completes in 9,032 jobs.
+- Discharged the reduction-witness independence boundary of Remark 3.9:
+  two matching reductions assign the same piece to every edge of a
+  well-formed C-molecule — over a traversed line by the sorted-list
+  comparison and over a single-edge line by the coverage lemma — so the
+  Definition-5.3(3) noninteraction event does not depend on the choice
+  of admissible reduction witnesses, and the noninteraction indicator is
+  a function of the shared trajectory data alone, unconditionally.
+- The blueprint registry has 4,965 declarations and the axiom registry has
+  2,815 declarations.  `lake build Boltzmann` completes in 9,032 jobs.

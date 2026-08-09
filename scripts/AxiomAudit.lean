@@ -2912,3 +2912,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition53Reduction_mem_walkPieces_iff
 #print axioms Boltzmann.HardSphere.definition53Reduction_walkPieces_eq
 #print axioms Boltzmann.HardSphere.definition53Reduction_piece_eq
+#print axioms Boltzmann.HardSphere.definition53Reduction_piece_eq_of_singleton
+#print axioms Boltzmann.HardSphere.definition53Reduction_edgePiece_eq
+#print axioms Boltzmann.HardSphere.definition53ReductionWitnessIndependence_proved
+#print axioms Boltzmann.HardSphere.definition53EdgeNoninteractionIndicator_witnessIndependent_proved
