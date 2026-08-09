@@ -2472,5 +2472,10 @@ and thereby construct
   operator from the permuted ambient coherence together with flow-map
   conjugacy and AL'(F) naturality, replacing the corresponding chain
   from the unsatisfiable chart-free boundary.
-- The blueprint registry has 4,912 declarations and the axiom registry has
-  2,762 declarations.  `lake build Boltzmann` completes in 9,027 jobs.
+- Supplied the equation-(5.28) bridge's per-component consumer fields at
+  the canonical indexed component family: the component-restriction
+  realization of each canonical component molecule is the canonical
+  naming realization, and the particle labels of each component match
+  the ambient labels through it by the canonical label clause.
+- The blueprint registry has 4,914 declarations and the axiom registry has
+  2,764 declarations.  `lake build Boltzmann` completes in 9,028 jobs.
