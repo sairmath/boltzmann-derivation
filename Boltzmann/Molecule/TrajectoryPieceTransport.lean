@@ -108,6 +108,100 @@ theorem maximalPieceEquiv_particle {horizon : ℝ≥0}
     (h.maximalPieceEquiv piece).1.particle = e piece.1.particle :=
   rfl
 
+/-! ## Collision structure along the conjugation -/
+
+/-- Velocity discontinuity transfers along the conjugation. -/
+theorem velocityDiscontinuousAt_iff
+    (h : TrajectoryConjugate gamma gamma' e) (i : Fin n) (t : ℝ≥0) :
+    VelocityDiscontinuousAt gamma i t ↔
+      VelocityDiscontinuousAt gamma' (e i) t := by
+  unfold VelocityDiscontinuousAt VelocityContinuousAt
+  rw [h.velocity_eq i]
+
+/-- The exactly-discontinuous-pair clause maps along the conjugation. -/
+theorem ExactlyDiscontinuousPairAt.map
+    (h : TrajectoryConjugate gamma gamma' e) {t : ℝ≥0} {i j : Fin n}
+    (hpair : ExactlyDiscontinuousPairAt gamma t i j) :
+    ExactlyDiscontinuousPairAt gamma' t (e i) (e j) := by
+  refine ⟨e.injective.ne hpair.distinct,
+    (h.velocityDiscontinuousAt_iff i t).mp hpair.first,
+    (h.velocityDiscontinuousAt_iff j t).mp hpair.second, ?_⟩
+  intro k
+  constructor
+  · intro hdk
+    have hk : VelocityDiscontinuousAt gamma (e.symm k) t :=
+      (h.velocityDiscontinuousAt_iff (e.symm k) t).mpr
+        (by rwa [e.apply_symm_apply])
+    rcases (hpair.only (e.symm k)).mp hk with heq | heq
+    · exact Or.inl (by rw [← e.apply_symm_apply k, heq])
+    · exact Or.inr (by rw [← e.apply_symm_apply k, heq])
+  · rintro (rfl | rfl)
+    · exact (h.velocityDiscontinuousAt_iff i t).mp hpair.first
+    · exact (h.velocityDiscontinuousAt_iff j t).mp hpair.second
+
+/-- The exactly-discontinuous-pair clause transfers along the
+conjugation. -/
+theorem exactlyDiscontinuousPairAt_iff
+    (h : TrajectoryConjugate gamma gamma' e) (t : ℝ≥0) (i j : Fin n) :
+    ExactlyDiscontinuousPairAt gamma t i j ↔
+      ExactlyDiscontinuousPairAt gamma' t (e i) (e j) := by
+  refine ⟨ExactlyDiscontinuousPairAt.map h, fun hpair => ?_⟩
+  have htransported := ExactlyDiscontinuousPairAt.map h.symm hpair
+  rwa [e.symm_apply_apply, e.symm_apply_apply] at htransported
+
+/-- The pre-collisional clause transfers along the conjugation. -/
+theorem precollisionalAt_iff
+    (h : TrajectoryConjugate gamma gamma' e) (epsilon : ℝ) (t : ℝ≥0)
+    (i j : Fin n) (omega : Boltzmann.Velocity d) :
+    PrecollisionalAt epsilon gamma t i j omega ↔
+      PrecollisionalAt epsilon gamma' t (e i) (e j) omega := by
+  unfold PrecollisionalAt
+  rw [h t i, h t j]
+  exact and_congr (e.injective.ne_iff).symm Iff.rfl
+
+/-- The outgoing joint right limit transfers along the conjugation. -/
+theorem hasOutgoingPhasePairAt_iff
+    (h : TrajectoryConjugate gamma gamma' e) (i j : Fin n) (t : ℝ≥0)
+    (zPlus : Boltzmann.PhasePoint d × Boltzmann.PhasePoint d) :
+    HasOutgoingPhasePairAt gamma i j t zPlus ↔
+      HasOutgoingPhasePairAt gamma' (e i) (e j) t zPlus := by
+  unfold HasOutgoingPhasePairAt
+  rw [show (fun s => (gamma s i, gamma s j)) =
+      (fun s => (gamma' s (e i), gamma' s (e j))) from
+    funext fun s => by rw [h s i, h s j]]
+
+/-- The ordered collision clause transfers along the conjugation. -/
+theorem collisionAtPair_iff
+    (h : TrajectoryConjugate gamma gamma' e) (epsilon : ℝ) (t : ℝ≥0)
+    (i j : Fin n) (omega : Boltzmann.Velocity d) :
+    CollisionAtPair epsilon gamma t i j omega ↔
+      CollisionAtPair epsilon gamma' t (e i) (e j) omega := by
+  constructor
+  · rintro ⟨hpre, hdisc, hout⟩
+    refine ⟨(h.precollisionalAt_iff epsilon t i j omega).mp hpre,
+      ExactlyDiscontinuousPairAt.map h hdisc, ?_⟩
+    rw [← h t i, ← h t j]
+    exact (h.hasOutgoingPhasePairAt_iff i j t _).mp hout
+  · rintro ⟨hpre, hdisc, hout⟩
+    refine ⟨(h.precollisionalAt_iff epsilon t i j omega).mpr hpre,
+      (h.exactlyDiscontinuousPairAt_iff t i j).mpr hdisc, ?_⟩
+    rw [h t i, h t j]
+    exact (h.hasOutgoingPhasePairAt_iff i j t _).mpr hout
+
+/-- The collision-time predicate transfers along the conjugation. -/
+theorem collisionAt_iff
+    (h : TrajectoryConjugate gamma gamma' e) (epsilon : ℝ) (t : ℝ≥0) :
+    CollisionAt epsilon gamma t ↔ CollisionAt epsilon gamma' t := by
+  constructor
+  · rintro ⟨i, j, omega, hpair⟩
+    exact ⟨e i, e j, omega,
+      (h.collisionAtPair_iff epsilon t i j omega).mp hpair⟩
+  · rintro ⟨i, j, omega, hpair⟩
+    refine ⟨e.symm i, e.symm j, omega, ?_⟩
+    rw [h.collisionAtPair_iff epsilon t (e.symm i) (e.symm j) omega,
+      e.apply_symm_apply, e.apply_symm_apply]
+    exact hpair
+
 end TrajectoryConjugate
 
 end

@@ -2643,5 +2643,11 @@ and thereby construct
   the maximal linear pieces correspond bijectively with unchanged time
   carriers — the piece-level transport feeding the isomorphism transport
   of topological reductions.
-- The blueprint registry has 4,990 declarations and the axiom registry has
-  2,840 declarations.  `lake build Boltzmann` completes in 9,037 jobs.
+- Transported the collision structure along a trajectory conjugation:
+  velocity discontinuity, the exactly-discontinuous pair, the
+  pre-collisional condition, the outgoing joint right limit, the ordered
+  collision clause, and the collision-time predicate all transfer, with
+  the particle pair carried by the index equivalence.  These feed the
+  event correspondence transport of topological reductions.
+- The blueprint registry has 4,997 declarations and the axiom registry has
+  2,847 declarations.  `lake build Boltzmann` completes in 9,037 jobs.
