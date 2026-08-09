@@ -2637,5 +2637,11 @@ and thereby construct
   relabel covariance this is the transport core for comparing truncated
   events across molecules related by an order-preserving non-root
   relabeling.
-- The blueprint registry has 4,984 declarations and the axiom registry has
-  2,834 declarations.  `lake build Boltzmann` completes in 9,036 jobs.
+- Built the piece transport along a trajectory conjugation: two raw
+  trajectories conjugate under a particle-index equivalence have
+  corresponding position and velocity paths, free flight transfers, and
+  the maximal linear pieces correspond bijectively with unchanged time
+  carriers — the piece-level transport feeding the isomorphism transport
+  of topological reductions.
+- The blueprint registry has 4,990 declarations and the axiom registry has
+  2,840 declarations.  `lake build Boltzmann` completes in 9,037 jobs.

@@ -367,6 +367,7 @@ import Boltzmann.Molecule.Remark513OrbitTransport
 import Boltzmann.Molecule.RootDescent
 import Boltzmann.Molecule.Submolecule
 import Boltzmann.Molecule.TopologicalReduction
+import Boltzmann.Molecule.TrajectoryPieceTransport
 import Boltzmann.Molecule.TrajectoryPieceUniqueness
 import Boltzmann.Spikes.CollisionKernel
 import Boltzmann.Spikes.FlowTotalization
