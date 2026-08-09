@@ -2662,5 +2662,11 @@ and thereby construct
   equal layer bounds identify the transport horizons over the same time
   carrier, and the two time laws transfer definitionally.  The remaining
   step of the reduction transport is the reduction structure itself.
-- The blueprint registry has 5,008 declarations and the axiom registry has
-  2,858 declarations.  `lake build Boltzmann` completes in 9,038 jobs.
+- Transferred local admissibility along a trajectory conjugation — the
+  velocity-discontinuity time sets agree and every clause of the
+  windowed admissibility transfers field by field — and added the
+  horizon reindexing of maximal-piece carriers.  With the segment
+  equivalence of the exact incidence renaming already available, all
+  inputs of the reduction-structure transport are in place.
+- The blueprint registry has 5,011 declarations and the axiom registry has
+  2,861 declarations.  `lake build Boltzmann` completes in 9,038 jobs.

@@ -92,6 +92,65 @@ def AssociatedAtomEventCorrespondence.isoTransport
   overlap_time atom :=
     events.overlap_time (iso.incidenceIso.overlapAtomEquiv.symm atom)
 
+/-- The velocity-discontinuity time sets of conjugate trajectories are
+equal: discontinuity of any particle corresponds across the index
+equivalence. -/
+theorem TrajectoryConjugate.velocityDiscontinuityTimes_eq
+    {d n n' : ℕ} {gamma : RawTrajectory d n}
+    {gamma' : RawTrajectory d n'} {e : Fin n ≃ Fin n'}
+    (h : TrajectoryConjugate gamma gamma' e) :
+    velocityDiscontinuityTimes gamma = velocityDiscontinuityTimes gamma' := by
+  ext t
+  constructor
+  · rintro ⟨i, hi⟩
+    exact ⟨e i, (h.velocityDiscontinuousAt_iff i t).mp hi⟩
+  · rintro ⟨i, hi⟩
+    refine ⟨e.symm i, (h.velocityDiscontinuousAt_iff (e.symm i) t).mpr ?_⟩
+    rwa [e.apply_symm_apply]
+
+/-- Local admissibility transfers along a trajectory conjugation. -/
+theorem TrajectoryConjugate.admissibleTrajectoryOn_map
+    {d n n' : ℕ} {epsilon : ℝ} {gamma : RawTrajectory d n}
+    {gamma' : RawTrajectory d n'} {e : Fin n ≃ Fin n'}
+    (h : TrajectoryConjugate gamma gamma' e) {times : Set ℝ≥0}
+    (hadmissible : AdmissibleTrajectoryOn epsilon gamma times) :
+    AdmissibleTrajectoryOn epsilon gamma' times where
+  piecewiseAffine particle := by
+    obtain ⟨breakTimes, hdiscrete, hflight⟩ :=
+      hadmissible.piecewiseAffine (e.symm particle)
+    refine ⟨breakTimes, hdiscrete, ?_⟩
+    intro a b ha hb hab hdisjoint
+    have hpiece := (h.freeFlight_iff (e.symm particle) _).mp
+      (hflight a b ha hb hab hdisjoint)
+    rwa [e.apply_symm_apply] at hpiece
+  positionContinuous particle := by
+    have hcontinuous := hadmissible.positionContinuous (e.symm particle)
+    rw [h.position_eq (e.symm particle), e.apply_symm_apply]
+      at hcontinuous
+    exact hcontinuous
+  velocityLeftContinuous particle time ht := by
+    have hleft := hadmissible.velocityLeftContinuous
+      (e.symm particle) time ht
+    rw [h.velocity_eq (e.symm particle), e.apply_symm_apply] at hleft
+    exact hleft
+  discontinuityTimesDiscrete := by
+    rw [← h.velocityDiscontinuityTimes_eq]
+    exact hadmissible.discontinuityTimesDiscrete
+  collisionLaw := by
+    intro time ht hdiscontinuous
+    rw [← h.velocityDiscontinuityTimes_eq] at hdiscontinuous
+    exact (h.collisionAt_iff epsilon time).mp
+      (hadmissible.collisionLaw ht hdiscontinuous)
+
+/-- Reindex a maximal-piece carrier along an equality of horizons: only
+the closure clause reads the horizon. -/
+def maximalPieceHorizonCast {d n : ℕ} {gamma : RawTrajectory d n}
+    {T T' : ℝ≥0} (h : T = T') :
+    MaximalTrajectoryLinearPiece gamma T ≃
+      MaximalTrajectoryLinearPiece gamma T' := by
+  subst h
+  exact Equiv.refl _
+
 end
 
 end Boltzmann.Molecule
