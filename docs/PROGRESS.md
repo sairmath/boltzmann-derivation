@@ -2730,5 +2730,12 @@ and thereby construct
   particles, and event times, so the relabel-transported interaction
   context provably represents each edge on the same time carrier.  This
   unblocks the transport of the edge pre-collision clauses.
-- The blueprint registry has 5,050 declarations and the axiom registry has
-  2,899 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
+- Transported the edge pre-collision clause: the union coordinates of
+  edges and their unordered pairs are carried by the union-coordinate
+  conjugation, so the pre-collision clause and the no-overlap subcase
+  hold at the transported context exactly when they hold at the
+  original.  The truncated-overlap subcase reads the evolution rule at
+  the image subset and will require a relabel-equivariance premise on
+  the rule family.
+- The blueprint registry has 5,055 declarations and the axiom registry has
+  2,904 declarations.  `lake build Boltzmann` completes in 9,042 jobs.

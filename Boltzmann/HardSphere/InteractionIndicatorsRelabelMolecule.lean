@@ -717,6 +717,136 @@ theorem definition57FixedInteractionContext_relabel_secondEdgePiece_times
   AssociatedTopologicalReduction.trajectoryCast_segmentPieceEquiv_times
     _ _ _
 
+/-- The union coordinate of a first-molecule edge is carried by the
+union-coordinate conjugation. -/
+theorem definition53RelabelUnionIndexEquiv_firstEdgeParticle
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (molecules : Definition53DisjointMoleculePair N ell)
+    (edge : molecules.first.data.incidence.Edge) :
+    definition53RelabelUnionIndexEquiv sigma molecules
+        (molecules.firstEdgeParticle edge) =
+      (definition53RelabelDisjointMoleculePair sigma
+        molecules).firstEdgeParticle edge := by
+  show (Fintype.equivFin _)
+      ((definition53RelabelUnionLabelEquiv sigma molecules)
+        ((Fintype.equivFin _).symm
+          ((Fintype.equivFin _) (molecules.firstLabelInUnion
+            (molecules.first.lineLabelEquiv
+              (molecules.first.data.incidence.lineOfEdge edge)))))) = _
+  rw [Equiv.symm_apply_apply]
+  exact congrArg (Fintype.equivFin _) (Subtype.ext rfl)
+
+/-- The union coordinate of a second-molecule edge is carried by the
+union-coordinate conjugation. -/
+theorem definition53RelabelUnionIndexEquiv_secondEdgeParticle
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (molecules : Definition53DisjointMoleculePair N ell)
+    (edge : molecules.second.data.incidence.Edge) :
+    definition53RelabelUnionIndexEquiv sigma molecules
+        (molecules.secondEdgeParticle edge) =
+      (definition53RelabelDisjointMoleculePair sigma
+        molecules).secondEdgeParticle edge := by
+  show (Fintype.equivFin _)
+      ((definition53RelabelUnionLabelEquiv sigma molecules)
+        ((Fintype.equivFin _).symm
+          ((Fintype.equivFin _) (molecules.secondLabelInUnion
+            (molecules.second.lineLabelEquiv
+              (molecules.second.data.incidence.lineOfEdge edge)))))) = _
+  rw [Equiv.symm_apply_apply]
+  exact congrArg (Fintype.equivFin _) (Subtype.ext rfl)
+
+/-- The unordered particle pair of two edges is carried by the
+union-coordinate conjugation. -/
+theorem definition53RelabelDisjointMoleculePair_edgeParticlePair
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (molecules : Definition53DisjointMoleculePair N ell)
+    (firstEdge : molecules.first.data.incidence.Edge)
+    (secondEdge : molecules.second.data.incidence.Edge) :
+    distinctLabelPairCongr
+        (definition53RelabelUnionIndexEquiv sigma molecules)
+        (molecules.edgeParticlePair firstEdge secondEdge) =
+      (definition53RelabelDisjointMoleculePair sigma
+        molecules).edgeParticlePair firstEdge secondEdge := by
+  apply Subtype.ext
+  rw [distinctLabelPairCongr_coe]
+  show Sym2.map _ (Sym2.mk (molecules.firstEdgeParticle firstEdge)
+      (molecules.secondEdgeParticle secondEdge)) =
+    Sym2.mk ((definition53RelabelDisjointMoleculePair sigma
+        molecules).firstEdgeParticle firstEdge)
+      ((definition53RelabelDisjointMoleculePair sigma
+        molecules).secondEdgeParticle secondEdge)
+  rw [Sym2.map_mk,
+    definition53RelabelUnionIndexEquiv_firstEdgeParticle,
+    definition53RelabelUnionIndexEquiv_secondEdgeParticle]
+
+/-- The edge pre-collision clause holds at the transported context
+exactly when it holds at the original context: the window and piece
+times agree, and the pre-collision transfers along the union-coordinate
+conjugation. -/
+theorem definition53EdgePrecollisionAt_relabel_iff
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (first second : Definition53OneLayerCMolecule N ell)
+    (z0 : Definition51FullConfiguration d N)
+    (context : Definition57FixedInteractionContext truncated
+      (definition53RelabelOneLayerCMolecule sigma first)
+      (definition53RelabelOneLayerCMolecule sigma second) z0)
+    (firstEdge : first.data.incidence.Edge)
+    (secondEdge : second.data.incidence.Edge) (time : ℝ≥0) :
+    Definition53EdgePrecollisionAt
+        (definition57FixedInteractionContext_relabel hcovariant sigma
+          first second z0
+          context).toDefinition53InteractionContext
+        firstEdge secondEdge time ↔
+      Definition53EdgePrecollisionAt
+        context.toDefinition53InteractionContext firstEdge secondEdge
+        time := by
+  have hdisjoint : Disjoint first.particleSet second.particleSet :=
+    (Finset.disjoint_image sigma.injective).mp
+      context.particleSets_disjoint
+  have hprecoll := (definition53ComposedUnionTrajectory_relabel
+    hcovariant sigma
+    (definition57DisjointMoleculePair first second hdisjoint)
+    z0).particlePairPrecollisionalAt_iff epsilon time
+    ((definition57DisjointMoleculePair first second
+      hdisjoint).edgeParticlePair firstEdge secondEdge)
+  rw [definition53RelabelDisjointMoleculePair_edgeParticlePair]
+    at hprecoll
+  unfold Definition53EdgePrecollisionAt
+  rw [definition57FixedInteractionContext_relabel_firstEdgePiece_times,
+    definition57FixedInteractionContext_relabel_secondEdgePiece_times]
+  exact and_congr Iff.rfl (and_congr Iff.rfl (and_congr Iff.rfl
+    hprecoll))
+
+/-- Definition 5.3(3a) holds at the transported context exactly when it
+holds at the original context. -/
+theorem definition53NoOverlap_relabel_iff
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (first second : Definition53OneLayerCMolecule N ell)
+    (z0 : Definition51FullConfiguration d N)
+    (context : Definition57FixedInteractionContext truncated
+      (definition53RelabelOneLayerCMolecule sigma first)
+      (definition53RelabelOneLayerCMolecule sigma second) z0)
+    (firstEdge : first.data.incidence.Edge)
+    (secondEdge : second.data.incidence.Edge) :
+    Definition53NoOverlap
+        (definition57FixedInteractionContext_relabel hcovariant sigma
+          first second z0
+          context).toDefinition53InteractionContext
+        firstEdge secondEdge ↔
+      Definition53NoOverlap context.toDefinition53InteractionContext
+        firstEdge secondEdge :=
+  forall_congr' fun time => not_congr
+    (definition53EdgePrecollisionAt_relabel_iff hcovariant sigma first
+      second z0 context firstEdge secondEdge time)
+
 end
 
 end Boltzmann.HardSphere
