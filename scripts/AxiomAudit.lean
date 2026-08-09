@@ -2935,3 +2935,9 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition53MoleculePartialTrajectory_relabel
 #print axioms Boltzmann.HardSphere.definition53TruncatedMoleculeEvent_relabel
 #print axioms Boltzmann.HardSphere.definition53MoleculePartialTrajectory_isoConjugate
+#print axioms Boltzmann.Molecule.TrajectoryConjugate
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.symm
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.freeFlight_iff
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.pieceMap
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.pieceMap_isMaximal
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.maximalPieceEquiv
