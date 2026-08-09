@@ -30,6 +30,13 @@ def RawIncidenceIso.collisionAtomEquiv {M M' : RawIncidence}
   Equiv.subtypeEquiv iso.atomEquiv (fun atom => by
     rw [iso.atomKind_map])
 
+/-- The canonical line-index equivalence of a raw-incidence
+isomorphism. -/
+def RawIncidenceIso.lineIndexEquiv {M M' : RawIncidence}
+    (iso : RawIncidenceIso M M') :
+    Fin M.lineCount ≃ Fin M'.lineCount :=
+  Identity.equivFin.symm.trans (iso.lineEquiv.trans Identity.equivFin)
+
 /-- Overlap atoms correspond along a raw-incidence isomorphism. -/
 def RawIncidenceIso.overlapAtomEquiv {M M' : RawIncidence}
     (iso : RawIncidenceIso M M') :
