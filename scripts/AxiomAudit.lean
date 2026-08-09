@@ -2877,3 +2877,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition510CreationTrace_clusterComponentEquiv
 #print axioms Boltzmann.HardSphere.definition510CreationTrace_targetComponent_eq
 #print axioms Boltzmann.HardSphere.definition510CreationTrace_reconstructionMolecule_component
+#print axioms Boltzmann.Molecule.TrajectoryLinearPiece.ext
+#print axioms Boltzmann.Molecule.particleFreeFlightOn_union
+#print axioms Boltzmann.Molecule.ordConnected_union_of_mem
+#print axioms Boltzmann.Molecule.maximalTrajectoryLinearPiece_eq_of_mem
