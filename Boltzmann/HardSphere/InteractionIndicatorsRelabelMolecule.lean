@@ -575,6 +575,86 @@ theorem definition53ComposedUnionTrajectory_relabel
     ((Fintype.equivFin (Definition51SubsetLabel
       molecules.unionParticleSet)).symm index).1).symm
 
+/-- Transport a molecule-reduction witness across the relabeling: the
+relabeled molecule's trajectory is literally the original molecule's
+trajectory at the pulled-back configuration, so every witness field
+carries over. -/
+noncomputable def definition53MoleculeReductionWitness_relabel
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (M : Definition53OneLayerCMolecule N ell)
+    (z0 : Definition51FullConfiguration d N)
+    (w : Definition53MoleculeReductionWitness truncated
+      (definition53RelabelOneLayerCMolecule sigma M) z0) :
+    Definition53MoleculeReductionWitness truncated M
+      (fun label => z0 (sigma label)) := by
+  have htraj := definition53MoleculePartialTrajectory_relabel
+    hcovariant sigma M z0
+  obtain ⟨red, plines, noune⟩ := w
+  generalize hg : definition53MoleculePartialTrajectory truncated
+    (definition53RelabelOneLayerCMolecule sigma M) z0 = gammaVar
+    at red noune
+  rw [hg] at htraj
+  subst htraj
+  exact ⟨red, plines, noune⟩
+
+/-- Transport a molecule-reduction witness onto the relabeled molecule:
+the inverse direction of the relabel transport. -/
+noncomputable def definition53MoleculeReductionWitness_relabelInv
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (M : Definition53OneLayerCMolecule N ell)
+    (z0 : Definition51FullConfiguration d N)
+    (w : Definition53MoleculeReductionWitness truncated M
+      (fun label => z0 (sigma label))) :
+    Definition53MoleculeReductionWitness truncated
+      (definition53RelabelOneLayerCMolecule sigma M) z0 := by
+  have htraj := definition53MoleculePartialTrajectory_relabel
+    hcovariant sigma M z0
+  obtain ⟨red, plines, noune⟩ := w
+  generalize hg : definition53MoleculePartialTrajectory truncated M
+    (fun label => z0 (sigma label)) = gammaVar at red noune
+  rw [hg] at htraj
+  subst htraj
+  exact ⟨red, plines, noune⟩
+
+/-- Transport a fixed interaction context across the relabeling: the
+disjointness pulls back along the injective image, both reduction
+witnesses transport, and the composed union trajectory of the relabeled
+pair is conjugate to that of the original pair at the pulled-back
+configuration. -/
+noncomputable def definition57FixedInteractionContext_relabel
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (first second : Definition53OneLayerCMolecule N ell)
+    (z0 : Definition51FullConfiguration d N)
+    (context : Definition57FixedInteractionContext truncated
+      (definition53RelabelOneLayerCMolecule sigma first)
+      (definition53RelabelOneLayerCMolecule sigma second) z0) :
+    Definition57FixedInteractionContext truncated first second
+      (fun label => z0 (sigma label)) :=
+  have hdisjoint : Disjoint first.particleSet second.particleSet :=
+    (Finset.disjoint_image sigma.injective).mp
+      context.particleSets_disjoint
+  { particleSets_disjoint := hdisjoint
+    firstReduction := definition53MoleculeReductionWitness_relabel
+      hcovariant sigma first z0 context.firstReduction
+    secondReduction := definition53MoleculeReductionWitness_relabel
+      hcovariant sigma second z0 context.secondReduction
+    composedAdmissible :=
+      ((definition53ComposedUnionTrajectory_relabel hcovariant sigma
+        (definition57DisjointMoleculePair first second hdisjoint)
+        z0).symm).admissibleTrajectory_map context.composedAdmissible }
+
 end
 
 end Boltzmann.HardSphere

@@ -2990,3 +2990,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition53RelabelUnionLabelEquiv_coe
 #print axioms Boltzmann.HardSphere.definition53RelabelUnionIndexEquiv
 #print axioms Boltzmann.HardSphere.definition53ComposedUnionTrajectory_relabel
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.admissibleTrajectory_map
+#print axioms Boltzmann.HardSphere.definition53MoleculeReductionWitness_relabel
+#print axioms Boltzmann.HardSphere.definition53MoleculeReductionWitness_relabelInv
+#print axioms Boltzmann.HardSphere.definition57FixedInteractionContext_relabel
