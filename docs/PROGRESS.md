@@ -2562,5 +2562,14 @@ and thereby construct
   remaining steps of the witness comparison are the coverage of all
   same-particle pieces by one traversal and the sorted-list
   identification of the two witnesses' assignments.
-- The blueprint registry has 4,957 declarations and the axiom registry has
-  2,807 declarations.  `lake build Boltzmann` completes in 9,031 jobs.
+- Proved the per-line witness comparison, the core of Remark 3.9: two
+  topological reductions of one C-molecule over one trajectory assign
+  the same piece to every edge of a traversed line, because matching
+  particle lines pins each assigned piece's particle to the line, the
+  per-line piece lists enumerate exactly the maximal pieces on that
+  particle, and both lists are duplicate-free and sorted by the strict
+  piece order, hence equal.  The remaining assembly is the per-edge
+  application over the traversals supplied by the line-path certificate,
+  including the single-edge line alternative.
+- The blueprint registry has 4,961 declarations and the axiom registry has
+  2,811 declarations.  `lake build Boltzmann` completes in 9,032 jobs.
