@@ -2769,5 +2769,11 @@ and thereby construct
   interaction event at the pulled-back configuration to the target
   event, composing the inverse relabel transport with the isomorphism
   transport of the interaction context.
-- The blueprint registry has 5,089 declarations and the axiom registry has
-  2,937 declarations.  `lake build Boltzmann` completes in 9,045 jobs.
+- Added the inverse joined-pair event transport: the target event
+  transports back to the source event at the pulled-back configuration,
+  composing the inverse isomorphism transport, whose matching premises
+  derive from the docking data, with the forward relabel transport.
+  The joined-pair clause of the permuted coherence boundary is now a
+  two-way consequence of docking, covariance, and rule equivariance.
+- The blueprint registry has 5,090 declarations and the axiom registry has
+  2,938 declarations.  `lake build Boltzmann` completes in 9,045 jobs.
