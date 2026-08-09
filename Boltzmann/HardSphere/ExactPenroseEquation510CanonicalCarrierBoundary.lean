@@ -178,6 +178,35 @@ def definition57ExactCanonicalCarrierBoundary_of_incidence
     (definition57ExactClusterReconstructionClauseHypotheses_of_incidence
       M globalDeletion htransport atomOnLine_iff cAtomIncident_iff)
 
+/-- The conditional canonical carrier boundary from the single remaining
+incidence clause: every other clause of the bundle is supplied by the
+discharge theorems, so the named inputs are the two label hypotheses, the
+bottom-end transport, and the atom-on-line transport. -/
+def definition57ExactCanonicalCarrierBoundary_of_atomOnLine
+    (labelBounds : ∀ line : M.molecule.data.incidence.Line,
+      M.molecule.labels line ∈ Finset.Icc 1 N)
+    (labelInjective : Function.Injective M.molecule.labels)
+    (htransport : Definition57AllODeletionBottomEndTransport
+      globalDeletion.deletion M.molecule.wellFormed
+      globalDeletion.wellFormed)
+    (atomOnLine_iff : ∀ (cluster : Definition57ExactCluster M.molecule)
+      (atom : (definition57ExactClusterReconstructionData
+        M globalDeletion cluster).incidence.CAtom)
+      (line : (definition57ExactClusterReconstructionData
+        M globalDeletion cluster).incidence.Line),
+      (definition57ExactClusterReconstructionData
+          M globalDeletion cluster).incidence.AtomOnLine atom.1 line ↔
+        M.molecule.data.incidence.AtomOnLine
+          ((definition57ExactClusterReconstructionCAtomEquiv
+            M globalDeletion cluster) atom).1.1
+          ((definition57ExactClusterReconstructionLineEquiv
+            M globalDeletion cluster htransport) line).1) :
+    Definition57ExactEquation510CarrierBoundary N ell M :=
+  definition57ExactCanonicalCarrierBoundary M globalDeletion
+    labelBounds labelInjective htransport
+    (definition57ExactClusterReconstructionClauseHypotheses_of_atomOnLine
+      M globalDeletion htransport atomOnLine_iff)
+
 /-- The conditional canonical uniform carrier boundary family: one
 canonical carrier boundary for every one-layer molecule of the layer,
 from a per-molecule choice of all-O-deletion realization and per-molecule

@@ -2395,5 +2395,14 @@ and thereby construct
   the edge-on-line relation.  The conditional canonical carrier boundary
   now consumes five named inputs: the two ambient-label conditions, the
   bottom-end transport, and the two remaining incidence transports.
-- The blueprint registry has 4,873 declarations and the axiom registry has
-  2,723 declarations.  `lake build Boltzmann` completes in 9,022 jobs.
+- Discharged the C-atom incidence clause of the reconstruction
+  interface: endpoint membership converts to unoriented retained
+  incidence at both ends, which transports through the canonical
+  restriction realization of the reconstructed carrier and along the
+  complete deletion chain, with the two carrier values aligned by the
+  shared subtype equivalences.  Four of the five bundled reconstruction
+  clauses are now proved, so the conditional canonical carrier boundary
+  consumes four named inputs: the two ambient-label conditions, the
+  bottom-end transport, and the atom-on-line transport.
+- The blueprint registry has 4,876 declarations and the axiom registry has
+  2,726 declarations.  `lake build Boltzmann` completes in 9,022 jobs.
