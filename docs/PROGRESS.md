@@ -2423,5 +2423,15 @@ and thereby construct
   reconstructibility, and the uniform per-molecule family now consume
   only an all-O-deletion realization and the two ambient-label
   conditions.
-- The blueprint registry has 4,889 declarations and the axiom registry has
-  2,739 declarations.  `lake build Boltzmann` completes in 9,023 jobs.
+- Instantiated the uniform equation-(5.10) chain at the canonical
+  per-molecule carrier boundaries: the certified factor family, the
+  factorized equation-(5.29) realization, its truncated-indicator
+  semantics, and equation (5.15) now consume, at the boundary layer,
+  only a per-molecule choice of all-O-deletion realization and the two
+  per-molecule ambient-label conditions.  The remaining named inputs of
+  the equation-(5.15) endpoint are the ambient coherence of the
+  canonical family, the per-molecule associated transport realizations
+  with their flow-map conjugacy, and a global AL'(F) factor family with
+  its naturality.
+- The blueprint registry has 4,893 declarations and the axiom registry has
+  2,743 declarations.  `lake build Boltzmann` completes in 9,024 jobs.
