@@ -3037,3 +3037,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition53TruncatedOverlap_relabelInv_iff
 #print axioms Boltzmann.HardSphere.definition53EdgeNoninteraction_relabelInv_iff
 #print axioms Boltzmann.HardSphere.definition53EdgeInteraction_relabelInv_iff
+#print axioms Boltzmann.HardSphere.definition57ExactJoinedPairInteractionEvent_dockingMap
