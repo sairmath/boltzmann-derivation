@@ -2924,3 +2924,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition510Equation529UnitFactorFamily_multiplier
 #print axioms Boltzmann.HardSphere.definition510Equation529UnitFactorFamily_natural
 #print axioms Boltzmann.HardSphere.definition510Equation529Canonical_equation515_ofPermuted_unit
+#print axioms Boltzmann.HardSphere.definition51SubsetLabelRelabelEquiv
+#print axioms Boltzmann.HardSphere.definition51RelabelPartialConfiguration
+#print axioms Boltzmann.HardSphere.Definition51PartialDynamicsRelabelCovariance
+#print axioms Boltzmann.HardSphere.definition51PartialFlowMap_relabel
