@@ -218,30 +218,34 @@ theorem definition57ExactEquation510_permuted_merged_eq
 /-- Permutation-conjugated ambient coherence of a uniform carrier boundary
 family: footnote 8's representation independence.  The label-side clauses
 of the chart-free boundary are theorems of the induced permutation, so
-only the three event clauses remain, each comparing the target event at a
-shared ambient configuration with the source event at the configuration
-pulled back through the induced permutation.  No inhabitant is asserted.
-
-Audit note: the reconstructed-cluster clause below still demands literal
-equality of the reconstructed standalone molecules, which carry ambient
-labels, so it repeats the label-preservation forcing at the molecule
-level; its permutation-conjugated restatement — target molecule equal to
-the induced relabeling of the source molecule — is staged work. -/
+only the three event clauses remain — the truncated cluster event, the
+joined-pair interaction event, and the certified overlap-order event —
+each comparing the target event at a shared ambient configuration with
+the source event at the configuration pulled back through the induced
+permutation.  Unlike the chart-free boundary, no clause forces literal
+equality of label-carrying data.  No inhabitant is asserted. -/
 structure Definition57ExactEquation510PermutedAmbientCoherenceBoundary
     (truncated : Definition53TruncatedPartialDynamicsRealization
       d N epsilon tau Lambda Gamma rule)
     (family :
       Definition57ExactEquation510UniformCarrierBoundaryFamily N ell) :
     Prop where
-  cluster_molecule_eq : ∀
+  cluster_event_iff : ∀
     {source target : Definition57OneLayerMolecule ell}
     (relabeling : Definition57OrderPreservingNonrootRelabeling
       source.molecule target.molecule)
-    (cluster : Definition57ExactCluster source.molecule),
-    (family target).clusters.molecule
-        (definition57ExactEquation510UniformClusterEquiv
-          relabeling cluster) =
-      (family source).clusters.molecule cluster
+    (cluster : Definition57ExactCluster source.molecule)
+    (z0 : Definition51FullConfiguration d N),
+    Definition53TruncatedMoleculeEvent truncated
+        ((family target).clusters.molecule
+          (definition57ExactEquation510UniformClusterEquiv
+            relabeling cluster)) z0 ↔
+      Definition53TruncatedMoleculeEvent truncated
+        ((family source).clusters.molecule cluster)
+        (definition51RelabelFullConfiguration
+          (definition57ExactEquation510InducedAmbientPermutation
+            relabeling (family source).ambient (family target).ambient)
+          z0)
   pair_event_iff : ∀
     {source target : Definition57OneLayerMolecule ell}
     (relabeling : Definition57OrderPreservingNonrootRelabeling
@@ -271,6 +275,159 @@ structure Definition57ExactEquation510PermutedAmbientCoherenceBoundary
           (definition57ExactEquation510InducedAmbientPermutation
             relabeling (family source).ambient (family target).ambient)
           z0)
+
+/-! ## The derived covariance laws -/
+
+namespace Definition57ExactEquation510PermutedAmbientCoherenceBoundary
+
+variable {truncated : Definition53TruncatedPartialDynamicsRealization
+    d N epsilon tau Lambda Gamma rule}
+  {family : Definition57ExactEquation510UniformCarrierBoundaryFamily N ell}
+
+/-- The normalized cluster indicator factors are covariant. -/
+theorem cluster_covariant_derived
+    (coherence :
+      Definition57ExactEquation510PermutedAmbientCoherenceBoundary
+        truncated family)
+    (source target : Definition57OneLayerMolecule ell)
+    (relabeling : Definition57OrderPreservingNonrootRelabeling
+      source.molecule target.molecule)
+    (cluster : Definition57ExactCluster source.molecule)
+    (targetZ : Boltzmann.Configuration d
+      target.molecule.data.incidence.lineCount) :
+    (definition57ExactEquation510UniformTruncatedFactorFamily
+        truncated family).factor target
+        (Sum.inl
+          (definition57ExactEquation510UniformClusterEquiv
+            relabeling cluster)) targetZ =
+      (definition57ExactEquation510UniformTruncatedFactorFamily
+          truncated family).factor source (Sum.inl cluster)
+        (definition57MoleculeDataIsoConfigurationEquiv (d := d)
+          relabeling.dataIso targetZ) := by
+  show definition53TruncatedMoleculeIndicator truncated
+      ((family target).clusters.molecule
+        (definition57ExactEquation510UniformClusterEquiv
+          relabeling cluster))
+      (definition51MergeConfiguration (family target).ambient.particleSet
+        ((definition57ExactEquation510CarrierChart (d := d)
+          (family target)).symm targetZ) 0) =
+    definition53TruncatedMoleculeIndicator truncated
+      ((family source).clusters.molecule cluster)
+      (definition51MergeConfiguration (family source).ambient.particleSet
+        ((definition57ExactEquation510CarrierChart (d := d)
+          (family source)).symm
+          (definition57MoleculeDataIsoConfigurationEquiv (d := d)
+            relabeling.dataIso targetZ)) 0)
+  rw [definition57ExactEquation510_permuted_merged_eq
+    (family source) (family target) relabeling targetZ]
+  unfold definition53TruncatedMoleculeIndicator
+  classical
+  exact if_congr (coherence.cluster_event_iff relabeling cluster _) rfl rfl
+
+/-- The normalized joined-pair interaction factors are covariant. -/
+theorem pair_covariant_derived
+    (coherence :
+      Definition57ExactEquation510PermutedAmbientCoherenceBoundary
+        truncated family)
+    (source target : Definition57OneLayerMolecule ell)
+    (relabeling : Definition57OrderPreservingNonrootRelabeling
+      source.molecule target.molecule)
+    (pair : Definition57ExactJoinedClusterEdgePair source)
+    (targetZ : Boltzmann.Configuration d
+      target.molecule.data.incidence.lineCount) :
+    (definition57ExactEquation510UniformTruncatedFactorFamily
+        truncated family).factor target
+        (Sum.inr (Sum.inl
+          (definition57ExactJoinedClusterEdgePairEquiv
+            relabeling.dataIso.incidenceIso pair))) targetZ =
+      (definition57ExactEquation510UniformTruncatedFactorFamily
+          truncated family).factor source (Sum.inr (Sum.inl pair))
+        (definition57MoleculeDataIsoConfigurationEquiv (d := d)
+          relabeling.dataIso targetZ) := by
+  show definition57ExactJoinedPairInteractionIndicator truncated target
+      (family target)
+      (definition51MergeConfiguration (family target).ambient.particleSet
+        ((definition57ExactEquation510CarrierChart (d := d)
+          (family target)).symm targetZ) 0)
+      (definition57ExactJoinedClusterEdgePairEquiv
+        relabeling.dataIso.incidenceIso pair) =
+    definition57ExactJoinedPairInteractionIndicator truncated source
+      (family source)
+      (definition51MergeConfiguration (family source).ambient.particleSet
+        ((definition57ExactEquation510CarrierChart (d := d)
+          (family source)).symm
+          (definition57MoleculeDataIsoConfigurationEquiv (d := d)
+            relabeling.dataIso targetZ)) 0)
+      pair
+  rw [definition57ExactEquation510_permuted_merged_eq
+    (family source) (family target) relabeling targetZ]
+  exact congrArg definition57PropositionIndicator
+    (propext (coherence.pair_event_iff relabeling pair _))
+
+/-- The normalized certified order factor is covariant. -/
+theorem order_covariant_derived
+    (coherence :
+      Definition57ExactEquation510PermutedAmbientCoherenceBoundary
+        truncated family)
+    (source target : Definition57OneLayerMolecule ell)
+    (relabeling : Definition57OrderPreservingNonrootRelabeling
+      source.molecule target.molecule)
+    (targetZ : Boltzmann.Configuration d
+      target.molecule.data.incidence.lineCount) :
+    (definition57ExactEquation510UniformTruncatedFactorFamily
+        truncated family).factor target (Sum.inr (Sum.inr Unit.unit))
+        targetZ =
+      (definition57ExactEquation510UniformTruncatedFactorFamily
+          truncated family).factor source (Sum.inr (Sum.inr Unit.unit))
+        (definition57MoleculeDataIsoConfigurationEquiv (d := d)
+          relabeling.dataIso targetZ) := by
+  show definition57PropositionIndicator
+      (Definition57ExactCertifiedOverlapOrderEvent truncated target
+        (family target).ambient
+        (definition51MergeConfiguration
+          (family target).ambient.particleSet
+          ((definition57ExactEquation510CarrierChart (d := d)
+            (family target)).symm targetZ) 0)) =
+    definition57PropositionIndicator
+      (Definition57ExactCertifiedOverlapOrderEvent truncated source
+        (family source).ambient
+        (definition51MergeConfiguration
+          (family source).ambient.particleSet
+          ((definition57ExactEquation510CarrierChart (d := d)
+            (family source)).symm
+            (definition57MoleculeDataIsoConfigurationEquiv (d := d)
+              relabeling.dataIso targetZ)) 0))
+  rw [definition57ExactEquation510_permuted_merged_eq
+    (family source) (family target) relabeling targetZ]
+  exact congrArg definition57PropositionIndicator
+    (propext (coherence.order_event_iff relabeling _))
+
+/-- The complete normalized coherence boundary, derived from permuted
+ambient coherence alone. -/
+def toUniformFactorCoherenceBoundary
+    (coherence :
+      Definition57ExactEquation510PermutedAmbientCoherenceBoundary
+        truncated family) :
+    Definition57ExactEquation510UniformFactorCoherenceBoundary
+      truncated family :=
+  Definition57ExactEquation510UniformFactorCoherenceBoundary.ofDerivedPairEquiv
+    truncated family
+    coherence.cluster_covariant_derived
+    coherence.pair_covariant_derived
+    coherence.order_covariant_derived
+
+/-- The complete factorwise naturality of the uniform equation-(5.10)
+family, derived from permuted ambient coherence alone. -/
+def toFactorNaturality
+    (coherence :
+      Definition57ExactEquation510PermutedAmbientCoherenceBoundary
+        truncated family) :
+    Definition510Equation529CarrierExactFactorNaturality
+      (definition57ExactEquation510UniformTruncatedFactorFamily
+        truncated family) :=
+  coherence.toUniformFactorCoherenceBoundary.toFactorNaturality
+
+end Definition57ExactEquation510PermutedAmbientCoherenceBoundary
 
 end
 

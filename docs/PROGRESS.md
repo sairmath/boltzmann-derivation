@@ -2463,5 +2463,14 @@ and thereby construct
   reconstructed-cluster clause still demands literal equality of
   reconstructed molecules, which carry ambient labels, so its
   permutation-conjugated restatement is staged work.
-- The blueprint registry has 4,905 declarations and the axiom registry has
-  2,755 declarations.  `lake build Boltzmann` completes in 9,026 jobs.
+- Restated the reconstructed-cluster clause of the permuted coherence at
+  the event level, conjugated by the induced permutation like the other
+  two clauses, so no clause of the permuted boundary forces equality of
+  label-carrying data.  Derived all three normalized covariance laws,
+  the complete factorwise naturality, the factorized naturality of the
+  assembled realization, and equation (5.15) for its artificial Penrose
+  operator from the permuted ambient coherence together with flow-map
+  conjugacy and AL'(F) naturality, replacing the corresponding chain
+  from the unsatisfiable chart-free boundary.
+- The blueprint registry has 4,912 declarations and the axiom registry has
+  2,762 declarations.  `lake build Boltzmann` completes in 9,027 jobs.
