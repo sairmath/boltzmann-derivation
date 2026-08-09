@@ -3005,3 +3005,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition53RelabelDisjointMoleculePair_edgeParticlePair
 #print axioms Boltzmann.HardSphere.definition53EdgePrecollisionAt_relabel_iff
 #print axioms Boltzmann.HardSphere.definition53NoOverlap_relabel_iff
+#print axioms Boltzmann.HardSphere.Definition51RuleRelabelEquivariance
+#print axioms Boltzmann.HardSphere.definition53ComposedGoverningValue_relabel
+#print axioms Boltzmann.HardSphere.definition53TruncatedOverlap_relabel_iff
+#print axioms Boltzmann.HardSphere.definition53EdgeNoninteraction_relabel_iff
+#print axioms Boltzmann.HardSphere.definition53EdgeInteraction_relabel_iff

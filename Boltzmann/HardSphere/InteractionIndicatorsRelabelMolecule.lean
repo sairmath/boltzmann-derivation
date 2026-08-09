@@ -847,6 +847,203 @@ theorem definition53NoOverlap_relabel_iff
     (definition53EdgePrecollisionAt_relabel_iff hcovariant sigma first
       second z0 context firstEdge secondEdge time)
 
+/-- Relabel equivariance of the modified evolution rule: the governing
+Boolean reads only the physical content of a history and of an unordered
+particle pair, not the subset labeling — whenever two subset carriers
+correspond by a label equivalence and the histories agree along the
+induced coordinate conjugation, the rule takes the same value.  The
+paper treats the governing property as a physical predicate, so this is
+implicit there; formally nothing in the rule family implies it, and it
+is a genuine named premise on the selected rule. -/
+def Definition51RuleRelabelEquivariance {d N : ℕ} {epsilon : ℝ}
+    (rule : Definition51ModifiedEvolutionRule d N epsilon) : Prop :=
+  ∀ (lambda lambda' : Definition51ParticleSubset N)
+    (labelEquiv : Definition51SubsetLabel lambda ≃
+      Definition51SubsetLabel lambda')
+    (elapsed : ℝ≥0)
+    (history : AdmissibleHistory d
+      (Fintype.card (Definition51SubsetLabel lambda)) epsilon elapsed)
+    (history' : AdmissibleHistory d
+      (Fintype.card (Definition51SubsetLabel lambda')) epsilon elapsed),
+    (∀ (s : HistoryTime elapsed)
+      (index : Fin (Fintype.card (Definition51SubsetLabel lambda))),
+      history'.1 s
+          ((Fintype.equivFin _)
+            (labelEquiv ((Fintype.equivFin _).symm index))) =
+        history.1 s index) →
+    ∀ pair : DistinctParticlePair
+      (Fintype.card (Definition51SubsetLabel lambda)),
+      rule lambda' elapsed history'
+          (distinctLabelPairCongr
+            ((Fintype.equivFin _).symm.trans
+              (labelEquiv.trans (Fintype.equivFin _))) pair) =
+        rule lambda elapsed history pair
+
+/-- Under rule equivariance, the composed governing value at the
+transported context equals the value at the original context. -/
+theorem definition53ComposedGoverningValue_relabel
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hequivariant : Definition51RuleRelabelEquivariance rule)
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (first second : Definition53OneLayerCMolecule N ell)
+    (z0 : Definition51FullConfiguration d N)
+    (context : Definition57FixedInteractionContext truncated
+      (definition53RelabelOneLayerCMolecule sigma first)
+      (definition53RelabelOneLayerCMolecule sigma second) z0)
+    (firstEdge : first.data.incidence.Edge)
+    (secondEdge : second.data.incidence.Edge) (time : ℝ≥0) :
+    definition53ComposedGoverningValue
+        (definition57FixedInteractionContext_relabel hcovariant sigma
+          first second z0 context).toDefinition53InteractionContext
+        firstEdge secondEdge time =
+      definition53ComposedGoverningValue
+        context.toDefinition53InteractionContext firstEdge secondEdge
+        time := by
+  have hdisjoint : Disjoint first.particleSet second.particleSet :=
+    (Finset.disjoint_image sigma.injective).mp
+      context.particleSets_disjoint
+  have hconjTraj := definition53ComposedUnionTrajectory_relabel
+    hcovariant sigma
+    (definition57DisjointMoleculePair first second hdisjoint) z0
+  have hrule := hequivariant
+    (definition57DisjointMoleculePair first second
+      hdisjoint).unionParticleSet
+    (definition53RelabelDisjointMoleculePair sigma
+      (definition57DisjointMoleculePair first second
+        hdisjoint)).unionParticleSet
+    (definition53RelabelUnionLabelEquiv sigma
+      (definition57DisjointMoleculePair first second hdisjoint))
+    time
+    ((definition57FixedInteractionContext_relabel hcovariant sigma
+      first second z0
+      context).toDefinition53InteractionContext.composedHistory time)
+    (context.toDefinition53InteractionContext.composedHistory time)
+    (fun s index => (hconjTraj s.1 index).symm)
+    ((definition57DisjointMoleculePair first second
+      hdisjoint).edgeParticlePair firstEdge secondEdge)
+  rw [show distinctLabelPairCongr
+      ((Fintype.equivFin _).symm.trans
+        ((definition53RelabelUnionLabelEquiv sigma
+          (definition57DisjointMoleculePair first second
+            hdisjoint)).trans (Fintype.equivFin _)))
+      ((definition57DisjointMoleculePair first second
+        hdisjoint).edgeParticlePair firstEdge secondEdge) =
+      (definition53RelabelDisjointMoleculePair sigma
+        (definition57DisjointMoleculePair first second
+          hdisjoint)).edgeParticlePair firstEdge secondEdge from
+    definition53RelabelDisjointMoleculePair_edgeParticlePair sigma
+      (definition57DisjointMoleculePair first second hdisjoint)
+      firstEdge secondEdge] at hrule
+  rw [definition53ComposedGoverningValue_eq_rule,
+    definition53ComposedGoverningValue_eq_rule]
+  exact (show rule
+      context.toDefinition53InteractionContext.molecules.unionParticleSet
+      time
+      (context.toDefinition53InteractionContext.composedHistory time)
+      (context.toDefinition53InteractionContext.molecules.edgeParticlePair
+        firstEdge secondEdge) =
+    rule
+      (definition57FixedInteractionContext_relabel hcovariant sigma
+        first second z0
+        context).toDefinition53InteractionContext.molecules.unionParticleSet
+      time
+      ((definition57FixedInteractionContext_relabel hcovariant sigma
+        first second z0
+        context).toDefinition53InteractionContext.composedHistory time)
+      ((definition57FixedInteractionContext_relabel hcovariant sigma
+        first second z0
+        context).toDefinition53InteractionContext.molecules.edgeParticlePair
+        firstEdge secondEdge) from hrule).symm
+
+/-- Definition 5.3(3b) holds at the transported context exactly when it
+holds at the original context. -/
+theorem definition53TruncatedOverlap_relabel_iff
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hequivariant : Definition51RuleRelabelEquivariance rule)
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (first second : Definition53OneLayerCMolecule N ell)
+    (z0 : Definition51FullConfiguration d N)
+    (context : Definition57FixedInteractionContext truncated
+      (definition53RelabelOneLayerCMolecule sigma first)
+      (definition53RelabelOneLayerCMolecule sigma second) z0)
+    (firstEdge : first.data.incidence.Edge)
+    (secondEdge : second.data.incidence.Edge) :
+    Definition53TruncatedOverlap
+        (definition57FixedInteractionContext_relabel hcovariant sigma
+          first second z0
+          context).toDefinition53InteractionContext
+        firstEdge secondEdge ↔
+      Definition53TruncatedOverlap
+        context.toDefinition53InteractionContext firstEdge secondEdge :=
+  exists_congr fun time => and_congr
+    (definition53EdgePrecollisionAt_relabel_iff hcovariant sigma first
+      second z0 context firstEdge secondEdge time)
+    (by rw [definition53ComposedGoverningValue_relabel hequivariant
+      hcovariant sigma first second z0 context firstEdge secondEdge
+      time])
+
+/-- Definition 5.3(3) holds at the transported context exactly when it
+holds at the original context. -/
+theorem definition53EdgeNoninteraction_relabel_iff
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hequivariant : Definition51RuleRelabelEquivariance rule)
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (first second : Definition53OneLayerCMolecule N ell)
+    (z0 : Definition51FullConfiguration d N)
+    (context : Definition57FixedInteractionContext truncated
+      (definition53RelabelOneLayerCMolecule sigma first)
+      (definition53RelabelOneLayerCMolecule sigma second) z0)
+    (firstEdge : first.data.incidence.Edge)
+    (secondEdge : second.data.incidence.Edge) :
+    Definition53EdgeNoninteraction
+        (definition57FixedInteractionContext_relabel hcovariant sigma
+          first second z0
+          context).toDefinition53InteractionContext
+        firstEdge secondEdge ↔
+      Definition53EdgeNoninteraction
+        context.toDefinition53InteractionContext firstEdge secondEdge :=
+  or_congr
+    (definition53NoOverlap_relabel_iff hcovariant sigma first second z0
+      context firstEdge secondEdge)
+    (definition53TruncatedOverlap_relabel_iff hequivariant hcovariant
+      sigma first second z0 context firstEdge secondEdge)
+
+/-- Remark 5.4's interaction relation holds at the transported context
+exactly when it holds at the original context. -/
+theorem definition53EdgeInteraction_relabel_iff
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hequivariant : Definition51RuleRelabelEquivariance rule)
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (first second : Definition53OneLayerCMolecule N ell)
+    (z0 : Definition51FullConfiguration d N)
+    (context : Definition57FixedInteractionContext truncated
+      (definition53RelabelOneLayerCMolecule sigma first)
+      (definition53RelabelOneLayerCMolecule sigma second) z0)
+    (firstEdge : first.data.incidence.Edge)
+    (secondEdge : second.data.incidence.Edge) :
+    Definition53EdgeInteraction
+        (definition57FixedInteractionContext_relabel hcovariant sigma
+          first second z0
+          context).toDefinition53InteractionContext
+        firstEdge secondEdge ↔
+      Definition53EdgeInteraction
+        context.toDefinition53InteractionContext firstEdge secondEdge :=
+  not_congr
+    (definition53EdgeNoninteraction_relabel_iff hequivariant hcovariant
+      sigma first second z0 context firstEdge secondEdge)
+
 end
 
 end Boltzmann.HardSphere
