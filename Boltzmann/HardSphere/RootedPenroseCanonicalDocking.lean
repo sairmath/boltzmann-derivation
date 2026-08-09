@@ -159,6 +159,41 @@ theorem definition510CreationTrace_reconstructionMolecule_eq
   exact congrArg (fun l => (base.1.lineLabelEquiv l).1.1)
     (Equiv.apply_symm_apply trace.allODeletion.lineEquiv _)
 
+/-- The exact clusters of a creation-trace molecule are the connected
+components of the base: the deletion chain transports the cluster
+quotient, and on the C-molecule base clusters are components. -/
+def definition510CreationTrace_clusterComponentEquiv :
+    Definition57ExactCluster M.molecule ≃
+      base.1.data.incidence.MoleculeComponent :=
+  (definition57AllODeletionClusterEquiv trace.allODeletion).trans
+    base.1.isCMolecule.deletedClusterEquivMoleculeComponent
+
+/-- The reconstruction's selected target component is the value of the
+cluster-component correspondence. -/
+theorem definition510CreationTrace_targetComponent_eq
+    (cluster : Definition57ExactCluster M.molecule) :
+    definition57ExactClusterTargetComponent M
+        trace.allODeletedCMolecule cluster =
+      definition510CreationTrace_clusterComponentEquiv M trace cluster :=
+  rfl
+
+include trace in
+/-- Component-indexed form of the molecule-level docking: the cluster
+selected by a base component reconstructs to exactly the canonical
+component molecule of that component. -/
+theorem definition510CreationTrace_reconstructionMolecule_component
+    (component : base.1.data.incidence.MoleculeComponent) :
+    definition57ExactClusterReconstructionMolecule M
+        trace.allODeletedCMolecule
+        ((definition510CreationTrace_clusterComponentEquiv
+          M trace).symm component)
+        (definition510CreationTrace_labelBounds M trace)
+        (definition510CreationTrace_labelInjective M trace) =
+      definition55CanonicalComponentMolecule base component := by
+  rw [definition510CreationTrace_reconstructionMolecule_eq M trace,
+    definition510CreationTrace_targetComponent_eq M trace,
+    Equiv.apply_symm_apply]
+
 /-- The reconstructed cluster carrier at the trace deletion is
 definitionally the canonical component restriction of the base itself:
 the data-level docking of the equation-(5.10) reconstruction with the
