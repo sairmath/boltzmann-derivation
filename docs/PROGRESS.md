@@ -2610,5 +2610,11 @@ and thereby construct
   and of the permuted ambient coherence of the canonical carrier
   boundaries, and under it the partial flow maps are conjugated by the
   relabeling.
-- The blueprint registry has 4,977 declarations and the axiom registry has
-  2,827 declarations.  `lake build Boltzmann` completes in 9,035 jobs.
+- Defined the relabeling action of an ambient permutation on a one-layer
+  C-molecule — particle set carried onto the image, line labeling
+  composed with the subset-label correspondence, carrier and
+  certificates unchanged — with the permuted-label law and the
+  restrict-relabel exchange: restriction to the image subset is the
+  relabeling of the restriction of the pulled-back configuration.
+- The blueprint registry has 4,980 declarations and the axiom registry has
+  2,830 declarations.  `lake build Boltzmann` completes in 9,036 jobs.
