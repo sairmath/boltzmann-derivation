@@ -2737,5 +2737,12 @@ and thereby construct
   original.  The truncated-overlap subcase reads the evolution rule at
   the image subset and will require a relabel-equivariance premise on
   the rule family.
-- The blueprint registry has 5,055 declarations and the axiom registry has
-  2,904 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
+- Completed the edge-interaction transport across the relabeling: under
+  a named rule relabel-equivariance premise — the governing Boolean
+  reads only the physical content of a history and a pair, implicit in
+  the paper but a genuine premise formally — the composed governing
+  value, the truncated overlap, the noninteraction relation, and
+  Remark 5.4's interaction relation all transfer between the
+  transported and the original interaction contexts.
+- The blueprint registry has 5,060 declarations and the axiom registry has
+  2,909 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
