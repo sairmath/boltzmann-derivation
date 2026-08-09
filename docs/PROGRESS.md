@@ -2414,5 +2414,14 @@ and thereby construct
   boundary, cluster reconstructibility, and the uniform per-molecule
   family consume only the three residual named inputs: the two
   ambient-label conditions and the bottom-end transport.
-- The blueprint registry has 4,883 declarations and the axiom registry has
-  2,733 declarations.  `lake build Boltzmann` completes in 9,022 jobs.
+- Discharged the bottom-end transport boundary of the reconstruction
+  line bridge: the surgery's bottom-end equivalence maps the source
+  bottom end to a target bottom end on the mapped line, uniqueness of
+  the bottom end on a line identifies it with the target's certified
+  selection, and the complete-deletion version follows by chain
+  induction.  The conditional canonical carrier boundary, cluster
+  reconstructibility, and the uniform per-molecule family now consume
+  only an all-O-deletion realization and the two ambient-label
+  conditions.
+- The blueprint registry has 4,889 declarations and the axiom registry has
+  2,739 declarations.  `lake build Boltzmann` completes in 9,023 jobs.

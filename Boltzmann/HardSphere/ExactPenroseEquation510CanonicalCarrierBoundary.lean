@@ -1,3 +1,4 @@
+import Boltzmann.HardSphere.ExactPenroseEquation510BottomEndTransport
 import Boltzmann.HardSphere.ExactPenroseEquation510ClauseDischarge
 import Boltzmann.HardSphere.ExactPenroseEquation510UniformCarrierFamily
 
@@ -262,6 +263,35 @@ def definition57ExactCanonicalUniformCarrierBoundaryFamily
   fun M => definition57ExactCanonicalCarrierBoundary M (globalDeletion M)
     (labelBounds M) (labelInjective M) (htransport M) (clauses M)
 
+/-- The conditional canonical carrier boundary from the two ambient-label
+hypotheses alone: the bottom-end transport and every reconstruction clause
+are proved. -/
+def definition57ExactCanonicalCarrierBoundary_of_labels
+    (labelBounds : ∀ line : M.molecule.data.incidence.Line,
+      M.molecule.labels line ∈ Finset.Icc 1 N)
+    (labelInjective : Function.Injective M.molecule.labels) :
+    Definition57ExactEquation510CarrierBoundary N ell M :=
+  definition57ExactCanonicalCarrierBoundary_of_transport M globalDeletion
+    labelBounds labelInjective
+    (definition57AllODeletionBottomEndTransport_proved
+      globalDeletion.deletion M.molecule.wellFormed
+      globalDeletion.wellFormed)
+
+include globalDeletion in
+/-- Every exact cluster of the molecule is reconstructible from an
+all-O-deletion realization and the two ambient-label hypotheses alone. -/
+theorem definition57ExactClusterIsReconstructible_of_labels
+    (labelBounds : ∀ line : M.molecule.data.incidence.Line,
+      M.molecule.labels line ∈ Finset.Icc 1 N)
+    (labelInjective : Function.Injective M.molecule.labels)
+    (cluster : Definition57ExactCluster M.molecule) :
+    Definition57ExactClusterIsReconstructible N M cluster :=
+  definition57ExactClusterIsReconstructible_of_transport M globalDeletion
+    labelBounds labelInjective
+    (definition57AllODeletionBottomEndTransport_proved
+      globalDeletion.deletion M.molecule.wellFormed
+      globalDeletion.wellFormed) cluster
+
 /-- The conditional canonical uniform carrier boundary family from the
 three residual named inputs, per molecule: a choice of all-O-deletion
 realization, the two label hypotheses, and the bottom-end transport. -/
@@ -280,6 +310,21 @@ def definition57ExactCanonicalUniformCarrierBoundaryFamily_of_transport
     Definition57ExactEquation510UniformCarrierBoundaryFamily N ell :=
   fun M => definition57ExactCanonicalCarrierBoundary_of_transport
     M (globalDeletion M) (labelBounds M) (labelInjective M) (htransport M)
+
+/-- The conditional canonical uniform carrier boundary family from a
+per-molecule choice of all-O-deletion realization and the per-molecule
+ambient-label hypotheses alone. -/
+def definition57ExactCanonicalUniformCarrierBoundaryFamily_of_labels
+    (globalDeletion : ∀ M : Definition57OneLayerMolecule ell,
+      AllODeletedCMolecule M.molecule.data)
+    (labelBounds : ∀ (M : Definition57OneLayerMolecule ell)
+      (line : M.molecule.data.incidence.Line),
+      M.molecule.labels line ∈ Finset.Icc 1 N)
+    (labelInjective : ∀ M : Definition57OneLayerMolecule ell,
+      Function.Injective M.molecule.labels) :
+    Definition57ExactEquation510UniformCarrierBoundaryFamily N ell :=
+  fun M => definition57ExactCanonicalCarrierBoundary_of_labels
+    M (globalDeletion M) (labelBounds M) (labelInjective M)
 
 end
 
