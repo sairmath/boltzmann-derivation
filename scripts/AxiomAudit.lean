@@ -2941,3 +2941,10 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.TrajectoryConjugate.pieceMap
 #print axioms Boltzmann.Molecule.TrajectoryConjugate.pieceMap_isMaximal
 #print axioms Boltzmann.Molecule.TrajectoryConjugate.maximalPieceEquiv
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.velocityDiscontinuousAt_iff
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.ExactlyDiscontinuousPairAt.map
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.exactlyDiscontinuousPairAt_iff
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.precollisionalAt_iff
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.hasOutgoingPhasePairAt_iff
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.collisionAtPair_iff
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.collisionAt_iff
