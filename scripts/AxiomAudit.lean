@@ -2871,3 +2871,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition510CreationTrace_carrierBoundary
 #print axioms Boltzmann.HardSphere.definition510CreationTrace_isReconstructible
 #print axioms Boltzmann.HardSphere.definition510CreationTrace_reconstructionData_eq
+#print axioms Boltzmann.HardSphere.definition53OneLayerCMolecule_particleSet_eq_image
+#print axioms Boltzmann.HardSphere.definition53OneLayerCMolecule_ext
+#print axioms Boltzmann.HardSphere.definition510CreationTrace_reconstructionMolecule_eq

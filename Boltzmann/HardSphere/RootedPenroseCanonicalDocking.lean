@@ -1,3 +1,4 @@
+import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentBridge
 import Boltzmann.HardSphere.RootedPenroseCreationDeletion
 import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
 
@@ -73,6 +74,90 @@ theorem definition510CreationTrace_isReconstructible
     trace.allODeletedCMolecule
     (definition510CreationTrace_labelBounds M trace)
     (definition510CreationTrace_labelInjective M trace) cluster
+
+/-- A one-layer C-molecule's particle set is the image of its particle
+labels: the label equivalence is onto the subset labels. -/
+theorem definition53OneLayerCMolecule_particleSet_eq_image
+    {N₀ ell₀ : ℕ} (molecule : Definition53OneLayerCMolecule N₀ ell₀) :
+    molecule.particleSet =
+      Finset.image molecule.particleLabel Finset.univ := by
+  ext label
+  constructor
+  · intro hmem
+    rcases molecule.lineLabelEquiv.surjective ⟨label, hmem⟩ with
+      ⟨line, hline⟩
+    exact Finset.mem_image.mpr
+      ⟨line, Finset.mem_univ _, congrArg Subtype.val hline⟩
+  · intro hmem
+    rcases Finset.mem_image.mp hmem with ⟨line, -, rfl⟩
+    exact (molecule.lineLabelEquiv line).2
+
+/-- Extensionality for one-layer C-molecules: equal underlying data and
+pointwise-equal particle labels determine the molecule, because the
+particle set is the image of the labels and the certificates are
+propositions. -/
+theorem definition53OneLayerCMolecule_ext
+    {N₀ ell₀ : ℕ} {first second : Definition53OneLayerCMolecule N₀ ell₀}
+    (hdata : first.data = second.data)
+    (hlabel : ∀ line : first.data.incidence.Line,
+      first.particleLabel line =
+        second.particleLabel
+          (cast (congrArg (fun data => data.incidence.Line) hdata) line)) :
+    first = second := by
+  obtain ⟨dataF, wfF, isCF, lpF, loF, hiF, setF, lleF⟩ := first
+  obtain ⟨dataS, wfS, isCS, lpS, loS, hiS, setS, lleS⟩ := second
+  dsimp only at hdata
+  subst hdata
+  simp only [cast_eq] at hlabel
+  dsimp only [Definition53OneLayerCMolecule.particleLabel] at hlabel
+  have hset : setF = setS := by
+    ext label
+    constructor
+    · intro hmem
+      rcases lleF.surjective ⟨label, hmem⟩ with ⟨line, hline⟩
+      have hvalue : (lleS line).1 = label := by
+        rw [← hlabel line, hline]
+      exact hvalue ▸ (lleS line).2
+    · intro hmem
+      rcases lleS.surjective ⟨label, hmem⟩ with ⟨line, hline⟩
+      have hvalue : (lleF line).1 = label := by
+        rw [hlabel line, hline]
+      exact hvalue ▸ (lleF line).2
+  subst hset
+  have hlle : lleF = lleS := by
+    apply Equiv.ext
+    intro line
+    exact Subtype.ext (hlabel line)
+  subst hlle
+  rfl
+
+include trace in
+/-- The reconstructed cluster molecule at the trace deletion is literally
+the canonical component molecule of the base at the cluster's target
+component: the full molecule-level docking of the equation-(5.10)
+reconstruction with the Lemma-5.5 canonical components. -/
+theorem definition510CreationTrace_reconstructionMolecule_eq
+    (cluster : Definition57ExactCluster M.molecule) :
+    definition57ExactClusterReconstructionMolecule M
+        trace.allODeletedCMolecule cluster
+        (definition510CreationTrace_labelBounds M trace)
+        (definition510CreationTrace_labelInjective M trace) =
+      definition55CanonicalComponentMolecule base
+        (definition57ExactClusterTargetComponent M
+          trace.allODeletedCMolecule cluster) := by
+  refine definition53OneLayerCMolecule_ext ?_ ?_
+  · rfl
+  intro line
+  apply Subtype.ext
+  show M.molecule.labels
+      (definition57ExactClusterSourceLine M
+        trace.allODeletedCMolecule cluster line) =
+    (definition55CanonicalComponentLabel base
+      (definition57ExactClusterTargetComponent M
+        trace.allODeletedCMolecule cluster) line).1
+  rw [trace.label_allODeletion_lineEquiv]
+  exact congrArg (fun l => (base.1.lineLabelEquiv l).1.1)
+    (Equiv.apply_symm_apply trace.allODeletion.lineEquiv _)
 
 /-- The reconstructed cluster carrier at the trace deletion is
 definitionally the canonical component restriction of the base itself:

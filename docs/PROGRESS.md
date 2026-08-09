@@ -2495,5 +2495,13 @@ and thereby construct
   component restriction of the base itself — the data-level docking
   between the equation-(5.10) reconstruction and the Lemma-5.5
   canonical components of the base.
-- The blueprint registry has 4,920 declarations and the axiom registry has
-  2,770 declarations.  `lake build Boltzmann` completes in 9,029 jobs.
+- Proved the molecule-level docking at creation-trace molecules: a
+  one-layer C-molecule is determined by its underlying data and its
+  pointwise particle labels, and the reconstructed cluster molecule at
+  the trace deletion is literally the canonical component molecule of
+  the base at the cluster's target component, because the trace
+  preserves the base labels along the reverse deletion.  This supplies
+  the retained-component-equals-reconstruction field of the
+  equation-(5.28) bridge at the canonical choices.
+- The blueprint registry has 4,923 declarations and the axiom registry has
+  2,773 declarations.  `lake build Boltzmann` completes in 9,029 jobs.
