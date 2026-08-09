@@ -2698,5 +2698,15 @@ and thereby construct
   matching, and Footnote 7's prohibition of unrepresented
   pre-collisions, so the truncated molecule event itself transfers to an
   isomorphic molecule with matching particle set and labels.
-- The blueprint registry has 5,028 declarations and the axiom registry has
-  2,878 declarations.  `lake build Boltzmann` completes in 9,039 jobs.
+- Reduced the cluster clause of the permuted ambient coherence boundary
+  to relabel covariance plus named docking data: a molecule-data
+  isomorphism between corresponding cluster molecules whose particle set
+  and labels realize the induced ambient permutation.  The clause is
+  derived by composing the relabeling step of the truncated molecule
+  event with its isomorphism transport, and the boundary itself
+  assembles from covariance, docking, and the two remaining event
+  clauses.  Discharging the docking data at the canonical family still
+  needs the compatibility of the global-deletion choices with the
+  relabeling.
+- The blueprint registry has 5,031 declarations and the axiom registry has
+  2,880 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
