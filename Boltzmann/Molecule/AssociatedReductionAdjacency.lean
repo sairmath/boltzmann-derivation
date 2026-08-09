@@ -211,6 +211,78 @@ theorem RawIncidence.LineTraversal.edges_isChain_serial {M : RawIncidence}
       rw [htail]
       exact List.IsChain.cons_cons ⟨child, serial⟩ ih
 
+/-! ## The per-line piece list of one reduction -/
+
+/-- On a C-molecule, the piece list of a line traversal is a chain for the
+strict piece order: consecutive edges are serial at a collision atom. -/
+theorem AssociatedTopologicalReduction.walkPieces_isChain
+    {d N : ℕ} {data : MoleculeData} {epsilon : ℝ}
+    {gamma : RawTrajectory d N} {tau : ℝ≥0}
+    (r : AssociatedTopologicalReduction data epsilon gamma tau)
+    (hC : data.incidence.IsCMolecule)
+    {incoming top : data.incidence.Edge} {atom : data.incidence.Atom}
+    (walk : data.incidence.LineTraversal incoming atom top) :
+    (walk.edges.map (fun edge => r.segmentPieceEquiv
+        (data.incidence.maximalOvSegmentOf edge))).IsChain
+      MaximalTrajectoryLinearPiece.Below := by
+  rw [List.isChain_map]
+  refine walk.edges_isChain_serial.imp ?_
+  rintro first second ⟨a, hserial⟩
+  exact r.serial_pieces_ordered (hC a) hserial
+
+/-- On a C-molecule, the piece list of a line traversal is pairwise
+ordered: the strict piece order is transitive. -/
+theorem AssociatedTopologicalReduction.walkPieces_pairwise
+    {d N : ℕ} {data : MoleculeData} {epsilon : ℝ}
+    {gamma : RawTrajectory d N} {tau : ℝ≥0}
+    (r : AssociatedTopologicalReduction data epsilon gamma tau)
+    (hC : data.incidence.IsCMolecule)
+    {incoming top : data.incidence.Edge} {atom : data.incidence.Atom}
+    (walk : data.incidence.LineTraversal incoming atom top) :
+    (walk.edges.map (fun edge => r.segmentPieceEquiv
+        (data.incidence.maximalOvSegmentOf edge))).Pairwise
+      MaximalTrajectoryLinearPiece.Below := by
+  haveI : Trans
+      (MaximalTrajectoryLinearPiece.Below
+        (gamma := gamma) (horizon := associatedTransportTime data tau))
+      MaximalTrajectoryLinearPiece.Below
+      MaximalTrajectoryLinearPiece.Below :=
+    ⟨MaximalTrajectoryLinearPiece.Below.trans⟩
+  exact (r.walkPieces_isChain hC walk).pairwise
+
+/-- On a C-molecule, the piece list of a line traversal has no duplicate:
+the strict piece order is irreflexive. -/
+theorem AssociatedTopologicalReduction.walkPieces_nodup
+    {d N : ℕ} {data : MoleculeData} {epsilon : ℝ}
+    {gamma : RawTrajectory d N} {tau : ℝ≥0}
+    (r : AssociatedTopologicalReduction data epsilon gamma tau)
+    (hC : data.incidence.IsCMolecule)
+    {incoming top : data.incidence.Edge} {atom : data.incidence.Atom}
+    (walk : data.incidence.LineTraversal incoming atom top) :
+    (walk.edges.map (fun edge => r.segmentPieceEquiv
+        (data.incidence.maximalOvSegmentOf edge))).Nodup := by
+  refine List.Pairwise.imp ?_ (r.walkPieces_pairwise hC walk)
+  intro first second hbelow heq
+  exact MaximalTrajectoryLinearPiece.Below.irrefl (heq ▸ hbelow)
+
+/-- Every piece assigned along one traversal has the particle of the
+incoming edge's piece: all traversal edges share the line. -/
+theorem AssociatedTopologicalReduction.walkPieces_particle_eq
+    {d N : ℕ} {data : MoleculeData} {epsilon : ℝ}
+    {gamma : RawTrajectory d N} {tau : ℝ≥0}
+    (r : AssociatedTopologicalReduction data epsilon gamma tau)
+    {incoming top : data.incidence.Edge} {atom : data.incidence.Atom}
+    (walk : data.incidence.LineTraversal incoming atom top)
+    {edge : data.incidence.Edge} (hmem : edge ∈ walk.edges) :
+    (r.segmentPieceEquiv
+        (data.incidence.maximalOvSegmentOf edge)).1.particle =
+      (r.segmentPieceEquiv
+        (data.incidence.maximalOvSegmentOf incoming)).1.particle :=
+  r.sameLine_sameParticle _ _
+    ⟨edge, data.incidence.mem_maximalOvSegmentOf edge,
+      incoming, data.incidence.mem_maximalOvSegmentOf incoming,
+      walk.lineOfEdge_eq_of_mem_edges rfl hmem⟩
+
 end
 
 end Boltzmann.Molecule

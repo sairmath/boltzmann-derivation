@@ -2555,5 +2555,12 @@ and thereby construct
   traversal are serial at some atom.  The per-line witness comparison
   will map each traversal to a sorted duplicate-free list of pieces, and
   two sorted lists enumerating the same finite piece set coincide.
-- The blueprint registry has 4,953 declarations and the axiom registry has
-  2,803 declarations.  `lake build Boltzmann` completes in 9,031 jobs.
+- Proved the per-line piece list laws of one reduction: on a C-molecule
+  the piece list of a line traversal is a chain, pairwise ordered, and
+  duplicate-free for the strict piece order, and every piece along the
+  traversal has the particle of the incoming edge's piece.  The
+  remaining steps of the witness comparison are the coverage of all
+  same-particle pieces by one traversal and the sorted-list
+  identification of the two witnesses' assignments.
+- The blueprint registry has 4,957 declarations and the axiom registry has
+  2,807 declarations.  `lake build Boltzmann` completes in 9,031 jobs.

@@ -2904,3 +2904,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.MaximalTrajectoryLinearPiece.below_or_below_of_ne
 #print axioms Boltzmann.Molecule.RawIncidence.LineTraversal.exists_edges_tail
 #print axioms Boltzmann.Molecule.RawIncidence.LineTraversal.edges_isChain_serial
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.walkPieces_isChain
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.walkPieces_pairwise
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.walkPieces_nodup
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.walkPieces_particle_eq
