@@ -115,12 +115,118 @@ theorem definition57ExactEquation510InducedAmbientPermutation_image_particleSet
     rw [Fintype.card_coe, Fintype.card_coe] at hcard
     exact le_of_eq hcard.symm
 
+/-- The induced permutation carries the complement of the source particle
+set into the complement of the target particle set. -/
+theorem definition57ExactEquation510InducedAmbientPermutation_not_mem
+    {source target : Definition57OneLayerMolecule ell}
+    (relabeling : Definition57OrderPreservingNonrootRelabeling
+      source.molecule target.molecule)
+    (sourceAmbient : Definition57ExactAmbientRealization N source)
+    (targetAmbient : Definition57ExactAmbientRealization N target)
+    {label : Definition46ParticleLabel N}
+    (hlabel : label ∉ sourceAmbient.particleSet) :
+    definition57ExactEquation510InducedAmbientPermutation
+        relabeling sourceAmbient targetAmbient label ∉
+      targetAmbient.particleSet := by
+  unfold definition57ExactEquation510InducedAmbientPermutation
+  exact Equiv.extendSubtype_not_mem _ label hlabel
+
+/-- The permuted chart computation: the zero-filled merged configuration
+produced by the source boundary's normalized chart at the transported
+normalized configuration is the pullback, through the induced ambient
+permutation, of the merged configuration produced by the target boundary's
+chart.  This replaces the chart computation of the chart-free boundary,
+whose particle-set and label hypotheses are unsatisfiable for genuine
+relabelings. -/
+theorem definition57ExactEquation510_permuted_merged_eq
+    {source target : Definition57OneLayerMolecule ell}
+    (sourceBoundary : Definition57ExactEquation510CarrierBoundary
+      N ell source)
+    (targetBoundary : Definition57ExactEquation510CarrierBoundary
+      N ell target)
+    (relabeling : Definition57OrderPreservingNonrootRelabeling
+      source.molecule target.molecule)
+    (targetZ : Boltzmann.Configuration d
+      target.molecule.data.incidence.lineCount) :
+    definition51MergeConfiguration sourceBoundary.ambient.particleSet
+        ((definition57ExactEquation510CarrierChart (d := d)
+          sourceBoundary).symm
+          (definition57MoleculeDataIsoConfigurationEquiv (d := d)
+            relabeling.dataIso targetZ)) 0 =
+      definition51RelabelFullConfiguration
+        (definition57ExactEquation510InducedAmbientPermutation
+          relabeling sourceBoundary.ambient targetBoundary.ambient)
+        (definition51MergeConfiguration targetBoundary.ambient.particleSet
+          ((definition57ExactEquation510CarrierChart (d := d)
+            targetBoundary).symm targetZ) 0) := by
+  funext label
+  rw [definition51RelabelFullConfiguration_apply]
+  by_cases hmemS : label ∈ sourceBoundary.ambient.particleSet
+  · have hsigma :
+        definition57ExactEquation510InducedAmbientPermutation
+            relabeling sourceBoundary.ambient targetBoundary.ambient
+            label =
+          (targetBoundary.ambient.lineLabelEquiv
+            (relabeling.dataIso.incidenceIso.lineEquiv
+              (sourceBoundary.ambient.lineLabelEquiv.symm
+                ⟨label, hmemS⟩))).1 := by
+      have h := definition57ExactEquation510InducedAmbientPermutation_lineLabel
+        relabeling sourceBoundary.ambient targetBoundary.ambient
+        (sourceBoundary.ambient.lineLabelEquiv.symm ⟨label, hmemS⟩)
+      rw [Equiv.apply_symm_apply] at h
+      exact h
+    have hmemT :
+        definition57ExactEquation510InducedAmbientPermutation
+            relabeling sourceBoundary.ambient targetBoundary.ambient
+            label ∈
+          targetBoundary.ambient.particleSet := by
+      rw [hsigma]
+      exact (targetBoundary.ambient.lineLabelEquiv _).2
+    rw [definition51MergeConfiguration_apply_mem _ _ _ label hmemS,
+      definition51MergeConfiguration_apply_mem _ _ _ _ hmemT]
+    show definition57MoleculeDataIsoConfigurationEquiv (d := d)
+        relabeling.dataIso targetZ
+        (Identity.equivFin
+          (sourceBoundary.ambient.lineLabelEquiv.symm ⟨label, hmemS⟩)) =
+      targetZ (Identity.equivFin
+        (targetBoundary.ambient.lineLabelEquiv.symm ⟨_, hmemT⟩))
+    rw [definition57MoleculeDataIsoConfigurationEquiv_apply,
+      Equiv.symm_apply_apply]
+    have hline :
+        targetBoundary.ambient.lineLabelEquiv.symm
+            ⟨definition57ExactEquation510InducedAmbientPermutation
+              relabeling sourceBoundary.ambient targetBoundary.ambient
+              label, hmemT⟩ =
+          relabeling.dataIso.incidenceIso.lineEquiv
+            (sourceBoundary.ambient.lineLabelEquiv.symm
+              ⟨label, hmemS⟩) := by
+      rw [Equiv.symm_apply_eq]
+      exact Subtype.ext hsigma
+    rw [hline]
+    rfl
+  · have hmemT :
+        definition57ExactEquation510InducedAmbientPermutation
+            relabeling sourceBoundary.ambient targetBoundary.ambient
+            label ∉
+          targetBoundary.ambient.particleSet :=
+      definition57ExactEquation510InducedAmbientPermutation_not_mem
+        relabeling sourceBoundary.ambient targetBoundary.ambient hmemS
+    rw [definition51MergeConfiguration_apply_not_mem _ _ _ label hmemS,
+      definition51MergeConfiguration_apply_not_mem _ _ _ _ hmemT]
+    rfl
+
 /-- Permutation-conjugated ambient coherence of a uniform carrier boundary
 family: footnote 8's representation independence.  The label-side clauses
 of the chart-free boundary are theorems of the induced permutation, so
 only the three event clauses remain, each comparing the target event at a
 shared ambient configuration with the source event at the configuration
-pulled back through the induced permutation.  No inhabitant is asserted. -/
+pulled back through the induced permutation.  No inhabitant is asserted.
+
+Audit note: the reconstructed-cluster clause below still demands literal
+equality of the reconstructed standalone molecules, which carry ambient
+labels, so it repeats the label-preservation forcing at the molecule
+level; its permutation-conjugated restatement — target molecule equal to
+the induced relabeling of the source molecule — is staged work. -/
 structure Definition57ExactEquation510PermutedAmbientCoherenceBoundary
     (truncated : Definition53TruncatedPartialDynamicsRealization
       d N epsilon tau Lambda Gamma rule)

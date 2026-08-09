@@ -2452,5 +2452,16 @@ and thereby construct
   footnote 8's representation independence stated exactly.  The chart
   computation and the equation-(5.29) wiring at this weaker boundary are
   the staged next steps.
-- The blueprint registry has 4,903 declarations and the axiom registry has
-  2,753 declarations.  `lake build Boltzmann` completes in 9,026 jobs.
+- Proved the permuted chart computation: the zero-filled merged
+  configuration produced by the source boundary's normalized chart at
+  the transported normalized configuration is the pullback, through the
+  induced ambient permutation, of the merged configuration produced by
+  the target boundary's chart — on the source particle set the
+  permutation carries each label to the corresponding target label, and
+  off it both merges vanish because the permutation preserves the
+  complements.  Recorded the remaining audit item: the
+  reconstructed-cluster clause still demands literal equality of
+  reconstructed molecules, which carry ambient labels, so its
+  permutation-conjugated restatement is staged work.
+- The blueprint registry has 4,905 declarations and the axiom registry has
+  2,755 declarations.  `lake build Boltzmann` completes in 9,026 jobs.
