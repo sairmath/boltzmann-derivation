@@ -2484,5 +2484,16 @@ and thereby construct
   in its satisfiable, permutation-conjugated form — together with
   flow-map conjugacy and AL'(F) naturality, superseding the endpoint
   conditioned on the unsatisfiable chart-free coherence.
-- The blueprint registry has 4,915 declarations and the axiom registry has
-  2,765 declarations.  `lake build Boltzmann` completes in 9,028 jobs.
+- Constructed the first fully unconditional per-molecule carrier
+  boundary inhabitants: a Proposition-5.10 creation trace supplies a
+  concrete all-O-deletion realization targeting the base C-molecule, and
+  the created molecule's labels are the base labels of the transported
+  lines, hence bounded and injective, so every creation-trace molecule
+  has an unconditional canonical equation-(5.10) carrier boundary and
+  every exact cluster of it is reconstructible outright.  The
+  reconstructed cluster carrier is definitionally the canonical
+  component restriction of the base itself — the data-level docking
+  between the equation-(5.10) reconstruction and the Lemma-5.5
+  canonical components of the base.
+- The blueprint registry has 4,920 declarations and the axiom registry has
+  2,770 declarations.  `lake build Boltzmann` completes in 9,029 jobs.
