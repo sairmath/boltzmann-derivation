@@ -2649,5 +2649,11 @@ and thereby construct
   collision clause, and the collision-time predicate all transfer, with
   the particle pair carried by the index equivalence.  These feed the
   event correspondence transport of topological reductions.
-- The blueprint registry has 4,997 declarations and the axiom registry has
-  2,847 declarations.  `lake build Boltzmann` completes in 9,037 jobs.
+- Transported the overlap clauses and the occurrence carriers along a
+  trajectory conjugation: ordered and unordered overlaps transfer with
+  the pair carried by the index equivalence, and the collision and
+  overlap occurrence carriers of conjugate trajectories correspond
+  bijectively.  The remaining step of the reduction transport is the
+  atom-event correspondence and the reduction structure itself.
+- The blueprint registry has 5,002 declarations and the axiom registry has
+  2,852 declarations.  `lake build Boltzmann` completes in 9,037 jobs.
