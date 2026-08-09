@@ -315,6 +315,30 @@ theorem AssociatedTopologicalReduction.isoTransport_eventTime
   rw [Equiv.symm_apply_apply]
 
 /-- The transported segment-piece assignment at a corresponded segment
+keeps the source time carrier. -/
+theorem AssociatedTopologicalReduction.isoTransport_segmentPieceEquiv_times
+    {d n n' : ℕ} {source target : MoleculeData} {epsilon : ℝ}
+    {gamma : RawTrajectory d n} {gamma' : RawTrajectory d n'}
+    {e : Fin n ≃ Fin n'} {tau : ℝ≥0}
+    (iso : MoleculeDataIso source target)
+    (h : TrajectoryConjugate gamma gamma' e)
+    (hwf : target.WellFormed)
+    (reduction : AssociatedTopologicalReduction source epsilon gamma tau)
+    (segment : source.incidence.MaximalOvSegment) :
+    (((reduction.isoTransport iso h hwf).segmentPieceEquiv
+        (iso.incidenceIso.cSkeletonEdgeEquiv segment)).1).times =
+      ((reduction.segmentPieceEquiv segment).1).times := by
+  show (((iso.incidenceIso.cSkeletonEdgeEquiv.symm.trans
+      (reduction.segmentPieceEquiv.trans
+        (h.maximalPieceEquiv.trans
+          (maximalPieceHorizonCast
+            (associatedTransportTime_eq_of_bounds iso.bounds_eq tau)))))
+      (iso.incidenceIso.cSkeletonEdgeEquiv segment)).1).times = _
+  simp only [Equiv.trans_apply, maximalPieceHorizonCast_times,
+    TrajectoryConjugate.maximalPieceEquiv_times,
+    Equiv.symm_apply_apply]
+
+/-- The transported segment-piece assignment at a corresponded segment
 carries the source particle through the index equivalence. -/
 theorem AssociatedTopologicalReduction.isoTransport_segmentPieceEquiv_particle
     {d n n' : ℕ} {source target : MoleculeData} {epsilon : ℝ}

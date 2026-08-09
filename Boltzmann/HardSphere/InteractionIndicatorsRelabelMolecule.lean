@@ -1145,6 +1145,150 @@ theorem definition53ComposedUnionTrajectory_congr
   rw [hindex, definition53SameParticleSetsUnionCastEquiv_coe,
     definition53ComposedSubsets_congr molecules molecules' h1 h2]
 
+/-- Transport a fixed interaction context along a pair of molecule-data
+isomorphisms with matching particle sets and labels: both reduction
+witnesses transport, and the composed union trajectory is conjugate
+under the identity-on-labels union cast. -/
+noncomputable def definition57FixedInteractionContext_isoMap
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    {first second first' second' : Definition53OneLayerCMolecule N ell}
+    (iso₁ : MoleculeDataIso first.data first'.data)
+    (hset₁ : first'.particleSet = first.particleSet)
+    (hlabel₁ : ∀ line : first.data.incidence.Line,
+      (first'.lineLabelEquiv (iso₁.incidenceIso.lineEquiv line)).1 =
+        (first.lineLabelEquiv line).1)
+    (iso₂ : MoleculeDataIso second.data second'.data)
+    (hset₂ : second'.particleSet = second.particleSet)
+    (hlabel₂ : ∀ line : second.data.incidence.Line,
+      (second'.lineLabelEquiv (iso₂.incidenceIso.lineEquiv line)).1 =
+        (second.lineLabelEquiv line).1)
+    (z0 : Definition51FullConfiguration d N)
+    (context : Definition57FixedInteractionContext truncated first
+      second z0) :
+    Definition57FixedInteractionContext truncated first' second' z0 :=
+  have hdisjoint : Disjoint first'.particleSet second'.particleSet := by
+    rw [hset₁, hset₂]
+    exact context.particleSets_disjoint
+  { particleSets_disjoint := hdisjoint
+    firstReduction := definition53MoleculeReductionWitness_isoMap iso₁
+      hset₁ hlabel₁ z0 context.firstReduction
+    secondReduction := definition53MoleculeReductionWitness_isoMap iso₂
+      hset₂ hlabel₂ z0 context.secondReduction
+    composedAdmissible :=
+      (definition53ComposedUnionTrajectory_congr
+        (definition57DisjointMoleculePair first second
+          context.particleSets_disjoint)
+        (definition57DisjointMoleculePair first' second' hdisjoint)
+        hset₁ hset₂ z0).admissibleTrajectory_map
+        context.composedAdmissible }
+
+/-- The union coordinate of a first-molecule edge is carried by the
+identity-on-labels union cast onto the isomorphic image edge. -/
+theorem definition53SameParticleSetsUnionIndexEquiv_firstEdgeParticle
+    (molecules molecules' : Definition53DisjointMoleculePair N ell)
+    (h1 : molecules'.first.particleSet = molecules.first.particleSet)
+    (h2 : molecules'.second.particleSet = molecules.second.particleSet)
+    (iso₁ : MoleculeDataIso molecules.first.data molecules'.first.data)
+    (hlabel₁ : ∀ line : molecules.first.data.incidence.Line,
+      (molecules'.first.lineLabelEquiv
+        (iso₁.incidenceIso.lineEquiv line)).1 =
+        (molecules.first.lineLabelEquiv line).1)
+    (edge : molecules.first.data.incidence.Edge) :
+    definition53SameParticleSetsUnionIndexEquiv molecules molecules'
+        h1 h2 (molecules.firstEdgeParticle edge) =
+      molecules'.firstEdgeParticle (iso₁.incidenceIso.edgeEquiv edge) := by
+  show (Fintype.equivFin _)
+      ((definition53SameParticleSetsUnionCastEquiv molecules molecules'
+        h1 h2)
+        ((Fintype.equivFin _).symm
+          ((Fintype.equivFin _) (molecules.firstLabelInUnion
+            (molecules.first.lineLabelEquiv
+              (molecules.first.data.incidence.lineOfEdge edge)))))) = _
+  rw [Equiv.symm_apply_apply]
+  refine congrArg (Fintype.equivFin _) (Subtype.ext ?_)
+  show (molecules.first.lineLabelEquiv
+      (molecules.first.data.incidence.lineOfEdge edge)).1 =
+    (molecules'.first.lineLabelEquiv
+      (molecules'.first.data.incidence.lineOfEdge
+        (iso₁.incidenceIso.edgeEquiv edge))).1
+  rw [iso₁.incidenceIso.lineOfEdge_map edge,
+    hlabel₁ (molecules.first.data.incidence.lineOfEdge edge)]
+
+/-- The union coordinate of a second-molecule edge is carried by the
+identity-on-labels union cast onto the isomorphic image edge. -/
+theorem definition53SameParticleSetsUnionIndexEquiv_secondEdgeParticle
+    (molecules molecules' : Definition53DisjointMoleculePair N ell)
+    (h1 : molecules'.first.particleSet = molecules.first.particleSet)
+    (h2 : molecules'.second.particleSet = molecules.second.particleSet)
+    (iso₂ : MoleculeDataIso molecules.second.data
+      molecules'.second.data)
+    (hlabel₂ : ∀ line : molecules.second.data.incidence.Line,
+      (molecules'.second.lineLabelEquiv
+        (iso₂.incidenceIso.lineEquiv line)).1 =
+        (molecules.second.lineLabelEquiv line).1)
+    (edge : molecules.second.data.incidence.Edge) :
+    definition53SameParticleSetsUnionIndexEquiv molecules molecules'
+        h1 h2 (molecules.secondEdgeParticle edge) =
+      molecules'.secondEdgeParticle
+        (iso₂.incidenceIso.edgeEquiv edge) := by
+  show (Fintype.equivFin _)
+      ((definition53SameParticleSetsUnionCastEquiv molecules molecules'
+        h1 h2)
+        ((Fintype.equivFin _).symm
+          ((Fintype.equivFin _) (molecules.secondLabelInUnion
+            (molecules.second.lineLabelEquiv
+              (molecules.second.data.incidence.lineOfEdge edge)))))) = _
+  rw [Equiv.symm_apply_apply]
+  refine congrArg (Fintype.equivFin _) (Subtype.ext ?_)
+  show (molecules.second.lineLabelEquiv
+      (molecules.second.data.incidence.lineOfEdge edge)).1 =
+    (molecules'.second.lineLabelEquiv
+      (molecules'.second.data.incidence.lineOfEdge
+        (iso₂.incidenceIso.edgeEquiv edge))).1
+  rw [iso₂.incidenceIso.lineOfEdge_map edge,
+    hlabel₂ (molecules.second.data.incidence.lineOfEdge edge)]
+
+/-- The unordered particle pair of two edges is carried by the
+identity-on-labels union cast onto the isomorphic image edges. -/
+theorem definition53SameParticleSetsUnionIndexEquiv_edgeParticlePair
+    (molecules molecules' : Definition53DisjointMoleculePair N ell)
+    (h1 : molecules'.first.particleSet = molecules.first.particleSet)
+    (h2 : molecules'.second.particleSet = molecules.second.particleSet)
+    (iso₁ : MoleculeDataIso molecules.first.data molecules'.first.data)
+    (hlabel₁ : ∀ line : molecules.first.data.incidence.Line,
+      (molecules'.first.lineLabelEquiv
+        (iso₁.incidenceIso.lineEquiv line)).1 =
+        (molecules.first.lineLabelEquiv line).1)
+    (iso₂ : MoleculeDataIso molecules.second.data
+      molecules'.second.data)
+    (hlabel₂ : ∀ line : molecules.second.data.incidence.Line,
+      (molecules'.second.lineLabelEquiv
+        (iso₂.incidenceIso.lineEquiv line)).1 =
+        (molecules.second.lineLabelEquiv line).1)
+    (firstEdge : molecules.first.data.incidence.Edge)
+    (secondEdge : molecules.second.data.incidence.Edge) :
+    distinctLabelPairCongr
+        (definition53SameParticleSetsUnionIndexEquiv molecules
+          molecules' h1 h2)
+        (molecules.edgeParticlePair firstEdge secondEdge) =
+      molecules'.edgeParticlePair
+        (iso₁.incidenceIso.edgeEquiv firstEdge)
+        (iso₂.incidenceIso.edgeEquiv secondEdge) := by
+  apply Subtype.ext
+  rw [distinctLabelPairCongr_coe]
+  show Sym2.map _ (Sym2.mk (molecules.firstEdgeParticle firstEdge)
+      (molecules.secondEdgeParticle secondEdge)) =
+    Sym2.mk (molecules'.firstEdgeParticle
+        (iso₁.incidenceIso.edgeEquiv firstEdge))
+      (molecules'.secondEdgeParticle
+        (iso₂.incidenceIso.edgeEquiv secondEdge))
+  rw [Sym2.map_mk,
+    definition53SameParticleSetsUnionIndexEquiv_firstEdgeParticle
+      molecules molecules' h1 h2 iso₁ hlabel₁ firstEdge,
+    definition53SameParticleSetsUnionIndexEquiv_secondEdgeParticle
+      molecules molecules' h1 h2 iso₂ hlabel₂ secondEdge]
+
 end
 
 end Boltzmann.HardSphere
