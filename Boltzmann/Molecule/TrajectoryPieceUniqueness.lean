@@ -116,6 +116,46 @@ theorem maximalTrajectoryLinearPiece_eq_of_mem {d N : ℕ}
     (Set.subset_union_left.trans hsecondSub)
     (Set.subset_union_right.trans hfirstSub)
 
+/-- Distinct maximal pieces of one particle have disjoint time carriers. -/
+theorem maximalTrajectoryLinearPiece_times_disjoint_of_ne {d N : ℕ}
+    {gamma : RawTrajectory d N} {horizon : ℝ≥0}
+    (first second : MaximalTrajectoryLinearPiece gamma horizon)
+    (hparticle : first.1.particle = second.1.particle)
+    (hne : first ≠ second) :
+    Disjoint first.1.times second.1.times := by
+  rw [Set.disjoint_left]
+  intro t ht1 ht2
+  exact hne
+    (maximalTrajectoryLinearPiece_eq_of_mem first second hparticle ht1 ht2)
+
+/-- Two disjoint order-connected time sets are totally separated: one lies
+entirely below the other. -/
+theorem ordConnected_disjoint_separated {A B : Set ℝ≥0}
+    (hA : A.OrdConnected) (hB : B.OrdConnected) (hdisjoint : Disjoint A B) :
+    (∀ a ∈ A, ∀ b ∈ B, a < b) ∨ (∀ a ∈ A, ∀ b ∈ B, b < a) := by
+  by_contra hboth
+  push Not at hboth
+  obtain ⟨⟨a₁, ha₁, b₁, hb₁, hab₁⟩, a₂, ha₂, b₂, hb₂, hab₂⟩ := hboth
+  rcases le_total a₂ b₁ with h | h
+  · exact Set.disjoint_left.mp hdisjoint
+      (hA.out ha₂ ha₁ ⟨h, hab₁⟩) hb₁
+  · exact Set.disjoint_left.mp hdisjoint ha₂
+      (hB.out hb₁ hb₂ ⟨h, hab₂⟩)
+
+/-- Distinct maximal pieces of one particle are totally time-separated:
+the time order on same-particle pieces is linear. -/
+theorem maximalTrajectoryLinearPiece_separated_of_ne {d N : ℕ}
+    {gamma : RawTrajectory d N} {horizon : ℝ≥0}
+    (first second : MaximalTrajectoryLinearPiece gamma horizon)
+    (hparticle : first.1.particle = second.1.particle)
+    (hne : first ≠ second) :
+    (∀ s ∈ first.1.times, ∀ t ∈ second.1.times, s < t) ∨
+      (∀ s ∈ first.1.times, ∀ t ∈ second.1.times, t < s) :=
+  ordConnected_disjoint_separated
+    first.1.ordConnected second.1.ordConnected
+    (maximalTrajectoryLinearPiece_times_disjoint_of_ne
+      first second hparticle hne)
+
 end
 
 end Boltzmann.Molecule
