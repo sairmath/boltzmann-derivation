@@ -149,6 +149,41 @@ theorem TrajectoryConjugate.admissibleTrajectoryOn_map
     exact (h.collisionAt_iff epsilon time).mp
       (hadmissible.collisionLaw ht hdiscontinuous)
 
+/-- Full-axis admissibility transfers along a trajectory conjugation. -/
+theorem TrajectoryConjugate.admissibleTrajectory_map
+    {d n n' : ℕ} {epsilon : ℝ} {gamma : RawTrajectory d n}
+    {gamma' : RawTrajectory d n'} {e : Fin n ≃ Fin n'}
+    (h : TrajectoryConjugate gamma gamma' e)
+    (hadmissible : AdmissibleTrajectory epsilon gamma) :
+    AdmissibleTrajectory epsilon gamma' where
+  piecewiseAffine particle := by
+    obtain ⟨breakTimes, hdiscrete, hflight⟩ :=
+      hadmissible.piecewiseAffine (e.symm particle)
+    refine ⟨breakTimes, hdiscrete, ?_⟩
+    intro a b hab hdisjoint
+    have hpiece := (h.freeFlight_iff (e.symm particle) _).mp
+      (hflight a b hab hdisjoint)
+    rwa [e.apply_symm_apply] at hpiece
+  positionContinuous particle := by
+    have hcontinuous := hadmissible.positionContinuous (e.symm particle)
+    rw [h.position_eq (e.symm particle), e.apply_symm_apply]
+      at hcontinuous
+    exact hcontinuous
+  velocityLeftContinuous particle time := by
+    have hleft := hadmissible.velocityLeftContinuous
+      (e.symm particle) time
+    unfold VelocityLeftContinuousAt at hleft ⊢
+    rw [h.velocity_eq (e.symm particle), e.apply_symm_apply] at hleft
+    exact hleft
+  discontinuityTimesDiscrete := by
+    rw [← h.velocityDiscontinuityTimes_eq]
+    exact hadmissible.discontinuityTimesDiscrete
+  collisionLaw := by
+    intro time hdiscontinuous
+    rw [← h.velocityDiscontinuityTimes_eq] at hdiscontinuous
+    exact (h.collisionAt_iff epsilon time).mp
+      (hadmissible.collisionLaw hdiscontinuous)
+
 /-- Reindex a maximal-piece carrier along an equality of horizons: only
 the closure clause reads the horizon. -/
 def maximalPieceHorizonCast {d n : ℕ} {gamma : RawTrajectory d n}

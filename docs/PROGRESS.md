@@ -2720,5 +2720,10 @@ and thereby construct
   trajectory of the relabeled pair is conjugate to that of the original
   pair at the pulled-back configuration.  This connects the joined-pair
   interaction context to the trajectory-conjugation transport interface.
-- The blueprint registry has 5,040 declarations and the axiom registry has
-  2,889 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
+- Transported the fixed interaction context across the relabeling:
+  full-axis admissibility transfers along a trajectory conjugation, a
+  molecule-reduction witness transports across the relabeling in both
+  directions, and the context's disjointness, witnesses, and composed
+  admissibility all carry over at the pulled-back configuration.
+- The blueprint registry has 5,044 declarations and the axiom registry has
+  2,893 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
