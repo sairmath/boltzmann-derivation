@@ -2655,5 +2655,12 @@ and thereby construct
   overlap occurrence carriers of conjugate trajectories correspond
   bijectively.  The remaining step of the reduction transport is the
   atom-event correspondence and the reduction structure itself.
-- The blueprint registry has 5,002 declarations and the axiom registry has
-  2,852 declarations.  `lake build Boltzmann` completes in 9,037 jobs.
+- Transported the atom-event correspondence along a molecule-data
+  isomorphism and a trajectory conjugation: event times pull back along
+  the atom equivalence, collision and overlap assignments compose the
+  kind-preserving atom equivalences with the occurrence correspondences,
+  equal layer bounds identify the transport horizons over the same time
+  carrier, and the two time laws transfer definitionally.  The remaining
+  step of the reduction transport is the reduction structure itself.
+- The blueprint registry has 5,008 declarations and the axiom registry has
+  2,858 declarations.  `lake build Boltzmann` completes in 9,038 jobs.

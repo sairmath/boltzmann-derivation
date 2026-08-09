@@ -2953,3 +2953,9 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.TrajectoryConjugate.overlapAtUnorderedPair_iff
 #print axioms Boltzmann.Molecule.TrajectoryConjugate.collisionOccurrenceEquiv
 #print axioms Boltzmann.Molecule.TrajectoryConjugate.overlapOccurrenceEquiv
+#print axioms Boltzmann.Molecule.RawIncidenceIso.collisionAtomEquiv
+#print axioms Boltzmann.Molecule.RawIncidenceIso.overlapAtomEquiv
+#print axioms Boltzmann.Molecule.associatedTransportTime_eq_of_bounds
+#print axioms Boltzmann.Molecule.collisionOccurrenceHorizonCast
+#print axioms Boltzmann.Molecule.overlapOccurrenceHorizonCast
+#print axioms Boltzmann.Molecule.AssociatedAtomEventCorrespondence.isoTransport
