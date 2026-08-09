@@ -2979,3 +2979,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition53PrecollisionRepresentedByMolecule_isoTransport
 #print axioms Boltzmann.HardSphere.definition53MoleculeReductionWitness_isoMap
 #print axioms Boltzmann.HardSphere.definition53TruncatedMoleculeEvent_isoMap
+#print axioms Boltzmann.HardSphere.Definition57ExactEquation510ClusterMoleculeDocking.cluster_event_iff
+#print axioms Boltzmann.HardSphere.Definition57ExactEquation510PermutedAmbientCoherenceBoundary.of_docking
