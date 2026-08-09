@@ -25,8 +25,9 @@ noncomputable section
 
 /-- The bottom-end transport law along a complete deletion: the certified
 bottom end of a transported line is the chain image of the certified bottom
-end of the line.  Discharging this law needs the one-step end analysis of
-the merge surgery and remains open. -/
+end of the line.  This law is proved for every complete deletion by
+`definition57AllODeletionBottomEndTransport_proved`; it remains a named
+interface so that consumers state exactly which transport they use. -/
 def Definition57AllODeletionBottomEndTransport
     {source target : MoleculeData} (deletion : AllODeletion source target)
     (hsource : source.WellFormed) (htarget : target.WellFormed) : Prop :=
