@@ -590,16 +590,23 @@ noncomputable def definition53MoleculeReductionWitness_relabel
     (w : Definition53MoleculeReductionWitness truncated
       (definition53RelabelOneLayerCMolecule sigma M) z0) :
     Definition53MoleculeReductionWitness truncated M
-      (fun label => z0 (sigma label)) := by
-  have htraj := definition53MoleculePartialTrajectory_relabel
-    hcovariant sigma M z0
-  obtain ⟨red, plines, noune⟩ := w
-  generalize hg : definition53MoleculePartialTrajectory truncated
-    (definition53RelabelOneLayerCMolecule sigma M) z0 = gammaVar
-    at red noune
-  rw [hg] at htraj
-  subst htraj
-  exact ⟨red, plines, noune⟩
+      (fun label => z0 (sigma label)) where
+  reduction := w.reduction.trajectoryCast
+    (definition53MoleculePartialTrajectory_relabel hcovariant sigma M z0)
+  particleLines edge := by
+    rw [AssociatedTopologicalReduction.trajectoryCast_segmentPieceEquiv_particle]
+    exact w.particleLines edge
+  noUnexpectedPrecollisions time pair hIcc hpre := by
+    rw [← definition53MoleculePartialTrajectory_relabel hcovariant sigma
+      M z0] at hpre
+    obtain ⟨atom, firstSegment, secondSegment, hfirst, hsecond, htime,
+      hpair⟩ := w.noUnexpectedPrecollisions time pair hIcc hpre
+    refine ⟨atom, firstSegment, secondSegment, hfirst, hsecond, ?_, ?_⟩
+    · rw [AssociatedTopologicalReduction.trajectoryCast_events_eventTime]
+      exact htime
+    · rw [AssociatedTopologicalReduction.trajectoryCast_segmentPieceEquiv_particle,
+        AssociatedTopologicalReduction.trajectoryCast_segmentPieceEquiv_particle]
+      exact hpair
 
 /-- Transport a molecule-reduction witness onto the relabeled molecule:
 the inverse direction of the relabel transport. -/
@@ -614,15 +621,24 @@ noncomputable def definition53MoleculeReductionWitness_relabelInv
     (w : Definition53MoleculeReductionWitness truncated M
       (fun label => z0 (sigma label))) :
     Definition53MoleculeReductionWitness truncated
-      (definition53RelabelOneLayerCMolecule sigma M) z0 := by
-  have htraj := definition53MoleculePartialTrajectory_relabel
-    hcovariant sigma M z0
-  obtain ⟨red, plines, noune⟩ := w
-  generalize hg : definition53MoleculePartialTrajectory truncated M
-    (fun label => z0 (sigma label)) = gammaVar at red noune
-  rw [hg] at htraj
-  subst htraj
-  exact ⟨red, plines, noune⟩
+      (definition53RelabelOneLayerCMolecule sigma M) z0 where
+  reduction := w.reduction.trajectoryCast
+    (definition53MoleculePartialTrajectory_relabel hcovariant sigma
+      M z0).symm
+  particleLines edge := by
+    rw [AssociatedTopologicalReduction.trajectoryCast_segmentPieceEquiv_particle]
+    exact w.particleLines edge
+  noUnexpectedPrecollisions time pair hIcc hpre := by
+    rw [definition53MoleculePartialTrajectory_relabel hcovariant sigma
+      M z0] at hpre
+    obtain ⟨atom, firstSegment, secondSegment, hfirst, hsecond, htime,
+      hpair⟩ := w.noUnexpectedPrecollisions time pair hIcc hpre
+    refine ⟨atom, firstSegment, secondSegment, hfirst, hsecond, ?_, ?_⟩
+    · rw [AssociatedTopologicalReduction.trajectoryCast_events_eventTime]
+      exact htime
+    · rw [AssociatedTopologicalReduction.trajectoryCast_segmentPieceEquiv_particle,
+        AssociatedTopologicalReduction.trajectoryCast_segmentPieceEquiv_particle]
+      exact hpair
 
 /-- Transport a fixed interaction context across the relabeling: the
 disjointness pulls back along the injective image, both reduction
@@ -654,6 +670,52 @@ noncomputable def definition57FixedInteractionContext_relabel
       ((definition53ComposedUnionTrajectory_relabel hcovariant sigma
         (definition57DisjointMoleculePair first second hdisjoint)
         z0).symm).admissibleTrajectory_map context.composedAdmissible }
+
+/-- The transported context represents each first-molecule edge on the
+same time carrier. -/
+theorem definition57FixedInteractionContext_relabel_firstEdgePiece_times
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (first second : Definition53OneLayerCMolecule N ell)
+    (z0 : Definition51FullConfiguration d N)
+    (context : Definition57FixedInteractionContext truncated
+      (definition53RelabelOneLayerCMolecule sigma first)
+      (definition53RelabelOneLayerCMolecule sigma second) z0)
+    (edge : first.data.incidence.Edge) :
+    ((definition57FixedInteractionContext_relabel hcovariant sigma first
+        second z0
+        context).toDefinition53InteractionContext.firstEdgePiece
+      edge).times =
+      (context.toDefinition53InteractionContext.firstEdgePiece
+        edge).times :=
+  AssociatedTopologicalReduction.trajectoryCast_segmentPieceEquiv_times
+    _ _ _
+
+/-- The transported context represents each second-molecule edge on the
+same time carrier. -/
+theorem definition57FixedInteractionContext_relabel_secondEdgePiece_times
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (first second : Definition53OneLayerCMolecule N ell)
+    (z0 : Definition51FullConfiguration d N)
+    (context : Definition57FixedInteractionContext truncated
+      (definition53RelabelOneLayerCMolecule sigma first)
+      (definition53RelabelOneLayerCMolecule sigma second) z0)
+    (edge : second.data.incidence.Edge) :
+    ((definition57FixedInteractionContext_relabel hcovariant sigma first
+        second z0
+        context).toDefinition53InteractionContext.secondEdgePiece
+      edge).times =
+      (context.toDefinition53InteractionContext.secondEdgePiece
+        edge).times :=
+  AssociatedTopologicalReduction.trajectoryCast_segmentPieceEquiv_times
+    _ _ _
 
 end
 

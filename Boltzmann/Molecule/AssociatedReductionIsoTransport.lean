@@ -149,6 +149,58 @@ theorem TrajectoryConjugate.admissibleTrajectoryOn_map
     exact (h.collisionAt_iff epsilon time).mp
       (hadmissible.collisionLaw ht hdiscontinuous)
 
+/-- Rewrite the trajectory argument of an associated topological
+reduction along an equality of trajectories. -/
+def AssociatedTopologicalReduction.trajectoryCast
+    {d : ℕ} {data : MoleculeData} {epsilon : ℝ}
+    {gamma gamma' : RawTrajectory d data.incidence.lineCount}
+    {tau : ℝ≥0} (h : gamma = gamma')
+    (reduction : AssociatedTopologicalReduction data epsilon gamma tau) :
+    AssociatedTopologicalReduction data epsilon gamma' tau :=
+  h ▸ reduction
+
+/-- The trajectory cast preserves the time carrier of every represented
+piece. -/
+@[simp]
+theorem AssociatedTopologicalReduction.trajectoryCast_segmentPieceEquiv_times
+    {d : ℕ} {data : MoleculeData} {epsilon : ℝ}
+    {gamma gamma' : RawTrajectory d data.incidence.lineCount}
+    {tau : ℝ≥0} (h : gamma = gamma')
+    (reduction : AssociatedTopologicalReduction data epsilon gamma tau)
+    (segment : data.incidence.MaximalOvSegment) :
+    (((reduction.trajectoryCast h).segmentPieceEquiv segment).1).times =
+      ((reduction.segmentPieceEquiv segment).1).times := by
+  subst h
+  rfl
+
+/-- The trajectory cast preserves the particle of every represented
+piece. -/
+@[simp]
+theorem AssociatedTopologicalReduction.trajectoryCast_segmentPieceEquiv_particle
+    {d : ℕ} {data : MoleculeData} {epsilon : ℝ}
+    {gamma gamma' : RawTrajectory d data.incidence.lineCount}
+    {tau : ℝ≥0} (h : gamma = gamma')
+    (reduction : AssociatedTopologicalReduction data epsilon gamma tau)
+    (segment : data.incidence.MaximalOvSegment) :
+    (((reduction.trajectoryCast h).segmentPieceEquiv
+        segment).1).particle =
+      ((reduction.segmentPieceEquiv segment).1).particle := by
+  subst h
+  rfl
+
+/-- The trajectory cast preserves every event time. -/
+@[simp]
+theorem AssociatedTopologicalReduction.trajectoryCast_events_eventTime
+    {d : ℕ} {data : MoleculeData} {epsilon : ℝ}
+    {gamma gamma' : RawTrajectory d data.incidence.lineCount}
+    {tau : ℝ≥0} (h : gamma = gamma')
+    (reduction : AssociatedTopologicalReduction data epsilon gamma tau)
+    (atom : data.incidence.Atom) :
+    (reduction.trajectoryCast h).events.eventTime atom =
+      reduction.events.eventTime atom := by
+  subst h
+  rfl
+
 /-- Full-axis admissibility transfers along a trajectory conjugation. -/
 theorem TrajectoryConjugate.admissibleTrajectory_map
     {d n n' : ℕ} {epsilon : ℝ} {gamma : RawTrajectory d n}
