@@ -2934,3 +2934,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition53MoleculePartialTrajectory_eq_partialTrajectory
 #print axioms Boltzmann.HardSphere.definition53MoleculePartialTrajectory_relabel
 #print axioms Boltzmann.HardSphere.definition53TruncatedMoleculeEvent_relabel
+#print axioms Boltzmann.HardSphere.definition53MoleculePartialTrajectory_isoConjugate
