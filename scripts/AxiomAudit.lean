@@ -2866,3 +2866,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition55Canonical_componentRestriction
 #print axioms Boltzmann.HardSphere.definition55Canonical_componentLineLabel
 #print axioms Boltzmann.HardSphere.definition510Equation529Canonical_equation515_ofPermuted
+#print axioms Boltzmann.HardSphere.definition510CreationTrace_labelBounds
+#print axioms Boltzmann.HardSphere.definition510CreationTrace_labelInjective
+#print axioms Boltzmann.HardSphere.definition510CreationTrace_carrierBoundary
+#print axioms Boltzmann.HardSphere.definition510CreationTrace_isReconstructible
+#print axioms Boltzmann.HardSphere.definition510CreationTrace_reconstructionData_eq
