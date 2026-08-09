@@ -3010,3 +3010,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition53TruncatedOverlap_relabel_iff
 #print axioms Boltzmann.HardSphere.definition53EdgeNoninteraction_relabel_iff
 #print axioms Boltzmann.HardSphere.definition53EdgeInteraction_relabel_iff
+#print axioms Boltzmann.HardSphere.definition53SameParticleSetsUnionCastEquiv
+#print axioms Boltzmann.HardSphere.definition53SameParticleSetsUnionCastEquiv_coe
+#print axioms Boltzmann.HardSphere.definition53ComposedSubsets_congr
+#print axioms Boltzmann.HardSphere.definition53SameParticleSetsUnionIndexEquiv
+#print axioms Boltzmann.HardSphere.definition53ComposedUnionTrajectory_congr

@@ -2744,5 +2744,10 @@ and thereby construct
   value, the truncated overlap, the noninteraction relation, and
   Remark 5.4's interaction relation all transfer between the
   transported and the original interaction contexts.
-- The blueprint registry has 5,060 declarations and the axiom registry has
-  2,909 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
+- Proved that the composed union trajectory reads a disjoint pair only
+  through its particle sets: pairs with the same particle sets have the
+  same two-block family and conjugate composed trajectories under the
+  identity-on-labels union cast.  This is the isomorphism-side
+  conjugation for the joined-pair interaction context.
+- The blueprint registry has 5,065 declarations and the axiom registry has
+  2,914 declarations.  `lake build Boltzmann` completes in 9,042 jobs.

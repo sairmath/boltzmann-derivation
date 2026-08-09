@@ -1044,6 +1044,107 @@ theorem definition53EdgeInteraction_relabel_iff
     (definition53EdgeNoninteraction_relabel_iff hequivariant hcovariant
       sigma first second z0 context firstEdge secondEdge)
 
+/-- Two disjoint pairs with the same particle sets have the same union
+carrier; the subset labels correspond by the identity on values. -/
+def definition53SameParticleSetsUnionCastEquiv
+    (molecules molecules' : Definition53DisjointMoleculePair N ell)
+    (h1 : molecules'.first.particleSet = molecules.first.particleSet)
+    (h2 : molecules'.second.particleSet = molecules.second.particleSet) :
+    Definition51SubsetLabel molecules.unionParticleSet ≃
+      Definition51SubsetLabel molecules'.unionParticleSet :=
+  Equiv.subtypeEquivRight (fun label => by
+    show label ∈ molecules.first.particleSet ∪
+        molecules.second.particleSet ↔
+      label ∈ molecules'.first.particleSet ∪
+        molecules'.second.particleSet
+    rw [h1, h2])
+
+/-- The union-label cast is the identity on the underlying labels. -/
+@[simp]
+theorem definition53SameParticleSetsUnionCastEquiv_coe
+    (molecules molecules' : Definition53DisjointMoleculePair N ell)
+    (h1 : molecules'.first.particleSet = molecules.first.particleSet)
+    (h2 : molecules'.second.particleSet = molecules.second.particleSet)
+    (label : Definition51SubsetLabel molecules.unionParticleSet) :
+    (definition53SameParticleSetsUnionCastEquiv molecules molecules'
+        h1 h2 label).1 = label.1 :=
+  rfl
+
+/-- Two disjoint pairs with the same particle sets have the same
+two-block family. -/
+theorem definition53ComposedSubsets_congr
+    (molecules molecules' : Definition53DisjointMoleculePair N ell)
+    (h1 : molecules'.first.particleSet = molecules.first.particleSet)
+    (h2 : molecules'.second.particleSet = molecules.second.particleSet) :
+    molecules'.composedSubsets = molecules.composedSubsets := by
+  apply Definition51DisjointParticleSubsets.ext_subset
+  intro j
+  show (if j = 0 then molecules'.first.particleSet
+      else molecules'.second.particleSet) =
+    molecules.composedSubsets.subset j
+  rw [h1, h2]
+  rfl
+
+/-- The union-coordinate conjugation of two disjoint pairs with the same
+particle sets. -/
+noncomputable def definition53SameParticleSetsUnionIndexEquiv
+    (molecules molecules' : Definition53DisjointMoleculePair N ell)
+    (h1 : molecules'.first.particleSet = molecules.first.particleSet)
+    (h2 : molecules'.second.particleSet = molecules.second.particleSet) :
+    Fin (Fintype.card
+        (Definition51SubsetLabel molecules.unionParticleSet)) ≃
+      Fin (Fintype.card
+        (Definition51SubsetLabel molecules'.unionParticleSet)) :=
+  (Fintype.equivFin _).symm.trans
+    ((definition53SameParticleSetsUnionCastEquiv molecules molecules'
+      h1 h2).trans (Fintype.equivFin _))
+
+/-- The composed union trajectories of two disjoint pairs with the same
+particle sets are conjugate under the union-coordinate cast: the
+composed flow reads the pair only through its particle sets. -/
+theorem definition53ComposedUnionTrajectory_congr
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (molecules molecules' : Definition53DisjointMoleculePair N ell)
+    (h1 : molecules'.first.particleSet = molecules.first.particleSet)
+    (h2 : molecules'.second.particleSet = molecules.second.particleSet)
+    (z0 : Definition51FullConfiguration d N) :
+    TrajectoryConjugate
+      (definition53ComposedUnionTrajectory truncated molecules z0)
+      (definition53ComposedUnionTrajectory truncated molecules' z0)
+      (definition53SameParticleSetsUnionIndexEquiv molecules molecules'
+        h1 h2) := by
+  intro t index
+  have hindex : (Fintype.equivFin (Definition51SubsetLabel
+      molecules'.unionParticleSet)).symm
+      (definition53SameParticleSetsUnionIndexEquiv molecules molecules'
+        h1 h2 index) =
+      definition53SameParticleSetsUnionCastEquiv molecules molecules'
+        h1 h2
+        ((Fintype.equivFin (Definition51SubsetLabel
+          molecules.unionParticleSet)).symm index) := by
+    show (Fintype.equivFin (Definition51SubsetLabel
+        molecules'.unionParticleSet)).symm
+      ((Fintype.equivFin (Definition51SubsetLabel
+        molecules'.unionParticleSet))
+        (definition53SameParticleSetsUnionCastEquiv molecules molecules'
+          h1 h2
+          ((Fintype.equivFin (Definition51SubsetLabel
+            molecules.unionParticleSet)).symm index))) = _
+    rw [Equiv.symm_apply_apply]
+  show definition51AmbientComposedPartialFlowMap truncated.partialDynamics
+      molecules.composedSubsets t z0
+      ((Fintype.equivFin (Definition51SubsetLabel
+        molecules.unionParticleSet)).symm index).1 =
+    definition51AmbientComposedPartialFlowMap truncated.partialDynamics
+      molecules'.composedSubsets t z0
+      ((Fintype.equivFin (Definition51SubsetLabel
+        molecules'.unionParticleSet)).symm
+        (definition53SameParticleSetsUnionIndexEquiv molecules
+          molecules' h1 h2 index)).1
+  rw [hindex, definition53SameParticleSetsUnionCastEquiv_coe,
+    definition53ComposedSubsets_congr molecules molecules' h1 h2]
+
 end
 
 end Boltzmann.HardSphere
