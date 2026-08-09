@@ -60,7 +60,15 @@ theorem definition55Canonical_overlapParticleSets_disjoint
 
 /-- The canonical equation-(5.27) interaction boundary: everything is
 canonical except admissibility of the composed union trajectory, which
-remains the single named input. -/
+remains the single named input.
+
+The admissibility premise is genuinely stronger than the blockwise
+admissibility carried by the partial-dynamics certificates: every
+per-particle clause and the collision law transfer blockwise, but
+discreteness of the union of the two blocks' velocity-discontinuity sets
+does not follow from discreteness of each block — an accumulation point
+of one block may lie in the other.  On regular dynamics with finitely
+many collisions the premise follows; that derivation is staged work. -/
 def definition510Equation527CanonicalInteractionBoundary
     (truncated : Definition53TruncatedPartialDynamicsRealization
       d N epsilon tau Lambda Gamma rule)
