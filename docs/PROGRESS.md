@@ -2534,5 +2534,13 @@ and thereby construct
   event from the same side are equal, because both carriers accumulate
   at the event on that side and order-connectedness forces a shared
   time.
-- The blueprint registry has 4,938 declarations and the axiom registry has
-  2,788 declarations.  `lake build Boltzmann` completes in 9,030 jobs.
+- Proved uniqueness of the collision boundary times of a linear piece:
+  no participating collision occurs at a time whose neighborhood the
+  carrier fills, because the velocity is locally the piece's constant,
+  so a piece approaches at most one participating collision time from
+  below and at most one from above.  The event time of the atom bounding
+  an edge is therefore determined by the piece assigned to the edge,
+  closing the event-time comparison across reduction witnesses once the
+  pieces themselves are matched.
+- The blueprint registry has 4,941 declarations and the axiom registry has
+  2,791 declarations.  `lake build Boltzmann` completes in 9,030 jobs.

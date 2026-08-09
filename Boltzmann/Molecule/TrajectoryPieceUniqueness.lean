@@ -269,6 +269,102 @@ theorem maximalTrajectoryLinearPiece_eq_of_approaches_top {d N : ℕ}
   exact maximalTrajectoryLinearPiece_eq_of_mem
     first second hparticle humem1 hu2
 
+/-- A time whose neighborhood filter contains the carrier admits no
+participating collision: the velocity is locally the piece's constant. -/
+theorem TrajectoryLinearPiece.not_participates_of_times_mem_nhds
+    {d N : ℕ} {gamma : RawTrajectory d N} {horizon : ℝ≥0} {epsilon : ℝ}
+    (piece : TrajectoryLinearPiece gamma horizon) {t : ℝ≥0}
+    (hnhds : piece.times ∈ nhds t) :
+    ¬ ParticleParticipatesInCollisionAt epsilon gamma t piece.particle := by
+  rintro ⟨other, omega, hpair⟩
+  obtain ⟨x₀, v, hpos, hvel⟩ := piece.freeFlight
+  have hevent : (fun _ : ℝ≥0 => v) =ᶠ[nhds t]
+      trajectoryVelocity gamma piece.particle :=
+    Filter.eventuallyEq_of_mem hnhds (fun u hu => (hvel hu).symm)
+  exact hpair.discontinuities.first (continuousAt_const.congr hevent)
+
+/-- The participating collision time approached from below by one piece is
+unique: strictly between two such times the carrier would fill a
+neighborhood of the smaller one. -/
+theorem TrajectoryLinearPiece.collisionTime_unique_of_approaches_bottom
+    {d N : ℕ} {gamma : RawTrajectory d N} {horizon : ℝ≥0} {epsilon : ℝ}
+    (piece : TrajectoryLinearPiece gamma horizon) {t t' : ℝ≥0}
+    (ht : piece.ApproachesTimeFromSide .bottom t)
+    (ht' : piece.ApproachesTimeFromSide .bottom t')
+    (hcollision : ParticleParticipatesInCollisionAt epsilon gamma t
+      piece.particle)
+    (hcollision' : ParticleParticipatesInCollisionAt epsilon gamma t'
+      piece.particle) :
+    t = t' := by
+  have aux : ∀ {a b : ℝ≥0},
+      piece.ApproachesTimeFromSide .bottom a →
+      piece.ApproachesTimeFromSide .bottom b →
+      ParticleParticipatesInCollisionAt epsilon gamma a piece.particle →
+      a < b → False := by
+    intro a b ha hb hcol hab
+    have hbpos : (0 : ℝ≥0) < b := zero_le.trans_lt hab
+    rcases hb with hbc | ⟨hb0, -⟩
+    · obtain ⟨s, hsIoi, hsmem, -⟩ :=
+        mem_closure_iff.mp hbc (Set.Ioi a) isOpen_Ioi hab
+      rcases ha with hac | ⟨ha0, hamem⟩
+      · have hS : (piece.times ∩ Set.Iio a).Nonempty := by
+          rcases (piece.times ∩ Set.Iio a).eq_empty_or_nonempty with
+            hempty | hsome
+          · rw [hempty, closure_empty] at hac
+            exact absurd hac (Set.notMem_empty _)
+          · exact hsome
+        obtain ⟨s₀, hs₀mem, hs₀lt⟩ := hS
+        have hnhds : piece.times ∈ nhds a :=
+          Filter.mem_of_superset (Ioo_mem_nhds hs₀lt hsIoi)
+            (fun u hu => piece.ordConnected.out hs₀mem hsmem
+              ⟨le_of_lt hu.1, le_of_lt hu.2⟩)
+        exact piece.not_participates_of_times_mem_nhds hnhds hcol
+      · subst ha0
+        have hnhds : piece.times ∈ nhds (0 : ℝ≥0) :=
+          Filter.mem_of_superset (isOpen_Iio.mem_nhds hsIoi)
+            (fun u hu => piece.ordConnected.out hamem hsmem
+              ⟨zero_le, le_of_lt hu⟩)
+        exact piece.not_participates_of_times_mem_nhds hnhds hcol
+    · exact absurd hb0 hbpos.ne'
+  rcases lt_trichotomy t t' with h | h | h
+  · exact (aux ht ht' hcollision h).elim
+  · exact h
+  · exact (aux ht' ht hcollision' h).elim
+
+/-- The participating collision time approached from above by one piece is
+unique: strictly between two such times the carrier would fill a
+neighborhood of the larger one. -/
+theorem TrajectoryLinearPiece.collisionTime_unique_of_approaches_top
+    {d N : ℕ} {gamma : RawTrajectory d N} {horizon : ℝ≥0} {epsilon : ℝ}
+    (piece : TrajectoryLinearPiece gamma horizon) {t t' : ℝ≥0}
+    (ht : piece.ApproachesTimeFromSide .top t)
+    (ht' : piece.ApproachesTimeFromSide .top t')
+    (hcollision : ParticleParticipatesInCollisionAt epsilon gamma t
+      piece.particle)
+    (hcollision' : ParticleParticipatesInCollisionAt epsilon gamma t'
+      piece.particle) :
+    t = t' := by
+  have aux : ∀ {a b : ℝ≥0},
+      piece.ApproachesTimeFromSide .top a →
+      piece.ApproachesTimeFromSide .top b →
+      ParticleParticipatesInCollisionAt epsilon gamma b piece.particle →
+      a < b → False := by
+    intro a b ha hb hcol hab
+    have hac : a ∈ closure (piece.times ∩ Set.Ioi a) := ha
+    obtain ⟨s, hsIio, hsmem, hsIoi⟩ :=
+      mem_closure_iff.mp hac (Set.Iio b) isOpen_Iio hab
+    obtain ⟨s₁, hs₁mem, hs₁gt⟩ :=
+      TrajectoryLinearPiece.exists_lt_of_approaches_top hb
+    have hnhds : piece.times ∈ nhds b :=
+      Filter.mem_of_superset (Ioo_mem_nhds hsIio hs₁gt)
+        (fun u hu => piece.ordConnected.out hsmem hs₁mem
+          ⟨le_of_lt hu.1, le_of_lt hu.2⟩)
+    exact piece.not_participates_of_times_mem_nhds hnhds hcol
+  rcases lt_trichotomy t t' with h | h | h
+  · exact (aux ht ht' hcollision' h).elim
+  · exact h
+  · exact (aux ht' ht hcollision h).elim
+
 end
 
 end Boltzmann.Molecule

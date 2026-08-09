@@ -2889,3 +2889,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.maximalTrajectoryLinearPiece_forall_lt_of_approaches
 #print axioms Boltzmann.Molecule.maximalTrajectoryLinearPiece_eq_of_approaches_bottom
 #print axioms Boltzmann.Molecule.maximalTrajectoryLinearPiece_eq_of_approaches_top
+#print axioms Boltzmann.Molecule.TrajectoryLinearPiece.not_participates_of_times_mem_nhds
+#print axioms Boltzmann.Molecule.TrajectoryLinearPiece.collisionTime_unique_of_approaches_bottom
+#print axioms Boltzmann.Molecule.TrajectoryLinearPiece.collisionTime_unique_of_approaches_top
