@@ -283,6 +283,61 @@ def AssociatedTopologicalReduction.isoTransport
     rw [hwindow]
     exact hsource
 
+/-- Sided incidence of a maximal ov-segment transfers along a
+raw-incidence isomorphism. -/
+theorem RawIncidenceIso.incidentAtOnSide_map {M M' : RawIncidence}
+    (iso : RawIncidenceIso M M') {segment : M.MaximalOvSegment}
+    {atom : M.Atom} {side : Side}
+    (h : segment.IncidentAtOnSide atom side) :
+    (iso.cSkeletonEdgeEquiv segment).IncidentAtOnSide
+      (iso.atomEquiv atom) side := by
+  obtain ⟨edge, hmem, hedge⟩ := h
+  exact ⟨iso.edgeEquiv edge,
+    (iso.mem_cSkeletonEdgeEquiv_iff _ _).mpr hmem,
+    (iso.edgeAtAtomOnSide_iff _ _ _).mpr hedge⟩
+
+/-- The transported event time of a corresponded atom is the source event
+time. -/
+theorem AssociatedTopologicalReduction.isoTransport_eventTime
+    {d n n' : ℕ} {source target : MoleculeData} {epsilon : ℝ}
+    {gamma : RawTrajectory d n} {gamma' : RawTrajectory d n'}
+    {e : Fin n ≃ Fin n'} {tau : ℝ≥0}
+    (iso : MoleculeDataIso source target)
+    (h : TrajectoryConjugate gamma gamma' e)
+    (hwf : target.WellFormed)
+    (reduction : AssociatedTopologicalReduction source epsilon gamma tau)
+    (atom : source.incidence.Atom) :
+    (reduction.isoTransport iso h hwf).events.eventTime
+        (iso.incidenceIso.atomEquiv atom) =
+      reduction.events.eventTime atom := by
+  show reduction.events.eventTime
+    (iso.incidenceIso.atomEquiv.symm (iso.incidenceIso.atomEquiv atom)) = _
+  rw [Equiv.symm_apply_apply]
+
+/-- The transported segment-piece assignment at a corresponded segment
+carries the source particle through the index equivalence. -/
+theorem AssociatedTopologicalReduction.isoTransport_segmentPieceEquiv_particle
+    {d n n' : ℕ} {source target : MoleculeData} {epsilon : ℝ}
+    {gamma : RawTrajectory d n} {gamma' : RawTrajectory d n'}
+    {e : Fin n ≃ Fin n'} {tau : ℝ≥0}
+    (iso : MoleculeDataIso source target)
+    (h : TrajectoryConjugate gamma gamma' e)
+    (hwf : target.WellFormed)
+    (reduction : AssociatedTopologicalReduction source epsilon gamma tau)
+    (segment : source.incidence.MaximalOvSegment) :
+    ((reduction.isoTransport iso h hwf).segmentPieceEquiv
+        (iso.incidenceIso.cSkeletonEdgeEquiv segment)).1.particle =
+      e ((reduction.segmentPieceEquiv segment).1.particle) := by
+  show ((iso.incidenceIso.cSkeletonEdgeEquiv.symm.trans
+      (reduction.segmentPieceEquiv.trans
+        (h.maximalPieceEquiv.trans
+          (maximalPieceHorizonCast
+            (associatedTransportTime_eq_of_bounds iso.bounds_eq tau)))))
+      (iso.incidenceIso.cSkeletonEdgeEquiv segment)).1.particle = _
+  simp only [Equiv.trans_apply, maximalPieceHorizonCast_particle,
+    TrajectoryConjugate.maximalPieceEquiv_particle,
+    Equiv.symm_apply_apply]
+
 end
 
 end Boltzmann.Molecule

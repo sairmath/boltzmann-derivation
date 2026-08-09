@@ -2688,5 +2688,15 @@ and thereby construct
   the segment equivalence is compatible with the maximal segment of an
   edge and line ownership commutes with the isomorphism.  The remaining
   witness clause is the no-unexpected-precollisions transport.
-- The blueprint registry has 5,019 declarations and the axiom registry has
-  2,869 declarations.  `lake build Boltzmann` completes in 9,039 jobs.
+- Completed the truncated-event transport along a molecule isomorphism:
+  non-diagonal unordered pairs correspond along an equivalence, the
+  unordered-pair pre-collision clause transfers along the trajectory
+  conjugation, sided segment incidence and event times and segment-piece
+  particles push forward through the isomorphism correspondences, and a
+  represented pre-collision therefore pushes forward clause by clause.
+  The witness packaging transports the reduction, the particle-line
+  matching, and Footnote 7's prohibition of unrepresented
+  pre-collisions, so the truncated molecule event itself transfers to an
+  isomorphic molecule with matching particle set and labels.
+- The blueprint registry has 5,028 declarations and the axiom registry has
+  2,878 declarations.  `lake build Boltzmann` completes in 9,039 jobs.

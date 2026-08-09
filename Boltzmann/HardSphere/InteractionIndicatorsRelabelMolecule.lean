@@ -276,6 +276,97 @@ theorem definition53ReductionMatchesParticleLines_isoTransport
           (iso.incidenceIso.edgeEquiv.symm edge₂))))) = _
   rw [Equiv.symm_apply_apply]
 
+/-- A represented pre-collision transfers to the transported reduction:
+the collision atom, the incident segments, the event time, and the
+unordered particle pair all correspond along the isomorphism. -/
+theorem definition53PrecollisionRepresentedByMolecule_isoTransport
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    {first second : Definition53OneLayerCMolecule N ell}
+    (iso : MoleculeDataIso first.data second.data)
+    (hset : second.particleSet = first.particleSet)
+    (hlabel : ∀ line : first.data.incidence.Line,
+      (second.lineLabelEquiv (iso.incidenceIso.lineEquiv line)).1 =
+        (first.lineLabelEquiv line).1)
+    (z0 : Definition51FullConfiguration d N)
+    {reduction : AssociatedTopologicalReduction first.data epsilon
+      (definition53MoleculePartialTrajectory truncated first z0) tau}
+    {time : ℝ≥0}
+    {pair : DistinctParticlePair first.data.incidence.lineCount}
+    (hrep : Definition53PrecollisionRepresentedByMolecule first reduction
+      time pair) :
+    Definition53PrecollisionRepresentedByMolecule second
+      (reduction.isoTransport iso
+        (definition53MoleculePartialTrajectory_trajectoryConjugate
+          iso hset hlabel z0)
+        second.wellFormed) time
+      (distinctLabelPairCongr iso.incidenceIso.lineIndexEquiv pair) := by
+  obtain ⟨atom, firstSegment, secondSegment, hfirst, hsecond, htime,
+    hpair⟩ := hrep
+  refine ⟨iso.incidenceIso.collisionAtomEquiv atom,
+    iso.incidenceIso.cSkeletonEdgeEquiv firstSegment,
+    iso.incidenceIso.cSkeletonEdgeEquiv secondSegment,
+    iso.incidenceIso.incidentAtOnSide_map hfirst,
+    iso.incidenceIso.incidentAtOnSide_map hsecond, ?_, ?_⟩
+  · exact (AssociatedTopologicalReduction.isoTransport_eventTime iso _
+      second.wellFormed reduction atom.1).trans htime
+  · rw [distinctLabelPairCongr_coe, hpair, Sym2.map_mk,
+      AssociatedTopologicalReduction.isoTransport_segmentPieceEquiv_particle,
+      AssociatedTopologicalReduction.isoTransport_segmentPieceEquiv_particle]
+
+/-- Assemble a molecule-reduction witness for the isomorphic molecule:
+the reduction, the particle-line matching, and the prohibition of
+unrepresented pre-collisions all transport along the isomorphism. -/
+noncomputable def definition53MoleculeReductionWitness_isoMap
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    {first second : Definition53OneLayerCMolecule N ell}
+    (iso : MoleculeDataIso first.data second.data)
+    (hset : second.particleSet = first.particleSet)
+    (hlabel : ∀ line : first.data.incidence.Line,
+      (second.lineLabelEquiv (iso.incidenceIso.lineEquiv line)).1 =
+        (first.lineLabelEquiv line).1)
+    (z0 : Definition51FullConfiguration d N)
+    (w : Definition53MoleculeReductionWitness truncated first z0) :
+    Definition53MoleculeReductionWitness truncated second z0 where
+  reduction := w.reduction.isoTransport iso
+    (definition53MoleculePartialTrajectory_trajectoryConjugate
+      iso hset hlabel z0)
+    second.wellFormed
+  particleLines := definition53ReductionMatchesParticleLines_isoTransport
+    iso hset hlabel z0 w.particleLines
+  noUnexpectedPrecollisions := by
+    intro time pair' hIcc hpre'
+    have hconj := definition53MoleculePartialTrajectory_trajectoryConjugate
+      (truncated := truncated) iso hset hlabel z0
+    have hpre : ParticlePairPrecollisionalAt epsilon
+        (definition53MoleculePartialTrajectory truncated first z0) time
+        ((distinctLabelPairCongr
+          iso.incidenceIso.lineIndexEquiv).symm pair') := by
+      rw [hconj.particlePairPrecollisionalAt_iff epsilon time,
+        Equiv.apply_symm_apply]
+      exact hpre'
+    have hpush := definition53PrecollisionRepresentedByMolecule_isoTransport
+      iso hset hlabel z0
+      (w.noUnexpectedPrecollisions time _ hIcc hpre)
+    rwa [Equiv.apply_symm_apply] at hpush
+
+/-- The truncated molecule event transfers to an isomorphic molecule. -/
+theorem definition53TruncatedMoleculeEvent_isoMap
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    {first second : Definition53OneLayerCMolecule N ell}
+    (iso : MoleculeDataIso first.data second.data)
+    (hset : second.particleSet = first.particleSet)
+    (hlabel : ∀ line : first.data.incidence.Line,
+      (second.lineLabelEquiv (iso.incidenceIso.lineEquiv line)).1 =
+        (first.lineLabelEquiv line).1)
+    (z0 : Definition51FullConfiguration d N)
+    (h : Definition53TruncatedMoleculeEvent truncated first z0) :
+    Definition53TruncatedMoleculeEvent truncated second z0 :=
+  h.elim fun w =>
+    ⟨definition53MoleculeReductionWitness_isoMap iso hset hlabel z0 w⟩
+
 end
 
 end Boltzmann.HardSphere
