@@ -2668,5 +2668,13 @@ and thereby construct
   horizon reindexing of maximal-piece carriers.  With the segment
   equivalence of the exact incidence renaming already available, all
   inputs of the reduction-structure transport are in place.
-- The blueprint registry has 5,011 declarations and the axiom registry has
-  2,861 declarations.  `lake build Boltzmann` completes in 9,038 jobs.
+- Transported an associated topological reduction along a molecule-data
+  isomorphism and a trajectory conjugation: segments correspond by the
+  exact incidence renaming, pieces by the conjugation, events by the
+  transported correspondence, and every incidence, order, and layer
+  clause transfers along the value-preserving equivalences.  The
+  remaining assembly toward the truncated-event transport across an
+  order-preserving non-root relabeling is the witness-level packaging
+  and the composition with the relabel covariance.
+- The blueprint registry has 5,016 declarations and the axiom registry has
+  2,866 declarations.  `lake build Boltzmann` completes in 9,039 jobs.

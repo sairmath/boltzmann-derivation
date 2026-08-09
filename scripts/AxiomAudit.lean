@@ -2962,3 +2962,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.TrajectoryConjugate.velocityDiscontinuityTimes_eq
 #print axioms Boltzmann.Molecule.TrajectoryConjugate.admissibleTrajectoryOn_map
 #print axioms Boltzmann.Molecule.maximalPieceHorizonCast
+#print axioms Boltzmann.Molecule.maximalPieceHorizonCast_times
+#print axioms Boltzmann.Molecule.maximalPieceHorizonCast_particle
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.participates_iff
+#print axioms Boltzmann.Molecule.associatedLayerTimeWindow_eq
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.isoTransport
