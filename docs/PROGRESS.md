@@ -2725,5 +2725,10 @@ and thereby construct
   molecule-reduction witness transports across the relabeling in both
   directions, and the context's disjointness, witnesses, and composed
   admissibility all carry over at the pulled-back configuration.
-- The blueprint registry has 5,044 declarations and the axiom registry has
-  2,893 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
+- Replaced the substitution-based witness transport by an explicit
+  trajectory cast with proved computation rules for piece times, piece
+  particles, and event times, so the relabel-transported interaction
+  context provably represents each edge on the same time carrier.  This
+  unblocks the transport of the edge pre-collision clauses.
+- The blueprint registry has 5,050 declarations and the axiom registry has
+  2,899 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
