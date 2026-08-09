@@ -2442,5 +2442,15 @@ and thereby construct
   independence, which compares the two boundaries only up to the induced
   permutation of the ambient particles.  The forcing is recorded as a
   theorem and the permutation-conjugated restatement is staged work.
-- The blueprint registry has 4,894 declarations and the axiom registry has
-  2,744 declarations.  `lake build Boltzmann` completes in 9,025 jobs.
+- Constructed the permutation-conjugated ambient coherence: the ambient
+  particle permutation induced by an order-preserving non-root
+  relabeling is built from the two ambient realizations, the two
+  label-side clauses of the chart-free boundary hold for it as theorems
+  (label intertwining and particle-set transport), and the permuted
+  coherence boundary retains only the three event clauses, each
+  conjugated by the permutation on the shared ambient configuration —
+  footnote 8's representation independence stated exactly.  The chart
+  computation and the equation-(5.29) wiring at this weaker boundary are
+  the staged next steps.
+- The blueprint registry has 4,903 declarations and the axiom registry has
+  2,753 declarations.  `lake build Boltzmann` completes in 9,026 jobs.
