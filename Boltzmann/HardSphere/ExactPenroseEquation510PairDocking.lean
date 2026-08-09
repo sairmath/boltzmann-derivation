@@ -226,6 +226,198 @@ theorem definition57ExactJoinedPairInteractionEvent_dockingMap
       ((family source).joinedPair pair).secondEdge).mpr
       wit.interaction)
 
+set_option maxHeartbeats 1000000 in
+/-- The inverse direction: under relabel covariance and rule
+equivariance, the joined-pair docking data transports the target
+interaction event back to the source event at the pulled-back
+configuration, composing the inverse isomorphism transport with the
+forward relabel transport of the interaction context. -/
+theorem definition57ExactJoinedPairInteractionEvent_dockingMapInv
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    {family :
+      Definition57ExactEquation510UniformCarrierBoundaryFamily N ell}
+    {source target : Definition57OneLayerMolecule ell}
+    {relabeling : Definition57OrderPreservingNonrootRelabeling
+      source.molecule target.molecule}
+    {pair : Definition57ExactJoinedClusterEdgePair source}
+    (docking : Definition57ExactEquation510JoinedPairDocking family
+      relabeling pair)
+    (hequivariant : Definition51RuleRelabelEquivariance rule)
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (z0 : Definition51FullConfiguration d N)
+    (h : Definition57ExactJoinedPairInteractionEvent truncated target
+      (family target) z0
+      (definition57ExactJoinedClusterEdgePairEquiv
+        relabeling.dataIso.incidenceIso pair)) :
+    Definition57ExactJoinedPairInteractionEvent truncated source
+      (family source)
+      (definition51RelabelFullConfiguration
+        (definition57ExactEquation510InducedAmbientPermutation relabeling
+          (family source).ambient (family target).ambient) z0) pair := by
+  obtain ⟨wit⟩ := h
+  have hlabel₁' : ∀ line : ((family target).clusters.molecule
+      ((family target).joinedPair
+        (definition57ExactJoinedClusterEdgePairEquiv
+          relabeling.dataIso.incidenceIso
+          pair)).first.1).data.incidence.Line,
+      ((definition53RelabelOneLayerCMolecule
+        (definition57ExactEquation510InducedAmbientPermutation relabeling
+          (family source).ambient (family target).ambient)
+        ((family source).clusters.molecule
+          ((family source).joinedPair pair).first.1)).lineLabelEquiv
+        (docking.firstIso.symm.incidenceIso.lineEquiv line)).1 =
+      (((family target).clusters.molecule
+        ((family target).joinedPair
+          (definition57ExactJoinedClusterEdgePairEquiv
+            relabeling.dataIso.incidenceIso
+            pair)).first.1).lineLabelEquiv line).1 := by
+    intro line
+    have hval := docking.first_label_eq
+      (docking.firstIso.symm.incidenceIso.lineEquiv line)
+    rw [show docking.firstIso.incidenceIso.lineEquiv
+        (docking.firstIso.symm.incidenceIso.lineEquiv line) = line from
+      docking.firstIso.incidenceIso.lineEquiv.apply_symm_apply line]
+      at hval
+    exact hval.symm
+  have hlabel₂' : ∀ line : ((family target).clusters.molecule
+      ((family target).joinedPair
+        (definition57ExactJoinedClusterEdgePairEquiv
+          relabeling.dataIso.incidenceIso
+          pair)).second.1).data.incidence.Line,
+      ((definition53RelabelOneLayerCMolecule
+        (definition57ExactEquation510InducedAmbientPermutation relabeling
+          (family source).ambient (family target).ambient)
+        ((family source).clusters.molecule
+          ((family source).joinedPair pair).second.1)).lineLabelEquiv
+        (docking.secondIso.symm.incidenceIso.lineEquiv line)).1 =
+      (((family target).clusters.molecule
+        ((family target).joinedPair
+          (definition57ExactJoinedClusterEdgePairEquiv
+            relabeling.dataIso.incidenceIso
+            pair)).second.1).lineLabelEquiv line).1 := by
+    intro line
+    have hval := docking.second_label_eq
+      (docking.secondIso.symm.incidenceIso.lineEquiv line)
+    rw [show docking.secondIso.incidenceIso.lineEquiv
+        (docking.secondIso.symm.incidenceIso.lineEquiv line) = line from
+      docking.secondIso.incidenceIso.lineEquiv.apply_symm_apply line]
+      at hval
+    exact hval.symm
+  have hedge₁ : docking.firstIso.symm.incidenceIso.edgeEquiv
+      ((family target).joinedPair
+        (definition57ExactJoinedClusterEdgePairEquiv
+          relabeling.dataIso.incidenceIso pair)).firstEdge =
+      ((family source).joinedPair pair).firstEdge := by
+    rw [docking.firstEdge_eq]
+    exact docking.firstIso.incidenceIso.edgeEquiv.symm_apply_apply _
+  have hedge₂ : docking.secondIso.symm.incidenceIso.edgeEquiv
+      ((family target).joinedPair
+        (definition57ExactJoinedClusterEdgePairEquiv
+          relabeling.dataIso.incidenceIso pair)).secondEdge =
+      ((family source).joinedPair pair).secondEdge := by
+    rw [docking.secondEdge_eq]
+    exact docking.secondIso.incidenceIso.edgeEquiv.symm_apply_apply _
+  have hint := (definition53EdgeInteraction_isoMap_iff
+    (first := (family target).clusters.molecule
+      ((family target).joinedPair
+        (definition57ExactJoinedClusterEdgePairEquiv
+          relabeling.dataIso.incidenceIso pair)).first.1)
+    (second := (family target).clusters.molecule
+      ((family target).joinedPair
+        (definition57ExactJoinedClusterEdgePairEquiv
+          relabeling.dataIso.incidenceIso pair)).second.1)
+    (first' := definition53RelabelOneLayerCMolecule
+      (definition57ExactEquation510InducedAmbientPermutation relabeling
+        (family source).ambient (family target).ambient)
+      ((family source).clusters.molecule
+        ((family source).joinedPair pair).first.1))
+    (second' := definition53RelabelOneLayerCMolecule
+      (definition57ExactEquation510InducedAmbientPermutation relabeling
+        (family source).ambient (family target).ambient)
+      ((family source).clusters.molecule
+        ((family source).joinedPair pair).second.1))
+    docking.firstIso.symm docking.first_particleSet_eq.symm hlabel₁'
+    docking.secondIso.symm docking.second_particleSet_eq.symm hlabel₂'
+    z0 wit.context hequivariant
+    ((family target).joinedPair
+      (definition57ExactJoinedClusterEdgePairEquiv
+        relabeling.dataIso.incidenceIso pair)).firstEdge
+    ((family target).joinedPair
+      (definition57ExactJoinedClusterEdgePairEquiv
+        relabeling.dataIso.incidenceIso pair)).secondEdge).mpr
+    wit.interaction
+  refine ⟨⟨definition57FixedInteractionContext_relabel hcovariant
+    (definition57ExactEquation510InducedAmbientPermutation relabeling
+      (family source).ambient (family target).ambient)
+    ((family source).clusters.molecule
+      ((family source).joinedPair pair).first.1)
+    ((family source).clusters.molecule
+      ((family source).joinedPair pair).second.1)
+    z0
+    (definition57FixedInteractionContext_isoMap
+      (first := (family target).clusters.molecule
+        ((family target).joinedPair
+          (definition57ExactJoinedClusterEdgePairEquiv
+            relabeling.dataIso.incidenceIso pair)).first.1)
+      (second := (family target).clusters.molecule
+        ((family target).joinedPair
+          (definition57ExactJoinedClusterEdgePairEquiv
+            relabeling.dataIso.incidenceIso pair)).second.1)
+      (first' := definition53RelabelOneLayerCMolecule
+        (definition57ExactEquation510InducedAmbientPermutation relabeling
+          (family source).ambient (family target).ambient)
+        ((family source).clusters.molecule
+          ((family source).joinedPair pair).first.1))
+      (second' := definition53RelabelOneLayerCMolecule
+        (definition57ExactEquation510InducedAmbientPermutation relabeling
+          (family source).ambient (family target).ambient)
+        ((family source).clusters.molecule
+          ((family source).joinedPair pair).second.1))
+      docking.firstIso.symm docking.first_particleSet_eq.symm hlabel₁'
+      docking.secondIso.symm docking.second_particleSet_eq.symm hlabel₂'
+      z0 wit.context), ?_⟩⟩
+  rw [← hedge₁, ← hedge₂]
+  exact (definition53EdgeInteraction_relabel_iff hequivariant hcovariant
+    (definition57ExactEquation510InducedAmbientPermutation relabeling
+      (family source).ambient (family target).ambient)
+    ((family source).clusters.molecule
+      ((family source).joinedPair pair).first.1)
+    ((family source).clusters.molecule
+      ((family source).joinedPair pair).second.1)
+    z0
+    (definition57FixedInteractionContext_isoMap
+      (first := (family target).clusters.molecule
+        ((family target).joinedPair
+          (definition57ExactJoinedClusterEdgePairEquiv
+            relabeling.dataIso.incidenceIso pair)).first.1)
+      (second := (family target).clusters.molecule
+        ((family target).joinedPair
+          (definition57ExactJoinedClusterEdgePairEquiv
+            relabeling.dataIso.incidenceIso pair)).second.1)
+      (first' := definition53RelabelOneLayerCMolecule
+        (definition57ExactEquation510InducedAmbientPermutation
+          relabeling (family source).ambient (family target).ambient)
+        ((family source).clusters.molecule
+          ((family source).joinedPair pair).first.1))
+      (second' := definition53RelabelOneLayerCMolecule
+        (definition57ExactEquation510InducedAmbientPermutation
+          relabeling (family source).ambient (family target).ambient)
+        ((family source).clusters.molecule
+          ((family source).joinedPair pair).second.1))
+      docking.firstIso.symm docking.first_particleSet_eq.symm hlabel₁'
+      docking.secondIso.symm docking.second_particleSet_eq.symm
+      hlabel₂' z0 wit.context)
+    (docking.firstIso.symm.incidenceIso.edgeEquiv
+      ((family target).joinedPair
+        (definition57ExactJoinedClusterEdgePairEquiv
+          relabeling.dataIso.incidenceIso pair)).firstEdge)
+    (docking.secondIso.symm.incidenceIso.edgeEquiv
+      ((family target).joinedPair
+        (definition57ExactJoinedClusterEdgePairEquiv
+          relabeling.dataIso.incidenceIso pair)).secondEdge)).mpr hint
+
 end
 
 end Boltzmann.HardSphere
