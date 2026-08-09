@@ -2884,3 +2884,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.maximalTrajectoryLinearPiece_times_disjoint_of_ne
 #print axioms Boltzmann.Molecule.ordConnected_disjoint_separated
 #print axioms Boltzmann.Molecule.maximalTrajectoryLinearPiece_separated_of_ne
+#print axioms Boltzmann.Molecule.TrajectoryLinearPiece.exists_le_of_approaches_bottom
+#print axioms Boltzmann.Molecule.TrajectoryLinearPiece.exists_lt_of_approaches_top
+#print axioms Boltzmann.Molecule.maximalTrajectoryLinearPiece_forall_lt_of_approaches
+#print axioms Boltzmann.Molecule.maximalTrajectoryLinearPiece_eq_of_approaches_bottom
+#print axioms Boltzmann.Molecule.maximalTrajectoryLinearPiece_eq_of_approaches_top
