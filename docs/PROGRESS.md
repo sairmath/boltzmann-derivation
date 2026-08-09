@@ -2676,5 +2676,11 @@ and thereby construct
   remaining assembly toward the truncated-event transport across an
   order-preserving non-root relabeling is the witness-level packaging
   and the composition with the relabel covariance.
-- The blueprint registry has 5,016 declarations and the axiom registry has
-  2,866 declarations.  `lake build Boltzmann` completes in 9,039 jobs.
+- Connected the carrier-isomorphism conjugacy to the trajectory
+  conjugation interface: the canonical line-index equivalence of a
+  raw-incidence isomorphism turns the conjugacy of molecule trajectories
+  into a pointwise trajectory conjugation, making the piece, collision,
+  admissibility, and reduction transport chain applicable to isomorphic
+  molecules with matching particle sets and labels.
+- The blueprint registry has 5,018 declarations and the axiom registry has
+  2,868 declarations.  `lake build Boltzmann` completes in 9,039 jobs.

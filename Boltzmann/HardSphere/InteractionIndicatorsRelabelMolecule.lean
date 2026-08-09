@@ -1,6 +1,7 @@
 import Boltzmann.HardSphere.InteractionIndicators
 import Boltzmann.HardSphere.PartialDynamicsRelabelCovariance
 import Boltzmann.HardSphere.PenroseOperatorBridge
+import Boltzmann.Molecule.AssociatedReductionIsoTransport
 
 /-!
 # Relabeling a one-layer C-molecule by an ambient permutation
@@ -194,6 +195,29 @@ theorem definition53MoleculePartialTrajectory_isoConjugate
   rw [hline]
   exact Subtype.ext
     (hlabel (Identity.equivFin.symm index)).symm
+
+/-- The conjugate molecule trajectories are pointwise conjugate under the
+canonical line-index equivalence. -/
+theorem definition53MoleculePartialTrajectory_trajectoryConjugate
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    {first second : Definition53OneLayerCMolecule N ell}
+    (iso : MoleculeDataIso first.data second.data)
+    (hset : second.particleSet = first.particleSet)
+    (hlabel : ∀ line : first.data.incidence.Line,
+      (second.lineLabelEquiv (iso.incidenceIso.lineEquiv line)).1 =
+        (first.lineLabelEquiv line).1)
+    (z0 : Definition51FullConfiguration d N) :
+    TrajectoryConjugate
+      (definition53MoleculePartialTrajectory truncated first z0)
+      (definition53MoleculePartialTrajectory truncated second z0)
+      iso.incidenceIso.lineIndexEquiv := by
+  intro t index
+  have hvalue := congrFun (congrFun
+    (definition53MoleculePartialTrajectory_isoConjugate
+      (truncated := truncated) iso hset hlabel z0) t) index
+  rw [hvalue, definition57MoleculeDataIsoConfigurationEquiv_apply]
+  rfl
 
 end
 

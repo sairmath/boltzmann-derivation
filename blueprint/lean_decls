@@ -5014,3 +5014,5 @@ Boltzmann.Molecule.maximalPieceHorizonCast_particle
 Boltzmann.Molecule.TrajectoryConjugate.participates_iff
 Boltzmann.Molecule.associatedLayerTimeWindow_eq
 Boltzmann.Molecule.AssociatedTopologicalReduction.isoTransport
+Boltzmann.Molecule.RawIncidenceIso.lineIndexEquiv
+Boltzmann.HardSphere.definition53MoleculePartialTrajectory_trajectoryConjugate
