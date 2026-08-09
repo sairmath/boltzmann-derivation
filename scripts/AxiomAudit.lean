@@ -2969,3 +2969,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.isoTransport
 #print axioms Boltzmann.Molecule.RawIncidenceIso.lineIndexEquiv
 #print axioms Boltzmann.HardSphere.definition53MoleculePartialTrajectory_trajectoryConjugate
+#print axioms Boltzmann.HardSphere.definition53ReductionMatchesParticleLines_isoTransport

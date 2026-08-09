@@ -2682,5 +2682,11 @@ and thereby construct
   into a pointwise trajectory conjugation, making the piece, collision,
   admissibility, and reduction transport chain applicable to isomorphic
   molecules with matching particle sets and labels.
-- The blueprint registry has 5,018 declarations and the axiom registry has
-  2,868 declarations.  `lake build Boltzmann` completes in 9,039 jobs.
+- Transferred the particle-line matching clause to the transported
+  reduction: the transported segment-piece assignment reads the second
+  molecule's edge particles through the line-index conjugation, because
+  the segment equivalence is compatible with the maximal segment of an
+  edge and line ownership commutes with the isomorphism.  The remaining
+  witness clause is the no-unexpected-precollisions transport.
+- The blueprint registry has 5,019 declarations and the axiom registry has
+  2,869 declarations.  `lake build Boltzmann` completes in 9,039 jobs.
