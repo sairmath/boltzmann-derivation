@@ -2865,3 +2865,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition510Equation529_equation515_ofPermutedAmbientCoherence
 #print axioms Boltzmann.HardSphere.definition55Canonical_componentRestriction
 #print axioms Boltzmann.HardSphere.definition55Canonical_componentLineLabel
+#print axioms Boltzmann.HardSphere.definition510Equation529Canonical_equation515_ofPermuted

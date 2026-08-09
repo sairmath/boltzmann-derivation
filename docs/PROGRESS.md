@@ -2477,5 +2477,12 @@ and thereby construct
   realization of each canonical component molecule is the canonical
   naming realization, and the particle labels of each component match
   the ambient labels through it by the canonical label clause.
-- The blueprint registry has 4,914 declarations and the axiom registry has
-  2,764 declarations.  `lake build Boltzmann` completes in 9,028 jobs.
+- Added the permuted-coherence form of the equation-(5.15) endpoint at
+  the canonical carrier boundaries: the artificial Penrose operator
+  assembled at the canonical family satisfies equation (5.15) from the
+  permuted ambient coherence — footnote 8's representation independence
+  in its satisfiable, permutation-conjugated form — together with
+  flow-map conjugacy and AL'(F) naturality, superseding the endpoint
+  conditioned on the unsatisfiable chart-free coherence.
+- The blueprint registry has 4,915 declarations and the axiom registry has
+  2,765 declarations.  `lake build Boltzmann` completes in 9,028 jobs.

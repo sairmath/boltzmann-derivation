@@ -1,4 +1,5 @@
 import Boltzmann.HardSphere.ExactPenroseEquation510CanonicalCarrierBoundary
+import Boltzmann.HardSphere.ExactPenroseEquation529PermutedWiring
 import Boltzmann.HardSphere.ExactPenroseEquation529UniformFactorizedWiring
 
 /-!
@@ -147,6 +148,51 @@ theorem definition510Equation529Canonical_equation515
         truncated globalDeletion labelBounds labelInjective epsilon tau
         associated allowedPrime).toPresentation.artificialPenroseOperator :=
   definition510Equation529_equation515_ofAmbientCoherence
+    coherence flowMap_covariant allowedPrime_natural
+
+/-- Equation (5.15) for the artificial Penrose operator assembled at the
+canonical carrier boundaries, from the permuted ambient coherence of the
+canonical family — footnote 8's representation independence in its
+satisfiable, permutation-conjugated form — together with flow-map
+conjugacy and `AL'(F)` naturality. -/
+theorem definition510Equation529Canonical_equation515_ofPermuted
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilonT tauT Lambda Gamma rule}
+    {globalDeletion : ∀ M : Definition57OneLayerMolecule ell,
+      AllODeletedCMolecule M.molecule.data}
+    {labelBounds : ∀ (M : Definition57OneLayerMolecule ell)
+      (line : M.molecule.data.incidence.Line),
+      M.molecule.labels line ∈ Finset.Icc 1 N}
+    {labelInjective : ∀ M : Definition57OneLayerMolecule ell,
+      Function.Injective M.molecule.labels}
+    {epsilon : ℝ} {tau : PositiveLayerWidth}
+    {associated : (M : Definition57OneLayerMolecule ell) →
+      Definition57AssociatedTransportRealization d ell M epsilon tau}
+    {allowedPrime : Definition510Equation529CarrierExactFactorFamily d ell}
+    (coherence :
+      Definition57ExactEquation510PermutedAmbientCoherenceBoundary
+        truncated
+        (definition57ExactCanonicalUniformCarrierBoundaryFamily_of_labels
+          globalDeletion labelBounds labelInjective))
+    (flowMap_covariant : ∀
+      (source target : Definition57OneLayerMolecule ell)
+      (relabeling : Definition57OrderPreservingNonrootRelabeling
+        source.molecule target.molecule)
+      (targetZ : Boltzmann.Configuration d
+        target.molecule.data.incidence.lineCount),
+      definition57MoleculeDataIsoConfigurationEquiv (d := d)
+          relabeling.dataIso
+          ((associated target).flow.flowMap tau.1 targetZ) =
+        (associated source).flow.flowMap tau.1
+          (definition57MoleculeDataIsoConfigurationEquiv (d := d)
+            relabeling.dataIso targetZ))
+    (allowedPrime_natural :
+      Definition510Equation529CarrierExactFactorNaturality allowedPrime) :
+    Definition57Equation515CarrierExact d ell
+      (definition510Equation529CanonicalFactorizedRealization
+        truncated globalDeletion labelBounds labelInjective epsilon tau
+        associated allowedPrime).toPresentation.artificialPenroseOperator :=
+  definition510Equation529_equation515_ofPermutedAmbientCoherence
     coherence flowMap_covariant allowedPrime_natural
 
 end
