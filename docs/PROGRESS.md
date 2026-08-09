@@ -2583,5 +2583,15 @@ and thereby construct
   molecules and initial configuration generate the same Definition-5.3
   edge-interaction event, and the named independence interface now
   records that it is proved outright.
-- The blueprint registry has 4,966 declarations and the axiom registry has
-  2,816 declarations.  `lake build Boltzmann` completes in 9,032 jobs.
+- Assembled the canonical equation-(5.27) interaction boundary: the
+  component family, restriction realizations, and label matchings are
+  canonical, the two components meeting a possible overlap are distinct
+  with disjoint particle sets by the family's own laws, and the
+  reduction witnesses of each fixed interaction context are extracted
+  from the truncated molecule events the interface supplies.  The only
+  remaining named input is admissibility of the composed union
+  trajectory, so the AL'(F) noninteraction multipliers of equation
+  (5.27) are available at the canonical family under that single
+  premise.
+- The blueprint registry has 4,969 declarations and the axiom registry has
+  2,819 declarations.  `lake build Boltzmann` completes in 9,033 jobs.
