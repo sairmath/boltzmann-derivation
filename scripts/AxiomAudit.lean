@@ -2928,3 +2928,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition51RelabelPartialConfiguration
 #print axioms Boltzmann.HardSphere.Definition51PartialDynamicsRelabelCovariance
 #print axioms Boltzmann.HardSphere.definition51PartialFlowMap_relabel
+#print axioms Boltzmann.HardSphere.definition53RelabelOneLayerCMolecule
+#print axioms Boltzmann.HardSphere.definition53RelabelOneLayerCMolecule_particleLabel
+#print axioms Boltzmann.HardSphere.definition51RestrictConfiguration_image
