@@ -2970,3 +2970,12 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidenceIso.lineIndexEquiv
 #print axioms Boltzmann.HardSphere.definition53MoleculePartialTrajectory_trajectoryConjugate
 #print axioms Boltzmann.HardSphere.definition53ReductionMatchesParticleLines_isoTransport
+#print axioms Boltzmann.Molecule.distinctLabelPairCongr
+#print axioms Boltzmann.Molecule.distinctLabelPairCongr_coe
+#print axioms Boltzmann.Molecule.TrajectoryConjugate.particlePairPrecollisionalAt_iff
+#print axioms Boltzmann.Molecule.RawIncidenceIso.incidentAtOnSide_map
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.isoTransport_eventTime
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.isoTransport_segmentPieceEquiv_particle
+#print axioms Boltzmann.HardSphere.definition53PrecollisionRepresentedByMolecule_isoTransport
+#print axioms Boltzmann.HardSphere.definition53MoleculeReductionWitness_isoMap
+#print axioms Boltzmann.HardSphere.definition53TruncatedMoleculeEvent_isoMap

@@ -1,3 +1,4 @@
+import Boltzmann.HardSphere.ModifiedDynamics
 import Boltzmann.Molecule.TrajectoryPieceUniqueness
 
 /-!
@@ -287,6 +288,49 @@ def overlapOccurrenceEquiv {horizon : ℝ≥0}
     (fun event =>
       and_congr Iff.rfl
         (h.overlapAtUnorderedPair_iff epsilon event.1 event.2))
+
+end TrajectoryConjugate
+
+/-- Non-diagonal unordered pairs correspond along an equivalence. -/
+def distinctLabelPairCongr {α β : Type*} (e : α ≃ β) :
+    DistinctLabelPair α ≃ DistinctLabelPair β :=
+  Equiv.subtypeEquiv (sym2CongrEquiv e) (fun _ =>
+    not_congr (Sym2.isDiag_map e.injective).symm)
+
+/-- The pair carried by `distinctLabelPairCongr` is the mapped pair. -/
+@[simp] theorem distinctLabelPairCongr_coe {α β : Type*} (e : α ≃ β)
+    (pair : DistinctLabelPair α) :
+    (distinctLabelPairCongr e pair).1 = Sym2.map e pair.1 := rfl
+
+namespace TrajectoryConjugate
+
+variable {d n n' : ℕ} {gamma : RawTrajectory d n}
+  {gamma' : RawTrajectory d n'} {e : Fin n ≃ Fin n'}
+
+/-- The unordered-pair pre-collision clause transfers along the
+conjugation. -/
+theorem particlePairPrecollisionalAt_iff
+    (h : TrajectoryConjugate gamma gamma' e) (epsilon : ℝ) (t : ℝ≥0)
+    (pair : DistinctParticlePair n) :
+    ParticlePairPrecollisionalAt epsilon gamma t pair ↔
+      ParticlePairPrecollisionalAt epsilon gamma' t
+        (distinctLabelPairCongr e pair) := by
+  constructor
+  · rintro ⟨i, j, omega, hpair, hpre⟩
+    refine ⟨e i, e j, omega, ?_,
+      (h.precollisionalAt_iff epsilon t i j omega).mp hpre⟩
+    show Sym2.map e pair.1 = _
+    rw [hpair, Sym2.map_mk]
+  · rintro ⟨i, j, omega, hpair, hpre⟩
+    refine ⟨e.symm i, e.symm j, omega, ?_, ?_⟩
+    · have hpull := congrArg (Sym2.map ⇑e.symm) hpair
+      rw [distinctLabelPairCongr_coe, Sym2.map_map, Equiv.symm_comp_self,
+        Sym2.map_id, id_eq, Sym2.map_mk] at hpull
+      exact hpull
+    · have hback := (h.precollisionalAt_iff epsilon t
+        (e.symm i) (e.symm j) omega).mpr
+      rw [e.apply_symm_apply, e.apply_symm_apply] at hback
+      exact hback hpre
 
 end TrajectoryConjugate
 
