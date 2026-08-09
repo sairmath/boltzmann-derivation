@@ -2578,5 +2578,10 @@ and thereby construct
   Definition-5.3(3) noninteraction event does not depend on the choice
   of admissible reduction witnesses, and the noninteraction indicator is
   a function of the shared trajectory data alone, unconditionally.
-- The blueprint registry has 4,965 declarations and the axiom registry has
-  2,815 declarations.  `lake build Boltzmann` completes in 9,032 jobs.
+- Wired the discharged witness independence into the equation-(5.10)
+  interaction contexts: any two fixed interaction contexts over the same
+  molecules and initial configuration generate the same Definition-5.3
+  edge-interaction event, and the named independence interface now
+  records that it is proved outright.
+- The blueprint registry has 4,966 declarations and the axiom registry has
+  2,816 declarations.  `lake build Boltzmann` completes in 9,032 jobs.
