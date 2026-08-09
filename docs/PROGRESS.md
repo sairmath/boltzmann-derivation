@@ -2375,5 +2375,16 @@ and thereby construct
   The family inhabits exactly the interface consumed by the
   equation-(5.10) carrier boundary's cluster field; the ambient and
   joined-pair fields of the carrier boundary are the remaining assembly.
-- The blueprint registry has 4,864 declarations and the axiom registry has
-  2,714 declarations.  `lake build Boltzmann` completes in 9,020 jobs.
+- Constructed the canonical ambient realization (particles are the images
+  of the line labels, with the label clause definitional) and the
+  canonical joined-pair presentation over an arbitrary reconstruction
+  family (presentation data chosen from the index's membership witness,
+  representing edges chosen from the inverted deleted-edge segments and
+  closed by uniqueness of the containing maximal ov-segment), and
+  assembled the conditional canonical equation-(5.10) carrier boundary:
+  its only named inputs are the two ambient-label conditions, the
+  bottom-end transport, and the bundled reconstruction clauses, and it
+  lifts to the uniform per-molecule carrier boundary family under
+  per-molecule versions of the same inputs.
+- The blueprint registry has 4,868 declarations and the axiom registry has
+  2,718 declarations.  `lake build Boltzmann` completes in 9,021 jobs.
