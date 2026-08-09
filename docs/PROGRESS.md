@@ -2775,5 +2775,9 @@ and thereby construct
   derive from the docking data, with the forward relabel transport.
   The joined-pair clause of the permuted coherence boundary is now a
   two-way consequence of docking, covariance, and rule equivariance.
-- The blueprint registry has 5,090 declarations and the axiom registry has
-  2,938 declarations.  `lake build Boltzmann` completes in 9,045 jobs.
+- Assembled the permuted ambient coherence boundary from full docking:
+  relabel covariance, rule equivariance, the cluster and joined-pair
+  docking families, and the overlap-order clause now generate the whole
+  boundary, with the cluster and pair clauses derived.
+- The blueprint registry has 5,091 declarations and the axiom registry has
+  2,939 declarations.  `lake build Boltzmann` completes in 9,045 jobs.
