@@ -2629,5 +2629,13 @@ and thereby construct
   pulled-back ambient configuration, because every clause of a reduction
   witness reads the molecule only through its carrier data and its
   partial trajectory.
-- The blueprint registry has 4,983 declarations and the axiom registry has
-  2,833 declarations.  `lake build Boltzmann` completes in 9,036 jobs.
+- Proved the carrier-isomorphism conjugacy of molecule partial
+  trajectories: two one-layer C-molecules with isomorphic carriers, the
+  same particle set, and matching line labels have conjugate
+  trajectories, the source one being the pullback of the target one
+  through the isomorphism's configuration map.  Together with the
+  relabel covariance this is the transport core for comparing truncated
+  events across molecules related by an order-preserving non-root
+  relabeling.
+- The blueprint registry has 4,984 declarations and the axiom registry has
+  2,834 declarations.  `lake build Boltzmann` completes in 9,036 jobs.

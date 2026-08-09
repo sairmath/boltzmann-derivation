@@ -1,5 +1,6 @@
 import Boltzmann.HardSphere.InteractionIndicators
 import Boltzmann.HardSphere.PartialDynamicsRelabelCovariance
+import Boltzmann.HardSphere.PenroseOperatorBridge
 
 /-!
 # Relabeling a one-layer C-molecule by an ambient permutation
@@ -158,6 +159,41 @@ theorem definition53TruncatedMoleculeEvent_relabel
     rw [hg] at htraj
     subst htraj
     exact ⟨red, plines, noune⟩
+
+/-- Two one-layer C-molecules with isomorphic carriers, the same particle
+set, and matching line labels have conjugate partial trajectories: the
+source trajectory is the pullback of the target trajectory through the
+carrier isomorphism's configuration map. -/
+theorem definition53MoleculePartialTrajectory_isoConjugate
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    {first second : Definition53OneLayerCMolecule N ell}
+    (iso : MoleculeDataIso first.data second.data)
+    (hset : second.particleSet = first.particleSet)
+    (hlabel : ∀ line : first.data.incidence.Line,
+      (second.lineLabelEquiv (iso.incidenceIso.lineEquiv line)).1 =
+        (first.lineLabelEquiv line).1)
+    (z0 : Definition51FullConfiguration d N) :
+    definition53MoleculePartialTrajectory truncated first z0 =
+      fun t => definition57MoleculeDataIsoConfigurationEquiv (d := d) iso
+        (definition53MoleculePartialTrajectory truncated second z0 t) := by
+  obtain ⟨data₂, wf₂, isC₂, lp₂, lo₂, hi₂, pS₂, lLE₂⟩ := second
+  dsimp only at iso hset hlabel ⊢
+  subst hset
+  funext t index
+  rw [definition53MoleculePartialTrajectory_eq_partialTrajectory,
+    definition57MoleculeDataIsoConfigurationEquiv_apply,
+    definition53MoleculePartialTrajectory_eq_partialTrajectory]
+  congr 1
+  have hline :
+      Identity.equivFin.symm
+          (iso.incidenceIso.lineEquiv
+            (Identity.equivFin.symm index)).val =
+        iso.incidenceIso.lineEquiv (Identity.equivFin.symm index) :=
+    Identity.equivFin.symm_apply_apply _
+  rw [hline]
+  exact Subtype.ext
+    (hlabel (Identity.equivFin.symm index)).symm
 
 end
 
