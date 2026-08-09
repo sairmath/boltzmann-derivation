@@ -2881,3 +2881,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.particleFreeFlightOn_union
 #print axioms Boltzmann.Molecule.ordConnected_union_of_mem
 #print axioms Boltzmann.Molecule.maximalTrajectoryLinearPiece_eq_of_mem
+#print axioms Boltzmann.Molecule.maximalTrajectoryLinearPiece_times_disjoint_of_ne
+#print axioms Boltzmann.Molecule.ordConnected_disjoint_separated
+#print axioms Boltzmann.Molecule.maximalTrajectoryLinearPiece_separated_of_ne

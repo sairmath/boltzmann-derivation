@@ -2520,5 +2520,11 @@ and thereby construct
   maximality identifies all three.  The remaining steps toward the
   reduction-witness independence boundary are the boundary-event
   matching along particle lines and the induction along line paths.
-- The blueprint registry has 4,930 declarations and the axiom registry has
-  2,780 declarations.  `lake build Boltzmann` completes in 9,030 jobs.
+- Established the linear time order on same-particle maximal pieces:
+  distinct maximal pieces of one particle have disjoint time carriers by
+  the pointwise kernel, and disjoint order-connected time sets are
+  totally separated.  This is the order structure over which the
+  reduction-witness assignments will be compared as monotone bijections
+  in the remaining steps of the Remark-3.9 uniqueness argument.
+- The blueprint registry has 4,933 declarations and the axiom registry has
+  2,783 declarations.  `lake build Boltzmann` completes in 9,030 jobs.
