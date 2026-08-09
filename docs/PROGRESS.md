@@ -2512,5 +2512,13 @@ and thereby construct
   canonical component molecule of that component — the indexing shape
   consumed by the equation-(5.28) bridge's retained-cluster
   correspondence.
-- The blueprint registry has 4,926 declarations and the axiom registry has
-  2,776 declarations.  `lake build Boltzmann` completes in 9,029 jobs.
+- Proved the pointwise uniqueness kernel of Remark 3.9: two maximal
+  linear pieces of the same particle sharing a time are equal, because a
+  free-flight piece carries its constant velocity as the literal value
+  of the trajectory's velocity field, so a shared time pins the velocity
+  and the affine law, the union of the two pieces is free flight, and
+  maximality identifies all three.  The remaining steps toward the
+  reduction-witness independence boundary are the boundary-event
+  matching along particle lines and the induction along line paths.
+- The blueprint registry has 4,930 declarations and the axiom registry has
+  2,780 declarations.  `lake build Boltzmann` completes in 9,030 jobs.
