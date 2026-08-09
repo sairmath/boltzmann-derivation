@@ -2593,5 +2593,13 @@ and thereby construct
   trajectory, so the AL'(F) noninteraction multipliers of equation
   (5.27) are available at the canonical family under that single
   premise.
-- The blueprint registry has 4,969 declarations and the axiom registry has
-  2,819 declarations.  `lake build Boltzmann` completes in 9,033 jobs.
+- Added the unit allowed-prime factor family — no indices, multiplier
+  constantly one, vacuous naturality, the value of AL'(F) when the
+  allowed-prime overlap set is empty — and the equation-(5.15) endpoint
+  at the canonical boundaries in the permuted-coherence form with this
+  family: its named inputs reduce to the per-molecule deletion and label
+  inputs, the permuted ambient coherence, and the transport realizations
+  with their flow-map conjugacy.  The general forest-parameterized
+  AL'(F) family remains staged work.
+- The blueprint registry has 4,973 declarations and the axiom registry has
+  2,823 declarations.  `lake build Boltzmann` completes in 9,034 jobs.
