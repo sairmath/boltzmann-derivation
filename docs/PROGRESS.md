@@ -2749,5 +2749,9 @@ and thereby construct
   same two-block family and conjugate composed trajectories under the
   identity-on-labels union cast.  This is the isomorphism-side
   conjugation for the joined-pair interaction context.
-- The blueprint registry has 5,065 declarations and the axiom registry has
-  2,914 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
+- Transported the fixed interaction context along a pair of molecule
+  isomorphisms with matching particle sets and labels: witnesses,
+  composed admissibility, piece time carriers, and the union
+  coordinates of edges all carry over onto the isomorphic image edges.
+- The blueprint registry has 5,070 declarations and the axiom registry has
+  2,919 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
