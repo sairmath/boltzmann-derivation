@@ -136,6 +136,81 @@ theorem AssociatedTopologicalReduction.serial_pieces_ordered
   exact maximalTrajectoryLinearPiece_forall_lt_of_approaches
     _ _ hparticle hne hbot htop
 
+/-! ## The strict time order on maximal pieces -/
+
+/-- One maximal piece lies strictly below another: every carrier time of
+the first precedes every carrier time of the second. -/
+def MaximalTrajectoryLinearPiece.Below {d N : ℕ}
+    {gamma : RawTrajectory d N} {horizon : ℝ≥0}
+    (first second : MaximalTrajectoryLinearPiece gamma horizon) : Prop :=
+  ∀ s ∈ first.1.times, ∀ u ∈ second.1.times, s < u
+
+/-- The strict piece order is transitive: any carrier time of the middle
+piece separates. -/
+theorem MaximalTrajectoryLinearPiece.Below.trans {d N : ℕ}
+    {gamma : RawTrajectory d N} {horizon : ℝ≥0}
+    {first middle second : MaximalTrajectoryLinearPiece gamma horizon}
+    (hfm : first.Below middle) (hms : middle.Below second) :
+    first.Below second := by
+  intro s hs u hu
+  obtain ⟨t, ht⟩ := middle.1.nonempty
+  exact (hfm s hs t ht).trans (hms t ht u hu)
+
+/-- The strict piece order is irreflexive: the carrier is nonempty. -/
+theorem MaximalTrajectoryLinearPiece.Below.irrefl {d N : ℕ}
+    {gamma : RawTrajectory d N} {horizon : ℝ≥0}
+    {piece : MaximalTrajectoryLinearPiece gamma horizon}
+    (h : piece.Below piece) : False := by
+  obtain ⟨t, ht⟩ := piece.1.nonempty
+  exact lt_irrefl t (h t ht t ht)
+
+/-- The strict piece order is vacuously antisymmetric. -/
+theorem MaximalTrajectoryLinearPiece.Below.antisymm {d N : ℕ}
+    {gamma : RawTrajectory d N} {horizon : ℝ≥0}
+    {first second : MaximalTrajectoryLinearPiece gamma horizon}
+    (h : first.Below second) (h' : second.Below first) :
+    first = second :=
+  absurd (h.trans h') MaximalTrajectoryLinearPiece.Below.irrefl
+
+/-- Distinct same-particle pieces are strictly comparable. -/
+theorem MaximalTrajectoryLinearPiece.below_or_below_of_ne {d N : ℕ}
+    {gamma : RawTrajectory d N} {horizon : ℝ≥0}
+    (first second : MaximalTrajectoryLinearPiece gamma horizon)
+    (hparticle : first.1.particle = second.1.particle)
+    (hne : first ≠ second) :
+    first.Below second ∨ second.Below first := by
+  rcases maximalTrajectoryLinearPiece_separated_of_ne
+    first second hparticle hne with h | h
+  · exact Or.inl h
+  · exact Or.inr (fun s hs u hu => h u hu s hs)
+
+/-! ## The serial chain of a line traversal -/
+
+/-- Every traversal's edge list starts with its incoming edge. -/
+theorem RawIncidence.LineTraversal.exists_edges_tail {M : RawIncidence}
+    {incoming top : M.Edge} {atom : M.Atom}
+    (walk : M.LineTraversal incoming atom top) :
+    ∃ tail : List M.Edge, walk.edges = incoming :: tail := by
+  cases walk with
+  | finish _ => exact ⟨[top], rfl⟩
+  | step _ _ rest => exact ⟨rest.edges, rfl⟩
+
+/-- Consecutive edges of a line traversal are serial at some atom. -/
+theorem RawIncidence.LineTraversal.edges_isChain_serial {M : RawIncidence}
+    {incoming top : M.Edge} {atom : M.Atom}
+    (walk : M.LineTraversal incoming atom top) :
+    walk.edges.IsChain
+      (fun first second => ∃ a : M.Atom, M.SerialAt a first second) := by
+  induction walk with
+  | @finish incoming top atom serial =>
+      exact List.IsChain.cons_cons ⟨atom, serial⟩ (List.isChain_singleton _)
+  | @step incoming bond top child parent serial parentVia rest ih =>
+      rcases rest.exists_edges_tail with ⟨tail, htail⟩
+      rw [htail] at ih
+      change List.IsChain _ (incoming :: rest.edges)
+      rw [htail]
+      exact List.IsChain.cons_cons ⟨child, serial⟩ ih
+
 end
 
 end Boltzmann.Molecule

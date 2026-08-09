@@ -2897,3 +2897,10 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.serial_upper_approaches
 #print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.serial_pieces_same_particle
 #print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.serial_pieces_ordered
+#print axioms Boltzmann.Molecule.MaximalTrajectoryLinearPiece.Below
+#print axioms Boltzmann.Molecule.MaximalTrajectoryLinearPiece.Below.trans
+#print axioms Boltzmann.Molecule.MaximalTrajectoryLinearPiece.Below.irrefl
+#print axioms Boltzmann.Molecule.MaximalTrajectoryLinearPiece.Below.antisymm
+#print axioms Boltzmann.Molecule.MaximalTrajectoryLinearPiece.below_or_below_of_ne
+#print axioms Boltzmann.Molecule.RawIncidence.LineTraversal.exists_edges_tail
+#print axioms Boltzmann.Molecule.RawIncidence.LineTraversal.edges_isChain_serial
