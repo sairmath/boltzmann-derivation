@@ -2763,5 +2763,11 @@ and thereby construct
   full edge-interaction ladder, so all transport directions needed for
   the joined-pair event correspondence — forward and inverse relabeling
   and the isomorphism side — are now available.
-- The blueprint registry has 5,087 declarations and the axiom registry has
-  2,936 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
+- Assembled the joined-pair event transport: presentation-level docking
+  data — isomorphisms of the presented cluster molecules realizing the
+  induced permutation plus edge alignment — carries the source
+  interaction event at the pulled-back configuration to the target
+  event, composing the inverse relabel transport with the isomorphism
+  transport of the interaction context.
+- The blueprint registry has 5,089 declarations and the axiom registry has
+  2,937 declarations.  `lake build Boltzmann` completes in 9,045 jobs.
