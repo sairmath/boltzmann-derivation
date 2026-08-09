@@ -207,6 +207,38 @@ def definition57ExactCanonicalCarrierBoundary_of_atomOnLine
     (definition57ExactClusterReconstructionClauseHypotheses_of_atomOnLine
       M globalDeletion htransport atomOnLine_iff)
 
+/-- The conditional canonical carrier boundary from the three residual
+named inputs: every clause of the reconstruction bundle is proved, so
+only the two label hypotheses and the bottom-end transport remain. -/
+def definition57ExactCanonicalCarrierBoundary_of_transport
+    (labelBounds : ∀ line : M.molecule.data.incidence.Line,
+      M.molecule.labels line ∈ Finset.Icc 1 N)
+    (labelInjective : Function.Injective M.molecule.labels)
+    (htransport : Definition57AllODeletionBottomEndTransport
+      globalDeletion.deletion M.molecule.wellFormed
+      globalDeletion.wellFormed) :
+    Definition57ExactEquation510CarrierBoundary N ell M :=
+  definition57ExactCanonicalCarrierBoundary M globalDeletion
+    labelBounds labelInjective htransport
+    (definition57ExactClusterReconstructionClauseHypotheses_proved
+      M globalDeletion htransport)
+
+/-- Every exact cluster of the molecule is reconstructible from the three
+residual named inputs alone. -/
+theorem definition57ExactClusterIsReconstructible_of_transport
+    (labelBounds : ∀ line : M.molecule.data.incidence.Line,
+      M.molecule.labels line ∈ Finset.Icc 1 N)
+    (labelInjective : Function.Injective M.molecule.labels)
+    (htransport : Definition57AllODeletionBottomEndTransport
+      globalDeletion.deletion M.molecule.wellFormed
+      globalDeletion.wellFormed)
+    (cluster : Definition57ExactCluster M.molecule) :
+    Definition57ExactClusterIsReconstructible N M cluster :=
+  definition57ExactClusterIsReconstructible_canonical M globalDeletion
+    labelBounds labelInjective htransport
+    (definition57ExactClusterReconstructionClauseHypotheses_proved
+      M globalDeletion htransport) cluster
+
 /-- The conditional canonical uniform carrier boundary family: one
 canonical carrier boundary for every one-layer molecule of the layer,
 from a per-molecule choice of all-O-deletion realization and per-molecule
@@ -229,6 +261,25 @@ def definition57ExactCanonicalUniformCarrierBoundaryFamily
     Definition57ExactEquation510UniformCarrierBoundaryFamily N ell :=
   fun M => definition57ExactCanonicalCarrierBoundary M (globalDeletion M)
     (labelBounds M) (labelInjective M) (htransport M) (clauses M)
+
+/-- The conditional canonical uniform carrier boundary family from the
+three residual named inputs, per molecule: a choice of all-O-deletion
+realization, the two label hypotheses, and the bottom-end transport. -/
+def definition57ExactCanonicalUniformCarrierBoundaryFamily_of_transport
+    (globalDeletion : ∀ M : Definition57OneLayerMolecule ell,
+      AllODeletedCMolecule M.molecule.data)
+    (labelBounds : ∀ (M : Definition57OneLayerMolecule ell)
+      (line : M.molecule.data.incidence.Line),
+      M.molecule.labels line ∈ Finset.Icc 1 N)
+    (labelInjective : ∀ M : Definition57OneLayerMolecule ell,
+      Function.Injective M.molecule.labels)
+    (htransport : ∀ M : Definition57OneLayerMolecule ell,
+      Definition57AllODeletionBottomEndTransport
+        (globalDeletion M).deletion M.molecule.wellFormed
+        (globalDeletion M).wellFormed) :
+    Definition57ExactEquation510UniformCarrierBoundaryFamily N ell :=
+  fun M => definition57ExactCanonicalCarrierBoundary_of_transport
+    M (globalDeletion M) (labelBounds M) (labelInjective M) (htransport M)
 
 end
 
