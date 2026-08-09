@@ -156,6 +156,7 @@ import Boltzmann.HardSphere.PartialDynamicsFunctionLocality
 import Boltzmann.HardSphere.PartialDynamicsLocalizedFactorization
 import Boltzmann.HardSphere.PartialDynamicsLocalizedOperators
 import Boltzmann.HardSphere.PartialDynamicsPenroseRegrouping
+import Boltzmann.HardSphere.PartialDynamicsRelabelCovariance
 import Boltzmann.HardSphere.PartialToMoleculeOperatorBridge
 import Boltzmann.HardSphere.PenroseClasses
 import Boltzmann.HardSphere.PenroseMolecules

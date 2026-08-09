@@ -2601,5 +2601,14 @@ and thereby construct
   inputs, the permuted ambient coherence, and the transport realizations
   with their flow-map conjugacy.  The general forest-parameterized
   AL'(F) family remains staged work.
-- The blueprint registry has 4,973 declarations and the axiom registry has
-  2,823 declarations.  `lake build Boltzmann` completes in 9,034 jobs.
+- Stated the relabel covariance of a partial-dynamics realization as a
+  named premise: a label permutation carries each particle subset onto
+  its image and each partial configuration along with it, and the
+  premise says the realization's selected partial trajectories commute
+  with this action.  Neither the rule family nor the realization
+  interface implies it; it is the common root of the flow-map conjugacy
+  and of the permuted ambient coherence of the canonical carrier
+  boundaries, and under it the partial flow maps are conjugated by the
+  relabeling.
+- The blueprint registry has 4,977 declarations and the axiom registry has
+  2,827 declarations.  `lake build Boltzmann` completes in 9,035 jobs.
