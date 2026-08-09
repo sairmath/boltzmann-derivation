@@ -2616,5 +2616,12 @@ and thereby construct
   certificates unchanged — with the permuted-label law and the
   restrict-relabel exchange: restriction to the image subset is the
   relabeling of the restriction of the pulled-back configuration.
-- The blueprint registry has 4,980 declarations and the axiom registry has
-  2,830 declarations.  `lake build Boltzmann` completes in 9,036 jobs.
+- Proved the trajectory covariance of relabeled molecules: the molecule
+  partial trajectory reads, at each line index, the selected partial
+  trajectory at the line's subset label, and under the relabel-covariance
+  premise the relabeled molecule's trajectory is the original molecule's
+  trajectory at the pulled-back ambient configuration.  This is the
+  trajectory-level core from which the truncated-event covariance and
+  the permuted ambient coherence of the canonical family are staged.
+- The blueprint registry has 4,982 declarations and the axiom registry has
+  2,832 declarations.  `lake build Boltzmann` completes in 9,036 jobs.

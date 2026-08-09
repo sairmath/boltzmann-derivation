@@ -2931,3 +2931,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition53RelabelOneLayerCMolecule
 #print axioms Boltzmann.HardSphere.definition53RelabelOneLayerCMolecule_particleLabel
 #print axioms Boltzmann.HardSphere.definition51RestrictConfiguration_image
+#print axioms Boltzmann.HardSphere.definition53MoleculePartialTrajectory_eq_partialTrajectory
+#print axioms Boltzmann.HardSphere.definition53MoleculePartialTrajectory_relabel
