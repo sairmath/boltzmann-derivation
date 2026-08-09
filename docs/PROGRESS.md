@@ -2433,5 +2433,14 @@ and thereby construct
   canonical family, the per-molecule associated transport realizations
   with their flow-map conjugacy, and a global AL'(F) factor family with
   its naturality.
-- The blueprint registry has 4,893 declarations and the axiom registry has
-  2,743 declarations.  `lake build Boltzmann` completes in 9,024 jobs.
+- Audited the chart-free ambient coherence boundary: every ambient
+  realization pins its particle set to the literal image of the line
+  labels, so the label-intertwining clause forces the physical labels to
+  be preserved line by line along every order-preserving non-root
+  relabeling.  Genuine non-root relabelings change labels, so the stated
+  boundary is strictly stronger than the paper's representation
+  independence, which compares the two boundaries only up to the induced
+  permutation of the ambient particles.  The forcing is recorded as a
+  theorem and the permutation-conjugated restatement is staged work.
+- The blueprint registry has 4,894 declarations and the axiom registry has
+  2,744 declarations.  `lake build Boltzmann` completes in 9,025 jobs.

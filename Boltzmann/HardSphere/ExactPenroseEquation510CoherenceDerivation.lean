@@ -33,13 +33,18 @@ variable {d N ell : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
 /-- Chart-free ambient coherence of a uniform carrier boundary family along
 order-preserving non-root relabelings.
 
-The four clauses are exactly the paper's representation independence of the
-equation-(5.10) data: corresponding boundaries embed into the same ambient
-particles with intertwined labels, reconstruct equal standalone cluster
-molecules, and generate equivalent Definition-5.3 interaction events and
-certified overlap-order events at every ambient configuration.  These
-clauses relate the per-molecule boundaries chosen at two molecules, which
-the bare uniform family does not constrain; no inhabitant is asserted. -/
+The clauses relate the per-molecule boundaries chosen at two molecules,
+which the bare uniform family does not constrain; no inhabitant is
+asserted.  Audit (see `ExactPenroseEquation510CoherenceAudit`): because
+every ambient realization pins its particle set to the literal image of
+the line labels, the label-intertwining clause forces the physical labels
+to be preserved along every relabeling
+(`Definition57ExactEquation510AmbientCoherenceBoundary.labels_preserved`),
+so this boundary is strictly stronger than the paper's representation
+independence, which compares the two boundaries only up to the induced
+permutation of the ambient particles.  The permutation-conjugated
+restatement is staged work; the derivations below remain valid for any
+inhabitant. -/
 structure Definition57ExactEquation510AmbientCoherenceBoundary
     (truncated : Definition53TruncatedPartialDynamicsRealization
       d N epsilon tau Lambda Gamma rule)
