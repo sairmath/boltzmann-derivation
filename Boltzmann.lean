@@ -305,6 +305,7 @@ import Boltzmann.Main.StatementCandidate
 import Boltzmann.Molecule.AllODeletionNormalForm
 import Boltzmann.Molecule.AssociatedIntegral
 import Boltzmann.Molecule.AssociatedIntegralNaturality
+import Boltzmann.Molecule.AssociatedReductionAdjacency
 import Boltzmann.Molecule.AssociatedTopologicalReduction
 import Boltzmann.Molecule.AssociatedTransport
 import Boltzmann.Molecule.CMoleculeCSkeleton

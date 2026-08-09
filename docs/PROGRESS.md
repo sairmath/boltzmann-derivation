@@ -2542,5 +2542,12 @@ and thereby construct
   an edge is therefore determined by the piece assigned to the edge,
   closing the event-time comparison across reduction witnesses once the
   pieces themselves are matched.
-- The blueprint registry has 4,941 declarations and the axiom registry has
-  2,791 declarations.  `lake build Boltzmann` completes in 9,030 jobs.
+- Proved the witness-internal adjacency ordering: at a serial collision
+  atom the incoming edge's piece approaches the atom's event from below
+  and the outgoing edge's piece from above, a single piece cannot do
+  both at a participating collision time, so the incoming piece lies
+  entirely below the outgoing one.  Together with the unique order
+  isomorphism between finite linear orders this prepares the per-line
+  monotone comparison of two reduction witnesses.
+- The blueprint registry has 4,946 declarations and the axiom registry has
+  2,796 declarations.  `lake build Boltzmann` completes in 9,031 jobs.

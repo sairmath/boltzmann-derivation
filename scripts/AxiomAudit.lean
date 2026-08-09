@@ -2892,3 +2892,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.TrajectoryLinearPiece.not_participates_of_times_mem_nhds
 #print axioms Boltzmann.Molecule.TrajectoryLinearPiece.collisionTime_unique_of_approaches_bottom
 #print axioms Boltzmann.Molecule.TrajectoryLinearPiece.collisionTime_unique_of_approaches_top
+#print axioms Boltzmann.Molecule.TrajectoryLinearPiece.not_approaches_both_sides
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.serial_lower_approaches
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.serial_upper_approaches
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.serial_pieces_same_particle
+#print axioms Boltzmann.Molecule.AssociatedTopologicalReduction.serial_pieces_ordered
