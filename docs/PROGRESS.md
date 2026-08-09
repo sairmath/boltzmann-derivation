@@ -2759,5 +2759,9 @@ and thereby construct
   clause, governing value, noninteraction subcases, and interaction
   relation transfer between the contexts.  Both sides of the joined-pair
   transport now rest on the same conjugation interface.
-- The blueprint registry has 5,078 declarations and the axiom registry has
-  2,927 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
+- Added the inverse relabel transport of the interaction context and its
+  full edge-interaction ladder, so all transport directions needed for
+  the joined-pair event correspondence — forward and inverse relabeling
+  and the isomorphism side — are now available.
+- The blueprint registry has 5,087 declarations and the axiom registry has
+  2,936 declarations.  `lake build Boltzmann` completes in 9,042 jobs.
