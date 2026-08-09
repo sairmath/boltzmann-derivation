@@ -437,6 +437,144 @@ theorem definition51AmbientComposedPartialFlowMap_relabel
       definition51AmbientComposedPartialFlowMap_apply_not_mem family
         subsets t _ label hall]
 
+/-- Two disjoint-subset families with the same blocks are equal. -/
+theorem Definition51DisjointParticleSubsets.ext_subset {k : ℕ}
+    {A B : Definition51DisjointParticleSubsets N k}
+    (h : ∀ j, A.subset j = B.subset j) : A = B := by
+  cases A
+  cases B
+  simp only [Definition51DisjointParticleSubsets.mk.injEq]
+  exact funext h
+
+/-- Relabel both molecules of a disjoint pair along a label
+permutation. -/
+def definition53RelabelDisjointMoleculePair
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (molecules : Definition53DisjointMoleculePair N ell) :
+    Definition53DisjointMoleculePair N ell where
+  first := definition53RelabelOneLayerCMolecule sigma molecules.first
+  second := definition53RelabelOneLayerCMolecule sigma molecules.second
+  particleSets_disjoint := by
+    show Disjoint (molecules.first.particleSet.image sigma)
+      (molecules.second.particleSet.image sigma)
+    exact (Finset.disjoint_image sigma.injective).mpr
+      molecules.particleSets_disjoint
+
+/-- The composed two-block family of the relabeled pair is the image
+family of the original blocks. -/
+theorem definition53RelabelDisjointMoleculePair_composedSubsets
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (molecules : Definition53DisjointMoleculePair N ell) :
+    (definition53RelabelDisjointMoleculePair sigma
+        molecules).composedSubsets =
+      definition51RelabelDisjointParticleSubsets sigma
+        molecules.composedSubsets := by
+  apply Definition51DisjointParticleSubsets.ext_subset
+  intro j
+  show (if j = 0 then molecules.first.particleSet.image sigma
+      else molecules.second.particleSet.image sigma) =
+    (if j = 0 then molecules.first.particleSet
+      else molecules.second.particleSet).image sigma
+  by_cases hj : j = 0
+  · simp [hj]
+  · simp [hj]
+
+/-- The union subset labels of the pair correspond to the union subset
+labels of the relabeled pair along the permutation. -/
+def definition53RelabelUnionLabelEquiv
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (molecules : Definition53DisjointMoleculePair N ell) :
+    Definition51SubsetLabel molecules.unionParticleSet ≃
+      Definition51SubsetLabel
+        (definition53RelabelDisjointMoleculePair sigma
+          molecules).unionParticleSet :=
+  (definition51SubsetLabelRelabelEquiv sigma
+    molecules.unionParticleSet).trans
+    (Equiv.subtypeEquivRight (fun label => by
+      show label ∈ (molecules.first.particleSet ∪
+          molecules.second.particleSet).image sigma ↔
+        label ∈ molecules.first.particleSet.image sigma ∪
+          molecules.second.particleSet.image sigma
+      rw [Finset.image_union]))
+
+/-- The union-label correspondence acts by the permutation on the
+underlying labels. -/
+@[simp]
+theorem definition53RelabelUnionLabelEquiv_coe
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (molecules : Definition53DisjointMoleculePair N ell)
+    (label : Definition51SubsetLabel molecules.unionParticleSet) :
+    (definition53RelabelUnionLabelEquiv sigma molecules label).1 =
+      sigma label.1 :=
+  rfl
+
+/-- The union-coordinate conjugation induced by a label permutation. -/
+noncomputable def definition53RelabelUnionIndexEquiv
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (molecules : Definition53DisjointMoleculePair N ell) :
+    Fin (Fintype.card
+        (Definition51SubsetLabel molecules.unionParticleSet)) ≃
+      Fin (Fintype.card (Definition51SubsetLabel
+        (definition53RelabelDisjointMoleculePair sigma
+          molecules).unionParticleSet)) :=
+  (Fintype.equivFin _).symm.trans
+    ((definition53RelabelUnionLabelEquiv sigma molecules).trans
+      (Fintype.equivFin _))
+
+/-- Under relabel covariance, the composed union trajectory of the
+relabeled pair at an ambient configuration is conjugate to the composed
+union trajectory of the original pair at the pulled-back configuration,
+under the union-coordinate conjugation. -/
+theorem definition53ComposedUnionTrajectory_relabel
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    (sigma : Equiv.Perm (Definition46ParticleLabel N))
+    (molecules : Definition53DisjointMoleculePair N ell)
+    (z0 : Definition51FullConfiguration d N) :
+    TrajectoryConjugate
+      (definition53ComposedUnionTrajectory truncated molecules
+        (fun label => z0 (sigma label)))
+      (definition53ComposedUnionTrajectory truncated
+        (definition53RelabelDisjointMoleculePair sigma molecules) z0)
+      (definition53RelabelUnionIndexEquiv sigma molecules) := by
+  intro t index
+  have hindex : (Fintype.equivFin (Definition51SubsetLabel
+      (definition53RelabelDisjointMoleculePair sigma
+        molecules).unionParticleSet)).symm
+      (definition53RelabelUnionIndexEquiv sigma molecules index) =
+      definition53RelabelUnionLabelEquiv sigma molecules
+        ((Fintype.equivFin (Definition51SubsetLabel
+          molecules.unionParticleSet)).symm index) := by
+    show (Fintype.equivFin (Definition51SubsetLabel
+        (definition53RelabelDisjointMoleculePair sigma
+          molecules).unionParticleSet)).symm
+      ((Fintype.equivFin (Definition51SubsetLabel
+        (definition53RelabelDisjointMoleculePair sigma
+          molecules).unionParticleSet))
+        (definition53RelabelUnionLabelEquiv sigma molecules
+          ((Fintype.equivFin (Definition51SubsetLabel
+            molecules.unionParticleSet)).symm index))) = _
+    rw [Equiv.symm_apply_apply]
+  show definition51AmbientComposedPartialFlowMap truncated.partialDynamics
+      molecules.composedSubsets t (fun label => z0 (sigma label))
+      ((Fintype.equivFin (Definition51SubsetLabel
+        molecules.unionParticleSet)).symm index).1 =
+    definition51AmbientComposedPartialFlowMap truncated.partialDynamics
+      (definition53RelabelDisjointMoleculePair sigma
+        molecules).composedSubsets t z0
+      ((Fintype.equivFin (Definition51SubsetLabel
+        (definition53RelabelDisjointMoleculePair sigma
+          molecules).unionParticleSet)).symm
+        (definition53RelabelUnionIndexEquiv sigma molecules index)).1
+  rw [hindex, definition53RelabelUnionLabelEquiv_coe,
+    definition53RelabelDisjointMoleculePair_composedSubsets]
+  exact (definition51AmbientComposedPartialFlowMap_relabel hcovariant
+    sigma molecules.composedSubsets t z0
+    ((Fintype.equivFin (Definition51SubsetLabel
+      molecules.unionParticleSet)).symm index).1).symm
+
 end
 
 end Boltzmann.HardSphere
