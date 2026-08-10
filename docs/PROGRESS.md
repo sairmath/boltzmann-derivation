@@ -4023,3 +4023,34 @@ and thereby construct
   forward-fiber aggregate.  They do not silently recover an independently
   specified singleton printed-pair term.  The equation-(5.25) extensional
   source boundary and those factorization/majorant inhabitants remain open.
+
+## 2026-08-10 - Proved equation-(5.25) boundary and paper-root equation-(5.17) series
+
+- Proved exact lower-branch edge-pair ancestry for every retained and newly
+  inserted O-atom, together with naturality of the complete all-O-deletion
+  edge map under the global normal-form isomorphism.  Injectivity of edge
+  transport recovers the oriented possible-overlap endpoints and carries the
+  first selected forest to the second.
+- Inhabited the extensional reconstruction and forest-coherence criteria,
+  proved injectivity of the paper-facing source-to-created forgetful map, and
+  supplied the unconditional equation-(5.25) extensional bijection boundary.
+  The stronger raw-identity and hidden trace-witness interfaces remain only
+  audit layers.
+- Defined the exact paper-root realized-pair range and proved canonical
+  equivalences from paper-root created classes and paper-root extensional
+  source classes to that image subtype.  These are exact range theorems; they
+  do not claim broad equation-(5.26) pair coverage or surjectivity.
+- Migrated the concrete equation-(5.17) source and created operator domains to
+  the paper-root subtypes.  The globally proved equation-(5.25) theorem
+  replaces the former
+  `Definition536Equation517PhysicalAmbientSourceCore.equation525` field.
+- Kept the broad pair-family API through a private zero extension.  On the
+  exact paper-root realized range, its pair term is the unique paper-root
+  created operator; outside that range it is proved equal to zero.  Thus no
+  broad root-marker multiplicity remains in the concrete equation-(5.17)
+  series.
+- The next frontier is support-aware: identify the singleton realized-range
+  regular terms with the printed Penrose/complement factorization, dominate
+  the supported error terms, and prove the corresponding summability and
+  majorant statements.  Broad pair reconstruction is neither required nor
+  available as a substitute.
