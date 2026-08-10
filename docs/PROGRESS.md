@@ -3754,3 +3754,26 @@ and thereby construct
 - Both constructors keep the selected deletion family and every dynamics,
   local-governing, associated-flow, and factor premise explicit.  No sibling
   structure, cross-sector law, or duplicate recurrence wrapper was added.
+
+## 2026-08-10 - Exact local domain for O-deletion normalization
+
+- Isolated the weakest edge-local obstruction to the printed Definition-3.10
+  surgery: no fixed end may be incident to an O-atom.  Fixed ends elsewhere
+  in a molecule remain allowed.  On well-formed data this predicate is
+  equivalent to splice admissibility of the automatically selected site at
+  every O-atom.
+- Proved that the predicate is hereditary under every certified O-deletion,
+  including overlapping sites.  Retained target incidences lift through the
+  exact atom and port equivalences, while replacement edge forms are among
+  the bond/free/empty results and can never become fixed.
+- Used canonical at-site surgery and strict O-atom-count descent to construct
+  a complete all-O deletion from this local predicate.  Definition-3.2
+  fullness implies it but is strictly stronger because it excludes fixed
+  ends even on purely C portions.
+- Kept the boundary explicit.  A strict physical exact-`F` countermodel has
+  one O-atom incident to a fixed bottom end; it satisfies the one-layer,
+  root, component, cluster-bound, forest, and no-link clauses, yet admits no
+  O-deletion step or complete deletion.  Thus exact-`F` alone cannot supply
+  the selected deletion families used by the canonical Penrose construction.
+- Exactly five declarations are public and use only the permitted standard
+  axioms.
