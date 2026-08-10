@@ -2948,5 +2948,36 @@ and thereby construct
   criterion.  This removes an auxiliary dependent witness-family input while
   keeping the criterion itself, selected deletions, label hypotheses, and all
   dynamical and factor boundaries explicit.
-- The blueprint registry has 5,191 declarations and the axiom registry has
-  3,038 declarations.  `lake build Boltzmann` completes in 9,058 jobs.
+- Corrected the fixed-`N` molecule domain to the paper's literal condition
+  `p(M) subset [N]`.  Literal label-set containment is equivalent both to
+  pointwise bounds and to nonemptiness of an exact ambient realization, so
+  the new bounded subtype is precisely the realizable sector.
+- Proved that the earlier family over every arbitrarily labeled one-layer
+  molecule is empty on every nontrivial fixed-`N` domain: shifting all labels
+  of a molecule with a line by `N + 1` contradicts the ambient range.  The old
+  canonical equation-(5.15) chain is therefore retained only as conditional
+  algebraic scaffolding, not advertised as a paper-facing endpoint.
+- Introduced the bounded uniform carrier family, its canonical construction
+  from explicitly selected all-O deletions, endpoint-local normal-form
+  witnesses and criterion selection, the bounded carrier-exact Penrose and
+  equation-(5.15) interfaces, and the exact three-clause bounded permuted
+  coherence boundary.  No deletion, confluence, factorized equation-(5.29),
+  or bounded equation-(5.15) inhabitant is asserted at this checkpoint.
+- An independent semantic audit checked the fixed-`N` paper domain, both
+  directions of the ambient-realizability equivalence, the shifted-label
+  obstruction, every bounded interface and covariance orientation, and all
+  19 public declarations.  Strict trust-zero compilation, targeted build,
+  allowed-axiom, import-layer, trust-token, English/CJK, whitespace, and hash
+  checks all passed.
+- Rebuilt the purely algebraic equation-(5.29)-to-(5.15) layer on the bounded
+  domain.  The presentation has the exact transport, truncated-indicator, and
+  complete `AL'(F)` multiplier order; componentwise covariance and parity
+  invariance derive the bounded carrier-exact conjugation law.  The result
+  assumes, rather than fabricates, the three component naturality facts.
+- An independent formula audit compared the bounded presentation directly
+  with equation (5.29), including the sign, composition order, target-to-source
+  coordinate direction, and both multiplier conjugation laws.  All 15 public
+  declarations and projections use only the permitted axioms; strict build,
+  trust, layer, CJK, whitespace, and stable-hash checks passed.
+- The blueprint registry has 5,225 declarations and the axiom registry has
+  3,072 declarations.  `lake build Boltzmann` completes in 9,060 jobs.
