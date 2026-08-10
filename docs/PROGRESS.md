@@ -3718,3 +3718,20 @@ and thereby construct
   exact-`F` carriers do not imply molecule fullness.
 - The module exposes one theorem; every construction and recursive witness is
   private.  Its axiom closure contains only the permitted standard axioms.
+
+## 2026-08-10 - Canonical bounded wiring from proved deletion coherence
+
+- Instantiated canonical bounded endpoint docking with the proved global
+  all-O deletion normal-form criterion.  Every explicitly selected bounded
+  deletion family now supplies the exact permuted ambient coherence required
+  by equation (5.10), with no separate normal-form or fullness premise.
+- Fed that coherence into the existing factorized equation-(5.29) theorem to
+  derive bounded carrier-exact equation (5.15).  Partial-dynamics covariance,
+  the four local governing-value laws, associated-flow conjugacy, and the
+  candidate `AL'(F)` factor naturality remain explicit and unchanged.
+- The selected `globalDeletion` family also remains explicit: global
+  confluence compares complete chains but does not construct one for a
+  fixed-end molecule.  Thus the adapter removes exactly the uniqueness
+  boundary and does not hide the independent deletion-existence boundary.
+- Exactly two declarations are public, and both use only the permitted
+  standard axioms.
