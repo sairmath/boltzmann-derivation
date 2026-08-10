@@ -3612,3 +3612,24 @@ and thereby construct
   import verification, and whitespace checks pass.  The umbrella has 437
   modules, the blueprint registry has 5,660 declarations, and the axiom
   registry has 3,507 declarations.
+
+## 2026-08-10 - Conditional final-target comparison for distinct atoms
+
+- Proved directly that the two composite edge quotient maps of every
+  distinct-atom two-step deletion have the same kernel.  The proof exhausts
+  the two exact serial-pair quotient relations and assumes neither an overlap
+  shape nor a common target.
+- Isolated the remaining local surgery boundary as equality of the two
+  composite edge forms on every source edge.  Under precisely this boundary,
+  constructed an exact isomorphism between the independently built final
+  molecule data, including atoms, ports, edges, particle lines, links,
+  layers, and both endpoint types.
+- Proved that the final isomorphism commutes with both composite edge, line,
+  link, bottom-end, and top-end maps.  Any terminal completion of one branch
+  therefore supplies a line-coherent local diamond.
+- This checkpoint is deliberately conditional: composite edge-form equality
+  for the classified single- and double-bond overlaps is proved separately.
+  No overlapping diamond or unconditional confluence theorem is claimed here.
+- All twelve registered declarations use only the permitted standard axioms.
+  Strict and trust-zero module compilation and the targeted build pass; full
+  repository verification is recorded by the checkpoint commit.
