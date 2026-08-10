@@ -2855,5 +2855,18 @@ and thereby construct
   corresponding clusters follows from the docking witness alone,
   through the pulled-relabeling adapter, the restriction transport, and
   the singleton component alignment.
-- The blueprint registry has 5,123 declarations and the axiom registry has
-  2,970 declarations.  `lake build Boltzmann` completes in 9,054 jobs.
+- Proved the canonical reconstruction line law: after transporting a
+  canonically named restricted line through the reconstruction-data
+  isomorphism, its physical source line is exactly the original source
+  line transported by the Footnote-8 relabeling.  The proof uses the
+  normal-form line law and the explicit singleton-component alignment;
+  the pulled artificial labeling is not used as physical data.
+- Derived the exact physical-label and particle-set covariance of the
+  reconstructed cluster molecule under the induced ambient permutation,
+  and assembled both the pointwise canonical cluster docking datum and
+  the complete cluster-docking family.  The remaining inputs are exactly
+  the selected global deletions, the two ambient-label conditions, and a
+  canonical docking witness for every relabeling; no dynamics or
+  joined-pair premise enters this construction.
+- The blueprint registry has 5,131 declarations and the axiom registry has
+  2,978 declarations.  `lake build Boltzmann` completes in 9,045 jobs.
