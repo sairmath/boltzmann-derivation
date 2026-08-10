@@ -3735,3 +3735,22 @@ and thereby construct
   boundary and does not hide the independent deletion-existence boundary.
 - Exactly two declarations are public, and both use only the permitted
   standard axioms.
+
+## 2026-08-10 - Proved-confluence exact-sector constructors
+
+- Added additive smart constructors for both the complete canonical bounded
+  exact-sector family and its retained-factor geometry-and-dynamics core.
+  Each copies every supplied field literally and derives only the endpoint
+  docking-witness family from proved global O-deletion coherence.
+- The complete-family constructor retains the explicit candidate `AL'(F)`
+  factor family and its factorwise naturality, then composes unchanged with
+  the existing sectorwise equation-(5.15), normalized physical covariance,
+  and Proposition-5.12 recurrence constructors.
+- The core constructor deliberately has no candidate factor input.  It feeds
+  the existing retained-domain adapter directly, so retained datum supply,
+  active-domain naturality, common dynamics, carrier-chart coherence, and
+  normalized exact-`F` coverage remain separate and cannot be mistaken for
+  consequences of deletion confluence.
+- Both constructors keep the selected deletion family and every dynamics,
+  local-governing, associated-flow, and factor premise explicit.  No sibling
+  structure, cross-sector law, or duplicate recurrence wrapper was added.
