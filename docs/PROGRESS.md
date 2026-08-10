@@ -3496,3 +3496,25 @@ and thereby construct
   import verification, and whitespace checks pass.  The umbrella has 431
   modules, the blueprint registry has 5,622 declarations, and the axiom
   registry has 3,469 declarations.
+
+## 2026-08-10 - Replacement-edge arity after O-deletion
+
+- Proved all three edge-local clauses needed for the target line-path
+  certificate: bond orientation, one-port arity of nonempty ends, and zero-
+  port arity of empty ends.  Retained target edges use exact source/target
+  port-fiber equivalences.
+- Treated the two replacement edges through one abstract strand package.  The
+  four Definition-3.10 splice cases give side-cardinality pairs `(1,1)`,
+  `(0,1)`, `(1,0)`, and `(0,0)` for bond/bond, bond/free, free/bond, and
+  free/free respectively.  The upper source half supplies the replacement's
+  bottom port and the lower half its top port, matching Figure 6.
+- The derivation uses only the source line-path certificate and exact raw
+  surgery maps.  It assumes no endpoint transport, target well-formedness,
+  completion, or certified deletion.
+- All three public theorems are independently audited and use only the
+  permitted standard axioms.  Strict and trust-zero module and umbrella
+  compilation, the full build, declaration and axiom audits, trust and
+  import-layer checks, English/CJK and documentation-link checks, generated-
+  import verification, and whitespace checks pass.  The umbrella has 432
+  modules, the blueprint registry has 5,625 declarations, and the axiom
+  registry has 3,472 declarations.
