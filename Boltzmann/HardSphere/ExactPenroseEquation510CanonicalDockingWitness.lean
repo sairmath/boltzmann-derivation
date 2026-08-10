@@ -33,6 +33,20 @@ noncomputable section
 
 variable {N ell : ℕ}
 
+/-- The all-O-deleted target as a labeled molecule, carrying the source
+molecule's labels along the deletion chain.  Only the carrier and
+well-formedness enter the data-level restriction transport; the labels
+make the packaging a labeled molecule so the pulled-relabeling adapters
+apply. -/
+def definition57ExactGlobalDeletionLabeledTarget
+    (M : Definition57OneLayerMolecule ell)
+    (globalDeletion : AllODeletedCMolecule M.molecule.data) :
+    LabeledMolecule where
+  data := globalDeletion.target
+  wellFormed := globalDeletion.wellFormed
+  labels := ⟨globalDeletion.deletion.lineEquiv.symm.toEmbedding.trans
+    M.molecule.labels.toEmbedding⟩
+
 /-- The canonical-family docking premise for one relabeling: a
 line-coherent normal-form witness for the two selected global deletions,
 together with the coherence of its component action with the
