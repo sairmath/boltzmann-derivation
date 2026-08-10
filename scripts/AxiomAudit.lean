@@ -3570,3 +3570,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.ODeletionRawIncidenceAtSiteResult.parentAcyclic
 #print axioms Boltzmann.Molecule.ODeletionRawIncidenceAtSiteResult.layerWellFormed
 #print axioms Boltzmann.Molecule.ODeletionRawIncidenceAtSiteResult.initialLinkWellFormed
+#print axioms Boltzmann.Molecule.ODeletionRawIncidenceAtSiteResult.bondOrientation
+#print axioms Boltzmann.Molecule.ODeletionRawIncidenceAtSiteResult.nonemptyEndsHaveOnePort
+#print axioms Boltzmann.Molecule.ODeletionRawIncidenceAtSiteResult.emptyEndsHaveNoPorts
