@@ -397,6 +397,7 @@ import Boltzmann.Molecule.ODeletionCSkeleton
 import Boltzmann.Molecule.ODeletionDisjointSiteTransport
 import Boltzmann.Molecule.ODeletionEdgeDisjointTargetIso
 import Boltzmann.Molecule.ODeletionLineCoherentNormalForm
+import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
 import Boltzmann.Molecule.ODeletionSameAtomTargetIso
 import Boltzmann.Molecule.OSurgery
 import Boltzmann.Molecule.OvSegment

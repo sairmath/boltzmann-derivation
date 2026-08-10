@@ -3512,3 +3512,17 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.oDeletionSiteOfOAtom_spliceAdmissible_of_full
 #print axioms Boltzmann.Molecule.ODeletion.target_isFull
 #print axioms Boltzmann.Molecule.allODeletedCMolecule_nonempty_of_atSiteExistence_full
+#print axioms Boltzmann.Molecule.RawIncidence.LinePathWellFormed.edgeForm_eq_bond_of_bottom_top_incidence
+#print axioms Boltzmann.Molecule.ODeletionSite.mem_removedEdges_iff_exists_edgeAtAtomOnSide
+#print axioms Boltzmann.Molecule.ODeletionSite.shared_edge_opposite_incidence
+#print axioms Boltzmann.Molecule.ODeletionSite.shared_edge_is_bond
+#print axioms Boltzmann.Molecule.ODeletionSite.shared_edges_uniform_orientation
+#print axioms Boltzmann.Molecule.ODeletionSite.card_inter_removedEdges_le_two
+#print axioms Boltzmann.Molecule.ODeletionSite.shared_edges_uniform_parentVia
+#print axioms Boltzmann.Molecule.ODeletionSite.inter_removedEdges_eq_sidePairs_of_card_eq_two
+#print axioms Boltzmann.Molecule.ODeletionSite.OverlapShape
+#print axioms Boltzmann.Molecule.ODeletionSite.OverlapShape.singleForward
+#print axioms Boltzmann.Molecule.ODeletionSite.OverlapShape.singleBackward
+#print axioms Boltzmann.Molecule.ODeletionSite.OverlapShape.doubleForward
+#print axioms Boltzmann.Molecule.ODeletionSite.OverlapShape.doubleBackward
+#print axioms Boltzmann.Molecule.ODeletionSite.overlapShape_of_nonempty
