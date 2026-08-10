@@ -3541,3 +3541,24 @@ and thereby construct
   link checks, generated-import verification, and whitespace checks pass.  The
   umbrella has 434 modules, the blueprint registry has 5,630 declarations,
   and the axiom registry has 3,477 declarations.
+
+## 2026-08-10 - Canonical O-deletion at every admissible site
+
+- Assembled the canonical target's full well-formedness certificate from the
+  independently proved particle-line path, retained-atom valence, parent
+  acyclicity, layer compatibility, and initial-link compatibility fields.
+  Endpoint transport supplies the target molecule data used by every field.
+- Constructed a concrete completion and `ODeletionAtSiteResult` for every
+  splice-admissible site of every well-formed source.  The construction uses
+  no target-side premise and the resulting deletion is certified to occur at
+  exactly the prescribed site.
+- Proved `ODeletionAtSiteExistenceCriterion` outright.  Thus the earlier
+  site-indexed existence interface is no longer an open boundary; it can now
+  supply each second step of an edge-disjoint critical peak and each recursive
+  deletion step needed by full-molecule normalization.
+- All four public declarations use only the permitted standard axioms.  Strict
+  and trust-zero module and umbrella compilation, the full build, declaration
+  and axiom audits, trust and import-layer checks, English/CJK and
+  documentation-link checks, generated-import verification, and whitespace
+  checks pass.  The umbrella has 435 modules, the blueprint registry has 5,634
+  declarations, and the axiom registry has 3,481 declarations.
