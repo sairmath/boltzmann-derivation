@@ -499,6 +499,15 @@ broad root-marker multiplicity occurs in the concrete equation-(5.17)
 family. The resulting broad pair family still splits into the disjoint
 regular and error branches.
 
+`ExactPenrosePhysicalEquation517PaperRootSupport.lean` performs that split on
+the exact range rather than on the broad printed carrier.  It defines realized
+regular/error pairs, their retained images and genuine complement fibers,
+proves the source series equals the realized regular plus error series, and
+identifies the legacy broad branch and supported complement sums with these
+honest support sums.  Unsupported broad regular complement series and
+retained actual-error operators vanish.  The existing broad retained/fiber
+APIs remain valid for generic consumers.
+
 `ExactPenroseEquation517RetainedFibers.lean` proves exact equivalences from
 each pair branch to a retained representative and its discarded-complement
 fiber. Pair-family summability already transports through this equivalence
@@ -573,6 +582,24 @@ conditional assembly already has the exact theorem
 The separate global error-series `O_1` theorem additionally
 requires pointwise summability of the retained physical-majorant family and
 must not be described as the paper's termwise `O_1` notation.
+
+`ExactPenrosePhysicalEquation517PaperRootSupportedFactorization.lean` now
+isolates the smaller concrete boundary.  Minimal regular data identify each
+supported pair term with a finite supported discarded-block factorization;
+minimal error data provide termwise `O_1` only on the realized error fiber.
+These yield a supported majorant and a broad zero-extended regular aggregate.
+Optional regular/error `FullFlowBridge` structures separately carry universal
+complement-flow summability and the supported equation-(5.6) identity needed
+for the paper-shaped full-flow endpoint.  Neither bridge is constructed from
+support, and the module proves no full equation-(5.6) expansion, positivity,
+countability, or permutation-orbit coverage.
+
+Normalization together with the no-link actual-error condition does not imply
+source- and tail-count-dependent membership in the realized retained image.
+That exact premise remains explicit; the corresponding source actual-error
+operator is zero when it fails.  Migrating the concrete equation-(5.37) and
+equation-(5.38) boundaries from the broad generic APIs to these supported
+boundaries remains open.
 
 ### 5.7 Equations (5.35)--(5.39) and conditional equation (5.33)
 
@@ -969,6 +996,18 @@ built:
   private zero extension preserves the existing broad pair-family API; the
   resulting pair operator is the unique paper-root created operator on the
   exact range and is proved equal to zero off it.
+- `ExactPenrosePhysicalEquation517PaperRootSupport.lean` defines realized
+  regular/error pairs, realized retained images, and genuine realized
+  complement fibers.  It proves the realized regular/error source split,
+  equality with the legacy broad branch and complement series, and zero of
+  unsupported broad regular complement series and retained actual-error
+  operators.
+- `ExactPenrosePhysicalEquation517PaperRootSupportedFactorization.lean`
+  supplies minimal support-indexed regular factorization and error `O_1`
+  boundaries, optional full-flow bridges carrying complement-flow summability
+  plus supported equation (5.6), and a broad zero-extended regular aggregate.
+  Normalized no-link actual-error support does not supply realized image
+  membership; the source- and tail-count-dependent premise remains explicit.
 
 The old equation-(5.25)/(5.26) declarations remain conditional audit
 interfaces where they retain raw carrier identities, hidden trace transport,
@@ -977,9 +1016,11 @@ or broad equation-(5.26) coverage.  The paper-facing extensional equation-
 paper-root forward injectivity, and the exact paper-root realized-range
 equivalence are also proved. Broad printed-pair coverage is false for the
 current static carrier and is not required by the concrete equation-(5.17)
-summation route.  The active local frontier is support-aware identification of
-the singleton realized-range operators with the printed regular terms and
-domination of the supported error terms.
+summation route.  The minimal support-indexed factorization and majorant
+interfaces are now installed, without inhabitants or a full equation-(5.6)
+construction.  The active frontier is to migrate the concrete equation-
+(5.37)--(5.38) boundaries to these interfaces and supply their physical,
+analytic, and orbit-level data.
 
 ## 6. Recommended correctness-review order
 
@@ -1068,8 +1109,11 @@ equivalence with the equation-(5.26) realized range, a conditional
 physical pointwise/operator equation-(5.27) split, and a conditional regular
 Definition-3.17 equation-(5.28) regrouping with physically aligned component
 carriers. It also has exact equation-(5.17) series reindexing, literal
-retained-complement carriers, cap-locked regular/error expansion boundaries,
-and a conditional retained-only physical-shape assembly. The audited
+retained-complement carriers, an honest paper-root realized regular/error
+split with zero unsupported retained families, minimal supported
+factorization/`O1` boundaries and optional full-flow bridges, cap-locked
+regular/error expansion boundaries, and a conditional retained-only
+physical-shape assembly. The audited
 Proposition-5.12 layer additionally has the real signed equation-(5.35)
 series, exact equation-(5.37) factorial arithmetic, the genuine
 already-reindexed post-L1 series used after equation (5.38), the
@@ -1085,8 +1129,9 @@ C-molecule Definition-3.17 contexts and oracle data, extension-invariance
 witnesses, retained strengthened-prescription proof, flow bridge, analytic
 and carrier-bridge witnesses, the concrete created-operator/allowed-factor
 realizations used by the equation-(5.25) source family, support-aware regular
-factorization and error domination on the
-paper-root realized range, localized equation-(5.6) inhabitants, the literal `1_prec`
+factorization and error-domination inhabitants on the paper-root realized
+range, the optional full-flow bridges, migration of the concrete equation-
+(5.37)--(5.38) boundaries, localized equation-(5.6) inhabitants, the literal `1_prec`
 converse, completion of the physical equation-(5.17) identity, the concrete subset/grand-canonical
 reindexing, application of the proved fixed-slice complement-flow identity
 inside the retained projection fibers, strict fiber collapse, Fubini and the
@@ -1135,6 +1180,15 @@ described above:
   proved equal to zero off range.  The global proved equation-(5.25) boundary
   replaces the former source-core boundary field, and no broad root-marker
   multiplicity remains in this concrete series.
+- The exact range now splits into realized regular and error pairs with honest
+  retained images and complement fibers.  The broad branch and complement
+  series equal their realized-support forms, and unsupported regular
+  complement series and retained actual-error operators are zero.
+- Minimal supported regular factorization and error `O1` boundaries are
+  installed. Optional full-flow bridges explicitly store complement-flow
+  summability and supported equation (5.6), while the aggregate regular
+  endpoint is zero-extended to the old broad retained carrier. Normalization
+  plus no links does not imply source/`k` realized actual-error support.
 - The strict created quotient maps surjectively to the coarser Definition-3.3
   quotient on the same representatives. Strict regular/error pair branches
   have canonical one-way projections to `Definition511F` and
@@ -1266,19 +1320,22 @@ Raw retained/discarded recombination and paper-root forward-map injectivity
 are now proved, as are the paper-facing equation-(5.25) extensional boundary
 and the exact paper-root source/created-to-realized-range equivalences.  The
 concrete equation-(5.17) pair operator is singleton on that range and zero off
-it. Physical-chart compatibility, concrete orbit summability, support-aware
-identification with the required printed regular/Penrose formula, and
-domination of the supported error terms remain parallel obligations. Broad
+it.  Honest realized regular/error carriers, support-series equalities,
+minimal factorization/majorant boundaries, and the broad zero-extended regular
+aggregate are also installed.  Their physical inhabitants, optional
+full-flow bridges, and migration into the concrete equation-(5.37)--(5.38)
+boundaries remain open, as do physical-chart compatibility and concrete orbit
+summability. Broad
 pair-carrier reconstruction or surjectivity is neither proved nor needed and
 must not replace the precise realized-range obligations.
 
 ## 9. Current audit delta after the handoff snapshot
 
 The repository has advanced beyond the metrics and equation-(5.38) frontier
-recorded in Sections 3 and 8.  The current verified checkpoint has an
-9,119-job umbrella build, 464 Lean files in the trust scan, 463 project
-modules and 872 internal import edges, 5,795 declarations in the blueprint
-index, and 3,642 declarations in the axiom audit.  The permitted axiom set is
+recorded in Sections 3 and 8.  The current verified checkpoint has a
+9,121-job umbrella build, 465 umbrella imports, 466 Lean files in the trust
+scan, 465 project modules and 876 internal import edges, 5,853 declarations
+in the blueprint index, and 3,700 declarations in the axiom audit.  The permitted axiom set is
 still exactly `Classical.choice`, `Quot.sound`, and `propext`; the umbrella
 also compiles with `--trust=0`.
 
