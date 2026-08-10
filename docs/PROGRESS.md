@@ -3315,3 +3315,37 @@ and thereby construct
   link checks, generated-import verification, and whitespace checks pass.
   The umbrella has 423 modules, the blueprint registry has 5,530 declarations,
   and the axiom registry has 3,377 declarations.
+
+## 2026-08-10 - Exact-sector regular coverage for retained factors
+
+- Defined the maximal presently realizable retained domain by activating
+  exactly the bounded molecules for which the complete retained datum type is
+  inhabited.  Its normalized exact-`F` coverage theorem is a literal `iff`
+  with pointwise datum inhabitation, so classical selection packages existing
+  witnesses without manufacturing the missing inverse construction.
+- Defined the intended active predicate at fixed `N` as regular exact-`F`
+  together with the exact equation `|M|_p = N`.  For a bounded molecule this
+  equality forces its injective label set to exhaust `[N]`; the resulting
+  Remark-5.13 normalization is now an explicit theorem and does not choose a
+  canonical ordering of the labels.  A pointwise retained-datum supply builds
+  this exact domain and proves coverage of every normalized regular exact-`F`
+  representative.
+- Packaged the complete remaining coherent supply: pointwise retained data
+  including factor locality, residual-factor naturality, active common
+  dynamics, and ambient-chart coherence.  It installs the precise domain in
+  the canonical exact-sector family and derives the normalized physical
+  equation-(5.15) covariance.  Common-dynamics and chart fields remain
+  independent semantic certificates and are not used as covariance premises.
+- No selection inverse, all-O deletion, retained-boundary construction,
+  factor-locality proof, active-index transport, or interaction-context
+  covariance is asserted.  The source-exact predicate alone does not provide
+  those data, and the current physical equation-(5.26) coverage covers only
+  one projection and a narrower link-free domain.
+- All 17 public constants, including every structure projection and excluding
+  the generated constructor, are independently audited and use only the
+  permitted standard axioms.  Strict and trust-zero module and umbrella
+  compilation, the 9,080-job full build, declaration and axiom audits, trust
+  and import-layer checks, English/CJK and documentation-link checks,
+  generated-import verification, and whitespace checks pass.  The umbrella
+  has 424 modules, the blueprint registry has 5,547 declarations, and the
+  axiom registry has 3,394 declarations.
