@@ -2917,5 +2917,15 @@ and thereby construct
   case facts; all particle-set, physical-label, and raw-edge fields follow
   from canonical cluster docking and reconstruction naturality, so no
   global presentation-alignment or edge-coherence premise remains.
-- The blueprint registry has 5,176 declarations and the axiom registry has
-  3,023 declarations.  `lake build Boltzmann` completes in 9,052 jobs.
+- Packaged aligned and swapped joined-pair docking as the two constructors
+  of one oriented docking type.  Either constructor proves exactly the
+  target-event versus pulled-source-event equivalence, and oriented docking
+  now assembles the joined-pair clause of the permuted ambient coherence
+  boundary without choosing a global presentation orientation.
+- Constructed canonical swapped joined-pair docking from the swapped branch
+  of the presentation dichotomy.  The crossed endpoint equalities determine
+  all eight fields from the same canonical cluster and raw-edge naturality
+  theorems used in the aligned branch; no cross-component ordering premise
+  is introduced.
+- The blueprint registry has 5,182 declarations and the axiom registry has
+  3,029 declarations.  `lake build Boltzmann` completes in 9,054 jobs.
