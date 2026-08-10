@@ -2850,5 +2850,10 @@ and thereby construct
   the canonical component restriction of that target for a general
   deletion choice, so the docking isomorphism is the pulled-adapter
   restriction transport of the witness's target isomorphism.
-- The blueprint registry has 5,119 declarations and the axiom registry has
-  2,966 declarations.  `lake build Boltzmann` completes in 9,054 jobs.
+- Constructed the canonical docking isomorphism: the molecule-data
+  isomorphism between the reconstructed cluster carriers of
+  corresponding clusters follows from the docking witness alone,
+  through the pulled-relabeling adapter, the restriction transport, and
+  the singleton component alignment.
+- The blueprint registry has 5,123 declarations and the axiom registry has
+  2,970 declarations.  `lake build Boltzmann` completes in 9,054 jobs.

@@ -3067,3 +3067,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.sameMoleculeComponent_of_lineOfEdge_eq
 #print axioms Boltzmann.Molecule.RawIncidenceIso.moleculeComponentEquiv_eq_of_lineEquiv_eq
 #print axioms Boltzmann.HardSphere.definition57ExactGlobalDeletionLabeledTarget
+#print axioms Boltzmann.HardSphere.definition57ExactGlobalDeletionLabeledTarget_data
+#print axioms Boltzmann.HardSphere.moleculeDataIsoCastTarget
+#print axioms Boltzmann.HardSphere.moleculeDataIsoCastSource
+#print axioms Boltzmann.HardSphere.Definition57ExactCanonicalDockingWitness.reconstructionDataIso
