@@ -136,6 +136,89 @@ theorem definition57ExactMoleculePartialTrajectory_relabelConjugate
       relabeling sourceAmbient targetAmbient
       (Identity.equivFin.symm index)).symm
 
+/-- The particle-line matching of a certified overlap schedule transfers
+to the transported reduction: the transported segment-piece assignment
+follows the target molecule's line ownership. -/
+theorem definition57ExactCertifiedOverlapSchedule_particleLines_isoTransport
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    {source target : Definition57OneLayerMolecule ell}
+    (relabeling : Definition57OrderPreservingNonrootRelabeling
+      source.molecule target.molecule)
+    (sourceAmbient : Definition57ExactAmbientRealization N source)
+    (targetAmbient : Definition57ExactAmbientRealization N target)
+    (z0 : Definition51FullConfiguration d N)
+    (schedule : Definition57ExactCertifiedOverlapSchedule truncated
+      source sourceAmbient
+      (fun label => z0
+        (definition57ExactEquation510InducedAmbientPermutation relabeling
+          sourceAmbient targetAmbient label)))
+    (edge : target.molecule.data.incidence.Edge) :
+    ((schedule.reduction.isoTransport relabeling.dataIso
+        (definition57ExactMoleculePartialTrajectory_relabelConjugate
+          hcovariant relabeling sourceAmbient targetAmbient z0)
+        target.molecule.wellFormed).segmentPieceEquiv
+      (target.molecule.data.incidence.maximalOvSegmentOf
+        edge)).1.particle =
+      Identity.equivFin
+        (target.molecule.data.incidence.lineOfEdge edge) := by
+  have hseg : relabeling.dataIso.incidenceIso.cSkeletonEdgeEquiv.symm
+      (target.molecule.data.incidence.maximalOvSegmentOf edge) =
+    source.molecule.data.incidence.maximalOvSegmentOf
+      (relabeling.dataIso.incidenceIso.edgeEquiv.symm edge) := by
+    apply relabeling.dataIso.incidenceIso.cSkeletonEdgeEquiv.injective
+    rw [Equiv.apply_symm_apply,
+      RawIncidenceIso.cSkeletonEdgeEquiv_maximalOvSegmentOf,
+      Equiv.apply_symm_apply]
+  show ((relabeling.dataIso.incidenceIso.cSkeletonEdgeEquiv.symm.trans
+      (schedule.reduction.segmentPieceEquiv.trans
+        ((definition57ExactMoleculePartialTrajectory_relabelConjugate
+          hcovariant relabeling sourceAmbient targetAmbient
+          z0).maximalPieceEquiv.trans
+          (maximalPieceHorizonCast
+            (associatedTransportTime_eq_of_bounds
+              relabeling.dataIso.bounds_eq tau)))))
+      (target.molecule.data.incidence.maximalOvSegmentOf
+        edge)).1.particle =
+    Identity.equivFin (target.molecule.data.incidence.lineOfEdge edge)
+  simp only [Equiv.trans_apply, maximalPieceHorizonCast_particle,
+    TrajectoryConjugate.maximalPieceEquiv_particle]
+  rw [hseg, schedule.particleLines
+    (relabeling.dataIso.incidenceIso.edgeEquiv.symm edge)]
+  have hline := relabeling.dataIso.incidenceIso.lineOfEdge_map
+    (relabeling.dataIso.incidenceIso.edgeEquiv.symm edge)
+  rw [Equiv.apply_symm_apply] at hline
+  show relabeling.dataIso.incidenceIso.lineIndexEquiv
+      (Identity.equivFin (source.molecule.data.incidence.lineOfEdge
+        (relabeling.dataIso.incidenceIso.edgeEquiv.symm edge))) =
+    Identity.equivFin (target.molecule.data.incidence.lineOfEdge edge)
+  rw [hline]
+  show Identity.equivFin (relabeling.dataIso.incidenceIso.lineEquiv
+      (Identity.equivFin.symm (Identity.equivFin
+        (source.molecule.data.incidence.lineOfEdge
+          (relabeling.dataIso.incidenceIso.edgeEquiv.symm edge))))) = _
+  rw [Equiv.symm_apply_apply]
+
+/-- The transported overlap embedding reads the source event through the
+atom correspondence and maps its unordered pair by the index
+conjugation. -/
+theorem AssociatedAtomEventCorrespondence.isoTransport_overlapEmbedding_pair
+    {d n n' : ℕ} {sourceData targetData : MoleculeData} {epsilon : ℝ}
+    {gamma : RawTrajectory d n} {gamma' : RawTrajectory d n'}
+    {e : Fin n ≃ Fin n'} {tau : ℝ≥0}
+    (iso : MoleculeDataIso sourceData targetData)
+    (h : TrajectoryConjugate gamma gamma' e)
+    (events : AssociatedAtomEventCorrespondence sourceData epsilon gamma
+      tau)
+    (atom : targetData.incidence.OverlapAtom) :
+    ((events.isoTransport iso h).overlapEmbedding atom).1.2 =
+      Sym2.map e
+        ((events.overlapEmbedding
+          (iso.incidenceIso.overlapAtomEquiv.symm atom)).1.2) :=
+  rfl
+
 end
 
 end Boltzmann.HardSphere
