@@ -2794,5 +2794,10 @@ and thereby construct
   two-element finsets with distinct presentations present the same
   unordered pair, so the line pair is natural regardless of the
   classical bottom-port choices.
-- The blueprint registry has 5,099 declarations and the axiom registry has
-  2,947 declarations.  `lake build Boltzmann` completes in 9,048 jobs.
+- Completed the O-atom event-pair law under transport: a target layer
+  O-atom pulls back along the isomorphism, its particle pair is the
+  index-conjugated pair of the pullback, and the transported overlap
+  embedding displays exactly the target pair.  All three clauses of the
+  certified overlap schedule now transport.
+- The blueprint registry has 5,103 declarations and the axiom registry has
+  2,951 declarations.  `lake build Boltzmann` completes in 9,048 jobs.

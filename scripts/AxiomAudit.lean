@@ -3048,3 +3048,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.sym2_mk_eq_of_pair_eq
 #print axioms Boltzmann.HardSphere.RawIncidenceIso.bottomPortsAt_map
 #print axioms Boltzmann.HardSphere.definition57ExactOAtomLinePair_map
+#print axioms Boltzmann.HardSphere.definition57LayerOAtomPullback
+#print axioms Boltzmann.HardSphere.definition57LayerOAtomPullback_val
+#print axioms Boltzmann.HardSphere.definition57ExactOAtomParticlePair_map
+#print axioms Boltzmann.HardSphere.definition57ExactCertifiedOverlapSchedule_eventPair_isoTransport
