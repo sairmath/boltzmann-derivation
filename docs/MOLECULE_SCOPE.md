@@ -1630,9 +1630,12 @@ permutation-orbit coverage.
 
 The normalized no-link actual-error predicate does not imply that the class
 at a particular source and tail count lies in the paper-root realized retained
-image.  `Definition538Equation517PhysicalActualErrorHasPaperRootRealizedSupport`
-keeps that source- and `k`-dependent membership explicit; when it fails, the
-source actual-error operator is proved zero.  The existing concrete
+image.  The downstream module
+`HardSphere/Proposition512Equation536PhysicalActualErrorPaperRootSupport.lean`
+keeps `Definition538Equation517PhysicalActualErrorHasPaperRootRealizedSupport`
+as that explicit source- and `k`-dependent premise; when it fails, the source
+actual-error operator is proved zero.  This split keeps the support-only
+factorization module independent of equation-(5.38) consumers.  The existing concrete
 equation-(5.37)--(5.38) boundaries have not yet been migrated to these
 support-indexed inputs.
 

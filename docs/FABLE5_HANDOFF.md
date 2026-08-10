@@ -594,10 +594,15 @@ for the paper-shaped full-flow endpoint.  Neither bridge is constructed from
 support, and the module proves no full equation-(5.6) expansion, positivity,
 countability, or permutation-orbit coverage.
 
-Normalization together with the no-link actual-error condition does not imply
-source- and tail-count-dependent membership in the realized retained image.
-That exact premise remains explicit; the corresponding source actual-error
-operator is zero when it fails.  Migrating the concrete equation-(5.37) and
+`Proposition512Equation536PhysicalActualErrorPaperRootSupport.lean` is the
+downstream bridge to a literal normalized no-link actual-error sector.
+Normalization together with the no-link condition does not imply source- and
+tail-count-dependent membership in the realized retained image.  That exact
+premise remains explicit; the corresponding source actual-error operator is
+zero when it fails.  Keeping this bridge separate prevents the support-only
+factorization module from importing equation-(5.38) consumers.
+
+Migrating the concrete equation-(5.37) and
 equation-(5.38) boundaries from the broad generic APIs to these supported
 boundaries remains open.
 
@@ -1006,8 +1011,10 @@ built:
   supplies minimal support-indexed regular factorization and error `O_1`
   boundaries, optional full-flow bridges carrying complement-flow summability
   plus supported equation (5.6), and a broad zero-extended regular aggregate.
-  Normalized no-link actual-error support does not supply realized image
-  membership; the source- and tail-count-dependent premise remains explicit.
+- `Proposition512Equation536PhysicalActualErrorPaperRootSupport.lean` keeps
+  normalized/no-link actual-error realized-image membership as an explicit
+  source- and tail-count-dependent premise and proves the source operator is
+  zero when that premise fails.
 
 The old equation-(5.25)/(5.26) declarations remain conditional audit
 interfaces where they retain raw carrier identities, hidden trace transport,
@@ -1333,8 +1340,8 @@ must not replace the precise realized-range obligations.
 
 The repository has advanced beyond the metrics and equation-(5.38) frontier
 recorded in Sections 3 and 8.  The current verified checkpoint has a
-9,121-job umbrella build, 465 umbrella imports, 466 Lean files in the trust
-scan, 465 project modules and 876 internal import edges, 5,853 declarations
+9,122-job umbrella build, 466 umbrella imports, 467 Lean files in the trust
+scan, 466 project modules and 877 internal import edges, 5,853 declarations
 in the blueprint index, and 3,700 declarations in the axiom audit.  The permitted axiom set is
 still exactly `Classical.choice`, `Quot.sound`, and `propext`; the umbrella
 also compiles with `--trust=0`.

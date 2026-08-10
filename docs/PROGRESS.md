@@ -4084,7 +4084,9 @@ and thereby construct
   `Definition538Equation517PhysicalActualErrorHasPaperRootRealizedSupport`.
   Normalization plus the no-link actual-error condition does not imply this
   source- and tail-count-dependent membership.  When it fails, the source
-  actual-error operator is zero.
+  actual-error operator is zero.  The declaration now lives in the downstream
+  `Proposition512Equation536PhysicalActualErrorPaperRootSupport.lean` sibling,
+  so the support-only factorization module has no equation-(5.38) dependency.
 - The next implementation frontier is migration of the concrete equation-
   (5.37)--(5.38) boundaries to these support-indexed APIs, followed by
   construction of the optional full-flow, physical factorization, `O_1`,
