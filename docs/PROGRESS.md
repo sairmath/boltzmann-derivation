@@ -3848,3 +3848,24 @@ and thereby construct
   the image vanish.
 - Exactly three declarations are public and use only the permitted standard
   axioms.
+
+## 2026-08-10 - Canonical equation-(5.10) boundary on regular split support
+
+- Converted the regular retained coordinate of an explicit physical
+  equation-(5.26) split into the exact one-layer carrier used by equation
+  (5.10).  The split's retained-label theorem supplies the ambient `[1,N]`
+  bound, while physical labels provide injectivity.
+- Chose a complete deletion only at that retained endpoint and used it to
+  construct the canonical cluster reconstruction, ambient chart, and joined
+  pair presentations of `Definition57ExactEquation510CarrierBoundary`.
+- For two regular split endpoints, proved global deletion confluence supplies
+  the exact line-coherent docking witness under an order-preserving nonroot
+  relabeling.  The deletion choices in the boundary and docking definitions
+  are definitionally identical.
+- This is a support-relative constructor, not an exact-`F` coverage theorem.
+  Wiring the resulting boundary into retained equation-(5.29) data still
+  requires common dynamics, chart coherence, local governing covariance, and
+  `AL'(F)` naturality; recurrence-wide use still requires image coverage or
+  off-image vanishing.
+- Exactly three definitions are public and use only the permitted standard
+  axioms.
