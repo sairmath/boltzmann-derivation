@@ -3508,3 +3508,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.ODeletionEdgeDisjointSecondSteps.nonempty_of_atSiteExists
 #print axioms Boltzmann.Molecule.ODeletionEdgeDisjointSecondSteps.nonempty_of_atSiteExistenceCriterion
 #print axioms Boltzmann.Molecule.oDeletionLineCoherentTerminalDiamondCriterion_of_atSiteExistence
+#print axioms Boltzmann.Molecule.oDeletionSiteOfOAtom
+#print axioms Boltzmann.Molecule.oDeletionSiteOfOAtom_spliceAdmissible_of_full
+#print axioms Boltzmann.Molecule.ODeletion.target_isFull
+#print axioms Boltzmann.Molecule.allODeletedCMolecule_nonempty_of_atSiteExistence_full

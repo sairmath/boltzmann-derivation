@@ -3375,3 +3375,28 @@ and thereby construct
   checks, generated-import verification, and whitespace checks pass.  The
   umbrella has 425 modules, the blueprint registry has 5,560 declarations,
   and the axiom registry has 3,407 declarations.
+
+## 2026-08-10 - Automatic deletion sites and full normalization
+
+- Constructed a complete oriented O-deletion site from every O-atom of
+  well-formed molecule data.  The two bottom ports are classically ordered,
+  their particle-line traversals determine the two top edges, and path
+  uniqueness plus parent acyclicity prove the four edge identities and two
+  line owners are distinct.  No naturality of the chosen branch ordering is
+  asserted.
+- Proved that Definition-3.2 fullness supplies splice admissibility of every
+  automatically selected site.  Atomic incidence excludes empty ends and
+  fullness excludes fixed ends, leaving exactly the four bond/free cases of
+  Definition 3.10.  Certified O-deletion preserves fullness.
+- Consequently, the explicit site-indexed target-existence criterion now
+  yields an all-O-deleted C-molecule for every full well-formed source.  The
+  construction recurses on the strictly decreasing finite number of O-atoms;
+  no target surgery constructor, confluence theorem, or deletion-order
+  uniqueness is assumed or derived.
+- All four public declarations are independently audited and use only the
+  permitted standard axioms.  Strict and trust-zero module and umbrella
+  compilation, the full build, declaration and axiom audits, trust and
+  import-layer checks, English/CJK and documentation-link checks, generated-
+  import verification, and whitespace checks pass.  The umbrella has 426
+  modules, the blueprint registry has 5,564 declarations, and the axiom
+  registry has 3,411 declarations.
