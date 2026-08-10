@@ -3400,3 +3400,26 @@ and thereby construct
   import verification, and whitespace checks pass.  The umbrella has 426
   modules, the blueprint registry has 5,564 declarations, and the axiom
   registry has 3,411 declarations.
+
+## 2026-08-10 - Overlapping O-deletion site classification
+
+- Classified every shared removed edge of two deletion sites at distinct
+  O-atoms.  Path well-formedness forces the edge to be a bond joining those
+  atoms on opposite local sides, while parent acyclicity forces every shared
+  bond between the pair to have one common orientation.
+- Proved that the two four-edge sets can intersect in at most two identities.
+  A nonempty overlap therefore has exactly one of four shapes: one forward
+  bond, one backward bond, two forward bonds, or two backward bonds.  The
+  double cases retain both direct and swapped strand pairings, so two
+  parallel bonds are not silently excluded.
+- This is an incidence classification only.  No post-deletion transport of
+  the adjacent site, second deletion target, common target, or critical-pair
+  diamond is constructed.  Those are the remaining overlapping-surgery
+  obligations.
+- All 14 public declarations and inductive constructors are independently
+  audited and use only the permitted standard axioms.  Strict and trust-zero
+  module and umbrella compilation, the full build, declaration and axiom
+  audits, trust and import-layer checks, English/CJK and documentation-link
+  checks, generated-import verification, and whitespace checks pass.  The
+  umbrella has 427 modules, the blueprint registry has 5,578 declarations,
+  and the axiom registry has 3,425 declarations.
