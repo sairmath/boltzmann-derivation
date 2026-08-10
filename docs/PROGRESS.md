@@ -2892,5 +2892,19 @@ and thereby construct
   prove that reconstructed deleted edges commute with the original
   relabeling.  This supplies the edge square needed by canonical
   joined-pair docking.
-- The blueprint registry has 5,141 declarations and the axiom registry has
-  2,988 declarations.  `lake build Boltzmann` completes in 9,048 jobs.
+- Proved full swap symmetry of Definition 5.3's edge-interaction event.
+  Reversing the two disjoint molecule slots preserves their physical union,
+  conjugates the composed trajectory by the identity-on-labels coordinate
+  equivalence, swaps the two reduction witnesses and selected edges, and
+  preserves the unordered particle pair.  Under the existing rule
+  relabel-equivariance premise, the pre-collision, no-overlap, governing,
+  truncated-overlap, noninteraction, and interaction predicates are all
+  equivalent after the swap.
+- Upgraded reconstructed deleted-edge naturality to literal raw-edge
+  equality using the singleton maximal-ov-segment property of C-molecules.
+  Added generic target-cluster casts for a cluster-docking isomorphism and
+  proved that its particle-set and label laws survive the cast.  These are
+  exactly the carrier-level ingredients for both aligned and swapped
+  canonical joined-pair docking.
+- The blueprint registry has 5,166 declarations and the axiom registry has
+  3,013 declarations.  `lake build Boltzmann` completes in 9,050 jobs.
