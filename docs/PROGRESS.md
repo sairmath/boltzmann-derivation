@@ -3518,3 +3518,26 @@ and thereby construct
   import verification, and whitespace checks pass.  The umbrella has 432
   modules, the blueprint registry has 5,625 declarations, and the axiom
   registry has 3,472 declarations.
+
+## 2026-08-10 - Exact particle-line contraction after O-deletion
+
+- Proved the complete oriented particle-line certificate for every raw
+  O-deletion target.  Lines disjoint from the deleted atom map constructor by
+  constructor, while either deleted strand contracts its unique two-edge site
+  transition to the corresponding replacement edge.  The free/free line with
+  only the deleted atom contracts to the target's single empty edge.
+- Recorded exact quotient edge and retained-atom lists throughout the
+  contraction.  Their no-duplicate proofs and exact finite carriers supply the
+  complete target edge fiber, and endpoint transport identifies the chosen
+  bottom and top ends on every transported line.
+- Proved both target atom-valence clauses from exact retained-port fiber
+  equivalences.  Together with replacement-edge orientation and arity, this
+  yields the full target `LinePathWellFormed` certificate from only the source
+  path certificate, raw surgery, and endpoint transport.  No target
+  well-formedness, completion, or certified deletion premise is used.
+- The five public theorems use only the permitted standard axioms.  Strict and
+  trust-zero module and umbrella compilation, the full build, declaration and
+  axiom audits, trust and import-layer checks, English/CJK and documentation-
+  link checks, generated-import verification, and whitespace checks pass.  The
+  umbrella has 434 modules, the blueprint registry has 5,630 declarations,
+  and the axiom registry has 3,477 declarations.
