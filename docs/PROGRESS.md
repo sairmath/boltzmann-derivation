@@ -3562,3 +3562,29 @@ and thereby construct
   documentation-link checks, generated-import verification, and whitespace
   checks pass.  The umbrella has 435 modules, the blueprint registry has 5,634
   declarations, and the axiom registry has 3,481 declarations.
+
+## 2026-08-10 - Full-molecule normalization and confluence frontier
+
+- Instantiated the automatic normalization recursion with the proved
+  site-indexed existence criterion.  Every full well-formed molecule now has
+  a complete Definition-3.11 all-O-deletion result, with no deletion-choice or
+  target-existence premise.
+- Removed the existence premise from both orders of every edge-disjoint local
+  peak.  Globally, the existing line-coherent diamond reduction now requires
+  only normalization plus diamonds for overlapping deletions at distinct
+  O-atoms; no separate site or second-step boundary remains.
+- Defined the honest full-source local and global line-coherent criteria.  A
+  terminating Newman induction transports fullness across exact source
+  isomorphisms and proves full-source global normal-form uniqueness from the
+  local criterion.  Same-atom peaks and edge-disjoint peaks are discharged,
+  so the sole remaining input is the overlapping distinct-atom case.
+- Kept the full-source restriction explicit.  General well-formed molecule
+  data may contain fixed ends, while Definition 3.10 and the current splice
+  relation only cover bonds and free ends; no unsupported global normalization
+  or confluence theorem is asserted.
+- All seven public declarations use only the permitted standard axioms.
+  Strict and trust-zero module and umbrella compilation, the full build,
+  declaration and axiom audits, trust and import-layer checks, English/CJK and
+  documentation-link checks, generated-import verification, and whitespace
+  checks pass.  The umbrella has 436 modules, the blueprint registry has 5,641
+  declarations, and the axiom registry has 3,488 declarations.
