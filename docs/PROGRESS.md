@@ -2991,5 +2991,35 @@ and thereby construct
   and operator equivalence has the required target-to-source orientation.
   Strict compilation, build, declarations, permitted axioms, trust, layers,
   English/CJK, whitespace, and stable-hash checks all passed.
-- The blueprint registry has 5,228 declarations and the axiom registry has
-  3,075 declarations.  `lake build Boltzmann` completes in 9,061 jobs.
+- Built the exact-sector adapter from `N`-indexed bounded Penrose families to
+  the normalized physical covariance boundary.  Normalized representatives
+  select `N=|M|_p`, physical isomorphisms preserve that index, and the total
+  legacy carrier extension uses a zero fallback only on arbitrary labelings
+  outside the bounded branch.  Per-sector equation (5.15), or directly
+  per-sector equation-(5.29) component naturality, now proves the minimal
+  recurrence covariance without a cross-`N` premise.
+- Named the separate ambient-cap stability frontier.  A monotone embedding
+  puts an `n`-bounded molecule into any `N`-bounded domain with `n <= N`, but
+  identifying the two sector operators requires the explicit law
+  `P_N(lift M) = P_n(M)`.  Current grand-canonical sector data contains no such
+  locality or stabilization theorem, and the formalization does not infer it.
+- An independent sector audit verified the exact normalized-sector choice,
+  the target-to-source same-sector transport, zero-fallback elimination,
+  absence of any cross-`N` premise in the covariance proof, direction of the
+  named stability law, and the data-only grand-canonical selector.  All 14
+  declarations passed strict compilation, build, trust, layers, permitted
+  axioms, English/CJK, whitespace, and stable-hash checks.
+- Completed the factorized equation-(5.10)-to-(5.29)-to-(5.15) wiring on the
+  bounded domain.  The certified cluster, joined-pair, and order factor product
+  has the exact truncated-indicator chart semantics; bounded event coherence
+  derives factor naturality, and actual flow conjugacy plus bounded `AL'(F)`
+  naturality derives bounded equation (5.15) without assuming assembled
+  operator covariance.
+- An independent formula audit checked the finite-product reindexing direction,
+  all three event-to-factor covariance proofs, the certified equation-(5.10)
+  chart identity, equation-(5.29) multiplier order and sign, the associated
+  flow conjugation direction, and non-circularity of the final endpoint.  All
+  22 declarations and projections passed strict build, permitted-axiom, trust,
+  layer, English/CJK, whitespace, and stable-hash checks.
+- The blueprint registry has 5,264 declarations and the axiom registry has
+  3,111 declarations.  `lake build Boltzmann` completes in 9,063 jobs.
