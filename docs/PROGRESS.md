@@ -2979,5 +2979,17 @@ and thereby construct
   coordinate direction, and both multiplier conjugation laws.  All 15 public
   declarations and projections use only the permitted axioms; strict build,
   trust, layer, CJK, whitespace, and stable-hash checks passed.
-- The blueprint registry has 5,225 declarations and the axiom registry has
-  3,072 declarations.  `lake build Boltzmann` completes in 9,060 jobs.
+- Isolated the weakest equation-(5.15) covariance used by the active regular
+  recurrence descent: normalized exact-`F` representatives and physical
+  all-label-preserving isomorphisms only.  A global carrier-exact theorem
+  projects to this boundary, and a pairwise chart lemma transports one exact
+  covariance equality through the normalized coordinate charts without any
+  assertion about unrelated molecules.
+- An independent consumer and coordinate audit confirmed that this is exactly
+  the regular equation-(5.32) covariance cut: the upper-error branch never
+  consumes equation (5.15), target normalization is derived, and every chart
+  and operator equivalence has the required target-to-source orientation.
+  Strict compilation, build, declarations, permitted axioms, trust, layers,
+  English/CJK, whitespace, and stable-hash checks all passed.
+- The blueprint registry has 5,228 declarations and the axiom registry has
+  3,075 declarations.  `lake build Boltzmann` completes in 9,061 jobs.
