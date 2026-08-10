@@ -224,7 +224,8 @@ layer and one positive root number, uniformly over every paper root
 configuration.
 
 Only the concrete source assembly and upper-orbit summability vary with the
-root configuration.  Equation (5.15), finite-coordinate density covariance,
+root configuration.  Normalized physical equation-(5.15) covariance on
+exact regular representatives, finite-coordinate density covariance,
 charted integrability, and upper naturality are common family-level inputs.
 This is `Type`-valued because each source assembly contains concrete
 normalizations and transport data.  No inhabitant is asserted here. -/
@@ -257,8 +258,9 @@ structure Definition512PhysicalConcreteRecurrenceBoundary
     Definition539PhysicalConcreteSourceOrbitAssemblyBoundary data
       decomposition analytic compatibility realBoundary i family sources
         penrose unsignedBlocks realizations actualAssembly z
-  /-- Carrier-exact equation (5.15) for the regular Penrose family. -/
-  equation515 : Definition57Equation515CarrierExact d (i.1 + 1) penrose
+  /-- Equation (5.15) on normalized exact regular physical representatives. -/
+  equation515 : Definition57ExactFNormalizedPhysicalEquation515
+    (parameters.definition57ParametersAt i) s penrose
   /-- Covariance of the preceding truncated density under every finite
   coordinate equivalence. -/
   densityInvariant : Definition57RealDensityFinEquivInvariant
@@ -338,7 +340,8 @@ def of_upperClassSummable
       Definition539PhysicalConcreteSourceOrbitAssemblyBoundary data
         decomposition analytic compatibility realBoundary i family sources
           penrose unsignedBlocks realizations actualAssembly z)
-    (equation515 : Definition57Equation515CarrierExact d (i.1 + 1) penrose)
+    (equation515 : Definition57ExactFNormalizedPhysicalEquation515
+      (parameters.definition57ParametersAt i) s penrose)
     (densityInvariant : Definition57RealDensityFinEquivInvariant
       (definition533PreviousTruncatedDensity data decomposition analytic i))
     (regularIntegrableFamily :

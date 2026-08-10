@@ -84,10 +84,11 @@ Definition-5.11 regular class `tsum`.  Its residual is the supplied actual
 equation-(5.17) error orbit.  The second conjunct bounds that same residual
 by the direct unsigned Definition-5.11 error-class `tsum`.
 
-Regular charted integrability and finite-coordinate density symmetry are
-required because only the regular signed term is descended.  No physical
-signed error-family hypothesis appears: the residual is the actual `O1`
-error, not a signed Penrose error-class surrogate. -/
+Regular charted integrability, normalized physical equation-(5.15)
+covariance on exact regular representatives, and finite-coordinate density
+symmetry are required because only the regular signed term is descended.  No
+physical signed error-family hypothesis appears: the residual is the actual
+`O1` error, not a signed Penrose error-class surrogate. -/
 theorem definition512Equation533_of_integratedBoundary
     {d : ℕ} {parameters : Definition48Parameters}
     (data : Definition48GrandCanonicalDynamics d parameters)
@@ -96,7 +97,8 @@ theorem definition512Equation533_of_integratedBoundary
     (i : Fin parameters.L) (s : ℕ)
     {penrose : Definition57CarrierExactPenroseFamily d (i.1 + 1)}
     (equation515 :
-      Definition57Equation515CarrierExact d (i.1 + 1) penrose)
+      Definition57ExactFNormalizedPhysicalEquation515
+        (parameters.definition57ParametersAt i) s penrose)
     (densityInvariant :
       Definition57RealDensityFinEquivInvariant
         (definition533PreviousTruncatedDensity data decomposition analytic i))

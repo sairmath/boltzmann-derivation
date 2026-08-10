@@ -3021,5 +3021,18 @@ and thereby construct
   flow conjugation direction, and non-circularity of the final endpoint.  All
   22 declarations and projections passed strict build, permitted-axiom, trust,
   layer, English/CJK, whitespace, and stable-hash checks.
-- The blueprint registry has 5,264 declarations and the axiom registry has
-  3,111 declarations.  `lake build Boltzmann` completes in 9,063 jobs.
+- Migrated the active regular recurrence spine in place to the normalized
+  physical equation-(5.15) boundary.  Four exact-`F` helpers prove charted
+  integrand covariance, integrability transport, signed-integral covariance,
+  and paper-root covariance.  Definition-5.11 descent, equation (5.34), the
+  regular Eq. (5.39) and Eq. (5.33) bridges, concrete boundaries, and the final
+  Proposition-5.12 theorem now carry that local premise rather than global
+  covariance over every arbitrarily labeled one-layer molecule.
+- Existing global equation-(5.29) constructors remain compatible by a one-way
+  projection from global carrier covariance to the local boundary.  The
+  upper-error, actual O1 orbit, named `Err`, summability, domination, and final
+  recurrence conclusions are unchanged.  An independent seven-file audit
+  checked all dependent indices and coordinate directions and confirmed that
+  the sole remaining global equation-(5.15) use is this constructor projection.
+- The blueprint registry has 5,268 declarations and the axiom registry has
+  3,115 declarations.  `lake build Boltzmann` completes in 9,063 jobs.
