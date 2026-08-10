@@ -3869,3 +3869,24 @@ and thereby construct
   off-image vanishing.
 - Exactly three definitions are public and use only the permitted standard
   axioms.
+
+## 2026-08-10 - Exact retained-range obstruction in equation (5.26)
+
+- Proved that `NoFixedEndIncidentToOAtom` is preserved and reflected by every
+  complete molecule-data isomorphism.  The exact complete-deletion domain can
+  therefore be descended to the strict physical equation-(5.26) pair quotient.
+- Every explicit split-pair projection satisfies that quotient predicate, and
+  every pair class in the projection range inherits it.  On representatives,
+  the predicate is exactly equivalent to nonempty complete O-deletion.
+- Consequently, pair-projection surjectivity would force every retained
+  coordinate in the broad raw physical pair carrier to be completely
+  O-deletable.  This is only a necessary condition: deletion data does not
+  reconstruct a bounded base, selection forest, schedule, or creation ancestry.
+- The strict fixed-end-at-O countermodel can be completed by an empty discarded
+  complement to a normalized physical regular pair outside this necessary
+  range.  At `Lambda = 2` it also supplies a physical error pair satisfying the
+  Case-2 singleton-frontier condition while remaining outside the range.  Thus
+  the current broad pair projection is not surjective, and the Case-2 frontier
+  is necessary but not sufficient.
+- Exactly seven declarations are public and use only the permitted standard
+  axioms.
