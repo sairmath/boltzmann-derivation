@@ -2927,5 +2927,17 @@ and thereby construct
   all eight fields from the same canonical cluster and raw-edge naturality
   theorems used in the aligned branch; no cross-component ordering premise
   is introduced.
-- The blueprint registry has 5,182 declarations and the axiom registry has
-  3,029 declarations.  `lake build Boltzmann` completes in 9,054 jobs.
+- Discharged the complete canonical joined-pair docking family by applying
+  the exact unordered-pair presentation dichotomy pointwise and selecting
+  the aligned or swapped canonical constructor.  Together with canonical
+  cluster docking this yields the full permuted ambient coherence boundary;
+  the proposition-to-data selection uses only permitted classical choice
+  and adds no mathematical premise.
+- Wired that canonical coherence boundary into equation (5.29), obtaining
+  equation (5.15) with no explicit joined-pair docking input.  The selected
+  deletions and normal-form witnesses, label hypotheses, dynamics covariance,
+  rule equivariance, flow-map conjugacy, and general `AL'(F)` naturality all
+  remain visible; a separate unit-factor endpoint removes only the last
+  factor-naturality input.
+- The blueprint registry has 5,187 declarations and the axiom registry has
+  3,034 declarations.  `lake build Boltzmann` completes in 9,056 jobs.
