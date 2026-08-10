@@ -255,14 +255,13 @@ renaming.  The correspondence of the two layer O-atoms is supplied as an
 equation between their underlying atoms. -/
 theorem definition57ExactOAtomLinePair_map
     {source target : Definition57OneLayerMolecule ell}
-    (relabeling : Definition57OrderPreservingNonrootRelabeling
-      source.molecule target.molecule)
+    (iso : MoleculeDataIso source.molecule.data target.molecule.data)
     (atom : Definition57LayerOAtom source)
     (atom' : Definition57LayerOAtom target)
     (hatom : atom'.1.1 =
-      relabeling.dataIso.incidenceIso.atomEquiv atom.1.1) :
+      iso.incidenceIso.atomEquiv atom.1.1) :
     definition57ExactOAtomLinePair target atom' =
-      Sym2.map relabeling.dataIso.incidenceIso.lineEquiv
+      Sym2.map iso.incidenceIso.lineEquiv
         (definition57ExactOAtomLinePair source atom) := by
   have hpair : Sym2.mk
       (target.molecule.data.incidence.bottomPortPair
@@ -272,11 +271,11 @@ theorem definition57ExactOAtomLinePair_map
         target.molecule.wellFormed.atomsHaveTwoBottomPorts
         atom'.1.1).second =
       Sym2.mk
-        (relabeling.dataIso.incidenceIso.portEquiv
+        (iso.incidenceIso.portEquiv
           (source.molecule.data.incidence.bottomPortPair
             source.molecule.wellFormed.atomsHaveTwoBottomPorts
               atom.1.1).first)
-        (relabeling.dataIso.incidenceIso.portEquiv
+        (iso.incidenceIso.portEquiv
           (source.molecule.data.incidence.bottomPortPair
             source.molecule.wellFormed.atomsHaveTwoBottomPorts
               atom.1.1).second) := by
@@ -288,9 +287,9 @@ theorem definition57ExactOAtomLinePair_map
       target.molecule.wellFormed.atomsHaveTwoBottomPorts
       atom'.1.1).exact_ports,
       show atom'.1.1 =
-        relabeling.dataIso.incidenceIso.atomEquiv atom.1.1 from hatom,
+        iso.incidenceIso.atomEquiv atom.1.1 from hatom,
       RawIncidenceIso.bottomPortsAt_map
-        relabeling.dataIso.incidenceIso atom.1.1,
+        iso.incidenceIso atom.1.1,
       (source.molecule.data.incidence.bottomPortPair
         source.molecule.wellFormed.atomsHaveTwoBottomPorts
           atom.1.1).exact_ports]
@@ -314,20 +313,20 @@ theorem definition57ExactOAtomLinePair_map
   show Sym2.mk
       (target.molecule.data.incidence.lineOfEdge
         (target.molecule.data.incidence.portEdge
-          (relabeling.dataIso.incidenceIso.portEquiv
+          (iso.incidenceIso.portEquiv
             (source.molecule.data.incidence.bottomPortPair
               source.molecule.wellFormed.atomsHaveTwoBottomPorts
               atom.1.1).first)))
       (target.molecule.data.incidence.lineOfEdge
         (target.molecule.data.incidence.portEdge
-          (relabeling.dataIso.incidenceIso.portEquiv
+          (iso.incidenceIso.portEquiv
             (source.molecule.data.incidence.bottomPortPair
               source.molecule.wellFormed.atomsHaveTwoBottomPorts
               atom.1.1).second))) = _
-  rw [relabeling.dataIso.incidenceIso.portEdge_map,
-    relabeling.dataIso.incidenceIso.portEdge_map,
-    relabeling.dataIso.incidenceIso.lineOfEdge_map,
-    relabeling.dataIso.incidenceIso.lineOfEdge_map]
+  rw [iso.incidenceIso.portEdge_map,
+    iso.incidenceIso.portEdge_map,
+    iso.incidenceIso.lineOfEdge_map,
+    iso.incidenceIso.lineOfEdge_map]
   exact (Sym2.map_mk ..).symm
 
 /-- The transported overlap embedding reads the source event through the
@@ -352,61 +351,58 @@ theorem AssociatedAtomEventCorrespondence.isoTransport_overlapEmbedding_pair
 source: kind and layer transfer along the isomorphism. -/
 def definition57LayerOAtomPullback
     {source target : Definition57OneLayerMolecule ell}
-    (relabeling : Definition57OrderPreservingNonrootRelabeling
-      source.molecule target.molecule)
+    (iso : MoleculeDataIso source.molecule.data target.molecule.data)
     (atom' : Definition57LayerOAtom target) :
     Definition57LayerOAtom source :=
-  ⟨⟨relabeling.dataIso.incidenceIso.atomEquiv.symm atom'.1.1, by
-    have h := relabeling.dataIso.incidenceIso.atomKind_map
-      (relabeling.dataIso.incidenceIso.atomEquiv.symm atom'.1.1)
+  ⟨⟨iso.incidenceIso.atomEquiv.symm atom'.1.1, by
+    have h := iso.incidenceIso.atomKind_map
+      (iso.incidenceIso.atomEquiv.symm atom'.1.1)
     rw [Equiv.apply_symm_apply] at h
     rw [← h]
     exact atom'.1.2⟩, by
     apply Subtype.ext
-    have h := relabeling.dataIso.atomLayer_map
-      (relabeling.dataIso.incidenceIso.atomEquiv.symm atom'.1.1)
+    have h := iso.atomLayer_map
+      (iso.incidenceIso.atomEquiv.symm atom'.1.1)
     rw [Equiv.apply_symm_apply] at h
     rw [← h, atom'.2]
     exact (congrArg (fun bounds => (LayerBounds.top bounds).1)
-      relabeling.dataIso.bounds_eq).symm⟩
+      iso.bounds_eq).symm⟩
 
 /-- The pullback's underlying atom is the inverse image. -/
 @[simp]
 theorem definition57LayerOAtomPullback_val
     {source target : Definition57OneLayerMolecule ell}
-    (relabeling : Definition57OrderPreservingNonrootRelabeling
-      source.molecule target.molecule)
+    (iso : MoleculeDataIso source.molecule.data target.molecule.data)
     (atom' : Definition57LayerOAtom target) :
-    (definition57LayerOAtomPullback relabeling atom').1.1 =
-      relabeling.dataIso.incidenceIso.atomEquiv.symm atom'.1.1 :=
+    (definition57LayerOAtomPullback iso atom').1.1 =
+      iso.incidenceIso.atomEquiv.symm atom'.1.1 :=
   rfl
 
 /-- The unordered particle pair of a target O-atom is the
 index-conjugated pair of its pullback. -/
 theorem definition57ExactOAtomParticlePair_map
     {source target : Definition57OneLayerMolecule ell}
-    (relabeling : Definition57OrderPreservingNonrootRelabeling
-      source.molecule target.molecule)
+    (iso : MoleculeDataIso source.molecule.data target.molecule.data)
     (atom' : Definition57LayerOAtom target) :
     definition57ExactOAtomParticlePair target atom' =
-      Sym2.map relabeling.dataIso.incidenceIso.lineIndexEquiv
+      Sym2.map iso.incidenceIso.lineIndexEquiv
         (definition57ExactOAtomParticlePair source
-          (definition57LayerOAtomPullback relabeling atom')) := by
+          (definition57LayerOAtomPullback iso atom')) := by
   unfold definition57ExactOAtomParticlePair
-  rw [definition57ExactOAtomLinePair_map relabeling
-    (definition57LayerOAtomPullback relabeling atom') atom'
+  rw [definition57ExactOAtomLinePair_map iso
+    (definition57LayerOAtomPullback iso atom') atom'
     (Equiv.apply_symm_apply
-      relabeling.dataIso.incidenceIso.atomEquiv atom'.1.1).symm,
+      iso.incidenceIso.atomEquiv atom'.1.1).symm,
     Sym2.map_map, Sym2.map_map]
   refine congrArg (fun f => Sym2.map f
     (definition57ExactOAtomLinePair source
-      (definition57LayerOAtomPullback relabeling atom'))) ?_
+      (definition57LayerOAtomPullback iso atom'))) ?_
   funext line
   show Identity.equivFin
-      (relabeling.dataIso.incidenceIso.lineEquiv line) =
-    relabeling.dataIso.incidenceIso.lineIndexEquiv
+      (iso.incidenceIso.lineEquiv line) =
+    iso.incidenceIso.lineIndexEquiv
       (Identity.equivFin line)
-  show _ = Identity.equivFin (relabeling.dataIso.incidenceIso.lineEquiv
+  show _ = Identity.equivFin (iso.incidenceIso.lineEquiv
     (Identity.equivFin.symm (Identity.equivFin line)))
   rw [Equiv.symm_apply_apply]
 
@@ -438,7 +434,7 @@ theorem definition57ExactCertifiedOverlapSchedule_eventPair_isoTransport
       definition57ExactOAtomParticlePair target atom' := by
   have hatomEq :
       relabeling.dataIso.incidenceIso.overlapAtomEquiv.symm atom'.1 =
-      (definition57LayerOAtomPullback relabeling atom').1 :=
+      (definition57LayerOAtomPullback relabeling.dataIso atom').1 :=
     Subtype.ext rfl
   show ((schedule.reduction.events.isoTransport relabeling.dataIso
       (definition57ExactMoleculePartialTrajectory_relabelConjugate
@@ -447,14 +443,70 @@ theorem definition57ExactCertifiedOverlapSchedule_eventPair_isoTransport
   rw [AssociatedAtomEventCorrespondence.isoTransport_overlapEmbedding_pair,
     hatomEq,
     show ((schedule.reduction.events.overlapEmbedding
-        (definition57LayerOAtomPullback relabeling atom').1).1.2 :
+        (definition57LayerOAtomPullback relabeling.dataIso atom').1).1.2 :
         Sym2 _) =
       definition57ExactOAtomParticlePair source
-        (definition57LayerOAtomPullback relabeling atom') from
+        (definition57LayerOAtomPullback relabeling.dataIso atom') from
       schedule.event_pair_eq
-        (definition57LayerOAtomPullback relabeling atom')]
-  exact (definition57ExactOAtomParticlePair_map relabeling atom').symm
+        (definition57LayerOAtomPullback relabeling.dataIso atom')]
+  exact (definition57ExactOAtomParticlePair_map relabeling.dataIso atom').symm
 
+
+/-- Transport a certified overlap schedule along the relabeling: all
+three clauses ride the isomorphism transport of the reduction over the
+whole-molecule trajectory conjugacy. -/
+noncomputable def definition57ExactCertifiedOverlapSchedule_relabelMap
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    {source target : Definition57OneLayerMolecule ell}
+    (relabeling : Definition57OrderPreservingNonrootRelabeling
+      source.molecule target.molecule)
+    (sourceAmbient : Definition57ExactAmbientRealization N source)
+    (targetAmbient : Definition57ExactAmbientRealization N target)
+    (z0 : Definition51FullConfiguration d N)
+    (schedule : Definition57ExactCertifiedOverlapSchedule truncated
+      source sourceAmbient
+      (fun label => z0
+        (definition57ExactEquation510InducedAmbientPermutation relabeling
+          sourceAmbient targetAmbient label))) :
+    Definition57ExactCertifiedOverlapSchedule truncated target
+      targetAmbient z0 where
+  reduction := schedule.reduction.isoTransport relabeling.dataIso
+    (definition57ExactMoleculePartialTrajectory_relabelConjugate
+      hcovariant relabeling sourceAmbient targetAmbient z0)
+    target.molecule.wellFormed
+  particleLines :=
+    definition57ExactCertifiedOverlapSchedule_particleLines_isoTransport
+      hcovariant relabeling sourceAmbient targetAmbient z0 schedule
+  event_pair_eq :=
+    definition57ExactCertifiedOverlapSchedule_eventPair_isoTransport
+      hcovariant relabeling sourceAmbient targetAmbient z0 schedule
+
+/-- The certified overlap-order event at the pulled-back configuration
+transports to the target event. -/
+theorem definition57ExactCertifiedOverlapOrderEvent_relabelMap
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    {source target : Definition57OneLayerMolecule ell}
+    (relabeling : Definition57OrderPreservingNonrootRelabeling
+      source.molecule target.molecule)
+    (sourceAmbient : Definition57ExactAmbientRealization N source)
+    (targetAmbient : Definition57ExactAmbientRealization N target)
+    (z0 : Definition51FullConfiguration d N)
+    (h : Definition57ExactCertifiedOverlapOrderEvent truncated source
+      sourceAmbient
+      (definition51RelabelFullConfiguration
+        (definition57ExactEquation510InducedAmbientPermutation relabeling
+          sourceAmbient targetAmbient) z0)) :
+    Definition57ExactCertifiedOverlapOrderEvent truncated target
+      targetAmbient z0 :=
+  h.elim fun schedule =>
+    ⟨definition57ExactCertifiedOverlapSchedule_relabelMap hcovariant
+      relabeling sourceAmbient targetAmbient z0 schedule⟩
 
 end
 

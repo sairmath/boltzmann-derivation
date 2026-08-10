@@ -2799,5 +2799,9 @@ and thereby construct
   index-conjugated pair of the pullback, and the transported overlap
   embedding displays exactly the target pair.  All three clauses of the
   certified overlap schedule now transport.
-- The blueprint registry has 5,103 declarations and the axiom registry has
-  2,951 declarations.  `lake build Boltzmann` completes in 9,048 jobs.
+- Assembled the certified overlap schedule transport and the forward
+  overlap-order event map; the O-atom lemmas are now parameterized by an
+  arbitrary molecule-data isomorphism so the inverse direction can reuse
+  them.
+- The blueprint registry has 5,105 declarations and the axiom registry has
+  2,953 declarations.  `lake build Boltzmann` completes in 9,048 jobs.
