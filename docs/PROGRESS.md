@@ -3034,5 +3034,29 @@ and thereby construct
   recurrence conclusions are unchanged.  An independent seven-file audit
   checked all dependent indices and coordinate directions and confirmed that
   the sole remaining global equation-(5.15) use is this constructor projection.
-- The blueprint registry has 5,268 declarations and the axiom registry has
-  3,115 declarations.  `lake build Boltzmann` completes in 9,063 jobs.
+- Added direct exact-sector recurrence constructors.  Per-`N` bounded
+  equation-(5.29) presentations now supply the local Proposition-5.12 boundary
+  without first proving global carrier covariance, and the factorized version
+  derives each sector's component naturality from actual flow conjugacy and
+  finite factor naturality.  An independent dependent-type audit confirmed
+  that every source, integrability, and result position uses the identical
+  exact-sector Penrose expression and that the upper branch is unchanged.
+- Replaced the obsolete global-family requirement at the docking layer by
+  endpoint-local cluster, aligned-pair, swapped-pair, and oriented-pair data.
+  Both event directions and the exact aligned-or-swapped presentation
+  dichotomy are proved locally.  These inputs now assemble bounded permuted
+  ambient coherence from explicit dynamics and rule covariance, with no
+  deletion, confluence, docking-family, or coherence inhabitant hidden.
+- Isolated the governing-value assumption actually read by joined-pair
+  transport: four equalities for forward relabeling, inverse relabeling,
+  carrier isomorphism, and slot swap, each only at an edge-precollision time.
+  The full interaction iff consumers follow from these local fields, while the
+  old global rule-equivariance premise projects to them.  Cross-subset
+  naturality of the selected Definition-4.3 oracle remains a visible open
+  mathematical boundary.
+- Independent semantic audits checked all 37 endpoint-local docking constants,
+  both sector recurrence constructors, and the local governing structure and
+  consumers.  Every strict compile, build, permitted-axiom, trust, layer,
+  English/CJK, whitespace, and stable-hash gate passed.
+- The blueprint registry has 5,317 declarations and the axiom registry has
+  3,164 declarations.  `lake build Boltzmann` completes in 9,066 jobs.
