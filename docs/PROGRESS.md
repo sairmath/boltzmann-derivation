@@ -3828,3 +3828,23 @@ and thereby construct
   claimed unconditionally.
 - Exactly four declarations are public and use only the permitted standard
   axioms.
+
+## 2026-08-10 - O-deletion on the equation-(5.26) retained image
+
+- Proved that restriction to a union of complete molecule components
+  preserves `NoFixedEndIncidentToOAtom`, using only exact atom-kind,
+  edge-form, and side-incidence transport.  Global fullness is unnecessary.
+- Applied this hereditary law to every retained restriction produced by a
+  Proposition-5.10 creation trace.  The reverse trace deletion proves the
+  full created target has no fixed end at an O-atom, and external rerooting
+  leaves the retained incidence data unchanged.
+- Consequently, every actual equation-(5.26) retained image carries a
+  nonempty complete O-deletion type.  This closes deletion existence on the
+  generated support used by the paper's construction without asserting the
+  false universal statement for all static physical exact-`F` molecules.
+- Static-carrier coverage remains separate: identifying all normalized
+  `Definition511F` classes with this generated image still requires the
+  equation-(5.26) pair-surjectivity boundary or a proof that terms outside
+  the image vanish.
+- Exactly three declarations are public and use only the permitted standard
+  axioms.
