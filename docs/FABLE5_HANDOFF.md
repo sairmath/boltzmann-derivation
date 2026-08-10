@@ -602,9 +602,31 @@ premise remains explicit; the corresponding source actual-error operator is
 zero when it fails.  Keeping this bridge separate prevents the support-only
 factorization module from importing equation-(5.38) consumers.
 
-Migrating the concrete equation-(5.37) and
-equation-(5.38) boundaries from the broad generic APIs to these supported
-boundaries remains open.
+The concrete support-aware adapters are now present.  Equation (5.37) uses
+`Proposition512Equation537PhysicalPaperRootRealizedSourceTailReindexing.lean`
+for the exact realized tail carrier and equivalence,
+`Proposition512Equation537PhysicalPaperRootRealizedIntegralReindexing.lean`
+for a three-field `L1` boundary containing only realized-carrier countability,
+term integrability, and integrated-norm summability, and
+`Proposition512Equation537PhysicalPaperRootSupportedRegularSourceFactorization.lean`
+for the integrated `supportedFactorizedOperator` endpoint.  No broad analytic
+premise, `FullFlowBridge`, equation-(5.6) identity, covariance, orbit theorem,
+or factorial collapse is hidden in this stack.
+
+For equation (5.38),
+`Proposition512Equation536PhysicalActualErrorPaperRootMajorant.lean` supplies
+the thirteen-name supported and honestly zero-extended majorant core plus an
+explicit realized-support/full-flow sector adapter.  Full flow remains
+separate from the minimal majorant and is required only when entering the
+existing sector API.  The orbit-support theorem reapplies the all-tail support
+family to each concrete permuted representative instead of deriving support
+by covariance.  The legacy post-`L1` assembly retains the support-injective
+physical bridge; the preferred Tonelli assembly removes global support
+injectivity through its multi-preimage bridge.  Both assemblies still store
+realized support, paper-root majorants, full-flow data, the relevant bridge,
+chart equality, tail integrability, and nonroot integral-series interchange.
+They are adapters, not proofs of those inhabitants, positivity, coverage, or
+final Proposition-5.12 closure.
 
 ### 5.7 Equations (5.35)--(5.39) and conditional equation (5.33)
 
@@ -1137,8 +1159,11 @@ witnesses, retained strengthened-prescription proof, flow bridge, analytic
 and carrier-bridge witnesses, the concrete created-operator/allowed-factor
 realizations used by the equation-(5.25) source family, support-aware regular
 factorization and error-domination inhabitants on the paper-root realized
-range, the optional full-flow bridges, migration of the concrete equation-
-(5.37)--(5.38) boundaries, localized equation-(5.6) inhabitants, the literal `1_prec`
+range, the three equation-(5.37) support-only `L1` fields, the optional
+full-flow bridges, the equation-(5.38) realized-support, majorant, physical
+bridge, chart, tail-integrability, and nonroot integral-series inhabitants,
+downstream consumption of the support-aware adapters, localized
+equation-(5.6) inhabitants, the literal `1_prec`
 converse, completion of the physical equation-(5.17) identity, the concrete subset/grand-canonical
 reindexing, application of the proved fixed-slice complement-flow identity
 inside the retained projection fibers, strict fiber collapse, Fubini and the
@@ -1196,6 +1221,19 @@ described above:
   summability and supported equation (5.6), while the aggregate regular
   endpoint is zero-extended to the old broad retained carrier. Normalization
   plus no links does not imply source/`k` realized actual-error support.
+- The equation-(5.37) support-aware stack now reindexes the fixed-tail regular
+  source to the exact realized four-level carrier, isolates its three-field
+  `L1` boundary, and collapses each realized complement fiber to the
+  `supportedFactorizedOperator` after integration.  It asks nothing analytic
+  off support and proves no full-flow, covariance, orbit, or factorial
+  conclusion.
+- The equation-(5.38) support-aware stack now supplies the thirteen-name
+  supported/zero-extended majorant core, an explicit support/full-flow sector
+  adapter, a representative theorem that reapplies rather than transports
+  support, and legacy plus preferred Tonelli post-`L1` assemblies.  The
+  preferred assembly removes global support injectivity, but both assemblies
+  retain explicit support, majorant, full-flow, physical-bridge, chart,
+  integrability, and integral-series fields.
 - The strict created quotient maps surjectively to the coarser Definition-3.3
   quotient on the same representatives. Strict regular/error pair branches
   have canonical one-way projections to `Definition511F` and
@@ -1310,18 +1348,18 @@ described above:
   forest, schedule, label law, and per-step ancestry into the required trace.
   Existence of those fields and broad surjectivity are not claimed.
 
-The immediate Proposition-5.12 frontier is now the concrete equations-
-(5.36)--(5.39) bridge. It must connect the real equation-(5.35) series and
-the retained equation-(5.17) decomposition to
-`Definition512Equation539IntegratedBoundary` by proving actual `O1`
-provenance, physical term identification and permutation invariance, strict
-retained-fiber operator collapse using the proved complete-carrier L1
-identity, subset and grand-canonical reindexing, the remaining
-integral/series interchanges, and the required analytic,
-naturality, integrability, domination, and summability inhabitants.
-`Proposition512Equation538PostL1Series.lean` can be used only
-after that concrete reindexing and series-level fiber collapse have been
-established.
+The immediate Proposition-5.12 frontier is still the concrete equations-
+(5.36)--(5.39) bridge.  The new equation-(5.37) stack supplies an exact
+realized fixed-tail carrier, support-only `L1` interface, and integrated
+supported-factorization endpoint, while the new equation-(5.38) stack adapts
+explicit support, majorant, and full-flow inputs to the existing post-`L1`
+boundaries.  It remains necessary to construct those inputs and connect the
+result to `Definition512Equation539IntegratedBoundary` through physical term
+identification, covariance and permutation invariance, orbit and factorial
+steps, subset and grand-canonical reindexing, the remaining integral/series
+interchanges, and the required analytic, naturality, domination, and
+summability inhabitants.  The adapters do not themselves close that consumer
+chain.
 
 Raw retained/discarded recombination and paper-root forward-map injectivity
 are now proved, as are the paper-facing equation-(5.25) extensional boundary
@@ -1329,10 +1367,12 @@ and the exact paper-root source/created-to-realized-range equivalences.  The
 concrete equation-(5.17) pair operator is singleton on that range and zero off
 it.  Honest realized regular/error carriers, support-series equalities,
 minimal factorization/majorant boundaries, and the broad zero-extended regular
-aggregate are also installed.  Their physical inhabitants, optional
-full-flow bridges, and migration into the concrete equation-(5.37)--(5.38)
-boundaries remain open, as do physical-chart compatibility and concrete orbit
-summability. Broad
+aggregate are also installed.  The support-aware equation-(5.37) carrier,
+`L1`, and integrated factorization adapters and the equation-(5.38) majorant,
+orbit-support, and post-`L1` compatibility adapters are now installed as well.
+Their physical and analytic inhabitants, optional full-flow bridges, and
+final downstream consumption remain open, as do physical-chart compatibility
+and concrete orbit summability. Broad
 pair-carrier reconstruction or surjectivity is neither proved nor needed and
 must not replace the precise realized-range obligations.
 
@@ -1340,14 +1380,47 @@ must not replace the precise realized-range obligations.
 
 The repository has advanced beyond the metrics and equation-(5.38) frontier
 recorded in Sections 3 and 8.  The current verified checkpoint has a
-9,122-job umbrella build, 466 umbrella imports, 467 Lean files in the trust
-scan, 466 project modules and 877 internal import edges, 5,853 declarations
-in the blueprint index, and 3,700 declarations in the axiom audit.  The permitted axiom set is
-still exactly `Classical.choice`, `Quot.sound`, and `propext`; the umbrella
-also compiles with `--trust=0`.
+9,129-job umbrella build, 473 umbrella imports, 474 Lean files in the trust
+scan, 473 project modules and 891 internal import edges, 5,909 declarations
+in the blueprint index, and 3,756 declarations in the axiom audit.  The
+permitted axiom set is still exactly `Classical.choice`, `Quot.sound`, and
+`propext`; the umbrella also compiles with `--trust=0`.
 
 The following new modules deserve priority review:
 
+- `Proposition512Equation537PhysicalPaperRootRealizedSourceTailReindexing.lean`
+  defines the support-only Definition-5.11/subset/placement/complement carrier
+  and its exact equivalence with realized regular pairs.  The old broad-typed
+  fixed-tail source value equals this realized series, but the module performs
+  no analytic or symmetry step.
+- `Proposition512Equation537PhysicalPaperRootRealizedIntegralReindexing.lean`
+  replaces the broad analytic interface by exactly three realized-carrier
+  fields: countability, term integrability, and integrated-norm summability.
+  It proves fixed-tail integral--series interchange without any off-support
+  analytic obligation.
+- `Proposition512Equation537PhysicalPaperRootSupportedRegularSourceFactorization.lean`
+  collapses the realized-complement integral series to the minimal
+  `supportedFactorizedOperator`.  Its integrated endpoint is not a full
+  complementary-flow statement and uses no equation-(5.6), covariance,
+  orbit, or factorial premise.
+- `Proposition512Equation536PhysicalActualErrorPaperRootMajorant.lean`
+  contains the thirteen-name core: explicit realized support, minimal
+  supported majorants and tail bounds, honest zero extension, and the
+  separate full-flow sector adapter.  Only the adapter consumes explicit
+  complement-flow summability and equation (5.6); neither is derived from
+  support.
+- `Proposition512Equation538PhysicalActualErrorPaperRootOrbitSupport.lean`
+  reapplies the support family at the concrete permuted representative and
+  tail count.  It proves no covariance or orbit coverage of realized support.
+- `Proposition512Equation538PhysicalActualErrorPaperRootPostL1Assembly.lean`
+  is the legacy support-aware assembly.  It retains the support-injective
+  physical bridge and keeps support, majorant, full-flow, chart,
+  tail-integrability, and nonroot integral-series data explicit.
+- `Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly.lean`
+  is the preferred multi-preimage assembly.  It removes global support
+  injectivity through the Tonelli retained-lift bridge but keeps the same
+  remaining explicit inputs and does not infer support, positivity, coverage,
+  or final consumer closure.
 - `Proposition512Equation537Definition511TailResidualEquation532Upper.lean`
   pulls the direct unsigned upper error term to honest residual-placement
   fibers.  Its permutation-family factorial identity is unconditional, while
