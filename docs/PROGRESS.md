@@ -3890,3 +3890,36 @@ and thereby construct
   is necessary but not sufficient.
 - Exactly seven declarations are public and use only the permitted standard
   axioms.
+
+## 2026-08-10 - Support-relative equation-(5.29) presentations
+
+- Linked an explicitly supplied retained equation-(5.29) boundary to the
+  regular retained coordinate of an actual physical equation-(5.26) split.
+  The link fixes the split's literal base, selected forest, and retained
+  molecule; it does not construct the retained boundary or its `AL'(F)`
+  locality data.
+- Proved that exact ambient realizations of one physically labeled molecule
+  are unique.  Hence every such linked retained datum automatically uses the
+  canonical split boundary's ambient realization and chart.  This is only
+  ambient coherence: it does not identify the full equation-(5.10) carrier
+  boundaries, cluster reconstructions, joined-pair presentations, or their
+  deletion-dependent choices.
+- Extracted the associated transport, the complete certified equation-(5.10)
+  multiplier, and the complete literal `AL'(F)` multiplier onto one bounded
+  carrier.  The resulting pointwise artificial Penrose operator is exactly
+  the existing ambient retained equation-(5.29) operator on the
+  zero-complement section, and both normalized multipliers recover their
+  ambient values through the retained chart.
+- Isolated the exact two-endpoint covariance boundary.  Associated-flow-map
+  covariance derives transport-operator covariance; covariance of the two
+  complete multipliers then proves equation (5.15), while O-atom sign
+  covariance follows internally from the molecule-data isomorphism.  No
+  assembled-operator covariance is assumed.
+- The result remains support-relative: retained data are required at both
+  endpoints.  Current bounded relabelings do not lift to the split's base,
+  forest, creation trace, or discarded coordinate, so split-image stability,
+  static exact-`F` coverage, totalization outside the image, and recurrence
+  closure remain separate obligations.
+- Fifteen explicit declarations and twelve structure projections are public.
+  All twenty-seven registered constants use only the permitted standard
+  axioms.
