@@ -3101,3 +3101,44 @@ and thereby construct
 - The umbrella has 413 modules, the blueprint registry has 5,337 declarations,
   and the axiom registry has 3,184 declarations.  `lake build Boltzmann`
   completes in 9,069 jobs.
+
+## 2026-08-10 - Exact-sector recurrence and local O-deletion confluence
+
+- Packaged the complete conditional canonical construction independently in
+  every exact particle-number sector.  The modified rule, truncated dynamics,
+  associated transport, and factorized presentation now use the same
+  `epsilon`, layer width, `Lambda_(i+1)`, and `Gamma`.  Endpoint-local witnesses
+  are stored directly and are strictly weaker than the global all-O
+  normal-form criterion; the existing criterion remains one sufficient source.
+- Proved sectorwise bounded equation (5.15) from canonical event coherence,
+  flow conjugacy, and candidate allowed-prime factor naturality, then used the
+  exact particle-number selector to derive the normalized physical covariance
+  consumed by Proposition 5.12.  The direct recurrence constructor uses one
+  definitionally identical Penrose family in source assembly, regular
+  integrability, covariance, and its result, with no cross-`N` law.
+- Formalized contravariant naturality of certified one-step O-deletion under a
+  source molecule isomorphism.  The transported site, retained carriers,
+  particle lines, layers, ends, links, and maximal O-segments all commute, and
+  the induced line map cancels the source renaming exactly.
+- Reduced the global all-O normal-form criterion to a same-source local
+  line-coherent terminal-diamond criterion by terminating Newman induction on
+  the number of O-atoms.  This is a conditional confluence theorem only: it
+  neither constructs the remaining local critical-pair diamonds nor proves
+  that every bounded molecule admits a complete deletion path.  Current
+  unconditional deletion existence remains limited to supplied creation
+  chains.
+- Independent audits checked all 16 exact-sector recurrence constants and all
+  22 O-deletion normal-form constants, including dependent parameter alignment,
+  target-isomorphism directions, line-map cancellation, recursive decreases,
+  and absence of circular equation-(5.15) or confluence premises.  The one
+  molecule-level transport theorem that collided by name with an older
+  HardSphere declaration was renamed before registration; its statement and
+  proof are unchanged.
+- The certified order factor is still not identified with the literal paper
+  `1_prec`, and the candidate allowed-prime family is still not identified
+  with a concrete paper-specific `AL'(F)` family.  Source assembly, density
+  covariance, integrability, and upper summability remain explicit recurrence
+  inputs.
+- The umbrella has 415 modules, the blueprint registry has 5,375 declarations,
+  and the axiom registry has 3,222 declarations.  `lake build Boltzmann`
+  completes in 9,071 jobs.
