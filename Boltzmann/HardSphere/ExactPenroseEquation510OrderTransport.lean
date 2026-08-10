@@ -142,63 +142,60 @@ follows the target molecule's line ownership. -/
 theorem definition57ExactCertifiedOverlapSchedule_particleLines_isoTransport
     {truncated : Definition53TruncatedPartialDynamicsRealization
       d N epsilon tau Lambda Gamma rule}
-    (hcovariant : Definition51PartialDynamicsRelabelCovariance
-      truncated.partialDynamics)
     {source target : Definition57OneLayerMolecule ell}
-    (relabeling : Definition57OrderPreservingNonrootRelabeling
-      source.molecule target.molecule)
+    (iso : MoleculeDataIso source.molecule.data target.molecule.data)
     (sourceAmbient : Definition57ExactAmbientRealization N source)
     (targetAmbient : Definition57ExactAmbientRealization N target)
-    (z0 : Definition51FullConfiguration d N)
+    (w z0 : Definition51FullConfiguration d N)
+    (hconj : TrajectoryConjugate
+      (definition57ExactMoleculePartialTrajectory truncated source
+        sourceAmbient w)
+      (definition57ExactMoleculePartialTrajectory truncated target
+        targetAmbient z0)
+      iso.incidenceIso.lineIndexEquiv)
     (schedule : Definition57ExactCertifiedOverlapSchedule truncated
-      source sourceAmbient
-      (fun label => z0
-        (definition57ExactEquation510InducedAmbientPermutation relabeling
-          sourceAmbient targetAmbient label)))
+      source sourceAmbient w)
     (edge : target.molecule.data.incidence.Edge) :
-    ((schedule.reduction.isoTransport relabeling.dataIso
-        (definition57ExactMoleculePartialTrajectory_relabelConjugate
-          hcovariant relabeling sourceAmbient targetAmbient z0)
+    ((schedule.reduction.isoTransport iso
+        hconj
         target.molecule.wellFormed).segmentPieceEquiv
       (target.molecule.data.incidence.maximalOvSegmentOf
         edge)).1.particle =
       Identity.equivFin
         (target.molecule.data.incidence.lineOfEdge edge) := by
-  have hseg : relabeling.dataIso.incidenceIso.cSkeletonEdgeEquiv.symm
+  have hseg : iso.incidenceIso.cSkeletonEdgeEquiv.symm
       (target.molecule.data.incidence.maximalOvSegmentOf edge) =
     source.molecule.data.incidence.maximalOvSegmentOf
-      (relabeling.dataIso.incidenceIso.edgeEquiv.symm edge) := by
-    apply relabeling.dataIso.incidenceIso.cSkeletonEdgeEquiv.injective
+      (iso.incidenceIso.edgeEquiv.symm edge) := by
+    apply iso.incidenceIso.cSkeletonEdgeEquiv.injective
     rw [Equiv.apply_symm_apply,
       RawIncidenceIso.cSkeletonEdgeEquiv_maximalOvSegmentOf,
       Equiv.apply_symm_apply]
-  show ((relabeling.dataIso.incidenceIso.cSkeletonEdgeEquiv.symm.trans
+  show ((iso.incidenceIso.cSkeletonEdgeEquiv.symm.trans
       (schedule.reduction.segmentPieceEquiv.trans
-        ((definition57ExactMoleculePartialTrajectory_relabelConjugate
-          hcovariant relabeling sourceAmbient targetAmbient
-          z0).maximalPieceEquiv.trans
+        (hconj.maximalPieceEquiv.trans
           (maximalPieceHorizonCast
             (associatedTransportTime_eq_of_bounds
-              relabeling.dataIso.bounds_eq tau)))))
+              iso.bounds_eq tau)))))
       (target.molecule.data.incidence.maximalOvSegmentOf
         edge)).1.particle =
     Identity.equivFin (target.molecule.data.incidence.lineOfEdge edge)
   simp only [Equiv.trans_apply, maximalPieceHorizonCast_particle,
     TrajectoryConjugate.maximalPieceEquiv_particle]
   rw [hseg, schedule.particleLines
-    (relabeling.dataIso.incidenceIso.edgeEquiv.symm edge)]
-  have hline := relabeling.dataIso.incidenceIso.lineOfEdge_map
-    (relabeling.dataIso.incidenceIso.edgeEquiv.symm edge)
+    (iso.incidenceIso.edgeEquiv.symm edge)]
+  have hline := iso.incidenceIso.lineOfEdge_map
+    (iso.incidenceIso.edgeEquiv.symm edge)
   rw [Equiv.apply_symm_apply] at hline
-  show relabeling.dataIso.incidenceIso.lineIndexEquiv
+  show iso.incidenceIso.lineIndexEquiv
       (Identity.equivFin (source.molecule.data.incidence.lineOfEdge
-        (relabeling.dataIso.incidenceIso.edgeEquiv.symm edge))) =
+        (iso.incidenceIso.edgeEquiv.symm edge))) =
     Identity.equivFin (target.molecule.data.incidence.lineOfEdge edge)
   rw [hline]
-  show Identity.equivFin (relabeling.dataIso.incidenceIso.lineEquiv
+  show Identity.equivFin (iso.incidenceIso.lineEquiv
       (Identity.equivFin.symm (Identity.equivFin
         (source.molecule.data.incidence.lineOfEdge
-          (relabeling.dataIso.incidenceIso.edgeEquiv.symm edge))))) = _
+          (iso.incidenceIso.edgeEquiv.symm edge))))) = _
   rw [Equiv.symm_apply_apply]
 
 /-- Two-element finsets with a distinct presentation present the same
@@ -412,44 +409,41 @@ pair. -/
 theorem definition57ExactCertifiedOverlapSchedule_eventPair_isoTransport
     {truncated : Definition53TruncatedPartialDynamicsRealization
       d N epsilon tau Lambda Gamma rule}
-    (hcovariant : Definition51PartialDynamicsRelabelCovariance
-      truncated.partialDynamics)
     {source target : Definition57OneLayerMolecule ell}
-    (relabeling : Definition57OrderPreservingNonrootRelabeling
-      source.molecule target.molecule)
+    (iso : MoleculeDataIso source.molecule.data target.molecule.data)
     (sourceAmbient : Definition57ExactAmbientRealization N source)
     (targetAmbient : Definition57ExactAmbientRealization N target)
-    (z0 : Definition51FullConfiguration d N)
+    (w z0 : Definition51FullConfiguration d N)
+    (hconj : TrajectoryConjugate
+      (definition57ExactMoleculePartialTrajectory truncated source
+        sourceAmbient w)
+      (definition57ExactMoleculePartialTrajectory truncated target
+        targetAmbient z0)
+      iso.incidenceIso.lineIndexEquiv)
     (schedule : Definition57ExactCertifiedOverlapSchedule truncated
-      source sourceAmbient
-      (fun label => z0
-        (definition57ExactEquation510InducedAmbientPermutation relabeling
-          sourceAmbient targetAmbient label)))
+      source sourceAmbient w)
     (atom' : Definition57LayerOAtom target) :
-    ((schedule.reduction.isoTransport relabeling.dataIso
-        (definition57ExactMoleculePartialTrajectory_relabelConjugate
-          hcovariant relabeling sourceAmbient targetAmbient z0)
+    ((schedule.reduction.isoTransport iso
+        hconj
         target.molecule.wellFormed).events.overlapEmbedding
       atom'.1).pair =
       definition57ExactOAtomParticlePair target atom' := by
   have hatomEq :
-      relabeling.dataIso.incidenceIso.overlapAtomEquiv.symm atom'.1 =
-      (definition57LayerOAtomPullback relabeling.dataIso atom').1 :=
+      iso.incidenceIso.overlapAtomEquiv.symm atom'.1 =
+      (definition57LayerOAtomPullback iso atom').1 :=
     Subtype.ext rfl
-  show ((schedule.reduction.events.isoTransport relabeling.dataIso
-      (definition57ExactMoleculePartialTrajectory_relabelConjugate
-        hcovariant relabeling sourceAmbient targetAmbient
-        z0)).overlapEmbedding atom'.1).1.2 = _
+  show ((schedule.reduction.events.isoTransport iso
+      hconj).overlapEmbedding atom'.1).1.2 = _
   rw [AssociatedAtomEventCorrespondence.isoTransport_overlapEmbedding_pair,
     hatomEq,
     show ((schedule.reduction.events.overlapEmbedding
-        (definition57LayerOAtomPullback relabeling.dataIso atom').1).1.2 :
+        (definition57LayerOAtomPullback iso atom').1).1.2 :
         Sym2 _) =
       definition57ExactOAtomParticlePair source
-        (definition57LayerOAtomPullback relabeling.dataIso atom') from
+        (definition57LayerOAtomPullback iso atom') from
       schedule.event_pair_eq
-        (definition57LayerOAtomPullback relabeling.dataIso atom')]
-  exact (definition57ExactOAtomParticlePair_map relabeling.dataIso atom').symm
+        (definition57LayerOAtomPullback iso atom')]
+  exact (definition57ExactOAtomParticlePair_map iso atom').symm
 
 
 /-- Transport a certified overlap schedule along the relabeling: all
@@ -479,10 +473,20 @@ noncomputable def definition57ExactCertifiedOverlapSchedule_relabelMap
     target.molecule.wellFormed
   particleLines :=
     definition57ExactCertifiedOverlapSchedule_particleLines_isoTransport
-      hcovariant relabeling sourceAmbient targetAmbient z0 schedule
+      relabeling.dataIso sourceAmbient targetAmbient
+      (fun label => z0
+        (definition57ExactEquation510InducedAmbientPermutation relabeling
+          sourceAmbient targetAmbient label)) z0
+      (definition57ExactMoleculePartialTrajectory_relabelConjugate
+        hcovariant relabeling sourceAmbient targetAmbient z0) schedule
   event_pair_eq :=
     definition57ExactCertifiedOverlapSchedule_eventPair_isoTransport
-      hcovariant relabeling sourceAmbient targetAmbient z0 schedule
+      relabeling.dataIso sourceAmbient targetAmbient
+      (fun label => z0
+        (definition57ExactEquation510InducedAmbientPermutation relabeling
+          sourceAmbient targetAmbient label)) z0
+      (definition57ExactMoleculePartialTrajectory_relabelConjugate
+        hcovariant relabeling sourceAmbient targetAmbient z0) schedule
 
 /-- The certified overlap-order event at the pulled-back configuration
 transports to the target event. -/
@@ -507,6 +511,78 @@ theorem definition57ExactCertifiedOverlapOrderEvent_relabelMap
   h.elim fun schedule =>
     ⟨definition57ExactCertifiedOverlapSchedule_relabelMap hcovariant
       relabeling sourceAmbient targetAmbient z0 schedule⟩
+
+/-- Transport a certified overlap schedule back along the relabeling:
+the inverse isomorphism and the inverse trajectory conjugacy carry the
+target schedule to the source molecule at the pulled-back
+configuration. -/
+noncomputable def definition57ExactCertifiedOverlapSchedule_relabelMapInv
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    {source target : Definition57OneLayerMolecule ell}
+    (relabeling : Definition57OrderPreservingNonrootRelabeling
+      source.molecule target.molecule)
+    (sourceAmbient : Definition57ExactAmbientRealization N source)
+    (targetAmbient : Definition57ExactAmbientRealization N target)
+    (z0 : Definition51FullConfiguration d N)
+    (schedule : Definition57ExactCertifiedOverlapSchedule truncated
+      target targetAmbient z0) :
+    Definition57ExactCertifiedOverlapSchedule truncated source
+      sourceAmbient
+      (fun label => z0
+        (definition57ExactEquation510InducedAmbientPermutation relabeling
+          sourceAmbient targetAmbient label)) where
+  reduction := schedule.reduction.isoTransport relabeling.dataIso.symm
+    (definition57ExactMoleculePartialTrajectory_relabelConjugate
+      hcovariant relabeling sourceAmbient targetAmbient z0).symm
+    source.molecule.wellFormed
+  particleLines :=
+    definition57ExactCertifiedOverlapSchedule_particleLines_isoTransport
+      relabeling.dataIso.symm targetAmbient sourceAmbient z0
+      (fun label => z0
+        (definition57ExactEquation510InducedAmbientPermutation relabeling
+          sourceAmbient targetAmbient label))
+      (definition57ExactMoleculePartialTrajectory_relabelConjugate
+        hcovariant relabeling sourceAmbient targetAmbient z0).symm
+      schedule
+  event_pair_eq :=
+    definition57ExactCertifiedOverlapSchedule_eventPair_isoTransport
+      relabeling.dataIso.symm targetAmbient sourceAmbient z0
+      (fun label => z0
+        (definition57ExactEquation510InducedAmbientPermutation relabeling
+          sourceAmbient targetAmbient label))
+      (definition57ExactMoleculePartialTrajectory_relabelConjugate
+        hcovariant relabeling sourceAmbient targetAmbient z0).symm
+      schedule
+
+/-- The certified overlap-order events correspond across the relabeling:
+the joint content of the permuted boundary's order clause, derived from
+relabel covariance alone. -/
+theorem definition57ExactCertifiedOverlapOrderEvent_relabel_iff
+    {truncated : Definition53TruncatedPartialDynamicsRealization
+      d N epsilon tau Lambda Gamma rule}
+    (hcovariant : Definition51PartialDynamicsRelabelCovariance
+      truncated.partialDynamics)
+    {source target : Definition57OneLayerMolecule ell}
+    (relabeling : Definition57OrderPreservingNonrootRelabeling
+      source.molecule target.molecule)
+    (sourceAmbient : Definition57ExactAmbientRealization N source)
+    (targetAmbient : Definition57ExactAmbientRealization N target)
+    (z0 : Definition51FullConfiguration d N) :
+    Definition57ExactCertifiedOverlapOrderEvent truncated target
+        targetAmbient z0 ↔
+      Definition57ExactCertifiedOverlapOrderEvent truncated source
+        sourceAmbient
+        (definition51RelabelFullConfiguration
+          (definition57ExactEquation510InducedAmbientPermutation
+            relabeling sourceAmbient targetAmbient) z0) :=
+  ⟨fun h => h.elim fun schedule =>
+    ⟨definition57ExactCertifiedOverlapSchedule_relabelMapInv hcovariant
+      relabeling sourceAmbient targetAmbient z0 schedule⟩,
+  fun h => definition57ExactCertifiedOverlapOrderEvent_relabelMap
+    hcovariant relabeling sourceAmbient targetAmbient z0 h⟩
 
 end
 

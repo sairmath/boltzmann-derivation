@@ -2803,5 +2803,10 @@ and thereby construct
   overlap-order event map; the O-atom lemmas are now parameterized by an
   arbitrary molecule-data isomorphism so the inverse direction can reuse
   them.
-- The blueprint registry has 5,105 declarations and the axiom registry has
-  2,953 declarations.  `lake build Boltzmann` completes in 9,048 jobs.
+- Completed the overlap-order transport in both directions and
+  finalized the permuted coherence boundary: it now assembles from
+  exactly four inputs — relabel covariance, rule equivariance, and the
+  cluster and joined-pair docking families — with all three event
+  clauses derived.
+- The blueprint registry has 5,107 declarations and the axiom registry has
+  2,955 declarations.  `lake build Boltzmann` completes in 9,048 jobs.
