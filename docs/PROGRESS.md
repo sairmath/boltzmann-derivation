@@ -2784,5 +2784,10 @@ and thereby construct
   configuration is conjugate to the target molecule's trajectory, with
   both label-side inputs supplied by the induced-permutation theorems,
   so no docking data is needed for the overlap-order transport.
-- The blueprint registry has 5,094 declarations and the axiom registry has
-  2,942 declarations.  `lake build Boltzmann` completes in 9,048 jobs.
+- Transferred the certified overlap schedule's particle-line matching to
+  the transported reduction, and computed the transported overlap
+  embedding's unordered pair as the index-conjugated source pair.  The
+  remaining witness clause is the O-atom event-pair law, needing the
+  naturality of the O-atom line pair along the isomorphism.
+- The blueprint registry has 5,096 declarations and the axiom registry has
+  2,944 declarations.  `lake build Boltzmann` completes in 9,048 jobs.
