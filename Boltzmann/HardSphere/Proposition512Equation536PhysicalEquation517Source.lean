@@ -1,6 +1,6 @@
 import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ActualError
-import Boltzmann.HardSphere.ExactPenrosePhysicalEquation517ExtensionalRegularError
 import Boltzmann.HardSphere.ExactPenrosePhysicalEquation525FullSourceReindexing
+import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526ForwardFiberOperators
 import Boltzmann.HardSphere.Proposition512Equation536GrandCanonicalFullFlow
 
 /-!
@@ -8,10 +8,11 @@ import Boltzmann.HardSphere.Proposition512Equation536GrandCanonicalFullFlow
 
 For one ambient particle number `N`, this file keeps the complete physical
 equation-(5.25) source operator on the paper-facing structural quotient.  The
-existing equation-(5.25)/(5.26) equivalence transports that concrete family
-to strict physical pair classes.  Consequently, pair convergence, the
-regular/error split, and the collapse of the error branch over retained
-classes are theorems rather than additional assumptions.
+equation-(5.25) equivalence first transports that concrete family to created
+classes.  Unconditional forward-fiber summation then pushes it to strict
+physical pair classes without an equation-(5.26) bijection.  Consequently,
+pair convergence, the regular/error split, and the collapse of the error
+branch over retained classes are theorems rather than additional assumptions.
 
 The sole source-expansion field below is deliberately specialized to the
 previous-layer signed density used in equation (5.35).  The current full-flow
@@ -20,9 +21,10 @@ linear operator on every real-valued function.  Stating an operator equality
 for arbitrary inputs would therefore be stronger than the available source.
 
 This module does not construct the equation-(5.25) geometric realizations or
-the two physical bijection boundaries.  They remain explicit data.  It also
-does not yet identify the regular retained branch with the paper's Penrose
-block followed by complementary flow, or identify the retained error
+its extensional bijection boundary.  They remain explicit data.  It also does
+not identify the forward-fiber operator with an independently specified
+printed-pair formula, identify the regular retained branch with the paper's
+Penrose block followed by complementary flow, or identify the retained error
 operator with an equation-(5.32) majorant.  Those are separate physical
 factorization, `O1`, and coordinate-locality layers.
 -/
@@ -36,9 +38,9 @@ noncomputable section
 
 /-! ## One fixed ambient source -/
 
-/-- The geometric equation-(5.25)/(5.26) data at one ambient particle
-number.  Keeping this finite bundle separate prevents the later analytic
-boundary from repeating a large dependent source-operator expression. -/
+/-- The geometric equation-(5.25) data at one ambient particle number.
+Keeping this finite bundle separate prevents the later analytic boundary
+from repeating a large dependent source-operator expression. -/
 structure Definition536Equation517PhysicalAmbientSourceCore
     {d s : ℕ} {parameters : Definition48Parameters}
     (data : Definition48GrandCanonicalDynamics d parameters)
@@ -50,9 +52,6 @@ structure Definition536Equation517PhysicalAmbientSourceCore
     2 ≤ (parameters.definition57ParametersAt i).Lambda
   equation525 :
     Definition510Equation525PhysicalExtensionalBijectionBoundary
-      N (i.1 + 1) s (parameters.definition57ParametersAt i) s_le_N
-  equation526 :
-    Definition510Equation526PhysicalBijectionBoundary
       N (i.1 + 1) s (parameters.definition57ParametersAt i) s_le_N
   createdRealizations :
     (target : Definition510Equation525PhysicalCreatedRepresentative
@@ -149,43 +148,66 @@ def sourceOperators
       Definition57LinearOperator (Definition51FullConfiguration d N) :=
   boundary.core.sourceOperators
 
-/-- The exact composite physical reindexing from equation-(5.25) source
-classes to equation-(5.26) pair classes. -/
-def sourcePairEquiv
+/-- The reconstructed complete created-class operator family supplied by the
+equation-(5.25) source data and its extensional boundary. -/
+def createdOperators
     (boundary : Definition536Equation517PhysicalAmbientSourceData
       data i family N s_le_N) :
-    Definition510Equation525PhysicalExtensionalSourceClass
-        N (i.1 + 1) s (parameters.definition57ParametersAt i) s_le_N ≃
-      Definition510Equation526PhysicalPairClass
-        N (i.1 + 1) s (parameters.definition57ParametersAt i) :=
-  definition510Equation525526PhysicalExtensionalEquiv
-    boundary.core.equation525 boundary.core.equation526
+    Definition510Equation525PhysicalCreatedClass
+        N (i.1 + 1) s (parameters.definition57ParametersAt i) s_le_N →
+      Definition57LinearOperator (Definition51FullConfiguration d N) :=
+  definition510Equation525PhysicalReconstructedFullCreatedClassOperator
+    (family.truncated N) boundary.core.two_le_Lambda
+      boundary.core.createdRealizations boundary.core.allowedBoundaries
+      boundary.core.natural.createdNatural
+      (.ofBoundary boundary.core.natural boundary.core.equation525)
 
-/-- Transport the concrete source family through the exact composite
-equivalence.  No independently chosen pair formula or compatibility field is
-introduced. -/
+/-- Pointwise summability of the reconstructed created-class family follows
+from the complete equation-(5.25) source family. -/
+theorem createdOperators_pointwiseSummable
+    (boundary : Definition536Equation517PhysicalAmbientSourceData
+      data i family N s_le_N) :
+    Definition57PointwiseSummableLinearOperatorFamily
+      boundary.createdOperators := by
+  unfold createdOperators
+  exact
+    definition510Equation525PhysicalReconstructedFullCreated_pointwiseSummable
+      (d := d) (N := N) (ell := i.1 + 1) (s := s)
+      (epsilon := parameters.epsilon) (tau := parameters.tau)
+      (parameters := parameters.definition57ParametersAt i)
+      (s_le_N := s_le_N)
+      (family.truncated N) boundary.core.two_le_Lambda
+      boundary.core.createdRealizations boundary.core.allowedBoundaries
+      boundary.core.natural boundary.core.equation525
+      boundary.sourcePointwiseSummable
+
+/-- Push the reconstructed created-class family to the broad physical pair
+carrier by summing over every actual equation-(5.26) forward fiber.  This
+retains all fiber multiplicities and is zero away from the realized image. -/
 def physicalPairOperators
     (boundary : Definition536Equation517PhysicalAmbientSourceData
       data i family N s_le_N) :
     Definition510Equation526PhysicalPairClass
         N (i.1 + 1) s (parameters.definition57ParametersAt i) →
       Definition57LinearOperator (Definition51FullConfiguration d N) :=
-  fun pairClass ↦
-    boundary.sourceOperators (boundary.sourcePairEquiv.symm pairClass)
+  definition510Equation526PhysicalForwardFiberOperator
+    boundary.core.two_le_Lambda boundary.createdOperators
+      boundary.createdOperators_pointwiseSummable
 
-/-- Pointwise summability of the transported pair family is inherited from
-the concrete equation-(5.25) source family. -/
+/-- Pointwise summability of the forward-fiber pair family is inherited from
+the reconstructed created-class family. -/
 theorem physicalPairOperators_pointwiseSummable
     (boundary : Definition536Equation517PhysicalAmbientSourceData
       data i family N s_le_N) :
     Definition57PointwiseSummableLinearOperatorFamily
-      boundary.physicalPairOperators := by
-  intro f output
-  exact boundary.sourcePairEquiv.symm.summable_iff.mpr
-    (boundary.sourcePointwiseSummable f output)
+      boundary.physicalPairOperators :=
+  definition510Equation526PhysicalForwardFiberOperatorsPointwiseSummable
+    boundary.core.two_le_Lambda boundary.createdOperators
+      boundary.createdOperators_pointwiseSummable
 
-/-- Exact equality of the concrete source and transported pair operator
-series.  This is pure reindexing through the physical quotient equivalence. -/
+/-- Exact equality of the concrete source and forward-fiber pair operator
+series.  Equation (5.25) reindexes to created classes; unconditional
+equation-(5.26) fiber summation performs the second step. -/
 theorem sourceOperatorSeries_eq_physicalPairOperatorSeries
     (boundary : Definition536Equation517PhysicalAmbientSourceData
       data i family N s_le_N) :
@@ -193,15 +215,34 @@ theorem sourceOperatorSeries_eq_physicalPairOperatorSeries
         boundary.sourcePointwiseSummable =
       definition57LinearOperatorSeries boundary.physicalPairOperators
         boundary.physicalPairOperators_pointwiseSummable := by
-  apply LinearMap.ext
-  intro f
-  funext output
-  exact (boundary.sourcePairEquiv.symm.tsum_eq
-    (fun sourceClass ↦ boundary.sourceOperators sourceClass f output)).symm
+  calc
+    definition57LinearOperatorSeries boundary.sourceOperators
+        boundary.sourcePointwiseSummable =
+      definition57LinearOperatorSeries boundary.createdOperators
+        boundary.createdOperators_pointwiseSummable :=
+      by
+        unfold sourceOperators
+        unfold Definition536Equation517PhysicalAmbientSourceCore.sourceOperators
+        unfold createdOperators
+        exact
+          definition510Equation525PhysicalFullExtensional_reindexedOperatorSeries
+            (d := d) (N := N) (ell := i.1 + 1) (s := s)
+            (epsilon := parameters.epsilon) (tau := parameters.tau)
+            (parameters := parameters.definition57ParametersAt i)
+            (s_le_N := s_le_N)
+            (family.truncated N) boundary.core.two_le_Lambda
+            boundary.core.createdRealizations boundary.core.allowedBoundaries
+            boundary.core.natural boundary.core.equation525
+            boundary.sourcePointwiseSummable
+    _ = definition57LinearOperatorSeries boundary.physicalPairOperators
+          boundary.physicalPairOperators_pointwiseSummable :=
+      definition510Equation526PhysicalForwardFiberOperatorSeries_eq
+        boundary.core.two_le_Lambda boundary.createdOperators
+          boundary.createdOperators_pointwiseSummable
 
 /-! ## Strict physical regular and error branches -/
 
-/-- The transported operator family restricted to strict physical regular
+/-- The forward-fiber operator family restricted to strict physical regular
 pair classes. -/
 def physicalRegularPairOperators
     (boundary : Definition536Equation517PhysicalAmbientSourceData
@@ -211,7 +252,7 @@ def physicalRegularPairOperators
       Definition57LinearOperator (Definition51FullConfiguration d N) :=
   fun pairClass ↦ boundary.physicalPairOperators pairClass.1
 
-/-- The transported operator family restricted to strict physical exact-
+/-- The forward-fiber operator family restricted to strict physical exact-
 error pair classes. -/
 def physicalErrorPairOperators
     (boundary : Definition536Equation517PhysicalAmbientSourceData

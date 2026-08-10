@@ -1543,10 +1543,15 @@ a total pointwise multiplier, and the `AL(F)` decomposition is proved both
 pointwise and as a composition of multiplication operators.
 
 The equation-(5.17) series layer now keeps all three carrier changes exact.
-It first reindexes the source carrier through the equation-(5.25)/(5.26)
-pair carrier and splits the disjoint regular/error branches. Each branch is
-then reindexed as a retained representative together with its literal
-discarded-complement fiber. The discarded particle set is proved equal to
+It first reindexes the equation-(5.25) source carrier to reconstructed created
+classes. It then pushes those operators to the equation-(5.26) pair carrier
+by summing every actual created-class fiber, without an equation-(5.26)
+inverse boundary. The resulting pair term preserves fiber multiplicity and is
+zero off the realized range by construction; it is not silently identified
+with an independently supplied singleton printed term. The pair carrier
+splits into disjoint regular/error branches, and each branch is then reindexed
+as a retained representative together with its literal discarded-complement
+fiber. The discarded particle set is proved equal to
 the complement of the retained particle set inside the original `Fin N`
 carrier, including the transported physical labels. Its complementary flow
 is therefore the Definition-5.1 extended partial flow on that subset, not a
@@ -1593,17 +1598,26 @@ the exact conditional retained-only series identity. Its global `O_1`
 corollary deliberately has an additional majorant-summability hypothesis and
 is not a restatement of the paper's termwise notation.
 
+Every supplied physical equation-(5.26) split target is now physically
+isomorphic to the literal disjoint union of its raw retained and discarded
+complete-component restrictions. This closes raw recombination without a
+paper-root premise. The paper-root condition separately prevents external
+rerooting from losing intrinsic root markers and therefore proves injectivity
+of the restricted forward map. Pair surjectivity and canonical physical-pair
+reconstruction remain open, so this is not a complete equation-(5.26)
+bijection.
+
 The component restrictions and Definition-5.3 contexts for (5.27), the
 retained general-molecule and component C-molecule Definition-3.17 contexts
 with their reduction oracles, all extension-invariance witnesses, the retained
 strengthened-prescription proof, the Lemma-5.6 flow bridge, universal
 summability, both Fubini orders, their compatibility with the retained
 associated transport, the carrier-bridge inhabitant, the error-family
-realization, the physical source/pair instantiation, the corrected no-link and
-physical-isomorphism equation-(5.25)/(5.26) carriers, physical subset-local
-equation-(5.6) inhabitants, supported-density transport and support/block
-specifications, the Penrose/error block
-identifications, and error domination remain open as
+realization, the equation-(5.25) extensional physical source inhabitant,
+factorization and domination of the canonical equation-(5.26) forward-fiber
+aggregates, physical subset-local equation-(5.6) inhabitants,
+supported-density transport and support/block specifications, the
+Penrose/error block identifications, and error domination remain open as
 concrete construction obligations. The conditional retained assembly already
 has an exact specialization at `time = tau`.
 The certified order event also remains only a sufficient refinement of the

@@ -489,9 +489,13 @@ parts of (5.28) remain open.
 
 `ExactPenroseEquation517Series.lean` defines pointwise summability for the
 signed Definition-5.7 operator families and the pointwise operator lifting of
-Definition 1.6(7)'s `O_1` relation. It transports the source series through
-the exact equation-(5.25)/(5.26) equivalence and splits the untagged pair
-carrier into the disjoint regular and error branches.
+Definition 1.6(7)'s `O_1` relation. The concrete physical source now
+reindexes through the equation-(5.25) extensional boundary to reconstructed
+created classes and then pushes unconditionally to the equation-(5.26) pair
+carrier by summing each actual forward fiber. This preserves created-class
+multiplicity and is zero off range without an equation-(5.26) inverse
+boundary. The resulting aggregate pair family splits into the disjoint
+regular and error branches.
 
 `ExactPenroseEquation517RetainedFibers.lean` proves exact equivalences from
 each pair branch to a retained representative and its discarded-complement
@@ -942,10 +946,13 @@ built:
 
 The old equation-(5.25)/(5.26) declarations remain conditional audit
 interfaces. No unconditional global physical bijection has been proved. The
-active work is structural extensional uniqueness for (5.25), forward-map
-injectivity and concrete off-range-zero for (5.26), and the normalized
-Definition-3.3 averaging step. Broad pair coverage is tracked separately and
-is not required by the realized-range summation route.
+active work is structural extensional uniqueness for (5.25), reconstruction
+or realized-range characterization for broad equation-(5.26) pairs, and the
+normalized Definition-3.3 averaging step. Raw component recombination and
+paper-root restricted forward injectivity are proved, while the canonical
+forward-fiber operator supplies off-range zero without a separate premise.
+Broad pair coverage is tracked separately and is not required by that
+summation route.
 
 ## 6. Recommended correctness-review order
 
@@ -1043,14 +1050,14 @@ actual `O1` orbit with conditional upper domination, and conditional
 equation-(5.33) assembly from the full integrated equation-(5.39) boundary.
 None of those conditional boundaries closes Proposition 5.12. Creation-trace
 existence for arbitrary selected forests, global equation-(5.25) uniqueness,
-equation-(5.26) forward injectivity and concrete off-range-zero,
 equation-(5.27) boundary inhabitants, the initial and
 error-family parts of (5.28), its retained general-molecule and component
 C-molecule Definition-3.17 contexts and oracle data, extension-invariance
 witnesses, retained strengthened-prescription proof, flow bridge, analytic
-and carrier-bridge witnesses, physical source/pair instantiation, localized
-equation-(5.6) inhabitants, the literal `1_prec` converse, completion of the
-physical equation-(5.17) identity, the concrete subset/grand-canonical
+and carrier-bridge witnesses, the equation-(5.25) physical source inhabitant,
+factorization and domination of the canonical equation-(5.26) forward-fiber
+aggregates, localized equation-(5.6) inhabitants, the literal `1_prec`
+converse, completion of the physical equation-(5.17) identity, the concrete subset/grand-canonical
 reindexing, application of the proved fixed-slice complement-flow identity
 inside the retained projection fibers, strict fiber collapse, Fubini and the
 integrated equation-(5.39) identity, the cutting algorithm, the main analytic
@@ -1210,11 +1217,14 @@ naturality, integrability, domination, and summability inhabitants.
 after that concrete reindexing and series-level fiber collapse have been
 established.
 
-The equation-(5.26) forward-map injectivity and concrete off-range-zero
-theorem, physical-chart compatibility construction, concrete orbit
-summability, and broad-pair glued-candidate certificate construction remain
-parallel obligations. Full broad pair-carrier surjectivity must not be used as
-a substitute for the more precise realized-range requirements.
+Raw retained/discarded recombination and paper-root forward-map injectivity
+are now proved. The canonical forward-fiber pair operator also supplies its
+own off-range zero by construction. Physical-chart compatibility, concrete
+orbit summability, identification of the fiber aggregate with the required
+printed-pair/Penrose formula, and broad pair-carrier reconstruction or
+surjectivity remain parallel obligations. Full broad pair-carrier
+surjectivity must not be used as a substitute for the more precise
+realized-range requirements.
 
 ## 9. Current audit delta after the handoff snapshot
 

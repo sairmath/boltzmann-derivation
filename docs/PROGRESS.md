@@ -3983,3 +3983,43 @@ and thereby construct
   final equation-(5.26) bijection remain open.
 - The carrier module exposes eight declarations and the faithfulness module
   exposes four; all twelve use only the permitted standard axioms.
+
+## 2026-08-10 - Component-partition assembly and paper-root injectivity
+
+- Constructed a physical isomorphism from every physical equation-(5.26)
+  split target to the literal disjoint union of its realized raw retained and
+  discarded complete-component restrictions.  The proof partitions atom,
+  edge, port, and line carriers, transports the complete incidence, layer,
+  and label data, and eliminates initial links using the physical no-link
+  condition.
+- The assembly proves raw restriction recombination without any paper-root
+  premise.  Combined with the already proved paper-root reroot stability, it
+  inhabits the support-relative recombination criterion and proves the
+  paper-root restricted forward map injective.
+- This does not contradict the broad-carrier root-marker counterexample:
+  outside paper-root support, external rerooting can still forget intrinsic
+  roots.  Pair surjectivity and physical canonical-pair reconstruction also
+  remain open, so no complete equation-(5.26) bijection is claimed.
+- The assembly module exposes exactly five declarations, all using only the
+  permitted standard axioms.
+
+## 2026-08-10 - Proposition-5.12 source via forward-fiber aggregation
+
+- Removed the broad equation-(5.26) bijection boundary from
+  `Definition536Equation517PhysicalAmbientSourceCore`.  No repository
+  constructor or downstream theorem consumed that field, and the obsolete
+  composite source-to-pair equivalence has also been removed.
+- The concrete equation-(5.17) source now reindexes its equation-(5.25)
+  extensional source family to reconstructed created classes and then uses
+  unconditional forward-fiber operator summation.  Every pair term is the
+  complete sum over its actual created-class fiber, preserving multiplicity
+  and vanishing off the realized range by construction.
+- The source, created, and pair operator series are exactly equal without
+  equation-(5.26) injectivity, surjectivity, an inverse boundary, or a
+  separate off-range hypothesis.  Existing regular/error, retained-error,
+  tail, factorization, and majorant consumers remain type-correct because
+  they are polymorphic in the pointwise-summable pair family.
+- Downstream physical inputs must now identify or dominate the whole
+  forward-fiber aggregate.  They do not silently recover an independently
+  specified singleton printed-pair term.  The equation-(5.25) extensional
+  source boundary and those factorization/majorant inhabitants remain open.
