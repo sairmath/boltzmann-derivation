@@ -226,6 +226,37 @@ theorem physicalLabeledMoleculeEquivalent_implies_labeledMoleculeEquivalent
   rcases h with ⟨iso⟩
   exact iso.labeledMoleculeEquivalent
 
+/-- Pull a labeled molecule's labels back along a data isomorphism: the
+artificial relabeling of the target carrier under which the given data
+isomorphism becomes label-preserving.  This adapter lets every
+construction parameterized by a physical labeled isomorphism be reused
+for a bare data isomorphism, at the price of reading the target through
+the pulled labels. -/
+def MoleculeDataIso.pulledLabeledMolecule
+    (source : LabeledMolecule) {targetData : MoleculeData}
+    (hwf : targetData.WellFormed)
+    (iso : MoleculeDataIso source.data targetData) : LabeledMolecule where
+  data := targetData
+  wellFormed := hwf
+  labels := ⟨iso.incidenceIso.lineEquiv.symm.toEmbedding.trans
+    source.labels.toEmbedding⟩
+
+/-- The canonical label-preserving isomorphism onto the pulled
+relabeling. -/
+def MoleculeDataIso.toPulledPhysicalIso
+    (source : LabeledMolecule) {targetData : MoleculeData}
+    (hwf : targetData.WellFormed)
+    (iso : MoleculeDataIso source.data targetData) :
+    PhysicalLabeledMoleculeIso source
+      (iso.pulledLabeledMolecule source hwf) where
+  dataIso := iso
+  label_map line := by
+    show source.labels
+        (iso.incidenceIso.lineEquiv.symm
+          (iso.incidenceIso.lineEquiv line)) =
+      source.labels line
+    rw [Equiv.symm_apply_apply]
+
 end
 
 end Boltzmann.Molecule
