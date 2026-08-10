@@ -391,6 +391,8 @@ import Boltzmann.Molecule.NonrootLabelPermutations
 import Boltzmann.Molecule.OCreationDeletedClusterGraph
 import Boltzmann.Molecule.OCreationDeletedClusters
 import Boltzmann.Molecule.ODeletionCSkeleton
+import Boltzmann.Molecule.ODeletionDisjointSiteTransport
+import Boltzmann.Molecule.ODeletionEdgeDisjointTargetIso
 import Boltzmann.Molecule.ODeletionLineCoherentNormalForm
 import Boltzmann.Molecule.ODeletionSameAtomTargetIso
 import Boltzmann.Molecule.OSurgery

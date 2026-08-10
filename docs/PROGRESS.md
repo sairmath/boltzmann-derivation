@@ -3286,3 +3286,32 @@ and thereby construct
   and whitespace checks pass.  The umbrella has 421 modules, the blueprint
   registry has 5,505 declarations, and the axiom registry has 3,352
   declarations.
+
+## 2026-08-10 - Edge-disjoint O-deletion critical peaks
+
+- Proved that an O-deletion transports every edge-disjoint O-site to a full
+  exact O-site in its target.  The atom, four strand edges, and removed-edge
+  set are computed explicitly.  This establishes persistence of the second
+  redex without claiming that the corresponding second deletion target
+  exists.
+- Packaged the minimal two certified second steps for the two deletion
+  orders.  From these data alone, the composite edge quotient has the same
+  kernel in both orders, every edge form agrees, and the two final molecule
+  data are exactly isomorphic.  The exported isomorphism commutes with the
+  composite edge, line, link, bottom-end, and top-end maps; its construction
+  also checks atom and port incidence, layers, bounds, and link endpoints.
+- One terminal completion of the left double-deletion target now produces a
+  line-coherent terminal diamond for the original peak.  Consequently, the
+  full local criterion is reduced to normalization of well-formed molecule
+  data, existence of certified second steps for edge-disjoint peaks, and
+  terminal diamonds for distinct-atom peaks whose removed-edge sets overlap.
+  Neither second-step existence nor the overlapping critical-pair surgery is
+  asserted by these modules.
+- All 25 intentionally registered constants, including every structure
+  projection and excluding the generated constructor, are independently
+  audited and use only the permitted standard axioms.  Strict and trust-zero
+  module and umbrella compilation, the 9,079-job full build, declaration and
+  axiom audits, trust and import-layer checks, English/CJK and documentation-
+  link checks, generated-import verification, and whitespace checks pass.
+  The umbrella has 423 modules, the blueprint registry has 5,530 declarations,
+  and the axiom registry has 3,377 declarations.
