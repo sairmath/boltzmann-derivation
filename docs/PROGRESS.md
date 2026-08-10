@@ -3689,8 +3689,32 @@ and thereby construct
   global all-O normal-form criterion outright.
 - The full-source restriction remains explicit and essential.  General
   well-formed molecule data may contain fixed ends, while the formal
-  Definition-3.10 splice relation covers only bonds and free ends; no
-  unrestricted normalization or confluence theorem is asserted.
+  Definition-3.10 splice relation covers only bonds and free ends; this route
+  therefore gives no unrestricted normalization theorem.  Unrestricted
+  comparison of complete chains already supplied is established in the next
+  checkpoint.
 - Exactly six declarations are public and use only the permitted standard
   axioms.  Strict, trust-zero, targeted, and full repository verification is
   recorded by the checkpoint commit.
+
+## 2026-08-10 - Global uniqueness of complete O-deletion chains
+
+- Proved the unrestricted global normal-form criterion for any two complete
+  O-deletion chains from exactly isomorphic sources.  The terminal
+  molecule-data isomorphism commutes with the complete inherited particle-line
+  maps, as required by the canonical docking layer.
+- The proof transports a complete chain across a source isomorphism and
+  commutes one certified deletion through another complete chain.  Same-atom
+  steps use the exact target comparison, edge-disjoint steps use the proved
+  double-surgery square, and nonempty overlaps use the exhaustive one- and
+  two-bond classification and its final-target coherence.  Two terminating
+  recursions on the O-atom count then compare chains from a common source and
+  finally from arbitrary isomorphic sources.
+- This is uniqueness and coherence of complete chains already supplied, not
+  normalization existence.  General well-formed molecules may contain fixed
+  ends outside the formal bond/free splice relation, so the theorem does not
+  choose or construct an all-O deletion for an arbitrary source.  The strict
+  countermodel audit also confirms that one-layer, exact-`F`, and physical
+  exact-`F` carriers do not imply molecule fullness.
+- The module exposes one theorem; every construction and recursive witness is
+  private.  Its axiom closure contains only the permitted standard axioms.
