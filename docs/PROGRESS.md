@@ -2836,5 +2836,9 @@ and thereby construct
   Line-level agreement of two isomorphisms therefore forces
   component-level agreement, the coherence input for aligning the
   normal-form witness with the relabeling's cluster action.
-- The blueprint registry has 5,116 declarations and the axiom registry has
-  2,964 declarations.  `lake build Boltzmann` completes in 9,051 jobs.
+- Proved that two exact renamings with the same line action induce the
+  same component correspondence; with the existing line
+  characterization of the component correspondence, the normal-form
+  witness's component action is fully determined by its line coherence.
+- The blueprint registry has 5,117 declarations and the axiom registry has
+  2,965 declarations.  `lake build Boltzmann` completes in 9,051 jobs.
