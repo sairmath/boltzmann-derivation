@@ -3231,3 +3231,27 @@ and thereby construct
   checks pass.  The umbrella has 419 modules, the blueprint registry has 5,472
   declarations, and the axiom registry has 3,319 declarations.  `lake build`
   completes in 9,075 jobs.
+
+## 2026-08-10 - Total conditional paper indicator
+
+- Proved that a paper overlap-time realization exists exactly on the support
+  of every joined-pair interaction factor.  This permits an honest total
+  equation-(5.10) paper product: it evaluates the realization-relative
+  product at one selected physical-time realization on that support and is
+  zero off the support, where the shared joined-pair product already vanishes.
+- The total definition remains relative to the explicit carrier boundary and
+  forest-derived O-atom indexing.  Its opaque selection is not described as
+  canonical.  Under the existing choice-independence proposition it agrees
+  with the paper product at every explicit realization.
+- Added the minimal total identification Claim.  It is vacuous off pair
+  support; on support it requests one reference realization satisfying the
+  existing event-level Claim.  The final certified-versus-total equality uses
+  both the reference full-reduction comparison and overlap-time choice
+  independence.  Neither mathematical input is proved here, and no canonical
+  molecule-only indicator or ordering decomposition is asserted.
+- All six public declarations are registered and independently audited.  The
+  strict module and umbrella checks, 9,076-job full build, declaration and
+  permitted-axiom audits, trust and import-layer checks, English/CJK and link
+  checks, generated-import verification, and whitespace checks pass.  The
+  umbrella has 420 modules, the blueprint registry has 5,478 declarations,
+  and the axiom registry has 3,325 declarations.
