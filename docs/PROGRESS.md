@@ -2880,5 +2880,17 @@ and thereby construct
   component equality.  The canonical witness now stores only the
   line-coherent normal form, while the former field name remains as a
   derived theorem so every downstream construction is unchanged.
-- The blueprint registry has 5,134 declarations and the axiom registry has
-  2,981 declarations.  `lake build Boltzmann` completes in 9,046 jobs.
+- Proved the exact presentation dichotomy for a transported joined pair:
+  because the index is a `Sym2`, the target's chosen first and second
+  endpoints are either the pointwise transports of the source endpoints
+  or their swap.  No aligned-presentation premise is asserted; Footnote 8
+  does not control the order between distinct components.
+- Derived canonical reconstructed deleted-edge naturality without adding
+  an edge-coherence boundary.  The normal-form line law fixes the terminal
+  raw-edge action because line-path position is preserved and injective on
+  one line; exact deletion and component-restriction factorizations then
+  prove that reconstructed deleted edges commute with the original
+  relabeling.  This supplies the edge square needed by canonical
+  joined-pair docking.
+- The blueprint registry has 5,141 declarations and the axiom registry has
+  2,988 declarations.  `lake build Boltzmann` completes in 9,048 jobs.
