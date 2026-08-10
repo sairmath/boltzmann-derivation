@@ -3588,3 +3588,27 @@ and thereby construct
   documentation-link checks, generated-import verification, and whitespace
   checks pass.  The umbrella has 436 modules, the blueprint registry has 5,641
   declarations, and the axiom registry has 3,488 declarations.
+
+## 2026-08-10 - Distinct-atom O-deletion second steps
+
+- Proved that every O-deletion site at a distinct atom transports through a
+  certified deletion even when the two four-edge sets overlap.  Parent
+  acyclicity makes shared bonds uniformly oriented, which proves that the
+  deletion edge map is injective on the other site's four selected edges.
+  Exact atom and four-edge readouts and a removed-edge image theorem accompany
+  the transported site.
+- Proved that splice admissibility survives this transport.  A shared selected
+  edge is necessarily a bond, so its replacement cannot be the empty result of
+  a free/free splice; every mapped strand therefore remains one of the four
+  Definition-3.10 bond/free cases.
+- Constructed both canonical first steps, both transported second sites, and
+  both canonical second deletions for every admissible distinct-atom peak.
+  The construction applies uniformly to disjoint sites and all four nonempty
+  overlap shapes, while deliberately storing no final-target comparison.
+- All 19 registered declarations and structure projections use only the
+  permitted standard axioms.  Strict and trust-zero module and umbrella
+  compilation, the full build, declaration and axiom audits, trust and
+  import-layer checks, English/CJK and documentation-link checks, generated-
+  import verification, and whitespace checks pass.  The umbrella has 437
+  modules, the blueprint registry has 5,660 declarations, and the axiom
+  registry has 3,507 declarations.
