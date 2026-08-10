@@ -1,5 +1,6 @@
 import Boltzmann.HardSphere.ExactPenroseEquation510BoundedDomain
-import Boltzmann.HardSphere.ExactPenroseEquation510PairSwapDocking
+import Boltzmann.HardSphere.ExactPenroseEquation510LocalGoverningEquivariance
+import Boltzmann.HardSphere.ExactPenroseEquation510OrderTransport
 
 /-!
 # Endpoint-local docking for bounded equation (5.10)
@@ -11,10 +12,11 @@ therefore restates the docking data for two explicit endpoint boundaries.
 
 Cluster docking derives target-event iff pulled-source-event from
 dynamics relabel covariance.  Aligned and swapped joined-pair docking derive
-the same direction from rule relabel equivariance and dynamics
-relabel covariance; the oriented sum handles both orders of an intrinsically
-unordered joined-pair presentation.  The final assembler constructs the
-bounded permuted ambient coherence boundary from those endpoint-local data.
+the same direction from the local Definition-5.3 governing-value boundary and
+dynamics relabel covariance; the oriented sum handles both orders of an
+intrinsically unordered joined-pair presentation.  The final assembler
+constructs the bounded permuted ambient coherence boundary from those
+endpoint-local data.
 
 No event equivalence is stored in docking data, no assembled coherence is
 assumed, and no inhabitant of docking, deletion, or a normal-form criterion is
@@ -304,9 +306,8 @@ structure Definition57ExactEquation510JoinedPairDockingAt
 
 set_option maxHeartbeats 1000000 in
 /-- Transport an aligned joined-pair event from the pulled-back source
-configuration to the target configuration.  Rule relabel equivariance
-`hequivariant` and dynamics covariance `hcovariant` are explicit
-premises. -/
+configuration to the target configuration.  Dynamics covariance and the
+local governing-value boundary are explicit premises. -/
 theorem definition57ExactJoinedPairInteractionEvent_dockingMapAt
     {d N ell : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
     {rule : Definition51ModifiedEvolutionRule d N epsilon}
@@ -320,9 +321,10 @@ theorem definition57ExactJoinedPairInteractionEvent_dockingMapAt
     {pair : Definition57ExactJoinedClusterEdgePair source}
     (docking : Definition57ExactEquation510JoinedPairDockingAt
       sourceBoundary targetBoundary relabeling pair)
-    (hequivariant : Definition51RuleRelabelEquivariance rule)
     (hcovariant : Definition51PartialDynamicsRelabelCovariance
       truncated.partialDynamics)
+    (boundary : Definition57ExactEquation510LocalGoverningEquivariance
+      (ell := ell) truncated hcovariant)
     (z0 : Definition51FullConfiguration d N)
     (h : Definition57ExactJoinedPairInteractionEvent truncated source
       sourceBoundary
@@ -366,7 +368,8 @@ theorem definition57ExactJoinedPairInteractionEvent_dockingMapAt
           (sourceBoundary.joinedPair pair).second.1)
         z0 wit.context), ?_⟩⟩
   rw [docking.firstEdge_eq, docking.secondEdge_eq]
-  exact (definition53EdgeInteraction_isoMap_iff
+  exact (definition53EdgeInteraction_isoMap_iff_of_localGoverningEquivariance
+    hcovariant boundary
     (first := definition53RelabelOneLayerCMolecule
       (definition57ExactEquation510InducedAmbientPermutation relabeling
         sourceBoundary.ambient targetBoundary.ambient)
@@ -396,12 +399,11 @@ theorem definition57ExactJoinedPairInteractionEvent_dockingMapAt
       (sourceBoundary.clusters.molecule
         (sourceBoundary.joinedPair pair).second.1)
       z0 wit.context)
-    hequivariant
     (sourceBoundary.joinedPair pair).firstEdge
     (sourceBoundary.joinedPair pair).secondEdge).mpr
-    ((definition53EdgeInteraction_relabelInv_iff hequivariant hcovariant
-      (definition57ExactEquation510InducedAmbientPermutation relabeling
-        sourceBoundary.ambient targetBoundary.ambient)
+    ((definition53EdgeInteraction_inducedRelabelInv_iff_of_localGoverningEquivariance
+      hcovariant boundary relabeling sourceBoundary.ambient
+      targetBoundary.ambient
       (sourceBoundary.clusters.molecule
         (sourceBoundary.joinedPair pair).first.1)
       (sourceBoundary.clusters.molecule
@@ -414,9 +416,8 @@ theorem definition57ExactJoinedPairInteractionEvent_dockingMapAt
 
 set_option maxHeartbeats 1000000 in
 /-- Transport an aligned joined-pair event from the target configuration
-back to the pulled-back source configuration.  Rule relabel equivariance
-`hequivariant` and dynamics covariance `hcovariant` are explicit
-premises. -/
+back to the pulled-back source configuration.  Dynamics covariance and the
+local governing-value boundary are explicit premises. -/
 theorem definition57ExactJoinedPairInteractionEvent_dockingMapInvAt
     {d N ell : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
     {rule : Definition51ModifiedEvolutionRule d N epsilon}
@@ -430,9 +431,10 @@ theorem definition57ExactJoinedPairInteractionEvent_dockingMapInvAt
     {pair : Definition57ExactJoinedClusterEdgePair source}
     (docking : Definition57ExactEquation510JoinedPairDockingAt
       sourceBoundary targetBoundary relabeling pair)
-    (hequivariant : Definition51RuleRelabelEquivariance rule)
     (hcovariant : Definition51PartialDynamicsRelabelCovariance
       truncated.partialDynamics)
+    (boundary : Definition57ExactEquation510LocalGoverningEquivariance
+      (ell := ell) truncated hcovariant)
     (z0 : Definition51FullConfiguration d N)
     (h : Definition57ExactJoinedPairInteractionEvent truncated target
       targetBoundary z0
@@ -506,7 +508,9 @@ theorem definition57ExactJoinedPairInteractionEvent_dockingMapInvAt
       (sourceBoundary.joinedPair pair).secondEdge := by
     rw [docking.secondEdge_eq]
     exact docking.secondIso.incidenceIso.edgeEquiv.symm_apply_apply _
-  have hint := (definition53EdgeInteraction_isoMap_iff
+  have hint :=
+    (definition53EdgeInteraction_isoMap_iff_of_localGoverningEquivariance
+    hcovariant boundary
     (first := targetBoundary.clusters.molecule
       (targetBoundary.joinedPair
         (definition57ExactJoinedClusterEdgePairEquiv
@@ -527,7 +531,7 @@ theorem definition57ExactJoinedPairInteractionEvent_dockingMapInvAt
         (sourceBoundary.joinedPair pair).second.1))
     docking.firstIso.symm docking.first_particleSet_eq.symm hlabel₁'
     docking.secondIso.symm docking.second_particleSet_eq.symm hlabel₂'
-    z0 wit.context hequivariant
+    z0 wit.context
     (targetBoundary.joinedPair
       (definition57ExactJoinedClusterEdgePairEquiv
         relabeling.dataIso.incidenceIso pair)).firstEdge
@@ -566,9 +570,10 @@ theorem definition57ExactJoinedPairInteractionEvent_dockingMapInvAt
       docking.secondIso.symm docking.second_particleSet_eq.symm hlabel₂'
       z0 wit.context), ?_⟩⟩
   rw [← hedge₁, ← hedge₂]
-  exact (definition53EdgeInteraction_relabel_iff hequivariant hcovariant
-    (definition57ExactEquation510InducedAmbientPermutation relabeling
-      sourceBoundary.ambient targetBoundary.ambient)
+  exact
+    (definition53EdgeInteraction_inducedRelabel_iff_of_localGoverningEquivariance
+    hcovariant boundary relabeling sourceBoundary.ambient
+    targetBoundary.ambient
     (sourceBoundary.clusters.molecule
       (sourceBoundary.joinedPair pair).first.1)
     (sourceBoundary.clusters.molecule
@@ -690,8 +695,8 @@ structure Definition57ExactEquation510SwappedJoinedPairDockingAt
 set_option maxHeartbeats 1000000 in
 /-- Transport a swapped joined-pair event from the pulled-back source
 configuration to the target configuration.  The transported context and edges
-are swapped only after applying the explicit `hequivariant` and `hcovariant`
-transport laws. -/
+are swapped only after applying dynamics covariance and the corresponding
+local governing-value transport laws. -/
 theorem definition57ExactJoinedPairInteractionEvent_swappedDockingMapAt
     {d N ell : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
     {rule : Definition51ModifiedEvolutionRule d N epsilon}
@@ -705,9 +710,10 @@ theorem definition57ExactJoinedPairInteractionEvent_swappedDockingMapAt
     {pair : Definition57ExactJoinedClusterEdgePair source}
     (docking : Definition57ExactEquation510SwappedJoinedPairDockingAt
       sourceBoundary targetBoundary relabeling pair)
-    (hequivariant : Definition51RuleRelabelEquivariance rule)
     (hcovariant : Definition51PartialDynamicsRelabelCovariance
       truncated.partialDynamics)
+    (boundary : Definition57ExactEquation510LocalGoverningEquivariance
+      (ell := ell) truncated hcovariant)
     (z0 : Definition51FullConfiguration d N)
     (h : Definition57ExactJoinedPairInteractionEvent truncated source
       sourceBoundary
@@ -748,7 +754,9 @@ theorem definition57ExactJoinedPairInteractionEvent_swappedDockingMapAt
     docking.sourceSecond_particleSet_eq docking.sourceSecond_label_eq
     z0 relabeledContext
   refine ⟨⟨definition57FixedInteractionContext_swap crossedContext, ?_⟩⟩
-  apply (definition53EdgeInteraction_swap_iff hequivariant crossedContext
+  apply
+    (definition53EdgeInteraction_swap_iff_of_localGoverningEquivariance
+    hcovariant boundary crossedContext
     (targetBoundary.joinedPair
       (definition57ExactJoinedClusterEdgePairEquiv
         relabeling.dataIso.incidenceIso pair)).secondEdge
@@ -756,7 +764,8 @@ theorem definition57ExactJoinedPairInteractionEvent_swappedDockingMapAt
       (definition57ExactJoinedClusterEdgePairEquiv
         relabeling.dataIso.incidenceIso pair)).firstEdge).mpr
   rw [docking.sourceFirstEdge_eq, docking.sourceSecondEdge_eq]
-  exact (definition53EdgeInteraction_isoMap_iff
+  exact (definition53EdgeInteraction_isoMap_iff_of_localGoverningEquivariance
+    hcovariant boundary
     (first := definition53RelabelOneLayerCMolecule sigma
       (sourceBoundary.clusters.molecule
         (sourceBoundary.joinedPair pair).first.1))
@@ -774,11 +783,12 @@ theorem definition57ExactJoinedPairInteractionEvent_swappedDockingMapAt
     docking.sourceFirstIso docking.sourceFirst_particleSet_eq
     docking.sourceFirst_label_eq docking.sourceSecondIso
     docking.sourceSecond_particleSet_eq docking.sourceSecond_label_eq
-    z0 relabeledContext hequivariant
+    z0 relabeledContext
     (sourceBoundary.joinedPair pair).firstEdge
     (sourceBoundary.joinedPair pair).secondEdge).mpr
-    ((definition53EdgeInteraction_relabelInv_iff hequivariant hcovariant
-      sigma
+    ((definition53EdgeInteraction_inducedRelabelInv_iff_of_localGoverningEquivariance
+      hcovariant boundary relabeling sourceBoundary.ambient
+      targetBoundary.ambient
       (sourceBoundary.clusters.molecule
         (sourceBoundary.joinedPair pair).first.1)
       (sourceBoundary.clusters.molecule
@@ -791,8 +801,8 @@ theorem definition57ExactJoinedPairInteractionEvent_swappedDockingMapAt
 
 set_option maxHeartbeats 1000000 in
 /-- Transport a swapped joined-pair event from the target configuration
-back to the pulled-back source configuration, using explicit rule equivariance
-and dynamics covariance. -/
+back to the pulled-back source configuration, using explicit dynamics
+covariance and the local governing-value boundary. -/
 theorem definition57ExactJoinedPairInteractionEvent_swappedDockingMapInvAt
     {d N ell : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
     {rule : Definition51ModifiedEvolutionRule d N epsilon}
@@ -806,9 +816,10 @@ theorem definition57ExactJoinedPairInteractionEvent_swappedDockingMapInvAt
     {pair : Definition57ExactJoinedClusterEdgePair source}
     (docking : Definition57ExactEquation510SwappedJoinedPairDockingAt
       sourceBoundary targetBoundary relabeling pair)
-    (hequivariant : Definition51RuleRelabelEquivariance rule)
     (hcovariant : Definition51PartialDynamicsRelabelCovariance
       truncated.partialDynamics)
+    (boundary : Definition57ExactEquation510LocalGoverningEquivariance
+      (ell := ell) truncated hcovariant)
     (z0 : Definition51FullConfiguration d N)
     (h : Definition57ExactJoinedPairInteractionEvent truncated target
       targetBoundary z0
@@ -888,7 +899,8 @@ theorem definition57ExactJoinedPairInteractionEvent_swappedDockingMapInvAt
       (targetBoundary.joinedPair
         (definition57ExactJoinedClusterEdgePairEquiv
           relabeling.dataIso.incidenceIso pair)).firstEdge :=
-    (definition53EdgeInteraction_swap_iff hequivariant wit.context
+    (definition53EdgeInteraction_swap_iff_of_localGoverningEquivariance
+      hcovariant boundary wit.context
       (targetBoundary.joinedPair
         (definition57ExactJoinedClusterEdgePairEquiv
           relabeling.dataIso.incidenceIso pair)).firstEdge
@@ -926,7 +938,8 @@ theorem definition57ExactJoinedPairInteractionEvent_swappedDockingMapInvAt
         (targetBoundary.joinedPair
           (definition57ExactJoinedClusterEdgePairEquiv
             relabeling.dataIso.incidenceIso pair)).firstEdge) :=
-    (definition53EdgeInteraction_isoMap_iff
+    (definition53EdgeInteraction_isoMap_iff_of_localGoverningEquivariance
+      hcovariant boundary
       (first := targetBoundary.clusters.molecule
         (targetBoundary.joinedPair
           (definition57ExactJoinedClusterEdgePairEquiv
@@ -945,7 +958,7 @@ theorem definition57ExactJoinedPairInteractionEvent_swappedDockingMapInvAt
       docking.sourceFirst_particleSet_eq.symm hlabelFirst
       docking.sourceSecondIso.symm
       docking.sourceSecond_particleSet_eq.symm hlabelSecond
-      z0 swappedTargetContext hequivariant
+      z0 swappedTargetContext
       (targetBoundary.joinedPair
         (definition57ExactJoinedClusterEdgePairEquiv
           relabeling.dataIso.incidenceIso pair)).secondEdge
@@ -960,8 +973,10 @@ theorem definition57ExactJoinedPairInteractionEvent_swappedDockingMapInvAt
       (sourceBoundary.joinedPair pair).second.1)
     z0 pulledContext, ?_⟩⟩
   rw [← hedgeFirst, ← hedgeSecond]
-  exact (definition53EdgeInteraction_relabel_iff hequivariant hcovariant
-    sigma
+  exact
+    (definition53EdgeInteraction_inducedRelabel_iff_of_localGoverningEquivariance
+    hcovariant boundary relabeling sourceBoundary.ambient
+    targetBoundary.ambient
     (sourceBoundary.clusters.molecule
       (sourceBoundary.joinedPair pair).first.1)
     (sourceBoundary.clusters.molecule
@@ -993,9 +1008,10 @@ theorem definition57ExactJoinedPairInteractionEvent_swappedDocking_iff_at
     {pair : Definition57ExactJoinedClusterEdgePair source}
     (docking : Definition57ExactEquation510SwappedJoinedPairDockingAt
       sourceBoundary targetBoundary relabeling pair)
-    (hequivariant : Definition51RuleRelabelEquivariance rule)
     (hcovariant : Definition51PartialDynamicsRelabelCovariance
       truncated.partialDynamics)
+    (boundary : Definition57ExactEquation510LocalGoverningEquivariance
+      (ell := ell) truncated hcovariant)
     (z0 : Definition51FullConfiguration d N) :
     Definition57ExactJoinedPairInteractionEvent truncated target
         targetBoundary z0
@@ -1007,9 +1023,9 @@ theorem definition57ExactJoinedPairInteractionEvent_swappedDocking_iff_at
           (definition57ExactEquation510InducedAmbientPermutation relabeling
             sourceBoundary.ambient targetBoundary.ambient) z0) pair :=
   ⟨definition57ExactJoinedPairInteractionEvent_swappedDockingMapInvAt
-      docking hequivariant hcovariant z0,
+      docking hcovariant boundary z0,
     definition57ExactJoinedPairInteractionEvent_swappedDockingMapAt
-      docking hequivariant hcovariant z0⟩
+      docking hcovariant boundary z0⟩
 
 
 /-- The exact presentation dichotomy for endpoint-local joined-pair
@@ -1032,8 +1048,8 @@ inductive Definition57ExactEquation510OrientedJoinedPairDockingAt
         sourceBoundary targetBoundary relabeling pair
 
 /-- Oriented endpoint-local docking proves target-event iff pulled-source-
-event in either presentation branch.  Both `hequivariant` and `hcovariant`
-remain explicit. -/
+event in either presentation branch.  Dynamics covariance and the local
+governing-value boundary remain explicit. -/
 theorem definition57ExactJoinedPairInteractionEvent_orientedDocking_iff_at
     {d N ell : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
     {rule : Definition51ModifiedEvolutionRule d N epsilon}
@@ -1047,9 +1063,10 @@ theorem definition57ExactJoinedPairInteractionEvent_orientedDocking_iff_at
     {pair : Definition57ExactJoinedClusterEdgePair source}
     (docking : Definition57ExactEquation510OrientedJoinedPairDockingAt
       sourceBoundary targetBoundary relabeling pair)
-    (hequivariant : Definition51RuleRelabelEquivariance rule)
     (hcovariant : Definition51PartialDynamicsRelabelCovariance
       truncated.partialDynamics)
+    (boundary : Definition57ExactEquation510LocalGoverningEquivariance
+      (ell := ell) truncated hcovariant)
     (z0 : Definition51FullConfiguration d N) :
     Definition57ExactJoinedPairInteractionEvent truncated target
         targetBoundary z0
@@ -1063,18 +1080,18 @@ theorem definition57ExactJoinedPairInteractionEvent_orientedDocking_iff_at
   cases docking with
   | aligned docking =>
       exact ⟨definition57ExactJoinedPairInteractionEvent_dockingMapInvAt
-          docking hequivariant hcovariant z0,
+          docking hcovariant boundary z0,
         definition57ExactJoinedPairInteractionEvent_dockingMapAt
-          docking hequivariant hcovariant z0⟩
+          docking hcovariant boundary z0⟩
   | swapped docking =>
       exact definition57ExactJoinedPairInteractionEvent_swappedDocking_iff_at
-        docking hequivariant hcovariant z0
+        docking hcovariant boundary z0
 
 /-- Assemble bounded permuted ambient coherence from endpoint-local
 cluster and oriented pair docking.  Cluster and order transport use the
-explicit dynamics covariance `hcovariant`; pair transport additionally
-uses the explicit rule equivariance `hequivariant`.  No coherence field is
-assumed by either docking structure. -/
+explicit dynamics covariance `hcovariant`; pair transport additionally uses
+the local governing-value boundary.  No coherence field is assumed by either
+docking structure. -/
 theorem
     Definition57ExactEquation510BoundedPermutedAmbientCoherenceBoundary.of_orientedDockingAt
     {d N ell : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
@@ -1085,7 +1102,8 @@ theorem
       Definition57ExactEquation510BoundedUniformCarrierBoundaryFamily N ell}
     (hcovariant : Definition51PartialDynamicsRelabelCovariance
       truncated.partialDynamics)
-    (hequivariant : Definition51RuleRelabelEquivariance rule)
+    (boundary : Definition57ExactEquation510LocalGoverningEquivariance
+      (ell := ell) truncated hcovariant)
     (clusterDocking : ∀
       {source target : Definition57BoundedOneLayerMolecule N ell}
       (relabeling : Definition57BoundedOrderPreservingNonrootRelabeling
@@ -1106,7 +1124,7 @@ theorem
     (clusterDocking relabeling cluster).cluster_event_iff hcovariant z0
   pair_event_iff relabeling pair z0 :=
     definition57ExactJoinedPairInteractionEvent_orientedDocking_iff_at
-      (pairDocking relabeling pair) hequivariant hcovariant z0
+      (pairDocking relabeling pair) hcovariant boundary z0
   order_event_iff relabeling z0 :=
     definition57ExactCertifiedOverlapOrderEvent_relabel_iff hcovariant
       relabeling _ _ z0
