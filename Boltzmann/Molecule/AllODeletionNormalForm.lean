@@ -611,6 +611,51 @@ theorem physicalLabeledMoleculeEquivalent_of_allODeletionIsoNormalForm
       firstLabel firstSourceLine
     _ = firstTarget.labels firstTargetLine := by rw [hfirstLine]
 
+/-- A line-coherent normal-form witness upgrades a physical labeled
+isomorphism of the two sources to a physical labeled isomorphism of the
+two terminal C-molecules. -/
+def AllODeletionIsoNormalFormWitness.terminalPhysicalIso
+    {firstSource secondSource firstTarget secondTarget : LabeledMolecule}
+    {sourceIso : PhysicalLabeledMoleculeIso firstSource secondSource}
+    {first : AllODeletion firstSource.data firstTarget.data}
+    {second : AllODeletion secondSource.data secondTarget.data}
+    (witness : AllODeletionIsoNormalFormWitness sourceIso.dataIso first
+      second)
+    (firstLabel : ∀ line : firstSource.data.incidence.Line,
+      firstSource.labels line = firstTarget.labels (first.lineEquiv line))
+    (secondLabel : ∀ line : secondSource.data.incidence.Line,
+      secondSource.labels line =
+        secondTarget.labels (second.lineEquiv line)) :
+    PhysicalLabeledMoleculeIso firstTarget secondTarget where
+  dataIso := witness.targetIso
+  label_map firstTargetLine := by
+    have hfirstLine : first.lineEquiv
+        (first.lineEquiv.symm firstTargetLine) = firstTargetLine :=
+      first.lineEquiv.apply_symm_apply firstTargetLine
+    have hnormal := witness.lineEquiv_map
+      (first.lineEquiv.symm firstTargetLine)
+    rw [hfirstLine] at hnormal
+    calc
+      secondTarget.labels
+            (witness.targetIso.incidenceIso.lineEquiv firstTargetLine) =
+          secondTarget.labels
+            (second.lineEquiv
+              (sourceIso.dataIso.incidenceIso.lineEquiv
+                (first.lineEquiv.symm firstTargetLine))) := by
+        rw [hnormal]
+      _ = secondSource.labels
+            (sourceIso.dataIso.incidenceIso.lineEquiv
+              (first.lineEquiv.symm firstTargetLine)) :=
+        (secondLabel
+          (sourceIso.dataIso.incidenceIso.lineEquiv
+            (first.lineEquiv.symm firstTargetLine))).symm
+      _ = firstSource.labels (first.lineEquiv.symm firstTargetLine) :=
+        sourceIso.label_map (first.lineEquiv.symm firstTargetLine)
+      _ = firstTarget.labels
+            (first.lineEquiv (first.lineEquiv.symm firstTargetLine)) :=
+        firstLabel (first.lineEquiv.symm firstTargetLine)
+      _ = firstTarget.labels firstTargetLine := by rw [hfirstLine]
+
 /-- A C-molecule admits no certified O-deletion step. -/
 theorem IsCMolecule.not_oDeletion
     {source target : MoleculeData} (hC : source.IsCMolecule) :
