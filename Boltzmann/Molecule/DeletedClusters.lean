@@ -1,4 +1,5 @@
 import Boltzmann.HardSphere.TruncatedDynamics
+import Boltzmann.Molecule.EdgeOrder
 
 /-!
 # Exact clusters after deleting all overlap atoms
@@ -227,6 +228,41 @@ def IsCMolecule.deletedClusterEquivMoleculeComponent
     refine Quotient.inductionOn component ?_
     intro edge
     rfl
+
+/-- A serial step joins adjacent edges of the complete molecule. -/
+theorem moleculeEdgeAdjacent_of_serialNext {M : RawIncidence}
+    {lower upper : M.Edge} (h : M.SerialNext lower upper) :
+    M.MoleculeEdgeAdjacent lower upper := by
+  rcases h with ⟨atom, hserial⟩
+  exact ⟨atom, .bottom, .top, hserial.1, hserial.2.1⟩
+
+/-- The bottom-to-top order connects edges inside one complete-molecule
+component. -/
+theorem sameMoleculeComponent_of_edgePrecedes {M : RawIncidence}
+    {lower upper : M.Edge} (h : M.EdgePrecedes lower upper) :
+    M.SameMoleculeComponent lower upper := by
+  induction h with
+  | single hstep =>
+      exact Relation.EqvGen.rel _ _
+        (moleculeEdgeAdjacent_of_serialNext hstep)
+  | tail _ hstep ih =>
+      exact Relation.EqvGen.trans _ _ _ ih
+        (Relation.EqvGen.rel _ _
+          (moleculeEdgeAdjacent_of_serialNext hstep))
+
+/-- Edges on one certified particle line lie in one complete-molecule
+component. -/
+theorem sameMoleculeComponent_of_lineOfEdge_eq {M : RawIncidence}
+    (hpath : M.LinePathWellFormed) {first second : M.Edge}
+    (hsame : M.lineOfEdge first = M.lineOfEdge second) :
+    M.SameMoleculeComponent first second := by
+  by_cases hne : first = second
+  · rw [hne]
+    exact Relation.EqvGen.refl _
+  rcases hpath.edgePrecedes_total_of_same_line hsame hne with h | h
+  · exact sameMoleculeComponent_of_edgePrecedes h
+  · exact Relation.EqvGen.symm _ _
+      (sameMoleculeComponent_of_edgePrecedes h)
 
 end
 

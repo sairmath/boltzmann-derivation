@@ -2831,5 +2831,10 @@ and thereby construct
   label-preserving onto an artificial relabeling, so the restriction
   machinery is reusable for the label-twisted relabeling scenario
   without refactoring.
-- The blueprint registry has 5,113 declarations and the axiom registry has
-  2,961 declarations.  `lake build Boltzmann` completes in 9,051 jobs.
+- Proved that edges on one certified particle line lie in one
+  complete-molecule component, via the bottom-to-top serial order.
+  Line-level agreement of two isomorphisms therefore forces
+  component-level agreement, the coherence input for aligning the
+  normal-form witness with the relabeling's cluster action.
+- The blueprint registry has 5,116 declarations and the axiom registry has
+  2,964 declarations.  `lake build Boltzmann` completes in 9,051 jobs.
