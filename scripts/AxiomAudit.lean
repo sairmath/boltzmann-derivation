@@ -3565,3 +3565,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.ODeletionRawIncidenceAtSiteCompletion.targetWellFormed
 #print axioms Boltzmann.Molecule.ODeletionRawIncidenceAtSiteCompletion.toODeletion
 #print axioms Boltzmann.Molecule.ODeletionRawIncidenceAtSiteCompletion.toAtSiteResult
+#print axioms Boltzmann.Molecule.ODeletionRawIncidenceAtSiteResult.endTransportOfWellFormed
+#print axioms Boltzmann.Molecule.canonicalODeletionEndTransportAtSiteOfAdmissible

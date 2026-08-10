@@ -3453,3 +3453,22 @@ and thereby construct
   generated-import verification, and whitespace checks pass.  The umbrella
   has 429 modules, the blueprint registry has 5,617 declarations, and the
   axiom registry has 3,464 declarations.
+
+## 2026-08-10 - Derived O-deletion endpoint transport
+
+- Derived exact bottom- and top-end equivalences from every raw O-deletion
+  surgery package and source well-formedness.  Each equivalence maps the
+  underlying source end edge through the raw quotient map, and its injection
+  and surjection proofs exhaust the retained-edge and two replacement-edge
+  cases for all four Definition-3.10 splice forms.
+- The canonical raw surgery therefore supplies endpoint transport from only
+  source well-formedness and splice admissibility.  No target
+  well-formedness, certified deletion, or completion premise is used; maximal
+  ov-segment preservation remains the independently derived raw theorem.
+- Both public constructors are independently audited and use only the
+  permitted standard axioms.  Strict and trust-zero module and umbrella
+  compilation, the full build, declaration and axiom audits, trust and
+  import-layer checks, English/CJK and documentation-link checks, generated-
+  import verification, and whitespace checks pass.  The umbrella has 430
+  modules, the blueprint registry has 5,619 declarations, and the axiom
+  registry has 3,466 declarations.
