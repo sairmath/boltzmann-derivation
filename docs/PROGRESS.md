@@ -2868,5 +2868,11 @@ and thereby construct
   the selected global deletions, the two ambient-label conditions, and a
   canonical docking witness for every relabeling; no dynamics or
   joined-pair premise enters this construction.
-- The blueprint registry has 5,131 declarations and the axiom registry has
-  2,978 declarations.  `lake build Boltzmann` completes in 9,045 jobs.
+- Wired that complete cluster-docking family into the canonical
+  equation-(5.15) endpoint.  The resulting theorem constructs the cluster
+  input from the canonical witness family while keeping joined-pair
+  docking, relabel covariance, rule equivariance, flow-map conjugacy, and
+  `AL'(F)` naturality explicit; the unit-allowed-prime specialization
+  removes only the residual `AL'(F)` input.
+- The blueprint registry has 5,133 declarations and the axiom registry has
+  2,980 declarations.  `lake build Boltzmann` completes in 9,046 jobs.
