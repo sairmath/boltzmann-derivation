@@ -3255,3 +3255,34 @@ and thereby construct
   checks, generated-import verification, and whitespace checks pass.  The
   umbrella has 420 modules, the blueprint registry has 5,478 declarations,
   and the axiom registry has 3,325 declarations.
+
+## 2026-08-10 - Retained allowed-prime factors in exact sectors
+
+- Added a geometry-and-dynamics core for the canonical bounded exact-sector
+  construction that omits only the formerly abstract allowed-prime family.
+  Installing the retained active-domain factor family and its independently
+  supplied factor naturality now derives bounded equation (5.15) in every
+  exact particle-number sector and the normalized physical covariance used by
+  Proposition 5.12.  Neither covariance theorem is accepted as an input.
+- Isolated the exact semantic alignment boundaries for every active retained
+  datum.  Common dynamics consists of equality of the modified rule,
+  dependent equality of the truncated realization after transporting that
+  rule, and equality only of the associated transport operators actually used
+  by equation (5.29).  Ambient-chart coherence is separate and equates only
+  the ambient realizations needed to recover the literal retained `AL'(F)`
+  multiplier through the outer equation-(5.10) chart.
+- The inactive multiplier remains the empty-product unit.  A separate named
+  proposition states the additional paper-semantic coverage requirement that
+  every normalized exact-`F` representative be active in its exact sector
+  `N = |M|_p`.  No inhabitant, all-molecule active assertion, cross-sector
+  stability, full carrier-boundary equality, or assembled-operator covariance
+  is manufactured.  The residual active-domain, index, event, locality, and
+  common-dynamics certificates remain explicit construction work.
+- All 27 public declarations and structure projections are registered and
+  independently audited; they depend only on the permitted standard axioms.
+  Strict and trust-zero module and umbrella compilation, the 9,077-job full
+  build, declaration and axiom audits, trust and import-layer checks,
+  English/CJK and documentation-link checks, generated-import verification,
+  and whitespace checks pass.  The umbrella has 421 modules, the blueprint
+  registry has 5,505 declarations, and the axiom registry has 3,352
+  declarations.
