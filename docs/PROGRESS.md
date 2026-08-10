@@ -2819,5 +2819,11 @@ and thereby construct
   labeled isomorphism of the sources to one of the terminal
   C-molecules, so the canonical cluster docking assembles from the
   witness premise through existing machinery.
-- The blueprint registry has 5,109 declarations and the axiom registry has
-  2,957 declarations.  `lake build Boltzmann` completes in 9,051 jobs.
+- Anchored the reconstruction-to-restriction alignment: the canonical
+  component molecule's carrier is definitionally the canonical
+  component restriction of the base data, and its particle labels read
+  the base labels through the restriction naming, so the
+  component-restriction transport applies to the reconstructed cluster
+  molecules verbatim.
+- The blueprint registry has 5,111 declarations and the axiom registry has
+  2,959 declarations.  `lake build Boltzmann` completes in 9,051 jobs.

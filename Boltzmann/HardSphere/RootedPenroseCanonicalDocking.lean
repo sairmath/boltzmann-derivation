@@ -209,4 +209,28 @@ theorem definition510CreationTrace_reconstructionData_eq
 
 end
 
+/-- The canonical component molecule's carrier is literally the
+canonical component restriction of the base data. -/
+theorem definition55CanonicalComponentMolecule_data_eq
+    {N ell : ℕ} (ambient : Definition55FullOneLayerCMolecule N ell)
+    (component : ambient.1.data.incidence.MoleculeComponent) :
+    (definition55CanonicalComponentMolecule ambient component).data =
+      componentRestrictionData ambient.1.data ambient.1.wellFormed
+        {component} :=
+  rfl
+
+/-- The canonical component molecule's particle labels read the base
+labels through the canonical restriction naming. -/
+theorem definition55CanonicalComponentMolecule_particleLabel_eq
+    {N ell : ℕ} (ambient : Definition55FullOneLayerCMolecule N ell)
+    (component : ambient.1.data.incidence.MoleculeComponent)
+    (line : (componentRestrictionData ambient.1.data
+      ambient.1.wellFormed {component}).incidence.Line) :
+    (definition55CanonicalComponentMolecule ambient
+        component).particleLabel line =
+      ambient.1.particleLabel
+        ((componentRestrictionLineNaming ambient.1.data
+          ambient.1.wellFormed {component}).symm line).1 :=
+  rfl
+
 end Boltzmann.HardSphere
