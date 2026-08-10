@@ -3142,3 +3142,64 @@ and thereby construct
 - The umbrella has 415 modules, the blueprint registry has 5,375 declarations,
   and the axiom registry has 3,222 declarations.  `lake build Boltzmann`
   completes in 9,071 jobs.
+
+## 2026-08-10 - Literal order and allowed-prime boundaries, same-atom deletion peaks
+
+- Isolated the paper's literal equation-(5.10) order factor from the existing
+  certified full-reduction order event.  The deleted-cluster multigraph forest
+  condition now proves both that every O-atom crosses two distinct clusters
+  and that endpoint pairs determine literal edge identities, excluding loops
+  and parallel O-atoms.  This gives the exact O-atom-to-joined-pair bijection
+  used by Proposition 5.10, and every overlap-time realization is indexed
+  through that bijection.
+- Constructed explicit paper-side overlap-time data from positive
+  Definition-5.3 interaction witnesses.  Each selected time is certified on
+  the pair-composed trajectory and its two selected edge pieces, lies in the
+  elapsed layer interval, and has true governing value.  Selection is
+  noncanonical.  `Definition57ExactEquation510OrderFactorIdentificationClaim`
+  remains a Claim, not a theorem: it requires both independence of the literal
+  order predicate from all such choices and, on the two non-order factors'
+  support, compatibility in both directions with the certified full
+  associated reduction.  The current dependencies prove only that a certified
+  reduction supplies some abstract ordered O-atom times.
+- Extended the literal retained `AL'(F)` factors to the corrected fixed-`N`
+  bounded domain without assuming that every bounded molecule is retained.
+  An explicit decidable predicate selects molecules equipped with a regular
+  retained boundary and factorwise locality.  On that branch the total index
+  is canonically equivalent to `Definition510AllowedPrimeIndex`, and the
+  normalized factors and complete product recover the literal ambient
+  `AL'(F)` factors and multiplier through the carrier chart.  Off the branch
+  the index type is empty and the multiplier is exactly the empty product `1`.
+- Kept the allowed-prime naturality frontier explicit: active-domain
+  membership invariance, a literal active-index equivalence, and covariance
+  of the selected interaction events imply ambient-factor, normalized-factor,
+  and finite-product covariance.  The paper prints property (3) for `AL(F)`,
+  not directly for the residual `AL'(F)`.  Neither these naturality inputs nor
+  the retained datum's factor locality are manufactured.  The datum's rule,
+  truncated dynamics, and associated transport are also not yet aligned with
+  the outer global equation-(5.29) presentation.
+- Proved exact uniqueness of a certified one-step O-deletion target at a fixed
+  O-atom, including the case where the two certificates store its particle
+  strands in opposite orders.  The resulting molecule-data isomorphism
+  commutes with the edge quotient, particle-line, initial-link, and both end
+  maps.  It supplies the same-atom line-coherent terminal diamond whenever one
+  branch has a terminal completion, and closes every peak when the source has
+  at most one O-atom.
+- Consequently, the full line-coherent local criterion is reduced to two
+  still-explicit inputs: existence of an all-O-deletion normalization for
+  every well-formed molecule and terminal diamonds for branches deleting
+  distinct O-atoms.  No distinct-site disjoint or overlapping critical pair,
+  general normalization existence, or unconditional global confluence theorem
+  is asserted.
+- Latest-byte semantic audits checked the forest-derived no-loop/no-parallel
+  indexing, every use of that indexing, the two-conjunct order-factor Claim,
+  the active versus empty allowed-prime branches, and both orientations of the
+  same-atom strand swap.  All 25 order-boundary, 39 allowed-prime, and 29
+  same-atom public declarations and structure projections are registered.
+  Strict and trust-zero module and umbrella compilation, the full build,
+  declaration and permitted-axiom audits, trust and import-layer checks,
+  English/CJK and documentation-link checks, generated-import verification,
+  and whitespace checks pass.
+- The umbrella has 418 modules, the blueprint registry has 5,468 declarations,
+  and the axiom registry has 3,315 declarations.  `lake build` completes in
+  9,074 jobs.
