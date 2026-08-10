@@ -2845,5 +2845,10 @@ and thereby construct
   the coherence of its component action with the relabeling's cluster
   assignment, the latter recorded explicitly pending its derivation
   from line coherence.
-- The blueprint registry has 5,118 declarations and the axiom registry has
-  2,965 declarations.  `lake build Boltzmann` completes in 9,054 jobs.
+- Packaged the all-O-deleted target as a labeled molecule carrying the
+  source labels along the deletion chain; the reconstruction data is
+  the canonical component restriction of that target for a general
+  deletion choice, so the docking isomorphism is the pulled-adapter
+  restriction transport of the witness's target isomorphism.
+- The blueprint registry has 5,119 declarations and the axiom registry has
+  2,966 declarations.  `lake build Boltzmann` completes in 9,054 jobs.
