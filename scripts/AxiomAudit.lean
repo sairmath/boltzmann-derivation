@@ -3058,3 +3058,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition57ExactCertifiedOverlapOrderEvent_relabel_iff
 #print axioms Boltzmann.HardSphere.definition510Equation529_equation515_ofFullDocking
 #print axioms Boltzmann.Molecule.AllODeletionIsoNormalFormWitness.terminalPhysicalIso
+#print axioms Boltzmann.HardSphere.definition55CanonicalComponentMolecule_data_eq
+#print axioms Boltzmann.HardSphere.definition55CanonicalComponentMolecule_particleLabel_eq
