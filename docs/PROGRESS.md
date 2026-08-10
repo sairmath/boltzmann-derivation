@@ -2808,5 +2808,11 @@ and thereby construct
   exactly four inputs — relabel covariance, rule equivariance, and the
   cluster and joined-pair docking families — with all three event
   clauses derived.
-- The blueprint registry has 5,107 declarations and the axiom registry has
-  2,955 declarations.  `lake build Boltzmann` completes in 9,048 jobs.
+- Stated equation (5.15) from the four-input boundary: covariance,
+  equivariance, the two docking families, flow conjugacy, and factor
+  naturality now generate the endpoint.  Survey: discharging the
+  docking families at the canonical family reduces to the recorded
+  all-O-deletion confluence criterion plus component-restriction
+  transport.
+- The blueprint registry has 5,108 declarations and the axiom registry has
+  2,956 declarations.  `lake build Boltzmann` completes in 9,051 jobs.
