@@ -3808,3 +3808,23 @@ and thereby construct
   coverage, or Proposition-5.12 closure.
 - Exactly five declarations are public and use only the permitted standard
   axioms.
+
+## 2026-08-10 - Proved equation-(5.25) base normal form
+
+- Instantiated the previously conditional physical base-normal-form theorem
+  with proved global line-coherent O-deletion confluence.  Two physically
+  equivalent trace-created targets now unconditionally have physically
+  equivalent base C-molecules; no equation-(5.25) uniqueness premise is used.
+- Consequently, strict raw uniqueness is equivalent to its residual strict
+  source-coherence criterion.  That criterion is intentionally stronger than
+  selected-forest compatibility: it retains the strict source relation's
+  creation-witness transport fields.
+- At the paper-facing extensional quotient, isolated the exact smaller
+  residual law: target and base equivalence must admit a base isomorphism
+  carrying the first selected Penrose forest to the second.  This forest
+  coherence is equivalent to the existing extensional bijection boundary.
+- The forest-coherence criterion remains uninhabited, so equation-(5.25)
+  quotient injectivity and the downstream equation-(5.26) reindexing are not
+  claimed unconditionally.
+- Exactly four declarations are public and use only the permitted standard
+  axioms.
