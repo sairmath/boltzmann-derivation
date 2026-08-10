@@ -3203,3 +3203,31 @@ and thereby construct
 - The umbrella has 418 modules, the blueprint registry has 5,468 declarations,
   and the axiom registry has 3,315 declarations.  `lake build` completes in
   9,074 jobs.
+
+## 2026-08-10 - Conditional literal equation-(5.10) indicator bridge
+
+- Defined the paper's three-factor equation-(5.10) product at one explicit
+  overlap-time realization: the product over reconstructed deleted clusters,
+  the dependent product over multiplicity-free joined pairs, and the literal
+  `1_prec` indicator.  The realization itself supplies an interaction witness
+  for every joined pair, so this is a support-relative construction whose type
+  depends on the molecule, carrier boundary, ambient configuration, and exact
+  O-atom indexing.
+- Proved that choice independence of the paper overlap-order predicate makes
+  this complete product independent of the selected physical times.  The
+  final conditional bridge uses both conjuncts of
+  `Definition57ExactEquation510OrderFactorIdentificationClaim`: its
+  support-relative certified-versus-paper order equivalence identifies the
+  product at a reference realization, and choice independence transports that
+  equality to any requested realization.
+- No unconditional equation-(5.10) identity is asserted.  In particular, the
+  bridge does not define a total paper indicator for arbitrary `(M,z0)` data
+  off joined-pair support, and neither conjunct of the identification Claim is
+  proved by this module.
+- All four public bridge constants are registered.  Strict and trust-zero
+  module and umbrella compilation, the full build, declaration and
+  permitted-axiom audits, trust and import-layer checks, English/CJK and
+  documentation-link checks, generated-import verification, and whitespace
+  checks pass.  The umbrella has 419 modules, the blueprint registry has 5,472
+  declarations, and the axiom registry has 3,319 declarations.  `lake build`
+  completes in 9,075 jobs.
