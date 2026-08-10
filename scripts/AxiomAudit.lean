@@ -3578,3 +3578,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.canonicalODeletionRawIncidenceAtSiteResultOfAdmissible_atomValence
 #print axioms Boltzmann.Molecule.ODeletionRawIncidenceAtSiteResult.linePathWellFormed
 #print axioms Boltzmann.Molecule.canonicalODeletionRawIncidenceAtSiteResultOfAdmissible_linePathWellFormed
+#print axioms Boltzmann.Molecule.ODeletionRawIncidenceAtSiteResult.targetWellFormed
+#print axioms Boltzmann.Molecule.canonicalODeletionAtSiteCompletion
+#print axioms Boltzmann.Molecule.canonicalODeletionAtSiteResult
+#print axioms Boltzmann.Molecule.oDeletionAtSiteExistenceCriterion_proved
