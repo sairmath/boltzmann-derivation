@@ -3423,3 +3423,33 @@ and thereby construct
   checks, generated-import verification, and whitespace checks pass.  The
   umbrella has 427 modules, the blueprint registry has 5,578 declarations,
   and the axiom registry has 3,425 declarations.
+
+## 2026-08-10 - Canonical raw O-deletion carrier surgery
+
+- Constructed the Definition-3.10 raw-incidence target at every splice-
+  admissible O-site.  The finite edge quotient identifies exactly the two
+  serial pairs, is surjective, and creates two distinct replacement edges.
+  Retained atoms, edges, ports, particle lines, and initial links are carried
+  by explicit equivalences, with exact kind, edge-form, incidence, and line-
+  ownership laws.
+- Proved directly from the quotient kernel and the retained atom/port
+  equivalences that maximal ov-segments are preserved and reflected.  This
+  proof needs neither source nor target well-formedness: deleted-atom serial
+  steps contract to reflexivity, and every target serial step lifts through
+  the retained carriers and reconnects arbitrary source preimages via the
+  exact quotient kernel.
+- Isolated the remaining semantic work in one completion structure.  It asks
+  only for bottom/top end transport and well-formedness of the transported
+  target molecule data.  Given those fields and source well-formedness, the
+  existing certified `ODeletion` and prescribed-site result assemble field by
+  field.  Neither completion group nor a deletion-existence inhabitant is
+  hidden, so the site-indexed existence criterion and critical-pair diamonds
+  remain open.
+- All 39 intentionally registered constants, including every structure
+  projection and excluding generated constructors, are independently audited
+  and use only the permitted standard axioms.  Strict and trust-zero module
+  and umbrella compilation, the full build, declaration and axiom audits,
+  trust and import-layer checks, English/CJK and documentation-link checks,
+  generated-import verification, and whitespace checks pass.  The umbrella
+  has 429 modules, the blueprint registry has 5,617 declarations, and the
+  axiom registry has 3,464 declarations.
