@@ -3060,3 +3060,44 @@ and thereby construct
   English/CJK, whitespace, and stable-hash gate passed.
 - The blueprint registry has 5,317 declarations and the axiom registry has
   3,164 declarations.  `lake build Boltzmann` completes in 9,066 jobs.
+
+## 2026-08-10 - Canonical bounded criterion closure
+
+- Weakened endpoint-local joined-pair transport from global rule equivariance
+  to the four-field local governing-value boundary.  The aligned proof uses
+  inverse relabeling followed by the carrier isomorphism; the swapped proof
+  adds slot reversal, and the inverse proofs reverse those steps.  All event
+  conclusions retain the exact target-if-and-only-if-pulled-source direction.
+- Proved endpoint-local naturality of the canonical all-O normal-form witness:
+  transported components, reconstruction carrier isomorphisms, line naming,
+  physical labels, particle sets, deleted edges, and selected raw edges now
+  commute with a Footnote-8 relabeling.  These are geometric statements only;
+  no event, dynamics, or equation-(5.15) covariance is assumed or concluded.
+- Constructed canonical aligned, swapped, and oriented joined-pair docking on
+  the corrected fixed-`N` bounded domain.  The exact unordered presentation
+  dichotomy removes any global alignment premise, and the bounded cluster and
+  oriented-pair families assemble permuted ambient coherence from explicit
+  partial-dynamics covariance and local governing-value naturality.
+- Connected the explicit all-O deletion normal-form criterion to that bounded
+  coherence boundary and then to the certified equation-(5.10) factorization
+  and equation-(5.29) algebra.  The resulting theorem proves fixed-`N`
+  carrier-exact equation (5.15) for the canonical factorized Penrose operator.
+  The bounded deletion family, normal-form criterion, local governing law,
+  associated transports, flow conjugacy, and `AL'(F)` factor naturality all
+  remain visible premises; no inhabitant or assembled covariance is asserted.
+  Identifying the certified order factor with the literal paper `1_prec` and
+  constructing the paper-specific `AL'(F)` factor family also remain open, so
+  this is not an unconditional end-to-end Proposition-5.10 proof.
+- Visually rechecked the complete relevant paper pages 41--45: the one-layer
+  domain, positive labels and within-component order condition in Footnote 8,
+  fixed-`N` restriction `p(M) subset [N]`, unordered joined-pair factors in
+  equation (5.10), and sign/composition order in equation (5.29) agree with
+  the bounded interfaces and covariance direction used here.
+- Independent semantic audits checked the local governing migration and all
+  endpoint-witness naturality declarations.  The canonical bounded criterion
+  chain received a separate source/formula audit.  Strict trust-zero builds,
+  declaration and permitted-axiom audits, trust-token and import-layer checks,
+  English/CJK, documentation-link, whitespace, and stable-hash checks passed.
+- The umbrella has 413 modules, the blueprint registry has 5,337 declarations,
+  and the axiom registry has 3,184 declarations.  `lake build Boltzmann`
+  completes in 9,069 jobs.
