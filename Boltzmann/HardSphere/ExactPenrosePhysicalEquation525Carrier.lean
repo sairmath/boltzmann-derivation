@@ -17,6 +17,12 @@ forgetting only the physical and boundedness certificates.  A schedule and
 trace remain witnesses in `Prop`; neither becomes a coordinate of the
 created target.
 
+The proof of Proposition 5.10 additionally fixes the intrinsic root-label
+set to `[s]` immediately after equation (5.18).  The established carrier in
+this file predates that restriction and uses `s` only for the rooted Penrose
+selection, so it is deliberately broad.  The additive paper-facing subtype
+is defined in `ExactPenrosePhysicalEquation525PaperRootCarrier`.
+
 Raw finite carrier names are presentation data.  The last-line target is
 therefore quotiented by complete molecule isomorphisms preserving every
 physical particle label.  This file defines only the raw source, the raw
@@ -115,10 +121,11 @@ abbrev Definition510Equation525PhysicalOrderedCreationTarget
     Definition510Equation525PhysicalSelectionCreationRealized
       base s_le_N F target}
 
-/-- The raw physical source presentation on the penultimate line of (5.25).
-It records exactly a physical bounded base, a selected forest on that base,
-and the created target determined by a proposition-valued schedule/trace
-certificate. -/
+/-- The broad raw physical source presentation underlying the penultimate
+line of (5.25).  It records a physical bounded base, a selected forest on
+that base, and the created target determined by a proposition-valued
+schedule/trace certificate.  The paper's additional intrinsic root condition
+`r(M) = [s]` is imposed by the later paper-root subtype. -/
 abbrev Definition510Equation525PhysicalSourceRepresentative
     (N ell s : ℕ) (parameters : Definition57Parameters)
     (s_le_N : s ≤ N) :=
@@ -189,9 +196,9 @@ abbrev definition510Equation525PhysicalCreatedRepresentativeSetoid
     (Definition510Equation525PhysicalCreatedPredicate
       N ell s parameters s_le_N)
 
-/-- The faithful physical last-line carrier of equation (5.25): created
+/-- The broad physical last-line carrier underlying equation (5.25): created
 molecules modulo complete carrier renaming preserving every particle label.
--/
+Its paper-root subcarrier imposes the omitted condition `r(M) = [s]`. -/
 abbrev Definition510Equation525PhysicalCreatedClass
     (N ell s : ℕ) (parameters : Definition57Parameters)
     (s_le_N : s ≤ N) :=
