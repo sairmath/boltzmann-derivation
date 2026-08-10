@@ -3472,3 +3472,27 @@ and thereby construct
   import verification, and whitespace checks pass.  The umbrella has 430
   modules, the blueprint registry has 5,619 declarations, and the axiom
   registry has 3,466 declarations.
+
+## 2026-08-10 - Structural well-formedness of O-deletion targets
+
+- Proved that every target parent step lifts to a nonempty source parent path.
+  Retained edge classes lift to one step; either replacement bond lifts to the
+  two source bonds through the deleted O-atom.  A target cycle would therefore
+  give a source cycle, so parent acyclicity is preserved.
+- Proved well-formedness of the transported layer data.  Parent-layer
+  monotonicity follows along the lifted source path, while atom lifespan laws
+  follow from exact reflection of target atom/line incidence through the
+  retained port and line equivalences.
+- Proved well-formedness of the transported initial-link data.  Link-pair
+  injectivity is preserved by the link and bottom-end equivalences, and the
+  layer-one endpoint law follows from endpoint/edge and line-owner transport.
+  None of these results assumes a target path, target atom valence, or a
+  completed deletion; the only remaining target well-formedness slice is the
+  particle-line path certificate together with its two valence projections.
+- All three public theorems are independently audited and use only the
+  permitted standard axioms.  Strict and trust-zero module and umbrella
+  compilation, the full build, declaration and axiom audits, trust and
+  import-layer checks, English/CJK and documentation-link checks, generated-
+  import verification, and whitespace checks pass.  The umbrella has 431
+  modules, the blueprint registry has 5,622 declarations, and the axiom
+  registry has 3,469 declarations.
