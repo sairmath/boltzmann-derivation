@@ -144,13 +144,16 @@ theorem toIntegratedBoundary
             integrableFamily z index
 
 /-- The same boundary rewritten through equation (5.34) as the outer regular
-Definition-5.11 class sum plus the unchanged actual-error orbit. -/
+Definition-5.11 class sum plus the unchanged actual-error orbit.  Its regular
+descent uses only normalized physical equation-(5.15) covariance on exact
+regular representatives. -/
 theorem target_eq_regularClassTsum_add_actualOrbit
     (boundary : Definition512Equation539PhysicalOrbitAssemblyBoundary
       data decomposition analytic compatibility realBoundary i s penrose
         actualOrbit z)
     (equation515 :
-      Definition57Equation515CarrierExact d (i.1 + 1) penrose)
+      Definition57ExactFNormalizedPhysicalEquation515
+        (parameters.definition57ParametersAt i) s penrose)
     (densityInvariant : Definition57RealDensityFinEquivInvariant
       (definition533PreviousTruncatedDensity data decomposition analytic i))
     (integrableFamily :

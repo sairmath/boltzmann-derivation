@@ -8,9 +8,11 @@ import Boltzmann.HardSphere.Proposition512Equation533DensityCovariance
 This file connects the carrier-exact equation-(5.29) presentation to the
 concrete recurrence boundary for Proposition 5.12.  The Penrose family is
 fixed to the literal artificial operator assembled from the presentation.
-Its equation-(5.15) field is derived from component naturality, while the
-existing direct upper-class summability constructor performs the complete
-upper-orbit summability argument.
+Global carrier equation-(5.15) covariance is derived from component
+naturality and then projected to the normalized exact-regular physical
+boundary consumed by the recurrence.  The existing direct upper-class
+summability constructor performs the complete upper-orbit summability
+argument.
 
 At the first positive paper layer, finite-coordinate covariance of the
 preceding truncated density is also derived from the initial-density
@@ -54,9 +56,10 @@ variable {d s : ℕ} {parameters : Definition48Parameters}
 Penrose family fixed to the carrier-exact artificial operator of equation
 (5.29).
 
-Only component naturality is required: equation (5.15) is supplied by
-`artificialPenroseOperator_equation515`.  The conversion from direct
-upper-class summability to upper-orbit summability is delegated unchanged to
+Only component naturality is required: global equation (5.15) is supplied by
+`artificialPenroseOperator_equation515` and projected to the recurrence-local
+boundary.  The conversion from direct upper-class summability to upper-orbit
+summability is delegated unchanged to
 `Definition512PhysicalConcreteRecurrenceBoundary.of_upperClassSummable`. -/
 def of_equation529CarrierExact_upperClassSummable
     (presentation : Definition510Equation529CarrierExactPresentation
@@ -97,9 +100,12 @@ def of_equation529CarrierExact_upperClassSummable
         presentation.artificialPenroseOperator unsignedBlocks realizations
           actualAssembly :=
   Definition512PhysicalConcreteRecurrenceBoundary.of_upperClassSummable
-    sourceAssembly componentNaturality.artificialPenroseOperator_equation515
-      densityFinInvariant regularIntegrableFamily upperNaturality
-        upperIntegrableFamily upperClassSummable
+    sourceAssembly
+    (definition57ExactFNormalizedPhysicalEquation515_of_carrierExact
+      (parameters.definition57ParametersAt i) s
+      componentNaturality.artificialPenroseOperator_equation515)
+    densityFinInvariant regularIntegrableFamily upperNaturality
+    upperIntegrableFamily upperClassSummable
 
 /-- First-positive-layer version of
 `of_equation529CarrierExact_upperClassSummable`.

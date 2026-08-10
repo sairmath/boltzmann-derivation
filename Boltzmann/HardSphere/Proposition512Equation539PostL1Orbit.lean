@@ -265,7 +265,9 @@ theorem definition539RegularPostL1OrbitTerm_summable
 
 /-- The complete regular post-`L1` physical orbit equals the outer sum of
 Definition-5.11 equation-(5.32) class terms.  Each dependent orbit index is
-used once; no class-level aggregate is repeated over its permutations. -/
+used once; no class-level aggregate is repeated over its permutations.  The
+descent needs equation (5.15) only on normalized exact regular physical
+representatives. -/
 theorem
     definition539RegularPostL1OrbitSum_eq_equation532PhysicalClassSum
     {d s : ℕ} {parameters : Definition48Parameters}
@@ -277,7 +279,8 @@ theorem
     (realBoundary : Definition48Equation535RealCorrelationBoundary data)
     (i : Fin parameters.L)
     {penrose : Definition57CarrierExactPenroseFamily d (i.1 + 1)}
-    (equation515 : Definition57Equation515CarrierExact d (i.1 + 1) penrose)
+    (equation515 : Definition57ExactFNormalizedPhysicalEquation515
+      (parameters.definition57ParametersAt i) s penrose)
     (densityInvariant : Definition57RealDensityFinEquivInvariant
       (definition533PreviousTruncatedDensity data decomposition analytic i))
     (integrableFamily :

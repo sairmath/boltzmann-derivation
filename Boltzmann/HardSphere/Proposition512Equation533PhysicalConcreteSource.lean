@@ -10,12 +10,12 @@ two displayed conclusions of equation (5.33): the exact regular-class sum
 plus the actual equation-(5.17) remainder, and the absolute upper bound for
 that same remainder.
 
-The remaining assumptions are precisely the equation-(5.15) carrier
-exactness, finite-coordinate density covariance, charted integrability,
-upper-term naturality, and upper-orbit summability needed to descend the
-regular orbit and bound the actual orbit.  The actual remainder is never
-identified with the signed exact-error Penrose auxiliary or with the unsigned
-upper sum.
+The remaining assumptions are precisely normalized physical equation-(5.15)
+covariance on exact regular representatives, finite-coordinate density
+covariance, charted integrability, upper-term naturality, and upper-orbit
+summability needed to descend the regular orbit and bound the actual orbit.
+The actual remainder is never identified with the signed exact-error Penrose
+auxiliary or with the unsigned upper sum.
 -/
 
 namespace Boltzmann.HardSphere
@@ -46,8 +46,9 @@ structure Definition512Equation533PhysicalConcreteSourceBoundary
         d (i.1 + 1) (parameters.definition57ParametersAt i) s
         parameters.epsilon parameters.positiveLayerWidth)
     (z : PaperConfiguration d s) : Prop where
-  /-- Carrier-exact equation (5.15) for the regular Penrose family. -/
-  equation515 : Definition57Equation515CarrierExact d (i.1 + 1) penrose
+  /-- Equation (5.15) on normalized exact regular physical representatives. -/
+  equation515 : Definition57ExactFNormalizedPhysicalEquation515
+    (parameters.definition57ParametersAt i) s penrose
   /-- Covariance of the preceding truncated density under every finite
   coordinate equivalence. -/
   densityInvariant : Definition57RealDensityFinEquivInvariant
