@@ -3065,3 +3065,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.moleculeEdgeAdjacent_of_serialNext
 #print axioms Boltzmann.Molecule.RawIncidence.sameMoleculeComponent_of_edgePrecedes
 #print axioms Boltzmann.Molecule.RawIncidence.sameMoleculeComponent_of_lineOfEdge_eq
+#print axioms Boltzmann.Molecule.RawIncidenceIso.moleculeComponentEquiv_eq_of_lineEquiv_eq

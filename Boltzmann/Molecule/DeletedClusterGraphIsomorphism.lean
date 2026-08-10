@@ -161,6 +161,26 @@ theorem deletedClusterGraph_isForest_iff {source target : RawIncidence}
         (iso.atomsHaveTwoBottomPorts hbottom)).IsForest :=
   (iso.deletedClusterGraphIso hpath hbottom).isForest_iff
 
+/-- Two exact renamings with the same line action induce the same
+component correspondence: components are edge classes, and the edges of
+one certified particle line lie in one class. -/
+theorem moleculeComponentEquiv_eq_of_lineEquiv_eq
+    {M M' : RawIncidence} (iso₁ iso₂ : RawIncidenceIso M M')
+    (hpath : M'.LinePathWellFormed)
+    (hline : ∀ line, iso₁.lineEquiv line = iso₂.lineEquiv line) :
+    iso₁.moleculeComponentEquiv = iso₂.moleculeComponentEquiv := by
+  apply Equiv.ext
+  intro component
+  refine Quotient.inductionOn component ?_
+  intro edge
+  change Quotient.mk _ (iso₁.edgeEquiv edge) =
+    Quotient.mk _ (iso₂.edgeEquiv edge)
+  apply Quotient.sound
+  show M'.SameMoleculeComponent (iso₁.edgeEquiv edge)
+    (iso₂.edgeEquiv edge)
+  apply RawIncidence.sameMoleculeComponent_of_lineOfEdge_eq hpath
+  rw [iso₁.lineOfEdge_map, iso₂.lineOfEdge_map, hline]
+
 end
 
 end RawIncidenceIso
