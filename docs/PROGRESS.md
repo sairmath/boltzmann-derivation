@@ -2814,5 +2814,10 @@ and thereby construct
   docking families at the canonical family reduces to the recorded
   all-O-deletion confluence criterion plus component-restriction
   transport.
-- The blueprint registry has 5,108 declarations and the axiom registry has
-  2,956 declarations.  `lake build Boltzmann` completes in 9,051 jobs.
+- Survey: the component-restriction transport already exists in full,
+  and a line-coherent normal-form witness now upgrades a physical
+  labeled isomorphism of the sources to one of the terminal
+  C-molecules, so the canonical cluster docking assembles from the
+  witness premise through existing machinery.
+- The blueprint registry has 5,109 declarations and the axiom registry has
+  2,957 declarations.  `lake build Boltzmann` completes in 9,051 jobs.
