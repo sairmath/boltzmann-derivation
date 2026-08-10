@@ -1684,6 +1684,39 @@ and coarse post-`L1` boundaries; they do not infer paper-root support,
 positivity, full-flow or orbit coverage, or final Proposition-5.12 consumer
 closure.
 
+Four frozen downstream candidates sharpen this support-aware frontier without
+enlarging the physical carrier.  For equation (5.37),
+`HardSphere/Proposition512Equation537PhysicalPaperRootRealizedPlacementOrbit.lean`
+reindexes the realized placement sum by the restricted subtype of
+fixed-carrier permutations whose images actually remain realized.  A complete
+`q!` orbit, for `q = |M|_p - s`, is available only through an explicit
+boundary whose two fields say
+that every permutation stays realized and that the supported permutation map
+is faithful.  The normalized orbit average retains the complete, generally
+nonconstant numerator.  The sibling
+`HardSphere/Proposition512Equation537PhysicalPaperRootRealizedSubsetFactorial.lean`
+asks for only one cross-subset aggregate-covariance equality, proves the exact
+`1 / n!` times `choose n q` coefficient, and specializes the result to the
+support-only factorized placement integral.  It supplies neither
+`TermConstant` nor a public coverage or support-transport construction.
+
+For equation (5.38),
+`HardSphere/Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedNormalizedTail.lean`
+packages exactly three analytic inputs: discarded-tail integrability for the
+source and honest zero-extended majorant, strong measurability of the actual
+normalized terms, and the zero-extended majorant's `L1` integral--series
+boundary.  These derive the actual normalized `Definition538IntegralTsumBoundary`
+and its integral--`tsum` identity.  The separate
+`HardSphere/Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedPostL1Adapter.lean`
+keeps the legacy support-injective and preferred Tonelli bridges as distinct
+public endpoints.  After explicit realized-support and `FullFlow` families
+are supplied, both endpoints derive the sector `tail_integrable` and
+`nonroot_integral_tsum` fields, eliminating a second tail-integrability
+premise.  The matching physical bridge, realizations, and chart remain
+explicit.  They do not construct realized support, `FullFlow`, equation
+(5.6), positivity, support or orbit coverage, or a final Proposition-5.12
+consumer.
+
 Every supplied physical equation-(5.26) split target is now physically
 isomorphic to the literal disjoint union of its raw retained and discarded
 complete-component restrictions. This closes raw recombination without a

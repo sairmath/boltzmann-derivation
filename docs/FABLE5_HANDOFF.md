@@ -1380,14 +1380,45 @@ must not replace the precise realized-range obligations.
 
 The repository has advanced beyond the metrics and equation-(5.38) frontier
 recorded in Sections 3 and 8.  The current verified checkpoint has a
-9,129-job umbrella build, 473 umbrella imports, 474 Lean files in the trust
-scan, 473 project modules and 891 internal import edges, 5,909 declarations
-in the blueprint index, and 3,756 declarations in the axiom audit.  The
+9,133-job umbrella build, 477 umbrella imports, 478 Lean files in the trust
+scan, 477 project modules and 901 internal import edges, 5,942 declarations
+in the blueprint index, and 3,789 declarations in the axiom audit.  The
 permitted axiom set is still exactly `Classical.choice`, `Quot.sound`, and
 `propext`; the umbrella also compiles with `--trust=0`.
 
 The following new modules deserve priority review:
 
+- Frozen candidate
+  `Proposition512Equation537PhysicalPaperRootRealizedPlacementOrbit.lean`
+  exactly reindexes a realized placement fiber by the restricted subtype of
+  fixed-carrier permutations that stay realized.  It upgrades this to the
+  complete `q!` orbit, for `q = |M|_p - s`, only from explicit
+  all-permutations-stay-realized and
+  supported-faithfulness fields, and retains the complete nonconstant
+  permutation numerator in the normalized average.  It supplies no public
+  realized-coverage theorem.
+- Frozen candidate
+  `Proposition512Equation537PhysicalPaperRootRealizedSubsetFactorial.lean`
+  reduces cross-subset covariance to one equality of complete realized-
+  placement aggregates.  That field gives the exact `1 / n!` times
+  `choose n q` collapse and the support-only factorized specialization.  No
+  `TermConstant`, termwise covariance, or support transport is hidden in the
+  boundary.
+- Frozen candidate
+  `Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedNormalizedTail.lean`
+  has exactly three analytic fields: discarded-tail integrability, strong
+  measurability of the actual normalized terms, and a zero-extended-majorant
+  `L1` boundary.  It derives actual product-norm summability, the actual
+  `Definition538IntegralTsumBoundary`, and integral--`tsum` interchange
+  without a realized-support or full-flow field.
+- Frozen candidate
+  `Proposition512Equation538PhysicalActualErrorPaperRootZeroExtendedPostL1Adapter.lean`
+  keeps the legacy and Tonelli endpoints separate.  Given explicit realized
+  support and `FullFlow`, each thin adapter derives both `tail_integrable` and
+  `nonroot_integral_tsum`, removing the former extra tail-integrability
+  argument.  The matching physical bridge, realizations, and chart remain
+  explicit.  It does not construct support, `FullFlow`, equation (5.6),
+  positivity, coverage, or final consumer closure.
 - `Proposition512Equation537PhysicalPaperRootRealizedSourceTailReindexing.lean`
   defines the support-only Definition-5.11/subset/placement/complement carrier
   and its exact equivalence with realized regular pairs.  The old broad-typed

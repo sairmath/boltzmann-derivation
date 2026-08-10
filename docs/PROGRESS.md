@@ -4131,3 +4131,36 @@ and thereby construct
   consumer closure.  They infer neither realized support nor positivity,
   full-flow coverage, orbit coverage, or the remaining physical and analytic
   inhabitants needed to complete Proposition 5.12.
+
+## 2026-08-10 - Frozen realized-orbit factorial and normalized-tail candidates
+
+- Froze two equation-(5.37) candidates downstream of the exact paper-root
+  realized carrier.  The first exactly reindexes a realized-placement sum by
+  the restricted subtype of fixed-carrier permutations whose images remain
+  realized.  For `q = |M|_p - s`, the complete `q!` orbit is exposed only
+  through explicit fields
+  asserting that every permutation stays realized and that the supported map
+  is faithful; its normalized average retains the generally nonconstant
+  permutation numerator.
+- Reduced the remaining cross-subset input to one equality of complete
+  realized-placement aggregates.  This proves the exact `1 / n!` times
+  `choose n q` collapse and a specialization to the support-only factorized
+  placement integral.  No `TermConstant`, termwise covariance, support
+  transport, or public realized-coverage constructor is introduced.
+- Froze the equation-(5.38) zero-extended normalized-tail candidate with
+  exactly three fields: discarded-tail integrability, strong measurability of
+  the actual normalized terms, and an `L1` boundary for the zero-extended
+  majorant terms.  Pointwise domination derives actual term integrability,
+  integrated product-norm summability, the actual
+  `Definition538IntegralTsumBoundary`, and integral--`tsum` interchange.
+- Froze separate legacy and Tonelli thin adapters.  Once realized support and
+  `FullFlow` are supplied explicitly, both derive the sector
+  `tail_integrable` and `nonroot_integral_tsum` fields from the three-field
+  boundary, so no additional tail-integrability argument remains.  The
+  legacy adapter still uses the support-injective physical bridge; the
+  preferred adapter still uses the multi-preimage Tonelli bridge.  The
+  realizations and chart remain explicit in both endpoints.
+- These candidates construct no realized support, `FullFlow`, equation (5.6),
+  positivity, support or orbit coverage, or final Proposition-5.12 consumer
+  closure.  The resulting current verification metrics are recorded in
+  `FABLE5_HANDOFF.md`, Section 9.
