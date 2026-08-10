@@ -1563,6 +1563,16 @@ carrier, including the transported physical labels. Its complementary flow
 is therefore the Definition-5.1 extended partial flow on that subset, not a
 full flow on a relabeled `Fin (card lambda)` carrier.
 
+`HardSphere/ExactPenrosePhysicalEquation517PaperRootSupport.lean` now performs
+the retained split on the honest paper-root range itself.  It defines realized
+regular and exact-error pair subtypes, their retained images, and their
+genuine complement fibers, then proves the source-series regular/error split
+and equality of every legacy broad branch or supported complement series with
+its realized-support counterpart.  At a broad retained class outside the
+corresponding image, the regular complement series and retained actual-error
+operator are zero.  This is a support restriction for the concrete source;
+the older broad quotient/fiber APIs remain valid generic interfaces.
+
 `HardSphere/ExactPenroseEquation517SubsetLocalEquation56.lean` supplies the
 corresponding exact finite carrier algebra. It defines bounded one-layer
 C-molecules whose label set is precisely an arbitrary active subset,
@@ -1604,6 +1614,28 @@ the exact conditional retained-only series identity. Its global `O_1`
 corollary deliberately has an additional majorant-summability hypothesis and
 is not a restatement of the paper's termwise notation.
 
+`HardSphere/ExactPenrosePhysicalEquation517PaperRootSupportedFactorization.lean`
+adds the minimal support-only replacement boundaries.  At each realized
+regular retained class, a finite enumeration, discarded blocks, and exact
+pair-term factorization produce the supported Penrose-block composition.  At
+each realized error retained class, finite discarded blocks and termwise
+`O_1` data produce a supported majorant.  A family boundary reindexes the
+complete regular pair series to a broad retained family that is zero outside
+the realized retained image.  Optional regular and error `FullFlowBridge`
+structures carry universal complement-flow summability and the supported
+equation-(5.6) identity required to replace the finite supported block by the
+paper's full complementary flow.  The module does not construct those bridge
+fields, a full equation-(5.6) expansion, positivity, countability, or
+permutation-orbit coverage.
+
+The normalized no-link actual-error predicate does not imply that the class
+at a particular source and tail count lies in the paper-root realized retained
+image.  `Definition538Equation517PhysicalActualErrorHasPaperRootRealizedSupport`
+keeps that source- and `k`-dependent membership explicit; when it fails, the
+source actual-error operator is proved zero.  The existing concrete
+equation-(5.37)--(5.38) boundaries have not yet been migrated to these
+support-indexed inputs.
+
 Every supplied physical equation-(5.26) split target is now physically
 isomorphic to the literal disjoint union of its raw retained and discarded
 complete-component restrictions. This closes raw recombination without a
@@ -1621,9 +1653,10 @@ with their reduction oracles, all extension-invariance witnesses, the retained
 strengthened-prescription proof, the Lemma-5.6 flow bridge, universal
 summability, both Fubini orders, their compatibility with the retained
 associated transport, the carrier-bridge inhabitant, the error-family
-realization, support-aware factorization of the singleton paper-root pair
-terms, domination of the supported error terms, physical subset-local
-equation-(5.6) inhabitants,
+realization, inhabitants of the minimal supported factorization and `O_1`
+boundaries, optional full-flow bridge inhabitants, migration of the concrete
+equation-(5.37)--(5.38) consumers, physical subset-local equation-(5.6)
+inhabitants,
 supported-density transport and support/block specifications, the
 Penrose/error block identifications, and error domination remain open as
 concrete construction obligations. The conditional retained assembly already

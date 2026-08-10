@@ -4054,3 +4054,38 @@ and thereby construct
   the supported error terms, and prove the corresponding summability and
   majorant statements.  Broad pair reconstruction is neither required nor
   available as a substitute.
+
+## 2026-08-10 - Paper-root support and support-only factorization boundaries
+
+- Added `ExactPenrosePhysicalEquation517PaperRootSupport.lean`.  The exact
+  paper-root realized range now splits into literal regular and exact-error
+  pairs, with honest retained images and genuine realized complement fibers.
+- Reindexed the paper-root source series directly as realized regular plus
+  realized error.  Proved that the legacy broad branch and supported
+  complement series equal their realized-support versions, while unsupported
+  broad regular complement series and retained actual-error operators are
+  zero.  The generic broad quotient, fiber, factorization, and majorant APIs
+  remain available for independent consumers.
+- Added `ExactPenrosePhysicalEquation517PaperRootSupportedFactorization.lean`.
+  Its minimal regular boundary asks only for a finite realized fiber,
+  discarded blocks, and supported pair-term factorization; its minimal error
+  boundary asks only for finite realized blocks and termwise `O_1`.  These
+  produce the supported regular operator and supported error majorant.
+- Added a support-indexed regular family boundary and a broad-compatible
+  retained endpoint that is zero by definition outside the realized retained
+  image.  Thus the complete broad regular pair series is recovered without
+  demanding a paper-shaped factorization on unsupported retained classes.
+- Kept the stronger paper-shaped conclusion separate.  Optional regular and
+  error `FullFlowBridge` structures carry universal complement-flow
+  summability and the supported equation-(5.6) equality.  Support alone does
+  not construct either field, a full equation-(5.6) expansion, positivity,
+  countability, or permutation-orbit coverage.
+- Isolated the exact downstream error premise
+  `Definition538Equation517PhysicalActualErrorHasPaperRootRealizedSupport`.
+  Normalization plus the no-link actual-error condition does not imply this
+  source- and tail-count-dependent membership.  When it fails, the source
+  actual-error operator is zero.
+- The next implementation frontier is migration of the concrete equation-
+  (5.37)--(5.38) boundaries to these support-indexed APIs, followed by
+  construction of the optional full-flow, physical factorization, `O_1`,
+  analytic, and orbit-level inhabitants.
