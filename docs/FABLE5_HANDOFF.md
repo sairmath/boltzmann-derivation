@@ -442,17 +442,17 @@ unproved: a one-layer base with an initial link crossing the retained and
 discarded complete-component partition makes `initialLinkPartition`
 impossible. The compiled counterexample is `tmp/CarrierAudit.lean`.
 
-The faithful physical carrier for Sections 5.1--5.2 must impose
+The installed faithful physical carrier for Sections 5.1--5.2 imposes
 `linkCount = 0`. Topological reduction does not read initial links,
 equations (5.2)--(5.31) contain no initial-link factor, and initial links enter
-separately in Proposition 5.18. Preservation by O-creation and component
-restriction is checked in `tmp/NoInitialLinkAudit.lean`. The old unrestricted
-boundary must therefore be treated only as a conditional audit interface,
-not as the paper's physical bijection. Equation (5.25) has a separate carrier
-rigidity issue: equality of raw finite identity names is stronger than the
-paper's structural correspondence, so the corrected boundary must quotient
-by an isomorphism preserving every physical particle label. Definition-3.3
-equivalence is too coarse because it preserves only root labels.
+separately in Proposition 5.18. O-creation and component restriction preserve
+the condition. The old unrestricted boundary is therefore only a conditional
+audit interface, not the paper's physical bijection. Equation (5.25) uses the
+installed extensional quotient by isomorphisms preserving every physical
+particle label; Definition-3.3 equivalence is too coarse because it preserves
+only root labels.  Exact final-O-atom bottom-edge ancestry, deletion edge-map
+naturality, and selected-forest coherence now prove this paper-facing
+extensional equation-(5.25) boundary unconditionally.
 
 The equation-(5.28) carrier bridge is deliberately narrower than the printed
 identity. It reindexes the certified equation-(5.10) middle by the selected
@@ -490,11 +490,13 @@ parts of (5.28) remain open.
 `ExactPenroseEquation517Series.lean` defines pointwise summability for the
 signed Definition-5.7 operator families and the pointwise operator lifting of
 Definition 1.6(7)'s `O_1` relation. The concrete physical source now
-reindexes through the equation-(5.25) extensional boundary to reconstructed
-created classes and then pushes unconditionally to the equation-(5.26) pair
-carrier by summing each actual forward fiber. This preserves created-class
-multiplicity and is zero off range without an equation-(5.26) inverse
-boundary. The resulting aggregate pair family splits into the disjoint
+uses paper-root source and created subtypes, reindexes through the proved
+equation-(5.25) extensional boundary, and extends the paper-root created
+family by zero before the unconditional equation-(5.26) pushforward.  On the
+exact paper-root realized range, the pair operator is the unique paper-root
+created operator; off that range it is proved equal to zero.  Consequently no
+broad root-marker multiplicity occurs in the concrete equation-(5.17)
+family. The resulting broad pair family still splits into the disjoint
 regular and error branches.
 
 `ExactPenroseEquation517RetainedFibers.lean` proves exact equivalences from
@@ -558,12 +560,14 @@ source series = regular physical-retained series
               + retained actual-error series.
 ```
 
-This theorem is not the completed Proposition 5.10 identity. The source and
-pair operator families, their physical compatibility, both global equation-
-(5.25)/(5.26) boundaries, every physical subset-local equation-(5.6)
-inhabitant and its localized AE/support/block data, the
-regular Penrose block, the unsigned error block and domination witness, and
-their physical inhabitants remain concrete construction obligations. The
+This theorem is not the completed Proposition 5.10 identity.  The global
+paper-facing equation-(5.25) boundary is proved, and no broad equation-(5.26)
+boundary is needed for the concrete series.  The remaining construction
+obligations are the source family's created-operator/allowed-factor data,
+support-aware identification of each realized singleton regular term with the
+Penrose/complement block, domination of the supported error terms, and every
+physical subset-local equation-(5.6) inhabitant with its localized
+AE/support/block data. The
 conditional assembly already has the exact theorem
 `definition510Equation517_conditionalPhysicalRetainedAssembly_atTau`.
 The separate global error-series `O_1` theorem additionally
@@ -786,7 +790,8 @@ built:
   while deliberately imposing no relation on hidden schedule/trace witness
   spaces. The old trace-transport quotient projects surjectively onto it; its
   forget map is surjective; and its raw uniqueness criterion is exactly
-  quotient injectivity. Its boundary remains uninhabited.
+  quotient injectivity.  The boundary type is defined here; the later proved
+  extensional-bijection module supplies its unconditional inhabitant.
 - `ExactPenrosePhysicalEquation526SplitBoundary.lean` packages an explicit
   schedule, certified creation trace, whole-component restriction realization,
   and `2 <= Lambda`. It derives no-link certificates for both pieces and the
@@ -810,9 +815,9 @@ built:
   exact all-O trace reversal, recovers the literal selected-overlap finset
   from final O-atoms, and transports the selected-overlap subtype across
   target isomorphisms. It also factors raw uniqueness into base
-  deletion-normal-form uniqueness and source coherence. Deletion-order
-  independence, edge-endpoint/order compatibility, and both factor
-  inhabitants remain open.
+  deletion-normal-form uniqueness and source coherence.  Later confluence and
+  edge-naturality modules prove the paper-facing extensional reconstruction;
+  this earlier file by itself remains only the factorization layer.
 - `ExactPenrosePhysicalEquation526BijectionBoundary.lean` defines the exact
   created/pair split span. Surjectivity of both projections plus equality of
   fibers is equivalent to the split relation being the graph of a quotient
@@ -861,9 +866,9 @@ built:
   but does not inhabit that criterion.
 - `ExactPenrosePhysicalEquation525DeletionNormalForm.lean` maps the generic
   line-coherent complete all-O normal-form criterion to the physical
-  equation-(5.25) base-normal-form criterion. It does not prove the missing
-  line/port/layer/link lift or source coherence, and therefore does not inhabit
-  the equation-(5.25) bijection boundary.
+  equation-(5.25) base-normal-form criterion. This module alone does not prove
+  the line/port/layer/link lift or source coherence; the later global
+  confluence and proved extensional-bijection modules complete that chain.
 - `ExactPenrosePhysicalEquation526RestrictionChoiceIndependence.lean` proves
   that two whole-component restriction realizations over the same physical
   source, schedule, and certified trace are physically isomorphic through the
@@ -881,23 +886,31 @@ built:
   paper-facing structural source equivalence is exactly the single law that
   this canonical map carries the first selected forest to the second. Two
   supplied traces and a target isomorphism give a second selected-overlap map;
-  pointwise agreement with the base-induced map implies that forest law. No
-  agreement or forest-law inhabitant, trace transport, or global equation-
-  (5.25) injectivity is claimed.
+  pointwise agreement with the base-induced map implies that forest law.  The
+  later proved extensional-bijection module establishes this agreement from
+  bottom-edge ancestry and deletion edge-map naturality.
 - `ExactPenrosePhysicalEquation525ExtensionalReconstruction.lean` packages the
   exact remaining reconstruction statement: target physical equivalence must
   admit a base physical isomorphism satisfying canonical forest compatibility.
   This existential criterion is equivalent to paper-facing raw uniqueness and
   quotient injectivity and is interchangeable with the existing bijection
-  boundary. No inhabitant or uniqueness of the chosen base isomorphism is
-  asserted.
+  boundary.  Its inhabitant is supplied by the proved extensional-bijection
+  module; uniqueness of an arbitrary chosen base isomorphism is not needed.
 - `ExactPenrosePhysicalEquation525SourceCoherenceNaturality.lean` proves that
   the remaining selected-overlap compatibility is equivalent to a square
   indexed by final O-atoms and, in turn, to two ordered base-edge ancestry
   equations for every final O-atom. The first and second edge slots commute
   separately through both trace reconstructions and the base/target physical
-  isomorphisms. This is an exact reformulation only: the naturality law is not
-  inhabited and trace independence is not claimed.
+  isomorphisms. This file isolates the exact reformulation; the later
+  `ExactPenrosePhysicalEquation525ProvedExtensionalBijection.lean` proves the
+  needed edge-map naturality and selected-forest law.
+- `ExactPenrosePhysicalEquation525ProvedExtensionalBijection.lean` proves the
+  lower-edge ancestry square for each retained or inserted O-atom, proves
+  complete deletion edge-map naturality under the global normal-form
+  isomorphism, transports the oriented possible-overlap endpoints, and carries
+  the selected forest.  It consequently proves the reconstruction and forest-
+  coherence criteria, injectivity of the extensional forgetful map, and the
+  unconditional paper-facing equation-(5.25) extensional bijection boundary.
 - `Molecule/ComponentRestrictionConstruction.lean` replaces the abstract
   whole-component target carriers by a canonical construction. It exactly
   renames the retained atom, edge, port, line, and internal-link subtypes;
@@ -943,16 +956,30 @@ built:
   then uses the canonical split boundary. The later naturality and forward-map
   modules close the unique-output direction across traces. Reverse
   faithfulness and broad pair coverage remain open.
+- `ExactPenrosePhysicalEquation526PaperRootRealizedRange.lean` defines the
+  exact range subtype of the paper-root forward map and proves its canonical
+  equivalence with paper-root created classes.  It also restricts the proved
+  equation-(5.25) equivalence to paper-root extensional source classes and
+  composes the two equivalences into the exact source-to-realized-pair carrier
+  correspondence.  This is an image theorem, not broad printed-pair coverage.
+- `Proposition512Equation536PhysicalEquation517Source.lean` now indexes its
+  source and created operator families by those paper-root subtypes.  The
+  obsolete `Definition536Equation517PhysicalAmbientSourceCore.equation525`
+  field is removed because the global extensional boundary is proved.  A
+  private zero extension preserves the existing broad pair-family API; the
+  resulting pair operator is the unique paper-root created operator on the
+  exact range and is proved equal to zero off it.
 
 The old equation-(5.25)/(5.26) declarations remain conditional audit
-interfaces. No unconditional global physical bijection has been proved. The
-active work is structural extensional uniqueness for (5.25), reconstruction
-or realized-range characterization for broad equation-(5.26) pairs, and the
-normalized Definition-3.3 averaging step. Raw component recombination and
-paper-root restricted forward injectivity are proved, while the canonical
-forward-fiber operator supplies off-range zero without a separate premise.
-Broad pair coverage is tracked separately and is not required by that
-summation route.
+interfaces where they retain raw carrier identities, hidden trace transport,
+or broad equation-(5.26) coverage.  The paper-facing extensional equation-
+(5.25) bijection is now proved unconditionally. Raw component recombination,
+paper-root forward injectivity, and the exact paper-root realized-range
+equivalence are also proved. Broad printed-pair coverage is false for the
+current static carrier and is not required by the concrete equation-(5.17)
+summation route.  The active local frontier is support-aware identification of
+the singleton realized-range operators with the printed regular terms and
+domination of the supported error terms.
 
 ## 6. Recommended correctness-review order
 
@@ -1035,7 +1062,9 @@ project has a substantial mechanically checked foundation, exact deleted
 clusters and their auxiliary graph, conditional source-facing
 cluster-expansion theorems, the rooted Penrose selection, exact graph transfer
 for every supplied creation trace, boundary-relative equation (5.29), exact
-equation-(5.25)--(5.26) index boundaries and local realization, a conditional
+equation-(5.25)--(5.26) index boundaries and local realization, the proved
+paper-facing equation-(5.25) extensional equivalence, the exact paper-root
+equivalence with the equation-(5.26) realized range, a conditional
 physical pointwise/operator equation-(5.27) split, and a conditional regular
 Definition-3.17 equation-(5.28) regrouping with physically aligned component
 carriers. It also has exact equation-(5.17) series reindexing, literal
@@ -1049,14 +1078,15 @@ a separately supplied
 actual `O1` orbit with conditional upper domination, and conditional
 equation-(5.33) assembly from the full integrated equation-(5.39) boundary.
 None of those conditional boundaries closes Proposition 5.12. Creation-trace
-existence for arbitrary selected forests, global equation-(5.25) uniqueness,
-equation-(5.27) boundary inhabitants, the initial and
+existence for arbitrary selected forests, equation-(5.27) boundary
+inhabitants, the initial and
 error-family parts of (5.28), its retained general-molecule and component
 C-molecule Definition-3.17 contexts and oracle data, extension-invariance
 witnesses, retained strengthened-prescription proof, flow bridge, analytic
-and carrier-bridge witnesses, the equation-(5.25) physical source inhabitant,
-factorization and domination of the canonical equation-(5.26) forward-fiber
-aggregates, localized equation-(5.6) inhabitants, the literal `1_prec`
+and carrier-bridge witnesses, the concrete created-operator/allowed-factor
+realizations used by the equation-(5.25) source family, support-aware regular
+factorization and error domination on the
+paper-root realized range, localized equation-(5.6) inhabitants, the literal `1_prec`
 converse, completion of the physical equation-(5.17) identity, the concrete subset/grand-canonical
 reindexing, application of the proved fixed-slice complement-flow identity
 inside the retained projection fibers, strict fiber collapse, Fubini and the
@@ -1076,9 +1106,18 @@ described above:
   forward map from strict created classes to strict printed-pair classes. The
   split relation is exactly its graph and has a unique output for every
   created class.
-- Forward surjectivity is equivalent to broad pair coverage. Forward
-  injectivity is equivalent to reverse split faithfulness. Neither is proved.
-  The broad error carrier omits the necessary Case-2 singleton-frontier
+- Global all-O-deletion confluence now transports the literal lower-edge pair
+  of every final O-atom naturally through the normal-form base isomorphism.
+  This proves selected-forest coherence and the unconditional paper-facing
+  equation-(5.25) extensional bijection boundary.
+- On paper-root support, component recombination proves forward injectivity.
+  Paper-root created classes are therefore canonically equivalent to the exact
+  realized-range subtype, and paper-root extensional source classes are
+  equivalent to that same range.  No broad pair-coverage conclusion follows.
+- For the broad forward map, surjectivity is equivalent to broad pair coverage
+  and injectivity is equivalent to broad reverse split faithfulness. Neither
+  broad property is proved; injectivity is instead proved on the exact
+  paper-root support. The broad error carrier omits the necessary Case-2 singleton-frontier
   condition, so broad pair coverage may be stronger than the paper's actual
   summation requirement.
 - Unconditional fiberwise `tsum` transport is proved along the total forward
@@ -1090,6 +1129,12 @@ described above:
 - Created classes are equivalent to the subtype of the actual forward range
   under the explicit injectivity premise. This is the exact current meaning of
   “one-to-one with realized pairs.”
+- The concrete equation-(5.17) source and created domains have been migrated
+  to the paper-root subtypes.  Its zero-extended broad pair family is the
+  unique paper-root created operator on the exact realized range and is
+  proved equal to zero off range.  The global proved equation-(5.25) boundary
+  replaces the former source-core boundary field, and no broad root-marker
+  multiplicity remains in this concrete series.
 - The strict created quotient maps surjectively to the coarser Definition-3.3
   quotient on the same representatives. Strict regular/error pair branches
   have canonical one-way projections to `Definition511F` and
@@ -1218,21 +1263,22 @@ after that concrete reindexing and series-level fiber collapse have been
 established.
 
 Raw retained/discarded recombination and paper-root forward-map injectivity
-are now proved. The canonical forward-fiber pair operator also supplies its
-own off-range zero by construction. Physical-chart compatibility, concrete
-orbit summability, identification of the fiber aggregate with the required
-printed-pair/Penrose formula, and broad pair-carrier reconstruction or
-surjectivity remain parallel obligations. Full broad pair-carrier
-surjectivity must not be used as a substitute for the more precise
-realized-range requirements.
+are now proved, as are the paper-facing equation-(5.25) extensional boundary
+and the exact paper-root source/created-to-realized-range equivalences.  The
+concrete equation-(5.17) pair operator is singleton on that range and zero off
+it. Physical-chart compatibility, concrete orbit summability, support-aware
+identification with the required printed regular/Penrose formula, and
+domination of the supported error terms remain parallel obligations. Broad
+pair-carrier reconstruction or surjectivity is neither proved nor needed and
+must not replace the precise realized-range obligations.
 
 ## 9. Current audit delta after the handoff snapshot
 
 The repository has advanced beyond the metrics and equation-(5.38) frontier
 recorded in Sections 3 and 8.  The current verified checkpoint has an
-8,944-job umbrella build, 289 Lean files in the trust scan, 288 project
-modules and 529 internal import edges, 4,104 declarations in the blueprint
-index, and 1,954 declarations in the axiom audit.  The permitted axiom set is
+9,119-job umbrella build, 464 Lean files in the trust scan, 463 project
+modules and 872 internal import edges, 5,795 declarations in the blueprint
+index, and 3,642 declarations in the axiom audit.  The permitted axiom set is
 still exactly `Classical.choice`, `Quot.sound`, and `propext`; the umbrella
 also compiles with `--trust=0`.
 

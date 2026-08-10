@@ -1477,11 +1477,15 @@ unrestricted global equation-(5.26) boundary is impossible: an initial link
 can cross the retained/discarded complete-component partition and then belongs
 to neither internal restriction. The physical Sections-5.1--5.2 carrier must
 impose `linkCount = 0`, which O-creation and component restriction preserve.
-Equation (5.25) must additionally quotient harmless internal carrier naming
-by an isomorphism preserving every physical label. The existing
-Definition-3.3 root-label equivalence is too coarse. Until those corrected
-carriers are installed, the literal equation-(5.25)/(5.26) structures are
-only overstrong conditional presentation interfaces.
+Equation (5.25) therefore uses the installed extensional structural quotient
+by isomorphisms preserving every physical label; the Definition-3.3
+root-label equivalence remains too coarse for this step.  Exact lower-edge
+ancestry for every final O-atom, naturality of the complete deletion edge map,
+and selected-forest coherence now prove the paper-facing extensional
+equation-(5.25) bijection boundary unconditionally.  The older raw-identity
+and trace-witness-preserving structures remain stronger conditional audit
+interfaces, while broad equation-(5.26) pair coverage remains false for the
+current static carrier.
 
 `HardSphere/RootedPenroseEquation528ComponentSupports.lean` separately
 transports the rooted base-component partition through the exact one-based
@@ -1543,12 +1547,14 @@ a total pointwise multiplier, and the `AL(F)` decomposition is proved both
 pointwise and as a composition of multiplication operators.
 
 The equation-(5.17) series layer now keeps all three carrier changes exact.
-It first reindexes the equation-(5.25) source carrier to reconstructed created
-classes. It then pushes those operators to the equation-(5.26) pair carrier
-by summing every actual created-class fiber, without an equation-(5.26)
-inverse boundary. The resulting pair term preserves fiber multiplicity and is
-zero off the realized range by construction; it is not silently identified
-with an independently supplied singleton printed term. The pair carrier
+Its source and created domains are the paper-root subtypes, and the proved
+extensional equation-(5.25) boundary reindexes the source family to the
+paper-root created family.  The latter is extended by zero to the broad
+created carrier and pushed to the equation-(5.26) pair carrier.  On the exact
+paper-root realized range, every pair term is the unique paper-root created
+operator; off that range it is proved equal to zero.  Thus the concrete
+equation-(5.17) family has no broad root-marker multiplicity, although the
+generic forward-fiber API still sums arbitrary fibers.  The broad pair carrier
 splits into disjoint regular/error branches, and each branch is then reindexed
 as a retained representative together with its literal discarded-complement
 fiber. The discarded particle set is proved equal to
@@ -1603,9 +1609,11 @@ isomorphic to the literal disjoint union of its raw retained and discarded
 complete-component restrictions. This closes raw recombination without a
 paper-root premise. The paper-root condition separately prevents external
 rerooting from losing intrinsic root markers and therefore proves injectivity
-of the restricted forward map. Pair surjectivity and canonical physical-pair
-reconstruction remain open, so this is not a complete equation-(5.26)
-bijection.
+of the restricted forward map.  Hence paper-root created classes are
+canonically equivalent to the exact range subtype of that map, and the proved
+equation-(5.25) equivalence restricts to a paper-root source-to-realized-pair
+equivalence. Pair surjectivity and canonical reconstruction for every broad
+printed pair remain open, so this is not a broad equation-(5.26) bijection.
 
 The component restrictions and Definition-5.3 contexts for (5.27), the
 retained general-molecule and component C-molecule Definition-3.17 contexts
@@ -1613,9 +1621,9 @@ with their reduction oracles, all extension-invariance witnesses, the retained
 strengthened-prescription proof, the Lemma-5.6 flow bridge, universal
 summability, both Fubini orders, their compatibility with the retained
 associated transport, the carrier-bridge inhabitant, the error-family
-realization, the equation-(5.25) extensional physical source inhabitant,
-factorization and domination of the canonical equation-(5.26) forward-fiber
-aggregates, physical subset-local equation-(5.6) inhabitants,
+realization, support-aware factorization of the singleton paper-root pair
+terms, domination of the supported error terms, physical subset-local
+equation-(5.6) inhabitants,
 supported-density transport and support/block specifications, the
 Penrose/error block identifications, and error domination remain open as
 concrete construction obligations. The conditional retained assembly already
