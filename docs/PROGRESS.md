@@ -2939,5 +2939,14 @@ and thereby construct
   rule equivariance, flow-map conjugacy, and general `AL'(F)` naturality all
   remain visible; a separate unit-factor endpoint removes only the last
   factor-naturality input.
-- The blueprint registry has 5,187 declarations and the axiom registry has
-  3,034 declarations.  `lake build Boltzmann` completes in 9,056 jobs.
+- Replaced the explicit canonical witness family by the single global
+  `AllODeletionIsoNormalFormCriterion`.  Its universal quantifiers apply to
+  every selected source/target deletion and relabeling data isomorphism;
+  pointwise choice supplies exactly the witness family consumed downstream,
+  with no additional identity or composition coherence requirement.
+- Added general and unit equation-(5.15) endpoints based directly on that
+  criterion.  This removes an auxiliary dependent witness-family input while
+  keeping the criterion itself, selected deletions, label hypotheses, and all
+  dynamical and factor boundaries explicit.
+- The blueprint registry has 5,191 declarations and the axiom registry has
+  3,038 declarations.  `lake build Boltzmann` completes in 9,058 jobs.
