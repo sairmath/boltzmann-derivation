@@ -1635,9 +1635,54 @@ image.  The downstream module
 keeps `Definition538Equation517PhysicalActualErrorHasPaperRootRealizedSupport`
 as that explicit source- and `k`-dependent premise; when it fails, the source
 actual-error operator is proved zero.  This split keeps the support-only
-factorization module independent of equation-(5.38) consumers.  The existing concrete
-equation-(5.37)--(5.38) boundaries have not yet been migrated to these
-support-indexed inputs.
+factorization module independent of equation-(5.38) consumers.
+
+The support-aware equation-(5.37) adapter is now a three-module stack.
+`HardSphere/Proposition512Equation537PhysicalPaperRootRealizedSourceTailReindexing.lean`
+restricts residual placements to retained classes in the exact realized
+regular image and proves an equivalence between realized regular pairs and
+the four-level Definition-5.11/subset/placement/realized-complement carrier.
+It identifies the existing broad-typed fixed-tail source value with that
+support-only series; unsupported broad placements do not enter the carrier.
+`HardSphere/Proposition512Equation537PhysicalPaperRootRealizedIntegralReindexing.lean`
+then isolates exactly three `L1` fields on this carrier: countability, term
+integrability, and integrated-norm summability.  It imposes no analytic
+obligation on unsupported broad retained classes.
+`HardSphere/Proposition512Equation537PhysicalPaperRootSupportedRegularSourceFactorization.lean`
+collapses each realized-complement integral series to the minimal
+`supportedFactorizedOperator` and proves the corresponding integrated
+broad-source equality over realized placements.  It neither uses a
+`FullFlowBridge` nor identifies that operator with the full equation-(5.6)
+complementary flow.  Covariance, orbit coverage, normalization, and factorial
+collapse remain outside this stack.
+
+The support-aware equation-(5.38) adapter is a four-module stack.
+`HardSphere/Proposition512Equation536PhysicalActualErrorPaperRootMajorant.lean`
+exposes thirteen core names: the explicit all-tail realized-support and
+minimal majorant families, supported `O_1` and tail-marginal bounds, the
+zero-extended majorant and its all-tail bounds, and a separate full-flow
+family plus sector adapter.  Only the majorant is defined by zero extension;
+off-support vanishing of the unchanged source operator is a proved input from
+the source migration.  The full-flow family is optional for the minimal
+supported conclusions but is required when adapting to the legacy sector API,
+where it explicitly carries complement-flow summability and equation (5.6).
+`HardSphere/Proposition512Equation538PhysicalActualErrorPaperRootOrbitSupport.lean`
+does not prove covariance of realized support: its sole theorem reapplies the
+all-tail support family to the concrete permuted representative and its own
+source.
+
+The remaining two modules are compatibility assemblies.
+`HardSphere/Proposition512Equation538PhysicalActualErrorPaperRootPostL1Assembly.lean`
+retains the legacy support-injective physical bridge, while
+`HardSphere/Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssembly.lean`
+uses the preferred multi-preimage Tonelli bridge and removes the global
+support-injectivity premise.  Both still require explicit fields for realized
+support, paper-root majorants, the full-flow family, the relevant physical
+bridge, realization-chart equality, tail integrability, and the nonroot
+integral-series interchange.  They adapt those inputs to the existing fine
+and coarse post-`L1` boundaries; they do not infer paper-root support,
+positivity, full-flow or orbit coverage, or final Proposition-5.12 consumer
+closure.
 
 Every supplied physical equation-(5.26) split target is now physically
 isomorphic to the literal disjoint union of its raw retained and discarded
@@ -1657,9 +1702,11 @@ strengthened-prescription proof, the Lemma-5.6 flow bridge, universal
 summability, both Fubini orders, their compatibility with the retained
 associated transport, the carrier-bridge inhabitant, the error-family
 realization, inhabitants of the minimal supported factorization and `O_1`
-boundaries, optional full-flow bridge inhabitants, migration of the concrete
-equation-(5.37)--(5.38) consumers, physical subset-local equation-(5.6)
-inhabitants,
+boundaries, the three equation-(5.37) support-only `L1` fields, optional
+full-flow bridge inhabitants, the equation-(5.38) realized-support and
+majorant families, physical bridge, chart, tail-integrability, and nonroot
+integral-series inhabitants, downstream consumption of the new adapters,
+physical subset-local equation-(5.6) inhabitants,
 supported-density transport and support/block specifications, the
 Penrose/error block identifications, and error domination remain open as
 concrete construction obligations. The conditional retained assembly already

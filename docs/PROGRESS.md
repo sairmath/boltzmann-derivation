@@ -4091,3 +4091,43 @@ and thereby construct
   (5.37)--(5.38) boundaries to these support-indexed APIs, followed by
   construction of the optional full-flow, physical factorization, `O_1`,
   analytic, and orbit-level inhabitants.
+
+## 2026-08-10 - Support-aware equation-(5.37)--(5.38) adapters
+
+- Added the three-module support-aware equation-(5.37) stack.  The realized
+  source-tail module restricts residual placements to the exact paper-root
+  regular retained image, proves the realized-pair/four-level-tail-carrier
+  equivalence, and identifies the existing broad-typed fixed-tail source with
+  that support-only series.
+- Added the fixed-tail support-only `L1` module.  Its boundary has exactly
+  three fields, all on the realized carrier: countability, term integrability,
+  and integrated-norm summability.  Integral--series interchange therefore
+  creates no analytic obligation for unsupported broad retained placements.
+- Added the supported regular-source factorization module.  It collapses each
+  realized-complement integral series to the minimal
+  `supportedFactorizedOperator` and proves the integrated broad-source
+  equality over realized placements.  It does not use a `FullFlowBridge`,
+  equation (5.6), covariance, orbit coverage, normalization, or factorial
+  collapse.
+- Added `Proposition512Equation536PhysicalActualErrorPaperRootMajorant.lean`,
+  whose thirteen-name core contains the explicit all-tail realized-support
+  family, minimal supported majorants and tail bounds, honest zero extension,
+  and the separate full-flow sector adapter.  The minimal conclusions use no
+  full complementary flow.  Entering the existing sector API still requires
+  explicit complement-flow summability and the supported equation-(5.6)
+  identity through the full-flow family.
+- Added the equation-(5.38) orbit-support accessor.  It reapplies the explicit
+  support family at each concrete permuted representative and its own source;
+  it is not a covariance theorem and proves no orbit coverage of realized
+  support.
+- Added the legacy and preferred Tonelli support-aware post-`L1` assemblies.
+  The legacy route retains the support-injective physical bridge.  The Tonelli
+  route uses the multi-preimage retained-lift bridge and removes global
+  support injectivity.  Both still require explicit realized support,
+  paper-root majorants, full-flow data, the relevant physical bridge,
+  realization-chart equality, tail integrability, and nonroot
+  integral-series interchange.
+- These seven modules are compatibility and reindexing adapters, not final
+  consumer closure.  They infer neither realized support nor positivity,
+  full-flow coverage, orbit coverage, or the remaining physical and analytic
+  inhabitants needed to complete Proposition 5.12.
