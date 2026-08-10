@@ -21,6 +21,11 @@ This file proves total functional forward semantics only.  Surjectivity is
 equivalent to the still-unproved pair-projection coverage condition, and
 injectivity is equivalent to the still-unproved pair-faithfulness condition.
 Neither condition, and hence no bijection, is asserted here.
+
+The domain here is the established broad equation-(5.25) created carrier,
+which does not impose the root-label convention fixed after equation (5.18).
+`ExactPenrosePhysicalEquation526PaperRootFaithfulness` restricts this map to
+the exact `[s]` subcarrier and isolates its remaining recombination boundary.
 -/
 
 namespace Boltzmann.HardSphere

@@ -3923,3 +3923,63 @@ and thereby construct
 - Fifteen explicit declarations and twelve structure projections are public.
   All twenty-seven registered constants use only the permitted standard
   axioms.
+
+## 2026-08-10 - Canonical split covariance of the truncated multiplier
+
+- Proved that endpoint-local canonical docking transports every factor of
+  the complete normalized equation-(5.10) multiplier.  The cluster branch
+  uses partial-dynamics covariance, the joined-pair branch additionally uses
+  local governing-event equivariance, and the certified-order branch uses
+  the exact ambient relabeling law.
+- Isolated the precise alignment between a retained equation-(5.29) datum and
+  the canonical boundary of its regular physical split: equality of the full
+  equation-(5.10) carrier boundary, the modified rule, and the dependently
+  transported truncated realization.  Ambient equality alone is insufficient
+  because cluster reconstructions and joined-pair presentations remain
+  independent data.
+- For two aligned regular split endpoints, derived target-to-source covariance
+  of the datum's complete truncated multiplier.  Associated-flow covariance,
+  `AL'(F)` covariance, split-image stability, and static exact-`F` coverage
+  remain separate inputs.
+- One structure, its three projections, and one covariance theorem are public;
+  all five registered constants use only the permitted standard axioms.
+
+## 2026-08-10 - Unconditional equation-(5.26) forward-fiber operators
+
+- Lifted the scalar forward-fiber summation theorem to pointwise-summable
+  Definition-5.7 linear operators.  The operator assigned to a printed pair
+  class is the series over its actual created-class fiber.
+- This construction keeps every distinct created-class multiplicity and is
+  zero on pair classes outside the realized forward image.  Its pair-indexed
+  family is pointwise summable, and its full operator series equals the
+  original created-class operator series without forward injectivity,
+  surjectivity, pair-term compatibility, or a separate off-range hypothesis.
+- The result does not identify the fiber sum with an independently specified
+  paper pair summand.  Such an identification remains an explicit local
+  factorization or fiber-compatibility obligation.
+- Exactly four declarations are public and use only the permitted standard
+  axioms.
+
+## 2026-08-10 - Paper-root equation-(5.25) carrier and faithfulness frontier
+
+- Corrected a scope omission in the established broad physical source
+  carrier.  The proof of Proposition 5.10 fixes the intrinsic root-particle
+  set to `[s]` after equation (5.18), while the older carrier used `s` only
+  for rooted Penrose selection.  An additive subtype now imposes the exact
+  paper-root condition without breaking the broad API.
+- Proved that the condition is preserved and reflected by every certified
+  creation trace, descends through the complete physical created quotient,
+  and gives an image-defined paper-root created subcarrier.  The restricted
+  source-to-created forget map remains surjective.
+- On paper-root split endpoints, the retained complete-component restriction
+  already has root set `[s]`; external rerooting therefore loses no intrinsic
+  root information.  Injectivity of the restricted equation-(5.26) forward
+  map is exactly equivalent to one remaining raw criterion: physical
+  isomorphisms of the retained and discarded restrictions must recombine to
+  an isomorphism of the full created targets.
+- The broad-carrier root-marker counterexample is excluded by this subtype
+  and therefore does not refute the paper-facing claim.  The recombination
+  criterion is still uninhabited, so restricted forward injectivity and the
+  final equation-(5.26) bijection remain open.
+- The carrier module exposes eight declarations and the faithfulness module
+  exposes four; all twelve use only the permitted standard axioms.
