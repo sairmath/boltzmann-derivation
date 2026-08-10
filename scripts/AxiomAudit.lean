@@ -3641,3 +3641,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.ODeletion.target_noFixedEndIncidentToOAtom
 #print axioms Boltzmann.Molecule.allODeletedCMolecule_nonempty_of_noFixedEndIncidentToOAtom
 #print axioms Boltzmann.Molecule.noFixedEndIncidentToOAtom_of_full
+#print axioms Boltzmann.Molecule.ODeletion.source_noFixedEndIncidentToOAtom
+#print axioms Boltzmann.Molecule.AllODeletion.source_noFixedEndIncidentToOAtom
+#print axioms Boltzmann.Molecule.allODeletedCMolecule_nonempty_iff_noFixedEndIncidentToOAtom

@@ -3770,10 +3770,18 @@ and thereby construct
   a complete all-O deletion from this local predicate.  Definition-3.2
   fullness implies it but is strictly stronger because it excludes fixed
   ends even on purely C portions.
+- Proved the converse as well.  A fixed source edge cannot belong to either
+  certified splice fiber; if it is incident to a retained O-atom, the exact
+  incidence and surviving-edge-form maps transport it to the target.  Backward
+  induction along a complete deletion chain therefore shows that, on
+  well-formed data, this local predicate is equivalent to existence of a
+  complete all-O deletion.  It is the exact normalization domain of the
+  current bond/free splice relation, not merely a convenient sufficient
+  condition.
 - Kept the boundary explicit.  A strict physical exact-`F` countermodel has
   one O-atom incident to a fixed bottom end; it satisfies the one-layer,
   root, component, cluster-bound, forest, and no-link clauses, yet admits no
   O-deletion step or complete deletion.  Thus exact-`F` alone cannot supply
   the selected deletion families used by the canonical Penrose construction.
-- Exactly five declarations are public and use only the permitted standard
+- Exactly eight declarations are public and use only the permitted standard
   axioms.

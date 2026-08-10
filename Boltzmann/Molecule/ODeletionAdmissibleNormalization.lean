@@ -14,7 +14,10 @@ The local condition is hereditary under certified O-deletion because
 surviving edge forms are unchanged and both replacement forms are a bond, a
 free end, or an empty end, never a fixed end. Canonical site surgery and
 recursion on the strictly decreasing number of O-atoms then produce a complete
-all-O deletion. Fullness remains a sufficient, but stronger, hypothesis.
+all-O deletion. Conversely, the certified splice inputs and exact transport
+maps show that the condition reflects through every deletion. It is therefore
+also necessary for a complete all-O deletion. Fullness remains a sufficient,
+but stronger, hypothesis.
 -/
 
 namespace Boltzmann.Molecule
@@ -202,6 +205,80 @@ theorem noFixedEndIncidentToOAtom_of_full
     NoFixedEndIncidentToOAtom data := by
   intro _atom _side edge _incidence
   exact data.incidence.isFull_iff_no_fixedEnd.mp full edge
+
+private theorem ODeletion.edge_not_mem_removedEdges_of_fixed
+    {source target : MoleculeData} (deletion : ODeletion source target)
+    {edge : source.incidence.Edge}
+    (fixedForm :
+      source.incidence.edgeForm edge = .nonemptyEnd .fixed) :
+    edge ∉ deletion.site.removedEdges := by
+  intro removed
+  rw [ODeletionSite.mem_removedEdges_iff] at removed
+  rcases removed with rfl | rfl | rfl | rfl
+  · exact deletion.firstReplacementForm.first_ne_fixed fixedForm
+  · exact deletion.firstReplacementForm.second_ne_fixed fixedForm
+  · exact deletion.secondReplacementForm.first_ne_fixed fixedForm
+  · exact deletion.secondReplacementForm.second_ne_fixed fixedForm
+
+/-- The edge-local admissibility condition reflects through every certified
+O-deletion. -/
+theorem ODeletion.source_noFixedEndIncidentToOAtom
+    {source target : MoleculeData} (deletion : ODeletion source target)
+    (targetNoFixed : NoFixedEndIncidentToOAtom target) :
+    NoFixedEndIncidentToOAtom source := by
+  intro sourceAtom side sourceEdge sourceIncidence sourceFixed
+  by_cases deletedAtom : sourceAtom.1 = deletion.site.atom
+  · have siteIncidence : source.incidence.EdgeAtAtomOnSide
+        deletion.site.atom side sourceEdge := by
+      simpa only [deletedAtom] using sourceIncidence
+    exact deletion.edge_not_mem_removedEdges_of_fixed sourceFixed
+      (deletion.site.edgeAtAtom_mem_removedEdges siteIncidence)
+  · let retainedAtom : RetainedODeletionAtom deletion.site :=
+      ⟨sourceAtom.1, deletedAtom⟩
+    let targetAtom : target.incidence.OAtom :=
+      ⟨deletion.atomEquiv retainedAtom,
+        (deletion.atomKind_map retainedAtom).trans sourceAtom.2⟩
+    have targetIncidence : target.incidence.EdgeAtAtomOnSide
+        targetAtom.1 side (deletion.edgeMap sourceEdge) :=
+      deletion.edgeAtAtomOnSide_map
+        sourceAtom.1 deletedAtom sourceIncidence
+    have targetFixed :
+        target.incidence.edgeForm (deletion.edgeMap sourceEdge) =
+          .nonemptyEnd .fixed :=
+      (deletion.survivingEdgeForm_map
+        ⟨sourceEdge,
+          deletion.edge_not_mem_removedEdges_of_fixed sourceFixed⟩).trans
+        sourceFixed
+    exact targetNoFixed targetAtom side (deletion.edgeMap sourceEdge)
+      targetIncidence targetFixed
+
+/-- Every complete O-deletion chain starts in the exact edge-local
+admissibility domain. -/
+theorem AllODeletion.source_noFixedEndIncidentToOAtom
+    {source target : MoleculeData} (deletion : AllODeletion source target) :
+    NoFixedEndIncidentToOAtom source := by
+  induction deletion with
+  | done data _wellFormed isCMolecule =>
+      intro atom
+      have atomImpossible : False := by
+        have atomKind := atom.2
+        rw [isCMolecule atom.1] at atomKind
+        cases atomKind
+      exact atomImpossible.elim
+  | step first _rest ih =>
+      exact first.source_noFixedEndIncidentToOAtom ih
+
+/-- On well-formed data, the edge-local condition is necessary and sufficient
+for existence of a complete O-deletion to a C-molecule. -/
+theorem allODeletedCMolecule_nonempty_iff_noFixedEndIncidentToOAtom
+    (data : MoleculeData) (wellFormed : data.WellFormed) :
+    Nonempty (AllODeletedCMolecule data) ↔
+      NoFixedEndIncidentToOAtom data := by
+  constructor
+  · rintro ⟨result⟩
+    exact result.deletion.source_noFixedEndIncidentToOAtom
+  · exact allODeletedCMolecule_nonempty_of_noFixedEndIncidentToOAtom
+      data wellFormed
 
 end
 
