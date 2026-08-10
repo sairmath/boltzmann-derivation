@@ -3060,3 +3060,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.AllODeletionIsoNormalFormWitness.terminalPhysicalIso
 #print axioms Boltzmann.HardSphere.definition55CanonicalComponentMolecule_data_eq
 #print axioms Boltzmann.HardSphere.definition55CanonicalComponentMolecule_particleLabel_eq
+#print axioms Boltzmann.Molecule.MoleculeDataIso.pulledLabeledMolecule
+#print axioms Boltzmann.Molecule.MoleculeDataIso.toPulledPhysicalIso

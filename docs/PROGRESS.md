@@ -2825,5 +2825,11 @@ and thereby construct
   the base labels through the restriction naming, so the
   component-restriction transport applies to the reconstructed cluster
   molecules verbatim.
-- The blueprint registry has 5,111 declarations and the axiom registry has
-  2,959 declarations.  `lake build Boltzmann` completes in 9,051 jobs.
+- Audited the restriction-transport premises: the data-level
+  constructions read only the underlying data isomorphism, and the new
+  pulled-relabeling adapters make any bare data isomorphism
+  label-preserving onto an artificial relabeling, so the restriction
+  machinery is reusable for the label-twisted relabeling scenario
+  without refactoring.
+- The blueprint registry has 5,113 declarations and the axiom registry has
+  2,961 declarations.  `lake build Boltzmann` completes in 9,051 jobs.
