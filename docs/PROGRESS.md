@@ -2779,5 +2779,10 @@ and thereby construct
   relabel covariance, rule equivariance, the cluster and joined-pair
   docking families, and the overlap-order clause now generate the whole
   boundary, with the cluster and pair clauses derived.
-- The blueprint registry has 5,091 declarations and the axiom registry has
-  2,939 declarations.  `lake build Boltzmann` completes in 9,045 jobs.
+- Proved the whole-molecule trajectory conjugacy: under relabel
+  covariance the source molecule's trajectory at the pulled-back
+  configuration is conjugate to the target molecule's trajectory, with
+  both label-side inputs supplied by the induced-permutation theorems,
+  so no docking data is needed for the overlap-order transport.
+- The blueprint registry has 5,094 declarations and the axiom registry has
+  2,942 declarations.  `lake build Boltzmann` completes in 9,048 jobs.
