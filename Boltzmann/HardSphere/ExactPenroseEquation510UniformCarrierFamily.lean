@@ -4,10 +4,20 @@ import Boltzmann.HardSphere.ExactPenroseEquation529RetainedCarrierFactors
 # Uniform certified equation-(5.10) factor families over all one-layer molecules
 
 This file lifts the single-molecule certified equation-(5.10) factor slice
-of `ExactPenroseEquation529RetainedCarrierFactors` to a factor family over
-every one-layer molecule, the shape consumed by
+of `ExactPenroseEquation529RetainedCarrierFactors` to a legacy factor family
+over every one-layer molecule, the shape consumed by
 `Definition510Equation529CarrierExactFactorFamily` and hence by the
 factorized equation-(5.15) machinery.
+
+The domain below predates the fixed-`N` correction.  A
+`Definition57OneLayerMolecule` may have arbitrary injective natural-number
+labels, so a family over every such molecule cannot supply an ambient
+realization inside one fixed `[N]` as soon as the domain contains a molecule
+with a line.  `ExactPenroseEquation510BoundedDomain` proves this emptiness
+and introduces the paper-correct subtype with `p(M) subset [N]`.  The
+declarations in this file remain useful algebraic scaffolding, but they are
+not paper-facing fixed-`N` endpoints until reindexed over that bounded
+subtype.
 
 The only input beyond the shared ambient truncated-dynamics realization is
 one certified equation-(5.10) carrier boundary per molecule.  That
@@ -42,14 +52,14 @@ variable {d N ell : ℕ} {epsilon : ℝ} {tau : ℝ≥0} {Lambda Gamma : ℕ}
 
 /-! ## The uniform carrier boundary -/
 
-/-- One certified equation-(5.10) carrier boundary for every one-layer
-molecule of the fixed layer, over one shared ambient particle number.
+/-- Legacy fixed-`N` family assigning one certified equation-(5.10) carrier
+boundary to every one-layer molecule, including arbitrarily labeled ones.
 
-This is the explicit per-molecule boundary of the uniform lift.  Its
-inhabitants are the open mathematical construction: each molecule needs a
-concrete Definition-5.3 cluster reconstruction, an ambient realization,
-and joined-pair carrier data.  Nothing in this type relates the boundaries
-chosen at different molecules. -/
+On every nontrivial one-layer domain this type is empty; see
+`definition57ExactEquation510UniformCarrierBoundaryFamily_isEmpty_of_line`.
+The paper-correct replacement is
+`Definition57ExactEquation510BoundedUniformCarrierBoundaryFamily`.  Nothing
+in this legacy type relates the boundaries chosen at different molecules. -/
 def Definition57ExactEquation510UniformCarrierBoundaryFamily
     (N ell : ℕ) : Type :=
   ∀ M : Definition57OneLayerMolecule ell,
