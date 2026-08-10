@@ -3495,3 +3495,16 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.Definition510Equation529NormalizedExactFCoherentSupply.toCarrierChartCoherence
 #print axioms Boltzmann.HardSphere.Definition510Equation529NormalizedExactFCoherentSupply.toExactSectorFamily
 #print axioms Boltzmann.HardSphere.Definition510Equation529NormalizedExactFCoherentSupply.normalizedPhysicalEquation515
+#print axioms Boltzmann.Molecule.ODeletionSite.SpliceAdmissible
+#print axioms Boltzmann.Molecule.ODeletion.site_spliceAdmissible
+#print axioms Boltzmann.Molecule.ODeletionSite.spliceAdmissible_mapOfDisjointDeletion
+#print axioms Boltzmann.Molecule.ODeletionAtSiteResult
+#print axioms Boltzmann.Molecule.ODeletionAtSiteResult.target
+#print axioms Boltzmann.Molecule.ODeletionAtSiteResult.deletion
+#print axioms Boltzmann.Molecule.ODeletionAtSiteResult.deletion_site
+#print axioms Boltzmann.Molecule.ODeletionAtSiteExists
+#print axioms Boltzmann.Molecule.ODeletionAtSiteExistenceCriterion
+#print axioms Boltzmann.Molecule.ODeletionAtSiteResult.target_wellFormed
+#print axioms Boltzmann.Molecule.ODeletionEdgeDisjointSecondSteps.nonempty_of_atSiteExists
+#print axioms Boltzmann.Molecule.ODeletionEdgeDisjointSecondSteps.nonempty_of_atSiteExistenceCriterion
+#print axioms Boltzmann.Molecule.oDeletionLineCoherentTerminalDiamondCriterion_of_atSiteExistence

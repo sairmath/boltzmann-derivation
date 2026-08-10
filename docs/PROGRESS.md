@@ -3349,3 +3349,29 @@ and thereby construct
   generated-import verification, and whitespace checks pass.  The umbrella
   has 424 modules, the blueprint registry has 5,547 declarations, and the
   axiom registry has 3,394 declarations.
+
+## 2026-08-10 - Site-indexed O-deletion existence boundary
+
+- Isolated the exact local admissibility condition for deleting a prescribed
+  O-site.  Each of its two serial edge pairs must support one of the four
+  Definition-3.10 splices: bond/bond, bond/free, free/bond, or free/free.
+  Every certified deletion supplies this condition, and it is preserved when
+  an edge-disjoint site is transported through another certified deletion.
+- Packaged a deletion result at one prescribed site without choosing a
+  canonical target.  A uniform site-indexed existence criterion now supplies
+  both certified second steps of every edge-disjoint critical peak, so the
+  earlier explicit second-step premise is eliminated.
+- The complete line-coherent local criterion is consequently reduced to
+  normalization of well-formed molecule data, the explicit site-indexed
+  deletion-existence criterion, and terminal diamonds for overlapping
+  distinct-atom peaks.  No deletion target, normalization inhabitant, or
+  overlapping critical-pair surgery is constructed here; fixed-end sites
+  remain outside Definition 3.10's splice relation.
+- All 13 intentionally registered constants, including every structure
+  projection and excluding the generated constructor, are independently
+  audited and use only the permitted standard axioms.  Strict and trust-zero
+  module and umbrella compilation, the full build, declaration and axiom
+  audits, trust and import-layer checks, English/CJK and documentation-link
+  checks, generated-import verification, and whitespace checks pass.  The
+  umbrella has 425 modules, the blueprint registry has 5,560 declarations,
+  and the axiom registry has 3,407 declarations.
