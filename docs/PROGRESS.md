@@ -3650,3 +3650,23 @@ and thereby construct
 - Exactly three declarations are public; their axiom closures use only the
   permitted standard axioms.  Full repository verification is recorded by
   the checkpoint commit.
+
+## 2026-08-10 - One-bond overlap coherence
+
+- Proved pointwise composite edge-form equality for every forward
+  singleton-overlap shape.  The proof exhausts all four choices of the shared
+  strand in each site, separates the shared chain, the two independent
+  strands, and remote edges, and uses the exact common composite quotient
+  kernel to transfer outer representatives.
+- Derived the backward singleton case by swapping the two deletion sites and
+  orders, transporting the singleton intersection and strand-position data,
+  and reversing the final equality.  The result matches the classified
+  backward parent orientation exactly.
+- Both theorems concern the actual two independently constructed composite
+  edge-form readings.  They assume neither the conditional final-target
+  isomorphism nor a completed diamond, so they close rather than restate the
+  remaining coherence field.
+- Removed redundant private exploratory blocks from both the singleton and
+  double-overlap modules before this checkpoint.  The two public singleton
+  theorems and the cleaned double module pass strict, trust-zero, targeted,
+  and full repository verification.
