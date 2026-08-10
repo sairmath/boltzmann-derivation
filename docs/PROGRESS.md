@@ -2906,5 +2906,16 @@ and thereby construct
   proved that its particle-set and label laws survive the cast.  These are
   exactly the carrier-level ingredients for both aligned and swapped
   canonical joined-pair docking.
-- The blueprint registry has 5,166 declarations and the axiom registry has
-  3,013 declarations.  `lake build Boltzmann` completes in 9,050 jobs.
+- Formalized swapped joined-pair docking as the exact crossed analogue of
+  the existing aligned structure.  Both event directions are derived by
+  composing relabel transport, the two crossed molecule isomorphisms, and
+  the proved interaction-context swap.  The resulting iff has exactly the
+  target-event versus pulled-source-event orientation consumed by the
+  permuted coherence boundary.
+- Constructed canonical aligned joined-pair docking from the aligned branch
+  of the presentation dichotomy.  Its two endpoint equalities are local
+  case facts; all particle-set, physical-label, and raw-edge fields follow
+  from canonical cluster docking and reconstruction naturality, so no
+  global presentation-alignment or edge-coherence premise remains.
+- The blueprint registry has 5,176 declarations and the axiom registry has
+  3,023 declarations.  `lake build Boltzmann` completes in 9,052 jobs.
