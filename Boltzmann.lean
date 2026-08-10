@@ -400,6 +400,7 @@ import Boltzmann.Molecule.ODeletionCanonicalConsequences
 import Boltzmann.Molecule.ODeletionDisjointSiteTransport
 import Boltzmann.Molecule.ODeletionDistinctAtomFinalTargetIso
 import Boltzmann.Molecule.ODeletionDistinctAtomSecondSteps
+import Boltzmann.Molecule.ODeletionDoubleOverlapCompositeEdgeForms
 import Boltzmann.Molecule.ODeletionEdgeDisjointTargetIso
 import Boltzmann.Molecule.ODeletionEndTransport
 import Boltzmann.Molecule.ODeletionLineCoherentNormalForm

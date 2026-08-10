@@ -3633,3 +3633,20 @@ and thereby construct
 - All twelve registered declarations use only the permitted standard axioms.
   Strict and trust-zero module compilation and the targeted build pass; full
   repository verification is recorded by the checkpoint commit.
+
+## 2026-08-10 - Two-bond overlap coherence
+
+- Proved associativity of the four certified Definition-3.10 splice forms.
+  The statement is purely edge-form algebra and needs no bond-specific or
+  molecule-level premise.
+- Applied that algebra to both orientations of a two-bond overlap.  For every
+  source edge, the first-then-second and second-then-first deletions produce
+  exactly the same final edge form, including both direct and swapped
+  pairings of the two particle strands.
+- The two theorems consume only the classified `doubleForward` or
+  `doubleBackward` shape data and the already constructed second steps.  They
+  do not assume a final-target isomorphism, composite form coherence, or a
+  local diamond.
+- Exactly three declarations are public; their axiom closures use only the
+  permitted standard axioms.  Full repository verification is recorded by
+  the checkpoint commit.
