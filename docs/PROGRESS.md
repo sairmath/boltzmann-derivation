@@ -3785,3 +3785,26 @@ and thereby construct
   the selected deletion families used by the canonical Penrose construction.
 - Exactly eight declarations are public and use only the permitted standard
   axioms.
+
+## 2026-08-10 - Conditional bounded wiring from the exact deletion domain
+
+- Added a fixed-`N` selector that turns the proof-valued local condition into
+  one complete O-deletion for every bounded one-layer molecule.  Classical
+  choice is harmless here: the proved global confluence theorem supplies the
+  endpoint-local docking witness independently of the selected chains.
+- Derived the canonical bounded permuted-ambient coherence boundary and the
+  carrier-exact equation-(5.15) theorem from this selector.  Partial-dynamics
+  covariance, local governing values, associated-flow conjugacy, and candidate
+  `AL'(F)` factor naturality remain explicit; no assembled equation-(5.15)
+  premise is introduced.
+- Added all-`N` smart constructors for both the complete canonical exact-sector
+  family and the retained-factor core.  The complete constructor keeps its
+  factor family and naturality explicit; the core continues to feed the
+  retained-domain adapter without a fictitious intermediate factor family.
+- These are conditional conveniences, not a restricted-carrier construction.
+  Their premise quantifies over every bounded molecule at every relevant
+  particle number.  The strict normalized physical exact-`F` countermodel
+  violates it, so the constructors do not prove sector inhabitance, exact-`F`
+  coverage, or Proposition-5.12 closure.
+- Exactly five declarations are public and use only the permitted standard
+  axioms.
