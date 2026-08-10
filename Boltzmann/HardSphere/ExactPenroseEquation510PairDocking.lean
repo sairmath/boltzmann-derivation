@@ -1,4 +1,5 @@
 import Boltzmann.HardSphere.ExactPenroseEquation510ClusterDocking
+import Boltzmann.HardSphere.ExactPenroseEquation510OrderTransport
 
 /-!
 # Joined-pair docking for the permuted coherence boundary
@@ -419,10 +420,10 @@ theorem definition57ExactJoinedPairInteractionEvent_dockingMapInv
           relabeling.dataIso.incidenceIso pair)).secondEdge)).mpr hint
 
 /-- Assemble the permuted ambient coherence boundary from relabel
-covariance, rule equivariance, per-relabeling cluster and joined-pair
-docking data, and the remaining overlap-order clause.  The cluster and
-joined-pair clauses are derived; only the order clause stays a
-premise. -/
+covariance, rule equivariance, and the per-relabeling cluster and
+joined-pair docking data.  All three event clauses are derived: the
+cluster and joined-pair clauses from the docking data, and the
+overlap-order clause from relabel covariance alone. -/
 theorem Definition57ExactEquation510PermutedAmbientCoherenceBoundary.of_fullDocking
     {truncated : Definition53TruncatedPartialDynamicsRealization
       d N epsilon tau Lambda Gamma rule}
@@ -443,19 +444,7 @@ theorem Definition57ExactEquation510PermutedAmbientCoherenceBoundary.of_fullDock
       (pair : Definition57ExactJoinedClusterEdgePair source),
       Definition57ExactEquation510JoinedPairDocking family relabeling
         pair)
-    (order_event_iff : ∀
-      {source target : Definition57OneLayerMolecule ell}
-      (relabeling : Definition57OrderPreservingNonrootRelabeling
-        source.molecule target.molecule)
-      (z0 : Definition51FullConfiguration d N),
-      Definition57ExactCertifiedOverlapOrderEvent truncated target
-          (family target).ambient z0 ↔
-        Definition57ExactCertifiedOverlapOrderEvent truncated source
-          (family source).ambient
-          (definition51RelabelFullConfiguration
-            (definition57ExactEquation510InducedAmbientPermutation
-              relabeling (family source).ambient (family target).ambient)
-            z0)) :
+    :
     Definition57ExactEquation510PermutedAmbientCoherenceBoundary
       truncated family where
   cluster_event_iff relabeling cluster z0 :=
@@ -465,7 +454,9 @@ theorem Definition57ExactEquation510PermutedAmbientCoherenceBoundary.of_fullDock
       (pairDocking relabeling pair) hequivariant hcovariant z0 h,
     fun h => definition57ExactJoinedPairInteractionEvent_dockingMap
       (pairDocking relabeling pair) hequivariant hcovariant z0 h⟩
-  order_event_iff relabeling z0 := order_event_iff relabeling z0
+  order_event_iff relabeling z0 :=
+    definition57ExactCertifiedOverlapOrderEvent_relabel_iff hcovariant
+      relabeling _ _ z0
 
 end
 
