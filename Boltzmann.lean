@@ -393,6 +393,7 @@ import Boltzmann.Molecule.LinePath
 import Boltzmann.Molecule.NonrootLabelPermutations
 import Boltzmann.Molecule.OCreationDeletedClusterGraph
 import Boltzmann.Molecule.OCreationDeletedClusters
+import Boltzmann.Molecule.ODeletionAdmissibleNormalization
 import Boltzmann.Molecule.ODeletionAtSiteCanonicalConstruction
 import Boltzmann.Molecule.ODeletionAtSiteCompletionBoundary
 import Boltzmann.Molecule.ODeletionAtSiteExistence
