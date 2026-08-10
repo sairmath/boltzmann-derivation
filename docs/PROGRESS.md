@@ -2840,5 +2840,10 @@ and thereby construct
   same component correspondence; with the existing line
   characterization of the component correspondence, the normal-form
   witness's component action is fully determined by its line coherence.
-- The blueprint registry has 5,117 declarations and the axiom registry has
-  2,965 declarations.  `lake build Boltzmann` completes in 9,051 jobs.
+- Named the canonical docking premise: per relabeling, a line-coherent
+  all-O normal-form witness for the two selected global deletions plus
+  the coherence of its component action with the relabeling's cluster
+  assignment, the latter recorded explicitly pending its derivation
+  from line coherence.
+- The blueprint registry has 5,118 declarations and the axiom registry has
+  2,965 declarations.  `lake build Boltzmann` completes in 9,054 jobs.
