@@ -2841,10 +2841,9 @@ and thereby construct
   characterization of the component correspondence, the normal-form
   witness's component action is fully determined by its line coherence.
 - Named the canonical docking premise: per relabeling, a line-coherent
-  all-O normal-form witness for the two selected global deletions plus
-  the coherence of its component action with the relabeling's cluster
-  assignment, the latter recorded explicitly pending its derivation
-  from line coherence.
+  all-O normal-form witness for the two selected global deletions.  The
+  component-action clause was initially recorded separately and is now
+  eliminated by the derived theorem below.
 - Packaged the all-O-deleted target as a labeled molecule carrying the
   source labels along the deletion chain; the reconstruction data is
   the canonical component restriction of that target for a general
@@ -2874,5 +2873,12 @@ and thereby construct
   docking, relabel covariance, rule equivariance, flow-map conjugacy, and
   `AL'(F)` naturality explicit; the unit-allowed-prime specialization
   removes only the residual `AL'(F)` input.
-- The blueprint registry has 5,133 declarations and the axiom registry has
-  2,980 declarations.  `lake build Boltzmann` completes in 9,046 jobs.
+- Eliminated the independent component-coherence field from the canonical
+  docking witness.  Quotient induction on an exact-cluster edge,
+  naturality of cluster ownership and particle lines along both all-O
+  deletions, and the normal-form line law prove the required terminal
+  component equality.  The canonical witness now stores only the
+  line-coherent normal form, while the former field name remains as a
+  derived theorem so every downstream construction is unchanged.
+- The blueprint registry has 5,134 declarations and the axiom registry has
+  2,981 declarations.  `lake build Boltzmann` completes in 9,046 jobs.

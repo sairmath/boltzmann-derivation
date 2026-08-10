@@ -6,17 +6,17 @@ import Boltzmann.HardSphere.ExactPenroseEquation510ClusterDocking
 
 The canonical equation-(5.10) reconstruction at corresponding exact
 clusters is transported through the line-coherent all-O normal-form
-witness.  The component-coherence field identifies the selected singleton
-components, while the normal-form line law identifies the physical source
-line carried by every canonically named restricted line.  Consequently the
-reconstruction-data isomorphism intertwines the reconstructed particle
-labels through the induced ambient permutation and carries the source
-particle set onto the target particle set.
+witness.  The derived component-coherence theorem identifies the selected
+singleton components, while the normal-form line law identifies the
+physical source line carried by every canonically named restricted line.
+Consequently the reconstruction-data isomorphism intertwines the
+reconstructed particle labels through the induced ambient permutation and
+carries the source particle set onto the target particle set.
 
 This discharges the complete cluster-molecule docking family for the
 canonical carrier family.  The per-relabeling canonical docking witness
-remains an explicit premise; in particular, no all-O confluence or
-component-coherence result is asserted here.
+remains an explicit premise; in particular, no unconditional all-O
+confluence inhabitant is asserted here.
 -/
 
 namespace Boltzmann.HardSphere
