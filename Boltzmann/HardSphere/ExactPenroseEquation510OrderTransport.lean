@@ -201,6 +201,135 @@ theorem definition57ExactCertifiedOverlapSchedule_particleLines_isoTransport
           (relabeling.dataIso.incidenceIso.edgeEquiv.symm edge))))) = _
   rw [Equiv.symm_apply_apply]
 
+/-- Two-element finsets with a distinct presentation present the same
+unordered pair. -/
+theorem sym2_mk_eq_of_pair_eq {α : Type*} [DecidableEq α] {a b c d : α}
+    (hne : a ≠ b) (h : ({a, b} : Finset α) = {c, d}) :
+    Sym2.mk a b = Sym2.mk c d := by
+  have ha : a ∈ ({c, d} : Finset α) := by
+    rw [← h]
+    simp
+  have hb : b ∈ ({c, d} : Finset α) := by
+    rw [← h]
+    simp
+  simp only [Finset.mem_insert, Finset.mem_singleton] at ha hb
+  rcases ha with ha | ha <;> rcases hb with hb | hb
+  · exact absurd (ha.trans hb.symm) hne
+  · rw [ha, hb]
+  · rw [ha, hb]
+    exact Sym2.eq_swap
+  · exact absurd (ha.trans hb.symm) hne
+
+/-- A raw-incidence isomorphism carries the bottom ports of an atom onto
+the bottom ports of the corresponding atom. -/
+theorem RawIncidenceIso.bottomPortsAt_map
+    {M M' : RawIncidence} (iso : RawIncidenceIso M M') (atom : M.Atom) :
+    M'.bottomPortsAt (iso.atomEquiv atom) =
+      Finset.image iso.portEquiv (M.bottomPortsAt atom) := by
+  unfold RawIncidence.bottomPortsAt
+  ext port'
+  simp only [Finset.mem_image]
+  constructor
+  · intro hmem
+    refine ⟨iso.portEquiv.symm port', ?_,
+      iso.portEquiv.apply_symm_apply port'⟩
+    have hport := (M'.mem_portsAtAtomOnSide (iso.atomEquiv atom) .bottom
+      port').mp hmem
+    rw [M.mem_portsAtAtomOnSide]
+    constructor
+    · have h := iso.portAtom_map (iso.portEquiv.symm port')
+      rw [Equiv.apply_symm_apply, hport.1] at h
+      exact (iso.atomEquiv.injective h).symm
+    · have h := iso.portSide_map (iso.portEquiv.symm port')
+      rw [Equiv.apply_symm_apply] at h
+      exact h.symm.trans hport.2
+  · rintro ⟨port, hmem, rfl⟩
+    have hport := (M.mem_portsAtAtomOnSide atom .bottom port).mp hmem
+    rw [M'.mem_portsAtAtomOnSide]
+    exact ⟨by rw [iso.portAtom_map, hport.1],
+      (iso.portSide_map port).trans hport.2⟩
+
+/-- The unordered line pair of an O-atom is natural in the relabeling:
+the target pair is the image of the source pair under the line
+renaming.  The correspondence of the two layer O-atoms is supplied as an
+equation between their underlying atoms. -/
+theorem definition57ExactOAtomLinePair_map
+    {source target : Definition57OneLayerMolecule ell}
+    (relabeling : Definition57OrderPreservingNonrootRelabeling
+      source.molecule target.molecule)
+    (atom : Definition57LayerOAtom source)
+    (atom' : Definition57LayerOAtom target)
+    (hatom : atom'.1.1 =
+      relabeling.dataIso.incidenceIso.atomEquiv atom.1.1) :
+    definition57ExactOAtomLinePair target atom' =
+      Sym2.map relabeling.dataIso.incidenceIso.lineEquiv
+        (definition57ExactOAtomLinePair source atom) := by
+  have hpair : Sym2.mk
+      (target.molecule.data.incidence.bottomPortPair
+        target.molecule.wellFormed.atomsHaveTwoBottomPorts
+        atom'.1.1).first
+      (target.molecule.data.incidence.bottomPortPair
+        target.molecule.wellFormed.atomsHaveTwoBottomPorts
+        atom'.1.1).second =
+      Sym2.mk
+        (relabeling.dataIso.incidenceIso.portEquiv
+          (source.molecule.data.incidence.bottomPortPair
+            source.molecule.wellFormed.atomsHaveTwoBottomPorts
+              atom.1.1).first)
+        (relabeling.dataIso.incidenceIso.portEquiv
+          (source.molecule.data.incidence.bottomPortPair
+            source.molecule.wellFormed.atomsHaveTwoBottomPorts
+              atom.1.1).second) := by
+    apply sym2_mk_eq_of_pair_eq
+      (target.molecule.data.incidence.bottomPortPair
+        target.molecule.wellFormed.atomsHaveTwoBottomPorts
+        atom'.1.1).first_ne_second
+    rw [← (target.molecule.data.incidence.bottomPortPair
+      target.molecule.wellFormed.atomsHaveTwoBottomPorts
+      atom'.1.1).exact_ports,
+      show atom'.1.1 =
+        relabeling.dataIso.incidenceIso.atomEquiv atom.1.1 from hatom,
+      RawIncidenceIso.bottomPortsAt_map
+        relabeling.dataIso.incidenceIso atom.1.1,
+      (source.molecule.data.incidence.bottomPortPair
+        source.molecule.wellFormed.atomsHaveTwoBottomPorts
+          atom.1.1).exact_ports]
+    simp [Finset.image_insert]
+  show Sym2.mk
+      (target.molecule.data.incidence.lineOfEdge
+        (target.molecule.data.incidence.portEdge
+          (target.molecule.data.incidence.bottomPortPair
+            target.molecule.wellFormed.atomsHaveTwoBottomPorts
+              atom'.1.1).first))
+      (target.molecule.data.incidence.lineOfEdge
+        (target.molecule.data.incidence.portEdge
+          (target.molecule.data.incidence.bottomPortPair
+            target.molecule.wellFormed.atomsHaveTwoBottomPorts
+              atom'.1.1).second)) = _
+  have hmk := congrArg (Sym2.map (fun port =>
+    target.molecule.data.incidence.lineOfEdge
+      (target.molecule.data.incidence.portEdge port))) hpair
+  rw [Sym2.map_mk, Sym2.map_mk] at hmk
+  rw [hmk]
+  show Sym2.mk
+      (target.molecule.data.incidence.lineOfEdge
+        (target.molecule.data.incidence.portEdge
+          (relabeling.dataIso.incidenceIso.portEquiv
+            (source.molecule.data.incidence.bottomPortPair
+              source.molecule.wellFormed.atomsHaveTwoBottomPorts
+              atom.1.1).first)))
+      (target.molecule.data.incidence.lineOfEdge
+        (target.molecule.data.incidence.portEdge
+          (relabeling.dataIso.incidenceIso.portEquiv
+            (source.molecule.data.incidence.bottomPortPair
+              source.molecule.wellFormed.atomsHaveTwoBottomPorts
+              atom.1.1).second))) = _
+  rw [relabeling.dataIso.incidenceIso.portEdge_map,
+    relabeling.dataIso.incidenceIso.portEdge_map,
+    relabeling.dataIso.incidenceIso.lineOfEdge_map,
+    relabeling.dataIso.incidenceIso.lineOfEdge_map]
+  exact (Sym2.map_mk ..).symm
+
 /-- The transported overlap embedding reads the source event through the
 atom correspondence and maps its unordered pair by the index
 conjugation. -/

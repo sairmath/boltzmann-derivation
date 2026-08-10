@@ -2789,5 +2789,10 @@ and thereby construct
   embedding's unordered pair as the index-conjugated source pair.  The
   remaining witness clause is the O-atom event-pair law, needing the
   naturality of the O-atom line pair along the isomorphism.
-- The blueprint registry has 5,096 declarations and the axiom registry has
-  2,944 declarations.  `lake build Boltzmann` completes in 9,048 jobs.
+- Proved the O-atom line-pair naturality: the isomorphism carries the
+  bottom ports of an atom onto those of the corresponding atom, and
+  two-element finsets with distinct presentations present the same
+  unordered pair, so the line pair is natural regardless of the
+  classical bottom-port choices.
+- The blueprint registry has 5,099 declarations and the axiom registry has
+  2,947 declarations.  `lake build Boltzmann` completes in 9,048 jobs.
