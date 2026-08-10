@@ -3623,3 +3623,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.OSpliceEdgeForms.assoc
 #print axioms Boltzmann.Molecule.ODeletionDistinctAtomSecondSteps.compositeEdgeForm_eq_doubleForward
 #print axioms Boltzmann.Molecule.ODeletionDistinctAtomSecondSteps.compositeEdgeForm_eq_doubleBackward
+#print axioms Boltzmann.Molecule.ODeletionDistinctAtomSecondSteps.compositeEdgeForm_eq_singleForward
+#print axioms Boltzmann.Molecule.ODeletionDistinctAtomSecondSteps.compositeEdgeForm_eq_singleBackward

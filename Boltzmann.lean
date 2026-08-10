@@ -408,6 +408,7 @@ import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
 import Boltzmann.Molecule.ODeletionRawIncidenceConstruction
 import Boltzmann.Molecule.ODeletionReplacementArity
 import Boltzmann.Molecule.ODeletionSameAtomTargetIso
+import Boltzmann.Molecule.ODeletionSingleOverlapCompositeEdgeForms
 import Boltzmann.Molecule.ODeletionTargetAtomValence
 import Boltzmann.Molecule.ODeletionTargetLinePathWellFormed
 import Boltzmann.Molecule.ODeletionTargetStructuralWellFormed
