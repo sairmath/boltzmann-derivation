@@ -404,6 +404,7 @@ import Boltzmann.Molecule.ODeletionDoubleOverlapCompositeEdgeForms
 import Boltzmann.Molecule.ODeletionEdgeDisjointTargetIso
 import Boltzmann.Molecule.ODeletionEndTransport
 import Boltzmann.Molecule.ODeletionLineCoherentNormalForm
+import Boltzmann.Molecule.ODeletionOverlappingPeakConfluence
 import Boltzmann.Molecule.ODeletionOverlappingSiteClassification
 import Boltzmann.Molecule.ODeletionRawIncidenceConstruction
 import Boltzmann.Molecule.ODeletionReplacementArity

@@ -3670,3 +3670,27 @@ and thereby construct
   double-overlap modules before this checkpoint.  The two public singleton
   theorems and the cleaned double module pass strict, trust-zero, targeted,
   and full repository verification.
+
+## 2026-08-10 - Full-source O-deletion confluence
+
+- Combined the one-bond and two-bond calculations to prove the exact
+  composite edge-form boundary for every classified nonempty overlap shape.
+  The generic quotient comparison then supplies the complete final-target
+  molecule-data isomorphism and all composite-map readouts without an added
+  coherence premise.
+- Added a constructor that retains two arbitrary certified deletions as the
+  literal legs of a local peak and chooses only the two residual second
+  deletions canonically.  Thus the resulting diamond is about the original
+  peak, not about a replacement pair of canonical first steps.
+- Used fullness preservation and the proved full-molecule normalization
+  theorem to give every overlapping distinct-atom peak a line-coherent
+  terminal diamond.  Together with the already closed same-atom and disjoint
+  cases, this proves the complete full-source local diamond criterion and the
+  global all-O normal-form criterion outright.
+- The full-source restriction remains explicit and essential.  General
+  well-formed molecule data may contain fixed ends, while the formal
+  Definition-3.10 splice relation covers only bonds and free ends; no
+  unrestricted normalization or confluence theorem is asserted.
+- Exactly six declarations are public and use only the permitted standard
+  axioms.  Strict, trust-zero, targeted, and full repository verification is
+  recorded by the checkpoint commit.
