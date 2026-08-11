@@ -2151,3 +2151,28 @@ automorphism rigidity, and finite coding of normalized fixed-count error
 classes.  The integrated checkpoint passes a 9,153-job build, 497 umbrella
 imports, a 498-file trust audit, a 497-module/939-edge layer audit, 3,923
 axiom-audited declarations, and 6,076 blueprint declarations.
+
+## Root-fixed action propagation in exact-error components
+
+`Proposition512Equation537Definition511TailResidualFaithfulnessProved.lean`
+proves a structural fact inside the existing molecule model.  Preservation of
+serial incidence by a `MoleculeDataIso` preserves the number of predecessor
+edges and hence each edge position on a well-formed oriented line.  A fixed
+line fixes its edges and incident atoms.  The exact two-bottom-port valence at
+an atom then propagates fixedness from one incident line to all incident
+lines, and the generated molecule-component relation propagates it throughout
+the complete component.
+
+Definition 5.7 already requires every exact-error complete component to
+contain a root line.  Consequently a data automorphism fixing every root line
+pointwise fixes every particle line, and every physical exact-error tail
+placement anchor is faithful.  This conclusion does not require identity on
+atoms, ports, or edges as an extra premise; those local equalities are derived
+only as proof steps.  It also does not alter the quotient, label, layer, or
+link representation.
+
+The remaining molecule-facing frontiers are the actual placement's strict
+retained-class/operator coherence and finite coding of normalized fixed-count
+error representatives.  The integrated checkpoint passes a 9,154-job build,
+498 umbrella imports, a 499-file trust audit, a 498-module/940-edge layer
+audit, 3,927 axiom-audited declarations, and 6,080 blueprint declarations.
