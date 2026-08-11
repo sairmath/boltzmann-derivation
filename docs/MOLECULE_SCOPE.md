@@ -2662,3 +2662,57 @@ integral--series interchange.  It adds no equation-(5.33) wrapper and does not
 close Proposition 5.12.  The integrated checkpoint passes a 9,181-job build,
 525 umbrella imports, a 526-file trust audit, a 525-module/1,001-edge layer
 audit, 3,988 axiom-audited declarations, and 6,141 blueprint declarations.
+
+## Fixed-tail actual finiteness and exact broad zero extension
+
+`Proposition512Equation538PhysicalPaperRootActualErrorFiniteClassFirst.lean`
+is frozen at 109 lines and SHA-256
+`e0ab3e58bcfced786feee2addf1ac6ca7619f9bffcba17864ea2d8a7a693cd9d`.
+It has two public declarations and one private placement-fiber helper.  The
+theorem
+`Boltzmann.HardSphere.definition537PhysicalActualErrorRetainedTailIndex_finite`
+proves finiteness of the literal dependent retained carrier at fixed `n`:
+the Definition-5.11 error quotient, its admissible subset, and the honest
+physical placement fiber are all retained.  The constructor
+`Boltzmann.HardSphere.Definition538PhysicalPaperRootActualErrorClassFirstBoundary.of_termIntegrable`
+uses this same carrier to derive fixed-tail countability and integral-norm
+summability.  It does not replace the carrier by an equicardinal code and it
+does not derive termwise `Integrable`, support-conditional covariance, or the
+infinite class-by-tail shifted product-norm summability.
+
+`Proposition512Equation538PhysicalActualErrorPaperRootBroadTonelliAdapter.lean`
+is frozen at 497 lines and SHA-256
+`5b86cceb654f13b1917e8391ad9a013f102657609640d6317d3200bc6cb2224a`.
+It exposes
+`Boltzmann.HardSphere.Definition538Equation517PhysicalActualErrorPostL1TonelliAssemblyBoundary.of_paperRoot`
+and
+`Boltzmann.HardSphere.definition512Equation539PhysicalOrbitAssemblyBoundary_of_paperRootAssemblies`.
+The broad molecule and quotient carriers remain literal.  A realized
+paper-root complement is included injectively in the broad strict
+error-complement fiber.  On that exact image the supplied paper-root
+discarded block is used; outside the image both the broad discarded block and
+the physical pair operator are zero.  This termwise zero extension, together
+with the supplied paper-root equation-(5.6) full-flow identity, yields the
+generic majorant and Tonelli assembly without a placement-coverage theorem.
+
+The complete broad fiber is not identified with the realized fiber.  An
+explicit duplicate-free `broadEnumeration` of every broad strict complement
+fiber and the paper-root Tonelli assembly remain premises.  No surjectivity,
+cardinality-only carrier transport, orbit constancy, or new `FullFlow`
+premise is asserted.  The endpoint retains the source-derived actual-error
+orbit and combines the constructed generic assembly with the supplied actual
+class-first and support-aware regular boundaries.
+
+`Proposition512Equation533PhysicalOrbitAssemblyConsumer.lean` is frozen at
+120 lines and SHA-256
+`7fbd184a634ff62278474c1b516511f3fc3942cbb2b3b8708f19cea8d814a1d9`.
+Its sole public theorem,
+`Boltzmann.HardSphere.Definition512Equation533PhysicalConcreteSourceBoundary.equation533_of_physicalOrbitAssembly`,
+consumes exactly that existing physical-orbit assembly to prove the unchanged
+equation-(5.33) statement.  It changes no molecule carrier and adds no second
+equation-(5.33) wrapper.  Regular support alignment and summability,
+termwise actual integrability, infinite-`k` control, the remaining physical
+and analytic inputs, and Proposition 5.12 remain conditional.  The integrated
+checkpoint passes a 9,184-job build, 528 umbrella imports, a 529-file trust
+audit, a 528-module/1,006-edge layer audit, 3,993 axiom-audited declarations,
+and 6,146 blueprint declarations.
