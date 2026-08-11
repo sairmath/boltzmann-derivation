@@ -2818,3 +2818,35 @@ Proposition 5.12 remain outside the proved molecular core.
 The integrated checkpoint passes a 9,186-job build, 530 umbrella imports, a
 531-file trust audit, a 530-module/1,011-edge layer audit, 3,997
 axiom-audited declarations, and 6,150 blueprint declarations.
+
+## Exact canonical full-tail product boundary
+
+`Proposition512Equation538PhysicalPaperRootActualErrorCanonicalJointL1.lean`
+is frozen at 276 lines and SHA-256
+`af9619fedcd05fc2474d747e93f5077e3f22bc8bb6d2b05c333aa044e341396b`.
+It has one public theorem,
+`Boltzmann.HardSphere.definition538PhysicalActualErrorCanonicalPlacement_fullTail_integrable_of_jointMeasurable_normMarginal`,
+and three private helpers.
+
+The source carrier is not replaced by a molecule-index cardinality model.
+It is split exactly into the first `|M|_p - s` phase coordinates and the
+final `k` coordinates, with `appendConfiguration` as the inverse and literal
+product volume as the transported measure.  The committed canonical
+fixed-head theorem supplies every discarded-coordinate slice.  Joint
+`AEStronglyMeasurable` and integrability of
+`head ↦ ∫ tail, ‖sourceTerm (append head tail)‖` remain explicit and
+are exactly the data used by the product integrability theorem.
+
+The norm marginal is nonnegative and cannot be reconstructed from the
+already integrated signed marginal, whose cancellations lose absolute-value
+control.  Likewise, slice measurability is not a replacement for joint
+product measurability.  The conclusion retains the canonical normalized
+admissible subset and its honest normalized placement.  No molecule
+isomorphism or cardinal argument transports it to a different subset or
+placement.  Such a step still requires termwise normalization covariance of
+the operator, previous signed density, and configuration coordinates.
+Infinite-`k` summability, remaining physical and analytic inputs, and
+Proposition 5.12 remain conditional.
+The integrated checkpoint passes a 9,187-job build, 531 umbrella imports, a
+532-file trust audit, a 531-module/1,012-edge layer audit, 3,998
+axiom-audited declarations, and 6,151 blueprint declarations.

@@ -2730,3 +2730,34 @@ residuals, and Proposition 5.12 remain open or conditional.
 The integrated checkpoint passes a 9,186-job build, 530 umbrella imports, a
 531-file trust audit, a 530-module/1,011-edge layer audit, 3,997
 axiom-audited declarations, and 6,150 blueprint declarations.
+
+## Canonical joint-L1 handoff
+
+The canonical actual-error full-tail step is now isolated in
+`Proposition512Equation538PhysicalPaperRootActualErrorCanonicalJointL1.lean`,
+frozen at 276 lines and SHA-256
+`af9619fedcd05fc2474d747e93f5077e3f22bc8bb6d2b05c333aa044e341396b`.
+Its only public declaration is
+`Boltzmann.HardSphere.definition538PhysicalActualErrorCanonicalPlacement_fullTail_integrable_of_jointMeasurable_normMarginal`;
+its three supporting lemmas are private.
+
+The theorem uses the exact ordered head-tail product and literal product
+volume.  The previously proved paper-root fixed-head slices discharge every
+slice-integrability obligation.  What remains explicit is precisely joint
+`AEStronglyMeasurable` for the product source term and integrability of the
+nonnegative norm marginal
+`head ↦ ∫ tail, ‖sourceTerm (append head tail)‖`.  Product Fubini and
+the measure-preserving configuration split then prove `Integrable` for the
+literal canonical full-tail source term, with the particle-count cast removed
+internally by the exact representative count equality.
+
+Do not replace the norm marginal by the existing signed marginal: signed
+cancellation supplies no joint norm bound.  Do not treat the result as an
+arbitrary-placement theorem.  It concerns the canonical normalized subset
+and placement only.  The next geometric bridge remains termwise covariance
+under the root-fixed normalization permutation.  The genuinely infinite-`k`
+estimates, remaining support-aware physical equalities, analytic
+interchanges, and Proposition 5.12 remain open or conditional.
+The integrated checkpoint passes a 9,187-job build, 531 umbrella imports, a
+532-file trust audit, a 531-module/1,012-edge layer audit, 3,998
+axiom-audited declarations, and 6,151 blueprint declarations.

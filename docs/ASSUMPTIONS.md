@@ -1472,3 +1472,36 @@ physical and analytic boundaries, and Proposition 5.12 remain conditional.
 The integrated checkpoint passes a 9,186-job build, 530 umbrella imports, a
 531-file trust audit, a 530-module/1,011-edge layer audit, 3,997
 axiom-audited declarations, and 6,150 blueprint declarations.
+
+## Canonical actual-error joint-L1 checkpoint
+
+`Proposition512Equation538PhysicalPaperRootActualErrorCanonicalJointL1.lean`
+is frozen at 276 lines and SHA-256
+`af9619fedcd05fc2474d747e93f5077e3f22bc8bb6d2b05c333aa044e341396b`.
+It exposes the single theorem
+`Boltzmann.HardSphere.definition538PhysicalActualErrorCanonicalPlacement_fullTail_integrable_of_jointMeasurable_normMarginal`
+and keeps three mechanical helpers private.
+
+For a supported Definition-5.11 actual-error class, a discarded count, and
+one normalized-anchor permutation, the theorem works on the literal product
+`Configuration d (|M|_p - s) × Configuration d k` with the exact product
+phase volume.  The committed fixed-head theorem automatically supplies
+integrability of every discarded-tail slice.  Mathlib's product
+integrability criterion combines those slices with the two explicit inputs:
+joint `AEStronglyMeasurable` for the product source term and `Integrable` for
+the nonnegative marginal
+`head ↦ ∫ tail, ‖sourceTerm (append head tail)‖`.  The exact
+measure-preserving head-tail equivalence then returns the conclusion to the
+literal full source-tail carrier.
+
+Neither remaining input is inferred from the signed nonroot marginal.  In
+particular, cancellation in a signed marginal cannot control the joint norm,
+and slice measurability does not generally imply joint product
+measurability.  The theorem covers only the canonical normalized subset and
+placement.  Transport to arbitrary admissible subsets and honest placements
+still requires termwise root-fixed normalization covariance.  Infinite-`k`
+control, the remaining physical and analytic boundaries, and Proposition
+5.12 remain conditional.
+The integrated checkpoint passes a 9,187-job build, 531 umbrella imports, a
+532-file trust audit, a 531-module/1,012-edge layer audit, 3,998
+axiom-audited declarations, and 6,151 blueprint declarations.

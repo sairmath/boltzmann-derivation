@@ -919,3 +919,19 @@ and analytic inputs and Proposition 5.12 remain conditional.
 The integrated checkpoint passes a 9,186-job build, 530 umbrella imports, a
 531-file trust audit, a 530-module/1,011-edge layer audit, 3,997
 axiom-audited declarations, and 6,150 blueprint declarations.
+
+## Current canonical actual-error joint-L1 checkpoint
+
+| Paper item | Lean declaration | Exact status |
+|---|---|---|
+| Equations (5.17) and (5.37)--(5.38), canonical normalized full source tail | `Boltzmann.HardSphere.definition538PhysicalActualErrorCanonicalPlacement_fullTail_integrable_of_jointMeasurable_normMarginal` | `Proposition512Equation538PhysicalPaperRootActualErrorCanonicalJointL1.lean`, frozen at 276 lines and SHA-256 `af9619fedcd05fc2474d747e93f5077e3f22bc8bb6d2b05c333aa044e341396b`, exposes this sole theorem and has three private helpers.  The committed paper-root theorem supplies all fixed-head discarded-tail slices.  Given joint `AEStronglyMeasurable` on the exact head-tail product and `Integrable` for `head ↦ ∫ tail, ‖sourceTerm (append head tail)‖`, the product integrability criterion and exact measure-preserving configuration split prove `Integrable` for the literal canonical full-tail term |
+
+The joint measurability and nonnegative norm-marginal hypotheses remain
+explicit.  The signed marginal cannot provide the latter because
+cancellation does not control absolute values.  This result covers only the
+canonical normalized subset and placement; arbitrary placements still need
+termwise normalization covariance.  Infinite-`k` summability, the remaining
+physical and analytic boundaries, and Proposition 5.12 remain conditional.
+The integrated checkpoint passes a 9,187-job build, 531 umbrella imports, a
+532-file trust audit, a 531-module/1,012-edge layer audit, 3,998
+axiom-audited declarations, and 6,151 blueprint declarations.
