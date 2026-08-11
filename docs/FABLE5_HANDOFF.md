@@ -2537,3 +2537,38 @@ source assembly, `FullFlow`, and Proposition 5.12 remain conditional.  The
 integrated checkpoint passes a 9,180-job build, 524 umbrella imports, a
 525-file trust audit, a 524-module/996-edge layer audit, 3,987 axiom-audited
 declarations, and 6,140 blueprint declarations.
+
+## 34. Direct paper-root equation-(5.39) physical-orbit assembly
+
+`Proposition512Equation539PhysicalPaperRootBroadOrbitAssembly.lean` is frozen
+at 242 lines and SHA-256
+`4b2a8d353f6fea3168dfee5fa96dcca468d083739b998cab8fb91c02f290a851`.
+It exposes only
+`Boltzmann.HardSphere.definition512Equation539PhysicalOrbitAssemblyBoundary_of_paperRootClassFirst`;
+its supporting regular source-series theorem is private.
+
+This theorem derives the broad normalized-tail reindexing boundary from
+`regularBridge.classFirst` and `actualClassFirst`, then constructs the
+existing `Definition512Equation539PhysicalOrbitAssemblyBoundary` directly.
+On the regular branch, exact class-first/ambient reindexing returns to the
+original integrated regular source before the support-aware bridge identifies
+that source with the complete flattened post-`L1` Remark-5.13 orbit.  Hence
+the generic regular fixed-class `classBridge` family is no longer needed by
+this route, and no nonconstant orbit is replaced by a representative or a
+cardinality factor.  On the actual branch, the common broad boundary and the
+supplied physical Tonelli assembly construct the source-tail marginal family;
+finite error classes supply its flattened-orbit summability.
+
+The theorem reuses the existing equation-(5.39) consumer and leaves the
+source-derived actual-error orbit literal, so it introduces no duplicate
+equation-(5.33) endpoint.  It assumes no broad/realized placement coverage,
+cardinality transport, or orbit constancy.  `regularBridge` and
+`actualAssembly` remain supplied; regular flattened-orbit summability remains
+carried by `regularBridge`, whereas the actual counterpart is derived
+internally.  The support bridge's physical alignment, Penrose--`tsum`, and
+integral--`tsum` data, the actual class-first provenance, `FullFlow`, and the
+remaining physical and analytic boundaries are still upstream obligations.
+Proposition 5.12 remains conditional.  The integrated checkpoint passes a
+9,181-job build, 525 umbrella imports, a 526-file trust audit, a
+525-module/1,001-edge layer audit, 3,988 axiom-audited declarations, and
+6,141 blueprint declarations.

@@ -5051,3 +5051,38 @@ and thereby construct
 - The integrated checkpoint passes a 9,180-job build, 524 umbrella imports,
   a 525-file trust audit, a 524-module/996-edge layer audit, 3,987
   axiom-audited declarations, and 6,140 blueprint declarations.
+
+## 2026-08-11 - Direct paper-root broad physical-orbit assembly
+
+- Froze
+  `Boltzmann/HardSphere/Proposition512Equation539PhysicalPaperRootBroadOrbitAssembly.lean`
+  at 242 lines and SHA-256
+  `4b2a8d353f6fea3168dfee5fa96dcca468d083739b998cab8fb91c02f290a851`.
+  It has one public theorem and one private helper.  The sole public API is
+  `Boltzmann.HardSphere.definition512Equation539PhysicalOrbitAssemblyBoundary_of_paperRootClassFirst`.
+- The theorem derives the complete broad normalized-tail reindexing boundary
+  from `regularBridge.classFirst` and `actualClassFirst`.  It rewrites the
+  broad regular class-first series through the ambient series and the original
+  integrated regular source, then applies the support-aware source-to-post-`L1`
+  theorem.  The conclusion retains the complete, generally nonconstant
+  Remark-5.13 permutation orbit and the exact equation-(5.39) normalization.
+- The actual branch constructs its canonical source-tail marginal family from
+  the same broad boundary and the supplied physical actual-error Tonelli
+  assembly.  Finite error classes supply actual flattened-orbit summability.
+  Regular flattened-orbit summability remains carried by the supplied
+  support-aware regular bridge.
+- The result is the existing
+  `Definition512Equation539PhysicalOrbitAssemblyBoundary`, with the literal
+  source-derived actual-error orbit unchanged.  The generic regular
+  fixed-class `classBridge` family is bypassed, and no duplicate
+  equation-(5.33) wrapper is introduced.
+- No placement coverage, cardinality-only carrier transport, or orbit
+  constancy is inferred.  `regularBridge`, `actualClassFirst`, and
+  `actualAssembly` remain supplied, together with their physical and analytic
+  data.  Factorization, `FullFlow`, covariance, coordinate and realization
+  bridges, Fubini and integral--series inputs, and the remaining
+  Proposition-5.12 hypotheses are not constructed.  Proposition 5.12 remains
+  conditional.
+- The integrated checkpoint passes a 9,181-job build, 525 umbrella imports,
+  a 526-file trust audit, a 525-module/1,001-edge layer audit, 3,988
+  axiom-audited declarations, and 6,141 blueprint declarations.

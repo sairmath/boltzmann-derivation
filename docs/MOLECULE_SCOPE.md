@@ -2630,3 +2630,35 @@ adapter, as do the downstream regular fixed-class bridge, source assembly,
 9,180-job build, 524 umbrella imports, a 525-file trust audit, a
 524-module/996-edge layer audit, 3,987 axiom-audited declarations, and 6,140
 blueprint declarations.
+
+## Direct paper-root orbit assembly without a broad fixed-class carrier bridge
+
+`Proposition512Equation539PhysicalPaperRootBroadOrbitAssembly.lean` is frozen
+at 242 lines and SHA-256
+`4b2a8d353f6fea3168dfee5fa96dcca468d083739b998cab8fb91c02f290a851`.
+Its sole public API is
+`Boltzmann.HardSphere.definition512Equation539PhysicalOrbitAssemblyBoundary_of_paperRootClassFirst`;
+one helper is private.
+
+No molecule carrier is replaced in this adapter.  The broad class-first
+regular series is converted, through the exact normalized-tail reindexing
+identities, back to the same integrated broad regular source.  The
+support-aware paper-root bridge then identifies that source with every member
+of the complete dependent Remark-5.13 permutation orbit.  This allows the
+generic broad regular `classBridge` structure to be bypassed, but it does not
+assert that broad placements are covered by realized placements, identify
+carriers merely by equal cardinality, or make the permutation orbit constant.
+
+The conclusion is the existing `Definition512Equation539PhysicalOrbitAssemblyBoundary`
+on the literal regular post-`L1` orbit and the unchanged source-derived
+actual-error orbit.  The actual source-tail marginal family and its finite
+flattened-orbit summability are constructed internally from the broad
+boundary and the supplied physical Tonelli assembly.  Regular orbit
+summability remains a field of the supplied support-aware regular bridge.
+The regular bridge, actual class-first boundary, and actual assembly still
+carry the relevant physical, support, coordinate, Fubini, and analytic data;
+the adapter does not construct factorization, `FullFlow`, covariance, or
+integral--series interchange.  It adds no equation-(5.33) wrapper and does not
+close Proposition 5.12.  The integrated checkpoint passes a 9,181-job build,
+525 umbrella imports, a 526-file trust audit, a 525-module/1,001-edge layer
+audit, 3,988 axiom-audited declarations, and 6,141 blueprint declarations.

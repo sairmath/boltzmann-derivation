@@ -841,3 +841,23 @@ assembly, `FullFlow`, and Proposition 5.12 remain conditional.  The
 integrated checkpoint passes a 9,180-job build, 524 umbrella imports, a
 525-file trust audit, a 524-module/996-edge layer audit, 3,987 axiom-audited
 declarations, and 6,140 blueprint declarations.
+
+## Current direct paper-root equation-(5.39) assembly checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Equations (5.38)--(5.39), direct paper-root physical-orbit assembly | `Boltzmann.HardSphere.definition512Equation539PhysicalOrbitAssemblyBoundary_of_paperRootClassFirst` | `Proposition512Equation539PhysicalPaperRootBroadOrbitAssembly.lean`, frozen at 242 lines and SHA-256 `4b2a8d353f6fea3168dfee5fa96dcca468d083739b998cab8fb91c02f290a851`, exposes exactly this theorem and has one private helper.  It derives the broad reindexing boundary from the regular and actual paper-root class-first inputs, connects the broad regular class-first series to the complete nonconstant support-aware post-`L1` orbit through the original integrated regular source, and constructs the canonical actual marginal family and finite actual-orbit summability internally.  Its conclusion is the existing `Definition512Equation539PhysicalOrbitAssemblyBoundary` with the source-derived actual-error orbit unchanged |
+
+This route bypasses the older generic regular fixed-class `classBridge`
+family; it does not weaken its equation-(5.39) target or infer placement
+coverage, cardinal carrier equivalence, or orbit constancy.  The supplied
+support-aware `regularBridge` still carries its physical alignment,
+Penrose--`tsum`, integral--`tsum`, and regular orbit-summability data.  The
+physical `actualAssembly` and `actualClassFirst` boundary also remain inputs,
+while finite error classes discharge actual flattened-orbit summability.
+No duplicate equation-(5.33) wrapper is introduced.  The remaining
+factorization, `FullFlow`, covariance, realization, coordinate, Fubini, and
+analytic obligations persist, and Proposition 5.12 remains conditional.
+The integrated checkpoint passes a 9,181-job build, 525 umbrella imports, a
+526-file trust audit, a 525-module/1,001-edge layer audit, 3,988 axiom-audited
+declarations, and 6,141 blueprint declarations.
