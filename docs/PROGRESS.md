@@ -4976,3 +4976,78 @@ and thereby construct
 - The integrated checkpoint passes a 9,177-job build, 521 umbrella imports,
   a 522-file trust audit, a 521-module/988-edge layer audit, 3,980
   axiom-audited declarations, and 6,133 blueprint declarations.
+
+## 2026-08-11 - Broad regular finite carrier and realized provenance
+
+- Froze
+  `Boltzmann/HardSphere/Proposition512Equation537PhysicalRegularPairTailFinite.lean`
+  at 580 lines and SHA-256
+  `a47ed79aa8c846ea37e69c007d15f169fd4af06ebcd3dad4ba0b0b7f02ffa7a8`.
+  It exposes exactly two theorems,
+  `Boltzmann.HardSphere.definition537PhysicalRegularPairTailFiberIndex_finite`
+  and
+  `Boltzmann.HardSphere.definition510Equation526PhysicalRegularPairClass_finite`;
+  its thirty-two helpers are private.
+- The complete broad fixed-tail regular index is finite.  Existing finite
+  Definition-5.11 classes, admissible tail subsets, and finite-permutation
+  placement fibers combine with a new bounded finite code for the literal
+  discarded one-layer C-molecule complement.  The strict physical regular
+  pair-class result is obtained through the exact pair-to-tail equivalence,
+  with no cardinality-only carrier replacement.
+- Froze
+  `Boltzmann/HardSphere/Proposition512Equation538PhysicalPaperRootRealizedRegularBroadProvenance.lean`
+  at 579 lines and SHA-256
+  `84683f34a1edd7b45cfd8327e41412dc614e2d1024756e34232cf849a96c20e1`.
+  It exposes three theorems and has four private helpers.  The exact public
+  surface is
+  `Boltzmann.HardSphere.definition537PhysicalRegularIntegratedSubsetSourceTerm_eq_paperRootRealizedFactorized`,
+  `Boltzmann.HardSphere.Definition538PhysicalPaperRootRealizedRegularClassFirstBoundary.regularCovariance`,
+  and
+  `Boltzmann.HardSphere.Definition538PhysicalPaperRootRealizedRegularClassFirstBoundary.regular_product_norm_summable`.
+- The broad subset theorem is proved by canonical zero extension of the
+  realized factorized placement series.  Unsupported broad placements vanish
+  term by term; no placement coverage or cardinal transport is assumed.  The
+  bridge lets the existing paper-root regular `classFirst` boundary supply
+  broad regular covariance and ambient product-norm summability.
+- R2 termwise `Integrable` and R3 fixed-tail integral-norm summability remain
+  the next honest chain.  Finite fixed-tail carriers make summability
+  combinatorial once the term family is available, but no closing constructor
+  is claimed before production.  Infinite-`k` control, remaining physical
+  inputs, and Proposition 5.12 remain conditional.
+- Final integrated metrics are intentionally deferred for this source-only
+  checkpoint.
+
+## 2026-08-11 - Complete paper-root broad reindexing provenance
+
+- Froze
+  `Boltzmann/HardSphere/Proposition512Equation538PhysicalPaperRootBroadReindexingProvenance.lean`
+  at 187 lines and SHA-256
+  `c2a9daa1af46b160219ad1d80a0b5f4fa05a9620f060b855a283e3ac06f3a060`.
+  It has exactly two public declarations and two private helpers.  The public
+  APIs are
+  `Boltzmann.HardSphere.Definition538PhysicalPaperRootRealizedRegularClassFirstBoundary.regular_term_integrable`
+  and
+  `Boltzmann.HardSphere.Definition538PhysicalIntegratedNormalizedTailReindexingBoundary.of_paperRoot`.
+- Broad term integrability is proved without coverage.  If the underlying
+  broad regular pair lies in the exact paper-root forward range, the proof
+  constructs the corresponding realized tail index and reuses
+  `(regularClassFirst.integration n).term_integrable`.  Otherwise the
+  canonical equation-(5.17) physical pair zero extension makes the entire
+  term identically zero.
+- The frozen finite broad fixed-tail carrier supplies countability and
+  integral-norm summability via `Summable.of_finite`.  The earlier frozen
+  broad-provenance module supplies regular covariance and ambient product-norm
+  summability, and `of_paperRootActual` supplies every actual field.
+  Therefore `regularClassFirst` plus `actualClassFirst` now constructs the
+  complete broad integrated normalized-tail reindexing boundary with no
+  additional premise.  The immediately preceding historical R2/R3 frontier
+  is closed.
+- Infinite-`k` control remains the summability already carried by the
+  supplied class-first boundaries.  The physical provenance for
+  `classFirst`, factorization, integration, `localOrbit`, and
+  `actualClassFirst` remains supplied.  No placement coverage or cardinal
+  transport is asserted.  The regular fixed-class bridge, source assembly,
+  `FullFlow`, and Proposition 5.12 remain conditional.
+- The integrated checkpoint passes a 9,180-job build, 524 umbrella imports,
+  a 525-file trust audit, a 524-module/996-edge layer audit, 3,987
+  axiom-audited declarations, and 6,140 blueprint declarations.
