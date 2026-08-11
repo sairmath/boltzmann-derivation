@@ -2761,3 +2761,60 @@ and Proposition 5.12 remain conditional.  The refrozen checkpoint passes a
 9,184-job build, 528 umbrella imports, a 529-file trust audit, a
 528-module/1,007-edge layer audit, 3,994 axiom-audited declarations, and
 6,147 blueprint declarations.
+
+## Canonical label transport and the fixed-head integrability boundary
+
+The exact fixed-head actual-error result is now isolated in
+`Proposition512Equation538PhysicalPaperRootActualErrorTailSliceIntegrability.lean`,
+frozen at 184 lines and SHA-256
+`53aeca550f2f28a1a8cc2421b5bde2916f86260b3934f59fea82c51827257855`.
+Its one public theorem,
+`Boltzmann.HardSphere.definition538PhysicalActualErrorCanonicalPlacement_tailSlice_integrable_of_paperRoot`,
+has two private helpers.  It preserves the literal physical source term and
+proves integrability only in the discarded-tail coordinate after fixing the
+normalized physical head.  The theorem uses the exact source-coherent
+sector equality; it neither changes the carrier nor identifies distinct
+placements by cardinality.
+
+This molecular statement does not supply joint integrability in the
+nonroot and discarded coordinates.  Slice integrability together with an
+integrable signed marginal is insufficient because the signed marginal may
+hide cancellation.  The locked paper's pages 48--49 use a summation exchange
+and Proposition 4.5(4) `L1` invariance, not a converse from a signed marginal
+to joint norm control.  A future joint theorem must retain the literal
+product carrier and prove integrability of a nonnegative norm majorant.
+Transport to arbitrary subsets and placements separately requires exact
+covariance of the operator, previous signed density, and configuration
+coordinates under the root-fixed normalization permutation.
+
+The regular permutation carrier now has a non-cardinal physical transport in
+`Proposition512Equation539PhysicalRegularCanonicalNormalizationTransportProvenance.lean`,
+frozen at 279 lines and SHA-256
+`0460da3fe35c4b32b3f5e2b5778647237f9283a864548c1f7111799cc934c174`.
+It exposes
+`Boltzmann.HardSphere.regularCanonicalNormalizationPermutationTransport`
+and
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary.of_canonicalNormalization_finiteClasses`,
+with eight private helpers.
+
+The anchor is converted to its exact regular representative and then
+canonically normalized.  This normalization changes labels but leaves the
+molecule data definitionally unchanged, so the source nonroot-permutation
+carrier is unchanged.  Same Definition-5.11 class provenance yields a
+Definition-3.3 isomorphism from the normalized anchor to the chosen
+normalized representative.  Their complete normalized label sets agree in
+the orientation required by `Remark513OrbitTransport`, which gives an exact
+physical-label-matching equivalence and a private relabeled physical
+isomorphism witness.  No equivalence is selected from a factorial or other
+cardinality identity.
+
+The additive constructor consumes that exact equivalence and regular-class
+finiteness.  It automates only permutation indexing and flattened target
+summability.  It retains the class-first source and the same four physical
+or analytic premises: supported placement equality, off-support target zero,
+Penrose `tsum` compatibility, and integral--`tsum` interchange.  These
+premises, joint actual-error `L1`, termwise normalization covariance, and
+Proposition 5.12 remain outside the proved molecular core.
+The integrated checkpoint passes a 9,186-job build, 530 umbrella imports, a
+531-file trust audit, a 530-module/1,011-edge layer audit, 3,997
+axiom-audited declarations, and 6,150 blueprint declarations.

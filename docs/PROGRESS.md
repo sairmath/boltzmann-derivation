@@ -5177,3 +5177,47 @@ and thereby construct
 - The refrozen checkpoint passes a 9,184-job build, 528 umbrella imports, a
   529-file trust audit, a 528-module/1,007-edge layer audit, 3,994
   axiom-audited declarations, and 6,147 blueprint declarations.
+
+## 2026-08-11 - Fixed-head actual-error integrability and canonical regular transport
+
+- Added
+  `Boltzmann/HardSphere/Proposition512Equation538PhysicalPaperRootActualErrorTailSliceIntegrability.lean`,
+  frozen at 184 lines and SHA-256
+  `53aeca550f2f28a1a8cc2421b5bde2916f86260b3934f59fea82c51827257855`.
+  It exposes one public theorem,
+  `Boltzmann.HardSphere.definition538PhysicalActualErrorCanonicalPlacement_tailSlice_integrable_of_paperRoot`,
+  and has two private helpers.  The theorem transfers the paper-root
+  assembly's discarded-tail integrability to the exact literal physical
+  source-tail term for every supported class, normalized-anchor permutation,
+  discarded count, and fixed nonroot head.
+- The result is strictly slice-wise.  It does not prove joint full-tail
+  `Integrable` and does not cover arbitrary admissible subsets or placements.
+  Pages 48--49 of the locked paper exchange summations and invoke Proposition
+  4.5(4) `L1` invariance; they do not infer joint norm control from a signed
+  integrated marginal.  The exact remaining inputs are a joint
+  nonroot-times-discarded norm bound, normally through a nonnegative Tonelli
+  majorant, and termwise root-fixed normalization covariance for the
+  operator, previous signed density, and configuration coordinates.
+- Added
+  `Boltzmann/HardSphere/Proposition512Equation539PhysicalRegularCanonicalNormalizationTransportProvenance.lean`,
+  frozen at 279 lines and SHA-256
+  `0460da3fe35c4b32b3f5e2b5778647237f9283a864548c1f7111799cc934c174`.
+  It exposes two public definitions and has eight private helpers.
+  `Boltzmann.HardSphere.regularCanonicalNormalizationPermutationTransport`
+  uses canonical anchor normalization, exact Definition-5.11 class equality,
+  a Definition-3.3 isomorphism, and equality of complete normalized
+  physical-label sets.  The resulting nonroot-permutation equivalence is not
+  chosen from equality of finite cardinalities.
+- The constructor
+  `Boltzmann.HardSphere.Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary.of_canonicalNormalization_finiteClasses`
+  removes only the explicit indexing-equivalence and flattened-target
+  summability inputs.  It passes through the class-first boundary and all
+  four residual groups unchanged: supported placement physical equality,
+  off-support target zero, Penrose `tsum` compatibility, and
+  permutationwise integral--`tsum` interchange.
+- Joint actual-error `L1`, termwise normalization covariance, the four
+  support-aware regular residual groups, remaining physical and analytic
+  boundaries, and Proposition 5.12 remain conditional.
+- The integrated checkpoint passes a 9,186-job build, 530 umbrella imports,
+  a 531-file trust audit, a 530-module/1,011-edge layer audit, 3,997
+  axiom-audited declarations, and 6,150 blueprint declarations.
