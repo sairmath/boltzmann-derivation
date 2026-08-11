@@ -4637,3 +4637,29 @@ and thereby construct
   build, 502 umbrella imports, a 503-file trust audit, a 502-module/948-edge
   layer audit, 3,936 axiom-audited declarations, and 6,089 blueprint
   declarations.
+
+## 2026-08-10 - Canonical actual bridge-family downstream
+
+- Froze
+  `Proposition512Equation538PhysicalActualErrorCanonicalBridgeDownstream.lean`
+  at SHA-256
+  `0e960c667b3a3a6eadb1964cf6218087c1c99c8c6c87e756e21fd928bf711c09`
+  with 222 lines and exactly four public declarations.
+- Constructed the canonical source-tail marginal bridge family from one
+  integrated reindexing boundary for every Definition-5.11 class, physical
+  support witness, and shifted tail count.  The existing finite placement
+  theorem now gives the exact fixed-`k` finite permutation orbit.
+- Combined that family with an existing strict physical post-`L1` Tonelli
+  assembly to construct the fixed-class source-orbit boundary and prove the
+  complete shifted-tail series identity.  The exact factorial weights and
+  single root rescaling are inherited unchanged.
+- Recorded the remaining boundary precisely.  The assembly still packages
+  physical majorants, retained-lift Tonelli data, chart, tail integrability,
+  and non-root integral--series interchange.  Paper-root realized support and
+  `FullFlow` remain upstream, while global all-class flattening still needs
+  orbit summability.
+- Registered the exact four public names in the umbrella, declaration
+  registry, and axiom audit.  The integrated checkpoint passes a 9,159-job
+  build, 503 umbrella imports, a 504-file trust audit, a 503-module/950-edge
+  layer audit, 3,940 axiom-audited declarations, and 6,093 blueprint
+  declarations.

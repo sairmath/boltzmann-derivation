@@ -860,3 +860,22 @@ constancy, or new analytic summability assumption is introduced.  The
 integrated checkpoint passes a 9,158-job build, 502 umbrella imports, a
 503-file trust audit, a 502-module/948-edge layer audit, 3,936 axiom-audited
 declarations, and 6,089 blueprint declarations.
+
+## Canonical actual bridge downstream
+
+`Proposition512Equation538PhysicalActualErrorCanonicalBridgeDownstream.lean`
+adds no new hypothesis.  One existing integrated reindexing boundary now
+constructs the source-tail bridge for every actual-error class, every
+physical-support witness, and every shifted tail count.  The existing finite
+placement theorem then gives the fixed-count permutation orbit.  When an
+existing strict physical post-`L1` Tonelli assembly is supplied, the same
+family constructs the fixed-class source-orbit bridge and its complete
+shifted-tail series identity.
+
+The Tonelli assembly remains an explicit input and continues to package its
+physical majorants, retained-lift bridge, chart, tail integrability, and
+non-root integral-series data.  This module does not construct paper-root
+realized support, `FullFlow`, equation (5.6), or summability across all error
+classes.  The integrated checkpoint passes a 9,159-job build, 503 umbrella
+imports, a 504-file trust audit, a 503-module/950-edge layer audit, 3,940
+axiom-audited declarations, and 6,093 blueprint declarations.

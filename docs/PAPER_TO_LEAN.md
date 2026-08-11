@@ -651,3 +651,14 @@ This checkpoint records exactly the four declarations displayed above.  The
 integrated verification has 9,158 build jobs, 502 umbrella imports, 503
 trust-audited Lean files, a 502-module/948-edge layer graph, 3,936
 axiom-audited declarations, and 6,089 blueprint declarations.
+
+## Current canonical actual bridge-consumer checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Equations (5.37)--(5.39), canonical placement family and fixed-class physical actual orbit | `Boltzmann.HardSphere.definition538PhysicalActualErrorSourceTailMarginalBridgeFamily_of_sourceCoherentReindexing`, `Boltzmann.HardSphere.definition538PhysicalActualErrorShiftedSourceTerm_eq_actualTailMarginalOrbit_of_sourceCoherentReindexing`, `Boltzmann.HardSphere.definition539PhysicalActualErrorSourceOrbitBridgeBoundary_of_sourceCoherentReindexing`, `Boltzmann.HardSphere.definition539PhysicalActualErrorShiftedSourceSeries_eq_physicalActualErrorOrbitFiber_of_sourceCoherentReindexing` | `Proposition512Equation538PhysicalActualErrorCanonicalBridgeDownstream.lean`, frozen at SHA-256 `0e960c667b3a3a6eadb1964cf6218087c1c99c8c6c87e756e21fd928bf711c09`, has 222 lines and exactly this 4-name API.  Reindexing supplies every class/support/shifted-count placement bridge and the fixed-`k` finite permutation sum.  A supplied physical Tonelli assembly then yields the fixed-class source-orbit boundary and the complete shifted-tail series with one root rescaling and exact `1/(|M|_p-s)!`, `1/k!` factors.  Assembly construction and summability over all classes remain separate |
+
+This checkpoint records exactly the four declarations displayed above.  The
+integrated verification has 9,159 build jobs, 503 umbrella imports, 504
+trust-audited Lean files, a 503-module/950-edge layer graph, 3,940
+axiom-audited declarations, and 6,093 blueprint declarations.
