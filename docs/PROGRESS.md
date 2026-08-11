@@ -5250,3 +5250,37 @@ and thereby construct
 - The integrated checkpoint passes a 9,187-job build, 531 umbrella imports,
   a 532-file trust audit, a 531-module/1,012-edge layer audit, 3,998
   axiom-audited declarations, and 6,151 blueprint declarations.
+
+## 2026-08-11 - Actual-error arbitrary-placement full-tail transport boundary
+
+- Added
+  `Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorFullTailNormalizationTransport.lean`,
+  frozen at 290 lines and SHA-256
+  `cb9e227634b1decd1e2e0df147a977610405b51efb887d09375544238e552f72`.
+  It has one direct import, two public declarations, and no private
+  declarations: the structure
+  `Boltzmann.HardSphere.Definition538PhysicalActualErrorFullTailNormalizationResidualBoundary`
+  and the theorem
+  `Boltzmann.HardSphere.Definition538PhysicalActualErrorFullTailNormalizationResidualBoundary.arbitraryPlacement_fullTail_integrable_of_canonicalJointL1`.
+- The supplied residual records an explicit non-cardinality-derived
+  permutation of the complete tail carrier, its exact arbitrary-to-normalized
+  subset map, and a Definition-3.3 placement isomorphism.  The isomorphism's
+  inherited root law preserves root labels, while a separate pointwise field
+  aligns every nonroot label with the same ambient permutation.  Literal
+  almost-everywhere covariance is retained as an explicit field.
+- From the canonical joint-`L1` theorem and this covariance, the public
+  theorem obtains integrability after relabeling and then uses exact
+  measure-preserving configuration relabeling to conclude `Integrable` for
+  the original arbitrary honest placement.
+- The residual itself is not constructed.  Its subset map, placement
+  isomorphism, and tail-label law are physical provenance fields even though
+  they are not consumed by the final analytic proof.  Canonical joint
+  `AEStronglyMeasurable` and nonnegative norm-marginal integrability remain
+  supplied inputs.
+- Concrete operator and previous-density covariance, a high-level
+  constructor covering all honest placements, infinite-`k` control, the
+  remaining physical and analytic boundaries, and Proposition 5.12 remain
+  conditional.
+- The integrated checkpoint passes a 9,188-job build, 532 umbrella imports,
+  a 533-file trust audit, a 532-module/1,013-edge layer audit, 4,000
+  axiom-audited declarations, and 6,153 blueprint declarations.

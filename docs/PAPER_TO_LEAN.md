@@ -935,3 +935,22 @@ physical and analytic boundaries, and Proposition 5.12 remain conditional.
 The integrated checkpoint passes a 9,187-job build, 531 umbrella imports, a
 532-file trust audit, a 531-module/1,012-edge layer audit, 3,998
 axiom-audited declarations, and 6,151 blueprint declarations.
+
+## Current arbitrary-placement full-tail normalization checkpoint
+
+| Paper item | Lean declaration | Exact status |
+|---|---|---|
+| Equations (5.17) and (5.37)--(5.38), physical normalization of one actual-error full-tail term | `Boltzmann.HardSphere.Definition538PhysicalActualErrorFullTailNormalizationResidualBoundary` | `Proposition512Equation538PhysicalActualErrorFullTailNormalizationTransport.lean`, frozen at 290 lines and SHA-256 `cb9e227634b1decd1e2e0df147a977610405b51efb887d09375544238e552f72`, has one direct import, two public declarations, and no private declarations.  The supplied residual contains a canonical nonroot permutation, a non-cardinality-derived permutation of `Fin (|M|_p - s + k)`, the exact arbitrary-to-normalized subset map, a Definition-3.3 placement isomorphism with its root-label law, the matching pointwise nonroot-label law, and literal almost-everywhere source-term covariance |
+| Equations (5.37)--(5.38), arbitrary honest placement full-tail `L1` | `Boltzmann.HardSphere.Definition538PhysicalActualErrorFullTailNormalizationResidualBoundary.arbitraryPlacement_fullTail_integrable_of_canonicalJointL1` | The theorem combines the canonical joint-`L1` endpoint with the supplied termwise covariance and then uses measure preservation of exact configuration relabeling to conclude `Integrable` for the original arbitrary placement.  Canonical joint measurability and the nonnegative norm marginal remain explicit inputs |
+
+The residual is not yet constructed.  Its subset map, placement
+isomorphism, and tail-label law are provenance fields not consumed by the
+short analytic proof, but they prevent a bare cardinal equivalence or an
+unaligned covariance assertion from being presented as the physical
+normalization step.  Concrete covariance of the actual retained operator
+and previous signed density, a high-level constructor covering every honest
+placement, infinite-`k` estimates, the remaining physical and analytic
+boundaries, and Proposition 5.12 remain conditional.
+The integrated checkpoint passes a 9,188-job build, 532 umbrella imports, a
+533-file trust audit, a 532-module/1,013-edge layer audit, 4,000
+axiom-audited declarations, and 6,153 blueprint declarations.

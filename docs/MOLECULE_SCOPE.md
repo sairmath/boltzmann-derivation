@@ -2850,3 +2850,41 @@ Proposition 5.12 remain conditional.
 The integrated checkpoint passes a 9,187-job build, 531 umbrella imports, a
 532-file trust audit, a 531-module/1,012-edge layer audit, 3,998
 axiom-audited declarations, and 6,151 blueprint declarations.
+
+## Full-tail physical normalization boundary
+
+`Proposition512Equation538PhysicalActualErrorFullTailNormalizationTransport.lean`
+is frozen at 290 lines and SHA-256
+`cb9e227634b1decd1e2e0df147a977610405b51efb887d09375544238e552f72`,
+with one direct import, two public declarations, and no private declarations.
+It introduces
+`Boltzmann.HardSphere.Definition538PhysicalActualErrorFullTailNormalizationResidualBoundary`
+and
+`Boltzmann.HardSphere.Definition538PhysicalActualErrorFullTailNormalizationResidualBoundary.arbitraryPlacement_fullTail_integrable_of_canonicalJointL1`.
+
+The molecular part of the residual is exact.  Its ambient permutation acts
+on the literal carrier `Fin (|M|_p - s + k)` and maps the actual physical
+tail subset to the normalized first block.  A Definition-3.3
+`LabeledMoleculeIso` aligns the arbitrary representative with the canonical
+anchor representative after its selected nonroot relabeling.  Its built-in
+root-label equation preserves every root label, and a separate pointwise
+field identifies every nonroot label with the image under the same ambient
+tail permutation.  Thus no cardinality-only carrier equivalence is accepted
+as physical normalization provenance.
+
+Literal almost-everywhere covariance is still a supplied analytic field.
+Once it is given, the canonical joint-`L1` theorem and exact
+measure-preserving configuration relabeling yield integrability of the
+unrelabelled arbitrary-placement term.  The exact subset map, molecule
+isomorphism, and tail-label map are deliberately retained even though the
+final analytic proof consumes only the two permutations and covariance:
+they rule out a physically unaligned witness.
+
+This module does not construct the residual or derive operator and
+previous-density covariance.  Canonical joint measurability and the
+nonnegative norm marginal remain explicit, and no all-placement constructor
+or infinite-`k` statement follows.  The remaining physical and analytic
+interfaces and Proposition 5.12 remain conditional.
+The integrated checkpoint passes a 9,188-job build, 532 umbrella imports, a
+533-file trust audit, a 532-module/1,013-edge layer audit, 4,000
+axiom-audited declarations, and 6,153 blueprint declarations.

@@ -2761,3 +2761,42 @@ interchanges, and Proposition 5.12 remain open or conditional.
 The integrated checkpoint passes a 9,187-job build, 531 umbrella imports, a
 532-file trust audit, a 531-module/1,012-edge layer audit, 3,998
 axiom-audited declarations, and 6,151 blueprint declarations.
+
+## Arbitrary-placement full-tail normalization handoff
+
+`Proposition512Equation538PhysicalActualErrorFullTailNormalizationTransport.lean`
+is frozen at 290 lines and SHA-256
+`cb9e227634b1decd1e2e0df147a977610405b51efb887d09375544238e552f72`.
+It uses one direct import and exposes exactly the public structure
+`Boltzmann.HardSphere.Definition538PhysicalActualErrorFullTailNormalizationResidualBoundary`
+and the theorem
+`Boltzmann.HardSphere.Definition538PhysicalActualErrorFullTailNormalizationResidualBoundary.arbitraryPlacement_fullTail_integrable_of_canonicalJointL1`;
+there are no private declarations.
+
+To use the theorem for one honest placement, supply the residual's canonical
+nonroot permutation and an explicit physical permutation of the complete
+tail carrier.  The latter must map the literal arbitrary subset to the
+normalized subset.  Also supply the Definition-3.3 placement isomorphism,
+whose inherited root law fixes the paper-root labels, the exact pointwise
+tail-label law for the same ambient permutation, and literal
+almost-everywhere covariance of the source term.  This is not an equivalence
+chosen only from equality of finite cardinalities.
+
+The theorem invokes the canonical joint-`L1` endpoint and then removes the
+ambient relabeling through its exact measure-preserving measurable
+equivalence.  It therefore concludes `Integrable` for the original
+arbitrary placement.  Canonical joint `AEStronglyMeasurable` and the
+nonnegative norm-marginal integrability hypothesis remain inputs.  The
+subset equality, placement isomorphism, and tail-label equality are not
+used by the short analytic proof itself; they intentionally retain the
+physical provenance of the supplied covariance.
+
+The residual has not been constructed from the current operator and density
+interfaces.  The next substantive step is exact termwise covariance for the
+actual retained operator and previous signed density, followed by a
+constructor covering all honest placements.  Infinite-`k` estimates,
+remaining high-level physical and analytic bridges, and Proposition 5.12
+remain conditional.
+The integrated checkpoint passes a 9,188-job build, 532 umbrella imports, a
+533-file trust audit, a 532-module/1,013-edge layer audit, 4,000
+axiom-audited declarations, and 6,153 blueprint declarations.
