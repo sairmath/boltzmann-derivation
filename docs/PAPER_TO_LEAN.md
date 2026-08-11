@@ -1215,3 +1215,52 @@ permitted-only axiom declarations, 6,175 blueprint declarations, English 15,
 and links 15 files/10 local.  Gate 10 cleanliness passes and supersedes the
 pre-staging pending note.  The concrete norm-majorant count remains two
 public and four private declarations.
+
+## Current exact mapping after measurable slicing and generated actual normalization
+
+| Paper item | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.38), measurability of one concrete regular tail summand | `Boltzmann.HardSphere.definition539RegularPostL1OrbitTailSummand_aestronglyMeasurable_of_full_measurable` | `Proposition512Equation539PhysicalRegularConcreteMajorantMeasurability.lean` is frozen at 168 lines and SHA-256 `db27aee0ca2e8078533f00a55631362d3149f2b8ed1874f3553231f66cc89d6a`, with one import, one public theorem, and two private lemmas.  Genuine `Measurable` data for the literal canonical signed Penrose output descend through the chart and fixed-root assembly to the exact tail summand's `AEStronglyMeasurable`.  The full output's measurability is not proved, and ambient almost-everywhere measurability is insufficient on the fixed-root slice |
+| Equation (5.38), concrete regular target `L1` boundary from the weighted unsigned majorant | `Boltzmann.HardSphere.definition539RegularPostL1OrbitTailSummand_integralTsumBoundary_of_weightedUnsignedMajorant` | `Proposition512Equation539PhysicalRegularConcreteMajorantIntegralTsum.lean` is frozen at 86 lines and SHA-256 `4142f125a764d40e67f2176af15a6ffc6d03251eb2e6658a56723e128d9b3fb7`, with two imports, one public theorem, and no private declarations.  A supplied genuine weighted-majorant `Definition538IntegralTsumBoundary`, supplied target-term measurability, and exact `truncated_eq` give the target boundary by the frozen pointwise norm estimate.  The theorem constructs neither analytic premise and does not convert signed pointwise summability into integrated-norm summability |
+| Equation (5.38), actual-error class-first normalization provenance | `Boltzmann.HardSphere.Definition538PhysicalPaperRootActualErrorClassFirstBoundary.of_paperRoot_canonicalJointL1_retainedOperatorConjugacy_finiteErrorClasses` | `Proposition512Equation538PhysicalActualErrorOperatorConjugacyClassFirst.lean` is frozen at 153 lines and SHA-256 `d2c2888c8b517e80810c0997e241f41874b5294ecaffb605c55d3c0e93627366`, with two imports, one public theorem, and no private declarations.  It removes only the separately supplied full-tail normalization residual.  For each existing placement, generated normalization has identity canonical permutation, and retained-operator conjugacy plus preceding-sector invariance and positive/signed compatibility produce that residual.  It proves neither operator conjugacy nor all-subset placement coverage, so covariance remains explicit |
+
+Owner-local strict trust-zero, warnings-as-errors, and
+`autoImplicit = false` checks pass with no diagnostics.  Target builds pass
+at 8,847, 8,848, and 8,989 jobs in table order.  Import-only audits report
+exactly `Classical.choice`, `Quot.sound`, and `propext`, public prints contain
+no private names, and forbidden-token and whitespace checks pass.  This is a
+module-freeze record, not a final integrated-project metric report.
+
+The exact regular frontier is construction of the weighted unsigned
+majorant's permutationwise infinite-`k` boundary, genuine measurability of
+the complete literal signed Penrose output, and the independent
+off-realized-support target-to-source support implication.  The exact actual
+frontier is support-based placement coverage for every admissible subset,
+the covariance collapse that coverage enables, canonical joint measurability
+and norm-marginal integrability, and the per-placement retained-operator
+conjugacy seam.  Proposition 5.12 is not closed.
+
+The locked source controls the order: Proposition 4.5(4) on PDF page 35 is
+an equality after integration.  Pages 48--49 first reorder (5.37) into
+(5.38) and integrate the tail variables, and only then use Proposition
+4.5(4) with equation (1.11) toward (5.39).  The mapping adds no pointwise
+complementary-flow removal and no orbit-constancy claim.
+
+## Integrated verification checkpoint for the current mapping
+
+The unstaged `scripts/verify.sh` run passes gates 1 through 9 with 9,205
+build jobs, 549 umbrella modules, 550 trust files, a 549-module/1,046-
+internal-edge import DAG, 4,025 permitted-only axiom declarations, and 6,178
+blueprint declarations.  The English check passes on 15 files, and the
+documentation-link check passes on 15 files and 10 local links.  Gate 10
+reports the expected generated/dependency diff in the pre-staging tree; the
+exact staged cleanliness check remains pending.
+
+### Staged verification closure for the current mapping
+
+On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  Metrics are unchanged: 9,205 build jobs, 549 umbrella
+modules, 550 trust files, a 549-module/1,046-internal-edge import DAG, 4,025
+permitted-only axiom declarations, 6,178 blueprint declarations, English 15,
+and links 15 files/10 local.  Gate 10 cleanliness passes and supersedes the
+pre-staging pending note above.
