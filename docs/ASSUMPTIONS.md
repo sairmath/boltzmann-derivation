@@ -474,3 +474,48 @@ every placement permutation in the realized range, `FullFlow`, the
 equation-(5.6) bridge, positivity, or the final Proposition 5.12 theorem.
 Those are internal local coverage and physical-identification obligations,
 not external assumptions.
+
+## 14. Paper-root support/full-flow and actual class-first checkpoint
+
+The frozen
+`ExactPenrosePhysicalEquation517PaperRootSupportFullFlowFrontier.lean` has
+SHA-256
+`c2bb10fa9c6ed155ea9c2104c81b1a8f711cb3d9928ab08b7f02951dc52187c9`
+and exactly five public declarations. It proves that the source- and
+tail-dependent actual-error realized-support proposition is equivalent to
+the existence of a concrete paper-root equation-(5.25) source whose forward
+pair has the literal retained coordinate in question. It also characterizes
+fixed-retained complement coverage exactly: every broad strict physical
+complement pair over that retained class must belong to the paper-root
+forward range. A supplied broad equation-(5.6) boundary together with this
+local coverage condition constructs the support-only paper-root majorant and
+its `FullFlow` bridge.
+
+These results add no external assumption and prove no coverage theorem. In
+particular, they construct neither an equation-(5.25) source for an arbitrary
+actual-error class, nor local or global forward surjectivity, nor a broad
+equation-(5.6) boundary. Consequently they do not supply an unconditional
+`FullFlow` inhabitant.
+
+The frozen
+`Proposition512Equation538PhysicalPaperRootActualErrorClassFirst.lean` has
+SHA-256
+`557a19b8b0a91187489ba1f9104a61fa06435a0db341d36fd3d3ba195b093772`
+and exactly twelve public declarations and projections. Its fixed-tail
+actual-error integration boundary has exactly three fields: countability of
+the genuine retained actual-error index, integrability of every literal
+source-tail term, and summability of the integrated norms. Its separate
+subset-covariance boundary has one field and asks for normalized-subset
+aggregate equality only under Definition-5.11 physical support. Unsupported
+classes have empty genuine placement fibers, so no broad covariance premise
+is added.
+
+The resulting actual-only class-first boundary has three fields: the
+fixed-tail integration family, the support-conditional covariance family,
+and product-norm summability of the shifted `(class, k)` family. The last is
+its sole new global analytic input. It derives summability of the original
+actual ambient source series and the exact class-first shift
+`n = (|M|_p - s) + k`. It contains no regular-source field, broad covariance
+field, paper-root realized-support family, `FullFlow`, equation-(5.6), orbit,
+or unsigned-upper data. All missing inhabitants remain internal proof
+obligations rather than bibliography-supplied assumptions.

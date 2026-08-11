@@ -1857,3 +1857,39 @@ placement and stability of the complete permutation orbit; the latter still
 requires complementary-flow summability and the supported equation-(5.6)
 identity.  No broad adapter, cancellation-based support converse, or orbit
 constancy is available.
+
+## 7. Current paper-root support/full-flow and actual class-first checkpoint
+
+`ExactPenrosePhysicalEquation517PaperRootSupportFullFlowFrontier.lean` is
+frozen at SHA-256
+`c2bb10fa9c6ed155ea9c2104c81b1a8f711cb3d9928ab08b7f02951dc52187c9`
+with five public declarations. It does not enlarge the molecule or pair
+carrier. Instead, it proves that actual-error realized support is exactly
+the existence of a paper-root equation-(5.25) source whose forward pair has
+the literal retained coordinate. Above one fixed realized retained class,
+its coverage proposition is equivalent to every broad complement pair lying
+in the paper-root forward range. Only from that local coverage and an
+already supplied broad equation-(5.6) boundary does it construct the
+paper-root majorant and `FullFlow` bridge. It supplies no coverage theorem,
+global forward surjectivity, equation-(5.6) inhabitant, or unconditional
+`FullFlow`.
+
+`Proposition512Equation538PhysicalPaperRootActualErrorClassFirst.lean` is
+frozen at SHA-256
+`557a19b8b0a91187489ba1f9104a61fa06435a0db341d36fd3d3ba195b093772`
+with twelve public declarations and projections. Its actual-only fixed-tail
+boundary records countability, literal-term integrability, and integrated
+norm summability. Its one-field subset-covariance boundary is conditional on
+the representative-independent physical support of the Definition-5.11
+class; a genuine retained placement itself implies this support, so every
+placement fiber of an unsupported class is empty. This is why the proof
+needs no broad covariance premise.
+
+The actual class-first boundary consists only of the fixed-tail integration
+family, the support-conditional covariance family, and shifted product-norm
+summability. From these it derives the original actual source-series
+summability and the exact lower-bound shift
+`n = (|M|_p - s) + k`. No regular factorization, paper-root
+realized-support family, `FullFlow`, equation-(5.6), permutation orbit, or
+upper-error datum has been folded into this boundary. Those carriers remain
+separate so that later physical bridges cannot acquire coverage implicitly.

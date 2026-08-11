@@ -4246,3 +4246,48 @@ and thereby construct
   9,138-job build, 482 umbrella imports, a 483-file trust audit, a
   482-module/911-edge layer audit, 3,839 axiom-audited declarations, and
   5,992 blueprint declarations.
+
+## 2026-08-10 - Paper-root support/full-flow frontier and actual class-first shift
+
+- Froze
+  `ExactPenrosePhysicalEquation517PaperRootSupportFullFlowFrontier.lean` at
+  SHA-256
+  `c2bb10fa9c6ed155ea9c2104c81b1a8f711cb3d9928ab08b7f02951dc52187c9`
+  with exactly 5 public declarations. The public inventory is the
+  actual-error realized-support/source-image equivalence, the local broad
+  complement-coverage proposition, its forward-range characterization, the
+  broad-equation-(5.6)-plus-coverage majorant constructor, and the matching
+  `FullFlow` constructor.
+- The realized-support theorem retains literal equality with the prescribed
+  actual-error retained coordinate and quantifies over the concrete
+  equation-(5.25) paper-root source carrier. At one fixed retained class,
+  local coverage holds exactly when every broad strict physical complement
+  pair is in the paper-root forward range. Given this coverage and an
+  already complete broad equation-(5.6) boundary, the paper-root majorant and
+  `FullFlow` bridge are constructed by exact fiber reindexing.
+- The module does not construct a paper-root source for every actual class,
+  prove local or global coverage, prove broad forward surjectivity, or supply
+  a broad equation-(5.6) boundary. Thus it has no unconditional `FullFlow`
+  inhabitant.
+- Froze
+  `Proposition512Equation538PhysicalPaperRootActualErrorClassFirst.lean` at
+  SHA-256
+  `557a19b8b0a91187489ba1f9104a61fa06435a0db341d36fd3d3ba195b093772`
+  with exactly 12 public declarations and projections. Its inventory is the
+  one-field support-conditional subset-covariance boundary, the three-field
+  actual-only fixed-tail integration boundary, the three-field actual
+  class-first boundary, their seven projections, and the two endpoints
+  `fixedSourceSeries_summable` and `eq_classFirstShifted`.
+- Physical support is requested only where subset covariance is used. Every
+  genuine retained actual-error placement implies this support, so placement
+  fibers are empty for unsupported classes and no broad covariance premise
+  is needed. The class-first boundary's only new global analytic field is
+  norm summability of the shifted `(class, k)` product family; ambient
+  product summability and Fubini are derived.
+- The exact endpoint reindexes the actual ambient series by
+  `n = (|M|_p - s) + k` and also proves that the original actual fixed-source
+  series is summable. The module contains no regular-source premise, broad
+  covariance, realized-support family, `FullFlow`, equation-(5.6), orbit, or
+  unsigned-upper datum. The integrated checkpoint passes a 9,140-job build,
+  484 umbrella imports, a 485-file trust audit, a 484-module/915-edge layer
+  audit, 3,856 axiom-audited declarations, and 6,009 blueprint declarations.
