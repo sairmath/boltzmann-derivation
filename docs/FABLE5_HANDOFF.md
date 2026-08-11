@@ -2075,3 +2075,33 @@ C-atom/recollision upper-bound criterion is not proved or registered here.
 The integrated checkpoint passes a 9,157-job build, 501 umbrella imports, a
 502-file trust audit, a 501-module/945-edge layer audit, 3,932 axiom-audited
 declarations, and 6,085 blueprint declarations.
+
+## 21. Canonical source-built actual marginal bridge
+
+`Proposition512Equation538PhysicalActualErrorSourceTailMarginalFubini.lean`
+is frozen at SHA-256
+`77a14467b9e09470fd201055c825093034c50ec207f20c42c48ec2b9305edcff`,
+1,308 lines, and exactly four public declarations: the placementwise
+source-integrand/source-coherent-sector integrand equality, its integral
+counterpart under `Integrable`, the constructor from the existing reindexing
+boundary to the aligned residual, and the constructor from that reindexing
+boundary to the original source-tail marginal bridge.
+
+The private proof chain resolves the particle-count and ambient arithmetic
+casts, identifies the strict retained quotient class through the physical
+isomorphism, transports the source operator and output evaluation, proves the
+root/head/tail configuration square, and applies the physical normalized
+non-root Fubini theorem in the exact non-root-outer, discarded-tail-inner
+order.  The required placement integrability is not a new field: it is
+`(reindexing.integration (p-s+k)).actualError_term_integrable` at the literal
+normalized placement.
+
+Thus the original boundary consumed by the finite placement-sum theorem is
+now inhabited for the canonical sector family built from `sources`,
+`unsignedBlocks`, and its sector boundaries.  The theorem does not convert an
+arbitrary sector family, nor infer coverage, `FullFlow`, equation (5.6), or
+orbit constancy.  The remaining actual-error work lies after this bridge in
+support/full-flow, upper-class, and global assembly obligations.  The
+integrated checkpoint passes a 9,158-job build, 502 umbrella imports, a
+503-file trust audit, a 502-module/948-edge layer audit, 3,936 axiom-audited
+declarations, and 6,089 blueprint declarations.

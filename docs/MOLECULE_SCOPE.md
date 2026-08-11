@@ -2203,3 +2203,26 @@ anchor faithfulness but leaves the placementwise integral/operator equality
 unchanged.  The integrated checkpoint passes a 9,157-job build, 501 umbrella
 imports, a 502-file trust audit, a 501-module/945-edge layer audit, 3,932
 axiom-audited declarations, and 6,085 blueprint declarations.
+
+## Source-coherent actual placement and marginal chart
+
+`Proposition512Equation538PhysicalActualErrorSourceTailMarginalFubini.lean`
+completes the placement-specific use of the physical normalized chart for the
+canonical source-built actual-error sector family.  The strict retained class
+of a normalized placement is transported to the orbit representative through
+the already constructed physical labeled-molecule isomorphism.  The source
+operator, density output, and root/head/tail configuration are then shown to
+commute with the same dependent particle-count cast.
+
+After this pointwise square, the non-root phase chart and head-tail Fubini
+theorem yield the molecule non-root marginal.  The only local analytic input
+is genuine integrability of the source placement term, and the existing
+integrated reindexing boundary supplies it.  No molecule carrier, quotient,
+layer, labeling, or link representation is changed.
+
+The result is source-coherent rather than universal over arbitrary sector
+families.  Its exact scope is enough to construct the original placement
+bridge used downstream, while coverage and full-flow remain separate.  The
+integrated checkpoint passes a 9,158-job build, 502 umbrella imports, a
+503-file trust audit, a 502-module/948-edge layer audit, 3,936 axiom-audited
+declarations, and 6,089 blueprint declarations.

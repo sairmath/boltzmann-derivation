@@ -841,3 +841,22 @@ Definition-5.7 C-atom/recollision count bound.  The integrated checkpoint
 passes a 9,157-job build, 501 umbrella imports, a 502-file trust audit, a
 501-module/945-edge layer audit, 3,932 axiom-audited declarations, and 6,085
 blueprint declarations.
+
+## Canonical source-built actual marginal Fubini
+
+`Proposition512Equation538PhysicalActualErrorSourceTailMarginalFubini.lean`
+adds no new premise for the canonical sector family constructed from the same
+ambient physical source.  It proves the placementwise source/sector integrand
+identity, derives the corresponding iterated marginal integral from genuine
+integrability, and obtains that integrability from the existing normalized
+tail reindexing boundary.  Consequently both the aligned residual and the
+original source-tail marginal bridge are constructed from existing data.
+
+This conclusion is intentionally specialized to
+`definition536Equation517PhysicalActualErrorSectorFamilyOfAmbientSource`.
+An arbitrary externally supplied sector family still needs an explicit
+source-coherence hypothesis.  No coverage, `FullFlow`, equation (5.6), orbit
+constancy, or new analytic summability assumption is introduced.  The
+integrated checkpoint passes a 9,158-job build, 502 umbrella imports, a
+503-file trust audit, a 502-module/948-edge layer audit, 3,936 axiom-audited
+declarations, and 6,089 blueprint declarations.

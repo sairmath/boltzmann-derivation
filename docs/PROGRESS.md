@@ -4610,3 +4610,30 @@ and thereby construct
   build, 501 umbrella imports, a 502-file trust audit, a 501-module/945-edge
   layer audit, 3,932 axiom-audited declarations, and 6,085 blueprint
   declarations.
+
+## 2026-08-10 - Canonical source-built actual marginal Fubini
+
+- Froze
+  `Proposition512Equation538PhysicalActualErrorSourceTailMarginalFubini.lean`
+  at SHA-256
+  `77a14467b9e09470fd201055c825093034c50ec207f20c42c48ec2b9305edcff`
+  with 1,308 lines and exactly four public declarations.  Arithmetic,
+  quotient, configuration, and evaluation transport helpers are private.
+- Proved the pointwise equality between the genuine normalized-placement
+  source integrand and the actual tail integrand of the canonical sector
+  family built from the same ambient source.  The proof preserves the exact
+  particle-count casts, strict retained quotient, physical operator, and
+  root/head/tail chart.
+- Applied physical non-root Fubini to obtain the placementwise marginal
+  integral.  The existing integrated normalized-tail reindexing boundary
+  already supplies every required source-term `Integrable` proof, so it now
+  constructs both the aligned residual and the original source-tail marginal
+  bridge with no new analytic premise.
+- Kept the scope exact: arbitrary external sector families still need explicit
+  coherence, and no coverage, `FullFlow`, equation (5.6), or orbit constancy
+  is inferred.
+- Registered the exact four public names in the umbrella, declaration
+  registry, and axiom audit.  The integrated checkpoint passes a 9,158-job
+  build, 502 umbrella imports, a 503-file trust audit, a 502-module/948-edge
+  layer audit, 3,936 axiom-audited declarations, and 6,089 blueprint
+  declarations.
