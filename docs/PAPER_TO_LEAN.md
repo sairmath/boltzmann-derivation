@@ -640,3 +640,14 @@ This checkpoint records exactly the five declarations displayed above.  The
 integrated verification has 9,157 build jobs, 501 umbrella imports, 502
 trust-audited Lean files, a 501-module/945-edge layer graph, 3,932
 axiom-audited declarations, and 6,085 blueprint declarations.
+
+## Current canonical actual marginal Fubini checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Equations (5.37)--(5.38), canonical source-built actual placement and non-root marginal | `Boltzmann.HardSphere.definition538PhysicalActualErrorPlacement_sourceIntegrand_eq_sourceCoherentSectorTailIntegrand`, `Boltzmann.HardSphere.definition538PhysicalActualErrorPlacement_sourceIntegral_eq_sourceCoherentSectorMarginal`, `Boltzmann.HardSphere.definition538PhysicalActualErrorAlignedSourceTailMarginalResidualBoundary_of_sourceCoherentReindexing`, `Boltzmann.HardSphere.definition538PhysicalActualErrorSourceTailMarginalBridgeBoundary_of_sourceCoherentReindexing` | `Proposition512Equation538PhysicalActualErrorSourceTailMarginalFubini.lean`, frozen at SHA-256 `77a14467b9e09470fd201055c825093034c50ec207f20c42c48ec2b9305edcff`, has 1,308 lines and exactly this 4-name API.  The physical isomorphism identifies the strict retained class and source operator, the fixed-root chart identifies the full configuration, and exact Fubini gives the placement marginal.  Existing normalized-tail reindexing supplies the genuine integrability premise, so the aligned residual and original bridge are constructed without a new field.  The endpoint is for the canonical sector family built from the same ambient source; arbitrary sector coherence, coverage, and `FullFlow` are not inferred |
+
+This checkpoint records exactly the four declarations displayed above.  The
+integrated verification has 9,158 build jobs, 502 umbrella imports, 503
+trust-audited Lean files, a 502-module/948-edge layer graph, 3,936
+axiom-audited declarations, and 6,089 blueprint declarations.
