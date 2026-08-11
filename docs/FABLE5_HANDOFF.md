@@ -1876,3 +1876,60 @@ equation (5.15), positivity, and the final Proposition 5.12 theorem.
 The final integrated checkpoint passes a 9,147-job build, 491 umbrella
 imports, a 492-file trust audit, a 491-module/931-edge layer audit, 3,895
 axiom-audited declarations, and 6,048 blueprint declarations.
+
+## 16. Rigidity, aligned transport, and finite-quotient reduction checkpoint
+
+Three frozen modules narrow the remaining internal boundary.
+
+- `Proposition512Equation537Definition511TailResidualFaithfulnessRigidity.lean`
+  is frozen at SHA-256
+  `46365d5a838e7955bc5562ee33be89f0aa61e9baad678292ef8bffcbedcdbdd8`,
+  142 lines, and exactly two public declarations:
+  `Definition537PhysicalErrorTailPlacementAnchor.RootFixedLineAutomorphismRigid`
+  and
+  `Definition537PhysicalErrorTailPlacementAnchor.faithful_iff_rootFixedLineAutomorphismRigid`.
+  The second declaration proves both directions of the exact equivalence.
+  `Faithful` is neither assumed stronger than necessary nor weakened to
+  setwise root preservation: every complete molecule-data automorphism which
+  fixes each root line pointwise must act trivially on every particle line.
+  Automorphism rigidity is not inhabited.
+- `Proposition512Equation538PhysicalActualErrorPermutationTransportProvenance.lean`
+  is frozen at SHA-256
+  `8a37292c06137bc66c4eb19537b7f6cb0332700ffaef5213eb44f0f4007deb1b`,
+  335 lines, and exactly six public declarations and projections:
+  `definition538PhysicalActualErrorNormalizedPermutationTransport`,
+  `definition538PhysicalActualErrorNormalizedPermutationTransport_relabeledPhysicalIso`,
+  `Definition538PhysicalActualErrorAlignedSourceTailMarginalResidualBoundary`,
+  its `faithful` and
+  `source_integral_eq_actualTailMarginal_integral` projections, and
+  `Definition538PhysicalActualErrorAlignedSourceTailMarginalResidualBoundary.toCanonicalResidualBoundary`.
+  The canonical anchor is proved normalized privately. Its Definition-5.11
+  equality with the chosen normalized representative supplies a molecule
+  isomorphism, and equality of complete physical label sets upgrades the
+  induced orbit transport to explicit physical isomorphisms for every
+  permutation. This route does not use the arbitrary cardinal equivalence.
+  The reduced residual retains only faithfulness and the exact dependent
+  full-tail-to-iterated-tail integral identity.
+- `Remark513Equation532UpperBoundedFiniteFibers.lean` is frozen at SHA-256
+  `4fe1b111279f92d7432b2fbe1396727d9de76e8f9b50d0917ad79d32e7649c80`,
+  104 lines, and exactly two public theorems:
+  `definition511FError_finite_of_bounded_particleCount_fibers` and
+  `definition511FErrorEquation532UpperSummable_of_bounded_particleCount_fibers`.
+  A uniform particle-count bound plus finite fixed-count fibers only for
+  counts at most that bound gives a finite total Definition-5.11 error
+  quotient. The existing finite-index theorem then supplies upper-class
+  summability without nonnegativity, a graded `tsum`, positive `epsilon`, or
+  the unrelated signed Definition-4.8 analytic series.
+
+The exact remaining obligations are: an inhabitant of root-fixed line
+automorphism rigidity; the placement-specific coordinate identification,
+measure preservation/Fubini step, operator compatibility, and integrability
+needed together for the dependent source-integral equality; and the
+Definition-5.7 proofs of the uniform count bound and finite normalized
+fixed-count quotient fibers. These modules do not construct coverage,
+`FullFlow`, equation (5.6), equation (5.15), positivity, or unconditional
+Proposition 5.12.
+
+The integrated checkpoint passes a 9,150-job build, 494 umbrella imports, a
+495-file trust audit, a 494-module/935-edge layer audit, 3,905 axiom-audited
+declarations, and 6,058 blueprint declarations.

@@ -4442,3 +4442,50 @@ and thereby construct
   9,147-job build, 491 umbrella imports, a 492-file trust audit, a
   491-module/931-edge layer audit, 3,895 axiom-audited declarations, and
   6,048 blueprint declarations.
+
+## 2026-08-10 - Residual rigidity, physical transport, and finite-index reduction
+
+- Froze
+  `Proposition512Equation537Definition511TailResidualFaithfulnessRigidity.lean`
+  at SHA-256
+  `46365d5a838e7955bc5562ee33be89f0aa61e9baad678292ef8bffcbedcdbdd8`
+  with 142 lines and exactly 2 public declarations:
+  `Definition537PhysicalErrorTailPlacementAnchor.RootFixedLineAutomorphismRigid`
+  and
+  `Definition537PhysicalErrorTailPlacementAnchor.faithful_iff_rootFixedLineAutomorphismRigid`.
+  The iff is exact in both directions: placement faithfulness is equivalent
+  to every complete molecule-data automorphism fixing every root line
+  pointwise acting trivially on every particle line. The result does not
+  demand identity on atoms, ports, or edges and does not construct a rigidity
+  inhabitant.
+- Froze
+  `Proposition512Equation538PhysicalActualErrorPermutationTransportProvenance.lean`
+  at SHA-256
+  `8a37292c06137bc66c4eb19537b7f6cb0332700ffaef5213eb44f0f4007deb1b`
+  with 335 lines and exactly 6 public declarations and projections: the
+  normalized permutation transport, the corresponding relabeled physical
+  isomorphism, the aligned residual structure and its two projections, and
+  `toCanonicalResidualBoundary`. Definition-5.11 equality supplies the
+  molecule isomorphism, while equality of the complete normalized physical
+  label sets supplies the termwise physical alignment. No arbitrary
+  cardinality equivalence is used. The reduced residual contains only
+  `Faithful` and the dependent source-integral-to-tail-marginal equality.
+- Froze `Remark513Equation532UpperBoundedFiniteFibers.lean` at SHA-256
+  `4fe1b111279f92d7432b2fbe1396727d9de76e8f9b50d0917ad79d32e7649c80`
+  with 104 lines and exactly 2 public theorems. A uniform intrinsic
+  particle-count bound and finite fixed-count fibers for counts up to that
+  bound yield a finite total Definition-5.11 error quotient and therefore
+  upper-class summability. The proof uses finite indexing rather than
+  nonnegativity, a possibly nonsummable fiber `tsum`, positive `epsilon`, or
+  the distinct signed Definition-4.8 analytic series.
+- Recorded the remaining obstructions without new assumptions. Root-fixed
+  line-automorphism rigidity is not inhabited. The aligned residual still
+  needs the placement-specific coordinate identification, measure/Fubini,
+  operator compatibility, and integrability composite. Definition 5.7 has
+  not yet been converted into the uniform particle-count bound or finite
+  normalized Definition-5.11 error-class fibers at each bounded count.
+- Registered the exact 10 new public names in the umbrella, declaration
+  registry, and axiom audit. The integrated checkpoint passes a 9,150-job
+  build, 494 umbrella imports, a 495-file trust audit, a 494-module/935-edge
+  layer audit, 3,905 axiom-audited declarations, and 6,058 blueprint
+  declarations.

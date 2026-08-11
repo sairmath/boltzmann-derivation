@@ -2030,3 +2030,57 @@ frontier is physical and analytic rather than representational: aligned
 marginal transport and its dependent integral equality, a summable graded
 upper envelope, paper-root support and `FullFlow` inhabitants, equation
 (5.6), regular termwise identification, positivity, and Proposition 5.12.
+
+## 11. Root-fixed rigidity, aligned transport, and bounded fibers
+
+`Proposition512Equation537Definition511TailResidualFaithfulnessRigidity.lean`
+is frozen at SHA-256
+`46365d5a838e7955bc5562ee33be89f0aa61e9baad678292ef8bffcbedcdbdd8`
+with 142 lines and exactly two public declarations. It changes no quotient or
+placement carrier. The predicate
+`Definition537PhysicalErrorTailPlacementAnchor.RootFixedLineAutomorphismRigid`
+quantifies over complete molecule-data automorphisms, assumes pointwise
+fixing of every root particle line, and concludes identity only on the full
+particle-line carrier. The theorem
+`Definition537PhysicalErrorTailPlacementAnchor.faithful_iff_rootFixedLineAutomorphismRigid`
+proves that this condition is exactly equivalent to residual placement
+faithfulness. It neither requires atom/port/edge rigidity nor obtains a
+rigidity witness from normalization.
+
+`Proposition512Equation538PhysicalActualErrorPermutationTransportProvenance.lean`
+is frozen at SHA-256
+`8a37292c06137bc66c4eb19537b7f6cb0332700ffaef5213eb44f0f4007deb1b`
+with 335 lines and exactly six public declarations and projections. The
+transport
+`definition538PhysicalActualErrorNormalizedPermutationTransport` is induced
+by a Definition-5.11 molecule isomorphism and equality of the complete
+normalized physical label sets. The companion
+`definition538PhysicalActualErrorNormalizedPermutationTransport_relabeledPhysicalIso`
+certifies physical label preservation for each transported relabeling. Thus
+the generally nonconstant Remark-5.13 orbit is aligned term by term; the
+construction is not the earlier arbitrary equivalence obtained from equal
+factorial cardinalities. The new aligned residual structure, its two
+projections, and `toCanonicalResidualBoundary` leave only `Faithful` and the
+dependent full-tail-to-iterated-tail integral identity as inputs.
+
+`Remark513Equation532UpperBoundedFiniteFibers.lean` is frozen at SHA-256
+`4fe1b111279f92d7432b2fbe1396727d9de76e8f9b50d0917ad79d32e7649c80`
+with 104 lines and exactly two public theorems. A quotient-level intrinsic
+particle-count bound and finite fixed-count fibers for every count up to that
+bound imply that the complete Definition-5.11 error quotient is finite. The
+equation-(5.32) upper family is then summable by finite indexing. This route
+does not alter the quotient, inspect a nonsummable fiber `tsum`, or identify
+the unsigned class family with the signed Definition-4.8 particle-tail
+series.
+
+The remaining molecule-facing obstructions are explicit. Root-fixed
+automorphism rigidity has no inhabitant. The aligned residual still needs the
+placement-specific coordinate chart, measure/Fubini, operator, and
+integrability composite proving its dependent integral identity. The
+Definition-5.7 component and cluster clauses have not yet been aggregated
+into the uniform particle-count bound or a finite enumeration of normalized
+Definition-5.11 error classes at each bounded count.
+
+The integrated checkpoint passes a 9,150-job build, 494 umbrella imports, a
+495-file trust audit, a 494-module/935-edge layer audit, 3,905 axiom-audited
+declarations, and 6,058 blueprint declarations.
