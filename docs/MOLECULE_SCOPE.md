@@ -3357,3 +3357,78 @@ axiom declarations, 6,175 blueprint declarations, English 15, and links 15
 files/10 local.  Gate 10 cleanliness passes, superseding the pre-staging
 pending note.  The concrete norm-majorant surface remains two public and
 four private declarations.
+
+## Current molecular scope: measurable slicing, majorant reduction, and actual normalization
+
+`Proposition512Equation539PhysicalRegularConcreteMajorantMeasurability.lean`
+is frozen at 168 lines and SHA-256
+`db27aee0ca2e8078533f00a55631362d3149f2b8ed1874f3553231f66cc89d6a`,
+with one import, one public theorem, and two private coordinate lemmas.  Its
+molecular content is only the measurable finite-coordinate chart and
+fixed-root assembly: genuine measurability of the literal full canonical
+signed Penrose output descends to almost-everywhere strong measurability of
+the selected non-root tail summand.  It neither supplies full-operator
+measurability nor pulls an ambient almost-everywhere statement through the
+lower-dimensional root slice.
+
+`Proposition512Equation539PhysicalRegularConcreteMajorantIntegralTsum.lean`
+is frozen at 86 lines and SHA-256
+`4142f125a764d40e67f2176af15a6ffc6d03251eb2e6658a56723e128d9b3fb7`,
+with two imports, one public theorem, and no private declarations.  Its scope
+is the exact implication from a supplied weighted-majorant infinite-`k`
+boundary, supplied target measurability, and exact `truncated_eq` to the
+signed tail's `Definition538IntegralTsumBoundary`.  It does not prove the
+majorant boundary, any unsigned-operator output `L1` property, chart `L1`
+transport, support coverage, or equation (5.39).
+
+`Proposition512Equation538PhysicalActualErrorOperatorConjugacyClassFirst.lean`
+is frozen at 153 lines and SHA-256
+`d2c2888c8b517e80810c0997e241f41874b5294ecaffb605c55d3c0e93627366`,
+with two imports, one public theorem, and no private declarations.  For every
+existing actual-error placement, the generated normalization transport has
+identity canonical permutation.  Retained-operator conjugacy, preceding-
+sector permutation invariance, and positive/signed compatibility therefore
+construct the full-tail normalization residual used by the existing
+class-first theorem.  This scope does not prove the operator conjugacy or the
+existence of a placement for an arbitrary admissible subset.
+
+Owner-local strict trust-zero, warnings-as-errors, and `autoImplicit = false`
+checks pass.  The three target builds pass at 8,847, 8,848, and 8,989 jobs in
+the order above; import-only audits use exactly `Classical.choice`,
+`Quot.sound`, and `propext`, with no private leak.  Forbidden-token and
+whitespace checks are clean.  These are frozen module gates rather than
+final integrated-project metrics.
+
+The remaining regular molecular boundary is threefold: construct the genuine
+weighted-majorant infinite-`k` boundary, prove measurability of the complete
+literal signed Penrose output, and establish off-realized-support
+target-to-source support inclusion.  The actual molecular boundary still
+contains support-based all-subset placement coverage, aggregate covariance,
+canonical joint measurability and norm-marginal integrability, and the
+retained-operator conjugacy seam.  The full physical presentation and final
+Proposition 5.12 closure remain beyond this checkpoint.
+
+The source order is unchanged.  Locked PDF page 35 gives Proposition 4.5(4)
+as an integral-preservation statement.  On pages 48--49, (5.37) is reordered
+to (5.38) and tail integration occurs before Proposition 4.5(4) and (1.11)
+are used toward (5.39).  The molecular layer claims neither pointwise flow
+removal nor orbit constancy.
+
+## Integrated molecular verification checkpoint
+
+The unstaged `scripts/verify.sh` run passes gates 1 through 9 with 9,205
+build jobs, 549 umbrella modules, 550 trust files, a 549-module/1,046-
+internal-edge import DAG, 4,025 permitted-only axiom declarations, and 6,178
+blueprint declarations.  The English check passes on 15 files, and the
+documentation-link check passes on 15 files and 10 local links.  Gate 10
+records the expected pre-staging generated/dependency diff; exact staged
+cleanliness remains pending.
+
+### Staged molecular verification closure
+
+On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  Metrics are unchanged: 9,205 build jobs, 549 umbrella
+modules, 550 trust files, a 549-module/1,046-internal-edge import DAG, 4,025
+permitted-only axiom declarations, 6,178 blueprint declarations, English 15,
+and links 15 files/10 local.  Gate 10 cleanliness passes and supersedes the
+pre-staging pending note above.

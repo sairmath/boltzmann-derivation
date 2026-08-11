@@ -5755,3 +5755,75 @@ and thereby construct
 - Gate 10 cleanliness passes and supersedes the pre-staging pending note.
   The corrected concrete norm-majorant surface remains two public and four
   private declarations.
+
+## 2026-08-11 - Concrete regular analytic reductions and actual operator provenance
+
+- Added
+  `Proposition512Equation539PhysicalRegularConcreteMajorantMeasurability.lean`,
+  frozen at 168 lines and SHA-256
+  `db27aee0ca2e8078533f00a55631362d3149f2b8ed1874f3553231f66cc89d6a`,
+  with one direct import, one public theorem, and two private coordinate
+  lemmas.  Genuine measurability of the literal canonical signed Penrose
+  output implies almost-everywhere strong measurability of the exact
+  fixed-root charted tail summand.  It does not establish that full-output
+  measurability, and full-volume almost-everywhere measurability cannot be
+  pulled back automatically to the lower-dimensional fixed-root slice.
+- Added
+  `Proposition512Equation539PhysicalRegularConcreteMajorantIntegralTsum.lean`,
+  frozen at 86 lines and SHA-256
+  `4142f125a764d40e67f2176af15a6ffc6d03251eb2e6658a56723e128d9b3fb7`,
+  with two direct imports, one public theorem, and no private declarations.
+  It uses a supplied genuine weighted-majorant infinite-`k` boundary,
+  supplied target measurability, exact `truncated_eq`, and the pointwise norm
+  estimate to construct the signed target
+  `Definition538IntegralTsumBoundary`.  It proves neither analytic input and
+  does not infer a sum of integrated norms from signed pointwise summability.
+- Added
+  `Proposition512Equation538PhysicalActualErrorOperatorConjugacyClassFirst.lean`,
+  frozen at 153 lines and SHA-256
+  `d2c2888c8b517e80810c0997e241f41874b5294ecaffb605c55d3c0e93627366`,
+  with two direct imports, one public theorem, and no private declarations.
+  It removes only the separately supplied full-tail normalization residual.
+  The generated transport has identity canonical permutation; per-placement
+  retained-operator conjugacy, previous-sector permutation invariance, and
+  positive/signed compatibility construct the residual used by the existing
+  class-first endpoint.  Operator conjugacy and covariance remain explicit.
+- Owner-local strict trust-zero, warnings-as-errors, and
+  `autoImplicit = false` checks pass without diagnostics.  Target builds pass
+  at 8,847, 8,848, and 8,989 jobs, respectively.  Import-only axiom audits
+  contain exactly `Classical.choice`, `Quot.sound`, and `propext`; public
+  prints have no private leaks, and forbidden-token and whitespace checks
+  pass.  These are module-owner gates, not final integrated-project metrics.
+- The regular frontier is now the weighted unsigned majorant's genuine
+  permutationwise infinite-`k` boundary, measurability of the complete
+  literal signed Penrose output, and off-realized-support target-to-source
+  support inclusion.  The actual frontier includes support-based placement
+  coverage for every admissible subset, aggregate covariance, canonical
+  joint measurability and norm-marginal integrability, and the retained-
+  operator conjugacy seam.  Proposition 5.12 remains open.
+- Locked PDF page 35 states Proposition 4.5(4) as integral preservation.
+  Pages 48--49 first reorder (5.37) into (5.38) and integrate the tail
+  variables; Proposition 4.5(4) and equation (1.11) are used only afterward
+  toward (5.39).  No pointwise complementary-flow removal or orbit constancy
+  is claimed.
+
+## 2026-08-11 - Integrated verification checkpoint for this increment
+
+- The unstaged `scripts/verify.sh` run passes gates 1 through 9 with 9,205
+  build jobs, 549 umbrella modules, 550 trust files, a 549-module/1,046-
+  internal-edge import DAG, 4,025 permitted-only axiom declarations, and
+  6,178 blueprint declarations.
+- The English check passes on 15 files, and the documentation-link check
+  passes on 15 files and 10 local links.
+- Gate 10 reports the expected generated/dependency diff before staging; the
+  exact staged cleanliness rerun remains pending.
+
+### Staged verification closure for this increment
+
+- On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+  with exit code 0.  Metrics are unchanged: 9,205 build jobs, 549 umbrella
+  modules, 550 trust files, a 549-module/1,046-internal-edge import DAG, 4,025
+  permitted-only axiom declarations, 6,178 blueprint declarations, English
+  15, and links 15 files/10 local.
+- Gate 10 cleanliness passes and supersedes the pre-staging pending note
+  above.
