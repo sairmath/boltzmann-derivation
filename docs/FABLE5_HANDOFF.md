@@ -1380,9 +1380,9 @@ must not replace the precise realized-range obligations.
 
 The repository has advanced beyond the metrics and equation-(5.38) frontier
 recorded in Sections 3 and 8.  The current verified checkpoint has a
-9,138-job umbrella build, 482 umbrella imports, 483 Lean files in the trust
-scan, 482 project modules and 911 internal import edges, 5,992 declarations
-in the blueprint index, and 3,839 declarations in the axiom audit.  The
+9,140-job umbrella build, 484 umbrella imports, 485 Lean files in the trust
+scan, 484 project modules and 915 internal import edges, 6,009 declarations
+in the blueprint index, and 3,856 declarations in the axiom audit.  The
 permitted axiom set is still exactly `Classical.choice`, `Quot.sound`, and
 `propext`; the umbrella also compiles with `--trust=0`.
 
@@ -1629,3 +1629,54 @@ equation-(5.6) identity.  The actual ambient-to-actual orbit equality is not
 derived by these modules.  None of these facts may be replaced by broad
 placement coverage, cancellation-based support inference, or constancy of
 the Remark-5.13 orbit.
+
+## 12. Paper-root support/full-flow and actual class-first checkpoint
+
+Two frozen modules make the next frontier exact without claiming its missing
+physical inhabitants. Their verification is included in the Section-9
+metrics.
+
+- `ExactPenrosePhysicalEquation517PaperRootSupportFullFlowFrontier.lean` is
+  frozen at SHA-256
+  `c2bb10fa9c6ed155ea9c2104c81b1a8f711cb3d9928ab08b7f02951dc52187c9`
+  with exactly five public declarations:
+  `definition538Equation517PhysicalActualErrorHasPaperRootRealizedSupport_iff_exists_equation525Source_retained_eq`,
+  `Definition510Equation517PhysicalPaperRootRealizedErrorComplementCoversBroad`,
+  `definition510Equation517PhysicalPaperRootRealizedErrorComplementCoversBroad_iff_all_mem_forwardRange`,
+  `definition510Equation517PhysicalPaperRootErrorMajorant_of_broadEquation56_and_localCoverage`,
+  and
+  `definition510Equation517PhysicalPaperRootErrorFullFlowBridge_of_broadEquation56_and_localCoverage`.
+  The first theorem gives the exact source-image criterion for realized
+  support, including literal retained-coordinate equality. The next two
+  identify fixed-retained complement coverage with membership of every broad
+  complement pair in the paper-root forward range. The final constructors
+  pull a supplied broad equation-(5.6) boundary back through this local
+  coverage to obtain the paper-root majorant and `FullFlow` bridge. The
+  module proves no coverage, global surjectivity, broad equation-(5.6)
+  inhabitant, or unconditional `FullFlow`.
+- `Proposition512Equation538PhysicalPaperRootActualErrorClassFirst.lean` is
+  frozen at SHA-256
+  `557a19b8b0a91187489ba1f9104a61fa06435a0db341d36fd3d3ba195b093772`
+  with exactly twelve public declarations and projections:
+  `Definition537PhysicalPaperRootActualErrorSupportConditionalSubsetCovarianceBoundary`,
+  its `subset_eq_normalized` field,
+  `Definition537PhysicalPaperRootActualErrorIntegralReindexingBoundary`,
+  its `index_countable`, `term_integrable`, and
+  `integral_norm_summable` fields,
+  `Definition538PhysicalPaperRootActualErrorClassFirstBoundary`,
+  its `integration`, `covariance`, and
+  `shifted_product_norm_summable` fields, and its
+  `fixedSourceSeries_summable` and `eq_classFirstShifted` theorems. The
+  fixed-tail boundary is actual-only and has three fields. Subset covariance
+  has one field, is required only under physical support, and extends across
+  unsupported classes because their genuine placement fibers are empty. The
+  class-first boundary has three fields and its shifted product norm is the
+  sole global analytic input. It derives actual fixed-source summability and
+  the literal shift `n = (|M|_p - s) + k`.
+
+The second module intentionally has no regular branch, broad covariance
+premise, realized-support family, `FullFlow`, equation-(5.6) input, post-`L1`
+orbit, or unsigned-upper term. The first module shows exactly how local
+coverage and a broad equation-(5.6) boundary would supply the paper-root
+full-flow data, but constructs neither premise. These boundaries must remain
+visible while the actual ambient-to-orbit equality is pursued.
