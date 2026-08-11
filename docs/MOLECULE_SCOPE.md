@@ -2997,3 +2997,44 @@ imports, a 536-file trust audit, a 535-module/1,020-internal-edge layer audit,
 4,004 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
 and `propext`, 6,157 blueprint declarations, the English check on 15 files,
 and the documentation-link check on 15 files and 10 local links.
+
+## Exact actual-error normalization provenance scope
+
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorNormalizationResidualProvenance.lean`
+is frozen at 937 lines and 47,274 bytes with SHA-256
+`e626dda3b9d5e9584e906fb1390a8c83298e53c2d9921931237eafb5a11f1c51`.
+It uses two direct imports and exposes three declarations while keeping its
+twenty mechanical helpers private:
+`Boltzmann.HardSphere.definition538PhysicalActualErrorCanonicalNormalizationTransport`,
+`Boltzmann.HardSphere.Definition538PhysicalActualErrorRetainedOperatorNormalizationConjugacyBoundary`,
+and
+`Boltzmann.HardSphere.Definition538PhysicalActualErrorRetainedOperatorNormalizationConjugacyBoundary.toFullTailNormalizationResidualBoundary`.
+
+The molecular content is an exact source-to-canonical Definition-3.3
+isomorphism.  Its nonroot-line correspondence induces an equivalence between
+the literal physical tail subtypes, and `Equiv.extendSubtype` generates the
+ambient permutation.  This is not a cardinal-equivalence surrogate.  The
+canonical nonroot permutation is definitionally the identity, and the
+public dependent transport carries `PLift` proofs of both the literal subset
+image and the pointwise physical tail-label equation.
+
+After this construction, the molecular/operator frontier has one field:
+retained actual-error operator conjugacy along the generated transport.  It
+does not quantify over an arbitrary ambient permutation and does not accept
+the other physical alignment fields as independent assumptions.  Given this
+field, explicit sector invariance and positive/signed compatibility derive
+the preceding signed-density pullback and hence the committed FullTail
+normalization residual.
+
+This scope does not prove the operator conjugacy from an aggregate identity
+or cancellation.  It also does not prove canonical joint measurability, the
+nonnegative norm marginal, downstream class-first covariance or infinite-`k`
+estimates, the integrated regular `FullFlow`/retained-lift bridge, or
+Proposition 5.12.  The production module supersedes the earlier ignored
+`tmp/ActualNormalizationResidualConstructionScratch.lean`.
+
+The final integrated checkpoint passes a 9,192-job build, 536 umbrella
+imports, a 537-file trust audit, a 536-module/1,022-internal-edge layer audit,
+4,007 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 6,160 blueprint declarations, the English check on 15 files,
+and the documentation-link check on 15 files and 10 local links.

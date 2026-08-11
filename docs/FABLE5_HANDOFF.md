@@ -2914,3 +2914,48 @@ imports, a 536-file trust audit, a 535-module/1,020-internal-edge layer audit,
 4,004 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
 and `propext`, 6,157 blueprint declarations, the English check on 15 files,
 and the documentation-link check on 15 files and 10 local links.
+
+## Production handoff for actual-error normalization provenance
+
+Use
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorNormalizationResidualProvenance.lean`,
+frozen at 937 lines, 47,274 bytes, and SHA-256
+`e626dda3b9d5e9584e906fb1390a8c83298e53c2d9921931237eafb5a11f1c51`.
+The module has two direct imports, three public declarations, and twenty
+private helpers.  Its public entry points are
+`Boltzmann.HardSphere.definition538PhysicalActualErrorCanonicalNormalizationTransport`,
+`Boltzmann.HardSphere.Definition538PhysicalActualErrorRetainedOperatorNormalizationConjugacyBoundary`,
+and its method
+`Boltzmann.HardSphere.Definition538PhysicalActualErrorRetainedOperatorNormalizationConjugacyBoundary.toFullTailNormalizationResidualBoundary`.
+
+For each honest placement, the transport constructs the exact
+Definition-3.3 isomorphism to the canonical anchor, converts its physical
+nonroot-label correspondence into a subtype equivalence, and extends that
+equivalence to the complete tail carrier with `Equiv.extendSubtype`.  The
+canonical permutation is definitionally `1`.  Read the `PLift` component as
+the exact subset-map equality together with the pointwise physical
+tail-label law; do not replace it by a cardinality statement.
+
+Supply only the generated-transport retained-operator conjugacy through
+`Definition538PhysicalActualErrorRetainedOperatorNormalizationConjugacyBoundary`.
+Do not strengthen this to `forall sigma`, and do not reintroduce separately
+supplied subset, placement-isomorphism, label, or covariance fields.  Then
+pass the still-explicit sector permutation invariance and positive/signed
+compatibility to `toFullTailNormalizationResidualBoundary`; it derives the
+previous signed-density pullback and returns the already committed FullTail
+normalization residual.
+
+The operator conjugacy remains a physical premise and is not recovered from
+an aggregate source identity or cancellation.  Canonical joint
+measurability and norm-marginal integrability remain inputs to the downstream
+joint-`L1` route, while downstream class-first covariance, infinite-`k`
+control, the integrated regular `FullFlow` and retained-lift comparison, and
+Proposition 5.12 remain conditional.  The ignored
+`tmp/ActualNormalizationResidualConstructionScratch.lean` is now superseded;
+new work should use the production APIs above.
+
+The final integrated checkpoint passes a 9,192-job build, 536 umbrella
+imports, a 537-file trust audit, a 536-module/1,022-internal-edge layer audit,
+4,007 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 6,160 blueprint declarations, the English check on 15 files,
+and the documentation-link check on 15 files and 10 local links.
