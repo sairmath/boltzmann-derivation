@@ -3549,3 +3549,51 @@ declarations, 6,183 blueprint declarations, English 15, and links 15
 files/10 local.  Gate 9 explicitly skips because `Examples` is absent, and
 gate 10 is clean.  This closure supersedes the pending staged-cleanliness
 note above.
+
+## First-layer actual-error molecular scope and open seams
+
+The 110-line, 5,121-byte
+`Proposition512Equation538PhysicalActualErrorFirstLayerClassFirst.lean`,
+SHA-256
+`be3961bd1b0a1dc1aa48aef3ad4530d9a55f4704dcc8f2246a0ea0421dc843e9`,
+has one direct import, one public theorem, and no private declaration.  Its
+molecular specialization is exactly the first positive layer, expressed by
+`i.1 = 0` (`i.val = 0`).  The initial density supplies previous-sector
+permutation invariance there.  The theorem does not enlarge molecular
+covariance: identity-canonical full-tail `L1`, retained-operator
+normalization conjugacy, and positive/signed compatibility remain explicit.
+
+The analytic carrier gap is frozen in the ignored 123-line
+`tmp/PhysicalActualErrorIdentityCanonicalFullTailL1Audit.lean`, SHA-256
+`371e4d3820b0cd2b69f1290756f0cc0b6424e17a65dbab506db981e01fd10a58`.
+The assembly supplies integrability only after fixing the complete nonroot
+head.  Its signed marginal integral cannot be promoted to the integral of
+the pointwise norm, and the algebraic retained operators carry no joint
+product-space measurability field.
+
+The operator carrier gap remains the ignored 156-line
+`tmp/ActualRetainedOperatorComplementFiberCovarianceScratch.lean`, SHA-256
+`ec7793b3346b07b0ae7465d082f1ba55b2f123c2c1f37784b61c78b234a9f609`.
+It requires an honest equivalence of discarded-complement fibers and
+conjugacy of each associated strict physical error-pair operator.  These data
+close the retained operator by exact `tsum` reindexing, but molecule/source
+naturality currently constructs neither one.
+
+Strict owner validation, the 8,993/8,993 target build, permitted axioms only
+(`Classical.choice`, `Quot.sound`, and `propext`), and an independent audit
+pass.  Molecular arguments must retain the pages-48--49 order: exact tail
+transport and genuine integration, then Proposition 4.5(4) at integrated
+`L1` level, then equation (1.11).  No pointwise flow removal or aggregate
+cancellation lies in the proved scope, and no final integrated metrics are
+recorded.
+
+### Exact staged-index molecular closure
+
+The exact nine-path staged index passes `scripts/verify.sh` 10/10 with exit
+code 0.  The integrated result contains 9,209 build jobs, 553 umbrella
+modules, 554 trust files, a 553-module/1,052-internal-edge DAG, 4,031 audited
+declarations whose only axioms are `Classical.choice`, `Quot.sound`, and
+`propext`, and 6,184 blueprint declarations.  English passes on 15 files and
+links pass on 15 files/10 local links.  Gate 9 explicitly skips the absent
+`Examples` tree, while gate 10 is clean.  This is the final molecular closure
+for the exact staged index.

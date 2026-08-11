@@ -5945,3 +5945,55 @@ and thereby construct
   15, and links 15 files/10 local.
 - Gate 9 explicitly skips because `Examples` is absent, and gate 10 is clean.
   This closure supersedes the pending staged-cleanliness note above.
+
+## 2026-08-11 - First-layer class-first specialization and residual audits
+
+- Added
+  `Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorFirstLayerClassFirst.lean`,
+  frozen at 110 lines and 5,121 bytes, SHA-256
+  `be3961bd1b0a1dc1aa48aef3ad4530d9a55f4704dcc8f2246a0ea0421dc843e9`.
+  It has one direct import, one public theorem, and no private declaration.
+- The theorem uses `i.1 = 0` (`i.val = 0`) and
+  `Definition533PreviousTruncatedSectorPermutationInvariant.of_firstLayer`
+  to discharge only the preceding-sector permutation-invariance premise.
+  Identity-canonical full-tail `L1`, retained-operator normalization
+  conjugacy, and positive/signed compatibility remain explicit; assembly and
+  the exact class-first conclusion are unchanged.
+- Owner-local strict validation, the 8,993/8,993 target build, the
+  permitted-axiom audit restricted to `Classical.choice`, `Quot.sound`, and
+  `propext`, and an independent semantic audit pass.
+- The ignored 123-line
+  `tmp/PhysicalActualErrorIdentityCanonicalFullTailL1Audit.lean`, SHA-256
+  `371e4d3820b0cd2b69f1290756f0cc0b6424e17a65dbab506db981e01fd10a58`,
+  records the remaining analytic obstruction.  The paper-root assembly gives
+  every fixed-head tail slice `Integrable`, while its signed marginal
+  boundary controls the head integral of the norm of the tail integral.  It
+  supplies neither joint product-space `AEStronglyMeasurable` nor the head
+  `L1` bound for the integral of the pointwise norm required for full-tail
+  integrability.
+- The independent ignored 156-line
+  `tmp/ActualRetainedOperatorComplementFiberCovarianceScratch.lean`, SHA-256
+  `ec7793b3346b07b0ae7465d082f1ba55b2f123c2c1f37784b61c78b234a9f609`,
+  keeps the operator seam exact: an equivalence of the genuine discarded-
+  complement fibers and conjugacy of their strict physical error-pair
+  operators suffice by exact `tsum` reindexing, but existing source
+  naturality constructs neither datum.
+- The locked pages-48--49 order remains mandatory: exact tail reordering and
+  genuine integration precede Proposition 4.5(4), which removes the
+  complementary flow only at the integrated `L1` level; equation (1.11) is
+  used only afterward for the factorial tail series.  No pointwise flow
+  removal, signed cancellation, or orbit constancy is introduced.  These are
+  checkpoint gates, not final integrated metrics.
+
+### Exact staged-index verification closure
+
+- On the exact nine-path staged index, `scripts/verify.sh` passes all ten
+  gates with exit code 0.
+- The final integrated counts are 9,209 build jobs, 553 umbrella modules,
+  554 trust-audited files, a 553-module/1,052-internal-edge import DAG, 4,031
+  audited declarations depending only on `Classical.choice`, `Quot.sound`,
+  and `propext`, and 6,184 blueprint declarations.
+- The English check passes on 15 files and the documentation-link check
+  passes on 15 files and 10 local links.  Gate 9 explicitly skips because
+  `Examples` is absent, and gate 10 is clean.  This is the authoritative
+  integrated closure for the exact staged index.
