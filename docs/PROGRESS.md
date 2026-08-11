@@ -4390,3 +4390,55 @@ and thereby construct
   regular termwise identification, coverage, `FullFlow`, supported
   equation-(5.6), positivity, and Proposition 5.12 obligations remain
   visible.
+
+## 2026-08-10 - Canonical marginal and graded-summability provenance
+
+- Froze
+  `Proposition512Equation538PhysicalActualErrorSourceTailMarginalProvenance.lean`
+  at SHA-256
+  `5faff2768a1ac449882d2307e19957fb4ce1c7a02323aeb3c3a871b56c56c0c3`
+  with 339 lines and exactly 8 public declarations and projections: the
+  normalized placement, normalized anchor, permutation-cardinality
+  equivalence, three-field canonical residual boundary and its three
+  projections, and `toBoundary`. Physical support constructs the placement
+  and anchor mechanically. The generic cardinal equivalence is deliberately
+  absent from the constructor because it does not encode physical alignment.
+  The residual still requires `Faithful`, the aligned permutation transport,
+  and the dependent source-integral-to-actual-tail-marginal identity indexed
+  by that transport.
+- Froze
+  `Proposition512Equation539PhysicalActualErrorPaperRootSummabilityProvenance.lean`
+  at SHA-256
+  `99d22810a621cbc3623b4ca16282e7d22cb6e0a022a38cecb2b47db14dcf5df3`
+  with 192 lines and exactly 2 public declarations. At the same `z`, direct
+  Definition-5.11 upper-class summability yields the complete unsigned orbit
+  through equation (5.34), and the assembly's actual-to-upper domination
+  yields summability of the exact paper-root actual orbit. The smart
+  constructor combines this with marginal provenance, so callers no longer
+  pass flattened actual-orbit summability separately. Upper naturality,
+  density invariance, upper integrability and class summability, the marginal
+  physical boundary, actual class-first data, and all assembly inhabitants
+  remain explicit. The proof is independent of the final source-to-orbit
+  equality.
+- Froze `Remark513Equation532UpperParticleCountGradedEnvelope.lean` at
+  SHA-256
+  `a7fb35be6a42380e9962490d1e349d1d6fab6a63ac082ec3f0cd4ee5b63a343a`
+  with 180 lines and exactly 2 public theorems. The first gives the exact
+  nonnegative sigma-fiber summability equivalence under intrinsic
+  particle-line count. The second uses uniform bounds on every finite subsum
+  in each count fiber to construct genuine fiber summability and bound its
+  genuine `tsum`, then closes the count series with a summable envelope. No
+  `Countable` or `Finite` quotient/fiber instance is assumed; the empty
+  finite sum already implies envelope nonnegativity.
+- Recorded the remaining analytic obstruction exactly. This module constructs
+  no graded envelope, and the existing signed grand-canonical analytic
+  particle-tail `n`-series has no proved reindexing or termwise comparison to
+  the unsigned Definition-5.11 count fibers. The marginal aligned transport
+  and dependent integral equality, paper-root assembly, regular termwise
+  identification, coverage, `FullFlow`, supported equation (5.6), positivity,
+  equation (5.15), and Proposition 5.12 remain explicit obligations.
+- Registered the exact 12 new public names in the umbrella, declaration
+  registry, and axiom audit. The final integrated checkpoint passes a
+  9,147-job build, 491 umbrella imports, a 492-file trust audit, a
+  491-module/931-edge layer audit, 3,895 axiom-audited declarations, and
+  6,048 blueprint declarations.

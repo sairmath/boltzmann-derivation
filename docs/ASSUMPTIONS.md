@@ -622,3 +622,57 @@ field to remain visible.
 None of these reductions introduces an external assumption or discharges the
 remaining envelope, physical-identification, `FullFlow`, equation-(5.6),
 coverage, positivity, or final Proposition 5.12 obligations.
+
+## 17. Canonical marginal and graded-summability provenance checkpoint
+
+The frozen
+`Proposition512Equation538PhysicalActualErrorSourceTailMarginalProvenance.lean`
+has SHA-256
+`5faff2768a1ac449882d2307e19957fb4ce1c7a02323aeb3c3a871b56c56c0c3`,
+339 lines, and exactly eight public declarations and projections. Physical
+support mechanically constructs the chosen normalized retained placement and
+its canonical anchor. A separate finite-cardinality equivalence compares the
+anchor and chosen Remark-5.13 permutation carriers, but the sufficient
+constructor deliberately does not use that generic equivalence: cardinality
+does not determine physical alignment for a generally nonconstant orbit. The
+three-field residual therefore retains `Faithful`, the aligned permutation
+transport, and the dependent full-tail-to-tail-marginal integral equality;
+its final constructor only fills the already existing four-field boundary at
+the canonical anchor.
+
+The frozen
+`Proposition512Equation539PhysicalActualErrorPaperRootSummabilityProvenance.lean`
+has SHA-256
+`99d22810a621cbc3623b4ca16282e7d22cb6e0a022a38cecb2b47db14dcf5df3`,
+192 lines, and exactly two public declarations. At the same root
+configuration `z`, direct Definition-5.11 upper-class summability is first
+sent through equation (5.34) to the complete unsigned upper orbit; the
+paper-root post-`L1` assembly's actual-to-upper domination then proves
+summability of the exact actual orbit. The smart constructor uses this proof
+to remove a separate flattened-actual-summability argument from callers while
+preserving the existing bridge type. Upper naturality, density invariance,
+upper integrability and upper-class summability, the source-tail-marginal
+boundary, and the complete paper-root assembly remain explicit inputs. The
+proof does not use the source-to-orbit equality that the bridge constructs.
+
+The frozen `Remark513Equation532UpperParticleCountGradedEnvelope.lean` has
+SHA-256
+`a7fb35be6a42380e9962490d1e349d1d6fab6a63ac082ec3f0cd4ee5b63a343a`,
+180 lines, and exactly two public theorems. It gives the exact nonnegative
+sigma-fiber criterion obtained by grading the complete Definition-5.11 error
+quotient by particle-line count. Its sufficient envelope theorem assumes a
+bound for every finite subsum in each fiber; this constructs genuine fiber
+summability and bounds the genuine fiber `tsum` even without `Countable` or
+`Finite` instances. The empty finite subsum already forces the envelope to be
+nonnegative, so no additional sign premise is needed. No envelope inhabitant
+or bridge from the distinct signed grand-canonical analytic `n`-series is
+constructed.
+
+These modules add no external assumption. The final integrated checkpoint
+passes a 9,147-job build, 491 umbrella imports, a 492-file trust audit, a
+491-module/931-edge layer audit, 3,895 axiom-audited declarations, and 6,048
+blueprint declarations. The aligned marginal transport and dependent
+integral equality, an actual upper-class envelope, the paper-root assembly
+inhabitants, regular termwise identification, coverage, `FullFlow`, the
+supported equation-(5.6) identity, positivity, and Proposition 5.12 remain
+open internal obligations.
