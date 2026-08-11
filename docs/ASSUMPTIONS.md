@@ -915,3 +915,18 @@ has been added to the assumptions.
 The integrated checkpoint passes a 9,161-job build, 505 umbrella imports, a
 506-file trust audit, a 505-module/953-edge layer audit, 3,956 axiom-audited
 declarations, and 6,109 blueprint declarations.
+
+## Fixed-count raw-count reduction
+
+`Remark513Equation532FixedCountRawCountReduction.lean` adds no hidden count
+assumption.  At fixed particle count `p`, the Definition-5.7 exact-cluster
+forest bounds overlap atoms by `p`; atom partition, atomic valence, edge
+incidence, and injective initial-link endpoints then derive all five raw
+count bounds from one supplied uniform collision-atom bound `B`.  The final
+fixed-count quotient-finiteness theorem still assumes that one bound
+uniformly over normalized exact representatives.  It does not construct the
+bound or use the uninhabited C-atom/recollision incidence criterion.
+
+The integrated checkpoint passes a 9,162-job build, 506 umbrella imports, a
+507-file trust audit, a 506-module/954-edge layer audit, 3,958 axiom-audited
+declarations, and 6,111 blueprint declarations.

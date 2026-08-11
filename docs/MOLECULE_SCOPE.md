@@ -2279,3 +2279,23 @@ fixed-count quotient finiteness is claimed.
 The integrated checkpoint passes a 9,161-job build, 505 umbrella imports, a
 506-file trust audit, a 505-module/953-edge layer audit, 3,956 axiom-audited
 declarations, and 6,109 blueprint declarations.
+
+## Fixed-count raw-carrier bounds from collision atoms
+
+`Remark513Equation532FixedCountRawCountReduction.lean` changes no molecule
+carrier.  It derives every raw carrier count except collision atoms from the
+existing exact molecule structure at fixed particle count: the forest
+controls O-atoms, C/O atoms partition the atom carrier, every atom has four
+ports, every edge injects into a port or a port-free line end, and every
+initial link injects into an unordered pair of bottom ends.  Combined with
+the normalized finite code, a single uniform collision-atom bound now
+implies fixed-count Definition-5.11 quotient finiteness.
+
+The collision-atom bound remains explicit and uninhabited.  This module does
+not alter cluster ownership, line orientation, link identity, or the
+recollision normalization, and it does not consume the separate
+bottom-branch equivalence criterion.
+
+The integrated checkpoint passes a 9,162-job build, 506 umbrella imports, a
+507-file trust audit, a 506-module/954-edge layer audit, 3,958 axiom-audited
+declarations, and 6,111 blueprint declarations.

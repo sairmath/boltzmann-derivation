@@ -4700,3 +4700,23 @@ and thereby construct
   build, 505 umbrella imports, a 506-file trust audit, a 505-module/953-edge
   layer audit, 3,956 axiom-audited declarations, and 6,109 blueprint
   declarations.
+
+## 2026-08-10 - Fixed-count raw-count reduction
+
+- Froze `Remark513Equation532FixedCountRawCountReduction.lean` at SHA-256
+  `21234fbe21c708dbab39be71d205e4e14b1c6e885b6cf16b8b83ca9d1dbc39d9`
+  with 270 lines and exactly two public theorems; all ten combinatorial and
+  injection helpers are private.
+- Proved that, at fixed particle count `p`, the exact-cluster forest and one
+  collision-atom bound `B` imply the simultaneous raw bounds
+  `atom <= B+p`, `edge <= 4*(B+p)+p`, `port <= 4*(B+p)`, `line <= p`, and
+  `link <= choose (p+1) 2`.
+- Fed those bounds into the committed normalized finite code to prove the
+  Definition-5.11 fixed-count quotient fiber finite from one uniform
+  collision-atom bound.  The bound remains an explicit premise; no local
+  C-atom/recollision criterion is imported or claimed as proved.
+- Registered the exact two public names in the umbrella, declaration
+  registry, and axiom audit.  The integrated checkpoint passes a 9,162-job
+  build, 506 umbrella imports, a 507-file trust audit, a 506-module/954-edge
+  layer audit, 3,958 axiom-audited declarations, and 6,111 blueprint
+  declarations.
