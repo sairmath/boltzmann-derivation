@@ -1754,3 +1754,82 @@ imports, a 538-file trust audit, a 537-module/1,024-internal-edge layer audit,
 4,009 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
 and `propext`, 6,162 blueprint declarations, the English check on 15 files,
 and the documentation-link check on 15 files and 10 local links.
+## Paper-ordered integrated FullFlow/L1 constructor checkpoint
+
+The current source checkpoint adds three frozen modules.  The 349-line
+`Boltzmann/HardSphere/Proposition512Equation539PhysicalPaperRootRegularIntegratedFlowDecomposition.lean`
+has SHA-256
+`668f585d4dd21c296a4b427fdc08ac8b796df60f24e173cce6a85232e132264f`,
+one direct import, one public structure, one public theorem, and one private
+helper.  The 612-line
+`Boltzmann/HardSphere/Proposition512Equation539PhysicalPaperRootRegularIntegratedFullFlowL1Constructor.lean`
+has SHA-256
+`47e4efad7b1888a758054a76bb78812929293374ab29930fa26acb9ed40352be`,
+three direct imports, one public structure, one public theorem, and two
+private helpers.  The 120-line
+`Boltzmann/HardSphere/ExactPenroseEquation529PhysicalFrozenComplementPresentation.lean`
+has SHA-256
+`d28f64c90d66f136c88a4871ea073faed4e0fc8176ddc84e19df15fbb37d3322`,
+one direct import, one public theorem, and no private declaration.
+
+The decomposition freezes the paper order as two exact residuals.  Residual
+(A), `sourceIntegral_eq_iteratedChartedComplementFlow`, reaches the iterated
+normalized charted Penrose expression while retaining the complementary
+flow.  Residual (B), `complementFlowTailIntegral_eq_unflowed`, removes that
+flow only after integrating the tail and is quantified over every retained
+configuration.  The constructor proves (A) before (B), and the decomposition
+theorem then invokes the concrete equation-(5.29) integral commutation in
+both directions.  No pointwise flow-removal premise is introduced.
+
+`Definition539PhysicalPaperRootRegularIntegratedFullFlowL1ConstructorBoundary`
+has exactly fourteen fields: `truncated_eq`, `supportInjective`, `fullFlow`,
+`ambient`, `fullTailChart`, `fullTailChart_measurePreserving`,
+`source_coordinate`, `retainedLift`, `tailChart`,
+`tailChart_measurePreserving`, `retainedChart`, `merge_eq_ambient`,
+`slice_integrable`, and `density_coherence`.  These fields retain the exact
+FullFlow, product-Fubini, coordinate, fixed-retained L1, and concrete Penrose
+provenance assumptions; the constructor does not claim to derive their
+physical or analytic content from aggregate cancellation.
+
+The frozen-complement theorem
+`Definition510Equation529RetainedBoundary.toBoundedCarrierExactPresentationAt_artificialPenroseOperator_eq_ambient_frozenComplement`
+is quantified over an arbitrary retained boundary, its allowed-prime
+locality witness, an arbitrary ambient input `f`, and an arbitrary ambient
+configuration `z0`.  It evaluates the bounded retained presentation on
+`f` restricted to the fiber with complement
+`restrictComplement particleSet z0`, at the normalized chart of
+`restrict particleSet z0`, and proves equality in the direction local
+presentation equals ambient retained-boundary artificial Penrose operator
+at `z0`.  It is not an equality with a class-first block or with the global
+carrier-exact presentation.
+
+Two exact seams therefore remain.  (a) One must identify the quotient-level
+`classFirst.penroseBlock` with the chosen retained boundary's ambient
+artificial Penrose operator for arbitrary input and ambient point.  (b) One
+must identify that boundary's bounded presentation with
+`CarrierExactFactorizedRealization.toPresentation` at the target molecule
+and normalized chart, including the carrier/molecule, transport, truncated
+multiplier, allowed-prime multiplier, and ambient-merge coordinate laws.
+Equation (5.15) only transports an already identified operator family and
+does not supply either seam.
+
+The current conclusions remain fixed-`k` and supported-placement results.
+Off-support regular control, interchange of the Penrose operation with the
+relevant infinite `tsum`, infinite-`k` summability and estimates, and the
+full conclusion of Proposition 5.12 remain conditional.
+
+## Final integrated verification checkpoint
+
+The final integrated checkpoint passes a 9,196-job build, 540 umbrella
+imports, a 541-file trust audit, a 540-module/1,028-internal-edge layer audit,
+4,014 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 6,167 blueprint declarations, the English check on 15 files,
+and the documentation-link check on 15 files and 10 local links.
+
+The unstaged verification run passed gates 1 through 9.  Gate 10 failed only
+because the expected generated umbrella and blueprint changes were not yet
+staged; this is a staging-state failure, not a failure of the preceding
+build or audits.  The final staged verification remains to be run.
+
+The subsequent staged verification passed all ten gates with the same
+integrated metrics above.

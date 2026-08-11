@@ -1041,3 +1041,61 @@ imports, a 538-file trust audit, a 537-module/1,024-internal-edge layer audit,
 4,009 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
 and `propext`, 6,162 blueprint declarations, the English check on 15 files,
 and the documentation-link check on 15 files and 10 local links.
+## Current paper-ordered FullFlow/L1 construction checkpoint
+
+| Paper item | Lean declaration | Exact status |
+|---|---|---|
+| Equations (5.6), (5.38)--(5.39), decomposition before and after fixed-retained L1 | `Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularIntegratedFlowDecompositionBoundary`, `Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularIntegratedFlowDecompositionBoundary.toIntegratedSupportedPlacementBoundary` | `Proposition512Equation539PhysicalPaperRootRegularIntegratedFlowDecomposition.lean` is frozen at 349 lines and SHA-256 `668f585d4dd21c296a4b427fdc08ac8b796df60f24e173cce6a85232e132264f`; it has one direct import, one public structure, one public theorem, and one private helper |
+| Proposition 4.5(4), equations (5.6), (5.29), and (5.38)--(5.39), concrete construction of the integrated seam | `Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularIntegratedFullFlowL1ConstructorBoundary`, `Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularIntegratedFullFlowL1ConstructorBoundary.toIntegratedSupportedPlacementBoundary` | `Proposition512Equation539PhysicalPaperRootRegularIntegratedFullFlowL1Constructor.lean` is frozen at 612 lines and SHA-256 `47e4efad7b1888a758054a76bb78812929293374ab29930fa26acb9ed40352be`; it has three direct imports, one public structure, one public theorem, and two private helpers |
+| Equation (5.29), arbitrary frozen complementary fiber | `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.toBoundedCarrierExactPresentationAt_artificialPenroseOperator_eq_ambient_frozenComplement` | `ExactPenroseEquation529PhysicalFrozenComplementPresentation.lean` is frozen at 120 lines and SHA-256 `d28f64c90d66f136c88a4871ea073faed4e0fc8176ddc84e19df15fbb37d3322`; it has one direct import, one public theorem, and no private declaration.  For arbitrary ambient `f` and `z0`, the local bounded presentation on the fiber with the complement of `z0`, at the retained chart of `z0`, equals the ambient retained-boundary operator at `z0` |
+
+The decomposition preserves the paper order.  Residual (A),
+`sourceIntegral_eq_iteratedChartedComplementFlow`, is the exact source
+integral expressed as an iterated charted Penrose integral before the
+complementary flow is removed.  Residual (B),
+`complementFlowTailIntegral_eq_unflowed`, applies fixed-retained L1 at the
+tail-integral level for every retained configuration.  The conversion to
+the supported-placement boundary commutes the concrete equation-(5.29)
+operator with the tail integral before and after (B).  It assumes no
+pointwise complementary-flow identity.
+
+The FullFlow/L1 constructor records exactly fourteen fields:
+`truncated_eq`, `supportInjective`, `fullFlow`, `ambient`, `fullTailChart`,
+`fullTailChart_measurePreserving`, `source_coordinate`, `retainedLift`,
+`tailChart`, `tailChart_measurePreserving`, `retainedChart`,
+`merge_eq_ambient`, `slice_integrable`, and `density_coherence`.  Product
+Fubini comes from the existing class-first source integrability and the
+literal measure-preserving full-tail chart.  Proposition 4.5(4) is applied
+only after the selected-tail chart, merge square, and slice integrability
+have been supplied.
+
+The arbitrary-frozen-complement theorem has the direction local bounded
+presentation equals ambient retained-boundary artificial Penrose operator.
+It does not close `retainedLift`.  Remaining seam (a) is the exact
+arbitrary-input, arbitrary-point equality between
+`classFirst.penroseBlock` and that ambient retained-boundary operator.
+Remaining seam (b) is the exact carrier, molecule, transport, two-multiplier,
+normalized-chart, and ambient-merge identification between the local
+bounded presentation and the target component of the global
+`CarrierExactFactorizedRealization.toPresentation`.  Equation (5.15)
+transports one already fixed family and cannot derive either equality.
+
+The current endpoint is still one supported regular placement at fixed
+`k`.  Off-support control, Penrose/infinite-`tsum` interchange, infinite-`k`
+summability and estimates, and Proposition 5.12 remain conditional.
+
+## Final integrated verification checkpoint
+
+The final integrated checkpoint passes a 9,196-job build, 540 umbrella
+imports, a 541-file trust audit, a 540-module/1,028-internal-edge layer audit,
+4,014 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 6,167 blueprint declarations, the English check on 15 files,
+and the documentation-link check on 15 files and 10 local links.
+
+The unstaged verification run passed gates 1 through 9.  Gate 10 failed only
+because the expected generated umbrella and blueprint changes were not yet
+staged; this is a staging-state failure, not a failure of the preceding
+build or audits.  The final staged verification remains to be run.
+
+The subsequent staged verification passed all ten gates with the same
+integrated metrics above.
