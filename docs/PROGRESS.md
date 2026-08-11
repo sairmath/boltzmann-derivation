@@ -5483,3 +5483,75 @@ and thereby construct
   `Quot.sound`, and `propext`, 6,162 blueprint declarations, the English
   check on 15 files, and the documentation-link check on 15 files and 10
   local links.
+## 2026-08-11 - Paper-ordered integrated FullFlow/L1 construction
+
+- Added
+  `Boltzmann/HardSphere/Proposition512Equation539PhysicalPaperRootRegularIntegratedFlowDecomposition.lean`,
+  frozen at 349 lines and SHA-256
+  `668f585d4dd21c296a4b427fdc08ac8b796df60f24e173cce6a85232e132264f`.
+  It has one direct import, one public structure, one public theorem, and one
+  private helper.
+- The decomposition records the paper order as
+  (A) `sourceIntegral_eq_iteratedChartedComplementFlow`, the exact iterated
+  normalized Penrose expression before complementary-flow removal, and
+  (B) `complementFlowTailIntegral_eq_unflowed`, the fixed-retained
+  tail-integral identity for every retained configuration.  Its theorem
+  commutes the concrete equation-(5.29) operator with the tail integral on
+  both sides of (B) and constructs the existing supported-placement
+  boundary without a pointwise flow-removal premise.
+- Added
+  `Boltzmann/HardSphere/Proposition512Equation539PhysicalPaperRootRegularIntegratedFullFlowL1Constructor.lean`,
+  frozen at 612 lines and SHA-256
+  `47e4efad7b1888a758054a76bb78812929293374ab29930fa26acb9ed40352be`.
+  It has three direct imports, one public structure, one public theorem, and
+  two private helpers.
+- Its boundary has exactly fourteen fields: `truncated_eq`,
+  `supportInjective`, `fullFlow`, `ambient`, `fullTailChart`,
+  `fullTailChart_measurePreserving`, `source_coordinate`, `retainedLift`,
+  `tailChart`, `tailChart_measurePreserving`, `retainedChart`,
+  `merge_eq_ambient`, `slice_integrable`, and `density_coherence`.  The
+  constructor uses the class-first source integrability and the exact
+  full-tail chart for product Fubini, constructs (A), applies
+  fixed-retained Proposition 4.5(4) to construct (B), and then invokes the
+  decomposition theorem.
+- Added
+  `Boltzmann/HardSphere/ExactPenroseEquation529PhysicalFrozenComplementPresentation.lean`,
+  frozen at 120 lines and SHA-256
+  `d28f64c90d66f136c88a4871ea073faed4e0fc8176ddc84e19df15fbb37d3322`.
+  It has one direct import, one public theorem, and no private declaration.
+- The theorem
+  `Boltzmann.HardSphere.Definition510Equation529RetainedBoundary.toBoundedCarrierExactPresentationAt_artificialPenroseOperator_eq_ambient_frozenComplement`
+  is quantified over an arbitrary retained boundary, locality witness,
+  ambient `f`, and ambient `z0`.  The bounded local operator acts on the
+  restriction of `f` to the fiber with the complement of `z0`, is evaluated
+  at the retained chart of `z0`, and equals the ambient retained-boundary
+  artificial Penrose operator at `z0`.  This exact direction generalizes the
+  zero-complement section but does not identify a class-first or global
+  Penrose family.
+- Remaining seam (a) is the arbitrary-input, arbitrary-point equality from
+  `classFirst.penroseBlock` to the selected retained boundary's ambient
+  artificial Penrose operator.  Remaining seam (b) is the componentwise
+  carrier/molecule, transport, truncated-factor, allowed-prime-factor,
+  normalized-chart, and ambient-merge identification from the local bounded
+  presentation to the target component of
+  `CarrierExactFactorizedRealization.toPresentation`.  Equation (5.15) does
+  not construct either seam.
+- The current result remains a fixed-`k`, supported-placement result.
+  Off-support regular control, Penrose/infinite-`tsum` interchange,
+  infinite-`k` control, and Proposition 5.12 remain conditional.
+
+## 2026-08-11 - Final integrated verification checkpoint
+
+- The final integrated checkpoint passes a 9,196-job build, 540 umbrella
+  imports, a 541-file trust audit, a 540-module/1,028-internal-edge layer
+  audit, 4,014 axiom-audited declarations using only `Classical.choice`,
+  `Quot.sound`, and `propext`, 6,167 blueprint declarations, the English
+  check on 15 files, and the documentation-link check on 15 files and 10
+  local links.
+- The unstaged verification run passed gates 1 through 9.  Gate 10 failed
+  only because the expected generated umbrella and blueprint changes were
+  not yet staged; this is a staging-state failure, not a failure of the
+  preceding build or audits.  The final staged verification remains to be
+  run.
+- The subsequent staged verification passed all ten gates with the same
+  integrated metrics above.

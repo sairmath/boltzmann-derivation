@@ -3080,3 +3080,82 @@ imports, a 538-file trust audit, a 537-module/1,024-internal-edge layer audit,
 4,009 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
 and `propext`, 6,162 blueprint declarations, the English check on 15 files,
 and the documentation-link check on 15 files and 10 local links.
+## Paper-ordered integrated FullFlow/L1 molecular scope
+
+Three modules delimit the new molecular surface.  The 349-line
+`Proposition512Equation539PhysicalPaperRootRegularIntegratedFlowDecomposition.lean`,
+SHA-256
+`668f585d4dd21c296a4b427fdc08ac8b796df60f24e173cce6a85232e132264f`,
+has one direct import, one public structure, one public theorem, and one
+private helper.  The 612-line
+`Proposition512Equation539PhysicalPaperRootRegularIntegratedFullFlowL1Constructor.lean`,
+SHA-256
+`47e4efad7b1888a758054a76bb78812929293374ab29930fa26acb9ed40352be`,
+has three direct imports, one public structure, one public theorem, and two
+private helpers.  The 120-line
+`ExactPenroseEquation529PhysicalFrozenComplementPresentation.lean`,
+SHA-256
+`d28f64c90d66f136c88a4871ea073faed4e0fc8176ddc84e19df15fbb37d3322`,
+has one direct import, one public theorem, and no private declaration.
+
+The first molecular boundary separates exactly two paper-ordered facts.
+(A) `sourceIntegral_eq_iteratedChartedComplementFlow` is the complete
+source-coordinate, FullFlow, retained-lift, normalization, and volume
+comparison before fixed-retained L1; the complementary flow remains inside
+the charted Penrose input.  (B)
+`complementFlowTailIntegral_eq_unflowed` is the universal retained-coordinate
+tail-integral identity after Proposition 4.5(4).  The universal retained
+argument is essential because the Penrose operator probes configurations
+other than its output.  The conversion theorem uses the concrete
+equation-(5.29) commutation on both sides of (B), rather than assuming
+continuity for an arbitrary linear operator.
+
+The FullFlow/L1 construction surface contains exactly the fourteen fields
+`truncated_eq`, `supportInjective`, `fullFlow`, `ambient`, `fullTailChart`,
+`fullTailChart_measurePreserving`, `source_coordinate`, `retainedLift`,
+`tailChart`, `tailChart_measurePreserving`, `retainedChart`,
+`merge_eq_ambient`, `slice_integrable`, and `density_coherence`.  The theorem
+uses them to produce (A), then (B), and finally the supported-placement
+boundary.  The fields are exact molecular, coordinate, and analytic data;
+their existence for the complete paper-root family is not asserted by this
+constructor.
+
+The frozen-complement theorem is an exact bridge for one
+`Definition510Equation529RetainedBoundary`.  For arbitrary ambient `f` and
+`z0`, it restricts `f` to the fiber whose complementary coordinate is the
+complement of `z0`, applies the normalized bounded retained presentation at
+the retained chart of `z0`, and obtains the ambient retained-boundary
+artificial Penrose operator applied to `f` at `z0`.  It is stronger than a
+zero-section bridge but remains local to the supplied boundary.
+
+The remaining molecular/operator frontier is not hidden by that theorem.
+(a) The quotient-level `classFirst.penroseBlock` still requires exact
+arbitrary-input and arbitrary-point identification with the supplied
+retained boundary's ambient operator.  (b) The bounded local presentation
+still requires exact componentwise identification with
+`CarrierExactFactorizedRealization.toPresentation` at the target molecule
+and normalized physical chart, together with the ambient merge/fiber
+coordinate laws.  Carrier equality, transport, the truncated multiplier,
+and the allowed-prime multiplier all belong to (b); equation (5.15) alone
+does not establish them.
+
+This molecular scope remains restricted to a supported regular placement
+at fixed `k`.  Off-support regular estimates, Penrose interchange with the
+infinite `tsum`, infinite-`k` summability, and Proposition 5.12 lie outside
+the current proved surface.
+
+## Final integrated verification checkpoint
+
+The final integrated checkpoint passes a 9,196-job build, 540 umbrella
+imports, a 541-file trust audit, a 540-module/1,028-internal-edge layer audit,
+4,014 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 6,167 blueprint declarations, the English check on 15 files,
+and the documentation-link check on 15 files and 10 local links.
+
+The unstaged verification run passed gates 1 through 9.  Gate 10 failed only
+because the expected generated umbrella and blueprint changes were not yet
+staged; this is a staging-state failure, not a failure of the preceding
+build or audits.  The final staged verification remains to be run.
+
+The subsequent staged verification passed all ten gates with the same
+integrated metrics above.
