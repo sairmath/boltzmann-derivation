@@ -2134,3 +2134,49 @@ Flattening over all error classes still separately needs orbit summability.
 The integrated checkpoint passes a 9,159-job build, 503 umbrella imports, a
 504-file trust audit, a 503-module/950-edge layer audit, 3,940 axiom-audited
 declarations, and 6,093 blueprint declarations.
+
+## 23. Bounded normalized finite code and exact C-atom reduction
+
+`Remark513Equation532BoundedSingleLayerNormalizedFiniteCode.lean` is frozen
+at SHA-256
+`976d138d53d596c7e677816a93b32c88c419f72b6ee3977f4a312b472f96467a`,
+391 lines, four public carrier abbreviations, and seven public theorems.  The
+four carriers are the fixed-raw single-layer data, fixed-image normalized
+labels, the five-count-bounded single-layer normalized labeled molecules, and
+their exact-error normalized fixed-count subtype.  The seven theorems prove
+finiteness of single-layer data, initial-link data, normalized labels, the two
+bounded combined carriers, the normalized exact carrier under five uniform
+raw count bounds, and finally the corresponding Definition-5.11 quotient
+fiber under those same explicit bounds.
+
+The dependent code is complete at its stated boundary.  Equality of
+single-layer bounds is established before comparing dependent atom, start,
+and finish-layer fields; the physical-finish versus root-sentinel choice is
+recorded literally.  The combined code retains raw incidence, `LayerData`,
+`InitialLinkData`, and the complete injective line labeling.  Proof-valued
+well-formedness fields are discarded only by proof irrelevance.  The final
+quotient transfer uses the existing normalization surjection and defines no
+global representative selector.
+
+`Remark513Equation532Definition57CAtomRecollisionReduction.lean` is frozen at
+SHA-256
+`7478569b516087f51fc07d0dcf9513434b52c4fcf60fc178066ced8f87f79d53`,
+169 lines, two public carriers, and three public theorems.  Its carriers are
+the literal retained-C-atom bottom branches and the literal exact-cluster
+particle lines.  Its first theorem identifies the desired C-atom upper bound
+with the finite incidence inequality.  Its second identifies the
+particle--recollision equality, including the literal graph-component term,
+with the exact bottom-branch double count.  Its third derives the upper bound
+from a literal bottom-branch equivalence on the non-C-empty branch and handles
+the C-empty branch internally.
+
+That equivalence is a sufficient condition, not an inhabited result.  The
+remaining local gap is the existence and uniqueness of the traversal-first
+C-atom on each relevant cluster line and exhaustivity of the classification
+by the bond immediately below or the bottom-most line branch.  Thus the five
+raw bounds remain explicit in the finite-code endpoint, and neither the
+C-atom estimate nor fixed-count finiteness has been proved unconditionally.
+
+The integrated checkpoint passes a 9,161-job build, 505 umbrella imports, a
+506-file trust audit, a 505-module/953-edge layer audit, 3,956 axiom-audited
+declarations, and 6,109 blueprint declarations.

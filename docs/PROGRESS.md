@@ -4663,3 +4663,40 @@ and thereby construct
   build, 503 umbrella imports, a 504-file trust audit, a 503-module/950-edge
   layer audit, 3,940 axiom-audited declarations, and 6,093 blueprint
   declarations.
+
+## 2026-08-10 - Bounded normalized finite code and C-atom reduction
+
+- Froze
+  `Remark513Equation532BoundedSingleLayerNormalizedFiniteCode.lean` at
+  SHA-256
+  `976d138d53d596c7e677816a93b32c88c419f72b6ee3977f4a312b472f96467a`
+  with 391 lines, four public carrier abbreviations, and seven public
+  theorems.
+- Completed finite codes for single-layer dependent `LayerData`,
+  `InitialLinkData`, and literal normalized injective labels over bounded raw
+  incidence.  Together with the existing normalization surjection, these
+  codes transfer normalized fixed-count exact-representative finiteness to
+  the Definition-5.11 quotient fiber.
+- Kept the remaining assumption explicit: the end-to-end theorem requires
+  simultaneous uniform bounds on atom, edge, port, line, and link counts for
+  every normalized fixed-count exact representative.  It does not infer a
+  bounded family from pointwise finite carriers.
+- Froze `Remark513Equation532Definition57CAtomRecollisionReduction.lean` at
+  SHA-256
+  `7478569b516087f51fc07d0dcf9513434b52c4fcf60fc178066ced8f87f79d53`
+  with 169 lines, two public carrier abbreviations, and three public
+  theorems.
+- Reduced the target C-atom estimate to an equivalent finite incidence
+  inequality and the particle--recollision identity to an equivalent exact
+  bottom-branch double count.  A literal equivalence from retained-C-atom
+  bottom branches to post-deletion bonds or cluster lines is sufficient for
+  the bound, including the internally discharged C-empty case.
+- Did not construct that equivalence.  The sole remaining local proof object
+  is traversal-first existence and uniqueness together with exhaustivity of
+  the bond-or-bottom-line classification.  Accordingly, neither the C-atom
+  bound nor fixed-count quotient finiteness is recorded as unconditional.
+- Registered the exact sixteen public names in the umbrella, declaration
+  registry, and axiom audit.  The integrated checkpoint passes a 9,161-job
+  build, 505 umbrella imports, a 506-file trust audit, a 505-module/953-edge
+  layer audit, 3,956 axiom-audited declarations, and 6,109 blueprint
+  declarations.
