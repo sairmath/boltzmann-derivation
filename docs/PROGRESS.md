@@ -4768,3 +4768,45 @@ and thereby construct
   paper root.  This checkpoint does not supply those analytic or physical
   inputs and does not automatically construct equation (5.6), `FullFlow`, or
   Proposition 5.12.
+
+## Frozen finite dependent-orbit adapters
+
+- Froze
+  `Boltzmann/HardSphere/Proposition512Equation539PhysicalPaperRootStrictFiniteSummabilityClosure.lean`
+  at 180 lines and SHA-256
+  `cd25a904de931f82576001cc87de18bcabc6d2172a57bbf46c7dc7daba7830bb`.
+  Its exact two-name public surface is
+  `Boltzmann.HardSphere.definition539PhysicalPaperRootGlobalIdentityClosure_of_strictBridges_finiteUpperClass`
+  and
+  `Boltzmann.HardSphere.definition512Equation533_of_strictPaperRootSourceBridges_finiteUpperClass`.
+  Since the Definition-5.11 quotient and each dependent permutation fiber are
+  finite, the global closure fills the flattened upper-orbit summability field
+  with `Summable.of_finite`.  It now needs only the regular bridge, actual
+  bridge, and upper integrable family.  The conditional equation-(5.33)
+  theorem still retains equation (5.15), density covariance, regular
+  integrability, upper naturality, and upper integrability.
+- Froze
+  `Boltzmann/HardSphere/Proposition512Equation539PhysicalActualErrorPaperRootFiniteSummabilityProvenance.lean`
+  at 79 lines and SHA-256
+  `c0a6dc7a187e24d0c1994b6ccd101e0d411b65faf13d8d84fc66801bb8e8df82`.
+  Its sole public constructor,
+  `Boltzmann.HardSphere.definition539PhysicalPaperRootActualAmbientBridgeBoundary_of_sourceTailMarginalBridges_finiteOrbit`,
+  retains `classFirst` and the exact source-tail-marginal family and fills
+  flattened actual-orbit summability internally.  It does not construct the
+  supplied assembly, `FullFlow`, or coverage.
+- Froze
+  `Boltzmann/HardSphere/Proposition512PhysicalConcreteRecurrenceFiniteSummability.lean`
+  at 96 lines and SHA-256
+  `8b0df56ad05f616358f56acd6e84ccc7f6924e77cce8a2572c4b72d6c1d6d2a3`.
+  Its sole public constructor is
+  `Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_finiteErrorClasses`.
+  It removes only the former all-roots upper summability premise and retains
+  source assembly, equation (5.15), density covariance, regular and upper
+  integrability, and upper naturality.
+- All three frozen modules pass strict trust-zero, warnings-as-errors,
+  targeted-build, permitted-axiom, private-surface, import-layer, and hygiene
+  checks.  Proposition 5.12 remains conditional on its unchanged source,
+  physical, and analytic inputs.  The integrated checkpoint passes a
+  9,168-job build, 512 umbrella imports, a 513-file trust audit, a
+  512-module/967-edge layer audit, 3,968 axiom-audited declarations, and 6,121
+  blueprint declarations.

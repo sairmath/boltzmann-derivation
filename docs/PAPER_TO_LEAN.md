@@ -703,3 +703,23 @@ not automatically construct equation (5.6), `FullFlow`, or Proposition 5.12.
 The integrated verification has 9,165 build jobs, 509 umbrella imports, 510
 trust-audited Lean files, a 509-module/959-edge layer graph, 3,964
 axiom-audited declarations, and 6,117 blueprint declarations.
+
+## Current finite dependent-orbit adapter checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Equations (5.34), (5.39), and conditional equation (5.33); strict paper-root closure | `Boltzmann.HardSphere.definition539PhysicalPaperRootGlobalIdentityClosure_of_strictBridges_finiteUpperClass`, `Boltzmann.HardSphere.definition512Equation533_of_strictPaperRootSourceBridges_finiteUpperClass` | `Proposition512Equation539PhysicalPaperRootStrictFiniteSummabilityClosure.lean`, frozen at 180 lines and SHA-256 `cd25a904de931f82576001cc87de18bcabc6d2172a57bbf46c7dc7daba7830bb`, uses finiteness of the dependent error-orbit index and `Summable.of_finite`.  The global closure needs only the regular bridge, actual bridge, and upper integrable family.  The conditional equation-(5.33) endpoint retains equation (5.15), density covariance, regular integrability, upper naturality, and upper integrability because its paper-facing terms depend on them |
+| Equations (5.38)--(5.39); actual ambient source-to-orbit bridge | `Boltzmann.HardSphere.definition539PhysicalPaperRootActualAmbientBridgeBoundary_of_sourceTailMarginalBridges_finiteOrbit` | `Proposition512Equation539PhysicalActualErrorPaperRootFiniteSummabilityProvenance.lean`, frozen at 79 lines and SHA-256 `c0a6dc7a187e24d0c1994b6ccd101e0d411b65faf13d8d84fc66801bb8e8df82`, takes only `classFirst` and the source-tail-marginal family as explicit provenance and fills flattened actual-orbit summability from the finite index.  It does not construct the supplied assembly, `FullFlow`, or coverage |
+| Proposition 5.12 recurrence boundary | `Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_finiteErrorClasses` | `Proposition512PhysicalConcreteRecurrenceFiniteSummability.lean`, frozen at 96 lines and SHA-256 `8b0df56ad05f616358f56acd6e84ccc7f6924e77cce8a2572c4b72d6c1d6d2a3`, removes only the former all-roots summability input.  The source assembly, equation (5.15), density covariance, regular integrability, upper naturality, and upper integrability remain explicit, so Proposition 5.12 remains conditional |
+
+The finite dependent orbit is the exact sigma carrier over the finite
+Definition-5.11 error quotient with finite nonroot-permutation fibers.  The
+three adapters use this structural fact directly through
+`Summable.of_finite`; they do not add a physical or analytic hypothesis and
+do not weaken any paper-facing conclusion.  They expose exactly the four
+declarations displayed above.  Their strict trust-zero,
+warnings-as-errors, target-build, permitted-axiom, private-surface,
+import-layer, and hygiene checks pass.  The integrated verification has 9,168
+build jobs, 512 umbrella imports, 513 trust-audited Lean files, a
+512-module/967-edge layer graph, 3,968 axiom-audited declarations, and 6,121
+blueprint declarations.
