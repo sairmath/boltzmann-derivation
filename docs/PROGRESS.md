@@ -4810,3 +4810,27 @@ and thereby construct
   9,168-job build, 512 umbrella imports, a 513-file trust audit, a
   512-module/967-edge layer audit, 3,968 axiom-audited declarations, and 6,121
   blueprint declarations.
+
+## Frozen generic actual source-orbit finite adapter
+
+- Froze
+  `Boltzmann/HardSphere/Proposition512Equation539PhysicalGlobalActualErrorFiniteSummabilityProvenance.lean`
+  at 82 lines and SHA-256
+  `1f6d90de131bb03cd3fd8ee65ee7c4a5c8cc9776d3a9e5ec4dc81b87539c7d31`.
+  Its sole public constructor is
+  `Boltzmann.HardSphere.definition539PhysicalGlobalActualErrorSourceOrbitBridgeBoundary_of_sourceTailMarginalBridges_finiteOrbit`.
+- The exact explicit inputs are the common
+  `Definition538PhysicalIntegratedNormalizedTailReindexingBoundary` and a
+  `Definition538PhysicalActualErrorSourceTailMarginalBridgeBoundary` for
+  every Definition-5.11 error class, physical support, and tail count `k`.
+  The constructor reuses the common reindexing boundary to build every
+  fixed-class source-orbit bridge.
+- The Definition-5.11 base and all dependent nonroot-permutation fibers are
+  finite.  Consequently `Summable.of_finite` fills the global flattened
+  actual-orbit summability field, with no upper-series or domination premise.
+- The adapter does not construct the supplied post-`L1` assembly, `FullFlow`,
+  placement coverage, or the regular orbit, and it does not make Proposition
+  5.12 unconditional.  Strict and independent audits pass.  The integrated
+  checkpoint passes a 9,169-job build, 513 umbrella imports, a 514-file trust
+  audit, a 513-module/969-edge layer audit, 3,969 axiom-audited declarations,
+  and 6,122 blueprint declarations.
