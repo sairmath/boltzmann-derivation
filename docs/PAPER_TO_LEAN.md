@@ -1381,3 +1381,60 @@ declarations.  English passes on 15 files and documentation links pass on 15
 files/10 local links.  Gate 9 explicitly skips because `Examples` is absent,
 and gate 10 is clean.  These are the final integrated mapping metrics for the
 exact staged index.
+
+## Definition-4.8 provenance and pages-48--49 frontier mapping
+
+| Paper item | Frozen Lean source | Exact reduction and nonclaim |
+|---|---|---|
+| Definition 4.8 positive and signed realizations | `Proposition512Equation48PositiveSignedCompatibilityProvenance.lean`, 182 lines/8,043 bytes, SHA-256 `771903464260548d465b98879fdc46b19ef6222d0a91729b74ab65cec7d12414` | One import, one public theorem, and four private mechanics.  Initial ENNReal pointwise finiteness and signed fiber summability propagate through every truncated ordered product and every extended iterate, so full compatibility is automatic.  The 8,697/8,697 target and the audit restricted to `Classical.choice`, `Quot.sound`, and `propext` pass.  No decomposition, correlation-level analytic input, real boundary, or Section-5 conclusion is used |
+| Equations (5.37)--(5.38), identity-canonical full-tail analytic input | `Proposition512Equation538PhysicalActualErrorFullProductMajorantIntegrability.lean`, 218 lines/10,661 bytes, SHA-256 `1fea35406667f535ef8014b6842dbd416d37c82cbda78635785b025536e4b724` | One import, three public theorems, and no private declaration.  Literal source `AEStronglyMeasurable` plus integrability of the exact full-product unsigned majorant imply the required full-tail `L1`.  The supported paper-root endpoint obtains Definition-1.6(7) domination from its boundary; generic endpoints keep it explicit.  Neither remaining analytic input is constructed |
+| Equation (5.38), class-first assembly under symmetry | `Proposition512Equation538PhysicalActualErrorPermutationEquivariantClassFirst.lean`, 184 lines/9,140 bytes, SHA-256 `3f50ea078526b79eb17d2c699e58cfb853a129987b07ede05c456c8b214807e2` | Three imports, two public theorems, and no private declaration.  The general endpoint derives previous-sector invariance from truncated-dynamics equivariance; the first-layer endpoint derives it from equation (1.7).  Both generate positive/signed compatibility.  The 8,995/8,995 target and permitted-axiom audit pass.  Identity-canonical full-tail `L1` and retained-operator conjugacy remain premises |
+
+The analytic audit now has a sharper target but is not closed.  Existing
+paper-root data establish every fixed-head tail slice and control the norm of
+the signed tail integral, not joint product-space measurability or the tail
+integral of the pointwise norm.  The retained-operator audit is independent:
+an explicit discarded-complement-fiber equivalence and corresponding strict
+physical error-pair conjugacy would close the exact `tsum` reindexing, but
+current source naturality produces neither datum.
+
+The locked pages-48--49 mapping remains sequential.  First perform exact
+tail reordering and justify every integral.  Next use Proposition 4.5(4)
+only to remove complementary flow from the integrated `L1` expression.
+Only then apply equation (1.11) to the factorial tail series.  None of these
+freezes licenses pointwise flow removal, signed cancellation, orbit constancy,
+or class-first closure without the remaining analytic/operator seams.  No
+new final integrated metrics are recorded here.
+
+### Full-product majorant final-byte correction
+
+The authoritative mapping freeze for
+`Proposition512Equation538PhysicalActualErrorFullProductMajorantIntegrability.lean`
+is 219 lines and 10,752 bytes, SHA-256
+`691bf853efc847912bafa4c7a2d3998855c661dcb9a4857a6744536d4ab9c4e3`,
+with two direct imports, three public theorems, and no private declaration.
+The exact owner import
+`ExactPenrosePhysicalEquation517PaperRootSupportedFactorization` has been
+restored.  Root strict validation passes, the 8,953/8,953 target passes, and
+the only audited axioms are `Classical.choice`, `Quot.sound`, and `propext`.
+This supersedes the earlier `1fea35406667f535ef8014b6842dbd416d37c82cbda78635785b025536e4b724`,
+218-line, 10,661-byte, one-import mapping entry above.  Its mathematical
+reduction and nonclaims remain unchanged.  This correction adds no integrated
+metrics.
+
+### Exact 11-path staged-index integrated closure
+
+On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  The final integrated counts are 9,212 build jobs, 556
+umbrella modules, 557 trust-audited files, a 556-module/1,058-internal-edge
+import DAG, 4,037 audited declarations depending only on
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,190 blueprint
+declarations.  The English check passes on 15 files and the documentation-
+link check passes on 15 files and 10 local links.  Gate 9 explicitly skips
+because `Examples` is absent, and gate 10 is clean.
+
+For this closure, the authoritative full-product-majorant mapping freeze is
+SHA-256
+`691bf853efc847912bafa4c7a2d3998855c661dcb9a4857a6744536d4ab9c4e3`,
+219 lines, 10,752 bytes, and two direct imports.  This is the final integrated
+mapping closure of the exact 11-path staged index.
