@@ -5334,3 +5334,64 @@ and thereby construct
 - The integrated checkpoint passes a 9,190-job build, 534 umbrella imports,
   a 535-file trust audit, a 534-module/1,017-edge layer audit, 4,003
   axiom-audited declarations, and 6,156 blueprint declarations.
+
+## 2026-08-11 - Concrete Penrose integral interchange and source-order audit
+
+- Added
+  `Boltzmann/HardSphere/Proposition512Equation539PhysicalRegularPenroseIntegralInterchange.lean`,
+  frozen at 150 lines and SHA-256
+  `93c27653a629c41bcd6d777c91981f4b62741724c5839b671ce4d4114cbf7b90`.
+  It has three direct imports, one public theorem, and one private helper.
+  The exact API is
+  `Boltzmann.HardSphere.Definition510Equation529CarrierExactFactorizedRealization.integral_chartedArtificialPenroseOperator_eq_of_supportInjective`.
+- The theorem treats only the concrete factorized equation-(5.29)
+  `realization.toPresentation.artificialPenroseOperator`.  Its two explicit
+  provenance inputs say that the truncated multiplier is the associated
+  molecule indicator and that the associated prescribed flow is injective
+  on the indicator's support.  The existing one-active-preimage unsigned-
+  operator theorem then proves commutation with an arbitrary parameter
+  integral, also after normalized-chart conjugation.  No continuity or
+  integrability premise, hidden `L1` or Fubini step, cardinality replacement,
+  or orbit constancy is introduced.  The theorem does not cover an arbitrary
+  algebraic `Module.End` or an arbitrary carrier-exact Penrose family.
+- Audited the locked paper's order of reasoning.  Proposition 4.5(4), on PDF
+  page 35, is integral preservation.  On pages 48--49 the proof first changes
+  summation order to obtain equation (5.38), then applies `L1` invariance to
+  its parenthesized discarded-tail integral.  It never obtains pointwise
+  removal of the complementary flow.  Therefore the earlier supported
+  reduction's `source_pointwise` field cannot be closed from the paper's
+  equation-(5.6)/`L1` chain.
+- The corrected regular route is integrated: construct a placement-local
+  full-flow bridge, identify the full-ambient retained lift with the concrete
+  normalized-chart Penrose operator, apply the fixed-retained `L1` theorem
+  with its explicit analytic premises, and then use the new fixed-`k`
+  integral interchange.
+- The ignored
+  `tmp/ActualNormalizationResidualConstructionScratch.lean` is frozen at
+  1,047 lines and SHA-256
+  `ea7937a619390d398603679f32bd7eb8c6320e32cf997bbb1b922b09fd3155fc`.
+  It passes strict warning-as-error, trust-zero, and permitted-axiom checks.
+  It constructs the placement-generated physical transport, subset and label
+  laws, root-fixed configuration equivalence, and previous signed-density
+  covariance.  The previous multi-field full-tail normalization residual is
+  reduced to exact retained-operator conjugacy along that generated
+  transport, and the scratch then reconstructs the committed residual and
+  all-placement class-first boundary.
+- Production of the actual normalization constructor is deferred.  Future
+  work must preserve the single generated-transport operator conjugacy and
+  must not retreat to supplied independent residual fields or require a
+  stronger covariance premise quantified over every permutation `σ`.
+- The integrated regular source bridge, construction of both concrete
+  equation-(5.29) provenance inputs, actual-error operator conjugacy,
+  infinite-`k` bounds, remaining physical and analytic interfaces, and
+  Proposition 5.12 remain conditional.
+- With the canonical permutation fixed to the identity, this is precisely a
+  reduction of the five remaining supplied residual fields: four exact
+  transport fields are constructed, and the fifth is reduced to the one
+  generated-transport retained-operator conjugacy.
+- The final integrated checkpoint passes a 9,191-job build, 535 umbrella
+  imports, a 536-file trust audit, a 535-module/1,020-internal-edge layer
+  audit, 4,004 axiom-audited declarations using only `Classical.choice`,
+  `Quot.sound`, and `propext`, 6,157 blueprint declarations, the English
+  check on 15 files, and the documentation-link check on 15 files and 10
+  local links.

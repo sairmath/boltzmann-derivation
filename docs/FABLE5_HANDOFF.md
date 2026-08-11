@@ -2853,3 +2853,64 @@ the remaining physical and analytic bridges, and Proposition 5.12.
 The integrated checkpoint passes a 9,190-job build, 534 umbrella imports, a
 535-file trust audit, a 534-module/1,017-edge layer audit, 4,003
 axiom-audited declarations, and 6,156 blueprint declarations.
+
+## Concrete Penrose interchange and integrated-source handoff
+
+The concrete fixed-`k` target interchange is now available in
+`Proposition512Equation539PhysicalRegularPenroseIntegralInterchange.lean`,
+frozen at 150 lines and SHA-256
+`93c27653a629c41bcd6d777c91981f4b62741724c5839b671ce4d4114cbf7b90`.
+The module has three direct imports, one public declaration, and one private
+helper.  Call
+`Boltzmann.HardSphere.Definition510Equation529CarrierExactFactorizedRealization.integral_chartedArtificialPenroseOperator_eq_of_supportInjective`.
+
+Supply the concrete carrier-exact factorized equation-(5.29) realization,
+the molecule and normalized labeling, and precisely two provenance proofs:
+`realization.truncatedFactors.multiplier M z` equals
+`(realization.associated M).moleculeIndicator z` for every `z`, and the
+associated prescribed flow is `supportInjectiveAtTau`.  The theorem accepts
+an arbitrary parameter measure, input family, and output, and proves the
+charted integral interchange.  Do not generalize this API to an arbitrary
+`Module.End`; its proof uses the existing one-active-preimage theorem for the
+concrete unsigned operator.  It does not invoke a hidden `L1` argument,
+Fubini theorem, cardinal equivalence, or orbit-constancy premise.
+
+Do not attempt to discharge
+`Definition539PhysicalPaperRootRegularSupportedPlacementReductionBoundary.source_pointwise`
+from equation (5.6) and transport invariance.  Proposition 4.5(4), on locked
+PDF page 35, preserves the `L1` integral.  In the proof on pages 48--49, the
+paper first changes the summation order to obtain (5.38), then applies that
+integral identity to the parenthesized discarded-tail expression.  The
+source equality is therefore an integrated statement, not a fixed-tail
+pointwise statement.  Rebuild this handoff as
+placement-local `FullFlow` plus the retained lift and chart covariance, the
+fixed-retained `L1` theorem and its explicit slice hypotheses, followed by
+the new concrete Penrose integral interchange.
+
+The ignored file
+`tmp/ActualNormalizationResidualConstructionScratch.lean`, SHA-256
+`ea7937a619390d398603679f32bd7eb8c6320e32cf997bbb1b922b09fd3155fc`
+and 1,047 lines, passes strict trust-zero, warning-as-error, and permitted-
+axiom checks.  It generates the physical placement transport rather than
+accepting one by cardinality, proves the subset/label and previous-density
+parts, and reduces actual-error normalization to
+`ScratchDefinition538PhysicalActualErrorRetainedOperatorNormalizationConjugacyBoundary.retainedOperator_conjugacy`.
+The downstream scratch constructor then recovers the committed full-tail
+normalization residual.  This is not yet production code.  Preserve the
+single exact generated-transport conjugacy frontier; do not reintroduce the
+old supplied multi-field residual or a stronger `∀ σ` covariance premise.
+
+The integrated regular source bridge, both concrete provenance inputs, the
+actual-error operator conjugacy, infinite-`k` control, remaining physical and
+analytic interfaces, and Proposition 5.12 remain conditional.
+
+With the canonical permutation fixed to the identity, the five formerly
+supplied residual fields are therefore no longer the handoff: four are
+generated, and the exact operator conjugacy is the sole frontier for the
+fifth.
+
+The final integrated checkpoint passes a 9,191-job build, 535 umbrella
+imports, a 536-file trust audit, a 535-module/1,020-internal-edge layer audit,
+4,004 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 6,157 blueprint declarations, the English check on 15 files,
+and the documentation-link check on 15 files and 10 local links.

@@ -975,3 +975,27 @@ conditional.
 The integrated checkpoint passes a 9,190-job build, 534 umbrella imports, a
 535-file trust audit, a 534-module/1,017-edge layer audit, 4,003
 axiom-audited declarations, and 6,156 blueprint declarations.
+
+## Current concrete Penrose interchange and integrated-source correction
+
+| Paper item | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.29), fixed-`k` integration through the concrete retained Penrose operator | `Boltzmann.HardSphere.Definition510Equation529CarrierExactFactorizedRealization.integral_chartedArtificialPenroseOperator_eq_of_supportInjective` | `Proposition512Equation539PhysicalRegularPenroseIntegralInterchange.lean`, frozen at 150 lines and SHA-256 `93c27653a629c41bcd6d777c91981f4b62741724c5839b671ce4d4114cbf7b90`, has three direct imports, one public theorem, and one private helper.  The exact inputs are equality of the realization's truncated multiplier with the associated molecule indicator and support injectivity of the associated flow.  The result is valid after any normalized chart conjugation and for an arbitrary parameter integral, but only for `realization.toPresentation.artificialPenroseOperator`, not for an arbitrary `Module.End` or bare Penrose family |
+| Proposition 4.5(4), equation (5.38), source-side transport removal | `Boltzmann.HardSphere.definition538_equation517ComplementFlow_fixedRetainedIntegral_eq` and the future integrated supported-placement bridge | Locked PDF page 35 states equality of integrals under the transport.  Pages 48--49 first exchange summation order and reach (5.38), then apply `L1` invariance to the parenthesized integrated discarded-tail expression.  Thus the existing supported reduction's `source_pointwise` premise is not derivable from the paper chain.  The exact next route is integrated `FullFlow`, retained lift/chart coherence, fixed-retained `L1`, and the concrete commute theorem above |
+| Actual-error full-tail normalization, exact generated physical transport | `ScratchDefinition538PhysicalActualErrorRetainedOperatorNormalizationConjugacyBoundary`, `ScratchDefinition538PhysicalActualErrorSourceTermNormalizationCovarianceBoundary.of_retainedOperatorConjugacy` | The ignored `tmp/ActualNormalizationResidualConstructionScratch.lean`, frozen at 1,047 lines and SHA-256 `ea7937a619390d398603679f32bd7eb8c6320e32cf997bbb1b922b09fd3155fc`, passes strict checks with permitted axioms.  It constructs the physical permutation, subset/label alignment, root-fixed configuration transport, and previous-density covariance, reducing the former multi-field residual to retained-operator conjugacy on that one generated transport.  Production is deferred; the result must not regress to supplied independent fields or a `∀ σ` covariance assumption |
+
+The new commutation theorem contains no hidden `L1` or Fubini step and uses
+no finite-cardinality replacement or orbit constancy.  Its two provenance
+inputs, the integrated regular source bridge, the production actual-error
+conjugacy constructor, infinite-`k` control, other physical and analytic
+boundaries, and Proposition 5.12 remain conditional.
+
+After choosing the identity canonical permutation, the ignored construction
+generates four of the five formerly supplied residual fields and reduces the
+last one to retained-operator conjugacy on the exact generated transport.
+
+The final integrated checkpoint passes a 9,191-job build, 535 umbrella
+imports, a 536-file trust audit, a 535-module/1,020-internal-edge layer audit,
+4,004 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 6,157 blueprint declarations, the English check on 15 files,
+and the documentation-link check on 15 files and 10 local links.
