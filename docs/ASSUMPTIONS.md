@@ -1505,3 +1505,43 @@ control, the remaining physical and analytic boundaries, and Proposition
 The integrated checkpoint passes a 9,187-job build, 531 umbrella imports, a
 532-file trust audit, a 531-module/1,012-edge layer audit, 3,998
 axiom-audited declarations, and 6,151 blueprint declarations.
+
+## Arbitrary actual-error full-tail normalization residual
+
+`Proposition512Equation538PhysicalActualErrorFullTailNormalizationTransport.lean`
+is frozen at 290 lines and SHA-256
+`cb9e227634b1decd1e2e0df147a977610405b51efb887d09375544238e552f72`.
+It has one direct import, two public declarations, and no private
+declarations.  The public structure is
+`Boltzmann.HardSphere.Definition538PhysicalActualErrorFullTailNormalizationResidualBoundary`,
+and its theorem is
+`Boltzmann.HardSphere.Definition538PhysicalActualErrorFullTailNormalizationResidualBoundary.arbitraryPlacement_fullTail_integrable_of_canonicalJointL1`.
+
+The residual remains supplied.  It records a canonical-anchor nonroot
+permutation, an explicit non-cardinality-derived permutation of the literal
+full-tail carrier, exact transport of the arbitrary admissible subset to the
+normalized subset, and a Definition-3.3 isomorphism from the arbitrary
+placement representative to the selected canonical relabeled
+representative.  The isomorphism preserves root labels through
+`rootLabel_map`, while `placement_tail_label_map` records the pointwise
+physical action on every nonroot label.  The final field is literal
+almost-everywhere covariance of the arbitrary source term pulled back by
+that same ambient permutation with the canonical term.
+
+Given the committed canonical joint-`L1` theorem, its still-explicit
+canonical joint-measurability and nonnegative norm-marginal inputs, and this
+residual, the public theorem first obtains canonical full-tail integrability
+and then uses the exact measure-preserving configuration relabeling to prove
+`Integrable` for the arbitrary honest placement.  The subset map,
+placement isomorphism, and tail-label law are provenance fields rather than
+steps consumed by the analytic proof; retaining them prevents a bare
+cardinality or physically unaligned covariance witness from serving as the
+normalization bridge.
+
+No constructor for the residual is asserted.  Concrete operator and
+previous-density covariance, a high-level constructor uniform over all
+admissible placements, infinite-`k` control, the remaining physical and
+analytic boundaries, and Proposition 5.12 remain conditional.
+The integrated checkpoint passes a 9,188-job build, 532 umbrella imports, a
+533-file trust audit, a 532-module/1,013-edge layer audit, 4,000
+axiom-audited declarations, and 6,153 blueprint declarations.
