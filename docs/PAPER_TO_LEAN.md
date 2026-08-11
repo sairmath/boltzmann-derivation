@@ -861,3 +861,22 @@ analytic obligations persist, and Proposition 5.12 remains conditional.
 The integrated checkpoint passes a 9,181-job build, 525 umbrella imports, a
 526-file trust audit, a 525-module/1,001-edge layer audit, 3,988 axiom-audited
 declarations, and 6,141 blueprint declarations.
+
+## Current minimal consumer and actual-error adapter checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Equation (5.33), consumption of the physical orbit assembly | `Boltzmann.HardSphere.Definition512Equation533PhysicalConcreteSourceBoundary.equation533_of_physicalOrbitAssembly` | `Proposition512Equation533PhysicalOrbitAssemblyConsumer.lean`, frozen at 120 lines and SHA-256 `7fbd184a634ff62278474c1b516511f3fc3942cbb2b3b8708f19cea8d814a1d9`, exposes this sole theorem.  It consumes exactly the existing `Definition512Equation539PhysicalOrbitAssemblyBoundary` and proves the unchanged equation-(5.33) equality and source-derived actual-error domination.  It weakens the required provenance, not the target, and introduces no route-specific duplicate wrapper |
+| Equations (5.37)--(5.38), actual retained fixed-tail carrier | `Boltzmann.HardSphere.definition537PhysicalActualErrorRetainedTailIndex_finite`, `Boltzmann.HardSphere.Definition538PhysicalPaperRootActualErrorClassFirstBoundary.of_termIntegrable` | `Proposition512Equation538PhysicalPaperRootActualErrorFiniteClassFirst.lean`, frozen at 109 lines and SHA-256 `e0ab3e58bcfced786feee2addf1ac6ca7619f9bffcba17864ea2d8a7a693cd9d`, has these two public APIs and one private helper.  Finiteness of the literal fixed-`n` error-class--subset--placement carrier derives countability and integral-norm summability.  Termwise `Integrable`, support-conditional covariance, and infinite class-by-tail product-norm summability remain constructor premises |
+| Equations (5.6), (5.38), and (5.39), paper-root-to-broad actual Tonelli adapter | `Boltzmann.HardSphere.Definition538Equation517PhysicalActualErrorPostL1TonelliAssemblyBoundary.of_paperRoot`, `Boltzmann.HardSphere.definition512Equation539PhysicalOrbitAssemblyBoundary_of_paperRootAssemblies` | `Proposition512Equation538PhysicalActualErrorPaperRootBroadTonelliAdapter.lean`, frozen at 497 lines and SHA-256 `5b86cceb654f13b1917e8391ad9a013f102657609640d6317d3200bc6cb2224a`, exposes exactly these two declarations.  The first zero-extends the paper-root discarded blocks off the exact forward range and transports the supplied paper-root `FullFlow` and Tonelli data to a generic actual assembly.  The second combines that assembly with supplied regular-support and actual-class-first boundaries to obtain the existing physical orbit assembly.  Both the paper-root assembly and an explicit duplicate-free `broadEnumeration` of each broad strict error-complement fiber remain inputs |
+
+The zero extension is an exact termwise statement and makes no placement
+coverage, surjectivity, cardinality-only carrier transport, or orbit
+constancy inference.  No new `FullFlow` boundary is constructed.  Fixed-`n`
+finiteness does not prove termwise integrability or the infinite-`k` series.
+The regular support bridge's physical residual data, the paper-root actual
+assembly, the remaining physical and analytic hypotheses, and Proposition
+5.12 remain conditional.  The integrated checkpoint passes a 9,184-job
+build, 528 umbrella imports, a 529-file trust audit, a
+528-module/1,006-edge layer audit, 3,993 axiom-audited declarations, and
+6,146 blueprint declarations.
