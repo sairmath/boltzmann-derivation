@@ -3367,3 +3367,122 @@ modules, 550 trust files, a 549-module/1,046-internal-edge import DAG, 4,025
 permitted-only axiom declarations, 6,178 blueprint declarations, English 15,
 and links 15 files/10 local.  Gate 10 cleanliness passes and supersedes the
 pre-staging pending note above.
+
+## Current handoff: placement coverage and identity-canonical full-tail L1
+
+Two owner-frozen modules are ready for the next integration checkpoint.
+
+1. `Proposition512Equation538PhysicalActualErrorTailPlacementCoverage.lean`
+   is 374 lines, SHA-256
+   `e299c78967f8dd984a5b71b3bb8d187d6ef0896a7ddb9401b61d2b1d5f48e07e`,
+   with two imports, two public declarations, and five private lemmas.  From
+   physical support, the exact nonroot-count bound, and an admissible tail
+   subset, it constructs a literal strict-retained placement anchor and a
+   witness that the fiber is nonempty.  The relabeled molecule is carried by
+   `Definition510Equation517PhysicalRetainedRepresentative`, so the
+   Definition-3.3 retained bridge is explicit, the Definition-5.11 quotient
+   class is unchanged, and the nonroot subset is exactly the requested one.
+   The selected finite subset equivalence is noncanonical and is used only
+   for this explicit representative existence; it proves no operator,
+   density, source, integral, orbit, or covariance statement.
+2. `Proposition512Equation538PhysicalActualErrorIdentityCanonicalFullTailL1ClassFirst.lean`
+   is 319 lines, SHA-256
+   `34968f7028625a1fe43b22d91b3d6ede07a69106d25880a3633ebbb6b54c9e6b`,
+   with one import, one public theorem, and one private lemma.  It replaces
+   per-canonical-permutation joint measurability and norm-marginal `L1` by
+   full-tail `Integrable` at the single identity canonical placement for each
+   class, support witness, and `k`.  The exact normalization residual has
+   canonical permutation `1`; retained-operator conjugacy transports that
+   input to arbitrary canonical placements, after which the
+   measure-preserving head-tail equivalence reconstructs the joint
+   `AEStronglyMeasurable` and norm-marginal `Integrable` fields.
+
+The second module does not prove the identity-canonical full-tail `L1`
+premise.  Paper-root assembly provides fixed-head slices only, the nonroot
+integral-`tsum` statement concerns norms of signed marginals rather than an
+iterated pointwise norm, source-coherent Fubini consumes rather than creates
+full-tail integrability, and a broad-reindexing derivation would be circular.
+It also retains operator conjugacy, sector invariance, positive/signed
+compatibility, and support-conditional subset covariance.
+
+Owner-local validation passes: coverage passes strict trust-zero,
+warnings-as-errors, and `autoImplicit = false`, an 8,949/8,949 target build,
+and its permitted-axiom audit.  Identity full-tail `L1` passes the same
+strict gate, an 8,990/8,990 target build, an independent static semantic
+audit, and an import-only axiom surface of exactly `Classical.choice`,
+`Quot.sound`, and `propext`.  These are frozen owner gates, not final project
+metrics.
+
+Keep the ignored measurability result as a blocker rather than a theorem-
+library claim: `tmp/ConcreteFiberSumMeasurabilityScratch.lean` is 132 lines,
+SHA-256
+`28c6ed7bcea4d8611cb5750736cd6121e0910e8b1f0c3b56c000f307c73b6982`.
+It proves measurability from a supplied countable measurable finite-branch
+realization, but current modified-flow, allowed-factor, and associated-
+indicator APIs do not provide that realization.  Its initial-set example
+proves the associated indicator can be nonmeasurable; ambient almost-
+everywhere data still cannot be pulled to a fixed-root slice.
+
+The next owner should use supported placement existence only as the carrier
+for a separately proved support-conditional covariance theorem.  The exact
+frontier remains operator/source/density covariance, retained-operator
+conjugacy, identity-canonical full-tail `L1`, full signed-output
+measurability, the weighted-majorant infinite-`k` and off-support boundaries,
+the remaining physical seams, and Proposition 5.12.  No final metrics are
+recorded here.
+
+## Addendum: covariance is no longer an independent class-first input
+
+The 503-line, 24,844-byte
+`Proposition512Equation538PhysicalActualErrorIdentityCanonicalFullTailL1SubsetCovarianceClassFirst.lean`,
+SHA-256
+`da129743deca0f35797288e42c44e1ad4d162daa25bc2bbb78010efbf65b8e4b`,
+is frozen with two imports, two public theorems, and three private lemmas.
+Coverage supplies an honest placement over each supported admissible subset;
+identity-canonical full-tail `L1` and retained-operator conjugacy identify
+every placement integral with one canonical signed integral; and faithful
+factorial-orbit collapse proves support-conditional subset covariance.  With
+the existing assembly, the companion endpoint constructs the class-first
+boundary without accepting covariance as a separate argument.
+
+Do not read this as covariance generated by the noncanonical finite subset
+equivalence, aggregate-to-termwise reasoning, positivity, or cancellation.
+Identity full-tail `L1`, operator conjugacy, sector invariance,
+positive/signed compatibility, and class-first assembly remain explicit.
+The ignored 132-line measurability blocker at SHA-256
+`28c6ed7bcea4d8611cb5750736cd6121e0910e8b1f0c3b56c000f307c73b6982`
+is unchanged, and full Proposition 5.12 closure remains beyond this handoff.
+
+Strict checks, the 8,992/8,992 target build, the axiom audits for both public
+theorems, each restricted to `Classical.choice`, `Quot.sound`, and `propext`,
+and the independent semantic audit pass.  These are owner-local freeze gates;
+no final integrated metrics are recorded.
+
+## Integrated verification checkpoint for this handoff
+
+The unstaged `scripts/verify.sh` run passes gates 1 through 9 with 9,208
+build jobs, 552 umbrella modules, 553 trust files, a 552-module/1,051-
+internal-edge import DAG, 4,030 axiom-audited declarations restricted to
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,183 blueprint
+declarations.  English passes on 15 files, and documentation links pass on 15
+files and 10 local links.  Gate 9 explicitly skips because `Examples` is
+absent.  Gate 10 records the expected pre-staging generated/dependency diff,
+so exact staged cleanliness remains pending.
+
+### Staged handoff closure and coverage freeze correction
+
+The coverage EOF-hygiene correction changes the authoritative freeze of
+`Proposition512Equation538PhysicalActualErrorTailPlacementCoverage.lean` to
+374 lines and 17,188 bytes, SHA-256
+`e299c78967f8dd984a5b71b3bb8d187d6ef0896a7ddb9401b61d2b1d5f48e07e`.
+This supersedes all earlier 375-line/
+`ad4620bae8d263231425349ca2305bec43afd126c356b653fd443e183e176ce0`
+handoff records.
+
+On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  The unchanged metrics are 9,208 jobs, 552 umbrella
+modules, 553 trust files, a 552-module/1,051-internal-edge import DAG, 4,030
+permitted-only axiom declarations, 6,183 blueprint declarations, English 15,
+and links 15 files/10 local.  Gate 9 explicitly skips because `Examples` is
+absent, and gate 10 is clean.  This result supersedes the pending staged-
+cleanliness note above.

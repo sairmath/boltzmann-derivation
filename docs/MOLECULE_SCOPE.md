@@ -3432,3 +3432,120 @@ modules, 550 trust files, a 549-module/1,046-internal-edge import DAG, 4,025
 permitted-only axiom declarations, 6,178 blueprint declarations, English 15,
 and links 15 files/10 local.  Gate 10 cleanliness passes and supersedes the
 pre-staging pending note above.
+
+## Current molecular scope: supported tail placement and identity full-tail L1
+
+`Proposition512Equation538PhysicalActualErrorTailPlacementCoverage.lean` is
+frozen at 374 lines and SHA-256
+`e299c78967f8dd984a5b71b3bb8d187d6ef0896a7ddb9401b61d2b1d5f48e07e`,
+with two imports, two public declarations, and five private lemmas.  Its
+molecular content is an exact relabeling construction.  Physical support,
+the nonroot particle-count bound, and an admissible tail subset select a
+root-fixed finite-subset equivalence, extend it to natural-number labels,
+and postcompose the chosen normalized representative's labels.  Molecule
+data, exact-error status, and the no-link condition remain unchanged; the
+resulting representative lies over the same Definition-5.11 class and has
+the requested nonroot subset.
+
+The result is packaged as a
+`Definition510Equation517PhysicalRetainedRepresentative`, giving a literal
+carrier and explicit Definition-3.3 strict-retained bridge before its base
+fiber is exposed.  The finite equivalence is noncanonical and supports only
+this representative-existence conclusion.  In particular, it does not
+transport the Penrose operator, densities, sources, integrals, or orbits and
+does not prove retained-operator or subset covariance.
+
+`Proposition512Equation538PhysicalActualErrorIdentityCanonicalFullTailL1ClassFirst.lean`
+is frozen at 319 lines and SHA-256
+`34968f7028625a1fe43b22d91b3d6ede07a69106d25880a3633ebbb6b54c9e6b`,
+with one import, one public theorem, and one private lemma.  Its molecular
+reduction is from `Integrable` of the identity canonical full-tail source
+term, quantified by class, physical support, and `k`, to the earlier
+class-first boundary.  Exact retained-operator normalization transports that
+single input to every canonical placement; the measure-preserving
+configuration head-tail split then supplies joint `AEStronglyMeasurable` and
+integrability of the norm marginal.
+
+The module does not create the identity full-tail `L1` input.  Fixed-head
+tail slices and the nonroot integral-`tsum` boundary are insufficient, and
+source-coherent Fubini assumes the needed full-tail integrability.  Operator
+conjugacy, sector invariance, positive/signed compatibility, and
+support-conditional subset covariance remain premises.
+
+Owner-local gates pass: strict validation and the 8,949/8,949 target build
+for placement coverage; strict validation, the 8,990/8,990 target build, and
+the independent static semantic check for identity full-tail `L1`.
+Permitted-axiom checks pass, with the identity module's import-only surface
+exactly `Classical.choice`, `Quot.sound`, and `propext`.  These are not final
+integrated metrics.
+
+The ignored 132-line measurability scratch, SHA-256
+`28c6ed7bcea4d8611cb5750736cd6121e0910e8b1f0c3b56c000f307c73b6982`,
+isolates the missing molecular measurable structure: a countable measurable
+finite-branch realization suffices for a pointwise measurable modified-flow
+operator, but the current interfaces do not supply measurable branches or
+associated indicators, and an explicit initial-set model makes the indicator
+nonmeasurable.  Almost-everywhere ambient data do not repair the fixed-root
+restriction.
+
+The molecular frontier is therefore covariance for the now-existing
+supported representatives, retained-operator conjugacy, identity-canonical
+full-tail `L1`, full signed-output measurability, the weighted-majorant
+infinite-`k` and off-support bounds, the remaining physical presentation,
+and Proposition 5.12.  No final metrics are recorded in this checkpoint.
+
+## Addendum: molecular subset covariance closure
+
+`Proposition512Equation538PhysicalActualErrorIdentityCanonicalFullTailL1SubsetCovarianceClassFirst.lean`
+is frozen at 503 lines and 24,844 bytes, SHA-256
+`da129743deca0f35797288e42c44e1ad4d162daa25bc2bbb78010efbf65b8e4b`,
+with two imports, two public theorems, and three private lemmas.  For every
+supported admissible subset, the coverage carrier supplies a placement,
+retained-operator conjugacy and measure-preserving relabeling transport its
+signed source integral to the identity-canonical placement, and exact
+factorial-orbit collapse equates the two aggregate subset sums.  The
+class-first theorem consumes this constructed covariance when an assembly is
+provided, so covariance is no longer an independent binder there.
+
+The noncanonical subset equivalence still proves representative existence
+only; it supplies no molecular operator covariance.  Identity-canonical
+full-tail `L1`, retained-operator conjugacy, sector invariance,
+positive/signed compatibility, and assembly remain explicit.  The ignored
+132-line measurability scratch at SHA-256
+`28c6ed7bcea4d8611cb5750736cd6121e0910e8b1f0c3b56c000f307c73b6982`
+remains the full signed-output measurability blocker, and Proposition 5.12
+and the broader analytic and physical seams remain open.
+
+Strict validation, the 8,992/8,992 target build, the axiom audits for both
+public theorems, each restricted to `Classical.choice`, `Quot.sound`, and
+`propext`, and the independent semantic audit pass.  No final integrated
+metrics are recorded.
+
+## Integrated molecular verification checkpoint
+
+The unstaged `scripts/verify.sh` run passes gates 1 through 9 with 9,208
+build jobs, 552 umbrella modules, 553 trust files, a 552-module/1,051-
+internal-edge import DAG, 4,030 axiom-audited declarations restricted to
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,183 blueprint
+declarations.  The English check passes on 15 files, and the documentation-
+link check passes on 15 files and 10 local links.  Gate 9 explicitly skips
+because `Examples` is absent.  Gate 10 reports the expected generated and
+dependency diff before staging; exact staged cleanliness remains pending.
+
+### Staged molecular closure and coverage freeze correction
+
+Following the coverage EOF-hygiene correction, the final freeze of
+`Proposition512Equation538PhysicalActualErrorTailPlacementCoverage.lean` is
+374 lines and 17,188 bytes, SHA-256
+`e299c78967f8dd984a5b71b3bb8d187d6ef0896a7ddb9401b61d2b1d5f48e07e`.
+This replaces every earlier 375-line/
+`ad4620bae8d263231425349ca2305bec43afd126c356b653fd443e183e176ce0`
+molecular record.
+
+The exact 11-path staged index passes all ten `scripts/verify.sh` gates with
+exit code 0.  Metrics remain 9,208 jobs, 552 umbrella modules, 553 trust
+files, a 552-module/1,051-internal-edge import DAG, 4,030 permitted-only axiom
+declarations, 6,183 blueprint declarations, English 15, and links 15
+files/10 local.  Gate 9 explicitly skips because `Examples` is absent, and
+gate 10 is clean.  This closure supersedes the pending staged-cleanliness
+note above.

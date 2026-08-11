@@ -1264,3 +1264,92 @@ modules, 550 trust files, a 549-module/1,046-internal-edge import DAG, 4,025
 permitted-only axiom declarations, 6,178 blueprint declarations, English 15,
 and links 15 files/10 local.  Gate 10 cleanliness passes and supersedes the
 pre-staging pending note above.
+
+## Current exact mapping for placement coverage and identity full-tail L1
+
+| Paper item | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.3 / equation (5.17), supported Definition-5.11 class over an admissible tail subset | `Boltzmann.HardSphere.definition538PhysicalActualErrorSupportedTailPlacementAnchor`; `Boltzmann.HardSphere.definition538PhysicalActualErrorTailPlacementFiber_nonempty_of_support` | `Proposition512Equation538PhysicalActualErrorTailPlacementCoverage.lean` is frozen at 374 lines and SHA-256 `e299c78967f8dd984a5b71b3bb8d187d6ef0896a7ddb9401b61d2b1d5f48e07e`, with two imports, two public declarations, and five private lemmas.  Physical support, the exact nonroot-count bound, and admissibility construct an explicit label-postcomposed strict-retained representative.  Its `Definition510Equation517PhysicalRetainedRepresentative` carrier is the explicit Definition-3.3 bridge, its Definition-5.11 class is unchanged, and its nonroot subset is exactly the target.  The selected subset equivalence is noncanonical and proves representative existence only, not Penrose-operator or any other covariance |
+| Equation (5.38), actual-error class-first boundary from one canonical full-tail `L1` input | `Boltzmann.HardSphere.Definition538PhysicalPaperRootActualErrorClassFirstBoundary.of_paperRoot_identityCanonicalFullTailL1_retainedOperatorConjugacy_finiteErrorClasses` | `Proposition512Equation538PhysicalActualErrorIdentityCanonicalFullTailL1ClassFirst.lean` is frozen at 319 lines and SHA-256 `34968f7028625a1fe43b22d91b3d6ede07a69106d25880a3633ebbb6b54c9e6b`, with one import, one public theorem, and one private lemma.  Full-tail `Integrable` only at the identity canonical placement, quantified by class, support, and `k`, replaces joint measurability and norm-marginal `L1` for every canonical permutation.  Exact normalization plus retained-operator conjugacy transports it to all canonical placements, and the measure-preserving head-tail equivalence recovers both former fields.  The identity full-tail input, operator conjugacy, covariance, sector invariance, and positive/signed compatibility are not proved here |
+
+The first row closes only the possible-empty-fiber issue under its exact
+physical-support and admissibility hypotheses.  Its noncanonical finite
+equivalence cannot be read as an operator-covariance theorem.  The second row
+does not derive identity-canonical full-tail integrability from fixed-head
+slices, signed marginal integral-`tsum`, or Fubini; those routes are
+insufficient or circular.
+
+Owner-local strict and allowed-axiom gates pass.  The two target builds pass
+at 8,949/8,949 and 8,990/8,990 jobs, respectively; the second also passes an
+independent static semantic audit and has import-only axioms exactly
+`Classical.choice`, `Quot.sound`, and `propext`.  This mapping records no
+final integrated metrics.
+
+The 132-line ignored
+`tmp/ConcreteFiberSumMeasurabilityScratch.lean`, SHA-256
+`28c6ed7bcea4d8611cb5750736cd6121e0910e8b1f0c3b56c000f307c73b6982`,
+records why the regular signed-output measurability row is still open.  A
+supplied countable measurable finite-branch realization yields a pointwise
+`Measurable` modified-flow operator, while the initial-set reduction model
+proves the associated indicator is measurable exactly when the selected set
+is measurable and supplies a nonmeasurable instance.  Current APIs do not
+provide the needed measurable branch, factor, and indicator facts, and
+almost-everywhere ambient measurability is not enough on a fixed-root slice.
+
+The exact next mapping frontier is support-conditional subset and
+operator/source/density covariance for the newly covered placements,
+retained-operator conjugacy, identity-canonical full-tail `L1`, full
+signed-output measurability, the weighted-majorant infinite-`k` and
+off-support boundaries, and the remaining physical hypotheses needed for
+Proposition 5.12.  The locked pages-48--49 order remains unchanged: tail
+reordering and integration precede the use of Proposition 4.5(4) and (1.11),
+with no pointwise complementary-flow removal or orbit-constancy claim.
+
+## Addendum: exact automatic subset-covariance mapping
+
+| Paper item | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.38), support-conditional actual-error subset covariance and its class-first consumer | `Boltzmann.HardSphere.definition538PhysicalActualErrorSupportConditionalSubsetCovariance_of_identityCanonicalFullTailL1_retainedOperatorConjugacy`; `Boltzmann.HardSphere.Definition538PhysicalPaperRootActualErrorClassFirstBoundary.of_paperRoot_identityCanonicalFullTailL1_retainedOperatorConjugacy_automaticSubsetCovariance_finiteErrorClasses` | `Proposition512Equation538PhysicalActualErrorIdentityCanonicalFullTailL1SubsetCovarianceClassFirst.lean` is frozen at 503 lines and 24,844 bytes, SHA-256 `da129743deca0f35797288e42c44e1ad4d162daa25bc2bbb78010efbf65b8e4b`, with two imports, two public theorems, and three private lemmas.  Supported placement coverage, identity-canonical full-tail `L1`, retained-operator conjugacy, measure-preserving coordinate relabeling, placement faithfulness, and exact factorial-orbit collapse construct covariance.  Given assembly, the class-first endpoint no longer takes covariance separately |
+
+This row does not infer termwise equality from aggregate equality and uses no
+positivity or cancellation.  The noncanonical subset equivalence supplies
+representatives only.  Identity full-tail `L1`, operator conjugacy, sector
+invariance, positive/signed compatibility, and assembly remain premises.
+The 132-line ignored measurability scratch at SHA-256
+`28c6ed7bcea4d8611cb5750736cd6121e0910e8b1f0c3b56c000f307c73b6982`
+still blocks the full signed-output measurability mapping; the remaining
+physical/analytic seams and Proposition 5.12 remain open.
+
+Strict validation, the 8,992/8,992 target build, the axiom audits for both
+public theorems, each restricted to `Classical.choice`, `Quot.sound`, and
+`propext`, and the independent semantic audit pass.  This addendum records
+no final integrated metrics.
+
+## Integrated verification checkpoint for this mapping
+
+The unstaged `scripts/verify.sh` run passes gates 1 through 9 with 9,208
+build jobs, 552 umbrella modules, 553 trust files, a 552-module/1,051-
+internal-edge import DAG, 4,030 axiom-audited declarations restricted to
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,183 blueprint
+declarations.  English passes on 15 files, and documentation links pass on 15
+files and 10 local links.  Gate 9 explicitly skips because `Examples` is
+absent.  Gate 10 records the expected pre-staging generated/dependency diff;
+exact staged cleanliness remains pending.
+
+### Staged mapping closure and coverage freeze correction
+
+After the coverage EOF-hygiene correction, the exact final mapping record for
+`Proposition512Equation538PhysicalActualErrorTailPlacementCoverage.lean` is
+374 lines and 17,188 bytes, SHA-256
+`e299c78967f8dd984a5b71b3bb8d187d6ef0896a7ddb9401b61d2b1d5f48e07e`.
+This supersedes every earlier 375-line/
+`ad4620bae8d263231425349ca2305bec43afd126c356b653fd443e183e176ce0`
+mapping entry.
+
+On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  Metrics remain 9,208 jobs, 552 umbrella modules, 553 trust
+files, a 552-module/1,051-internal-edge import DAG, 4,030 permitted-only axiom
+declarations, 6,183 blueprint declarations, English 15, and links 15
+files/10 local.  Gate 9 explicitly skips because `Examples` is absent, and
+gate 10 is clean.  This closure supersedes the preceding pending staged-
+cleanliness note.
