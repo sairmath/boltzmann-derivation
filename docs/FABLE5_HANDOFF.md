@@ -2105,3 +2105,32 @@ support/full-flow, upper-class, and global assembly obligations.  The
 integrated checkpoint passes a 9,158-job build, 502 umbrella imports, a
 503-file trust audit, a 502-module/948-edge layer audit, 3,936 axiom-audited
 declarations, and 6,089 blueprint declarations.
+
+## 22. Canonical bridge-family and fixed-class orbit consumers
+
+`Proposition512Equation538PhysicalActualErrorCanonicalBridgeDownstream.lean`
+is frozen at SHA-256
+`0e960c667b3a3a6eadb1964cf6218087c1c99c8c6c87e756e21fd928bf711c09`,
+222 lines, and exactly four public declarations.  The first turns one
+integrated normalized-tail reindexing boundary into the canonical
+source-tail marginal bridge family with the exact dependency order
+`forall class, support class, k`.  The second applies the existing finite
+placement theorem and identifies one shifted fixed-`k` source term with the
+complete physical permutation orbit of actual factorial tail marginals.
+
+The third combines that family with an existing strict physical post-`L1`
+Tonelli assembly to construct the fixed-class
+`Definition539PhysicalActualErrorSourceOrbitBridgeBoundary`.  The fourth
+proves
+`epsilon^(s*(d-1)) * tsum_k shiftedTerm = sum_permutation actualOrbit`.
+The finite orbit retains the unique `1/(|M|_p-s)!` factor, each tail term
+retains `1/k!`, and the root rescaling appears exactly once.
+
+No new assembly inhabitant is produced.  Physical majorants, retained-lift
+Tonelli data, realization chart, tail integrability, and non-root
+integral--series interchange remain inside the supplied assembly; the
+paper-root construction still exposes realized support and `FullFlow`.
+Flattening over all error classes still separately needs orbit summability.
+The integrated checkpoint passes a 9,159-job build, 503 umbrella imports, a
+504-file trust audit, a 503-module/950-edge layer audit, 3,940 axiom-audited
+declarations, and 6,093 blueprint declarations.

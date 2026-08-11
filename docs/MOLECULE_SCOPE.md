@@ -2226,3 +2226,21 @@ bridge used downstream, while coverage and full-flow remain separate.  The
 integrated checkpoint passes a 9,158-job build, 502 umbrella imports, a
 503-file trust audit, a 502-module/948-edge layer audit, 3,936 axiom-audited
 declarations, and 6,089 blueprint declarations.
+
+## Canonical actual placement family and fixed-class orbit
+
+`Proposition512Equation538PhysicalActualErrorCanonicalBridgeDownstream.lean`
+changes no molecule carrier or quotient.  It packages the proved
+source-coherent placement bridge uniformly over a Definition-5.11 class, its
+physical-support witness, and the shifted tail count.  The fixed-count
+consumer sums over the complete finite non-root permutation carrier of the
+chosen normalized representative; no representative or orbit is collapsed.
+
+With the existing physical Tonelli assembly, the same family reaches the
+fixed-class actual physical orbit after the infinite tail-count sum.  All
+strict retained classes, normalized representatives, supports, and root
+configurations are inherited from the earlier exact bridges.  Cross-class
+summability and paper-root support/full-flow construction remain outside this
+module.  The integrated checkpoint passes a 9,159-job build, 503 umbrella
+imports, a 504-file trust audit, a 503-module/950-edge layer audit, 3,940
+axiom-audited declarations, and 6,093 blueprint declarations.
