@@ -1707,3 +1707,50 @@ imports, a 537-file trust audit, a 536-module/1,022-internal-edge layer audit,
 4,007 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
 and `propext`, 6,160 blueprint declarations, the English check on 15 files,
 and the documentation-link check on 15 files and 10 local links.
+
+## Integrated regular supported-placement seam
+
+`Boltzmann/HardSphere/Proposition512Equation539PhysicalPaperRootRegularIntegratedSupportedPlacement.lean`
+is frozen at 262 lines and SHA-256
+`489f5254433fafed8a05fcee0bd86e837fa5d63dd96106a72a972a894502067c`.
+It has two direct imports, one public structure, one public theorem, and one
+private helper.  Its exact public APIs are
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularIntegratedSupportedPlacementBoundary`
+and
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularIntegratedSupportedPlacementBoundary.to_supportedPlacementFullTail_eq_nonrootPhysical`.
+
+The new boundary replaces the invalid pointwise complementary-flow removal
+by one integrated source seam.  That seam packages, rather than proves, the
+paper-ordered composition of the placement-local equation-(5.6) `FullFlow`,
+fixed-retained `L1`, the exact full-tail split and volume transport, and
+retained-lift/normalized-chart coherence.  The other two fields are the
+literal equation-(5.29) provenance facts `truncated_eq` and
+`supportInjective`.  They allow the concrete factorized Penrose theorem to
+commute the inner fixed-`k` tail integral automatically.
+
+The resulting theorem is exactly the existing unweighted equality for one
+supported physical regular placement.  It inserts no factorial, makes no
+finite-cardinality replacement, assumes no permutation-orbit constancy, and
+uses no aggregate or signed cancellation.  It does not assert an off-support
+identity.
+
+The ignored 156-line
+`tmp/ActualRetainedOperatorComplementFiberCovarianceScratch.lean`, frozen at
+SHA-256
+`ec7793b3346b07b0ae7465d082f1ba55b2f123c2c1f37784b61c78b234a9f609`,
+isolates the exact lower actual-error seam: an equivalence of the two genuine
+discarded-complement fibers plus conjugacy of every corresponding strict
+physical error-pair operator.  Exact `tsum` reindexing then yields the
+production retained-operator conjugacy boundary.  This is an obstruction
+record only, not production code; the existing equation-(5.17) source
+naturality does not construct either required datum.
+
+Construction of the integrated seam and its analytic hypotheses, off-support
+regular control, Penrose/infinite-`tsum` interchange, infinite-`k` estimates,
+and Proposition 5.12 remain conditional.
+
+The final integrated checkpoint passes a 9,193-job build, 537 umbrella
+imports, a 538-file trust audit, a 537-module/1,024-internal-edge layer audit,
+4,009 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 6,162 blueprint declarations, the English check on 15 files,
+and the documentation-link check on 15 files and 10 local links.

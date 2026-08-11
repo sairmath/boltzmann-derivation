@@ -3038,3 +3038,45 @@ imports, a 537-file trust audit, a 536-module/1,022-internal-edge layer audit,
 4,007 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
 and `propext`, 6,160 blueprint declarations, the English check on 15 files,
 and the documentation-link check on 15 files and 10 local links.
+
+## Integrated regular supported-placement scope
+
+`Proposition512Equation539PhysicalPaperRootRegularIntegratedSupportedPlacement.lean`
+is frozen at 262 lines and SHA-256
+`489f5254433fafed8a05fcee0bd86e837fa5d63dd96106a72a972a894502067c`,
+with two direct imports, one public structure, one public theorem, and one
+private helper.  Its public surface is
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularIntegratedSupportedPlacementBoundary`
+and
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularIntegratedSupportedPlacementBoundary.to_supportedPlacementFullTail_eq_nonrootPhysical`.
+
+The molecular scope is one supported regular physical placement at fixed
+`k`.  The boundary records the integrated expression left after the
+placement-local equation-(5.6) `FullFlow`, fixed-retained `L1`, exact
+full-tail split/volume transport, and retained-lift/normalized-chart
+coherence.  This integrated seam is the exact replacement for the earlier
+unjustified pointwise complementary-flow removal.  With the literal
+`truncated_eq` and `supportInjective` provenance facts, the concrete
+factorized equation-(5.29) result commutes the inner tail integral and yields
+the exact unweighted supported-placement equality.
+
+This scope includes no factorial bookkeeping, cardinality-chosen transport,
+permutation-orbit constancy, or aggregate cancellation.  It does not include
+off-support placements, the analytic construction of the integrated seam,
+Penrose commutation with an infinite `tsum`, infinite-`k` estimates, or
+Proposition 5.12.
+
+The actual-error audit remains below production.  The ignored 156-line
+`tmp/ActualRetainedOperatorComplementFiberCovarianceScratch.lean`, SHA-256
+`ec7793b3346b07b0ae7465d082f1ba55b2f123c2c1f37784b61c78b234a9f609`,
+shows that an exact equivalence of discarded-complement fibers together with
+strict error-pair-operator conjugacy is sufficient, by `tsum` reindexing, for
+the retained actual-error conjugacy.  Existing source naturality supplies
+neither ingredient, so the scratch records the exact obstruction and is not
+part of the proved molecular core.
+
+The final integrated checkpoint passes a 9,193-job build, 537 umbrella
+imports, a 538-file trust audit, a 537-module/1,024-internal-edge layer audit,
+4,009 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 6,162 blueprint declarations, the English check on 15 files,
+and the documentation-link check on 15 files and 10 local links.

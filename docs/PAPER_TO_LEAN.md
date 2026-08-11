@@ -1022,3 +1022,22 @@ imports, a 537-file trust audit, a 536-module/1,022-internal-edge layer audit,
 4,007 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
 and `propext`, 6,160 blueprint declarations, the English check on 15 files,
 and the documentation-link check on 15 files and 10 local links.
+
+## Current integrated regular supported-placement checkpoint
+
+| Paper item | Lean declaration | Exact status |
+|---|---|---|
+| Equations (5.6), (5.29), and (5.38)--(5.39), one supported regular placement after the discarded-tail integration | `Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularIntegratedSupportedPlacementBoundary`, `Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularIntegratedSupportedPlacementBoundary.to_supportedPlacementFullTail_eq_nonrootPhysical` | `Proposition512Equation539PhysicalPaperRootRegularIntegratedSupportedPlacement.lean`, frozen at 262 lines and SHA-256 `489f5254433fafed8a05fcee0bd86e837fa5d63dd96106a72a972a894502067c`, has two direct imports, one public structure, one public theorem, and one private helper.  Its integrated seam replaces the invalid pointwise complementary-flow removal and retains the placement-local equation-(5.6) `FullFlow`, fixed-retained `L1`, exact full-tail split/volume transport, and retained-chart coherence as the remaining paper-ordered obligation.  The concrete equation-(5.29) `truncated_eq` and `supportInjective` facts then commute the inner fixed-`k` tail integral and prove the exact unweighted supported-placement conclusion |
+| Equations (5.17) and (5.37)--(5.38), lower actual-error retained-operator seam | `ScratchDefinition538PhysicalActualErrorComplementFiberPairConjugacyBoundary.toRetainedOperatorNormalizationConjugacyBoundary` | The ignored `tmp/ActualRetainedOperatorComplementFiberCovarianceScratch.lean`, frozen at 156 lines and SHA-256 `ec7793b3346b07b0ae7465d082f1ba55b2f123c2c1f37784b61c78b234a9f609`, isolates an exact discarded-complement-fiber equivalence and conjugacy of the corresponding strict physical error-pair operators.  Exact `tsum` reindexing is sufficient for retained-operator conjugacy, but the existing source naturality constructs neither lower datum.  This is an obstruction record, not a production declaration |
+
+The regular theorem introduces no factorial, cardinality replacement,
+constant-orbit assumption, or cancellation argument, and it has no
+off-support conclusion.  Construction of its integrated analytic seam,
+off-support regular control, Penrose/infinite-`tsum` interchange,
+infinite-`k` estimates, and Proposition 5.12 remain conditional.
+
+The final integrated checkpoint passes a 9,193-job build, 537 umbrella
+imports, a 538-file trust audit, a 537-module/1,024-internal-edge layer audit,
+4,009 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 6,162 blueprint declarations, the English check on 15 files,
+and the documentation-link check on 15 files and 10 local links.

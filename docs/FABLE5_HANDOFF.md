@@ -2959,3 +2959,55 @@ imports, a 537-file trust audit, a 536-module/1,022-internal-edge layer audit,
 4,007 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
 and `propext`, 6,160 blueprint declarations, the English check on 15 files,
 and the documentation-link check on 15 files and 10 local links.
+
+## Integrated regular supported-placement production handoff
+
+Use
+`Boltzmann/HardSphere/Proposition512Equation539PhysicalPaperRootRegularIntegratedSupportedPlacement.lean`,
+frozen at 262 lines and SHA-256
+`489f5254433fafed8a05fcee0bd86e837fa5d63dd96106a72a972a894502067c`.
+It has two direct imports, one public structure, one public theorem, and one
+private helper.  The entry points are
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularIntegratedSupportedPlacementBoundary`
+and its method
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularIntegratedSupportedPlacementBoundary.to_supportedPlacementFullTail_eq_nonrootPhysical`.
+
+For a selected supported regular placement, supply the boundary's two
+concrete equation-(5.29) facts: `truncated_eq`, identifying the truncated
+factor multiplier with the associated molecule indicator, and
+`supportInjective`, giving injectivity of the associated flow on that
+support.  Supply the third field as the exact integrated source seam.  Its
+remaining proof must follow the paper order: placement-local equation-(5.6)
+`FullFlow`, retained-lift and normalized-chart coherence, fixed-retained
+`L1`, and the exact full-tail split with volume transport.  Do not replace
+this field by a fixed-tail pointwise flow-removal assertion.
+
+Calling `to_supportedPlacementFullTail_eq_nonrootPhysical` then invokes the
+concrete factorized equation-(5.29) theorem to commute the inner fixed-`k`
+tail integral.  The conclusion is the literal unweighted supported-placement
+equality already used downstream.  No factorial coefficient, cardinality
+surrogate, constant-orbit premise, or cancellation principle is supplied or
+derived, and no off-support case is covered.
+
+For the independent actual-error frontier, retain the ignored 156-line
+`tmp/ActualRetainedOperatorComplementFiberCovarianceScratch.lean` at
+SHA-256
+`ec7793b3346b07b0ae7465d082f1ba55b2f123c2c1f37784b61c78b234a9f609`.
+Its
+`ScratchDefinition538PhysicalActualErrorComplementFiberPairConjugacyBoundary`
+requires an exact complement-fiber equivalence and strict pair-operator
+conjugacy; its method
+`toRetainedOperatorNormalizationConjugacyBoundary` closes the retained
+operator by exact `tsum` reindexing.  This scratch is not a production API.
+Existing source naturality does not produce the fiber equivalence or the
+cross-placement pair conjugacy, so do not present it as a proof of this seam.
+
+The lower analytic discharge of the integrated seam, off-support regular
+control, Penrose/infinite-`tsum` interchange, infinite-`k` bounds, and
+Proposition 5.12 remain open.
+
+The final integrated checkpoint passes a 9,193-job build, 537 umbrella
+imports, a 538-file trust audit, a 537-module/1,024-internal-edge layer audit,
+4,009 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 6,162 blueprint declarations, the English check on 15 files,
+and the documentation-link check on 15 files and 10 local links.
