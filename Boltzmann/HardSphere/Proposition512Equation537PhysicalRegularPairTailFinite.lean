@@ -3,7 +3,7 @@ import Boltzmann.HardSphere.Proposition512Equation537Definition511TailResidualNo
 import Boltzmann.HardSphere.Remark513Equation532Definition511RegularFinite
 
 /-!
-# Finiteness of the broad regular fixed-tail index
+# Finiteness of broad physical complement fibers and the regular fixed-tail index
 
 The exact equation-(5.37) reindexing retains two honest quotient fibers:
 the residual placement of nonroot labels and the discarded C-molecule
@@ -17,6 +17,11 @@ whose physical labels lie in `[1,N]`.  The global collision-atom bound and
 the C-molecule condition give uniform raw-carrier bounds; componentwise
 physical quotienting then gives a surjection onto the honest complement
 fiber.
+
+The complement argument is branch-independent.  Applying the same anchored
+finite carrier to an exact-error retained representative proves finiteness of
+the literal broad actual-error discarded-complement fiber as well; no
+implementation carrier occurs in the public theorem.
 
 Combining these facts with the finite regular Definition-5.11 quotient and
 the finite tail powerset proves that the complete broad fixed-tail index is
@@ -511,6 +516,154 @@ private theorem regularDiscardedComplementFiber_finite
   exact Finite.of_surjective
     (anchoredDiscardedToRegularComplementFiber retained)
     (anchoredDiscardedToRegularComplementFiber_surjective retained)
+
+private noncomputable def errorRetainedRepresentative
+    {N ell s : ℕ} {parameters : Definition57Parameters}
+    (retained : Definition510Equation517PhysicalErrorRetainedClass
+      N ell s parameters) :
+    Definition510Equation517PhysicalRetainedRepresentative
+      N ell s parameters :=
+  Quotient.out retained.1
+
+private theorem errorRetainedRepresentative_class
+    {N ell s : ℕ} {parameters : Definition57Parameters}
+    (retained : Definition510Equation517PhysicalErrorRetainedClass
+      N ell s parameters) :
+    definition510Equation517PhysicalRetainedClass
+        (errorRetainedRepresentative retained) = retained.1 :=
+  Quotient.out_eq retained.1
+
+private theorem errorRetainedRepresentative_error
+    {N ell s : ℕ} {parameters : Definition57Parameters}
+    (retained : Definition510Equation517PhysicalErrorRetainedClass
+      N ell s parameters) :
+    Definition57PhysicalExactIsFErrorRepresentative parameters ell s
+      (errorRetainedRepresentative retained).1 := by
+  have error := retained.2
+  change Definition510Equation517PhysicalRetainedClassIsError
+    retained.1 at error
+  rw [← errorRetainedRepresentative_class retained] at error
+  exact error
+
+private def errorAnchoredPhysicalPairRepresentative
+    {N ell s : ℕ} {parameters : Definition57Parameters}
+    (retained : Definition510Equation517PhysicalErrorRetainedClass
+      N ell s parameters)
+    (discarded : AnchoredPhysicalDiscardedRepresentative N ell s parameters
+      (errorRetainedRepresentative retained)) :
+    Definition510Equation526PhysicalPairRepresentative
+      N ell s parameters := {
+  retained :=
+    ⟨(errorRetainedRepresentative retained).1,
+      (errorRetainedRepresentative retained).2.1⟩
+  retainedLabels_subset :=
+    (errorRetainedRepresentative retained).2.2
+  discarded := discarded.1
+  discarded_singleLayer := discarded.2.1
+  discarded_isCMolecule := discarded.2.2.1
+  discarded_bounded := discarded.2.2.2.1
+  discardedLabels_eq := discarded.2.2.2.2.1
+  discarded_linkCount_eq_zero := discarded.2.2.2.2.2 }
+
+private noncomputable def anchoredDiscardedToErrorComplementFiber
+    {N ell s : ℕ} {parameters : Definition57Parameters}
+    (retained : Definition510Equation517PhysicalErrorRetainedClass
+      N ell s parameters) :
+    AnchoredPhysicalDiscardedRepresentative N ell s parameters
+        (errorRetainedRepresentative retained) →
+      Definition510Equation517PhysicalErrorDiscardedComplementFiber
+        retained :=
+  fun discarded ↦ by
+    let pair := errorAnchoredPhysicalPairRepresentative retained discarded
+    let errorPair : Definition510Equation526PhysicalErrorPairClass
+        N ell s parameters :=
+      ⟨definition510Equation526PhysicalPairClass pair, by
+        exact errorRetainedRepresentative_error retained⟩
+    refine ⟨errorPair, ?_⟩
+    apply Subtype.ext
+    change definition510Equation517PhysicalPairClassToRetainedClass
+        (definition510Equation526PhysicalPairClass pair) = retained.1
+    exact errorRetainedRepresentative_class retained
+
+private theorem anchoredDiscardedToErrorComplementFiber_surjective
+    {N ell s : ℕ} {parameters : Definition57Parameters}
+    (retained : Definition510Equation517PhysicalErrorRetainedClass
+      N ell s parameters) :
+    Function.Surjective
+      (anchoredDiscardedToErrorComplementFiber retained) := by
+  intro target
+  let pair : Definition510Equation526PhysicalPairRepresentative
+      N ell s parameters := Quotient.out target.1.1
+  have pairClass_eq :
+      definition510Equation526PhysicalPairClass pair = target.1.1 :=
+    Quotient.out_eq target.1.1
+  have targetProjection_eq :
+      definition510Equation517PhysicalPairClassToRetainedClass target.1.1 =
+        retained.1 :=
+    congrArg Subtype.val target.2
+  let pairRetained :
+      Definition510Equation517PhysicalRetainedRepresentative
+        N ell s parameters :=
+    definition510Equation517PhysicalPairRetainedRepresentative pair
+  have pairRetainedClass_eq :
+      definition510Equation517PhysicalRetainedClass pairRetained =
+        definition510Equation517PhysicalRetainedClass
+          (errorRetainedRepresentative retained) := by
+    calc
+      definition510Equation517PhysicalRetainedClass pairRetained =
+          definition510Equation517PhysicalPairClassToRetainedClass
+            (definition510Equation526PhysicalPairClass pair) := rfl
+      _ = definition510Equation517PhysicalPairClassToRetainedClass
+          target.1.1 := congrArg
+            definition510Equation517PhysicalPairClassToRetainedClass
+            pairClass_eq
+      _ = retained.1 := targetProjection_eq
+      _ = definition510Equation517PhysicalRetainedClass
+          (errorRetainedRepresentative retained) :=
+        (errorRetainedRepresentative_class retained).symm
+  obtain ⟨retainedIso⟩ : PhysicalLabeledMoleculeEquivalent
+      pairRetained.1 (errorRetainedRepresentative retained).1 :=
+    (definition510Equation517PhysicalRetainedClass_eq_iff
+      pairRetained (errorRetainedRepresentative retained)).mp
+      pairRetainedClass_eq
+  have discardedLabels_eq : pair.discarded.labels.labelSet =
+      Finset.Icc 1 N \
+        (errorRetainedRepresentative retained).1.labels.labelSet :=
+    pair.discardedLabels_eq.trans
+      (congrArg (fun labels ↦ Finset.Icc 1 N \ labels)
+        retainedIso.labelSet_eq.symm)
+  let discarded : AnchoredPhysicalDiscardedRepresentative
+      N ell s parameters (errorRetainedRepresentative retained) :=
+    ⟨pair.discarded, pair.discarded_singleLayer,
+      pair.discarded_isCMolecule, pair.discarded_bounded,
+      discardedLabels_eq, pair.discarded_linkCount_eq_zero⟩
+  refine ⟨discarded, ?_⟩
+  apply Subtype.ext
+  apply Subtype.ext
+  change definition510Equation526PhysicalPairClass
+      (errorAnchoredPhysicalPairRepresentative retained discarded) = target.1.1
+  rw [← pairClass_eq]
+  apply (definition510Equation526PhysicalPairClass_eq_iff
+    (errorAnchoredPhysicalPairRepresentative retained discarded) pair).2
+  refine ⟨⟨retainedIso.symm⟩, ?_⟩
+  exact ⟨PhysicalLabeledMoleculeIso.refl pair.discarded⟩
+
+/-- Every broad strict physical actual-error discarded-complement fiber is
+finite, with no support, coverage, or realization premise. -/
+theorem definition510Equation517PhysicalErrorDiscardedComplementFiber_finite
+    {N ell s : ℕ} {parameters : Definition57Parameters}
+    (retained : Definition510Equation517PhysicalErrorRetainedClass
+      N ell s parameters) :
+    Finite
+      (Definition510Equation517PhysicalErrorDiscardedComplementFiber
+        retained) := by
+  letI : Finite (AnchoredPhysicalDiscardedRepresentative
+      N ell s parameters (errorRetainedRepresentative retained)) :=
+    anchoredPhysicalDiscardedRepresentative_finite
+      N ell s parameters (errorRetainedRepresentative retained)
+  exact Finite.of_surjective
+    (anchoredDiscardedToErrorComplementFiber retained)
+    (anchoredDiscardedToErrorComplementFiber_surjective retained)
 
 private theorem regularTailPlacementFiber_finite
     {parameters : Definition57Parameters} {ell s n : ℕ}

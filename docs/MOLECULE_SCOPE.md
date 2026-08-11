@@ -2716,3 +2716,48 @@ and analytic inputs, and Proposition 5.12 remain conditional.  The integrated
 checkpoint passes a 9,184-job build, 528 umbrella imports, a 529-file trust
 audit, a 528-module/1,006-edge layer audit, 3,993 axiom-audited declarations,
 and 6,146 blueprint declarations.
+
+## Exact broad actual-error complement finiteness
+
+`Proposition512Equation537PhysicalRegularPairTailFinite.lean` is refrozen at
+733 lines and SHA-256
+`575e1c5f527a6c502584ac0737ded8ad65bc6e8356acd083449dab93bc7b4a60`.
+Its public surface now contains three finite theorems and its implementation
+contains thirty-eight private helpers.  The new theorem
+`Boltzmann.HardSphere.definition510Equation517PhysicalErrorDiscardedComplementFiber_finite`
+applies to the literal strict quotient fiber over any physical actual-error
+retained class.  The retained representative is chosen only inside the
+proof.  Its discarded molecule preserves the exact ambient label complement,
+single-layer condition, C-molecule condition, cluster bounds, and zero-link
+condition.  A bounded raw incidence and labeling code proves the anchored
+carrier finite, and an exact physical quotient surjection returns to the
+original fiber.
+
+No public codec or representative carrier is introduced.  The thirty-eight
+mechanical declarations remain private, and the two pre-existing regular
+finite APIs are unchanged.  In particular, the error fiber is not replaced
+by the regular fiber, a realized paper-root fiber, or an unrelated carrier of
+the same cardinality.
+
+The downstream
+`Proposition512Equation538PhysicalActualErrorPaperRootBroadTonelliAdapter.lean`
+is refrozen at 521 lines and SHA-256
+`da9dd8425474e242c8d8a89e7d319155d501efdcede41276b147ce389f57b000`.
+It has two public declarations and nine private helpers.  This supersedes its
+earlier 497-line SHA-256
+`5b86cceb654f13b1917e8391ad9a013f102657609640d6317d3200bc6cb2224a`:
+the same `of_paperRoot` and
+`definition512Equation539PhysicalOrbitAssemblyBoundary_of_paperRootAssemblies`
+APIs no longer accept a `broadEnumeration` premise.  A private constructor
+uses the new finite theorem to package an exact
+`Fin card ≃` literal-broad-fiber equivalence, which is then consumed by the
+unchanged finite-sum bridge.
+
+This construction asserts neither realized-to-broad coverage nor a
+cardinality-only carrier substitution.  The paper-root actual assembly,
+actual class-first boundary, support-aware regular bridge, termwise
+integrability, infinite-`k` control, remaining physical and analytic inputs,
+and Proposition 5.12 remain conditional.  The refrozen checkpoint passes a
+9,184-job build, 528 umbrella imports, a 529-file trust audit, a
+528-module/1,007-edge layer audit, 3,994 axiom-audited declarations, and
+6,147 blueprint declarations.
