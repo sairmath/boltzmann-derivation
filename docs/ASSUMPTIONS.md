@@ -571,3 +571,54 @@ strict closure constructs coverage, `FullFlow`, the supported equation-(5.6)
 identity, positivity, or inhabitants of the remaining equation-(5.15),
 integrability, naturality, density-invariance, and direct upper-class
 summability premises. Hence no unconditional Proposition 5.12 is claimed.
+
+## 16. Residual summability and source-orbit provenance checkpoint
+
+The frozen `Remark513Equation532UpperClassSummabilityCriterion.lean` has
+SHA-256
+`6d88438b161c6fcc1637fed430c07ba1dde6c8d0818f3365930c30a955d2e046`,
+172 lines, and exactly four public theorems. For positive `epsilon`, it
+characterizes fixed-`z` Definition-5.11 upper-class summability by the
+existence of a summable class majorant. Its pointwise-uniform version retains
+the exact quantifier order `forall z, exists majorant_z`, and one common
+`z`-independent summable envelope is proved sufficient. The module constructs
+no such envelope. In particular, the grand-canonical
+`Definition48CorrelationAnalyticBoundary.error_series_summable` field is a
+different particle-count `n`-series and does not inhabit this outer
+Definition-5.11 class condition.
+
+The frozen
+`Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitProvenance.lean`
+has SHA-256
+`c504f3262a901afd8e65a98c885297906a707e7cc579efbae32f866bd1c63807`,
+426 lines, and exactly four public declarations. Physical support of a
+Definition-5.11 error class now constructs a point of the broad retained-tail
+carrier at every shifted count. Consequently, emptiness of that carrier
+implies that the zero-extended complete target aggregate is zero. This is
+still only aggregate vanishing, not permutationwise vanishing. The module
+also converts the older source-to-tail-marginal boundary into the current
+four-field local orbit boundary and supplies a reduced ambient-bridge
+constructor that derives the off-support field internally.
+
+These provenance results add neither a paper-root realized-range witness nor
+coverage. The older source-to-tail-marginal boundary remains an explicit
+physical and analytic premise, and flattened actual-orbit summability remains
+an explicit global premise.
+
+The current
+`Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge.lean`
+has SHA-256
+`39ccd164535ffaf635022ff618051d5eb8b68846d961e4f90cb90d9694dc5de8`,
+684 lines, and fifteen public declarations and projections. Its new
+`Definition537PhysicalRegularTailPlacementAnchor.permutationEquivChosenNormalizedRepresentative`
+helper obtains an equivalence of the two finite permutation carriers from
+their common paper factorial cardinality. It cannot replace the dependent
+`realizedOrbitEquivChosenNormalizedPermutation` field: composing a physically
+aligned equivalence with a finite swap of two unequal Remark-5.13 orbit
+values preserves cardinality but destroys the required termwise physical
+alignment. The generally nonconstant orbit therefore forces the aligned
+field to remain visible.
+
+None of these reductions introduces an external assumption or discharges the
+remaining envelope, physical-identification, `FullFlow`, equation-(5.6),
+coverage, positivity, or final Proposition 5.12 obligations.

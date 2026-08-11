@@ -1754,3 +1754,66 @@ also keeps equation (5.15), density invariance, both integrability families,
 upper naturality, and direct upper-class summability explicit. No module here
 constructs coverage, `FullFlow`, the supported equation-(5.6) identity,
 positivity, or an unconditional Proposition 5.12 theorem.
+
+## 14. Residual summability and source-orbit provenance checkpoint
+
+Three production changes narrow the current internal frontier without
+changing the paper carriers.
+
+- `Remark513Equation532UpperClassSummabilityCriterion.lean` is frozen at
+  SHA-256
+  `6d88438b161c6fcc1637fed430c07ba1dde6c8d0818f3365930c30a955d2e046`,
+  172 lines, and exactly four public theorems:
+  `definition511FErrorEquation532UpperSummable_of_summableMajorant`,
+  `definition511FErrorEquation532UpperSummable_iff_exists_majorant`,
+  `definition511FErrorEquation532UpperSummable_all_iff_forall_exists_majorant`,
+  and
+  `definition511FErrorEquation532UpperSummable_all_of_commonMajorant`.
+  For positive `epsilon`, fixed-source upper-class summability is equivalent
+  to the existence of a summable class majorant. Uniform pointwise
+  summability has the exact order `forall z, exists majorant_z`; a single
+  common envelope is a stronger sufficient condition. No envelope inhabitant
+  is constructed. The analytic boundary's grand-canonical
+  `error_series_summable` is a distinct particle-count `n`-series and cannot
+  fill this Definition-5.11 class obligation.
+- `Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitProvenance.lean`
+  is frozen at SHA-256
+  `c504f3262a901afd8e65a98c885297906a707e7cc579efbae32f866bd1c63807`,
+  426 lines, and exactly four public declarations:
+  `definition539PhysicalPaperRootActualRetainedTailSupport_of_classSupport`,
+  `definition539PhysicalPaperRootActualTargetKTerm_eq_zero_of_not_retainedTailSupport`,
+  `definition539PhysicalPaperRootActualLocalOrbitBoundary_of_sourceTailMarginalBridge`,
+  and
+  `definition539PhysicalPaperRootActualAmbientBridgeBoundary_of_sourceTailMarginalBridges`.
+  A physically supported class supplies a broad retained-tail placement at
+  every shifted count through its chosen normalized representative and the
+  exact tail-fiber equivalence. Empty carrier support therefore forces the
+  complete zero-extended target aggregate to vanish. The conclusion is not
+  permutationwise. The older source-to-tail-marginal bridge is reanchored to
+  the current four-field local orbit boundary, and the reduced ambient
+  constructor derives its off-support field internally.
+- `Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge.lean`
+  is now frozen at SHA-256
+  `39ccd164535ffaf635022ff618051d5eb8b68846d961e4f90cb90d9694dc5de8`,
+  684 lines, and fifteen public declarations and projections. The new
+  `Definition537PhysicalRegularTailPlacementAnchor.permutationEquivChosenNormalizedRepresentative`
+  helper obtains a carrier equivalence from the common factorial
+  cardinality. The boundary deliberately retains its supported, dependent
+  `realizedOrbitEquivChosenNormalizedPermutation` field. Cardinality does not
+  determine physical alignment: on a finite orbit with two unequal values,
+  composing an aligned equivalence with their swap preserves bijectivity but
+  breaks the permutationwise equality. Remark 5.13 therefore forbids using
+  the generic helper as a replacement.
+
+The actual provenance module proves no paper-root realized-range or coverage
+statement. Its older source-to-tail-marginal boundary remains explicit, as
+does flattened actual-orbit summability. The upper-class criterion likewise
+reformulates rather than inhabits the required envelope. The open frontier
+still includes those analytic and physical inputs, the regular aligned orbit
+and termwise physical equality, paper-root majorants, `FullFlow`, the
+supported equation-(5.6) identity, equation (5.15), positivity, and the final
+Proposition 5.12 theorem.
+
+The integrated checkpoint passes a 9,144-job build, 488 umbrella imports, a
+489-file trust audit, a 488-module/926-edge layer audit, 3,883 axiom-audited
+declarations, and 6,036 blueprint declarations.

@@ -6,9 +6,12 @@ import Boltzmann.HardSphere.Proposition512Equation539PhysicalTailOrbitPostL1Brid
 
 This module continues the realized paper-root equation-(5.38)
 endpoint without converting it back to the older broad placement boundary.
-On realized support it asks for an explicit equivalence between the complete
-realized placement orbit and the complete nonroot-permutation orbit of the
-chosen normalized Definition-5.11 representative.  The corresponding
+On realized support it asks for an explicit physically aligned equivalence
+between the complete realized placement orbit and the complete
+nonroot-permutation orbit of the chosen normalized Definition-5.11
+representative.  Their exact common factorial cardinality also supplies a
+generic equivalence, but that arbitrary choice does not replace the aligned
+choice because the Remark-5.13 orbit need not be constant.  The corresponding
 full-tail/nonroot physical equality is stated permutation by permutation.
 Off realized support the target `k`-term is explicitly zero.
 
@@ -29,6 +32,46 @@ set_option maxHeartbeats 1000000
 set_option maxRecDepth 10000
 
 noncomputable section
+
+/-! ## Exact permutation-carrier transport -/
+
+namespace Definition537PhysicalRegularTailPlacementAnchor
+
+/-- A regular placement anchor and the chosen normalized representative of
+its Definition-5.11 class have equivalent nonroot-permutation carriers.
+
+Both finite carriers have the paper cardinality
+`(|M|_p-s)!`.  This chosen finite equivalence is only an orbit reindexing;
+the separate termwise physical equality below remains responsible for
+aligning its permutation images with the corresponding integrals. -/
+noncomputable def permutationEquivChosenNormalizedRepresentative
+    {s : ℕ} {parameters : Definition57Parameters} {ell : ℕ}
+    {definition511Class : Definition511F parameters ell s}
+    {n : ℕ}
+    {subset : Definition537PhysicalRegularAdmissibleTailSubset
+      n definition511Class}
+    (anchor : Definition537PhysicalRegularTailPlacementAnchor
+      definition511Class subset) :
+    NonrootLinePermutation anchor.representative.1 ≃
+      NonrootLinePermutation
+        (definition511FRemark513ChosenNormalizedRepresentative
+          parameters ell s definition511Class).1 := by
+  apply Fintype.equivOfCardEq
+  rw [anchor.permutation_card_eq_definition511Factorial,
+    NonrootLinePermutation.card,
+    nonrootLineNumber_eq_particleLineNumber_sub_of_rootLabelSet_eq_Icc
+      (definition511FRemark513ChosenNormalizedRepresentative
+        parameters ell s definition511Class).1 s
+      (definition57ExactF_rootLabelSet_eq_Icc parameters ell s
+        (definition511FRemark513ChosenNormalizedRepresentative
+          parameters ell s definition511Class))]
+  congr 1
+  rw [← definition537Definition511FParticleCount_mk
+    (definition511FRemark513ChosenNormalizedRepresentative
+      parameters ell s definition511Class)]
+  simp
+
+end Definition537PhysicalRegularTailPlacementAnchor
 
 /-! ## The zero-based target `k`-term -/
 
@@ -81,8 +124,12 @@ structure Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary
   classFirst :
     Definition538PhysicalPaperRootRealizedRegularClassFirstBoundary
       data i family sources (paperConfigurationToConfiguration z)
-  /-- On realized support, the source placement orbit is exactly the target
-  nonroot-permutation orbit of the chosen normalized representative. -/
+  /-- On realized support, choose the source-to-target permutation
+  equivalence aligned with the termwise physical equality below.
+
+  The cardinality helper above proves that this equivalence type is
+  inhabited, but does not determine the physically aligned choice because
+  the target orbit may be nonconstant. -/
   realizedOrbitEquivChosenNormalizedPermutation :
     ∀ definition511Class k
       (supported :
@@ -245,8 +292,9 @@ private theorem tsum_fintype_sum_eq_sum_tsum
 /-! ## Fixed support-aware `k` identity -/
 
 /-- The zero-extended source orbit term and the zero-extended target
-permutation term agree at every `(class,k)`.  The proof uses the realized
-orbit equivalence on support and the explicit target-zero field off support.
+permutation term agree at every `(class,k)`.  The proof uses the physically
+aligned orbit equivalence on support and the explicit target-zero field off
+support.
 -/
 theorem rootRescaling_mul_shiftedOrbitTerm_eq_targetKTerm
     (boundary :
