@@ -2359,3 +2359,45 @@ integrated checkpoint passes a 9,171-job build, 515 umbrella imports, a
 516-file trust audit, a 515-module/974-edge layer audit, 3,972 axiom-audited
 declarations, and 6,125 blueprint declarations.  Proposition 5.12 is still
 conditional.
+
+## 29. Pointwise, concrete-source, and high-level finite adapters
+
+Three frozen modules expose exactly five new constructors.
+
+1. `Proposition512Equation533PhysicalConcreteSourceFiniteSummability.lean`
+   is frozen at 75 lines and SHA-256
+   `9fea4fe838663ee1d43edee436d22bbf3aabd74927eecb17088dd09c5049d4b7`.
+   It exposes
+   `Boltzmann.HardSphere.Definition512Equation533PhysicalConcreteSourceBoundary.of_finiteErrorClasses`.
+   At a fixed paper root this fills only `upperOrbitSummable`; equation
+   (5.15), density covariance, regular integrability, upper naturality, and
+   upper integrability remain inputs.
+2. `Proposition512Equation539PhysicalConcreteSourceOrbitFiniteSummabilityProvenance.lean`
+   is frozen at 86 lines and SHA-256
+   `2359b10f989c807deae60f1f2e24efef8d335e8f6b7b8f636cc55b28428e72ca`.
+   It exposes
+   `Boltzmann.HardSphere.Definition539PhysicalConcreteSourceOrbitAssemblyBoundary.of_finiteClasses`.
+   The common reindexing boundary, all regular class bridges, and every
+   supported actual source-tail-marginal bridge remain explicit.
+3. `Proposition512PhysicalConcreteRecurrenceHighLevelFiniteSummability.lean`
+   is frozen at 203 lines and SHA-256
+   `018a027cc28b0f95d64c640b5efb9be30a577814bfc692a86cb926eea5da4c35`.
+   It exposes exactly
+   `Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_equation529Factorized_permutationEquivariant_finiteErrorClasses`,
+   `Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_equation529ExactSectors_finiteErrorClasses`,
+   and
+   `Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_canonicalBoundedExactSectors_finiteErrorClasses`.
+
+The three high-level recurrence routes retain their factorized, sectorwise,
+or canonical equation-(5.29) data and all `sourceAssembly`, equation-(5.15),
+density, regular-integrability, upper-naturality, and upper-integrability
+requirements.  Across all five APIs, finite dependent orbits remove only
+outer class--permutation summability.  The infinite `k` series, classwise
+source provenance, `actualAssembly`, `FullFlow`, support or placement
+coverage, and the other physical and analytic boundaries are unchanged.
+The existing Proposition-5.12 theorem is the endpoint and remains
+conditional.
+
+The integrated checkpoint passes a 9,174-job build, 518 umbrella imports, a
+519-file trust audit, a 518-module/983-edge layer audit, 3,977 axiom-audited
+declarations, and 6,130 blueprint declarations.
