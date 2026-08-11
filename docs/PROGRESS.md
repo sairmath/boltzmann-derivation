@@ -4555,3 +4555,27 @@ and thereby construct
   build, 497 umbrella imports, a 498-file trust audit, a 497-module/939-edge
   layer audit, 3,923 axiom-audited declarations, and 6,076 blueprint
   declarations.
+
+## 2026-08-10 - Definition-5.7 tail-residual faithfulness
+
+- Froze
+  `Proposition512Equation537Definition511TailResidualFaithfulnessProved.lean`
+  at SHA-256
+  `f2454c8072d2ed3bb9804bbcf0bc7da4b7569ee6bf8cb8cc0acad0962784e393`
+  with 480 lines and exactly four public declarations.  All edge-order,
+  path, atom, port, and generated-component machinery is private.
+- Proved that fixing a well-formed particle line fixes its ordered edges,
+  incident atoms, and both bottom ports at those atoms, and hence every line
+  in the same complete molecule component.  The every-component-has-a-root
+  clause of Definition 5.7 supplies a fixed line in every exact-error
+  component and proves intrinsic root-fixed line rigidity.
+- Used the previously committed exact rigidity iff only at the final step to
+  prove every physical exact-error tail anchor `Faithful`.  No label
+  normalization, factorial cardinality equivalence, orbit constancy, or
+  coverage premise is used.  The dependent source-integral/operator identity
+  remains explicit.
+- Registered the exact four public names in the umbrella, declaration
+  registry, and axiom audit.  The integrated checkpoint passes a 9,154-job
+  build, 498 umbrella imports, a 499-file trust audit, a 498-module/940-edge
+  layer audit, 3,927 axiom-audited declarations, and 6,080 blueprint
+  declarations.

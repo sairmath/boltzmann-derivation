@@ -2006,3 +2006,33 @@ positivity, equation (5.15), and unconditional Proposition 5.12 also remain
 explicit.  The integrated checkpoint passes a 9,153-job build, 497 umbrella
 imports, a 498-file trust audit, a 497-module/939-edge layer audit, 3,923
 axiom-audited declarations, and 6,076 blueprint declarations.
+
+## 19. Definition-5.7 tail-residual faithfulness closure
+
+`Proposition512Equation537Definition511TailResidualFaithfulnessProved.lean`
+is frozen at SHA-256
+`f2454c8072d2ed3bb9804bbcf0bc7da4b7569ee6bf8cb8cc0acad0962784e393`,
+480 lines, and exactly four public declarations:
+`fixedLineActionPropagatesAcrossExactComponent`,
+`rootFixedLineAutomorphismRigidAt_of_exactError`,
+`anchor_rootFixedLineAutomorphismRigid`, and `anchor_faithful`.  Sixteen
+edge-order, path, atom, port, and component-relation helpers are private.
+
+The proof first recovers a canonical position for every edge in an oriented
+line path.  A fixed line therefore fixes its edges and incident atoms.  Every
+atom has exactly two bottom ports; fixing the branch on one incident line
+forces the other branch and hence every other incident line to be fixed.
+This statement propagates along the generated complete-component relation.
+The exact-error clause that every component contains a root supplies a fixed
+seed in each component and proves root-fixed line rigidity without an
+additional placement premise.  Only the final theorem uses the previously
+committed rigidity-to-faithfulness equivalence, so the proof is not circular.
+
+The canonical actual source-tail marginal residual can now obtain its
+`Faithful` field unconditionally from the exact-error anchor.  Its dependent
+integral/operator identity remains the live boundary, together with the
+strict retained-class and sector/source coherence, source integrability,
+fixed-count quotient finiteness, coverage, `FullFlow`, and later paper
+estimates.  The integrated checkpoint passes a 9,154-job build, 498 umbrella
+imports, a 499-file trust audit, a 498-module/940-edge layer audit, 3,927
+axiom-audited declarations, and 6,080 blueprint declarations.

@@ -616,3 +616,14 @@ This checkpoint records exactly the eight declarations displayed above.  The
 integrated verification has 9,153 build jobs, 497 umbrella imports, 498
 trust-audited Lean files, a 497-module/939-edge layer graph, 3,923
 axiom-audited declarations, and 6,076 blueprint declarations.
+
+## Current exact-error tail-residual faithfulness checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Definition 5.7 and equations (5.37)--(5.38), root-fixed component propagation and residual placement faithfulness | `Boltzmann.HardSphere.fixedLineActionPropagatesAcrossExactComponent`, `Boltzmann.HardSphere.rootFixedLineAutomorphismRigidAt_of_exactError`, `Boltzmann.HardSphere.anchor_rootFixedLineAutomorphismRigid`, `Boltzmann.HardSphere.anchor_faithful` | `Proposition512Equation537Definition511TailResidualFaithfulnessProved.lean`, frozen at SHA-256 `f2454c8072d2ed3bb9804bbcf0bc7da4b7569ee6bf8cb8cc0acad0962784e393`, has 480 lines and exactly this 4-name API.  Oriented line paths and exact two-bottom-port atom valence propagate a fixed line action across a complete molecule component.  The Definition-5.7 root witness in every component proves intrinsic root-fixed line rigidity and, through the previously proved iff, every physical exact-error anchor is faithful.  The proof does not use a cardinality-only permutation equivalence or orbit constancy.  The placementwise integral/operator equality remains separate |
+
+This checkpoint records exactly the four declarations displayed above.  The
+integrated verification has 9,154 build jobs, 498 umbrella imports, 499
+trust-audited Lean files, a 498-module/940-edge layer graph, 3,927
+axiom-audited declarations, and 6,080 blueprint declarations.

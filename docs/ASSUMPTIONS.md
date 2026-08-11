@@ -799,3 +799,23 @@ orbit constancy, or unconditional Proposition 5.12 is assumed.  The integrated
 checkpoint passes a 9,153-job build, 497 umbrella imports, a 498-file trust
 audit, a 497-module/939-edge layer audit, 3,923 axiom-audited declarations,
 and 6,076 blueprint declarations.
+
+## Exact-error tail-residual faithfulness
+
+`Proposition512Equation537Definition511TailResidualFaithfulnessProved.lean`
+discharges the previously explicit root-fixed line-rigidity obligation.  A
+data automorphism fixing one particle line fixes all ordered edges of that
+line, their incident atoms, both bottom ports at each atom, and therefore all
+lines in the same complete component.  Definition 5.7 supplies a root line in
+every complete component, so every root-pointwise-fixed automorphism acts
+trivially on every particle line.  The committed rigidity equivalence then
+proves every physical exact-error placement anchor `Faithful`.
+
+This adds no new external assumption and does not use normalized labels,
+cardinality-only orbit transport, or orbit constancy to infer rigidity.  The
+actual marginal boundary still requires the source-integral-to-tail-marginal
+operator equality and its analytic inputs; coverage, `FullFlow`, equation
+(5.6), positivity, and unconditional Proposition 5.12 remain open.  The
+integrated checkpoint passes a 9,154-job build, 498 umbrella imports, a
+499-file trust audit, a 498-module/940-edge layer audit, 3,927 axiom-audited
+declarations, and 6,080 blueprint declarations.
