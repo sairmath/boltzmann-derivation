@@ -3284,3 +3284,76 @@ files, a 543-module/1,034-internal-edge import DAG, 4,018 permitted-only axiom
 declarations, 6,171 blueprint declarations, English 15, and links 15 files/10
 local.  Gate 10 cleanliness passes.  This supersedes the earlier pre-staging
 pending note.
+
+## Scope after majorant wiring and actual shifted-sum automation
+
+The 111-line, two-import
+`Proposition512Equation539PhysicalPaperRootIntegratedFullFlowL1MajorantSupportBridge.lean`,
+SHA-256
+`ac8964057ab7031e55e2ff5caa3a75714b9d479fb417877d6a42387eb8dbc774`,
+has one public declaration and no private declarations.  It packages the
+exact class--permutation--`k`--non-root-point majorant family into the
+integrated FullFlow/L1 support bridge using a supplied genuine majorant
+boundary, supplied target `AEStronglyMeasurable`, and supplied
+almost-everywhere norm domination.  Its molecular scope excludes
+construction of those analytic facts, leaves off-support target zero
+explicit, and needs no second direct equation-(5.39) endpoint.
+
+The 316-line, two-import
+`Proposition512Equation539PhysicalRegularConcreteNormMajorant.lean`, SHA-256
+`5d35b8ee221f63eabfdffd379ad12d2e0398edd6f21ec73b3a1b32f9bf174fd5`,
+has two public declarations and four private declarations.  Exact
+`truncated_eq` and the finite equation-(5.29) transport fiber give the
+pointwise charted weighted unsigned bound for the regular target tail.  The
+majorant retains the literal `|AL'(F)|` multiplier; the scope contains no
+`|AL'(F)| <= 1` assumption and stops before measurability or infinite-`k`
+`L1` summability.
+
+The 391-line, three-import
+`Proposition512Equation538PhysicalActualErrorAutomaticShiftedSummabilityClassFirst.lean`,
+SHA-256
+`3a57e6bd48da521a7204c36a5b17eea76dd500aaa530b56125c6615a57547cd4`,
+has one public declaration and three private helpers.  Its boundary is the
+same all-placement actual-error class-first boundary as before, except that
+`shiftedProductNormSummable` is now proved rather than supplied.  The
+noncircular molecular chain is canonical joint `L1`, normalization residual,
+source-coherent Fubini, `assembly.nonroot_integral_tsum`, finite permutation
+summation, and finite Definition-5.11 error-class summation.
+
+Strict compilation and the respective 9,039-, 8,846-, and 8,986-job target
+builds pass; the three import-only audits expose only `Classical.choice`,
+`Quot.sound`, and `propext`.  Remaining regular scope boundaries are
+measurability of the charted weighted majorant, its permutationwise
+infinite-`k` `Definition538IntegralTsumBoundary`, and off-support
+target-to-source support inclusion.  Remaining actual scope boundaries
+include canonical joint measurability and norm-marginal integrability,
+normalization-operator conjugacy and covariance, and the other physical
+inputs.
+
+The paper's pages 48--49 move from (5.37) to (5.38) before applying
+Proposition 4.5(4) and (1.11) after tail integration toward (5.39).  This
+scope contains neither pointwise complementary-flow removal nor orbit
+constancy.  Broader physical-presentation seams and Proposition 5.12 remain
+open.
+
+## Integrated molecular verification checkpoint for this increment
+
+The unstaged `scripts/verify.sh` run passes gates 1 through 9 with 9,202
+build jobs, 546 umbrella modules, 547 trust files, a 546-module/1,041-
+internal-edge import DAG, 4,022 axiom-audited declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,175 blueprint
+declarations.  The English check passes on 15 files, and the
+documentation-link check passes on 15 files and 10 local links.  Gate 10
+records the expected generated/dependency diff in the unstaged tree; the
+exact staged check remains pending.  The concrete norm-majorant surface
+remains two public and four private declarations.
+
+### Staged molecular verification closure
+
+On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  Metrics remain 9,202 jobs, 546 umbrella modules, 547 trust
+files, a 546-module/1,041-internal-edge import DAG, 4,022 permitted-only
+axiom declarations, 6,175 blueprint declarations, English 15, and links 15
+files/10 local.  Gate 10 cleanliness passes, superseding the pre-staging
+pending note.  The concrete norm-majorant surface remains two public and
+four private declarations.

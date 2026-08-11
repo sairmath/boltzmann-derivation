@@ -3218,3 +3218,76 @@ modules, 544 trust files, a 543-module/1,034-internal-edge import DAG, 4,018
 permitted-only axiom declarations, 6,171 blueprint declarations, English 15,
 and links 15 files/10 local.  Gate 10 cleanliness passes, superseding the
 earlier pre-staging pending instruction.
+
+## Handoff after concrete regular majorant and automatic shifted summability
+
+Three production modules are now frozen.
+
+1. `Proposition512Equation539PhysicalPaperRootIntegratedFullFlowL1MajorantSupportBridge.lean`
+   is frozen at 111 lines and SHA-256
+   `ac8964057ab7031e55e2ff5caa3a75714b9d479fb417877d6a42387eb8dbc774`.
+   It has two imports, one public declaration, and no private declarations.
+   Its exact majorant dependency is class, permutation, `k`, then non-root
+   point.  Supply a genuine majorant `Definition538IntegralTsumBoundary`,
+   target `AEStronglyMeasurable` for every `k`, and almost-everywhere norm
+   domination to obtain the existing integrated support bridge.  Keep
+   off-support target zero supplied separately.  There is intentionally no
+   duplicate direct equation-(5.39) wrapper.
+2. `Proposition512Equation539PhysicalRegularConcreteNormMajorant.lean` is
+   frozen at 316 lines and SHA-256
+   `5d35b8ee221f63eabfdffd379ad12d2e0398edd6f21ec73b3a1b32f9bf174fd5`.
+   It has two imports, two public declarations, and four private
+   declarations.  Under exact `truncated_eq`, the finite equation-(5.29) flow
+   fiber gives pointwise target-norm domination by the charted weighted
+   unsigned majorant.  Preserve the factor `|AL'(F)|`: there is no available
+   `|AL'(F)| <= 1` theorem.  Do not read this result as a measurability or
+   infinite-`k` `L1` statement.
+3. `Proposition512Equation538PhysicalActualErrorAutomaticShiftedSummabilityClassFirst.lean`
+   is frozen at 391 lines and SHA-256
+   `3a57e6bd48da521a7204c36a5b17eea76dd500aaa530b56125c6615a57547cd4`.
+   It has three imports, one public declaration, and three private helpers.
+   Its public constructor is the exact prior all-placement class-first
+   constructor minus only `shiftedProductNormSummable`.  The derivation is
+   noncircular: canonical joint `L1` data lead through the normalization
+   residual and source-coherent Fubini identity to
+   `assembly.nonroot_integral_tsum`, followed by finite permutation and
+   finite Definition-5.11 error-class summation.
+
+Their strict checks and target builds pass at 9,039, 8,846, and 8,986 jobs,
+respectively, and import-only audits use only `Classical.choice`,
+`Quot.sound`, and `propext`.
+
+The next regular task is to prove `AEStronglyMeasurable` for the charted
+weighted majorant and then its permutationwise infinite-`k`
+`Definition538IntegralTsumBoundary`; the support implication needed for
+off-realized-support target zero remains independent and open.  The actual
+route no longer needs a supplied shifted-product summability proof, but it
+still needs canonical joint measurability and norm-marginal integrability,
+the normalization-operator conjugacy and covariance data, and the remaining
+literal constructor inputs.  Preserve the paper's pages-48--49 order:
+(5.37) is reordered into (5.38), and Proposition 4.5(4), with (1.11), is
+used only after tail integration toward (5.39).  Never substitute pointwise
+flow removal or orbit constancy.  Physical local/global seams and
+Proposition 5.12 are still outside this increment.
+
+## Integrated verification status for this handoff
+
+The unstaged `scripts/verify.sh` run passes gates 1 through 9.  Its exact
+counts are 9,202 build jobs, 546 umbrella modules, 547 trust-audited files, a
+546-module/1,041-internal-edge import DAG, 4,022 axiom-audited declarations
+using only `Classical.choice`, `Quot.sound`, and `propext`, and 6,175
+blueprint declarations.  The English check passes on 15 files; the
+documentation-link check passes on 15 files and 10 local links.  Gate 10
+shows the expected generated/dependency diff before staging, so the exact
+staged rerun remains the closure step.  Keep the corrected two-public and
+four-private concrete norm-majorant surface recorded above.
+
+### Staged verification closure for this handoff
+
+On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  The unchanged metrics are 9,202 jobs, 546 umbrella
+modules, 547 trust files, a 546-module/1,041-internal-edge import DAG, 4,022
+permitted-only axiom declarations, 6,175 blueprint declarations, English 15,
+and links 15 files/10 local.  Gate 10 cleanliness passes and supersedes the
+pre-staging pending instruction.  Retain the two-public/four-private concrete
+norm-majorant record.
