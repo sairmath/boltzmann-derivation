@@ -3087,3 +3087,61 @@ build or audits.  The final staged verification remains to be run.
 
 The subsequent staged verification passed all ten gates with the same
 integrated metrics above.
+
+## Handoff for the integrated support bridge and equation-(5.39) consumer
+
+Use
+`Boltzmann/HardSphere/Proposition512Equation539PhysicalPaperRootIntegratedFullFlowL1SupportBridge.lean`,
+frozen at 177 lines and SHA-256
+`35c681e467082967f96be21308079ab24d7e38a9e5a123308137ab26e5f2df80`.
+It has two direct imports and two public endpoints.
+
+For a support bridge, call
+`Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary.of_integratedFullFlowL1_canonicalNormalization_finiteClasses`.
+Supply a
+`Definition539PhysicalPaperRootRegularIntegratedFullFlowL1ConstructorBoundary`
+for each supported class, tail size, and source permutation.  The endpoint
+converts each boundary to the supported-placement equality and automatically
+reuses the canonical normalization transport and finite flattened-orbit
+summability already proved by the provenance constructor.  Keep the three
+support-side residuals literal: off-support zero, classwise Penrose/`tsum`
+compatibility, and permutationwise integral/`tsum` compatibility.
+
+For the direct paper-root conclusion, call
+`definition512Equation539PhysicalOrbitAssemblyBoundary_of_integratedFullFlowL1_paperRootClassFirst`.
+It constructs the same regular bridge internally and passes it, together
+with the existing `actualClassFirst` boundary and implicit actual assembly,
+to the literal equation-(5.39) physical orbit-assembly consumer.  Do not add
+a coverage premise, cardinality-selected transport, orbit constancy,
+cancellation, or pointwise flow-removal hypothesis; none is used here.
+
+Retain two ignored obstruction witnesses.  Seam (a) is recorded by the
+190-line `tmp/PenroseBlockRetainedBoundarySeamScratch.lean`, SHA-256
+`3f810a92d6b0fa54eb7d25e1bb005ff3e3a1346c037a01f8a5ac4eb28ed6b1ab`:
+the missing datum is the arbitrary-input, arbitrary-point identity from the
+class-first block to one concrete ambient retained equation-(5.29) operator.
+Seam (b) is recorded by the 66-line
+`tmp/LocalGlobalPresentationSeamScratch.lean`, SHA-256
+`111705e42190bc906fa09c7abd4fd460742d562786c552bf63480108fddc7ddd`:
+the local/global operator identity follows from three exact component laws
+for transport and the two multipliers, but those laws are not currently
+derived.  Both files remain ignored and must not be cited as production
+theorems.
+
+## Final integrated verification checkpoint
+
+The integrated checkpoint passes a 9,197-job build, 541 umbrella imports, a
+542-file trust audit, a 541-module/1,030-internal-edge layer audit, 4,016
+axiom-audited declarations using only `Classical.choice`, `Quot.sound`, and
+`propext`, 6,169 blueprint declarations, the English check on 15 files, and
+the documentation-link check on 15 files and 10 local links.
+
+Verification gates 1 through 9 passed.  Gate 10 reported only the expected
+diff because the integrated generated files had not yet been staged.  Run
+the final staged verification after staging the exact checkpoint paths.
+
+### Staged verification closure
+
+On the exact nine-path staged index, `scripts/verify.sh` passed all ten gates
+with exit code 0 and the same counts recorded above.  Gate 10's cleanliness
+check passed.  This result supersedes the staged-rerun instruction above.

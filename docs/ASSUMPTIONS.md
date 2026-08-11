@@ -1833,3 +1833,59 @@ build or audits.  The final staged verification remains to be run.
 
 The subsequent staged verification passed all ten gates with the same
 integrated metrics above.
+
+## Integrated FullFlow/L1 support-bridge checkpoint
+
+The 177-line
+`Boltzmann/HardSphere/Proposition512Equation539PhysicalPaperRootIntegratedFullFlowL1SupportBridge.lean`
+is frozen at SHA-256
+`35c681e467082967f96be21308079ab24d7e38a9e5a123308137ab26e5f2df80`.
+It has two direct imports and two public endpoints.  The first endpoint,
+`Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary.of_integratedFullFlowL1_canonicalNormalization_finiteClasses`,
+constructs the realized-support bridge from a FullFlow/L1 boundary for every
+supported placement.  The existing provenance constructor supplies the
+canonical normalization transport and finite flattened-orbit summability.
+The second endpoint,
+`definition512Equation539PhysicalOrbitAssemblyBoundary_of_integratedFullFlowL1_paperRootClassFirst`,
+feeds that bridge and the existing `actualClassFirst` boundary directly into
+the literal equation-(5.39) physical orbit assembly.
+
+The exact remaining regular inputs are off-realized-support vanishing
+`targetK_eq_zero_of_not_realizedSupport`, classwise `penrose_tsum`, and
+permutationwise `integralTsumBoundary`.  The actual-error side remains the
+existing `actualClassFirst` input and its implicit physical assembly data.
+The module assumes no coverage or cardinality surrogate, no orbit constancy,
+no aggregate cancellation, and no pointwise complementary-flow removal.
+
+Two ignored audits remain obstruction records rather than production APIs.
+The 190-line `tmp/PenroseBlockRetainedBoundarySeamScratch.lean`, SHA-256
+`3f810a92d6b0fa54eb7d25e1bb005ff3e3a1346c037a01f8a5ac4eb28ed6b1ab`,
+shows that seam (a) is exactly the all-input, all-point operator identity
+between `classFirst.penroseBlock` and the selected retained boundary's
+ambient equation-(5.29) operator; existing factorization equations do not
+determine it.  The 66-line `tmp/LocalGlobalPresentationSeamScratch.lean`,
+SHA-256
+`111705e42190bc906fa09c7abd4fd460742d562786c552bf63480108fddc7ddd`,
+reduces seam (b) to exact transport, truncated-multiplier, and
+allowed-prime-multiplier component equalities between the local retained
+presentation and the global carrier-exact realization.  Those equalities are
+not constructed by the current source APIs, so neither scratch file is
+promoted.
+
+## Final integrated verification checkpoint
+
+The integrated checkpoint passes a 9,197-job build, 541 umbrella imports, a
+542-file trust audit, a 541-module/1,030-internal-edge layer audit, 4,016
+axiom-audited declarations using only `Classical.choice`, `Quot.sound`, and
+`propext`, 6,169 blueprint declarations, the English check on 15 files, and
+the documentation-link check on 15 files and 10 local links.
+
+Verification gates 1 through 9 passed.  Gate 10 reported only the expected
+diff because the integrated generated files had not yet been staged.  The
+staged rerun remains pending.
+
+### Staged verification closure
+
+On the exact nine-path staged index, `scripts/verify.sh` passed all ten gates
+with exit code 0 and the same counts recorded above.  Gate 10's cleanliness
+check passed.  This result supersedes the pending-staged-rerun status above.
