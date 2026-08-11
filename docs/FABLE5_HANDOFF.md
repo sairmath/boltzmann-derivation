@@ -3486,3 +3486,56 @@ permitted-only axiom declarations, 6,183 blueprint declarations, English 15,
 and links 15 files/10 local.  Gate 9 explicitly skips because `Examples` is
 absent, and gate 10 is clean.  This result supersedes the pending staged-
 cleanliness note above.
+
+## First-layer class-first handoff and two exact remaining seams
+
+Use
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorFirstLayerClassFirst.lean`
+as the first-layer endpoint.  It is frozen at 110 lines and 5,121 bytes,
+SHA-256
+`be3961bd1b0a1dc1aa48aef3ad4530d9a55f4704dcc8f2246a0ea0421dc843e9`,
+with one direct import, one public theorem, and no private declaration.  The
+input `i.1 = 0` (`i.val = 0`) invokes the initial-density theorem and removes
+only the explicit previous-sector permutation-invariance argument.  Continue
+to supply identity-canonical full-tail `L1`, retained-operator normalization
+conjugacy, and positive/signed compatibility exactly as stated.
+
+Do not attempt to manufacture identity full-tail `L1` from the current
+paper-root assembly.  The ignored 123-line
+`tmp/PhysicalActualErrorIdentityCanonicalFullTailL1Audit.lean`, SHA-256
+`371e4d3820b0cd2b69f1290756f0cc0b6424e17a65dbab506db981e01fd10a58`,
+shows the strongest valid result is fixed-head tail integrability.  The
+signed `nonroot_integral_tsum` boundary controls
+`head ↦ ‖∫ tail, source‖`, not `head ↦ ∫ tail, ‖source‖`, and the broad
+Tonelli adapter adds no joint measurability or head-direction `L1` data.
+Using downstream class-first integration to recover this input would be
+circular.
+
+Keep the operator task separate.  The ignored 156-line
+`tmp/ActualRetainedOperatorComplementFiberCovarianceScratch.lean`, SHA-256
+`ec7793b3346b07b0ae7465d082f1ba55b2f123c2c1f37784b61c78b234a9f609`,
+requires an exact equivalence between the two genuine discarded-complement
+fibers and conjugacy of every corresponding strict physical error-pair
+operator.  Its `toRetainedOperatorNormalizationConjugacyBoundary` method
+then uses exact `tsum` reindexing.  Existing equation-(5.17) source
+naturality proves neither lower premise.
+
+The first-layer owner run passes strict validation, the 8,993/8,993 target
+build, the allowed-axiom audit with only `Classical.choice`, `Quot.sound`,
+and `propext`, and an independent semantic audit.  Follow the locked paper
+pages-48--49 sequence: exact tail reordering and genuine integration first;
+Proposition 4.5(4) removes complementary flow only from the integrated `L1`
+expression; equation (1.11) is applied afterward to the factorial tail
+series.  Do not use pointwise flow removal, signed cancellation, or orbit
+constancy.  These are handoff gates, not final integrated metrics.
+
+### Exact staged-index handoff closure
+
+The exact nine-path staged index passes all ten `scripts/verify.sh` gates
+with exit code 0.  Final integrated metrics are 9,209 jobs, 553 umbrella
+modules, 554 trust files, a 553-module/1,052-internal-edge import DAG, 4,031
+audited declarations restricted to `Classical.choice`, `Quot.sound`, and
+`propext`, and 6,184 blueprint declarations.  English passes on 15 files;
+documentation links pass on 15 files and 10 local links.  Gate 9 explicitly
+skips because `Examples` is absent, and gate 10 is clean.  Treat this as the
+authoritative closure of the exact staged index.

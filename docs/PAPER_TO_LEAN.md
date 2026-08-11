@@ -1353,3 +1353,31 @@ declarations, 6,183 blueprint declarations, English 15, and links 15
 files/10 local.  Gate 9 explicitly skips because `Examples` is absent, and
 gate 10 is clean.  This closure supersedes the preceding pending staged-
 cleanliness note.
+
+## First-layer and residual-seam mapping checkpoint
+
+| Paper item | Lean declaration or audit | Exact status |
+|---|---|---|
+| First positive layer in the actual-error equation-(5.38) class-first construction | `Boltzmann.HardSphere.Definition538PhysicalPaperRootActualErrorClassFirstBoundary.of_paperRoot_firstLayer_identityCanonicalFullTailL1_retainedOperatorConjugacy_automaticSubsetCovariance_finiteErrorClasses` | `Proposition512Equation538PhysicalActualErrorFirstLayerClassFirst.lean` is frozen at 110 lines and 5,121 bytes, SHA-256 `be3961bd1b0a1dc1aa48aef3ad4530d9a55f4704dcc8f2246a0ea0421dc843e9`, with one import, one public theorem, and no private declaration.  The hypothesis `i.1 = 0` derives only previous-sector permutation invariance.  Identity-canonical full-tail `L1`, retained-operator conjugacy, and positive/signed compatibility remain premises |
+| Equations (5.37)--(5.38), identity-canonical full-tail analytic input | `tmp/PhysicalActualErrorIdentityCanonicalFullTailL1Audit.lean` | The ignored 123-line audit, SHA-256 `371e4d3820b0cd2b69f1290756f0cc0b6424e17a65dbab506db981e01fd10a58`, proves the strongest noncircular specialization currently available: every fixed-head identity-canonical tail slice is integrable.  The paper-root Tonelli assembly and broad adapter do not produce joint product measurability or integrability of `head ↦ ∫ tail, ‖source‖`; their signed marginal boundary controls only `head ↦ ‖∫ tail, source‖` |
+| Equations (5.17) and (5.37)--(5.38), retained actual-error operator seam | `ScratchDefinition538PhysicalActualErrorComplementFiberPairConjugacyBoundary.toRetainedOperatorNormalizationConjugacyBoundary` | The ignored 156-line `tmp/ActualRetainedOperatorComplementFiberCovarianceScratch.lean`, SHA-256 `ec7793b3346b07b0ae7465d082f1ba55b2f123c2c1f37784b61c78b234a9f609`, shows that an exact discarded-complement-fiber equivalence and conjugacy of corresponding strict error-pair operators suffice by exact `tsum` reindexing.  Existing source naturality constructs neither datum |
+
+The first-layer owner gates pass: strict validation, the 8,993/8,993 target
+build, the axiom audit containing only `Classical.choice`, `Quot.sound`, and
+`propext`, and an independent semantic audit.  The locked pages-48--49 map
+keeps exact tail reordering and integration before Proposition 4.5(4), uses
+that proposition only for integrated complementary-flow `L1` removal, and
+then invokes equation (1.11) for the factorial tail series.  This checkpoint
+contains no pointwise flow removal, cancellation, orbit constancy, or final
+integrated metrics.
+
+### Exact staged-index mapping closure
+
+The exact nine-path staged index passes all ten `scripts/verify.sh` gates
+with exit code 0: 9,209 jobs, 553 umbrella modules, 554 trust files, a
+553-module/1,052-internal-edge import DAG, 4,031 audited declarations with
+only `Classical.choice`, `Quot.sound`, and `propext`, and 6,184 blueprint
+declarations.  English passes on 15 files and documentation links pass on 15
+files/10 local links.  Gate 9 explicitly skips because `Examples` is absent,
+and gate 10 is clean.  These are the final integrated mapping metrics for the
+exact staged index.

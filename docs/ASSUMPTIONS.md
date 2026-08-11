@@ -2256,3 +2256,53 @@ permitted-only axiom declarations, 6,183 blueprint declarations, English 15,
 and links 15 files/10 local.  Gate 9 explicitly skips because `Examples` is
 absent, and gate 10 is clean.  This closure supersedes the pending staged-
 cleanliness note immediately above.
+
+## Addendum: first-layer specialization and unchanged analytic assumptions
+
+`Proposition512Equation538PhysicalActualErrorFirstLayerClassFirst.lean` is
+frozen at 110 lines and 5,121 bytes, SHA-256
+`be3961bd1b0a1dc1aa48aef3ad4530d9a55f4704dcc8f2246a0ea0421dc843e9`,
+with one direct import, one public theorem, and no private declaration.  The
+new premise `i.1 = 0` (`i.val = 0`) identifies the first positive paper
+layer and derives the previous-sector permutation-invariance boundary from
+the initial density.  It replaces only `sectorInvariant`; it does not replace
+identity-canonical full-tail `L1`, retained-operator normalization conjugacy,
+or positive/signed compatibility.
+
+The ignored 123-line
+`tmp/PhysicalActualErrorIdentityCanonicalFullTailL1Audit.lean`, SHA-256
+`371e4d3820b0cd2b69f1290756f0cc0b6424e17a65dbab506db981e01fd10a58`,
+freezes the exact analytic assumptions still missing.  Fixed-head tail
+integrability does not imply joint measurability, and
+`head ↦ ‖∫ tail, f‖` is strictly weaker than
+`head ↦ ∫ tail, ‖f‖` in the signed setting.  A noncircular full-tail proof
+therefore still needs literal joint `AEStronglyMeasurable` and integrability
+of the exact norm marginal, or a genuinely integrable nonnegative product-
+space majorant that supplies both facts.
+
+The ignored 156-line
+`tmp/ActualRetainedOperatorComplementFiberCovarianceScratch.lean`, SHA-256
+`ec7793b3346b07b0ae7465d082f1ba55b2f123c2c1f37784b61c78b234a9f609`,
+records a separate structural assumption seam.  Exact discarded-complement-
+fiber equivalence plus pairwise strict error-operator conjugacy yields the
+retained operator conjugacy by `tsum` reindexing.  Current equation-(5.17)
+source naturality supplies neither component, so the scratch is not a
+production theorem.
+
+Owner strict checks, the 8,993/8,993 target build, the allowed-axiom audit
+restricted to `Classical.choice`, `Quot.sound`, and `propext`, and an
+independent semantic audit pass for the first-layer module.  Preserve the
+paper pages-48--49 sequence: tail reordering and genuine integration first,
+Proposition 4.5(4) only as an integrated `L1` step, and equation (1.11) only
+afterward.  No final integrated metrics are asserted here.
+
+### Exact staged-index closure
+
+The exact nine-path staged index passes `scripts/verify.sh` gates 1 through
+10 with exit code 0.  Its integrated metrics are 9,209 jobs, 553 umbrella
+modules, 554 trust files, a 553-module/1,052-internal-edge import DAG, 4,031
+axiom-audited declarations using only `Classical.choice`, `Quot.sound`, and
+`propext`, and 6,184 blueprint declarations.  English passes on 15 files,
+and documentation links pass on 15 files and 10 local links.  Gate 9 records
+the expected skip because `Examples` is absent; gate 10 is clean.  This is
+the final integrated closure for that exact staged index.
