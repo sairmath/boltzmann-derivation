@@ -1598,3 +1598,67 @@ and Proposition 5.12 remain conditional.
 The integrated checkpoint passes a 9,190-job build, 534 umbrella imports, a
 535-file trust audit, a 534-module/1,017-edge layer audit, 4,003
 axiom-audited declarations, and 6,156 blueprint declarations.
+
+## Concrete regular Penrose integral interchange and corrected source frontier
+
+`Proposition512Equation539PhysicalRegularPenroseIntegralInterchange.lean`
+is frozen at 150 lines and SHA-256
+`93c27653a629c41bcd6d777c91981f4b62741724c5839b671ce4d4114cbf7b90`.
+It has three direct imports, one public declaration, and one private helper.
+The exact public API is
+`Boltzmann.HardSphere.Definition510Equation529CarrierExactFactorizedRealization.integral_chartedArtificialPenroseOperator_eq_of_supportInjective`.
+
+The theorem has exactly two physical provenance inputs at the selected
+molecule: pointwise equality of the factorized realization's truncated
+multiplier with the associated molecule indicator, and injectivity of the
+associated prescribed flow on that indicator's support.  It then commutes an
+arbitrary parameter integral with the normalized-chart conjugate of
+`realization.toPresentation.artificialPenroseOperator`.  This is the concrete
+factorized equation-(5.29) operator only, not an arbitrary algebraic
+`Module.End` or an arbitrary carrier-exact Penrose family.  No `L1` identity,
+Fubini premise, cardinality replacement, or orbit constancy is hidden in the
+result.
+
+The locked paper fixes the source-side order of reasoning.  Proposition
+4.5(4) on PDF page 35 is equality of integrals under the transport operator.
+On PDF pages 48--49, equation (5.38) is reached after changing the summation
+order, and only then is `L1` invariance applied to the parenthesized integrated
+tail expression.  It is not a pointwise equality in the discarded tail.
+Consequently, the earlier regular supported reduction's `source_pointwise`
+field cannot be constructed from the paper's equation-(5.6)/`L1` chain.  The
+next faithful route must remain integrated: a placement-local full-flow
+bridge, retained-operator lift and chart coherence, the fixed-retained `L1`
+identity with its analytic inputs, and the concrete integral-commutation
+theorem above.
+
+The ignored audit
+`tmp/ActualNormalizationResidualConstructionScratch.lean` is frozen at
+1,047 lines and SHA-256
+`ea7937a619390d398603679f32bd7eb8c6320e32cf997bbb1b922b09fd3155fc`.
+It passes the strict warning-as-error and trust-zero check with only permitted
+axioms.  It constructs the exact placement-generated physical transport,
+the subset and label alignment, and previous signed-density covariance.  The
+former supplied multi-field normalization residual is thereby reduced to the
+single retained-operator conjugacy on that exact generated transport, via
+`ScratchDefinition538PhysicalActualErrorRetainedOperatorNormalizationConjugacyBoundary`
+and
+`ScratchDefinition538PhysicalActualErrorSourceTermNormalizationCovarianceBoundary.of_retainedOperatorConjugacy`.
+Production is deferred.  A future constructor must not regress to the old
+supplied multi-field package or replace the generated transport by a premise
+quantified over every arbitrary permutation `σ`.
+
+The retained-lift/full-flow/`L1` source bridge, construction of the two
+regular provenance inputs, production of the actual-error conjugacy, the
+remaining infinite-sum and analytic boundaries, and Proposition 5.12 remain
+conditional.
+
+Here the recorded five-field residual is the part left after fixing the
+canonical permutation to the identity; the scratch constructs four transport
+fields and reduces the fifth, source covariance, to the one operator
+conjugacy above.
+
+The final integrated checkpoint passes a 9,191-job build, 535 umbrella
+imports, a 536-file trust audit, a 535-module/1,020-internal-edge layer audit,
+4,004 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 6,157 blueprint declarations, the English check on 15 files,
+and the documentation-link check on 15 files and 10 local links.

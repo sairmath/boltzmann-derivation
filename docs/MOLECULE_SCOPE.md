@@ -2937,3 +2937,63 @@ proved molecular core.
 The integrated checkpoint passes a 9,190-job build, 534 umbrella imports, a
 535-file trust audit, a 534-module/1,017-edge layer audit, 4,003
 axiom-audited declarations, and 6,156 blueprint declarations.
+
+## Concrete equation-(5.29) integration and normalization-conjugacy scope
+
+`Proposition512Equation539PhysicalRegularPenroseIntegralInterchange.lean`
+is frozen at 150 lines and SHA-256
+`93c27653a629c41bcd6d777c91981f4b62741724c5839b671ce4d4114cbf7b90`,
+with three direct imports, one public declaration, and one private helper.
+Its API is
+`Boltzmann.HardSphere.Definition510Equation529CarrierExactFactorizedRealization.integral_chartedArtificialPenroseOperator_eq_of_supportInjective`.
+
+The molecular carrier is exact: a selected
+`Definition510Equation529CarrierExactFactorizedRealization`, one
+`Definition57OneLayerMolecule`, and one normalized line chart.  The truncated
+factor multiplier must be the same molecule indicator used by the associated
+transport, and that transport must be injective on the indicator-one support.
+Under precisely these two provenance facts, the charted artificial Penrose
+operator commutes with any parameter integral.  The scope does not include
+arbitrary linear endomorphisms, an arbitrary bare Penrose family, hidden
+`L1`/Fubini reasoning, cardinality-selected transports, or constant
+permutation orbits.
+
+The paper's transport statement is integral in scope.  Locked PDF page 35,
+Proposition 4.5(4), states preservation of the `L1` integral.  Pages 48--49
+first reorganize the source into equation (5.38), whose discarded-tail
+variables remain inside a parenthesized integral, and only then use that
+invariance.  Hence the supported regular `source_pointwise` residual lies
+outside the proved molecular content.  The faithful molecular frontier is
+an integrated composition of the full complementary flow, a concrete lift
+of the retained equation-(5.29) operator, exact normalized-chart covariance,
+the fixed-retained `L1` identity, and the new commute theorem.
+
+The ignored 1,047-line
+`tmp/ActualNormalizationResidualConstructionScratch.lean`, frozen at
+SHA-256
+`ea7937a619390d398603679f32bd7eb8c6320e32cf997bbb1b922b09fd3155fc`,
+passes strict checks with permitted axioms.  It constructs the arbitrary-
+placement-to-canonical molecule isomorphism, the induced literal ambient
+tail permutation, its exact subset and nonroot-label laws, the root-fixed
+configuration equivalence, and previous-density covariance.  After these
+constructions, the whole actual normalization package has one molecular
+obstruction: conjugacy of the retained actual-error operator along that
+generated equivalence.  Production remains deferred.  This frontier may not
+be weakened back to unrelated supplied residual fields or strengthened to
+covariance under every permutation `σ` when only the generated transport is
+needed.
+
+The concrete retained lift and full-flow assembly, the two equation-(5.29)
+provenance proofs, actual-error operator conjugacy, remaining analytic
+interfaces, and Proposition 5.12 remain outside the proved molecular core.
+
+In this count, the canonical permutation has already been fixed to the
+identity: the remaining five-field normalization residual is reduced to four
+constructed physical-transport fields plus the single generated-transport
+operator conjugacy.
+
+The final integrated checkpoint passes a 9,191-job build, 535 umbrella
+imports, a 536-file trust audit, a 535-module/1,020-internal-edge layer audit,
+4,004 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 6,157 blueprint declarations, the English check on 15 files,
+and the documentation-link check on 15 files and 10 local links.
