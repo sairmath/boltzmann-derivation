@@ -897,3 +897,25 @@ control, remaining physical and analytic data, and Proposition 5.12 remain
 conditional.  The refrozen checkpoint passes a 9,184-job build, 528 umbrella
 imports, a 529-file trust audit, a 528-module/1,007-edge layer audit, 3,994
 axiom-audited declarations, and 6,147 blueprint declarations.
+
+## Current fixed-head integrability and canonical regular transport checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Equation (5.17), equations (5.37)--(5.38), fixed-head actual-error tail slice | `Boltzmann.HardSphere.definition538PhysicalActualErrorCanonicalPlacement_tailSlice_integrable_of_paperRoot` | `Proposition512Equation538PhysicalPaperRootActualErrorTailSliceIntegrability.lean`, frozen at 184 lines and SHA-256 `53aeca550f2f28a1a8cc2421b5bde2916f86260b3934f59fea82c51827257855`, has one public theorem and two private helpers.  For a supported Definition-5.11 actual-error class, normalized-anchor permutation, discarded count, and fixed nonroot head, it proves `Integrable` for the exact literal source-tail discarded slice from the paper-root assembly's tail boundary and the source-coherent pointwise equality |
+| Remark 5.13 and equation (5.39), exact regular orbit indexing | `Boltzmann.HardSphere.regularCanonicalNormalizationPermutationTransport` | `Proposition512Equation539PhysicalRegularCanonicalNormalizationTransportProvenance.lean`, frozen at 279 lines and SHA-256 `0460da3fe35c4b32b3f5e2b5778647237f9283a864548c1f7111799cc934c174`, has two public definitions and eight private helpers.  It normalizes the source anchor with unchanged molecule data, proves equality of Definition-5.11 classes, chooses an exact Definition-3.3 isomorphism to the chosen normalized representative, and uses equality of their complete normalized physical-label sets to transport nonroot permutations.  It uses no cardinality-derived equivalence |
+| Equation (5.39), additive support-aware regular bridge | `Boltzmann.HardSphere.Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary.of_canonicalNormalization_finiteClasses` | The constructor supplies the exact permutation transport above and derives flattened-target summability from finite regular Definition-5.11 classes.  It preserves the class-first input and the four existing residual groups verbatim: supported placement physical equality, off-support target zero, Penrose `tsum` compatibility, and permutationwise integral--`tsum` interchange |
+
+The first row is not a joint full-tail `L1` theorem and does not cover an
+arbitrary admissible subset or placement.  On pages 48--49 the paper
+exchanges summation order and applies Proposition 4.5(4) `L1` invariance; it
+does not deduce joint norm control from an integrable signed marginal.  The
+remaining actual-error requirements are a joint nonroot-times-discarded
+`L1` or nonnegative-majorant Tonelli bound and exact termwise covariance
+under the root-fixed normalization permutation.  The regular bridge still
+requires supported physical equality, off-support zero, Penrose
+compatibility, and integral--`tsum` interchange.  The remaining physical
+and analytic inputs and Proposition 5.12 remain conditional.
+The integrated checkpoint passes a 9,186-job build, 530 umbrella imports, a
+531-file trust audit, a 530-module/1,011-edge layer audit, 3,997
+axiom-audited declarations, and 6,150 blueprint declarations.

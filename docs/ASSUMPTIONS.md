@@ -1418,3 +1418,57 @@ boundaries, and Proposition 5.12 remain conditional.  No new mathematical
 assumption is introduced.  The refrozen checkpoint passes a 9,184-job build,
 528 umbrella imports, a 529-file trust audit, a 528-module/1,007-edge layer
 audit, 3,994 axiom-audited declarations, and 6,147 blueprint declarations.
+
+## Fixed-head actual-error slices and canonical regular transport
+
+`Proposition512Equation538PhysicalPaperRootActualErrorTailSliceIntegrability.lean`
+is frozen at 184 lines and SHA-256
+`53aeca550f2f28a1a8cc2421b5bde2916f86260b3934f59fea82c51827257855`.
+It exposes one theorem,
+`Boltzmann.HardSphere.definition538PhysicalActualErrorCanonicalPlacement_tailSlice_integrable_of_paperRoot`,
+and keeps its two mechanical helpers private.  From the exact paper-root
+post-`L1` Tonelli assembly, the theorem proves `Integrable` for the literal
+equation-(5.17) discarded-`k` source-tail slice after fixing a supported
+Definition-5.11 actual-error class, a normalized-anchor permutation, and a
+nonroot head.  The source-coherent pointwise equality retains the normalized
+admissible subset, honest placement, source carrier, and dependent ambient
+cast.
+
+This result is deliberately only a fixed-head slice statement.  It does not
+prove joint `L1` integrability on the full nonroot-times-discarded tail, and
+it does not transport integrability to an arbitrary admissible subset and
+placement.  Pages 48--49 of the locked paper exchange summation order and
+invoke Proposition 4.5(4) for `L1` invariance; they do not derive joint norm
+control from an integrable signed marginal.  Such a reverse implication
+would be invalid in the presence of cancellation.  The remaining analytic
+input is therefore exact Tonelli control of the nonroot integral of the
+discarded-tail norm, or an equivalent integrable nonnegative majorant.  The
+remaining geometric input is termwise covariance under the root-fixed
+normalization permutation, including the operator, previous signed density,
+append/full-output coordinates, and measure-preserving transport.
+
+`Proposition512Equation539PhysicalRegularCanonicalNormalizationTransportProvenance.lean`
+is frozen at 279 lines and SHA-256
+`0460da3fe35c4b32b3f5e2b5778647237f9283a864548c1f7111799cc934c174`.
+It exposes two definitions and keeps eight helpers private.  The public
+`Boltzmann.HardSphere.regularCanonicalNormalizationPermutationTransport`
+normalizes a regular placement anchor without changing its molecule data,
+uses equality of its Definition-5.11 class with the chosen normalized
+representative, selects an exact Definition-3.3 molecule isomorphism, and
+matches their complete normalized physical-label sets.  The resulting
+source-to-target nonroot-permutation equivalence is induced by that
+isomorphism and label matching, not by equality of finite cardinalities.
+
+The public
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary.of_canonicalNormalization_finiteClasses`
+uses this exact transport and finite regular Definition-5.11 classes.  It
+removes only the indexing-equivalence input and the flattened-target
+summability input.  The class-first boundary and all four residual groups
+remain supplied without alteration: supported placement physical equality,
+off-support target zero, Penrose `tsum` compatibility, and
+permutationwise integral--`tsum` interchange.  These residuals, the joint
+actual-error `L1` input, termwise normalization covariance, the remaining
+physical and analytic boundaries, and Proposition 5.12 remain conditional.
+The integrated checkpoint passes a 9,186-job build, 530 umbrella imports, a
+531-file trust audit, a 530-module/1,011-edge layer audit, 3,997
+axiom-audited declarations, and 6,150 blueprint declarations.

@@ -2678,3 +2678,55 @@ remaining `FullFlow` provenance, and Proposition 5.12 are still conditional.
 The refrozen checkpoint passes a 9,184-job build, 528 umbrella imports, a
 529-file trust audit, a 528-module/1,007-edge layer audit, 3,994 axiom-audited
 declarations, and 6,147 blueprint declarations.
+
+## Current fixed-head and canonical-transport handoff
+
+The next actual-error analytic frontier now has a strict positive endpoint.
+`Proposition512Equation538PhysicalPaperRootActualErrorTailSliceIntegrability.lean`
+is frozen at 184 lines and SHA-256
+`53aeca550f2f28a1a8cc2421b5bde2916f86260b3934f59fea82c51827257855`.
+Its sole public theorem is
+`Boltzmann.HardSphere.definition538PhysicalActualErrorCanonicalPlacement_tailSlice_integrable_of_paperRoot`;
+two implementation helpers are private.  For every supported actual-error
+class, discarded count, normalized-anchor permutation, and fixed nonroot
+head, it transfers the paper-root assembly's tail integrability to the exact
+literal source-tail slice through the existing source-coherent pointwise
+identity.
+
+Do not use this theorem as a full-tail integrability premise.  It supplies
+only slice `Integrable`.  The paper's pages 48--49 reorder sums and cite
+Proposition 4.5(4) for `L1` invariance, but do not infer the integral of the
+joint norm from an already integrated signed marginal.  The safe next
+analytic bridge must control the nonroot integral of the discarded-tail
+norm, normally by Tonelli and a nonnegative product majorant.  A separate
+exact bridge is still needed to transport individual terms from a canonical
+normalized subset and placement to arbitrary admissible subsets and honest
+placements under the root-fixed normalization permutation.  Aggregate
+subset equality after integration is not a substitute for this termwise
+covariance.
+
+The regular indexing frontier has also advanced.
+`Proposition512Equation539PhysicalRegularCanonicalNormalizationTransportProvenance.lean`
+is frozen at 279 lines and SHA-256
+`0460da3fe35c4b32b3f5e2b5778647237f9283a864548c1f7111799cc934c174`.
+It has two public definitions and eight private helpers.  The public
+`Boltzmann.HardSphere.regularCanonicalNormalizationPermutationTransport`
+first normalizes the anchor with definitionally unchanged molecule data,
+then uses same-class provenance, an exact Definition-3.3 isomorphism, and
+equality of complete normalized physical-label sets to transport the
+nonroot-permutation carrier.  No `Fintype.card`, `Nat.card`, or arbitrary
+cardinality equivalence is used.
+
+The public constructor
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary.of_canonicalNormalization_finiteClasses`
+fills only this indexing transport and flattened-target summability from
+finite regular classes.  Continue to supply the exact class-first boundary
+and the four unchanged residual groups: supported physical placement
+equality, off-support target zero, Penrose `tsum` compatibility, and
+permutationwise integral--`tsum` interchange.  No support coverage,
+placement constancy, or new analytic interchange follows.  Joint
+actual-error `L1`, termwise normalization covariance, these four regular
+residuals, and Proposition 5.12 remain open or conditional.
+The integrated checkpoint passes a 9,186-job build, 530 umbrella imports, a
+531-file trust audit, a 530-module/1,011-edge layer audit, 3,997
+axiom-audited declarations, and 6,150 blueprint declarations.
