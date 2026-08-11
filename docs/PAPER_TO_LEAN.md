@@ -736,3 +736,19 @@ Proposition 5.12 unconditionally.  Its strict and independent audits pass.
 The integrated verification has 9,169 build jobs, 513 umbrella imports, 514
 trust-audited Lean files, a 513-module/969-edge layer graph, 3,969
 axiom-audited declarations, and 6,122 blueprint declarations.
+
+## Current regular Definition-5.11 finite-orbit checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Definitions 5.7 and 5.11 and Remark 5.13; regular class finiteness | `Boltzmann.HardSphere.definition511F_finite` | `Remark513Equation532Definition511RegularFinite.lean`, frozen at 264 lines and SHA-256 `901c3fb9aa54730a5addf50fef5278f0e936ce9c39573687a0430694f8bd90ee`, has this sole public theorem and nine private helpers.  Normalization surjects onto each fixed-count quotient fiber; the common exact cluster bounds, exact cluster forest, global collision bound, and generic bounded single-layer code make those fibers finite; the regular strict component bound gives the cap `s * Lambda * Lambda`.  No error saturation condition or additional positivity hypothesis is used |
+| Equations (5.38)--(5.39); generic and support-aware regular source-orbit bridges | `Boltzmann.HardSphere.Definition539PhysicalGlobalRegularSourceOrbitBridgeBoundary.of_finiteClasses`, `Boltzmann.HardSphere.Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary.of_finiteClasses` | `Proposition512Equation539PhysicalRegularFiniteSummabilityProvenance.lean`, frozen at 164 lines and SHA-256 `1fcdbf16cf93c2965c7e1e1104a5b78df64a219d8576d190bd73322d75115265`, exposes exactly these two constructors.  The generic constructor retains reindexing and every fixed-class bridge; the support-aware constructor retains the class-first boundary, normalized-permutation transport, supported physical equality, off-support zero theorem, Penrose compatibility, and integral--series interchange.  They fill only flattened-orbit summability from the finite regular class--permutation index |
+
+The finite outer orbit does not discharge the infinite tail-count `k` series
+or any source, support, transport, physical integral, or interchange premise.
+No third constructor is added for the concrete source assembly, whose data
+already include the generic global regular bridge.  Proposition 5.12 remains
+conditional.  Strict and independent checks pass.  The integrated
+verification has 9,171 build jobs, 515 umbrella imports, 516 trust-audited
+Lean files, a 515-module/974-edge layer graph, 3,972 axiom-audited
+declarations, and 6,125 blueprint declarations.

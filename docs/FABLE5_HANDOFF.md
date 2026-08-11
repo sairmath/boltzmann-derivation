@@ -2321,3 +2321,41 @@ regular-orbit boundary, and it does not close Proposition 5.12.  Strict and
 independent audits pass.  The integrated checkpoint passes a 9,169-job build,
 513 umbrella imports, a 514-file trust audit, a 513-module/969-edge layer
 audit, 3,969 axiom-audited declarations, and 6,122 blueprint declarations.
+
+## 28. Regular Definition-5.11 finiteness and finite-orbit provenance
+
+`Remark513Equation532Definition511RegularFinite.lean` is frozen at 264
+lines and SHA-256
+`901c3fb9aa54730a5addf50fef5278f0e936ce9c39573687a0430694f8bd90ee`.
+Its only public declaration is
+`Boltzmann.HardSphere.definition511F_finite`; all nine supporting declarations
+are private.  The proof normalizes every fixed-count regular representative,
+injects the normalized carrier into the generic bounded single-layer code,
+uses the common exact cluster and forest conditions for the raw counts, and
+assembles the fibers under the bound `s * Lambda * Lambda`.  The regular
+strict component inequality `< Lambda` is sufficient.  No error-only
+saturation witness and no additional positivity assumption enter the proof.
+
+`Proposition512Equation539PhysicalRegularFiniteSummabilityProvenance.lean`
+is frozen at 164 lines and SHA-256
+`1fcdbf16cf93c2965c7e1e1104a5b78df64a219d8576d190bd73322d75115265`.
+It exposes exactly
+`Boltzmann.HardSphere.Definition539PhysicalGlobalRegularSourceOrbitBridgeBoundary.of_finiteClasses`
+and
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary.of_finiteClasses`.
+The generic adapter preserves `reindexing` and the complete `classBridge`
+family.  The paper-root adapter preserves `classFirst`, aligned permutation
+transport, supported physical term equality, off-support vanishing,
+Penrose-series compatibility, and the integral--series interchange boundary.
+Each adapter fills only its flattened regular-orbit summability field with
+`Summable.of_finite`.
+
+The natural-number tail parameter `k` remains an infinite summation problem,
+and all physical realization, source, support, transport, integral, and
+interchange premises remain explicit.  There is intentionally no third
+finite-summability assembly API: the concrete source assembly already
+contains the generic global bridge.  Strict and independent audits pass; the
+integrated checkpoint passes a 9,171-job build, 515 umbrella imports, a
+516-file trust audit, a 515-module/974-edge layer audit, 3,972 axiom-audited
+declarations, and 6,125 blueprint declarations.  Proposition 5.12 is still
+conditional.
