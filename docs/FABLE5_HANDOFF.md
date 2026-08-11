@@ -1817,3 +1817,62 @@ Proposition 5.12 theorem.
 The integrated checkpoint passes a 9,144-job build, 488 umbrella imports, a
 489-file trust audit, a 488-module/926-edge layer audit, 3,883 axiom-audited
 declarations, and 6,036 blueprint declarations.
+
+## 15. Canonical marginal and graded-summability provenance checkpoint
+
+Three frozen modules reduce the current caller-facing boundary without
+changing any paper carrier or theorem conclusion.
+
+- `Proposition512Equation538PhysicalActualErrorSourceTailMarginalProvenance.lean`
+  is frozen at SHA-256
+  `5faff2768a1ac449882d2307e19957fb4ce1c7a02323aeb3c3a871b56c56c0c3`,
+  339 lines, and exactly eight public declarations and projections. Its
+  public inventory is
+  `definition538PhysicalActualErrorNormalizedPlacement`,
+  `definition538PhysicalActualErrorNormalizedAnchor`,
+  `definition538PhysicalActualErrorNormalizedPermutationCardinalEquiv`, the
+  three-field
+  `Definition538PhysicalActualErrorCanonicalSourceTailMarginalResidualBoundary`,
+  its `faithful`, `permutationTransport`, and
+  `source_integral_eq_actualTailMarginal_integral` projections, and
+  `Definition538PhysicalActualErrorCanonicalSourceTailMarginalResidualBoundary.toBoundary`.
+  Physical support constructs the normalized placement and anchor. The
+  cardinal equivalence is intentionally not used by `toBoundary`: it has no
+  physical alignment content. The residual still asks for `Faithful`, the
+  aligned transport to the exact generally nonconstant Remark-5.13 orbit,
+  and the dependent placementwise integral equality indexed by that same
+  transport.
+- `Proposition512Equation539PhysicalActualErrorPaperRootSummabilityProvenance.lean`
+  is frozen at SHA-256
+  `99d22810a621cbc3623b4ca16282e7d22cb6e0a022a38cecb2b47db14dcf5df3`,
+  192 lines, and exactly two public declarations. The theorem retains the
+  same `z`, decomposition, realizations, density, and paper-root assembly:
+  direct upper-class summability gives the equation-(5.34) unsigned upper
+  orbit, and assembly domination gives the exact actual orbit. The smart
+  constructor combines that theorem with the source-tail-marginal provenance
+  constructor. A caller no longer passes flattened actual-orbit summability
+  separately, but still supplies the upper data, the marginal physical
+  boundary, the actual class-first boundary, and the complete assembly. No
+  source-to-orbit final equality is used to prove summability.
+- `Remark513Equation532UpperParticleCountGradedEnvelope.lean` is frozen at
+  SHA-256
+  `a7fb35be6a42380e9962490d1e349d1d6fab6a63ac082ec3f0cd4ee5b63a343a`,
+  180 lines, and exactly two public theorems. The first is the exact
+  nonnegative sigma-fiber summability equivalence for intrinsic particle-line
+  count. The second turns bounds on every finite subsum of every count fiber
+  into genuine fiber sums and closes the outer count series against a
+  summable envelope. It assumes no `Countable` or `Finite` instance; taking
+  the empty finite subset already derives envelope nonnegativity. It does not
+  construct an envelope, and the analytic boundary's signed
+  grand-canonical `n`-series remains a different object with no proved bridge.
+
+The residual physical frontier is now sharper rather than discharged. It
+contains the canonical marginal residual's faithfulness, aligned transport,
+and dependent integral equality; an actual upper-class graded envelope; the
+paper-root assembly's realized support, majorants, `FullFlow`, retained-lift,
+chart, and integral--series data; the regular aligned termwise equality;
+equation (5.15), positivity, and the final Proposition 5.12 theorem.
+
+The final integrated checkpoint passes a 9,147-job build, 491 umbrella
+imports, a 492-file trust audit, a 491-module/931-edge layer audit, 3,895
+axiom-audited declarations, and 6,048 blueprint declarations.

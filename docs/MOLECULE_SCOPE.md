@@ -1984,3 +1984,49 @@ equivalent to a summable Definition-5.11 class majorant, pointwise uniformity
 means `forall z, exists majorant_z`, and a common envelope suffices. No such
 envelope is inhabited, and the grand-canonical particle-count
 `error_series_summable` condition is a different series.
+
+## 10. Canonical marginal and particle-count grading checkpoint
+
+`Proposition512Equation538PhysicalActualErrorSourceTailMarginalProvenance.lean`
+is frozen at SHA-256
+`5faff2768a1ac449882d2307e19957fb4ce1c7a02323aeb3c3a871b56c56c0c3`
+with 339 lines and eight public declarations and projections. It changes no
+molecule quotient. Physical support places the chosen normalized
+representative in the exact retained tail fiber and thereby fixes a canonical
+anchor. The separately exposed equivalence of finite permutation carriers is
+only a cardinality result and is not used by the constructor. The generally
+nonconstant Remark-5.13 orbit still requires `Faithful`, an aligned transport,
+and the dependent source-integral-to-tail-marginal identity indexed by that
+transport. These three facts form the residual boundary; none follows from
+the molecule carrier alone.
+
+`Proposition512Equation539PhysicalActualErrorPaperRootSummabilityProvenance.lean`
+is frozen at SHA-256
+`99d22810a621cbc3623b4ca16282e7d22cb6e0a022a38cecb2b47db14dcf5df3`
+with 192 lines and two public declarations. It also changes no carrier. At
+the same `z`, equation (5.34) turns direct upper-class summability into
+summability of the complete unsigned permutation orbit, and the existing
+paper-root assembly bounds the actual orbit termwise by that orbit. The smart
+constructor therefore fills flattened actual-orbit summability internally,
+without changing the ambient bridge type or using its final source-to-orbit
+identity. Upper data, the canonical marginal residual through its bridge,
+and every assembly inhabitant remain explicit.
+
+`Remark513Equation532UpperParticleCountGradedEnvelope.lean` is frozen at
+SHA-256
+`a7fb35be6a42380e9962490d1e349d1d6fab6a63ac082ec3f0cd4ee5b63a343a`
+with 180 lines and two public theorems. Its particle-count sigma is an exact
+reindexing of the existing Definition-5.11 error quotient, not a replacement
+or finite approximation. Nonnegativity gives the exact fiber criterion.
+Bounds on all finite subsums construct genuine sums on arbitrary count
+fibers, so neither countability nor finiteness is smuggled into the molecule
+model. No graded envelope is inhabited, and no comparison with the distinct
+signed analytic particle-tail series is asserted.
+
+The final integrated checkpoint passes a 9,147-job build, 491 umbrella
+imports, a 492-file trust audit, a 491-module/931-edge layer audit, 3,895
+axiom-audited declarations, and 6,048 blueprint declarations. The remaining
+frontier is physical and analytic rather than representational: aligned
+marginal transport and its dependent integral equality, a summable graded
+upper envelope, paper-root support and `FullFlow` inhabitants, equation
+(5.6), regular termwise identification, positivity, and Proposition 5.12.
