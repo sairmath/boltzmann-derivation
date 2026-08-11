@@ -1822,3 +1822,38 @@ summability, and the explicit global equation-(5.39) identity.  The latter
 is not proved from the physical expansion.  These modules construct no
 realized-support coverage, `FullFlow`, equation-(5.6) bridge, positivity,
 global equation-(5.39) proof, or final Proposition 5.12 theorem.
+
+## 6. Current paper-root equation-(5.39) closure checkpoint
+
+The source-facing split now reaches the exact regular-plus-actual
+decomposition without changing either carrier.  Complete actual-tail
+integrability is the difference between the integrable total full-flow source
+slice and the support-aware regular tail.  The unchanged actual ambient
+series is summable because it is the difference between the complete source
+series and the regular ambient series.  Thus the target is the unique root
+epsilon factor times the regular zero-extended class-first series plus that
+unchanged actual ambient series.  No new boundary or replacement actual
+carrier is introduced.
+
+The regular equation-(5.39) bridge remains local to realized support.  Its
+chosen realized representative supplies a complete source placement orbit,
+and an explicit equivalence identifies that orbit with all nonroot
+permutations of the chosen normalized Definition-5.11 representative.  A
+separate equality identifies each factorized full-tail placement integral
+with the corresponding nonroot physical integral.  Off support, the target
+`k`-term is explicitly zero.  Penrose--`tsum`, permutationwise
+integral--`tsum`, and flattened summability hypotheses complete the proof
+that the regular source is the post-`L1` orbit.  The generally nonconstant
+orbit and its `1/q!`, root, and `1/k!` normalizations are unchanged.
+
+The final closure boundary records four facts rather than the whole global
+identity: two orbit-summability facts, the regular shifted-source bridge, and
+the unchanged actual-ambient-to-actual-orbit bridge.  The equation-(5.39)
+consumer is then derived from the exact source split.  In particular, the
+actual ambient-to-actual orbit equality is still a visible physical
+obligation.  Neither universal realized-support coverage nor `FullFlow` is
+constructed.  Locally, the former still requires an admissible realized
+placement and stability of the complete permutation orbit; the latter still
+requires complementary-flow summability and the supported equation-(5.6)
+identity.  No broad adapter, cancellation-based support converse, or orbit
+constancy is available.

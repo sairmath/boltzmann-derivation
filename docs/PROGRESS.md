@@ -4201,3 +4201,48 @@ and thereby construct
   been constructed.  The integrated checkpoint passes a 9,135-job build,
   479 umbrella imports, a 480-file trust audit, a 479-module/905-edge layer
   audit, 3,815 axiom-audited declarations, and 5,968 blueprint declarations.
+
+## 2026-08-10 - Paper-root equation-(5.39) source split and closure
+
+- Froze `Proposition512Equation539PhysicalPaperRootSourceSplit.lean` at
+  SHA-256
+  `39d29e0139f64b3db9693b58dad38f442c6fa850709d6a32de43b3c8e5b4f7b2`
+  with exactly 4 public declarations.  It adds no boundary: complete
+  actual-tail integrability is derived from the integrable total full-flow
+  source slice minus the support-aware regular tail, and actual ambient-series
+  summability is derived from complete-source summability minus regular-series
+  summability.  The target is then exactly the root-rescaled sum of the
+  regular class-first series and the unchanged actual ambient series.
+- Froze
+  `Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge.lean`
+  at SHA-256
+  `ded381fa64bd37b9c5a3a42a80233952c28ca8d863c3907b8b6052776cd3f83d`
+  with exactly 14 public declarations and projections.  Realized-orbit
+  equivalence and the permutationwise full-tail/nonroot physical equality are
+  required only on realized support, while the target `k`-term is explicitly
+  zero off support.  Penrose--`tsum`, permutationwise integral--`tsum`, and
+  flattened summability remain separate inputs.  The proofs retain the
+  generally nonconstant Remark-5.13 orbit and the exact `1/q!`, single root
+  rescaling, and `1/k!` factors, and identify the regular source with the
+  flattened post-`L1` orbit without a broad adapter or coverage claim.
+- Froze
+  `Proposition512Equation539PhysicalPaperRootGlobalIdentityClosure.lean` at
+  SHA-256
+  `6848d06c636e39e10050f34a492e51ac1218fa1624991de36d083f477a20ecc0`
+  with exactly 6 public declarations and projections.  Its boundary stores
+  four residual facts: regular post-`L1` orbit summability, unsigned
+  upper-orbit summability, the regular shifted-source equality, and the
+  unchanged actual-ambient-to-actual-orbit equality.  The consumer's global
+  equation-(5.39) identity is derived from these facts and the source split;
+  it is no longer retained as an additional closure field.
+- The actual ambient-to-actual orbit equality remains explicit.  Universal
+  realized class-tail coverage still requires an admissible realized
+  placement witness, and the regular bridge still requires complete-orbit
+  stability and its physical permutationwise identification.  The actual
+  route still depends on explicit paper-root support and `FullFlow`, whose
+  complementary-flow summability and supported equation-(5.6) identity are
+  not constructed here.  No constancy, broad coverage, positivity, or final
+  Proposition 5.12 theorem is claimed.  The integrated checkpoint passes a
+  9,138-job build, 482 umbrella imports, a 483-file trust audit, a
+  482-module/911-edge layer audit, 3,839 axiom-audited declarations, and
+  5,992 blueprint declarations.
