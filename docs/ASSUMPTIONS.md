@@ -930,3 +930,51 @@ bound or use the uninhabited C-atom/recollision incidence criterion.
 The integrated checkpoint passes a 9,162-job build, 506 umbrella imports, a
 507-file trust audit, a 506-module/954-edge layer audit, 3,958 axiom-audited
 declarations, and 6,111 blueprint declarations.
+
+## Literal bottom branches and unconditional Definition-5.11 finiteness
+
+The following three dependency-minimal modules are frozen before integration:
+
+- `Remark513Equation532Definition57BottomBranchEquiv.lean` has 1,173 lines,
+  SHA-256
+  `87e628a2eadc92dc220b9b62927e51281952e0860af6b2c405404a0dfc5a37d5`,
+  and exactly the public declarations
+  `Boltzmann.HardSphere.definition57ExactClusterBottomBranchEquiv` and
+  `Boltzmann.HardSphere.definition57ExactClusterCAtom_card_le_particle_add_recollision_toNat`.
+- `Remark513Equation532Definition57GlobalCollisionBound.lean` has 177 lines,
+  SHA-256
+  `7189735fddb4bed59bb9877478c7f3dabea6501bbe4c2abd3ff112fea696f57c`,
+  and exactly the public theorem
+  `Boltzmann.HardSphere.definition57Exact_collisionAtoms_card_le_particle_mul_Lambda_add_Gamma`.
+- `Remark513Equation532Definition511FiniteSummability.lean` has 77 lines,
+  SHA-256
+  `0bcbc43fd5a0a27b73e0fbc8c943e766364423def1546ac38db0b91aa788a53b`,
+  and exactly the public theorems
+  `Boltzmann.HardSphere.definition511FError_fixedParticleCount_finite`,
+  `Boltzmann.HardSphere.definition511FError_finite`, and
+  `Boltzmann.HardSphere.definition511FErrorEquation532UpperSummable`.
+
+The first module constructs the physical bottom-branch equivalence from the
+literal oriented traversal, ports, maximal O-segments, post-deletion bonds,
+and particle lines.  It does not manufacture an equivalence from equal finite
+cardinalities.  The construction closes the unconditional per-exact-cluster
+bound
+`#C <= particleNumber + recollisionNumber.toNat`.  The second module gives
+each collision atom its exact-cluster owner through its actual bottom port and
+uses an explicit owner-fiber equivalence to obtain
+`collisionAtoms.card <= p * (Lambda + Gamma)` for every normalized exact
+representative with particle count `p`.  Thus no separate collision-atom
+bound remains as an assumption.
+
+The third module discharges the committed raw-count finite-code premise with
+that global bound, proves every fixed-particle-count Definition-5.11 fiber
+finite, assembles the whole quotient using the paper particle-count cap, and
+derives the fixed-`z` upper class sum's summability.  The summability endpoint
+still requires the realization family, naturality family, density evolution,
+density invariance, and integrable family (as well as the fixed paper root
+`z`).  These finiteness and summability results do not construct equation
+(5.6), `FullFlow`, or Proposition 5.12.
+
+The integrated checkpoint passes a 9,165-job build, 509 umbrella imports, a
+510-file trust audit, a 509-module/959-edge layer audit, 3,964 axiom-audited
+declarations, and 6,117 blueprint declarations.

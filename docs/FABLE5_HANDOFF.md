@@ -2203,3 +2203,49 @@ bottom-branch incidence problem.
 The integrated checkpoint passes a 9,162-job build, 506 umbrella imports, a
 507-file trust audit, a 506-module/954-edge layer audit, 3,958 axiom-audited
 declarations, and 6,111 blueprint declarations.
+
+## 25. Literal bottom branches and the finite equation-(5.32) class sum
+
+Three frozen modules close the previously explicit combinatorial obstruction:
+
+1. `Remark513Equation532Definition57BottomBranchEquiv.lean` (1,173 lines,
+   SHA-256
+   `87e628a2eadc92dc220b9b62927e51281952e0860af6b2c405404a0dfc5a37d5`)
+   exposes exactly
+   `Boltzmann.HardSphere.definition57ExactClusterBottomBranchEquiv` and
+   `Boltzmann.HardSphere.definition57ExactClusterCAtom_card_le_particle_add_recollision_toNat`.
+   Its forward and inverse maps retain the actual oriented line traversal,
+   bottom C-port, maximal O-segment, post-deletion bond, and particle line.
+   The equivalence is not obtained from a cardinality equality.  It proves the
+   unconditional local estimate
+   `#C <= particleNumber + recollisionNumber.toNat` for every exact cluster.
+2. `Remark513Equation532Definition57GlobalCollisionBound.lean` (177 lines,
+   SHA-256
+   `7189735fddb4bed59bb9877478c7f3dabea6501bbe4c2abd3ff112fea696f57c`)
+   exposes exactly
+   `Boltzmann.HardSphere.definition57Exact_collisionAtoms_card_le_particle_mul_Lambda_add_Gamma`.
+   An actual bottom port assigns each C atom to an exact cluster, an explicit
+   owner-fiber equivalence identifies the fiber with that cluster's C atoms,
+   and line ownership bounds the number of exact clusters by `p`.  The result
+   is the uniform representative bound
+   `collisionAtoms.card <= p * (Lambda + Gamma)`.
+3. `Remark513Equation532Definition511FiniteSummability.lean` (77 lines,
+   SHA-256
+   `0bcbc43fd5a0a27b73e0fbc8c943e766364423def1546ac38db0b91aa788a53b`)
+   exposes exactly
+   `Boltzmann.HardSphere.definition511FError_fixedParticleCount_finite`,
+   `Boltzmann.HardSphere.definition511FError_finite`, and
+   `Boltzmann.HardSphere.definition511FErrorEquation532UpperSummable`.
+   The first theorem supplies the explicit bound above to the normalized
+   finite-code reduction; the second assembles all fixed-count fibers under
+   the paper-derived particle cap; the third applies finite-index summability
+   at a fixed paper root.
+
+The resulting fixed-`z` summability theorem has no remaining combinatorial
+premise.  It deliberately retains the exact realization family, naturality
+family, density evolution, density-invariance proof, and integrable family.
+It therefore does not itself provide those analytic or physical inputs and
+does not automatically construct equation (5.6), `FullFlow`, or Proposition
+5.12.  The integrated checkpoint passes a 9,165-job build, 509 umbrella
+imports, a 510-file trust audit, a 509-module/959-edge layer audit, 3,964
+axiom-audited declarations, and 6,117 blueprint declarations.
