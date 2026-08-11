@@ -675,3 +675,14 @@ The integrated verification has 9,161 build jobs, 505 umbrella imports, 506
 trust-audited Lean files, a 505-module/953-edge layer graph, 3,956
 axiom-audited declarations, and 6,109 blueprint declarations.  No claim of
 unconditional fixed-count quotient finiteness is made.
+
+## Current fixed-count raw-count reduction checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Definition 5.7 and Remark 5.13, fixed-count raw-carrier reduction | `Boltzmann.HardSphere.definition57Exact_fixedParticle_rawCountBounds_of_collisionAtoms_le`, `Boltzmann.HardSphere.definition511FError_fixedParticleCount_finite_of_collisionAtoms_bound` | `Remark513Equation532FixedCountRawCountReduction.lean`, frozen at SHA-256 `21234fbe21c708dbab39be71d205e4e14b1c6e885b6cf16b8b83ca9d1dbc39d9`, has 270 lines and exactly these two public theorems.  A fixed particle count `p`, the exact-cluster forest, and a collision-atom bound `B` give the explicit five bounds `B+p`, `4*(B+p)+p`, `4*(B+p)`, `p`, and `choose (p+1) 2`; a uniform such collision-atom bound then implies finiteness of the Definition-5.11 fixed-count quotient fiber.  The uniform bound is not constructed, and the separate C-atom/recollision criterion is not used |
+
+This checkpoint registers exactly the two declarations displayed above.  The
+integrated verification has 9,162 build jobs, 506 umbrella imports, 507
+trust-audited Lean files, a 506-module/954-edge layer graph, 3,958
+axiom-audited declarations, and 6,111 blueprint declarations.

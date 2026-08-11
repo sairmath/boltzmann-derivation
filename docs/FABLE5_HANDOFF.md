@@ -2180,3 +2180,26 @@ C-atom estimate nor fixed-count finiteness has been proved unconditionally.
 The integrated checkpoint passes a 9,161-job build, 505 umbrella imports, a
 506-file trust audit, a 505-module/953-edge layer audit, 3,956 axiom-audited
 declarations, and 6,109 blueprint declarations.
+
+## 24. Fixed-count raw counts from one collision-atom bound
+
+`Remark513Equation532FixedCountRawCountReduction.lean` is frozen at SHA-256
+`21234fbe21c708dbab39be71d205e4e14b1c6e885b6cf16b8b83ca9d1dbc39d9`,
+270 lines, and exactly two public theorems.  For a fixed particle count `p`
+and a collision-atom bound `B`, it proves
+`atom <= B+p`, `port <= 4*(B+p)`, `edge <= 4*(B+p)+p`, `line <= p`, and
+`link <= choose (p+1) 2`.  The proof uses the exact-cluster forest for the
+overlap-atom bound, the literal atom partition and valence, an injective
+edge-to-port-or-line code, and injective initial-link endpoint pairs.
+
+The second theorem feeds those five bounds into the committed normalized
+finite code and proves the Definition-5.11 fixed-count quotient fiber finite
+from a single uniform collision-atom bound.  That bound is not inhabited,
+and no C-atom/recollision criterion is assumed or advertised as proved.
+Thus the unique remaining count obstruction is the total collision-atom
+bound, whose current exact local reduction is the literal cluster
+bottom-branch incidence problem.
+
+The integrated checkpoint passes a 9,162-job build, 506 umbrella imports, a
+507-file trust audit, a 506-module/954-edge layer audit, 3,958 axiom-audited
+declarations, and 6,111 blueprint declarations.
