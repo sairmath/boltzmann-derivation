@@ -2531,3 +2531,33 @@ the remaining physical and analytic assumptions persist, and Proposition
 The integrated checkpoint passes a 9,176-job build, 520 umbrella imports, a
 521-file trust audit, a 520-module/987-edge layer audit, 3,979 axiom-audited
 declarations, and 6,132 blueprint declarations.
+
+## Actual-error transport into the broad normalized-tail boundary
+
+`Proposition512Equation538PhysicalIntegratedNormalizedTailReindexingActualProvenance.lean`
+is frozen at 227 lines and SHA-256
+`e33bfff6d43baf99a2ec2f4b8b5fbf929bb83f6b0ac19f2988525d9ab12b95d1`.
+Its only public declaration is
+`Boltzmann.HardSphere.Definition538PhysicalIntegratedNormalizedTailReindexingBoundary.of_paperRootActual`,
+and its two supporting declarations are private.
+
+No carrier is replaced.  The actual retained fixed-tail index in
+`actualClassFirst` is already the index used by the broad boundary, so its
+countability, term integrability, and integrated-norm summability are reused
+directly.  Physical support is representative-independent; consequently an
+unsupported error class has no residual placement, which extends the
+support-conditional covariance field to the complete actual class carrier.
+The exact lower-bound shift then transports the shifted actual product norm
+to the ambient product carrier.
+
+The regular molecule carrier remains broad.  The constructor still asks for
+its fixed-tail countability, term integrability, integrated-norm summability,
+aggregate covariance, and ambient product-norm summability.  A realized
+regular placement subtype cannot inhabit those broad obligations without a
+coverage theorem or a termwise zero-extension bridge.  Thus no infinite-`k`,
+physical, or analytic premise is erased, and Proposition 5.12 is still
+conditional.
+
+The integrated checkpoint passes a 9,177-job build, 521 umbrella imports, a
+522-file trust audit, a 521-module/988-edge layer audit, 3,980 axiom-audited
+declarations, and 6,133 blueprint declarations.

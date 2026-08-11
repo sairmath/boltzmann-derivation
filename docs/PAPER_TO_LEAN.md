@@ -790,3 +790,21 @@ unconditional.
 The integrated checkpoint passes a 9,176-job build, 520 umbrella imports, a
 521-file trust audit, a 520-module/987-edge layer audit, 3,979 axiom-audited
 declarations, and 6,132 blueprint declarations.
+
+## Current actual-provenance checkpoint for equation (5.38)
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Equation (5.38), actual half of the broad fixed-root reindexing boundary | `Boltzmann.HardSphere.Definition538PhysicalIntegratedNormalizedTailReindexingBoundary.of_paperRootActual` | `Proposition512Equation538PhysicalIntegratedNormalizedTailReindexingActualProvenance.lean`, frozen at 227 lines and SHA-256 `e33bfff6d43baf99a2ec2f4b8b5fbf929bb83f6b0ac19f2988525d9ab12b95d1`, has this sole public API and two private helpers.  From `actualClassFirst` it supplies actual fixed-tail integration, extends support-conditional covariance to the broad actual carrier by empty unsupported placement fibers, and transports shifted product-norm summability to the ambient actual `(n,class)` product.  It retains exactly five broad regular inputs: fixed-tail countability, term integrability, integrated-norm summability, aggregate subset covariance, and ambient product-norm summability |
+
+The support-aware realized regular boundary cannot be silently identified with
+the broad regular placement/complement carrier: no realized-placement
+coverage theorem or off-support termwise-zero equivalence is currently
+available.  The adapter also assumes rather than proves the infinite
+tail-count `k` control stored in the class-first and regular product-norm
+fields.  All remaining physical and analytic boundaries persist, and
+Proposition 5.12 remains conditional.
+
+The integrated checkpoint passes a 9,177-job build, 521 umbrella imports, a
+522-file trust audit, a 521-module/988-edge layer audit, 3,980 axiom-audited
+declarations, and 6,133 blueprint declarations.
