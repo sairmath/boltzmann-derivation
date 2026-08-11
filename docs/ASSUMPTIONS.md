@@ -819,3 +819,25 @@ operator equality and its analytic inputs; coverage, `FullFlow`, equation
 integrated checkpoint passes a 9,154-job build, 498 umbrella imports, a
 499-file trust audit, a 498-module/940-edge layer audit, 3,927 axiom-audited
 declarations, and 6,080 blueprint declarations.
+
+## Marginal residual and fixed-count finite reductions
+
+`Proposition512Equation538PhysicalActualErrorSourceTailMarginalFaithfulnessProved.lean`
+adds no assumption: proved exact-error faithfulness fills the aligned residual's
+`faithful` field, while the previously constructed physical permutation
+transport remains unchanged.  The sole remaining input is exactly the
+dependent source-integral-to-actual-tail-marginal equality already present in
+the boundary, with all source, sector, support, shifted-count, and
+configuration dependencies preserved.
+
+`Remark513Equation532FixedCountNormalizationFinite.lean` and
+`Remark513Equation532BoundedRawIncidenceFiniteCode.lean` are also reductions,
+not new assumptions.  The former states that finiteness of literal normalized
+fixed-count exact representatives suffices for finiteness of the quotient
+fiber.  The latter proves unconditionally that raw incidence objects with
+simultaneous bounds on all five carrier counts form a finite family.  Neither
+module proves normalized representative finiteness or the remaining
+Definition-5.7 C-atom/recollision count bound.  The integrated checkpoint
+passes a 9,157-job build, 501 umbrella imports, a 502-file trust audit, a
+501-module/945-edge layer audit, 3,932 axiom-audited declarations, and 6,085
+blueprint declarations.

@@ -2176,3 +2176,30 @@ retained-class/operator coherence and finite coding of normalized fixed-count
 error representatives.  The integrated checkpoint passes a 9,154-job build,
 498 umbrella imports, a 499-file trust audit, a 498-module/940-edge layer
 audit, 3,927 axiom-audited declarations, and 6,080 blueprint declarations.
+
+## Normalized fixed-count coverage and bounded raw-incidence codes
+
+`Remark513Equation532FixedCountNormalizationFinite.lean` defines the literal
+carrier of normalized exact-error representatives with a fixed particle-line
+count.  Canonical increasing non-root normalization covers every class in the
+corresponding Definition-5.11 quotient fiber without installing a global
+representative choice.  Therefore a `Finite` instance for that normalized
+carrier transfers to the quotient fiber.
+
+`Remark513Equation532BoundedRawIncidenceFiniteCode.lean` isolates the raw
+incidence part of that future instance.  The five carriers are already tagged
+`Fin` types.  Once atom, edge, port, line, and link counts are bounded
+simultaneously, all six functional fields are encoded in a finite product and
+the possible exact counts in a finite sigma.  This proves a genuine finite
+family rather than incorrectly inferring finiteness from individually finite
+representatives.
+
+The proof does not yet bound the five counts for every exact representative
+and does not encode `LayerData`, `InitialLinkData`, or normalized line labels.
+The outstanding mathematical count step is a sufficient local upper bound
+relating collision atoms in an exact cluster to its particle and recollision
+counts.  Separately, the new one-field marginal constructor uses the proved
+anchor faithfulness but leaves the placementwise integral/operator equality
+unchanged.  The integrated checkpoint passes a 9,157-job build, 501 umbrella
+imports, a 502-file trust audit, a 501-module/945-edge layer audit, 3,932
+axiom-audited declarations, and 6,085 blueprint declarations.
