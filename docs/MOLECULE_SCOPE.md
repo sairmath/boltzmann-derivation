@@ -2561,3 +2561,72 @@ conditional.
 The integrated checkpoint passes a 9,177-job build, 521 umbrella imports, a
 522-file trust audit, a 521-module/988-edge layer audit, 3,980 axiom-audited
 declarations, and 6,133 blueprint declarations.
+
+## Broad regular finite carriers and realized zero-extension provenance
+
+`Proposition512Equation537PhysicalRegularPairTailFinite.lean` is frozen at
+580 lines and SHA-256
+`a47ed79aa8c846ea37e69c007d15f169fd4af06ebcd3dad4ba0b0b7f02ffa7a8`.
+Its two public theorems are
+`Boltzmann.HardSphere.definition537PhysicalRegularPairTailFiberIndex_finite`
+and
+`Boltzmann.HardSphere.definition510Equation526PhysicalRegularPairClass_finite`;
+all thirty-two codec, count-bound, anchor, and fiber lemmas are private.  No
+molecule carrier or quotient is replaced.  The discarded complement is
+covered by a bounded finite code preserving its literal ambient labels,
+single layer, C-molecule condition, cluster bounds, and absence of initial
+links.  The complete broad tail index is finite, and the strict pair-class
+statement follows through the existing exact equivalence.
+
+`Proposition512Equation538PhysicalPaperRootRealizedRegularBroadProvenance.lean`
+is frozen at 579 lines and SHA-256
+`84683f34a1edd7b45cfd8327e41412dc614e2d1024756e34232cf849a96c20e1`.
+It has three public declarations and four private helpers.  The theorem
+`Boltzmann.HardSphere.definition537PhysicalRegularIntegratedSubsetSourceTerm_eq_paperRootRealizedFactorized`
+keeps the broad carrier and proves that its exact subset term is the
+realized factorized placement series after canonical zero extension.
+Unsupported broad placements vanish term by term; they are not identified
+with supported placements and no coverage theorem is assumed.  The same
+bridge lets a paper-root regular `classFirst` boundary furnish broad
+`regularCovariance` and ambient `regular_product_norm_summable` fields.
+
+The molecule-level finite result removes the earlier countability obstacle,
+but it does not manufacture analytic data.  R2 termwise `Integrable` and R3
+fixed-tail integral-norm summability remain the next chain.  Once a finite
+term family exists its summability is combinatorial, but no completed
+constructor is recorded before production verification.  Infinite-`k`
+summability, physical realization inputs, and Proposition 5.12 remain
+conditional.  No final integrated metrics are recorded here.
+
+## Complete broad reindexing from the two paper-root class-first boundaries
+
+`Proposition512Equation538PhysicalPaperRootBroadReindexingProvenance.lean`
+is frozen at 187 lines and SHA-256
+`c2a9daa1af46b160219ad1d80a0b5f4fa05a9620f060b855a283e3ac06f3a060`.
+Its two public declarations are
+`Boltzmann.HardSphere.Definition538PhysicalPaperRootRealizedRegularClassFirstBoundary.regular_term_integrable`
+and
+`Boltzmann.HardSphere.Definition538PhysicalIntegratedNormalizedTailReindexingBoundary.of_paperRoot`;
+its two finite-carrier helpers are private.
+
+The molecule carriers are unchanged.  An in-range broad regular pair is
+repackaged as its exact realized pair--subset--placement--complement index,
+so the realized fixed-tail integrability certificate applies literally.  An
+off-range pair retains its broad type but its operator is zero by the
+canonical paper-root zero extension.  Unconditional finiteness of that same
+broad carrier supplies countability and integral-norm summability.  The
+prior broad-provenance bridge supplies regular covariance and product-norm
+summability, and the existing `of_paperRootActual` adapter supplies the
+actual fields.  Consequently `regularClassFirst` and `actualClassFirst`
+construct the complete broad reindexing boundary with no extra premise, and
+the preceding historical R2/R3 obstruction is closed.
+
+This result assumes no placement coverage and performs no cardinal-only
+carrier replacement.  Infinite-`k` summability remains inside the supplied
+class-first data.  The physical construction of `classFirst`, factorization,
+integration, `localOrbit`, and `actualClassFirst` remains outside this
+adapter, as do the downstream regular fixed-class bridge, source assembly,
+`FullFlow`, and Proposition 5.12.  The integrated checkpoint passes a
+9,180-job build, 524 umbrella imports, a 525-file trust audit, a
+524-module/996-edge layer audit, 3,987 axiom-audited declarations, and 6,140
+blueprint declarations.
