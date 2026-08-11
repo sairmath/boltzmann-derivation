@@ -3673,3 +3673,76 @@ is SHA-256
 `691bf853efc847912bafa4c7a2d3998855c661dcb9a4857a6744536d4ab9c4e3`,
 219 lines, 10,752 bytes, and two direct imports.  This is the final integrated
 molecular closure of the exact 11-path staged index.
+
+## Automatic compatibility and identity-majorant molecular scope
+
+The current molecular boundary is frozen by three sources.
+
+- `Proposition512Equation538PhysicalActualErrorPaperRootPostL1AutomaticPositiveSigned.lean`
+  has 83 lines and 3,704 bytes, SHA-256
+  `9150a99b4c09a6cb025976f6bc98f4050359a3ffad998378845b6ac48119e54e`,
+  two imports, two public theorems, and no private declaration.  It generates
+  positive/signed compatibility from the Definition-4.8 data at the fine and
+  coarse paper-root post-`L1` projections.  This is not a molecular
+  covariance theorem and creates no support, full-flow, bridge, chart, or
+  integrability datum.
+- `Proposition512Equation539PhysicalPaperRootAutomaticPositiveSignedStrictClosure.lean`
+  has 67 lines and 3,291 bytes, SHA-256
+  `d2024b8261867fb562684c74126a070da0ed5b18e921ddc6088afa477f3739d6`,
+  two imports, one public theorem, and no private declaration.  It removes
+  only the independent compatibility binder from the strict equation-(5.39)
+  composition.  Both molecular source bridges and upper integrability remain
+  exactly typed inputs.
+- `Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorant.lean`
+  has 519 lines and 24,790 bytes, SHA-256
+  `22e866f1660ad4dffebd4f9c011f5335b547394f31cac5d7863c39b4c12491c3`,
+  two imports, three public declarations, and eleven private mechanics.  Its
+  molecular transport is exact: the identity anchor is normalized and has
+  no links; its Definition-5.11 particle count equals the representative
+  line count; and the two ambient carriers are propositionally equal.  The
+  identity placement and paper-root retained representatives are identified
+  only in the existing all-physical-label-preserving quotient.  The source
+  operator and supported majorant are transported in the same direction, so
+  the resulting `O1` statement changes neither the operator nor its density.
+
+Strict validation and the respective 8,945/8,945, 9,018/9,018, and
+8,965/8,965 target builds pass.  Import-only axiom checks expose only
+`Classical.choice`, `Quot.sound`, and `propext`; import, private-name,
+forbidden-token, and independent semantic audits also pass.  These are
+source-freeze gates, not integrated metrics.
+
+The majorant theorem does not manufacture product-space measurability or
+`L1`; it reduces the identity-canonical full-tail obligation to the literal
+source `AEStronglyMeasurable` proof and integrability of one exact majorant
+pullback.  Molecular normalization still has the independent retained
+actual-error operator-conjugacy seam: an honest equivalence of the genuine
+discarded-complement fibers and conjugacy of their paired strict operators
+must be supplied.  Cardinality alone, representative existence, or aggregate
+equality cannot replace this datum.
+
+The regular branch remains outside the proved core where its source bridge
+still asks for permutationwise integral--`tsum` control and the independent
+off-support target-zero implication.  Existing aggregate zero statements
+may contain cancellation and cannot yield a termwise support theorem.  The
+remaining regular and actual physical/analytic inputs and Proposition 5.12
+therefore stay conditional.
+
+The molecular use order is locked to paper pages 48--49: exact tail
+relabeling and integration first, Proposition 4.5(4) only for the integrated
+`L1` expression, and equation (1.11) only afterward for the factorial tail
+series.  No pointwise complementary-flow removal, orbit constancy, signed
+cancellation, or aggregate-to-termwise inference lies in the frozen scope.
+Final integrated metrics await root verification.
+
+### Exact 11-path staged-index molecular closure
+
+The exact 11-path staged index passes all ten `scripts/verify.sh` gates with
+exit code 0.  The authoritative integrated molecular counts are 9,215 build
+jobs, 559 umbrella modules, 560 trust-audited files, a 559-module/1,064-
+internal-edge import DAG, 4,043 audited declarations restricted to
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,196 blueprint
+declarations.  The English check passes on 15 files, and documentation links
+pass on 15 files and 10 local links.  Gate 9 skips because `Examples` is
+absent, and gate 10 is clean.  This is the final integrated molecular closure
+for the exact staged index and supersedes the pending verification note
+above; it does not enlarge the proved molecular scope.

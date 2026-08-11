@@ -3621,3 +3621,77 @@ SHA-256
 `691bf853efc847912bafa4c7a2d3998855c661dcb9a4857a6744536d4ab9c4e3`,
 219 lines, 10,752 bytes, and two direct imports.  This is the final integrated
 handoff closure of the exact 11-path staged index.
+
+## Automatic compatibility and identity-majorant handoff
+
+Use these authoritative final-byte entry points.
+
+1. `Proposition512Equation538PhysicalActualErrorPaperRootPostL1AutomaticPositiveSigned.lean`
+   is frozen at 83 lines and 3,704 bytes, SHA-256
+   `9150a99b4c09a6cb025976f6bc98f4050359a3ffad998378845b6ac48119e54e`,
+   with two imports, two public theorems, and no private declaration.  Use
+   `toActualErrorPostL1ConstructorBoundary_automaticPositiveSigned` or
+   `toActualErrorPostL1Boundary_automaticPositiveSigned`; do not request a
+   separate compatibility witness.  Continue to supply the same
+   real-correlation and Tonelli assembly data, and the same decomposition and
+   analytic boundaries at the coarse endpoint.
+2. `Proposition512Equation539PhysicalPaperRootAutomaticPositiveSignedStrictClosure.lean`
+   is frozen at 67 lines and 3,291 bytes, SHA-256
+   `d2024b8261867fb562684c74126a070da0ed5b18e921ddc6088afa477f3739d6`,
+   with two imports, one public theorem, and no private declaration.  Use
+   `definition539PhysicalPaperRootGlobalIdentityClosure_of_strictBridges_finiteUpperClass_of_data`
+   once the exact regular bridge, actual bridge, and upper integrability
+   family exist.  It removes compatibility only; it does not construct any
+   of those three inputs.
+3. `Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorant.lean`
+   is frozen at 519 lines and 24,790 bytes, SHA-256
+   `22e866f1660ad4dffebd4f9c011f5335b547394f31cac5d7863c39b4c12491c3`,
+   with two imports, three public declarations, and eleven private mechanics.
+   Use its named identity-canonical supported majorant and automatic `O1`
+   theorem.  The final endpoint closes the fixed-class, fixed-support,
+   fixed-`k` full-tail `Integrable` goal once the literal source is
+   `AEStronglyMeasurable` and the displayed majorant pullback is `Integrable`
+   on the exact tail carrier with `volume`.
+
+The source freezes pass strict checks and target builds at 8,945/8,945,
+9,018/9,018, and 8,965/8,965 jobs.  Import-only declaration/axiom probes,
+the guarded majorant private-name probe, import and forbidden-token checks,
+and independent frozen-byte semantic audits pass.  The only audited axioms
+are `Classical.choice`, `Quot.sound`, and `propext`.  Root integrated metrics
+are intentionally pending.
+
+The next analytic task is exactly the literal source
+`AEStronglyMeasurable` proof and the full-product `L1` proof for the named
+majorant.  Do not infer either from fixed-head slices or the signed integrated
+marginal.  In parallel, the retained actual-error normalization task still
+needs the genuine discarded-complement-fiber equivalence and strict
+error-pair operator conjugacy; the new majorant does not solve that molecular
+seam.
+
+Keep the regular route separate.  Its strict bridge still retains
+permutationwise integral--series control and the off-support target-zero
+implication.  Do not derive the latter from an aggregate equality, which may
+hide cancellation.  Complete those regular residuals and the remaining
+actual/physical analytic inputs before invoking the strict closure or the
+existing Proposition-5.12 consumer.
+
+Follow the locked pages-48--49 sequence: exact tail reordering and genuine
+integration yield equation (5.38); Proposition 4.5(4) removes complementary
+flow only from the integrated `L1` expression; equation (1.11) is applied
+only afterward to the factorial tail series toward equation (5.39).  Do not
+introduce pointwise flow removal, orbit constancy, signed cancellation, or
+aggregate-to-termwise reasoning.  This handoff records source progress only;
+Proposition 5.12 and final integrated verification remain open.
+
+### Exact 11-path staged-index handoff closure
+
+On the exact 11-path staged index, `scripts/verify.sh` passes gates 1 through
+10 with exit code 0.  The authoritative integrated handoff metrics are 9,215
+build jobs, 559 umbrella modules, 560 trust-audited files, a 559-module/
+1,064-internal-edge import DAG, 4,043 axiom-audited declarations depending
+only on `Classical.choice`, `Quot.sound`, and `propext`, and 6,196 blueprint
+declarations.  English passes on 15 files, and documentation links pass on 15
+files and 10 local links.  Gate 9 records the expected skip because
+`Examples` is absent, and gate 10 is clean.  This final integrated handoff
+closure supersedes the pending verification qualification immediately above;
+the remaining Proposition-5.12 mathematical obligations stay open.
