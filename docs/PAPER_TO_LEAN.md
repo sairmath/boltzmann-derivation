@@ -662,3 +662,16 @@ This checkpoint records exactly the four declarations displayed above.  The
 integrated verification has 9,159 build jobs, 503 umbrella imports, 504
 trust-audited Lean files, a 503-module/950-edge layer graph, 3,940
 axiom-audited declarations, and 6,093 blueprint declarations.
+
+## Current bounded normalized-code and C-atom reduction checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Remark 5.13 and equation (5.32), bounded normalized fixed-count finite code | `Boltzmann.HardSphere.SingleLayerData`, `Boltzmann.HardSphere.NormalizedLineLabelingAtCount`, `Boltzmann.HardSphere.BoundedSingleLayerNormalizedLabeledMolecule`, `Boltzmann.HardSphere.BoundedDefinition57ExactFErrorNormalizedFixedParticleCount`, `Boltzmann.HardSphere.singleLayerData_finite`, `Boltzmann.HardSphere.initialLinkData_finite`, `Boltzmann.HardSphere.normalizedLineLabelingAtCount_finite`, `Boltzmann.HardSphere.boundedSingleLayerNormalizedLabeledMolecule_finite`, `Boltzmann.HardSphere.boundedDefinition57ExactFErrorNormalizedFixedParticleCount_finite`, `Boltzmann.HardSphere.definition57ExactFErrorNormalizedFixedParticleCount_finite_of_rawCountBounds`, `Boltzmann.HardSphere.definition511FError_fixedParticleCount_finite_of_rawCountBounds` | `Remark513Equation532BoundedSingleLayerNormalizedFiniteCode.lean`, frozen at SHA-256 `976d138d53d596c7e677816a93b32c88c419f72b6ee3977f4a312b472f96467a`, has 391 lines, four carrier abbreviations, and seven theorems.  Single-layer dependent data, initial links, normalized labels, and normalized-representative-to-quotient transfer are closed.  The end-to-end theorem still assumes uniform atom, edge, port, line, and link count bounds explicitly; it does not prove those bounds or fixed-count finiteness unconditionally |
+| Definitions 3.13 and 5.7, C-atom/recollision finite-incidence reduction | `Boltzmann.HardSphere.Definition57ExactClusterBottomBranch`, `Boltzmann.HardSphere.Definition57ExactClusterParticleLine`, `Boltzmann.HardSphere.definition57ExactClusterCAtom_card_le_particle_add_recollision_toNat_iff_incidence`, `Boltzmann.HardSphere.definition57ExactClusterCAtom_card_add_component_eq_particle_add_recollision_toNat_iff_incidence`, `Boltzmann.HardSphere.definition57ExactClusterCAtom_card_le_particle_add_recollision_toNat_of_nonempty_bottomBranchEquiv` | `Remark513Equation532Definition57CAtomRecollisionReduction.lean`, frozen at SHA-256 `7478569b516087f51fc07d0dcf9513434b52c4fcf60fc178066ced8f87f79d53`, has 169 lines, two carrier abbreviations, and three theorems.  The target bound is equivalent to the finite incidence inequality, and the particle--recollision identity is equivalent to the exact bottom-branch double count.  The literal bottom-branch equivalence is only a sufficient condition and is not inhabited.  The remaining local obligation is traversal-first existence/uniqueness plus exhaustivity; no unconditional C-atom bound is asserted |
+
+This checkpoint registers exactly the sixteen declarations displayed above.
+The integrated verification has 9,161 build jobs, 505 umbrella imports, 506
+trust-audited Lean files, a 505-module/953-edge layer graph, 3,956
+axiom-audited declarations, and 6,109 blueprint declarations.  No claim of
+unconditional fixed-count quotient finiteness is made.

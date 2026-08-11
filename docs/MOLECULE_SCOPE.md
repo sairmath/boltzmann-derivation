@@ -2244,3 +2244,38 @@ summability and paper-root support/full-flow construction remain outside this
 module.  The integrated checkpoint passes a 9,159-job build, 503 umbrella
 imports, a 504-file trust audit, a 503-module/950-edge layer audit, 3,940
 axiom-audited declarations, and 6,093 blueprint declarations.
+
+## Bounded single-layer normalized codes and literal cluster branches
+
+`Remark513Equation532BoundedSingleLayerNormalizedFiniteCode.lean` is frozen
+at SHA-256
+`976d138d53d596c7e677816a93b32c88c419f72b6ee3977f4a312b472f96467a`,
+391 lines, four public carriers, and seven public theorems.  It changes no
+molecule carrier.  Instead it keeps the raw incidence object in a dependent
+finite sigma and records the complete single-layer `LayerData`,
+`InitialLinkData`, and normalized injective line labeling over that same raw
+carrier.  The equality proof for two `LayerData` values first identifies
+their bounds and only then compares the dependent fields.  Combined with the
+existing normalization coverage, this closes the encoding and quotient-
+transfer layers once uniform bounds on all five raw counts are supplied
+explicitly.
+
+`Remark513Equation532Definition57CAtomRecollisionReduction.lean` is frozen at
+SHA-256
+`7478569b516087f51fc07d0dcf9513434b52c4fcf60fc178066ced8f87f79d53`,
+169 lines, two public carriers, and three public theorems.  The carriers retain
+literal bottom-port identities at exact-cluster C-atoms and literal cluster
+particle lines.  The target C-atom estimate is equivalent to a finite
+incidence inequality, while the particle--recollision identity is equivalent
+to the associated exact double count.  A literal bottom-branch equivalence
+implies the bound, but the module does not construct that equivalence.
+
+The outstanding molecule-facing proof is therefore the traversal-first
+existence and uniqueness construction and exhaustivity of its classification
+into the bond-below and bottom-line branches.  The five raw bounds are not
+made implicit, and neither an unconditional C-atom bound nor unconditional
+fixed-count quotient finiteness is claimed.
+
+The integrated checkpoint passes a 9,161-job build, 505 umbrella imports, a
+506-file trust audit, a 505-module/953-edge layer audit, 3,956 axiom-audited
+declarations, and 6,109 blueprint declarations.

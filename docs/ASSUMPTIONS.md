@@ -879,3 +879,39 @@ realized support, `FullFlow`, equation (5.6), or summability across all error
 classes.  The integrated checkpoint passes a 9,159-job build, 503 umbrella
 imports, a 504-file trust audit, a 503-module/950-edge layer audit, 3,940
 axiom-audited declarations, and 6,093 blueprint declarations.
+
+## Bounded normalized finite codes and the C-atom reduction
+
+`Remark513Equation532BoundedSingleLayerNormalizedFiniteCode.lean` is frozen
+at SHA-256
+`976d138d53d596c7e677816a93b32c88c419f72b6ee3977f4a312b472f96467a`,
+391 lines, four public carrier abbreviations, and seven public theorems.  Its
+end-to-end hypotheses are simultaneous uniform bounds on the atom, edge,
+port, line, and link counts of every normalized fixed-count exact
+representative.  Under those five explicit bounds, finite dependent codes for
+single-layer `LayerData`, `InitialLinkData`, and literal normalized natural-
+number labels close the normalized exact-representative carrier.  The existing
+normalization surjection then transfers finiteness to the corresponding
+Definition-5.11 quotient fiber without installing a quotient-wide
+representative choice.
+
+`Remark513Equation532Definition57CAtomRecollisionReduction.lean` is frozen at
+SHA-256
+`7478569b516087f51fc07d0dcf9513434b52c4fcf60fc178066ced8f87f79d53`,
+169 lines, two public carrier abbreviations, and three public theorems.  The
+desired C-atom bound is proved equivalent to its finite incidence inequality,
+and the particle--recollision identity is proved equivalent to the exact
+bottom-branch double count.  A literal equivalence from retained-C-atom
+bottom branches to post-deletion bonds or cluster particle lines is only a
+sufficient premise; no inhabitant of that equivalence is constructed.
+
+Consequently neither the C-atom bound nor fixed-count quotient finiteness is
+unconditional.  The remaining local theorem-facing task is the
+traversal-first existence and uniqueness statement, together with
+exhaustivity of the bond-or-bottom-line classification, needed to inhabit the
+literal bottom-branch equivalence.  No C-atom criterion or hidden boundedness
+has been added to the assumptions.
+
+The integrated checkpoint passes a 9,161-job build, 505 umbrella imports, a
+506-file trust audit, a 505-module/953-edge layer audit, 3,956 axiom-audited
+declarations, and 6,109 blueprint declarations.
