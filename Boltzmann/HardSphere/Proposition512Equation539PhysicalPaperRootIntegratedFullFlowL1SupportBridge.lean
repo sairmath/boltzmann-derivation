@@ -1,4 +1,5 @@
 import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootRegularIntegratedFullFlowL1Constructor
+import Boltzmann.HardSphere.Proposition512Equation539PhysicalRegularConcretePenroseTsum
 import Boltzmann.HardSphere.Proposition512Equation539PhysicalPaperRootBroadOrbitAssembly
 
 /-!
@@ -10,9 +11,11 @@ one paper root.  It supplies the supported-placement equality, canonical
 normalization transport, and finite flattened-orbit summability.
 
 The remaining support-side inputs stay explicit: vanishing away from realized
-support, Penrose/tsum compatibility, and permutationwise integral/tsum
-compatibility.  In particular, this module does not infer termwise vanishing
-from an aggregate equality and does not assert orbit constancy.
+support and permutationwise integral/tsum compatibility.  Penrose/tsum
+compatibility is derived from the finite-whole-fiber property of the concrete
+factorized equation-(5.29) realization.  In particular, this module does not
+infer termwise vanishing from an aggregate equality and does not assert orbit
+constancy.
 -/
 
 namespace Boltzmann.HardSphere
@@ -31,7 +34,8 @@ namespace Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary
 /-- Construct the realized-support bridge from the exact local FullFlow,
 retained-lift, chart, and fixed-retained L1 data.  Canonical permutation
 transport and finite flattened-orbit summability come from the existing
-provenance constructor. -/
+provenance constructor; concrete Penrose/tsum compatibility comes from the
+factorized realization's finite complete transport fibers. -/
 noncomputable def of_integratedFullFlowL1_canonicalNormalization_finiteClasses
     {d s : ℕ} {parameters : Definition48Parameters}
     {data : Definition48GrandCanonicalDynamics d parameters}
@@ -65,10 +69,6 @@ noncomputable def of_integratedFullFlowL1_canonicalNormalization_finiteClasses
           definition539PhysicalPaperRootRealizedRegularTargetKTerm data i
             realization.toPresentation.artificialPenroseOperator z
               definition511Class k = 0)
-    (penrose_tsum : ∀ definition511Class,
-      Definition539RegularPostL1OrbitPenroseTsumCompatibility data realBoundary
-        i realization.toPresentation.artificialPenroseOperator
-          definition511Class z)
     (integralTsumBoundary : ∀ definition511Class permutation,
       Definition538IntegralTsumBoundary volume
         (fun k
@@ -85,7 +85,11 @@ noncomputable def of_integratedFullFlowL1_canonicalNormalization_finiteClasses
       (supportedPlacementFullFlowL1 definition511Class k supported
           sourcePermutation).toIntegratedSupportedPlacementBoundary
         |>.to_supportedPlacementFullTail_eq_nonrootPhysical)
-    targetK_eq_zero_of_not_realizedSupport penrose_tsum integralTsumBoundary
+    targetK_eq_zero_of_not_realizedSupport
+    (fun definition511Class ↦
+      realization.definition539RegularPostL1OrbitPenroseTsumCompatibility_of_finiteFiber
+        data realBoundary i definition511Class z)
+    integralTsumBoundary
 
 end Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary
 
@@ -139,10 +143,6 @@ theorem
           definition539PhysicalPaperRootRealizedRegularTargetKTerm data i
             realization.toPresentation.artificialPenroseOperator z
               definition511Class k = 0)
-    (penrose_tsum : ∀ definition511Class,
-      Definition539RegularPostL1OrbitPenroseTsumCompatibility data realBoundary
-        i realization.toPresentation.artificialPenroseOperator
-          definition511Class z)
     (integralTsumBoundary : ∀ definition511Class permutation,
       Definition538IntegralTsumBoundary volume
         (fun k
@@ -166,8 +166,7 @@ theorem
           realization.toPresentation.artificialPenroseOperator :=
     Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary.of_integratedFullFlowL1_canonicalNormalization_finiteClasses
       realization classFirst supportedPlacementFullFlowL1
-        targetK_eq_zero_of_not_realizedSupport penrose_tsum
-          integralTsumBoundary
+        targetK_eq_zero_of_not_realizedSupport integralTsumBoundary
   exact
     definition512Equation539PhysicalOrbitAssemblyBoundary_of_paperRootClassFirst
       regularBridge actualClassFirst

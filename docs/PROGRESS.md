@@ -5611,3 +5611,78 @@ and thereby construct
   gates with exit code 0 and the same counts recorded above.  Gate 10's
   cleanliness check passed.  This result supersedes the pending-staged-rerun
   status above.
+
+## 2026-08-11 - Concrete Penrose compatibility and majorant reduction
+
+- Added
+  `Proposition512Equation539PhysicalRegularConcretePenroseTsum.lean`, frozen
+  at 259 lines and SHA-256
+  `c574f0209f9e309df8f2c25c9bf7258302c106865b11d707cdedb85425017ebe`.
+  It has two direct imports, one public theorem, and three private helpers;
+  strict compilation and the 8,846-job target build pass.
+- Proved
+  `Definition510Equation529CarrierExactFactorizedRealization.definition539RegularPostL1OrbitPenroseTsumCompatibility_of_finiteFiber`.
+  The legacy concrete transport supplies universal `rawSummable`; testing
+  constant `1` forces every complete prescribed-flow preimage fiber finite.
+  A finite-sum `HasSum` transport then preserves the equation-(5.29)
+  multipliers, O-atom sign, and normalized chart.  The proof uses no
+  continuity claim for arbitrary `Module.End`, `supportInjective`,
+  `truncated_eq`, or positivity.
+- Added `Proposition512Equation538IntegralTsumMajorant.lean`, frozen at 62
+  lines and SHA-256
+  `139cae9eb5631f7f68daad780fefbc4b0e98b7192aa15c116d82cfdc6daead7b`,
+  with one import and one public theorem.
+  `Definition538IntegralTsumBoundary.of_norm_le` transfers a genuine `L1`
+  majorant boundary under termwise almost-everywhere strong measurability and
+  almost-everywhere norm domination.  It constructs the exact analytic
+  boundary and does not perform an integral/`tsum` exchange.
+- Deliberately refroze
+  `Proposition512Equation539PhysicalPaperRootIntegratedFullFlowL1SupportBridge.lean`
+  at 176 lines and SHA-256
+  `0302e163c31b977d112c0e21f1dd90ef081a4a6650163dec5fcd297815ffa442`,
+  with three direct imports and the same two public names.  This supersedes
+  its 177-line SHA-256
+  `35c681e467082967f96be21308079ab24d7e38a9e5a123308137ab26e5f2df80`
+  freeze.  Both endpoints remove the explicit `penrose_tsum` binder and
+  construct it internally; both conclusions and every other binder are
+  unchanged.
+- The remaining regular obligations are off-realized-support target
+  aggregate zero and permutationwise infinite-`k`
+  `Definition538IntegralTsumBoundary`.  The new majorant route is sufficient
+  after supplying the majorant, target measurability, and domination, none of
+  which current data construct automatically.
+- Preserved the ignored 148-line strict obstruction witness
+  `tmp/RegularOffSupportTargetZeroScratch.lean`, SHA-256
+  `395b94e2bfbf74470a53d0d85a8e0bf2f1c6ac195ef9fd6eb653030ace6be90d`.
+  It isolates the weakest missing implication as `TargetKTerm != 0 ->
+  realized source support`; it does not infer total coverage or a termwise
+  statement from aggregate cancellation.
+- The physical local/global presentation seams, concrete infinite-`k`
+  analytic construction, actual-error inputs, and Proposition 5.12 remain
+  open.  Paper pages 48--49 reorder (5.37) into (5.38) and use Proposition
+  4.5(4), together with (1.11), only after tail integration en route to
+  (5.39); they provide no pointwise complementary-flow removal or orbit
+  constancy.
+
+## 2026-08-11 - Integrated verification checkpoint
+
+- The unstaged `scripts/verify.sh` run passes gates 1 through 9: a 9,199-job
+  build, 543 umbrella modules, a 544-file trust audit, a 543-module/1,034-
+  internal-edge import DAG audit, 4,018 axiom-audited declarations using only
+  `Classical.choice`, `Quot.sound`, and `propext`, and 6,171 blueprint
+  declarations.
+- The English check passes on 15 files, and the documentation-link check
+  passes on 15 files and 10 local links.
+- Gate 10 reports the expected generated and dependency diff in the unstaged
+  tree.  This is the pre-staging state; the exact staged verification remains
+  the final closure step.
+
+### Staged verification closure
+
+- On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+  with exit code 0.  Metrics remain 9,199 jobs, 543 umbrella modules, 544
+  trust files, a 543-module/1,034-internal-edge import DAG, 4,018
+  permitted-only axiom declarations, 6,171 blueprint declarations, English
+  15, and links 15 files/10 local.
+- Gate 10 cleanliness passes.  This supersedes the earlier pre-staging
+  pending note.

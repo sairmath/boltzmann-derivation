@@ -3145,3 +3145,76 @@ the final staged verification after staging the exact checkpoint paths.
 On the exact nine-path staged index, `scripts/verify.sh` passed all ten gates
 with exit code 0 and the same counts recorded above.  Gate 10's cleanliness
 check passed.  This result supersedes the staged-rerun instruction above.
+
+## Handoff: concrete Penrose transport and integral majorant
+
+Treat the following three production freezes as one deliberate interface
+update.
+
+1. `Proposition512Equation539PhysicalRegularConcretePenroseTsum.lean` is
+   frozen at 259 lines and SHA-256
+   `c574f0209f9e309df8f2c25c9bf7258302c106865b11d707cdedb85425017ebe`.
+   It has two direct imports, one public theorem, and three private helpers;
+   strict compilation and the 8,846-job target build pass.  Call
+   `Definition510Equation529CarrierExactFactorizedRealization.definition539RegularPostL1OrbitPenroseTsumCompatibility_of_finiteFiber`
+   for the concrete equation-(5.29) regular Penrose/`tsum` boundary.  The
+   proof tests legacy universal `rawSummable` on constant `1`, obtains finite
+   complete flow fibers, and transports the genuine pointwise `HasSum`
+   through a finite sum.  Do not generalize this to continuity of arbitrary
+   `Module.End`; it uses no `supportInjective`, `truncated_eq`, or positivity.
+2. `Proposition512Equation538IntegralTsumMajorant.lean` is frozen at 62 lines
+   and SHA-256
+   `139cae9eb5631f7f68daad780fefbc4b0e98b7192aa15c116d82cfdc6daead7b`.
+   It has one direct import and one public theorem.  Use
+   `Definition538IntegralTsumBoundary.of_norm_le` only after providing a
+   genuine `L1` majorant boundary, almost-everywhere strong measurability of
+   each target term, and almost-everywhere norm domination.  The theorem
+   transfers the boundary; it does not itself exchange integral and `tsum`.
+3. The 176-line, three-import
+   `Proposition512Equation539PhysicalPaperRootIntegratedFullFlowL1SupportBridge.lean`,
+   SHA-256
+   `0302e163c31b977d112c0e21f1dd90ef081a4a6650163dec5fcd297815ffa442`,
+   supersedes its 177-line SHA-256
+   `35c681e467082967f96be21308079ab24d7e38a9e5a123308137ab26e5f2df80`
+   freeze.  Its two public names are unchanged.  Both signatures remove the
+   explicit `penrose_tsum` binder and construct that proof internally from
+   item 1; all other binders and both conclusions remain literal.
+
+Continue on either of the two remaining regular obligations.  For
+permutationwise infinite-`k` `integralTsumBoundary`, item 2 is the approved
+reduction, but the concrete majorant, target measurability, and domination
+are not yet constructed.  For off-support zero, preserve the ignored strict
+obstruction witness `tmp/RegularOffSupportTargetZeroScratch.lean`, frozen at
+148 lines and SHA-256
+`395b94e2bfbf74470a53d0d85a8e0bf2f1c6ac195ef9fd6eb653030ace6be90d`.
+Its weakest missing statement is `TargetKTerm != 0 -> realized source
+support`; available data prove neither total coverage nor a termwise result
+from aggregate cancellation.
+
+Keep the physical local/global presentation seams, infinite-`k` analysis,
+actual-error assembly and `actualClassFirst` inputs, and the final
+Proposition 5.12 closure visible.  On paper pages 48--49, (5.37) is reordered
+into (5.38), and Proposition 4.5(4), with (1.11), is used only after tail
+integration to obtain (5.39).  Do not replace that order with pointwise
+flow removal or orbit constancy.
+
+## Integrated verification status for handoff
+
+The unstaged `scripts/verify.sh` run passes gates 1 through 9.  Its exact
+counts are 9,199 build jobs, 543 umbrella modules, 544 trust-audited files,
+543 import-DAG modules with 1,034 internal edges, 4,018 axiom-audited
+declarations using only `Classical.choice`, `Quot.sound`, and `propext`, and
+6,171 blueprint declarations.  The English check passes on 15 files, and the
+documentation-link check passes on 15 files and 10 local links.  Gate 10
+shows only the expected generated/dependency diff in the pre-staging tree;
+run the final staged verification after the exact checkpoint paths are
+staged.
+
+### Staged verification closure for this update
+
+On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  The unchanged metrics are 9,199 jobs, 543 umbrella
+modules, 544 trust files, a 543-module/1,034-internal-edge import DAG, 4,018
+permitted-only axiom declarations, 6,171 blueprint declarations, English 15,
+and links 15 files/10 local.  Gate 10 cleanliness passes, superseding the
+earlier pre-staging pending instruction.
