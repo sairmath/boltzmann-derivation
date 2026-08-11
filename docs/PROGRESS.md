@@ -5221,3 +5221,32 @@ and thereby construct
 - The integrated checkpoint passes a 9,186-job build, 530 umbrella imports,
   a 531-file trust audit, a 530-module/1,011-edge layer audit, 3,997
   axiom-audited declarations, and 6,150 blueprint declarations.
+
+## 2026-08-11 - Canonical actual-error joint-L1 endpoint
+
+- Added
+  `Boltzmann/HardSphere/Proposition512Equation538PhysicalPaperRootActualErrorCanonicalJointL1.lean`,
+  frozen at 276 lines and SHA-256
+  `af9619fedcd05fc2474d747e93f5077e3f22bc8bb6d2b05c333aa044e341396b`.
+  It exposes one public theorem,
+  `Boltzmann.HardSphere.definition538PhysicalActualErrorCanonicalPlacement_fullTail_integrable_of_jointMeasurable_normMarginal`,
+  and has three private helpers.
+- The theorem keeps the literal
+  `Configuration d (|M|_p - s) × Configuration d k` product and product
+  phase volume.  The committed fixed-head theorem automatically supplies
+  every discarded-tail slice.  Joint `AEStronglyMeasurable` and
+  `Integrable` for the exact nonnegative marginal
+  `head ↦ ∫ tail, ‖sourceTerm (append head tail)‖` are the remaining
+  explicit inputs.  Product integrability and the exact measure-preserving
+  head-tail equivalence then yield the canonical full-tail `Integrable`
+  conclusion.
+- An integrable signed marginal is not used as norm control, since
+  cancellation does not bound the integral of the norm.  Slice measurability
+  also does not imply joint product measurability.
+- The result is canonical-only.  Arbitrary admissible subsets and placements
+  still require termwise root-fixed normalization covariance.  Infinite-`k`
+  control, remaining physical and analytic boundaries, and Proposition 5.12
+  remain conditional.
+- The integrated checkpoint passes a 9,187-job build, 531 umbrella imports,
+  a 532-file trust audit, a 531-module/1,012-edge layer audit, 3,998
+  axiom-audited declarations, and 6,151 blueprint declarations.
