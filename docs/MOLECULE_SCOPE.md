@@ -2416,3 +2416,40 @@ unconditional Proposition-5.12 endpoint.  Strict and independent audits
 pass.  The integrated checkpoint passes a 9,169-job build, 513 umbrella
 imports, a 514-file trust audit, a 513-module/969-edge layer audit, 3,969
 axiom-audited declarations, and 6,122 blueprint declarations.
+
+## Regular Definition-5.11 finiteness and regular-orbit adapters
+
+`Remark513Equation532Definition511RegularFinite.lean` is frozen at 264
+lines and SHA-256
+`901c3fb9aa54730a5addf50fef5278f0e936ce9c39573687a0430694f8bd90ee`.
+Its sole public theorem,
+`Boltzmann.HardSphere.definition511F_finite`, proves finiteness of the literal
+regular Definition-5.11 quotient.  Its nine helper declarations are private.
+The proof preserves the exact regular representative subtype and quotient:
+normalization changes only labels, the generic finite code retains the full
+single-layer molecule data, and the collision and particle bounds use the
+paper-facing exact cluster carriers.  The regular `< Lambda` component bound
+is used directly; no error saturation clause or additional positivity
+hypothesis is imported.
+
+`Proposition512Equation539PhysicalRegularFiniteSummabilityProvenance.lean`
+is frozen at 164 lines and SHA-256
+`1fcdbf16cf93c2965c7e1e1104a5b78df64a219d8576d190bd73322d75115265`.
+Its two public constructors are
+`Boltzmann.HardSphere.Definition539PhysicalGlobalRegularSourceOrbitBridgeBoundary.of_finiteClasses`
+and
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary.of_finiteClasses`.
+They do not change the dependent Remark-5.13 orbit carrier or its chosen
+normalized representatives.  The generic constructor retains the source
+reindexing and all fixed-class bridges.  The support-aware constructor retains
+the class-first source, normalized-permutation equivalence, supported physical
+identity, off-support zero statement, Penrose compatibility, and the
+integral--series interchange boundary.
+
+Only the finite outer class--permutation orbit is discharged.  The infinite
+tail-count `k` series and all physical and integral premises remain.  No third
+assembly constructor is needed because the concrete assembly already carries
+the generic bridge.  These modules add no unconditional Proposition-5.12
+claim.  The integrated checkpoint passes a 9,171-job build, 515 umbrella
+imports, a 516-file trust audit, a 515-module/974-edge layer audit, 3,972
+axiom-audited declarations, and 6,125 blueprint declarations.
