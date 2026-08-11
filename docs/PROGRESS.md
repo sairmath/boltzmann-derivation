@@ -4291,3 +4291,55 @@ and thereby construct
   unsigned-upper datum. The integrated checkpoint passes a 9,140-job build,
   484 umbrella imports, a 485-file trust audit, a 484-module/915-edge layer
   audit, 3,856 axiom-audited declarations, and 6,009 blueprint declarations.
+
+## 2026-08-10 - Actual source-orbit bridge and strict equation-(5.39) closure
+
+- Froze
+  `Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitBridge.lean`
+  at SHA-256
+  `c8b95b77580f95146a2ecd5780931daa119612dfe0a3a20f079b5c40d2ac589d`
+  with exactly 16 public declarations and projections. Retained-tail support
+  is the source-independent nonemptiness of the sigma of an admissible subset
+  at `(|M|_p - s) + k` and a genuine actual-error placement. The four-field
+  local boundary supplies a representative, faithfulness, transport to the
+  complete nonroot-permutation carrier, and the exact `1/k!`-weighted
+  full-tail/paper-root nonroot integral equality.
+- Reused the committed actual class-first theorem directly. The new global
+  boundary contains that boundary, the support-conditional local orbit,
+  aggregate off-support target zero, and flattened actual-orbit summability.
+  The fixed-`k`, classwise, class-first, and ambient-source endpoints retain
+  the generally nonconstant actual Remark-5.13 orbit, exact
+  `1/(|M|_p-s)!`, one `epsilon^(s(d-1))`, and `1/k!`.
+- Recorded the exact limitation of the off-support field: it states that the
+  complete finite-permutation target aggregate is zero, not that every
+  permutation term vanishes. It therefore allows cancellation and proves no
+  coverage. `flattenedTargetOrbit_summable` also remains an explicit modular
+  premise even though the later direct upper-class route supplies upper-orbit
+  summability and the consumer controls the actual orbit by domination. This
+  is current visible API redundancy, not a hidden theorem.
+- Froze `Proposition512Equation539PhysicalPaperRootStrictClosure.lean` at
+  SHA-256
+  `67afddcc17cdc7f3b452ed9d109a1c3ffcbc6cb68613d4f4d18642fa0d8062b4`
+  with exactly two public theorems:
+  `definition539PhysicalPaperRootGlobalIdentityClosure_of_strictBridges` and
+  `definition512Equation533_of_strictPaperRootSourceBridges`. The first
+  combines the strict regular and actual bridges and derives complete unsigned
+  upper-orbit summability from the direct Definition-5.11 upper-class
+  summability boundary, upper naturality, density invariance, and upper
+  integrability. The second adds equation (5.15) and regular charted
+  integrability and reaches the existing conditional equation-(5.33)
+  endpoint.
+- The remaining inhabitants stay explicit: the regular realized-support
+  orbit and permutationwise physical equality, the actual local orbit and
+  aggregate off-support zero, actual flattened summability, and the Tonelli
+  assembly's realized support, majorants, `FullFlow`, retained-lift bridge,
+  chart, tail integrability, and nonroot integral--series interchange. The
+  strict endpoint also keeps equation (5.15), density invariance, both
+  integrability families, upper naturality, and direct upper-class summability
+  visible. No coverage, `FullFlow`, supported equation-(5.6), positivity, or
+  unconditional Proposition 5.12 is inferred.
+- Registered the exact 18 new public names in the umbrella, declaration
+  registry, and axiom audit. The integrated checkpoint passes a 9,142-job
+  build, 486 umbrella imports, a 487-file trust audit, a
+  486-module/923-edge layer audit, 3,874 axiom-audited declarations, and
+  6,027 blueprint declarations.

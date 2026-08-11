@@ -519,3 +519,55 @@ actual ambient source series and the exact class-first shift
 field, paper-root realized-support family, `FullFlow`, equation-(5.6), orbit,
 or unsigned-upper data. All missing inhabitants remain internal proof
 obligations rather than bibliography-supplied assumptions.
+
+## 15. Actual source-orbit and strict equation-(5.39) checkpoint
+
+The frozen
+`Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitBridge.lean`
+has SHA-256
+`c8b95b77580f95146a2ecd5780931daa119612dfe0a3a20f079b5c40d2ac589d`
+and exactly sixteen public declarations and projections. Its retained-tail
+support is the source-independent carrier proposition that an admissible
+subset at `(|M|_p - s) + k` has a genuine actual-error placement. Under that
+support, the four-field local boundary supplies one placement, faithfulness,
+transport to the complete nonroot-permutation carrier, and the exact
+`1 / k!`-weighted full-tail/paper-root nonroot integral equality. The global
+boundary reuses the committed actual class-first boundary and adds only this
+support-conditional local family, aggregate off-support target vanishing, and
+summability of the flattened actual orbit.
+
+The off-support premise is deliberately aggregate-level. It says that the
+complete finite-permutation target `k`-sum is zero when the retained-placement
+carrier is empty; it does not say that every permutation term vanishes, and
+it proves no support or orbit coverage. The bridge preserves the exact actual
+equation-(5.17) orbit, the generally nonconstant Remark-5.13 permutation
+family, `1 / (|M|_p - s)!`, the unique root factor
+`epsilon^(s(d-1))`, and `1 / k!`. Its final theorem fills the formerly explicit
+actual-ambient-to-actual-orbit field of the equation-(5.39) closure directly.
+
+The frozen `Proposition512Equation539PhysicalPaperRootStrictClosure.lean` has
+SHA-256
+`67afddcc17cdc7f3b452ed9d109a1c3ffcbc6cb68613d4f4d18642fa0d8062b4`
+and exactly two public theorems. The first constructs the four-fact global
+closure from the strict regular and actual bridges. It derives flattened
+unsigned upper-orbit summability from the direct Definition-5.11 upper-class
+summability boundary, upper naturality, density invariance, and upper
+integrability; raw upper-orbit summability is no longer a separate premise of
+this constructor. The second enters the existing conditional equation-(5.33)
+consumer after additionally receiving equation (5.15) and the regular charted
+integrability family.
+
+These theorems add no external assumption, but their supplied bridge objects
+still expose internal construction obligations. In particular, the actual
+bridge retains `flattenedTargetOrbit_summable` as a modular premise even though
+the strict closure's direct upper-class hypothesis also yields upper-orbit
+summability and the consumer later controls the actual orbit by domination.
+This is visible API redundancy, not a hidden derivation. The actual Tonelli
+assembly still carries realized support, paper-root majorants, `FullFlow`, its
+physical bridge and chart, tail integrability, and nonroot integral--series
+interchange. The regular bridge retains its realized-support orbit and
+physical-identification inputs. Neither the source-orbit bridge nor the
+strict closure constructs coverage, `FullFlow`, the supported equation-(5.6)
+identity, positivity, or inhabitants of the remaining equation-(5.15),
+integrability, naturality, density-invariance, and direct upper-class
+summability premises. Hence no unconditional Proposition 5.12 is claimed.

@@ -1680,3 +1680,77 @@ orbit, or unsigned-upper term. The first module shows exactly how local
 coverage and a broad equation-(5.6) boundary would supply the paper-root
 full-flow data, but constructs neither premise. These boundaries must remain
 visible while the actual ambient-to-orbit equality is pursued.
+
+## 13. Actual source-orbit bridge and strict closure checkpoint
+
+Two frozen production modules close the theorem-facing equation-(5.39)
+composition without constructing the remaining physical inhabitants.
+
+- `Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitBridge.lean`
+  is frozen at SHA-256
+  `c8b95b77580f95146a2ecd5780931daa119612dfe0a3a20f079b5c40d2ac589d`
+  with exactly sixteen public declarations and projections. Its inventory is
+  `Definition539PhysicalPaperRootActualRetainedTailSupport`,
+  `Definition539PhysicalPaperRootActualLocalOrbitBoundary` and its
+  `representative`, `faithful`, `permutationTransport`, and
+  `weightedSourceIntegral_eq_paperRootActualNonrootIntegral` fields,
+  `definition539PhysicalPaperRootActualTargetKTerm`,
+  `Definition539PhysicalPaperRootActualAmbientBridgeBoundary` and its
+  `classFirst`, `localOrbit`,
+  `targetK_eq_zero_of_not_sourceSupport`, and
+  `flattenedTargetOrbit_summable` fields, and the four endpoints
+  `rootRescaling_mul_shiftedSourceTerm_eq_targetKTerm`,
+  `classwiseShiftedSourceSeries_eq_paperRootActualOrbitFiber`,
+  `classFirstShifted_eq_flattenedPaperRootActualOrbit`, and
+  `actualAmbientSource_eq_flattenedPaperRootActualOrbit` in the boundary
+  namespace.
+- Carrier support is source-independent nonemptiness of an admissible subset
+  at `(|M|_p - s) + k` together with a genuine actual-error placement. The
+  local four-field boundary is requested only under this support. It retains
+  the generally nonconstant complete nonroot-permutation orbit, the literal
+  `1 / (|M|_p - s)!`, the unique exterior
+  `epsilon^(s(d-1))`, and `1 / k!`. The bridge imports the committed actual
+  class-first result rather than duplicating fixed-tail integration or the
+  ambient-to-class-first reindexing.
+- `targetK_eq_zero_of_not_sourceSupport` is exactly an aggregate premise: the
+  complete finite-permutation target `k`-sum is zero off retained-placement
+  support. It is not permutationwise vanishing, does not rule out
+  cancellation, and supplies no coverage theorem. Likewise,
+  `flattenedTargetOrbit_summable` remains a visible modular premise. The later
+  strict closure also derives upper-orbit summability from the direct upper
+  class series and the consumer controls the actual orbit by domination, so
+  retaining this bridge-local field is explicit API redundancy and current
+  debt, not a hidden implication.
+- `Proposition512Equation539PhysicalPaperRootStrictClosure.lean` is frozen at
+  SHA-256
+  `67afddcc17cdc7f3b452ed9d109a1c3ffcbc6cb68613d4f4d18642fa0d8062b4`
+  with exactly two public theorems:
+  `definition539PhysicalPaperRootGlobalIdentityClosure_of_strictBridges` and
+  `definition512Equation533_of_strictPaperRootSourceBridges`. The first fills
+  the committed four-fact closure from the strict regular and actual bridges.
+  Its direct `Definition511FErrorEquation532UpperSummable` input, together
+  with upper naturality, density invariance, and upper integrability, derives
+  complete unsigned upper-orbit summability through equation (5.34); it does
+  not ask again for a raw upper-orbit summability field. The second adds
+  equation (5.15) and regular charted integrability and then invokes the
+  existing conditional equation-(5.33) consumer.
+
+Both strict-closure public theorems use only `propext`, `Classical.choice`, and
+`Quot.sound`. Strict direct compilation with warnings as errors and trust zero
+passes, and the frozen module target builds `9007/9007` jobs. The integrated
+checkpoint passes a 9,142-job build, 486 umbrella imports, a 487-file trust
+audit, a 486-module/923-edge layer audit, 3,874 axiom-audited declarations,
+and 6,027 blueprint declarations.
+
+The remaining final premises are still visible. The regular bridge requires
+its realized class-first boundary, complete supported orbit, permutationwise
+physical equality, and analytic flattening inputs. The actual bridge requires
+its actual class-first boundary, the four-field local orbit data, aggregate
+off-support zero, and flattened actual-orbit summability; its supplied Tonelli
+assembly still contains realized support, paper-root majorants, `FullFlow`,
+the physical retained-lift bridge, chart identification, tail integrability,
+and nonroot integral--series interchange. The strict conditional endpoint
+also keeps equation (5.15), density invariance, both integrability families,
+upper naturality, and direct upper-class summability explicit. No module here
+constructs coverage, `FullFlow`, the supported equation-(5.6) identity,
+positivity, or an unconditional Proposition 5.12 theorem.
