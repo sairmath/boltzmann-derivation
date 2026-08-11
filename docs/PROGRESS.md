@@ -4872,3 +4872,46 @@ and thereby construct
   passes a 9,171-job build, 515 umbrella imports, a 516-file trust audit, a
   515-module/974-edge layer audit, 3,972 axiom-audited declarations, and 6,125
   blueprint declarations.
+
+## Frozen pointwise, concrete-source, and high-level recurrence adapters
+
+- Froze
+  `Boltzmann/HardSphere/Proposition512Equation533PhysicalConcreteSourceFiniteSummability.lean`
+  at 75 lines and SHA-256
+  `9fea4fe838663ee1d43edee436d22bbf3aabd74927eecb17088dd09c5049d4b7`.
+  Its sole public constructor is
+  `Boltzmann.HardSphere.Definition512Equation533PhysicalConcreteSourceBoundary.of_finiteErrorClasses`.
+  It fills only fixed-root upper-orbit summability and preserves equation
+  (5.15), density covariance, regular integrability, upper naturality, and
+  upper integrability.
+- Froze
+  `Boltzmann/HardSphere/Proposition512Equation539PhysicalConcreteSourceOrbitFiniteSummabilityProvenance.lean`
+  at 86 lines and SHA-256
+  `2359b10f989c807deae60f1f2e24efef8d335e8f6b7b8f636cc55b28428e72ca`.
+  Its sole public constructor is
+  `Boltzmann.HardSphere.Definition539PhysicalConcreteSourceOrbitAssemblyBoundary.of_finiteClasses`.
+  It retains the common reindexing, every regular class bridge, and the
+  actual source-tail-marginal family for every error class, support, and
+  tail count.
+- Froze
+  `Boltzmann/HardSphere/Proposition512PhysicalConcreteRecurrenceHighLevelFiniteSummability.lean`
+  at 203 lines and SHA-256
+  `018a027cc28b0f95d64c640b5efb9be30a577814bfc692a86cb926eea5da4c35`.
+  Its exact three-name public surface is
+  `Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_equation529Factorized_permutationEquivariant_finiteErrorClasses`,
+  `Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_equation529ExactSectors_finiteErrorClasses`,
+  and
+  `Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_canonicalBoundedExactSectors_finiteErrorClasses`.
+- The high-level routes retain their factorized, sectorwise, or canonical
+  equation-(5.29) data together with `sourceAssembly`, the exact
+  equation-(5.15) and density provenance, regular integrability, upper
+  naturality, and upper integrability.  They add no duplicate Proposition-
+  5.12 endpoint.
+- Across all five constructors, finite class--permutation carriers eliminate
+  only outer dependent-orbit summability.  Infinite tail-count `k` analysis,
+  classwise physical source provenance, `actualAssembly`, `FullFlow`,
+  realization or placement coverage, and all remaining physical and analytic
+  boundaries are unchanged.  Proposition 5.12 remains conditional.
+- The integrated checkpoint passes a 9,174-job build, 518 umbrella imports,
+  a 519-file trust audit, a 518-module/983-edge layer audit, 3,977
+  axiom-audited declarations, and 6,130 blueprint declarations.

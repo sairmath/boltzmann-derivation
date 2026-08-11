@@ -1088,3 +1088,52 @@ integrated checkpoint passes a 9,171-job build, 515 umbrella imports, a
 516-file trust audit, a 515-module/974-edge layer audit, 3,972 axiom-audited
 declarations, and 6,125 blueprint declarations.  Proposition 5.12 remains
 conditional on its existing physical and analytic boundaries.
+
+## Frozen pointwise, source-assembly, and high-level recurrence adapters
+
+`Proposition512Equation533PhysicalConcreteSourceFiniteSummability.lean` is
+frozen at 75 lines and SHA-256
+`9fea4fe838663ee1d43edee436d22bbf3aabd74927eecb17088dd09c5049d4b7`.
+Its sole public constructor is
+`Boltzmann.HardSphere.Definition512Equation533PhysicalConcreteSourceBoundary.of_finiteErrorClasses`.
+For one fixed paper root, it fills only the dependent upper-orbit
+summability field.  Normalized physical equation (5.15), density covariance,
+regular integrability, upper naturality, and upper integrability remain
+explicit inputs.
+
+`Proposition512Equation539PhysicalConcreteSourceOrbitFiniteSummabilityProvenance.lean`
+is frozen at 86 lines and SHA-256
+`2359b10f989c807deae60f1f2e24efef8d335e8f6b7b8f636cc55b28428e72ca`.
+Its sole public constructor is
+`Boltzmann.HardSphere.Definition539PhysicalConcreteSourceOrbitAssemblyBoundary.of_finiteClasses`.
+It retains one common normalized-tail reindexing boundary, every fixed-class
+regular source-orbit bridge, and the actual source-tail-marginal bridge for
+every error class, physical support, and tail count `k`.  The constructor
+uses the existing regular and actual finite-orbit adapters to fill the two
+flattened summability fields; it does not replace any classwise physical
+provenance.
+
+`Proposition512PhysicalConcreteRecurrenceHighLevelFiniteSummability.lean` is
+frozen at 203 lines and SHA-256
+`018a027cc28b0f95d64c640b5efb9be30a577814bfc692a86cb926eea5da4c35`.
+Its exact three-name public surface is
+`Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_equation529Factorized_permutationEquivariant_finiteErrorClasses`,
+`Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_equation529ExactSectors_finiteErrorClasses`,
+and
+`Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_canonicalBoundedExactSectors_finiteErrorClasses`.
+They preserve respectively the factorized carrier data, the general
+sectorwise presentation, and the canonical bounded sector family.  Each also
+retains `sourceAssembly`, the applicable equation-(5.15) and density
+covariance provenance, regular integrability, upper naturality, and upper
+integrability.
+
+These five constructors use finiteness only for the outer dependent
+Definition-5.11 class--permutation orbit.  They do not discharge the infinite
+tail-count `k` analysis and do not construct `sourceAssembly`,
+`actualAssembly`, `FullFlow`, placement coverage, or any other supplied
+physical or analytic boundary.  The existing Proposition-5.12 endpoint is
+reused unchanged, and Proposition 5.12 remains conditional.
+
+The integrated checkpoint passes a 9,174-job build, 518 umbrella imports, a
+519-file trust audit, a 518-module/983-edge layer audit, 3,977 axiom-audited
+declarations, and 6,130 blueprint declarations.

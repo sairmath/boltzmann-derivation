@@ -2453,3 +2453,45 @@ the generic bridge.  These modules add no unconditional Proposition-5.12
 claim.  The integrated checkpoint passes a 9,171-job build, 515 umbrella
 imports, a 516-file trust audit, a 515-module/974-edge layer audit, 3,972
 axiom-audited declarations, and 6,125 blueprint declarations.
+
+## Pointwise and high-level finite-orbit adapters
+
+`Proposition512Equation533PhysicalConcreteSourceFiniteSummability.lean` is
+frozen at 75 lines and SHA-256
+`9fea4fe838663ee1d43edee436d22bbf3aabd74927eecb17088dd09c5049d4b7`.
+Its only public declaration is
+`Boltzmann.HardSphere.Definition512Equation533PhysicalConcreteSourceBoundary.of_finiteErrorClasses`.
+It preserves the literal pointwise equation-(5.33) boundary and fills only
+the finite error class--permutation orbit summability field.
+
+`Proposition512Equation539PhysicalConcreteSourceOrbitFiniteSummabilityProvenance.lean`
+is frozen at 86 lines and SHA-256
+`2359b10f989c807deae60f1f2e24efef8d335e8f6b7b8f636cc55b28428e72ca`.
+Its only public declaration is
+`Boltzmann.HardSphere.Definition539PhysicalConcreteSourceOrbitAssemblyBoundary.of_finiteClasses`.
+It combines the already finite regular and actual flattened orbits while
+retaining the same normalized-tail reindexing, regular class bridges, and
+actual source-tail-marginal bridges.
+
+`Proposition512PhysicalConcreteRecurrenceHighLevelFiniteSummability.lean` is
+frozen at 203 lines and SHA-256
+`018a027cc28b0f95d64c640b5efb9be30a577814bfc692a86cb926eea5da4c35`.
+Its exact public declarations are
+`Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_equation529Factorized_permutationEquivariant_finiteErrorClasses`,
+`Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_equation529ExactSectors_finiteErrorClasses`,
+and
+`Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_canonicalBoundedExactSectors_finiteErrorClasses`.
+No intermediate carrier, first-layer, dynamics-only, or bounded-factorized
+wrapper is added.
+
+None of these adapters changes a molecule carrier, quotient, representative,
+support witness, permutation, or Penrose family.  Finiteness discharges only
+the outer dependent orbit.  Infinite tail-count `k` arguments,
+`sourceAssembly`, equation-(5.15) covariance, density covariance, regular
+and upper integrability, upper naturality, `actualAssembly`, `FullFlow`, and
+coverage remain external boundaries.  No unconditional Proposition-5.12
+claim is introduced.
+
+The integrated checkpoint passes a 9,174-job build, 518 umbrella imports, a
+519-file trust audit, a 518-module/983-edge layer audit, 3,977 axiom-audited
+declarations, and 6,130 blueprint declarations.

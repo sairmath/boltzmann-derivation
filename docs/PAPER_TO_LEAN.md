@@ -752,3 +752,23 @@ conditional.  Strict and independent checks pass.  The integrated
 verification has 9,171 build jobs, 515 umbrella imports, 516 trust-audited
 Lean files, a 515-module/974-edge layer graph, 3,972 axiom-audited
 declarations, and 6,125 blueprint declarations.
+
+## Current pointwise and high-level finite-adapter checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Conditional equation (5.33), fixed paper root | `Boltzmann.HardSphere.Definition512Equation533PhysicalConcreteSourceBoundary.of_finiteErrorClasses` | `Proposition512Equation533PhysicalConcreteSourceFiniteSummability.lean`, frozen at 75 lines and SHA-256 `9fea4fe838663ee1d43edee436d22bbf3aabd74927eecb17088dd09c5049d4b7`, exposes exactly this constructor.  It fills only the finite dependent upper-orbit summability field and retains normalized physical equation (5.15), density covariance, regular integrability, upper naturality, and upper integrability |
+| Equations (5.38)--(5.39), concrete regular-plus-actual source orbit | `Boltzmann.HardSphere.Definition539PhysicalConcreteSourceOrbitAssemblyBoundary.of_finiteClasses` | `Proposition512Equation539PhysicalConcreteSourceOrbitFiniteSummabilityProvenance.lean`, frozen at 86 lines and SHA-256 `2359b10f989c807deae60f1f2e24efef8d335e8f6b7b8f636cc55b28428e72ca`, exposes exactly this constructor.  It retains the common normalized-tail reindexing boundary, every regular class bridge, and every supported actual source-tail-marginal bridge, while the existing finite regular and actual adapters fill the two flattened orbit fields |
+| Equation (5.29) inputs to the Proposition-5.12 recurrence | `Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_equation529Factorized_permutationEquivariant_finiteErrorClasses`, `Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_equation529ExactSectors_finiteErrorClasses`, `Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_canonicalBoundedExactSectors_finiteErrorClasses` | `Proposition512PhysicalConcreteRecurrenceHighLevelFiniteSummability.lean`, frozen at 203 lines and SHA-256 `018a027cc28b0f95d64c640b5efb9be30a577814bfc692a86cb926eea5da4c35`, exposes exactly these three theorem-facing routes.  Their factorized, general sectorwise, or canonical bounded equation-(5.29) data derive the same equation-(5.15) boundary as before; `sourceAssembly`, density covariance, regular integrability, upper naturality, and upper integrability remain explicit |
+
+The five constructors use finite Definition-5.11 class--permutation carriers
+only to discharge outer dependent-orbit summability.  They do not settle the
+infinite tail-count `k` series and do not construct `sourceAssembly`,
+`actualAssembly`, `FullFlow`, realization or placement coverage, or the
+remaining physical and analytic inputs.  The existing Proposition-5.12
+endpoint is reused without alteration, so Proposition 5.12 remains
+conditional.
+
+The integrated checkpoint passes a 9,174-job build, 518 umbrella imports, a
+519-file trust audit, a 518-module/983-edge layer audit, 3,977 axiom-audited
+declarations, and 6,130 blueprint declarations.
