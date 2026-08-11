@@ -999,3 +999,26 @@ imports, a 536-file trust audit, a 535-module/1,020-internal-edge layer audit,
 4,004 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
 and `propext`, 6,157 blueprint declarations, the English check on 15 files,
 and the documentation-link check on 15 files and 10 local links.
+
+## Current exact actual-error normalization provenance
+
+| Paper item | Lean declaration | Exact status |
+|---|---|---|
+| Equations (5.17) and (5.37)--(5.38), normalization of one honest actual-error placement | `Boltzmann.HardSphere.definition538PhysicalActualErrorCanonicalNormalizationTransport` | `Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorNormalizationResidualProvenance.lean`, frozen at 937 lines, 47,274 bytes, and SHA-256 `e626dda3b9d5e9584e906fb1390a8c83298e53c2d9921931237eafb5a11f1c51`, has two direct imports, three public declarations, and twenty private helpers.  It constructs a Definition-3.3 source-to-canonical isomorphism, follows its physical nonroot labels to an exact subtype equivalence, and extends that equivalence to the ambient tail with `Equiv.extendSubtype`.  The canonical permutation is definitionally `1`; the dependent result carries `PLift` proofs of exact subset transport and the pointwise tail-label law.  No cardinality-selected carrier equivalence is used |
+| Equations (5.37)--(5.38), remaining termwise operator input | `Boltzmann.HardSphere.Definition538PhysicalActualErrorRetainedOperatorNormalizationConjugacyBoundary` | The boundary has exactly one field: retained actual-error operator conjugacy along the generated coordinate transport.  It is neither an arbitrary-`sigma` premise nor a regression to the previously supplied multi-field normalization package |
+| Equations (5.37)--(5.38), reconstruction of the committed full-tail residual | `Boltzmann.HardSphere.Definition538PhysicalActualErrorRetainedOperatorNormalizationConjugacyBoundary.toFullTailNormalizationResidualBoundary` | With the one conjugacy field, explicit previous-sector permutation invariance, and explicit positive/signed compatibility, the constructor derives previous signed-density invariance and fills `Boltzmann.HardSphere.Definition538PhysicalActualErrorFullTailNormalizationResidualBoundary` |
+
+The operator conjugacy is still supplied; the paper's aggregate source
+formula and signed cancellation are not used to manufacture a termwise
+identity.  Canonical joint `AEStronglyMeasurable`, the nonnegative
+norm-marginal integrability input, downstream class-first covariance and
+infinite-`k` control, the integrated regular `FullFlow`/retained-lift route,
+and Proposition 5.12 remain conditional.  This production checkpoint
+supersedes the ignored
+`tmp/ActualNormalizationResidualConstructionScratch.lean` entry above.
+
+The final integrated checkpoint passes a 9,192-job build, 536 umbrella
+imports, a 537-file trust audit, a 536-module/1,022-internal-edge layer audit,
+4,007 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 6,160 blueprint declarations, the English check on 15 files,
+and the documentation-link check on 15 files and 10 local links.
