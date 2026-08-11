@@ -2299,3 +2299,49 @@ bottom-branch equivalence criterion.
 The integrated checkpoint passes a 9,162-job build, 506 umbrella imports, a
 507-file trust audit, a 506-module/954-edge layer audit, 3,958 axiom-audited
 declarations, and 6,111 blueprint declarations.
+
+## Literal branch classification and global C-atom partition
+
+`Remark513Equation532Definition57BottomBranchEquiv.lean` is frozen at 1,173
+lines and SHA-256
+`87e628a2eadc92dc220b9b62927e51281952e0860af6b2c405404a0dfc5a37d5`.
+Its exact public surface is
+`Boltzmann.HardSphere.definition57ExactClusterBottomBranchEquiv` and
+`Boltzmann.HardSphere.definition57ExactClusterCAtom_card_le_particle_add_recollision_toNat`.
+The equivalence classifies a C atom's literal bottom port by the containing
+maximal O-segment: a later traversal segment gives its physical
+post-deletion bond, while the traversal-first segment gives its physical
+particle line.  The inverse uses those same objects.  No carrier, orientation,
+port identity, bond identity, or line identity is replaced by a cardinal
+surrogate.  Consequently every exact cluster satisfies the unconditional
+bound `#C <= particleNumber + recollisionNumber.toNat`.
+
+`Remark513Equation532Definition57GlobalCollisionBound.lean` is frozen at 177
+lines and SHA-256
+`7189735fddb4bed59bb9877478c7f3dabea6501bbe4c2abd3ff112fea696f57c`.
+Its sole public theorem is
+`Boltzmann.HardSphere.definition57Exact_collisionAtoms_card_le_particle_mul_Lambda_add_Gamma`.
+The theorem partitions the existing collision-atom carrier by an actual
+exact-cluster owner determined from each atom's bottom port.  A private,
+explicit owner-fiber equivalence connects that implementation partition to
+the paper-facing cluster C-atom subtype.  Together with the exact cluster
+partition and the `Lambda` and `Gamma` bounds, this proves
+`collisionAtoms.card <= p * (Lambda + Gamma)` without changing the normalized
+molecule representation.
+
+`Remark513Equation532Definition511FiniteSummability.lean` is frozen at 77
+lines and SHA-256
+`0bcbc43fd5a0a27b73e0fbc8c943e766364423def1546ac38db0b91aa788a53b`.
+Its exact public surface consists of
+`Boltzmann.HardSphere.definition511FError_fixedParticleCount_finite`,
+`Boltzmann.HardSphere.definition511FError_finite`, and
+`Boltzmann.HardSphere.definition511FErrorEquation532UpperSummable`.
+These theorems make the fixed-count fibers and the whole Definition-5.11
+quotient finite and give fixed-root upper summability.  The last endpoint
+still takes realizations, naturality, density, density invariance, an
+integrable family, and `z`; it does not construct equation (5.6), `FullFlow`,
+or Proposition 5.12.
+
+The integrated checkpoint passes a 9,165-job build, 509 umbrella imports, a
+510-file trust audit, a 509-module/959-edge layer audit, 3,964 axiom-audited
+declarations, and 6,117 blueprint declarations.

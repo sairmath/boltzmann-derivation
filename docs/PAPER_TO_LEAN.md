@@ -686,3 +686,20 @@ This checkpoint registers exactly the two declarations displayed above.  The
 integrated verification has 9,162 build jobs, 506 umbrella imports, 507
 trust-audited Lean files, a 506-module/954-edge layer graph, 3,958
 axiom-audited declarations, and 6,111 blueprint declarations.
+
+## Current literal bottom-branch and finite-sum checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Definitions 3.10, 3.13, and 5.7; local bottom-branch count | `Boltzmann.HardSphere.definition57ExactClusterBottomBranchEquiv`, `Boltzmann.HardSphere.definition57ExactClusterCAtom_card_le_particle_add_recollision_toNat` | `Remark513Equation532Definition57BottomBranchEquiv.lean`, frozen at 1,173 lines and SHA-256 `87e628a2eadc92dc220b9b62927e51281952e0860af6b2c405404a0dfc5a37d5`, constructs the literal oriented port/O-segment/bond-or-line equivalence rather than an equal-cardinality equivalence and proves `#C <= particleNumber + recollisionNumber.toNat` for every exact cluster |
+| Definition 5.7 and Remark 5.13; global collision-atom count | `Boltzmann.HardSphere.definition57Exact_collisionAtoms_card_le_particle_mul_Lambda_add_Gamma` | `Remark513Equation532Definition57GlobalCollisionBound.lean`, frozen at 177 lines and SHA-256 `7189735fddb4bed59bb9877478c7f3dabea6501bbe4c2abd3ff112fea696f57c`, uses the explicit bottom-port owner and its fiber equivalence to prove `collisionAtoms.card <= p * (Lambda + Gamma)` for every normalized exact representative of particle count `p` |
+| Definition 5.11 and equation (5.32); finite error classes and the fixed-root upper sum | `Boltzmann.HardSphere.definition511FError_fixedParticleCount_finite`, `Boltzmann.HardSphere.definition511FError_finite`, `Boltzmann.HardSphere.definition511FErrorEquation532UpperSummable` | `Remark513Equation532Definition511FiniteSummability.lean`, frozen at 77 lines and SHA-256 `0bcbc43fd5a0a27b73e0fbc8c943e766364423def1546ac38db0b91aa788a53b`, proves each fixed-count fiber finite, the whole quotient finite under the paper particle cap, and fixed-`z` upper summability without an extra combinatorial premise |
+
+The three frozen modules expose exactly the six declarations displayed above.
+The summability theorem still requires the realization family, naturality
+family, density evolution and its molecule-data-isomorphism invariance, and
+the integrable family, together with the fixed root `z`.  This checkpoint does
+not automatically construct equation (5.6), `FullFlow`, or Proposition 5.12.
+The integrated verification has 9,165 build jobs, 509 umbrella imports, 510
+trust-audited Lean files, a 509-module/959-edge layer graph, 3,964
+axiom-audited declarations, and 6,117 blueprint declarations.

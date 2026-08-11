@@ -4720,3 +4720,51 @@ and thereby construct
   build, 506 umbrella imports, a 507-file trust audit, a 506-module/954-edge
   layer audit, 3,958 axiom-audited declarations, and 6,111 blueprint
   declarations.
+
+## 2026-08-10 - Literal bottom branches and finite upper class sum
+
+- Froze
+  `Boltzmann/HardSphere/Remark513Equation532Definition57BottomBranchEquiv.lean`
+  at 1,173 lines and SHA-256
+  `87e628a2eadc92dc220b9b62927e51281952e0860af6b2c405404a0dfc5a37d5`.
+  Its exact two-name public surface is
+  `Boltzmann.HardSphere.definition57ExactClusterBottomBranchEquiv` and
+  `Boltzmann.HardSphere.definition57ExactClusterCAtom_card_le_particle_add_recollision_toNat`.
+  The first is a literal equivalence using the oriented traversal, actual
+  bottom ports, maximal O-segments, post-deletion bonds, and particle lines;
+  it is not produced from a finite-cardinality equality.  The second closes
+  the unconditional per-cluster bound
+  `#C <= particleNumber + recollisionNumber.toNat`.
+- Froze
+  `Boltzmann/HardSphere/Remark513Equation532Definition57GlobalCollisionBound.lean`
+  at 177 lines and SHA-256
+  `7189735fddb4bed59bb9877478c7f3dabea6501bbe4c2abd3ff112fea696f57c`.
+  Its sole public theorem,
+  `Boltzmann.HardSphere.definition57Exact_collisionAtoms_card_le_particle_mul_Lambda_add_Gamma`,
+  gives each C atom its exact-cluster owner via its actual bottom port,
+  identifies every owner fiber with the corresponding cluster C-atom subtype,
+  and proves the uniform normalized-representative bound
+  `collisionAtoms.card <= p * (Lambda + Gamma)`.
+- Froze
+  `Boltzmann/HardSphere/Remark513Equation532Definition511FiniteSummability.lean`
+  at 77 lines and SHA-256
+  `0bcbc43fd5a0a27b73e0fbc8c943e766364423def1546ac38db0b91aa788a53b`.
+  Its exact three-name public surface is
+  `Boltzmann.HardSphere.definition511FError_fixedParticleCount_finite`,
+  `Boltzmann.HardSphere.definition511FError_finite`, and
+  `Boltzmann.HardSphere.definition511FErrorEquation532UpperSummable`.
+  These prove every fixed-particle-count Definition-5.11 fiber finite, the
+  whole quotient finite using the paper particle-count cap, and fixed-`z`
+  equation-(5.32) upper summability without an additional combinatorial
+  premise.
+- Strict `--trust=0 -DwarningAsError=true` checks passed for all three frozen
+  modules, as did their targeted build, axiom audit, private-surface audit,
+  trust audit, layer audit, whitespace check, and forbidden-shortcut scan.
+  The integrated checkpoint passes a 9,165-job build, 509 umbrella imports,
+  a 510-file trust audit, a 509-module/959-edge layer audit, 3,964
+  axiom-audited declarations, and 6,117 blueprint declarations.
+- The summability endpoint still requires the exact realizations, naturality,
+  density evolution, density-invariance proof, integrable family, and fixed
+  paper root.  This checkpoint does not supply those analytic or physical
+  inputs and does not automatically construct equation (5.6), `FullFlow`, or
+  Proposition 5.12.
