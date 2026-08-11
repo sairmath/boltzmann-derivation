@@ -978,3 +978,48 @@ density invariance, and integrable family (as well as the fixed paper root
 The integrated checkpoint passes a 9,165-job build, 509 umbrella imports, a
 510-file trust audit, a 509-module/959-edge layer audit, 3,964 axiom-audited
 declarations, and 6,117 blueprint declarations.
+
+## Frozen finite dependent-orbit adapters
+
+Three dependency-minimal adapters are integrated:
+
+- `Proposition512Equation539PhysicalPaperRootStrictFiniteSummabilityClosure.lean`
+  has 180 lines, SHA-256
+  `cd25a904de931f82576001cc87de18bcabc6d2172a57bbf46c7dc7daba7830bb`,
+  and exactly the public theorems
+  `Boltzmann.HardSphere.definition539PhysicalPaperRootGlobalIdentityClosure_of_strictBridges_finiteUpperClass`
+  and
+  `Boltzmann.HardSphere.definition512Equation533_of_strictPaperRootSourceBridges_finiteUpperClass`.
+- `Proposition512Equation539PhysicalActualErrorPaperRootFiniteSummabilityProvenance.lean`
+  has 79 lines, SHA-256
+  `c0a6dc7a187e24d0c1994b6ccd101e0d411b65faf13d8d84fc66801bb8e8df82`,
+  and exactly the public constructor
+  `Boltzmann.HardSphere.definition539PhysicalPaperRootActualAmbientBridgeBoundary_of_sourceTailMarginalBridges_finiteOrbit`.
+- `Proposition512PhysicalConcreteRecurrenceFiniteSummability.lean` has 96
+  lines, SHA-256
+  `8b0df56ad05f616358f56acd6e84ccc7f6924e77cce8a2572c4b72d6c1d6d2a3`,
+  and exactly the public constructor
+  `Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_finiteErrorClasses`.
+
+The complete dependent Remark-5.13 error-orbit index is finite because its
+Definition-5.11 base is finite and every nonroot-permutation fiber is finite.
+Accordingly, all three adapters fill the relevant flattened-orbit
+summability field directly with `Summable.of_finite`; no equation-(5.34)
+domination argument or new analytic premise is needed for that field.
+
+The global equation-(5.39) closure now needs only the regular source bridge,
+the actual source bridge, and the upper integrable family.  The conditional
+equation-(5.33) endpoint still retains density covariance, upper naturality,
+regular integrability, and upper integrability because those data occur in
+its paper-facing signed and upper class terms.  The actual ambient bridge
+constructor retains exactly `classFirst` and the source-tail-marginal family
+as explicit provenance; it does not construct the supplied assembly,
+`FullFlow`, or coverage.  The recurrence constructor removes only the former
+all-roots summability input and retains every other source, physical, and
+analytic input.  Proposition 5.12 therefore remains conditional.
+
+All three frozen modules pass their strict trust-zero, warnings-as-errors,
+target-build, permitted-axiom, private-surface, import-layer, and hygiene
+checks.  The integrated checkpoint passes a 9,168-job build, 512 umbrella
+imports, a 513-file trust audit, a 512-module/967-edge layer audit, 3,968
+axiom-audited declarations, and 6,121 blueprint declarations.

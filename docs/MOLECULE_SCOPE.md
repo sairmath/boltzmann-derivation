@@ -2345,3 +2345,49 @@ or Proposition 5.12.
 The integrated checkpoint passes a 9,165-job build, 509 umbrella imports, a
 510-file trust audit, a 509-module/959-edge layer audit, 3,964 axiom-audited
 declarations, and 6,117 blueprint declarations.
+
+## Finite dependent Remark-5.13 orbit adapters
+
+Finiteness of `Definition511FError` propagates through the exact dependent
+Remark-5.13 orbit carrier because every normalized representative's
+`NonrootLinePermutation` fiber is finite.  Thus any real-valued function on
+that carrier is summable by `Summable.of_finite`.  Three frozen adapters use
+this carrier fact without changing the quotient, normalized representative,
+permutation fiber, or physical orbit term:
+
+- `Proposition512Equation539PhysicalPaperRootStrictFiniteSummabilityClosure.lean`
+  is frozen at 180 lines and SHA-256
+  `cd25a904de931f82576001cc87de18bcabc6d2172a57bbf46c7dc7daba7830bb`.
+  Its exact two-name public surface is
+  `Boltzmann.HardSphere.definition539PhysicalPaperRootGlobalIdentityClosure_of_strictBridges_finiteUpperClass`
+  and
+  `Boltzmann.HardSphere.definition512Equation533_of_strictPaperRootSourceBridges_finiteUpperClass`.
+  The global identity closure retains only the regular source bridge, actual
+  source bridge, and upper integrable family.  The conditional equation-
+  (5.33) endpoint still needs density covariance, upper naturality, regular
+  integrability, and upper integrability to state and identify its
+  paper-facing terms.
+- `Proposition512Equation539PhysicalActualErrorPaperRootFiniteSummabilityProvenance.lean`
+  is frozen at 79 lines and SHA-256
+  `c0a6dc7a187e24d0c1994b6ccd101e0d411b65faf13d8d84fc66801bb8e8df82`.
+  Its sole public constructor is
+  `Boltzmann.HardSphere.definition539PhysicalPaperRootActualAmbientBridgeBoundary_of_sourceTailMarginalBridges_finiteOrbit`.
+  It preserves the existing `classFirst` boundary and the source-tail-
+  marginal bridge for every error class, physical support, and tail count.
+  It does not construct the supplied post-`L1` assembly, `FullFlow`, or a
+  placement-coverage result.
+- `Proposition512PhysicalConcreteRecurrenceFiniteSummability.lean` is frozen
+  at 96 lines and SHA-256
+  `8b0df56ad05f616358f56acd6e84ccc7f6924e77cce8a2572c4b72d6c1d6d2a3`.
+  Its sole public constructor is
+  `Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_finiteErrorClasses`.
+  It removes only the old all-roots summability argument and preserves all
+  other recurrence-boundary data.
+
+These are summability adapters rather than new molecule representations or
+new analytic estimates.  In particular, Proposition 5.12 remains
+conditional.  The three modules pass strict trust-zero, warnings-as-errors,
+target-build, permitted-axiom, private-surface, import-layer, and hygiene
+checks.  The integrated checkpoint passes a 9,168-job build, 512 umbrella
+imports, a 513-file trust audit, a 512-module/967-edge layer audit, 3,968
+axiom-audited declarations, and 6,121 blueprint declarations.

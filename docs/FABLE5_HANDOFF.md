@@ -2249,3 +2249,51 @@ does not automatically construct equation (5.6), `FullFlow`, or Proposition
 5.12.  The integrated checkpoint passes a 9,165-job build, 509 umbrella
 imports, a 510-file trust audit, a 509-module/959-edge layer audit, 3,964
 axiom-audited declarations, and 6,117 blueprint declarations.
+
+## 26. Finite dependent-orbit adapters
+
+The finite Definition-5.11 quotient also makes the complete dependent
+Remark-5.13 error-orbit index finite: each normalized representative has a
+finite nonroot-permutation fiber.  The following three frozen adapters use
+this fact through `Summable.of_finite` rather than routing flattened-orbit
+summability through equation (5.34):
+
+1. `Proposition512Equation539PhysicalPaperRootStrictFiniteSummabilityClosure.lean`
+   (180 lines, SHA-256
+   `cd25a904de931f82576001cc87de18bcabc6d2172a57bbf46c7dc7daba7830bb`)
+   exposes exactly
+   `Boltzmann.HardSphere.definition539PhysicalPaperRootGlobalIdentityClosure_of_strictBridges_finiteUpperClass`
+   and
+   `Boltzmann.HardSphere.definition512Equation533_of_strictPaperRootSourceBridges_finiteUpperClass`.
+   The global closure takes only the regular and actual source bridges plus
+   the upper integrable family.  The conditional equation-(5.33) theorem
+   still retains equation (5.15), density covariance, regular integrability,
+   upper naturality, and upper integrability, since these define its signed
+   and direct upper terms.
+2. `Proposition512Equation539PhysicalActualErrorPaperRootFiniteSummabilityProvenance.lean`
+   (79 lines, SHA-256
+   `c0a6dc7a187e24d0c1994b6ccd101e0d411b65faf13d8d84fc66801bb8e8df82`)
+   exposes exactly
+   `Boltzmann.HardSphere.definition539PhysicalPaperRootActualAmbientBridgeBoundary_of_sourceTailMarginalBridges_finiteOrbit`.
+   Its explicit provenance is only `classFirst` and the exact
+   source-tail-marginal bridge for every class, support, and tail count.  It
+   fills flattened actual-orbit summability internally and does not construct
+   the supplied assembly, `FullFlow`, or any coverage theorem.
+3. `Proposition512PhysicalConcreteRecurrenceFiniteSummability.lean` (96
+   lines, SHA-256
+   `8b0df56ad05f616358f56acd6e84ccc7f6924e77cce8a2572c4b72d6c1d6d2a3`)
+   exposes exactly
+   `Boltzmann.HardSphere.Definition512PhysicalConcreteRecurrenceBoundary.of_finiteErrorClasses`.
+   It removes only the former all-roots upper summability premise from the
+   recurrence constructor; source assembly, equation (5.15), density
+   covariance, regular integrability, upper naturality, and upper
+   integrability remain explicit.
+
+These adapters remove redundant summability obligations, not the physical or
+analytic boundaries of the recurrence.  Proposition 5.12 is still
+conditional.  All three modules pass their strict trust-zero,
+warnings-as-errors, target-build, permitted-axiom, private-surface,
+import-layer, and hygiene checks.  The integrated checkpoint passes a
+9,168-job build, 512 umbrella imports, a 513-file trust audit, a
+512-module/967-edge layer audit, 3,968 axiom-audited declarations, and 6,121
+blueprint declarations.
