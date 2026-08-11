@@ -418,7 +418,7 @@ signature of the main theorem and the axiom audit reports no hidden
 project-specific assumptions. An unconditional paper theorem may be exposed
 only after every `EXT-*` interface has been discharged by Lean proofs.
 
-## 13. Paper-root class-first and actual-error consumer checkpoint
+## 13. Paper-root class-first, source split, and identity closure checkpoint
 
 The frozen regular equation-(5.38) class-first boundary is support-aware.  At
 a Definition-5.11 class and complementary count `k`, support is exactly
@@ -443,6 +443,34 @@ boundary, and the conditional equation-(5.33) endpoint from the preferred
 Tonelli assembly.  Its boundary stores only regular-orbit summability,
 upper-orbit summability, and the still-explicit global equation-(5.39)
 identity.  These are internal theorem-facing obligations, not new external
-inputs.  Neither module constructs realized-support coverage, `FullFlow`, an
-equation-(5.6) bridge, positivity, the global equation-(5.39) identity from
-the physical expansion, or the final Proposition 5.12 theorem.
+inputs.
+
+The later source-split module introduces no boundary.  It derives complete
+actual-tail integrability by subtracting the support-aware regular tail from
+the integrable total full-flow source slice, and derives summability of the
+unchanged actual ambient series by subtracting the summable regular ambient
+series from the complete source series.  Consequently the target correlation
+is exactly the unique root epsilon factor times the sum of the regular
+class-first series and the unchanged actual ambient series.
+
+The regular source-to-post-`L1` bridge remains conditional on realized
+support.  On support it requires an equivalence from the complete realized
+placement orbit to the complete nonroot-permutation orbit of the chosen
+normalized representative, and a physical full-tail/nonroot equality for
+each permutation.  Off support, target-term vanishing is an explicit field.
+The Penrose--`tsum` compatibility, integral--`tsum` boundary, and flattened
+orbit summability remain visible.  The bridge therefore preserves every
+generally nonconstant Remark-5.13 term and the exact `1/q!`, single root
+rescaling, and `1/k!` factors, without a broad adapter or a constancy claim.
+
+The global closure boundary has exactly four residual facts: regular-orbit
+summability, upper-orbit summability, the regular class-first-to-post-`L1`
+equality, and the unchanged actual-ambient-to-actual-orbit equality.  From
+the source split and the two branch equalities it derives the consumer's
+global equation-(5.39) identity instead of retaining that identity as a
+fifth premise.  The actual ambient-to-actual orbit equality is still
+explicit.  No module constructs universal class-tail support, stability of
+every placement permutation in the realized range, `FullFlow`, the
+equation-(5.6) bridge, positivity, or the final Proposition 5.12 theorem.
+Those are internal local coverage and physical-identification obligations,
+not external assumptions.

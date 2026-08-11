@@ -1380,9 +1380,9 @@ must not replace the precise realized-range obligations.
 
 The repository has advanced beyond the metrics and equation-(5.38) frontier
 recorded in Sections 3 and 8.  The current verified checkpoint has a
-9,135-job umbrella build, 479 umbrella imports, 480 Lean files in the trust
-scan, 479 project modules and 905 internal import edges, 5,968 declarations
-in the blueprint index, and 3,815 declarations in the axiom audit.  The
+9,138-job umbrella build, 482 umbrella imports, 483 Lean files in the trust
+scan, 482 project modules and 911 internal import edges, 5,992 declarations
+in the blueprint index, and 3,839 declarations in the axiom audit.  The
 permitted axiom set is still exactly `Classical.choice`, `Quot.sound`, and
 `propext`; the umbrella also compiles with `--trust=0`.
 
@@ -1577,3 +1577,55 @@ regular-plus-actual equation (5.38), unconditional equation (5.33), and final
 Proposition 5.12 are still open.  In particular, the global identity is a
 field of the three-field consumer, not a theorem supplied by its Tonelli
 assembly.
+
+## 11. Paper-root equation-(5.39) source and closure checkpoint
+
+Three later frozen modules sharpen the preceding frontier.  Their integrated
+verification metrics are recorded in Section 9.
+
+- `Proposition512Equation539PhysicalPaperRootSourceSplit.lean` is frozen at
+  SHA-256
+  `39d29e0139f64b3db9693b58dad38f442c6fa850709d6a32de43b3c8e5b4f7b2`
+  and exposes exactly 4 public declarations.  It introduces only the
+  unchanged actual ambient source summand, not a new boundary.  Actual-tail
+  integrability is derived by subtracting the support-aware regular tail from
+  the integrable total full-flow source slice.  Actual ambient-series
+  summability is derived by subtracting the regular ambient series from the
+  complete source series.  Its final endpoint writes the target exactly as
+  the regular class-first series plus the unchanged actual ambient series,
+  under the unique exterior root epsilon factor.
+- `Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge.lean`
+  is frozen at SHA-256
+  `ded381fa64bd37b9c5a3a42a80233952c28ca8d863c3907b8b6052776cd3f83d`
+  and exposes exactly 14 public declarations and projections.  Its physical
+  orbit equivalence and permutationwise full-tail/nonroot equality are
+  required only on genuine realized support; off support, the target
+  `k`-term is explicitly zero.  The boundary separately retains
+  Penrose--`tsum` compatibility, every permutation's integral--`tsum`
+  boundary, and flattened target-orbit summability.  It preserves the
+  generally nonconstant complete permutation orbit and the exact `1/q!`,
+  single root rescaling, and `1/k!` factors, and proves both the class-first
+  and original regular source series equal the flattened post-`L1` orbit.
+  It supplies no broad-placement adapter, universal coverage, or orbit
+  constancy.
+- `Proposition512Equation539PhysicalPaperRootGlobalIdentityClosure.lean` is
+  frozen at SHA-256
+  `6848d06c636e39e10050f34a492e51ac1218fa1624991de36d083f477a20ecc0`
+  and exposes exactly 6 public declarations and projections.  Its boundary
+  stores only four residual facts: regular post-`L1` orbit summability,
+  unsigned upper-orbit summability, the regular shifted-source equality, and
+  the actual ambient-source equality.  It derives the existing consumer's
+  global equation-(5.39) identity from the source split rather than retaining
+  that identity as another field.  The actual ambient-to-actual orbit
+  equality remains explicit.
+
+The honest local frontier is now narrower but still open.  Universal
+class-tail support would require a realized admissible placement witness;
+the supported regular bridge additionally needs realized-orbit equivalence
+and permutationwise physical equality.  The actual post-`L1` route still
+depends on its explicit paper-root support and `FullFlow` assembly, while
+`FullFlow` still carries complementary-flow summability and the supported
+equation-(5.6) identity.  The actual ambient-to-actual orbit equality is not
+derived by these modules.  None of these facts may be replaced by broad
+placement coverage, cancellation-based support inference, or constancy of
+the Remark-5.13 orbit.
