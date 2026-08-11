@@ -4579,3 +4579,34 @@ and thereby construct
   build, 498 umbrella imports, a 499-file trust audit, a 498-module/940-edge
   layer audit, 3,927 axiom-audited declarations, and 6,080 blueprint
   declarations.
+
+## 2026-08-10 - One-field marginal residual and bounded finite codes
+
+- Froze
+  `Proposition512Equation538PhysicalActualErrorSourceTailMarginalFaithfulnessProved.lean`
+  at SHA-256
+  `032628860b53c8aaf2ce48308e2aa8c1e8178f4ddaf6fb07edc7cf5163054c8b`
+  with 182 lines and one public smart constructor.  Proved exact-error anchor
+  faithfulness fills the aligned residual's first field, so the original
+  dependent integral equality under the constructed physical transport is
+  its sole remaining input.  Private conversions reach both older boundary
+  layers with no further premise.
+- Froze `Remark513Equation532FixedCountNormalizationFinite.lean` at SHA-256
+  `8e6b90a900492be13762058a95ff11057d13383f4fffad625d692da94b476e10`
+  with 89 lines and two public declarations.  Normalized exact representatives
+  cover each fixed-count Definition-5.11 quotient fiber without defining a
+  quotient-wide representative choice, so their finiteness transfers.
+- Froze `Remark513Equation532BoundedRawIncidenceFiniteCode.lean` at SHA-256
+  `957b81e025c3f17603e98c97e6cee571e07d97919f22849a8dcb5817de203ccd`
+  with 197 lines and two public declarations.  Simultaneous bounds on the five
+  raw carrier counts give a finite code for every one of the six functional
+  incidence fields and hence a finite raw-incidence family.
+- Recorded the exact residuals.  The marginal side still needs the dependent
+  integral/operator identity.  The fixed-count side still needs exact-error
+  carrier-count bounds, layer/initial-link/label codes, and in particular the
+  unproved sufficient local C-atom/recollision upper-bound criterion.
+- Registered the exact five public names in the umbrella, declaration
+  registry, and axiom audit.  The integrated checkpoint passes a 9,157-job
+  build, 501 umbrella imports, a 502-file trust audit, a 501-module/945-edge
+  layer audit, 3,932 axiom-audited declarations, and 6,085 blueprint
+  declarations.

@@ -627,3 +627,16 @@ This checkpoint records exactly the four declarations displayed above.  The
 integrated verification has 9,154 build jobs, 498 umbrella imports, 499
 trust-audited Lean files, a 498-module/940-edge layer graph, 3,927
 axiom-audited declarations, and 6,080 blueprint declarations.
+
+## Current marginal-residual and fixed-count finite-reduction checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Equations (5.37)--(5.38), actual source-tail marginal after proved faithfulness | `Boltzmann.HardSphere.Definition538PhysicalActualErrorAlignedSourceTailMarginalResidualBoundary.of_sourceIntegralEq` | `Proposition512Equation538PhysicalActualErrorSourceTailMarginalFaithfulnessProved.lean`, frozen at SHA-256 `032628860b53c8aaf2ce48308e2aa8c1e8178f4ddaf6fb07edc7cf5163054c8b`, has 182 lines and exactly this 1-name API.  The exact dependent integral equality under the constructed physical permutation transport is now the sole input; exact-error anchor faithfulness is proved, and private conversions recover the canonical residual and original bridge boundary without another premise |
+| Remark 5.13 and equation (5.32), normalized fixed-particle-count quotient coverage | `Boltzmann.HardSphere.Definition57ExactFErrorNormalizedFixedParticleCount`, `Boltzmann.HardSphere.definition511FError_fixedParticleCount_finite_of_normalized` | `Remark513Equation532FixedCountNormalizationFinite.lean`, frozen at SHA-256 `8e6b90a900492be13762058a95ff11057d13383f4fffad625d692da94b476e10`, has 89 lines and exactly this 2-name API.  Increasing non-root normalization covers each fixed-count Definition-5.11 quotient fiber and preserves the count.  Finiteness transfers from the normalized representative carrier; that carrier is not yet proved finite |
+| Remark 5.13 and equation (5.32), finite raw-incidence family under simultaneous count bounds | `Boltzmann.HardSphere.RawIncidenceWithBoundedCounts`, `Boltzmann.HardSphere.rawIncidenceWithBoundedCounts_finite` | `Remark513Equation532BoundedRawIncidenceFiniteCode.lean`, frozen at SHA-256 `957b81e025c3f17603e98c97e6cee571e07d97919f22849a8dcb5817de203ccd`, has 197 lines and exactly this 2-name API.  All six raw-incidence functions are finitely encoded at fixed atom/edge/port/line/link counts, and a bounded five-count sigma is finite.  Exact-error count bounds and the remaining layer/link/label codes are separate |
+
+This checkpoint records exactly the five declarations displayed above.  The
+integrated verification has 9,157 build jobs, 501 umbrella imports, 502
+trust-audited Lean files, a 501-module/945-edge layer graph, 3,932
+axiom-audited declarations, and 6,085 blueprint declarations.

@@ -2036,3 +2036,42 @@ fixed-count quotient finiteness, coverage, `FullFlow`, and later paper
 estimates.  The integrated checkpoint passes a 9,154-job build, 498 umbrella
 imports, a 499-file trust audit, a 498-module/940-edge layer audit, 3,927
 axiom-audited declarations, and 6,080 blueprint declarations.
+
+## 20. One-field marginal residual and fixed-count finite coding
+
+Three dependency-minimal modules are frozen.
+
+- `Proposition512Equation538PhysicalActualErrorSourceTailMarginalFaithfulnessProved.lean`
+  is frozen at SHA-256
+  `032628860b53c8aaf2ce48308e2aa8c1e8178f4ddaf6fb07edc7cf5163054c8b`,
+  182 lines, and one public declaration:
+  `Definition538PhysicalActualErrorAlignedSourceTailMarginalResidualBoundary.of_sourceIntegralEq`.
+  Its premise is token-for-token the existing dependent integral-equality
+  field under the constructed physical permutation transport.  Exact-error
+  `anchor_faithful` fills the other field.  Private witnesses verify that the
+  canonical residual and original source-tail marginal boundary follow with
+  no additional premise.
+- `Remark513Equation532FixedCountNormalizationFinite.lean` is frozen at
+  SHA-256
+  `8e6b90a900492be13762058a95ff11057d13383f4fffad625d692da94b476e10`,
+  89 lines, and two public declarations: the literal normalized exact-error
+  fixed-particle-count subtype and
+  `definition511FError_fixedParticleCount_finite_of_normalized`.  Quotient
+  representatives are exposed only locally inside the surjectivity proof;
+  no quotient-wide representative choice is defined.
+- `Remark513Equation532BoundedRawIncidenceFiniteCode.lean` is frozen at
+  SHA-256
+  `957b81e025c3f17603e98c97e6cee571e07d97919f22849a8dcb5817de203ccd`,
+  197 lines, and two public declarations: `RawIncidenceWithBoundedCounts` and
+  `rawIncidenceWithBoundedCounts_finite`.  A finite code records all six raw
+  incidence functions after fixing the five carrier counts, and a fivefold
+  finite sigma handles simultaneous bounds.
+
+The live actual marginal boundary is now only the placementwise dependent
+integral/operator equality.  The finite-index frontier still needs bounds on
+the raw counts for exact representatives, followed by finite codes for layer,
+initial-link, and normalized-label data.  In particular, the sufficient local
+C-atom/recollision upper-bound criterion is not proved or registered here.
+The integrated checkpoint passes a 9,157-job build, 501 umbrella imports, a
+502-file trust audit, a 501-module/945-edge layer audit, 3,932 axiom-audited
+declarations, and 6,085 blueprint declarations.
