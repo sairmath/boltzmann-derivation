@@ -593,3 +593,15 @@ This checkpoint registers exactly the ten declarations displayed above. The
 integrated verification has 9,150 build jobs, 494 umbrella imports, 495
 trust-audited Lean files, a 494-module/935-edge layer graph, 3,905
 axiom-audited declarations, and 6,058 blueprint declarations.
+
+## Current head-tail Fubini and Definition-5.7 count checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Equation (5.38), contiguous head-tail configuration integral | `Boltzmann.HardSphere.definition538ConfigurationHeadTailMeasurableEquiv`, `Boltzmann.HardSphere.measurePreserving_definition538ConfigurationHeadTailMeasurableEquiv`, `Boltzmann.HardSphere.definition538ConfigurationHeadTailMeasurableEquiv_fst_apply`, `Boltzmann.HardSphere.definition538ConfigurationHeadTailMeasurableEquiv_snd_apply`, `Boltzmann.HardSphere.definition538ConfigurationHeadTailMeasurableEquiv_symm_castAdd`, `Boltzmann.HardSphere.definition538ConfigurationHeadTailMeasurableEquiv_symm_natAdd`, `Boltzmann.HardSphere.definition538ConfigurationHeadTailMeasurableEquiv_symm_apply`, `Boltzmann.HardSphere.definition538_integral_configuration_eq_head_tail_integral` | `Proposition512Equation538ConfigurationHeadTailFubini.lean`, frozen at SHA-256 `dcae7cfe6bbb73dc2ed8e274f571576c7b5b53005caf9f07fac5757640fbf997`, has 182 lines and exactly this 8-name API. It gives the exact measurable and measure-preserving split from a zero-based `q + k` configuration to its first `q` and last `k` blocks, with explicit coordinate formulas. Its inverse is exactly `configurationAppendEquiv`, and the Fubini endpoint uses the literal `appendConfiguration head tail`. A full `Integrable` premise gives the head-outer, tail-inner iterated integral. The placement-specific commuting square, operator compatibility, and integrability composite needed by the dependent Definition-5.11 physical-tail identity remain unproved |
+| Definition 5.7, Remark 5.13, and equation (5.32), intrinsic error-class particle bound | `Boltzmann.HardSphere.definition537Definition511FErrorParticleCount_le`, `Boltzmann.HardSphere.definition511FError_finite_of_particleCount_fibers` | `Remark513Equation532UpperDefinition57ParticleCountBound.lean`, frozen at SHA-256 `503216381294728772088bb3503dbac7e679a227047a64f88a1a922bb7ba24b8`, has 169 lines and exactly this 2-name API. The exact component-to-root injection and the two Definition-5.7 fiber bounds prove `|M|_p <= s * Lambda * Lambda` and lift it to the Definition-5.11 quotient. Finite normalized fixed-count fibers only through that bound imply finiteness of the complete error quotient. Fixed-count quotient finiteness itself is not inhabited; no representative enumeration or signed analytic-series bridge is asserted |
+
+This checkpoint records exactly the ten declarations displayed above. The
+integrated verification has 9,152 build jobs, 496 umbrella imports, 497
+trust-audited Lean files, a 496-module/937-edge layer graph, 3,915
+axiom-audited declarations, and 6,068 blueprint declarations.
