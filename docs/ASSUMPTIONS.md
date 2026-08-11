@@ -779,3 +779,23 @@ signed Definition-4.8 analytic particle-count series.
 The integrated checkpoint passes a 9,152-job build, 496 umbrella imports, a
 497-file trust audit, a 496-module/937-edge layer audit, 3,915 axiom-audited
 declarations, and 6,068 blueprint declarations.
+
+## Physical normalized non-root Fubini boundary
+
+`Proposition512Equation538PhysicalFixedRootNonrootFubini.lean` introduces no
+new external assumption.  For a physically normalized labeled molecule whose
+root labels are exactly `[1,s]`, it constructs the non-root coordinate
+equivalence from the literal physical labels, proves preservation of product
+phase volume, and proves the fixed-root assembly square.  Its final equation
+(5.38) integral theorem assumes only `Integrable sourceIntegrand` and the
+explicit pointwise equality identifying that source integrand with the target
+operator integrand after the chart.
+
+The pointwise equality is deliberately not synthesized.  Instantiating it for
+the actual-error source still requires the ambient arithmetic cast, equality
+of the strict retained quotient classes, sector/source operator coherence,
+and source-integrand integrability.  No coverage, `FullFlow`, equation (5.6),
+orbit constancy, or unconditional Proposition 5.12 is assumed.  The integrated
+checkpoint passes a 9,153-job build, 497 umbrella imports, a 498-file trust
+audit, a 497-module/939-edge layer audit, 3,923 axiom-audited declarations,
+and 6,076 blueprint declarations.

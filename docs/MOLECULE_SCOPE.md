@@ -2126,3 +2126,28 @@ signed-series assumption has been added to the molecule model.
 The integrated checkpoint passes a 9,152-job build, 496 umbrella imports, a
 497-file trust audit, a 496-module/937-edge layer audit, 3,915 axiom-audited
 declarations, and 6,068 blueprint declarations.
+
+## Physical normalized non-root phase chart
+
+`Proposition512Equation538PhysicalFixedRootNonrootFubini.lean` adds a
+theorem-facing phase-coordinate layer without changing the molecule or
+quotient model.  Under the existing normalized-label and root-label-set
+hypotheses, it derives the non-root finite coordinate of a line from its
+physical label, constructs the inverse line explicitly, and proves an exact
+equivalence with `Fin (lineCount-s)`.  The induced configuration equivalence
+preserves the literal product phase volume.
+
+The fixed-root assembly theorem checks every finite coordinate and identifies
+the physical molecule configuration with the standard root block followed by
+the non-root head block.  Together with the committed head-tail split, this
+gives the head-outer/tail-inner integral order of equation (5.38).  The final
+theorem keeps source integrability and the pointwise operator/chart equality
+as parameters; hence it does not enlarge molecule well-formedness, infer a
+quotient-class identity, or add coverage or full-flow data.
+
+The remaining molecule-facing work is now localized to the strict retained
+class and operator coherence for the actual placement, root-fixed
+automorphism rigidity, and finite coding of normalized fixed-count error
+classes.  The integrated checkpoint passes a 9,153-job build, 497 umbrella
+imports, a 498-file trust audit, a 497-module/939-edge layer audit, 3,923
+axiom-audited declarations, and 6,076 blueprint declarations.
