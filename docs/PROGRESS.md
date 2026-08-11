@@ -4530,3 +4530,28 @@ and thereby construct
   build, 496 umbrella imports, a 497-file trust audit, a 496-module/937-edge
   layer audit, 3,915 axiom-audited declarations, and 6,068 blueprint
   declarations.
+
+## 2026-08-10 - Physical normalized non-root Fubini
+
+- Froze
+  `Proposition512Equation538PhysicalFixedRootNonrootFubini.lean` at SHA-256
+  `eaad5df5e3e056f6d193f4ddc1c0c5756697651c11564e661c9b1e9b196bd3cb`
+  with 401 lines and exactly eight public declarations.  The physical
+  normalized label of each non-root line gives its literal coordinate after
+  the first `s` roots and constructs an exact equivalence with
+  `Fin (lineCount-s)`.  Its configuration lift is measurable and preserves
+  product phase volume; no arbitrary cardinal equivalence is used.
+- Proved the fixed-root physical assembly square against the standard
+  root/head finite coordinates.  Combining it with the committed contiguous
+  head-tail theorem yields the equation-(5.38) non-root-outer,
+  discarded-tail-inner integral from one full-integrand `Integrable` premise
+  and one explicit pointwise operator/chart coherence premise.
+- Recorded the remaining dependent application precisely: the ambient
+  arithmetic cast, strict retained quotient-class equality, sector/source
+  operator coherence, and source-integrand integrability.  The theorem does
+  not infer coverage, `FullFlow`, equation (5.6), or orbit constancy.
+- Registered the exact eight public names in the umbrella, declaration
+  registry, and axiom audit.  The integrated checkpoint passes a 9,153-job
+  build, 497 umbrella imports, a 498-file trust audit, a 497-module/939-edge
+  layer audit, 3,923 axiom-audited declarations, and 6,076 blueprint
+  declarations.

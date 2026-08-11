@@ -605,3 +605,14 @@ This checkpoint records exactly the ten declarations displayed above. The
 integrated verification has 9,152 build jobs, 496 umbrella imports, 497
 trust-audited Lean files, a 496-module/937-edge layer graph, 3,915
 axiom-audited declarations, and 6,068 blueprint declarations.
+
+## Current physical normalized non-root Fubini checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Equation (5.38), fixed-root physical non-root coordinate and iterated integral | `Boltzmann.HardSphere.definition538PhysicalNormalizedNonrootLineFinEquiv`, `Boltzmann.HardSphere.definition538PhysicalNormalizedNonrootConfigurationMeasurableEquiv`, `Boltzmann.HardSphere.definition538PhysicalNormalizedNonrootConfigurationMeasurableEquiv_apply`, `Boltzmann.HardSphere.measurePreserving_definition538PhysicalNormalizedNonrootConfigurationMeasurableEquiv`, `Boltzmann.HardSphere.definition538PhysicalNormalizedFixedRootHeadAssembly`, `Boltzmann.HardSphere.definition538PhysicalNormalizedFixedRootHeadStandardConfiguration`, `Boltzmann.HardSphere.definition538PhysicalNormalizedFixedRootHeadAssembly_eq_standard`, `Boltzmann.HardSphere.definition538_integral_configuration_eq_physicalNormalized_nonroot_tail_integral` | `Proposition512Equation538PhysicalFixedRootNonrootFubini.lean`, frozen at SHA-256 `eaad5df5e3e056f6d193f4ddc1c0c5756697651c11564e661c9b1e9b196bd3cb`, has 401 lines and exactly this 8-name API.  Physical normalized labels construct the non-root `Fin (lineCount-s)` coordinate and a measure-preserving phase chart.  The fixed-root assembly square is pointwise exact, and full source integrability plus an explicit operator/chart equality yields the physical non-root-outer, discarded-tail-inner integral.  The theorem does not prove the actual retained quotient equality, sector/source operator coherence, source integrability, coverage, or `FullFlow` |
+
+This checkpoint records exactly the eight declarations displayed above.  The
+integrated verification has 9,153 build jobs, 497 umbrella imports, 498
+trust-audited Lean files, a 497-module/939-edge layer graph, 3,923
+axiom-audited declarations, and 6,076 blueprint declarations.

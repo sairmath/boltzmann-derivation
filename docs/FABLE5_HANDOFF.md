@@ -1975,3 +1975,34 @@ residuals remain internal and no unconditional Proposition 5.12 follows.
 The integrated checkpoint passes a 9,152-job build, 496 umbrella imports, a
 497-file trust audit, a 496-module/937-edge layer audit, 3,915 axiom-audited
 declarations, and 6,068 blueprint declarations.
+
+## 18. Physical normalized non-root Fubini checkpoint
+
+`Proposition512Equation538PhysicalFixedRootNonrootFubini.lean` is frozen at
+SHA-256
+`eaad5df5e3e056f6d193f4ddc1c0c5756697651c11564e661c9b1e9b196bd3cb`,
+401 lines, and exactly eight public declarations.  It restricts the physical
+normalized labeling to an explicit
+`NonrootLine M.data.layers ≃ Fin (lineCount-s)`, lifts this to a measurable
+equivalence preserving the exact product phase volume, and proves its
+coordinate formula.  The equivalence is read from physical labels; it is not
+chosen from a cardinality equality.
+
+The module also defines the fixed-root/head physical assembly and its literal
+first-root/then-head standard coordinate form, proves the pointwise commuting
+square, and combines it with the committed contiguous head-tail Fubini theorem.
+The resulting endpoint rewrites a full `Configuration d ((lineCount-s)+k)`
+integral as a non-root-outer, discarded-tail-inner molecule integral.  It has
+one genuine `Integrable sourceIntegrand` premise and one explicit pointwise
+operator/chart coherence premise, with no Tonelli fallback or totalized
+nonsummable series.
+
+This closes the coordinate and measure-preserving part of the actual marginal
+frontier.  The exact ambient arithmetic cast, strict retained quotient-class
+equality, sector/source operator coherence, and the application-specific
+integrability proof remain open.  Root-fixed line rigidity, normalized
+fixed-count quotient finiteness, coverage, `FullFlow`, equation (5.6),
+positivity, equation (5.15), and unconditional Proposition 5.12 also remain
+explicit.  The integrated checkpoint passes a 9,153-job build, 497 umbrella
+imports, a 498-file trust audit, a 497-module/939-edge layer audit, 3,923
+axiom-audited declarations, and 6,076 blueprint declarations.
