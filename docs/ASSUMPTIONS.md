@@ -2121,3 +2121,138 @@ modules, 550 trust files, a 549-module/1,046-internal-edge import DAG, 4,025
 permitted-only axiom declarations, 6,178 blueprint declarations, English 15,
 and links 15 files/10 local.  Gate 10 cleanliness passes and supersedes the
 pre-staging pending note above.
+
+## Current checkpoint: supported placements and identity-canonical full-tail L1
+
+Two further actual-error premise reductions are frozen.  The 374-line
+`Proposition512Equation538PhysicalActualErrorTailPlacementCoverage.lean`,
+SHA-256
+`e299c78967f8dd984a5b71b3bb8d187d6ef0896a7ddb9401b61d2b1d5f48e07e`,
+has two direct imports, two public declarations, and five private lemmas.
+For a physically supported Definition-5.11 exact-error class, the exact
+particle-count bound and an admissible tail subset now construct a literal
+strict-retained placement anchor and prove that its placement fiber is
+nonempty.  The relabeled molecule is packaged as a
+`Definition510Equation517PhysicalRetainedRepresentative`, providing the
+explicit retained carrier and Definition-3.3 bridge; it projects back to the
+same Definition-5.11 class and has exactly the requested nonroot subset.
+
+The finite tail-subset equivalence selected in that construction is
+noncanonical.  Its only consequence is existence of the explicit relabeled
+representative.  It supplies no Penrose-operator, density, source-term,
+integral, orbit, or retained-operator covariance.  Thus physical support no
+longer leaves an admissible placement fiber empty, but support-conditional
+subset covariance remains an independent premise.
+
+The 319-line
+`Proposition512Equation538PhysicalActualErrorIdentityCanonicalFullTailL1ClassFirst.lean`,
+SHA-256
+`34968f7028625a1fe43b22d91b3d6ede07a69106d25880a3633ebbb6b54c9e6b`,
+has one direct import, one public theorem, and one private lemma.  Its
+class-first endpoint replaces canonical joint measurability and
+norm-marginal integrability for every canonical permutation by one exact
+full-tail `Integrable` premise at the identity canonical placement for each
+error class, physical-support witness, and `k`.  The generated normalization
+residual has canonical permutation definitionally equal to `1`; retained-
+operator conjugacy transports the identity input to all canonical
+placements, and the measure-preserving configuration head-tail equivalence
+recovers joint `AEStronglyMeasurable` and the nonnegative norm-marginal
+`Integrable` statement.
+
+This second theorem does not construct identity-canonical full-tail
+integrability.  Fixed-head tail slices from the paper-root assembly do not
+imply it; the nonroot integral-`tsum` boundary controls norms of signed tail
+marginals rather than the iterated integral of the pointwise norm; and the
+source-coherent Fubini theorem consumes full-tail integrability.  Recovering
+it from broad reindexing would be circular.  Per-placement retained-operator
+conjugacy, previous-sector invariance, positive/signed compatibility, and
+support-conditional subset covariance remain explicit inputs.
+
+Owner-local gates pass.  Tail-placement coverage passes strict trust-zero,
+warnings-as-errors, and `autoImplicit = false` validation, its 8,949/8,949
+target build, and the permitted-axiom audit.  The identity-full-tail module
+passes the same strict gate, its 8,990/8,990 target build, the independent
+static semantic audit, and an import-only axiom audit containing exactly
+`Classical.choice`, `Quot.sound`, and `propext`.  These are module freezes,
+not final integrated-project metrics.
+
+The ignored 132-line `tmp/ConcreteFiberSumMeasurabilityScratch.lean`,
+SHA-256
+`28c6ed7bcea4d8611cb5750736cd6121e0910e8b1f0c3b56c000f307c73b6982`,
+freezes the regular measurability obstruction.  A countable measurable
+finite-branch realization would make the modified-flow operator pointwise
+`Measurable`, but the current APIs provide no such measurable branch data.
+Moreover, the scratch proves that an initial-set reduction indicator is
+measurable exactly when its defining set is measurable and instantiates a
+nonmeasurable counterexample.  Existing almost-everywhere or integrability
+data cannot be substituted for pointwise full-output measurability on the
+fixed-root slice.
+
+The remaining frontier is to derive genuine subset/operator/source
+covariance now that supported placement representatives exist, prove the
+retained-operator conjugacy seam and identity-canonical full-tail `L1`,
+establish full signed-output measurability and the weighted-majorant
+infinite-`k` boundary with its off-support implication, and close the other
+physical seams and Proposition 5.12.  No final metrics are recorded in this
+docs-only checkpoint.
+
+## Addendum: automatic supported subset covariance
+
+`Proposition512Equation538PhysicalActualErrorIdentityCanonicalFullTailL1SubsetCovarianceClassFirst.lean`
+is frozen at 503 lines and 24,844 bytes, SHA-256
+`da129743deca0f35797288e42c44e1ad4d162daa25bc2bbb78010efbf65b8e4b`,
+with two direct imports, two public theorems, and three private lemmas.
+Supported placement coverage, identity-canonical full-tail `L1`, and exact
+retained-operator conjugacy now construct the support-conditional subset
+covariance boundary.  Measure-preserving coordinate transport identifies
+every placement integral with the identity-canonical integral, and exact
+placement faithfulness plus the factorial orbit theorem collapse the
+arbitrary and normalized subset sums to that same signed value.  Given the
+existing assembly, the second public theorem therefore constructs the
+class-first boundary without a separately supplied covariance premise.
+
+The result does not derive a termwise identity from an aggregate sum and
+uses neither positivity nor cancellation.  The noncanonical subset
+equivalence remains only a source of explicit representatives.  Identity-
+canonical full-tail integrability, retained-operator conjugacy, previous-
+sector invariance, positive/signed compatibility, and the assembly needed by
+the class-first consumer remain explicit.  The ignored 132-line
+measurability scratch at SHA-256
+`28c6ed7bcea4d8611cb5750736cd6121e0910e8b1f0c3b56c000f307c73b6982`
+still blocks full signed-output measurability; the broader analytic and
+physical seams and Proposition 5.12 remain open.
+
+Strict validation, the 8,992/8,992 target build, the axiom audits for both
+public theorems, each restricted to `Classical.choice`, `Quot.sound`, and
+`propext`, and the independent semantic audit pass.  These are owner-local
+freeze gates; no final integrated metrics are recorded.
+
+## Integrated verification checkpoint for this increment
+
+The unstaged `scripts/verify.sh` run passes gates 1 through 9 with 9,208
+build jobs, 552 umbrella modules, 553 trust files, a 552-module/1,051-
+internal-edge import DAG, 4,030 axiom-audited declarations restricted to
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,183 blueprint
+declarations.  The English check passes on 15 files, and the documentation-
+link check passes on 15 files and 10 local links.  Gate 9 explicitly reports
+the expected skip because `Examples` is absent.  Gate 10 reports the expected
+generated/dependency diff in the pre-staging tree; exact staged cleanliness
+remains pending.
+
+### Staged verification closure and coverage freeze correction
+
+After the coverage EOF-hygiene correction, the authoritative freeze for
+`Proposition512Equation538PhysicalActualErrorTailPlacementCoverage.lean` is
+374 lines and 17,188 bytes, SHA-256
+`e299c78967f8dd984a5b71b3bb8d187d6ef0896a7ddb9401b61d2b1d5f48e07e`.
+This supersedes every earlier 375-line/
+`ad4620bae8d263231425349ca2305bec43afd126c356b653fd443e183e176ce0`
+record in this document.
+
+On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  Metrics are unchanged: 9,208 jobs, 552 umbrella modules,
+553 trust files, a 552-module/1,051-internal-edge import DAG, 4,030
+permitted-only axiom declarations, 6,183 blueprint declarations, English 15,
+and links 15 files/10 local.  Gate 9 explicitly skips because `Examples` is
+absent, and gate 10 is clean.  This closure supersedes the pending staged-
+cleanliness note immediately above.
