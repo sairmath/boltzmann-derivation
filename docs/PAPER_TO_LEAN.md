@@ -1131,3 +1131,40 @@ staged rerun remains pending.
 On the exact nine-path staged index, `scripts/verify.sh` passed all ten gates
 with exit code 0 and the same counts recorded above.  Gate 10's cleanliness
 check passed.  This result supersedes the pending-staged-rerun status above.
+
+## Updated equation-(5.29)/(5.38)/(5.39) mapping
+
+| Paper item | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.29), concrete regular Penrose transport of the signed tail series | `Boltzmann.HardSphere.Definition510Equation529CarrierExactFactorizedRealization.definition539RegularPostL1OrbitPenroseTsumCompatibility_of_finiteFiber` | `Proposition512Equation539PhysicalRegularConcretePenroseTsum.lean` is frozen at 259 lines and SHA-256 `c574f0209f9e309df8f2c25c9bf7258302c106865b11d707cdedb85425017ebe`, with two imports, one public theorem, and three private helpers.  Strict compilation and the 8,846-job target build pass.  Legacy universal `rawSummable` forces finite complete flow fibers when tested on constant `1`; finite `HasSum` transport proves the exact compatibility without arbitrary-`Module.End` continuity, `supportInjective`, `truncated_eq`, or positivity |
+| Equation (5.38), construction of the integral/`tsum` analytic premise from domination | `Boltzmann.HardSphere.Definition538IntegralTsumBoundary.of_norm_le` | `Proposition512Equation538IntegralTsumMajorant.lean` is frozen at 62 lines and SHA-256 `139cae9eb5631f7f68daad780fefbc4b0e98b7192aa15c116d82cfdc6daead7b`, with one import and one public theorem.  A genuine `L1` majorant boundary, termwise almost-everywhere strong measurability, and almost-everywhere norm domination produce the exact target boundary.  The theorem does not exchange integral and `tsum` |
+| Equations (5.38)--(5.39), integrated paper-root support bridge | `Boltzmann.HardSphere.Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary.of_integratedFullFlowL1_canonicalNormalization_finiteClasses` | The bridge module is deliberately refrozen at 176 lines and SHA-256 `0302e163c31b977d112c0e21f1dd90ef081a4a6650163dec5fcd297815ffa442`, with three imports and the same two public names, superseding the 177-line SHA-256 `35c681e467082967f96be21308079ab24d7e38a9e5a123308137ab26e5f2df80` freeze.  This endpoint removes its `penrose_tsum` binder and constructs it from the concrete theorem; its conclusion and every other binder are unchanged |
+| Equation (5.39), literal physical paper-root orbit assembly | `Boltzmann.HardSphere.definition512Equation539PhysicalOrbitAssemblyBoundary_of_integratedFullFlowL1_paperRootClassFirst` | The same-name endpoint likewise removes only `penrose_tsum` and constructs it internally.  Off-support target aggregate zero and permutationwise infinite-`k` `integralTsumBoundary` remain explicit, as do the actual-error inputs |
+| Equation (5.39), off-realized-support target vanishing | `tmp/RegularOffSupportTargetZeroScratch.lean` | The ignored 148-line strict scratch, SHA-256 `395b94e2bfbf74470a53d0d85a8e0bf2f1c6ac195ef9fd6eb653030ace6be90d`, isolates the weakest missing implication as `TargetKTerm != 0 -> realized source support`.  It does not prove total coverage or derive a termwise law from aggregate cancellation |
+
+This update does not close the local/global physical-presentation seams, the
+construction of the concrete infinite-`k` majorant and its measurability and
+domination proofs, the actual-error route, or Proposition 5.12.  The paper's
+pages 48--49 switch the order of summation from (5.37) to (5.38), then invoke
+Proposition 4.5(4), with (1.11), after tail integration on the path to
+(5.39).  The mapping therefore introduces neither pointwise
+complementary-flow removal nor orbit constancy.
+
+## Integrated verification checkpoint for the updated mapping
+
+The unstaged `scripts/verify.sh` run passes gates 1 through 9: 9,199 build
+jobs, 543 umbrella modules, 544 trust files, a 543-module/1,034-internal-edge
+import DAG, 4,018 axiom-audited declarations using only `Classical.choice`,
+`Quot.sound`, and `propext`, 6,171 blueprint declarations, the English check
+on 15 files, and the documentation-link check on 15 files and 10 local
+links.  Gate 10 reports only the expected generated/dependency diff before
+staging.  The exact staged verification remains to close this checkpoint.
+
+### Staged verification closure for this mapping
+
+On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  The unchanged metrics are 9,199 jobs, 543 umbrella
+modules, 544 trust files, a 543-module/1,034-internal-edge import DAG, 4,018
+permitted-only axiom declarations, 6,171 blueprint declarations, English 15,
+and links 15 files/10 local.  Gate 10 cleanliness passes, superseding the
+earlier pre-staging pending note.
