@@ -5438,3 +5438,48 @@ and thereby construct
   `Quot.sound`, and `propext`, 6,160 blueprint declarations, the English
   check on 15 files, and the documentation-link check on 15 files and 10
   local links.
+
+## 2026-08-11 - Integrated regular supported-placement reduction
+
+- Added
+  `Boltzmann/HardSphere/Proposition512Equation539PhysicalPaperRootRegularIntegratedSupportedPlacement.lean`,
+  frozen at 262 lines and SHA-256
+  `489f5254433fafed8a05fcee0bd86e837fa5d63dd96106a72a972a894502067c`.
+  It has two direct imports, one public structure, one public theorem, and one
+  private helper.
+- The exact public APIs are
+  `Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularIntegratedSupportedPlacementBoundary`
+  and
+  `Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularIntegratedSupportedPlacementBoundary.to_supportedPlacementFullTail_eq_nonrootPhysical`.
+- The boundary replaces the invalid pointwise complementary-flow-removal
+  premise with one integrated source seam.  The seam packages the exact
+  paper-ordered placement-local equation-(5.6) `FullFlow`, fixed-retained
+  `L1`, full-tail split/volume transport, and retained-lift/normalized-chart
+  coherence obligation.
+- The two remaining fields are the concrete equation-(5.29) provenance
+  facts `truncated_eq` and `supportInjective`.  The reduction theorem uses
+  them to commute the inner fixed-`k` tail integral automatically and obtains
+  the literal unweighted supported-placement equality.
+- No factorial, finite-cardinality surrogate, orbit-constancy premise, or
+  aggregate cancellation appears.  The theorem covers only supported
+  placements and makes no off-support claim.
+- Recorded the independent actual-error obstruction in the ignored 156-line
+  `tmp/ActualRetainedOperatorComplementFiberCovarianceScratch.lean`, frozen
+  at SHA-256
+  `ec7793b3346b07b0ae7465d082f1ba55b2f123c2c1f37784b61c78b234a9f609`.
+  Its exact lower seam is an equivalence of the two genuine
+  discarded-complement fibers plus conjugacy of each corresponding strict
+  physical error-pair operator; exact `tsum` reindexing then yields retained
+  actual-error operator conjugacy.
+- The scratch is not production code.  Existing equation-(5.17) source
+  naturality does not construct the required fiber equivalence or pair
+  conjugacy.
+- Analytic construction of the integrated seam, off-support regular control,
+  Penrose/infinite-`tsum` interchange, infinite-`k` estimates, and
+  Proposition 5.12 remain conditional.
+- The final integrated checkpoint passes a 9,193-job build, 537 umbrella
+  imports, a 538-file trust audit, a 537-module/1,024-internal-edge layer
+  audit, 4,009 axiom-audited declarations using only `Classical.choice`,
+  `Quot.sound`, and `propext`, 6,162 blueprint declarations, the English
+  check on 15 files, and the documentation-link check on 15 files and 10
+  local links.
