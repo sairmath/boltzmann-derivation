@@ -4343,3 +4343,50 @@ and thereby construct
   build, 486 umbrella imports, a 487-file trust audit, a
   486-module/923-edge layer audit, 3,874 axiom-audited declarations, and
   6,027 blueprint declarations.
+
+## 2026-08-10 - Residual upper summability and actual-orbit provenance
+
+- Froze `Remark513Equation532UpperClassSummabilityCriterion.lean` at SHA-256
+  `6d88438b161c6fcc1637fed430c07ba1dde6c8d0818f3365930c30a955d2e046`
+  with 172 lines and exactly 4 public theorems. At fixed `z` and positive
+  `epsilon`, the Definition-5.11 upper-class series is summable if and only
+  if it admits a summable class majorant. The exact pointwise-uniform
+  quantifier order is `forall z, exists majorant_z`; a common
+  `z`-independent summable envelope is sufficient.
+- Recorded that this criterion constructs no envelope. The existing
+  `Definition48CorrelationAnalyticBoundary.error_series_summable` field
+  controls a different grand-canonical particle-tail `n`-series and does not
+  discharge the outer Definition-5.11 class sum.
+- Froze
+  `Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitProvenance.lean`
+  at SHA-256
+  `c504f3262a901afd8e65a98c885297906a707e7cc579efbae32f866bd1c63807`
+  with 426 lines and exactly 4 public declarations. A physically supported
+  Definition-5.11 error class constructs a broad retained-tail witness at
+  every shifted count. Hence empty carrier support implies that the complete
+  zero-extended target aggregate is zero; no permutationwise vanishing is
+  claimed.
+- Adapted the old
+  `Definition538PhysicalActualErrorSourceTailMarginalBridgeBoundary` to the
+  current four-field local orbit boundary and exposed a reduced ambient
+  constructor that derives the off-support aggregate field. The old marginal
+  boundary and flattened actual-orbit summability remain explicit. No
+  paper-root realized-range or coverage inhabitant is produced.
+- Froze the updated
+  `Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge.lean`
+  at SHA-256
+  `39ccd164535ffaf635022ff618051d5eb8b68846d961e4f90cb90d9694dc5de8`
+  with 684 lines and exactly 15 public declarations and projections. Its new
+  `Definition537PhysicalRegularTailPlacementAnchor.permutationEquivChosenNormalizedRepresentative`
+  helper derives a finite carrier equivalence from the common factorial
+  cardinality. It does not replace the dependent physically aligned
+  equivalence field: composing an aligned equivalence with a swap of two
+  unequal Remark-5.13 orbit values preserves cardinality but breaks the
+  termwise physical equality.
+- The integrated checkpoint passes a 9,144-job build, 488 umbrella imports,
+  a 489-file trust audit, a 488-module/926-edge layer audit, 3,883
+  axiom-audited declarations, and 6,036 blueprint declarations. The
+  remaining envelope, marginal physical bridge, flattened summability,
+  regular termwise identification, coverage, `FullFlow`, supported
+  equation-(5.6), positivity, and Proposition 5.12 obligations remain
+  visible.

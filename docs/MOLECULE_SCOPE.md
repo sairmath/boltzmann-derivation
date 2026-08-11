@@ -1938,3 +1938,49 @@ density invariance, integrability, naturality, and direct upper-class
 summability remain explicit. In particular, no coverage, `FullFlow`, supported
 equation-(5.6) identity, positivity, or unconditional Proposition 5.12 follows
 from the molecule carriers alone.
+
+## 9. Current residual provenance and cardinality checkpoint
+
+`Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitProvenance.lean`
+is frozen at SHA-256
+`c504f3262a901afd8e65a98c885297906a707e7cc579efbae32f866bd1c63807`
+with 426 lines and four public declarations. It preserves the distinction
+between broad retained-tail support and the source-dependent paper-root
+realized range. Physical support of a Definition-5.11 error class constructs
+the broad witness by using its chosen normalized representative as a strict
+retained physical class and applying the exact tail-fiber equivalence. It
+does not construct an equation-(5.25) source or a realized-range witness.
+
+This carrier implication proves that an empty broad retained-tail carrier
+forces the zero-extended complete target aggregate to vanish. It does not
+prove vanishing of each permutation term. The same module reanchors the old
+`Definition538PhysicalActualErrorSourceTailMarginalBridgeBoundary` to the
+four fields of `Definition539PhysicalPaperRootActualLocalOrbitBoundary` and
+uses it in a reduced ambient constructor. Thus the former standalone
+off-support aggregate premise is derived, while the old marginal boundary
+and flattened actual-orbit summability remain explicit. No paper-root
+coverage is imported through this reanchoring.
+
+`Proposition512Equation539PhysicalPaperRootRealizedRegularSupportBridge.lean`
+is now frozen at SHA-256
+`39ccd164535ffaf635022ff618051d5eb8b68846d961e4f90cb90d9694dc5de8`
+with 684 lines and fifteen public declarations and projections. Its new
+`Definition537PhysicalRegularTailPlacementAnchor.permutationEquivChosenNormalizedRepresentative`
+helper records only that the regular anchor and chosen normalized
+representative have permutation carriers of the same factorial cardinality.
+That carrier-level equivalence is not a physical orbit identification. A
+finite swap of two unequal target-orbit values gives the exact obstruction:
+the swapped equivalence has the same cardinality data but no longer matches
+the source term to its required nonroot integral. Because Remark 5.13 does
+not make the orbit constant, the dependent physically aligned equivalence
+field remains part of the regular boundary.
+
+`Remark513Equation532UpperClassSummabilityCriterion.lean` is frozen at
+SHA-256
+`6d88438b161c6fcc1637fed430c07ba1dde6c8d0818f3365930c30a955d2e046`
+with 172 lines and four public theorems. It changes no molecule carrier. It
+states the exact analytic frontier: fixed-`z` upper-class summability is
+equivalent to a summable Definition-5.11 class majorant, pointwise uniformity
+means `forall z, exists majorant_z`, and a common envelope suffices. No such
+envelope is inhabited, and the grand-canonical particle-count
+`error_series_summable` condition is a different series.
