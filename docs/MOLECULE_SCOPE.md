@@ -1893,3 +1893,48 @@ summability and the exact lower-bound shift
 realized-support family, `FullFlow`, equation-(5.6), permutation orbit, or
 upper-error datum has been folded into this boundary. Those carriers remain
 separate so that later physical bridges cannot acquire coverage implicitly.
+
+## 8. Current actual source-orbit and strict closure checkpoint
+
+`Proposition512Equation539PhysicalActualErrorPaperRootSourceOrbitBridge.lean`
+is frozen at SHA-256
+`c8b95b77580f95146a2ecd5780931daa119612dfe0a3a20f079b5c40d2ac589d`
+with sixteen public declarations and projections. It does not enlarge any
+molecule carrier. Its support proposition is exactly the existence of an
+admissible actual-error retained placement at ambient tail count
+`(|M|_p - s) + k`, independent of the source-family value. Under that support,
+one representative placement, faithfulness, a transport to the complete
+nonroot-permutation carrier, and a `1 / k!`-weighted full-tail/nonroot
+integral equality relate the committed class-first source to the exact
+paper-root actual orbit.
+
+The target keeps the full generally nonconstant Remark-5.13 orbit with
+`1 / (|M|_p - s)!`, one root factor `epsilon^(s(d-1))`, and `1 / k!`. The
+off-support field is only equality of the complete finite-permutation target
+aggregate with zero. It is not a statement that every permutation term
+vanishes, and it derives no converse support criterion, placement coverage,
+or orbit coverage. Flattened actual-orbit summability is also still a field of
+the bridge. Its duplication with the later upper-class/upper-orbit control is
+visible modular API debt rather than a silent carrier inference.
+
+`Proposition512Equation539PhysicalPaperRootStrictClosure.lean` is frozen at
+SHA-256
+`67afddcc17cdc7f3b452ed9d109a1c3ffcbc6cb68613d4f4d18642fa0d8062b4`
+with the two public theorems
+`definition539PhysicalPaperRootGlobalIdentityClosure_of_strictBridges` and
+`definition512Equation533_of_strictPaperRootSourceBridges`. The first combines
+the strict regular and actual bridges and derives unsigned upper-orbit
+summability from the direct Definition-5.11 upper-class summability input,
+upper naturality, density invariance, and upper integrability. The second adds
+equation (5.15) and regular charted integrability to obtain the existing
+conditional equation-(5.33) conclusion.
+
+This theorem-level composition constructs neither a new molecule
+representation nor its physical bridge inhabitants. The regular realized
+orbit data, the actual local orbit data and aggregate off-support zero,
+realized support, paper-root majorants, `FullFlow`, the retained-lift and chart
+identifications, tail and nonroot integral--series inputs, equation (5.15),
+density invariance, integrability, naturality, and direct upper-class
+summability remain explicit. In particular, no coverage, `FullFlow`, supported
+equation-(5.6) identity, positivity, or unconditional Proposition 5.12 follows
+from the molecule carriers alone.
