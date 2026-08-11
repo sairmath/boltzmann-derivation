@@ -6079,3 +6079,81 @@ For this closure, the authoritative full-product-majorant freeze is SHA-256
 `691bf853efc847912bafa4c7a2d3998855c661dcb9a4857a6744536d4ab9c4e3`,
 219 lines, 10,752 bytes, and two direct imports.  This is the final integrated
 closure of the exact 11-path staged index.
+
+## 2026-08-11 - Automatic compatibility projections and identity-canonical paper-root majorant
+
+Three theorem-facing sources are authoritatively frozen for this checkpoint.
+
+- `Proposition512Equation538PhysicalActualErrorPaperRootPostL1AutomaticPositiveSigned.lean`
+  is frozen at 83 lines and 3,704 bytes, SHA-256
+  `9150a99b4c09a6cb025976f6bc98f4050359a3ffad998378845b6ac48119e54e`.
+  It has two direct imports, two public theorems, and no private declaration.
+  The fine constructor and coarse equation-(5.38) projection now obtain
+  positive/signed compatibility from
+  `definition48GrandCanonicalPositiveSignedCompatibility_of_data data`.
+  Decomposition, analyticity, the real-correlation boundary, the complete
+  Tonelli assembly, its physical sector family, realizations, and both
+  conclusions are unchanged.
+- `Proposition512Equation539PhysicalPaperRootAutomaticPositiveSignedStrictClosure.lean`
+  is frozen at 67 lines and 3,291 bytes, SHA-256
+  `d2024b8261867fb562684c74126a070da0ed5b18e921ddc6088afa477f3739d6`.
+  It has two direct imports, one public theorem, and no private declaration.
+  The exact equation-(5.39) global identity closure uses the same canonical
+  compatibility witness, while the strict regular bridge, strict actual
+  bridge, direct finite-upper-class integrability input, and conclusion stay
+  literal.
+- `Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorant.lean`
+  is frozen at 519 lines and 24,790 bytes, SHA-256
+  `22e866f1660ad4dffebd4f9c011f5335b547394f31cac5d7863c39b4c12491c3`.
+  It has two direct imports, three public declarations, and eleven private
+  mechanics.  The normalized identity anchor is proved to have exact
+  physical support.  Its intrinsic particle count is identified with the
+  representative line count, the equality
+  `s + (particleCount - s + k) = lineCount + k` is used as the sole ambient
+  transport, and the identity retained class is matched to the paper-root
+  class in the all-label-preserving physical quotient.  The assembly's
+  supported majorant therefore supplies the exact Definition-1.6(7) `O1`
+  bound on the literal identity-source carrier.  Relative to that assembly,
+  identity-canonical full-tail integrability is reduced exactly to source
+  `AEStronglyMeasurable` and integrability of the displayed single
+  full-product majorant pullback.
+
+Direct strict validation and the 8,945/8,945, 9,018/9,018, and 8,965/8,965
+respective target builds pass.  Import-only declaration and axiom probes,
+the guarded private-name probe for the majorant source, forbidden-token and
+import checks, and independent frozen-byte semantic audits pass.  Every
+public theorem's axiom surface is restricted to `Classical.choice`,
+`Quot.sound`, and `propext`.  These are source gates, not integrated-project
+metrics.
+
+The compatibility reduction constructs no decomposition, analytic,
+real-correlation, bridge, assembly, support, or integrability datum.  The
+majorant source constructs neither literal source measurability nor its
+full-product `L1` premise, and it changes no class, subset, placement, tail-
+count, or outer series.  Retained actual-error operator conjugacy remains an
+independent molecular obligation.  The regular branch still requires its
+exact source bridge, including permutationwise integral--series control and
+the independent off-support target-zero implication; aggregate cancellation
+is not a substitute.  The remaining regular and actual physical/analytic
+inputs, and therefore Proposition 5.12, remain conditional.
+
+Preserve the locked paper pages-48--49 order: first perform exact tail
+reordering and genuine integration to obtain equation (5.38); then apply
+Proposition 4.5(4) only to the integrated `L1` expression; only afterward use
+equation (1.11) on the factorial tail series toward equation (5.39).  No
+pointwise complementary-flow removal, orbit constancy, signed cancellation,
+or aggregate-to-termwise inference is licensed by this checkpoint.  Final
+integrated metrics will be recorded only after root verification.
+
+### Exact 11-path staged-index integrated closure
+
+On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  The authoritative integrated counts are 9,215 build jobs,
+559 umbrella modules, 560 trust-audited files, a 559-module/1,064-internal-
+edge import DAG, 4,043 axiom-audited declarations depending only on
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,196 blueprint
+declarations.  The English check passes on 15 files, and the documentation-
+link check passes on 15 files and 10 local links.  Gate 9 records the expected
+skip because `Examples` is absent, and gate 10 is clean.  This is the final
+integrated closure for the exact staged index and supersedes the pending
+root-verification note immediately above.

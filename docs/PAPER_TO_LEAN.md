@@ -1438,3 +1438,50 @@ SHA-256
 `691bf853efc847912bafa4c7a2d3998855c661dcb9a4857a6744536d4ab9c4e3`,
 219 lines, 10,752 bytes, and two direct imports.  This is the final integrated
 mapping closure of the exact 11-path staged index.
+
+## Addendum: pages-48--49 automatic compatibility and identity-majorant mapping
+
+| Paper item | Lean declaration | Exact frozen status |
+|---|---|---|
+| Equation (5.38), preferred support-aware post-`L1` construction | `Boltzmann.HardSphere.Definition538Equation517PhysicalActualErrorPaperRootPostL1TonelliAssemblyBoundary.toActualErrorPostL1ConstructorBoundary_automaticPositiveSigned`; `Boltzmann.HardSphere.Definition538Equation517PhysicalActualErrorPaperRootPostL1TonelliAssemblyBoundary.toActualErrorPostL1Boundary_automaticPositiveSigned` | `Proposition512Equation538PhysicalActualErrorPaperRootPostL1AutomaticPositiveSigned.lean` is frozen at 83 lines and 3,704 bytes, SHA-256 `9150a99b4c09a6cb025976f6bc98f4050359a3ffad998378845b6ac48119e54e`, with two imports, two public theorems, and no private declaration.  Both endpoints replace only the explicit compatibility argument by `definition48GrandCanonicalPositiveSignedCompatibility_of_data data`; all decomposition, analytic, real-correlation, sector, realization, assembly, and conclusion dependencies remain literal |
+| Equation (5.39), strict finite-upper-class global identity closure | `Boltzmann.HardSphere.definition539PhysicalPaperRootGlobalIdentityClosure_of_strictBridges_finiteUpperClass_of_data` | `Proposition512Equation539PhysicalPaperRootAutomaticPositiveSignedStrictClosure.lean` is frozen at 67 lines and 3,291 bytes, SHA-256 `d2024b8261867fb562684c74126a070da0ed5b18e921ddc6088afa477f3739d6`, with two imports, one public theorem, and no private declaration.  The canonical Definition-4.8 compatibility family replaces only the separate witness.  The exact regular bridge, actual bridge, upper integrability family, and global closure conclusion are unchanged |
+| Equations (5.17) and (5.38), identity-canonical paper-root supported majorant and full-tail `L1` reduction | `Boltzmann.HardSphere.definition538PhysicalActualErrorIdentityCanonicalPaperRootSupportedMajorant`; `Boltzmann.HardSphere.definition538PhysicalActualErrorIdentityCanonicalPaperRootSupportedMajorant_O1`; `Boltzmann.HardSphere.definition538PhysicalActualErrorIdentityCanonicalFullTail_integrable_of_paperRootMajorant` | `Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorant.lean` is frozen at 519 lines and 24,790 bytes, SHA-256 `22e866f1660ad4dffebd4f9c011f5335b547394f31cac5d7863c39b4c12491c3`, with two imports, three public declarations, and eleven private mechanics.  Exact normalized no-link support, particle-count/line-count equality, the ambient equality `s + (p-s+k) = lineCount+k`, and equality in the all-label-preserving retained quotient transport the assembly's literal supported majorant and `O1` estimate to the identity source.  On the unchanged full-tail carrier and `volume`, the remaining premises are precisely source `AEStronglyMeasurable` and integrability of the displayed full-product majorant pullback |
+
+The three target builds pass at 8,945/8,945, 9,018/9,018, and 8,965/8,965
+jobs.  Strict validation, import-only declaration and permitted-axiom probes,
+private-surface and import audits, forbidden-token checks, and independent
+semantic/signature audits pass.  Public declarations use only
+`Classical.choice`, `Quot.sound`, and `propext`.  These are final source
+freezes, not integrated-project metrics.
+
+The mapping preserves the proof order on locked pages 48--49.  Exact tail
+reindexing and genuine integration produce equation (5.38) before
+Proposition 4.5(4) is used at the integrated `L1` level; equation (1.11) is
+then applied to the factorial tail series toward equation (5.39).  The new
+majorant mapping does not derive source measurability or majorant
+integrability, sum over classes or tail counts, or remove a complementary
+flow pointwise.  The strict closure still consumes both strict source
+bridges rather than constructing them.
+
+The exact next mapping frontier is the literal source measurability and
+full-product majorant `L1` proof, retained actual-error operator conjugacy,
+and the remaining regular source bridge.  The regular residuals include
+permutationwise integral--series control and a separate off-support target-
+zero implication; neither follows from aggregate cancellation.  The other
+physical/analytic inputs and Proposition 5.12 remain conditional.  No orbit
+constancy, pointwise flow removal, signed cancellation, aggregate-to-termwise
+inference, or final integrated result is recorded here.
+
+### Exact 11-path staged-index mapping closure
+
+On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  The final integrated mapping contains 9,215 build jobs,
+559 umbrella modules, 560 trust-audited files, a 559-module/1,064-internal-
+edge import DAG, 4,043 axiom-audited declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,196 blueprint
+declarations.  English passes on 15 files, and documentation links pass on
+15 files and 10 local links.  Gate 9 reports the expected skip because the
+`Examples` tree is absent, while gate 10 is clean.  This is the authoritative
+integrated mapping closure for the exact staged index and supersedes the
+pending final-verification qualification above; the paper mapping and its
+nonclaims are unchanged.

@@ -2383,3 +2383,75 @@ For this closure, the authoritative full-product-majorant freeze is SHA-256
 `691bf853efc847912bafa4c7a2d3998855c661dcb9a4857a6744536d4ab9c4e3`,
 219 lines, 10,752 bytes, and two direct imports.  This is the final integrated
 closure of the exact 11-path staged index.
+
+## Addendum: automatic compatibility discharge and exact remaining full-product assumptions
+
+The following three final-byte freezes refine, but do not weaken, the
+assumption boundary.
+
+1. `Proposition512Equation538PhysicalActualErrorPaperRootPostL1AutomaticPositiveSigned.lean`
+   is 83 lines/3,704 bytes, SHA-256
+   `9150a99b4c09a6cb025976f6bc98f4050359a3ffad998378845b6ac48119e54e`,
+   with two imports, two public theorems, and no private declaration.  At the
+   preferred paper-root Tonelli post-`L1` projections, positive/signed
+   compatibility is no longer an independent premise: it is generated from
+   the concrete Definition-4.8 data.  The real-correlation input and the
+   entire assembly remain premises; the coarse endpoint also retains the
+   same decomposition and analytic boundaries.
+2. `Proposition512Equation539PhysicalPaperRootAutomaticPositiveSignedStrictClosure.lean`
+   is 67 lines/3,291 bytes, SHA-256
+   `d2024b8261867fb562684c74126a070da0ed5b18e921ddc6088afa477f3739d6`,
+   with two imports, one public theorem, and no private declaration.  It
+   deletes only the independent compatibility witness from the strict
+   finite-upper-class equation-(5.39) closure.  The regular bridge, actual
+   bridge, and upper integrability family retain their exact dependent types
+   and quantifier order.
+3. `Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorant.lean`
+   is 519 lines/24,790 bytes, SHA-256
+   `22e866f1660ad4dffebd4f9c011f5335b547394f31cac5d7863c39b4c12491c3`,
+   with two imports, three public declarations, and eleven private mechanics.
+   Physical class support supplies an exactly normalized no-link identity
+   representative.  Exact particle-count/line-count equality and the proved
+   ambient equality transport the assembly's supported majorant and its
+   `O1` estimate to the literal identity source.  Once the assembly is fixed,
+   the only additional hypotheses of the resulting full-tail `Integrable`
+   theorem are literal source `AEStronglyMeasurable` and `Integrable` of that
+   exact full-product majorant pullback with respect to `volume`.
+
+The respective target builds pass at 8,945/8,945, 9,018/9,018, and
+8,965/8,965 jobs.  Strict trust-zero/warnings-as-errors validation,
+import-only declaration and axiom checks, private-surface and import audits,
+forbidden-token checks, and independent semantic audits pass.  The audited
+axioms are only `Classical.choice`, `Quot.sound`, and `propext`.  No
+integrated-project counts are asserted here.
+
+The two analytic hypotheses in item 3 are still genuine assumptions.  They
+do not follow from fixed-head tail integrability or from the norm of an
+already integrated signed marginal.  Retained-operator normalization
+conjugacy still requires an exact equivalence of the genuine discarded-
+complement fibers and conjugacy of the associated strict physical error-pair
+operators.  The regular source bridge separately retains permutationwise
+integral--`tsum` control and off-support target zero; available aggregate
+identities do not imply the needed termwise support implication.  Remaining
+regular/off-support data, the actual bridge inputs, and the final Proposition
+5.12 consumer therefore remain conditional.
+
+Paper pages 48--49 must continue to be read sequentially: exact tail
+transport and genuine integration first, Proposition 4.5(4) only at the
+integrated `L1` level, and equation (1.11) only afterward for the factorial
+tail series.  None of these freezes assumes pointwise flow removal,
+positivity-based cancellation, orbit constancy, or an aggregate-to-termwise
+principle.  Final integrated metrics await root verification.
+
+### Exact 11-path staged-index assumption closure
+
+The exact 11-path staged index passes `scripts/verify.sh` gates 1 through 10
+with exit code 0.  Its authoritative integrated metrics are 9,215 build
+jobs, 559 umbrella modules, 560 trust-audited files, a 559-module/1,064-
+internal-edge import DAG, 4,043 audited declarations whose only axioms are
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,196 blueprint
+declarations.  English passes on 15 files; documentation links pass on 15
+files and 10 local links.  Gate 9 skips exactly because `Examples` is absent,
+and gate 10 is clean.  This final integrated assumption closure supersedes
+the pending root-verification statement above without changing any recorded
+mathematical assumption or nonclaim.
