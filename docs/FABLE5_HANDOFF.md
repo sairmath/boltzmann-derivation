@@ -3539,3 +3539,85 @@ audited declarations restricted to `Classical.choice`, `Quot.sound`, and
 documentation links pass on 15 files and 10 local links.  Gate 9 explicitly
 skips because `Examples` is absent, and gate 10 is clean.  Treat this as the
 authoritative closure of the exact staged index.
+
+## Current provenance and class-first handoff checkpoint
+
+Use the following three frozen modules as the current theorem-facing entry
+points.
+
+1. `Proposition512Equation48PositiveSignedCompatibilityProvenance.lean` is
+   182 lines/8,043 bytes, SHA-256
+   `771903464260548d465b98879fdc46b19ef6222d0a91729b74ab65cec7d12414`,
+   with one import, one public theorem, and four private mechanics.  The
+   8,697/8,697 target and allowed-axiom audit pass.  Call
+   `definition48GrandCanonicalPositiveSignedCompatibility_of_data`; do not
+   request a separate compatibility witness.  It covers every particle
+   sector, truncated layer, and required extended iterate from concrete
+   Definition-4.8 data.
+2. `Proposition512Equation538PhysicalActualErrorFullProductMajorantIntegrability.lean`
+   is 218 lines/10,661 bytes, SHA-256
+   `1fea35406667f535ef8014b6842dbd416d37c82cbda78635785b025536e4b724`,
+   with one import, three public theorems, and no private declaration.  Use
+   `identityCanonicalFullTail_integrable_of_fullProductMajorant` once the
+   literal source is `AEStronglyMeasurable` and the exact unsigned
+   full-product majorant is integrable.  At a supported paper-root source,
+   `paperRootSupportedActualError_integrable_of_fullProductMajorant` obtains
+   `O1` domination from the stored boundary.  These theorems do not construct
+   source measurability or majorant `L1`.
+3. `Proposition512Equation538PhysicalActualErrorPermutationEquivariantClassFirst.lean`
+   is 184 lines/9,140 bytes, SHA-256
+   `3f50ea078526b79eb17d2c699e58cfb853a129987b07ede05c456c8b214807e2`,
+   with three imports, two public theorems, and no private declaration.  Its
+   8,995/8,995 target and allowed-axiom audit pass.  For a general layer use
+   the permutation-equivariant endpoint; for `i.1 = 0` use the first-layer
+   endpoint.  Both generate positive/signed compatibility, and the latter
+   also needs no global dynamics-equivariance input.  Continue to provide
+   identity-canonical full-tail `L1` and retained-operator conjugacy.
+
+The next analytic task is not to reuse fixed-head slices or the signed
+integrated marginal.  It is to prove literal product-space source
+`AEStronglyMeasurable` and integrability of the displayed unsigned majorant,
+without extracting either fact from downstream class-first integration.
+The independent operator task remains an explicit discarded-complement-
+fiber equivalence plus strict error-pair conjugacy; current source naturality
+does not produce these data.
+
+Maintain the locked pages-48--49 sequence: exact tail reordering and genuine
+integration first, Proposition 4.5(4) only for integrated complementary-flow
+`L1` removal, and equation (1.11) afterward for the factorial tail series.
+Do not use pointwise flow removal, signed cancellation, or aggregate-to-
+termwise reasoning.  This handoff note records source freezes only and does
+not claim final integrated metrics or completion of Proposition 5.12.
+
+### Full-product majorant final-byte correction
+
+The authoritative handoff freeze for
+`Proposition512Equation538PhysicalActualErrorFullProductMajorantIntegrability.lean`
+is 219 lines and 10,752 bytes, SHA-256
+`691bf853efc847912bafa4c7a2d3998855c661dcb9a4857a6744536d4ab9c4e3`,
+with two direct imports, three public theorems, and no private declaration.
+The exact owner import
+`ExactPenrosePhysicalEquation517PaperRootSupportedFactorization` has been
+restored.  Root strict validation passes, the 8,953/8,953 target passes, and
+the axiom audit contains only `Classical.choice`, `Quot.sound`, and `propext`.
+This supersedes the earlier `1fea35406667f535ef8014b6842dbd416d37c82cbda78635785b025536e4b724`,
+218-line, 10,661-byte, one-import handoff entry above.  Continue to use the
+same exact reduction and nonclaims.  This correction asserts no integrated
+metrics.
+
+### Exact 11-path staged-index integrated closure
+
+On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  The final integrated counts are 9,212 build jobs, 556
+umbrella modules, 557 trust-audited files, a 556-module/1,058-internal-edge
+import DAG, 4,037 audited declarations depending only on
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,190 blueprint
+declarations.  The English check passes on 15 files and the documentation-
+link check passes on 15 files and 10 local links.  Gate 9 explicitly skips
+because `Examples` is absent, and gate 10 is clean.
+
+For this closure, the authoritative full-product-majorant handoff freeze is
+SHA-256
+`691bf853efc847912bafa4c7a2d3998855c661dcb9a4857a6744536d4ab9c4e3`,
+219 lines, 10,752 bytes, and two direct imports.  This is the final integrated
+handoff closure of the exact 11-path staged index.
