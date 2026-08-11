@@ -4949,3 +4949,30 @@ and thereby construct
 - The integrated checkpoint passes a 9,176-job build, 520 umbrella imports,
   a 521-file trust audit, a 520-module/987-edge layer audit, 3,979
   axiom-audited declarations, and 6,132 blueprint declarations.
+
+## 2026-08-11 - Actual provenance for the broad equation-(5.38) reindexing
+
+- Froze
+  `Boltzmann/HardSphere/Proposition512Equation538PhysicalIntegratedNormalizedTailReindexingActualProvenance.lean`
+  at 227 lines and SHA-256
+  `e33bfff6d43baf99a2ec2f4b8b5fbf929bb83f6b0ac19f2988525d9ab12b95d1`.
+  It has one public declaration and two private helpers.  The sole public API
+  is
+  `Boltzmann.HardSphere.Definition538PhysicalIntegratedNormalizedTailReindexingBoundary.of_paperRootActual`.
+- The constructor takes the existing `actualClassFirst` boundary and fills
+  all three actual-side groups in the broad boundary.  It copies the
+  fixed-tail actual integration fields on the identical retained carrier,
+  extends support-conditional covariance to every actual class using empty
+  unsupported placement fibers, and transports shifted product-norm
+  summability to the ambient actual product by the exact lower-bound shift.
+- Five regular broad inputs remain explicit: fixed-tail index countability,
+  fixed-tail term integrability, fixed-tail integrated-norm summability,
+  aggregate subset covariance, and ambient product-norm summability.  The
+  existing realized regular class-first data do not imply these broad fields
+  without placement coverage or an off-support termwise-zero bridge.
+- Infinite tail-count `k` analysis and the remaining physical and analytic
+  premises are unchanged.  No Proposition-5.12 statement is weakened or
+  replaced, and Proposition 5.12 remains conditional.
+- The integrated checkpoint passes a 9,177-job build, 521 umbrella imports,
+  a 522-file trust audit, a 521-module/988-edge layer audit, 3,980
+  axiom-audited declarations, and 6,133 blueprint declarations.
