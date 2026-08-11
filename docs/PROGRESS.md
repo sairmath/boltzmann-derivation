@@ -4164,3 +4164,40 @@ and thereby construct
   positivity, support or orbit coverage, or final Proposition-5.12 consumer
   closure.  The resulting current verification metrics are recorded in
   `FABLE5_HANDOFF.md`, Section 9.
+
+## 2026-08-10 - Paper-root regular class-first and actual-error consumption
+
+- Froze
+  `Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst.lean`
+  at SHA-256
+  `de76bec724a2c028c509c4337ea3d39a6278398eb86aec252f93a96d38f2c1e0`
+  with exactly 18 public declarations and projections.  It defines
+  `q = |M|_p - s` and the honest `(class, k)` support as nonemptiness of the
+  dependent sigma of an admissible subset at `q + k` and a paper-root
+  realized placement over that subset.  Local aggregate covariance and
+  complete-orbit data are required only under this support, and the shifted
+  term is zero off support.
+- On support, the exact readout retains the complete generally nonconstant
+  Remark-5.13 permutation numerator with coefficient `(1/q!)(1/k!)`.  The
+  class-first boundary adds only shifted product-norm summability; ambient
+  product summability, Fubini reordering, and the fixed-source series
+  summability are derived.  The final reindexing endpoint is regular-only.
+- Froze
+  `Proposition512Equation539PhysicalActualErrorPaperRootConsumer.lean` at
+  SHA-256
+  `8d05988d811e81dba3031806307ce12a30490a093c459468cadb7556d5f1aadc`
+  with exactly 8 public declarations and projections.  The preferred
+  paper-root Tonelli assembly now directly produces the actual Remark-5.13
+  orbit and
+  derives its unsigned-upper domination, actual-orbit summability, the
+  physical-orbit and integrated boundaries, and the conditional
+  equation-(5.33) conclusion.
+- The new consumer boundary stores exactly three fields: regular post-`L1`
+  orbit summability, unsigned upper-orbit summability, and the explicit
+  global equation-(5.39) identity.  The identity is still an input field; it
+  is not derived from the physical expansion.
+- No realized-support or orbit coverage, `FullFlow`, equation-(5.6) bridge,
+  positivity, global equation-(5.39) proof, or final Proposition 5.12 has
+  been constructed.  The integrated checkpoint passes a 9,135-job build,
+  479 umbrella imports, a 480-file trust audit, a 479-module/905-edge layer
+  audit, 3,815 axiom-audited declarations, and 5,968 blueprint declarations.

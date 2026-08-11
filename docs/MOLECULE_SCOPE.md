@@ -1792,3 +1792,33 @@ The following are non-goals for the foundational type:
 
 Any later simplification must be accompanied by a proved equivalence or a
 named predicate showing that the relevant paper class satisfies it.
+
+## 5. Current paper-root class-first checkpoint
+
+The regular equation-(5.38) class-first carrier does not enlarge the
+paper-root realized range.  For a Definition-5.11 class with
+`q = |M|_p - s` and complementary count `k`, its support proposition is
+exactly the nonemptiness of the dependent sigma of an admissible subset at
+`q + k` and a realized placement over that subset.  A local orbit boundary
+is consumed only under that support witness.  The corresponding shifted term
+is zero off support; no converse from term vanishing and no universal
+coverage assertion is made.
+
+On support, the local boundary uses one coherent realized representative,
+cross-subset aggregate covariance, and the complete realized-orbit closure
+and faithfulness boundary.  It preserves the full generally nonconstant
+Remark-5.13 orbit and displays the paper coefficient as
+`(1/q!)(1/k!)` times its permutation sum.  The one new analytic field is
+product-norm summability of the zero-extended shifted family.  The ambient
+product norm, Fubini interchange, and fixed-source summability are derived;
+the resulting class-first endpoint is regular-only.
+
+The sibling equation-(5.39) consumer takes the preferred paper-root Tonelli
+actual-error assembly.  It derives the actual orbit, domination by the
+unsigned upper orbit, actual-orbit summability, the physical and integrated
+equation-(5.39) boundaries, and the conditional equation-(5.33) endpoint.
+Its only stored fields are regular-orbit summability, upper-orbit
+summability, and the explicit global equation-(5.39) identity.  The latter
+is not proved from the physical expansion.  These modules construct no
+realized-support coverage, `FullFlow`, equation-(5.6) bridge, positivity,
+global equation-(5.39) proof, or final Proposition 5.12 theorem.
