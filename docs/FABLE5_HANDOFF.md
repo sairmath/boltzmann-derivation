@@ -2629,3 +2629,52 @@ summability, remaining `FullFlow` provenance, and Proposition 5.12 remain
 conditional.  The integrated checkpoint passes a 9,184-job build, 528
 umbrella imports, a 529-file trust audit, a 528-module/1,006-edge layer audit,
 3,993 axiom-audited declarations, and 6,146 blueprint declarations.
+
+## 36. Unconditional broad actual-error complement enumeration
+
+The shared finite-carrier module
+`Proposition512Equation537PhysicalRegularPairTailFinite.lean` is refrozen at
+733 lines and SHA-256
+`575e1c5f527a6c502584ac0737ded8ad65bc6e8356acd083449dab93bc7b4a60`.
+It has three public theorems and thirty-eight private helpers.  The only new
+public theorem is
+`Boltzmann.HardSphere.definition510Equation517PhysicalErrorDiscardedComplementFiber_finite`;
+the signatures and meanings of
+`Boltzmann.HardSphere.definition537PhysicalRegularPairTailFiberIndex_finite`
+and
+`Boltzmann.HardSphere.definition510Equation526PhysicalRegularPairClass_finite`
+are unchanged.  The new endpoint proves finiteness of the exact quotient
+fiber over an arbitrary broad physical error retained class.  The common
+anchored discarded representative, its bounded incidence and labeling code,
+and every error-specific representative and quotient-surjection helper remain
+private.
+
+`Proposition512Equation538PhysicalActualErrorPaperRootBroadTonelliAdapter.lean`
+is refrozen at 521 lines and SHA-256
+`da9dd8425474e242c8d8a89e7d319155d501efdcede41276b147ce389f57b000`.
+Its public surface remains the two same-named declarations
+`Boltzmann.HardSphere.Definition538Equation517PhysicalActualErrorPostL1TonelliAssemblyBoundary.of_paperRoot`
+and
+`Boltzmann.HardSphere.definition512Equation539PhysicalOrbitAssemblyBoundary_of_paperRootAssemblies`;
+it has nine private helpers.  This state supersedes the earlier 497-line
+SHA-256
+`5b86cceb654f13b1917e8391ad9a013f102657609640d6317d3200bc6cb2224a`:
+both public signatures have dropped the explicit `broadEnumeration` input.
+
+Internally the adapter constructs a `Fintype` from the unconditional finite
+theorem and packages the exact equivalence from `Fin card` to that same
+literal broad fiber as a private `Definition55FiniteEnumeration`.  It does
+not enumerate the broad fiber by transporting the realized enumeration and
+does not infer realized-to-broad coverage, carrier surjectivity, or a
+cardinality-only replacement.  The paper-root block remains extended by zero
+outside its exact forward range, so the existing majorant, sector equality,
+Tonelli, chart, and integral--series proofs are reused without changing their
+mathematical targets.
+
+The paper-root actual assembly, actual class-first boundary, and support-aware
+regular bridge remain supplied.  Termwise actual integrability, infinite-`k`
+summability, the regular support bridge's physical and analytic residuals,
+remaining `FullFlow` provenance, and Proposition 5.12 are still conditional.
+The refrozen checkpoint passes a 9,184-job build, 528 umbrella imports, a
+529-file trust audit, a 528-module/1,007-edge layer audit, 3,994 axiom-audited
+declarations, and 6,147 blueprint declarations.

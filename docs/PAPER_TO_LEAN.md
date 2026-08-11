@@ -880,3 +880,20 @@ assembly, the remaining physical and analytic hypotheses, and Proposition
 build, 528 umbrella imports, a 529-file trust audit, a
 528-module/1,006-edge layer audit, 3,993 axiom-audited declarations, and
 6,146 blueprint declarations.
+
+## Current broad actual-error complement and Tonelli-adapter checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Equations (5.17) and (5.37), broad strict actual-error complement fiber | `Boltzmann.HardSphere.definition510Equation517PhysicalErrorDiscardedComplementFiber_finite` | `Proposition512Equation537PhysicalRegularPairTailFinite.lean`, refrozen at 733 lines and SHA-256 `575e1c5f527a6c502584ac0737ded8ad65bc6e8356acd083449dab93bc7b4a60`, has three public theorems and thirty-eight private helpers.  The new theorem proves `Finite` for the literal quotient fiber over every broad physical error retained class by a private anchored-discarded code and an exact quotient surjection.  The two existing regular finite APIs are unchanged |
+| Equations (5.6), (5.38), and (5.39), paper-root-to-broad actual Tonelli adapter | `Boltzmann.HardSphere.Definition538Equation517PhysicalActualErrorPostL1TonelliAssemblyBoundary.of_paperRoot`, `Boltzmann.HardSphere.definition512Equation539PhysicalOrbitAssemblyBoundary_of_paperRootAssemblies` | `Proposition512Equation538PhysicalActualErrorPaperRootBroadTonelliAdapter.lean`, refrozen at 521 lines and SHA-256 `da9dd8425474e242c8d8a89e7d319155d501efdcede41276b147ce389f57b000`, retains these two public APIs and has nine private helpers.  This supersedes the earlier 497-line SHA-256 `5b86cceb654f13b1917e8391ad9a013f102657609640d6317d3200bc6cb2224a`: neither same-named API now takes `broadEnumeration`.  A private constructor derives a `Definition55FiniteEnumeration`, including an exact `Fin card ≃` literal-fiber bridge, from the new finite theorem |
+
+The enumeration is not transported from the realized paper-root fiber and
+does not prove realized-to-broad coverage, surjectivity, or a cardinality-only
+carrier replacement.  The existing zero extension outside the exact forward
+range is unchanged.  The paper-root actual assembly, actual class-first
+boundary, support-aware regular bridge, termwise `Integrable`, infinite-`k`
+control, remaining physical and analytic data, and Proposition 5.12 remain
+conditional.  The refrozen checkpoint passes a 9,184-job build, 528 umbrella
+imports, a 529-file trust audit, a 528-module/1,007-edge layer audit, 3,994
+axiom-audited declarations, and 6,147 blueprint declarations.
