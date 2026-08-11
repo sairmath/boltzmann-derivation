@@ -5284,3 +5284,53 @@ and thereby construct
 - The integrated checkpoint passes a 9,188-job build, 532 umbrella imports,
   a 533-file trust audit, a 532-module/1,013-edge layer audit, 4,000
   axiom-audited declarations, and 6,153 blueprint declarations.
+
+## 2026-08-11 - All-placement actual class-first and regular supported reductions
+
+- Added
+  `Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorAllPlacementClassFirst.lean`,
+  frozen at 183 lines and SHA-256
+  `af63474c9a7eeef9dc2f404ddc702b551fe0a6a935d045426eac9099ae4f361d`.
+  It has two direct imports, one public declaration, and no private
+  declarations.  Its API is
+  `Boltzmann.HardSphere.Definition538PhysicalPaperRootActualErrorClassFirstBoundary.of_paperRoot_canonicalJointL1_fullTailNormalization`.
+- For an arbitrary ambient tail count `n`, the theorem sets
+  `q = |M|ₚ - s` for the represented actual-error class, obtains `q ≤ n`
+  from the honest admissible subset, and dependently substitutes
+  `n = q + k`.  This transports the subset, placement, configuration
+  carrier, and literal source term together.  The placement itself yields
+  physical class support, and `residual.canonicalPermutation` selects the
+  matching canonical joint inputs.  The existing finite fixed-`n`
+  `of_termIntegrable` route then supplies countability and integrated-norm
+  summability for that carrier.
+- Canonical joint `canonicalJointMeasurable` and
+  `canonicalNormMarginalIntegrable`, the all-placement
+  `normalizationResidual` family, support-conditional `covariance`, and
+  infinite shifted `shiftedProductNormSummable` remain
+  explicit inputs.  The module constructs none of the normalization
+  residuals, the covariance theorem, or the infinite-`k` estimate.
+- Added
+  `Boltzmann/HardSphere/Proposition512Equation539PhysicalPaperRootRegularSupportedPlacementReduction.lean`,
+  frozen at 495 lines and SHA-256
+  `8031517e8c9407112f8703da5554ff0ccd71dc03cb8a4b5c0422a41c59828953`.
+  It has two direct imports, two public declarations, and eight private
+  helpers.  The APIs are
+  `Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularSupportedPlacementReductionBoundary`
+  and
+  `Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularSupportedPlacementReductionBoundary.to_supportedPlacementFullTail_eq_nonrootPhysical`.
+- The regular boundary reduces one monolithic supported-placement equality
+  to exactly two residuals: `source_pointwise`, the pointwise coherence
+  between the factorized source and the canonical-charted Penrose
+  expression, and `target_tailIntegral_interchange`, commutation of the
+  fixed-`k` Penrose expression with the tail integral.  Existing
+  class-first integration supplies `Integrable`; exact head-tail Fubini,
+  the normalized nonroot chart, and product-volume transport are automatic.
+  No retained-lift or continuity theorem is constructed, and no cardinal
+  replacement, orbit constancy, or aggregate cancellation is used.
+- The two local regular residuals, the higher off-support and infinite-sum
+  interfaces, concrete actual-error normalization covariance, infinite-`k`
+  control, the remaining physical and analytic boundaries, and Proposition
+  5.12 remain conditional.
+- The integrated checkpoint passes a 9,190-job build, 534 umbrella imports,
+  a 535-file trust audit, a 534-module/1,017-edge layer audit, 4,003
+  axiom-audited declarations, and 6,156 blueprint declarations.
