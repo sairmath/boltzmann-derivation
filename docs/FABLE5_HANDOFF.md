@@ -2800,3 +2800,56 @@ remain conditional.
 The integrated checkpoint passes a 9,188-job build, 532 umbrella imports, a
 533-file trust audit, a 532-module/1,013-edge layer audit, 4,000
 axiom-audited declarations, and 6,153 blueprint declarations.
+
+## All-placement actual class-first and regular supported reduction handoff
+
+The all-placement actual-error constructor is now isolated in
+`Proposition512Equation538PhysicalActualErrorAllPlacementClassFirst.lean`,
+frozen at 183 lines and SHA-256
+`af63474c9a7eeef9dc2f404ddc702b551fe0a6a935d045426eac9099ae4f361d`.
+It has two direct imports, one public declaration, and no private
+declarations.  Use
+`Boltzmann.HardSphere.Definition538PhysicalPaperRootActualErrorClassFirstBoundary.of_paperRoot_canonicalJointL1_fullTailNormalization`.
+
+For an honest placement at arbitrary ambient count `n`, set
+`q = |M|ₚ - s`.  The subset proves `q ≤ n`; the theorem then performs the
+dependent substitution `n = q + k`, so do not introduce a cardinal-only
+carrier equivalence.  The substitution retains the exact subset, placement,
+configuration, and source term.  The placement supplies class support, and
+`residual.canonicalPermutation` must index both canonical joint
+inputs.  Fixed-`n` obligations are already handled by the finite
+`of_termIntegrable` route.
+
+Callers must still supply `canonicalJointMeasurable`,
+`canonicalNormMarginalIntegrable`, a `normalizationResidual` for every
+honest placement, support-conditional `covariance`, and infinite shifted
+`shiftedProductNormSummable`.  The constructor does not construct the
+residual family, covariance, or infinite-`k` bound.
+
+The supported regular reduction is in
+`Proposition512Equation539PhysicalPaperRootRegularSupportedPlacementReduction.lean`,
+frozen at 495 lines and SHA-256
+`8031517e8c9407112f8703da5554ff0ccd71dc03cb8a4b5c0422a41c59828953`.
+It has two direct imports, two public declarations, and eight private
+helpers.  Construct
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularSupportedPlacementReductionBoundary`
+and apply
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularSupportedPlacementReductionBoundary.to_supportedPlacementFullTail_eq_nonrootPhysical`.
+
+Supply only its two local fields: `source_pointwise`, coherence of the
+supported factorized source with the canonical-charted Penrose expression,
+and `target_tailIntegral_interchange`, the fixed-`k`
+Penrose/tail-integral commutation.  Class-first source
+integrability, exact head-tail Fubini, normalized nonroot coordinates, and
+volume transport are already internal to the theorem.  A retained-lift
+comparison and a continuity route for integral commutation are still
+missing.  Do not replace them by a cardinal equivalence, orbit constancy, or
+aggregate cancellation.
+
+The next substantive work remains construction of actual operator/density
+covariance and normalization residuals, infinite-`k` norm control, the two
+regular local residuals, the higher support and infinite-sum interfaces,
+the remaining physical and analytic bridges, and Proposition 5.12.
+The integrated checkpoint passes a 9,190-job build, 534 umbrella imports, a
+535-file trust audit, a 534-module/1,017-edge layer audit, 4,003
+axiom-audited declarations, and 6,156 blueprint declarations.

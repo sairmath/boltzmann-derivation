@@ -2888,3 +2888,52 @@ interfaces and Proposition 5.12 remain conditional.
 The integrated checkpoint passes a 9,188-job build, 532 umbrella imports, a
 533-file trust audit, a 532-module/1,013-edge layer audit, 4,000
 axiom-audited declarations, and 6,153 blueprint declarations.
+
+## All-placement class-first and supported regular reduction scope
+
+`Proposition512Equation538PhysicalActualErrorAllPlacementClassFirst.lean`
+is frozen at 183 lines and SHA-256
+`af63474c9a7eeef9dc2f404ddc702b551fe0a6a935d045426eac9099ae4f361d`,
+with two direct imports, one public declaration, and no private declarations.
+The declaration is
+`Boltzmann.HardSphere.Definition538PhysicalPaperRootActualErrorClassFirstBoundary.of_paperRoot_canonicalJointL1_fullTailNormalization`.
+
+The proved molecular and finite-carrier content is exact.  If
+`q = |M|ₚ - s`, an arbitrary honest subset at ambient count `n` supplies
+`q ≤ n`, after which dependent substitution by `n = q + k` transports the
+subset, placement, configuration type, and source expression together.
+Support comes from the honest placement itself.
+`residual.canonicalPermutation` aligns the canonical joint data, and the existing
+finite fixed-`n` route derives the class-first finite-carrier obligations.
+`canonicalJointMeasurable`, `canonicalNormMarginalIntegrable`, the full
+`normalizationResidual` family, subset `covariance`, and infinite shifted
+`shiftedProductNormSummable` remain explicit.  No residual, covariance, or
+infinite-`k` estimate is constructed here.
+
+`Proposition512Equation539PhysicalPaperRootRegularSupportedPlacementReduction.lean`
+is frozen at 495 lines and SHA-256
+`8031517e8c9407112f8703da5554ff0ccd71dc03cb8a4b5c0422a41c59828953`,
+with two direct imports, two public declarations, and eight private helpers.
+It introduces
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularSupportedPlacementReductionBoundary`
+and
+`Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularSupportedPlacementReductionBoundary.to_supportedPlacementFullTail_eq_nonrootPhysical`.
+
+This boundary isolates the genuinely unproved molecular/operator content
+for one supported regular placement into two fields: `source_pointwise`,
+coherence of the factorized source with the canonical-charted Penrose
+expression, and `target_tailIntegral_interchange`, commutation of the
+fixed-`k` Penrose expression with tail integration.
+Existing class-first `Integrable`, exact head-tail splitting and Fubini, the
+normalized nonroot chart, and product-volume preservation discharge the
+rest.  The module does not produce a retained-lift identification or a
+continuity theorem.  It uses no cardinality replacement, orbit constancy,
+or aggregate cancellation.
+
+The missing actual covariance and infinite-`k` estimate, these two regular
+residuals, the higher support and infinite-sum interfaces, all remaining
+physical and analytic boundaries, and Proposition 5.12 remain outside the
+proved molecular core.
+The integrated checkpoint passes a 9,190-job build, 534 umbrella imports, a
+535-file trust audit, a 534-module/1,017-edge layer audit, 4,003
+axiom-audited declarations, and 6,156 blueprint declarations.

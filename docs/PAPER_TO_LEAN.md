@@ -954,3 +954,24 @@ boundaries, and Proposition 5.12 remain conditional.
 The integrated checkpoint passes a 9,188-job build, 532 umbrella imports, a
 533-file trust audit, a 532-module/1,013-edge layer audit, 4,000
 axiom-audited declarations, and 6,153 blueprint declarations.
+
+## Current all-placement actual class-first and regular supported reductions
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Equations (5.17) and (5.37)--(5.38), all honest actual-error placements at arbitrary ambient tail count | `Boltzmann.HardSphere.Definition538PhysicalPaperRootActualErrorClassFirstBoundary.of_paperRoot_canonicalJointL1_fullTailNormalization` | `Proposition512Equation538PhysicalActualErrorAllPlacementClassFirst.lean`, frozen at 183 lines and SHA-256 `af63474c9a7eeef9dc2f404ddc702b551fe0a6a935d045426eac9099ae4f361d`, has two direct imports, one public declaration, and no private declarations.  With `q = |M|ₚ - s`, admissibility gives `q ≤ n`; dependent substitution along `n = q + k` transports the subset, placement, configuration carrier, and exact source term.  The honest placement supplies support, `residual.canonicalPermutation` indexes the canonical joint inputs, and the finite fixed-`n` `of_termIntegrable` route closes the finite carrier |
+| Equation (5.39), one supported regular placement | `Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularSupportedPlacementReductionBoundary`, `Boltzmann.HardSphere.Definition539PhysicalPaperRootRegularSupportedPlacementReductionBoundary.to_supportedPlacementFullTail_eq_nonrootPhysical` | `Proposition512Equation539PhysicalPaperRootRegularSupportedPlacementReduction.lean`, frozen at 495 lines and SHA-256 `8031517e8c9407112f8703da5554ff0ccd71dc03cb8a4b5c0422a41c59828953`, has two direct imports, two public declarations, and eight private helpers.  The structure replaces the former monolithic supported equality by `source_pointwise`, factorized-source/canonical-charted-Penrose coherence, and `target_tailIntegral_interchange`, fixed-`k` Penrose/integral commutation.  Class-first `Integrable`, exact head-tail Fubini, the normalized nonroot chart, and volume transport are discharged internally |
+
+The actual-error constructor retains `canonicalJointMeasurable`,
+`canonicalNormMarginalIntegrable`, the complete `normalizationResidual`
+family, support-conditional `covariance`, and infinite shifted
+`shiftedProductNormSummable` as explicit inputs.  It constructs
+neither the residuals nor covariance nor infinite-`k` control.  The regular
+reduction constructs neither a retained-lift comparison nor continuity and
+uses no cardinal replacement, orbit constancy, or aggregate cancellation.
+The two regular local residuals, higher support and infinite-sum bridges,
+remaining physical and analytic boundaries, and Proposition 5.12 remain
+conditional.
+The integrated checkpoint passes a 9,190-job build, 534 umbrella imports, a
+535-file trust audit, a 534-module/1,017-edge layer audit, 4,003
+axiom-audited declarations, and 6,156 blueprint declarations.
