@@ -1933,3 +1933,45 @@ Proposition 5.12.
 The integrated checkpoint passes a 9,150-job build, 494 umbrella imports, a
 495-file trust audit, a 494-module/935-edge layer audit, 3,905 axiom-audited
 declarations, and 6,058 blueprint declarations.
+
+## 17. Exact head-tail Fubini and Definition-5.7 particle bound checkpoint
+
+Two frozen modules discharge independent parts of the current frontier.
+
+- `Proposition512Equation538ConfigurationHeadTailFubini.lean` is frozen at
+  SHA-256
+  `dcae7cfe6bbb73dc2ed8e274f571576c7b5b53005caf9f07fac5757640fbf997`,
+  182 lines, and exactly eight public declarations. It gives the measurable,
+  measure-preserving equivalence
+  `Configuration d (q + k) ~= Configuration d q x Configuration d k` for
+  the literal first and last zero-based coordinate blocks. The forward
+  formulas are explicit, both inverse block formulas are simp lemmas, and the
+  complete inverse is exactly the existing `configurationAppendEquiv` and
+  hence `appendConfiguration`. For an `Integrable` real-valued integrand, its
+  Fubini theorem integrates the tail block inside and the head block outside,
+  with the unnormalized product phase volume used in equation (5.38).
+- `Remark513Equation532UpperDefinition57ParticleCountBound.lean` is frozen at
+  SHA-256
+  `503216381294728772088bb3503dbac7e679a227047a64f88a1a922bb7ba24b8`,
+  169 lines, and exactly two public theorems:
+  `definition537Definition511FErrorParticleCount_le` and
+  `definition511FError_finite_of_particleCount_fibers`. Every exact
+  Definition-5.7 component injects into its root lines, each component has at
+  most `Lambda` exact deleted clusters, and each cluster has at most `Lambda`
+  particle lines. After quotient induction this proves
+  `|M|_p <= s * Lambda * Lambda`. Finite particle-count fibers only through
+  that bound then imply finiteness of the complete Definition-5.11 error
+  quotient.
+
+The generic head-tail theorem does not yet prove the placement-specific
+commuting square that connects a physical Definition-5.11 tail placement to
+the contiguous zero-based blocks; operator compatibility and the required
+integrability transport remain part of that dependent composite. The count
+bound is now inhabited, but finiteness of each normalized fixed-count
+Definition-5.11 quotient fiber is not. No representative enumeration and no
+bridge to the signed Definition-4.8 analytic series is assumed. These
+residuals remain internal and no unconditional Proposition 5.12 follows.
+
+The integrated checkpoint passes a 9,152-job build, 496 umbrella imports, a
+497-file trust audit, a 496-module/937-edge layer audit, 3,915 axiom-audited
+declarations, and 6,068 blueprint declarations.

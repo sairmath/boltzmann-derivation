@@ -735,3 +735,47 @@ count. No unconditional Proposition 5.12 follows from these reductions.
 The integrated checkpoint passes a 9,150-job build, 494 umbrella imports, a
 495-file trust audit, a 494-module/935-edge layer audit, 3,905 axiom-audited
 declarations, and 6,058 blueprint declarations.
+
+## 19. Exact head-tail Fubini and Definition-5.7 count checkpoint
+
+The frozen
+`Proposition512Equation538ConfigurationHeadTailFubini.lean` has SHA-256
+`dcae7cfe6bbb73dc2ed8e274f571576c7b5b53005caf9f07fac5757640fbf997`,
+182 lines, and exactly eight public declarations. It constructs the literal
+measurable equivalence from the zero-based `q + k` configuration carrier to
+the ordered product of its first `q` and last `k` coordinates. The map
+preserves the unnormalized finite-product phase volume. Its forward
+coordinate formulas use `Fin.castAdd` and `Fin.natAdd`, while its inverse is
+proved equal to the existing `configurationAppendEquiv`; consequently the
+inverse endpoint is the literal `appendConfiguration head tail`.
+
+Under one full-integrand `Integrable` premise, the same module proves
+Bochner Fubini with the head block as the outer integral and the tail block as
+the inner integral. This is the order used in equation (5.38). The theorem is
+a generic contiguous-coordinate result. It does not inhabit the remaining
+placement-specific commuting square between a Definition-5.11 physical tail
+placement and these zero-based blocks, nor the associated operator and
+integrability compatibility needed by the dependent source-to-tail-marginal
+identity.
+
+The frozen
+`Remark513Equation532UpperDefinition57ParticleCountBound.lean` has SHA-256
+`503216381294728772088bb3503dbac7e679a227047a64f88a1a922bb7ba24b8`,
+169 lines, and exactly two public theorems:
+`definition537Definition511FErrorParticleCount_le` and
+`definition511FError_finite_of_particleCount_fibers`. The Definition-5.7
+component and deleted-cluster bounds now give the exact quotient-level
+estimate `|M|_p <= s * Lambda * Lambda`. Finite normalized fixed-count fibers
+only for counts up to this bound therefore suffice to make the complete
+Definition-5.11 error quotient finite.
+
+Neither module adds an external project assumption. The fixed-count
+normalized quotient fibers are still not proved finite: arbitrary finite
+atom, port, edge, and line carriers do not by themselves provide a canonical
+finite enumeration of all normalized representatives. No such enumeration
+is assumed, and this finite reduction is not identified with the distinct
+signed Definition-4.8 analytic particle-count series.
+
+The integrated checkpoint passes a 9,152-job build, 496 umbrella imports, a
+497-file trust audit, a 496-module/937-edge layer audit, 3,915 axiom-audited
+declarations, and 6,068 blueprint declarations.

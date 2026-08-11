@@ -2084,3 +2084,45 @@ Definition-5.11 error classes at each bounded count.
 The integrated checkpoint passes a 9,150-job build, 494 umbrella imports, a
 495-file trust audit, a 494-module/935-edge layer audit, 3,905 axiom-audited
 declarations, and 6,058 blueprint declarations.
+
+## 12. Contiguous configuration Fubini and intrinsic particle bound
+
+`Proposition512Equation538ConfigurationHeadTailFubini.lean` is frozen at
+SHA-256
+`dcae7cfe6bbb73dc2ed8e274f571576c7b5b53005caf9f07fac5757640fbf997`
+with 182 lines and exactly eight public declarations. It changes no molecule,
+placement, or quotient carrier. Instead, it splits the ordinary zero-based
+configuration carrier with `q + k` coordinates into its ordered `q`-head and
+`k`-tail blocks by a measurable equivalence preserving the exact product
+phase volume. The coordinate lemmas identify the two blocks literally, and
+the inverse is the pre-existing `configurationAppendEquiv`, so the assembled
+configuration is `appendConfiguration head tail`. Full integrability gives
+the head-outer, tail-inner Fubini identity required by the coordinate order in
+equation (5.38).
+
+This generic split does not choose or alter a molecule placement. A later
+bridge must still prove that the placement-specific full-tail coordinates
+form the corresponding `q + k` block and that its nonroot and discarded
+coordinates commute with the split. That square must also transport the
+relevant operator expression and integrability before it can inhabit the
+dependent actual-error marginal boundary.
+
+`Remark513Equation532UpperDefinition57ParticleCountBound.lean` is frozen at
+SHA-256
+`503216381294728772088bb3503dbac7e679a227047a64f88a1a922bb7ba24b8`
+with 169 lines and exactly two public theorems. It preserves the literal
+Definition-5.7 representative and Definition-5.11 quotient. Root incidence
+and the two exact finite-fiber counts prove the intrinsic bound
+`|M|_p <= s * Lambda * Lambda`, which is then lifted through the quotient.
+The second theorem reduces total quotient finiteness to finiteness of the
+normalized fixed-count fibers only at counts up to this bound.
+
+The reduction is not an enumeration theorem. Normalized labels constrain the
+labels of a representative but do not yet give a finite canonical code for
+all possible finite atom, port, edge, and line structures. Fixed-count
+quotient finiteness therefore remains uninhabited, and no finite carrier or
+signed-series assumption has been added to the molecule model.
+
+The integrated checkpoint passes a 9,152-job build, 496 umbrella imports, a
+497-file trust audit, a 496-module/937-edge layer audit, 3,915 axiom-audited
+declarations, and 6,068 blueprint declarations.

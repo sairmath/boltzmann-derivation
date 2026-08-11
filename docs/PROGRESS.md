@@ -4489,3 +4489,44 @@ and thereby construct
   build, 494 umbrella imports, a 495-file trust audit, a 494-module/935-edge
   layer audit, 3,905 axiom-audited declarations, and 6,058 blueprint
   declarations.
+
+## 2026-08-10 - Exact head-tail Fubini and Definition-5.7 particle bound
+
+- Froze `Proposition512Equation538ConfigurationHeadTailFubini.lean` at
+  SHA-256
+  `dcae7cfe6bbb73dc2ed8e274f571576c7b5b53005caf9f07fac5757640fbf997`
+  with 182 lines and exactly 8 public declarations. The literal zero-based
+  `q + k` configuration is measurably and measure-preservingly equivalent to
+  its ordered `q`-head and `k`-tail blocks. Forward and inverse coordinate
+  formulas are explicit, and the inverse is exactly the existing
+  `configurationAppendEquiv`, so the theorem-facing endpoint uses
+  `appendConfiguration head tail`.
+- Proved the corresponding Bochner Fubini formula from one full-integrand
+  `Integrable` premise. The outer integral is over the head coordinates and
+  the inner integral is over the tail coordinates, with the unnormalized
+  product phase volume and the order appearing in equation (5.38).
+- Recorded the exact remaining analytic bridge. The generic contiguous split
+  does not prove the placement-specific commuting square from a physical
+  Definition-5.11 full-tail placement to the `q + k` coordinates, nor the
+  operator compatibility and integrability transport required to inhabit the
+  dependent source-to-tail-marginal equality.
+- Froze
+  `Remark513Equation532UpperDefinition57ParticleCountBound.lean` at SHA-256
+  `503216381294728772088bb3503dbac7e679a227047a64f88a1a922bb7ba24b8`
+  with 169 lines and exactly 2 public theorems:
+  `definition537Definition511FErrorParticleCount_le` and
+  `definition511FError_finite_of_particleCount_fibers`. The exact
+  Definition-5.7 component-to-root injection, component-to-cluster bound, and
+  cluster-to-particle-line bound prove
+  `|M|_p <= s * Lambda * Lambda`; quotient induction gives the intrinsic
+  Definition-5.11 class estimate.
+- The existing bounded-fiber criterion now needs only finiteness of normalized
+  fixed-count fibers through the proved bound. That finiteness remains
+  uninhabited because normalized labels alone do not enumerate all finite raw
+  molecule structures. No enumeration, finite quotient instance, or bridge
+  to the distinct signed Definition-4.8 analytic series is assumed.
+- Registered the exact 10 new public names in the umbrella, declaration
+  registry, and axiom audit. The integrated checkpoint passes a 9,152-job
+  build, 496 umbrella imports, a 497-file trust audit, a 496-module/937-edge
+  layer audit, 3,915 axiom-audited declarations, and 6,068 blueprint
+  declarations.
