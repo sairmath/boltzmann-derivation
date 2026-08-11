@@ -3159,3 +3159,55 @@ build or audits.  The final staged verification remains to be run.
 
 The subsequent staged verification passed all ten gates with the same
 integrated metrics above.
+
+## Integrated support-bridge molecular scope
+
+The 177-line
+`Proposition512Equation539PhysicalPaperRootIntegratedFullFlowL1SupportBridge.lean`,
+SHA-256
+`35c681e467082967f96be21308079ab24d7e38a9e5a123308137ab26e5f2df80`,
+has two direct imports and two public endpoints.  Its first endpoint assembles
+`Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary` from
+the exact per-supported-placement FullFlow/L1 constructor boundaries.  Its
+second endpoint consumes that bridge immediately with the existing
+paper-root actual class-first boundary to produce the literal equation-(5.39)
+`Definition512Equation539PhysicalOrbitAssemblyBoundary`.
+
+The molecular gain is administrative but exact: canonical normalization
+transport and finite flattened-orbit summability no longer need to be
+resupplied at this consumer.  The analytic and summation frontier remains
+visible as off-realized-support zero, classwise Penrose/`tsum` compatibility,
+and permutationwise integral/`tsum` compatibility.  The actual side remains
+the existing `actualClassFirst` boundary and implicit actual assembly.  The
+scope includes no support coverage or cardinality replacement, orbit
+constancy, aggregate cancellation, or pointwise complementary-flow removal.
+
+The ignored 190-line
+`tmp/PenroseBlockRetainedBoundarySeamScratch.lean`, SHA-256
+`3f810a92d6b0fa54eb7d25e1bb005ff3e3a1346c037a01f8a5ac4eb28ed6b1ab`,
+isolates seam (a) as a genuine ambient linear-operator equality quantified
+over every input and output point.  It also records why equality after
+composition with a discarded block cannot identify the retained operator.
+The ignored 66-line `tmp/LocalGlobalPresentationSeamScratch.lean`, SHA-256
+`111705e42190bc906fa09c7abd4fd460742d562786c552bf63480108fddc7ddd`,
+isolates seam (b) as transport, truncated-factor, and allowed-prime-factor
+component equalities.  Current APIs construct neither obstruction, so these
+scratch reductions add no production molecular surface.
+
+## Final integrated verification checkpoint
+
+The integrated checkpoint passes a 9,197-job build, 541 umbrella imports, a
+542-file trust audit, a 541-module/1,030-internal-edge layer audit, 4,016
+axiom-audited declarations using only `Classical.choice`, `Quot.sound`, and
+`propext`, 6,169 blueprint declarations, the English check on 15 files, and
+the documentation-link check on 15 files and 10 local links.
+
+Verification gates 1 through 9 passed.  Gate 10 reported only the expected
+diff because the integrated generated files had not yet been staged.  The
+staged rerun remains pending.
+
+### Staged verification closure
+
+On the exact nine-path staged index, `scripts/verify.sh` passed all ten gates
+with exit code 0 and the same counts recorded above.  Gate 10's cleanliness
+check passed.  This result supersedes the pending-staged-rerun status above.
