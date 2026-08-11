@@ -4915,3 +4915,37 @@ and thereby construct
 - The integrated checkpoint passes a 9,174-job build, 518 umbrella imports,
   a 519-file trust audit, a 518-module/983-edge layer audit, 3,977
   axiom-audited declarations, and 6,130 blueprint declarations.
+
+## Frozen source-coherent actual and uniform source-assembly provenance
+
+- Froze
+  `Boltzmann/HardSphere/Proposition512Equation539PhysicalActualErrorPaperRootSourceCoherentFiniteSummabilityProvenance.lean`
+  at 161 lines and SHA-256
+  `15921f3af91c534b1308b481cd5906cba2d555c0d50015ba36301781e0f31865`.
+  Its sole public constructor is
+  `Boltzmann.HardSphere.definition539PhysicalPaperRootActualAmbientBridgeBoundary_of_classFirst_finiteOrbit`;
+  its two supporting declarations are private.
+- The constructor's only explicit argument is the paper-root actual
+  `classFirst` boundary.  The indexed post-`L1` assembly remains implicit and
+  preserves `realizedSupport`, `paperRootMajorants`, `fullFlow`, the Tonelli
+  bridge, realization chart, tail integrability, and nonroot
+  integral--`tsum`.  The fixed-tail integrability stored by `classFirst`
+  supplies the source-coherent Fubini input, while finite error classes fill
+  the flattened actual-orbit summability field.
+- Froze
+  `Boltzmann/HardSphere/Proposition512Equation539PhysicalConcreteSourceOrbitAssemblyFamily.lean`
+  at 82 lines and SHA-256
+  `a8fe27432c8d2c551afa5acf606ec0e8eb0b3d1a3a00d9a34ab751f50b17cdcc`.
+  Its sole public constructor is
+  `Boltzmann.HardSphere.definition539PhysicalConcreteSourceOrbitAssemblyFamily_of_sourceCoherentReindexing_finiteClasses`.
+- The uniform family still requires `reindexing : ∀ z, ...` and
+  `regularClassBridge : ∀ z definition511Class, ...`.  The actual marginal
+  family and the regular and actual flattened-orbit summability fields are
+  constructed internally.
+- These modules do not construct either supplied assembly, `FullFlow`, the
+  reindexing family, the regular bridge family, or realization or placement
+  coverage.  Infinite tail-count summation and all remaining physical and
+  analytic inputs persist.  Proposition 5.12 remains conditional.
+- The integrated checkpoint passes a 9,176-job build, 520 umbrella imports,
+  a 521-file trust audit, a 520-module/987-edge layer audit, 3,979
+  axiom-audited declarations, and 6,132 blueprint declarations.
