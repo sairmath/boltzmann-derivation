@@ -417,3 +417,32 @@ four `EXT-*` interfaces above, provided all are visible in the transitive
 signature of the main theorem and the axiom audit reports no hidden
 project-specific assumptions. An unconditional paper theorem may be exposed
 only after every `EXT-*` interface has been discharged by Lean proofs.
+
+## 13. Paper-root class-first and actual-error consumer checkpoint
+
+The frozen regular equation-(5.38) class-first boundary is support-aware.  At
+a Definition-5.11 class and complementary count `k`, support is exactly
+nonemptiness of a dependent pair consisting of an admissible subset at
+ambient count `q + k`, where `q = |M|_p - s`, and a paper-root realized
+placement over that subset.  Local covariance and orbit data are required
+only under this proposition.  The shifted term is zero off support, and on
+support it retains the complete generally nonconstant Remark-5.13 orbit with
+the exact `(1/q!)(1/k!)` normalization.  No all-class or all-permutation
+coverage theorem is inferred.
+
+The class-first boundary adds one analytic premise: product-norm summability
+of the zero-extended shifted `(class, k)` family.  Ambient product
+summability, Fubini reordering, and the regular fixed-source series
+summability are derived from that field together with the earlier realized
+fixed-tail integration boundary.  The final equality is regular-only; it is
+not a full regular-plus-error equation (5.38).
+
+The frozen equation-(5.39) paper-root actual-error consumer obtains the
+actual orbit, its upper-orbit domination, its summability, the integrated
+boundary, and the conditional equation-(5.33) endpoint from the preferred
+Tonelli assembly.  Its boundary stores only regular-orbit summability,
+upper-orbit summability, and the still-explicit global equation-(5.39)
+identity.  These are internal theorem-facing obligations, not new external
+inputs.  Neither module constructs realized-support coverage, `FullFlow`, an
+equation-(5.6) bridge, positivity, the global equation-(5.39) identity from
+the physical expansion, or the final Proposition 5.12 theorem.

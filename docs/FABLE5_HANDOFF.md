@@ -1380,9 +1380,9 @@ must not replace the precise realized-range obligations.
 
 The repository has advanced beyond the metrics and equation-(5.38) frontier
 recorded in Sections 3 and 8.  The current verified checkpoint has a
-9,133-job umbrella build, 477 umbrella imports, 478 Lean files in the trust
-scan, 477 project modules and 901 internal import edges, 5,942 declarations
-in the blueprint index, and 3,789 declarations in the axiom audit.  The
+9,135-job umbrella build, 479 umbrella imports, 480 Lean files in the trust
+scan, 479 project modules and 905 internal import edges, 5,968 declarations
+in the blueprint index, and 3,815 declarations in the axiom audit.  The
 permitted axiom set is still exactly `Classical.choice`, `Quot.sound`, and
 `propext`; the umbrella also compiles with `--trust=0`.
 
@@ -1537,3 +1537,43 @@ tail-to-post-L1 identification, actual equation-(5.17) error-orbit provenance,
 and construction of the global grand-canonical/integral--series equality.
 The signed exact-error post-L1 branch must not be identified with either the
 direct unsigned upper error term or the actual recurrence error.
+
+## 10. Paper-root class-first and actual-error consumer checkpoint
+
+Two frozen production modules now sharpen the equation-(5.38)--(5.39)
+frontier.  Their integrated verification metrics are recorded in Section 9.
+
+- `Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirst.lean`
+  is frozen at SHA-256
+  `de76bec724a2c028c509c4337ea3d39a6278398eb86aec252f93a96d38f2c1e0`
+  and exposes exactly 18 public declarations and projections.  For a
+  Definition-5.11 class it sets `q = |M|_p - s`; support at complementary
+  count `k` is exactly `Nonempty` of the dependent sigma of an admissible
+  subset at `q + k` and a realized placement over that subset.  The local
+  orbit boundary is requested only from a proof of this support, and the
+  shifted term is definitionally zero off support.  On support it keeps the
+  complete generally nonconstant Remark-5.13 permutation numerator and the
+  exact `(1/q!)(1/k!)` coefficient.  The boundary's sole new analytic field
+  is product-norm summability of the zero-extended shifted `(class, k)`
+  family; ambient product summability and the required Fubini rearrangement
+  are derived.  Its final endpoint reindexes only the regular fixed-source
+  series.
+- `Proposition512Equation539PhysicalActualErrorPaperRootConsumer.lean`
+  is frozen at SHA-256
+  `8d05988d811e81dba3031806307ce12a30490a093c459468cadb7556d5f1aadc`
+  and exposes exactly 8 public declarations and projections.  Starting from
+  the preferred paper-root Tonelli post-`L1` assembly, it constructs the actual
+  Remark-5.13 orbit and derives upper-orbit domination, actual-orbit
+  summability, the existing physical-orbit and integrated boundaries, and
+  the conditional equation-(5.33) conclusion.  Its consumer boundary has
+  exactly three fields: regular post-`L1` orbit summability, unsigned upper
+  orbit summability, and the explicit global equation-(5.39) identity.
+
+The remaining frontier is not hidden by either module.  No realized-support
+or full-orbit coverage inhabitant, `FullFlow`, equation-(5.6) bridge,
+positivity theorem, or proof of the global equation-(5.39) identity from the
+physical source expansion has been constructed.  Consequently the full
+regular-plus-actual equation (5.38), unconditional equation (5.33), and final
+Proposition 5.12 are still open.  In particular, the global identity is a
+field of the three-field consumer, not a theorem supplied by its Tonelli
+assembly.
