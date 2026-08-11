@@ -723,3 +723,16 @@ import-layer, and hygiene checks pass.  The integrated verification has 9,168
 build jobs, 512 umbrella imports, 513 trust-audited Lean files, a
 512-module/967-edge layer graph, 3,968 axiom-audited declarations, and 6,121
 blueprint declarations.
+
+## Current generic actual source-orbit finite-adapter checkpoint
+
+| Paper item | Lean declaration(s) | Exact status |
+|---|---|---|
+| Equations (5.17) and (5.38)--(5.39); generic actual source-orbit flattening | `Boltzmann.HardSphere.definition539PhysicalGlobalActualErrorSourceOrbitBridgeBoundary_of_sourceTailMarginalBridges_finiteOrbit` | `Proposition512Equation539PhysicalGlobalActualErrorFiniteSummabilityProvenance.lean`, frozen at 82 lines and SHA-256 `1f6d90de131bb03cd3fd8ee65ee7c4a5c8cc9776d3a9e5ec4dc81b87539c7d31`, retains the common integrated normalized-tail reindexing boundary and the source-tail-marginal bridge for every Definition-5.11 class, physical support, and tail count `k`.  It reuses that reindexing data in every fixed-class bridge and fills only the global flattened actual-orbit summability field via finiteness of the dependent orbit and `Summable.of_finite` |
+
+This one-name adapter does not construct the supplied post-`L1` assembly,
+`FullFlow`, placement coverage, or the regular orbit.  It does not prove
+Proposition 5.12 unconditionally.  Its strict and independent audits pass.
+The integrated verification has 9,169 build jobs, 513 umbrella imports, 514
+trust-audited Lean files, a 513-module/969-edge layer graph, 3,969
+axiom-audited declarations, and 6,122 blueprint declarations.
