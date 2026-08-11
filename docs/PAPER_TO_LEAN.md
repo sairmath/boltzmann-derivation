@@ -1168,3 +1168,50 @@ modules, 544 trust files, a 543-module/1,034-internal-edge import DAG, 4,018
 permitted-only axiom declarations, 6,171 blueprint declarations, English 15,
 and links 15 files/10 local.  Gate 10 cleanliness passes, superseding the
 earlier pre-staging pending note.
+
+## Additional exact premise-reduction mapping
+
+| Paper item | Lean declaration | Exact status |
+|---|---|---|
+| Equations (5.38)--(5.39), permutationwise majorant input to the integrated support bridge | `Boltzmann.HardSphere.Definition539PhysicalPaperRootRealizedRegularSupportBridgeBoundary.of_integratedFullFlowL1_canonicalNormalization_finiteClasses_of_norm_le` | `Proposition512Equation539PhysicalPaperRootIntegratedFullFlowL1MajorantSupportBridge.lean` is frozen at 111 lines and SHA-256 `ac8964057ab7031e55e2ff5caa3a75714b9d479fb417877d6a42387eb8dbc774`, with two imports, one public declaration, and no private declarations.  It preserves class--permutation--`k`--non-root-point dependency and wires a supplied genuine majorant boundary, supplied target `AEStronglyMeasurable`, and supplied almost-everywhere norm domination into the existing support bridge.  Off-support target zero remains explicit; no duplicate direct equation-(5.39) endpoint is added |
+| Equation (5.29) to the regular equation-(5.38) tail, concrete pointwise unsigned estimate | `Boltzmann.HardSphere.definition539RegularPostL1OrbitWeightedUnsignedMajorant`; `Boltzmann.HardSphere.definition539RegularPostL1OrbitTailSummand_norm_le_weightedUnsignedMajorant` | `Proposition512Equation539PhysicalRegularConcreteNormMajorant.lean` is frozen at 316 lines and SHA-256 `5d35b8ee221f63eabfdffd379ad12d2e0398edd6f21ec73b3a1b32f9bf174fd5`, with two imports, two public declarations, and four private declarations.  Exact `truncated_eq` and finite-fiber transport yield the pointwise charted bound.  The weighted unsigned majorant retains `|AL'(F)|`; no bound `|AL'(F)| <= 1`, `AEStronglyMeasurable`, or infinite-`k` `L1` conclusion is asserted |
+| Equation (5.38), actual-error shifted class-by-tail summability | `Boltzmann.HardSphere.Definition538PhysicalPaperRootActualErrorClassFirstBoundary.of_paperRoot_canonicalJointL1_fullTailNormalization_finiteErrorClasses` | `Proposition512Equation538PhysicalActualErrorAutomaticShiftedSummabilityClassFirst.lean` is frozen at 391 lines and SHA-256 `3a57e6bd48da521a7204c36a5b17eea76dd500aaa530b56125c6615a57547cd4`, with three imports, one public declaration, and three private helpers.  It has the exact former all-placement class-first inputs except that `shiftedProductNormSummable` is constructed internally by the noncircular chain canonical joint `L1` to normalization residual to source-coherent Fubini to `assembly.nonroot_integral_tsum` to finite permutation/error-class summation |
+
+Strict checks and target builds pass at 9,039, 8,846, and 8,986 jobs for the
+three rows, respectively.  Their import-only axiom surfaces contain only
+`Classical.choice`, `Quot.sound`, and `propext`.
+
+The regular analytic frontier is now the charted weighted majorant's
+`AEStronglyMeasurable` proof and its permutationwise infinite-`k`
+`Definition538IntegralTsumBoundary`; the independent off-support
+target-to-source support implication remains open.  The actual-error shifted
+product summability field is automatic, but canonical joint measurability
+and norm-marginal integrability, normalization-operator conjugacy and
+covariance, and the remaining physical inputs are not.
+
+This mapping keeps the paper's pages-48--49 order: (5.37) is first reordered
+into (5.38), and Proposition 4.5(4), together with (1.11), is used only after
+tail integration on the way to (5.39).  It claims neither pointwise
+complementary-flow removal nor orbit constancy.  The broader physical seams
+and the final Proposition 5.12 consumer remain open.
+
+## Integrated verification checkpoint for the additional mapping
+
+The unstaged `scripts/verify.sh` run passes gates 1 through 9: 9,202 build
+jobs, 546 umbrella modules, 547 trust files, a 546-module/1,041-internal-edge
+import DAG, 4,022 axiom-audited declarations using only `Classical.choice`,
+`Quot.sound`, and `propext`, 6,175 blueprint declarations, the English check
+on 15 files, and the documentation-link check on 15 files and 10 local
+links.  Gate 10 reports the expected pre-staging generated/dependency diff;
+the exact staged verification remains pending.  The table's corrected
+two-public/four-private concrete norm-majorant count is unchanged.
+
+### Staged verification closure for the additional mapping
+
+On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  The unchanged metrics are 9,202 jobs, 546 umbrella
+modules, 547 trust files, a 546-module/1,041-internal-edge import DAG, 4,022
+permitted-only axiom declarations, 6,175 blueprint declarations, English 15,
+and links 15 files/10 local.  Gate 10 cleanliness passes and supersedes the
+pre-staging pending note.  The concrete norm-majorant count remains two
+public and four private declarations.

@@ -5686,3 +5686,72 @@ and thereby construct
   15, and links 15 files/10 local.
 - Gate 10 cleanliness passes.  This supersedes the earlier pre-staging
   pending note.
+
+## 2026-08-11 - Majorant wiring and automatic actual shifted summability
+
+- Added
+  `Proposition512Equation539PhysicalPaperRootIntegratedFullFlowL1MajorantSupportBridge.lean`,
+  frozen at 111 lines and SHA-256
+  `ac8964057ab7031e55e2ff5caa3a75714b9d479fb417877d6a42387eb8dbc774`,
+  with two imports, one public declaration, and no private declarations.  It
+  preserves class--permutation--`k`--non-root-point dependency and constructs
+  the existing support bridge from a supplied genuine majorant boundary,
+  target `AEStronglyMeasurable`, and almost-everywhere norm domination.
+  Off-support target zero remains explicit, and no redundant direct
+  equation-(5.39) consumer was added.
+- Added `Proposition512Equation539PhysicalRegularConcreteNormMajorant.lean`,
+  frozen at 316 lines and SHA-256
+  `5d35b8ee221f63eabfdffd379ad12d2e0398edd6f21ec73b3a1b32f9bf174fd5`,
+  with two imports, two public declarations, and four private declarations.
+  The finite-fiber equation-(5.29) argument under exact `truncated_eq` proves
+  the target tail's pointwise norm bound by a charted weighted unsigned
+  majorant.  It retains `|AL'(F)|`, assumes no `|AL'(F)| <= 1`, and proves
+  neither measurability nor an infinite-`k` `L1` boundary.
+- Added
+  `Proposition512Equation538PhysicalActualErrorAutomaticShiftedSummabilityClassFirst.lean`,
+  frozen at 391 lines and SHA-256
+  `3a57e6bd48da521a7204c36a5b17eea76dd500aaa530b56125c6615a57547cd4`,
+  with three imports, one public declaration, and three private helpers.  Its
+  public endpoint is the exact previous all-placement actual-error
+  class-first constructor minus only the supplied
+  `shiftedProductNormSummable`.  The noncircular derivation runs from
+  canonical joint `L1` through the normalization residual and source-coherent
+  Fubini identity to `assembly.nonroot_integral_tsum`, then uses finite
+  permutation and finite error-class summation.
+- Direct strict checks and target builds pass at 9,039, 8,846, and 8,986
+  jobs, respectively.  Import-only axiom audits report only
+  `Classical.choice`, `Quot.sound`, and `propext`.
+- The regular frontier is the charted weighted majorant's
+  `AEStronglyMeasurable` proof and its permutationwise infinite-`k`
+  `Definition538IntegralTsumBoundary`; off-support target-to-source support
+  inclusion remains open.  On the actual side, canonical joint measurability
+  and norm-marginal integrability, normalization-operator conjugacy and
+  covariance, and the other physical inputs remain explicit.
+- Paper pages 48--49 preserve the order (5.37) to (5.38), with Proposition
+  4.5(4) and (1.11) applied only after tail integration on the route to
+  (5.39).  No pointwise complementary-flow removal or orbit constancy is
+  introduced.  Broader physical seams and Proposition 5.12 remain open.
+
+## 2026-08-11 - Integrated verification checkpoint for this increment
+
+- The unstaged `scripts/verify.sh` run passes gates 1 through 9: 9,202 build
+  jobs, 546 umbrella modules, 547 trust files, a 546-module/1,041-internal-
+  edge import DAG, 4,022 axiom-audited declarations using only
+  `Classical.choice`, `Quot.sound`, and `propext`, and 6,175 blueprint
+  declarations.
+- The English check passes on 15 files, and the documentation-link check
+  passes on 15 files and 10 local links.
+- Gate 10 reports the expected generated/dependency diff before staging; the
+  exact staged verification remains pending.  The corrected concrete
+  norm-majorant surface remains two public and four private declarations.
+
+### Staged verification closure for this increment
+
+- On the exact 11-path staged index, `scripts/verify.sh` passes all ten gates
+  with exit code 0.  Metrics remain 9,202 jobs, 546 umbrella modules, 547
+  trust files, a 546-module/1,041-internal-edge import DAG, 4,022
+  permitted-only axiom declarations, 6,175 blueprint declarations, English
+  15, and links 15 files/10 local.
+- Gate 10 cleanliness passes and supersedes the pre-staging pending note.
+  The corrected concrete norm-majorant surface remains two public and four
+  private declarations.
