@@ -6836,3 +6836,32 @@ equation (5.15) at the relevant Penrose realization, the placement and
 discarded-complement fiber correspondences, and the measure-preserving
 coordinate change.  None of those is supplied, and Proposition 5.12 remains
 open.
+
+### Root-free majorant measurability for the cross-tail assembly
+
+The cross-tail constructor asked for single-variable strong measurability of
+the majorant factorial tail term for every molecule, support, paper root and
+tail count.  That term is `1/k!` times an integral over the discarded tail,
+so its measurability in the retained non-root coordinates is measurability of
+a Bochner marginal.
+`definition538Equation517PhysicalMajorantFactorialTailNonroot_aestronglyMeasurable_of_full_measurable`
+obtains it from the already-proved joint statement, whose hypothesis is
+full-output measurability of the operator on the ambient configuration space
+and does not mention the paper root.
+`...TonelliAssemblyBoundary.of_upperIntegrable_fullMeasurable` is the
+resulting constructor.
+
+This is deliberately recorded as not being a weakening.  Full-output
+measurability implies the per-root marginal family and not conversely, so the
+new constructor asks for a logically stronger input.  What it buys is shape:
+the per-root product-space family is not produced by anything in the tree,
+whereas full-output measurability is exactly what the finite inverse-branch
+reduction produces, so the chain can now be continued downward from
+`definition538PhysicalActualErrorPaperRootSupportedMajorant_full_measurable_of_finiteBranches`.
+
+The honest limit is unchanged.  That reduction terminates at the
+`discardedBlock` field of the paper-root error majorant boundary, a bare
+operator whose only companion is a termwise `O1` bound, so the residual
+premise cannot be pushed below per-fiber measurability.  The signed
+actual-term family is still per-root, no measurability is constructed, and
+Proposition 5.12 remains open.
