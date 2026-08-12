@@ -3779,3 +3779,76 @@ byte is unchanged.  This supersedes SHA-256
 and 452 lines/21,594 bytes wherever they appear above.  Continue from the
 same joint-measurability, public carrier API, target-characterization, and
 operator-covariance frontiers; Proposition 5.12 remains open.
+
+### Handoff after the joint charts and retained-carrier production freeze
+
+Resume from these three authoritative owner-frozen sources; integrated
+metrics must be added only after root verification of the exact staged
+index.
+
+1. `Proposition512Equation538PhysicalActualErrorPaperRootJointMeasurability.lean`
+   is 301 lines/14,928 bytes, SHA-256
+   `614a3c88ff51846ae238a77b5326940c2e6dddb653ed6960f36cc61895a12a14`,
+   with two imports, four public theorems, and two private lemmas.  It proves
+   full-output and fixed-root joint measurability of the exact realized
+   source and supported majorant from the two literal per-branch
+   `Measurable` families.  The source-series equality and finite enumeration
+   are exact; the majorant input remains `|density|`.  Do not replace either
+   branch premise by slice integrability or by a completed-sum statement.
+2. `Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorantJointTransport.lean`
+   is 537 lines/25,541 bytes, SHA-256
+   `2677332ccf7896050e72d1aa3f732569f5c92a414270041603f23179647319c3`,
+   with three imports, one public theorem, and six private mechanics.  It
+   specializes the zero-boundary supported joint-`L1` theorem and transports
+   it through the exact nonroot, head-tail, and finite-cast charts.  The
+   fixed-root three-region square identifies the result with the literal
+   identity-canonical majorant, density, carrier, and volume.  Joint
+   `AEStronglyMeasurable` is still explicit.
+3. `Proposition512Equation538PhysicalRetainedComplementFiberCarrierRelabel.lean`
+   is 1,248 lines/59,401 bytes, SHA-256
+   `83f06675661b5ad92c5a80a69165e55f12c6b999dcc343914f9ba39916622bf7`,
+   with two imports, 21 public declarations, and 36 private mechanics.  Use
+   its root-fixed zero-/one-/natural-label permutations, Definition-5.37
+   bridges, regular/error pair and retained equivalences, complete target
+   characterizations, projection laws, and genuine complement-fiber
+   equivalences.  These are pure carrier tools; do not infer operator
+   covariance from them.
+
+Owner-local strict and target builds, import-only API and permitted-axiom
+probes, private-surface and forbidden-token checks, and independent semantic
+audits pass for all three files.  The next theorem-facing work is to prove
+full-output `Measurable` for the genuine actual and discarded-majorant
+branches, transport or construct the literal source joint measurability, and
+prove the strict pair-operator covariance/conjugacy independently.  Preserve
+the printed pages-48--49 order: exact tail transport and integration for
+equation (5.38), Proposition 4.5(4) only on the integrated `L1` expression,
+then equation (1.11) on the factorial series toward equation (5.39).
+Proposition 5.12 remains open.
+
+### Exact 11-path staged-index final handoff closure
+
+The exact 11-path staged index passes `scripts/verify.sh` gates 1 through 10
+with exit code 0.  Carry forward the authoritative metrics: 9,220 build jobs,
+564 umbrella modules, 565 trust-audited files, a 564-module/1,075-internal-
+edge import DAG, 4,074 audited declarations depending only on
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,227 blueprint
+declarations.  English passes on 15 files; documentation links pass on 15
+files and 10 local links.  Gate 9 has the expected `Examples`-absent skip,
+and gate 10 is clean.  This supersedes the instruction above to await
+integrated metrics.
+
+Use the corrected authoritative identity-canonical joint-transport freeze:
+`Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorantJointTransport.lean`
+is 537 lines/25,541 bytes, SHA-256
+`2677332ccf7896050e72d1aa3f732569f5c92a414270041603f23179647319c3`.
+Root exact-byte strict validation passes.  Its theorem and proof bytes are
+unchanged; only the EOF empty line was removed from the provisional 538-
+line/25,542-byte SHA-256
+`655799e4e8da4c1d114365b8b0378ab39bc794bbfa2a318fc919412c9c51f40c`.
+The joint-measurability and retained-carrier hashes remain
+`614a3c88ff51846ae238a77b5326940c2e6dddb653ed6960f36cc61895a12a14`
+and
+`83f06675661b5ad92c5a80a69165e55f12c6b999dcc343914f9ba39916622bf7`.
+Continue from the same branch-output measurability, literal-source joint
+transport, pair-operator covariance, pages-48--49 ordering, and open
+Proposition 5.12 frontiers.
