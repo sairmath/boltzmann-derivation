@@ -7301,3 +7301,41 @@ The same survey resolves the two actual-branch residuals recorded last cycle:
 `integration` and `shifted_product_norm_summable` are not open gaps but
 consequences of that provenance constructor, so the open actual-branch inputs
 are the canonical `L1` data, the normalization residuals, and the invariance.
+
+## Equation (5.33) at one paper root at the first layer
+
+`Boltzmann/HardSphere/Proposition512Equation533PaperRootFirstLayerEndpoint.lean`
+specializes the canonical-invariance endpoint to paper layer `1`.
+
+There the preceding equation-(5.32) density is the zero-layer ordered product,
+that is the equation-(1.7) initial density, whose invariance under finite
+coordinate equivalences is already a theorem.  The endpoint therefore carries
+no density-invariance premise.
+
+This one is a removal of a hypothesis, not a change of shape: the deleted
+premise is discharged by a proved theorem and every other input is carried
+through verbatim.
+
+One caveat is recorded in the module.  The density invariance occurs inside
+the displayed conclusion, as an argument of the equation-(5.32) charted signed
+term and of the upper term, so the specialized statement reads with that
+specific proof term in place of the former variable.  Proof irrelevance means
+no mathematical content changes, but the displayed statement is the instance
+at that proof rather than one quantified over it.
+
+A survey done for this entry also maps the route that would discharge two of
+the three fields of the regular `integration` boundary.  Its `index_countable`
+and `integral_norm_summable` would both follow from finiteness of
+`Definition537PhysicalPaperRootRealizedRegularPairTailFiberIndex`, and that
+index is a sigma over the finite Definition-5.11 regular quotient, the finite
+admissible tail subsets, a realized placement fiber that is a subtype of the
+already finite broad placement fiber, and a realized complement fiber that is
+a subtype of the paper-root realized regular pair class.  The broad
+counterpart `definition537PhysicalRegularPairTailFiberIndex_finite` is proved;
+the missing links are finiteness of the paper-root realized pair class and the
+two subtype transports, and the relevant broad lemmas are currently private.
+
+Proposition 5.12 remains open: the regular class-first boundary, the
+FullFlow/L1 family, the off-support target vanishing, the
+dominated-convergence inputs, the canonical actual `L1` data, and the
+Definition-5.7(2c) source invariance all remain.
