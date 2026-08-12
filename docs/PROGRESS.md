@@ -7081,3 +7081,39 @@ for representatives and not yet transported through the retained-class
 projection, so the placement-fiber bijection is not yet available.  The
 aggregate covariance hypothesis `subset_eq_normalized` is untouched and
 Proposition 5.12 remains open.
+
+## The equation-(5.37) placement-fiber correspondence
+
+`Boltzmann/HardSphere/Definition537NormalizedRetainedFiberProjection.lean`
+completes the structural half of the equation-(5.37) subset-normalization
+route: the placement fibers over any two admissible tail subsets of one
+Definition-5.11 error class are equivalent.
+
+A point of the fiber is a retained class carrying two pieces of data, that it
+is an error class and that its Definition-5.11 image is the given class.  Both
+survive the ambient label action: the first because the underlying
+representative predicate does, the second because Definition 3.3 constrains
+labels only on root lines, which the previous module established for
+representatives and which is transported here through the retained-class
+projection.
+
+The action also has a composition law.  Two successive ambient permutations
+act as their composite, and an action pointwise the identity on the physical
+retained label set does nothing.  With those, the round trip is proved: the
+two normalization permutations compose to the identity on every physical
+retained label of a class carrying the first tail subset.  On root labels both
+are the identity; on the tail label `s+1+i` they are the two tail
+permutations, which are mutually inverse on the first subset because both are
+built from the same increasing enumerations.
+
+`definition537PhysicalErrorTailPlacementFiberNormalizeEquiv` is the resulting
+equivalence, with the two normalization directions as its two maps.
+
+This is the (b) half of the reduction plan for `subset_eq_normalized`.  The
+remaining half is (a), pointwise covariance of the source tail term under the
+relabeling, which is the genuine Definition-5.7(2c) content and is not proved
+here.  The earlier survey finding stands that no measure-preserving coordinate
+change is involved, because the source tail term depends on the tail
+configuration only through the appended output, which both subsets share.  The
+aggregate hypothesis `subset_eq_normalized` is untouched and Proposition 5.12
+remains open.
