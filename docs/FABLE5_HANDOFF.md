@@ -3931,3 +3931,76 @@ for finite-branch measurability provenance, and
 for finite-branch measurable class-first.  Verification does not close the
 raw actual and majorant branch-measurability work, pairwise operator
 covariance, or `zeroBoundary`.  Proposition 5.12 remains open.
+
+### Handoff after selected-raw and fixed-tail upper reductions
+
+Resume from these two additional authoritative production freezes.  Do not
+record final integrated-project metrics until the root performs integration.
+
+1. `Proposition512Equation538PhysicalActualErrorSelectedRawBranchMeasurability.lean`
+   is 407 lines/20,198 bytes, SHA-256
+   `28a41540150212ecaedcd9db14dceafc7a7b9fe2b6247996e9c7037bd3782fff`,
+   with one necessary import, eight public declarations, and no private
+   declarations.  Use its multiplicity-preserving finite inverse-fiber
+   presentation to convert the exact flow-preimage `tsum` into a finite
+   measurable sum.  The selected equation-(5.25) raw representative then
+   needs exactly the inverse-branch presentation, measurable truncated
+   indicator, measurable reconstructed `A_L(F)` multiplier, and full
+   `Measurable` density.  `Quotient.out` and the equation-(5.26) range
+   equivalence avoid any all-representatives premise.  The first-layer
+   endpoint supplies density measurability from equation (1.7); at a general
+   layer it remains an explicit input.  Next work must construct the three
+   selected geometric/mechanical measurability inputs rather than infer them
+   from summability, integrability, or an almost-everywhere statement.
+2. `Proposition512Equation538PhysicalActualErrorFiniteBranchUpperClassFirst.lean`
+   is 1,443 lines/71,793 bytes, SHA-256
+   `f4a28c6f68418f02471413cc1687be13936e62084c33508cde2f5cb0ef150c72`,
+   with one necessary import, four public theorems, ten private mechanics,
+   and no structure.  Use its pure joint-integrability transport or its
+   primitive-upper-integrability plus joint-`AEStronglyMeasurable` wrapper
+   at a fixed tail count.  The general and first-layer finite-branch class-
+   first endpoints no longer require `zeroBoundary`, but branch
+   measurability and `operatorConjugacy` remain; the general endpoint still
+   requires dynamics equivariance.  Do not describe this as a construction
+   of the cross-`k` `majorant_nonroot_l1` family, a zero-extended normalized-
+   tail boundary, or an off-support equality for the abstract majorant.
+
+Keep `tmp/PhysicalActualErrorCreatedRangeCovarianceLowerSeam.lean` ignored.
+It is frozen at 574 lines/28,325 bytes, SHA-256
+`c54b3a62ade4652312d554d898c9b6177725e8bf0cf10f95fb710e227589d6c6`.
+Its strict proof shows that public pair covariance follows from this exact
+unbuilt package: (A) a strict error-created-class relabeling equivalence,
+selected raw representatives, and their quotient-class equalities; (B) a
+commuting equation-(5.26) forward-map square; and (C) raw equation-(5.25)
+covariance for the prescribed flow, truncated indicator, reconstructed
+`A_L(F)` multiplier, and sign-carrying molecule-data isomorphism.  The proof
+handles the complement of the realized forward range by zero extension,
+but constructs none of A--C.
+
+Do not try to fill package C merely by invoking Definition 5.7(2c).  That
+interface requires a component-order-preserving relabeling, whereas the
+equation-(5.37) normalization transport is an arbitrary root-fixed tail
+permutation.  A new theorem must connect this actual permutation and the
+selected created representatives to the within-component order condition,
+or a different exact representation bridge must be supplied.
+
+Both production files pass owner-local trust-zero and warnings-as-errors
+compilation, 8,904-job and 9,004-job target builds respectively, import-only
+public API and permitted-axiom probes, private-surface and import-necessity
+checks, and forbidden-token, diff, whitespace, and EOF hygiene.  Read the
+locked pages in order: establish equation (5.38), apply Proposition 4.5(4)
+to the integrated `L1` expression, then use equation (1.11) toward equation
+(5.39).  Remark 5.13 says that the Penrose term need not be constant across
+a class.  Proposition 5.12 remains open.
+
+### Exact staged-index closure for the selected-branch and fixed-k upper checkpoint
+
+The exact ten-path staged index passed `scripts/verify.sh` 10/10 with exit
+code zero: 9,225 jobs; 569 umbrella modules; 570 trust files; a 569-module,
+1,083-edge DAG; 4,096 declarations using only `Classical.choice`,
+`Quot.sound`, and `propext`; 6,249 blueprint declarations; 15 English files;
+and 15 linked documentation files with 10 local links.  Gate 9 explicitly
+skipped the absent examples file and gate 10 was clean.  This supersedes all
+pending metrics in this checkpoint while preserving the documented branch-
+measurability, pair-covariance, cross-`k` zero-boundary, and Proposition 5.12
+frontiers.

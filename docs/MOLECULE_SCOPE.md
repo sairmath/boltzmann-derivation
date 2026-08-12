@@ -3983,3 +3983,101 @@ and
 No extra molecular conclusion follows from integrated verification: actual
 and majorant branch measurability, strict pair covariance, and
 `zeroBoundary` remain independent seams.  Proposition 5.12 remains open.
+
+### Selected-branch and fixed-tail molecular boundary checkpoint
+
+`Proposition512Equation538PhysicalActualErrorSelectedRawBranchMeasurability.lean`
+is authoritatively frozen at 407 lines/20,198 bytes, SHA-256
+`28a41540150212ecaedcd9db14dceafc7a7b9fe2b6247996e9c7037bd3782fff`,
+with one necessary import, eight public declarations, and no private
+declarations.  Its finite inverse-branch presentation is an explicit,
+multiplicity-preserving equivalence with the exact flow-preimage carrier;
+it is not a claim that molecule geometry supplies such a presentation.
+Given that presentation, the truncated molecule indicator, reconstructed
+`A_L(F)` multiplier, and full `Measurable` density, the exact equation-(5.25)
+fiber sum is measurable.  The equation-(5.26) range equivalence then reduces
+the realized branch to the canonical `Quotient.out` representative.  At the
+first positive layer only, the preceding density input is discharged from
+the equation-(1.7) initial density.  Constructing inverse branches and the
+two molecular multipliers remains outside this source.
+
+`Proposition512Equation538PhysicalActualErrorFiniteBranchUpperClassFirst.lean`
+is authoritatively frozen at 1,443 lines/71,793 bytes, SHA-256
+`f4a28c6f68418f02471413cc1687be13936e62084c33508cde2f5cb0ef150c72`,
+with one necessary import, four public theorems, ten private mechanics, and
+no structure.  It preserves the literal normalized molecule, fixed paper
+root, nonroot configuration, head-tail split, and particle-count cast while
+transporting fixed-`k` majorant joint integrability to the identity-
+canonical full-tail carrier.  The primitive upper-integrable family and
+joint `AEStronglyMeasurable` close this fixed-tail input and remove
+`zeroBoundary` from the general and first-layer class-first surfaces.
+Actual- and majorant-branch measurability and `operatorConjugacy` are still
+external; the general surface still has dynamics equivariance.  No cross-
+`k` `majorant_nonroot_l1`, zero-extension compatibility, or abstract-
+majorant off-support theorem follows.
+
+The ignored lower audit
+`tmp/PhysicalActualErrorCreatedRangeCovarianceLowerSeam.lean` is frozen at
+574 lines/28,325 bytes, SHA-256
+`c54b3a62ade4652312d554d898c9b6177725e8bf0cf10f95fb710e227589d6c6`.
+It identifies, but does not inhabit, the exact molecular package needed for
+strict pair covariance: (A) an error-created-class relabeling equivalence,
+chosen raw representatives, and exact quotient-class equalities; (B) the
+equation-(5.26) forward-map square; and (C) covariance of the prescribed
+flow map, truncated indicator, reconstructed `A_L(F)` multiplier, and the
+sign-carrying molecule data.  These data suffice even off the realized
+range because both pair operators then reduce to zero.
+
+The remaining molecular blocker is order, not cardinality.  Definition
+5.7(2c) transports the operator only along relabelings that preserve label
+order inside each component.  The arbitrary root-fixed tail permutation in
+equation-(5.37) normalization is not presently known to preserve that order
+on the chosen created representatives.  Physical isomorphism, quotient
+equality, root fixation, and aggregate normalization do not imply this
+missing bridge.
+
+Both production sources pass strict trust-zero and warnings-as-errors,
+their respective 8,904-job and 9,004-job target builds, import-only API and
+permitted-axiom probes, private-leak and import-necessity audits, and source
+hygiene.  These are source gates only; no final integrated metric is
+recorded.  The locked pages retain the order equation (5.38), integrated
+`L1` with Proposition 4.5(4), equation (1.11), then equation (5.39), while
+Remark 5.13 forbids assuming class-constancy.  Proposition 5.12 remains
+open.
+
+### Exact 10-path staged-index final molecular closure
+
+The exact staged index consists of `Boltzmann.lean`,
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorFiniteBranchUpperClassFirst.lean`,
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorSelectedRawBranchMeasurability.lean`,
+`blueprint/lean_decls`, `docs/ASSUMPTIONS.md`, `docs/FABLE5_HANDOFF.md`,
+`docs/MOLECULE_SCOPE.md`, `docs/PAPER_TO_LEAN.md`, `docs/PROGRESS.md`, and
+`scripts/AxiomAudit.lean`.  `scripts/verify.sh` passes all ten gates on these
+paths with exit code 0.  The final molecular counts are 9,225 build jobs, 569
+umbrella modules, 570 trust-audited files, a
+569-module/1,083-internal-edge import DAG, 4,096 audited declarations using
+only `Classical.choice`, `Quot.sound`, and `propext`, and 6,249 blueprint
+declarations.  English passes on 15 files; documentation links pass on 15
+files and 10 local links.  Gate 9 records the expected `Examples`-absent
+skip, and gate 10 is clean.  These metrics supersede the preceding source-
+only qualification.
+
+The selected-raw molecular source remains frozen at 407 lines/20,198 bytes,
+one necessary import, eight public declarations and no private declarations,
+SHA-256
+`28a41540150212ecaedcd9db14dceafc7a7b9fe2b6247996e9c7037bd3782fff`.
+The fixed-tail upper molecular source remains frozen at 1,443 lines/71,793
+bytes, one necessary import, four public theorems, ten private declarations
+and no structure, SHA-256
+`f4a28c6f68418f02471413cc1687be13936e62084c33508cde2f5cb0ef150c72`.
+
+The molecular frontier is unchanged by registration.  The selected raw
+branch requires measurable inverse branches and the two literal molecular
+multipliers, while general density and the majorant branch remain external.
+Strict pair covariance still lacks the created-class relabeling, equation-
+(5.26) commuting square, and raw flow/indicator/`A_L(F)` covariance; the
+arbitrary root-fixed tail permutation has no proved within-component order
+property required by Definition 5.7(2c).  The upper construction removes
+`zeroBoundary` only from fixed-`k` endpoints and supplies no cross-`k`
+`majorant_nonroot_l1`, zero extension, or off-support majorant identity.
+Proposition 5.12 remains open.

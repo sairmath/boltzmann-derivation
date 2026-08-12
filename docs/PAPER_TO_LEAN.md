@@ -1643,3 +1643,69 @@ and
 The mapping still exposes, rather than proves, actual and majorant branch
 measurability, pairwise operator covariance, and `zeroBoundary`.
 Proposition 5.12 remains open.
+
+### Selected equation-(5.25) and fixed-tail equation-(5.38) mapping
+
+| Paper location | Lean source | Exact mapped scope |
+|---|---|---|
+| Equations (5.25)--(5.26), selected raw realized branch | `Proposition512Equation538PhysicalActualErrorSelectedRawBranchMeasurability.lean` | Authoritatively frozen at 407 lines/20,198 bytes, SHA-256 `28a41540150212ecaedcd9db14dceafc7a7b9fe2b6247996e9c7037bd3782fff`, with one necessary import, eight public declarations, and no private declarations.  A finite measurable inverse-branch presentation is exactly equivalent to the genuine flow-preimage carrier and rewrites its multiplicity-sensitive `tsum` as a finite measurable sum.  The literal reconstructed equation-(5.25) operator is measurable from that presentation, the truncated indicator, reconstructed `A_L(F)` multiplier, and full `Measurable` density.  The equation-(5.26) range equivalence and `Quotient.out` reduce a realized branch to one selected raw representative, not all representatives.  First-layer density measurability is proved from equation (1.7); general-layer density measurability and all three other inputs remain explicit. |
+| Equation (5.32) upper term and equation (5.38), fixed-tail class-first input | `Proposition512Equation538PhysicalActualErrorFiniteBranchUpperClassFirst.lean` | Authoritatively frozen at 1,443 lines/71,793 bytes, SHA-256 `f4a28c6f68418f02471413cc1687be13936e62084c33508cde2f5cb0ef150c72`, with one necessary import, four public theorems, ten private mechanics, and no structure.  Joint integrability of the supported paper-root majorant transports through the exact normalized nonroot, head-tail, and particle-count charts to identity-canonical full-tail integrability.  Joint `AEStronglyMeasurable` and the primitive upper-integrable family supply that premise through the sector slice theorem and full-flow equality.  The general and first-layer finite-branch class-first endpoints therefore omit `zeroBoundary` while retaining branch measurability and `operatorConjugacy`, and general dynamics equivariance remains explicit.  This fixed-`k` map constructs no cross-`k` `majorant_nonroot_l1`, zero-extension boundary, or abstract-majorant off-support identity. |
+| Equations (5.25)--(5.26) and (5.37), lower strict-pair covariance seam | `tmp/PhysicalActualErrorCreatedRangeCovarianceLowerSeam.lean` | Ignored scratch, frozen at 574 lines/28,325 bytes, SHA-256 `c54b3a62ade4652312d554d898c9b6177725e8bf0cf10f95fb710e227589d6c6`; it maps no production declaration.  It proves sufficiency of package A (created-class relabeling, selected representatives, and exact class equalities), package B (the commuting equation-(5.26) forward square), and package C (raw equation-(5.25) flow-map, truncated-indicator, and `A_L(F)` covariance plus sign-preserving molecule-data isomorphism), including the zero case outside the realized range.  It constructs none of A--C. |
+
+The exact obstruction to using existing equation-(5.15) naturality in the
+third row is Definition 5.7(2c): its relabeling must preserve physical-label
+order within each component.  Equation-(5.37) normalization permits an
+arbitrary root-fixed tail permutation, and no bridge proves that this
+permutation is component-order-preserving for the selected created
+representatives.  Cardinality, aggregate retained equality, or the fact
+that both representatives lie in a quotient class does not supply that
+bridge.
+
+The two production rows pass owner-local trust-zero and warnings-as-errors
+compilation, their 8,904-job and 9,004-job target builds, import-only public-
+surface and permitted-axiom probes, private-surface and import-necessity
+checks, and forbidden-token, diff, whitespace, and EOF hygiene.  No final
+integrated-project metric is asserted here.  The locked paper first proves
+equation (5.38), then applies Proposition 4.5(4) to the integrated `L1`
+quantity, then uses equation (1.11) toward equation (5.39).  Remark 5.13
+explicitly permits the Penrose term to vary inside one class, so none of the
+rows is a class-constancy shortcut.  Proposition 5.12 remains open.
+
+### Exact 10-path staged-index final mapping closure
+
+The exact staged index consists of `Boltzmann.lean`,
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorFiniteBranchUpperClassFirst.lean`,
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorSelectedRawBranchMeasurability.lean`,
+`blueprint/lean_decls`, `docs/ASSUMPTIONS.md`, `docs/FABLE5_HANDOFF.md`,
+`docs/MOLECULE_SCOPE.md`, `docs/PAPER_TO_LEAN.md`, `docs/PROGRESS.md`, and
+`scripts/AxiomAudit.lean`.  On this exact index, `scripts/verify.sh` passes
+gates 1 through 10 with exit code 0.  The integrated mapping has 9,225 build
+jobs, 569 umbrella modules, 570 trust-audited files, a
+569-module/1,083-internal-edge import DAG, 4,096 axiom-audited declarations
+using only `Classical.choice`, `Quot.sound`, and `propext`, and 6,249
+blueprint declarations.  English passes on 15 files, and documentation links
+pass on 15 files and 10 local links.  Gate 9 has the expected
+`Examples`-absent skip, and gate 10 is clean.  This supersedes the pending
+source-only integrated-metrics statement in the preceding mapping section.
+
+The selected-raw row remains 407 lines/20,198 bytes with one necessary
+import, eight public declarations and no private declarations, SHA-256
+`28a41540150212ecaedcd9db14dceafc7a7b9fe2b6247996e9c7037bd3782fff`.
+The fixed-tail upper row remains 1,443 lines/71,793 bytes with one necessary
+import, four public theorems, ten private declarations and no structure,
+SHA-256
+`f4a28c6f68418f02471413cc1687be13936e62084c33508cde2f5cb0ef150c72`.
+
+The mapping still exposes the exact unproved boundaries.  Selected equation-
+(5.25) measurability needs the inverse-branch presentation, truncated
+indicator, and reconstructed `A_L(F)` multiplier, with general-layer density
+and supported-majorant branch measurability explicit.  Pair covariance needs
+the unbuilt created-class relabeling, equation-(5.26) naturality square, and
+raw factor covariance package; no component-order bridge connects the
+arbitrary equation-(5.37) normalization permutation to Definition 5.7(2c).
+The upper result is fixed-`k`: it bypasses `zeroBoundary` in the new class-
+first maps but produces neither cross-`k` `majorant_nonroot_l1` nor an off-
+support or zero-extension theorem.  The locked order remains equation (5.38),
+Proposition 4.5(4) on integrated `L1`, equation (1.11), then equation (5.39),
+and Remark 5.13 still rules out class-constancy.  Proposition 5.12 remains
+open.
