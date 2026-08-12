@@ -7157,3 +7157,43 @@ measure-preserving coordinate change appears anywhere in the reduction,
 because the source tail term depends on the tail configuration only through
 the appended ambient output, which both subsets share.  The subsets differ
 only in which retained class indexes the operator.
+
+## The normalization action is a Definition-5.7(2c) relabeling
+
+`Boltzmann/HardSphere/Definition537NormalizationIsOrderPreserving.lean` closes
+a gap that the previous entry recorded explicitly.
+
+The placement-fiber correspondence moves a retained representative by
+postcomposing its labels with the equation-(5.37) normalization permutation.
+The repository already had a Definition-5.7(2c) certificate for that
+permutation, but only for molecules assumed to be labelled inside the source
+tail subset, and the link between the two was not formalized.
+
+`Definition537SubsetRetainedMolecule.ofRetainedRepresentative` supplies the
+missing hypothesis.  A retained representative whose class carries the first
+admissible tail subset is labelled inside that subset: every label lies in the
+ambient bound because the representative carries that bound, every root line
+carries a root label because the root labels are the initial segment, and
+every label is a root label or the label of a tail coordinate of the subset,
+the last because the tail subset is exactly what the physical retained label
+set records.
+
+`definition537NormalizeRepresentative_orderPreservingRelabeling` is the
+consequence: the action used by the placement-fiber correspondence is an
+order-preserving non-root relabeling from the representative onto the
+normalized representative, with the footnote-8 within-component order field
+included.
+
+This is a bridge between two existing objects.  No covariance of any source
+operator is proved, the pointwise covariance hypothesis
+`Definition537PhysicalActualErrorSubsetPointwiseCovariance` is untouched, and
+Proposition 5.12 remains open.
+
+A survey done for this entry also settles a question the previous cycle left
+open: the source data carries no relabeling-invariance field.
+`Definition536Equation517PhysicalAmbientSourceData` has only its core
+equation-(5.25) operators, their pointwise summability, and the full-flow
+identity, and the equation-(5.26) pair classes are quotients by
+label-preserving physical isomorphism, which does not identify a class with
+its relabeling.  So the pointwise covariance cannot be definitional and a
+genuine invariance input is required.
