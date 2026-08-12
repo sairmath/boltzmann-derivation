@@ -6599,3 +6599,20 @@ measurability family over all `M`, `support`, `root`, and `k` remains
 explicit and identity-anchor data alone does not fill it; the selected-raw
 and pair-covariance inputs recorded above remain open; and neither ignored
 scratch is promoted.  Proposition 5.12 remains open.
+
+### CC handoff checkpoint
+
+The current operational summary has been consolidated in `docs/CC_HANDOFF.md`
+for transfer to CC.  The mathematical source remains at the clean verified
+checkpoint `32b9f28cc06e019f062579cd5591f285b6968a91`; this handoff adds no
+theorem, premise, representation, or scratch declaration.  It records the
+exact equation-(5.25)--(5.39) chain, the latest production hashes and trust
+metrics, the ranked selected-branch, all-representative measurability,
+normalization-order, pair-covariance, regular-tail, and final recurrence
+frontiers, and the commands required to verify a continuation.
+
+The handoff retains the locked proof order: equation (5.38), Proposition
+4.5(4) on the integrated `L1` expression, equation (1.11), then equation
+(5.39).  It also retains Remark 5.13's nonconstancy warning and Definition
+5.7(2c)'s within-component order condition.  Proposition 5.12 and Theorem 1
+remain open.
