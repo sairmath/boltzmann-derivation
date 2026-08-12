@@ -7266,3 +7266,38 @@ provenance constructor.  Neither does
 The off-support target vanishing remains genuine mathematics: the target
 `k`-term is a finite permutation sum of integrals, not a case split on
 support, so it cannot be discharged by a `dif_neg`.
+
+## Equation (5.33) at one paper root from canonical data and the 5.7(2c) invariance
+
+`Boltzmann/HardSphere/Proposition512Equation533PaperRootCanonicalInvarianceEndpoint.lean`
+wires the equation-(5.37) covariance line into the equation-(5.33) endpoint.
+
+The endpoint still took the actual-error class-first boundary as an opaque
+input.  A survey for this entry found that boundary already has a full
+provenance constructor,
+`...ClassFirstBoundary.of_paperRoot_canonicalJointL1_fullTailNormalization_finiteErrorClasses`,
+which builds all three of its fields -- fixed-tail integration, the
+support-conditional subset covariance, and absolute summability on the
+class-first shifted carrier -- from canonical joint-`L1` measurability,
+integrability of the canonical norm marginals, full-tail normalization
+residuals, finiteness of the Definition-5.11 error quotient, and the
+covariance boundary.  The covariance input is exactly what the preceding
+commits reduced to a single Definition-5.7(2c) invariance of the retained
+actual-error source operator.
+
+`definition512Equation533_of_integratedFullFlowL1_paperRootCanonicalInvariance`
+composes them.  Its actual side now reads canonical `L1` data plus that one
+invariance, and its regular side is unchanged from the concrete-majorant
+endpoint, dominated-convergence inputs included.  This is the first place
+where the equation-(5.37) line is connected to the endpoint at all.
+
+This is a change of shape, not a removal of a hypothesis.  The replacement
+inputs together imply the class-first boundary, so the new premise set is at
+least as strong as the old one.  The invariance is still a visible named
+assumption, no proof of it is claimed, and Proposition 5.12 is not made
+unconditional.
+
+The same survey resolves the two actual-branch residuals recorded last cycle:
+`integration` and `shifted_product_norm_summable` are not open gaps but
+consequences of that provenance constructor, so the open actual-branch inputs
+are the canonical `L1` data, the normalization residuals, and the invariance.
