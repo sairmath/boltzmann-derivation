@@ -6784,3 +6784,29 @@ equation (5.15), which remains the realization boundary that quantifies over
 such relabelings, and nothing here connects the certificate to the
 equation-(5.37) normalization; that instantiation needs the ambient
 permutation's action on the class's own label set and is not performed yet.
+
+### The equation-(5.37) normalization is a Definition-5.7(2c) relabeling
+
+`definition537PhysicalRetainedNormalizationOrderPreservingRelabeling` closes
+the gap the adversarial review recorded.  For every representative of a
+strict retained class, the equation-(5.37) normalization permutation is an
+order-preserving non-root relabeling in the exact sense of
+`Definition57OrderPreservingNonrootRelabeling`, so it is a relabeling of the
+kind Definition 5.7(2c) on locked page 41 transports the Penrose operator
+along.
+
+Both conditions come from results already recorded.  Root labels are fixed
+because the permutation is the identity on `[1,s]` and a retained class's
+root label set is exactly that interval.  Order is preserved because the
+tail-subset equivalence is the increasing enumeration, giving strict
+monotonicity on the class's own physical label set, and the ambient
+extension to `ℕ` agrees with the one-based permutation at every carried
+label.
+
+The chain from here to the reindexing boundary is not closed.  Locked page
+49 restricts `p(M)` to `[|M|_p]` by appeal to Definition 5.7(2c), but the
+aggregate identity `subset_eq_normalized` of
+`Definition537PhysicalRegularIntegratedSubsetCovarianceBoundary` also needs
+equation (5.15) at the relevant Penrose realization and the identification
+of the normalized subset aggregate with the relabeled one.  Neither is
+supplied here, and Proposition 5.12 remains open.
