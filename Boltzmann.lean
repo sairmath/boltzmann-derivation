@@ -28,6 +28,7 @@ import Boltzmann.HardSphere.CollisionBounds
 import Boltzmann.HardSphere.CollisionMeasure
 import Boltzmann.HardSphere.CollisionQuotient
 import Boltzmann.HardSphere.Contact
+import Boltzmann.HardSphere.Definition537NormalizationIsOrderPreserving
 import Boltzmann.HardSphere.Definition537NormalizedRetainedFiberProjection
 import Boltzmann.HardSphere.Definition537NormalizedTailSubsetTransport
 import Boltzmann.HardSphere.Definition537SubsetPointwiseCovariance
