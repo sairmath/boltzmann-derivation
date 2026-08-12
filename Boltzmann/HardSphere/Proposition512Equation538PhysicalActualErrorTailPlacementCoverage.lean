@@ -14,10 +14,12 @@ the exact-error and no-link predicates are preserved, the new representative
 projects to the same Definition-5.11 class, and its non-root label subset is
 exactly the requested one.
 
-The selected finite subset equivalence is noncanonical.  It is used only to
-construct a literal label-postcomposed representative and its explicit
-Definition-3.3 bridge.  This module derives no Penrose-operator, density,
-source-term, integral, or orbit covariance from that choice.
+The selected finite subset equivalence is the increasing enumeration fixed
+by the equation-(5.37) tail layer.  It is used here only to construct a
+literal label-postcomposed representative and its explicit Definition-3.3
+bridge; nothing below uses its order behaviour.  This module derives no
+Penrose-operator, density, source-term, integral, or orbit covariance from
+that choice.
 -/
 
 namespace Boltzmann.HardSphere
@@ -210,7 +212,7 @@ private theorem
 /-- Physical support constructs a literal exact-error placement anchor at
 every admissible tail subset.  The label placement is the explicit
 root-fixed extension of the selected tail-subset equivalence; no operator
-covariance is inferred from that noncanonical finite equivalence. -/
+covariance is inferred from that finite equivalence. -/
 noncomputable def definition538PhysicalActualErrorSupportedTailPlacementAnchor
     {parameters : Definition57Parameters} {ell s n : ℕ}
     (definition511Class : Definition511FError parameters ell s)

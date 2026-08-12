@@ -171,8 +171,9 @@ theorem definition510Equation526RootFixedAmbientTailPermutation_natAdd
   simp [definition510Equation526RootFixedAmbientTailPermutation]
 
 /-- Exact bridge to the subset-selected equation-(5.37) carrier
-permutation.  The only noncanonical choice is the supplied tail
-permutation itself. -/
+permutation.  The statement holds for whatever tail permutation is
+supplied; when it is the equation-(5.37) selection, that selection is the
+increasing enumeration between the two subsets. -/
 theorem
     definition510Equation526RootFixedAmbientTailPermutation_eq_definition537
     (s : ℕ) {n q : ℕ}

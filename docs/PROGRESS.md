@@ -6625,9 +6625,10 @@ arbitrary cardinality-derived bijection.  `definition537TailSubsetOrderIso`
 composes the two `Finset.orderIsoOfFin` enumerations, and
 `definition537TailSubsetEquiv` is its underlying equivalence, so every
 previously proved mapping statement is unchanged; only the selection is
-pinned.  This is a strict improvement, not a weakening: the former
-`Finset.equivOfCardEq` choice was explicitly noncanonical and could not
-satisfy any order condition.
+pinned.  The former `Finset.equivOfCardEq` choice is `Trunc.out` of a truncated
+equivalence, so no order property of it is provable in either direction;
+pinning the selection is what makes the order statements below provable at
+all.  Nothing previously proved changes.
 
 Three order statements are new and were not provable before.
 `definition537TailSubsetEquiv_lt_iff` gives strict monotonicity of the
@@ -6638,11 +6639,17 @@ states it on the paper's literal one-based particle labels for the retained
 labels named by `Definition537OneBasedRetainedLabel`, covering the root
 block, the tail block, and the mixed case.
 
-This is exactly the condition in footnote 8 to Definition 5.7(2c) on locked
-page 41, and in fact strictly stronger: footnote 8 constrains only two
-particles lying in the same component, whereas the normalization is proved
-to preserve order between any two retained labels.  It is the arithmetic
-fact behind the restriction of `p(M)` to `[|M|_p]` on locked page 49.
+These are statements about particle labels and the ambient permutation.
+They are not the repository's formalization of footnote 8 to Definition
+5.7(2c), which is the `order_within_component` field of
+`Definition57OrderPreservingNonrootRelabeling`, stated for particle lines of
+a molecule related by `Definition57LinesInSameComponent`.  No entailment
+between the two is claimed or proved: obtaining one would require realizing
+this permutation as a molecule relabeling and identifying that molecule's
+line labels with the retained labels.  Locked page 49 restricts `p(M)` to
+`[|M|_p]` by appeal to Definition 5.7(2c) while fixing only the set of
+non-root labels and explicitly not each individual label, so the paper does
+not single out this bijection either.
 
 What this does not do is close seam C.  Definition 5.7(2c) also needs the
 exact equation-(5.26) covariance of the raw equation-(5.25) created
@@ -6675,8 +6682,57 @@ This is a trade, not an elimination, and the trade is recorded as such in
 the module header.  What disappears is analytic: summability of a series of
 integrated norms, now proved by dominated convergence against the
 equation-(5.32) upper output and transferred to the signed terms by norm
-domination.  What appears is measurability: two per-tail-count
-single-variable `AEStronglyMeasurable` families, for the majorant term and
-for the signed actual term.  Neither is supplied here.  Measurability
-remains the recorded frontier; no dynamical measurability is claimed and
+domination.  What the constructor demands in exchange is, in
+full: two per-tail-count single-variable `AEStronglyMeasurable` families,
+for the majorant term and for the signed actual term; the equation-(5.32)
+upper integrable family; and the ambient compatibility and equation-(5.35)
+real correlation boundaries, which are not assembly fields although they
+already appear as inputs of the assembly's downstream endpoints.  No
+entailment either way is claimed: the actual-term measurability family is a
+consequence of the removed field, the majorant-term one is not.  Nothing
+here supplies measurability, which remains the recorded frontier, and
 Proposition 5.12 remains open.
+
+### Adversarial review of the two preceding entries, and its consequences
+
+The two entries above were re-examined by an adversarial review whose task
+was to refute them.  The mathematics survived; several documentation claims
+did not, and the entries above have been corrected in place.  The three
+substantive objections were: the label-order statement was described as
+formalizing footnote 8 when the repository already formalizes footnote 8 at
+the molecule level and no entailment was proved; `Definition537OneBasedRetainedLabel`
+was described as naming `p(M)` with nothing behind that identification; and
+the accounting of the cross-tail trade omitted three further inputs.  The
+first and third are now documentation-only corrections.  The second is now
+a theorem.
+
+`definition537OneBasedRetainedLabel_iff_mem_physicalRetainedLabelSet` proves
+that at a strict retained class the abstract retained-label predicate is
+exactly membership in that class's physical label set, and
+`definition537PhysicalRetainedOneBasedNormalizationPermutation_lt_iff_of_mem_labelSet`
+then states the order preservation directly on the class's own physical
+labels.  That is the honest paper-facing form of the order statement: it
+concerns the labels of `p(M)`, and it still constructs no molecule-level
+relabeling certificate.
+
+Separately, `definition55FlowPreimage_finite_of_universallySummable` records
+that universal fiber summability already forces every flow fiber to be
+finite, by summing the constant function `1`.  Every equation-(5.25)
+created-operator realization carries `flowSummable`, so fiberwise
+finiteness is not an extra assumption in
+`Definition538MeasurableFiniteInverseBranchPresentation`; what that
+structure genuinely assumes beyond it is the uniform slot bound valid at
+every output together with the measurable selection of branches.  This
+sharpens the statement of the measurability frontier without moving it.
+
+Two further records from the same review.  First, three downstream
+trust-boundary comments described the equation-(5.37) subset equivalence as
+noncanonical; since they reach it through
+`definition537TailSubsetPermutation` they became false when the selection
+was pinned, and they are corrected here.  Second, the equation-(5.35) real
+correlation boundary consumed by the cross-tail constructor itself carries
+an assumed signed-series summability field.  That does not affect the
+non-circularity of the derivation, whose content is summability of
+integrated norms produced from a pointwise `HasSum` and an integrable
+dominator, but it is the reason the constructor is not an unconditional
+result.
