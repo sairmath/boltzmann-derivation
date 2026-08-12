@@ -25,11 +25,20 @@ it actually uses.
 The honest accounting is a trade, not an elimination.  What disappears is
 an analytic premise: summability of a series of integrated norms, now
 proved by dominated convergence against the equation-(5.32) upper output.
-What appears in its place is measurability: two per-tail-count
+
+What the constructor demands in exchange is, in full: two per-tail-count
 single-variable `AEStronglyMeasurable` families, one for the majorant term
-and one for the signed actual term.  Nothing here supplies either.  That
-remaining obligation is the recorded measurability frontier, and it is
-weaker in kind than the convergence statement it replaces.
+and one for the signed actual term; the equation-(5.32) upper integrable
+family; and the ambient `compatibility` and equation-(5.35) real
+correlation boundaries, which are not fields of the assembly.  The latter
+three already appear as inputs of the assembly's own downstream endpoints,
+so they are not new to the chain, but they are new to this constructor.
+
+No entailment either way is claimed between the removed field and the added
+ones.  Of the two measurability families, the actual-term one is a
+consequence of the removed field, while the majorant-term one is not, so the
+replacement is not a weakening in the logical sense.  Nothing here supplies
+any measurability; that obligation is the recorded frontier.
 -/
 
 namespace Boltzmann.HardSphere

@@ -20,9 +20,10 @@ derived rather than supplied as an independent premise.
 
 No equality of aggregate sums is used to infer a termwise equality, and no
 positivity or cancellation argument replaces the signed source terms.  The
-noncanonical finite subset equivalence from the coverage module is used only
-to construct honest representatives; all source covariance comes from the
-explicit retained-operator conjugacy and its root-fixed coordinate transport.
+finite subset equivalence from the coverage module is used only to construct
+honest representatives, and none of its properties are used here; all source
+covariance comes from the explicit retained-operator conjugacy and its
+root-fixed coordinate transport.
 -/
 
 namespace Boltzmann.HardSphere

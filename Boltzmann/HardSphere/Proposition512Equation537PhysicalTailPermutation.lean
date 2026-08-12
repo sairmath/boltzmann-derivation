@@ -18,11 +18,15 @@ equivalence preserving the exact finite product phase volume, so
 integrability and integration are invariant under the induced coordinate
 change.
 
-The selected subset equivalence is noncanonical.  More importantly, this
-file proves only label and coordinate transport.  It does not assert that a
-Penrose operator term, molecule term, or equation-(5.32) integral is
-covariant under this permutation, and it does not collapse the subset sum
-in equation (5.37).
+The selected subset equivalence is the increasing enumeration, so it is
+order preserving on the first subset.  That is a statement about labels and
+coordinates only.  This file proves no molecule-level relabeling
+certificate: it does not build a `Definition57OrderPreservingNonrootRelabeling`,
+whose within-component clause is the repository's formalization of
+footnote 8 to Definition 5.7(2c) and ranges over particle lines and a
+same-component relation.  It also does not assert that a Penrose operator
+term, molecule term, or equation-(5.32) integral is covariant under this
+permutation, and it does not collapse the subset sum in equation (5.37).
 -/
 
 namespace Boltzmann.HardSphere
@@ -145,19 +149,23 @@ theorem definition537_Icc_union_normalizedTailPhysicalImage_eq_Icc
   simp only [Finset.mem_union, Finset.mem_Icc]
   omega
 
-/-- The canonical order isomorphism between two tail subsets of the same
-prescribed cardinality: the composite of their two increasing enumerations.
+/-- The order isomorphism between two tail subsets of the same prescribed
+cardinality: the composite of their two increasing enumerations.
 
-Among all bijections between the two subsets this one is uniquely
-determined, and it is the only one that preserves the order of the tail
-coordinates.  Definition 5.7(2c) on locked page 41 transports the Penrose
-operator only along relabelings that preserve the order of particle labels
-within each component, which footnote 8 on the same page states as: if two
-particles lie in the same component and one has the larger label before
-relabeling, the same holds after relabeling.  An arbitrary
-cardinality-derived bijection does not satisfy that condition, so the
-increasing enumeration is the choice the paper argument actually uses when
-it normalizes `p(M)` to `[|M|_p]` on locked page 49. -/
+Definition 5.7(2c) on locked page 41 transports the Penrose operator only
+along relabelings that preserve the order of particle labels within each
+component, which footnote 8 on the same page states as: if two particles
+lie in the same component and one has the larger label before relabeling,
+the same holds after relabeling.  Locked page 49 restricts `p(M)` to
+`[|M|_p]` by appeal to that clause; it fixes the set of non-root labels and
+explicitly not the label of each individual particle, so it does not single
+out any one bijection.
+
+The previous selection was `Finset.equivOfCardEq`, which is `Trunc.out` of a
+truncated equivalence: nothing about its order behaviour is provable either
+way.  Selecting the increasing enumeration instead makes the order
+statements below provable.  No uniqueness or minimality of this choice is
+claimed or formalized here. -/
 def definition537TailSubsetOrderIso
     {n q : ℕ} (first second : Definition537FixedCardTailSubset n q) :
     first.1 ≃o second.1 :=
@@ -166,9 +174,10 @@ def definition537TailSubsetOrderIso
     (second.1.orderIsoOfFin (definition537FixedCardTailSubset_card second))
 
 /-- The selected equivalence between two tail subsets of the same
-prescribed cardinality.  It is the canonical increasing bijection, so it is
-order preserving; every mapping statement below is nevertheless proved from
-the subset equivalence alone and does not use that choice. -/
+prescribed cardinality: the increasing bijection above.  The membership and
+mapping statements below are proved from the subset equivalence alone and
+are unchanged by this selection; the order statements below are the ones
+that use it. -/
 def definition537TailSubsetEquiv
     {n q : ℕ} (first second : Definition537FixedCardTailSubset n q) :
     first.1 ≃ second.1 :=
@@ -409,8 +418,13 @@ theorem definition537OneBasedRootLabel_value {s n : ℕ} (root : Fin s) :
 
 /-- A one-based particle label is retained by the equation-(5.37)
 normalization when it is a root label or the label of a tail coordinate of
-the first subset.  These are exactly the labels of `p(M)` in the paper
-normalization on locked page 49. -/
+the first subset.
+
+This predicate is parametric in an arbitrary fixed-cardinality tail subset
+and asserts nothing by itself about a molecule.  At a strict retained class
+it is identified with membership in that class's physical label set by
+`definition537OneBasedRetainedLabel_iff_mem_physicalRetainedLabelSet`, and
+only through that identification does it describe the paper's `p(M)`. -/
 def Definition537OneBasedRetainedLabel
     (s : ℕ) {n q : ℕ} (first : Definition537FixedCardTailSubset n q)
     (label : Definition46ParticleLabel (s + n)) : Prop :=
@@ -420,16 +434,19 @@ def Definition537OneBasedRetainedLabel
     (∃ index : Fin n, index ∈ first.1 ∧
       label = definition537OneBasedTailEmbedding s n index)
 
-/-- Footnote 8 to Definition 5.7(2c), locked page 41, for the exact
-equation-(5.37) normalization: on the retained one-based particle labels
-the normalization preserves the strict order of labels.
+/-- The equation-(5.37) normalization preserves the strict order of the
+retained one-based particle labels.  All three cases are covered: two root
+labels, two tail labels, and the mixed case; the tail case holds because
+the selected subset equivalence is the increasing enumeration.
 
-Footnote 8 requires this only for two particles lying in the same
-component, so the statement proved here is strictly stronger: order is
-preserved between any two retained labels, hence in particular within every
-component of the molecule.  Both blocks and the mixed root/tail case are
-covered; the tail case holds because the selected subset equivalence is the
-increasing enumeration. -/
+This is a statement about particle labels and the ambient permutation.  It
+is not the repository's formalization of footnote 8 to Definition 5.7(2c),
+which is the `order_within_component` field of
+`Definition57OrderPreservingNonrootRelabeling` and is stated for particle
+lines of a molecule related by `Definition57LinesInSameComponent`.  Nothing
+here produces such a certificate, and no entailment between the two is
+claimed: doing so would require realizing this permutation as a relabeling
+of a molecule and identifying its lines' labels with the retained labels. -/
 theorem definition537OneBasedRootFixedTailSubsetPermutation_lt_iff_of_retained
     (s : ℕ) {n q : ℕ}
     (first second : Definition537FixedCardTailSubset n q)

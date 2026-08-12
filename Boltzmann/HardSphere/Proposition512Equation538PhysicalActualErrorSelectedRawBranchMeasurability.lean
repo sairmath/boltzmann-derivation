@@ -41,6 +41,36 @@ noncomputable section
 
 /-! ## Finite measurable inverse-fiber presentations -/
 
+/-- Universal fiber summability already forces every flow fiber to be
+finite: the constant function `1` has a convergent fiber sum only over a
+finite fiber.
+
+This isolates how much of the presentation below is a genuine assumption.
+Every equation-(5.25) created-operator realization already carries
+`flowSummable`, so fiberwise finiteness of the prescribed flow is not an
+extra hypothesis.  What the presentation assumes beyond it is the uniform
+slot bound `card` valid at every output together with the measurable
+selection of the branches. -/
+theorem definition55FlowPreimage_finite_of_universallySummable
+    {X : Type*} {flow : X → X}
+    (summable : Definition55FlowUniversallySummable flow) (output : X) :
+    Finite (Definition55FlowPreimage flow output) := by
+  have one_summable :
+      Summable (fun _ : Definition55FlowPreimage flow output ↦ (1 : ℝ)) :=
+    summable (fun _ ↦ (1 : ℝ)) output
+  have cofinite_mem :
+      (fun _ : Definition55FlowPreimage flow output ↦ (1 : ℝ)) ⁻¹'
+          (Metric.ball (0 : ℝ) 1) ∈ Filter.cofinite :=
+    one_summable.tendsto_cofinite_zero
+      (Metric.ball_mem_nhds (0 : ℝ) one_pos)
+  have preimage_empty :
+      (fun _ : Definition55FlowPreimage flow output ↦ (1 : ℝ)) ⁻¹'
+          (Metric.ball (0 : ℝ) 1) = ∅ := by
+    ext point
+    simp [Metric.mem_ball]
+  rw [Filter.mem_cofinite, preimage_empty, Set.compl_empty] at cofinite_mem
+  exact Set.finite_univ_iff.mp cofinite_mem
+
 /-- A multiplicity-preserving finite measurable presentation of every
 inverse fiber of a point map.  An active slot exists exactly when the
 corresponding inverse branch exists, and `preimageEquiv` says that every

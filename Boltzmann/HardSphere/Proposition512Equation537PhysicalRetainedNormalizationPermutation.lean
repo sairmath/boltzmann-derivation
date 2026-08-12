@@ -16,9 +16,13 @@ range condition `s ≤ |M|_p`, carries the complete retained label set onto
 counts; no representative of the strict retained quotient is selected.
 
 The permutation outside the ambient physical label interval is an arbitrary
-extension, and the chosen bijection between equal-cardinality tail subsets
-is noncanonical.  No molecule, Penrose operator, density, or integrand
-covariance is asserted here.
+extension.  The bijection between equal-cardinality tail subsets is the
+increasing enumeration, so on the class's own label set the normalization
+preserves the strict order of physical labels.  That order statement is
+about labels only: no molecule-level relabeling certificate, and in
+particular no `Definition57OrderPreservingNonrootRelabeling`, is built here,
+and no molecule, Penrose operator, density, or integrand covariance is
+asserted.
 -/
 
 namespace Boltzmann.HardSphere
@@ -452,6 +456,79 @@ theorem definition537PhysicalErrorRetainedNormalizationPermutation_map_labelSet
         (definition537PhysicalRetainedParticleCount retained.1) :=
   definition537PhysicalRetainedNormalizationPermutation_map_labelSet
     retained.1 s_le_particleCount
+
+/-! ## The retained labels are exactly the paper's `p(M)` -/
+
+/-- At a strict retained class, the abstract retained-label predicate of the
+tail-permutation layer is exactly membership in the class's physical label
+set.  This is the identification that lets the label-order statement of the
+tail layer be read as a statement about `p(M)`. -/
+theorem definition537OneBasedRetainedLabel_iff_mem_physicalRetainedLabelSet
+    {ell s n : ℕ} {parameters : Definition57Parameters}
+    (retained : Definition510Equation517PhysicalRetainedClass
+      (s + n) ell s parameters)
+    (label : Definition46ParticleLabel (s + n)) :
+    Definition537OneBasedRetainedLabel s
+        (definition537PhysicalRetainedFixedCardTailSubset retained) label ↔
+      label.1 ∈ definition537PhysicalRetainedLabelSet retained := by
+  have label_bounds := Finset.mem_Icc.mp label.2
+  constructor
+  · rintro (⟨root, rfl⟩ | ⟨index, index_mem, rfl⟩)
+    · refine definition537_Icc_subset_physicalRetainedLabelSet retained ?_
+      rw [definition537OneBasedRootLabel_value]
+      have root_lt : root.1 < s := root.2
+      exact Finset.mem_Icc.mpr ⟨by omega, by omega⟩
+    · have tail_mem :=
+        (definition537_mem_physicalNonrootTailSubset_iff retained index).mp
+          index_mem
+      rw [definition537OneBasedTailEmbedding_value]
+      exact tail_mem
+  · intro label_mem
+    by_cases root_case : label.1 ≤ s
+    · refine Or.inl ⟨⟨label.1 - 1, by omega⟩, ?_⟩
+      apply Subtype.ext
+      rw [definition537OneBasedRootLabel_value]
+      show label.1 = label.1 - 1 + 1
+      omega
+    · refine Or.inr ⟨⟨label.1 - (s + 1), by omega⟩, ?_, ?_⟩
+      · refine (definition537_mem_physicalNonrootTailSubset_iff retained _).mpr ?_
+        have value_eq : s + 1 + (label.1 - (s + 1)) = label.1 := by omega
+        rw [value_eq]
+        exact label_mem
+      · apply Subtype.ext
+        rw [definition537OneBasedTailEmbedding_value]
+        show label.1 = s + 1 + (label.1 - (s + 1))
+        omega
+
+/-- Footnote 8 to Definition 5.7(2c), locked page 41, stated on the physical
+label set of a strict retained class: the equation-(5.37) normalization
+preserves the strict order of the class's own particle labels.
+
+This is a statement about physical labels and the ambient normalization
+permutation.  It is not the repository's molecule-level footnote-8
+certificate `Definition57OrderPreservingNonrootRelabeling`, which ranges
+over particle lines and a same-component relation; realizing this
+permutation as such a certificate is not performed here. -/
+theorem definition537PhysicalRetainedOneBasedNormalizationPermutation_lt_iff_of_mem_labelSet
+    {ell s n : ℕ} {parameters : Definition57Parameters}
+    (retained : Definition510Equation517PhysicalRetainedClass
+      (s + n) ell s parameters)
+    {source target : Definition46ParticleLabel (s + n)}
+    (source_mem :
+      source.1 ∈ definition537PhysicalRetainedLabelSet retained)
+    (target_mem :
+      target.1 ∈ definition537PhysicalRetainedLabelSet retained) :
+    ((definition537PhysicalRetainedOneBasedNormalizationPermutation
+          retained source).1 <
+        (definition537PhysicalRetainedOneBasedNormalizationPermutation
+          retained target).1) ↔
+      source.1 < target.1 :=
+  definition537OneBasedRootFixedTailSubsetPermutation_lt_iff_of_retained
+    s _ _
+    ((definition537OneBasedRetainedLabel_iff_mem_physicalRetainedLabelSet
+      retained source).mpr source_mem)
+    ((definition537OneBasedRetainedLabel_iff_mem_physicalRetainedLabelSet
+      retained target).mpr target_mem)
 
 end
 
