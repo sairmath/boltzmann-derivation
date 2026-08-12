@@ -6810,3 +6810,29 @@ aggregate identity `subset_eq_normalized` of
 equation (5.15) at the relevant Penrose realization and the identification
 of the normalized subset aggregate with the relabeled one.  Neither is
 supplied here, and Proposition 5.12 remains open.
+
+### The subset normalization is a Definition-5.7(2c) relabeling
+
+Equation (5.37) compares the aggregate at an arbitrary admissible tail
+subset with the aggregate at the normalized subset of the same class, and
+the comparison map is the root-fixed extension of the selected tail-subset
+equivalence.  `Definition537SubsetRetainedMolecule.orderPreservingRelabeling`
+shows that on any molecule labelled inside the source subset this map is an
+order-preserving non-root relabeling in the exact sense of
+`Definition57OrderPreservingNonrootRelabeling`.
+
+The labelling situation of a placement is taken as an explicit hypothesis:
+labels are ambient one-based labels, retained by the source subset, and root
+lines carry root labels.  The ambient extension of the one-based permutation
+to the natural numbers is introduced with its agreement, root-fixing, and
+order statements, so the certificate is available at the bare subset-pair
+level that the regular and error integrated-subset aggregates use, not only
+for a strict retained class.
+
+This does not prove the aggregate identity.  The `subset_eq_normalized`
+field of `Definition537PhysicalRegularIntegratedSubsetCovarianceBoundary`
+compares two double series of integrals; besides this relabeling it needs
+equation (5.15) at the relevant Penrose realization, the placement and
+discarded-complement fiber correspondences, and the measure-preserving
+coordinate change.  None of those is supplied, and Proposition 5.12 remains
+open.
