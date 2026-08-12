@@ -1585,3 +1585,61 @@ and
 `83f06675661b5ad92c5a80a69165e55f12c6b999dcc343914f9ba39916622bf7`.
 The mapping scope, pages-48--49 order, remaining measurability/covariance
 seams, and open Proposition 5.12 are otherwise unchanged.
+
+### Pair-covariance and finite-branch source mapping
+
+| Paper location | Lean source | Exact mapped scope |
+|---|---|---|
+| Equations (5.26), (5.37), and the retained part of (5.38) | `Proposition512Equation538PhysicalActualErrorPairOperatorCovariance.lean` | Frozen at 457 lines/21,536 bytes, SHA-256 `40edee0a5239122bd30d60d2eb13a79d9c75707366e450dbd1510041d7d89bb0`, with two imports, four public declarations, and four private mechanics.  The carrier transport derives the genuine canonical-to-placement complement-fiber equivalence.  Coordinatewise conjugacy of strict pair operators is sufficient for retained normalization conjugacy after exact fiber reindexing, but that covariance remains a premise. |
+| Equations (5.25)--(5.26), one realized actual-error branch | `Proposition512Equation538PhysicalActualErrorFiniteBranchMeasurabilityProvenance.lean` | Frozen at 134 lines/6,309 bytes, SHA-256 `8bfc09d37700d6eca9a31b8d07e2f211dc4ba67934b40b3e6ff799fb63608418`, with one import, two public theorems, and no private declarations.  The realized branch is exactly the selected created operator under the paper-root forward-range equivalence.  Full-output measurability transports from one representative of that selected physical class; representative measurability is not proved. |
+| Equation (5.38), finite branches through the general and first-layer class-first endpoints | `Proposition512Equation538PhysicalActualErrorFiniteBranchMeasurableClassFirst.lean` | Frozen at 1,326 lines/65,141 bytes, SHA-256 `77046e5c4ae0e0a12779d74a402c38585a28da528642695a7b9e52e5d293cea3`, with three imports, four public theorems, and 13 private mechanics.  Finite actual and supported-majorant branch measurability gives joint source/majorant measurability; exact charts give the literal identity-canonical source `AEStronglyMeasurable`; `zeroBoundary` gives majorant product `L1`; and these feed the general or first-positive-layer class-first constructor.  Branch measurability, `zeroBoundary`, and `operatorConjugacy` remain explicit. |
+
+All three rows preserve the paper carriers, quantifier dependencies, and
+normalizations.  In particular, the first row records a sufficient residual,
+not a proof of pair covariance, and the third does not infer measurability
+from integrability or from a completed finite sum.
+
+The ignored lower-seam experiment
+`tmp/PhysicalActualErrorFiniteBranchMeasurabilityLowerSeam.lean` is 343
+lines/16,571 bytes, SHA-256
+`4b60bf7527547de52f0f7f782cf7d197950ca88438ee19e42b173852165ce283`.
+It maps no production declaration.  It isolates the missing measurable
+finite inverse branches, truncated indicator, allowed/noninteraction
+multiplier, and preceding density, together with the needed equivalence from
+the abstract majorant blocks to concrete flow-factor blocks.
+
+The locked PDF fixes the logical order.  Page 44 takes equation (5.25) to the
+one-to-one pair of equation (5.26).  Remark 5.13 explicitly states that the
+Penrose term need not be constant as the class representative varies.
+Pages 48--49 first establish equation (5.38), then apply Proposition 4.5(4)
+to the integrated `L1` expression, then use equation (1.11) toward equation
+(5.39).  Regular off-support and signed-Penrose analytic bridges,
+infinite-tail majorant control, and the outer source/majorant assembly and
+summations are not mapped by these rows.  Proposition 5.12 remains open.
+
+The exact frozen rows pass their owner-local strict trust-zero,
+warnings-as-errors, target, import-only public-surface, permitted-axiom,
+private-surface, forbidden-token, and whitespace gates.  This records source
+validation only and adds no integrated-project metric.
+
+### Exact 11-path staged-index mapping closure
+
+On the exact 11-path staged index, `scripts/verify.sh` passes gates 1 through
+10 with exit code 0.  The integrated mapping contains 9,223 build jobs, 567
+umbrella modules, 568 trust-audited files, a 567-module/1,081-internal-edge
+import DAG, 4,084 axiom-audited declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,237 blueprint
+declarations.  English passes on 15 files, and documentation links pass on
+15 files and 10 local links.  Gate 9 skips exactly because `Examples` is
+absent; gate 10 is clean.  These results supersede the pending source-only
+integrated-metrics note above.
+
+The mapped pair-operator-covariance reduction, finite-branch provenance, and
+finite-branch measurable class-first files retain their exact SHA-256 values
+`40edee0a5239122bd30d60d2eb13a79d9c75707366e450dbd1510041d7d89bb0`,
+`8bfc09d37700d6eca9a31b8d07e2f211dc4ba67934b40b3e6ff799fb63608418`,
+and
+`77046e5c4ae0e0a12779d74a402c38585a28da528642695a7b9e52e5d293cea3`.
+The mapping still exposes, rather than proves, actual and majorant branch
+measurability, pairwise operator covariance, and `zeroBoundary`.
+Proposition 5.12 remains open.

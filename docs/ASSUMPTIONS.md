@@ -2612,3 +2612,87 @@ and
 This formatting correction discharges no additional assumption: branch
 output measurability, literal-source joint measurability or transport, strict
 pair-operator covariance, and Proposition 5.12 remain open.
+
+### Refined covariance and finite-branch assumptions
+
+The next three authoritative source freezes refine, but do not silently
+discharge, the equation-(5.38) assumptions.  This is a source-local record;
+final integrated-project metrics are intentionally absent.
+
+`Proposition512Equation538PhysicalActualErrorPairOperatorCovariance.lean` is
+457 lines/21,536 bytes, SHA-256
+`40edee0a5239122bd30d60d2eb13a79d9c75707366e450dbd1510041d7d89bb0`,
+with two imports, four public declarations, and four private mechanics.  Its
+canonical-to-placement equivalence of genuine discarded-complement fibers
+is derived from the carrier API.  Given exact coordinate conjugacy for every
+strict pair operator, fiber-sum reindexing supplies retained-operator
+normalization conjugacy.  Pairwise operator covariance itself remains the
+single theorem-facing premise; neither the carrier equivalence nor an
+aggregate retained equality proves it.
+
+`Proposition512Equation538PhysicalActualErrorFiniteBranchMeasurabilityProvenance.lean`
+is 134 lines/6,309 bytes, SHA-256
+`8bfc09d37700d6eca9a31b8d07e2f211dc4ba67934b40b3e6ff799fb63608418`,
+with one import, two public theorems, and no private declarations.  It proves
+that each realized actual branch is exactly the selected reconstructed
+equation-(5.25) created operator under the equation-(5.26) range
+equivalence.  A single representative of the selected physical class may
+therefore provide branch measurability.  The measurability of that raw
+representative is still assumed, not derived.
+
+`Proposition512Equation538PhysicalActualErrorFiniteBranchMeasurableClassFirst.lean`
+is 1,326 lines/65,141 bytes, SHA-256
+`77046e5c4ae0e0a12779d74a402c38585a28da528642695a7b9e52e5d293cea3`,
+with three imports, four public theorems, and 13 private mechanics.  It
+combines finite actual-branch and majorant-branch `Measurable` hypotheses
+with the exact joint charts, transports the literal identity-canonical
+source to joint `AEStronglyMeasurable`, and uses `zeroBoundary` to obtain the
+literal majorant product `L1`.  The general and first-layer class-first
+constructors still quantify the branch families, `zeroBoundary`, and
+`operatorConjugacy`; the general constructor also retains dynamics
+equivariance.  No quantifier or normalization has been weakened.
+
+The ignored 343-line/16,571-byte
+`tmp/PhysicalActualErrorFiniteBranchMeasurabilityLowerSeam.lean`, SHA-256
+`4b60bf7527547de52f0f7f782cf7d197950ca88438ee19e42b173852165ce283`,
+is only an exploratory generic reduction.  Production still lacks
+measurable finite inverse branches, a measurable truncated indicator, a
+measurable allowed/noninteraction multiplier, and measurable preceding
+signed density.  The abstract majorant's discarded and unsigned blocks also
+need a literal concrete representation bridge.  The scratch is not evidence
+that any of these assumptions is discharged.
+
+The paper prevents a shortcut through class constancy: page 44 constructs
+the equation-(5.25)-to-(5.26) one-to-one pair, while Remark 5.13 says the
+Penrose term can vary within a class.  Pages 48--49 establish equation (5.38)
+before using Proposition 4.5(4) at integrated `L1`, and use equation (1.11)
+only afterward toward equation (5.39).  The regular off-support and signed-
+output analytic assumptions, infinite-tail majorant control, and outer
+assembly and summation assumptions remain.  Proposition 5.12 is open.
+
+Owner-local strict trust-zero, warnings-as-errors, target, import-only
+surface, permitted-axiom, private-surface, forbidden-token, and whitespace
+gates pass for all three production sources.  These gates validate the exact
+frozen statements; they do not discharge any premise listed above.
+
+### Exact 11-path staged-index assumption closure
+
+The exact 11-path staged index passes all ten `scripts/verify.sh` gates with
+exit code 0.  It records 9,223 build jobs, 567 umbrella modules, 568 trust-
+audited files, a 567-module/1,081-internal-edge import DAG, 4,084 audited
+declarations whose only axioms are `Classical.choice`, `Quot.sound`, and
+`propext`, and 6,237 blueprint declarations.  English passes on 15 files;
+documentation links pass on 15 files and 10 local links.  Gate 9 has the
+expected `Examples`-absent skip, and gate 10 is clean.  This supersedes the
+pending source-only integrated-metrics qualification above.
+
+The authoritative pair-covariance, branch-provenance, and finite-branch
+class-first freezes retain SHA-256
+`40edee0a5239122bd30d60d2eb13a79d9c75707366e450dbd1510041d7d89bb0`,
+`8bfc09d37700d6eca9a31b8d07e2f211dc4ba67934b40b3e6ff799fb63608418`,
+and
+`77046e5c4ae0e0a12779d74a402c38585a28da528642695a7b9e52e5d293cea3`,
+respectively.  Integrated validation introduces no new mathematical
+assumption and discharges none: actual and majorant branch measurability,
+pairwise operator covariance, and `zeroBoundary` remain explicit.
+Proposition 5.12 remains open.
