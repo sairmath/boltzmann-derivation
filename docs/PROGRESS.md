@@ -7117,3 +7117,43 @@ change is involved, because the source tail term depends on the tail
 configuration only through the appended output, which both subsets share.  The
 aggregate hypothesis `subset_eq_normalized` is untouched and Proposition 5.12
 remains open.
+
+## Subset normalization from pointwise covariance
+
+`Boltzmann/HardSphere/Definition537SubsetPointwiseCovariance.lean` completes
+the reduction of the equation-(5.37) subset covariance.
+
+The paper-root actual-error class-first boundary carried that covariance as an
+equality of complete integrated aggregates, a statement about a series of
+integrals over a placement fiber.  With the placement-fiber correspondence of
+the previous module, the aggregate equality follows from a single pointwise
+identity: at each placement and each tail configuration, the source tail term
+at the given subset equals the source tail term at the moved placement over
+the other subset.  `Definition537PhysicalActualErrorSubsetPointwiseCovariance`
+is that identity as a named interface,
+`definition537PhysicalActualErrorIntegratedSubsetSourceTerm_eq_of_pointwiseCovariance`
+performs the reduction by reindexing the series along the fiber equivalence
+and matching integrands, and
+`...SupportConditionalSubsetCovarianceBoundary.of_pointwiseCovariance` builds
+the boundary from the pointwise family.
+
+This is a change of shape, not a removal of a hypothesis.  The aggregate
+covariance is replaced by a pointwise covariance family of the same logical
+status, still a visible assumption; `subset_eq_normalized` is not proved and
+Proposition 5.12 is not made unconditional.  What is gained is that the
+residual assumption no longer mentions a series or an integral.
+
+The pointwise identity is the genuine Definition-5.7(2c) content read at one
+placement: the retained actual-error source operator takes the same value at a
+retained class and at its image under the equation-(5.37) normalization.  That
+normalization is the relabeling for which
+`Definition537SubsetRetainedMolecule.orderPreservingRelabeling` supplies a
+Definition-5.7(2c) certificate, but the link between the placement-fiber
+correspondence used here and that certificate is not formalized, and the
+identity itself is not proved.
+
+The earlier survey finding is confirmed by the completed proof: no
+measure-preserving coordinate change appears anywhere in the reduction,
+because the source tail term depends on the tail configuration only through
+the appended ambient output, which both subsets share.  The subsets differ
+only in which retained class indexes the operator.
