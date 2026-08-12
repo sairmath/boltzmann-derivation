@@ -2796,3 +2796,78 @@ order bridge.  The new upper endpoints avoid assuming `zeroBoundary` at each
 fixed `k`, but do not construct cross-`k` `majorant_nonroot_l1`, a zero-
 extended boundary, or an off-support majorant equality.  Proposition 5.12
 remains open.
+
+### Cross-tail L1 assumptions and normalization-order boundary
+
+The authoritative source
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorCrossTailMajorantL1.lean`
+is frozen at 538 lines/26,247 bytes, SHA-256
+`426107f0d9c2abfcf3aa463f2148fc956ed196ffc34f22b6ecc3961b114f5f62`,
+with one import, four public theorems, one private theorem, and one private
+`SigmaFinite` instance.  Strict trust-zero warnings-as-errors compilation,
+the 9,005-job target build, and the public axiom audit pass; only
+`Classical.choice`, `Quot.sound`, and `propext` occur.  This checkpoint adds
+no final integrated-project metrics.
+
+The generic theorem assumes a pointwise nonnegative `HasSum`, termwise
+`AEStronglyMeasurable`, and integrability of its target, and derives the
+exact `IntegralTsum` boundary: every term is integrable and the series of
+integrals of norms is summable.  The sector theorem instantiates this with
+the physical majorant; the paper-root theorem transfers it to the literal
+zero-extended majorant; the final constructor reconstructs the complete
+three-field `zeroBoundary`.  It does not eliminate the explicit joint
+`AEStronglyMeasurable` premise quantified over every exact molecule `M`,
+physical support, root configuration, and tail count `k`.  Identity-anchor-
+only measurability is insufficient without covariance from arbitrary
+representatives to those anchors.
+
+`tmp/SelectedRawUpperClassFirstScratch.lean` remains ignored and
+nonproduction at 557 lines/27,240 bytes, SHA-256
+`c65a7ad122e2e2211268fda97b0567e326ab17a094fabea3289d0b2ec5f5f08f`;
+its strict check passes.  It packages rather than proves measurable finite
+inverse branches, the truncated indicator, and the reconstructed `A_L(F)`
+multiplier.  It also leaves general-layer density measurability and the
+majorant branch explicit.
+
+`tmp/NormalizationOrderPreservingBridgeScratch.lean` remains ignored and
+nonproduction at 586 lines/28,222 bytes, SHA-256
+`ad8101d12062b778605f062c2568d987b670bfe837b451aea47a7357f1d4b0db`;
+its strict check passes and its printed endpoints use only the permitted
+axiom trio.  The exact missing hypothesis is Definition 5.7(2c)'s label-
+order condition for the arbitrary root-fixed isomorphism used by the
+identity equation-(5.37) normalization.  A source-dependent Remark-5.13
+orbit point gives a conservative order-preserving alternative, but Remark
+5.13 does not permit replacing it by the identity orbit point.  Created-
+class relabeling, the equation-(5.26) commuting square, and raw flow,
+indicator, and `A_L(F)` covariance are still independent missing data.
+
+The locked source locations are Definition 5.7(2c) on page 41, equations
+(5.25)--(5.26) on page 44, Remark 5.13 on page 48, and equation-(5.37)
+normalization on pages 48--49.  The downstream logical order is equation
+(5.38), Proposition 4.5(4) on the integrated `L1` expression, equation
+(1.11), and equation (5.39).  None of these assumptions or reductions
+closes Proposition 5.12.
+
+### Exact nine-path cross-tail integrated assumption closure
+
+The exact staged index consists of `Boltzmann.lean`,
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorCrossTailMajorantL1.lean`,
+`blueprint/lean_decls`, `docs/ASSUMPTIONS.md`, `docs/FABLE5_HANDOFF.md`,
+`docs/MOLECULE_SCOPE.md`, `docs/PAPER_TO_LEAN.md`, `docs/PROGRESS.md`, and
+`scripts/AxiomAudit.lean`.  On these exact nine paths,
+`scripts/verify.sh` passes gates 1 through 10 with exit code zero.  The
+integrated counts are 9,226 build jobs, 570 umbrella modules, 571 trust-
+audited files, a 570-module/1,084-internal-edge import DAG, 4,100 audited
+declarations depending only on `Classical.choice`, `Quot.sound`, and
+`propext`, and 6,253 blueprint declarations.  English passes on 15 files;
+documentation links pass on 15 files and 10 local links.  Gate 9 skips the
+absent `Examples` tree as expected, and gate 10 is clean.  This supersedes
+all pending and source-only metrics statements above.
+
+The authoritative cross-tail source SHA-256 remains
+`426107f0d9c2abfcf3aa463f2148fc956ed196ffc34f22b6ecc3961b114f5f62`.
+Verification creates no hypothesis: joint measurability for every `M`,
+`support`, `root`, and `k` remains explicit; identity anchors alone remain
+insufficient; the selected inverse/indicator/`A_L(F)`, general density and
+majorant, and strict covariance packages remain open; and both audit
+scratches remain nonproduction.  Proposition 5.12 remains open.

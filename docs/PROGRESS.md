@@ -6522,3 +6522,80 @@ normalization permutation.  The upper route removes `zeroBoundary` only from
 its fixed-`k` class-first endpoints: it constructs no cross-`k`
 `majorant_nonroot_l1`, no zero-extended boundary, and no new off-support
 identity.  Proposition 5.12 remains open.
+
+### Cross-tail majorant L1 production and order-audit checkpoint
+
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorCrossTailMajorantL1.lean`
+is the authoritative cross-tail production source at 538 lines/26,247 bytes,
+SHA-256
+`426107f0d9c2abfcf3aa463f2148fc956ed196ffc34f22b6ecc3961b114f5f62`.
+It has one import, four public theorems, one private theorem, and one private
+`SigmaFinite` instance.  Its strict trust-zero warnings-as-errors compile,
+9,005-job target build, and public axiom audit pass; the audit reports only
+`Classical.choice`, `Quot.sound`, and `propext`.  No new final integrated-
+project metric is recorded at this docs-only checkpoint.
+
+The source first proves the generic nonnegative reduction: a pointwise
+nonnegative `HasSum`, termwise `AEStronglyMeasurable`, and an integrable
+target imply `Definition538IntegralTsumBoundary`, including integrability of
+each term and summability of the integrals of the term norms.  It then
+specializes this result to the physical sector majorant, identifies the
+paper-root zero-extended majorant with that sector majorant on realized
+support, derives the zero-extended cross-tail boundary, and supplies the
+complete `zeroBoundary` constructor.  The last constructor deliberately
+retains joint `AEStronglyMeasurable` for every exact `M`, physical `support`,
+`root`, and tail count `k`; measurability known only at identity-normalized
+anchors cannot fill this family without a majorant/operator covariance
+theorem.
+
+The ignored `tmp/SelectedRawUpperClassFirstScratch.lean` is frozen at 557
+lines/27,240 bytes, SHA-256
+`c65a7ad122e2e2211268fda97b0567e326ab17a094fabea3289d0b2ec5f5f08f`,
+and passes the strict trust-zero warnings-as-errors check.  It is not a
+production candidate: finite inverse-branch measurability, the truncated
+indicator, and the reconstructed `A_L(F)` multiplier remain geometric or
+mechanical inputs, while general-layer density measurability and majorant-
+branch measurability remain analytic inputs.
+
+The ignored `tmp/NormalizationOrderPreservingBridgeScratch.lean` is frozen
+at 586 lines/28,222 bytes, SHA-256
+`ad8101d12062b778605f062c2568d987b670bfe837b451aea47a7357f1d4b0db`,
+and also passes the strict trust-zero warnings-as-errors check with only the
+permitted axiom trio.  Definition 5.7(2c) requires component-wise physical-
+label order preservation, but the identity-orbit equation-(5.37) transport
+contains only an arbitrary root-fixed isomorphism and no such certificate.
+The scratch constructs a conservative source-dependent point in the full
+Remark-5.13 nonroot orbit for which order preservation is provable.  It
+cannot flatten that point to the identity orbit, and it still constructs no
+created-class relabeling, equation-(5.26) naturality square, or raw flow,
+indicator, and `A_L(F)` covariance.  It therefore remains nonproduction.
+
+The locked-paper audit uses Definition 5.7(2c) on page 41, equations
+(5.25)--(5.26) on page 44, Remark 5.13 on page 48, and the equation-(5.37)
+normalization discussion on pages 48--49.  The proof order remains equation
+(5.38), Proposition 4.5(4) applied to the integrated `L1` quantity, equation
+(1.11), and then equation (5.39).  Proposition 5.12 remains open.
+
+### Exact nine-path cross-tail integrated closure
+
+The exact staged index consists of `Boltzmann.lean`,
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorCrossTailMajorantL1.lean`,
+`blueprint/lean_decls`, `docs/ASSUMPTIONS.md`, `docs/FABLE5_HANDOFF.md`,
+`docs/MOLECULE_SCOPE.md`, `docs/PAPER_TO_LEAN.md`, `docs/PROGRESS.md`, and
+`scripts/AxiomAudit.lean`.  On exactly these nine paths,
+`scripts/verify.sh` passes all ten gates with exit code zero: 9,226 build
+jobs, 570 umbrella modules, 571 trust-audited files, a 570-module/1,084-
+internal-edge import DAG, 4,100 axiom-audited declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,253 blueprint
+declarations.  English passes on 15 files; documentation links pass on 15
+files and 10 local links.  Gate 9 records the expected skip because the
+`Examples` tree is absent, and gate 10 is clean.  These integrated results
+supersede every pending or source-only metrics qualification above.
+
+The authoritative cross-tail source remains byte-for-byte frozen at SHA-256
+`426107f0d9c2abfcf3aa463f2148fc956ed196ffc34f22b6ecc3961b114f5f62`.
+Integration changes none of the theorem-facing caveats: the joint
+measurability family over all `M`, `support`, `root`, and `k` remains
+explicit and identity-anchor data alone does not fill it; the selected-raw
+and pair-covariance inputs recorded above remain open; and neither ignored
+scratch is promoted.  Proposition 5.12 remains open.

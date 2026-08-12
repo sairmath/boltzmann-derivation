@@ -4081,3 +4081,77 @@ property required by Definition 5.7(2c).  The upper construction removes
 `zeroBoundary` only from fixed-`k` endpoints and supplies no cross-`k`
 `majorant_nonroot_l1`, zero extension, or off-support majorant identity.
 Proposition 5.12 remains open.
+
+### Cross-tail molecular carrier and normalization-orbit scope
+
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorCrossTailMajorantL1.lean`
+is authoritative at 538 lines/26,247 bytes, SHA-256
+`426107f0d9c2abfcf3aa463f2148fc956ed196ffc34f22b6ecc3961b114f5f62`,
+with one import, four public theorems, one private theorem, and one private
+`SigmaFinite` instance.  It passes strict trust-zero warnings-as-errors,
+its 9,005-job target build, and the permitted-axiom audit using only
+`Classical.choice`, `Quot.sound`, and `propext`.  This source checkpoint does
+not claim final integrated-project metrics.
+
+The molecular route keeps the exact representative and its nonroot volume.
+A generic nonnegative `HasSum` and integrable target yield the termwise
+integrability and summed integrals of norms required by
+`Definition538IntegralTsumBoundary`.  The next layers preserve the physical
+sector molecule, identify the realized paper-root zero extension with that
+sector majorant, prove the zero-extended cross-tail result, and reconstruct
+the complete `zeroBoundary`.  The last step still requires joint
+`AEStronglyMeasurable` for every molecule `M`, physical `support`, root
+configuration, and `k`.  The currently available identity-canonical anchors
+do not transport this property across all representatives.
+
+The ignored selected carrier composition
+`tmp/SelectedRawUpperClassFirstScratch.lean` is frozen at 557 lines/27,240
+bytes, SHA-256
+`c65a7ad122e2e2211268fda97b0567e326ab17a094fabea3289d0b2ec5f5f08f`,
+and passes strict compilation.  It remains nonproduction because the finite
+inverse carrier, truncated indicator, reconstructed `A_L(F)`, general
+density, and majorant branch are still premises.
+
+The ignored order-carrier audit
+`tmp/NormalizationOrderPreservingBridgeScratch.lean` is frozen at 586
+lines/28,222 bytes, SHA-256
+`ad8101d12062b778605f062c2568d987b670bfe837b451aea47a7357f1d4b0db`,
+and passes strict compilation with only the permitted axiom trio.
+Definition 5.7(2c), locked on page 41, asks for order preservation within
+each component, not merely equal cardinality or fixed root labels.  The
+equation-(5.37) identity-orbit normalization on pages 48--49 uses an
+arbitrary root-fixed isomorphism, so that molecular condition is absent.
+The scratch instead reaches a source-dependent point of the complete
+Remark-5.13 orbit and proves the order condition there.  Remark 5.13 on page
+48 forbids silently flattening that orbit point to identity.  The page-44
+created-class bridge, equation-(5.26) naturality, and raw flow,
+indicator, and `A_L(F)` covariance remain missing, hence the result is not
+promoted.
+
+The locked downstream sequence remains equation (5.38), Proposition 4.5(4)
+on integrated `L1`, equation (1.11), and equation (5.39).  Proposition 5.12
+remains open.
+
+### Exact nine-path cross-tail integrated molecular closure
+
+The exact staged index consists of `Boltzmann.lean`,
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorCrossTailMajorantL1.lean`,
+`blueprint/lean_decls`, `docs/ASSUMPTIONS.md`, `docs/FABLE5_HANDOFF.md`,
+`docs/MOLECULE_SCOPE.md`, `docs/PAPER_TO_LEAN.md`, `docs/PROGRESS.md`, and
+`scripts/AxiomAudit.lean`.  `scripts/verify.sh` passes all ten gates on
+exactly this nine-path index with exit code zero.  The integrated molecular
+counts are 9,226 build jobs, 570 umbrella modules, 571 trust-audited files,
+a 570-module/1,084-internal-edge import DAG, 4,100 declarations audited with
+only `Classical.choice`, `Quot.sound`, and `propext`, and 6,253 blueprint
+declarations.  English passes on 15 files; documentation links pass on 15
+files and 10 local links.  Gate 9 records the expected skip for the absent
+`Examples` tree, and gate 10 is clean.  This closure supersedes every
+pending or source-only molecular metric above.
+
+The authoritative cross-tail molecular source remains unchanged at SHA-256
+`426107f0d9c2abfcf3aa463f2148fc956ed196ffc34f22b6ecc3961b114f5f62`.
+No carrier premise is erased by integration: joint measurability remains
+quantified over all `M`, `support`, `root`, and `k`; identity anchors alone
+cannot transport it; selected-raw and covariance carriers remain missing;
+and both ignored scratches remain outside production.  The established
+scope and locked paper order are unchanged.  Proposition 5.12 remains open.

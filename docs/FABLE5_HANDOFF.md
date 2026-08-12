@@ -4004,3 +4004,77 @@ skipped the absent examples file and gate 10 was clean.  This supersedes all
 pending metrics in this checkpoint while preserving the documented branch-
 measurability, pair-covariance, cross-`k` zero-boundary, and Proposition 5.12
 frontiers.
+
+### Handoff after cross-tail L1 production and the order audit
+
+Resume with
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorCrossTailMajorantL1.lean`
+as the authoritative source: 538 lines/26,247 bytes, SHA-256
+`426107f0d9c2abfcf3aa463f2148fc956ed196ffc34f22b6ecc3961b114f5f62`,
+one import, four public theorems, one private theorem, and one private
+`SigmaFinite` instance.  Its strict trust-zero warnings-as-errors check,
+9,005-job target build, and public axiom audit pass with only
+`Classical.choice`, `Quot.sound`, and `propext`.  Do not add final integrated-
+project metrics at this checkpoint.
+
+Use the production chain in its proved direction.  The generic theorem
+turns a nonnegative pointwise `HasSum`, termwise
+`AEStronglyMeasurable`, and an integrable target into term integrability and
+summability of the integrals of norms.  The sector theorem applies this to
+the physical majorant.  The realized-support equality transfers it to the
+paper-root zero extension, the next theorem supplies the zero-extended
+cross-tail boundary, and the final theorem constructs the complete
+`zeroBoundary`.  To invoke that final theorem, construct joint
+`AEStronglyMeasurable` for every exact `M`, `support`, `root`, and `k`.
+Identity-normalized anchor data alone does not discharge this global family.
+
+Keep `tmp/SelectedRawUpperClassFirstScratch.lean` ignored.  It is frozen at
+557 lines/27,240 bytes, SHA-256
+`c65a7ad122e2e2211268fda97b0567e326ab17a094fabea3289d0b2ec5f5f08f`,
+and its strict check passes, but it is not production.  Next selected-raw
+work must construct the finite inverse branches, truncated indicator, and
+reconstructed `A_L(F)` multiplier.  General-layer density measurability and
+majorant-branch measurability also remain explicit.
+
+Keep `tmp/NormalizationOrderPreservingBridgeScratch.lean` ignored.  It is
+frozen at 586 lines/28,222 bytes, SHA-256
+`ad8101d12062b778605f062c2568d987b670bfe837b451aea47a7357f1d4b0db`,
+and its strict check passes with only the permitted axiom trio.  Definition
+5.7(2c) on locked page 41 requires within-component label order.  The
+identity-orbit equation-(5.37) normalization on pages 48--49 supplies only
+an arbitrary root-fixed isomorphism.  The scratch proves a conservative
+order-preserving transport to a source-dependent point of the full Remark-
+5.13 orbit, but Remark 5.13 on page 48 prevents replacing that point by the
+identity orbit.  Do not promote the audit-only identity-order condition or
+the orbit-valued theorem yet: neither supplies the created-class relabeling,
+the page-44 equation-(5.26) square, or raw flow/indicator/`A_L(F)`
+covariance.
+
+Follow the locked proof order exactly: equation (5.38), Proposition 4.5(4)
+on the integrated `L1` quantity, equation (1.11), then equation (5.39).
+Proposition 5.12 remains open.
+
+### Exact nine-path cross-tail integrated handoff closure
+
+The exact staged index consists of `Boltzmann.lean`,
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorCrossTailMajorantL1.lean`,
+`blueprint/lean_decls`, `docs/ASSUMPTIONS.md`, `docs/FABLE5_HANDOFF.md`,
+`docs/MOLECULE_SCOPE.md`, `docs/PAPER_TO_LEAN.md`, `docs/PROGRESS.md`, and
+`scripts/AxiomAudit.lean`.  On this exact nine-path index,
+`scripts/verify.sh` passes all ten gates with exit code zero: 9,226 build
+jobs, 570 umbrella modules, 571 trust-audited files, a 570-module/1,084-
+internal-edge import DAG, 4,100 axiom-audited declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,253 blueprint
+declarations.  English passes on 15 files; documentation links pass on 15
+files and 10 local links.  Gate 9 skips because `Examples` is absent, as
+expected, and gate 10 is clean.  These results supersede every pending or
+source-only handoff metric above.
+
+The authoritative production source remains unchanged at SHA-256
+`426107f0d9c2abfcf3aa463f2148fc956ed196ffc34f22b6ecc3961b114f5f62`.
+Resume from the same theorem-facing frontier: construct the all-`M`, all-
+`support`, all-`root`, all-`k` joint-measurability family rather than relying
+on identity anchors; discharge the selected inverse, indicator, `A_L(F)`,
+general-density, and majorant inputs; and separately build the strict
+created-class/equation-(5.26)/raw-covariance package.  Keep both scratches
+nonproduction.  Proposition 5.12 remains open.

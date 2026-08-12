@@ -1709,3 +1709,80 @@ support or zero-extension theorem.  The locked order remains equation (5.38),
 Proposition 4.5(4) on integrated `L1`, equation (1.11), then equation (5.39),
 and Remark 5.13 still rules out class-constancy.  Proposition 5.12 remains
 open.
+
+### Cross-tail equation-(5.38) and Definition-5.7 order mapping
+
+The authoritative production mapping is
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorCrossTailMajorantL1.lean`,
+frozen at 538 lines/26,247 bytes, SHA-256
+`426107f0d9c2abfcf3aa463f2148fc956ed196ffc34f22b6ecc3961b114f5f62`.
+It contains one import, four public theorems, one private theorem, and one
+private `SigmaFinite` instance.  Strict trust-zero warnings-as-errors
+compilation, the 9,005-job target build, and the public axiom probe pass with
+only `Classical.choice`, `Quot.sound`, and `propext`.  No final integrated-
+project counts are asserted here.
+
+The first public theorem is the carrier-independent nonnegative Tonelli
+step: pointwise `HasSum`, nonnegativity, termwise
+`AEStronglyMeasurable`, and target integrability yield term integrability
+and summability of `k` mapped to the integral of the term norm.  The second
+theorem maps this to the equation-(5.32) physical sector majorant.  The
+private equality identifies the literal paper-root zero extension with the
+sector majorant on realized support.  The third public theorem gives the
+paper-root zero-extended cross-tail result, and the fourth constructs the
+complete zero-extended normalized-tail boundary.  The paper-facing
+constructor continues to quantify joint `AEStronglyMeasurable` over all
+`M`, `support`, `root`, and `k`; identity-normalized anchors alone do not
+provide that map.
+
+The selected-raw upper composition remains only in
+`tmp/SelectedRawUpperClassFirstScratch.lean`, frozen at 557 lines/27,240
+bytes, SHA-256
+`c65a7ad122e2e2211268fda97b0567e326ab17a094fabea3289d0b2ec5f5f08f`,
+with a passing strict check.  It is not mapped into production because the
+finite inverse branches, truncated indicator, reconstructed `A_L(F)`,
+general-layer density, and majorant-branch measurability remain unproved.
+
+The Definition-5.7 order audit remains in ignored
+`tmp/NormalizationOrderPreservingBridgeScratch.lean`, frozen at 586
+lines/28,222 bytes, SHA-256
+`ad8101d12062b778605f062c2568d987b670bfe837b451aea47a7357f1d4b0db`,
+with a passing strict check and only the permitted axiom trio.  Page 41's
+Definition 5.7(2c) requires within-component order preservation.  Pages
+48--49's identity-orbit equation-(5.37) normalization stores no certificate
+for its arbitrarily selected root-fixed isomorphism.  A source-dependent
+full Remark-5.13 orbit point is an exact order-preserving replacement, but
+page 48 explicitly prevents collapsing orbit-dependent terms to the
+identity point.  The scratch supplies neither created-class relabeling nor
+the page-44 equation-(5.26) square nor raw flow/indicator/`A_L(F)`
+covariance, so it is not a production row.
+
+The locked mapping order is equation (5.38), Proposition 4.5(4) on the
+integrated `L1` quantity, equation (1.11), and equation (5.39).  This order
+must not be replaced by pointwise or signed-series reasoning.  Proposition
+5.12 remains open.
+
+### Exact nine-path cross-tail integrated mapping closure
+
+The exact staged index consists of `Boltzmann.lean`,
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorCrossTailMajorantL1.lean`,
+`blueprint/lean_decls`, `docs/ASSUMPTIONS.md`, `docs/FABLE5_HANDOFF.md`,
+`docs/MOLECULE_SCOPE.md`, `docs/PAPER_TO_LEAN.md`, `docs/PROGRESS.md`, and
+`scripts/AxiomAudit.lean`.  On precisely these nine paths,
+`scripts/verify.sh` passes all ten gates with exit code zero: 9,226 build
+jobs, 570 umbrella modules, 571 trust-audited files, a 570-module/1,084-
+internal-edge import DAG, 4,100 axiom-audited declarations restricted to
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,253 blueprint
+declarations.  English passes on 15 files, and documentation links pass on
+15 files and 10 local links.  Gate 9 has the expected `Examples`-absent
+skip; gate 10 is clean.  These counts supersede all pending or source-only
+mapping metrics above.
+
+The authoritative mapped source remains unchanged at SHA-256
+`426107f0d9c2abfcf3aa463f2148fc956ed196ffc34f22b6ecc3961b114f5f62`.
+The map still exposes the all-`M`/`support`/`root`/`k` joint-measurability
+premise, which identity anchors do not supply, together with the selected-
+raw geometric inputs and the created-class, equation-(5.26), and raw
+covariance package.  The orbit-valued order audit remains nonproduction.
+The locked proof order and all caveats above are unchanged, and Proposition
+5.12 remains open.
