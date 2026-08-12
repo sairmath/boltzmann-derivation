@@ -6865,3 +6865,70 @@ operator whose only companion is a termwise `O1` bound, so the residual
 premise cannot be pushed below per-fiber measurability.  The signed
 actual-term family is still per-root, no measurability is constructed, and
 Proposition 5.12 remains open.
+
+## Reduce the majorant measurability input to one condition per discarded branch
+
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorMajorantBranchMeasurability.lean`
+closes the gap between the two ends of the paper-root measurability chain.
+
+`definition536Equation517PhysicalActualErrorPaperRootSectorMajorant_measurable_of_finiteBranches`
+proves full-output measurability of the sector majorant from measurability of
+each discarded branch.  The proof runs the identification in the direction the
+adapter already had: the sector majorant is the zero-extended supported
+majorant through the separately supplied equation-(5.6) full-flow bridge, the
+zero extension is discharged on realized support, and the supported majorant
+is the finite enumerated sum of
+`definition538PhysicalActualErrorPaperRootSupportedMajorant_full_measurable_of_finiteBranches`.
+The identification lemma
+`Definition538Equation517PhysicalActualErrorPaperRootZeroExtendedNormalizedTailBoundary.zeroExtendedMajorant_eq_sectorPhysicalMajorant`
+was private to the zero-extended post-L1 adapter and is now public so that
+both routes can use it; its statement and proof are unchanged.
+
+`...TonelliAssemblyBoundary.of_upperIntegrable_branchMeasurable` is the
+resulting constructor.  Unlike the previous step this one is not a change of
+logical strength in either direction: the enumeration is a genuine
+`Definition55FiniteEnumeration`, so the branch family and the full-output
+family carry the same information.  What changes is granularity.  The branch
+form is stated at exactly the level at which the operators are supplied, so
+the hypothesis is now expressed in the vocabulary of the source data rather
+than in the vocabulary of the assembled majorant.
+
+The honest limit is the one already recorded, now reached.  A branch is
+`unsignedBlock.comp` applied to a value of the `discardedBlock` field of
+`Definition510Equation517PhysicalPaperRootErrorMajorantBoundary`, a bare
+`Definition57LinearOperator` whose only companion is the termwise
+`Definition16OperatorO1` bound.  With no measurable structure on the
+Definition-5.3 truncated molecule events and no measurability field on any
+Definition-5.7 operator, branch measurability cannot be derived and stays an
+explicit named hypothesis.  The signed actual-term family is unchanged,
+no measurability is constructed, and Proposition 5.12 remains open.
+
+## Correction: the concrete equation-(5.39) source assembly is already constructible
+
+An earlier working note in this session recorded that
+`Definition539PhysicalConcreteSourceOrbitAssemblyBoundary` had no constructor
+anywhere in the tree.  That is false, and nothing in the committed
+documentation ever claimed it; the note was never landed and is corrected here
+so that the next reader does not repeat the search.
+
+Two constructors already exist.
+`Definition539PhysicalConcreteSourceOrbitAssemblyBoundary.of_finiteClasses`
+(`Proposition512Equation539PhysicalConcreteSourceOrbitFiniteSummabilityProvenance.lean`)
+builds the assembly at one paper root from a single integrated
+normalized-tail reindexing boundary, the regular fixed-class source-orbit
+bridges, and the actual source-tail marginal bridges, discharging both
+flattened-orbit summability fields from finite Definition-5.11 quotients.
+`definition539PhysicalConcreteSourceOrbitAssemblyFamily_of_sourceCoherentReindexing_finiteClasses`
+(`Proposition512Equation539PhysicalConcreteSourceOrbitAssemblyFamily.lean`)
+lifts that to every paper root and additionally derives the actual bridges
+from the same rootwise reindexing boundary through the source-coherent Fubini
+chain.
+
+A draft module adding `of_bridges` and `of_sharedReindexing` was written and
+compiled during this cycle and then discarded, because `of_finiteClasses`
+already takes exactly one shared reindexing boundary and asks strictly less.
+The remaining open inputs of the assembly are therefore not the assembly
+itself but its arguments: the rootwise integrated normalized-tail reindexing
+family, and the regular fixed-class source-orbit bridges with their Penrose
+blocks, strict factorizations, placement bridges, post-`L1` covariance, and
+integral--series interchange data.

@@ -59,8 +59,13 @@ variable {d s : ℕ} {parameters : Definition48Parameters}
 
 /-- On explicitly realized support, the zero-extended supported majorant and
 the legacy sector's full-flow majorant agree exactly when the separately
-supplied equation-(5.6) bridge is present. -/
-private theorem zeroExtendedMajorant_eq_sectorPhysicalMajorant
+supplied equation-(5.6) bridge is present.
+
+The statement mentions no zero-extended normalized-tail boundary; it lives in
+this namespace only because it shares that section's variable block.  It is
+public because the measurability route also needs to pass between the two
+majorant presentations. -/
+theorem zeroExtendedMajorant_eq_sectorPhysicalMajorant
     (realizedSupport :
       Definition538Equation517PhysicalActualErrorPaperRootRealizedSupportFamily
         sources)
