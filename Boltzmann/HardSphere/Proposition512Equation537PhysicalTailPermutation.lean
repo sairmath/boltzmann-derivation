@@ -145,15 +145,46 @@ theorem definition537_Icc_union_normalizedTailPhysicalImage_eq_Icc
   simp only [Finset.mem_union, Finset.mem_Icc]
   omega
 
-/-- A selected equivalence between two tail subsets of the same prescribed
-cardinality.  Its choice is noncanonical, but all later mapping statements
-are independent of how this equivalence was selected. -/
+/-- The canonical order isomorphism between two tail subsets of the same
+prescribed cardinality: the composite of their two increasing enumerations.
+
+Among all bijections between the two subsets this one is uniquely
+determined, and it is the only one that preserves the order of the tail
+coordinates.  Definition 5.7(2c) on locked page 41 transports the Penrose
+operator only along relabelings that preserve the order of particle labels
+within each component, which footnote 8 on the same page states as: if two
+particles lie in the same component and one has the larger label before
+relabeling, the same holds after relabeling.  An arbitrary
+cardinality-derived bijection does not satisfy that condition, so the
+increasing enumeration is the choice the paper argument actually uses when
+it normalizes `p(M)` to `[|M|_p]` on locked page 49. -/
+def definition537TailSubsetOrderIso
+    {n q : ℕ} (first second : Definition537FixedCardTailSubset n q) :
+    first.1 ≃o second.1 :=
+  (first.1.orderIsoOfFin
+      (definition537FixedCardTailSubset_card first)).symm.trans
+    (second.1.orderIsoOfFin (definition537FixedCardTailSubset_card second))
+
+/-- The selected equivalence between two tail subsets of the same
+prescribed cardinality.  It is the canonical increasing bijection, so it is
+order preserving; every mapping statement below is nevertheless proved from
+the subset equivalence alone and does not use that choice. -/
 def definition537TailSubsetEquiv
     {n q : ℕ} (first second : Definition537FixedCardTailSubset n q) :
     first.1 ≃ second.1 :=
-  Finset.equivOfCardEq
-    ((definition537FixedCardTailSubset_card first).trans
-      (definition537FixedCardTailSubset_card second).symm)
+  (definition537TailSubsetOrderIso first second).toEquiv
+
+/-- The selected subset equivalence is strictly increasing on the tail
+coordinates.  This is the exact order condition required by footnote 8 to
+Definition 5.7(2c) on locked page 41. -/
+theorem definition537TailSubsetEquiv_lt_iff
+    {n q : ℕ} (first second : Definition537FixedCardTailSubset n q)
+    (source target : first.1) :
+    ((definition537TailSubsetEquiv first second source : Fin n) <
+        (definition537TailSubsetEquiv first second target : Fin n)) ↔
+      (source : Fin n) < (target : Fin n) := by
+  rw [definition537TailSubsetEquiv]
+  exact (definition537TailSubsetOrderIso first second).lt_iff_lt
 
 /-- Extend the selected subset equivalence to a permutation of the complete
 tail carrier `Fin n`. -/
@@ -187,6 +218,24 @@ theorem definition537TailSubsetPermutation_map_eq
   · rw [Finset.card_map]
     exact ((definition537FixedCardTailSubset_card second).trans
       (definition537FixedCardTailSubset_card first).symm).le
+
+/-- The selected tail permutation is strictly increasing on the first
+subset.  This is footnote 8 to Definition 5.7(2c), locked page 41, read at
+the level of zero-based tail coordinates. -/
+theorem definition537TailSubsetPermutation_lt_iff_of_mem
+    {n q : ℕ} (first second : Definition537FixedCardTailSubset n q)
+    {source target : Fin n} (source_mem : source ∈ first.1)
+    (target_mem : target ∈ first.1) :
+    (definition537TailSubsetPermutation first second source <
+        definition537TailSubsetPermutation first second target) ↔
+      source < target := by
+  rw [definition537TailSubsetPermutation,
+    Equiv.extendSubtype_apply_of_mem
+      (definition537TailSubsetEquiv first second) source source_mem,
+    Equiv.extendSubtype_apply_of_mem
+      (definition537TailSubsetEquiv first second) target target_mem]
+  exact definition537TailSubsetEquiv_lt_iff first second
+    ⟨source, source_mem⟩ ⟨target, target_mem⟩
 
 /-! ## Extension across the root and tail blocks -/
 
@@ -351,6 +400,99 @@ theorem definition537OneBasedRootFixedTailSubsetPermutation_tail
           (definition537TailSubsetPermutation first second index))
   rw [definition537OneBasedRootFixedTailSubsetPermutation_apply_symm,
     definition537RootFixedTailSubsetPermutation_natAdd]
+
+/-- The literal one-based value of a root label. -/
+@[simp]
+theorem definition537OneBasedRootLabel_value {s n : ℕ} (root : Fin s) :
+    ((definition46ParticleLabelEquivFin (s + n)).symm
+      (Fin.castAdd n root)).1 = root.1 + 1 := rfl
+
+/-- A one-based particle label is retained by the equation-(5.37)
+normalization when it is a root label or the label of a tail coordinate of
+the first subset.  These are exactly the labels of `p(M)` in the paper
+normalization on locked page 49. -/
+def Definition537OneBasedRetainedLabel
+    (s : ℕ) {n q : ℕ} (first : Definition537FixedCardTailSubset n q)
+    (label : Definition46ParticleLabel (s + n)) : Prop :=
+  (∃ root : Fin s, label =
+      (definition46ParticleLabelEquivFin (s + n)).symm
+        (Fin.castAdd n root)) ∨
+    (∃ index : Fin n, index ∈ first.1 ∧
+      label = definition537OneBasedTailEmbedding s n index)
+
+/-- Footnote 8 to Definition 5.7(2c), locked page 41, for the exact
+equation-(5.37) normalization: on the retained one-based particle labels
+the normalization preserves the strict order of labels.
+
+Footnote 8 requires this only for two particles lying in the same
+component, so the statement proved here is strictly stronger: order is
+preserved between any two retained labels, hence in particular within every
+component of the molecule.  Both blocks and the mixed root/tail case are
+covered; the tail case holds because the selected subset equivalence is the
+increasing enumeration. -/
+theorem definition537OneBasedRootFixedTailSubsetPermutation_lt_iff_of_retained
+    (s : ℕ) {n q : ℕ}
+    (first second : Definition537FixedCardTailSubset n q)
+    {source target : Definition46ParticleLabel (s + n)}
+    (source_retained : Definition537OneBasedRetainedLabel s first source)
+    (target_retained : Definition537OneBasedRetainedLabel s first target) :
+    ((definition537OneBasedRootFixedTailSubsetPermutation
+          s first second source).1 <
+        (definition537OneBasedRootFixedTailSubsetPermutation
+          s first second target).1) ↔
+      source.1 < target.1 := by
+  rcases source_retained with ⟨sourceRoot, rfl⟩ | ⟨sourceTail, source_mem, rfl⟩ <;>
+    rcases target_retained with ⟨targetRoot, rfl⟩ | ⟨targetTail, target_mem, rfl⟩
+  · rw [definition537OneBasedRootFixedTailSubsetPermutation_root,
+      definition537OneBasedRootFixedTailSubsetPermutation_root]
+  · rw [definition537OneBasedRootFixedTailSubsetPermutation_root,
+      definition537OneBasedRootFixedTailSubsetPermutation_tail,
+      definition537OneBasedRootLabel_value,
+      definition537OneBasedTailEmbedding_value,
+      definition537OneBasedTailEmbedding_value]
+    have root_lt : sourceRoot.1 < s := sourceRoot.2
+    constructor
+    · intro _
+      omega
+    · intro _
+      omega
+  · rw [definition537OneBasedRootFixedTailSubsetPermutation_tail,
+      definition537OneBasedRootFixedTailSubsetPermutation_root,
+      definition537OneBasedRootLabel_value,
+      definition537OneBasedTailEmbedding_value,
+      definition537OneBasedTailEmbedding_value]
+    have root_lt : targetRoot.1 < s := targetRoot.2
+    constructor
+    · intro absurd_lt
+      omega
+    · intro absurd_lt
+      omega
+  · rw [definition537OneBasedRootFixedTailSubsetPermutation_tail,
+      definition537OneBasedRootFixedTailSubsetPermutation_tail,
+      definition537OneBasedTailEmbedding_value,
+      definition537OneBasedTailEmbedding_value,
+      definition537OneBasedTailEmbedding_value,
+      definition537OneBasedTailEmbedding_value]
+    have tail_iff :=
+      definition537TailSubsetPermutation_lt_iff_of_mem first second
+        source_mem target_mem
+    rw [Fin.lt_def] at tail_iff
+    constructor
+    · intro value_lt
+      have base_lt :
+          (definition537TailSubsetPermutation first second sourceTail).1 <
+            (definition537TailSubsetPermutation first second targetTail).1 := by
+        omega
+      have index_lt : sourceTail < targetTail := tail_iff.mp base_lt
+      rw [Fin.lt_def] at index_lt
+      omega
+    · intro value_lt
+      have index_lt : sourceTail < targetTail := by
+        rw [Fin.lt_def]
+        omega
+      have base_lt :=
+        tail_iff.mpr index_lt
+      omega
 
 /-- The exact one-based finite label set represented by a zero-based tail
 subset. -/

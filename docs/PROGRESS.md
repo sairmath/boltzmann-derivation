@@ -6616,3 +6616,36 @@ The handoff retains the locked proof order: equation (5.38), Proposition
 (5.39).  It also retains Remark 5.13's nonconstancy warning and Definition
 5.7(2c)'s within-component order condition.  Proposition 5.12 and Theorem 1
 remain open.
+
+### Canonical order-preserving equation-(5.37) tail normalization
+
+The selected equivalence between two fixed-cardinality tail subsets in
+equation (5.37) is now the canonical increasing enumeration rather than an
+arbitrary cardinality-derived bijection.  `definition537TailSubsetOrderIso`
+composes the two `Finset.orderIsoOfFin` enumerations, and
+`definition537TailSubsetEquiv` is its underlying equivalence, so every
+previously proved mapping statement is unchanged; only the selection is
+pinned.  This is a strict improvement, not a weakening: the former
+`Finset.equivOfCardEq` choice was explicitly noncanonical and could not
+satisfy any order condition.
+
+Three order statements are new and were not provable before.
+`definition537TailSubsetEquiv_lt_iff` gives strict monotonicity of the
+subset equivalence, `definition537TailSubsetPermutation_lt_iff_of_mem`
+transports it to the extended tail permutation on the first subset, and
+`definition537OneBasedRootFixedTailSubsetPermutation_lt_iff_of_retained`
+states it on the paper's literal one-based particle labels for the retained
+labels named by `Definition537OneBasedRetainedLabel`, covering the root
+block, the tail block, and the mixed case.
+
+This is exactly the condition in footnote 8 to Definition 5.7(2c) on locked
+page 41, and in fact strictly stronger: footnote 8 constrains only two
+particles lying in the same component, whereas the normalization is proved
+to preserve order between any two retained labels.  It is the arithmetic
+fact behind the restriction of `p(M)` to `[|M|_p]` on locked page 49.
+
+What this does not do is close seam C.  Definition 5.7(2c) also needs the
+exact equation-(5.26) covariance of the raw equation-(5.25) created
+operator, and `Definition538PhysicalActualErrorPairOperatorCovarianceBoundary`
+is unchanged.  No scratch declaration is promoted and Proposition 5.12
+remains open.
