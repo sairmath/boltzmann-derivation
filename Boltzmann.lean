@@ -29,6 +29,7 @@ import Boltzmann.HardSphere.CollisionMeasure
 import Boltzmann.HardSphere.CollisionQuotient
 import Boltzmann.HardSphere.Contact
 import Boltzmann.HardSphere.Definition57OrderPreservingLabelPostcomposition
+import Boltzmann.HardSphere.Definition57PostcomposeLabelsCarrierInvariance
 import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
 import Boltzmann.HardSphere.ExactClusterRestrictionRecollisionBridge
 import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
