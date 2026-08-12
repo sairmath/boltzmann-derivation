@@ -3904,3 +3904,82 @@ and
 No extra molecular covariance follows: per-branch measurability, literal
 source transport, pairwise operator covariance, and Proposition 5.12 remain
 the active frontier.
+
+### Genuine-fiber covariance reduction and analytic branch scope
+
+`Proposition512Equation538PhysicalActualErrorPairOperatorCovariance.lean` is
+authoritatively frozen at 457 lines/21,536 bytes, SHA-256
+`40edee0a5239122bd30d60d2eb13a79d9c75707366e450dbd1510041d7d89bb0`,
+with two imports, four public declarations, and four private mechanics.  The
+new molecular fact is the genuine canonical-to-placement discarded-
+complement-fiber equivalence derived from the public root-fixed carrier
+relabeling.  A supplied coordinate conjugacy for each strict equation-(5.26)
+pair operator then reindexes to retained-operator normalization conjugacy.
+This is a sufficient boundary only: no molecular isomorphism, quotient
+identity, or aggregate operator equality proves the pairwise covariance
+field.
+
+`Proposition512Equation538PhysicalActualErrorFiniteBranchMeasurabilityProvenance.lean`
+is frozen at 134 lines/6,309 bytes, SHA-256
+`8bfc09d37700d6eca9a31b8d07e2f211dc4ba67934b40b3e6ff799fb63608418`,
+with one import, two public theorems, and no private declarations.  Its exact
+molecular provenance identifies the genuine realized branch with the unique
+selected reconstructed created operator.  Class-local measurability may be
+transported from one equation-(5.25) representative of that physical class;
+the representative's analytic measurability is outside the carrier scope.
+
+`Proposition512Equation538PhysicalActualErrorFiniteBranchMeasurableClassFirst.lean`
+is frozen at 1,326 lines/65,141 bytes, SHA-256
+`77046e5c4ae0e0a12779d74a402c38585a28da528642695a7b9e52e5d293cea3`,
+with three imports, four public theorems, and 13 private mechanics.  It keeps
+the molecule, fixed root, retained and discarded tail blocks, finite casts,
+and identity-canonical normalization literal while transporting finite
+branch measurability to source/majorant joint measurability.  The source
+becomes full-tail `AEStronglyMeasurable`; the zero-boundary majorant becomes
+the exact product `L1` input; and the general and first-layer class-first
+surfaces follow.  Actual and majorant branch measurability,
+`operatorConjugacy`, and `zeroBoundary` remain inputs.
+
+The generic
+`tmp/PhysicalActualErrorFiniteBranchMeasurabilityLowerSeam.lean` scratch is
+ignored, not production.  It is 343 lines/16,571 bytes, SHA-256
+`4b60bf7527547de52f0f7f782cf7d197950ca88438ee19e42b173852165ce283`.
+It exposes the still-missing measurable finite inverse-branch presentation,
+truncated indicator, allowed/noninteraction multiplier, and preceding signed
+density.  The abstract majorant blocks also lack the explicit concrete
+flow-factor representation bridge required by the project rules.
+
+Page 44's equation-(5.25)-to-(5.26) one-to-one pair is respected, and Remark
+5.13 forbids treating the Penrose term as constant over a class.  The
+pages-48--49 order remains equation (5.38), integrated `L1` and Proposition
+4.5(4), then equation (1.11) toward equation (5.39).  Regular off-support,
+signed-Penrose, infinite-tail, and outer assembly obligations remain outside
+this molecular increment.  Proposition 5.12 remains open.  No final
+integrated metric is claimed in this source-freeze note.
+
+Owner-local strict trust-zero and warnings-as-errors builds, target builds,
+import-only public-surface and permitted-axiom probes, private-surface checks,
+and forbidden-token and whitespace checks pass for all three production
+freezes.  These checks enlarge neither the carrier scope nor the theorem
+conclusions recorded above.
+
+### Exact 11-path staged-index molecular closure
+
+The exact 11-path staged index passes all ten `scripts/verify.sh` gates with
+exit code 0.  Its authoritative integrated molecular counts are 9,223 build
+jobs, 567 umbrella modules, 568 trust-audited files, a 567-module/1,081-
+internal-edge import DAG, 4,084 audited declarations restricted to
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,237 blueprint
+declarations.  English passes on 15 files, and documentation links pass on
+15 files and 10 local links.  Gate 9 has the expected `Examples`-absent skip,
+and gate 10 is clean.  This supersedes the pending source-only metrics note.
+
+The pair-operator covariance reduction, finite-branch provenance, and
+finite-branch measurable class-first molecular sources retain SHA-256
+`40edee0a5239122bd30d60d2eb13a79d9c75707366e450dbd1510041d7d89bb0`,
+`8bfc09d37700d6eca9a31b8d07e2f211dc4ba67934b40b3e6ff799fb63608418`,
+and
+`77046e5c4ae0e0a12779d74a402c38585a28da528642695a7b9e52e5d293cea3`.
+No extra molecular conclusion follows from integrated verification: actual
+and majorant branch measurability, strict pair covariance, and
+`zeroBoundary` remain independent seams.  Proposition 5.12 remains open.
