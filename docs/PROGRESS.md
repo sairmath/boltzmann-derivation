@@ -6736,3 +6736,27 @@ non-circularity of the derivation, whose content is summability of
 integrated norms produced from a pointwise `HasSum` and an integrable
 dominator, but it is the reason the constructor is not an unconditional
 result.
+
+### Two already-proved inputs wired into the Proposition-5.12 recurrence
+
+The uniform physical recurrence took a positive/signed compatibility
+premise and, through its boundary, a density-covariance premise.  Both are
+theorems of the Definition-4.8 dynamics data that the endpoint and its
+boundary constructors had never used.
+
+`proposition512_physicalRecurrence_of_data` states the same displayed
+recurrence and upper bound with the compatibility supplied by
+`definition48GrandCanonicalPositiveSignedCompatibility_of_data`, which is
+unconditional.  `Definition512PhysicalConcreteRecurrenceBoundary.of_finiteErrorClasses_firstLayer`
+constructs the boundary at `i.1 = 0` with neither the upper-orbit
+summability premise, already removed by `of_finiteErrorClasses` from
+finiteness of the error orbit, nor the density-covariance premise, which at
+paper layer `1` is `definition533PreviousTruncatedDensity_finEquivInvariant_of_firstLayer`
+because the preceding density is then the equation-(1.7) initial density.
+
+This is bookkeeping made honest, not new mathematics, and it does not move
+the frontier.  The `sourceAssembly` field is untouched and still
+transitively contains the open normalization-order covariance, the regular
+equation-(5.38) tail, and the actual-branch measurability data, so no
+inhabitant of the recurrence boundary is claimed.  Proposition 5.12 remains
+open.
