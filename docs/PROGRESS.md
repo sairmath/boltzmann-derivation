@@ -7232,3 +7232,37 @@ of the residual assumption from an equality of series of integrals, indexed by
 subsets, to one invariance property of the source operators with no analytic
 content.  What has not been achieved is any proof of that invariance.
 Proposition 5.12 remains open.
+
+## Equation (5.33) at one paper root from the concrete regular majorant
+
+`Boltzmann/HardSphere/Proposition512Equation533PaperRootConcreteMajorantEndpoint.lean`
+replaces one abstract premise of the paper-root class-first endpoint by the
+concrete data the paper's argument actually uses.
+
+The endpoint took the permutationwise interchange of the regular tail series
+with its nonroot integral as an input.  That input already had a proved
+reduction: the concrete factorized equation-(5.29) realization dominates every
+regular tail summand by a weighted unsigned majorant, so an `L1` boundary for
+the majorant, measurability of the signed summands, and the equation-(5.10)
+truncated-multiplier provenance give the interchange.  The two are composed
+here.
+
+This is a change of shape of one premise, not a removal of a hypothesis.  The
+three replacement inputs together imply the interchange boundary, so the new
+premise set is at least as strong as the old one; what is gained is that they
+are the concrete data of the dominated-convergence route rather than its
+conclusion.  Every other premise, including both class-first boundaries and
+the off-support target vanishing, is carried through verbatim, and Proposition
+5.12 is not made unconditional.
+
+A survey done for this entry records the state of the regular branch.  The
+class-first boundary
+`Definition538PhysicalPaperRootRealizedRegularClassFirstBoundary` has five
+fields -- the Penrose block, the source factorization, the integral
+reindexing, the local orbit on realized support, and absolute product
+summability of the zero-extended shifted orbit term -- and none of them has a
+provenance constructor.  Neither does
+`Definition539PhysicalPaperRootRegularIntegratedFullFlowL1ConstructorBoundary`.
+The off-support target vanishing remains genuine mathematics: the target
+`k`-term is a finite permutation sum of integrals, not a case split on
+support, so it cannot be discharged by a `dif_neg`.
