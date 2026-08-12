@@ -1,0 +1,318 @@
+# CC handoff: Boltzmann formalization
+
+This is the short operational handoff for CC (Claude Code).  It supersedes
+the need to reconstruct the current state from the chronological appendices
+in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
+audit trail.
+
+## 1. Exact starting point
+
+- Repository: `/Users/alan/Documents/lean/Boltzmann/boltzmann`
+- Branch: `main`
+- Verified mathematical-source checkpoint:
+  `32b9f28cc06e019f062579cd5591f285b6968a91`
+  (`Derive cross-tail majorant L1 closure`)
+- That verified mathematical-source checkpoint was clean.  The commit directly
+  above it adds this documentation-only handoff; confirm both with
+  `git log -2 --oneline` after checkout.
+- Authoritative plan: `/Users/alan/Documents/lean/Boltzmann/PLAN.md`
+- Locked paper:
+  `/Users/alan/Documents/lean/Boltzmann/paper/2408.07818v3.pdf`
+- Locked paper SHA-256:
+  `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`
+- Lean/mathlib baseline: Lean 4.32.1 and mathlib `v4.32.1`.
+
+Start every continuation by checking these facts rather than assuming that a
+previous scratch file or chat transcript is authoritative:
+
+```sh
+cd /Users/alan/Documents/lean/Boltzmann/boltzmann
+git status --short
+git log -1 --oneline
+tail -n 220 docs/PROGRESS.md
+```
+
+## 2. Non-negotiable project rules
+
+1. `PLAN.md` and the locked v3 PDF are normative.  Preserve paper domains,
+   quantifier order, normalizations, carrier sizes, and displayed
+   conclusions exactly.
+2. A convenient implementation representation is acceptable only with an
+   explicit equivalence or transport theorem back to the paper carrier.
+3. Never add `sorry`, `admit`, project axioms, `unsafe`, `native_decide`,
+   `partial`, or `implemented_by` to the theorem library.
+4. External results remain ordinary visible hypotheses until separately
+   formalized.  Do not turn a conditional paper boundary into an
+   unconditional theorem.
+5. Keep all project documentation in English.
+6. Anderson/anderson4d is an engineering-workflow reference only.  Do not
+   import it or copy its mathematical architecture.
+7. Use `apply_patch` for source edits.  Preserve concurrent user changes,
+   stage only the intended paths, and do not use destructive Git commands.
+8. Strictly compile every touched Lean file with trust zero, warnings as
+   errors, and automatic implicit parameters disabled.
+
+The standard source gate is:
+
+```sh
+lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false \
+  Boltzmann/HardSphere/FILE.lean
+```
+
+Before a checkpoint, register every public declaration exactly once in
+`blueprint/lean_decls` and `scripts/AxiomAudit.lean`, add the module to
+`Boltzmann.lean`, run `scripts/verify.sh`, and inspect the exact staged index.
+
+## 3. Overall formalization status
+
+The project has a substantial proved foundation, but the paper's Theorem 1
+is not complete.
+
+- Phase-space measures, collision algebra, measure-preserving coordinate
+  maps, grand-canonical sectors, truncated dynamics interfaces, and the main
+  molecule carriers and quotient families are implemented.
+- Definitions 3.18--3.23, the equation-(3.14)--(3.20) Proposition-3.25
+  interfaces, the relevant Section-4 dynamics and integrability boundaries,
+  and the Section-5.1--5.3 carrier/reindexing architecture are present.
+- Proposition 5.12 has an exact paper-facing conditional statement and a
+  source-derived error term in
+  `Boltzmann/HardSphere/Proposition512PhysicalConcreteRecurrence.lean`.
+  Its displayed recurrence and upper bound are proved from the explicit
+  `Definition512PhysicalConcreteRecurrenceBoundary`; an inhabitant of the
+  complete boundary is not claimed.
+- The equation-(5.39) strict closure and its consumers are present, including
+  `Proposition512Equation539PhysicalPaperRootStrictClosure.lean` and
+  `Proposition512Equation539PhysicalPaperRootStrictFiniteSummabilityClosure.lean`.
+  They remain conditional on the exact regular and actual bridges.
+- Theorem 1 and the remaining analytic/geometric inputs identified in the
+  assumptions ledger remain open.
+
+At checkpoint `32b9f28`, `scripts/verify.sh` passed all ten gates on the exact
+index:
+
+- 9,226 build jobs;
+- 570 umbrella modules;
+- 571 trust-audited Lean files;
+- import DAG: 570 modules and 1,084 internal edges;
+- 4,100 audited declarations using only `Classical.choice`, `Quot.sound`,
+  and `propext`;
+- 6,253 blueprint declarations;
+- English documentation: 15 files;
+- documentation links: 15 files and 10 local links;
+- the absent `Boltzmann/Examples.lean` target was skipped as designed;
+- generated/dependency cleanliness passed.
+
+## 4. Latest completed theorem chain
+
+The latest production source is
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorCrossTailMajorantL1.lean`.
+It is frozen at 538 lines/26,247 bytes, SHA-256
+`426107f0d9c2abfcf3aa463f2148fc956ed196ffc34f22b6ecc3961b114f5f62`,
+with one import, four public theorems, one private theorem, and one private
+`SigmaFinite` instance.
+
+Its proved chain is:
+
+1. A nonnegative pointwise `HasSum`, termwise
+   `AEStronglyMeasurable`, and an integrable target produce the exact
+   `Definition538IntegralTsumBoundary`, including summability of the
+   integrals of norms.
+2. This applies to the factorially weighted physical sector majorant.
+3. Realized support plus the exact full-flow equation-(5.6) bridge identifies
+   the paper-root zero extension with that sector majorant.
+4. The resulting cross-tail boundary constructs the complete
+   `Definition538Equation517PhysicalActualErrorPaperRootZeroExtendedNormalizedTailBoundary`.
+
+This is a real reduction of the former cross-`k`
+`majorant_nonroot_l1` residual.  It does not derive the norm sum from a
+signed series or cancellation.
+
+The final constructor still requires genuine joint
+`AEStronglyMeasurable` for every exact molecule `M`, physical `support`,
+paper root, and tail count `k`.  Measurability known only for a normalized
+identity anchor does not fill that dependent family.  No theorem outside the
+new module consumes this constructor yet; audit any proposed consumer for
+redundancy with the fixed-`k` upper route before adding it.
+
+## 5. Other important recent production modules
+
+The following files are the most relevant entry points for current work.
+
+| Module | Authoritative role |
+|---|---|
+| `Proposition512Equation538PhysicalActualErrorSelectedRawBranchMeasurability.lean` | Exact finite inverse-branch presentation and selected raw equation-(5.25) branch measurability; first-layer density measurability is automatic.  Frozen SHA-256 `28a41540150212ecaedcd9db14dceafc7a7b9fe2b6247996e9c7037bd3782fff`. |
+| `Proposition512Equation538PhysicalActualErrorFiniteBranchMeasurableClassFirst.lean` | Finite actual/majorant branch measurability to joint source/majorant measurability and class-first, retaining `zeroBoundary` and operator conjugacy.  Frozen SHA-256 `77046e5c4ae0e0a12779d74a402c38585a28da528642695a7b9e52e5d293cea3`. |
+| `Proposition512Equation538PhysicalActualErrorFiniteBranchUpperClassFirst.lean` | Fixed-`k` route that replaces `zeroBoundary` by joint measurability plus the equation-(5.32) upper-integrable family.  It does not construct a cross-`k` boundary.  Frozen SHA-256 `f4a28c6f68418f02471413cc1687be13936e62084c33508cde2f5cb0ef150c72`. |
+| `Proposition512Equation538PhysicalActualErrorPairOperatorCovariance.lean` | Reduces pairwise coordinate covariance to retained-operator normalization conjugacy; covariance itself remains a premise.  Frozen SHA-256 `40edee0a5239122bd30d60d2eb13a79d9c75707366e450dbd1510041d7d89bb0`. |
+| `Proposition512Equation538PhysicalRetainedComplementFiberCarrierRelabel.lean` | Exact pure carrier, quotient, projection, and complement-fiber relabeling API.  It proves no operator covariance. |
+| `Proposition512Equation539PhysicalRegularConcreteNormMajorant.lean` | Pointwise weighted-unsigned norm domination for the regular Penrose tail. |
+| `Proposition512Equation539PhysicalRegularConcreteMajorantMeasurability.lean` | Pulls a genuine full-output `Measurable` statement to the fixed-root signed tail slice. |
+| `Proposition512Equation539PhysicalRegularConcreteMajorantIntegralTsum.lean` | Converts a supplied weighted-majorant integral-tsum boundary plus signed-tail measurability into the regular signed boundary. |
+
+## 6. Exact open seams, in priority order
+
+### A. Selected actual branch measurability
+
+For a genuine selected equation-(5.25) branch, the current API reduces the
+problem to these literal data:
+
+1. a measurable finite inverse-branch presentation of the selected
+   prescribed flow;
+2. `Measurable` for the exact Definition-5.3/5.10 truncated indicator;
+3. `Measurable` for the reconstructed `A_L(F)` multiplier;
+4. full `Measurable` for the preceding signed density at a general layer.
+
+The first positive layer already supplies item 4 from equation (1.7).  It
+does not make items 1--3 automatic.  The certified dynamics permits an
+arbitrary modified realization and does not currently expose measurable
+inverse branches.  The indicator and `A_L(F)` definitions contain classical
+event choices with no measurable-event API.  Do not infer any of these facts
+from `Integrable`, `AEStronglyMeasurable`, fiber summability, or O1.
+
+### B. Majorant branch measurability and the all-representative family
+
+The abstract `discardedBlock` and `unsignedBlock` operators have no explicit
+flow-factor representation theorem.  Their finite enumeration and O1 bounds
+do not imply termwise full-output measurability.  The cross-tail constructor
+needs the joint-measurability family for every exact representative and
+support, not merely the normalized anchor used by current class-first
+theorems.
+
+An honest next result must either:
+
+- construct the branchwise measurable representation, or
+- prove an exact covariance/transport theorem carrying normalized-anchor
+  measurability to every required representative.
+
+### C. Normalization order and pair-operator covariance
+
+Definition 5.7(2c), including footnote 8 on locked page 41, only transports
+the Penrose operator under relabeling that preserves physical-label order
+within each component.  The equation-(5.37) normalization currently uses an
+arbitrary root-fixed tail permutation chosen through a Definition-3.3
+quotient equivalence.  Root fixation and equal cardinality do not imply the
+component-order condition.
+
+The missing strict covariance package is:
+
+1. a relabeling equivalence on the relevant error-created classes, with
+   representative/class equality;
+2. the commuting equation-(5.26) forward-map square;
+3. raw equation-(5.25) covariance for the prescribed flow, exact truncated
+   indicator, reconstructed `A_L(F)` multiplier, and sign-carrying molecule
+   data.
+
+Do not replace this package with aggregate retained equality, and do not
+infer termwise pair covariance from a reindexed sum.
+
+### D. Regular equation-(5.38) tail
+
+The weighted unsigned candidate gives pointwise norm domination, but the
+regular route still needs genuine target measurability and a permutationwise
+infinite-`k` `Definition538IntegralTsumBoundary` for the candidate.  The
+factorized realization contains arbitrary flow and factor data and therefore
+does not currently imply full-output measurability or output-space L1.
+
+### E. Final equation-(5.39) and Proposition 5.12 assembly
+
+The strict global identity and recurrence consumers are implemented.  The
+remaining work is to construct their regular and actual input bridges and
+then the uniform `Definition512PhysicalConcreteRecurrenceBoundary` over every
+paper root configuration.  Do not bypass these boundaries by restating the
+conditional conclusion.
+
+## 7. Locked-paper order that must be preserved
+
+Read and use the following pages together:
+
+- page 41: Definition 5.7(2c) and footnote 8;
+- page 44: equations (5.25)--(5.26) and their one-to-one pair carrier;
+- page 48: Proposition 5.12 and Remark 5.13;
+- pages 48--49: equations (5.35)--(5.39).
+
+Remark 5.13 explicitly says that the Penrose expression in equation (5.32)
+need not be constant on a Definition-5.11 equivalence class.  The proof
+first reaches equation (5.38), then applies Proposition 4.5(4) to the
+integrated L1 expression, then uses equation (1.11), and only then concludes
+equation (5.39).  Do not replace this with pointwise flow removal, signed
+cancellation, orbit constancy, or an unjustified exchange of a sum and an
+integral.
+
+## 8. Ignored audits worth preserving, not promoting
+
+- `tmp/SelectedRawUpperClassFirstScratch.lean`: 557 lines/27,240 bytes,
+  SHA-256
+  `c65a7ad122e2e2211268fda97b0567e326ab17a094fabea3289d0b2ec5f5f08f`.
+  It verifies a selected-raw-to-upper class-first composition, but duplicates
+  normalized-anchor mechanics and does not construct its geometric inputs.
+- `tmp/NormalizationOrderPreservingBridgeScratch.lean`: 586 lines/28,222
+  bytes, SHA-256
+  `ad8101d12062b778605f062c2568d987b670bfe837b451aea47a7357f1d4b0db`.
+  It proves transport to a source-dependent point of the full Remark-5.13
+  orbit where order preservation holds.  It cannot set that orbit
+  permutation to `1`, and the downstream API is currently identity-orbit
+  based.
+- `tmp/PhysicalActualErrorCreatedRangeCovarianceLowerSeam.lean`: 574
+  lines/28,325 bytes, SHA-256
+  `c54b3a62ade4652312d554d898c9b6177725e8bf0cf10f95fb710e227589d6c6`.
+  It proves that the three-part covariance package in Section 6C is
+  sufficient, including the off-range zero case, but constructs none of the
+  package.
+
+Treat ignored scratch as audit evidence only.  Re-run its strict command
+before relying on it; do not register scratch declarations in the theorem
+library.
+
+## 9. Recommended continuation strategy
+
+1. Re-run the baseline checks and inspect the public signature of the exact
+   target theorem before editing.
+2. First audit a small consumer that feeds the new cross-tail constructor
+   into the existing zero-boundary class-first endpoint.  It is useful only
+   if it removes the explicit `zeroBoundary` premise while retaining the
+   full all-representative joint-measurability premise, and if it is not
+   already subsumed by `FiniteBranchUpperClassFirst`.
+3. If that wrapper is redundant, work below the boundary instead:
+   - first-layer selected raw branch measurability is the narrowest concrete
+     target, but items 1--3 in Section 6A must remain visible;
+   - alternatively, construct a paper-exact majorant branch representation;
+   - if both are blocked, continue the independent regular weighted-majorant
+     measurability/infinite-tail route.
+4. Use an ignored scratch first.  Productionize only a theorem that removes
+   a genuine premise or proves an explicit paper/implementation equivalence.
+5. Record an exact obstruction and move to an independent dependency rather
+   than weakening a statement.
+
+Avoid creating another large wrapper that merely renames all existing
+premises.  In particular, do not duplicate the 1,000-plus-line normalized
+anchor transport unless a reusable public bridge is first isolated with a
+paper-facing signature and no private implementation leak.
+
+## 10. Verification and checkpoint recipe
+
+For a new module:
+
+```sh
+lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false \
+  Boltzmann/HardSphere/NEW_MODULE.lean
+lake build Boltzmann.HardSphere.NEW_MODULE
+python3 scripts/generate_imports.py --check
+python3 scripts/check_trust.py
+python3 scripts/check_axioms.py
+python3 scripts/check_english_docs.py
+python3 scripts/check_doc_links.py
+git diff --check
+```
+
+Before committing, stage only the intended source, registrations, and
+English documentation; inspect `git diff --cached --name-status` and
+`git diff --cached --check`; then run exactly:
+
+```sh
+scripts/verify.sh
+```
+
+The work is ready for a local checkpoint only when the exact staged index is
+stable, every public declaration has a permitted axiom surface, the source
+hashes are frozen in the progress documents, and there are no unstaged or
+nonignored untracked files.  Do not push unless explicitly requested.

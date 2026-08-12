@@ -37,4 +37,5 @@ explicit ordinary hypotheses until separately formalized.
 - [Paper map](docs/PAPER_MAP.md)
 - [Paper-to-Lean crosswalk](docs/PAPER_TO_LEAN.md)
 - [Progress log](docs/PROGRESS.md)
+- [Current CC handoff](docs/CC_HANDOFF.md)
 - [Roadmap](docs/ROADMAP.md)
