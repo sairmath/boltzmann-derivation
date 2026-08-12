@@ -2696,3 +2696,103 @@ respectively.  Integrated validation introduces no new mathematical
 assumption and discharges none: actual and majorant branch measurability,
 pairwise operator covariance, and `zeroBoundary` remain explicit.
 Proposition 5.12 remains open.
+
+### Assumptions after selected-raw and fixed-tail upper reductions
+
+This source-only checkpoint adds two authoritative production freezes and no
+final integrated-project metric.
+
+`Proposition512Equation538PhysicalActualErrorSelectedRawBranchMeasurability.lean`
+is 407 lines/20,198 bytes, SHA-256
+`28a41540150212ecaedcd9db14dceafc7a7b9fe2b6247996e9c7037bd3782fff`,
+with one necessary import, eight public declarations, and no private
+declarations.  It replaces the generic raw-representative measurability
+premise by an exact selected-representative route: a finite measurable
+inverse-fiber presentation preserves flow-preimage multiplicity, converts
+the fiber `tsum` to a finite sum, and combines with the literal truncated
+indicator, reconstructed `A_L(F)` multiplier, and input density.  The
+remaining general-layer assumptions are therefore exactly such an inverse-
+branch presentation, measurability of the truncated indicator and `A_L(F)`
+multiplier, and full `Measurable` density.  Only at the first positive layer
+is the density assumption discharged, because the preceding signed density
+is proved fully measurable from the equation-(1.7) initial density.  The
+file does not derive any of the three geometric/mechanical inputs from
+summability, integrability, almost-everywhere measurability, or a
+Definition-1.6(7) estimate.
+
+`Proposition512Equation538PhysicalActualErrorFiniteBranchUpperClassFirst.lean`
+is 1,443 lines/71,793 bytes, SHA-256
+`f4a28c6f68418f02471413cc1687be13936e62084c33508cde2f5cb0ef150c72`,
+with one necessary import, four public theorems, ten private mechanics, and
+no structure.  It discharges the fixed-`k` majorant product-`L1` input from
+joint `AEStronglyMeasurable` and the primitive equation-(5.32) upper-
+integrable family, and transports it to the exact identity-canonical
+full-tail carrier.  Consequently the general and first-layer class-first
+wrappers no longer assume `zeroBoundary`.  Finite actual- and majorant-
+branch measurability and `operatorConjugacy` remain assumptions, and the
+general wrapper still assumes dynamics equivariance.  The reduction does
+not construct the cross-`k` `majorant_nonroot_l1` family or any zero-
+extension compatibility, and it does not identify the abstract majorant
+off its realized support.
+
+The ignored 574-line/28,325-byte
+`tmp/PhysicalActualErrorCreatedRangeCovarianceLowerSeam.lean`, SHA-256
+`c54b3a62ade4652312d554d898c9b6177725e8bf0cf10f95fb710e227589d6c6`,
+freezes the exact remaining covariance package without adding an
+assumption to production: (A) a relabeling equivalence of strict error-
+created classes, selected representatives, and representative-class
+equalities; (B) the commuting equation-(5.26) forward-map square; and (C)
+raw equation-(5.25) covariance of the prescribed full-flow map, truncated
+indicator, and reconstructed `A_L(F)` multiplier, plus the molecule-data
+isomorphism needed for the sign.  These data imply strict pair covariance
+both on and off the realized forward range, but none is currently
+constructed.  Definition 5.7(2c) only covers component-order-preserving
+relabelings.  The arbitrary root-fixed tail permutation used for equation-
+(5.37) normalization has not been proved component-order-preserving on the
+selected created representatives, so it cannot silently instantiate this
+package.
+
+Both production files pass strict trust-zero and warnings-as-errors checks,
+their 8,904-job and 9,004-job target builds, import-only API and permitted-
+axiom audits, private-leak and import-necessity audits, and forbidden-token,
+diff, whitespace, and EOF hygiene.  These gates validate statements only.
+The locked source still proves equation (5.38) before applying Proposition
+4.5(4) to integrated `L1`, and invokes equation (1.11) only afterward toward
+equation (5.39).  Remark 5.13 rules out class-constancy of the Penrose term.
+Proposition 5.12 remains open.
+
+### Exact 10-path staged-index final assumption closure
+
+The exact staged index consists of `Boltzmann.lean`,
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorFiniteBranchUpperClassFirst.lean`,
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalActualErrorSelectedRawBranchMeasurability.lean`,
+`blueprint/lean_decls`, `docs/ASSUMPTIONS.md`, `docs/FABLE5_HANDOFF.md`,
+`docs/MOLECULE_SCOPE.md`, `docs/PAPER_TO_LEAN.md`, `docs/PROGRESS.md`, and
+`scripts/AxiomAudit.lean`.  `scripts/verify.sh` passes all ten gates on this
+exact index with exit code 0: 9,225 build jobs, 569 umbrella modules, 570
+trust-audited files, a 569-module/1,083-internal-edge import DAG, 4,096
+axiom-audited declarations using only `Classical.choice`, `Quot.sound`, and
+`propext`, and 6,249 blueprint declarations.  English passes on 15 files;
+documentation links pass on 15 files and 10 local links.  Gate 9 skips because
+the `Examples` tree is absent, and gate 10 is clean.  This final integrated
+closure supersedes every pending or source-only metrics note above.
+
+The selected-raw source is unchanged at 407 lines/20,198 bytes, one necessary
+import, eight public declarations and no private declarations, SHA-256
+`28a41540150212ecaedcd9db14dceafc7a7b9fe2b6247996e9c7037bd3782fff`.
+The fixed-tail upper source is unchanged at 1,443 lines/71,793 bytes, one
+necessary import, four public theorems, ten private declarations and no
+structure, SHA-256
+`f4a28c6f68418f02471413cc1687be13936e62084c33508cde2f5cb0ef150c72`.
+
+No verification gate creates a missing hypothesis.  The selected actual
+branch still assumes measurable finite inverse branches, its truncated
+indicator, and its reconstructed `A_L(F)` multiplier; full density
+measurability remains at a general layer, and the supported-majorant branch
+remains separate.  Pair covariance still requires the unconstructed
+relabeling, equation-(5.26) forward square, and raw equation-(5.25) covariance
+package; Definition 5.7(2c) cannot be applied without the missing component-
+order bridge.  The new upper endpoints avoid assuming `zeroBoundary` at each
+fixed `k`, but do not construct cross-`k` `majorant_nonroot_l1`, a zero-
+extended boundary, or an off-support majorant equality.  Proposition 5.12
+remains open.
