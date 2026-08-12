@@ -6649,3 +6649,34 @@ exact equation-(5.26) covariance of the raw equation-(5.25) created
 operator, and `Definition538PhysicalActualErrorPairOperatorCovarianceBoundary`
 is unchanged.  No scratch declaration is promoted and Proposition 5.12
 remains open.
+
+### Cross-tail `L1` field of the Tonelli paper-root assembly derived
+
+`Definition538Equation517PhysicalActualErrorPaperRootPostL1TonelliAssemblyBoundary`
+carried `nonroot_integral_tsum` as a hypothesis: for every exact molecule,
+physical support, and paper root, an `L1` series statement across the tail
+count whose second half is genuine summability of integrated norms.  The
+new module
+`Proposition512Equation538PhysicalActualErrorPaperRootPostL1TonelliAssemblyCrossTail`
+derives that field.
+
+The published cross-tail engine reaches the dominated-convergence argument
+only through a complete `Definition538Equation517ActualErrorPostL1Boundary`,
+which already contains the field being constructed.  That proof reads
+exactly three facts from the boundary, so the three are taken as explicit
+hypotheses here: the realization chart and the sector tail integrability,
+both already assembly fields, and the physical-majorant `HasSum`, which the
+assembly's own retained-lift bridge supplies together with the
+equation-(5.35) previous factorial series.  The fixed-tail domination is
+restated from the single sector tail integrability it uses, as
+`actualErrorFactorialTailTerm_norm_le_physicalMajorant_of_tailIntegrable`.
+
+This is a trade, not an elimination, and the trade is recorded as such in
+the module header.  What disappears is analytic: summability of a series of
+integrated norms, now proved by dominated convergence against the
+equation-(5.32) upper output and transferred to the signed terms by norm
+domination.  What appears is measurability: two per-tail-count
+single-variable `AEStronglyMeasurable` families, for the majorant term and
+for the signed actual term.  Neither is supplied here.  Measurability
+remains the recorded frontier; no dynamical measurability is claimed and
+Proposition 5.12 remains open.
