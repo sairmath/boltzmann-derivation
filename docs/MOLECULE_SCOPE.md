@@ -3746,3 +3746,86 @@ pass on 15 files and 10 local links.  Gate 9 skips because `Examples` is
 absent, and gate 10 is clean.  This is the final integrated molecular closure
 for the exact staged index and supersedes the pending verification note
 above; it does not enlarge the proved molecular scope.
+
+### Root-fixed discarded-complement carrier and majorant `L1` checkpoint
+
+The production analytic side now has two exact freezes.
+`Proposition512Equation538PhysicalActualErrorPaperRootMajorantJointIntegrability.lean`
+is 451 lines/21,593 bytes, SHA-256
+`f4d647e66e0e258237b9c2f2bb493700e9019b05580cb0f414d587142d5edaa5`,
+with two imports, three public theorems, and two private sigma-finiteness
+instances.  It obtains full product integrability for the zero-extended,
+realized supported, or sector paper-root majorant from genuinely joint
+`AEStronglyMeasurable` and the exact available norm control.  The sector route
+uses the nonnegative reciprocal-factorial `HasSum` and equation-(5.32) upper
+integrability, with no cancellation.
+
+`Proposition512Equation538PhysicalActualErrorPaperRootMajorantClassFirst.lean`
+is 239 lines/11,759 bytes, SHA-256
+`bf236d596caaa7853f3ed31ddf622865295645a6d7de0df98aca0908b015cdd7`,
+with two imports, two public theorems, and no private declaration.  It threads
+the exact identity-canonical majorant `L1` family into the existing
+permutation-equivariant or first-positive-layer class-first constructors.
+The physical class, subset, placement, tail count, source operator, and
+supported majorant are unchanged.  Source measurability, majorant
+integrability, and retained-operator conjugacy remain explicit families.
+
+Strict source checks, target builds, import-only permitted-axiom probes,
+surface/import checks, and independent semantic audits pass.  The public
+axiom surface is restricted to `Classical.choice`, `Quot.sound`, and
+`propext`.  Integrated metrics are deferred to the exact staged-index root
+run.
+
+The authoritative carrier-only result remains the ignored
+`tmp/RetainedComplementFiberCarrierRelabelScratch.lean`, frozen at 880 lines
+and 38,824 bytes, SHA-256
+`65ccb3ae2d0cc02a4f9ed0d51299101adf86869eb1cc0f6f836282149b69e6ce`,
+with a passing strict audit.  Its root-fixed tail permutation is constructed
+simultaneously on `Fin (s+n)`, the paper's one-based particle labels, and the
+natural physical-label carrier; it fixes the initial root segment and
+preserves the full ambient interval.  Relabeling preserves the exact
+physical regular and error predicates.  It descends to equivalences on the
+physical pair and retained quotients, restricts to regular/error subtypes,
+commutes with both pair-to-retained projections, and therefore induces exact
+equivalences between the genuine discarded-complement fibers.
+
+That scratch changes no theorem-library surface because all declarations are
+private.  Production still requires a public generic root-fixed relabeling
+API, pair and retained equivalences, projection laws, discarded-complement-
+fiber equivalences, and a theorem identifying the relabeled target with the
+required arbitrary or normalized placement.  The carrier square alone says
+nothing about covariance of the strict physical error-pair operators;
+operator covariance must be proved pair by pair and remains the independent
+molecular seam.
+
+Joint `AEStronglyMeasurable` is likewise independent of the carrier
+equivalences and is the minimal analytic seam for the new product-
+integrability result.  No cardinality-only identification, orbit constancy,
+pointwise complementary-flow removal, root integration, or tail/error-class
+summation has been introduced.  The locked sequence is still equation (5.38)
+after exact tail reordering and integration, then Proposition 4.5(4) at the
+integrated `L1` level, then equation (1.11) toward equation (5.39).
+Proposition 5.12 remains open.
+
+### Exact 10-path staged-index joint-majorant molecular closure
+
+The exact 10-path staged index passes all ten `scripts/verify.sh` gates with
+exit code 0.  Its authoritative integrated molecular counts are 9,217 build
+jobs, 561 umbrella modules, 562 trust-audited files, a 561-module/1,068-
+internal-edge import DAG, 4,048 audited declarations restricted to
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,201 blueprint
+declarations.  The English check passes on 15 files, and documentation links
+pass on 15 files and 10 local links.  Gate 9 skips because `Examples` is
+absent; gate 10 is clean.
+
+The authoritative production freeze of the joint-integrability module is
+451 lines/21,593 bytes, SHA-256
+`f4d647e66e0e258237b9c2f2bb493700e9019b05580cb0f414d587142d5edaa5`.
+Root exact-byte strict validation passes.  Its proof content is byte-for-byte
+unchanged; only the EOF empty line was removed.  This supersedes all earlier
+references to SHA-256
+`2ec1ecacfeb86a09573b5381082b4e9da97f038e3a0b026383c54ac1b555af65`
+and 452 lines/21,594 bytes.  This formatting correction does not enlarge the
+proved molecular scope: the public carrier API, target characterization,
+pairwise operator covariance, and Proposition 5.12 remain open as recorded
+above.

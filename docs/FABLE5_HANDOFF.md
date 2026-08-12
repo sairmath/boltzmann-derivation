@@ -3695,3 +3695,87 @@ files and 10 local links.  Gate 9 records the expected skip because
 `Examples` is absent, and gate 10 is clean.  This final integrated handoff
 closure supersedes the pending verification qualification immediately above;
 the remaining Proposition-5.12 mathematical obligations stay open.
+
+### Handoff: paper-root majorant joint `L1` and public carrier API
+
+Resume from these two production freezes:
+
+1. `Proposition512Equation538PhysicalActualErrorPaperRootMajorantJointIntegrability.lean`
+   is 451 lines/21,593 bytes, SHA-256
+   `f4d647e66e0e258237b9c2f2bb493700e9019b05580cb0f414d587142d5edaa5`,
+   with two imports, three public theorems, and two private sigma-finiteness
+   instances.  Use its zero-extended theorem for the minimal normalized-tail
+   route, its supported theorem on `assembly.realizedSupport`, and its sector
+   theorem when the primitive equation-(5.32) upper-integrability family is
+   available.  The last route bounds one fixed factorial term by the exact
+   nonnegative `HasSum`; it does not use signed cancellation.
+2. `Proposition512Equation538PhysicalActualErrorPaperRootMajorantClassFirst.lean`
+   is 239 lines/11,759 bytes, SHA-256
+   `bf236d596caaa7853f3ed31ddf622865295645a6d7de0df98aca0908b015cdd7`,
+   with two imports, two public theorems, and no private declaration.  Use the
+   general endpoint with truncated-dynamics permutation equivariance or the
+   first-layer endpoint with `i.1 = 0`.  Both still require the classwise
+   literal source `AEStronglyMeasurable`, exact identity-canonical paper-root
+   majorant `Integrable`, and retained-operator conjugacy families.
+
+Owner strict checks, target builds, import-only declaration/axiom probes,
+import and private-surface checks, and independent semantic audits pass.  The
+only axioms are `Classical.choice`, `Quot.sound`, and `propext`.  Do not quote
+integrated counts until the root verifies the exact staged index.
+
+Treat joint product-space `AEStronglyMeasurable` as the minimal remaining
+analytic seam.  Do not infer it from all fixed-head slices or from an
+integrable equation-(5.32) upper sum; neither implication is valid.  The
+next analytic bridge should transport the proved paper-root product
+majorant `L1` to the literal identity-canonical full-tail majorant premise
+without changing the root, retained class, tail count, measure, or
+normalization.  Literal source measurability remains separate.
+
+For the retained-operator seam, the authoritative ignored experiment is
+`tmp/RetainedComplementFiberCarrierRelabelScratch.lean`, frozen at 880 lines
+and 38,824 bytes, SHA-256
+`65ccb3ae2d0cc02a4f9ed0d51299101adf86869eb1cc0f6f836282149b69e6ce`.
+Its strict audit passes.  It has already proved privately: the exact
+root-fixed tail relabeling on all three label presentations; preservation of
+physical regular/error representatives; regular/error pair and retained
+quotient equivalences; projection commutation; and the induced genuine
+discarded-complement-fiber equivalences.  Productionize a conservative
+generic root-fixed API exposing the pair, retained, and fiber equivalences,
+the projection theorem, and the exact target characterization.  Do not copy
+the `scratch` names or expose construction-only helpers unnecessarily.
+
+After the public carrier API, prove covariance for each strict physical
+error-pair operator as a separate theorem.  The equivalence alone does not
+give operator conjugacy.  Keep the regular bridge residuals and their
+off-support target-zero implication separate; aggregate cancellation cannot
+replace either termwise obligation.
+
+Continue in the locked pages-48--49 order: exact tail transport and genuine
+integration first yield equation (5.38), Proposition 4.5(4) is applied only
+to the resulting integrated `L1` expression, and equation (1.11) acts only
+afterward on the factorial tail series toward equation (5.39).  Do not add
+pointwise flow removal, orbit constancy, root integration, or hidden sums
+over tail counts or classes.  Proposition 5.12 and final integrated
+verification remain open.
+
+### Exact 10-path staged-index joint-majorant handoff closure
+
+The exact 10-path staged index passes `scripts/verify.sh` gates 1 through 10
+with exit code 0.  Record 9,217 build jobs, 561 umbrella modules, 562 trust-
+audited files, a 561-module/1,068-internal-edge import DAG, 4,048 audited
+declarations depending only on `Classical.choice`, `Quot.sound`, and
+`propext`, and 6,201 blueprint declarations.  English passes on 15 files;
+documentation links pass on 15 files and 10 local links.  Gate 9 has the
+expected `Examples`-absent skip, and gate 10 is clean.
+
+Use the authoritative final freeze of
+`Proposition512Equation538PhysicalActualErrorPaperRootMajorantJointIntegrability.lean`:
+451 lines/21,593 bytes, SHA-256
+`f4d647e66e0e258237b9c2f2bb493700e9019b05580cb0f414d587142d5edaa5`.
+Root exact-byte strict validation passes.  The sole change from the earlier
+source record is removal of the EOF empty line, so every theorem and proof
+byte is unchanged.  This supersedes SHA-256
+`2ec1ecacfeb86a09573b5381082b4e9da97f038e3a0b026383c54ac1b555af65`
+and 452 lines/21,594 bytes wherever they appear above.  Continue from the
+same joint-measurability, public carrier API, target-characterization, and
+operator-covariance frontiers; Proposition 5.12 remains open.

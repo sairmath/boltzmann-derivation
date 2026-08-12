@@ -1485,3 +1485,56 @@ declarations.  English passes on 15 files, and documentation links pass on
 integrated mapping closure for the exact staged index and supersedes the
 pending final-verification qualification above; the paper mapping and its
 nonclaims are unchanged.
+
+## Addendum: pages-48--49 paper-root majorant joint `L1` mapping
+
+| Paper item | Lean declaration or artifact | Exact frozen status |
+|---|---|---|
+| Equation (5.38), zero-extended and realized supported majorant joint integrability | `Boltzmann.HardSphere.definition538PhysicalActualErrorPaperRootZeroExtendedMajorant_joint_integrable_of_aestronglyMeasurable`; `Boltzmann.HardSphere.definition538PhysicalActualErrorPaperRootSupportedMajorant_joint_integrable_of_zeroBoundary_aestronglyMeasurable` | `Proposition512Equation538PhysicalActualErrorPaperRootMajorantJointIntegrability.lean` is frozen at 451 lines/21,593 bytes, SHA-256 `f4d647e66e0e258237b9c2f2bb493700e9019b05580cb0f414d587142d5edaa5`, with two imports, three public theorems, and two private sigma-finiteness instances.  Joint `AEStronglyMeasurable`, genuine fixed-head majorant integrability, and the exact nonroot norm marginal imply product `Integrable`; on realized support, the zero extension is exactly the assembly's supported majorant |
+| Equations (5.32) and (5.38), fixed-tail sector-majorant joint integrability | `Boltzmann.HardSphere.definition538PhysicalActualErrorPaperRootSectorMajorant_joint_integrable_of_upperIntegrable_aestronglyMeasurable` | The same freeze uses the exact reciprocal-factorial nonnegative `HasSum` and the normalized equation-(5.32) upper-integrability boundary to dominate one fixed-`k` norm marginal.  It uses neither signed cancellation nor an integral--series exchange |
+| Equation (5.38), finite-error-class actual boundary from paper-root majorants | `Boltzmann.HardSphere.Definition538PhysicalPaperRootActualErrorClassFirstBoundary.of_paperRoot_sourceMeasurable_majorantIntegrable_retainedOperatorConjugacy_permutationEquivariant_finiteErrorClasses`; `Boltzmann.HardSphere.Definition538PhysicalPaperRootActualErrorClassFirstBoundary.of_paperRoot_firstLayer_sourceMeasurable_majorantIntegrable_retainedOperatorConjugacy_finiteErrorClasses` | `Proposition512Equation538PhysicalActualErrorPaperRootMajorantClassFirst.lean` is frozen at 239 lines/11,759 bytes, SHA-256 `bf236d596caaa7853f3ed31ddf622865295645a6d7de0df98aca0908b015cdd7`, with two imports, two public theorems, and no private declaration.  The general route retains literal source measurability, exact identity-canonical majorant integrability, retained-operator conjugacy, and dynamics equivariance; the first-layer route replaces the last premise by `i.1 = 0`.  Subset covariance and positive/signed compatibility are automatic |
+| Equation (5.26) carrier normalization for the retained actual-error seam | `tmp/RetainedComplementFiberCarrierRelabelScratch.lean` | The authoritative ignored strict scratch is frozen at 880 lines/38,824 bytes, SHA-256 `65ccb3ae2d0cc02a4f9ed0d51299101adf86869eb1cc0f6f836282149b69e6ce`, and passes its strict audit.  It privately constructs root-fixed tail relabeling, physical regular/error pair and retained quotient equivalences, the projection square, and the induced genuine discarded-complement-fiber equivalences.  A public generic root-fixed API and exact target characterization remain to be produced; strict pair-operator covariance is independent |
+
+Owner-local strict and target gates, import-only declaration and permitted-
+axiom probes, import/private-surface checks, and independent semantic audits
+pass for both production modules.  Their public declarations depend only on
+`Classical.choice`, `Quot.sound`, and `propext`.  No integrated-project metric
+is claimed in this addendum.
+
+This mapping makes joint product-space `AEStronglyMeasurable` the exact
+remaining analytic seam for the new Tonelli reductions.  Slice integrability
+does not imply joint measurability, and integrability of the complete upper
+sum does not imply measurability of its individual terms.  The mapping does
+not yet transport the new paper-root product `L1` result to every displayed
+identity-canonical full-tail carrier, construct literal source measurability,
+or establish strict retained-operator conjugacy.
+
+The paper order remains pages 48--49 as printed: exact tail reordering and
+genuine integration establish equation (5.38); Proposition 4.5(4) is then
+used only on the integrated `L1` expression; equation (1.11) is used only
+afterward on the factorial tail series toward equation (5.39).  There is no
+pointwise flow removal, signed cancellation, orbit-constancy premise,
+aggregate-to-termwise inference, root integration, or completed Proposition
+5.12 in this checkpoint.  Final integrated metrics await root verification.
+
+### Exact 10-path staged-index joint-majorant mapping closure
+
+On the exact 10-path staged index, `scripts/verify.sh` passes all ten gates
+with exit code 0.  The authoritative integrated mapping contains 9,217 build
+jobs, 561 umbrella modules, 562 trust-audited files, a 561-module/1,068-
+internal-edge import DAG, 4,048 axiom-audited declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,201 blueprint
+declarations.  English passes on 15 files, and documentation links pass on 15
+files and 10 local links.  Gate 9 reports the expected skip because the
+`Examples` tree is absent; gate 10 is clean.
+
+The final mapped source
+`Proposition512Equation538PhysicalActualErrorPaperRootMajorantJointIntegrability.lean`
+is frozen at 451 lines/21,593 bytes, SHA-256
+`f4d647e66e0e258237b9c2f2bb493700e9019b05580cb0f414d587142d5edaa5`,
+and passes root exact-byte strict validation.  Removing its EOF empty line
+changed no theorem or proof byte.  This authoritative freeze supersedes the
+provisional SHA-256
+`2ec1ecacfeb86a09573b5381082b4e9da97f038e3a0b026383c54ac1b555af65`
+and 452-line/21,594-byte table entry above.  The paper mapping, order,
+nonclaims, and open Proposition-5.12 frontier are otherwise unchanged.
