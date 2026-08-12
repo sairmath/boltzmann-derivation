@@ -6975,3 +6975,39 @@ covariance field is the open Definition-5.7(2c) reduction.  On the regular
 branch the residual inputs are the class-first boundary, the FullFlow/L1
 family, the off-support vanishing, and the interchange boundary.  Proposition
 5.12 and Theorem 1 remain open.
+
+## Carrier invariance under ambient label postcomposition
+
+`Boltzmann/HardSphere/Definition57PostcomposeLabelsCarrierInvariance.lean`
+begins the equation-(5.37) subset-normalization route at its structural end.
+
+The normalization that `subset_eq_normalized` quantifies over moves a retained
+representative by postcomposing its labels with an ambient permutation.  For
+that to be an operation on `Definition510Equation517PhysicalRetainedRepresentative`
+at all, the two defining conditions must survive it.  Both are now proved.
+
+The `F_Lambda` and `F_Lambda^err` representative predicates survive
+postcomposition by any permutation that fixes every root label.  The reason is
+structural and is worth recording: postcomposition leaves `M.data`
+definitionally unchanged, so single-layerness, the component and cluster
+conditions, the cluster bounds, the forest condition, the component cluster
+numbers, and the vanishing link count are literally the same propositions, and
+only the root-label initial segment needs an argument.  That argument is the
+image of a finite set under a permutation that is pointwise the identity on
+it.  The ambient label bound survives whenever the permutation maps
+`Finset.Icc 1 N` into itself.
+
+Together these give
+`Definition510Equation517PhysicalRetainedRepresentative.postcomposeLabels`,
+the action of a root-fixing bound-preserving ambient permutation on retained
+representatives, whose underlying molecule data is unchanged.  The physical
+retained label set of the moved representative is proved to be the image of
+the original one, which is the identity the equation-(5.37) admissible tail
+subset is read off.
+
+This is the first structural step of that route and nothing more.  The module
+does not connect the action to the already available normalization permutation
+`definition537TailSubsetNormalizationNatPermutation`, does not identify the
+tail subset the action produces, and does not descend the action to the
+retained quotient.  The aggregate covariance hypothesis `subset_eq_normalized`
+is untouched, and Proposition 5.12 remains open.
