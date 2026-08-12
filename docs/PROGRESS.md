@@ -6760,3 +6760,27 @@ transitively contains the open normalization-order covariance, the regular
 equation-(5.38) tail, and the actual-branch measurability data, so no
 inhabitant of the recurrence boundary is claimed.  Proposition 5.12 remains
 open.
+
+### Footnote-8 certificates from ambient label permutations
+
+The adversarial review recorded that the equation-(5.37) order statement was
+about labels only, with no lemma turning it into the repository's
+molecule-level footnote-8 certificate.  This module supplies the missing
+construction in general form.
+
+`LabeledMolecule.postcomposeLabels` is the relabeling actually used
+throughout Section 5.3: the carrier and every line identity are fixed and
+only the label attached to each line is composed with a permutation of the
+ambient labels.  `Definition57OrderPreservingNonrootRelabeling.ofLabelPostcomposition`
+then builds the Definition-5.7(2c) certificate from two conditions on that
+permutation, namely that it fixes every root label and that it is increasing
+on the labels the molecule carries.  The second condition ignores
+components, so it is stronger than footnote 8 asks;
+`ofLabelPostcomposition_withinComponent` takes the component-restricted
+hypothesis that footnote 8 literally states.
+
+This is the general bridge, not an instantiation.  Nothing here asserts
+equation (5.15), which remains the realization boundary that quantifies over
+such relabelings, and nothing here connects the certificate to the
+equation-(5.37) normalization; that instantiation needs the ambient
+permutation's action on the class's own label set and is not performed yet.
