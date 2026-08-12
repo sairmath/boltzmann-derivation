@@ -7049,3 +7049,35 @@ normalized tail subset rather than merely the image of the original one, the
 behaviour of the Definition-5.11 image under the action, and hence the
 placement-fiber bijection.  The aggregate covariance hypothesis
 `subset_eq_normalized` is untouched, and Proposition 5.12 remains open.
+
+## The normalized class carries the normalized tail subset
+
+`Boltzmann/HardSphere/Definition537NormalizedTailSubsetTransport.lean`
+completes the tail-subset step of the equation-(5.37) subset-normalization
+route and settles the Definition-5.11 step at representative level.
+
+`definition537PhysicalNonrootTailSubset_normalize` proves that the
+normalization permutation sends a retained class whose admissible tail subset
+is the first fixed-cardinality subset to one whose tail subset is the second.
+Two facts drive it.  On the paper label `s+1+i` of a tail coordinate the
+permutation is the one-based tail action, recorded here as
+`definition537TailSubsetNormalizationNatPermutation_tail`, so it is `s+1+j`
+for the image `j` of `i` under the selected tail permutation, which carries
+the first subset onto the second.  Every other retained label is a root label,
+which the permutation fixes and which therefore cannot become a tail label;
+that case uses the class-level ambient bound on physical retained labels.
+
+The Definition-5.11 half is then proved for representatives.  Definition-3.3
+equivalence constrains labels only on root lines, so a root-fixing ambient
+permutation leaves the Definition-5.11 error class of a representative
+unchanged, witnessed by the identity data isomorphism.  This step needs no
+order condition.  That does not make the Definition-5.7(2c) certificate
+redundant: the order condition is what covariance of the source operator under
+the relabeling will require, which is a different statement and is not proved
+here.
+
+What is still missing on this route: the Definition-5.11 invariance is proved
+for representatives and not yet transported through the retained-class
+projection, so the placement-fiber bijection is not yet available.  The
+aggregate covariance hypothesis `subset_eq_normalized` is untouched and
+Proposition 5.12 remains open.
