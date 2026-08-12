@@ -7011,3 +7011,41 @@ does not connect the action to the already available normalization permutation
 tail subset the action produces, and does not descend the action to the
 retained quotient.  The aggregate covariance hypothesis `subset_eq_normalized`
 is untouched, and Proposition 5.12 remains open.
+
+## The ambient label action on retained classes
+
+`Boltzmann/HardSphere/Definition57PostcomposeLabelsRetainedClassAction.lean`
+carries the equation-(5.37) subset-normalization route from representatives to
+classes.
+
+The previous module's action on retained representatives carried two linewise
+hypotheses that mentioned the representative.  Both are replaced by one
+condition on the permutation alone,
+`Definition537AmbientNormalizationPermutation`: fix `Finset.Icc 1 s` pointwise
+and map `Finset.Icc 1 N` into itself.  Every retained representative has its
+root labels equal to `Finset.Icc 1 s`, so at any single representative the
+first clause and the linewise hypothesis say the same thing; stated on the
+permutation alone it says it uniformly, which is what descent needs.
+
+Descent itself is `Quotient.map` against the proof that postcomposition is
+functorial for physical-label-preserving isomorphisms: the same data
+isomorphism works and the label equality is the original one with the
+permutation applied to both sides.  This gives
+`Definition510Equation517PhysicalRetainedClass.normalize`.
+
+Two consequences are then available at class level.  The physical retained
+label set of a normalized class is the image of the original retained label
+set, and membership in the equation-(5.37) admissible tail subset of a
+normalized class is membership of `s + 1 + index` in that image.
+
+Finally the actual normalization permutation
+`definition537TailSubsetNormalizationNatPermutation` is proved admissible at
+ambient count `s + n`, so it does act on retained classes.  Root fixing is the
+existing extension lemma; the ambient bound is preserved because the
+permutation extends a permutation of the ambient label subtype itself.
+
+What is still missing on this route: that the normalized class carries the
+normalized tail subset rather than merely the image of the original one, the
+behaviour of the Definition-5.11 image under the action, and hence the
+placement-fiber bijection.  The aggregate covariance hypothesis
+`subset_eq_normalized` is untouched, and Proposition 5.12 remains open.
