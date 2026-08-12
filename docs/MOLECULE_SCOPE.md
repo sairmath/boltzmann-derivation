@@ -3829,3 +3829,78 @@ and 452 lines/21,594 bytes.  This formatting correction does not enlarge the
 proved molecular scope: the public carrier API, target characterization,
 pairwise operator covariance, and Proposition 5.12 remain open as recorded
 above.
+
+### Frozen joint charts and public retained-carrier scope
+
+Three authoritative owner-local freezes now replace the preceding open
+carrier-API and identity-majorant-transport notes.  Integrated metrics are
+not yet claimed.
+
+`Proposition512Equation538PhysicalActualErrorPaperRootJointMeasurability.lean`
+is 301 lines/14,928 bytes with SHA-256
+`614a3c88ff51846ae238a77b5326940c2e6dddb653ed6960f36cc61895a12a14`,
+two imports, four public theorems, and two private coordinate lemmas.  The
+finite realized error fiber gives exact finite sums for both the retained
+source and its supported majorant.  Termwise full-output `Measurable`
+therefore descends through the fixed-root molecule assembly and exact
+head-tail coordinates to joint `AEStronglyMeasurable`.  No molecular
+regularity statement is used to manufacture the termwise premise.
+
+`Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorantJointTransport.lean`
+is 537 lines/25,541 bytes with SHA-256
+`2677332ccf7896050e72d1aa3f732569f5c92a414270041603f23179647319c3`,
+three imports, one public theorem, and six private mechanics.  It pulls the
+zero-boundary supported-majorant joint `L1` result back through the
+measure-preserving normalized nonroot chart, head-tail split, and finite
+particle-count/line-count cast.  The pointwise root/nonroot/discarded square
+proves that the target is exactly the literal identity-canonical majorant on
+the original full-tail volume, with the unchanged absolute-value density.
+Joint measurability is still supplied, not inferred from slices.
+
+`Proposition512Equation538PhysicalRetainedComplementFiberCarrierRelabel.lean`
+is 1,248 lines/59,401 bytes with SHA-256
+`83f06675661b5ad92c5a80a69165e55f12c6b999dcc343914f9ba39916622bf7`,
+two imports, 21 public declarations, and 36 private mechanics.  Its public
+carrier surface consists of the generic root-fixed permutations on zero-
+based, one-based, and natural labels; their symmetry and root/tail laws; the
+two Definition-5.37 bridges; regular/error pair and retained quotient
+equivalences; complete component-label target characterizations; commuting
+pair-to-retained projections; and induced regular/error genuine complement-
+fiber equivalences.  These use actual molecule-data isomorphisms and quotient
+soundness, not a cardinality-only replacement.
+
+All owner-local strict, target, import-only surface, permitted-axiom,
+private-surface, forbidden-token, and independent semantic gates pass.  The
+new carrier API still proves no covariance for any physical pair operator.
+Per-branch output measurability, literal-source joint measurability or exact
+transport, and pairwise operator covariance remain independent.  The
+pages-48--49 sequence is unchanged: equation (5.38) follows exact transport
+and integration; Proposition 4.5(4) acts only at integrated `L1`; equation
+(1.11) acts afterward on the factorial series toward equation (5.39).
+Proposition 5.12 remains open.
+
+### Exact 11-path staged-index molecular closure
+
+The exact 11-path staged index passes all ten `scripts/verify.sh` gates with
+exit code 0.  Its authoritative integrated molecular counts are 9,220 build
+jobs, 564 umbrella modules, 565 trust-audited files, a 564-module/1,075-
+internal-edge import DAG, 4,074 audited declarations restricted to
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,227 blueprint
+declarations.  English passes on 15 files, and documentation links pass on
+15 files and 10 local links.  Gate 9 skips because `Examples` is absent, and
+gate 10 is clean.  This closes the pending integrated-metric note above.
+
+The identity-canonical joint-transport production freeze is finally 537
+lines/25,541 bytes, SHA-256
+`2677332ccf7896050e72d1aa3f732569f5c92a414270041603f23179647319c3`.
+Root exact-byte strict validation passes.  Only the EOF empty line was
+removed from the provisional 538-line/25,542-byte SHA-256
+`655799e4e8da4c1d114365b8b0378ab39bc794bbfa2a318fc919412c9c51f40c`,
+so its molecular theorem and proof bytes are unchanged.  The production
+joint-measurability and retained-carrier hashes remain
+`614a3c88ff51846ae238a77b5326940c2e6dddb653ed6960f36cc61895a12a14`
+and
+`83f06675661b5ad92c5a80a69165e55f12c6b999dcc343914f9ba39916622bf7`.
+No extra molecular covariance follows: per-branch measurability, literal
+source transport, pairwise operator covariance, and Proposition 5.12 remain
+the active frontier.

@@ -1538,3 +1538,50 @@ provisional SHA-256
 `2ec1ecacfeb86a09573b5381082b4e9da97f038e3a0b026383c54ac1b555af65`
 and 452-line/21,594-byte table entry above.  The paper mapping, order,
 nonclaims, and open Proposition-5.12 frontier are otherwise unchanged.
+
+### Owner-frozen equation-(5.38) analytic and carrier connectors
+
+| Paper location | Lean declaration or surface | Exact scope |
+|---|---|---|
+| Definition 1.6(7), equations (5.17) and (5.38), finite paper-root output measurability | `Boltzmann.HardSphere.definition538PhysicalActualErrorPaperRootSupportedMajorant_full_measurable_of_finiteBranches`; `Boltzmann.HardSphere.definition538PhysicalActualErrorPaperRootRetainedSource_full_measurable_of_finiteBranches`; `Boltzmann.HardSphere.definition538PhysicalActualErrorPaperRootOperator_joint_aestronglyMeasurable_of_full_measurable`; `Boltzmann.HardSphere.definition538PhysicalActualErrorPaperRoot_sourceAndMajorant_joint_aestronglyMeasurable_of_finiteBranches` | `Proposition512Equation538PhysicalActualErrorPaperRootJointMeasurability.lean` is frozen at 301 lines/14,928 bytes, SHA-256 `614a3c88ff51846ae238a77b5326940c2e6dddb653ed6960f36cc61895a12a14`, with two imports, four public theorems, and two private lemmas.  Exact finite enumeration turns per-branch full-output `Measurable` into measurability of the exact realized source series and the supported majorant.  The fixed-root chart gives joint `AEStronglyMeasurable`, and the majorant input remains `|density|`.  Branch output measurability is still explicit. |
+| Equation (5.38), identity-canonical majorant product `L1` | `Boltzmann.HardSphere.definition538PhysicalActualErrorIdentityCanonicalPaperRootSupportedMajorant_fullTail_integrable_of_zeroBoundary_aestronglyMeasurable` | `Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorantJointTransport.lean` is frozen at 537 lines/25,541 bytes, SHA-256 `2677332ccf7896050e72d1aa3f732569f5c92a414270041603f23179647319c3`, with three imports, one public theorem, and six private mechanics.  The supported zero-boundary joint-`L1` theorem is pulled back through the normalized nonroot chart, ordered head-tail split, and exact particle-count/line-count cast.  Its three-region pointwise square preserves the fixed root and both tail blocks, so the identity majorant, absolute-value density, full-tail carrier, and volume are literal.  Joint measurability remains a premise. |
+| Definition 5.26 and equation (5.37), root-fixed retained carrier transport | 21-declaration public surface of `Proposition512Equation538PhysicalRetainedComplementFiberCarrierRelabel.lean` | The module is frozen at 1,248 lines/59,401 bytes, SHA-256 `83f06675661b5ad92c5a80a69165e55f12c6b999dcc343914f9ba39916622bf7`, with two imports and 36 private mechanics.  It exposes zero-based, one-based, and natural root-fixed permutations and inverse/action laws; both exact Definition-5.37 bridges; regular/error pair and retained quotient equivalences; component-label target characterizations; projection commutation; and genuine regular/error discarded-complement-fiber equivalences.  This is a pure-carrier API and supplies no pair-operator covariance. |
+
+Owner-local strict and target builds, import-only API and permitted-axiom
+probes, private-surface and forbidden-token checks, and independent semantic
+audits pass for all three authoritative sources.  Integrated metrics are
+deliberately deferred to the root staged-index verification.
+
+The remaining equation-(5.38) seams are full-output `Measurable` for every
+genuine actual and discarded-majorant branch, concrete literal-source joint
+measurability or its exact transport, and covariance of each strict pair
+operator.  The last item is not a carrier theorem.  The printed pages-48--49
+order remains tail transport and integration for equation (5.38), then
+Proposition 4.5(4) on the integrated `L1` expression, then equation (1.11) on
+the factorial series toward equation (5.39).  Proposition 5.12 remains open.
+
+### Exact 11-path staged-index mapping closure
+
+The exact 11-path staged index passes all ten `scripts/verify.sh` gates with
+exit code 0: 9,220 build jobs, 564 umbrella modules, 565 trust-audited files,
+a 564-module/1,075-internal-edge import DAG, 4,074 axiom-audited declarations
+using only `Classical.choice`, `Quot.sound`, and `propext`, and 6,227
+blueprint declarations.  English passes on 15 files, and documentation links
+pass on 15 files and 10 local links.  Gate 9 has the expected
+`Examples`-absent skip, and gate 10 is clean.  These are the final integrated
+metrics and supersede the pending note above.
+
+The final mapped identity-canonical joint-transport source is 537
+lines/25,541 bytes, SHA-256
+`2677332ccf7896050e72d1aa3f732569f5c92a414270041603f23179647319c3`,
+and passes root exact-byte strict validation.  Its only change from the
+provisional 538-line/25,542-byte SHA-256
+`655799e4e8da4c1d114365b8b0378ab39bc794bbfa2a318fc919412c9c51f40c`
+table entry is removal of the EOF empty line; theorem and proof bytes are
+unchanged.  The joint-measurability and retained-carrier mappings retain
+SHA-256
+`614a3c88ff51846ae238a77b5326940c2e6dddb653ed6960f36cc61895a12a14`
+and
+`83f06675661b5ad92c5a80a69165e55f12c6b999dcc343914f9ba39916622bf7`.
+The mapping scope, pages-48--49 order, remaining measurability/covariance
+seams, and open Proposition 5.12 are otherwise unchanged.

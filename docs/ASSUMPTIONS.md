@@ -2540,3 +2540,75 @@ and 452-line/21,594-byte record.  No mathematical assumption is discharged by
 that formatting-only change: joint measurability and per-pair operator
 covariance retain the scope recorded above, and Proposition 5.12 remains
 open.
+
+### Owner-frozen premise reductions before integrated verification
+
+The following three source freezes pass their owner-local strict, target,
+import-only surface, permitted-axiom, private-surface, forbidden-token, and
+independent semantic gates.  No integrated-project metric is asserted in
+this record.
+
+`Proposition512Equation538PhysicalActualErrorPaperRootJointMeasurability.lean`
+is authoritative at 301 lines/14,928 bytes and SHA-256
+`614a3c88ff51846ae238a77b5326940c2e6dddb653ed6960f36cc61895a12a14`.
+Its two imports expose four public theorems and two private lemmas.  Exact
+finite enumeration proves joint measurability only from full-output
+`Measurable` for every realized actual branch and every discarded-block
+majorant branch.  It neither obtains term measurability from integrability of
+a slice nor extracts it from measurability or integrability of a completed
+sum.  Thus those two branch families remain genuine assumptions.
+
+`Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorantJointTransport.lean`
+is authoritative at 537 lines/25,541 bytes and SHA-256
+`2677332ccf7896050e72d1aa3f732569f5c92a414270041603f23179647319c3`.
+It has three imports, one public theorem, and six private mechanics.  Given
+the existing zero-extended normalized-tail boundary and explicit joint
+`AEStronglyMeasurable`, exact measure-preserving nonroot, head-tail, and
+finite-cast charts transport supported-majorant joint `L1` to the literal
+identity-canonical full-tail pullback.  It does not prove the joint
+measurability premise or the literal signed source measurability.
+
+`Proposition512Equation538PhysicalRetainedComplementFiberCarrierRelabel.lean`
+is authoritative at 1,248 lines/59,401 bytes and SHA-256
+`83f06675661b5ad92c5a80a69165e55f12c6b999dcc343914f9ba39916622bf7`.
+It has two imports, 21 public declarations, and 36 private mechanics.  Its
+zero-, one-, and natural-label root-fixed permutations, Definition-5.37
+bridges, regular/error pair and retained equivalences, target
+characterizations, projection laws, and discarded-complement-fiber
+equivalences are carrier statements only.  In particular, they add no
+covariance law for a strict physical pair operator.
+
+The remaining assumptions are therefore per-branch output `Measurable`, the
+corresponding concrete source joint measurability or its exact transport, and
+pairwise operator covariance/conjugacy.  None licenses cancellation,
+pointwise complementary-flow removal, root integration, or hidden tail-count
+or error-class summation.  The pages-48--49 order remains equation (5.38)
+after exact transport and integration, Proposition 4.5(4) only at integrated
+`L1`, and equation (1.11) afterward toward equation (5.39).  Proposition
+5.12 remains open.
+
+### Exact 11-path staged-index assumption closure
+
+The exact 11-path staged index passes `scripts/verify.sh` gates 1 through 10
+with exit code 0.  It records 9,220 build jobs, 564 umbrella modules, 565
+trust-audited files, a 564-module/1,075-internal-edge import DAG, 4,074
+audited declarations whose only axioms are `Classical.choice`, `Quot.sound`,
+and `propext`, and 6,227 blueprint declarations.  English passes on 15
+files; documentation links pass on 15 files and 10 local links.  Gate 9 skips
+exactly because `Examples` is absent, and gate 10 is clean.  This supersedes
+the pending integrated-verification qualification above.
+
+The authoritative identity-canonical joint-transport source is finally 537
+lines/25,541 bytes, SHA-256
+`2677332ccf7896050e72d1aa3f732569f5c92a414270041603f23179647319c3`.
+Root exact-byte strict validation passes.  Removing the EOF empty line is the
+sole change from the provisional 538-line/25,542-byte SHA-256
+`655799e4e8da4c1d114365b8b0378ab39bc794bbfa2a318fc919412c9c51f40c`;
+all theorem and proof bytes are unchanged.  The joint-measurability and
+retained-carrier sources retain SHA-256
+`614a3c88ff51846ae238a77b5326940c2e6dddb653ed6960f36cc61895a12a14`
+and
+`83f06675661b5ad92c5a80a69165e55f12c6b999dcc343914f9ba39916622bf7`.
+This formatting correction discharges no additional assumption: branch
+output measurability, literal-source joint measurability or transport, strict
+pair-operator covariance, and Proposition 5.12 remain open.

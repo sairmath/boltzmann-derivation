@@ -6246,3 +6246,83 @@ supersedes every provisional reference to SHA-256
 `2ec1ecacfeb86a09573b5381082b4e9da97f038e3a0b026383c54ac1b555af65`
 and 452 lines/21,594 bytes.  The analytic and molecular nonclaims above are
 unchanged, and Proposition 5.12 remains open.
+
+### Owner-frozen joint-measurability, identity transport, and carrier API
+
+Three theorem-facing modules are now owner-frozen, before integrated-project
+metrics are recorded.
+
+- `Proposition512Equation538PhysicalActualErrorPaperRootJointMeasurability.lean`
+  is frozen at 301 lines/14,928 bytes, SHA-256
+  `614a3c88ff51846ae238a77b5326940c2e6dddb653ed6960f36cc61895a12a14`,
+  with two direct imports, four public theorems, and two private coordinate
+  lemmas.  Exact finite enumeration reduces full-output measurability of the
+  realized retained source and supported majorant to measurability of every
+  genuine branch.  The source uses the exact realized-support operator-series
+  equality and its finite-enumeration bridge.  Full-output `Measurable` then
+  composes through the one-based/zero-based equivalence, ordered head-tail
+  append, and fixed-root molecule assembly to joint `AEStronglyMeasurable`.
+  The majorant still acts on the literal pointwise absolute value of the
+  density.  Per-branch full-output `Measurable` is not constructed.
+- `Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorantJointTransport.lean`
+  is frozen at 537 lines/25,541 bytes, SHA-256
+  `2677332ccf7896050e72d1aa3f732569f5c92a414270041603f23179647319c3`,
+  with three direct imports, one public theorem, and six private mechanics.
+  The zero-boundary supported-majorant joint-`L1` theorem is transported by
+  the normalized nonroot chart times the identity, the exact head-tail
+  measurable equivalence, and the particle-count/line-count finite cast.
+  A three-region pointwise square preserves the fixed root, retained nonroot
+  block, and discarded tail.  The conclusion is therefore `Integrable` for
+  the literal identity-canonical supported majorant, unchanged absolute-value
+  density, full-tail carrier, and volume.  Joint `AEStronglyMeasurable`
+  remains explicit.
+- `Proposition512Equation538PhysicalRetainedComplementFiberCarrierRelabel.lean`
+  is frozen at 1,248 lines/59,401 bytes, SHA-256
+  `83f06675661b5ad92c5a80a69165e55f12c6b999dcc343914f9ba39916622bf7`,
+  with two direct imports, 21 public declarations, and 36 private mechanics.
+  Its pure-carrier API exposes root-fixed zero-based, one-based, and natural
+  relabelings; inverse and root/tail action laws; the exact Definition-5.37
+  bridges; regular/error pair and retained quotient equivalences; public
+  component-label target characterizations; both projection squares; and
+  regular/error discarded-complement-fiber equivalences.  It asserts no
+  operator covariance.
+
+Owner-local strict warnings-as-errors builds, target builds, import-only
+surface and permitted-axiom probes, private-surface checks, forbidden-token
+checks, and independent semantic audits pass for all three freezes.  No
+integrated metric is claimed here.  The active seams are the two families of
+per-branch full-output measurability, transport or direct construction of the
+literal source joint measurability, and pointwise covariance of each strict
+pair operator.  The carrier equivalences do not imply that covariance.
+
+The locked pages-48--49 sequence remains exact: establish equation (5.38) by
+tail reordering and genuine integration, apply Proposition 4.5(4) only to the
+integrated `L1` expression, and use equation (1.11) only afterward on the
+factorial tail series toward equation (5.39).  Proposition 5.12 remains open.
+
+### Exact 11-path staged-index integrated closure
+
+The exact 11-path staged index passes all ten `scripts/verify.sh` gates with
+exit code 0.  The authoritative integrated counts are 9,220 build jobs, 564
+umbrella modules, 565 trust-audited files, a 564-module/1,075-internal-edge
+import DAG, 4,074 axiom-audited declarations depending only on
+`Classical.choice`, `Quot.sound`, and `propext`, and 6,227 blueprint
+declarations.  English passes on 15 files, and documentation links pass on
+15 files and 10 local links.  Gate 9 records the expected skip because the
+`Examples` tree is absent, and gate 10 is clean.  These results supersede the
+pending integrated-metric note above.
+
+The final authoritative freeze of
+`Proposition512Equation538PhysicalActualErrorIdentityCanonicalPaperRootMajorantJointTransport.lean`
+is 537 lines/25,541 bytes, SHA-256
+`2677332ccf7896050e72d1aa3f732569f5c92a414270041603f23179647319c3`.
+Root exact-byte strict validation passes.  Only its EOF empty line was
+removed, so every theorem and proof byte is unchanged.  This supersedes the
+provisional 538-line/25,542-byte SHA-256
+`655799e4e8da4c1d114365b8b0378ab39bc794bbfa2a318fc919412c9c51f40c`
+record above.  The joint-measurability and retained-carrier hashes remain
+`614a3c88ff51846ae238a77b5326940c2e6dddb653ed6960f36cc61895a12a14`
+and
+`83f06675661b5ad92c5a80a69165e55f12c6b999dcc343914f9ba39916622bf7`,
+respectively.  The remaining analytic and operator-covariance seams and the
+open Proposition 5.12 frontier are unchanged.
