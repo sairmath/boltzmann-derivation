@@ -7339,3 +7339,37 @@ Proposition 5.12 remains open: the regular class-first boundary, the
 FullFlow/L1 family, the off-support target vanishing, the
 dominated-convergence inputs, the canonical actual `L1` data, and the
 Definition-5.7(2c) source invariance all remain.
+
+## Finiteness of the realized regular fixed-tail index
+
+`Boltzmann/HardSphere/Proposition512Equation537PhysicalPaperRootRealizedRegularTailFinite.lean`
+proves that the paper-root support-only regular fixed-tail index is finite, and
+uses it to discharge two of the three fields of the realized regular
+integral-reindexing boundary.
+
+The broad regular fixed-tail index was already known to be finite.  The
+realized index has the same four coordinates with the last two cut down to the
+classes actually realized by paper-root created classes, and each cut is a
+subtype transport.  The realized regular pair class injects into the broad
+regular pair quotient by forgetting that its representative lies in the
+realized range; the realized complement fiber is a subtype of the realized
+pair class; and the realized placement fiber is a subtype of the broad
+placement fiber.  The last of these needed
+`definition537PhysicalRegularTailPlacementFiber_finite`, which was private to
+the broad finiteness module and is now public with its statement and proof
+unchanged.
+
+`...RealizedRegularIntegralReindexingBoundary.of_termIntegrable` is the
+consequence: the boundary is constructed from termwise integrability alone,
+because countability of its carrier and summability of its integrated norms
+are now theorems.
+
+This is a removal of two hypotheses, not a change of shape.  Both deleted
+fields are proved outright from finiteness; the third field is carried through
+unchanged, and no other input of any downstream endpoint is affected.
+
+The recorded route from the previous entry is thereby completed.  What remains
+open on the regular class-first boundary is its Penrose block, its source
+factorization, the termwise integrability inside its integral reindexing, its
+local orbit on realized support, and its shifted product-norm summability;
+Proposition 5.12 remains open.

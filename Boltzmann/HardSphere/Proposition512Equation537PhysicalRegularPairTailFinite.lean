@@ -665,7 +665,10 @@ theorem definition510Equation517PhysicalErrorDiscardedComplementFiber_finite
     (anchoredDiscardedToErrorComplementFiber retained)
     (anchoredDiscardedToErrorComplementFiber_surjective retained)
 
-private theorem regularTailPlacementFiber_finite
+/-- The residual placement fiber of one admissible regular tail subset is
+finite: it is either empty or the surjective image of the finite nonroot-line
+permutation family of any of its anchors. -/
+theorem definition537PhysicalRegularTailPlacementFiber_finite
     {parameters : Definition57Parameters} {ell s n : ℕ}
     {definition511Class : Definition511F parameters ell s}
     (subset : Definition537PhysicalRegularAdmissibleTailSubset
@@ -700,7 +703,7 @@ theorem definition537PhysicalRegularPairTailFiberIndex_finite
       (subset : Definition537PhysicalRegularAdmissibleTailSubset
         n definition511Class) :
       Finite (Definition537PhysicalRegularTailPlacementFiber subset) :=
-    regularTailPlacementFiber_finite subset
+    definition537PhysicalRegularTailPlacementFiber_finite subset
   letI (definition511Class : Definition511F parameters ell s)
       (subset : Definition537PhysicalRegularAdmissibleTailSubset
         n definition511Class)
