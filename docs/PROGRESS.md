@@ -7197,3 +7197,38 @@ identity, and the equation-(5.26) pair classes are quotients by
 label-preserving physical isomorphism, which does not identify a class with
 its relabeling.  So the pointwise covariance cannot be definitional and a
 genuine invariance input is required.
+
+## The equation-(5.37) covariance as a Definition-5.7(2c) source invariance
+
+`Boltzmann/HardSphere/Definition537OrderPreservingSourceInvariance.lean`
+restates the last residual of the equation-(5.37) subset covariance as a
+single property of the source data.
+
+The reduction had left a pointwise identity indexed by an admissible tail
+subset, a placement in its fiber, and a tail configuration.  The previous
+module identified the map that identity compares along as a Definition-5.7(2c)
+order-preserving non-root relabeling.  `Definition57OrderPreservingRelatedRetainedClass`
+records when two strict retained classes have representatives related by such
+a relabeling, and `definition537OrderPreservingRelated_normalize` proves a
+class carrying an admissible tail subset is so related to its normalization.
+
+`Definition536Equation517PhysicalRetainedActualErrorOrderPreservingInvariance`
+is the resulting source-level property: the retained actual-error source
+operator depends on its retained class only up to Definition-5.7(2c)
+relabeling.  It implies the pointwise covariance at every pair of admissible
+tail subsets, and hence, through the previously landed constructor, the
+support-conditional subset covariance boundary.
+
+This is a change of shape, not a removal of a hypothesis.  The invariance is a
+visible named assumption and nothing becomes unconditional.  It is also,
+deliberately, logically stronger than the pointwise family it discharges,
+because it quantifies over all related pairs of retained classes rather than
+only over those arising from an equation-(5.37) normalization.  It is stated
+that way because that is the form the paper asserts and the form in which it
+could be established once for the source data.
+
+What has been achieved across the equation-(5.37) covariance line is a change
+of the residual assumption from an equality of series of integrals, indexed by
+subsets, to one invariance property of the source operators with no analytic
+content.  What has not been achieved is any proof of that invariance.
+Proposition 5.12 remains open.
