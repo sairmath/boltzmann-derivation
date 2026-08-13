@@ -7373,3 +7373,36 @@ open on the regular class-first boundary is its Penrose block, its source
 factorization, the termwise integrability inside its integral reindexing, its
 local orbit on realized support, and its shifted product-norm summability;
 Proposition 5.12 remains open.
+
+## The regular class-first boundary from termwise integrability
+
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalPaperRootRealizedRegularClassFirstFinite.lean`
+carries the finiteness result of the previous entry up to the class-first
+level.
+
+`...RealizedRegularClassFirstBoundary.of_termIntegrable` constructs the
+paper-root regular class-first boundary with its integral-reindexing input
+reduced to integrability of each realized regular source tail term.  A user of
+the equation-(5.33) endpoint no longer supplies a packaged reindexing boundary
+at every ambient tail count.
+
+Two hypotheses are removed and nothing else moves.  The Penrose block, the
+source factorization, the local orbit on realized support, and the shifted
+product-norm summability are carried through verbatim.
+
+It is worth recording why finiteness stops here.  The shifted carrier is
+indexed by a Definition-5.11 regular class together with a tail count ranging
+over all of the natural numbers.  The class factor is finite, but the tail
+factor is not, so the shifted product-norm summability is a genuine analytic
+statement and cannot be obtained the way the two reindexing fields were.
+
+A survey done for this entry records one further fact for the regular branch.
+The regular local orbit boundary carries an `aggregateCovariance` field, of
+type `Definition537PhysicalPaperRootRealizedRegularSubsetAggregateCovarianceBoundary`,
+which is the regular counterpart of the equation-(5.37) subset covariance that
+the actual branch reduced to a Definition-5.7(2c) source invariance.  The
+reduction machinery built for the actual branch is stated for the error
+retained classes and their placement fibers, so a regular analogue would need
+the corresponding regular constructions; none of that is claimed here.
+
+Proposition 5.12 remains open.
