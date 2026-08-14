@@ -502,7 +502,10 @@ private theorem anchoredDiscardedToRegularComplementFiber_surjective
   refine ⟨⟨retainedIso.symm⟩, ?_⟩
   exact ⟨PhysicalLabeledMoleculeIso.refl pair.discarded⟩
 
-private theorem regularDiscardedComplementFiber_finite
+/-- Every broad strict physical regular discarded-complement fiber is finite,
+with no support, coverage, or realization premise.  This is the regular twin of
+`definition510Equation517PhysicalErrorDiscardedComplementFiber_finite`. -/
+theorem definition510Equation517PhysicalRegularDiscardedComplementFiber_finite
     {N ell s : ℕ} {parameters : Definition57Parameters}
     (retained : Definition510Equation517PhysicalRegularRetainedClass
       N ell s parameters) :
@@ -711,7 +714,8 @@ theorem definition537PhysicalRegularPairTailFiberIndex_finite
       Finite
         (Definition510Equation517PhysicalRegularDiscardedComplementFiber
           placement.1.1) :=
-    regularDiscardedComplementFiber_finite placement.1.1
+    definition510Equation517PhysicalRegularDiscardedComplementFiber_finite
+      placement.1.1
   infer_instance
 
 /-- The exact pair-to-tail equivalence transports the same finite result to
