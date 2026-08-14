@@ -7738,3 +7738,39 @@ object is not available, is not constructed here, and is the concrete thing to
 weigh against the alternative recorded earlier, namely a paper-root recurrence
 boundary that replaces the concrete source assembly by the two paper-root
 bridges.  Proposition 5.12 remains open.
+
+## Equation (5.33) at one paper root at the first layer, from inputs on both sides
+
+`Boltzmann/HardSphere/Proposition512Equation533PaperRootBothSideInputsEndpoint.lean`
+finishes what the regular-inputs entry started: the first-layer endpoint now
+reads reduced inputs on the actual side as well.
+
+The paper-root actual Tonelli assembly is replaced by the inputs of its
+branch-measurability constructor: the realized-support family, the paper-root
+majorants, the full-flow bridge, the Tonelli bridge, the realization chart, the
+tail integral boundaries, per-branch measurability of the majorant, and
+measurability of the signed actual terms.  The upper integrability family is
+shared with the endpoint and the positive/signed compatibility is the one the
+dynamics data generates.
+
+This is a change of shape, not a removal of a hypothesis: the replacement
+inputs construct the assembly, so the new premise set is at least as strong as
+the old one.  What is gained is that both branches now read inputs at the level
+at which the operators and measurability conditions are actually supplied.  The
+displayed conclusion is the same statement at the constructed assembly.
+
+This entry also sizes the structural option left open by the previous one, so
+the estimate is on record.  Connecting the two actual-error presentations needs
+a full-flow `Definition510Equation517PhysicalErrorMajorantBoundary` built from
+paper-root data.  Comparing the two structures field by field, the paper-root
+majorant supplies the enumeration, the discarded blocks, and the termwise `O1`
+bound, and the paper-root full-flow bridge supplies exactly the two fields the
+paper-root majorant lacks, namely complementary-flow summability and equation
+(5.6).  What does not match is the fiber carrier: the generic boundary
+enumerates `Definition510Equation517PhysicalErrorDiscardedComplementFiber` of
+the retained class, while the paper-root one enumerates the realized complement
+fiber.  Identifying those two is the realized-versus-broad question the library
+deliberately does not settle, so this option is not a small one and should not
+be started without deciding that question first.
+
+Proposition 5.12 remains open.
