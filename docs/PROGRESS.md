@@ -8376,3 +8376,43 @@ where the current work stops and where Proposition 5.12 is still open.  Then the
 layered estimates of Sections 9-15, none of which is started.
 
 Proposition 5.12 remains open.
+
+## The equation-(1.18) error, defined rather than assumed
+
+The Theorem 1 survey left one question unanswered: whether the library has a
+concrete `s`-particle correlation function to build the paper's error out of.
+It does, and more of (1.18) than expected is already present.
+
+`Boltzmann.Statistical.rescaledCorrelation` is equation (1.11) verbatim --
+`ε^{(d-1)s}` times the factorial sum of tail integrals of the sector densities --
+checked line by line against the locked statement.  `productDensity` is the
+product of a one-particle density over the particles, and `nonoverlapIndicator`
+is the indicator of `D_s^ε`.  All three ingredients of the left-hand side of
+(1.18) therefore exist.
+
+So the error is now defined instead of assumed.  `correlationErrorL1` is the
+`L¹` distance between the rescaled correlation function and the product
+comparison density, and `boltzmannProductComparison` is that comparison density.
+This is a definition, not a bound: nothing here asserts any inequality, and the
+Theorem 1 candidate is untouched.  Its `correlationError` field is still an
+abstract nonnegative real; replacing it belongs to a statement freeze, not to
+this step, and doing it here would have meant deciding the interface unilaterally.
+
+What is still missing, and it is one thing rather than several.  The library has
+no Boltzmann equation and no notion of a solution to it, so `f(t, ·)` cannot be
+produced -- this file takes the one-particle density as a plain argument and says
+nothing about where it comes from.  That is the remaining gap between the
+concrete error and the paper's statement.
+
+One convention had to be chosen and is documented in the file rather than left
+implicit.  Both densities are `ℝ≥0∞`-valued, so the integrand is the symmetric
+truncated difference.  Where both values are finite that is the absolute
+difference, which is what `L¹` means in (1.18), and
+`absoluteDifference_eq_ofReal_abs` proves the identification.  Where a value is
+infinite it is not: two infinite values give zero rather than an undefined
+quantity.  Any downstream use has to carry finiteness, and this file does not
+supply it.  The vanishing criterion `correlationErrorL1_eq_zero_iff` needs
+measurability of the integrand as an explicit premise, which is also not
+supplied.
+
+Proposition 5.12 remains open.
