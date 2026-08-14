@@ -8133,3 +8133,46 @@ whose premise is stronger and whose body is a rebinding is repackaging, so it
 was not written.
 
 Proposition 5.12 remains open.
+
+## The projection half of the regular equation-(5.37) support hypothesis
+
+The regular branch of the equation-(5.37) covariance reduction was already
+carried down to a pointwise identity, but at the cost of a named hypothesis
+that the error branch does not need: the ambient label action has to preserve
+membership in the range of the paper-root pair-to-retained map, because on the
+regular branch that membership sits in the type of a realized placement rather
+than in a premise.  The hypothesis was recorded and left unproved.
+
+That map is a composite, so the hypothesis decomposes into three obligations:
+an ambient action on the paper-root realized created carrier, compatibility of
+that action with the inclusion into the broad pair classes, and naturality of
+the pair-to-retained projection.  This step supplies the third, and the piece
+of arithmetic it turns on.
+
+The arithmetic is that an admissible ambient normalization permutation
+restricts to a bijection of the ambient label window.  The structure's bound
+field gives only that the window is mapped into itself; the reverse inclusion
+is a counting argument, since an injection preserves the cardinality of a
+finite set.  It matters because a pair representative pins its discarded label
+set to the complement of the retained label set inside that window, and a
+complement is preserved by an injective image only when the ambient set is.
+
+With that in hand the action on pair representatives is available.  Its
+retained half is the existing retained-representative action, and its discarded
+half is plain postcomposition: every discarded certificate except the
+complement identity depends on the molecule only through its data, which
+postcomposition leaves unchanged.  The action respects componentwise physical
+equivalence, so it descends to the equation-(5.26) pair class, and the retained
+projection is then natural for it -- representativewise, by definition, once
+both sides are unfolded.
+
+What remains of the support hypothesis is the paper-root half: an ambient
+action on the realized created carrier, and the square relating it to the broad
+inclusion.  That is where the paper-root support condition actually lives, and
+nothing here touches it.  The hypothesis
+`Definition537PhysicalPaperRootRealizedRegularNormalizationSupport` is still
+stated, still assumed, and still not discharged; what changed is that the part
+of it about the projection is now a theorem rather than something folded into
+the assumption.
+
+Proposition 5.12 remains open.
