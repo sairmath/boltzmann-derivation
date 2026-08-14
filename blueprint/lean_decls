@@ -6481,3 +6481,10 @@ Boltzmann.Kinetic.bolNorm_mono
 Boltzmann.Kinetic.BolNormBounded
 Boltzmann.Kinetic.bolNorm_ne_top_of_bounded
 Boltzmann.Kinetic.BolNormBounded.mono
+Boltzmann.Kinetic.TimeDependentDensity
+Boltzmann.Kinetic.transportDensity
+Boltzmann.Kinetic.transportDensity_zero
+Boltzmann.Kinetic.transportDensity_apply
+Boltzmann.Kinetic.mildDuhamelIntegrand
+Boltzmann.Kinetic.MildBoltzmannSolution
+Boltzmann.Kinetic.MildBoltzmannSolution.duhamel_zero

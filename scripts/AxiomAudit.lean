@@ -4533,3 +4533,10 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Kinetic.BolNormBounded
 #print axioms Boltzmann.Kinetic.bolNorm_ne_top_of_bounded
 #print axioms Boltzmann.Kinetic.BolNormBounded.mono
+#print axioms Boltzmann.Kinetic.TimeDependentDensity
+#print axioms Boltzmann.Kinetic.transportDensity
+#print axioms Boltzmann.Kinetic.transportDensity_zero
+#print axioms Boltzmann.Kinetic.transportDensity_apply
+#print axioms Boltzmann.Kinetic.mildDuhamelIntegrand
+#print axioms Boltzmann.Kinetic.MildBoltzmannSolution
+#print axioms Boltzmann.Kinetic.MildBoltzmannSolution.duhamel_zero
