@@ -8790,3 +8790,35 @@ So the accurate statement is that the trace half of the obligation is done and
 the assumptions stand unchanged.  The ledger says the same.
 
 Proposition 5.12 remains open.
+
+## The physical base transports, three of four ingredients
+
+The equation-(5.25) created predicate asks for a physical base, a selection
+forest over it, a schedule, and a creation trace.  The base is now the third of
+those to become transportable.
+
+It was cheaper than expected.  The physical base is a full one-layer C-molecule
+with two certificates stacked on it: no initial links, and every exact component
+inside the printed particle and recollision bounds.  The first is a statement
+about the incidence link count; the second reads the incidence structure and the
+well-formedness certificate.  Relabeling moves neither, so both transport with
+no argument at all, and fullness of the particle set was already handled when
+the underlying molecule was relabeled.  All three results in the file hold by
+`rfl`, including the square saying the projection to the underlying full
+molecule commutes with relabeling -- which is the one downstream needs, since
+the Penrose forest and every creation trace are formed on that projection rather
+than on the physical base.
+
+The count, again exactly.  Three of the four ingredients are covered: base,
+schedule, trace.  The selection forest has not been attempted, and it is the one
+with real structure -- its underlying finite set of overlaps would ride along the
+carrier equivalence, but a forest carries tree conditions on top of that set and
+those have not been looked at.  Beyond the created predicate, the split
+transport still needs its source representative and its retained/discarded
+restriction realization.
+
+Both named assumptions therefore stand unchanged.  Nothing in this file or the
+three before it has removed either of them; what they have done is reduce what
+would have to be supplied to construct an inhabitant.
+
+Proposition 5.12 remains open.
