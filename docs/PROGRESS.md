@@ -7555,3 +7555,47 @@ Nothing becomes unconditional.  The invariance, the support transport, the
 termwise integrability, the representative witnesses, the orbit boundaries, and
 the shifted product-norm summability all remain visible named assumptions, and
 Proposition 5.12 remains open.
+
+## Product summability of the regular shifted orbit term from rowwise summability
+
+`Boltzmann/HardSphere/Definition538RealizedRegularShiftedProductSummability.lean`
+removes the product structure from the last analytic field of the paper-root
+regular class-first boundary.
+
+That field asks for absolute summability of the zero-extended shifted orbit
+term over the product of the Definition-5.11 regular quotient with the tail
+counts.  The quotient is finite and the tail counts are not, so the product
+statement reduces to a per-class statement in the tail count.
+`...ClassFirstBoundary.of_rowSummable` supplies the boundary from that rowwise
+form.
+
+This is a change of shape of one field.  The rowwise summability is a genuine
+estimate and remains an input; every other field is carried through verbatim.
+
+The rest of this entry records why the corresponding actual-branch derivation
+does not port, so the search is not repeated.  On the actual branch, rowwise
+summability is derived in
+`Proposition512Equation538PhysicalActualErrorAutomaticShiftedSummabilityClassFirst`
+from source-tail-marginal bridges together with a nonroot integral-`tsum`
+boundary, finiteness of the Definition-5.11 error quotient, and a finite
+permutation sum with the triangle inequality.  Two things block the regular
+analogue.
+
+First, the regular branch has no standalone equation-(5.38) source-tail-marginal
+bridge.  The statement that a supported factorized full-tail integral equals an
+unweighted nonroot integral at the chosen normalized representative exists only
+as the field `supportedPlacementFullTail_eq_nonrootPhysical` of the
+equation-(5.39) regular support bridge, and that bridge contains the class-first
+boundary as its own `classFirst` field, so using it to build the class-first
+boundary would be circular.  The actual branch avoids exactly this circularity
+by having its bridge as a separate equation-(5.38) object with its own
+provenance.
+
+Second, the regular permutation carrier depends on the tail count:
+`permutationSum` sums over the nonroot-line permutations of the anchor of the
+tail-dependent realized placement, whereas the actual branch sums over the
+fixed chosen normalized representative of the class.  So even with a bridge,
+the uniformity in the tail count that the actual proof exploits is not
+available in the same form.
+
+Proposition 5.12 remains open.
