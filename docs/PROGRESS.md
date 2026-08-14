@@ -7599,3 +7599,34 @@ the uniformity in the tail count that the actual proof exploits is not
 available in the same form.
 
 Proposition 5.12 remains open.
+
+## Off-support vanishing of the regular target term, reduced to the integrand
+
+`Boltzmann/HardSphere/Definition539RealizedRegularTargetVanishing.lean` reduces
+the off-support target vanishing input, carried by the support-aware regular
+bridge and by both paper-root equation-(5.33) endpoints, from an equality about
+a finite permutation sum of integrals to a pointwise vanishing of the post-`L1`
+tail summand.
+
+A reading of the locked paper, pages 48 and 49, settles two things about this
+input that were previously unclear, and both are worth recording.
+
+It is not a step of the paper.  The sums of (5.36) to (5.38) range over
+molecules that fit the ambient count, `p(M)` contained in `[s+n]`, and after the
+order of summation is switched in (5.38) the inner sum simply starts at
+`n = |M|_p - s`.  Nothing there asserts that a class contributes zero at a tail
+count where it is unsupported: classes that do not fit are absent from the index
+set rather than present with value zero.  The condition is an artifact of this
+formalization's design, which sums the source over every class and tail count
+and extends it by zero off realized support, and therefore needs the target side
+to vanish there for the two sides to match.
+
+It is also not derivable inside the library.  The target `k`-term is built from
+the artificial Penrose family, while realized support is a property of the
+ambient source data.  The two are independent inputs, so no argument from
+existing content can connect them; it is a genuine compatibility hypothesis
+between them.
+
+The reduction is therefore a change of shape only.  The residual assumption no
+longer mentions a finite sum, an inverse factorial, a root rescaling, or an
+integral, but it is still an assumption, and Proposition 5.12 remains open.
