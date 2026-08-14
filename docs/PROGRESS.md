@@ -9534,3 +9534,39 @@ attempt after the obstacle was named precisely, and neither needed new
 mathematics.
 
 Proposition 5.12 remains open.
+
+## The blocked step, unblocked: it was the measurability, not the integral
+
+The step that resisted three restructurings last time is proved.  The diagnosis
+recorded then was wrong, and the correction is the useful part of this entry.
+
+Last time the timeout was attributed to `lintegral_congr` unifying against an
+explicitly stated goal, and the recorded guess was that unfolding the named
+integrand definition was to blame.  Neither was right.  Isolating the pieces one
+at a time showed the blowup in a place that had not been suspected: the
+*measurability hypothesis*.  Obtaining measurability in the normal by composing
+the existing two-variable measurability with a constant-pair map is what times
+out, and it times out on its own, with no integral anywhere in the statement.
+
+Proving that measurability directly fixes it.  The direct proof mirrors the
+two-variable one -- kernel, first outgoing point, second outgoing point, then
+multiply -- and takes the same shape, so nothing about it is clever; it simply
+never asks Lean to unify a composition against the product measurable structure.
+
+With that in hand the rest went through as written: the change of variables is
+the reflection invariance applied to the measurable integrand, and the composed
+statement is that plus the pointwise rewriting proved last time.  The first of
+the two changes of variables in the gain/loss exchange is now done.
+
+The lesson worth keeping is about diagnosis rather than about this proof.  Three
+restructurings were spent on the wrong suspect because the error location -- a
+`rw` or an `exact` inside a tactic block -- was read as pointing at the step that
+failed.  It was pointing at the term whose elaboration ran out of budget, which
+was a hypothesis constructed several lines earlier.  Isolating each `have` into
+its own standalone declaration found it in one pass.
+
+Still to do for the exchange: the collision-map change of variables at a fixed
+normal, and then the Tonelli work to combine the velocity integrals.  No
+gain/loss equality and no mass-conservation statement is asserted yet.
+
+Proposition 5.12 remains open.
