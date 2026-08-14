@@ -8718,3 +8718,39 @@ where the schedule's orientation flipped, and nothing here claims it.  The
 ledger records the reduction in those terms.
 
 Proposition 5.12 remains open.
+
+## Two of the three ingredients for retagging
+
+The retagging of a Penrose creation trace needs three things: the chain to
+survive relabeling, the cumulative reverse map to be comparable across it, and
+the two roles of a creation to be exchangeable where an overlap flipped.  Two of
+those are now proved, and the third was already in the library.
+
+A labeled O-creation survives postcomposition of both labelings.  The creation
+certificate itself lives on the molecule data, which postcomposition leaves
+definitionally unchanged, and the one labeled field goes through because
+`transportLabeling` reads only the line equivalence.  Chains then follow by the
+obvious induction.
+
+The cumulative reverse map is literally unchanged by relabeling --
+`LabeledOCreationChain.edgeToStart_postcomposeLabels` -- and that is what makes
+the ancestry conditions comparable across a relabeling at all.  Without it the
+two sides of the tag would live on different maps and there would be nothing to
+compare.
+
+For the exchange, `ODeletion.swapSite` was already there, so only its lift to
+the labeled layer was written: `LabeledOCreation.swapSite`, which keeps the edge
+map and exchanges the two replacement edges.  Its labeling condition needs no
+argument, again because `transportLabeling` reads only the line equivalence.
+The three `simp` lemmas record exactly what the exchange does and does not move,
+since that is what the retagging induction will have to line up.
+
+What is still not done is the induction itself: rebuilding a
+`Definition510TaggedCreationChain` against the reoriented schedule, applying the
+exchange at the positions where the orientation flipped and leaving the others
+alone.  The pieces now line up for it -- the ancestry fields bind first
+replacement to first edge, the exchange swaps the replacements, and the
+reorientation swaps the edges -- but lining up is not proving, and this entry
+claims only the ingredients.
+
+Proposition 5.12 remains open.
