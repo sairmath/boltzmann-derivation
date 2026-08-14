@@ -4543,3 +4543,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Kinetic.PaperBoltzmannSolution
 #print axioms Boltzmann.Kinetic.PaperBoltzmannSolution.characteristic_base
 #print axioms Boltzmann.Kinetic.MildBoltzmannSolution.of_paper
+#print axioms Boltzmann.Main.maxwellianSupBound
+#print axioms Boltzmann.Main.concreteMainStatementModel
+#print axioms Boltzmann.Main.concreteMainStatementModel_correlationError
+#print axioms Boltzmann.Main.concreteMainStatementModel_paperBoltzmannSolution
