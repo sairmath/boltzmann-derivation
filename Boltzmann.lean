@@ -525,6 +525,7 @@ import Boltzmann.HardSphere.TruncatedDynamics
 import Boltzmann.Kinetic.BolNorm
 import Boltzmann.Kinetic.CollisionOperator
 import Boltzmann.Kinetic.FreeTransport
+import Boltzmann.Kinetic.Mass
 import Boltzmann.Kinetic.MildSolution
 import Boltzmann.Kinetic.PaperSolution
 import Boltzmann.Main.ConcreteModel
