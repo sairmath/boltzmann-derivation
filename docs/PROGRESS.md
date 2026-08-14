@@ -8650,3 +8650,32 @@ The component-distinctness side condition still has not been proved, only
 observed to depend on data alone and to be symmetric.
 
 Proposition 5.12 remains open.
+
+## The overlap carrier and its schedule transport
+
+Two more stages of the creation-trace obligation, and one promise kept.
+
+`definition510PossibleOverlapRelabelEquiv` lifts the orientation-swap bijection
+from canonical joinable pairs to Penrose possible overlaps.  The extra condition
+an overlap carries is that its two edges lie in different components of the
+base, and that condition survives: the component map reads only the incidence
+structure, which relabeling leaves definitionally unchanged, and a disequality
+is symmetric, so the order-preserving case transfers it verbatim and the
+order-reversing case reads it backwards.  The previous entry recorded this as an
+observation about the definitions rather than a lemma; it is now a lemma, in
+both directions of the equivalence.
+
+`definition510OverlapScheduleRelabel` then carries a schedule across.  A
+schedule is a duplicate-free list of possible overlaps whose underlying finite
+set is the prescribed one, so mapping along the equivalence preserves duplicate
+freeness and sends the prescribed set to its image, and the transported schedule
+enumerates the same number of overlaps.
+
+What remains of the obligation is the part that was always going to be the
+mathematical one: transporting the tagged creation chain along the orientation
+swap.  Everything up to it is now carrier bookkeeping that has been done -- the
+pair equivalence, the base-molecule relabeling, the compatibility square, the
+overlap carrier, the schedule -- and the chain is where the Penrose construction
+itself has to be shown to commute with reorienting an overlap.
+
+Proposition 5.12 remains open.
