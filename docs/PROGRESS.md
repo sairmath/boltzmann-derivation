@@ -8176,3 +8176,51 @@ of it about the projection is now a theorem rather than something folded into
 the assumption.
 
 Proposition 5.12 remains open.
+
+## Tracing the paper-root half of the regular (5.37) support hypothesis
+
+The previous step proved the projection half of the regular equation-(5.37)
+support-transport hypothesis and left the paper-root half.  Tracing that half to
+its root shows it is not one obligation but two, of very different character,
+and only one of them is within reach of the label action.
+
+The realized pair carrier is the range of the equation-(5.26) forward map on
+paper-root created classes.  Preserving realized membership therefore needs an
+action on paper-root created classes, and naturality of the forward map for it.
+
+The action splits again.  Membership in the equation-(5.25) created carrier is
+an existential over a physical base, a selection forest, and a certified
+creation realization with the given literal target.  Relabeling the target means
+relabeling the base and transporting the whole creation trace.  That is the
+standing creation-trace transport obligation of the development; the label
+action cannot supply it, and pretending otherwise would be the kind of quiet
+strengthening this project is set up to avoid.  It is now a named, unproved
+hypothesis, `Definition510Equation525PhysicalCreatedPredicateAmbientInvariant`,
+and a row in the assumption ledger.
+
+Given that hypothesis, the rest of the action is proved here: it acts on created
+representatives, respects physical equivalence, and descends to created classes.
+And the genuinely provable content is the restriction to the paper-root
+subcarrier, which needs no further assumption at all.  The paper-root condition
+says the root labels form the initial segment `[s]`, an admissible ambient
+permutation fixes every label of `Finset.Icc 1 s`, so the root label set is
+fixed pointwise and the condition survives.
+
+The forward-map naturality is not stated, and the reason is worth recording for
+whoever takes it next.  The forward map is defined through a *selected* split,
+so naturality cannot be checked against the selection: the selection is a choice
+and need not commute with anything.  The available route is the
+choice-independence theorem, which identifies the forward map with the pair
+projection of every explicit split boundary, together with a proof that the
+relabeling of a split is again a split.
+
+Net effect on the assumption count, stated plainly.  Nothing was discharged.
+`Definition537PhysicalPaperRootRealizedRegularNormalizationSupport` is still
+stated and still assumed, and one new named hypothesis now exists.  What changed
+is that the opaque range-membership condition has been resolved into named
+pieces, two of which are now theorems -- the projection naturality from the
+previous step, and the paper-root restriction here -- while the two that remain
+are the creation-trace transport and the split naturality, both of which sit at
+the equation-(5.25)/(5.26) layer where the paper actually has content.
+
+Proposition 5.12 remains open.
