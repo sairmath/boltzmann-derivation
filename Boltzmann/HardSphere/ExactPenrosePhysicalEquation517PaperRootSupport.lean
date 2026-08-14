@@ -42,7 +42,12 @@ abbrev Definition510Equation517PhysicalPaperRootRealizedErrorPairClass
         N ell s parameters s_le_N two_le_Lambda //
     Definition510Equation526PhysicalPairClassIsError pairClass.1}
 
-private def definition510Equation517PhysicalPaperRootRealizedRegularPairToBroad
+/-- The paper-root realized regular pair carrier includes into the broad
+regular pair classes by forgetting the realized-range certificate.
+
+Made public so that the composite defining realized retained support can be
+unfolded outside this module.  Statement and proof are unchanged. -/
+def definition510Equation517PhysicalPaperRootRealizedRegularPairToBroad
     (two_le_Lambda : 2 ≤ parameters.Lambda)
     (pairClass : Definition510Equation517PhysicalPaperRootRealizedRegularPairClass
       N ell s parameters s_le_N two_le_Lambda) :
@@ -50,7 +55,12 @@ private def definition510Equation517PhysicalPaperRootRealizedRegularPairToBroad
       N ell s parameters :=
   ⟨pairClass.1.1, pairClass.2⟩
 
-private def definition510Equation517PhysicalPaperRootRealizedErrorPairToBroad
+/-- The paper-root realized exact-error pair carrier includes into the broad
+exact-error pair classes by forgetting the realized-range certificate.
+
+Made public so that the composite defining realized retained support can be
+unfolded outside this module.  Statement and proof are unchanged. -/
+def definition510Equation517PhysicalPaperRootRealizedErrorPairToBroad
     (two_le_Lambda : 2 ≤ parameters.Lambda)
     (pairClass : Definition510Equation517PhysicalPaperRootRealizedErrorPairClass
       N ell s parameters s_le_N two_le_Lambda) :
