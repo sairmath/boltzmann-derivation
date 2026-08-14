@@ -523,6 +523,7 @@ import Boltzmann.HardSphere.TruncatedCorrelation
 import Boltzmann.HardSphere.TruncatedDomain
 import Boltzmann.HardSphere.TruncatedDynamics
 import Boltzmann.Kinetic.CollisionOperator
+import Boltzmann.Kinetic.FreeTransport
 import Boltzmann.Main.StatementCandidate
 import Boltzmann.Molecule.AllODeletionNormalForm
 import Boltzmann.Molecule.AssociatedIntegral

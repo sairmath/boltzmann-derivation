@@ -4514,3 +4514,12 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition57CanonicalPairReorient_val_of_orderPreserving
 #print axioms Boltzmann.HardSphere.definition510PossibleOverlapRelabelEquiv_val_of_orderPreserving
 #print axioms Boltzmann.HardSphere.definition510PossibleOverlapRelabelEquiv_edges_of_orderPreserving
+#print axioms Boltzmann.Kinetic.freeTransport
+#print axioms Boltzmann.Kinetic.freeTransport_zero
+#print axioms Boltzmann.Kinetic.freeTransport_velocity
+#print axioms Boltzmann.Kinetic.freeTransport_position
+#print axioms Boltzmann.Kinetic.freeTransport_add
+#print axioms Boltzmann.Kinetic.freeTransportEquiv
+#print axioms Boltzmann.Kinetic.freeTransportEquiv_apply
+#print axioms Boltzmann.Kinetic.freeTransportEquiv_symm_apply
+#print axioms Boltzmann.Kinetic.measurable_freeTransport
