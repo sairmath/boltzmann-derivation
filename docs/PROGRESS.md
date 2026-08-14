@@ -8068,3 +8068,39 @@ public.  It is now public as
 twin, with statement and proof unchanged.
 
 Proposition 5.12 remains open.
+
+## The source-coherent assembly family reaches the recurrence constructors
+
+The uniform concrete source-orbit assembly family built from source-coherent
+reindexing had been proved and then left with no call site.  It is now wired
+into both highest-level first-layer constructors of the Proposition-5.12
+recurrence boundary, as
+`of_equation529ExactSectors_finiteErrorClasses_firstLayer_sourceCoherent` and
+`of_canonicalBoundedExactSectors_finiteErrorClasses_firstLayer_sourceCoherent`.
+
+Before wiring, the two things worth checking were checked.  The family really
+had no call site anywhere in the library, and the wiring really does reduce the
+caller's obligations rather than move them.  The concrete source-orbit assembly
+has three fields, and the family supplies all three from two inputs.
+
+The two changes are of different kinds and are worth separating.
+
+The actual-error obligation is removed outright.  The caller no longer supplies
+a global actual-error source-orbit bridge at any paper root.  The source-coherent
+Fubini chain derives every source-tail marginal bridge from the same rootwise
+reindexing boundary and the sector family already selected by the supplied
+Tonelli assembly, and finiteness of the Definition-5.11 error quotient supplies
+the flattened-orbit summability.  Nothing new is assumed in its place.
+
+The regular obligation changes granularity and does not disappear.  A global
+regular source-orbit bridge is replaced by the family of per-class regular
+bridges.  The implication used runs from the per-class family together with the
+reindexing boundary to the global bridge.  The converse is not proved and is not
+claimed, so a caller who holds only the global bridge is not served by the new
+constructors; the existing ones are unchanged and remain the route for that
+caller.
+
+Everything else is carried through verbatim and the conclusion is the same
+boundary at the same arguments.
+
+Proposition 5.12 remains open.
