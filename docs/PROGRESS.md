@@ -7479,3 +7479,44 @@ constructor.
 This is a change of shape and it raises the assumption count from one to two.
 Neither the pointwise covariance nor the support transport is proved, and
 Proposition 5.12 remains open.
+
+## The realized regular covariance as a Definition-5.7(2c) invariance
+
+`Boltzmann/HardSphere/Definition537RealizedRegularOrderPreservingInvariance.lean`
+completes the regular counterpart of the equation-(5.37) covariance line.
+
+`Definition537PhysicalPaperRootRealizedRegularFactorizedOrderPreservingInvariance`
+is the source-level property: the supported factorized operator depends on its
+realized retained class only up to Definition-5.7(2c) relabeling.  The relation
+it quantifies over is the same common-layer
+`Definition57OrderPreservingRelatedRetainedClass` the error branch uses.  It
+implies the realized regular pointwise covariance at every pair of admissible
+tail subsets, and hence, through the constructor landed with the previous
+entry, the realized regular subset aggregate covariance boundary.
+
+Two differences from the error branch have to be stated plainly.
+
+The error invariance is a property of a field of the source data, the retained
+actual-error operator.  This one is a property of an operator the factorization
+*boundary* supplies: the supported factorized operator is the Penrose block at
+the retained class composed with the supported discarded-block operator, and
+the factorization boundaries at two different retained classes are
+independently chosen structures, with their own enumerations of their own
+complement fibers and their own discarded blocks.  So this invariance asserts
+strictly more than invariance of the Penrose block: it also asserts that two
+independently chosen discarded-block sums agree.  Nothing in the factorization
+family forces that, and it is not proved here.
+
+The support-transport hypothesis introduced with the pointwise reduction is
+also still carried, and discharging it remains a separate body of work.
+
+This is a change of shape, not a removal of a hypothesis, and nothing becomes
+unconditional.
+
+With this the regular branch stands where the error branch stands.  On both,
+the equation-(5.37) subset covariance has been changed from an equality of
+series of integrals indexed by admissible tail subsets into a Definition-5.7(2c)
+invariance of an operator, with no analytic content; on the regular branch that
+is accompanied by the additional support-transport hypothesis that the error
+branch does not need.  Neither invariance is proved, and Proposition 5.12
+remains open.
