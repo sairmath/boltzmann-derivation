@@ -38,9 +38,11 @@ TOP_LEVEL_RANK = {
 
 HARD_SPHERE_FOUNDATIONS = {
     "Collision",
+    "CollisionNormalReversal",
     "Configuration",
     "Geometry",
     "SphereMeasure",
+    "SphereReflection",
 }
 ABSTRACT_CUTTING_PREFIX = "Boltzmann.Cutting.Abstract"
 ABSTRACT_FORBIDDEN_PREFIXES = (

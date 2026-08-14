@@ -26,6 +26,7 @@ import Boltzmann.HardSphere.ClusterExpansionExactComponentRealization
 import Boltzmann.HardSphere.Collision
 import Boltzmann.HardSphere.CollisionBounds
 import Boltzmann.HardSphere.CollisionMeasure
+import Boltzmann.HardSphere.CollisionNormalReversal
 import Boltzmann.HardSphere.CollisionQuotient
 import Boltzmann.HardSphere.Contact
 import Boltzmann.HardSphere.Definition536PaperRootSectorFamilyIdentification

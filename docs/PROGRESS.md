@@ -9446,3 +9446,52 @@ still has to be assembled from this, `lintegral_collisionMap`,
 mass-conservation statement exists yet.
 
 Proposition 5.12 remains open.
+
+## Working out the gain/loss exchange, and the substitution it actually needs
+
+The argument was worked out on paper before any Lean, and the first thing that
+came out of that is that the substitution the previous entries kept pointing at
+is the wrong one.
+
+Swapping the two velocities *and* reversing the normal leaves the kernel
+invariant, and it also leaves both the gain and the loss integrand invariant,
+since each product is symmetric in its two factors.  A substitution that fixes
+both integrands cannot exchange them.  That symmetry is real and already proved
+in the library, but it is not the one this argument uses.
+
+Reversing the normal *alone* is.  The collision coefficient is an inner product
+against the normal, so it changes sign; the outgoing velocities subtract the
+coefficient times the normal, so both sign changes cancel and the outgoing pair
+is unchanged.  The kernel, being the positive part of the coefficient, becomes
+the negative part.  So this substitution rewrites the gain integrand into the
+same outgoing product against the negative-part kernel, leaving everything else
+alone.
+
+That gives the shape of the whole argument.  Reversing the normal takes the gain
+integral to the negative-part kernel against the outgoing product; the collision
+map, which is measure preserving at a fixed normal, then takes the outgoing
+product to the incoming one and the negative part back to the positive part,
+landing on the loss integral.  The sphere reflection invariance proved last time
+is what makes the first substitution legitimate.
+
+The pointwise facts for this are now proved: the sign change of the coefficient,
+invariance of both outgoing velocities and of the whole collision map under
+reversal, the kernel becoming the negative part, and the gain integrand's
+rewriting under reversal.  The integral assembly is not done, and no gain/loss
+equality or mass-conservation statement is asserted.
+
+Proposition 5.12 remains open.
+
+One architectural change was needed and is worth flagging, since it edits a
+normative check rather than library code.  Placing the kernel-reversal lemmas
+where they belong -- beside the kernel, in the kinetic layer -- made a layer-1
+module import the two new hard-sphere modules, which the import-DAG check
+classifies as layer 3 by default.  Both are genuinely foundational: the sphere
+reflection module imports only the sphere measure, and the normal-reversal
+module imports only that and the collision definitions, so both sit on layer-1
+foundations and contain nothing but collision geometry and measure facts.  They
+are now listed in the foundations set, which keeps the DAG sound rather than
+weakening the check; the alternative would have been to put lemmas about the
+collision kernel somewhere other than with the kernel.
+
+Proposition 5.12 remains open.
