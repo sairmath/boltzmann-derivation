@@ -8447,3 +8447,45 @@ for Lemmas 5.5-5.6 now carries the distinction: which half of equation (5.7) is
 available at paper strength, which half is not, and why.
 
 Proposition 5.12 remains open.
+
+## Audit of the four Lemma 5.5 claims: all correctly scoped
+
+No Lean this step.  The previous entry found one premise stronger than its
+source, so the same lens was turned on the four named claims behind Lemma 5.5.
+Each was checked against the locked statement.  None is over-strong, and none is
+derivable from anything already in the library, so nothing was written.
+Recording that is the point: it closes the line of inquiry rather than leaving it
+to be reopened.
+
+`Lemma55UniqueBoundedReductionClaim` quantifies over every configuration.  That
+looked like the cycle's most likely mismatch, since an everywhere-unique
+reduction is exactly the kind of thing hard-sphere arguments usually get only
+off a null set.  Remark 3.9 says otherwise, and unconditionally: there is always
+a unique topological reduction that is a C-molecule.  The boundedness half comes
+from the truncation, as the claim's own docstring says.  The universal form
+matches.
+
+`Lemma55NoCrossCollisionIffAllEdgeNoninteractions` is equation (5.9) verbatim,
+and the paper proves it by a genuine dynamical argument -- take the first time a
+pre-collisional configuration occurs, note the trajectories agree before it,
+then read Definition 4.3 in both directions.  That is not finite algebra and is
+correctly left as a claim.
+
+`Lemma55Equation54SupportTransferClaim` exists because Lemma 5.6 is null-set
+qualified, which is the same structural fact the previous entry ran into from
+the other side.
+
+`Lemma55Equation56RepresentativeClaim` is the interesting one, because the
+library is already doing there what the previous entry had to add elsewhere: its
+docstring says the preceding theorem gives the equality almost everywhere and
+that this boundary records the choice of pointwise representatives "without
+silently upgrading an AE statement".  So the convention was already right; what
+the previous entry found was the one place where the strengthening was implicit,
+inside `Lemma56SourceClaim`, rather than named.
+
+One consistency check came out right as well.  `lemma55_equation54` consumes the
+pointwise Lemma-5.6 claim rather than a claim of its own, matching the paper's
+"(5.3)-(5.4) follow directly from Lemma 5.6", and the pointwise form is the one
+it needs, since (5.4) is an operator identity and fiber sums read preimages.
+
+Proposition 5.12 remains open.
