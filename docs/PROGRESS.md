@@ -9156,3 +9156,42 @@ where the plan's requirement to record that the source does not choose among
 solution notions will apply.
 
 Proposition 5.12 remains open.
+
+## The mild (Duhamel) solution predicate
+
+The next M3 piece, and the one where the plan's warning about solution notions
+starts to bite.  The plan records that the source does not choose among
+classical, strong, mild and weak solutions in Theorem 1, and that the proof
+implementation uses a mild predicate because the later sections expand in
+Duhamel form.  What is added here is that mild predicate.  It is *a* solution
+notion, not the paper-facing one, and no correspondence between the two is
+claimed -- the paper-facing predicate and its adapters are still absent.
+
+Two features of the library forced the shape, and both are visible in the
+fields rather than buried.
+
+Free transport acts on a density by composing with the inverse flow, so
+transporting forward means reading the density at the point that flows to the
+one being evaluated.  That is what `transportDensity` does, and it is why the
+Duhamel integrand reads the collision operator at the back-transported point
+over the remaining time rather than at the point itself.
+
+The collision operator here is real valued and takes a finiteness certificate as
+an argument, since it is a difference of two extended-nonnegative integrals.  So
+the identity cannot be written at all without finiteness at every time and
+point, and it cannot be written in extended-nonnegative values either.  The
+predicate therefore carries finiteness of the collision integrals as a field,
+interval integrability of the Duhamel integrand as a field, and states the
+identity on real values.  Writing it any other way would have meant hiding an
+analytic obligation inside a proof term.
+
+One consistency check is proved: at time zero the Duhamel identity reduces to
+the initial condition, which the predicate also carries as its own field.  That
+is worth having because the two fields could have disagreed.
+
+Not asserted anywhere: existence, uniqueness, propagation of nonnegativity, mass
+conservation.  M3 still wants the paper-facing predicate and the reviewed
+adapters connecting sufficiently regular classical solutions to it, and the plan
+requires that when those land they claim only what they prove.
+
+Proposition 5.12 remains open.
