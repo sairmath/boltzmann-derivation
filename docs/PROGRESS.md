@@ -8903,3 +8903,43 @@ what the paper proves, at the Definition-5.7 and Proposition-5.10 layer -- has
 still never been audited, and is the remaining lead.
 
 Proposition 5.12 remains open.
+
+## Auditing the Definition-5.7 / Proposition-5.10 layer, and what the paper says about the order
+
+Two results, one negative and one that sharpens the previous entry.
+
+The audit first.  This layer has two named claims, and both are already stated
+in the weakest adequate form.  The order-factor identification claim guards its
+substantive conjunct behind the non-order support condition, so it is
+support-relative rather than global, and its docstring already names the two
+unresolved inputs.  The total-product claim is guarded by a realization
+antecedent that makes it vacuous off joined-pair support, and it asks for *one*
+reference realization rather than all of them.  Neither is stronger than its
+source.  As with the Lemma-5.5 audit, the useful outcome is that this line is
+closed: the layer is correctly scoped and does not need auditing again.
+
+The second result came out of reading the source for that audit, and it bears on
+the previous entry.  In the proof of Proposition 5.10, exactly where the linear
+ordering on edge pairs is introduced, the paper writes that the ordering "is
+invariant if we relabel the non-root particles, but keeping the order of
+particle labels within each component".  So the obstruction found last time is
+the paper's own restriction, not an artifact of this formalization -- and the
+paper names the condition that removes it.
+
+`Definition537LabelOrderPreserving` states that condition, and under it the
+reorientation map keeps every canonical joinable pair as it stands: no swap
+occurs anywhere, and both edges of every possible overlap are preserved, which
+is what the Penrose comparison reads.  That is the precise sense in which last
+entry's obstruction is confined to order-scrambling relabelings.
+
+`Definition537AmbientNormalizationPermutation` was deliberately left alone.
+Adding a third field to it would change a definition consumed across the
+equation-(5.37) development for the sake of one branch that does not need it, so
+the condition is stated separately and required only by callers who want it.
+
+What this does not do: it does not make the selection forest transport for the
+equation-(5.37) normalization permutations, which are not order preserving.  The
+two named assumptions still stand.  What it does is locate the boundary exactly
+where the source locates it.
+
+Proposition 5.12 remains open.
