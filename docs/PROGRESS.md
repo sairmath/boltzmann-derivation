@@ -9605,3 +9605,40 @@ measurability hypotheses finally enter.  No gain/loss equality is stated yet, an
 no mass-conservation statement exists.
 
 Proposition 5.12 remains open.
+
+## Combining the two changes of variables: Tonelli, and a missing finiteness
+
+Three of the five steps of the combination are done, and the step that stopped
+the fourth is a missing fact rather than a technique.
+
+The first change of variables now applies inside the two velocity integrals, so
+the total gain integral equals the total integral of the negative-part form.
+That is two nested congruences over the lemma proved earlier and needs nothing
+new.
+
+The interchange needed two things.  Joint measurability of the negative-part
+integrand in the velocity pair and the normal together is proved directly, in
+the shape that worked before -- kernel, first outgoing point, second outgoing
+point, multiply -- and not by composing lower-arity versions, which is what blew
+up two steps ago.
+
+The other thing was missing.  Tonelli wants the sphere factor to be s-finite,
+and there was no such instance: nothing in the development had needed one.  The
+collision sphere measure is in fact finite, since `Measure.toSphere` of the
+ambient volume evaluates on the whole sphere to the dimension times the measure
+of the unit ball, which is finite in finite dimension.  That instance is now in
+the sphere-measure module, where it belongs, and with it the two velocity
+integrals combine into one over the pair and the normal integral moves outside.
+
+What remains of the combination is the second change of variables applied under
+the outer normal integral -- which needs bridging `volume` on the pair with the
+product measure -- and then reversing the interchange for the loss side.  No
+gain/loss equality is stated yet, and no mass-conservation statement exists.
+
+One formatting note worth keeping, since it cost a compile.  Writing
+`(term\n  .field)` across a line break is parsed differently from
+`(term).field`; the elaborator started inferring names from the wrong head and
+reported unknown constants that had nothing to do with the intended lemma.
+Using the explicit `Namespace.lemma (term)` form avoids it.
+
+Proposition 5.12 remains open.

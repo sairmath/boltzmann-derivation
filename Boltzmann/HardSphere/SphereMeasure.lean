@@ -27,6 +27,17 @@ from ambient Lebesgue volume by the polar-coordinate construction. -/
 def collisionSphereMeasure (d : ℕ) : Measure (CollisionNormal d) :=
   (volume : Measure (Boltzmann.Velocity d)).toSphere
 
+/-- The collision sphere measure is finite: it is the dimension times the
+ambient measure of the unit ball, which is finite in finite dimension.
+
+This is what makes the sphere factor usable in Tonelli's theorem, which needs
+the measure to be s-finite. -/
+instance isFiniteMeasure_collisionSphereMeasure {d : ℕ} :
+    IsFiniteMeasure (collisionSphereMeasure d) := by
+  constructor
+  rw [collisionSphereMeasure, Measure.toSphere_apply_univ]
+  exact ENNReal.mul_lt_top (by simp) measure_ball_lt_top
+
 /-- A collision normal has Euclidean norm one. -/
 @[simp]
 theorem CollisionNormal.norm_coe {d : ℕ} (ω : CollisionNormal d) :
