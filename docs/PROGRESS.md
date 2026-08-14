@@ -9570,3 +9570,38 @@ normal, and then the Tonelli work to combine the velocity integrals.  No
 gain/loss equality and no mass-conservation statement is asserted yet.
 
 Proposition 5.12 remains open.
+
+## The second change of variables, at a fixed normal
+
+Both halves of the gain/loss exchange now exist as changes of variables.  This
+one turns the negative-part gain integrand into the loss integrand, at a fixed
+unit normal, over the velocity pair.
+
+Working it out on paper first paid off twice.  It showed that this step needs no
+Tonelli -- it is already an integral over the pair, which is exactly the shape
+`lintegral_collisionMap` wants -- and that it needs no measurability hypothesis
+at all, because at a fixed unit normal the collision map is a measurable
+equivalence and its change of variables applies to every nonnegative integrand.
+Both facts made the Lean shorter than the previous step, which had to carry a
+measurability hypothesis through.
+
+The content is one pointwise identity: the loss integrand read at the outgoing
+pair is the negative-part gain integrand read at the incoming pair.  That is
+`collisionKernel_post` applied inside the product, and it is where the kernel
+moves from the positive part to the negative one.
+
+The file sits under the hard-sphere directory rather than beside the collision
+operator, and the reason is worth recording since it is not where a reader would
+first look.  The import DAG places the collision measure above the kinetic
+layer, and this result needs both; putting the collision measure into the
+foundations set instead would have pulled its own dependency chain in with it,
+which is a larger change than this result justifies.  So the file follows the
+higher layer and its namespace follows the file.
+
+What remains for the exchange is the combination: apply the first change of
+variables under the normal integral, the second under the velocity-pair
+integral, and interchange the orders, which is where Tonelli and its
+measurability hypotheses finally enter.  No gain/loss equality is stated yet, and
+no mass-conservation statement exists.
+
+Proposition 5.12 remains open.
