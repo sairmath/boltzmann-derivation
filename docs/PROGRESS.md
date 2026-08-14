@@ -9013,3 +9013,37 @@ and SHA-256 figures are checkable precisely because those files do not change --
 and which were checked, and hold.
 
 Proposition 5.12 remains open.
+
+## Sections 1-3 against the source's qualifiers, and one interface overstatement
+
+The qualifier sweep finishes here.  Sections 1 through 3 were scanned for places
+where the source qualifies its own statements, and the substantive ones are
+matched.
+
+The one that mattered is Proposition 1.2, which asserts the existence of a
+*closed* subset `Z` of Lebesgue measure zero outside which the hard-sphere
+evolution exists and is unique.  The library models this faithfully:
+`OriginalHardSphereFlowCertificate` carries the exceptional set with fields for
+closedness, nullity, and containment in the non-overlap set, and the flow is
+defined on the literal complement subtype rather than on all of phase space.
+Remark 3.9's non-uniqueness of topological reductions and Remark 3.16's
+almost-everywhere well-definedness were checked in earlier steps and also match.
+The remaining hits in these pages are informal error terms and proof-sketch
+asides, not qualifications of stated results.
+
+So the method is exhausted: Sections 1 through 5 have now been swept, and in no
+case is the library weaker than its source.  That was the check worth running,
+since a missing qualifier would make a conclusion look stronger than it is.
+
+One correction did come out of it, in the other direction.  The ledger's required
+interface for Proposition 1.2 said the input must supply a measure-preserving
+*diffeomorphism* of the regular domain.  The Lean certificate asks only for a
+measurable equivalence together with `MeasurePreserving`, and carries no
+smoothness field at all.  So the project demands strictly less of the external
+input than the ledger claimed, which is the safe direction but still an
+inaccurate description of the trust boundary -- a reader checking whether a
+citation can discharge this input would have looked for smoothness that is never
+used.  The row now says what the Lean actually asks for, and why the weaker
+demand is deliberate.
+
+Proposition 5.12 remains open.
