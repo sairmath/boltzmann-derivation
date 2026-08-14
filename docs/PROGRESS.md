@@ -8822,3 +8822,46 @@ three before it has removed either of them; what they have done is reduce what
 would have to be supplied to construct an inhabitant.
 
 Proposition 5.12 remains open.
+
+## The selection forest does not transport, and why
+
+No Lean this step.  The fourth ingredient of the equation-(5.25) created
+predicate was expected to be the hard one; it turns out to be the one that
+cannot be done by relabeling bookkeeping at all, and the reason is worth stating
+precisely because it explains the whole obligation.
+
+A selection forest is a member of `selectionRange`, which is the image of the
+powerset of possible overlaps under the Penrose `selection`.  That function
+keeps exactly the edges satisfying `IsChosenParentEdge`, and that predicate is
+"is a parent candidate, and is `≤` every other parent candidate" -- the *least*
+candidate in the linear order on overlaps.
+
+The order is `definition510PossibleOverlapOrderKey`, and reading it settles the
+question.  It is lexicographic, and its two leading components are the particle
+labels of the overlap's first and second edges; the edge positions along the
+lines only break ties beneath them.  An admissible ambient normalization
+permutation fixes root labels and preserves the ambient window, but nothing
+makes it preserve the *order* of labels -- and the orientation swap exchanges the
+two leading components outright.  So the carrier equivalence built over the last
+several steps is not order preserving, least parent candidates are not carried
+to least parent candidates, and a selected forest need not map into the
+selection range of the relabeled base.
+
+That is a real obstruction rather than a missing lemma.  The Penrose forest is
+canonical only relative to a label-derived order, and an ambient relabeling is
+precisely the thing that scrambles that order.  Any route to the created
+predicate has to either exhibit a different forest in the relabeled selection
+range -- the predicate is existential in the forest, so this is not ruled out --
+or restrict to permutations that preserve the order key, which the equation-(5.37)
+normalization permutations do not.
+
+No new named hypothesis was added for this.  The two that already stand cover the
+obligation, and adding a third restating the obstruction would inflate the ledger
+without recording anything new.  The ledger row now carries the reason instead.
+
+Final count for this line of work: of the created predicate's four ingredients,
+the physical base, the schedule and the creation trace transport, and the
+selection forest does not.  Both named assumptions stand exactly as they did
+before this line of work began.
+
+Proposition 5.12 remains open.
