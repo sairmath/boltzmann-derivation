@@ -8033,3 +8033,38 @@ to match that twin.  The statement and the proof are unchanged; nothing is
 proved by making it public that was not already proved.
 
 Proposition 5.12 remains open.
+
+## The error collapsed-tail twin, and two regular premises off the actual route
+
+Three more premises that a proved finiteness result already discharges.
+
+`Definition538PhysicalErrorCollapsedTailBoundary.of_sliceIntegrable_ambientSubsetSummable`
+is the exact-error twin of the regular collapsed-tail constructor, and reduces
+the same four fields to the same two.  Countability of each exact-error
+residual placement fiber and summability of the signed residual series over it
+follow from finiteness of that fiber; slice integrability and the outer
+ambient/subset summability survive.  As on the regular branch the outer field
+is left alone on purpose, because the ambient/subset index runs over all tail
+numbers and no finiteness result in the library touches it.
+
+`Definition538PhysicalIntegratedNormalizedTailReindexingBoundary.of_paperRootActual_regularFinite`
+drops two of the five regular inputs of the actual-provenance route.  The broad
+regular pair-tail index is finite at every ambient tail number, so the
+countability premise and the integrated-norm summability premise are both
+consequences.  The three that remain are termwise integrability, the integrated
+subset covariance family, and the ambient product-norm summability; the last of
+these is a series over all tail numbers paired with Definition-5.11 regular
+classes, so it is not a finiteness consequence and was not treated as one.  The
+actual-error class-first boundary is carried through verbatim and the
+conclusion is the same boundary at the same arguments.
+
+Both are removals of hypotheses, not changes of shape.
+
+As with the regular branch last time, one supporting change is a visibility
+change and not a mathematical one.  The exact-error placement-fiber finiteness
+was private to the paper-root class-first module while its regular twin was
+public.  It is now public as
+`definition537PhysicalErrorTailPlacementFiber_finite`, named to match that
+twin, with statement and proof unchanged.
+
+Proposition 5.12 remains open.

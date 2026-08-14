@@ -24,7 +24,11 @@ open MeasureTheory
 
 noncomputable section
 
-private theorem physicalErrorTailPlacementFiber_finite
+/-- The residual placement fiber of one admissible exact-error tail subset is
+finite: it is either empty or the surjective image of the finite nonroot-line
+permutation family of any of its anchors.  This is the exact-error twin of
+`definition537PhysicalRegularTailPlacementFiber_finite`. -/
+theorem definition537PhysicalErrorTailPlacementFiber_finite
     {parameters : Definition57Parameters} {ell s n : ℕ}
     {definition511Class : Definition511FError parameters ell s}
     (subset : Definition537PhysicalErrorAdmissibleTailSubset
@@ -58,7 +62,7 @@ theorem definition537PhysicalActualErrorRetainedTailIndex_finite
       (subset : Definition537PhysicalErrorAdmissibleTailSubset
         n definition511Class) :
       Finite (Definition537PhysicalErrorTailPlacementFiber subset) :=
-    physicalErrorTailPlacementFiber_finite subset
+    definition537PhysicalErrorTailPlacementFiber_finite subset
   infer_instance
 
 namespace Definition538PhysicalPaperRootActualErrorClassFirstBoundary
