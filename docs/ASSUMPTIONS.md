@@ -137,7 +137,11 @@ Lebesgue measure is zero, such that on `D_N^epsilon \ Z`:
 1. the ordinary hard-sphere trajectory exists and is unique;
 2. no two collisions occur at the same time;
 3. for every `t >= 0`, the map `H_N(t)` is a measure-preserving
-   diffeomorphism of the regular domain to itself;
+   self-equivalence of the regular domain.  The source states this as a
+   diffeomorphism; the Lean certificate asks only for a measurable equivalence
+   together with `MeasurePreserving`, and carries no smoothness field.  The
+   project therefore demands strictly less of the external input than the source
+   provides, which is deliberate: nothing downstream differentiates the flow;
 4. for all `t,s >= 0`,
    `H_N(t+s) = H_N(t) composed with H_N(s)`;
 5. the trajectory has the collision semantics of Definition 1.1.
