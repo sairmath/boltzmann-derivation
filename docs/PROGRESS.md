@@ -7630,3 +7630,36 @@ between them.
 The reduction is therefore a change of shape only.  The residual assumption no
 longer mentions a finite sum, an inverse factorial, a root rescaling, or an
 integral, but it is still an assumption, and Proposition 5.12 remains open.
+
+## Equation (5.33) at one paper root at the first layer, from regular inputs
+
+Two modules land together.
+
+`Boltzmann/HardSphere/Definition538RealizedRegularClassFirstCombined.lean`
+supplies the paper-root regular class-first boundary from all three of its
+reductions at once: the integral reindexing from termwise integrability, the
+local orbit from the Definition-5.7(2c) factorized invariance with its
+support-transport hypothesis, and the shifted product-norm summability from a
+rowwise statement in the tail count.
+
+`Boltzmann/HardSphere/Proposition512Equation533PaperRootRegularInputsEndpoint.lean`
+then wires that into the first-layer equation-(5.33) endpoint, which until now
+still took the class-first boundary as an opaque input.  The endpoint's regular
+side now reads: the Penrose block, the source factorization, termwise
+integrability of the realized regular source tail terms, a representative
+witness at each supported class and tail count, the support-transport
+hypothesis and the factorized invariance at each ambient tail count, a realized
+placement orbit boundary at each supported pair, and rowwise summability.
+
+The three substitutions keep the character they had individually, and the
+entry states them separately because they differ.  The reindexing one genuinely
+removes two hypotheses, since finiteness of the realized fixed-tail carrier
+proves them.  The local orbit one changes shape and substitutes a logically
+stronger invariance together with the support-transport hypothesis, which the
+branch-level statement did not carry.  The summability one changes shape only.
+Everything else in the endpoint, on both branches, is carried through verbatim.
+
+This is the regular-branch counterpart of the wiring done earlier for the
+actual branch.  Both branches of the single-paper-root endpoint now read the
+reduced inputs rather than packaged boundaries.  Nothing becomes unconditional
+and Proposition 5.12 remains open.
