@@ -8416,3 +8416,34 @@ measurability of the integrand as an explicit premise, which is also not
 supplied.
 
 Proposition 5.12 remains open.
+
+## Lemma 5.6 at the strength its source actually gives
+
+Surveying the Lemma-5.5/5.6 layer turned up something worth fixing in the
+record.  `Lemma56SourceClaim` asks for the *pointwise* factorization of the
+truncated full flow into the component partial product.  The library's own
+docstring on the almost-everywhere form of that claim says the paper's proof
+parts establish the weaker form and that the pointwise one is strictly stronger.
+So equation (5.7) has been derived from a premise stronger than its source, and
+nothing said so outside that one docstring.
+
+The paper-strength version is now available.  `Lemma56AESourceClaim` is the same
+data with the factorization required only almost everywhere,
+`Lemma56AESourceClaim.of_pointwise` weakens the existing claim into it, and
+`lemma56_equation57_ae` derives the flow identity of equation (5.7) almost
+everywhere, which is the first conjunct at paper strength.
+
+The second conjunct does not come along, and the reason is structural, not a gap
+to be closed later.  It is an identity of fiber-sum operators, and
+`definition55FlowOperator` reads the flow map on the preimage of each point.
+Those preimages are null in general, so an almost-everywhere statement about the
+map says nothing whatever about its values there; no measure-theoretic work
+converts one into the other.  That conjunct genuinely needs the pointwise claim.
+
+This explains why the existing source claim is stated as it is, so the right
+response is to record it rather than to weaken anything.  `lemma56_equation57`
+is unchanged and still consumes the pointwise claim.  The assumption ledger row
+for Lemmas 5.5-5.6 now carries the distinction: which half of equation (5.7) is
+available at paper strength, which half is not, and why.
+
+Proposition 5.12 remains open.

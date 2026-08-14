@@ -6414,3 +6414,6 @@ Boltzmann.Statistical.absoluteDifference
 Boltzmann.Statistical.absoluteDifference_eq_ofReal_abs
 Boltzmann.Statistical.correlationErrorL1
 Boltzmann.Statistical.correlationErrorL1_eq_zero_iff
+Boltzmann.HardSphere.Lemma56AESourceClaim
+Boltzmann.HardSphere.Lemma56AESourceClaim.of_pointwise
+Boltzmann.HardSphere.lemma56_equation57_ae
