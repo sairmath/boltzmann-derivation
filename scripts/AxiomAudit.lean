@@ -4466,3 +4466,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Statistical.absoluteDifference_eq_ofReal_abs
 #print axioms Boltzmann.Statistical.correlationErrorL1
 #print axioms Boltzmann.Statistical.correlationErrorL1_eq_zero_iff
+#print axioms Boltzmann.HardSphere.Lemma56AESourceClaim
+#print axioms Boltzmann.HardSphere.Lemma56AESourceClaim.of_pointwise
+#print axioms Boltzmann.HardSphere.lemma56_equation57_ae
