@@ -9087,3 +9087,37 @@ plan requires recording that the correspondence claimed is only what the
 adapters prove.
 
 Proposition 5.12 remains open.
+
+## Free transport preserves Lebesgue measure
+
+The previous entry left this out rather than force it, and said so.  It is now
+proved, and the route that worked is the one the failed attempt was groping
+towards, done in the right order.
+
+Over the velocity factor the map is a skew product: the velocity is fixed and
+the position is translated by `t` times the velocity.  Mathlib's skew-product
+lemma wants the *first* coordinate independent and the second depending on it,
+which is the opposite of how phase points are ordered here, so the proof
+exchanges the two factors, applies the lemma with translation invariance of
+Lebesgue measure on positions as the fibrewise hypothesis, and exchanges back.
+
+What went wrong the first time was not the mathematics but the search: the
+exchange lemma is `Measure.measurePreserving_swap`, in the `Measure` namespace
+rather than at the top level, and the fibrewise hypothesis wanted
+`measurePreserving_add_right`, which exists only as the additive image of the
+multiplicative statement and so does not appear under a search for its own name
+in the obvious file.  Finding both names first, then writing the proof, made it
+go through unchanged on the first compile.
+
+With this the transported density is integrable against the same measure, which
+is what the rest of milestone M3 needs before anything can be said about
+solutions.  The file's docstring, which previously recorded that measure
+preservation was not proved, now records the proof and its shape.
+
+Next in the M3 order: `Bol_beta` as an extended-nonnegative norm with a
+finite-real bound interface, then the mild predicate composing transport with
+the collision operator.  No solution notion is defined yet, and the plan's
+requirement to record that the source does not choose among solution notions
+still applies when one is.
+
+Proposition 5.12 remains open.

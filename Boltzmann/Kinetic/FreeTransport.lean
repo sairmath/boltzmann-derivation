@@ -18,12 +18,12 @@ half of it, and the mild formulation the plan calls for will compose this with
 the collision operator; that composition is not attempted here, and no solution
 notion is defined.
 
-Measure preservation is *not* proved here.  At each time the map is a shear of
-`Position × Velocity`, so it does preserve the product measure, but the
-available skew-product route needs the two factors exchanged and the resulting
-instance obligations did not go through cleanly; rather than force a proof under
-time pressure it is left for the next step, and no measure-preservation
-statement is asserted in the meantime.
+Measure preservation is proved.  At each time the map is a shear of
+`Position × Velocity`: the velocity is untouched and the position is translated
+by a function of the velocity.  Written over the velocity factor it is a skew
+product, so the proof exchanges the two factors, applies the skew-product
+lemma with translation invariance of Lebesgue measure on positions, and
+exchanges back.
 -/
 
 namespace Boltzmann.Kinetic
@@ -83,6 +83,38 @@ theorem measurable_freeTransport (t : ℝ) :
     Measurable (freeTransport (d := d) t) := by
   refine Measurable.prodMk ?_ measurable_snd
   exact measurable_fst.add ((measurable_const_smul t).comp measurable_snd)
+
+/-- Free transport preserves Lebesgue measure on phase space.
+
+Over the velocity factor the map is a skew product: the velocity is fixed and
+the position is translated by `t` times the velocity.  Translation invariance of
+Lebesgue measure on positions supplies the fibrewise hypothesis, and the two
+exchanges put the factors in the order the skew-product lemma expects. -/
+theorem measurePreserving_freeTransport (t : ℝ) :
+    MeasurePreserving (freeTransport (d := d) t) volume volume := by
+  have skew :
+      MeasurePreserving
+        (fun p : Boltzmann.Velocity d × Boltzmann.Position d ↦
+          (p.1, p.2 + t • p.1))
+        ((volume : Measure (Boltzmann.Velocity d)).prod volume)
+        ((volume : Measure (Boltzmann.Velocity d)).prod volume) :=
+    (MeasurePreserving.id
+      (volume : Measure (Boltzmann.Velocity d))).skew_product
+      (measurable_snd.add ((measurable_const_smul t).comp measurable_fst))
+      (by
+        filter_upwards with velocity
+        exact (measurePreserving_add_right
+          (volume : Measure (Boltzmann.Position d)) (t • velocity)).map_eq)
+  have swapped :
+      MeasurePreserving
+        (Prod.swap ∘ (fun p : Boltzmann.Velocity d × Boltzmann.Position d ↦
+            (p.1, p.2 + t • p.1)) ∘ Prod.swap)
+        ((volume : Measure (Boltzmann.Position d)).prod volume)
+        ((volume : Measure (Boltzmann.Position d)).prod volume) :=
+    (Measure.measurePreserving_swap.comp skew).comp
+      Measure.measurePreserving_swap
+  rw [Measure.volume_eq_prod]
+  exact swapped
 
 end
 
