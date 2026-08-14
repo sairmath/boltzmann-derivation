@@ -182,6 +182,34 @@ theorem measurable_collisionLossIntegrand {d : ℕ}
     fun_prop
   exact (hk.mul measurable_const).mul (hf.comp hv₁)
 
+/-- The gain integrand with the kernel replaced by the negative part of the
+same coefficient, the outgoing product left alone.
+
+This is what reversing the normal turns the gain integrand into. -/
+def collisionNegativeGainIntegrand {d : ℕ} (f : NonnegativePhaseDensity d)
+    (x : Boltzmann.Position d) (v v₁ : Boltzmann.Velocity d)
+    (ω : Boltzmann.HardSphere.CollisionNormal d) : ℝ≥0∞ :=
+  ENNReal.ofReal
+      (max (-Boltzmann.HardSphere.collisionCoefficient v v₁
+        (ω : Boltzmann.Velocity d)) 0) *
+    f (x, Boltzmann.HardSphere.postVelocity v v₁ (ω : Boltzmann.Velocity d)) *
+    f (x, Boltzmann.HardSphere.postPartnerVelocity v v₁
+      (ω : Boltzmann.Velocity d))
+
+set_option maxHeartbeats 1000000 in
+/-- Pointwise: reversing the normal turns the gain integrand into its
+negative-part form. -/
+theorem collisionGainIntegrand_normalNeg_eq {d : ℕ}
+    (f : NonnegativePhaseDensity d) (x : Boltzmann.Position d)
+    (v v₁ : Boltzmann.Velocity d)
+    (ω : Boltzmann.HardSphere.CollisionNormal d) :
+    collisionGainIntegrand f x v v₁
+        (Boltzmann.HardSphere.collisionNormalNeg ω) =
+      collisionNegativeGainIntegrand f x v v₁ ω := by
+  rw [collisionGainIntegrand_normalNeg]
+  unfold collisionNegativeGainIntegrand collisionKernelENNReal
+  rw [collisionKernel_normalNeg]
+
 /-- The nonnegative gain integral in equation (1.13), with outer `v₁`
 integration and inner integration over the full unit sphere. -/
 def collisionGain {d : ℕ} (f : NonnegativePhaseDensity d)

@@ -9495,3 +9495,42 @@ weakening the check; the alternative would have been to put lemmas about the
 collision kernel somewhere other than with the kernel.
 
 Proposition 5.12 remains open.
+
+## The first change of variables: pointwise done, integral step blocked
+
+Assembling the gain/loss exchange starts with reversing the normal under the
+sphere integral.  The pointwise half of that step is proved; the integral half
+is not, and the obstacle is a unification blowup rather than a gap in the
+argument.
+
+`collisionNegativeGainIntegrand` names what reversing the normal produces: the
+same outgoing product against the negative part of the coefficient.
+`collisionGainIntegrand_normalNeg_eq` proves that the gain integrand at a
+reversed normal is exactly that.  Both needed a raised heartbeat limit, which
+the file explains -- unfolding the kernel and the two outgoing velocities is
+expensive, not delicate.
+
+The integral step is `∫⁻ ω` of that identity, composed with reflection
+invariance of the sphere measure.  Mathematically it is two lines: rewrite the
+integrand pointwise, then apply `MeasurePreserving.lintegral_comp`.  In Lean it
+did not go through.  `lintegral_congr` against an explicitly stated goal times
+out in `isDefEq` even at a million heartbeats, and it kept timing out through
+three restructurings -- inlining the pointwise rewrite, extracting it as a
+separate lemma, and splitting the two integral steps with the intermediate stated
+in full.  A limit that survives a tenfold raise and three shapes is not a cost
+problem, so raising it further would be the wrong response.
+
+The theorem was removed rather than left broken, and nothing about the integral
+step is asserted.  What is landed is the pointwise rewriting, which any later
+attempt will use unchanged.  The likely fix is to avoid unfolding
+`collisionNegativeGainIntegrand` during unification -- making it irreducible for
+the step, or restating the integral identity directly in terms of the underlying
+product rather than through the named definition -- but that is a guess and is
+recorded as one.
+
+This is the same call as the two previous stopping points: the sphere reflection
+invariance and free transport's measure preservation both closed on a second
+attempt after the obstacle was named precisely, and neither needed new
+mathematics.
+
+Proposition 5.12 remains open.

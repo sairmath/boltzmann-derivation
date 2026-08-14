@@ -4568,3 +4568,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.collisionMap_neg
 #print axioms Boltzmann.Kinetic.collisionKernel_normalNeg
 #print axioms Boltzmann.Kinetic.collisionGainIntegrand_normalNeg
+#print axioms Boltzmann.Kinetic.collisionNegativeGainIntegrand
+#print axioms Boltzmann.Kinetic.collisionGainIntegrand_normalNeg_eq
