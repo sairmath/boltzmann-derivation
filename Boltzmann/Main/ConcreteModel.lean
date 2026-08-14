@@ -29,11 +29,14 @@ one direction that must never happen silently.  The gradient bound is therefore
 a parameter of this construction, supplied by whoever builds the model, and the
 instantiated field is the conjunction.
 
-The Maxwellian bound (1.16) is an `L^∞` bound.  What is written here is the
-pointwise bound at every phase point and every time in the interval, which is
-strictly stronger.  A stronger hypothesis makes the conditional statement
-weaker, so this is the safe direction, but it is not faithful and is flagged as
-such: replacing it by an essential-supremum bound is a later refinement.
+The Maxwellian bound (1.16) is an `L^∞` bound, and that is now what the model
+uses.  The pointwise bound is kept alongside it, together with the implication
+from pointwise to essential supremum, since the pointwise form is what a caller
+usually has in hand.  An earlier version of this file instantiated the field
+with the pointwise bound; that was strictly stronger than the source's
+hypothesis and so made the conditional statement weaker than Theorem 1.  Using
+the essential supremum restores the source's strength rather than exceeding
+it.
 
 Nothing here asserts `MainConditionalStatement`.  It remains a `Prop`-valued
 definition with no theorem claiming it holds, and this file adds no connection
@@ -42,22 +45,41 @@ between the Theorem-1 statement and Proposition 5.12, which is still open.
 
 namespace Boltzmann.Main
 
-open Boltzmann.Kinetic Boltzmann.Statistical
+open Boltzmann.Kinetic Boltzmann.Statistical MeasureTheory
 open scoped ENNReal
 
 noncomputable section
 
 variable {d : ℕ}
 
-/-- The pointwise Maxwellian bound standing in for equation (1.16).
+/-- The pointwise Maxwellian bound.
 
-The source bounds the `L^∞` norm; this bounds the same quantity at every phase
-point and every time of the interval, which is strictly stronger and therefore
-yields a weaker conditional statement. -/
+This is strictly stronger than the source's `L^∞` bound, and is not what the
+model uses; it is kept because it is the form a caller usually has in hand, and
+because the implication to the essential-supremum bound is what connects the
+two. -/
 def maxwellianSupBound (beta A : ℝ) (f : TimeDependentDensity d) (T : ℝ) :
     Prop :=
   ∀ t ∈ Set.Icc (0 : ℝ) T, ∀ z : Boltzmann.PhasePoint d,
     maxwellianWeight (2 * beta) z * f t z ≤ ENNReal.ofReal A
+
+/-- The essential-supremum Maxwellian bound of equation (1.16).
+
+This is the source's own hypothesis: the `L^∞` norm of `e^{2β|v|²} f(t)` is
+bounded by `A` at every time of the interval. -/
+def maxwellianEssSupBound (beta A : ℝ) (f : TimeDependentDensity d) (T : ℝ) :
+    Prop :=
+  ∀ t ∈ Set.Icc (0 : ℝ) T,
+    essSup (fun z : Boltzmann.PhasePoint d ↦
+      maxwellianWeight (2 * beta) z * f t z) volume ≤ ENNReal.ofReal A
+
+/-- The pointwise bound implies the essential-supremum bound, which is the
+direction that holds. -/
+theorem maxwellianEssSupBound_of_sup {beta A : ℝ}
+    {f : TimeDependentDensity d} {T : ℝ}
+    (h : maxwellianSupBound beta A f T) : maxwellianEssSupBound beta A f T := by
+  intro t ht
+  exact essSup_le_of_ae_le _ (Filter.Eventually.of_forall (h t ht))
 
 /-- The concrete Theorem-1 model.
 
@@ -73,7 +95,7 @@ def concreteMainStatementModel
     BolNormBounded (2 * beta) f₀ B₀ ∧ gradientBound beta B₀ f₀
   paperBoltzmannSolution f₀ f interval :=
     ∃ T : ℝ, interval = Set.Icc (0 : ℝ) T ∧ PaperBoltzmannSolution T f₀ f
-  maxwellianBound beta A f T := maxwellianSupBound beta A f T
+  maxwellianBound beta A f T := maxwellianEssSupBound beta A f T
   correlationError W epsilon s t f₀ f :=
     (correlationErrorL1 epsilon W s t.toNNReal (f t)).toReal
   correlationError_nonneg := by

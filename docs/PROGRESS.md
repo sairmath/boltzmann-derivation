@@ -9275,3 +9275,37 @@ interface makes the statement mean something concrete; it does not make it any
 closer to being proved.
 
 Proposition 5.12 remains open.
+
+## The Maxwellian bound, restored to the source's strength
+
+The previous entry flagged its own instantiation of equation (1.16) as
+unfaithful and left it as a pending refinement.  It is now fixed.
+
+`maxwellianEssSupBound` is the source's hypothesis: the essential supremum over
+phase space of `e^{2β|v|²} f(t)` is at most `A`, at every time of the interval.
+The concrete model uses it.  The pointwise bound is kept beside it, together
+with the implication from pointwise to essential supremum, because the pointwise
+form is what a caller usually has in hand and the implication is the direction
+that holds.
+
+The direction of the change is worth stating carefully, since replacing a
+hypothesis usually needs justifying.  The pointwise bound is strictly stronger
+than the essential-supremum one, so the earlier model demanded more of its
+solutions than Theorem 1 does, and its conditional statement was therefore
+weaker than Theorem 1.  Moving to the essential supremum weakens the hypothesis
+and strengthens the statement -- but only up to the source's own strength, not
+past it, because the source's hypothesis is exactly the `L^∞` bound.  This is a
+restoration of faithfulness, not an extension of the claim.
+
+The ledger row that recorded the unfaithfulness is now a resolved row recording
+what was done and why the direction is safe.
+
+Still open on the same statement: the `‖∇ₓ f₀‖` summand of (1.17), which remains
+a parameter of the construction because the library has no gradient of an
+extended-nonnegative density.  That one cannot be fixed by restating; it needs
+either a real-valued density or a notion of gradient for the current one.
+
+`MainConditionalStatement` remains a `Prop`-valued definition with no theorem
+claiming it holds.
+
+Proposition 5.12 remains open.
