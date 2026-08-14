@@ -6516,3 +6516,5 @@ Boltzmann.HardSphere.postPartnerVelocity_neg
 Boltzmann.HardSphere.collisionMap_neg
 Boltzmann.Kinetic.collisionKernel_normalNeg
 Boltzmann.Kinetic.collisionGainIntegrand_normalNeg
+Boltzmann.Kinetic.collisionNegativeGainIntegrand
+Boltzmann.Kinetic.collisionGainIntegrand_normalNeg_eq
