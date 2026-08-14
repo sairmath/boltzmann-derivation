@@ -9195,3 +9195,44 @@ adapters connecting sufficiently regular classical solutions to it, and the plan
 requires that when those land they claim only what they prove.
 
 Proposition 5.12 remains open.
+
+## The paper-facing solution predicate, and the one adapter that is proved
+
+The last kinetic piece of milestone M3.
+
+Definition 1.4 prints the Cauchy problem in differential form, and Theorem 1
+then says only that "the solution `f(t,z)` to the Boltzmann equation (1.13)
+exists on `[0, t_fin]`".  The source does not say which notion of solution is
+meant.  The plan requires that this be recorded rather than quietly resolved, so
+it is recorded in the file and the predicate is written to render the printed
+equation and nothing else.
+
+The rendering uses characteristics.  The left-hand side of (1.13) is
+`(d_t + v . grad_x) f`, which is the derivative of the density along free
+transport, so the predicate says exactly that: following a phase point, the rate
+of change of the density is the collision operator there.  No separate time and
+space derivatives appear, because the equation only ever uses their combination.
+
+The adapter is proved, in one direction.  A paper solution, together with
+interval integrability of the Duhamel integrand, is a mild solution.  The proof
+is the fundamental theorem of calculus along a characteristic: for a target
+point `z` at time `t`, the base point at time `s` is `freeTransport (s - t) z`,
+the derivative field gives the integrand there, and the endpoints of the
+integral are the initial datum transported to time `t` and the solution at `z`.
+
+The converse is not proved and is not claimed anywhere.  A mild solution need
+not be differentiable, so the two predicates are not stated to agree, and the
+file says so in the same place it states the adapter.  This is the restriction
+the plan asks for: the correspondence claimed is exactly the one proved.
+
+As in the mild predicate, the collision operator is real valued and consumes a
+finiteness certificate, so finiteness is a field and the differential identity
+is on real values.
+
+Milestone M3's kinetic pieces are now all present: collision operators, free
+transport with its measure preservation, the `Bol_beta` norm, the mild
+predicate, and the paper-facing predicate with its adapter.  What M3 also wants,
+and what is still absent, is nonnegativity and mass conservation, the standing
+bound (1.29) with Proposition A.1 behind it, and the shared estimate context.
+
+Proposition 5.12 remains open.
