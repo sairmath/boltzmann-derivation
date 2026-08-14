@@ -522,6 +522,7 @@ import Boltzmann.HardSphere.Trajectory
 import Boltzmann.HardSphere.TruncatedCorrelation
 import Boltzmann.HardSphere.TruncatedDomain
 import Boltzmann.HardSphere.TruncatedDynamics
+import Boltzmann.Kinetic.BolNorm
 import Boltzmann.Kinetic.CollisionOperator
 import Boltzmann.Kinetic.FreeTransport
 import Boltzmann.Main.StatementCandidate

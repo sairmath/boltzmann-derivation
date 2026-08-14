@@ -6472,3 +6472,12 @@ Boltzmann.Kinetic.freeTransportEquiv_apply
 Boltzmann.Kinetic.freeTransportEquiv_symm_apply
 Boltzmann.Kinetic.measurable_freeTransport
 Boltzmann.Kinetic.measurePreserving_freeTransport
+Boltzmann.Kinetic.latticePosition
+Boltzmann.Kinetic.maxwellianWeight
+Boltzmann.Kinetic.bolIntegrand
+Boltzmann.Kinetic.bolLocalSup
+Boltzmann.Kinetic.bolNorm
+Boltzmann.Kinetic.bolNorm_mono
+Boltzmann.Kinetic.BolNormBounded
+Boltzmann.Kinetic.bolNorm_ne_top_of_bounded
+Boltzmann.Kinetic.BolNormBounded.mono

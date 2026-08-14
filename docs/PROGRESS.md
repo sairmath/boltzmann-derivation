@@ -9121,3 +9121,38 @@ requirement to record that the source does not choose among solution notions
 still applies when one is.
 
 Proposition 5.12 remains open.
+
+## The `Bol_beta` norm of equation (1.15)
+
+The next M3 piece.  Equation (1.15) was read off the locked source before
+anything was written: the norm is a sum over the integer lattice `Z^d` of the
+supremum, over the closed unit ball around each lattice point in `x` and over
+all `v`, of the Maxwellian-weighted absolute value `e^{beta |v|^2} |f(x,v)|`.
+The Lean definition is that, in that order: weight, integrand, local supremum
+over a lattice ball, lattice sum.
+
+The plan is specific about the value type and the reason is visible in the
+definition.  Both the local supremum and the lattice sum can be infinite for
+perfectly ordinary functions, so the norm is extended nonnegative, and a finite
+real bound is a separate predicate rather than part of the norm.  That keeps the
+two things the source does with it distinct: (1.17) and (1.29) assert bounds,
+and asserting a bound is asserting finiteness plus a value.
+
+What is proved is what the shape gives and no more: the norm is monotone in the
+function, a bound implies the norm is not infinite, and a bound transfers along
+pointwise domination.  There is no triangle inequality here, no completeness,
+and no relation to the `L^infinity` Maxwellian bound of (1.16) -- that last one
+is a different norm on a different object and the plan lists it separately.  The
+file says so rather than leaving the omissions to be inferred.
+
+One representation note.  Lattice points enter as `Fin d → Z` and are embedded
+into position space through the `WithLp` equivalence, since positions are
+`EuclideanSpace` and the norm in the ball condition has to be the Euclidean one
+the source uses.
+
+Next in M3: the mild-solution predicate composing free transport with the
+collision operator, then the paper-facing solution predicate and its adapters,
+where the plan's requirement to record that the source does not choose among
+solution notions will apply.
+
+Proposition 5.12 remains open.
