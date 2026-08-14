@@ -7910,3 +7910,35 @@ correspondence landed earlier in this project is still unwired into the regular
 subset-covariance reduction.
 
 Proposition 5.12 remains open.
+
+## Two finiteness premises removed, from the sweep backlog
+
+Two independent items from the sweep recorded with the previous entry land
+together.
+
+`Boltzmann/HardSphere/Remark513Equation534Definition511FiniteClasses.lean`
+restates the two equation-(5.34) orbit-sum identities for the canonical signed
+terms without their `Finite` instance premise on the Definition-5.11 class
+carrier.  That premise was the only way to obtain the outer summability when
+the identities were written; both carriers are now finite outright, by
+`definition511F_finite` and `definition511FError_finite`.
+
+`Boltzmann/HardSphere/Proposition512Equation538ErrorSliceIntegralFinite.lean`
+gives `Definition538PhysicalErrorComplementFiberSliceIntegralBoundary` its
+first constructor, from termwise integrability alone.  The discarded-complement
+fiber is finite, by
+`definition510Equation517PhysicalErrorDiscardedComplementFiber_finite`, so both
+the countability field and the selected-coordinate norm summability follow.
+
+Both are removals of hypotheses, not changes of shape.  Every other input and
+both displayed identities are unchanged.
+
+These continue the pattern the previous entry began: several boundaries in the
+tree were written before the corresponding finiteness results existed, and
+still carry countability or summability fields that those results now
+discharge.  The remaining instances found by the sweep are the regular twin of
+the slice boundary, which needs a currently private finiteness lemma made
+public, the two collapsed-tail boundaries, and two regular fields of the
+actual-provenance reindexing constructor.
+
+Proposition 5.12 remains open.
