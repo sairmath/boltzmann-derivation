@@ -8679,3 +8679,42 @@ overlap carrier, the schedule -- and the chain is where the Penrose construction
 itself has to be shown to commute with reorienting an overlap.
 
 Proposition 5.12 remains open.
+
+## Why the chain transport is orientation sensitive, and what was already there
+
+Reading the tagged creation chain answers the question the previous entry left,
+and the answer is that the tagging is orientation sensitive by construction.
+
+The `snoc` case of `Definition510TaggedCreationChain` carries two ancestry
+fields: the first replacement edge of the new O-creation must trace back to the
+overlap's *first* edge, and the second replacement to its *second*.  So a chain
+tagged against a schedule of overlaps cannot simply be retagged against the
+reoriented schedule.  Where an overlap's orientation flipped, the tag demands
+that the first replacement trace to what used to be the second edge, and what
+the chain provides is the opposite.  Retagging there needs an O-creation with
+its two replacements exchanged.
+
+That reduces to exchanging the two strands of the underlying Definition-3.10
+deletion site, which is where this step went looking -- and found the work
+already done.  `ODeletionSite.swap` exists in
+`Boltzmann/Molecule/ODeletionSameAtomTargetIso.lean`, and so does
+`ODeletion.swapSite`, which exchanges the two named strands *and* the two
+replacement edges of a whole deletion certificate without changing its source,
+target, or carrier maps.  That module also carries the same-atom target
+isomorphism and its five transport equations.
+
+A module duplicating the site swap was written here before that was noticed, and
+it has been deleted.  The check that would have caught it is to grep for the
+declaration name, not only for the structure it is about; searching for
+`ODeletionSite` alone did not surface a lemma named `swap` inside a differently
+named file.  This is the third such duplication in this development, so the
+lesson is recorded rather than the loss.
+
+What this means for the obligation is that the remaining step is narrower than
+the previous entry projected.  The exchange of a full `ODeletion` is not
+outstanding work; it is available.  What is outstanding is the retagging of the
+`Definition510TaggedCreationChain` itself, using that exchange at the positions
+where the schedule's orientation flipped, and nothing here claims it.  The
+ledger records the reduction in those terms.
+
+Proposition 5.12 remains open.
