@@ -111,6 +111,164 @@ theorem Definition57CanonicalJoinableEdgePair.postcomposeLabels_swap_val
     (Definition57CanonicalJoinableEdgePair.postcomposeLabels_swap pair
       decreasing).1 = pair.1.swap := rfl
 
+/-! ## The orientation-swap bijection -/
+
+/-- Reorient an edge pair so that its labels increase in the target molecule.
+
+The same recipe serves both directions of the bijection below, which is why the
+round trips reduce to the fact that `Prod.swap` is an involution. -/
+def definition57CanonicalPairReorient (M : LabeledMolecule) (sigma : Equiv.Perm ℕ)
+    (pair : Definition57CanonicalJoinableEdgePair M) :
+    Definition57CanonicalJoinableEdgePair (M.postcomposeLabels sigma) := by
+  classical
+  by_cases increasing :
+      sigma (M.labels (M.data.incidence.lineOfEdge pair.1.1)) <
+        sigma (M.labels (M.data.incidence.lineOfEdge pair.1.2))
+  · exact Definition57CanonicalJoinableEdgePair.postcomposeLabels_keep pair
+      increasing
+  · exact Definition57CanonicalJoinableEdgePair.postcomposeLabels_swap pair
+      ((Definition57CanonicalJoinableEdgePair.orientation_dichotomy sigma
+        pair).resolve_left increasing)
+
+/-- Reorientation keeps the underlying unordered pair: the result is either the
+pair itself or its swap. -/
+theorem definition57CanonicalPairReorient_val (M : LabeledMolecule)
+    (sigma : Equiv.Perm ℕ)
+    (pair : Definition57CanonicalJoinableEdgePair M) :
+    (definition57CanonicalPairReorient M sigma pair).1 = pair.1 ∨
+      (definition57CanonicalPairReorient M sigma pair).1 = pair.1.swap := by
+  classical
+  unfold definition57CanonicalPairReorient
+  by_cases increasing :
+      sigma (M.labels (M.data.incidence.lineOfEdge pair.1.1)) <
+        sigma (M.labels (M.data.incidence.lineOfEdge pair.1.2))
+  · rw [dif_pos increasing]
+    exact Or.inl rfl
+  · rw [dif_neg increasing]
+    exact Or.inr rfl
+
+/-- Reorient a pair that is canonical downstream so that its labels increase in
+the source molecule.
+
+This cannot be obtained by reorienting along the inverse permutation: relabeling
+twice does not return the original labeling definitionally, so the inverse is
+built directly by the same recipe read in the source order. -/
+def definition57CanonicalPairReorientBack (M : LabeledMolecule)
+    (sigma : Equiv.Perm ℕ)
+    (pair : Definition57CanonicalJoinableEdgePair (M.postcomposeLabels sigma)) :
+    Definition57CanonicalJoinableEdgePair M := by
+  classical
+  by_cases increasing :
+      M.labels (M.data.incidence.lineOfEdge pair.1.1) <
+        M.labels (M.data.incidence.lineOfEdge pair.1.2)
+  · exact ⟨pair.1, increasing⟩
+  · refine ⟨pair.1.swap, ?_⟩
+    have distinct : M.labels (M.data.incidence.lineOfEdge pair.1.1) ≠
+        M.labels (M.data.incidence.lineOfEdge pair.1.2) := by
+      intro equal
+      exact (ne_of_lt pair.2) (congrArg sigma equal)
+    exact (lt_or_gt_of_ne distinct).resolve_left increasing
+
+theorem definition57CanonicalPairReorient_val_pos {M : LabeledMolecule}
+    {sigma : Equiv.Perm ℕ} (pair : Definition57CanonicalJoinableEdgePair M)
+    (increasing :
+      sigma (M.labels (M.data.incidence.lineOfEdge pair.1.1)) <
+        sigma (M.labels (M.data.incidence.lineOfEdge pair.1.2))) :
+    (definition57CanonicalPairReorient M sigma pair).1 = pair.1 := by
+  classical
+  unfold definition57CanonicalPairReorient
+  rw [dif_pos increasing]
+  rfl
+
+theorem definition57CanonicalPairReorient_val_neg {M : LabeledMolecule}
+    {sigma : Equiv.Perm ℕ} (pair : Definition57CanonicalJoinableEdgePair M)
+    (decreasing :
+      ¬ sigma (M.labels (M.data.incidence.lineOfEdge pair.1.1)) <
+        sigma (M.labels (M.data.incidence.lineOfEdge pair.1.2))) :
+    (definition57CanonicalPairReorient M sigma pair).1 = pair.1.swap := by
+  classical
+  unfold definition57CanonicalPairReorient
+  rw [dif_neg decreasing]
+  rfl
+
+theorem definition57CanonicalPairReorientBack_val_pos {M : LabeledMolecule}
+    {sigma : Equiv.Perm ℕ}
+    (pair : Definition57CanonicalJoinableEdgePair (M.postcomposeLabels sigma))
+    (increasing :
+      M.labels (M.data.incidence.lineOfEdge pair.1.1) <
+        M.labels (M.data.incidence.lineOfEdge pair.1.2)) :
+    (definition57CanonicalPairReorientBack M sigma pair).1 = pair.1 := by
+  classical
+  unfold definition57CanonicalPairReorientBack
+  rw [dif_pos increasing]
+
+theorem definition57CanonicalPairReorientBack_val_neg {M : LabeledMolecule}
+    {sigma : Equiv.Perm ℕ}
+    (pair : Definition57CanonicalJoinableEdgePair (M.postcomposeLabels sigma))
+    (decreasing :
+      ¬ M.labels (M.data.incidence.lineOfEdge pair.1.1) <
+        M.labels (M.data.incidence.lineOfEdge pair.1.2)) :
+    (definition57CanonicalPairReorientBack M sigma pair).1 = pair.1.swap := by
+  classical
+  unfold definition57CanonicalPairReorientBack
+  rw [dif_neg decreasing]
+
+/-- The orientation-swap bijection between the canonical joinable pairs of a
+molecule and those of its relabeling.
+
+Both directions reorder the same pair of edges, so the round trips are the
+involutivity of `Prod.swap`. -/
+def definition57CanonicalPairPostcomposeLabelsEquiv (M : LabeledMolecule)
+    (sigma : Equiv.Perm ℕ) :
+    Definition57CanonicalJoinableEdgePair M ≃
+      Definition57CanonicalJoinableEdgePair (M.postcomposeLabels sigma) where
+  toFun := definition57CanonicalPairReorient M sigma
+  invFun := definition57CanonicalPairReorientBack M sigma
+  left_inv pair := by
+    classical
+    refine Subtype.ext ?_
+    by_cases increasing :
+        sigma (M.labels (M.data.incidence.lineOfEdge pair.1.1)) <
+          sigma (M.labels (M.data.incidence.lineOfEdge pair.1.2))
+    · have forward := definition57CanonicalPairReorient_val_pos pair increasing
+      have source : M.labels (M.data.incidence.lineOfEdge
+            (definition57CanonicalPairReorient M sigma pair).1.1) <
+          M.labels (M.data.incidence.lineOfEdge
+            (definition57CanonicalPairReorient M sigma pair).1.2) := by
+        rw [forward]; exact pair.2
+      rw [definition57CanonicalPairReorientBack_val_pos _ source, forward]
+    · have forward := definition57CanonicalPairReorient_val_neg pair increasing
+      have source : ¬ M.labels (M.data.incidence.lineOfEdge
+            (definition57CanonicalPairReorient M sigma pair).1.1) <
+          M.labels (M.data.incidence.lineOfEdge
+            (definition57CanonicalPairReorient M sigma pair).1.2) := by
+        rw [forward]; exact asymm pair.2
+      rw [definition57CanonicalPairReorientBack_val_neg _ source, forward]
+      exact Prod.swap_swap _
+  right_inv pair := by
+    classical
+    refine Subtype.ext ?_
+    by_cases increasing :
+        M.labels (M.data.incidence.lineOfEdge pair.1.1) <
+          M.labels (M.data.incidence.lineOfEdge pair.1.2)
+    · have backward :=
+        definition57CanonicalPairReorientBack_val_pos pair increasing
+      have target : sigma (M.labels (M.data.incidence.lineOfEdge
+            (definition57CanonicalPairReorientBack M sigma pair).1.1)) <
+          sigma (M.labels (M.data.incidence.lineOfEdge
+            (definition57CanonicalPairReorientBack M sigma pair).1.2)) := by
+        rw [backward]; exact pair.2
+      rw [definition57CanonicalPairReorient_val_pos _ target, backward]
+    · have backward :=
+        definition57CanonicalPairReorientBack_val_neg pair increasing
+      have target : ¬ sigma (M.labels (M.data.incidence.lineOfEdge
+            (definition57CanonicalPairReorientBack M sigma pair).1.1)) <
+          sigma (M.labels (M.data.incidence.lineOfEdge
+            (definition57CanonicalPairReorientBack M sigma pair).1.2)) := by
+        rw [backward]; exact asymm pair.2
+      rw [definition57CanonicalPairReorient_val_neg _ target, backward]
+      exact Prod.swap_swap _
+
 end
 
 end Boltzmann.HardSphere

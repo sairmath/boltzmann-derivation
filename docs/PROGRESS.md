@@ -8569,3 +8569,43 @@ bookkeeping, and nothing here discharges it.  Both ledger rows for the
 obligation now carry this description instead of the earlier generic one.
 
 Proposition 5.12 remains open.
+
+## The orientation-swap bijection is built
+
+The previous step reduced the first stage of the creation-trace transport to a
+concrete question: canonicity of a joinable edge pair is an order condition on
+labels, an admissible ambient permutation need not preserve order, so the
+carrier is not fixed and what is needed is an orientation swap on a fixed set of
+edge pairs.  That bijection now exists.
+
+`definition57CanonicalPairPostcomposeLabelsEquiv` is an explicit equivalence
+between the canonical joinable pairs of a molecule and those of its relabeling.
+Both directions run the same recipe -- reorder the pair so its labels increase
+in the molecule being mapped into -- and the round trips reduce to involutivity
+of `Prod.swap`.
+
+One thing about the construction is worth recording, because the obvious route
+does not work.  The inverse cannot be obtained by reorienting along the inverse
+permutation: relabeling twice composes the labelling with `sigma` and then with
+`sigma⁻¹`, which is equal to the original labelling but not definitionally so,
+and the two subtypes are then not the same type.  The inverse is therefore built
+directly, by the same recipe read in the source order, with the distinctness of
+the two labels coming from the downstream strict inequality and injectivity.
+
+What remains, and it is upstream of this rather than downstream.
+`Definition510PossibleOverlap` is taken over `definition510BaseLabeledMolecule`,
+and that molecule's labelling is the canonical particle labelling derived from
+the base's `lineLabelEquiv` -- not the base's own labels.  So before the
+equivalence can be applied to overlaps, there has to be a notion of relabeling a
+`Definition55FullOneLayerCMolecule` at that level, together with a proof that
+the base labeled molecule of the relabeled base is the relabeling of the base
+labeled molecule.  Only then does the overlap carrier transport, and only after
+that does the tagged creation chain have to be carried along the swap.
+
+The component-distinctness side condition on overlaps will not be an obstacle
+when that point is reached: it reads `moleculeComponentOfEdge` on both edges,
+which depends on data alone, and it is symmetric, so swapping the pair preserves
+it.  That is an observation about the definition, not yet a proved lemma, and it
+is recorded as such.
+
+Proposition 5.12 remains open.
