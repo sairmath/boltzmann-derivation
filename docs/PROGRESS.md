@@ -8317,3 +8317,62 @@ creation trace, and restriction realization carried along -- at equations
 development already needs the same fact.
 
 Proposition 5.12 remains open.
+
+## Survey of the Theorem 1 candidate
+
+`Boltzmann/Main/StatementCandidate.lean` had never been examined in this line of
+work.  It is 82 lines and was read in full against the locked v3 statement of
+Theorem 1 and equation (1.34).  No Lean was changed; this entry records what is
+there.
+
+No honesty defect was found.  Nothing is claimed unconditionally.
+`MainConditionalStatement` and `MainExistentialStatement` are `def`s of type
+`Prop` -- statements, not theorems -- and no theorem anywhere asserts that either
+holds.  The module contains exactly two theorems: `paperTheta_pos`, and
+`mainConditionalStatement_implies_existential`, which is the one-line implication
+from the explicit-rate form to the printed existential form.  The docstrings say
+plainly that this is an M0 representation interface, that it is not itself a
+paper definition, and that the fields are to be replaced or bridged before a
+statement freeze.  That description is accurate.
+
+What matches the paper exactly.  The rate is right: (1.34) sets `θ₀ := 3^{-d-8}`
+and Theorem 1 takes `θ = θ₀/2`, and `paperTheta d` is `3^{-(d+8)}/2`.  The
+quantifier order is right, and right in the direction that matters.  The paper
+says to let `ε` be small enough depending on `(d, t_fin, β, A, B₀)`; the Lean
+`∃ ε₀` sits after `∀ T β A B₀` and before `∀ f₀ f`, so the threshold cannot
+depend on the initial datum or the solution.  `θ` is fixed before all of
+`T β A B₀`, matching "an absolute constant depending only on the dimension d".
+The uniformity clauses match: `∀ t ∈ Set.Icc 0 T` and `1 ≤ s` with
+`(s : ℝ) ≤ |log ε|`, and the conclusion is `≤ ε^θ`.
+
+What is not visible in the skeleton.  This is not dilution -- the module says the
+fields are an interface -- but it is the gap.  `MainStatementModel` has eight
+fields, three of them bare types.  The paper's normalization and sign conditions
+on the initial datum, `f₀ ≥ 0` and `∫ f₀ dz = 1`, appear nowhere; they would have
+to live inside `initialDataAssumptions`, which takes only `β`, `B₀` and `f₀`.
+The two displayed hypotheses (1.16) and (1.17) are abstract fields rather than
+the stated norms.  Most of the content is inside `correlationError`, an abstract
+real-valued function required only to be nonnegative: the hard-sphere system of
+diameter `ε`, the grand canonical ensemble, the Boltzmann-Grad scaling (1.12),
+the indicator `1_{D_s}`, and the `L¹(ℝ^{2ds})` norm are all hidden there.
+
+One binder has no counterpart in Theorem 1: `ext : model.ExternalInput`.  It is
+quantified after `∃ ε₀`, so the threshold is uniform in it, which makes the
+statement stronger rather than weaker.  It is safe, but it is an extra degree of
+freedom the paper does not have.
+
+Connection to Proposition 5.12: there is none.  The module imports only Mathlib,
+and nothing in the library refers to `MainStatementModel`,
+`TheoremOneConclusionAtRate`, or `MainConditionalStatement`.  The Theorem 1
+candidate and the hard-sphere development are two disconnected components; they
+meet only in the documentation.
+
+What it would take to make this a theorem, most actionable first.  Instantiate
+`MainStatementModel` at the concrete hard-sphere types already in the library.
+Define `correlationError` as the actual `L¹` distance between `f_s(t)` and the
+product with its indicator, rather than an abstract nonnegative number.  Bridge
+the Proposition-5.12 recurrence to an `s`-particle correlation bound, which is
+where the current work stops and where Proposition 5.12 is still open.  Then the
+layered estimates of Sections 9-15, none of which is started.
+
+Proposition 5.12 remains open.
