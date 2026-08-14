@@ -71,6 +71,78 @@ theorem lintegral_collisionNegativeGain_eq_loss
   refine Eq.trans ?_ key
   exact lintegral_congr fun p ↦ (collisionLossIntegrand_post x p.1 p.2 ω).symm
 
+
+set_option maxHeartbeats 1000000 in
+/-- Joint measurability of the negative-part gain integrand in the velocity
+pair and the normal together.
+
+Proved directly rather than by composing lower-arity versions, following the
+same shape as the two-variable measurability of the gain integrand. -/
+theorem measurable_collisionNegativeGainIntegrand_prod
+    {f : NonnegativePhaseDensity d} (hf : Measurable f)
+    (x : Boltzmann.Position d) :
+    Measurable (fun p : (Boltzmann.Velocity d × Boltzmann.Velocity d) ×
+        CollisionNormal d ↦
+      collisionNegativeGainIntegrand f x p.1.1 p.1.2 p.2) := by
+  have hk : Measurable (fun p : (Boltzmann.Velocity d × Boltzmann.Velocity d) ×
+      CollisionNormal d ↦
+      ENNReal.ofReal (max (-collisionCoefficient p.1.1 p.1.2
+        (p.2 : Boltzmann.Velocity d)) 0)) := by
+    unfold collisionCoefficient
+    fun_prop
+  have hfirst : Measurable (fun p :
+      (Boltzmann.Velocity d × Boltzmann.Velocity d) × CollisionNormal d ↦
+      (x, postVelocity p.1.1 p.1.2 (p.2 : Boltzmann.Velocity d))) := by
+    unfold postVelocity collisionCoefficient
+    fun_prop
+  have hsecond : Measurable (fun p :
+      (Boltzmann.Velocity d × Boltzmann.Velocity d) × CollisionNormal d ↦
+      (x, postPartnerVelocity p.1.1 p.1.2 (p.2 : Boltzmann.Velocity d))) := by
+    unfold postPartnerVelocity collisionCoefficient
+    fun_prop
+  exact (hk.mul (hf.comp hfirst)).mul (hf.comp hsecond)
+
+set_option maxHeartbeats 1000000 in
+/-- Reversing the normal, applied inside the two velocity integrals: the total
+gain integral is the total integral of the negative-part form. -/
+theorem lintegral_collisionGain_eq_negGain {f : NonnegativePhaseDensity d}
+    (hf : Measurable f) (x : Boltzmann.Position d) :
+    (∫⁻ v : Boltzmann.Velocity d, collisionGain f x v ∂volume) =
+      ∫⁻ v : Boltzmann.Velocity d, ∫⁻ v₁ : Boltzmann.Velocity d,
+        ∫⁻ ω : CollisionNormal d,
+          collisionNegativeGainIntegrand f x v v₁ ω
+          ∂collisionSphereMeasure d ∂volume ∂volume := by
+  refine lintegral_congr fun v ↦ ?_
+  refine lintegral_congr fun v₁ ↦ ?_
+  exact (lintegral_collisionNegativeGainIntegrand hf x v v₁).symm
+
+set_option maxHeartbeats 1000000 in
+/-- Tonelli: the two velocity integrals combine into one over the pair, and the
+normal integral moves outside.
+
+Finiteness of the collision sphere measure is what makes the interchange
+available; joint measurability is the explicit hypothesis. -/
+theorem lintegral_negGain_swap {f : NonnegativePhaseDensity d}
+    (hf : Measurable f) (x : Boltzmann.Position d) :
+    (∫⁻ v : Boltzmann.Velocity d, ∫⁻ v₁ : Boltzmann.Velocity d,
+        ∫⁻ ω : CollisionNormal d,
+          collisionNegativeGainIntegrand f x v v₁ ω
+          ∂collisionSphereMeasure d ∂volume ∂volume) =
+      ∫⁻ ω : CollisionNormal d,
+        ∫⁻ p : Boltzmann.Velocity d × Boltzmann.Velocity d,
+          collisionNegativeGainIntegrand f x p.1 p.2 ω
+          ∂(volume.prod volume) ∂collisionSphereMeasure d := by
+  have hinner : AEMeasurable
+      (Function.uncurry fun v v₁ ↦ ∫⁻ ω : CollisionNormal d,
+        collisionNegativeGainIntegrand f x v v₁ ω
+        ∂collisionSphereMeasure d)
+      ((volume : Measure (Boltzmann.Velocity d)).prod volume) :=
+    (Measurable.lintegral_prod_right'
+      (measurable_collisionNegativeGainIntegrand_prod hf x)).aemeasurable
+  rw [lintegral_lintegral hinner]
+  exact lintegral_lintegral_swap
+    (measurable_collisionNegativeGainIntegrand_prod hf x).aemeasurable
+
 end
 
 end Boltzmann.HardSphere
