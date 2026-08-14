@@ -4506,3 +4506,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition510PossibleOverlapRelabelEquiv_firstEdge_of_neg
 #print axioms Boltzmann.HardSphere.Definition510TaggedCreationChainRelabelResult
 #print axioms Boltzmann.HardSphere.definition510TaggedCreationChainRelabel
+#print axioms Boltzmann.HardSphere.definition537RelabelPhysicalBase
+#print axioms Boltzmann.HardSphere.definition537RelabelPhysicalBase_data
+#print axioms Boltzmann.HardSphere.definition510Equation525PhysicalUnderlyingBase_relabel
+#print axioms Boltzmann.HardSphere.definition510BaseLabeledMolecule_relabelPhysicalBase
