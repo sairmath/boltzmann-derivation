@@ -8754,3 +8754,39 @@ reorientation swaps the edges -- but lining up is not proving, and this entry
 claims only the ingredients.
 
 Proposition 5.12 remains open.
+
+## Retagging a creation trace, and an honest count of what that does not close
+
+The induction is done.  `definition510TaggedCreationChainRelabel` retags a whole
+Penrose creation trace after an ambient relabeling: at each step it uses the
+relabeled creation where the overlap kept its orientation and the role-exchanged
+creation where it flipped, and the ancestry conditions transfer because both
+leave the edge map alone.
+
+The formulation carries three things rather than one, and the third is what
+makes the induction go through: the relabeled chain, its tagging against the
+reoriented schedule, and the fact that its cumulative reverse map is unchanged.
+The ancestry conditions of the next step are stated through that map, so without
+carrying its invariance there is nothing to state them against.  The chain is
+not preserved on the nose in the flipped case, since an exchanged creation is a
+different term, so what is produced is a chain together with its tagging rather
+than a tagging of a prescribed chain.
+
+Now the part that matters more than the proof.  This does not discharge either
+named assumption, and it is worth being exact about why, because the chain of
+steps leading here could easily be read as finishing something.
+
+Unfolding the equation-(5.25) created predicate gives: a physical base, a
+selection forest over it, a schedule for that forest, and a nonempty creation
+trace with the given target.  Of those four, the schedule and the trace are now
+transportable.  The other two are not: relabeling a
+`Definition510Equation525PhysicalBase` is not the same as relabeling the
+`Definition55FullOneLayerCMolecule` underneath it, and transporting a
+`Definition510SelectionForest` has not been attempted at all.  The split
+transport needs more still -- its source representative and its
+retained/discarded restriction realization.
+
+So the accurate statement is that the trace half of the obligation is done and
+the assumptions stand unchanged.  The ledger says the same.
+
+Proposition 5.12 remains open.
