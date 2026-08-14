@@ -8224,3 +8224,46 @@ are the creation-trace transport and the split naturality, both of which sit at
 the equation-(5.25)/(5.26) layer where the paper actually has content.
 
 Proposition 5.12 remains open.
+
+## Forward-map naturality, and a correction to how the remaining work was described
+
+The previous entry said the paper-root half of the regular equation-(5.37)
+support hypothesis left two outstanding obligations: creation-trace transport
+for the equation-(5.25) created predicate, and naturality of the selected
+equation-(5.26) split.  Reading the split boundary shows that framing was wrong.
+
+A split boundary carries a physical source representative, an overlap schedule
+over its underlying base, a creation trace over that base and schedule, and a
+retained/discarded restriction realization over that trace.  Relabeling a split
+therefore means relabeling the base and transporting schedule, trace, and
+realization along with it -- which is the creation-trace transport obligation
+again, in raw-data form rather than as an existential.  There is one open
+obligation at this layer, seen at two levels, not two independent ones.  The
+ledger now says so on both rows.
+
+With that understood, the naturality itself is provable and is proved here.  The
+forward map is defined through a selected split, so naturality cannot be checked
+against the selection; a choice commutes with nothing.  The route is the
+quotient-level choice-independence theorem, which identifies the forward map
+with the pair projection of every explicit split boundary.  Given a transport of
+split boundaries, the transported companion of the selected split lies above the
+normalized created class, and the forward map is evaluated there.  The selection
+is never inspected.
+
+The transport is stated in terms of the already-assumed created-predicate
+invariance, so nothing is circular: the created-class action exists as soon as
+that invariance is supplied, and the transport only has to produce, for each
+split, some split whose two projections are the normalized projections of the
+original.
+
+Where the chain stands.  Of the four pieces the support hypothesis resolves
+into, three are now theorems -- the retained projection naturality, the
+paper-root restriction of the created action, and the forward-map naturality --
+and the fourth is the single creation-trace transport obligation, recorded at
+both levels.  The support hypothesis itself is still stated and still assumed.
+Closing it needs one more link, preservation of the realized retained range, and
+that is currently blocked on a private declaration: the paper-root-to-broad pair
+inclusion is `private` to its module, so the composite defining realized support
+cannot be unfolded from outside.
+
+Proposition 5.12 remains open.
