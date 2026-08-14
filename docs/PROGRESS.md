@@ -7870,3 +7870,43 @@ exhausted, and it is the reason this entry had to look at the constructors'
 first-layer variants rather than at new reductions.
 
 Proposition 5.12 remains open.
+
+## The fixed-tail L1 boundary from termwise integrability alone
+
+`Boltzmann/HardSphere/Proposition512Equation537IntegralReindexingFinite.lean`
+gives `Definition537PhysicalEquation536IntegralReindexingBoundary` its first
+constructor.
+
+That boundary has six fields: for each of the regular and the retained
+actual-error branch, countability of the carrier, termwise Bochner
+integrability, and summability of the integrated norms.  Four of the six are
+theorems.  Both carriers are finite, by
+`definition537PhysicalRegularPairTailFiberIndex_finite` and
+`definition537PhysicalActualErrorRetainedTailIndex_finite`, each proved without
+premises, so both countability fields and both integrated-norm summability
+fields follow.  Only the two termwise integrability fields are genuine analytic
+inputs.
+
+This is a removal of four hypotheses, not a change of shape; the two
+integrability fields are carried through verbatim.
+
+The structure's own docstring explained that the countability witnesses were
+explicit because the strict physical quotient carriers have no global
+`Countable` instances.  That reason no longer applies at these two carriers,
+since both finiteness results were proved after it was written; the docstring
+is left in place and this entry records the correction.
+
+The candidate came from a parallel read-only sweep of the tree run for this
+cycle, across six lanes: unwired constructors, premises provable from
+finiteness, premises provable by `rfl` or an existing bridge, the assumptions
+ledger, Lemmas 5.5 and 5.6, and the Theorem 1 interfaces.  The sweep returned
+twenty-nine candidates.  Several of the strongest are recorded here for the
+next cycles: three equation-(5.34) orbit-sum theorems still carry a `[Finite]`
+instance premise that is now a theorem; two complement-fiber slice-integral
+boundaries admit the same four-field reduction as above; the assumptions ledger
+is stale by about thirty-five production modules and contains at least one row
+that current content contradicts; and the regular placement-fiber
+correspondence landed earlier in this project is still unwired into the regular
+subset-covariance reduction.
+
+Proposition 5.12 remains open.
