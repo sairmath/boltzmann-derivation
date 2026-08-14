@@ -9412,3 +9412,37 @@ preservation was first attempted; that one closed on the next attempt once the
 lemma names were pinned down first.
 
 Proposition 5.12 remains open.
+
+## Sphere reflection invariance, closed
+
+The fact isolated two steps ago and left unproved last step is now proved.
+`map_collisionNormalNeg` shows the collision sphere measure is invariant under
+reversing the normal, and `measurePreserving_collisionNormalNeg` packages it in
+the form change of variables wants.
+
+The route was the one already mapped: `Measure.toSphere_apply'` expresses the
+measure of a measurable subset of the sphere as the dimension times the ambient
+measure of the open unit-interval dilation of its image, reversing the normal
+negates that image, dilation by positive scalars commutes with negation, and
+ambient Lebesgue measure is negation invariant.
+
+Both things that blocked the last attempt were fixed as diagnosed, and neither
+was mathematical.  The pointwise scalar action needed its notation opened, and
+the long rewrite chain needed splitting: the commuting of dilation with negation
+and the invariance of the ambient measure are now separate lemmas, so the final
+argument is those two plus one `congr`.  The assembly still raises the heartbeat
+limit, which the file explains -- the cost is unfolding `Measure.toSphere` twice
+inside a `Measure.ext`, not delicacy in the proof.
+
+This is the same pattern as free transport's measure preservation: a first
+attempt that stopped short rather than forcing, then a clean close once the
+obstacles were named.  Both times the second attempt needed no new mathematics.
+
+The ledger row that named this as the missing fact is now a resolved row, with
+the previous text kept for provenance.  What it unblocks -- the gain/loss
+exchange and with it the collision half of mass conservation -- is not done: that
+still has to be assembled from this, `lintegral_collisionMap`,
+`Measure.measurePreserving_swap` and `collisionKernel_swap_neg`.  No
+mass-conservation statement exists yet.
+
+Proposition 5.12 remains open.

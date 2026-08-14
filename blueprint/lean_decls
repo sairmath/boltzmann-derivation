@@ -6503,3 +6503,10 @@ Boltzmann.Kinetic.measurable_transportDensity
 Boltzmann.Kinetic.totalMass_mono
 Boltzmann.Kinetic.collisionKernel_post
 Boltzmann.Kinetic.collisionKernel_swap_neg
+Boltzmann.HardSphere.collisionNormalNeg
+Boltzmann.HardSphere.measurable_collisionNormalNeg
+Boltzmann.HardSphere.image_coe_preimage_collisionNormalNeg
+Boltzmann.HardSphere.smul_set_neg_Ioo
+Boltzmann.HardSphere.volume_smul_neg
+Boltzmann.HardSphere.map_collisionNormalNeg
+Boltzmann.HardSphere.measurePreserving_collisionNormalNeg
