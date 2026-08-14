@@ -4461,3 +4461,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.Definition510Equation517PhysicalPaperRootRealizedRegularPairClass.normalize
 #print axioms Boltzmann.HardSphere.definition510Equation517PhysicalPaperRootRealizedRegularPairToRetained_normalize
 #print axioms Boltzmann.HardSphere.definition537PhysicalPaperRootRealizedRegularNormalizationSupport_of_createdTransport
+#print axioms Boltzmann.Statistical.boltzmannProductComparison
+#print axioms Boltzmann.Statistical.absoluteDifference
+#print axioms Boltzmann.Statistical.absoluteDifference_eq_ofReal_abs
+#print axioms Boltzmann.Statistical.correlationErrorL1
+#print axioms Boltzmann.Statistical.correlationErrorL1_eq_zero_iff

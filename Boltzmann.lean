@@ -611,6 +611,7 @@ import Boltzmann.Spikes.MainEstimateContext
 import Boltzmann.Spikes.MoleculeRepresentation
 import Boltzmann.Statistical.ConfigurationAppend
 import Boltzmann.Statistical.Correlation
+import Boltzmann.Statistical.CorrelationError
 import Boltzmann.Statistical.GrandCanonical
 import Boltzmann.Statistical.HardSphereEvolution
 import Boltzmann.Statistical.SymmetricDensity
