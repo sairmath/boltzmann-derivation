@@ -8865,3 +8865,41 @@ selection forest does not.  Both named assumptions stand exactly as they did
 before this line of work began.
 
 Proposition 5.12 remains open.
+
+## A library rescan, and a fourth duplication
+
+The creation-trace line closed, so the library was rescanned for new work along
+the three angles that have paid off before.  The scan is worth recording mainly
+for what it rules out.
+
+Zero-call-site declarations: forty-four recent names occur only in their own
+module.  Nearly all are terminal API by design -- the `of_termIntegrable` and
+`_finiteErrorClasses` constructors, and the `simp` lemmas recording what a
+transport moves.  Those exist to be called by whoever eventually builds an
+inhabitant, and having no internal caller is what they are for.  This is not the
+situation the source-orbit assembly family was in, where a proved family sat
+unused while a constructor asked for what it produced.  Nothing actionable here.
+
+Premises derivable from proved finiteness: the scan found six `Countable` fields
+across the hard-sphere layer, and every one of their carriers already has both a
+finiteness theorem and a constructor consuming it.  That pattern is exhausted.
+
+The scan's one apparent hit was not one.  The paper-root realized reindexing
+boundary looked like an uncovered three-field carrier, and a constructor for it
+was written -- and it already existed, in the same file as the finiteness result,
+with a call site.  The module has been deleted.
+
+That is the fourth duplication in this development, and the previous lesson was
+not enough, so here is the sharper one.  Grepping the declaration name is right,
+but it has to happen *before* writing, not in the same command as the compile.
+The check that failed here was indirect: searching for `of_` constructors inside
+files that mention the *carrier*, rather than searching for the exact
+`<BoundaryName>.of_` string.  Indirect searches keep missing declarations that
+live in a file named after something else.
+
+Net result: no new Lean, and two of the three scan angles are now known to be
+exhausted rather than merely unexplored.  The third -- premises stronger than
+what the paper proves, at the Definition-5.7 and Proposition-5.10 layer -- has
+still never been audited, and is the remaining lead.
+
+Proposition 5.12 remains open.
