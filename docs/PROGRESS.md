@@ -7836,3 +7836,37 @@ majorant boundary built from paper-root data, which is blocked on the
 realized-versus-broad question, or the regular fixed-class source-orbit bridges
 that the concrete assembly's constructor requires.  Proposition 5.12 remains
 open.
+
+## First-layer specializations of the high-level recurrence constructors
+
+`Boltzmann/HardSphere/Proposition512PhysicalConcreteRecurrenceHighLevelFirstLayer.lean`
+removes the density-invariance premise from the two highest-level constructors
+of the uniform Proposition-5.12 recurrence boundary.
+
+Those two, from an `N`-indexed bounded carrier-exact presentation and from the
+canonical bounded exact-sector family, still asked for finite-coordinate
+invariance of the preceding equation-(5.32) density.  At paper layer `1` that
+density is the zero-layer ordered product, that is the equation-(1.7) initial
+density, and its invariance is a theorem.
+
+These are removals of a hypothesis, not changes of shape, and unlike the
+first-layer specialization of the equation-(5.33) endpoint there is no caveat
+about the displayed statement: the recurrence boundary carries the density
+invariance as a field and the boundary type does not mention it, so nothing
+visible changes.  The source assembly, the equation-(5.29) data, and the
+regular and upper analytic families are carried through verbatim.
+
+The corresponding specialization of the lower-level `of_finiteErrorClasses`
+already existed; the high-level pair, which is what a downstream user of the
+equation-(5.29) constructions actually calls, did not.  The third high-level
+constructor needs no such variant: its permutation-equivariance input already
+supplies the density covariance.
+
+A sweep of the tree for constructors, run with the namespace-aware pattern that
+the previous entry recorded, finds twenty-seven `of_*` constructors in the
+hard-sphere layer, thirteen of them on the recurrence boundary alone.  That
+concentration is why the reduction layer around Proposition 5.12 is close to
+exhausted, and it is the reason this entry had to look at the constructors'
+first-layer variants rather than at new reductions.
+
+Proposition 5.12 remains open.
