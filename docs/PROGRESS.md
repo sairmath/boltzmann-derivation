@@ -8104,3 +8104,32 @@ Everything else is carried through verbatim and the conclusion is the same
 boundary at the same arguments.
 
 Proposition 5.12 remains open.
+
+## The four missing upper-class-summability twins, and one route not taken
+
+Four routes to the Proposition-5.12 recurrence boundary still asked the caller
+for direct upper-class summability at every paper root: the general
+carrier-exact route, its first-positive-layer specialization, the
+permutation-equivariant carrier-exact route, and the bounded-factorized
+exact-sector route.  That premise is a consequence of finiteness of the
+Definition-5.11 error quotient, which is exactly how `of_finiteErrorClasses`
+builds the same boundary; the factorized route already had its twin without the
+premise, and these four did not.  All four twins are now supplied.
+
+These are removals of a hypothesis, not changes of shape.  Every other input is
+carried through verbatim, each Penrose family is unchanged, and each conclusion
+is the same boundary at the same arguments as the route it mirrors.
+
+The fourth item considered in this pass was not done, and the reason is worth
+recording rather than leaving as a silent gap.  A grand-canonical lift of
+`Definition48TruncatedDynamicsPermutationEquivariance.of_allTime` looked like a
+natural companion, but it fails both tests.  It removes no premise: the
+grand-canonical structure has one field, a sectorwise equivariance, and the
+lift would supply it from all-time equivariance of every selected layer, which
+is strictly stronger than the fixed-step equivariance the field actually
+requires.  And it adds no content: the body is the existing sector-level
+theorem applied under a `∀ N`, which a caller writes in one line.  A constructor
+whose premise is stronger and whose body is a rebinding is repackaging, so it
+was not written.
+
+Proposition 5.12 remains open.
