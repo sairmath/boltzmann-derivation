@@ -7998,3 +7998,38 @@ exists anywhere in the library, so the original caveat still stands at the
 retained and fiber levels.
 
 Proposition 5.12 remains open.
+
+## Two more finiteness premises removed on the regular branch
+
+The regular twins of the two most recent constructors.
+
+`Definition538PhysicalRegularComplementFiberSliceIntegralBoundary.of_termIntegrable`
+builds the selected-coordinate `L1` boundary of the regular pair terms over a
+discarded complement fiber from termwise Bochner integrability alone.  The
+fiber is finite with no support, coverage, or realization premise, so the
+countability field and the norm-summability field both follow.
+
+`Definition538PhysicalRegularCollapsedTailBoundary.of_sliceIntegrable_ambientSubsetSummable`
+takes the regular coupled Penrose-marginal boundary from four fields to two.
+Two of the four -- countability of each residual placement fiber and
+summability of the signed residual series over it -- are about a single
+placement fiber, and every such fiber is finite by
+`definition537PhysicalRegularTailPlacementFiber_finite`.  What survives is
+marginal integrability and the outer ambient/subset summability.  The outer
+field is deliberately untouched: the placement fibers are finite, but the
+ambient/subset index runs over all tail numbers, so that one is a genuine
+convergence assumption and not a consequence of any finiteness result in the
+library.
+
+Both are removals of hypotheses, not changes of shape.
+
+One supporting change is a visibility change rather than a mathematical one.
+The regular discarded-complement fiber finiteness was private to the module
+proving regular pair-class finiteness, where it was used only as a local
+instance at one placement fiber, while its error twin in the same module was
+public -- an asymmetry with no reason behind it.  It is now public as
+`definition510Equation517PhysicalRegularDiscardedComplementFiber_finite`, named
+to match that twin.  The statement and the proof are unchanged; nothing is
+proved by making it public that was not already proved.
+
+Proposition 5.12 remains open.
