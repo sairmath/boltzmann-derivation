@@ -7437,3 +7437,45 @@ Nothing analytic is claimed.  The regular pointwise covariance of the source
 tail term is not proved, so the regular aggregate covariance boundary
 `Definition537PhysicalPaperRootRealizedRegularSubsetAggregateCovarianceBoundary`
 is untouched, and Proposition 5.12 remains open.
+
+## Realized regular subset covariance from a pointwise family
+
+`Boltzmann/HardSphere/Definition537RealizedRegularSubsetPointwiseCovariance.lean`
+reduces the regular counterpart of the equation-(5.37) subset covariance to a
+pointwise identity, as was done on the error branch.
+
+This entry begins by correcting the previous one.  That entry recorded, as an
+obstacle, that the regular source tail term is indexed by a full equation-(5.26)
+pair class rather than a retained class, because its discarded-complement
+coordinate stays external.  That observation is true of
+`definition537PhysicalRegularEquation517SourceTailTerm`, and it is irrelevant
+here: the aggregate covariance boundary is instantiated at
+`definition537PhysicalPaperRootSupportedFactorizedRetainedPlacementIntegral`,
+whose integrand depends on its placement only through the realized retained
+class, the discarded complement having already been collapsed by the
+factorization boundary.  On the object that matters the two branches are
+parallel after all.
+
+The genuine obstacle is elsewhere, and it is the one place where the regular
+branch is strictly harder.  The realized placement fiber puts support into the
+type, as a `Set.range` membership of its retained class, whereas the error
+boundary keeps support in a premise that its reduction passes through
+untouched.  The transported realized placement therefore cannot be written down
+without knowing that the ambient label action preserves that membership.
+`Definition537PhysicalPaperRootRealizedRegularNormalizationSupport` records
+that as a named hypothesis, stated without reference to a tail subset so that
+one hypothesis serves both directions of the round trip.  It is not proved:
+discharging it would need an ambient label action on the equation-(5.25)
+paper-root created classes together with functoriality of the chosen
+equation-(5.26) split under relabeling, which is a separate body of work.
+
+Given that hypothesis, the realized placement-fiber correspondence follows from
+the broad regular one landed in the previous entry, its round trip is the
+common retained-quotient one, and the aggregate equality follows from the
+pointwise family by reindexing the series and matching integrands.
+`...SubsetAggregateCovarianceBoundary.of_pointwiseCovariance` is the resulting
+constructor.
+
+This is a change of shape and it raises the assumption count from one to two.
+Neither the pointwise covariance nor the support transport is proved, and
+Proposition 5.12 remains open.
