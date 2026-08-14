@@ -7406,3 +7406,34 @@ retained classes and their placement fibers, so a regular analogue would need
 the corresponding regular constructions; none of that is claimed here.
 
 Proposition 5.12 remains open.
+
+## The regular branch of the ambient label action
+
+`Boltzmann/HardSphere/Definition537RegularNormalizedRetainedProjection.lean`
+carries the equation-(5.37) normalization action across to the regular branch,
+and obtains the regular placement-fiber correspondence.
+
+The architecture built for the error branch pays off here.  The action itself,
+its descent to the retained quotient, the transport of the admissible tail
+subset, and the round trip between two subsets were all stated on the common
+strict retained quotient, so they apply to either branch unchanged.  Only two
+branch-specific facts were missing, and both are the exact mirror images of
+their error counterparts, because the two branches are cut out of the same
+quotient by `Quotient.liftOn` of the corresponding representative predicate.
+
+`Definition57ExactIsFRepresentative.postcomposeLabels` and
+`definition511FClass_postcomposeLabels` are the representative-level halves;
+`definition510Equation517PhysicalRetainedClassIsRegular_normalize` and
+`definition510Equation517PhysicalRegularRetainedClassToDefinition511F_normalize`
+transport them through the retained-class projection.  As on the error side the
+Definition-5.11 half needs no order condition: Definition-3.3 equivalence
+constrains labels only on root lines.
+
+`definition537PhysicalRegularTailPlacementFiberNormalizeEquiv` is the
+consequence: the equation-(5.37) regular placement fibers over any two
+admissible tail subsets of one Definition-5.11 regular class are equivalent.
+
+Nothing analytic is claimed.  The regular pointwise covariance of the source
+tail term is not proved, so the regular aggregate covariance boundary
+`Definition537PhysicalPaperRootRealizedRegularSubsetAggregateCovarianceBoundary`
+is untouched, and Proposition 5.12 remains open.
