@@ -1,5 +1,6 @@
 import Boltzmann.HardSphere.Collision
 import Boltzmann.HardSphere.SphereMeasure
+import Boltzmann.HardSphere.CollisionNormalReversal
 
 /-!
 # Hard-sphere Boltzmann collision operator
@@ -96,6 +97,43 @@ def collisionLossIntegrand {d : ℕ} (f : NonnegativePhaseDensity d)
     (x : Boltzmann.Position d) (v v₁ : Boltzmann.Velocity d)
     (ω : Boltzmann.HardSphere.CollisionNormal d) : ℝ≥0∞ :=
   collisionKernelENNReal v v₁ ω * f (x, v) * f (x, v₁)
+
+/-- Reversing the normal turns the kernel into the negative part of the same
+coefficient, while leaving the outgoing velocities alone.
+
+Together with `collisionMap_neg` this is the substitution that starts the
+gain/loss exchange: the outgoing product is untouched and only the kernel
+changes. -/
+theorem collisionKernel_normalNeg {d : ℕ} (v v₁ : Boltzmann.Velocity d)
+    (ω : Boltzmann.HardSphere.CollisionNormal d) :
+    collisionKernel v v₁ (Boltzmann.HardSphere.collisionNormalNeg ω) =
+      max (-Boltzmann.HardSphere.collisionCoefficient v v₁
+        (ω : Boltzmann.Velocity d)) 0 := by
+  show max (Boltzmann.HardSphere.collisionCoefficient v v₁
+      (-(ω : Boltzmann.Velocity d))) 0 = _
+  rw [Boltzmann.HardSphere.collisionCoefficient_neg]
+
+/-- The gain integrand is unchanged by reversing the normal except in its
+kernel factor. -/
+theorem collisionGainIntegrand_normalNeg {d : ℕ}
+    (f : NonnegativePhaseDensity d) (x : Boltzmann.Position d)
+    (v v₁ : Boltzmann.Velocity d)
+    (ω : Boltzmann.HardSphere.CollisionNormal d) :
+    collisionGainIntegrand f x v v₁
+        (Boltzmann.HardSphere.collisionNormalNeg ω) =
+      collisionKernelENNReal v v₁
+          (Boltzmann.HardSphere.collisionNormalNeg ω) *
+        f (x, Boltzmann.HardSphere.postVelocity v v₁
+          (ω : Boltzmann.Velocity d)) *
+        f (x, Boltzmann.HardSphere.postPartnerVelocity v v₁
+          (ω : Boltzmann.Velocity d)) := by
+  show collisionKernelENNReal v v₁ _ *
+      f (x, Boltzmann.HardSphere.postVelocity v v₁
+        (-(ω : Boltzmann.Velocity d))) *
+      f (x, Boltzmann.HardSphere.postPartnerVelocity v v₁
+        (-(ω : Boltzmann.Velocity d))) = _
+  rw [Boltzmann.HardSphere.postVelocity_neg,
+    Boltzmann.HardSphere.postPartnerVelocity_neg]
 
 /-- Joint measurability of the gain integrand for a measurable density. -/
 theorem measurable_collisionGainIntegrand {d : ℕ}

@@ -4562,3 +4562,9 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.volume_smul_neg
 #print axioms Boltzmann.HardSphere.map_collisionNormalNeg
 #print axioms Boltzmann.HardSphere.measurePreserving_collisionNormalNeg
+#print axioms Boltzmann.HardSphere.collisionCoefficient_neg
+#print axioms Boltzmann.HardSphere.postVelocity_neg
+#print axioms Boltzmann.HardSphere.postPartnerVelocity_neg
+#print axioms Boltzmann.HardSphere.collisionMap_neg
+#print axioms Boltzmann.Kinetic.collisionKernel_normalNeg
+#print axioms Boltzmann.Kinetic.collisionGainIntegrand_normalNeg

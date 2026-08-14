@@ -6510,3 +6510,9 @@ Boltzmann.HardSphere.smul_set_neg_Ioo
 Boltzmann.HardSphere.volume_smul_neg
 Boltzmann.HardSphere.map_collisionNormalNeg
 Boltzmann.HardSphere.measurePreserving_collisionNormalNeg
+Boltzmann.HardSphere.collisionCoefficient_neg
+Boltzmann.HardSphere.postVelocity_neg
+Boltzmann.HardSphere.postPartnerVelocity_neg
+Boltzmann.HardSphere.collisionMap_neg
+Boltzmann.Kinetic.collisionKernel_normalNeg
+Boltzmann.Kinetic.collisionGainIntegrand_normalNeg
