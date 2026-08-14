@@ -7789,16 +7789,20 @@ as its `truncated_eq` field, at the one transported target permutation.  The two
 are not independent, and the lemma here derives the field from the premise.
 
 A field-by-field reading of that boundary, recorded so the survey is not
-repeated, finds no other reduction.  Of its thirteen fields, `ambient` is the
+repeated, finds no other reduction.  Of its fourteen fields, `ambient` is the
 source-to-tail coordinate map and `fullTailChart`, `tailChart` and
 `retainedChart` are measurable equivalences, so four are data; `fullFlow` is a
 paper-root regular full-flow bridge; and the remaining eight are the support
 injectivity, the two measure-preservation statements, the source-coordinate and
-retained-lift identities, the merge square, and the slice integrability, which
-are exactly the inputs fixed-retained Proposition 4.5(4) consumes.  None of
-those is discharged here and no constructor of the boundary is claimed; a
-constructor that only replaced `truncated_eq` would be mechanical and would
-remove one field of thirteen.
+retained-lift identities, the merge square, the slice integrability, and the
+density coherence, which are exactly the inputs fixed-retained
+Proposition 4.5(4) consumes.  None of those is discharged here and no
+constructor of the boundary is claimed; a constructor that only replaced
+`truncated_eq` would be mechanical and would remove one field of fourteen.
+
+(Corrected on 2026-08-14.  This paragraph originally said thirteen fields and
+omitted `density_coherence` from the enumeration of the eight.  The boundary
+has fourteen fields; the assumption ledger's count was the correct one.)
 
 Proposition 5.12 remains open.
 
@@ -7940,5 +7944,57 @@ discharge.  The remaining instances found by the sweep are the regular twin of
 the slice boundary, which needs a currently private finiteness lemma made
 public, the two collapsed-tail boundaries, and two regular fields of the
 actual-provenance reindexing constructor.
+
+Proposition 5.12 remains open.
+
+## Assumption-ledger audit: four corrections, one of them to this log
+
+No Lean was written in this step.  A sweep had flagged several statements in
+`docs/ASSUMPTIONS.md` as overtaken by later work.  Each was checked against the
+library before anything was edited, and the checks did not all come out the way
+the sweep predicted.
+
+Three ledger statements were wrong and are corrected.  The equation-(4.9) row
+said that `Definition48Equation49` and `Definition48PositiveSignedCompatibility`
+are both explicit and unproved.  The second half has not been true for some
+time: `definition48GrandCanonicalPositiveSignedCompatibility_of_data` proves the
+grand-canonical compatibility outright from the Definition-4.8 dynamics data,
+building the sector-level compatibility in every particle-number sector, and the
+Proposition-5.12 endpoint `proposition512_physicalRecurrence_of_data` has no
+compatibility binder at all -- it supplies its own.  Leaving that row as written
+overstated the assumption load of the whole equation-(4.13)--(4.16) block.  The
+row now separates the two: equation (4.9) keeps its conditional constructor and
+claims no unconditional inhabitant, and the compatibility is recorded as proved.
+
+The `FullFlow`/`L1` constructor paragraph correctly listed fourteen fields but
+did not record that `truncated_eq` is now derivable from the equation-(5.33)
+endpoint premise; it does.  The regular-residual paragraph still named the two
+residual families in shapes neither of them has any more, and in particular
+still presented off-realized-support target vanishing as an open residual
+without recording the later finding that the condition is not a step of the
+paper at all, but an artifact of this formalization's zero extension, and is not
+derivable inside the library.  Both paragraphs now say so.
+
+The fourth correction is to this log, not to the ledger.  The entry recording
+the `truncated_eq` redundancy said the constructor boundary has thirteen fields
+and enumerated only seven of the eight it called eight, omitting
+`density_coherence`.  The boundary has fourteen fields.  The ledger's count was
+the correct one and this log's was not; the entry is corrected in place with a
+dated note.
+
+The sweep's remaining claim, that four frozen scratch records had gone stale,
+does not survive checking.  Every recorded SHA-256 that could be recomputed
+still matches its file, byte for byte, including the line and byte counts where
+those were recorded.  One record is genuinely obsolete, but for the opposite
+reason: `tmp/RetainedComplementFiberCarrierRelabelScratch.lean` is gone because
+it was promoted into production.  The promotion was partial, and the ledger now
+says which half went public -- the root-fixed ambient tail permutation with its
+`symm`, `castAdd` and `natAdd` lemmas, the one-based and natural-label variants,
+the two pair-class relabeling equivalences, and the two projection theorems --
+and which half did not.  The retained-class relabeling, its equivalences, the
+`isRegular`/`isError` transport, and the component-label characterization are
+still private, and no public discarded-complement-fiber relabeling equivalence
+exists anywhere in the library, so the original caveat still stands at the
+retained and fiber levels.
 
 Proposition 5.12 remains open.
