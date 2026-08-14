@@ -7520,3 +7520,38 @@ invariance of an operator, with no analytic content; on the regular branch that
 is accompanied by the additional support-transport hypothesis that the error
 branch does not need.  Neither invariance is proved, and Proposition 5.12
 remains open.
+
+## The realized regular local orbit and class-first boundaries from the invariance
+
+`Boltzmann/HardSphere/Definition538RealizedRegularLocalOrbitInvariance.lean`
+carries the regular Definition-5.7(2c) invariance up two levels.
+
+`...LocalOrbitBoundary.of_orderPreservingInvariance` supplies the local orbit
+boundary's aggregate covariance field from the factorized invariance together
+with the support-transport hypothesis; its representative witness and its
+realized placement orbit boundary are unchanged inputs.
+
+`...ClassFirstBoundary.of_termIntegrable_orderPreservingInvariance` combines
+that with the termwise-integrability reduction of the integral-reindexing
+field, so the paper-root regular class-first boundary is now reachable from:
+the Penrose block, the source factorization, termwise integrability, a
+representative witness at each supported class and tail count, the
+support-transport hypothesis and the factorized invariance at each ambient tail
+count, a realized placement orbit boundary at each supported pair, and the
+shifted product-norm summability.  The support and invariance inputs are
+indexed by the ambient tail count alone, since neither depends on the
+Definition-5.11 class.
+
+On the covariance side this is a change of shape that raises the count of
+covariance-related assumptions from one to two, and the substituted invariance
+is logically stronger than the aggregate equality it discharges: it quantifies
+over all pairs of realized retained classes related by an order-preserving
+relabeling rather than only over those arising from an equation-(5.37)
+normalization, and it additionally asserts that two independently chosen
+discarded-block sums agree.  On the reindexing side two hypotheses are genuinely
+removed, since finiteness of the realized fixed-tail carrier proves them.
+
+Nothing becomes unconditional.  The invariance, the support transport, the
+termwise integrability, the representative witnesses, the orbit boundaries, and
+the shifted product-norm summability all remain visible named assumptions, and
+Proposition 5.12 remains open.
