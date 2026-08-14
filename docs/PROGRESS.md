@@ -9047,3 +9047,43 @@ used.  The row now says what the Lean actually asks for, and why the weaker
 demand is deliberate.
 
 Proposition 5.12 remains open.
+
+## Re-reading the plan, and the first missing kinetic piece
+
+The plan was re-read against the current state, which had not been done in a
+long time.  Milestone M3 lists what the Theorem-1 statement needs before it can
+be anything but an interface: collision gain and loss operators, free transport,
+a paper-facing solution predicate with its mild proof interface, and the
+`Bol_beta` norms.
+
+Checking those against the library gives a sharper picture than the earlier
+Theorem-1 survey did.  The collision side already exists -- `Boltzmann/Kinetic/CollisionOperator.lean`
+has the kernel with its continuity and measurability, the gain and loss
+integrands and integrals, a finiteness structure, and the gain-minus-loss
+identity.  Free transport did not exist at all, and neither does any solution
+predicate or `Bol_beta`.
+
+Free transport is now in.  It moves a phase point along its own velocity and
+leaves the velocity alone; it is a one-parameter group, an equivalence of phase
+space whose inverse is transport for the negated time, and it is measurable.
+The plan's section on solution notions is explicit that the paper does not
+choose among classical, strong, mild and weak solutions in Theorem 1, so nothing
+here defines a solution: this is the transport half of the equation and no more.
+
+One thing was attempted and dropped rather than forced.  Free transport
+preserves Lebesgue measure, since at each time it is a shear of the product, but
+the skew-product route in Mathlib wants the factors in the other order and the
+instance obligations did not go through cleanly.  Rather than push a proof
+through under time pressure it is left out, the file says so, and no
+measure-preservation statement is asserted anywhere.  That is the next step here,
+and it is a prerequisite for anything that integrates against the transported
+density.
+
+Ordered by what is now actionable: measure preservation of free transport, then
+`Bol_beta` as an extended-nonnegative norm with a finite-real bound interface,
+then the mild-solution predicate composing transport with the collision
+operator.  The paper-facing predicate and its adapters come after those, and the
+plan requires recording that the correspondence claimed is only what the
+adapters prove.
+
+Proposition 5.12 remains open.
