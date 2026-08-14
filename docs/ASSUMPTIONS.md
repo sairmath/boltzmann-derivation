@@ -381,7 +381,7 @@ These are proof dependencies, but not bibliography-supplied external inputs.
 | Final-time cluster bounds imply all-prefix E-history bounds | Definition 4.6 and proof of Proposition 4.7 | Isolated as `Definition46FinalBoundsImplyPrefixBoundsClaim`; requires time consistency/monotonicity of semantic C-reductions and remains an internal theorem target. |
 | E/T coincidence on the truncated domain | Proposition 4.7 | `Proposition47SourceStatement` is exact but unproved; its two operator consequences are proved conditionally from the trajectory claim and explicit summability. |
 | E/O comparison, E semigroup, transport-integral preservation, and T-cluster invariant | Proposition 4.5(2)-(5) | Exact fields of `Proposition45SourceStatement`; they remain internal theorem targets after the Alexander/BFK inputs are supplied, not additional bibliography assumptions. |
-| Positive equation (4.9) and positive/signed flow compatibility | Equations (4.9) and (4.13)-(4.16) | `Definition48Equation49` and `Definition48PositiveSignedCompatibility` are explicit and unproved. The signed telescope is proved conditionally, but it is not silently identified with the nonnegative E/T fiber sums. |
+| Positive equation (4.9) and positive/signed flow compatibility | Equations (4.9) and (4.13)-(4.16) | `Definition48Equation49` is explicit: it has a conditional constructor from a comparison hypothesis and an iteration hypothesis, and no unconditional inhabitant is claimed. `Definition48PositiveSignedCompatibility` is no longer an assumption. `definition48GrandCanonicalPositiveSignedCompatibility_of_data` proves the grand-canonical family outright from the Definition-4.8 dynamics data, constructing the sector-level compatibility in every particle-number sector, and the Proposition-5.12 endpoint `proposition512_physicalRecurrence_of_data` consumes it rather than assuming it. The signed telescope is still proved conditionally and is still not silently identified with the nonnegative E/T fiber sums. |
 | Measurability, finiteness, and convergence for truncated/error correlations | Equations (4.11), (4.17), and (4.18) | Error-domain restriction integrability, finiteness of the positive `ENNReal` correlation, signed tail integrability, and signed series summability are fields of `Definition48DecompositionBoundary` and `Definition48CorrelationAnalyticBoundary`; no existence theorem is asserted. |
 | Restriction and restart compatibility for partial dynamics | Definition 5.1, Definition 5.3, and Remark 5.2 | The subset-indexed rule family, agreement of the `[N]` member with a chosen full dynamics, and agreement of elapsed composed flow with an absolute admissible history are explicit inputs. They are not automatic for an arbitrary history-dependent governing predicate. |
 | Cluster and Penrose decomposition from the Definition-5.3 indicators | Lemmas 5.5-5.6, Definition 5.7, and Proposition 5.10 | Lemmas 5.5-5.6 are proved conditionally from explicit reduction, almost-everywhere, reconstruction, support, continuation, and summability inputs. Exact deleted clusters, the certified boundary product (5.10), the static possible-overlap graph, equations (5.20)--(5.24), target-graph identification for every supplied creation trace, retained/discarded carriers, reverse all-O deletion, target-cluster bound transport, and the regular retained-boundary operator (5.29) are constructed. Supplied whole-component restrictions transport the exact incidence, cluster, recollision, graph, label, O-count, sign, and discarded-C-molecule data; rerooting then proves the complete retained regular/error representative disjunction. The physical Sections-5.1--5.2 carriers impose `linkCount = 0`, and every split target is physically reconstructed as the disjoint union of its realized retained and discarded complete-component restrictions. On the paper-facing equation-(5.25) quotient, the exact bottom-edge ancestry of every final O-atom, complete deletion edge-map naturality, and selected-forest coherence prove the extensional bijection boundary unconditionally. Paper-root support proves restricted equation-(5.26) forward injectivity and an equivalence with its exact realized-range subtype; broad printed-pair reconstruction and surjectivity remain separate and are not inferred. The conditional physical equation-(5.27) boundary supplies a full singleton `ComponentRestrictionRealization` for every base component, derives each exact target edge and physical line label, totalizes Definition-5.3 factors off component support, and proves the pointwise and multiplication-operator product split. For (5.28), signed partial-flow composition and commutation require explicit universal summability and both Fubini orders. The rooted partition, Definition-5.3 indicator locality, selected-forest reindexing of the certified middle, retained-coordinate locality, and the conditional regular retained-block identification with equation (5.10) are proved. The carrier bridge physically aligns every retained and discarded indexed component by full singleton restrictions and transported labels. The event-supported Lemma-5.6 operator bridge identifies each localized partial-flow factor with its molecule-prescribed counterpart only after the indicator and under explicit summability, never as a bare-flow equality. The final theorem `definition510Equation528_regularDefinition317Regrouping` is specialized to `definition56Definition317ExtensionInvariantComponentPrescriptionPredicates`, whose entries combine the literal Definition-3.17 C-molecule governing equality with the strongest available extension-invariance certificate. Since the retained molecule may contain O-atoms, the theorem also requires a `GeneralMoleculePrescriptionContext` and proof of `definition317ExtensionInvariantGeneralMoleculePrescriptionPredicate` for the retained associated dynamics. Both context families contain explicit reduction-oracle data; neither their construction nor the extension-invariance witnesses are proved unconditionally. Further obligations are inhabitants of the equation-(5.27) component-restriction/context boundary, both kinds of Definition-3.17 oracle-bearing contexts, all extension-invariance witnesses, the retained strengthened-prescription proof, the Lemma-5.6 flow bridge, universal summability and both Fubini orders, retained-transport compatibility, the equation-(5.28) carrier-bridge inhabitant, unconditional creation traces and restrictions, the initial `S_{M_F} o 1_{M_F}` equality and error-family part of (5.28), the Penrose transport bounds, and the support-aware completion of (5.17). |
@@ -1791,6 +1791,16 @@ FullFlow, product-Fubini, coordinate, fixed-retained L1, and concrete Penrose
 provenance assumptions; the constructor does not claim to derive their
 physical or analytic content from aggregate cancellation.
 
+One of the fourteen is no longer independent.  `truncated_eq` is the
+equation-(5.10) truncated-multiplier provenance at the one transported target
+permutation, and the paper-root equation-(5.33) endpoints already carry that
+provenance at every Definition-5.11 class and every nonroot permutation;
+`definition539PhysicalPaperRootRegularIntegratedFullFlowL1_truncated_eq_of_truncatedMultiplier`
+derives the field from the endpoint premise.  The other thirteen remain
+genuine: four are data, one is a paper-root regular full-flow bridge, and the
+rest are the identities and integrability statements that fixed-retained
+Proposition 4.5(4) consumes.
+
 The frozen-complement theorem
 `Definition510Equation529RetainedBoundary.toBoundedCarrierExactPresentationAt_artificialPenroseOperator_eq_ambient_frozenComplement`
 is quantified over an arbitrary retained boundary, its allowed-prime
@@ -1930,9 +1940,20 @@ freeze.  Both endpoint signatures now omit the former `penrose_tsum` binder
 and construct it internally from the concrete theorem above.  Their exact
 conclusions and every other binder are unchanged.
 
-The two remaining regular residual families are off-realized-support target
-aggregate vanishing and permutationwise infinite-`k`
-`Definition538IntegralTsumBoundary`.  The new majorant theorem is sufficient
+Both of the regular residual families named here have since been reshaped, and
+neither is now stated in the form below.  Off-realized-support target
+vanishing was reduced to a pointwise vanishing of the post-`L1` tail summand
+by
+`definition539PhysicalPaperRootRealizedRegularTargetK_eq_zero_of_not_realizedSupport_of_tailSummandVanishing`,
+and a reading of the locked paper found that the condition is not a step of
+the paper at all but an artifact of this formalization's zero extension, and
+is not derivable inside the library because it relates the artificial Penrose
+family to the ambient source data.  The permutationwise infinite-`k`
+`Definition538IntegralTsumBoundary` now has the concrete route
+`definition539RegularPostL1OrbitTailSummand_integralTsumBoundary_of_weightedUnsignedMajorant`,
+whose inputs are the equation-(5.10) truncated-multiplier provenance, an `L1`
+boundary for the weighted unsigned majorant, and measurability of the signed
+summands.  The original statement follows.  The new majorant theorem is sufficient
 once its hypotheses are built, but current data do not automatically supply
 the majorant, measurability, or domination.  The ignored 148-line
 `tmp/RegularOffSupportTargetZeroScratch.lean`, SHA-256
@@ -2496,17 +2517,24 @@ supply measurability of a particular nonnegative factorial summand.  The
 class-first source-measurability and identity-canonical majorant-integrability
 families are not constructed by the class-first module itself.
 
-The ignored strict carrier witness
-`tmp/RetainedComplementFiberCarrierRelabelScratch.lean` is authoritative at
-880 lines/38,824 bytes and SHA-256
-`65ccb3ae2d0cc02a4f9ed0d51299101adf86869eb1cc0f6f836282149b69e6ce`.
-Its strict audit passes.  It proves the root-fixed finite and natural-label
-relabeling, preservation of physical regular/error representatives, pair and
-retained quotient equivalences, projection commutation, and the induced
-regular/error discarded-complement-fiber equivalences.  Because every such
-declaration is private to ignored scratch, no theorem-library assumption is
-discharged until a public generic root-fixed pair/retained/fiber API, its
-projection theorem, and the exact target characterization are frozen.
+This freeze record is superseded.  The scratch witness
+`tmp/RetainedComplementFiberCarrierRelabelScratch.lean` no longer exists; its
+content was promoted into the production module
+`Boltzmann/HardSphere/Proposition512Equation538PhysicalRetainedComplementFiberCarrierRelabel.lean`,
+so the record is retained only for provenance and its hash is no longer
+checkable.
+
+The promotion was partial, and the distinction matters for this ledger.  Public
+in the production module are the root-fixed ambient tail permutation with its
+`symm`, `castAdd` and `natAdd` lemmas, its one-based and natural-label
+variants, the physical regular and error pair-class relabeling equivalences,
+and the two pair-class projection theorems.  Private are the retained-class
+relabeling, its inverse and equivalence, the regular and error retained-class
+relabeling equivalences, the `isRegular`/`isError` transport, and the
+component-label characterization; there is no public discarded-complement-fiber
+relabeling equivalence anywhere in the library.  The original caveat therefore
+still applies at the retained and fiber levels, and no theorem-library
+assumption is discharged there.
 Pointwise covariance of each strict physical error-pair operator remains an
 independent analytic/molecular assumption even after that carrier API exists.
 
