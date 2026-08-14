@@ -7774,3 +7774,30 @@ deliberately does not settle, so this option is not a small one and should not
 be started without deciding that question first.
 
 Proposition 5.12 remains open.
+
+## The FullFlow/L1 truncated-multiplier field is already implied
+
+`Boltzmann/HardSphere/Definition539FullFlowL1TruncatedMultiplierRedundancy.lean`
+records the one redundancy in the last unreduced packaged object on the regular
+side of the endpoint.
+
+The paper-root equation-(5.33) endpoints carry, as a separate premise, the
+equation-(5.10) truncated-multiplier provenance at every Definition-5.11 class
+and every nonroot permutation, because the concrete regular majorant reduction
+needs it.  The FullFlow/L1 constructor boundary carries the same statement again
+as its `truncated_eq` field, at the one transported target permutation.  The two
+are not independent, and the lemma here derives the field from the premise.
+
+A field-by-field reading of that boundary, recorded so the survey is not
+repeated, finds no other reduction.  Of its thirteen fields, `ambient` is the
+source-to-tail coordinate map and `fullTailChart`, `tailChart` and
+`retainedChart` are measurable equivalences, so four are data; `fullFlow` is a
+paper-root regular full-flow bridge; and the remaining eight are the support
+injectivity, the two measure-preservation statements, the source-coordinate and
+retained-lift identities, the merge square, and the slice integrability, which
+are exactly the inputs fixed-retained Proposition 4.5(4) consumes.  None of
+those is discharged here and no constructor of the boundary is claimed; a
+constructor that only replaced `truncated_eq` would be mechanical and would
+remove one field of thirteen.
+
+Proposition 5.12 remains open.
