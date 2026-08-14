@@ -518,6 +518,7 @@ import Boltzmann.HardSphere.SingleLayerRerooting
 import Boltzmann.HardSphere.SingleLayerRerootingRecovery
 import Boltzmann.HardSphere.SingleLayerUnrootingRecovery
 import Boltzmann.HardSphere.SphereMeasure
+import Boltzmann.HardSphere.SphereReflection
 import Boltzmann.HardSphere.Trajectory
 import Boltzmann.HardSphere.TruncatedCorrelation
 import Boltzmann.HardSphere.TruncatedDomain
