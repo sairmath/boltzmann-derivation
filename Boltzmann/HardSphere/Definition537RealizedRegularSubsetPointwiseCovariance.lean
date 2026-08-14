@@ -62,7 +62,10 @@ of the round trip.
 
 Not proved here.  Discharging it needs an ambient label action on the
 equation-(5.25) paper-root created classes and functoriality of the chosen
-equation-(5.26) split under relabeling. -/
+equation-(5.26) split under relabeling.  Both are now carried out:
+`definition537PhysicalPaperRootRealizedRegularNormalizationSupport_of_createdTransport`
+derives this condition from the creation-trace transport obligation, which is
+more primitive but is still an assumption. -/
 def Definition537PhysicalPaperRootRealizedRegularNormalizationSupport
     {d s : ℕ} {parameters : Definition48Parameters}
     {data : Definition48GrandCanonicalDynamics d parameters}

@@ -8267,3 +8267,53 @@ inclusion is `private` to its module, so the composite defining realized support
 cannot be unfolded from outside.
 
 Proposition 5.12 remains open.
+
+## The regular (5.37) support hypothesis becomes a consequence
+
+The chain closes.  `Definition537PhysicalPaperRootRealizedRegularNormalizationSupport`
+was the one place where the regular equation-(5.37) covariance reduction was
+strictly harder than the error one: realized support sits in the type of a
+realized placement rather than in a premise, so the reduction could not even
+write down a transported placement without assuming that the ambient label
+action preserves membership in the range of the paper-root pair-to-retained map.
+It is no longer assumed there.
+
+The last link is realized-range preservation.  Realized retained support is
+membership in the range of a composite -- the paper-root realized regular pair
+carrier includes into the broad regular pair classes, and those project to
+retained classes -- and the realized pair carrier is itself the range of the
+equation-(5.26) forward map on paper-root created classes.  With the created
+action, its paper-root restriction, the forward-map naturality and the retained
+projection naturality all in hand, membership transports: the witness for a
+normalized class is the normalized created class, and the forward map is
+evaluated there.
+
+One ingredient was genuinely new and is proved here: the regular/error
+classification survives the action.  The classification reads only the retained
+representative through the physical `F_Lambda` predicate, and that predicate
+survives a permutation fixing every root label.
+
+Two declarations were made public for this, both visibility changes with
+statements and proofs untouched: the paper-root-to-broad inclusions on the
+regular and the exact-error branch.  They were private, which made the composite
+defining realized support impossible to unfold from outside the module.  Both
+were de-privatized rather than only the regular one, since making one public and
+leaving its twin private is exactly the asymmetry that has cost time before.
+
+Now the part that must not be overstated.  No assumption was removed.  The
+support condition stops being an assumption of its own and becomes a consequence
+of the creation-trace transport obligation, which enters as the two named
+hypotheses recording it at the level of an existential and at the level of raw
+split data -- one obligation seen twice, not two.  So this is a replacement of
+one assumption by a more primitive one.  The count does not go down, and no
+conditional boundary became an unconditional theorem.  The ledger rows say the
+same.
+
+What is gained is where the remaining obligation lives.  Instead of a
+`Set.range` condition in the (5.37) layer with no visible mathematical handle,
+it is now the statement that a physical base can be relabeled and its schedule,
+creation trace, and restriction realization carried along -- at equations
+(5.25)--(5.26), where the paper has content and where the rest of the
+development already needs the same fact.
+
+Proposition 5.12 remains open.
