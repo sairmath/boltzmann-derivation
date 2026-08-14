@@ -4490,3 +4490,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.definition53RelabelOneLayerCMolecule_particleSet_full
 #print axioms Boltzmann.HardSphere.definition537RelabelFullOneLayerCMolecule
 #print axioms Boltzmann.HardSphere.definition510BaseLabeledMolecule_relabel
+#print axioms Boltzmann.HardSphere.definition510PossibleOverlap_component_ne_reorient
+#print axioms Boltzmann.HardSphere.definition510PossibleOverlap_component_ne_reorientBack
+#print axioms Boltzmann.HardSphere.definition510PossibleOverlapRelabelEquiv
+#print axioms Boltzmann.HardSphere.definition510OverlapScheduleRelabel
+#print axioms Boltzmann.HardSphere.definition510OverlapScheduleRelabel_length
