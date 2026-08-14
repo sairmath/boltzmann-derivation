@@ -57,6 +57,32 @@ theorem measurable_collisionKernelENNReal {d : ℕ} :
 integrals. -/
 abbrev NonnegativePhaseDensity (d : ℕ) := Boltzmann.PhasePoint d → ℝ≥0∞
 
+/-- Under the collision map at a fixed unit normal the kernel becomes the
+negative part of the same coefficient, not the positive part.
+
+This is the reason the gain and loss integrals are not exchanged by the
+collision map alone: the change of variables is measure preserving, but the
+kernel is not invariant under it. -/
+theorem collisionKernel_post {d : ℕ} (v v₁ : Boltzmann.Velocity d)
+    (ω : Boltzmann.HardSphere.CollisionNormal d) :
+    collisionKernel (Boltzmann.HardSphere.postVelocity v v₁ ω)
+        (Boltzmann.HardSphere.postPartnerVelocity v v₁ ω) ω =
+      max (-Boltzmann.HardSphere.collisionCoefficient v v₁ (ω : Boltzmann.Velocity d)) 0 := by
+  rw [collisionKernel,
+    Boltzmann.HardSphere.collisionCoefficient_post v v₁ (ω : Boltzmann.Velocity d)
+      (Boltzmann.HardSphere.CollisionNormal.norm_coe ω)]
+
+/-- Swapping the two velocities and reversing the normal leaves the kernel
+unchanged.
+
+This is the symmetry the gain/loss exchange actually uses; what it still needs,
+and what the library does not have, is invariance of the collision sphere
+measure under reversing the normal. -/
+theorem collisionKernel_swap_neg {d : ℕ} (v v₁ ω : Boltzmann.Velocity d) :
+    max (Boltzmann.HardSphere.collisionCoefficient v₁ v (-ω)) 0 =
+      max (Boltzmann.HardSphere.collisionCoefficient v v₁ ω) 0 := by
+  rw [Boltzmann.HardSphere.collisionCoefficient_swap_neg]
+
 /-- The pointwise gain integrand before integration in `v₁` and `ω`. -/
 def collisionGainIntegrand {d : ℕ} (f : NonnegativePhaseDensity d)
     (x : Boltzmann.Position d) (v v₁ : Boltzmann.Velocity d)

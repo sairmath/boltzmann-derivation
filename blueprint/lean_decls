@@ -6501,3 +6501,5 @@ Boltzmann.Kinetic.totalMass
 Boltzmann.Kinetic.totalMass_transportDensity
 Boltzmann.Kinetic.measurable_transportDensity
 Boltzmann.Kinetic.totalMass_mono
+Boltzmann.Kinetic.collisionKernel_post
+Boltzmann.Kinetic.collisionKernel_swap_neg

@@ -4553,3 +4553,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Kinetic.totalMass_transportDensity
 #print axioms Boltzmann.Kinetic.measurable_transportDensity
 #print axioms Boltzmann.Kinetic.totalMass_mono
+#print axioms Boltzmann.Kinetic.collisionKernel_post
+#print axioms Boltzmann.Kinetic.collisionKernel_swap_neg

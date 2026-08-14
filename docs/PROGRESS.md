@@ -9341,3 +9341,40 @@ mean either proving the symmetry or naming it as a hypothesis, and naming it
 without need would inflate the ledger for a statement nothing yet consumes.
 
 Proposition 5.12 remains open.
+
+## Collisional symmetry: the missing ingredient, isolated
+
+The other half of mass conservation needs the gain and loss integrals to have
+equal totals.  Working out what that requires turned up far more existing
+machinery than expected, and narrowed the gap to a single missing fact.
+
+Already in the library, and none of it needed writing: the collision map and
+both post-collisional velocities, the involution `collisionMap_twice`, the sign
+flip `collisionCoefficient_post`, the swap-and-negate invariance
+`collisionCoefficient_swap_neg`, and -- the ones that would have taken longest --
+`measurePreserving_collisionMap_fixedNormal` and `lintegral_collisionMap`, a
+change of variables for lower Lebesgue integrals at a fixed unit normal.  This
+was the fifth near-duplication in the development and the first one caught
+before writing rather than after, by checking the declaration names first.
+
+Two small lemmas were genuinely missing and are added.  `collisionKernel_post`
+records that the collision map sends the kernel to the *negative* part of the
+same coefficient, which is exactly why that map alone does not exchange gain and
+loss: the substitution is measure preserving, but the kernel is not invariant
+under it.  `collisionKernel_swap_neg` records that swapping the two velocities
+and reversing the normal does leave the kernel invariant, which is the
+substitution the exchange actually uses.
+
+That isolates the gap to one fact.  The velocity factors of the
+swap-and-negate substitution are handled by the product-swap measure
+preservation already in Mathlib; the normal factor needs invariance of the
+collision sphere measure under reversing the normal.  The sphere measure here is
+`Measure.toSphere` of ambient Lebesgue volume, which is reflection invariant
+mathematically, but neither this development nor Mathlib carries that statement
+for `toSphere`, and it is not assumed here.
+
+So no gain/loss exchange and no mass-conservation statement appear.  The gap is
+now a ledger row naming exactly the one missing measure-theoretic fact rather
+than a vague reference to collisional symmetry.
+
+Proposition 5.12 remains open.
