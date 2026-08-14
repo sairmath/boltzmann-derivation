@@ -4524,3 +4524,12 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Kinetic.freeTransportEquiv_symm_apply
 #print axioms Boltzmann.Kinetic.measurable_freeTransport
 #print axioms Boltzmann.Kinetic.measurePreserving_freeTransport
+#print axioms Boltzmann.Kinetic.latticePosition
+#print axioms Boltzmann.Kinetic.maxwellianWeight
+#print axioms Boltzmann.Kinetic.bolIntegrand
+#print axioms Boltzmann.Kinetic.bolLocalSup
+#print axioms Boltzmann.Kinetic.bolNorm
+#print axioms Boltzmann.Kinetic.bolNorm_mono
+#print axioms Boltzmann.Kinetic.BolNormBounded
+#print axioms Boltzmann.Kinetic.bolNorm_ne_top_of_bounded
+#print axioms Boltzmann.Kinetic.BolNormBounded.mono
