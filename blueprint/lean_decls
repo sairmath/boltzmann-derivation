@@ -6471,3 +6471,4 @@ Boltzmann.Kinetic.freeTransportEquiv
 Boltzmann.Kinetic.freeTransportEquiv_apply
 Boltzmann.Kinetic.freeTransportEquiv_symm_apply
 Boltzmann.Kinetic.measurable_freeTransport
+Boltzmann.Kinetic.measurePreserving_freeTransport
