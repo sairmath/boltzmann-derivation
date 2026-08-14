@@ -4540,3 +4540,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Kinetic.mildDuhamelIntegrand
 #print axioms Boltzmann.Kinetic.MildBoltzmannSolution
 #print axioms Boltzmann.Kinetic.MildBoltzmannSolution.duhamel_zero
+#print axioms Boltzmann.Kinetic.PaperBoltzmannSolution
+#print axioms Boltzmann.Kinetic.PaperBoltzmannSolution.characteristic_base
+#print axioms Boltzmann.Kinetic.MildBoltzmannSolution.of_paper

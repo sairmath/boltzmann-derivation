@@ -6488,3 +6488,6 @@ Boltzmann.Kinetic.transportDensity_apply
 Boltzmann.Kinetic.mildDuhamelIntegrand
 Boltzmann.Kinetic.MildBoltzmannSolution
 Boltzmann.Kinetic.MildBoltzmannSolution.duhamel_zero
+Boltzmann.Kinetic.PaperBoltzmannSolution
+Boltzmann.Kinetic.PaperBoltzmannSolution.characteristic_base
+Boltzmann.Kinetic.MildBoltzmannSolution.of_paper

@@ -526,6 +526,7 @@ import Boltzmann.Kinetic.BolNorm
 import Boltzmann.Kinetic.CollisionOperator
 import Boltzmann.Kinetic.FreeTransport
 import Boltzmann.Kinetic.MildSolution
+import Boltzmann.Kinetic.PaperSolution
 import Boltzmann.Main.StatementCandidate
 import Boltzmann.Molecule.AllODeletionNormalForm
 import Boltzmann.Molecule.AssociatedIntegral
