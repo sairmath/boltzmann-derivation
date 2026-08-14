@@ -6491,3 +6491,7 @@ Boltzmann.Kinetic.MildBoltzmannSolution.duhamel_zero
 Boltzmann.Kinetic.PaperBoltzmannSolution
 Boltzmann.Kinetic.PaperBoltzmannSolution.characteristic_base
 Boltzmann.Kinetic.MildBoltzmannSolution.of_paper
+Boltzmann.Main.maxwellianSupBound
+Boltzmann.Main.concreteMainStatementModel
+Boltzmann.Main.concreteMainStatementModel_correlationError
+Boltzmann.Main.concreteMainStatementModel_paperBoltzmannSolution

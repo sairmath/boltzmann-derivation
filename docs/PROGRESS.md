@@ -9236,3 +9236,42 @@ and what is still absent, is nonnegativity and mass conservation, the standing
 bound (1.29) with Proposition A.1 behind it, and the shared estimate context.
 
 Proposition 5.12 remains open.
+
+## Instantiating the Theorem-1 model, and the two fields that would not go
+
+The Theorem-1 survey listed instantiating `MainStatementModel` as the first
+actionable step and noted it was blocked on missing kinetic pieces.  Those exist
+now, so the instance is built.
+
+Six of the eight fields became the real objects.  The initial datum is a
+nonnegative phase density, the solution a time-dependent one, and the external
+input the sector-density evolution the correlation functions are built from.
+The solution predicate is the paper-facing one of Definition 1.4.  The error is
+the equation-(1.18) `L¹` distance between the rescaled `s`-particle correlation
+function and the product comparison density, and its nonnegativity is immediate,
+being the real value of an extended-nonnegative integral.
+
+Two would not go, and the way they failed is worth separating because the two
+failures point in opposite directions.
+
+The initial-data hypothesis (1.17) bounds `‖f₀‖` *plus* `‖∇ₓ f₀‖` in `Bol_{2β}`.
+The library has the norm but no gradient of an extended-nonnegative density.
+Instantiating with the first summand alone would have weakened the hypothesis
+and so strengthened the conditional statement past what the source claims --
+the one direction that must never happen quietly.  So the gradient bound is a
+parameter of the construction and the field is the conjunction: the obligation
+is visible in the signature of anyone who builds the model.
+
+The Maxwellian bound (1.16) is an `L^∞` bound; what is written is the pointwise
+bound at every phase point and time.  That is strictly stronger, so the
+conditional statement is weaker, which is the safe direction -- but it is not
+faithful, and calling it (1.16) without saying so would misdescribe the trust
+boundary.  Both are now ledger rows.
+
+What has not changed: `MainConditionalStatement` is still a `Prop`-valued
+definition with no theorem claiming it holds, and this adds no connection
+between the Theorem-1 statement and Proposition 5.12.  Instantiating an
+interface makes the statement mean something concrete; it does not make it any
+closer to being proved.
+
+Proposition 5.12 remains open.
