@@ -8943,3 +8943,39 @@ two named assumptions still stand.  What it does is locate the boundary exactly
 where the source locates it.
 
 Proposition 5.12 remains open.
+
+## Reading the source for its own qualifiers: Sections 4 and 5 come out clean
+
+The method that produced the last entry -- scan the locked source for places
+where it qualifies its own statements, then check the library against them -- was
+applied systematically to Sections 4 and 5.  The outcome is negative, which is
+the useful kind of outcome here, and it comes with one sharpening.
+
+Two genuine qualifiers were found and both are matched.  Lemma 5.6's equivalence
+is stated in the source "up to Lebesgue zero sets", and the library's
+`Lemma56AEEquivalenceClaim` is genuinely an almost-everywhere statement over
+`volume`, not a pointwise one dressed in an `AE` name.  Remark 3.16 says the
+modified dynamics is well-defined only up to Lebesgue-null sets, and the ledger
+already carries that as an external input with the null-set conditions spelled
+out, rather than modelling the dynamics as everywhere-defined.
+
+Nothing was found in the other direction either.  The check that mattered most
+was for places where the library might be *weaker* than the source -- a missing
+qualifier being a worse fault than a superfluous one -- and there were none in
+these sections.
+
+The sharpening concerns the order restriction recorded last time.  The source
+states it twice, not once.  Besides the passage introducing the linear ordering
+on edge pairs, equation (5.22) says the Penrose set `AL(F)` is invariant under
+relabelings of the non-root particles that preserve the order of particle labels
+within each component.  So the restriction is not a property of the comparison
+used to pick least edges only; it governs the selection data itself.  That makes
+the obstruction recorded two entries ago look less like a formalization detail
+and more like a standing feature of the construction.  The ledger now says so.
+
+No Lean was written.  The remaining `up to` and `only if` occurrences in these
+sections are definitional phrasing rather than qualifications, and inventing a
+Lean statement about `AL(F)` -- an object the library does not carry under that
+name -- would be speculation, not formalization.
+
+Proposition 5.12 remains open.
