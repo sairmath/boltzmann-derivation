@@ -9378,3 +9378,37 @@ now a ledger row naming exactly the one missing measure-theoretic fact rather
 than a vague reference to collisional symmetry.
 
 Proposition 5.12 remains open.
+
+## Sphere reflection invariance: route mapped, assembly not closed
+
+No Lean landed in the library this step.  The attempt is recorded in full
+because it got most of the way and the remaining obstacles are specific.
+
+The target is the one fact the gain/loss exchange still needs: the collision
+sphere measure is invariant under reversing the normal.  The route through
+Mathlib is now known.  `Measure.toSphere` has the characterization
+`toSphere_apply' : μ.toSphere s = dim E * μ (Ioo 0 1 • (val '' s))` for
+measurable `s`, and ambient Lebesgue volume is negation invariant, so the
+statement reduces to moving a negation through the image and the scalar action.
+
+Three of the four steps are proved, in the ignored scratch witness
+`tmp/SphereNegTry.lean` (50 lines, SHA-256 `357e70983f6bdfd8`): the negation map
+on the sphere subtype, its measurability, and the identity
+`val '' (neg ⁻¹' s) = -(val '' s)` relating the subtype preimage to the ambient
+negation.
+
+The fourth step and the assembly did not close.  Two specific things stopped it.
+The scalar-set action `Ioo 0 1 • A` needs the pointwise notation to be opened for
+the `Set ℝ` acting on `Set (Velocity d)`, which the scratch file did not do; and
+with the rewrite chain as written the final `Measure.ext` argument hits a `whnf`
+heartbeat timeout, so the chain needs restructuring rather than a missing lemma.
+Neither is a mathematical obstruction.
+
+Nothing was added to the library and nothing was assumed.  The ledger row naming
+this as the missing fact stands unchanged, and no gain/loss exchange or
+mass-conservation statement exists.  Stopping here rather than forcing the proof
+through under time pressure is the same call made when free transport's measure
+preservation was first attempted; that one closed on the next attempt once the
+lemma names were pinned down first.
+
+Proposition 5.12 remains open.
