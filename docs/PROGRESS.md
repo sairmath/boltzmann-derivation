@@ -7707,3 +7707,34 @@ So the next structural step is the sector-family identification, and after it
 either an orbit-level bridge between the two presentations or a paper-root
 recurrence boundary that replaces the concrete source assembly by the two
 paper-root bridges.  Proposition 5.12 remains open.
+
+## Where the paper-root and generic actual-error sector families meet
+
+The previous entry reduced the identification of the two actual-error
+presentations to identifying their sector families.  This entry answers that
+question, and the answer is negative in a precise and useful way.
+
+`definition536Equation517PhysicalActualErrorPaperRootSectorFamily_eq_ofAmbientSource`
+proves that the paper-root sector family is the generic ambient-source sector
+family of the sector boundaries the paper-root data produces, and the proof is
+`rfl`.  So everything from the sector-boundary level onwards already coincides
+between the two presentations.
+
+Below that level they do not coincide.  The generic Tonelli assembly stores a
+`Definition536Equation517PhysicalActualErrorMajorantBoundaryFamily`, whose
+members are full-flow majorant boundaries carrying the complete complementary
+flow at `parameters.tau`.  The paper-root assembly stores instead a
+support-only paper-root majorant with an exact finite enumeration of the
+realized complement fiber, together with a separate full-flow bridge.  Building
+a generic assembly from paper-root data would therefore require manufacturing a
+full-flow majorant boundary, which is exactly the object the paper-root
+refactor exists to avoid; consistently with that, the adapters in the tree run
+the other way, producing paper-root assemblies rather than generic ones.
+
+So the two error presentations cannot be identified by rewriting sector
+families.  What would connect them is a full-flow majorant boundary family
+derived from the paper-root majorants together with the full-flow bridge.  That
+object is not available, is not constructed here, and is the concrete thing to
+weigh against the alternative recorded earlier, namely a paper-root recurrence
+boundary that replaces the concrete source assembly by the two paper-root
+bridges.  Proposition 5.12 remains open.
