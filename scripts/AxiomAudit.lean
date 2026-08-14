@@ -4469,3 +4469,10 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.Lemma56AESourceClaim
 #print axioms Boltzmann.HardSphere.Lemma56AESourceClaim.of_pointwise
 #print axioms Boltzmann.HardSphere.lemma56_equation57_ae
+#print axioms Boltzmann.HardSphere.LabeledMolecule.postcomposeLabels_labels_apply
+#print axioms Boltzmann.HardSphere.Definition57CanonicalJoinableEdgePair.labels_ne_of_postcompose
+#print axioms Boltzmann.HardSphere.Definition57CanonicalJoinableEdgePair.orientation_dichotomy
+#print axioms Boltzmann.HardSphere.Definition57CanonicalJoinableEdgePair.postcomposeLabels_keep
+#print axioms Boltzmann.HardSphere.Definition57CanonicalJoinableEdgePair.postcomposeLabels_swap
+#print axioms Boltzmann.HardSphere.Definition57CanonicalJoinableEdgePair.postcomposeLabels_keep_val
+#print axioms Boltzmann.HardSphere.Definition57CanonicalJoinableEdgePair.postcomposeLabels_swap_val

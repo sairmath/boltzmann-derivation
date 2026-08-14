@@ -8528,3 +8528,44 @@ have.  It is not: they are two deliberate routes to the same boundary, the
 abstract one and the concrete one, and both are already available.
 
 Proposition 5.12 remains open.
+
+## The creation-trace obstruction, located precisely
+
+The creation-trace transport obligation blocks two chains at once -- the
+equation-(5.25)/(5.26) carrier and the regular equation-(5.37) support -- so it
+is the highest-value target left.  This step traces it to its first concrete
+step and finds out why the technique that worked twice before does not work
+here.
+
+The obligation is to relabel a physical base and carry its overlap schedule,
+creation trace, and restriction realization along.  The schedule is a
+duplicate-free enumeration of `Definition510PossibleOverlap base`, so the first
+question is whether that carrier survives the ambient action.  Following it down:
+possible overlaps are canonical joinable edge pairs on the base labeled molecule
+whose components differ, and a canonical joinable pair is a pair of edges whose
+labels are *strictly increasing*.
+
+That is the answer, and it is not the answer the previous two steps would
+suggest.  Those worked because the objects being moved depended on the molecule
+only through its data, which postcomposition leaves definitionally unchanged.
+Canonicity is not like that: it is an order condition on labels.  An admissible
+ambient normalization permutation is required only to fix the root labels and to
+map `Finset.Icc 1 N` into itself, and nothing makes it order preserving.  So
+relabeling genuinely changes which oriented edge pairs are canonical, and the
+carrier is not fixed by the action.
+
+What does survive is a dichotomy, and it is proved here.  The two labels of a
+canonical pair are distinct, so their images under an injective relabeling are
+distinct as well, and exactly one of the two orientations is canonical
+downstream.  Both cases are constructed, and both are shown to keep the same
+underlying unordered pair of edges: the transport reorients, it never changes
+which two edges are joined.
+
+That last point is what makes the remaining work well posed rather than
+open-ended.  The carrier bijection to be built is an orientation swap on a fixed
+set of edge pairs, and after it the tagged creation chain has to be transported
+along that swap.  That is a statement about the Penrose construction, not
+bookkeeping, and nothing here discharges it.  Both ledger rows for the
+obligation now carry this description instead of the earlier generic one.
+
+Proposition 5.12 remains open.
