@@ -5,6 +5,21 @@ This ledger records the trust boundary of the first conditional release. It
 must be revised if inspection of the original cited sources changes any source
 specification below.
 
+## 0. How to read the numbers in this ledger
+
+Job counts, audited-declaration counts, and byte counts appearing in entries
+below are snapshots taken when the entry was written, not current values.  They
+are provenance: they record what a particular verification run reported at the
+time a claim was frozen.  Every one of them is stale the moment another module
+lands, and they are deliberately not chased.  The current values are whatever
+`scripts/verify.sh` reports now; at the time of writing this note it built
+9,281 jobs and audited 4,311 declarations, against ledger entries recording
+between 8,846 and 9,209 jobs and between 4,037 and 4,074 declarations.
+
+Line counts of frozen `tmp/` scratch witnesses are different: those files do
+not change, so their line, byte, and SHA-256 records are checkable, and were
+checked.
+
 ## 1. Trust policy
 
 Every cited result actually used in a proof receives an entry with its exact

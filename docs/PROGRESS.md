@@ -8979,3 +8979,37 @@ Lean statement about `AL(F)` -- an object the library does not carry under that
 name -- would be speculation, not formalization.
 
 Proposition 5.12 remains open.
+
+## Ledger audit: the substantive claims hold, the numbers are snapshots
+
+Every ledger sentence asserting the status of a named Lean declaration was
+extracted and checked against the library.  There are five, and four are exactly
+right: the Definition-4.3 atom/particle notation bridge, the paper-root realized
+support premise for actual-error classes, and the two creation-trace transport
+hypotheses are all still explicit with no constructor anywhere.  The fifth,
+about a permutationwise infinite-`k` integral-tsum boundary, says that a
+particular set of results does not supply it, which remains true even though a
+concrete majorant route to that boundary was added later; the sentence is about
+what those results give, not about the boundary being unreachable.
+
+So the substantive ledger is accurate.  The recent work is recorded too -- the
+creation-trace rows carry the four-ingredient count and the selection-forest
+obstruction, and the order-preservation condition is written up with the source
+passages behind it.
+
+What is stale is a different kind of claim, and it is stale by construction.
+The ledger carries about seventy numeric provenance records: build job counts,
+audited-declaration counts, and file sizes.  The job counts range from 8,846 to
+9,209 and the declaration counts from 4,037 to 4,074, while the library now
+builds 9,281 jobs and audits 4,311 declarations.  Every one of those numbers was
+correct when written and became stale at the next module.
+
+Chasing them each cycle would be busywork that goes stale again immediately, so
+instead the ledger now opens with a note saying what those numbers are: snapshots
+recording what a verification run reported when a claim was frozen, not current
+values, with the current values being whatever `scripts/verify.sh` reports.  The
+note distinguishes them from the frozen scratch-file records, whose line, byte
+and SHA-256 figures are checkable precisely because those files do not change --
+and which were checked, and hold.
+
+Proposition 5.12 remains open.
