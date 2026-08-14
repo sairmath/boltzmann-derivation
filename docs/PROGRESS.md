@@ -7663,3 +7663,47 @@ This is the regular-branch counterpart of the wiring done earlier for the
 actual branch.  Both branches of the single-paper-root endpoint now read the
 reduced inputs rather than packaged boundaries.  Nothing becomes unconditional
 and Proposition 5.12 remains open.
+
+## Structural map: what separates the paper-root route from Proposition 5.12
+
+No Lean declarations land with this entry.  It records a reconnaissance result,
+because the answer changes what the next steps should be and the search would
+otherwise be repeated.
+
+The single-paper-root endpoints now read reduced inputs on both branches, but
+they are not `proposition512_physicalRecurrence`, and the distance is not the
+quantifier over paper roots.
+
+`proposition512_physicalRecurrence_pointwise` already gives the equation-(5.33)
+pair at a single paper root.  Its inputs are a
+`Definition539PhysicalConcreteSourceOrbitAssemblyBoundary` at that root and a
+`Definition512Equation533PhysicalConcreteSourceBoundary`; the all-root theorem
+`proposition512_physicalRecurrence` is that statement quantified over roots,
+with the per-root data collected in
+`Definition512PhysicalConcreteRecurrenceBoundary`.  So quantifying the paper-root
+endpoint over roots would be a trivial repackaging and is not what is missing.
+
+What is missing is that the two routes present the actual error differently.
+The concrete route's residual is `definition512PhysicalActualError`, the series
+of `definition512Equation533PhysicalActualErrorOrbit` over the Remark-5.13 error
+orbit index; the paper-root route's residual is the series of
+`definition512Equation533PhysicalActualErrorPaperRootOrbit`.  Both orbits are
+built by the same `definition512Equation533PostL1ActualErrorOrbit` applied to
+`definition538Equation517PostL1ActualOutput` of a sector family, and they differ
+only in which sector family that is: the generic assembly's, or the paper-root
+assembly's.  Identifying the two therefore reduces to identifying those sector
+families, which is a concrete and bounded question.
+
+The second gap is the one recorded earlier: the paper-root route never produces
+a `Definition539PhysicalConcreteSourceOrbitAssemblyBoundary`.  That boundary's
+existing constructor `of_finiteClasses` needs a reindexing boundary, the regular
+fixed-class source-orbit bridges, and the actual source-tail marginal bridges.
+The paper-root route supplies the first through `of_paperRoot` and the third
+through the source-coherent constructor, but it has nothing for the regular
+fixed-class bridges, using its own support-aware regular bridge instead.  That
+is where the two routes diverge and it is not a packaging difference.
+
+So the next structural step is the sector-family identification, and after it
+either an orbit-level bridge between the two presentations or a paper-root
+recurrence boundary that replaces the concrete source assembly by the two
+paper-root bridges.  Proposition 5.12 remains open.
