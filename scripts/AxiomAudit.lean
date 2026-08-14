@@ -4547,3 +4547,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Main.concreteMainStatementModel
 #print axioms Boltzmann.Main.concreteMainStatementModel_correlationError
 #print axioms Boltzmann.Main.concreteMainStatementModel_paperBoltzmannSolution
+#print axioms Boltzmann.Main.maxwellianEssSupBound
+#print axioms Boltzmann.Main.maxwellianEssSupBound_of_sup

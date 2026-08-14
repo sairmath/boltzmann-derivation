@@ -6495,3 +6495,5 @@ Boltzmann.Main.maxwellianSupBound
 Boltzmann.Main.concreteMainStatementModel
 Boltzmann.Main.concreteMainStatementModel_correlationError
 Boltzmann.Main.concreteMainStatementModel_paperBoltzmannSolution
+Boltzmann.Main.maxwellianEssSupBound
+Boltzmann.Main.maxwellianEssSupBound_of_sup
