@@ -8609,3 +8609,44 @@ it.  That is an observation about the definition, not yet a proved lemma, and it
 is recorded as such.
 
 Proposition 5.12 remains open.
+
+## The base-molecule relabeling bridge, and the compatibility square
+
+The previous step left one thing between the orientation-swap bijection and the
+Penrose overlap carrier: the bijection speaks about a molecule and its
+postcomposition by a permutation of `ℕ`, while possible overlaps are taken over
+the base labeled molecule, whose labelling comes from the base's
+`lineLabelEquiv` rather than from its own labels.  Closing that needed a notion
+of relabeling a `Definition55FullOneLayerCMolecule` and a square relating the
+two.
+
+Most of the work turned out to be done already.  `definition53RelabelOneLayerCMolecule`
+carries a one-layer C-molecule along a permutation of the particle-label type,
+keeping the carrier and every certificate and moving the particle set to its
+image, and it is fully proved.  What was missing was only the bridge from the
+ambient side, since an admissible ambient normalization permutation permutes `ℕ`
+and not the label type.
+
+That bridge is where the arithmetic from the pair-representative step pays off a
+second time.  A permutation of `ℕ` restricts to the label subtype exactly when
+membership in the ambient window is invariant in both directions.  The bound
+field of an admissible permutation gives one direction only; the other comes
+from the window being mapped *onto* itself, which is the counting lemma proved
+back when the discarded label complement first had to survive relabeling.  With
+both directions, `Equiv.Perm.subtypePerm` produces the permutation of particle
+labels.
+
+Fullness of the particle set is then immediate -- a permutation sends
+`Finset.univ` to itself -- and the compatibility square,
+`definition510BaseLabeledMolecule_relabel`, holds definitionally: relabeling
+composes the line labelling with the permutation on the label subtype,
+postcomposition composes it with the same permutation on `ℕ`, and the base line
+labelling reads the underlying natural number either way.
+
+What is left of this stage is the overlap carrier bijection itself, which now
+has both of its ingredients available -- the pair equivalence and the square --
+and then the transport of the tagged creation chain along the orientation swap.
+The component-distinctness side condition still has not been proved, only
+observed to depend on data alone and to be symmetric.
+
+Proposition 5.12 remains open.
