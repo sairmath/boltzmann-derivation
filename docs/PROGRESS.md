@@ -7801,3 +7801,38 @@ constructor that only replaced `truncated_eq` would be mechanical and would
 remove one field of thirteen.
 
 Proposition 5.12 remains open.
+
+## Three negative results on the route above the paper-root endpoint
+
+No Lean declarations land with this entry.  It records three findings, each of
+which would otherwise be rediscovered.
+
+The paper-root recurrence boundary considered as the next structural step is
+pure packaging.  The proof of `proposition512_physicalRecurrence` is `intro z`
+followed by the pointwise theorem applied to `boundary.sourceAssembly z`, so a
+paper-root analogue would be a structure collecting the same per-root data and a
+theorem whose proof is `intro z` followed by the paper-root endpoint.  That
+repackages premises rather than reducing them, and it was not written.
+
+The upper-summability removals that looked available at both levels already
+exist.  At the uniform level,
+`Definition512PhysicalConcreteRecurrenceBoundary.of_finiteErrorClasses` carries
+no upper-class or upper-orbit summability premise.  At the pointwise level,
+`Definition512Equation533PhysicalConcreteSourceBoundary.of_finiteErrorClasses`
+does the same for the equation-(5.33) input boundary.  Drafts of both were
+written and compiled during this cycle and then discarded as duplicates.
+
+The reason the second one was missed is worth recording as a search lesson.  It
+is declared as `theorem of_finiteErrorClasses` inside
+`namespace Definition512Equation533PhysicalConcreteSourceBoundary`, so a search
+for the qualified name `...ConcreteSourceBoundary.of_` does not find it.  The
+same pattern hid a constructor earlier in this project.  Searching for a
+constructor of a structure must look for the bare field-style name inside the
+structure's namespace, not only for the qualified form.
+
+What remains open above the paper-root endpoint is unchanged: the two error
+presentations are not connected, and connecting them needs either a full-flow
+majorant boundary built from paper-root data, which is blocked on the
+realized-versus-broad question, or the regular fixed-class source-orbit bridges
+that the concrete assembly's constructor requires.  Proposition 5.12 remains
+open.
