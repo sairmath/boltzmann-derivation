@@ -9309,3 +9309,35 @@ either a real-valued density or a notion of gradient for the current one.
 claiming it holds.
 
 Proposition 5.12 remains open.
+
+## Total mass, and what nonnegativity turns out not to be
+
+Milestone M3 asks for nonnegativity, integrability and mass conservation of the
+selected solution.  Working through them separates one non-item from one real
+result and one genuine gap.
+
+Nonnegativity is not a theorem, and writing one would have been a shell.
+Densities here have type `PhasePoint d → ℝ≥0∞`, so their values are nonnegative
+by typing and there is no proposition left to prove.  That is a consequence of
+the representation choice, and it is recorded in the file so that the absence of
+a nonnegativity lemma is not later mistaken for an omission.  The interesting
+statement in this vicinity would be about a real-valued formulation, which this
+development does not use.
+
+Mass conservation splits, and only one half is available.  Total mass is
+invariant under free transport: that is proved, and it is exactly the earlier
+measure-preservation result read through the lower Lebesgue integral, with
+measurability of the density as the explicit hypothesis it needs.
+Measurability itself survives transport, so the identity iterates along the
+flow.
+
+The other half would need the gain and loss integrals to have equal totals,
+which is the collisional symmetry of the hard-sphere kernel: the change of
+variables exchanging pre- and post-collisional velocities, together with
+invariance of the collision measure.  The library does not have that, and it is
+not assumed here.  So this file contains no statement of the form "mass at time
+`t` equals mass at time `0`", and none should be read into it.  Adding one would
+mean either proving the symmetry or naming it as a hypothesis, and naming it
+without need would inflate the ledger for a statement nothing yet consumes.
+
+Proposition 5.12 remains open.

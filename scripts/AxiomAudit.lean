@@ -4549,3 +4549,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Main.concreteMainStatementModel_paperBoltzmannSolution
 #print axioms Boltzmann.Main.maxwellianEssSupBound
 #print axioms Boltzmann.Main.maxwellianEssSupBound_of_sup
+#print axioms Boltzmann.Kinetic.totalMass
+#print axioms Boltzmann.Kinetic.totalMass_transportDensity
+#print axioms Boltzmann.Kinetic.measurable_transportDensity
+#print axioms Boltzmann.Kinetic.totalMass_mono

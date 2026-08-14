@@ -6497,3 +6497,7 @@ Boltzmann.Main.concreteMainStatementModel_correlationError
 Boltzmann.Main.concreteMainStatementModel_paperBoltzmannSolution
 Boltzmann.Main.maxwellianEssSupBound
 Boltzmann.Main.maxwellianEssSupBound_of_sup
+Boltzmann.Kinetic.totalMass
+Boltzmann.Kinetic.totalMass_transportDensity
+Boltzmann.Kinetic.measurable_transportDensity
+Boltzmann.Kinetic.totalMass_mono
