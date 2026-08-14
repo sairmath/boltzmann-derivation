@@ -4502,3 +4502,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.LabeledOCreation.postcomposeLabels
 #print axioms Boltzmann.HardSphere.LabeledOCreationChain.postcomposeLabels
 #print axioms Boltzmann.HardSphere.LabeledOCreationChain.edgeToStart_postcomposeLabels
+#print axioms Boltzmann.HardSphere.definition510PossibleOverlapRelabelEquiv_firstEdge_of_pos
+#print axioms Boltzmann.HardSphere.definition510PossibleOverlapRelabelEquiv_firstEdge_of_neg
+#print axioms Boltzmann.HardSphere.Definition510TaggedCreationChainRelabelResult
+#print axioms Boltzmann.HardSphere.definition510TaggedCreationChainRelabel
