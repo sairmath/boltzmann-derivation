@@ -210,6 +210,74 @@ theorem collisionGainIntegrand_normalNeg_eq {d : ℕ}
   unfold collisionNegativeGainIntegrand collisionKernelENNReal
   rw [collisionKernel_normalNeg]
 
+set_option maxHeartbeats 800000 in
+/-- Measurability of the gain integrand in the normal alone.
+
+Proved directly rather than by composing the two-variable version with a
+constant-pair map: that composition is what made the change of variables below
+time out, and the direct proof mirrors the two-variable one. -/
+theorem measurable_collisionGainIntegrand_normal {d : ℕ}
+    {f : NonnegativePhaseDensity d} (hf : Measurable f)
+    (x : Boltzmann.Position d) (v v₁ : Boltzmann.Velocity d) :
+    Measurable (fun ω : Boltzmann.HardSphere.CollisionNormal d ↦
+      collisionGainIntegrand f x v v₁ ω) := by
+  have hk : Measurable (fun ω : Boltzmann.HardSphere.CollisionNormal d ↦
+      collisionKernelENNReal v v₁ ω) := by
+    unfold collisionKernelENNReal collisionKernel
+      Boltzmann.HardSphere.collisionCoefficient
+    fun_prop
+  have hfirst : Measurable (fun ω : Boltzmann.HardSphere.CollisionNormal d ↦
+      (x, Boltzmann.HardSphere.postVelocity v v₁
+        (ω : Boltzmann.Velocity d))) := by
+    unfold Boltzmann.HardSphere.postVelocity
+      Boltzmann.HardSphere.collisionCoefficient
+    fun_prop
+  have hsecond : Measurable (fun ω : Boltzmann.HardSphere.CollisionNormal d ↦
+      (x, Boltzmann.HardSphere.postPartnerVelocity v v₁
+        (ω : Boltzmann.Velocity d))) := by
+    unfold Boltzmann.HardSphere.postPartnerVelocity
+      Boltzmann.HardSphere.collisionCoefficient
+    fun_prop
+  exact (hk.mul (hf.comp hfirst)).mul (hf.comp hsecond)
+
+set_option maxHeartbeats 800000 in
+/-- Reversing the normal is a change of variables under the sphere integral of
+the gain integrand.
+
+This is reflection invariance of the collision sphere measure, applied. -/
+theorem lintegral_collisionGainIntegrand_normalNeg {d : ℕ}
+    {f : NonnegativePhaseDensity d} (hf : Measurable f)
+    (x : Boltzmann.Position d) (v v₁ : Boltzmann.Velocity d) :
+    (∫⁻ ω : Boltzmann.HardSphere.CollisionNormal d,
+        collisionGainIntegrand f x v v₁
+          (Boltzmann.HardSphere.collisionNormalNeg ω)
+        ∂Boltzmann.HardSphere.collisionSphereMeasure d) =
+      ∫⁻ ω : Boltzmann.HardSphere.CollisionNormal d,
+        collisionGainIntegrand f x v v₁ ω
+        ∂Boltzmann.HardSphere.collisionSphereMeasure d :=
+  (Boltzmann.HardSphere.measurePreserving_collisionNormalNeg
+    (d := d)).lintegral_comp (measurable_collisionGainIntegrand_normal hf x v v₁)
+
+set_option maxHeartbeats 800000 in
+/-- The negative-part form integrates to the same value as the gain integrand
+over the normals.
+
+This is the first of the two changes of variables in the gain/loss exchange:
+the outgoing product is untouched and only the kernel moves, from the positive
+part to the negative part and back. -/
+theorem lintegral_collisionNegativeGainIntegrand {d : ℕ}
+    {f : NonnegativePhaseDensity d} (hf : Measurable f)
+    (x : Boltzmann.Position d) (v v₁ : Boltzmann.Velocity d) :
+    (∫⁻ ω : Boltzmann.HardSphere.CollisionNormal d,
+        collisionNegativeGainIntegrand f x v v₁ ω
+        ∂Boltzmann.HardSphere.collisionSphereMeasure d) =
+      ∫⁻ ω : Boltzmann.HardSphere.CollisionNormal d,
+        collisionGainIntegrand f x v v₁ ω
+        ∂Boltzmann.HardSphere.collisionSphereMeasure d := by
+  refine Eq.trans ?_ (lintegral_collisionGainIntegrand_normalNeg hf x v v₁)
+  exact lintegral_congr fun ω ↦
+    (collisionGainIntegrand_normalNeg_eq f x v v₁ ω).symm
+
 /-- The nonnegative gain integral in equation (1.13), with outer `v₁`
 integration and inner integration over the full unit sphere. -/
 def collisionGain {d : ℕ} (f : NonnegativePhaseDensity d)
