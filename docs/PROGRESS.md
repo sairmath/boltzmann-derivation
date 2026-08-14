@@ -8489,3 +8489,42 @@ pointwise Lemma-5.6 claim rather than a claim of its own, matching the paper's
 it needs, since (5.4) is an operator identity and fiber sums read preimages.
 
 Proposition 5.12 remains open.
+
+## C11 and C12 assessed and declined, with reasons
+
+No Lean this step either, which is two in a row.  The reason is worth stating
+plainly: both remaining items on this branch of the backlog turn out to be
+constructors whose replacement premise is strictly stronger than what they
+remove, and writing them would be packaging.
+
+C11 was to give
+`Definition539PhysicalPaperRootRegularIntegratedFullFlowL1ConstructorBoundary` a
+constructor that derives `truncated_eq` from the equation-(5.10) truncated
+multiplier, using the redundancy lemma proved earlier.  The redundancy is real.
+The trouble is the strength relation: `truncated_eq` is the multiplier
+provenance at one transported target permutation, while the premise that would
+replace it is quantified over every Definition-5.11 class and every nonroot
+permutation.  Standalone, that is a strictly stronger hypothesis.  It costs
+nothing only at the five paper-root equation-(5.33) endpoints that already carry
+the multiplier -- of the six endpoints consuming this boundary, five do and one
+does not -- and buying that would mean transcribing thirteen binders of a
+fourteen-field `Type`-valued structure.  High cost, and the body is a
+pass-through with one field derived.  Declined.
+
+C12 was an endpoint variant using the tail-summand route to off-support
+vanishing.  Same shape, more clearly: the premise there is pointwise vanishing
+of the post-`L1` orbit tail summand, which implies vanishing of the integrated
+target-`k` term but is not implied by it.  Swapping one for the other at an
+endpoint relocates a strictly stronger hypothesis one level up and proves
+nothing new.  The reduction lemma itself already exists and is registered, so a
+caller who wants that route can already take it.  Declined.
+
+One thing checked along the way turned out fine.  The class-first endpoint takes
+the `Definition538IntegralTsumBoundary` family directly, while the first-layer
+endpoint takes concrete majorant data -- the truncated multiplier, the weighted
+unsigned majorant `L1` boundary, and measurability -- and builds the interchange
+from it.  That looked at first like one endpoint missing a premise the others
+have.  It is not: they are two deliberate routes to the same boundary, the
+abstract one and the concrete one, and both are already available.
+
+Proposition 5.12 remains open.
