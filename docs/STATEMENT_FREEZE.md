@@ -956,7 +956,10 @@ paper dimensions `d >= 5` blocked.  The initial-data gradient conjunct is
 not consumed, and the existing zero-time and closed-time capstones do not
 carry the required initial-data package.  No parameter choice with allowed
 dependencies, forest, cumulant, Proposition-5.18, capstone, or zero-time rate
-is frozen.
+is frozen.  At that checkpoint the theorem had not yet been specialized to
+the retained configuration positions or inserted into the integrated
+equation-(5.80) candidate.  The corrected-candidate freeze below now closes
+that conditional composition seam.
 
 The source is frozen at 82 lines and 3796 bytes with SHA-256
 `26e843358c17bc27fc6ebc30ee652678ad0623349ad33e81af045c11246c8fc1`.
@@ -1448,16 +1451,68 @@ and canonically represented by `D_(n - m)^epsilon`.
 This declaration removes the abstract integrated `B m` premise but remains a
 candidate-level theorem.  It does not identify the full equation-(5.79)
 integrand or transport its external retained factor, cumulant or Penrose
-factor, signs, or retained density.  It neither estimates the close-union mass
-or residual sector nor proves or invokes the printed third line of (5.81).  It
-does not construct `H1`, its cutoff, `A0`, `B0`, or a `LatticeBallsCover`,
-identify `f_A(0)` with `f0`, or assemble activity, partition normalization,
-the factorial tail, a forest, a cumulant, Proposition 5.18, or a zero-time
-rate.  Its closed `<=` contact convention and phase-`z` versus spatial-position
-ambiguity remain explicit.  No private declaration is introduced.
+factor, signs, or retained density.  At that checkpoint it neither estimated
+the close-union mass nor supplied a corrected third-line candidate.  The
+corrected-candidate freeze below now inserts the conditional fixed-scale local
+bound, but does not estimate the residual sector or prove or invoke the
+printed third line of (5.81).  It does not construct `H1`, its cutoff, `A0`,
+`B0`, or a `LatticeBallsCover`, identify `f_A(0)` with `f0`, or assemble
+activity, partition normalization, the factorial tail, a forest, a cumulant,
+Proposition 5.18, or a zero-time rate.  Its closed `<=` contact convention and
+phase-`z` versus spatial-position ambiguity remain explicit.  No private
+declaration is introduced.
 
 The source is frozen at 75 lines and 3550 bytes with SHA-256
 `1ce79ca0e7c5a9ebbbc04a83644fb336e987a286113e83b1e132de96af1a5da6`.
+
+## Corrected fixed-scale equation-(5.81) candidate freeze
+
+The following declaration is frozen:
+
+- `Boltzmann.Main.exists_pos_equation580PaperCandidateIntegral_le_correctedLocalFactorCardinalitySum_fixedScales`.
+
+Its source map is Theorem 1 equation (1.17), Definition 1.6(3) equation
+(1.32), the integrated candidate coming from equation (5.80) on printed page
+55, and the local-factor transition in equation (5.81) on printed page 56.
+It is explicitly a corrected candidate auxiliary rather than a freeze or
+repair of the false printed comparison after (5.81).
+
+The theorem first fixes `d`, `L`, `beta`, and `B0`, then assumes `2 <= d`,
+`0 < beta`, and `0 <= B0`, before asserting one `exists epsilon0 > 0`.  A later
+`Proposition325Parameters` supplies exact `DimensionCompatible d`,
+`parameters.L = L`, and `parameters.epsilon <= epsilon0`.  After that come
+`s`, `n`, `H1`, the natural premise `H1.card <= parameters.A 0`, the retained
+configuration `z`, gradient predicate, `LatticeBallsCover d`, normalized
+one-particle density `f0`, and the full concrete
+`initialDataAssumptions beta B0`.  The same `parameters.epsilon` occurs in the
+threshold comparison, candidate, local power, and residual domain.
+
+The conclusion preserves `range (n + 1)`, the exact real cutoff,
+`n.choose m`, and the residual `D_(n - m)^epsilon` integral.  Its local factor
+is exactly `(ENNReal.ofReal (epsilon^(d-1/2)))^m`.  The case `n = 0` is
+retained; `m = 0` and the underlying `K = empty` slice remain only when the
+unchanged cutoff admits them, and `H1 = empty` is not excluded.  The generic
+anchor is specialized exactly to the positions of the retained configuration;
+its default-zero branch is unreachable on the retained-label subtype.
+
+The local factor is not definitionally replaced by the paper's combined
+exponent.  The existing public activity-split theorem is the explicit later
+representation bridge.  `LatticeBallsCover d` remains equivalent to
+`d <= 4` in the current representation, so the paper's all-dimensional
+caller is still absent for `d >= 5`.  The theorem constructs no parameter
+block, retained set or cap proof, cover, or initial-data package.  The
+zero-time and closed-time capstones still do not carry that initial-data
+premise.
+
+The declaration does not identify the full equation-(5.79) integrand or
+`f_A(0)`, transport retained external, sign, Penrose, or cumulant factors,
+prove the erroneous printed local comparison, estimate the residual sector,
+perform activity or partition-function cancellation, connect to (5.82),
+prove Proposition 5.18, or establish a zero-time correlation rate.  No private
+declaration is introduced.
+
+The source is frozen at 157 lines and 7712 bytes with SHA-256
+`3d19d582a7d7a1dde4e7d3736fd9422ed5097f2d1b54c4e985d72b4688979d3e`.
 
 ## Freeze protocol
 
