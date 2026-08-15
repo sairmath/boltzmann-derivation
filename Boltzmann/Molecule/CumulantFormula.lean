@@ -153,6 +153,21 @@ def paperConfigurationL1Norm {d s : ℕ}
     (f : PaperConfiguration d s → ℝ) : ℝ≥0∞ :=
   ∫⁻ z, ENNReal.ofReal |f z| ∂volume
 
+/-- The extended `L¹` norm on an arbitrary label-indexed configuration space.
+
+Equation (6.3) takes the `L¹` norm of the cumulant `E_H(ell*tau, z_H)`, whose
+argument is indexed by `H` rather than by `[s]`, so the norm is needed at every
+finite label set and not only at the initial segments. -/
+def labelConfigurationL1Norm {d : ℕ} {H : Finset ℕ}
+    (f : LabelConfiguration d H → ℝ) : ℝ≥0∞ :=
+  ∫⁻ z, ENNReal.ofReal |f z| ∂volume
+
+/-- At the initial-segment label set the two norms are the same quantity, since
+`PaperConfiguration` is that instance of `LabelConfiguration`. -/
+theorem paperConfigurationL1Norm_eq_labelConfigurationL1Norm
+    {d s : ℕ} (f : PaperConfiguration d s → ℝ) :
+    paperConfigurationL1Norm f = labelConfigurationL1Norm f := rfl
+
 /-- Finiteness needed to read the extended nonnegative integral as the
 ordinary finite `L¹` norm printed in Proposition 3.25. -/
 def PaperConfigurationHasFiniteL1 {d s : ℕ}

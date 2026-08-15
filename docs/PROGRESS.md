@@ -9864,3 +9864,72 @@ change of weight.  That summand is a parameter for the same reason it is one in
 the concrete Theorem-1 model — an extended-nonnegative density has no spatial
 gradient in this library — and dropping it would weaken the hypothesis and so
 strengthen every conditional statement using it past the source's claim.
+
+## The two sequences of equation (1.34)
+
+Definition 1.6(3) fixes `beta_ell`, `theta_0` and `theta_ell`, which Section 14
+uses to state Proposition 6.1: the `Bol` norm there is taken at weight
+`beta_ell` and the error is bounded by `epsilon^{theta_ell}`.  Both sequences
+are now defined, together with their endpoint values, positivity, upper bounds
+and the direction in which they move across the layers.
+
+The two share one interpolation factor, `9/10 + (L-ell)/(10L)`, so the factor is
+named once and both sequences are defined from it.  Every fact about either one
+is then a fact about the factor, which is what the source's own bookkeeping
+relies on: both quantities decrease by exactly one tenth of their initial value
+between the first and last layer.
+
+One detail is recorded rather than smoothed over.  The value at `ell = 0` is `1`
+only when `L` is positive; at `L = 0` the printed quotient divides by zero and
+Lean's convention would return `9/10` instead of `1`.  The hypothesis is carried
+where it is needed and omitted where it is not, rather than assumed globally.
+
+`L` itself is not defined.  Definition 1.6(1) says only that it is "a large
+positive integer depending on `(d, t_fin, beta, A, B)`", with no threshold, so
+there is nothing to define.
+
+## The shared main-estimate context and Propositions 6.1-6.3
+
+Section 6 reduces Theorem 1 to Proposition 3.25 and three estimates.  Those
+three are now stated, over a shared context, which is the part that carries the
+content: four independently written specifications could quantify over four
+unrelated packages of data, and an assembly built from those would prove
+nothing.  `MainEstimateContext` owns one parameter block, one Boltzmann
+solution, one `Proposition325Dependencies`, one class enumeration and one
+integral realization, and all four inputs are predicates on it.  The
+Proposition 3.25 specification already existed and is read on the context's own
+data, so it refers to the same objects as the rest.
+
+Proposition 6.2 is conditional in the source: (6.3) and (6.4) are concluded only
+under (6.1)-(6.2) at every strictly earlier layer.  That hypothesis is a visible
+argument of the predicate.  Dropping it would make the specification stronger
+than the proposition it names, which is the direction that must never happen
+silently, and it is not dropped: a short lemma discharges it from Proposition
+6.1 holding at all layers, which is where the assembly gets it.
+
+Two representation points are stated in the open.
+
+The constant sequence `(C*_1, ..., C*_15)` of equation (1.31) is a parameter.
+The source's condition on it is `C*_{j+1} >> (a suitable function of C*_j)`, and
+that function is not named anywhere, so the condition as printed is not a
+formalizable inequality.  The sequence therefore carries only the property the
+estimates use, positivity, and the growth condition is not asserted.  This is
+not a gap in the formalization: there is no statement in the source to render.
+
+`(f^A)^rem` in (6.2) is a difference of densities and takes both signs, so its
+`Bol` norm is the signed form of equation (1.15), with the absolute value inside
+the supremum.  That norm is now defined alongside the extended-nonnegative one,
+with the lemma saying the two agree on nonnegative functions.
+
+The `L¹` norm needed by (6.3) is at an arbitrary finite label set `H`, not at an
+initial segment `[s]`, so the existing configuration norm was generalized to
+arbitrary label sets.  The two coincide definitionally where both apply.
+
+## What the page-62 assembly still needs
+
+`theorem_one_of_main_estimates` is not proved and nothing in this increment
+claims it.  Its proof needs the iteration of the layer error (3.19), the `L¹`
+theory of finite tensor products, and the measure of the excluded overlap
+domain, none of which the library has.  The four inputs are bundled into a
+structure so the assembly's signature is fixed, but that structure has no
+consumer: no theorem derives anything from it.

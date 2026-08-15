@@ -70,6 +70,31 @@ theorem bolNorm_mono {beta : ℝ} {f g : Boltzmann.PhasePoint d → ℝ≥0∞}
   unfold bolIntegrand
   exact mul_le_mul' le_rfl (h z.1)
 
+/-- The `Bol_beta` norm of a signed real-valued function.
+
+Equation (1.15) prints `|f(x,v)|` inside the supremum, so a function that takes
+both signs has a `Bol` norm without any further convention.  The densities of
+this development are extended nonnegative, for which the absolute value is
+invisible, but the errors of Section 14 are differences and are genuinely
+signed; this is the norm those statements use. -/
+def bolNormReal (beta : ℝ) (f : Boltzmann.PhasePoint d → ℝ) : ℝ≥0∞ :=
+  bolNorm beta fun z ↦ ENNReal.ofReal |f z|
+
+/-- On a nonnegative function the absolute value drops out, so the signed norm
+agrees with the extended-nonnegative one. -/
+theorem bolNormReal_of_nonneg {beta : ℝ} {f : Boltzmann.PhasePoint d → ℝ}
+    (hf : ∀ z, 0 ≤ f z) :
+    bolNormReal beta f = bolNorm beta fun z ↦ ENNReal.ofReal (f z) := by
+  unfold bolNormReal
+  congr 1
+  funext z
+  rw [abs_of_nonneg (hf z)]
+
+/-- The signed norm is monotone in the function, through the absolute value. -/
+theorem bolNormReal_mono {beta : ℝ} {f g : Boltzmann.PhasePoint d → ℝ}
+    (h : ∀ z, |f z| ≤ |g z|) : bolNormReal beta f ≤ bolNormReal beta g :=
+  bolNorm_mono fun z ↦ ENNReal.ofReal_le_ofReal (h z)
+
 /-- A finite real bound on the `Bol_beta` norm, in the sense used by the source
 in equations (1.17) and (1.29).
 
