@@ -10278,3 +10278,50 @@ what the conclusion says.  That is worth stating plainly: for those two steps a
 faithful formalization can record the source's arithmetic, which is done here,
 but cannot derive the conclusion the source draws from it without supplying a
 threshold the source never prints.
+
+## Step 3 of the page-62 assembly
+
+Replacing the approximation by the solution inside the tensor product is now
+carried out, with every constant written out.
+
+The chain is short.  Equation (6.2) bounds the remainder of (6.1) in
+`Bol_{beta_ell}`; the `L^1`-by-`Bol` estimate converts that to `L^1`, which is
+where the covering hypothesis of (1.15) enters; equation (6.1) turns it into a
+bound on `f^A - f`; and the tensor-product comparison lifts it to the `s+1`-fold
+powers.  The result is
+
+```text
+‖ (f^A)^{otimes(s+1)} - f^{otimes(s+1)} ‖_{L1}
+    <= (s+1) M^s * (ball volume) * (Gaussian mass) * eps^{theta_ell},
+```
+
+with `M` any common bound on the two `L^1` masses.
+
+The `L^1` bound on the approximation itself is also proved: its mass is at most
+the solution's plus the remainder's, which is the source's
+`‖f^A(t_fin)‖_{L^1} <= 1 + eps^theta` with the constant shown rather than
+absorbed.
+
+### Why the solution's mass is a hypothesis
+
+Theorem 1 assumes `int f_0 = 1`, and the source appeals to conservation of the
+`L^1` norm along the Boltzmann equation.  This development proves that
+conservation -- but for a *mild* solution, and the shared context's solution is
+a bare time-dependent density with no mild-solution structure attached.
+
+Deriving the hypothesis would mean requiring the context to carry a
+mild-solution witness.  That is a change to the interface, not a consequence of
+it, and it would also strengthen every statement downstream that mentions the
+context.  So the mass is taken as a hypothesis and the reason is recorded at the
+theorem.
+
+This is not the same situation as steps 2 and 4.  There the missing piece is a
+threshold the source never prints; here the missing piece is a structural link
+between two things the development already has, and closing it is ordinary work
+rather than a judgement call.
+
+### Where the assembly stands
+
+Steps 1, 2, 3 and 5 have their arithmetic complete.  Step 4 is untouched.  Steps
+2 and 4 additionally require judgements the source does not quantify, and those
+are not supplied.

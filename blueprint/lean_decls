@@ -6673,3 +6673,8 @@ Boltzmann.Estimates.lintegral_le_bolNorm
 Boltzmann.Estimates.correlationTruncationGap
 Boltzmann.Estimates.correlationTruncationGap_le
 Boltzmann.Estimates.layerErrorNorm_le_sum_tau
+Boltzmann.Estimates.lintegral_ofReal_abs_le_bolNormReal
+Boltzmann.Estimates.lintegral_abs_fAError_le
+Boltzmann.Estimates.lintegral_abs_fA_sub_solution_le
+Boltzmann.Estimates.lintegral_abs_fA_le
+Boltzmann.Estimates.tensorPowerGap_le
