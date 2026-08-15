@@ -3034,12 +3034,12 @@ epsilon power.
 The formalization does not turn those qualitative choices into hidden
 assumptions.  The Step-4 combinatorics is proved unconditionally, while its
 paper-rate corollary carries one explicit terminal absorption comparison.  The
-Step-2 budget still requires a quantitative relation between `tau` and
-`epsilon`; positivity of `tau` alone cannot imply decay.  The fixed constants
-and polynomial-in-`s` factors in Steps 3 and 5 likewise require visible scalar
-absorption inequalities.  These are conditional analytic gates, not external
-theorems accepted on trust, and they remain in theorem signatures until a
-reviewed quantitative smallness package supplies them.
+Step-2 budget cannot decay from positivity of `tau` alone.  However, after
+fixing `0 < tau < 1`, the exact equation-(1.32) cap recurrences and terminal
+floor bounds do supply a quantitative epsilon threshold.  The fixed constants
+and polynomial-in-`s` factors in Steps 3 and 5 likewise use visible scalar
+absorption theorems.  These are proved conditional analytic gates, not
+external theorems accepted on trust.
 
 The exact Step-2 gate is now named `StepTwoClosureAtRate`.  Its pointwise and
 uniform-majorant constructors merely reorganize explicitly supplied scalar
@@ -3048,11 +3048,28 @@ inequalities.  The additional constructors
 `stepTwoClosureAtRate_of_log` exponentiate a supplied logarithmic comparison
 at one fixed context; they retain the factor `2` from equation (3.19) on
 locked-PDF page 34 rather than the factor-free shorthand on printed page 62.
-None of these declarations asserts the missing parameter hierarchy or
-constructs an `epsilon_0`.  Similarly, the named finite
+These two fixed-context declarations do not construct an `epsilon_0`.
+Similarly, the named finite
 `finalLayerExplicitBudget` does not itself carry a rate.  These declarations
 make the missing inputs machine-checkable without treating them as project
 axioms.
+
+`exists_pos_stepTwoClosureAtRate_fixedScales` now constructs the Step-2
+threshold after fixed `d`, `L`, `tau`, and `rho`, assuming `2 <= d`, `1 <= L`,
+and `tau < 1`; positivity of `tau` is already part of `PositiveLayerWidth`.
+The threshold is chosen before every compatible context and its epsilon.  The
+proof uses the public exact-recurrence bridges
+`proposition325_A_eq_terminal_pow` and
+`proposition325_Lambda_eq_terminal_pow` together with the floor consequences
+`A_L <= |log epsilon| < A_L + 1`.  It does not assign numerical content to the
+symbols in (1.33), and fixed `tau` need not vary with epsilon.
+
+This is not an extra assumption and adds no trust-ledger row.  It also does not
+construct `L`, prove the equation-(1.30) identity `tau = t_fin / L`, derive
+`tau < 1`, build a compatible context family, or select a positive allocation
+rate.  Its epsilon threshold is independent of `beta` and the `C*` constants,
+which is a stronger scalar dependency for this gate but not the common paper
+threshold.
 
 The remaining rate inputs are now also separated term by term.  Bounds for the
 exact Step-2--5 budgets at the selected `s`, together with the final
@@ -3082,10 +3099,11 @@ The final five-power sum gate is no longer an independent asymptotic mystery.
 If all four supplied allocation rates are strictly larger than
 `paperThetaZero d / 2`, a positive threshold for that finite sum now follows
 formally.  The rates are fixed before the threshold, and `epsilon` is quantified
-after it.  This threshold is separate from the still-unconstructed thresholds
-needed to prove the individual Step-2, Step-3, Step-4, and Step-5 scalar gates;
-the formalization does not identify their minimum with a paper-uniform
-`epsilon_0` without an explicit parameter family.
+after it.  The individual Step-2--5 threshold theorems are also available under
+their respective fixed-scale, rate-gap, and positivity premises.  The
+formalization does not select those inputs or identify the minimum of the
+separate thresholds with a paper-uniform `epsilon_0` without an explicit
+parameter family.
 
 The Step-5 gate itself now has a correctly ordered threshold theorem.  Its
 dimension, positive Maxwellian weight, real amplitude, and target rate are all
@@ -3103,8 +3121,8 @@ specialization fixes `d`, positive `beta`, and `targetRate` before the
 threshold, and uses the exact terminal exponent
 `alpha = 9 * paperThetaZero d / 10`.  It does not choose a target rate between
 `paperThetaZero d / 2` and that terminal exponent, nor does it identify its
-threshold with the still-separate Step-2, Step-4, final-sum, or context-family
-thresholds.
+threshold with the separately proved fixed-scale Step-2, Step-4, final-sum, or
+context-family thresholds.
 
 The Step-4 terminal gate now also has a correctly ordered threshold theorem.
 In addition to the dimension and positive Maxwellian weight, it fixes the
@@ -3112,6 +3130,6 @@ positive scalar `Cstar 14` before choosing the threshold; this is necessary
 because its inverse is the cardinality-gain exponent and cannot be allowed to
 approach zero as epsilon varies.  The only absorption condition is that the
 allocated Step-4 rate be strictly below `mainEstimateBaseExponent d`.  The
-separate lower gap above `paperThetaZero d / 2`, the Step-2 quantitative
-hierarchy, and the common threshold for the final allocation are not inferred
-from this result.
+separate lower gap above `paperThetaZero d / 2`, the fixed Step-2 scales and
+rate, and the common threshold for the final allocation are not inferred from
+this result.
