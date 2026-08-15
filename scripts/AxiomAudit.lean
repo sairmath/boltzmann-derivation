@@ -4655,3 +4655,13 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.MainEstimates.proposition62At
 #print axioms Boltzmann.Estimates.MainEstimates.cumulantBound
 #print axioms Boltzmann.Estimates.MainEstimates.errorBound
+#print axioms Boltzmann.Estimates.closePairSet
+#print axioms Boltzmann.Estimates.measurableSet_closePairSet
+#print axioms Boltzmann.Estimates.compl_nonoverlapSet_eq_iUnion
+#print axioms Boltzmann.Estimates.ClosePairBound
+#print axioms Boltzmann.Estimates.lintegral_compl_nonoverlapSet_le_tsum
+#print axioms Boltzmann.Estimates.card_distinctPairs
+#print axioms Boltzmann.Estimates.lintegral_compl_nonoverlapSet_le
+#print axioms Boltzmann.Estimates.lintegral_compl_nonoverlapSet_le_sq
+#print axioms Boltzmann.Estimates.lintegral_productDensity_compl_nonoverlapSet_le
+#print axioms Boltzmann.paperTheta_eq_paperThetaZero_div_two
