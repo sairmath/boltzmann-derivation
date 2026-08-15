@@ -1095,10 +1095,13 @@ integral, tensor density, Fubini step, signs, Penrose factor, `L2`, or forest
 sum, or absorb the empty-carrier remainder.  At that freeze this factorial-
 tail module supplied no fixed-cardinality ENNReal sector cancellation.  The
 later scalar freeze below derives one from the already frozen partition
-normalization for an explicit sector series but gives no bridge from this real
-tail to that series.  At that freeze no exact ENNReal representation of the
-real tail was registered.  The later ENNReal freeze below closes only that
-scalar domain bridge and transports the corrected nonempty bound.  The
+normalization for an explicit sector series.  The still later fixed-
+cardinality activity freeze lands on the literal ENNReal summand for each
+supplied `m`, but does not sum those series over the tail cutoff or connect the
+complete series to this real tail.  At that freeze no exact ENNReal
+representation of the real tail was registered.  The later ENNReal freeze
+below closes only that scalar domain bridge and transports the corrected
+nonempty bound.  The
 singleton/no-isolated-forest obstruction and the complete equations
 (5.81)--(5.82), Proposition 5.18, `ZeroTimeCorrelationBound`, the zero-time
 rate, and the common threshold remain unfrozen.
@@ -1130,17 +1133,19 @@ series using the first theorem and the existing explicit sector
 representation, then concludes exactly `inverseFactorial m`.  No private
 declaration is introduced.
 
-This is only a scalar representation and cancellation.  It does not connect
-the equation-(5.80) cardinality slices to the explicit sector series, identify
-an equation-(5.79) integrand, exchange sums and integrals, prove measurability
-or (5.81), derive an activity split from the page expression, or assemble the
-fixed-cardinality cancellation with the real factorial tail in (5.82).  At
-that freeze the standalone scalar activity identity was not yet frozen; the
-later activity-split freeze below proves it for a supplied corrected factor
-but does not derive that factor or assemble it with this cancellation.  The
-exact tail transport was also open there; the later ENNReal freeze proves that
-domain bridge without proving an assembly.  It supplies no `H1`, cutoff,
-`f_A(0) = f0`, forest, cumulant, Proposition-5.18, or zero-time bridge.
+This is only a scalar representation and cancellation.  At that freeze it did
+not connect the equation-(5.80) cardinality slices to the explicit sector
+series, identify an equation-(5.79) integrand, exchange sums and integrals,
+prove measurability or (5.81), derive an activity split from the page
+expression, or assemble the cancellation with a factorial-tail summand.  The
+later activity-split freeze below proves the required scalar identity for a
+supplied corrected factor, and the still later fixed-cardinality activity
+freeze composes it with this cancellation for the explicit fixed-`m` sector
+series.  It neither derives that factor nor sums the resulting literal ENNReal
+terms over the factorial-tail cutoff.  The exact tail transport was also open
+there; the later ENNReal freeze proves that domain bridge without closing the
+remaining assembly gaps.  It supplies no `H1`, cutoff, `f_A(0) = f0`, forest,
+cumulant, Proposition-5.18, or zero-time bridge.
 
 The source is frozen at 103 lines and 4496 bytes with SHA-256
 `4423d89d34ba5244ba97faaa0ce75db8b32f06779f56f3ba073e11e3b48614d4`.
@@ -1168,14 +1173,17 @@ ENNReal.ofReal (epsilon^(initialLinkUpsilon d * k))`.  Three summability and
 summand-conversion helpers remain private and are absent from the blueprint
 and axiom registries.
 
-This freeze is a scalar domain bridge only.  It does not connect the
-equation-(5.80) slices to the tail, identify an equation-(5.79) integrand,
-combine the fixed-`m` partition cancellation, introduce or exchange an
-integral, prove measurability or (5.81), construct `H1` or its cutoff, identify
-`f_A(0)` with `f0`, or absorb the empty-carrier remainder.  The later
-activity-split freeze closes an independent coefficient identity but does not
-change those assembly gaps.  No forest, cumulant, Proposition-5.18,
-zero-time-rate, or common-threshold assembly is frozen.
+This freeze is a scalar domain bridge only.  At that freeze it did not connect
+the equation-(5.80) slices to the tail, identify an equation-(5.79) integrand,
+or combine the fixed-`m` partition cancellation with the tail summand.  The
+later activity-split freeze closes the independent coefficient identity, and
+the still later fixed-cardinality activity freeze combines it with the
+partition cancellation for one supplied `m`; it does not sum those explicit
+sector series over this definition's cutoff.  No result introduces or
+exchanges an integral, proves measurability or (5.81), constructs `H1` or its
+cutoff, identifies `f_A(0)` with `f0`, or absorbs the empty-carrier remainder.
+No forest, cumulant, Proposition-5.18, zero-time-rate, or common-threshold
+assembly is frozen.
 
 The source is frozen at 132 lines and 5891 bytes with SHA-256
 `4a3559b40c0ebea59c2db8a4249c3227a8430e3a469cc5fa92c22cad16c6ba40`.
@@ -1197,16 +1205,50 @@ caller with `2 <= d` supplies the weaker dimension premise.  The one-factor
 implementation lemma remains private and is absent from the blueprint and
 axiom registries.
 
-This freeze is scalar algebra only.  It does not prove the corrected
-local-mass estimate in (5.81) or construct its factor, instantiate the
-CardRegroup majorant `B`, connect a (5.80) slice to a tracked (5.79) integrand,
-exchange a sum and integral, or prove measurability.  It cancels no partition
-function and does not assemble FixedCardinality with the ENNReal factorial
-tail.  It supplies no `H1`, cutoff, `f_A(0) = f0`, empty-remainder absorption,
-forest, cumulant, Proposition-5.18, zero-time rate, or common threshold.
+This freeze is scalar algebra only.  At that freeze it did not prove the
+corrected local-mass estimate in (5.81) or construct its factor, instantiate
+the CardRegroup majorant `B`, connect a (5.80) slice to a tracked (5.79)
+integrand, exchange a sum and integral, or prove measurability.  It canceled
+no partition function and did not compose its right side with the fixed-
+cardinality cancellation.  The later freeze below now makes only that last
+scalar composition for an explicit fixed-`m` sector series.  It supplies no
+`H1`, cutoff, `f_A(0) = f0`, empty-remainder absorption, forest, cumulant,
+Proposition-5.18, zero-time rate, or common threshold.
 
 The source is frozen at 115 lines and 4698 bytes with SHA-256
 `e6a7780a3e0853254fe0c322e530bc2046f4c6e2777ea5f2562a8a007f616c97`.
+
+## Fixed-cardinality activity and partition-function freeze
+
+The following declaration is frozen:
+
+- `Boltzmann.Statistical.fixedCard_partitionFunction_activitySplit_cancellation`.
+
+Its source map is the equation-(1.8) grand-canonical partition-sector
+normalization and the scalar coefficient obtained after supplying the
+corrected local factor in the transition from (5.81) to the first equality of
+printed (5.82).  The theorem fixes a natural `d`, real epsilon with
+`0 < epsilon`, a `OneParticleProbabilityDensity d`, and natural `m`, and takes
+`1 <= d`.  After writing the total cardinality as `m + N`, its left side is
+the inverse partition function times the `N`-sum of the literal inverse
+factorial, binomial coefficient, full Boltzmann--Grad activity, supplied
+corrected local factor, and exact nonoverlap-sector integral.  Its conclusion
+is exactly
+`inverseFactorial m * ENNReal.ofReal (epsilon^(m/2))`.  The cases `m = 0` and
+`N = 0` are included; the paper premise `2 <= d` supplies the weaker
+dimension hypothesis.  No private declaration is introduced.
+
+This freeze composes only the two previously frozen scalar results for that
+explicit fixed-`m` sector series.  It does not prove (5.81), construct its
+factor or the CardRegroup majorant `B`, identify an equation-(5.80) slice with
+the series, or formalize an equation-(5.79) integrand.  It exchanges no sum
+and integral, proves no new measurability or integral result, and does not sum
+the literal ENNReal right side over the factorial-tail cutoff.  It supplies no
+`H1`, cutoff, `f_A(0) = f0`, empty-remainder absorption, forest, cumulant,
+Proposition-5.18, zero-time rate, or common-threshold assembly.
+
+The source is frozen at 109 lines and 4983 bytes with SHA-256
+`514fe2707ef8d8587bb42ddc69cc96c2cdd7967c1d3d24296ccbb1e7dccf119a`.
 
 ## Freeze protocol
 

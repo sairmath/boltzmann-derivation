@@ -685,6 +685,7 @@ import Boltzmann.Statistical.CorrelationError
 import Boltzmann.Statistical.GrandCanonical
 import Boltzmann.Statistical.GrandCanonicalActivitySplit
 import Boltzmann.Statistical.GrandCanonicalFixedCardinality
+import Boltzmann.Statistical.GrandCanonicalFixedCardinalityActivity
 import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
 import Boltzmann.Statistical.HardSphereEvolution
 import Boltzmann.Statistical.SymmetricDensity
