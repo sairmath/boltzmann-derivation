@@ -11143,3 +11143,30 @@ The reviewed geometry source
 `Boltzmann/Estimates/PageSixtyTwoFinalAssembly.lean` has SHA-256
 `591023748521056e17f3be05a663b147993749a52282740baf49d265ce8e4f5d`,
 690 lines, and 32171 bytes.
+
+## The selected final time has an exact equation-(1.30) representation bridge
+
+Locked-PDF page 13, Definition 1.6(1), first fixes
+`(d, t_fin, beta, A, B0)` and the bound `B`, then chooses a large positive
+integer `L`, and defines `tau = t_fin / L` in equation (1.30).
+`Proposition325Parameters.finalTime_eq_of_tau_eq_div` records the exact
+conditional algebraic consequence in `NNReal`: for an existing parameter
+block and supplied nonnegative time `t`, the displayed width identity implies
+that its represented terminal layer time equals `t`.
+
+`MainEstimateContext.selectedTime_eq_of_tau_eq_div` transports the same fact
+to the real-valued selected time `ctx.time ctx.layerCount = (t : Real)`.  The
+quantifier order is intentionally conditional: the parameter block or context
+and `t` precede the equality premise.  The lemmas neither choose `L` or `tau`
+nor encode the paper's allowed dependencies for those choices.
+
+The bridge does not prove its `tau = t / L` premise, derive `tau < 1`, prove
+the interval subdivision also printed in (1.30), construct a context or a
+positive-width realization at `t = 0`, rebase one context to another time, or
+provide an arbitrary-time or uniform-time family.  It is independent of the
+bounded-width Step-2 threshold and changes no PLAN theorem statement.
+
+The reviewed source
+`Boltzmann/Estimates/FinalTimeRepresentationBridge.lean` has SHA-256
+`0aa9ff97c229ee284890206eb422f1a2fb96a224b9130ed297ddeb24deca4687`,
+57 lines, and 2183 bytes.

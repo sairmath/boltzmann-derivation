@@ -3269,3 +3269,24 @@ and is 169 lines and 7514 bytes.  The reviewed final-assembly source has
 SHA-256
 `591023748521056e17f3be05a663b147993749a52282740baf49d265ce8e4f5d`
 and is 690 lines and 32171 bytes.
+
+## The equation-(1.30) final-time identity is a conditional representation
+
+`Proposition325Parameters.finalTime_eq_of_tau_eq_div` and
+`MainEstimateContext.selectedTime_eq_of_tau_eq_div` introduce no external
+input or accepted theorem.  Their `htau` argument is the literal
+Definition-1.6(1) identity `tau = t / L`, exposed as a premise rather than
+manufactured from the existing parameter record.  Positivity of `L` is
+already a field of `Proposition325Parameters`.
+
+The paper fixes its base data and `B` before choosing `L` and defining `tau`.
+The bridges do not formalize those dependency choices, prove `htau`, derive
+`tau < 1`, or prove the interval subdivision in (1.30).  They construct
+neither a context nor a positive-width realization at `t = 0`, and they give
+no context rebasing, arbitrary-time family, uniform threshold, or Theorem-1
+conclusion.  They are independent of bounded-width Step 2 and add no
+trust-ledger row or PLAN-level assumption.
+
+The reviewed source has SHA-256
+`0aa9ff97c229ee284890206eb422f1a2fb96a224b9130ed297ddeb24deca4687`
+and is 57 lines and 2183 bytes.

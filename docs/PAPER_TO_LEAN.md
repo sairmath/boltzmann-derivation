@@ -2351,3 +2351,25 @@ The consumer module is frozen at 169 lines and 7514 bytes with SHA-256
 The refactored final-assembly module is frozen at 690 lines and 32171 bytes
 with SHA-256
 `591023748521056e17f3be05a663b147993749a52282740baf49d265ce8e4f5d`.
+
+### Definition-1.6 final-time representation
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6(1), equation (1.30), `tau = t_fin / L` | `Boltzmann.Molecule.Proposition325Parameters.finalTime_eq_of_tau_eq_div` | For an existing `Proposition325Parameters`, a supplied `t : NNReal`, and the literal width identity, the stored terminal layer time is exactly `t`.  The proof uses the existing positive integer `L`; it does not choose `L` or prove the identity. |
+| Definition 1.6(1), selected terminal time in equation (1.30) | `Boltzmann.Estimates.MainEstimateContext.selectedTime_eq_of_tau_eq_div` | The same conditional identity is transported through the exact real cast used by `MainEstimateContext.time`, giving `ctx.time ctx.layerCount = (t : Real)`. |
+
+The paper first fixes `(d, t_fin, beta, A, B0)` and the resulting bound `B`,
+then selects a large positive `L` with the stated dependencies, and only then
+defines `tau`.  These Lean declarations begin after a parameter block or
+context has been supplied; they do not encode or alter that choice order.
+They also do not prove the interval-union identity in (1.30), derive
+`tau < 1`, construct a positive-width representation for `t = 0`, or turn the
+selected-time estimates into a rebased arbitrary-time context family.
+
+This representation module imports only `Boltzmann.Estimates.Main` and is
+independent of the bounded-width Step-2 endpoint.  It adds no epsilon, cap,
+rate, or threshold claim and changes no paper-facing theorem statement.  The
+reviewed module has SHA-256
+`0aa9ff97c229ee284890206eb422f1a2fb96a224b9130ed297ddeb24deca4687`,
+57 lines, and 2183 bytes.
