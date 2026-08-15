@@ -3071,3 +3071,12 @@ supplied five-power sum gate.  It does not discharge any of those scalar
 premises.  In particular, no common threshold uniform in the flow, initial
 datum, solution, particle number, and time has been added to the parameter
 record.
+
+The final five-power sum gate is no longer an independent asymptotic mystery.
+If all four supplied allocation rates are strictly larger than
+`paperThetaZero d / 2`, a positive threshold for that finite sum now follows
+formally.  The rates are fixed before the threshold, and `epsilon` is quantified
+after it.  This threshold is separate from the still-unconstructed thresholds
+needed to prove the individual Step-2, Step-3, Step-4, and Step-5 scalar gates;
+the formalization does not identify their minimum with a paper-uniform
+`epsilon_0` without an explicit parameter family.

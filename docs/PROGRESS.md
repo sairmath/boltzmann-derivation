@@ -10791,3 +10791,22 @@ while every quantitative smallness obligation remains visible.  In
 particular, this constructor proves neither existence of the scalar gates nor
 a common `epsilon_0`, and it does not extend the selected-time capstone to a
 uniform-time theorem.
+
+## Strict rate gaps now produce the five-power absorption threshold
+
+`exists_pos_finset_sum_ofReal_rpow_le_ofReal_rpow` proves the generic scalar
+fact behind the paper's finite power absorption: for a finite family of rates
+strictly above a target rate, one positive threshold works for every later
+`epsilon` below it.  The proof keeps the quantifier order
+`rates -> exists epsilon_0 -> forall epsilon`, factors out the target power,
+and transports the finite nonnegative real sum exactly through
+`ENNReal.ofReal`.
+
+`exists_pos_finalLayerAllocatedPowers_le_paperTheta` specializes this result
+to the exact Step-1, Step-4, Step-2, Step-3, Step-5 order used by
+`FinalLayerPaperRateAllocation`.  The fixed Step-1 exponent has a strict gap
+above `theta_0/2`; the other four gaps remain explicit hypotheses.  This
+constructs the allocation's final sum-of-powers gate below one threshold that
+depends only on the dimension and four rates.  It does not construct the
+individual Step-2--5 bounds or combine their separate thresholds into the
+single uniform `epsilon_0` required by Theorem 1.

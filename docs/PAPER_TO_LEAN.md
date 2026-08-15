@@ -2031,3 +2031,19 @@ absorbed silently.  This is a derived constructor for the conditional page-62
 rate package, not a formula printed verbatim in the paper and not a
 construction of the qualitative small-parameter hierarchy from Definition
 1.6.
+
+### Finite-power smallness threshold
+
+`Boltzmann.Estimates.exists_pos_finset_sum_ofReal_rpow_le_ofReal_rpow`
+formalizes the finite-power consequence of “epsilon sufficiently small”: if
+every fixed exponent is strictly larger than a target, then a threshold can be
+chosen before `epsilon` so that their `ENNReal.ofReal` sum is bounded by the
+target power.  The statement is a derived scalar lemma, not a printed formula.
+
+`Boltzmann.Estimates.exists_pos_finalLayerAllocatedPowers_le_paperTheta`
+instantiates that lemma with the five final-layer powers in their exact
+Step-1/4/2/3/5 order.  Its threshold depends only on `d` and the four supplied
+allocation rates.  It closes the final sum field once those rates have strict
+gaps above `paperThetaZero d / 2`; it does not establish the individual
+Step-2--5 estimates or the common threshold dependency required by the full
+paper theorem.

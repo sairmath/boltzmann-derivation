@@ -64,6 +64,13 @@ does not discharge the candidate's quantifier order, which requires one
 threshold uniform in the later external input, initial datum, solution,
 particle number, and every time in `[0,T]`; T-1 remains unfrozen.
 
+The finite sum-of-powers field of the allocation now has a genuine positive
+threshold whenever the four supplied rates are strictly above `theta_0/2`.
+This closes only the final scalar addition: the individual Step-2--5 rate
+gates, a common threshold with the paper's dependency order, the compatible
+family of contexts over all requested times, and the zero-time case remain
+open.  No paper-facing statement is frozen by this scalar lemma.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
