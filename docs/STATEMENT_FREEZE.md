@@ -346,6 +346,45 @@ The common source is 152 lines and 7398 bytes with SHA-256
 the canonical source is 150 lines and 6456 bytes with SHA-256
 `f1a1d82bd53740600d2815a4cee45bd51c09f6e5feed0a4094ea094f489f491e`.
 
+## Derived upper-width selected-time Main thresholds
+
+The following two derived declarations are frozen:
+
+- `Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_boundedWidth_of_remainderL1`;
+- `Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_boundedWidth_paperRates_of_remainderL1`.
+
+The first fixes the dimension, layer count, positive upper width, constants,
+four allocation rates, and seven strict gaps before a positive `epsilon_0`.
+The compatible context, its exact real-cast actual-width comparison, all
+parameter equalities, and every analytic and representation premise follow
+the threshold.  These later premises include `MainEstimates`, the flow match,
+literal `1 <= s`, measurability, the exact final-layer
+`Proposition61L1RemainderBoundAt`, finiteness, mass, and the actual Maxwellian
+bound.  The conclusion is the unchanged generated selected-time
+`epsilon^(paperTheta d)` estimate.  The second declaration replaces the four
+rates and seven gaps by the frozen canonical value
+`7 * paperThetaZero d / 10 = (theta + theta_L) / 2` after equation (1.34).
+
+This is a derived upper-width freeze, not a paper-native `tauMax` statement.
+Its source map is Definition 1.6(1) and equation (1.30) for the exact paper
+width `tau = t_fin / L`, page-34 equation (3.19) for bounded-width uniformity,
+printed page 62 for the five-term assembly, and Proposition 6.1 with equations
+(6.1)--(6.2) for the explicit remainder boundary.  It preserves the factor
+`2` in (3.19) and makes no verbatim identification with the page-62 shorthand.
+
+The boundary remains explicit, and no bounded-width cover wrapper is frozen.
+All old fixed-width APIs retain byte-for-byte identical signatures.  The
+`ENNReal.ofReal maxwellianA` normalization remains exact, so the paper sign
+condition and actual bound remain caller obligations.  These freezes choose
+no scales or context, prove neither the upper-width premises nor
+`tau = t_fin / L`, construct no analytic data, cover no `t = 0`, provide no
+arbitrary-time family, and do not freeze T-1.
+
+The generic source is 311 lines and 16666 bytes with SHA-256
+`65fb4f2342921d8df92d5d90d3987da84a5936656b2147caec6133b4b2d7b323`;
+the canonical source is 274 lines and 14571 bytes with SHA-256
+`a885e6532283ac82b1c5d80273c0978fd565727c2377404a682a26b3f9164899`.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

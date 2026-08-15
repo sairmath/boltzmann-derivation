@@ -2461,10 +2461,48 @@ Maxwellian estimate.
 Neither theorem chooses `L`, `tauMax`, or an actual width; proves
 `tauMax < 1`, the later width comparison, or `tau = t_fin / L`; constructs a
 context or analytic premise; handles `t = 0`; or provides a uniform-time
-family.  These are conditional scalar thresholds, not the full page-62
-analytic closure or Theorem 1.
+family.  At that scalar checkpoint, no bounded-width selected-time Main
+endpoint yet consumed the allocation.  The scalar statements themselves are
+not the full page-62 analytic closure or Theorem 1.
 
 The common source is frozen at 152 lines and 7398 bytes with SHA-256
 `e5830220a4bb4f8a3b16dbacc2d40951adc70bb997b03f518975009da6bf74ee`.
 The canonical source is frozen at 150 lines and 6456 bytes with SHA-256
 `f1a1d82bd53740600d2815a4cee45bd51c09f6e5feed0a4094ea094f489f491e`.
+
+### Derived upper-width selected-time Main endpoints
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6(1), equation (1.30), page-34 equation (3.19), printed page 62, and Proposition 6.1 | `Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_boundedWidth_of_remainderL1` | A derived, not paper-native, upper-width endpoint.  Fixed `tauMax`, the other scalar data, four rates, and seven gaps precede `epsilon_0`; the context, exact real-cast actual-width comparison, and every analytic input follow it.  The terminal Step-3 input is exactly `Proposition61L1RemainderBoundAt`, and the conclusion is the unchanged generated selected-time paper-power bound. |
+| Page-62 intermediate rate and equation (1.34) | `Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_boundedWidth_paperRates_of_remainderL1` | Uses the proved canonical value `7 * paperThetaZero d / 10 = (theta + theta_L) / 2`, removing four rate and seven gap binders while preserving the same upper-width and threshold order. |
+
+The paper itself chooses `L` after its fixed data and defines
+`tau = t_fin / L`; it does not state a `tauMax`-uniform theorem.  The Lean
+upper-width interface is a derived consequence of the exact equation-(3.19)
+recurrence and its factor `2`; it is not identified with the factor-free
+page-62 shorthand.  Page 62 combines the five scalar contributions, while
+the explicit boundary preserves Proposition 6.1 and equations (6.1)--(6.2)
+without assuming the invalid all-dimensional lattice cover.
+
+In the generic declaration, `d`, `L`, `tauMax`, `beta`, `maxwellianA`,
+`Cstar 14`, the four rates, and seven gaps occur before `epsilon_0`.  The
+context and its actual-width comparison occur afterward, followed by
+`MainEstimates`, the generated-flow representation, literal `1 <= s`, all
+measurability and finiteness inputs, the remainder boundary, mass, and the
+actual Maxwellian bound.  The canonical declaration removes only the explicit
+rate data.  There is no bounded-width cover-taking wrapper, and every old
+fixed-width public signature is unchanged.
+
+The exact Step-5 normalization remains `ENNReal.ofReal maxwellianA`.  Thus a
+paper-facing caller still supplies `0 <= A` and proves the actual Maxwellian
+bound.  Neither endpoint chooses `L`, `tauMax`, or the actual width; proves
+`tauMax < 1` or the later comparison; constructs a context, analytic premise,
+flow, mass identity, Maxwellian estimate, or remainder boundary; proves
+`tau = t_fin / L`; covers `t = 0`; packages an arbitrary-time family; or
+establishes Theorem 1's allowed dependencies.
+
+The generic source is frozen at 311 lines and 16666 bytes with SHA-256
+`65fb4f2342921d8df92d5d90d3987da84a5936656b2147caec6133b4b2d7b323`.
+The canonical source is frozen at 274 lines and 14571 bytes with SHA-256
+`a885e6532283ac82b1c5d80273c0978fd565727c2377404a682a26b3f9164899`.

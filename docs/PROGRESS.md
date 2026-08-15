@@ -11297,8 +11297,9 @@ caller still needs `1 <= s`.  They also retain the exact
 The theorems do not choose `L` or `tauMax`, prove `tauMax < 1`, construct a
 later actual width or its comparison with `tauMax`, construct a context, prove
 `tau = t_fin / L`, handle `t = 0`, or build one context family and threshold
-uniform in time.  They close the bounded-width scalar allocation only, not
-the analytic premises or Theorem 1.
+uniform in time.  At that scalar checkpoint, no selected-time Main endpoint
+yet consumed the bounded-width allocation.  The scalar theorems themselves
+still construct neither the analytic premises nor Theorem 1.
 
 The reviewed common source
 `Boltzmann/Estimates/PageSixtyTwoCommonRateThreshold.lean` has SHA-256
@@ -11307,3 +11308,52 @@ The reviewed common source
 `Boltzmann/Estimates/PageSixtyTwoPaperRateThreshold.lean` has SHA-256
 `f1a1d82bd53740600d2815a4cee45bd51c09f6e5feed0a4094ea094f489f491e`,
 150 lines, and 6456 bytes.
+
+## The bounded-width allocation now reaches the selected-time Main error
+
+Two derived upper-width endpoints now compose the bounded-width scalar
+allocation with the exact remainder-taking selected-time Main bridge.  This
+is not a paper-native `tauMax` statement.  Definition 1.6(1) and equation
+(1.30) instead choose `L` from the fixed paper data and define the exact width
+`tau = t_fin / L`.  The derived uniformity comes from the exact page-34
+equation-(3.19) iteration, including its factor `2`, rather than from the
+factor-free page-62 shorthand.  Printed page 62 supplies the five-term
+assembly, Proposition 6.1 and equations (6.1)--(6.2) supply the exact
+remainder boundary, and equation (1.34) supplies the canonical paper rate.
+
+`exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_boundedWidth_of_remainderL1`
+fixes `d`, `L`, `tauMax`, `beta`, `maxwellianA`, `Cstar 14`, four rates, and
+seven strict rate gaps before choosing `epsilon_0`.  The context, its layer
+count, the exact real-cast comparison of its actual width with `tauMax`, its
+fixed-parameter equalities, and its epsilon comparison follow the threshold.
+All analytic and representation premises follow the context, including
+`MainEstimates`, the generated-flow match, `1 <= s`, measurability, the exact
+final-layer `Proposition61L1RemainderBoundAt`, mass, and the actual Maxwellian
+bound.  Its conclusion is the generated evolution at the selected final time
+with the unchanged `epsilon^(paperTheta d)` power.
+
+`exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_boundedWidth_paperRates_of_remainderL1`
+has the same threshold-before-context order, but the canonical scalar theorem
+sets all four rates to `7 * paperThetaZero d / 10`, equivalently the
+page-62 intermediate rate `(theta + theta_L) / 2` after equation (1.34), and
+removes the seven gap premises.  Unlike the auxiliary scalar allocation,
+which permits `s = 0`, both Main endpoints retain the paper range `1 <= s`.
+
+The remainder boundary is an explicit later premise and is not constructed.
+No bounded-width lattice-cover wrapper is added; only the pre-existing
+fixed-width cover interfaces remain, with byte-for-byte identical signatures.
+The exact `ENNReal.ofReal maxwellianA` normalization remains visible, so a
+paper caller still owes `0 <= A` and the actual Maxwellian estimate.  These
+theorems choose neither `L`, `tauMax`, nor an actual width, prove neither
+`tauMax < 1` nor the later width comparison, and construct no context,
+analytic input, flow, boundary, or Maxwellian bound.  They do not prove
+`tau = t_fin / L`, treat `t = 0`, provide an arbitrary-time context family, or
+establish Theorem 1's allowed threshold dependencies.
+
+The reviewed generic-rate source
+`Boltzmann/Main/FinalLayerRateThresholdBridge.lean` has SHA-256
+`65fb4f2342921d8df92d5d90d3987da84a5936656b2147caec6133b4b2d7b323`,
+311 lines, and 16666 bytes.  The reviewed canonical-rate source
+`Boltzmann/Main/FinalLayerPaperRateThresholdBridge.lean` has SHA-256
+`a885e6532283ac82b1c5d80273c0978fd565727c2377404a682a26b3f9164899`,
+274 lines, and 14571 bytes.
