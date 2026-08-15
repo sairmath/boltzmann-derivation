@@ -11170,3 +11170,45 @@ The reviewed source
 `Boltzmann/Estimates/FinalTimeRepresentationBridge.lean` has SHA-256
 `0aa9ff97c229ee284890206eb422f1a2fb96a224b9130ed297ddeb24deca4687`,
 57 lines, and 2183 bytes.
+
+## The selected-final-time rate chain now accepts the exact remainder boundary
+
+`finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1`
+composes the page-62 named five-term budget with its supplied scalar
+power-closure and the exact equation-(1.18) correlation-error estimate.  Its
+only change from the previous rate endpoint is that the terminal Step-3 input
+is the explicit all-dimensional predicate
+`Proposition61L1RemainderBoundAt ctx ctx.layerCount`, rather than
+`LatticeBallsCover d`.
+
+The same boundary now reaches the concrete generated evolution at the
+selected final time.  The generic theorem
+`concreteMainStatementModel_correlationError_selectedFinalTime_le_rpow_of_explicitBudgetClosure_of_remainderL1`
+concludes the requested `Real.rpow epsilon rho` bound, and
+`concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_of_rateAllocation_of_remainderL1`
+specializes it through a supplied `FinalLayerPaperRateAllocation` to the exact
+paper exponent `paperTheta d`.  Neither theorem changes the evolution, time,
+particle range, normalization, or other analytic premises.
+
+The three old cover-taking declaration signatures are byte-for-byte identical
+to the preceding checkpoint.  Each is now a thin wrapper: it combines the
+old cover with the final-layer Proposition-6.1 field of `MainEstimates`, builds
+the exact remainder boundary, and invokes the corresponding new core.  The
+boundary itself remains an explicit analytic obligation and is not proved
+unconditionally for `5 <= d`.  The independent Step-5 excluded-overlap
+estimate is unchanged.
+
+The existing fixed-scale threshold endpoints in
+`FinalLayerRateThresholdBridge` and `FinalLayerPaperRateThresholdBridge` have
+not been generalized in this checkpoint.  They still call the old wrappers
+and therefore still expose `LatticeBallsCover d`.  No context, analytic
+premise, scale choice, `tau = t_fin / L` proof, zero-time case, or uniform-time
+family is constructed, so no all-dimensional Theorem-1 conclusion follows.
+
+The reviewed `Boltzmann/Estimates/PageSixtyTwoFinalRateClosure.lean` has
+SHA-256
+`495689be1ad28fdb9b22824ea64057496ded55265171d83a71c8502b1cab079a`,
+137 lines, and 6584 bytes.  The reviewed
+`Boltzmann/Main/FinalLayerRateBridge.lean` has SHA-256
+`07b7c83e2ccc76a6d5b0aa0d0347647588b3bbc9da9bf76bc21910c36215ccc4`,
+259 lines, and 13245 bytes.
