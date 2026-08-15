@@ -459,15 +459,16 @@ the positive-time family, analytic inputs, admissible `s`, and real
 generated original evolution.  This is a conditional real-interval closure
 for `0 < T`.
 
-No declaration proves the zero boundary from normalization, `B0`, or the
-initial cumulant estimates, or transports sectorwise almost-everywhere
-equality through the correlation tail and infinite series.  They construct
+At that checkpoint no declaration proved the zero boundary from
+normalization, `B0`, or the initial cumulant estimates, or transported
+sectorwise almost-everywhere equality through the correlation tail and
+infinite series.  They construct
 no paper solution, family, analytic input, remainder or Maxwellian estimate,
 parameter choice, or allowed dependency for `L` and `Cstar 14`.  They do not
 handle `T = 0` or arbitrary external inputs of `MainStatementModel`.
 Therefore T-1 remains unfrozen.
 
-The zero-time source is frozen at 74 lines and 3396 bytes with SHA-256
+At that checkpoint the zero-time source was frozen at 74 lines and 3396 bytes with SHA-256
 `041d5f27a8c0328544ef7b6dfa227b1ccc9724a20f4f1d47a7e31af6e6ca80dc`.
 The closed-time source is frozen at 88 lines and 4169 bytes with SHA-256
 `b689455db99747b23ed4f4b9127a9df003f882c73d7ff8f48e30cf9bccf1cf5b`.
@@ -534,8 +535,9 @@ this freeze:
    diagonals.  An ordered/unordered conversion and a diagonal-loop convention
    must therefore be stated explicitly.
 
-No Proposition-5.18 forest expansion, cumulant estimate, tail transport, or
-zero-time rate is frozen.  `ZeroTimeCorrelationBound` remains an explicit
+At that safe-representation checkpoint no Proposition-5.18 forest expansion,
+cumulant estimate, tail transport, or zero-time rate was frozen.
+`ZeroTimeCorrelationBound` remains an explicit
 analytic premise, and the conditional closed-time result does not prove it.
 T-1 remains unfrozen.  The statistical source is frozen at 79 lines and 3318
 bytes with SHA-256
@@ -585,9 +587,9 @@ The status of the previous seven-item audit is now exact:
    unchanged.
 7. The ordered/unordered/diagonal link-carrier ambiguity is unchanged.
 
-No forest carrier or majorant, cumulant estimate, Proposition 5.18,
-zero-time rate, or transport through the infinite correlation series is
-proved at this checkpoint.  `ZeroTimeCorrelationBound` remains an explicit
+At that contact-boundary checkpoint no forest carrier or majorant, cumulant
+estimate, Proposition 5.18, zero-time rate, or transport through the infinite
+correlation series was proved.  `ZeroTimeCorrelationBound` remains an explicit
 premise, and T-1 remains unfrozen.  Although the null-set theorem also holds
 formally at `d = 0`, the paper assumes `d >= 2`; no dimension-zero paper
 geometry is claimed.
@@ -596,6 +598,53 @@ The statistical source is frozen at 286 lines and 11042 bytes with SHA-256
 `e4837e11c04cdf28b40c53acfdbd757aed1d76f7c7d6e91bd5884237775a45f6`.
 The molecular source is frozen at 97 lines and 4276 bytes with SHA-256
 `bed13fc2aa9a00fb94afa7bc18611c07961966933a1c8af9ce0ae31477dc6c34`.
+
+## Literal zero-time initial-series representation freeze
+
+The following two declarations are frozen:
+
+- `Boltzmann.Statistical.rescaledCorrelation_originalGrandCanonicalEvolution_zero_ae_eq_initialSeries`;
+- `Boltzmann.Statistical.correlationErrorL1_originalGrandCanonicalEvolution_zero_eq_initialSeries`.
+
+Their source map is Definition 1.3 and equations (1.7)--(1.8) for the exact
+initial grand-canonical sector densities, equation (1.11) for the rescaled
+factorial correlation series, and equation (1.18) for its `L1` error.  The
+fixed data are dimension, positive epsilon, the generated original-flow
+regularity, `2 <= d`, the initial probability density, and particle number;
+the second declaration additionally takes the comparison density.
+
+The first theorem transports the generated evolution's sectorwise
+almost-everywhere identity at time zero through each head--tail integral and
+then the complete factorial `tsum`.  Its conclusion is AE equality with the
+literal unsimplified expression retaining `correlationRescaling`,
+`inverseFactorial`, `initialSectorDensity`, and `appendConfiguration`.  It is
+not a pointwise equality.
+
+The second theorem uses that AE representation to give exact ENNReal equality
+of the equation-(1.18) error with the integral of `absoluteDifference`
+against the same literal initial series.  No finiteness assertion is part of
+the statement: both sides may be infinite, so the equality may be
+`infinity = infinity`, with the existing `absoluteDifference` convention at
+infinite values unchanged.  No analytic `Summable` premise or conclusion is
+introduced.
+
+This closes the zero-time tail/infinite-series representation seam only.  It
+proves no estimate of the displayed series, decay rate, `B0` consequence,
+forest or cumulant result, Proposition 5.18, or `ZeroTimeCorrelationBound`.
+It concerns only the generated original evolution, not arbitrary external
+evolutions.  The contact relation remains pointwise multivalued, the other
+recorded source obstacles are unchanged, and T-1 remains unfrozen.
+
+The statistical source is frozen at 166 lines and 7392 bytes with SHA-256
+`fb551c5c27496ee1793d352bf7e26a063fc0b26be031eb62f14e0428cffb6abc`.
+The module documentation of `ZeroTimeCorrelationBoundary.lean` now records
+the proved representation bridge; its definitions, theorem, proof, and two
+imports are byte-for-byte unchanged.  The doc-only current source is 76 lines
+and 3478 bytes with SHA-256
+`69c291ee468d3aac9c80e86dc622faab8bf9700a981e0b5c9b9e773ebb38dd45`.
+Its 74-line, 3396-byte SHA-256
+`041d5f27a8c0328544ef7b6dfa227b1ccc9724a20f4f1d47a7e31af6e6ca80dc`
+is retained above as the historical zero-boundary checkpoint.
 
 ## Freeze protocol
 

@@ -11428,10 +11428,10 @@ premise and proves none of that analysis.
 `concreteMainStatementModel_correlationError_zero_le_paperTheta_of_boundary`
 uses `PaperBoltzmannSolution.initial_eq` to rewrite the same supplied full
 solution at zero to `f0`, then converts the ENNReal boundary to the concrete
-real Main error.  It does not transport the available sectorwise
-almost-everywhere initial identity through the correlation tail and infinite
-series; that bridge remains open together with the `B0`-dependent cumulant
-estimate.
+real Main error.  At that checkpoint it did not transport the available
+sectorwise almost-everywhere initial identity through the correlation tail
+and infinite series; the representation bridge and the `B0`-dependent
+cumulant estimate were both still open.
 
 `exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary`
 reuses the one positive-time threshold.  The exact order is `epsilon0`, the
@@ -11449,7 +11449,7 @@ dependency for `L` or `Cstar 14`.  It does not prove a statement for an
 arbitrary `MainStatementModel` external input.  Thus the real interval is now
 packaged conditionally, but T-1 remains unfrozen.
 
-The reviewed zero-time source
+At that checkpoint the reviewed zero-time source
 `Boltzmann/Main/ZeroTimeCorrelationBoundary.lean` has SHA-256
 `041d5f27a8c0328544ef7b6dfa227b1ccc9724a20f4f1d47a7e31af6e6ca80dc`,
 74 lines, and 3396 bytes.  The reviewed closed-time source
@@ -11483,8 +11483,8 @@ isolated vertices; and ambiguity between ordered, unordered, and diagonal
 link carriers.  None was silently repaired there.  The precise audit is recorded in
 `STATEMENT_FREEZE.md`.
 
-Consequently no forest expansion, initial cumulant estimate, correlation
-series transport, or zero-time rate has been proved.  The explicit
+At that safe-representation checkpoint no forest expansion, initial cumulant
+estimate, correlation-series transport, or zero-time rate had been proved.  The explicit
 `ZeroTimeCorrelationBound` remains an open analytic premise, and T-1 remains
 unfrozen.
 
@@ -11522,9 +11522,10 @@ The position interpretation used by this theorem does not resolve the
 paper's `x` versus `z` notation, so obstacle 2 remains.  Obstacles 3--7 also
 remain unchanged: external-coordinate dependence in (5.79), the exponent
 and hidden-smallness problem after (5.81), the empty-`H1` tail failure, the
-singleton/no-isolated-forest conflict, and the link-carrier ambiguity.  No
-forest or cumulant estimate, Proposition 5.18, zero-time rate, or transport
-through the infinite correlation series is proved at this checkpoint.
+singleton/no-isolated-forest conflict, and the link-carrier ambiguity.  At
+that contact-boundary checkpoint no forest or cumulant estimate,
+Proposition 5.18, zero-time rate, or transport through the infinite
+correlation series had been proved.
 
 Although the zero-measure lemma itself also covers formal dimension zero,
 the paper works in `d >= 2`; no physical or paper-facing dimension-zero
@@ -11537,3 +11538,41 @@ The reviewed source `Boltzmann/Statistical/ContactBoundary.lean` has SHA-256
 `Boltzmann/Molecule/InitialLinkBoundaryConvention.lean` has SHA-256
 `bed13fc2aa9a00fb94afa7bc18611c07961966933a1c8af9ce0ae31477dc6c34`,
 97 lines, and 4276 bytes.
+
+## The generated zero-time correlation now has its literal initial series
+
+`rescaledCorrelation_originalGrandCanonicalEvolution_zero_ae_eq_initialSeries`
+closes the representation seam left open above.  For the generated original
+hard-sphere evolution, it transports the sectorwise almost-everywhere initial
+identity through every head--tail integral and the complete factorial series.
+The conclusion is almost-everywhere equality with the unsimplified
+equation-(1.11) expression built from the exact equation-(1.7) initial sector
+density, `inverseFactorial`, `correlationRescaling`, and
+`appendConfiguration`.
+
+`correlationErrorL1_originalGrandCanonicalEvolution_zero_eq_initialSeries`
+then rewrites the equation-(1.18) zero-time error as the exact ENNReal
+integral of `absoluteDifference` against that same literal series and an
+arbitrary comparison density.  This second statement is equality of extended
+nonnegative reals, so it may state `infinity = infinity` and preserves the
+existing `absoluteDifference` convention at infinite values.
+
+The source map is Definition 1.3 and equations (1.7)--(1.8), equation (1.11),
+and equation (1.18).  No simplification of the initial series, finite-value or
+summability assertion, upper bound, decay rate, `B0` estimate, cumulant or
+forest result, Proposition 5.18, or `ZeroTimeCorrelationBound` is obtained.
+The result concerns only the displayed generated evolution, not arbitrary
+external evolutions.  The contact relation remains pointwise multivalued and
+the other recorded Proposition-5.18 obstacles are unchanged.  T-1 remains
+unfrozen.
+
+The reviewed source
+`Boltzmann/Statistical/ZeroTimeCorrelationRepresentation.lean` has SHA-256
+`fb551c5c27496ee1793d352bf7e26a063fc0b26be031eb62f14e0428cffb6abc`,
+166 lines, and 7392 bytes.  The module documentation of
+`Boltzmann/Main/ZeroTimeCorrelationBoundary.lean` now records this proved
+representation seam while leaving its declarations and proofs unchanged; its
+current SHA-256 is
+`69c291ee468d3aac9c80e86dc622faab8bf9700a981e0b5c9b9e773ebb38dd45`,
+with 76 lines and 3478 bytes.  Its preceding `041d5f27...` hash remains the
+historical zero-boundary checkpoint above.

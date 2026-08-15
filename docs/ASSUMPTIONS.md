@@ -3490,12 +3490,12 @@ grand-canonical evolution.  The accompanying bridge consumes a
 zero.
 
 No theorem derives the boundary from Definition 1.3, equations
-(1.7)--(1.8), normalization, or the `B0` initial assumption.  The missing
-route includes the Proposition-5.18 initial cumulant estimates, especially
-equations (5.70)--(5.82), and transport of the available sectorwise
-almost-everywhere zero-time identity through the tail integral and infinite
-correlation series.  Neither step is assumed silently, and no trust-ledger
-row is added.
+(1.7)--(1.8), normalization, or the `B0` initial assumption.  At that
+checkpoint the missing route included both the Proposition-5.18 initial
+cumulant estimates, especially equations (5.70)--(5.82), and transport of the
+available sectorwise almost-everywhere zero-time identity through the tail
+integral and infinite correlation series.  Neither step was assumed silently,
+and no trust-ledger row was added.
 
 The closed-time theorem reuses the positive-time scalar threshold.  Its exact
 dependency order is `epsilon0`, the common gradient predicate, `f0`, full
@@ -3512,7 +3512,7 @@ choice, or allowed dependency for `L` and `Cstar 14`.  It does not bridge the
 arbitrary external input of `MainStatementModel`.  Consequently T-1 and all
 PLAN theorem statements remain unfrozen.
 
-The zero-time source has SHA-256
+At that checkpoint the zero-time source had SHA-256
 `041d5f27a8c0328544ef7b6dfa227b1ccc9724a20f4f1d47a7e31af6e6ca80dc`
 and is 74 lines and 3396 bytes.  The closed-time source has SHA-256
 `b689455db99747b23ed4f4b9127a9df003f882c73d7ff8f48e30cf9bccf1cf5b`
@@ -3536,8 +3536,8 @@ singleton/no-isolated-forest conflict, and the ordered/unordered/diagonal
 link-carrier ambiguity.  The formalization neither assumes resolutions nor
 silently repairs the printed statements.
 
-Thus these bridges prove no forest majorant, cumulant bound, almost-everywhere
-series transport, or zero-time rate.  `ZeroTimeCorrelationBound` remains an
+Thus those safe-representation bridges themselves proved no forest majorant,
+cumulant bound, almost-everywhere series transport, or zero-time rate.  `ZeroTimeCorrelationBound` remains an
 explicit unproved premise of the conditional closed-time interface, and T-1
 remains unfrozen.  The sources have SHA-256
 `9873bc745c7ee95b3548575cdcfbc4e5352c2af5c187ba652fcf222427696934`
@@ -3564,9 +3564,10 @@ needs an explicit representative or convention.
 The proof interprets separation through particle positions and therefore
 does not resolve the paper's `x`/`z` ambiguity.  The external-variable,
 exponent/smallness, empty-tail, singleton-forest, and carrier issues remain
-ordinary open proof or source-formulation obligations.  No forest majorant,
-cumulant estimate, Proposition 5.18, zero-time rate, or infinite-series
-transport is accepted.  `ZeroTimeCorrelationBound` remains explicit, and
+ordinary open proof or source-formulation obligations.  The contact-boundary
+checkpoint accepted and proved no forest majorant, cumulant estimate,
+Proposition 5.18, zero-time rate, or infinite-series transport.
+`ZeroTimeCorrelationBound` remains explicit, and
 T-1 remains unfrozen.
 
 The theorem is formally valid also for `d = 0`, but the paper assumes
@@ -3576,3 +3577,32 @@ sources have SHA-256
 (286 lines, 11042 bytes) and
 `bed13fc2aa9a00fb94afa7bc18611c07961966933a1c8af9ce0ae31477dc6c34`
 (97 lines, 4276 bytes).
+
+## Zero-time initial-series transport is proved, not assumed
+
+The two declarations in `ZeroTimeCorrelationRepresentation` are ordinary
+proved representation theorems and add no trust-ledger entry.  They transport
+the generated evolution's sectorwise AE initial identity through the exact
+head--tail integrals and equation-(1.11) factorial series, then through the
+equation-(1.18) ENNReal error integral.  Their source map is Definition 1.3,
+equations (1.7)--(1.8), (1.11), and (1.18).
+
+No hidden finiteness or summability assumption is introduced.  The series is
+the unsimplified ENNReal `tsum`; the final equality permits
+`infinity = infinity` and retains the existing `absoluteDifference`
+convention at infinite values.  The comparison density is explicit, and the
+evolution is the generated original one rather than arbitrary external data.
+
+The remaining zero-time obligation is analytic: bound that literal initial
+series by the paper power.  No `B0` estimate, forest or cumulant result,
+Proposition 5.18, rate, or `ZeroTimeCorrelationBound` follows from the
+representation.  The contact relation remains pointwise multivalued, all
+other recorded source obstacles remain, and T-1 is unfrozen.
+
+The statistical source has SHA-256
+`fb551c5c27496ee1793d352bf7e26a063fc0b26be031eb62f14e0428cffb6abc`
+and is 166 lines and 7392 bytes.  The doc-only current version of
+`ZeroTimeCorrelationBoundary.lean` has SHA-256
+`69c291ee468d3aac9c80e86dc622faab8bf9700a981e0b5c9b9e773ebb38dd45`
+and is 76 lines and 3478 bytes; its theorem declarations, proofs, and imports
+are unchanged from the historical `041d5f27...` checkpoint.

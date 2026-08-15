@@ -2559,17 +2559,18 @@ smallness proof, the zero-time boundary, positive-time family, analytic
 inputs, admissible `s`, and real `t in [0,T]`.  In particular, the zero-time
 boundary is independent of the later positive-time package.
 
-The boundary itself is not proved.  The open initial analysis includes the
-`B0`-dependent cumulant estimate represented by Proposition 5.18 and
-equations (5.70)--(5.82), plus transport of a sectorwise almost-everywhere
-identity through the tail integral and infinite correlation sum.  The two
+The boundary itself is not proved.  At that checkpoint the open initial
+analysis included both the `B0`-dependent cumulant estimate represented by
+Proposition 5.18 and equations (5.70)--(5.82), and transport of a sectorwise
+almost-everywhere identity through the tail integral and infinite correlation
+sum.  The two
 new modules construct no paper solution, family, analytic premise, remainder
 or Maxwellian estimate, scale or constant, or allowed dependency.  They
 require `0 < T`, do not handle `T = 0`, and concern one generated evolution
 rather than the arbitrary `ExternalInput` of `MainStatementModel`.
 Therefore this conditional closure does not freeze T-1.
 
-The zero-time source is frozen at 74 lines and 3396 bytes with SHA-256
+At that checkpoint the zero-time source was frozen at 74 lines and 3396 bytes with SHA-256
 `041d5f27a8c0328544ef7b6dfa227b1ccc9724a20f4f1d47a7e31af6e6ca80dc`.
 The closed-time source is frozen at 88 lines and 4169 bytes with SHA-256
 `b689455db99747b23ed4f4b9127a9df003f882c73d7ff8f48e30cf9bccf1cf5b`.
@@ -2617,8 +2618,8 @@ explicit representative.  The position-based bridge also does not decide
 whether the paper's `z` in (5.73) means the position `x`, so obstacle 2 and
 obstacles 3--7 remain unchanged.
 
-No Proposition-5.18 forest expansion, cumulant bound, zero-time rate, or
-infinite-series transport is obtained.  The null-set result happens to hold
+The contact-boundary checkpoint itself obtained no Proposition-5.18 forest
+expansion, cumulant bound, zero-time rate, or infinite-series transport.  The null-set result happens to hold
 in formal dimension zero, but the paper regime is `d >= 2`, so this is not a
 new paper-facing dimension-zero claim.  The explicit zero boundary and T-1
 remain open.
@@ -2627,3 +2628,32 @@ The statistical source is frozen at 286 lines and 11042 bytes with SHA-256
 `e4837e11c04cdf28b40c53acfdbd757aed1d76f7c7d6e91bd5884237775a45f6`.
 The molecular source is frozen at 97 lines and 4276 bytes with SHA-256
 `bed13fc2aa9a00fb94afa7bc18611c07961966933a1c8af9ce0ae31477dc6c34`.
+
+### Literal zero-time initial-series representation
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.3, equations (1.7)--(1.8), and equation (1.11) | `Boltzmann.Statistical.rescaledCorrelation_originalGrandCanonicalEvolution_zero_ae_eq_initialSeries` | For the generated original evolution at zero, transports sectorwise AE initial equality through the exact head--tail integrals and factorial `tsum`, obtaining AE equality with the literal unsimplified initial-sector series. |
+| Equation (1.18) | `Boltzmann.Statistical.correlationErrorL1_originalGrandCanonicalEvolution_zero_eq_initialSeries` | Rewrites the zero-time ENNReal error exactly as the integral of `absoluteDifference` between that literal series and the supplied comparison product. |
+
+The first theorem is almost-everywhere rather than pointwise.  The second is
+an equality in ENNReal, may identify two infinite values, and preserves the
+existing `absoluteDifference` convention at infinity.  Neither theorem
+asserts finite values or analytic summability; the ENNReal `tsum`, exact
+`inverseFactorial`, correlation rescaling, and initial-sector normalization
+remain unsimplified.
+
+This closes the generated zero-time tail/infinite-series representation seam
+only.  It supplies no initial-series estimate, rate, `B0` consequence,
+forest or cumulant theorem, Proposition 5.18, or `ZeroTimeCorrelationBound`.
+It does not concern arbitrary external evolutions, repair the contact
+relation pointwise, or resolve the remaining source obstacles.  T-1 remains
+unfrozen.
+
+The statistical source is frozen at 166 lines and 7392 bytes with SHA-256
+`fb551c5c27496ee1793d352bf7e26a063fc0b26be031eb62f14e0428cffb6abc`.
+The zero-boundary module has only a documentation update; its declarations,
+proofs, and imports are unchanged.  Its current 76-line, 3478-byte SHA-256 is
+`69c291ee468d3aac9c80e86dc622faab8bf9700a981e0b5c9b9e773ebb38dd45`;
+the earlier `041d5f27...` hash remains the historical checkpoint recorded
+above.

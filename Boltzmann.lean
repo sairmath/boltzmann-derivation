@@ -675,3 +675,4 @@ import Boltzmann.Statistical.GrandCanonical
 import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
 import Boltzmann.Statistical.HardSphereEvolution
 import Boltzmann.Statistical.SymmetricDensity
+import Boltzmann.Statistical.ZeroTimeCorrelationRepresentation
