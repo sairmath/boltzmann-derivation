@@ -2282,3 +2282,29 @@ rate arguments and seven gaps, so a rate-free selected-final-time Main wrapper
 remains a separate theorem-facing step.  The reviewed module has SHA-256
 `d3e08ce163a1a49cf8fe15e269accb341eeddafd31e4d05273dbd08861faf965`,
 122 lines, and 5073 bytes.
+
+### Canonical page-62 rate to the selected-final-time Main bound
+
+`Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales_paperRates`
+composes the preceding canonical scalar-rate endpoint with the exact
+selected-final-time Main bridge.  The resulting signature deletes all four
+rate arguments and seven rate-gap premises.  Its fixed scales, constants, and
+amplitude precede `epsilon_0`; every compatible context and every analytic or
+representation premise follows the threshold and therefore cannot influence
+its choice.
+
+The conclusion is the concrete generated grand-canonical evolution at the
+selected final time, bounded by exactly
+`Real.rpow epsilon (paperTheta d)`.  `LatticeBallsCover d` remains explicit as
+the substantive Step-3 spatial-cover premise.  The bridge does not construct
+that cover, a context, `MainEstimates`, a flow match, measurability, finiteness,
+mass, or the Maxwellian estimate, and it does not manufacture `0 <= A`; a
+paper caller still owes the actual bound represented by
+`ENNReal.ofReal maxwellianA`.
+
+Rate selection is the only boundary closed here.  The theorem does not choose
+the fixed scales or constants, prove `tau = t_fin / L`, cover `t = 0`, build a
+uniform-time context family, or establish Theorem 1's allowed threshold
+dependencies.  The reviewed module has SHA-256
+`6fd140033baa06896f536aad273268cb18f97985811e37861302e02caf797f17`,
+110 lines, and 5556 bytes.

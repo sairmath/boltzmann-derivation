@@ -1,0 +1,110 @@
+import Boltzmann.Estimates.PageSixtyTwoPaperRateThreshold
+import Boltzmann.Main.FinalLayerRateBridge
+
+/-!
+# A rate-free fixed-scale threshold for the selected-final-time Main error
+
+The exact page-62 intermediate exponent supplies all four scalar allocation
+rates and their seven strict gaps before the selected-final-time Main bridge is
+applied.  Thus this wrapper is rate-free only in the precise sense that those
+rate and gap binders disappear.  Its fixed scales and constants still precede
+the threshold, while every compatible context and every analytic or
+representation premise remain quantified afterward.  In particular,
+`epsilon_0` cannot depend on those later contexts or proof objects.
+
+This module does not choose the fixed scales or constants, construct a
+`MainEstimateContext`, `MainEstimates`, an original-flow match, measurability,
+finiteness, mass, `LatticeBallsCover`, or a Maxwellian estimate.  No sign
+condition on `maxwellianA` is manufactured: a paper-facing caller still owes
+`0 <= A` and the proof that `A` is the actual Maxwellian bound.  The theorem
+also does not prove `tau = t_fin / L`, cover `t = 0`, construct a uniform-time
+context family, or establish that the fixed inputs have only Theorem 1's
+allowed threshold dependencies.  Its conclusion concerns only the generated
+evolution at the selected final time of each supplied compatible context.
+-/
+
+namespace Boltzmann.Main
+
+open MeasureTheory Boltzmann.Kinetic Boltzmann.Molecule
+open scoped ENNReal NNReal
+
+noncomputable section
+
+/-- The canonical page-62 rate removes all arbitrary rate and gap binders from
+the exact fixed-scale selected-final-time Main threshold.  The threshold still
+precedes the compatible context and every analytic and representation
+premise. -/
+theorem exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales_paperRates
+    (d L : ℕ) (tau : PositiveLayerWidth)
+    (beta maxwellianA Cstar14 : ℝ)
+    (hd : 2 ≤ d) (hL : 1 ≤ L)
+    (htau_one : (((tau.1 : NNReal) : ℝ)) < 1)
+    (hbeta : 0 < beta) (hCstar14 : 0 < Cstar14) :
+    ∃ ε₀ : ℝ, 0 < ε₀ ∧
+      ∀ ctx : Boltzmann.Estimates.MainEstimateContext d,
+        ctx.layerCount = L →
+        ctx.parameters.tau = tau →
+        ctx.beta = beta →
+        ctx.Cstar 14 = Cstar14 →
+        ctx.parameters.epsilon ≤ ε₀ →
+        ∀ (gradientBound : ℝ → ℝ → NonnegativePhaseDensity d → Prop),
+          Boltzmann.Estimates.MainEstimates ctx →
+          ∀ (initial : Proposition325InitialLaw d ctx.parameters)
+            (originalFlow : Proposition325OriginalFlowRealization d),
+            ctx.data.MatchesOriginalFlow initial originalFlow →
+            ∀ s : ℕ, 1 ≤ s →
+              (s : ℝ) ≤ |Real.log ctx.parameters.epsilon| →
+              (∀ ell : ℕ,
+                AEMeasurable
+                  (fun z : PaperConfiguration d s ↦
+                    ENNReal.ofReal
+                      |ctx.data.errorOne s
+                        (ctx.parameters.layerTime ell) z|) volume) →
+              AEMeasurable
+                (ctx.data.truncatedCorrelation s ctx.parameters.finalTime)
+                volume →
+              Measurable
+                (ctx.data.fA
+                  (ctx.parameters.layerTime ctx.layerCount)) →
+              (∀ H : PaperLabelSubset s, H.1.Nonempty →
+                Measurable
+                  (ctx.data.cumulant H.1
+                    (ctx.parameters.layerTime ctx.layerCount))) →
+              Boltzmann.Estimates.LatticeBallsCover d →
+              Measurable (ctx.solution (ctx.time ctx.layerCount)) →
+              (∀ z : Boltzmann.PhasePoint d,
+                ctx.solution (ctx.time ctx.layerCount) z ≠ ⊤) →
+              (∫⁻ z : Boltzmann.PhasePoint d,
+                ctx.solution (ctx.time ctx.layerCount) z ∂volume) = 1 →
+              essSup (fun z : Boltzmann.PhasePoint d ↦
+                maxwellianWeight (2 * ctx.beta) z *
+                  ctx.solution (ctx.time ctx.layerCount) z) volume ≤
+                ENNReal.ofReal maxwellianA →
+              (concreteMainStatementModel gradientBound).correlationError
+                  (Boltzmann.Statistical.originalGrandCanonicalEvolution
+                    originalFlow.regularity
+                    originalFlow.dimension_at_least_two
+                    ctx.parameters.epsilon_positive
+                    initial.oneParticleDensity)
+                  ctx.parameters.epsilon s (ctx.time ctx.layerCount)
+                  (fun z ↦ initial.oneParticleDensity z) ctx.solution ≤
+                Real.rpow ctx.parameters.epsilon (paperTheta d) := by
+  obtain ⟨ε₀, hε₀, hallocation⟩ :=
+    Boltzmann.Estimates.exists_pos_finalLayerPaperRateAllocation_fixedScales_paperRates
+      d L tau beta maxwellianA Cstar14 hd hL htau_one hbeta hCstar14
+  refine ⟨ε₀, hε₀, ?_⟩
+  intro ctx hctxL hctxTau hctxBeta hctxCstar hctxEpsilon
+    gradientBound estimates initial originalFlow hflow s hs1 hslog
+    hmeasErrorOne hmeasTruncated hmeasFA hmeasCumulant hcov
+    hmeasSolution hfiniteSolution hmassSolution hmaxwellian
+  obtain ⟨allocation⟩ :=
+    hallocation ctx hctxL hctxTau hctxBeta hctxCstar hctxEpsilon s hslog
+  exact
+    concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_of_rateAllocation
+      gradientBound estimates hflow hs1 hslog hmeasErrorOne
+      hmeasTruncated hmeasFA hmeasCumulant hcov hmeasSolution
+      hfiniteSolution hmassSolution hmaxwellian allocation
+
+end
+
+end Boltzmann.Main

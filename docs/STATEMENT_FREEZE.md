@@ -161,6 +161,20 @@ all times, or establishes the allowed threshold dependencies of T-1.  This
 stronger quantifier bridge therefore remains a reviewed, unfrozen conditional
 consequence rather than a freeze of Theorem 1.
 
+`Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales_paperRates`
+now composes the canonical page-62 rate specialization with that Main bridge.
+It removes the four rate binders and seven gap proofs, while keeping
+`epsilon_0` before every compatible context and analytic or representation
+premise.  This includes the still-explicit, substantive Step-3 premise
+`LatticeBallsCover d`; the recorded cover obstruction is not discharged, and
+neither the actual Maxwellian estimate nor the paper condition `0 <= A` is
+supplied.
+
+Fixed-scale selection, context construction, `tau = t_fin / L`, `t = 0`,
+uniform-time packaging, and Theorem 1's allowed threshold dependencies remain
+open.  The rate-free selected-final-time endpoint is therefore a reviewed
+conditional consequence and does not freeze T-1.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
