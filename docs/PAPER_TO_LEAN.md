@@ -2866,9 +2866,11 @@ step, signs, Penrose factor, `L2`, or forest sum.  At that checkpoint this
 factorial-tail module supplied no fixed-cardinality ENNReal sector
 cancellation.  The later scalar result below derives one from the already
 proved `Z` normalization for an explicit sector series but supplies no bridge
-from this real tail to that series.  The
-factorial-tail module provides no singleton/no-isolated-forest repair and no
-absorption of the empty-carrier remainder.  The full equations
+from this real tail to that series.  At that checkpoint there was also no
+exact ENNReal representation of the real tail.  The later ENNReal entry below
+closes only that domain bridge and transports the corrected nonempty bound.
+The factorial-tail module provides no singleton/no-isolated-forest repair and
+no absorption of the empty-carrier remainder.  The full equations
 (5.81)--(5.82), Proposition 5.18, zero-time rate, and merge with the other
 paper smallness thresholds remain open.
 
@@ -2888,10 +2890,31 @@ partition-sector normalization; it proves no new fact about an integral
 beyond that explicit term.  This scalar checkpoint does not identify an
 equation-(5.80) slice with the sector series, build an equation-(5.79)
 integrand, exchange a sum with an integral, establish measurability or (5.81),
-or derive the activity split from the page-55 calculation.  There is no
-Real-to-ENNReal bridge for the independently frozen factorial tail, no `H1`,
-cutoff, or `f_A(0) = f0` bridge, and no forest, cumulant, Proposition-5.18, or
-zero-time conclusion.
+or derive the activity split from the page-55 calculation.  At that checkpoint
+there was no Real-to-ENNReal bridge for the independently frozen factorial
+tail; the later entry below proves exactly that bridge but does not assemble it
+with the fixed-cardinality cancellation.  There is no `H1`, cutoff, or
+`f_A(0) = f0` bridge and no forest, cumulant, Proposition-5.18, or zero-time
+conclusion.
 
 The source is frozen at 103 lines and 4496 bytes with SHA-256
 `4423d89d34ba5244ba97faaa0ce75db8b32f06779f56f3ba073e11e3b48614d4`.
+
+### ENNReal domain bridge for the factorial tail in (5.82)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Printed page 56, the literal factorial-tail index domain in (5.82) | `Boltzmann.Estimates.equation582FactorialTailENNReal` | Defines an `ℝ≥0∞` sum over the same subtype cutoff `3 * upsilon * k <= m`, with summand `inverseFactorial m * ENNReal.ofReal (epsilon^(m/2))`. |
+| The real and nonnegative representations of that literal tail | `Boltzmann.Estimates.equation582FactorialTailENNReal_eq_ofReal` | For `0 <= epsilon`, proves exact equality with `ENNReal.ofReal (equation582FactorialTail d k epsilon)`; no cutoff rounding or inequality replaces the representation. |
+| The corrected nonempty scalar bound occurring in (5.82) | `Boltzmann.Estimates.exists_pos_equation582FactorialTailENNReal_le_of_nonempty` | Fixes `d` before one positive threshold, then uniformly bounds every later positive epsilon below it and every later `k >= 1` by `ENNReal.ofReal (epsilon^(upsilon*k))`. |
+
+This is only a scalar domain bridge.  It neither connects the equation-(5.80)
+cardinality slices to the tail nor identifies an equation-(5.79) integrand.
+It does not combine the fixed-`m` partition cancellation, introduce or
+exchange an integral, prove measurability or (5.81), construct `H1` or its
+cutoff, identify `f_A(0)` with `f0`, or absorb the empty-carrier remainder.
+It supplies no forest, cumulant, Proposition-5.18, zero-time-rate, or common-
+threshold assembly.
+
+The source is frozen at 132 lines and 5891 bytes with SHA-256
+`4a3559b40c0ebea59c2db8a4249c3227a8430e3a469cc5fa92c22cad16c6ba40`.

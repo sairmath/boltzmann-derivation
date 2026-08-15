@@ -25,6 +25,7 @@ import Boltzmann.Estimates.Proposition518Equation580PaperCarrier
 import Boltzmann.Estimates.Proposition518Equation580Pointwise
 import Boltzmann.Estimates.Proposition518Equation580SupportBridge
 import Boltzmann.Estimates.Proposition518Equation582FactorialTail
+import Boltzmann.Estimates.Proposition518Equation582FactorialTailENNReal
 import Boltzmann.Estimates.Proposition518InitialCapLog
 import Boltzmann.Main.ClosedTimeContextFamily
 import Boltzmann.Main.FinalLayerBridge
@@ -4937,3 +4938,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.equation582FactorialTail_zero_le_one_add_two_sqrt
 #print axioms Boltzmann.Estimates.not_equation582FactorialTail_zero_le_epsilon_rpow
 #print axioms Boltzmann.Estimates.exists_pos_equation582FactorialTail_le_epsilon_rpow_of_nonempty
+#print axioms Boltzmann.Estimates.equation582FactorialTailENNReal
+#print axioms Boltzmann.Estimates.equation582FactorialTailENNReal_eq_ofReal
+#print axioms Boltzmann.Estimates.exists_pos_equation582FactorialTailENNReal_le_of_nonempty

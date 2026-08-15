@@ -3912,10 +3912,13 @@ or absorbs the empty-carrier remainder.  At that checkpoint this factorial-
 tail module supplied no fixed-cardinality ENNReal sector cancellation; the
 later scalar theorem below proves that consequence of the already frozen
 partition normalization for an explicit sector series but does not connect
-that series to this real factorial tail.  The wrong comparison printed after
-(5.81), the singleton/no-isolated-forest obstruction, the complete equation
-(5.82), Proposition 5.18, `ZeroTimeCorrelationBound`, and the zero-time rate
-remain proof obligations.
+that series to this real factorial tail.  At that checkpoint no exact
+`ℝ≥0∞` representation of the tail was registered; the later ENNReal bridge
+below now closes only that scalar domain equivalence and the transported
+nonempty bound.  The wrong comparison printed after (5.81), the
+singleton/no-isolated-forest obstruction, the complete equation (5.82),
+Proposition 5.18, `ZeroTimeCorrelationBound`, and the zero-time rate remain
+proof obligations.
 
 The source has SHA-256
 `5b226736a8fb78aba48ccfc734a6c3a4ad288b824d3b149e946dee1d98fc41c6`
@@ -3943,10 +3946,40 @@ measurability assumption.
 This does not identify an equation-(5.80) cardinality slice with the explicit
 sector series, construct a page-(5.79) integrand, exchange any sum and
 integral, prove (5.81), split an activity coming from that page expression, or
-transport the real factorial tail in (5.82) to `ℝ≥0∞`.  It constructs no
-`H1`, cutoff, or `f_A(0) = f0` bridge and proves no forest, cumulant,
-Proposition-5.18, or zero-time result.
+assemble the fixed-cardinality cancellation with the real factorial tail in
+(5.82).  At that checkpoint its exact transport to `ℝ≥0∞` remained open; the
+later ENNReal module below proves the domain bridge but still no assembly.
+The fixed-cardinality module constructs no `H1`, cutoff, or `f_A(0) = f0`
+bridge and proves no forest, cumulant, Proposition-5.18, or zero-time result.
 
 The source has SHA-256
 `4423d89d34ba5244ba97faaa0ce75db8b32f06779f56f3ba073e11e3b48614d4`
 and is 103 lines and 4496 bytes.
+
+## The equation-(5.82) ENNReal tail bridge adds no analytic assumption
+
+The three public declarations in
+`Proposition518Equation582FactorialTailENNReal` are scalar representation
+results.  `equation582FactorialTailENNReal` retains the same literal real
+cutoff `3 * initialLinkUpsilon d * k <= m` on the natural index and uses the
+ENNReal summand `inverseFactorial m * ofReal (epsilon^(m/2))`.
+
+For nonnegative epsilon,
+`equation582FactorialTailENNReal_eq_ofReal` proves exact equality with
+`ENNReal.ofReal (equation582FactorialTail d k epsilon)`.  The threshold theorem
+fixes `d` before one positive `epsilon0`; every later positive epsilon below
+it and every later `k >= 1` satisfy the same paper-exponent bound after
+applying `ENNReal.ofReal`.  The threshold and cardinality dependencies are
+unchanged from the corrected real theorem.  Three summability and summand
+conversion helpers remain private and absent from the registry.
+
+No assumption or theorem here connects the equation-(5.80) slices to this
+tail, identifies an equation-(5.79) integrand, combines the fixed-`m`
+partition cancellation, exchanges a sum and integral, proves measurability or
+(5.81), constructs `H1`, identifies its cutoff, or proves `f_A(0) = f0`.
+The empty-carrier remainder, forest and cumulant estimates, Proposition 5.18,
+zero-time rate, and common threshold remain open.
+
+The source has SHA-256
+`4a3559b40c0ebea59c2db8a4249c3227a8430e3a469cc5fa92c22cad16c6ba40`
+and is 132 lines and 5891 bytes.
