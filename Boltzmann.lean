@@ -26,6 +26,7 @@ import Boltzmann.Estimates.PageSixtyTwo
 import Boltzmann.Estimates.PageSixtyTwoCorrelationError
 import Boltzmann.Estimates.PageSixtyTwoFinalAssembly
 import Boltzmann.Estimates.PageSixtyTwoStepFourRate
+import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 import Boltzmann.Estimates.PairFactorization
 import Boltzmann.Estimates.TensorDifference
 import Boltzmann.Estimates.TwoParticle
@@ -547,6 +548,7 @@ import Boltzmann.Kinetic.MildSolution
 import Boltzmann.Kinetic.PaperSolution
 import Boltzmann.Kinetic.StandingBound
 import Boltzmann.Main.ConcreteModel
+import Boltzmann.Main.FinalLayerBridge
 import Boltzmann.Main.StatementCandidate
 import Boltzmann.Molecule.AllODeletionNormalForm
 import Boltzmann.Molecule.AssociatedIntegral
