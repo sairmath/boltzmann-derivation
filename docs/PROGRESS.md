@@ -10730,3 +10730,45 @@ summand majorant together with its finite-cardinality absorption inequality.
 No theorem constructs these scalar premises.  The current parameter structure
 only knows `0 < tau`; it contains no quantitative relation between `tau` and
 `epsilon`, so positive epsilon decay is not derivable from its fields alone.
+
+## The complete selected-final-time rate layer is now explicit
+
+`FinalLayerExplicitBudgetClosureAtRate` names the single scalar comparison
+between the complete five-term budget and an arbitrary power `epsilon^rho`.
+The existing equation-(1.18) estimate consumes this boundary without changing
+any analytic or representation premise.  Its concrete-Main counterpart gives
+the same real-power bound for the generated evolution at `ctx.time L`.
+
+The Step-3 and Step-5 terms now have public exact names.  Their definitions
+retain respectively
+
+- `s * (1 + oneParticleGap)^(s-1) * oneParticleGap`, including the terminal
+  Gaussian and unit-ball factors; and
+- `s^2` times the displayed Maxwellian, dimensional, `epsilon^d`, and ball-
+  volume constants.
+
+Both terms are monotone up to `A_L`.  Therefore a scalar threshold proved only
+at the terminal particle cap propagates to every `s <= A_L`.  These theorems
+transport a supplied threshold; they do not construct one.
+
+`paperThetaZero_div_two_le_mainEstimateBaseExponent` closes Step 1 without a
+new threshold: because `0 < epsilon < 1`, the larger Step-1 exponent gives a
+smaller power than `epsilon^(theta_0/2)`.  The exact decomposition theorem
+then rewrites `finalLayerExplicitBudget` as Step 1 plus the named Step-4 sum,
+the existing Step-2 budget, and the exact Step-3 and Step-5 terms.
+
+`FinalLayerPaperRateAllocation` records four supplied termwise power bounds and
+one final scalar inequality for the sum of all five allocated powers.  This
+last field is essential: bounding each of five nonnegative terms by the final
+power would only bound their sum by five times that power.  The allocation
+constructs `FinalLayerExplicitBudgetClosureAtRate` at `theta_0/2` without such
+an invalid constant absorption.
+
+Finally,
+`concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_of_rateAllocation`
+uses the existing identity `paperTheta d = theta_0/2` and reaches the exact
+paper exponent in the real error field.  This is the strongest honest current
+capstone: every analytic premise and every scalar allocation remains explicit,
+the evolution is generated from the supplied initial law and original flow,
+and the time is only `t_fin`.  It neither constructs the smallness threshold
+nor proves the arbitrary-input, all-time conclusion of Theorem 1.

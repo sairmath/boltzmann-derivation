@@ -1976,3 +1976,42 @@ Equation (1.33) gives only a qualitative ordering of the parameter choices.
 Since the Lean parameter record supplies positivity of `tau` but no numerical
 `tau`--`epsilon` comparison, the closure remains an explicit premise rather
 than a theorem derived from the parameter record.
+
+### Final-rate allocation at the selected final time
+
+`Boltzmann.Estimates.FinalLayerExplicitBudgetClosureAtRate` is the exact scalar
+boundary
+
+`finalLayerExplicitBudget ctx s A <= epsilon^rho`.
+
+`finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure` composes
+that boundary with the equation-(1.18) estimate while retaining all of the
+assembly's measurability, finiteness, mass, covering, Maxwellian, original-flow,
+and particle-range premises.
+
+The exact Step-3 and Step-5 components are named by `finalStepThreeBudget` and
+`finalStepFiveBudget`.  Their terminal-cap monotonicity theorems reduce uniform
+control over `s <= A_L` to one scalar comparison at `A_L`; no comparison is
+derived from the qualitative parameter hierarchy.  The Step-1 exponent needs
+no such premise:
+`paperThetaZero_div_two_le_mainEstimateBaseExponent` and `0 < epsilon < 1`
+give `finalLayerStepOneBudget_le_paperTheta` directly.
+
+`finalLayerExplicitBudget_eq_rateComponents` is the exact representation
+bridge to the five rate components.  `FinalLayerPaperRateAllocation` then
+supplies separate exponents and bounds for Steps 2--5 together with one scalar
+bound for the sum of all five allocated powers.  Its method
+`to_explicitBudgetClosureAtPaperTheta` produces the generic closure at
+`paperThetaZero d / 2`.  Keeping the sum comparison explicit avoids the false
+inference that five terms, each bounded by one copy of the target power, have
+a sum bounded by that same copy.
+
+The Main-layer endpoint
+`Boltzmann.Main.concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_of_rateAllocation`
+uses the reviewed identity `paperTheta d = paperThetaZero d / 2` and concludes
+the exact paper power for the generated sector evolution at `t_fin`.  This is
+a conditional selected-time consequence, not the printed uniform theorem.
+The current context fixes one `(epsilon,L,tau,data,solution)` slice and supplies
+no family that rebuilds a consistent context for every `t in [0,T]`; it also
+does not make the scalar allocation uniform in the initial datum, solution,
+external evolution, or time before choosing `epsilon_0`.

@@ -3047,3 +3047,18 @@ inequalities; neither one asserts the missing parameter hierarchy.  Similarly,
 the named finite `finalLayerExplicitBudget` does not itself carry a rate.  These
 declarations make the missing inputs machine-checkable without treating them
 as project axioms.
+
+The remaining rate inputs are now also separated term by term.  Bounds for the
+exact Step-2--5 budgets at the selected `s`, together with the final
+sum-of-powers comparison, are fields of `FinalLayerPaperRateAllocation`; they
+are not fields of the fixed paper-parameter record.  Separately, the terminal
+rate theorems propagate supplied Step-3 and Step-5 comparisons at `A_L` to any
+`s <= A_L`.  Step 1 is the exception: its source exponent is unconditionally
+stronger than `theta_0/2` for `0 < epsilon < 1`.
+
+Even an inhabited allocation would prove only a fixed-context, selected-time
+statement.  Theorem 1 quantifies one threshold before the particular external
+input, initial datum, solution, particle number, and time.  No current
+constructor produces a compatible family of estimate contexts and allocations
+with that dependency order, so the uniform theorem cannot be inferred from the
+new conditional capstone.

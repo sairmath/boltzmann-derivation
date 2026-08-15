@@ -55,6 +55,15 @@ parameter record does not imply that boundary, because it contains no
 quantitative `tau`--`epsilon` relation corresponding to the qualitative choice
 in equation (1.33).
 
+The selected-final-time chain now reaches the exact exponent `paperTheta d`
+under `FinalLayerPaperRateAllocation`.  That structure keeps the Step-2,
+Step-3, Step-4, Step-5, and final sum absorption inequalities explicit; it is
+not a construction of the paper's smallness threshold.  The resulting Main
+theorem fixes the generated external evolution and `t_fin`.  Consequently it
+does not discharge the candidate's quantifier order, which requires one
+threshold uniform in the later external input, initial datum, solution,
+particle number, and every time in `[0,T]`; T-1 remains unfrozen.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
