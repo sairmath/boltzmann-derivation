@@ -3076,8 +3076,10 @@ decay rate.
 This is not an extra assumption and adds no trust-ledger row.  It also does not
 construct `L`, `tauMax`, an actual width, or a context; prove the
 equation-(1.30) identity `tau = t_fin / L`; derive the upper-width condition;
-choose the remaining parameters; close Steps 3--5; build a common threshold
-or uniform-time family; or select a positive allocation rate.  Its epsilon
+choose the remaining parameters; build a uniform-time family; or select a
+positive allocation rate.  At that Step-2 checkpoint, Steps 3--5 and the
+finite-sum absorption had not yet been combined into a bounded-width common
+threshold.  Its epsilon
 threshold is independent of `beta` and the `C*` constants, which is a stronger
 scalar dependency for this gate but not the common paper threshold.
 The reviewed source has SHA-256
@@ -3353,3 +3355,42 @@ The reviewed generic-rate source has SHA-256
 and is 214 lines and 11261 bytes.  The reviewed canonical source has SHA-256
 `d28bcd10985fcd9d6d309625ab69ddd04d5405ea519c0db10f1710e40ffe7602`
 and is 190 lines and 9941 bytes.
+
+## The common scalar threshold now accepts every later bounded width
+
+`exists_pos_finalLayerPaperRateAllocation_boundedWidth` introduces no external
+assumption or project axiom.  It fixes the upper positive width `tauMax`, its
+premise `tauMax < 1`, the remaining scalar data, four rates, and their gaps
+before choosing `epsilon_0`.  A later context supplies its actual positive
+width and the explicit non-strict comparison with `tauMax`, followed by its
+parameter and epsilon comparisons and the logarithmic particle cap.
+
+The theorem combines five already proved gates: bounded-width Step 2,
+terminal Steps 3--5, and finite five-power absorption.  The Step-3--5 and sum
+premises and conclusions are unchanged.  The canonical theorem
+`exists_pos_finalLayerPaperRateAllocation_boundedWidth_paperRates` uses the
+proved `7 * paperThetaZero d / 10` representation and the unchanged eight
+private helpers to discharge the rate inputs; it does not add accepted
+mathematics or a trust-ledger row.
+
+The old exact-width public signatures remain byte-for-byte identical and are
+proved by instantiating `tauMax` with the fixed `tau`.  Their context equality
+proves the required non-strict width comparison.  No hidden choice of an upper
+width or context is made.
+
+The auxiliary natural range still includes `s = 0`, while a paper-facing
+application retains `1 <= s`.  The exact `ENNReal.ofReal maxwellianA`
+normalization similarly leaves `0 <= A` and the actual Maxwellian bound to the
+caller; it does not manufacture either fact.
+
+The new theorems assume rather than choose `L`, `tauMax`, and
+`tauMax < 1`.  They construct neither the later actual width nor its bound,
+contexts, analytic premises, the equation-(1.30) identity
+`tau = t_fin / L`, a zero-time realization, or a uniform-time family.  Thus
+they add no trust-boundary row and do not establish Theorem 1.
+
+The reviewed common source has SHA-256
+`e5830220a4bb4f8a3b16dbacc2d40951adc70bb997b03f518975009da6bf74ee`
+and is 152 lines and 7398 bytes.  The reviewed canonical source has SHA-256
+`f1a1d82bd53740600d2815a4cee45bd51c09f6e5feed0a4094ea094f489f491e`
+and is 150 lines and 6456 bytes.

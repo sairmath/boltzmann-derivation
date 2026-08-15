@@ -10949,8 +10949,9 @@ Definition 1.6(1) first fixes the paper data, then chooses `L`, and defines
 choices, produce an actual width, prove that identity, or derive the required
 upper bound.  It is conditional on an existing context and does not construct
 the context family, choose the parameters or a positive allocation rate,
-merge the separate Step-2--5 and finite-sum thresholds, cover `t = 0`, or
-produce the arbitrary-time conclusion of Theorem 1.
+cover `t = 0`, or produce the arbitrary-time conclusion of Theorem 1.  At
+that Step-2 checkpoint, the separate Step-2--5 and finite-sum thresholds had
+not yet been merged through the bounded-width interface.
 
 The reviewed source file
 `Boltzmann/Estimates/PageSixtyTwoStepTwoFixedScales.lean` has SHA-256
@@ -11258,3 +11259,51 @@ The reviewed generic-rate source
 `Boltzmann/Main/FinalLayerPaperRateThresholdBridge.lean` has SHA-256
 `d28bcd10985fcd9d6d309625ab69ddd04d5405ea519c0db10f1710e40ffe7602`,
 190 lines, and 9941 bytes.
+
+## The common scalar allocation threshold is now uniform below a width bound
+
+`exists_pos_finalLayerPaperRateAllocation_boundedWidth` fixes `d`, `L`, an
+upper positive width `tauMax`, `beta`, `maxwellianA`, `Cstar 14`, four
+allocation rates, and their seven strict gaps before choosing one positive
+`epsilon_0`.  Every compatible `MainEstimateContext` follows that threshold;
+its actual positive width is required only to be at most `tauMax`, and the
+width comparison, parameter equalities, epsilon comparison, and particle
+number all occur after the context.
+
+The proof takes the minimum of exactly five existing positive thresholds: the
+bounded-width Step-2 threshold, the terminal Step-3, Step-4, and Step-5
+thresholds, and the five-allocated-powers absorption threshold.  Only the
+Step-2 call changes from the old exact-width common theorem.  The other four
+thresholds and `FinalLayerPaperRateAllocation.of_scalarBounds` are unchanged.
+
+`exists_pos_finalLayerPaperRateAllocation_boundedWidth_paperRates` supplies
+all four rates with the exact page-62 value
+`7 * paperThetaZero d / 10 = (theta + theta_L) / 2`, using equation (1.34)
+and the terminal layer identity.  It removes the four rate binders and seven
+gap proofs while preserving the same width and threshold order.  The eight
+private rate-calculation helpers are unchanged.
+
+The old `exists_pos_finalLayerPaperRateAllocation_fixedScales` and
+`exists_pos_finalLayerPaperRateAllocation_fixedScales_paperRates` signatures
+are byte-for-byte identical.  They are thin wrappers obtained by taking
+`tauMax = tau`; an exact context-width equality then supplies the reflexive
+upper-width comparison.
+
+Both new scalar conclusions retain the auxiliary case `s = 0`; a paper-facing
+caller still needs `1 <= s`.  They also retain the exact
+`ENNReal.ofReal maxwellianA` Step-5 normalization, so they manufacture neither
+`0 <= A` nor the actual Maxwellian bound.
+
+The theorems do not choose `L` or `tauMax`, prove `tauMax < 1`, construct a
+later actual width or its comparison with `tauMax`, construct a context, prove
+`tau = t_fin / L`, handle `t = 0`, or build one context family and threshold
+uniform in time.  They close the bounded-width scalar allocation only, not
+the analytic premises or Theorem 1.
+
+The reviewed common source
+`Boltzmann/Estimates/PageSixtyTwoCommonRateThreshold.lean` has SHA-256
+`e5830220a4bb4f8a3b16dbacc2d40951adc70bb997b03f518975009da6bf74ee`,
+152 lines, and 7398 bytes.  The reviewed canonical source
+`Boltzmann/Estimates/PageSixtyTwoPaperRateThreshold.lean` has SHA-256
+`f1a1d82bd53740600d2815a4cee45bd51c09f6e5feed0a4094ea094f489f491e`,
+150 lines, and 6456 bytes.
