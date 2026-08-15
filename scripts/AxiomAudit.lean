@@ -4737,3 +4737,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.labelSubtypeCongr_apply
 #print axioms Boltzmann.Estimates.oneParticleTensorComplement_eq_prod
 #print axioms Boltzmann.Estimates.lintegral_cumulantTerm_eq
+#print axioms Boltzmann.Estimates.lintegral_ofReal_abs_sum_le
+#print axioms Boltzmann.Estimates.measurable_oneParticleTensorComplement
+#print axioms Boltzmann.Estimates.measurable_restrictPaperConfiguration
+#print axioms Boltzmann.Estimates.lintegral_cumulantSum_le
