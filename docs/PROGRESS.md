@@ -10010,3 +10010,47 @@ What is left is genuinely analytic and still open: bounding
 of an `eps`-ball together with a bound on the spatial density, which the
 standing bound (1.29) supplies.  It remains an internal proof obligation with no
 external-input row.
+
+## The excluded-overlap estimate is now unconditional in its geometry
+
+The `eps^d` of the page-62 excluded-overlap error is no longer assumed.  It is
+the volume of a `d`-dimensional Euclidean ball, and the constant is the explicit
+one Mathlib computes, `sqrt(pi)^d / Gamma(d/2 + 1)`.
+
+The chain runs as the source intends it.  Integrating out the second particle's
+velocity turns `f` into a spatial density; if that density is bounded by `rho`,
+the second particle's contribution over the close-pair region is at most `rho`
+times the volume of the `eps`-ball around the first particle's position.  The
+first particle then contributes the total mass.  Combined with the factorization
+of the previous increment and the union bound of the one before that, this gives
+
+```text
+mass of f^{otimes[s]} outside the non-overlap domain
+    <= s^2 * rho * (volume constant) * eps^d
+```
+
+for a density of unit mass in positive dimension.  The source's `C` is now an
+expression in the spatial-density bound and the dimension rather than an
+unspecified constant.
+
+What remains hypothesis is the bound on the spatial density.  The standing bound
+(1.29) is what supplies it -- the `Bol` norm controls `f` against a Maxwellian
+weight, and integrating in velocity bounds the spatial density -- but (1.29) is
+itself a hypothesis here, so the density bound is taken directly.  That is the
+weaker and more primitive of the two assumptions, which is the safe direction:
+assuming less than (1.29) would be a defect only if the conclusion needed more.
+
+Positive dimension is a hypothesis and is stated as one.  The ball-volume
+formula needs a nonempty index type, and in dimension zero position space is a
+point, so no estimate of the form `eps^d` could hold.  The source works in
+`d >= 2` throughout.
+
+Two pieces of plumbing were needed and are proved rather than assumed.  The
+close-pair constraint lives on functions indexed by the two distinguished
+labels, while the analytic estimate lives on ordered pairs of phase points, so
+the two-element index was enumerated and the resulting identification shown to
+preserve volume.  And the product over the two labels was shown to be the
+product of the two values.
+
+The earlier module's statement that the analytic half was "not discharged yet"
+is corrected: it is discharged, in this file.
