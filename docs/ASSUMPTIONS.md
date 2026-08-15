@@ -3022,3 +3022,21 @@ comment, so the two do not fit together as printed.  Either reading that would
 repair it changes equation (1.15) -- a supremum-norm ball, or a finer lattice --
 and this development does not choose one.  The hypothesis is carried instead,
 and every statement depending on it exposes it.
+
+## Quantitative epsilon-smallness in the page-62 rate closure
+
+Definition 1.6 orders the choices of the large constants, epsilon, and the
+layer width, but its symbols `>>` and `<<` do not specify numerical functions
+or thresholds.  Printed page 62 consequently calls the Step-2 and Step-4
+budgets negligible without displaying inequalities that imply the final
+epsilon power.
+
+The formalization does not turn those qualitative choices into hidden
+assumptions.  The Step-4 combinatorics is proved unconditionally, while its
+paper-rate corollary carries one explicit terminal absorption comparison.  The
+Step-2 budget still requires a quantitative relation between `tau` and
+`epsilon`; positivity of `tau` alone cannot imply decay.  The fixed constants
+and polynomial-in-`s` factors in Steps 3 and 5 likewise require visible scalar
+absorption inequalities.  These are conditional analytic gates, not external
+theorems accepted on trust, and they remain in theorem signatures until a
+reviewed quantitative smallness package supplies them.

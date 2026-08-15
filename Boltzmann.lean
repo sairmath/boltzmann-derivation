@@ -25,6 +25,7 @@ import Boltzmann.Estimates.MaxwellianDensity
 import Boltzmann.Estimates.PageSixtyTwo
 import Boltzmann.Estimates.PageSixtyTwoCorrelationError
 import Boltzmann.Estimates.PageSixtyTwoFinalAssembly
+import Boltzmann.Estimates.PageSixtyTwoStepFourRate
 import Boltzmann.Estimates.PairFactorization
 import Boltzmann.Estimates.TensorDifference
 import Boltzmann.Estimates.TwoParticle
