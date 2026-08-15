@@ -3641,8 +3641,8 @@ The three public declarations in `Proposition518Equation580Packing` are
 ordinary proved geometry and finite-counting facts.  They add no project
 axiom or external mathematical assumption.  The generic finite types `P` and
 `Q` are designed for the subtype selected by the paper's `H1` and its tail
-interval `[s+1:s+n]`; the explicit finite equivalences required for that
-specialization remain proof obligations.
+interval `[s+1:s+n]`.  At that packing-only checkpoint, the explicit finite
+equivalences required for that specialization remained proof obligations.
 
 The packing theorem explicitly requires `0 < d` and `0 < epsilon`, pairwise
 retained-center separation by at least `epsilon`, and nearness to one fixed
@@ -3714,12 +3714,15 @@ does not assert the bare (5.80) inequality away from that nonzero support.
 The positive far branch of `initialLinkFactor` cannot serve as the coverage
 product and is not used.
 
-No assumption identifies the generic finite carriers with the paper's `H1`
-subtype or tail interval, transports a tracked (5.79) object to these
-candidate boundaries, reindexes the sum over `K`, or supplies the full
-pointwise zero/nonzero split.  Those representation steps, the forest and
-cumulant analysis, (5.81)--(5.82), Proposition 5.18, and the zero-time rate
-remain internal obligations.
+No assumption was used to identify the generic finite carriers with the
+paper's `H1` subtype or tail interval.  At that support-only checkpoint, the
+carrier equivalences, transport of a tracked (5.79) object to the candidate
+boundaries, reindexing of the sum over `K`, and the full pointwise
+zero/nonzero split remained internal obligations.  The later paper-carrier
+module proves only the first of these representation seams and the selected
+neighbor-set cardinality bridge.  The remaining representation work, forest
+and cumulant analysis, (5.81)--(5.82), Proposition 5.18, and the zero-time
+rate are still proof obligations rather than assumptions.
 
 The source has SHA-256
 `1b292378acdc481f13dc47af0e17f7c7fd0c962437a8ba583eb796cc5cc5963a`
@@ -3742,13 +3745,70 @@ second declaration additionally requires the natural premise
 premise.  No parameter hierarchy or compatible parameter block is assumed to
 exist by this module.
 
-The remaining obligations are internal: choose the paper parameters with
-their allowed dependencies, connect the page-level retained set to the
-natural `A0` cap, and combine this result with the conditional B0 close-union
-API.  No public one-stop composition currently exists.  The all-dimensional
+At that A0-only checkpoint, the remaining obligations included choosing the
+paper parameters with their allowed dependencies, connecting the page-level
+retained set to the natural `A0` cap, and combining this result with the
+conditional B0 close-union API.  No public one-stop composition existed yet.
+The later fixed-scale module now closes only that composition seam.  The
+parameter construction, page-set cardinality premise, all-dimensional
 lattice-cover obstruction, forest and cumulant estimates, Proposition 5.18,
 and the printed comparison after (5.81) remain unresolved.
 
 The source has SHA-256
 `3262a5142dbc45524bf00124937765f2331214b10b67f280cfc8584dd83aeb68`
 and is 100 lines and 4263 bytes.
+
+## The literal equation-(5.80) page carriers are proved, not assumed
+
+The seven public declarations in
+`Proposition518Equation580PaperCarrier` are ordinary representation and
+finite-counting theorems.  They introduce no project axiom and accept no
+paper carrier identification as an assumption.  The retained type is
+definitionally the natural-number subtype selected by `H1`; the tail type is
+the literal one-based interval `Finset.Icc (s + 1) (s + n)`.  The explicit
+tail equivalence with `Fin n`, including `n = 0`, and private coordinate
+checks against both branches of `appendConfiguration` provide the required
+implementation bridge.
+
+The specific paper neighbor set is newly defined because no tracked object
+previously represented it.  Its map and cardinality theorems identify it
+with the generic canonical-tail set, and the final theorem consumes the two
+existing nonzero candidate indicators to prove the exact
+`3 * upsilon * |H1| <= |K|` bound.  Positive dimension and positive epsilon
+remain explicit theorem premises.
+
+No assumption or theorem here identifies the candidate indicators with a
+tracked equation-(5.79) integrand, proves the selected-`K` indicator product
+equals one, embeds the selected term in the full powerset sum, or completes
+the external zero/nonzero pointwise split.  The spatial-position projection
+does not resolve the source's `z` notation ambiguity.  Forest, cumulant,
+(5.81)--(5.82), Proposition-5.18, and zero-time-rate obligations remain
+outside the trust boundary.
+
+The source has SHA-256
+`dd16cee7b1d174ed3a8a42a68a409332827dc396e289ba2a685ee1d294a991c1`
+and is 222 lines and 9929 bytes.
+
+## The fixed-scale A0-to-B0 composition adds no assumption
+
+`exists_pos_initialCloseUnion_lintegral_le_rpow_of_A_zero_fixedScales` is an
+ordinary proved composition.  Its fixed `d`, `L`, `beta`, `B0`, and scalar
+premises precede `epsilon0`; the compatible parameters, their same epsilon,
+the finite set and natural `H.card <= A 0` premise, gradient predicate,
+lattice cover, initial density, complete initial-data assumptions, and
+anchors all follow the threshold.  No epsilon-dependent object is allowed to
+influence `epsilon0`.
+
+The theorem does not assume that compatible parameters, a cover,
+`H.card <= A 0`, or the initial-data package can be constructed.  In
+particular, `LatticeBallsCover d` remains equivalent to `d <= 4`; the
+all-dimensional paper conclusion is not inferred.  The gradient conjunct is
+retained but not used by the local-density proof.  The zero-time and
+closed-time capstones still lack the initial-data premise, so no hidden link
+to `ZeroTimeCorrelationBound` is accepted.
+
+This is a corrected auxiliary absorption theorem rather than acceptance of
+the wrong-direction inequality printed after (5.81).  It adds no forest,
+cumulant, Proposition-5.18, or zero-rate assumption.  The source has SHA-256
+`26e843358c17bc27fc6ebc30ee652678ad0623349ad33e81af045c11246c8fc1`
+and is 82 lines and 3796 bytes.
