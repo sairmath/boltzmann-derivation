@@ -9642,3 +9642,40 @@ reported unknown constants that had nothing to do with the intended lemma.
 Using the explicit `Namespace.lemma (term)` form avoids it.
 
 Proposition 5.12 remains open.
+
+## The gain/loss exchange is proved
+
+Integrated over the velocity, the gain and loss terms of the collision operator
+have the same total.  `lintegral_collisionGain_eq_collisionLoss` states it, with
+measurability of the density as its only hypothesis.
+
+The chain is the one worked out on paper several steps ago, and it closed
+without needing anything new beyond what the last two steps added.  Reverse the
+normal inside the velocity integrals, which turns the gain integrand into the
+same outgoing product against the negative-part kernel.  Combine the two
+velocity integrals into one over the pair and move the normal integral outside.
+At each fixed normal apply the collision map, which is measure preserving there
+and sends the negative part back to the positive one while carrying the outgoing
+product to the incoming one.  Undo the interchange on the loss side.
+
+Two things from the earlier steps did the work: reflection invariance of the
+collision sphere measure, which licenses the first substitution, and finiteness
+of that measure, which licenses the interchange.  The ledger row for the
+reflection invariance now records that it has a consumer rather than sitting as
+a resolved but unused fact.
+
+Three small frictions, all of the kind that cost a compile each and none
+mathematical.  The loss side needed its own joint measurability, proved directly
+as the gain side was.  Applying the fixed-normal change of variables under the
+outer integral needed the product measure on the pair bridged to the ambient
+volume first.  And the interchange lemma could not be stated as a standalone
+`have`, because its implicit function argument is only determined by the goal;
+stating the loss interchange in the same direction as the gain one and taking
+the symmetric form fixed it.
+
+What this unblocks is the collision half of mass conservation, which is the next
+step and is not done: the collision operator is a real-valued difference and
+needs its finiteness certificate, so stating that its integral vanishes will have
+to carry that certificate explicitly.  No mass-conservation statement exists yet.
+
+Proposition 5.12 remains open.
