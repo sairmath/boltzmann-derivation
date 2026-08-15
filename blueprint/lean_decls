@@ -6663,3 +6663,10 @@ Boltzmann.Estimates.layerFactor_eq
 Boltzmann.Estimates.layerTime_zero
 Boltzmann.Estimates.layerErrorNorm_recursion
 Boltzmann.Estimates.layerErrorNorm_le_sum
+Boltzmann.Estimates.LatticeBallsCover
+Boltzmann.Estimates.latticeCell
+Boltzmann.Estimates.latticeCell_eq_prod
+Boltzmann.Estimates.iUnion_latticeCell
+Boltzmann.Estimates.le_gaussian_mul_bolLocalSup
+Boltzmann.Estimates.lintegral_latticeCell_le
+Boltzmann.Estimates.lintegral_le_bolNorm

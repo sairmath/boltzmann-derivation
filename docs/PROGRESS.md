@@ -10186,3 +10186,52 @@ All three ingredients now exist: the excluded-overlap error with an explicit
 constant, the tensor-product comparison, and this iteration.  The assembly
 itself, `theorem_one_of_main_estimates`, is still not attempted, and the four
 main-estimate inputs still have no consumer.
+
+## Mapping the page-62 assembly, and a gap in equation (1.15)
+
+With the three ingredients in place the assembly on page 62 was read line by
+line against what the library has.  The result is a clear picture and one
+finding that matters more than the bookkeeping.
+
+### What the assembly needs
+
+Five steps.  Replacing `f_s` by the truncated `f~_s` is (3.14) with (6.5), and
+is immediate from what exists.  Discarding the error term uses the iteration
+just proved.  Replacing `f^A` by `f` uses the tensor-product comparison.
+Discarding the nonempty-`H` terms uses (6.3) with `s <= |log eps|`.  The
+indicator error is the excluded-overlap estimate, already complete.
+
+Three of those five are asserted qualitatively in the source.  "Which is
+negligible", "we may omit", "are also negligible in `L^1`", and the error terms
+written `O_{L^1}(eps^theta)` are not inequalities: the source gives no explicit
+constant or threshold for them, only the parameter relations of (1.33) as
+justification.  Formalizing the assembly therefore means replacing each by a
+named quantitative hypothesis.  None has been invented here; recording that they
+are qualitative is the point.
+
+### The gap
+
+The step from (6.2) to an `L^1` bound needs the `Bol` norm to dominate the `L^1`
+norm.  That inequality is now proved, and proving it exposed a hypothesis the
+source does not state.
+
+Equation (1.15) sums local suprema over `|x - k| <= 1` for `k` in the integer
+lattice.  For the sum to see all of position space those balls must cover it,
+and Euclidean balls of radius one around the integer lattice do not: a point at
+the centre of a lattice cell is at distance `sqrt(d)/2` from every lattice
+point, so they cover exactly when `d <= 4`.  In dimension five and above a
+function supported near cell centres has `Bol` norm zero and positive `L^1`
+norm, so no inequality of this shape can hold.
+
+Theorem 1 is stated for every `d >= 2`, and page 62 uses this step without
+comment.
+
+Two readings would repair it: taking `|x - k| <= 1` in the supremum norm, so the
+regions are cubes and cover in every dimension, or using a lattice fine enough
+for its unit balls to cover.  The printed formula is a Euclidean ball, and
+choosing between repairs is not a formalization's decision.  So the covering is
+a named hypothesis, `LatticeBallsCover`, the estimate is proved under it, and
+nothing here claims the step holds unconditionally.
+
+This is recorded, not resolved.  It is the second such finding: the exponent in
+(3.19) and the one in the page-62 display that iterates it also disagree.

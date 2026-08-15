@@ -3004,3 +3004,21 @@ it.
 
 The indices are one-based, matching the source and the particle-label convention
 already used in `Boltzmann.Molecule`.
+
+## The covering hypothesis behind equation (1.15)
+
+`Boltzmann.Estimates.LatticeBallsCover` says the closed unit balls around the
+integer lattice cover position space.  It is a hypothesis of the inequality
+bounding the `L^1` norm by the `Bol_beta` norm, which page 62 uses to convert
+the bound (6.2) into an `L^1` bound on `f^A(t_fin) - f(t_fin)`.
+
+It is not an external input and takes no summary-ledger row.  Nothing is assumed
+on trust: the covering is simply required where it is used, and it is false in
+dimension five and above, since the covering radius of the integer lattice is
+`sqrt(d)/2`.
+
+The source states Theorem 1 for every `d >= 2` and uses the step without
+comment, so the two do not fit together as printed.  Either reading that would
+repair it changes equation (1.15) -- a supremum-norm ball, or a finer lattice --
+and this development does not choose one.  The hypothesis is carried instead,
+and every statement depending on it exposes it.
