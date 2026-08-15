@@ -11610,3 +11610,138 @@ The reviewed source
 `Boltzmann/Molecule/InitialLinkSimpleEdgeCarrier.lean` has SHA-256
 `ae05075cef20b42ae970401805fcb6e63d9ad5c4df9c1d174909df03c5375a75`,
 141 lines, and 6104 bytes.
+
+## The equation-(5.80) packing core is exact on its stated support
+
+`retainedTailNeighborSet` gives a generic finite-type realization of the set
+`K` on printed page 55: for retained labels `P` and tail labels `Q`, it keeps
+exactly those `q : Q` lying at distance at most `epsilon` from some retained
+label.  Its intended paper specialization takes `P` to the subtype selected
+by `H1` and `Q` to the tail interval `[s+1:s+n]`; the explicit finite
+equivalences identifying those page-level carriers are not frozen here.
+
+`fintype_card_le_three_pow_of_separated_and_near` proves the geometric
+`3^d` multiplicity bound for `0 < d` and `0 < epsilon`.  Pairwise
+`epsilon`-separation makes the open balls of radius `epsilon / 2` disjoint;
+if all their centers lie within `epsilon` of one fixed center, those balls lie
+inside the open ball of radius `3 * epsilon / 2`.  Exact Euclidean volume
+scaling gives the ratio `3^d`.  Finite double counting then yields
+`|P| <= 3^d |K|`, and
+`three_mul_initialLinkUpsilon_mul_retained_card_le_neighborSet_card` uses
+`3 * initialLinkUpsilon d = (3^d)^{-1}` to obtain the paper scalar lower bound
+`3 * upsilon * |P| <= |K|`.
+
+The separation and coverage hypotheses remain explicit.  In the source
+route, separation is available only on the nonzero support of the external
+retained-particle nonoverlap factor surrounding (5.79), while coverage comes
+from the nonzero left product in (5.80).  At that packing-only checkpoint no
+theorem transported those indicator conditions into the two hypotheses or
+proved the printed pointwise inequality (5.80).  The forest and cumulant
+expansion, estimates (5.81)--(5.82), Proposition 5.18, and the zero-time rate
+also remained open.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation580Packing.lean` has SHA-256
+`e1cd6e72341b341bc16dd18da29a0b9d7986fb650163c66c1cceb5941265563e`,
+254 lines, and 10844 bytes.
+
+## A corrected initial close-union bound now follows conditionally from B0
+
+`aeSpatialDensityBound_of_bolNormBounded` turns a finite `Bol_beta` bound into
+an almost-everywhere spatial-density bound with constant
+`ofReal B0 * gaussianMass beta d`, conditional on `LatticeBallsCover d`.
+The concrete-Main variant consumes the first, `Bol_(2*beta)`, conjunct of the
+equation-(1.17) initial-data package.  Its abstract gradient conjunct remains
+present in the premise but is not used by this local estimate.
+
+`lintegral_initialCloseUnion_le_of_bolNormBounded` applies that density bound
+to a finite union of closed epsilon-neighborhoods.  The exact result is
+`card(H)` times the `B0`--Gaussian constant, the Euclidean unit-ball volume,
+and `epsilon^d`.  This is the corrected local-mass quantity suggested near
+(5.81), not the printed comparison
+`|H1| * epsilon^(d-1) <= epsilon^(d-1/2)`.
+
+`exists_pos_initialCloseUnion_lintegral_le_rpow_of_mainInitialData` fixes
+`d`, `beta`, `B0`, and a logarithmic cardinality power before choosing one
+positive `epsilon0`.  The gradient predicate, lattice cover, initial density,
+finite anchor set, actual epsilon, and the comparison
+`card(H) <= |log epsilon|^cardLogPower` all occur after that threshold.  A
+fixed polylogarithm is then absorbed into the corrected `epsilon^d` estimate,
+giving `epsilon^(d-1/2)`.
+
+The cover remains a genuine conditional boundary: the existing theorem
+`latticeBallsCover_iff_dimension_le_four` proves it exactly when `d <= 4`, so
+this route does not supply the paper's all-dimensional `d >= 2` conclusion.
+At that B0-only checkpoint, the bridge from Definition 1.6's `A0` cap to the
+fixed polylogarithmic cardinality premise was still missing.  Moreover, the
+current zero-time and closed-time capstones do not carry
+`initialDataAssumptions`, so this estimate is not yet connected to
+`ZeroTimeCorrelationBound`.  No forest, cumulant, rate, Proposition 5.18, or
+full equation-(5.81) conclusion is proved.
+
+The reviewed source
+`Boltzmann/Main/Proposition518InitialCloseUnion.lean` has SHA-256
+`55c40a637f5610b5e676030b1c3b32258b6bef1e41b7902782ecf6cd971121c0`,
+242 lines, and 10957 bytes.
+
+## Restricted equation-(5.80) support now feeds the packing theorem
+
+`retainedPairwiseNonoverlapIndicator` and
+`retainedTailCoverageIndicator` are candidate ENNReal-valued `0`/`1`
+boundaries for the two factors actually used by the page-55 packing step.
+They preserve equation (5.73)'s non-strict conventions: retained separation
+uses `epsilon <= distance`, while tail coverage uses `distance <= epsilon`.
+The two corresponding `ne_zero_iff` theorems identify their nonzero supports
+exactly with pairwise retained separation and coverage of every retained
+label.
+
+`three_mul_initialLinkUpsilon_mul_retained_card_le_neighborSet_card_of_support`
+passes those two nonzero-support facts to the frozen packing theorem.  It is
+applicable only on the nonzero support of the external
+`1_{H1 not~ H1}` factor retained in (5.79) together with the nonzero coverage
+product.  The selected molecule `initialLinkFactor` is intentionally absent:
+for positive epsilon its far branch is positive, so nonvanishing of that
+factor cannot imply coverage.
+
+This remains a restricted representation bridge.  The generic finite types
+`P` and `Q` have not been connected by explicit equivalences to the paper's
+`H1` subtype and tail interval `[s+1:s+n]`.  No theorem reindexes the sum over
+`K`, identifies the candidate boundaries with a tracked equation-(5.79)
+object, or assembles the complete pointwise zero/nonzero cases.  Thus the
+bare pointwise inequality (5.80), forest and cumulant analysis,
+(5.81)--(5.82), Proposition 5.18, and the zero-time rate remain open.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation580SupportBridge.lean` has SHA-256
+`1b292378acdc481f13dc47af0e17f7c7fd0c962437a8ba583eb796cc5cc5963a`,
+108 lines, and 4830 bytes.
+
+## The fixed A0 polylogarithmic exponent is now exact
+
+`proposition518_A_zero_cast_le_absLog_rpow_fixedScales` iterates the two
+natural-power recurrences in Definition 1.6(3), equation (1.32), from layer
+`L` to layer zero.  For fixed natural `d` and `L`, the exact exponent is the
+natural number `((10 * d)^2)^L`.  It is cast to a real only as the outer
+`Real.rpow` exponent of `|log epsilon|`; the particle cap itself remains
+natural-valued.
+
+The terminal step uses only the floor lower direction
+`A_terminal_cast_le_log`, namely `(A L : Real) <= |log epsilon|`.  It neither
+replaces the exact floor semantics of `A_terminal_spec` nor asserts the
+printed real equality for the natural cap.  Both public statements quantify
+fixed `d` and `L` before the later compatible parameter block, so the exponent
+is independent of that block's epsilon.
+
+`proposition518_finset_card_cast_le_absLog_rpow_of_le_A_zero_fixedScales`
+passes an already supplied natural inequality `H.card <= A 0` through this
+bridge.  It does not prove that cardinality premise.  The module also does
+not choose `d` or `L`, construct the Definition-1.6 hierarchy or compatible
+parameters, prove a forest or cumulant estimate, Proposition 5.18, or the
+printed inequality after (5.81).  Although this supplies the fixed exponent
+needed by the conditional B0 close-union theorem, no public one-stop theorem
+currently composes the two checkpoints.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518InitialCapLog.lean` has SHA-256
+`3262a5142dbc45524bf00124937765f2331214b10b67f280cfc8584dd83aeb68`,
+100 lines, and 4263 bytes.

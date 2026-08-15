@@ -2676,3 +2676,83 @@ obstacles, Proposition 5.18, and the zero-time estimate remain open.
 
 The source is frozen at 141 lines and 6104 bytes with SHA-256
 `ae05075cef20b42ae970401805fcb6e63d9ad5c4df9c1d174909df03c5375a75`.
+
+### Conditional packing core behind equation (5.80)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Proposition 5.18, page 55, definition of `K` before (5.80) | `Boltzmann.Estimates.retainedTailNeighborSet` | For generic finite retained and tail label types `P` and `Q`, keeps exactly the tail labels within distance at most `epsilon` of some retained label.  Its intended specialization uses the subtype selected by `H1` and the tail interval `[s+1:s+n]`; an explicit finite-equivalence bridge to those printed carriers remains separate. |
+| Proposition 5.18, page 55, the covering argument before (5.80) | `Boltzmann.Estimates.fintype_card_le_three_pow_of_separated_and_near` | Under `0 < d`, `0 < epsilon`, pairwise retained-center separation by at least `epsilon`, and distance at most `epsilon` from one fixed tail center, compares disjoint open `epsilon / 2` balls with an open `3 * epsilon / 2` ball and proves the exact `3^d` multiplicity bound. |
+| Definition 1.6(3), Proposition 5.18, and equations (5.79)--(5.80) | `Boltzmann.Estimates.three_mul_initialLinkUpsilon_mul_retained_card_le_neighborSet_card` | Adds coverage of every retained label by a tail label, double-counts the fibers, and uses `3 * upsilon = (3^d)^{-1}` to prove `3 * upsilon * |P| <= |K|`. |
+
+These are conditional geometry and finite-counting statements, not the
+pointwise indicator inequality printed as (5.80).  The required separation
+comes only from the nonzero support of the external nonoverlap factor in the
+surrounding (5.79) term, and coverage comes only from nonvanishing of the
+left product in (5.80).  At this packing-only checkpoint neither
+support-to-hypothesis bridge was proved.  No forest or cumulant expansion,
+(5.81)--(5.82) estimate, Proposition 5.18, or zero-time rate followed.
+
+The source is frozen at 254 lines and 10844 bytes with SHA-256
+`e1cd6e72341b341bc16dd18da29a0b9d7986fb650163c66c1cceb5941265563e`.
+
+### Conditional B0 close-union bound near equation (5.81)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Theorem 1, equation (1.17), and the `Bol_(2 beta)` initial bound | `Boltzmann.Main.aeSpatialDensityBound_of_bolNormBounded`, `Boltzmann.Main.aeSpatialDensityBound_of_concreteMainInitialDataAssumptions` | Conditional on `LatticeBallsCover d`, converts the finite `Bol` norm into an almost-everywhere spatial-density bound.  The concrete theorem uses the density conjunct at weight `2 * beta`; the gradient conjunct remains in the supplied initial-data premise but is not consumed. |
+| Proposition 5.18, page 56 near (5.81), local mass around finitely many retained positions | `Boltzmann.Main.lintegral_initialCloseUnion_le_of_bolNormBounded` | Bounds the integral of `f0` over the union of closed epsilon-balls by `card(H)` times the exact `B0`--Gaussian constant, Euclidean unit-ball volume, and `epsilon^d`.  This is a corrected auxiliary estimate, not the inequality printed after (5.81). |
+| Definition 1.6 and its `A0`/small-epsilon regime, together with the desired power near (5.81) | `Boltzmann.Main.exists_pos_initialCloseUnion_lintegral_le_rpow_of_mainInitialData` | Fixes `d`, `beta`, `B0`, and `cardLogPower` before `epsilon0`; after the threshold it assumes the lattice cover, the complete concrete initial-data package, positive epsilon, and `card(H) <= |log epsilon|^cardLogPower`, then absorbs the fixed polylogarithm into `epsilon^d` to obtain `epsilon^(d-1/2)`. |
+
+This does not repair the source silently.  The printed step
+`|H1| * epsilon^(d-1) <= epsilon^(d-1/2)` has the wrong exponent direction;
+the Lean theorem instead proves the distinct corrected
+`C * card(H) * epsilon^d` bound and a conditional fixed-polylog absorption.
+`LatticeBallsCover d` holds exactly for `d <= 4` in the present Euclidean
+unit-ball model, leaving the all-dimensional theorem blocked.  The bridge
+from the paper's `A0` cap to the supplied fixed logarithmic power remained
+open at that B0-only checkpoint, and the zero-time and closed-time capstones
+do not yet carry the initial-data premise.  No cumulant, forest, rate,
+Proposition 5.18, or complete equation-(5.81) estimate follows.
+
+The source is frozen at 242 lines and 10957 bytes with SHA-256
+`55c40a637f5610b5e676030b1c3b32258b6bef1e41b7902782ecf6cd971121c0`.
+
+### Restricted nonzero-support bridge for equation (5.80)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.73) and the external `1_{H1 not~ H1}` factor in (5.79) | `Boltzmann.Estimates.retainedPairwiseNonoverlapIndicator`, `Boltzmann.Estimates.retainedPairwiseNonoverlapIndicator_ne_zero_iff` | Defines a candidate ENNReal `0`/`1` boundary with the printed non-strict condition `epsilon <= distance`; nonvanishing is equivalent to pairwise separation of the generic retained centers. |
+| Equations (5.73), (5.79), and the left product in (5.80) | `Boltzmann.Estimates.retainedTailCoverageIndicator`, `Boltzmann.Estimates.retainedTailCoverageIndicator_ne_zero_iff` | Defines the finite product of candidate `0`/`1` coverage factors with `distance <= epsilon`; its nonzero support is exactly coverage of every generic retained label by a tail label. |
+| The packing implication preceding (5.80) | `Boltzmann.Estimates.three_mul_initialLinkUpsilon_mul_retained_card_le_neighborSet_card_of_support` | Combines the two nonzero-support hypotheses with the frozen packing theorem to obtain `3 * upsilon * |P| <= |K|`.  It is not an unconditional pointwise equation-(5.80) theorem. |
+
+The molecule `initialLinkFactor` is not used: its far branch is positive for
+positive epsilon, so its nonzero support cannot encode coverage.  The new
+boundaries are restricted generic candidates rather than equalities with a
+tracked equation-(5.79) expression.  Explicit finite equivalences from `P`
+and `Q` to the paper's `H1` subtype and `[s+1:s+n]`, reindexing of the `K`
+sum, and the full pointwise zero/nonzero assembly are still missing.  The
+position interpretation also does not resolve equation (5.73)'s existing
+`z` notation ambiguity.  No forest, cumulant, (5.81)--(5.82), Proposition
+5.18, or zero-time rate conclusion follows.
+
+The source is frozen at 108 lines and 4830 bytes with SHA-256
+`1b292378acdc481f13dc47af0e17f7c7fd0c962437a8ba583eb796cc5cc5963a`.
+
+### Fixed-scale A0 polylogarithmic bridge
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6(3), equation (1.32), from `A_L` through the two `10*d` recurrences to `A_0` | `Boltzmann.Estimates.proposition518_A_zero_cast_le_absLog_rpow_fixedScales` | For fixed natural `d` and `L` preceding a later compatible parameter block, proves `(A 0 : Real) <= |log epsilon| ^ (((10*d)^2)^L : Real)`.  The exponent is formed in `Nat` and cast only at the outer `Real.rpow`; the terminal input is the lower floor bound `A_terminal_cast_le_log`. |
+| Proposition 5.18's `|Q0| <= A0` cap and a finite retained set | `Boltzmann.Estimates.proposition518_finset_card_cast_le_absLog_rpow_of_le_A_zero_fixedScales` | Consumes an explicit natural premise `H.card <= A 0` and derives the matching real polylogarithmic cardinality bound.  It does not derive the premise from the paper carrier. |
+
+No equality replaces `A_terminal_spec`'s floor semantics.  The module does
+not choose `d` or `L`, construct the Definition-1.6 hierarchy or a compatible
+parameter block, or prove `H.card <= A0`.  It supplies the fixed logarithmic
+exponent required by the B0 close-union threshold, but no public theorem yet
+composes both APIs into a one-stop endpoint.  The lattice-cover obstruction,
+page-carrier bridges, forest and cumulant analysis, Proposition 5.18, and the
+printed equation-(5.81) comparison remain open.
+
+The source is frozen at 100 lines and 4263 bytes with SHA-256
+`3262a5142dbc45524bf00124937765f2331214b10b67f280cfc8584dd83aeb68`.

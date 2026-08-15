@@ -391,7 +391,7 @@ These are proof dependencies, but not bibliography-supplied external inputs.
 | Change of variables, polar and spherical integration, and Jacobian formulas | Proposition 7.5, Propositions 9.1-9.3, and Section 14 | Background measure theory plus project-local collision-kernel lemmas. |
 | Multinomial and binomial identities | Sections 5.3-5.5 | Background mathlib results. |
 | Tree and forest enumeration bounds | Proposition 7.2 and page 172 | Internal finite-combinatorics theorems built from mathlib primitives. |
-| Euclidean packing bound used in the initial cumulants | Equation (5.80) and its proof | Internal geometry lemma. |
+| Euclidean packing bound used in the initial cumulants | Equation (5.80) and its proof | The exact conditional `3^d` open-ball packing and finite-counting core is proved.  Restricted generic `0`/`1` boundaries now turn their own nonzero support into the required separation and coverage hypotheses.  Page-level carrier equivalences, identification with the actual (5.79) factors, `K`-sum reindexing, and the full pointwise assembly remain internal. |
 | Generalized Gronwall estimate with kernel `(t-s)^(-1/2)` | Proposition A.1, page 189 | Background analysis lemma; project-local if absent from mathlib. |
 | Boltzmann mass conservation | Proof of Theorem 1 on page 62 | Internal kinetic theorem or reviewed solution-interface field. |
 | Piecewise injectivity and volume preservation of E/T collision strata | Appendix A, equations (A.1)-(A.2) | Internal hard-sphere theorem once the regularity and finite-collision inputs are supplied. |
@@ -3634,3 +3634,121 @@ unchanged.
 The source has SHA-256
 `ae05075cef20b42ae970401805fcb6e63d9ad5c4df9c1d174909df03c5375a75`
 and is 141 lines and 6104 bytes.
+
+## The equation-(5.80) packing core is proved, not assumed
+
+The three public declarations in `Proposition518Equation580Packing` are
+ordinary proved geometry and finite-counting facts.  They add no project
+axiom or external mathematical assumption.  The generic finite types `P` and
+`Q` are designed for the subtype selected by the paper's `H1` and its tail
+interval `[s+1:s+n]`; the explicit finite equivalences required for that
+specialization remain proof obligations.
+
+The packing theorem explicitly requires `0 < d` and `0 < epsilon`, pairwise
+retained-center separation by at least `epsilon`, and nearness to one fixed
+tail center.  It uses disjoint open balls of radius `epsilon / 2` inside the
+open ball of radius `3 * epsilon / 2`.  The final theorem additionally
+requires coverage of every retained label, and uses the proved identity
+`3 * initialLinkUpsilon d = (3^d)^{-1}`.  Formal dimension zero is not part of
+these public endpoints; the paper's `d >= 2` regime satisfies their dimension
+premise.
+
+The explicit separation and coverage premises are internal proof
+obligations, not silently accepted paper conclusions.  At this packing-only
+checkpoint a future consumer still had to derive them from the nonzero
+support of the external nonoverlap factor around (5.79) and the left
+indicator product in (5.80).  No pointwise inequality (5.80), forest or
+cumulant estimate, (5.81)--(5.82), Proposition 5.18, or zero-time rate was
+proved there.
+
+The source has SHA-256
+`e1cd6e72341b341bc16dd18da29a0b9d7986fb650163c66c1cceb5941265563e`
+and is 254 lines and 10844 bytes.
+
+## The corrected B0 close-union bound remains conditional
+
+The four public declarations in `Proposition518InitialCloseUnion` are proved
+theorems rather than trust-ledger assumptions.  They map equation (1.17)'s
+finite `Bol_(2*beta)` initial bound to an almost-everywhere spatial-density
+bound and then to the exact local-mass estimate
+`C(B0,beta,d) * card(H) * epsilon^d` for a finite union of closed balls.  The
+concrete initial-data premise still contains its gradient conjunct, although
+that conjunct is not consumed by these conclusions.
+
+The main analytic endpoint fixes `d`, positive `beta`, nonnegative `B0`, and
+`cardLogPower` before `epsilon0`.  Its later inputs include
+`LatticeBallsCover d`, the complete concrete initial-data premise, positive
+epsilon, and the explicit cardinality comparison
+`card(H) <= |log epsilon|^cardLogPower`.  Thus neither a cover witness nor an
+`A0`-to-polylog estimate is accepted silently.
+
+These conditions expose two genuine internal boundaries.  First,
+`latticeBallsCover_iff_dimension_le_four` shows that the present integer-
+lattice closed-unit-ball representation supplies the cover only for
+`d <= 4`; there is no all-dimensional consequence.  At that B0-only
+checkpoint, Definition 1.6's `A0` cap had not yet been transported to one
+fixed logarithmic power with the required dependency order.  The zero-time
+and closed-time capstones also do not quantify the concrete
+`initialDataAssumptions`, so the result is not wired into the existing
+explicit zero boundary.
+
+This is not the wrong-direction inequality printed after (5.81), and it
+proves no forest or cumulant estimate, Proposition 5.18, zero-time rate, or
+`ZeroTimeCorrelationBound`.  The source has SHA-256
+`55c40a637f5610b5e676030b1c3b32258b6bef1e41b7902782ecf6cd971121c0`
+and is 242 lines and 10957 bytes.
+
+## Restricted equation-(5.80) support is proved, not assumed
+
+The five declarations in `Proposition518Equation580SupportBridge` are proved
+representation boundaries and add no trust-ledger assumption.  The two
+ENNReal-valued candidate indicators take only values zero and one.  Their
+`ne_zero_iff` theorems preserve equation (5.73)'s two non-strict directions
+and expose exactly the separation and coverage propositions consumed by the
+packing theorem.
+
+The combined consumer still requires `0 < d`, `0 < epsilon`, and
+nonvanishing of both restricted factors.  In the paper route the separation
+factor is external to the tail integral in (5.79); the theorem therefore
+does not assert the bare (5.80) inequality away from that nonzero support.
+The positive far branch of `initialLinkFactor` cannot serve as the coverage
+product and is not used.
+
+No assumption identifies the generic finite carriers with the paper's `H1`
+subtype or tail interval, transports a tracked (5.79) object to these
+candidate boundaries, reindexes the sum over `K`, or supplies the full
+pointwise zero/nonzero split.  Those representation steps, the forest and
+cumulant analysis, (5.81)--(5.82), Proposition 5.18, and the zero-time rate
+remain internal obligations.
+
+The source has SHA-256
+`1b292378acdc481f13dc47af0e17f7c7fd0c962437a8ba583eb796cc5cc5963a`
+and is 108 lines and 4830 bytes.
+
+## The fixed A0 logarithmic exponent is proved, not assumed
+
+The two public declarations in `Proposition518InitialCapLog` are ordinary
+consequences of the exact natural-valued equation-(1.32) recurrences.  The
+exponent `((10 * d)^2)^L` is constructed in `Nat`; only its use as the outer
+power of `|log epsilon|` is cast to the real `Real.rpow` interface.  The proof
+uses `A_terminal_cast_le_log`, the lower half of the recorded floor semantics,
+and does not assume the false literal equality of a natural cap with an
+arbitrary real logarithm.
+
+Both declarations fix `d` and `L` before the later
+`Proposition325Parameters`, its compatibility proof, and its epsilon.  The
+second declaration additionally requires the natural premise
+`H.card <= parameters.A 0`; it transports but does not manufacture that
+premise.  No parameter hierarchy or compatible parameter block is assumed to
+exist by this module.
+
+The remaining obligations are internal: choose the paper parameters with
+their allowed dependencies, connect the page-level retained set to the
+natural `A0` cap, and combine this result with the conditional B0 close-union
+API.  No public one-stop composition currently exists.  The all-dimensional
+lattice-cover obstruction, forest and cumulant estimates, Proposition 5.18,
+and the printed comparison after (5.81) remain unresolved.
+
+The source has SHA-256
+`3262a5142dbc45524bf00124937765f2331214b10b67f280cfc8584dd83aeb68`
+and is 100 lines and 4263 bytes.
