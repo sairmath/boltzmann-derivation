@@ -19,14 +19,15 @@ So the `eps^d` is not assumed: it is the volume of a `d`-dimensional Euclidean
 ball, and the constant is the explicit one Mathlib computes,
 `sqrt(pi)^d / Gamma(d/2 + 1)`.
 
-What stays a hypothesis *here* is the bound on the spatial density.  Taking it
-directly, rather than routing it through the standing bound (1.29), keeps this
-file resting on the weaker and more primitive of the two assumptions, which is
-the safe direction.
+What stays a hypothesis *here* is the bound on the spatial density, and it is
+taken in its almost-everywhere form.  That is deliberate: an essential supremum
+controls a density only almost everywhere, so assuming more would put this file
+above what equation (1.16) provides.  The pointwise form implies it, so a caller
+holding the stronger bound loses nothing.
 
-It is derived, one file further on.  `MaxwellianDensity.lean` obtains it from a
-pointwise Maxwellian bound by integrating a Gaussian in velocity, which is the
-step (1.29) exists to supply.
+It is derived one file further on.  `MaxwellianDensity.lean` obtains it from the
+`L^infinity` Maxwellian bound by integrating a Gaussian in velocity, which is
+the step (1.29) exists to supply.
 
 Positive dimension is needed and is a hypothesis.  The ball-volume formula is
 stated for a nonempty index type, and in dimension zero the whole space is a
@@ -74,6 +75,21 @@ def SpatialDensityBound (f : Boltzmann.PhasePoint d → ℝ≥0∞) (rho : ℝ�
   ∀ x : Boltzmann.Position d,
     (∫⁻ v : Boltzmann.Velocity d, f (x, v) ∂volume) ≤ rho
 
+/-- The almost-everywhere form of the spatial density bound.
+
+This is what equation (1.16) yields, since an essential supremum controls the
+density only almost everywhere.  Every estimate below is stated against this
+weaker hypothesis; the pointwise form implies it. -/
+def AESpatialDensityBound (f : Boltzmann.PhasePoint d → ℝ≥0∞) (rho : ℝ≥0∞) :
+    Prop :=
+  ∀ᵐ x : Boltzmann.Position d ∂volume,
+    (∫⁻ v : Boltzmann.Velocity d, f (x, v) ∂volume) ≤ rho
+
+theorem SpatialDensityBound.ae {f : Boltzmann.PhasePoint d → ℝ≥0∞}
+    {rho : ℝ≥0∞} (h : SpatialDensityBound f rho) :
+    AESpatialDensityBound f rho :=
+  Filter.Eventually.of_forall h
+
 /-- The set of phase points whose position is within `eps` of a given point is
 a ball crossed with all velocities. -/
 theorem nearbySet_eq_prod (x₀ : Boltzmann.Position d) (ε : ℝ) :
@@ -87,7 +103,7 @@ theorem nearbySet_eq_prod (x₀ : Boltzmann.Position d) (ε : ℝ) :
 The mass of `f` within `eps` of a fixed position is at most the spatial-density
 bound times the volume of the ball, hence a constant times `eps^d`. -/
 theorem lintegral_nearby_le {f : Boltzmann.PhasePoint d → ℝ≥0∞}
-    (hf : Measurable f) {rho : ℝ≥0∞} (hrho : SpatialDensityBound f rho)
+    (hf : Measurable f) {rho : ℝ≥0∞} (hrho : AESpatialDensityBound f rho)
     (hd : 0 < d) (x₀ : Boltzmann.Position d) (ε : ℝ) :
     (∫⁻ z in {z : Boltzmann.PhasePoint d | dist z.1 x₀ < ε}, f z ∂volume) ≤
       rho * ((ENNReal.ofReal ε) ^ d * euclideanBallVolumeConstant d) := by
@@ -95,7 +111,7 @@ theorem lintegral_nearby_le {f : Boltzmann.PhasePoint d → ℝ≥0∞}
     ← Measure.restrict_prod_eq_prod_univ, lintegral_prod _ hf.aemeasurable]
   calc (∫⁻ x in ball x₀ ε, ∫⁻ v, f (x, v) ∂volume ∂volume)
       ≤ ∫⁻ _x in ball x₀ ε, rho ∂volume :=
-        lintegral_mono fun x ↦ hrho x
+        lintegral_mono_ae (ae_restrict_of_ae hrho)
     _ = rho * volume (ball x₀ ε) := by
         rw [setLIntegral_const, mul_comm]
     _ = rho * ((ENNReal.ofReal ε) ^ d * euclideanBallVolumeConstant d) := by
@@ -123,7 +139,7 @@ about `f` alone; the `eps^d` is the ball volume, and the constant is explicit
 given `rho` and the mass bound. -/
 theorem lintegral_closePairPhaseSet_le {f : Boltzmann.PhasePoint d → ℝ≥0∞}
     (hf : Measurable f) {rho mass : ℝ≥0∞}
-    (hrho : SpatialDensityBound f rho)
+    (hrho : AESpatialDensityBound f rho)
     (hmass : (∫⁻ z : Boltzmann.PhasePoint d, f z ∂volume) ≤ mass)
     (hd : 0 < d) (ε : ℝ) :
     (∫⁻ w in closePairPhaseSet d ε, f w.1 * f w.2 ∂volume) ≤
@@ -277,7 +293,7 @@ the spatial density of `f`, which is the primitive form of what the standing
 bound (1.29) provides. -/
 theorem closePairBound_of_spatialDensity {s : ℕ}
     {f : Boltzmann.PhasePoint d → ℝ≥0∞} (hf : Measurable f) {rho : ℝ≥0∞}
-    (hrho : SpatialDensityBound f rho)
+    (hrho : AESpatialDensityBound f rho)
     (hmass : (∫⁻ z : Boltzmann.PhasePoint d, f z ∂volume) = 1)
     (hd : 0 < d) (ε : ℝ) :
     ClosePairBound d s ε (Statistical.productDensity f)
@@ -300,7 +316,7 @@ unit mass, which is conservation of mass for the Boltzmann equation, and a
 bounded spatial density, which is what the standing bound (1.29) provides. -/
 theorem lintegral_productDensity_compl_nonoverlapSet_le_of_spatialDensity
     {s : ℕ} {f : Boltzmann.PhasePoint d → ℝ≥0∞} (hf : Measurable f)
-    {rho : ℝ≥0∞} (hrho : SpatialDensityBound f rho)
+    {rho : ℝ≥0∞} (hrho : AESpatialDensityBound f rho)
     (hmass : (∫⁻ z : Boltzmann.PhasePoint d, f z ∂volume) = 1)
     (hd : 0 < d) (ε : ℝ) :
     (∫⁻ z in (Boltzmann.nonoverlapSet d s ε)ᶜ,

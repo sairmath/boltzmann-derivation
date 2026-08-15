@@ -19,14 +19,11 @@ Both forms of the Maxwellian bound are treated.  The *pointwise* one gives a
 bound at every position; the `L^infinity` one that equation (1.16) actually
 prints gives it almost everywhere, and both are proved below.
 
-The difference is real and neither version hides it.  The pointwise hypothesis
-is strictly stronger than (1.16), so the conclusion at every position costs more
-than the source assumes; the essential-supremum version assumes exactly (1.16)
-and pays for it with an almost-everywhere conclusion.  Which one a caller wants
-depends on what the downstream argument can carry.  The excluded-overlap chain
-currently consumes the everywhere version, so switching it to the source's
-hypothesis would mean carrying almost-everywhere statements through it; that
-work is not done.
+The `L^infinity` version is the one that matters, since it is the source's own
+hypothesis, and the excluded-overlap chain runs on it: the estimates downstream
+are stated against the almost-everywhere spatial density bound, which is exactly
+what an essential supremum supplies.  The pointwise version is kept because it
+is often what a caller has, and it implies the other.
 
 The Gaussian mass is separated from the bound that uses it, so that the value
 computation and the estimate can be read independently.
@@ -149,7 +146,7 @@ theorem lintegral_productDensity_compl_nonoverlapSet_le_of_maxwellian
   have hbound := spatialDensityBound_of_maxwellian h
   rw [gaussianMass_eq hbeta] at hbound
   exact lintegral_productDensity_compl_nonoverlapSet_le_of_spatialDensity hf
-    hbound hmass hd ε
+    hbound.ae hmass hd ε
 
 /-! ## The essential-supremum form of the bound -/
 
@@ -219,6 +216,33 @@ theorem ae_spatialDensity_le_of_essSup {f : Boltzmann.PhasePoint d → ℝ≥0�
     _ = ENNReal.ofReal A * gaussianMass beta d := by
         rw [gaussianMass]
         exact lintegral_const_mul' _ _ ENNReal.ofReal_ne_top
+
+/-- **The excluded-overlap estimate from equation (1.16) itself.**
+
+The same conclusion as `lintegral_productDensity_compl_nonoverlapSet_le_of_maxwellian`,
+but assuming the `L^infinity` Maxwellian bound that the source prints rather than
+the strictly stronger pointwise one.
+
+This is the whole chain running on the source's own hypothesis.  Nothing in it
+changed: the estimates below the spatial density bound were already stated
+against the almost-everywhere form, which the essential supremum supplies. -/
+theorem lintegral_productDensity_compl_nonoverlapSet_le_of_essSup
+    {s : ℕ} {f : Boltzmann.PhasePoint d → ℝ≥0∞} (hf : Measurable f)
+    {A beta : ℝ} (hbeta : 0 < beta)
+    (h : essSup (fun z : Boltzmann.PhasePoint d ↦
+      maxwellianWeight beta z * f z) volume ≤ ENNReal.ofReal A)
+    (hmass : (∫⁻ z : Boltzmann.PhasePoint d, f z ∂volume) = 1)
+    (hd : 0 < d) (ε : ℝ) :
+    (∫⁻ z in (Boltzmann.nonoverlapSet d s ε)ᶜ,
+        Statistical.productDensity f z ∂volume) ≤
+      (s : ℝ≥0∞) ^ 2 *
+        ((ENNReal.ofReal A *
+            ENNReal.ofReal ((Real.pi / beta) ^ ((d : ℝ) / 2))) *
+          ((ENNReal.ofReal ε) ^ d * euclideanBallVolumeConstant d)) := by
+  have hbound := ae_spatialDensity_le_of_essSup hf h
+  rw [gaussianMass_eq hbeta] at hbound
+  exact lintegral_productDensity_compl_nonoverlapSet_le_of_spatialDensity hf
+    hbound hmass hd ε
 
 end
 
