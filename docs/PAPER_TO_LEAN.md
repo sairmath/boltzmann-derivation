@@ -1977,6 +1977,22 @@ Since the Lean parameter record supplies positivity of `tau` but no numerical
 `tau`--`epsilon` comparison, the closure remains an explicit premise rather
 than a theorem derived from the parameter record.
 
+`Boltzmann.Estimates.stepTwoPointwiseThresholdAtRate_of_log` supplies a
+representation bridge from an explicit per-layer logarithmic comparison to
+the exact pointwise boundary, and
+`Boltzmann.Estimates.stepTwoClosureAtRate_of_log` composes it with the finite
+budget closure.  The logarithmic future-layer sum follows equation (3.19) on
+locked-PDF page 34: it uses `Finset.Icc (k + 1) ell` and retains the factor `2`
+in `-2(d-1) Lambda_j^2 A_j`.  It is therefore a conservative derived boundary
+for the proved recursion, not an assertion that the printed-page-62 shorthand
+(which starts at layer zero and omits that factor) is verbatim identical.
+
+These two declarations fix `ctx`, `ell`, and `rho` before receiving the
+logarithmic inequalities.  They do not choose an epsilon threshold, interpret
+the qualitative hierarchy of Definition 1.6 and equation (1.33), construct a
+family in which `tau` varies with epsilon, or provide the uniform-time context
+family needed by Theorem 1.
+
 ### Final-rate allocation at the selected final time
 
 `Boltzmann.Estimates.FinalLayerExplicitBudgetClosureAtRate` is the exact scalar

@@ -53,7 +53,14 @@ both the generated input and `t_fin`; no uniform-time conclusion is frozen.
 The Step-2 layer sum also has a named conditional rate boundary.  The current
 parameter record does not imply that boundary, because it contains no
 quantitative `tau`--`epsilon` relation corresponding to the qualitative choice
-in equation (1.33).
+in equation (1.33).  The derived theorems
+`Boltzmann.Estimates.stepTwoPointwiseThresholdAtRate_of_log` and
+`Boltzmann.Estimates.stepTwoClosureAtRate_of_log` now give an explicit
+fixed-context sufficient logarithmic boundary.  They follow equation (3.19)
+on locked-PDF page 34, retaining its factor `2` and the positive-layer carrier,
+rather than identifying it with the factor-free layer-zero shorthand on
+printed page 62.  They construct no epsilon threshold, hierarchy, or
+uniform-time context family, so this does not freeze T-1.
 
 The selected-final-time chain now reaches the exact exponent `paperTheta d`
 under `FinalLayerPaperRateAllocation`.  That structure keeps the Step-2,
