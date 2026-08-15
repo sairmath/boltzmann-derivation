@@ -186,13 +186,16 @@ The approximation has mass at most that of the solution plus the remainder,
 which is the source's `‖f^A(t_fin)‖_{L^1} <= 1 + eps^theta` with the constant
 written out.
 
-The mass of the solution is a hypothesis.  Theorem 1 assumes `int f_0 = 1` and
-the source appeals to conservation of the `L^1` norm along the Boltzmann
-equation; this development proves that conservation, but for a mild solution,
-and the context's solution is a bare time-dependent density with no such
-structure attached.  Deriving the hypothesis would mean requiring the context to
-carry a mild-solution witness, which is a change to the interface rather than a
-consequence of it. -/
+The mass of the solution is a hypothesis, and it is now dischargeable.
+`Boltzmann.HardSphere.mildBoltzmannSolution_totalMass` gives exactly this
+equality for a solution carrying a mild-solution witness with unit initial mass,
+which is Theorem 1's `int f_0 = 1` together with conservation along the
+Boltzmann equation.
+
+It stays a hypothesis here rather than becoming a field of the context.  Adding
+the witness to `MainEstimateContext` would strengthen every statement that
+mentions the context, including those that do not need it; leaving it to the
+caller keeps this theorem applicable to a solution however its mass is known. -/
 theorem lintegral_abs_fA_le {ctx : MainEstimateContext d} {ell : ℕ}
     (hcov : LatticeBallsCover d) (h61 : Proposition61At ctx ell)
     (hfin : ∀ z : Boltzmann.PhasePoint d,

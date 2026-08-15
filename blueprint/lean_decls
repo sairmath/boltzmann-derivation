@@ -6689,3 +6689,5 @@ Boltzmann.Estimates.lintegral_ofReal_abs_sum_le
 Boltzmann.Estimates.measurable_oneParticleTensorComplement
 Boltzmann.Estimates.measurable_restrictPaperConfiguration
 Boltzmann.Estimates.lintegral_cumulantSum_le
+Boltzmann.HardSphere.totalMass_eq_ofReal_integral
+Boltzmann.HardSphere.mildBoltzmannSolution_totalMass
