@@ -218,6 +218,23 @@ The reviewed consumer source is 169 lines and 7514 bytes with SHA-256
 the reviewed final-assembly source is 690 lines and 32171 bytes with SHA-256
 `591023748521056e17f3be05a663b147993749a52282740baf49d265ce8e4f5d`.
 
+The Definition-1.6(1) final-time representation seam is now frozen at the
+conditional algebraic level.  Given an existing parameter block and the exact
+equation-(1.30) premise `tau = t / L`,
+`Proposition325Parameters.finalTime_eq_of_tau_eq_div` proves the stored
+`NNReal` terminal time equals `t`, and
+`MainEstimateContext.selectedTime_eq_of_tau_eq_div` proves the selected real
+time equals `(t : Real)`.  Neither declaration changes a theorem conclusion
+or introduces a new normalization.
+
+This freeze does not choose `L` or `tau`, encode their paper dependencies,
+prove the width identity or `tau < 1`, establish the interval subdivision,
+construct the `t = 0` positive-width case, or provide context rebasing and an
+arbitrary-time family.  It is independent of the bounded-width Step-2 result.
+Accordingly T-1 and every PLAN theorem statement remain unchanged and
+unfrozen.  The reviewed source is 57 lines and 2183 bytes with SHA-256
+`0aa9ff97c229ee284890206eb422f1a2fb96a224b9130ed297ddeb24deca4687`.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
