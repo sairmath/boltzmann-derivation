@@ -11842,17 +11842,49 @@ bare unconditional inequality printed as (5.80).
 This is still a candidate boundary intended for a later connection to the
 page-55 argument.  No tracked equation-(5.79) expression or RHS sum is
 identified.  The cross nonoverlap factor, Penrose factor, signs, integration
-domain, density tensor, and integration step are not transported, and the sum
-is not reindexed by `|K| = m`.  The spatial-position interpretation does not
-resolve the paper's `z` notation ambiguity.  At that checkpoint the complete
+domain, density tensor, and integration step are not transported.  At that
+Pointwise checkpoint the sum had not yet been reindexed by `|K| = m`; the
+CardinalityRegroup checkpoint below closes precisely that finite
+representation step and an abstract binomial majorization, but none of the
+missing analytic transport.  The spatial-position interpretation does not
+resolve the paper's `z` notation ambiguity.  The complete
 equations-(5.81)--(5.82) route, forest and cumulant estimates, Proposition
-5.18, and the zero-time rate remained open.  The later factorial-tail
-checkpoint below closes only the independent scalar-series audit.
+5.18, and the zero-time rate remain open.  The later factorial-tail checkpoint
+below closes only the independent scalar-series audit.
 
 The reviewed source
 `Boltzmann/Estimates/Proposition518Equation580Pointwise.lean` has SHA-256
 `86df7a4a05e8c65a76c75ae80defbadd8540b5c99911ab339142d8ed389f56d5`,
 281 lines, and 12643 bytes.
+
+## The candidate equation-(5.80) sum now has exact cardinality slices
+
+`equation580PaperCandidateSubsetSum_eq_cardinalitySlices` partitions the
+literal page-55 candidate powerset sum exactly by `m = |K|`.  Its outer
+carrier is the filtered range `m < n + 1`; each inner carrier is
+`powersetCard m` of the same tail-label universe.  The real cutoff
+`3 * initialLinkUpsilon d * |H1| <= m` and every non-strict interaction
+product are unchanged.
+
+`equation580PaperCandidateSubsetSum_le_cardinalityMajorant` is the matching
+abstract consumer.  A later caller supplies `B : ℕ → ℝ≥0∞` and proves
+that every admissible product for `K` is at most `B |K|`; the theorem then
+bounds the candidate by the filtered sum of
+`n.choose m * B m`.  It does not construct `B` or provide the analytic
+estimate needed to instantiate that premise.
+
+This checkpoint is finite combinatorics only.  It does not identify a tracked
+equation-(5.79) expression, exchange sums and integrals, prove measurability
+or a local-mass bound, split the activity, cancel the partition normalization
+`Z`, or connect the cardinality slices to the independent factorial tail.
+The paper's spatial-position ambiguity remains unresolved, and no forest,
+cumulant, Proposition-5.18, or zero-time estimate follows.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation580CardinalityRegroup.lean` has
+SHA-256
+`b4524f273b1d29c67ea32e03175a36a110e855af0aed4335431cba43b2c93bb3`,
+198 lines, and 8303 bytes.
 
 ## The scalar factorial tail occurring in equation (5.82) is now exact
 
@@ -11879,9 +11911,11 @@ The theorem does not select the paper dimension or combine its threshold with
 any other epsilon-smallness condition.
 
 This checkpoint is not a proof of printed equation (5.82).  It does not fix
-the wrong comparison after (5.81), construct `H1` or a cardinality bridge,
-connect the equation-(5.80) candidate, or transport `Z`, integrals, tensor
-densities, Fubini, signs, Penrose factors, `L2`, or forests.  The
+the wrong comparison after (5.81), construct `H1`, identify its cardinality
+with the factorial-tail index, supply a candidate-product majorant `B`, or
+connect the equation-(5.80) cardinality slices to the tail.  It does not
+transport `Z`, integrals, tensor densities, Fubini, signs, Penrose factors,
+`L2`, or forests.  The
 singleton/no-isolated-forest issue and empty-remainder absorption remain open,
 as do the full equations (5.81)--(5.82), Proposition 5.18, the zero-time
 rate, and the common-threshold assembly.

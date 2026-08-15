@@ -2814,16 +2814,35 @@ nonnegative version of the page-55 calculation.  No tracked equation-(5.79)
 integrand or RHS sum exists, and no equality between the candidate and such
 an object is asserted.  The cross nonoverlap factor, Penrose factor, signs,
 integration domain, density tensor, and integration are not transported.
-There is no reindexing by
-`|K| = m`, complement-domain factorization, or bridge to the next-page
-estimate.  The spatial-position interpretation leaves the `z` notation
-ambiguity unresolved.  At that checkpoint the complete
-equations-(5.81)--(5.82) route, forests, cumulants, Proposition 5.18, and the
-zero-time rate remained open.  The later scalar-tail checkpoint below does
-not connect this candidate to the next-page calculation.
+At that Pointwise checkpoint there was no reindexing by `|K| = m`; the later
+cardinality-regroup checkpoint below closes only that exact finite
+representation and its abstract majorant.  Complement-domain factorization
+and the bridge to the next-page estimate are still absent.  The
+spatial-position interpretation leaves the `z` notation ambiguity unresolved.
+The complete equations-(5.81)--(5.82) route, forests, cumulants, Proposition
+5.18, and the zero-time rate remain open.  The later scalar-tail checkpoint
+below does not connect this candidate to the next-page calculation.
 
 The source is frozen at 281 lines and 12643 bytes with SHA-256
 `86df7a4a05e8c65a76c75ae80defbadd8540b5c99911ab339142d8ed389f56d5`.
+
+### Cardinality slices and an abstract binomial majorant for (5.80)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.80), grouping its candidate subsets by `m = |K|` | `Boltzmann.Estimates.equation580PaperCandidateSubsetSum_eq_cardinalitySlices` | Repartitions the literal filtered powerset exactly as the filtered outer range `m < n + 1` and the inner carrier `powersetCard m` of the same tail-label universe.  The real cutoff and the complete non-strict interaction product are preserved verbatim. |
+| Equation (5.80), a later cardinality-dependent product estimate | `Boltzmann.Estimates.equation580PaperCandidateSubsetSum_le_cardinalityMajorant` | For an arbitrary `B : ℕ → ℝ≥0∞` and a caller-supplied bound of every admissible `K`-product by `B |K|`, proves the exact upper bound by the filtered sum of `n.choose m * B m`.  The theorem does not construct `B`. |
+
+This is an exact finite representation and a generic nonnegative majorization
+step.  It neither defines nor identifies an equation-(5.79) integrand.  It
+does not exchange the finite sum with an integral, prove measurability or a
+local-mass estimate, split the Boltzmann--Grad activity, cancel `Z`, or connect
+the abstract `B` to the independent factorial tail.  It also leaves the
+position-variable ambiguity unchanged and supplies no forest, cumulant,
+Proposition-5.18, or zero-time conclusion.
+
+The source is frozen at 198 lines and 8303 bytes with SHA-256
+`b4524f273b1d29c67ea32e03175a36a110e855af0aed4335431cba43b2c93bb3`.
 
 ### Factorial tail occurring in equation (5.82)
 
@@ -2836,8 +2855,9 @@ The source is frozen at 281 lines and 12643 bytes with SHA-256
 
 This is deliberately not named or recorded as a proof of printed equation
 (5.82).  It does not repair the wrong local-mass comparison following (5.81),
-identify `k` with the cardinality of a constructed `H1`, connect the
-equation-(5.80) candidate to an integrand, or transport the partition
+identify `k` with the cardinality of a constructed `H1`, supply the abstract
+candidate-product majorant `B`, connect the equation-(5.80) cardinality slices
+to an integrand or the tail, or transport the partition
 normalization, integral, tensor density, Fubini step, signs, Penrose factor,
 `L2`, or forest sum.  It provides no singleton/no-isolated-forest repair and
 no absorption of the empty-carrier remainder.  The full equations

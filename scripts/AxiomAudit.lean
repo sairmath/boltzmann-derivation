@@ -19,6 +19,7 @@ import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
 import Boltzmann.Estimates.PageSixtyTwoStepTwoLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
+import Boltzmann.Estimates.Proposition518Equation580CardinalityRegroup
 import Boltzmann.Estimates.Proposition518Equation580Packing
 import Boltzmann.Estimates.Proposition518Equation580PaperCarrier
 import Boltzmann.Estimates.Proposition518Equation580Pointwise
@@ -4924,6 +4925,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.equation580PaperCandidateSubsetSum_eq
 #print axioms Boltzmann.Estimates.equation580PaperNeighborSet_candidateProduct_eq_one
 #print axioms Boltzmann.Estimates.equation580PaperCandidateSubsetSum_pointwise_of_external_nonoverlap
+#print axioms Boltzmann.Estimates.equation580PaperCandidateSubsetSum_eq_cardinalitySlices
+#print axioms Boltzmann.Estimates.equation580PaperCandidateSubsetSum_le_cardinalityMajorant
 #print axioms Boltzmann.Estimates.equation582FactorialTail
 #print axioms Boltzmann.Estimates.equation582FactorialTail_eq_natCeilShifted
 #print axioms Boltzmann.Estimates.equation582FactorialTail_zero_eq_exp
