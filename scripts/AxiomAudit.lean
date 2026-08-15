@@ -4802,6 +4802,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.proposition325_A_eq_terminal_pow
 #print axioms Boltzmann.Estimates.proposition325_Lambda_eq_terminal_pow
 #print axioms Boltzmann.Estimates.exists_pos_stepTwoClosureAtRate_fixedScales
+#print axioms Boltzmann.Estimates.exists_pos_stepTwoClosureAtRate_boundedWidth
 #print axioms Boltzmann.Estimates.FinalLayerExplicitBudgetClosureAtRate
 #print axioms Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure
 #print axioms Boltzmann.Estimates.finalOneParticleGap
