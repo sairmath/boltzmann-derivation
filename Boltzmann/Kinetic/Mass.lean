@@ -56,6 +56,27 @@ theorem totalMass_mono {f g : NonnegativePhaseDensity d} (h : ∀ z, f z ≤ g z
     totalMass f ≤ totalMass g :=
   lintegral_mono h
 
+
+/-- Free transport as a measurable equivalence of phase space. -/
+def freeTransportMeasurableEquiv (t : ℝ) :
+    Boltzmann.PhasePoint d ≃ᵐ Boltzmann.PhasePoint d where
+  toEquiv := freeTransportEquiv t
+  measurable_toFun := measurable_freeTransport t
+  measurable_invFun := measurable_freeTransport (-t)
+
+/-- The real-valued analogue of mass invariance under transport: the Bochner
+integral of a transported density equals that of the density.
+
+Unlike the extended-nonnegative version this needs no measurability hypothesis,
+because the change of variables goes through a measurable embedding. -/
+theorem integral_transportDensity_toReal (t : ℝ)
+    (g : NonnegativePhaseDensity d) :
+    (∫ z : Boltzmann.PhasePoint d, (transportDensity t g z).toReal ∂volume) =
+      ∫ z : Boltzmann.PhasePoint d, (g z).toReal ∂volume :=
+  MeasurePreserving.integral_comp (measurePreserving_freeTransport (-t))
+    (freeTransportMeasurableEquiv (-t)).measurableEmbedding
+    (fun z ↦ (g z).toReal)
+
 end
 
 end Boltzmann.Kinetic
