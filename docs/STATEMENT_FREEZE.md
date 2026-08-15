@@ -73,9 +73,10 @@ consequence of Definition 1.6 and (1.32), not a numerical interpretation of
 
 The result does not choose the paper's `L`, `tauMax`, actual width, context, or
 other parameters; prove `tau = t_fin / L`; derive the upper-width condition;
-close Steps 3--5 or a common threshold; select a positive allocation rate; or
-produce the zero-time and arbitrary-time family.  These remaining nonclaims
-still prevent a freeze of T-1.  The reviewed source is 494 lines and 21217
+select a positive allocation rate; or produce the zero-time and arbitrary-time
+family.  At that Step-2 checkpoint, Steps 3--5 and the finite-sum absorption
+had not yet been closed by a bounded-width common threshold.  The remaining
+nonclaims still prevent a freeze of T-1.  The reviewed source is 494 lines and 21217
 bytes with SHA-256
 `e1cf9975722b3521672e25502356b6ef3d0dea5d05f98be816d092edde73270a`.
 
@@ -305,6 +306,45 @@ The generic-rate source is 214 lines and 11261 bytes with SHA-256
 `089753089f563394022f2e95a4137d722ddf66219382709b624b1d114f579a31`;
 the canonical-rate source is 190 lines and 9941 bytes with SHA-256
 `d28bcd10985fcd9d6d309625ab69ddd04d5405ea519c0db10f1710e40ffe7602`.
+
+## Bounded-width common and canonical scalar allocation thresholds
+
+The following derived declarations are frozen:
+
+- `Boltzmann.Estimates.exists_pos_finalLayerPaperRateAllocation_boundedWidth`;
+- `Boltzmann.Estimates.exists_pos_finalLayerPaperRateAllocation_boundedWidth_paperRates`.
+
+The generic statement fixes `d`, `L`, the positive upper width `tauMax`, its
+strict bound by one, the remaining scalar inputs, four allocation rates, and
+seven gaps before choosing `epsilon_0`.  The context follows the threshold;
+its actual positive width is related to `tauMax` by the exact non-strict
+real-cast comparison, and that comparison and all later context data follow
+`epsilon_0`.  The conclusion is the unchanged nonempty
+`FinalLayerPaperRateAllocation` for every natural `s` under the logarithmic
+cap.
+
+The threshold is the minimum of bounded-width Step 2, terminal Steps 3--5,
+and the five-power absorption gate.  The canonical statement specializes the
+four rates to the exact page-62 value `7 * paperThetaZero d / 10`, removes all
+seven gap premises, and preserves the same width order.  Its eight private
+rate helpers are unchanged and remain outside the public freeze surface.
+
+The two old fixed-scale declarations retain byte-for-byte identical
+signatures.  They are frozen as thin wrappers with `tauMax = tau`; the later
+context equality proves the required reflexive width inequality.  The scalar
+range still permits `s = 0`, while the paper requires `1 <= s`, and the exact
+`ENNReal.ofReal maxwellianA` field does not provide either `0 <= A` or the
+actual Maxwellian bound.
+
+These statements do not choose `L`, `tauMax`, or a later actual width; prove
+`tauMax < 1`, the later width comparison, or `tau = t_fin / L`; construct a
+context or analytic premise; cover `t = 0`; or provide an arbitrary-time
+family.  They freeze a conditional scalar threshold only, not T-1.
+
+The common source is 152 lines and 7398 bytes with SHA-256
+`e5830220a4bb4f8a3b16dbacc2d40951adc70bb997b03f518975009da6bf74ee`;
+the canonical source is 150 lines and 6456 bytes with SHA-256
+`f1a1d82bd53740600d2815a4cee45bd51c09f6e5feed0a4094ea094f489f491e`.
 
 ## Freeze protocol
 

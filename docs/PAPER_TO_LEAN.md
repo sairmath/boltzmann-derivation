@@ -2037,8 +2037,9 @@ its positive-layer carrier and factor `2`, rather than asserting verbatim
 equality with the layer-zero, factor-free shorthand on page 62.  It neither
 chooses `L`, `tauMax`, or the actual width, proves `tau = t_fin / L`, derives
 the upper-width condition, constructs compatible contexts, selects a positive
-rate, combines the Step-2--5 thresholds, nor provides a zero-time or
-uniform-time Theorem-1 family.  The reviewed module has SHA-256
+rate, or provides a zero-time or uniform-time Theorem-1 family.  At that
+Step-2 checkpoint, no common theorem yet combined the Step-2--5 thresholds
+through the bounded-width interface.  The reviewed module has SHA-256
 `e1cf9975722b3521672e25502356b6ef3d0dea5d05f98be816d092edde73270a`,
 494 lines, and 21217 bytes.
 
@@ -2431,3 +2432,39 @@ The generic-rate module is frozen at 214 lines and 11261 bytes with SHA-256
 `089753089f563394022f2e95a4137d722ddf66219382709b624b1d114f579a31`.
 The canonical-rate module is frozen at 190 lines and 9941 bytes with SHA-256
 `d28bcd10985fcd9d6d309625ab69ddd04d5405ea519c0db10f1710e40ffe7602`.
+
+### Bounded-width common and canonical scalar thresholds
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6, equations (1.30)-(1.33), and the five page-62 scalar contributions | `Boltzmann.Estimates.exists_pos_finalLayerPaperRateAllocation_boundedWidth` | Fixes `tauMax` and all other scalar inputs before `epsilon_0`, then quantifies the context and the exact real-cast comparison `ctx.parameters.tau <= tauMax`.  It takes the minimum of bounded-width Step 2, terminal Steps 3--5, and the five-power absorption threshold and concludes the unchanged `FinalLayerPaperRateAllocation`. |
+| Page-62 intermediate rate and equation (1.34) | `Boltzmann.Estimates.exists_pos_finalLayerPaperRateAllocation_boundedWidth_paperRates` | Specializes the four allocation rates to the exact formal value `7 * paperThetaZero d / 10`, equal to `(theta + theta_L) / 2`, and discharges all seven gaps while retaining the same bounded-width quantifier order. |
+
+In both statements the positive upper width and its strict upper bound by one
+precede the existential threshold.  The later `MainEstimateContext` already
+contains a positive actual width; its non-strict comparison with `tauMax`, the
+fixed-parameter equalities, its epsilon comparison, and `s` all follow
+`epsilon_0`.  Equality of actual and upper widths is allowed.
+
+The exact-width declarations retain byte-for-byte identical signatures and
+are derived by setting `tauMax` to their fixed `tau`.  This is an explicit
+representation bridge from equality to the reflexive width inequality, not a
+new scale choice.  The common proof otherwise leaves the terminal Steps 3--5
+and finite-sum thresholds unchanged, and the canonical proof leaves all eight
+private rate helpers unchanged.
+
+The scalar allocation permits `s = 0`; Theorem 1 still requires `1 <= s`.
+Its Step-5 field uses `ENNReal.ofReal maxwellianA`, so the Lean theorem neither
+adds nor proves the paper sign condition and does not supply the actual
+Maxwellian estimate.
+
+Neither theorem chooses `L`, `tauMax`, or an actual width; proves
+`tauMax < 1`, the later width comparison, or `tau = t_fin / L`; constructs a
+context or analytic premise; handles `t = 0`; or provides a uniform-time
+family.  These are conditional scalar thresholds, not the full page-62
+analytic closure or Theorem 1.
+
+The common source is frozen at 152 lines and 7398 bytes with SHA-256
+`e5830220a4bb4f8a3b16dbacc2d40951adc70bb997b03f518975009da6bf74ee`.
+The canonical source is frozen at 150 lines and 6456 bytes with SHA-256
+`f1a1d82bd53740600d2815a4cee45bd51c09f6e5feed0a4094ea094f489f491e`.
