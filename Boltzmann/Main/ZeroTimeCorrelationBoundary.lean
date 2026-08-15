@@ -13,11 +13,13 @@ equations (5.70)--(5.82), contains the initial cluster and cumulant analysis
 needed to prove such an estimate.
 
 This module does not prove the boundary from Definition 1.3, normalization,
-or the paper's `B0` initial bound.  The available sectorwise almost-everywhere
-zero-time identity is not silently transported through the tail integral and
-infinite series defining a correlation; that transport and the `B0`-dependent
-initial cumulant estimate remain open.  The bridge applies only to the
-generated original hard-sphere evolution and uses
+or the paper's `B0` initial bound.  The separate
+`Statistical.ZeroTimeCorrelationRepresentation` module now transports the
+sectorwise almost-everywhere zero-time identity through every tail integral
+and the literal factorial series.  It supplies an exact representation, not
+an upper bound; the `B0`-dependent initial cumulant estimate remains open.
+The bridge below applies only to the generated original hard-sphere evolution
+and uses
 `PaperBoltzmannSolution.initial_eq` to replace the supplied Boltzmann
 solution's value at zero by the fixed initial datum.  It makes no claim about
 arbitrary external evolutions.

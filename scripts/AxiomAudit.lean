@@ -30,6 +30,7 @@ import Boltzmann.Molecule.InitialLinkBoundaryConvention
 import Boltzmann.Molecule.InitialLinkFactorBounds
 import Boltzmann.Statistical.ContactBoundary
 import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
+import Boltzmann.Statistical.ZeroTimeCorrelationRepresentation
 import Boltzmann.Combinatorics.FiniteMultigraphIso
 import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
 import Boltzmann.HardSphere.InteractionIndicators
@@ -4880,3 +4881,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Statistical.nonoverlapSet_ae_eq_strict
 #print axioms Boltzmann.Statistical.nonoverlapIndicator_ae_eq_strict
 #print axioms Boltzmann.Molecule.initialLinkFactor_boundaryConvention_ae_eq
+#print axioms Boltzmann.Statistical.rescaledCorrelation_originalGrandCanonicalEvolution_zero_ae_eq_initialSeries
+#print axioms Boltzmann.Statistical.correlationErrorL1_originalGrandCanonicalEvolution_zero_eq_initialSeries
