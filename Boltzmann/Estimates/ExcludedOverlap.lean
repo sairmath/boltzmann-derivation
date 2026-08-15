@@ -22,17 +22,19 @@ that factor.  All of this is proved below, for an arbitrary nonnegative
 integrand rather than only for tensor products, since nothing in the argument
 uses the product structure.
 
-The analytic half is the two-particle estimate itself, and it is a hypothesis.
-That is where `eps^d` comes from -- it is the volume of the ball of radius `eps`
-that the close pair is confined to -- and where the constant `C` comes from, via
-the bound on the spatial density that the standing bound (1.29) supplies.  It is
-an internal proof obligation of the source, not an imported result, so it does
-not enter the external-input signature; it is simply not discharged yet.
+The analytic half is the two-particle estimate itself, and it is a hypothesis
+*here*.  That is where `eps^d` comes from -- it is the volume of the ball of
+radius `eps` that the close pair is confined to -- and where the constant `C`
+comes from, via the bound on the spatial density.
 
-The hypothesis below is stated about `s` particles because that is the shape the
-union bound consumes.  `Boltzmann/Estimates/PairFactorization.lean` proves that
-it follows from a genuinely two-particle bound, so a caller never has to supply
-the `s`-particle form directly.
+It is discharged elsewhere, not left open.  `PairFactorization.lean` reduces the
+`s`-particle hypothesis below to a two-particle one, and `TwoParticle.lean`
+proves that from a bound on the spatial density of `f` together with unit mass,
+computing the constant explicitly.  A caller therefore never has to supply the
+`s`-particle form directly.
+
+The hypothesis is stated about `s` particles here only because that is the shape
+the union bound consumes.
 
 The source's constant is written `C` under the Definition 1.6(2) convention,
 that is, an unspecified constant depending only on `(d, t_fin, beta, A, B)`.  It
