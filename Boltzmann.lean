@@ -25,6 +25,7 @@ import Boltzmann.Estimates.MaxwellianDensity
 import Boltzmann.Estimates.PageSixtyTwo
 import Boltzmann.Estimates.PageSixtyTwoCorrelationError
 import Boltzmann.Estimates.PageSixtyTwoFinalAssembly
+import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
 import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
 import Boltzmann.Estimates.PageSixtyTwoFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoFinalRateConstructors

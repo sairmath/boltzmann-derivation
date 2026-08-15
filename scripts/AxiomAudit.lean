@@ -1,6 +1,7 @@
 import Boltzmann
 import Boltzmann.Estimates.PageSixtyTwoCorrelationError
 import Boltzmann.Estimates.PageSixtyTwoFinalAssembly
+import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
 import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
 import Boltzmann.Estimates.PageSixtyTwoFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoFinalRateConstructors
@@ -4804,3 +4805,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Main.concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_of_rateAllocation
 #print axioms Boltzmann.Estimates.finalLayerStepFourBudget_le_epsilonPower_of_terminal
 #print axioms Boltzmann.Estimates.FinalLayerPaperRateAllocation.of_scalarBounds
+#print axioms Boltzmann.Estimates.exists_pos_finset_sum_ofReal_rpow_le_ofReal_rpow
+#print axioms Boltzmann.Estimates.exists_pos_finalLayerAllocatedPowers_le_paperTheta
