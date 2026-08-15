@@ -2727,14 +2727,16 @@ The source is frozen at 242 lines and 10957 bytes with SHA-256
 | The packing implication preceding (5.80) | `Boltzmann.Estimates.three_mul_initialLinkUpsilon_mul_retained_card_le_neighborSet_card_of_support` | Combines the two nonzero-support hypotheses with the frozen packing theorem to obtain `3 * upsilon * |P| <= |K|`.  It is not an unconditional pointwise equation-(5.80) theorem. |
 
 The molecule `initialLinkFactor` is not used: its far branch is positive for
-positive epsilon, so its nonzero support cannot encode coverage.  The new
-boundaries are restricted generic candidates rather than equalities with a
-tracked equation-(5.79) expression.  Explicit finite equivalences from `P`
-and `Q` to the paper's `H1` subtype and `[s+1:s+n]`, reindexing of the `K`
-sum, and the full pointwise zero/nonzero assembly are still missing.  The
-position interpretation also does not resolve equation (5.73)'s existing
-`z` notation ambiguity.  No forest, cumulant, (5.81)--(5.82), Proposition
-5.18, or zero-time rate conclusion follows.
+positive epsilon, so its nonzero support cannot encode coverage.  At that
+support-only checkpoint the new boundaries were restricted generic
+candidates rather than equalities with a tracked equation-(5.79) expression.
+Explicit finite equivalences from `P` and `Q` to the paper's `H1` subtype and
+`[s+1:s+n]` were still missing there.  The later paper-carrier checkpoint
+below closes those equivalences and the selected-`K` cardinality bridge, but
+does not reindex the full `K` sum or assemble the pointwise zero/nonzero
+cases.  The position interpretation also does not resolve equation (5.73)'s
+existing `z` notation ambiguity.  No forest, cumulant, (5.81)--(5.82),
+Proposition 5.18, or zero-time rate conclusion follows.
 
 The source is frozen at 108 lines and 4830 bytes with SHA-256
 `1b292378acdc481f13dc47af0e17f7c7fd0c962437a8ba583eb796cc5cc5963a`.
@@ -2748,11 +2750,54 @@ The source is frozen at 108 lines and 4830 bytes with SHA-256
 
 No equality replaces `A_terminal_spec`'s floor semantics.  The module does
 not choose `d` or `L`, construct the Definition-1.6 hierarchy or a compatible
-parameter block, or prove `H.card <= A0`.  It supplies the fixed logarithmic
-exponent required by the B0 close-union threshold, but no public theorem yet
-composes both APIs into a one-stop endpoint.  The lattice-cover obstruction,
-page-carrier bridges, forest and cumulant analysis, Proposition 5.18, and the
-printed equation-(5.81) comparison remain open.
+parameter block, or prove `H.card <= A0`.  At that A0-only checkpoint it
+supplied the fixed logarithmic exponent required by the B0 close-union
+threshold, but no public theorem yet composed both APIs into a one-stop
+endpoint.  The later fixed-scale composition below closes that API seam while
+retaining the lattice-cover and caller-premise boundaries.  Forest and
+cumulant analysis, Proposition 5.18, and the printed equation-(5.81)
+comparison remain open.
 
 The source is frozen at 100 lines and 4263 bytes with SHA-256
 `3262a5142dbc45524bf00124937765f2331214b10b67f280cfc8584dd83aeb68`.
+
+### Literal page carriers for the selected set before (5.80)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Proposition 5.18, printed page 55, `H1 subset [s]` and `[s+1:s+n]` before (5.80) | `Boltzmann.Estimates.Equation580RetainedLabel`, `Boltzmann.Estimates.Equation580TailLabel`, `Boltzmann.Estimates.equation580TailLabelEquivFin` | Keeps the retained carrier as the literal natural-number subtype selected by `H1`, keeps the tail carrier as `Finset.Icc (s+1) (s+n)`, and explicitly identifies only the tail interval with `Fin n`, including the empty interval. |
+| Proposition 5.18, the specific set `K` in the prose before (5.80) | `Boltzmann.Estimates.equation580PaperNeighborSet`, `Boltzmann.Estimates.equation580PaperNeighborSet_map_eq_retainedTailNeighborSet`, `Boltzmann.Estimates.retainedTailNeighborSet_card_eq_equation580PaperNeighborSet_card` | Defines the exact selected tail-neighbor set on the one-based carrier and proves its map and cardinality agree with the generic canonical-tail set.  This `K` is not the arbitrary powerset variable in the RHS sum. |
+| Equations (5.73), (5.79)--(5.80), on simultaneous nonzero support | `Boltzmann.Estimates.three_mul_initialLinkUpsilon_mul_H1_card_le_equation580PaperNeighborSet_card_of_support` | Specializes the support-aware packing theorem to the literal `H1` subtype and tail interval, preserving `0 < d`, `0 < epsilon`, the two nonzero candidate boundaries, and the exact conclusion `3 * upsilon * |H1| <= |K|`. |
+
+This closes the finite-carrier equivalences and the selected-`K` cardinality
+bridge only.  No production theorem proves the selected term's right-hand
+product equals one, embeds it into the nonnegative sum over all admissible
+subsets, or assembles the external nonoverlap zero/nonzero branches into the
+full pointwise inequality (5.80).  No tracked equation-(5.79) expression is
+identified.  The implementation projects configurations to spatial
+positions and explicitly records that this does not settle equation (5.73)'s
+`z` versus position ambiguity.  The forest, cumulant, (5.81)--(5.82),
+Proposition-5.18, and zero-rate obligations are unchanged.
+
+The source is frozen at 222 lines and 9929 bytes with SHA-256
+`dd16cee7b1d174ed3a8a42a68a409332827dc396e289ba2a685ee1d294a991c1`.
+
+### Fixed-scale A0-to-B0 close-union composition
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Theorem 1, equation (1.17); Definition 1.6(3), equation (1.32); Proposition 5.18 near (5.81) | `Boltzmann.Main.exists_pos_initialCloseUnion_lintegral_le_rpow_of_A_zero_fixedScales` | Fixes `d`, `L`, `beta`, and `B0` before one positive `epsilon0`; a later compatible parameter block supplies the same epsilon and natural `A 0` cap used throughout.  From an explicit `H.card <= A 0`, lattice cover, and concrete initial-data package it derives the closed-neighborhood integral bound `<= ofReal(epsilon^(d-1/2))`. |
+
+This is the public one-stop composition that was absent from the two preceding
+checkpoints.  It does not construct compatible parameters, prove
+`H.card <= A 0`, build `initialDataAssumptions`, or supply the cover.  The
+current cover is equivalent to `d <= 4`, so the paper's dimensions `d >= 5`
+remain blocked.  The gradient conjunct remains present but unused, and the
+zero-time/closed-time capstones do not yet carry the initial-data package.
+The result is the corrected fixed-polylog absorption of
+`C * card(H) * epsilon^d`; it is not the printed wrong-direction inequality
+after (5.81), a forest or cumulant theorem, Proposition 5.18, or a zero-time
+rate.
+
+The source is frozen at 82 lines and 3796 bytes with SHA-256
+`26e843358c17bc27fc6ebc30ee652678ad0623349ad33e81af045c11246c8fc1`.

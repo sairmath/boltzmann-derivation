@@ -20,6 +20,7 @@ import Boltzmann.Estimates.PageSixtyTwoStepTwoLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
 import Boltzmann.Estimates.Proposition518Equation580Packing
+import Boltzmann.Estimates.Proposition518Equation580PaperCarrier
 import Boltzmann.Estimates.Proposition518Equation580SupportBridge
 import Boltzmann.Estimates.Proposition518InitialCapLog
 import Boltzmann.Main.ClosedTimeContextFamily
@@ -29,6 +30,7 @@ import Boltzmann.Main.FinalLayerRateBridge
 import Boltzmann.Main.FinalLayerRateThresholdBridge
 import Boltzmann.Main.PositiveTimeContextFamily
 import Boltzmann.Main.Proposition518InitialCloseUnion
+import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Molecule.InitialLinkBoundaryConvention
 import Boltzmann.Molecule.InitialLinkFactorBounds
@@ -4908,3 +4910,11 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.three_mul_initialLinkUpsilon_mul_retained_card_le_neighborSet_card_of_support
 #print axioms Boltzmann.Estimates.proposition518_A_zero_cast_le_absLog_rpow_fixedScales
 #print axioms Boltzmann.Estimates.proposition518_finset_card_cast_le_absLog_rpow_of_le_A_zero_fixedScales
+#print axioms Boltzmann.Estimates.Equation580RetainedLabel
+#print axioms Boltzmann.Estimates.Equation580TailLabel
+#print axioms Boltzmann.Estimates.equation580TailLabelEquivFin
+#print axioms Boltzmann.Estimates.equation580PaperNeighborSet
+#print axioms Boltzmann.Estimates.equation580PaperNeighborSet_map_eq_retainedTailNeighborSet
+#print axioms Boltzmann.Estimates.retainedTailNeighborSet_card_eq_equation580PaperNeighborSet_card
+#print axioms Boltzmann.Estimates.three_mul_initialLinkUpsilon_mul_H1_card_le_equation580PaperNeighborSet_card_of_support
+#print axioms Boltzmann.Main.exists_pos_initialCloseUnion_lintegral_le_rpow_of_A_zero_fixedScales

@@ -11617,8 +11617,9 @@ The reviewed source
 `K` on printed page 55: for retained labels `P` and tail labels `Q`, it keeps
 exactly those `q : Q` lying at distance at most `epsilon` from some retained
 label.  Its intended paper specialization takes `P` to the subtype selected
-by `H1` and `Q` to the tail interval `[s+1:s+n]`; the explicit finite
-equivalences identifying those page-level carriers are not frozen here.
+by `H1` and `Q` to the tail interval `[s+1:s+n]`.  At that packing-only
+checkpoint, the explicit finite equivalences identifying those page-level
+carriers had not yet been frozen.
 
 `fintype_card_le_three_pow_of_separated_and_near` proves the geometric
 `3^d` multiplicity bound for `0 < d` and `0 < epsilon`.  Pairwise
@@ -11703,11 +11704,13 @@ product.  The selected molecule `initialLinkFactor` is intentionally absent:
 for positive epsilon its far branch is positive, so nonvanishing of that
 factor cannot imply coverage.
 
-This remains a restricted representation bridge.  The generic finite types
-`P` and `Q` have not been connected by explicit equivalences to the paper's
-`H1` subtype and tail interval `[s+1:s+n]`.  No theorem reindexes the sum over
-`K`, identifies the candidate boundaries with a tracked equation-(5.79)
-object, or assembles the complete pointwise zero/nonzero cases.  Thus the
+This was a restricted representation bridge.  At that support-only
+checkpoint, the generic finite types `P` and `Q` had not yet been connected
+by explicit equivalences to the paper's `H1` subtype and tail interval
+`[s+1:s+n]`.  No theorem there reindexed the sum over `K`, identified the
+candidate boundaries with a tracked equation-(5.79) object, or assembled the
+complete pointwise zero/nonzero cases.  The later paper-carrier checkpoint
+below closes only the finite-carrier and selected-`K` cardinality seam.  The
 bare pointwise inequality (5.80), forest and cumulant analysis,
 (5.81)--(5.82), Proposition 5.18, and the zero-time rate remain open.
 
@@ -11737,11 +11740,77 @@ passes an already supplied natural inequality `H.card <= A 0` through this
 bridge.  It does not prove that cardinality premise.  The module also does
 not choose `d` or `L`, construct the Definition-1.6 hierarchy or compatible
 parameters, prove a forest or cumulant estimate, Proposition 5.18, or the
-printed inequality after (5.81).  Although this supplies the fixed exponent
-needed by the conditional B0 close-union theorem, no public one-stop theorem
-currently composes the two checkpoints.
+printed inequality after (5.81).  At that A0-only checkpoint this supplied
+the fixed exponent needed by the conditional B0 close-union theorem, but no
+public one-stop theorem yet composed the two checkpoints.
 
 The reviewed source
 `Boltzmann/Estimates/Proposition518InitialCapLog.lean` has SHA-256
 `3262a5142dbc45524bf00124937765f2331214b10b67f280cfc8584dd83aeb68`,
 100 lines, and 4263 bytes.
+
+## The literal page carriers and selected K cardinality are now bridged
+
+`Equation580RetainedLabel H1` is the literal natural-number subtype selected
+by the paper set `H1 subset [s]`, while `Equation580TailLabel s n` is the
+literal one-based interval `Finset.Icc (s + 1) (s + n)`.
+`equation580TailLabelEquivFin` gives an exact equivalence from that interval
+to the canonical `Fin n` tail coordinates, including `n = 0`.  Private
+coordinate lemmas verify both blocks against `appendConfiguration`; the
+retained carrier is not silently replaced by `Fin`.
+
+`equation580PaperNeighborSet` is the specific set selected in the prose
+immediately before (5.80), not a generic summation variable.  The map theorem
+reindexes it through the tail equivalence, the cardinality theorem preserves
+its exact size, and
+`three_mul_initialLinkUpsilon_mul_H1_card_le_equation580PaperNeighborSet_card_of_support`
+specializes the existing support-aware packing theorem to these literal page
+carriers.  This closes the finite-carrier and selected-`K` cardinality bridge
+for the page-55 argument.
+
+It does not prove that the selected `K` contributes a product equal to one,
+embed that term into the full powerset sum on the right of (5.80), or assemble
+the external-nonoverlap zero and nonzero branches into a pointwise
+inequality.  There is still no tracked equation-(5.79) integrand or `K`-sum
+object.  The use of spatial positions is the same conservative candidate
+interpretation as the generic support bridge and does not decide the paper's
+`z` versus position notation.  Forests, cumulants, (5.81)--(5.82),
+Proposition 5.18, and the zero-time rate remain open.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation580PaperCarrier.lean` has SHA-256
+`dd16cee7b1d174ed3a8a42a68a409332827dc396e289ba2a685ee1d294a991c1`,
+222 lines, and 9929 bytes.
+
+## The fixed-scale A0-to-B0 close-union endpoint is now composed
+
+`exists_pos_initialCloseUnion_lintegral_le_rpow_of_A_zero_fixedScales`
+composes the exact Definition-1.6 equation-(1.32) natural hierarchy with the
+corrected B0 close-union threshold.  Fixed `d`, `L`, `beta`, and `B0`, followed
+by `2 <= d`, positive beta, and nonnegative `B0`, all precede one positive
+`epsilon0`.  A later compatible parameter block supplies the same epsilon
+used by the threshold comparison, its natural `A 0` cap, the closed
+neighborhoods, and the final `epsilon^(d-1/2)` power.  The finite set and the
+natural premise `H.card <= parameters.A 0`, followed by the gradient
+predicate, cover, initial density, complete initial-data premise, and anchor
+map, all remain after the threshold.
+
+This is now a public one-stop scalar and representation endpoint, but it is
+still conditional.  It does not construct the parameter hierarchy, prove
+the natural cardinality premise, construct the concrete initial-data
+package, or supply `LatticeBallsCover d`.  The present lattice cover is
+equivalent to `d <= 4`, so dimensions `d >= 5` remain blocked.  The gradient
+conjunct is retained inside `initialDataAssumptions` but is not consumed by
+the local-density estimate.  The zero-time and closed-time capstones still
+do not carry that initial-data package, so this theorem is not connected to
+`ZeroTimeCorrelationBound`.
+
+The endpoint proves the corrected `C * card(H) * epsilon^d` absorption route,
+not the wrong-direction comparison printed after (5.81).  It chooses no
+paper parameters, proves no forest or cumulant estimate, and supplies neither
+Proposition 5.18 nor a zero-time correlation rate.
+
+The reviewed source
+`Boltzmann/Main/Proposition518InitialCloseUnionFixedScales.lean` has SHA-256
+`26e843358c17bc27fc6ebc30ee652678ad0623349ad33e81af045c11246c8fc1`,
+82 lines, and 3796 bytes.

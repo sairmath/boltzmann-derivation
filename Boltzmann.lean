@@ -45,6 +45,7 @@ import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
 import Boltzmann.Estimates.PairFactorization
 import Boltzmann.Estimates.Proposition518Equation580Packing
+import Boltzmann.Estimates.Proposition518Equation580PaperCarrier
 import Boltzmann.Estimates.Proposition518Equation580SupportBridge
 import Boltzmann.Estimates.Proposition518InitialCapLog
 import Boltzmann.Estimates.TensorDifference
@@ -574,6 +575,7 @@ import Boltzmann.Main.FinalLayerRateBridge
 import Boltzmann.Main.FinalLayerRateThresholdBridge
 import Boltzmann.Main.PositiveTimeContextFamily
 import Boltzmann.Main.Proposition518InitialCloseUnion
+import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
 import Boltzmann.Main.StatementCandidate
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Molecule.AllODeletionNormalForm

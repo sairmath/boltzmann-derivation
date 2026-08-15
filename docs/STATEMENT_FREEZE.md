@@ -704,8 +704,8 @@ Their source map is Definition 1.6(3), Proposition 5.18 on printed pages
 label types `P` and `Q`, `retainedTailNeighborSet` is exactly the finite set
 of `q : Q` for which some `p : P` has distance at most `epsilon`.  The
 intended paper specialization takes `P` to the subtype selected by `H1` and
-`Q` to the tail interval `[s+1:s+n]`; this freeze does not yet construct the
-finite equivalences that identify those page-level carriers.
+`Q` to the tail interval `[s+1:s+n]`.  This packing-only freeze did not yet
+construct the finite equivalences that identify those page-level carriers.
 
 The packing theorem quantifies `d`, then assumes `0 < d`, fixes a finite type
 `P`, its center map and a fixed center, and then assumes `0 < epsilon`,
@@ -824,13 +824,15 @@ pointwise version of (5.80) is asserted.  The selected molecule
 `initialLinkFactor` is not the coverage indicator, because its far branch is
 positive for positive epsilon.
 
-The generic finite types `P` and `Q` are not yet connected by explicit
-equivalences to the page-level `H1` subtype and interval `[s+1:s+n]`.  No
-declaration identifies these candidates with an existing equation-(5.79)
-object, reindexes the sum over `K`, or assembles the full pointwise zero and
-nonzero branches.  The use of positions does not resolve equation (5.73)'s
-`z` notation ambiguity.  No forest, cumulant, (5.81)--(5.82), Proposition
-5.18, or zero-time rate conclusion is frozen.
+At this support-only freeze the generic finite types `P` and `Q` were not yet
+connected by explicit equivalences to the page-level `H1` subtype and
+interval `[s+1:s+n]`.  The later page-carrier freeze below closes those
+equivalences and the selected-neighbor-set cardinality bridge only.  No
+declaration identifies the candidate indicators with an existing
+equation-(5.79) object, reindexes the full sum over `K`, or assembles the
+pointwise zero and nonzero branches.  The use of positions does not resolve
+equation (5.73)'s `z` notation ambiguity.  No forest, cumulant,
+(5.81)--(5.82), Proposition 5.18, or zero-time rate conclusion is frozen.
 
 The source is frozen at 108 lines and 4830 bytes with SHA-256
 `1b292378acdc481f13dc47af0e17f7c7fd0c962437a8ba583eb796cc5cc5963a`.
@@ -867,11 +869,94 @@ No declaration chooses `d`, `L`, or the Definition-1.6 hierarchy, constructs
 a compatible parameter block, connects a page-level retained carrier to
 `A0`, or proves a forest, cumulant, Proposition-5.18, or printed-(5.81)
 conclusion.  The B0 close-union API can consume the resulting fixed exponent,
-but no public one-stop theorem currently composes the two checkpoints.  The
-dimension-five lattice-cover obstruction is unchanged.
+but at this A0-only freeze no public one-stop theorem yet composed the two
+checkpoints.  The later fixed-scale composition below closes that API seam.
+The dimension-five lattice-cover obstruction is unchanged.
 
 The source is frozen at 100 lines and 4263 bytes with SHA-256
 `3262a5142dbc45524bf00124937765f2331214b10b67f280cfc8584dd83aeb68`.
+
+## Literal equation-(5.80) paper-carrier freeze
+
+The following seven declarations are frozen:
+
+- `Boltzmann.Estimates.Equation580RetainedLabel`;
+- `Boltzmann.Estimates.Equation580TailLabel`;
+- `Boltzmann.Estimates.equation580TailLabelEquivFin`;
+- `Boltzmann.Estimates.equation580PaperNeighborSet`;
+- `Boltzmann.Estimates.equation580PaperNeighborSet_map_eq_retainedTailNeighborSet`;
+- `Boltzmann.Estimates.retainedTailNeighborSet_card_eq_equation580PaperNeighborSet_card`;
+- `Boltzmann.Estimates.three_mul_initialLinkUpsilon_mul_H1_card_le_equation580PaperNeighborSet_card_of_support`.
+
+Their source map is Proposition 5.18 on printed page 55, equation (5.73), the
+external and internal factors in (5.79), and the definition and cardinality
+argument immediately before (5.80).  For `H1 : PaperLabelSubset s`, the
+retained carrier is exactly the natural-number membership subtype.  The tail
+carrier is exactly the one-based subtype of `Finset.Icc (s + 1) (s + n)`.
+The public equivalence maps the latter to `Fin n`, with inverse printed label
+`s + 1 + i`; it remains valid for `n = 0`.  Seven private declarations supply
+the retained paper-label equivalence, coordinate projections, and exact
+`appendConfiguration` checks, and are not part of the public registry.
+
+`equation580PaperNeighborSet` is the specific neighbor set introduced in the
+sentence before (5.80), not the arbitrary subset variable on its right-hand
+side.  The map theorem sends it through the exact tail equivalence to the
+generic `retainedTailNeighborSet`, and the cardinality theorem preserves its
+size.  The final theorem assumes `0 < d`, `0 < epsilon`, and nonvanishing of
+the existing retained-pair and tail-coverage candidate indicators; its exact
+conclusion is
+`3 * initialLinkUpsilon d * H1.1.card <= equation580PaperNeighborSet.card`.
+
+This freeze closes only the explicit finite carriers and the selected-`K`
+cardinality specialization.  It does not prove that the selected `K` has
+right-hand product one, embed that term into the sum over all admissible
+subsets, or assemble the external zero and nonzero cases into the full
+pointwise inequality (5.80).  No tracked equation-(5.79) object is identified.
+The boundary projects phase points to positions as a conservative candidate
+interpretation and explicitly does not resolve equation (5.73)'s `z` versus
+spatial-position notation ambiguity.  No forest, cumulant, (5.81)--(5.82),
+Proposition 5.18, or zero-time rate is frozen.
+
+The source is frozen at 222 lines and 9929 bytes with SHA-256
+`dd16cee7b1d174ed3a8a42a68a409332827dc396e289ba2a685ee1d294a991c1`.
+
+## Fixed-scale A0-to-B0 close-union composition freeze
+
+The following declaration is frozen:
+
+- `Boltzmann.Main.exists_pos_initialCloseUnion_lintegral_le_rpow_of_A_zero_fixedScales`.
+
+Its source map is Theorem 1 on printed page 6 and equation (1.17), Definition
+1.6(3) and equation (1.32), and the corrected local-mass route near equations
+(5.81)--(5.82) in Proposition 5.18.  The theorem fixes `d`, `L`, `beta`, and
+`B0`, then assumes `2 <= d`, `0 < beta`, and `0 <= B0`, before asserting one
+`exists epsilon0 > 0`.  After that threshold it quantifies a
+`Proposition325Parameters` block, assumes `DimensionCompatible d`, exact
+`parameters.L = L`, and `parameters.epsilon <= epsilon0`, and then quantifies
+a finite set with the natural premise `H.card <= parameters.A 0`.  The
+gradient predicate, `LatticeBallsCover d`, initial density, complete concrete
+initial-data premise, and anchor map all follow the same threshold.
+
+The epsilon appearing in the parameter block is exactly the epsilon in the
+threshold comparison, neighborhood radii, logarithmic-cap bridge, and final
+conclusion.  The conclusion is the ENNReal integral over the finite union of
+closed epsilon-neighborhoods bounded by
+`ENNReal.ofReal (epsilon ^ (d - 1/2))`.  This is the public composition of the
+exact natural `A 0` representation with the corrected
+`C * card(H) * epsilon^d` absorption theorem; it is not the printed
+wrong-direction inequality following (5.81).
+
+The theorem constructs no compatible parameter block, cover witness,
+natural `H.card <= A 0` proof, or concrete initial-data package.  The cover
+premise is equivalent to `d <= 4` in the current representation, leaving
+paper dimensions `d >= 5` blocked.  The initial-data gradient conjunct is
+not consumed, and the existing zero-time and closed-time capstones do not
+carry the required initial-data package.  No parameter choice with allowed
+dependencies, forest, cumulant, Proposition-5.18, capstone, or zero-time rate
+is frozen.
+
+The source is frozen at 82 lines and 3796 bytes with SHA-256
+`26e843358c17bc27fc6ebc30ee652678ad0623349ad33e81af045c11246c8fc1`.
 
 ## Freeze protocol
 
