@@ -610,6 +610,7 @@ import Boltzmann.Molecule.Governing
 import Boltzmann.Molecule.GoverningSoundness
 import Boltzmann.Molecule.Incidence
 import Boltzmann.Molecule.InitialLink
+import Boltzmann.Molecule.InitialLinkBoundaryConvention
 import Boltzmann.Molecule.InitialLinkFactor
 import Boltzmann.Molecule.InitialLinkFactorBounds
 import Boltzmann.Molecule.Isomorphism
@@ -667,6 +668,7 @@ import Boltzmann.Spikes.GrandCanonical
 import Boltzmann.Spikes.MainEstimateContext
 import Boltzmann.Spikes.MoleculeRepresentation
 import Boltzmann.Statistical.ConfigurationAppend
+import Boltzmann.Statistical.ContactBoundary
 import Boltzmann.Statistical.Correlation
 import Boltzmann.Statistical.CorrelationError
 import Boltzmann.Statistical.GrandCanonical

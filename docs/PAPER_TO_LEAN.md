@@ -2585,8 +2585,9 @@ The closed-time source is frozen at 88 lines and 4169 bytes with SHA-256
 
 This checkpoint proves only the displayed representation, normalization, and
 scalar inequality.  It does not supply the forest or cumulant expansion of
-Proposition 5.18 and does not prove the zero-time estimate.  The exact source
-route remains obstructed by seven locked-text issues: overlap of the `<=`
+Proposition 5.18 and does not prove the zero-time estimate.  At that
+checkpoint, the exact source route remained obstructed by seven locked-text
+issues: overlap of the `<=`
 and `>=` contact branches; `x`/`z` position notation; external-coordinate
 dependence in (5.79); the wrong-direction exponent inequality and implicit
 Definition-1.6/`A0`/smallness input after (5.81); the empty-`H1` failure of
@@ -2599,3 +2600,30 @@ The statistical source is frozen at 79 lines and 3318 bytes with SHA-256
 The molecular source is frozen at 34 lines and 1363 bytes with SHA-256
 `43dd17e7a2cb3762681e9f8e6b6b07fb2c014f268daf9454d7b7b2a503aabaaa`.
 The explicit zero-time boundary and T-1 both remain open.
+
+### Contact-boundary almost-everywhere bridge
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.1, equation (1.1) | `Boltzmann.Statistical.configurationContactSet_volume_zero` | For positive epsilon, exact position contact for any fixed pair of labels has zero full labeled-configuration volume. |
+| Definition 1.1, equation (1.1) | `Boltzmann.Statistical.nonoverlapSet_ae_eq_strict` | The printed closed nonoverlap domain and the strict-distance domain are equal almost everywhere; no pointwise definition is replaced. |
+| Definition 1.1, equation (1.1) | `Boltzmann.Statistical.nonoverlapIndicator_ae_eq_strict` | The existing closed-domain indicator and the inline strict-domain characteristic function are equal almost everywhere and therefore interchangeable inside suitable integrals. |
+| Equations (5.72)--(5.73), referring to equation (3.9), and the contact seam in (5.76) | `Boltzmann.Molecule.initialLinkFactor_boundaryConvention_ae_eq` | Every two deterministic per-link choices give almost-everywhere equal complete finite products for positive epsilon.  The printed relation remains multivalued at contact. |
+
+This closes only the almost-everywhere part of the first recorded obstacle.
+The pointwise identity used around (5.76) is still false at equality, and any
+pointwise forest or inclusion--exclusion expansion must select or carry an
+explicit representative.  The position-based bridge also does not decide
+whether the paper's `z` in (5.73) means the position `x`, so obstacle 2 and
+obstacles 3--7 remain unchanged.
+
+No Proposition-5.18 forest expansion, cumulant bound, zero-time rate, or
+infinite-series transport is obtained.  The null-set result happens to hold
+in formal dimension zero, but the paper regime is `d >= 2`, so this is not a
+new paper-facing dimension-zero claim.  The explicit zero boundary and T-1
+remain open.
+
+The statistical source is frozen at 286 lines and 11042 bytes with SHA-256
+`e4837e11c04cdf28b40c53acfdbd757aed1d76f7c7d6e91bd5884237775a45f6`.
+The molecular source is frozen at 97 lines and 4276 bytes with SHA-256
+`bed13fc2aa9a00fb94afa7bc18611c07961966933a1c8af9ce0ae31477dc6c34`.
