@@ -4160,10 +4160,12 @@ factors from (5.79), a selected/complement coordinate factorization, or a
 residual sector.  The later fixed-`K` theorem below now gives that conditional
 factorization and the canonical `D_(n - K.card)` residual sector for one
 supplied subset.  It does not supply the corrected local factor or printed
-third line of (5.81), instantiate `B`, establish `f_A(0) = f0`, or assemble
-activity, `Z`, a factorial tail, a forest, a cumulant, Proposition 5.18, or a
-zero-time bound.  The private measurability helper is sealed and adds no
-trust-ledger entry.
+third line of (5.81).  At that later checkpoint it still did not instantiate
+`B`; the integrated fixed-`K` theorem below now supplies that cardwise
+composition.  It does not establish `f_A(0) = f0` or assemble activity, `Z`,
+a factorial tail, a forest, a cumulant, Proposition 5.18, or a zero-time
+bound.  The private measurability helper is sealed and adds no trust-ledger
+entry.
 
 The source has SHA-256
 `a5b11cce793da61e873848a7e76f6c3cd55ba76aef289a55f443242c158a96aa`
@@ -4187,16 +4189,47 @@ visible weakening of the integration domain, not an assumption or a pointwise
 repair.  The cases `n = 0`, `K = empty`, and `H1 = empty` remain in scope, and
 their empty products or zero-coordinate sectors are not absorbed.
 
-The theorem does not instantiate the integrated cardinality majorant `B`,
-derive a local-mass bound or the printed third line of (5.81), construct
-paper parameters, identify `f_A(0)` with `f0`, or connect the candidate to the
-full equation-(5.79) integrand.  Activity and partition-function algebra,
-factorial tails, forests, cumulants, Proposition 5.18, and the zero-time rate
-remain separate.  Seven implementation declarations are private and are not
-registered.  The closed `<=` contact convention is retained, so the source
-contact-branch and phase-`z` versus spatial-position ambiguities are not
-resolved here.
+This theorem alone does not instantiate the integrated cardinality majorant
+`B`; the integrated fixed-`K` theorem below now does so by direct composition.
+Neither theorem derives a local-mass bound or the printed third line of
+(5.81), constructs paper parameters, identifies `f_A(0)` with `f0`, or
+connects the candidate to the full equation-(5.79) integrand.  Activity and
+partition-function algebra, factorial tails, forests, cumulants, Proposition
+5.18, and the zero-time rate remain separate.  Seven implementation
+declarations are private and are not registered.  The closed `<=` contact
+convention is retained, so the source contact-branch and phase-`z` versus
+spatial-position ambiguities are not resolved here.
 
 The source has SHA-256
 `67a92041dd56e5bb745b16e2868693e02ae1d678a2b86f2ced3216a5fc1723e2`
 and is 358 lines and 15999 bytes.
+
+## The integrated cardwise factorization adds no premise beyond measurability
+
+`equation580PaperCandidateIntegral_le_closeUnionCardinalityMajorant` fixes
+arbitrary `d`, `s`, `n`, retained subset `H1`, paper configuration `z`, real
+`epsilon`, and supplied density `f0`; its sole analytic premise is
+`Measurable f0`.  No dimension lower bound, epsilon positivity or smallness,
+cutoff witness, `A0`, `B0`, or `LatticeBallsCover` is assumed.
+
+The theorem internally instantiates the earlier explicit `B m` premise by the
+closed-neighbor-union mass to power `m` times the exact product-density
+integral on `D_(n - m)^epsilon`.  It retains the outer `range (n + 1)`, the
+unchanged real cutoff, and `n.choose m`.  The case `n = 0` remains in the
+statement.  The `m = 0` term and underlying `K = empty` slice are retained
+only when admitted by the cutoff, and `H1 = empty` is not excluded.
+Selected-selected and selected-complement constraints are discarded while
+complement nonoverlap remains in the residual sector.
+
+No new majorant premise is hidden, but no local-mass or residual-sector bound
+is proved either.  The theorem does not identify equation (5.79), transport
+its external retained factor, cumulant or Penrose factor, signs, or retained
+density, prove the printed third line of (5.81), construct `H1` or its cutoff,
+or identify `f_A(0)` with `f0`.  Activity, partition normalization, the
+factorial tail, forests, cumulants, Proposition 5.18, and the zero-time rate
+remain separate.  The source adds no private declaration and retains the
+closed-contact and spatial-position conventions of the candidate.
+
+The source has SHA-256
+`1ce79ca0e7c5a9ebbbc04a83644fb336e987a286113e83b1e132de96af1a5da6`
+and is 75 lines and 3550 bytes.
