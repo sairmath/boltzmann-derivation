@@ -294,6 +294,36 @@ theorem integral_collisionOperator_eq_zero {f : NonnegativePhaseDensity d} (hf :
     integral_toReal (measurable_collisionLoss_marginal hf x).aemeasurable hLlt, lintegral_collisionGain_eq_collisionLoss hf x,
     sub_self]
 
+set_option maxHeartbeats 1000000 in
+/-- The collision operator integrates to zero over the whole phase point, not
+just over the velocity.
+
+This is the velocity statement integrated over positions.  The product
+integrability is a hypothesis because Fubini needs it and nothing here supplies
+it; the per-position integrability hypotheses are the ones the velocity
+statement already required. -/
+theorem integral_collisionOperator_phase_eq_zero {f : NonnegativePhaseDensity d} (hf : Measurable f)
+    (hfin : ∀ (x : Boltzmann.Position d) (v : Boltzmann.Velocity d),
+      CollisionIntegralsFinite f x v)
+    (hgainInt : ∀ x : Boltzmann.Position d,
+      Integrable (fun v : Boltzmann.Velocity d ↦
+        (collisionGain f x v).toReal) volume)
+    (hlossInt : ∀ x : Boltzmann.Position d,
+      Integrable (fun v : Boltzmann.Velocity d ↦
+        (collisionLoss f x v).toReal) volume)
+    (hprod : Integrable (fun z : Boltzmann.PhasePoint d ↦
+      collisionOperator f z.1 z.2 (hfin z.1 z.2))
+      (volume.prod volume)) :
+    (∫ z : Boltzmann.PhasePoint d,
+        collisionOperator f z.1 z.2 (hfin z.1 z.2) ∂volume) = 0 := by
+  rw [Measure.volume_eq_prod, integral_prod _ hprod]
+  have inner : ∀ x : Boltzmann.Position d,
+      (∫ v : Boltzmann.Velocity d,
+        collisionOperator f x v (hfin x v) ∂volume) = 0 :=
+    fun x ↦ integral_collisionOperator_eq_zero hf x (hfin x)
+      (hgainInt x) (hlossInt x)
+  simp [inner]
+
 end
 
 end Boltzmann.HardSphere

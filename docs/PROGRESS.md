@@ -9716,3 +9716,35 @@ exist is a statement that mass at time `t` equals mass at time `0`, which would
 have to combine them along a solution and is not attempted here.
 
 Proposition 5.12 remains open.
+
+## Two ingredients for combining the halves of mass conservation
+
+Combining the transport and collision halves along a solution turns out to need
+four things, not one.  Two of them are landed here; the other two are named.
+
+The Duhamel identity is a real-valued pointwise statement, so combining it with
+the mass results means integrating it over phase space.  That immediately needs
+real-valued versions of both halves, and it needs two Fubini interchanges: one
+between the phase integral and the time integral, and one inside the collision
+term between position and velocity.
+
+`integral_transportDensity_toReal` is the real-valued transport half.  It needs
+no measurability hypothesis, unlike the extended-nonnegative version, because
+the change of variables goes through a measurable embedding rather than through
+a lower Lebesgue integral -- and building that embedding meant giving free
+transport its measurable-equivalence form, which is now available on its own.
+
+`integral_collisionOperator_phase_eq_zero` is the collision half over the whole
+phase point rather than over the velocity at a fixed position.  That is the
+velocity statement integrated over positions, and the position-velocity Fubini
+is the first of the two interchanges.  Its integrability hypothesis is explicit,
+because Fubini needs it and nothing in the development supplies it.
+
+What is not done, and what the combination still requires: the interchange
+between the phase integral and the Duhamel time integral, and a change of
+variables inside the time integral, since the Duhamel integrand reads the
+collision operator at the back-transported point rather than at the point being
+integrated.  Both are foreseeable rather than uncertain, but neither is written,
+and no statement relating mass at time `t` to mass at time `0` exists.
+
+Proposition 5.12 remains open.

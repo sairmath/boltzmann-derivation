@@ -4587,3 +4587,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.measurable_collisionGain_marginal
 #print axioms Boltzmann.HardSphere.measurable_collisionLoss_marginal
 #print axioms Boltzmann.HardSphere.integral_collisionOperator_eq_zero
+#print axioms Boltzmann.Kinetic.freeTransportMeasurableEquiv
+#print axioms Boltzmann.Kinetic.integral_transportDensity_toReal
+#print axioms Boltzmann.HardSphere.integral_collisionOperator_phase_eq_zero
