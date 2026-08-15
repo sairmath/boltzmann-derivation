@@ -4730,3 +4730,10 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.lintegral_abs_fA_sub_solution_le
 #print axioms Boltzmann.Estimates.lintegral_abs_fA_le
 #print axioms Boltzmann.Estimates.tensorPowerGap_le
+#print axioms Boltzmann.Estimates.lintegral_split_prod_mul
+#print axioms Boltzmann.Estimates.paperLabelSubtypeEquiv
+#print axioms Boltzmann.Estimates.labelSubtypeCongr
+#print axioms Boltzmann.Estimates.measurePreserving_labelSubtypeCongr
+#print axioms Boltzmann.Estimates.labelSubtypeCongr_apply
+#print axioms Boltzmann.Estimates.oneParticleTensorComplement_eq_prod
+#print axioms Boltzmann.Estimates.lintegral_cumulantTerm_eq
