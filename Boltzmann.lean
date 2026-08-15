@@ -613,6 +613,7 @@ import Boltzmann.Molecule.InitialLink
 import Boltzmann.Molecule.InitialLinkBoundaryConvention
 import Boltzmann.Molecule.InitialLinkFactor
 import Boltzmann.Molecule.InitialLinkFactorBounds
+import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
 import Boltzmann.Molecule.Isomorphism
 import Boltzmann.Molecule.Labeling
 import Boltzmann.Molecule.Layering

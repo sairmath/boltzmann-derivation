@@ -28,6 +28,7 @@ import Boltzmann.Main.PositiveTimeContextFamily
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Molecule.InitialLinkBoundaryConvention
 import Boltzmann.Molecule.InitialLinkFactorBounds
+import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
 import Boltzmann.Statistical.ContactBoundary
 import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
 import Boltzmann.Statistical.ZeroTimeCorrelationRepresentation
@@ -4883,3 +4884,9 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.initialLinkFactor_boundaryConvention_ae_eq
 #print axioms Boltzmann.Statistical.rescaledCorrelation_originalGrandCanonicalEvolution_zero_ae_eq_initialSeries
 #print axioms Boltzmann.Statistical.correlationErrorL1_originalGrandCanonicalEvolution_zero_eq_initialSeries
+#print axioms Boltzmann.Molecule.InitialLinkData.DistinctEdge
+#print axioms Boltzmann.Molecule.InitialLinkData.distinctEdgeEquivCompleteGraphEdgeSet
+#print axioms Boltzmann.Molecule.InitialLinkData.simpleGraph
+#print axioms Boltzmann.Molecule.InitialLinkData.simpleGraph_edgeSet_eq_linkPairFinset_iff
+#print axioms Boltzmann.Molecule.InitialLinkData.WellFormed.linkEquivLinkPairFinset
+#print axioms Boltzmann.Molecule.InitialLinkData.initialLinkFactor_eq_prod_linkPairFinsetSubtype

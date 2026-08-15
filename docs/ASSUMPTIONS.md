@@ -3563,8 +3563,8 @@ needs an explicit representative or convention.
 
 The proof interprets separation through particle positions and therefore
 does not resolve the paper's `x`/`z` ambiguity.  The external-variable,
-exponent/smallness, empty-tail, singleton-forest, and carrier issues remain
-ordinary open proof or source-formulation obligations.  The contact-boundary
+exponent/smallness, empty-tail, singleton-forest, and carrier issues remained
+ordinary open proof or source-formulation obligations at that checkpoint.  The contact-boundary
 checkpoint accepted and proved no forest majorant, cumulant estimate,
 Proposition 5.18, zero-time rate, or infinite-series transport.
 `ZeroTimeCorrelationBound` remains explicit, and
@@ -3606,3 +3606,31 @@ and is 166 lines and 7392 bytes.  The doc-only current version of
 `69c291ee468d3aac9c80e86dc622faab8bf9700a981e0b5c9b9e773ebb38dd45`
 and is 76 lines and 3478 bytes; its theorem declarations, proofs, and imports
 are unchanged from the historical `041d5f27...` checkpoint.
+
+## The simple-edge carrier adds a condition, not an assumption
+
+The six declarations in `InitialLinkSimpleEdgeCarrier` are ordinary proved
+implementation and reindexing facts.  They add no project axiom and do not
+accept diagonal-freeness as paper mathematics.  Instead,
+`simpleGraph_edgeSet_eq_linkPairFinset_iff` states exactly that the
+`SimpleGraph.fromEdgeSet` extraction is lossless if and only if every raw
+initial-link pair is non-diagonal.  A caller wishing to use the lossless
+direction must prove that explicit condition.
+
+`InitialLinkData.WellFormed` supplies only injectivity of the raw link-to-pair
+map.  Its new equivalence therefore identifies each raw identity with its
+actual finite pair image without proving that image lies outside the
+diagonal.  The factor reindexing retains the unique raw identity and its
+boundary choice, so no endpoint-only convention is assumed.
+
+The source map is Definition 3.1(3), equations (3.9) and (5.72), and equation
+(5.77).  Nothing identifies the unordered Lean carrier with the paper's
+possibly ordered `(p,p')` notation or with its Penrose `E`.  No
+diagonal-freeness, forest, acyclicity, no-isolated-vertex, or singleton result
+is accepted or proved.  Thus obstacle 7 has a conditional Lean refinement
+but remains a paper representation obstruction; the other six obstacles are
+unchanged.
+
+The source has SHA-256
+`ae05075cef20b42ae970401805fcb6e63d9ad5c4df9c1d174909df03c5375a75`
+and is 141 lines and 6104 bytes.
