@@ -10097,3 +10097,44 @@ one is obtained as its norm.
 The claim in the previous file that the spatial density bound is "taken directly
 rather than routed through" the standing bound is now qualified: it is still
 taken directly there, and derived one file further on.
+
+## Comparing two tensor products in `L^1`
+
+Page 62 replaces the approximation by the solution inside a tensor product, at a
+cost controlled by the one-particle difference.  That estimate is now proved:
+if `f` and `g` both have `L^1` mass at most `M`, then
+
+```text
+‖ f^{otimes(s+1)} - g^{otimes(s+1)} ‖_{L1} <= (s+1) M^s ‖f - g‖_{L1}.
+```
+
+The proof is the telescoping identity `A a - B b = A(a-b) + (A-B) b` applied one
+coordinate at a time.  Each induction step splits off the first particle,
+bounds the difference pointwise by the two products, and integrates each of them
+through the product measure.  Nothing is specific to phase space; what is used
+is that the configuration measure is a product.
+
+Two representation decisions are worth recording.
+
+The densities compared are real valued, not extended nonnegative.  That is
+forced by the statement: extended-nonnegative values have no subtraction, and
+the printed quantity is the norm of a difference.  It also matches the existing
+objects, since the approximation `f^A` of Proposition 3.25 is already real
+valued.  The norm is the extended-nonnegative integral of the absolute value,
+the same convention the configuration `L^1` norms already use.
+
+The bound is stated for `s+1` particles rather than for `s`.  With `s` the
+exponent would be `s-1` in the natural numbers, which truncates at zero and
+makes the induction step false as stated; the `s+1` form carries the same
+content with no truncation.
+
+A real-valued form of the product-mass identity was needed and is proved by
+pushing the absolute value through the product, which reduces it to the
+extended-nonnegative identity already available at an arbitrary finite index.
+
+## Where the page-62 assembly stands
+
+Of its three ingredients, two are now proved.  The excluded-overlap error is
+complete with an explicit constant, and the tensor-product comparison is
+complete.  What remains is the iteration of the layer error (3.19), which is
+untouched.  The assembly itself is still not attempted.
