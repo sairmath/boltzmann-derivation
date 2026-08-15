@@ -4745,3 +4745,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.mildBoltzmannSolution_totalMass
 #print axioms Boltzmann.Estimates.ae_le_gaussian_of_essSup
 #print axioms Boltzmann.Estimates.ae_spatialDensity_le_of_essSup
+#print axioms Boltzmann.Estimates.AESpatialDensityBound
+#print axioms Boltzmann.Estimates.SpatialDensityBound.ae
+#print axioms Boltzmann.Estimates.lintegral_productDensity_compl_nonoverlapSet_le_of_essSup

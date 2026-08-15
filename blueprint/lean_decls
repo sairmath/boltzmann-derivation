@@ -6693,3 +6693,6 @@ Boltzmann.HardSphere.totalMass_eq_ofReal_integral
 Boltzmann.HardSphere.mildBoltzmannSolution_totalMass
 Boltzmann.Estimates.ae_le_gaussian_of_essSup
 Boltzmann.Estimates.ae_spatialDensity_le_of_essSup
+Boltzmann.Estimates.AESpatialDensityBound
+Boltzmann.Estimates.SpatialDensityBound.ae
+Boltzmann.Estimates.lintegral_productDensity_compl_nonoverlapSet_le_of_essSup

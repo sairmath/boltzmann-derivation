@@ -10464,3 +10464,34 @@ stronger hypothesis.
 So the accurate statement is: the gap is now visible from both sides and the
 source's side is proved as far as the density bound, not that the chain has been
 moved onto it.
+
+## The excluded-overlap chain now runs on equation (1.16)
+
+The previous increment derived the spatial density bound from the source's
+`L^infinity` hypothesis but left the chain consuming the stronger pointwise one.
+The chain has now been moved.
+
+Nothing about the estimates changed.  The spatial density bound was weakened to
+its almost-everywhere form and every lemma below it accepted that without
+alteration, because the almost-everywhere hypothesis enters exactly where the
+inner velocity integral is bounded, and the conclusion there is about the outer
+position variable, which is quantified over freely.  Concretely, the local mass
+bound holds for *every* centre even though the density bound holds only for
+almost every position, since the almost-everywhere quantifier is over the
+variable being integrated.
+
+That was the substantive question of this increment and it could have gone the
+other way.  If the close-pair estimate had needed the density bound uniformly in
+the centre, the almost-everywhere form would not have sufficed.
+
+So the page-62 excluded-overlap constant now rests on the hypothesis the source
+states, `‖e^{2 beta |v|^2} f(t)‖_infinity <= A`, and not on a strengthening of
+it.  The pointwise form is kept and still implies the other, since it is often
+what a caller holds.
+
+### The honest scope of this
+
+The gap recorded earlier is closed for this chain only.  Nothing was claimed
+about other places where a pointwise bound might be standing in for (1.16); the
+concrete Theorem-1 model still has both forms as separate fields with only the
+one implication proved between them, which remains correct and unchanged.
