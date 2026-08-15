@@ -27,6 +27,7 @@ import Boltzmann.Estimates.PageSixtyTwoCorrelationError
 import Boltzmann.Estimates.PageSixtyTwoFinalAssembly
 import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
 import Boltzmann.Estimates.PageSixtyTwoFinalRateClosure
+import Boltzmann.Estimates.PageSixtyTwoFinalRateConstructors
 import Boltzmann.Estimates.PageSixtyTwoStepFourRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate

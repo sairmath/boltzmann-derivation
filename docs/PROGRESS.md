@@ -10772,3 +10772,22 @@ capstone: every analytic premise and every scalar allocation remains explicit,
 the evolution is generated from the supplied initial law and original flow,
 and the time is only `t_fin`.  It neither constructs the smallness threshold
 nor proves the arbitrary-input, all-time conclusion of Theorem 1.
+
+## The terminal scalar gates now assemble into the rate allocation
+
+`finalLayerStepFourBudget_le_epsilonPower_of_terminal` generalizes the
+terminal-cap Step-4 reduction to an arbitrary allocated exponent.  This is
+essential for the final five-term sum: assigning Step 4 the complete target
+power would leave no room for the other four nonnegative contributions.  The
+proof uses the exact binomial majorant, the literal range
+`s <= |log epsilon|`, and the terminal-cap equivalence; it does not create the
+terminal scalar comparison.
+
+`FinalLayerPaperRateAllocation.of_scalarBounds` now assembles one supplied
+Step-4 terminal comparison, an existing `StepTwoClosureAtRate`, supplied
+terminal Step-3 and Step-5 comparisons, and the still-explicit five-power sum
+gate.  Thus callers no longer need to populate the allocation fields by hand,
+while every quantitative smallness obligation remains visible.  In
+particular, this constructor proves neither existence of the scalar gates nor
+a common `epsilon_0`, and it does not extend the selected-time capstone to a
+uniform-time theorem.

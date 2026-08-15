@@ -2015,3 +2015,19 @@ The current context fixes one `(epsilon,L,tau,data,solution)` slice and supplies
 no family that rebuilds a consistent context for every `t in [0,T]`; it also
 does not make the scalar allocation uniform in the initial datum, solution,
 external evolution, or time before choosing `epsilon_0`.
+
+### Terminal scalar-gate constructor for the allocation
+
+`Boltzmann.Estimates.finalLayerStepFourBudget_le_epsilonPower_of_terminal`
+is the arbitrary-rate terminal-cap form of the Step-4 binomial reduction.  Its
+terminal comparison remains an explicit premise, and the result is stated for
+the exact named Step-4 budget used by the five-term decomposition.
+
+`Boltzmann.Estimates.FinalLayerPaperRateAllocation.of_scalarBounds` combines
+that bridge with `StepTwoClosureAtRate` and the terminal Step-3 and Step-5
+propagation theorems.  Its final premise is exactly the sum-of-five allocated
+powers comparison required by `FinalLayerPaperRateAllocation`; no constant is
+absorbed silently.  This is a derived constructor for the conditional page-62
+rate package, not a formula printed verbatim in the paper and not a
+construction of the qualitative small-parameter hierarchy from Definition
+1.6.
