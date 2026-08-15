@@ -1786,3 +1786,16 @@ raw geometric inputs and the created-class, equation-(5.26), and raw
 covariance package.  The orbit-valued order audit remains nonproduction.
 The locked proof order and all caveats above are unchanged, and Proposition
 5.12 remains open.
+
+### Proposition-5.16 empty-cumulant convention
+
+`Boltzmann.Molecule.Proposition325EmptyCumulant` records the convention
+`E_empty = 1` from the hypothesis of Proposition 5.16 on printed page 49.
+Its time quantifier is exactly the Proposition-3.25 layer carrier
+`ell : CumulantLayerIndex L`, and its value is evaluated at `ell * tau` through
+`Proposition325Parameters.layerTime`; it does not assert the convention at
+arbitrary nonnegative times.  The predicate is a field of
+`Boltzmann.Molecule.Proposition325Formulae`, because equation (3.15) includes
+the empty subset and the page-62 assembly identifies that term with the main
+tensor product.  This records a source convention; it does not construct a
+Proposition-3.25 witness or prove Proposition 5.16.

@@ -110,7 +110,7 @@ locally numbered equation.
 | D-5.11 | Definition | 5.3 | 48 | - | LB | One-layer equivalence-class sets F-Lambda-l and F-Lambda-l-err. Depends on D-5.7. |
 | P-5.12 | Proposition | 5.3 | 48 | S: 5.32-5.33; P: 5.34-5.39 | LB | Recurrence formula for the truncated correlation. Depends on D-4.8, P-5.10, and D-5.11. |
 | D-5.14 | Definition | 5.4 | 49 | - | LB | Root-connectivity relation from r(M) to H. Depends on D-3.19. |
-| P-5.16 | Proposition | 5.4 | 49-54 | S: 5.40-5.46; P: 5.47-5.69 | LB | Layer-to-layer cumulant induction and error recurrence. Depends on P-5.12, D-5.14, and D-3.23. |
+| P-5.16 | Proposition | 5.4 | 49-54 | S: 5.40-5.46; P: 5.47-5.69 | LB | Layer-to-layer cumulant induction and error recurrence, with the stated convention `E_empty = 1` at the discrete layer times. Depends on P-5.12, D-5.14, and D-3.23. |
 | P-5.18 | Proposition | 5.5 | 54-56 | S: 5.70-5.73; P: 5.74-5.82 | LB | Initial hard-core cumulant and forest expansion. Depends on D-1.3, D-3.22, and finite Penrose identities. |
 
 ### 3.5 Section 6 - the three principal estimates

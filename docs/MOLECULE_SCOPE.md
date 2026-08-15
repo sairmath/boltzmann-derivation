@@ -4155,3 +4155,13 @@ quantified over all `M`, `support`, `root`, and `k`; identity anchors alone
 cannot transport it; selected-raw and covariance carriers remain missing;
 and both ignored scratches remain outside production.  The established
 scope and locked paper order are unchanged.  Proposition 5.12 remains open.
+
+### Empty cumulant in the Proposition-3.25 specification
+
+The Proposition-3.25 package now carries
+`Boltzmann.Molecule.Proposition325EmptyCumulant`.  This is the explicit
+`E_empty = 1` convention in the hypothesis of Proposition 5.16 on printed
+page 49, restricted to the same discrete layer times used by equation (3.15).
+It makes the empty-subset term of the cumulant expansion identifiable with
+the complete one-particle tensor product.  It does not change any molecule
+quotient, construct a cumulant, or extend the convention to arbitrary time.
