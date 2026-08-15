@@ -563,6 +563,7 @@ import Boltzmann.Kinetic.Mass
 import Boltzmann.Kinetic.MildSolution
 import Boltzmann.Kinetic.PaperSolution
 import Boltzmann.Kinetic.StandingBound
+import Boltzmann.Main.ClosedTimeContextFamily
 import Boltzmann.Main.ConcreteModel
 import Boltzmann.Main.FinalLayerBridge
 import Boltzmann.Main.FinalLayerPaperRateThresholdBridge
@@ -570,6 +571,7 @@ import Boltzmann.Main.FinalLayerRateBridge
 import Boltzmann.Main.FinalLayerRateThresholdBridge
 import Boltzmann.Main.PositiveTimeContextFamily
 import Boltzmann.Main.StatementCandidate
+import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Molecule.AllODeletionNormalForm
 import Boltzmann.Molecule.AssociatedIntegral
 import Boltzmann.Molecule.AssociatedIntegralNaturality

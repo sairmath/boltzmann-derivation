@@ -19,11 +19,13 @@ import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
 import Boltzmann.Estimates.PageSixtyTwoStepTwoLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
+import Boltzmann.Main.ClosedTimeContextFamily
 import Boltzmann.Main.FinalLayerBridge
 import Boltzmann.Main.FinalLayerPaperRateThresholdBridge
 import Boltzmann.Main.FinalLayerRateBridge
 import Boltzmann.Main.FinalLayerRateThresholdBridge
 import Boltzmann.Main.PositiveTimeContextFamily
+import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Combinatorics.FiniteMultigraphIso
 import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
 import Boltzmann.HardSphere.InteractionIndicators
@@ -4852,6 +4854,9 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Main.PositiveTimeContextFamily
 #print axioms Boltzmann.Main.PositiveTimeAnalyticInputs
 #print axioms Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_positiveTime_le_paperTheta_of_contextFamily
+#print axioms Boltzmann.Main.ZeroTimeCorrelationBound
+#print axioms Boltzmann.Main.concreteMainStatementModel_correlationError_zero_le_paperTheta_of_boundary
+#print axioms Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary
 #print axioms Boltzmann.Estimates.latticeBallsCover_iff_dimension_le_four
 #print axioms Boltzmann.Estimates.Proposition61L1RemainderBoundAt
 #print axioms Boltzmann.Estimates.proposition61L1RemainderBoundAt_of_latticeBallsCover

@@ -11393,23 +11393,66 @@ the real cast of `t`.  The conclusion is the exact generated correlation
 error with the same epsilon, `f0`, original flow, and full solution, bounded
 by `epsilon^(paperTheta d)`.
 
-This is the first conditional positive-time family capstone, but not Theorem
-1.  Theorem 1 on printed page 6 requires equations (1.16)--(1.18) for every
-real `t` in `[0, T]`; this theorem covers only NNReal times in `(0, T]` and
-excludes zero.  Definition 1.6 on printed page 13 supplies the source identity
-`tau = t / L`; page-34 equation (3.19) supplies the bounded-width Step-2
-uniformity; printed page 62, Proposition 6.1, and equation (1.34) supply the
-remainder assembly and exact paper exponent.
+At that checkpoint this was the first conditional positive-time family
+capstone, but not Theorem 1.  Theorem 1 on printed page 6 requires equations
+(1.16)--(1.18) for every real `t` in `[0, T]`; the positive-time capstone
+covered only NNReal times in `(0, T]` and excluded zero.  Definition 1.6 on
+printed page 13 supplies the source identity `tau = t / L`; page-34 equation
+(3.19) supplies the bounded-width Step-2 uniformity; printed page 62,
+Proposition 6.1, and equation (1.34) supply the remainder assembly and exact
+paper exponent.
 
 No family, context, `MainEstimates`, analytic premise, all-dimensional
 remainder estimate, Maxwellian estimate, sign proof `0 <= maxwellianA`, `B0`,
 gradient premise, or solution premise is constructed.  The conclusion is for
 the one generated original evolution in the package, not arbitrary external
 evolutions.  The theorem neither selects `L` or `Cstar 14` nor proves their
-allowed dependencies.  It supplies no `t = 0` endpoint and does not complete
-or freeze Theorem 1.
+allowed dependencies.  At that positive-time checkpoint it supplied no
+`t = 0` endpoint and did not complete or freeze Theorem 1.
 
 The reviewed source `Boltzmann/Main/PositiveTimeContextFamily.lean` has
 SHA-256
 `d04f638d7cffc22710160d10271d0eea8050908f8aaa75f3128949e962363a95`,
 228 lines, and 10831 bytes.
+
+## An explicit zero boundary now closes the supplied family on `[0,T]`
+
+`ZeroTimeCorrelationBound` names the exact missing equation-(1.18) estimate
+at time zero for the generated original grand-canonical evolution and every
+admissible positive particle number.  Its source map is Definition 1.3 and
+equations (1.7)--(1.8), the rescaled correlation in equation (1.11), the
+error in equation (1.18), and the missing initial cumulant analysis of
+Proposition 5.18, especially equations (5.70)--(5.82).  The declaration is a
+premise and proves none of that analysis.
+
+`concreteMainStatementModel_correlationError_zero_le_paperTheta_of_boundary`
+uses `PaperBoltzmannSolution.initial_eq` to rewrite the same supplied full
+solution at zero to `f0`, then converts the ENNReal boundary to the concrete
+real Main error.  It does not transport the available sectorwise
+almost-everywhere initial identity through the correlation tail and infinite
+series; that bridge remains open together with the `B0`-dependent cumulant
+estimate.
+
+`exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary`
+reuses the one positive-time threshold.  The exact order is `epsilon0`, the
+common gradient predicate, `f0`, full solution, original flow and paper
+solution, then epsilon, the zero boundary, positive-time family, analytic
+inputs, `s`, and real `t in [0,T]`.  It applies the zero bridge when `t=0` and
+the positive-time capstone after the exact `Real.toNNReal` representation
+when `0<t<=T`.  Both branches retain the same epsilon, `f0`, full solution,
+and generated evolution.
+
+This conditional endpoint assumes `0 < T` and does not treat `T = 0`.  It
+constructs no zero boundary, paper solution, family, context, analytic input,
+remainder estimate, Maxwellian estimate, parameter choice, or allowed
+dependency for `L` or `Cstar 14`.  It does not prove a statement for an
+arbitrary `MainStatementModel` external input.  Thus the real interval is now
+packaged conditionally, but T-1 remains unfrozen.
+
+The reviewed zero-time source
+`Boltzmann/Main/ZeroTimeCorrelationBoundary.lean` has SHA-256
+`041d5f27a8c0328544ef7b6dfa227b1ccc9724a20f4f1d47a7e31af6e6ca80dc`,
+74 lines, and 3396 bytes.  The reviewed closed-time source
+`Boltzmann/Main/ClosedTimeContextFamily.lean` has SHA-256
+`b689455db99747b23ed4f4b9127a9df003f882c73d7ff8f48e30cf9bccf1cf5b`,
+88 lines, and 4169 bytes.
