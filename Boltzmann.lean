@@ -23,6 +23,7 @@ import Boltzmann.Estimates.LayerErrorIteration
 import Boltzmann.Estimates.Main
 import Boltzmann.Estimates.MaxwellianDensity
 import Boltzmann.Estimates.PageSixtyTwo
+import Boltzmann.Estimates.PageSixtyTwoCommonRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoCorrelationError
 import Boltzmann.Estimates.PageSixtyTwoFinalAssembly
 import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption

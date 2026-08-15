@@ -10946,3 +10946,38 @@ The reviewed source file
 `Boltzmann/Estimates/PageSixtyTwoStepTwoFixedScales.lean` has SHA-256
 `334203837fc756812b9adc4e74bf9a34d8e19c4864eb2f2ea7aa37517fa9d455`,
 432 lines, and 18439 bytes.
+
+## The fixed-scale scalar allocation now has one common threshold
+
+`exists_pos_finalLayerPaperRateAllocation_fixedScales` intersects the five
+positive thresholds already proved for fixed-scale Step 2, terminal Steps
+3--5, and the final five-power absorption.  It feeds all five resulting scalar
+bounds to `FinalLayerPaperRateAllocation.of_scalarBounds`, so one
+`epsilon_0 > 0` now constructs the exact selected-final-time scalar allocation
+at every later compatible context.
+
+The dependency order is explicit.  The dimension, layer count, positive width
+below one, positive `beta`, positive `Cstar 14`, real `maxwellianA`, and all
+four allocation rates and strict rate gaps precede `epsilon_0`.  The context,
+its epsilon comparison, particle number `s`, and logarithmic-cap premise are
+quantified afterward.  The conclusion is uniform over compatible contexts
+with the fixed `L`, `tau`, `beta`, and `Cstar 14`.
+
+The scalar theorem allows `s = 0`, which is an auxiliary generalization of the
+allocation constructor.  A paper-facing use must still supply the literal
+condition `1 <= s`.  Likewise, the Step-5 expression uses exactly
+`ENNReal.ofReal maxwellianA`, so no sign condition is needed for this scalar
+identity.  The paper-facing theorem still requires `0 <= A` and proof that
+the supplied value is the actual Maxwellian bound used by the analytic
+estimate.
+
+This common threshold does not construct a `MainEstimateContext` or discharge
+its analytic premises.  It does not choose `L`, `tau`, or the four rates,
+prove `tau = t_fin / L`, derive `tau < 1`, cover `t = 0`, or create one context
+family and threshold uniform over every time and later paper input.  It closes
+the fixed-scale selected-final-time scalar allocation only, not Theorem 1.
+
+The reviewed source file
+`Boltzmann/Estimates/PageSixtyTwoCommonRateThreshold.lean` has SHA-256
+`290adf2afbcf56febd312dcd80a9b1a95dc8a902b2b323935ba5cefde38a2574`,
+111 lines, and 5242 bytes.

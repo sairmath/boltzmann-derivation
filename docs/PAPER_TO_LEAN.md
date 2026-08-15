@@ -2169,5 +2169,41 @@ on page 62.
 fixes `d`, positive `beta`, positive `Cstar 14`, and the target rate before the
 threshold, then varies only compatible contexts and their epsilon.  The
 separate condition that the chosen target exceed `theta_0 / 2`, the selection
-of fixed Step-2 scales and rate, the common minimum threshold, and the all-time
-context family remain explicitly open.
+of fixed Step-2 scales and rate, and the all-time context family remain
+explicit inputs.  The following constructor forms the common fixed-scale
+minimum once those inputs are supplied.
+
+### Common fixed-scale threshold for the scalar allocation
+
+`Boltzmann.Estimates.exists_pos_finalLayerPaperRateAllocation_fixedScales`
+forms the minimum of the fixed-scale Step-2 threshold, the terminal Step-3,
+Step-4, and Step-5 thresholds, and the final five-power threshold.  It then
+uses the exact scalar-bound constructor to produce a nonempty
+`FinalLayerPaperRateAllocation`.  This is a derived assembly of the page-62
+negligibility mechanisms, not an additional formula printed in the paper.
+
+All scalar choices precede the threshold: `d`, `L`, `tau`, `beta`,
+`maxwellianA`, `Cstar 14`, the four allocation rates, their strict lower gaps
+above `paperThetaZero d / 2`, and their Step-3--5 source-rate upper gaps.  The
+theorem assumes `2 <= d`, `1 <= L`, `0 < tau < 1`, `0 < beta`, and
+`0 < Cstar 14`.  Only afterward does it quantify the compatible context, its
+epsilon bound, `s`, and `s <= |log epsilon|`.  Thus one threshold closes the
+fixed-scale selected-final-time scalar allocation uniformly over those later
+contexts.
+
+The natural-number conclusion also covers `s = 0` because the allocation
+machinery is valid there.  This is an auxiliary generalization; the paper's
+Theorem 1 range still requires `1 <= s`.  The real `maxwellianA` has no sign
+premise because the exact Step-5 budget contains
+`ENNReal.ofReal maxwellianA`.  A paper-facing use must separately provide
+`0 <= A` and identify that value with the actual Maxwellian bound required by
+the analytic estimate; the scalar theorem does not manufacture that premise.
+
+The result constructs no context and proves none of the analytic,
+measurability, mass, covering, solution, or original-flow premises consumed by
+the selected-final-time estimate.  It does not choose `L`, `tau`, or the
+rates, prove `tau = t_fin / L`, derive `tau < 1`, treat `t = 0`, or give a
+context family and one threshold uniform in time and all later paper inputs.
+The reviewed module has SHA-256
+`290adf2afbcf56febd312dcd80a9b1a95dc8a902b2b323935ba5cefde38a2574`,
+111 lines, and 5242 bytes.
