@@ -996,16 +996,51 @@ nonnegative version of the page-55 calculation.  No tracked equation-(5.79)
 integrand or RHS sum is identified, and no equality between the candidate and
 such an object is frozen.  The cross nonoverlap factor, Penrose factor, signs,
 integration domain, density tensor, and integration step are absent.  No
-theorem reindexes the sum by
-`|K| = m` or factors the complement-domain integral.  The spatial-position
+theorem at that Pointwise checkpoint reindexed the sum by `|K| = m`; the
+CardinalityRegroup freeze below now closes that finite representation step.
+No theorem factors the complement-domain integral.  The spatial-position
 interpretation does not resolve equation (5.73)'s `z` notation ambiguity.
-At that checkpoint the complete equations-(5.81)--(5.82) route, forest and
-cumulant estimates, Proposition 5.18, and the zero-time rate remained open.
+The complete equations-(5.81)--(5.82) route, forest and cumulant estimates,
+Proposition 5.18, and the zero-time rate remain open.
 The later factorial-tail freeze below isolates only the scalar series on
 printed page 56.
 
 The source is frozen at 281 lines and 12643 bytes with SHA-256
 `86df7a4a05e8c65a76c75ae80defbadd8540b5c99911ab339142d8ed389f56d5`.
+
+## Candidate equation-(5.80) cardinality-regroup freeze
+
+The following two declarations are frozen:
+
+- `Boltzmann.Estimates.equation580PaperCandidateSubsetSum_eq_cardinalitySlices`;
+- `Boltzmann.Estimates.equation580PaperCandidateSubsetSum_le_cardinalityMajorant`.
+
+Their source map is Proposition 5.18 on printed page 55, specifically the
+finite subset sum in equation (5.80).  The representation theorem quantifies
+the same `d`, `s`, `n`, retained label subset `H1`, paper configuration `z`,
+tail configuration `zTail`, and real epsilon as the public candidate.  It
+rewrites that candidate exactly as a sum over `m` in
+`Finset.range (n + 1)` filtered by the real cutoff, followed by
+`powersetCard m` of the literal tail-label universe.  The real cutoff
+`3 * initialLinkUpsilon d * (H1.1.card : ℝ) <= (m : ℝ)` and the complete
+product of non-strict interaction factors are unchanged.
+
+The majorant theorem adds an arbitrary `B : ℕ → ℝ≥0∞` after those data
+and an explicit later premise bounding every admissible `K`-product by
+`B |K|`.  Its conclusion is the same candidate bounded by the filtered finite
+sum of `(n.choose m) * B m`.  It neither constructs `B` nor strengthens the
+caller premise.  The two generic powerset-sum lemmas remain private and are
+absent from the blueprint and axiom registries.
+
+This freeze does not identify an equation-(5.79) integrand, exchange a finite
+sum with an integral, establish measurability or local mass, split the
+Boltzmann--Grad activity, cancel the partition normalization `Z`, or connect
+the cardinality slices to the independently frozen factorial tail.  It does
+not resolve the spatial-position ambiguity or prove a forest, cumulant,
+Proposition-5.18, or zero-time estimate.
+
+The source is frozen at 198 lines and 8303 bytes with SHA-256
+`b4524f273b1d29c67ea32e03175a36a110e855af0aed4335431cba43b2c93bb3`.
 
 ## Equation-(5.82) factorial-tail freeze
 
@@ -1050,7 +1085,8 @@ premises and merge this threshold with every other smallness condition.
 
 This freeze is explicitly not a proof of printed equation (5.82).  It does
 not repair the false comparison after (5.81), construct `H1`, identify its
-cardinality with `k`, connect to the equation-(5.80) candidate, transport the
+cardinality with `k`, supply the abstract candidate-product majorant `B`,
+connect the equation-(5.80) cardinality slices to the tail, transport the
 partition normalization `Z`, integral, tensor density, Fubini step, signs,
 Penrose factor, `L2`, or forest sum, or absorb the empty-carrier remainder.
 The singleton/no-isolated-forest obstruction, the complete equations

@@ -3833,17 +3833,42 @@ unconditional version of the printed (5.80).
 No assumption identifies this candidate with a tracked equation-(5.79)
 integrand or RHS sum.  The cross nonoverlap factor, Penrose factor, signed
 coefficients, integration domain, density tensor, integration step,
-cardinality-`m` reindexing, and complement-domain factorization remain proof
-obligations.  The position interpretation still leaves equation (5.73)'s
-notation ambiguity open.  At that checkpoint the complete
-equations-(5.81)--(5.82) route, forest and cumulant estimates, Proposition
-5.18, and the zero-time rate remained outside the trust boundary.  The later
+and complement-domain factorization remain proof obligations.  At that
+Pointwise checkpoint cardinality-`m` reindexing was also open; the later
+CardinalityRegroup module below proves exactly that finite partition and an
+abstract majorization, without discharging any analytic premise.  The
+position interpretation still leaves equation (5.73)'s notation ambiguity
+open.  The complete equations-(5.81)--(5.82) route, forest and cumulant
+estimates, Proposition 5.18, and the zero-time rate remain outside the trust
+boundary.  The later
 factorial-tail module below isolates only the scalar tail occurring in
 (5.82); it does not close those complete equations.
 
 The source has SHA-256
 `86df7a4a05e8c65a76c75ae80defbadd8540b5c99911ab339142d8ed389f56d5`
 and is 281 lines and 12643 bytes.
+
+## Cardinality regrouping adds no analytic assumption
+
+The two public declarations in
+`Proposition518Equation580CardinalityRegroup` are proved finite-sum theorems.
+The first exactly partitions the candidate powerset by `m = |K|` using
+`powersetCard`; it has no added premise.  The second quantifies an arbitrary
+cardinality majorant `B : ℕ → ℝ≥0∞` and takes the pointwise admissible
+product bound as an explicit caller premise.  Neither `B` nor that premise is
+postulated globally or constructed by this module.
+
+The conclusion of the second theorem is only the corresponding filtered
+binomial sum with coefficient `n.choose m`.  It introduces no assumption
+about equation (5.79), an integral, measurability, local mass, the activity,
+the partition normalization, or the factorial tail.  It does not resolve the
+position-variable ambiguity and adds no forest, cumulant, Proposition-5.18,
+or zero-time hypothesis.  The two generic finite-sum implementation lemmas
+remain private and are absent from the registry.
+
+The source has SHA-256
+`b4524f273b1d29c67ea32e03175a36a110e855af0aed4335431cba43b2c93bb3`
+and is 198 lines and 8303 bytes.
 
 ## The corrected equation-(5.82) factorial-tail boundary adds no assumption
 
@@ -3874,10 +3899,12 @@ must still provide the paper dimension assumptions and merge this threshold
 with all other smallness requirements.
 
 Nine implementation declarations remain private and are absent from the
-registry.  No assumption connects this scalar object to the equation-(5.80)
-candidate, constructs `H1` or its cardinality bridge, transports `Z`, an
-integral, a tensor density, Fubini, signs, a Penrose factor, `L2`, or a forest,
-or absorbs the empty-carrier remainder.  The wrong comparison printed after
+registry.  No assumption supplies a candidate-product majorant `B`, connects
+the cardinality-regrouped equation-(5.80) candidate to this scalar object,
+constructs `H1` or identifies its card with the tail index, transports `Z`,
+an integral, a tensor density, Fubini, signs, a Penrose factor, `L2`, or a
+forest, or absorbs the empty-carrier remainder.  The wrong comparison printed
+after
 (5.81), the singleton/no-isolated-forest obstruction, the complete equation
 (5.82), Proposition 5.18, `ZeroTimeCorrelationBound`, and the zero-time rate
 remain proof obligations.

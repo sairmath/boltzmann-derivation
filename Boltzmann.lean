@@ -44,6 +44,7 @@ import Boltzmann.Estimates.PageSixtyTwoStepTwoLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
 import Boltzmann.Estimates.PairFactorization
+import Boltzmann.Estimates.Proposition518Equation580CardinalityRegroup
 import Boltzmann.Estimates.Proposition518Equation580Packing
 import Boltzmann.Estimates.Proposition518Equation580PaperCarrier
 import Boltzmann.Estimates.Proposition518Equation580Pointwise
