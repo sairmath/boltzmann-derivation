@@ -10325,3 +10325,40 @@ rather than a judgement call.
 Steps 1, 2, 3 and 5 have their arithmetic complete.  Step 4 is untouched.  Steps
 2 and 4 additionally require judgements the source does not quantify, and those
 are not supplied.
+
+## Step 4 of the page-62 assembly, one summand at a time
+
+Each term of the cumulant expansion (3.15) is now factored: for a fixed `H`, the
+`L^1` norm of the tensor factor times the cumulant equals the cumulant's `L^1`
+norm times the approximation's mass to the power of the number of complementary
+labels.
+
+This came from generalizing what was already there rather than writing something
+new.  The pair factorization of an earlier increment split a product integral
+along the predicate "is one of two distinguished labels"; the same argument
+works for any predicate on labels, with an arbitrary function of the selected
+coordinates in place of a constraint.  That general form is proved and the pair
+version is its special case in shape, so equation (3.15) -- where the cumulant
+depends on `H` and the tensor factor is a product over the complement -- splits
+by the same lemma.
+
+Two small reconciliations were needed and are proved.  Equation (3.15) indexes
+the cumulant by `H` itself, while splitting the configuration integral produces
+the subtype of paper labels lying in `H`; the identification between them
+preserves volume.  And the tensor factor, written in the source as a product
+over all of `[s]` with ones on `H`, is the product over the complementary labels.
+
+### What step 4 still needs
+
+Summing over the nonempty `H` and concluding that the total is negligible.  The
+sum is ordinary work.  The conclusion is not: it is the same kind of judgement
+as step 2's, resting on `s <= |log eps|` and the parameter relations, with no
+threshold printed.  It is not made here.
+
+### Where the assembly stands
+
+Every step now has its arithmetic either complete or reduced to a single
+remaining summation.  What is missing is of two kinds, and they are different:
+the thresholds behind the source's "negligible" in steps 2 and 4, which cannot
+be supplied without inventing them, and the structural link letting the
+solution's mass be derived rather than assumed in step 3, which is ordinary work.

@@ -6678,3 +6678,10 @@ Boltzmann.Estimates.lintegral_abs_fAError_le
 Boltzmann.Estimates.lintegral_abs_fA_sub_solution_le
 Boltzmann.Estimates.lintegral_abs_fA_le
 Boltzmann.Estimates.tensorPowerGap_le
+Boltzmann.Estimates.lintegral_split_prod_mul
+Boltzmann.Estimates.paperLabelSubtypeEquiv
+Boltzmann.Estimates.labelSubtypeCongr
+Boltzmann.Estimates.measurePreserving_labelSubtypeCongr
+Boltzmann.Estimates.labelSubtypeCongr_apply
+Boltzmann.Estimates.oneParticleTensorComplement_eq_prod
+Boltzmann.Estimates.lintegral_cumulantTerm_eq

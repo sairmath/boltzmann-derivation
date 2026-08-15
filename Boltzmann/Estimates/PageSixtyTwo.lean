@@ -19,8 +19,11 @@ what the others need.
 3. Replace the approximation by the solution inside the tensor product.  Proved
    below, with every constant written out.  The mass of the solution is a
    hypothesis; see `lintegral_abs_fA_le` for why it is not derived.
-4. Discard the terms with nonempty `H`, using (6.3) and `s <= |log eps|`.  Not
-   done.
+4. Discard the terms with nonempty `H`, using (6.3) and `s <= |log eps|`.  Each
+   summand of (3.15) is factored below into the cumulant's `L^1` norm times a
+   power of the approximation's mass.  Summing over `H` and judging the total
+   negligible is not done; the judgement is of the kind the source does not
+   quantify.
 5. The excluded-overlap error.  Already complete, with an explicit constant.
 
 ## What is qualitative in the source
@@ -273,6 +276,108 @@ theorem tensorPowerGap_le {ctx : MainEstimateContext d} {ell s : ℕ}
   refine (lintegral_prod_sub_le hmeasFA hmeasSolReal hfAM hsolM s).trans ?_
   gcongr
   exact lintegral_abs_fA_sub_solution_le hcov h61
+
+/-! ## Step 4: the terms with nonempty `H` -/
+
+/-- The labels of `H` seen inside `[s]`, matched with `H` itself.
+
+Equation (3.15) indexes the cumulant by `H` directly, while splitting the
+configuration integral produces the subtype of paper labels lying in `H`.  The
+two carry the same information, and this is the identification. -/
+def paperLabelSubtypeEquiv {s : ℕ} (H : PaperLabelSubset s) :
+    {label : PaperParticleLabel s // label.1 ∈ H.1} ≃ {n : ℕ // n ∈ H.1} where
+  toFun x := ⟨x.1.1, x.2⟩
+  invFun n := ⟨⟨n.1, (Finset.mem_powerset.mp H.2) n.2⟩, n.2⟩
+  left_inv _ := rfl
+  right_inv _ := rfl
+
+/-- Reading a configuration on the `H`-labels of `[s]` as one on `H`. -/
+def labelSubtypeCongr {d s : ℕ} (H : PaperLabelSubset s) :
+    ({label : PaperParticleLabel s // label.1 ∈ H.1} →
+        Boltzmann.PhasePoint d) ≃ᵐ LabelConfiguration d H.1 :=
+  MeasurableEquiv.arrowCongr' (paperLabelSubtypeEquiv H)
+    (MeasurableEquiv.refl (Boltzmann.PhasePoint d))
+
+theorem measurePreserving_labelSubtypeCongr {d s : ℕ}
+    (H : PaperLabelSubset s) :
+    MeasurePreserving (labelSubtypeCongr (d := d) H) volume volume :=
+  volume_preserving_arrowCongr' (paperLabelSubtypeEquiv H)
+    (MeasurableEquiv.refl _) (MeasurePreserving.id _)
+
+/-- Restricting a configuration to `H` is the identification applied to the
+split coordinates. -/
+theorem labelSubtypeCongr_apply {d s : ℕ} (H : PaperLabelSubset s)
+    (z : PaperConfiguration d s) :
+    labelSubtypeCongr (d := d) H
+        (fun k : {label : PaperParticleLabel s // label.1 ∈ H.1} ↦ z k.1) =
+      restrictPaperConfiguration H z := rfl
+
+/-- The tensor factor of (3.15) is the product over the complementary
+labels. -/
+theorem oneParticleTensorComplement_eq_prod {d s : ℕ}
+    (f : Boltzmann.PhasePoint d → ℝ) (H : PaperLabelSubset s)
+    (z : PaperConfiguration d s) :
+    oneParticleTensorComplement f H.1 z =
+      ∏ k : {label : PaperParticleLabel s // label.1 ∉ H.1}, f (z k.1) := by
+  classical
+  rw [oneParticleTensorComplement,
+    ← Fintype.prod_subtype_mul_prod_subtype (fun label : PaperParticleLabel s ↦
+      label.1 ∈ H.1) (fun label ↦ if label.1 ∈ H.1 then 1 else f (z label))]
+  have h1 : (∏ i : {x : PaperParticleLabel s // x.1 ∈ H.1},
+      (if i.1.1 ∈ H.1 then (1 : ℝ) else f (z i.1))) = 1 :=
+    Finset.prod_eq_one fun i _ ↦ by simp [i.2]
+  have h2 : (∏ i : {x : PaperParticleLabel s // x.1 ∉ H.1},
+      (if i.1.1 ∈ H.1 then (1 : ℝ) else f (z i.1))) =
+      ∏ k : {label : PaperParticleLabel s // label.1 ∉ H.1}, f (z k.1) :=
+    Finset.prod_congr rfl fun i _ ↦ by simp [i.2]
+  rw [h1, h2, one_mul]
+
+/-- **Step 4, one summand.**
+
+For a single `H`, the `L^1` norm of the term in (3.15) is the `L^1` norm of the
+cumulant times the mass of the approximation to the power of the number of
+complementary labels.
+
+Summing this over the nonempty `H` and judging the total negligible is the rest
+of step 4; the judgement is the same kind the source does not quantify, and it
+is not made here. -/
+theorem lintegral_cumulantTerm_eq {d s : ℕ} (H : PaperLabelSubset s)
+    {f : Boltzmann.PhasePoint d → ℝ} (hf : Measurable f)
+    {E : LabelConfiguration d H.1 → ℝ} (hE : Measurable E) :
+    (∫⁻ z : PaperConfiguration d s,
+        ENNReal.ofReal
+          |oneParticleTensorComplement f H.1 z *
+            E (restrictPaperConfiguration H z)| ∂volume) =
+      (∫⁻ y : LabelConfiguration d H.1,
+          ENNReal.ofReal |E y| ∂volume) *
+        (∫⁻ w : Boltzmann.PhasePoint d,
+            ENNReal.ofReal |f w| ∂volume) ^
+          Fintype.card {label : PaperParticleLabel s // label.1 ∉ H.1} := by
+  classical
+  have hpt : ∀ z : PaperConfiguration d s,
+      ENNReal.ofReal
+          |oneParticleTensorComplement f H.1 z *
+            E (restrictPaperConfiguration H z)| =
+        ENNReal.ofReal
+            |E (labelSubtypeCongr (d := d) H
+              (fun k : {label : PaperParticleLabel s // label.1 ∈ H.1} ↦
+                z k.1))| *
+          ∏ k : {label : PaperParticleLabel s // label.1 ∉ H.1},
+            ENNReal.ofReal |f (z k.1)| := by
+    intro z
+    rw [labelSubtypeCongr_apply, abs_mul,
+      ENNReal.ofReal_mul (abs_nonneg _), mul_comm,
+      oneParticleTensorComplement_eq_prod, Finset.abs_prod,
+      ENNReal.ofReal_prod_of_nonneg fun _ _ ↦ abs_nonneg _]
+  simp only [hpt]
+  rw [lintegral_split_prod_mul
+    (fun label : PaperParticleLabel s ↦ label.1 ∈ H.1)
+    (F := fun y ↦ ENNReal.ofReal |E (labelSubtypeCongr (d := d) H y)|)
+    (hE.comp (labelSubtypeCongr H).measurable).abs.ennreal_ofReal
+    hf.abs.ennreal_ofReal]
+  congr 1
+  exact (measurePreserving_labelSubtypeCongr H).lintegral_comp
+    hE.abs.ennreal_ofReal
 
 end
 

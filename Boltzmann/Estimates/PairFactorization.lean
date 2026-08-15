@@ -251,6 +251,52 @@ theorem closePairBound_of_pairConstraint {s : ℕ}
   rw [this, hmass, one_pow, mul_one]
   exact hpair i j hij
 
+/-! ## The general split -/
+
+/-- **Splitting a product integral along a predicate on labels.**
+
+If the integrand is a function of the coordinates satisfying `p` times a product
+of one-particle factors over the coordinates that do not, the integral is the
+product of the two.
+
+This is the general form of the factorization above.  Equation (3.15) has
+exactly this shape: the cumulant `E_H` depends on the coordinates in `H` and the
+tensor factor is a product over the complement, so the sum in (6.6) splits term
+by term.  Connecting it to (3.15) still needs the label index of the cumulant to
+be reconciled with the subtype used here; that is not done. -/
+theorem lintegral_split_prod_mul {ι : Type*} [Fintype ι] (p : ι → Prop)
+    [DecidablePred p] {F : (Subtype p → Boltzmann.PhasePoint d) → ℝ≥0∞}
+    (hF : Measurable F) {f : Boltzmann.PhasePoint d → ℝ≥0∞}
+    (hf : Measurable f) :
+    (∫⁻ z : ι → Boltzmann.PhasePoint d,
+        F (fun k : Subtype p ↦ z k.1) *
+          ∏ k : {k : ι // ¬ p k}, f (z k.1) ∂volume) =
+      (∫⁻ y : Subtype p → Boltzmann.PhasePoint d, F y ∂volume) *
+        (∫⁻ w : Boltzmann.PhasePoint d, f w ∂volume) ^
+          Fintype.card {k : ι // ¬ p k} := by
+  haveI : SigmaFinite (volume : Measure
+      ({k : ι // ¬ p k} → Boltzmann.PhasePoint d)) := by
+    rw [volume_pi]
+    exact Measure.pi.sigmaFinite _
+  have hmp := volume_preserving_piEquivPiSubtypeProd
+    (fun _ : ι ↦ Boltzmann.PhasePoint d) p
+  have hG₂ : Measurable fun w : {k : ι // ¬ p k} →
+      Boltzmann.PhasePoint d ↦ ∏ k, f (w k) :=
+    measurable_pi_prod hf
+  have hGmeas : Measurable fun y :
+      ((Subtype p → Boltzmann.PhasePoint d) ×
+        ({k : ι // ¬ p k} → Boltzmann.PhasePoint d)) ↦
+      F y.1 * ∏ k, f (y.2 k) :=
+    (hF.comp measurable_fst).mul (hG₂.comp measurable_snd)
+  calc (∫⁻ z : ι → Boltzmann.PhasePoint d,
+        F (fun k : Subtype p ↦ z k.1) *
+          ∏ k : {k : ι // ¬ p k}, f (z k.1) ∂volume)
+      = _ := hmp.lintegral_comp hGmeas
+    _ = _ := by
+        rw [Measure.volume_eq_prod,
+          lintegral_prod_mul hF.aemeasurable hG₂.aemeasurable,
+          lintegral_pi_prod hf]
+
 end
 
 end Boltzmann.Estimates
