@@ -12089,16 +12089,54 @@ outer sum is exactly `equation582FactorialTailENNReal d k epsilon`.
 No `k >= 1`, epsilon-smallness, or summability premise is used.  Thus `k = 0`
 and its complete empty-carrier remainder remain in the equality.  The proof
 does not interchange the outer `m`-sum with the inner `N`-sum or an integral.
-This closes only the scalar cutoff representation.  It does not construct the
-left side from equations (5.79)--(5.80), prove the corrected local-mass bound
-(5.81), construct `B`, `H1`, or the cutoff certificate, identify
-`k = |H1|` or `f_A(0) = f0`, prove tail decay, or absorb the empty remainder.
-The forest and cumulant bounds, Proposition 5.18, zero-time rate, and common-
-threshold assembly remain open; printed equation (5.82) is not closed as a
-whole.
+At that checkpoint this closed only the scalar cutoff representation.  It did
+not construct the left side from equations (5.79)--(5.80), prove the corrected
+local-mass bound (5.81), construct `B`, `H1`, or the cutoff certificate,
+identify `k = |H1|` or `f_A(0) = f0`, prove tail decay, or absorb the empty
+remainder.  The corrected nonempty scalar estimate had not yet been
+transported to this expanded series; the subsequent threshold checkpoint
+below now performs exactly that transport for `k >= 1`.  The analytic route
+from (5.79)--(5.81), the empty-carrier remainder, forest and cumulant bounds,
+Proposition 5.18, zero-time rate, and common-threshold assembly remain open;
+printed equation (5.82) is not closed as a whole.
 
 The reviewed source
 `Boltzmann/Estimates/Proposition518Equation582FixedCardinalityActivityTail.lean`
 has SHA-256
 `ba18ea481ecbd79a0b65e1d59f2f1e4fe9d37dc9bd989b749de2255923fd0844`,
 76 lines, and 3415 bytes.
+
+## The nonempty expanded activity tail now has one uniform scalar threshold
+
+`exists_pos_equation582FixedCardinalityActivityTail_le_of_nonempty` transports
+the already frozen corrected nonempty ENNReal factorial-tail estimate through
+the exact expanded activity-tail representation.  After fixing natural `d`
+and `1 <= d`, it supplies one positive `epsilon0`.  Every later positive
+epsilon below that threshold, every later natural `k >= 1`, and every still
+later `OneParticleProbabilityDensity d` satisfy the exact bound
+
+`expanded activity series <=
+ENNReal.ofReal (epsilon^(initialLinkUpsilon d * k))`.
+
+The expanded left side retains the literal real cutoff, inverse partition
+function, complete inner `N`-series, factorial and binomial coefficients,
+Boltzmann--Grad activity, supplied corrected local factor, and exact
+nonoverlap-sector integral.  The threshold is uniform over the later `k` and
+density.  The paper premise `2 <= d` supplies the weaker theorem premise, and
+there is no extra factor of `d` in the exponent.
+
+This is only the corrected nonempty scalar consequence occurring in the route
+to printed (5.82).  It excludes `k = 0`, whose exact remainder and failure of
+the literal printed bound remain frozen.  It does not construct the expanded
+series from (5.79)--(5.81), prove a sum--integral interchange, measurability,
+or the local-mass estimate, construct `B`, `H1`, its cutoff, or an
+identification `k = |H1|` or `f_A(0) = f0`, or merge this threshold with any
+other paper smallness threshold.  It proves no forest, cumulant, Proposition
+5.18, zero-time rate, or common-threshold theorem and is not a proof of
+printed equation (5.82) as a whole.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation582FixedCardinalityActivityTailThreshold.lean`
+has SHA-256
+`8f0ab365299d591841caff3f0d9c8a4058fcb304be9bcfd61cb1091a93a2f644`,
+78 lines, and 3526 bytes.

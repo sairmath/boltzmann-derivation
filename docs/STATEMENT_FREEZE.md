@@ -1281,15 +1281,48 @@ introduced.
 There is no `1 <= k`, epsilon-smallness, or summability premise; the identity
 includes `k = 0` and its complete empty-carrier remainder.  The proof is only
 termwise rewriting and does not interchange either infinite sum or move a sum
-through an integral.  This freeze does not construct the left side from
-equations (5.79)--(5.80), prove (5.81), construct the CardRegroup majorant `B`,
-`H1`, or its cutoff, identify `k = |H1|` or `f_A(0) = f0`, prove tail decay, or
-absorb the empty remainder.  It supplies no forest, cumulant, Proposition-
-5.18, zero-time rate, or common-threshold assembly and is not a freeze of
-printed equation (5.82) as a whole.
+through an integral.  At that freeze it did not construct the left side from
+equations (5.79)--(5.80), prove (5.81), construct the CardRegroup majorant
+`B`, `H1`, or its cutoff, identify `k = |H1|` or `f_A(0) = f0`, prove tail
+decay, or absorb the empty remainder.  The corrected nonempty scalar estimate
+had not yet been transported to the expanded series; the subsequent
+threshold freeze below now performs exactly that transport for `k >= 1`.
+The analytic route from (5.79)--(5.81), the empty branch, forests, cumulants,
+Proposition-5.18, zero-time rate, and common-threshold assembly remain open,
+so this is not a freeze of printed equation (5.82) as a whole.
 
 The source is frozen at 76 lines and 3415 bytes with SHA-256
 `ba18ea481ecbd79a0b65e1d59f2f1e4fe9d37dc9bd989b749de2255923fd0844`.
+
+## Nonempty expanded activity-tail threshold freeze
+
+The following declaration is frozen:
+
+- `Boltzmann.Estimates.exists_pos_equation582FixedCardinalityActivityTail_le_of_nonempty`.
+
+Its source map is the corrected nonempty scalar branch of the factorial tail
+occurring on printed page 56 in equation (5.82), transported through the exact
+fixed-cardinality activity-tail representation.  The theorem fixes natural
+`d` and `1 <= d` before one `exists epsilon0 > 0`.  Every later real epsilon
+with `0 < epsilon <= epsilon0`, every later natural `k` with `1 <= k`, and
+every still later `OneParticleProbabilityDensity d` satisfy the exact expanded
+series bound
+`ENNReal.ofReal (epsilon^(initialLinkUpsilon d * (k : Real)))`.
+The threshold is uniform over those later `k` and density choices.  There is
+no extra dimension multiplier in the exponent, and a paper caller with
+`2 <= d` supplies the weaker dimension premise.  No private declaration is
+introduced.
+
+This freeze does not cover `k = 0` or absorb its exact positive remainder.  It
+does not derive the expanded left side from equations (5.79)--(5.81), exchange
+a sum with an integral, establish measurability or the corrected local-mass
+bound, construct the CardRegroup majorant `B`, `H1`, its cutoff, `k = |H1|`,
+or `f_A(0) = f0`, or merge epsilon thresholds.  It supplies no forest,
+cumulant, Proposition-5.18, zero-time-rate, or common-threshold conclusion and
+is not a freeze of printed equation (5.82) as a whole.
+
+The source is frozen at 78 lines and 3526 bytes with SHA-256
+`8f0ab365299d591841caff3f0d9c8a4058fcb304be9bcfd61cb1091a93a2f644`.
 
 ## Freeze protocol
 

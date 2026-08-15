@@ -2989,12 +2989,34 @@ The left side keeps the inverse partition function, factorial and binomial
 weights, full Boltzmann--Grad activity, supplied corrected local factor, and
 the exact nonoverlap-sector integral.  The proof is only termwise
 `tsum_congr`; it does not interchange the outer `m`-sum with the inner
-`N`-sum or an integral.  This representation does not connect equations
-(5.79)--(5.80) to the displayed series, prove (5.81), construct the
-CardRegroup majorant `B`, `H1`, or its cutoff, identify `k = |H1|` or
-`f_A(0) = f0`, establish factorial-tail decay, or absorb the empty remainder.
-It supplies no forest, cumulant, Proposition-5.18, zero-time rate, or common-
-threshold assembly and is not a proof of printed equation (5.82) as a whole.
+`N`-sum or an integral.  At that checkpoint this representation did not
+connect equations (5.79)--(5.80) to the displayed series, prove (5.81),
+construct the CardRegroup majorant `B`, `H1`, or its cutoff, identify
+`k = |H1|` or `f_A(0) = f0`, establish factorial-tail decay, or absorb the
+empty remainder.  The corrected nonempty bound had not yet been transported
+to this expanded series; the later threshold entry below now performs exactly
+that transport for `k >= 1`.  The analytic chain from (5.79)--(5.81), the
+empty branch, forests, cumulants, Proposition-5.18, zero-time rate, and
+common-threshold assembly remain open, so printed equation (5.82) is not
+proved as a whole.
 
 The source is frozen at 76 lines and 3415 bytes with SHA-256
 `ba18ea481ecbd79a0b65e1d59f2f1e4fe9d37dc9bd989b749de2255923fd0844`.
+
+### Nonempty threshold for the expanded activity tail
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Corrected nonempty scalar branch of the tail occurring on printed page 56 in equation (5.82), after the exact fixed-cardinality activity expansion | `Boltzmann.Estimates.exists_pos_equation582FixedCardinalityActivityTail_le_of_nonempty` | Fixes `d` and `1 <= d` before one positive `epsilon0`, then uniformly bounds the complete expanded activity series for every later positive epsilon below the threshold, every later `k >= 1`, and every still later `OneParticleProbabilityDensity d` by exactly `ENNReal.ofReal (epsilon^(initialLinkUpsilon d * k))`.  The paper premise `2 <= d` is stronger than required, and no extra `d` multiplier appears in the exponent. |
+
+This is the transported corrected nonempty scalar estimate only.  It does not
+treat `k = 0` or discard its exact remainder, build the expanded series from
+equations (5.79)--(5.81), exchange a sum and integral, prove measurability or
+the corrected local-mass estimate, construct the CardRegroup majorant `B`,
+`H1`, its cutoff, `k = |H1|`, or `f_A(0) = f0`, or merge this threshold with
+other paper smallness thresholds.  It supplies no forest, cumulant,
+Proposition-5.18, zero-time rate, or common-threshold conclusion and is not a
+proof of printed equation (5.82) as a whole.
+
+The source is frozen at 78 lines and 3526 bytes with SHA-256
+`8f0ab365299d591841caff3f0d9c8a4058fcb304be9bcfd61cb1091a93a2f644`.
