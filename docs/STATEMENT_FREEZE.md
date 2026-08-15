@@ -1033,15 +1033,15 @@ caller premise.  The two generic powerset-sum lemmas remain private and are
 absent from the blueprint and axiom registries.
 
 This freeze does not identify an equation-(5.79) integrand, exchange a finite
-sum with an integral, establish measurability or local mass, split the
-Boltzmann--Grad activity, or connect the cardinality slices to the
-independently frozen factorial tail.  At that freeze this module also supplied
-no fixed-cardinality, binomially weighted consequence of the already proved
-sector normalization.  The later fixed-cardinality freeze below proves that
-scalar consequence only for its own explicit sector series and does not
-identify that series with these slices.  The regrouping result does not resolve the
-spatial-position ambiguity or prove a forest, cumulant, Proposition-5.18, or
-zero-time estimate.
+sum with an integral, establish measurability or local mass, or connect the
+cardinality slices to the independently frozen factorial tail.  At that freeze
+this module supplied neither the Boltzmann--Grad activity split nor the fixed-
+cardinality, binomially weighted consequence of the already proved sector
+normalization.  Later freezes below prove those scalar identities
+independently, but neither constructs the majorant `B` nor identifies its
+explicit sector series with these slices.  The regrouping result does not
+resolve the spatial-position ambiguity or prove a forest, cumulant,
+Proposition-5.18, or zero-time estimate.
 
 The source is frozen at 198 lines and 8303 bytes with SHA-256
 `b4524f273b1d29c67ea32e03175a36a110e855af0aed4335431cba43b2c93bb3`.
@@ -1135,10 +1135,12 @@ the equation-(5.80) cardinality slices to the explicit sector series, identify
 an equation-(5.79) integrand, exchange sums and integrals, prove measurability
 or (5.81), derive an activity split from the page expression, or assemble the
 fixed-cardinality cancellation with the real factorial tail in (5.82).  At
-that freeze the exact transport to `ℝ≥0∞` remained open; the later freeze
-below proves that domain bridge without proving an assembly.  It supplies no
-`H1`, cutoff, `f_A(0) = f0`, forest, cumulant, Proposition-5.18, or zero-time
-bridge.
+that freeze the standalone scalar activity identity was not yet frozen; the
+later activity-split freeze below proves it for a supplied corrected factor
+but does not derive that factor or assemble it with this cancellation.  The
+exact tail transport was also open there; the later ENNReal freeze proves that
+domain bridge without proving an assembly.  It supplies no `H1`, cutoff,
+`f_A(0) = f0`, forest, cumulant, Proposition-5.18, or zero-time bridge.
 
 The source is frozen at 103 lines and 4496 bytes with SHA-256
 `4423d89d34ba5244ba97faaa0ce75db8b32f06779f56f3ba073e11e3b48614d4`.
@@ -1170,12 +1172,41 @@ This freeze is a scalar domain bridge only.  It does not connect the
 equation-(5.80) slices to the tail, identify an equation-(5.79) integrand,
 combine the fixed-`m` partition cancellation, introduce or exchange an
 integral, prove measurability or (5.81), construct `H1` or its cutoff, identify
-`f_A(0)` with `f0`, or absorb the empty-carrier remainder.  No forest,
-cumulant, Proposition-5.18, zero-time-rate, or common-threshold assembly is
-frozen.
+`f_A(0)` with `f0`, or absorb the empty-carrier remainder.  The later
+activity-split freeze closes an independent coefficient identity but does not
+change those assembly gaps.  No forest, cumulant, Proposition-5.18,
+zero-time-rate, or common-threshold assembly is frozen.
 
 The source is frozen at 132 lines and 5891 bytes with SHA-256
 `4a3559b40c0ebea59c2db8a4249c3227a8430e3a469cc5fa92c22cad16c6ba40`.
+
+## Equation-(5.82) Boltzmann--Grad activity-split freeze
+
+The following declaration is frozen:
+
+- `Boltzmann.Statistical.boltzmannGradActivity_pow_mul_correctedLocalFactor_pow`.
+
+Its source map is the activity coefficient obtained after inserting equation
+(5.81) into (5.79) and the first scalar equality on printed page 56 in (5.82).
+It assumes `1 <= d`, `m <= n`, and `0 < epsilon`, and concludes exactly
+`boltzmannGradActivity d epsilon ^ n *
+ENNReal.ofReal (epsilon^(d-1/2)) ^ m =
+boltzmannGradActivity d epsilon ^ (n-m) *
+ENNReal.ofReal (epsilon^(m/2))`.  The `m=n` boundary is included.  A paper
+caller with `2 <= d` supplies the weaker dimension premise.  The one-factor
+implementation lemma remains private and is absent from the blueprint and
+axiom registries.
+
+This freeze is scalar algebra only.  It does not prove the corrected
+local-mass estimate in (5.81) or construct its factor, instantiate the
+CardRegroup majorant `B`, connect a (5.80) slice to a tracked (5.79) integrand,
+exchange a sum and integral, or prove measurability.  It cancels no partition
+function and does not assemble FixedCardinality with the ENNReal factorial
+tail.  It supplies no `H1`, cutoff, `f_A(0) = f0`, empty-remainder absorption,
+forest, cumulant, Proposition-5.18, zero-time rate, or common threshold.
+
+The source is frozen at 115 lines and 4698 bytes with SHA-256
+`e6a7780a3e0853254fe0c322e530bc2046f4c6e2777ea5f2562a8a007f616c97`.
 
 ## Freeze protocol
 

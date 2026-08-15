@@ -40,6 +40,7 @@ import Boltzmann.Molecule.InitialLinkBoundaryConvention
 import Boltzmann.Molecule.InitialLinkFactorBounds
 import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
 import Boltzmann.Statistical.ContactBoundary
+import Boltzmann.Statistical.GrandCanonicalActivitySplit
 import Boltzmann.Statistical.GrandCanonicalFixedCardinality
 import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
 import Boltzmann.Statistical.ZeroTimeCorrelationRepresentation
@@ -4941,3 +4942,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.equation582FactorialTailENNReal
 #print axioms Boltzmann.Estimates.equation582FactorialTailENNReal_eq_ofReal
 #print axioms Boltzmann.Estimates.exists_pos_equation582FactorialTailENNReal_le_of_nonempty
+#print axioms Boltzmann.Statistical.boltzmannGradActivity_pow_mul_correctedLocalFactor_pow

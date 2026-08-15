@@ -3865,11 +3865,14 @@ the partition normalization, or the factorial tail.  At that checkpoint this
 module did not supply the fixed-cardinality, binomially weighted use of the
 already frozen sector normalization.  The later fixed-cardinality module
 below proves that scalar consequence only for its own explicit sector series
-and does not connect it to these cardinality slices.  The regrouping theorem
-does not resolve the position-variable
-ambiguity and adds no forest, cumulant, Proposition-5.18, or zero-time
-hypothesis.  The two generic finite-sum implementation lemmas remain private
-and are absent from the registry.
+and does not connect it to these cardinality slices.  At that checkpoint the
+exact activity/local-factor split was also unavailable; the later activity-
+split module below proves only that scalar identity for a supplied corrected
+local factor and does not construct the abstract majorant `B`.  The regrouping
+theorem does not resolve the position-variable ambiguity and adds no forest,
+cumulant, Proposition-5.18, or zero-time hypothesis.  The two generic
+finite-sum implementation lemmas remain private and are absent from the
+registry.
 
 The source has SHA-256
 `b4524f273b1d29c67ea32e03175a36a110e855af0aed4335431cba43b2c93bb3`
@@ -3947,10 +3950,13 @@ This does not identify an equation-(5.80) cardinality slice with the explicit
 sector series, construct a page-(5.79) integrand, exchange any sum and
 integral, prove (5.81), split an activity coming from that page expression, or
 assemble the fixed-cardinality cancellation with the real factorial tail in
-(5.82).  At that checkpoint its exact transport to `ℝ≥0∞` remained open; the
-later ENNReal module below proves the domain bridge but still no assembly.
-The fixed-cardinality module constructs no `H1`, cutoff, or `f_A(0) = f0`
-bridge and proves no forest, cumulant, Proposition-5.18, or zero-time result.
+(5.82).  At that checkpoint the standalone scalar activity split was not yet
+frozen; the later activity-split module below proves it exactly but does not
+derive the corrected factor from the page expression or assemble it with this
+cancellation.  The exact tail transport was also open there; the later ENNReal
+module proves the domain bridge but still no assembly.  The fixed-cardinality
+module constructs no `H1`, cutoff, or `f_A(0) = f0` bridge and proves no
+forest, cumulant, Proposition-5.18, or zero-time result.
 
 The source has SHA-256
 `4423d89d34ba5244ba97faaa0ce75db8b32f06779f56f3ba073e11e3b48614d4`
@@ -3977,9 +3983,36 @@ No assumption or theorem here connects the equation-(5.80) slices to this
 tail, identifies an equation-(5.79) integrand, combines the fixed-`m`
 partition cancellation, exchanges a sum and integral, proves measurability or
 (5.81), constructs `H1`, identifies its cutoff, or proves `f_A(0) = f0`.
-The empty-carrier remainder, forest and cumulant estimates, Proposition 5.18,
-zero-time rate, and common threshold remain open.
+The later activity-split module closes an independent scalar coefficient
+identity but does not change any of these assembly gaps.  The empty-carrier
+remainder, forest and cumulant estimates, Proposition 5.18, zero-time rate,
+and common threshold remain open.
 
 The source has SHA-256
 `4a3559b40c0ebea59c2db8a4249c3227a8430e3a469cc5fa92c22cad16c6ba40`
 and is 132 lines and 5891 bytes.
+
+## The equation-(5.82) activity split adds no analytic assumption
+
+`boltzmannGradActivity_pow_mul_correctedLocalFactor_pow` is an exact scalar
+ENNReal identity.  It assumes `1 <= d`, `m <= n`, and positive epsilon, then
+rewrites
+`activity^n * ofReal(epsilon^(d-1/2))^m` as
+`activity^(n-m) * ofReal(epsilon^(m/2))`.  This is the exponent split between
+the displayed (5.81) coefficient and the first equality in (5.82).  The case
+`m = n` is included.  The paper's `2 <= d` premise supplies the weaker
+dimension premise used by this scalar theorem.
+
+The theorem adds no assumption and its single one-factor implementation lemma
+remains private.  It does not prove the corrected local-mass estimate or
+construct the factor on its left, instantiate the CardRegroup majorant `B`,
+identify an equation-(5.79) integrand, or connect a (5.80) slice to that
+integrand.  It performs no sum--integral exchange or measurability proof,
+cancels no partition function, and does not assemble FixedCardinality with the
+ENNReal factorial tail.  It supplies no `H1`, cutoff, `f_A(0) = f0`, empty-
+remainder absorption, forest, cumulant, Proposition-5.18, zero-time rate, or
+common threshold.
+
+The source has SHA-256
+`e6a7780a3e0853254fe0c322e530bc2046f4c6e2777ea5f2562a8a007f616c97`
+and is 115 lines and 4698 bytes.
