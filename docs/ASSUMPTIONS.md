@@ -3232,15 +3232,27 @@ The replacement predicate is not a new cited theorem, paper hypothesis, or
 project axiom, so it adds no row to the external-input summary.  Nor is it
 proved unconditionally in dimensions five and above.  If consumed by the
 paper-facing chain, it must remain an explicit analytic obligation until a
-source-justified all-dimensional derivation is supplied.  The current final
-assembly has not yet been refactored to consume it and still assumes
-`LatticeBallsCover d`.  This obstruction concerns only the Step-3
-`Bol`-to-`L1` passage; it does not affect the separate Step-5 excluded-overlap
-proof.
+source-justified all-dimensional derivation is supplied.
+
+The three direct Step-3 consumers and the two new final-assembly cores now
+accept that obligation explicitly.  They do not construct or assume a hidden
+proof of it.  The old cover-taking final-assembly declarations retain their
+byte-for-byte signatures and are thin wrappers through the proved
+cover-to-boundary bridge.  Consequently the downstream FinalRateClosure and
+Main modules still expose `LatticeBallsCover d` until separate variants are
+proved; no unconditional closure for `5 <= d` follows from this refactor.
+This obstruction concerns only the Step-3 `Bol`-to-`L1` passage and does not
+affect the separate Step-5 excluded-overlap proof.  No external assumption or
+trust-ledger row is added.
 
 The reviewed geometry source has SHA-256
 `de12967c90472149e6288e716b4a8ba74fb41f86c35b95f332f6df16f928a5f3`
 and is 120 lines and 4584 bytes.  The reviewed remainder-boundary source has
 SHA-256
 `9128fcac1dc5a4343a0c0acf97fc437b4d40a25e628ab44e8829fc168113b348`
-and is 78 lines and 3260 bytes.
+and is 78 lines and 3260 bytes.  The reviewed consumer source has SHA-256
+`1e2dfe6c69b7cb16b52e8fd41571f8fd8244bf1727e3ac262dd6e5b36d62c8d6`
+and is 169 lines and 7514 bytes.  The reviewed final-assembly source has
+SHA-256
+`591023748521056e17f3be05a663b147993749a52282740baf49d265ce8e4f5d`
+and is 690 lines and 32171 bytes.

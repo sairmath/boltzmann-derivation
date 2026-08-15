@@ -1,6 +1,6 @@
 import Boltzmann.Estimates.MaxwellianDensity
-import Boltzmann.Estimates.PageSixtyTwo
 import Boltzmann.Estimates.PageSixtyTwoCorrelationError
+import Boltzmann.Estimates.PageSixtyTwoRemainderL1Consumers
 
 /-!
 # The explicit final-layer estimate on page 62
@@ -93,10 +93,11 @@ private theorem paperConfigurationL1Norm_sub_le_add_sub
 /-- **The fully quantitative final-layer assembly underlying page 62.**
 
 The conclusion keeps the proved explicit finite right-hand sides of Steps 2
-and 4.  It
-does not call either one negligible, does not introduce an epsilon threshold,
-and does not absorb any term into `O_{L¹}`. -/
-theorem finalLayerCorrelationErrorL1_le_explicit
+and 4.  Step 3 is supplied by the exact final-layer Proposition-6.1 `L1`
+remainder boundary.  The theorem does not call either finite sum negligible,
+does not introduce an epsilon threshold, and does not absorb any term into
+`O_{L¹}`. -/
+theorem finalLayerCorrelationErrorL1_le_explicit_of_remainderL1
     {ctx : MainEstimateContext d}
     (estimates : MainEstimates ctx)
     {initial : Proposition325InitialLaw d ctx.parameters}
@@ -116,7 +117,7 @@ theorem finalLayerCorrelationErrorL1_le_explicit
       Measurable
         (ctx.data.cumulant H.1
           (ctx.parameters.layerTime ctx.layerCount)))
-    (hcov : LatticeBallsCover d)
+    (hremainder : Proposition61L1RemainderBoundAt ctx ctx.layerCount)
     (hmeasSolution : Measurable
       (ctx.solution (ctx.time ctx.layerCount)))
     (hfiniteSolution : ∀ z : Boltzmann.PhasePoint d,
@@ -186,7 +187,7 @@ theorem finalLayerCorrelationErrorL1_le_explicit
           |ctx.data.fA (ctx.parameters.layerTime ctx.layerCount) z| ∂volume) ≤
         massBound := by
     simpa [massBound, oneParticleGap] using
-      lintegral_abs_fA_le hcov h61Final hfiniteSolution
+      lintegral_abs_fA_le_of_remainderL1 hremainder h61Final hfiniteSolution
         hmeasSolution.aemeasurable hmassSolution.le
   have hsolutionMass :
       (∫⁻ z : Boltzmann.PhasePoint d,
@@ -268,7 +269,8 @@ theorem finalLayerCorrelationErrorL1_le_explicit
                 layerFactor ctx j := by
     have := htruncated.trans (add_le_add hstep4 hstep2)
     simpa [ellFinal, Proposition325Parameters.finalTime] using this
-  have hstep3 := paperConfigurationTensorPowerGap_le hs1 hcov h61Final
+  have hstep3 := paperConfigurationTensorPowerGap_le_of_remainderL1
+    hs1 hremainder h61Final
     hmeasFA hmeasSolution.ennreal_toReal hfAMass hsolutionMass
   have hpaperGap :
       paperConfigurationL1Norm (fun z : PaperConfiguration d s ↦
@@ -334,6 +336,84 @@ theorem finalLayerCorrelationErrorL1_le_explicit
       ctx.parameters.epsilon
   simpa [oneParticleGap, massBound, add_assoc] using
     hbridge.trans (add_le_add hpaperGap hoverlap)
+
+/-- The original lattice-cover interface to the explicit final-layer
+assembly.  Its cover premise constructs the exact Proposition-6.1 `L1`
+remainder boundary used by the generalized theorem. -/
+theorem finalLayerCorrelationErrorL1_le_explicit
+    {ctx : MainEstimateContext d}
+    (estimates : MainEstimates ctx)
+    {initial : Proposition325InitialLaw d ctx.parameters}
+    {originalFlow : Proposition325OriginalFlowRealization d}
+    (hflow : ctx.data.MatchesOriginalFlow initial originalFlow)
+    {s : ℕ} (hs1 : 1 ≤ s)
+    (hsA : s ≤ ctx.parameters.A ctx.layerCount)
+    (hmeasErrorOne : ∀ ell : ℕ,
+      AEMeasurable (fun z : PaperConfiguration d s ↦
+        ENNReal.ofReal
+          |ctx.data.errorOne s (ctx.parameters.layerTime ell) z|) volume)
+    (hmeasTruncated : AEMeasurable
+      (ctx.data.truncatedCorrelation s ctx.parameters.finalTime) volume)
+    (hmeasFA : Measurable
+      (ctx.data.fA (ctx.parameters.layerTime ctx.layerCount)))
+    (hmeasCumulant : ∀ H : PaperLabelSubset s, H.1.Nonempty →
+      Measurable
+        (ctx.data.cumulant H.1
+          (ctx.parameters.layerTime ctx.layerCount)))
+    (hcov : LatticeBallsCover d)
+    (hmeasSolution : Measurable
+      (ctx.solution (ctx.time ctx.layerCount)))
+    (hfiniteSolution : ∀ z : Boltzmann.PhasePoint d,
+      ctx.solution (ctx.time ctx.layerCount) z ≠ ⊤)
+    (hmassSolution : (∫⁻ z : Boltzmann.PhasePoint d,
+      ctx.solution (ctx.time ctx.layerCount) z ∂volume) = 1)
+    {A : ℝ}
+    (hmaxwellian : essSup (fun z : Boltzmann.PhasePoint d ↦
+      maxwellianWeight (2 * ctx.beta) z *
+        ctx.solution (ctx.time ctx.layerCount) z) volume ≤ ENNReal.ofReal A) :
+    let oneParticleGap : ℝ≥0∞ :=
+      volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+        (gaussianMass (ctx.weight ctx.layerCount) d *
+          ENNReal.ofReal
+            (ctx.parameters.epsilon ^ ctx.exponent ctx.layerCount))
+    let massBound : ℝ≥0∞ := 1 + oneParticleGap
+    Boltzmann.Statistical.correlationErrorL1 ctx.parameters.epsilon
+        (Boltzmann.Statistical.originalGrandCanonicalEvolution
+          originalFlow.regularity originalFlow.dimension_at_least_two
+          ctx.parameters.epsilon_positive initial.oneParticleDensity)
+        s ctx.parameters.finalTime
+        (ctx.solution (ctx.time ctx.layerCount)) ≤
+      ENNReal.ofReal
+          (ctx.parameters.epsilon ^ mainEstimateBaseExponent d) +
+        (∑ H ∈ Finset.univ.filter
+            (fun H : PaperLabelSubset s ↦ H.1.Nonempty),
+          ENNReal.ofReal
+              (ctx.parameters.epsilon ^
+                (mainEstimateBaseExponent d +
+                  (ctx.Cstar 14)⁻¹ * (H.1.card : ℝ))) *
+            massBound ^ Fintype.card
+              {label : PaperParticleLabel s // label.1 ∉ H.1}) +
+        (∑ k ∈ Finset.Icc 1 ctx.layerCount,
+          ENNReal.ofReal
+              (((ctx.parameters.tau.1 : NNReal) : ℝ) ^
+                ((ctx.parameters.Lambda k : ℝ) / 10)) *
+            ∏ j ∈ Finset.Icc (k + 1) ctx.layerCount,
+              layerFactor ctx j) +
+        (s : ℕ) * massBound ^ (s - 1) * oneParticleGap +
+        (s : ℝ≥0∞) ^ 2 *
+          ((ENNReal.ofReal A *
+              ENNReal.ofReal
+                ((Real.pi / (2 * ctx.beta)) ^ ((d : ℝ) / 2))) *
+            ((ENNReal.ofReal ctx.parameters.epsilon) ^ d *
+              euclideanBallVolumeConstant d)) := by
+  have h61Final : Proposition61At ctx ctx.layerCount :=
+    estimates.proposition61 ctx.layerCount le_rfl
+  exact
+    finalLayerCorrelationErrorL1_le_explicit_of_remainderL1
+      estimates hflow hs1 hsA hmeasErrorOne hmeasTruncated hmeasFA
+      hmeasCumulant
+      (proposition61L1RemainderBoundAt_of_latticeBallsCover hcov h61Final)
+      hmeasSolution hfiniteSolution hmassSolution hmaxwellian
 
 /-- The exact equation-(3.19)-based explicit assembly right-hand side of
 `finalLayerCorrelationErrorL1_le_explicit`.
@@ -508,8 +588,56 @@ theorem finalLayerExplicitBudget_ne_top
       hstep5⟩
 
 /-- The equation-(3.19)-based explicit page-62 assembly estimate with its
-right-hand side replaced by the definitionally equal named budget.  All
-hypotheses and the equation-(1.18) left-hand side are unchanged. -/
+right-hand side replaced by the definitionally equal named budget and with
+the exact final-layer Proposition-6.1 `L1` remainder boundary as its Step-3
+premise. -/
+theorem finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1
+    {ctx : MainEstimateContext d}
+    (estimates : MainEstimates ctx)
+    {initial : Proposition325InitialLaw d ctx.parameters}
+    {originalFlow : Proposition325OriginalFlowRealization d}
+    (hflow : ctx.data.MatchesOriginalFlow initial originalFlow)
+    {s : ℕ} (hs1 : 1 ≤ s)
+    (hsA : s ≤ ctx.parameters.A ctx.layerCount)
+    (hmeasErrorOne : ∀ ell : ℕ,
+      AEMeasurable (fun z : PaperConfiguration d s ↦
+        ENNReal.ofReal
+          |ctx.data.errorOne s (ctx.parameters.layerTime ell) z|) volume)
+    (hmeasTruncated : AEMeasurable
+      (ctx.data.truncatedCorrelation s ctx.parameters.finalTime) volume)
+    (hmeasFA : Measurable
+      (ctx.data.fA (ctx.parameters.layerTime ctx.layerCount)))
+    (hmeasCumulant : ∀ H : PaperLabelSubset s, H.1.Nonempty →
+      Measurable
+        (ctx.data.cumulant H.1
+          (ctx.parameters.layerTime ctx.layerCount)))
+    (hremainder : Proposition61L1RemainderBoundAt ctx ctx.layerCount)
+    (hmeasSolution : Measurable
+      (ctx.solution (ctx.time ctx.layerCount)))
+    (hfiniteSolution : ∀ z : Boltzmann.PhasePoint d,
+      ctx.solution (ctx.time ctx.layerCount) z ≠ ⊤)
+    (hmassSolution : (∫⁻ z : Boltzmann.PhasePoint d,
+      ctx.solution (ctx.time ctx.layerCount) z ∂volume) = 1)
+    {A : ℝ}
+    (hmaxwellian : essSup (fun z : Boltzmann.PhasePoint d ↦
+      maxwellianWeight (2 * ctx.beta) z *
+        ctx.solution (ctx.time ctx.layerCount) z) volume ≤ ENNReal.ofReal A) :
+    Boltzmann.Statistical.correlationErrorL1 ctx.parameters.epsilon
+        (Boltzmann.Statistical.originalGrandCanonicalEvolution
+          originalFlow.regularity originalFlow.dimension_at_least_two
+          ctx.parameters.epsilon_positive initial.oneParticleDensity)
+        s ctx.parameters.finalTime
+        (ctx.solution (ctx.time ctx.layerCount)) ≤
+      finalLayerExplicitBudget ctx s A := by
+  simpa [finalLayerExplicitBudget] using
+    finalLayerCorrelationErrorL1_le_explicit_of_remainderL1
+      estimates hflow hs1 hsA
+      hmeasErrorOne hmeasTruncated hmeasFA hmeasCumulant hremainder
+      hmeasSolution hfiniteSolution hmassSolution hmaxwellian
+
+/-- The original lattice-cover interface to the named explicit budget.  Its
+cover premise constructs the exact final-layer Proposition-6.1 `L1`
+remainder boundary used by the generalized theorem. -/
 theorem finalLayerCorrelationErrorL1_le_explicitBudget
     {ctx : MainEstimateContext d}
     (estimates : MainEstimates ctx)
@@ -548,9 +676,13 @@ theorem finalLayerCorrelationErrorL1_le_explicitBudget
         s ctx.parameters.finalTime
         (ctx.solution (ctx.time ctx.layerCount)) ≤
       finalLayerExplicitBudget ctx s A := by
-  simpa [finalLayerExplicitBudget] using
-    finalLayerCorrelationErrorL1_le_explicit estimates hflow hs1 hsA
-      hmeasErrorOne hmeasTruncated hmeasFA hmeasCumulant hcov
+  have h61Final : Proposition61At ctx ctx.layerCount :=
+    estimates.proposition61 ctx.layerCount le_rfl
+  exact
+    finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1
+      estimates hflow hs1 hsA hmeasErrorOne hmeasTruncated hmeasFA
+      hmeasCumulant
+      (proposition61L1RemainderBoundAt_of_latticeBallsCover hcov h61Final)
       hmeasSolution hfiniteSolution hmassSolution hmaxwellian
 
 end
