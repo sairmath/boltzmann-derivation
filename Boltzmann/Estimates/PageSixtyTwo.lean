@@ -280,6 +280,40 @@ theorem tensorPowerGap_le {ctx : MainEstimateContext d} {ell s : ℕ}
   gcongr
   exact lintegral_abs_fA_sub_solution_le hcov h61
 
+/-- **Coordinate form of the quantitative Step-3 lemma.**
+
+For every positive particle number `s`, the empty-complement tensor of the
+approximation and that of the solution satisfy the same exact bound as the
+zero-based tensor products.  The coefficient is `s * M^(s-1)`, obtained by
+writing `s = n+1`; no coordinate-dependent normalization is introduced. -/
+theorem paperConfigurationTensorPowerGap_le {d : ℕ}
+    {ctx : MainEstimateContext d} {ell s : ℕ} (hs : 1 ≤ s)
+    (hcov : LatticeBallsCover d) (h61 : Proposition61At ctx ell)
+    (hmeasFA : Measurable (ctx.data.fA (ctx.parameters.layerTime ell)))
+    (hmeasSolReal : Measurable fun z : Boltzmann.PhasePoint d ↦
+      (ctx.solution (ctx.time ell) z).toReal)
+    {M : ℝ≥0∞}
+    (hfAM : (∫⁻ z : Boltzmann.PhasePoint d,
+      ENNReal.ofReal
+        |ctx.data.fA (ctx.parameters.layerTime ell) z| ∂volume) ≤ M)
+    (hsolM : (∫⁻ z : Boltzmann.PhasePoint d,
+      ENNReal.ofReal |(ctx.solution (ctx.time ell) z).toReal| ∂volume) ≤ M) :
+    paperConfigurationL1Norm
+        (fun z : PaperConfiguration d s ↦
+          oneParticleTensorComplement
+              (ctx.data.fA (ctx.parameters.layerTime ell)) ∅ z -
+            oneParticleTensorComplement
+              (fun w ↦ (ctx.solution (ctx.time ell) w).toReal) ∅ z) ≤
+      (s : ℕ) * M ^ (s - 1) *
+        (volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+          (gaussianMass (ctx.weight ell) d *
+            ENNReal.ofReal (ctx.parameters.epsilon ^ ctx.exponent ell))) := by
+  obtain ⟨n, rfl⟩ := Nat.exists_eq_succ_of_ne_zero (by omega : s ≠ 0)
+  rw [paperConfigurationL1Norm_emptyTensor_sub_emptyTensor_eq_configuration]
+  simpa [Nat.succ_eq_add_one] using
+    (tensorPowerGap_le (ctx := ctx) (ell := ell) (s := n) hcov h61
+      hmeasFA hmeasSolReal hfAM hsolM)
+
 /-! ## Step 4: the terms with nonempty `H` -/
 
 /-- The labels of `H` seen inside `[s]`, matched with `H` itself.

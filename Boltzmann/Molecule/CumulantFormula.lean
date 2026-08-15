@@ -145,6 +145,33 @@ def paperConfigurationToConfiguration {d s : ℕ}
     MeasurableEquiv.coe_piCongrLeft, Equiv.piCongrLeft_apply,
     paperParticleLabelEquivFin]
 
+/-- Evaluating the inverse coordinate change at a one-based paper label is
+exactly evaluation at the corresponding zero-based `Fin` coordinate. -/
+@[simp] theorem paperConfigurationMeasurableEquiv_symm_apply
+    {d s : ℕ} (z : Boltzmann.Configuration d s)
+    (label : PaperParticleLabel s) :
+    (paperConfigurationMeasurableEquiv d s).symm z label =
+      z (paperParticleLabelEquivFin s label) := by
+  change
+    (Equiv.piCongrLeft
+      (fun _ : Fin s ↦ Boltzmann.PhasePoint d)
+      (paperParticleLabelEquivFin s)).symm z label = _
+  exact Equiv.piCongrLeft_symm_apply _ _ _ _
+
+/-- Under the exact one-based-to-zero-based coordinate change, the empty-set
+complement tensor in equation (3.15) is the ordinary product over `Fin s`. -/
+theorem oneParticleTensorComplement_empty_symm_apply
+    {d s : ℕ} (f : Boltzmann.PhasePoint d → ℝ)
+    (z : Boltzmann.Configuration d s) :
+    oneParticleTensorComplement f ∅
+        ((paperConfigurationMeasurableEquiv d s).symm z) =
+      ∏ i : Fin s, f (z i) := by
+  classical
+  unfold oneParticleTensorComplement
+  simp only [paperConfigurationMeasurableEquiv_symm_apply]
+  simp
+  exact Equiv.prod_comp (paperParticleLabelEquivFin s) fun i ↦ f (z i)
+
 /-- The one-based-to-zero-based coordinate map preserves the exact product
 Lebesgue phase volume. -/
 theorem measurePreserving_paperConfigurationToConfiguration (d s : ℕ) :
@@ -218,6 +245,33 @@ theorem paperConfigurationL1Norm_eq_configuration
       (paperConfigurationMeasurableEquiv d s).symm.measurableEmbedding
       (fun z ↦ ENNReal.ofReal |f z|)
   exact h.symm
+
+/-- The paper-label `L¹` distance from an empty-complement tensor is exactly
+the corresponding zero-based configuration integral. -/
+theorem paperConfigurationL1Norm_sub_emptyTensor_eq_configuration
+    {d s : ℕ} (F : PaperConfiguration d s → ℝ)
+    (f : Boltzmann.PhasePoint d → ℝ) :
+    paperConfigurationL1Norm
+        (fun z ↦ F z - oneParticleTensorComplement f ∅ z) =
+      ∫⁻ z : Boltzmann.Configuration d s,
+        ENNReal.ofReal
+          |F ((paperConfigurationMeasurableEquiv d s).symm z) -
+            ∏ i : Fin s, f (z i)| ∂volume := by
+  rw [paperConfigurationL1Norm_eq_configuration]
+  simp_rw [oneParticleTensorComplement_empty_symm_apply]
+
+/-- The `L¹` distance between two empty-complement tensors is exactly the
+ordinary configuration-space distance between their `Fin s` products. -/
+theorem paperConfigurationL1Norm_emptyTensor_sub_emptyTensor_eq_configuration
+    {d s : ℕ} (f g : Boltzmann.PhasePoint d → ℝ) :
+    paperConfigurationL1Norm
+        (fun z : PaperConfiguration d s ↦ oneParticleTensorComplement f ∅ z -
+          oneParticleTensorComplement g ∅ z) =
+      ∫⁻ z : Boltzmann.Configuration d s,
+        ENNReal.ofReal |∏ i : Fin s, f (z i) - ∏ i : Fin s, g (z i)|
+          ∂volume := by
+  rw [paperConfigurationL1Norm_eq_configuration]
+  simp_rw [oneParticleTensorComplement_empty_symm_apply]
 
 /-! ## Layer indices and the parameters `A_ℓ`, `Λ_ℓ` -/
 
@@ -970,6 +1024,24 @@ def proposition325ExactCorrelation
       initial.oneParticleDensity)
     s t (paperConfigurationToConfiguration z)
 
+/-- The exact equation-(1.11) correlation, pulled back from paper labels to
+`Fin s`, is exactly the existing zero-based rescaled correlation. -/
+@[simp] theorem proposition325ExactCorrelation_symm_apply
+    {d : ℕ} {parameters : Proposition325Parameters}
+    (initial : Proposition325InitialLaw d parameters)
+    (originalFlow : Proposition325OriginalFlowRealization d)
+    (s : ℕ) (t : ℝ≥0)
+    (z : Boltzmann.Configuration d s) :
+    proposition325ExactCorrelation initial originalFlow s t
+        ((paperConfigurationMeasurableEquiv d s).symm z) =
+      Boltzmann.Statistical.rescaledCorrelation parameters.epsilon
+        (Boltzmann.Statistical.originalGrandCanonicalEvolution
+          originalFlow.regularity originalFlow.dimension_at_least_two
+          parameters.epsilon_positive initial.oneParticleDensity)
+        s t z := by
+  unfold proposition325ExactCorrelation paperConfigurationToConfiguration
+  rw [MeasurableEquiv.apply_symm_apply]
+
 /-- A package of Section 4-5 dependencies uses the fixed initial law in the
 proposition's hypothesis. -/
 def Proposition325Dependencies.MatchesInitialLaw
@@ -992,6 +1064,40 @@ def Proposition325Dependencies.MatchesOriginalFlow
     ∀ (s : ℕ) (t : ℝ≥0) (z : PaperConfiguration d s),
       data.correlation s t z =
         (proposition325ExactCorrelation initial originalFlow s t z).toReal
+
+/-- A dependency package matching the original flow has the exact
+zero-based equation-(1.11) correlation after the paper-coordinate pullback. -/
+theorem Proposition325Dependencies.MatchesOriginalFlow.correlation_symm_apply
+    {d : ℕ} {parameters : Proposition325Parameters}
+    {data : Proposition325Dependencies d parameters}
+    {initial : Proposition325InitialLaw d parameters}
+    {originalFlow : Proposition325OriginalFlowRealization d}
+    (h : data.MatchesOriginalFlow initial originalFlow)
+    (s : ℕ) (t : ℝ≥0) (z : Boltzmann.Configuration d s) :
+    data.correlation s t ((paperConfigurationMeasurableEquiv d s).symm z) =
+      (Boltzmann.Statistical.rescaledCorrelation parameters.epsilon
+        (Boltzmann.Statistical.originalGrandCanonicalEvolution
+          originalFlow.regularity originalFlow.dimension_at_least_two
+          parameters.epsilon_positive initial.oneParticleDensity)
+        s t z).toReal := by
+  rw [h.2 s t]
+  simp
+
+/-- The same match transports the public finiteness premise to every
+zero-based configuration, so taking `toReal` loses no information there. -/
+theorem Proposition325Dependencies.MatchesOriginalFlow.rescaledCorrelation_ne_top
+    {d : ℕ} {parameters : Proposition325Parameters}
+    {data : Proposition325Dependencies d parameters}
+    {initial : Proposition325InitialLaw d parameters}
+    {originalFlow : Proposition325OriginalFlowRealization d}
+    (h : data.MatchesOriginalFlow initial originalFlow)
+    (s : ℕ) (t : ℝ≥0) (z : Boltzmann.Configuration d s) :
+    Boltzmann.Statistical.rescaledCorrelation parameters.epsilon
+        (Boltzmann.Statistical.originalGrandCanonicalEvolution
+          originalFlow.regularity originalFlow.dimension_at_least_two
+          parameters.epsilon_positive initial.oneParticleDensity)
+        s t z ≠ ⊤ := by
+  simpa using h.1 s t ((paperConfigurationMeasurableEquiv d s).symm z)
 
 /-! ## Equations (3.14)-(3.20) as named predicates -/
 

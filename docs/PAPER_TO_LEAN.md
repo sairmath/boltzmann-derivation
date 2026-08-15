@@ -1799,3 +1799,31 @@ arbitrary nonnegative times.  The predicate is a field of
 the empty subset and the page-62 assembly identifies that term with the main
 tensor product.  This records a source convention; it does not construct a
 Proposition-3.25 witness or prove Proposition 5.16.
+
+### Page-62 paper-label coordinate bridge
+
+The representation map for the page-62 assembly is now explicit.  The public
+chain is
+`paperConfigurationMeasurableEquiv_symm_apply`,
+`oneParticleTensorComplement_empty_symm_apply`,
+`paperConfigurationL1Norm_sub_emptyTensor_eq_configuration`, and
+`paperConfigurationL1Norm_emptyTensor_sub_emptyTensor_eq_configuration` in
+`Boltzmann.Molecule`, followed by
+`Boltzmann.Estimates.paperConfigurationTensorPowerGap_le`.
+
+It carries the literal one-based label set `[s] = Finset.Icc 1 s` through the
+already measure-preserving equivalence with `Fin s`.  The empty-complement
+factor in equation (3.15) becomes exactly `prod i : Fin s, f (z i)`, and the
+paper-label extended `L¹` norm becomes the corresponding configuration-space
+lintegral.  The quantitative tensor replacement therefore has coefficient
+exactly `s * M^(s-1)` for positive `s`; no factorial, rescaling, or hidden
+Jacobian is introduced.
+
+The equation-(1.11) side is mapped by
+`proposition325ExactCorrelation_symm_apply`,
+`Proposition325Dependencies.MatchesOriginalFlow.correlation_symm_apply`, and
+`Proposition325Dependencies.MatchesOriginalFlow.rescaledCorrelation_ne_top`.
+These declarations only pull the supplied exact correlation and its existing
+finiteness witness into zero-based coordinates.  They do not construct the
+original hard-sphere flow, prove Proposition 3.25, impose the final
+`s <= A_L` range, or close the indicator-weighted Theorem-1 norm.
