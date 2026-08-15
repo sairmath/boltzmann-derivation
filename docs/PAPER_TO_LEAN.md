@@ -3002,15 +3002,17 @@ the exact nonoverlap-sector integral.  The proof is only termwise
 abstract consumer from an aggregate corrected-candidate bound.  The later
 candidate-series entry below now supplies that scalar reindexing from an
 explicit `hC`, while importing no Main module and constructing no such `hC`.
-It still does not connect the Main corrected candidate or equations
-(5.79)--(5.81) to the displayed series, construct `H1` or its cutoff, identify
-`k = |H1|` or `f_A(0) = f0`, establish factorial-tail decay, or absorb the
-empty remainder.  The corrected nonempty bound had not yet been transported
+At that checkpoint it still did not connect the Main corrected candidate,
+construct `H1`, or identify `k = |H1|`; the later Main threshold entry below
+now supplies those data for the corrected nonempty candidate without
+identifying the full equations-(5.79)--(5.81) integrand or `f_A(0) = f0` and
+without absorbing the empty remainder.  The corrected nonempty bound had not
+yet been transported
 to this expanded series; the later threshold entry below now performs exactly
-that transport for `k >= 1`.  The analytic chain from (5.79)--(5.81), the
-empty branch, forests, cumulants, Proposition-5.18, zero-time rate, and
-common-threshold assembly remain open, so printed equation (5.82) is not
-proved as a whole.
+that transport for `k >= 1`.  The analytic chain from the full equation-(5.79)
+integrand, the empty branch, forests, cumulants, Proposition-5.18, zero-time
+rate, and the remaining paper thresholds remains open, so printed equation
+(5.82) is not proved as a whole.
 
 The source is frozen at 76 lines and 3415 bytes with SHA-256
 `ba18ea481ecbd79a0b65e1d59f2f1e4fe9d37dc9bd989b749de2255923fd0844`.
@@ -3144,8 +3146,10 @@ identify equation (5.79) or `f_A(0)`, transport external retained, sign,
 Penrose, or cumulant factors, estimate the residual sector, or perform the
 activity or partition cancellation.  The later Estimates-layer candidate-
 series entry accepts a matching aggregate `hC` but does not import or consume
-this Main theorem, so the direct connection to (5.82) remains an explicit
-downstream obligation.  Proposition 5.18 and the zero-time rate are not
+this Main theorem.  At that checkpoint the direct connection to (5.82)
+remained downstream; the subsequent Main threshold entry below now constructs
+the aggregate and composes the two layers without introducing an
+Estimates-to-Main edge.  Proposition 5.18 and the zero-time rate are not
 proved.
 
 The source is frozen at 157 lines and 7712 bytes with SHA-256
@@ -3166,11 +3170,52 @@ The theorem retains `n = 0`, `N = 0`, arbitrary `k` including zero, and
 
 This is an Estimates-only algebraic seam with sole ActivityTail import.  It
 does not import Main, construct `C` or `hC`, or consume the corrected-candidate
-Main theorem.  It assumes no dimension or epsilon positivity, finiteness, or
-summability, moves no sum through an integral, and performs neither the later
-activity/partition cancellation nor factorial-tail decay.  It does not
+Main theorem.  At that checkpoint their specialization remained downstream;
+the subsequent Main threshold entry now supplies it while preserving this
+dependency direction.  The Estimates theorem assumes no dimension or epsilon
+positivity, finiteness, or summability, moves no sum through an integral, and
+performs neither the later activity/partition cancellation nor factorial-tail
+decay.  It does not
 identify (5.79), build `H1`, prove `k = |H1|`, identify `f_A(0)`, absorb the
 empty remainder, prove Proposition 5.18, or establish a zero-time rate.
 
 The source is frozen at 213 lines and 9544 bytes with SHA-256
 `962a878c50a9449bc79da7ff21bcc5ba86ec2686fec20d97195ef588367fa511`.
+
+### Fixed-scale threshold for the nonempty corrected candidate series
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Theorem 1 equation (1.17), Definition 1.6(3) equation (1.32), equation (5.80) on printed page 55, and the corrected candidate/activity-tail route through equations (5.81)--(5.82) on printed page 56 | `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation580PaperCandidateSeries_le_rpow_of_nonempty_fixedScales` | Fixes `d`, `L`, `beta`, and `B0` before one positive threshold, takes the minimum of the corrected-local and nonempty-tail thresholds, and for every later compatible parameter block and nonempty retained set bounds the complete grand-canonical weighted equation-(5.80) candidate series by exactly `ENNReal.ofReal (epsilon^(initialLinkUpsilon d * H1.card))`. |
+
+The quantifier order is fixed data and scalar side conditions, then
+`exists epsilon0 > 0`, then the compatible parameter record with exact
+`parameters.L = L` and `parameters.epsilon <= epsilon0`, then `H1` with
+`H1.card <= parameters.A 0` and `1 <= H1.card`, and only then the paper
+configuration, gradient predicate, `LatticeBallsCover d`, normalized density,
+and full concrete initial-data premise.  The parameter record's same positive
+epsilon is used in both component threshold comparisons and throughout the
+candidate, activity, partition function, and final exponent.
+
+Internally, the corrected candidate endpoint supplies the complete aggregate
+majorant `hC n` for every `n`.  The generic Estimates seam consumes that
+aggregate, and the nonempty ActivityTail threshold is applied with
+`k = H1.card`.  No aggregate inequality is reversed into termwise estimates.
+The outer `n = 0` sector is retained.  The explicit nonempty premise excludes
+the separate `H1 = empty` / `k = 0` remainder rather than absorbing it.
+
+This is a corrected candidate-series endpoint, not a proof of printed (5.82)
+or the full equation-(5.79) integrand.  It neither identifies the candidate
+with `f_A(0)` nor proves the false printed local comparison in (5.81), and it
+does not transport the missing external retained, cross, sign, Penrose,
+forest, or cumulant factors.  It constructs no parameter hierarchy, compatible
+record, retained set or cap proof, cover, configuration, density, or
+initial-data package.  The cover remains available in the current
+representation exactly for `d <= 4`, and the zero-time and closed-time
+capstones still omit the concrete initial-data premise.  The empty branch,
+all-dimensional caller, remaining paper smallness thresholds and allowed
+dependencies, Proposition 5.18, zero-time bound, and full Theorem 1 conclusion
+remain open.
+
+The source is frozen at 151 lines and 7811 bytes with SHA-256
+`0784969d0291983afb679c5c48725f3eab92589f0ed3018dc6b5b6f27328e175`.
