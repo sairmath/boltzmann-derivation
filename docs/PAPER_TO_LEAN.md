@@ -3037,15 +3037,45 @@ The source is frozen at 78 lines and 3526 bytes with SHA-256
 | Equation (5.80), finite integration and cardinality regrouping | `Boltzmann.Estimates.equation580PaperCandidateIntegral_eq_cardinalitySlices` | For measurable density, proves exact equality with the filtered outer `m`-sum and inner `powersetCard m` sum of the fixed-`K` integrals.  Only finite sums move through the `lintegral`; the cutoff and factors are unchanged. |
 | The cardwise integrated estimate required on the route from (5.80) toward (5.81) | `Boltzmann.Estimates.equation580PaperCandidateIntegral_le_cardinalityMajorant` | Given an explicit bound `B m` for every admissible fixed-`K` integral of cardinality `m`, proves the exact binomially weighted bound by `n.choose m * B m`.  It does not construct `B` or identify it with the earlier pointwise majorant. |
 
-This checkpoint does not identify equation (5.79), transport its external
-retained factor, cumulant or Penrose factor, signs, or retained density, split
-selected and complementary coordinates, produce a residual `D_(n-m)` sector,
-prove local mass or (5.81), instantiate `B`, or identify `f_A(0)` with the
-supplied density.  It makes no activity, partition-function, factorial-tail,
-forest, cumulant, Proposition-5.18, or zero-time conclusion.  It retains
-`n = 0` and, whenever admitted by the unchanged cutoff, the `m = 0`,
-`K = empty` slice; the empty product and restricted integral are neither
-deleted nor absorbed.
+At that checkpoint the formalization did not identify equation (5.79),
+transport its external retained factor, cumulant or Penrose factor, signs, or
+retained density, split selected and complementary coordinates, or produce a
+residual sector.  The later fixed-`K` entry below now proves the selected and
+complementary coordinate upper factorization with residual
+`D_(n - K.card)` for one supplied subset.  It still does not prove local mass
+or the printed third line of (5.81), instantiate `B`, or identify `f_A(0)`
+with the supplied density.  It makes no activity, partition-function,
+factorial-tail, forest, cumulant, Proposition-5.18, or zero-time conclusion.
+It retains `n = 0` and, whenever admitted by the unchanged cutoff, the
+`m = 0`, `K = empty` slice; the empty product and restricted integral are
+neither deleted nor absorbed.
 
 The source is frozen at 175 lines and 8190 bytes with SHA-256
 `a5b11cce793da61e873848a7e76f6c3cd55ba76aef289a55f443242c158a96aa`.
+
+### Fixed-`K` coordinate factorization toward equation (5.81)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.80), fixed-`K` integral on printed page 55, and the first-to-second-line estimate in equation (5.81) on printed page 56 | `Boltzmann.Estimates.equation580PaperCandidateSubsetIntegral_le_closeUnion_pow_mul_residual` | For a measurable supplied density and one literal paper tail subset `K`, bounds the exact fixed-`K` candidate integral by the closed-neighbor-union mass to power `K.card`, times the exact product-density integral on the canonical residual nonoverlap sector `D_(n - K.card)^epsilon`. |
+
+The proof retains full complement nonoverlap while dropping the
+selected-selected and selected-complement nonoverlap constraints for the upper
+bound.  The literal one-based tail carrier is mapped to `Fin n`, product volume
+is split across the selected coordinates and their complement, and the
+complement is reindexed to the canonical residual sector.  The result has no
+dimension, positive-epsilon, or cutoff premise.  It retains `n = 0`,
+`K = empty`, and `H1 = empty`; no empty product or zero-coordinate residual
+sector is silently deleted or absorbed.
+
+The statement retains the closed `<=` neighbor convention and does not settle
+the paper's equality-boundary or phase-`z` versus position ambiguity.  It is
+not an identification with equation (5.79), does not transport the retained
+external factor, cumulant or Penrose factor, signs, or retained density, and
+does not prove the local-mass or printed third-line estimate in (5.81).  It
+does not construct `B`, `A0`, `B0`, a `LatticeBallsCover`, a cardwise wrapper,
+or an `f_A(0) = f0` bridge, and performs no activity, partition-function,
+factorial-tail, forest, cumulant, Proposition-5.18, or zero-time assembly.
+
+The source is frozen at 358 lines and 15999 bytes with SHA-256
+`67a92041dd56e5bb745b16e2868693e02ae1d678a2b86f2ced3216a5fc1723e2`.

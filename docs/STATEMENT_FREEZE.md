@@ -1359,16 +1359,62 @@ constructs `B` nor identifies it with the earlier pointwise majorant.  The
 single measurability implementation theorem remains private and absent from
 the blueprint and axiom registries.
 
-All four objects retain candidate status.  They do not define or identify the
-full equation-(5.79) integrand, transport its retained external factor,
-cumulant or Penrose factor, signs, or retained density, factor selected and
-complementary coordinates, identify a residual `D_(n-m)` sector, prove local
-mass or (5.81), instantiate `B`, or identify `f_A(0)` with the supplied
-density.  They assemble no activity, partition normalization, factorial tail,
-forest, cumulant, Proposition-5.18, or zero-time estimate.
+All four objects retain candidate status.  At that checkpoint they did not
+define or identify the full equation-(5.79) integrand, transport its retained
+external factor, cumulant or Penrose factor, signs, or retained density,
+factor selected and complementary coordinates, or identify a residual
+sector.  The later fixed-`K` freeze below now supplies the conditional upper
+factorization and canonical `D_(n - K.card)` residual sector for each supplied
+subset.  It still does not prove local mass or the printed third line of
+(5.81), instantiate `B`, or identify `f_A(0)` with the supplied density.  It
+assembles no activity, partition normalization, factorial tail, forest,
+cumulant, Proposition-5.18, or zero-time estimate.
 
 The source is frozen at 175 lines and 8190 bytes with SHA-256
 `a5b11cce793da61e873848a7e76f6c3cd55ba76aef289a55f443242c158a96aa`.
+
+## Fixed-`K` equation-(5.80)-to-(5.81) factorization freeze
+
+The following declaration is frozen:
+
+- `Boltzmann.Estimates.equation580PaperCandidateSubsetIntegral_le_closeUnion_pow_mul_residual`.
+
+Its source map is the fixed-subset integral from equation (5.80) on printed
+page 55 and precisely the first-to-second-line coordinate estimate in equation
+(5.81) on printed page 56.  It first fixes arbitrary `d`, `s`, `n`, retained
+paper subset `H1`, paper configuration `z`, real `epsilon`, supplied
+one-particle density `f0`, a proof that `f0` is measurable, and literal paper
+tail subset `K`.  Its conclusion is the exact inequality from the already
+frozen fixed-`K` candidate integral to the product of
+
+- the integral of `f0` over the union of closed `epsilon`-neighbors of the
+  retained coordinates, raised to `K.card`; and
+- the product-density integral over the canonical nonoverlap sector
+  `D_(n - K.card)^epsilon`.
+
+The proof maps the literal paper tail carrier to `Fin n`.  Full tail
+nonoverlap supplies complement nonoverlap; selected-selected and
+selected-complement constraints are discarded for this upper bound.  Product
+volume then splits the selected and complementary coordinates, and the latter
+are reindexed to the canonical residual sector.  There is no dimension,
+epsilon-positivity, cutoff, `A0`, `B0`, or `LatticeBallsCover` premise.  The
+cases `n = 0`, `K = empty`, and `H1 = empty` are present; their empty products,
+empty unions, and zero-coordinate residual sectors are not deleted or
+absorbed.
+
+The declaration remains a candidate-level conditional estimate.  It does not
+identify equation (5.79), transport its retained external factor, cumulant or
+Penrose factor, signs, or retained density, construct the integrated majorant
+`B`, prove the local-mass or printed third-line bound in (5.81), construct a
+cardwise wrapper, or identify `f_A(0)` with `f0`.  It does not assemble the
+activity, partition normalization, factorial tail, forest, cumulant,
+Proposition 5.18, or zero-time rate.  The closed `<=` convention is frozen, not
+repaired; the paper's contact-branch and phase-`z` versus spatial-position
+ambiguities remain explicit.  Seven implementation declarations are private
+and absent from the blueprint and axiom registries.
+
+The source is frozen at 358 lines and 15999 bytes with SHA-256
+`67a92041dd56e5bb745b16e2868693e02ae1d678a2b86f2ced3216a5fc1723e2`.
 
 ## Freeze protocol
 
