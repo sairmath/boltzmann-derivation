@@ -4743,3 +4743,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.lintegral_cumulantSum_le
 #print axioms Boltzmann.HardSphere.totalMass_eq_ofReal_integral
 #print axioms Boltzmann.HardSphere.mildBoltzmannSolution_totalMass
+#print axioms Boltzmann.Estimates.ae_le_gaussian_of_essSup
+#print axioms Boltzmann.Estimates.ae_spatialDensity_le_of_essSup
