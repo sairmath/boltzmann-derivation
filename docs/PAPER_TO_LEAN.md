@@ -3202,7 +3202,9 @@ majorant `hC n` for every `n`.  The generic Estimates seam consumes that
 aggregate, and the nonempty ActivityTail threshold is applied with
 `k = H1.card`.  No aggregate inequality is reversed into termwise estimates.
 The outer `n = 0` sector is retained.  The explicit nonempty premise excludes
-the separate `H1 = empty` / `k = 0` remainder rather than absorbing it.
+the separate `H1 = empty` / `k = 0` remainder rather than absorbing it.  The
+later EmptyCandidate entry below proves the exact candidate normalization for
+that branch, but this nonempty Main theorem does not yet consume it.
 
 This is a corrected candidate-series endpoint, not a proof of printed (5.82)
 or the full equation-(5.79) integrand.  It neither identifies the candidate
@@ -3219,3 +3221,32 @@ remain open.
 
 The source is frozen at 151 lines and 7811 bytes with SHA-256
 `0784969d0291983afb679c5c48725f3eab92589f0ed3018dc6b5b6f27328e175`.
+
+### Empty retained-set branch of the equation-(5.80) candidate
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.80) on printed page 55 with `H1 = empty` | `Boltzmann.Estimates.equation580PaperCandidateSubsetSum_eq_one_of_empty` | Proves the complete literal finite candidate subset sum is exactly one for arbitrary `d`, `s`, `n`, real epsilon, paper configuration, and tail configuration.  The empty tail subset supplies the unit and every nonempty subset has zero candidate product. |
+| Equation (5.80), integrated over the tail nonoverlap sector | `Boltzmann.Estimates.equation580PaperCandidateIntegral_eq_lintegral_nonoverlap_of_empty` | Identifies the integrated empty-retained-set candidate exactly with the product-density `lintegral` over the unchanged `D_n^epsilon`; no positivity, measurability, or finiteness premise is added, and `n = 0` is retained. |
+| Definition 1.3, equation (1.8), applied to the complete empty-retained-set candidate series | `Boltzmann.Estimates.grandCanonicalWeightedEquation580PaperCandidateSeries_eq_one_of_empty` | For positive epsilon and a normalized one-particle density, proves that the inverse-partition-function-weighted grand-canonical sum of all candidate sectors is exactly one. |
+
+The normalized-series identity uses the exact existing sector representation
+and partition-function cancellation.  It keeps the paper configuration as a
+visible parameter and sums every particle number, including zero; no
+smallness threshold or dimension assumption is introduced.
+
+This entry gives an independent exact candidate-level empty branch.  It does
+not validate the printed `k = 0` inequality in (5.82), whose literal
+factorial tail remains `exp (sqrt epsilon) > 1`; the candidate normalization
+bypasses that false scalar route instead of discarding its remainder.  At
+this checkpoint no Main theorem combines this identity with the nonempty
+fixed-scale threshold.
+
+The three declarations do not identify the candidate with the full
+equation-(5.79) integrand or `f_A(0)`, transport an external retained, cross,
+sign, Penrose, forest, or cumulant factor, or construct a correlation-level
+identity.  They prove neither Proposition 5.18 nor the zero-time bound or full
+Theorem 1 conclusion, and make no all-dimensional analytic claim.
+
+The source is frozen at 98 lines and 4394 bytes with SHA-256
+`57e3d60ff4f3ba130a4d45ebe90253999abea7a6bf8666baf3d7d8e9f5e7fc84`.

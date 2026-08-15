@@ -526,8 +526,11 @@ this freeze:
 5. Equation (5.82) uses
    `sum_{m >= 3 nu |H1|} epsilon^(m/2) / m! <= epsilon^(nu |H1|)`.
    For `H1` empty, the left side is `exp (sqrt epsilon) > 1` while the right
-   side is `1`.  A separate empty-set branch would change the printed proof
-   route and is not inserted silently.
+   side is `1`.  At this source-audit freeze a separate empty-set branch would
+   have changed the printed proof route and was not inserted silently.  The
+   later EmptyCandidate freeze below now proves an independent exact
+   candidate-normalization branch without changing or validating this printed
+   tail inequality.
 6. Equation (5.71) sums forests with vertex set `p(L) = H0` and no isolated
    vertices.  For singleton `H0` this class is empty, while (5.79) retains
    singleton `H1` contributions; the later instruction to choose a forest
@@ -1611,7 +1614,10 @@ grand-canonical `n`-series of `equation580PaperCandidateIntegral`, bounded by
 
 The outer `n = 0` sector is frozen in the series.  The nonempty premise
 deliberately excludes `H1 = empty` and hence `k = 0`; its exact positive
-factorial-tail remainder is neither deleted nor absorbed.  The cover premise
+factorial-tail remainder is neither deleted nor absorbed.  The later
+EmptyCandidate freeze below supplies a separate exact candidate-series
+normalization for `H1 = empty`; this nonempty declaration does not consume it.
+The cover premise
 is unchanged and is currently satisfiable exactly for `d <= 4`, so this does
 not freeze the paper's all-dimensional caller.  The initial-data conjunction
 is explicit and later than the threshold; its Boltzmann-norm component is
@@ -1630,6 +1636,59 @@ declaration and no private declaration.
 
 The source is frozen at 151 lines and 7811 bytes with SHA-256
 `0784969d0291983afb679c5c48725f3eab92589f0ed3018dc6b5b6f27328e175`.
+
+## Empty equation-(5.80) candidate normalization freeze
+
+The following three declarations are frozen:
+
+- `Boltzmann.Estimates.equation580PaperCandidateSubsetSum_eq_one_of_empty`;
+- `Boltzmann.Estimates.equation580PaperCandidateIntegral_eq_lintegral_nonoverlap_of_empty`;
+- `Boltzmann.Estimates.grandCanonicalWeightedEquation580PaperCandidateSeries_eq_one_of_empty`.
+
+Their source map is the equation-(5.80) candidate on printed page 55 and the
+Definition-1.3 equation-(1.8) grand-canonical sector normalization.  They form
+an independent empty-retained-set branch for the auxiliary candidate; they do
+not freeze or repair the false `k = 0` factorial-tail inequality printed in
+equation (5.82).
+
+The first theorem fixes arbitrary `d`, `s`, and `n`, a `PaperLabelSubset s`
+with exact underlying finset equality `H1.1 = empty`, the paper and tail
+configurations, and arbitrary real epsilon.  Its conclusion is the pointwise
+identity `equation580PaperCandidateSubsetSum ... = 1`.  The complete literal
+tail powerset remains in the definition: every nonempty subset contributes
+zero and the unique empty subset contributes the empty-product unit.
+
+The second theorem has the same empty retained-set condition and arbitrary
+real epsilon and supplied phase density.  It identifies
+`equation580PaperCandidateIntegral` exactly with the product-density
+`lintegral` over the unchanged nonoverlap sector `D_n^epsilon`.  It requires
+no measurability, finiteness, dimension, or positivity premise and retains
+`n = 0`.
+
+The third theorem assumes exactly positive epsilon and a normalized
+`OneParticleProbabilityDensity d`, while keeping `H1`, its empty proof, and
+the paper configuration explicit.  It rewrites every candidate sector by the
+second theorem, applies the exact existing activity-sector representation and
+partition-function normalization, and proves that the complete inverse-
+partition-function-weighted `n`-series is exactly one.  Every natural `n`,
+including zero, remains in the series.
+
+This exact equality bypasses the printed empty factorial tail; it does not
+discard or absorb the positive remainder of `exp (sqrt epsilon)`, which
+remains a counterexample to the literal printed target.  At this freeze the
+empty identity is not yet combined with the nonempty Main threshold into an
+all-subsets theorem.
+
+The declarations do not identify the candidate with equation (5.79) or
+`f_A(0)`, transport external retained, cross, sign, Penrose, forest, or
+cumulant factors, or build a pointwise-to-correlation bridge.  They construct
+no hierarchy, parameter record, cover, initial-data package, or correlation
+model and prove neither Proposition 5.18 nor `ZeroTimeCorrelationBound` or the
+full Theorem 1 conclusion.  The source has three public declarations and no
+private declaration.
+
+The source is frozen at 98 lines and 4394 bytes with SHA-256
+`57e3d60ff4f3ba130a4d45ebe90253999abea7a6bf8666baf3d7d8e9f5e7fc84`.
 
 ## Freeze protocol
 
