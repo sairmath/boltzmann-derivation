@@ -51,6 +51,7 @@ proof obligations and do not enter the external-input signature.
 | EXT-ALEXANDER-MODIFIED | Almost-everywhere regularity of the concrete extended and truncated dynamics | project-added external input | Remark 3.16 and Proposition 4.5(1) | Expose `Proposition45AlexanderRegularityInput` for supplied E/T realizations until the transfer argument is formalized. |
 | EXT-BFK-ORDINARY | Uniform collision-count bound for ordinary hard balls | project-added external input | last sentence of Proposition 4.5(5) and Section 15 | Expose the exact ordinary field of `Proposition45BFKTypeCollisionInput`. |
 | EXT-BFK-SUBCOLLECTION | The same reflection bound for billiard tables formed from a subcollection of pair-exclusion constraints | project-added external input | Appendix A and Proposition 15.2 | Expose the E subcollection field of `Proposition45BFKTypeCollisionInput` until the BFK proof transfer is formalized. |
+| EXT-PROP-A1 | Propagation of the `Bol` norm and of its spatial gradient along the Boltzmann equation, from which the source derives the standing bound (1.29) | project-added external input | Section 1.5, equation (1.29), and every later section that cites it | Expose `Boltzmann.Kinetic.StandingBolBound` as a hypothesis; do not derive it. |
 
 The four `EXT-*` rows are the complete project-added external-input list found
 by the M0 audit of the paper proof. They are deliberately narrower than the
@@ -2923,3 +2924,55 @@ Verification creates no hypothesis: joint measurability for every `M`,
 insufficient; the selected inverse/indicator/`A_L(F)`, general density and
 majorant, and strict covariance packages remain open; and both audit
 scratches remain nonproduction.  Proposition 5.12 remains open.
+
+## The standing bound (1.29) and Proposition A.1
+
+Section 1.5 states, on page 13, that the hypotheses (1.16) and (1.17) of
+Theorem 1 together with Proposition A.1 give a constant `B`, depending only on
+`(d, t_fin, beta, A, B_0)`, with
+
+```text
+‖f(t)‖_{Bol beta} + ‖grad_x f(t)‖_{Bol beta} ≤ B < ∞,   for all t in [0, t_fin],
+```
+
+and adds that the rest of the proof uses this in place of (1.16) and (1.17).
+This is the form in which the Theorem-1 hypotheses reach Sections 6 and 14.
+
+Proposition A.1 itself, on page 188, is an appendix estimate: for a positive
+solution of the Boltzmann equation and a strictly decreasing weight `beta(t)`
+with `beta(0) ≥ beta` and `beta'(t) ≤ -c < 0`, an `L^infinity` Maxwellian bound
+plus a `Bol_{beta(0)}` bound on the datum and its gradient give
+`‖n(t)‖_{Bol beta(t)} + ‖grad_x n(t)‖_{Bol beta(t)} ≲ B`, with the implied
+constant depending on `(A, beta, c, T)`.  Its proof is a Duhamel expansion with
+a dyadic decomposition in `(t-s) max(|v|,|v_1|)`, run separately for the density
+and for the gradient.
+
+It is a result the paper proves rather than cites, so it is an internal proof
+obligation and not an imported theorem.  It is nevertheless recorded here as a
+project-added external input for the present state of the development, because
+the standing bound is used as a hypothesis while the proposition behind it is
+not formalized.  The row leaves the ledger when Proposition A.1 is proved, not
+when the bound is restated.
+
+Two things about the entry are worth stating exactly.
+
+First, the implied constant.  Proposition A.1 concludes with `≲`, so the source
+supplies no explicit `B`; `StandingBolBound` therefore quantifies over a
+supplied `B` rather than constructing one.  Nothing in the development claims a
+value for it.
+
+Second, the weight.  Equation (1.17) bounds the initial datum in `Bol_{2 beta}`
+while (1.29) is stated in `Bol_{beta}`, and Proposition A.1 runs with a weight
+decreasing from `beta(0) ≥ beta`.  The passage between the two weights is
+monotonicity of the `Bol` norm in its weight parameter, which is proved in
+`Boltzmann/Kinetic/StandingBound.lean` and is the only part of this circle of
+ideas the development establishes.  It holds in one direction only: a bound at
+the larger weight gives a bound at the smaller.
+
+The gradient summand of (1.29) is a parameter of `StandingBolBound`, exactly as
+the corresponding summand of (1.17) is a parameter of the concrete Theorem-1
+model, and for the same reason: a density in this development has
+extended-nonnegative values, so its spatial gradient cannot be formed.  Dropping
+the summand would weaken the hypothesis and hence strengthen every conditional
+statement that used it beyond what the source claims.  It is supplied by the
+caller instead.

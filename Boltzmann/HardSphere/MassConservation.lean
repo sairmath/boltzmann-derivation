@@ -17,6 +17,11 @@ integral rather than an integral against a measure.
 Everything analytic is a visible hypothesis.  Nothing in this development
 constructs a solution or supplies its integrability, so nothing here is derived
 from less than it needs.
+
+The paper-facing predicate of Definition 1.4 inherits the result at the end of
+the file, through the one implication between the two predicates that is proved:
+a paper solution is a mild one.  The converse is still not proved, so this is
+not a statement that the two notions coincide.
 -/
 
 namespace Boltzmann.HardSphere
@@ -130,6 +135,57 @@ theorem mildBoltzmannSolution_mass_conservation {T : ℝ} {initial : Nonnegative
           integral_mildDuhamel_swap solution.collision_finite t hswapInt]
         simp [integral_mildDuhamelIntegrand_eq_zero solution.collision_finite hmeas hgainInt
           hlossInt hprod t]
+
+set_option maxHeartbeats 1000000 in
+/-- **Mass conservation for a paper-facing solution.**
+
+A solution in the sense printed by Definition 1.4 also conserves mass.
+
+This is obtained *through* the mild predicate: the paper solution is turned into
+a mild one by the fundamental theorem of calculus along characteristics, and the
+previous theorem is applied to that.  So the interval integrability that
+conversion needs appears here as a hypothesis, exactly as it does there.
+
+The relation between the two predicates runs in one direction only.  Nothing in
+this development proves that a mild solution is a paper solution, and this
+theorem does not narrow that gap: it uses the implication that is available and
+claims nothing about the other one.  In particular this is not a statement that
+the two notions of solution agree.
+
+The remaining hypotheses are the same seven analytic obligations as before, and
+they are stated against the paper solution's own finiteness certificate, which
+is what the conversion carries over unchanged. -/
+theorem paperBoltzmannSolution_mass_conservation {T : ℝ}
+    {initial : NonnegativePhaseDensity d} {f : TimeDependentDensity d}
+    (solution : PaperBoltzmannSolution T initial f)
+    (hduhamel : ∀ t ∈ Set.Icc (0 : ℝ) T, ∀ z : Boltzmann.PhasePoint d,
+      IntervalIntegrable
+        (mildDuhamelIntegrand f solution.collision_finite t z) volume 0 t)
+    (hmeas : ∀ s : ℝ, Measurable (f s))
+    (hgainInt : ∀ (s : ℝ) (x : Boltzmann.Position d),
+      Integrable (fun v : Boltzmann.Velocity d ↦
+        (collisionGain (f s) x v).toReal) volume)
+    (hlossInt : ∀ (s : ℝ) (x : Boltzmann.Position d),
+      Integrable (fun v : Boltzmann.Velocity d ↦
+        (collisionLoss (f s) x v).toReal) volume)
+    (hprod : ∀ s : ℝ, Integrable (fun z : Boltzmann.PhasePoint d ↦
+      collisionOperator (f s) z.1 z.2 (solution.collision_finite s z))
+      (volume.prod volume))
+    {t : ℝ} (ht : t ∈ Set.Icc (0 : ℝ) T)
+    (hswapInt : Integrable
+      (Function.uncurry fun (s : ℝ) (z : Boltzmann.PhasePoint d) ↦
+        mildDuhamelIntegrand f solution.collision_finite t z s)
+      ((volume.restrict (Set.uIoc (0 : ℝ) t)).prod volume))
+    (htransInt : Integrable (fun z : Boltzmann.PhasePoint d ↦
+      (transportDensity t initial z).toReal) volume)
+    (hduhInt : Integrable (fun z : Boltzmann.PhasePoint d ↦
+      ∫ s in (0 : ℝ)..t, mildDuhamelIntegrand f solution.collision_finite t z s)
+      volume) :
+    (∫ z : Boltzmann.PhasePoint d, (f t z).toReal ∂volume) =
+      ∫ z : Boltzmann.PhasePoint d, (initial z).toReal ∂volume :=
+  mildBoltzmannSolution_mass_conservation
+    (MildBoltzmannSolution.of_paper solution hduhamel) hmeas hgainInt hlossInt
+    hprod ht hswapInt htransInt hduhInt
 
 end
 

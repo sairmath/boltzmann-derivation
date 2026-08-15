@@ -6481,6 +6481,15 @@ Boltzmann.Kinetic.bolNorm_mono
 Boltzmann.Kinetic.BolNormBounded
 Boltzmann.Kinetic.bolNorm_ne_top_of_bounded
 Boltzmann.Kinetic.BolNormBounded.mono
+Boltzmann.Kinetic.maxwellianWeight_mono_beta
+Boltzmann.Kinetic.bolIntegrand_mono_beta
+Boltzmann.Kinetic.bolLocalSup_mono_beta
+Boltzmann.Kinetic.bolNorm_mono_beta
+Boltzmann.Kinetic.BolNormBounded.mono_beta
+Boltzmann.Kinetic.StandingBolBound
+Boltzmann.Kinetic.StandingBolBound.density
+Boltzmann.Kinetic.StandingBolBound.density_mono_beta
+Boltzmann.Kinetic.StandingBolBound.bolNorm_ne_top
 Boltzmann.Kinetic.TimeDependentDensity
 Boltzmann.Kinetic.transportDensity
 Boltzmann.Kinetic.transportDensity_zero
@@ -6543,3 +6552,4 @@ Boltzmann.HardSphere.integral_collisionOperator_backTransport_eq_zero
 Boltzmann.HardSphere.integral_mildDuhamel_swap
 Boltzmann.HardSphere.integral_mildDuhamelIntegrand_eq_zero
 Boltzmann.HardSphere.mildBoltzmannSolution_mass_conservation
+Boltzmann.HardSphere.paperBoltzmannSolution_mass_conservation

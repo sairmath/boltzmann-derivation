@@ -532,6 +532,7 @@ import Boltzmann.Kinetic.FreeTransport
 import Boltzmann.Kinetic.Mass
 import Boltzmann.Kinetic.MildSolution
 import Boltzmann.Kinetic.PaperSolution
+import Boltzmann.Kinetic.StandingBound
 import Boltzmann.Main.ConcreteModel
 import Boltzmann.Main.StatementCandidate
 import Boltzmann.Molecule.AllODeletionNormalForm
