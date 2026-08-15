@@ -4725,3 +4725,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.correlationTruncationGap
 #print axioms Boltzmann.Estimates.correlationTruncationGap_le
 #print axioms Boltzmann.Estimates.layerErrorNorm_le_sum_tau
+#print axioms Boltzmann.Estimates.lintegral_ofReal_abs_le_bolNormReal
+#print axioms Boltzmann.Estimates.lintegral_abs_fAError_le
+#print axioms Boltzmann.Estimates.lintegral_abs_fA_sub_solution_le
+#print axioms Boltzmann.Estimates.lintegral_abs_fA_le
+#print axioms Boltzmann.Estimates.tensorPowerGap_le
