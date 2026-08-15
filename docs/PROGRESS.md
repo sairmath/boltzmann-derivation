@@ -12097,10 +12097,13 @@ No `k >= 1`, epsilon-smallness, or summability premise is used.  Thus `k = 0`
 and its complete empty-carrier remainder remain in the equality.  The proof
 does not interchange the outer `m`-sum with the inner `N`-sum or an integral.
 At that checkpoint this closed only the scalar cutoff representation.  It did
-not construct the left side from equations (5.79)--(5.80), prove the corrected
-local-mass bound (5.81), construct `B`, `H1`, or the cutoff certificate,
-identify `k = |H1|` or `f_A(0) = f0`, prove tail decay, or absorb the empty
-remainder.  The corrected nonempty scalar estimate had not yet been
+not even provide an abstract reindexing from an aggregate corrected-candidate
+majorant into its left side.  The later candidate-series checkpoint below now
+provides that algebraic implication from a supplied aggregate `hC`, without
+importing or consuming the Main corrected-candidate theorem.  It still does
+not construct `hC` from equations (5.79)--(5.81), construct `H1` or the cutoff
+certificate, identify `k = |H1|` or `f_A(0) = f0`, prove tail decay, or absorb
+the empty remainder.  The corrected nonempty scalar estimate had not yet been
 transported to this expanded series; the subsequent threshold checkpoint
 below now performs exactly that transport for `k >= 1`.  The analytic route
 from (5.79)--(5.81), the empty-carrier remainder, forest and cumulant bounds,
@@ -12324,14 +12327,66 @@ construct parameters, `H1`, its `A0` proof, the cover, or the initial-data
 package.  The zero-time and closed-time capstones still do not carry
 `initialDataAssumptions`, so this theorem does not close that boundary.
 
-The result bounds only the integrated equation-(5.80) candidate.  It does not
-identify the full equation-(5.79) integrand or `f_A(0)`, transport external
-retained, sign, Penrose, or cumulant factors, prove the erroneous printed
-local inequality, estimate the residual sector, split the activity, cancel
-the partition function, connect to (5.82), prove Proposition 5.18, or derive
-a zero-time correlation rate.
+The result bounds only the integrated equation-(5.80) candidate.  At that
+checkpoint there was no scalar-series consumer reindexing a supplied aggregate
+candidate bound into the expanded activity series.  The separate Estimates-
+layer checkpoint below now provides such a generic consumer, but it leaves the
+matching aggregate hypothesis `hC` explicit and deliberately does not import
+this Main theorem.  Thus no direct Main-to-Estimates consumer is claimed.  The
+corrected-candidate theorem itself does not identify the full equation-(5.79)
+integrand or `f_A(0)`, transport external retained, sign, Penrose, or cumulant
+factors, prove the erroneous printed local inequality, estimate the residual
+sector, split the activity, cancel the partition function, prove Proposition
+5.18, or derive a zero-time correlation rate.
 
 The reviewed source
 `Boltzmann/Main/Proposition518Equation581CorrectedCandidate.lean` has SHA-256
 `3d19d582a7d7a1dde4e7d3736fd9422ed5097f2d1b54c4e985d72b4688979d3e`,
 157 lines, and 7712 bytes.
+
+## An aggregate candidate bound now reindexes into the expanded activity series
+
+`grandCanonicalWeightedCandidateSeries_le_equation582Expanded_of_cardinalityMajorant`
+is a purely Estimates-layer consumer.  It takes arbitrary natural `d` and
+cutoff cardinality `k`, real `epsilon`, normalized density `f0`, an arbitrary
+ENNReal sequence `C`, and one aggregate inequality `hC n` for every `n`.
+That inequality bounds `C n` by the corrected cardinality sum with the exact
+cutoff, binomial coefficient, local factor, and residual nonoverlap integral.
+The theorem multiplies the whole aggregate inequality by the nonnegative
+inverse-factorial and Boltzmann--Grad activity weights; it does not infer
+termwise estimates from `hC`.
+
+The private cutoff equivalence is exact:
+
+- from `m` in the filtered `range (n + 1)`, it records the cutoff-bearing `m`
+  and `N = n - m`;
+- conversely, `(m,N)` maps to `n = m + N`.
+
+Reindexing the nonnegative ENNReal `tsum` through this equivalence and using
+`(m + N) - m = N` gives exactly the expanded outer-`m`/inner-`N` series on the
+left of `equation582FixedCardinalityActivityTail_eq_factorialTailENNReal`.
+The inverse partition function, inverse factorial, binomial coefficient,
+activity, local factor, and residual integral are unchanged; only their
+association and indices are normalized.
+
+The cases `n = 0` and `N = 0` remain.  The case `m = 0` remains exactly when
+the unchanged cutoff admits it, and arbitrary `k` includes `k = 0`.  No
+dimension lower bound, epsilon positivity, epsilon smallness, finiteness, or
+summability premise is added; extended values, including an `infinity <=
+infinity` conclusion, remain allowed.  No sum is moved through an integral.
+
+The source has one direct import, the existing ActivityTail module, and no
+Main import.  It neither constructs `C` or `hC` nor consumes the Main-layer
+corrected-candidate endpoint.  A later Main wrapper must perform that
+specialization without introducing an Estimates-to-Main edge.  This theorem
+does not identify the equation-(5.79) integrand, construct `H1`, prove
+`k = |H1|`, identify `f_A(0)` with `f0`, perform activity or partition-
+function cancellation, apply the ActivityTail equality or tail decay, absorb
+the empty remainder, prove a forest or cumulant estimate, Proposition 5.18,
+or a zero-time rate.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation581CandidateSeriesAssembly.lean`
+has SHA-256
+`962a878c50a9449bc79da7ff21bcc5ba86ec2686fec20d97195ef588367fa511`,
+213 lines, and 9544 bytes.

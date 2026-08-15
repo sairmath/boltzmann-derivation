@@ -1288,10 +1288,13 @@ introduced.
 There is no `1 <= k`, epsilon-smallness, or summability premise; the identity
 includes `k = 0` and its complete empty-carrier remainder.  The proof is only
 termwise rewriting and does not interchange either infinite sum or move a sum
-through an integral.  At that freeze it did not construct the left side from
-equations (5.79)--(5.80), prove (5.81), construct the CardRegroup majorant
-`B`, `H1`, or its cutoff, identify `k = |H1|` or `f_A(0) = f0`, prove tail
-decay, or absorb the empty remainder.  The corrected nonempty scalar estimate
+through an integral.  At that freeze it had no abstract consumer reindexing a
+corrected-candidate aggregate into the left side.  The candidate-series freeze
+below now supplies that implication from an explicit `hC`, but imports no
+Main theorem and constructs no `hC`.  It still does not connect equations
+(5.79)--(5.81), construct `H1` or its cutoff, identify `k = |H1|` or
+`f_A(0) = f0`, prove tail decay, or absorb the empty remainder.  The corrected
+nonempty scalar estimate
 had not yet been transported to the expanded series; the subsequent
 threshold freeze below now performs exactly that transport for `k >= 1`.
 The analytic route from (5.79)--(5.81), the empty branch, forests, cumulants,
@@ -1507,12 +1510,57 @@ premise.
 The declaration does not identify the full equation-(5.79) integrand or
 `f_A(0)`, transport retained external, sign, Penrose, or cumulant factors,
 prove the erroneous printed local comparison, estimate the residual sector,
-perform activity or partition-function cancellation, connect to (5.82),
-prove Proposition 5.18, or establish a zero-time correlation rate.  No private
-declaration is introduced.
+or perform activity or partition-function cancellation.  The candidate-series
+freeze below accepts an aggregate `hC` of the same shape but deliberately does
+not import or consume this Main theorem, so the direct connection to (5.82)
+remains open.  It does not prove Proposition 5.18 or establish a zero-time
+correlation rate.  No private declaration is introduced.
 
 The source is frozen at 157 lines and 7712 bytes with SHA-256
 `3d19d582a7d7a1dde4e7d3736fd9422ed5097f2d1b54c4e985d72b4688979d3e`.
+
+## Equation-(5.81)-candidate to equation-(5.82)-series assembly freeze
+
+The following declaration is frozen:
+
+- `Boltzmann.Estimates.grandCanonicalWeightedCandidateSeries_le_equation582Expanded_of_cardinalityMajorant`.
+
+Its source map is the corrected candidate cardinality aggregate associated
+with equation (5.81) on printed page 56 and the expanded scalar series inside
+the first line of equation (5.82).  The theorem fixes arbitrary natural `d`
+and `k`, real epsilon, normalized one-particle density `f0`, and an arbitrary
+ENNReal sequence `C`.  Its final premise is the visible aggregate inequality
+`hC`, quantified for every `n`; no termwise premise is substituted for it.
+
+The left side is the inverse partition function times the `n`-tsum of
+`inverseFactorial n * activity^n * C n`.  The conclusion is exactly the
+outer cutoff-`m`/inner-`N` expanded series consumed by the frozen ActivityTail
+equality.  The two private declarations prove the exact carrier equivalence
+
+`Sigma (n, m in range (n+1) with cutoff) ~= (cutoff m) x Nat`,
+
+using `N = n-m` and inverse `n = m+N`, and reindex the nonnegative ENNReal
+tsum.  The aggregate `hC n` is multiplied monotonically by nonnegative scalar
+weights.  Factor association and `(m+N)-m = N` are the only expression
+normalizations; every partition, factorial, binomial, activity, local-factor,
+and residual-integral term remains literal.
+
+The statement retains `n = 0`, `N = 0`, and arbitrary `k`, including zero.
+The `m = 0` term is retained exactly when the unchanged cutoff admits it.  It
+assumes no positive dimension or epsilon, smallness, finiteness, or
+summability, and moves no sum through an integral.
+
+This is an Estimates-layer theorem with the ActivityTail module as its sole
+import.  It has no Estimates-to-Main edge and does not construct `C` or `hC`
+or consume the Main corrected-candidate theorem.  It does not identify
+equation (5.79), construct `H1`, prove `k = |H1|`, identify `f_A(0)` with
+`f0`, perform activity or partition cancellation, apply the ActivityTail
+equality or decay threshold, absorb the empty remainder, prove a forest or
+cumulant estimate, Proposition 5.18, or a zero-time rate.  Both implementation
+declarations are private and absent from the blueprint and axiom registries.
+
+The source is frozen at 213 lines and 9544 bytes with SHA-256
+`962a878c50a9449bc79da7ff21bcc5ba86ec2686fec20d97195ef588367fa511`.
 
 ## Freeze protocol
 
