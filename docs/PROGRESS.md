@@ -10395,3 +10395,39 @@ ordinary work on the interface.
 So the assembly is not blocked by missing mathematics in the ordinary sense.  It
 is blocked at two points by the source's own qualitative reasoning, and at one
 point by an interface choice this development made.
+
+## Closing the structural gap in step 3
+
+Step 3 assumed the solution's mass rather than deriving it, because mass
+conservation was proved on real values while the shared context and everything
+around it work with the extended-nonnegative total mass.  That gap is now
+closed, and it was a conversion rather than a missing theorem.
+
+Two statements do it.  The first converts a total mass to the real integral of
+the density, which needs the density to be finite pointwise and integrable --
+those are what let the real value be read back, and they are hypotheses since
+nothing supplies them.  The second is mass conservation itself, restated on
+`totalMass`.  With unit initial mass it says the solution has unit mass at every
+time of the interval, which is exactly Theorem 1's `int f_0 = 1` together with
+conservation, and exactly what step 3 needs.
+
+The witness stays with the caller.  Adding a mild-solution field to
+`MainEstimateContext` would have discharged the hypothesis everywhere at once,
+but it would also strengthen every statement mentioning the context, including
+the ones that never use it.  Requiring the caller to supply the witness keeps
+the step-3 estimate applicable to a solution however its mass happens to be
+known.  The docstring there now says so.
+
+Note what this did and did not remove.  It did not remove a hypothesis from any
+existing theorem: the mass is still an argument of the step-3 bound.  What it
+added is a way to satisfy that argument from the development's own mass
+conservation, which previously had no route to it because of the value
+representation.  That is a smaller claim than "the hypothesis is gone", and it
+is the accurate one.
+
+### The page-62 assembly after this
+
+Of the three things that were missing, one is now available.  The two that
+remain are the judgements in steps 2 and 4, and those are of a different kind:
+the source declares its bounds negligible without printing a threshold, so there
+is nothing to formalize short of inventing one.

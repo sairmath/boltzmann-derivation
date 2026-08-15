@@ -4741,3 +4741,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.measurable_oneParticleTensorComplement
 #print axioms Boltzmann.Estimates.measurable_restrictPaperConfiguration
 #print axioms Boltzmann.Estimates.lintegral_cumulantSum_le
+#print axioms Boltzmann.HardSphere.totalMass_eq_ofReal_integral
+#print axioms Boltzmann.HardSphere.mildBoltzmannSolution_totalMass

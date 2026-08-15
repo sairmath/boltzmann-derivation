@@ -187,6 +187,73 @@ theorem paperBoltzmannSolution_mass_conservation {T : ℝ}
     (MildBoltzmannSolution.of_paper solution hduhamel) hmeas hgainInt hlossInt
     hprod ht hswapInt htransInt hduhInt
 
+set_option maxHeartbeats 1000000 in
+/-- The extended-nonnegative form of a mass identity.
+
+The mass-conservation theorem is stated on real values, because the collision
+operator is real valued and the Duhamel identity is an identity of real numbers.
+Downstream users work with the extended-nonnegative total mass, so this converts
+between the two.
+
+The conversion is not free: it needs each density to be finite pointwise and
+integrable, which is what lets the real value be read back.  Those are
+hypotheses, since nothing in the development supplies them. -/
+theorem totalMass_eq_ofReal_integral {g : NonnegativePhaseDensity d}
+    (hfin : ∀ z : Boltzmann.PhasePoint d, g z ≠ ⊤)
+    (hint : Integrable (fun z : Boltzmann.PhasePoint d ↦ (g z).toReal) volume) :
+    totalMass g =
+      ENNReal.ofReal (∫ z : Boltzmann.PhasePoint d, (g z).toReal ∂volume) := by
+  unfold totalMass
+  rw [ofReal_integral_eq_lintegral_ofReal hint
+    (Filter.Eventually.of_forall fun _ ↦ ENNReal.toReal_nonneg)]
+  exact lintegral_congr fun z ↦ (ENNReal.ofReal_toReal (hfin z)).symm
+
+set_option maxHeartbeats 1000000 in
+/-- **Mass conservation in extended-nonnegative form.**
+
+The same statement as before, read on `totalMass` rather than on real integrals.
+
+This is what a caller holding an extended-nonnegative density wants, and it is
+the form in which the Theorem-1 normalization `int f_0 = 1` is used: with unit
+initial mass it says the solution has unit mass at every time of the interval.
+
+The finiteness and integrability of both densities are extra hypotheses beyond
+those of the real-valued statement, and they are what the conversion costs. -/
+theorem mildBoltzmannSolution_totalMass {T : ℝ}
+    {initial : NonnegativePhaseDensity d} {f : TimeDependentDensity d}
+    (solution : MildBoltzmannSolution T initial f)
+    (hmeas : ∀ s : ℝ, Measurable (f s))
+    (hgainInt : ∀ (s : ℝ) (x : Boltzmann.Position d),
+      Integrable (fun v : Boltzmann.Velocity d ↦
+        (collisionGain (f s) x v).toReal) volume)
+    (hlossInt : ∀ (s : ℝ) (x : Boltzmann.Position d),
+      Integrable (fun v : Boltzmann.Velocity d ↦
+        (collisionLoss (f s) x v).toReal) volume)
+    (hprod : ∀ s : ℝ, Integrable (fun z : Boltzmann.PhasePoint d ↦
+      collisionOperator (f s) z.1 z.2 (solution.collision_finite s z))
+      (volume.prod volume))
+    {t : ℝ} (ht : t ∈ Set.Icc (0 : ℝ) T)
+    (hswapInt : Integrable
+      (Function.uncurry fun (s : ℝ) (z : Boltzmann.PhasePoint d) ↦
+        mildDuhamelIntegrand f solution.collision_finite t z s)
+      ((volume.restrict (Set.uIoc (0 : ℝ) t)).prod volume))
+    (htransInt : Integrable (fun z : Boltzmann.PhasePoint d ↦
+      (transportDensity t initial z).toReal) volume)
+    (hduhInt : Integrable (fun z : Boltzmann.PhasePoint d ↦
+      ∫ s in (0 : ℝ)..t, mildDuhamelIntegrand f solution.collision_finite t z s)
+      volume)
+    (hfinT : ∀ z : Boltzmann.PhasePoint d, f t z ≠ ⊤)
+    (hfinInit : ∀ z : Boltzmann.PhasePoint d, initial z ≠ ⊤)
+    (hintT : Integrable (fun z : Boltzmann.PhasePoint d ↦ (f t z).toReal)
+      volume)
+    (hintInit : Integrable (fun z : Boltzmann.PhasePoint d ↦
+      (initial z).toReal) volume) :
+    totalMass (f t) = totalMass initial := by
+  rw [totalMass_eq_ofReal_integral hfinT hintT,
+    totalMass_eq_ofReal_integral hfinInit hintInit,
+    mildBoltzmannSolution_mass_conservation solution hmeas hgainInt hlossInt
+      hprod ht hswapInt htransInt hduhInt]
+
 end
 
 end Boltzmann.HardSphere
