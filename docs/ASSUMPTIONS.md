@@ -3290,3 +3290,33 @@ trust-ledger row or PLAN-level assumption.
 The reviewed source has SHA-256
 `0aa9ff97c229ee284890206eb422f1a2fb96a224b9130ed297ddeb24deca4687`
 and is 57 lines and 2183 bytes.
+
+## The downstream rate cores expose, rather than assume, the remainder bound
+
+The page-62 named-budget-to-power theorem and the two selected-final-time Main
+theorems now have variants whose Step-3 argument is exactly
+`Proposition61L1RemainderBoundAt ctx ctx.layerCount`.  This predicate remains
+a visible analytic premise.  It is neither a project axiom nor an accepted
+paper theorem, and this checkpoint supplies no unconditional proof of it for
+`5 <= d`; consequently it adds no external-input or trust-ledger row.
+
+The three previous `LatticeBallsCover d` signatures remain byte-for-byte
+identical.  Their proofs use the existing cover-to-boundary theorem together
+with the final Proposition-6.1 field supplied by `MainEstimates`, then call the
+new cores.  This is a proved representation transport, not a hidden geometric
+assumption.  It changes no other analytic premise and leaves the independent
+Step-5 excluded-overlap estimate untouched.
+
+The current fixed-scale threshold bridges still invoke those old wrappers and
+therefore continue to require `LatticeBallsCover d`; they have no
+remainder-boundary variant in this checkpoint.  The new conditional cores do
+not construct the boundary, a context, `MainEstimates`, flow matching,
+measurability, mass, a Maxwellian bound, scales, rates, a zero-time
+realization, or a uniform-time family.  No unconditional high-dimensional or
+Theorem-1 assumption has been introduced.
+
+The reviewed source hashes are
+`495689be1ad28fdb9b22824ea64057496ded55265171d83a71c8502b1cab079a`
+for the 137-line, 6584-byte rate closure and
+`07b7c83e2ccc76a6d5b0aa0d0347647588b3bbc9da9bf76bc21910c36215ccc4`
+for the 259-line, 13245-byte Main bridge.

@@ -235,6 +235,42 @@ Accordingly T-1 and every PLAN theorem statement remain unchanged and
 unfrozen.  The reviewed source is 57 lines and 2183 bytes with SHA-256
 `0aa9ff97c229ee284890206eb422f1a2fb96a224b9130ed297ddeb24deca4687`.
 
+## Conditional page-62 rate closure through the remainder boundary
+
+The following three derived declarations are frozen as exact conditional
+interfaces:
+
+- `Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1`;
+- `Boltzmann.Main.concreteMainStatementModel_correlationError_selectedFinalTime_le_rpow_of_explicitBudgetClosure_of_remainderL1`;
+- `Boltzmann.Main.concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_of_rateAllocation_of_remainderL1`.
+
+The first maps the exact page-62 named final budget and its supplied scalar
+closure to the unchanged equation-(1.18) ENNReal conclusion.  The second maps
+that result to the generated concrete evolution at the selected final time
+with an arbitrary requested real power.  The third consumes the existing
+paper-rate allocation and concludes exactly `epsilon^(paperTheta d)` at the
+same time.  In all three statements the terminal Step-3 input is the explicit
+`Proposition61L1RemainderBoundAt` predicate; every other domain,
+normalization, premise, and conclusion is unchanged.
+
+The three old cover-taking declarations retain byte-for-byte identical
+signatures and are frozen as thin wrappers through the proved
+cover-to-boundary bridge.  The remainder predicate is still an unconstructed
+analytic premise, not an unconditional theorem for `5 <= d`, and the separate
+Step-5 estimate is unchanged.  The fixed-scale threshold wrappers downstream
+still use the old cover interfaces and have no boundary-taking variants in
+this checkpoint.
+
+No paper-facing PLAN statement is frozen by these conditional transports.
+They construct neither contexts nor analytic data, choose no scales or rates,
+prove no `tau = t_fin / L` identity, and supply neither `t = 0` nor an
+arbitrary-time family.  T-1 remains unfrozen.
+
+The frozen rate-closure source is 137 lines and 6584 bytes with SHA-256
+`495689be1ad28fdb9b22824ea64057496ded55265171d83a71c8502b1cab079a`;
+the frozen Main bridge is 259 lines and 13245 bytes with SHA-256
+`07b7c83e2ccc76a6d5b0aa0d0347647588b3bbc9da9bf76bc21910c36215ccc4`.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
