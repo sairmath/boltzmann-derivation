@@ -674,6 +674,7 @@ import Boltzmann.Molecule.OvSegment
 import Boltzmann.Molecule.Parent
 import Boltzmann.Molecule.ParticleLine
 import Boltzmann.Molecule.PhysicalLabelIsomorphism
+import Boltzmann.Molecule.Proposition325InitialDensityBridge
 import Boltzmann.Molecule.Recollision
 import Boltzmann.Molecule.RecollisionMultigraph
 import Boltzmann.Molecule.Remark513Normalization

@@ -12618,3 +12618,33 @@ SHA-256
 SHA-256
 `bf2360e37e35ddea4772c9949cb3a62cc16c0a7700388fd369c80fa22fac6465`,
 80 lines, and 3853 bytes.
+
+## Equation (3.16) now has an exact real-to-ENNReal initial-density bridge
+
+The first conjunct of `Proposition325Equation316` states the paper identity
+`f^A(0) = f0` pointwise in the real-valued representation.  The dependency
+record separately relates its real initial density to the bundled
+`OneParticleProbabilityDensity` used by the grand-canonical law.
+`initialOneParticleDensity_eq_ofReal_fA_zero` composes those two equalities and
+proves exactly
+
+`data.initialOneParticleDensity z = ENNReal.ofReal (data.fA 0 z)`.
+
+`initialOneParticleDensity_toReal_eq_fA_zero` gives the finite-real companion
+after applying `ENNReal.toReal`; its only additional proof ingredient is the
+nonnegativity already stored in `Proposition325Dependencies`.  Neither theorem
+adds a dimension, epsilon, compatibility, normalization, or finiteness
+premise.  The complete parameter, dependency, class-enumeration, integral-
+realization, and equation-(3.16) witnesses remain explicit inputs.
+
+This closes the representation equality itself, not its downstream use in
+Proposition 5.18.  It does not construct a bundled probability-density object
+from `f^A(0)`, prove its measurability or mass, identify an initial sector
+density, or insert the equality into the ambient equation-(5.79) candidate.
+The initial cumulant/forest expansion, sector and correlation bridges,
+Proposition 5.18, and the zero-time rate remain open.
+
+The reviewed source
+`Boltzmann/Molecule/Proposition325InitialDensityBridge.lean` has SHA-256
+`11f62b082b883aa1185c5a9fa2f2a803c41ef952308980754e94121a34ce2490`,
+69 lines, and 2902 bytes.
