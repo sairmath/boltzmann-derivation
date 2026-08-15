@@ -1096,7 +1096,9 @@ sum, or absorb the empty-carrier remainder.  At that freeze this factorial-
 tail module supplied no fixed-cardinality ENNReal sector cancellation.  The
 later scalar freeze below derives one from the already frozen partition
 normalization for an explicit sector series but gives no bridge from this real
-tail to that series.  The
+tail to that series.  At that freeze no exact ENNReal representation of the
+real tail was registered.  The later ENNReal freeze below closes only that
+scalar domain bridge and transports the corrected nonempty bound.  The
 singleton/no-isolated-forest obstruction and the complete equations
 (5.81)--(5.82), Proposition 5.18, `ZeroTimeCorrelationBound`, the zero-time
 rate, and the common threshold remain unfrozen.
@@ -1131,12 +1133,49 @@ declaration is introduced.
 This is only a scalar representation and cancellation.  It does not connect
 the equation-(5.80) cardinality slices to the explicit sector series, identify
 an equation-(5.79) integrand, exchange sums and integrals, prove measurability
-or (5.81), derive an activity split from the page expression, or transport
-the real factorial tail in (5.82) to `ℝ≥0∞`.  It supplies no `H1`, cutoff,
-`f_A(0) = f0`, forest, cumulant, Proposition-5.18, or zero-time bridge.
+or (5.81), derive an activity split from the page expression, or assemble the
+fixed-cardinality cancellation with the real factorial tail in (5.82).  At
+that freeze the exact transport to `ℝ≥0∞` remained open; the later freeze
+below proves that domain bridge without proving an assembly.  It supplies no
+`H1`, cutoff, `f_A(0) = f0`, forest, cumulant, Proposition-5.18, or zero-time
+bridge.
 
 The source is frozen at 103 lines and 4496 bytes with SHA-256
 `4423d89d34ba5244ba97faaa0ce75db8b32f06779f56f3ba073e11e3b48614d4`.
+
+## Equation-(5.82) ENNReal factorial-tail freeze
+
+The following three declarations are frozen:
+
+- `Boltzmann.Estimates.equation582FactorialTailENNReal`;
+- `Boltzmann.Estimates.equation582FactorialTailENNReal_eq_ofReal`;
+- `Boltzmann.Estimates.exists_pos_equation582FactorialTailENNReal_le_of_nonempty`.
+
+Their source map is the literal scalar factorial tail on printed page 56 in
+equation (5.82), together with the already frozen corrected nonempty bound.
+The public ENNReal definition retains the same natural-index subtype and real
+cutoff `3 * initialLinkUpsilon d * (k : Real) <= (m : Real)`.  Its summand is
+exactly `inverseFactorial m * ENNReal.ofReal (epsilon^(m/2))`.
+
+For `0 <= epsilon`, the representation theorem proves exact equality with
+`ENNReal.ofReal (equation582FactorialTail d k epsilon)`.  The threshold theorem
+fixes `d` before one `exists epsilon0 > 0`; every later positive epsilon below
+that threshold and every later natural `k >= 1` satisfy
+`equation582FactorialTailENNReal d k epsilon <=
+ENNReal.ofReal (epsilon^(initialLinkUpsilon d * k))`.  Three summability and
+summand-conversion helpers remain private and are absent from the blueprint
+and axiom registries.
+
+This freeze is a scalar domain bridge only.  It does not connect the
+equation-(5.80) slices to the tail, identify an equation-(5.79) integrand,
+combine the fixed-`m` partition cancellation, introduce or exchange an
+integral, prove measurability or (5.81), construct `H1` or its cutoff, identify
+`f_A(0)` with `f0`, or absorb the empty-carrier remainder.  No forest,
+cumulant, Proposition-5.18, zero-time-rate, or common-threshold assembly is
+frozen.
+
+The source is frozen at 132 lines and 5891 bytes with SHA-256
+`4a3559b40c0ebea59c2db8a4249c3227a8430e3a469cc5fa92c22cad16c6ba40`.
 
 ## Freeze protocol
 
