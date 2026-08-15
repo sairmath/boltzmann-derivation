@@ -10235,3 +10235,46 @@ nothing here claims the step holds unconditionally.
 
 This is recorded, not resolved.  It is the second such finding: the exponent in
 (3.19) and the one in the page-62 display that iterates it also disagree.
+
+## Two steps of the page-62 assembly, and what the other three need
+
+The proof of Theorem 1 from Propositions 6.1-6.3 runs in five steps.  Two are
+now carried out; the state of the rest is recorded exactly.
+
+**Step 1, proved.**  Replacing the correlation function by its truncation costs
+at most `eps^{3^{-d-2}}` in `L^1`.  This is equation (3.14) read as a difference
+and bounded by (6.5).  Both are quantitative in the source, so the step goes
+through outright.
+
+**Step 2, proved as far as the source's arithmetic goes.**  The iterated bound
+on the layer error now has (6.4) substituted at each layer, giving the closed
+sum page 62 displays.  What the source does next is judge that sum negligible,
+justified by the parameter relations of (1.33) with no constant printed.  That
+judgement is not proved and no threshold has been supplied for it.
+
+**Step 3, not assembled.**  Replacing the approximation by the solution inside
+the tensor product.  Both ingredients now exist -- the tensor-product comparison
+and the bound of the `L^1` norm by the `Bol` norm -- but joining them needs an
+`L^1` bound on the approximation itself, which the source obtains from
+`int f_0 = 1` together with conservation of the `L^1` norm along the Boltzmann
+equation.  Mass conservation is available in this development, but it is stated
+for a mild solution and the approximation is not one, so the connection is not
+immediate.
+
+**Step 4, not done.**  Discarding the terms with nonempty `H`.  This needs the
+sum over subsets of `[s]` of the tensor factor times the cumulant, bounded using
+(6.3) and `s <= |log eps|`, and then judged negligible.  The judgement has the
+same character as step 2's.
+
+**Step 5, complete.**  The excluded-overlap error, with an explicit constant.
+
+### What the qualitative steps would cost
+
+Steps 2 and 4 end in judgements rather than inequalities: "is negligible thanks
+to our choice of the sequences", "are also negligible in `L^1`", and errors
+written `O_{L^1}(eps^theta)`.  Formalizing the assembly means replacing each by
+a named quantitative hypothesis, and the hypothesis would have to say roughly
+what the conclusion says.  That is worth stating plainly: for those two steps a
+faithful formalization can record the source's arithmetic, which is done here,
+but cannot derive the conclusion the source draws from it without supplying a
+threshold the source never prints.
