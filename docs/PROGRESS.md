@@ -10621,3 +10621,41 @@ statement still needs a common package linking its estimate context to the
 initial law, original-flow realization, and generated sector evolution for
 every requested final time; arbitrary external `W` cannot be silently
 specialized.
+
+## The final-layer page-62 budget is assembled explicitly
+
+`Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_explicit` now combines the
+five quantified ingredients used on printed page 62 and lands directly in the
+exact ENNReal equation-(1.18) error carrier.  Its right-hand side retains:
+
+- the Step-1 truncation term `epsilon ^ mainEstimateBaseExponent d`;
+- the finite Step-4 sum over nonempty paper-label subsets, with the literal
+  complement-label cardinality in the tensor-mass exponent;
+- the finite Step-2 layer sum over `Finset.Icc 1 L`, including every recorded
+  `layerFactor` product;
+- the Step-3 tensor-product error with its exact one-particle mass budget; and
+- the Step-5 excluded-overlap constant derived from the final Maxwellian
+  essential-supremum bound.
+
+The public particle range is exactly `1 <= s` and `s <= A_L`.  A private
+arithmetic lemma derives the per-layer caps required by the stored error
+iteration from the equation-(1.32) `A` and `Lambda` identities, so the theorem
+does not ask the caller for a stronger all-layer range.  The conclusion is at
+the selected final time `t_fin = L * tau`, not uniformly at arbitrary time.
+The correlation need not be
+measurable; only the truncated correlation is assumed almost-everywhere
+measurable, which is precisely what the ENNReal triangle split consumes.
+
+The assembly is conditional on the existing `MainEstimates` package and exact
+`MatchesOriginalFlow` bridge, as well as the displayed measurability,
+pointwise-finiteness, mass-one, `LatticeBallsCover`, and final Maxwellian
+essential-supremum premises.  It consumes these inputs; it does not construct
+or weaken any of them.
+
+This is the complete explicit final-layer budget, not the final rate theorem.
+The paper only calls the Step-2 and Step-4 expressions negligible, without
+printing the epsilon threshold or constant needed to collapse them to one
+power.  The remaining theorem-facing work is therefore to formalize those two
+quantitative closures and then package the final-layer statement uniformly in
+the requested time interval with the concrete initial law, hard-sphere flow,
+and paper Boltzmann solution connected to the same context.
