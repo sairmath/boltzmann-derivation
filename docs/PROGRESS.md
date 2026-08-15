@@ -10495,3 +10495,42 @@ The gap recorded earlier is closed for this chain only.  Nothing was claimed
 about other places where a pointwise bound might be standing in for (1.16); the
 concrete Theorem-1 model still has both forms as separate fields with only the
 one implication proved between them, which remains correct and unchanged.
+
+## A convention the specification was missing: `E_empty = 1`
+
+Mapping the page-62 assembly against what the library has turned up a gap in the
+Proposition 3.25 specification itself, not in the estimates.
+
+Equation (3.15) sums over all subsets `H` of `[s]`, the empty one included, and
+the empty term carries the tensor product over all of `[s]`.  For that term to
+*be* the tensor product -- which is what page 62 relies on when it says the
+truncated correlation is close to `(f^A)^{tensor [s]}` -- the empty cumulant has
+to equal one.
+
+The source fixes this.  It appears where the expansion is set up, in the
+hypothesis of Proposition 5.16 on page 49: "with `E_empty = 1` by convention".
+Equation (3.15) does not repeat it, and the library's rendering of (3.15)
+followed the printed equation, so the convention was absent.
+
+It is now part of the specification.  Nothing constructs a `Proposition325`
+witness, so adding the field breaks nothing; what it changes is that the
+specification now says everything (3.15) needs in order to mean what the source
+uses it for.
+
+### Why this matters for the assembly
+
+Without the convention the `H = empty` summand would be an unknown function
+times the tensor product.  The expression remains well-typed, but identifying
+that summand with the main tensor term and separating it from the rest would be
+unjustified.  The assembly was blocked on this and the blockage was invisible
+until the chain was written out.
+
+### Status of the assembly
+
+The chain itself is now clear.  On the paper-label side the three ingredients
+exist -- the truncation gap, the iterated layer error, and the subset sum -- and
+with the convention in hand they combine by the triangle inequality into a bound
+on the distance between the correlation function and the tensor power.  Joining
+that to the remaining two steps needs the coordinate bridge between one-based
+paper labels and `Fin s`, which the library has but which has not been applied
+here.

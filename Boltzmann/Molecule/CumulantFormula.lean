@@ -11,8 +11,15 @@ import Boltzmann.Statistical.HardSphereEvolution
 This file gives a source-facing specification of Proposition 3.25 and
 equations (3.14)-(3.20).  It does not assert the proposition.  The quantities
 constructed later in Sections 4-5 are explicit inputs to the specification,
-and the proposition itself is represented by the conjunction of seven named
+and the proposition itself is represented by the conjunction of named
 predicates.
+
+One of those predicates is not an equation of Proposition 3.25.  The convention
+`E_empty = 1` is stated by the source where it sets up the expansion, in the
+hypothesis of Proposition 5.16, and equation (3.15) does not repeat it; the
+proof of Theorem 1 nevertheless uses it.  It is carried here so that the
+specification says everything (3.15) needs to mean what the source uses it
+for.
 
 The molecule sums use exactly the five quotient types from Definition 3.20.
 Each quotient class is equipped with a realization by the Definition 3.23
@@ -1014,6 +1021,25 @@ def Proposition325Equation315
               (restrictPaperConfiguration H z)) +
           data.totalError s (parameters.layerTime ell.1) z
 
+/-- The convention `E_empty = 1`.
+
+Equation (3.15) sums over all subsets `H` of `[s]`, the empty one included, and
+its term carries the tensor product over all of `[s]`.  For that term to *be*
+the tensor product, the empty cumulant has to be one.
+
+The source fixes this where it states the expansion -- "with `E_empty = 1` by
+convention", in the hypothesis of Proposition 5.16 -- but equation (3.15) as
+printed does not repeat it, and the proof of Theorem 1 on page 62 uses it when
+it says the truncated correlation is close to `(f^A)^{tensor [s]}`.  So it is
+recorded at exactly the discrete layer times of (3.15), as part of the
+specification rather than left implicit. -/
+def Proposition325EmptyCumulant
+    {d : ℕ} {parameters : Proposition325Parameters}
+    (data : Proposition325Dependencies d parameters) : Prop :=
+  ∀ (ell : CumulantLayerIndex parameters.L)
+      (z : LabelConfiguration d (∅ : Finset ℕ)),
+    data.cumulant ∅ (parameters.layerTime ell.1) z = (1 : ℝ)
+
 /-- Equation (3.16): `f^A(0)=f_0`, its signed `T_{Λ_ell}` recurrence,
 and the pointwise `T_{Λ_ell}^{err}` absolute bound with the exact
 `|log epsilon|^{C*}` factor. -/
@@ -1152,6 +1178,7 @@ structure Proposition325Formulae
   l1Finiteness : Proposition325L1Finiteness data classes integrals
   equation314 : Proposition325Equation314 data
   equation315 : Proposition325Equation315 data
+  emptyCumulant : Proposition325EmptyCumulant data
   equation316 : Proposition325Equation316 data classes integrals
   equation317 : Proposition325Equation317 data classes integrals
   equation318 : Proposition325Equation318 data classes integrals
