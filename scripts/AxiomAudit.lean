@@ -38,6 +38,7 @@ import Boltzmann.Main.FinalLayerPaperRateThresholdBridge
 import Boltzmann.Main.FinalLayerRateBridge
 import Boltzmann.Main.FinalLayerRateThresholdBridge
 import Boltzmann.Main.PositiveTimeContextFamily
+import Boltzmann.Main.Proposition518Equation581CorrectedCandidate
 import Boltzmann.Main.Proposition518InitialCloseUnion
 import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
@@ -4944,6 +4945,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.equation580PaperCandidateIntegral_le_cardinalityMajorant
 #print axioms Boltzmann.Estimates.equation580PaperCandidateSubsetIntegral_le_closeUnion_pow_mul_residual
 #print axioms Boltzmann.Estimates.equation580PaperCandidateIntegral_le_closeUnionCardinalityMajorant
+#print axioms Boltzmann.Main.exists_pos_equation580PaperCandidateIntegral_le_correctedLocalFactorCardinalitySum_fixedScales
 #print axioms Boltzmann.Estimates.equation582FactorialTail
 #print axioms Boltzmann.Estimates.equation582FactorialTail_eq_natCeilShifted
 #print axioms Boltzmann.Estimates.equation582FactorialTail_zero_eq_exp

@@ -2796,7 +2796,9 @@ zero-time/closed-time capstones do not yet carry the initial-data package.
 The result is the corrected fixed-polylog absorption of
 `C * card(H) * epsilon^d`; it is not the printed wrong-direction inequality
 after (5.81), a forest or cumulant theorem, Proposition 5.18, or a zero-time
-rate.
+rate.  At that checkpoint the close-union result had not yet been specialized
+to the retained configuration and inserted into the integrated candidate;
+the later corrected-candidate entry below now performs that composition.
 
 The source is frozen at 82 lines and 3796 bytes with SHA-256
 `26e843358c17bc27fc6ebc30ee652678ad0623349ad33e81af045c11246c8fc1`.
@@ -3099,13 +3101,46 @@ whereas complement nonoverlap becomes the exact residual `D_(n - m)` sector.
 
 This is a candidate-level bridge, not an identification of the complete
 equation-(5.79) integrand.  It does not transport the external retained
-factor, cumulant or Penrose factor, signs, or retained density; estimate the
-close-union mass or residual integral; or prove or use the printed third line
-of (5.81).  It does not construct `H1`, its cutoff, `A0`, `B0`, or a
-`LatticeBallsCover`, identify `f_A(0)` with the supplied density, or assemble
-activity, `Z`, the factorial tail, a forest, a cumulant, Proposition 5.18, or
-the zero-time rate.  The closed `<=` convention and phase-`z` versus
-spatial-position ambiguity are unchanged.
+factor, cumulant or Penrose factor, signs, or retained density.  At that
+checkpoint it did not estimate the close-union mass or supply a corrected
+third-line candidate.  The later corrected-candidate entry below now inserts
+the conditional fixed-scale local bound, but does not estimate the residual
+integral or prove the printed third line of (5.81).  It does not construct
+`H1`, its cutoff, `A0`, `B0`, or a `LatticeBallsCover`, identify `f_A(0)`
+with the supplied density, or assemble activity, `Z`, the factorial tail, a
+forest, a cumulant, Proposition 5.18, or the zero-time rate.  The closed `<=`
+convention and phase-`z` versus spatial-position ambiguity are unchanged.
 
 The source is frozen at 75 lines and 3550 bytes with SHA-256
 `1ce79ca0e7c5a9ebbbc04a83644fb336e987a286113e83b1e132de96af1a5da6`.
+
+### Corrected fixed-scale candidate auxiliary at equation (5.81)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Theorem 1 equation (1.17), Definition 1.6(3) equation (1.32), equation (5.80) on printed page 55, and the local-factor transition in equation (5.81) on printed page 56 | `Boltzmann.Main.exists_pos_equation580PaperCandidateIntegral_le_correctedLocalFactorCardinalitySum_fixedScales` | Fixes `d`, `L`, `beta`, and `B0` before one positive threshold.  For every later compatible parameter block, retained set with `card(H1) <= A 0`, retained configuration, cover, normalized density, and complete concrete initial-data premise, bounds the integrated candidate by the unchanged cardinality sum with local factor `(ofReal(epsilon^(d-1/2)))^m` and exact residual `D_(n-m)` integral. |
+
+The theorem uses the same `parameters.epsilon` in the threshold comparison,
+closed neighborhoods, candidate, local power, and residual nonoverlap domain.
+The generic anchor is exactly specialized to retained configuration positions;
+the default-zero branch is unreachable on the retained subtype.  It keeps
+`n = 0`; the `m = 0`, `K = empty` branch remains only when the original cutoff
+admits it, and `H1 = empty` is not excluded.
+
+This is a corrected candidate auxiliary, not the erroneous printed chain
+`|H1| * epsilon^(d-1) <= epsilon^(d-1/2)`.  The local factor remains a power
+of `ENNReal.ofReal`; it is not definitionally the paper's combined exponent.
+`Boltzmann.Statistical.boltzmannGradActivity_pow_mul_correctedLocalFactor_pow`
+is the public bridge for the later activity algebra.
+
+`LatticeBallsCover d` remains explicit and is currently constructible exactly
+for `d <= 4`, leaving the all-dimensional route blocked.  The theorem builds
+no parameters, retained set or cap proof, cover, or initial-data package, and
+the zero-time/closed-time capstones still lack that package.  It does not
+identify equation (5.79) or `f_A(0)`, transport external retained, sign,
+Penrose, or cumulant factors, estimate the residual sector, perform the
+activity or partition cancellation, connect to (5.82), prove Proposition
+5.18, or establish a zero-time rate.
+
+The source is frozen at 157 lines and 7712 bytes with SHA-256
+`3d19d582a7d7a1dde4e7d3736fd9422ed5097f2d1b54c4e985d72b4688979d3e`.

@@ -3810,7 +3810,10 @@ to `ZeroTimeCorrelationBound` is accepted.
 
 This is a corrected auxiliary absorption theorem rather than acceptance of
 the wrong-direction inequality printed after (5.81).  It adds no forest,
-cumulant, Proposition-5.18, or zero-rate assumption.  The source has SHA-256
+cumulant, Proposition-5.18, or zero-rate assumption.  At that checkpoint it
+had not yet been applied to the retained positions inside the integrated
+equation-(5.80) candidate; the later corrected-candidate theorem below now
+performs that conditional composition.  The source has SHA-256
 `26e843358c17bc27fc6ebc30ee652678ad0623349ad33e81af045c11246c8fc1`
 and is 82 lines and 3796 bytes.
 
@@ -4221,11 +4224,13 @@ only when admitted by the cutoff, and `H1 = empty` is not excluded.
 Selected-selected and selected-complement constraints are discarded while
 complement nonoverlap remains in the residual sector.
 
-No new majorant premise is hidden, but no local-mass or residual-sector bound
-is proved either.  The theorem does not identify equation (5.79), transport
-its external retained factor, cumulant or Penrose factor, signs, or retained
-density, prove the printed third line of (5.81), construct `H1` or its cutoff,
-or identify `f_A(0)` with `f0`.  Activity, partition normalization, the
+No new majorant premise is hidden.  At that checkpoint no local-mass or
+residual-sector bound was proved.  The later corrected-candidate theorem below
+now inserts the fixed-scale local bound, but still does not estimate the
+residual sector, identify equation (5.79), transport its external retained
+factor, cumulant or Penrose factor, signs, or retained density, or prove the
+printed third line of (5.81).  It does not construct `H1` or its cutoff or
+identify `f_A(0)` with `f0`.  Activity, partition normalization, the
 factorial tail, forests, cumulants, Proposition 5.18, and the zero-time rate
 remain separate.  The source adds no private declaration and retains the
 closed-contact and spatial-position conventions of the candidate.
@@ -4233,3 +4238,44 @@ closed-contact and spatial-position conventions of the candidate.
 The source has SHA-256
 `1ce79ca0e7c5a9ebbbc04a83644fb336e987a286113e83b1e132de96af1a5da6`
 and is 75 lines and 3550 bytes.
+
+## The corrected candidate endpoint keeps every analytic input explicit
+
+`exists_pos_equation580PaperCandidateIntegral_le_correctedLocalFactorCardinalitySum_fixedScales`
+fixes `d`, `L`, `beta`, `B0`, and their scalar side conditions before one
+positive `epsilon0`.  All potentially epsilon-dependent or model-dependent
+objects occur later: compatible parameters and their epsilon comparison;
+`s`, `n`, `H1`, and `H1.card <= A 0`; the retained configuration; the gradient
+predicate; `LatticeBallsCover d`; the normalized probability density; and the
+complete concrete `initialDataAssumptions beta B0`.  The density conjunct is
+used through the B0 bound; the gradient conjunct remains present but is not
+consumed by this estimate.
+
+The parameter record's own epsilon is used throughout, so no extra equality
+or comparison connects two epsilon variables.  The generic anchor map is
+specialized to retained configuration positions, and membership in the
+retained subtype proves that the default-zero anchor branch is unreachable.
+The conclusion keeps `n = 0`, while `m = 0` and the underlying `K = empty`
+slice remain only when the unchanged cutoff admits them; `H1 = empty` remains
+allowed.
+
+The local scalar is represented exactly as
+`(ENNReal.ofReal (epsilon^(d-1/2)))^m`.  No definitional conversion to the
+paper's combined exponent is assumed; the public activity-split theorem is
+the explicit downstream representation bridge.  This endpoint consumes the
+corrected `A0`/`B0` local estimate and does not assume or prove the false
+printed exponent comparison.
+
+The premise `LatticeBallsCover d` remains substantive and equivalent to
+`d <= 4` in the current Euclidean representation.  Consequently this theorem
+does not yield an all-dimensional caller for `d >= 5`.  It also does not
+construct compatible parameters, `H1`, its cap proof, a cover, or the
+initial-data package.  The zero-time and closed-time capstones still omit that
+package.  No full equation-(5.79) identification, `f_A(0)` bridge, external
+factor transport, residual-sector estimate, activity or `Z` assembly,
+factorial tail, forest, cumulant, Proposition 5.18, or zero-time rate is added.
+The source introduces no private declaration.
+
+The source has SHA-256
+`3d19d582a7d7a1dde4e7d3736fd9422ed5097f2d1b54c4e985d72b4688979d3e`
+and is 157 lines and 7712 bytes.

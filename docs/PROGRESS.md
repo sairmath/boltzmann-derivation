@@ -11811,7 +11811,10 @@ do not carry that initial-data package, so this theorem is not connected to
 The endpoint proves the corrected `C * card(H) * epsilon^d` absorption route,
 not the wrong-direction comparison printed after (5.81).  It chooses no
 paper parameters, proves no forest or cumulant estimate, and supplies neither
-Proposition 5.18 nor a zero-time correlation rate.
+Proposition 5.18 nor a zero-time correlation rate.  At that checkpoint the
+bound had not yet been specialized to the retained positions or inserted into
+the integrated equation-(5.80) candidate.  The later corrected-candidate
+checkpoint below now closes exactly that conditional composition seam.
 
 The reviewed source
 `Boltzmann/Main/Proposition518InitialCloseUnionFixedScales.lean` has SHA-256
@@ -12263,15 +12266,72 @@ remain unchanged.
 
 This is not an identification with the full equation-(5.79) integrand and
 does not transport its external retained factor, cumulant or Penrose factor,
-signs, or retained density.  It neither bounds the close-union mass or
-residual sector nor proves or uses the printed third line of (5.81).  It does
-not construct `H1` or its cutoff, use `A0`, `B0`, or `LatticeBallsCover`, or
-identify `f_A(0)` with `f0`.  It performs no activity split,
-partition-function cancellation, factorial-tail connection, forest or
-cumulant estimate, Proposition 5.18 proof, or zero-time-rate assembly.
+signs, or retained density.  At that checkpoint it neither bounded the
+close-union mass nor supplied a corrected third-line candidate.  The later
+corrected-candidate checkpoint below now inserts the conditional `A0`/`B0`
+local bound, but it still does not estimate the residual sector or prove the
+printed third line of (5.81).  It does not construct `H1` or its cutoff,
+`A0`, `B0`, or `LatticeBallsCover`, or identify `f_A(0)` with `f0`.  It
+performs no activity split, partition-function cancellation, factorial-tail
+connection, forest or cumulant estimate, Proposition 5.18 proof, or
+zero-time-rate assembly.
 
 The reviewed source
 `Boltzmann/Estimates/Proposition518Equation580IntegratedFixedK.lean` has
 SHA-256
 `1ce79ca0e7c5a9ebbbc04a83644fb336e987a286113e83b1e132de96af1a5da6`,
 75 lines, and 3550 bytes.
+
+## A corrected fixed-scale local factor now enters every candidate cardinality slice
+
+`exists_pos_equation580PaperCandidateIntegral_le_correctedLocalFactorCardinalitySum_fixedScales`
+composes the integrated fixed-`K` majorant with the fixed-scale `A0`-to-`B0`
+close-union endpoint.  It is a conservative corrected auxiliary at the third
+line of equation (5.81) on printed page 56, not a proof or silent repair of
+the printed comparison.
+
+Natural `d` and `L`, real `beta` and `B0`, and the premises `2 <= d`,
+`0 < beta`, and `0 <= B0` all precede one positive `epsilon0`.  A later
+`Proposition325Parameters` supplies its same `parameters.epsilon`, together
+with `DimensionCompatible d`, exact `parameters.L = L`, and the threshold
+comparison.  Still later come `s`, `n`, `H1`, the natural premise
+`H1.card <= parameters.A 0`, the retained configuration, gradient predicate,
+`LatticeBallsCover d`, normalized initial density, and its complete concrete
+`initialDataAssumptions beta B0`.  Thus neither the density nor any page
+carrier can influence the threshold, and no independent epsilon can drift
+from the parameter record.
+
+The generic natural-number anchor from the close-union endpoint is
+specialized exactly to the positions of `restrictPaperConfiguration H1 z`.
+For a retained-label subtype value its membership proof makes the anchor's
+default-zero branch unreachable.  The resulting estimate preserves
+`range (n + 1)`, the real cutoff, `n.choose m`, and the exact residual sector
+`D_(n - m)^epsilon`, while replacing the close-union mass by
+`ENNReal.ofReal (epsilon^(d-1/2))` in every cardinality slice.
+
+The case `n = 0` is retained.  The `m = 0` term and underlying `K = empty`
+slice occur whenever the unchanged cutoff admits them, not universally, and
+`H1 = empty` is not excluded.  The local scalar deliberately remains
+`(ENNReal.ofReal (epsilon^(d-1/2)))^m`; it is not definitionally replaced by
+the combined paper exponent.  The existing public theorem
+`boltzmannGradActivity_pow_mul_correctedLocalFactor_pow` is the explicit
+representation bridge consumed by a later activity-split step.
+
+This route remains conditional on `LatticeBallsCover d`, whose current
+Euclidean representation has a witness exactly for `d <= 4`; hence it does
+not provide the paper's all-dimensional caller for `d >= 5`.  It does not
+construct parameters, `H1`, its `A0` proof, the cover, or the initial-data
+package.  The zero-time and closed-time capstones still do not carry
+`initialDataAssumptions`, so this theorem does not close that boundary.
+
+The result bounds only the integrated equation-(5.80) candidate.  It does not
+identify the full equation-(5.79) integrand or `f_A(0)`, transport external
+retained, sign, Penrose, or cumulant factors, prove the erroneous printed
+local inequality, estimate the residual sector, split the activity, cancel
+the partition function, connect to (5.82), prove Proposition 5.18, or derive
+a zero-time correlation rate.
+
+The reviewed source
+`Boltzmann/Main/Proposition518Equation581CorrectedCandidate.lean` has SHA-256
+`3d19d582a7d7a1dde4e7d3736fd9422ed5097f2d1b54c4e985d72b4688979d3e`,
+157 lines, and 7712 bytes.
