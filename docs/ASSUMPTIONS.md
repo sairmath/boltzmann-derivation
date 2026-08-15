@@ -4083,15 +4083,45 @@ that this outer sum is exactly
 The identity has no `1 <= k`, epsilon-smallness, or summability premise.  It
 therefore includes `k = 0` and preserves the complete empty-carrier remainder.
 It neither interchanges the outer `m`-sum with the inner `N`-sum nor moves a
-sum through an integral.  This is only an exact representation of the
-explicit scalar series occurring in the route to printed (5.82).  It does not
-construct that series from equations (5.79)--(5.80), prove the corrected
-local-mass estimate (5.81), construct the CardRegroup majorant `B`, `H1`, or
-its cutoff, identify `k = |H1|` or `f_A(0) = f0`, prove factorial-tail decay,
-or absorb the empty remainder.  It supplies no forest, cumulant,
-Proposition-5.18, zero-time rate, or common-threshold assembly and is not a
-proof of printed equation (5.82) as a whole.
+sum through an integral.  At that checkpoint this was only an exact
+representation of the explicit scalar series occurring in the route to
+printed (5.82).  It did not construct that series from equations
+(5.79)--(5.80), prove the corrected local-mass estimate (5.81), construct the
+CardRegroup majorant `B`, `H1`, or its cutoff, identify `k = |H1|` or
+`f_A(0) = f0`, prove factorial-tail decay, or absorb the empty remainder.  The
+corrected nonempty tail bound had not yet been transported to the expanded
+series; the later threshold theorem below now performs that transport for
+`k >= 1`.  The
+analytic route from (5.79)--(5.81), the empty branch, forests, cumulants,
+Proposition-5.18, zero-time rate, and common-threshold assembly remain open,
+so printed equation (5.82) is not proved as a whole.
 
 The source has SHA-256
 `ba18ea481ecbd79a0b65e1d59f2f1e4fe9d37dc9bd989b749de2255923fd0844`
 and is 76 lines and 3415 bytes.
+
+## The nonempty expanded activity-tail threshold adds no analytic assumption
+
+`exists_pos_equation582FixedCardinalityActivityTail_le_of_nonempty` is a
+direct composition of the exact expanded activity-tail identity with the
+already frozen corrected nonempty ENNReal factorial-tail estimate.  It fixes
+`d` and `1 <= d` before one positive `epsilon0`; positive epsilon below that
+threshold, `k >= 1`, and the normalized one-particle density are all quantified
+later.  Its right side is exactly
+`ENNReal.ofReal (epsilon^(initialLinkUpsilon d * k))`, without an additional
+dimension factor.  Thus no new analytic assumption or representation
+convention is introduced.
+
+The theorem is uniform over the later `k` and density but deliberately says
+nothing about `k = 0`, whose literal series is greater than the printed target.
+It assumes the explicit expanded scalar series already present in its
+conclusion rather than deriving it from equations (5.79)--(5.81).  It adds no
+sum--integral interchange, measurability, fixed-`K` integral estimate,
+corrected local-mass bound, CardRegroup majorant, `H1` construction, cutoff or
+`f_A(0) = f0` bridge, and it does not merge epsilon thresholds.  Empty-
+remainder absorption, forests, cumulants, Proposition-5.18, zero-time rate,
+and common-threshold assembly remain open.
+
+The source has SHA-256
+`8f0ab365299d591841caff3f0d9c8a4058fcb304be9bcfd61cb1091a93a2f644`
+and is 78 lines and 3526 bytes.
