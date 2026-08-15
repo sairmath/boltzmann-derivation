@@ -335,6 +335,224 @@ theorem finalLayerCorrelationErrorL1_le_explicit
   simpa [oneParticleGap, massBound, add_assoc] using
     hbridge.trans (add_le_add hpaperGap hoverlap)
 
+/-- The exact equation-(3.19)-based explicit assembly right-hand side of
+`finalLayerCorrelationErrorL1_le_explicit`.
+
+This is only a name for the already proved five-term page-62 budget.  In
+particular, it performs no epsilon-smallness absorption and does not assert the
+final rate in Theorem 1. -/
+noncomputable def finalLayerExplicitBudget
+    (ctx : MainEstimateContext d) (s : ℕ) (A : ℝ) : ℝ≥0∞ :=
+  let oneParticleGap : ℝ≥0∞ :=
+    volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+      (gaussianMass (ctx.weight ctx.layerCount) d *
+        ENNReal.ofReal
+          (ctx.parameters.epsilon ^ ctx.exponent ctx.layerCount))
+  let massBound : ℝ≥0∞ := 1 + oneParticleGap
+  ENNReal.ofReal
+      (ctx.parameters.epsilon ^ mainEstimateBaseExponent d) +
+    (∑ H ∈ Finset.univ.filter
+        (fun H : PaperLabelSubset s ↦ H.1.Nonempty),
+      ENNReal.ofReal
+          (ctx.parameters.epsilon ^
+            (mainEstimateBaseExponent d +
+              (ctx.Cstar 14)⁻¹ * (H.1.card : ℝ))) *
+        massBound ^ Fintype.card
+          {label : PaperParticleLabel s // label.1 ∉ H.1}) +
+    (∑ k ∈ Finset.Icc 1 ctx.layerCount,
+      ENNReal.ofReal
+          (((ctx.parameters.tau.1 : NNReal) : ℝ) ^
+            ((ctx.parameters.Lambda k : ℝ) / 10)) *
+        ∏ j ∈ Finset.Icc (k + 1) ctx.layerCount,
+          layerFactor ctx j) +
+    (s : ℕ) * massBound ^ (s - 1) * oneParticleGap +
+    (s : ℝ≥0∞) ^ 2 *
+      ((ENNReal.ofReal A *
+          ENNReal.ofReal
+            ((Real.pi / (2 * ctx.beta)) ^ ((d : ℝ) / 2))) *
+        ((ENNReal.ofReal ctx.parameters.epsilon) ^ d *
+          euclideanBallVolumeConstant d))
+
+/-- Expanding `finalLayerExplicitBudget` recovers definitionally the explicit
+assembly right-hand side of `finalLayerCorrelationErrorL1_le_explicit`. -/
+theorem finalLayerExplicitBudget_eq
+    (ctx : MainEstimateContext d) (s : ℕ) (A : ℝ) :
+    finalLayerExplicitBudget ctx s A =
+      (let oneParticleGap : ℝ≥0∞ :=
+        volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+          (gaussianMass (ctx.weight ctx.layerCount) d *
+            ENNReal.ofReal
+              (ctx.parameters.epsilon ^ ctx.exponent ctx.layerCount))
+      let massBound : ℝ≥0∞ := 1 + oneParticleGap
+      ENNReal.ofReal
+          (ctx.parameters.epsilon ^ mainEstimateBaseExponent d) +
+        (∑ H ∈ Finset.univ.filter
+            (fun H : PaperLabelSubset s ↦ H.1.Nonempty),
+          ENNReal.ofReal
+              (ctx.parameters.epsilon ^
+                (mainEstimateBaseExponent d +
+                  (ctx.Cstar 14)⁻¹ * (H.1.card : ℝ))) *
+            massBound ^ Fintype.card
+              {label : PaperParticleLabel s // label.1 ∉ H.1}) +
+        (∑ k ∈ Finset.Icc 1 ctx.layerCount,
+          ENNReal.ofReal
+              (((ctx.parameters.tau.1 : NNReal) : ℝ) ^
+                ((ctx.parameters.Lambda k : ℝ) / 10)) *
+            ∏ j ∈ Finset.Icc (k + 1) ctx.layerCount,
+              layerFactor ctx j) +
+        (s : ℕ) * massBound ^ (s - 1) * oneParticleGap +
+        (s : ℝ≥0∞) ^ 2 *
+          ((ENNReal.ofReal A *
+              ENNReal.ofReal
+                ((Real.pi / (2 * ctx.beta)) ^ ((d : ℝ) / 2))) *
+            ((ENNReal.ofReal ctx.parameters.epsilon) ^ d *
+              euclideanBallVolumeConstant d))) :=
+  rfl
+
+/-- The named five-term budget is finite, so passing its bound through
+`ENNReal.toReal` loses no information. -/
+theorem finalLayerExplicitBudget_ne_top
+    (ctx : MainEstimateContext d) (s : ℕ) (A : ℝ) :
+    finalLayerExplicitBudget ctx s A ≠ ⊤ := by
+  classical
+  let oneParticleGap : ℝ≥0∞ :=
+    volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
+      (gaussianMass (ctx.weight ctx.layerCount) d *
+        ENNReal.ofReal
+          (ctx.parameters.epsilon ^ ctx.exponent ctx.layerCount))
+  let massBound : ℝ≥0∞ := 1 + oneParticleGap
+  have hball :
+      volume (Metric.closedBall (0 : Boltzmann.Position d) 1) ≠ ⊤ :=
+    measure_closedBall_lt_top.ne
+  have hgaussian : gaussianMass (ctx.weight ctx.layerCount) d ≠ ⊤ :=
+    gaussianMass_ne_top (ctx.weight_pos le_rfl) d
+  have hgap : oneParticleGap ≠ ⊤ := by
+    exact ENNReal.mul_ne_top hball
+      (ENNReal.mul_ne_top hgaussian ENNReal.ofReal_ne_top)
+  have hmass : massBound ≠ ⊤ :=
+    ENNReal.add_ne_top.mpr ⟨ENNReal.one_ne_top, hgap⟩
+  have hstep4 :
+      (∑ H ∈ Finset.univ.filter
+          (fun H : PaperLabelSubset s ↦ H.1.Nonempty),
+        ENNReal.ofReal
+            (ctx.parameters.epsilon ^
+              (mainEstimateBaseExponent d +
+                (ctx.Cstar 14)⁻¹ * (H.1.card : ℝ))) *
+          massBound ^ Fintype.card
+            {label : PaperParticleLabel s // label.1 ∉ H.1}) ≠ ⊤ := by
+    rw [ENNReal.sum_ne_top]
+    intro H hH
+    exact ENNReal.mul_ne_top ENNReal.ofReal_ne_top
+      (ENNReal.pow_ne_top hmass)
+  have hlayerFactor : ∀ j : ℕ, layerFactor ctx j ≠ ⊤ := by
+    intro j
+    exact ENNReal.ofReal_ne_top
+  have hstep2 :
+      (∑ k ∈ Finset.Icc 1 ctx.layerCount,
+        ENNReal.ofReal
+            (((ctx.parameters.tau.1 : NNReal) : ℝ) ^
+              ((ctx.parameters.Lambda k : ℝ) / 10)) *
+          ∏ j ∈ Finset.Icc (k + 1) ctx.layerCount,
+            layerFactor ctx j) ≠ ⊤ := by
+    rw [ENNReal.sum_ne_top]
+    intro k hk
+    apply ENNReal.mul_ne_top ENNReal.ofReal_ne_top
+    exact ENNReal.prod_ne_top fun j hj ↦ hlayerFactor j
+  have hstep3 :
+      (s : ℕ) * massBound ^ (s - 1) * oneParticleGap ≠ ⊤ := by
+    exact ENNReal.mul_ne_top
+      (ENNReal.mul_ne_top (by finiteness) (ENNReal.pow_ne_top hmass)) hgap
+  have heuclidean : euclideanBallVolumeConstant d ≠ ⊤ := by
+    exact ENNReal.ofReal_ne_top
+  have hstep5 :
+      (s : ℝ≥0∞) ^ 2 *
+          ((ENNReal.ofReal A *
+              ENNReal.ofReal
+                ((Real.pi / (2 * ctx.beta)) ^ ((d : ℝ) / 2))) *
+            ((ENNReal.ofReal ctx.parameters.epsilon) ^ d *
+              euclideanBallVolumeConstant d)) ≠ ⊤ := by
+    exact ENNReal.mul_ne_top (ENNReal.pow_ne_top (by finiteness))
+      (ENNReal.mul_ne_top
+        (ENNReal.mul_ne_top ENNReal.ofReal_ne_top ENNReal.ofReal_ne_top)
+        (ENNReal.mul_ne_top (ENNReal.pow_ne_top ENNReal.ofReal_ne_top)
+          heuclidean))
+  change ENNReal.ofReal
+        (ctx.parameters.epsilon ^ mainEstimateBaseExponent d) +
+      (∑ H ∈ Finset.univ.filter
+          (fun H : PaperLabelSubset s ↦ H.1.Nonempty),
+        ENNReal.ofReal
+            (ctx.parameters.epsilon ^
+              (mainEstimateBaseExponent d +
+                (ctx.Cstar 14)⁻¹ * (H.1.card : ℝ))) *
+          massBound ^ Fintype.card
+            {label : PaperParticleLabel s // label.1 ∉ H.1}) +
+      (∑ k ∈ Finset.Icc 1 ctx.layerCount,
+        ENNReal.ofReal
+            (((ctx.parameters.tau.1 : NNReal) : ℝ) ^
+              ((ctx.parameters.Lambda k : ℝ) / 10)) *
+          ∏ j ∈ Finset.Icc (k + 1) ctx.layerCount,
+            layerFactor ctx j) +
+      (s : ℕ) * massBound ^ (s - 1) * oneParticleGap +
+      (s : ℝ≥0∞) ^ 2 *
+        ((ENNReal.ofReal A *
+            ENNReal.ofReal
+              ((Real.pi / (2 * ctx.beta)) ^ ((d : ℝ) / 2))) *
+          ((ENNReal.ofReal ctx.parameters.epsilon) ^ d *
+            euclideanBallVolumeConstant d)) ≠ ⊤
+  exact ENNReal.add_ne_top.mpr
+    ⟨ENNReal.add_ne_top.mpr
+      ⟨ENNReal.add_ne_top.mpr
+        ⟨ENNReal.add_ne_top.mpr ⟨ENNReal.ofReal_ne_top, hstep4⟩,
+          hstep2⟩,
+        hstep3⟩,
+      hstep5⟩
+
+/-- The equation-(3.19)-based explicit page-62 assembly estimate with its
+right-hand side replaced by the definitionally equal named budget.  All
+hypotheses and the equation-(1.18) left-hand side are unchanged. -/
+theorem finalLayerCorrelationErrorL1_le_explicitBudget
+    {ctx : MainEstimateContext d}
+    (estimates : MainEstimates ctx)
+    {initial : Proposition325InitialLaw d ctx.parameters}
+    {originalFlow : Proposition325OriginalFlowRealization d}
+    (hflow : ctx.data.MatchesOriginalFlow initial originalFlow)
+    {s : ℕ} (hs1 : 1 ≤ s)
+    (hsA : s ≤ ctx.parameters.A ctx.layerCount)
+    (hmeasErrorOne : ∀ ell : ℕ,
+      AEMeasurable (fun z : PaperConfiguration d s ↦
+        ENNReal.ofReal
+          |ctx.data.errorOne s (ctx.parameters.layerTime ell) z|) volume)
+    (hmeasTruncated : AEMeasurable
+      (ctx.data.truncatedCorrelation s ctx.parameters.finalTime) volume)
+    (hmeasFA : Measurable
+      (ctx.data.fA (ctx.parameters.layerTime ctx.layerCount)))
+    (hmeasCumulant : ∀ H : PaperLabelSubset s, H.1.Nonempty →
+      Measurable
+        (ctx.data.cumulant H.1
+          (ctx.parameters.layerTime ctx.layerCount)))
+    (hcov : LatticeBallsCover d)
+    (hmeasSolution : Measurable
+      (ctx.solution (ctx.time ctx.layerCount)))
+    (hfiniteSolution : ∀ z : Boltzmann.PhasePoint d,
+      ctx.solution (ctx.time ctx.layerCount) z ≠ ⊤)
+    (hmassSolution : (∫⁻ z : Boltzmann.PhasePoint d,
+      ctx.solution (ctx.time ctx.layerCount) z ∂volume) = 1)
+    {A : ℝ}
+    (hmaxwellian : essSup (fun z : Boltzmann.PhasePoint d ↦
+      maxwellianWeight (2 * ctx.beta) z *
+        ctx.solution (ctx.time ctx.layerCount) z) volume ≤ ENNReal.ofReal A) :
+    Boltzmann.Statistical.correlationErrorL1 ctx.parameters.epsilon
+        (Boltzmann.Statistical.originalGrandCanonicalEvolution
+          originalFlow.regularity originalFlow.dimension_at_least_two
+          ctx.parameters.epsilon_positive initial.oneParticleDensity)
+        s ctx.parameters.finalTime
+        (ctx.solution (ctx.time ctx.layerCount)) ≤
+      finalLayerExplicitBudget ctx s A := by
+  simpa [finalLayerExplicitBudget] using
+    finalLayerCorrelationErrorL1_le_explicit estimates hflow hs1 hsA
+      hmeasErrorOne hmeasTruncated hmeasFA hmeasCumulant hcov
+      hmeasSolution hfiniteSolution hmassSolution hmaxwellian
+
 end
 
 end Boltzmann.Estimates

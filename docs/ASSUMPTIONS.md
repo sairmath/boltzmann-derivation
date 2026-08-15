@@ -3040,3 +3040,10 @@ and polynomial-in-`s` factors in Steps 3 and 5 likewise require visible scalar
 absorption inequalities.  These are conditional analytic gates, not external
 theorems accepted on trust, and they remain in theorem signatures until a
 reviewed quantitative smallness package supplies them.
+
+The exact Step-2 gate is now named `StepTwoClosureAtRate`.  Its pointwise and
+uniform-majorant constructors merely reorganize explicitly supplied scalar
+inequalities; neither one asserts the missing parameter hierarchy.  Similarly,
+the named finite `finalLayerExplicitBudget` does not itself carry a rate.  These
+declarations make the missing inputs machine-checkable without treating them
+as project axioms.
