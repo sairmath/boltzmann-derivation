@@ -59,18 +59,25 @@ printed page 62.
 `Boltzmann.Estimates.proposition325_A_eq_terminal_pow` and
 `Boltzmann.Estimates.proposition325_Lambda_eq_terminal_pow` are the exact
 equation-(1.32) recurrence bridges.  Using them and the terminal-cap floor
-semantics, `Boltzmann.Estimates.exists_pos_stepTwoClosureAtRate_fixedScales`
-chooses one positive threshold after fixed `d`, `L`, `tau`, and `rho`, but
-before every later compatible context.  It explicitly assumes `2 <= d`,
-`1 <= L`, and `0 < tau < 1`; only positive `rho` is a decay rate.  This is a
-reviewed derived consequence of Definition 1.6 and (1.32), not a numerical
-interpretation of (1.33)'s qualitative symbols.
+semantics, `Boltzmann.Estimates.exists_pos_stepTwoClosureAtRate_boundedWidth`
+chooses one positive threshold after fixed `d`, `L`, upper positive width
+`tauMax`, and `rho`, but before every later compatible context and actual
+width.  It explicitly assumes `2 <= d`, `1 <= L`, and `tauMax < 1`; the later
+actual positive width need only be at most `tauMax`.  A derived monotonicity
+bridge for `Real.log` transports the upper-width logarithmic comparison to
+that actual width.  The old exact-width theorem retains its declaration
+signature as a thin wrapper.  Only a caller who also assumes positive `rho`
+interprets the requested power as a decay rate.  This is a reviewed derived
+consequence of Definition 1.6 and (1.32), not a numerical interpretation of
+(1.33)'s qualitative symbols.
 
-The result does not choose the paper's `L`, prove `tau = t_fin / L`, derive
-`tau < 1`, construct contexts, select a positive allocation rate, or produce
-the zero-time and arbitrary-time family.  A later fixed-scale constructor now
-merges its threshold with the Step-3--5 and finite-sum thresholds; these
-remaining nonclaims still prevent a freeze of T-1.
+The result does not choose the paper's `L`, `tauMax`, actual width, context, or
+other parameters; prove `tau = t_fin / L`; derive the upper-width condition;
+close Steps 3--5 or a common threshold; select a positive allocation rate; or
+produce the zero-time and arbitrary-time family.  These remaining nonclaims
+still prevent a freeze of T-1.  The reviewed source is 494 lines and 21217
+bytes with SHA-256
+`e1cf9975722b3521672e25502356b6ef3d0dea5d05f98be816d092edde73270a`.
 
 The selected-final-time chain now reaches the exact exponent `paperTheta d`
 under `FinalLayerPaperRateAllocation`.  The fixed-scale common-threshold

@@ -10903,7 +10903,7 @@ conclusion.  The reviewed source file
 `2adeb5863efd24cfd7af639355a274366d542717bd27efe6f6d8e40930bf65fb` and
 110 lines.
 
-## Step 2 now has a fixed-scale epsilon threshold
+## Step 2 now has a bounded-width uniform epsilon threshold
 
 `proposition325_A_eq_terminal_pow` and
 `proposition325_Lambda_eq_terminal_pow` iterate the two exact recurrences in
@@ -10912,21 +10912,30 @@ as a stated power of the terminal cap.  This is the representation bridge
 needed to use Definition 1.6 without replacing its integer caps by real-valued
 surrogates.
 
-`exists_pos_stepTwoClosureAtRate_fixedScales` fixes `d`, `L`, `tau`, and the
-requested rate `rho` before choosing `epsilon_0`.  Under `2 <= d`, `1 <= L`,
-and the explicit fixed-scale condition `0 < tau < 1`, every later compatible
-`MainEstimateContext` with that layer count and width satisfies
-`StepTwoClosureAtRate ctx L rho` once its epsilon is below the threshold.  The
-threshold is uniform over those contexts and depends only on the four fixed
-scalar inputs.  The theorem permits any real `rho`; only a positive `rho`
-expresses epsilon decay for the final allocation.
+`exists_pos_stepTwoClosureAtRate_boundedWidth` fixes `d`, `L`, an upper
+positive width `tauMax`, and the requested rate `rho` before choosing
+`epsilon_0`.  Under `2 <= d`, `1 <= L`, and `tauMax < 1`, the actual context
+and its positive width are quantified afterward.  Every later
+`MainEstimateContext` with layer count `L`, actual width at most `tauMax`, and
+epsilon below the threshold satisfies `StepTwoClosureAtRate ctx L rho`.
+No context whose width equals `tauMax` is assumed or constructed.
+
+The derived private transport uses monotonicity of `Real.log` on positive
+widths: the logarithmic comparison proved with `tauMax` dominates the same
+comparison for every smaller actual width.  It changes neither the layer
+carriers nor the exact recurrence loss.  The previous theorem
+`exists_pos_stepTwoClosureAtRate_fixedScales` retains its declaration
+signature and is now a thin wrapper obtained by taking the fixed width itself
+as `tauMax`.  The target `rho` remains algebraically arbitrary; only a caller
+who assumes `0 < rho` interprets the conclusion as epsilon decay.
 
 The proof uses the exact floor consequences of `A_L = |log epsilon|`, namely
 `A_L <= |log epsilon| < A_L + 1`, together with the equation-(1.32)
-recurrences.  Their rapidly increasing earlier powers make the fixed
-`tau^(Lambda_k/10)` gains dominate all future epsilon losses.  Thus the
-qualitative symbols in (1.33) are not assigned an invented numerical meaning,
-and `tau` does not need to vary with epsilon.
+recurrences.  Their rapidly increasing earlier powers make the fixed upper
+width's `tauMax^(Lambda_k/10)` gains dominate all future epsilon losses.  Thus
+the qualitative symbols in (1.33) are not assigned an invented numerical
+meaning, and the actual positive width may vary after the threshold provided
+it remains at most `tauMax`.
 
 The iterated budget continues to follow Proposition 3.25(3) and equation
 (3.19) on locked-PDF page 34: its outer carrier is `Finset.Icc 1 L`, its
@@ -10936,16 +10945,17 @@ factor, so it is recorded as a shorthand rather than declared definitionally
 equal to the formal budget.
 
 Definition 1.6(1) first fixes the paper data, then chooses `L`, and defines
-`tau = t_fin / L`.  This theorem does not make any of those choices, prove
-that identity, or derive `tau < 1`.  It is conditional on an existing context
-and does not construct the context family, choose a positive allocation rate,
+`tau = t_fin / L`.  The bounded-width theorem does not make any of those
+choices, produce an actual width, prove that identity, or derive the required
+upper bound.  It is conditional on an existing context and does not construct
+the context family, choose the parameters or a positive allocation rate,
 merge the separate Step-2--5 and finite-sum thresholds, cover `t = 0`, or
 produce the arbitrary-time conclusion of Theorem 1.
 
 The reviewed source file
 `Boltzmann/Estimates/PageSixtyTwoStepTwoFixedScales.lean` has SHA-256
-`334203837fc756812b9adc4e74bf9a34d8e19c4864eb2f2ea7aa37517fa9d455`,
-432 lines, and 18439 bytes.
+`e1cf9975722b3521672e25502356b6ef3d0dea5d05f98be816d092edde73270a`,
+494 lines, and 21217 bytes.
 
 ## The fixed-scale scalar allocation now has one common threshold
 

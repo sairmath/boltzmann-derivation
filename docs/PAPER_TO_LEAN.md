@@ -1991,16 +1991,26 @@ for the proved recursion, not an assertion that the printed-page-62 shorthand
 These two declarations fix `ctx`, `ell`, and `rho` before receiving the
 logarithmic inequalities.  By themselves they choose no epsilon threshold.
 
-The fixed-scale endpoint
-`Boltzmann.Estimates.exists_pos_stepTwoClosureAtRate_fixedScales` supplies that
-threshold under explicit assumptions.  Its quantifier order is
+The bounded-width endpoint
+`Boltzmann.Estimates.exists_pos_stepTwoClosureAtRate_boundedWidth` supplies
+that threshold under explicit assumptions.  Its quantifier order is
 
-`d, L, tau, rho, 2 <= d, 1 <= L, tau < 1 -> exists epsilon_0 -> forall ctx`.
+`d, L, tauMax, rho, 2 <= d, 1 <= L, tauMax < 1 -> exists epsilon_0 -> forall ctx, actual tau <= tauMax`.
 
-Here `PositiveLayerWidth` already records `0 < tau`; the later context must
-have exactly the fixed layer count and width and must satisfy its epsilon
-comparison with the chosen threshold.  The target `rho` is algebraically
-arbitrary, although only `0 < rho` is a decay rate in the final allocation.
+Here `PositiveLayerWidth` already records `0 < tauMax`.  The actual positive
+width and context occur after `epsilon_0`; the context must have exactly the
+fixed layer count, width at most `tauMax`, and epsilon below the chosen
+threshold.  No context at width exactly `tauMax` is constructed.  The private
+transport uses monotonicity of `Real.log` on positive reals to pass the
+logarithmic comparison at `tauMax` to every smaller actual width.  The target
+`rho` is algebraically arbitrary, although only a caller with `0 < rho`
+interprets it as a decay rate.
+
+The earlier public endpoint
+`Boltzmann.Estimates.exists_pos_stepTwoClosureAtRate_fixedScales` keeps its
+original signature and is now a thin wrapper that takes its fixed width as
+the upper bound.  This is an exact compatibility bridge, not a new parameter
+assumption.
 
 The two other public bridges in the module,
 `Boltzmann.Estimates.proposition325_A_eq_terminal_pow` and
@@ -2019,18 +2029,18 @@ subsequently makes epsilon small depending on `C*`; this scalar threshold is
 independent of `beta` and `C*`, a stronger dependency fact for Step 2 alone,
 not the final common paper threshold.  Equation (1.33)'s `>>` and `<<` are not
 given invented meanings: exact recurrence powers and the floor bounds prove
-the needed eventual comparison directly, with fixed `tau` rather than a width
-varying with epsilon.
+the needed eventual comparison directly at the fixed upper width.  The later
+actual width may vary with the context but must remain below that bound.
 
 As above, the endpoint follows the exact page-34 equation (3.19), including
 its positive-layer carrier and factor `2`, rather than asserting verbatim
 equality with the layer-zero, factor-free shorthand on page 62.  It neither
-chooses `L`, proves `tau = t_fin / L`, derives `tau < 1`, constructs compatible
-contexts, selects a positive rate, combines the Step-2--5 thresholds, nor
-provides a zero-time or uniform-time Theorem-1 family.  The reviewed module has
-SHA-256
-`334203837fc756812b9adc4e74bf9a34d8e19c4864eb2f2ea7aa37517fa9d455`,
-432 lines, and 18439 bytes.
+chooses `L`, `tauMax`, or the actual width, proves `tau = t_fin / L`, derives
+the upper-width condition, constructs compatible contexts, selects a positive
+rate, combines the Step-2--5 thresholds, nor provides a zero-time or
+uniform-time Theorem-1 family.  The reviewed module has SHA-256
+`e1cf9975722b3521672e25502356b6ef3d0dea5d05f98be816d092edde73270a`,
+494 lines, and 21217 bytes.
 
 ### Final-rate allocation at the selected final time
 

@@ -3054,22 +3054,35 @@ Similarly, the named finite
 make the missing inputs machine-checkable without treating them as project
 axioms.
 
-`exists_pos_stepTwoClosureAtRate_fixedScales` now constructs the Step-2
-threshold after fixed `d`, `L`, `tau`, and `rho`, assuming `2 <= d`, `1 <= L`,
-and `tau < 1`; positivity of `tau` is already part of `PositiveLayerWidth`.
-The threshold is chosen before every compatible context and its epsilon.  The
+`exists_pos_stepTwoClosureAtRate_boundedWidth` constructs the Step-2 threshold
+after fixed `d`, `L`, upper positive width `tauMax`, and `rho`, assuming
+`2 <= d`, `1 <= L`, and `tauMax < 1`.  The threshold is chosen before every
+compatible context, its actual positive width, and its epsilon.  The only
+width relation is that the later actual width is at most `tauMax`; no context
+at the upper width is assumed.  A private logarithmic-monotonicity transport
+then reduces every such context to the upper-width scalar comparison.  The
 proof uses the public exact-recurrence bridges
 `proposition325_A_eq_terminal_pow` and
 `proposition325_Lambda_eq_terminal_pow` together with the floor consequences
 `A_L <= |log epsilon| < A_L + 1`.  It does not assign numerical content to the
-symbols in (1.33), and fixed `tau` need not vary with epsilon.
+symbols in (1.33).
+
+The old `exists_pos_stepTwoClosureAtRate_fixedScales` signature is unchanged
+and is now a thin wrapper obtained by taking the fixed width itself as
+`tauMax`.  Neither theorem assumes that `rho` is positive; positivity is a
+separate caller-side interpretation needed to call the requested power a
+decay rate.
 
 This is not an extra assumption and adds no trust-ledger row.  It also does not
-construct `L`, prove the equation-(1.30) identity `tau = t_fin / L`, derive
-`tau < 1`, build a compatible context family, or select a positive allocation
-rate.  Its epsilon threshold is independent of `beta` and the `C*` constants,
-which is a stronger scalar dependency for this gate but not the common paper
-threshold.
+construct `L`, `tauMax`, an actual width, or a context; prove the
+equation-(1.30) identity `tau = t_fin / L`; derive the upper-width condition;
+choose the remaining parameters; close Steps 3--5; build a common threshold
+or uniform-time family; or select a positive allocation rate.  Its epsilon
+threshold is independent of `beta` and the `C*` constants, which is a stronger
+scalar dependency for this gate but not the common paper threshold.
+The reviewed source has SHA-256
+`e1cf9975722b3521672e25502356b6ef3d0dea5d05f98be816d092edde73270a`
+and is 494 lines and 21217 bytes.
 
 The remaining rate inputs are now also separated term by term.  Bounds for the
 exact Step-2--5 budgets at the selected `s`, together with the final

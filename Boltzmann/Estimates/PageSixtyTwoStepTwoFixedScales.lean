@@ -1,17 +1,18 @@
 import Boltzmann.Estimates.PageSixtyTwoStepTwoLogRate
 
 /-!
-# A fixed-scale epsilon threshold for page-62 Step 2
+# A bounded-width uniform epsilon threshold for page-62 Step 2
 
 Definition 1.6 and equation (1.32) fix a positive layer count, a positive
 layer width, and the exact integer sequences `A_ell` and `Lambda_ell`.  Once
-the dimension `d`, layer count `L`, and a width `0 < tau < 1` are fixed, those
-recurrences make every earlier scale a sufficiently high power of the
-terminal cap `A_L`.  The floor semantics recorded by `A_terminal_spec` then
-force `A_L` to grow as epsilon tends to zero.  This module derives one
+the dimension `d`, layer count `L`, and an upper width
+`0 < tauMax < 1` are fixed, those recurrences make every earlier scale a
+sufficiently high power of the terminal cap `A_L`.  The floor semantics
+recorded by `A_terminal_spec` then force `A_L` to grow as epsilon tends to
+zero.  This module derives one
 positive epsilon threshold from those exact facts and closes the logarithmic
-Step-2 boundary of `PageSixtyTwoStepTwoLogRate` uniformly over compatible
-fixed-scale contexts.
+Step-2 boundary of `PageSixtyTwoStepTwoLogRate` uniformly over contexts whose
+positive layer width is bounded above by one fixed `tauMax < 1`.
 
 The proof keeps the positive-layer carrier `Finset.Icc 1 L`, every future
 carrier `Finset.Icc (k + 1) L`, and the factor `2` from equation (3.19).  The
@@ -22,7 +23,8 @@ does not construct such a context, derive `tau = t_fin / L` or `tau < 1` from
 equation (1.30), choose the scales of Definition 1.6, close Steps 3--5, combine
 the separate epsilon thresholds, or prove a theorem uniform in the final
 time.  In particular, its threshold is only for the already fixed `d`, `L`,
-`tau`, and requested Step-2 rate.
+upper width `tauMax`, and requested Step-2 rate.  No context having width
+exactly `tauMax` is assumed or constructed.
 -/
 
 namespace Boltzmann.Estimates
@@ -146,31 +148,74 @@ private theorem proposition325_Lambda_eq_next_A_pow_cube
   congr 1
   ring
 
-/-! ## Fixed-scale across-epsilon endpoint -/
+/-! ## Monotonicity in the positive layer width -/
 
-/-- For fixed dimension, layer count, positive layer width below one, and
-target rate, one positive epsilon threshold closes the exact Step-2 budget for
-every compatible context with those scales.  The threshold is chosen before
-the context and its epsilon vary. -/
-theorem exists_pos_stepTwoClosureAtRate_fixedScales
-    (d L : ℕ) (tau : PositiveLayerWidth) (rho : ℝ)
+/-- If the actual positive width is bounded above by a fixed real width, the
+fixed-width logarithmic comparison implies the exact Step-2 closure.  The
+literal positive- and future-layer carriers and equation-(3.19) factor `2`
+are unchanged. -/
+private theorem stepTwoClosureAtRate_of_log_width_le
+    {d : ℕ} {ctx : MainEstimateContext d} {ell : ℕ}
+    {rho tauMaxReal : ℝ}
+    (hell : 1 ≤ ell) (htauMaxPos : 0 < tauMaxReal)
+    (htauLe :
+      (((ctx.parameters.tau.1 : NNReal) : ℝ)) ≤ tauMaxReal)
+    (hlog : ∀ k ∈ Finset.Icc 1 ell,
+      Real.log (ell : ℝ) +
+          Real.log tauMaxReal *
+            ((ctx.parameters.Lambda k : ℝ) / 10) +
+          ∑ j ∈ Finset.Icc (k + 1) ell,
+            Real.log ctx.parameters.epsilon *
+              (-((2 * (d - 1) * (ctx.parameters.Lambda j) ^ 2 *
+                ctx.parameters.A j : ℕ) : ℝ)) ≤
+        Real.log ctx.parameters.epsilon * rho) :
+    StepTwoClosureAtRate ctx ell rho := by
+  apply stepTwoClosureAtRate_of_log hell
+  intro k hk
+  have htauActualPos :
+      0 < (((ctx.parameters.tau.1 : NNReal) : ℝ)) :=
+    ctx.parameters.tau.2
+  have hlogTauLe :
+      Real.log (((ctx.parameters.tau.1 : NNReal) : ℝ)) ≤
+        Real.log tauMaxReal :=
+    Real.strictMonoOn_log.monotoneOn htauActualPos htauMaxPos htauLe
+  have hfactorNonneg :
+      0 ≤ ((ctx.parameters.Lambda k : ℝ) / 10) := by positivity
+  have htauTerm :
+      Real.log (((ctx.parameters.tau.1 : NNReal) : ℝ)) *
+          ((ctx.parameters.Lambda k : ℝ) / 10) ≤
+        Real.log tauMaxReal *
+          ((ctx.parameters.Lambda k : ℝ) / 10) :=
+    mul_le_mul_of_nonneg_right hlogTauLe hfactorNonneg
+  linarith [hlog k hk]
+
+/-! ## Bounded-width across-epsilon endpoint -/
+
+/-- For fixed dimension, layer count, upper positive layer width below one,
+and target rate, one positive epsilon threshold closes the exact Step-2 budget
+for every context with that layer count and actual width at most the upper
+width.  The threshold is chosen before the context and its epsilon vary. -/
+theorem exists_pos_stepTwoClosureAtRate_boundedWidth
+    (d L : ℕ) (tauMax : PositiveLayerWidth) (rho : ℝ)
     (hd : 2 ≤ d) (hL : 1 ≤ L)
-    (htau_one : (((tau.1 : NNReal) : ℝ)) < 1) :
+    (htauMax_one : (((tauMax.1 : NNReal) : ℝ)) < 1) :
     ∃ ε₀ : ℝ, 0 < ε₀ ∧
       ∀ ctx : MainEstimateContext d,
-        ctx.layerCount = L → ctx.parameters.tau = tau →
+        ctx.layerCount = L →
+        (((ctx.parameters.tau.1 : NNReal) : ℝ)) ≤
+          (((tauMax.1 : NNReal) : ℝ)) →
         ctx.parameters.epsilon ≤ ε₀ →
         StepTwoClosureAtRate ctx L rho := by
-  let tauReal : ℝ := (((tau.1 : NNReal) : ℝ))
+  let tauReal : ℝ := (((tauMax.1 : NNReal) : ℝ))
   let scale : ℕ := 10 * d
   let leading : ℝ := -Real.log tauReal / 10
   let innerLoss : ℝ :=
     4 * ((d - 1 : ℕ) : ℝ) * (L : ℝ) + 2 * |rho|
   let terminalLoss : ℝ := 2 * |rho|
   have hdOne : 1 ≤ d := le_trans (by norm_num) hd
-  have htau_pos : 0 < tauReal := tau.2
+  have htau_pos : 0 < tauReal := tauMax.2
   have hlogtau : Real.log tauReal < 0 :=
-    Real.log_neg htau_pos htau_one
+    Real.log_neg htau_pos htauMax_one
   have hleading : 0 < leading := by
     dsimp [leading]
     exact div_pos (neg_pos.mpr hlogtau) (by norm_num)
@@ -194,13 +239,10 @@ theorem exists_pos_stepTwoClosureAtRate_fixedScales
   let N : ℕ := max 1 (max Ninner Nterminal)
   let ε₀ : ℝ := Real.exp (-((N : ℝ) + 1))
   refine ⟨ε₀, Real.exp_pos _, ?_⟩
-  intro ctx hctxL hctxTau hctxEpsilon
+  intro ctx hctxL hctxTauMax hctxEpsilon
   have hparametersL : ctx.parameters.L = L := hctxL
   have hscaleDimension : ctx.parameters.scaleDimension = d :=
     ctx.dimension_compatible
-  have hctxTauReal :
-      (((ctx.parameters.tau.1 : NNReal) : ℝ)) = tauReal := by
-    rw [hctxTau]
   have hlogEpsilonNeg : Real.log ctx.parameters.epsilon < 0 :=
     Real.log_neg ctx.parameters.epsilon_positive
       ctx.parameters.epsilon_lt_one
@@ -241,7 +283,8 @@ theorem exists_pos_stepTwoClosureAtRate_fixedScales
     have hcapPosReal : (1 : ℝ) ≤
         (ctx.parameters.A ctx.parameters.L : ℝ) := by exact_mod_cast hcapPos
     linarith
-  apply stepTwoClosureAtRate_of_log hL
+  apply stepTwoClosureAtRate_of_log_width_le hL htau_pos
+    (by simpa [tauReal] using hctxTauMax)
   intro k hk
   have hkL : k ≤ L := (Finset.mem_Icc.mp hk).2
   by_cases hkLast : k = L
@@ -279,7 +322,7 @@ theorem exists_pos_stepTwoClosureAtRate_fixedScales
           rw [hparametersL]
     rw [show Finset.Icc (L + 1) L = ∅ by
       exact Finset.Icc_eq_empty (by omega), Finset.sum_empty,
-      hctxTauReal, hLambdaLast, hlogRho]
+      hLambdaLast, hlogRho]
     dsimp [leading, tauReal, scale] at hterminalCombined ⊢
     linarith
   · have hkLt : k < L := lt_of_le_of_ne hkL hkLast
@@ -422,10 +465,29 @@ theorem exists_pos_stepTwoClosureAtRate_fixedScales
           leading * (a : ℝ) ^ (scale ^ 3) := by
       dsimp [innerLoss] at hinner
       linarith
-    rw [hctxTauReal, hLambdaCurrent, hlogRho]
+    rw [hLambdaCurrent, hlogRho]
     dsimp [leading, tauReal] at hcombined ⊢
     ring_nf at hcombined ⊢
     linarith
+
+/-- The existing exact-width endpoint is recovered by taking the fixed width
+itself as the upper bound; no context at a separately chosen maximal width is
+needed. -/
+theorem exists_pos_stepTwoClosureAtRate_fixedScales
+    (d L : ℕ) (tau : PositiveLayerWidth) (rho : ℝ)
+    (hd : 2 ≤ d) (hL : 1 ≤ L)
+    (htau_one : (((tau.1 : NNReal) : ℝ)) < 1) :
+    ∃ ε₀ : ℝ, 0 < ε₀ ∧
+      ∀ ctx : MainEstimateContext d,
+        ctx.layerCount = L → ctx.parameters.tau = tau →
+        ctx.parameters.epsilon ≤ ε₀ →
+        StepTwoClosureAtRate ctx L rho := by
+  obtain ⟨ε₀, hε₀, hall⟩ :=
+    exists_pos_stepTwoClosureAtRate_boundedWidth
+      d L tau rho hd hL htau_one
+  refine ⟨ε₀, hε₀, ?_⟩
+  intro ctx hctxL hctxTau hctxEpsilon
+  exact hall ctx hctxL (by rw [hctxTau]) hctxEpsilon
 
 end
 
