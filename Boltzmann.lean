@@ -561,6 +561,7 @@ import Boltzmann.Kinetic.PaperSolution
 import Boltzmann.Kinetic.StandingBound
 import Boltzmann.Main.ConcreteModel
 import Boltzmann.Main.FinalLayerBridge
+import Boltzmann.Main.FinalLayerPaperRateThresholdBridge
 import Boltzmann.Main.FinalLayerRateBridge
 import Boltzmann.Main.FinalLayerRateThresholdBridge
 import Boltzmann.Main.StatementCandidate

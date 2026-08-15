@@ -16,6 +16,7 @@ import Boltzmann.Estimates.PageSixtyTwoStepTwoLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
 import Boltzmann.Main.FinalLayerBridge
+import Boltzmann.Main.FinalLayerPaperRateThresholdBridge
 import Boltzmann.Main.FinalLayerRateBridge
 import Boltzmann.Main.FinalLayerRateThresholdBridge
 import Boltzmann.Combinatorics.FiniteMultigraphIso
@@ -4832,3 +4833,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.exists_pos_finalLayerPaperRateAllocation_fixedScales
 #print axioms Boltzmann.Estimates.exists_pos_finalLayerPaperRateAllocation_fixedScales_paperRates
 #print axioms Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales
+#print axioms Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales_paperRates

@@ -11057,3 +11057,25 @@ The reviewed source file
 `Boltzmann/Estimates/PageSixtyTwoPaperRateThreshold.lean` has SHA-256
 `d3e08ce163a1a49cf8fe15e269accb341eeddafd31e4d05273dbd08861faf965`,
 122 lines, and 5073 bytes.
+
+## The canonical page-62 rate now reaches the selected-final-time Main error
+
+`exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales_paperRates`
+feeds the previous checkpoint's canonical `7 * paperThetaZero d / 10` rate
+allocation into the exact Main bridge.  It removes all four rate parameters
+and seven gap proofs while retaining the selected generated evolution and the
+exact `epsilon^(paperTheta d)` conclusion.
+
+The quantifier boundary remains explicit: fixed scales, constants, and
+`maxwellianA` precede `epsilon_0`; compatible contexts and all analytic and
+representation premises follow it.  `LatticeBallsCover d` is still the
+substantive Step-3 spatial-cover premise and remains visible.  A paper-facing
+caller still owes `0 <= A` and the actual Maxwellian bound.
+
+This endpoint does not select fixed scales or constants, construct contexts or
+analytic inputs, prove `tau = t_fin / L`, handle `t = 0`, provide uniform-time
+contexts, or establish Theorem 1's allowed threshold dependencies.  The
+reviewed source file
+`Boltzmann/Main/FinalLayerPaperRateThresholdBridge.lean` has SHA-256
+`6fd140033baa06896f536aad273268cb18f97985811e37861302e02caf797f17`,
+110 lines, and 5556 bytes.

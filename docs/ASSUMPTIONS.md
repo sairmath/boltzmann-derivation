@@ -3192,3 +3192,19 @@ representation still leaves `0 <= A` and the actual Maxwellian bound to the
 caller.  Context construction, analytic premises, `tau = t_fin / L`, `t = 0`,
 uniform-time packaging, and Theorem 1's allowed dependencies remain open; no
 trust-ledger row is added.
+
+The rate-free Main endpoint
+`exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales_paperRates`
+now transports that canonical page-62 rate choice into the concrete
+selected-final-time conclusion.  It removes exactly the four rate parameters
+and seven rate-gap premises; fixed `d`, `L`, `tau`, `beta`, `maxwellianA`, and
+`Cstar 14` still precede `epsilon_0`, while the compatible context and every
+analytic or representation premise follow it.
+
+In particular, `LatticeBallsCover d` remains an explicit, substantive Step-3
+spatial-cover premise; the recorded cover obstruction is not discharged.
+The endpoint manufactures neither `0 <= A` nor the actual Maxwellian bound.
+It also does not choose the fixed scales, construct contexts or analytic data,
+prove `tau = t_fin / L`, handle `t = 0`, provide uniform-time packaging, or
+establish Theorem 1's allowed threshold dependencies.  This proved bridge adds
+no external assumption and no trust-ledger row.
