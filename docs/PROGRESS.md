@@ -11079,3 +11079,37 @@ reviewed source file
 `Boltzmann/Main/FinalLayerPaperRateThresholdBridge.lean` has SHA-256
 `6fd140033baa06896f536aad273268cb18f97985811e37861302e02caf797f17`,
 110 lines, and 5556 bytes.
+
+## The Euclidean lattice-cover obstruction is exact
+
+`latticeBallsCover_iff_dimension_le_four` proves that the closed Euclidean
+unit balls centered at the integer lattice cover position space exactly when
+`d <= 4`.  Nearest-integer rounding gives squared distance at most `d / 4`,
+including the closed-ball equality case in dimension four.  For `5 <= d`,
+the point with every coordinate equal to one half has squared distance at
+least `d / 4 > 1` from every lattice point.  Thus the spatial cover used by
+the existing equation-(1.15) `Bol`-to-`L1` argument is a genuine obstruction
+in dimensions five and above, not an unproved all-dimensional fact and not a
+license to replace the printed balls by cubes or a finer lattice.
+
+`Proposition61L1RemainderBoundAt` isolates the exact Step-3 `L1` remainder
+estimate with the existing phase-space domain, closed-unit-ball volume,
+Gaussian mass at `beta_ell`, and equation-(6.2) epsilon power unchanged.  The
+old route still proves this boundary from `LatticeBallsCover d` and
+`Proposition61At`.  Under equation (6.1), the boundary is exactly equivalent
+to the corresponding `L1` bound for `f^A - f`.
+
+This all-dimensional predicate is a replacement boundary, not a proof that it
+holds in every dimension.  It has not yet been threaded through
+`finalLayerCorrelationErrorL1_le_explicit`, so the current final assembly and
+Main bridges still expose `LatticeBallsCover d`.  The issue is confined to the
+Step-3 conversion from the printed `Bol` norm to `L1`; the separately proved
+Step-5 excluded-overlap estimate is unchanged.
+
+The reviewed geometry source
+`Boltzmann/Estimates/LatticeBallsCoverDimension.lean` has SHA-256
+`de12967c90472149e6288e716b4a8ba74fb41f86c35b95f332f6df16f928a5f3`,
+120 lines, and 4584 bytes.  The reviewed replacement-boundary source
+`Boltzmann/Estimates/PageSixtyTwoRemainderL1Boundary.lean` has SHA-256
+`9128fcac1dc5a4343a0c0acf97fc437b4d40a25e628ab44e8829fc168113b348`,
+78 lines, and 3260 bytes.

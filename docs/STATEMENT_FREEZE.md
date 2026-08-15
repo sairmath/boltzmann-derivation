@@ -175,6 +175,28 @@ uniform-time packaging, and Theorem 1's allowed threshold dependencies remain
 open.  The rate-free selected-final-time endpoint is therefore a reviewed
 conditional consequence and does not freeze T-1.
 
+The geometry behind the remaining `LatticeBallsCover d` premise is now fully
+resolved: `latticeBallsCover_iff_dimension_le_four` proves it exactly when
+`d <= 4`, with dimension four included because the balls are closed, and
+proves failure for every `5 <= d`.  Thus the current selected-final-time chain
+cannot use that premise as an all-dimensional consequence of the Euclidean
+balls printed in equation (1.15).
+
+`Proposition61L1RemainderBoundAt` is an exact all-dimensional replacement
+boundary for the Step-3 remainder `L1` estimate.  Its old cover-dependent
+derivation and its equation-(6.1) equivalence with the `f^A - f` difference
+are proved without changing the domain, normalization, constant, or exponent.
+The boundary is not an unconditional theorem and has not yet been threaded
+through `finalLayerCorrelationErrorL1_le_explicit`; the current final assembly
+and Main endpoints therefore still retain `LatticeBallsCover d`.  Step 5 is
+independent of this issue and is not altered.
+
+Accordingly T-1 remains unfrozen.  The reviewed geometry source is 120 lines
+and 4584 bytes with SHA-256
+`de12967c90472149e6288e716b4a8ba74fb41f86c35b95f332f6df16f928a5f3`;
+the reviewed boundary source is 78 lines and 3260 bytes with SHA-256
+`9128fcac1dc5a4343a0c0acf97fc437b4d40a25e628ab44e8829fc168113b348`.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

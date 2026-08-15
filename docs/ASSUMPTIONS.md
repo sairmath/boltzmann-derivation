@@ -3208,3 +3208,39 @@ It also does not choose the fixed scales, construct contexts or analytic data,
 prove `tau = t_fin / L`, handle `t = 0`, provide uniform-time packaging, or
 establish Theorem 1's allowed threshold dependencies.  This proved bridge adds
 no external assumption and no trust-ledger row.
+
+## The Step-3 Euclidean-cover obstruction and replacement boundary
+
+The project no longer treats `LatticeBallsCover d` as a potentially
+all-dimensional geometric fact.  The theorem
+`latticeBallsCover_iff_dimension_le_four` proves that the integer-centered
+closed Euclidean unit balls occurring in the existing equation-(1.15)
+conversion cover exactly for `d <= 4`.  For `5 <= d`, the half-integer center
+of a lattice cell is outside every such unit ball.  Since Theorem 1 permits
+every `d >= 2`, silently assuming this cover would strengthen the paper's
+hypotheses and is prohibited.
+
+`Proposition61L1RemainderBoundAt` records the exact field-specific Step-3
+`L1` estimate needed in place of that cover-dependent conversion.  It changes
+neither the phase-space domain nor the closed-ball, Gaussian, or epsilon-power
+constants.  `proposition61L1RemainderBoundAt_of_latticeBallsCover` proves it
+from the old cover and Proposition 6.1, while
+`proposition61L1RemainderBoundAt_iff_difference` identifies it, under equation
+(6.1), with the corresponding approximation-to-solution difference.
+
+The replacement predicate is not a new cited theorem, paper hypothesis, or
+project axiom, so it adds no row to the external-input summary.  Nor is it
+proved unconditionally in dimensions five and above.  If consumed by the
+paper-facing chain, it must remain an explicit analytic obligation until a
+source-justified all-dimensional derivation is supplied.  The current final
+assembly has not yet been refactored to consume it and still assumes
+`LatticeBallsCover d`.  This obstruction concerns only the Step-3
+`Bol`-to-`L1` passage; it does not affect the separate Step-5 excluded-overlap
+proof.
+
+The reviewed geometry source has SHA-256
+`de12967c90472149e6288e716b4a8ba74fb41f86c35b95f332f6df16f928a5f3`
+and is 120 lines and 4584 bytes.  The reviewed remainder-boundary source has
+SHA-256
+`9128fcac1dc5a4343a0c0acf97fc437b4d40a25e628ab44e8829fc168113b348`
+and is 78 lines and 3260 bytes.

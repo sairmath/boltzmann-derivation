@@ -2308,3 +2308,21 @@ uniform-time context family, or establish Theorem 1's allowed threshold
 dependencies.  The reviewed module has SHA-256
 `6fd140033baa06896f536aad273268cb18f97985811e37861302e02caf797f17`,
 110 lines, and 5556 bytes.
+
+### Equation-(1.15) cover obstruction and the Step-3 replacement boundary
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (1.15), Euclidean unit balls centered at `Z^d` | `Boltzmann.Estimates.latticeBallsCover_iff_dimension_le_four` | The cover required by the existing `Bol`-to-`L1` proof holds exactly for `d <= 4`.  Nearest-integer rounding proves the closed-ball endpoint `d = 4`; the half-integer cell center disproves the cover for every `5 <= d`.  This records a genuine obstruction in the printed all-dimensional formula and does not replace the balls by cubes, enlarge their radius, or refine the lattice. |
+| Equations (6.1)-(6.2), page-62 Step 3 | `Boltzmann.Estimates.Proposition61L1RemainderBoundAt` | The predicate is the exact phase-space `L1` bound for `(f^A)^rem`, with the same closed-unit-ball volume, Gaussian mass at `beta_ell`, and epsilon exponent as the existing conditional conversion.  It is meaningful in every dimension but is not asserted unconditionally. |
+| Existing conditional Step-3 conversion | `Boltzmann.Estimates.proposition61L1RemainderBoundAt_of_latticeBallsCover` | The old route from `LatticeBallsCover d` and `Proposition61At` implies the replacement boundary without changing any constant or domain. |
+| Equation (6.1), approximation/remainder identity | `Boltzmann.Estimates.proposition61L1RemainderBoundAt_iff_difference` | Given the exact pointwise Proposition-6.1 identity, the remainder boundary is equivalent to the same `L1` bound for `f^A - f`. |
+
+These declarations do not change the independent Step-5 excluded-overlap
+estimate.  They also do not yet replace the `LatticeBallsCover d` premise of
+`finalLayerCorrelationErrorL1_le_explicit`; an explicit consumer refactor is
+still required before the all-dimensional boundary reaches final assembly.
+The geometry module is frozen at 120 lines and 4584 bytes with SHA-256
+`de12967c90472149e6288e716b4a8ba74fb41f86c35b95f332f6df16f928a5f3`.
+The boundary module is frozen at 78 lines and 3260 bytes with SHA-256
+`9128fcac1dc5a4343a0c0acf97fc437b4d40a25e628ab44e8829fc168113b348`.
