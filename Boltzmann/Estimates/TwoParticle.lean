@@ -19,12 +19,14 @@ So the `eps^d` is not assumed: it is the volume of a `d`-dimensional Euclidean
 ball, and the constant is the explicit one Mathlib computes,
 `sqrt(pi)^d / Gamma(d/2 + 1)`.
 
-What stays a hypothesis is the bound on the spatial density.  That is what the
-standing bound (1.29) is for -- the `Bol` norm controls `f` pointwise against a
-Maxwellian weight, and integrating that in velocity bounds the spatial density
--- but (1.29) is itself a hypothesis here, so the density bound is taken
-directly rather than routed through it.  Stating it directly is the weaker and
-more primitive assumption of the two, which is the direction that is safe.
+What stays a hypothesis *here* is the bound on the spatial density.  Taking it
+directly, rather than routing it through the standing bound (1.29), keeps this
+file resting on the weaker and more primitive of the two assumptions, which is
+the safe direction.
+
+It is derived, one file further on.  `MaxwellianDensity.lean` obtains it from a
+pointwise Maxwellian bound by integrating a Gaussian in velocity, which is the
+step (1.29) exists to supply.
 
 Positive dimension is needed and is a hypothesis.  The ball-volume formula is
 stated for a nonempty index type, and in dimension zero the whole space is a

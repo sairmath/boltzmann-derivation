@@ -10054,3 +10054,46 @@ product of the two values.
 
 The earlier module's statement that the analytic half was "not discharged yet"
 is corrected: it is discharged, in this file.
+
+## The last hypothesis of the excluded-overlap estimate, derived
+
+The excluded-overlap estimate rested on one property of `f`: that its spatial
+density, obtained by integrating out the velocity, is bounded.  That is now
+derived from a Maxwellian bound.
+
+The derivation is the obvious one and it is complete.  A Maxwellian bound says
+`e^{beta |v|^2} f` is at most `A`, so `f` is at most `A` times a Gaussian in the
+velocity; Mathlib computes the mass of a Gaussian on a finite-dimensional real
+inner product space, which at dimension `d` gives `(pi / beta)^{d/2}`.  The
+spatial density bound is `A` times that.
+
+The end of the chain is now an estimate whose constant contains no unspecified
+quantity: for a density of unit mass in positive dimension satisfying a
+pointwise Maxwellian bound,
+
+```text
+mass of f^{otimes[s]} outside the non-overlap domain
+    <= s^2 * A (pi/beta)^{d/2} * sqrt(pi)^d / Gamma(d/2+1) * eps^d.
+```
+
+Every factor is explicit.  The source writes this as `C s^2 eps^d` under its
+convention that `C` depends only on `(d, t_fin, beta, A, B)`, and the shape
+agrees.
+
+One difference from the source must be stated plainly.  The hypothesis used is
+the *pointwise* Maxwellian bound, while equation (1.16) prints the
+`L^infinity` one.  The pointwise form is strictly stronger, so this result is
+weaker than the corresponding step of the source: it asks for more.  That is the
+safe direction for a lemma whose conclusion feeds a hypothesis downstream, and
+it is not hidden -- the two forms are separate definitions in the concrete
+model, with only the implication from pointwise to essential supremum proved.
+Deriving the spatial density bound from the essential supremum would give an
+almost-everywhere conclusion, and the excluded-overlap argument would then have
+to carry that; that work is not done here.
+
+Mathlib's Gaussian integrability is stated for the complex Gaussian, so the real
+one is obtained as its norm.
+
+The claim in the previous file that the spatial density bound is "taken directly
+rather than routed through" the standing bound is now qualified: it is still
+taken directly there, and derived one file further on.
