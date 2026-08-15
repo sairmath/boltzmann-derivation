@@ -11873,11 +11873,15 @@ bounds the candidate by the filtered sum of
 `n.choose m * B m`.  It does not construct `B` or provide the analytic
 estimate needed to instantiate that premise.
 
-This checkpoint is finite combinatorics only.  It does not identify a tracked
-equation-(5.79) expression, exchange sums and integrals, prove measurability
-or a local-mass bound, or connect the cardinality slices to the independent
-factorial tail.  At that checkpoint this module supplied neither the activity
-split nor the fixed-cardinality, binomially weighted consequence of the
+At that checkpoint this was finite combinatorics only.  It did not identify a
+tracked equation-(5.79) expression, exchange sums and integrals, prove
+measurability or a local-mass bound, or connect the cardinality slices to the
+independent factorial tail.  The later IntegratedCardinality checkpoint now
+defines only the weighted candidate integral and its fixed-`K` slices and
+moves these finite sums through the `lintegral`; it still does not identify
+the full (5.79) integrand or construct an integrated majorant or local-mass
+bound.  At the regrouping checkpoint this module also supplied neither the
+activity split nor the fixed-cardinality, binomially weighted consequence of the
 already frozen partition normalization.  Later checkpoints below prove those
 two scalar identities independently.  A still later checkpoint composes them
 only for the explicit fixed-`m` sector series, without constructing the
@@ -12140,3 +12144,43 @@ The reviewed source
 has SHA-256
 `8f0ab365299d591841caff3f0d9c8a4058fcb304be9bcfd61cb1091a93a2f644`,
 78 lines, and 3526 bytes.
+
+## The equation-(5.80) candidate now has exact integrated cardinality slices
+
+`equation580PaperCandidateSubsetIntegral` fixes one literal paper tail subset
+`K` and integrates its complete product of non-strict close-to-`H1` factors
+times `productDensity f0` over the full tail nonoverlap domain
+`D_n^epsilon`.  `equation580PaperCandidateIntegral` integrates the complete
+filtered equation-(5.80) candidate sum against the same tensor density and on
+the same domain.  Both remain explicitly candidate objects rather than a
+definition of the full equation-(5.79) integrand.
+
+For measurable `f0`,
+`equation580PaperCandidateIntegral_eq_cardinalitySlices` moves the two finite
+sums through the `lintegral` and identifies the result exactly with the
+filtered sum over `m` and `powersetCard m` of the fixed-`K` integrals.  The
+real cutoff, one-based tail carrier, non-strict close convention, density, and
+nonoverlap restriction are unchanged.  The representation retains `n = 0`
+and, whenever the unchanged cutoff admits it, the `m = 0`, `K = empty` slice;
+its empty product and restricted integral are not deleted or absorbed.
+
+`equation580PaperCandidateIntegral_le_cardinalityMajorant` consumes a fresh
+integrated majorant `B : Nat -> ENNReal`: every admissible fixed-`K` integral
+of cardinality `m` must be bounded explicitly by `B m`.  The conclusion pays
+exactly `n.choose m * B m` in each filtered cardinality slice.  The theorem
+does not confuse this integrated premise with the earlier pointwise product
+majorant and does not construct either one.
+
+This checkpoint does not identify the complete equation-(5.79) integrand or
+transport its retained external factor, cumulant or Penrose factor, signs, or
+retained density.  It does not split selected from complementary coordinates,
+derive a residual `D_(n-m)` sector, prove local mass or the corrected (5.81)
+factor, instantiate `B`, or identify `f_A(0)` with `f0`.  No activity or
+partition coefficient, infinite series, factorial tail, forest, cumulant,
+Proposition 5.18, or zero-time rate is assembled.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation580IntegratedCardinality.lean` has
+SHA-256
+`a5b11cce793da61e873848a7e76f6c3cd55ba76aef289a55f443242c158a96aa`,
+175 lines, and 8190 bytes.

@@ -1032,11 +1032,15 @@ sum of `(n.choose m) * B m`.  It neither constructs `B` nor strengthens the
 caller premise.  The two generic powerset-sum lemmas remain private and are
 absent from the blueprint and axiom registries.
 
-This freeze does not identify an equation-(5.79) integrand, exchange a finite
-sum with an integral, establish measurability or local mass, or connect the
-cardinality slices to the independently frozen factorial tail.  At that freeze
-this module supplied neither the Boltzmann--Grad activity split nor the fixed-
-cardinality, binomially weighted consequence of the already proved sector
+At that freeze this module did not identify an equation-(5.79) integrand,
+exchange a finite sum with an integral, establish measurability or local mass,
+or connect the cardinality slices to the independently frozen factorial tail.
+The later IntegratedCardinality freeze below now introduces only an integrated
+candidate and its fixed-`K` slices and proves the exact finite sum--`lintegral`
+interchange; it still neither identifies (5.79) nor constructs the integrated
+majorant or local-mass bound.  At the regrouping freeze this module also
+supplied neither the Boltzmann--Grad activity split nor the fixed-cardinality,
+binomially weighted consequence of the already proved sector
 normalization.  Later freezes below prove those scalar identities
 independently, but neither constructs the majorant `B` nor identifies its
 explicit sector series with these slices.  The regrouping result does not
@@ -1323,6 +1327,48 @@ is not a freeze of printed equation (5.82) as a whole.
 
 The source is frozen at 78 lines and 3526 bytes with SHA-256
 `8f0ab365299d591841caff3f0d9c8a4058fcb304be9bcfd61cb1091a93a2f644`.
+
+## Integrated equation-(5.80) candidate-cardinality freeze
+
+The following four declarations are frozen:
+
+- `Boltzmann.Estimates.equation580PaperCandidateSubsetIntegral`;
+- `Boltzmann.Estimates.equation580PaperCandidateIntegral`;
+- `Boltzmann.Estimates.equation580PaperCandidateIntegral_eq_cardinalitySlices`;
+- `Boltzmann.Estimates.equation580PaperCandidateIntegral_le_cardinalityMajorant`.
+
+Their source map is the finite candidate subset sum in equation (5.80) on
+printed page 55 and the subsequent integration boundary leading toward
+equation (5.81).  The fixed-`K` definition retains `H1`, the paper
+configuration `z`, real epsilon, the literal paper tail subset `K`, every
+non-strict close factor, the supplied one-particle tensor density, and the
+full tail nonoverlap domain `D_n^epsilon`.  The complete candidate definition
+integrates the already frozen filtered subset sum against the same density on
+that same domain.
+
+The equality theorem adds measurability of the supplied density and moves the
+two finite sums through the `lintegral`, yielding exactly the filtered outer
+cardinality range and inner `powersetCard m` sum of fixed-`K` integrals.  The
+case `n = 0` remains present, as does the `m = 0`, `K = empty` slice whenever
+the unchanged cutoff admits it; neither its empty product nor restricted
+integral is deleted or absorbed.  The majorant theorem then quantifies a fresh
+`B : Nat -> ENNReal` and requires an
+explicit later bound of each admissible fixed-`K` integral by `B m`; its
+conclusion is the exact filtered sum of `n.choose m * B m`.  It neither
+constructs `B` nor identifies it with the earlier pointwise majorant.  The
+single measurability implementation theorem remains private and absent from
+the blueprint and axiom registries.
+
+All four objects retain candidate status.  They do not define or identify the
+full equation-(5.79) integrand, transport its retained external factor,
+cumulant or Penrose factor, signs, or retained density, factor selected and
+complementary coordinates, identify a residual `D_(n-m)` sector, prove local
+mass or (5.81), instantiate `B`, or identify `f_A(0)` with the supplied
+density.  They assemble no activity, partition normalization, factorial tail,
+forest, cumulant, Proposition-5.18, or zero-time estimate.
+
+The source is frozen at 175 lines and 8190 bytes with SHA-256
+`a5b11cce793da61e873848a7e76f6c3cd55ba76aef289a55f443242c158a96aa`.
 
 ## Freeze protocol
 

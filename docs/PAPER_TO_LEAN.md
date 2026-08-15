@@ -2833,11 +2833,15 @@ The source is frozen at 281 lines and 12643 bytes with SHA-256
 | Equation (5.80), grouping its candidate subsets by `m = |K|` | `Boltzmann.Estimates.equation580PaperCandidateSubsetSum_eq_cardinalitySlices` | Repartitions the literal filtered powerset exactly as the filtered outer range `m < n + 1` and the inner carrier `powersetCard m` of the same tail-label universe.  The real cutoff and the complete non-strict interaction product are preserved verbatim. |
 | Equation (5.80), a later cardinality-dependent product estimate | `Boltzmann.Estimates.equation580PaperCandidateSubsetSum_le_cardinalityMajorant` | For an arbitrary `B : ℕ → ℝ≥0∞` and a caller-supplied bound of every admissible `K`-product by `B |K|`, proves the exact upper bound by the filtered sum of `n.choose m * B m`.  The theorem does not construct `B`. |
 
-This is an exact finite representation and a generic nonnegative majorization
-step.  It neither defines nor identifies an equation-(5.79) integrand.  It
-does not exchange the finite sum with an integral, prove measurability or a
-local-mass estimate or connect the abstract `B` to the independent factorial
-tail.  At that checkpoint it also supplied neither the Boltzmann--Grad
+At that checkpoint this was an exact finite representation and a generic
+nonnegative majorization step.  It neither defined nor identified an
+equation-(5.79) integrand, exchanged the finite sum with an integral, proved
+measurability or a local-mass estimate, nor connected the abstract `B` to the
+independent factorial tail.  The later IntegratedCardinality entry now
+integrates only the candidate sum and proves the corresponding exact finite
+sum--`lintegral` interchange; its fixed-`K` integrated majorant remains an
+explicit premise and it still does not identify (5.79) or prove local mass.
+At the regrouping checkpoint it also supplied neither the Boltzmann--Grad
 activity split nor the fixed-cardinality, binomially weighted use of the
 already proved `Z` normalization.  The later entries below prove those two
 scalar consequences independently, but neither constructs `B` nor identifies
@@ -2928,9 +2932,12 @@ coefficient identity, and the still later fixed-cardinality activity entry
 combines it with the partition cancellation for one supplied `m`.  At that
 checkpoint those explicit sector series were not summed over this definition's
 cutoff; the subsequent ActivityTail entry now performs exactly that termwise
-outer sum.  No result exchanges a sum and integral, proves measurability or
-(5.81), constructs `H1` or its cutoff, identifies `f_A(0)` with `f0`, or
-absorbs the empty-carrier remainder.  This bridge supplies no forest,
+outer sum.  At that checkpoint no result exchanged a sum and integral or
+proved measurability or (5.81).  The later IntegratedCardinality entry performs
+only the finite candidate sum--`lintegral` interchange and still does not
+connect these scalar sector series to that candidate, prove (5.81), construct
+`H1` or its cutoff, identify `f_A(0)` with `f0`, or absorb the empty-carrier
+remainder.  This bridge supplies no forest,
 cumulant, Proposition-5.18, zero-time-rate, or common-threshold assembly.
 
 The source is frozen at 132 lines and 5891 bytes with SHA-256
@@ -3020,3 +3027,25 @@ proof of printed equation (5.82) as a whole.
 
 The source is frozen at 78 lines and 3526 bytes with SHA-256
 `8f0ab365299d591841caff3f0d9c8a4058fcb304be9bcfd61cb1091a93a2f644`.
+
+### Integrated cardinality slices of the equation-(5.80) candidate
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.80), one fixed tail subset inside the subsequent tail integration | `Boltzmann.Estimates.equation580PaperCandidateSubsetIntegral` | Integrates the literal non-strict close-to-`H1` product for one paper tail subset `K`, multiplied by a supplied one-particle tensor density, over the full tail nonoverlap domain `D_n^epsilon`.  It is explicitly a candidate slice, not the full equation-(5.79) integrand. |
+| Equation (5.80), the complete filtered candidate inside that integration | `Boltzmann.Estimates.equation580PaperCandidateIntegral` | Integrates the already frozen complete candidate subset sum against the same tensor density and on the same exact nonoverlap domain. |
+| Equation (5.80), finite integration and cardinality regrouping | `Boltzmann.Estimates.equation580PaperCandidateIntegral_eq_cardinalitySlices` | For measurable density, proves exact equality with the filtered outer `m`-sum and inner `powersetCard m` sum of the fixed-`K` integrals.  Only finite sums move through the `lintegral`; the cutoff and factors are unchanged. |
+| The cardwise integrated estimate required on the route from (5.80) toward (5.81) | `Boltzmann.Estimates.equation580PaperCandidateIntegral_le_cardinalityMajorant` | Given an explicit bound `B m` for every admissible fixed-`K` integral of cardinality `m`, proves the exact binomially weighted bound by `n.choose m * B m`.  It does not construct `B` or identify it with the earlier pointwise majorant. |
+
+This checkpoint does not identify equation (5.79), transport its external
+retained factor, cumulant or Penrose factor, signs, or retained density, split
+selected and complementary coordinates, produce a residual `D_(n-m)` sector,
+prove local mass or (5.81), instantiate `B`, or identify `f_A(0)` with the
+supplied density.  It makes no activity, partition-function, factorial-tail,
+forest, cumulant, Proposition-5.18, or zero-time conclusion.  It retains
+`n = 0` and, whenever admitted by the unchanged cutoff, the `m = 0`,
+`K = empty` slice; the empty product and restricted integral are neither
+deleted nor absorbed.
+
+The source is frozen at 175 lines and 8190 bytes with SHA-256
+`a5b11cce793da61e873848a7e76f6c3cd55ba76aef289a55f443242c158a96aa`.
