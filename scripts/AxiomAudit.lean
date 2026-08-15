@@ -4695,3 +4695,10 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.lintegral_closePairConstraint_eq
 #print axioms Boltzmann.Estimates.closePairBound_of_spatialDensity
 #print axioms Boltzmann.Estimates.lintegral_productDensity_compl_nonoverlapSet_le_of_spatialDensity
+#print axioms Boltzmann.Estimates.gaussianMass
+#print axioms Boltzmann.Estimates.integrable_gaussian
+#print axioms Boltzmann.Estimates.gaussianMass_eq
+#print axioms Boltzmann.Estimates.gaussianMass_ne_top
+#print axioms Boltzmann.Estimates.le_gaussian_of_maxwellian
+#print axioms Boltzmann.Estimates.spatialDensityBound_of_maxwellian
+#print axioms Boltzmann.Estimates.lintegral_productDensity_compl_nonoverlapSet_le_of_maxwellian
