@@ -1366,9 +1366,11 @@ factor selected and complementary coordinates, or identify a residual
 sector.  The later fixed-`K` freeze below now supplies the conditional upper
 factorization and canonical `D_(n - K.card)` residual sector for each supplied
 subset.  It still does not prove local mass or the printed third line of
-(5.81), instantiate `B`, or identify `f_A(0)` with the supplied density.  It
-assembles no activity, partition normalization, factorial tail, forest,
-cumulant, Proposition-5.18, or zero-time estimate.
+(5.81).  At that later checkpoint it still did not instantiate `B`; the
+integrated fixed-`K` freeze below now supplies the cardwise composition.  It
+still does not identify `f_A(0)` with the supplied density and assembles no
+activity, partition normalization, factorial tail, forest, cumulant,
+Proposition-5.18, or zero-time estimate.
 
 The source is frozen at 175 lines and 8190 bytes with SHA-256
 `a5b11cce793da61e873848a7e76f6c3cd55ba76aef289a55f443242c158a96aa`.
@@ -1405,16 +1407,57 @@ absorbed.
 The declaration remains a candidate-level conditional estimate.  It does not
 identify equation (5.79), transport its retained external factor, cumulant or
 Penrose factor, signs, or retained density, construct the integrated majorant
-`B`, prove the local-mass or printed third-line bound in (5.81), construct a
-cardwise wrapper, or identify `f_A(0)` with `f0`.  It does not assemble the
-activity, partition normalization, factorial tail, forest, cumulant,
-Proposition 5.18, or zero-time rate.  The closed `<=` convention is frozen, not
-repaired; the paper's contact-branch and phase-`z` versus spatial-position
-ambiguities remain explicit.  Seven implementation declarations are private
-and absent from the blueprint and axiom registries.
+`B` or a cardwise wrapper within this module.  The integrated fixed-`K` freeze
+below now supplies that composition.  Neither freeze proves the local-mass or
+printed third-line bound in (5.81) or identifies `f_A(0)` with `f0`.  They do
+not assemble the activity, partition normalization, factorial tail, forest,
+cumulant, Proposition 5.18, or zero-time rate.  The closed `<=` convention is
+frozen, not repaired; the paper's contact-branch and phase-`z` versus
+spatial-position ambiguities remain explicit.  Seven implementation
+declarations are private and absent from the blueprint and axiom registries.
 
 The source is frozen at 358 lines and 15999 bytes with SHA-256
 `67a92041dd56e5bb745b16e2868693e02ae1d678a2b86f2ced3216a5fc1723e2`.
+
+## Integrated fixed-`K` equation-(5.81) candidate-majorant freeze
+
+The following declaration is frozen:
+
+- `Boltzmann.Estimates.equation580PaperCandidateIntegral_le_closeUnionCardinalityMajorant`.
+
+Its direct source map is the first-to-second displayed line of equation (5.81)
+on printed page 56, applied to the integrated candidate coming from equation
+(5.80) on printed page 55.  It fixes arbitrary `d`, `s`, `n`, retained paper
+subset `H1`, paper configuration `z`, real `epsilon`, supplied one-particle
+density `f0`, and `Measurable f0`.  The conclusion bounds the complete
+integrated candidate by the filtered sum over `m` of
+
+- the exact coefficient `n.choose m`;
+- the closed-neighbor-union density mass raised to natural power `m`; and
+- the exact product-density integral over `D_(n - m)^epsilon`.
+
+The original `range (n + 1)` and real cutoff
+`3 * initialLinkUpsilon d * |H1| <= m` are frozen without normalization.  The
+case `n = 0` remains.  The `m = 0` term and its underlying `K = empty` slice
+remain only when the unchanged cutoff admits them; no universal inclusion is
+asserted.  The case `H1 = empty` is not removed.  The statement inherits the
+fixed-subset upper relaxation: selected-selected and selected-complement
+nonoverlap constraints are discarded, while complement nonoverlap is retained
+and canonically represented by `D_(n - m)^epsilon`.
+
+This declaration removes the abstract integrated `B m` premise but remains a
+candidate-level theorem.  It does not identify the full equation-(5.79)
+integrand or transport its external retained factor, cumulant or Penrose
+factor, signs, or retained density.  It neither estimates the close-union mass
+or residual sector nor proves or invokes the printed third line of (5.81).  It
+does not construct `H1`, its cutoff, `A0`, `B0`, or a `LatticeBallsCover`,
+identify `f_A(0)` with `f0`, or assemble activity, partition normalization,
+the factorial tail, a forest, a cumulant, Proposition 5.18, or a zero-time
+rate.  Its closed `<=` contact convention and phase-`z` versus spatial-position
+ambiguity remain explicit.  No private declaration is introduced.
+
+The source is frozen at 75 lines and 3550 bytes with SHA-256
+`1ce79ca0e7c5a9ebbbc04a83644fb336e987a286113e83b1e132de96af1a5da6`.
 
 ## Freeze protocol
 

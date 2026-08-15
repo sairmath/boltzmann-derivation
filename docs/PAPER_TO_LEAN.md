@@ -3043,12 +3043,14 @@ retained density, split selected and complementary coordinates, or produce a
 residual sector.  The later fixed-`K` entry below now proves the selected and
 complementary coordinate upper factorization with residual
 `D_(n - K.card)` for one supplied subset.  It still does not prove local mass
-or the printed third line of (5.81), instantiate `B`, or identify `f_A(0)`
-with the supplied density.  It makes no activity, partition-function,
-factorial-tail, forest, cumulant, Proposition-5.18, or zero-time conclusion.
-It retains `n = 0` and, whenever admitted by the unchanged cutoff, the
-`m = 0`, `K = empty` slice; the empty product and restricted integral are
-neither deleted nor absorbed.
+or the printed third line of (5.81).  At that later checkpoint `B` was still
+not instantiated; the integrated fixed-`K` entry below now supplies the
+cardwise majorant explicitly.  It still does not identify `f_A(0)` with the
+supplied density and makes no activity, partition-function, factorial-tail,
+forest, cumulant, Proposition-5.18, or zero-time conclusion.  It retains
+`n = 0` and, whenever admitted by the unchanged cutoff, the `m = 0`,
+`K = empty` slice; the empty product and restricted integral are neither
+deleted nor absorbed.
 
 The source is frozen at 175 lines and 8190 bytes with SHA-256
 `a5b11cce793da61e873848a7e76f6c3cd55ba76aef289a55f443242c158a96aa`.
@@ -3072,10 +3074,38 @@ The statement retains the closed `<=` neighbor convention and does not settle
 the paper's equality-boundary or phase-`z` versus position ambiguity.  It is
 not an identification with equation (5.79), does not transport the retained
 external factor, cumulant or Penrose factor, signs, or retained density, and
-does not prove the local-mass or printed third-line estimate in (5.81).  It
-does not construct `B`, `A0`, `B0`, a `LatticeBallsCover`, a cardwise wrapper,
-or an `f_A(0) = f0` bridge, and performs no activity, partition-function,
-factorial-tail, forest, cumulant, Proposition-5.18, or zero-time assembly.
+does not prove the local-mass or printed third-line estimate in (5.81).  This
+module alone did not construct `B` or a cardwise wrapper; the integrated
+fixed-`K` entry below now supplies that composition.  Neither result constructs
+`A0`, `B0`, a `LatticeBallsCover`, or an `f_A(0) = f0` bridge, and neither
+performs activity, partition-function, factorial-tail, forest, cumulant,
+Proposition-5.18, or zero-time assembly.
 
 The source is frozen at 358 lines and 15999 bytes with SHA-256
 `67a92041dd56e5bb745b16e2868693e02ae1d678a2b86f2ced3216a5fc1723e2`.
+
+### Integrated fixed-`K` cardwise majorant for equation (5.81)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.81), first-to-second displayed line on printed page 56, applied to the integrated candidate arising from equation (5.80) on printed page 55 | `Boltzmann.Estimates.equation580PaperCandidateIntegral_le_closeUnionCardinalityMajorant` | For measurable supplied density, replaces the abstract cardwise majorant by the exact sum of `n.choose m` times the closed-neighbor-union mass to power `m` and the residual product-density integral on `D_(n - m)^epsilon`, with the original real cutoff unchanged. |
+
+The declaration is uniform in arbitrary `d`, `s`, `n`, real epsilon, `H1`,
+and the paper configuration.  It retains `n = 0`; the `m = 0` term and its
+underlying `K = empty` slice remain exactly when the unchanged cutoff admits
+them, and `H1 = empty` is not excluded.  Selected-selected and
+selected-complement nonoverlap constraints are dropped in the upper bound,
+whereas complement nonoverlap becomes the exact residual `D_(n - m)` sector.
+
+This is a candidate-level bridge, not an identification of the complete
+equation-(5.79) integrand.  It does not transport the external retained
+factor, cumulant or Penrose factor, signs, or retained density; estimate the
+close-union mass or residual integral; or prove or use the printed third line
+of (5.81).  It does not construct `H1`, its cutoff, `A0`, `B0`, or a
+`LatticeBallsCover`, identify `f_A(0)` with the supplied density, or assemble
+activity, `Z`, the factorial tail, a forest, a cumulant, Proposition 5.18, or
+the zero-time rate.  The closed `<=` convention and phase-`z` versus
+spatial-position ambiguity are unchanged.
+
+The source is frozen at 75 lines and 3550 bytes with SHA-256
+`1ce79ca0e7c5a9ebbbc04a83644fb336e987a286113e83b1e132de96af1a5da6`.

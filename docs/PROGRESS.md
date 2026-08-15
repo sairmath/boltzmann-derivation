@@ -12177,10 +12177,12 @@ or Penrose factor, signs, or retained density.  It also did not split selected
 from complementary coordinates or derive a residual sector.  The later
 fixed-`K` checkpoint below now proves the corresponding upper factorization
 and canonical `D_(n - K.card)` residual sector for each supplied subset `K`.
-It still does not prove local mass or the corrected third line of (5.81),
-instantiate the integrated majorant `B`, or identify `f_A(0)` with `f0`.  No
-activity or partition coefficient, infinite series, factorial tail, forest,
-cumulant, Proposition 5.18, or zero-time rate is assembled.
+At that later checkpoint the integrated majorant `B` still was not
+instantiated.  The integrated fixed-`K` checkpoint below now performs exactly
+that cardwise summation.  It still does not prove local mass or the corrected
+third line of (5.81), or identify `f_A(0)` with `f0`.  No activity or partition
+coefficient, infinite series, factorial tail, forest, cumulant, Proposition
+5.18, or zero-time rate is assembled.
 
 The reviewed source
 `Boltzmann/Estimates/Proposition518Equation580IntegratedCardinality.lean` has
@@ -12219,10 +12221,12 @@ or phase-`z` versus spatial-position ambiguity.
 
 This checkpoint remains a conditional candidate bound.  It does not identify
 the full equation-(5.79) integrand or carry its retained external factor,
-cumulant or Penrose factor, signs, or retained density.  It does not construct
-the integrated majorant `B`, a local-mass estimate, the printed third line of
-(5.81), the `A0` or `B0` bounds, a `LatticeBallsCover`, a cardwise wrapper, or
-an `f_A(0) = f0` bridge.  It performs no activity split, partition-function
+cumulant or Penrose factor, signs, or retained density.  This module by itself
+does not instantiate the integrated majorant `B` or construct a cardwise
+wrapper; the later integrated fixed-`K` checkpoint below now does so by direct
+composition.  Neither checkpoint proves a local-mass estimate, the printed
+third line of (5.81), the `A0` or `B0` bounds, a `LatticeBallsCover`, or an
+`f_A(0) = f0` bridge.  They perform no activity split, partition-function
 cancellation, factorial-tail assembly, forest or cumulant estimate,
 Proposition 5.18 proof, or zero-time rate.
 
@@ -12230,3 +12234,44 @@ The reviewed source
 `Boltzmann/Estimates/Proposition518Equation580FixedKIntegral.lean` has SHA-256
 `67a92041dd56e5bb745b16e2868693e02ae1d678a2b86f2ced3216a5fc1723e2`,
 358 lines, and 15999 bytes.
+
+## The integrated candidate now has the complete cardwise residual-sector majorant
+
+`equation580PaperCandidateIntegral_le_closeUnionCardinalityMajorant`
+combines the exact integrated cardinality regrouping with the fixed-`K`
+coordinate factorization.  It formalizes, at candidate level, the transition
+between the first two displayed lines of equation (5.81) on printed page 56,
+starting from the integrated equation-(5.80) candidate on printed page 55.
+
+For arbitrary `d`, `s`, `n`, retained subset `H1`, paper configuration `z`,
+real `epsilon`, and measurable one-particle density `f0`, the conclusion keeps
+the exact outer range `0 <= m <= n`, the unchanged real cutoff
+`3 * initialLinkUpsilon d * |H1| <= m`, and the coefficient `n.choose m`.
+Its `m`-summand is precisely the closed-neighbor-union mass to power `m`
+times the product-density integral on the residual nonoverlap sector
+`D_(n - m)^epsilon`.  Thus the abstract integrated majorant `B m` is no
+longer a premise at this boundary.
+
+The theorem retains `n = 0`.  The `m = 0` term, and hence its underlying
+`K = empty` slice, is retained whenever the unchanged cutoff admits it; it is
+not asserted to occur for every `H1`.  The case `H1 = empty` is not excluded.
+The bound inherits the fixed-`K` relaxation: selected-selected and
+selected-complement nonoverlap constraints are discarded, while complement
+nonoverlap is retained and reindexed as `D_(n - m)^epsilon`.  The closed
+`<=` contact convention and the phase-`z` versus spatial-position ambiguity
+remain unchanged.
+
+This is not an identification with the full equation-(5.79) integrand and
+does not transport its external retained factor, cumulant or Penrose factor,
+signs, or retained density.  It neither bounds the close-union mass or
+residual sector nor proves or uses the printed third line of (5.81).  It does
+not construct `H1` or its cutoff, use `A0`, `B0`, or `LatticeBallsCover`, or
+identify `f_A(0)` with `f0`.  It performs no activity split,
+partition-function cancellation, factorial-tail connection, forest or
+cumulant estimate, Proposition 5.18 proof, or zero-time-rate assembly.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation580IntegratedFixedK.lean` has
+SHA-256
+`1ce79ca0e7c5a9ebbbc04a83644fb336e987a286113e83b1e132de96af1a5da6`,
+75 lines, and 3550 bytes.
