@@ -3394,3 +3394,43 @@ The reviewed common source has SHA-256
 and is 152 lines and 7398 bytes.  The reviewed canonical source has SHA-256
 `f1a1d82bd53740600d2815a4cee45bd51c09f6e5feed0a4094ea094f489f491e`
 and is 150 lines and 6456 bytes.
+
+## The derived upper-width Main endpoints add no hidden inputs
+
+The two selected-time declarations with suffix
+`boundedWidth_of_remainderL1` and
+`boundedWidth_paperRates_of_remainderL1` introduce no project axiom or
+accepted analytic theorem.  Their upper width is a derived interface built
+from the exact page-34 equation-(3.19) recurrence; it is not a `tauMax`
+quantifier asserted by Definition 1.6.  The paper instead chooses `L` and
+defines `tau = t_fin / L` in equation (1.30).  The page-62 five-term assembly,
+the Proposition-6.1 remainder boundary, and the equation-(1.34) canonical rate
+are retained without changing their domains or normalizations.
+
+For the generic theorem, all fixed scalar data, four rates, and seven gaps
+precede `epsilon_0`.  The context, its actual-width comparison, and every
+analytic or representation premise follow that threshold.  The canonical
+theorem removes only the rates and gaps by using
+`7 * paperThetaZero d / 10`.  Both explicitly require `1 <= s`, even though
+the underlying scalar allocation also supports the auxiliary case `s = 0`.
+
+`Proposition61L1RemainderBoundAt ctx ctx.layerCount` remains an explicit
+premise and is not proved here.  In particular, there is no bounded-width
+cover wrapper and no unconditional high-dimensional Step-3 conclusion.  The
+old fixed-width APIs retain their exact signatures.  Step 5 remains separate,
+and `ENNReal.ofReal maxwellianA` neither proves `0 <= A` nor constructs the
+actual Maxwellian estimate.
+
+The new declarations assume rather than choose `L`, `tauMax`,
+`tauMax < 1`, and the later actual-width comparison.  They construct no
+context, `MainEstimates`, flow match, measurability, finiteness, mass,
+Maxwellian estimate, or remainder proof.  They also prove no
+`tau = t_fin / L`, zero-time case, arbitrary-time context family, uniform-time
+threshold, or Theorem-1 dependency statement.  Consequently the trust
+boundary and PLAN theorem statements are unchanged.
+
+The frozen source hashes are
+`65fb4f2342921d8df92d5d90d3987da84a5936656b2147caec6133b4b2d7b323`
+for the 311-line, 16666-byte generic module and
+`a885e6532283ac82b1c5d80273c0978fd565727c2377404a682a26b3f9164899`
+for the 274-line, 14571-byte canonical module.
