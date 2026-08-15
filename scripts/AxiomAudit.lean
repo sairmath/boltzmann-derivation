@@ -26,6 +26,8 @@ import Boltzmann.Main.FinalLayerRateBridge
 import Boltzmann.Main.FinalLayerRateThresholdBridge
 import Boltzmann.Main.PositiveTimeContextFamily
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
+import Boltzmann.Molecule.InitialLinkFactorBounds
+import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
 import Boltzmann.Combinatorics.FiniteMultigraphIso
 import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
 import Boltzmann.HardSphere.InteractionIndicators
@@ -4868,3 +4870,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1
 #print axioms Boltzmann.Molecule.Proposition325Parameters.finalTime_eq_of_tau_eq_div
 #print axioms Boltzmann.Estimates.MainEstimateContext.selectedTime_eq_of_tau_eq_div
+#print axioms Boltzmann.Statistical.partitionSectorTerm_eq_lintegral_nonoverlapSet
+#print axioms Boltzmann.Statistical.partitionSectorTerm_eq_activity_mul_lintegral_nonoverlapSet
+#print axioms Boltzmann.Statistical.inv_mul_tsum_partitionSectorTerm_eq_one
+#print axioms Boltzmann.Molecule.initialLinkFarFactor_le_of_printed_relation

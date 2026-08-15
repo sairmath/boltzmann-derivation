@@ -2573,3 +2573,29 @@ The zero-time source is frozen at 74 lines and 3396 bytes with SHA-256
 `041d5f27a8c0328544ef7b6dfa227b1ccc9724a20f4f1d47a7e31af6e6ca80dc`.
 The closed-time source is frozen at 88 lines and 4169 bytes with SHA-256
 `b689455db99747b23ed4f4b9127a9df003f882c73d7ff8f48e30cf9bccf1cf5b`.
+
+### Proposition 5.18: source-stable representation bridges
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.3, equation (1.8) | `Boltzmann.Statistical.partitionSectorTerm_eq_lintegral_nonoverlapSet` | Identifies the ambient nonoverlap-indicator sector term with the integral over the exact hard-sphere nonoverlap set. |
+| Equation (1.8) | `Boltzmann.Statistical.partitionSectorTerm_eq_activity_mul_lintegral_nonoverlapSet` | For positive epsilon, pulls the finite Boltzmann--Grad activity factor outside the same domain integral. |
+| Equation (5.82), after the change of variables `N = n - m` | `Boltzmann.Statistical.inv_mul_tsum_partitionSectorTerm_eq_one` | Proves exact cancellation of the inverse partition function against the complete sector sum. |
+| Equation (5.72), referring to equation (3.9) | `Boltzmann.Molecule.initialLinkFarFactor_le_of_printed_relation` | Under `0 <= epsilon <= 1`, proves the far factor is a lower bound for every value admitted by the printed two-branch relation, without resolving contact equality. |
+
+This checkpoint proves only the displayed representation, normalization, and
+scalar inequality.  It does not supply the forest or cumulant expansion of
+Proposition 5.18 and does not prove the zero-time estimate.  The exact source
+route remains obstructed by seven locked-text issues: overlap of the `<=`
+and `>=` contact branches; `x`/`z` position notation; external-coordinate
+dependence in (5.79); the wrong-direction exponent inequality and implicit
+Definition-1.6/`A0`/smallness input after (5.81); the empty-`H1` failure of
+the (5.82) tail sum; the singleton/no-isolated-forest conflict; and the
+ordered/unordered/diagonal carrier ambiguity.  Their full formulations are
+frozen in `STATEMENT_FREEZE.md`; no convention or repair is inferred here.
+
+The statistical source is frozen at 79 lines and 3318 bytes with SHA-256
+`9873bc745c7ee95b3548575cdcfbc4e5352c2af5c187ba652fcf222427696934`.
+The molecular source is frozen at 34 lines and 1363 bytes with SHA-256
+`43dd17e7a2cb3762681e9f8e6b6b07fb2c014f268daf9454d7b7b2a503aabaaa`.
+The explicit zero-time boundary and T-1 both remain open.
