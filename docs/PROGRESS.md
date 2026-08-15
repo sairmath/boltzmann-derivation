@@ -10876,3 +10876,29 @@ quantified afterward.  This now constructs the terminal comparison consumed
 by `FinalLayerPaperRateAllocation.of_scalarBounds`; it still does not choose an
 allocation rate above `theta_0/2`, construct the Step-2 hierarchy, merge the
 separate thresholds, or extend the selected-time result uniformly in time.
+
+## The Step-2 fixed-context logarithmic boundary is explicit
+
+`stepTwoPointwiseThresholdAtRate_of_log` exponentiates one supplied logarithmic
+comparison for each `k in Finset.Icc 1 ell`.  Its `log ell` term allocates one
+`ell`th of the target power to each summand, while its future-layer sum retains
+the carrier `Finset.Icc (k + 1) ell` and the exponent
+`-2(d-1) Lambda_j^2 A_j`.  The theorem lands in the existing exact pointwise
+Step-2 threshold.  `stepTwoClosureAtRate_of_log` then closes the complete
+positive-layer budget through the previously proved finite-sum bridge.
+
+This source mapping deliberately follows equation (3.19) on locked-PDF page
+34.  That equation contains the factor `2`, whereas the shorthand iteration
+on printed and locked-PDF page 62 starts at layer zero and prints the exponent
+without that factor.  The formal budget instead starts at layer one by
+Proposition 3.25(3)'s `Err(0) = 0` convention and does not assert that the two
+displays are verbatim equal.
+
+Both new declarations are conditional at one already fixed
+`(ctx, ell, rho)`.  They construct neither a positive `epsilon_0` nor the
+qualitative `tau`--`epsilon` hierarchy of Definition 1.6 and equation (1.33),
+do not vary `tau` with epsilon, and add no uniform-time or context-family
+conclusion.  The reviewed source file
+`Boltzmann/Estimates/PageSixtyTwoStepTwoLogRate.lean` has SHA-256
+`2adeb5863efd24cfd7af639355a274366d542717bd27efe6f6d8e40930bf65fb` and
+110 lines.

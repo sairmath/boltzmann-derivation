@@ -3043,10 +3043,16 @@ reviewed quantitative smallness package supplies them.
 
 The exact Step-2 gate is now named `StepTwoClosureAtRate`.  Its pointwise and
 uniform-majorant constructors merely reorganize explicitly supplied scalar
-inequalities; neither one asserts the missing parameter hierarchy.  Similarly,
-the named finite `finalLayerExplicitBudget` does not itself carry a rate.  These
-declarations make the missing inputs machine-checkable without treating them
-as project axioms.
+inequalities.  The additional constructors
+`stepTwoPointwiseThresholdAtRate_of_log` and
+`stepTwoClosureAtRate_of_log` exponentiate a supplied logarithmic comparison
+at one fixed context; they retain the factor `2` from equation (3.19) on
+locked-PDF page 34 rather than the factor-free shorthand on printed page 62.
+None of these declarations asserts the missing parameter hierarchy or
+constructs an `epsilon_0`.  Similarly, the named finite
+`finalLayerExplicitBudget` does not itself carry a rate.  These declarations
+make the missing inputs machine-checkable without treating them as project
+axioms.
 
 The remaining rate inputs are now also separated term by term.  Bounds for the
 exact Step-2--5 budgets at the selected `s`, together with the final

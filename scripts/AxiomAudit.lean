@@ -9,6 +9,7 @@ import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepFourLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepFourRate
 import Boltzmann.Estimates.PageSixtyTwoStepThreeLogRate
+import Boltzmann.Estimates.PageSixtyTwoStepTwoLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
 import Boltzmann.Main.FinalLayerBridge
@@ -4788,6 +4789,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.stepTwoClosureAtRate_of_pointwiseThreshold
 #print axioms Boltzmann.Estimates.layerErrorNorm_le_epsilonPower_of_stepTwoClosure
 #print axioms Boltzmann.Estimates.stepTwoLayerBudget_le_epsilonPower_of_uniform
+#print axioms Boltzmann.Estimates.stepTwoPointwiseThresholdAtRate_of_log
+#print axioms Boltzmann.Estimates.stepTwoClosureAtRate_of_log
 #print axioms Boltzmann.Estimates.FinalLayerExplicitBudgetClosureAtRate
 #print axioms Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure
 #print axioms Boltzmann.Estimates.finalOneParticleGap
