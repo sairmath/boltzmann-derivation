@@ -3079,12 +3079,13 @@ rate theorems propagate supplied Step-3 and Step-5 comparisons at `A_L` to any
 `s <= A_L`.  Step 1 is the exception: its source exponent is unconditionally
 stronger than `theta_0/2` for `0 < epsilon < 1`.
 
-Even an inhabited allocation would prove only a fixed-context, selected-time
-statement.  Theorem 1 quantifies one threshold before the particular external
-input, initial datum, solution, particle number, and time.  No current
-constructor produces a compatible family of estimate contexts and allocations
-with that dependency order, so the uniform theorem cannot be inferred from the
-new conditional capstone.
+Even the common allocation threshold proves only a selected-time statement
+for each later supplied compatible context.  Theorem 1 quantifies one
+threshold before the particular external input, initial datum, solution,
+particle number, and time.  No current constructor produces a compatible
+family of estimate contexts over all those times with the allowed dependency
+order, so the uniform theorem cannot be inferred from the conditional
+capstone.
 
 The allocation itself can now be assembled from scalar gates by
 `FinalLayerPaperRateAllocation.of_scalarBounds`.  The constructor transports a
@@ -3152,3 +3153,42 @@ The theorem does not construct contexts or any analytic premise, choose `L`,
 `tau`, or the rates, prove `tau = t_fin / L`, derive `tau < 1`, cover `t = 0`,
 or provide an all-time context family.  It therefore adds no external
 assumption and no trust-ledger row.
+
+The Main-level bridge
+`exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales`
+now places the common `epsilon_0` before the compatible context and before
+every analytic and representation premise.  Those later premises remain
+fully visible: `MainEstimates`, the initial law and original-flow realization,
+their exact match, particle range, measurability and finiteness, mass one,
+`LatticeBallsCover`, and the final Maxwellian estimate.  The conclusion uses
+the evolution generated from that supplied flow and initial density at the
+selected `t_fin` only.
+
+This bridge assumes rather than constructs every item in that list.  Its
+Maxwellian premise keeps the exact `ENNReal.ofReal maxwellianA` normalization;
+a paper-facing caller still owes `0 <= A` and the proof that `A` is the actual
+bound.  In particular, the existing `LatticeBallsCover` obstruction is not
+removed or absorbed into the threshold.  The theorem does not select the
+scales, constants, or rates, prove `tau = t_fin / L`, handle `t = 0`, or
+produce a uniform-time context family with Theorem 1's allowed dependencies.
+It is a proved conditional bridge, not an external assumption, and creates no
+trust-ledger row.
+
+The scalar specialization
+`exists_pos_finalLayerPaperRateAllocation_fixedScales_paperRates` now removes
+the need to supply arbitrary allocation rates.  It chooses the same rate
+`7 * paperThetaZero d / 10` in all four slots.  A private exact bridge proves
+that this is `(paperThetaZero d / 2 + layerTheta L d L) / 2`, the page-62
+intermediate `(theta + theta_L) / 2` after equation (1.34).  The other private
+helpers prove the four lower and three source gaps; none becomes a new
+assumption or public API declaration.
+
+This closes rate selection only for the fixed-scale scalar allocation.  It
+does not select `L`, `tau`, `beta`, `Cstar 14`, or `maxwellianA`, and the
+existing Main-level threshold theorem remains generic in four rates and seven
+gap proofs.  The auxiliary scalar result still permits `s = 0`, whereas a
+paper-facing use requires `1 <= s`.  Its exact `ENNReal.ofReal maxwellianA`
+representation still leaves `0 <= A` and the actual Maxwellian bound to the
+caller.  Context construction, analytic premises, `tau = t_fin / L`, `t = 0`,
+uniform-time packaging, and Theorem 1's allowed dependencies remain open; no
+trust-ledger row is added.

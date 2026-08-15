@@ -30,6 +30,7 @@ import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
 import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
 import Boltzmann.Estimates.PageSixtyTwoFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoFinalRateConstructors
+import Boltzmann.Estimates.PageSixtyTwoPaperRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepFourLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepFourRate
@@ -561,6 +562,7 @@ import Boltzmann.Kinetic.StandingBound
 import Boltzmann.Main.ConcreteModel
 import Boltzmann.Main.FinalLayerBridge
 import Boltzmann.Main.FinalLayerRateBridge
+import Boltzmann.Main.FinalLayerRateThresholdBridge
 import Boltzmann.Main.StatementCandidate
 import Boltzmann.Molecule.AllODeletionNormalForm
 import Boltzmann.Molecule.AssociatedIntegral

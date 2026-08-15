@@ -1,0 +1,122 @@
+import Boltzmann.Estimates.PageSixtyTwoCommonRateThreshold
+import Boltzmann.Main.FinalLayerRateBridge
+
+/-!
+# A fixed-scale common threshold for the concrete selected-final-time error
+
+This module first chooses the common scalar threshold from fixed scales and
+fixed allocation rates.  Every compatible `MainEstimateContext` is quantified
+after that threshold, and every analytic and representation premise is
+quantified after the context.  The resulting rate allocation is consumed by
+the existing exact selected-final-time concrete Main bridge.
+
+No sign condition on `maxwellianA` is manufactured here: the scalar Step-5
+budget uses `ENNReal.ofReal maxwellianA`, while the exact Maxwellian estimate
+remains a later premise.  A paper-facing caller must still supply `0 <= A` and
+prove that this `A` is the actual bound required by Theorem 1.
+
+This module does not construct a `MainEstimateContext`, `MainEstimates`, an
+original-flow match, measurability, finiteness, mass, lattice-cover, or
+Maxwellian premises.  It does not select the paper parameters or allocation
+rates, prove `tau = t_fin / L`, cover `t = 0`, construct a context family
+uniform over time, or establish Theorem 1 with its allowed threshold
+dependencies.  Its conclusion concerns only the generated evolution at the
+selected final time of each supplied compatible context.
+-/
+
+namespace Boltzmann.Main
+
+open MeasureTheory Boltzmann.Kinetic Boltzmann.Molecule
+open scoped ENNReal NNReal
+
+noncomputable section
+
+/-- Fixed scalar scales and rate gaps give one threshold for the exact
+selected-final-time concrete correlation error.  The threshold precedes every
+compatible context and all later analytic and representation premises. -/
+theorem exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales
+    (d L : ℕ) (tau : PositiveLayerWidth)
+    (beta maxwellianA Cstar14 : ℝ)
+    (stepFourRate stepTwoRate stepThreeRate stepFiveRate : ℝ)
+    (hd : 2 ≤ d) (hL : 1 ≤ L)
+    (htau_one : (((tau.1 : NNReal) : ℝ)) < 1)
+    (hbeta : 0 < beta) (hCstar14 : 0 < Cstar14)
+    (hstepFourPaper : paperThetaZero d / 2 < stepFourRate)
+    (hstepTwoPaper : paperThetaZero d / 2 < stepTwoRate)
+    (hstepThreePaper : paperThetaZero d / 2 < stepThreeRate)
+    (hstepFivePaper : paperThetaZero d / 2 < stepFiveRate)
+    (hstepFourSource : stepFourRate <
+      Boltzmann.Estimates.mainEstimateBaseExponent d)
+    (hstepThreeSource : stepThreeRate < 9 / 10 * paperThetaZero d)
+    (hstepFiveSource : stepFiveRate < (d : ℝ)) :
+    ∃ ε₀ : ℝ, 0 < ε₀ ∧
+      ∀ ctx : Boltzmann.Estimates.MainEstimateContext d,
+        ctx.layerCount = L →
+        ctx.parameters.tau = tau →
+        ctx.beta = beta →
+        ctx.Cstar 14 = Cstar14 →
+        ctx.parameters.epsilon ≤ ε₀ →
+        ∀ (gradientBound : ℝ → ℝ → NonnegativePhaseDensity d → Prop),
+          Boltzmann.Estimates.MainEstimates ctx →
+          ∀ (initial : Proposition325InitialLaw d ctx.parameters)
+            (originalFlow : Proposition325OriginalFlowRealization d),
+            ctx.data.MatchesOriginalFlow initial originalFlow →
+            ∀ s : ℕ, 1 ≤ s →
+              (s : ℝ) ≤ |Real.log ctx.parameters.epsilon| →
+              (∀ ell : ℕ,
+                AEMeasurable
+                  (fun z : PaperConfiguration d s ↦
+                    ENNReal.ofReal
+                      |ctx.data.errorOne s
+                        (ctx.parameters.layerTime ell) z|) volume) →
+              AEMeasurable
+                (ctx.data.truncatedCorrelation s ctx.parameters.finalTime)
+                volume →
+              Measurable
+                (ctx.data.fA
+                  (ctx.parameters.layerTime ctx.layerCount)) →
+              (∀ H : PaperLabelSubset s, H.1.Nonempty →
+                Measurable
+                  (ctx.data.cumulant H.1
+                    (ctx.parameters.layerTime ctx.layerCount))) →
+              Boltzmann.Estimates.LatticeBallsCover d →
+              Measurable (ctx.solution (ctx.time ctx.layerCount)) →
+              (∀ z : Boltzmann.PhasePoint d,
+                ctx.solution (ctx.time ctx.layerCount) z ≠ ⊤) →
+              (∫⁻ z : Boltzmann.PhasePoint d,
+                ctx.solution (ctx.time ctx.layerCount) z ∂volume) = 1 →
+              essSup (fun z : Boltzmann.PhasePoint d ↦
+                maxwellianWeight (2 * ctx.beta) z *
+                  ctx.solution (ctx.time ctx.layerCount) z) volume ≤
+                ENNReal.ofReal maxwellianA →
+              (concreteMainStatementModel gradientBound).correlationError
+                  (Boltzmann.Statistical.originalGrandCanonicalEvolution
+                    originalFlow.regularity
+                    originalFlow.dimension_at_least_two
+                    ctx.parameters.epsilon_positive
+                    initial.oneParticleDensity)
+                  ctx.parameters.epsilon s (ctx.time ctx.layerCount)
+                  (fun z ↦ initial.oneParticleDensity z) ctx.solution ≤
+                Real.rpow ctx.parameters.epsilon (paperTheta d) := by
+  obtain ⟨ε₀, hε₀, hallocation⟩ :=
+    Boltzmann.Estimates.exists_pos_finalLayerPaperRateAllocation_fixedScales
+      d L tau beta maxwellianA Cstar14 stepFourRate stepTwoRate
+      stepThreeRate stepFiveRate hd hL htau_one hbeta hCstar14
+      hstepFourPaper hstepTwoPaper hstepThreePaper hstepFivePaper
+      hstepFourSource hstepThreeSource hstepFiveSource
+  refine ⟨ε₀, hε₀, ?_⟩
+  intro ctx hctxL hctxTau hctxBeta hctxCstar hctxEpsilon
+    gradientBound estimates initial originalFlow hflow s hs1 hslog
+    hmeasErrorOne hmeasTruncated hmeasFA hmeasCumulant hcov
+    hmeasSolution hfiniteSolution hmassSolution hmaxwellian
+  obtain ⟨allocation⟩ :=
+    hallocation ctx hctxL hctxTau hctxBeta hctxCstar hctxEpsilon s hslog
+  exact
+    concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_of_rateAllocation
+      gradientBound estimates hflow hs1 hslog hmeasErrorOne
+      hmeasTruncated hmeasFA hmeasCumulant hcov hmeasSolution
+      hfiniteSolution hmassSolution hmaxwellian allocation
+
+end
+
+end Boltzmann.Main

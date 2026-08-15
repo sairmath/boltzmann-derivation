@@ -73,13 +73,14 @@ merges its threshold with the Step-3--5 and finite-sum thresholds; these
 remaining nonclaims still prevent a freeze of T-1.
 
 The selected-final-time chain now reaches the exact exponent `paperTheta d`
-under `FinalLayerPaperRateAllocation`.  That structure keeps the Step-2,
-Step-3, Step-4, Step-5, and final sum absorption inequalities explicit; it is
-not a construction of the paper's smallness threshold.  The resulting Main
-theorem fixes the generated external evolution and `t_fin`.  Consequently it
-does not discharge the candidate's quantifier order, which requires one
-threshold uniform in the later external input, initial datum, solution,
-particle number, and every time in `[0,T]`; T-1 remains unfrozen.
+under `FinalLayerPaperRateAllocation`.  The fixed-scale common-threshold
+constructor now supplies that allocation below one `epsilon_0`, and
+`Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales`
+places this threshold before every compatible context and all later analytic
+and representation premises.  Its Main conclusion fixes the generated
+evolution and selected `t_fin`.  It still does not discharge the candidate's
+uniform-time quantifier order or prove that the fixed scales and rates have
+only Theorem 1's allowed dependencies; T-1 remains unfrozen.
 
 The finite sum-of-powers field of the allocation now has a genuine positive
 threshold whenever the four supplied rates are strictly above `theta_0/2`.
@@ -88,9 +89,11 @@ their explicit fixed-scale and rate-gap premises, and
 `Boltzmann.Estimates.exists_pos_finalLayerPaperRateAllocation_fixedScales` now
 forms their common minimum and constructs the scalar allocation.  Every
 scale, constant, amplitude, and rate remains fixed before that threshold; the
-compatible context and particle number follow it.  No theorem chooses those
-inputs or constructs the compatible family over all requested times, and the
-zero-time case remains open.  Therefore no paper-facing statement is frozen.
+compatible context and particle number follow it.  A later scalar
+specialization now chooses all four rates from the page-62 intermediate
+exponent, but no theorem chooses the scales or constructs the compatible
+family over all requested times.  The zero-time case remains open.  Therefore
+no paper-facing statement is frozen.
 
 The exact terminal Step-5 gate now also follows below a threshold fixed before
 the varying context, for every target rate strictly below the dimensional
@@ -126,6 +129,37 @@ actual Maxwellian bound.  The theorem constructs neither contexts nor their
 analytic premises, does not choose `L`, `tau`, or the rates, does not prove
 `tau = t_fin / L` or `tau < 1`, and does not cover `t = 0` or all times.  This
 reviewed selected-final-time scalar closure therefore leaves T-1 unfrozen.
+
+`Boltzmann.Estimates.exists_pos_finalLayerPaperRateAllocation_fixedScales_paperRates`
+now chooses every allocation rate to be `7 * paperThetaZero d / 10` and
+removes all four rate arguments and seven rate-gap premises from the scalar
+signature.  Its private representation bridge identifies this value exactly
+with `(paperThetaZero d / 2 + layerTheta L d L) / 2`, which is the page-62
+`(theta + theta_L) / 2` after equation (1.34).  The gap calculations remain
+private and add no statement-freeze surface.
+
+This specialization still allows `s = 0`, retains
+`ENNReal.ofReal maxwellianA`, and constructs neither fixed scales nor contexts.
+A paper consumer still owes `1 <= s`, `0 <= A`, and the actual Maxwellian
+bound.  It does not handle `tau = t_fin / L`, `t = 0`, analytic premises, or
+uniform time.  The current Main threshold bridge is still generic in the four
+rates and seven gap proofs, so this scalar paper-rate result alone does not
+freeze T-1.
+
+The Main-level threshold bridge restores the paper range `1 <= s` and carries
+the exact `ENNReal.ofReal maxwellianA` quantity into a later explicit
+Maxwellian premise.  A paper-facing caller must still supply `0 <= A` and the
+actual bound.  `MainEstimates`, original-flow matching, measurability,
+finiteness, mass one, `LatticeBallsCover`, and the Maxwellian estimate all
+follow the chosen threshold in the theorem signature, so they cannot affect
+`epsilon_0`; none is constructed or discharged.
+
+The conclusion is for the generated grand-canonical evolution at the selected
+final time.  The theorem neither chooses `L`, `tau`, constants, or allocation
+rates, nor proves `tau = t_fin / L`, handles `t = 0`, constructs contexts for
+all times, or establishes the allowed threshold dependencies of T-1.  This
+stronger quantifier bridge therefore remains a reviewed, unfrozen conditional
+consequence rather than a freeze of Theorem 1.
 
 ## Freeze protocol
 
