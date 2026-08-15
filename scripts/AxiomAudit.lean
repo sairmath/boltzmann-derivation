@@ -9,6 +9,7 @@ import Boltzmann.Estimates.PageSixtyTwoFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoFinalRateConstructors
 import Boltzmann.Estimates.PageSixtyTwoPaperRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoRemainderL1Boundary
+import Boltzmann.Estimates.PageSixtyTwoRemainderL1Consumers
 import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepFourLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepFourRate
@@ -4840,3 +4841,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.Proposition61L1RemainderBoundAt
 #print axioms Boltzmann.Estimates.proposition61L1RemainderBoundAt_of_latticeBallsCover
 #print axioms Boltzmann.Estimates.proposition61L1RemainderBoundAt_iff_difference
+#print axioms Boltzmann.Estimates.lintegral_abs_fA_le_of_remainderL1
+#print axioms Boltzmann.Estimates.tensorPowerGap_le_of_remainderL1
+#print axioms Boltzmann.Estimates.paperConfigurationTensorPowerGap_le_of_remainderL1
+#print axioms Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_explicit_of_remainderL1
+#print axioms Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1

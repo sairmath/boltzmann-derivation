@@ -186,16 +186,30 @@ balls printed in equation (1.15).
 boundary for the Step-3 remainder `L1` estimate.  Its old cover-dependent
 derivation and its equation-(6.1) equivalence with the `f^A - f` difference
 are proved without changing the domain, normalization, constant, or exponent.
-The boundary is not an unconditional theorem and has not yet been threaded
-through `finalLayerCorrelationErrorL1_le_explicit`; the current final assembly
-and Main endpoints therefore still retain `LatticeBallsCover d`.  Step 5 is
-independent of this issue and is not altered.
+The boundary is not an unconditional theorem.  It is now threaded through
+three exact direct consumers and through
+`finalLayerCorrelationErrorL1_le_explicit_of_remainderL1` and
+`finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1` as a visible
+analytic premise.  All other premises, domains, constants, exponents, and
+conclusions of those final-assembly variants are unchanged.
+
+The old `finalLayerCorrelationErrorL1_le_explicit` and
+`finalLayerCorrelationErrorL1_le_explicitBudget` signatures remain
+byte-for-byte identical and are thin wrappers through the cover-to-boundary
+bridge.  Downstream FinalRateClosure and Main endpoints still call those old
+interfaces and therefore retain `LatticeBallsCover d`.  Step 5 is independent
+of this issue and is not altered.  No unconditional result for `5 <= d` is
+frozen.
 
 Accordingly T-1 remains unfrozen.  The reviewed geometry source is 120 lines
 and 4584 bytes with SHA-256
 `de12967c90472149e6288e716b4a8ba74fb41f86c35b95f332f6df16f928a5f3`;
 the reviewed boundary source is 78 lines and 3260 bytes with SHA-256
 `9128fcac1dc5a4343a0c0acf97fc437b4d40a25e628ab44e8829fc168113b348`.
+The reviewed consumer source is 169 lines and 7514 bytes with SHA-256
+`1e2dfe6c69b7cb16b52e8fd41571f8fd8244bf1727e3ac262dd6e5b36d62c8d6`;
+the reviewed final-assembly source is 690 lines and 32171 bytes with SHA-256
+`591023748521056e17f3be05a663b147993749a52282740baf49d265ce8e4f5d`.
 
 ## Freeze protocol
 

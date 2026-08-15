@@ -11100,11 +11100,25 @@ old route still proves this boundary from `LatticeBallsCover d` and
 to the corresponding `L1` bound for `f^A - f`.
 
 This all-dimensional predicate is a replacement boundary, not a proof that it
-holds in every dimension.  It has not yet been threaded through
-`finalLayerCorrelationErrorL1_le_explicit`, so the current final assembly and
-Main bridges still expose `LatticeBallsCover d`.  The issue is confined to the
-Step-3 conversion from the printed `Bol` norm to `L1`; the separately proved
-Step-5 excluded-overlap estimate is unchanged.
+holds in every dimension.  Three direct Step-3 consumers now accept it in
+place of `LatticeBallsCover d`, with their previous domains, constants,
+epsilon exponents, and conclusions unchanged.  The new final-assembly cores
+`finalLayerCorrelationErrorL1_le_explicit_of_remainderL1` and
+`finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1` likewise take
+the exact final-layer boundary as an explicit analytic premise.
+
+The original `finalLayerCorrelationErrorL1_le_explicit` and
+`finalLayerCorrelationErrorL1_le_explicitBudget` declaration signatures are
+byte-for-byte identical to the preceding checkpoint.  They are now thin
+wrappers that recover the boundary from their old cover premise and
+Proposition 6.1.  This preserves downstream compatibility without asserting
+that the boundary holds unconditionally for `5 <= d`.
+
+The downstream FinalRateClosure and Main modules have not yet acquired
+boundary-taking variants and still call the old `LatticeBallsCover d`
+interfaces.  The obstruction is therefore isolated rather than discharged.
+It concerns only the Step-3 conversion from the printed `Bol` norm to `L1`;
+the separately proved Step-5 excluded-overlap estimate is unchanged.
 
 The reviewed geometry source
 `Boltzmann/Estimates/LatticeBallsCoverDimension.lean` has SHA-256
@@ -11112,4 +11126,10 @@ The reviewed geometry source
 120 lines, and 4584 bytes.  The reviewed replacement-boundary source
 `Boltzmann/Estimates/PageSixtyTwoRemainderL1Boundary.lean` has SHA-256
 `9128fcac1dc5a4343a0c0acf97fc437b4d40a25e628ab44e8829fc168113b348`,
-78 lines, and 3260 bytes.
+78 lines, and 3260 bytes.  The reviewed direct-consumer source
+`Boltzmann/Estimates/PageSixtyTwoRemainderL1Consumers.lean` has SHA-256
+`1e2dfe6c69b7cb16b52e8fd41571f8fd8244bf1727e3ac262dd6e5b36d62c8d6`,
+169 lines, and 7514 bytes.  The refactored
+`Boltzmann/Estimates/PageSixtyTwoFinalAssembly.lean` has SHA-256
+`591023748521056e17f3be05a663b147993749a52282740baf49d265ce8e4f5d`,
+690 lines, and 32171 bytes.

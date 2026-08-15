@@ -2317,12 +2317,27 @@ dependencies.  The reviewed module has SHA-256
 | Equations (6.1)-(6.2), page-62 Step 3 | `Boltzmann.Estimates.Proposition61L1RemainderBoundAt` | The predicate is the exact phase-space `L1` bound for `(f^A)^rem`, with the same closed-unit-ball volume, Gaussian mass at `beta_ell`, and epsilon exponent as the existing conditional conversion.  It is meaningful in every dimension but is not asserted unconditionally. |
 | Existing conditional Step-3 conversion | `Boltzmann.Estimates.proposition61L1RemainderBoundAt_of_latticeBallsCover` | The old route from `LatticeBallsCover d` and `Proposition61At` implies the replacement boundary without changing any constant or domain. |
 | Equation (6.1), approximation/remainder identity | `Boltzmann.Estimates.proposition61L1RemainderBoundAt_iff_difference` | Given the exact pointwise Proposition-6.1 identity, the remainder boundary is equivalent to the same `L1` bound for `f^A - f`. |
+| Equations (6.1)-(6.2), direct page-62 Step-3 consumers | `Boltzmann.Estimates.lintegral_abs_fA_le_of_remainderL1`, `Boltzmann.Estimates.tensorPowerGap_le_of_remainderL1`, `Boltzmann.Estimates.paperConfigurationTensorPowerGap_le_of_remainderL1` | Each theorem has the previous consumer's domain, constants, epsilon exponent, and conclusion; only the cover premise is replaced by the exact remainder boundary. |
+| Printed page 62, five-step explicit final assembly | `Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_explicit_of_remainderL1` | The complete explicit conclusion and every other analytic premise are unchanged; the terminal Step-3 input is the explicit `Proposition61L1RemainderBoundAt ctx ctx.layerCount`. |
+| Printed page 62, named five-term budget | `Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1` | This is the definitionally equal named-budget form of the same conditional assembly and retains the exact equation-(1.18) left-hand side. |
 
-These declarations do not change the independent Step-5 excluded-overlap
-estimate.  They also do not yet replace the `LatticeBallsCover d` premise of
-`finalLayerCorrelationErrorL1_le_explicit`; an explicit consumer refactor is
-still required before the all-dimensional boundary reaches final assembly.
+The boundary remains an explicit analytic premise; none of these declarations
+proves it unconditionally for `5 <= d`.  The old
+`finalLayerCorrelationErrorL1_le_explicit` and
+`finalLayerCorrelationErrorL1_le_explicitBudget` signatures are byte-for-byte
+identical to the preceding checkpoint and are thin wrappers through the
+cover-to-boundary bridge.  Thus existing callers are unchanged.  In
+particular, the downstream FinalRateClosure and Main modules still use those
+old cover-taking APIs until separate boundary-taking variants are added.
+The independent Step-5 excluded-overlap estimate is unchanged, and no
+all-dimensional final theorem is claimed.
+
 The geometry module is frozen at 120 lines and 4584 bytes with SHA-256
 `de12967c90472149e6288e716b4a8ba74fb41f86c35b95f332f6df16f928a5f3`.
 The boundary module is frozen at 78 lines and 3260 bytes with SHA-256
 `9128fcac1dc5a4343a0c0acf97fc437b4d40a25e628ab44e8829fc168113b348`.
+The consumer module is frozen at 169 lines and 7514 bytes with SHA-256
+`1e2dfe6c69b7cb16b52e8fd41571f8fd8244bf1727e3ac262dd6e5b36d62c8d6`.
+The refactored final-assembly module is frozen at 690 lines and 32171 bytes
+with SHA-256
+`591023748521056e17f3be05a663b147993749a52282740baf49d265ce8e4f5d`.
