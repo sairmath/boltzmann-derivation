@@ -9748,3 +9748,32 @@ integrated.  Both are foreseeable rather than uncertain, but neither is written,
 and no statement relating mass at time `t` to mass at time `0` exists.
 
 Proposition 5.12 remains open.
+
+## The back-transport change of variables, and the form the Duhamel term needs
+
+The third of the four ingredients.  The Duhamel integrand reads the collision
+operator at the back-transported point rather than at the point being
+integrated, so before the collision half can be applied to it the two have to be
+brought to the same point.  That is a change of variables along free transport,
+which preserves phase-space measure, and it is now proved -- together with the
+corollary that actually gets used: the collision operator read at a transported
+point still integrates to zero.
+
+The one thing worth recording is about the finiteness certificates, because it
+was foreseen and the fix was to state the hypothesis differently rather than to
+fight the elaborator.  The collision operator takes a certificate as an
+argument, so the two sides of a change of variables mention certificates at
+different points, and a pointwise hypothesis leaves the rewrite with two
+certificates it cannot match.  Taking the certificates in universally quantified
+form makes both sides mention the same term applied at the respective points,
+and the change of variables goes through unchanged.  Anticipating that saved the
+cycle: the statement was written in the right form the first time.
+
+What remains is the interchange between the phase integral and the Duhamel time
+integral.  That one is genuinely different from the three done so far, since the
+time integral is an interval integral and the Fubini available is for measure
+products; it will need the interval integral turned into a set integral first,
+and its own integrability hypothesis.  No statement relating mass at time `t` to
+mass at time `0` exists yet.
+
+Proposition 5.12 remains open.

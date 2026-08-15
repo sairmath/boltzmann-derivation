@@ -1,5 +1,6 @@
 import Boltzmann.Kinetic.CollisionOperator
 import Boltzmann.HardSphere.CollisionMeasure
+import Boltzmann.Kinetic.Mass
 
 /-!
 # The collision-map change of variables on the velocity pair
@@ -323,6 +324,53 @@ theorem integral_collisionOperator_phase_eq_zero {f : NonnegativePhaseDensity d}
     fun x ↦ integral_collisionOperator_eq_zero hf x (hfin x)
       (hgainInt x) (hlossInt x)
   simp [inner]
+
+set_option maxHeartbeats 1000000 in
+/-- The collision operator read at a transported point integrates to the same
+value as read at the point itself.
+
+Free transport preserves phase-space measure, so this is its change of
+variables.  The finiteness certificates are taken in universally quantified
+form so that both sides mention the same certificate at the same point;
+supplying them pointwise would leave the two sides with certificates the
+rewrite cannot match. -/
+theorem integral_collisionOperator_backTransport {g : NonnegativePhaseDensity d}
+    (hfin : ∀ (x : Boltzmann.Position d) (v : Boltzmann.Velocity d),
+      CollisionIntegralsFinite g x v)
+    (r : ℝ) :
+    (∫ z : Boltzmann.PhasePoint d,
+        collisionOperator g (freeTransport r z).1 (freeTransport r z).2
+          (hfin (freeTransport r z).1 (freeTransport r z).2) ∂volume) =
+      ∫ z : Boltzmann.PhasePoint d,
+        collisionOperator g z.1 z.2 (hfin z.1 z.2) ∂volume :=
+  MeasurePreserving.integral_comp (measurePreserving_freeTransport r)
+    (freeTransportMeasurableEquiv r).measurableEmbedding
+    (fun z ↦ collisionOperator g z.1 z.2 (hfin z.1 z.2))
+
+set_option maxHeartbeats 1000000 in
+/-- The collision operator, read at a transported point, still integrates to
+zero over phase space.
+
+This is the form the Duhamel term needs: its integrand reads the collision
+operator at the back-transported point rather than at the point of
+integration. -/
+theorem integral_collisionOperator_backTransport_eq_zero {g : NonnegativePhaseDensity d} (hg : Measurable g)
+    (hfin : ∀ (x : Boltzmann.Position d) (v : Boltzmann.Velocity d),
+      CollisionIntegralsFinite g x v)
+    (hgainInt : ∀ x : Boltzmann.Position d,
+      Integrable (fun v : Boltzmann.Velocity d ↦
+        (collisionGain g x v).toReal) volume)
+    (hlossInt : ∀ x : Boltzmann.Position d,
+      Integrable (fun v : Boltzmann.Velocity d ↦
+        (collisionLoss g x v).toReal) volume)
+    (hprod : Integrable (fun z : Boltzmann.PhasePoint d ↦
+      collisionOperator g z.1 z.2 (hfin z.1 z.2)) (volume.prod volume))
+    (r : ℝ) :
+    (∫ z : Boltzmann.PhasePoint d,
+        collisionOperator g (freeTransport r z).1 (freeTransport r z).2
+          (hfin (freeTransport r z).1 (freeTransport r z).2) ∂volume) = 0 :=
+  (integral_collisionOperator_backTransport hfin r).trans
+    (integral_collisionOperator_phase_eq_zero hg hfin hgainInt hlossInt hprod)
 
 end
 
