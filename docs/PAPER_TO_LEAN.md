@@ -2092,3 +2092,27 @@ negligibility sentence, not formulas printed verbatim.  The separate gap
 `theta_0 / 2 < targetRate` needed by the final allocation, the remaining
 Step-2 and Step-4 scalar gates, a common threshold, and uniform-time packaging
 remain outside this result.
+
+### Step-4 terminal binomial absorption
+
+`Boltzmann.Estimates.exists_pos_logCap_twoGapBinomial_le_epsilonPower`
+formalizes the scalar limit remaining after the Step-4 powerset sum has been
+reduced to its binomial majorant.  With two finite constants, two positive gap
+exponents, and a target exponent below the source exponent, one threshold
+controls the binomial power for all later epsilon and natural caps below
+`|log epsilon|`.
+
+`Boltzmann.Estimates.finalLayerStepFourTerminalBinomial_le_of_logCapScalar`
+is the exact representation bridge to the terminal formula.  Its first gap is
+the equation-(6.2) terminal one-particle quantity with
+`beta_L = 9 beta / 20` and `theta_L = 9 theta_0 / 10`; its second is the
+equation-(6.3) cardinality gain `epsilon^(Cstar 14)⁻¹`.  This is a derived
+quantitative closure of the binomial majorant, not a formula printed verbatim
+on page 62.
+
+`Boltzmann.Estimates.exists_pos_finalLayerStepFourTerminalBinomial_le_epsilonPower`
+fixes `d`, positive `beta`, positive `Cstar 14`, and the target rate before the
+threshold, then varies only compatible contexts and their epsilon.  The
+separate condition that the chosen target exceed `theta_0 / 2`, the Step-2
+gate, the common minimum threshold, and the all-time context family remain
+explicitly open.

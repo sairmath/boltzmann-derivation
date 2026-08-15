@@ -30,6 +30,7 @@ import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
 import Boltzmann.Estimates.PageSixtyTwoFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoFinalRateConstructors
 import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
+import Boltzmann.Estimates.PageSixtyTwoStepFourLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepFourRate
 import Boltzmann.Estimates.PageSixtyTwoStepThreeLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate

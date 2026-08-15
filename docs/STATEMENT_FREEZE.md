@@ -87,6 +87,14 @@ thresholds.  Step 4's terminal comparison, Step 2's quantitative hierarchy,
 the common paper-uniform threshold, and uniform-time packaging remain open;
 therefore T-1 remains unfrozen.
 
+The terminal Step-4 binomial comparison now likewise follows below a threshold
+chosen after fixed `d`, positive `beta`, positive `Cstar 14`, and a target rate
+strictly below the source exponent.  The representation bridge preserves both
+terminal gap terms and the exact natural terminal-cap power.  It neither
+chooses a target rate above `theta_0 / 2` nor supplies the Step-2 hierarchy.
+The common threshold, arbitrary-time context family, and concrete uniform
+paper conclusion remain open, so T-1 is still unfrozen.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

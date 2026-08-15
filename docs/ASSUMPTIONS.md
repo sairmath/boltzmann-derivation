@@ -3099,3 +3099,13 @@ threshold, and uses the exact terminal exponent
 `paperThetaZero d / 2` and that terminal exponent, nor does it identify its
 threshold with the still-separate Step-2, Step-4, final-sum, or context-family
 thresholds.
+
+The Step-4 terminal gate now also has a correctly ordered threshold theorem.
+In addition to the dimension and positive Maxwellian weight, it fixes the
+positive scalar `Cstar 14` before choosing the threshold; this is necessary
+because its inverse is the cardinality-gain exponent and cannot be allowed to
+approach zero as epsilon varies.  The only absorption condition is that the
+allocated Step-4 rate be strictly below `mainEstimateBaseExponent d`.  The
+separate lower gap above `paperThetaZero d / 2`, the Step-2 quantitative
+hierarchy, and the common threshold for the final allocation are not inferred
+from this result.
