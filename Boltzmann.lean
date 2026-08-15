@@ -18,6 +18,7 @@ import Boltzmann.Combinatorics.RootedTruncatedPenroseOutputComponents
 import Boltzmann.Combinatorics.RootedTruncatedPenroseRegime
 import Boltzmann.Combinatorics.RootedTruncatedPenroseReverse
 import Boltzmann.Estimates.ExcludedOverlap
+import Boltzmann.Estimates.LayerErrorIteration
 import Boltzmann.Estimates.Main
 import Boltzmann.Estimates.MaxwellianDensity
 import Boltzmann.Estimates.PairFactorization

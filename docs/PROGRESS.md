@@ -10138,3 +10138,51 @@ Of its three ingredients, two are now proved.  The excluded-overlap error is
 complete with an explicit constant, and the tensor-product comparison is
 complete.  What remains is the iteration of the layer error (3.19), which is
 untouched.  The assembly itself is still not attempted.
+
+## Iterating the layer error
+
+Page 62 discards the error term of the cumulant expansion by applying equation
+(3.19) repeatedly and combining with the bound on the first error.  That
+iteration is now proved.
+
+The content is a discrete Gronwall inequality.  Proposition 3.25(3) gives
+`Err = Err^1 + Err^2` with `Err(0) = 0`, equation (3.19) bounds `Err^2` at a
+layer by a factor times `Err` at the previous layer, and (6.4) bounds `Err^1`.
+Together these say `E(0) = 0` and `E(ell) <= a(ell) + c(ell) E(ell-1)`, whose
+solution is the sum over earlier layers of `a(k)` times the amplification
+accumulated since.
+
+That is proved first for arbitrary extended-nonnegative sequences, then
+instantiated at the context's own error norms.  Proving it abstractly is not a
+way of avoiding the specific quantities; it is that they play no role.  The
+argument uses only the recursion, and separating the two makes the closed form
+checkable without reference to what the factors are.
+
+The first-error bound (6.4) is deliberately *not* substituted.  The iterated
+statement keeps the first errors symbolic, so that it is independent of that
+estimate; substituting is a separate step.
+
+Two hypotheses are visible rather than derived.  Measurability of the error
+terms is one: the Proposition 3.25 data carries no measurability for them, so
+the triangle inequality for the `L^1` norm cannot be proved without assuming it.
+The particle-count range is the other, since (3.19) and (6.4) hold on `s <= A_ell`
+and the iteration needs all layers at once.
+
+### A discrepancy in the source
+
+Equation (3.19) on page 22 carries the exponent `-2(d-1) Lambda_ell^2 A_ell`,
+while the display on page 62 that iterates it prints
+`-(d-1) Lambda^2 A`, without the factor `2`.  The two do not agree.
+
+The abstract form does not have to choose, and the instantiation uses the factor
+from (3.19), which is the estimate actually being iterated.  Nothing in this
+development asserts the page-62 display.  This is recorded rather than resolved:
+deciding which is intended would require re-deriving (3.19), which is Section 5's
+work, and is not something a formalization should settle by preference.
+
+### Where the page-62 assembly stands
+
+All three ingredients now exist: the excluded-overlap error with an explicit
+constant, the tensor-product comparison, and this iteration.  The assembly
+itself, `theorem_one_of_main_estimates`, is still not attempted, and the four
+main-estimate inputs still have no consumer.

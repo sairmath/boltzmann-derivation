@@ -4706,3 +4706,12 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.abs_mul_sub_mul_le
 #print axioms Boltzmann.Estimates.lintegral_prod_sub_step
 #print axioms Boltzmann.Estimates.lintegral_prod_sub_le
+#print axioms Boltzmann.Estimates.le_sum_prod_of_layer_recursion
+#print axioms Boltzmann.Estimates.layerErrorNorm
+#print axioms Boltzmann.Estimates.layerErrorOneNorm
+#print axioms Boltzmann.Estimates.layerErrorNorm_le_add
+#print axioms Boltzmann.Estimates.layerFactor
+#print axioms Boltzmann.Estimates.layerFactor_eq
+#print axioms Boltzmann.Estimates.layerTime_zero
+#print axioms Boltzmann.Estimates.layerErrorNorm_recursion
+#print axioms Boltzmann.Estimates.layerErrorNorm_le_sum
