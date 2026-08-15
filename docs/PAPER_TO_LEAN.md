@@ -2066,3 +2066,29 @@ then chooses one threshold after fixed `d`, positive `beta`, `A`, and a target
 rate below `d`, but before the context and its epsilon.  This is a derived
 quantitative justification of the Step-5 negligibility mechanism, not a
 formula printed verbatim on page 62 and not yet the global paper threshold.
+
+### Step-3 logarithmic-cap absorption
+
+`Boltzmann.Estimates.exists_pos_terminalTensorLogCap_le_epsilonPower` is the
+generic scalar estimate behind page-62 Step 3.  For finite `K`, positive
+`alpha`, and `rho < alpha`, it controls the exact tensor-gap expression
+`n * (1 + K epsilon^alpha)^(n-1) * K epsilon^alpha` uniformly over natural
+`n <= |log epsilon|` below a threshold chosen before epsilon and `n` vary.
+
+`Boltzmann.Estimates.finalStepThreeBudget_terminal_le_of_logCapScalar`
+connects this scalar expression to `finalStepThreeBudget` using the exact
+terminal identities `beta_L = 9 beta / 20` and
+`theta_L = 9 theta_0 / 10`.  Its constant remains the product of the volume of
+the closed unit position ball and the corresponding Gaussian mass.
+This is a derived terminal closure from the raw equation-(6.2) `theta_L`
+one-particle bound; it is not the page-62 displayed intermediate shorthand
+with exponent `(theta + theta_L) / 2`.
+
+`Boltzmann.Estimates.exists_pos_finalStepThreeBudget_terminal_le_epsilonPower`
+then fixes `d`, positive `beta`, and a target rate below
+`9 theta_0 / 10` before choosing one threshold for all compatible later
+contexts.  These are derived quantitative lemmas supporting the page-62
+negligibility sentence, not formulas printed verbatim.  The separate gap
+`theta_0 / 2 < targetRate` needed by the final allocation, the remaining
+Step-2 and Step-4 scalar gates, a common threshold, and uniform-time packaging
+remain outside this result.

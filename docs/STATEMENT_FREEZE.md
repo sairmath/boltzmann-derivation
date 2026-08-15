@@ -78,6 +78,15 @@ Maxwellian and dimensional constants.  Step 3, Step 4's terminal comparison,
 Step 2's `tau`--`epsilon` hierarchy, their common threshold, and uniform-time
 packaging remain open, so T-1 is still unfrozen.
 
+The exact terminal Step-3 gate now follows below a threshold with the same
+dependency order, for every target rate strictly below the terminal exponent
+`9 * theta_0 / 10`.  Its representation bridge preserves the closed-unit-ball
+volume, terminal Gaussian mass, logarithmic particle cap, and natural tensor
+power.  The result does not select a target rate above `theta_0 / 2` or combine
+thresholds.  Step 4's terminal comparison, Step 2's quantitative hierarchy,
+the common paper-uniform threshold, and uniform-time packaging remain open;
+therefore T-1 remains unfrozen.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

@@ -10830,3 +10830,26 @@ Finally, `exists_pos_finalStepFiveBudget_terminal_le_epsilonPower` fixes
 threshold satisfies the exact terminal Step-5 bound.  The theorem neither
 chooses a target rate above `theta_0/2` nor merges its threshold with those for
 Steps 2--4 or the final five-power sum.
+
+## The Step-3 logarithmic tensor factor now has a uniform threshold
+
+`exists_pos_terminalTensorLogCap_le_epsilonPower` proves the scalar mechanism
+needed for page-62 Step 3.  If the one-particle constant is finite, the source
+exponent is positive, and the target exponent is strictly smaller, one
+threshold controls
+`n * (1 + K epsilon^alpha)^(n-1) * K epsilon^alpha`
+for every later epsilon and every natural `n <= |log epsilon|`.  The proof first
+uses `n K epsilon^alpha <= 1` to bound the middle power by `exp 1`, then absorbs
+the remaining logarithmic factor at the target rate.
+
+`finalStepThreeBudget_terminal_le_of_logCapScalar` is the exact representation
+bridge.  It retains the closed-unit-ball volume, the terminal Gaussian mass
+at `9 beta / 20`, and the terminal exponent `9 theta_0 / 10` before identifying
+the scalar expression with the named Step-3 budget.
+
+Finally, `exists_pos_finalStepThreeBudget_terminal_le_epsilonPower` fixes the
+dimension, positive `beta`, and a target rate below `9 theta_0 / 10` before
+choosing the threshold; compatible contexts and their epsilon are quantified
+afterward.  This closes the Step-3 terminal absorption mechanism but does not
+choose a rate above `theta_0/2`, construct the Step-2 or Step-4 gates, merge the
+separate thresholds, or produce the all-time context family of Theorem 1.

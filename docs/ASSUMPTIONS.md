@@ -3088,3 +3088,14 @@ it.  The only rate condition is `targetRate < d`; the separate requirement
 `paperThetaZero d / 2 < targetRate` remains visible when constructing the final
 allocation.  No sign condition on the amplitude is added at this scalar layer,
 because the exact source expression already uses `ENNReal.ofReal A`.
+
+The Step-3 gate now has the same dependency discipline.  A generic theorem
+fixes a finite ENNReal constant and rates satisfying
+`0 < alpha` and `targetRate < alpha` before choosing a threshold uniform over
+epsilon and every natural particle cap below `|log epsilon|`.  The paper-facing
+specialization fixes `d`, positive `beta`, and `targetRate` before the
+threshold, and uses the exact terminal exponent
+`alpha = 9 * paperThetaZero d / 10`.  It does not choose a target rate between
+`paperThetaZero d / 2` and that terminal exponent, nor does it identify its
+threshold with the still-separate Step-2, Step-4, final-sum, or context-family
+thresholds.
