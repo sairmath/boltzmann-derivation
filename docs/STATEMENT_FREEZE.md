@@ -1797,6 +1797,35 @@ The Main source has one public declaration and no private declaration and is
 frozen at 80 lines and 3853 bytes with SHA-256
 `bf2360e37e35ddea4772c9949cb3a62cc16c0a7700388fd369c80fa22fac6465`.
 
+## Equation-(3.16) initial-density representation freeze
+
+The following declarations are frozen:
+
+- `Boltzmann.Molecule.initialOneParticleDensity_eq_ofReal_fA_zero`;
+- `Boltzmann.Molecule.initialOneParticleDensity_toReal_eq_fA_zero`.
+
+Their source map is Proposition 3.25, equation (3.16) on printed page 34,
+whose first identity is `f^A(0)=f0`.  The first theorem composes the exact
+real-valued initial identity encoded by `Proposition325Equation316` with the
+dependency record's existing `ENNReal.ofReal` representation.  The second
+applies `ENNReal.toReal` and uses exactly the stored real nonnegativity.
+
+Both statements retain implicit `d`, compatible types for the parameter and
+dependency records, class enumerations, integral realizations, the explicit
+equation-(3.16) premise, and a visible phase point.  They add no dimension,
+epsilon, normalization, compatibility, finiteness, or smallness premise.
+
+The freeze does not construct any of those records or the equation-(3.16)
+proof, bundle `f^A(0)` as a probability density, establish measurability or
+mass, identify a complete initial sector density, or connect the equality to
+the ambient equation-(5.79) candidate.  No initial cumulant/forest expansion,
+Proposition 5.18, zero-time correlation bound, or Theorem 1 conclusion is
+frozen here.
+
+The source has two public declarations and no private declaration and is
+frozen at 69 lines and 2902 bytes with SHA-256
+`11f62b082b883aa1185c5a9fa2f2a803c41ef952308980754e94121a34ce2490`.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

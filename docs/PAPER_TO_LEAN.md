@@ -3330,3 +3330,21 @@ The Estimates source is frozen at 308 lines and 15382 bytes with SHA-256
 `a5da25f13501e1c87d6bd5827c36f3bd2cae04c6180ce141b4ec1b2bd04d5a74`.
 The Main source is frozen at 80 lines and 3853 bytes with SHA-256
 `bf2360e37e35ddea4772c9949cb3a62cc16c0a7700388fd369c80fa22fac6465`.
+
+### Initial-density representation in equation (3.16)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Proposition 3.25, equation (3.16), printed page 34, `f^A(0)=f0` | `Boltzmann.Molecule.initialOneParticleDensity_eq_ofReal_fA_zero` | Combines the first conjunct of `Proposition325Equation316` with the dependency record's exact `ENNReal.ofReal` representation and identifies the grand-canonical initial one-particle density pointwise with `ofReal (f^A(0))`. |
+| The same initial identity in the finite-real carrier | `Boltzmann.Molecule.initialOneParticleDensity_toReal_eq_fA_zero` | Applies `ENNReal.toReal` using the stored nonnegativity and returns exactly `data.fA 0 z`, without a new finiteness or normalization premise. |
+
+The declarations are conditional on the complete existing parameter,
+dependency, class-enumeration, integral-realization, and equation-(3.16)
+objects.  They do not construct those inputs, bundle `f^A(0)` as a new
+probability density, establish its measurability or mass, identify initial
+sector laws, or connect an actual layer-zero cumulant to the ambient
+equation-(5.79) series.  The latter connection, the forest expansion,
+Proposition 5.18, and the zero-time correlation bound remain downstream.
+
+The source is frozen at 69 lines and 2902 bytes with SHA-256
+`11f62b082b883aa1185c5a9fa2f2a803c41ef952308980754e94121a34ce2490`.

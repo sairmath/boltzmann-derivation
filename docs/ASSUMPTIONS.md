@@ -4503,3 +4503,26 @@ and is 308 lines and 15382 bytes.  The Main source has one public declaration
 and no private declaration, SHA-256
 `bf2360e37e35ddea4772c9949cb3a62cc16c0a7700388fd369c80fa22fac6465`,
 and is 80 lines and 3853 bytes.
+
+## The equation-(3.16) initial-density bridge adds no analytic assumption
+
+`initialOneParticleDensity_eq_ofReal_fA_zero` and
+`initialOneParticleDensity_toReal_eq_fA_zero` assume a supplied
+`Proposition325Equation316 data classes integrals`.  They use only its first
+pointwise conjunct, the dependency record's existing
+`initialOneParticleDensity_eq_ofReal`, and, for the `toReal` statement, the
+stored nonnegativity of `initialOneParticleDensityReal`.  No dimension,
+epsilon, scale, hierarchy, compatibility, measurability, mass, finite-value,
+or smallness premise is added.
+
+The parameter record, dependency record, class enumerations, integral
+realizations, and proof of equation (3.16) are not constructed.  In
+particular, these equalities do not turn the unbundled function `f^A(0)` into
+a new `OneParticleProbabilityDensity`, identify a whole initial sector law,
+or by themselves specialize the ambient equation-(5.79) boundary.  The
+layer-zero cumulant/forest representation, Proposition 5.18, and the
+zero-time correlation estimate remain separate obligations.
+
+The source has two public declarations and no private declaration, SHA-256
+`11f62b082b883aa1185c5a9fa2f2a803c41ef952308980754e94121a34ce2490`,
+and is 69 lines and 2902 bytes.
