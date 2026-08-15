@@ -586,7 +586,10 @@ The status of the previous seven-item audit is now exact:
 3. The external-coordinate dependence in (5.79) is unchanged.
 4. The wrong-direction exponent comparison and implicit use of Definition
    1.6, `A0`, and epsilon smallness after (5.81) are unchanged.
-5. The empty-`H1` failure of the tail estimate in (5.82) is unchanged.
+5. At that checkpoint the empty-`H1` failure of the tail estimate in (5.82)
+   was unchanged.  The later factorial-tail freeze formalizes the exact
+   failure and a corrected nonempty scalar endpoint, without repairing the
+   printed proof route.
 6. The singleton conflict with the no-isolated-vertex forest carrier is
    unchanged.
 7. The ordered/unordered/diagonal link-carrier ambiguity was unchanged at
@@ -996,11 +999,66 @@ integration domain, density tensor, and integration step are absent.  No
 theorem reindexes the sum by
 `|K| = m` or factors the complement-domain integral.  The spatial-position
 interpretation does not resolve equation (5.73)'s `z` notation ambiguity.
-Equations (5.81)--(5.82), forest and cumulant estimates, Proposition 5.18, and
-the zero-time rate remain open.
+At that checkpoint the complete equations-(5.81)--(5.82) route, forest and
+cumulant estimates, Proposition 5.18, and the zero-time rate remained open.
+The later factorial-tail freeze below isolates only the scalar series on
+printed page 56.
 
 The source is frozen at 281 lines and 12643 bytes with SHA-256
 `86df7a4a05e8c65a76c75ae80defbadd8540b5c99911ab339142d8ed389f56d5`.
+
+## Equation-(5.82) factorial-tail freeze
+
+The following seven declarations are frozen:
+
+- `Boltzmann.Estimates.equation582FactorialTail`;
+- `Boltzmann.Estimates.equation582FactorialTail_eq_natCeilShifted`;
+- `Boltzmann.Estimates.equation582FactorialTail_zero_eq_exp`;
+- `Boltzmann.Estimates.equation582FactorialTail_zero_eq_one_add_remainder`;
+- `Boltzmann.Estimates.equation582FactorialTail_zero_le_one_add_two_sqrt`;
+- `Boltzmann.Estimates.not_equation582FactorialTail_zero_le_epsilon_rpow`;
+- `Boltzmann.Estimates.exists_pos_equation582FactorialTail_le_epsilon_rpow_of_nonempty`.
+
+Their source map is Definition 1.6(3), equation (3.9), equation (5.72), and
+the scalar factorial tail on printed page 56 in equation (5.82).  The public
+definition is the real-valued sum over the exact subtype of natural `m`
+satisfying
+`3 * initialLinkUpsilon d * (k : Real) <= (m : Real)`.  For
+`0 <= epsilon`, the representation theorem gives an exact equivalence with
+the sequence shifted by
+`Nat.ceil (3 * initialLinkUpsilon d * (k : Real))` and identifies the
+real half-power with the corresponding natural power of `sqrt epsilon`.
+Nine implementation declarations remain private and are absent from the
+registry.
+
+At `k = 0`, the tail equals `exp (sqrt epsilon)`.  Consequently every
+positive epsilon gives a strict contradiction to the printed right side
+`epsilon^0 = 1`.  The frozen split theorem retains the exact `m = 0` term and
+the positive-index remainder.  Under the additional condition
+`sqrt epsilon <= 1/2`, the full tail is at most
+`1 + 2 * sqrt epsilon`; this is not an absorption or cancellation of the
+remainder.
+
+The corrected nonempty endpoint first fixes `d`, then asserts one positive
+`epsilon0`.  Every later positive epsilon below that threshold and every
+later natural `k >= 1` satisfy
+`equation582FactorialTail d k epsilon <=
+epsilon^(initialLinkUpsilon d * (k : Real))`.  No cardinality cap occurs
+before or after the threshold.  The scalar theorem is valid for all natural
+dimensions, but a paper-facing caller must still provide the paper dimension
+premises and merge this threshold with every other smallness condition.
+
+This freeze is explicitly not a proof of printed equation (5.82).  It does
+not repair the false comparison after (5.81), construct `H1`, identify its
+cardinality with `k`, connect to the equation-(5.80) candidate, transport the
+partition normalization `Z`, integral, tensor density, Fubini step, signs,
+Penrose factor, `L2`, or forest sum, or absorb the empty-carrier remainder.
+The singleton/no-isolated-forest obstruction, the complete equations
+(5.81)--(5.82), Proposition 5.18, `ZeroTimeCorrelationBound`, the zero-time
+rate, and the common threshold remain unfrozen.
+
+The source is frozen at 296 lines and 13029 bytes with SHA-256
+`5b226736a8fb78aba48ccfc734a6c3a4ad288b824d3b149e946dee1d98fc41c6`.
 
 ## Freeze protocol
 

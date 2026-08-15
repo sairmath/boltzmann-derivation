@@ -3835,10 +3835,53 @@ integrand or RHS sum.  The cross nonoverlap factor, Penrose factor, signed
 coefficients, integration domain, density tensor, integration step,
 cardinality-`m` reindexing, and complement-domain factorization remain proof
 obligations.  The position interpretation still leaves equation (5.73)'s
-notation ambiguity open.  Equations (5.81)--(5.82), forest and cumulant
-estimates, Proposition 5.18, and the zero-time rate remain outside the trust
-boundary.
+notation ambiguity open.  At that checkpoint the complete
+equations-(5.81)--(5.82) route, forest and cumulant estimates, Proposition
+5.18, and the zero-time rate remained outside the trust boundary.  The later
+factorial-tail module below isolates only the scalar tail occurring in
+(5.82); it does not close those complete equations.
 
 The source has SHA-256
 `86df7a4a05e8c65a76c75ae80defbadd8540b5c99911ab339142d8ed389f56d5`
 and is 281 lines and 12643 bytes.
+
+## The corrected equation-(5.82) factorial-tail boundary adds no assumption
+
+The seven public declarations in
+`Proposition518Equation582FactorialTail` are ordinary definitions and proved
+theorems.  They add no project axiom or analytic premise.  The public tail
+retains the literal real cutoff
+`3 * initialLinkUpsilon d * k <= m` on a natural-index subtype.  For
+nonnegative epsilon, its representation theorem gives the explicit
+equivalent shift by the natural ceiling and converts
+`epsilon^(m/2)` to the matching natural power of `sqrt epsilon`; no rounding
+is hidden.
+
+The source obstruction is formalized rather than assumed away.  When `k = 0`
+and epsilon is positive, the tail is exactly `exp (sqrt epsilon)`, hence is
+strictly greater than the printed target `epsilon^0 = 1`.  The exact split is
+`1` plus the positive-index remainder, and under
+`sqrt epsilon <= 1/2` that full tail is at most
+`1 + 2 * sqrt epsilon`.  The remainder is retained, not discarded or treated
+as a proof of the empty branch of (5.71).
+
+For the corrected nonempty branch, `d` is fixed before one positive
+`epsilon0`; every later positive epsilon below it and every later natural
+`k >= 1` satisfy the exact scalar target
+`epsilon^(initialLinkUpsilon d * k)`.  No cardinality cap is used.  This
+auxiliary scalar theorem is valid for every natural `d`; a paper-facing caller
+must still provide the paper dimension assumptions and merge this threshold
+with all other smallness requirements.
+
+Nine implementation declarations remain private and are absent from the
+registry.  No assumption connects this scalar object to the equation-(5.80)
+candidate, constructs `H1` or its cardinality bridge, transports `Z`, an
+integral, a tensor density, Fubini, signs, a Penrose factor, `L2`, or a forest,
+or absorbs the empty-carrier remainder.  The wrong comparison printed after
+(5.81), the singleton/no-isolated-forest obstruction, the complete equation
+(5.82), Proposition 5.18, `ZeroTimeCorrelationBound`, and the zero-time rate
+remain proof obligations.
+
+The source has SHA-256
+`5b226736a8fb78aba48ccfc734a6c3a4ad288b824d3b149e946dee1d98fc41c6`
+and is 296 lines and 13029 bytes.

@@ -2817,8 +2817,32 @@ integration domain, density tensor, and integration are not transported.
 There is no reindexing by
 `|K| = m`, complement-domain factorization, or bridge to the next-page
 estimate.  The spatial-position interpretation leaves the `z` notation
-ambiguity unresolved.  Equations (5.81)--(5.82), forests, cumulants,
-Proposition 5.18, and the zero-time rate remain open.
+ambiguity unresolved.  At that checkpoint the complete
+equations-(5.81)--(5.82) route, forests, cumulants, Proposition 5.18, and the
+zero-time rate remained open.  The later scalar-tail checkpoint below does
+not connect this candidate to the next-page calculation.
 
 The source is frozen at 281 lines and 12643 bytes with SHA-256
 `86df7a4a05e8c65a76c75ae80defbadd8540b5c99911ab339142d8ed389f56d5`.
+
+### Factorial tail occurring in equation (5.82)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6(3), equation (3.9), equation (5.72), and the scalar tail on printed page 56 in (5.82) | `Boltzmann.Estimates.equation582FactorialTail`, `Boltzmann.Estimates.equation582FactorialTail_eq_natCeilShifted` | Defines the literal sum over natural `m` satisfying the real cutoff `3 * upsilon * k <= m`.  For nonnegative epsilon, the public bridge reindexes it by the exact natural ceiling and identifies `epsilon^(m/2)` with the corresponding power of `sqrt epsilon`. |
+| Equation (5.82) with the empty carrier `k = 0` | `Boltzmann.Estimates.equation582FactorialTail_zero_eq_exp`, `Boltzmann.Estimates.not_equation582FactorialTail_zero_le_epsilon_rpow` | Proves the tail is `exp (sqrt epsilon)` and, for positive epsilon, is strictly greater than the printed right side `epsilon^0 = 1`.  This records the literal source failure rather than choosing a repair. |
+| The empty-carrier series split | `Boltzmann.Estimates.equation582FactorialTail_zero_eq_one_add_remainder`, `Boltzmann.Estimates.equation582FactorialTail_zero_le_one_add_two_sqrt` | Separates the exact `m = 0` contribution from the positive-index remainder.  If `sqrt epsilon <= 1/2`, the full tail is at most `1 + 2 * sqrt epsilon`; the remainder is not discarded. |
+| Corrected nonempty scalar branch of the tail occurring in (5.82) | `Boltzmann.Estimates.exists_pos_equation582FactorialTail_le_epsilon_rpow_of_nonempty` | After fixing `d`, supplies one positive threshold uniform over every later positive epsilon below it and every later `k >= 1`, with exact conclusion `tail <= epsilon^(upsilon*k)`.  No cardinality cap is required. |
+
+This is deliberately not named or recorded as a proof of printed equation
+(5.82).  It does not repair the wrong local-mass comparison following (5.81),
+identify `k` with the cardinality of a constructed `H1`, connect the
+equation-(5.80) candidate to an integrand, or transport the partition
+normalization, integral, tensor density, Fubini step, signs, Penrose factor,
+`L2`, or forest sum.  It provides no singleton/no-isolated-forest repair and
+no absorption of the empty-carrier remainder.  The full equations
+(5.81)--(5.82), Proposition 5.18, zero-time rate, and merge with the other
+paper smallness thresholds remain open.
+
+The source is frozen at 296 lines and 13029 bytes with SHA-256
+`5b226736a8fb78aba48ccfc734a6c3a4ad288b824d3b149e946dee1d98fc41c6`.
