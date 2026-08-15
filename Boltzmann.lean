@@ -44,6 +44,7 @@ import Boltzmann.Estimates.PageSixtyTwoStepTwoLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
 import Boltzmann.Estimates.PairFactorization
+import Boltzmann.Estimates.Proposition518Equation579AmbientCoverage
 import Boltzmann.Estimates.Proposition518Equation580CardinalityRegroup
 import Boltzmann.Estimates.Proposition518Equation580EmptyCandidate
 import Boltzmann.Estimates.Proposition518Equation580FixedKIntegral
@@ -585,6 +586,7 @@ import Boltzmann.Main.FinalLayerPaperRateThresholdBridge
 import Boltzmann.Main.FinalLayerRateBridge
 import Boltzmann.Main.FinalLayerRateThresholdBridge
 import Boltzmann.Main.PositiveTimeContextFamily
+import Boltzmann.Main.Proposition518Equation579AmbientCoverageThreshold
 import Boltzmann.Main.Proposition518Equation581CorrectedCandidate
 import Boltzmann.Main.Proposition518Equation582CorrectedCandidateAllSubsets
 import Boltzmann.Main.Proposition518Equation582CorrectedCandidateThreshold

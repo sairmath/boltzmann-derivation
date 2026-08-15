@@ -12491,9 +12491,10 @@ candidate series is normalized directly, bypassing that invalid scalar route.
 At that checkpoint the identity was not yet combined with the nonempty Main
 threshold; the later all-subsets endpoint below now performs that case split.
 
-No theorem identifies this candidate with the full equation-(5.79) integrand
-or `f_A(0)`, supplies its external retained, cross, sign, Penrose, forest, or
-cumulant factors, or constructs a pointwise-to-correlation bridge.  No
+At that checkpoint, those three declarations neither identified this
+candidate with the full equation-(5.79) integrand or `f_A(0)` nor supplied
+its external retained, cross, sign, Penrose, forest, or cumulant factors, and
+they constructed no pointwise-to-correlation bridge.  No
 Proposition 5.18, `ZeroTimeCorrelationBound`, full-time theorem, parameter
 hierarchy, cover, or initial-data package follows.  Formal validity outside
 the paper dimension range makes no geometric or all-dimensional analytic
@@ -12535,13 +12536,14 @@ available in the current representation exactly for `d <= 4`, so this is not
 an unconditional all-dimensional theorem, and the zero-time and closed-time
 capstones still omit the initial-data package.
 
-This closes only the all-subsets split for the corrected equation-(5.80)
+At that checkpoint this closed only the all-subsets split for the corrected equation-(5.80)
 candidate.  It neither identifies that candidate with the full
 equation-(5.79) integrand or `f_A(0)` nor proves or repairs the printed
 comparison after (5.81).  It constructs no hierarchy, compatible parameter
 record, subset, cover, configuration, density, or initial-data input, and it
-supplies no missing external retained, cross, sign, Penrose, forest, cumulant,
-or pointwise-to-correlation factor.  The remaining paper thresholds and
+did not yet supply the external retained and cross factors now carried by the
+ambient checkpoint below.  Sign, Penrose, forest, cumulant, and
+pointwise-to-correlation factors remained absent.  The remaining paper thresholds and
 allowed dependencies, Proposition 5.18, `ZeroTimeCorrelationBound`, and the
 full Theorem 1 conclusion remain open.
 
@@ -12550,3 +12552,69 @@ The reviewed source
 has SHA-256
 `b1def86c0a65e8b81e9f96c7c3443c486c62ef016caa1269e09c8daf6dc4ef9e`,
 97 lines, and 4853 bytes.
+
+## The ambient equation-(5.79) coverage series now has the same threshold
+
+`equation579PaperRetainedComplementNonoverlapIndicator` freezes the printed
+cross factor between `H1` and `[s] \ H1` on the literal one-based carrier
+`PaperComplementLabel s H1.1`.  `equation579PaperExternalIndicator` multiplies
+it by the existing retained-pairwise nonoverlap indicator.  Both are exact
+ENNReal zero-one factors.  The cross factor deliberately reads the full
+ambient configuration `z_s`; it is not silently recast as a function only of
+the later paper carrier `H0 = H1 union p(L2)`.
+
+`grandCanonicalWeightedEquation579PaperExternalCoverageSeries` keeps that
+external product outside the complete inverse-partition-function-weighted
+`n`-series.  Every sector retains the literal inverse factorial,
+Boltzmann--Grad activity, nonoverlap domain `D_n^epsilon`,
+retained-to-tail coverage product, and one-particle tensor density.  Thus the
+zero-particle sector remains present and no sum is moved through an integral.
+
+`grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_equation580PaperCandidateSeries`
+uses the already frozen support-aware equation-(5.80) pointwise inequality,
+passes it through the tail integral and nonnegative weights, and drops only a
+visible zero-one factor.  `lintegral_const_mul'` is justified by the external
+indicator's bound by one, and `ENNReal.tsum_mul_left` only distributes a
+constant through the nonnegative series; no finiteness or summability premise
+is introduced.
+
+`exists_pos_grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_rpow_fixedScales`
+then reuses the all-subsets candidate endpoint without changing its
+threshold.  Natural `d` and `L`, real `beta` and `B0`, and their scalar side
+conditions precede one positive `epsilon0`.  Compatible parameters and their
+same positive epsilon, the exact scale equality and epsilon comparison, an
+`A 0`-capped retained subset, the ambient configuration, gradient predicate,
+`LatticeBallsCover d`, normalized density, and complete concrete
+initial-data premise all remain later quantifiers.  The empty `H1` branch is
+still handled upstream by exact partition normalization rather than by the
+false printed `k = 0` factorial-tail estimate.
+
+The source map is Definition 1.3 equations (1.7)--(1.8), the retained and
+cross nonoverlap factors around equations (5.75) and (5.79), the coverage
+product used in (5.76)/(5.79), and its equation-(5.80) relaxation on printed
+page 55.  The Main endpoint additionally reuses Theorem 1 equation (1.17),
+Definition 1.6(3) equation (1.32), and the corrected candidate threshold
+route around (5.81)--(5.82) on printed page 56.
+
+This is still an ambient candidate boundary, not the full equation-(5.79)
+integrand or equality.  It constructs no `H0`, `L2`, Penrose map, forest,
+sign, allowed graph, initial cumulant, or retained tensor factor.  It does not
+prove the pointwise identities (5.76)--(5.77), repair the non-strict contact
+overlap, decide the printed `z` versus position notation, identify `f^A(0)`
+with `f0`, or connect the candidate to an actual cumulant or correlation.
+The full-ambient dependence exposes rather than resolves the paper's carrier
+problem when complement vertices are absent from `p(L2)`.  The explicit cover
+is still constructible in the current representation exactly for `d <= 4`,
+and the context-family capstones still do not supply the concrete
+initial-data package.  Proposition 5.18, `ZeroTimeCorrelationBound`, remaining
+threshold choices and allowed dependencies, and Theorem 1 remain open.
+
+The reviewed Estimates source
+`Boltzmann/Estimates/Proposition518Equation579AmbientCoverage.lean` has
+SHA-256
+`a5da25f13501e1c87d6bd5827c36f3bd2cae04c6180ce141b4ec1b2bd04d5a74`,
+308 lines, and 15382 bytes.  The reviewed Main source
+`Boltzmann/Main/Proposition518Equation579AmbientCoverageThreshold.lean` has
+SHA-256
+`bf2360e37e35ddea4772c9949cb3a62cc16c0a7700388fd369c80fa22fac6465`,
+80 lines, and 3853 bytes.
