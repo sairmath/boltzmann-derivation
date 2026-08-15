@@ -10981,3 +10981,79 @@ The reviewed source file
 `Boltzmann/Estimates/PageSixtyTwoCommonRateThreshold.lean` has SHA-256
 `290adf2afbcf56febd312dcd80a9b1a95dc8a902b2b323935ba5cefde38a2574`,
 111 lines, and 5242 bytes.
+
+## The common threshold now reaches the concrete selected-final-time error
+
+`exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales`
+chooses the fixed-scale common `epsilon_0` before every compatible
+`MainEstimateContext` and before every analytic and representation premise.
+For each later context below that threshold, it constructs the scalar rate
+allocation and consumes it through the exact final-layer Main bridge.
+
+The conclusion concerns the grand-canonical evolution generated from the
+supplied original-flow realization and initial one-particle density, at the
+selected time `ctx.time ctx.layerCount = t_fin`.  It reaches exactly
+`epsilon^(paperTheta d)` in the real `correlationError` field; it neither
+substitutes an arbitrary external evolution nor changes the paper exponent.
+
+The quantifier order is now explicit at this boundary.  Fixed scales,
+constants, amplitude, allocation rates, and all strict gaps precede
+`epsilon_0`; the context and epsilon comparison come next.  The
+`gradientBound`, `MainEstimates`, initial law, original flow, original-flow
+match, particle number, measurability and finiteness facts, mass identity,
+`LatticeBallsCover`, and Maxwellian bound are all later explicit premises.
+None is hidden in the threshold choice.
+
+The Maxwellian premise retains the exact right-hand side
+`ENNReal.ofReal maxwellianA`; the bridge creates no sign condition or bound.
+A paper-facing caller must still provide `0 <= A` and show that this is the
+actual Maxwellian bound.  In particular, the theorem does not construct the
+context, `MainEstimates`, flow, measurability, mass, covering, or Maxwellian
+inputs.
+
+The theorem also does not select `L`, `tau`, the constants, or the rates,
+prove `tau = t_fin / L`, derive `tau < 1`, handle `t = 0`, or construct an
+all-time context family.  It therefore does not establish that its fixed
+choices have only the threshold dependencies allowed by Theorem 1, and does
+not prove the uniform-time theorem.
+
+The reviewed source file
+`Boltzmann/Main/FinalLayerRateThresholdBridge.lean` has SHA-256
+`cd37e46dd42f9376aa89af92c11c0f0f3df76b4f7cd7ce9db8fba9798d23df68`,
+122 lines, and 6167 bytes.
+
+## The page-62 intermediate exponent now chooses all allocation rates
+
+`exists_pos_finalLayerPaperRateAllocation_fixedScales_paperRates` specializes
+all four rate slots of the common scalar theorem to
+`7 * paperThetaZero d / 10`.  Page 62 uses the intermediate exponent
+`(theta + theta_L) / 2`; equation (1.34) gives
+`theta = theta_0 / 2` and the exact terminal identity
+`theta_L = 9 * theta_0 / 10`, so this rate is exactly
+`7 * theta_0 / 10`.  A private equality bridge records that identity against
+the formal `layerTheta L d L`, rather than replacing the layer sequence by an
+informal shorthand.
+
+Positivity of `theta_0` proves the four lower gaps above `theta_0 / 2`.  The
+same explicit rate is below the Step-3 terminal exponent, the Step-4 source
+exponent, and the dimensional Step-5 exponent for `2 <= d`.  Consequently the
+public specialization removes all four real rate parameters and all seven
+rate-gap premises from the fixed-scale scalar allocation theorem.
+
+The eight calculation helpers remain private and are not registered in the
+public API.  The public result still fixes `d`, `L`, `tau`, `beta`,
+`maxwellianA`, and `Cstar 14` before `epsilon_0`, then varies compatible
+contexts and every `s` under the logarithmic cap.  Its auxiliary conclusion
+still allows `s = 0`; a paper-facing caller must retain `1 <= s`.
+
+This specialization does not add `0 <= maxwellianA` or construct its actual
+analytic bound, a context, scales, constants, or any analytic premise.  It
+does not prove `tau = t_fin / L`, derive `tau < 1`, cover `t = 0`, or produce
+an all-time context family.  The current Main-level threshold bridge remains
+generic in four supplied rates; this scalar specialization has not yet been
+transported to a rate-free Main signature.
+
+The reviewed source file
+`Boltzmann/Estimates/PageSixtyTwoPaperRateThreshold.lean` has SHA-256
+`d3e08ce163a1a49cf8fe15e269accb341eeddafd31e4d05273dbd08861faf965`,
+122 lines, and 5073 bytes.
