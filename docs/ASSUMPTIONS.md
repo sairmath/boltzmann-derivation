@@ -4355,7 +4355,8 @@ The theorem keeps the outer `n = 0` sector but explicitly assumes
 `1 <= H1.card`.  Thus the `H1 = empty` / `k = 0` factorial-tail remainder is
 not silently removed or absorbed.  The later EmptyCandidate checkpoint below
 proves a separate exact normalization for the candidate series when `H1` is
-empty; this nonempty theorem does not yet consume it.  `LatticeBallsCover d`
+empty; this nonempty theorem does not consume it.  The later all-subsets
+endpoint below now combines the two branches.  `LatticeBallsCover d`
 is likewise a real
 premise and has a witness in the current representation exactly when
 `d <= 4`, so no caller for every paper dimension follows.  Neither the
@@ -4399,8 +4400,9 @@ This is not an assumption that the printed `k = 0` factorial-tail remainder
 vanishes.  That literal tail is still formally `exp (sqrt epsilon) > 1` for
 positive epsilon.  The new theorem obtains the empty candidate result through
 exact sector normalization and therefore bypasses, rather than repairs, the
-invalid printed route.  No all-subsets Main threshold consumes this branch at
-this checkpoint.
+invalid printed route.  At that checkpoint no all-subsets Main threshold
+consumed this branch; the later theorem below now consumes it by an explicit
+case split.
 
 The source does not identify the candidate with equation (5.79) or `f_A(0)`,
 and adds no external retained, cross, sign, Penrose, forest, cumulant, or
@@ -4413,3 +4415,41 @@ public and there is no private declaration.
 The source has SHA-256
 `57e3d60ff4f3ba130a4d45ebe90253999abea7a6bf8666baf3d7d8e9f5e7fc84`
 and is 98 lines and 4394 bytes.
+
+## The all-subsets candidate threshold adds no branch-dependent assumption
+
+`exists_pos_grandCanonicalWeightedEquation580PaperCandidateSeries_le_rpow_fixedScales`
+inherits exactly the positive threshold and fixed scalar data of the nonempty
+endpoint.  It introduces no separate threshold for the empty branch.  The
+compatible parameter record, exact scale equality and comparison using its
+same positive epsilon, `H1.card <= parameters.A 0`, paper configuration,
+gradient predicate, `LatticeBallsCover d`, normalized density, and full
+concrete `initialDataAssumptions beta B0` all remain explicit later inputs.
+Only `1 <= H1.card` is removed from the public signature.
+
+The proof performs a finite logical case split, not an analytic dichotomy.
+The nonempty branch derives the positive cardinality required by the earlier
+threshold theorem.  The empty branch uses the exact grand-canonical candidate
+normalization and the zero cardinality exponent; it consumes neither the
+cover nor the initial-data premise, although both remain in the common API.
+There is no assumption that the printed empty factorial-tail remainder
+vanishes, and no second epsilon is introduced.
+
+The statement retains the complete `n`-series and its zero-particle sector.
+Its phrase “every retained subset” remains conditional on the visible `A 0`
+cap and does not assert construction of `H1` or its cap proof.  Likewise, the
+cover is substantive and currently exists exactly for `d <= 4`; no
+all-dimensional caller follows.  The zero-time and closed-time capstones still
+do not supply the required concrete initial-data package.
+
+The theorem does not identify the candidate with equation (5.79) or
+`f_A(0)`, repair the false printed (5.81) comparison, or assume external
+retained, cross, sign, Penrose, forest, cumulant, or correlation bridges.  It
+constructs no hierarchy, compatible record, subset, cover, configuration,
+density, or initial-data package and merges no remaining paper smallness
+conditions.  Proposition 5.18, `ZeroTimeCorrelationBound`, and full Theorem 1
+remain open.  The source has one public theorem and no private declaration.
+
+The source has SHA-256
+`b1def86c0a65e8b81e9f96c7c3443c486c62ef016caa1269e09c8daf6dc4ef9e`
+and is 97 lines and 4853 bytes.

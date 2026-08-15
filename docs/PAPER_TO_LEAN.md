@@ -3204,7 +3204,8 @@ aggregate, and the nonempty ActivityTail threshold is applied with
 The outer `n = 0` sector is retained.  The explicit nonempty premise excludes
 the separate `H1 = empty` / `k = 0` remainder rather than absorbing it.  The
 later EmptyCandidate entry below proves the exact candidate normalization for
-that branch, but this nonempty Main theorem does not yet consume it.
+that branch, but this nonempty Main theorem does not consume it.  The later
+all-subsets entry below now combines the two branches.
 
 This is a corrected candidate-series endpoint, not a proof of printed (5.82)
 or the full equation-(5.79) integrand.  It neither identifies the candidate
@@ -3217,7 +3218,8 @@ representation exactly for `d <= 4`, and the zero-time and closed-time
 capstones still omit the concrete initial-data premise.  The empty branch,
 all-dimensional caller, remaining paper smallness thresholds and allowed
 dependencies, Proposition 5.18, zero-time bound, and full Theorem 1 conclusion
-remain open.
+remained open at that checkpoint.  The all-subsets entry below later closes
+only the candidate-level empty branch by exact normalization.
 
 The source is frozen at 151 lines and 7811 bytes with SHA-256
 `0784969d0291983afb679c5c48725f3eab92589f0ed3018dc6b5b6f27328e175`.
@@ -3239,8 +3241,9 @@ This entry gives an independent exact candidate-level empty branch.  It does
 not validate the printed `k = 0` inequality in (5.82), whose literal
 factorial tail remains `exp (sqrt epsilon) > 1`; the candidate normalization
 bypasses that false scalar route instead of discarding its remainder.  At
-this checkpoint no Main theorem combines this identity with the nonempty
-fixed-scale threshold.
+that checkpoint no Main theorem combined this identity with the nonempty
+fixed-scale threshold; the later all-subsets entry below now performs the
+case split.
 
 The three declarations do not identify the candidate with the full
 equation-(5.79) integrand or `f_A(0)`, transport an external retained, cross,
@@ -3250,3 +3253,42 @@ Theorem 1 conclusion, and make no all-dimensional analytic claim.
 
 The source is frozen at 98 lines and 4394 bytes with SHA-256
 `57e3d60ff4f3ba130a4d45ebe90253999abea7a6bf8666baf3d7d8e9f5e7fc84`.
+
+### Fixed-scale corrected candidate threshold for every capped retained subset
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.3 equation (1.8), Theorem 1 equation (1.17), Definition 1.6(3) equation (1.32), equation (5.80) on printed page 55, and the corrected route around equations (5.81)--(5.82) on printed page 56 | `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation580PaperCandidateSeries_le_rpow_fixedScales` | Uses the existing nonempty fixed-scale threshold and an exact empty-candidate normalization to give the same candidate-series bound for every later `H1` satisfying `H1.card <= A 0`, without a nonemptiness premise. |
+
+The theorem keeps the exact dependency order of the nonempty endpoint:
+`d`, `L`, `beta`, `B0`, and their scalar side conditions precede one positive
+threshold; a compatible parameter record with exact `parameters.L = L` and
+its own epsilon comparison comes later; then come the capped retained subset,
+paper configuration, gradient predicate, lattice cover, normalized density,
+and complete concrete initial-data premise.  Its `epsilon0` is exactly the
+nonempty endpoint's threshold, not a new minimum with an empty-case threshold,
+and the same positive parameter epsilon occurs in the candidate and target.
+
+For a nonempty retained set the proof recovers the natural positive-cardinality
+premise and applies the earlier theorem.  For `H1 = empty`, the exact complete
+weighted candidate series is one and the exponent
+`initialLinkUpsilon d * H1.card` is zero, so the target is exactly one as well.
+This independent normalization bypasses the false printed `k = 0` tail; it
+does not prove that `exp (sqrt epsilon) <= 1` or absorb its remainder.  The
+outer `n = 0` sector remains present.
+
+“Every retained subset” is restricted by the visible `A 0` cap.  The common
+signature still requires a compatible parameter block, `LatticeBallsCover d`,
+and the initial-data package even though the empty proof branch does not use
+the latter two.  The current cover has a witness exactly for `d <= 4`, and the
+time capstones still lack the initial-data package.
+
+This is only an all-subsets theorem for the corrected auxiliary candidate.
+It does not identify the full equation-(5.79) integrand or `f_A(0)`, repair the
+printed comparison in (5.81), transport external retained, cross, sign,
+Penrose, forest, cumulant, or correlation factors, construct any quantified
+input, choose the paper hierarchy or remaining smallness dependencies, prove
+Proposition 5.18 or the zero-time bound, or establish full Theorem 1.
+
+The source is frozen at 97 lines and 4853 bytes with SHA-256
+`b1def86c0a65e8b81e9f96c7c3443c486c62ef016caa1269e09c8daf6dc4ef9e`.

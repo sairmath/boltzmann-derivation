@@ -1617,6 +1617,7 @@ deliberately excludes `H1 = empty` and hence `k = 0`; its exact positive
 factorial-tail remainder is neither deleted nor absorbed.  The later
 EmptyCandidate freeze below supplies a separate exact candidate-series
 normalization for `H1 = empty`; this nonempty declaration does not consume it.
+The later all-subsets freeze below now combines the two branches.
 The cover premise
 is unchanged and is currently satisfiable exactly for `d <= 4`, so this does
 not freeze the paper's all-dimensional caller.  The initial-data conjunction
@@ -1675,9 +1676,9 @@ including zero, remains in the series.
 
 This exact equality bypasses the printed empty factorial tail; it does not
 discard or absorb the positive remainder of `exp (sqrt epsilon)`, which
-remains a counterexample to the literal printed target.  At this freeze the
-empty identity is not yet combined with the nonempty Main threshold into an
-all-subsets theorem.
+remains a counterexample to the literal printed target.  At that freeze the
+empty identity was not yet combined with the nonempty Main threshold; the
+later all-subsets freeze below now performs that case split.
 
 The declarations do not identify the candidate with equation (5.79) or
 `f_A(0)`, transport external retained, cross, sign, Penrose, forest, or
@@ -1689,6 +1690,57 @@ private declaration.
 
 The source is frozen at 98 lines and 4394 bytes with SHA-256
 `57e3d60ff4f3ba130a4d45ebe90253999abea7a6bf8666baf3d7d8e9f5e7fc84`.
+
+## All-subsets corrected candidate threshold freeze
+
+The following declaration is frozen:
+
+- `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation580PaperCandidateSeries_le_rpow_fixedScales`.
+
+Its source map combines Definition 1.3 equation (1.8), Theorem 1 equation
+(1.17), Definition 1.6(3) equation (1.32), the equation-(5.80) candidate on
+printed page 55, and the corrected auxiliary route around equations
+(5.81)--(5.82) on printed page 56.  It freezes the corrected candidate target
+for both empty and nonempty retained subsets; it does not freeze or repair the
+printed empty factorial-tail inequality or equation (5.82) as a whole.
+
+The theorem fixes `d`, `L`, `beta`, and `B0`, followed by `2 <= d`,
+`0 < beta`, and `0 <= B0`, before one `exists epsilon0 > 0`.  The threshold is
+exactly the one from the nonempty corrected-candidate theorem.  Later come a
+compatible `Proposition325Parameters`, exact `parameters.L = L`, its own
+epsilon comparison, a `PaperLabelSubset` satisfying only
+`H1.card <= parameters.A 0`, the paper configuration, gradient predicate,
+`LatticeBallsCover d`, normalized density, and complete concrete initial-data
+premise.  Thus the only deleted premise is `1 <= H1.card`, and no independent
+epsilon or empty-branch threshold is introduced.
+
+The proof splits on `H1.Nonempty`.  In the nonempty branch it obtains the
+positive cardinality premise and applies the previously frozen endpoint with
+the same parameter epsilon.  In the empty branch it rewrites the complete
+inverse-partition-function-weighted candidate series to one by the exact
+EmptyCandidate theorem and rewrites the target exponent to zero, giving
+`1 <= ENNReal.ofReal (epsilon^0) = 1`.  This bypasses rather than validates the
+literal tail `exp (sqrt epsilon) > 1`; no positive remainder is discarded.
+The complete outer series, including `n = 0`, remains frozen.
+
+“All subsets” means all retained subsets under the explicit `A 0` cap.  The
+common interface retains the compatible parameter record, cover, and
+initial-data package, even though the empty proof branch does not use the
+latter two.  The current cover is satisfiable exactly for `d <= 4`, so the
+all-dimensional paper caller remains absent.  The zero-time and closed-time
+capstones still lack the concrete initial-data premise.
+
+The declaration remains candidate-only.  It does not identify equation
+(5.79) or `f_A(0)`, prove the false printed local comparison, transport
+external retained, cross, sign, Penrose, forest, cumulant, or correlation
+factors, or construct a hierarchy, compatible record, retained subset or cap
+proof, cover, configuration, density, or initial-data package.  It does not
+merge the remaining smallness thresholds or choose allowed dependencies,
+prove Proposition 5.18 or `ZeroTimeCorrelationBound`, or establish full
+Theorem 1.  The source exposes one public theorem and no private declaration.
+
+The source is frozen at 97 lines and 4853 bytes with SHA-256
+`b1def86c0a65e8b81e9f96c7c3443c486c62ef016caa1269e09c8daf6dc4ef9e`.
 
 ## Freeze protocol
 
