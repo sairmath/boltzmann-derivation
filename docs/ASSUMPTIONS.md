@@ -3517,3 +3517,30 @@ The zero-time source has SHA-256
 and is 74 lines and 3396 bytes.  The closed-time source has SHA-256
 `b689455db99747b23ed4f4b9127a9df003f882c73d7ff8f48e30cf9bccf1cf5b`
 and is 88 lines and 4169 bytes.
+
+## Proposition 5.18 safe bridges do not enlarge the trust boundary
+
+The new equation-(1.8) nonoverlap-domain equivalences, equation-(5.82)
+partition normalization, and equation-(5.72) relation-uniform scalar lower
+bound are ordinary proved theorems.  They introduce no project axiom and no
+accepted analytic assumption.  In particular, the link theorem preserves
+the printed relation at contact and proves a conclusion common to every
+admitted value instead of choosing a branch.
+
+The locked-paper difficulties are proof obligations, not trust-ledger
+entries.  They comprise the overlapping `<=`/`>=` contact cases, ambiguous
+`x`/`z` position notation, the external-coordinate dependence in (5.79),
+the reversed exponent comparison and hidden Definition-1.6/`A0`/smallness
+use after (5.81), the empty-`H1` failure of the (5.82) tail estimate, the
+singleton/no-isolated-forest conflict, and the ordered/unordered/diagonal
+link-carrier ambiguity.  The formalization neither assumes resolutions nor
+silently repairs the printed statements.
+
+Thus these bridges prove no forest majorant, cumulant bound, almost-everywhere
+series transport, or zero-time rate.  `ZeroTimeCorrelationBound` remains an
+explicit unproved premise of the conditional closed-time interface, and T-1
+remains unfrozen.  The sources have SHA-256
+`9873bc745c7ee95b3548575cdcfbc4e5352c2af5c187ba652fcf222427696934`
+(79 lines, 3318 bytes) and
+`43dd17e7a2cb3762681e9f8e6b6b07fb2c014f268daf9454d7b7b2a503aabaaa`
+(34 lines, 1363 bytes).

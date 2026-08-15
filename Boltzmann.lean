@@ -611,6 +611,7 @@ import Boltzmann.Molecule.GoverningSoundness
 import Boltzmann.Molecule.Incidence
 import Boltzmann.Molecule.InitialLink
 import Boltzmann.Molecule.InitialLinkFactor
+import Boltzmann.Molecule.InitialLinkFactorBounds
 import Boltzmann.Molecule.Isomorphism
 import Boltzmann.Molecule.Labeling
 import Boltzmann.Molecule.Layering
@@ -669,5 +670,6 @@ import Boltzmann.Statistical.ConfigurationAppend
 import Boltzmann.Statistical.Correlation
 import Boltzmann.Statistical.CorrelationError
 import Boltzmann.Statistical.GrandCanonical
+import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
 import Boltzmann.Statistical.HardSphereEvolution
 import Boltzmann.Statistical.SymmetricDensity

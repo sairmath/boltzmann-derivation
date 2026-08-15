@@ -472,6 +472,75 @@ The zero-time source is frozen at 74 lines and 3396 bytes with SHA-256
 The closed-time source is frozen at 88 lines and 4169 bytes with SHA-256
 `b689455db99747b23ed4f4b9127a9df003f882c73d7ff8f48e30cf9bccf1cf5b`.
 
+## Proposition 5.18 safe representation freeze and source obstructions
+
+The following four proved declarations are frozen:
+
+- `Boltzmann.Statistical.partitionSectorTerm_eq_lintegral_nonoverlapSet`;
+- `Boltzmann.Statistical.partitionSectorTerm_eq_activity_mul_lintegral_nonoverlapSet`;
+- `Boltzmann.Statistical.inv_mul_tsum_partitionSectorTerm_eq_one`;
+- `Boltzmann.Molecule.initialLinkFarFactor_le_of_printed_relation`.
+
+The first two are the explicit equivalence bridge between the ambient
+nonoverlap-indicator implementation and the hard-sphere-domain integral in
+Definition 1.3, equation (1.8).  The second assumes positive epsilon solely
+to pull out the finite activity factor.  The third is the exact
+partition-function cancellation used in equation (5.82) after reindexing.
+The fourth assumes `0 <= epsilon <= 1` and proves the lower bound common to
+all values admitted by the two branches printed in equation (5.72).  It does
+not resolve their equality case.
+
+The complete locked context of Proposition 5.18, printed pages 54--56 and
+equations (5.70)--(5.82), has seven recorded obstacles.  They are classified
+as source-formulation or representation obligations and are not repaired by
+this freeze:
+
+1. Equations (5.72)--(5.73) use `<= epsilon` for the near branch and
+   `>= epsilon` for the far branch, so contact equality belongs to both with
+   different values.  The domain uses `>=`, while the complement and
+   inclusion--exclusion discussion around (5.76) uses `<=`; the corresponding
+   pointwise identity fails at contact.  An almost-everywhere boundary
+   argument or an explicit convention is required, and neither is chosen.
+2. Equation (5.72) measures the position variable `x`, whereas (5.73) prints
+   the phase variable `z`.  The hard-sphere domain and the current Lean model
+   use position separation.  The source therefore requires an explicit
+   interpretation bridge before those formulas can be identified.
+3. Equation (5.79) declares `E_H(0,z_H0)`, but its right-hand side retains the
+   indicator that `H1` interacts with `[s]` outside `H1`.  When `L2` has
+   isolated vertices outside `p(L2)`, this factor depends on coordinates
+   outside `H0 = H1 union p(L2)`, contradicting the displayed carrier and its
+   claimed ambient independence.
+4. The sentence following (5.81) uses
+   `|H1| epsilon^(d-1) <= epsilon^(d-1/2)`.  For `0 < epsilon < 1` and
+   nonempty `H1`, this comparison has the wrong exponent direction.  The
+   surrounding route also uses Definition 1.6, `A0`, and sufficiently small
+   epsilon although Proposition 5.18 only cites the initial assumption
+   (1.7).  Replacing the printed estimate by a geometric smallness argument
+   would be a mathematical repair, so none is made.
+5. Equation (5.82) uses
+   `sum_{m >= 3 nu |H1|} epsilon^(m/2) / m! <= epsilon^(nu |H1|)`.
+   For `H1` empty, the left side is `exp (sqrt epsilon) > 1` while the right
+   side is `1`.  A separate empty-set branch would change the printed proof
+   route and is not inserted silently.
+6. Equation (5.71) sums forests with vertex set `p(L) = H0` and no isolated
+   vertices.  For singleton `H0` this class is empty, while (5.79) retains
+   singleton `H1` contributions; the later instruction to choose a forest
+   `L1` with vertex set `H1` does not resolve the no-isolated singleton case.
+7. Equation (5.77) writes `E = {(p,p') : p != p'}` without specifying whether
+   edges are ordered or unordered.  Definition 3.1(3) only says pairs, while
+   the faithful Lean initial-link carrier is unordered `Sym2` and permits
+   diagonals.  An ordered/unordered conversion and a diagonal-loop convention
+   must therefore be stated explicitly.
+
+No Proposition-5.18 forest expansion, cumulant estimate, tail transport, or
+zero-time rate is frozen.  `ZeroTimeCorrelationBound` remains an explicit
+analytic premise, and the conditional closed-time result does not prove it.
+T-1 remains unfrozen.  The statistical source is frozen at 79 lines and 3318
+bytes with SHA-256
+`9873bc745c7ee95b3548575cdcfbc4e5352c2af5c187ba652fcf222427696934`;
+the molecular source is frozen at 34 lines and 1363 bytes with SHA-256
+`43dd17e7a2cb3762681e9f8e6b6b07fb2c014f268daf9454d7b7b2a503aabaaa`.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

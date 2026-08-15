@@ -11456,3 +11456,43 @@ The reviewed zero-time source
 `Boltzmann/Main/ClosedTimeContextFamily.lean` has SHA-256
 `b689455db99747b23ed4f4b9127a9df003f882c73d7ff8f48e30cf9bccf1cf5b`,
 88 lines, and 4169 bytes.
+
+## Safe representation bridges around Proposition 5.18
+
+Four proved declarations now isolate source-stable parts of the initial-law
+calculation without asserting Proposition 5.18.  The two
+`partitionSectorTerm_eq_*_nonoverlapSet` theorems identify the ambient
+nonoverlap-indicator implementation with the equation-(1.8) integral over
+the hard-sphere domain; the second also pulls out the Boltzmann--Grad
+activity when epsilon is positive.  The theorem
+`inv_mul_tsum_partitionSectorTerm_eq_one` proves the exact partition-function
+normalization used after the change of variables in equation (5.82).
+Finally, `initialLinkFarFactor_le_of_printed_relation` proves, under
+`0 <= epsilon <= 1`, that every scalar value admitted by the two printed
+branches of equation (5.72) is at least the far-link factor.  It deliberately
+does not choose a value on the equality boundary.
+
+These results are representation, normalization, and scalar lower-bound
+bridges only.  The locked text still leaves seven independent obstacles to
+an exact Proposition-5.18 proof: the overlapping contact inequalities; the
+`x` versus `z` position notation; the undeclared external-coordinate
+dependence in (5.79); the reversed exponent inequality and hidden
+Definition-1.6/`A0`/smallness use after (5.81); failure of the (5.82) tail
+bound when `H1` is empty; the singleton conflict with forests having no
+isolated vertices; and ambiguity between ordered, unordered, and diagonal
+link carriers.  None is silently repaired.  The precise audit is recorded in
+`STATEMENT_FREEZE.md`.
+
+Consequently no forest expansion, initial cumulant estimate, correlation
+series transport, or zero-time rate has been proved.  The explicit
+`ZeroTimeCorrelationBound` remains an open analytic premise, and T-1 remains
+unfrozen.
+
+The reviewed source
+`Boltzmann/Statistical/GrandCanonicalNonoverlapRepresentation.lean` has
+SHA-256
+`9873bc745c7ee95b3548575cdcfbc4e5352c2af5c187ba652fcf222427696934`,
+79 lines, and 3318 bytes.  The reviewed source
+`Boltzmann/Molecule/InitialLinkFactorBounds.lean` has SHA-256
+`43dd17e7a2cb3762681e9f8e6b6b07fb2c014f268daf9454d7b7b2a503aabaaa`,
+34 lines, and 1363 bytes.
