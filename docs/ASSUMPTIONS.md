@@ -2976,3 +2976,31 @@ extended-nonnegative values, so its spatial gradient cannot be formed.  Dropping
 the summand would weaken the hypothesis and hence strengthen every conditional
 statement that used it beyond what the source claims.  It is supplied by the
 caller instead.
+
+## The constant sequence of equation (1.31)
+
+Definition 1.6(2) fixes an explicit sequence of large constants
+`(C*_1, ..., C*_15)` subject to
+
+```text
+C*_{j+1} >> (a suitable function of C*_j),
+```
+
+all depending on `L`.  Equation (6.3) uses `C*_14`.
+
+The condition is not formalizable as printed.  The source does not name the
+function, so there is no inequality to render; the phrase constrains the
+sequence only relative to an unspecified choice made later in the proof.  The
+sequence is therefore a parameter of `Boltzmann.Estimates.MainEstimateContext`,
+carrying the one property the estimates below it actually use, namely
+positivity of each member.
+
+This is not an external input and it does not get a summary-ledger row.  Nothing
+is being assumed on trust: the growth condition is simply not asserted, and no
+statement in the development depends on it.  If a later section's proof needs a
+particular consequence of (1.31), that consequence becomes a field of the
+context at that point and is recorded then, with the source location that forces
+it.
+
+The indices are one-based, matching the source and the particle-label convention
+already used in `Boltzmann.Molecule`.
