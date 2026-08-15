@@ -12171,16 +12171,62 @@ exactly `n.choose m * B m` in each filtered cardinality slice.  The theorem
 does not confuse this integrated premise with the earlier pointwise product
 majorant and does not construct either one.
 
-This checkpoint does not identify the complete equation-(5.79) integrand or
-transport its retained external factor, cumulant or Penrose factor, signs, or
-retained density.  It does not split selected from complementary coordinates,
-derive a residual `D_(n-m)` sector, prove local mass or the corrected (5.81)
-factor, instantiate `B`, or identify `f_A(0)` with `f0`.  No activity or
-partition coefficient, infinite series, factorial tail, forest, cumulant,
-Proposition 5.18, or zero-time rate is assembled.
+At that checkpoint the formalization did not identify the complete
+equation-(5.79) integrand or transport its retained external factor, cumulant
+or Penrose factor, signs, or retained density.  It also did not split selected
+from complementary coordinates or derive a residual sector.  The later
+fixed-`K` checkpoint below now proves the corresponding upper factorization
+and canonical `D_(n - K.card)` residual sector for each supplied subset `K`.
+It still does not prove local mass or the corrected third line of (5.81),
+instantiate the integrated majorant `B`, or identify `f_A(0)` with `f0`.  No
+activity or partition coefficient, infinite series, factorial tail, forest,
+cumulant, Proposition 5.18, or zero-time rate is assembled.
 
 The reviewed source
 `Boltzmann/Estimates/Proposition518Equation580IntegratedCardinality.lean` has
 SHA-256
 `a5b11cce793da61e873848a7e76f6c3cd55ba76aef289a55f443242c158a96aa`,
 175 lines, and 8190 bytes.
+
+## Each fixed-`K` candidate integral now has a residual-sector upper factorization
+
+`equation580PaperCandidateSubsetIntegral_le_closeUnion_pow_mul_residual`
+formalizes the fixed-`K` coordinate step from the candidate integral in
+equation (5.80) on printed page 55 to the first-to-second-line estimate in
+equation (5.81) on printed page 56.  For arbitrary `d`, `s`, `n`, real
+`epsilon`, retained set `H1`, paper configuration `z`, measurable one-particle
+density `f0`, and literal tail subset `K`, it bounds the exact fixed-`K`
+candidate integral by
+
+- the density mass of the closed `epsilon`-neighbor union around the retained
+  coordinates, raised to `K.card`; times
+- the exact product-density integral over the canonical residual nonoverlap
+  sector `D_(n - K.card)^epsilon`.
+
+The proof maps the literal one-based paper tail labels to `Fin n`.  Full tail
+nonoverlap implies nonoverlap on the complementary coordinates; for the upper
+bound, the selected-selected and selected-complement nonoverlap constraints
+are dropped.  Product volume then separates the selected coordinates from the
+complement and the latter is reindexed to the canonical residual sector.  No
+dimension, epsilon-positivity, or cutoff premise is introduced.
+
+The cases `n = 0` and `K = empty` are retained.  In particular, the
+`H1 = empty` case is not excluded: the closed-neighbor union is empty and the
+same theorem statement applies.  Empty products and zero-coordinate residual
+sectors are not deleted or absorbed.  The theorem preserves the candidate's
+closed `<=` contact convention and does not resolve the paper's contact-branch
+or phase-`z` versus spatial-position ambiguity.
+
+This checkpoint remains a conditional candidate bound.  It does not identify
+the full equation-(5.79) integrand or carry its retained external factor,
+cumulant or Penrose factor, signs, or retained density.  It does not construct
+the integrated majorant `B`, a local-mass estimate, the printed third line of
+(5.81), the `A0` or `B0` bounds, a `LatticeBallsCover`, a cardwise wrapper, or
+an `f_A(0) = f0` bridge.  It performs no activity split, partition-function
+cancellation, factorial-tail assembly, forest or cumulant estimate,
+Proposition 5.18 proof, or zero-time rate.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation580FixedKIntegral.lean` has SHA-256
+`67a92041dd56e5bb745b16e2868693e02ae1d678a2b86f2ced3216a5fc1723e2`,
+358 lines, and 15999 bytes.

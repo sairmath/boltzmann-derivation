@@ -4155,13 +4155,48 @@ identified with the earlier pointwise product majorant; its role is visible in
 the theorem quantifiers.  The conclusion only counts fixed subsets by
 `n.choose m`.
 
-No result in this module supplies the missing external factors from (5.79), a
-selected/complement coordinate factorization, residual `D_(n-m)` sector,
-corrected local factor or equation (5.81), `f_A(0) = f0`, activity or `Z`
-assembly, factorial tail, forest, cumulant, Proposition-5.18, or zero-time
-bound.  The private measurability helper is sealed and adds no trust-ledger
-entry.
+At that checkpoint no result in this module supplied the missing external
+factors from (5.79), a selected/complement coordinate factorization, or a
+residual sector.  The later fixed-`K` theorem below now gives that conditional
+factorization and the canonical `D_(n - K.card)` residual sector for one
+supplied subset.  It does not supply the corrected local factor or printed
+third line of (5.81), instantiate `B`, establish `f_A(0) = f0`, or assemble
+activity, `Z`, a factorial tail, a forest, a cumulant, Proposition 5.18, or a
+zero-time bound.  The private measurability helper is sealed and adds no
+trust-ledger entry.
 
 The source has SHA-256
 `a5b11cce793da61e873848a7e76f6c3cd55ba76aef289a55f443242c158a96aa`
 and is 175 lines and 8190 bytes.
+
+## The fixed-`K` residual-sector estimate adds only density measurability
+
+`equation580PaperCandidateSubsetIntegral_le_closeUnion_pow_mul_residual`
+quantifies arbitrary `d`, `s`, `n`, retained subset `H1`, paper configuration
+`z`, real `epsilon`, one-particle density `f0`, and literal tail subset `K`.
+Its only analytic premise is `Measurable f0`.  It assumes no lower bound on
+dimension, no sign or smallness condition on epsilon, no cutoff inequality,
+no `A0` or `B0` bound, and no `LatticeBallsCover`.
+
+The conclusion bounds the already defined fixed-`K` candidate integral by the
+closed-neighbor-union density mass to power `K.card`, multiplied by the exact
+product-density integral on `D_(n - K.card)^epsilon`.  It uses full
+nonoverlap only to retain complement nonoverlap; selected-selected and
+selected-complement constraints are dropped in the upper bound.  This is a
+visible weakening of the integration domain, not an assumption or a pointwise
+repair.  The cases `n = 0`, `K = empty`, and `H1 = empty` remain in scope, and
+their empty products or zero-coordinate sectors are not absorbed.
+
+The theorem does not instantiate the integrated cardinality majorant `B`,
+derive a local-mass bound or the printed third line of (5.81), construct
+paper parameters, identify `f_A(0)` with `f0`, or connect the candidate to the
+full equation-(5.79) integrand.  Activity and partition-function algebra,
+factorial tails, forests, cumulants, Proposition 5.18, and the zero-time rate
+remain separate.  Seven implementation declarations are private and are not
+registered.  The closed `<=` contact convention is retained, so the source
+contact-branch and phase-`z` versus spatial-position ambiguities are not
+resolved here.
+
+The source has SHA-256
+`67a92041dd56e5bb745b16e2868693e02ae1d678a2b86f2ced3216a5fc1723e2`
+and is 358 lines and 15999 bytes.
