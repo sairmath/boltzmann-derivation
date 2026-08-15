@@ -12434,7 +12434,8 @@ excludes `H1 = empty`, because the literal `k = 0` factorial tail has the
 already frozen positive remainder; this endpoint neither deletes nor absorbs
 that branch.  The separate Estimates checkpoint below now proves the exact
 empty-candidate normalization, but this nonempty Main endpoint does not
-consume it; an all-subsets Main wrapper remains downstream at this checkpoint.
+consume it.  At that checkpoint an all-subsets Main wrapper remained
+downstream; the later wrapper below now combines the two exact branches.
 `LatticeBallsCover d` also remains substantive and is currently
 constructible exactly for `d <= 4`, so the paper's all-dimensional caller is
 still blocked.  The complete initial-data premise remains downstream of the
@@ -12487,8 +12488,8 @@ This is a separate exact branch for the library's equation-(5.80) candidate.
 It does not prove or repair the false printed `k = 0` factorial-tail estimate
 in (5.82): that literal tail remains `exp (sqrt epsilon) > 1`.  Instead, the
 candidate series is normalized directly, bypassing that invalid scalar route.
-At this checkpoint the identity is not yet combined with the nonempty Main
-threshold into an all-subsets endpoint.
+At that checkpoint the identity was not yet combined with the nonempty Main
+threshold; the later all-subsets endpoint below now performs that case split.
 
 No theorem identifies this candidate with the full equation-(5.79) integrand
 or `f_A(0)`, supplies its external retained, cross, sign, Penrose, forest, or
@@ -12502,3 +12503,50 @@ The reviewed source
 `Boltzmann/Estimates/Proposition518Equation580EmptyCandidate.lean` has SHA-256
 `57e3d60ff4f3ba130a4d45ebe90253999abea7a6bf8666baf3d7d8e9f5e7fc84`,
 98 lines, and 4394 bytes.
+
+## One fixed-scale threshold now covers every capped retained subset
+
+`exists_pos_grandCanonicalWeightedEquation580PaperCandidateSeries_le_rpow_fixedScales`
+removes exactly the nonemptiness premise from the preceding corrected
+candidate threshold.  It keeps natural `d` and `L`, real `beta` and `B0`, and
+their side conditions before one positive `epsilon0`; compatible parameters,
+their exact `L` equality and epsilon comparison, every retained subset with
+`H1.card <= parameters.A 0`, the paper configuration, gradient predicate,
+`LatticeBallsCover d`, normalized density, and complete concrete initial-data
+premise all remain later quantifiers.  The epsilon is the same positive
+`parameters.epsilon` throughout.
+
+The threshold is exactly the one supplied by the nonempty endpoint, hence
+ultimately the minimum of its corrected-local and nonempty-tail thresholds.
+No additional empty-branch threshold is introduced.  If `H1` is nonempty,
+the proof supplies `1 <= H1.card` and calls that endpoint unchanged.  If
+`H1` is empty, the exact EmptyCandidate theorem rewrites the entire weighted
+left side to one, while `H1.card = 0` rewrites the right side to
+`ENNReal.ofReal (epsilon^0) = 1`.  Thus the empty branch bypasses the false
+printed `k = 0` factorial tail rather than deleting its positive remainder or
+claiming that its inequality holds.
+
+The complete outer `n`-series, including `n = 0`, is preserved in both
+branches.  “Every retained subset” means every subset satisfying the explicit
+`A 0` cardinality cap; it does not construct such a subset or its cap proof.
+The common interface also retains the cover and concrete initial-data package
+even though the empty proof branch does not use them.  The cover remains
+available in the current representation exactly for `d <= 4`, so this is not
+an unconditional all-dimensional theorem, and the zero-time and closed-time
+capstones still omit the initial-data package.
+
+This closes only the all-subsets split for the corrected equation-(5.80)
+candidate.  It neither identifies that candidate with the full
+equation-(5.79) integrand or `f_A(0)` nor proves or repairs the printed
+comparison after (5.81).  It constructs no hierarchy, compatible parameter
+record, subset, cover, configuration, density, or initial-data input, and it
+supplies no missing external retained, cross, sign, Penrose, forest, cumulant,
+or pointwise-to-correlation factor.  The remaining paper thresholds and
+allowed dependencies, Proposition 5.18, `ZeroTimeCorrelationBound`, and the
+full Theorem 1 conclusion remain open.
+
+The reviewed source
+`Boltzmann/Main/Proposition518Equation582CorrectedCandidateAllSubsets.lean`
+has SHA-256
+`b1def86c0a65e8b81e9f96c7c3443c486c62ef016caa1269e09c8daf6dc4ef9e`,
+97 lines, and 4853 bytes.

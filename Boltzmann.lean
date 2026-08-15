@@ -586,6 +586,7 @@ import Boltzmann.Main.FinalLayerRateBridge
 import Boltzmann.Main.FinalLayerRateThresholdBridge
 import Boltzmann.Main.PositiveTimeContextFamily
 import Boltzmann.Main.Proposition518Equation581CorrectedCandidate
+import Boltzmann.Main.Proposition518Equation582CorrectedCandidateAllSubsets
 import Boltzmann.Main.Proposition518Equation582CorrectedCandidateThreshold
 import Boltzmann.Main.Proposition518InitialCloseUnion
 import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
