@@ -9777,3 +9777,37 @@ and its own integrability hypothesis.  No statement relating mass at time `t` to
 mass at time `0` exists yet.
 
 Proposition 5.12 remains open.
+
+## Mass conservation for a mild solution
+
+The total mass of a mild solution is constant on its interval.  Both halves were
+proved separately several steps ago; this combines them along the Duhamel
+identity, and the two remaining ingredients went in as planned.
+
+The interchange between the phase integral and the Duhamel time integral turned
+out to need no special handling: Mathlib carries a mixed Fubini for exactly the
+case where one integral is an interval integral, so the statement is that lemma
+read backwards, with its product integrability as an explicit hypothesis.  With
+that and the back-transport result, the collision term vanishes at every time,
+and the transport term carries the initial mass unchanged.
+
+The result is stated with every analytic obligation visible, and there are
+seven.  Measurability of each time slice, integrability of the gain and loss
+terms at each time and position, and product integrability of the collision
+operator are what the collision half needs.  The mixed-Fubini integrability is
+what the interchange needs.  Integrability of the two summands is what splitting
+the integral of a sum needs.  None of these is supplied by anything in the
+development -- no solution is constructed anywhere -- so none is derived, and
+the theorem asks for exactly what its proof uses.
+
+That the hypothesis list is long is the honest outcome rather than a defect.
+Each entry corresponds to a step that would otherwise be an unstated assumption,
+and the alternative would have been to bundle them into a structure whose fields
+a reader has to open to see what is being assumed.
+
+What this is not: a statement about the paper-facing solution predicate, which
+relates to the mild one in one direction only, or about the hard-sphere
+correlation functions, which is where Proposition 5.12 lives.  It is mass
+conservation for the Boltzmann equation in its mild form.
+
+Proposition 5.12 remains open.

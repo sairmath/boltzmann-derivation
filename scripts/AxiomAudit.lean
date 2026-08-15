@@ -4592,3 +4592,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.integral_collisionOperator_phase_eq_zero
 #print axioms Boltzmann.HardSphere.integral_collisionOperator_backTransport
 #print axioms Boltzmann.HardSphere.integral_collisionOperator_backTransport_eq_zero
+#print axioms Boltzmann.HardSphere.integral_mildDuhamel_swap
+#print axioms Boltzmann.HardSphere.integral_mildDuhamelIntegrand_eq_zero
+#print axioms Boltzmann.HardSphere.mildBoltzmannSolution_mass_conservation
