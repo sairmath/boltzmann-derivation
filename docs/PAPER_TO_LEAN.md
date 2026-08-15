@@ -2769,15 +2769,14 @@ The source is frozen at 100 lines and 4263 bytes with SHA-256
 | Proposition 5.18, the specific set `K` in the prose before (5.80) | `Boltzmann.Estimates.equation580PaperNeighborSet`, `Boltzmann.Estimates.equation580PaperNeighborSet_map_eq_retainedTailNeighborSet`, `Boltzmann.Estimates.retainedTailNeighborSet_card_eq_equation580PaperNeighborSet_card` | Defines the exact selected tail-neighbor set on the one-based carrier and proves its map and cardinality agree with the generic canonical-tail set.  This `K` is not the arbitrary powerset variable in the RHS sum. |
 | Equations (5.73), (5.79)--(5.80), on simultaneous nonzero support | `Boltzmann.Estimates.three_mul_initialLinkUpsilon_mul_H1_card_le_equation580PaperNeighborSet_card_of_support` | Specializes the support-aware packing theorem to the literal `H1` subtype and tail interval, preserving `0 < d`, `0 < epsilon`, the two nonzero candidate boundaries, and the exact conclusion `3 * upsilon * |H1| <= |K|`. |
 
-This closes the finite-carrier equivalences and the selected-`K` cardinality
-bridge only.  No production theorem proves the selected term's right-hand
-product equals one, embeds it into the nonnegative sum over all admissible
-subsets, or assembles the external nonoverlap zero/nonzero branches into the
-full pointwise inequality (5.80).  No tracked equation-(5.79) expression is
-identified.  The implementation projects configurations to spatial
-positions and explicitly records that this does not settle equation (5.73)'s
-`z` versus position ambiguity.  The forest, cumulant, (5.81)--(5.82),
-Proposition-5.18, and zero-rate obligations are unchanged.
+This carrier-only checkpoint closed the finite equivalences and selected-`K`
+cardinality bridge.  At that checkpoint no production theorem yet proved the
+selected term's product was one, embedded it into the nonnegative powerset
+sum, or assembled the external nonoverlap zero/nonzero branches.  The later
+candidate-pointwise checkpoint below closes those finite-sum steps without
+identifying any tracked equation-(5.79) expression.  The implementation
+projects configurations to spatial positions and explicitly records that
+this does not settle equation (5.73)'s `z` versus position ambiguity.
 
 The source is frozen at 222 lines and 9929 bytes with SHA-256
 `dd16cee7b1d174ed3a8a42a68a409332827dc396e289ba2a685ee1d294a991c1`.
@@ -2801,3 +2800,25 @@ rate.
 
 The source is frozen at 82 lines and 3796 bytes with SHA-256
 `26e843358c17bc27fc6ebc30ee652678ad0623349ad33e81af045c11246c8fc1`.
+
+### Candidate powerset sum and external-support pointwise boundary for (5.80)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.80), sum over `K subset [s+1:s+n]` with `3 * upsilon * |H1| <= |K|` | `Boltzmann.Estimates.equation580PaperCandidateSubsetSum`, `Boltzmann.Estimates.equation580PaperCandidateSubsetSum_eq` | Defines an ENNReal candidate over the literal tail-carrier powerset and exposes the exact real-cardinality filter and product of non-strict `distance <= epsilon` factors.  The name and theorem deliberately say candidate rather than identify a tracked RHS. |
+| The specific neighbor set chosen in the prose immediately before (5.80) | `Boltzmann.Estimates.equation580PaperNeighborSet_candidateProduct_eq_one` | Proves every right-hand factor for that selected set is one, hence its finite product is one.  This identity needs neither positive dimension nor positive epsilon. |
+| The external `1_{H1 not~ H1}` factor in (5.79) and the desired replacement in (5.80) | `Boltzmann.Estimates.equation580PaperCandidateSubsetSum_pointwise_of_external_nonoverlap` | Keeps the candidate external factor on both sides.  Its zero branch is literal; under `0 < d` and `0 < epsilon`, the nonzero branch uses packing to embed the selected value-one term in the nonnegative sum.  It is not the bare unconditional printed inequality. |
+
+These declarations are intended for a later insertion into a formalized
+nonnegative version of the page-55 calculation.  No tracked equation-(5.79)
+integrand or RHS sum exists, and no equality between the candidate and such
+an object is asserted.  The cross nonoverlap factor, Penrose factor, signs,
+integration domain, density tensor, and integration are not transported.
+There is no reindexing by
+`|K| = m`, complement-domain factorization, or bridge to the next-page
+estimate.  The spatial-position interpretation leaves the `z` notation
+ambiguity unresolved.  Equations (5.81)--(5.82), forests, cumulants,
+Proposition 5.18, and the zero-time rate remain open.
+
+The source is frozen at 281 lines and 12643 bytes with SHA-256
+`86df7a4a05e8c65a76c75ae80defbadd8540b5c99911ab339142d8ed389f56d5`.

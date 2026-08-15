@@ -907,15 +907,15 @@ the existing retained-pair and tail-coverage candidate indicators; its exact
 conclusion is
 `3 * initialLinkUpsilon d * H1.1.card <= equation580PaperNeighborSet.card`.
 
-This freeze closes only the explicit finite carriers and the selected-`K`
-cardinality specialization.  It does not prove that the selected `K` has
-right-hand product one, embed that term into the sum over all admissible
-subsets, or assemble the external zero and nonzero cases into the full
-pointwise inequality (5.80).  No tracked equation-(5.79) object is identified.
-The boundary projects phase points to positions as a conservative candidate
-interpretation and explicitly does not resolve equation (5.73)'s `z` versus
-spatial-position notation ambiguity.  No forest, cumulant, (5.81)--(5.82),
-Proposition 5.18, or zero-time rate is frozen.
+This carrier freeze closed only the explicit finite types and selected-`K`
+cardinality specialization.  At that checkpoint it did not yet prove that
+the selected `K` has right-hand product one, embed that term into the sum over
+all admissible subsets, or assemble the external zero and nonzero cases.  The
+subsequent candidate-pointwise freeze below closes those finite-sum steps but
+still identifies no tracked equation-(5.79) object.  The carrier boundary
+projects phase points to positions as a conservative candidate interpretation
+and explicitly does not resolve equation (5.73)'s `z` versus spatial-position
+notation ambiguity.
 
 The source is frozen at 222 lines and 9929 bytes with SHA-256
 `dd16cee7b1d174ed3a8a42a68a409332827dc396e289ba2a685ee1d294a991c1`.
@@ -957,6 +957,50 @@ is frozen.
 
 The source is frozen at 82 lines and 3796 bytes with SHA-256
 `26e843358c17bc27fc6ebc30ee652678ad0623349ad33e81af045c11246c8fc1`.
+
+## Candidate equation-(5.80) powerset and pointwise freeze
+
+The following four declarations are frozen:
+
+- `Boltzmann.Estimates.equation580PaperCandidateSubsetSum`;
+- `Boltzmann.Estimates.equation580PaperCandidateSubsetSum_eq`;
+- `Boltzmann.Estimates.equation580PaperNeighborSet_candidateProduct_eq_one`;
+- `Boltzmann.Estimates.equation580PaperCandidateSubsetSum_pointwise_of_external_nonoverlap`.
+
+Their source map is Proposition 5.18 on printed page 55, the candidate
+relations from equation (5.73), the external retained-pair factor in (5.79),
+and the complete finite subset sum printed in (5.80).  The public definition
+returns ENNReal and quantifies `H1`, the retained paper configuration, the
+tail configuration, and epsilon on the already frozen literal carriers.  Its
+representation theorem is exactly the sum over
+`Finset.univ.powerset.filter` with real cutoff
+`3 * initialLinkUpsilon d * (H1.1.card : Real) <= (K.card : Real)` and the
+finite product of non-strict `distance <= epsilon` candidate factors.  Seven
+generic implementation declarations remain private and are absent from the
+registry.
+
+The selected-neighbor theorem states that the literal product over
+`equation580PaperNeighborSet` equals one; it requires no positivity premise.
+The final pointwise theorem fixes `0 < d` and `0 < epsilon`.  It retains the
+same `retainedPairwiseNonoverlapIndicator` on both sides: the zero branch is
+literal, and the nonzero branch uses the selected value-one term together
+with the frozen packing cardinality bound.  Its conclusion is an ENNReal
+inequality for the public candidate sum, not the bare unconditional statement
+printed as (5.80).
+
+This candidate is intended for a later connection to a formalized
+nonnegative version of the page-55 calculation.  No tracked equation-(5.79)
+integrand or RHS sum is identified, and no equality between the candidate and
+such an object is frozen.  The cross nonoverlap factor, Penrose factor, signs,
+integration domain, density tensor, and integration step are absent.  No
+theorem reindexes the sum by
+`|K| = m` or factors the complement-domain integral.  The spatial-position
+interpretation does not resolve equation (5.73)'s `z` notation ambiguity.
+Equations (5.81)--(5.82), forest and cumulant estimates, Proposition 5.18, and
+the zero-time rate remain open.
+
+The source is frozen at 281 lines and 12643 bytes with SHA-256
+`86df7a4a05e8c65a76c75ae80defbadd8540b5c99911ab339142d8ed389f56d5`.
 
 ## Freeze protocol
 
