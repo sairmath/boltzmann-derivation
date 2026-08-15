@@ -518,8 +518,11 @@ this freeze:
    nonempty `H1`, this comparison has the wrong exponent direction.  The
    surrounding route also uses Definition 1.6, `A0`, and sufficiently small
    epsilon although Proposition 5.18 only cites the initial assumption
-   (1.7).  Replacing the printed estimate by a geometric smallness argument
-   would be a mathematical repair, so none is made.
+   (1.7).  At this source-audit freeze, replacing the printed estimate by a
+   geometric smallness argument would have been a mathematical repair, so
+   none was made.  The later initial close-union freeze proves a distinct
+   conditional corrected auxiliary estimate without changing or validating
+   the printed comparison.
 5. Equation (5.82) uses
    `sum_{m >= 3 nu |H1|} epsilon^(m/2) / m! <= epsilon^(nu |H1|)`.
    For `H1` empty, the left side is `exp (sqrt epsilon) > 1` while the right
@@ -687,6 +690,188 @@ remain unchanged.  Proposition 5.18 and the zero-time rate are not proved.
 
 The source is frozen at 141 lines and 6104 bytes with SHA-256
 `ae05075cef20b42ae970401805fcb6e63d9ad5c4df9c1d174909df03c5375a75`.
+
+## Conditional equation-(5.80) packing freeze
+
+The following three declarations are frozen:
+
+- `Boltzmann.Estimates.retainedTailNeighborSet`;
+- `Boltzmann.Estimates.fintype_card_le_three_pow_of_separated_and_near`;
+- `Boltzmann.Estimates.three_mul_initialLinkUpsilon_mul_retained_card_le_neighborSet_card`.
+
+Their source map is Definition 1.6(3), Proposition 5.18 on printed pages
+55--56, and equations (5.79)--(5.80).  For generic finite retained and tail
+label types `P` and `Q`, `retainedTailNeighborSet` is exactly the finite set
+of `q : Q` for which some `p : P` has distance at most `epsilon`.  The
+intended paper specialization takes `P` to the subtype selected by `H1` and
+`Q` to the tail interval `[s+1:s+n]`; this freeze does not yet construct the
+finite equivalences that identify those page-level carriers.
+
+The packing theorem quantifies `d`, then assumes `0 < d`, fixes a finite type
+`P`, its center map and a fixed center, and then assumes `0 < epsilon`,
+pairwise separation by at least `epsilon`, and nearness to the fixed center by
+at most `epsilon`.  Its conclusion is `Fintype.card P <= 3^d`.  The proof uses
+pairwise-disjoint open balls of radius `epsilon / 2` contained in an open ball
+of radius `3 * epsilon / 2`, so the exact volume ratio is `3^d`.
+
+The final theorem fixes finite `P` and `Q`, their retained and tail position
+maps, and positive `epsilon`; it assumes the same retained separation and
+then coverage of every retained label by some tail label.  Its conclusion is
+the real-valued inequality
+`3 * initialLinkUpsilon d * Fintype.card P <= |K|`.  The normalization is
+exactly Definition 1.6(3): the private algebraic bridge proves
+`3 * initialLinkUpsilon d = (3^d)^{-1}` before finite double counting is
+applied.  Dimension zero is excluded by the public `0 < d` premise, while the
+paper's `d >= 2` regime is included.
+
+This freezes only the conditional packing and cardinality core.  In the
+paper route, retained separation is available on the nonzero support of the
+external nonoverlap factor surrounding (5.79), and coverage is available
+when the left product in (5.80) is nonzero.  No declaration here proves those
+indicator-to-hypothesis implications or the unconditional pointwise
+inequality printed as (5.80).  No forest or cumulant expansion,
+(5.81)--(5.82) estimate, Proposition 5.18, or zero-time rate is frozen, and
+at this packing-only freeze the existing seven source-obstacle statuses
+remained unchanged.
+
+The source is frozen at 254 lines and 10844 bytes with SHA-256
+`e1cd6e72341b341bc16dd18da29a0b9d7986fb650163c66c1cceb5941265563e`.
+
+## Conditional Proposition-5.18 initial close-union freeze
+
+The following four declarations are frozen:
+
+- `Boltzmann.Main.aeSpatialDensityBound_of_bolNormBounded`;
+- `Boltzmann.Main.aeSpatialDensityBound_of_concreteMainInitialDataAssumptions`;
+- `Boltzmann.Main.lintegral_initialCloseUnion_le_of_bolNormBounded`;
+- `Boltzmann.Main.exists_pos_initialCloseUnion_lintegral_le_rpow_of_mainInitialData`.
+
+Their source map is Theorem 1 on printed page 6 and equation (1.17),
+Definition 1.6 and its `B0`, `A0`, and small-epsilon dependency regime, and
+the Proposition-5.18 calculation on printed pages 55--56, especially the
+local integral immediately before and inside equation (5.81).
+
+The first declaration assumes `LatticeBallsCover d` and a finite
+`BolNormBounded beta f0 B0`, and concludes the almost-everywhere spatial-
+density bound with exact constant
+`ENNReal.ofReal B0 * gaussianMass beta d`.  The second consumes the complete
+concrete Main initial-data premise at `(beta,B0)` and obtains the corresponding
+weight-`2*beta` density bound.  Its abstract gradient conjunct is retained in
+that premise but is not used.
+
+The third theorem additionally assumes measurable `f0`, positive dimension,
+a finite anchor set `H`, and an anchor position map.  For an arbitrary real
+epsilon it bounds the `f0` integral over the union of closed
+epsilon-neighborhoods by
+`card(H) * (ofReal B0 * gaussianMass beta d) * ofReal(epsilon)^d` times the
+Euclidean unit-ball volume.  This is the exact corrected local quantity
+`C * card(H) * epsilon^d`; it is not the printed comparison after (5.81).
+
+The threshold theorem fixes `d`, `beta`, `B0`, and `cardLogPower`, followed by
+`2 <= d`, `0 < beta`, and `0 <= B0`, before `exists epsilon0 > 0`.  The finite
+label type, gradient predicate, `LatticeBallsCover d`, probability density,
+complete initial-data premise, anchor set and map, positive actual epsilon,
+epsilon comparison, and
+`card(H) <= |log epsilon|^cardLogPower` all follow the threshold.  Its
+conclusion is the closed-neighborhood integral bound
+`<= ofReal(epsilon^(d-1/2))`.  The fixed polylogarithm is absorbed by the
+already proved scalar threshold lemma; no epsilon-dependent exponent is
+chosen before the threshold.
+
+The cover premise is substantive.  The frozen theorem
+`latticeBallsCover_iff_dimension_le_four` identifies it with `d <= 4`, so the
+current route supplies no caller for paper dimensions `d >= 5`.  No bridge
+from Definition 1.6's `A0` cap to the fixed `cardLogPower` comparison was
+proved at this B0-only freeze.  The current zero-time and closed-time
+capstones do not carry `initialDataAssumptions`, and this checkpoint does not
+change their APIs.  Consequently no cumulant or forest estimate, rate,
+Proposition 5.18, pointwise equation (5.80), complete equation (5.81), or
+zero-time boundary is frozen.
+
+The source is frozen at 242 lines and 10957 bytes with SHA-256
+`55c40a637f5610b5e676030b1c3b32258b6bef1e41b7902782ecf6cd971121c0`.
+
+## Restricted equation-(5.80) nonzero-support freeze
+
+The following five declarations are frozen:
+
+- `Boltzmann.Estimates.retainedPairwiseNonoverlapIndicator`;
+- `Boltzmann.Estimates.retainedTailCoverageIndicator`;
+- `Boltzmann.Estimates.retainedPairwiseNonoverlapIndicator_ne_zero_iff`;
+- `Boltzmann.Estimates.retainedTailCoverageIndicator_ne_zero_iff`;
+- `Boltzmann.Estimates.three_mul_initialLinkUpsilon_mul_retained_card_le_neighborSet_card_of_support`.
+
+Their source map is equation (5.73), the external retained-nonoverlap factor
+and internal coverage product in (5.79), and the packing implication before
+(5.80).  `retainedPairwiseNonoverlapIndicator` is an ENNReal-valued candidate
+`0`/`1` boundary for the condition
+`forall p != q, epsilon <= dist(retained p,retained q)`.
+`retainedTailCoverageIndicator` is the finite product over retained labels of
+candidate `0`/`1` factors for
+`exists q, dist(retained p,tail q) <= epsilon`.  These are the exact two
+non-strict directions printed in (5.73).
+
+The two `ne_zero_iff` theorems identify nonvanishing with those respective
+propositions, including the empty-carrier cases.  The final consumer fixes
+positive dimension and positive epsilon, assumes both candidate boundaries
+are nonzero, and concludes the already frozen real-valued cardinal bound
+`3 * initialLinkUpsilon d * card(P) <= |K|`.
+
+This theorem is restricted to the simultaneous nonzero support.  In the
+paper expression the retained-pair factor remains outside the tail integral
+in (5.79), and a zero external factor makes the full term vanish; no bare
+pointwise version of (5.80) is asserted.  The selected molecule
+`initialLinkFactor` is not the coverage indicator, because its far branch is
+positive for positive epsilon.
+
+The generic finite types `P` and `Q` are not yet connected by explicit
+equivalences to the page-level `H1` subtype and interval `[s+1:s+n]`.  No
+declaration identifies these candidates with an existing equation-(5.79)
+object, reindexes the sum over `K`, or assembles the full pointwise zero and
+nonzero branches.  The use of positions does not resolve equation (5.73)'s
+`z` notation ambiguity.  No forest, cumulant, (5.81)--(5.82), Proposition
+5.18, or zero-time rate conclusion is frozen.
+
+The source is frozen at 108 lines and 4830 bytes with SHA-256
+`1b292378acdc481f13dc47af0e17f7c7fd0c962437a8ba583eb796cc5cc5963a`.
+
+## Fixed-scale Proposition-5.18 A0 logarithmic-cap freeze
+
+The following two declarations are frozen:
+
+- `Boltzmann.Estimates.proposition518_A_zero_cast_le_absLog_rpow_fixedScales`;
+- `Boltzmann.Estimates.proposition518_finset_card_cast_le_absLog_rpow_of_le_A_zero_fixedScales`.
+
+Their source map is Definition 1.6(3), equation (1.32), and Proposition
+5.18's initial condition `|Q0| <= A0`.  Iterating
+`Lambda_ell = A_ell^(10*d)` and
+`A_(ell-1) = Lambda_ell^(10*d)` from `L` to zero gives the exact natural
+exponent `((10*d)^2)^L`.  The source preserves that exponent in `Nat` and
+casts it to `Real` only at the outer `Real.rpow` use.
+
+The terminal comparison is exactly
+`A_terminal_cast_le_log : (A L : Real) <= |log epsilon|`.  This is the lower
+floor direction derived from `A_terminal_spec`; neither public theorem
+asserts `A L = |log epsilon|` or changes the natural cap representation.  The
+first theorem fixes `d` and `L`, then quantifies a later parameter block and
+assumes `DimensionCompatible d` and `parameters.L = L`.  Its conclusion is
+the real inequality
+`(A 0 : Real) <= |log epsilon| ^ (((10*d)^2)^L : Real)`.
+
+The second theorem keeps the same order and additionally quantifies a finite
+set `H` with the natural premise `H.card <= A 0`.  It concludes the same
+fixed-polylog bound for `(H.card : Real)`.  The cardinality premise is
+consumed rather than proved.
+
+No declaration chooses `d`, `L`, or the Definition-1.6 hierarchy, constructs
+a compatible parameter block, connects a page-level retained carrier to
+`A0`, or proves a forest, cumulant, Proposition-5.18, or printed-(5.81)
+conclusion.  The B0 close-union API can consume the resulting fixed exponent,
+but no public one-stop theorem currently composes the two checkpoints.  The
+dimension-five lattice-cover obstruction is unchanged.
+
+The source is frozen at 100 lines and 4263 bytes with SHA-256
+`3262a5142dbc45524bf00124937765f2331214b10b67f280cfc8584dd83aeb68`.
 
 ## Freeze protocol
 
