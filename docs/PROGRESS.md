@@ -10568,3 +10568,28 @@ error, nonempty-subset, tensor replacement, and excluded-overlap bounds in the
 paper's exact range, then connect that bound to the final indicator-weighted
 equation-(1.18) norm.  The qualitative "negligible" judgements in Steps 2 and 4
 remain unquantified by the paper and are not silently promoted to inequalities.
+
+## The empty cumulant is now separated in the page-62 `L1` estimate
+
+`Boltzmann.Estimates.truncatedCorrelationApproximationTensorGap_le` consumes
+equation (3.15) and the discrete-layer convention `E_empty = 1`.  It identifies
+the empty-subset summand with the full tensor of `f^A`, removes that summand, and
+bounds the remaining extended `L1` gap by the exact finite sum over
+`H.Nonempty` plus `layerErrorNorm`.
+
+The public summation carrier is the paper carrier
+`H : PaperLabelSubset s` filtered by `H.1.Nonempty`.  A private equality bridges
+this carrier to the implementation's erasure of the unique empty subset.  The
+complement exponent remains the literal cardinality of `[s] \ H`; it is not
+silently rewritten to an arithmetic surrogate.  The theorem asks for
+measurability only of `f^A` and the nonempty cumulants, so no measurability of
+the empty cumulant or the total error is added.
+
+This inequality is derived from (3.15); it is not printed verbatim on page 62.
+It supplies the structural triangle inequality used by Steps 2 and 4, but it
+does not call their terms negligible, choose an epsilon threshold, substitute
+Proposition 6.2, compare `f^A` with the solution, or introduce the excluded-
+overlap indicator.  The next theorem-facing task is to specialize this bound at
+the final layer and combine the already quantified Step-1, Step-3, and Step-5
+bounds while leaving the paper's two qualitative negligibility judgements
+explicit.

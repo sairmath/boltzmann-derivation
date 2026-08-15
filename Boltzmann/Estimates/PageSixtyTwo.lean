@@ -490,6 +490,202 @@ theorem lintegral_cumulantSum_le {ctx : MainEstimateContext d} {ell s : ℕ}
   · refine le_of_eq (Finset.sum_congr rfl fun H _ ↦ ?_)
     exact lintegral_cumulantTerm_eq H hfA (hE H)
 
+/-! ## Separating the empty cumulant -/
+
+/-- The canonical empty member of the paper subset carrier. -/
+private def emptyPaperLabelSubset (s : ℕ) : PaperLabelSubset s :=
+  ⟨∅, by simp [paperParticleLabelSet]⟩
+
+@[simp] private theorem emptyPaperLabelSubset_val (s : ℕ) :
+    (emptyPaperLabelSubset s).1 = ∅ := rfl
+
+private theorem paperLabelSubset_ne_empty_iff_nonempty
+    {s : ℕ} (H : PaperLabelSubset s) :
+    H ≠ emptyPaperLabelSubset s ↔ H.1.Nonempty := by
+  constructor
+  · intro hne
+    rw [Finset.nonempty_iff_ne_empty]
+    intro hval
+    apply hne
+    apply Subtype.ext
+    simpa using hval
+  · intro hnonempty hEq
+    apply (Finset.nonempty_iff_ne_empty.mp hnonempty)
+    simpa using congrArg Subtype.val hEq
+
+private theorem erase_emptyPaperLabelSubset_eq_filter_nonempty (s : ℕ) :
+    Finset.univ.erase (emptyPaperLabelSubset s) =
+      Finset.univ.filter (fun H : PaperLabelSubset s ↦ H.1.Nonempty) := by
+  ext H
+  simp only [Finset.mem_erase, Finset.mem_univ, and_true,
+    Finset.mem_filter, true_and, paperLabelSubset_ne_empty_iff_nonempty]
+
+private theorem
+    truncatedCorrelation_sub_emptyTensor_eq_nonemptyCumulantSum_add_totalError
+    {ctx : MainEstimateContext d}
+    (ell : CumulantLayerIndex ctx.parameters.L) {s : ℕ}
+    (h315 : Proposition325Equation315 ctx.data)
+    (hEmpty : Proposition325EmptyCumulant ctx.data)
+    (hs1 : 1 ≤ s) (hsA : s ≤ ctx.parameters.A ell.1)
+    (z : PaperConfiguration d s) :
+    ctx.data.truncatedCorrelation s (ctx.parameters.layerTime ell.1) z -
+        oneParticleTensorComplement
+          (ctx.data.fA (ctx.parameters.layerTime ell.1)) ∅ z =
+      (∑ H ∈ Finset.univ.erase (emptyPaperLabelSubset s),
+        oneParticleTensorComplement
+            (ctx.data.fA (ctx.parameters.layerTime ell.1)) H.1 z *
+          ctx.data.cumulant H.1 (ctx.parameters.layerTime ell.1)
+            (restrictPaperConfiguration H z)) +
+        ctx.data.totalError s (ctx.parameters.layerTime ell.1) z := by
+  let term : PaperLabelSubset s → ℝ := fun H ↦
+    oneParticleTensorComplement
+        (ctx.data.fA (ctx.parameters.layerTime ell.1)) H.1 z *
+      ctx.data.cumulant H.1 (ctx.parameters.layerTime ell.1)
+        (restrictPaperConfiguration H z)
+  have hsum : (∑ H : PaperLabelSubset s, term H) =
+      (∑ H ∈ Finset.univ.erase (emptyPaperLabelSubset s), term H) +
+        term (emptyPaperLabelSubset s) := by
+    exact (Finset.sum_erase_add _ _ (Finset.mem_univ _)).symm
+  have hemptyTerm : term (emptyPaperLabelSubset s) =
+      oneParticleTensorComplement
+        (ctx.data.fA (ctx.parameters.layerTime ell.1)) ∅ z := by
+    unfold term
+    change oneParticleTensorComplement
+          (ctx.data.fA (ctx.parameters.layerTime ell.1)) ∅ z *
+        ctx.data.cumulant ∅ (ctx.parameters.layerTime ell.1)
+          (restrictPaperConfiguration (emptyPaperLabelSubset s) z) =
+      oneParticleTensorComplement
+        (ctx.data.fA (ctx.parameters.layerTime ell.1)) ∅ z
+    rw [show ctx.data.cumulant ∅ (ctx.parameters.layerTime ell.1)
+        (restrictPaperConfiguration (emptyPaperLabelSubset s) z) = 1 by
+      exact hEmpty ell
+        (restrictPaperConfiguration (emptyPaperLabelSubset s) z)]
+    simp
+  rw [h315 ell s hs1 hsA z]
+  change (∑ H : PaperLabelSubset s, term H) +
+      ctx.data.totalError s (ctx.parameters.layerTime ell.1) z -
+        oneParticleTensorComplement
+          (ctx.data.fA (ctx.parameters.layerTime ell.1)) ∅ z = _
+  rw [hsum, hemptyTerm]
+  ring
+
+/-- **Page 62: separating the tensor main term in equation (3.15).**
+
+The empty cumulant is exactly one, so the `H = ∅` summand is the full tensor
+power of `f^A`.  After removing that term, the `L^1` gap between the truncated
+correlation and the tensor is bounded by the sum of the factored nonempty
+cumulant terms plus the exact layer-error norm.
+
+This is only the structural inequality used in steps 2 and 4.  It does not
+declare either term negligible, choose an epsilon threshold, or use the later
+indicator and final-time comparisons.  It is derived from equation (3.15),
+rather than being a formula printed verbatim on page 62. -/
+theorem truncatedCorrelationApproximationTensorGap_le
+    {ctx : MainEstimateContext d}
+    (ell : CumulantLayerIndex ctx.parameters.L) {s : ℕ}
+    (h315 : Proposition325Equation315 ctx.data)
+    (hEmpty : Proposition325EmptyCumulant ctx.data)
+    (hs1 : 1 ≤ s) (hsA : s ≤ ctx.parameters.A ell.1)
+    (hfA : Measurable (ctx.data.fA (ctx.parameters.layerTime ell.1)))
+    (hE : ∀ H : PaperLabelSubset s, H.1.Nonempty →
+      Measurable (ctx.data.cumulant H.1
+        (ctx.parameters.layerTime ell.1))) :
+    paperConfigurationL1Norm (fun z : PaperConfiguration d s ↦
+        ctx.data.truncatedCorrelation s (ctx.parameters.layerTime ell.1) z -
+          oneParticleTensorComplement
+            (ctx.data.fA (ctx.parameters.layerTime ell.1)) ∅ z) ≤
+      (∑ H ∈ Finset.univ.filter
+          (fun H : PaperLabelSubset s ↦ H.1.Nonempty),
+        labelConfigurationL1Norm
+            (ctx.data.cumulant H.1 (ctx.parameters.layerTime ell.1)) *
+          (∫⁻ w : Boltzmann.PhasePoint d,
+            ENNReal.ofReal
+              |ctx.data.fA (ctx.parameters.layerTime ell.1) w| ∂volume) ^
+            Fintype.card
+              {label : PaperParticleLabel s // label.1 ∉ H.1}) +
+        layerErrorNorm ctx s ell.1 := by
+  classical
+  let t : Finset (PaperLabelSubset s) :=
+    Finset.univ.erase (emptyPaperLabelSubset s)
+  let g : PaperLabelSubset s → PaperConfiguration d s → ℝ := fun H z ↦
+    oneParticleTensorComplement
+        (ctx.data.fA (ctx.parameters.layerTime ell.1)) H.1 z *
+      ctx.data.cumulant H.1 (ctx.parameters.layerTime ell.1)
+        (restrictPaperConfiguration H z)
+  have ht_nonempty {H : PaperLabelSubset s} (hHt : H ∈ t) :
+      H.1.Nonempty := by
+    change H ∈ Finset.univ.erase (emptyPaperLabelSubset s) at hHt
+    apply (paperLabelSubset_ne_empty_iff_nonempty H).mp
+    exact (Finset.mem_erase.mp hHt).1
+  have hg : ∀ H, H ∈ t → Measurable (g H) := by
+    intro H hHt
+    exact (measurable_oneParticleTensorComplement hfA H.1).mul
+      ((hE H (ht_nonempty hHt)).comp
+        (measurable_restrictPaperConfiguration H))
+  have hsumMeas : Measurable fun z : PaperConfiguration d s ↦
+      ∑ H ∈ t, g H z := by
+    exact Finset.measurable_sum _ fun H hHt ↦ hg H hHt
+  have hpoint : ∀ z : PaperConfiguration d s,
+      ctx.data.truncatedCorrelation s (ctx.parameters.layerTime ell.1) z -
+          oneParticleTensorComplement
+            (ctx.data.fA (ctx.parameters.layerTime ell.1)) ∅ z =
+        (∑ H ∈ t, g H z) +
+          ctx.data.totalError s (ctx.parameters.layerTime ell.1) z := by
+    intro z
+    simpa [t, g] using
+      truncatedCorrelation_sub_emptyTensor_eq_nonemptyCumulantSum_add_totalError
+        ell h315 hEmpty hs1 hsA z
+  have hsumBound :
+      (∫⁻ z : PaperConfiguration d s,
+          ENNReal.ofReal |∑ H ∈ t, g H z| ∂volume) ≤
+        ∑ H ∈ t,
+          labelConfigurationL1Norm
+              (ctx.data.cumulant H.1 (ctx.parameters.layerTime ell.1)) *
+            (∫⁻ w : Boltzmann.PhasePoint d,
+              ENNReal.ofReal
+                |ctx.data.fA (ctx.parameters.layerTime ell.1) w| ∂volume) ^
+              Fintype.card
+                {label : PaperParticleLabel s // label.1 ∉ H.1} := by
+    refine (lintegral_ofReal_abs_sum_le t g fun H hHt ↦ hg H hHt).trans_eq ?_
+    exact Finset.sum_congr rfl fun H hHt ↦
+      lintegral_cumulantTerm_eq H hfA (hE H (ht_nonempty hHt))
+  unfold paperConfigurationL1Norm
+  simp only [hpoint]
+  calc
+    (∫⁻ z : PaperConfiguration d s,
+        ENNReal.ofReal
+          |(∑ H ∈ t, g H z) +
+            ctx.data.totalError s (ctx.parameters.layerTime ell.1) z| ∂volume)
+        ≤ ∫⁻ z : PaperConfiguration d s,
+            (ENNReal.ofReal |∑ H ∈ t, g H z| +
+              ENNReal.ofReal
+                |ctx.data.totalError s
+                  (ctx.parameters.layerTime ell.1) z|) ∂volume := by
+          refine lintegral_mono fun z ↦ ?_
+          rw [← ENNReal.ofReal_add (abs_nonneg _) (abs_nonneg _)]
+          exact ENNReal.ofReal_le_ofReal (abs_add_le _ _)
+    _ = (∫⁻ z : PaperConfiguration d s,
+          ENNReal.ofReal |∑ H ∈ t, g H z| ∂volume) +
+        ∫⁻ z : PaperConfiguration d s,
+          ENNReal.ofReal
+            |ctx.data.totalError s
+              (ctx.parameters.layerTime ell.1) z| ∂volume :=
+      lintegral_add_left' hsumMeas.abs.ennreal_ofReal.aemeasurable _
+    _ ≤ (∑ H ∈ t,
+          labelConfigurationL1Norm
+              (ctx.data.cumulant H.1 (ctx.parameters.layerTime ell.1)) *
+            (∫⁻ w : Boltzmann.PhasePoint d,
+              ENNReal.ofReal
+                |ctx.data.fA (ctx.parameters.layerTime ell.1) w| ∂volume) ^
+              Fintype.card
+                {label : PaperParticleLabel s // label.1 ∉ H.1}) +
+          layerErrorNorm ctx s ell.1 := by
+      exact add_le_add hsumBound le_rfl
+    _ = _ := by
+      rw [show t = Finset.univ.filter
+          (fun H : PaperLabelSubset s ↦ H.1.Nonempty) by
+        simpa [t] using erase_emptyPaperLabelSubset_eq_filter_nonempty s]
+
 end
 
 end Boltzmann.Estimates
