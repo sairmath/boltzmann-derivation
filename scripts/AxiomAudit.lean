@@ -5,6 +5,7 @@ import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
 import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
 import Boltzmann.Estimates.PageSixtyTwoFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoFinalRateConstructors
+import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepFourRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
@@ -4807,3 +4808,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.FinalLayerPaperRateAllocation.of_scalarBounds
 #print axioms Boltzmann.Estimates.exists_pos_finset_sum_ofReal_rpow_le_ofReal_rpow
 #print axioms Boltzmann.Estimates.exists_pos_finalLayerAllocatedPowers_le_paperTheta
+#print axioms Boltzmann.Estimates.exists_pos_ennreal_const_mul_absLog_rpow_mul_rpow_le_rpow
+#print axioms Boltzmann.Estimates.finalStepFiveBudget_terminal_le_of_logPowerScalar
+#print axioms Boltzmann.Estimates.exists_pos_finalStepFiveBudget_terminal_le_epsilonPower

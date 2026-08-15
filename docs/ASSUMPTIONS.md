@@ -3080,3 +3080,11 @@ after it.  This threshold is separate from the still-unconstructed thresholds
 needed to prove the individual Step-2, Step-3, Step-4, and Step-5 scalar gates;
 the formalization does not identify their minimum with a paper-uniform
 `epsilon_0` without an explicit parameter family.
+
+The Step-5 gate itself now has a correctly ordered threshold theorem.  Its
+dimension, positive Maxwellian weight, real amplitude, and target rate are all
+fixed before the threshold, and every compatible context is quantified after
+it.  The only rate condition is `targetRate < d`; the separate requirement
+`paperThetaZero d / 2 < targetRate` remains visible when constructing the final
+allocation.  No sign condition on the amplitude is added at this scalar layer,
+because the exact source expression already uses `ENNReal.ofReal A`.

@@ -71,6 +71,13 @@ gates, a common threshold with the paper's dependency order, the compatible
 family of contexts over all requested times, and the zero-time case remain
 open.  No paper-facing statement is frozen by this scalar lemma.
 
+The exact terminal Step-5 gate now also follows below a threshold fixed before
+the varying context, for every target rate strictly below the dimensional
+power `d`.  The bridge preserves the logarithmic cap and all displayed
+Maxwellian and dimensional constants.  Step 3, Step 4's terminal comparison,
+Step 2's `tau`--`epsilon` hierarchy, their common threshold, and uniform-time
+packaging remain open, so T-1 is still unfrozen.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

@@ -2047,3 +2047,22 @@ allocation rates.  It closes the final sum field once those rates have strict
 gaps above `paperThetaZero d / 2`; it does not establish the individual
 Step-2--5 estimates or the common threshold dependency required by the full
 paper theorem.
+
+### Step-5 logarithmic-cap absorption
+
+`Boltzmann.Estimates.exists_pos_ennreal_const_mul_absLog_rpow_mul_rpow_le_rpow`
+is the generic scalar limit used for page-62 Step 5.  A finite ENNReal constant
+times `|log epsilon|^p epsilon^a` is bounded by `epsilon^rho` below a positive
+threshold whenever `rho < a`.
+
+`Boltzmann.Estimates.finalStepFiveBudget_terminal_le_of_logPowerScalar`
+connects that scalar expression to the exact named Step-5 budget.  The bridge
+uses the recorded floor semantics `(A_L : Real) <= |log epsilon|` and retains
+the factors `A_L^2`, `A`, `(pi/(2 beta))^(d/2)`, `epsilon^d`, and the Euclidean
+unit-ball constant.
+
+`Boltzmann.Estimates.exists_pos_finalStepFiveBudget_terminal_le_epsilonPower`
+then chooses one threshold after fixed `d`, positive `beta`, `A`, and a target
+rate below `d`, but before the context and its epsilon.  This is a derived
+quantitative justification of the Step-5 negligibility mechanism, not a
+formula printed verbatim on page 62 and not yet the global paper threshold.
