@@ -10853,3 +10853,26 @@ choosing the threshold; compatible contexts and their epsilon are quantified
 afterward.  This closes the Step-3 terminal absorption mechanism but does not
 choose a rate above `theta_0/2`, construct the Step-2 or Step-4 gates, merge the
 separate thresholds, or produce the all-time context family of Theorem 1.
+
+## The Step-4 terminal binomial gate now has a uniform threshold
+
+`exists_pos_logCap_twoGapBinomial_le_epsilonPower` controls a source epsilon
+power times
+`(1 + K_1 epsilon^alpha_1 + K_2 epsilon^alpha_2)^n`
+under the natural cap `n <= |log epsilon|`.  The two finite constants and all
+four rates precede the threshold.  Each perturbation contributes at most one
+after multiplication by the logarithmic cap, so the binomial power is bounded
+by `exp 2`; the stronger source power then absorbs that constant.
+
+`finalLayerStepFourTerminalBinomial_le_of_logCapScalar` identifies the generic
+base with the exact terminal common mass bound.  It preserves the closed-ball
+and terminal Gaussian constant, the exponent `9 theta_0 / 10`, and the second
+gain `(Cstar 14)⁻¹`.
+
+`exists_pos_finalLayerStepFourTerminalBinomial_le_epsilonPower` fixes `d`,
+positive `beta`, positive `Cstar 14`, and a target rate below the Step-4 source
+exponent before choosing the threshold.  Compatible contexts and epsilon are
+quantified afterward.  This now constructs the terminal comparison consumed
+by `FinalLayerPaperRateAllocation.of_scalarBounds`; it still does not choose an
+allocation rate above `theta_0/2`, construct the Step-2 hierarchy, merge the
+separate thresholds, or extend the selected-time result uniformly in time.

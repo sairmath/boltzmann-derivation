@@ -6,6 +6,7 @@ import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
 import Boltzmann.Estimates.PageSixtyTwoFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoFinalRateConstructors
 import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
+import Boltzmann.Estimates.PageSixtyTwoStepFourLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepFourRate
 import Boltzmann.Estimates.PageSixtyTwoStepThreeLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
@@ -4815,3 +4816,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.exists_pos_terminalTensorLogCap_le_epsilonPower
 #print axioms Boltzmann.Estimates.finalStepThreeBudget_terminal_le_of_logCapScalar
 #print axioms Boltzmann.Estimates.exists_pos_finalStepThreeBudget_terminal_le_epsilonPower
+#print axioms Boltzmann.Estimates.exists_pos_logCap_twoGapBinomial_le_epsilonPower
+#print axioms Boltzmann.Estimates.finalLayerStepFourTerminalBinomial_le_of_logCapScalar
+#print axioms Boltzmann.Estimates.exists_pos_finalLayerStepFourTerminalBinomial_le_epsilonPower
