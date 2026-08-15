@@ -2337,10 +2337,10 @@ proves it unconditionally for `5 <= d`.  The old
 `finalLayerCorrelationErrorL1_le_explicitBudget` signatures are byte-for-byte
 identical to the preceding checkpoint and are thin wrappers through the
 cover-to-boundary bridge.  Thus existing callers are unchanged.  In
-particular, the downstream FinalRateClosure and Main modules still use those
-old cover-taking APIs until separate boundary-taking variants are added.
-The independent Step-5 excluded-overlap estimate is unchanged, and no
-all-dimensional final theorem is claimed.
+particular, at that checkpoint the downstream FinalRateClosure and Main
+modules still used those old cover-taking APIs pending separate
+boundary-taking variants.  The independent Step-5 excluded-overlap estimate
+was unchanged, and no all-dimensional final theorem was claimed.
 
 The geometry module is frozen at 120 lines and 4584 bytes with SHA-256
 `de12967c90472149e6288e716b4a8ba74fb41f86c35b95f332f6df16f928a5f3`.
@@ -2390,10 +2390,10 @@ remainder boundary in dimensions five and above; they expose it as the exact
 analytic input that replaces the invalid all-dimensional Euclidean cover.
 Step 5 is independent and unchanged.
 
-The fixed-scale generic-rate and canonical-paper-rate threshold wrappers have
-not acquired remainder-boundary variants and continue to use the old cover
-interfaces.  This checkpoint constructs no compatible context, analytic
-estimate, scale or rate choice, final-time representation, zero-time case, or
+At that checkpoint, the fixed-scale generic-rate and canonical-paper-rate
+threshold wrappers had not acquired remainder-boundary variants and continued
+to use the old cover interfaces.  That checkpoint constructed no compatible
+context, analytic estimate, scale or rate choice, final-time representation, zero-time case, or
 uniform-time family.  It therefore does not turn the conditional selected-time
 chain into an unconditional result for `5 <= d` or into Theorem 1.
 
@@ -2402,3 +2402,32 @@ The reviewed rate-closure source has SHA-256
 and is 137 lines and 6584 bytes.  The reviewed Main bridge has SHA-256
 `07b7c83e2ccc76a6d5b0aa0d0347647588b3bbc9da9bf76bc21910c36215ccc4`
 and is 259 lines and 13245 bytes.
+
+### Fixed-scale thresholds through the exact remainder boundary
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6 fixed scales, page-62 scalar allocation, and equation (1.18) | `Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales_of_remainderL1` | Fixes `d`, `L`, `tau`, `beta`, `maxwellianA`, `Cstar 14`, four rates, and their seven strict gaps before choosing `epsilon_0`.  Every compatible context, its epsilon comparison, every analytic input, and the exact final-layer `Proposition61L1RemainderBoundAt` follow the threshold.  The conclusion is the unchanged generated selected-time `epsilon^(paperTheta d)` bound. |
+| Page-62 intermediate rate `(theta + theta_L) / 2` after equation (1.34) | `Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales_paperRates_of_remainderL1` | Uses the existing canonical scalar rate `7 * paperThetaZero d / 10`, so the four rate binders and seven gap proofs are absent.  Fixed scales and constants still precede `epsilon_0`; context, analytic inputs, and the exact remainder boundary remain afterward. |
+
+These new cores replace only the later `LatticeBallsCover d` premise with the
+field-specific remainder boundary.  They neither prove nor manufacture that
+boundary in all dimensions.  The two old threshold declarations keep their
+byte-for-byte signatures and are thin compatibility wrappers: after receiving
+`MainEstimates`, they use its final Proposition-6.1 statement together with
+the visible lattice cover to derive the boundary and invoke the new core.
+This conditional bridge is exact and makes no high-dimensional cover claim.
+The independent Step-5 excluded-overlap component is unchanged.
+
+The threshold order does not construct or choose its fixed inputs.  The new
+cores also construct no context, `MainEstimates`, flow realization or match,
+measurability, finiteness, mass identity, Maxwellian estimate, or proof of the
+remainder boundary.  The old wrappers derive only the boundary under their
+original cover and Proposition-6.1 premises.  Neither route proves
+`tau = t_fin / L`, treats `t = 0`, produces a consistent arbitrary-time
+context family, or establishes Theorem 1's allowed dependencies.
+
+The generic-rate module is frozen at 214 lines and 11261 bytes with SHA-256
+`089753089f563394022f2e95a4137d722ddf66219382709b624b1d114f579a31`.
+The canonical-rate module is frozen at 190 lines and 9941 bytes with SHA-256
+`d28bcd10985fcd9d6d309625ab69ddd04d5405ea519c0db10f1710e40ffe7602`.

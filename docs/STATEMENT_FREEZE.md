@@ -203,10 +203,10 @@ conclusions of those final-assembly variants are unchanged.
 The old `finalLayerCorrelationErrorL1_le_explicit` and
 `finalLayerCorrelationErrorL1_le_explicitBudget` signatures remain
 byte-for-byte identical and are thin wrappers through the cover-to-boundary
-bridge.  Downstream FinalRateClosure and Main endpoints still call those old
-interfaces and therefore retain `LatticeBallsCover d`.  Step 5 is independent
-of this issue and is not altered.  No unconditional result for `5 <= d` is
-frozen.
+bridge.  At that checkpoint, downstream FinalRateClosure and Main endpoints
+still called those old interfaces and therefore retained
+`LatticeBallsCover d`.  Step 5 was independent of this issue and was not
+altered.  No unconditional result for `5 <= d` was frozen.
 
 Accordingly T-1 remains unfrozen.  The reviewed geometry source is 120 lines
 and 4584 bytes with SHA-256
@@ -257,9 +257,9 @@ The three old cover-taking declarations retain byte-for-byte identical
 signatures and are frozen as thin wrappers through the proved
 cover-to-boundary bridge.  The remainder predicate is still an unconstructed
 analytic premise, not an unconditional theorem for `5 <= d`, and the separate
-Step-5 estimate is unchanged.  The fixed-scale threshold wrappers downstream
-still use the old cover interfaces and have no boundary-taking variants in
-this checkpoint.
+Step-5 estimate is unchanged.  At that checkpoint, the fixed-scale threshold
+wrappers downstream still used the old cover interfaces and had no
+boundary-taking variants.
 
 No paper-facing PLAN statement is frozen by these conditional transports.
 They construct neither contexts nor analytic data, choose no scales or rates,
@@ -270,6 +270,41 @@ The frozen rate-closure source is 137 lines and 6584 bytes with SHA-256
 `495689be1ad28fdb9b22824ea64057496ded55265171d83a71c8502b1cab079a`;
 the frozen Main bridge is 259 lines and 13245 bytes with SHA-256
 `07b7c83e2ccc76a6d5b0aa0d0347647588b3bbc9da9bf76bc21910c36215ccc4`.
+
+## Fixed-scale threshold variants with the exact remainder boundary
+
+The following two derived threshold declarations are frozen:
+
+- `Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales_of_remainderL1`;
+- `Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales_paperRates_of_remainderL1`.
+
+The first keeps the generic quantifier chain: fixed dimension, scales,
+constants, four allocation rates, and seven strict gaps precede a positive
+`epsilon_0`; the compatible context, epsilon comparison, analytic and
+representation inputs, and exact final-layer remainder boundary follow it.
+The second uses the already proved canonical page-62 rate, removes the four
+rate and seven gap binders, and otherwise keeps the same threshold-before-
+context order.  Both conclusions are the unchanged exact paper power for the
+generated evolution at the selected final time.
+
+The new cores take `Proposition61L1RemainderBoundAt` as an explicit premise;
+they do not prove it in all dimensions.  The two old `LatticeBallsCover`
+threshold declarations retain byte-for-byte identical signatures.  Their
+wrappers use the supplied `MainEstimates` final Proposition-6.1 fact together
+with the visible cover to derive the boundary and then invoke the new core.
+This is a conditional compatibility proof, not an unconditional result for
+`5 <= d`.  The separate Step-5 estimate is unchanged.
+
+These freezes do not construct the fixed threshold inputs, contexts,
+`MainEstimates`, flows, analytic data, Maxwellian estimates, or boundary
+proofs.  The old wrappers derive only the boundary under their original
+premises.  They do not prove `tau = t_fin / L`, cover `t = 0`, construct an
+arbitrary-time family, or freeze T-1.
+
+The generic-rate source is 214 lines and 11261 bytes with SHA-256
+`089753089f563394022f2e95a4137d722ddf66219382709b624b1d114f579a31`;
+the canonical-rate source is 190 lines and 9941 bytes with SHA-256
+`d28bcd10985fcd9d6d309625ab69ddd04d5405ea519c0db10f1710e40ffe7602`.
 
 ## Freeze protocol
 
