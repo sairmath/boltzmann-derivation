@@ -4715,3 +4715,10 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.layerTime_zero
 #print axioms Boltzmann.Estimates.layerErrorNorm_recursion
 #print axioms Boltzmann.Estimates.layerErrorNorm_le_sum
+#print axioms Boltzmann.Estimates.LatticeBallsCover
+#print axioms Boltzmann.Estimates.latticeCell
+#print axioms Boltzmann.Estimates.latticeCell_eq_prod
+#print axioms Boltzmann.Estimates.iUnion_latticeCell
+#print axioms Boltzmann.Estimates.le_gaussian_mul_bolLocalSup
+#print axioms Boltzmann.Estimates.lintegral_latticeCell_le
+#print axioms Boltzmann.Estimates.lintegral_le_bolNorm
