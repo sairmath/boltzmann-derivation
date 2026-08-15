@@ -234,6 +234,7 @@ import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
 import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
 import Boltzmann.HardSphere.InteractionIndicatorsWitnessIndependence
 import Boltzmann.HardSphere.Lemma56PaperStrengthFactorization
+import Boltzmann.HardSphere.MassConservation
 import Boltzmann.HardSphere.ModifiedDynamics
 import Boltzmann.HardSphere.ODeletionExactClusterRecollision
 import Boltzmann.HardSphere.OrdinaryLocus
