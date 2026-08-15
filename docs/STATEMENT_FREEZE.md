@@ -37,7 +37,11 @@ correlation to `rescaledCorrelation`.  It also contains the reviewed inequality
 from the unrestricted real correlation-to-tensor norm plus the product mass on
 `(D_s^epsilon)^c` to the exact ENNReal equation-(1.18) error.  These are
 representation reviews, not a freeze of Theorem 1: the uniform-time packaging,
-the qualitative Step-2 and Step-4 budgets, and the concrete model remain open.
+the quantitative Step-2 closure, the scalar absorption gates for Steps 3--5,
+and the concrete-model uniform-time conclusion remain open.  The exact Step-4
+finite-subset sum has been reduced to a binomial majorant, but the source's
+unprinted epsilon-smallness threshold is still an explicit premise of its
+paper-rate corollary.
 
 ## Freeze protocol
 

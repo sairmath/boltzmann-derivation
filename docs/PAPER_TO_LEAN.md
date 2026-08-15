@@ -1903,3 +1903,32 @@ The theorem assumes the already formalized `MainEstimates` package, the exact
 `MatchesOriginalFlow` bridge, and explicit measurability, finiteness, mass-one,
 covering, and final Maxwellian essential-supremum inputs.  It does not derive
 those analytic or representation premises.
+
+### Step-4 finite-subset reduction and the missing smallness threshold
+
+The page-62 use of equation (6.3) is mapped by
+`Boltzmann.Estimates.stepFourNonemptySubsetSum_le_binomial`.  Its source-side
+carrier is still the finite family of nonempty `H subset [s]`; the Lean theorem
+proves the exact complement-cardinality bridge and the binomial upper bound
+
+`epsilon^base * (massBound + epsilon^gain)^s`.
+
+This is the explicit combinatorial calculation underlying the prose word
+"negligible".  It is derived from the Step-4 sum and is not printed verbatim on
+page 62.
+
+The companion declaration
+`Boltzmann.Estimates.stepFourNonemptySubsetSum_le_paperTheta_of_terminalAbsorption`
+specializes `base` to `mainEstimateBaseExponent d`, `gain` to
+`(Cstar 14)^{-1}`, and uses the literal range `s <= |log epsilon|` through the
+exact terminal-cap equivalence.  Its remaining premise is the scalar
+comparison of the terminal binomial majorant with
+`epsilon^(paperThetaZero d / 2)`.
+
+Definition 1.6 says that epsilon is chosen sufficiently small after the large
+constants, but it prints no threshold that implies this comparison.  The Lean
+endpoint therefore exposes the comparison rather than adding a project axiom
+or treating qualitative smallness as arithmetic.  Independent scalar
+absorptions are still required for the Step-2 layer sum, the fixed Step-3
+factors, and the Step-5 `s^2` constant before the explicit final-layer budget
+can be collapsed to the paper rate.

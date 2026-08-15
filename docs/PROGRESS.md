@@ -10655,7 +10655,37 @@ or weaken any of them.
 This is the complete explicit final-layer budget, not the final rate theorem.
 The paper only calls the Step-2 and Step-4 expressions negligible, without
 printing the epsilon threshold or constant needed to collapse them to one
-power.  The remaining theorem-facing work is therefore to formalize those two
-quantitative closures and then package the final-layer statement uniformly in
-the requested time interval with the concrete initial law, hard-sphere flow,
-and paper Boltzmann solution connected to the same context.
+power.  The remaining rate work also includes the scalar absorption of the
+fixed Step-3 and Step-5 factors.  Beyond that selected-final-time estimate, the
+uniform statement still requires the concrete initial law, hard-sphere flow,
+and paper Boltzmann solution to be connected to one context at every requested
+time.
+
+## The Step-4 subset sum has an exact binomial reduction
+
+`Boltzmann.Estimates.stepFourNonemptySubsetSum_le_binomial` proves the finite
+combinatorial estimate behind Step 4 on printed page 62.  It starts with the
+literal sum over nonempty `PaperLabelSubset s`, preserves the gain indexed by
+`H.card` and the mass power indexed by the cardinality of `[s] \ H`, and bounds
+it by
+
+`ofReal (epsilon ^ base) * (massBound + ofReal (epsilon ^ gain)) ^ s`.
+
+The proof includes the exact complement-cardinality and powerset bridges.  It
+does not replace the one-based paper carrier by an unreviewed arithmetic sum,
+and positivity of `epsilon` is the only sign condition needed for the real
+power factorization.
+
+`stepFourNonemptySubsetSum_le_paperTheta_of_terminalAbsorption` then uses the
+paper range `s <= |log epsilon|` and `A_terminal_spec` to reduce the desired
+Step-4 paper-rate bound to one scalar inequality at `A_L`.  That terminal
+absorption inequality remains an explicit premise.  The present parameter
+package contains `0 < epsilon < 1` and positivity of the `Cstar` sequence, but
+not the quantitative smallness threshold hidden by Definition 1.6(2), so the
+premise cannot honestly be manufactured from the current fields.
+
+This closes the Step-4 combinatorial reduction, not the final rate.  Step 2
+still lacks a quantitative relation between `tau` and `epsilon`; Step 3 still
+has fixed Maxwellian, ball-volume, mass, and tensor factors to absorb; and Step
+5 still has its explicit `s^2` constant.  Each of those threshold comparisons
+must remain visible until an exact smallness package is supplied.
