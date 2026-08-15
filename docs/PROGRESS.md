@@ -10593,3 +10593,31 @@ overlap indicator.  The next theorem-facing task is to specialize this bound at
 the final layer and combine the already quantified Step-1, Step-3, and Step-5
 bounds while leaving the paper's two qualitative negligibility judgements
 explicit.
+
+## The page-62 estimate now reaches the equation-(1.18) error carrier
+
+`Boltzmann.Estimates.correlationErrorL1_le_paperCorrelationTensorGap_add_excludedOverlap`
+closes the indicator and coordinate seam at the end of page 62.  For the exact
+original-flow correlation supplied by `MatchesOriginalFlow`, it bounds the
+existing ENNReal `correlationErrorL1` by the paper-label real correlation-to-
+full-tensor gap plus the product density's mass on the complement of
+`D_s^epsilon`.
+
+The proof preserves the public convention for infinite ENNReal values.  The
+correlation is pointwise finite by the original-flow bridge, while the product
+density is required finite only almost everywhere; only on that set is the
+symmetric truncated difference identified with a real absolute value.  The
+indicator is split exactly into its zero and one cases, and
+`productDensity * (1 - indicator)` is proved equal to the complement-set
+indicator before integration.  The paper-label norm is transported through
+the existing measure-preserving `[s]`-to-`Fin s` equivalence, with no Jacobian,
+factorial, or rescaling factor.
+
+This is an inequality bridge, not the rate in Theorem 1.  The next production
+step is the fully quantitative final-layer assembly: retain the explicit
+finite Step-2 and Step-4 budgets, insert the Step-1 and Step-3 estimates, and
+apply the existing essential-supremum excluded-overlap bound.  The later Main
+statement still needs a common package linking its estimate context to the
+initial law, original-flow realization, and generated sector evolution for
+every requested final time; arbitrary external `W` cannot be silently
+specialized.

@@ -18,7 +18,7 @@ after both a paper-to-Lean and a Lean-to-paper review pass.
 | Solution premise | a reviewed paper-facing solution predicate for (1.13), initial value `f₀`, and bound (1.16) |
 | Uniform conclusion | all `t ∈ [0,T]` and positive `s : ℕ` with `(s : ℝ) ≤ |log ε|` |
 | Error | the exact rescaled correlation from (1.7)-(1.11) minus the tensor product times `1_{D_s^ε}`, in `L¹(ℝ^(2ds))` |
-| Representation bridges still required | hard-sphere flow, paper solution predicate, excluded-overlap indicator, and the final theorem-level `L¹` realization; the exact correlation pullback and empty-tensor coordinate/`L¹` bridges are now proved |
+| Representation bridges still required | hard-sphere flow, paper solution predicate, and final theorem-level packaging across arbitrary requested times; the exact correlation pullback, empty-tensor coordinate/`L¹`, and excluded-overlap indicator triangle bridges are now proved |
 | Review evidence | source page visually inspected and extracted text cross-checked on 2026-08-06 |
 
 The candidate separates the explicit-rate statement from the printed
@@ -33,9 +33,11 @@ input can influence the threshold.
 The representation ledger now contains exact bridges from the paper's
 one-based `[s]` configurations to `Fin s`, from the empty-complement tensor to
 the ordinary coordinate product, and from the supplied equation-(1.11)
-correlation to `rescaledCorrelation`.  These are representation reviews, not a
-freeze of Theorem 1: the indicator and final theorem-level norm identity remain
-open, and the concrete model is still not frozen.
+correlation to `rescaledCorrelation`.  It also contains the reviewed inequality
+from the unrestricted real correlation-to-tensor norm plus the product mass on
+`(D_s^epsilon)^c` to the exact ENNReal equation-(1.18) error.  These are
+representation reviews, not a freeze of Theorem 1: the uniform-time packaging,
+the qualitative Step-2 and Step-4 budgets, and the concrete model remain open.
 
 ## Freeze protocol
 
