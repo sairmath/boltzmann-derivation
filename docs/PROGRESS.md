@@ -12432,7 +12432,10 @@ termwise estimates.  The conclusion is exactly
 The outer `n = 0` sector is retained.  The explicit nonemptiness premise
 excludes `H1 = empty`, because the literal `k = 0` factorial tail has the
 already frozen positive remainder; this endpoint neither deletes nor absorbs
-that branch.  `LatticeBallsCover d` also remains substantive and is currently
+that branch.  The separate Estimates checkpoint below now proves the exact
+empty-candidate normalization, but this nonempty Main endpoint does not
+consume it; an all-subsets Main wrapper remains downstream at this checkpoint.
+`LatticeBallsCover d` also remains substantive and is currently
 constructible exactly for `d <= 4`, so the paper's all-dimensional caller is
 still blocked.  The complete initial-data premise remains downstream of the
 threshold; its Boltzmann-norm conjunct supplies the local mass estimate while
@@ -12455,3 +12458,47 @@ The reviewed source
 has SHA-256
 `0784969d0291983afb679c5c48725f3eab92589f0ed3018dc6b5b6f27328e175`,
 151 lines, and 7811 bytes.
+
+## The empty retained-set candidate and its normalized series are now exact
+
+`equation580PaperCandidateSubsetSum_eq_one_of_empty` proves that the literal
+finite equation-(5.80) candidate is one whenever the retained label set `H1`
+is empty.  It keeps arbitrary natural `d`, `s`, and `n`, arbitrary real
+epsilon, the paper configuration, and the complete tail configuration.  The
+tail powerset and cutoff are not erased: after `H1.card = 0`, every nonempty
+tail subset has zero candidate product and the unique empty subset contributes
+the empty-product unit.
+
+`equation580PaperCandidateIntegral_eq_lintegral_nonoverlap_of_empty` transports
+that pointwise identity through the already defined candidate integral.  The
+result is exactly the product-density `lintegral` over the unchanged
+hard-sphere nonoverlap sector `D_n^epsilon`.  It requires no dimension,
+epsilon-positivity, measurability, or finiteness premise and retains `n = 0`.
+
+For positive epsilon and a normalized `OneParticleProbabilityDensity`,
+`grandCanonicalWeightedEquation580PaperCandidateSeries_eq_one_of_empty`
+then combines the exact sector representation with the Definition-1.3
+equation-(1.8) partition normalization.  The complete inverse-partition-
+function-weighted sum over every `n`, including `n = 0`, is exactly one.
+The paper configuration remains an explicit argument although its coordinates
+are irrelevant when `H1` is empty.
+
+This is a separate exact branch for the library's equation-(5.80) candidate.
+It does not prove or repair the false printed `k = 0` factorial-tail estimate
+in (5.82): that literal tail remains `exp (sqrt epsilon) > 1`.  Instead, the
+candidate series is normalized directly, bypassing that invalid scalar route.
+At this checkpoint the identity is not yet combined with the nonempty Main
+threshold into an all-subsets endpoint.
+
+No theorem identifies this candidate with the full equation-(5.79) integrand
+or `f_A(0)`, supplies its external retained, cross, sign, Penrose, forest, or
+cumulant factors, or constructs a pointwise-to-correlation bridge.  No
+Proposition 5.18, `ZeroTimeCorrelationBound`, full-time theorem, parameter
+hierarchy, cover, or initial-data package follows.  Formal validity outside
+the paper dimension range makes no geometric or all-dimensional analytic
+claim.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation580EmptyCandidate.lean` has SHA-256
+`57e3d60ff4f3ba130a4d45ebe90253999abea7a6bf8666baf3d7d8e9f5e7fc84`,
+98 lines, and 4394 bytes.

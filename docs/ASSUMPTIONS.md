@@ -4353,7 +4353,10 @@ the gradient conjunct unused.
 
 The theorem keeps the outer `n = 0` sector but explicitly assumes
 `1 <= H1.card`.  Thus the `H1 = empty` / `k = 0` factorial-tail remainder is
-not silently removed or absorbed.  `LatticeBallsCover d` is likewise a real
+not silently removed or absorbed.  The later EmptyCandidate checkpoint below
+proves a separate exact normalization for the candidate series when `H1` is
+empty; this nonempty theorem does not yet consume it.  `LatticeBallsCover d`
+is likewise a real
 premise and has a witness in the current representation exactly when
 `d <= 4`, so no caller for every paper dimension follows.  Neither the
 zero-time nor closed-time context-family capstone currently supplies the
@@ -4372,3 +4375,41 @@ The source has one public theorem and no private declaration.
 The source has SHA-256
 `0784969d0291983afb679c5c48725f3eab92589f0ed3018dc6b5b6f27328e175`
 and is 151 lines and 7811 bytes.
+
+## The empty candidate normalization adds only its visible positivity input
+
+`equation580PaperCandidateSubsetSum_eq_one_of_empty` and
+`equation580PaperCandidateIntegral_eq_lintegral_nonoverlap_of_empty` assume
+only the explicit equality `H1.1 = empty`; all dimensions, particle counts,
+real epsilon values, configurations, and supplied phase density functions are
+otherwise arbitrary.  The pointwise identity is exactly one, and its
+integrated form is the unchanged product-density integral on the nonoverlap
+sector.  No measurability, finiteness, epsilon positivity, or smallness
+premise is hidden.  The `n = 0` sector remains present.
+
+`grandCanonicalWeightedEquation580PaperCandidateSeries_eq_one_of_empty` adds
+exactly `0 < epsilon` and a supplied `OneParticleProbabilityDensity d`, as
+required by the existing Boltzmann--Grad activity sector representation and
+partition normalization.  It keeps `H1`, the proof that it is empty, and the
+paper configuration explicit.  Its conclusion is equality of the complete
+inverse-partition-function-weighted ENNReal series with one; no convergence or
+finite-value assumption is added.
+
+This is not an assumption that the printed `k = 0` factorial-tail remainder
+vanishes.  That literal tail is still formally `exp (sqrt epsilon) > 1` for
+positive epsilon.  The new theorem obtains the empty candidate result through
+exact sector normalization and therefore bypasses, rather than repairs, the
+invalid printed route.  No all-subsets Main threshold consumes this branch at
+this checkpoint.
+
+The source does not identify the candidate with equation (5.79) or `f_A(0)`,
+and adds no external retained, cross, sign, Penrose, forest, cumulant, or
+pointwise-to-correlation premise.  It constructs no parameter hierarchy,
+cover, initial-data package, or correlation model and proves no Proposition
+5.18, zero-time bound, or full Theorem 1 statement.  Formal dimensions outside
+the paper range carry no geometric assertion.  All three declarations are
+public and there is no private declaration.
+
+The source has SHA-256
+`57e3d60ff4f3ba130a4d45ebe90253999abea7a6bf8666baf3d7d8e9f5e7fc84`
+and is 98 lines and 4394 bytes.
