@@ -1872,3 +1872,34 @@ the complement-set direction, and the one-based-to-zero-based coordinate map
 are all proved explicitly.  This declaration supplies no epsilon rate and no
 negligibility judgment; it is the representation and triangle-inequality bridge
 that lets the separately quantified page-62 budgets feed equation (1.18).
+
+### Explicit final-layer page-62 assembly
+
+`Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_explicit` is the direct
+Lean assembly of the five estimates invoked on printed page 62.  It specializes
+the equation-(3.15) decomposition to the final discrete layer, separates the
+empty cumulant using the page-49 convention, applies the stored Proposition
+6.2 and layer-error bounds, compares `f^A` with the final solution, and feeds
+the essential-supremum excluded-overlap estimate through the equation-(1.18)
+indicator bridge.
+
+The result deliberately preserves the two finite expressions that the paper
+describes only as negligible: the nonempty-subset sum and the layer-index sum
+over `1 <= k <= L`.  Its lower endpoint uses Proposition 3.25(3)'s base
+convention `Err(0) = 0`, and its
+`layerFactor` keeps the factor `2` from equation (3.19), which the page-62
+shorthand display omits.  The public range is the paper's terminal condition
+`1 <= s <= A_L`; the required
+earlier caps are proved internally from the exact equation-(1.32) recursive
+parameter identities.  The conclusion is only at `t_fin = L * tau`.  No
+epsilon threshold, hidden constant, `O_{L1}` absorption, or
+uniform-time Theorem-1 conclusion is asserted by this declaration.
+
+The explicit Step-4 finite subset sum is derived from equation (6.3), the exact
+cumulant-term factorization, and the mass bound; it is not a formula printed
+verbatim on page 62.
+
+The theorem assumes the already formalized `MainEstimates` package, the exact
+`MatchesOriginalFlow` bridge, and explicit measurability, finiteness, mass-one,
+covering, and final Maxwellian essential-supremum inputs.  It does not derive
+those analytic or representation premises.
