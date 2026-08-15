@@ -3062,3 +3062,12 @@ input, initial datum, solution, particle number, and time.  No current
 constructor produces a compatible family of estimate contexts and allocations
 with that dependency order, so the uniform theorem cannot be inferred from the
 new conditional capstone.
+
+The allocation itself can now be assembled from scalar gates by
+`FinalLayerPaperRateAllocation.of_scalarBounds`.  The constructor transports a
+generic Step-4 terminal comparison, an existing Step-2 closure, and terminal
+Step-3/5 comparisons down to the selected particle number, then stores the
+supplied five-power sum gate.  It does not discharge any of those scalar
+premises.  In particular, no common threshold uniform in the flow, initial
+datum, solution, particle number, and time has been added to the parameter
+record.
