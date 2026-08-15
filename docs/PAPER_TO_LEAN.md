@@ -2496,13 +2496,48 @@ fixed-width public signature is unchanged.
 
 The exact Step-5 normalization remains `ENNReal.ofReal maxwellianA`.  Thus a
 paper-facing caller still supplies `0 <= A` and proves the actual Maxwellian
-bound.  Neither endpoint chooses `L`, `tauMax`, or the actual width; proves
-`tauMax < 1` or the later comparison; constructs a context, analytic premise,
-flow, mass identity, Maxwellian estimate, or remainder boundary; proves
-`tau = t_fin / L`; covers `t = 0`; packages an arbitrary-time family; or
-establishes Theorem 1's allowed dependencies.
+bound.  At that selected-time checkpoint, neither endpoint chose `L`,
+`tauMax`, or the actual width; proved `tauMax < 1` or the later comparison;
+constructed a context, analytic premise, flow, mass identity, Maxwellian
+estimate, or remainder boundary; proved `tau = t_fin / L`; covered `t = 0`;
+packaged an arbitrary-time family; or established Theorem 1's allowed
+dependencies.
 
 The generic source is frozen at 311 lines and 16666 bytes with SHA-256
 `65fb4f2342921d8df92d5d90d3987da84a5936656b2147caec6133b4b2d7b323`.
 The canonical source is frozen at 274 lines and 14571 bytes with SHA-256
 `a885e6532283ac82b1c5d80273c0978fd565727c2377404a682a26b3f9164899`.
+
+### Conditional positive-time context-family capstone
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Theorem 1, printed page 6, equations (1.16)--(1.18) | `Boltzmann.Main.PositiveTimeContextFamily` | Packages contexts indexed by the NNReal interval `(0,T]`.  The layer count, epsilon, beta, `Cstar 14`, and full solution are fixed.  Each width is exactly `t/L`; the dependent initial law has fixed density `f0`, matches the context data, and uses the same original hard-sphere flow.  This is supplied representation data, not a construction. |
+| Definition 1.6(1), printed page 13, equation (1.30), and the page-62 analytic inputs | `Boltzmann.Main.PositiveTimeAnalyticInputs` | Packages `MainEstimates`, admissible-particle-number measurability, the exact Proposition-6.1 remainder boundary, solution measurability and finiteness, mass, and the actual Maxwellian bound at every positive family time.  Every field remains an explicit premise. |
+| Equation (1.30), page-34 equation (3.19), printed page 62, Proposition 6.1, and equation (1.34) | `Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_positiveTime_le_paperTheta_of_contextFamily` | Internally takes the bounded width to be `T/L`, applies the canonical bounded-width remainder endpoint, and transports the selected layer time to the requested real cast of `t`.  It concludes the exact generated equation-(1.18) error bound by `epsilon^(paperTheta d)` with the same epsilon, `f0`, original flow, and full solution. |
+
+The capstone fixes `d`, `L`, positive `T`, beta, `maxwellianA`, and
+`Cstar 14`, together with their scalar conditions, before choosing
+`epsilon0 > 0`.  The common gradient predicate, `f0`, full solution, and
+original flow follow the threshold but precede epsilon.  The
+epsilon-dependent family and analytic inputs follow epsilon; the admissible
+particle number and positive time follow those packages.  Therefore
+`epsilon0` cannot depend on any common object, epsilon, family field, `s`, or
+`t`.
+
+The real inequality `T < L` is only a derived sufficient condition used to
+prove `T/L < 1`; it is not a literal paper hypothesis and does not implement
+the paper's choice of `L`.  For each `t <= T`, monotonicity of division by the
+same positive integer gives `t/L <= T/L`.  The exact final-time bridge then
+uses the family equality `tau = t/L` to identify the selected time with `t`.
+
+This declaration does not close Theorem 1's real interval `[0,T]`: its index
+is the NNReal interval `(0,T]`, so `t=0` is absent.  It constructs no family,
+analytic premise, `MainEstimates`, all-dimensional remainder bound,
+Maxwellian estimate, proof of `0 <= maxwellianA`, `B0`, gradient premise, or
+solution premise.  It concludes only for the same generated original
+evolution packaged by the family, not arbitrary external evolutions, and it
+neither chooses `L` or `Cstar 14` nor proves their allowed dependencies.
+
+The source is frozen at 228 lines and 10831 bytes with SHA-256
+`d04f638d7cffc22710160d10271d0eea8050908f8aaa75f3128949e962363a95`.

@@ -11343,12 +11343,12 @@ The remainder boundary is an explicit later premise and is not constructed.
 No bounded-width lattice-cover wrapper is added; only the pre-existing
 fixed-width cover interfaces remain, with byte-for-byte identical signatures.
 The exact `ENNReal.ofReal maxwellianA` normalization remains visible, so a
-paper caller still owes `0 <= A` and the actual Maxwellian estimate.  These
-theorems choose neither `L`, `tauMax`, nor an actual width, prove neither
-`tauMax < 1` nor the later width comparison, and construct no context,
-analytic input, flow, boundary, or Maxwellian bound.  They do not prove
-`tau = t_fin / L`, treat `t = 0`, provide an arbitrary-time context family, or
-establish Theorem 1's allowed threshold dependencies.
+paper caller still owes `0 <= A` and the actual Maxwellian estimate.  At that
+selected-time checkpoint, these theorems chose neither `L`, `tauMax`, nor an
+actual width, proved neither `tauMax < 1` nor the later width comparison, and
+constructed no context, analytic input, flow, boundary, or Maxwellian bound.
+They did not prove `tau = t_fin / L`, treat `t = 0`, provide an arbitrary-time
+context family, or establish Theorem 1's allowed threshold dependencies.
 
 The reviewed generic-rate source
 `Boltzmann/Main/FinalLayerRateThresholdBridge.lean` has SHA-256
@@ -11357,3 +11357,59 @@ The reviewed generic-rate source
 `Boltzmann/Main/FinalLayerPaperRateThresholdBridge.lean` has SHA-256
 `a885e6532283ac82b1c5d80273c0978fd565727c2377404a682a26b3f9164899`,
 274 lines, and 14571 bytes.
+
+## A supplied context family now gives one positive-time threshold
+
+`PositiveTimeContextFamily` packages one compatible context for every
+nonnegative-real time `t` in `(0, T]`.  All contexts have the same `L`,
+epsilon, beta, `Cstar 14`, and full Boltzmann solution `f`; their exact width
+is `t / L`.  The dependent Proposition-3.25 initial law has the same density
+`f0`, matches the context data, and is realized by the same supplied original
+hard-sphere flow.  Thus the generated evolution, epsilon, initial density,
+and complete solution are fixed across the family rather than silently
+reselected at each time.
+
+`PositiveTimeAnalyticInputs` packages `MainEstimates` and the exact later
+page-62 premises at every family member.  Its error, truncated-correlation,
+and cumulant measurability fields are required only for the paper range
+`1 <= s <= |log epsilon|`.  The final-layer Proposition-6.1 remainder bound,
+solution measurability and finiteness, mass identity, and actual Maxwellian
+bound remain explicit fields.
+
+`exists_pos_concreteMainStatementModel_correlationError_positiveTime_le_paperTheta_of_contextFamily`
+fixes `d`, `L`, positive `T`, beta, `maxwellianA`, and `Cstar 14` before one
+positive `epsilon0`.  Its condition `(T : Real) < (L : Real)` is a derived
+sufficient condition making the internal positive width `T / L` strictly
+less than one; it is not printed as a paper hypothesis and does not choose
+`L`.  The common `gradientBound`, `f0`, full solution, and original flow all
+follow `epsilon0` but precede the later epsilon.  The epsilon-dependent family
+and analytic inputs follow epsilon, and `s` and `t` follow all of them.  Hence
+the threshold depends on none of those later objects.
+
+For each supplied `t`, the proof derives `t / L <= T / L`, invokes the
+bounded-width canonical paper-rate remainder endpoint, and uses the exact
+equation-(1.30) representation bridge to replace the selected layer time by
+the real cast of `t`.  The conclusion is the exact generated correlation
+error with the same epsilon, `f0`, original flow, and full solution, bounded
+by `epsilon^(paperTheta d)`.
+
+This is the first conditional positive-time family capstone, but not Theorem
+1.  Theorem 1 on printed page 6 requires equations (1.16)--(1.18) for every
+real `t` in `[0, T]`; this theorem covers only NNReal times in `(0, T]` and
+excludes zero.  Definition 1.6 on printed page 13 supplies the source identity
+`tau = t / L`; page-34 equation (3.19) supplies the bounded-width Step-2
+uniformity; printed page 62, Proposition 6.1, and equation (1.34) supply the
+remainder assembly and exact paper exponent.
+
+No family, context, `MainEstimates`, analytic premise, all-dimensional
+remainder estimate, Maxwellian estimate, sign proof `0 <= maxwellianA`, `B0`,
+gradient premise, or solution premise is constructed.  The conclusion is for
+the one generated original evolution in the package, not arbitrary external
+evolutions.  The theorem neither selects `L` or `Cstar 14` nor proves their
+allowed dependencies.  It supplies no `t = 0` endpoint and does not complete
+or freeze Theorem 1.
+
+The reviewed source `Boltzmann/Main/PositiveTimeContextFamily.lean` has
+SHA-256
+`d04f638d7cffc22710160d10271d0eea8050908f8aaa75f3128949e962363a95`,
+228 lines, and 10831 bytes.

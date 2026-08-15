@@ -3424,13 +3424,56 @@ actual Maxwellian estimate.
 The new declarations assume rather than choose `L`, `tauMax`,
 `tauMax < 1`, and the later actual-width comparison.  They construct no
 context, `MainEstimates`, flow match, measurability, finiteness, mass,
-Maxwellian estimate, or remainder proof.  They also prove no
-`tau = t_fin / L`, zero-time case, arbitrary-time context family, uniform-time
-threshold, or Theorem-1 dependency statement.  Consequently the trust
-boundary and PLAN theorem statements are unchanged.
+Maxwellian estimate, or remainder proof.  At that selected-time checkpoint,
+they also proved no `tau = t_fin / L`, zero-time case, arbitrary-time context
+family, uniform-time threshold, or Theorem-1 dependency statement.
+Consequently that checkpoint changed neither the trust boundary nor the PLAN
+theorem statements.
 
 The frozen source hashes are
 `65fb4f2342921d8df92d5d90d3987da84a5936656b2147caec6133b4b2d7b323`
 for the 311-line, 16666-byte generic module and
 `a885e6532283ac82b1c5d80273c0978fd565727c2377404a682a26b3f9164899`
 for the 274-line, 14571-byte canonical module.
+
+## The positive-time family is an explicit conditional input
+
+`PositiveTimeContextFamily` and `PositiveTimeAnalyticInputs` introduce no
+project axiom or accepted analytic theorem.  They are witness structures that
+make every context, dependent initial law, data match, `MainEstimates`,
+remainder estimate, measurability fact, finiteness fact, mass identity, and
+Maxwellian estimate an ordinary explicit field.  Their existence is not
+proved.
+
+The capstone theorem chooses `epsilon0` only after fixed `d`, `L`, positive
+`T`, beta, `maxwellianA`, and `Cstar 14`.  The common gradient predicate,
+`f0`, full solution `f`, and original flow occur after the threshold but
+before epsilon.  The epsilon-dependent family and analytic package occur
+later, followed by `s` and `t`.  This dependency order prevents all those
+objects and proof witnesses from influencing `epsilon0`.
+
+The family gives every positive NNReal `t <= T` the exact width `t/L`, the
+same epsilon, initial density, generated original flow, and full solution.
+Its `MatchesInitialLaw` and `MatchesOriginalFlow` fields are both explicit.
+The analytic package restricts its particle-number-dependent measurability
+fields to `1 <= s <= |log epsilon|` and leaves the Proposition-6.1 remainder
+boundary explicit.
+
+The assumption `(T : Real) < (L : Real)` is a sufficient formal condition for
+the internal width `T/L < 1`; it is not accepted paper mathematics and is not
+a proof that Definition 1.6 chose `L` with Theorem 1's allowed dependencies.
+The proof then uses equation (1.30), exact page-34 bounded-width Step 2, and
+the page-62 canonical remainder endpoint without adding a trust-ledger row.
+
+The structures do not construct a family, analytic input, all-dimensional
+remainder estimate, Maxwellian estimate, sign proof `0 <= maxwellianA`, `B0`,
+gradient premise, or solution premise.  They do not describe arbitrary
+external evolutions; only the supplied generated original evolution is used.
+No choice or allowed-dependency proof for `L` or `Cstar 14` is supplied.  The
+NNReal index is `(0,T]`, not the full real interval `[0,T]`, so zero time and
+the complete Theorem-1 conclusion remain outside the theorem.  T-1 and every
+PLAN theorem statement remain unfrozen.
+
+The reviewed source has SHA-256
+`d04f638d7cffc22710160d10271d0eea8050908f8aaa75f3128949e962363a95`
+and is 228 lines and 10831 bytes.
