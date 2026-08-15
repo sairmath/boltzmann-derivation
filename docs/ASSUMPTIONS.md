@@ -3871,10 +3871,13 @@ split module below proves only that scalar identity for a supplied corrected
 local factor and does not construct the abstract majorant `B`.  The still
 later fixed-cardinality activity module composes those two scalar results only
 for the explicit sector series; it still neither constructs `B` nor identifies
-that series with these cardinality slices.  The regrouping theorem does not
-resolve the position-variable ambiguity and adds no forest, cumulant,
-Proposition-5.18, or zero-time hypothesis.  The two generic finite-sum
-implementation lemmas remain private and are absent from the registry.
+that series with these cardinality slices.  The subsequent ActivityTail module
+sums the same explicit series over the literal cutoff, but likewise supplies
+no bridge from this finite CardRegroup expression to that outer series.  The
+regrouping theorem does not resolve the position-variable ambiguity and adds
+no forest, cumulant, Proposition-5.18, or zero-time hypothesis.  The two
+generic finite-sum implementation lemmas remain private and are absent from
+the registry.
 
 The source has SHA-256
 `b4524f273b1d29c67ea32e03175a36a110e855af0aed4335431cba43b2c93bb3`
@@ -3918,12 +3921,13 @@ tail module supplied no fixed-cardinality ENNReal sector cancellation; the
 later scalar theorem below proves that consequence of the already frozen
 partition normalization for an explicit sector series.  The still later
 fixed-cardinality activity theorem lands exactly on the literal ENNReal
-factorial-tail summand for each supplied `m`, but it does not sum over the
-tail's cutoff subtype or connect the complete series to this real tail.  At
-that checkpoint no exact `ℝ≥0∞` representation of the tail was registered;
-the later ENNReal bridge below now closes only that scalar domain equivalence
-and the transported nonempty bound.  The wrong comparison printed after
-(5.81), the
+factorial-tail summand for each supplied `m`.  At that later checkpoint the
+cutoff sum was still absent; the subsequent ActivityTail theorem now sums the
+explicit sector series over the literal subtype and identifies it with the
+complete ENNReal tail.  At the original factorial-tail checkpoint no exact
+`ℝ≥0∞` representation of the tail was registered; the later ENNReal bridge
+below closes that scalar domain equivalence and the transported nonempty
+bound.  The wrong comparison printed after (5.81), the
 singleton/no-isolated-forest obstruction, the complete equation (5.82),
 Proposition 5.18, `ZeroTimeCorrelationBound`, and the zero-time rate remain
 proof obligations.
@@ -3959,9 +3963,11 @@ factorial-tail summand.  The later activity-split module below proves the
 needed scalar identity for a supplied corrected factor, and the still later
 fixed-cardinality activity module composes it with this cancellation for the
 explicit fixed-`m` sector series.  It does not derive that factor from the page
-expression or sum the resulting literal ENNReal terms over the factorial-tail
-cutoff.  The exact tail transport was also open at this checkpoint; the later
-ENNReal module proves the domain bridge without closing those assembly gaps.
+expression.  At that later checkpoint the cutoff sum was still absent; the
+subsequent ActivityTail module now sums the explicit series and identifies it
+with the ENNReal factorial tail, without connecting it to the page expression.
+The exact tail transport was also open at this checkpoint; the later ENNReal
+module proves the domain bridge without closing those analytic assembly gaps.
 The fixed-cardinality module constructs no `H1`, cutoff, or `f_A(0) = f0`
 bridge and proves no forest, cumulant, Proposition-5.18, or zero-time result.
 
@@ -3991,12 +3997,13 @@ slices to this tail, identified an equation-(5.79) integrand, or combined the
 fixed-`m` partition cancellation with the tail summand.  The later activity-
 split module closes the independent coefficient identity, and the still later
 fixed-cardinality activity theorem combines it with the partition
-cancellation for one explicit supplied `m`.  It does not sum those sector
-series over this definition's cutoff subtype.  No result exchanges a sum and
-integral, proves measurability or (5.81), constructs `H1`, identifies its
-cutoff, or proves `f_A(0) = f0`.  The empty-carrier remainder, forest and
-cumulant estimates, Proposition 5.18, zero-time rate, and common threshold
-remain open.
+cancellation for one explicit supplied `m`.  At that checkpoint those sector
+series were not summed over this definition's cutoff; the subsequent
+ActivityTail theorem now performs exactly that termwise outer sum.  It does
+not exchange a sum and integral, prove measurability or (5.81), construct
+`H1`, identify its cutoff, or prove `f_A(0) = f0`.  The empty-carrier
+remainder, forest and cumulant estimates, Proposition 5.18, zero-time rate,
+and common threshold remain open.
 
 The source has SHA-256
 `4a3559b40c0ebea59c2db8a4249c3227a8430e3a469cc5fa92c22cad16c6ba40`
@@ -4021,9 +4028,10 @@ CardRegroup majorant `B`, identify an equation-(5.79) integrand, or connect a
 measurability proof, canceled no partition function, and did not assemble the
 fixed-cardinality cancellation with its resulting ENNReal summand.  The later
 module below now makes only that last scalar composition for an explicit
-fixed-`m` sector series.  It supplies no `H1`, cutoff, `f_A(0) = f0`, empty-
-remainder absorption, forest, cumulant, Proposition-5.18, zero-time rate, or
-common threshold.
+fixed-`m` sector series.  The subsequent ActivityTail module sums those
+explicit terms over the literal cutoff without adding an analytic bridge.  It
+supplies no `H1`, cutoff, `f_A(0) = f0`, empty-remainder absorption, forest,
+cumulant, Proposition-5.18, zero-time rate, or common threshold.
 
 The source has SHA-256
 `e6a7780a3e0853254fe0c322e530bc2046f4c6e2777ea5f2562a8a007f616c97`
@@ -4048,11 +4056,42 @@ page 56.  The theorem proves no new fact about `Z` or the displayed integral.
 It does not prove (5.81), construct the corrected factor or a cardinality
 majorant `B`, identify the equation-(5.80) slices with this explicit series,
 or define an equation-(5.79) integrand.  It performs no sum--integral exchange
-or measurability argument and does not sum the resulting literal ENNReal
-summand over the factorial-tail cutoff.  It constructs no `H1`, cutoff, or
-`f_A(0) = f0` bridge and supplies no empty-remainder absorption, forest,
-cumulant, Proposition-5.18, zero-time rate, or common-threshold assembly.
+or measurability argument.  At that checkpoint it did not sum the resulting
+literal ENNReal summand over the factorial-tail cutoff; the subsequent
+ActivityTail theorem now performs exactly that outer termwise sum.  It
+constructs no `H1`, cutoff, or `f_A(0) = f0` bridge and supplies no empty-
+remainder absorption, forest, cumulant, Proposition-5.18, zero-time rate, or
+common-threshold assembly.
 
 The source has SHA-256
 `514fe2707ef8d8587bb42ddc69cc96c2cdd7967c1d3d24296ccbb1e7dccf119a`
 and is 109 lines and 4983 bytes.
+
+## The cutoff activity tail adds no analytic assumption
+
+`equation582FixedCardinalityActivityTail_eq_factorialTailENNReal` sums the
+previously frozen fixed-cardinality activity series over the exact subtype of
+natural `m` satisfying
+`3 * initialLinkUpsilon d * k <= m`.  For `1 <= d`, positive epsilon, and a
+supplied `OneParticleProbabilityDensity d`, the left side retains at every
+`m` the inverse partition function, complete inner `N`-series, binomial and
+factorial coefficients, Boltzmann--Grad activity, corrected local factor, and
+the integral over the `N`-particle nonoverlap set.  Termwise rewriting proves
+that this outer sum is exactly
+`equation582FactorialTailENNReal d k epsilon`.
+
+The identity has no `1 <= k`, epsilon-smallness, or summability premise.  It
+therefore includes `k = 0` and preserves the complete empty-carrier remainder.
+It neither interchanges the outer `m`-sum with the inner `N`-sum nor moves a
+sum through an integral.  This is only an exact representation of the
+explicit scalar series occurring in the route to printed (5.82).  It does not
+construct that series from equations (5.79)--(5.80), prove the corrected
+local-mass estimate (5.81), construct the CardRegroup majorant `B`, `H1`, or
+its cutoff, identify `k = |H1|` or `f_A(0) = f0`, prove factorial-tail decay,
+or absorb the empty remainder.  It supplies no forest, cumulant,
+Proposition-5.18, zero-time rate, or common-threshold assembly and is not a
+proof of printed equation (5.82) as a whole.
+
+The source has SHA-256
+`ba18ea481ecbd79a0b65e1d59f2f1e4fe9d37dc9bd989b749de2255923fd0844`
+and is 76 lines and 3415 bytes.
