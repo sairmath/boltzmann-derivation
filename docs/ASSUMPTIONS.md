@@ -3861,10 +3861,15 @@ postulated globally or constructed by this module.
 The conclusion of the second theorem is only the corresponding filtered
 binomial sum with coefficient `n.choose m`.  It introduces no assumption
 about equation (5.79), an integral, measurability, local mass, the activity,
-the partition normalization, or the factorial tail.  It does not resolve the
-position-variable ambiguity and adds no forest, cumulant, Proposition-5.18,
-or zero-time hypothesis.  The two generic finite-sum implementation lemmas
-remain private and are absent from the registry.
+the partition normalization, or the factorial tail.  At that checkpoint this
+module did not supply the fixed-cardinality, binomially weighted use of the
+already frozen sector normalization.  The later fixed-cardinality module
+below proves that scalar consequence only for its own explicit sector series
+and does not connect it to these cardinality slices.  The regrouping theorem
+does not resolve the position-variable
+ambiguity and adds no forest, cumulant, Proposition-5.18, or zero-time
+hypothesis.  The two generic finite-sum implementation lemmas remain private
+and are absent from the registry.
 
 The source has SHA-256
 `b4524f273b1d29c67ea32e03175a36a110e855af0aed4335431cba43b2c93bb3`
@@ -3901,10 +3906,13 @@ with all other smallness requirements.
 Nine implementation declarations remain private and are absent from the
 registry.  No assumption supplies a candidate-product majorant `B`, connects
 the cardinality-regrouped equation-(5.80) candidate to this scalar object,
-constructs `H1` or identifies its card with the tail index, transports `Z`,
-an integral, a tensor density, Fubini, signs, a Penrose factor, `L2`, or a
-forest, or absorbs the empty-carrier remainder.  The wrong comparison printed
-after
+constructs `H1` or identifies its card with the tail index, transports an
+integral, a tensor density, Fubini, signs, a Penrose factor, `L2`, or a forest,
+or absorbs the empty-carrier remainder.  At that checkpoint this factorial-
+tail module supplied no fixed-cardinality ENNReal sector cancellation; the
+later scalar theorem below proves that consequence of the already frozen
+partition normalization for an explicit sector series but does not connect
+that series to this real factorial tail.  The wrong comparison printed after
 (5.81), the singleton/no-isolated-forest obstruction, the complete equation
 (5.82), Proposition 5.18, `ZeroTimeCorrelationBound`, and the zero-time rate
 remain proof obligations.
@@ -3912,3 +3920,33 @@ remain proof obligations.
 The source has SHA-256
 `5b226736a8fb78aba48ccfc734a6c3a4ad288b824d3b149e946dee1d98fc41c6`
 and is 296 lines and 13029 bytes.
+
+## Fixed-cardinality grand-canonical cancellation adds no analytic assumption
+
+The two public declarations in `GrandCanonicalFixedCardinality` are proved
+scalar identities.  `inverseFactorial_mul_choose` states in `ℝ≥0∞` that, for
+`m <= n`,
+`inverseFactorial n * n.choose m = inverseFactorial m *
+inverseFactorial (n - m)`.  It is the binomial--factorial identity used after
+the fixed-cardinality regrouping on printed page 56.
+
+`fixedCard_partitionFunction_cancellation` fixes `m`, assumes positive
+epsilon, and expands the later index as `n = m + N`.  Its summand contains the
+literal binomial coefficient, inverse factorial, Boltzmann--Grad activity,
+and nonoverlap-sector integral.  The theorem rewrites this explicit series as
+`inverseFactorial m` times the already proved sector expansion of the
+partition function and cancels its inverse, leaving exactly
+`inverseFactorial m`.  It consumes only the existing
+`OneParticleProbabilityDensity` package and introduces no new integral or
+measurability assumption.
+
+This does not identify an equation-(5.80) cardinality slice with the explicit
+sector series, construct a page-(5.79) integrand, exchange any sum and
+integral, prove (5.81), split an activity coming from that page expression, or
+transport the real factorial tail in (5.82) to `ℝ≥0∞`.  It constructs no
+`H1`, cutoff, or `f_A(0) = f0` bridge and proves no forest, cumulant,
+Proposition-5.18, or zero-time result.
+
+The source has SHA-256
+`4423d89d34ba5244ba97faaa0ce75db8b32f06779f56f3ba073e11e3b48614d4`
+and is 103 lines and 4496 bytes.
