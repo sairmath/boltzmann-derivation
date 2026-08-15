@@ -1,4 +1,5 @@
 import Mathlib
+import Boltzmann.Basic.Definition16Sequences
 
 /-!
 # M0 candidate interface for paper Theorem 1
@@ -18,6 +19,15 @@ noncomputable def paperTheta (d : ℕ) : ℝ :=
 theorem paperTheta_pos (d : ℕ) : 0 < paperTheta d := by
   unfold paperTheta
   exact div_pos (Real.rpow_pos_of_pos (by norm_num) _) (by norm_num)
+
+/-- The rate of Theorem 1 is half the initial value of the layer sequence, which
+is what equation (1.34) means by `theta = theta_0/2`.
+
+The two were introduced separately -- the rate here, the sequence with the rest
+of Definition 1.6 -- so this records that they are the same number and no second
+convention has crept in. -/
+theorem paperTheta_eq_paperThetaZero_div_two (d : ℕ) :
+    paperTheta d = paperThetaZero d / 2 := rfl
 
 /--
 An M0 representation interface for the objects occurring in Theorem 1.

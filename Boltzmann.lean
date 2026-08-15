@@ -17,6 +17,7 @@ import Boltzmann.Combinatorics.RootedTruncatedPenroseMetric
 import Boltzmann.Combinatorics.RootedTruncatedPenroseOutputComponents
 import Boltzmann.Combinatorics.RootedTruncatedPenroseRegime
 import Boltzmann.Combinatorics.RootedTruncatedPenroseReverse
+import Boltzmann.Estimates.ExcludedOverlap
 import Boltzmann.Estimates.Main
 import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 import Boltzmann.HardSphere.CMoleculeExactClusterRecollision

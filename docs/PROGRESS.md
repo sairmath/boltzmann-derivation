@@ -9933,3 +9933,43 @@ theory of finite tensor products, and the measure of the excluded overlap
 domain, none of which the library has.  The four inputs are bundled into a
 structure so the assembly's signature is fixed, but that structure has no
 consumer: no theorem derives anything from it.
+
+## The excluded-overlap error: the combinatorial half
+
+The page-62 assembly ends by replacing the tensor product `f(t_fin)^{otimes[s]}`
+by its restriction to the non-overlap domain, at the cost of `C s^2 eps^d`.
+The factor `s^2` is now proved, and the analytic half is isolated.
+
+The complement of the non-overlap domain is exactly the union, over ordered
+pairs of distinct labels, of the sets where those two particles lie within
+`eps`.  That identity, the count `s(s-1)` of such pairs, and the union bound
+turning a uniform two-particle estimate into an `s`-particle one are all
+proved.  None of it uses the product structure of the integrand, so the results
+are stated for an arbitrary extended-nonnegative function and specialized to
+tensor products afterwards.
+
+What remains is the two-particle estimate itself, and it is a visible
+hypothesis, `ClosePairBound`.  It is where `eps^d` comes from -- the volume of
+the ball the close pair is confined to -- and where the constant enters, through
+the bound on the spatial density that the standing bound (1.29) supplies.
+
+This is an internal proof obligation of the source, not an imported result, so
+it takes no external-input row.  What blocks it is concrete and now identified:
+the `s`-fold product integral has to be factored over the two distinguished
+coordinates and the remaining `s-2`, and Mathlib's `lmarginal` API
+(`lmarginal_union'`, `lmarginal_erase`, `lintegral_eq_lmarginal_univ`) is the
+tool for exactly that.  The obligation is not hard mathematics; it is a
+bookkeeping argument the library has not yet been asked to do.
+
+The constant is a parameter rather than a value.  Definition 1.6(2) writes it as
+`C`, meaning an unspecified constant depending only on
+`(d, t_fin, beta, A, B)`, so there is nothing to supply.
+
+## The Theorem-1 rate and the layer sequence agree
+
+`paperTheta`, the rate frozen in the M0 statement interface, and
+`paperThetaZero`, the initial value of the layer sequence of (1.34), were
+introduced separately.  A one-line theorem now records that the first is half
+the second, which is what the source means by `theta = theta_0/2`.  It holds by
+definitional unfolding; the point of stating it is that no second convention has
+crept in between the two files.
