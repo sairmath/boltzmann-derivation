@@ -29,6 +29,7 @@ import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
 import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
 import Boltzmann.Estimates.PageSixtyTwoFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoFinalRateConstructors
+import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepFourRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate

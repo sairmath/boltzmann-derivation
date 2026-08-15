@@ -10810,3 +10810,23 @@ constructs the allocation's final sum-of-powers gate below one threshold that
 depends only on the dimension and four rates.  It does not construct the
 individual Step-2--5 bounds or combine their separate thresholds into the
 single uniform `epsilon_0` required by Theorem 1.
+
+## The Step-5 logarithmic terminal budget now has a uniform threshold
+
+`exists_pos_ennreal_const_mul_absLog_rpow_mul_rpow_le_rpow` formalizes the
+standard absorption of a fixed finite constant times an arbitrary logarithmic
+power and a stronger epsilon power.  The constant, logarithmic exponent,
+source rate, and target rate all precede the threshold; epsilon is quantified
+after it.  No fixed context is used to hide this dependency order.
+
+`finalStepFiveBudget_terminal_le_of_logPowerScalar` is the exact representation
+bridge.  It uses only `A_L <= |log epsilon|`, preserves the displayed
+Maxwellian and Euclidean-ball constants, and rewrites the real and ENNReal
+natural powers without changing normalization.
+
+Finally, `exists_pos_finalStepFiveBudget_terminal_le_epsilonPower` fixes
+`d`, positive `beta`, the paper amplitude, and a target rate strictly below
+`d` before choosing one threshold.  Every later compatible context below that
+threshold satisfies the exact terminal Step-5 bound.  The theorem neither
+chooses a target rate above `theta_0/2` nor merges its threshold with those for
+Steps 2--4 or the final five-power sum.
