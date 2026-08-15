@@ -2836,14 +2836,14 @@ The source is frozen at 281 lines and 12643 bytes with SHA-256
 This is an exact finite representation and a generic nonnegative majorization
 step.  It neither defines nor identifies an equation-(5.79) integrand.  It
 does not exchange the finite sum with an integral, prove measurability or a
-local-mass estimate, split the Boltzmann--Grad activity, or connect the
-abstract `B` to the independent factorial tail.  At that checkpoint the
-module also supplied no fixed-cardinality, binomially weighted use of the
-already proved `Z` normalization.  The later fixed-cardinality entry below
-proves that scalar consequence only for its own explicit grand-canonical
-sector series; it does not identify that series with these cardinality slices.
-The regrouping result also leaves the position-variable ambiguity unchanged
-and supplies no forest, cumulant, Proposition-5.18, or zero-time conclusion.
+local-mass estimate or connect the abstract `B` to the independent factorial
+tail.  At that checkpoint it also supplied neither the Boltzmann--Grad
+activity split nor the fixed-cardinality, binomially weighted use of the
+already proved `Z` normalization.  The later entries below prove those two
+scalar consequences independently, but neither constructs `B` nor identifies
+its explicit sector series with these cardinality slices.  The regrouping
+result also leaves the position-variable ambiguity unchanged and supplies no
+forest, cumulant, Proposition-5.18, or zero-time conclusion.
 
 The source is frozen at 198 lines and 8303 bytes with SHA-256
 `b4524f273b1d29c67ea32e03175a36a110e855af0aed4335431cba43b2c93bb3`.
@@ -2891,11 +2891,13 @@ beyond that explicit term.  This scalar checkpoint does not identify an
 equation-(5.80) slice with the sector series, build an equation-(5.79)
 integrand, exchange a sum with an integral, establish measurability or (5.81),
 or derive the activity split from the page-55 calculation.  At that checkpoint
-there was no Real-to-ENNReal bridge for the independently frozen factorial
-tail; the later entry below proves exactly that bridge but does not assemble it
-with the fixed-cardinality cancellation.  There is no `H1`, cutoff, or
-`f_A(0) = f0` bridge and no forest, cumulant, Proposition-5.18, or zero-time
-conclusion.
+the standalone scalar identity was not frozen; the later activity-split entry
+below proves it for a supplied corrected local factor but does not derive that
+factor or assemble it with this cancellation.  There was also no
+Real-to-ENNReal bridge for the independently frozen factorial tail; the later
+entry below proves exactly that bridge but still no assembly.  There is no
+`H1`, cutoff, or `f_A(0) = f0` bridge and no forest, cumulant,
+Proposition-5.18, or zero-time conclusion.
 
 The source is frozen at 103 lines and 4496 bytes with SHA-256
 `4423d89d34ba5244ba97faaa0ce75db8b32f06779f56f3ba073e11e3b48614d4`.
@@ -2913,8 +2915,29 @@ cardinality slices to the tail nor identifies an equation-(5.79) integrand.
 It does not combine the fixed-`m` partition cancellation, introduce or
 exchange an integral, prove measurability or (5.81), construct `H1` or its
 cutoff, identify `f_A(0)` with `f0`, or absorb the empty-carrier remainder.
-It supplies no forest, cumulant, Proposition-5.18, zero-time-rate, or common-
-threshold assembly.
+The later activity-split entry closes an independent scalar coefficient
+identity but does not change any of those assembly gaps.  This bridge supplies
+no forest, cumulant, Proposition-5.18, zero-time-rate, or common-threshold
+assembly.
 
 The source is frozen at 132 lines and 5891 bytes with SHA-256
 `4a3559b40c0ebea59c2db8a4249c3227a8430e3a469cc5fa92c22cad16c6ba40`.
+
+### Boltzmann--Grad activity split toward equation (5.82)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The activity coefficient after inserting (5.81) into (5.79), and the first equality in printed (5.82) | `Boltzmann.Statistical.boltzmannGradActivity_pow_mul_correctedLocalFactor_pow` | Under `1 <= d`, `m <= n`, and `0 < epsilon`, proves exactly `activity^n * ofReal(epsilon^(d-1/2))^m = activity^(n-m) * ofReal(epsilon^(m/2))`.  It includes `m=n`; the paper's `2 <= d` premise is stronger than required. |
+
+This is scalar ENNReal algebra for the implementation
+`boltzmannGradActivity d epsilon = (ENNReal.ofReal epsilon)⁻¹^(d-1)`.
+The theorem does not prove the corrected local-mass factor in (5.81),
+instantiate the CardRegroup majorant `B`, connect a (5.80) slice to a tracked
+(5.79) integrand, exchange a sum and integral, or prove measurability.  It
+does not cancel `Z` or assemble FixedCardinality with the ENNReal factorial
+tail.  It constructs no `H1`, cutoff, or `f_A(0) = f0` bridge and supplies no
+empty-remainder absorption, forest, cumulant, Proposition-5.18, zero-time
+rate, or common threshold.
+
+The source is frozen at 115 lines and 4698 bytes with SHA-256
+`e6a7780a3e0853254fe0c322e530bc2046f4c6e2777ea5f2562a8a007f616c97`.

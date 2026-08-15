@@ -11875,14 +11875,14 @@ estimate needed to instantiate that premise.
 
 This checkpoint is finite combinatorics only.  It does not identify a tracked
 equation-(5.79) expression, exchange sums and integrals, prove measurability
-or a local-mass bound, split the activity, or connect the cardinality slices
-to the independent factorial tail.  At that checkpoint this module also did
-not supply the fixed-cardinality, binomially weighted consequence of the
-already frozen partition normalization.  The later fixed-cardinality
-checkpoint below proves that scalar consequence for its own explicit sector
-series, without identifying that series with the equation-(5.80) slices.  The paper's
-spatial-position ambiguity remains unresolved, and no forest, cumulant,
-Proposition-5.18, or zero-time estimate follows.
+or a local-mass bound, or connect the cardinality slices to the independent
+factorial tail.  At that checkpoint this module supplied neither the activity
+split nor the fixed-cardinality, binomially weighted consequence of the
+already frozen partition normalization.  Later checkpoints below prove those
+two scalar identities independently, without constructing the majorant `B`
+or identifying the explicit sector series with the equation-(5.80) slices.
+The paper's spatial-position ambiguity remains unresolved, and no forest,
+cumulant, Proposition-5.18, or zero-time estimate follows.
 
 The reviewed source
 `Boltzmann/Estimates/Proposition518Equation580CardinalityRegroup.lean` has
@@ -11956,10 +11956,13 @@ the equation-(5.80) cardinality slices to this sector series, formalize an
 equation-(5.79) integrand, exchange a sum and integral, prove measurability or
 the local-mass bound (5.81), split an activity coming from that expression, or
 assemble the fixed-cardinality cancellation with the real factorial tail in
-(5.82).  At that checkpoint the exact transport to `ℝ≥0∞` remained open; the
-later module below supplies that domain bridge without supplying the assembly.
-It constructs no `H1`, cutoff, or `f_A(0) = f0` bridge and proves no forest,
-cumulant, Proposition 5.18, or zero-time correlation rate.
+(5.82).  At that checkpoint the standalone scalar activity identity was not
+yet frozen; the later activity-split module below proves it for a supplied
+corrected factor but does not derive that factor or assemble it here.  The
+exact tail transport was also open; the later ENNReal module supplies that
+domain bridge without supplying the assembly.  It constructs no `H1`, cutoff,
+or `f_A(0) = f0` bridge and proves no forest, cumulant, Proposition 5.18, or
+zero-time correlation rate.
 
 The reviewed source
 `Boltzmann/Statistical/GrandCanonicalFixedCardinality.lean` has SHA-256
@@ -11990,11 +11993,37 @@ This checkpoint is a scalar domain bridge only.  It does not connect the
 equation-(5.80) slices or an equation-(5.79) integrand, combine the fixed-`m`
 partition cancellation, introduce or exchange an integral, prove
 measurability or (5.81), construct `H1`, its cutoff, or `f_A(0) = f0`, or
-absorb the empty-carrier remainder.  Forest and cumulant estimates,
-Proposition 5.18, the zero-time rate, and the common threshold remain open.
+absorb the empty-carrier remainder.  The later activity-split checkpoint
+closes an independent coefficient identity but does not change these assembly
+gaps.  Forest and cumulant estimates, Proposition 5.18, the zero-time rate,
+and the common threshold remain open.
 
 The reviewed source
 `Boltzmann/Estimates/Proposition518Equation582FactorialTailENNReal.lean` has
 SHA-256
 `4a3559b40c0ebea59c2db8a4249c3227a8430e3a469cc5fa92c22cad16c6ba40`,
 132 lines, and 5891 bytes.
+
+## The Boltzmann--Grad activity coefficient now has its exact scalar split
+
+`boltzmannGradActivity_pow_mul_correctedLocalFactor_pow` formalizes the first
+scalar equality in printed (5.82).  Under `1 <= d`, `m <= n`, and positive
+epsilon, it rewrites
+`boltzmannGradActivity d epsilon ^ n *
+ofReal(epsilon^(d-1/2)) ^ m` as
+`boltzmannGradActivity d epsilon ^ (n-m) *
+ofReal(epsilon^(m/2))`.  The endpoint includes `m=n`; the paper assumption
+`2 <= d` implies the theorem's weaker dimension premise.
+
+This identity assumes the corrected local factor rather than deriving it.
+It does not instantiate the CardRegroup majorant `B`, identify a (5.80) slice
+with an equation-(5.79) integrand, exchange a sum and integral, prove
+measurability or (5.81), cancel `Z`, or assemble FixedCardinality with the
+ENNReal factorial tail.  It constructs no `H1`, cutoff, or `f_A(0) = f0`
+bridge and supplies no empty-remainder absorption, forest, cumulant,
+Proposition 5.18, zero-time rate, or common threshold.
+
+The reviewed source
+`Boltzmann/Statistical/GrandCanonicalActivitySplit.lean` has SHA-256
+`e6a7780a3e0853254fe0c322e530bc2046f4c6e2777ea5f2562a8a007f616c97`,
+115 lines, and 4698 bytes.
