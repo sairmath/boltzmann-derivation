@@ -11768,14 +11768,15 @@ specializes the existing support-aware packing theorem to these literal page
 carriers.  This closes the finite-carrier and selected-`K` cardinality bridge
 for the page-55 argument.
 
-It does not prove that the selected `K` contributes a product equal to one,
-embed that term into the full powerset sum on the right of (5.80), or assemble
-the external-nonoverlap zero and nonzero branches into a pointwise
-inequality.  There is still no tracked equation-(5.79) integrand or `K`-sum
-object.  The use of spatial positions is the same conservative candidate
-interpretation as the generic support bridge and does not decide the paper's
-`z` versus position notation.  Forests, cumulants, (5.81)--(5.82),
-Proposition 5.18, and the zero-time rate remain open.
+At that paper-carrier checkpoint, no theorem there yet proved that the
+selected `K` contributes product one, embedded that term into the full
+powerset sum on the right of (5.80), or assembled the external-nonoverlap zero
+and nonzero branches into a pointwise inequality.  The subsequent candidate
+pointwise checkpoint below closes exactly those representation-independent
+finite-sum steps.  The paper-carrier source itself still identifies no
+tracked equation-(5.79) integrand or `K`-sum object.  Its use of spatial
+positions remains the same conservative candidate interpretation and does
+not decide the paper's `z` versus position notation.
 
 The reviewed source
 `Boltzmann/Estimates/Proposition518Equation580PaperCarrier.lean` has SHA-256
@@ -11814,3 +11815,37 @@ The reviewed source
 `Boltzmann/Main/Proposition518InitialCloseUnionFixedScales.lean` has SHA-256
 `26e843358c17bc27fc6ebc30ee652678ad0623349ad33e81af045c11246c8fc1`,
 82 lines, and 3796 bytes.
+
+## The candidate powerset RHS and external-factor pointwise boundary are exact
+
+`equation580PaperCandidateSubsetSum` is an honestly named ENNReal candidate
+for the right side of (5.80).  It sums over the powerset of the literal tail
+carrier and filters by the printed real cutoff
+`3 * initialLinkUpsilon d * |H1| <= |K|`.  Every summand is the finite product
+of candidate `1_{p' ~ H1}` factors with the exact non-strict
+`distance <= epsilon` boundary.  The theorem
+`equation580PaperCandidateSubsetSum_eq` exposes this powerset, filter,
+cardinality cast, and product explicitly, so the private generic mechanics do
+not become a second public representation.
+
+`equation580PaperNeighborSet_candidateProduct_eq_one` proves that the
+specific neighbor set selected in the prose before (5.80) contributes product
+one.  The pointwise theorem then uses the support-aware packing bound to place
+that selected term in the admissible sum.  It keeps
+`retainedPairwiseNonoverlapIndicator` on both sides: if the external candidate
+is zero both sides vanish, while on its nonzero support the theorem assumes
+`0 < d` and `0 < epsilon` and applies the packing route.  Thus it is not the
+bare unconditional inequality printed as (5.80).
+
+This is still a candidate boundary intended for a later connection to the
+page-55 argument.  No tracked equation-(5.79) expression or RHS sum is
+identified.  The cross nonoverlap factor, Penrose factor, signs, integration
+domain, density tensor, and integration step are not transported, and the sum
+is not reindexed by `|K| = m`.  The spatial-position interpretation does not
+resolve the paper's `z` notation ambiguity.  Equations (5.81)--(5.82), forest
+and cumulant estimates, Proposition 5.18, and the zero-time rate remain open.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation580Pointwise.lean` has SHA-256
+`86df7a4a05e8c65a76c75ae80defbadd8540b5c99911ab339142d8ed389f56d5`,
+281 lines, and 12643 bytes.

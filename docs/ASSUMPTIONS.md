@@ -391,7 +391,7 @@ These are proof dependencies, but not bibliography-supplied external inputs.
 | Change of variables, polar and spherical integration, and Jacobian formulas | Proposition 7.5, Propositions 9.1-9.3, and Section 14 | Background measure theory plus project-local collision-kernel lemmas. |
 | Multinomial and binomial identities | Sections 5.3-5.5 | Background mathlib results. |
 | Tree and forest enumeration bounds | Proposition 7.2 and page 172 | Internal finite-combinatorics theorems built from mathlib primitives. |
-| Euclidean packing bound used in the initial cumulants | Equation (5.80) and its proof | The exact conditional `3^d` open-ball packing and finite-counting core is proved.  Restricted generic `0`/`1` boundaries now turn their own nonzero support into the required separation and coverage hypotheses.  Page-level carrier equivalences, identification with the actual (5.79) factors, `K`-sum reindexing, and the full pointwise assembly remain internal. |
+| Euclidean packing bound used in the initial cumulants | Equation (5.80) and its proof | The exact conditional `3^d` packing, page carriers, selected-neighbor cardinality, selected product-one term, candidate powerset sum, and external-factor pointwise split are proved.  Identification with an actual (5.79) expression, the remaining factors and integration, cardinality reindexing, and the later analytic estimates remain internal. |
 | Generalized Gronwall estimate with kernel `(t-s)^(-1/2)` | Proposition A.1, page 189 | Background analysis lemma; project-local if absent from mathlib. |
 | Boltzmann mass conservation | Proof of Theorem 1 on page 62 | Internal kinetic theorem or reviewed solution-interface field. |
 | Piecewise injectivity and volume preservation of E/T collision strata | Appendix A, equations (A.1)-(A.2) | Internal hard-sphere theorem once the regularity and finite-collision inputs are supplied. |
@@ -3777,13 +3777,14 @@ existing nonzero candidate indicators to prove the exact
 `3 * upsilon * |H1| <= |K|` bound.  Positive dimension and positive epsilon
 remain explicit theorem premises.
 
-No assumption or theorem here identifies the candidate indicators with a
-tracked equation-(5.79) integrand, proves the selected-`K` indicator product
-equals one, embeds the selected term in the full powerset sum, or completes
-the external zero/nonzero pointwise split.  The spatial-position projection
-does not resolve the source's `z` notation ambiguity.  Forest, cumulant,
-(5.81)--(5.82), Proposition-5.18, and zero-time-rate obligations remain
-outside the trust boundary.
+At that paper-carrier checkpoint no assumption or theorem there identified
+the candidate indicators with a tracked equation-(5.79) integrand, proved the
+selected-`K` product was one, embedded it in the full powerset sum, or
+completed the external zero/nonzero split.  The subsequent candidate
+pointwise module proves the latter three representation-independent finite
+steps, but still does not identify a tracked equation-(5.79) object.  The
+spatial-position projection does not resolve the source's `z` notation
+ambiguity.
 
 The source has SHA-256
 `dd16cee7b1d174ed3a8a42a68a409332827dc396e289ba2a685ee1d294a991c1`
@@ -3812,3 +3813,32 @@ the wrong-direction inequality printed after (5.81).  It adds no forest,
 cumulant, Proposition-5.18, or zero-rate assumption.  The source has SHA-256
 `26e843358c17bc27fc6ebc30ee652678ad0623349ad33e81af045c11246c8fc1`
 and is 82 lines and 3796 bytes.
+
+## The candidate equation-(5.80) pointwise boundary is proved, not assumed
+
+The four public declarations in `Proposition518Equation580Pointwise` are
+ordinary finite ENNReal definitions and proofs.  They add no project axiom or
+analytic assumption.  The public candidate sum is represented explicitly as
+the powerset of the literal tail carrier filtered by the real cutoff
+`3 * initialLinkUpsilon d * |H1| <= |K|`; every summand is the product of
+candidate `0`/`1` factors with `distance <= epsilon`.  All generic carrier,
+single-term, and support mechanics remain private.
+
+The selected paper neighbor set has product one.  The external-support
+theorem requires positive dimension and epsilon, retains the candidate
+pairwise-nonoverlap factor on both sides, and proves its zero and nonzero
+branches without assuming either branch.  It therefore proves no bare
+unconditional version of the printed (5.80).
+
+No assumption identifies this candidate with a tracked equation-(5.79)
+integrand or RHS sum.  The cross nonoverlap factor, Penrose factor, signed
+coefficients, integration domain, density tensor, integration step,
+cardinality-`m` reindexing, and complement-domain factorization remain proof
+obligations.  The position interpretation still leaves equation (5.73)'s
+notation ambiguity open.  Equations (5.81)--(5.82), forest and cumulant
+estimates, Proposition 5.18, and the zero-time rate remain outside the trust
+boundary.
+
+The source has SHA-256
+`86df7a4a05e8c65a76c75ae80defbadd8540b5c99911ab339142d8ed389f56d5`
+and is 281 lines and 12643 bytes.
