@@ -3091,19 +3091,21 @@ The allocation itself can now be assembled from scalar gates by
 generic Step-4 terminal comparison, an existing Step-2 closure, and terminal
 Step-3/5 comparisons down to the selected particle number, then stores the
 supplied five-power sum gate.  It does not discharge any of those scalar
-premises.  In particular, no common threshold uniform in the flow, initial
-datum, solution, particle number, and time has been added to the parameter
-record.
+premises by itself.  The fixed-scale common-threshold theorem below now
+discharges them simultaneously, but it still does not supply a threshold
+uniform in the flow, initial datum, solution, and time with the quantifier
+order of Theorem 1.
 
 The final five-power sum gate is no longer an independent asymptotic mystery.
 If all four supplied allocation rates are strictly larger than
 `paperThetaZero d / 2`, a positive threshold for that finite sum now follows
 formally.  The rates are fixed before the threshold, and `epsilon` is quantified
 after it.  The individual Step-2--5 threshold theorems are also available under
-their respective fixed-scale, rate-gap, and positivity premises.  The
-formalization does not select those inputs or identify the minimum of the
-separate thresholds with a paper-uniform `epsilon_0` without an explicit
-parameter family.
+their respective fixed-scale, rate-gap, and positivity premises.
+`exists_pos_finalLayerPaperRateAllocation_fixedScales` now takes the minimum
+of those thresholds and this final-sum threshold.  This is not yet a
+paper-uniform `epsilon_0`: the theorem fixes its scales, constants, amplitude,
+and four rates first and constructs no context family.
 
 The Step-5 gate itself now has a correctly ordered threshold theorem.  Its
 dimension, positive Maxwellian weight, real amplitude, and target rate are all
@@ -3131,5 +3133,22 @@ because its inverse is the cardinality-gain exponent and cannot be allowed to
 approach zero as epsilon varies.  The only absorption condition is that the
 allocated Step-4 rate be strictly below `mainEstimateBaseExponent d`.  The
 separate lower gap above `paperThetaZero d / 2`, the fixed Step-2 scales and
-rate, and the common threshold for the final allocation are not inferred from
-this result.
+rate are not inferred from this result.  The common fixed-scale constructor
+accepts all of those choices explicitly and then combines this threshold with
+the other four.
+
+The resulting common constructor is
+`exists_pos_finalLayerPaperRateAllocation_fixedScales`.  Its fixed parameters,
+four rates, and all strict gaps precede `epsilon_0`; compatible contexts and
+particle numbers follow it.  It closes exactly the selected-final-time scalar
+allocation for every `s <= |log epsilon|`.  The auxiliary statement permits
+`s = 0`, while a paper-facing consumer must retain `1 <= s`.
+
+No sign hypothesis is placed on `maxwellianA` because the exact stored Step-5
+budget uses `ENNReal.ofReal maxwellianA`.  This neither weakens the paper's
+assumptions nor invents a Maxwellian estimate: a paper-facing consumer must
+still supply `0 <= A` and the actual bound connecting `A` to the solution.
+The theorem does not construct contexts or any analytic premise, choose `L`,
+`tau`, or the rates, prove `tau = t_fin / L`, derive `tau < 1`, cover `t = 0`,
+or provide an all-time context family.  It therefore adds no external
+assumption and no trust-ledger row.

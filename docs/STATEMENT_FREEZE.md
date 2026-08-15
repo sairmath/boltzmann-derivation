@@ -67,9 +67,10 @@ reviewed derived consequence of Definition 1.6 and (1.32), not a numerical
 interpretation of (1.33)'s qualitative symbols.
 
 The result does not choose the paper's `L`, prove `tau = t_fin / L`, derive
-`tau < 1`, construct contexts, select a positive allocation rate, merge the
-Step-2--5 thresholds, or produce the zero-time and arbitrary-time family.
-Therefore it does not freeze T-1.
+`tau < 1`, construct contexts, select a positive allocation rate, or produce
+the zero-time and arbitrary-time family.  A later fixed-scale constructor now
+merges its threshold with the Step-3--5 and finite-sum thresholds; these
+remaining nonclaims still prevent a freeze of T-1.
 
 The selected-final-time chain now reaches the exact exponent `paperTheta d`
 under `FinalLayerPaperRateAllocation`.  That structure keeps the Step-2,
@@ -82,19 +83,21 @@ particle number, and every time in `[0,T]`; T-1 remains unfrozen.
 
 The finite sum-of-powers field of the allocation now has a genuine positive
 threshold whenever the four supplied rates are strictly above `theta_0/2`.
-This closes only the final scalar addition.  Separate threshold theorems now
-cover the individual Step-2--5 rate gates under their explicit fixed-scale and
-rate-gap premises, but no constructor selects those premises or forms one
-common threshold with the paper's dependency order.  The compatible family of
-contexts over all requested times and the zero-time case remain open.  No
-paper-facing statement is frozen by this scalar lemma.
+Separate threshold theorems cover the individual Step-2--5 rate gates under
+their explicit fixed-scale and rate-gap premises, and
+`Boltzmann.Estimates.exists_pos_finalLayerPaperRateAllocation_fixedScales` now
+forms their common minimum and constructs the scalar allocation.  Every
+scale, constant, amplitude, and rate remains fixed before that threshold; the
+compatible context and particle number follow it.  No theorem chooses those
+inputs or constructs the compatible family over all requested times, and the
+zero-time case remains open.  Therefore no paper-facing statement is frozen.
 
 The exact terminal Step-5 gate now also follows below a threshold fixed before
 the varying context, for every target rate strictly below the dimensional
 power `d`.  The bridge preserves the logarithmic cap and all displayed
-Maxwellian and dimensional constants.  The separately proved Step-2--4 and
-finite-sum thresholds are not yet combined or packaged uniformly in time, so
-T-1 is still unfrozen.
+Maxwellian and dimensional constants.  The fixed-scale common constructor now
+combines this with the Step-2--4 and finite-sum thresholds, but it does not
+package compatible contexts uniformly in time, so T-1 is still unfrozen.
 
 The exact terminal Step-3 gate now follows below a threshold with the same
 dependency order, for every target rate strictly below the terminal exponent
@@ -102,16 +105,27 @@ dependency order, for every target rate strictly below the terminal exponent
 volume, terminal Gaussian mass, logarithmic particle cap, and natural tensor
 power.  The result does not select a target rate above `theta_0 / 2` or combine
 thresholds.  The fixed Step-2 scales and rate, terminal Step-4 rate, common
-paper-uniform threshold, and uniform-time packaging remain unselected;
-therefore T-1 remains unfrozen.
+paper inputs, and uniform-time packaging remain unselected; the fixed-scale
+common constructor does not change those facts.  Therefore T-1 remains
+unfrozen.
 
 The terminal Step-4 binomial comparison now likewise follows below a threshold
 chosen after fixed `d`, positive `beta`, positive `Cstar 14`, and a target rate
 strictly below the source exponent.  The representation bridge preserves both
 terminal gap terms and the exact natural terminal-cap power.  It neither
 chooses a target rate above `theta_0 / 2` nor selects the fixed Step-2 scales
-and rate.  The common threshold, arbitrary-time context family, and concrete
-uniform paper conclusion remain open, so T-1 is still unfrozen.
+and rate.  Once these are supplied, the common fixed-scale constructor combines
+the threshold; it still provides no arbitrary-time context family or concrete
+uniform paper conclusion, so T-1 is unfrozen.
+
+The common theorem allows the auxiliary natural case `s = 0`; Theorem 1 still
+requires `1 <= s`.  Its amplitude is represented exactly by
+`ENNReal.ofReal maxwellianA`, so the scalar theorem needs no sign premise.  A
+paper-facing use must nevertheless retain `0 <= A` and prove that this is the
+actual Maxwellian bound.  The theorem constructs neither contexts nor their
+analytic premises, does not choose `L`, `tau`, or the rates, does not prove
+`tau = t_fin / L` or `tau < 1`, and does not cover `t = 0` or all times.  This
+reviewed selected-final-time scalar closure therefore leaves T-1 unfrozen.
 
 ## Freeze protocol
 

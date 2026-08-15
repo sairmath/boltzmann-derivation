@@ -1,4 +1,5 @@
 import Boltzmann
+import Boltzmann.Estimates.PageSixtyTwoCommonRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoCorrelationError
 import Boltzmann.Estimates.PageSixtyTwoFinalAssembly
 import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
@@ -4826,3 +4827,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.exists_pos_logCap_twoGapBinomial_le_epsilonPower
 #print axioms Boltzmann.Estimates.finalLayerStepFourTerminalBinomial_le_of_logCapScalar
 #print axioms Boltzmann.Estimates.exists_pos_finalLayerStepFourTerminalBinomial_le_epsilonPower
+#print axioms Boltzmann.Estimates.exists_pos_finalLayerPaperRateAllocation_fixedScales
