@@ -1291,15 +1291,19 @@ termwise rewriting and does not interchange either infinite sum or move a sum
 through an integral.  At that freeze it had no abstract consumer reindexing a
 corrected-candidate aggregate into the left side.  The candidate-series freeze
 below now supplies that implication from an explicit `hC`, but imports no
-Main theorem and constructs no `hC`.  It still does not connect equations
-(5.79)--(5.81), construct `H1` or its cutoff, identify `k = |H1|` or
-`f_A(0) = f0`, prove tail decay, or absorb the empty remainder.  The corrected
+Main theorem and constructs no `hC`.  At that checkpoint it still did not
+connect the Main corrected candidate, construct `H1`, or identify
+`k = |H1|`; the later Main threshold freeze below now supplies those data for
+the corrected nonempty candidate, without identifying the full
+equations-(5.79)--(5.81) integrand or `f_A(0) = f0` and without absorbing the
+empty remainder.  The corrected
 nonempty scalar estimate
 had not yet been transported to the expanded series; the subsequent
 threshold freeze below now performs exactly that transport for `k >= 1`.
-The analytic route from (5.79)--(5.81), the empty branch, forests, cumulants,
-Proposition-5.18, zero-time rate, and common-threshold assembly remain open,
-so this is not a freeze of printed equation (5.82) as a whole.
+The analytic route from the full equation-(5.79) integrand, the empty branch,
+forests, cumulants, Proposition-5.18, zero-time rate, and the remaining paper
+thresholds remains open, so this is not a freeze of printed equation (5.82)
+as a whole.
 
 The source is frozen at 76 lines and 3415 bytes with SHA-256
 `ba18ea481ecbd79a0b65e1d59f2f1e4fe9d37dc9bd989b749de2255923fd0844`.
@@ -1328,8 +1332,10 @@ does not derive the expanded left side from equations (5.79)--(5.81), exchange
 a sum with an integral, establish measurability or the corrected local-mass
 bound, construct the CardRegroup majorant `B`, `H1`, its cutoff, `k = |H1|`,
 or `f_A(0) = f0`, or merge epsilon thresholds.  It supplies no forest,
-cumulant, Proposition-5.18, zero-time-rate, or common-threshold conclusion and
-is not a freeze of printed equation (5.82) as a whole.
+cumulant, Proposition-5.18, zero-time-rate, or combination with the remaining
+paper thresholds and is not a freeze of printed equation (5.82) as a whole.
+The later Main corrected-candidate threshold merges this scalar threshold with
+its fixed-scale local threshold only.
 
 The source is frozen at 78 lines and 3526 bytes with SHA-256
 `8f0ab365299d591841caff3f0d9c8a4058fcb304be9bcfd61cb1091a93a2f644`.
@@ -1512,9 +1518,11 @@ The declaration does not identify the full equation-(5.79) integrand or
 prove the erroneous printed local comparison, estimate the residual sector,
 or perform activity or partition-function cancellation.  The candidate-series
 freeze below accepts an aggregate `hC` of the same shape but deliberately does
-not import or consume this Main theorem, so the direct connection to (5.82)
-remains open.  It does not prove Proposition 5.18 or establish a zero-time
-correlation rate.  No private declaration is introduced.
+not import or consume this Main theorem.  At that checkpoint the direct
+connection to (5.82) remained open; the later Main threshold freeze below now
+constructs the aggregate and composes the layers without introducing an
+Estimates-to-Main edge.  It does not prove Proposition 5.18 or establish a
+zero-time correlation rate.  No private declaration is introduced.
 
 The source is frozen at 157 lines and 7712 bytes with SHA-256
 `3d19d582a7d7a1dde4e7d3736fd9422ed5097f2d1b54c4e985d72b4688979d3e`.
@@ -1552,7 +1560,10 @@ summability, and moves no sum through an integral.
 
 This is an Estimates-layer theorem with the ActivityTail module as its sole
 import.  It has no Estimates-to-Main edge and does not construct `C` or `hC`
-or consume the Main corrected-candidate theorem.  It does not identify
+or consume the Main corrected-candidate theorem.  At that checkpoint their
+specialization remained downstream; the later Main threshold freeze below now
+performs it while preserving the same import direction.  This Estimates
+theorem does not identify
 equation (5.79), construct `H1`, prove `k = |H1|`, identify `f_A(0)` with
 `f0`, perform activity or partition cancellation, apply the ActivityTail
 equality or decay threshold, absorb the empty remainder, prove a forest or
@@ -1561,6 +1572,64 @@ declarations are private and absent from the blueprint and axiom registries.
 
 The source is frozen at 213 lines and 9544 bytes with SHA-256
 `962a878c50a9449bc79da7ff21bcc5ba86ec2686fec20d97195ef588367fa511`.
+
+## Nonempty corrected candidate-series threshold freeze
+
+The following declaration is frozen:
+
+- `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation580PaperCandidateSeries_le_rpow_of_nonempty_fixedScales`.
+
+Its source map is Theorem 1 equation (1.17), Definition 1.6(3) equation
+(1.32), the equation-(5.80) integrated candidate on printed page 55, and the
+corrected local-factor and scalar-series route through equations
+(5.81)--(5.82) on printed page 56.  This is a corrected auxiliary endpoint,
+not a freeze or repair of the erroneous printed comparison in (5.81), nor a
+freeze of equation (5.82) as a whole.
+
+The declaration first fixes natural `d` and `L`, real `beta` and `B0`, and
+premises `2 <= d`, `0 < beta`, and `0 <= B0`.  It then asserts one
+`exists epsilon0 > 0`; the proof chooses the minimum of the corrected-local
+threshold and the nonempty expanded-tail threshold.  After that come a
+`Proposition325Parameters` with `DimensionCompatible d`, exact
+`parameters.L = L`, and `parameters.epsilon <= epsilon0`; `H1` with
+`H1.card <= parameters.A 0` and `1 <= H1.card`; the paper configuration;
+gradient predicate; `LatticeBallsCover d`; normalized one-particle density;
+and the complete concrete `initialDataAssumptions beta B0`.  The same positive
+`parameters.epsilon` occurs in both component comparisons, every candidate
+and nonoverlap domain, the activity and partition function, and the final
+power.
+
+For every `n`, the proof specializes the corrected candidate theorem to form
+one aggregate majorant `hC n`.  The frozen Estimates reindexing consumes this
+whole aggregate, after which the nonempty ActivityTail threshold is applied
+with `k = H1.card`.  No aggregate estimate is converted to invented termwise
+bounds.  The conclusion is exactly the inverse-partition-function-weighted
+grand-canonical `n`-series of `equation580PaperCandidateIntegral`, bounded by
+`ENNReal.ofReal
+  (parameters.epsilon ^
+    (initialLinkUpsilon d * (H1.card : Real)))`.
+
+The outer `n = 0` sector is frozen in the series.  The nonempty premise
+deliberately excludes `H1 = empty` and hence `k = 0`; its exact positive
+factorial-tail remainder is neither deleted nor absorbed.  The cover premise
+is unchanged and is currently satisfiable exactly for `d <= 4`, so this does
+not freeze the paper's all-dimensional caller.  The initial-data conjunction
+is explicit and later than the threshold; its Boltzmann-norm component is
+used, while its gradient component is retained but unused.  The zero-time and
+closed-time capstones still lack this initial-data premise.
+
+The declaration constructs no hierarchy, compatible parameter block,
+retained set or cap proof, cover, configuration, density, or initial-data
+package.  It does not identify the candidate with equation (5.79) or
+`f_A(0)`, prove the false printed local comparison, or transport missing
+external retained, cross, sign, Penrose, forest, or cumulant factors.  It does
+not merge any threshold beyond its two stated component thresholds, choose
+allowed dependencies, prove Proposition 5.18 or `ZeroTimeCorrelationBound`,
+or establish the full Theorem 1 conclusion.  The source exposes one public
+declaration and no private declaration.
+
+The source is frozen at 151 lines and 7811 bytes with SHA-256
+`0784969d0291983afb679c5c48725f3eab92589f0ed3018dc6b5b6f27328e175`.
 
 ## Freeze protocol
 

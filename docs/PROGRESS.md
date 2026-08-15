@@ -12100,15 +12100,17 @@ At that checkpoint this closed only the scalar cutoff representation.  It did
 not even provide an abstract reindexing from an aggregate corrected-candidate
 majorant into its left side.  The later candidate-series checkpoint below now
 provides that algebraic implication from a supplied aggregate `hC`, without
-importing or consuming the Main corrected-candidate theorem.  It still does
-not construct `hC` from equations (5.79)--(5.81), construct `H1` or the cutoff
-certificate, identify `k = |H1|` or `f_A(0) = f0`, prove tail decay, or absorb
-the empty remainder.  The corrected nonempty scalar estimate had not yet been
+importing or consuming the Main corrected-candidate theorem.  At that
+checkpoint it still did not construct `hC` from equations (5.79)--(5.81),
+construct `H1` or the cutoff certificate, or identify `k = |H1|`; the later
+Main threshold below now supplies those data for the corrected nonempty
+candidate, but still does not identify `f_A(0) = f0` or absorb the empty
+remainder.  The corrected nonempty scalar estimate had not yet been
 transported to this expanded series; the subsequent threshold checkpoint
 below now performs exactly that transport for `k >= 1`.  The analytic route
-from (5.79)--(5.81), the empty-carrier remainder, forest and cumulant bounds,
-Proposition 5.18, zero-time rate, and common-threshold assembly remain open;
-printed equation (5.82) is not closed as a whole.
+from the full (5.79) integrand, the empty-carrier remainder, forest and
+cumulant bounds, Proposition 5.18, zero-time rate, and the remaining paper
+thresholds remains open; printed equation (5.82) is not closed as a whole.
 
 The reviewed source
 `Boltzmann/Estimates/Proposition518Equation582FixedCardinalityActivityTail.lean`
@@ -12330,10 +12332,12 @@ package.  The zero-time and closed-time capstones still do not carry
 The result bounds only the integrated equation-(5.80) candidate.  At that
 checkpoint there was no scalar-series consumer reindexing a supplied aggregate
 candidate bound into the expanded activity series.  The separate Estimates-
-layer checkpoint below now provides such a generic consumer, but it leaves the
-matching aggregate hypothesis `hC` explicit and deliberately does not import
-this Main theorem.  Thus no direct Main-to-Estimates consumer is claimed.  The
-corrected-candidate theorem itself does not identify the full equation-(5.79)
+layer checkpoint below later provided such a generic consumer while leaving
+the matching aggregate hypothesis `hC` explicit and deliberately avoiding a
+Main import.  The subsequent Main threshold checkpoint now constructs that
+aggregate from this theorem and consumes the Estimates seam without adding an
+Estimates-to-Main dependency.  The corrected-candidate theorem itself does not
+identify the full equation-(5.79)
 integrand or `f_A(0)`, transport external retained, sign, Penrose, or cumulant
 factors, prove the erroneous printed local inequality, estimate the residual
 sector, split the activity, cancel the partition function, prove Proposition
@@ -12377,9 +12381,11 @@ infinity` conclusion, remain allowed.  No sum is moved through an integral.
 
 The source has one direct import, the existing ActivityTail module, and no
 Main import.  It neither constructs `C` or `hC` nor consumes the Main-layer
-corrected-candidate endpoint.  A later Main wrapper must perform that
-specialization without introducing an Estimates-to-Main edge.  This theorem
-does not identify the equation-(5.79) integrand, construct `H1`, prove
+corrected-candidate endpoint.  At that checkpoint a later Main wrapper still
+had to perform the specialization without introducing an Estimates-to-Main
+edge; the threshold checkpoint below now performs exactly that composition.
+This Estimates theorem itself does not identify the equation-(5.79) integrand,
+construct `H1`, prove
 `k = |H1|`, identify `f_A(0)` with `f0`, perform activity or partition-
 function cancellation, apply the ActivityTail equality or tail decay, absorb
 the empty remainder, prove a forest or cumulant estimate, Proposition 5.18,
@@ -12390,3 +12396,62 @@ The reviewed source
 has SHA-256
 `962a878c50a9449bc79da7ff21bcc5ba86ec2686fec20d97195ef588367fa511`,
 213 lines, and 9544 bytes.
+
+## The nonempty corrected candidate series now has one fixed-scale threshold
+
+`exists_pos_grandCanonicalWeightedEquation580PaperCandidateSeries_le_rpow_of_nonempty_fixedScales`
+composes the corrected equation-(5.80)/(5.81) candidate, the aggregate
+candidate-series reindexing, and the corrected nonempty activity-tail bound.
+Its source map is Theorem 1 equation (1.17), Definition 1.6(3) equation
+(1.32), the integrated candidate in (5.80) on printed page 55, and the
+corrected local-factor and scalar-series route through (5.81)--(5.82) on
+printed page 56.
+
+Natural `d` and `L`, real `beta` and `B0`, and the premises `2 <= d`,
+`0 < beta`, and `0 <= B0` precede one positive `epsilon0`.  The proof chooses
+the minimum of the fixed-scale corrected-local threshold and the nonempty
+activity-tail threshold.  Only afterwards does it quantify a compatible
+`Proposition325Parameters`, exact `parameters.L = L`, and
+`parameters.epsilon <= epsilon0`; the same positive
+`parameters.epsilon` occurs in the candidate, local factor, activity,
+partition function, threshold comparisons, and final power.  Still later
+come `H1`, its `H1.card <= parameters.A 0` cap and `1 <= H1.card`, the paper
+configuration, gradient predicate, `LatticeBallsCover d`, normalized density,
+and the complete concrete `initialDataAssumptions beta B0`.
+
+For every outer particle number `n`, the proof obtains one complete aggregate
+majorant `hC n` from the corrected candidate theorem.  It feeds that aggregate
+directly to the Estimates-layer reindexing and then applies the nonempty
+activity-tail threshold with `k = H1.card`; it does not infer invented
+termwise estimates.  The conclusion is exactly
+
+`Z(epsilon,f0)^(-1) * sum_n inverseFactorial(n) *
+  activity(epsilon)^n * equation580PaperCandidateIntegral(n)
+  <= ofReal(epsilon^(initialLinkUpsilon(d) * H1.card))`.
+
+The outer `n = 0` sector is retained.  The explicit nonemptiness premise
+excludes `H1 = empty`, because the literal `k = 0` factorial tail has the
+already frozen positive remainder; this endpoint neither deletes nor absorbs
+that branch.  `LatticeBallsCover d` also remains substantive and is currently
+constructible exactly for `d <= 4`, so the paper's all-dimensional caller is
+still blocked.  The complete initial-data premise remains downstream of the
+threshold; its Boltzmann-norm conjunct supplies the local mass estimate while
+the gradient conjunct is retained but unused.  The zero-time and closed-time
+capstones still do not carry this initial-data package.
+
+This closes only the scalar threshold chain for the corrected nonempty
+candidate.  It neither identifies that candidate with the full equation-(5.79)
+integrand or `f_A(0)` nor proves the erroneous printed comparison in (5.81).
+It does not construct the parameter hierarchy, compatible parameters, `H1`
+or its cap proof, cover, configuration, density, or initial-data package.  It
+supplies no missing external retained, cross, sign, Penrose, forest, or
+cumulant factor and proves neither Proposition 5.18 nor
+`ZeroTimeCorrelationBound` or the full Theorem 1 conclusion.  It merges only
+the two displayed local and tail thresholds, not the remaining paper
+smallness thresholds or allowed-dependency choices.
+
+The reviewed source
+`Boltzmann/Main/Proposition518Equation582CorrectedCandidateThreshold.lean`
+has SHA-256
+`0784969d0291983afb679c5c48725f3eab92589f0ed3018dc6b5b6f27328e175`,
+151 lines, and 7811 bytes.

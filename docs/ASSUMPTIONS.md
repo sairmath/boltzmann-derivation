@@ -4096,16 +4096,17 @@ representation of the explicit scalar series occurring in the route to
 printed (5.82), with no abstract reindexing consumer from a corrected
 candidate aggregate.  The later candidate-series theorem below now supplies
 that consumer from an explicit `hC`, but imports no Main module and constructs
-no such hypothesis.  It still does not connect equations (5.79)--(5.81) or
-the Main corrected candidate, construct `H1` or its cutoff, identify
-`k = |H1|` or `f_A(0) = f0`, prove factorial-tail decay, or absorb the empty
-remainder.  The
+no such hypothesis.  At that checkpoint it still did not connect the Main
+corrected candidate, construct `H1`, or identify `k = |H1|`; the later Main
+threshold below now supplies those data for the corrected nonempty candidate,
+without identifying the full equations-(5.79)--(5.81) integrand or
+`f_A(0) = f0` and without absorbing the empty remainder.  The
 corrected nonempty tail bound had not yet been transported to the expanded
 series; the later threshold theorem below now performs that transport for
 `k >= 1`.  The
-analytic route from (5.79)--(5.81), the empty branch, forests, cumulants,
-Proposition-5.18, zero-time rate, and common-threshold assembly remain open,
-so printed equation (5.82) is not proved as a whole.
+analytic route from the full equation-(5.79) integrand, the empty branch,
+forests, cumulants, Proposition-5.18, zero-time rate, and the remaining paper
+thresholds remains open, so printed equation (5.82) is not proved as a whole.
 
 The source has SHA-256
 `ba18ea481ecbd79a0b65e1d59f2f1e4fe9d37dc9bd989b749de2255923fd0844`
@@ -4131,7 +4132,9 @@ sum--integral interchange, measurability, fixed-`K` integral estimate,
 corrected local-mass bound, CardRegroup majorant, `H1` construction, cutoff or
 `f_A(0) = f0` bridge, and it does not merge epsilon thresholds.  Empty-
 remainder absorption, forests, cumulants, Proposition-5.18, zero-time rate,
-and common-threshold assembly remain open.
+and combination with the remaining paper thresholds remain open.  The later
+Main corrected-candidate threshold merges this scalar threshold with its
+fixed-scale local threshold only.
 
 The source has SHA-256
 `8f0ab365299d591841caff3f0d9c8a4058fcb304be9bcfd61cb1091a93a2f644`
@@ -4278,9 +4281,11 @@ package.  No full equation-(5.79) identification, `f_A(0)` bridge, external
 factor transport, or residual-sector estimate is added.  The separate
 Estimates-layer candidate-series theorem below can consume a matching
 aggregate `hC`, but it neither imports this Main theorem nor constructs the
-connection.  Thus activity or `Z` assembly, factorial-tail application,
-forests, cumulants, Proposition 5.18, and the zero-time rate remain open.  The
-source introduces no private declaration.
+connection.  At that checkpoint the composition with activity, partition
+normalization, and factorial-tail decay remained downstream.  The subsequent
+Main threshold endpoint now constructs the aggregate and performs that scalar
+candidate-series composition; forests, cumulants, Proposition 5.18, and the
+zero-time rate remain open.  The source introduces no private declaration.
 
 The source has SHA-256
 `3d19d582a7d7a1dde4e7d3736fd9422ed5097f2d1b54c4e985d72b4688979d3e`
@@ -4310,9 +4315,12 @@ integral nor excludes infinite values.  Its right side is the exact expression
 expected by the ActivityTail equality, but this theorem does not apply that
 equality or its decay threshold.
 
-The module has no Main import.  Consequently `C`, `hC`, the identification
-with the Main corrected-candidate theorem, `H1`, `k = |H1|`, and `f_A(0) = f0`
-all remain explicit downstream work.  No equation-(5.79) identification,
+The module has no Main import.  Consequently the theorem itself leaves `C`,
+`hC`, the identification with the Main corrected-candidate theorem, `H1`,
+`k = |H1|`, and `f_A(0) = f0` explicit.  At that checkpoint all were
+downstream work; the later Main threshold below now supplies `C`, `hC`, `H1`,
+and `k = |H1|` for the corrected candidate without reversing the import edge.
+No equation-(5.79) identification,
 activity or partition cancellation, empty-remainder absorption, forest,
 cumulant, Proposition 5.18, or zero-time rate is assumed or proved.  Two
 implementation declarations are private and absent from registries.
@@ -4320,3 +4328,47 @@ implementation declarations are private and absent from registries.
 The source has SHA-256
 `962a878c50a9449bc79da7ff21bcc5ba86ec2686fec20d97195ef588367fa511`
 and is 213 lines and 9544 bytes.
+
+## The nonempty corrected candidate threshold exposes every remaining premise
+
+`exists_pos_grandCanonicalWeightedEquation580PaperCandidateSeries_le_rpow_of_nonempty_fixedScales`
+adds no hidden analytic input.  It first fixes `d`, `L`, `beta`, and `B0` and
+their visible side conditions.  Its one positive threshold is the minimum of
+the corrected fixed-scale local threshold and the corrected nonempty
+activity-tail threshold.  Compatible parameters and exact
+`parameters.L = L`, the comparison using their own epsilon, `H1` and its
+`A 0` cap and nonemptiness, the retained configuration, gradient predicate,
+`LatticeBallsCover d`, normalized density, and complete concrete
+`initialDataAssumptions beta B0` are all quantified afterwards.
+
+There is no second epsilon or implicit equality: the same positive
+`parameters.epsilon` is used by both threshold applications, every candidate
+and nonoverlap domain, the Boltzmann--Grad activity and partition function,
+and the final real power.  The proof derives an aggregate inequality `hC n`
+for every `n` from the corrected candidate endpoint and passes that whole
+inequality to the Estimates-layer reindexing.  It does not strengthen the
+premise to termwise bounds.  The full initial-data conjunction remains
+visible; the local estimate consumes its Boltzmann-norm conjunct and retains
+the gradient conjunct unused.
+
+The theorem keeps the outer `n = 0` sector but explicitly assumes
+`1 <= H1.card`.  Thus the `H1 = empty` / `k = 0` factorial-tail remainder is
+not silently removed or absorbed.  `LatticeBallsCover d` is likewise a real
+premise and has a witness in the current representation exactly when
+`d <= 4`, so no caller for every paper dimension follows.  Neither the
+zero-time nor closed-time context-family capstone currently supplies the
+concrete initial-data package.
+
+No compatible parameter record, hierarchy, retained set or cap proof, cover,
+configuration, density, or initial-data package is constructed.  The theorem
+does not identify the corrected candidate with equation (5.79) or `f_A(0)`,
+prove the false printed comparison in (5.81), or transport missing external,
+cross, sign, Penrose, forest, or cumulant factors.  It merges no smallness
+conditions beyond its two stated component thresholds and does not choose the
+paper's allowed dependencies.  Proposition 5.18,
+`ZeroTimeCorrelationBound`, and the full time-dependent theorem remain open.
+The source has one public theorem and no private declaration.
+
+The source has SHA-256
+`0784969d0291983afb679c5c48725f3eab92589f0ed3018dc6b5b6f27328e175`
+and is 151 lines and 7811 bytes.
