@@ -11473,14 +11473,14 @@ branches of equation (5.72) is at least the far-link factor.  It deliberately
 does not choose a value on the equality boundary.
 
 These results are representation, normalization, and scalar lower-bound
-bridges only.  The locked text still leaves seven independent obstacles to
-an exact Proposition-5.18 proof: the overlapping contact inequalities; the
+bridges only.  At that checkpoint the locked text left seven independent
+obstacles to an exact Proposition-5.18 proof: the overlapping contact inequalities; the
 `x` versus `z` position notation; the undeclared external-coordinate
 dependence in (5.79); the reversed exponent inequality and hidden
 Definition-1.6/`A0`/smallness use after (5.81); failure of the (5.82) tail
 bound when `H1` is empty; the singleton conflict with forests having no
 isolated vertices; and ambiguity between ordered, unordered, and diagonal
-link carriers.  None is silently repaired.  The precise audit is recorded in
+link carriers.  None was silently repaired there.  The precise audit is recorded in
 `STATEMENT_FREEZE.md`.
 
 Consequently no forest expansion, initial cumulant estimate, correlation
@@ -11496,3 +11496,44 @@ SHA-256
 `Boltzmann/Molecule/InitialLinkFactorBounds.lean` has SHA-256
 `43dd17e7a2cb3762681e9f8e6b6b07fb2c014f268daf9454d7b7b2a503aabaaa`,
 34 lines, and 1363 bytes.
+
+## Contact equality is now bridged almost everywhere
+
+For every positive epsilon and every fixed pair of labels,
+`configurationContactSet_volume_zero` proves that exact position contact has
+zero labeled configuration volume.  Its source map is Definition 1.1 and
+equation (1.1).  From the finite-coordinate split,
+`nonoverlapSet_ae_eq_strict` identifies the paper's closed, non-strict
+nonoverlap domain with its strict version almost everywhere, and
+`nonoverlapIndicator_ae_eq_strict` gives the corresponding characteristic-
+function bridge.  These are AE, hence integral-level, equivalences; the
+closed pointwise paper definition is unchanged.
+
+For equations (5.72)--(5.73), referring to equation (3.9),
+`initialLinkFactor_boundaryConvention_ae_eq` proves that the complete finite
+initial-link product has the same value almost everywhere for any two
+per-link boundary choices.  This closes the measure-zero seam identified in
+the first item of the previous seven-obstacle audit.  It does not make the
+printed pointwise identity around (5.76) true at contact: the source relation
+remains multivalued there, and a pointwise forest or inclusion--exclusion
+expansion must still state a representative or boundary convention.
+
+The position interpretation used by this theorem does not resolve the
+paper's `x` versus `z` notation, so obstacle 2 remains.  Obstacles 3--7 also
+remain unchanged: external-coordinate dependence in (5.79), the exponent
+and hidden-smallness problem after (5.81), the empty-`H1` tail failure, the
+singleton/no-isolated-forest conflict, and the link-carrier ambiguity.  No
+forest or cumulant estimate, Proposition 5.18, zero-time rate, or transport
+through the infinite correlation series is proved at this checkpoint.
+
+Although the zero-measure lemma itself also covers formal dimension zero,
+the paper works in `d >= 2`; no physical or paper-facing dimension-zero
+geometry is inferred.  `ZeroTimeCorrelationBound` remains an explicit
+premise, and T-1 remains unfrozen.
+
+The reviewed source `Boltzmann/Statistical/ContactBoundary.lean` has SHA-256
+`e4837e11c04cdf28b40c53acfdbd757aed1d76f7c7d6e91bd5884237775a45f6`,
+286 lines, and 11042 bytes.  The reviewed source
+`Boltzmann/Molecule/InitialLinkBoundaryConvention.lean` has SHA-256
+`bed13fc2aa9a00fb94afa7bc18611c07961966933a1c8af9ce0ae31477dc6c34`,
+97 lines, and 4276 bytes.

@@ -3527,8 +3527,8 @@ accepted analytic assumption.  In particular, the link theorem preserves
 the printed relation at contact and proves a conclusion common to every
 admitted value instead of choosing a branch.
 
-The locked-paper difficulties are proof obligations, not trust-ledger
-entries.  They comprise the overlapping `<=`/`>=` contact cases, ambiguous
+At that checkpoint the locked-paper difficulties were proof obligations, not
+trust-ledger entries.  They comprised the overlapping `<=`/`>=` contact cases, ambiguous
 `x`/`z` position notation, the external-coordinate dependence in (5.79),
 the reversed exponent comparison and hidden Definition-1.6/`A0`/smallness
 use after (5.81), the empty-`H1` failure of the (5.82) tail estimate, the
@@ -3544,3 +3544,35 @@ remains unfrozen.  The sources have SHA-256
 (79 lines, 3318 bytes) and
 `43dd17e7a2cb3762681e9f8e6b6b07fb2c014f268daf9454d7b7b2a503aabaaa`
 (34 lines, 1363 bytes).
+
+## Contact-boundary AE proofs add no assumption
+
+The positive-epsilon zero-measure theorem for a fixed configuration pair,
+the closed-versus-strict nonoverlap AE equivalence, its indicator version,
+and the finite initial-link-product convention theorem are all ordinary
+proved declarations.  They add no project axiom or analytic premise.  Their
+source map is Definition 1.1 and equation (1.1), together with equations
+(5.72)--(5.73) and the contact seam in (5.76).
+
+The former contact obstruction is now split precisely.  Its AE/integral seam
+is proved closed: deterministic boundary choices yield the same finite
+product almost everywhere.  Its pointwise component is not assumed away:
+the printed relation still admits two values at equality, the pointwise
+identity around (5.76) remains false there, and a pointwise expansion still
+needs an explicit representative or convention.
+
+The proof interprets separation through particle positions and therefore
+does not resolve the paper's `x`/`z` ambiguity.  The external-variable,
+exponent/smallness, empty-tail, singleton-forest, and carrier issues remain
+ordinary open proof or source-formulation obligations.  No forest majorant,
+cumulant estimate, Proposition 5.18, zero-time rate, or infinite-series
+transport is accepted.  `ZeroTimeCorrelationBound` remains explicit, and
+T-1 remains unfrozen.
+
+The theorem is formally valid also for `d = 0`, but the paper assumes
+`d >= 2`; this implementation fact is not promoted to paper geometry.  The
+sources have SHA-256
+`e4837e11c04cdf28b40c53acfdbd757aed1d76f7c7d6e91bd5884237775a45f6`
+(286 lines, 11042 bytes) and
+`bed13fc2aa9a00fb94afa7bc18611c07961966933a1c8af9ce0ae31477dc6c34`
+(97 lines, 4276 bytes).

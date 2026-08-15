@@ -499,8 +499,10 @@ this freeze:
    `>= epsilon` for the far branch, so contact equality belongs to both with
    different values.  The domain uses `>=`, while the complement and
    inclusion--exclusion discussion around (5.76) uses `<=`; the corresponding
-   pointwise identity fails at contact.  An almost-everywhere boundary
-   argument or an explicit convention is required, and neither is chosen.
+   pointwise identity fails at contact.  At this earlier freeze, an
+   almost-everywhere boundary argument or an explicit convention was still
+   required and neither had been supplied.  The later contact-boundary freeze
+   supplies the AE argument only; it does not choose a pointwise convention.
 2. Equation (5.72) measures the position variable `x`, whereas (5.73) prints
    the phase variable `z`.  The hard-sphere domain and the current Lean model
    use position separation.  The source therefore requires an explicit
@@ -540,6 +542,60 @@ bytes with SHA-256
 `9873bc745c7ee95b3548575cdcfbc4e5352c2af5c187ba652fcf222427696934`;
 the molecular source is frozen at 34 lines and 1363 bytes with SHA-256
 `43dd17e7a2cb3762681e9f8e6b6b07fb2c014f268daf9454d7b7b2a503aabaaa`.
+
+## Contact-boundary AE freeze
+
+The following four declarations are frozen:
+
+- `Boltzmann.Statistical.configurationContactSet_volume_zero`;
+- `Boltzmann.Statistical.nonoverlapSet_ae_eq_strict`;
+- `Boltzmann.Statistical.nonoverlapIndicator_ae_eq_strict`;
+- `Boltzmann.Molecule.initialLinkFactor_boundaryConvention_ae_eq`.
+
+Their source map is Definition 1.1, equation (1.1), for the closed
+hard-sphere nonoverlap domain, and equations (5.72)--(5.73), referring to
+equation (3.9), together with the contact-boundary use in (5.76).  Every
+declaration keeps `0 < epsilon` explicit.
+
+For any fixed pair of labels, exact position contact has zero full
+configuration volume.  The finite-coordinate split then proves that the
+closed nonoverlap set and its strict-distance version are equal almost
+everywhere, and likewise for the existing nonoverlap indicator and the strict
+characteristic function.  Finally, any two functions choosing near or far at
+each finite initial link produce almost-everywhere equal complete products.
+These are representation equalities at the AE, and hence integral, level;
+the pointwise definitions are not changed.
+
+The status of the previous seven-item audit is now exact:
+
+1. The measure-zero seam is closed for positive epsilon.  Nevertheless, the
+   `<=` and `>=` branches still overlap pointwise, the relation still admits
+   both values at equality, and the displayed pointwise identity around
+   (5.76) is still false there.  Any pointwise forest or
+   inclusion--exclusion expansion must carry an explicit representative or
+   convention.  The new theorem is not a pointwise repair.
+2. The theorem uses position separation.  It does not resolve whether the
+   paper's phase-variable notation `z` in (5.73) should be read as the
+   position `x` used in (5.72).
+3. The external-coordinate dependence in (5.79) is unchanged.
+4. The wrong-direction exponent comparison and implicit use of Definition
+   1.6, `A0`, and epsilon smallness after (5.81) are unchanged.
+5. The empty-`H1` failure of the tail estimate in (5.82) is unchanged.
+6. The singleton conflict with the no-isolated-vertex forest carrier is
+   unchanged.
+7. The ordered/unordered/diagonal link-carrier ambiguity is unchanged.
+
+No forest carrier or majorant, cumulant estimate, Proposition 5.18,
+zero-time rate, or transport through the infinite correlation series is
+proved at this checkpoint.  `ZeroTimeCorrelationBound` remains an explicit
+premise, and T-1 remains unfrozen.  Although the null-set theorem also holds
+formally at `d = 0`, the paper assumes `d >= 2`; no dimension-zero paper
+geometry is claimed.
+
+The statistical source is frozen at 286 lines and 11042 bytes with SHA-256
+`e4837e11c04cdf28b40c53acfdbd757aed1d76f7c7d6e91bd5884237775a45f6`.
+The molecular source is frozen at 97 lines and 4276 bytes with SHA-256
+`bed13fc2aa9a00fb94afa7bc18611c07961966933a1c8af9ce0ae31477dc6c34`.
 
 ## Freeze protocol
 
