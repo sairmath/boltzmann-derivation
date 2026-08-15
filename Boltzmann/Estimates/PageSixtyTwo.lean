@@ -21,9 +21,9 @@ what the others need.
    hypothesis; see `lintegral_abs_fA_le` for why it is not derived.
 4. Discard the terms with nonempty `H`, using (6.3) and `s <= |log eps|`.  Each
    summand of (3.15) is factored below into the cumulant's `L^1` norm times a
-   power of the approximation's mass.  Summing over `H` and judging the total
-   negligible is not done; the judgement is of the kind the source does not
-   quantify.
+   power of the approximation's mass, and the sum is bounded by the sum of those.
+   Judging the nonempty-`H` total negligible is not done; that judgement is of
+   the kind the source does not quantify.
 5. The excluded-overlap error.  Already complete, with an explicit constant.
 
 ## What is qualitative in the source
@@ -378,6 +378,80 @@ theorem lintegral_cumulantTerm_eq {d s : ℕ} (H : PaperLabelSubset s)
   congr 1
   exact (measurePreserving_labelSubtypeCongr H).lintegral_comp
     hE.abs.ennreal_ofReal
+
+/-! ## Step 4: summing over the subsets -/
+
+/-- The `L^1` norm of a finite sum is at most the sum of the norms. -/
+theorem lintegral_ofReal_abs_sum_le {α : Type*} [MeasurableSpace α]
+    {μ : Measure α} {ι : Type*} (t : Finset ι) (g : ι → α → ℝ)
+    (hg : ∀ i ∈ t, Measurable (g i)) :
+    (∫⁻ z, ENNReal.ofReal |∑ i ∈ t, g i z| ∂μ) ≤
+      ∑ i ∈ t, ∫⁻ z, ENNReal.ofReal |g i z| ∂μ := by
+  calc (∫⁻ z, ENNReal.ofReal |∑ i ∈ t, g i z| ∂μ)
+      ≤ ∫⁻ z, ∑ i ∈ t, ENNReal.ofReal |g i z| ∂μ := by
+        refine lintegral_mono fun z ↦ ?_
+        rw [← ENNReal.ofReal_sum_of_nonneg fun i _ ↦ abs_nonneg _]
+        exact ENNReal.ofReal_le_ofReal (Finset.abs_sum_le_sum_abs _ _)
+    _ = ∑ i ∈ t, ∫⁻ z, ENNReal.ofReal |g i z| ∂μ :=
+        lintegral_finsetSum t fun i hi ↦ (hg i hi).abs.ennreal_ofReal
+
+theorem measurable_oneParticleTensorComplement {d s : ℕ}
+    {f : Boltzmann.PhasePoint d → ℝ} (hf : Measurable f) (H : Finset ℕ) :
+    Measurable (oneParticleTensorComplement (d := d) (s := s) f H) := by
+  classical
+  unfold oneParticleTensorComplement
+  refine Finset.measurable_prod _ fun label _ ↦ ?_
+  by_cases h : label.1 ∈ H
+  · simp only [h, if_true]
+    exact measurable_const
+  · simp only [h, if_false]
+    exact hf.comp (measurable_pi_apply label)
+
+theorem measurable_restrictPaperConfiguration {d s : ℕ}
+    (H : PaperLabelSubset s) :
+    Measurable (restrictPaperConfiguration (d := d) H) :=
+  measurable_pi_lambda _ fun _ ↦ measurable_pi_apply _
+
+/-- **Step 4, summed.**
+
+The `L^1` norm of the cumulant expansion's main sum is at most the sum, over
+subsets `H`, of the cumulant's `L^1` norm times a power of the approximation's
+mass.
+
+Each summand is an equality by the factorization; only the triangle inequality
+across the sum loses anything.  The `H = ∅` term is included: it is the main
+term `(f^A)^{⊗[s]}`, whose cumulant factor the source normalizes to one, and
+separating it is part of what the next step does rather than of this bound.
+
+What page 62 does after this is drop the nonempty-`H` terms as negligible, using
+(6.3) and `s <= |log eps|`.  That is a judgement the source does not quantify
+and it is not made here. -/
+theorem lintegral_cumulantSum_le {ctx : MainEstimateContext d} {ell s : ℕ}
+    (hfA : Measurable (ctx.data.fA (ctx.parameters.layerTime ell)))
+    (hE : ∀ H : PaperLabelSubset s,
+      Measurable (ctx.data.cumulant H.1 (ctx.parameters.layerTime ell))) :
+    (∫⁻ z : PaperConfiguration d s,
+        ENNReal.ofReal
+          |∑ H : PaperLabelSubset s,
+            oneParticleTensorComplement
+                (ctx.data.fA (ctx.parameters.layerTime ell)) H.1 z *
+              ctx.data.cumulant H.1 (ctx.parameters.layerTime ell)
+                (restrictPaperConfiguration H z)| ∂volume) ≤
+      ∑ H : PaperLabelSubset s,
+        (∫⁻ y : LabelConfiguration d H.1,
+            ENNReal.ofReal
+              |ctx.data.cumulant H.1 (ctx.parameters.layerTime ell) y|
+            ∂volume) *
+          (∫⁻ w : Boltzmann.PhasePoint d,
+              ENNReal.ofReal
+                |ctx.data.fA (ctx.parameters.layerTime ell) w| ∂volume) ^
+            Fintype.card
+              {label : PaperParticleLabel s // label.1 ∉ H.1} := by
+  refine le_trans (lintegral_ofReal_abs_sum_le Finset.univ _ fun H _ ↦ ?_) ?_
+  · exact (measurable_oneParticleTensorComplement hfA H.1).mul
+      ((hE H).comp (measurable_restrictPaperConfiguration H))
+  · refine le_of_eq (Finset.sum_congr rfl fun H _ ↦ ?_)
+    exact lintegral_cumulantTerm_eq H hfA (hE H)
 
 end
 

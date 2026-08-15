@@ -10362,3 +10362,36 @@ remaining summation.  What is missing is of two kinds, and they are different:
 the thresholds behind the source's "negligible" in steps 2 and 4, which cannot
 be supplied without inventing them, and the structural link letting the
 solution's mass be derived rather than assumed in step 3, which is ordinary work.
+
+## Step 4, summed
+
+The cumulant expansion's main sum is now bounded: its `L^1` norm is at most the
+sum, over subsets `H` of the particle labels, of the cumulant's `L^1` norm times
+the approximation's mass to the power of the number of complementary labels.
+
+Each summand is an equality, from the factorization of the previous increment;
+only the triangle inequality across the sum loses anything.  The general
+finite-sum triangle inequality for this norm was needed and is proved.
+
+The `H = ∅` term is included rather than separated.  It is the main term
+`(f^A)^{⊗[s]}`, and pulling it out belongs to the step that compares the
+remainder against it, not to this bound.
+
+### What is left of the page-62 assembly
+
+Every step's arithmetic is now complete.  Two things are not, and they remain
+different in kind.
+
+The judgements.  Steps 2 and 4 finish by declaring their bounds negligible --
+"thanks to our choice of the sequences", and using `s <= |log eps|`.  No
+threshold is printed for either.  A hypothesis strong enough to close them would
+restate their conclusions, so none has been added.
+
+The structural link.  Step 3 assumes the solution's mass rather than deriving
+it, because the development's mass conservation is stated for a mild solution
+while the shared context carries a bare time-dependent density.  Closing that is
+ordinary work on the interface.
+
+So the assembly is not blocked by missing mathematics in the ordinary sense.  It
+is blocked at two points by the source's own qualitative reasoning, and at one
+point by an interface choice this development made.
