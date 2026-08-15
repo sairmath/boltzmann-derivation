@@ -6670,3 +6670,6 @@ Boltzmann.Estimates.iUnion_latticeCell
 Boltzmann.Estimates.le_gaussian_mul_bolLocalSup
 Boltzmann.Estimates.lintegral_latticeCell_le
 Boltzmann.Estimates.lintegral_le_bolNorm
+Boltzmann.Estimates.correlationTruncationGap
+Boltzmann.Estimates.correlationTruncationGap_le
+Boltzmann.Estimates.layerErrorNorm_le_sum_tau
