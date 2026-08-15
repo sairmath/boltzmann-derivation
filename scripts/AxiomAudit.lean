@@ -4757,3 +4757,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.Proposition325Dependencies.MatchesOriginalFlow.correlation_symm_apply
 #print axioms Boltzmann.Molecule.Proposition325Dependencies.MatchesOriginalFlow.rescaledCorrelation_ne_top
 #print axioms Boltzmann.Estimates.paperConfigurationTensorPowerGap_le
+#print axioms Boltzmann.Estimates.truncatedCorrelationApproximationTensorGap_le

@@ -1827,3 +1827,27 @@ These declarations only pull the supplied exact correlation and its existing
 finiteness witness into zero-based coordinates.  They do not construct the
 original hard-sphere flow, prove Proposition 3.25, impose the final
 `s <= A_L` range, or close the indicator-weighted Theorem-1 norm.
+
+### Page-62 separation of the `H = empty` term
+
+The next mapped consumer is
+`Boltzmann.Estimates.truncatedCorrelationApproximationTensorGap_le`.  Its layer
+quantifier is exactly `ell : CumulantLayerIndex L`, and its particle range is
+the equation-(3.15) range `1 <= s <= A_ell`.  The theorem uses
+`Proposition325Equation315` and `Proposition325EmptyCumulant` to rewrite
+
+`truncatedCorrelation - (f^A)^{tensor [s]}`
+
+as the finite sum over `empty != H subset [s]` plus the literal total error,
+then applies the triangle inequality and the existing exact factorization of
+each cumulant term.  Its public right-hand side is indexed by
+`PaperLabelSubset s` filtered by `H.1.Nonempty`; the internal erase carrier is
+connected to that paper carrier by a private exact equality.
+
+The complement power remains
+`Fintype.card {label : PaperParticleLabel s // label.1 notin H.1}`, and the
+error contribution remains `layerErrorNorm ctx s ell.1`.  No factorial, hidden
+Jacobian, signed cancellation, or arithmetic replacement of the complement
+cardinality is introduced.  This is a derived structural inequality, not a
+formula printed verbatim on page 62, and it does not formalize the source's
+unquantified claims that the nonempty terms and layer error are negligible.
