@@ -18,7 +18,7 @@ after both a paper-to-Lean and a Lean-to-paper review pass.
 | Solution premise | a reviewed paper-facing solution predicate for (1.13), initial value `f₀`, and bound (1.16) |
 | Uniform conclusion | all `t ∈ [0,T]` and positive `s : ℕ` with `(s : ℝ) ≤ |log ε|` |
 | Error | the exact rescaled correlation from (1.7)-(1.11) minus the tensor product times `1_{D_s^ε}`, in `L¹(ℝ^(2ds))` |
-| Representation bridges still required | hard-sphere flow, correlation function, paper solution predicate, indicator and `L¹` realization |
+| Representation bridges still required | hard-sphere flow, paper solution predicate, excluded-overlap indicator, and the final theorem-level `L¹` realization; the exact correlation pullback and empty-tensor coordinate/`L¹` bridges are now proved |
 | Review evidence | source page visually inspected and extracted text cross-checked on 2026-08-06 |
 
 The candidate separates the explicit-rate statement from the printed
@@ -29,6 +29,13 @@ The external-input witness is deliberately quantified after `ε₀`. This makes
 the paper's stated dependency restriction mechanical: neither a choice of
 almost-everywhere flow totalization nor a proof object for the collision-count
 input can influence the threshold.
+
+The representation ledger now contains exact bridges from the paper's
+one-based `[s]` configurations to `Fin s`, from the empty-complement tensor to
+the ordinary coordinate product, and from the supplied equation-(1.11)
+correlation to `rescaledCorrelation`.  These are representation reviews, not a
+freeze of Theorem 1: the indicator and final theorem-level norm identity remain
+open, and the concrete model is still not frozen.
 
 ## Freeze protocol
 

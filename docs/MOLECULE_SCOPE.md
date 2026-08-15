@@ -4165,3 +4165,22 @@ page 49, restricted to the same discrete layer times used by equation (3.15).
 It makes the empty-subset term of the cumulant expansion identifiable with
 the complete one-particle tensor product.  It does not change any molecule
 quotient, construct a cumulant, or extend the convention to arbitrary time.
+
+### Proposition-3.25 paper-label transport at the empty subset
+
+The one-based carrier remains the authoritative representation in
+`CumulantFormula.lean`.  The new public bridge does not replace it by `Fin s`;
+it proves the equivalence needed by consumers.  Inverse-coordinate evaluation
+is pointwise exact, the `H = empty` tensor is the complete product over the
+corresponding `Fin s` coordinates, and product phase volume is unchanged.
+Both the arbitrary-function-minus-tensor and tensor-minus-tensor extended
+`L¹` quantities are transported by literal equality.
+
+The original-flow correlation is treated the same way.  Pulling
+`proposition325ExactCorrelation` back along the inverse coordinate equivalence
+gives the existing equation-(1.11) `rescaledCorrelation`; a
+`MatchesOriginalFlow` witness transports both its real-valued equality and its
+`ne_top` premise.  No molecule quotient, root-label filter, flow realization,
+or cumulant formula is changed.  The page-62 tensor estimate consumes this
+bridge only for positive `s`, while the representation lemmas correctly retain
+the empty-carrier case.

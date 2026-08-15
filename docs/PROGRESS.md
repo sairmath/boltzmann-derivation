@@ -10534,3 +10534,37 @@ on the distance between the correlation function and the tensor power.  Joining
 that to the remaining two steps needs the coordinate bridge between one-based
 paper labels and `Fin s`, which the library has but which has not been applied
 here.
+
+## The page-62 label-coordinate bridge is now explicit
+
+The coordinate obstruction recorded above is closed without changing the
+paper's carrier.  `paperConfigurationMeasurableEquiv_symm_apply` identifies
+evaluation of the inverse `[s]`-to-`Fin s` measurable equivalence one coordinate
+at a time, and `oneParticleTensorComplement_empty_symm_apply` then proves that
+the `H = empty` tensor of equation (3.15) is exactly the ordinary product over
+`Fin s`.  There is no Jacobian, factorial, or normalization factor: the
+coordinate map preserves product phase volume.
+
+Two exact extended-`L¹` equalities expose the transported integrals.  The first
+handles an arbitrary paper-label function minus the empty tensor; the second
+specializes both sides to empty tensors.  Consequently
+`paperConfigurationTensorPowerGap_le` is the one-based coordinate form of the
+already proved quantitative Step-3 estimate, with the exact coefficient
+`s * M^(s-1)` for `1 <= s`.  It intentionally does not assert the final-paper
+range `ell = L` or `s <= A_L`; those dependencies belong to the eventual
+page-62 caller.
+
+The same coordinate bridge is now applied to the original-flow data.
+`proposition325ExactCorrelation_symm_apply` identifies the paper-label pullback
+with the existing equation-(1.11) `rescaledCorrelation`, while
+`MatchesOriginalFlow.correlation_symm_apply` and
+`MatchesOriginalFlow.rescaledCorrelation_ne_top` transport the package's exact
+real realization and its finiteness premise.  No flow existence, correlation
+estimate, or new `toReal` premise is introduced.
+
+This closes the representation part of the next assembly step.  The remaining
+frontier is theorem-facing: combine the already proved truncation, cumulant
+error, nonempty-subset, tensor replacement, and excluded-overlap bounds in the
+paper's exact range, then connect that bound to the final indicator-weighted
+equation-(1.18) norm.  The qualitative "negligible" judgements in Steps 2 and 4
+remain unquantified by the paper and are not silently promoted to inequalities.
