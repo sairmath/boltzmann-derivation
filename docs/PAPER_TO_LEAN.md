@@ -3283,12 +3283,50 @@ and the initial-data package even though the empty proof branch does not use
 the latter two.  The current cover has a witness exactly for `d <= 4`, and the
 time capstones still lack the initial-data package.
 
-This is only an all-subsets theorem for the corrected auxiliary candidate.
+That declaration itself is only an all-subsets theorem for the corrected auxiliary candidate.
 It does not identify the full equation-(5.79) integrand or `f_A(0)`, repair the
-printed comparison in (5.81), transport external retained, cross, sign,
+printed comparison in (5.81), or itself transport external retained, cross, sign,
 Penrose, forest, cumulant, or correlation factors, construct any quantified
 input, choose the paper hierarchy or remaining smallness dependencies, prove
 Proposition 5.18 or the zero-time bound, or establish full Theorem 1.
 
 The source is frozen at 97 lines and 4853 bytes with SHA-256
 `b1def86c0a65e8b81e9f96c7c3443c486c62ef016caa1269e09c8daf6dc4ef9e`.
+
+### Ambient external-and-coverage boundary around equation (5.79)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Printed page 55, the cross nonoverlap factor around (5.79) | `Boltzmann.Estimates.equation579PaperRetainedComplementNonoverlapIndicator` | Defines the exact ENNReal zero-one factor between `H1` and the literal one-based complement `PaperComplementLabel s H1.1`, reading coordinates from the complete ambient `z_s`. |
+| Printed page 55, retained-pairwise and retained-complement factors around (5.75)/(5.79) | `Boltzmann.Estimates.equation579PaperExternalIndicator` | Multiplies the existing retained-pairwise nonoverlap indicator by the new cross factor, with both non-strict far conventions and factor order visible. |
+| Definition 1.3 equations (1.7)--(1.8), and the coverage product in (5.76)/(5.79) | `Boltzmann.Estimates.grandCanonicalWeightedEquation579PaperExternalCoverageSeries` | Keeps both external factors outside the complete partition-normalized `n`-series and keeps, in every sector, the inverse factorial, activity, `D_n^epsilon`, retained-to-tail coverage product, and product density. |
+| Equation (5.80) on printed page 55 | `Boltzmann.Estimates.grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_equation580PaperCandidateSeries` | Applies the existing support-aware pointwise candidate inequality under the tail integral and grand-canonical weights.  It introduces no summability or finiteness premise and performs no sum--integral interchange. |
+| Theorem 1 equation (1.17), Definition 1.6(3)/(1.32), and the corrected candidate route through (5.80)--(5.82) | `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_rpow_fixedScales` | Reuses the all-subsets candidate threshold unchanged to bound the ambient external-and-coverage series by exactly `ENNReal.ofReal (epsilon^(initialLinkUpsilon d * H1.card))`. |
+
+The Main declaration keeps `d`, `L`, `beta`, `B0`, and their scalar side
+conditions before one positive `epsilon0`.  The compatible parameter record,
+exact scale equality, comparison using its same positive epsilon, capped
+retained subset, ambient configuration, gradient predicate,
+`LatticeBallsCover d`, normalized density, and full concrete initial-data
+premise remain later quantifiers.  No new threshold is selected.  The outer
+`n = 0` sector is retained, and `H1 = empty` is handled by the upstream exact
+partition normalization rather than by the invalid printed `k = 0` tail.
+
+The ambient `z_s` dependence is intentional.  It records rather than repairs
+the carrier obstruction in the paper: the cross factor can depend on labels
+outside `H0 = H1 union p(L2)` when a later complementary graph has isolated
+vertices.  Consequently these declarations do not define the printed
+`E_H(0,z_H0)` or prove a full equation-(5.79) identity.  They construct no
+`H0`, `L2`, Penrose map, forest, sign, allowed graph, initial cumulant, or
+retained tensor factor.  They do not prove the pointwise identities
+(5.76)--(5.77), repair the contact-boundary overlap, resolve the printed
+`z`/position ambiguity, identify `f^A(0)` with `f0`, or connect an actual
+cumulant to the correlation series.  The corrected local route, current
+`d <= 4` cover limitation, missing capstone initial-data package, remaining
+threshold dependencies, Proposition 5.18, zero-time bound, and Theorem 1
+therefore remain open.
+
+The Estimates source is frozen at 308 lines and 15382 bytes with SHA-256
+`a5da25f13501e1c87d6bd5827c36f3bd2cae04c6180ce141b4ec1b2bd04d5a74`.
+The Main source is frozen at 80 lines and 3853 bytes with SHA-256
+`bf2360e37e35ddea4772c9949cb3a62cc16c0a7700388fd369c80fa22fac6465`.

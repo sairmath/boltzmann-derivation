@@ -1730,7 +1730,7 @@ latter two.  The current cover is satisfiable exactly for `d <= 4`, so the
 all-dimensional paper caller remains absent.  The zero-time and closed-time
 capstones still lack the concrete initial-data premise.
 
-The declaration remains candidate-only.  It does not identify equation
+That declaration remains candidate-only.  It does not identify equation
 (5.79) or `f_A(0)`, prove the false printed local comparison, transport
 external retained, cross, sign, Penrose, forest, cumulant, or correlation
 factors, or construct a hierarchy, compatible record, retained subset or cap
@@ -1741,6 +1741,61 @@ Theorem 1.  The source exposes one public theorem and no private declaration.
 
 The source is frozen at 97 lines and 4853 bytes with SHA-256
 `b1def86c0a65e8b81e9f96c7c3443c486c62ef016caa1269e09c8daf6dc4ef9e`.
+
+## Ambient equation-(5.79) coverage boundary freeze
+
+The following declarations are frozen:
+
+- `Boltzmann.Estimates.equation579PaperRetainedComplementNonoverlapIndicator`;
+- `Boltzmann.Estimates.equation579PaperExternalIndicator`;
+- `Boltzmann.Estimates.grandCanonicalWeightedEquation579PaperExternalCoverageSeries`;
+- `Boltzmann.Estimates.grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_equation580PaperCandidateSeries`;
+- `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_rpow_fixedScales`.
+
+Their source map is Definition 1.3 equations (1.7)--(1.8), the retained and
+cross nonoverlap factors around equations (5.75) and (5.79), the coverage
+product in (5.76)/(5.79), and the equation-(5.80) candidate relaxation on
+printed page 55.  The Main declaration also inherits Theorem 1 equation
+(1.17), Definition 1.6(3) equation (1.32), and the corrected scalar candidate
+route around equations (5.81)--(5.82) on printed page 56.
+
+The retained-complement indicator quantifies the literal one-based
+`PaperComplementLabel s H1.1`.  It and the retained-pairwise indicator are
+ENNReal zero-one factors, and their product is placed outside the complete
+partition-normalized `n`-series.  Every sector retains the inverse factorial,
+activity, exact nonoverlap domain, retained-to-tail coverage product, and
+one-particle tensor density.  The bridge to the equation-(5.80) candidate uses
+only nonnegative pointwise, integral, and series monotonicity.  Moving the
+visible finite zero-one constant through the integral and series does not
+exchange an infinite sum with an integral or add a convergence premise.
+
+The Main theorem fixes `d`, `L`, `beta`, and `B0` and their side conditions
+before one positive `epsilon0`.  Later come compatible parameters, exact
+`parameters.L = L`, the comparison using their same positive epsilon, an
+`A 0`-capped retained subset, the full ambient configuration, gradient
+predicate, `LatticeBallsCover d`, normalized density, and full concrete
+initial-data premise.  It introduces no new threshold and keeps `n = 0`.
+The empty retained subset remains covered by the upstream exact normalization,
+not by the invalid printed zero-cardinality factorial tail.
+
+The word “ambient” is part of the freeze.  The cross factor retains access to
+all of `z_s`; no declaration asserts that it depends only on a paper
+`H0 = H1 union p(L2)` carrier.  Hence this boundary does not freeze the full
+equation-(5.79) integrand or an `E_H(0,z_H0)` representation.  It constructs
+no `H0`, `L2`, Penrose map, forest, sign, allowed graph, initial cumulant, or
+retained tensor factor.  It does not prove (5.76)--(5.77), repair the
+non-strict contact seam, resolve the `z`/position ambiguity, identify
+`f^A(0)` with `f0`, or connect to an actual cumulant or correlation.  The
+current `d <= 4` cover restriction, missing capstone initial-data package,
+remaining parameter dependencies, Proposition 5.18, zero-time bound, and
+Theorem 1 remain outside this freeze.
+
+The Estimates source has four public and five private declarations and is
+frozen at 308 lines and 15382 bytes with SHA-256
+`a5da25f13501e1c87d6bd5827c36f3bd2cae04c6180ce141b4ec1b2bd04d5a74`.
+The Main source has one public declaration and no private declaration and is
+frozen at 80 lines and 3853 bytes with SHA-256
+`bf2360e37e35ddea4772c9949cb3a62cc16c0a7700388fd369c80fa22fac6465`.
 
 ## Freeze protocol
 

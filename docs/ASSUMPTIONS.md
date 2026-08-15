@@ -4442,7 +4442,7 @@ cover is substantive and currently exists exactly for `d <= 4`; no
 all-dimensional caller follows.  The zero-time and closed-time capstones still
 do not supply the required concrete initial-data package.
 
-The theorem does not identify the candidate with equation (5.79) or
+That theorem does not identify the candidate with equation (5.79) or
 `f_A(0)`, repair the false printed (5.81) comparison, or assume external
 retained, cross, sign, Penrose, forest, cumulant, or correlation bridges.  It
 constructs no hierarchy, compatible record, subset, cover, configuration,
@@ -4453,3 +4453,53 @@ remain open.  The source has one public theorem and no private declaration.
 The source has SHA-256
 `b1def86c0a65e8b81e9f96c7c3443c486c62ef016caa1269e09c8daf6dc4ef9e`
 and is 97 lines and 4853 bytes.
+
+## The ambient coverage boundary adds only visible zero-one factors
+
+`equation579PaperRetainedComplementNonoverlapIndicator` has no analytic
+premise.  It quantifies the exact literal complement carrier
+`PaperComplementLabel s H1.1` and returns one precisely when every retained
+position is at least epsilon from every complementary ambient position.
+`equation579PaperExternalIndicator` multiplies it by the existing retained-
+pairwise indicator.  Both definitions retain the conservative non-strict far
+convention and may be evaluated for arbitrary real epsilon.
+
+`grandCanonicalWeightedEquation579PaperExternalCoverageSeries` assumes only a
+supplied retained subset, full paper configuration, real epsilon, and
+normalized one-particle density.  It places the visible external indicator
+outside the complete inverse-partition-function-weighted series and preserves
+all sector factors and the `n = 0` term.  The low-level comparison with the
+equation-(5.80) candidate adds exactly `0 < d` and `0 < epsilon`, as required
+by the already frozen support-aware pointwise estimate.  The proof uses the
+external indicator's explicit bound by one to obtain the needed non-top
+condition.  It assumes no summability, finiteness, integrability, or exchange
+between an infinite series and an integral.
+
+`exists_pos_grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_rpow_fixedScales`
+inherits the all-subsets candidate theorem's dependency order unchanged.
+Natural `d`, `L`, real `beta`, `B0`, and `2 <= d`, `0 < beta`, `0 <= B0`
+precede one positive threshold.  Only later are compatible parameters, the
+exact `L` equality, their same epsilon comparison, a retained subset with
+`H1.card <= A 0`, the ambient configuration, gradient predicate,
+`LatticeBallsCover d`, normalized density, and full concrete
+`initialDataAssumptions beta B0` supplied.  No additional smallness threshold
+or branch-dependent assumption is introduced; the empty retained subset is
+already handled by exact normalization.
+
+These declarations do not assume or prove that the ambient cross factor
+depends only on `H0 = H1 union p(L2)`.  They leave the full `z_s` dependence
+visible, so the carrier obstruction caused by isolated complement vertices
+remains an explicit downstream issue.  No `H0`, `L2`, Penrose map, forest,
+sign, allowed graph, initial cumulant, retained tensor, or `f^A(0) = f0`
+bridge is assumed.  Neither the closed contact convention nor the printed
+`z`/position ambiguity is repaired.  The current cover still has witnesses
+exactly for `d <= 4`; no all-dimensional caller, capstone initial-data
+constructor, remaining allowed-dependency choice, Proposition 5.18,
+`ZeroTimeCorrelationBound`, or Theorem 1 follows.
+
+The Estimates source has four public and five private declarations, SHA-256
+`a5da25f13501e1c87d6bd5827c36f3bd2cae04c6180ce141b4ec1b2bd04d5a74`,
+and is 308 lines and 15382 bytes.  The Main source has one public declaration
+and no private declaration, SHA-256
+`bf2360e37e35ddea4772c9949cb3a62cc16c0a7700388fd369c80fa22fac6465`,
+and is 80 lines and 3853 bytes.
