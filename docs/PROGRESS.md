@@ -11711,8 +11711,10 @@ by explicit equivalences to the paper's `H1` subtype and tail interval
 candidate boundaries with a tracked equation-(5.79) object, or assembled the
 complete pointwise zero/nonzero cases.  The later paper-carrier checkpoint
 below closes only the finite-carrier and selected-`K` cardinality seam.  The
-bare pointwise inequality (5.80), forest and cumulant analysis,
-(5.81)--(5.82), Proposition 5.18, and the zero-time rate remain open.
+bare pointwise inequality (5.80), forest and cumulant analysis, the complete
+(5.81)--(5.82) route, Proposition 5.18, and the zero-time rate remained open
+at that support-only checkpoint.  Later checkpoints close the candidate
+pointwise finite sum and the independent scalar tail only.
 
 The reviewed source
 `Boltzmann/Estimates/Proposition518Equation580SupportBridge.lean` has SHA-256
@@ -11842,10 +11844,49 @@ page-55 argument.  No tracked equation-(5.79) expression or RHS sum is
 identified.  The cross nonoverlap factor, Penrose factor, signs, integration
 domain, density tensor, and integration step are not transported, and the sum
 is not reindexed by `|K| = m`.  The spatial-position interpretation does not
-resolve the paper's `z` notation ambiguity.  Equations (5.81)--(5.82), forest
-and cumulant estimates, Proposition 5.18, and the zero-time rate remain open.
+resolve the paper's `z` notation ambiguity.  At that checkpoint the complete
+equations-(5.81)--(5.82) route, forest and cumulant estimates, Proposition
+5.18, and the zero-time rate remained open.  The later factorial-tail
+checkpoint below closes only the independent scalar-series audit.
 
 The reviewed source
 `Boltzmann/Estimates/Proposition518Equation580Pointwise.lean` has SHA-256
 `86df7a4a05e8c65a76c75ae80defbadd8540b5c99911ab339142d8ed389f56d5`,
 281 lines, and 12643 bytes.
+
+## The scalar factorial tail occurring in equation (5.82) is now exact
+
+`equation582FactorialTail` keeps the printed page-56 summation domain
+literally: its natural index `m` carries the real inequality
+`3 * initialLinkUpsilon d * k <= m`.  For nonnegative epsilon,
+`equation582FactorialTail_eq_natCeilShifted` proves the explicit equivalence
+with the sequence shifted by the natural ceiling and rewrites the real
+half-power as a natural power of `sqrt epsilon`.
+
+The empty case is now audited inside Lean.  The tail at `k = 0` is exactly
+`exp (sqrt epsilon)`, so for positive epsilon it is strictly greater than the
+printed target `epsilon^0 = 1`.  A separate theorem splits it into the exact
+`m = 0` contribution `1` plus the positive-index remainder; when
+`sqrt epsilon <= 1/2`, the complete tail is at most
+`1 + 2 * sqrt epsilon`.  This remainder remains visible and is not absorbed
+into the forest majorant.
+
+For `k >= 1`, the corrected scalar estimate is uniform: after fixing `d`,
+one positive `epsilon0` works for every later positive epsilon below the
+threshold and every later natural `k >= 1`, with the exact conclusion
+`tail <= epsilon^(initialLinkUpsilon d * k)`.  No cardinality cap is needed.
+The theorem does not select the paper dimension or combine its threshold with
+any other epsilon-smallness condition.
+
+This checkpoint is not a proof of printed equation (5.82).  It does not fix
+the wrong comparison after (5.81), construct `H1` or a cardinality bridge,
+connect the equation-(5.80) candidate, or transport `Z`, integrals, tensor
+densities, Fubini, signs, Penrose factors, `L2`, or forests.  The
+singleton/no-isolated-forest issue and empty-remainder absorption remain open,
+as do the full equations (5.81)--(5.82), Proposition 5.18, the zero-time
+rate, and the common-threshold assembly.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation582FactorialTail.lean` has SHA-256
+`5b226736a8fb78aba48ccfc734a6c3a4ad288b824d3b149e946dee1d98fc41c6`,
+296 lines, and 13029 bytes.

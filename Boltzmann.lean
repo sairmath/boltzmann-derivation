@@ -48,6 +48,7 @@ import Boltzmann.Estimates.Proposition518Equation580Packing
 import Boltzmann.Estimates.Proposition518Equation580PaperCarrier
 import Boltzmann.Estimates.Proposition518Equation580Pointwise
 import Boltzmann.Estimates.Proposition518Equation580SupportBridge
+import Boltzmann.Estimates.Proposition518Equation582FactorialTail
 import Boltzmann.Estimates.Proposition518InitialCapLog
 import Boltzmann.Estimates.TensorDifference
 import Boltzmann.Estimates.TwoParticle
