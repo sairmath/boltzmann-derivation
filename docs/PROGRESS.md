@@ -11124,11 +11124,12 @@ wrappers that recover the boundary from their old cover premise and
 Proposition 6.1.  This preserves downstream compatibility without asserting
 that the boundary holds unconditionally for `5 <= d`.
 
-The downstream FinalRateClosure and Main modules have not yet acquired
-boundary-taking variants and still call the old `LatticeBallsCover d`
-interfaces.  The obstruction is therefore isolated rather than discharged.
-It concerns only the Step-3 conversion from the printed `Bol` norm to `L1`;
-the separately proved Step-5 excluded-overlap estimate is unchanged.
+At that checkpoint, the downstream FinalRateClosure and Main modules had not
+yet acquired boundary-taking variants and still called the old
+`LatticeBallsCover d` interfaces.  The obstruction was therefore isolated
+rather than discharged.  It concerned only the Step-3 conversion from the
+printed `Bol` norm to `L1`; the separately proved Step-5 excluded-overlap
+estimate was unchanged.
 
 The reviewed geometry source
 `Boltzmann/Estimates/LatticeBallsCoverDimension.lean` has SHA-256
@@ -11198,10 +11199,10 @@ boundary itself remains an explicit analytic obligation and is not proved
 unconditionally for `5 <= d`.  The independent Step-5 excluded-overlap
 estimate is unchanged.
 
-The existing fixed-scale threshold endpoints in
-`FinalLayerRateThresholdBridge` and `FinalLayerPaperRateThresholdBridge` have
-not been generalized in this checkpoint.  They still call the old wrappers
-and therefore still expose `LatticeBallsCover d`.  No context, analytic
+At that checkpoint, the fixed-scale threshold endpoints in
+`FinalLayerRateThresholdBridge` and `FinalLayerPaperRateThresholdBridge` had
+not yet been generalized.  They still called the old wrappers and therefore
+exposed `LatticeBallsCover d`.  No context, analytic
 premise, scale choice, `tau = t_fin / L` proof, zero-time case, or uniform-time
 family is constructed, so no all-dimensional Theorem-1 conclusion follows.
 
@@ -11212,3 +11213,48 @@ SHA-256
 `Boltzmann/Main/FinalLayerRateBridge.lean` has SHA-256
 `07b7c83e2ccc76a6d5b0aa0d0347647588b3bbc9da9bf76bc21910c36215ccc4`,
 259 lines, and 13245 bytes.
+
+## Both fixed-scale threshold chains now accept the remainder boundary
+
+`exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales_of_remainderL1`
+preserves the full generic-rate dependency order.  The dimension, fixed layer
+count and positive width, `beta`, `maxwellianA`, `Cstar 14`, four allocation
+rates, and all seven rate gaps precede the chosen positive `epsilon_0`.
+Compatible contexts and their epsilon comparison follow it, and every
+analytic and representation premise follows the context.  At the former
+cover position, the theorem now quantifies the exact final-layer
+`Proposition61L1RemainderBoundAt` and feeds it to the reviewed selected-time
+paper-rate core.
+
+`exists_pos_concreteMainStatementModel_correlationError_selectedFinalTime_le_paperTheta_fixedScales_paperRates_of_remainderL1`
+is the canonical rate-free chain.  It keeps only the fixed scales, constants,
+positivity conditions, and dimension bounds before `epsilon_0`; the exact
+page-62 rate and its gaps are supplied by the existing scalar allocation
+theorem.  Its context, epsilon comparison, analytic inputs, and final-layer
+remainder boundary all remain later quantifiers.  Both conclusions retain the
+same generated grand-canonical evolution, selected final time, particle
+range, and exact `epsilon^(paperTheta d)` power.
+
+The two old `LatticeBallsCover d` threshold signatures are byte-for-byte
+identical to the preceding checkpoint.  Each wrapper chooses the same scalar
+threshold through its new core and, only after a context and `MainEstimates`
+are supplied, combines the visible cover with the final Proposition-6.1 field
+to construct the boundary.  Thus the new cores do not prove an
+all-dimensional remainder estimate, while the compatibility route remains
+valid under its original premises.  The independent Step-5 estimate is
+unchanged.
+
+Neither new core constructs a context, `MainEstimates`, flow match,
+measurability, mass, Maxwellian estimate, fixed input, or proof of the new
+boundary.  The old wrappers derive only that boundary, conditionally from the
+cover plus Proposition 6.1.  No theorem here proves `tau = t_fin / L`, handles
+`t = 0`, packages contexts uniformly in time, or establishes Theorem 1's
+allowed dependency statement.
+
+The reviewed generic-rate source
+`Boltzmann/Main/FinalLayerRateThresholdBridge.lean` has SHA-256
+`089753089f563394022f2e95a4137d722ddf66219382709b624b1d114f579a31`,
+214 lines, and 11261 bytes.  The reviewed canonical-rate source
+`Boltzmann/Main/FinalLayerPaperRateThresholdBridge.lean` has SHA-256
+`d28bcd10985fcd9d6d309625ab69ddd04d5405ea519c0db10f1710e40ffe7602`,
+190 lines, and 9941 bytes.

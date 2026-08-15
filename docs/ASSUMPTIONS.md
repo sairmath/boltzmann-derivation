@@ -3251,12 +3251,12 @@ The three direct Step-3 consumers and the two new final-assembly cores now
 accept that obligation explicitly.  They do not construct or assume a hidden
 proof of it.  The old cover-taking final-assembly declarations retain their
 byte-for-byte signatures and are thin wrappers through the proved
-cover-to-boundary bridge.  Consequently the downstream FinalRateClosure and
-Main modules still expose `LatticeBallsCover d` until separate variants are
-proved; no unconditional closure for `5 <= d` follows from this refactor.
-This obstruction concerns only the Step-3 `Bol`-to-`L1` passage and does not
-affect the separate Step-5 excluded-overlap proof.  No external assumption or
-trust-ledger row is added.
+cover-to-boundary bridge.  Consequently, at that checkpoint the downstream
+FinalRateClosure and Main modules still exposed `LatticeBallsCover d` pending
+separate variants; no unconditional closure for `5 <= d` followed from that
+refactor.  This obstruction concerned only the Step-3 `Bol`-to-`L1` passage
+and did not affect the separate Step-5 excluded-overlap proof.  No external
+assumption or trust-ledger row was added.
 
 The reviewed geometry source has SHA-256
 `de12967c90472149e6288e716b4a8ba74fb41f86c35b95f332f6df16f928a5f3`
@@ -3307,10 +3307,10 @@ new cores.  This is a proved representation transport, not a hidden geometric
 assumption.  It changes no other analytic premise and leaves the independent
 Step-5 excluded-overlap estimate untouched.
 
-The current fixed-scale threshold bridges still invoke those old wrappers and
-therefore continue to require `LatticeBallsCover d`; they have no
-remainder-boundary variant in this checkpoint.  The new conditional cores do
-not construct the boundary, a context, `MainEstimates`, flow matching,
+At that checkpoint, the fixed-scale threshold bridges still invoked those old
+wrappers and therefore required `LatticeBallsCover d`; they had no
+remainder-boundary variant.  The new conditional cores did not construct the
+boundary, a context, `MainEstimates`, flow matching,
 measurability, mass, a Maxwellian bound, scales, rates, a zero-time
 realization, or a uniform-time family.  No unconditional high-dimensional or
 Theorem-1 assumption has been introduced.
@@ -3320,3 +3320,36 @@ The reviewed source hashes are
 for the 137-line, 6584-byte rate closure and
 `07b7c83e2ccc76a6d5b0aa0d0347647588b3bbc9da9bf76bc21910c36215ccc4`
 for the 259-line, 13245-byte Main bridge.
+
+## Fixed-scale threshold cores now keep the remainder premise visible
+
+The generic-rate and canonical-rate fixed-scale Main threshold theorems now
+have remainder-boundary variants.  In both signatures the positive
+`epsilon_0` is chosen from fixed scalar data before the compatible context.
+The context, its epsilon comparison, `MainEstimates`, all other analytic and
+representation inputs, and
+`Proposition61L1RemainderBoundAt ctx ctx.layerCount` are quantified afterward.
+The generic theorem retains four explicit rates and seven gap proofs before
+the threshold; the canonical theorem obtains the exact page-62 rate and gaps
+from the previously proved scalar allocation.
+
+The remainder predicate is still a visible premise of each new core, not a
+new axiom, accepted theorem, or unconditional estimate for `5 <= d`.  The two
+old cover-taking signatures remain byte-for-byte identical.  Their wrappers
+derive the boundary only after `MainEstimates` is available, by combining its
+final Proposition-6.1 field with the supplied `LatticeBallsCover d`.  This
+proved conditional construction resolves no high-dimensional geometry and
+adds no trust-ledger row.  Step 5 remains independent and unchanged.
+
+The fixed scalar inputs, contexts, analytic data, and boundary proofs are not
+constructed by the new cores.  The old compatibility wrappers construct only
+the boundary and only from their original visible premises.  Neither theorem
+provides the actual Maxwellian estimate or its paper sign condition, selects
+the fixed inputs, proves `tau = t_fin / L`, realizes `t = 0`, constructs a
+uniform-time family, or expands Theorem 1's trust boundary.
+
+The reviewed generic-rate source has SHA-256
+`089753089f563394022f2e95a4137d722ddf66219382709b624b1d114f579a31`
+and is 214 lines and 11261 bytes.  The reviewed canonical source has SHA-256
+`d28bcd10985fcd9d6d309625ab69ddd04d5405ea519c0db10f1710e40ffe7602`
+and is 190 lines and 9941 bytes.
