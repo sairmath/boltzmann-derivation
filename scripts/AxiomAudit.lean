@@ -39,6 +39,7 @@ import Boltzmann.Molecule.InitialLinkBoundaryConvention
 import Boltzmann.Molecule.InitialLinkFactorBounds
 import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
 import Boltzmann.Statistical.ContactBoundary
+import Boltzmann.Statistical.GrandCanonicalFixedCardinality
 import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
 import Boltzmann.Statistical.ZeroTimeCorrelationRepresentation
 import Boltzmann.Combinatorics.FiniteMultigraphIso
@@ -4886,6 +4887,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Statistical.partitionSectorTerm_eq_lintegral_nonoverlapSet
 #print axioms Boltzmann.Statistical.partitionSectorTerm_eq_activity_mul_lintegral_nonoverlapSet
 #print axioms Boltzmann.Statistical.inv_mul_tsum_partitionSectorTerm_eq_one
+#print axioms Boltzmann.Statistical.inverseFactorial_mul_choose
+#print axioms Boltzmann.Statistical.fixedCard_partitionFunction_cancellation
 #print axioms Boltzmann.Molecule.initialLinkFarFactor_le_of_printed_relation
 #print axioms Boltzmann.Statistical.configurationContactSet_volume_zero
 #print axioms Boltzmann.Statistical.nonoverlapSet_ae_eq_strict

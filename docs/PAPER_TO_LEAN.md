@@ -2836,10 +2836,14 @@ The source is frozen at 281 lines and 12643 bytes with SHA-256
 This is an exact finite representation and a generic nonnegative majorization
 step.  It neither defines nor identifies an equation-(5.79) integrand.  It
 does not exchange the finite sum with an integral, prove measurability or a
-local-mass estimate, split the Boltzmann--Grad activity, cancel `Z`, or connect
-the abstract `B` to the independent factorial tail.  It also leaves the
-position-variable ambiguity unchanged and supplies no forest, cumulant,
-Proposition-5.18, or zero-time conclusion.
+local-mass estimate, split the Boltzmann--Grad activity, or connect the
+abstract `B` to the independent factorial tail.  At that checkpoint the
+module also supplied no fixed-cardinality, binomially weighted use of the
+already proved `Z` normalization.  The later fixed-cardinality entry below
+proves that scalar consequence only for its own explicit grand-canonical
+sector series; it does not identify that series with these cardinality slices.
+The regrouping result also leaves the position-variable ambiguity unchanged
+and supplies no forest, cumulant, Proposition-5.18, or zero-time conclusion.
 
 The source is frozen at 198 lines and 8303 bytes with SHA-256
 `b4524f273b1d29c67ea32e03175a36a110e855af0aed4335431cba43b2c93bb3`.
@@ -2857,12 +2861,37 @@ This is deliberately not named or recorded as a proof of printed equation
 (5.82).  It does not repair the wrong local-mass comparison following (5.81),
 identify `k` with the cardinality of a constructed `H1`, supply the abstract
 candidate-product majorant `B`, connect the equation-(5.80) cardinality slices
-to an integrand or the tail, or transport the partition
-normalization, integral, tensor density, Fubini step, signs, Penrose factor,
-`L2`, or forest sum.  It provides no singleton/no-isolated-forest repair and
-no absorption of the empty-carrier remainder.  The full equations
+to an integrand or the tail, or transport an integral, tensor density, Fubini
+step, signs, Penrose factor, `L2`, or forest sum.  At that checkpoint this
+factorial-tail module supplied no fixed-cardinality ENNReal sector
+cancellation.  The later scalar result below derives one from the already
+proved `Z` normalization for an explicit sector series but supplies no bridge
+from this real tail to that series.  The
+factorial-tail module provides no singleton/no-isolated-forest repair and no
+absorption of the empty-carrier remainder.  The full equations
 (5.81)--(5.82), Proposition 5.18, zero-time rate, and merge with the other
 paper smallness thresholds remain open.
 
 The source is frozen at 296 lines and 13029 bytes with SHA-256
 `5b226736a8fb78aba48ccfc734a6c3a4ad288b824d3b149e946dee1d98fc41c6`.
+
+### Fixed-cardinality grand-canonical scalar cancellation
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Printed page 56, the binomial--factorial coefficient after fixing the retained cardinality | `Boltzmann.Statistical.inverseFactorial_mul_choose` | For natural `m <= n`, proves in `ℝ≥0∞` the exact identity `inverseFactorial n * n.choose m = inverseFactorial m * inverseFactorial (n-m)`. |
+| Equation (1.8) and the fixed-`m` grand-canonical sector series occurring in the scalar route toward (5.82) | `Boltzmann.Statistical.fixedCard_partitionFunction_cancellation` | For positive epsilon and a one-particle probability density, writes `n=m+N`, applies the coefficient identity to the explicit activity/nonoverlap-sector series, and cancels the inverse partition function to obtain exactly `inverseFactorial m`. |
+
+The second theorem reuses
+`partitionSectorTerm_eq_activity_mul_lintegral_nonoverlapSet` and the proved
+partition-sector normalization; it proves no new fact about an integral
+beyond that explicit term.  This scalar checkpoint does not identify an
+equation-(5.80) slice with the sector series, build an equation-(5.79)
+integrand, exchange a sum with an integral, establish measurability or (5.81),
+or derive the activity split from the page-55 calculation.  There is no
+Real-to-ENNReal bridge for the independently frozen factorial tail, no `H1`,
+cutoff, or `f_A(0) = f0` bridge, and no forest, cumulant, Proposition-5.18, or
+zero-time conclusion.
+
+The source is frozen at 103 lines and 4496 bytes with SHA-256
+`4423d89d34ba5244ba97faaa0ce75db8b32f06779f56f3ba073e11e3b48614d4`.

@@ -682,6 +682,7 @@ import Boltzmann.Statistical.ContactBoundary
 import Boltzmann.Statistical.Correlation
 import Boltzmann.Statistical.CorrelationError
 import Boltzmann.Statistical.GrandCanonical
+import Boltzmann.Statistical.GrandCanonicalFixedCardinality
 import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
 import Boltzmann.Statistical.HardSphereEvolution
 import Boltzmann.Statistical.SymmetricDensity

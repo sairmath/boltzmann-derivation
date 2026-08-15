@@ -11875,10 +11875,14 @@ estimate needed to instantiate that premise.
 
 This checkpoint is finite combinatorics only.  It does not identify a tracked
 equation-(5.79) expression, exchange sums and integrals, prove measurability
-or a local-mass bound, split the activity, cancel the partition normalization
-`Z`, or connect the cardinality slices to the independent factorial tail.
-The paper's spatial-position ambiguity remains unresolved, and no forest,
-cumulant, Proposition-5.18, or zero-time estimate follows.
+or a local-mass bound, split the activity, or connect the cardinality slices
+to the independent factorial tail.  At that checkpoint this module also did
+not supply the fixed-cardinality, binomially weighted consequence of the
+already frozen partition normalization.  The later fixed-cardinality
+checkpoint below proves that scalar consequence for its own explicit sector
+series, without identifying that series with the equation-(5.80) slices.  The paper's
+spatial-position ambiguity remains unresolved, and no forest, cumulant,
+Proposition-5.18, or zero-time estimate follows.
 
 The reviewed source
 `Boltzmann/Estimates/Proposition518Equation580CardinalityRegroup.lean` has
@@ -11914,8 +11918,11 @@ This checkpoint is not a proof of printed equation (5.82).  It does not fix
 the wrong comparison after (5.81), construct `H1`, identify its cardinality
 with the factorial-tail index, supply a candidate-product majorant `B`, or
 connect the equation-(5.80) cardinality slices to the tail.  It does not
-transport `Z`, integrals, tensor densities, Fubini, signs, Penrose factors,
-`L2`, or forests.  The
+transport integrals, tensor densities, Fubini, signs, Penrose factors, `L2`,
+or forests.  At that checkpoint this factorial-tail module supplied no
+fixed-cardinality ENNReal sector cancellation; the later theorem below derives
+one from the already frozen `Z` normalization for an explicit sector series
+but supplies no bridge from this real tail to that series.  The
 singleton/no-isolated-forest issue and empty-remainder absorption remain open,
 as do the full equations (5.81)--(5.82), Proposition 5.18, the zero-time
 rate, and the common-threshold assembly.
@@ -11924,3 +11931,32 @@ The reviewed source
 `Boltzmann/Estimates/Proposition518Equation582FactorialTail.lean` has SHA-256
 `5b226736a8fb78aba48ccfc734a6c3a4ad288b824d3b149e946dee1d98fc41c6`,
 296 lines, and 13029 bytes.
+
+## The fixed-cardinality scalar sector series now cancels Z exactly
+
+`inverseFactorial_mul_choose` proves in `ℝ≥0∞` the exact identity
+`inverseFactorial n * n.choose m = inverseFactorial m *
+inverseFactorial (n-m)` whenever `m <= n`.  This is the coefficient rewrite
+used after fixing a retained cardinality in the scalar series on printed page
+56.
+
+`fixedCard_partitionFunction_cancellation` then fixes `m`, writes the later
+particle count as `m + N`, and applies that identity term by term to the
+explicit series containing the Boltzmann--Grad activity and the nonoverlap
+sector integral.  For positive epsilon and a
+`OneParticleProbabilityDensity`, the remaining `N`-series is exactly the
+already frozen equation-(1.8) partition-sector sum, so multiplication by the
+inverse partition function leaves `inverseFactorial m`.
+
+This is a low-level scalar representation checkpoint.  It does not connect
+the equation-(5.80) cardinality slices to this sector series, formalize an
+equation-(5.79) integrand, exchange a sum and integral, prove measurability or
+the local-mass bound (5.81), split an activity coming from that expression, or
+transport the real factorial tail in (5.82) to `ℝ≥0∞`.  It constructs no
+`H1`, cutoff, or `f_A(0) = f0` bridge and proves no forest, cumulant,
+Proposition 5.18, or zero-time correlation rate.
+
+The reviewed source
+`Boltzmann/Statistical/GrandCanonicalFixedCardinality.lean` has SHA-256
+`4423d89d34ba5244ba97faaa0ce75db8b32f06779f56f3ba073e11e3b48614d4`,
+103 lines, and 4496 bytes.

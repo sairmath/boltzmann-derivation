@@ -1034,10 +1034,14 @@ absent from the blueprint and axiom registries.
 
 This freeze does not identify an equation-(5.79) integrand, exchange a finite
 sum with an integral, establish measurability or local mass, split the
-Boltzmann--Grad activity, cancel the partition normalization `Z`, or connect
-the cardinality slices to the independently frozen factorial tail.  It does
-not resolve the spatial-position ambiguity or prove a forest, cumulant,
-Proposition-5.18, or zero-time estimate.
+Boltzmann--Grad activity, or connect the cardinality slices to the
+independently frozen factorial tail.  At that freeze this module also supplied
+no fixed-cardinality, binomially weighted consequence of the already proved
+sector normalization.  The later fixed-cardinality freeze below proves that
+scalar consequence only for its own explicit sector series and does not
+identify that series with these slices.  The regrouping result does not resolve the
+spatial-position ambiguity or prove a forest, cumulant, Proposition-5.18, or
+zero-time estimate.
 
 The source is frozen at 198 lines and 8303 bytes with SHA-256
 `b4524f273b1d29c67ea32e03175a36a110e855af0aed4335431cba43b2c93bb3`.
@@ -1086,15 +1090,53 @@ premises and merge this threshold with every other smallness condition.
 This freeze is explicitly not a proof of printed equation (5.82).  It does
 not repair the false comparison after (5.81), construct `H1`, identify its
 cardinality with `k`, supply the abstract candidate-product majorant `B`,
-connect the equation-(5.80) cardinality slices to the tail, transport the
-partition normalization `Z`, integral, tensor density, Fubini step, signs,
-Penrose factor, `L2`, or forest sum, or absorb the empty-carrier remainder.
-The singleton/no-isolated-forest obstruction, the complete equations
+connect the equation-(5.80) cardinality slices to the tail, transport an
+integral, tensor density, Fubini step, signs, Penrose factor, `L2`, or forest
+sum, or absorb the empty-carrier remainder.  At that freeze this factorial-
+tail module supplied no fixed-cardinality ENNReal sector cancellation.  The
+later scalar freeze below derives one from the already frozen partition
+normalization for an explicit sector series but gives no bridge from this real
+tail to that series.  The
+singleton/no-isolated-forest obstruction and the complete equations
 (5.81)--(5.82), Proposition 5.18, `ZeroTimeCorrelationBound`, the zero-time
 rate, and the common threshold remain unfrozen.
 
 The source is frozen at 296 lines and 13029 bytes with SHA-256
 `5b226736a8fb78aba48ccfc734a6c3a4ad288b824d3b149e946dee1d98fc41c6`.
+
+## Fixed-cardinality grand-canonical scalar freeze
+
+The following two declarations are frozen:
+
+- `Boltzmann.Statistical.inverseFactorial_mul_choose`;
+- `Boltzmann.Statistical.fixedCard_partitionFunction_cancellation`.
+
+Their source map is the binomial--factorial coefficient and fixed-cardinality
+scalar sector series on printed page 56 in the route toward equation (5.82),
+together with the grand-canonical partition-sector expansion of equation
+(1.8).  The first theorem quantifies natural `m <= n` and proves in `ℝ≥0∞`
+the exact identity
+`inverseFactorial n * n.choose m = inverseFactorial m *
+inverseFactorial (n - m)`.
+
+The second theorem fixes a natural `m`, assumes positive epsilon, and
+quantifies a `OneParticleProbabilityDensity d`.  After writing the later
+particle count as `m + N`, its left side is the inverse partition function
+times the `N`-sum of the literal inverse factorial, binomial coefficient,
+Boltzmann--Grad activity, and nonoverlap-sector integral.  It rewrites that
+series using the first theorem and the existing explicit sector
+representation, then concludes exactly `inverseFactorial m`.  No private
+declaration is introduced.
+
+This is only a scalar representation and cancellation.  It does not connect
+the equation-(5.80) cardinality slices to the explicit sector series, identify
+an equation-(5.79) integrand, exchange sums and integrals, prove measurability
+or (5.81), derive an activity split from the page expression, or transport
+the real factorial tail in (5.82) to `ℝ≥0∞`.  It supplies no `H1`, cutoff,
+`f_A(0) = f0`, forest, cumulant, Proposition-5.18, or zero-time bridge.
+
+The source is frozen at 103 lines and 4496 bytes with SHA-256
+`4423d89d34ba5244ba97faaa0ce75db8b32f06779f56f3ba073e11e3b48614d4`.
 
 ## Freeze protocol
 
