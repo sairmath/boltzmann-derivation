@@ -4665,3 +4665,16 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.lintegral_compl_nonoverlapSet_le_sq
 #print axioms Boltzmann.Estimates.lintegral_productDensity_compl_nonoverlapSet_le
 #print axioms Boltzmann.paperTheta_eq_paperThetaZero_div_two
+#print axioms Boltzmann.Estimates.measurable_pi_prod
+#print axioms Boltzmann.Estimates.lintegral_pi_prod
+#print axioms Boltzmann.Estimates.IsDistinguished
+#print axioms Boltzmann.Estimates.firstDistinguished
+#print axioms Boltzmann.Estimates.secondDistinguished
+#print axioms Boltzmann.Estimates.card_isDistinguished
+#print axioms Boltzmann.Estimates.card_not_isDistinguished
+#print axioms Boltzmann.Estimates.lintegral_constraint_prod_eq
+#print axioms Boltzmann.Estimates.closePairConstraint
+#print axioms Boltzmann.Estimates.measurableSet_closePairConstraint
+#print axioms Boltzmann.Estimates.closePairSet_eq_preimage
+#print axioms Boltzmann.Estimates.lintegral_closePairSet_prod_eq
+#print axioms Boltzmann.Estimates.closePairBound_of_pairConstraint
