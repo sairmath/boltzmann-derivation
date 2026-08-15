@@ -36,12 +36,10 @@ the ordinary coordinate product, and from the supplied equation-(1.11)
 correlation to `rescaledCorrelation`.  It also contains the reviewed inequality
 from the unrestricted real correlation-to-tensor norm plus the product mass on
 `(D_s^epsilon)^c` to the exact ENNReal equation-(1.18) error.  These are
-representation reviews, not a freeze of Theorem 1: the uniform-time packaging,
-the quantitative Step-2 closure, the scalar absorption gates for Steps 3--5,
-and the concrete-model uniform-time conclusion remain open.  The exact Step-4
-finite-subset sum has been reduced to a binomial majorant, but the source's
-unprinted epsilon-smallness threshold is still an explicit premise of its
-paper-rate corollary.
+representation reviews, not a freeze of Theorem 1: fixed-scale and termwise
+epsilon thresholds now exist separately, but their rate and scale choices,
+common dependency order, uniform-time packaging, and concrete-model
+uniform-time conclusion remain open.
 
 The complete selected-final-time ENNReal budget is now named, proved finite,
 and connected to the real error field of `concreteMainStatementModel` for the
@@ -50,17 +48,28 @@ This closes a representation seam only.  The candidate still quantifies over
 arbitrary external inputs and every requested time, while the new bridge fixes
 both the generated input and `t_fin`; no uniform-time conclusion is frozen.
 
-The Step-2 layer sum also has a named conditional rate boundary.  The current
-parameter record does not imply that boundary, because it contains no
-quantitative `tau`--`epsilon` relation corresponding to the qualitative choice
-in equation (1.33).  The derived theorems
+The Step-2 layer sum has a named conditional rate boundary.  The derived theorems
 `Boltzmann.Estimates.stepTwoPointwiseThresholdAtRate_of_log` and
 `Boltzmann.Estimates.stepTwoClosureAtRate_of_log` now give an explicit
 fixed-context sufficient logarithmic boundary.  They follow equation (3.19)
 on locked-PDF page 34, retaining its factor `2` and the positive-layer carrier,
 rather than identifying it with the factor-free layer-zero shorthand on
-printed page 62.  They construct no epsilon threshold, hierarchy, or
-uniform-time context family, so this does not freeze T-1.
+printed page 62.
+
+`Boltzmann.Estimates.proposition325_A_eq_terminal_pow` and
+`Boltzmann.Estimates.proposition325_Lambda_eq_terminal_pow` are the exact
+equation-(1.32) recurrence bridges.  Using them and the terminal-cap floor
+semantics, `Boltzmann.Estimates.exists_pos_stepTwoClosureAtRate_fixedScales`
+chooses one positive threshold after fixed `d`, `L`, `tau`, and `rho`, but
+before every later compatible context.  It explicitly assumes `2 <= d`,
+`1 <= L`, and `0 < tau < 1`; only positive `rho` is a decay rate.  This is a
+reviewed derived consequence of Definition 1.6 and (1.32), not a numerical
+interpretation of (1.33)'s qualitative symbols.
+
+The result does not choose the paper's `L`, prove `tau = t_fin / L`, derive
+`tau < 1`, construct contexts, select a positive allocation rate, merge the
+Step-2--5 thresholds, or produce the zero-time and arbitrary-time family.
+Therefore it does not freeze T-1.
 
 The selected-final-time chain now reaches the exact exponent `paperTheta d`
 under `FinalLayerPaperRateAllocation`.  That structure keeps the Step-2,
@@ -73,34 +82,36 @@ particle number, and every time in `[0,T]`; T-1 remains unfrozen.
 
 The finite sum-of-powers field of the allocation now has a genuine positive
 threshold whenever the four supplied rates are strictly above `theta_0/2`.
-This closes only the final scalar addition: the individual Step-2--5 rate
-gates, a common threshold with the paper's dependency order, the compatible
-family of contexts over all requested times, and the zero-time case remain
-open.  No paper-facing statement is frozen by this scalar lemma.
+This closes only the final scalar addition.  Separate threshold theorems now
+cover the individual Step-2--5 rate gates under their explicit fixed-scale and
+rate-gap premises, but no constructor selects those premises or forms one
+common threshold with the paper's dependency order.  The compatible family of
+contexts over all requested times and the zero-time case remain open.  No
+paper-facing statement is frozen by this scalar lemma.
 
 The exact terminal Step-5 gate now also follows below a threshold fixed before
 the varying context, for every target rate strictly below the dimensional
 power `d`.  The bridge preserves the logarithmic cap and all displayed
-Maxwellian and dimensional constants.  Step 3, Step 4's terminal comparison,
-Step 2's `tau`--`epsilon` hierarchy, their common threshold, and uniform-time
-packaging remain open, so T-1 is still unfrozen.
+Maxwellian and dimensional constants.  The separately proved Step-2--4 and
+finite-sum thresholds are not yet combined or packaged uniformly in time, so
+T-1 is still unfrozen.
 
 The exact terminal Step-3 gate now follows below a threshold with the same
 dependency order, for every target rate strictly below the terminal exponent
 `9 * theta_0 / 10`.  Its representation bridge preserves the closed-unit-ball
 volume, terminal Gaussian mass, logarithmic particle cap, and natural tensor
 power.  The result does not select a target rate above `theta_0 / 2` or combine
-thresholds.  Step 4's terminal comparison, Step 2's quantitative hierarchy,
-the common paper-uniform threshold, and uniform-time packaging remain open;
+thresholds.  The fixed Step-2 scales and rate, terminal Step-4 rate, common
+paper-uniform threshold, and uniform-time packaging remain unselected;
 therefore T-1 remains unfrozen.
 
 The terminal Step-4 binomial comparison now likewise follows below a threshold
 chosen after fixed `d`, positive `beta`, positive `Cstar 14`, and a target rate
 strictly below the source exponent.  The representation bridge preserves both
 terminal gap terms and the exact natural terminal-cap power.  It neither
-chooses a target rate above `theta_0 / 2` nor supplies the Step-2 hierarchy.
-The common threshold, arbitrary-time context family, and concrete uniform
-paper conclusion remain open, so T-1 is still unfrozen.
+chooses a target rate above `theta_0 / 2` nor selects the fixed Step-2 scales
+and rate.  The common threshold, arbitrary-time context family, and concrete
+uniform paper conclusion remain open, so T-1 is still unfrozen.
 
 ## Freeze protocol
 

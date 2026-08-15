@@ -1929,9 +1929,10 @@ Definition 1.6 says that epsilon is chosen sufficiently small after the large
 constants, but it prints no threshold that implies this comparison.  The Lean
 endpoint therefore exposes the comparison rather than adding a project axiom
 or treating qualitative smallness as arithmetic.  Independent scalar
-absorptions are still required for the Step-2 layer sum, the fixed Step-3
-factors, and the Step-5 `s^2` constant before the explicit final-layer budget
-can be collapsed to the paper rate.
+threshold theorems later close the Step-2 layer sum at fixed scales and the
+Step-3--5 terminal expressions separately.  This endpoint itself neither
+selects their rates nor merges their thresholds before the explicit
+final-layer budget is collapsed to the paper rate.
 
 ### Named final-layer budget and selected-time Main bridge
 
@@ -1988,10 +1989,48 @@ for the proved recursion, not an assertion that the printed-page-62 shorthand
 (which starts at layer zero and omits that factor) is verbatim identical.
 
 These two declarations fix `ctx`, `ell`, and `rho` before receiving the
-logarithmic inequalities.  They do not choose an epsilon threshold, interpret
-the qualitative hierarchy of Definition 1.6 and equation (1.33), construct a
-family in which `tau` varies with epsilon, or provide the uniform-time context
-family needed by Theorem 1.
+logarithmic inequalities.  By themselves they choose no epsilon threshold.
+
+The fixed-scale endpoint
+`Boltzmann.Estimates.exists_pos_stepTwoClosureAtRate_fixedScales` supplies that
+threshold under explicit assumptions.  Its quantifier order is
+
+`d, L, tau, rho, 2 <= d, 1 <= L, tau < 1 -> exists epsilon_0 -> forall ctx`.
+
+Here `PositiveLayerWidth` already records `0 < tau`; the later context must
+have exactly the fixed layer count and width and must satisfy its epsilon
+comparison with the chosen threshold.  The target `rho` is algebraically
+arbitrary, although only `0 < rho` is a decay rate in the final allocation.
+
+The two other public bridges in the module,
+`Boltzmann.Estimates.proposition325_A_eq_terminal_pow` and
+`Boltzmann.Estimates.proposition325_Lambda_eq_terminal_pow`, iterate the exact
+equation-(1.32) identities
+`Lambda_l = A_l^(10d)` and `A_(l-1) = Lambda_l^(10d)`.  The natural terminal
+cap is not identified verbatim with the real number `|log epsilon|`; the
+existing floor specification gives exactly
+`A_L <= |log epsilon| < A_L + 1`, and the proof preserves those comparisons.
+
+Definition 1.6(1), equation (1.30), first fixes
+`d, t_fin, beta, A, B`, then chooses a large `L`, and defines
+`tau = t_fin / L`.  The Lean endpoint instead starts after fixed `d`, `L`, and
+`tau` are available and explicitly assumes `tau < 1`.  Definition 1.6(2)
+subsequently makes epsilon small depending on `C*`; this scalar threshold is
+independent of `beta` and `C*`, a stronger dependency fact for Step 2 alone,
+not the final common paper threshold.  Equation (1.33)'s `>>` and `<<` are not
+given invented meanings: exact recurrence powers and the floor bounds prove
+the needed eventual comparison directly, with fixed `tau` rather than a width
+varying with epsilon.
+
+As above, the endpoint follows the exact page-34 equation (3.19), including
+its positive-layer carrier and factor `2`, rather than asserting verbatim
+equality with the layer-zero, factor-free shorthand on page 62.  It neither
+chooses `L`, proves `tau = t_fin / L`, derives `tau < 1`, constructs compatible
+contexts, selects a positive rate, combines the Step-2--5 thresholds, nor
+provides a zero-time or uniform-time Theorem-1 family.  The reviewed module has
+SHA-256
+`334203837fc756812b9adc4e74bf9a34d8e19c4864eb2f2ea7aa37517fa9d455`,
+432 lines, and 18439 bytes.
 
 ### Final-rate allocation at the selected final time
 
@@ -2060,9 +2099,9 @@ target power.  The statement is a derived scalar lemma, not a printed formula.
 instantiates that lemma with the five final-layer powers in their exact
 Step-1/4/2/3/5 order.  Its threshold depends only on `d` and the four supplied
 allocation rates.  It closes the final sum field once those rates have strict
-gaps above `paperThetaZero d / 2`; it does not establish the individual
-Step-2--5 estimates or the common threshold dependency required by the full
-paper theorem.
+gaps above `paperThetaZero d / 2`; it does not select fixed Step-2 scales and
+rates, merge the separately proved Step-2--5 thresholds, or establish the
+common dependency order required by the full paper theorem.
 
 ### Step-5 logarithmic-cap absorption
 
@@ -2105,9 +2144,9 @@ then fixes `d`, positive `beta`, and a target rate below
 `9 theta_0 / 10` before choosing one threshold for all compatible later
 contexts.  These are derived quantitative lemmas supporting the page-62
 negligibility sentence, not formulas printed verbatim.  The separate gap
-`theta_0 / 2 < targetRate` needed by the final allocation, the remaining
-Step-2 and Step-4 scalar gates, a common threshold, and uniform-time packaging
-remain outside this result.
+`theta_0 / 2 < targetRate` needed by the final allocation, the separately
+proved fixed-scale Step-2 and terminal Step-4 thresholds, their common
+minimum, and uniform-time packaging remain outside this result.
 
 ### Step-4 terminal binomial absorption
 
@@ -2129,6 +2168,6 @@ on page 62.
 `Boltzmann.Estimates.exists_pos_finalLayerStepFourTerminalBinomial_le_epsilonPower`
 fixes `d`, positive `beta`, positive `Cstar 14`, and the target rate before the
 threshold, then varies only compatible contexts and their epsilon.  The
-separate condition that the chosen target exceed `theta_0 / 2`, the Step-2
-gate, the common minimum threshold, and the all-time context family remain
-explicitly open.
+separate condition that the chosen target exceed `theta_0 / 2`, the selection
+of fixed Step-2 scales and rate, the common minimum threshold, and the all-time
+context family remain explicitly open.
