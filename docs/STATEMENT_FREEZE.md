@@ -533,7 +533,8 @@ this freeze:
    edges are ordered or unordered.  Definition 3.1(3) only says pairs, while
    the faithful Lean initial-link carrier is unordered `Sym2` and permits
    diagonals.  An ordered/unordered conversion and a diagonal-loop convention
-   must therefore be stated explicitly.
+   must therefore be stated explicitly.  The later simple-edge freeze gives
+   a conditional Lean refinement, but does not select the paper convention.
 
 At that safe-representation checkpoint no Proposition-5.18 forest expansion,
 cumulant estimate, tail transport, or zero-time rate was frozen.
@@ -585,7 +586,8 @@ The status of the previous seven-item audit is now exact:
 5. The empty-`H1` failure of the tail estimate in (5.82) is unchanged.
 6. The singleton conflict with the no-isolated-vertex forest carrier is
    unchanged.
-7. The ordered/unordered/diagonal link-carrier ambiguity is unchanged.
+7. The ordered/unordered/diagonal link-carrier ambiguity was unchanged at
+   that checkpoint.
 
 At that contact-boundary checkpoint no forest carrier or majorant, cumulant
 estimate, Proposition 5.18, zero-time rate, or transport through the infinite
@@ -645,6 +647,46 @@ and 3478 bytes with SHA-256
 Its 74-line, 3396-byte SHA-256
 `041d5f27a8c0328544ef7b6dfa227b1ccc9724a20f4f1d47a7e31af6e6ca80dc`
 is retained above as the historical zero-boundary checkpoint.
+
+## Conditional initial-link simple-edge carrier freeze
+
+The following six declarations are frozen:
+
+- `Boltzmann.Molecule.InitialLinkData.DistinctEdge`;
+- `Boltzmann.Molecule.InitialLinkData.distinctEdgeEquivCompleteGraphEdgeSet`;
+- `Boltzmann.Molecule.InitialLinkData.simpleGraph`;
+- `Boltzmann.Molecule.InitialLinkData.simpleGraph_edgeSet_eq_linkPairFinset_iff`;
+- `Boltzmann.Molecule.InitialLinkData.WellFormed.linkEquivLinkPairFinset`;
+- `Boltzmann.Molecule.InitialLinkData.initialLinkFactor_eq_prod_linkPairFinsetSubtype`.
+
+Their source map is Definition 3.1(3), equations (3.9) and (5.72), and the
+edge carrier printed in equation (5.77).  `DistinctEdge V` is the subtype of
+the existing unordered `Sym2 V` carrier consisting of non-diagonal pairs; it
+is equivalent to the edge subtype of the complete Lean simple graph.
+
+For raw initial-link data, `simpleGraph` is obtained by applying
+`SimpleGraph.fromEdgeSet` to the extensional `linkPairFinset`.  That operation
+deletes diagonals.  The exact equality theorem is an if-and-only-if:
+the extracted edge set equals the original pair set precisely when every raw
+link is represented by a non-diagonal pair.  No theorem here proves that
+condition.
+
+Existing `InitialLinkData.WellFormed.linkEnds_injective` identifies the raw
+link carrier exactly with the finite subtype of endpoint pairs in its image.
+The final theorem reindexes the actual selected initial-link factor over that
+subtype.  Its inverse equivalence recovers the unique raw link identity for
+each pair, so every link-indexed boundary choice remains attached to the
+correct factor.
+
+This is only a conditional Lean implementation refinement of obstacle 7.
+It does not decide whether the paper's `(p,p')` is ordered or unordered,
+identify the extracted graph with the Penrose `E` in (5.77), or prove
+diagonal-freeness, a forest, acyclicity, absence of isolated vertices, or the
+singleton case.  Obstacles 1--6 and the paper-level content of obstacle 7
+remain unchanged.  Proposition 5.18 and the zero-time rate are not proved.
+
+The source is frozen at 141 lines and 6104 bytes with SHA-256
+`ae05075cef20b42ae970401805fcb6e63d9ad5c4df9c1d174909df03c5375a75`.
 
 ## Freeze protocol
 

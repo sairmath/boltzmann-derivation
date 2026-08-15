@@ -11518,9 +11518,9 @@ printed pointwise identity around (5.76) true at contact: the source relation
 remains multivalued there, and a pointwise forest or inclusion--exclusion
 expansion must still state a representative or boundary convention.
 
-The position interpretation used by this theorem does not resolve the
-paper's `x` versus `z` notation, so obstacle 2 remains.  Obstacles 3--7 also
-remain unchanged: external-coordinate dependence in (5.79), the exponent
+At that contact-boundary checkpoint, the position interpretation did not
+resolve the paper's `x` versus `z` notation, so obstacle 2 remained.
+Obstacles 3--7 also remained unchanged there: external-coordinate dependence in (5.79), the exponent
 and hidden-smallness problem after (5.81), the empty-`H1` tail failure, the
 singleton/no-isolated-forest conflict, and the link-carrier ambiguity.  At
 that contact-boundary checkpoint no forest or cumulant estimate,
@@ -11562,8 +11562,9 @@ and equation (1.18).  No simplification of the initial series, finite-value or
 summability assertion, upper bound, decay rate, `B0` estimate, cumulant or
 forest result, Proposition 5.18, or `ZeroTimeCorrelationBound` is obtained.
 The result concerns only the displayed generated evolution, not arbitrary
-external evolutions.  The contact relation remains pointwise multivalued and
-the other recorded Proposition-5.18 obstacles are unchanged.  T-1 remains
+external evolutions.  At that checkpoint the contact relation remained
+pointwise multivalued and the other recorded Proposition-5.18 obstacles were
+unchanged.  T-1 remains
 unfrozen.
 
 The reviewed source
@@ -11576,3 +11577,36 @@ current SHA-256 is
 `69c291ee468d3aac9c80e86dc622faab8bf9700a981e0b5c9b9e773ebb38dd45`,
 with 76 lines and 3478 bytes.  Its preceding `041d5f27...` hash remains the
 historical zero-boundary checkpoint above.
+
+## Initial links now have a conditional simple-edge carrier
+
+`DistinctEdge` is the subtype of unordered `Sym2` pairs excluding diagonals,
+and `distinctEdgeEquivCompleteGraphEdgeSet` identifies it with the edge
+subtype of the complete simple graph.  For an `InitialLinkData`, `simpleGraph`
+applies `SimpleGraph.fromEdgeSet` to the extensional `linkPairFinset`; this
+operation deletes diagonal pairs.  The exact theorem
+`simpleGraph_edgeSet_eq_linkPairFinset_iff` says that the extraction is
+lossless precisely when every presented link pair is non-diagonal.  It does
+not prove that condition.
+
+Existing `InitialLinkData.WellFormed` injectivity gives
+`WellFormed.linkEquivLinkPairFinset`, an equivalence between raw link
+identities and the finite subtype of pairs they actually present.
+`initialLinkFactor_eq_prod_linkPairFinsetSubtype` uses that equivalence to
+reindex the selected equation-(3.9)/(5.72) factor over the pair-image subtype.
+The boundary convention remains attached to the unique link identity
+recovered by the inverse equivalence; it is not collapsed to an endpoint-only
+choice.
+
+The source map is Definition 3.1(3), equation (3.9), equation (5.72), and the
+edge carrier printed in equation (5.77).  This is a conditional Lean
+refinement of obstacle 7 only.  It does not decide whether the paper's
+`(p,p')` is ordered or unordered, identify this graph with the Penrose `E`,
+or prove diagonal-freeness, a forest or acyclicity property, no isolated
+vertices, or the singleton case.  The other six recorded obstacles are
+unchanged, and Proposition 5.18 and `ZeroTimeCorrelationBound` remain open.
+
+The reviewed source
+`Boltzmann/Molecule/InitialLinkSimpleEdgeCarrier.lean` has SHA-256
+`ae05075cef20b42ae970401805fcb6e63d9ad5c4df9c1d174909df03c5375a75`,
+141 lines, and 6104 bytes.

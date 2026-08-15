@@ -2615,8 +2615,8 @@ This closes only the almost-everywhere part of the first recorded obstacle.
 The pointwise identity used around (5.76) is still false at equality, and any
 pointwise forest or inclusion--exclusion expansion must select or carry an
 explicit representative.  The position-based bridge also does not decide
-whether the paper's `z` in (5.73) means the position `x`, so obstacle 2 and
-obstacles 3--7 remain unchanged.
+whether the paper's `z` in (5.73) means the position `x`; at that checkpoint,
+obstacle 2 and obstacles 3--7 remained unchanged.
 
 The contact-boundary checkpoint itself obtained no Proposition-5.18 forest
 expansion, cumulant bound, zero-time rate, or infinite-series transport.  The null-set result happens to hold
@@ -2657,3 +2657,22 @@ proofs, and imports are unchanged.  Its current 76-line, 3478-byte SHA-256 is
 `69c291ee468d3aac9c80e86dc622faab8bf9700a981e0b5c9b9e773ebb38dd45`;
 the earlier `041d5f27...` hash remains the historical checkpoint recorded
 above.
+
+### Conditional simple-edge carrier for initial links
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1(3) and the pair carrier in equation (5.77) | `Boltzmann.Molecule.InitialLinkData.DistinctEdge`, `Boltzmann.Molecule.InitialLinkData.distinctEdgeEquivCompleteGraphEdgeSet` | Defines the non-diagonal subtype of the existing unordered `Sym2` carrier and identifies it with the edge subtype of the complete Lean simple graph.  This is an implementation equivalence, not an interpretation of the paper's pair notation. |
+| Definition 3.1(3) and equation (5.77) | `Boltzmann.Molecule.InitialLinkData.simpleGraph`, `Boltzmann.Molecule.InitialLinkData.simpleGraph_edgeSet_eq_linkPairFinset_iff` | `fromEdgeSet` deletes diagonal pairs; the extracted graph has exactly the original `linkPairFinset` if and only if every presented link pair is non-diagonal.  The condition is exposed, not proved. |
+| Definition 3.1(3) | `Boltzmann.Molecule.InitialLinkData.WellFormed.linkEquivLinkPairFinset` | Existing well-formed injectivity gives an exact equivalence from raw link identities to their finite unordered pair-image subtype, without a diagonal-freeness conclusion. |
+| Equations (3.9) and (5.72) | `Boltzmann.Molecule.InitialLinkData.initialLinkFactor_eq_prod_linkPairFinsetSubtype` | Reindexes the actual selected initial-link factor over the exact pair-image subtype while recovering the unique link identity, and hence its link-indexed boundary choice, through the inverse equivalence. |
+
+This is the conditional Lean refinement now available for recorded obstacle
+7.  It does not determine whether `(p,p')` in the paper is ordered or
+unordered, identify the extracted graph with the Penrose carrier `E` of
+(5.77), or prove the required pairs non-diagonal.  It also proves no forest,
+acyclicity, no-isolated-vertex, or singleton statement.  The other six source
+obstacles, Proposition 5.18, and the zero-time estimate remain open.
+
+The source is frozen at 141 lines and 6104 bytes with SHA-256
+`ae05075cef20b42ae970401805fcb6e63d9ad5c4df9c1d174909df03c5375a75`.
