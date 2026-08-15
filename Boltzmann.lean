@@ -21,6 +21,7 @@ import Boltzmann.Estimates.ExcludedOverlap
 import Boltzmann.Estimates.Main
 import Boltzmann.Estimates.MaxwellianDensity
 import Boltzmann.Estimates.PairFactorization
+import Boltzmann.Estimates.TensorDifference
 import Boltzmann.Estimates.TwoParticle
 import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 import Boltzmann.HardSphere.CMoleculeExactClusterRecollision

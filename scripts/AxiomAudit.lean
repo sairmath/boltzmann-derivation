@@ -4702,3 +4702,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.le_gaussian_of_maxwellian
 #print axioms Boltzmann.Estimates.spatialDensityBound_of_maxwellian
 #print axioms Boltzmann.Estimates.lintegral_productDensity_compl_nonoverlapSet_le_of_maxwellian
+#print axioms Boltzmann.Estimates.lintegral_ofReal_abs_prod
+#print axioms Boltzmann.Estimates.abs_mul_sub_mul_le
+#print axioms Boltzmann.Estimates.lintegral_prod_sub_step
+#print axioms Boltzmann.Estimates.lintegral_prod_sub_le

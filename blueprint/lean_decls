@@ -6650,3 +6650,7 @@ Boltzmann.Estimates.gaussianMass_ne_top
 Boltzmann.Estimates.le_gaussian_of_maxwellian
 Boltzmann.Estimates.spatialDensityBound_of_maxwellian
 Boltzmann.Estimates.lintegral_productDensity_compl_nonoverlapSet_le_of_maxwellian
+Boltzmann.Estimates.lintegral_ofReal_abs_prod
+Boltzmann.Estimates.abs_mul_sub_mul_le
+Boltzmann.Estimates.lintegral_prod_sub_step
+Boltzmann.Estimates.lintegral_prod_sub_le
