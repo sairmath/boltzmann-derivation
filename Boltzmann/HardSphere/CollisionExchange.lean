@@ -214,6 +214,86 @@ theorem lintegral_collisionGain_eq_collisionLoss {f : NonnegativePhaseDensity d}
       ((lintegral_negGain_swap hf x).trans (lintegral_negGain_eq_loss_swapped x))).trans
     (lintegral_collisionLoss_swap hf x).symm
 
+set_option maxHeartbeats 1000000 in
+/-- Joint measurability of the gain integrand in the velocity pair and the
+normal together. -/
+theorem measurable_collisionGainIntegrand_prod {f : NonnegativePhaseDensity d} (hf : Measurable f)
+    (x : Boltzmann.Position d) :
+    Measurable (fun p : (Boltzmann.Velocity d × Boltzmann.Velocity d) ×
+        CollisionNormal d ↦
+      collisionGainIntegrand f x p.1.1 p.1.2 p.2) := by
+  have hk : Measurable (fun p : (Boltzmann.Velocity d × Boltzmann.Velocity d) ×
+      CollisionNormal d ↦ collisionKernelENNReal p.1.1 p.1.2 p.2) := by
+    unfold collisionKernelENNReal collisionKernel collisionCoefficient
+    fun_prop
+  have hfirst : Measurable (fun p :
+      (Boltzmann.Velocity d × Boltzmann.Velocity d) × CollisionNormal d ↦
+      (x, postVelocity p.1.1 p.1.2 (p.2 : Boltzmann.Velocity d))) := by
+    unfold postVelocity collisionCoefficient
+    fun_prop
+  have hsecond : Measurable (fun p :
+      (Boltzmann.Velocity d × Boltzmann.Velocity d) × CollisionNormal d ↦
+      (x, postPartnerVelocity p.1.1 p.1.2 (p.2 : Boltzmann.Velocity d))) := by
+    unfold postPartnerVelocity collisionCoefficient
+    fun_prop
+  exact (hk.mul (hf.comp hfirst)).mul (hf.comp hsecond)
+
+set_option maxHeartbeats 1000000 in
+/-- The gain term is measurable in the velocity, by integrating the joint
+measurability over the partner velocity and the normal. -/
+theorem measurable_collisionGain_marginal {f : NonnegativePhaseDensity d} (hf : Measurable f)
+    (x : Boltzmann.Position d) :
+    Measurable (fun v : Boltzmann.Velocity d ↦ collisionGain f x v) := by
+  simp only [collisionGain]
+  exact Measurable.lintegral_prod_right'
+    (Measurable.lintegral_prod_right' (measurable_collisionGainIntegrand_prod hf x))
+
+set_option maxHeartbeats 1000000 in
+/-- The loss term is measurable in the velocity, for the same reason. -/
+theorem measurable_collisionLoss_marginal {f : NonnegativePhaseDensity d} (hf : Measurable f)
+    (x : Boltzmann.Position d) :
+    Measurable (fun v : Boltzmann.Velocity d ↦ collisionLoss f x v) := by
+  simp only [collisionLoss]
+  exact Measurable.lintegral_prod_right'
+    (Measurable.lintegral_prod_right' (measurable_collisionLossIntegrand_prod hf x))
+
+set_option maxHeartbeats 1000000 in
+/-- **The collision operator integrates to zero in the velocity.**
+
+This is the collision half of mass conservation.  It follows from the gain/loss
+exchange once the real-valued difference can be split, which is what the two
+integrability hypotheses provide.
+
+Every analytic obligation is visible.  The finiteness certificates are a
+hypothesis because the operator cannot be formed without them, and because
+without finiteness the passage to real values would turn an infinite total into
+zero and make the conclusion vacuous rather than true.  The two integrability
+hypotheses are what let the integral of a difference be the difference of
+integrals.  Measurability of the two terms is *not* a hypothesis: it is derived
+from measurability of the density. -/
+theorem integral_collisionOperator_eq_zero {f : NonnegativePhaseDensity d} (hf : Measurable f)
+    (x : Boltzmann.Position d)
+    (hfin : ∀ v : Boltzmann.Velocity d, CollisionIntegralsFinite f x v)
+    (hgainInt : Integrable (fun v : Boltzmann.Velocity d ↦
+      (collisionGain f x v).toReal) volume)
+    (hlossInt : Integrable (fun v : Boltzmann.Velocity d ↦
+      (collisionLoss f x v).toReal) volume) :
+    (∫ v : Boltzmann.Velocity d, collisionOperator f x v (hfin v) ∂volume)
+      = 0 := by
+  have hGlt : ∀ᵐ v : Boltzmann.Velocity d ∂volume,
+      collisionGain f x v < ⊤ :=
+    Filter.Eventually.of_forall fun v ↦ lt_top_iff_ne_top.2 (hfin v).gain_ne_top
+  have hLlt : ∀ᵐ v : Boltzmann.Velocity d ∂volume,
+      collisionLoss f x v < ⊤ :=
+    Filter.Eventually.of_forall fun v ↦ lt_top_iff_ne_top.2 (hfin v).loss_ne_top
+  have expand : (fun v : Boltzmann.Velocity d ↦
+      collisionOperator f x v (hfin v)) =
+      fun v : Boltzmann.Velocity d ↦
+        (collisionGain f x v).toReal - (collisionLoss f x v).toReal := rfl
+  rw [expand, integral_sub hgainInt hlossInt, integral_toReal (measurable_collisionGain_marginal hf x).aemeasurable hGlt,
+    integral_toReal (measurable_collisionLoss_marginal hf x).aemeasurable hLlt, lintegral_collisionGain_eq_collisionLoss hf x,
+    sub_self]
+
 end
 
 end Boltzmann.HardSphere

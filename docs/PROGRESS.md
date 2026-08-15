@@ -9679,3 +9679,40 @@ needs its finiteness certificate, so stating that its integral vanishes will hav
 to carry that certificate explicitly.  No mass-conservation statement exists yet.
 
 Proposition 5.12 remains open.
+
+## The collision operator integrates to zero
+
+The collision half of mass conservation.  Integrated over the velocity, the
+collision operator vanishes: `integral_collisionOperator_eq_zero`.
+
+It follows from the gain/loss exchange as soon as the real-valued difference can
+be split into two integrals, and the proof is four rewrites.  What took the
+thinking was deciding which hypotheses have to be visible, so that is what this
+entry records.
+
+The finiteness certificates stay as a hypothesis for two reasons, and the second
+matters more than the first.  The operator cannot be formed without them, since
+it is a difference of two extended-nonnegative integrals.  But also, without
+finiteness the passage to real values sends an infinite total to zero, and the
+theorem would then be true of situations where the mass is not conserved at all
+-- vacuously satisfied rather than genuinely satisfied.  Hiding that hypothesis
+would have made the statement look stronger than it is.
+
+The two integrability hypotheses are what let the integral of a difference be
+the difference of integrals.  They are stated on the real-valued terms, which is
+where the Bochner integral needs them, rather than on anything upstream.
+
+Measurability of the two terms is *not* a hypothesis, and that is worth saying
+because it easily could have been.  Both follow from measurability of the
+density: joint measurability of each integrand in the velocity pair and the
+normal, integrated down twice.  The gain side needed its joint measurability
+written, since only the loss and negative-part versions existed; it is the same
+direct proof as those.  Four hypotheses would have been easier to write and
+would have quietly asked the caller for something derivable.
+
+This completes the collision half.  The transport half was proved earlier, so
+both halves of mass conservation now exist as separate statements; what does not
+exist is a statement that mass at time `t` equals mass at time `0`, which would
+have to combine them along a solution and is not attempted here.
+
+Proposition 5.12 remains open.
