@@ -4533,6 +4533,15 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Kinetic.BolNormBounded
 #print axioms Boltzmann.Kinetic.bolNorm_ne_top_of_bounded
 #print axioms Boltzmann.Kinetic.BolNormBounded.mono
+#print axioms Boltzmann.Kinetic.maxwellianWeight_mono_beta
+#print axioms Boltzmann.Kinetic.bolIntegrand_mono_beta
+#print axioms Boltzmann.Kinetic.bolLocalSup_mono_beta
+#print axioms Boltzmann.Kinetic.bolNorm_mono_beta
+#print axioms Boltzmann.Kinetic.BolNormBounded.mono_beta
+#print axioms Boltzmann.Kinetic.StandingBolBound
+#print axioms Boltzmann.Kinetic.StandingBolBound.density
+#print axioms Boltzmann.Kinetic.StandingBolBound.density_mono_beta
+#print axioms Boltzmann.Kinetic.StandingBolBound.bolNorm_ne_top
 #print axioms Boltzmann.Kinetic.TimeDependentDensity
 #print axioms Boltzmann.Kinetic.transportDensity
 #print axioms Boltzmann.Kinetic.transportDensity_zero
@@ -4595,3 +4604,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.integral_mildDuhamel_swap
 #print axioms Boltzmann.HardSphere.integral_mildDuhamelIntegrand_eq_zero
 #print axioms Boltzmann.HardSphere.mildBoltzmannSolution_mass_conservation
+#print axioms Boltzmann.HardSphere.paperBoltzmannSolution_mass_conservation

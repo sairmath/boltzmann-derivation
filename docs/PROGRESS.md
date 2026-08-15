@@ -9811,3 +9811,56 @@ correlation functions, which is where Proposition 5.12 lives.  It is mass
 conservation for the Boltzmann equation in its mild form.
 
 Proposition 5.12 remains open.
+
+## Mass conservation for the paper-facing solution
+
+The mass-conservation theorem now also applies to the predicate of Definition
+1.4, through the single implication between the two solution notions that this
+development proves: a paper solution, together with interval integrability of
+the Duhamel integrand, is a mild one.  The new statement is that implication
+composed with the previous theorem, so it carries the interval integrability
+hypothesis as well as the seven analytic ones.
+
+The direction matters and is stated in the file.  A mild solution is not shown
+to be a paper solution, and this adds nothing toward that; it uses the
+implication that exists.  So this is not a statement that the two notions of
+solution agree, and it does not make the paper predicate a defined notion of
+mild solution.
+
+The finiteness certificate is the paper solution's own.  The conversion carries
+it over unchanged, so the hypotheses can be stated against it and no
+reformulation is needed at the seam.
+
+## The standing bound (1.29), and monotonicity of the `Bol` norm in its weight
+
+Section 1.5 replaces the hypotheses of Theorem 1 by a single bound on
+`‖f(t)‖_{Bol beta} + ‖grad_x f(t)‖_{Bol beta}`, valid on the whole interval, and
+uses that bound rather than (1.16) and (1.17) for the remainder of the paper.
+It is now available as a named hypothesis, `StandingBolBound`, with a ledger row
+recording why it is a hypothesis: the source derives it from Proposition A.1, an
+appendix estimate on propagation of the `Bol` norm, which is not formalized
+here.
+
+The bound is not assumed as an axiom and nothing derives it.  Downstream
+statements that need it will take it as an argument, which is the same treatment
+the other external inputs receive.
+
+What is proved is the structural fact the source's bookkeeping rests on: the
+`Bol` norm is monotone in its weight parameter.  The initial datum is bounded in
+`Bol_{2 beta}` by (1.17), the standing bound is stated in `Bol_{beta}`, and
+Proposition A.1 runs with a weight decreasing from `beta(0) ≥ beta`; each of
+those steps loses weight, and monotonicity is what makes the loss harmless.  It
+runs one way only, from the larger weight to the smaller, and the file says so.
+
+The proof is by monotonicity at each stage of the definition — the Maxwellian
+weight, the weighted integrand, the local supremum, the lattice sum — which is
+how the existing monotonicity in the function is proved.  Four short lemmas,
+none of them delicate.
+
+The density half of the standing bound descends in the weight as a consequence.
+The full bound does not, and the file does not claim it does: the gradient
+summand is an opaque parameter, so nothing is known about its behaviour under a
+change of weight.  That summand is a parameter for the same reason it is one in
+the concrete Theorem-1 model — an extended-nonnegative density has no spatial
+gradient in this library — and dropping it would weaken the hypothesis and so
+strengthen every conditional statement using it past the source's claim.
