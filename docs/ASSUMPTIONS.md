@@ -3469,11 +3469,51 @@ The structures do not construct a family, analytic input, all-dimensional
 remainder estimate, Maxwellian estimate, sign proof `0 <= maxwellianA`, `B0`,
 gradient premise, or solution premise.  They do not describe arbitrary
 external evolutions; only the supplied generated original evolution is used.
-No choice or allowed-dependency proof for `L` or `Cstar 14` is supplied.  The
-NNReal index is `(0,T]`, not the full real interval `[0,T]`, so zero time and
-the complete Theorem-1 conclusion remain outside the theorem.  T-1 and every
-PLAN theorem statement remain unfrozen.
+No choice or allowed-dependency proof for `L` or `Cstar 14` is supplied.  At
+that positive-time checkpoint, the NNReal index was `(0,T]`, not the full
+real interval `[0,T]`, so zero time and the complete Theorem-1 conclusion
+remained outside that theorem.  T-1 and every PLAN theorem statement remain
+unfrozen.
 
 The reviewed source has SHA-256
 `d04f638d7cffc22710160d10271d0eea8050908f8aaa75f3128949e962363a95`
 and is 228 lines and 10831 bytes.
+
+## The real closed-time endpoint remains conditional on a zero boundary
+
+`ZeroTimeCorrelationBound` is an explicit proposition, not an accepted
+estimate.  It asks for the equation-(1.18) `L1` bound at time zero for every
+paper-admissible positive particle number and for the one generated original
+grand-canonical evolution.  The accompanying bridge consumes a
+`PaperBoltzmannSolution` and uses only its printed initial identity
+`f(0) = f0` to turn that boundary into the concrete real-valued Main error at
+zero.
+
+No theorem derives the boundary from Definition 1.3, equations
+(1.7)--(1.8), normalization, or the `B0` initial assumption.  The missing
+route includes the Proposition-5.18 initial cumulant estimates, especially
+equations (5.70)--(5.82), and transport of the available sectorwise
+almost-everywhere zero-time identity through the tail integral and infinite
+correlation series.  Neither step is assumed silently, and no trust-ledger
+row is added.
+
+The closed-time theorem reuses the positive-time scalar threshold.  Its exact
+dependency order is `epsilon0`, the common gradient predicate, `f0`, full
+solution, original flow and paper-solution premise, then epsilon, the
+zero-time boundary, the positive-time family, analytic inputs, `s`, and real
+`t in [0,T]`.  The zero boundary therefore does not depend on the later
+positive-time family.  Both time branches use the same epsilon, `f0`, full
+solution, and generated original evolution.
+
+This is conditional packaging for `0 < T`; it does not handle the degenerate
+case `T = 0`.  It constructs no zero boundary, paper solution, family,
+context, analytic input, remainder estimate, Maxwellian estimate, parameter
+choice, or allowed dependency for `L` and `Cstar 14`.  It does not bridge the
+arbitrary external input of `MainStatementModel`.  Consequently T-1 and all
+PLAN theorem statements remain unfrozen.
+
+The zero-time source has SHA-256
+`041d5f27a8c0328544ef7b6dfa227b1ccc9724a20f4f1d47a7e31af6e6ca80dc`
+and is 74 lines and 3396 bytes.  The closed-time source has SHA-256
+`b689455db99747b23ed4f4b9127a9df003f882c73d7ff8f48e30cf9bccf1cf5b`
+and is 88 lines and 4169 bytes.

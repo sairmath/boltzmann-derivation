@@ -2531,13 +2531,45 @@ the paper's choice of `L`.  For each `t <= T`, monotonicity of division by the
 same positive integer gives `t/L <= T/L`.  The exact final-time bridge then
 uses the family equality `tau = t/L` to identify the selected time with `t`.
 
-This declaration does not close Theorem 1's real interval `[0,T]`: its index
-is the NNReal interval `(0,T]`, so `t=0` is absent.  It constructs no family,
-analytic premise, `MainEstimates`, all-dimensional remainder bound,
-Maxwellian estimate, proof of `0 <= maxwellianA`, `B0`, gradient premise, or
-solution premise.  It concludes only for the same generated original
-evolution packaged by the family, not arbitrary external evolutions, and it
-neither chooses `L` or `Cstar 14` nor proves their allowed dependencies.
+At that positive-time checkpoint this declaration did not close Theorem 1's
+real interval `[0,T]`: its index was the NNReal interval `(0,T]`, so `t=0`
+was absent.  It constructed no family, analytic premise, `MainEstimates`,
+all-dimensional remainder bound, Maxwellian estimate, proof of
+`0 <= maxwellianA`, `B0`, gradient premise, or solution premise.  It concluded
+only for the same generated original evolution packaged by the family, not
+arbitrary external evolutions, and neither chose `L` or `Cstar 14` nor proved
+their allowed dependencies.
 
 The source is frozen at 228 lines and 10831 bytes with SHA-256
 `d04f638d7cffc22710160d10271d0eea8050908f8aaa75f3128949e962363a95`.
+
+### Explicit zero-time boundary and conditional real closed interval
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.3, equations (1.7)--(1.8), equations (1.11) and (1.18), and Proposition 5.18, especially equations (5.70)--(5.82) | `Boltzmann.Main.ZeroTimeCorrelationBound` | States the missing zero-time `L1` estimate uniformly over `1 <= s <= |log epsilon|` for the generated original grand-canonical evolution.  It is an explicit premise, not a proof from normalization, `B0`, or the initial cumulant analysis. |
+| Definition 1.4's initial condition and `PaperBoltzmannSolution.initial_eq`, together with equation (1.18) | `Boltzmann.Main.concreteMainStatementModel_correlationError_zero_le_paperTheta_of_boundary` | Rewrites the supplied solution at zero to `f0` and converts the explicit ENNReal boundary to the exact real-valued concrete Main error.  It applies only to the displayed generated evolution. |
+| Theorem 1, printed page 6, equations (1.16)--(1.18), and the real interval `[0,T]` | `Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary` | Reuses the positive-time threshold, applies the zero bridge at `t=0`, and sends every `0<t<=T` through the positive-time family.  The conclusion has the same epsilon, `f0`, full solution, and generated original flow on the real closed interval. |
+
+The closed-time declaration fixes `d`, `L`, positive `T`, beta,
+`maxwellianA`, `Cstar 14`, and their scalar premises before `epsilon0`.
+After the threshold come the common gradient predicate, `f0`, full solution,
+original flow, and `PaperBoltzmannSolution`; then come epsilon and its
+smallness proof, the zero-time boundary, positive-time family, analytic
+inputs, admissible `s`, and real `t in [0,T]`.  In particular, the zero-time
+boundary is independent of the later positive-time package.
+
+The boundary itself is not proved.  The open initial analysis includes the
+`B0`-dependent cumulant estimate represented by Proposition 5.18 and
+equations (5.70)--(5.82), plus transport of a sectorwise almost-everywhere
+identity through the tail integral and infinite correlation sum.  The two
+new modules construct no paper solution, family, analytic premise, remainder
+or Maxwellian estimate, scale or constant, or allowed dependency.  They
+require `0 < T`, do not handle `T = 0`, and concern one generated evolution
+rather than the arbitrary `ExternalInput` of `MainStatementModel`.
+Therefore this conditional closure does not freeze T-1.
+
+The zero-time source is frozen at 74 lines and 3396 bytes with SHA-256
+`041d5f27a8c0328544ef7b6dfa227b1ccc9724a20f4f1d47a7e31af6e6ca80dc`.
+The closed-time source is frozen at 88 lines and 4169 bytes with SHA-256
+`b689455db99747b23ed4f4b9127a9df003f882c73d7ff8f48e30cf9bccf1cf5b`.
