@@ -25,12 +25,14 @@ uses the product structure.
 The analytic half is the two-particle estimate itself, and it is a hypothesis.
 That is where `eps^d` comes from -- it is the volume of the ball of radius `eps`
 that the close pair is confined to -- and where the constant `C` comes from, via
-the bound on the spatial density that the standing bound (1.29) supplies.
-Proving it needs a factorization of the `s`-fold product integral over the two
-distinguished coordinates and the remaining `s-2`, which the library does not
-have.  It is an internal proof obligation of the source, not an imported
-result, so it does not enter the external-input signature; it is simply not
-discharged yet.
+the bound on the spatial density that the standing bound (1.29) supplies.  It is
+an internal proof obligation of the source, not an imported result, so it does
+not enter the external-input signature; it is simply not discharged yet.
+
+The hypothesis below is stated about `s` particles because that is the shape the
+union bound consumes.  `Boltzmann/Estimates/PairFactorization.lean` proves that
+it follows from a genuinely two-particle bound, so a caller never has to supply
+the `s`-particle form directly.
 
 The source's constant is written `C` under the Definition 1.6(2) convention,
 that is, an unspecified constant depending only on `(d, t_fin, beta, A, B)`.  It

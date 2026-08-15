@@ -9973,3 +9973,40 @@ introduced separately.  A one-line theorem now records that the first is half
 the second, which is what the source means by `theta = theta_0/2`.  It holds by
 definitional unfolding; the point of stating it is that no second convention has
 crept in between the two files.
+
+## The close-pair hypothesis is now a two-particle one
+
+Last increment left the excluded-overlap estimate resting on a hypothesis about
+`s` particles: a uniform bound on the integral of `f^{otimes[s]}` over the set
+where two fixed particles are close.  The obstacle to reducing it was named
+there, and it is now removed.  The `s`-fold product integral does factor, and
+the factorization is proved.
+
+The mechanism is the product-measure equivalence that splits the coordinates
+along the predicate "is one of the two distinguished labels".  The product of
+`f` over all labels splits the same way, the constraint depends only on the
+first block, and the two blocks integrate independently.  The free block
+contributes the mass of `f` once per coordinate, and there are `s-2` of them.
+
+Two supporting facts were needed.  The product-integral identity existed only
+for the initial segments `Fin N`, while the free block is indexed by a subtype
+of labels, so it was transported to an arbitrary finite index along the
+cardinality equivalence.  And the free labels had to be counted: exactly two are
+distinguished when the two are distinct, so `s-2` remain.
+
+The consequence is the point of the exercise.  Given that `f` has unit mass --
+the source's own situation, since it is a Boltzmann solution and mass is
+conserved -- a bound on the constrained *two-particle* integral gives the
+`s`-particle hypothesis with the same constant.  The trust boundary moved from a
+statement about `s` particles to one about two, which is what the source's proof
+actually establishes.
+
+Nothing about the geometry of the constraint is used, so the factorization is
+stated for an arbitrary constraint on the two distinguished coordinates and
+specialized to the close-pair set afterwards.
+
+What is left is genuinely analytic and still open: bounding
+`int int_{|x_1 - x_2| < eps} f(z_1) f(z_2)` by `C eps^d`.  That needs the volume
+of an `eps`-ball together with a bound on the spatial density, which the
+standing bound (1.29) supplies.  It remains an internal proof obligation with no
+external-input row.
