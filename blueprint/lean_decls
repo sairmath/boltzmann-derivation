@@ -6654,3 +6654,12 @@ Boltzmann.Estimates.lintegral_ofReal_abs_prod
 Boltzmann.Estimates.abs_mul_sub_mul_le
 Boltzmann.Estimates.lintegral_prod_sub_step
 Boltzmann.Estimates.lintegral_prod_sub_le
+Boltzmann.Estimates.le_sum_prod_of_layer_recursion
+Boltzmann.Estimates.layerErrorNorm
+Boltzmann.Estimates.layerErrorOneNorm
+Boltzmann.Estimates.layerErrorNorm_le_add
+Boltzmann.Estimates.layerFactor
+Boltzmann.Estimates.layerFactor_eq
+Boltzmann.Estimates.layerTime_zero
+Boltzmann.Estimates.layerErrorNorm_recursion
+Boltzmann.Estimates.layerErrorNorm_le_sum
