@@ -3862,7 +3862,12 @@ The conclusion of the second theorem is only the corresponding filtered
 binomial sum with coefficient `n.choose m`.  It introduces no assumption
 about equation (5.79), an integral, measurability, local mass, the activity,
 the partition normalization, or the factorial tail.  At that checkpoint this
-module did not supply the fixed-cardinality, binomially weighted use of the
+module also had no integrated candidate consumer.  The later
+IntegratedCardinality theorem now moves only the finite candidate slices
+through the `lintegral` and takes a fresh integrated fixed-`K` majorant as an
+explicit caller premise; it does not construct that premise, local mass, or a
+full equation-(5.79) integrand.  At the regrouping checkpoint the module did
+not supply the fixed-cardinality, binomially weighted use of the
 already frozen sector normalization.  The later fixed-cardinality module
 below proves that scalar consequence only for its own explicit sector series
 and does not connect it to these cardinality slices.  At that checkpoint the
@@ -4125,3 +4130,38 @@ and common-threshold assembly remain open.
 The source has SHA-256
 `8f0ab365299d591841caff3f0d9c8a4058fcb304be9bcfd61cb1091a93a2f644`
 and is 78 lines and 3526 bytes.
+
+## Integrated candidate cardinality adds only an explicit fixed-`K` premise
+
+The two definitions in
+`Proposition518Equation580IntegratedCardinality` package no assumption.  One
+is the literal fixed-`K` close-factor product times a supplied tensor density,
+integrated over the full tail nonoverlap domain; the other integrates the
+complete equation-(5.80) candidate sum on the same domain.  They are candidate
+objects and do not assert equality with equation (5.79).
+
+`equation580PaperCandidateIntegral_eq_cardinalitySlices` consumes only
+measurability of the supplied density to perform an exact finite
+sum--`lintegral` interchange.  Its output preserves the same real cutoff and
+fixed-`K` cardinality slices.  No convergence or infinite interchange premise
+is added.  The endpoint retains `n = 0` and, when permitted by the unchanged
+cutoff, the `m = 0`, `K = empty` slice with its empty product and restricted
+integral; no boundary term is silently removed or absorbed.
+
+`equation580PaperCandidateIntegral_le_cardinalityMajorant` adds a caller-
+supplied integrated bound for every admissible fixed-`K` integral.  The
+majorant `B m` is not postulated globally, constructed from local mass, or
+identified with the earlier pointwise product majorant; its role is visible in
+the theorem quantifiers.  The conclusion only counts fixed subsets by
+`n.choose m`.
+
+No result in this module supplies the missing external factors from (5.79), a
+selected/complement coordinate factorization, residual `D_(n-m)` sector,
+corrected local factor or equation (5.81), `f_A(0) = f0`, activity or `Z`
+assembly, factorial tail, forest, cumulant, Proposition-5.18, or zero-time
+bound.  The private measurability helper is sealed and adds no trust-ledger
+entry.
+
+The source has SHA-256
+`a5b11cce793da61e873848a7e76f6c3cd55ba76aef289a55f443242c158a96aa`
+and is 175 lines and 8190 bytes.
