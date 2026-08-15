@@ -15,16 +15,18 @@ spatial density bound is therefore `A` times that, and the constant is explicit.
 
 Two things are worth stating exactly.
 
-The hypothesis used here is the *pointwise* Maxwellian bound, not the
-`L^infinity` one that equation (1.16) prints.  The pointwise form is strictly
-stronger, so a conditional statement built on it is weaker than one built on
-(1.16).  Assuming more is the safe direction for a lemma whose conclusion is
-used as a hypothesis downstream, but it is a real difference and it is not
-hidden: `maxwellianSupBound` and `maxwellianEssSupBound` are separate
-definitions in the concrete model, with only the implication from the first to
-the second proved.  Deriving a genuine spatial density bound from the essential
-supremum would give an almost-everywhere conclusion, which the excluded-overlap
-argument would then have to carry; that is not done here.
+Both forms of the Maxwellian bound are treated.  The *pointwise* one gives a
+bound at every position; the `L^infinity` one that equation (1.16) actually
+prints gives it almost everywhere, and both are proved below.
+
+The difference is real and neither version hides it.  The pointwise hypothesis
+is strictly stronger than (1.16), so the conclusion at every position costs more
+than the source assumes; the essential-supremum version assumes exactly (1.16)
+and pays for it with an almost-everywhere conclusion.  Which one a caller wants
+depends on what the downstream argument can carry.  The excluded-overlap chain
+currently consumes the everywhere version, so switching it to the source's
+hypothesis would mean carrying almost-everywhere statements through it; that
+work is not done.
 
 The Gaussian mass is separated from the bound that uses it, so that the value
 computation and the estimate can be read independently.
@@ -75,13 +77,13 @@ theorem gaussianMass_ne_top {b : ℝ} (hb : 0 < b) (d : ℕ) :
   rw [gaussianMass_eq hb]
   exact ENNReal.ofReal_ne_top
 
-/-- The pointwise Maxwellian bound turns into a pointwise Gaussian bound on `f`
-itself. -/
+/-- The Maxwellian bound at one point turns into a Gaussian bound on `f` there.
+
+Stated at a single point rather than for all of them, because the essential
+supremum only supplies it almost everywhere. -/
 theorem le_gaussian_of_maxwellian {f : Boltzmann.PhasePoint d → ℝ≥0∞}
-    {A beta : ℝ}
-    (h : ∀ z : Boltzmann.PhasePoint d,
-      maxwellianWeight beta z * f z ≤ ENNReal.ofReal A)
-    (z : Boltzmann.PhasePoint d) :
+    {A beta : ℝ} {z : Boltzmann.PhasePoint d}
+    (h : maxwellianWeight beta z * f z ≤ ENNReal.ofReal A) :
     f z ≤ ENNReal.ofReal A *
       ENNReal.ofReal (Real.exp (-beta * ‖z.2‖ ^ 2)) := by
   have hpos : (0 : ℝ) < Real.exp (beta * ‖z.2‖ ^ 2) := Real.exp_pos _
@@ -90,7 +92,7 @@ theorem le_gaussian_of_maxwellian {f : Boltzmann.PhasePoint d → ℝ≥0∞}
     rw [maxwellianWeight, ← ENNReal.ofReal_inv_of_pos (Real.exp_pos _),
       ← Real.exp_neg]
     ring_nf
-  have hz := h z
+  have hz := h
   rw [hw] at hz
   have hne : ENNReal.ofReal (Real.exp (-beta * ‖z.2‖ ^ 2)) ≠ 0 := by
     simp [ENNReal.ofReal_eq_zero, not_le, Real.exp_pos]
@@ -122,7 +124,7 @@ theorem spatialDensityBound_of_maxwellian {f : Boltzmann.PhasePoint d → ℝ≥
   calc (∫⁻ v : Boltzmann.Velocity d, f (x, v) ∂volume)
       ≤ ∫⁻ v : Boltzmann.Velocity d, ENNReal.ofReal A *
           ENNReal.ofReal (Real.exp (-beta * ‖v‖ ^ 2)) ∂volume :=
-        lintegral_mono fun v ↦ le_gaussian_of_maxwellian h (x, v)
+        lintegral_mono fun v ↦ le_gaussian_of_maxwellian (h (x, v))
     _ = ENNReal.ofReal A * gaussianMass beta d := by
         rw [gaussianMass]
         exact lintegral_const_mul' _ _ ENNReal.ofReal_ne_top
@@ -148,6 +150,75 @@ theorem lintegral_productDensity_compl_nonoverlapSet_le_of_maxwellian
   rw [gaussianMass_eq hbeta] at hbound
   exact lintegral_productDensity_compl_nonoverlapSet_le_of_spatialDensity hf
     hbound hmass hd ε
+
+/-! ## The essential-supremum form of the bound -/
+
+/-- The Gaussian bound holds almost everywhere under the essential-supremum
+Maxwellian bound.
+
+Equation (1.16) is an `L^infinity` bound, so this is the form the source
+actually assumes.  It gives the pointwise bound only almost everywhere, which is
+why the conclusion is an almost-everywhere statement. -/
+theorem ae_le_gaussian_of_essSup {f : Boltzmann.PhasePoint d → ℝ≥0∞}
+    {A beta : ℝ}
+    (h : essSup (fun z : Boltzmann.PhasePoint d ↦
+      maxwellianWeight beta z * f z) volume ≤ ENNReal.ofReal A) :
+    ∀ᵐ z : Boltzmann.PhasePoint d ∂volume,
+      f z ≤ ENNReal.ofReal A *
+        ENNReal.ofReal (Real.exp (-beta * ‖z.2‖ ^ 2)) := by
+  have hess : ∀ᵐ z : Boltzmann.PhasePoint d ∂volume,
+      maxwellianWeight beta z * f z ≤
+        essSup (fun w : Boltzmann.PhasePoint d ↦
+          maxwellianWeight beta w * f w) volume :=
+    ENNReal.ae_le_essSup _
+  filter_upwards [hess] with z hz
+  exact le_gaussian_of_maxwellian (hz.trans h)
+
+/-- **The spatial density bound in almost-everywhere form.**
+
+From the essential-supremum Maxwellian bound of equation (1.16), the spatial
+density is bounded for almost every position.
+
+Compare `spatialDensityBound_of_maxwellian`, which concludes at every position
+but assumes the pointwise Maxwellian bound.  That hypothesis is strictly
+stronger than (1.16); this one is (1.16) itself, and the price is that the
+conclusion holds only almost everywhere.
+
+The step from an almost-everywhere statement about phase points to one about
+positions with an inner velocity integral is Fubini for the almost-everywhere
+filter, which is why the measurability of `f` is needed here and not in the
+pointwise version. -/
+theorem ae_spatialDensity_le_of_essSup {f : Boltzmann.PhasePoint d → ℝ≥0∞}
+    (hf : Measurable f) {A beta : ℝ}
+    (h : essSup (fun z : Boltzmann.PhasePoint d ↦
+      maxwellianWeight beta z * f z) volume ≤ ENNReal.ofReal A) :
+    ∀ᵐ x : Boltzmann.Position d ∂volume,
+      (∫⁻ v : Boltzmann.Velocity d, f (x, v) ∂volume) ≤
+        ENNReal.ofReal A * gaussianMass beta d := by
+  have hexp : Measurable fun z : Boltzmann.PhasePoint d ↦
+      ENNReal.ofReal (Real.exp (-beta * ‖z.2‖ ^ 2)) :=
+    ((Real.measurable_exp.comp
+      (measurable_const.mul
+        (measurable_norm.pow_const 2))).ennreal_ofReal).comp measurable_snd
+  have hrhs : Measurable fun z : Boltzmann.PhasePoint d ↦
+      ENNReal.ofReal A *
+        ENNReal.ofReal (Real.exp (-beta * ‖z.2‖ ^ 2)) :=
+    measurable_const.mul hexp
+  have hset : MeasurableSet {z : Boltzmann.PhasePoint d |
+      f z ≤ ENNReal.ofReal A *
+        ENNReal.ofReal (Real.exp (-beta * ‖z.2‖ ^ 2))} :=
+    measurableSet_le hf hrhs
+  have hae := ae_le_gaussian_of_essSup h
+  rw [Boltzmann.phasePoint_volume_eq_prod] at hae
+  have hslice := (Measure.ae_prod_iff_ae_ae hset).mp hae
+  filter_upwards [hslice] with x hx
+  calc (∫⁻ v : Boltzmann.Velocity d, f (x, v) ∂volume)
+      ≤ ∫⁻ v : Boltzmann.Velocity d, ENNReal.ofReal A *
+          ENNReal.ofReal (Real.exp (-beta * ‖v‖ ^ 2)) ∂volume :=
+        lintegral_mono_ae hx
+    _ = ENNReal.ofReal A * gaussianMass beta d := by
+        rw [gaussianMass]
+        exact lintegral_const_mul' _ _ ENNReal.ofReal_ne_top
 
 end
 

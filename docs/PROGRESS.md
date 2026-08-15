@@ -10431,3 +10431,36 @@ Of the three things that were missing, one is now available.  The two that
 remain are the judgements in steps 2 and 4, and those are of a different kind:
 the source declares its bounds negligible without printing a threshold, so there
 is nothing to formalize short of inventing one.
+
+## The spatial density bound from the hypothesis the source actually makes
+
+The excluded-overlap chain reached its spatial density bound from a *pointwise*
+Maxwellian bound, while equation (1.16) prints an `L^infinity` one.  The
+pointwise form is strictly stronger, so that step asked for more than the source
+does.  The source's own hypothesis now also yields a bound, and the difference
+between the two is exactly where it should be: in the conclusion.
+
+From the essential supremum one gets the Gaussian bound on `f` almost
+everywhere, not everywhere, and hence the spatial density bound at almost every
+position rather than at every one.  Passing from an almost-everywhere statement
+about phase points to one about positions with an inner velocity integral is
+Fubini for the almost-everywhere filter, which is why this version needs `f`
+measurable and the pointwise version does not.
+
+The pointwise lemma behind both was generalized rather than duplicated: it
+previously assumed the Maxwellian bound at every point and concluded at one, and
+now assumes it at the one point it concludes about.  That is a weaker
+hypothesis, so nothing that used it broke.
+
+### What this did not do
+
+It did not replace the everywhere version downstream.  The excluded-overlap
+chain consumes a bound holding at every position, and switching it to the
+source's hypothesis means carrying almost-everywhere statements through the
+close-pair estimate and the union bound.  That work is not done, and until it
+is, the chain ending in the page-62 excluded-overlap constant still rests on the
+stronger hypothesis.
+
+So the accurate statement is: the gap is now visible from both sides and the
+source's side is proved as far as the density bound, not that the chain has been
+moved onto it.
