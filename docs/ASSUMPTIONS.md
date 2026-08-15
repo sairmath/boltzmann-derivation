@@ -4093,10 +4093,13 @@ therefore includes `k = 0` and preserves the complete empty-carrier remainder.
 It neither interchanges the outer `m`-sum with the inner `N`-sum nor moves a
 sum through an integral.  At that checkpoint this was only an exact
 representation of the explicit scalar series occurring in the route to
-printed (5.82).  It did not construct that series from equations
-(5.79)--(5.80), prove the corrected local-mass estimate (5.81), construct the
-CardRegroup majorant `B`, `H1`, or its cutoff, identify `k = |H1|` or
-`f_A(0) = f0`, prove factorial-tail decay, or absorb the empty remainder.  The
+printed (5.82), with no abstract reindexing consumer from a corrected
+candidate aggregate.  The later candidate-series theorem below now supplies
+that consumer from an explicit `hC`, but imports no Main module and constructs
+no such hypothesis.  It still does not connect equations (5.79)--(5.81) or
+the Main corrected candidate, construct `H1` or its cutoff, identify
+`k = |H1|` or `f_A(0) = f0`, prove factorial-tail decay, or absorb the empty
+remainder.  The
 corrected nonempty tail bound had not yet been transported to the expanded
 series; the later threshold theorem below now performs that transport for
 `k >= 1`.  The
@@ -4272,10 +4275,48 @@ does not yield an all-dimensional caller for `d >= 5`.  It also does not
 construct compatible parameters, `H1`, its cap proof, a cover, or the
 initial-data package.  The zero-time and closed-time capstones still omit that
 package.  No full equation-(5.79) identification, `f_A(0)` bridge, external
-factor transport, residual-sector estimate, activity or `Z` assembly,
-factorial tail, forest, cumulant, Proposition 5.18, or zero-time rate is added.
-The source introduces no private declaration.
+factor transport, or residual-sector estimate is added.  The separate
+Estimates-layer candidate-series theorem below can consume a matching
+aggregate `hC`, but it neither imports this Main theorem nor constructs the
+connection.  Thus activity or `Z` assembly, factorial-tail application,
+forests, cumulants, Proposition 5.18, and the zero-time rate remain open.  The
+source introduces no private declaration.
 
 The source has SHA-256
 `3d19d582a7d7a1dde4e7d3736fd9422ed5097f2d1b54c4e985d72b4688979d3e`
 and is 157 lines and 7712 bytes.
+
+## Candidate-series assembly assumes only the visible aggregate majorant
+
+`grandCanonicalWeightedCandidateSeries_le_equation582Expanded_of_cardinalityMajorant`
+quantifies `d`, `k`, real epsilon, a normalized density `f0`, an arbitrary
+ENNReal sequence `C`, and the aggregate premise `hC : forall n, ...`.  It adds
+no dimension, epsilon-positivity, finiteness, or summability assumption.  The
+premise bounds each complete `C n`; the proof uses monotonicity after
+multiplying that aggregate bound by the inverse-factorial and activity
+weights.  No termwise majorant is inferred.
+
+The private equivalence identifies the sigma carrier of `n` together with
+filtered `m` exactly with the product of the cutoff-bearing `m` subtype and
+natural `N`.  Its maps are `N = n-m` and `n = m+N`.  Nonnegative ENNReal tsum
+reindexing therefore needs no convergence premise.  The inverse partition
+function, factorial, binomial, activity, corrected local factor, and residual
+integral are preserved literally, with only factor association and
+`(m+N)-m = N` changed.
+
+The theorem includes `n = 0`, `N = 0`, and `k = 0`; `m = 0` is present exactly
+when the unchanged cutoff permits it.  It neither moves a sum through an
+integral nor excludes infinite values.  Its right side is the exact expression
+expected by the ActivityTail equality, but this theorem does not apply that
+equality or its decay threshold.
+
+The module has no Main import.  Consequently `C`, `hC`, the identification
+with the Main corrected-candidate theorem, `H1`, `k = |H1|`, and `f_A(0) = f0`
+all remain explicit downstream work.  No equation-(5.79) identification,
+activity or partition cancellation, empty-remainder absorption, forest,
+cumulant, Proposition 5.18, or zero-time rate is assumed or proved.  Two
+implementation declarations are private and absent from registries.
+
+The source has SHA-256
+`962a878c50a9449bc79da7ff21bcc5ba86ec2686fec20d97195ef588367fa511`
+and is 213 lines and 9544 bytes.

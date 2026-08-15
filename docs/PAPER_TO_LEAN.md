@@ -2998,9 +2998,12 @@ The left side keeps the inverse partition function, factorial and binomial
 weights, full Boltzmann--Grad activity, supplied corrected local factor, and
 the exact nonoverlap-sector integral.  The proof is only termwise
 `tsum_congr`; it does not interchange the outer `m`-sum with the inner
-`N`-sum or an integral.  At that checkpoint this representation did not
-connect equations (5.79)--(5.80) to the displayed series, prove (5.81),
-construct the CardRegroup majorant `B`, `H1`, or its cutoff, identify
+`N`-sum or an integral.  At that checkpoint this representation had no
+abstract consumer from an aggregate corrected-candidate bound.  The later
+candidate-series entry below now supplies that scalar reindexing from an
+explicit `hC`, while importing no Main module and constructing no such `hC`.
+It still does not connect the Main corrected candidate or equations
+(5.79)--(5.81) to the displayed series, construct `H1` or its cutoff, identify
 `k = |H1|` or `f_A(0) = f0`, establish factorial-tail decay, or absorb the
 empty remainder.  The corrected nonempty bound had not yet been transported
 to this expanded series; the later threshold entry below now performs exactly
@@ -3138,9 +3141,36 @@ for `d <= 4`, leaving the all-dimensional route blocked.  The theorem builds
 no parameters, retained set or cap proof, cover, or initial-data package, and
 the zero-time/closed-time capstones still lack that package.  It does not
 identify equation (5.79) or `f_A(0)`, transport external retained, sign,
-Penrose, or cumulant factors, estimate the residual sector, perform the
-activity or partition cancellation, connect to (5.82), prove Proposition
-5.18, or establish a zero-time rate.
+Penrose, or cumulant factors, estimate the residual sector, or perform the
+activity or partition cancellation.  The later Estimates-layer candidate-
+series entry accepts a matching aggregate `hC` but does not import or consume
+this Main theorem, so the direct connection to (5.82) remains an explicit
+downstream obligation.  Proposition 5.18 and the zero-time rate are not
+proved.
 
 The source is frozen at 157 lines and 7712 bytes with SHA-256
 `3d19d582a7d7a1dde4e7d3736fd9422ed5097f2d1b54c4e985d72b4688979d3e`.
+
+### Aggregate candidate-series reindexing toward equation (5.82)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Printed page 56, the corrected candidate cardinality aggregate coming from (5.81) and the expanded scalar series in the first line of (5.82) | `Boltzmann.Estimates.grandCanonicalWeightedCandidateSeries_le_equation582Expanded_of_cardinalityMajorant` | From an explicit aggregate majorant `hC n`, multiplies by the exact grand-canonical, inverse-factorial, and activity weights and reindexes `(n,m)` with `m <= n` to the literal cutoff subtype `m` and `N = n-m`.  Its right side is exactly the expanded series consumed by the existing ActivityTail equality. |
+
+The cutoff equivalence has inverse `n = m + N`; it preserves every admissible
+index once.  ENNReal monotonicity is applied to the entire supplied `hC n`,
+not to invented termwise bounds.  Factor reassociation and
+`(m+N)-m = N` leave all scalar factors and the residual integral literal.
+The theorem retains `n = 0`, `N = 0`, arbitrary `k` including zero, and
+`m = 0` exactly when the cutoff admits it.
+
+This is an Estimates-only algebraic seam with sole ActivityTail import.  It
+does not import Main, construct `C` or `hC`, or consume the corrected-candidate
+Main theorem.  It assumes no dimension or epsilon positivity, finiteness, or
+summability, moves no sum through an integral, and performs neither the later
+activity/partition cancellation nor factorial-tail decay.  It does not
+identify (5.79), build `H1`, prove `k = |H1|`, identify `f_A(0)`, absorb the
+empty remainder, prove Proposition 5.18, or establish a zero-time rate.
+
+The source is frozen at 213 lines and 9544 bytes with SHA-256
+`962a878c50a9449bc79da7ff21bcc5ba86ec2686fec20d97195ef588367fa511`.
