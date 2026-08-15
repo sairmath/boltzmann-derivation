@@ -3868,11 +3868,13 @@ below proves that scalar consequence only for its own explicit sector series
 and does not connect it to these cardinality slices.  At that checkpoint the
 exact activity/local-factor split was also unavailable; the later activity-
 split module below proves only that scalar identity for a supplied corrected
-local factor and does not construct the abstract majorant `B`.  The regrouping
-theorem does not resolve the position-variable ambiguity and adds no forest,
-cumulant, Proposition-5.18, or zero-time hypothesis.  The two generic
-finite-sum implementation lemmas remain private and are absent from the
-registry.
+local factor and does not construct the abstract majorant `B`.  The still
+later fixed-cardinality activity module composes those two scalar results only
+for the explicit sector series; it still neither constructs `B` nor identifies
+that series with these cardinality slices.  The regrouping theorem does not
+resolve the position-variable ambiguity and adds no forest, cumulant,
+Proposition-5.18, or zero-time hypothesis.  The two generic finite-sum
+implementation lemmas remain private and are absent from the registry.
 
 The source has SHA-256
 `b4524f273b1d29c67ea32e03175a36a110e855af0aed4335431cba43b2c93bb3`
@@ -3914,11 +3916,14 @@ integral, a tensor density, Fubini, signs, a Penrose factor, `L2`, or a forest,
 or absorbs the empty-carrier remainder.  At that checkpoint this factorial-
 tail module supplied no fixed-cardinality ENNReal sector cancellation; the
 later scalar theorem below proves that consequence of the already frozen
-partition normalization for an explicit sector series but does not connect
-that series to this real factorial tail.  At that checkpoint no exact
-`ℝ≥0∞` representation of the tail was registered; the later ENNReal bridge
-below now closes only that scalar domain equivalence and the transported
-nonempty bound.  The wrong comparison printed after (5.81), the
+partition normalization for an explicit sector series.  The still later
+fixed-cardinality activity theorem lands exactly on the literal ENNReal
+factorial-tail summand for each supplied `m`, but it does not sum over the
+tail's cutoff subtype or connect the complete series to this real tail.  At
+that checkpoint no exact `ℝ≥0∞` representation of the tail was registered;
+the later ENNReal bridge below now closes only that scalar domain equivalence
+and the transported nonempty bound.  The wrong comparison printed after
+(5.81), the
 singleton/no-isolated-forest obstruction, the complete equation (5.82),
 Proposition 5.18, `ZeroTimeCorrelationBound`, and the zero-time rate remain
 proof obligations.
@@ -3946,17 +3951,19 @@ partition function and cancels its inverse, leaving exactly
 `OneParticleProbabilityDensity` package and introduces no new integral or
 measurability assumption.
 
-This does not identify an equation-(5.80) cardinality slice with the explicit
-sector series, construct a page-(5.79) integrand, exchange any sum and
-integral, prove (5.81), split an activity coming from that page expression, or
-assemble the fixed-cardinality cancellation with the real factorial tail in
-(5.82).  At that checkpoint the standalone scalar activity split was not yet
-frozen; the later activity-split module below proves it exactly but does not
-derive the corrected factor from the page expression or assemble it with this
-cancellation.  The exact tail transport was also open there; the later ENNReal
-module proves the domain bridge but still no assembly.  The fixed-cardinality
-module constructs no `H1`, cutoff, or `f_A(0) = f0` bridge and proves no
-forest, cumulant, Proposition-5.18, or zero-time result.
+At that checkpoint this did not identify an equation-(5.80) cardinality slice
+with the explicit sector series, construct a page-(5.79) integrand, exchange
+any sum and integral, prove (5.81), split an activity coming from that page
+expression, or assemble the fixed-cardinality cancellation with a
+factorial-tail summand.  The later activity-split module below proves the
+needed scalar identity for a supplied corrected factor, and the still later
+fixed-cardinality activity module composes it with this cancellation for the
+explicit fixed-`m` sector series.  It does not derive that factor from the page
+expression or sum the resulting literal ENNReal terms over the factorial-tail
+cutoff.  The exact tail transport was also open at this checkpoint; the later
+ENNReal module proves the domain bridge without closing those assembly gaps.
+The fixed-cardinality module constructs no `H1`, cutoff, or `f_A(0) = f0`
+bridge and proves no forest, cumulant, Proposition-5.18, or zero-time result.
 
 The source has SHA-256
 `4423d89d34ba5244ba97faaa0ce75db8b32f06779f56f3ba073e11e3b48614d4`
@@ -3979,14 +3986,17 @@ applying `ENNReal.ofReal`.  The threshold and cardinality dependencies are
 unchanged from the corrected real theorem.  Three summability and summand
 conversion helpers remain private and absent from the registry.
 
-No assumption or theorem here connects the equation-(5.80) slices to this
-tail, identifies an equation-(5.79) integrand, combines the fixed-`m`
-partition cancellation, exchanges a sum and integral, proves measurability or
-(5.81), constructs `H1`, identifies its cutoff, or proves `f_A(0) = f0`.
-The later activity-split module closes an independent scalar coefficient
-identity but does not change any of these assembly gaps.  The empty-carrier
-remainder, forest and cumulant estimates, Proposition 5.18, zero-time rate,
-and common threshold remain open.
+At that checkpoint no assumption or theorem connected the equation-(5.80)
+slices to this tail, identified an equation-(5.79) integrand, or combined the
+fixed-`m` partition cancellation with the tail summand.  The later activity-
+split module closes the independent coefficient identity, and the still later
+fixed-cardinality activity theorem combines it with the partition
+cancellation for one explicit supplied `m`.  It does not sum those sector
+series over this definition's cutoff subtype.  No result exchanges a sum and
+integral, proves measurability or (5.81), constructs `H1`, identifies its
+cutoff, or proves `f_A(0) = f0`.  The empty-carrier remainder, forest and
+cumulant estimates, Proposition 5.18, zero-time rate, and common threshold
+remain open.
 
 The source has SHA-256
 `4a3559b40c0ebea59c2db8a4249c3227a8430e3a469cc5fa92c22cad16c6ba40`
@@ -4004,15 +4014,45 @@ the displayed (5.81) coefficient and the first equality in (5.82).  The case
 dimension premise used by this scalar theorem.
 
 The theorem adds no assumption and its single one-factor implementation lemma
-remains private.  It does not prove the corrected local-mass estimate or
-construct the factor on its left, instantiate the CardRegroup majorant `B`,
-identify an equation-(5.79) integrand, or connect a (5.80) slice to that
-integrand.  It performs no sum--integral exchange or measurability proof,
-cancels no partition function, and does not assemble FixedCardinality with the
-ENNReal factorial tail.  It supplies no `H1`, cutoff, `f_A(0) = f0`, empty-
+remains private.  At that checkpoint it did not prove the corrected local-
+mass estimate or construct the factor on its left, instantiate the
+CardRegroup majorant `B`, identify an equation-(5.79) integrand, or connect a
+(5.80) slice to that integrand.  It performed no sum--integral exchange or
+measurability proof, canceled no partition function, and did not assemble the
+fixed-cardinality cancellation with its resulting ENNReal summand.  The later
+module below now makes only that last scalar composition for an explicit
+fixed-`m` sector series.  It supplies no `H1`, cutoff, `f_A(0) = f0`, empty-
 remainder absorption, forest, cumulant, Proposition-5.18, zero-time rate, or
 common threshold.
 
 The source has SHA-256
 `e6a7780a3e0853254fe0c322e530bc2046f4c6e2777ea5f2562a8a007f616c97`
 and is 115 lines and 4698 bytes.
+
+## Fixed-cardinality activity cancellation adds no analytic assumption
+
+`fixedCard_partitionFunction_activitySplit_cancellation` composes the two
+preceding scalar checkpoints.  It fixes `d`, positive epsilon, a
+`OneParticleProbabilityDensity d`, and a natural `m`, writes the later
+particle number as `m + N`, and keeps the exact nonoverlap-sector integral for
+each `N`.  Under `1 <= d`, the inverse partition function times this expanded
+series is exactly
+`inverseFactorial m * ENNReal.ofReal (epsilon^(m/2))`.  Both `m = 0` and the
+`N = 0` boundary term are included.  The paper's `2 <= d` premise supplies
+the weaker dimension assumption used here.
+
+The source map is the equation-(1.8) partition-sector normalization and the
+scalar coefficient obtained after supplying the corrected local factor from
+the transition between (5.81) and the first equality of (5.82) on printed
+page 56.  The theorem proves no new fact about `Z` or the displayed integral.
+It does not prove (5.81), construct the corrected factor or a cardinality
+majorant `B`, identify the equation-(5.80) slices with this explicit series,
+or define an equation-(5.79) integrand.  It performs no sum--integral exchange
+or measurability argument and does not sum the resulting literal ENNReal
+summand over the factorial-tail cutoff.  It constructs no `H1`, cutoff, or
+`f_A(0) = f0` bridge and supplies no empty-remainder absorption, forest,
+cumulant, Proposition-5.18, zero-time rate, or common-threshold assembly.
+
+The source has SHA-256
+`514fe2707ef8d8587bb42ddc69cc96c2cdd7967c1d3d24296ccbb1e7dccf119a`
+and is 109 lines and 4983 bytes.

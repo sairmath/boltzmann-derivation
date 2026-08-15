@@ -11879,9 +11879,10 @@ or a local-mass bound, or connect the cardinality slices to the independent
 factorial tail.  At that checkpoint this module supplied neither the activity
 split nor the fixed-cardinality, binomially weighted consequence of the
 already frozen partition normalization.  Later checkpoints below prove those
-two scalar identities independently, without constructing the majorant `B`
-or identifying the explicit sector series with the equation-(5.80) slices.
-The paper's spatial-position ambiguity remains unresolved, and no forest,
+two scalar identities independently.  A still later checkpoint composes them
+only for the explicit fixed-`m` sector series, without constructing the
+majorant `B` or identifying that series with the equation-(5.80) slices.  The
+paper's spatial-position ambiguity remains unresolved, and no forest,
 cumulant, Proposition-5.18, or zero-time estimate follows.
 
 The reviewed source
@@ -11921,11 +11922,14 @@ connect the equation-(5.80) cardinality slices to the tail.  It does not
 transport integrals, tensor densities, Fubini, signs, Penrose factors, `L2`,
 or forests.  At that checkpoint this factorial-tail module supplied no
 fixed-cardinality ENNReal sector cancellation; the later theorem below derives
-one from the already frozen `Z` normalization for an explicit sector series
-but supplies no bridge from this real tail to that series.  At that checkpoint
-the exact ENNReal representation of the real tail was also open.  The later
-ENNReal checkpoint below closes only that scalar domain bridge and transports
-the corrected nonempty bound.  The singleton/no-isolated-forest issue and
+one from the already frozen `Z` normalization for an explicit sector series.
+The still later fixed-cardinality activity theorem lands on the literal
+ENNReal summand for each supplied `m`, but does not sum those sector series
+over the tail cutoff or connect the complete series to this real tail.  At
+that checkpoint the exact ENNReal representation of the real tail was also
+open.  The later ENNReal checkpoint below closes only that scalar domain
+bridge and transports the corrected nonempty bound.  The singleton/no-
+isolated-forest issue and
 empty-remainder absorption remain open, as do the full equations
 (5.81)--(5.82), Proposition 5.18, the zero-time rate, and the common-threshold
 assembly.
@@ -11951,16 +11955,18 @@ sector integral.  For positive epsilon and a
 already frozen equation-(1.8) partition-sector sum, so multiplication by the
 inverse partition function leaves `inverseFactorial m`.
 
-This is a low-level scalar representation checkpoint.  It does not connect
-the equation-(5.80) cardinality slices to this sector series, formalize an
-equation-(5.79) integrand, exchange a sum and integral, prove measurability or
-the local-mass bound (5.81), split an activity coming from that expression, or
-assemble the fixed-cardinality cancellation with the real factorial tail in
-(5.82).  At that checkpoint the standalone scalar activity identity was not
-yet frozen; the later activity-split module below proves it for a supplied
-corrected factor but does not derive that factor or assemble it here.  The
-exact tail transport was also open; the later ENNReal module supplies that
-domain bridge without supplying the assembly.  It constructs no `H1`, cutoff,
+This is a low-level scalar representation checkpoint.  At that checkpoint it
+did not connect the equation-(5.80) cardinality slices to this sector series,
+formalize an equation-(5.79) integrand, exchange a sum and integral, prove
+measurability or the local-mass bound (5.81), split an activity coming from
+that expression, or assemble the cancellation with a factorial-tail summand.
+The later activity-split module below proves the required scalar identity for
+a supplied corrected factor, and the still later fixed-cardinality activity
+module composes it with this cancellation for the explicit fixed-`m` sector
+series.  It neither derives that factor nor sums the resulting literal ENNReal
+terms over the factorial-tail cutoff.  The exact tail transport was also open
+at this checkpoint; the later ENNReal module supplies that domain bridge
+without closing the remaining assembly gaps.  It constructs no `H1`, cutoff,
 or `f_A(0) = f0` bridge and proves no forest, cumulant, Proposition 5.18, or
 zero-time correlation rate.
 
@@ -11989,14 +11995,17 @@ corrected real theorem's dependency order: `d` precedes one positive
 `k >= 1` follow it.  Its exact conclusion is the ENNReal tail bounded by
 `ENNReal.ofReal (epsilon^(initialLinkUpsilon d * k))`.
 
-This checkpoint is a scalar domain bridge only.  It does not connect the
-equation-(5.80) slices or an equation-(5.79) integrand, combine the fixed-`m`
-partition cancellation, introduce or exchange an integral, prove
-measurability or (5.81), construct `H1`, its cutoff, or `f_A(0) = f0`, or
-absorb the empty-carrier remainder.  The later activity-split checkpoint
-closes an independent coefficient identity but does not change these assembly
-gaps.  Forest and cumulant estimates, Proposition 5.18, the zero-time rate,
-and the common threshold remain open.
+This checkpoint is a scalar domain bridge only.  At that checkpoint it did
+not connect the equation-(5.80) slices or an equation-(5.79) integrand or
+combine the fixed-`m` partition cancellation with the tail summand.  The later
+activity-split checkpoint closes the independent coefficient identity, and
+the still later fixed-cardinality activity checkpoint combines it with the
+partition cancellation for one supplied `m`; it does not sum those explicit
+sector series over this definition's cutoff.  No result introduces or
+exchanges an integral, proves measurability or (5.81), constructs `H1`, its
+cutoff, or `f_A(0) = f0`, or absorbs the empty-carrier remainder.  Forest and
+cumulant estimates, Proposition 5.18, the zero-time rate, and the common
+threshold remain open.
 
 The reviewed source
 `Boltzmann/Estimates/Proposition518Equation582FactorialTailENNReal.lean` has
@@ -12015,15 +12024,46 @@ ofReal(epsilon^(d-1/2)) ^ m` as
 ofReal(epsilon^(m/2))`.  The endpoint includes `m=n`; the paper assumption
 `2 <= d` implies the theorem's weaker dimension premise.
 
-This identity assumes the corrected local factor rather than deriving it.
-It does not instantiate the CardRegroup majorant `B`, identify a (5.80) slice
-with an equation-(5.79) integrand, exchange a sum and integral, prove
-measurability or (5.81), cancel `Z`, or assemble FixedCardinality with the
-ENNReal factorial tail.  It constructs no `H1`, cutoff, or `f_A(0) = f0`
-bridge and supplies no empty-remainder absorption, forest, cumulant,
-Proposition 5.18, zero-time rate, or common threshold.
+This identity assumes the corrected local factor rather than deriving it.  At
+that checkpoint it did not instantiate the CardRegroup majorant `B`, identify
+a (5.80) slice with an equation-(5.79) integrand, exchange a sum and integral,
+prove measurability or (5.81), cancel `Z`, or compose its right side with the
+fixed-cardinality cancellation.  The later checkpoint below now makes only
+that last scalar composition for an explicit fixed-`m` sector series.  It
+constructs no `H1`, cutoff, or `f_A(0) = f0` bridge and supplies no empty-
+remainder absorption, forest, cumulant, Proposition 5.18, zero-time rate, or
+common threshold.
 
 The reviewed source
 `Boltzmann/Statistical/GrandCanonicalActivitySplit.lean` has SHA-256
 `e6a7780a3e0853254fe0c322e530bc2046f4c6e2777ea5f2562a8a007f616c97`,
 115 lines, and 4698 bytes.
+
+## The fixed-cardinality activity sector series now reaches one tail summand
+
+`fixedCard_partitionFunction_activitySplit_cancellation` composes the exact
+activity split with the fixed-cardinality partition-function cancellation.
+For `1 <= d`, positive epsilon, a `OneParticleProbabilityDensity d`, and any
+natural `m`, it writes the total particle number as `m + N`, retains the exact
+nonoverlap-sector integral in the `N`-sum, and proves that multiplication by
+the inverse partition function leaves exactly
+`inverseFactorial m * ENNReal.ofReal (epsilon^(m/2))`.  The result includes
+both `m = 0` and `N = 0`.  The paper assumption `2 <= d` is stronger than the
+dimension premise consumed by the scalar proof.
+
+This source maps to the equation-(1.8) partition normalization and the
+corrected local factor supplied in the transition from (5.81) to the first
+scalar equality of printed (5.82).  It does not prove (5.81), construct that
+factor or the CardRegroup majorant `B`, connect the equation-(5.80) slices to
+the explicit sector series, or identify an equation-(5.79) integrand.  It
+performs no sum--integral exchange or measurability proof and does not sum its
+literal ENNReal right side over the factorial-tail cutoff.  `H1`, its cutoff,
+the `f_A(0) = f0` bridge, empty-remainder absorption, forests, cumulants,
+Proposition 5.18, the zero-time rate, and common-threshold assembly remain
+open.
+
+The reviewed source
+`Boltzmann/Statistical/GrandCanonicalFixedCardinalityActivity.lean` has
+SHA-256
+`514fe2707ef8d8587bb42ddc69cc96c2cdd7967c1d3d24296ccbb1e7dccf119a`,
+109 lines, and 4983 bytes.
