@@ -3714,3 +3714,42 @@ The source is frozen at 244 lines and 11591 bytes with SHA-256
 `0bfb8860bdfe178bfe618fef0452446ba9d5e45d850175f62cc3860890c8868e`.
 It has two direct imports, one public theorem, and five private implementation
 theorems; only the public theorem enters the registries.
+
+### Concrete weighted two-carrier magnitude consumer
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Proposition 3.25, equation (3.16), printed page 34; equation (5.72), printed page 54; and the tensor, external, and Penrose factors in (5.76)--(5.79), printed page 55 | `Boltzmann.Estimates.grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_weightedSelected_mul_ambient` | For one certified output of the concrete unordered specification, combines the exact equation-(3.16) tensor representation and selected-close weighted majorant.  Almost everywhere, the concrete two-carrier magnitude series is bounded by the initial-density tensor on independent `H`, the `ENNReal.ofReal` weighted product on the exact selected subtype over `H1`, and the unchanged external/ambient coverage series on `H1`. |
+
+The implicit parameter, dependency, class-enumeration, and integral records
+precede the explicit equation-(3.16) premise.  The exact later order is
+`H`, `H1`, concrete certified output, per-selected-edge contact convention,
+and positivity of the same dependency-record epsilon.  The same record also
+supplies the initial density used in both the tensor representation and the
+ambient series.
+
+The theorem is AE on `PaperConfiguration d s`.  It neither strengthens the
+contact bridge pointwise nor adds `epsilon < 1`, dimension, positive-particle-
+number, nonoverlap, measurability, integration, or nonemptiness premises.
+Both empty carriers retain their exact finite-product behavior.  The density
+tensor and weighted selected product stay visible and are not bounded by one.
+
+The tensor carrier `H` remains independent of `H1`; no paper `H0` or union
+relation is chosen.  The weighted product is not
+`Molecule.initialLinkFactor`, because no molecule/link carrier, normalized
+labeling, selected-edge equivalence, or configuration transport is present.
+The page-54 `x` versus page-55 `z` notation and unordered representation
+choice remain explicit interpretation boundaries.
+
+This is a magnitude majorant, not a printed signed summand.  The inherited
+absolute multiplier loses the sign, and the allowed-edge product is dropped
+before the weighted selected estimate; the theorem does not consume the
+separate printed-far AE factorization.  It performs no output or retained-
+subset sum, gives no individual cumulant identity, does not infer termwise
+facts from an aggregate, and proves no complete (5.79), Proposition 5.18,
+`B0` estimate, zero-time rate, Main endpoint, or Theorem 1.
+
+The source is frozen at 151 lines and 7863 bytes with SHA-256
+`2bb68c10943503bfb8d140e1a44a56e4bfc2686e2dcc7db64b8ba42263d00564`.
+It has two direct imports, one public theorem, and no private declaration;
+the public theorem enters both registries.

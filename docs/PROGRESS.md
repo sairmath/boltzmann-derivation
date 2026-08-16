@@ -13251,3 +13251,60 @@ has SHA-256
 `0bfb8860bdfe178bfe618fef0452446ba9d5e45d850175f62cc3860890c8868e`,
 244 lines, and 11591 bytes.  It has two direct imports, one public theorem,
 and five private implementation theorems; only the public name is registered.
+
+## The concrete weighted selected factor now feeds the two-carrier magnitude
+
+The preceding checkpoint froze the equation-(5.72) weighted majorant for the
+concrete selected close product, but at that point it was not yet combined
+with the tensor, external, or ambient objects around equation (5.79).  The new
+`Proposition518Equation579ConcreteWeightedTensorConsumer` checkpoint closes
+that magnitude-level consumer seam for one certified concrete unordered
+output.
+
+`grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_weightedSelected_mul_ambient`
+instantiates the existing two-carrier magnitude series with the concrete
+possible-edge finset, concrete specification, certified output, and physical
+non-strict close event.  It first uses the explicit equation-(3.16) premise
+to represent the `f^A(0)` tensor, retains the complete external and ambient
+coverage series, and then applies the selected-factor theorem almost
+everywhere.
+
+The resulting right side is the product of three unchanged objects: the
+initial-density tensor on an arbitrary literal carrier `H`, `ENNReal.ofReal`
+of the weighted equation-(5.72) product on the exact selected-edge subtype
+over `H1`, and the external/ambient coverage series on `H1`.  One
+`Proposition325Dependencies` record supplies the same parameter epsilon and
+the same initial density throughout.  The explicit inputs are `h316`, the
+independent subsets `H` and `H1`, the concrete certified output, a boundary
+choice for every selected edge, and positivity of that same epsilon.
+
+The conclusion remains almost everywhere in the full paper configuration.
+It includes empty tensor and selected carriers and adds no `epsilon < 1`,
+dimension, positive-particle-number, nonoverlap, measurability, or integration
+premise.  Neither the initial-density tensor nor the weighted selected product
+is bounded by one or discarded.
+
+This historicalizes only the former absence of a common magnitude consumer.
+The theorem retains `H` independent of `H1` and does not choose or construct
+`H0`.  Its weighted selected subtype is still not a
+`Molecule.initialLinkFactor`: there is no molecule datum, raw link carrier,
+normalized labeling, edge equivalence, or paper-to-molecule configuration
+transport.  The page-54 `x` versus page-55 `z` interpretation remains the
+existing position projection, not a resolved source identity.
+
+The inherited series uses the absolute value of the fixed multiplier, and
+the sharp majorant drops the allowed-edge factors before applying the
+weighted selected bound.  Consequently this checkpoint does not consume the
+printed-far AE identity, retain the sign or a cancellation, or construct a
+signed equation-(5.79) summand.  It does not select paper `L2`, prove all
+forests occur or remove isolated vertices, restrict the external factor to
+`H0`, sum over outputs or retained subsets, identify an individual cumulant,
+infer a termwise fact from the layer-zero aggregate, prove Proposition 5.18
+or `B0`, derive a threshold or zero-time rate, or prove Theorem 1.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation579ConcreteWeightedTensorConsumer.lean`
+has SHA-256
+`2bb68c10943503bfb8d140e1a44a56e4bfc2686e2dcc7db64b8ba42263d00564`,
+151 lines, and 7863 bytes.  It has two direct imports, one public theorem, and
+no private declaration; the public name is registered.
