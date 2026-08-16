@@ -13479,3 +13479,62 @@ has SHA-256
 `5a8cfbd3fb5e3447f7c0f9a59acb92def9bc1ad8f2bda926c862105d22ad192f`,
 133 lines, and 7433 bytes.  It has two direct imports, one public theorem, and
 no private declaration; the public name is registered.
+
+## The remaining molecule links now have a forest-carrier bound
+
+The
+`Proposition518Equation579MoleculeRemainingForestCarrier`
+checkpoint isolates the last finite-carrier step between equation (5.77) on
+printed page 55 and the final paragraph after equation (5.82) on printed page
+56.  The paper's `L2` is a forest on the complement of `H1`; at the last step
+it chooses a separate forest `L1` with vertex carrier `H1`, puts
+`L = L1 union L2`, and compares the complete weighted link product with
+`epsilon^(upsilon*|H1|)` times the `L2` product.
+
+`remainingInitialLinks_card_le_H1_of_forestRealization` starts from the
+already explicit selected molecule subcarrier.  A caller supplies a finite
+undirected multigraph `L1` on the literal subtype of labels in `H1`, a proof
+that `L1` is a forest, and an equivalence from the remaining molecule-link
+subtype to the edge-identity type of `L1`.  The rooted-forest equivalence
+injects those edges into the vertices, giving exactly
+`(linkFinset \ selectedLinks).card <= H1.card`.
+
+`rpow_mul_selectedCloseProduct_ae_le_initialLinkFactor_of_forestRealization`
+then feeds that derived cardinality fact to the existing selected-subcarrier
+theorem.  It keeps the supplied all-link boundary convention, `0 < epsilon`,
+and `epsilon <= 1`, and its conclusion is exactly the existing AE comparison
+of `epsilon^(upsilon*|H1|)` times the concrete selected-close product with the
+actual complete `Molecule.initialLinkFactor`.  No positive dimension,
+positive particle number, or nonempty carrier premise is inserted.
+
+This historicalizes the project-level absence of a paper-shaped route to the
+numeric remaining-cardinality premise, but not the representation boundary
+itself.  The forest, its edge type and forest proof, and the carrier
+equivalence are supplied rather than constructed.  That equivalence is only
+a bijection of finite edge identities: it transports no endpoints, labels,
+distances, boundary choices, or factors.  The selected implementation
+subcarrier is not thereby identified with the paper's `L2`, and neither
+`L1 union L2` nor a complete paper `L` is constructed.
+
+Foresthood does not prove `p(L1) = H1`, a support union equal to `H0`, a
+no-isolated result, or a singleton resolution.  In the singleton case it
+instead forces the forest edge carrier, and hence the equivalent remaining
+molecule-link carrier, to be empty.  Contact remains only almost everywhere,
+and no configuration-map measurability follows.  The existing concrete
+tensor consumer and Main logarithmic-range endpoint retain their original raw
+`hremaining` signatures; no downstream API is silently changed.
+
+No sign, allowed-far factor, tensor, external, cross, ambient, output sum,
+retained-subset sum, individual cumulant, integral, printed equation (5.81),
+Proposition 5.18, `B0` estimate, epsilon threshold, zero-time statement, Main
+endpoint, or Theorem 1 is proved.  A genuine next carrier milestone must
+construct the molecule bridge together with this `L1` realization and relate
+it physically to `L2` and the complete union, rather than merely restate the
+conditional cardinality theorem.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation579MoleculeRemainingForestCarrier.lean`
+has SHA-256
+`2d22bbcc33c152b79138f219424335648826214a66170c72a9bdaa6dfc8744c6`,
+136 lines, and 7038 bytes.  It has two direct imports, two public theorems,
+and no private declaration; exactly the public names are registered.

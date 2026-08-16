@@ -2626,6 +2626,60 @@ is frozen at 133 lines and 7433 bytes with SHA-256
 It has two direct imports, one public theorem, and no private declaration.
 Exactly that public name enters the blueprint and axiom registries.
 
+## Molecule remaining-forest carrier freeze
+
+The source mapping is the selected forest `L2` in equation (5.77) and the
+condition `H1 union p(L2) = H0` in equation (5.79), printed page 55, together
+with the final paragraph after equation (5.82), printed page 56.  That
+paragraph chooses `L = L1 union L2`, where `L1` is an arbitrary forest with
+vertex carrier `H1`, and uses the weighted initial-link lower factor to pay
+`epsilon^(upsilon*|H1|)`.  Exactly two public theorems are frozen:
+
+- `Boltzmann.Estimates.remainingInitialLinks_card_le_H1_of_forestRealization`;
+- `Boltzmann.Estimates.rpow_mul_selectedCloseProduct_ae_le_initialLinkFactor_of_forestRealization`.
+
+Both theorems have implicit `d`, `s`, literal `H1`, one certified concrete
+unordered Penrose output, a `MoleculeData`, its `WellFormed` proof, and a
+normalized line labeling.  The selected-subcarrier bridge is explicit.  A
+later implicit finite edge type with a `Fintype` instance precedes an explicit
+`FiniteUndirectedMultigraph` on `{label : Nat // label in H1}`, its exact
+`IsForest` proof, and an equivalence from
+`{link // link in linkFinset \ selectedLinks}` to that edge type.
+
+The first conclusion is exactly
+`(linkFinset \ selectedLinks).card <= H1.card`.  The proof uses the rooted
+forest equivalence to inject the edge identities into the literal vertex
+type, and the supplied equivalence to transport only cardinality.  No endpoint
+or physical-label compatibility is part of its statement.
+
+The second theorem places an all-link boundary convention, implicit real
+epsilon, `0 < epsilon`, and `epsilon <= 1` before the forest inputs.  Its
+conclusion is frozen as the same AE statement as the existing bridge theorem:
+the exact scalar `epsilon^(initialLinkUpsilon d * (H1.card : Real))` times the
+concrete selected-close product is at most the actual complete
+`Molecule.initialLinkFactor` after the supplied configuration map.
+
+Neither theorem constructs `L1`, its edge carrier, forest proof, carrier
+equivalence, `L2`, their union, the molecule, selected bridge, boundary
+convention, or configuration map.  The equivalence transports no endpoints,
+labels, distances, conventions, or product terms.  No support equality,
+no-isolated property, singleton realization, complete paper `L`, or carrier
+identification with `H0` is frozen.  The singleton premises instead force the
+forest-edge and equivalent remaining-link carriers to be empty.
+
+Contact remains AE.  The existing concrete tensor consumer and Main
+logarithmic threshold retain their original raw remaining-cardinality binders.
+No signed equation (5.79), allowed-far factor, sum, integral, cumulant,
+printed equation (5.81), Proposition 5.18, `B0` estimate, threshold,
+zero-time statement, Main endpoint, or Theorem 1 is frozen.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579MoleculeRemainingForestCarrier.lean`
+is frozen at 136 lines and 7038 bytes with SHA-256
+`2d22bbcc33c152b79138f219424335648826214a66170c72a9bdaa6dfc8744c6`.
+It has two direct imports, two public theorems, and no private declaration.
+Exactly those two public names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

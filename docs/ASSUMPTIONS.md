@@ -5138,3 +5138,44 @@ The source has SHA-256
 `5a8cfbd3fb5e3447f7c0f9a59acb92def9bc1ad8f2bda926c862105d22ad192f`
 and is 133 lines and 7433 bytes.  It has two direct imports, one public
 theorem, and no private declaration; only the public theorem is registered.
+
+## The remaining-cardinality proof now has an explicit forest boundary
+
+`remainingInitialLinks_card_le_H1_of_forestRealization` and
+`rpow_mul_selectedCloseProduct_ae_le_initialLinkFactor_of_forestRealization`
+are ordinary proved theorems and add no project axiom.  They replace a bare
+numeric cardinality hypothesis only when the caller supplies the exact
+paper-shaped representation data: a finite undirected multigraph on the
+literal `H1` vertex subtype, its `IsForest` proof, and an equivalence from the
+remaining molecule-link subtype to that forest's edge type.
+
+The first theorem also retains the selected-subcarrier bridge, hence the
+implicit certified output, molecule, well-formedness proof, and normalized
+labeling.  It derives the cardinality inequality solely from foresthood and
+the carrier equivalence.  The second theorem additionally requires an
+all-link boundary convention and exactly `0 < epsilon` and `epsilon <= 1`.
+It then reuses the existing AE scalar-times-selected-close comparison without
+adding a dimension or positive-cardinality premise.
+
+The new forest carrier is not hidden existence data.  No theorem constructs
+its edge type, `Fintype` instance, graph, forest proof, or equivalence.  The
+equivalence is not endpoint compatibility and contains no label, distance,
+boundary, or factor transport.  The selected subcarrier is not assumed to be
+the paper's `L2`; no `L1 union L2`, complete `L`, support equality, or
+no-isolated statement is assumed.  Foresthood on the literal vertex type
+allows isolated vertices; for singleton `H1` the premises force the edge and
+remaining-link carriers to be empty rather than manufacture a supported
+union.
+
+The almost-everywhere qualifier and contact ambiguity remain.  No map
+measurability, sign, allowed-far factor, retained tensor, external/ambient
+factor, sum, integral, cumulant, printed (5.81), Proposition 5.18, `B0`
+estimate, epsilon threshold, zero-time result, Main endpoint, or Theorem 1 is
+assumed or proved.  Existing downstream theorem signatures continue to take
+their explicit raw remaining-cardinality proof until a separate exact variant
+is frozen.
+
+The source has SHA-256
+`2d22bbcc33c152b79138f219424335648826214a66170c72a9bdaa6dfc8744c6`
+and is 136 lines and 7038 bytes.  It has two direct imports, two public
+theorems, and no private declaration; only the public theorems are registered.
