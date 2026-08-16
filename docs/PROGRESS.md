@@ -13128,3 +13128,67 @@ SHA-256
 253 lines, and 12859 bytes.  It has two direct imports, six public
 declarations, and no private declaration; exactly the six public names are
 registered.
+
+## The concrete unordered Penrose multiplier now has physical event factors
+
+The unordered-construction checkpoint above deliberately stopped before
+specializing its selected and allowed products to the physical relations in
+Proposition 5.18.  The new
+`Proposition518Equation579UnorderedPenrosePhysicalFactors` checkpoint closes
+that representation seam for one certified output of the already fixed
+concrete specification.  It introduces no abstract edge carrier, forest
+type, possible-edge finset, realization, or Penrose specification premise.
+
+`equation579UnorderedPenroseEdgeDistance` evaluates the distance between the
+position projections of the two complement labels represented by one
+concrete unordered edge.  `equation579UnorderedPenroseCloseEvent` is the
+non-strict relation `distance <= epsilon`, and
+`equation579UnorderedPenrosePrintedFarEvent` is the printed non-strict
+relation `epsilon <= distance`.  These definitions map the relations in
+(5.72)--(5.73) on printed page 54 to the selected and allowed factors in
+(5.76)--(5.79) on printed page 55.
+
+For a literal `H1`, one certified output in the concrete specification's
+selection range, and positive epsilon,
+`equation579UnorderedPenroseFixedMultiplier_ae_eq_printedPhysicalFactors`
+identifies the existing fixed multiplier almost everywhere with
+`(-1)^(H1.card + selected.card)` times the exact selected-close product and
+the exact allowed printed-far product.  The selected set, forbidden set,
+allowed set, signs, and finite-product multiplicities are unchanged.  Empty
+selected or allowed carriers are included through their ordinary unit
+products; no positive dimension or positive particle-number premise is
+inserted.
+
+The almost-everywhere qualifier cannot be strengthened pointwise by this
+route.  The multiplier contains the Boolean complement of the non-strict
+close event, which is zero at exact contact, whereas the paper's printed
+non-strict far indicator is one there.  Positive epsilon makes each fixed
+contact sphere null, and finiteness transports that equality through the
+allowed product.  Thus the contact seam is closed at exactly AE/integral
+strength, not by silently choosing a pointwise branch.
+
+The paper writes spatial variables `x` on printed page 54 and phase variables
+`z` on printed page 55.  Lean consistently takes the position projection of
+the full `PaperConfiguration`; this is an explicit implementation
+interpretation and does not resolve the source notation ambiguity.  The
+unordered-pair convention, noncanonical edge order, internal threshold, and
+literal finite selection range also remain implementation choices.
+
+This checkpoint does not identify the factors with
+`Molecule.initialLinkFactor`, choose the paper's `L2`, prove that all forests
+occur or eliminate isolated vertices, construct the external, cross, or
+tensor factors of (5.79), identify its unsubscripted `H` with `H0` or `H1`,
+or form the signed sums over outputs and retained subsets.  It proves no
+individual cumulant identity, Proposition 5.18 estimate, layer-zero analytic
+bound, smallness threshold, zero-time result, Main conclusion, or Theorem 1.
+The next non-tautological frontier is a fixed-output/signed-cumulant consumer
+that combines these physical factors with the remaining literal carriers
+without inferring termwise facts from an aggregate equality.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation579UnorderedPenrosePhysicalFactors.lean`
+has SHA-256
+`abd029cac141b7b5b571d7036676ca68e2ada6f8f28111336286cfb2a183e0b1`,
+285 lines, and 13183 bytes.  It has three direct imports, four public
+declarations, and seven private implementation declarations; only the four
+public names are registered.

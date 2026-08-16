@@ -2302,6 +2302,65 @@ It has two direct imports, six public declarations, and no private
 declaration.  Exactly the six public names above enter the blueprint and
 axiom registries.
 
+## Concrete unordered equation-(5.79) physical-factor freeze
+
+The following declarations are frozen:
+
+- `Boltzmann.Estimates.equation579UnorderedPenroseEdgeDistance`;
+- `Boltzmann.Estimates.equation579UnorderedPenroseCloseEvent`;
+- `Boltzmann.Estimates.equation579UnorderedPenrosePrintedFarEvent`;
+- `Boltzmann.Estimates.equation579UnorderedPenroseFixedMultiplier_ae_eq_printedPhysicalFactors`.
+
+Their source map is the initial-link/contact relations in (5.72)--(5.73) on
+printed page 54 and the retained-set, selected-edge, allowed-edge, and sign
+factors in (5.76)--(5.79) on printed page 55.  The first definition evaluates
+the distance between the position projections of the two labels in one
+concrete non-diagonal unordered complement edge.  The two event definitions
+freeze respectively `distance <= epsilon` and `epsilon <= distance`, with
+both inequalities non-strict exactly as printed.
+
+The theorem quantifies `{d s}`, then `H1 : PaperLabelSubset s`, one output
+certified to lie in the range of the concrete unordered specification,
+`epsilon`, and `0 < epsilon`.  Its conclusion is an almost-everywhere equality
+on `PaperConfiguration d s` with respect to volume.  The right side preserves
+the exact sign exponent `H1.card + selected.card`, the selected-close product,
+and the allowed printed-far product.  The possible, selected, forbidden, and
+allowed edge finsets are unchanged.
+
+No abstract `Edge`, `Forest`, `E`, realization, specification, or event
+premise enters the public theorem.  Its output is nevertheless one member of
+the concrete construction's literal finite selection range; the theorem does
+not identify that range with all source forests or choose a paper `L2`.
+Empty selected or allowed carriers are included without new nonemptiness
+premises.
+
+The AE qualifier is part of the frozen statement.  At exact contact the
+Boolean complement of the close indicator is zero but the printed non-strict
+far indicator is one, so no corresponding pointwise equality is frozen.
+Positive epsilon and contact-sphere nullity justify only the AE transport,
+which is then lifted through the finite allowed product.
+
+Lean interprets the paper's position variables `x` on printed page 54 and
+phase variables `z` on printed page 55 by taking the position projection of
+the complete `PaperConfiguration`.  The statement does not claim that this
+resolves the source notation ambiguity.  It also does not freeze the
+unordered convention, noncanonical edge order, internal threshold, or finite
+selection range as the paper's intended representation.
+
+No equality with `Molecule.initialLinkFactor`, tensor-carrier choice,
+external or cross factor, signed sum over outputs or retained subsets,
+individual cumulant identity, full equation (5.79), Proposition 5.18,
+layer-zero analytic bound, zero-time result, Main endpoint, or Theorem 1 is
+frozen.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579UnorderedPenrosePhysicalFactors.lean`
+is frozen at 285 lines and 13183 bytes with SHA-256
+`abd029cac141b7b5b571d7036676ca68e2ada6f8f28111336286cfb2a183e0b1`.
+It has three direct imports, four public declarations, and seven private
+implementation declarations.  Exactly the four public names above enter the
+blueprint and axiom registries; no private name does.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
