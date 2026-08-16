@@ -5254,6 +5254,76 @@ The source is 131 lines and 6089 bytes, with two imports, three public
 declarations, and no private declaration.  Exactly the three public names
 enter both registries in source order.
 
+## Proposition 5.18 concrete-signed canonical-`H0` terminal
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantConcreteSignedTerminal.lean`.
+Its two direct imports, in source order, are:
+
+- `Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMajorantIntegral`;
+- `Boltzmann.Main.Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge`.
+
+Its sole public declaration is
+`Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_allH0FAZeroRetainedBranchCount_add_rpow_of_concreteSigned_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales`.
+The module has no private declaration.
+
+The theorem freezes
+
+```text
+d, L, beta, A, targetRate, 2 <= d, 0 < beta, targetRate < d
+```
+
+before one positive threshold.  Afterwards it retains final time and its
+nonnegativity, compatible parameters, exact `L`, epsilon below threshold,
+dependency data, class and integral realizations, equation (3.16), initial law
+and flow matches, equations (3.15) and (3.18), layer-zero and empty-cumulant
+premises, time-dependent density, paper solution, and Maxwellian estimate.
+
+Immediately after those solution premises, and before the current sector
+binder, it freezes the supplied global
+`Proposition518Equation579ConcreteSignedCumulantRepresentation` with
+coefficient
+
+```text
+fun _s H0 H1 _F z =>
+  equation579AmbientSeriesRealCoefficient data H0 H1 z.
+```
+
+That placement reflects that the predicate ranges over every admissible
+sector and every target, including the empty target.  It is stronger than the
+nonempty-target family consumed downstream.  The implementation coefficient
+freezes the explicit choice `H = H0`; no paper-level identification of the
+unsubscripted `H` in equation (5.79) is frozen.
+
+After the global premise come the current `s`, the retained explicit lower
+bound `1 <= s`, the logarithmic range, and the dependent bottom-forest source
+family.  The proof derives, rather than assumes,
+`s <= parameters.A 0` from the logarithmic range and dimension compatibility.
+The same `parameters.epsilon` is frozen in the global representation,
+majorant, overlap estimate, and conclusion.
+
+The exact conclusion is
+
+```text
+correlationErrorL1 ... <=
+  ENNReal.ofReal (equation579AllNonemptyH0RetainedBranchCount s)
+    + ENNReal.ofReal (parameters.epsilon ^ targetRate).
+```
+
+No global representation, source family, solution, or Maxwellian estimate is
+constructed, and no termwise equality is inferred from an aggregate identity.
+The exact count is finite but no epsilon-small estimate is frozen, so this is
+not a decaying zero-time rate.  No complete equation (5.82), Proposition 5.18,
+full paper rate, or Theorem 1 is frozen.
+
+The source map is equation (3.16), printed page 34; equations (5.79)--(5.82),
+printed pages 55--56; and the Step-5 excluded-overlap estimate, printed page
+62.  Review evidence dated 2026-08-16 is SHA-256
+`7d718f6046c692bf54ef86e3a00ebe1688f7e05430ce230492f1703e9611b7e0`.
+The source is 131 lines and 6840 bytes, with two imports, one public
+declaration, and no private declaration.  Exactly the public name enters both
+registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

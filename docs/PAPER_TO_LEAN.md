@@ -5352,3 +5352,38 @@ Its two direct imports are the existing concrete-signed `H0` cumulant boundary
 and canonical-`H0` cumulant magnitude consumer.  It has three public
 declarations and no private declaration; exactly the three public names enter
 both registries in source order.
+
+### Concrete-signed canonical-`H0` zero-time terminal
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (3.16), printed page 34; equations (5.79)--(5.82), printed pages 55--56; and the Step-5 excluded-overlap estimate, printed page 62 | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_allH0FAZeroRetainedBranchCount_add_rpow_of_concreteSigned_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales` | Replaces the endpoint's nonempty-target representation family by one supplied stronger global concrete-signed representation and retains the finite branch count plus epsilon-power conclusion. |
+
+The global representation premise is placed after the paper solution and
+Maxwellian estimate but before the current sector binder because it quantifies
+over all admissible sectors.  It also covers every target, including the empty
+target, and is therefore stronger than the nonempty-target family consumed by
+the inherited endpoint.
+
+The theorem retains the explicit lower-sector hypothesis `1 <= s`.  From the
+logarithmic range and dimension compatibility it derives the separate upper
+cap `s <= parameters.A 0`, then applies the representation bridge for every
+nonempty target.  The canonical coefficient makes the implementation choice
+`H = H0`; it does not assert that equation (5.79) makes this identification.
+The same `parameters.epsilon` occurs in the concrete-signed representation,
+the molecule majorant, the excluded-overlap estimate, and the conclusion.
+
+No representation, source family, paper solution, or Maxwellian estimate is
+constructed, and no termwise equality is inferred from an aggregate identity.
+The exact branch count is finite but has no epsilon-small estimate, so the
+count-plus-power conclusion is not a decaying zero-time rate.  The module
+proves no complete equation (5.82), Proposition 5.18, full paper rate, or
+Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantConcreteSignedTerminal.lean`
+is frozen at 131 lines and 6840 bytes with SHA-256
+`7d718f6046c692bf54ef86e3a00ebe1688f7e05430ce230492f1703e9611b7e0`.
+Its two direct imports are the finite canonical-`H0` majorant-integral module
+and the canonical-`H0` representation bridge.  It has one public declaration
+and no private declaration; exactly that public name enters both registries.

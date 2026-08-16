@@ -6951,3 +6951,46 @@ printed page 56.  The source has SHA-256
 and is 131 lines and 6089 bytes.  Its two direct imports are the existing
 concrete-signed `H0` cumulant boundary and canonical-`H0` cumulant magnitude
 consumer.  It has three public declarations and no private declaration.
+
+## The concrete-signed terminal retains the stronger global premise
+
+The sole public theorem in
+`Proposition518Equation579H0FAZeroCumulantConcreteSignedTerminal` is an
+ordinary proved Lean theorem and adds no project axiom.  The module has no
+private declaration; exactly that public name enters both registries.
+
+The theorem replaces the family of supplied nonempty-target
+`RepresentationAt` premises in the finite count-plus-power endpoint by one
+supplied `Proposition518Equation579ConcreteSignedCumulantRepresentation`.
+That replacement premise is structurally stronger: it ranges over every
+admissible particle sector and every target, including the empty target.  It
+uses the explicit implementation choice `H = H0` in the canonical ambient-
+series coefficient and the same `parameters.epsilon` as the majorant,
+excluded-overlap estimate, and conclusion.
+
+Because the global predicate is independent of the current sector, it occurs
+after the supplied paper solution and Maxwellian estimate and before the
+sector binder.  The theorem retains the inherited explicit hypothesis
+`1 <= s`.  It derives `s <= parameters.A 0` from the logarithmic range and
+dimension compatibility before projecting the global predicate to every
+nonempty target.
+
+The threshold dependencies and all other inherited binders remain unchanged.
+The exact conclusion bounds the generated zero-time correlation error by
+`ENNReal.ofReal (equation579AllNonemptyH0RetainedBranchCount s)` plus
+`ENNReal.ofReal (parameters.epsilon ^ targetRate)`.
+
+No declaration constructs or proves inhabitance of the global representation,
+source family, paper solution, or Maxwellian estimate.  No termwise identity
+is inferred from an aggregate equality.  The exact branch count is finite but
+is not proved epsilon-small, so the conclusion is finite but not a decaying
+zero-time rate.  The module proves no complete equation (5.82), Proposition
+5.18, full paper rate, or Theorem 1.
+
+The source map is equation (3.16), printed page 34; equations (5.79)--(5.82),
+printed pages 55--56; and the Step-5 excluded-overlap estimate, printed page
+62.  The source has SHA-256
+`7d718f6046c692bf54ef86e3a00ebe1688f7e05430ce230492f1703e9611b7e0`
+and is 131 lines and 6840 bytes.  Its two direct imports are the finite
+canonical-`H0` majorant-integral module and the canonical-`H0` representation
+bridge.  It has one public declaration and no private declaration.
