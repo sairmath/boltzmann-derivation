@@ -12600,12 +12600,16 @@ page 55.  The Main endpoint additionally reuses Theorem 1 equation (1.17),
 Definition 1.6(3) equation (1.32), and the corrected candidate threshold
 route around (5.81)--(5.82) on printed page 56.
 
-This is still an ambient candidate boundary, not the full equation-(5.79)
-integrand or equality.  It constructs no `H0`, `L2`, Penrose map, forest,
-sign, allowed graph, initial cumulant, or retained tensor factor.  It does not
-prove the pointwise identities (5.76)--(5.77), repair the non-strict contact
-overlap, decide the printed `z` versus position notation, identify `f^A(0)`
-with `f0`, or connect the candidate to an actual cumulant or correlation.
+At that checkpoint this was still an ambient candidate boundary, not the full
+equation-(5.79) integrand or equality.  It constructed no `H0`, `L2`, Penrose
+map, forest, sign, allowed graph, initial cumulant, or retained tensor factor.
+The later fixed-output checkpoint below now supplies a conditional abstract
+Penrose sign and multiplier for one explicitly supplied map output; it still
+constructs none of those paper objects or the retained tensor.  The ambient
+checkpoint does not prove the pointwise identities (5.76)--(5.77), repair the
+non-strict contact overlap, decide the printed `z` versus position notation,
+identify `f^A(0)` with `f0`, or connect the candidate to an actual cumulant or
+correlation.
 The full-ambient dependence exposes rather than resolves the paper's carrier
 problem when complement vertices are absent from `p(L2)`.  The explicit cover
 is still constructible in the current representation exactly for `d <= 4`,
@@ -12729,3 +12733,61 @@ The reviewed source
 has SHA-256
 `7b0af68f86571e78d474db823a768b3203feb03dc41f83d02b728225b295f1ef`,
 82 lines, and 3978 bytes.
+
+## One fixed abstract Penrose output now factors through ambient coverage
+
+Printed page 55, equations (5.75)--(5.80), first separates the retained labels,
+expands the complementary nonoverlap indicator with a Penrose map, and then
+prints a later relaxation of the tail-coverage product.  This checkpoint
+retains the original coverage product on the left-hand side of (5.80) through
+the ambient series; it does not state or consume the separate candidate
+inequality.  Printed page 56 begins the subsequent scalar estimate (5.81),
+which this checkpoint also does not consume.
+`equation579FixedPenroseMultiplier`
+freezes the finite scalar attached to one such output.  Its inputs are an
+arbitrary finite edge set `E`, an arbitrary output type, an explicit
+`PenroseMapSpecification E Forest`, one certified output in the
+specification's finite range, and an arbitrary event predicate.  The scalar
+keeps exactly the sign
+`(-1)^(retainedCard + card specification.selected)`, the selected-event
+product, and the strict-complement product over
+`penroseAllowedSet E selected forbidden`.
+
+`grandCanonicalWeightedEquation579FixedPenroseAbsoluteCoverageSeries` places
+the absolute value of that multiplier between the already frozen external
+retained/cross indicator and the complete ambient grand-canonical coverage
+core.  Thus the same inverse partition function, all natural tail sectors,
+inverse factorials, activities, nonoverlap domains, coverage products, and
+product densities remain visible.  The selected-factor bound
+`grandCanonicalWeightedEquation579FixedPenroseAbsoluteCoverageSeries_le_selected_mul_ambient`
+drops only the allowed-edge factors.  The coarser
+`grandCanonicalWeightedEquation579FixedPenroseAbsoluteCoverageSeries_le_ambient`
+drops the selected factors as well.  Both statements are finite zero-one
+algebra followed by ENNReal monotonicity; they add no convergence, finiteness,
+or smallness premise.
+
+This closes only the fixed abstract-output multiplier seam that the preceding
+ambient checkpoint had left open.  The `PenroseMapSpecification`, edge and
+output carriers, certified range output, selected and forbidden sets, and
+event predicate all remain explicit inputs.  The type parameter named
+`Forest` carries no acyclicity theorem, and no result identifies its output
+with the paper's `L2`, its selected product with `1_L2`, or its allowed set
+with the printed `AL(L2)`.  In particular, the library still does not decide
+the paper's ordered/unordered/diagonal edge carrier, construct `H0`, prove
+`H0 = H1 union p(L2)`, or sum over retained subsets or Penrose outputs.
+
+Taking an absolute value intentionally discards sign cancellation.  The
+generic event does not resolve the physical contact convention or the
+printed `z`/position ambiguity, and the strict complementary factor does not
+repair the paper's non-strict contact seam pointwise.  The retained tensor
+`(f^A(0))^{tensor H1}` remains absent, so these declarations do not bound the
+complete fixed summand of (5.79).  They prove no pointwise equation (5.77),
+full signed equation (5.79), cumulant or forest expansion, Proposition 5.18,
+`ZeroTimeCorrelationBound`, threshold, or Theorem 1 conclusion.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation579FixedPenroseCoverage.lean` has
+SHA-256
+`f8f0a4be97b017790ba935c3d0094f103a6d64df759ca0c98809cd3167e56a7d`,
+329 lines, and 16020 bytes.  It exposes four public declarations and three
+private finite-product helpers; only the public declarations are registered.
