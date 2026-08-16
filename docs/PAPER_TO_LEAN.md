@@ -4469,3 +4469,62 @@ Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient`.  It has
 five public theorems and three private implementation theorems; exactly the
 five public names enter both registries in source order.
+
+### Canonical-H0 particle-number series for the real coefficient
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The fixed-`n` coefficient and finite signed Penrose sum in (5.74)--(5.79), printed page 55 | `Boltzmann.Estimates.equation579H0FilteredFixedNRealCoefficientSum` | Inserts the honest real coefficient into the exact canonical-`H0` Boolean-multiplier sum, constant in the certified output and using the same epsilon. |
+| The particle-number series in the same displays | `Boltzmann.Estimates.summable_equation579H0FilteredFixedNRealCoefficientSum` | Proves real summability in `n` for each fixed `H`, `H0`, and full ambient configuration, under equation (3.16). |
+| The n-summed common coefficient in (5.74)--(5.79), printed page 55 | `Boltzmann.Estimates.equation579AmbientSeriesRealCoefficient` | Takes `toReal` of the complete native initial-density tensor on `H` times the ambient external-coverage series on `H1`. |
+| The canonical-`H0` regrouping in (5.78)--(5.79), printed page 55 | `Boltzmann.Estimates.equation579H0FilteredAmbientSeriesSum` | Inserts that ambient coefficient into the exact Boolean-multiplier finite sum. |
+| The printed factors in (5.79), printed page 55 | `Boltzmann.Estimates.equation579H0FilteredAmbientSeriesPrintedSum` | Uses the same finite indices and coefficient with the printed sign, selected-close product, and allowed-far product. |
+| The finite regrouping and particle-number series in (5.74)--(5.79), printed page 55 | `Boltzmann.Estimates.tsum_equation579H0FilteredFixedNRealCoefficientSum_eq_ambientSeriesSum` | Commutes the summable `n`-series with the finite retained-subset and certified-output sums and identifies the result pointwise with the exact ambient-series sum. |
+| The contact-boundary interpretation of the factors in (5.79), printed page 55 | `Boltzmann.Estimates.tsum_equation579H0FilteredFixedNRealCoefficientSum_ae_eq_ambientSeriesPrintedSum` | Replaces the exact multiplier by the printed physical factors almost everywhere after the exact series assembly. |
+
+The fixed-sector definition quantifies implicit `d`, `s`, and parameters,
+then explicit dependent data, independent tensor carrier `H`, target carrier
+`H0`, tail number `n`, and full configuration `z`.  The summability theorem
+adds implicit class enumerations and integral realizations and takes explicit
+equation-(3.16) proof `h316`, followed by `H`, `H0`, and `z`.
+
+The ambient coefficient takes data, `H`, retained carrier `H1`, and full
+`z`.  The exact and printed ambient sums replace `H1` by target `H0` at their
+public boundary; internally they still sum over every literal `H1` and the
+certified concrete output range.  The exact `tsum` theorem takes `h316`, `H`,
+`H0`, and `z`.  The final AE theorem has the same inputs except that `z` is
+bound by almost-everywhere equality.
+
+Summability is established before the countable series is commuted with the
+two finite sums.  For each `H1`, the predecessor theorem supplies the exact
+real `tsum` as the complete native tensor-times-ambient-series product's
+`toReal`.  The printed conclusion then invokes the existing finite physical-
+factor theorem on that same coefficient; no fixed-sector assertion is
+recovered from the aggregate equality.
+
+This is only the concrete canonical output range and does not identify it
+with every forest used in the paper.  It chooses no `H`, proves no equality
+with `H0` or `H1`, and establishes no factorization through `z_H0`.  It
+constructs no paper `L1`, complete `L1 union L2`, support equality,
+no-isolated forest, individual cumulant identity, or finite `H0` cumulant
+aggregate.
+
+The statements are pointwise series algebra and provide no ambient or joint
+measurability, coefficient integrability, dominated convergence, or
+sum--integral interchange.  They do not expose the literal real epsilon
+exponent or the printed `f^A(0)` tail integrand.  Consequently this is not
+full signed (5.79), estimate (5.71), the comparison (5.80), printed (5.81),
+full printed (5.82), Proposition 5.18, the `B0` estimate, a zero-time bound,
+or Theorem 1.  Equations (5.70)--(5.72) on printed page 54 and the later
+steps on printed pages 55--56 remain open.  Earlier coefficient, signed-H0,
+cumulant-boundary, bottom-forest, spatial-density, Maxwellian, and
+`B0`/cover declarations retain their signatures.
+
+The source is frozen at 352 lines and 16136 bytes with SHA-256
+`ee33353b5a465bfd191a61654f7e40bc4d4ff124bbbe85cf5e7a390e3a9ef7df`.
+Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability`
+and
+`Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseH0FilteredSignedSum`.
+It has seven public declarations and six private implementation theorems;
+exactly the seven public names enter both registries in source order.

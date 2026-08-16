@@ -15,19 +15,22 @@ its older example.
 ### Current checkpoint and verification status
 
 The current staged integration descends directly from the clean verified
-predecessor `d66cc3f87b9a2752b750f548dea474378b382daf`
-(`Make the fixed-n equation-(5.79) coefficient honest over Real`).  The
-authoritative source and its eight integration companions form an exact-nine-
-path verified checkpoint.  No current checkpoint commit exists.
+predecessor `1e01507c7d53af6b3987c41fa6dade48fdf38c14`
+(`Sum fixed-n equation-579 coefficients`).  The authoritative source and its
+eight integration companions form an exact-nine-path verified checkpoint.  No
+current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579FixedNRealCoefficientSummability.lean`,
+`Boltzmann/Estimates/Proposition518Equation579H0FilteredRealCoefficientSeries.lean`,
 SHA-256
-`26262197ea62ff54d4617398565320334848b5b80e1644f90895a910ec9d45c7`,
-414 lines and 19038 bytes.  Its sole direct import is
-`Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient`.  It has
-five public theorems and three private implementation theorems.  Exactly the
-five public names enter the
+`ee33353b5a465bfd191a61654f7e40bc4d4ff124bbbe85cf5e7a390e3a9ef7df`,
+352 lines and 16136 bytes.  It has two direct imports, in order:
+
+1. `Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability`;
+2. `Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseH0FilteredSignedSum`.
+
+It has four public definitions, three public theorems, and six private
+implementation theorems.  Exactly the seven public names enter the
 declaration and axiom registries in source order; no private name is
 registered.  The other checkpoint paths are the generated umbrella, those
 two registries, the four chronological documentation ledgers, and this
@@ -36,12 +39,12 @@ handoff.
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,391 build jobs;
-- 735 umbrella modules and 736 trust-audited Lean files;
-- a 735-module/1,391-internal-edge import DAG;
-- 4,814 axiom-audited declarations using only
+- 9,392 build jobs;
+- 736 umbrella modules and 737 trust-audited Lean files;
+- a 736-module/1,393-internal-edge import DAG;
+- 4,821 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 6,967 blueprint declarations;
+- 6,974 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -53,24 +56,22 @@ reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The exact real common coefficient from equation (5.79) is now summable over
-the particle number for each fixed independent tensor carrier `H`, retained
-carrier `H1`, and full ambient configuration `z`, under the existing
-equation-(3.16) premise.  Each term is bounded by the retained tensor,
-inverse-partition and complete external prefactor times `activity^n / n!`,
-and the complete real `tsum` has the corresponding exponential majorant.
+The honest fixed-sector coefficient is now inserted into the exact concrete
+canonical-`H0` Boolean-multiplier sum.  Under equation (3.16), its signed
+finite sum is summable over the particle number for each fixed independent
+tensor carrier `H`, target `H0`, and full ambient configuration `z`.
 
-More strongly, `ENNReal.ofReal` of that real `tsum` is exactly the native
-initial-density tensor times the existing
-`grandCanonicalWeightedEquation579PaperExternalCoverageSeries`.  Its real
-companion takes `toReal` of that complete native product.  The inverse
-partition and external factors remain visible; the proof performs no silent
-normalization cancellation and no sum--integral interchange.
+Absolute convergence permits the `n`-series to commute with the finite sums
+over retained carriers and certified outputs.  The result is pointwise equal
+to the canonical-`H0` sum carrying the complete native tensor-times-ambient-
+series coefficient's `toReal`.  Replacing the exact Boolean multiplier by
+the printed selected-close and allowed-far factors gives the corresponding
+almost-everywhere identity; contact prevents pointwise equality.
 
-This historicalizes the particle-number summability gap only pointwise in
-`z`.  Ambient and joint measurability, coefficient integrability, dominated
-convergence, and every interchange between the countable sum and an ambient
-integral remain open.  There is no uniform bound in `z`, `H`, or `H1`.
+This historicalizes only the particle-number interchange with the finite
+concrete canonical-`H0` algebra.  It does not exchange the countable sum with
+an integral.  Ambient and joint measurability, coefficient integrability,
+dominated convergence, and uniform control in `z`, `H`, or `H0` remain open.
 
 The printed tensor carrier `H` is not chosen or equated with `H0` or `H1`, and
 the ambient coefficient is not proved to factor through `z_H0`.  The concrete
@@ -78,10 +79,11 @@ range is not identified with all paper forests, and no paper `L1`, complete
 `L1 union L2`, support equality, or no-isolated forest follows.  Full signed
 (5.79), estimate (5.71), (5.80), printed (5.81), full printed (5.82),
 Proposition 5.18, the missing `B0` estimate, the zero-time bound, and Theorem 1
-remain open.  The next honest theorem-facing milestone must preserve the
-independent `H` and full-ambient-`z` seams while relating this coefficient to
-the canonical-`H0` signed sum or proving the missing ambient analytic
-boundary; the individual cumulant representation is still not available.
+remain open.  The literal real epsilon exponent and printed `f^A(0)` tail
+integrand are also not exposed here.  The next honest theorem-facing
+milestone must preserve the independent `H` and full-ambient-`z` seams while
+proving the missing individual cumulant representation or ambient analytic
+boundary.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
