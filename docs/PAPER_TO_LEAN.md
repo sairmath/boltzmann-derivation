@@ -4856,3 +4856,28 @@ Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient`.
 It has five public declarations and one private implementation theorem;
 exactly the five public names enter both registries in source order.
+
+### Canonical-H0 weighted selected-edge majorant
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The equation-(5.72) weighted initial-link factor, printed page 54, on the selected carrier retained in (5.77) and (5.79), printed page 55 | `Boltzmann.Estimates.equation579H0RestrictedWeightedSelectedMajorant` | Defines the finite canonical-`H0` sum with the corrected coefficient times the weighted product on the exact selected-edge subtype.  The boundary convention is a dependent family of `H1`, certified `F`, and selected edge. |
+| Positivity of the weighted finite majorant | `Boltzmann.Estimates.equation579H0RestrictedWeightedSelectedMajorant_nonnegative` | Proves nonnegativity using positivity of every `initialLinkDistanceFactor`, including empty products and zero filter branches. |
+| The contact-boundary passage from the selected close product in (5.77) toward the weighted factor used around (5.82), printed page 56 | `Boltzmann.Estimates.equation579H0RestrictedSelectedMajorant_ae_le_weightedSelectedMajorant` | Uses nested finite AE aggregation over every literal `H1` and certified `F`, then passes the fixed-output inequality through the nonnegative coefficient and finite sums. |
+| The absolute canonical equation-(5.79) ambient sum toward the weighted selected structure | `Boltzmann.Estimates.abs_equation579H0FilteredAmbientSeriesSum_ae_le_weightedSelectedMajorant` | Composes the predecessor's pointwise absolute selected-majorant bound with the new AE weighted comparison.  Its left side remains the exact ambient-series sum, not a represented cumulant. |
+
+Every occurrence uses the same `parameters.epsilon`; `H`, `H0`, `H1`, `F`,
+the canonical filter, and the full ambient configuration retain their existing
+roles.  The proof lifts fixed-output AE input to a finite aggregate and never
+infers a termwise fact from an aggregate identity.
+
+This checkpoint supplies no molecule or subcarrier representation, normalized
+labels, endpoint forest, restricted-configuration locality, epsilon power,
+tail estimate (5.80)--(5.81), complete (5.82), `L1 union L2`, cumulant
+identity, Proposition 5.18, zero-time bound, or Theorem 1.
+
+The source is frozen at 229 lines and 10906 bytes with SHA-256
+`4526e590043158951ca4a0901781e1ce53431af3000a572b802196cec1616dac`.
+It has two direct imports, four public declarations, and no private
+declaration; exactly the four public names enter both registries in source
+order.

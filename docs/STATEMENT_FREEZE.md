@@ -4283,6 +4283,77 @@ The source is 335 lines and 15812 bytes, has one direct import, five public
 declarations, and one private implementation theorem.  Exactly the five
 public names enter the blueprint and axiom registries in source order.
 
+## Proposition 5.18 equation-(5.79) weighted selected-majorant boundary
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedWeightedMajorant.lean`.
+Its direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedSelectedMajorant`
+and
+`Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseWeightedSelectedFactor`.
+The four public declarations, in source and registry order, are:
+
+- `Boltzmann.Estimates.equation579H0RestrictedWeightedSelectedMajorant`;
+- `Boltzmann.Estimates.equation579H0RestrictedWeightedSelectedMajorant_nonnegative`;
+- `Boltzmann.Estimates.equation579H0RestrictedSelectedMajorant_ae_le_weightedSelectedMajorant`;
+- `Boltzmann.Estimates.abs_equation579H0FilteredAmbientSeriesSum_ae_le_weightedSelectedMajorant`.
+
+The definition quantifies `data H H0 hH boundary z`.  The boundary has the
+dependent type
+
+```text
+(H1 : PaperLabelSubset s) ->
+  (F : certified output for H1) ->
+  (edge : selected-edge subtype for F) ->
+    InitialLinkBoundaryConvention.
+```
+
+For each retained branch satisfying `h0Candidate = H0`, the summand is the
+unchanged `equation579H0RestrictedAmbientSeriesCoefficient` multiplied by
+the product, over that exact selected-edge subtype, of
+
+```text
+initialLinkDistanceFactor (boundary H1 F edge) d parameters.epsilon
+  (equation579UnorderedPenroseEdgeDistance z edge.1).
+```
+
+Otherwise it is zero.  The second declaration freezes nonnegativity of this
+complete finite sum.
+
+The third declaration states almost everywhere
+
+```text
+equation579H0RestrictedSelectedMajorant data H H0 hH z <=
+  equation579H0RestrictedWeightedSelectedMajorant
+    data H H0 hH boundary z.
+```
+
+It obtains all fixed-`H1,F` AE comparisons by nested `Finset.eventually_all`
+and then passes them through the nonnegative coefficient and finite sums.  The
+fourth declaration composes this result with the existing pointwise theorem
+and freezes
+
+```text
+abs (equation579H0FilteredAmbientSeriesSum data H H0 z) <=
+  equation579H0RestrictedWeightedSelectedMajorant
+    data H H0 hH boundary z
+```
+
+almost everywhere.  The direction, multiplication order, selected subtype,
+full ambient configuration, and single epsilon are frozen.
+
+The source map is equation (5.72), printed page 54; the selected product in
+(5.77) and its use in (5.79), printed page 55; and the weighted route toward
+(5.82), printed page 56.  No molecule/subcarrier/endpoint-forest witness,
+`H0` locality, epsilon power, (5.80)--(5.81), complete (5.82), `L1`, cumulant,
+Proposition 5.18, zero-time bound, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is the source hash
+`4526e590043158951ca4a0901781e1ce53431af3000a572b802196cec1616dac`.
+The source is 229 lines and 10906 bytes, has two direct imports, four public
+declarations, and no private declaration.  Exactly the four public names
+enter the blueprint and axiom registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

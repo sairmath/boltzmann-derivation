@@ -15,33 +15,35 @@ its older example.
 ### Current checkpoint and verification status
 
 The current staged integration descends directly from the clean verified
-predecessor `ef9f8d19ebfeed2714d3eced74241247390fb7b9`
-(`Add H0-restricted equation-579 coefficient`).  The authoritative source
-and its eight integration companions form an exact-nine-path verified
-checkpoint.  No current checkpoint commit exists.
+predecessor `c9224a4d67ac973db3d390091c7eb1ca93b5c8bc`
+(`Add H0-restricted selected majorant`).  The authoritative source and its
+eight integration companions form an exact-nine-path verified checkpoint.
+No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579H0RestrictedSelectedMajorant.lean`,
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedWeightedMajorant.lean`,
 SHA-256
-`70991939133ad4851b862014d3523e52ebb2b974a7cd055e7d08b1b68f1565f0`,
-335 lines and 15812 bytes.  Its sole direct import is
-`Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient`.
+`4526e590043158951ca4a0901781e1ce53431af3000a572b802196cec1616dac`,
+229 lines and 10906 bytes.  Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedSelectedMajorant`
+and
+`Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseWeightedSelectedFactor`.
 
-It has five public declarations and one private implementation theorem.
-Exactly the five public names enter the declaration and axiom registries in
-source order; the private helper is absent.  The other checkpoint paths are
+It has four public declarations and no private declaration.  Exactly the four
+public names enter the declaration and axiom registries in source order.  The
+other checkpoint paths are
 the generated umbrella, those two registries, the four chronological
 documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,399 build jobs;
-- 743 umbrella modules and 744 trust-audited Lean files;
-- a 743-module/1,403-internal-edge import DAG;
-- 4,857 axiom-audited declarations using only
+- 9,400 build jobs;
+- 744 umbrella modules and 745 trust-audited Lean files;
+- a 744-module/1,405-internal-edge import DAG;
+- 4,861 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,010 blueprint declarations;
+- 7,014 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -53,26 +55,25 @@ reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The original ambient coefficient is now proved exactly equal, under explicit
-`H subset H0` and `H1 subset H0`, to the corrected local coefficient times
-the outside-`H0` cross indicator.  The corrected coefficient is nonnegative,
-including its zero branch, without an equation-(3.16) premise.
+The new weighted majorant preserves every literal `H1`, every certified
+output `F`, the exact `h0Candidate = H0` filter, independent tensor carrier
+`H`, explicit `H subset H0`, full ambient `z`, and the same
+`parameters.epsilon`.  It replaces the selected-close product by the product
+of equation-(5.72) `initialLinkDistanceFactor`s on exactly the same selected
+subtype.  The equality convention is an explicit dependent family of `H1`,
+`F`, and selected edge.
 
-The new finite selected majorant sums every literal `H1` and every certified
-concrete output `F`, keeps the exact `h0Candidate = H0` filter, and multiplies
-the corrected coefficient by the selected non-strict close product using the
-same `parameters.epsilon`.  The final theorem applies finite triangle
-inequalities, drops the outside cross factor and allowed factors, and bounds
-the absolute exact canonical ambient-series sum by that nonnegative selected
-majorant.
+For every fixed `H1,F`, the existing contact-boundary theorem supplies an AE
+selected-close-to-weighted comparison.  Nested finite `eventually_all`
+combines those facts before nonnegative multiplication and the two finite
+sums.  Thus the direction is termwise to aggregate only.  Composition with
+the predecessor's pointwise absolute majorant yields an AE weighted bound for
+the exact canonical ambient-series sum.
 
-The selected product is deliberately retained because it is the factor
-needed later in the route from (5.77) toward the molecule-link estimate in
-(5.82).  It is still evaluated on the full ambient configuration.  Therefore
-the checkpoint proves no `Function.FactorsThrough` result for the selected
-majorant, multiplier, or complete finite sum.  It uses no printed-far
-almost-everywhere rewrite, contact-boundary theorem, weighted selected-edge
-estimate, or molecule realization.
+The product remains evaluated on the full ambient configuration and this
+checkpoint proves no `Function.FactorsThrough` result.  It constructs no
+molecule data, selected subcarrier, normalized labels, configuration map,
+distance compatibility, or endpoint-forest realization.
 
 The tensor carrier `H` remains independent and is related to `H0` only by the
 visible subset premise.  There is no aggregate-to-termwise inference,
