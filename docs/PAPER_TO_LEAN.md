@@ -3480,3 +3480,32 @@ The source is frozen at 84 lines and 3750 bytes with SHA-256
 `aeb7616098f26b67ea0bd49b7e52a8aff159d3f2c90bf7774dcab598b256e01e`.
 It has one public theorem and one private generic finite-label helper; only
 the public theorem enters the declaration registries.
+
+### Literal initial-series formulation of the zero-time boundary
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.3, equations (1.7)--(1.8), equation (1.11), and the zero-time case of equation (1.18) | `Boltzmann.Main.InitialSeriesZeroTimeCorrelationBound` | States the requested zero-time power bound directly on the complete literal initial-sector factorial series.  The outer `s` satisfies `1 <= s <= |log epsilon|`, while the inner natural tail index includes `n = 0`; all normalization, factorial, rescaling, comparison-product, and `absoluteDifference` factors are unchanged. |
+| The same sources, together with the generated initial-law representation | `Boltzmann.Main.zeroTimeCorrelationBound_iff_initialSeriesZeroTimeCorrelationBound` | For positive epsilon, `2 <= d`, the same normalized `f0`, and the supplied original-flow regularity, proves an exact equivalence with `Boltzmann.Main.ZeroTimeCorrelationBound` for the generated original grand-canonical evolution. |
+
+The predicate itself does not assume positivity of epsilon, a dimension
+bound, summability, or finiteness.  The equivalence introduces precisely the
+positive-epsilon, paper-dimension, and regularity data required by the
+generated-flow representation; it neither inserts nor removes an
+admissible-particle-number quantifier.  The ENNReal series is unsimplified and
+may be infinite, and the equality retains the established
+`absoluteDifference` behavior at infinity.
+
+This entry historicalizes only the former representation frontier.  The
+earlier closed-time checkpoint had left the sectorwise-AE/tail-series
+transport open; `ZeroTimeCorrelationRepresentation` subsequently proved it,
+and this module now exposes the exact source-facing predicate and iff.  It
+does not prove the analytic bound on that series.  No `B0` consequence,
+Proposition 5.18, forest/cumulant estimate, choice of the printed `H`/`H0`/`H1`
+carrier, threshold, zero-time rate, arbitrary-external-evolution statement,
+or full Main/Theorem-1 conclusion is obtained.
+
+The source is frozen at 82 lines and 3887 bytes with SHA-256
+`3c1ddef90e992906a39129f3414df9c8c15f4829f527f5b1fb36292372efe077`.
+It has two public declarations and no private declaration; both public names
+enter the declaration registries.

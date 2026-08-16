@@ -4684,3 +4684,42 @@ private.
 The source has SHA-256
 `aeb7616098f26b67ea0bd49b7e52a8aff159d3f2c90bf7774dcab598b256e01e`
 and is 84 lines and 3750 bytes.
+
+## The literal zero-time series boundary adds no analytic assumption
+
+`InitialSeriesZeroTimeCorrelationBound` is a definition of the outstanding
+analytic proposition, not a project axiom and not a proved estimate.  It
+spells out the Definition-1.3 initial sector law, equation-(1.11) complete
+factorial series, and equation-(1.18) error bound with the exact existing
+normalizations.  It quantifies `s` only after epsilon and `f0`, requires
+`1 <= s` and `(s : Real) <= |Real.log epsilon|`, and leaves the inner natural
+tail sum starting at `n = 0`.
+
+The proved theorem
+`zeroTimeCorrelationBound_iff_initialSeriesZeroTimeCorrelationBound` is a
+representation equivalence.  Its dependency order is positive epsilon, the
+normalized one-particle density, original hard-sphere regularity, and the
+paper premise `2 <= d`; the two propositions then contain their identical
+admissible-`s` quantifiers.  The proof consumes only the previously proved
+zero-time ENNReal equality for the generated original grand-canonical
+evolution.  It does not accept a new assumption or generalize to arbitrary
+external evolutions.
+
+The earlier open almost-everywhere/tail-series transport is now historical:
+`ZeroTimeCorrelationRepresentation` proved it, and this checkpoint gives the
+direct predicate and iff.  The unsimplified ENNReal `tsum` may still be
+infinite, no finite-value or summability hypothesis is hidden, and the
+existing `absoluteDifference` convention governs infinite values.  Neither
+side of the iff is proved here.
+
+Thus the `B0` cumulant estimate, Proposition 5.18 and its forest and carrier
+issues, identification of the unsubscripted `H` in (5.79) with the `H0` in
+(5.82) or any `H1`, the analytic series bound, a positive smallness threshold,
+allowed dependencies, an unconditional zero-time conclusion, and the full
+Main/Theorem-1 result remain ordinary proof obligations.  No trust-ledger row
+is added.
+
+The source has SHA-256
+`3c1ddef90e992906a39129f3414df9c8c15f4829f527f5b1fb36292372efe077`
+and is 82 lines and 3887 bytes.  It has two public declarations and no private
+declaration.

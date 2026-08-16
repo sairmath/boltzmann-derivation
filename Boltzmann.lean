@@ -597,6 +597,7 @@ import Boltzmann.Main.Proposition518InitialCloseUnion
 import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
 import Boltzmann.Main.StatementCandidate
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
+import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
 import Boltzmann.Molecule.AllODeletionNormalForm
 import Boltzmann.Molecule.AssociatedIntegral
 import Boltzmann.Molecule.AssociatedIntegralNaturality

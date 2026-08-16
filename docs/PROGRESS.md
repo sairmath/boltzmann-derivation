@@ -12840,3 +12840,51 @@ SHA-256
 `aeb7616098f26b67ea0bd49b7e52a8aff159d3f2c90bf7774dcab598b256e01e`,
 84 lines, and 3750 bytes.  It exposes one public theorem and one private
 generic finite-label helper; only the public theorem is registered.
+
+## The zero-time boundary is now frozen on the literal initial series
+
+Definition 1.3, equations (1.7)--(1.8), fixes the normalized initial sector
+densities.  Equation (1.11) forms the rescaled correlation by the complete
+factorial tail series, and equation (1.18) asks for its `L1` error relative to
+the tensor power of the Boltzmann datum.  The new predicate
+`InitialSeriesZeroTimeCorrelationBound epsilon f0` states that requested
+power bound directly on the literal initial-sector series.
+
+The predicate quantifies a natural `s`, then `1 <= s`, then
+`(s : Real) <= |Real.log epsilon|`.  Its outer particle number therefore
+starts at one, while its displayed inner `tsum` is still indexed by every
+natural `n`, including `n = 0`.  It preserves the exact inverse factorial,
+head--tail configuration append, initial-sector normalization, correlation
+rescaling, comparison product, `absoluteDifference`, and exponent
+`paperTheta d`.  It has no positivity, dimension, finiteness, or summability
+premise of its own.
+
+`zeroTimeCorrelationBound_iff_initialSeriesZeroTimeCorrelationBound` takes
+positive epsilon, the same normalized `f0`, the original hard-sphere
+regularity input, and `2 <= d`.  It uses the previously proved generated-flow
+representation to identify `ZeroTimeCorrelationBound` with the literal
+series predicate in both directions, without changing any admissible-`s`
+quantifier or bound.  This applies only to the generated original
+grand-canonical evolution, not to an arbitrary external evolution.
+
+Historically, the first conditional closed-time checkpoint still listed
+transport of the sectorwise almost-everywhere initial law through the tail
+and infinite series as open.  `ZeroTimeCorrelationRepresentation` later
+closed that representation seam, including its exact ENNReal error equality;
+this checkpoint now packages the resulting analytic obligation as a direct
+source-facing predicate and proves the exact equivalence.  It does not prove
+the predicate or `ZeroTimeCorrelationBound`.  The unsimplified ENNReal series
+may be infinite, and the equality may compare infinite values under the
+existing `absoluteDifference` convention.
+
+No `B0` initial cumulant estimate, Proposition 5.18, forest or carrier
+construction, analytic decay estimate, positive epsilon threshold, allowed
+dependency, zero-time rate proof, closed-time capstone without premises, or
+full Main/Theorem-1 conclusion follows.  In particular, the unresolved
+unsubscripted `H` in (5.79) versus `H0` in (5.82) is not selected or repaired.
+
+The reviewed source
+`Boltzmann/Main/ZeroTimeInitialSeriesBoundary.lean` has SHA-256
+`3c1ddef90e992906a39129f3414df9c8c15f4829f527f5b1fb36292372efe077`,
+82 lines, and 3887 bytes.  It exposes two public declarations and no private
+declaration; both public names are registered.
