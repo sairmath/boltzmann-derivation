@@ -2571,6 +2571,61 @@ is frozen at 183 lines and 9495 bytes with SHA-256
 It has two direct imports, one public theorem, and no private declaration.
 Exactly that public name enters the blueprint and axiom registries.
 
+## Concrete tensor-to-molecule logarithmic-range threshold freeze
+
+The source mapping is Definition 1.6(3), equation (1.32) on printed page 14,
+Proposition 3.25 equation (3.16) on printed page 34, equation (5.72) on
+printed page 54, the concrete fixed-output factors in equations
+(5.77)--(5.79) on printed page 55, and the final scalar absorption in equation
+(5.82) on printed page 56.  Equation (5.80) is inherited only through the
+already frozen ambient theorem; this freeze adds no new candidate-relaxation
+statement.  Exactly one public theorem is frozen:
+
+`Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_initialDensityProduct_mul_initialLinkFactor_of_cast_le_log_fixedScales`.
+
+Its outer order is `(d L : Nat)`, `(beta B0 : Real)`, `2 <= d`,
+`0 < beta`, and `0 <= B0`, followed by one `exists epsilon0 > 0`.  After the
+threshold come a `Proposition325Parameters`, `DimensionCompatible d`, exact
+`parameters.L = L`, and `parameters.epsilon <= epsilon0`; implicit dependent
+data, class enumerations, and integral realizations; the complete
+`Proposition325Equation316` premise; then implicit `s` and exactly
+`(s : Real) <= |Real.log parameters.epsilon|`.  There is no lower bound on
+`s` and no separate natural `H1.card <= parameters.A 0` premise.
+
+The remaining explicit order is independent `H` and `H1`, the gradient
+predicate, `LatticeBallsCover d`, the concrete initial-data assumptions using
+`data.initialOneParticleDensity`, one certified concrete output, the explicit
+molecule-subcarrier bridge, an all-link boundary convention, and the exact
+complement-cardinality bound.  The molecule, its well-formedness proof, and
+normalized labeling are implicit immediately before the bridge.  No public
+configuration precedes `epsilon0`; the proof forms the required
+all-configuration ambient bound only after fixing the common later inputs.
+
+The frozen conclusion is the same AE inequality as the conditional Estimates
+consumer: the unscaled concrete fixed-output tensor magnitude series is at
+most the initial-density product on `H` times `ENNReal.ofReal` of the actual
+complete molecule initial-link factor.  All epsilon occurrences use
+`parameters.epsilon`, and all density occurrences use the same dependency
+record.  The theorem constructs the uniform ambient premise internally but
+constructs none of the other later analytic, geometric, or representation
+inputs.
+
+The substantive lattice-cover premise and its all-dimensional obstruction
+remain.  No equality among `H`, `H1`, and `H0`, paper `L1`/`L2` carrier,
+support/no-isolated result, configuration-map regularity, or pointwise contact
+statement is frozen.  The magnitude carrier has already discarded sign and
+allowed-far information.  No signed equation (5.79), cancellation, output or
+retained-subset sum, individual cumulant identity, printed equation (5.81),
+Proposition 5.18, zero-time result, allowed-dependency theorem, or Theorem 1
+is frozen.
+
+The source
+`Boltzmann/Main/Proposition518Equation579ConcreteTensorMoleculeLogRangeThreshold.lean`
+is frozen at 133 lines and 7433 bytes with SHA-256
+`5a8cfbd3fb5e3447f7c0f9a59acb92def9bc1ad8f2bda926c862105d22ad192f`.
+It has two direct imports, one public theorem, and no private declaration.
+Exactly that public name enters the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

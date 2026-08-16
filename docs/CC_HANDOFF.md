@@ -16,29 +16,29 @@ module path and namespace substituted for its old `HardSphere` example.
 ### Current checkpoint and verification status
 
 The current integration descends directly from the clean verified predecessor
-`7435e7fb452ba4a4a3b83f446bd55ce35270afda`
-(`Bridge selected Penrose edges to molecule link factors`).  The new
+`4a6e080573507bd92ca37db6606e0c4ba421459a`
+(`Consume ambient bounds into molecule link factors`).  The new
 checkpoint commit cannot truthfully record its own not-yet-known hash; after
 checkout, obtain the
 authoritative current hash with `git log -1 --oneline`.  The former starting
 point `32b9f28` is historical and is no longer a continuation point.
 
-This exact nine-path working checkpoint adds the frozen source
-`Boltzmann/Estimates/Proposition518Equation579ConcreteTensorMoleculeInitialLinkConsumer.lean`,
+This exact nine-path verified checkpoint adds the frozen source
+`Boltzmann/Main/Proposition518Equation579ConcreteTensorMoleculeLogRangeThreshold.lean`,
 SHA-256
-`7fc3a2386ad01acb961f266420e3c04f065d21243aa0a3a5209029a4f9fda8af`,
-183 lines and 9495 bytes, together with its umbrella import, one public
+`5a8cfbd3fb5e3447f7c0f9a59acb92def9bc1ad8f2bda926c862105d22ad192f`,
+133 lines and 7433 bytes, together with its umbrella import, one public
 registration, four audit-ledger updates, and this handoff update.
 
 On this exact staged nine-path index, the root-owned single full verification
 passed with:
 
-- 9,375 build jobs;
-- 719 umbrella modules and 720 trust-audited Lean files;
-- a 719-module/1,359-internal-edge import DAG;
-- 4,771 axiom-audited declarations using only `Classical.choice`,
+- 9,376 build jobs;
+- 720 umbrella modules and 721 trust-audited Lean files;
+- a 720-module/1,361-internal-edge import DAG;
+- 4,772 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 6,924 blueprint declarations;
+- 6,925 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -49,6 +49,8 @@ predecessor or from source-local and pre-staging static checks.
 
 The immediate predecessor milestones leading into this checkpoint are:
 
+- `4a6e080` -- consume a supplied uniform ambient scalar together with the
+  selected product into one actual complete molecule initial-link factor;
 - `7435e7f` -- expose the conditional molecule-link subcarrier, exact complete
   factor split, and scalar-times-selected-close AE comparison;
 - `0f3c19a` -- combine the equation-(3.16) tensor, selected weighted factor,
@@ -126,7 +128,10 @@ of printed pages 54--56:
 14. a conditional fixed-output consumer which uses a pointwise
     ambient-series bound by that exact scalar and concludes the unscaled
     tensor magnitude is at most the initial-density product times the actual
-    complete molecule factor.
+    complete molecule factor;
+15. a fixed-scale Main wrapper which derives that pointwise ambient bound for
+    every configuration from the exact logarithmic particle range under one
+    earlier epsilon threshold and feeds it to item 14.
 
 The eighth item removes the former realization, specification, and forest
 premises under one visible implementation convention.  It does not prove
@@ -145,10 +150,13 @@ does not construct an inhabitant or its complementary-cardinality witness.
 Its analytic comparison also retains the essential scalar
 `epsilon^(upsilon*|H1|)` and therefore does not directly replace the bare
 weighted product in item 12.  The fourteenth consumes that scalar together
-with an explicitly supplied uniform ambient bound; it constructs neither the
-ambient theorem nor the bridge.  None of these checkpoints restores a sign,
-identifies an individual cumulant, proves Proposition 5.18, or proves the
-zero-time analytic bound.
+with an explicitly supplied uniform ambient bound.  The fifteenth now
+constructs that bound from the existing logarithmic-range Main endpoint after
+all common later analytic data are fixed, without moving a configuration or
+unproved data family before `epsilon0`.  It still constructs neither the
+molecule bridge nor its complement-cardinality witness.  None of these
+checkpoints restores a sign, identifies an individual cumulant, proves
+Proposition 5.18, or proves the zero-time analytic bound.
 
 ### Exact remaining blockers
 
@@ -176,11 +184,13 @@ zero-time analytic bound.
    weighted factor appearing in the magnitude consumer.  The magnitude route
    now has a conditional consumer that also assumes the complete ambient
    series is pointwise at most that same scalar and then reaches the complete
-   molecule factor.  The ambient bound is not constructed in the Estimates
-   layer, and no bridge inhabitant is supplied.  The route also drops the
-   allowed factors and already takes an absolute multiplier, so the paper's
-   actual `L1`, `L2`, signed sum over outputs and retained subsets, and initial
-   cumulant remain unconnected.
+   molecule factor.  The new Main log-range wrapper constructs that ambient
+   bound uniformly in the configuration under one earlier threshold, while
+   retaining the later equation-(3.16), cover, and initial-data inputs.  It
+   does not supply a bridge inhabitant or the complement-cardinality proof.
+   The route also drops the allowed factors and already takes an absolute
+   multiplier, so the paper's actual `L1`, `L2`, signed sum over outputs and
+   retained subsets, and initial cumulant remain unconnected.
 4. Equation (5.79) prints an unsubscripted tensor carrier `H`, whereas (5.82)
    prints `H0`.  The new canonical `H0` does not justify a silent choice
    `H = H0` or `H = H1`.  The external factor also still reads the full
@@ -214,14 +224,15 @@ allowed physical products, selected weighted scalar majorant, and a common
 tensor/external/ambient magnitude consumer for one concrete output are now
 available.  The molecule subcarrier structure and its conditional theorems
 are also available, and the new conditional consumer absorbs both the scalar
-and ambient series when a uniform `hambient` is supplied.  The next
-layer-safe step should supply `hambient` from the existing Main fixed-scale or
-log-range threshold together with an actually constructed bridge and its
-complement-cardinality proof.  Independently, a true signed printed summand
-may be defined while keeping those witnesses explicit.  It must then assemble
-the finite signed sum over concrete outputs and retained subsets, targeting
-an exact relationship to the actual layer-zero cumulant before any
-absolute-value majorant is taken.
+and ambient series when a uniform `hambient` is supplied.  The new Main
+wrapper now supplies `hambient` from the exact logarithmic range without
+changing its threshold dependencies.  The next layer-safe premise-removing
+step is therefore an actual construction of the molecule subcarrier bridge
+and its complement-cardinality proof, not another threshold wrapper.
+Independently, a true signed printed summand may be defined while keeping
+those witnesses explicit.  It must then assemble the finite signed sum over
+concrete outputs and retained subsets, targeting an exact relationship to the
+actual layer-zero cumulant before any absolute-value majorant is taken.
 
 The consumer must retain the paper's unresolved tensor-carrier choice as a
 visible equality or representation premise, preserve the full configuration
