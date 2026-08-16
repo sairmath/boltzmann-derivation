@@ -4510,6 +4510,94 @@ The source is 214 lines and 10463 bytes, has one direct import, two public
 theorems, and one private implementation theorem.  Exactly the two public
 names enter the blueprint and axiom registries in source order.
 
+## Proposition 5.18 corrected canonical molecule-aggregate boundary
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedMoleculeAggregate.lean`.
+Its direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant`
+and
+`Boltzmann.Estimates.Proposition518Equation579MoleculeWeightedSelectedFactor`.
+The five public declarations, in source and registry order, are:
+
+- `Boltzmann.Estimates.Equation579RetainedMoleculeTerm`;
+- `Boltzmann.Estimates.equation579H0RetainedMoleculeBoundary`;
+- `Boltzmann.Estimates.equation579H0RetainedMoleculeInitialLinkFactorSum`;
+- `Boltzmann.Estimates.equation579H0RestrictedWeightedSelectedMajorant_le_retainedMoleculeInitialLinkFactorSum`;
+- `Boltzmann.Estimates.abs_equation579H0FilteredAmbientSeriesSum_ae_le_retainedMoleculeInitialLinkFactorSum`.
+
+For one retained carrier `H1` and one certified output `F`, the structure
+freezes caller-supplied molecule data, well-formedness, normalized labels, an
+explicit
+`Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge`, a boundary
+convention on every molecule link, and an
+`Equation579MoleculeRemainingEndpointForestRealization`.  A dependent family
+of these structures is required only after a proof of
+
+```text
+(equation579UnorderedPenroseEdgeRealization H1).h0Candidate
+  (equation579UnorderedPenroseSpecification H1) F = H0.
+```
+
+The boundary definition pulls the molecule convention back through
+`bridge.selectedEdgeEquiv` on that exact branch.  The false branch is `.near`,
+but its complete finite-sum term is zero.  The target definition freezes the
+outer finite sum over every `H1`, the inner finite sum over every certified
+`F`, and, on each retained branch, exactly
+
+```text
+initialLinkFactor term.moleculeWellFormed term.labels term.boundary
+  parameters.epsilon (term.bridge.configurationMap z).
+```
+
+For independent `H H0`, the pointwise theorem retains the visible premise
+`hH : H.1 subset H0.1`.  Its additional analytic premise is
+
+```text
+for every H1 with H1.1 subset H0.1 and every zH0,
+  equation579H0LocalAmbientSeriesRealCoefficient
+      data H H0 hH H1 zH0 <=
+    parameters.epsilon ^
+      (initialLinkUpsilon d * (H1.1.card : Real)).
+```
+
+Under that premise it freezes
+
+```text
+equation579H0RestrictedWeightedSelectedMajorant data H H0 hH
+    (equation579H0RetainedMoleculeBoundary H0 family) z <=
+  equation579H0RetainedMoleculeInitialLinkFactorSum H0 family z.
+```
+
+The proof uses the exact filter to derive `H1 subset H0`, preserves the
+selected-edge subtype and full ambient `z`, and applies the endpoint-forest
+absorption theorem with the same `parameters.epsilon`.  It then uses only the
+two literal finite-sum monotonicity steps.
+
+The final declaration freezes the almost-everywhere conclusion
+
+```text
+abs (equation579H0FilteredAmbientSeriesSum data H H0 z) <=
+  equation579H0RetainedMoleculeInitialLinkFactorSum H0 family z.
+```
+
+The AE qualifier comes only from the existing close-to-weighted comparison;
+the aggregate molecule inequality is pointwise.  The source map is equation
+(5.72), printed page 54; (5.77) and (5.79), printed page 55; and the final
+scalar absorption around (5.82), printed page 56.
+
+No molecule family, coefficient bound, paper `L1`, all-paper-forest
+equivalence, locality, measurability, integrability, sum-integral theorem,
+allowed-far cancellation, full signed (5.79), complete (5.82), estimate
+(5.71), cumulant representation, Proposition 5.18, missing `B0` estimate,
+zero-time bound, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is the source hash
+`f05ec27cf3951e3df34c522398b285bb5c94231c89047f078922ea1a802e913e`.
+The source is 290 lines and 14265 bytes, has two direct imports, five public
+declarations, and no private declaration.  Exactly the five public names
+enter the blueprint and axiom registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

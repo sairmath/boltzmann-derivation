@@ -14829,3 +14829,73 @@ verification, its projected counts are 9,402 build jobs, 746 umbrella modules,
 axiom-audited declarations, and 7,027 blueprint declarations.  These figures
 remain projections until the staged checkpoint passes the unique full
 verification.
+
+## 2026-08-16: aggregate the corrected canonical majorant into molecule factors
+
+The new source
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedMoleculeAggregate.lean`
+combines the corrected weighted canonical majorant with the pointwise
+weighted-selected-factor absorption theorem.  Its direct imports, in order,
+are
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant`
+and
+`Boltzmann.Estimates.Proposition518Equation579MoleculeWeightedSelectedFactor`.
+
+`Equation579RetainedMoleculeTerm` packages the complete explicit data for one
+fixed retained carrier `H1` and one certified output `F`: a molecule,
+well-formedness, normalized labeling, selected-link bridge, boundary
+convention, and endpoint-forest realization.  The dependent family is indexed
+by a proof that the concrete `h0Candidate` equals the fixed `H0`, so no family
+member is required for a zero filter branch.
+
+`equation579H0RetainedMoleculeBoundary` transports each supplied molecule
+boundary through the bridge's selected-edge equivalence.  Its arbitrary
+`.near` fallback occurs only on zero branches.  The finite target
+`equation579H0RetainedMoleculeInitialLinkFactorSum` keeps the literal outer
+sum over every `H1` and inner sum over every certified output, and evaluates
+the actual complete molecule factor at `bridge.configurationMap z`.
+
+The pointwise comparison assumes, separately for every `H1 subset H0` and
+every local configuration, that the existing corrected real coefficient is
+at most
+
+```text
+parameters.epsilon ^ (initialLinkUpsilon d * |H1|).
+```
+
+For each exact retained branch, the canonical filter supplies
+`H1 subset H0`.  Nonnegative multiplication combines that premise with the
+weighted selected product, and the endpoint-forest theorem absorbs the
+result into the corresponding complete molecule factor.  Two finite-sum
+monotonicity steps give the aggregate inequality.  The tensor carrier `H`
+remains independent of `H0` behind the explicit premise `H subset H0`, and
+the same `parameters.epsilon` appears throughout.
+
+The final theorem composes the pointwise aggregate result with the predecessor
+almost-everywhere close-to-weighted majorant.  It therefore bounds the
+absolute value of the original exact canonical signed ambient sum almost
+everywhere by the supplied finite molecule-factor sum.  Only this contact
+boundary comparison introduces the AE qualifier; no aggregate-to-termwise
+inference occurs.
+
+The source map is equation (5.72), printed page 54; (5.77) and (5.79), printed
+page 55; and the scalar absorption in the final lines around (5.82), printed
+page 56.  This checkpoint constructs no molecule family, paper `L1`, or
+all-paper-forest equivalence, and it does not prove the coefficient premise,
+locality or analytic properties of the target sum, full signed (5.79),
+complete (5.82), estimate (5.71), a cumulant representation, Proposition 5.18,
+the missing `B0` estimate, the zero-time bound, or Theorem 1.
+
+The authoritative source SHA-256 is
+`f05ec27cf3951e3df34c522398b285bb5c94231c89047f078922ea1a802e913e`;
+the file has 290 lines and 14265 bytes.  It has five public declarations and
+no private declaration.  Exactly the five public names enter both registries
+in source order.
+
+This exact-nine-path working-tree integration descends from clean verified
+commit `69eae3977dbf92c90482c4c083187e44b31c6d08`.  Before the root-owned full
+verification, its projected counts are 9,403 build jobs, 747 umbrella modules,
+748 trust-audited Lean files, a 747-module/1,409-internal-edge DAG, 4,879
+axiom-audited declarations, and 7,032 blueprint declarations.  These figures
+remain projections until the staged checkpoint passes the unique full
+verification.

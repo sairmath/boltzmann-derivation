@@ -4938,3 +4938,38 @@ Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest`.
 It has two public theorems and one private implementation theorem; exactly the
 two public names enter both registries in source order.
+
+### Canonical-H0 corrected molecule-factor aggregate
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| One retained `H1,L2` contribution in (5.77) and (5.79), printed page 55, together with the molecule factor from (5.72), printed page 54 | `Boltzmann.Estimates.Equation579RetainedMoleculeTerm` | Packages caller-supplied molecule data, well-formedness, normalized labels, the explicit selected-link bridge, a boundary convention, and an endpoint-forest realization for one certified output retained by the exact `H0` filter. |
+| Transport of the selected weighted factor to molecule links | `Boltzmann.Estimates.equation579H0RetainedMoleculeBoundary` | Pulls the molecule boundary back through the exact selected-edge equivalence on retained branches; the exact filter's false branch is zero, so the `.near` fallback is irrelevant and no molecule boundary is evaluated there. |
+| The finite `H1,L2` organization in (5.79), printed page 55, with complete molecule factors | `Boltzmann.Estimates.equation579H0RetainedMoleculeInitialLinkFactorSum` | Defines the two literal finite sums and evaluates each supplied complete initial-link factor at its explicit configuration map. |
+| The scalar-times-selected-factor absorption in the final lines around (5.82), printed page 56 | `Boltzmann.Estimates.equation579H0RestrictedWeightedSelectedMajorant_le_retainedMoleculeInitialLinkFactorSum` | Under a caller-supplied bound on every corrected local coefficient, proves the pointwise termwise-to-finite-aggregate comparison using the same epsilon and each supplied endpoint forest. |
+| The signed canonical sum from (5.79), printed page 55, toward the molecule-factor bound in (5.82), printed page 56 | `Boltzmann.Estimates.abs_equation579H0FilteredAmbientSeriesSum_ae_le_retainedMoleculeInitialLinkFactorSum` | Composes the pointwise aggregate theorem with the existing close-to-weighted comparison; the conclusion is almost everywhere and retains the original exact signed ambient sum on the left. |
+
+The family is dependent only on the proof that the concrete canonical
+candidate equals `H0`; no molecule data are requested for a zero filter
+branch.  The tensor carrier `H` remains independent of `H0`, with explicit
+`H subset H0`, and the coefficient premise is stated for every
+`H1 subset H0` and local configuration.  Every selected factor, scalar, and
+complete molecule factor uses the same `parameters.epsilon`.
+
+This is a conditional Lean aggregation seam, not a paper definition or an
+existence theorem for the supplied family.  The coefficient estimate is not
+proved, and no native `ENNReal` estimate is inferred from its real form.  The
+result does not construct paper `L1`, identify all paper forests, restore
+allowed-far factors or cancellation, prove locality or analytic properties of
+the target sum, establish full signed (5.79), complete (5.82), estimate (5.71),
+a cumulant representation, Proposition 5.18, the missing `B0` estimate, the
+zero-time bound, or Theorem 1.
+
+The source is frozen at 290 lines and 14265 bytes with SHA-256
+`f05ec27cf3951e3df34c522398b285bb5c94231c89047f078922ea1a802e913e`.
+Its direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant`
+and
+`Boltzmann.Estimates.Proposition518Equation579MoleculeWeightedSelectedFactor`.
+It has five public declarations and no private declaration; exactly the five
+public names enter both registries in source order.
