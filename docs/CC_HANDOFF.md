@@ -16,38 +16,48 @@ module path and namespace substituted for its old `HardSphere` example.
 ### Current checkpoint and verification status
 
 The current integration descends directly from the clean verified predecessor
-`0f6f35f8f4cdc7e65dd211c2c5a02ecf6fc65119`
-(`Bound selected Penrose factors by link weights`).  The new checkpoint commit cannot
-truthfully record its own not-yet-known hash; after checkout, obtain the
+`0f3c19adf6f0902558acd2f603c6665e86a897b6`
+(`Combine weighted Penrose and tensor majorants`).  The new checkpoint commit
+cannot truthfully record its own not-yet-known hash; after checkout, obtain the
 authoritative current hash with `git log -1 --oneline`.  The former starting
 point `32b9f28` is historical and is no longer a continuation point.
 
-This exact nine-path checkpoint adds the frozen source
-`Boltzmann/Estimates/Proposition518Equation579ConcreteWeightedTensorConsumer.lean`,
+This exact ten-path working checkpoint adds the frozen source
+`Boltzmann/Estimates/Proposition518Equation579UnorderedPenroseMoleculeInitialLinkSubcarrier.lean`,
 SHA-256
-`2bb68c10943503bfb8d140e1a44a56e4bfc2686e2dcc7db64b8ba42263d00564`,
-151 lines and 7863 bytes, together with its umbrella import, one public
-registration, four audit-document updates, and this handoff update.
+`f745edeff424faf95c0c668ff0b3bfcb9b1c066bc65bfd6d23ad05f0e5cf9409`,
+280 lines and 13925 bytes.  It also makes a documentation-only terminology
+correction in
+`Boltzmann/Estimates/Proposition518Equation579ConcreteWeightedTensorConsumer.lean`:
+`parameters.epsilon` belongs to `Proposition325Parameters`, while the initial
+density belongs to `Proposition325Dependencies d parameters`.  That corrected
+source has SHA-256
+`820b776b425a14d3dad4c76242af1c884036e28342c6985c38db59a8d190ae68`,
+154 lines and 8021 bytes; its theorem API and proof are unchanged.  The other
+eight paths are the umbrella, blueprint, axiom registry, four audit ledgers,
+and this handoff.
 
-On that exact staged index, the root-owned single full verification passed
-with:
+On this exact staged ten-path index, the root-owned single full verification
+passed with:
 
-- 9,373 build jobs;
-- 717 umbrella modules and 718 trust-audited Lean files;
-- a 717-module/1,355-internal-edge import DAG;
-- 4,767 axiom-audited declarations using only `Classical.choice`,
+- 9,374 build jobs;
+- 718 umbrella modules and 719 trust-audited Lean files;
+- a 718-module/1,357-internal-edge import DAG;
+- 4,770 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 6,920 blueprint declarations;
+- 6,923 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
 - a clean generated/dependency gate 10.
 
-These counts are the result of that single staged full verification run, not
-an inference from the predecessor or from source-local checks.
+These counts come from that single staged full verification run, not from the
+predecessor or from source-local and pre-staging static checks.
 
 The immediate predecessor milestones leading into this checkpoint are:
 
+- `0f3c19a` -- combine the equation-(3.16) tensor, selected weighted factor,
+  and unchanged external/ambient series in one concrete AE magnitude bound;
 - `0f6f35f` -- bound the concrete selected close product almost everywhere
   by the weighted equation-(5.72) product on the same selected-edge subtype;
 - `9c2292f` -- specialize one concrete unordered multiplier almost everywhere
@@ -113,7 +123,11 @@ of printed pages 54--56:
     selected-edge subtype, for every deterministic contact convention;
 12. a concrete two-carrier magnitude consumer combining equation (3.16),
     that weighted selected product, and the unchanged external/ambient
-    coverage series while keeping tensor carrier `H` independent of `H1`.
+    coverage series while keeping tensor carrier `H` independent of `H1`;
+13. an explicit conditional molecule-link subcarrier record, an exact split
+    of the complete `Molecule.initialLinkFactor`, and the AE comparison from
+    `epsilon^(upsilon*|H1|)` times the selected close product to that complete
+    factor.
 
 The eighth item removes the former realization, specification, and forest
 premises under one visible implementation convention.  It does not prove
@@ -126,9 +140,14 @@ abstract physical-event premise for one concrete certified output, but only
 at almost-everywhere strength and without constructing the remaining fixed
 summand or cumulant.  The eleventh item closes only the selected scalar-weight
 majorant.  The twelfth combines it with the tensor and external/ambient
-magnitude objects, but neither checkpoint constructs the molecule initial-
-link carrier, restores a sign, or identifies an individual cumulant.  None of
-these checkpoints proves Proposition 5.18 or the zero-time analytic bound.
+magnitude objects.  The thirteenth makes the missing molecule carrier seam a
+typed conditional interface and proves the exact finite-product split, but it
+does not construct an inhabitant or its complementary-cardinality witness.
+Its analytic comparison also retains the essential scalar
+`epsilon^(upsilon*|H1|)` and therefore does not directly replace the bare
+weighted product in item 12.  None of these checkpoints restores a sign,
+identifies an individual cumulant, proves Proposition 5.18, or proves the
+zero-time analytic bound.
 
 ### Exact remaining blockers
 
@@ -148,12 +167,15 @@ these checkpoints proves Proposition 5.18 or the zero-time analytic bound.
    close product is now also almost everywhere bounded by the weighted
    equation-(5.72) scalar product on its exact selected-edge subtype, and this
    bound now feeds the two-carrier tensor/external/ambient magnitude series.
-   That product has not been identified with `Molecule.initialLinkFactor`: no
-   molecule datum, raw link carrier, normalized labeling, edge equivalence,
-   or configuration transport is supplied.  The magnitude route drops the
-   allowed factors and already takes an absolute multiplier, so the paper's
-   `L2`, signed sum over outputs and retained subsets, and actual initial
-   cumulant remain unconnected.
+   A public conditional bridge can now package a molecule datum, normalized
+   labeling, selected-link equivalence, and configuration transport and then
+   split the complete `Molecule.initialLinkFactor`.  No such bridge or its
+   complement-cardinality witness is constructed.  Its AE estimate bounds
+   `epsilon^(upsilon*|H1|)` times the selected close product, not the bare
+   weighted factor appearing in the magnitude consumer.  The magnitude route
+   also drops the allowed factors and already takes an absolute multiplier,
+   so the paper's actual `L1`, `L2`, signed sum over outputs and retained
+   subsets, and initial cumulant remain unconnected.
 4. Equation (5.79) prints an unsubscripted tensor carrier `H`, whereas (5.82)
    prints `H0`.  The new canonical `H0` does not justify a silent choice
    `H = H0` or `H = H1`.  The external factor also still reads the full
@@ -185,26 +207,30 @@ consumer, not a theorem obtained by merely substituting
 `H := h0Candidate` in the two-carrier magnitude bound.  The selected and
 allowed physical products, selected weighted scalar majorant, and a common
 tensor/external/ambient magnitude consumer for one concrete output are now
-available.  The next scratch should construct an explicit equivalence with
-the actual molecule initial-link carrier and its configuration coordinates,
-or define the exact signed printed summand while keeping that missing bridge
-visible.  It must then assemble the finite signed sum over concrete outputs
-and retained subsets, targeting an exact relationship to the actual
-layer-zero cumulant before any absolute-value majorant is taken.
+available.  The molecule subcarrier structure and its conditional theorems
+are also available.  The next scratch should construct that bridge and its
+complement-cardinality proof for an actual molecule carrier, or define the
+exact signed printed summand while keeping those witnesses explicit.  Any
+consumer must retain the scalar `epsilon^(upsilon*|H1|)` rather than infer a
+false bare weighted-factor comparison.  It must then assemble the finite
+signed sum over concrete outputs and retained subsets, targeting an exact
+relationship to the actual layer-zero cumulant before any absolute-value
+majorant is taken.
 
 The consumer must retain the paper's unresolved tensor-carrier choice as a
 visible equality or representation premise, preserve the full configuration
 dependence until a restriction theorem is proved, and use the contact
 convention only at its established almost-everywhere/integral strength.  It
-must not identify the event product with `Molecule.initialLinkFactor` without
-an explicit carrier-and-configuration bridge; the new weighted product alone
-is not that theorem.  If the signed-cumulant construction remains blocked,
+must not claim that the new bridge exists merely because its structure and
+conditional factorization are defined.  If the signed-cumulant construction
+remains blocked,
 record that exact obstruction and continue independently with the
 all-dimensional cover or a genuine proof of the explicit layer-zero
 truncation match rather than adding another aggregate representation wrapper.
 The aggregate-to-series, one-output physical-factor, selected scalar-weight,
-and two-carrier magnitude-consumer seams are now frozen; the full termwise
-signed equation-(5.79) representation and its analytic estimate are not.
+two-carrier magnitude-consumer, and conditional molecule-subcarrier seams are
+now frozen; the full termwise signed equation-(5.79) representation and its
+analytic estimate are not.
 
 ## 1. Exact starting point
 

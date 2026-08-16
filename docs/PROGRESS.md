@@ -12904,10 +12904,12 @@ coverage series.
 
 `grandCanonicalWeightedEquation579FixedPenroseTensorCarrierMagnitudeSeries`
 multiplies `ENNReal.ofReal` of the absolute real `f^A(0)` product over `H` by
-the already frozen fixed-Penrose absolute coverage series over `H1`.  A single
-`Proposition325Dependencies d parameters` supplies the same parameter epsilon,
-the same `f^A`, and the represented `initialOneParticleDensity` used by the
-two factors.  The inherited series retains the original coverage product on
+the already frozen fixed-Penrose absolute coverage series over `H1`.
+`parameters : Proposition325Parameters` supplies `parameters.epsilon`, while
+`data : Proposition325Dependencies d parameters` supplies `f^A` and the
+represented `initialOneParticleDensity` used by the two factors.  The
+dependent index keeps these objects in one compatible parameter slice.  The
+inherited series retains the original coverage product on
 the left-hand side of (5.80); no candidate inequality is applied.
 
 Given the complete equation-(3.16) realization,
@@ -13272,9 +13274,11 @@ everywhere.
 The resulting right side is the product of three unchanged objects: the
 initial-density tensor on an arbitrary literal carrier `H`, `ENNReal.ofReal`
 of the weighted equation-(5.72) product on the exact selected-edge subtype
-over `H1`, and the external/ambient coverage series on `H1`.  One
-`Proposition325Dependencies` record supplies the same parameter epsilon and
-the same initial density throughout.  The explicit inputs are `h316`, the
+over `H1`, and the external/ambient coverage series on `H1`.
+`parameters : Proposition325Parameters` supplies `parameters.epsilon`, while
+`data : Proposition325Dependencies d parameters` supplies the initial
+density; the dependent index keeps them in one compatible parameter slice.
+The explicit inputs are `h316`, the
 independent subsets `H` and `H1`, the concrete certified output, a boundary
 choice for every selected edge, and positivity of that same epsilon.
 
@@ -13305,6 +13309,58 @@ or `B0`, derive a threshold or zero-time rate, or prove Theorem 1.
 The reviewed source
 `Boltzmann/Estimates/Proposition518Equation579ConcreteWeightedTensorConsumer.lean`
 has SHA-256
-`2bb68c10943503bfb8d140e1a44a56e4bfc2686e2dcc7db64b8ba42263d00564`,
-151 lines, and 7863 bytes.  It has two direct imports, one public theorem, and
+`820b776b425a14d3dad4c76242af1c884036e28342c6985c38db59a8d190ae68`,
+154 lines, and 8021 bytes.  It has two direct imports, one public theorem, and
 no private declaration; the public name is registered.
+
+## The selected Penrose carrier now has a conditional molecule-link bridge
+
+The `Proposition518Equation579UnorderedPenroseMoleculeInitialLinkSubcarrier`
+checkpoint isolates the finite-carrier step used between the weighted
+relation (5.72) on printed page 54, the selected forest product in
+(5.77)--(5.79) on page 55, and the final scalar comparison in (5.82) on page
+56.  It does not choose the paper's carriers.  Instead it records exactly the
+representation data that a later caller must construct.
+
+`Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge` packages a
+finite subset of the links of a supplied well-formed `MoleculeData`, an
+equivalence from the selected edges of one certified concrete unordered
+Penrose output to that subset, a map from paper configurations to the
+molecule configuration space, and equality of every transported selected
+distance.  The public exact-factor theorem then rewrites the complete
+`Molecule.initialLinkFactor` as the product on the complementary links times
+the selected weighted product transported through that equivalence.
+
+The second public theorem assumes `0 < epsilon`, `epsilon <= 1`, and that the
+complementary link set has cardinality at most `|H1|`.  Almost everywhere in
+the paper configuration, it bounds
+`epsilon ^ (initialLinkUpsilon d * |H1|)` times the selected non-strict close
+product by the complete molecule initial-link factor.  The scalar is
+essential: the theorem does not justify replacing the bare weighted product
+in the preceding concrete tensor consumer by the complete factor.
+
+This historicalizes the former absence of a typed molecule-subcarrier
+interface and conditional factorization theorem.  It does not construct the
+molecule, well-formedness proof, normalized labeling, bridge, configuration
+map, distance equalities, or complementary-cardinality proof.  In particular
+it does not identify the selected links with paper `L2`, the complement with
+paper `L1`, or their union with a complete paper `L`; choose `H` or `H0`; or
+prove the support, no-isolated, singleton, or all-forest assertions.  The
+configuration map has no asserted measurability or measure-preserving
+property.  Contact remains an AE seam, and the paper's page-54 `x` versus
+page-55 `z` notation remains a representation boundary.
+
+No allowed-far product, sign, retained tensor, external, cross, or ambient
+factor is assembled.  There is no output or retained-subset sum, individual
+cumulant identity, printed estimate (5.81), Proposition 5.18 proof, `B0`
+consequence, epsilon threshold, zero-time bound, Main endpoint, or Theorem 1.
+Empty selected and complementary carriers are retained only when the explicit
+premises admit them.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation579UnorderedPenroseMoleculeInitialLinkSubcarrier.lean`
+has SHA-256
+`f745edeff424faf95c0c668ff0b3bfcb9b1c066bc65bfd6d23ad05f0e5cf9409`,
+280 lines, and 13925 bytes.  It has two direct imports, three public
+declarations, and three private implementation theorems; exactly the three
+public names are registered.

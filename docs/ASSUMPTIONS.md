@@ -4978,13 +4978,15 @@ is an ordinary proved AE inequality and adds no project axiom or trust-ledger
 assumption.  It consumes the already explicit `Proposition325Equation316`
 premise, independent literal carriers `H` and `H1`, one output certified in
 the concrete unordered range, one deterministic boundary convention per
-selected edge, and positivity of the parameter epsilon already stored in the
-dependency record.
+selected edge, and positivity of `parameters.epsilon`, which belongs to the
+supplied `Proposition325Parameters`.
 
-No second epsilon or density is introduced.  The dependency record's same
-epsilon drives the physical event, weighted selected factor, fixed magnitude
-series, and ambient coverage series; its same initial density appears in the
-represented tensor and ambient tail.  No hidden `epsilon < 1`, dimension,
+No second epsilon or density is introduced.  `parameters.epsilon` drives the
+physical event, weighted selected factor, fixed magnitude series, and ambient
+coverage series.  `data : Proposition325Dependencies d parameters` supplies
+the initial density in the represented tensor and ambient tail; the dependent
+index keeps these inputs in one compatible parameter slice.  No hidden
+`epsilon < 1`, dimension,
 particle-number, nonoverlap, nonempty-carrier, measurability, integrability,
 normalization, summability, or smallness assumption is added.
 
@@ -5006,6 +5008,44 @@ aggregate, prove Proposition 5.18 or `B0`, or supply a threshold, zero-time
 estimate, Main conclusion, or Theorem 1.
 
 The source has SHA-256
-`2bb68c10943503bfb8d140e1a44a56e4bfc2686e2dcc7db64b8ba42263d00564`
-and is 151 lines and 7863 bytes.  It has two direct imports, one public
+`820b776b425a14d3dad4c76242af1c884036e28342c6985c38db59a8d190ae68`
+and is 154 lines and 8021 bytes.  It has two direct imports, one public
 theorem, and no private declaration; only the public theorem is registered.
+
+## The molecule-link subcarrier remains explicit representation data
+
+`Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge` is not a new
+paper assumption hidden in a theorem body.  It is a public record of the
+still-unconstructed representation boundary: a supplied well-formed
+`MoleculeData`, normalized line labeling, finite selected-link subset, exact
+selected-edge equivalence, paper-to-molecule configuration map, and
+pointwise selected-distance compatibility.
+
+The exact factorization theorem adds no positivity premise.  The AE consumer
+adds exactly `0 < epsilon`, `epsilon <= 1`, and
+`(linkFinset \ selectedLinks).card <= H1.card`.  Those premises are visible
+and remain the caller's obligations.  No dimension, positive-particle-number,
+nonempty-carrier, measurability, injectivity, surjectivity, or
+measure-preserving assumption is inserted.
+
+The structure and the cardinality premise do not assert that the selected
+links are the paper's `L2`, that the complement is an arbitrary forest `L1`
+on `H1`, or that their union is a complete paper forest with vertex support
+`H0`.  They do not construct the molecule or bridge, and they do not settle
+the no-isolated/singleton issue, the unordered-carrier convention, or the
+page-54 `x` versus page-55 `z` interpretation.  Contact equality is still
+used only at AE strength.
+
+The proved inequality retains the exact factor
+`epsilon^(initialLinkUpsilon d * |H1|)`.  It cannot be read as a bound of the
+bare weighted-selected product by the complete molecule factor, so the
+preceding tensor consumer is not silently upgraded.  No sign, allowed-far
+factor, tensor/external/cross/ambient assembly, signed summand, cumulant,
+output or subset sum, Proposition 5.18 estimate, `B0` consequence, threshold,
+zero-time bound, Main result, or Theorem 1 is assumed or proved.
+
+The source has SHA-256
+`f745edeff424faf95c0c668ff0b3bfcb9b1c066bc65bfd6d23ad05f0e5cf9409`
+and is 280 lines and 13925 bytes.  It has two direct imports, three public
+declarations, and three private implementation theorems; exactly the public
+surface is registered.

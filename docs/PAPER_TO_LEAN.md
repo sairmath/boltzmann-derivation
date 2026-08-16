@@ -3517,7 +3517,7 @@ enter the declaration registries.
 
 | Paper source | Lean declaration | Exact status |
 |---|---|---|
-| Proposition 3.25 equation (3.16), printed page 34; the unsubscripted tensor carrier `H` and fixed-output factors in equation (5.79), printed page 55 | `Boltzmann.Estimates.grandCanonicalWeightedEquation579FixedPenroseTensorCarrierMagnitudeSeries` | Multiplies the absolute `f^A(0)` tensor on an arbitrary literal `H` by the existing fixed-Penrose absolute coverage series on an independent `H1`.  The same dependency record supplies its parameter epsilon and represented initial density. |
+| Proposition 3.25 equation (3.16), printed page 34; the unsubscripted tensor carrier `H` and fixed-output factors in equation (5.79), printed page 55 | `Boltzmann.Estimates.grandCanonicalWeightedEquation579FixedPenroseTensorCarrierMagnitudeSeries` | Multiplies the absolute `f^A(0)` tensor on an arbitrary literal `H` by the existing fixed-Penrose absolute coverage series on an independent `H1`.  `parameters : Proposition325Parameters` supplies epsilon, while `data : Proposition325Dependencies d parameters` supplies `f^A` and the represented initial density; the dependent index keeps them compatible. |
 | Equation (3.16) and the tensor factor in equation (5.79) | `Boltzmann.Estimates.grandCanonicalWeightedEquation579FixedPenroseTensorCarrierMagnitudeSeries_eq_initialDensityProduct_mul_absoluteCoverageSeries` | Under the supplied complete equation-(3.16) realization, rewrites the tensor factor exactly as the initial-density product on `H`, leaving the independent fixed-output series on `H1` unchanged. |
 | Equations (5.76)--(5.79), together with the original tail-coverage product on the left-hand side of (5.80) | `Boltzmann.Estimates.grandCanonicalWeightedEquation579FixedPenroseTensorCarrierMagnitudeSeries_le_initialDensityProduct_mul_selected_mul_ambient` | Applies the sharp existing fixed-output majorant and retains both the initial-density product on `H` and the selected-event product, alongside the ambient coverage series on `H1`.  It does not consume the separate candidate inequality in (5.80). |
 
@@ -3724,9 +3724,11 @@ theorems; only the public theorem enters the registries.
 The implicit parameter, dependency, class-enumeration, and integral records
 precede the explicit equation-(3.16) premise.  The exact later order is
 `H`, `H1`, concrete certified output, per-selected-edge contact convention,
-and positivity of the same dependency-record epsilon.  The same record also
-supplies the initial density used in both the tensor representation and the
-ambient series.
+and positivity of `parameters.epsilon`.  That epsilon belongs to
+`parameters : Proposition325Parameters`; the initial density belongs to
+`data : Proposition325Dependencies d parameters`.  The dependent index keeps
+them in one compatible parameter slice, and the same data density is used in
+both the tensor representation and the ambient series.
 
 The theorem is AE on `PaperConfiguration d s`.  It neither strengthens the
 contact bridge pointwise nor adds `epsilon < 1`, dimension, positive-particle-
@@ -3749,7 +3751,46 @@ subset sum, gives no individual cumulant identity, does not infer termwise
 facts from an aggregate, and proves no complete (5.79), Proposition 5.18,
 `B0` estimate, zero-time rate, Main endpoint, or Theorem 1.
 
-The source is frozen at 151 lines and 7863 bytes with SHA-256
-`2bb68c10943503bfb8d140e1a44a56e4bfc2686e2dcc7db64b8ba42263d00564`.
+The source is frozen at 154 lines and 8021 bytes with SHA-256
+`820b776b425a14d3dad4c76242af1c884036e28342c6985c38db59a8d190ae68`.
 It has two direct imports, one public theorem, and no private declaration;
 the public theorem enters both registries.
+
+### Conditional molecule-link subcarrier for the selected Penrose product
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.72), printed page 54; the selected forest product in equations (5.77)--(5.79), printed page 55; and the last scalar comparison in equation (5.82), printed page 56 | `Boltzmann.Estimates.Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge` | Packages a supplied finite molecule-link subcarrier, an exact equivalence from the certified selected concrete edges, a paper-to-molecule configuration map, and pointwise equality of the transported selected-edge distances.  It is representation data, not an existence theorem. |
+| The finite-product carrier split underlying the same step | `Boltzmann.Estimates.Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge.initialLinkFactor_eq_remaining_mul_weightedSelectedFactor` | Reindexes the selected factors and factors the complete `Molecule.initialLinkFactor` exactly as complementary-link product times transported selected weighted product.  No positivity or smallness premise is needed for this equality. |
+| Equation (5.72), its `upsilon` from equation (3.9), and the final line of equation (5.82) | `Boltzmann.Estimates.Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge.rpow_mul_selectedCloseProduct_ae_le_initialLinkFactor` | For `0 < epsilon <= 1` and complementary-link cardinality at most `|H1|`, bounds the exact scalar `epsilon^(upsilon*|H1|)` times the concrete selected close product almost everywhere by the complete molecule initial-link factor. |
+
+The bridge is indexed by `d`, `s`, the retained subset `H1`, one certified
+output in the concrete unordered selection range, the molecule data, its
+well-formedness proof, and a normalized line labeling.  Its fields then fix
+the selected links, carrier equivalence, configuration map, and all selected
+distance equalities.  The factorization takes an arbitrary boundary
+convention, epsilon, and configuration.  The AE inequality additionally
+takes positive epsilon, `epsilon <= 1`, and the explicit complement-cardinality
+bound, in that order.
+
+This is the conditional representation route for the paper's final
+`L = L1 union L2` comparison, not a construction of that route.  It does not
+identify the implementation selected links with `L2`, the complement with
+`L1`, or their union with a paper `L`; construct the bridge or its cardinality
+proof; or relate a tensor carrier `H` to `H0` or `H1`.  The configuration map
+has no measurability, injectivity, surjectivity, or measure-preserving claim.
+Contact is transported only almost everywhere, and the printed `x`/`z`
+notation remains unresolved.
+
+The scalar factor cannot be erased.  In particular, this theorem does not
+turn the bare weighted-selected factor in the concrete two-carrier magnitude
+consumer into a complete `initialLinkFactor`.  It also assembles no
+allowed-far factor, sign, tensor, external, cross, ambient, output-sum, or
+retained-subset-sum term and proves no signed equation (5.79), printed (5.81),
+individual cumulant identity, Proposition 5.18, `B0` estimate, zero-time
+bound, Main endpoint, or Theorem 1.
+
+The source is frozen at 280 lines and 13925 bytes with SHA-256
+`f745edeff424faf95c0c668ff0b3bfcb9b1c066bc65bfd6d23ad05f0e5cf9409`.
+It has two direct imports, three public declarations, and three private
+implementation theorems; only the public declarations enter the registries.
