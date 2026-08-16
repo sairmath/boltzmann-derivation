@@ -4051,3 +4051,40 @@ The source is frozen at 145 lines and 7617 bytes with SHA-256
 `cbecef3835e040e85258e60969ca725170e54cca3ed2f20fea20683a912cd803`.
 It has three direct imports, one public theorem, and no private declaration;
 exactly the public name enters both registries.
+
+### All-subsets supplied-density threshold for the corrected candidate series
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (1.16)/(1.29), the equation-(5.80) candidate on printed page 55, and the corrected all-subsets candidate route associated with (5.82) on printed page 56 | `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation580PaperCandidateSeries_le_rpow_of_aeSpatialDensityBound_fixedScales` | Reuses the nonempty supplied-density threshold and the exact empty-candidate normalization to bound the complete grand-canonical weighted candidate series for every capped `H1`, with no extra threshold and with the outer `n = 0` sector retained. |
+
+The fixed inputs are natural `d`, natural `L`, `rho : ENNReal`, `2 ≤ d`, and
+`rho ≠ ⊤`.  After the one positive threshold come compatible parameters with
+the same layer and epsilon comparisons, a literal
+`H1 : PaperLabelSubset s` satisfying only `H1.1.card ≤ A 0`, a full paper
+configuration, a one-particle probability density, and the explicit boundary
+`AESpatialDensityBound (fun w ↦ f0 w) rho`.
+
+The proof splits on `H1.1.Nonempty`.  The nonempty branch uses the preceding
+all-dimensional threshold.  In the empty branch,
+`grandCanonicalWeightedEquation580PaperCandidateSeries_eq_one_of_empty`
+identifies the exact complete series with one, and the zero retained-set
+cardinality identifies the target power with one.  Thus the same `epsilon0`
+works for every capped retained subset; the empty branch takes no additional
+minimum.  Its exact normalization includes the outer `n = 0` term.
+
+This all-dimensional scope remains conditional on a caller-supplied finite
+AE spatial-density boundary.  The theorem derives no such boundary from
+(1.16)/(1.29), `Bol`, `B0`, `LatticeBallsCover`, or Main initial data.  The
+older B0/cover all-subsets endpoint and downstream signatures are unchanged.
+The empty case bypasses the false literal `k = 0` factorial-tail step rather
+than proving the complete printed (5.82) argument.
+
+The declaration does not validate printed (5.81), identify the candidate
+with full signed (5.79), construct a paper forest, tensor, or cumulant, prove
+Proposition 5.18, establish the zero-time estimate, or conclude Theorem 1.
+
+The source is frozen at 100 lines and 4914 bytes with SHA-256
+`872d106717e1330d7f34839100525603d251897f932912e791ad0b6d5f564715`.
+It has two direct imports, one public theorem, and no private declaration;
+exactly the public name enters both registries.
