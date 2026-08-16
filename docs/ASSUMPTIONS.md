@@ -4670,10 +4670,12 @@ The generic finite-label transport is private.
 
 No assumption or theorem bounds this product by `1`.  Unit total mass of a
 probability density does not imply a pointwise bound by one.  Therefore the
-retained factor cannot be erased from a future fixed-summand majorant.  The
-existing fixed-Penrose absolute coverage definition is unchanged and does not
-consume this bridge; a full fixed equation-(5.79) assembly must carry the
-density product explicitly and justify which paper carrier it represents.
+retained factor cannot be erased from a fixed-summand majorant.  The existing
+fixed-Penrose absolute coverage definition is unchanged.  At that checkpoint
+it had no separate tensor consumer; the later two-carrier boundary below now
+multiplies the represented density product by that series while preserving it
+explicitly.  A full fixed equation-(5.79) assembly must still justify which
+paper carrier the product represents.
 
 No initial-data record or equation-(3.16) proof is constructed.  No `H0`,
 Penrose map or output, complete signed summand, forest/cumulant estimate,
@@ -4723,3 +4725,46 @@ The source has SHA-256
 `3c1ddef90e992906a39129f3414df9c8c15f4829f527f5b1fb36292372efe077`
 and is 82 lines and 3887 bytes.  It has two public declarations and no private
 declaration.
+
+## The two-carrier fixed-Penrose tensor boundary adds no identification
+
+The three declarations in
+`Proposition518Equation579FixedPenroseTensorCarrier` are ordinary definitions
+and proved representation/majorant theorems.  They add no project axiom and
+do not assume that the paper's unsubscripted tensor carrier `H` in (5.79) is
+the `H1` used by the fixed Penrose factors or the `H0` printed in (5.82).
+Instead, both `H` and `H1` are explicit independent `PaperLabelSubset s`
+inputs on the same ambient paper configuration.
+
+The magnitude definition takes one existing
+`Proposition325Dependencies d parameters`.  Its tensor factor uses `data.fA
+0` on `H`, while its fixed-output series uses exactly `parameters.epsilon`
+and `data.initialOneParticleDensity` on the `H1` coverage carrier.  The exact
+representation theorem additionally takes the existing class enumeration,
+integral realization, and complete `Proposition325Equation316`; it uses those
+premises only to replace the tensor by the represented density product.  The
+sharp majorant uses the existing fixed-Penrose selected-factor bound.  No new
+analytic, positivity, dimension, measurability, finiteness, convergence, or
+smallness assumption is introduced.
+
+Neither the density product on `H` nor the selected-event product is assumed
+or proved to be at most one.  No nonemptiness premise is added for `H` or
+`H1`; the empty tensor product is exactly one, without an assertion that the
+remaining complete series is one.  The original coverage product on the
+left-hand side of (5.80) remains inside the inherited series, and no
+candidate inequality or threshold is consumed.
+
+The former project frontier in which the generic tensor bridge and fixed
+coverage series had no common consumer is therefore historical.  The older
+modules themselves remain unchanged, and the new consumer still accepts all
+of their substantive inputs.  It assumes no equality `H = H0` or `H = H1`,
+support map, relation `H1 union p(L2) = H0`, paper edge carrier, physical
+Penrose map/output/event, forest property, or carrier sum.  Absolute values
+discard rather than recover signed cancellation.
+
+No full fixed equation-(5.79) summand, contact repair, candidate-side (5.80)
+bound, `B0` estimate, forest/cumulant expansion, Proposition 5.18, zero-time
+rate, threshold, Main endpoint, or Theorem 1 follows.  The source has SHA-256
+`5b32d0f6d71d942cc9b9eaf53a9054daaba2588c61712b2dbf9ab21d1a96596e`
+and is 141 lines and 7451 bytes.  It exposes three public declarations and no
+private declaration.

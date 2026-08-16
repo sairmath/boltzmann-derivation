@@ -12827,12 +12827,15 @@ the proof is private.  Crucially, normalization of a probability density does
 not imply a pointwise bound by `1`, so this equality proves neither side is at
 most `1`.
 
-The fixed-Penrose coverage series remains unchanged and still omits the
-retained tensor.  No theorem here multiplies this product into that series,
-constructs `H0` or a Penrose output, bounds the complete fixed summand of
-(5.79), or proves a forest/cumulant expansion, Proposition 5.18,
-`ZeroTimeCorrelationBound`, a threshold, or Theorem 1.  A future assembly must
-first choose and justify the paper carrier; this bridge makes no such choice.
+The fixed-Penrose coverage source itself remains unchanged and still omits
+the retained tensor.  At that checkpoint no separate theorem multiplied this
+product into that series.  The later two-carrier checkpoint below now forms
+that conditional product without modifying either older module and without
+identifying the two carriers.  This bridge constructs neither `H0` nor a
+Penrose output, bounds no complete fixed summand of (5.79), and proves no
+forest/cumulant expansion, Proposition 5.18, `ZeroTimeCorrelationBound`,
+threshold, or Theorem 1.  Any paper interpretation must still choose and
+justify the tensor carrier.
 
 The reviewed source
 `Boltzmann/Molecule/Proposition325RetainedDensityTensorBridge.lean` has
@@ -12888,3 +12891,55 @@ The reviewed source
 `3c1ddef90e992906a39129f3414df9c8c15f4829f527f5b1fb36292372efe077`,
 82 lines, and 3887 bytes.  It exposes two public declarations and no private
 declaration; both public names are registered.
+
+## One fixed Penrose magnitude now carries an independent initial tensor
+
+Proposition 3.25, equation (3.16) on printed page 34, identifies `f^A(0)`
+with the initial one-particle density.  Equation (5.79) on printed page 55
+prints the tensor exponent as an unsubscripted `H`, whereas its fixed Penrose
+factors use `H1` and `L2`; equation (5.82) on printed page 56 later prints
+`H0`.  The new checkpoint preserves that source ambiguity by taking two
+independent literal subsets: `H` for the tensor and `H1` for the fixed-output
+coverage series.
+
+`grandCanonicalWeightedEquation579FixedPenroseTensorCarrierMagnitudeSeries`
+multiplies `ENNReal.ofReal` of the absolute real `f^A(0)` product over `H` by
+the already frozen fixed-Penrose absolute coverage series over `H1`.  A single
+`Proposition325Dependencies d parameters` supplies the same parameter epsilon,
+the same `f^A`, and the represented `initialOneParticleDensity` used by the
+two factors.  The inherited series retains the original coverage product on
+the left-hand side of (5.80); no candidate inequality is applied.
+
+Given the complete equation-(3.16) realization,
+`grandCanonicalWeightedEquation579FixedPenroseTensorCarrierMagnitudeSeries_eq_initialDensityProduct_mul_absoluteCoverageSeries`
+rewrites the tensor exactly as the initial-density product on the same `H`.
+The sharp theorem
+`grandCanonicalWeightedEquation579FixedPenroseTensorCarrierMagnitudeSeries_le_initialDensityProduct_mul_selected_mul_ambient`
+then drops only the allowed-edge factors through the existing fixed-output
+bound.  Its right side still displays the density product on `H`, the
+selected-event product, and the ambient coverage series on `H1`; neither
+finite product is replaced by `1`.
+
+This historicalizes the project-level frontier that had left the tensor and
+fixed-output series entirely separate.  The older tensor and fixed-coverage
+modules, definitions, and theorem signatures remain unchanged.  No
+nonemptiness assumption is placed on `H` or `H1`; an empty `H` gives the exact
+unit tensor product, but no complete empty-carrier series normalization is
+asserted by this checkpoint.
+
+The result is a conditional two-carrier magnitude boundary, not the signed
+fixed summand of (5.79).  It makes no choice `H = H0` or `H = H1`, constructs
+no `H0`, support `p(L2)`, union proof `H1 union p(L2) = H0`, physical edge
+carrier, Penrose map, output, forest property, or event, and performs no sum
+over retained subsets or outputs.  It does not repair the contact or
+full-configuration dependence issues, consume the candidate side of (5.80),
+bound a probability-density product pointwise by one, or prove a forest or
+cumulant estimate, Proposition 5.18, `B0` consequence, zero-time rate,
+threshold, Main conclusion, or Theorem 1.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation579FixedPenroseTensorCarrier.lean`
+has SHA-256
+`5b32d0f6d71d942cc9b9eaf53a9054daaba2588c61712b2dbf9ab21d1a96596e`,
+141 lines, and 7451 bytes.  It exposes three public declarations and no
+private declaration; all three public names are registered.

@@ -3469,8 +3469,11 @@ pointwise bound by `1`: a normalized probability density can exceed `1` at a
 point, so neither the represented product nor its real precursor may be
 dropped from an upper bound for that reason.
 
-This bridge does not modify or feed the existing fixed-Penrose absolute
-coverage series, whose definition still omits the retained tensor.  It
+This bridge does not modify the existing fixed-Penrose absolute coverage
+series, whose definition still omits the retained tensor.  At that checkpoint
+no separate declaration fed the tensor representation into that series; the
+later two-carrier entry below now does so conditionally while keeping its
+tensor carrier independent from the fixed-series carrier.  The bridge itself
 constructs no `H0`, Penrose carrier or output, equation-(5.79) summand, initial
 cumulant, forest expansion, Proposition 5.18, zero-time estimate, threshold,
 or Theorem 1 conclusion.  In particular, it supplies no `H = H0` or `H = H1`
@@ -3509,3 +3512,37 @@ The source is frozen at 82 lines and 3887 bytes with SHA-256
 `3c1ddef90e992906a39129f3414df9c8c15f4829f527f5b1fb36292372efe077`.
 It has two public declarations and no private declaration; both public names
 enter the declaration registries.
+
+### Independent tensor carrier for one fixed Penrose-output magnitude
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Proposition 3.25 equation (3.16), printed page 34; the unsubscripted tensor carrier `H` and fixed-output factors in equation (5.79), printed page 55 | `Boltzmann.Estimates.grandCanonicalWeightedEquation579FixedPenroseTensorCarrierMagnitudeSeries` | Multiplies the absolute `f^A(0)` tensor on an arbitrary literal `H` by the existing fixed-Penrose absolute coverage series on an independent `H1`.  The same dependency record supplies its parameter epsilon and represented initial density. |
+| Equation (3.16) and the tensor factor in equation (5.79) | `Boltzmann.Estimates.grandCanonicalWeightedEquation579FixedPenroseTensorCarrierMagnitudeSeries_eq_initialDensityProduct_mul_absoluteCoverageSeries` | Under the supplied complete equation-(3.16) realization, rewrites the tensor factor exactly as the initial-density product on `H`, leaving the independent fixed-output series on `H1` unchanged. |
+| Equations (5.76)--(5.79), together with the original tail-coverage product on the left-hand side of (5.80) | `Boltzmann.Estimates.grandCanonicalWeightedEquation579FixedPenroseTensorCarrierMagnitudeSeries_le_initialDensityProduct_mul_selected_mul_ambient` | Applies the sharp existing fixed-output majorant and retains both the initial-density product on `H` and the selected-event product, alongside the ambient coverage series on `H1`.  It does not consume the separate candidate inequality in (5.80). |
+
+The two paper-label subsets are intentionally independent.  Printed (5.79)
+uses an unsubscripted `H`; its fixed Penrose factors use `H1` and `L2` subject
+to the printed relation `H1 union p(L2) = H0`; printed (5.82) later uses `H0`
+as the tensor exponent.  These declarations neither assert nor infer
+`H = H0` or `H = H1`.  Both empty subsets remain admissible; only the tensor
+on empty `H` is forced to be its unit empty product.
+
+The older fixed-coverage and generic tensor sources remain byte-for-byte
+unchanged.  This separate composition historicalizes only the former absence
+of a consumer carrying both factors.  It does not construct `H0`, `p(L2)`, a
+union proof, paper edge carrier, Penrose map or output, forest semantics, or
+physical event, and it does not sum over retained subsets or outputs.  The
+absolute-value interface proves no signed cancellation or full equation
+(5.79), and the external full-configuration, contact, and position issues are
+unchanged.
+
+No normalized-density product is bounded by `1`.  The module does not consume
+the equation-(5.80) candidate relaxation or its thresholds, construct the
+equation-(3.16) premise, prove a `B0` consequence, forest/cumulant estimate,
+Proposition 5.18, zero-time rate, Main endpoint, or Theorem 1.
+
+The source is frozen at 141 lines and 7451 bytes with SHA-256
+`5b32d0f6d71d942cc9b9eaf53a9054daaba2588c61712b2dbf9ab21d1a96596e`.
+It has three public declarations and no private declaration; all three public
+names enter the declaration registries.
