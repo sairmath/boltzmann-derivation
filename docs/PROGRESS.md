@@ -14168,3 +14168,64 @@ has SHA-256
 498 lines, and 22867 bytes.  It has two direct imports, seven public
 declarations, and thirteen private implementation declarations; exactly the
 seven public names are registered.
+
+## The fixed-particle-number real coefficients are now pointwise summable
+
+The new summability module historicalizes the former absence of an infinite
+particle-number sum only for a fixed independent tensor carrier `H`, retained
+carrier `H1`, and full ambient configuration `z`, under the existing
+equation-(3.16) premise.
+
+`equation579FixedNRealCoefficient_le_factorialMajorant` bounds the exact real
+coefficient in sector `n` by the product of the initial-density tensor, real
+inverse partition factor, complete real external indicator, and
+`activity^n / n!`.  The private coverage estimate used here is obtained from
+the unit bound on the literal retained-to-tail indicator and normalization of
+the product initial density.
+
+`summable_equation579FixedNRealCoefficient` compares this sequence with the
+ordinary exponential series.  The theorem
+`ofReal_tsum_equation579FixedNRealCoefficient` then uses termwise
+nonnegativity and the predecessor's no-clipping identity to prove exactly
+
+```text
+ENNReal.ofReal (tsum_n fixedNRealCoefficient)
+  = initial-density tensor(H)
+      * grandCanonicalWeightedEquation579PaperExternalCoverageSeries(H1,z).
+```
+
+`tsum_equation579FixedNRealCoefficient_eq_toReal_ambientSeries` is the exact
+real companion, taking `toReal` only after the complete native product is
+formed.  Finally,
+`tsum_equation579FixedNRealCoefficient_le_expMajorant` retains the tensor,
+inverse partition factor, external indicator, and the explicit real
+exponential of the project-native activity.
+
+The direct source is the fixed-sector, normalization, tail-integral, and
+common-coefficient calculation (5.74)--(5.79) on printed page 55.  The
+Proposition-5.18 targets (5.70)--(5.72) on printed page 54 remain destination
+statements, while (5.80) on page 55 and (5.81)--(5.82) on page 56 remain
+downstream.  Equation (3.16), printed page 34, remains a premise rather than
+a new result.
+
+This checkpoint performs countable-sum algebra on already defined fixed-
+sector integrals; it does not exchange the particle-number sum with an
+integral.  It supplies no ambient or joint measurability, integrability,
+dominated convergence, or uniform bound.  The tensor carrier `H` is still
+independent of `H0` and `H1`, and the ambient expression is not proved to
+factor through `z_H0`.
+
+No canonical-`H0` signed-sum insertion, individual cumulant identity,
+all-paper-forest representation, paper `L1`, full-support/no-isolated result,
+full signed (5.79), estimate (5.71), (5.80), printed (5.81), full printed
+(5.82), Proposition 5.18, `B0` estimate, zero-time bound, or Theorem 1 follows.
+Earlier fixed-sector, signed-H0, concrete cumulant-boundary, bottom-forest,
+spatial-density, Maxwellian, and `B0`/cover APIs are unchanged.
+
+The frozen source
+`Boltzmann/Estimates/Proposition518Equation579FixedNRealCoefficientSummability.lean`
+has SHA-256
+`26262197ea62ff54d4617398565320334848b5b80e1644f90895a910ec9d45c7`,
+414 lines, and 19038 bytes.  It has one direct import, five public theorems,
+and three private implementation theorems; exactly the five public names are
+registered.

@@ -5730,3 +5730,50 @@ and is 498 lines and 22867 bytes.  Its two direct imports are
 `Boltzmann.Molecule.Proposition325InitialDensityBridge`, in that order.  It
 has seven public and thirteen private declarations; only the seven public
 names are registered.
+
+## Pointwise particle-number summability adds no hidden analytic assumption
+
+The five public theorems in
+`Proposition518Equation579FixedNRealCoefficientSummability` are proved from
+the preceding fixed-particle-number coefficient and add no project axiom.
+Their only source-facing analytic premise is the already explicit equation-
+(3.16) representation `Proposition325Equation316`.  They introduce no
+measurability, integrability, finiteness, or uniform-bound oracle.
+
+The proof privately re-establishes that the retained-to-tail coverage
+indicator and its fixed-`n` integral are at most one.  This bounds each real
+coefficient by its nonnegative tensor, inverse-partition, external-factor,
+and factorial-activity majorant.  The ordinary exponential series then gives
+`Summable` for the coefficient sequence at each fixed `H`, `H1`, and full
+ambient configuration `z`, together with an explicit real exponential upper
+bound.
+
+Nonnegativity and the predecessor's exact fixed-sector recovery theorem also
+identify `ENNReal.ofReal` of the complete real `tsum` with the native
+initial-density tensor times
+`grandCanonicalWeightedEquation579PaperExternalCoverageSeries`.  The real
+companion takes `toReal` of this complete native product.  No factor is
+silently cancelled, no sign is discarded termwise, and no aggregate equality
+is converted into a termwise statement.
+
+Every assertion is pointwise in the full ambient `z`.  The module assumes or
+proves no ambient or joint measurability, coefficient integrability,
+dominated-convergence hypothesis, integral--`tsum` interchange, or uniformity
+in `z`, `H`, or `H1`.  It does not choose the independent tensor carrier `H`,
+identify it with `H0` or `H1`, or prove that the coefficient factors through
+`z_H0`.
+
+There is no insertion into the canonical-`H0` filtered signed sum, individual
+cumulant representation, enumeration of all paper forests, paper `L1`,
+complete `L1 union L2`, support equality, or no-isolated forest.  The module
+therefore does not prove full signed (5.79), estimate (5.71), (5.80), printed
+(5.81), full printed (5.82), Proposition 5.18, the `B0` estimate, a zero-time
+bound, or Theorem 1.  Earlier fixed-`n`, signed-H0, concrete cumulant-boundary,
+bottom-forest, spatial-density, Maxwellian, and `B0`/cover APIs are unchanged.
+
+The source has SHA-256
+`26262197ea62ff54d4617398565320334848b5b80e1644f90895a910ec9d45c7`
+and is 414 lines and 19038 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient`.  It has
+five public theorems and three private implementation theorems; only the five
+public names are registered.

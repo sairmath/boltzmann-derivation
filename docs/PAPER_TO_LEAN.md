@@ -4411,3 +4411,61 @@ The source is frozen at 498 lines and 22867 bytes with SHA-256
 It has two direct imports, seven public declarations, and thirteen private
 implementation declarations; exactly the seven public names enter both
 registries in source order.
+
+### Pointwise particle-number summability for the equation-(5.79) coefficient
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The fixed-sector factorial and activity weight in (5.74)--(5.75), printed page 55 | `Boltzmann.Estimates.equation579FixedNRealCoefficient_le_factorialMajorant` | Bounds one exact real coefficient by the retained tensor, real inverse partition factor, complete external indicator, and `activity^n / n!`. |
+| The particle-number sum leading into (5.79), printed page 55 | `Boltzmann.Estimates.summable_equation579FixedNRealCoefficient` | Proves real summability in `n` for fixed `H`, `H1`, and full ambient `z`, under the existing equation-(3.16) tensor representation. |
+| The sector assembly in (5.74)--(5.79), printed page 55 | `Boltzmann.Estimates.ofReal_tsum_equation579FixedNRealCoefficient` | Identifies `ENNReal.ofReal` of the complete real `tsum` with the native initial-density tensor times the existing ambient external-coverage series. |
+| The same sector assembly | `Boltzmann.Estimates.tsum_equation579FixedNRealCoefficient_eq_toReal_ambientSeries` | Gives the exact real companion by taking `toReal` of the complete native tensor-times-series product. |
+| The exponential-series control implicit in the particle-number assembly | `Boltzmann.Estimates.tsum_equation579FixedNRealCoefficient_le_expMajorant` | Bounds the real `tsum` by the unchanged tensor, inverse partition and external factors times `Real.exp` of the native activity's real value. |
+
+All five theorems quantify implicit natural numbers `d` and `s`, the
+Proposition-3.25 parameters and their dependent data, class enumerations, and
+integral realizations.  They then take explicit
+`h316 : Proposition325Equation316 data classes integrals`, independent tensor
+carrier `H`, retained carrier `H1`, and full ambient configuration `z`; the
+termwise majorant takes `n` last.  No theorem chooses either carrier.
+
+The exact native identity is
+
+```text
+ENNReal.ofReal (∑' n, equation579FixedNRealCoefficient data H n H1 z)
+  = (∏ label in H,
+      data.initialOneParticleDensity (restrictPaperConfiguration H z label))
+      * grandCanonicalWeightedEquation579PaperExternalCoverageSeries
+          H1 z parameters.epsilon data.initialOneParticleDensity.
+```
+
+The implementation privately repeats the unit bound for the literal tail
+coverage integral, so it imports only the fixed-`n` coefficient module.  It
+uses the ordinary factorial exponential series and the predecessor's exact
+nonnegative fixed-sector recovery.  The inverse partition and external
+factors remain present; no normalization is cancelled.
+
+This closes the particle-number summability gap only pointwise in the full
+ambient configuration.  It proves no ambient or joint measurability,
+coefficient integrability, sum--integral interchange, dominated-convergence
+boundary, or uniformity in `z`, `H`, or `H1`.  The tensor carrier `H` is not
+identified with `H0` or `H1`, and the coefficient is not proved to factor
+through `z_H0`.
+
+There is no canonical-`H0` filtered signed-sum bridge, individual cumulant
+representation, identification of the concrete outputs with all paper
+forests, paper `L1`, complete `L1 union L2`, support equality, or no-isolated
+condition.  Hence this is not full signed (5.79), estimate (5.71), the
+coverage comparison (5.80), printed (5.81), full printed (5.82), Proposition
+5.18, the `B0` estimate, a zero-time bound, or Theorem 1.  Equations
+(5.70)--(5.72) on printed page 54 remain destination statements, and the
+later steps on printed pages 55--56 remain open.  Existing fixed-sector,
+signed-H0, cumulant-boundary, bottom-forest, spatial-density, Maxwellian, and
+`B0`/cover declarations retain their signatures.
+
+The source is frozen at 414 lines and 19038 bytes with SHA-256
+`26262197ea62ff54d4617398565320334848b5b80e1644f90895a910ec9d45c7`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient`.  It has
+five public theorems and three private implementation theorems; exactly the
+five public names enter both registries in source order.
