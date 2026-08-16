@@ -4970,3 +4970,42 @@ The source has SHA-256
 and is 244 lines and 11591 bytes.  It has two direct imports, one public
 theorem, and five private implementation theorems; only the public theorem is
 registered.
+
+## The concrete weighted tensor consumer adds no carrier identification
+
+`grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_weightedSelected_mul_ambient`
+is an ordinary proved AE inequality and adds no project axiom or trust-ledger
+assumption.  It consumes the already explicit `Proposition325Equation316`
+premise, independent literal carriers `H` and `H1`, one output certified in
+the concrete unordered range, one deterministic boundary convention per
+selected edge, and positivity of the parameter epsilon already stored in the
+dependency record.
+
+No second epsilon or density is introduced.  The dependency record's same
+epsilon drives the physical event, weighted selected factor, fixed magnitude
+series, and ambient coverage series; its same initial density appears in the
+represented tensor and ambient tail.  No hidden `epsilon < 1`, dimension,
+particle-number, nonoverlap, nonempty-carrier, measurability, integrability,
+normalization, summability, or smallness assumption is added.
+
+The result remains almost everywhere at the contact seam.  Neither visible
+product is assumed at most one.  `H` is not assumed equal to `H1` or a paper
+`H0`, and no support union is accepted.  The weighted selected subtype is not
+assumed to be a molecule initial-link carrier: molecule data,
+well-formedness, normalized labels, carrier equivalence, and configuration
+transport remain absent.  The position projection does not settle the
+paper's `x`/`z` notation.
+
+The theorem applies an absolute-multiplier majorant that drops allowed-edge
+factors before using the weighted selected bound.  Hence it assumes no exact
+printed-far product in its conclusion, preserves no sign or cancellation,
+and proves no signed fixed summand.  It does not assume all forests occur,
+choose paper `L2`, restrict the external factor to `H0`, sum over outputs or
+subsets, identify a termwise cumulant, infer termwise information from an
+aggregate, prove Proposition 5.18 or `B0`, or supply a threshold, zero-time
+estimate, Main conclusion, or Theorem 1.
+
+The source has SHA-256
+`2bb68c10943503bfb8d140e1a44a56e4bfc2686e2dcc7db64b8ba42263d00564`
+and is 151 lines and 7863 bytes.  It has two direct imports, one public
+theorem, and no private declaration; only the public theorem is registered.

@@ -2407,6 +2407,57 @@ It has two direct imports, one public theorem, and five private implementation
 theorems.  Exactly the public name above enters the blueprint and axiom
 registries; no private name does.
 
+## Concrete weighted two-carrier magnitude-consumer freeze
+
+The following theorem is frozen:
+
+- `Boltzmann.Estimates.grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_weightedSelected_mul_ambient`.
+
+Its source map is equation (3.16) on printed page 34, the weighted scalar in
+(5.72) on printed page 54, and the tensor, external, selected, allowed, and
+Penrose factors around (5.76)--(5.79) on printed page 55.  The theorem
+specializes the existing two-carrier magnitude series to the concrete
+possible-edge finset, specification, certified output, and non-strict close
+event.
+
+The implicit arguments are `{d s}`, `parameters`, `data`, `classes`, and
+`integrals`.  The explicit order is the complete equation-(3.16) premise,
+`H`, `H1`, the concrete certified output, a boundary convention on the exact
+selected-edge subtype, and `0 < parameters.epsilon`.  Its conclusion is an
+almost-everywhere inequality on `PaperConfiguration d s` with respect to
+volume.
+
+The left side is the existing fixed-Penrose tensor-carrier magnitude series
+with concrete data.  The right side is exactly the initial-density tensor on
+`H` times `ENNReal.ofReal` of the weighted selected-edge product times the
+unchanged external/ambient coverage series on `H1`.  One dependency record
+supplies the same epsilon and initial density to every occurrence.  Neither
+finite product is removed or bounded by one.
+
+The independent carrier order `H`, `H1` is part of the freeze.  No `H0`,
+support union, or equality among those carriers is introduced.  The weighted
+selected subtype is not identified with `Molecule.initialLinkFactor`; no
+molecule datum, well-formed raw link carrier, normalized labeling, edge
+equivalence, or configuration transport is present.  Contact remains AE and
+the position-projection interpretation does not resolve the printed `x`/`z`
+ambiguity.
+
+The theorem is a nonnegative magnitude majorant.  The fixed series already
+contains an absolute multiplier, and the sharp bound drops allowed-edge
+factors before applying the weighted selected theorem.  Thus no printed-far
+AE equality, sign, cancellation, or exact signed summand is asserted.  No
+paper `L2`, all-forest or no-isolated theorem, external restriction to `H0`,
+sum over outputs or retained subsets, individual cumulant identity,
+aggregate-to-termwise inference, Proposition 5.18, `B0` estimate, threshold,
+zero-time result, Main endpoint, or Theorem 1 is frozen.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579ConcreteWeightedTensorConsumer.lean`
+is frozen at 151 lines and 7863 bytes with SHA-256
+`2bb68c10943503bfb8d140e1a44a56e4bfc2686e2dcc7db64b8ba42263d00564`.
+It has two direct imports, one public theorem, and no private declaration.
+Exactly the public name above enters the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
