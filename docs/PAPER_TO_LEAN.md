@@ -5500,3 +5500,47 @@ is frozen at 231 lines and 12508 bytes with SHA-256
 `15dbef2b9596dd1939347669b0ed207b62d1e7a732c56168a03748f5f0d1c9e0`.
 It has four direct imports, two public theorems, and no private declaration;
 exactly the two public names enter both registries in source order.
+
+### Retained-branch geometric reduction
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.20(1c), printed page 31; Remark 5.13, printed page 48; and equations (5.77)--(5.79), printed page 55 | `Boltzmann.Main.Equation579NonemptyH0ExactClauseCSourceFamily` | Supplies exact-Clause-C data for every nonempty retained target, literal retained carrier, certified output, and exact retained equality. |
+| The same exact-Clause-C normalization route | `Boltzmann.Main.equation579BottomForestSourcesOfExactClauseC` | Converts the supplied family branchwise through the committed explicit normalization, bridge, and remainder interface. |
+| Equation (3.16), printed page 34, and equations (5.71)--(5.72), printed page 54 | `Boltzmann.Main.ofReal_equation579H0FAZeroRetainedBranchIntegrand_eq_productDensity_mul_initialLinkFactor` | Factors the exact branch into the full normalized initial product density and the complete transported molecule initial-link factor. |
+| The geometric integration step toward equations (5.81)--(5.82), printed page 56 | `Boltzmann.Main.Equation579RetainedBranchGeometricIntegralCertificate` | Supplies branch bounds, source-map almost-everywhere measurability, and the remaining product-density-times-molecule-factor integral estimate. |
+| The source-map measurability seam toward equations (5.81)--(5.82) | `Boltzmann.Main.Equation579RetainedConfigurationMapsAEMeasurable` | Records exactly the still-explicit `AEMeasurable` premise for genuinely retained source configuration maps. |
+| Equation (3.16) followed by the geometric integral | `Boltzmann.Main.equation579RetainedBranchIntegralCertificate_of_geometric` | Converts a geometric certificate to the committed retained-branch certificate without changing its bounds. |
+| Definition 3.20(1c), Remark 5.13, and the same geometric route | `Boltzmann.Main.equation579RetainedBranchIntegralCertificate_of_exactClauseC_of_geometric` | Adds the explicit exact-Clause-C family conversion before the geometric-to-branch certificate transport. |
+| The nondecaying normalization bound toward equation (5.81) | `Boltzmann.Main.equation579RetainedBranchUnitIntegralCertificate` | From explicit source-map measurability, bounds each molecule factor by one and normalizes the full initial product-density integral to one. |
+| The literal finite carriers and retained test in equations (5.77)--(5.79) | `Boltzmann.Main.equation579AllNonemptyH0RetainedBranchCountENNReal` | Defines the ENNReal zero-one sum over nonempty `H0`, every `H1`, every certified `F`, and exact `h0Candidate F = H0`. |
+| The unit reduction toward equations (5.81)--(5.82) | `Boltzmann.Main.equation579RetainedBranchBoundSum_unitCertificate_eq_count` | Identifies the unit certificate's exact bound sum with the literal retained-branch count. |
+
+The `h316` factorization is exact and retains the complete molecule factor at
+the supplied source configuration map.  The geometric certificate then
+supplies the map's `AEMeasurable` property and its termwise integral estimate;
+the two conversion declarations feed those bounds forward to the already
+committed branch certificate.
+
+The unit certificate uses the pointwise molecule-factor bound by one.  It
+changes variables only through the canonical
+`paperConfigurationToConfiguration` equivalence, whose measure-preserving
+property turns the full paper product-density integral into the normalized
+configuration-space probability integral.  It neither assumes nor proves
+measure preservation for any supplied source configuration map.  The explicit
+`hmaps` premise remains necessary.
+
+The resulting bound sum is exactly the literal finite branch count.  It has no
+epsilon power, so it supplies no positive geometric decay.  The module does
+not construct exact-Clause-C sources, their implementation bridge or remainder
+data, configuration-map measurability, positive geometry, or all-paper-forest
+coverage.  It proves no complete equation (5.82), Proposition 5.18, epsilon
+rate, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579RetainedBranchGeometricReduction.lean`
+is frozen at 425 lines and 20771 bytes with SHA-256
+`ac0ddb8543692fc5dedb8a27d932e8145a6f906cc2e349260197775328e35e7c`.
+Its two direct imports are the exact-Clause-C source and retained-branch
+integral consumer modules.  It has ten public and five private declarations;
+exactly the ten public names enter both registries in source order.

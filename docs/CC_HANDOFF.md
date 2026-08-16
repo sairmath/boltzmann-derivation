@@ -16,33 +16,33 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`ddb651093223b7a8a94d4a0e596868b70256d9d9`
-(`Lift branch integral certificates to cumulant rates`).  The authoritative
-source and its eight integration companions form an exact staged verified
-checkpoint.  No current checkpoint commit exists.
+`372d5b7245536e61d86338ab6b1da1b80a6374ea`
+(`Compose retained branch rates at zero time`).  The authoritative source and
+its eight integration companions form an exact staged verified checkpoint.
+No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantBranchIntegralRateTerminal.lean`,
+`Boltzmann/Main/Proposition518Equation579RetainedBranchGeometricReduction.lean`,
 SHA-256
-`15dbef2b9596dd1939347669b0ed207b62d1e7a732c56168a03748f5f0d1c9e0`,
-231 lines and 12508 bytes.  Its four direct imports are the retained-branch
-consumer, Maxwellian excluded-overlap endpoint, canonical-`H0` representation
-bridge, and final rate-absorption module.
+`ac0ddb8543692fc5dedb8a27d932e8145a6f906cc2e349260197775328e35e7c`,
+425 lines and 20771 bytes.  Its two direct imports are the exact-Clause-C
+retained source and retained-branch integral consumer modules.
 
-It has two public declarations and no private declaration.  Exactly the two
-public names enter the declaration and axiom registries in source order.  The
-other checkpoint paths are the generated umbrella, those two registries, the
-four chronological documentation ledgers, and this handoff.
+It has ten public declarations and five private declarations.  Exactly the ten
+public names enter the declaration and axiom registries in source order; the
+five private helpers remain absent.  The other checkpoint paths are the
+generated umbrella, those two registries, the four chronological documentation
+ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,417 build jobs;
-- 761 umbrella modules and 762 trust-audited Lean files;
-- a 761-module/1,437-internal-edge import DAG;
-- 4,927 axiom-audited declarations using only
+- 9,418 build jobs;
+- 762 umbrella modules and 763 trust-audited Lean files;
+- a 762-module/1,439-internal-edge import DAG;
+- 4,937 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,080 blueprint declarations;
+- 7,090 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,27 +54,25 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The first theorem consumes a supplied current-sector `RepresentationAt`
-family for every nonempty target.  The second replaces only that family with
-a stronger global `ConcreteSigned` premise before the sector binder; it covers
-all admissible sectors and targets, including the empty target.  The exact
-representation bridge derives the first interface from the second after the
-logarithmic sector cap is established.
+The exact-Clause-C family preserves every genuine retained branch and converts
+it through the committed explicit normalization, bridge, and remainder data.
+Under `h316`, each exact branch factors into the full normalized initial
+product density times the complete molecule factor.  A supplied geometric
+certificate then converts forward to the committed branch certificate.
 
-Both routes keep the same epsilon in the representation, source branches,
-termwise certificate, finite `hboundSum` power estimate, independent
-excluded-overlap power, and conclusion.  The source family, certificate, and
-bound-sum estimate are all supplied.  Under `h316`, termwise estimates are
-lifted forward to the aggregate majorant; no aggregate premise is reversed to
-obtain termwise data.
+The unit construction still requires explicit source-map `AEMeasurable` data.
+It bounds the molecule factor pointwise by one, then uses the canonical
+`paperConfigurationToConfiguration` measure-preserving equivalence and
+probability normalization.  It does not claim that any supplied source map is
+measure-preserving.  Its bound sum is exactly the literal retained-branch
+count, with no epsilon power or positive geometric rate.
 
-The conclusion decays only when the caller separately has
-`0 < targetRate`; the proved inequalities intentionally accept an arbitrary
-real target exponent.  The source map is equations (3.15)--(3.16), printed
-page 34; equations (5.71)--(5.72), printed page 54; equations (5.77)--(5.79),
-printed page 55; equations (5.81)--(5.82), printed page 56; and the Step-5
-excluded-overlap estimate on printed page 62.  No source, certificate,
-finite-sum power estimate, complete equation (5.82), Proposition 5.18, or
+The source map is Definition 3.20(1c), printed page 31; equation (3.16),
+printed page 34; Remark 5.13, printed page 48; equations (5.71)--(5.72),
+printed page 54; equations (5.77)--(5.79), printed page 55; and the reduction
+toward equations (5.81)--(5.82), printed page 56.  No source, bridge,
+remainder inclusion, map-measurability proof, positive geometry, all-forest
+coverage, complete equation (5.82), Proposition 5.18, epsilon rate, or
 Theorem 1 is constructed or proved.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
