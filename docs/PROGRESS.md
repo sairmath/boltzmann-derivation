@@ -14704,3 +14704,68 @@ and
 `Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseWeightedSelectedFactor`.
 It has four public declarations and no private declaration; exactly the four
 public names are registered in source order.
+
+## 2026-08-16: canonical-H0 selected and weighted majorants are pointwise local
+
+The new source
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedMajorantLocality.lean`
+extends the weighted-majorant checkpoint without changing any predecessor
+source or API.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant`.
+
+For each certified output with the exact `h0Candidate = H0` filter, the first
+theorem follows the public selected-edge equivalence into the selected simple
+graph, places either endpoint in graph support, transports that fact through
+`particleSupport`, and finally rewrites the candidate carrier to `H0`.  The
+next definitions attach these endpoint proofs to the unordered pair and
+evaluate its distance on a literal `LabelConfiguration d H0.1`.  The ambient
+distance is proved exactly equal to that local distance after
+`restrictPaperConfiguration H0`.  This is the explicit bridge for Lean's
+unordered-edge representation.
+
+The distance equality rewrites every non-strict close event and hence the
+complete finite selected-close product.  The product factors through the
+restriction map pointwise.  Branchwise use of this equality, together with
+the already-local corrected coefficient, proves the same property for
+`equation579H0RestrictedSelectedMajorant`, including every false filter branch
+and empty selected carrier.
+
+The source also defines the weighted selected product on the local carrier.
+It preserves the caller's boundary choice for each literal `H1`, certified
+output `F`, and selected edge, and uses the same dimension and epsilon.  The
+ambient weighted product has an exact pointwise local rewrite, so the complete
+`equation579H0RestrictedWeightedSelectedMajorant` also factors through
+restriction to `H0`.  This proof does not use or strengthen the predecessor's
+almost-everywhere contact-boundary comparison.
+
+The independent tensor carrier `H` remains related to `H0` only by the visible
+`H subset H0` premise.  The endpoint theorem does not assert support
+surjectivity, the no-isolated condition, or any equality among `H`, `H0`,
+`H1`, and `p(L2)`.  No locality is claimed for allowed edges, the complete
+signed multiplier, the original ambient coefficient, or the original
+filtered signed sum.  There is no pointwise printed-far replacement at
+contact, molecule or endpoint-forest construction, paper `L1`, complete
+`L1 union L2`, full signed (5.79), complete (5.82), Proposition 5.18,
+zero-time bound, or Theorem 1.
+
+The paper source is the selected factor in (5.77) and its canonical
+`H1 union p(L2) = H0` organization before (5.78)--(5.79), printed page 55.
+That selected factor remains in the first line of (5.82), printed page 56;
+equation (5.72), printed page 54, supplies the weighted factor used in the
+route toward the later bound.
+
+The authoritative source SHA-256 is
+`9903b4bf06ef0e21058e770ee0981d18318bfb986e93e3226fa39dbf9db86596`;
+the file has 388 lines and 18891 bytes.  It has eleven public declarations and
+four private implementation declarations.  The two private carrier
+abbreviations occur only in the two private close-event helpers; no public
+declaration type leaks a private name.  Exactly the eleven public names enter
+both registries in source order.
+
+This exact-nine-path working-tree integration descends from clean verified
+commit `9ab85899e00ef73c27c2d30ff2ecceb5abf731c9`.  Before the root-owned full
+verification, its projected counts are 9,401 build jobs, 745 umbrella
+modules, 746 trust-audited Lean files, a 745-module/1,406-internal-edge DAG,
+4,872 axiom-audited declarations, and 7,025 blueprint declarations.  These
+figures remain projections until the staged checkpoint passes the unique full
+verification.

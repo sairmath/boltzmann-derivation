@@ -4354,6 +4354,99 @@ The source is 229 lines and 10906 bytes, has two direct imports, four public
 declarations, and no private declaration.  Exactly the four public names
 enter the blueprint and axiom registries in source order.
 
+## Proposition 5.18 canonical-H0 majorant locality boundary
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedMajorantLocality.lean`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant`.
+The eleven public declarations, in source and registry order, are:
+
+- `Boltzmann.Estimates.equation579UnorderedPenroseSelectedEdge_vertex_mem_H0_of_h0Candidate_eq`;
+- `Boltzmann.Estimates.equation579H0SelectedEdge`;
+- `Boltzmann.Estimates.equation579H0SelectedEdgeDistance`;
+- `Boltzmann.Estimates.equation579UnorderedPenroseEdgeDistance_eq_h0SelectedEdgeDistance`;
+- `Boltzmann.Estimates.equation579H0SelectedCloseProduct`;
+- `Boltzmann.Estimates.equation579UnorderedPenroseSelectedCloseProduct_eq_h0SelectedCloseProduct`;
+- `Boltzmann.Estimates.equation579UnorderedPenroseSelectedCloseProduct_factorsThrough_H0`;
+- `Boltzmann.Estimates.equation579H0RestrictedSelectedMajorant_factorsThrough`;
+- `Boltzmann.Estimates.equation579H0WeightedSelectedProduct`;
+- `Boltzmann.Estimates.equation579UnorderedPenroseWeightedSelectedProduct_eq_h0WeightedSelectedProduct`;
+- `Boltzmann.Estimates.equation579H0RestrictedWeightedSelectedMajorant_factorsThrough`.
+
+For `H0 H1 : PaperLabelSubset s`, a certified output `F`, and the exact
+premise
+
+```text
+(equation579UnorderedPenroseEdgeRealization H1).h0Candidate
+  (equation579UnorderedPenroseSpecification H1) F = H0,
+```
+
+the first declaration states that either endpoint of any selected edge lies
+in `H0.1`.  The second attaches those memberships to the same unordered pair
+over the explicit `H0` subtype.  The third evaluates its physical distance on
+`zH0 : LabelConfiguration d H0.1`.  The fourth freezes the pointwise bridge
+
+```text
+equation579UnorderedPenroseEdgeDistance z edge.1 =
+  equation579H0SelectedEdgeDistance H0 H1 F hH0
+    (restrictPaperConfiguration H0 z) edge.
+```
+
+The fifth declaration is the finite product of non-strict close indicators
+on that local carrier.  The sixth freezes exact equality between the ambient
+selected-close product and this local product after restriction.  The seventh
+freezes `Function.FactorsThrough` for the ambient selected-close product.
+Empty selected carriers remain empty products equal to one.
+
+For `data`, independent carriers `H H0`, and the explicit premise
+`hH : H.1 subset H0.1`, the eighth declaration freezes
+
+```text
+Function.FactorsThrough
+  (equation579H0RestrictedSelectedMajorant data H H0 hH)
+  (restrictPaperConfiguration H0).
+```
+
+The ninth declaration defines the local product of
+`initialLinkDistanceFactor` for the exact selected-edge subtype and a
+caller-supplied boundary function on that subtype.  The tenth freezes exact
+pointwise equality with the ambient weighted product after restriction,
+without an AE qualifier.  For the dependent boundary family over every
+`H1,F,edge`, the eleventh freezes
+
+```text
+Function.FactorsThrough
+  (equation579H0RestrictedWeightedSelectedMajorant
+    data H H0 hH boundary)
+  (restrictPaperConfiguration H0).
+```
+
+The selected and weighted majorant theorems retain every canonical filter
+branch, the independent `H`, explicit `H subset H0`, and the same
+`parameters.epsilon`.  The weighted equality preserves the caller's exact
+contact-boundary choice and uses no almost-everywhere contact comparison.
+
+The source map is the selected factor in (5.77), its organization by
+`H1 union p(L2) = H0` in (5.79), printed page 55, equation (5.72) on printed
+page 54, and the first line of (5.82) on printed page 56.  The explicit
+unordered-edge transport is a Lean representation bridge, not a paper
+definition.
+
+No allowed-edge or full-multiplier locality, original-coefficient locality,
+original signed-sum locality, equality `H = H0`, equality `H0 = H1`, equality
+`p(L2) = H0`, support surjectivity, no-isolated theorem, pointwise printed-far
+replacement, molecule identification, endpoint forest, `L1`, complete
+`L1 union L2`, full signed (5.79), complete (5.82), Proposition 5.18,
+zero-time bound, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is the source hash
+`9903b4bf06ef0e21058e770ee0981d18318bfb986e93e3226fa39dbf9db86596`.
+The source is 388 lines and 18891 bytes, has one direct import, eleven public
+declarations, and four private implementation declarations.  Exactly the
+eleven public names enter the blueprint and axiom registries in source order;
+no private carrier abbreviation occurs in a public declaration type.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
