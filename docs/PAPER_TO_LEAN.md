@@ -4244,3 +4244,34 @@ The source is frozen at 153 lines and 8424 bytes with SHA-256
 `ba91952b0b5fc7325d393b8851d246ba6a84774afc1549c3087395cc7c52dd8c`.
 It has four direct imports, two public theorems, and no private declaration;
 exactly the two public names enter both registries.
+
+### Canonical-H0 concrete unordered Penrose finite signed sums
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The Penrose complement expansion (5.77), its regrouping by `H0` in (5.78), and the signed `H1`/`L2` sum displayed in (5.79), printed page 55 | `Boltzmann.Estimates.equation579UnorderedPenroseH0FilteredFixedMultiplierSum` | Finite sum over every literal `H1` and every certified concrete output, retaining exactly those whose canonical `h0Candidate = H1 union p(L2)` equals the supplied `H0`; an arbitrary real common coefficient is preserved. |
+| The same displays and the printed selected-close/allowed-far factors in (5.79), printed page 55 | `Boltzmann.Estimates.equation579UnorderedPenroseH0FilteredPrintedPhysicalFactorSum` | The identical finite indices, canonical-`H0` filter, coefficient, and epsilon, with the exact multiplier replaced by the printed sign and physical indicator products. |
+| The contact-boundary interpretation of the physical factors in (5.79), printed page 55 | `Boltzmann.Estimates.equation579UnorderedPenroseH0FilteredFixedMultiplierSum_ae_eq_printedPhysicalFactorSum` | Lifts the fixed-output multiplier identity through both complete finite sums; equality is almost everywhere because strict complement and non-strict far differ at exact contact. |
+
+The concrete implementation uses unordered non-diagonal edges, its internal
+noncanonical order, and its certified finite selection range.  The theorem
+does not assert that the paper selected those conventions or that the range
+is the type of all forests.  The arbitrary coefficient is deliberately not
+specialized to a retained tensor, external coverage factor, tail integrand,
+sector normalization, or real partition normalization.  In particular, the
+result proves no dependence only on `z_H0` and supplies no infinite
+particle-number sum, measurability, integrability, or summability theorem.
+
+The printed tensor carrier `H` is not chosen and is not identified with
+`H0` or `H1`.  No `L1`, complete `L1 union L2`, full-support or no-isolated
+forest, individual cumulant formula, or termwise consequence of an aggregate
+identity is constructed.  Therefore these declarations capture only the
+finite concrete Penrose algebra, not full signed (5.79), (5.71), the remaining
+steps (5.80)--(5.82), Proposition 5.18, the zero-time estimate, or Theorem 1.
+Existing spatial-density, Maxwellian, endpoint-forest, and `B0`/cover
+endpoints retain their signatures.
+
+The source is frozen at 187 lines and 9262 bytes with SHA-256
+`43dc81bf13649b2b88de22ef0fa31b24aea06c982f378ac0eae9c6ae0fd1b17f`.
+It has one direct import, three public declarations, and no private
+declaration; exactly the three public names enter both registries.

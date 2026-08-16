@@ -13938,3 +13938,48 @@ has SHA-256
 `ba91952b0b5fc7325d393b8851d246ba6a84774afc1549c3087395cc7c52dd8c`,
 153 lines, and 8424 bytes.  It has four direct imports, two public theorems,
 and no private declaration; exactly the two public names are registered.
+
+## The concrete Penrose physical-factor identity now survives the canonical H0 finite sums
+
+`equation579UnorderedPenroseH0FilteredFixedMultiplierSum` sums over every
+literal `H1 : PaperLabelSubset s` and every certified output in the finite
+range of the concrete unordered Penrose specification.  It retains a summand
+exactly when the existing canonical carrier
+`h0Candidate = H1 union p(L2)` equals the supplied `H0`.  The summand contains
+the exact Boolean-complement Penrose multiplier and an arbitrary real common
+coefficient, so later representation work can preserve all other factors
+without altering this finite algebra.
+
+`equation579UnorderedPenroseH0FilteredPrintedPhysicalFactorSum` uses the same
+indices, filter, coefficient, and epsilon, but replaces the exact multiplier
+by the printed sign, selected non-strict-close product, and allowed
+non-strict-far product.  The theorem
+`equation579UnorderedPenroseH0FilteredFixedMultiplierSum_ae_eq_printedPhysicalFactorSum`
+lifts the existing fixed-output physical-factor equality through both finite
+sums.  It remains almost everywhere: the strict Boolean complement of the
+close event and the printed non-strict far event disagree at exact contact,
+whose finite union is null for positive epsilon.
+
+This records the finite signed Penrose skeleton used in equations
+(5.77)--(5.79) on printed page 55.  It does not claim that the paper chose the
+unordered implementation or that the concrete selection range enumerates all
+paper forests.  The coefficient is not instantiated: no retained tensor,
+external factor, tail integrand, sector or real partition normalization is
+constructed, and no factor-through-`z_H0`, infinite particle-number sum,
+measurability, integrability, or summability result follows.  The tensor
+carrier `H` is neither chosen nor identified with `H0` or `H1`.
+
+No `L1`, `L1 union L2`, full-support or no-isolated forest, individual
+cumulant identity, or aggregate-to-termwise inference is present.  Thus this
+is not the full signed equation (5.79), estimate (5.71), the passage through
+(5.80)--(5.82), Proposition 5.18, the zero-time correlation bound, or
+Theorem 1.  The spatial-density, Maxwellian, endpoint-forest, and older
+`B0`/cover wrappers are unchanged.
+
+The frozen source
+`Boltzmann/Estimates/Proposition518Equation579UnorderedPenroseH0FilteredSignedSum.lean`
+has SHA-256
+`43dc81bf13649b2b88de22ef0fa31b24aea06c982f378ac0eae9c6ae0fd1b17f`,
+187 lines, and 9262 bytes.  It has one direct import, three public
+declarations, and no private declaration; exactly the three public names are
+registered.

@@ -14,37 +14,35 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current integration descends directly from the clean verified predecessor
-`2c524e5b21c6ec036c75da04438ce313b66441d2`
-(`Route spatial density into molecule factors`).  The source and its eight
-integration companions form an exact-nine-path verified checkpoint; no commit
-hash exists yet for that staged state.
+The current staged integration descends directly from the clean verified
+predecessor `b540045af8fb225af5f82561f42a22c87bdeb82c`
+(`Derive molecule bounds from Maxwellian decay`).  The authoritative source
+and its eight integration companions form an exact-nine-path verified
+checkpoint.  No commit hash exists yet for this staged state.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579ConcreteTensorMoleculeMaxwellianEndpointForestLogRangeThreshold.lean`,
+`Boltzmann/Estimates/Proposition518Equation579UnorderedPenroseH0FilteredSignedSum.lean`,
 SHA-256
-`ba91952b0b5fc7325d393b8851d246ba6a84774afc1549c3087395cc7c52dd8c`,
-153 lines and 8424 bytes.  It has four direct imports, in order:
+`43dc81bf13649b2b88de22ef0fa31b24aea06c982f378ac0eae9c6ae0fd1b17f`,
+187 lines and 9262 bytes.  It has one direct import:
 
-1. `Boltzmann.Estimates.MaxwellianDensity`;
-2. `Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest`;
-3. `Boltzmann.Main.ConcreteModel`;
-4. `Boltzmann.Main.Proposition518Equation579ConcreteTensorMoleculeSpatialDensityLogRangeThreshold`.
+1. `Boltzmann.Estimates.Proposition518Equation579UnorderedPenrosePhysicalFactors`.
 
-It has two public theorems and no private declaration.  Exactly the two public
-names enter the declaration and axiom registries.  The other checkpoint paths
-are the generated umbrella, those two registries, the four chronological
-documentation ledgers, and this handoff.
+It has two public definitions, one public theorem, and no private declaration.
+Exactly the three public names enter the declaration and axiom registries in
+source order.  The other checkpoint paths are the generated umbrella, those
+two registries, the four chronological documentation ledgers, and this
+handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,386 build jobs;
-- 730 umbrella modules and 731 trust-audited Lean files;
-- a 730-module/1,383-internal-edge import DAG;
-- 4,792 axiom-audited declarations using only `Classical.choice`,
-  `Quot.sound`, and `propext`;
-- 6,945 blueprint declarations;
+- 9,387 build jobs;
+- 731 umbrella modules and 732 trust-audited Lean files;
+- a 731-module/1,384-internal-edge import DAG;
+- 4,795 axiom-audited declarations using only
+  `Classical.choice`, `Quot.sound`, and `propext`;
+- 6,948 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -56,31 +54,33 @@ reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The first new theorem transports the source's essential-supremum Maxwellian
-bound (1.16) through the time-zero identity of a supplied paper solution and
-obtains the exact AE spatial-density constant
-`ENNReal.ofReal A * gaussianMass (2 * beta) d` for its normalized initial
-density.  The second fixes `d`, `L`, `beta`, `A`, and `T` before one epsilon
-threshold, derives the former raw spatial-density premise from that bridge,
-and derives the former numeric remaining-link premise from a supplied
-endpoint-forest realization of the literal remaining molecule links.
+The new definitions perform the complete finite sums over every literal
+`H1` and every certified output of the concrete unordered Penrose
+specification.  They retain exactly the outputs whose existing canonical
+`h0Candidate = H1 union p(L2)` equals a supplied `H0`.  One sum uses the exact
+Boolean-complement multiplier; the other uses the printed sign,
+selected-close product, and allowed non-strict-far product.  An arbitrary
+real common coefficient is preserved term by term.  The new theorem lifts
+the fixed-output physical-factor identity through both finite sums, at the
+same essential almost-everywhere strength caused by exact contact.
 
-The resulting capstone keeps the retained initial-density product on `H` and
-the actual complete molecule initial-link factor from the independent `H1`
-bridge.  It is all-dimensional for every fixed `2 <= d` and uses no lattice
-cover, `B0`, Proposition A.1, gradient premise, or standing bound (1.29).
-The prior supplied-density and B0/cover wrappers remain unchanged.
+This closes only the concrete finite Penrose algebra suggested by
+(5.77)--(5.79) on printed page 55.  The coefficient is not specialized, so
+the result constructs no retained tensor, external or tail factor, sector or
+real partition normalization, factor-through-`z_H0`, infinite series, or
+analytic bound.  It neither chooses the printed tensor carrier `H` nor
+identifies it with `H0` or `H1`.  The concrete range is not proved to
+enumerate all paper forests, and there is no `L1`, complete `L1 union L2`,
+full-support or no-isolated forest.
 
-The paper solution, Maxwellian bound, equation-(3.16) proof, Penrose output,
-molecule representation, boundary convention, endpoint embedding, and forest
-proof are still supplied.  The actual endpoint graph is not identified with
-a paper-selected `L1`; there is no support surjectivity, `p(L1) = H1`,
-no-isolated result, `L1 union L2`, `H0`, or equality `H = H1`.
-
-This remains an almost-everywhere nonnegative magnitude majorant.  It proves
-no sign, allowed-far factor, cancellation, output or retained-subset sum,
-full signed (5.79), literal printed (5.81), full printed (5.82), individual
-cumulant, Proposition 5.18, zero-time correlation bound, or Theorem 1.
+No individual cumulant identity or aggregate-to-termwise inference is made.
+Accordingly, full signed (5.79), (5.71), (5.80)--(5.82), Proposition 5.18,
+the zero-time correlation bound, and Theorem 1 remain open.  The previous
+spatial-density, Maxwellian, endpoint-forest, and `B0`/cover wrappers are
+unchanged.  The next honest consumer must instantiate the common coefficient
+and establish an aggregate signed representation plus an integrated budget;
+it must not silently identify `H` with `H0` or infer termwise facts from the
+existing layer-zero aggregate.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

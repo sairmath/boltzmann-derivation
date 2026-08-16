@@ -5526,3 +5526,43 @@ The source has SHA-256
 `ba91952b0b5fc7325d393b8851d246ba6a84774afc1549c3087395cc7c52dd8c`
 and is 153 lines and 8424 bytes.  It has four direct imports, two public
 theorems, and no private declaration; only the public theorems are registered.
+
+## The canonical-H0 finite signed sum adds no representation or analytic axiom
+
+The two public definitions and one public theorem in
+`Proposition518Equation579UnorderedPenroseH0FilteredSignedSum` are ordinary
+finite constructions and a proved almost-everywhere equality.  They add no
+project axiom.  Both sums range over every literal retained subset and every
+certified output in the concrete unordered Penrose selection range.  A term
+is retained by the exact decidable condition that its existing canonical
+`h0Candidate` equals the caller-supplied `H0`.
+
+The caller supplies one real epsilon and one arbitrary real common
+coefficient depending on the retained subset, certified output, and full
+paper configuration.  Only the equality theorem assumes `0 < epsilon`; this
+is used by the imported fixed-output contact-null result.  The two sides keep
+the same coefficient, indices, filter, and epsilon.  No measurability,
+integrability, summability, finiteness-at-infinity, normalized-density,
+Maxwellian, spatial-density, or `B0` premise is inserted.
+
+The almost-everywhere qualifier is not strengthened to pointwise equality.
+The strict Boolean complement of the non-strict close event and the printed
+non-strict far event differ at exact contact.  The construction assumes
+neither that the paper chose the repository's unordered representation nor
+that its finite selection range exhausts all paper forests.
+
+The common coefficient remains abstract.  No tensor carrier is selected or
+identified with `H0` or `H1`; no retained tensor, external factor, tail
+integrand, sector or real partition normalization, factor-through-`z_H0`,
+infinite series, or analytic bound is assumed or proved.  There is no `L1`,
+`L1 union L2`, full-support or no-isolated forest, individual cumulant
+identity, or aggregate-to-termwise inference.  Full signed (5.79), (5.71),
+(5.80)--(5.82), Proposition 5.18, the zero-time correlation bound, Main
+endpoint, and Theorem 1 remain open.  Existing spatial-density, Maxwellian,
+endpoint-forest, and `B0`/cover declarations are unchanged.
+
+The source has SHA-256
+`43dc81bf13649b2b88de22ef0fa31b24aea06c982f378ac0eae9c6ae0fd1b17f`
+and is 187 lines and 9262 bytes.  It has one direct import, three public
+declarations, and no private declaration; only the public declarations are
+registered.

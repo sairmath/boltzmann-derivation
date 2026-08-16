@@ -3194,6 +3194,75 @@ is frozen at 153 lines and 8424 bytes with SHA-256
 It has four direct imports, two public theorems, and no private declaration.
 Exactly the two public names enter the blueprint and axiom registries.
 
+## Canonical-H0 concrete unordered Penrose finite-sum freeze
+
+The source mapping is the Penrose complement expansion in equation (5.77),
+its regrouping by `H0` in equation (5.78), and the signed retained-subset and
+forest-output sum displayed in equation (5.79), all on printed page 55.
+Exactly three public declarations are frozen, in source order:
+
+- `Boltzmann.Estimates.equation579UnorderedPenroseH0FilteredFixedMultiplierSum`;
+- `Boltzmann.Estimates.equation579UnorderedPenroseH0FilteredPrintedPhysicalFactorSum`;
+- `Boltzmann.Estimates.equation579UnorderedPenroseH0FilteredFixedMultiplierSum_ae_eq_printedPhysicalFactorSum`.
+
+The first definition quantifies implicit natural `d` and `s`, an explicit
+`H0 : PaperLabelSubset s`, a real epsilon, and a common real coefficient
+depending on a literal `H1 : PaperLabelSubset s`, a certified output in the
+finite range of `equation579UnorderedPenroseSpecification H1`, and the full
+`PaperConfiguration d s`.  At a supplied configuration it sums over every
+literal `H1` and every such certified output.  A term is retained exactly
+when
+
+```text
+(equation579UnorderedPenroseEdgeRealization H1).h0Candidate
+  (equation579UnorderedPenroseSpecification H1) F = H0.
+```
+
+The retained term is the common coefficient times the exact
+`equation579FixedPenroseMultiplier`, using the concrete close event and the
+same epsilon.
+
+The second definition has exactly the same quantifiers, finite indices,
+canonical-`H0` filter, coefficient, and epsilon.  Its retained term replaces
+the exact multiplier with the printed sign
+`(-1)^(|H1| + |selected F|)`, the selected non-strict-close indicator
+product, and the allowed non-strict-far indicator product.
+
+The theorem quantifies the same implicit `d` and `s`, explicit `H0`, implicit
+epsilon, `0 < epsilon`, and the same arbitrary coefficient.  Its conclusion
+is exactly the almost-everywhere equality of the two functions on
+`PaperConfiguration d s`.  The proof applies the established fixed-output
+physical-factor equality simultaneously over the two finite index types and
+then preserves the canonical filter and coefficient term by term.
+
+Almost-everywhere strength is frozen intentionally.  The exact Boolean
+multiplier contains the strict complement of the non-strict close event,
+whereas the printed factor uses non-strict far; they disagree at exact
+contact.  This freeze does not assert that the paper chose the repository's
+unordered, non-diagonal, noncanonically ordered implementation or that its
+certified range enumerates all paper forests.
+
+The coefficient is not instantiated.  No printed tensor carrier `H` is
+chosen or identified with `H0` or `H1`; no retained tensor, external factor,
+tail integrand, sector normalization, real partition normalization, infinite
+particle-number sum, factor-through-`z_H0`, measurability, integrability, or
+summability theorem is frozen.  There is no `L1`, `L1 union L2`, full-support
+or no-isolated forest, individual cumulant identity, or aggregate-to-termwise
+inference.  These declarations therefore do not freeze full signed equation
+(5.79), estimate (5.71), the passage through (5.80)--(5.82), Proposition
+5.18, the zero-time correlation bound, Main endpoint, or Theorem 1.  Existing
+spatial-density, Maxwellian, endpoint-forest, and `B0`/cover signatures are
+unchanged.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579UnorderedPenroseH0FilteredSignedSum.lean`
+is frozen at 187 lines and 9262 bytes with SHA-256
+`43dc81bf13649b2b88de22ef0fa31b24aea06c982f378ac0eae9c6ae0fd1b17f`.
+It has the single direct import
+`Boltzmann.Estimates.Proposition518Equation579UnorderedPenrosePhysicalFactors`,
+three public declarations, and no private declaration.  Exactly the three
+public names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
