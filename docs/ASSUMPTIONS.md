@@ -5307,3 +5307,40 @@ The source has SHA-256
 `95b41a15539ae9b8dfbf80c432e728abdb009bea6272b8472729ef0a7a526bdd`
 and is 157 lines and 7517 bytes.  It has two direct imports, one public
 theorem, and no private declaration; only the public theorem is registered.
+
+## The nonempty all-dimensional candidate threshold keeps its boundary explicit
+
+The one public theorem in
+`Proposition518Equation582CorrectedCandidateSpatialDensityThreshold` is an
+ordinary proved implication and adds no project axiom.  Its fixed assumptions
+are natural `d`, natural `L`, a spatial-density constant `rho`, `2 ≤ d`, and
+the explicit finiteness premise `rho ≠ ⊤`.  Every later invocation supplies
+`AESpatialDensityBound (fun w ↦ f0 w) rho`; no theorem in this module derives
+that boundary.
+
+The later probability density supplies its measurability.  The remaining
+later inputs are compatible parameters with the exact fixed layer and epsilon
+comparison, a retained subset with both its `A 0` cap and positive-cardinality
+proof, and a full paper configuration.  No `beta`, `B0`, gradient predicate,
+concrete initial-data package, or `LatticeBallsCover` is a binder of the new
+theorem.  The old B0/cover nonempty threshold and its downstream all-subsets
+consumer are unchanged.
+
+For each outer `n`, the theorem obtains the complete aggregate candidate
+inequality from the supplied-density local endpoint and passes it intact to
+the nonnegative series assembly.  It assumes no termwise refinement of that
+aggregate.  The grand-canonical sum retains `n = 0`.  By contrast,
+`1 ≤ H1.1.card` is required by the factorial-tail theorem, so `H1 = empty`
+and the independent exact empty-candidate normalization remain deferred.
+
+No printed equation-(5.81) repair, complete signed equation-(5.79)
+representation, full printed equation-(5.82) proof, carrier choice, forest,
+tensor, `f^A(0)` bridge, individual cumulant, Proposition 5.18, zero-time
+estimate, Main endpoint, or Theorem 1 is assumed or proved.  The conclusion
+is only the corrected nonempty grand-canonical weighted candidate-series
+power bound.
+
+The source has SHA-256
+`cbecef3835e040e85258e60969ca725170e54cca3ed2f20fea20683a912cd803`
+and is 145 lines and 7617 bytes.  It has three direct imports, one public
+theorem, and no private declaration; only the public theorem is registered.
