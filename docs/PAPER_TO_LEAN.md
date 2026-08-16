@@ -5461,3 +5461,42 @@ is frozen at 564 lines and 25969 bytes with SHA-256
 Its sole direct import is the canonical-`H0` Maxwellian log-range threshold
 module.  It has five public and ten private declarations; exactly the five
 public names enter both registries in source order.
+
+### Termwise-certified canonical-`H0` zero-time power terminal
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (3.15)--(3.16), printed page 34; equations (5.71)--(5.82), printed pages 54--56; and the Step-5 excluded-overlap estimate, printed page 62 | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_rpow_of_retainedBranchCertificate_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales` | Uses the supplied nonempty-target `RepresentationAt` family for the current sector, source family, termwise branch certificate, and finite bound-sum power estimate to combine the aggregate majorant power with the independent excluded-overlap power. |
+| The same source route, with the global signed representation before the sector binder | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_rpow_of_retainedBranchCertificate_of_concreteSigned_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales` | Replaces only the current-sector family by one stronger supplied global `ConcreteSigned` predicate, derives the sector cap from the logarithmic range, and applies the explicit canonical-`H0` representation bridge. |
+
+Both theorems fix `d`, `L`, `beta`, `A`, `sourceRate`, `overlapRate`, and
+`targetRate` before choosing one positive threshold.  The ordering premises
+are `overlapRate < d`, `targetRate < sourceRate`, and
+`targetRate < overlapRate`.  The same later `parameters.epsilon` occurs in the
+representation, source integrands, certificate bound, excluded-overlap bound,
+and conclusion.
+
+In the first theorem the nonempty-target `RepresentationAt` family follows
+the current `s` and logarithmic range.  In the second, the stronger global
+`ConcreteSigned` premise precedes `s` because it covers every admissible
+sector and target, including the empty target.  The logarithmic range yields
+`s <= parameters.A 0`, and the existing bridge supplies the exact nonempty
+current-sector family.  The inherited `1 <= s` premise remains explicit.
+
+The branch certificate and `hboundSum` premise are inputs, not consequences
+of the paper solution.  Under `h316`, the consumer lifts the supplied termwise
+integral bounds through the exact finite filter to the aggregate majorant; it
+does not reverse that implication.  The source family, certificate, and
+finite-sum power estimate remain unconstructed.
+
+The conclusion is a decaying epsilon rate only with the additional fact
+`0 < targetRate`.  Positivity is not required for either theorem and is not
+claimed.  No complete equation (5.82), Proposition 5.18, full paper rate, or
+Theorem 1 follows.
+
+The source
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantBranchIntegralRateTerminal.lean`
+is frozen at 231 lines and 12508 bytes with SHA-256
+`15dbef2b9596dd1939347669b0ed207b62d1e7a732c56168a03748f5f0d1c9e0`.
+It has four direct imports, two public theorems, and no private declaration;
+exactly the two public names enter both registries in source order.

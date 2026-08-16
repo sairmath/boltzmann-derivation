@@ -16,33 +16,33 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`a1f3b525f0e0365304af5d584f6c5b8bccd31bb6`
-(`Reduce exact clause C molecule sources`).  The authoritative source and its
-eight integration companions form an exact staged verified checkpoint.  No
-current checkpoint commit exists.
+`ddb651093223b7a8a94d4a0e596868b70256d9d9`
+(`Lift branch integral certificates to cumulant rates`).  The authoritative
+source and its eight integration companions form an exact staged verified
+checkpoint.  No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantBranchIntegralRateConsumer.lean`,
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantBranchIntegralRateTerminal.lean`,
 SHA-256
-`306cc8ac5fd5f6caca94adfd164d9d5e4c43e7ca885806be5236db2872ad41e6`,
-564 lines and 25969 bytes.  Its sole direct import is the canonical-`H0`
-Maxwellian log-range threshold module.
+`15dbef2b9596dd1939347669b0ed207b62d1e7a732c56168a03748f5f0d1c9e0`,
+231 lines and 12508 bytes.  Its four direct imports are the retained-branch
+consumer, Maxwellian excluded-overlap endpoint, canonical-`H0` representation
+bridge, and final rate-absorption module.
 
-It has five public declarations and ten private declarations.  Exactly the
-five public names enter the declaration and axiom registries in source order;
-the ten private helpers remain absent.  The other checkpoint paths are the
-generated umbrella, those two registries, the four chronological documentation
-ledgers, and this handoff.
+It has two public declarations and no private declaration.  Exactly the two
+public names enter the declaration and axiom registries in source order.  The
+other checkpoint paths are the generated umbrella, those two registries, the
+four chronological documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,416 build jobs;
-- 760 umbrella modules and 761 trust-audited Lean files;
-- a 760-module/1,433-internal-edge import DAG;
-- 4,925 axiom-audited declarations using only
+- 9,417 build jobs;
+- 761 umbrella modules and 762 trust-audited Lean files;
+- a 761-module/1,437-internal-edge import DAG;
+- 4,927 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,078 blueprint declarations;
+- 7,080 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,28 +54,28 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The public branch keeps the complementary and `H0` `f^A(0)` tensors, literal
-`H1`, certified output, retained equality, complete molecule factor, and
-supplied configuration map.  It is not unconditionally nonnegative;
-nonnegativity is derived under equation (3.16).
+The first theorem consumes a supplied current-sector `RepresentationAt`
+family for every nonempty target.  The second replaces only that family with
+a stronger global `ConcreteSigned` premise before the sector binder; it covers
+all admissible sectors and targets, including the empty target.  The exact
+representation bridge derives the first interface from the second after the
+logarithmic sector cap is established.
 
-The certificate supplies an ENNReal branch bound, `AEMeasurable` for each
-genuinely retained configuration map, and one branch-integral estimate.  The
-exact bound sum preserves the nonempty-`H0` filter, every `H1`, every certified
-`F`, and `h0Candidate F = H0`.  Its finite indexing does not prevent its value
-from being `top`.
+Both routes keep the same epsilon in the representation, source branches,
+termwise certificate, finite `hboundSum` power estimate, independent
+excluded-overlap power, and conclusion.  The source family, certificate, and
+bound-sum estimate are all supplied.  Under `h316`, termwise estimates are
+lifted forward to the aggregate majorant; no aggregate premise is reversed to
+obtain termwise data.
 
-The first consumer lifts those termwise estimates through finite sums to the
-complete majorant integral; it does not infer termwise facts from an aggregate
-identity.  The second consumes a separate `hboundSum` against
-`epsilon ^ sourceRate`, where `sourceRate` is arbitrary and implies no decay.
-
-The source map is equations (3.15)--(3.16), printed page 34; equations
-(5.71)--(5.72), printed page 54; equations (5.77)--(5.79), printed page 55;
-and equations (5.81)--(5.82), printed page 56.  No certificate, local-mass
-estimate, measure-preserving map, `Integrable` result, complete equation
-(5.82), Proposition 5.18, zero-time bound, epsilon rate, or Theorem 1 is
-constructed or proved.
+The conclusion decays only when the caller separately has
+`0 < targetRate`; the proved inequalities intentionally accept an arbitrary
+real target exponent.  The source map is equations (3.15)--(3.16), printed
+page 34; equations (5.71)--(5.72), printed page 54; equations (5.77)--(5.79),
+printed page 55; equations (5.81)--(5.82), printed page 56; and the Step-5
+excluded-overlap estimate on printed page 62.  No source, certificate,
+finite-sum power estimate, complete equation (5.82), Proposition 5.18, or
+Theorem 1 is constructed or proved.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

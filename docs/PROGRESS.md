@@ -15512,3 +15512,56 @@ counts are 9,416 build jobs, 760 umbrella modules, 761 trust-audited Lean
 files, a 760-module/1,433-internal-edge DAG, 4,925 axiom declarations, and
 7,078 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: close the conditional retained-branch zero-time power route
+
+The new Main source
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantBranchIntegralRateTerminal.lean`
+combines the termwise-certified canonical-`H0` majorant integral with the
+independent Step-5 excluded-overlap estimate.  It fixes `d`, `L`, `beta`, `A`,
+`sourceRate`, `overlapRate`, and `targetRate`, assumes the target exponent is
+strictly below both source exponents, and chooses one positive threshold.
+
+The first public theorem retains a supplied
+`Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt`
+family for every nonempty target after the current sector binder.  It also
+retains the source family, termwise branch certificate, and explicit finite
+bound-sum estimate against `epsilon ^ sourceRate`.  Under `h316`, the existing
+consumer pushes those termwise bounds forward through the exact finite filter
+to the aggregate majorant integral.  It never infers a branch estimate from an
+aggregate statement.
+
+The second public theorem replaces only the current-sector representation
+family by a supplied global
+`Proposition518Equation579ConcreteSignedCumulantRepresentation`.  Because this
+premise quantifies over every admissible sector and target, including the empty
+target, it appears before the sector binder.  The logarithmic range derives
+the carrier cap, and the explicit canonical-`H0` bridge provides the required
+nonempty-sector representations.  The global predicate is stronger than the
+family used by the first theorem and is not constructed here.
+
+Both routes preserve the same `parameters.epsilon` across the representation,
+source integrands, certificate power, overlap power, and conclusion.  The
+source/certificate/`hboundSum` data remain supplied.  The final inequality is
+a decay statement only if the caller separately knows `0 < targetRate`; the
+theorems intentionally require no such positivity for the order inequality.
+
+No local-mass estimate, combinatorial branch-sum estimate, aggregate-to-
+termwise inference, complete equation (5.82), Proposition 5.18, full paper
+rate, or Theorem 1 is proved.  The source map is equations (3.15)--(3.16),
+printed page 34; equations (5.71)--(5.72), printed page 54; equations
+(5.77)--(5.79), printed page 55; equations (5.81)--(5.82), printed page 56;
+and the Step-5 excluded-overlap estimate on printed page 62.
+
+The authoritative source SHA-256 is
+`15dbef2b9596dd1939347669b0ed207b62d1e7a732c56168a03748f5f0d1c9e0`;
+the file has 231 lines and 12508 bytes, four direct imports, two public
+theorems, and no private declaration.  Exactly the two public names enter both
+registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `ddb651093223b7a8a94d4a0e596868b70256d9d9`.  Its projected
+counts are 9,417 build jobs, 761 umbrella modules, 762 trust-audited Lean
+files, a 761-module/1,437-internal-edge DAG, 4,927 axiom declarations, and
+7,080 blueprint declarations.  These remain projections until the root-owned
+staged full verification.
