@@ -3599,6 +3599,83 @@ Its sole direct import is
 five public theorems and three private implementation theorems.  Exactly the
 five public names enter the blueprint and axiom registries.
 
+## Canonical-H0 real coefficient particle-number series freeze
+
+The source mapping is the grand-canonical fixed-sector series and
+normalization in (5.74)--(5.75), the finite Penrose expansion in (5.77), its
+canonical-`H0` regrouping in (5.78), and the resulting signed expression in
+(5.79), all on printed page 55.  This freeze records only the summable
+particle-number series inside the existing concrete canonical-`H0` algebra.
+Equations (5.70)--(5.72) on printed page 54 remain target estimates; (5.80)
+on page 55 and (5.81)--(5.82) on page 56 remain downstream.
+
+Exactly seven public declarations are frozen, in source order:
+
+- `Boltzmann.Estimates.equation579H0FilteredFixedNRealCoefficientSum`;
+- `Boltzmann.Estimates.summable_equation579H0FilteredFixedNRealCoefficientSum`;
+- `Boltzmann.Estimates.equation579AmbientSeriesRealCoefficient`;
+- `Boltzmann.Estimates.equation579H0FilteredAmbientSeriesSum`;
+- `Boltzmann.Estimates.equation579H0FilteredAmbientSeriesPrintedSum`;
+- `Boltzmann.Estimates.tsum_equation579H0FilteredFixedNRealCoefficientSum_eq_ambientSeriesSum`;
+- `Boltzmann.Estimates.tsum_equation579H0FilteredFixedNRealCoefficientSum_ae_eq_ambientSeriesPrintedSum`.
+
+The fixed-sector sum quantifies implicit natural numbers `d` and `s` and
+parameters, followed by explicit dependent data, independent tensor carrier
+`H`, target carrier `H0`, tail number `n`, and full ambient `z`.  It is the
+existing canonical-`H0` exact multiplier sum with coefficient family
+
+```text
+fun H1 _output z' => equation579FixedNRealCoefficient data H n H1 z'.
+```
+
+The summability theorem adds implicit class enumerations and integral
+realizations and takes explicit
+`h316 : Proposition325Equation316 data classes integrals`, `H`, `H0`, and
+`z`.  It proves `Summable` in `n`; the two finite sums and multiplication by
+each fixed real multiplier preserve the predecessor's coefficient
+summability.
+
+`equation579AmbientSeriesRealCoefficient` takes explicit data, `H`, `H1`,
+and `z` and is definitionally
+
+```text
+(initial-density tensor(H)
+  * grandCanonicalWeightedEquation579PaperExternalCoverageSeries(H1,z)).toReal.
+```
+
+The next two definitions place this coefficient in the exact and printed
+canonical-`H0` finite sums.  The exact `tsum` theorem takes `h316`, `H`,
+`H0`, and `z` and commutes the countable series with those finite sums.  The
+final theorem takes `h316`, `H`, and `H0` and concludes the corresponding AE
+equality with the printed sum.  The contact boundary prevents a pointwise
+printed-factor statement.
+
+No theorem chooses `H`, identifies it with `H0` or `H1`, or proves that the
+ambient coefficient factors through `z_H0`.  No ambient or joint
+measurability, coefficient integrability, dominated convergence,
+sum--integral interchange, or uniform bound is frozen.  The concrete output
+range is not equated with all paper forests, and there is no paper `L1`,
+complete `L1 union L2`, support equality, no-isolated condition, individual
+cumulant identity, or finite `H0` cumulant aggregate.
+
+The module does not expose the literal real epsilon exponent or rewrite the
+tail integrand to printed `f^A(0)` notation.  This freeze is not full signed
+(5.79), estimate (5.71), (5.80), printed (5.81), full printed (5.82),
+Proposition 5.18, the `B0` estimate, a zero-time bound, or Theorem 1.  Earlier
+coefficient, signed-H0, cumulant-boundary, bottom-forest, spatial-density,
+Maxwellian, and `B0`/cover signatures remain unchanged.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579H0FilteredRealCoefficientSeries.lean`
+is frozen at 352 lines and 16136 bytes with SHA-256
+`ee33353b5a465bfd191a61654f7e40bc4d4ff124bbbe85cf5e7a390e3a9ef7df`.
+Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability`
+and
+`Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseH0FilteredSignedSum`.
+It has seven public declarations and six private implementation theorems.
+Exactly the seven public names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

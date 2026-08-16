@@ -5777,3 +5777,56 @@ and is 414 lines and 19038 bytes.  Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient`.  It has
 five public theorems and three private implementation theorems; only the five
 public names are registered.
+
+## The canonical-H0 particle-number series adds no representation assumption
+
+The four public definitions and three public theorems in
+`Proposition518Equation579H0FilteredRealCoefficientSeries` are ordinary Lean
+constructions and proved statements.  They add no project axiom.  Equation
+(3.16) remains an explicit premise of the three analytic theorems; the module
+does not assume a new summability, measurability, integrability, or
+representation oracle.
+
+For each fixed tail number, the first definition inserts the honest real
+coefficient into the exact canonical-`H0` Boolean-multiplier sum through a
+constant-in-output family.  The coefficient and multiplier use the same
+`parameters.epsilon`.  Its summability follows termwise from the predecessor
+coefficient theorem and is preserved by multiplication by each fixed
+Penrose multiplier and by the two finite sums over `H1` and certified
+outputs.
+
+The remaining definitions name the real `toReal` of the complete native
+tensor-times-ambient-series coefficient, its exact canonical-`H0` multiplier
+sum, and its printed-physical-factor counterpart.  Absolute convergence
+permits the countable `n`-sum to commute with the two finite sums.  The exact
+result is pointwise in the full ambient configuration; the printed-factor
+result is almost everywhere because the Boolean complement and non-strict
+far convention can differ at contact.  No individual fixed-sector identity
+is inferred from an aggregate equality.
+
+No theorem proves ambient or joint measurability, coefficient integrability,
+dominated convergence, a sum--integral interchange, or uniformity in the
+ambient configuration.  The independent tensor carrier `H` is not chosen or
+identified with `H0` or `H1`, and the coefficient is not proved to factor
+through `z_H0`.
+
+The concrete output range is not identified with every paper forest.  No
+paper `L1`, complete `L1 union L2`, support equality, no-isolated condition,
+individual cumulant identity, finite `H0` cumulant aggregate, or
+aggregate-to-termwise implication is assumed or proved.  The module also
+does not expose the literal real epsilon exponent or rewrite the tail
+integrand to printed `f^A(0)` notation.
+
+Consequently this is not full signed (5.79), estimate (5.71), (5.80), printed
+(5.81), full printed (5.82), Proposition 5.18, the `B0` estimate, a zero-time
+bound, or Theorem 1.  Earlier coefficient, signed-H0, cumulant-boundary,
+bottom-forest, spatial-density, Maxwellian, and `B0`/cover APIs are unchanged.
+
+The source has SHA-256
+`ee33353b5a465bfd191a61654f7e40bc4d4ff124bbbe85cf5e7a390e3a9ef7df`
+and is 352 lines and 16136 bytes.  Its two direct imports are
+`Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability`
+and
+`Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseH0FilteredSignedSum`,
+in that order.  It has seven public and six private declarations; only the
+seven public names are registered.

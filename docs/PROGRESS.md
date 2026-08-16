@@ -14229,3 +14229,62 @@ has SHA-256
 414 lines, and 19038 bytes.  It has one direct import, five public theorems,
 and three private implementation theorems; exactly the five public names are
 registered.
+
+## The particle-number sum now enters the canonical H0 algebra
+
+`equation579H0FilteredFixedNRealCoefficientSum` inserts the honest fixed-`n`
+real coefficient into the already frozen canonical-`H0` finite Penrose sum.
+For every retained carrier and certified output it uses the same
+`parameters.epsilon`, the exact Boolean multiplier, and the coefficient as a
+constant-in-output family.  The independent tensor carrier `H` and the full
+ambient configuration remain explicit.
+
+`summable_equation579H0FilteredFixedNRealCoefficientSum` proves pointwise
+summability over `n` under equation (3.16).  Its proof first uses the existing
+fixed-`H1` coefficient summability, then preserves it through multiplication
+by each fixed real Penrose multiplier and through the two finite sums over
+`H1` and certified outputs.
+
+`equation579AmbientSeriesRealCoefficient` is the `toReal` of the complete
+native initial-density tensor on `H` times the ambient external-coverage
+series on `H1`.  The exact and printed canonical-`H0` sums formed from this
+coefficient are named by `equation579H0FilteredAmbientSeriesSum` and
+`equation579H0FilteredAmbientSeriesPrintedSum`.
+
+The theorem
+`tsum_equation579H0FilteredFixedNRealCoefficientSum_eq_ambientSeriesSum`
+commutes the absolutely convergent particle-number series with the two finite
+sums and gives a pointwise equality with the exact ambient-series sum.  The
+final theorem replaces the Boolean multiplier by the printed selected-close
+and allowed-far factors almost everywhere.  Contact is the only reason this
+last equality is AE rather than pointwise.
+
+This historicalizes only the previous absence of an `n`-summed coefficient
+inside the concrete canonical-`H0` algebra.  The source map is the fixed-
+sector and normalization series, Penrose expansion, canonical-`H0`
+regrouping, and signed expression in (5.74)--(5.79) on printed page 55.
+Equations (5.70)--(5.72) on printed page 54 remain target estimates, while
+(5.80) on page 55 and (5.81)--(5.82) on page 56 remain downstream.
+
+All series statements are pointwise in the full ambient configuration.  No
+ambient or joint measurability, coefficient integrability, dominated
+convergence, or sum--integral interchange is proved.  The theorem does not
+choose `H`, identify it with `H0` or `H1`, or prove factorization through
+`z_H0`.  It neither exposes the literal real epsilon exponent nor rewrites
+the tail integrand to printed `f^A(0)` notation.
+
+There is no identification with every paper forest, paper `L1`, complete
+`L1 union L2`, support or no-isolated theorem, individual cumulant formula,
+finite `H0` cumulant aggregate, full signed (5.79), estimate (5.71), (5.80),
+printed (5.81), full printed (5.82), Proposition 5.18, `B0` estimate,
+zero-time bound, or Theorem 1.  Earlier coefficient, signed-H0,
+cumulant-boundary, bottom-forest, spatial-density, Maxwellian, and
+`B0`/cover APIs are unchanged.
+
+The frozen source
+`Boltzmann/Estimates/Proposition518Equation579H0FilteredRealCoefficientSeries.lean`
+has SHA-256
+`ee33353b5a465bfd191a61654f7e40bc4d4ff124bbbe85cf5e7a390e3a9ef7df`,
+352 lines, and 16136 bytes.  It has two direct imports, seven public
+declarations, and six private implementation theorems; exactly the seven
+public names are registered.
