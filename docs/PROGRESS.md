@@ -13002,3 +13002,61 @@ SHA-256
 424 lines, and 18962 bytes.  It has three direct imports, ten public
 declarations, and twelve private implementation declarations; only the ten
 public names are registered.
+
+## The unordered page-55 Penrose representation now has an explicit construction
+
+The preceding support-carrier checkpoint deliberately left the whole-edge
+realization, Penrose specification, and forest semantics as inputs.  The new
+`Proposition518Equation579UnorderedPenroseConstruction` checkpoint closes
+those three implementation-level premises under one visible convention:
+the pairs in the complement `M = [s] \ H1` are represented by the
+non-diagonal unordered edges of its complete simple graph.  This is an
+explicit Lean representation choice, not a claim that the unsubscripted pair
+notation on printed page 55 selected unordered pairs.
+
+`Equation579UnorderedPenroseVertex` and
+`Equation579UnorderedPenroseEdge` freeze the literal complement and complete
+unordered edge carriers.  `equation579UnorderedPenrosePossibleEdges` is the
+whole finite edge carrier, and
+`equation579UnorderedPenroseEdgeRealization` constructs the identity
+whole-edge equivalence required by the earlier support API.  Thus callers no
+longer supply a cardinality-compatible realization for this convention.
+
+The module instantiates the already verified rooted Penrose machinery with
+every complement vertex as a root.  Its internal
+`equation579UnorderedPenroseLambda` is two larger than the vertex-cardinality
+carrier, so the rooted truncation is inactive.  The resulting
+`Equation579UnorderedPenroseForest` is the literal selection-range type, and
+`equation579UnorderedPenroseSpecification` is a concrete
+`PenroseMapSpecification` satisfying the exact fiber law frozen by
+`equation579UnorderedPenrose_equation520`.  The internal threshold is an
+implementation device, not Definition 1.6's paper hierarchy, and the output
+range is not asserted to be the type of all forests.
+
+The selection preserves each rooted connected component and therefore all
+pairwise reachability.  Every certified specification output carries the
+edge-identity-preserving multigraph forest certificate.  The theorem
+`equation579UnorderedPenrose_selectedGraph_eq_graphAt_simpleGraph` identifies
+the earlier public support-carrier graph with the selected multigraph's
+underlying simple graph, and
+`equation579UnorderedPenrose_selectedGraph_isAcyclic` proves acyclicity in
+Mathlib's walk-cycle sense.  This makes the forest and spanning-reachability
+content used around (5.77)--(5.79) explicit for the chosen representation.
+
+This checkpoint still does not choose one paper `L2`, identify the selection
+range with every source forest, or prove the final no-isolated-vertex forest
+statement on `H0`; the printed singleton issue therefore remains.  It does
+not specialize selected or allowed products to the physical contact event,
+repair the equality-contact convention pointwise, sum signed outputs or
+retained subsets, identify the actual initial cumulant, or choose the
+unsubscripted tensor carrier `H` in (5.79).  The external full-configuration
+dependence, equations (5.80)--(5.82), Proposition 5.18, zero-time analytic
+bound, and Theorem 1 remain open.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation579UnorderedPenroseConstruction.lean`
+has SHA-256
+`979fd8dbb291778736a49ef0da822956ffebaf4c1d2f46a17fedd3a54df20ee4`,
+382 lines, and 18124 bytes.  It has three direct imports, fourteen public
+declarations, and eight private implementation declarations; only the
+fourteen public names are registered.

@@ -4809,3 +4809,36 @@ The source has SHA-256
 and is 424 lines and 18962 bytes.  It exposes ten public declarations and
 twelve private implementation declarations; only the public declarations are
 registered.
+
+## The concrete unordered Penrose implementation is a visible convention
+
+`Proposition518Equation579UnorderedPenroseConstruction` removes the earlier
+abstract whole-edge-realization and Penrose-specification premises only after
+making a concrete representation choice.  The complement carrier is the
+literal `[s] \ H1`, possible edges are all non-diagonal unordered pairs, and
+the finite order used by the rooted selection is obtained noncanonically from
+an equivalence with `Fin`.  The library does not attribute this order or the
+unordered convention to the paper.
+
+Every complement vertex is used as a root.  The internal threshold
+`card(M) + 2` only disables the rooted construction's truncation; it is not
+the paper's `Lambda`, `A`, or any Definition-1.6 scale.  The resulting
+selection range is an implementation output type and is not assumed equal to
+the type of all forests.  The exact equation-(5.20) fiber law, rooted-component
+equality, pairwise reachability preservation, multigraph forest certificate,
+selected-simple-graph equality, and acyclicity are proved rather than assumed.
+
+These facts do not supply a source choice of `L2`, a no-isolated-vertex
+forest on `H0`, or the singleton case required by the final (5.71) wording.
+They also do not choose the unsubscripted tensor carrier `H` in (5.79),
+instantiate a physical contact event, upgrade the contact convention from AE
+to pointwise, form the signed output/retained-subset sum, or identify the
+actual initial cumulant.  The full-configuration, cumulant, Proposition-5.18,
+zero-time, all-dimensional cover, and Theorem-1 obligations remain ordinary
+proof obligations; no trust-ledger assumption is added.
+
+The source has SHA-256
+`979fd8dbb291778736a49ef0da822956ffebaf4c1d2f46a17fedd3a54df20ee4`
+and is 382 lines and 18124 bytes.  It exposes fourteen public declarations
+and eight private implementation declarations; only the public declarations
+are registered.
