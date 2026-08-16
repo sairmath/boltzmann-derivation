@@ -4906,6 +4906,69 @@ The source is 142 lines and 7211 bytes, with one import, three public
 declarations, and no private declaration.  Exactly the three public names
 enter both registries in source order.
 
+## Proposition 5.18 nonempty canonical-`H0` cumulant magnitude consumer
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer.lean`.
+Its direct imports, in source order, are:
+
+- `Boltzmann.Estimates.PageSixtyTwoCorrelationError`;
+- `Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary`;
+- `Boltzmann.Main.Proposition518Equation579H0TensorFAZeroSpecialization`.
+
+The six public declarations, in source and registry order, are:
+
+- `Boltzmann.Main.Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt`;
+- `Boltzmann.Main.equation579H0FAZeroCumulantMoleculeMajorant`;
+- `Boltzmann.Main.proposition518LayerZeroNonemptyCumulantMajorant`;
+- `Boltzmann.Main.exists_pos_abs_cumulant_ae_le_H0FAZeroTensorMoleculeMajorant`;
+- `Boltzmann.Main.layerZeroCumulantExpansionGapL1_le_majorantIntegral`;
+- `Boltzmann.Main.correlationErrorL1_zero_le_H0MajorantIntegral_add_excludedOverlap`.
+
+The representation proposition freezes one target `H0`, its nonemptiness,
+and the AE equality from the actual restricted cumulant to
+`equation579H0FilteredAmbientSeriesSum data H0 H0`.  It is an explicit premise
+and no reverse inference from an aggregate identity is frozen.  The exact
+source-facing majorant is the literal real `f^A(0)` tensor on that `H0` times
+the finite converted bottom-forest molecule sum.
+
+The individual theorem freezes
+
+```text
+d, L, rho, 2 <= d, rho != top
+```
+
+before one positive `epsilon0`.  Afterwards come the compatible parameter
+record, exact `L`, `parameters.epsilon <= epsilon0`, dependency record, class
+enumeration, integral realization, equation-(3.16) premise, `s`, `1 <= s`,
+the logarithmic-range comparison, literal `H0`, its one-target representation,
+dependent bottom-forest sources, and the `AESpatialDensityBound`.  Its AE
+conclusion retains the same epsilon and bounds the actual cumulant by the
+frozen literal tensor-molecule majorant.
+
+The generic aggregate definition and public `L1` theorem freeze only
+nonempty-target termwise bounds.  The empty equation-(3.15) term is removed
+using the separate `Proposition325EmptyCumulant` premise.  The zero-time
+consumer additionally freezes the initial-law and original-flow matches,
+equations (3.15), (3.18), and (3.16), the layer-zero truncation match, and the
+particle range.  Its right side is exactly the nonempty-majorant integral plus
+the product mass outside the hard-core domain.
+
+The source map is equation (1.18), printed page 6; equations (3.15), (3.16),
+and (3.18), printed page 34; and equations (5.79)--(5.82), printed pages
+55--56.  The generic-majorant integral may equal `top`.  Probability
+normalization makes the excluded-overlap product mass finite and at most `1`,
+but no epsilon-small rate is frozen for it.  No construction of the
+representation, source family, density premise, or all-target composition;
+no printed-(5.81) validation, complete (5.82), Proposition 5.18, missing `B0`
+estimate, zero-time epsilon rate, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is SHA-256
+`e03ca830a288f7d25751bb329efa055d2cc4c38910c7ad44796e53dd42794fbb`.
+The source is 397 lines and 19212 bytes, with three imports, six public
+declarations, and five private declarations.  Exactly the six public names
+enter both registries in source order; the five private helpers do not.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

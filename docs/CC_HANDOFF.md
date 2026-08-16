@@ -16,32 +16,34 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`135f49c606d871aa6aff491530db7453bd1ab894`
-(`Close the H0 molecule threshold from spatial density`).  The authoritative
+`832a86b452c1d3a190a67ddc22ecd30ded9b73f7`
+(`Specialize the H0 molecule bound to the fA tensor`).  The authoritative
 source and its eight integration companions form an exact staged verified
 checkpoint.  No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579H0TensorFAZeroSpecialization.lean`,
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer.lean`,
 SHA-256
-`a998830cd1f74013b9301c73bd2ec273db103b4bea71adc48f63b07a8835f175`,
-142 lines and 7211 bytes.  Its sole direct import is the canonical-`H0`
-spatial-density/log-range capstone.
+`e03ca830a288f7d25751bb329efa055d2cc4c38910c7ad44796e53dd42794fbb`,
+397 lines and 19212 bytes.  Its three direct imports are the correlation-error
+bridge, the layer-zero cumulant-expansion boundary, and the canonical-`H0`
+`f^A(0)` specialization.
 
-It has three public declarations and no private declaration.  Exactly the
-three public names enter the declaration and axiom registries in source
-order.  The other checkpoint paths are the generated umbrella, those two
-registries, the four chronological documentation ledgers, and this handoff.
+It has six public declarations and five private declarations.  Exactly the
+six public names enter the declaration and axiom registries in source order;
+the five private helpers remain absent.  The other checkpoint paths are the
+generated umbrella, those two registries, the four chronological documentation
+ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,408 build jobs;
-- 752 umbrella modules and 753 trust-audited Lean files;
-- a 752-module/1,419-internal-edge import DAG;
-- 4,897 axiom-audited declarations using only
+- 9,409 build jobs;
+- 753 umbrella modules and 754 trust-audited Lean files;
+- a 753-module/1,422-internal-edge import DAG;
+- 4,903 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,050 blueprint declarations;
+- 7,056 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -53,37 +55,38 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The new source makes the tensor choice toward equation (5.82) explicit.  It
-defines the literal real tensor
+The new source isolates the exact representation boundary at one target
+`H0`.  `Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt`
+is definitionally `H0.1.Nonempty` together with the AE equality from the
+actual restricted initial cumulant to the corrected ambient series with both
+carriers equal to `H0`.  It is a supplied proposition, not a derived
+representation theorem or an inference from the finite equation-(3.15) sum.
 
-```text
-product over label in H0 of data.fA 0 (zH0 label)
-```
+The individual spatial-density/log-range theorem transfers that equality to
+an AE actual-cumulant bound by the literal real `f^A(0)` tensor times the
+finite sum of converted complete molecule initial-link factors.  Fixed `d`,
+`L`, finite primitive `rho`, and their side conditions precede one threshold;
+the parameter record, equation-(3.16) data, nonempty logarithmic sector,
+represented target, bottom-forest sources, and density premise remain later.
+No representation or source is requested for the empty subset.
 
-and proves its exact equation-(3.16) relation to the native local tensor.  The
-native definition first forms one complete finite `ENNReal` product and then
-applies one `ENNReal.toReal` to that product.  The proof distributes this
-outer conversion with `ENNReal.toReal_prod` and rewrites the resulting entries
-to `data.fA 0`; it does not replace the native object by an independently
-clipped per-entry product.
+The generic finite consumer filters equation (3.15) to nonempty `H0` and
+removes the empty term exactly from `Proposition325EmptyCumulant`.  Its public
+extended-`L1` theorem accepts arbitrary nonempty termwise majorants.  The
+zero-time consumer then uses equations (3.15), (3.18), and (3.16), the
+layer-zero match, and the initial-law and flow bridges to bound the genuine
+generated correlation error by the nonempty-majorant integral plus the
+literal product mass outside the hard-core domain.
 
-The final theorem reuses the source-facing spatial-density/log-range capstone
-with `H0`, `H0`, and the identity inclusion.  Thus `H = H0` is an explicit
-specialization, not an inference from `H1 union p(L2) = H0`.  It keeps the
-same epsilon and density premises and rewrites only the retained tensor; the
-converted bottom-forest molecule sum and inherited AE qualifier are
-unchanged.  Fixed `d`, `L`, finite `rho`, and their side conditions precede
-one threshold.  The parameter record, equation-(3.16) data, logarithmic
-sector, `H0`, source family, and spatial-density premise remain later.
-
-If `H0` is empty, both native and literal tensors are the empty product `1`.
-The source map is equation (3.16), printed page 34; equation (5.79), printed
-page 55; and the explicit `H0` tensor carrier in equation (5.82), printed
-page 56.  The module constructs no equation-(3.16) realization, density
-bound, or source family; bounds no tensor by one; validates no printed
-(5.81); identifies no corrected series with an actual cumulant; and proves no
-full signed (5.79), complete (5.82), cumulant representation, Proposition
-5.18, missing `B0` estimate, zero-time bound, or Theorem 1.
+The source map is equation (1.18), printed page 6; equations (3.15), (3.16),
+and (3.18), printed page 34; and equations (5.79)--(5.82), printed pages
+55--56.  The generic-majorant integral may be infinite.  Probability
+normalization makes the excluded-overlap product mass finite and at most `1`,
+but supplies no epsilon-small estimate.  The module does not assemble all
+represented targets with their source families, construct a representation,
+source, or density bound, validate printed (5.81), prove complete (5.82),
+Proposition 5.18, the missing `B0` estimate, the zero-time epsilon rate, or
+Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
