@@ -14288,3 +14288,53 @@ has SHA-256
 352 lines, and 16136 bytes.  It has two direct imports, seven public
 declarations, and six private implementation theorems; exactly the seven
 public names are registered.
+
+## Fixed-n coefficients and their particle-number sum are ambient measurable
+
+`measurable_equation579FixedNTailCoverageIntegral` proves that the exact
+native retained-tail integral is measurable as a function of the complete
+ambient configuration.  Internally, the implementation first proves joint
+measurability in the ambient and tail configurations, retaining the literal
+paper tail labels through `equation580TailLabelEquivFin`, and then applies
+parameter-integral measurability.
+
+Under the existing equation-(3.16) premise,
+`measurable_equation579FixedNRealCoefficient` rewrites the `f^A(0)` tensor to
+the initial-density tensor and proves measurability of the full real
+fixed-sector coefficient.  It retains the independent tensor carrier `H`,
+retained carrier `H1`, fixed particle number, complete external indicator,
+fixed normalization, and native tail integral.
+
+`measurable_tsum_equation579FixedNRealCoefficient` closes the corresponding
+pointwise particle-number measurability seam by applying measurable countable
+summation.  This theorem does not itself prove convergence; the separate
+pointwise Summability module supplies that result.  It also does not exchange
+the particle-number series with an ambient integral.
+
+The direct source map is equation (3.16), printed page 34, and the fixed-
+sector tail, normalization, and common-coefficient displays (5.74)--(5.79),
+printed page 55.  This historicalizes the former lack of full-ambient
+measurability, including the privately established joint integrand theorem.
+Ambient integrability, dominated convergence, a uniform integrable majorant,
+and sum--integral interchange remain open.
+
+No theorem varies epsilon or the carriers measurably.  The carrier `H` is
+not chosen or identified with `H0` or `H1`, and the coefficient is not proved
+to factor through `z_H0`.  The module provides no ambient measurability result
+for the canonical-`H0` exact or printed signed sums, no individual cumulant
+identity, and no all-paper-forest, `L1`, `L1 union L2`, support, or no-isolated
+construction.  It does not invoke the physical-factor contact theorem or
+export the literal real epsilon exponent or printed `f^A(0)` tail integrand.
+
+Thus full signed (5.79), estimate (5.71), (5.80), printed (5.81), full printed
+(5.82), Proposition 5.18, the `B0` estimate, a zero-time bound, and Theorem 1
+remain unproved.  Earlier coefficient, summability, canonical-`H0`, cumulant,
+forest, spatial-density, Maxwellian, and `B0`/cover APIs are unchanged.
+
+The frozen source
+`Boltzmann/Estimates/Proposition518Equation579FixedNAmbientMeasurability.lean`
+has SHA-256
+`83092fed966f904584c08398a97073a98b9f89daf6269130bfebd980c33f2944`,
+279 lines, and 12034 bytes.  It has one direct import, three public theorems,
+and nine private implementation declarations; exactly the three public names
+are registered.

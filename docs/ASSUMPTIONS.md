@@ -5830,3 +5830,52 @@ and
 `Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseH0FilteredSignedSum`,
 in that order.  It has seven public and six private declarations; only the
 seven public names are registered.
+
+## Full-ambient fixed-n measurability adds no hidden analytic assumption
+
+The three public theorems in
+`Proposition518Equation579FixedNAmbientMeasurability` are proved statements
+and add no project axiom.  The first theorem uses only a retained carrier,
+epsilon, and the normalized one-particle density.  It proves measurability of
+the native fixed-`n` tail coverage integral as a function of the complete
+ambient configuration.  Its private proof establishes joint measurability of
+the underlying ambient-and-tail integrand and then applies parameter-integral
+measurability; no new measurable-space or integrability oracle is assumed.
+
+The second theorem retains equation (3.16) as an explicit premise.  That
+bridge rewrites the printed `f^A(0)` tensor to the measurable initial-density
+tensor.  The theorem combines this tensor with the fixed real normalization,
+the complete external indicator, and the tail integral to prove full-ambient
+measurability of `equation579FixedNRealCoefficient` for each fixed `n`, `H`,
+and `H1`.  The third theorem applies countable measurability closure to the
+pointwise particle-number `tsum`.  Its measurability conclusion does not by
+itself assert convergence; pointwise summability remains the separate
+predecessor theorem.
+
+This checkpoint historicalizes the former absence of ambient measurability,
+including the internally needed joint integrand result.  It does not prove
+ambient integrability, dominated convergence, a uniform integrable majorant,
+or an interchange of an ambient integral with the particle-number sum.  It
+proves no measurability with epsilon, `H`, or `H1` varying.
+
+The independent tensor carrier `H` is not chosen or identified with `H0` or
+`H1`, and no expression is proved to factor through `z_H0`.  This module does
+not give a measurability theorem for the canonical-`H0` exact or printed
+signed sums, invoke the printed physical-factor contact theorem, identify an
+individual cumulant, or construct every paper forest, `L1`, `L1 union L2`,
+support equality, or a no-isolated forest.  It does not expose the literal
+real epsilon exponent or rewrite the exported tail integrand to printed
+`f^A(0)` notation.
+
+Consequently it proves neither full signed (5.79), estimate (5.71), (5.80),
+printed (5.81), full printed (5.82), Proposition 5.18, the `B0` estimate, a
+zero-time bound, nor Theorem 1.  Empty carriers and the `n = 0` sector are not
+removed.  Earlier coefficient, summability, canonical-`H0`, cumulant,
+forest, spatial-density, Maxwellian, and `B0`/cover APIs are unchanged.
+
+The source has SHA-256
+`83092fed966f904584c08398a97073a98b9f89daf6269130bfebd980c33f2944`
+and is 279 lines and 12034 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient`.  It has
+three public theorems and nine private implementation declarations; only the
+three public names are registered.

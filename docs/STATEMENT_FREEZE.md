@@ -3676,6 +3676,79 @@ and
 It has seven public declarations and six private implementation theorems.
 Exactly the seven public names enter the blueprint and axiom registries.
 
+## Fixed-n full-ambient measurability freeze
+
+The source mapping is equation (3.16), printed page 34, and the fixed-sector
+normalization, retained-tail integral, and common coefficient in
+(5.74)--(5.79), printed page 55.  This freeze closes only the measurability of
+the corresponding functions of the complete ambient configuration.
+
+Exactly three public theorems are frozen, in source order:
+
+- `Boltzmann.Estimates.measurable_equation579FixedNTailCoverageIntegral`;
+- `Boltzmann.Estimates.measurable_equation579FixedNRealCoefficient`;
+- `Boltzmann.Estimates.measurable_tsum_equation579FixedNRealCoefficient`.
+
+The first theorem quantifies implicit natural numbers `d`, `s`, and `n`, then
+takes explicit `H1 : PaperLabelSubset s`, `epsilon : Real`, and a normalized
+one-particle density `f0`.  It proves measurability of
+
+```text
+fun z : PaperConfiguration d s =>
+  equation579FixedNTailCoverageIntegral H1 z epsilon f0.
+```
+
+The proof privately establishes joint measurability of the ambient-and-tail
+integrand and then applies parameter-integral measurability.  The
+`equation580TailLabelEquivFin` transport remains explicit in that integrand.
+
+The second theorem quantifies the Proposition-3.25 parameters and dependent
+data, class enumerations, and integral realizations implicitly.  It takes
+explicit `h316 : Proposition325Equation316 data classes integrals`, an
+independent tensor carrier `H`, a particle number `n`, and retained carrier
+`H1`.  It proves measurability of
+
+```text
+fun z : PaperConfiguration d s =>
+  equation579FixedNRealCoefficient data H n H1 z.
+```
+
+The third theorem has the same dependent inputs and takes explicit `h316`,
+`H`, and `H1`.  It binds the particle number in
+
+```text
+fun z : PaperConfiguration d s =>
+  tsum (fun n => equation579FixedNRealCoefficient data H n H1 z).
+```
+
+The `tsum` theorem is a measurability statement, not a new summability proof.
+No theorem proves ambient integrability, dominated convergence, a uniform
+integrable majorant, or sum--integral interchange.  No measurability in
+epsilon or in a varying carrier is frozen.
+
+The carriers `H` and `H1` remain independent.  There is no choice or
+identification of `H` with `H0`, no factorization through `z_H0`, and no
+ambient measurability theorem for the canonical-`H0` exact or printed signed
+sums.  The module invokes no printed-factor contact identity and proves no
+individual cumulant or all-paper-forest representation, paper `L1`, complete
+`L1 union L2`, support equality, or no-isolated condition.
+
+The module does not export the literal real epsilon exponent or printed
+`f^A(0)` tail-integrand form.  This freeze is not full signed (5.79), estimate
+(5.71), (5.80), printed (5.81), full printed (5.82), Proposition 5.18, the
+`B0` estimate, a zero-time bound, or Theorem 1.  Earlier coefficient,
+summability, canonical-`H0`, cumulant, forest, spatial-density, Maxwellian,
+and `B0`/cover signatures remain unchanged.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579FixedNAmbientMeasurability.lean`
+is frozen at 279 lines and 12034 bytes with SHA-256
+`83092fed966f904584c08398a97073a98b9f89daf6269130bfebd980c33f2944`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient`.  It has
+three public theorems and nine private implementation declarations.  Exactly
+the three public names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
