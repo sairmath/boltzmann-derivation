@@ -16,32 +16,33 @@ module path and namespace substituted for its old `HardSphere` example.
 ### Current checkpoint and verification status
 
 The current integration descends directly from the clean verified predecessor
-`34d31faeff2500128421aedcdc8c493a0ea47578`
-(`Expose the actual remainder-link endpoint forest`).  The new checkpoint
+`1bd9796be568c00ba20476f777bc4513d9ade1b4`
+(`Add all-dimensional spatial-density close-union bound`).  The new checkpoint
 cannot truthfully record its own not-yet-known commit hash; after
 checkout, obtain the authoritative current hash with
 `git log -1 --oneline`.  The former starting point `32b9f28` is historical
 and is no longer a continuation point.
 
 This exact nine-path verified checkpoint adds the frozen source
-`Boltzmann/Estimates/Proposition518InitialCloseUnionSpatialDensity.lean`,
+`Boltzmann/Main/Proposition518Equation581CorrectedCandidateSpatialDensity.lean`,
 SHA-256
-`7578887b0f2b60a882bf2228b3ffc7fa3475d99522384b3896f3715c589edf6d`,
-208 lines and 9272 bytes, together with its umbrella import, two public names
+`95b41a15539ae9b8dfbf80c432e728abdb009bea6272b8472729ef0a7a526bdd`,
+157 lines and 7517 bytes, together with its umbrella import, one public name
 in each declaration registry, four documentation-ledger updates, and this
 handoff update.  The source has exactly two direct imports, in order
-`PageSixtyTwoStepFiveLogRate` then `Proposition518InitialCapLog`, two public
-theorems, and three private theorems.
+`Proposition518Equation580IntegratedFixedK` then
+`Proposition518InitialCloseUnionSpatialDensity`, one public theorem, and no
+private declaration.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,379 build jobs;
-- 723 umbrella modules and 724 trust-audited Lean files;
-- a 723-module/1,366-internal-edge import DAG;
-- 4,784 axiom-audited declarations using only `Classical.choice`,
+- 9,380 build jobs;
+- 724 umbrella modules and 725 trust-audited Lean files;
+- a 724-module/1,368-internal-edge import DAG;
+- 4,785 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 6,937 blueprint declarations;
+- 6,938 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -49,12 +50,12 @@ passed with:
 
 These counts come from the unique full verification run on this exact staged
 index, not from the predecessor, source-local gates, or pre-staging static
-checks.  The independent read-only static audit also passed without
-correction.  Do not run a second full verification merely to reproduce these
-metrics.
+checks.  Do not run a second full verification merely to reproduce them.
 
 The immediate predecessor milestones leading into this checkpoint are:
 
+- `1bd9796` -- derive the all-dimensional primitive close-union estimate from
+  a caller-supplied finite AE spatial-density bound;
 - `34d31fa` -- expose the actual remaining-link endpoint graph and retain its
   embedding and foresthood as explicit conditional inputs;
 - `cf2646d` -- derive the remaining-link cardinality and AE molecule-factor
@@ -156,6 +157,10 @@ of printed pages 54--56:
     supplied finite `AESpatialDensityBound`, together with a fixed-`d`,
     fixed-`L`, fixed-`rho` threshold that combines it with the exact `A 0`
     logarithmic cap.
+19. a parallel corrected equation-(5.80) candidate-slice theorem which
+    specializes that primitive boundary to the retained configuration
+    positions and substitutes one `epsilon^(d - 1/2)` factor per selected
+    coordinate without a `B0`, gradient, initial-data, or cover binder.
 
 The eighth item removes the former realization, specification, and forest
 premises under one visible implementation convention.  It does not prove
@@ -192,7 +197,12 @@ boundary intended by (1.16)/(1.29), so it works for every supplied fixed
 `2 ≤ d` without a lattice cover.  It does not derive that finite boundary
 from `B0`, `Bol`, a cover, or Main initial data, and it changes no existing
 Main signature.  Its corrected pages-55--56 local mass bound is not the
-comparison printed in (5.81) and is not Proposition 5.18.
+comparison printed in (5.81) and is not Proposition 5.18.  The nineteenth now
+feeds that bound into the finite corrected candidate cardinality sum for a
+later probability density carrying measurability and an explicit AE boundary.
+It leaves the old B0/cover candidate theorem and all downstream series
+signatures unchanged, derives no spatial boundary, and still proves neither
+the full (5.79) term nor Proposition 5.18 or the zero-time estimate.
 
 ### Exact remaining blockers
 
@@ -251,6 +261,9 @@ comparison printed in (5.81) and is not Proposition 5.18.
    comparison in (5.81).  The new all-dimensional variant starts from an
    explicitly supplied finite `AESpatialDensityBound`; it does not derive
    that premise from `B0`, `Bol`, or the concrete initial-data package.  The
+   corrected candidate now has a parallel slice theorem using that primitive
+   input, but the grand-canonical candidate-series thresholds still consume
+   the older B0/cover theorem and have not been replaced.  The
    empty branch bypasses rather than repairs the false literal `k = 0`
    factorial-tail inequality in (5.82).
 7. `LatticeBallsCover d` is currently constructible exactly for `d <= 4`, a
@@ -298,9 +311,9 @@ consumer as any such derivation.
 The aggregate-to-series, one-output physical-factor, selected scalar-weight,
 two-carrier magnitude-consumer, conditional molecule-subcarrier, and
 ambient-scalar-to-molecule consumer seams are now frozen, as is the corrected
-close-union implication from a caller-supplied finite spatial-density bound;
-the full termwise signed equation-(5.79) representation and its analytic
-estimate are not.
+close-union implication from a caller-supplied finite spatial-density bound
+and its corrected finite-candidate-slice consumer.  The full termwise signed
+equation-(5.79) representation and its analytic estimate are not.
 
 ## 1. Exact starting point
 

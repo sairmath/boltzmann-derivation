@@ -3981,3 +3981,37 @@ The source is frozen at 208 lines and 9272 bytes with SHA-256
 `7578887b0f2b60a882bf2228b3ffc7fa3475d99522384b3896f3715c589edf6d`.
 It has two direct imports, two public theorems, and three private theorems;
 exactly the two public names enter both registries.
+
+### All-dimensional supplied-density variant of the corrected candidate slice
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (1.16)/(1.29), the equation-(5.80) candidate on printed page 55, and the corrected local-mass transition intended near (5.81) on printed page 56 | `Boltzmann.Main.exists_pos_equation580PaperCandidateIntegral_le_correctedLocalFactorCardinalitySum_of_aeSpatialDensityBound_fixedScales` | Fixes `d`, `L`, and finite `rho` before one threshold, then uses an explicitly supplied `AESpatialDensityBound` for a later one-particle probability density to bound every cardinality slice by the same corrected finite sum with one `epsilon^(d - 1/2)` factor per selected coordinate. |
+
+The fixed-scale inputs are natural `d`, natural `L`, `rho : ENNReal`,
+`2 ≤ d`, and `rho ≠ ⊤`.  After `epsilon0` come the compatible
+`Proposition325Parameters`, equality of its layer count with `L`, comparison
+of its same epsilon with the threshold, natural `s` and `n`, literal retained
+subset `H1`, `H1.1.card ≤ A 0`, paper configuration `z`, probability density
+`f0`, and `AESpatialDensityBound (fun w ↦ f0 w) rho`.  Measurability is carried
+by `f0`; it is not asserted as a separately quantified proof.
+
+The right side preserves the exact filtered range
+`m ∈ range (n + 1)` with cutoff
+`3 * initialLinkUpsilon d * H1.1.card ≤ m`, the binomial coefficient, the
+`m`th power of the corrected local factor, and the residual nonoverlap-sector
+integral on `n - m` coordinates.  Hence the same literal `n = 0`, empty-`H1`,
+and cutoff-admissible `m = 0` cases remain.
+
+This is a parallel API; the preceding B0/initial-data corrected-candidate
+theorem and its `LatticeBallsCover` premise are unchanged.  The new theorem
+does not derive its finite AE boundary from equations (1.16)/(1.29), `Bol`,
+`B0`, a cover, or Main initial data.  It does not validate printed (5.81),
+identify the candidate with the full signed (5.79) term, assemble (5.82) or
+the grand-canonical series, construct a forest or cumulant, prove Proposition
+5.18, establish the zero-time bound, or conclude Theorem 1.
+
+The source is frozen at 157 lines and 7517 bytes with SHA-256
+`95b41a15539ae9b8dfbf80c432e728abdb009bea6272b8472729ef0a7a526bdd`.
+It has two direct imports, one public theorem, and no private declaration;
+exactly the public name enters both registries.
