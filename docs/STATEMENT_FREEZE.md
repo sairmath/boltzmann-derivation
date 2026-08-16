@@ -3749,6 +3749,97 @@ Its sole direct import is
 three public theorems and nine private implementation declarations.  Exactly
 the three public names enter the blueprint and axiom registries.
 
+## Fixed-n full-ambient integral-tsum freeze
+
+The source mapping is the fixed-sector coefficient and particle-number
+expansion in (5.74)--(5.79), printed page 55.  In those displayed equations,
+the initial configuration `z_s` is fixed while only the tail variables are
+integrated.  This freeze records a separate later integration over the full
+ambient paper-configuration space.
+
+Exactly four public theorems are frozen, in source order:
+
+- `Boltzmann.Estimates.integrable_tsum_equation579FixedNRealCoefficient_of_tensor`;
+- `Boltzmann.Estimates.hasSum_integral_equation579FixedNRealCoefficient_of_tensor`;
+- `Boltzmann.Estimates.integrable_tsum_equation579FixedNRealCoefficient_of_full`;
+- `Boltzmann.Estimates.hasSum_integral_equation579FixedNRealCoefficient_of_full`.
+
+All four quantify natural numbers `d` and `s`, Proposition-3.25 parameters,
+dependent data, class enumerations, and integral realizations implicitly.
+They take explicit
+`h316 : Proposition325Equation316 data classes integrals`, followed by
+independent `H H1 : PaperLabelSubset s`.
+
+The generic pair takes the final explicit premise
+
+```text
+htensor : Integrable (fun z : PaperConfiguration d s =>
+  product over label in H of
+    (data.initialOneParticleDensity
+      (restrictPaperConfiguration H z label)).toReal).
+```
+
+The first generic conclusion is
+
+```text
+Integrable (fun z : PaperConfiguration d s =>
+  tsum (fun n => equation579FixedNRealCoefficient data H n H1 z)).
+```
+
+The second is the exact boundary
+
+```text
+HasSum
+  (fun n => integral z,
+    equation579FixedNRealCoefficient data H n H1 z)
+  (integral z, tsum (fun n =>
+    equation579FixedNRealCoefficient data H n H1 z)).
+```
+
+Both integrals use volume on the full `PaperConfiguration d s`.  The proof
+uses the established fixed-sector measurability and summability together with
+an integrable exponential majorant.
+
+The full-carrier pair has the same conclusions but replaces `htensor` by
+
+```text
+hHfull : H.1 = paperParticleLabelSet s.
+```
+
+The full tensor's integrability follows from a measure-preserving reindexing
+and probability normalization.  This is not an implicit resolution of the
+paper's unsubscripted `H`: the equality is a visible public hypothesis.
+
+For a proper `H`, complementary ambient velocity coordinates carry no density
+decay and have infinite volume in positive dimension.  The generic tensor
+premise therefore cannot be discharged by probability normalization alone,
+and no unconditional proper-carrier statement is frozen.
+
+No theorem chooses `H = H0` or `H = H1`, factors through `z_H0`, integrates a
+canonical-`H0` exact or printed signed sum, transports the contact-boundary
+identity under an integral, evaluates either ambient integral, or cancels a
+partition factor.  The tail integral already inside each coefficient is not
+interchanged with the ambient integral.
+
+There is no individual cumulant identity, all-paper-forest representation,
+paper `L1`, complete `L1 union L2`, support equality, or no-isolated theorem.
+This freeze is not all of signed (5.79), estimate (5.71), (5.80), printed
+(5.81), full printed (5.82), Proposition 5.18, the `B0` estimate, a zero-time
+bound, or Theorem 1.  Earlier coefficient, measurability, summability,
+canonical-`H0`, cumulant, forest, spatial-density, Maxwellian, and `B0`/cover
+signatures remain unchanged.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579FixedNAmbientIntegralTsum.lean`
+is frozen at 372 lines and 17384 bytes with SHA-256
+`1bdf9541802645048644a7d79b9c8304896df8c16a3c6be7846eca541ff065ad`.
+Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579FixedNAmbientMeasurability`
+and
+`Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability`.
+It has four public theorems and six private implementation declarations.
+Exactly the four public names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

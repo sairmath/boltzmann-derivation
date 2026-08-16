@@ -5879,3 +5879,69 @@ and is 279 lines and 12034 bytes.  Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient`.  It has
 three public theorems and nine private implementation declarations; only the
 three public names are registered.
+
+## Ambient coefficient integration exposes one exact tensor assumption
+
+The four public theorems in
+`Proposition518Equation579FixedNAmbientIntegralTsum` are proved statements
+and add no project axiom.  They retain the existing equation-(3.16) premise,
+the independent tensor carrier `H`, the retained carrier `H1`, and the full
+ambient paper-configuration volume.
+
+The generic pair makes its sole new analytic input explicit:
+
+```text
+Integrable (fun z : PaperConfiguration d s =>
+  product over label in H of
+    (data.initialOneParticleDensity
+      (restrictPaperConfiguration H z label)).toReal).
+```
+
+Under this `htensor` premise, the first theorem proves integrability of the
+pointwise particle-number coefficient `tsum`.  The second constructs an
+exponential factorial majorant and applies dominated convergence, giving a
+`HasSum` whose terms are the ambient integrals of the fixed-`n` coefficients
+and whose sum is the ambient integral of their `tsum`.
+
+The full-carrier pair does not assume `htensor`.  It instead requires the
+literal equality `H.1 = paperParticleLabelSet s`.  The private proof then
+uses the measure-preserving one-based-label reindexing and probability
+normalization to show that the complete initial-density tensor is integrable.
+This discharges the generic premise without choosing or changing `H1`.
+
+The distinction is essential.  For a proper `H`, the tensor omits at least
+one ambient particle coordinate.  In particular it supplies no decay in the
+complementary velocity coordinate, whose Lebesgue volume is infinite in
+positive dimension.
+Probability normalization therefore does not discharge the generic
+full-volume `htensor` premise.  The module records this obstruction and does
+not assert an unconditional proper-carrier theorem.
+
+On printed page 55, equations (5.74)--(5.79) keep the initial configuration
+`z_s` fixed while integrating the tail variables.  The ambient integral in
+these four Lean theorems is a separate subsequent analytic boundary; it is
+not identified with an integral printed in those equations.  No ambient
+integral is evaluated, no partition factor is cancelled, and the internal
+tail integral is not interchanged with the ambient one.
+
+The full-carrier hypothesis does not resolve the unsubscripted `H` in (5.79)
+or identify it with `H0`, `H1`, or a cumulant carrier.  There is no
+factorization through `z_H0`, canonical-`H0` signed-sum integration,
+printed-factor contact integration, individual cumulant identity, or
+representation of every paper forest.  No paper `L1`, complete
+`L1 union L2`, support equality, or no-isolated theorem is added.
+
+Consequently this module proves neither all of signed (5.79), estimate
+(5.71), (5.80), printed (5.81), full printed (5.82), Proposition 5.18, the
+`B0` estimate, a zero-time bound, nor Theorem 1.  Earlier coefficient,
+measurability, summability, canonical-`H0`, cumulant, forest,
+spatial-density, Maxwellian, and `B0`/cover APIs are unchanged.
+
+The source has SHA-256
+`1bdf9541802645048644a7d79b9c8304896df8c16a3c6be7846eca541ff065ad`
+and is 372 lines and 17384 bytes.  Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579FixedNAmbientMeasurability`
+and
+`Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability`.
+It has four public theorems and six private implementation declarations; only
+the four public names are registered.
