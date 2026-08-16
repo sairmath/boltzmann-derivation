@@ -3064,6 +3064,63 @@ is frozen at 88 lines and 4301 bytes with SHA-256
 It has two direct imports, one public theorem, and no private declaration.
 Exactly the public name enters the blueprint and axiom registries.
 
+## Concrete tensor-to-molecule spatial-density log-range threshold freeze
+
+The source mapping is Definition 1.6(3) and equation (1.32) on printed page
+14, Proposition 3.25 and equation (3.16) on printed page 34, equations
+(5.72)--(5.79) on printed pages 54--55, and the final scalar-to-molecule step
+near equation (5.82) on printed page 56.  Exactly one public declaration is
+frozen:
+
+- `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_initialDensityProduct_mul_initialLinkFactor_of_aeSpatialDensityBound_of_cast_le_log_fixedScales`.
+
+The declaration fixes natural `d`, natural `L`, and `rho : ENNReal`, followed
+by `2 ≤ d` and `rho ≠ ⊤`, before one existential `0 < epsilon0`.  After the
+threshold it quantifies compatible `parameters : Proposition325Parameters`,
+exact layer and epsilon comparisons, dependent `data`, `classes`, and
+`integrals`, and `Proposition325Equation316 data classes integrals`.
+
+Later still come natural `s` with
+`(s : Real) ≤ |Real.log parameters.epsilon|`, independent
+`H H1 : PaperLabelSubset s`, and
+`AESpatialDensityBound (fun w ↦ data.initialOneParticleDensity w) rho`.
+There is no separately quantified `f0`; the ambient premise and final tensor
+product use exactly the same initial-density field.
+
+After the AE boundary come the certified Penrose output `F`, molecule,
+well-formed proof, normalized labeling, explicit
+`Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge`, boundary
+convention, and the remaining-link cardinality proof.  The conclusion is
+almost everywhere in `z : PaperConfiguration d s` and bounds the concrete
+fixed-Penrose tensor-carrier magnitude series by the product of the restricted
+initial densities over `H` times the actual complete
+`Molecule.initialLinkFactor` evaluated through the bridge.
+
+The frozen proof obtains one full-configuration ambient power bound from the
+spatial-density log-range theorem before the later output and molecule choices
+and passes it unchanged to
+`grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_initialDensityProduct_mul_initialLinkFactor_of_ambient_le_rpow`.
+Every epsilon is `parameters.epsilon`; no new threshold, scalar, density, or
+carrier identification is introduced.
+
+The threshold may depend on fixed `d`, `L`, and finite `rho`, but not on any
+later analytic or representation input.  It has no `beta`, `B0`, gradient,
+initial-data, or `LatticeBallsCover` binder.  The old B0/cover concrete
+log-range theorem and every downstream signature remain unchanged.
+
+This freeze constructs no AE boundary, equation-(3.16) proof, Penrose output,
+molecule bridge, boundary convention, or remaining-link estimate.  It freezes
+no sign or allowed-far factor, `H = H1` or `H0` identification, `L1`, `L2`,
+forest, full signed (5.79), printed (5.81), full printed (5.82), cumulant,
+Proposition 5.18, zero-time estimate, Main endpoint, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579ConcreteTensorMoleculeSpatialDensityLogRangeThreshold.lean`
+is frozen at 132 lines and 7390 bytes with SHA-256
+`d474b0695ed78feaa344b824b6b93dd64f3c91776300d140b838c5d0e94bea75`.
+It has two direct imports, one public theorem, and no private declaration.
+Exactly the public name enters the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
