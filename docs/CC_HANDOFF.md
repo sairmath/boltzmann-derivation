@@ -16,33 +16,33 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`666e81d062b6123c285be334ec9ea9b6d9aa8783`
-(`Bound the Maxwellian excluded-overlap term`).  The authoritative source and
-its eight integration companions form an exact staged verified checkpoint.
-No current checkpoint commit exists.
+`aa4237ada1013dc57a578d003dcbce7a5af2ba7f`
+(`Bound the cumulant majorant integral`).  The authoritative source and its
+eight integration companions form an exact staged verified checkpoint.  No
+current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMajorantIntegral.lean`,
+`Boltzmann/Main/Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge.lean`,
 SHA-256
-`10b9a8612abfa8c797b19d995c274178ef30bb14a6a3b3121fc780e1a254c806`,
-409 lines and 18997 bytes.  Its sole direct import is the committed Maxwellian
-excluded-overlap log-rate module.
+`552863741621eed7d6365670d439253f21637fe189f86b7582193b31a6793c6b`,
+131 lines and 6089 bytes.  Its two direct imports are the existing
+concrete-signed `H0` cumulant boundary and canonical-`H0` cumulant magnitude
+consumer.
 
-It has four public declarations and six private declarations.  Exactly the
-four public names enter the declaration and axiom registries in source order;
-the six private helpers remain absent.  The other checkpoint paths are the
-generated umbrella, those two registries, the four chronological documentation
-ledgers, and this handoff.
+It has three public declarations and no private declaration.  Exactly the
+three public names enter the declaration and axiom registries in source order.
+The other checkpoint paths are the generated umbrella, those two registries,
+the four chronological documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,412 build jobs;
-- 756 umbrella modules and 757 trust-audited Lean files;
-- a 756-module/1,426-internal-edge import DAG;
-- 4,914 axiom-audited declarations using only
+- 9,413 build jobs;
+- 757 umbrella modules and 758 trust-audited Lean files;
+- a 757-module/1,428-internal-edge import DAG;
+- 4,917 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,067 blueprint declarations;
+- 7,070 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,29 +54,25 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The source defines the exact finite branch count retaining literal nonempty
-targets `H0`, all carriers `H1`, all certified Penrose outputs `F`, and the
-test `h0Candidate F = H0`.  Complete initial-link products are at most one.
-The target and complementary tensors combine into the full `f^A(0)` tensor;
-equation (3.16), the measure-preserving paper/configuration equivalence, and
-probability normalization give its extended-integral mass one.
+The first theorem is an exact one-target equivalence between `RepresentationAt`
+and nonemptiness plus the actual restricted-cumulant identity for the concrete
+canonical-`H0` Penrose sum.  It makes the implementation specialization
+`H = H0` explicit: equation (5.79), printed page 55, displays `H`, while
+equation (5.82), printed page 56, displays `H0`.  It does not claim that the
+paper identifies those carriers.
 
-The public integral theorem therefore bounds the complete all-target majorant
-by `ENNReal.ofReal` of the finite branch count.  It uses `lintegral_mono` and
-requires no measurability field on arbitrary source configuration maps.  The
-terminal theorem preserves the existing Maxwellian threshold, representations,
-and source family, replaces the generic majorant integral by the count, and
-retains the separate epsilon-power overlap summand.
+The supplied global concrete-signed predicate is stronger: it ranges over all
+admissible sectors and all targets, including the empty target.  One theorem
+projects it to a requested nonempty target and derives `1 <= s` from
+nonemptiness while retaining `s <= parameters.A 0`; another packages all
+nonempty targets in one fixed upper-capped sector.  Their conclusions do not
+remove the global premise's empty-target or other-sector obligations.
 
-The source map is equation (3.16), printed page 34; equation (5.71), printed
-page 54; equation (5.79), printed page 55; and equations (5.81)--(5.82),
-printed page 56; and the Step-5 excluded-overlap estimate, printed page 62.
-The count has no epsilon-small estimate, so the finite right side is not a
-decaying zero-time rate.  The module proves neither
-`AEMeasurable` nor `Integrable` for the real majorant, equation (5.71),
-complete equation (5.82), Proposition 5.18, a zero-time epsilon rate, full
-paper rate, or Theorem 1.  It constructs no representation or bottom-forest
-source.
+The module constructs no representation inhabitant, proves no factorization
+through the restricted configuration, and gives no completeness theorem for
+the certified output range as all paper forests.  It constructs no `L1` or
+`L1 union L2`, validates no equation (5.81), and proves no complete equation
+(5.82), Proposition 5.18, zero-time rate, full paper rate, or Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

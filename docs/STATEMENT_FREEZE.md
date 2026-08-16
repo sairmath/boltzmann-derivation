@@ -5183,6 +5183,77 @@ The source is 409 lines and 18997 bytes, with one import, four public
 declarations, and six private declarations.  Exactly the four public names
 enter both registries in source order; the six private helpers do not.
 
+## Proposition 5.18 canonical-`H0` representation bridge
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge.lean`.
+Its two direct imports, in source order, are:
+
+- `Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary`;
+- `Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer`.
+
+The three public declarations, in source and registry order, are:
+
+- `Boltzmann.Main.proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt_iff_concreteSignedAt`;
+- `Boltzmann.Main.proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt_of_concreteSigned`;
+- `Boltzmann.Main.all_nonempty_H0TensorAmbientSeriesCumulantRepresentations_of_concreteSigned`.
+
+The first theorem freezes an exact one-target `Iff`.  For implicit `d`, `s`,
+parameters, and data and explicit `H0`, the left side is
+
+```text
+Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt
+  data H0.
+```
+
+The right side is exactly `H0.1.Nonempty` together with the almost-everywhere
+equality from
+
+```text
+fun z => data.cumulant H0.1 0 (restrictPaperConfiguration H0 z)
+```
+
+to the concrete unordered-Penrose filtered sum at the same
+`parameters.epsilon`, whose multiplier is
+
+```text
+fun H1 _F z => equation579AmbientSeriesRealCoefficient data H0 H1 z.
+```
+
+This freezes the implementation specialization `H = H0`: equation (5.79),
+printed page 55, displays an unsubscripted `H`, whereas equation (5.82),
+printed page 56, displays `H0`.  No claim that the paper equates those
+carriers is frozen.
+
+The second theorem freezes a supplied
+`Proposition518Equation579ConcreteSignedCumulantRepresentation` with that
+canonical target-dependent coefficient, the upper cap
+`s <= parameters.A 0`, a target `H0`, and its nonemptiness, in that order.  It
+derives `1 <= s` from target nonemptiness and concludes the one-target
+`RepresentationAt`.  The third theorem keeps the same supplied global
+predicate and upper cap and concludes the representation for every nonempty
+target in that fixed sector.
+
+The global source predicate is stronger by definition: it ranges over every
+admissible particle sector and every target, including the empty target.
+Neither projection conclusion asks for an empty representation, but the
+supplied premise retains its empty-target and other-sector obligations.  The
+one-target `Iff` remains available without that global premise.
+
+No inhabitance of either representation predicate, inference from an
+aggregate equality, factorization through the restricted configuration, or
+completeness of the certified output range as all paper forests is frozen.
+No `L1` or `L1 union L2` construction, equation-(5.81) validation, complete
+equation (5.82), Proposition 5.18, zero-time rate, full paper rate, or
+Theorem 1 is frozen.
+
+The source map is equation (5.79), printed page 55, and equation (5.82),
+printed page 56.  Review evidence dated 2026-08-16 is SHA-256
+`552863741621eed7d6365670d439253f21637fe189f86b7582193b31a6793c6b`.
+The source is 131 lines and 6089 bytes, with two imports, three public
+declarations, and no private declaration.  Exactly the three public names
+enter both registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

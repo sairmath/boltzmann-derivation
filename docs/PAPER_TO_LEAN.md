@@ -5314,3 +5314,41 @@ is frozen at 409 lines and 18997 bytes with SHA-256
 Its sole direct import is the committed Maxwellian excluded-overlap log-rate
 module.  It has four public and six private declarations; exactly the four
 public names enter both registries in source order.
+
+### Canonical-`H0` concrete-signed representation bridge
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.79), printed page 55, versus equation (5.82), printed page 56 | `Boltzmann.Main.proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt_iff_concreteSignedAt` | Gives the exact one-target equivalence after the explicit implementation specialization `H = H0`; it does not claim that equation (5.79) identifies those carriers. |
+| The concrete-signed representation toward equations (5.79) and (5.82), printed pages 55--56 | `Boltzmann.Main.proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt_of_concreteSigned` | Projects a supplied global representation to one requested nonempty target.  Target nonemptiness derives `1 <= s`, while `s <= parameters.A 0` remains explicit. |
+| The nonempty canonical targets used toward equation (5.82), printed page 56 | `Boltzmann.Main.all_nonempty_H0TensorAmbientSeriesCumulantRepresentations_of_concreteSigned` | Packages the same projection for every nonempty target in one fixed upper-capped sector. |
+
+The one-target right side is `H0.1.Nonempty` together with the
+almost-everywhere equality from the actual restricted cumulant to the
+canonical concrete-signed Penrose sum.  It retains every `H1`, certified
+output, ambient-configuration dependency, and the same
+`parameters.epsilon`.  The certified-output argument is ignored only because
+the chosen ambient-series coefficient is independent of it.
+
+The supplied global predicate is stronger than either conclusion: it
+quantifies over every admissible sector and every target, including the empty
+target.  The projections require representations only for the requested
+nonempty target or family, but do not remove the global premise's empty-target
+or other-sector obligations.  A caller possessing only the one-target
+identity can instead use the first equivalence directly.
+
+No theorem constructs an inhabitant of either representation predicate,
+infers a termwise identity from an aggregate equality, factors the coefficient
+through the restricted configuration, or identifies the certified output
+range with all paper forests.  The module constructs no `L1` or
+`L1 union L2`, validates no equation (5.81), and proves no complete equation
+(5.82), Proposition 5.18, zero-time rate, full paper rate, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge.lean`
+is frozen at 131 lines and 6089 bytes with SHA-256
+`552863741621eed7d6365670d439253f21637fe189f86b7582193b31a6793c6b`.
+Its two direct imports are the existing concrete-signed `H0` cumulant boundary
+and canonical-`H0` cumulant magnitude consumer.  It has three public
+declarations and no private declaration; exactly the three public names enter
+both registries in source order.
