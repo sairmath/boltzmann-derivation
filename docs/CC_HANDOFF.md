@@ -16,39 +16,47 @@ module path and namespace substituted for its old `HardSphere` example.
 ### Current checkpoint and verification status
 
 The current integration descends directly from the clean verified predecessor
-`cf2646de2ac51b14a70aeb5637b1283d5bd6d59e`
-(`Derive remaining-link bounds from forest carriers`).  The new
-checkpoint commit cannot truthfully record its own not-yet-known hash; after
-checkout, obtain the
-authoritative current hash with `git log -1 --oneline`.  The former starting
-point `32b9f28` is historical and is no longer a continuation point.
+`34d31faeff2500128421aedcdc8c493a0ea47578`
+(`Expose the actual remainder-link endpoint forest`).  The new checkpoint
+cannot truthfully record its own not-yet-known commit hash; after
+checkout, obtain the authoritative current hash with
+`git log -1 --oneline`.  The former starting point `32b9f28` is historical
+and is no longer a continuation point.
 
 This exact nine-path verified checkpoint adds the frozen source
-`Boltzmann/Estimates/Proposition518Equation579MoleculeRemainingEndpointForest.lean`,
+`Boltzmann/Estimates/Proposition518InitialCloseUnionSpatialDensity.lean`,
 SHA-256
-`550ef3046c7d368cef8b5c448d90601b07d37929d4debf981b53e4e61ce0eb99`,
-234 lines and 12310 bytes, together with its umbrella import, eight public
-registrations, four audit-ledger updates, and this handoff update.
+`7578887b0f2b60a882bf2228b3ffc7fa3475d99522384b3896f3715c589edf6d`,
+208 lines and 9272 bytes, together with its umbrella import, two public names
+in each declaration registry, four documentation-ledger updates, and this
+handoff update.  The source has exactly two direct imports, in order
+`PageSixtyTwoStepFiveLogRate` then `Proposition518InitialCapLog`, two public
+theorems, and three private theorems.
 
-On this exact staged nine-path index, the root-owned single full verification
+On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,378 build jobs;
-- 722 umbrella modules and 723 trust-audited Lean files;
-- a 722-module/1,364-internal-edge import DAG;
-- 4,782 axiom-audited declarations using only `Classical.choice`,
+- 9,379 build jobs;
+- 723 umbrella modules and 724 trust-audited Lean files;
+- a 723-module/1,366-internal-edge import DAG;
+- 4,784 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 6,935 blueprint declarations;
+- 6,937 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
 - a clean generated/dependency gate 10.
 
-These counts come from this checkpoint's single staged full verification run,
-not from the predecessor or from source-local and pre-staging static checks.
+These counts come from the unique full verification run on this exact staged
+index, not from the predecessor, source-local gates, or pre-staging static
+checks.  The independent read-only static audit also passed without
+correction.  Do not run a second full verification merely to reproduce these
+metrics.
 
 The immediate predecessor milestones leading into this checkpoint are:
 
+- `34d31fa` -- expose the actual remaining-link endpoint graph and retain its
+  embedding and foresthood as explicit conditional inputs;
 - `cf2646d` -- derive the remaining-link cardinality and AE molecule-factor
   bound from a supplied abstract forest carrier and edge equivalence;
 - `14c676a` -- derive the uniform ambient scalar from the logarithmic particle
@@ -144,6 +152,10 @@ of printed pages 54--56:
     `linkLines`, and whose conditional realization requires an embedding of
     the incident-line support into `H1` plus foresthood of that concrete
     multigraph.
+18. an all-dimensional corrected close-union implication from an explicitly
+    supplied finite `AESpatialDensityBound`, together with a fixed-`d`,
+    fixed-`L`, fixed-`rho` threshold that combines it with the exact `A 0`
+    logarithmic cap.
 
 The eighth item removes the former realization, specification, and forest
 premises under one visible implementation convention.  It does not prove
@@ -175,7 +187,12 @@ multiplicity.  It still requires the incident-support embedding and forest
 proof, proves no surjectivity or support equality, and does not identify its
 graph with the paper's `L1`.  None of these checkpoints restores a sign,
 identifies an individual cumulant, proves Proposition 5.18, or proves the
-zero-time analytic bound.
+zero-time analytic bound.  The eighteenth starts at the primitive spatial
+boundary intended by (1.16)/(1.29), so it works for every supplied fixed
+`2 ≤ d` without a lattice cover.  It does not derive that finite boundary
+from `B0`, `Bol`, a cover, or Main initial data, and it changes no existing
+Main signature.  Its corrected pages-55--56 local mass bound is not the
+comparison printed in (5.81) and is not Proposition 5.18.
 
 ### Exact remaining blockers
 
@@ -231,11 +248,17 @@ zero-time analytic bound.
    position projection of the full phase configuration.
 6. The scalar route uses the corrected close-union estimate and fixed
    polylogarithmic absorption rather than asserting the problematic printed
-   comparison in (5.81).  The empty branch bypasses rather than repairs the
-   false literal `k = 0` factorial-tail inequality in (5.82).
+   comparison in (5.81).  The new all-dimensional variant starts from an
+   explicitly supplied finite `AESpatialDensityBound`; it does not derive
+   that premise from `B0`, `Bol`, or the concrete initial-data package.  The
+   empty branch bypasses rather than repairs the false literal `k = 0`
+   factorial-tail inequality in (5.82).
 7. `LatticeBallsCover d` is currently constructible exactly for `d <= 4`, a
-   genuine all-dimensional obstruction.  The `B0` cumulant estimate and the
-   complete initial-data-to-zero-time analytic bound remain absent.
+   genuine all-dimensional obstruction for the existing B0/Main consumers.
+   The primitive spatial-density API avoids that premise only by requiring
+   the caller to supply the AE density bound directly; it constructs neither
+   a cover nor a cover-free B0-to-density bridge.  The `B0` cumulant estimate
+   and the complete initial-data-to-zero-time analytic bound remain absent.
 8. `Proposition325LayerZeroTruncationMatch` remains an explicit unproved
    almost-everywhere premise, not a pointwise theorem.  The new iff shows that
    `InitialSeriesZeroTimeCorrelationBound` and the complete layer-zero
@@ -266,13 +289,18 @@ convention only at its established almost-everywhere/integral strength.  It
 must not claim that the new bridge exists merely because its structure and
 conditional factorization are defined.  If the signed-cumulant construction
 remains blocked,
-record that exact obstruction and continue independently with the
-all-dimensional cover or a genuine proof of the explicit layer-zero
-truncation match rather than adding another aggregate representation wrapper.
+record that exact obstruction and continue independently with a genuine
+all-dimensional derivation of the finite AE spatial-density premise from the
+paper hypotheses, a cover-free B0-to-density bridge, or a proof of the
+explicit layer-zero truncation match.  Do not describe the new primitive
+consumer as any such derivation.
+
 The aggregate-to-series, one-output physical-factor, selected scalar-weight,
 two-carrier magnitude-consumer, conditional molecule-subcarrier, and
-ambient-scalar-to-molecule consumer seams are now frozen; the full termwise
-signed equation-(5.79) representation and its analytic estimate are not.
+ambient-scalar-to-molecule consumer seams are now frozen, as is the corrected
+close-union implication from a caller-supplied finite spatial-density bound;
+the full termwise signed equation-(5.79) representation and its analytic
+estimate are not.
 
 ## 1. Exact starting point
 

@@ -3946,3 +3946,38 @@ The source is frozen at 234 lines and 12310 bytes with SHA-256
 `550ef3046c7d368cef8b5c448d90601b07d37929d4debf981b53e4e61ce0eb99`.
 It has one direct import, eight public declarations, and one private theorem;
 exactly the eight public names enter both registries.
+
+### All-dimensional close-union boundary from supplied spatial density
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (1.16) and (1.29), and the local retained-position mass used on printed pages 55--56 between (5.79) and (5.81) | `Boltzmann.Estimates.lintegral_initialCloseUnion_le_of_aeSpatialDensityBound` | From measurable `f`, a supplied `AESpatialDensityBound f rho`, positive dimension, a finite set, and an anchor map, bounds the mass of the union of closed epsilon-balls by `card(H) * rho * volume(B_d(0, epsilon))`. |
+| Definition 1.6(3), equation (1.32), and the corrected small-epsilon local-mass route near (5.81) | `Boltzmann.Estimates.exists_pos_initialCloseUnion_lintegral_le_rpow_of_A_zero_of_aeSpatialDensityBound_fixedScales` | Fixes `d`, `L`, and finite `rho` before the threshold; for every later compatible parameter block, supplied measurable density boundary, finite set with `H.card ≤ A 0`, and anchors, absorbs the fixed logarithmic cap into the `epsilon^d` mass and concludes `epsilon^(d - 1/2)`. |
+
+The first theorem uses the exact closed-ball expression
+`(H.card : ENNReal) * (rho * ((ENNReal.ofReal epsilon)^d *
+euclideanBallVolumeConstant d))`.  It needs only `0 < d`.  The fixed-scale
+theorem assumes `2 ≤ d` and makes the intended finiteness of the
+caller-supplied constant explicit as `rho ≠ ⊤`; `d`, `L`, and `rho` all
+precede `epsilon0`.  The compatible parameters, their epsilon, density,
+`AESpatialDensityBound`, finite set, `A 0` cardinality proof, and anchors
+all follow the threshold.
+
+This is the all-dimensional implication from the primitive spatial-density
+boundary, not an all-dimensional construction of that boundary.  In
+particular, neither declaration derives `AESpatialDensityBound` from `B0`, a
+`Bol` norm, `LatticeBallsCover`, equation (1.16), equation (1.29), or the
+concrete Main initial-data package.  Existing `B0`/Main close-union consumers
+and their substantive cover premise are unchanged.  The module constructs no
+paper parameter hierarchy, finite set, `f^A(0)` representation, forest,
+cumulant, or zero-time estimate, and it consumes no gradient assumption.
+
+The statements formalize a corrected local-mass auxiliary for printed
+pages 55--56.  They neither validate nor restate the wrong-direction
+comparison printed after (5.81), and they do not prove (5.81), Proposition
+5.18, a Main endpoint, or Theorem 1.
+
+The source is frozen at 208 lines and 9272 bytes with SHA-256
+`7578887b0f2b60a882bf2228b3ffc7fa3475d99522384b3896f3715c589edf6d`.
+It has two direct imports, two public theorems, and three private theorems;
+exactly the two public names enter both registries.

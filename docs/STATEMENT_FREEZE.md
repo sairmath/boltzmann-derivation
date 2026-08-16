@@ -2750,6 +2750,64 @@ is frozen at 234 lines and 12310 bytes with SHA-256
 It has one direct import, eight public declarations, and one private theorem.
 Exactly the eight public names enter the blueprint and axiom registries.
 
+## Initial close-union spatial-density freeze
+
+The source mapping is the spatial-density control intended by equations
+(1.16) and (1.29), followed by the finite retained-position close-union used
+on printed pages 55--56 in the route from (5.79) toward (5.81).  This freeze
+records a corrected primitive conditional boundary, not the comparison
+printed in (5.81) and not Proposition 5.18.  Exactly two public declarations
+are frozen:
+
+- `Boltzmann.Estimates.lintegral_initialCloseUnion_le_of_aeSpatialDensityBound`;
+- `Boltzmann.Estimates.exists_pos_initialCloseUnion_lintegral_le_rpow_of_A_zero_of_aeSpatialDensityBound_fixedScales`.
+
+The first declaration has implicit natural dimension `d`, an arbitrary
+carrier type with decidable equality, measurable
+`f : PhasePoint d -> ENNReal`, a caller-supplied
+`AESpatialDensityBound f rho`, `0 < d`, a finite set `H` in that type, an
+anchor map into `Position d`, and real `epsilon`.  Its conclusion is exactly
+
+```text
+lintegral f over the union of closed epsilon-balls at the anchors
+  ≤ (H.card : ENNReal)
+       * (rho * ((ENNReal.ofReal epsilon)^d
+           * euclideanBallVolumeConstant d)).
+```
+
+The second declaration fixes natural `d`, natural `L`, and
+`rho : ENNReal`, followed by `2 ≤ d` and the explicit finiteness premise
+`rho ≠ ⊤`, before one existential `0 < epsilon0`.  After the threshold it
+quantifies a `Proposition325Parameters` block, dimension compatibility, the
+equality `parameters.L = L`, and
+`parameters.epsilon ≤ epsilon0`; then an arbitrary carrier type with
+decidable equality, measurable density, supplied
+`AESpatialDensityBound f rho`, finite set with
+`H.card ≤ parameters.A 0`, and anchor map.  It concludes exactly that the
+same close-union integral is at most
+`ENNReal.ofReal (parameters.epsilon^(d - 1/2))`.
+
+The threshold may depend on fixed `d`, `L`, and finite `rho`, but not on the
+later parameter block, density, spatial-bound proof, carrier, cardinality
+proof, or anchors.  The theorem consumes the frozen exact layer-zero
+logarithmic cap; it does not choose the compatible hierarchy or prove the
+caller-supplied cardinality premise.
+
+Neither declaration derives `AESpatialDensityBound` from `B0`, `Bol`, a
+Maxwellian bound, `LatticeBallsCover`, equation (1.16), equation (1.29), or
+the concrete Main initial-data assumptions.  No all-dimensional cover is
+constructed, and all existing B0/Main close-union statements retain their
+cover premise and signatures.  No gradient, `f^A(0)` representation, forest,
+cumulant, initial-series estimate, zero-time bridge, full (5.81), Proposition
+5.18, Main endpoint, or Theorem 1 is frozen here.
+
+The source
+`Boltzmann/Estimates/Proposition518InitialCloseUnionSpatialDensity.lean` is
+frozen at 208 lines and 9272 bytes with SHA-256
+`7578887b0f2b60a882bf2228b3ffc7fa3475d99522384b3896f3715c589edf6d`.
+It has two direct imports, two public theorems, and three private theorems.
+Exactly the two public names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
