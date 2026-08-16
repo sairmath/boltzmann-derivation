@@ -5324,6 +5324,69 @@ The source is 131 lines and 6840 bytes, with two imports, one public
 declaration, and no private declaration.  Exactly the public name enters both
 registries.
 
+## Proposition 5.18 exact-Clause-C retained source
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579RetainedMoleculeExactClauseCSource.lean`.
+Its two direct imports, in source order, are:
+
+- `Boltzmann.Estimates.Proposition518Equation579RetainedMoleculeFamilyReduction`;
+- `Boltzmann.Molecule.ExactDefinition320`.
+
+The two public declarations, in source and registry order, are:
+
+- `Boltzmann.Estimates.Equation579RetainedMoleculeExactClauseCSource`;
+- `Boltzmann.Estimates.equation579RetainedMoleculeBottomForestSource_of_exactClauseCSource`.
+
+The source record freezes, after implicit `d`, `s`, literal `H1`, and certified
+Penrose output `F`, these fields in order:
+
+```text
+representative : LabeledMolecule
+rootCount : Nat
+representative.labels.rootLabelSet representative.data.layers
+  = Finset.Icc 1 rootCount
+bridge for the canonical Remark-5.13 normalized representative
+every remainder-incident physical label belongs to H1
+representative.data.ExactDefinition320ClauseC representative.wellFormed.
+```
+
+The `bridge` remains an explicit selected-link/molecule-link isomorphism for
+the canonical normalized representative.  The remainder field remains an
+explicit inclusion for every actual remainder-incident line; neither is
+derived from exact Clause C or the certified Penrose output.
+
+The conversion freezes the canonical
+`remark513NormalizedRepresentative source.representative source.rootCount
+source.rootLabels`, its normalization proof, the supplied dependent bridge,
+the constant boundary convention `.near`, the supplied remainder inclusion,
+and the bottom forest obtained from `source.exactClauseC.2`.  The normalized
+representative has the same `MoleculeData` and well-formedness proof
+definitionally.  Its explicit `remark513NormalizedRepresentativeIso` has
+identity molecule-data isomorphism, so this is an explicit identity/isomorphism
+bridge rather than an unexplained relabeling.
+
+The record and conversion construct no molecule, root-count interval proof,
+selected-link subcarrier, selected-edge equivalence, configuration map,
+distance equality, remainder-label inclusion, dependent molecule family, or
+all-paper-forest coverage.  The root count remains independent of the ambient
+paper sector and is not identified with `H1`, `H0`, or support.  No conversion
+from `ExactDefinition320ClauseC` to the older layer-cluster Clause-C predicate
+is frozen; only their common bottom-forest conjunct is used.
+
+No signed equation (5.79), complete equation (5.82), cumulant representation,
+Proposition 5.18, epsilon rate, zero-time bound, or Theorem 1 is frozen.
+
+The source map is Definition 3.20(1c), printed page 31; Remark 5.13 and
+equation (5.34), printed page 48; equation (5.72), printed page 54; equations
+(5.77)--(5.79), printed page 55; and the final step after equation (5.82),
+printed page 56.  Review evidence dated 2026-08-16 is SHA-256
+`84202a05f8c71074508a49466a70458cb21be3d31f0a2862a40044a036e8a53a`.
+The source is 139 lines and 6602 bytes, with two imports, two public
+declarations, and one private declaration.  Exactly the two public names
+enter both registries in source order; the private bottom-forest helper does
+not.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

@@ -6994,3 +6994,56 @@ printed pages 55--56; and the Step-5 excluded-overlap estimate, printed page
 and is 131 lines and 6840 bytes.  Its two direct imports are the finite
 canonical-`H0` majorant-integral module and the canonical-`H0` representation
 bridge.  It has one public declaration and no private declaration.
+
+## The exact-Clause-C source keeps the nonconstructible branch data explicit
+
+The two public declarations in
+`Proposition518Equation579RetainedMoleculeExactClauseCSource` are ordinary
+proved Lean definitions and add no project axiom.  Its one private bottom-
+forest helper remains absent from both registries; exactly the two public
+names enter them in source order.
+
+`Equation579RetainedMoleculeExactClauseCSource` retains an arbitrary labeled
+molecule representative, an independent `rootCount`, and the explicit
+identity of its root-label set with `Finset.Icc 1 rootCount`.  It also retains
+the selected-link/molecule-link bridge for the canonical Remark-5.13
+normalized representative, inclusion of every actual remainder-incident
+physical label in the literal carrier `H1`, and the source-exact
+`ExactDefinition320ClauseC` premise.
+
+The normalization changes only the labeling.  The original and normalized
+representatives are related by `remark513NormalizedRepresentativeIso`, whose
+underlying molecule-data isomorphism is the identity.  Thus the common bottom-
+forest conjunct transports definitionally from `source.exactClauseC.2` to the
+canonical normalized representative.  This is an explicit identity/isomorphism
+bridge, not a silent replacement of the caller's representative.
+
+`equation579RetainedMoleculeBottomForestSource_of_exactClauseCSource` converts
+that record to the existing bottom-forest source.  It uses the same-data
+canonical normalized representative, its normalization proof, the supplied
+dependent bridge and remainder inclusion, the fixed contact convention
+`.near`, and the bottom forest from exact Clause C.  Away from exact contact,
+the printed relation already determines the boundary factor.
+
+The module constructs no molecule, root-label interval proof, selected-link
+subcarrier, selected-edge equivalence, configuration map, distance equality,
+or remainder-label inclusion.  It does not convert
+`ExactDefinition320ClauseC` into the older layer-cluster Clause-C predicate;
+only their common bottom-forest conjunct is used.  The independent root count
+is not identified with the ambient particle count, `H1`, `H0`, or molecule
+support.
+
+No certified Penrose range is proved to contain all paper forests; no molecule
+family, auxiliary `L1`, support equality, surjectivity, no-isolated condition,
+or empty/singleton carrier resolution is constructed.  The module proves no
+signed equation (5.79), complete equation (5.82), cumulant representation,
+Proposition 5.18, epsilon rate, zero-time bound, or Theorem 1.
+
+The source map is Definition 3.20(1c), printed page 31; Remark 5.13 and
+equation (5.34), printed page 48; equation (5.72), printed page 54; equations
+(5.77)--(5.79), printed page 55; and the final step after equation (5.82),
+printed page 56.  The source has SHA-256
+`84202a05f8c71074508a49466a70458cb21be3d31f0a2862a40044a036e8a53a`
+and is 139 lines and 6602 bytes.  Its two direct imports are the retained-
+molecule family reduction and exact Definition-3.20 modules.  It has two
+public declarations and one private declaration.

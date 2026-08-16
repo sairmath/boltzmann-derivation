@@ -16,32 +16,33 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`96aac9b78c1a310232c38eec9b60980016fb2c55`
-(`Bridge canonical H0 cumulant representations`).  The authoritative source
+`a263556ddc2f1fbab415819aad58db7d3760de76`
+(`Compose the concrete signed cumulant endpoint`).  The authoritative source
 and its eight integration companions form an exact staged verified checkpoint.
 No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantConcreteSignedTerminal.lean`,
+`Boltzmann/Estimates/Proposition518Equation579RetainedMoleculeExactClauseCSource.lean`,
 SHA-256
-`7d718f6046c692bf54ef86e3a00ebe1688f7e05430ce230492f1703e9611b7e0`,
-131 lines and 6840 bytes.  Its two direct imports are the finite canonical-
-`H0` majorant-integral module and the canonical-`H0` representation bridge.
+`84202a05f8c71074508a49466a70458cb21be3d31f0a2862a40044a036e8a53a`,
+139 lines and 6602 bytes.  Its two direct imports are the retained-molecule
+family reduction and exact Definition-3.20 modules.
 
-It has one public declaration and no private declaration.  Exactly that public
-name enters the declaration and axiom registries.  The other checkpoint paths
-are the generated umbrella, those two registries, the four chronological
+It has two public declarations and one private declaration.  Exactly the two
+public names enter the declaration and axiom registries in source order; the
+private bottom-forest helper remains absent.  The other checkpoint paths are
+the generated umbrella, those two registries, the four chronological
 documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,414 build jobs;
-- 758 umbrella modules and 759 trust-audited Lean files;
-- a 758-module/1,430-internal-edge import DAG;
-- 4,918 axiom-audited declarations using only
+- 9,415 build jobs;
+- 759 umbrella modules and 760 trust-audited Lean files;
+- a 759-module/1,432-internal-edge import DAG;
+- 4,920 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,071 blueprint declarations;
+- 7,073 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -53,24 +54,26 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The theorem replaces the endpoint's family of nonempty-target representations
-by one supplied stronger global concrete-signed predicate.  That premise is
-placed after the paper solution and Maxwellian estimate but before the sector
-binder because it quantifies over all admissible sectors and every target,
-including the empty target.
+The source-facing record keeps the arbitrary representative, independent root
+count and explicit `Finset.Icc 1 rootCount` root interval, selected-link/
+molecule-link bridge for the canonical normalized representative, inclusion
+of every remainder-incident physical label in `H1`, and
+`ExactDefinition320ClauseC`.
 
-The endpoint retains `1 <= s` explicitly.  Its logarithmic range and dimension
-compatibility derive `s <= parameters.A 0`, allowing the representation bridge
-to supply every nonempty target.  The canonical coefficient uses the explicit
-implementation choice `H = H0`, and the same `parameters.epsilon` occurs in
-the representation, majorant, overlap estimate, and count-plus-power result.
+Remark-5.13 normalization changes only the labeling.  Its explicit
+`remark513NormalizedRepresentativeIso` has identity molecule-data isomorphism,
+so `ExactDefinition320ClauseC.2` supplies the normalized bottom forest
+definitionally.  The public conversion retains the supplied bridge and
+remainder inclusion and fixes the exact-contact convention to `.near`.
 
-The source map is equation (3.16), printed page 34; equations (5.79)--(5.82),
-printed pages 55--56; and the Step-5 excluded-overlap estimate, printed page
-62.  No representation or source family is constructed, and no termwise fact
-is inferred from an aggregate equality.  The count is finite but not proved
-epsilon-small, so this is no decaying zero-time rate.  The module proves no
-complete equation (5.82), Proposition 5.18, full paper rate, or Theorem 1.
+The source map is Definition 3.20(1c), printed page 31; Remark 5.13 and
+equation (5.34), printed page 48; equation (5.72), printed page 54; equations
+(5.77)--(5.79), printed page 55; and the final step after equation (5.82),
+printed page 56.  No molecule, bridge, remainder inclusion, family, or
+all-paper-forest coverage is constructed.  The root count is not identified
+with the ambient sector, `H1`, `H0`, or support.  The module proves no signed
+equation (5.79), complete equation (5.82), cumulant representation,
+Proposition 5.18, epsilon rate, zero-time bound, or Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
