@@ -6565,3 +6565,67 @@ and is 312 lines and 14901 bytes.  Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient`.
 It has three public declarations and five private implementation
 declarations; exactly the three public names are registered in source order.
+
+## Spatial density and log range now close the canonical-`H0` molecule bound
+
+The three public theorems in
+`Proposition518Equation579H0RestrictedTensorMoleculeSpatialDensityLogRangeThreshold`
+add no project axiom.  Fixed `d`, `L`, a finite primitive spatial-density
+constant `rho`, `2 <= d`, and `rho != top` determine one positive `epsilon0`.
+Only afterwards are the compatible parameter record, equality of its `L`,
+the comparison `parameters.epsilon <= epsilon0`, dependency record, particle
+number and upper logarithmic range, carriers, local configurations, retained
+families, and concrete `AESpatialDensityBound` supplied.
+
+The first theorem combines the canonical-`H0` coverage-candidate bridge with
+the all-subsets corrected candidate threshold and the source logarithmic cap.
+For every explicit `H1 subset H0` and local `zH0`, it proves
+
+```text
+grandCanonicalWeightedEquation579H0RestrictedCoverageSeries ... <=
+  ENNReal.ofReal
+    (parameters.epsilon ^ (initialLinkUpsilon d * |H1|)).
+```
+
+Every epsilon in the local coverage series, candidate threshold, cap bridge,
+and power is the same `parameters.epsilon`; the density is always
+`data.initialOneParticleDensity`.  The proof direction is local coverage
+below the integrated equation-(5.80) candidate and then below the displayed
+power.  It neither compares with nor reverses the smaller ambient external
+series.
+
+The second theorem supplies this complete family of local bounds to the
+tensor-retaining aggregate for independent `H H0` behind the visible
+`H subset H0` premise and a caller-supplied dependent retained-term family.
+The third theorem accepts instead a dependent family of
+`Equation579RetainedMoleculeBottomForestSource` branches indexed by literal
+`H1`, certified output `F`, and the exact equation `h0Candidate F = H0`.  It
+uses the committed deterministic source-to-term reduction and retains that
+conversion explicitly in the right-hand molecule sum.  No source family or
+source branch is constructed; the retained-term family in the right-hand sum
+is obtained by the displayed deterministic conversion.  Both aggregate
+conclusions are almost everywhere because the inherited selected-close
+contact comparison is almost everywhere.
+
+Empty and singleton `H1`, `s = 0`, and the outer `n = 0` sector retain their
+literal all-subsets behavior.  The carriers `H`, `H0`, and `H1` are not
+identified.  The native initial-density tensor is retained and is neither
+identified with printed `f^A(0)` through equation (3.16) nor bounded by one.
+
+The source map is the logarithmic range in equation (1.32), printed page 14;
+Definition 3.20(1c), printed page 31, for the source-facing third theorem;
+the corrected canonical-`H0` contribution and candidate in equations
+(5.79)--(5.80), printed page 55; and the conservative corrected route around
+printed (5.81) toward the tensor/molecule structure associated with (5.82),
+printed page 56.  The module does not validate printed (5.81), prove complete
+(5.82), construct a spatial-density estimate or molecule source, prove full
+signed (5.79), a cumulant representation, Proposition 5.18, the missing `B0`
+estimate, the zero-time bound, or Theorem 1.
+
+The source has SHA-256
+`01e333cf3bf9e002ba1cbdb334b18076ba81dcbdbb5d1780392ee12d614b766b`
+and is 190 lines and 9989 bytes.  Its four direct imports, in order, are the
+canonical-`H0` coverage-candidate bridge, retained-molecule family reduction,
+initial-cap range, and all-subsets spatial-density candidate threshold.  It
+has three public theorems and no private declaration; exactly the three
+public names are registered in source order.

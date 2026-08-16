@@ -4790,6 +4790,68 @@ declarations, and five private implementation declarations.  Exactly the
 three public names enter both registries in source order; all private names
 remain absent.
 
+## Proposition 5.18 spatial-density/log-range canonical-`H0` capstone
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0RestrictedTensorMoleculeSpatialDensityLogRangeThreshold.lean`.
+Its four direct imports, in order, are the canonical-`H0` coverage-candidate
+bridge, retained-molecule family reduction, initial-cap range, and all-subsets
+spatial-density candidate threshold.  The three public declarations, in
+source and registry order, are:
+
+- `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579H0RestrictedCoverageSeries_le_rpow_of_aeSpatialDensityBound_of_cast_le_log_fixedScales`;
+- `Boltzmann.Main.exists_pos_abs_equation579H0FilteredAmbientSeriesSum_ae_le_tensor_mul_retainedMoleculeSum_of_aeSpatialDensityBound_of_cast_le_log_fixedScales`;
+- `Boltzmann.Main.exists_pos_abs_equation579H0FilteredAmbientSeriesSum_ae_le_tensor_mul_retainedMoleculeSum_of_bottomForestSources_of_aeSpatialDensityBound_of_cast_le_log_fixedScales`.
+
+All three declarations freeze fixed
+
+```text
+d, L, rho, 2 <= d, rho != top
+```
+
+before one positive `epsilon0`.  Only afterwards come the compatible parameter
+record, equality of its `L`, `parameters.epsilon <= epsilon0`, dependency
+record, `s`, `(s : Real) <= |log parameters.epsilon|`, carriers,
+configurations, representation families, and
+`AESpatialDensityBound data.initialOneParticleDensity rho`.
+
+The first theorem freezes, for every explicit `H1 subset H0` and local `zH0`,
+
+```text
+grandCanonicalWeightedEquation579H0RestrictedCoverageSeries
+    H0 H1 hH1 zH0 parameters.epsilon
+      data.initialOneParticleDensity <=
+  ENNReal.ofReal
+    (parameters.epsilon ^ (initialLinkUpsilon d * |H1|)).
+```
+
+It composes the local coverage-candidate bridge with the all-subsets corrected
+candidate threshold and the exact logarithmic cap.  Every epsilon and density
+is unchanged.  Empty/singleton `H1`, `s = 0`, and `n = 0` remain included.
+
+The second theorem freezes the resulting AE tensor-times-molecule bound for a
+caller-supplied dependent `Equation579RetainedMoleculeTerm` family.  The third
+freezes the same bound for dependent
+`Equation579RetainedMoleculeBottomForestSource` branches and exposes the
+deterministic `equation579RetainedMoleculeTerm_of_bottomForestSource`
+conversion in the right-hand sum.  It constructs no source branch.  Both keep
+independent `H subset H0`, the native density tensor, actual complete molecule
+factors, and the exact branch equation `h0Candidate F = H0`.
+
+The source map is equation (1.32), printed page 14; Definition 3.20(1c),
+printed page 31; equations (5.79)--(5.80), printed page 55; and the corrected
+auxiliary route around printed (5.81) toward the structure associated with
+(5.82), printed page 56.  No validation of printed (5.81), equation-(3.16)
+density identification, tensor bound by one, ambient inequality reversal,
+full signed (5.79), complete (5.82), cumulant representation, Proposition
+5.18, missing `B0` estimate, zero-time bound, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is SHA-256
+`01e333cf3bf9e002ba1cbdb334b18076ba81dcbdbb5d1780392ee12d614b766b`.
+The source is 190 lines and 9989 bytes, with four imports, three public
+theorems, and no private declaration.  Exactly the three public names enter
+both registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

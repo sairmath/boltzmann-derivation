@@ -15056,3 +15056,48 @@ counts are 9,406 build jobs, 750 umbrella modules, 751 trust-audited Lean
 files, a 750-module/1,414-internal-edge DAG, 4,891 axiom declarations, and
 7,044 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: close the canonical-`H0` tensor-molecule bound from spatial density
+
+The new Main source
+`Boltzmann/Main/Proposition518Equation579H0RestrictedTensorMoleculeSpatialDensityLogRangeThreshold.lean`
+imports the canonical-`H0` coverage-candidate bridge, retained-molecule family
+reduction, initial-cap range, and all-subsets spatial-density candidate
+threshold.  The four imports are irredundant and create no Main/Estimates
+cycle.
+
+For fixed `d`, `L`, finite `rho`, and `2 <= d`, the first theorem chooses one
+positive threshold before any parameter record, dependency data, particle
+number, carrier, or local configuration.  The later upper logarithmic range
+puts every retained subset below `A 0`; the explicit extension feeds the
+corrected equation-(5.80) candidate threshold.  This proves every required
+local native coverage inequality with the same `parameters.epsilon` and
+`data.initialOneParticleDensity`.
+
+The second theorem supplies those inequalities to the tensor-retaining
+canonical-`H0` aggregate for a dependent retained-term family.  The third
+accepts instead the source-facing bottom-forest records from Definition
+3.20(1c) and invokes the committed deterministic conversion branchwise.
+Both retain independent `H subset H0`, the native density tensor, actual
+complete molecule factors, and the inherited AE qualifier.  No aggregate
+inequality is reversed.
+
+The all-subsets input preserves empty/singleton retained carriers and the
+outer `n = 0` sector.  This module derives neither the finite spatial-density
+bound nor any retained source family.  It proves no printed (5.81), equation-
+(3.16) density identification, tensor bound by one, full signed (5.79),
+complete (5.82), cumulant representation, Proposition 5.18, missing `B0`
+estimate, zero-time bound, or Theorem 1.
+
+The source SHA-256 is
+`01e333cf3bf9e002ba1cbdb334b18076ba81dcbdbb5d1780392ee12d614b766b`;
+the file has 190 lines and 9989 bytes, four imports, three public theorems,
+and no private declaration.  Exactly the three public names enter both
+registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `4e08dad98490b4a9d3f6151f4068c17529f39204`.  Its projected
+counts are 9,407 build jobs, 751 umbrella modules, 752 trust-audited Lean
+files, a 751-module/1,418-internal-edge DAG, 4,894 axiom declarations, and
+7,047 blueprint declarations.  These remain projections until the root-owned
+staged full verification.
