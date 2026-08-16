@@ -6113,3 +6113,43 @@ and is 134 lines and 5756 bytes.  Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries`.
 It has four public declarations and no private declaration; only the four
 public names are registered.
+
+## The H0-restricted coefficient is an explicit upper-bound construction
+
+The nine public declarations in
+`Proposition518Equation579H0RestrictedCoefficient` are ordinary proved
+definitions or theorems and add no project axiom.  The exact external-factor
+split assumes the visible carrier inclusion `H1.1 subset H0.1`.  For terms
+selected by the concrete canonical filter, a separate theorem derives this
+inclusion from `h0Candidate = H0`.
+
+The split retains an outside-`H0` cross indicator.  The paper-faithful
+external indicator is exactly the product of the restricted factor and this
+outside factor.  The subsequent inequality uses only the private theorem that
+the outside zero-one factor is at most one.  It does not turn the upper bound
+into an equality or establish that the original indicator is `H0`-local.
+
+The local series and coefficient are new explicit majorant objects.  Their
+tensor carrier `H` must be supplied together with `H.1 subset H0.1`; no carrier
+equality is inferred.  The coefficient's `H1`-outside-`H0` zero branch is
+compatible with the canonical filter, but the module does not prove that an
+arbitrary paper forest lies in the concrete certified output range.
+
+The lifted coefficient genuinely factors through restriction to `H0`.
+This is only coefficient-level locality.  The existing exact Penrose
+multiplier still uses full ambient coordinates, so neither it nor the complete
+finite signed sum is shown to factor.  No individual cumulant representation
+or representation inhabitant follows.
+
+The source map is equations (5.74)--(5.79), printed page 55, and the first
+line of (5.82), printed page 56.  No equality with the original coefficient,
+paper-forest coverage, `L1`, complete `L1 union L2`, support, no-isolated
+result, estimate (5.71), Proposition 5.18, zero-time bound, or Theorem 1 proof
+is added.
+
+The source has SHA-256
+`05a84bf555addb2a58c959525c52f563e5d5ba97f82b8755e1075eb9536c6da1`
+and is 306 lines and 13918 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0FactorThroughObstruction`.
+It has nine public declarations and two private implementation declarations;
+only the nine public names are registered.

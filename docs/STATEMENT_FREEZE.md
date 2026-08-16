@@ -4098,6 +4098,109 @@ is frozen at 134 lines and 5756 bytes.  Its sole direct import is
 It has four public declarations and no private declaration; exactly the four
 public names enter the blueprint and axiom registries.
 
+## Equation-(5.79) H0-restricted coefficient freeze
+
+The source is the locked arXiv:2408.07818v3 paper, SHA-256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`,
+equations (5.74)--(5.79) on printed page 55 and the first line of (5.82) on
+printed page 56.  The exact external-factor split is paper-faithful.  The
+coefficient obtained after dropping its outside-`H0` factor is explicitly a
+new upper-bound implementation object, not the coefficient printed in (5.79).
+
+Exactly nine public declarations are frozen, in source order:
+
+- `Boltzmann.Estimates.equation579H1_subset_H0_of_h0Candidate_eq`;
+- `Boltzmann.Estimates.equation579H0RestrictedExternalIndicator`;
+- `Boltzmann.Estimates.equation579PaperOutsideH0CrossIndicator`;
+- `Boltzmann.Estimates.equation579PaperExternalIndicator_eq_h0Restricted_mul_outside`;
+- `Boltzmann.Estimates.equation579PaperExternalIndicator_le_h0Restricted`;
+- `Boltzmann.Estimates.grandCanonicalWeightedEquation579H0RestrictedCoverageSeries`;
+- `Boltzmann.Estimates.equation579H0LocalAmbientSeriesRealCoefficient`;
+- `Boltzmann.Estimates.equation579H0RestrictedAmbientSeriesCoefficient`;
+- `Boltzmann.Estimates.equation579H0RestrictedAmbientSeriesCoefficient_factorsThrough`.
+
+The carrier theorem quantifies `H1 H0 : PaperLabelSubset s`, one certified
+concrete output `F`, and the equality of its `h0Candidate` with `H0`.  Its
+conclusion is exactly `H1.1 ⊆ H0.1`.  It uses the existing candidate
+value `H1 union particleSupport`; no reverse inclusion, support equality, or
+all-paper-forest coverage is asserted.
+
+For an explicit proof `hH1 : H1.1 ⊆ H0.1`,
+`equation579H0RestrictedExternalIndicator H0 H1 hH1 zH0 epsilon` is the
+product of the retained-pairwise indicator and the retained-to-`H0 \ H1`
+cross indicator on `zH0 : LabelConfiguration d H0.1`.
+`equation579PaperOutsideH0CrossIndicator H0 H1 z epsilon` is the remaining
+zero-one cross indicator from retained labels to `[s] \ H0` on the full
+paper configuration.
+
+For the same explicit containment proof, the exact split theorem states
+
+```text
+equation579PaperExternalIndicator H1 z epsilon =
+  equation579H0RestrictedExternalIndicator H0 H1 hH1
+      (restrictPaperConfiguration H0 z) epsilon *
+    equation579PaperOutsideH0CrossIndicator H0 H1 z epsilon.
+```
+
+The following theorem drops only the final factor, using its private
+zero-one upper bound, and concludes
+
+```text
+equation579PaperExternalIndicator H1 z epsilon ≤
+  equation579H0RestrictedExternalIndicator H0 H1 hH1
+    (restrictPaperConfiguration H0 z) epsilon.
+```
+
+This direction is frozen: no equality with the restricted factor alone is
+claimed.
+
+`grandCanonicalWeightedEquation579H0RestrictedCoverageSeries` takes `H0`,
+`H1`, the containment proof, the restricted configuration, epsilon, and the
+one-particle probability density.  It retains the grand-canonical partition
+inverse, `inverseFactorial n`, `boltzmannGradActivity d epsilon ^ n`, the
+literal `Equation580TailLabel s n` carrier and its equivalence to `Fin n`, the
+tail nonoverlap domain, retained-tail coverage indicator, product density, and
+the same epsilon.
+
+`equation579H0LocalAmbientSeriesRealCoefficient` takes independent carriers
+`H H0`, an explicit proof `H.1 ⊆ H0.1`, a retained carrier `H1`, and
+`zH0`.  If `H1.1 ⊆ H0.1`, it is the real value of the tensor over exactly
+`H` times the restricted coverage series; otherwise it is zero.  The carrier
+theorem proves only that the zero branch does not remove a term retained by
+the concrete canonical filter.
+
+`equation579H0RestrictedAmbientSeriesCoefficient` retains the certified
+output argument and is definitionally the local coefficient evaluated at
+`restrictPaperConfiguration H0 z`.  The final theorem quantifies the same
+data, carriers, inclusion proof, retained carrier, and certified output and
+states
+
+```text
+Function.FactorsThrough
+  (equation579H0RestrictedAmbientSeriesCoefficient data H H0 hH H1 F)
+  (restrictPaperConfiguration H0).
+```
+
+This is coefficient-level locality only.  It gives no locality theorem for
+the existing full-complement Penrose multiplier or complete filtered signed
+sum, no equivalence with the original ambient coefficient, and no cumulant
+representation or inhabitant.  There is no carrier identification,
+aggregate-to-termwise inference, full signed (5.79), estimate (5.71),
+Proposition 5.18, zero-time bound, or Theorem 1 proof.
+
+The two private implementation declarations are the `H0 \ H1` label alias
+and the outside-cross upper bound by one.  Neither private name enters a
+public declaration type or either registry.
+
+Review evidence dated 2026-08-16 is the source hash
+`05a84bf555addb2a58c959525c52f563e5d5ba97f82b8755e1075eb9536c6da1`.
+The source
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoefficient.lean`
+is frozen at 306 lines and 13918 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0FactorThroughObstruction`.
+It has nine public declarations and two private implementation declarations;
+exactly the nine public names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
