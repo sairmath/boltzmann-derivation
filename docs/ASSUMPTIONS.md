@@ -4550,7 +4550,9 @@ Earlier threshold declarations continue to quantify an explicit natural cap
 proof because their statement freezes are unchanged.  The new theorem makes
 that proof derivable only when a caller also has the matching terminal
 logarithmic range; it does not manufacture the carrier or range premise and
-has not been inserted into those endpoint signatures.
+at that checkpoint had not been consumed by a Main endpoint.  The later
+AmbientCoverageLogRangeThreshold wrapper below now consumes it in a separate
+signature; all earlier endpoint signatures remain unchanged.
 
 The source constructs no dimension, hierarchy, parameter record, epsilon,
 subset, or range witness and assumes no forest, cumulant, cover, initial-data,
@@ -4561,3 +4563,33 @@ private transport lemma; only the public names enter the registries.
 The source has SHA-256
 `60529d2ce17ea85a4bd048d6ca23a257a466a828adcdf62c4bef6cd0926b3864`
 and is 79 lines and 3625 bytes.
+
+## The logarithmic-range ambient wrapper adds no cap premise
+
+`exists_pos_grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_rpow_of_cast_le_log_fixedScales`
+inherits fixed `d`, `L`, `beta`, `B0`, their side conditions, and exactly the
+same positive threshold from the explicit-cap ambient theorem.  It introduces
+no independent smallness condition.  After `epsilon0`, it assumes the
+compatible parameter record, exact scale equality, comparison using that
+record's same epsilon, and
+`(s : Real) <= |Real.log parameters.epsilon|`.  The retained subset and all
+analytic inputs come later.
+
+The old natural premise `H1.card <= parameters.A 0` is absent from this new
+signature.  It is proved internally from the visible logarithmic range,
+`DimensionCompatible d`, and the inherited `2 <= d`.  No lower bound on `s`
+is needed or hidden.  The earlier explicit-cap theorem remains available and
+unchanged; this wrapper does not assert that every parameter record or
+particle number satisfies the logarithmic range.
+
+The theorem continues to assume the ambient configuration, gradient
+predicate, substantive `LatticeBallsCover d`, normalized one-particle density,
+and complete concrete initial-data package.  It constructs none of these, and
+the cover still has current witnesses exactly for `d <= 4`.  It assumes no
+forest, sign, Penrose map, initial cumulant, carrier reduction, correlation
+identity, or time family and proves no full equation (5.79), Proposition 5.18,
+zero-time rate, allowed-dependency result, or Theorem 1 statement.
+
+The source has one public declaration and no private declaration, SHA-256
+`7b0af68f86571e78d474db823a768b3203feb03dc41f83d02b728225b295f1ef`,
+and is 82 lines and 3978 bytes.

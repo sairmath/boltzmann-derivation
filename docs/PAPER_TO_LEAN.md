@@ -3363,12 +3363,38 @@ it neither asserts the printed real equality as a natural equality nor uses
 the fixed polylogarithmic upper estimate in place of the exact cap chain.
 
 This supersedes only the previous project-level absence of a generic cap
-derivation.  Existing Main endpoints still expose `H1.card <= A 0` in their
-frozen signatures and do not automatically obtain an `s`-range premise.  The
-new declarations do not construct parameters, carriers, or range proofs,
+derivation.  Existing frozen Main endpoints still expose
+`H1.card <= A 0` in their signatures.  At this checkpoint no separate Main
+wrapper consumed an `s`-range premise; the later logarithmic-range ambient
+threshold below now does so while preserving those old signatures.  The new
+declarations do not construct parameters, carriers, or range proofs,
 identify `H` with the paper's particular `Q0`, `H0`, or `H1`, or establish
 Proposition 5.18, its forest/cumulant expansion, an analytic bound, or a
 zero-time rate.
 
 The source is frozen at 79 lines and 3625 bytes with SHA-256
 `60529d2ce17ea85a4bd048d6ca23a257a466a828adcdf62c4bef6cd0926b3864`.
+
+### Logarithmic-range ambient threshold around equation (5.79)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6(3), equation (1.32), Proposition 5.18's `|Q0| <= A0` range, and the ambient equation-(5.79)/(5.80) threshold route on printed pages 54--55 | `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_rpow_of_cast_le_log_fixedScales` | Reuses the existing fixed-scale ambient threshold, replaces its later explicit `H1.card <= A 0` premise by `(s : Real) <= |log parameters.epsilon|`, and derives the cap through InitialCapRange with no new epsilon threshold. |
+
+The dependency order is fixed natural `d`, `L`, real `beta`, `B0`, and their
+scalar side conditions; one `exists epsilon0 > 0`; a later compatible
+parameter record, exact `L`, and comparison using its own epsilon; then the
+logarithmic range, retained subset, ambient configuration, gradient predicate,
+`LatticeBallsCover d`, normalized density, and complete initial-data premise.
+The same parameter epsilon occurs in the range, old threshold comparison,
+ambient series, and final power.  No `1 <= s` premise is added.
+
+This is a separate derived API; the earlier explicit-cap declaration is not
+changed.  It constructs no quantified input and leaves the current `d <= 4`
+cover limitation, full-ambient cross-factor dependence, contact and position
+ambiguities, missing `H0`/Penrose/forest/sign/cumulant assembly, remaining
+allowed-dependency choices, Proposition 5.18, zero-time correlation estimate,
+and Theorem 1 outside its conclusion.
+
+The source is frozen at 82 lines and 3978 bytes with SHA-256
+`7b0af68f86571e78d474db823a768b3203feb03dc41f83d02b728225b295f1ef`.

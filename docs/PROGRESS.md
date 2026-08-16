@@ -12679,8 +12679,10 @@ all-subsets checkpoints had left as an explicit caller premise.  Those older
 Main theorem signatures remain unchanged and still consume
 `H1.card <= A 0`; a caller may now discharge that premise when the same
 retained subset lies in a paper carrier satisfying the terminal logarithmic
-range.  No downstream endpoint is silently rewired, and the new bridge does
-not construct the subset or prove its logarithmic range.
+range.  At that checkpoint no downstream endpoint was rewired.  The later
+AmbientCoverageLogRangeThreshold checkpoint below now supplies a separate
+derived wrapper, while the old explicit-cap theorem remains unchanged.  The
+bridge still does not construct the subset or prove its logarithmic range.
 
 The module does not choose `d`, `L`, epsilon, or the Definition-1.6
 hierarchy, construct compatible parameters, identify its generic `H` with a
@@ -12692,3 +12694,38 @@ The reviewed source
 `Boltzmann/Estimates/Proposition518InitialCapRange.lean` has SHA-256
 `60529d2ce17ea85a4bd048d6ca23a257a466a828adcdf62c4bef6cd0926b3864`,
 79 lines, and 3625 bytes.
+
+## The ambient threshold now consumes the terminal logarithmic range
+
+`exists_pos_grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_rpow_of_cast_le_log_fixedScales`
+is a derived Main wrapper around the frozen explicit-cap ambient theorem.  It
+fixes `d`, `L`, `beta`, and `B0`, followed by `2 <= d`, `0 < beta`, and
+`0 <= B0`, before obtaining exactly the same positive `epsilon0` as the old
+theorem.  After that threshold come the compatible parameter record, exact
+`parameters.L = L`, the comparison using its same epsilon, and only then a
+natural `s` with
+`(s : Real) <= |Real.log parameters.epsilon|`.
+
+The retained `PaperLabelSubset s`, ambient configuration, gradient predicate,
+`LatticeBallsCover d`, normalized density, and complete concrete initial-data
+premise follow the logarithmic range.  There is no lower bound on `s`; the
+empty retained branch remains available through the upstream exact
+normalization.  Internally, `2 <= d` supplies the positive dimension required
+by InitialCapRange, which derives `H1.card <= A 0`; the wrapper then invokes
+the old ambient endpoint without changing its conclusion or threshold.
+
+This closes only the derived Main interface from the paper's terminal range
+to the existing ambient candidate estimate.  The old
+`...le_rpow_fixedScales` signature remains unchanged with its explicit cap
+premise.  The new theorem does not construct parameters, `s`, the range
+proof, subset, configuration, cover, density, or initial-data package, and the
+cover remains available only through dimension four.  It does not identify
+the full equation-(5.79) cumulant, repair the ambient carrier/contact/position
+issues, construct `H0`, a Penrose forest or signs, prove Proposition 5.18 or a
+zero-time correlation bound, choose allowed dependencies, or prove Theorem 1.
+
+The reviewed source
+`Boltzmann/Main/Proposition518Equation579AmbientCoverageLogRangeThreshold.lean`
+has SHA-256
+`7b0af68f86571e78d474db823a768b3203feb03dc41f83d02b728225b295f1ef`,
+82 lines, and 3978 bytes.
