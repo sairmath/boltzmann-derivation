@@ -15,35 +15,36 @@ its older example.
 ### Current checkpoint and verification status
 
 The current staged integration descends directly from the clean verified
-predecessor `9f11e0f3e767d498849c2a2fc05d3bb1febba14e`
-(`Reduce endpoint forests to bottom-link forests`).  The authoritative source
+predecessor `c1fa2c61148b71235dda3be37984183e9b8f8d28`
+(`Connect signed H0 sums to layer-zero cumulants`).  The authoritative source
 and its eight integration companions form an exact-nine-path verified
-checkpoint.  No commit hash exists yet for this staged state.
+checkpoint.  No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579ConcreteSignedH0CumulantBoundary.lean`,
+`Boltzmann/Estimates/Proposition518Equation579FixedNRealCoefficient.lean`,
 SHA-256
-`0ee5da8476863027bdb70bf14a6677c5630c5e5e87eaca477b4adb26ff1da71e`,
-263 lines and 13351 bytes.  It has two direct imports, in order:
+`6af3dd9f297f9556393b7e778ef66f90c536fd2b6f1eee9a1635a9aca6d55d47`,
+498 lines and 22867 bytes.  It has two direct imports, in order:
 
-1. `Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseH0FilteredSignedSum`;
-2. `Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary`.
+1. `Boltzmann.Estimates.Proposition518Equation579AmbientCoverage`;
+2. `Boltzmann.Molecule.Proposition325InitialDensityBridge`.
 
-It has three public definitions, two public theorems, and no private
-declaration.  Exactly the five public names enter the declaration and axiom
-registries in source order.  The other checkpoint paths are the generated
-umbrella, those two registries, the four chronological documentation ledgers,
-and this handoff.
+It has three public definitions, four public theorems, and thirteen private
+implementation declarations.  Exactly the seven public names enter the
+declaration and axiom registries in source order; no private name is
+registered.  The other checkpoint paths are the generated umbrella, those
+two registries, the four chronological documentation ledgers, and this
+handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,389 build jobs;
-- 733 umbrella modules and 734 trust-audited Lean files;
-- a 733-module/1,388-internal-edge import DAG;
-- 4,802 axiom-audited declarations using only
+- 9,390 build jobs;
+- 734 umbrella modules and 735 trust-audited Lean files;
+- a 734-module/1,390-internal-edge import DAG;
+- 4,809 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 6,955 blueprint declarations;
+- 6,962 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -55,43 +56,44 @@ reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The new representation predicate gives the missing individual layer-zero
-cumulant seam one exact target.  For every ranged `s` and literal `H0`, the
-actual cumulant is required almost everywhere to equal the concrete
-canonical-`H0` filtered fixed-multiplier sum.  There is no longer a free
-function standing for the complete signed equation-(5.79) expression.  One
-real coefficient remains explicit with all `s`, `H0`, `H1`, certified-output,
-and ambient-configuration dependencies, and every term uses the same
-`parameters.epsilon`.
+One fixed-particle-number common coefficient from equation (5.79) is now an
+explicit real object.  Its retained tensor lives on an independent literal
+carrier `H`; its normalization is the `toReal` of the complete native inverse
+partition/factorial/activity product; and it retains the full external
+indicator and exact tail nonoverlap integral on `H1`.
 
-The concrete aggregate definition inserts those exact sums into the finite
-equation-(3.15) expansion.  Its AE theorem consumes the supplied per-`H0`
-identities only in the termwise-to-aggregate direction.  The new analytic
-predicate states the equation-(1.18) obligation on that aggregate, and the
-capstone proves a conditional iff with the literal initial-series boundary
-under the unchanged initial-law, flow, equations-(3.15)/(3.18), truncation-
-match, and concrete termwise-representation premises.
+The tail integral is proved internally finite and integrable, and its public
+theorem identifies `toReal` with the ordinary real integral for each fixed
+ambient configuration.  The public real-weight equality exposes the inverse
+partition function, factorial, and activity power.  Under equation (3.16),
+the coefficient is nonnegative and its whole `ENNReal.ofReal` image recovers
+the native initial-density tensor and every other native factor without
+clipping.
 
-The coefficient and individual cumulant identity are not constructed.  The
-printed tensor carrier `H` is not chosen or equated with `H0` or `H1`, and the
-ambient expression is not proved to factor through `z_H0`.  No external or
-tail factors, real partition normalization, infinite particle-number sum,
-measurability, integrability, or summability theorem is supplied.  The
-concrete range is not identified with all paper forests, and no `L1`, complete
-`L1 union L2`, support equality, or no-isolated forest follows.
+The source deliberately has no `H0` and no certified-output argument.  It
+does not import the canonical-`H0` signed-sum module or prove an H0-filtered
+identity.  A downstream consumer may eta-expand it as constant in the output
+and target `H0`, but that bridge and the actual per-`H0` cumulant identity
+remain open.  The existing Main representation predicate and aggregate
+boundary therefore keep their signatures.
 
-No declaration in this module invokes the upstream printed-physical-factor
-contact theorem; almost-everywhere strength is already present in the supplied
-individual representation and is preserved through the aggregate.  The
-existing `ENNReal.ofReal` boundary may clip a negative standalone real
-aggregate; only the conditional exact bridge identifies it with the
-nonnegative initial series.  Full signed (5.79), estimate (5.71), printed
-(5.81), full printed (5.82), Proposition 5.18, the missing `B0` estimate, the
-zero-time bound, and Theorem 1 remain open.  The next honest milestone is a
-real coefficient carrying the exact tensor, external/tail factors, and true
-partition/activity/factorial normalization, while keeping the `H` choice and
-factor-through-`H0` problem explicit; after that, the per-`H0` cumulant
-representation itself still must be proved.
+The fixed-ambient tail theorem is not joint ambient measurability or
+coefficient integrability.  There is no infinite particle-number sum,
+summability, sum--integral interchange, partition cancellation, or exported
+tail rewrite to literal `f^A(0)`.  The activity equality remains expressed in
+the project-native Boltzmann--Grad activity rather than as a new theorem for
+the printed real epsilon exponent.
+
+The printed tensor carrier `H` is not chosen or equated with `H0` or `H1`, and
+the ambient coefficient is not proved to factor through `z_H0`.  The concrete
+range is not identified with all paper forests, and no paper `L1`, complete
+`L1 union L2`, support equality, or no-isolated forest follows.  Full signed
+(5.79), estimate (5.71), (5.80), printed (5.81), full printed (5.82),
+Proposition 5.18, the missing `B0` estimate, the zero-time bound, and Theorem 1
+remain open.  The next honest milestone is the downstream fixed-`n`
+coefficient-to-canonical-H0 consumer while preserving these explicit carrier
+and measurability seams; after that, the individual cumulant representation
+and infinite particle-number analysis still must be proved.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

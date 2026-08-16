@@ -3426,6 +3426,104 @@ and `Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary`.  It has
 five public declarations and no private declaration.  Exactly the five public
 names enter the blueprint and axiom registries.
 
+## Fixed-particle-number real coefficient freeze
+
+The source mapping is the fixed-particle-number sector and partition function
+in (5.74), the separated tensor, normalization, external factors, and tail
+domain in (5.75), and the common coefficient in (5.79), all on printed page
+55.  Equations (5.70)--(5.72) on printed page 54 are destination statements,
+while (5.80) on page 55 and (5.81)--(5.82) on page 56 are downstream steps and
+are not frozen here.  Equation (3.16), printed page 34, is retained explicitly
+for the initial-density tensor certificates.
+
+Exactly seven public declarations are frozen, in source order:
+
+- `Boltzmann.Estimates.equation579FixedNTailCoverageIntegral`;
+- `Boltzmann.Estimates.equation579FixedNTailCoverageIntegral_toReal_eq_integral`;
+- `Boltzmann.Estimates.equation579FixedNRealGrandCanonicalWeight`;
+- `Boltzmann.Estimates.equation579FixedNRealGrandCanonicalWeight_eq`;
+- `Boltzmann.Estimates.equation579FixedNRealCoefficient`;
+- `Boltzmann.Estimates.equation579FixedNRealCoefficient_nonnegative`;
+- `Boltzmann.Estimates.ofReal_equation579FixedNRealCoefficient`.
+
+The tail-integral definition quantifies implicit naturals `d`, `s`, and `n`,
+then explicit `H1 : PaperLabelSubset s`, full ambient
+`z : PaperConfiguration d s`, real `epsilon`, and normalized
+`f0 : OneParticleProbabilityDensity d`.  Its value is the native `ENNReal`
+set integral over `Boltzmann.nonoverlapSet d n epsilon` of the exact
+retained-to-tail coverage indicator times `productDensity f0`.  The public
+real-integral theorem has the same dependency order and identifies the
+definition's `toReal` with the ordinary real set integral on that domain.
+Finiteness, measurability, and integrability lemmas used in its proof remain
+private.
+
+The real grand-canonical weight takes explicit natural `d`, real `epsilon`,
+normalized `f0`, and natural `n`.  It is definitionally the `toReal` of
+
+```text
+(grandCanonicalPartitionFunction d epsilon f0)⁻¹
+  * inverseFactorial n
+  * boltzmannGradActivity d epsilon ^ n.
+```
+
+Its equality theorem displays the same value as the real inverse partition
+function times the inverse real factorial times the real activity power.  The
+standalone no-clipping and native-finiteness lemmas remain private.
+
+The coefficient quantifies implicit `d`, `s`, and Proposition-3.25
+parameters, then explicit dependent data, independent tensor carrier `H`,
+particle number `n`, retained carrier `H1`, and full ambient configuration
+`z`.  It is exactly the product of the `data.fA 0` tensor restricted to `H`,
+the fixed-`n` real grand-canonical weight for
+`data.initialOneParticleDensity`, the `equation579PaperExternalIndicator` on
+`H1`, and the fixed-`n` tail integral on `H1`.
+
+There is deliberately no `H0` and no certified-output argument.  The
+coefficient is common to every Penrose output; a downstream consumer may use
+the explicit eta expansion
+
+```text
+fun H1 _F z => equation579FixedNRealCoefficient data H n H1 z
+```
+
+but no such `H0`-filtered consumer is part of this freeze.
+
+The two final theorems additionally quantify implicit class enumerations and
+integral realizations and take explicit
+`h316 : Proposition325Equation316 data classes integrals`, followed by the
+same `H`, `n`, `H1`, and `z`.  The first concludes nonnegativity of the real
+coefficient.  The second states the exact `ENNReal.ofReal` identity recovering
+the initial-density tensor, native partition/factorial/activity weight,
+external indicator, and tail integral.  The internal equation-(3.16) tensor
+rewrite remains private.
+
+All tail analytic statements are for fixed ambient `z`; no joint ambient
+measurability, coefficient integrability, or summability is frozen.  There is
+no infinite particle-number sum, sum--integral interchange, partition
+cancellation, or exported rewrite of the tail density to literal printed
+`f^A(0)`.  The public weight equality does not separately identify the real
+activity power with the paper's displayed epsilon exponent.
+
+No declaration chooses `H`, proves `H = H0` or `H = H1`, or factors the
+coefficient through `z_H0`.  There is no finite signed-sum equality,
+individual cumulant representation, enumeration of all paper forests,
+paper-selected `L1`, complete `L1 union L2`, support equality, or no-isolated
+forest.  This freeze is not full signed (5.79), estimate (5.71), (5.80),
+printed (5.81), full printed (5.82), Proposition 5.18, the `B0` estimate, a
+zero-time bound, or Theorem 1.  Earlier signed-H0, concrete cumulant-boundary,
+bottom-forest, spatial-density, Maxwellian, and `B0`/cover signatures remain
+unchanged.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579FixedNRealCoefficient.lean`
+is frozen at 498 lines and 22867 bytes with SHA-256
+`6af3dd9f297f9556393b7e778ef66f90c536fd2b6f1eee9a1635a9aca6d55d47`.
+Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579AmbientCoverage` and
+`Boltzmann.Molecule.Proposition325InitialDensityBridge`.  It has seven public
+declarations and thirteen private implementation declarations.  Exactly the
+seven public names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

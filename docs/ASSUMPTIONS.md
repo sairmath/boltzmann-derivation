@@ -5674,3 +5674,59 @@ The source has SHA-256
 and is 263 lines and 13351 bytes.  It has two direct imports, five public
 declarations, and no private declaration; only the five public declarations
 are registered.
+
+## The fixed-particle-number real coefficient adds no hidden assumption
+
+The three public definitions and four public theorems in
+`Proposition518Equation579FixedNRealCoefficient` are ordinary Lean
+definitions and proved statements.  They add no project axiom.  The module
+uses only the normalized `OneParticleProbabilityDensity` structure and the
+existing positive epsilon in `Proposition325Parameters`; it does not assume a
+new tail-integrability or finiteness oracle.
+
+`equation579FixedNTailCoverageIntegral` is the native `ENNReal` integral on
+the literal tail nonoverlap domain.  Its retained-to-tail coverage indicator
+is bounded by one, and normalization of the product density bounds the whole
+integral by one.  These internal proofs establish finiteness and integrability
+before
+`equation579FixedNTailCoverageIntegral_toReal_eq_integral` identifies its
+`toReal` value with the ordinary real integral for each fixed full ambient
+configuration.  No joint measurability or integrability in that ambient
+configuration is assumed or proved.
+
+`equation579FixedNRealGrandCanonicalWeight` transports the complete native
+product of inverse partition function, inverse factorial, and activity power
+to `Real` once.  Its public equality displays the corresponding three real
+factors.  `equation579FixedNRealCoefficient` multiplies that weight by the
+independent `f^A(0)` tensor on `H`, the full external indicator on `H1`, and
+the exact tail integral.  It has no `H0` or certified-output argument because
+the paper coefficient is common to the Penrose output sum.
+
+Equation (3.16) remains an explicit premise of the two public coefficient
+certificates.  Under it, the coefficient is nonnegative and embedding the
+complete real product with `ENNReal.ofReal` recovers the native initial-density
+tensor, normalization, external factor, and tail integral without clipping.
+This does not remove the `ENNReal.ofReal` boundary around the later signed
+aggregate or prove that an arbitrary signed value is nonnegative.
+
+The coefficient retains full `z` dependence.  No result chooses `H`, equates
+it with `H0` or `H1`, or factors the coefficient through `z_H0`.  There is no
+sum over particle number, summability, sum--integral interchange, individual
+cumulant identity, or theorem inserting this coefficient into the canonical
+`H0` sum.  The module does not identify the concrete output range with every
+paper forest and constructs no `L1`, complete `L1 union L2`, support equality,
+or no-isolated forest.
+
+Consequently it proves neither the full signed equation (5.79), estimate
+(5.71), the bound (5.80), printed (5.81), full printed (5.82), Proposition
+5.18, the `B0` estimate, a zero-time bound, nor Theorem 1.  Earlier signed-sum,
+concrete cumulant-boundary, bottom-forest, spatial-density, Maxwellian, and
+`B0`/cover APIs are unchanged.
+
+The source has SHA-256
+`6af3dd9f297f9556393b7e778ef66f90c536fd2b6f1eee9a1635a9aca6d55d47`
+and is 498 lines and 22867 bytes.  Its two direct imports are
+`Boltzmann.Estimates.Proposition518Equation579AmbientCoverage` and
+`Boltzmann.Molecule.Proposition325InitialDensityBridge`, in that order.  It
+has seven public and thirteen private declarations; only the seven public
+names are registered.
