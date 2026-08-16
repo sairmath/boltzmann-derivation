@@ -1859,9 +1859,47 @@ with a paper `Q0`, `H0`, or `H1`, choose Definition-1.6 parameters, or prove
 Proposition 5.18, a forest/cumulant estimate, an analytic bound, a zero-time
 correlation estimate, or Theorem 1.
 
+At this freeze no Main endpoint consumed the new range bridge.  The later
+AmbientCoverageLogRangeThreshold freeze below now adds a separate derived
+wrapper; every earlier explicit-cap signature remains unchanged.
+
 The source has two public declarations and one private declaration and is
 frozen at 79 lines and 3625 bytes with SHA-256
 `60529d2ce17ea85a4bd048d6ca23a257a466a828adcdf62c4bef6cd0926b3864`.
+
+## Ambient logarithmic-range threshold freeze
+
+The following declaration is frozen:
+
+- `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_rpow_of_cast_le_log_fixedScales`.
+
+Its source map is Definition 1.6(3), equation (1.32) on printed page 14,
+Proposition 5.18's initial `A0` range on printed page 54, and the ambient
+external-and-coverage route through equations (5.79)--(5.80) on printed page
+55.  It is a derived wrapper around the already frozen explicit-cap ambient
+threshold, not a new estimate of the equation-(5.79) cumulant.
+
+Natural `d` and `L`, real `beta` and `B0`, and premises `2 <= d`,
+`0 < beta`, and `0 <= B0` precede one `exists epsilon0 > 0`.  The threshold is
+exactly the old ambient threshold.  Later come a `Proposition325Parameters`,
+`DimensionCompatible d`, exact `parameters.L = L`, and
+`parameters.epsilon <= epsilon0`; then an implicit natural `s` and exactly
+`(s : Real) <= |Real.log parameters.epsilon|`; then `H1`, the full paper
+configuration, gradient predicate, `LatticeBallsCover d`, normalized density,
+and complete concrete initial-data premise.  The conclusion is byte-for-byte
+the old ambient power bound, and no lower bound on `s` is introduced.
+
+The wrapper derives `H1.card <= parameters.A 0` internally through the frozen
+InitialCapRange theorem and `1 <= d`, obtained from `2 <= d`.  It does not
+alter or deprecate the old theorem with its explicit cap binder, construct
+the logarithmic range or any later input, or remove the current `d <= 4`
+cover boundary.  It freezes no `H0`, Penrose map, forest, sign, initial
+cumulant, carrier reduction, full equation-(5.79) identity, Proposition 5.18,
+zero-time estimate, allowed-dependency choice, or Theorem 1 conclusion.
+
+The source has one public declaration and no private declaration and is
+frozen at 82 lines and 3978 bytes with SHA-256
+`7b0af68f86571e78d474db823a768b3203feb03dc41f83d02b728225b295f1ef`.
 
 ## Freeze protocol
 
