@@ -5544,3 +5544,43 @@ is frozen at 425 lines and 20771 bytes with SHA-256
 Its two direct imports are the exact-Clause-C source and retained-branch
 integral consumer modules.  It has ten public and five private declarations;
 exactly the ten public names enter both registries in source order.
+
+### Selected-forest local-mass integration
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The ranked selected forest exposed by the Penrose identity (5.20), with the non-strict selected-close factor later used in equation (5.77) | `Boltzmann.Estimates.equation579RankedForestCloseIntegrand` | Defines the full finite-vertex product density times the closed-position indicator for every supplied ranked edge. |
+| The local-mass step toward corrected equations (5.81)--(5.82), printed page 56 | `Boltzmann.Estimates.lintegral_rankedForestCloseIntegrand_le` | From measurable normalized `f`, a supplied `AESpatialDensityBound`, positive dimension, increasing ranks, and injective children, bounds the integral by one closed-ball mass factor per edge. |
+| The concrete Penrose selection range in (5.20) and equation (5.77) | `Boltzmann.Estimates.equation579SelectedRankedForestCertificate` | Extracts one ranked orientation from a certified range witness; the chosen preimage is not asserted unique or canonical. |
+| Equation (5.77)'s right selected-close product and `H0 = H1 union p(L2)` before equations (5.78)--(5.79), printed page 55 | `Boltzmann.Estimates.lintegral_equation579H0SelectedCloseProduct_le` | Transports selected endpoints to the literal `H0` carrier and proves the local-mass power indexed by the literal selected-edge cardinality. |
+
+The analytic theorem keeps four inputs explicit: measurability of `f`, total
+mass one, `AESpatialDensityBound f rho`, and `0 < d`.  Equations (1.16) and
+(1.29) can motivate the spatial-density premise, while Definition 1.6(3) and
+equation (1.32) place the carrier in the later logarithmic regime, but none of
+these data is constructed here.  In particular, no positivity assumption on
+`epsilon` is required by the proved local-mass inequality.
+
+Each maximal-ranked child is a genuine leaf because ranks increase and child
+identities are injective.  Marginal integration removes one child coordinate
+and contributes
+`rho * (ENNReal.ofReal epsilon ^ d * euclideanBallVolumeConstant d)`.
+Coordinates in `H1` that are not selected endpoints retain normalized density
+factors and integrate to one.
+
+The result covers only the right non-strict selected-close factor.  It does
+not include the allowed-edge factor or any other full equation-(5.79)
+multiplier, identify the certified range with all forests, make the extracted
+orientation canonical, construct a molecule or `configurationMap`, produce a
+branch integral certificate, or construct the supplied spatial bound.  It
+does not prove full equation (5.79), printed equation (5.81), complete equation
+(5.82), an epsilon rate, Proposition 5.18, or Theorem 1.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579SelectedForestLocalMass.lean`
+is frozen at 928 lines and 42200 bytes with SHA-256
+`2ea0f8adbf8ce763a3b84a33fc98d3f5fa119c16403f51a50c102f3ead1b32d9`.
+Its two direct imports are the canonical-`H0` restricted-majorant locality and
+initial-close-union spatial-density modules.  It has four public and thirty-
+four private declarations; exactly the four public names enter both registries
+in source order.

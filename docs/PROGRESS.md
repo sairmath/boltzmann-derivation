@@ -15617,3 +15617,61 @@ counts are 9,418 build jobs, 762 umbrella modules, 763 trust-audited Lean
 files, a 762-module/1,439-internal-edge DAG, 4,937 axiom declarations, and
 7,090 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: integrate the literal selected-close forest factor
+
+The new Estimates source
+`Boltzmann/Estimates/Proposition518Equation579SelectedForestLocalMass.lean`
+proves the local-mass integral for the exact right selected-close factor in
+equation (5.77), without packaging it as a full branch or paper endpoint.
+
+A carrier-generic integrand multiplies the normalized product density by one
+closed-position indicator for each supplied ranked edge.  Its integral theorem
+takes measurable `f`, mass normalization, an explicit
+`AESpatialDensityBound f rho`, positive dimension, a strictly increasing rank,
+and an injective child map.  Repeated marginal integration removes a
+maximal-rank leaf and contributes the closed-ball mass factor once per edge.
+No `epsilon > 0` premise is required.
+
+For a certified concrete Penrose output, the source extracts a ranked forest
+certificate from one chosen preimage of the selection range.  This orientation
+is implementation data, not a canonical identification of the range with all
+forests.  The final theorem transports its parent and child endpoints to the
+literal carrier `H0` using `h0Candidate F = H0`, which retains the printed
+identity `H0 = H1 union p(L2)`.  Non-endpoint coordinates in `H1` contribute
+only normalized density factors and integrate to one.
+
+The resulting bound is
+
+```text
+(rho * (ENNReal.ofReal epsilon ^ d * euclideanBallVolumeConstant d))
+  ^ selectedEdgeCardinality.
+```
+
+The paper's equations (1.16) and (1.29) only motivate the supplied spatial-
+density premise; this source does not construct it.  Definition 1.6(3) and
+equation (1.32) likewise motivate the later logarithmic absorption rather than
+providing a cap or threshold here.
+
+No allowed-edge factor, full equation-(5.79) multiplier, all-forest coverage,
+canonical orientation, molecule, `configurationMap`, branch certificate, or
+spatial-density construction is supplied.  The source proves neither full
+equation (5.79), printed equation (5.81), complete equation (5.82), an epsilon
+rate, Proposition 5.18, nor Theorem 1.
+
+The source map is Definition 1.6(3) and equation (1.32), printed pages 13--14;
+the Penrose identity (5.20); equation (5.77)'s right selected-close factor and
+the identity before equations (5.78)--(5.79), printed page 55; and only the
+corrected route toward equations (5.81)--(5.82), printed page 56.  The source
+SHA-256 is
+`2ea0f8adbf8ce763a3b84a33fc98d3f5fa119c16403f51a50c102f3ead1b32d9`;
+the file has 928 lines and 42200 bytes, two direct imports, four public
+declarations, and thirty-four private declarations.  Exactly the four public
+names enter both registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `6fce94f82d84752eacaaeaacd005169945dcb093`.  Its projected
+counts are 9,419 build jobs, 763 umbrella modules, 764 trust-audited Lean
+files, a 763-module/1,441-internal-edge DAG, 4,941 axiom declarations, and
+7,094 blueprint declarations.  These remain projections until the root-owned
+staged full verification.
