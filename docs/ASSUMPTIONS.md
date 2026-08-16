@@ -6511,3 +6511,57 @@ and is 216 lines and 10367 bytes.  Its three direct imports, in order, are
 and `Boltzmann.HardSphere.Remark513Equation532PaperCoordinates`.  It has four
 public declarations and two private implementation definitions; exactly the
 four public names are registered in source order.
+
+## Canonical-`H0` coverage now reaches the equation-(5.80) candidate
+
+The three public declarations in
+`Proposition518Equation579H0RestrictedCoverageCandidateBridge` are ordinary
+proved definitions or theorems and add no project axiom.  The explicit
+extension sends a local `H0` configuration to the full paper carrier by using
+zero outside `H0`.  For every supplied inclusion `H1 subset H0`, restriction
+of that extension to the literal retained carrier `H1` recovers exactly the
+original local phase coordinates.  This is a representation section, not an
+equivalence, a unique extension, or a paper far-particle construction.
+
+For `0 < d`, `0 < epsilon`, independent `H0 H1`, an explicit
+`H1 subset H0`, local `zH0`, and a supplied one-particle probability density,
+the final theorem proves the native inequality
+
+```text
+grandCanonicalWeightedEquation579H0RestrictedCoverageSeries
+    H0 H1 hH1 zH0 epsilon f0 <=
+  grandCanonicalPartitionFunction(d,epsilon,f0)^(-1) *
+    tsum n, inverseFactorial(n) * activity(epsilon)^n *
+      equation580PaperCandidateIntegral
+        H1 (equation579H0PaperConfigurationExtension H0 zH0) epsilon f0.
+```
+
+The proof bounds the local zero-one external indicator (retained-pairwise
+times the local cross factor) by the retained-pairwise indicator, applies the
+exact pointwise equation-(5.80) candidate theorem, and then drops the
+remaining pairwise zero-one factor.  It preserves the same epsilon and
+density, partition normalization, factorial and activity weights, tail
+carrier, nonoverlap domain, product density, and outer particle-number sum.
+No aggregate inequality is reversed.
+
+Empty and singleton retained carriers require no extra premise.  For empty
+`H1`, the retained products are vacuous, the equation-(5.80) cutoff is zero,
+and the outer `n = 0` sector remains.  For singleton `H1`, retained-pairwise
+nonoverlap is vacuous while the local cross factor remains inside the external
+indicator and is dropped only in the safe upper-bound direction.
+
+The source map is the corrected canonical-`H0` coverage contribution from
+equation (5.79) and the retained-tail candidate in equation (5.80), both on
+printed page 55.  The module does not compare with the smaller ambient
+external series, reverse the known ambient-to-local inequality, restore the
+outside-`H0` factor, prove equation (5.81), choose an epsilon threshold,
+derive a spatial-density estimate, construct a molecule or forest, prove full
+signed (5.79), complete (5.82), a cumulant representation, Proposition 5.18,
+the missing `B0` estimate, the zero-time bound, or Theorem 1.
+
+The source has SHA-256
+`d36bcfca01c8dc1a35f5f00a967948f25e83de0744fdfc98e980f44ede5c7f86`
+and is 312 lines and 14901 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient`.
+It has three public declarations and five private implementation
+declarations; exactly the three public names are registered in source order.

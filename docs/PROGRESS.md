@@ -15013,3 +15013,46 @@ counts are 9,405 build jobs, 749 umbrella modules, 750 trust-audited Lean
 files, a 749-module/1,413-internal-edge DAG, 4,888 axiom declarations, and
 7,041 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: bridge canonical-`H0` coverage to equation (5.80)
+
+The new Estimates source
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoverageCandidateBridge.lean`
+imports only the canonical-`H0` restricted-coefficient module.  That import
+already reaches the integrated equation-(5.80) candidate transitively, so the
+one direct import is intentionally irredundant.
+
+The public extension fills the complement of `H0` by zero, and the public
+restriction theorem proves that every later literal `H1 subset H0` coordinate
+is unchanged.  This is an explicit representation section rather than a
+configuration-space equivalence.  The final theorem bounds the local native
+restricted coverage series by the integrated equation-(5.80) candidate at
+that extension.
+
+The proof bounds the local external indicator (retained-pairwise times cross)
+by retained-pairwise nonoverlap, uses the exact pointwise candidate theorem,
+and then drops the remaining pairwise indicator.  It keeps one epsilon and
+density, the partition inverse, factorial/activity weights, tail nonoverlap
+domain, product density, and all outer `n`, including `n = 0`.  Empty and
+singleton `H1` are handled by the literal definitions without a nonempty
+assumption.
+
+The source map is equations (5.79)--(5.80), printed page 55.  This checkpoint
+does not compare the local series to the smaller ambient external series,
+restore the outside-`H0` factor, prove equation (5.81), derive a spatial-
+density threshold, construct molecule/forest data, prove full signed (5.79),
+complete (5.82), a cumulant representation, Proposition 5.18, the missing
+`B0` estimate, the zero-time bound, or Theorem 1.
+
+The source SHA-256 is
+`d36bcfca01c8dc1a35f5f00a967948f25e83de0744fdfc98e980f44ede5c7f86`;
+the file has 312 lines and 14901 bytes, one direct import, three public
+declarations, and five private declarations.  Exactly the three public names
+enter both registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `6d78a12bd38d1d8841dc74acb45dac9687cc0f41`.  Its projected
+counts are 9,406 build jobs, 750 umbrella modules, 751 trust-audited Lean
+files, a 750-module/1,414-internal-edge DAG, 4,891 axiom declarations, and
+7,044 blueprint declarations.  These remain projections until the root-owned
+staged full verification.

@@ -5060,3 +5060,38 @@ Definition-3.20 bottom-forest reduction, and the Remark-5.13 paper-coordinate
 module, in that order.  It has four public declarations and two private
 implementation definitions; exactly the four public names enter both
 registries in source order.
+
+### Canonical-`H0` coverage to the equation-(5.80) candidate
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The local retained configuration used by the corrected canonical-`H0` contribution in (5.79), printed page 55 | `Boltzmann.Estimates.equation579H0PaperConfigurationExtension` | Extends a supplied local `H0` phase configuration by zero outside `H0`.  This is a Lean representation device, not an equivalence or a paper far-particle construction. |
+| The retained coordinates entering the candidate in (5.80), printed page 55 | `Boltzmann.Estimates.restrictPaperConfiguration_H1_equation579H0PaperConfigurationExtension` | For an explicit `H1 subset H0`, proves exact recovery of every literal `H1` phase coordinate after restricting the extension. |
+| The retained-to-tail product in (5.79) and its candidate in (5.80), printed page 55 | `Boltzmann.Estimates.grandCanonicalWeightedEquation579H0RestrictedCoverageSeries_le_equation580PaperCandidateSeries` | Bounds the local native restricted coverage series by the integrated equation-(5.80) candidate at the explicit extension, preserving the partition normalization, factorial/activity weights, tail nonoverlap domains, density, epsilon, and outer `tsum`. |
+
+The local external indicator is retained-pairwise nonoverlap times the local
+cross factor.  The proof bounds this product by retained-pairwise nonoverlap,
+uses the exact pointwise equation-(5.80) theorem, and then bounds the remaining
+pairwise factor by one.  It does not compare this local series with the
+smaller full-paper external series or reverse the existing ambient-to-local
+inequality.
+
+The zero extension is a section only on the displayed restriction map.  Its
+outside-`H0` coordinates are arbitrary fixed fillers and are unused by the
+candidate, which reads only the retained `H1` coordinates and the independent
+tail configuration.  Empty `H1` keeps the zero cutoff and the `n = 0` sector;
+singleton `H1` needs no separate treatment.
+
+This checkpoint proves no equation-(5.81) spatial-density estimate, epsilon
+threshold, molecule or forest construction, full signed (5.79), complete
+(5.82), cumulant representation, Proposition 5.18, missing `B0` estimate,
+zero-time bound, or Theorem 1.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoverageCandidateBridge.lean`
+is frozen at 312 lines and 14901 bytes with SHA-256
+`d36bcfca01c8dc1a35f5f00a967948f25e83de0744fdfc98e980f44ede5c7f86`.
+Its sole direct import is the canonical-`H0` restricted-coefficient module.
+It has three public declarations and five private implementation
+declarations; exactly the three public names enter both registries in source
+order.

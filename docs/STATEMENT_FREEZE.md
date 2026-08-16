@@ -4734,6 +4734,62 @@ The source is 216 lines and 10367 bytes, with three imports, four public
 declarations, and two private definitions.  Exactly the four public names
 enter both registries in source order.
 
+## Proposition 5.18 canonical-`H0` coverage candidate bridge
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoverageCandidateBridge.lean`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient`; that
+module already reaches the integrated equation-(5.80) candidate transitively.
+The three public declarations, in source and registry order, are:
+
+- `Boltzmann.Estimates.equation579H0PaperConfigurationExtension`;
+- `Boltzmann.Estimates.restrictPaperConfiguration_H1_equation579H0PaperConfigurationExtension`;
+- `Boltzmann.Estimates.grandCanonicalWeightedEquation579H0RestrictedCoverageSeries_le_equation580PaperCandidateSeries`.
+
+For a local configuration `zH0` on a literal `H0`, the first definition
+freezes the full paper configuration obtained by retaining `zH0` on `H0` and
+using zero on its complement.  For an explicit `hH1 : H1 subset H0`, the
+second declaration freezes exact coordinate recovery after restriction to
+`H1`.  This is a section of the displayed restriction map, not a configuration
+equivalence, uniqueness result, or physical construction outside `H0`.
+
+For `hd : 0 < d`, `hepsilon : 0 < epsilon`, independent `H0 H1`, the visible
+inclusion `hH1`, local `zH0`, and a one-particle probability density `f0`, the
+third declaration freezes
+
+```text
+grandCanonicalWeightedEquation579H0RestrictedCoverageSeries
+    H0 H1 hH1 zH0 epsilon f0 <=
+  grandCanonicalPartitionFunction(d,epsilon,f0)^(-1) *
+    tsum n, inverseFactorial(n) * activity(epsilon)^n *
+      equation580PaperCandidateIntegral
+        H1 (equation579H0PaperConfigurationExtension H0 zH0) epsilon f0.
+```
+
+The proof freezes only upper-bound directions: the local external indicator
+(retained-pairwise times cross) is bounded by retained-pairwise nonoverlap;
+the exact pointwise equation-(5.80) theorem replaces retained-tail coverage;
+and the remaining pairwise indicator is bounded by one.  The partition
+normalization, factorial/activity weights, tail carrier and nonoverlap domain,
+product density, epsilon, and outer particle-number sum are unchanged.  Empty
+and singleton `H1`, including the `n = 0` sector, retain their literal
+definitions.
+
+The source map is equations (5.79)--(5.80), printed page 55.  No comparison to
+the smaller ambient external series, reversal of its known inequality,
+outside-`H0` factor, equation-(5.81) estimate, spatial-density threshold,
+molecule/forest construction, full signed (5.79), complete (5.82), cumulant
+representation, Proposition 5.18, missing `B0` estimate, zero-time bound, or
+Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is SHA-256
+`d36bcfca01c8dc1a35f5f00a967948f25e83de0744fdfc98e980f44ede5c7f86`.
+The source is 312 lines and 14901 bytes, with one import, three public
+declarations, and five private implementation declarations.  Exactly the
+three public names enter both registries in source order; all private names
+remain absent.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
