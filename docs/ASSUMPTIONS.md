@@ -6854,3 +6854,54 @@ page 62.  The source has SHA-256
 and is 222 lines and 11643 bytes.  Its sole direct import is the Maxwellian
 all-`H0` zero-time composition module.  It has three public declarations and
 no private declaration.
+
+## The finite canonical-`H0` majorant integral adds no measurability axiom
+
+The four public declarations in
+`Proposition518Equation579H0FAZeroCumulantMajorantIntegral` are ordinary
+proved Lean definitions or theorems and add no project axiom.  Its six private
+proof helpers remain absent from both registries; exactly the four public
+names enter them in source order.
+
+`equation579AllNonemptyH0RetainedBranchCount` is the exact finite real count
+of retained certified branches.  It preserves the literal nonempty-`H0`
+filter, every retained carrier `H1`, every certified Penrose output `F`, and
+the exact test `h0Candidate F = H0`.  It introduces no cardinality surrogate.
+Every selected initial-link factor, and hence each complete finite product,
+is at most one because `0 < epsilon < 1` and the link exponent is positive.
+
+The pointwise theorem uses equation (3.16) to identify the tensor on `H0` and
+multiplies it by the complementary tensor.  Those coordinates partition the
+full `f^A(0)` tensor, so the complete all-target majorant is bounded by that
+full tensor times the branch count.  The integral theorem converts the full
+tensor to the normalized initial product density, transports it across the
+paper/configuration measure-preserving equivalence, and uses probability
+normalization to give total mass one.  Consequently the extended integral is
+bounded by `ENNReal.ofReal` of the finite branch count.
+
+This domination uses `lintegral_mono`; it does not require measurability of
+the arbitrary source `configurationMap`.  The module proves neither
+`AEMeasurable` nor `Integrable` for the real majorant.  It also constructs no
+cumulant representation or bottom-forest source and infers no termwise fact
+from an aggregate identity.
+
+The terminal theorem preserves the Maxwellian excluded-overlap threshold and
+all of its later parameter, solution, representation, and source-family
+binders.  It replaces the generic majorant integral by the finite branch-count
+bound while retaining the separate
+`ENNReal.ofReal (parameters.epsilon ^ targetRate)` summand.
+
+The branch count is finite but is not proved epsilon-small.  Therefore the
+terminal right side is finite but is not a decaying zero-time rate, even when
+`0 < targetRate`.  The module proves neither equation (5.71), complete
+equation (5.82), Proposition 5.18, a zero-time epsilon rate, the full paper
+rate, nor Theorem 1.
+
+The source map is equation (3.16), printed page 34; equation (5.71), printed
+page 54; equation (5.79), printed page 55; and equations (5.81)--(5.82),
+printed page 56; and the Step-5 excluded-overlap estimate, printed page 62.
+The source has SHA-256
+`10b9a8612abfa8c797b19d995c274178ef30bb14a6a3b3121fc780e1a254c806`
+and is 409 lines and 18997 bytes.  Its sole direct import is the committed
+Maxwellian excluded-overlap log-rate module.  It has four public declarations
+and six private declarations.

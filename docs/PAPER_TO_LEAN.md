@@ -5277,3 +5277,40 @@ is frozen at 222 lines and 11643 bytes with SHA-256
 Its sole direct import is the Maxwellian all-`H0` zero-time composition module.
 It has three public declarations and no private declaration; exactly the three
 public names enter both registries in source order.
+
+### Finite integral of the canonical-`H0` `f^A(0)` cumulant majorant
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.71), printed page 54 | `Boltzmann.Main.equation579AllNonemptyH0RetainedBranchCount` | Defines the exact finite real count retaining every nonempty target `H0`, every carrier `H1`, every certified Penrose output `F`, and the literal equality test `h0Candidate F = H0`; it does not assert equation (5.71). |
+| Equation (5.79), printed page 55, toward equation (5.81), printed page 56 | `Boltzmann.Main.proposition518LayerZeroAllH0FAZeroCumulantMajorant_le_fullTensor_mul_retainedBranchCount` | Bounds the complete all-target majorant pointwise by the full `f^A(0)` tensor times that exact branch count, using the tensor/complement coordinate partition and initial-link factors at most one. |
+| Equation (3.16), printed page 34, and equations (5.79), (5.81), and (5.82), printed pages 55--56 | `Boltzmann.Main.lintegral_proposition518LayerZeroAllH0FAZeroCumulantMajorant_le_ofReal_retainedBranchCount` | Converts the full tensor to normalized initial product density and uses the measure-preserving paper/configuration equivalence and probability mass one to bound the extended integral by `ENNReal.ofReal` of the count. |
+| Equation (5.82), printed page 56, and the Step-5 excluded-overlap estimate, printed page 62 | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_allH0FAZeroRetainedBranchCount_add_rpow_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales` | Composes the finite majorant bound with the committed Maxwellian excluded-overlap endpoint, yielding the branch count plus the retained epsilon-power summand. |
+
+The branch-count definition depends only on `s`.  The pointwise theorem then
+takes the equation-(3.16) data, supplied nonempty-target source family, and a
+paper configuration.  The integral theorem has the same data and source
+family but no point argument.  Its `lintegral_mono` proof needs no
+measurability field on the sources' arbitrary `configurationMap`.
+
+The terminal theorem keeps exactly the predecessor's threshold order:
+`d`, `L`, `beta`, `A`, `targetRate`, `2 <= d`, `0 < beta`, and
+`targetRate < d` precede one positive threshold.  Final time, compatible
+parameters and epsilon bound, equation-(3.16) data, initial law and flow,
+paper solution and Maxwellian estimate, logarithmic sector, nonempty-target
+representations, and the dependent source family all remain later.
+
+The count is finite but has no epsilon-small estimate.  Thus the displayed
+terminal right side is finite, but not a decaying zero-time rate even if the
+caller adds `0 < targetRate`.  The module establishes neither
+`AEMeasurable` nor `Integrable` for the real majorant and proves no equation
+(5.71), complete equation (5.82), Proposition 5.18, full paper rate, or
+Theorem 1.  It constructs no representation or bottom-forest source.
+
+The source
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMajorantIntegral.lean`
+is frozen at 409 lines and 18997 bytes with SHA-256
+`10b9a8612abfa8c797b19d995c274178ef30bb14a6a3b3121fc780e1a254c806`.
+Its sole direct import is the committed Maxwellian excluded-overlap log-rate
+module.  It has four public and six private declarations; exactly the four
+public names enter both registries in source order.
