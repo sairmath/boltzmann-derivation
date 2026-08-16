@@ -1825,8 +1825,11 @@ epsilon, normalization, compatibility, finiteness, or smallness premise.
 
 The freeze does not construct any of those records or the equation-(3.16)
 proof, bundle `f^A(0)` as a probability density, establish measurability or
-mass, identify a complete initial sector density, or connect the equality to
-the ambient equation-(5.79) candidate.  No initial cumulant/forest expansion,
+mass, or identify a complete initial sector density.  At that freeze the
+one-coordinate equality was not lifted to the retained equation-(5.79)
+tensor.  The later retained-tensor freeze below now supplies that exact
+finite-product representation, but does not connect it to a complete ambient
+equation-(5.79) assembly.  No initial cumulant/forest expansion,
 Proposition 5.18, zero-time correlation bound, or Theorem 1 conclusion is
 frozen here.
 
@@ -1943,9 +1946,10 @@ choice, no-isolated condition, graph reindexing, or output sum is frozen.
 The generic strict complement does not repair the paper's pointwise
 non-strict contact seam, and the `z`/position ambiguity remains visible.
 
-The absolute-value interface freezes no signed cancellation.  The retained
-tensor `(f^A(0))^{tensor H1}` is absent, so these declarations do not freeze a
-bound for the complete fixed summand in (5.79), a pointwise equation-(5.77)
+The absolute-value interface freezes no signed cancellation.  Equation (5.79)
+prints the retained tensor with an unsubscripted carrier `H`; these declarations
+contain no such factor and make no choice `H = H0` or `H = H1`.  Thus they do
+not freeze a bound for the complete fixed summand in (5.79), a pointwise equation-(5.77)
 identity, the full signed equation (5.79), an initial cumulant or forest
 estimate, Proposition 5.18, `ZeroTimeCorrelationBound`, a threshold, or
 Theorem 1.
@@ -1953,6 +1957,49 @@ Theorem 1.
 The source has four public declarations and three private declarations and is
 frozen at 329 lines and 16020 bytes with SHA-256
 `f8f0a4be97b017790ba935c3d0094f103a6d64df759ca0c98809cd3167e56a7d`.
+
+## Generic initial-density tensor representation freeze
+
+The following declaration is frozen:
+
+- `Boltzmann.Molecule.ofReal_abs_fA_zero_retainedTensor_eq_initialDensityProduct`.
+
+Its source map is Proposition 3.25 equation (3.16) on printed page 34, the
+unsubscripted carrier `H` in equation (5.79) on printed page 55, and the `H0`
+carrier in equation (5.82) on printed page 56.  The latter two printed carriers
+are not identified by this freeze.
+The statement keeps implicit natural `d` and `s`, an existing
+`Proposition325Parameters`, its dependency and class-enumeration records, the
+matching integral-realization record, and a supplied complete
+`Proposition325Equation316`.  Only then come the literal
+`H : PaperLabelSubset s` and the full paper configuration.
+
+The conclusion is exactly
+`ENNReal.ofReal` of the absolute value of the finite product of `data.fA 0`
+over `{label // label in H}` equals the finite product of
+`data.initialOneParticleDensity` at the same restricted paper coordinates.
+This finite-product equality is the explicit representation bridge for an
+arbitrary literal subset; no coordinate, absolute value, or normalization is
+omitted.  It does not decide whether the paper's unsubscripted `H` is `H0`,
+`H1`, or another carrier.  The proof uses the first equation-(3.16) conjunct,
+stored nonnegativity, and the previously frozen pointwise `ENNReal.ofReal` bridge.
+Empty `H` is included and both sides are the unit empty product.
+
+No dimension, epsilon, compatibility, measurability, mass, finiteness, or
+smallness premise is frozen.  No bound by `1` follows: probability-density
+normalization is not a pointwise bound.  The fixed-Penrose absolute coverage
+series remains unchanged and does not consume this theorem, so no complete
+fixed equation-(5.79) summand or majorant is frozen.
+
+The freeze constructs no parameter or dependency record, equation-(3.16)
+proof, `H0`, Penrose output, signed assembly, forest/cumulant estimate,
+Proposition 5.18, `ZeroTimeCorrelationBound`, threshold, or Theorem 1.  No
+`H = H0` or `H = H1` carrier identification is frozen.  The
+generic finite-label transport is private and absent from both registries.
+
+The source has one public declaration and one private declaration and is
+frozen at 84 lines and 3750 bytes with SHA-256
+`aeb7616098f26b67ea0bd49b7e52a8aff159d3f2c90bf7774dcab598b256e01e`.
 
 ## Freeze protocol
 

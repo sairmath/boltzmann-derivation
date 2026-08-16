@@ -3344,10 +3344,13 @@ The Main source is frozen at 80 lines and 3853 bytes with SHA-256
 The declarations are conditional on the complete existing parameter,
 dependency, class-enumeration, integral-realization, and equation-(3.16)
 objects.  They do not construct those inputs, bundle `f^A(0)` as a new
-probability density, establish its measurability or mass, identify initial
-sector laws, or connect an actual layer-zero cumulant to the ambient
-equation-(5.79) series.  The latter connection, the forest expansion,
-Proposition 5.18, and the zero-time correlation bound remain downstream.
+probability density, establish its measurability or mass, or identify initial
+sector laws.  At that checkpoint they had not lifted the one-coordinate
+identity to the retained equation-(5.79) tensor; the later retained-tensor
+entry below now supplies exactly that finite-product representation.  It does
+not connect an actual layer-zero cumulant to a complete equation-(5.79)
+series.  That assembly, the forest expansion, Proposition 5.18, and the
+zero-time correlation bound remain downstream.
 
 The source is frozen at 69 lines and 2902 bytes with SHA-256
 `11f62b082b883aa1185c5a9fa2f2a803c41ef952308980754e94121a34ce2490`.
@@ -3429,8 +3432,10 @@ versus unordered pairs, diagonal edges, the non-strict contact boundary, and
 the printed `z`/position ambiguity remain unresolved.  The absolute-value
 interface preserves no signed cancellation.
 
-The retained tensor `(f^A(0))^{tensor H1}` is not part of this series, so the
-complete fixed summand in (5.79) is not bounded here.  No pointwise equation
+Equation (5.79) prints the retained tensor with an unsubscripted carrier `H`.
+No such tensor is part of this series, and this checkpoint makes no choice
+`H = H0` or `H = H1`; hence the complete fixed summand in (5.79) is not
+bounded here.  No pointwise equation
 (5.77), full signed equation (5.79), initial cumulant or forest expansion,
 Proposition 5.18, zero-time estimate, threshold, or Theorem 1 conclusion is
 claimed.  In particular, the scalar estimates beginning with (5.81) on
@@ -3440,3 +3445,38 @@ The source is frozen at 329 lines and 16020 bytes with SHA-256
 `f8f0a4be97b017790ba935c3d0094f103a6d64df759ca0c98809cd3167e56a7d`.
 It has four public declarations and three private helpers; only the four
 public names enter the declaration registries.
+
+### Generic initial-density tensor representation relevant to equation (5.79)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Proposition 3.25 equation (3.16), printed page 34; the unsubscripted `H` in equation (5.79), printed page 55; and `H0` in equation (5.82), printed page 56 | `Boltzmann.Molecule.ofReal_abs_fA_zero_retainedTensor_eq_initialDensityProduct` | On an arbitrary literal carrier `H : PaperLabelSubset s`, identifies `ENNReal.ofReal` of the absolute finite product of `data.fA 0` at the restricted paper coordinates with the product of `data.initialOneParticleDensity` at exactly the same coordinates; it does not identify the Lean carrier with either printed carrier. |
+
+The statement retains the complete existing parameter, dependency,
+class-enumeration, integral-realization, and `Proposition325Equation316`
+objects, followed by `H` and the ambient paper configuration.  It uses the
+first equation-(3.16) conjunct and the earlier exact one-coordinate
+`ENNReal.ofReal` bridge.  Finite-product transport is the explicit
+representation bridge for the implementation carrier; no quantifier,
+coordinate, or normalization is suppressed.  It deliberately leaves open
+whether the paper intended the `H` in (5.79) to be `H0`, `H1`, or another
+carrier.
+The empty subset is included and gives the empty-product identity `1 = 1`.
+
+The declaration adds no dimension, epsilon, compatibility, measurability,
+mass, finite-value, or smallness premise.  Conversely, it proves no
+pointwise bound by `1`: a normalized probability density can exceed `1` at a
+point, so neither the represented product nor its real precursor may be
+dropped from an upper bound for that reason.
+
+This bridge does not modify or feed the existing fixed-Penrose absolute
+coverage series, whose definition still omits the retained tensor.  It
+constructs no `H0`, Penrose carrier or output, equation-(5.79) summand, initial
+cumulant, forest expansion, Proposition 5.18, zero-time estimate, threshold,
+or Theorem 1 conclusion.  In particular, it supplies no `H = H0` or `H = H1`
+identification needed by a full assembly.
+
+The source is frozen at 84 lines and 3750 bytes with SHA-256
+`aeb7616098f26b67ea0bd49b7e52a8aff159d3f2c90bf7774dcab598b256e01e`.
+It has one public theorem and one private generic finite-label helper; only
+the public theorem enters the declaration registries.

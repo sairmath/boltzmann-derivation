@@ -55,6 +55,7 @@ import Boltzmann.Molecule.InitialLinkBoundaryConvention
 import Boltzmann.Molecule.InitialLinkFactorBounds
 import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
 import Boltzmann.Molecule.Proposition325InitialDensityBridge
+import Boltzmann.Molecule.Proposition325RetainedDensityTensorBridge
 import Boltzmann.Statistical.ContactBoundary
 import Boltzmann.Statistical.GrandCanonicalActivitySplit
 import Boltzmann.Statistical.GrandCanonicalFixedCardinality
@@ -4976,6 +4977,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_rpow_of_cast_le_log_fixedScales
 #print axioms Boltzmann.Molecule.initialOneParticleDensity_eq_ofReal_fA_zero
 #print axioms Boltzmann.Molecule.initialOneParticleDensity_toReal_eq_fA_zero
+#print axioms Boltzmann.Molecule.ofReal_abs_fA_zero_retainedTensor_eq_initialDensityProduct
 #print axioms Boltzmann.Estimates.equation582FactorialTail
 #print axioms Boltzmann.Estimates.equation582FactorialTail_eq_natCeilShifted
 #print axioms Boltzmann.Estimates.equation582FactorialTail_zero_eq_exp

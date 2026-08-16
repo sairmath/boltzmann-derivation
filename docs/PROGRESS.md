@@ -12645,12 +12645,15 @@ adds a dimension, epsilon, compatibility, normalization, or finiteness
 premise.  The complete parameter, dependency, class-enumeration, integral-
 realization, and equation-(3.16) witnesses remain explicit inputs.
 
-This closes the representation equality itself, not its downstream use in
-Proposition 5.18.  It does not construct a bundled probability-density object
-from `f^A(0)`, prove its measurability or mass, identify an initial sector
-density, or insert the equality into the ambient equation-(5.79) candidate.
-The initial cumulant/forest expansion, sector and correlation bridges,
-Proposition 5.18, and the zero-time rate remain open.
+At that checkpoint this closed the pointwise representation equality, not its
+downstream use in Proposition 5.18.  It did not construct a bundled
+probability-density object from `f^A(0)`, prove its measurability or mass,
+identify an initial sector density, or lift the equality to the retained
+equation-(5.79) tensor.  The later retained-tensor checkpoint below now closes
+that last finite-product representation seam.  It still does not insert the
+factor into a complete equation-(5.79) assembly.  The initial cumulant/forest
+expansion, sector and correlation bridges, Proposition 5.18, and the zero-time
+rate remain open.
 
 The reviewed source
 `Boltzmann/Molecule/Proposition325InitialDensityBridge.lean` has SHA-256
@@ -12779,9 +12782,11 @@ the paper's ordered/unordered/diagonal edge carrier, construct `H0`, prove
 Taking an absolute value intentionally discards sign cancellation.  The
 generic event does not resolve the physical contact convention or the
 printed `z`/position ambiguity, and the strict complementary factor does not
-repair the paper's non-strict contact seam pointwise.  The retained tensor
-`(f^A(0))^{tensor H1}` remains absent, so these declarations do not bound the
-complete fixed summand of (5.79).  They prove no pointwise equation (5.77),
+repair the paper's non-strict contact seam pointwise.  Equation (5.79) prints
+the retained tensor with an unsubscripted carrier `H`; no such tensor is part
+of these declarations, and they make no choice `H = H0` or `H = H1`.
+Consequently they do not bound the complete fixed summand of (5.79).  They
+prove no pointwise equation (5.77),
 full signed equation (5.79), cumulant or forest expansion, Proposition 5.18,
 `ZeroTimeCorrelationBound`, threshold, or Theorem 1 conclusion.
 
@@ -12791,3 +12796,47 @@ SHA-256
 `f8f0a4be97b017790ba935c3d0094f103a6d64df759ca0c98809cd3167e56a7d`,
 329 lines, and 16020 bytes.  It exposes four public declarations and three
 private finite-product helpers; only the public declarations are registered.
+
+## An arbitrary literal-subset initial tensor now has an exact representation
+
+Proposition 3.25, equation (3.16) on printed page 34, defines
+`f^A(0) = f0`.  Equation (5.79) on printed page 55 writes its retained factor
+with an unsubscripted carrier `H`, while equation (5.82) on printed page 56
+writes `H0`.  The public theorem
+`ofReal_abs_fA_zero_retainedTensor_eq_initialDensityProduct` transports the
+first identity through an arbitrary literal carrier and proves exactly that
+the `ENNReal.ofReal` of the absolute value of the finite real `f^A(0)` product
+equals the finite product of `data.initialOneParticleDensity` at the same
+restricted paper coordinates.
+
+The theorem keeps the existing parameter, dependency, class-enumeration, and
+integral-realization types, followed by the supplied complete
+`Proposition325Equation316`, the literal `H : PaperLabelSubset s`, and the
+full paper configuration.  Its proof uses the first equation-(3.16) conjunct,
+the stored pointwise nonnegativity, the already frozen one-coordinate
+`ENNReal.ofReal` bridge, and finite-product algebra.  It adds no dimension,
+epsilon, measurability, mass, finiteness, compatibility, or smallness premise.
+For empty `H` both sides are empty products and are exactly `1`; no
+nonemptiness premise or separate branch is introduced.
+
+This finite product is the explicit implementation representation of the
+initial tensor on the supplied literal subset.  It does not identify that
+subset with the unsubscripted `H` in (5.79), the `H0` in (5.82), or the `H1`
+used elsewhere in the expansion.  The generic finite-label transport used by
+the proof is private.  Crucially, normalization of a probability density does
+not imply a pointwise bound by `1`, so this equality proves neither side is at
+most `1`.
+
+The fixed-Penrose coverage series remains unchanged and still omits the
+retained tensor.  No theorem here multiplies this product into that series,
+constructs `H0` or a Penrose output, bounds the complete fixed summand of
+(5.79), or proves a forest/cumulant expansion, Proposition 5.18,
+`ZeroTimeCorrelationBound`, a threshold, or Theorem 1.  A future assembly must
+first choose and justify the paper carrier; this bridge makes no such choice.
+
+The reviewed source
+`Boltzmann/Molecule/Proposition325RetainedDensityTensorBridge.lean` has
+SHA-256
+`aeb7616098f26b67ea0bd49b7e52a8aff159d3f2c90bf7774dcab598b256e01e`,
+84 lines, and 3750 bytes.  It exposes one public theorem and one private
+generic finite-label helper; only the public theorem is registered.
