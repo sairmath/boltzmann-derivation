@@ -6744,3 +6744,64 @@ correlation-error bridge, the layer-zero cumulant-expansion boundary, and the
 canonical-`H0` `f^A(0)` specialization.  It has six public declarations and
 five private declarations; exactly the six public names are registered in
 source order.
+
+## The Maxwellian all-`H0` terminal adds no representation or rate axiom
+
+The four public declarations in
+`Proposition518Equation579H0FAZeroCumulantMaxwellianLogRangeThreshold` are
+ordinary proved definitions or theorems and add no project axiom.  The module
+has no private declaration; exactly its four public names enter both
+registries in source order.
+
+`Equation579NonemptyH0BottomForestSourceFamily` asks for dependent
+bottom-forest source data only after a target `H0` and a proof that it is
+nonempty.  `equation579AllH0FAZeroCumulantMoleculeMajorant` applies the frozen
+literal `f^A(0)` tensor-molecule majorant on those nonempty targets and assigns
+the value zero at the empty target.  That empty value is irrelevant to the
+downstream finite sum, which is definitionally filtered to nonempty `H0`.
+No representation or source is introduced for the empty cumulant.
+
+Only fixed `d`, `L`, `beta`, `A`, `2 <= d`, and `0 < beta` precede the
+positive epsilon threshold.  The Maxwellian spatial-density constant is
+`ENNReal.ofReal A * gaussianMass (2 * beta) d`; its finiteness follows from
+positive `beta`.  The final time and its nonnegativity, compatible parameter
+record, dependency record, class and integral realizations, equation-(3.16)
+premise, paper solution, Maxwellian bound, logarithmic sector, represented
+target, and source data are all later.  Thus the threshold depends on none of
+those later choices.
+
+The one-target theorem eliminates the primitive `AESpatialDensityBound` by
+the paper solution's time-zero identity and equation-(1.16) Maxwellian bound.
+`RepresentationAt` already contains `H0.1.Nonempty`; membership of one such
+label in `[s]` proves `1 <= s` internally, so no separate sector-positivity
+premise is exposed there.
+
+The all-target theorem accepts representations and sources only for nonempty
+`H0`, obtains all required AE individual-cumulant bounds from the same
+threshold, and feeds them to the generic zero-time consumer.  Its additional
+initial-law, original-flow, equation-(3.15), equation-(3.18), layer-zero,
+empty-cumulant, and particle-range premises remain explicit.  The upper
+particle cap is derived from the logarithmic range and dimension
+compatibility.
+
+The resulting zero-time correlation-error bound retains the integral of the
+finite nonempty-target majorant sum and the literal product mass outside the
+hard-core domain.  The generic-majorant integral may equal `top`.
+Probability normalization makes the excluded-overlap product mass finite and
+at most `1`, but no epsilon-small rate is proved for it.
+
+The source constructs no paper solution, Maxwellian estimate,
+equation-(3.16) realization, all-target representation, or source family.  It
+uses no `LatticeBallsCover`, `B0`, gradient premise, or concrete Main
+initial-data assumption.  It does not bound the generic-majorant integral,
+give an epsilon-small excluded-overlap estimate, validate printed equation
+(5.81), prove complete equation (5.82), Proposition 5.18, the zero-time
+epsilon rate, or Theorem 1.
+
+The source map is equations (1.13) and (1.16), printed page 6; equations
+(3.15), (3.16), and (3.18), printed page 34; and the route through equations
+(5.79)--(5.82), printed pages 55--56.  The source has SHA-256
+`8f154aa73e862a5387468682a4bba7be46c54e00de9d8345a78e48a53a168be4`
+and is 245 lines and 12673 bytes.  Its two direct imports are the existing
+Maxwellian density bridge and the canonical-`H0` actual-cumulant consumer.  It
+has four public declarations and no private declaration.

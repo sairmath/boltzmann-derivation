@@ -15197,3 +15197,50 @@ counts are 9,409 build jobs, 753 umbrella modules, 754 trust-audited Lean
 files, a 753-module/1,422-internal-edge DAG, 4,903 axiom declarations, and
 7,056 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: compose Maxwellian nonempty-`H0` bounds into zero time
+
+The new Main source
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMaxwellianLogRangeThreshold.lean`
+closes the primitive spatial-density premise in the actual-cumulant consumer
+using a later paper solution and its equation-(1.16) Maxwellian
+essential-supremum estimate.  The threshold depends only on fixed `d`, `L`,
+`beta`, and `A`; the final time, parameter and equation-(3.16) data, solution,
+representation, and source choices all remain later.
+
+At one target, `RepresentationAt` supplies nonemptiness and therefore proves
+`1 <= s` internally.  The resulting theorem gives the actual restricted
+initial-cumulant bound by the literal `f^A(0)` tensor times the finite sum of
+actual complete molecule factors without an explicit spatial-density premise.
+
+A new dependent family packages bottom-forest sources only for nonempty
+targets.  Its total majorant agrees with the one-target majorant there and is
+zero at the empty target, whose value is irrelevant to the downstream
+nonempty filter.  The terminal theorem uses one uniform threshold to produce
+all nonempty termwise bounds, derives the upper particle cap from the
+logarithmic range, and invokes the generic consumer for the genuine generated
+zero-time correlation error.
+
+The right side remains the integral of the finite nonempty-target majorant sum
+plus the product mass outside the hard-core domain.  The generic-majorant
+integral may equal infinity.  The excluded-overlap mass is finite and at most
+`1` by normalization, but no epsilon-small estimate is proved.
+
+Representations, sources, equation-(3.16) data, the paper solution, and its
+Maxwellian bound are all supplied rather than constructed.  The source uses
+no lattice cover, `B0`, gradient premise, or concrete Main initial-data
+assumption.  It does not validate printed (5.81), prove complete (5.82),
+Proposition 5.18, the zero-time epsilon rate, or Theorem 1.
+
+The source SHA-256 is
+`8f154aa73e862a5387468682a4bba7be46c54e00de9d8345a78e48a53a168be4`;
+the file has 245 lines and 12673 bytes, two direct imports, four public
+declarations, and no private declaration.  Exactly the four public names
+enter both registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `c9fd6aba29ca64ab3ac8b9b2344cd477b9fedf9c`.  Its projected
+counts are 9,410 build jobs, 754 umbrella modules, 755 trust-audited Lean
+files, a 754-module/1,424-internal-edge DAG, 4,907 axiom declarations, and
+7,060 blueprint declarations.  These remain projections until the root-owned
+staged full verification.

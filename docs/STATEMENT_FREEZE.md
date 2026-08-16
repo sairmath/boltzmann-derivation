@@ -4969,6 +4969,68 @@ The source is 397 lines and 19212 bytes, with three imports, six public
 declarations, and five private declarations.  Exactly the six public names
 enter both registries in source order; the five private helpers do not.
 
+## Proposition 5.18 Maxwellian all-`H0` zero-time composition
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMaxwellianLogRangeThreshold.lean`.
+Its two direct imports, in source order, are:
+
+- `Boltzmann.Main.Proposition518Equation579ConcreteTensorMoleculeMaxwellianEndpointForestLogRangeThreshold`;
+- `Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer`.
+
+The four public declarations, in source and registry order, are:
+
+- `Boltzmann.Main.Equation579NonemptyH0BottomForestSourceFamily`;
+- `Boltzmann.Main.equation579AllH0FAZeroCumulantMoleculeMajorant`;
+- `Boltzmann.Main.exists_pos_abs_cumulant_ae_le_H0FAZeroTensorMoleculeMajorant_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales`;
+- `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_allH0FAZeroCumulantMoleculeMajorantIntegral_add_excludedOverlap_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales`.
+
+The source-family declaration freezes data only for nonempty targets.  The
+total majorant freezes the literal `f^A(0)` tensor-molecule expression at each
+nonempty `H0` and the irrelevant value zero at the empty target.  The generic
+finite consumer continues to filter the empty target before using this
+function.
+
+Both threshold theorems freeze
+
+```text
+d, L, beta, A, 2 <= d, 0 < beta
+```
+
+before one positive `epsilon0`.  Afterwards come `T`, `0 <= T`, the compatible
+parameter record, exact `L`, `parameters.epsilon <= epsilon0`, dependency
+record, class enumeration, integral realization, equation-(3.16) premise,
+time-dependent density, paper solution, and Maxwellian bound.  The one-target
+theorem then takes the logarithmic sector, literal `H0`, its
+`RepresentationAt`, and its dependent source branches.  Nonemptiness inside
+the representation derives `1 <= s` rather than exposing that premise.
+
+The all-target theorem additionally freezes the initial-law and original-flow
+matches, equations (3.15) and (3.18), the layer-zero truncation and empty-
+cumulant premises, `1 <= s`, the logarithmic range, representations for every
+nonempty `H0`, and one nonempty-target source family.  The logarithmic range
+and dimension compatibility derive `s <= parameters.A 0`.  Its exact
+conclusion is the generated zero-time correlation-error bound by the integral
+of the finite nonempty-target majorant sum plus the excluded-overlap product
+mass.
+
+The generic-majorant integral may equal `top`.  Probability normalization
+makes the excluded-overlap product mass finite and at most `1`, but no
+epsilon-small rate is frozen.  No construction of the solution, Maxwellian
+bound, equation-(3.16) data, representation, or source family; no lattice
+cover, `B0`, gradient premise, generic-integral estimate, printed-(5.81)
+validation, complete (5.82), Proposition 5.18, zero-time epsilon rate, or
+Theorem 1 is frozen.
+
+The source map is equations (1.13), (1.16), and (1.18), printed page 6;
+equations (3.15), (3.16), and (3.18), printed page 34; and the route toward
+equations (5.79)--(5.82), printed pages 55--56.  Review evidence dated
+2026-08-16 is SHA-256
+`8f154aa73e862a5387468682a4bba7be46c54e00de9d8345a78e48a53a168be4`.
+The source is 245 lines and 12673 bytes, with two imports, four public
+declarations, and no private declaration.  Exactly the four public names
+enter both registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
