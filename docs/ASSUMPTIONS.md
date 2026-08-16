@@ -6153,3 +6153,55 @@ and is 306 lines and 13918 bytes.  Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579H0FactorThroughObstruction`.
 It has nine public declarations and two private implementation declarations;
 only the nine public names are registered.
+
+## The canonical-H0 selected-edge majorant is pointwise and not yet local
+
+The five public declarations in
+`Proposition518Equation579H0RestrictedSelectedMajorant` are ordinary proved
+definitions or theorems and add no project axiom.  The first theorem assumes
+the visible inclusions `H.1 subset H0.1` and `H1.1 subset H0.1` and proves the
+exact real identity
+
+```text
+original ambient coefficient =
+  corrected H0-local coefficient * outside-H0 cross indicator.toReal.
+```
+
+This is the coefficient-level form of the preceding exact external-factor
+split.  It retains the original tensor, partition inverse, factorial,
+Boltzmann--Grad activity, tail carrier, nonoverlap domain, coverage product,
+product density, and the single `parameters.epsilon`.  The separate
+nonnegativity theorem covers both the contained and zero branches of the
+corrected coefficient and assumes no equation-(3.16) bridge.
+
+`equation579H0RestrictedSelectedMajorant` is the finite sum over every
+literal retained subset `H1` and every certified concrete output `F`.  It
+keeps exactly the canonical filter `h0Candidate = H0`; each retained term is
+the corrected coefficient times the selected non-strict close product.  The
+final theorem applies only finite triangle inequalities, drops the
+outside-`H0` zero-one cross factor, and bounds the absolute fixed Penrose
+multiplier by that selected product.  In particular, it drops the allowed
+factors but not the selected factors needed later in the route toward
+equation (5.82).
+
+The selected product is still evaluated on the full ambient configuration
+`z`.  No theorem in this checkpoint says that the majorant, multiplier, or
+complete filtered sum factors through `restrictPaperConfiguration H0`.
+There is no almost-everywhere replacement by the paper's printed far factor,
+no contact-boundary repair, and no weighted molecule-link estimate.  The
+result bounds the existing exact ambient-series sum, not an actual cumulant;
+no representation premise is discharged.
+
+The paper source is equations (5.74)--(5.79), especially the selected factor
+in (5.77), on printed page 55, and the selected-factor majorant route toward
+(5.82) on printed page 56.  The module does not apply (5.80)--(5.81), build
+`L1`, regroup `L1 union L2`, prove the epsilon power in (5.82), identify all
+paper forests, prove the full signed equation (5.79), estimate (5.71),
+Proposition 5.18, the zero-time bound, or Theorem 1.
+
+The source has SHA-256
+`70991939133ad4851b862014d3523e52ebb2b974a7cd055e7d08b1b68f1565f0`
+and is 335 lines and 15812 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient`.
+It has five public declarations and one private implementation theorem; only
+the five public names are registered.

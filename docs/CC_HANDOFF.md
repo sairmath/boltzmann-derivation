@@ -15,33 +15,33 @@ its older example.
 ### Current checkpoint and verification status
 
 The current staged integration descends directly from the clean verified
-predecessor `90f660b9827bfc8fd84b7da3b5d6b990b4f53bbe`
-(`Expose H0 factor-through obstruction`).  The authoritative source and its
-eight integration companions form an exact-nine-path verified checkpoint.
-No current checkpoint commit exists.
+predecessor `ef9f8d19ebfeed2714d3eced74241247390fb7b9`
+(`Add H0-restricted equation-579 coefficient`).  The authoritative source
+and its eight integration companions form an exact-nine-path verified
+checkpoint.  No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoefficient.lean`,
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedSelectedMajorant.lean`,
 SHA-256
-`05a84bf555addb2a58c959525c52f563e5d5ba97f82b8755e1075eb9536c6da1`,
-306 lines and 13918 bytes.  Its sole direct import is
-`Boltzmann.Estimates.Proposition518Equation579H0FactorThroughObstruction`.
+`70991939133ad4851b862014d3523e52ebb2b974a7cd055e7d08b1b68f1565f0`,
+335 lines and 15812 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient`.
 
-It has nine public declarations and two private implementation declarations.
-Exactly the nine public names enter the declaration and axiom registries in
-source order; no private name is registered.  The other checkpoint paths are
+It has five public declarations and one private implementation theorem.
+Exactly the five public names enter the declaration and axiom registries in
+source order; the private helper is absent.  The other checkpoint paths are
 the generated umbrella, those two registries, the four chronological
 documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,398 build jobs;
-- 742 umbrella modules and 743 trust-audited Lean files;
-- a 742-module/1,402-internal-edge import DAG;
-- 4,852 axiom-audited declarations using only
+- 9,399 build jobs;
+- 743 umbrella modules and 744 trust-audited Lean files;
+- a 743-module/1,403-internal-edge import DAG;
+- 4,857 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,005 blueprint declarations;
+- 7,010 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -53,37 +53,33 @@ reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The original external indicator now has an exact split, under the visible
-containment `H1 subset H0`, into a genuinely `H0`-local factor and the
-remaining cross factor from `H1` to `[s] \ H0`.  Dropping only that outside
-zero-one factor gives a proved pointwise upper bound.  The concrete canonical
-filter supplies the required containment for every retained output.
+The original ambient coefficient is now proved exactly equal, under explicit
+`H subset H0` and `H1 subset H0`, to the corrected local coefficient times
+the outside-`H0` cross indicator.  The corrected coefficient is nonnegative,
+including its zero branch, without an equation-(3.16) premise.
 
-The new grand-canonical coverage series uses the local upper-bound factor and
-preserves every partition, factorial, activity, tail-carrier, nonoverlap,
-coverage, density, and epsilon normalization.  Its tensor carrier `H` remains
-independent and comes with the visible proof `H subset H0`; it is not
-identified with `H0` or `H1`.
+The new finite selected majorant sums every literal `H1` and every certified
+concrete output `F`, keeps the exact `h0Candidate = H0` filter, and multiplies
+the corrected coefficient by the selected non-strict close product using the
+same `parameters.epsilon`.  The final theorem applies finite triangle
+inequalities, drops the outside cross factor and allowed factors, and bounds
+the absolute exact canonical ambient-series sum by that nonnegative selected
+majorant.
 
-The corrected real coefficient is defined first on the restricted
-configuration and then lifted explicitly through
-`restrictPaperConfiguration H0`.  It therefore has a proved coefficient-level
-`Function.FactorsThrough` theorem.  This does not prove that the existing
-full-complement Penrose multiplier or complete filtered signed sum is local.
+The selected product is deliberately retained because it is the factor
+needed later in the route from (5.77) toward the molecule-link estimate in
+(5.82).  It is still evaluated on the full ambient configuration.  Therefore
+the checkpoint proves no `Function.FactorsThrough` result for the selected
+majorant, multiplier, or complete finite sum.  It uses no printed-far
+almost-everywhere rewrite, contact-boundary theorem, weighted selected-edge
+estimate, or molecule realization.
 
-The exact split says original equals restricted times outside, not restricted
-alone.  The corrected coefficient is consequently a new upper-bound
-implementation boundary and is not equal to, or claimed to be, the paper's
-equation-(5.79) coefficient.  No cumulant representation or inhabitant has
-been added, and the strong Main representation premise remains open.
-
-There is no aggregate-to-termwise inference, all-paper-forest equivalence,
-paper `L1`, complete `L1 union L2`, support, or no-isolated theorem.  Full
-signed (5.79), estimate (5.71), (5.80), printed (5.81), full printed (5.82),
-Proposition 5.18, the missing `B0` estimate, the zero-time bound itself, and
-Theorem 1 remain open.  Any later Main bridge must state only an explicit
-conditional representation equivalence and must not hide the unresolved
-multiplier/full-sum locality seam.
+The tensor carrier `H` remains independent and is related to `H0` only by the
+visible subset premise.  There is no aggregate-to-termwise inference,
+all-paper-forest equivalence, paper `L1`, complete `L1 union L2`, epsilon-power
+bound, (5.80)--(5.81) tail estimate, actual cumulant representation, full
+signed (5.79), complete (5.82), estimate (5.71), Proposition 5.18, the missing
+`B0` estimate, zero-time bound, or Theorem 1 proof.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
