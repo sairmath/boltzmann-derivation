@@ -14967,3 +14967,49 @@ verification, its projected counts are 9,404 build jobs, 748 umbrella modules,
 axiom-audited declarations, and 7,037 blueprint declarations.  These figures
 remain projections until the staged checkpoint passes the unique full
 verification.
+
+## 2026-08-16: reduce retained molecule families to Definition-3.20 data
+
+The new source
+`Boltzmann/Estimates/Proposition518Equation579RetainedMoleculeFamilyReduction.lean`
+imports the tensor-retaining aggregate, the bottom-initial-link-forest
+reduction, and the Remark-5.13 paper-coordinate module.
+
+For one literal `H1` and certified output `F`, the public source record stores
+a labeled molecule, supplied normalized label set, exact subcarrier bridge,
+all-link boundary, membership of every actual remainder-incident physical
+label in `H1`, and the bottom initial-link forest.  The Clause-C constructor
+uses exactly the bottom-forest second conjunct of Definition 3.20(1c), printed
+page 31.  Physical-label injectivity and the explicit membership family give
+the incident-line injection needed to construct the formerly preassembled
+endpoint-forest realization and exact retained molecule term.
+
+The final theorem consumes this source family at every dependent
+`H1,F,h0Candidate = H0` branch and the existing native coverage family for
+every `H1 subset H0` and local configuration.  It applies the tensor-retaining
+aggregate capstone with unchanged `H`, `H0`, density data, molecule factors,
+and `parameters.epsilon`.  Only the inherited contact comparison makes the
+conclusion almost everywhere.
+
+The construction proves inclusion into `H1`, not support surjectivity,
+no-isolated vertices, an all-paper-forest range, or a paper `L1`.  It constructs
+no source family, molecule, normalization, bridge, boundary, membership proof,
+bottom forest, or coverage inequality.  It identifies neither `H`, `H0`, and
+`H1` nor the native tensor with printed `f^A(0)`, and proves no tensor bound by
+one, full signed (5.79), complete (5.82), cumulant representation, Proposition
+5.18, missing `B0` estimate, zero-time bound, or Theorem 1.
+
+The source map is Definition 3.20(1c), printed page 31; equation (5.79),
+printed page 55; and the molecule-factor step around (5.82), printed page 56.
+The source SHA-256 is
+`2065640075f969c7677a8bbf76f705e8eae7d6da279e7b0a2c0bc55a8562c2dd`;
+the file has 216 lines and 10367 bytes, three direct imports, four public
+declarations, and two private definitions.  Exactly the four public names
+enter both registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `907a67b116786196bb6a11efccdf39e250ff0b34`.  Its projected
+counts are 9,405 build jobs, 749 umbrella modules, 750 trust-audited Lean
+files, a 749-module/1,413-internal-edge DAG, 4,888 axiom declarations, and
+7,041 blueprint declarations.  These remain projections until the root-owned
+staged full verification.

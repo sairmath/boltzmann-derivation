@@ -5018,3 +5018,45 @@ Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579H0RestrictedMoleculeAggregate`.
 It has five public declarations and one private implementation theorem;
 exactly the five public names enter both registries in source order.
+
+### Definition-3.20 source family for the retained molecule aggregate
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.20(1c), printed page 31, together with one exact retained branch of (5.79), printed page 55 | `Boltzmann.Estimates.Equation579RetainedMoleculeBottomForestSource` | Stores a caller-supplied labeled molecule, Remark-5.13 normalization, explicit selected-edge/molecule-link bridge, all-link boundary, membership of every actual remainder-incident physical line label in `H1`, and the complete bottom initial-link forest.  It supplies no branch inhabitant. |
+| Definition 3.20(1c), printed page 31 | `Boltzmann.Estimates.equation579RetainedMoleculeBottomForestSource_of_clauseC` | Builds the source record from the same representation fields and a supplied Clause-C proof, using exactly the bottom-forest second conjunct.  The unrelated Definition-3.20 clauses are not added to the API. |
+| The auxiliary retained forest used in the final step around (5.82), printed page 56 | `Boltzmann.Estimates.equation579RetainedMoleculeTerm_of_bottomForestSource` | Injects the actual remainder-incident lines into `H1` through physical labels and their explicit membership proof, restricts the Definition-3.20 bottom forest, and packages the resulting endpoint-forest realization into the existing retained molecule term. |
+| The canonical signed sum in (5.79), printed page 55, toward the tensor-times-molecule expression in (5.82), printed page 56 | `Boltzmann.Estimates.abs_equation579H0FilteredAmbientSeriesSum_ae_le_tensor_mul_retainedMoleculeSum_of_bottomForestSources_of_coverage` | Converts every caller-supplied `H1,F,h0Candidate = H0` source branch, retains the native restricted-coverage inequalities, and invokes the existing tensor-retaining AE aggregate theorem without changing the tensor carrier, density data, or epsilon. |
+
+The source record replaces the preassembled endpoint-forest premise and
+repackages the other supplied representation data through a `LabeledMolecule`
+and its Remark-5.13 physical normalized chart.  Its remainder-label premise
+proves an injection into the literal retained carrier;
+it does not prove endpoint-support equality, surjectivity, a no-isolated
+condition, or the paper identity `p(L1) = H1`.  The dependent family still
+ranges over every literal `H1`, every certified Penrose output `F`, and the
+exact `h0Candidate F = H0` branch.  The range is not upgraded to all paper
+forests.
+
+The final theorem keeps independent `H`, `H0`, and `H1` carriers behind the
+visible inclusions, the same `parameters.epsilon`, the native initial-density
+tensor, and the complete molecule factor evaluated through each bridge.  Its
+coverage family, source family, molecule data, normalized charts, bridges,
+boundaries, remainder-label proofs, and bottom forests are all explicit
+premises.  The AE qualifier remains inherited from the selected-close-to-
+weighted contact comparison.
+
+No equation-(3.16) identification with printed `f^A(0)`, tensor bound by one,
+paper `L1` construction, all-forest equivalence, full signed (5.79), complete
+(5.82), cumulant representation, Proposition 5.18, missing `B0` estimate,
+zero-time bound, or Theorem 1 is claimed.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579RetainedMoleculeFamilyReduction.lean`
+is frozen at 216 lines and 10367 bytes with SHA-256
+`2065640075f969c7677a8bbf76f705e8eae7d6da279e7b0a2c0bc55a8562c2dd`.
+Its three direct imports are the tensor-retaining aggregate, the
+Definition-3.20 bottom-forest reduction, and the Remark-5.13 paper-coordinate
+module, in that order.  It has four public declarations and two private
+implementation definitions; exactly the four public names enter both
+registries in source order.
