@@ -5203,3 +5203,39 @@ Its three direct imports are the correlation-error bridge, the layer-zero
 cumulant-expansion boundary, and the canonical-`H0` `f^A(0)` specialization.
 It has six public and five private declarations; exactly the six public names
 enter both registries in source order.
+
+### Maxwellian all-`H0` composition into the zero-time consumer
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The nonempty retained subsets used in equations (3.15) and (5.79)--(5.82), printed pages 34--56 | `Boltzmann.Main.Equation579NonemptyH0BottomForestSourceFamily` | Packages dependent bottom-forest sources for every supplied nonempty target and imposes no empty-target source obligation. |
+| The same nonempty-target majorants and the empty term of equation (3.15) | `Boltzmann.Main.equation579AllH0FAZeroCumulantMoleculeMajorant` | Uses the literal `f^A(0)` tensor-molecule majorant on nonempty targets and assigns zero at the empty target, which the generic finite consumer filters out. |
+| Equations (1.13) and (1.16), printed page 6, equation (3.16), printed page 34, and equations (5.79)--(5.82), printed pages 55--56 | `Boltzmann.Main.exists_pos_abs_cumulant_ae_le_H0FAZeroTensorMoleculeMajorant_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales` | Derives the primitive spatial-density premise from a later paper solution and Maxwellian bound, then transfers one supplied nonempty-target representation to the actual cumulant.  Nonemptiness derives `1 <= s` internally. |
+| Equations (1.13), (1.16), and (1.18), printed page 6; equations (3.15), (3.16), and (3.18), printed page 34; toward equations (5.79)--(5.82), printed pages 55--56 | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_allH0FAZeroCumulantMoleculeMajorantIntegral_add_excludedOverlap_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales` | Uses one uniform Maxwellian threshold and supplied representations and sources only for nonempty `H0` to obtain the genuine generated zero-time correlation-error bound.  It derives the layer-zero particle cap from the logarithmic range. |
+
+Only `d`, `L`, `beta`, `A`, and their dimension and positivity side
+conditions precede the threshold.  `T`, its nonnegativity, the parameter and
+equation-(3.16) data, solution and Maxwellian estimate, representations, and
+sources are later.  The construction is all-dimensional under `2 <= d` and
+uses no lattice-ball cover, `B0`, gradient predicate, or concrete Main
+initial-data package.
+
+The zero-time right side is the integral of a finite nonempty-target sum plus
+the product mass outside the hard-core domain.  The former integral may equal
+infinity.  Probability normalization makes the excluded-overlap mass finite
+and at most `1`, but supplies no epsilon-small rate.
+
+This checkpoint does not construct a paper solution, Maxwellian bound,
+equation-(3.16) realization, representation family, or bottom-forest source
+family.  It does not bound the generic-majorant integral, validate printed
+(5.81), prove complete (5.82), Proposition 5.18, the zero-time epsilon rate,
+or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMaxwellianLogRangeThreshold.lean`
+is frozen at 245 lines and 12673 bytes with SHA-256
+`8f154aa73e862a5387468682a4bba7be46c54e00de9d8345a78e48a53a168be4`.
+Its two direct imports are the existing Maxwellian density bridge and the
+canonical-`H0` actual-cumulant consumer.  It has four public declarations and
+no private declaration; exactly the four public names enter both registries in
+source order.
