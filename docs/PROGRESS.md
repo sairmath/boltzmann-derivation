@@ -15101,3 +15101,49 @@ counts are 9,407 build jobs, 751 umbrella modules, 752 trust-audited Lean
 files, a 751-module/1,418-internal-edge DAG, 4,894 axiom declarations, and
 7,047 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: specialize the canonical-`H0` tensor to literal `f^A(0)`
+
+The new Main source
+`Boltzmann/Main/Proposition518Equation579H0TensorFAZeroSpecialization.lean`
+imports only the canonical-`H0` spatial-density/log-range capstone.  It names
+the literal real product of `data.fA 0` over `H0`, proves the exact
+equation-(3.16) bridge from the native local tensor, and specializes the
+source-facing bottom-forest capstone to the explicit choice `H = H0`.
+
+The native tensor continues to form the complete finite `ENNReal` product
+first and apply one `ENNReal.toReal` to that product.  The bridge uses
+`ENNReal.toReal_prod` only in the proof and then rewrites each resulting entry
+with `initialOneParticleDensity_toReal_eq_fA_zero`.  It therefore reaches the
+literal real `f^A(0)` product without redefining the native tensor as a
+product of independently converted entries.
+
+The capstone passes `H0`, `H0`, and the identity inclusion to the inherited
+theorem.  This is a visible specialization, not an inference from the
+Penrose support equation.  Fixed `d`, `L`, finite `rho`, and their side
+conditions remain before the threshold; parameter and equation-(3.16) data,
+the logarithmic range, `H0`, the bottom-forest sources, and the spatial-
+density premise remain later.  Empty `H0` is included and both tensor sides
+are the empty product `1`.
+
+The source map is equation (3.16), printed page 34; equation (5.79), printed
+page 55; and the explicit `H0` carrier in equation (5.82), printed page 56.
+This checkpoint does not prove that the paper's unsubscripted `H` equals
+`H0`, construct equation (3.16) or any source family, bound the tensor by one,
+validate printed (5.81), identify the corrected series with the actual
+cumulant, or prove full signed (5.79), complete (5.82), a cumulant
+representation, Proposition 5.18, the missing `B0` estimate, zero-time bound,
+or Theorem 1.
+
+The source SHA-256 is
+`a998830cd1f74013b9301c73bd2ec273db103b4bea71adc48f63b07a8835f175`;
+the file has 142 lines and 7211 bytes, one direct import, three public
+declarations, and no private declaration.  Exactly the three public names
+enter both registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `135f49c606d871aa6aff491530db7453bd1ab894`.  Its projected
+counts are 9,408 build jobs, 752 umbrella modules, 753 trust-audited Lean
+files, a 752-module/1,419-internal-edge DAG, 4,897 axiom declarations, and
+7,050 blueprint declarations.  These remain projections until the root-owned
+staged full verification.

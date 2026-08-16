@@ -5132,3 +5132,32 @@ is frozen at 190 lines and 9989 bytes with SHA-256
 `01e333cf3bf9e002ba1cbdb334b18076ba81dcbdbb5d1780392ee12d614b766b`.
 It has four direct imports, three public theorems, and no private declaration;
 exactly the three public names enter both registries in source order.
+
+### Canonical-`H0` tensor specialization to literal `f^A(0)`
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Proposition 3.25, equation (3.16), printed page 34 | `Boltzmann.Main.equation579H0FAZeroRealTensor` | Names the literal real finite product of `data.fA 0` over the canonical carrier `H0`. |
+| Equation (3.16), printed page 34, and the retained tensor in equation (5.79), printed page 55 | `Boltzmann.Main.equation579H0LocalTensorRealFactor_eq_fAZeroTensor` | For a supplied equation-(3.16) realization, rewrites the native canonical-`H0` tensor to the literal real tensor.  The native object first forms the complete finite `ENNReal` product and then applies one `ENNReal.toReal`; `toReal_prod` is used only inside the equality proof before the entrywise equation-(3.16) rewrite. |
+| The explicit `H0` tensor carrier toward equation (5.82), printed page 56 | `Boltzmann.Main.exists_pos_abs_equation579H0FilteredAmbientSeriesSum_ae_le_fAZeroTensor_mul_retainedMoleculeSum_of_bottomForestSources_of_aeSpatialDensityBound_of_cast_le_log_fixedScales` | Specializes the source-facing spatial-density/log-range capstone by the explicit choice `H = H0` and retains the literal `f^A(0)` tensor times the converted bottom-forest molecule sum. |
+
+The carrier equality is an explicit specialization through the identity
+inclusion, not a consequence of `H1 union p(L2) = H0` or any Penrose support
+statement.  Fixed `d`, `L`, and finite `rho` precede one threshold; the
+parameter record, dependency and equation-(3.16) data, logarithmic sector,
+`H0`, source family, and `AESpatialDensityBound` remain later.  Empty `H0`
+gives the literal empty product `1` on both sides of the tensor bridge.
+
+This checkpoint does not construct equation (3.16), identify the original
+equation-(5.79) coefficient with the corrected `H0`-filtered series, bound the
+tensor by one, validate printed (5.81), or prove full signed (5.79), complete
+(5.82), a cumulant representation, Proposition 5.18, the missing `B0`
+estimate, the zero-time bound, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579H0TensorFAZeroSpecialization.lean`
+is frozen at 142 lines and 7211 bytes with SHA-256
+`a998830cd1f74013b9301c73bd2ec273db103b4bea71adc48f63b07a8835f175`.
+Its sole direct import is the canonical-`H0` spatial-density/log-range
+capstone.  It has three public declarations and no private declaration;
+exactly the three public names enter both registries in source order.

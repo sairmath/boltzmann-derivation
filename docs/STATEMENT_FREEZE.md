@@ -4852,6 +4852,60 @@ The source is 190 lines and 9989 bytes, with four imports, three public
 theorems, and no private declaration.  Exactly the three public names enter
 both registries in source order.
 
+## Proposition 5.18 canonical-`H0` tensor `f^A(0)` specialization
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0TensorFAZeroSpecialization.lean`.
+Its sole direct import is
+`Boltzmann.Main.Proposition518Equation579H0RestrictedTensorMoleculeSpatialDensityLogRangeThreshold`.
+The three public declarations, in source and registry order, are:
+
+- `Boltzmann.Main.equation579H0FAZeroRealTensor`;
+- `Boltzmann.Main.equation579H0LocalTensorRealFactor_eq_fAZeroTensor`;
+- `Boltzmann.Main.exists_pos_abs_equation579H0FilteredAmbientSeriesSum_ae_le_fAZeroTensor_mul_retainedMoleculeSum_of_bottomForestSources_of_aeSpatialDensityBound_of_cast_le_log_fixedScales`.
+
+The first declaration freezes the literal real finite product of
+`data.fA 0` on `H0`.  The second freezes the equation-(3.16) bridge from the
+native local tensor at the explicit identity inclusion.  The native tensor
+is one complete finite `ENNReal` product followed by one `ENNReal.toReal` of
+that product.  Its proof uses `ENNReal.toReal_prod` and only then rewrites the
+individual converted entries to `data.fA 0`; the public native definition is
+not changed to an entrywise-conversion product.
+
+The third declaration freezes fixed
+
+```text
+d, L, rho, 2 <= d, rho != top
+```
+
+before one positive `epsilon0`.  Only afterwards come the compatible
+parameter record, exact `L`, `parameters.epsilon <= epsilon0`, dependency
+record, class enumeration, integral realization, equation-(3.16) premise,
+`s`, `(s : Real) <= |log parameters.epsilon|`, literal `H0`, dependent
+bottom-forest source family, and
+`AESpatialDensityBound data.initialOneParticleDensity rho`.
+
+The conclusion is the inherited AE bound with `H = H0` passed explicitly:
+the corrected `H0`-filtered ambient-series sum is bounded by the literal
+`f^A(0)` tensor on `H0` times the finite actual-molecule factor sum.  This
+does not prove that the unsubscripted `H` in equation (5.79) equals `H0` and
+does not derive the choice from `H1 union p(L2) = H0`.  If `H0` is empty,
+both tensor products are literally `1`; no nonemptiness assumption is frozen.
+
+The source map is equation (3.16), printed page 34; equation (5.79), printed
+page 55; and the explicit `H0` tensor carrier in equation (5.82), printed
+page 56.  No construction of equation (3.16), spatial-density premise, or
+bottom-forest family; tensor bound by one; printed-(5.81) validation; actual-
+cumulant identification; full signed (5.79); complete (5.82); cumulant
+representation; Proposition 5.18; missing `B0` estimate; zero-time bound; or
+Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is SHA-256
+`a998830cd1f74013b9301c73bd2ec273db103b4bea71adc48f63b07a8835f175`.
+The source is 142 lines and 7211 bytes, with one import, three public
+declarations, and no private declaration.  Exactly the three public names
+enter both registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

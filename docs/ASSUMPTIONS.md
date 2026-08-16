@@ -6629,3 +6629,57 @@ canonical-`H0` coverage-candidate bridge, retained-molecule family reduction,
 initial-cap range, and all-subsets spatial-density candidate threshold.  It
 has three public theorems and no private declaration; exactly the three
 public names are registered in source order.
+
+## Equation (3.16) now rewrites the canonical-`H0` tensor literally
+
+The three public declarations in
+`Proposition518Equation579H0TensorFAZeroSpecialization` are ordinary proved
+definitions or theorems and add no project axiom.  The first names the
+literal real tensor
+
+```text
+product over label in H0 of data.fA 0 (zH0 label).
+```
+
+The native `equation579H0LocalTensorRealFactor` is not defined by converting
+each density entry separately.  It first forms the complete finite native
+`ENNReal` product and then applies one `ENNReal.toReal` to that product.
+Under a supplied `Proposition325Equation316`, the bridge theorem distributes
+that single outer conversion with `ENNReal.toReal_prod` inside its proof and
+rewrites every resulting entry to `data.fA 0`.  Thus the conclusion is the
+literal real product without changing the native tensor definition or
+introducing an independent clipping convention.
+
+The final theorem explicitly specializes the tensor carrier to `H = H0` by
+passing `H0`, `H0`, and the identity inclusion to the source-facing
+spatial-density/log-range capstone.  It does not infer this equality from a
+Penrose support relation involving `H1`.  Its conclusion keeps the corrected
+`H0`-filtered ambient-series sum on the left and the literal `f^A(0)` tensor
+times the finite sum of converted bottom-forest molecule factors on the
+right.
+
+Fixed `d`, `L`, finite `rho`, `2 <= d`, and `rho != top` precede one positive
+threshold.  Only afterwards are the compatible parameter record, its exact
+`L` and epsilon comparison, dependency record, class and integral
+realizations, equation-(3.16) premise, particle number and logarithmic range,
+literal `H0`, dependent bottom-forest source family, and concrete
+`AESpatialDensityBound` supplied.  The same `parameters.epsilon` and initial
+density remain in the inherited threshold.
+
+If `H0` is empty, both native and literal tensors are the empty product `1`;
+no nonemptiness premise is added.  This specialization neither identifies
+the unsubscripted `H` in equation (5.79) with `H0` as a paper fact nor proves
+the support equation `H1 union p(L2) = H0`.  It constructs no equation-(3.16)
+realization, density bound, or bottom-forest source family; bounds no tensor
+by one; validates no printed (5.81); and proves no full signed (5.79),
+complete (5.82), cumulant representation, Proposition 5.18, missing `B0`
+estimate, zero-time bound, or Theorem 1.
+
+The source map is equation (3.16), printed page 34; the retained tensor in
+equation (5.79), printed page 55; and the explicit `H0` tensor carrier in
+equation (5.82), printed page 56.  The source has SHA-256
+`a998830cd1f74013b9301c73bd2ec273db103b4bea71adc48f63b07a8835f175`
+and is 142 lines and 7211 bytes.  Its sole direct import is the canonical-`H0`
+spatial-density/log-range capstone.  It has three public declarations and no
+private declaration; exactly the three public names are registered in source
+order.
