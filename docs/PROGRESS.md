@@ -14396,3 +14396,64 @@ has SHA-256
 372 lines, and 17384 bytes.  It has two direct imports, four public theorems,
 and six private implementation declarations; exactly the four public names
 are registered.
+
+## The canonical H0 series now crosses the ambient integral boundary
+
+`integrable_equation579H0FilteredFixedNRealCoefficientSum_of_full` proves
+integrability of one exact fixed-`n` canonical-`H0` sum over the full ambient
+paper configuration.  Its finite algebra runs over every retained carrier
+`H1` and certified concrete Penrose output whose canonical candidate is the
+fixed target `H0`.  Exact Boolean multipliers are measurable and bounded by
+one, so the finite sums preserve integrability of the full-carrier
+coefficient.
+
+`integrable_equation579H0FilteredAmbientSeriesSum_of_full` proves the same
+boundary for the exact particle-number-assembled ambient coefficient.
+`integrable_equation579H0FilteredAmbientSeriesPrintedSum_of_full` separately
+proves integrability of the printed sign, selected-close, and allowed-far
+aggregate.  The printed proof constructs measurable bounded physical factors
+directly; it does not infer measurability or integrability solely from an AE
+identity.
+
+The two final theorems integrate the particle-number series.  Both use the
+same exact Boolean fixed-`n` H0-filtered sums as their `HasSum` terms.  The
+first limit is the integral of the exact ambient-series sum, obtained from the
+pointwise exact series theorem.  The second limit is the integral of the
+printed aggregate.  Only this final integrand is changed, using the existing
+AE contact-boundary theorem and `integral_congr_ae`; the resulting scalar
+`HasSum` is exact.
+
+This historicalizes the previous absence of ambient integration for the
+canonical-`H0` finite algebra.  It does not create a printed fixed-`n`
+sequence, infer a termwise or pointwise exact-to-printed identity, or export
+an AE convergence theorem.  The raw pointwise-`tsum` integrability and raw
+ambient-integral `HasSum` used by dominated convergence remain private.
+
+Every public theorem retains equation (3.16), an arbitrary target `H0`, and
+the visible full-carrier equality `H.1 = paperParticleLabelSet s`.  The tensor
+carrier `H` is not identified with `H0` or an internally summed `H1`.  No
+generic `htensor` or proper-`H` theorem is added; complementary velocities
+still lack density decay in the intended positive-dimensional setting.
+
+The source map is (5.74)--(5.79), printed page 55.  The paper keeps `z_s`
+fixed and integrates only tail variables, whereas this checkpoint adds a
+separate subsequent integral over full ambient `z`.  It neither identifies
+that integral with a printed display nor interchanges it with the internal
+tail integral.  No ambient integral is evaluated and no partition factor is
+cancelled.
+
+There is no factorization through `z_H0`, outer sum over `H0`, individual
+cumulant identity, all-paper-forest representation, paper `L1`, complete
+`L1 union L2`, support equality, or no-isolated theorem.  All of signed
+(5.79), estimate (5.71), (5.80), printed (5.81), full printed (5.82),
+Proposition 5.18, the `B0` estimate, a zero-time bound, and Theorem 1 remain
+unproved.  Earlier coefficient, ambient, cumulant, forest, spatial-density,
+Maxwellian, and `B0`/cover APIs are unchanged.
+
+The frozen source
+`Boltzmann/Estimates/Proposition518Equation579H0FilteredAmbientIntegralTsum.lean`
+has SHA-256
+`ef7ab34225c6e6d12f11129c0eb353065416beb097f2ab95cc864885cea1ca4c`,
+736 lines, and 34381 bytes.  It has two direct imports, five public theorems,
+and seventeen private implementation declarations; exactly the five public
+names are registered.

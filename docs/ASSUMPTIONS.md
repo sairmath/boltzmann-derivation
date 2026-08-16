@@ -5945,3 +5945,73 @@ and
 `Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability`.
 It has four public theorems and six private implementation declarations; only
 the four public names are registered.
+
+## Canonical-H0 ambient integration adds no hidden representation assumption
+
+The five public theorems in
+`Proposition518Equation579H0FilteredAmbientIntegralTsum` are proved statements
+and add no project axiom.  They retain the explicit equation-(3.16) premise,
+an independent tensor carrier `H`, an arbitrary canonical filter `H0`, and the
+visible full-carrier equality `H.1 = paperParticleLabelSet s`.  They do not
+identify `H` with `H0` or with any internally summed retained carrier `H1`.
+
+The first theorem proves integrability of one exact fixed-`n` canonical-`H0`
+sum.  The second proves integrability of the exact ambient-series sum.  Both
+use finite sums over literal retained carriers and certified concrete Penrose
+outputs, together with exact Boolean multipliers that are measurable and have
+norm at most one.  The third theorem proves integrability of the printed
+ambient-series sum directly from measurable, bounded close and printed-far
+factors.  It is not inferred merely from an almost-everywhere replacement.
+
+The remaining two theorems have exactly the same sequence of summands:
+
+```text
+fun n => integral z,
+  equation579H0FilteredFixedNRealCoefficientSum data H H0 n z.
+```
+
+The exact theorem gives a `HasSum` to the integral of
+`equation579H0FilteredAmbientSeriesSum`.  The printed theorem gives a
+`HasSum` of those same exact summands to the integral of
+`equation579H0FilteredAmbientSeriesPrintedSum`.  Only the limit integrand is
+replaced, using the upstream almost-everywhere contact-boundary equality and
+`integral_congr_ae`.  The resulting scalar `HasSum` is exact; there is no
+printed fixed-`n` summand sequence, pointwise exact-to-printed equality, or
+exported almost-everywhere convergence statement.
+
+Dominated convergence is proved through private helpers.  They bound the
+exact fixed-`n` H0 sum by the nonnegative sum of unmodified coefficients over
+all internal `H1` and certified outputs.  Pointwise summability and the
+full-tensor ambient-integrability theorem make the `tsum` of this majorant
+integrable.  The intermediate integrability of the raw `tsum` and its raw
+ambient-integral `HasSum` remain private.
+
+The full-carrier equality is essential.  No generic `htensor` theorem is
+exported here, and for a proper `H` the positive-dimensional complementary
+velocity coordinates retain no density decay.  The proper-carrier obstruction
+from the predecessor therefore remains visible.
+
+Equations (5.74)--(5.79) on printed page 55 keep `z_s` fixed and integrate only
+the tail variables.  This module adds a separate subsequent integration over
+the full ambient `PaperConfiguration d s`; it neither identifies that
+integral with a paper display nor interchanges it with the internal tail
+integral.  No ambient integral is evaluated and no partition factor is
+cancelled.
+
+There is no factorization through `z_H0`, sum over `H0`, individual cumulant
+identity, or identification of the concrete certified range with every paper
+forest.  No paper `L1`, complete `L1 union L2`, support equality, or
+no-isolated theorem is added.  Consequently this is not all of signed (5.79),
+estimate (5.71), (5.80), printed (5.81), full printed (5.82), Proposition
+5.18, the `B0` estimate, a zero-time bound, or Theorem 1.  Earlier coefficient,
+ambient, cumulant, forest, spatial-density, Maxwellian, and `B0`/cover APIs are
+unchanged.
+
+The source has SHA-256
+`ef7ab34225c6e6d12f11129c0eb353065416beb097f2ab95cc864885cea1ca4c`
+and is 736 lines and 34381 bytes.  Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579FixedNAmbientIntegralTsum`
+and
+`Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries`.
+It has five public theorems and seventeen private implementation
+declarations; only the five public names are registered.

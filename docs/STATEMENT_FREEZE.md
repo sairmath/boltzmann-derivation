@@ -3840,6 +3840,99 @@ and
 It has four public theorems and six private implementation declarations.
 Exactly the four public names enter the blueprint and axiom registries.
 
+## Canonical-H0 full-ambient integral-tsum freeze
+
+The source mapping is the normalization and particle-number expansion in
+(5.74)--(5.75), the retained and Penrose finite algebra in (5.76)--(5.77), the
+canonical-`H0` regrouping in (5.78), and the signed expression in (5.79), all
+on printed page 55.  The paper holds `z_s` fixed and integrates only tail
+variables.  This freeze concerns a separate subsequent integration over the
+full ambient paper-configuration space.
+
+Exactly five public theorems are frozen, in source order:
+
+- `Boltzmann.Estimates.integrable_equation579H0FilteredFixedNRealCoefficientSum_of_full`;
+- `Boltzmann.Estimates.integrable_equation579H0FilteredAmbientSeriesSum_of_full`;
+- `Boltzmann.Estimates.integrable_equation579H0FilteredAmbientSeriesPrintedSum_of_full`;
+- `Boltzmann.Estimates.hasSum_integral_equation579H0FilteredFixedNRealCoefficientSum_eq_ambientSeriesSum_of_full`;
+- `Boltzmann.Estimates.hasSum_integral_equation579H0FilteredFixedNRealCoefficientSum_eq_printed_of_full`.
+
+Every theorem quantifies natural numbers `d` and `s`, Proposition-3.25
+parameters, dependent data, class enumerations, and integral realizations
+implicitly.  Each takes explicit
+`h316 : Proposition325Equation316 data classes integrals`, independent
+`H H0 : PaperLabelSubset s`, and the visible premise
+
+```text
+hHfull : H.1 = paperParticleLabelSet s.
+```
+
+The first theorem additionally takes `n : Nat` and concludes
+
+```text
+Integrable
+  (equation579H0FilteredFixedNRealCoefficientSum data H H0 n).
+```
+
+The second and third conclude `Integrable` for, respectively,
+`equation579H0FilteredAmbientSeriesSum data H H0` and
+`equation579H0FilteredAmbientSeriesPrintedSum data H H0`.  The printed
+integrability proof directly establishes measurability and a unit norm bound
+for its close/far factor; it does not rely only on AE equality.
+
+The fourth theorem concludes
+
+```text
+HasSum
+  (fun n => integral z,
+    equation579H0FilteredFixedNRealCoefficientSum data H H0 n z)
+  (integral z, equation579H0FilteredAmbientSeriesSum data H H0 z).
+```
+
+The fifth has the identical summand sequence and replaces only the target by
+
+```text
+integral z,
+  equation579H0FilteredAmbientSeriesPrintedSum data H H0 z.
+```
+
+This limit replacement uses the upstream almost-everywhere contact-boundary
+identity and `integral_congr_ae`.  The `HasSum` is an exact proposition about
+real integrals.  There is no printed fixed-`n` sequence, termwise or pointwise
+exact-to-printed equality, or exported AE convergence of partial sums.
+
+The raw integrability of the pointwise exact `tsum` and its raw
+ambient-integral `HasSum` are private implementation theorems.  No private
+name enters either registry.
+
+The full tensor carrier `H` remains independent of the arbitrary target
+`H0`; retained carriers `H1` and certified outputs are finite internal sums.
+No generic tensor-integrability premise or proper-`H` theorem is public, and
+the positive-dimensional complementary-velocity obstruction remains.
+
+No theorem factors through `z_H0`, sums over `H0`, identifies an individual
+cumulant, equates the certified range with all paper forests, or constructs
+paper `L1`, complete `L1 union L2`, support equality, or a no-isolated forest.
+The full ambient integral is not identified with a printed tail integral,
+evaluated, or interchanged with the internal tail integral, and no partition
+factor is cancelled.
+
+This freeze is not all of signed (5.79), estimate (5.71), (5.80), printed
+(5.81), full printed (5.82), Proposition 5.18, the `B0` estimate, a zero-time
+bound, or Theorem 1.  Earlier coefficient, ambient, cumulant, forest,
+spatial-density, Maxwellian, and `B0`/cover signatures remain unchanged.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579H0FilteredAmbientIntegralTsum.lean`
+is frozen at 736 lines and 34381 bytes with SHA-256
+`ef7ab34225c6e6d12f11129c0eb353065416beb097f2ab95cc864885cea1ca4c`.
+Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579FixedNAmbientIntegralTsum`
+and
+`Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries`.
+It has five public theorems and seventeen private implementation declarations.
+Exactly the five public names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

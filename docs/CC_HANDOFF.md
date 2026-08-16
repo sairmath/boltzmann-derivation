@@ -15,22 +15,22 @@ its older example.
 ### Current checkpoint and verification status
 
 The current staged integration descends directly from the clean verified
-predecessor `7f6c0e7ab428875e4b19bcd100d6bf452602c2cb`
-(`Prove ambient measurability of equation-579 coefficients`).  The
-authoritative source and its eight integration companions form an exact-nine-
-path verified checkpoint.  No current checkpoint commit exists.
+predecessor `9e8e2a512178c73af8683d76f7d406131385b2ca`
+(`Justify ambient sum-integral interchange`).  The authoritative source and
+its eight integration companions form an exact-nine-path verified checkpoint.
+No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579FixedNAmbientIntegralTsum.lean`,
+`Boltzmann/Estimates/Proposition518Equation579H0FilteredAmbientIntegralTsum.lean`,
 SHA-256
-`1bdf9541802645048644a7d79b9c8304896df8c16a3c6be7846eca541ff065ad`,
-372 lines and 17384 bytes.  It has two direct imports, in order:
+`ef7ab34225c6e6d12f11129c0eb353065416beb097f2ab95cc864885cea1ca4c`,
+736 lines and 34381 bytes.  It has two direct imports, in order:
 
-1. `Boltzmann.Estimates.Proposition518Equation579FixedNAmbientMeasurability`;
-2. `Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability`.
+1. `Boltzmann.Estimates.Proposition518Equation579FixedNAmbientIntegralTsum`;
+2. `Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries`.
 
-It has four public theorems and six private implementation declarations.
-Exactly the four public names enter the
+It has five public theorems and seventeen private implementation declarations.
+Exactly the five public names enter the
 declaration and axiom registries in source order; no private name is
 registered.  The other checkpoint paths are the generated umbrella, those
 two registries, the four chronological documentation ledgers, and this
@@ -39,12 +39,12 @@ handoff.
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,394 build jobs;
-- 738 umbrella modules and 739 trust-audited Lean files;
-- a 738-module/1,396-internal-edge import DAG;
-- 4,828 axiom-audited declarations using only
+- 9,395 build jobs;
+- 739 umbrella modules and 740 trust-audited Lean files;
+- a 739-module/1,398-internal-edge import DAG;
+- 4,833 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 6,981 blueprint declarations;
+- 6,986 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -56,22 +56,24 @@ reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The coefficient particle-number `tsum` is now integrable over the full
-ambient paper-configuration space whenever the initial-density tensor on the
-independent carrier `H` is explicitly integrable there.  Under the same
-premise, dominated convergence gives an exact `HasSum` from the fixed-sector
-ambient integrals to the ambient integral of the coefficient `tsum`.
+Under the visible full-carrier equality
+`H.1 = paperParticleLabelSet s`, the exact fixed-`n` canonical-`H0` sum and
+both the exact and printed ambient-series H0 sums are now integrable over the
+full paper-configuration space.  The target `H0` remains arbitrary and
+independent of `H`; retained carriers and certified outputs are finite
+internal sums.
 
-When `H.1 = paperParticleLabelSet s`, the measure-preserving label reindexing
-and probability normalization discharge the tensor premise.  Both the
-integrability theorem and the integral--`tsum` boundary therefore have a
-full-carrier specialization without a separate `htensor` assumption.
+Ambient integrals of the exact fixed-`n` H0 sums have `HasSum` equal to the
+integral of the exact ambient-series sum.  The same exact summands also have
+`HasSum` equal to the printed ambient-series integral.  In the printed theorem,
+only the limit integrand is replaced through the upstream AE contact equality
+and `integral_congr_ae`.  There is no printed fixed-`n` sequence, pointwise or
+termwise exact-to-printed identity, or AE `HasSum` of partial sums.
 
-This historicalizes the former ambient-integrability and sum--integral gap
-only under the explicit generic tensor premise or the explicit full-carrier
-equality.  For a proper `H`, complementary ambient velocity coordinates have
-no density decay and, in positive dimension, infinite volume; no
-unconditional proper-carrier theorem is claimed.
+This historicalizes the former lack of ambient integration for the finite
+canonical-`H0` algebra only on the explicit full-carrier route.  No generic
+`htensor` or proper-`H` theorem is exported; the complementary-velocity decay
+obstruction remains in positive dimension.
 
 The printed tensor carrier `H` is not chosen or equated with `H0` or `H1`, and
 the ambient coefficient is not proved to factor through `z_H0`.  The concrete
@@ -80,15 +82,14 @@ variables, whereas this checkpoint adds a separate full-ambient-`z` integral.
 It does not identify that integral with a printed one, interchange it with the
 internal tail integral, evaluate it, or cancel the partition factor.
 
-The canonical-`H0` exact and printed signed sums do not receive an ambient
-integration theorem.  The concrete range is not identified with all paper
-forests, and no paper `L1`, complete `L1 union L2`, support equality,
-no-isolated forest, or individual cumulant identity follows.  All of signed
-(5.79), estimate (5.71), (5.80), printed (5.81), full printed (5.82),
-Proposition 5.18, the missing `B0` estimate, the zero-time bound, and Theorem 1
-remain open.  The next honest milestone must connect this analytic boundary
-to the canonical-`H0` signed/cumulant representation without hiding the
-independent-carrier or proper-carrier obstruction.
+There is still no outer sum over `H0` or equality with an individual cumulant.
+The concrete range is not identified with all paper forests, and no paper
+`L1`, complete `L1 union L2`, support equality, or no-isolated forest follows.
+All of signed (5.79), estimate (5.71), (5.80), printed (5.81), full printed
+(5.82), Proposition 5.18, the missing `B0` estimate, the zero-time bound, and
+Theorem 1 remain open.  The next honest milestone must connect the integrated
+fixed-`H0` algebra to the actual cumulant representation without hiding the
+independent-carrier, all-forest, or proper-carrier gaps.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

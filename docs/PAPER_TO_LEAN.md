@@ -4638,3 +4638,68 @@ and
 `Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability`.
 It has four public theorems and six private implementation declarations;
 exactly the four public names enter both registries in source order.
+
+### Canonical-H0 ambient integration of the equation-(5.79) series
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The fixed sector and finite canonical-`H0` algebra in (5.74)--(5.79), printed page 55 | `Boltzmann.Estimates.integrable_equation579H0FilteredFixedNRealCoefficientSum_of_full` | Under explicit `H = [s]`, proves full-ambient integrability of one exact Boolean fixed-`n` H0-filtered sum. |
+| The particle-number assembly and canonical regrouping in (5.74)--(5.79), printed page 55 | `Boltzmann.Estimates.integrable_equation579H0FilteredAmbientSeriesSum_of_full` | Proves full-ambient integrability of the exact ambient-series H0 sum. |
+| The printed sign, selected-close, and allowed-far factors in (5.79), printed page 55 | `Boltzmann.Estimates.integrable_equation579H0FilteredAmbientSeriesPrintedSum_of_full` | Proves integrability of the printed ambient aggregate directly from measurable factors bounded in norm by one. |
+| The particle-number series and exact H0 regrouping in (5.74)--(5.79), printed page 55 | `Boltzmann.Estimates.hasSum_integral_equation579H0FilteredFixedNRealCoefficientSum_eq_ambientSeriesSum_of_full` | The ambient integrals of the exact fixed-`n` H0 sums have `HasSum` equal to the ambient integral of the exact ambient-series sum. |
+| The printed contact-boundary interpretation of (5.79), printed page 55 | `Boltzmann.Estimates.hasSum_integral_equation579H0FilteredFixedNRealCoefficientSum_eq_printed_of_full` | The same exact fixed-`n` integral summands have `HasSum` equal to the printed ambient integral after an AE replacement of only the limit integrand. |
+
+All five theorems quantify `d`, `s`, the Proposition-3.25 parameters and
+their dependent data, class enumerations, and integral realizations
+implicitly.  They then take explicit
+`h316 : Proposition325Equation316 data classes integrals`, independent
+`H H0 : PaperLabelSubset s`, and
+`hHfull : H.1 = paperParticleLabelSet s`.  The fixed-sector theorem takes
+`n` last.  Retained carriers `H1` and certified outputs are bound internally
+by finite sums.
+
+The exact and printed `HasSum` theorems share the literal summand sequence
+
+```text
+fun n => integral z : PaperConfiguration d s,
+  equation579H0FilteredFixedNRealCoefficientSum data H H0 n z.
+```
+
+The exact limit is the integral of
+`equation579H0FilteredAmbientSeriesSum`.  The printed limit is the integral of
+`equation579H0FilteredAmbientSeriesPrintedSum`.  Its proof uses the upstream
+AE equality between the completed exact pointwise `tsum` and the printed
+aggregate, followed by `integral_congr_ae`.  Thus the public conclusion is an
+exact real-valued `HasSum`; the AE step concerns only the identification of
+the limit integrands.  There is no printed fixed-sector series, termwise
+exact-to-printed equality, pointwise contact equality, or AE `HasSum` of
+partial sums.
+
+The direct source map is the normalization and particle-number series in
+(5.74)--(5.75), the retained and Penrose expansions in (5.76)--(5.77), the
+canonical-`H0` regrouping in (5.78), and the signed expression in (5.79), all
+on printed page 55.  These paper displays keep `z_s` fixed and integrate only
+tail variables.  Lean's full-ambient integral is a new analytic boundary; no
+ambient-tail interchange, evaluation, or partition cancellation is claimed.
+
+The module exports only the explicit full-carrier route, not a generic
+`htensor` or proper-`H` theorem.  The carrier `H0` remains arbitrary and
+independent of the full `H`; no equality `H = H0`, factorization through
+`z_H0`, or outer sum over `H0` is introduced.
+
+The finite certified output range is not identified with all paper forests.
+There is no individual cumulant formula, paper `L1`, complete `L1 union L2`,
+support equality, or no-isolated result.  Hence this is not all of signed
+(5.79), estimate (5.71), (5.80), printed (5.81), full printed (5.82),
+Proposition 5.18, the `B0` estimate, a zero-time bound, or Theorem 1.  Existing
+coefficient, ambient, cumulant-boundary, forest, spatial-density, Maxwellian,
+and `B0`/cover declarations retain their signatures.
+
+The source is frozen at 736 lines and 34381 bytes with SHA-256
+`ef7ab34225c6e6d12f11129c0eb353065416beb097f2ab95cc864885cea1ca4c`.
+Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579FixedNAmbientIntegralTsum`
+and
+`Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries`.
+It has five public theorems and seventeen private implementation declarations;
+exactly the five public names enter both registries in source order.
