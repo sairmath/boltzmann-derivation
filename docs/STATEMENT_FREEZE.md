@@ -1786,11 +1786,14 @@ not by the invalid printed zero-cardinality factorial tail.
 The word “ambient” is part of the freeze.  The cross factor retains access to
 all of `z_s`; no declaration asserts that it depends only on a paper
 `H0 = H1 union p(L2)` carrier.  Hence this boundary does not freeze the full
-equation-(5.79) integrand or an `E_H(0,z_H0)` representation.  It constructs
-no `H0`, `L2`, Penrose map, forest, sign, allowed graph, initial cumulant, or
-retained tensor factor.  It does not prove (5.76)--(5.77), repair the
-non-strict contact seam, resolve the `z`/position ambiguity, identify
-`f^A(0)` with `f0`, or connect to an actual cumulant or correlation.  The
+equation-(5.79) integrand or an `E_H(0,z_H0)` representation.  At that freeze
+it constructed no `H0`, `L2`, Penrose map, forest, sign, allowed graph,
+initial cumulant, or retained tensor factor.  The later fixed-output freeze
+below now adds a conditional abstract sign and Penrose multiplier for one
+supplied map output, without constructing those paper objects.  The ambient
+freeze does not prove (5.76)--(5.77), repair the non-strict contact seam,
+resolve the `z`/position ambiguity, identify `f^A(0)` with `f0`, or connect to
+an actual cumulant or correlation.  The
 current `d <= 4` cover restriction, missing capstone initial-data package,
 remaining parameter dependencies, Proposition 5.18, zero-time bound, and
 Theorem 1 remain outside this freeze.
@@ -1900,6 +1903,56 @@ zero-time estimate, allowed-dependency choice, or Theorem 1 conclusion.
 The source has one public declaration and no private declaration and is
 frozen at 82 lines and 3978 bytes with SHA-256
 `7b0af68f86571e78d474db823a768b3203feb03dc41f83d02b728225b295f1ef`.
+
+## Fixed abstract Penrose-output coverage freeze
+
+The following declarations are frozen:
+
+- `Boltzmann.Estimates.equation579FixedPenroseMultiplier`;
+- `Boltzmann.Estimates.grandCanonicalWeightedEquation579FixedPenroseAbsoluteCoverageSeries`;
+- `Boltzmann.Estimates.grandCanonicalWeightedEquation579FixedPenroseAbsoluteCoverageSeries_le_selected_mul_ambient`;
+- `Boltzmann.Estimates.grandCanonicalWeightedEquation579FixedPenroseAbsoluteCoverageSeries_le_ambient`.
+
+Their source map is printed page 55, equations (5.75)--(5.80), especially the
+inclusion-exclusion and Penrose products in (5.76)--(5.77), the sign and factor
+placement in (5.79), and the original coverage product on the left-hand side
+of (5.80), inherited through the ambient series.  This freeze does not state
+or consume the separate equation-(5.80) candidate inequality.  The scalar
+estimates beginning with (5.81) on printed page 56 are outside this freeze.
+The first declaration takes arbitrary edge and output types, a finite edge
+set `E`, an explicit `PenroseMapSpecification E Forest`, one certified output
+in its finite range, and an arbitrary event predicate.  Its conclusion is the
+literal real scalar with sign
+`(-1)^(retainedCard + card specification.selected)`, selected-event product,
+and strict-complement product over the induced allowed carrier.
+
+The absolute-series definition specializes `retainedCard` to `H1.card` and
+places `ENNReal.ofReal` of the multiplier's absolute value in the exact
+ambient external-and-coverage order.  Its tail core is unchanged: inverse
+partition function, all natural sectors including zero, inverse factorial,
+Boltzmann--Grad activity, nonoverlap domain, retained-to-tail coverage, and
+product density.  The selected-factor theorem drops only allowed factors;
+the coarse theorem also drops the selected factors.  No analytic, positivity,
+finiteness, convergence, or smallness premise is introduced.
+
+The explicit specification and certified output are part of every statement
+freeze.  No declaration constructs the paper edge carrier, map, `L2`,
+`AL(L2)`, `H0`, `p(L2)`, or physical event, and the abstract type named
+`Forest` has no acyclicity conclusion.  No ordered/unordered/diagonal carrier
+choice, no-isolated condition, graph reindexing, or output sum is frozen.
+The generic strict complement does not repair the paper's pointwise
+non-strict contact seam, and the `z`/position ambiguity remains visible.
+
+The absolute-value interface freezes no signed cancellation.  The retained
+tensor `(f^A(0))^{tensor H1}` is absent, so these declarations do not freeze a
+bound for the complete fixed summand in (5.79), a pointwise equation-(5.77)
+identity, the full signed equation (5.79), an initial cumulant or forest
+estimate, Proposition 5.18, `ZeroTimeCorrelationBound`, a threshold, or
+Theorem 1.
+
+The source has four public declarations and three private declarations and is
+frozen at 329 lines and 16020 bytes with SHA-256
+`f8f0a4be97b017790ba935c3d0094f103a6d64df759ca0c98809cd3167e56a7d`.
 
 ## Freeze protocol
 

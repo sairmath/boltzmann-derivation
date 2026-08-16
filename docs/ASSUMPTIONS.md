@@ -4492,10 +4492,12 @@ already handled by exact normalization.
 These declarations do not assume or prove that the ambient cross factor
 depends only on `H0 = H1 union p(L2)`.  They leave the full `z_s` dependence
 visible, so the carrier obstruction caused by isolated complement vertices
-remains an explicit downstream issue.  No `H0`, `L2`, Penrose map, forest,
-sign, allowed graph, initial cumulant, retained tensor, or `f^A(0) = f0`
-bridge is assumed.  Neither the closed contact convention nor the printed
-`z`/position ambiguity is repaired.  The current cover still has witnesses
+remains an explicit downstream issue.  At that checkpoint no `H0`, `L2`,
+Penrose map, forest, sign, allowed graph, initial cumulant, retained tensor,
+or `f^A(0) = f0` bridge was assumed.  The later fixed-output checkpoint below
+adds a conditional abstract sign and Penrose multiplier, but does not assume
+or construct those paper objects.  Neither the closed contact convention nor
+the printed `z`/position ambiguity is repaired.  The current cover still has witnesses
 exactly for `d <= 4`; no all-dimensional caller, capstone initial-data
 constructor, remaining allowed-dependency choice, Proposition 5.18,
 `ZeroTimeCorrelationBound`, or Theorem 1 follows.
@@ -4593,3 +4595,48 @@ zero-time rate, allowed-dependency result, or Theorem 1 statement.
 The source has one public declaration and no private declaration, SHA-256
 `7b0af68f86571e78d474db823a768b3203feb03dc41f83d02b728225b295f1ef`,
 and is 82 lines and 3978 bytes.
+
+## The fixed Penrose-output boundary adds only explicit finite-map data
+
+`equation579FixedPenroseMultiplier` is conditional on an arbitrary finite
+edge carrier `E`, an arbitrary output type, a supplied
+`PenroseMapSpecification E Forest`, one certified output `F` in its range,
+and an arbitrary event predicate.  The specification exposes its selected
+and forbidden edge sets and the exact equation-(5.20) fiber law; the allowed
+set is the derived finite difference
+`penroseAllowedSet E selected forbidden`.  No existence, physicality, or
+acyclicity assumption is hidden in the type name `Forest`.
+
+For those inputs the multiplier is exactly the real sign
+`(-1)^(retainedCard + card selected)` times two finite zero-one products:
+the selected events and the strict complements of the allowed events.
+`grandCanonicalWeightedEquation579FixedPenroseAbsoluteCoverageSeries` adds
+no analytic hypothesis.  It multiplies the already frozen external indicator
+and ambient grand-canonical coverage core by `ENNReal.ofReal` of the
+multiplier's absolute value.  The sharp comparison drops only allowed-edge
+factors and retains the selected product; the coarse comparison drops both
+finite products.  Neither comparison assumes convergence, integrability,
+finiteness, dimension, or epsilon positivity.
+
+This is the fixed-output scalar boundary around printed page 55, equations
+(5.75)--(5.80), not an assumption that the paper's graph data have been
+constructed.  The scalar estimates starting with (5.81) on printed page 56
+are not consumed.  The series retains the original coverage product on the
+left-hand side of (5.80); it does not state or consume the separate candidate
+relaxation.  There is no identification of `Edge` with the ambiguous
+ordered/unordered/diagonal pair carrier, of `F` with a physical `L2`, of the
+selected or allowed sets with `L2` or `AL(L2)`, or of `event` with the paper's
+contact event.  The non-strict contact seam and `z`/position ambiguity remain.
+No `H0`, `p(L2)`, no-isolated condition, graph reindexing, or sum over map
+outputs is supplied.
+
+The absolute series deliberately forgets signed cancellation.  It also omits
+the retained tensor `(f^A(0))^{tensor H1}`; hence no complete fixed summand of
+(5.79), pointwise (5.77) identity, signed (5.79) expansion, cumulant or forest
+bound, Proposition 5.18, zero-time estimate, threshold, or Theorem 1 follows.
+The four public declarations enter the registries; three finite-product
+helpers remain private.
+
+The source has SHA-256
+`f8f0a4be97b017790ba935c3d0094f103a6d64df759ca0c98809cd3167e56a7d`
+and is 329 lines and 16020 bytes.
