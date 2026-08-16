@@ -14036,3 +14036,64 @@ has SHA-256
 413 lines, and 20239 bytes.  It has two direct imports, two public
 declarations, and fifteen private implementation declarations; exactly the
 two public names are registered.
+
+## The layer-zero consumer now targets the exact concrete signed H0 sum
+
+`Proposition518Equation579ConcreteSignedCumulantRepresentation` replaces the
+former free signed-expression seam by one exact conditional target.  For
+each `1 <= s <= parameters.A 0` and every literal `H0`, it requires the actual
+layer-zero cumulant to agree almost everywhere with
+`equation579UnorderedPenroseH0FilteredFixedMultiplierSum`.  The same
+`parameters.epsilon` is used in every term.  The remaining real coefficient
+is still explicit and keeps its complete `s`, `H0`, `H1`, certified-output,
+and ambient-configuration dependence.
+
+`proposition518LayerZeroConcreteSignedEquation579Expansion` inserts those
+fixed concrete sums into the finite equation-(3.15) aggregate.  The theorem
+`proposition518LayerZeroConcreteSignedEquation579Expansion_ae_eq_cumulantExpansion`
+lifts the supplied individual identities through that finite sum.  Its proof
+uses only the termwise-to-aggregate direction; no individual cumulant formula
+is inferred from equality of aggregate expressions.
+
+`Proposition518LayerZeroConcreteSignedEquation579ExpansionBound` states the
+existing equation-(1.18) analytic obligation on this concrete aggregate.
+The final theorem identifies that obligation with
+`InitialSeriesZeroTimeCorrelationBound`, conditional on dimension
+compatibility, the initial-law and flow representations, equations (3.15)
+and (3.18), the layer-zero exact/truncated match, and the new concrete
+termwise representation.  It closes a theorem-facing representation target,
+not any of those premises or either analytic bound.
+
+The source mapping is the exact initial series (1.11), printed page 5, and
+the zero-time bound (1.18), printed page 6; the finite cumulant expansion and
+zero-layer error clause (3.15)/(3.18), printed page 34; and the canonical-`H0`
+regrouping and signed sum (5.78)/(5.79), printed page 55.  The concrete unordered representation,
+non-strict contact convention, and almost-everywhere strength remain
+unchanged.  The new module does not itself invoke the upstream printed-
+physical-factor contact theorem; almost-everywhere strength is supplied by
+the individual representation premise and then preserved.
+
+The coefficient is not constructed from a retained tensor, external factors,
+tail integral, sector normalization, or a finite real partition factor.  The
+printed tensor `H` is not selected or equated with `H0` or `H1`, and the full
+ambient coefficient is not proved to factor through the restriction to
+`H0`.  There is no infinite particle-number sum, coefficient measurability,
+integrability, or summability theorem.  The finite concrete selection range
+is not proved to enumerate every paper forest, and no `L1`, `L1 union L2`,
+support equality, or no-isolated result is constructed.
+
+The existing `ENNReal.ofReal` around the complete real aggregate is retained
+and can clip a negative standalone value; its use is justified here only
+under the conditional bridge to the nonnegative initial series.  Full signed
+(5.79), estimate (5.71), printed (5.81), full printed (5.82), the individual
+cumulant representation, Proposition 5.18, the missing `B0` estimate, the
+zero-time bound, and Theorem 1 remain open.  Earlier signed-sum,
+bottom-forest, spatial-density, Maxwellian, and `B0`/cover APIs are unchanged.
+
+The frozen source
+`Boltzmann/Main/Proposition518Equation579ConcreteSignedH0CumulantBoundary.lean`
+has SHA-256
+`0ee5da8476863027bdb70bf14a6677c5630c5e5e87eaca477b4adb26ff1da71e`,
+263 lines, and 13351 bytes.  It has two direct imports, five public
+declarations, and no private declaration; exactly the five public names are
+registered.

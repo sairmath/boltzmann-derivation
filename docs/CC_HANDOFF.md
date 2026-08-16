@@ -15,35 +15,35 @@ its older example.
 ### Current checkpoint and verification status
 
 The current staged integration descends directly from the clean verified
-predecessor `7f462b55c9f2cea3192ca27bfe967f9789c4754b`
-(`Filter signed Penrose sums by H0`).  The authoritative source and its eight
-integration companions form an exact-nine-path verified checkpoint.  No
-commit hash exists yet for this staged state.
+predecessor `9f11e0f3e767d498849c2a2fc05d3bb1febba14e`
+(`Reduce endpoint forests to bottom-link forests`).  The authoritative source
+and its eight integration companions form an exact-nine-path verified
+checkpoint.  No commit hash exists yet for this staged state.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579MoleculeRemainingBottomForestReduction.lean`,
+`Boltzmann/Main/Proposition518Equation579ConcreteSignedH0CumulantBoundary.lean`,
 SHA-256
-`ad97f21d7f194938db56887f68ef0e06bd8e21d1dde3e30abdd3ba69ab70a523`,
-413 lines and 20239 bytes.  It has two direct imports, in order:
+`0ee5da8476863027bdb70bf14a6677c5630c5e5e87eaca477b4adb26ff1da71e`,
+263 lines and 13351 bytes.  It has two direct imports, in order:
 
-1. `Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest`;
-2. `Boltzmann.Molecule.Definition320`.
+1. `Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseH0FilteredSignedSum`;
+2. `Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary`.
 
-It has one public definition, one public theorem, and fifteen private
-implementation declarations.  Exactly the two public names enter the
-declaration and axiom registries in source order.  The other checkpoint paths
-are the generated umbrella, those two registries, the four chronological
-documentation ledgers, and this handoff.
+It has three public definitions, two public theorems, and no private
+declaration.  Exactly the five public names enter the declaration and axiom
+registries in source order.  The other checkpoint paths are the generated
+umbrella, those two registries, the four chronological documentation ledgers,
+and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,388 build jobs;
-- 732 umbrella modules and 733 trust-audited Lean files;
-- a 732-module/1,386-internal-edge import DAG;
-- 4,797 axiom-audited declarations using only
+- 9,389 build jobs;
+- 733 umbrella modules and 734 trust-audited Lean files;
+- a 733-module/1,388-internal-edge import DAG;
+- 4,802 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 6,950 blueprint declarations;
+- 6,955 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -55,32 +55,43 @@ reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-Definition 3.20(1c), printed page 31, requires the complete bottom
-initial-link graph to be a forest.  The new definition restricts that supplied
-forest certificate to the literal links outside the selected Penrose
-subcarrier, transports exact endpoint incidence through a caller-supplied
-injection into `H1`, and produces the existing remainder endpoint-forest
-realization.  The new theorem feeds that realization into the inherited AE
-comparison with the actual complete molecule initial-link factor.
+The new representation predicate gives the missing individual layer-zero
+cumulant seam one exact target.  For every ranged `s` and literal `H0`, the
+actual cumulant is required almost everywhere to equal the concrete
+canonical-`H0` filtered fixed-multiplier sum.  There is no longer a free
+function standing for the complete signed equation-(5.79) expression.  One
+real coefficient remains explicit with all `s`, `H0`, `H1`, certified-output,
+and ambient-configuration dependencies, and every term uses the same
+`parameters.epsilon`.
 
-This historicalizes only the old separate remainder-graph foresthood field.
-The line injection and `BottomInitialLinkGraphIsForest` proof remain explicit;
-the latter is the second component of `Definition320ClauseC` and is not
-derived from bare well-formedness.  Literal link identities, endpoints,
-endpoint sharing, and parallel multiplicity are preserved.  No selected
-bridge, molecule, labeling, boundary convention, or Definition-3.20
-representative is constructed.
+The concrete aggregate definition inserts those exact sums into the finite
+equation-(3.15) expansion.  Its AE theorem consumes the supplied per-`H0`
+identities only in the termwise-to-aggregate direction.  The new analytic
+predicate states the equation-(1.18) obligation on that aggregate, and the
+capstone proves a conditional iff with the literal initial-series boundary
+under the unchanged initial-law, flow, equations-(3.15)/(3.18), truncation-
+match, and concrete termwise-representation premises.
 
-The implementation graph is not identified with the paper's auxiliary `L1`.
-There is no surjectivity onto `H1`, support equality, `p(L1) = H1`,
-no-isolated result, `L1 union L2`, or `H0`.  No tensor choice, sign,
-allowed-far factor, external or ambient term, signed sum, individual cumulant,
-full (5.79), printed (5.81), full (5.82), Proposition 5.18, zero-time bound,
-or Theorem 1 follows.  The existing endpoint-forest, abstract forest-carrier,
-spatial-density, Maxwellian, and `B0`/cover APIs are unchanged.  The next
-representation milestone is construction of the line injection or an honest
-aggregate signed-cumulant consumer, without an `H = H0` shortcut or a
-termwise inference from the layer-zero aggregate.
+The coefficient and individual cumulant identity are not constructed.  The
+printed tensor carrier `H` is not chosen or equated with `H0` or `H1`, and the
+ambient expression is not proved to factor through `z_H0`.  No external or
+tail factors, real partition normalization, infinite particle-number sum,
+measurability, integrability, or summability theorem is supplied.  The
+concrete range is not identified with all paper forests, and no `L1`, complete
+`L1 union L2`, support equality, or no-isolated forest follows.
+
+No declaration in this module invokes the upstream printed-physical-factor
+contact theorem; almost-everywhere strength is already present in the supplied
+individual representation and is preserved through the aggregate.  The
+existing `ENNReal.ofReal` boundary may clip a negative standalone real
+aggregate; only the conditional exact bridge identifies it with the
+nonnegative initial series.  Full signed (5.79), estimate (5.71), printed
+(5.81), full printed (5.82), Proposition 5.18, the missing `B0` estimate, the
+zero-time bound, and Theorem 1 remain open.  The next honest milestone is a
+real coefficient carrying the exact tensor, external/tail factors, and true
+partition/activity/factorial normalization, while keeping the `H` choice and
+factor-through-`H0` problem explicit; after that, the per-`H0` cumulant
+representation itself still must be proved.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

@@ -5612,3 +5612,65 @@ The source has SHA-256
 and is 413 lines and 20239 bytes.  It has two direct imports, two public
 declarations, and fifteen private implementation declarations; only the two
 public declarations are registered.
+
+## The concrete signed-H0 cumulant boundary adds no hidden representation axiom
+
+The three public definitions and two public theorems in
+`Proposition518Equation579ConcreteSignedH0CumulantBoundary` are ordinary Lean
+definitions and proved implications.  They add no project axiom.  The first
+definition names the exact missing representation premise: for every
+`1 <= s <= parameters.A 0` and every literal `H0`, the actual layer-zero
+cumulant restricted from the full paper configuration is almost everywhere
+equal to the already defined canonical-`H0` filtered fixed-multiplier sum.
+
+The right side is no longer an arbitrary supplied signed function.  It is
+definitionally
+`equation579UnorderedPenroseH0FilteredFixedMultiplierSum`, with the one
+`parameters.epsilon` used by every retained subset and certified output.  The
+remaining real coefficient is still caller data and retains all of its
+`s`, `H0`, `H1`, certified-output, and ambient-configuration dependencies.
+In particular, the new representation predicate is an explicit premise, not
+a theorem constructing the coefficient or proving an individual cumulant
+identity.
+
+The second definition is the literal finite equation-(3.15) aggregate with
+each individual cumulant position occupied by that concrete filtered sum.
+The first theorem lifts the supplied per-`H0` identities through the finite
+aggregate in the termwise-to-aggregate direction only.  It does not infer
+individual identities from equality of the complete aggregates.
+
+The third definition states the same equation-(1.18) analytic obligation for
+the concrete finite signed aggregate, using the existing
+`absoluteDifference`, comparison product, measure, epsilon, logarithmic
+particle range, and paper exponent.  The final theorem proves only a
+conditional equivalence between that obligation and
+`InitialSeriesZeroTimeCorrelationBound`.  It retains the explicit dimension
+compatibility, initial-law and flow representations, equations (3.15) and
+(3.18), layer-zero truncation match, and concrete termwise representation
+premises.  None of those premises or either bound is constructed.
+
+Full ambient configuration dependence remains deliberate.  No theorem says
+that the coefficient or filtered sum factors through `z_H0`.  The printed
+tensor carrier `H` is not chosen or identified with `H0` or `H1`; no retained
+tensor, external factors, tail integral, sector normalization, real partition
+normalization, infinite particle-number sum, measurability, integrability, or
+summability is supplied.  The concrete selection range is not asserted to be
+the type of all paper forests.  There is no `L1`, `L1 union L2`, full-support
+or no-isolated forest on `H0`.
+
+The almost-everywhere strength and the existing `ENNReal.ofReal` boundary are
+not strengthened.  This module does not itself invoke the upstream printed-
+physical-factor contact theorem; it consumes an AE individual representation
+and preserves that strength through the finite aggregate.  The `ofReal`
+boundary can clip a negative standalone real aggregate and is safe here only
+under the conditional exact bridge to the nonnegative initial series.  This
+module proves neither full signed (5.79), estimate (5.71), printed (5.81),
+full printed (5.82), Proposition 5.18, the `B0` estimate, the zero-time bound,
+nor Theorem 1.  Earlier signed-sum, bottom-forest, spatial-density,
+Maxwellian, and `B0`/cover APIs are unchanged.
+
+The source has SHA-256
+`0ee5da8476863027bdb70bf14a6677c5630c5e5e87eaca477b4adb26ff1da71e`
+and is 263 lines and 13351 bytes.  It has two direct imports, five public
+declarations, and no private declaration; only the five public declarations
+are registered.

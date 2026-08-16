@@ -4316,3 +4316,50 @@ The source is frozen at 413 lines and 20239 bytes with SHA-256
 It has two direct imports, two public declarations, and fifteen private
 implementation declarations; exactly the two public names enter both
 registries.
+
+### Concrete signed-H0 layer-zero cumulant boundary
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The regrouping `H0 = H1 union p(L2)` and signed retained-subset/forest-output expression in (5.78)--(5.79), printed page 55 | `Boltzmann.Main.Proposition518Equation579ConcreteSignedCumulantRepresentation` | Names the exact missing termwise premise that every actual layer-zero cumulant is AE equal to the canonical-`H0` filtered fixed-multiplier sum with one epsilon and an explicit remaining coefficient. |
+| The finite cumulant expansion (3.15) and zero-layer error clause (3.18), printed page 34, together with (5.78)--(5.79), printed page 55 | `Boltzmann.Main.proposition518LayerZeroConcreteSignedEquation579Expansion` | Defines the literal finite `H0` aggregate obtained by replacing each cumulant position in equation (3.15) by the concrete filtered signed sum. |
+| The same displays | `Boltzmann.Main.proposition518LayerZeroConcreteSignedEquation579Expansion_ae_eq_cumulantExpansion` | Lifts the explicitly supplied per-`H0` representation through the finite aggregate, only in the valid termwise-to-aggregate direction. |
+| The exact initial series (1.11), printed page 5, and zero-time analytic bound (1.18), printed page 6 | `Boltzmann.Main.Proposition518LayerZeroConcreteSignedEquation579ExpansionBound` | States the existing equation-(1.18) `absoluteDifference` bound on the concrete finite signed aggregate, with the same epsilon, comparison product, range, measure, and exponent. |
+| Equations (1.11), (1.18), (3.15), (3.18), (5.78), and (5.79), printed pages 5--6, 34, and 55 | `Boltzmann.Main.initialSeriesZeroTimeCorrelationBound_iff_proposition518LayerZeroConcreteSignedEquation579ExpansionBound` | Under the existing initial-law, flow, layer-zero, and exact concrete termwise representation premises, identifies the initial-series boundary with the concrete signed-aggregate boundary; it proves neither bound. |
+
+The coefficient is quantified as a real function of `s`, the target `H0`,
+the retained subset `H1`, one certified output in the concrete finite range,
+and the full `PaperConfiguration d s`.  The filtered sum itself is fixed;
+there is no longer an arbitrary function standing for the complete signed
+equation-(5.79) expression.  The coefficient, however, remains unconstructed.
+It is not identified with the retained tensor, external factors, tail
+integral, sector coefficient, or real partition normalization.
+
+The representation premise uses the actual
+`data.cumulant H0.1 0 (restrictPaperConfiguration H0 z)` and is required for
+every `H0` in the exact range `1 <= s <= parameters.A 0`.  The aggregate
+theorem consumes those identities; it does not derive them from equation
+(3.15), from the initial series, or from aggregate equality.  Full ambient
+dependence remains because no factor-through-`z_H0` theorem has been proved.
+
+The concrete unordered Penrose convention and its certified finite selection
+range are inherited.  This module does not invoke the upstream printed-
+physical-factor contact theorem; its AE strength comes from the supplied
+individual representation.  The result does not assert that the paper chose that
+implementation or that the range enumerates all forests.  It chooses no
+printed tensor carrier `H`, proves no `H = H0` or `H = H1`, and constructs no
+`L1`, `L1 union L2`, support equality, or no-isolated forest.
+
+The final equivalence also retains `Proposition325LayerZeroTruncationMatch`,
+equations (3.15) and (3.18), the initial-law and flow matches, and the concrete
+termwise representation.  Its `ENNReal.ofReal` occurrence can clip a negative
+standalone real aggregate; only the conditional exact bridge relates it to
+the nonnegative initial series.  No coefficient measurability, integrability,
+summability, infinite particle-number sum, individual cumulant proof,
+estimate (5.71), full signed (5.79), printed (5.81), full printed (5.82),
+Proposition 5.18, `B0` estimate, zero-time bound, or Theorem 1 is proved.
+
+The source is frozen at 263 lines and 13351 bytes with SHA-256
+`0ee5da8476863027bdb70bf14a6677c5630c5e5e87eaca477b4adb26ff1da71e`.
+It has two direct imports, five public declarations, and no private
+declaration; exactly the five public names enter both registries.
