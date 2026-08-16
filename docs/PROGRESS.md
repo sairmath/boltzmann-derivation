@@ -14457,3 +14457,59 @@ has SHA-256
 736 lines, and 34381 bytes.  It has two direct imports, five public theorems,
 and seventeen private implementation declarations; exactly the five public
 names are registered.
+
+## The actual ambient coefficient reaches a conditional full-tensor cumulant boundary
+
+`Proposition518Equation579FullTensorAmbientSeriesCumulantRepresentation`
+specializes the former arbitrary coefficient seam to the actual
+`equation579AmbientSeriesRealCoefficient`, with its tensor carrier fixed
+definitionally to the full paper-label set `[s]`.  It remains a strong input:
+for every `1 <= s <= parameters.A 0` and every `H0`, it assumes that the
+restricted actual initial cumulant is almost everywhere the exact
+canonical-`H0` ambient-series sum.
+
+The new layer-zero expansion is the finite sum over `H0` of the existing
+tensor complement times that exact ambient-series expression.  Under the
+supplied representation, it is almost everywhere the existing layer-zero
+cumulant expansion.  This is a termwise-to-aggregate transport theorem; it
+does not recover individual identities from an aggregate statement.
+
+Under equation (3.16), the exact fixed-`n` ambient integrals for a fixed `H0`
+now have the actual cumulant integral as their `HasSum` limit.  Full-carrier
+integrability comes from the predecessor theorem.  No outer `H0` sum is taken
+through that analytic limit, and the tensor-complement-weighted aggregate is
+not integrated by this theorem.
+
+The final equivalence instantiates the existing concrete Main boundary with
+the actual ambient coefficient and full tensor carrier.  It retains the
+dimension, initial-law, original-flow, equations-(3.15)/(3.18), layer-zero
+truncation, and strong representation premises.  It proves equivalence with
+the specialized expansion bound, not the zero-time bound or expansion bound
+itself.
+
+This advances the conditional composition but does not discharge its central
+representation seam.  The cumulant factors through `z_H0`; the full-ambient
+right side is only assumed AE equal to it.  The full carrier is a Lean
+implementation choice rather than the printed paper's identification of
+`H`, and no equality `H = H0` or `H = H1` follows.
+
+There is no printed fixed-`n` series, pointwise contact identity, outer
+analytic `H0` sum, all-paper-forest equivalence, paper `L1`, complete
+`L1 union L2`, support equality, or no-isolated theorem.  The existing
+`ENNReal.ofReal` clipping caveat remains.  Thus all of unconditional signed
+(5.79), estimate (5.71), (5.80), printed (5.81), full printed (5.82),
+Proposition 5.18, the `B0` estimate, the zero-time bound itself, and Theorem 1
+remain open.
+
+The paper source map is equation (1.11), printed p.5; equation (1.18), p.6;
+equations (3.15), (3.16), and the zero-layer clause of (3.18), p.34; and
+equations (5.74)--(5.79), p.55.  The latter still fix `z_s` while integrating
+tail variables; the full ambient integral is a separate Lean analytic seam.
+
+The frozen source
+`Boltzmann/Main/Proposition518Equation579FullTensorAmbientSeriesCumulantBoundary.lean`
+has SHA-256
+`878754a16f2c5ae763f4dc83b9dbfb14b4ddd10df2a0e1d89f6103539ce6a5e0`,
+238 lines, and 11878 bytes.  It has two direct imports, six public declarations,
+and three private implementation declarations; exactly the six public names
+are registered.
