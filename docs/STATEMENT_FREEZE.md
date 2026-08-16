@@ -5634,6 +5634,95 @@ The source is 425 lines and 20771 bytes, with two imports, ten public
 declarations, and five private declarations.  Exactly the ten public names
 enter both registries in source order; the five private helpers do not.
 
+## Proposition 5.18 selected-forest local-mass integration
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579SelectedForestLocalMass.lean`.
+Its two direct imports, in source order, are the canonical-`H0` restricted-
+majorant locality module and the initial-close-union spatial-density module.
+
+The four public declarations, in source and registry order, are:
+
+- `Boltzmann.Estimates.equation579RankedForestCloseIntegrand`;
+- `Boltzmann.Estimates.lintegral_rankedForestCloseIntegrand_le`;
+- `Boltzmann.Estimates.equation579SelectedRankedForestCertificate`;
+- `Boltzmann.Estimates.lintegral_equation579H0SelectedCloseProduct_le`.
+
+The generic integrand freezes arbitrary finite vertex and edge types, explicit
+parent and child maps, a real `epsilon`, a finite edge set, and a literal
+vertex configuration.  Its value is the product of `f` over every vertex
+times one closed-position-neighbour indicator for every selected edge.  No
+allowed-edge factor or other equation-(5.79) multiplier occurs.
+
+The generic integral theorem freezes these analytic and combinatorial inputs:
+
+```text
+f measurable;
+lintegral f = 1;
+AESpatialDensityBound f rho;
+0 < d;
+rank(parent edge) < rank(child edge) for every edge;
+child is injective;
+epsilon : Real.
+```
+
+It concludes
+
+```text
+lintegral (equation579RankedForestCloseIntegrand ... epsilon univ)
+  <= (rho * (ENNReal.ofReal epsilon ^ d
+        * euclideanBallVolumeConstant d)) ^ Fintype.card Edge.
+```
+
+No positivity premise on `epsilon` is frozen.  A maximal-ranked child is
+removed as a genuine leaf; injectivity ensures distinct edges use distinct
+child coordinates.  The one-coordinate closed-ball estimate contributes the
+displayed local mass, while every remaining normalized density coordinate has
+mass one.
+
+`equation579SelectedRankedForestCertificate` takes a concrete output certified
+to lie in the Penrose selection range and uses a chosen range preimage to
+expose parent, child, and rank data.  It freezes neither uniqueness nor a
+canonical orientation, and it does not identify the certified range with a
+type of all forests.
+
+The specialized theorem freezes measurable normalized `f`, the supplied
+`AESpatialDensityBound`, `0 < d`, literal `H0` and `H1`, certified output `F`,
+the exact proof `h0Candidate F = H0`, and arbitrary real `epsilon`.  It bounds
+
+```text
+lintegral over LabelConfiguration d H0:
+  product of f on all H0 coordinates
+    * ofReal (equation579H0SelectedCloseProduct ... epsilon)
+```
+
+by the same local-mass base raised to the literal cardinality of the selected
+edge set.  The retained equality carries the implementation identity
+`H0 = H1 union p(L2)` used before equations (5.78)--(5.79).  Selected endpoints
+are transported to the literal `H0` carrier; coordinates in `H1` that are not
+endpoints retain normalized density factors and integrate to one.
+
+Definition 1.6(3) and equation (1.32) motivate the later carrier cap.
+Equations (1.16) and (1.29) can motivate the explicitly supplied spatial-
+density premise.  This module constructs neither a cap, a threshold, nor the
+`AESpatialDensityBound` itself.
+
+No allowed-edge or full multiplier, all-forest coverage, canonical
+orientation, molecule, `configurationMap`, retained-branch integral
+certificate, or spatial-density estimate is constructed.  No full equation
+(5.79), printed equation (5.81), complete equation (5.82), epsilon rate,
+Proposition 5.18, or Theorem 1 is frozen.
+
+The source map is Definition 1.6(3) and equation (1.32), printed pages 13--14;
+the Penrose identity (5.20); equation (5.77)'s right selected-close factor and
+`H0 = H1 union p(L2)` before equations (5.78)--(5.79), printed page 55; and
+only the corrected route toward equations (5.81)--(5.82), printed page 56.
+Review evidence dated 2026-08-16 is SHA-256
+`2ea0f8adbf8ce763a3b84a33fc98d3f5fa119c16403f51a50c102f3ead1b32d9`.
+The source is 928 lines and 42200 bytes, with two imports, four public
+declarations, and thirty-four private declarations.  Exactly the four public
+names enter both registries in source order; the private helpers do not.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

@@ -7229,3 +7229,65 @@ toward equations (5.81)--(5.82), printed page 56.  The source has SHA-256
 and is 425 lines and 20771 bytes.  Its two direct imports are the exact-Clause-C
 source and retained-branch integral consumer modules.  It has ten public and
 five private declarations.
+
+## The selected-forest local-mass theorem keeps its analytic inputs explicit
+
+The four public declarations in
+`Proposition518Equation579SelectedForestLocalMass` are ordinary proved Lean
+definitions or theorems and add no project axiom.  Its thirty-four private
+measurability, marginal-integration, ranked-leaf, and selected-edge transport
+helpers remain absent from both registries; exactly the four public names
+enter them in source order.
+
+`equation579RankedForestCloseIntegrand` is a carrier-generic product of the
+one-particle density over all vertices and non-strict closed-position
+indicators over a supplied finite ranked edge family.  Its parent map, child
+map, and finite edge set remain explicit representation data.
+
+`lintegral_rankedForestCloseIntegrand_le` requires the one-particle density
+`f` to be measurable, its full mass to equal one, a supplied
+`AESpatialDensityBound f rho`, and `0 < d`.  It also requires a rank strictly
+increasing from every parent to child and injectivity of the child map.  Leaf
+elimination then contributes
+
+```text
+rho * (ENNReal.ofReal epsilon ^ d * euclideanBallVolumeConstant d)
+```
+
+once per edge.  The theorem deliberately does not require `0 < epsilon`;
+negative or zero values are handled by the closed indicator and `ENNReal.ofReal`.
+The paper's solution and Maxwellian bounds in equations (1.16) and (1.29) can
+motivate an `AESpatialDensityBound`, but this module does not derive it.
+
+`equation579SelectedRankedForestCertificate` extracts a ranked orientation
+from a witness that the concrete selected output lies in the Penrose
+selection range.  The extraction chooses a preimage; it is not a canonical or
+unique orientation, and the certified range is not identified with a type of
+all forests.
+
+`lintegral_equation579H0SelectedCloseProduct_le` specializes the generic
+theorem to the exact right selected-close product in equation (5.77).  Its
+premise `h0Candidate F = H0` retains the carrier identity
+`H0 = H1 union p(L2)` used before equations (5.78)--(5.79).  Selected endpoints
+are transported to the literal `LabelConfiguration d H0.1`; coordinates from
+`H1` that are not selected endpoints contribute only normalized density
+factors and integrate to one.  The exponent is the literal selected-edge
+cardinality.
+
+Only the selected non-strict close product is integrated.  No allowed-edge
+factor or full equation-(5.79) multiplier is included.  The module does not
+construct the spatial-density premise, an all-forest range, a canonical
+orientation, a molecule, source `configurationMap`, retained-branch integral
+certificate, or any sum over targets and outputs.  It proves neither printed
+equation (5.81) nor complete equation (5.82), an epsilon-rate threshold,
+Proposition 5.18, or Theorem 1.
+
+The source map is Definition 1.6(3) and equation (1.32), printed pages 13--14;
+the Penrose identity (5.20); the right selected-close factor in equation
+(5.77) and `H0 = H1 union p(L2)` before equations (5.78)--(5.79), printed page
+55; and only the corrected route toward equations (5.81)--(5.82), printed page
+56.  The source has SHA-256
+`2ea0f8adbf8ce763a3b84a33fc98d3f5fa119c16403f51a50c102f3ead1b32d9`
+and is 928 lines and 42200 bytes.  Its two direct imports are the canonical-
+`H0` restricted-majorant locality and initial-close-union spatial-density
+modules.  It has four public and thirty-four private declarations.
