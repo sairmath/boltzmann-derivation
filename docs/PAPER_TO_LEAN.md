@@ -2746,7 +2746,7 @@ The source is frozen at 108 lines and 4830 bytes with SHA-256
 | Paper source | Lean declaration | Exact status |
 |---|---|---|
 | Definition 1.6(3), equation (1.32), from `A_L` through the two `10*d` recurrences to `A_0` | `Boltzmann.Estimates.proposition518_A_zero_cast_le_absLog_rpow_fixedScales` | For fixed natural `d` and `L` preceding a later compatible parameter block, proves `(A 0 : Real) <= |log epsilon| ^ (((10*d)^2)^L : Real)`.  The exponent is formed in `Nat` and cast only at the outer `Real.rpow`; the terminal input is the lower floor bound `A_terminal_cast_le_log`. |
-| Proposition 5.18's `|Q0| <= A0` cap and a finite retained set | `Boltzmann.Estimates.proposition518_finset_card_cast_le_absLog_rpow_of_le_A_zero_fixedScales` | Consumes an explicit natural premise `H.card <= A 0` and derives the matching real polylogarithmic cardinality bound.  It does not derive the premise from the paper carrier. |
+| Proposition 5.18's `|Q0| <= A0` cap and a finite retained set | `Boltzmann.Estimates.proposition518_finset_card_cast_le_absLog_rpow_of_le_A_zero_fixedScales` | Consumes an explicit natural premise `H.card <= A 0` and derives the matching real polylogarithmic cardinality bound.  At that checkpoint it did not derive the premise from a paper carrier; the later InitialCapRange bridge below now does so under the exact terminal logarithmic range. |
 
 No equality replaces `A_terminal_spec`'s floor semantics.  The module does
 not choose `d` or `L`, construct the Definition-1.6 hierarchy or a compatible
@@ -3348,3 +3348,27 @@ Proposition 5.18, and the zero-time correlation bound remain downstream.
 
 The source is frozen at 69 lines and 2902 bytes with SHA-256
 `11f62b082b883aa1185c5a9fa2f2a803c41ef952308980754e94121a34ce2490`.
+
+### Terminal logarithmic range to the Proposition-5.18 initial cap
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6(3), equation (1.32), printed page 14 | `Boltzmann.Estimates.A_terminal_le_A_zero` | For an existing `Proposition325Parameters`, compatible positive dimension, proves the exact natural inequality `A_L <= A_0` from the two printed cap recurrences. |
+| Definition 1.6(3), equation (1.32), and Proposition 5.18's `|Q0| <= A0` range on printed page 54 | `Boltzmann.Estimates.paperLabelSubset_card_le_A_zero_of_cast_le_log` | For any literal `H subseteq [s]`, converts `(s : Real) <= |log epsilon|` through `A_terminal_spec` and `card(H) <= card([s]) = s` to the exact natural conclusion `H.card <= A 0`. |
+
+The quantifiers retain the existing parameter record first, followed by its
+dimension compatibility and `1 <= d`, the typed paper subset, and the real
+logarithmic range.  The bridge preserves `A_terminal_spec`'s floor semantics;
+it neither asserts the printed real equality as a natural equality nor uses
+the fixed polylogarithmic upper estimate in place of the exact cap chain.
+
+This supersedes only the previous project-level absence of a generic cap
+derivation.  Existing Main endpoints still expose `H1.card <= A 0` in their
+frozen signatures and do not automatically obtain an `s`-range premise.  The
+new declarations do not construct parameters, carriers, or range proofs,
+identify `H` with the paper's particular `Q0`, `H0`, or `H1`, or establish
+Proposition 5.18, its forest/cumulant expansion, an analytic bound, or a
+zero-time rate.
+
+The source is frozen at 79 lines and 3625 bytes with SHA-256
+`60529d2ce17ea85a4bd048d6ca23a257a466a828adcdf62c4bef6cd0926b3864`.

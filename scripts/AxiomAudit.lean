@@ -35,6 +35,7 @@ import Boltzmann.Estimates.Proposition518Equation582FactorialTailENNReal
 import Boltzmann.Estimates.Proposition518Equation582FixedCardinalityActivityTail
 import Boltzmann.Estimates.Proposition518Equation582FixedCardinalityActivityTailThreshold
 import Boltzmann.Estimates.Proposition518InitialCapLog
+import Boltzmann.Estimates.Proposition518InitialCapRange
 import Boltzmann.Main.ClosedTimeContextFamily
 import Boltzmann.Main.FinalLayerBridge
 import Boltzmann.Main.FinalLayerPaperRateThresholdBridge
@@ -4932,6 +4933,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.three_mul_initialLinkUpsilon_mul_retained_card_le_neighborSet_card_of_support
 #print axioms Boltzmann.Estimates.proposition518_A_zero_cast_le_absLog_rpow_fixedScales
 #print axioms Boltzmann.Estimates.proposition518_finset_card_cast_le_absLog_rpow_of_le_A_zero_fixedScales
+#print axioms Boltzmann.Estimates.A_terminal_le_A_zero
+#print axioms Boltzmann.Estimates.paperLabelSubset_card_le_A_zero_of_cast_le_log
 #print axioms Boltzmann.Estimates.Equation580RetainedLabel
 #print axioms Boltzmann.Estimates.Equation580TailLabel
 #print axioms Boltzmann.Estimates.equation580TailLabelEquivFin
