@@ -5229,3 +5229,44 @@ The source has SHA-256
 and is 234 lines and 12310 bytes.  It has one direct import, eight public
 declarations, and one private theorem; only the public declarations are
 registered.
+
+## The all-dimensional close-union API assumes a finite spatial-density boundary
+
+The two public theorems in
+`Proposition518InitialCloseUnionSpatialDensity` are ordinary proved
+implications and add no project axiom.  Their primitive input is the intended
+spatial control behind equations (1.16) and (1.29): the caller supplies
+`AESpatialDensityBound f rho` together with measurability of `f`.  The local
+union theorem accepts the bound at its stated `rho`; the threshold theorem
+explicitly fixes the intended finite case with `rho ≠ ⊤` before choosing
+`epsilon0`.
+
+The first theorem additionally assumes positive dimension, an arbitrary
+carrier type with decidable equality, a finite set in that type, an anchor
+map, and a real epsilon.  It concludes the exact closed-ball mass bound
+`card(H) * rho * volume(B_d(0, epsilon))`.  The second fixes natural `d` and
+`L`, assumes `2 ≤ d`, and later consumes a compatible parameter block,
+measurable `f`, the supplied AE spatial-density boundary, `H.card ≤ A 0`, and
+anchors.  The exact logarithmic layer-zero cap is proved by the imported API;
+the resulting fixed log power is absorbed below a threshold into
+`epsilon^(d - 1/2)`.
+
+No theorem here proves that `rho` is finite, establishes measurability of a
+candidate density, or derives `AESpatialDensityBound` from a `B0` constant,
+`Bol` norm, Maxwellian estimate, `LatticeBallsCover`, or the concrete Main
+initial-data assumptions.  Thus the result is all-dimensional only after the
+finite primitive boundary has been supplied.  It neither constructs an
+all-dimensional cover nor removes the cover premise from existing Main
+consumers.  No gradient premise is used.
+
+The paper caller also still supplies `d`, `L`, `rho`, compatible parameters,
+the carrier and its `A 0` proof, the anchors, and any representation of
+`f^A(0)`.  No forest, signed equation-(5.79) summand, cumulant, initial-series
+bound, or zero-time bridge is assumed or produced.  The conclusion is the
+corrected close-union auxiliary on printed pages 55--56; it is not the
+inequality printed in (5.81), Proposition 5.18, a Main endpoint, or Theorem 1.
+
+The source has SHA-256
+`7578887b0f2b60a882bf2228b3ffc7fa3475d99522384b3896f3715c589edf6d`
+and is 208 lines and 9272 bytes.  It has two direct imports, two public
+theorems, and three private theorems; only the public theorems are registered.

@@ -13602,3 +13602,49 @@ has SHA-256
 234 lines, and 12310 bytes.  It has one direct import, eight public
 declarations, and one private implementation theorem; exactly the public
 names are registered.
+
+## The primitive spatial-density boundary now gives an all-dimensional close-union estimate
+
+The intended spatial control in equations (1.16) and (1.29) can now be used
+without first passing through the existing `B0`/`Bol` and lattice-cover API.
+`lintegral_initialCloseUnion_le_of_aeSpatialDensityBound` starts from a
+caller-supplied `AESpatialDensityBound f rho` and measurability of `f`.  In
+every positive dimension it bounds the mass of the union of closed
+epsilon-neighborhoods of a finite anchor family by
+
+```text
+card(H) * rho * volume(B_d(0, epsilon)).
+```
+
+The exact Lean expression is
+`(H.card : ENNReal) * (rho * ((ENNReal.ofReal epsilon)^d *
+euclideanBallVolumeConstant d))`.  Closed balls preserve the non-strict
+contact convention used by the corrected local-mass route on printed
+pages 55--56.  The spatial-density premise is almost everywhere in the
+position variable, which is sufficient because that variable is integrated.
+
+`exists_pos_initialCloseUnion_lintegral_le_rpow_of_A_zero_of_aeSpatialDensityBound_fixedScales`
+then fixes `d`, `L`, and an explicitly finite `rho : ENNReal` with
+`rho ≠ ⊤` before choosing one positive `epsilon0`.  A later compatible
+parameter block, measurable density with the caller-supplied
+`AESpatialDensityBound f rho`, finite set satisfying
+`H.card ≤ parameters.A 0`, and anchor map yield the corrected
+`epsilon^(d - 1/2)` bound.  The proof uses the exact layer-zero logarithmic
+cap and absorbs its fixed power of `|log epsilon|` into the geometric
+`epsilon^d` mass.  The theorem is valid for every fixed `2 ≤ d`; it makes no
+all-dimensional lattice-cover construction.
+
+This is a new primitive conditional API.  It does not derive the spatial
+density bound from `B0`, a `Bol` hypothesis, or the concrete Main initial-data
+package.  It also does not prove finiteness of `rho` or measurability of `f`,
+remove `LatticeBallsCover` from any existing Main consumer, or connect the
+result to the zero-time capstones.  No gradient premise is consumed.  The
+result is the corrected close-union auxiliary needed in the route from (5.79)
+toward (5.81), not the comparison printed in (5.81) and not Proposition 5.18.
+
+The frozen source
+`Boltzmann/Estimates/Proposition518InitialCloseUnionSpatialDensity.lean` has
+SHA-256
+`7578887b0f2b60a882bf2228b3ffc7fa3475d99522384b3896f3715c589edf6d`,
+208 lines, and 9272 bytes.  It has two direct imports, two public theorems,
+and three private theorems; exactly the two public names are registered.
