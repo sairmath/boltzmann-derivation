@@ -16,32 +16,33 @@ module path and namespace substituted for its old `HardSphere` example.
 ### Current checkpoint and verification status
 
 The current integration descends directly from the clean verified predecessor
-`069b81e85c4f884e7006147adc09a263a4ca4647`
-(`Lift spatial-density candidates to nonempty series`).  The new checkpoint
-cannot truthfully record its own not-yet-known commit hash; after checkout,
-obtain the authoritative current hash with `git log -1 --oneline`.  The former
-starting point `32b9f28` is historical and is no longer a continuation point.
+`1dafd19c51f6b1285b8dad1ab517218dd0ce9cfc`
+(`Extend spatial-density candidate bounds to all subsets`).  The new
+checkpoint cannot truthfully record its own not-yet-known commit hash; after
+checkout, obtain the authoritative current hash with `git log -1 --oneline`.
+The former starting point `32b9f28` is historical and is no longer a
+continuation point.
 
 This exact nine-path verified checkpoint adds the frozen source
-`Boltzmann/Main/Proposition518Equation582CorrectedCandidateSpatialDensityAllSubsets.lean`,
+`Boltzmann/Main/Proposition518Equation579AmbientCoverageSpatialDensityThreshold.lean`,
 SHA-256
-`872d106717e1330d7f34839100525603d251897f932912e791ad0b6d5f564715`,
-100 lines and 4914 bytes, together with its umbrella import, one public name
-in each declaration registry, four documentation-ledger updates, and this
+`58aae9d019026673f1ed17f60cabf140d031fcc84e6fde6c31ca750773ec8ec7`,
+83 lines and 4080 bytes, together with its umbrella import, one public name in
+each declaration registry, four documentation-ledger updates, and this
 handoff update.  The source has exactly two direct imports, in order
-`Proposition518Equation580EmptyCandidate` then
-`Proposition518Equation582CorrectedCandidateSpatialDensityThreshold`; it has
+`Proposition518Equation579AmbientCoverage` then
+`Proposition518Equation582CorrectedCandidateSpatialDensityAllSubsets`; it has
 one public theorem and no private declaration.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,382 build jobs;
-- 726 umbrella modules and 727 trust-audited Lean files;
-- a 726-module/1,373-internal-edge import DAG;
-- 4,787 axiom-audited declarations using only `Classical.choice`,
+- 9,383 build jobs;
+- 727 umbrella modules and 728 trust-audited Lean files;
+- a 727-module/1,375-internal-edge import DAG;
+- 4,788 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 6,940 blueprint declarations;
+- 6,941 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -53,6 +54,8 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 The immediate predecessor milestones leading into this checkpoint are:
 
+- `1dafd19` -- extend the supplied-density candidate-series threshold to
+  every capped retained subset by exact empty normalization;
 - `069b81e` -- combine the supplied-density corrected candidate slices with
   the nonempty factorial-tail threshold and grand-canonical series assembly;
 - `69037c2` -- feed a supplied finite AE spatial-density boundary into every
@@ -171,6 +174,9 @@ of printed pages 54--56:
 21. the exact empty-retained-set normalization joined to item 20 by a genuine
     nonempty/empty case split, giving the same supplied-density threshold for
     every capped `H1` without an additional smallness condition.
+22. a parallel ambient external-and-cross coverage threshold which retains
+    the full-configuration factors and composes their proved candidate
+    inequality with item 21 under the same supplied finite AE boundary.
 
 The eighth item removes the former realization, specification, and forest
 premises under one visible implementation convention.  It does not prove
@@ -223,6 +229,14 @@ its nonempty branch reuses the unchanged threshold from item 20.  It retains
 the outer `n = 0` sector and adds no threshold.  It does not prove the false
 literal `k = 0` factorial-tail step or the complete printed (5.82), and the
 older B0/cover endpoint and later consumers remain unchanged.
+
+The twenty-second now carries that all-subsets power bound back across the
+proved ambient-to-candidate inequality.  Its left side retains the external
+and cross factors on the full `z`, including the inherited empty case and
+outer `n = 0` sector.  It neither restricts them to `H0` nor identifies the
+ambient coverage object with the full signed (5.79) expression.  The older
+B0/cover ambient theorem, its log-range wrapper, and downstream molecule
+consumer remain unchanged.
 
 ### Exact remaining blockers
 
@@ -284,16 +298,22 @@ older B0/cover endpoint and later consumers remain unchanged.
    corrected candidate now has a parallel slice theorem using that primitive
    input, a parallel nonempty grand-canonical threshold, and an all-subsets
    variant obtained by exact empty normalization without a new threshold.
-   The older B0/cover all-subsets endpoint is unchanged, and later consumers
-   still use that older route.  The new empty branch bypasses rather than
-   repairs the false literal `k = 0` factorial-tail inequality in (5.82), and
-   no endpoint here proves the complete printed equation.
+   The ambient external-and-cross coverage object now also has a parallel
+   supplied-density threshold, retaining its full-configuration factors.
+   The older B0/cover candidate and ambient endpoints are unchanged; the
+   log-range ambient wrapper and later consumers still use that older route.
+   The new empty branch bypasses rather than repairs the false literal
+   `k = 0` factorial-tail inequality in (5.82), and no endpoint here proves
+   the complete printed equation or signed (5.79) identity.
 7. `LatticeBallsCover d` is currently constructible exactly for `d <= 4`, a
    genuine all-dimensional obstruction for the existing B0/Main consumers.
    The primitive spatial-density API avoids that premise only by requiring
    the caller to supply the AE density bound directly; it constructs neither
-   a cover nor a cover-free B0-to-density bridge.  The `B0` cumulant estimate
-   and the complete initial-data-to-zero-time analytic bound remain absent.
+   a cover nor a cover-free B0-to-density bridge.  The supplied-density
+   ambient endpoint avoids the cover only because its finite AE boundary is
+   a caller premise; it does not migrate the log-range or molecule consumer.
+   The `B0` cumulant estimate and the complete initial-data-to-zero-time
+   analytic bound remain absent.
 8. `Proposition325LayerZeroTruncationMatch` remains an explicit unproved
    almost-everywhere premise, not a pointwise theorem.  The new iff shows that
    `InitialSeriesZeroTimeCorrelationBound` and the complete layer-zero
@@ -331,19 +351,22 @@ explicit layer-zero truncation match.  Do not describe the new primitive
 consumer as any such derivation.
 
 The all-dimensional candidate route now covers every retained subset by a
-genuine case split using the exact empty-candidate normalization.  Any later
-consumer migrated to this route must accept the explicit finite
-`AESpatialDensityBound`; it must not infer that boundary from `B0`, a `Bol`
-norm, a cover, or Main initial data.  Existing B0/cover consumers have not
-been migrated and their signatures remain authoritative.
+genuine case split using the exact empty-candidate normalization, and the
+ambient external-and-cross coverage endpoint now composes with it while
+retaining the full configuration.  Any later consumer migrated to this route
+must accept the explicit finite `AESpatialDensityBound`; it must not infer
+that boundary from `B0`, a `Bol` norm, a cover, or Main initial data.
+Existing B0/cover log-range and molecule consumers have not been migrated and
+their signatures remain authoritative.
 
 The aggregate-to-series, one-output physical-factor, selected scalar-weight,
 two-carrier magnitude-consumer, conditional molecule-subcarrier, and
 ambient-scalar-to-molecule consumer seams are now frozen, as is the corrected
 close-union implication from a caller-supplied finite spatial-density bound
 and its corrected finite-candidate-slice, nonempty-series, and exact
-all-subsets consumers.  The full termwise signed equation-(5.79)
-representation and its analytic estimate are not.
+all-subsets consumers, together with the full-configuration ambient coverage
+consumer.  The full termwise signed equation-(5.79) representation and its
+analytic estimate are not.
 
 ## 1. Exact starting point
 

@@ -4088,3 +4088,42 @@ The source is frozen at 100 lines and 4914 bytes with SHA-256
 `872d106717e1330d7f34839100525603d251897f932912e791ad0b6d5f564715`.
 It has two direct imports, one public theorem, and no private declaration;
 exactly the public name enters both registries.
+
+### Supplied-density threshold for ambient external and cross coverage
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (1.16)/(1.29), the ambient external and retained-to-tail factors around equation (5.79) on printed page 55, and their proved comparison with the equation-(5.80) candidate | `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_rpow_of_aeSpatialDensityBound_fixedScales` | Fixes `d`, `L`, and finite `rho` before one threshold, composes the full-configuration ambient coverage inequality with the all-subsets supplied-density candidate endpoint, and obtains the same power bound for every `A 0`-capped retained subset. |
+
+The left side is the complete library object
+`grandCanonicalWeightedEquation579PaperExternalCoverageSeries`: its two
+external zero-one factors and retained-to-tail cross coverage factor remain
+evaluated on the full ambient configuration.  The proof first uses
+`grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_equation580PaperCandidateSeries`
+and then the all-subsets supplied-density candidate threshold.  It does not
+delete the external factors or replace full `z` by an unproved restriction to
+`H0`.
+
+Fixed natural `d`, natural `L`, `rho : ENNReal`, `2 ≤ d`, and `rho ≠ ⊤`
+precede `epsilon0`.  The later inputs are compatible parameters with the same
+layer and epsilon comparisons, a literal `H1 : PaperLabelSubset s` with only
+its `A 0` cap, full paper configuration, probability density, and explicit
+`AESpatialDensityBound (fun w ↦ f0 w) rho`.  The exact empty retained-set
+normalization and its outer `n = 0` sector are inherited through the candidate
+endpoint.
+
+This is a parallel all-dimensional API conditional on the supplied finite AE
+boundary.  It derives no such boundary from (1.16)/(1.29), `Bol`, `B0`, a
+cover, or Main initial data.  The old B0/cover ambient fixed-scale theorem,
+its logarithmic-range wrapper, and downstream signatures remain unchanged.
+
+The declaration does not identify its ambient coverage object with the full
+signed (5.79) expression, validate printed (5.81) or full printed (5.82),
+repair the contact convention, construct `H0`, a Penrose forest, tensor, or
+cumulant, prove Proposition 5.18, establish the zero-time estimate, or
+conclude Theorem 1.
+
+The source is frozen at 83 lines and 4080 bytes with SHA-256
+`58aae9d019026673f1ed17f60cabf140d031fcc84e6fde6c31ca750773ec8ec7`.
+It has two direct imports, one public theorem, and no private declaration;
+exactly the public name enters both registries.

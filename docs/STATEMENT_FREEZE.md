@@ -2962,6 +2962,56 @@ is frozen at 100 lines and 4914 bytes with SHA-256
 It has two direct imports, one public theorem, and no private declaration.
 Exactly the public name enters the blueprint and axiom registries.
 
+## Ambient coverage spatial-density threshold freeze
+
+The source mapping is equations (1.16)/(1.29), the ambient external and cross
+coverage factors around equation (5.79) on printed page 55, and their proved
+comparison with the integrated equation-(5.80) candidate.  Exactly one public
+declaration is frozen:
+
+- `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_rpow_of_aeSpatialDensityBound_fixedScales`.
+
+The declaration fixes natural `d`, natural `L`, and `rho : ENNReal`, followed
+by `2 ≤ d` and `rho ≠ ⊤`, before one existential `0 < epsilon0`.  After the
+threshold it quantifies compatible `parameters : Proposition325Parameters`,
+`parameters.L = L`, `parameters.epsilon ≤ epsilon0`, natural `s`, a literal
+`H1 : PaperLabelSubset s` with `H1.1.card ≤ parameters.A 0`, a full
+`PaperConfiguration d s`, and `f0 : OneParticleProbabilityDensity d`,
+followed by `AESpatialDensityBound (fun w ↦ f0 w) rho`.
+
+The frozen proof composes
+`grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_equation580PaperCandidateSeries`
+with the all-subsets supplied-density candidate threshold.  The conclusion
+retains the exact ambient external-and-coverage series on the full
+configuration and bounds it by
+`ENNReal.ofReal (parameters.epsilon ^
+  (initialLinkUpsilon d * (H1.1.card : Real)))`.
+No external factor is deleted and no restriction to `H0` is frozen.
+
+Every capped retained subset is included.  The empty case and the outer
+grand-canonical `n = 0` sector are inherited from the exact all-subsets
+candidate normalization, with no extra threshold or false `k = 0`
+factorial-tail step.
+
+The threshold may depend on fixed `d`, `L`, and finite `rho`, but not on the
+later parameters, retained subset, cap proof, configuration, probability
+density, or AE-bound proof.  It has no `beta`, `B0`, gradient, initial-data,
+or `LatticeBallsCover` binder.  The older B0/cover ambient threshold, its
+logarithmic-range wrapper, and every downstream signature remain unchanged.
+
+This freeze derives no spatial boundary from (1.16)/(1.29), `Bol`, `B0`, a
+cover, or Main initial data.  It freezes no identification with full signed
+(5.79), validation of printed (5.81) or full printed (5.82), contact repair,
+`H0` selection, forest, tensor, cumulant, Proposition 5.18, zero-time
+estimate, Main endpoint, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579AmbientCoverageSpatialDensityThreshold.lean`
+is frozen at 83 lines and 4080 bytes with SHA-256
+`58aae9d019026673f1ed17f60cabf140d031fcc84e6fde6c31ca750773ec8ec7`.
+It has two direct imports, one public theorem, and no private declaration.
+Exactly the public name enters the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
