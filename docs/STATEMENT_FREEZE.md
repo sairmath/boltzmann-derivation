@@ -5723,6 +5723,53 @@ The source is 928 lines and 42200 bytes, with two imports, four public
 declarations, and thirty-four private declarations.  Exactly the four public
 names enter both registries in source order; the private helpers do not.
 
+## Proposition 5.18 selected-forest pre-absorption branch sums
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestPreAbsorption.lean`.
+Its sole direct import is the selected-forest local-mass module.
+
+The six public declarations, in source and registry order, are:
+
+- `Boltzmann.Estimates.equation579H0LocalAmbientSeriesRealCoefficient_eq_fAZeroTensor_mul_coverageToReal`;
+- `Boltzmann.Estimates.lintegral_ofReal_equation579H0LocalAmbientSeriesRealCoefficient_mul_selectedClose_le`;
+- `Boltzmann.Estimates.equation579H0SelectedPreAbsorptionIntegralSum`;
+- `Boltzmann.Estimates.equation579H0SelectedPreAbsorptionMixedPowerSum`;
+- `Boltzmann.Estimates.equation579H0SelectedPreAbsorptionIntegralSum_le_mixedPowerSum`;
+- `Boltzmann.Estimates.lintegral_equation579H0FAZeroTensor_mul_coverage_mul_selectedClose_le`.
+
+The equation-(3.16) bridge freezes an explicit `Proposition325Equation316`
+premise and the implementation specialization `H = H0`.  It identifies the
+corrected local coefficient with the finite real `f^A(0)` tensor on `H0`
+times the native coverage coefficient's `toReal`; it does not identify the
+paper's unsubscripted `H` with `H0`.
+
+The fixed-branch inequality freezes positive dimension, literal `H0` and
+`H1`, a certified output `F`, exact `h0Candidate F = H0`, a supplied
+`AESpatialDensityBound`, and the pointwise equation-(5.80) coverage power.
+The same `parameters.epsilon` is used in every factor.  The conclusion keeps
+the coverage power indexed by `|H1|` and the closed-ball mass raised to the
+literal selected-edge cardinality.
+
+The integral-sum definition is the two finite dependent sums of individual
+branch `lintegral` values; it is not frozen as the integral of a finite sum.
+The mixed-power sum has the same dependent filters, and the aggregate theorem
+lifts only termwise through those sums.
+
+No complete-integrand measurability or integrability, sum-integral
+interchange, uniform exponent, output count, scalar absorption, rate, outer
+`H0` sum, allowed-edge multiplier, all-forest identification, molecule,
+branch certificate, full equation (5.79), printed equation (5.81), complete
+equation (5.82), Proposition 5.18, zero-time result, or Theorem 1 is frozen.
+
+The source map is equation (3.16), printed page 34; equations (5.79)--(5.80),
+printed page 55; and only the route toward equations (5.81)--(5.82), printed
+page 56.  Review evidence dated 2026-08-16 is SHA-256
+`a0954599e4471fef78bcd5f55bc606605b6a107d01baadef0a84a81ba9354232`.
+The source is 570 lines and 26022 bytes, with one import, six public
+declarations, and three private declarations.  Exactly the six public names
+enter both registries in source order; the private helpers do not.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

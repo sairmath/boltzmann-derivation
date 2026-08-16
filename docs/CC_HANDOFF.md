@@ -16,33 +16,34 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`6fce94f82d84752eacaaeaacd005169945dcb093`
-(`Reduce retained branches to geometric integrals`).  The authoritative source
+`052a95e10da38d0c25b7c7eab2353c73fc4a88ae`
+(`Integrate selected forest local mass bounds`).  The authoritative source
 and its eight integration companions form an exact staged verified checkpoint.
 No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579SelectedForestLocalMass.lean`,
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestPreAbsorption.lean`,
 SHA-256
-`2ea0f8adbf8ce763a3b84a33fc98d3f5fa119c16403f51a50c102f3ead1b32d9`,
-928 lines and 42200 bytes.  Its two direct imports are the canonical-`H0`
-restricted-majorant locality and initial-close-union spatial-density modules.
+`a0954599e4471fef78bcd5f55bc606605b6a107d01baadef0a84a81ba9354232`,
+570 lines and 26022 bytes.  Its sole direct import is the selected-forest
+local-mass module; the equation-(3.16) bridge is available through that
+module's existing dependency closure.
 
-It has four public declarations and thirty-four private declarations.  Exactly
-the four public names enter the declaration and axiom registries in source
-order; the private helpers remain absent.  The other checkpoint paths are the
+It has six public declarations and three private declarations.  Exactly the
+six public names enter the declaration and axiom registries in source order;
+the private helpers remain absent.  The other checkpoint paths are the
 generated umbrella, those two registries, the four chronological documentation
 ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,419 build jobs;
-- 763 umbrella modules and 764 trust-audited Lean files;
-- a 763-module/1,441-internal-edge import DAG;
-- 4,941 axiom-audited declarations using only
+- 9,420 build jobs;
+- 764 umbrella modules and 765 trust-audited Lean files;
+- a 764-module/1,442-internal-edge import DAG;
+- 4,947 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,094 blueprint declarations;
+- 7,100 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,26 +55,24 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The generic theorem integrates a measurable mass-one density times the
-non-strict close indicators of an explicitly ranked forest.  It requires a
-supplied `AESpatialDensityBound`, positive dimension, increasing ranks, and an
-injective child map.  It requires no positivity hypothesis on `epsilon` and
-contributes one closed-ball local-mass factor per selected edge.
+Under equation (3.16), the corrected local coefficient at the explicit Lean
+choice `H = H0` is the finite real `f^A(0)` tensor times the native coverage
+coefficient's `toReal`.  This does not identify the paper's unsubscripted `H`
+with `H0`.
 
-A certified Penrose range witness exposes one ranked orientation, but the
-chosen preimage is neither unique nor canonical and is not an all-forest
-identification.  The specialized theorem uses `h0Candidate F = H0` to move the
-right selected-close product to the literal `H0` carrier; non-endpoint `H1`
-coordinates integrate to one by mass normalization.
+For every exact retained `H1,F` branch, a supplied equation-(5.80) coverage
+power and `AESpatialDensityBound` feed the selected-forest local-mass theorem.
+The same `parameters.epsilon` occurs in every factor.  The resulting mixed
+coverage and selected-edge powers lift only termwise through the two finite
+dependent sums.
 
-The source map is Definition 1.6(3) and equation (1.32), printed pages 13--14;
-the Penrose identity (5.20); equation (5.77)'s right selected-close factor and
-`H0 = H1 union p(L2)` before equations (5.78)--(5.79), printed page 55; and
-only the corrected route toward equations (5.81)--(5.82), printed page 56.
-No spatial bound, allowed-edge or full multiplier, all-forest coverage,
-canonical orientation, molecule, `configurationMap`, branch certificate,
-full equation (5.79), printed equation (5.81), complete equation (5.82), rate,
-Proposition 5.18, or Theorem 1 is constructed or proved.
+The source map is equation (3.16), printed page 34; equations (5.79)--(5.80),
+printed page 55; and only the pre-absorption route toward equations
+(5.81)--(5.82), printed page 56.  The aggregate is a sum of individual
+`lintegral` values, not an integral of a finite sum.  No complete-integrand
+measurability, integrability, sum-integral interchange, uniform exponent,
+output count, scalar absorption, rate, full equation (5.82), Proposition 5.18,
+or Theorem 1 is constructed or proved.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
