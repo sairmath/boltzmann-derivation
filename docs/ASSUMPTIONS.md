@@ -6905,3 +6905,49 @@ The source has SHA-256
 and is 409 lines and 18997 bytes.  Its sole direct import is the committed
 Maxwellian excluded-overlap log-rate module.  It has four public declarations
 and six private declarations.
+
+## The canonical-`H0` representation bridge adds no existence axiom
+
+The three public theorems in
+`Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge`
+are ordinary proved Lean theorems and add no project axiom.  The module has no
+private declaration; exactly its three public names enter both registries in
+source order.
+
+Equation (5.79) prints an unsubscripted tensor carrier `H`, whereas equation
+(5.82) prints `H0`.  The implementation bridge explicitly specializes
+`H = H0` in `equation579AmbientSeriesRealCoefficient data H0 H1 z`.  This is
+a formalization choice and does not assert that the paper identifies the two
+carriers in equation (5.79).
+
+The first theorem is an exact one-target equivalence.  It unfolds
+`Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt data H0`
+to `H0.1.Nonempty` together with the almost-everywhere equality between the
+actual restricted cumulant and the canonical concrete-signed Penrose sum.
+The sum retains every `H1`, certified output, ambient configuration, and the
+same `parameters.epsilon`; the output argument is ignored only because this
+ambient-series coefficient is independent of it.
+
+The global `Proposition518Equation579ConcreteSignedCumulantRepresentation`
+premise is strictly stronger: by definition it covers every admissible
+particle sector and every target, including the empty target.  The second
+theorem projects that supplied premise to one requested nonempty `H0`; it
+derives `1 <= s` from target nonemptiness and retains the explicit upper cap
+`s <= parameters.A 0`.  The third theorem packages the same projection for
+every nonempty target in one fixed upper-capped sector.  Neither conclusion
+requests an empty-target representation, but the global source premise still
+contains that obligation.
+
+The module constructs no inhabitant of either representation predicate and
+infers no termwise identity from an aggregate equality or integral.  It proves
+no factorization through the restricted configuration and no completeness of
+the certified output range as all paper forests.  It constructs no `L1` or
+`L1 union L2`, validates no equation (5.81), and proves no complete equation
+(5.82), Proposition 5.18, zero-time rate, full paper rate, or Theorem 1.
+
+The source map is equation (5.79), printed page 55, and equation (5.82),
+printed page 56.  The source has SHA-256
+`552863741621eed7d6365670d439253f21637fe189f86b7582193b31a6793c6b`
+and is 131 lines and 6089 bytes.  Its two direct imports are the existing
+concrete-signed `H0` cumulant boundary and canonical-`H0` cumulant magnitude
+consumer.  It has three public declarations and no private declaration.

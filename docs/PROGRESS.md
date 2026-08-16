@@ -15332,3 +15332,46 @@ counts are 9,412 build jobs, 756 umbrella modules, 757 trust-audited Lean
 files, a 756-module/1,426-internal-edge DAG, 4,914 axiom declarations, and
 7,067 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: expose the canonical-`H0` representation bridge
+
+The new Main source
+`Boltzmann/Main/Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge.lean`
+makes explicit the implementation specialization between the unsubscripted
+tensor carrier `H` in equation (5.79), printed page 55, and `H0` in equation
+(5.82), printed page 56.  Lean uses `H = H0` in the canonical ambient-series
+coefficient without claiming that the paper makes this identification in
+equation (5.79).
+
+The first public theorem is the exact one-target equivalence.  It unfolds
+`RepresentationAt data H0` to nonemptiness together with the almost-everywhere
+identity between the actual restricted cumulant and the concrete canonical-
+`H0` Penrose sum.  Every retained carrier, certified output, ambient
+configuration, and the same parameter epsilon remain visible.
+
+The existing concrete-signed representation predicate is structurally
+stronger: it quantifies over all admissible sectors and all targets, including
+the empty target.  One theorem projects that supplied predicate to a requested
+nonempty target, deriving `1 <= s` from nonemptiness while retaining
+`s <= parameters.A 0`.  A second packages the projections for every nonempty
+target in one fixed upper-capped sector.  The global premise's empty-target
+and other-sector obligations remain.
+
+The source proves no inhabitance of either representation predicate, no
+factorization through the restricted configuration, and no completeness of
+the certified output range as all paper forests.  It constructs no `L1` or
+`L1 union L2`, validates no equation (5.81), and proves no complete equation
+(5.82), Proposition 5.18, zero-time rate, full paper rate, or Theorem 1.
+
+The source SHA-256 is
+`552863741621eed7d6365670d439253f21637fe189f86b7582193b31a6793c6b`;
+the file has 131 lines and 6089 bytes, two direct imports, three public
+declarations, and no private declaration.  Exactly the three public names
+enter both registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `aa4237ada1013dc57a578d003dcbce7a5af2ba7f`.  Its projected
+counts are 9,413 build jobs, 757 umbrella modules, 758 trust-audited Lean
+files, a 757-module/1,428-internal-edge DAG, 4,917 axiom declarations, and
+7,070 blueprint declarations.  These remain projections until the root-owned
+staged full verification.
