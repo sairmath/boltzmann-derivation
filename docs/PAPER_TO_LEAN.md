@@ -4574,3 +4574,67 @@ Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient`.  It has
 three public theorems and nine private implementation declarations; exactly
 the three public names enter both registries in source order.
+
+### Ambient integration of the fixed-n coefficient series
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The fixed-`z_s` coefficient and particle-number series in (5.74)--(5.79), printed page 55 | `Boltzmann.Estimates.integrable_tsum_equation579FixedNRealCoefficient_of_tensor` | For independent `H` and `H1`, proves full-ambient integrability of the pointwise real coefficient `tsum` from an explicit full-ambient integrability premise on the initial-density tensor over `H`. |
+| The same series, viewed under a subsequent full-ambient integral | `Boltzmann.Estimates.hasSum_integral_equation579FixedNRealCoefficient_of_tensor` | Under the same tensor premise, gives the exact `HasSum` interchanging the particle-number series with the full-ambient integral by dominated convergence. |
+| The full initial carrier in (5.74)--(5.75), within the page-55 calculation | `Boltzmann.Estimates.integrable_tsum_equation579FixedNRealCoefficient_of_full` | Replaces the tensor-integrability premise by the explicit equality `H.1 = paperParticleLabelSet s` and derives integrability from probability normalization. |
+| The full-carrier specialization of the same analytic boundary | `Boltzmann.Estimates.hasSum_integral_equation579FixedNRealCoefficient_of_full` | Gives the corresponding ambient integral--`tsum` `HasSum` under the same explicit full-carrier equality. |
+
+All four theorems quantify `d`, `s`, the Proposition-3.25 parameters and
+their dependent data, class enumerations, and integral realizations
+implicitly.  They then take explicit
+`h316 : Proposition325Equation316 data classes integrals` and independent
+carriers `H` and `H1`.  The generic pair takes `htensor` last.  The
+full-carrier pair instead takes
+`hHfull : H.1 = paperParticleLabelSet s` last.
+
+The generic integrability conclusion is
+
+```text
+Integrable (fun z : PaperConfiguration d s =>
+  tsum (fun n => equation579FixedNRealCoefficient data H n H1 z)).
+```
+
+The interchange theorem identifies the ambient integral of that function as
+the `HasSum` limit of the fixed-sector ambient integrals.  It does not compute
+either side.  The full-carrier theorems have the same conclusions after
+probability normalization supplies the tensor premise.
+
+This is a new full-ambient-`z` analytic seam.  In the paper's displayed
+(5.74)--(5.79), `z_s` is fixed and only the tail variables are integrated.
+The Lean result therefore does not claim that its ambient integral is printed
+there, nor does it interchange the existing tail integral with the ambient
+one.
+
+The explicit generic premise cannot silently be derived for a proper `H`:
+omitted ambient labels leave complementary velocity coordinates with no
+density decay and, in positive dimension, infinite volume.  The full
+specialization avoids that obstruction only by requiring all labels in `H`;
+it does not infer that the
+unsubscripted paper carrier in (5.79) is `[s]`, `H0`, or `H1`.
+
+No theorem factors through `z_H0`, integrates the canonical-`H0` exact or
+printed signed sum, applies the contact-boundary equality under an integral,
+or proves an individual cumulant formula.  There is no all-paper-forest
+representation, paper `L1`, complete `L1 union L2`, support equality, or
+no-isolated result.  No partition cancellation or explicit evaluation of the
+ambient integral is performed.
+
+Hence this is not all of signed (5.79), estimate (5.71), (5.80), printed
+(5.81), full printed (5.82), Proposition 5.18, the `B0` estimate, a zero-time
+bound, or Theorem 1.  Existing coefficient, measurability, summability,
+canonical-`H0`, cumulant-boundary, forest, spatial-density, Maxwellian, and
+`B0`/cover declarations retain their signatures.
+
+The source is frozen at 372 lines and 17384 bytes with SHA-256
+`1bdf9541802645048644a7d79b9c8304896df8c16a3c6be7846eca541ff065ad`.
+Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579FixedNAmbientMeasurability`
+and
+`Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability`.
+It has four public theorems and six private implementation declarations;
+exactly the four public names enter both registries in source order.

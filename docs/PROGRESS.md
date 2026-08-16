@@ -14338,3 +14338,61 @@ has SHA-256
 279 lines, and 12034 bytes.  It has one direct import, three public theorems,
 and nine private implementation declarations; exactly the three public names
 are registered.
+
+## The fixed-n coefficient series now crosses one ambient integral boundary
+
+The generic theorem
+`integrable_tsum_equation579FixedNRealCoefficient_of_tensor` combines the
+existing full-ambient measurability and pointwise exponential majorant with an
+explicit integrability premise for the initial-density tensor on `H`.  It
+proves that the complete real particle-number coefficient `tsum` is integrable
+over `PaperConfiguration d s` while keeping `H` and `H1` independent.
+
+`hasSum_integral_equation579FixedNRealCoefficient_of_tensor` uses the same
+premise to dominate every fixed-`n` coefficient by the tensor times the
+inverse partition factor and factorial-activity sequence.  The summed
+majorant is the tensor times the corresponding real exponential.  Dominated
+convergence then gives the exact `HasSum` from the fixed-sector ambient
+integrals to the ambient integral of the pointwise `tsum`.
+
+The two full-carrier theorems replace that generic analytic premise by the
+explicit equality `H.1 = paperParticleLabelSet s`.  The product of the
+normalized one-particle density over every ambient label is integrable after
+the one-based paper configuration is reindexed measure-preservingly to the
+ordinary configuration.  Probability normalization therefore supplies the
+generic premise in precisely this case.
+
+This historicalizes the previous lack of coefficient integrability and
+ambient integral--`tsum` interchange only under those two visible routes.
+For a proper `H`, the tensor does not weight the complementary velocity
+coordinates, whose volume is infinite in positive dimension.  No
+unconditional proper-carrier integrability result is claimed or derived.
+
+The source map is the fixed-sector coefficient and particle-number expansion
+in (5.74)--(5.79), printed page 55.  Those paper equations hold `z_s` fixed
+while integrating the tail variables.  The new integration over the full
+ambient `z` is a separate analytic boundary; the theorem neither identifies
+it with a printed integral nor interchanges it with the internal tail
+integral.
+
+The full-carrier premise does not choose the independent carrier printed as
+`H` in (5.79), equate it with `H0` or `H1`, or prove factorization through
+`z_H0`.  There is no integration theorem for the canonical-`H0` exact or
+printed signed sum, no contact-factor transport under the integral, no
+individual cumulant, and no all-paper-forest, `L1`, `L1 union L2`, support,
+or no-isolated construction.  The ambient integrals are not evaluated and no
+partition factor is cancelled.
+
+Thus all of signed (5.79), estimate (5.71), (5.80), printed (5.81), full
+printed (5.82), Proposition 5.18, the `B0` estimate, a zero-time bound, and
+Theorem 1 remain unproved.  Earlier coefficient, measurability, summability,
+canonical-`H0`, cumulant, forest, spatial-density, Maxwellian, and
+`B0`/cover APIs are unchanged.
+
+The frozen source
+`Boltzmann/Estimates/Proposition518Equation579FixedNAmbientIntegralTsum.lean`
+has SHA-256
+`1bdf9541802645048644a7d79b9c8304896df8c16a3c6be7846eca541ff065ad`,
+372 lines, and 17384 bytes.  It has two direct imports, four public theorems,
+and six private implementation declarations; exactly the four public names
+are registered.
