@@ -5344,3 +5344,39 @@ The source has SHA-256
 `cbecef3835e040e85258e60969ca725170e54cca3ed2f20fea20683a912cd803`
 and is 145 lines and 7617 bytes.  It has three direct imports, one public
 theorem, and no private declaration; only the public theorem is registered.
+
+## The all-subsets spatial candidate threshold adds no new analytic premise
+
+The one public theorem in
+`Proposition518Equation582CorrectedCandidateSpatialDensityAllSubsets` is an
+ordinary proved implication and adds no project axiom.  It has the same fixed
+assumptions as the nonempty supplied-density threshold: natural `d`, natural
+`L`, `rho : ENNReal`, `2 ≤ d`, and the finiteness condition `rho ≠ ⊤`.
+Every later invocation still supplies
+`AESpatialDensityBound (fun w ↦ f0 w) rho`; this theorem does not construct
+that boundary.
+
+The remaining later inputs are compatible parameters with the exact layer
+and epsilon comparisons, any retained subset satisfying its `A 0` cap, a
+full paper configuration, and a one-particle probability density.  The
+probability density carries measurability.  There is no positive-cardinality
+assumption: the proof splits on retained-set nonemptiness and uses the exact
+empty-candidate normalization in the empty branch.
+
+The same threshold from the nonempty theorem is used unchanged.  The empty
+branch assumes no additional smallness condition and retains the outer
+`n = 0` sector in the normalized series.  It bypasses the false `k = 0`
+factorial-tail step near printed (5.82); it does not repair that step.  No
+`beta`, `B0`, gradient predicate, concrete initial-data package, or
+`LatticeBallsCover` is a binder of the new theorem.
+
+The older B0/cover all-subsets theorem and its consumers retain their exact
+signatures.  No complete signed equation-(5.79) representation, full printed
+equation-(5.82) proof, carrier identification, forest, tensor, `f^A(0)`
+bridge, individual cumulant, Proposition 5.18, zero-time estimate, Main
+endpoint, or Theorem 1 is assumed or proved.
+
+The source has SHA-256
+`872d106717e1330d7f34839100525603d251897f932912e791ad0b6d5f564715`
+and is 100 lines and 4914 bytes.  It has two direct imports, one public
+theorem, and no private declaration; only the public theorem is registered.

@@ -2912,6 +2912,56 @@ is frozen at 145 lines and 7617 bytes with SHA-256
 It has three direct imports, one public theorem, and no private declaration.
 Exactly the public name enters the blueprint and axiom registries.
 
+## All-subsets corrected candidate spatial-density threshold freeze
+
+The source mapping is equations (1.16)/(1.29), the integrated
+equation-(5.80) candidate on printed page 55, and the corrected all-subsets
+candidate route associated with (5.82) on printed page 56.  Exactly one
+public declaration is frozen:
+
+- `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation580PaperCandidateSeries_le_rpow_of_aeSpatialDensityBound_fixedScales`.
+
+The declaration fixes natural `d`, natural `L`, and `rho : ENNReal`, followed
+by `2 ≤ d` and `rho ≠ ⊤`, before one existential `0 < epsilon0`.  After the
+threshold it quantifies compatible `parameters : Proposition325Parameters`,
+`parameters.L = L`, `parameters.epsilon ≤ epsilon0`, natural `s`, a literal
+`H1 : PaperLabelSubset s` with `H1.1.card ≤ parameters.A 0`, a full
+`PaperConfiguration d s`, and `f0 : OneParticleProbabilityDensity d`,
+followed by `AESpatialDensityBound (fun w ↦ f0 w) rho`.
+
+The frozen proof reuses exactly the nonempty supplied-density threshold and
+splits on `H1.1.Nonempty`.  In the nonempty branch it supplies the resulting
+positive-cardinality proof to that endpoint.  In the empty branch it rewrites
+the complete grand-canonical weighted equation-(5.80) candidate series to
+one by the exact empty normalization, and the target power to one by
+`H1.1.card = 0`.  The empty branch adds no threshold or minimum.
+
+The conclusion retains the exact normalized sum over every outer `n : Nat`,
+including `n = 0`, and is bounded by
+`ENNReal.ofReal (parameters.epsilon ^
+  (initialLinkUpsilon d * (H1.1.card : Real)))`.
+Every capped retained subset is covered; there is no nonemptiness premise.
+
+The threshold may depend on fixed `d`, `L`, and finite `rho`, but not on the
+later parameters, retained subset, cap proof, configuration, probability
+density, or AE-bound proof.  It has no `beta`, `B0`, gradient, initial-data,
+or `LatticeBallsCover` binder.  The older B0/cover all-subsets theorem and
+every downstream signature remain unchanged.
+
+This freeze derives no spatial boundary from (1.16)/(1.29), `Bol`, `B0`, a
+cover, or Main initial data.  The empty branch bypasses rather than repairs
+the false literal `k = 0` factorial-tail step.  It freezes no claim of
+printed (5.81), complete signed (5.79), full printed (5.82), carrier
+selection, forest, tensor, `f^A(0)` transport, cumulant, Proposition 5.18,
+zero-time estimate, Main endpoint, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation582CorrectedCandidateSpatialDensityAllSubsets.lean`
+is frozen at 100 lines and 4914 bytes with SHA-256
+`872d106717e1330d7f34839100525603d251897f932912e791ad0b6d5f564715`.
+It has two direct imports, one public theorem, and no private declaration.
+Exactly the public name enters the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

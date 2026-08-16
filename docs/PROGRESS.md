@@ -13732,3 +13732,40 @@ has SHA-256
 `cbecef3835e040e85258e60969ca725170e54cca3ed2f20fea20683a912cd803`,
 145 lines, and 7617 bytes.  It has three direct imports, one public theorem,
 and no private declaration; exactly the public name is registered.
+
+## The supplied-density candidate series now covers every retained subset
+
+`exists_pos_grandCanonicalWeightedEquation580PaperCandidateSeries_le_rpow_of_aeSpatialDensityBound_fixedScales`
+reuses exactly the positive threshold from the nonempty supplied-density
+endpoint and splits on `H1.1.Nonempty`.  The nonempty branch invokes that
+endpoint.  In the empty branch, the exact candidate normalization makes the
+complete grand-canonical weighted equation-(5.80) candidate series equal to
+one, while `H1.1.card = 0` makes the target power equal to one.  No additional
+minimum or threshold is introduced.
+
+Natural `d` and `L` and a finite `rho : ENNReal` with `rho ≠ ⊤` remain fixed
+before the single positive `epsilon0`.  The compatible parameter block, its
+same layer and epsilon comparisons, every retained subset satisfying the
+`A 0` cap, full paper configuration, one-particle probability density, and
+explicit `AESpatialDensityBound (fun w ↦ f0 w) rho` remain later inputs.
+The probability-density object supplies measurability.  The theorem derives
+no density boundary from `Bol`, `B0`, a cover, or Main initial data.
+
+The exact empty normalization retains the outer `n = 0` sector, so the new
+endpoint covers all capped `H1` without a positive-cardinality premise.  It
+does not change the older B0/gradient/initial-data/`LatticeBallsCover`
+all-subsets theorem or any later consumer.  The empty case bypasses rather
+than repairs the false literal `k = 0` factorial-tail step near (5.82).
+
+This remains a corrected candidate-series bound.  It does not validate
+printed (5.81), identify the candidate with the full signed (5.79) term,
+prove the complete printed (5.82) route, construct a forest, tensor, or
+cumulant, prove Proposition 5.18, establish the zero-time correlation bound,
+or conclude Theorem 1.
+
+The frozen source
+`Boltzmann/Main/Proposition518Equation582CorrectedCandidateSpatialDensityAllSubsets.lean`
+has SHA-256
+`872d106717e1330d7f34839100525603d251897f932912e791ad0b6d5f564715`,
+100 lines, and 4914 bytes.  It has two direct imports, one public theorem, and
+no private declaration; exactly the public name is registered.
