@@ -1730,6 +1730,11 @@ latter two.  The current cover is satisfiable exactly for `d <= 4`, so the
 all-dimensional paper caller remains absent.  The zero-time and closed-time
 capstones still lack the concrete initial-data premise.
 
+At this freeze there was no separate generic theorem deriving the natural cap
+from the terminal paper range.  The later InitialCapRange freeze below now
+provides that conditional bridge; the all-subsets declaration itself and its
+explicit `H1.card <= A 0` binder remain byte-for-byte unchanged.
+
 That declaration remains candidate-only.  It does not identify equation
 (5.79) or `f_A(0)`, prove the false printed local comparison, transport
 external retained, cross, sign, Penrose, forest, cumulant, or correlation
@@ -1825,6 +1830,38 @@ frozen here.
 The source has two public declarations and no private declaration and is
 frozen at 69 lines and 2902 bytes with SHA-256
 `11f62b082b883aa1185c5a9fa2f2a803c41ef952308980754e94121a34ce2490`.
+
+## Proposition-5.18 initial-cap range freeze
+
+The following declarations are frozen:
+
+- `Boltzmann.Estimates.A_terminal_le_A_zero`;
+- `Boltzmann.Estimates.paperLabelSubset_card_le_A_zero_of_cast_le_log`.
+
+Their source map is Definition 1.6(3), equation (1.32) on printed page 14,
+and Proposition 5.18's quantification over `Q0` with `|Q0| <= A0` on printed
+page 54.  The first declaration takes an existing
+`Proposition325Parameters`, `DimensionCompatible d`, and `1 <= d`, and
+concludes exactly `parameters.A parameters.L <= parameters.A 0`.
+
+The second keeps natural `d` and `s` implicit, then takes the same parameter
+record and dimension premises, a literal `PaperLabelSubset s`, and
+`(s : Real) <= |Real.log parameters.epsilon|`.  Its conclusion is exactly
+`H.1.card <= parameters.A 0`.  It uses the reverse direction of
+`A_terminal_spec`, so the paper's real terminal cap is represented by its
+exact natural range rather than silently rounded.  The intermediate statement
+from `s <= A_L` to the same subset cap is private and is not registered.
+
+This freeze closes the generic range-to-cap seam only under those explicit
+hypotheses.  It does not alter any earlier Main signature that consumes a cap
+proof, construct the subset or logarithmic range, identify its generic `H`
+with a paper `Q0`, `H0`, or `H1`, choose Definition-1.6 parameters, or prove
+Proposition 5.18, a forest/cumulant estimate, an analytic bound, a zero-time
+correlation estimate, or Theorem 1.
+
+The source has two public declarations and one private declaration and is
+frozen at 79 lines and 3625 bytes with SHA-256
+`60529d2ce17ea85a4bd048d6ca23a257a466a828adcdf62c4bef6cd0926b3864`.
 
 ## Freeze protocol
 

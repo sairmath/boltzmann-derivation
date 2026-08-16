@@ -4437,7 +4437,10 @@ vanishes, and no second epsilon is introduced.
 
 The statement retains the complete `n`-series and its zero-particle sector.
 Its phrase “every retained subset” remains conditional on the visible `A 0`
-cap and does not assert construction of `H1` or its cap proof.  Likewise, the
+cap and that theorem does not assert construction of `H1` or its cap proof.
+At that checkpoint no generic carrier-range theorem supplied the cap.  The
+later InitialCapRange bridge below now supplies it from an explicit terminal
+logarithmic range, without constructing `H1` or that range.  Likewise, the
 cover is substantive and currently exists exactly for `d <= 4`; no
 all-dimensional caller follows.  The zero-time and closed-time capstones still
 do not supply the required concrete initial-data package.
@@ -4526,3 +4529,35 @@ zero-time correlation estimate remain separate obligations.
 The source has two public declarations and no private declaration, SHA-256
 `11f62b082b883aa1185c5a9fa2f2a803c41ef952308980754e94121a34ce2490`,
 and is 69 lines and 2902 bytes.
+
+## The initial-cap range bridge adds only its visible discrete hypotheses
+
+`A_terminal_le_A_zero` assumes an existing `Proposition325Parameters`, a
+proof that its scale dimension equals a natural `d`, and `1 <= d`.  The
+parameter record already supplies positivity of `A_L` and the exact
+equation-(1.32) recurrences.  No epsilon smallness, fixed external `L`, real
+power, cardinality carrier, or Proposition-5.18 premise is added.
+
+`paperLabelSubset_card_le_A_zero_of_cast_le_log` adds a literal
+`PaperLabelSubset s` and exactly
+`(s : Real) <= |Real.log parameters.epsilon|`.  It uses
+`A_terminal_spec` to recover the natural relation `s <= A_L`, the powerset
+witness to obtain `H.card <= s`, and the first theorem to reach `A 0`.
+There is no hidden rounding choice or identification of the generic subset
+with a specific `Q0`, `H0`, or `H1` from Proposition 5.18.
+
+Earlier threshold declarations continue to quantify an explicit natural cap
+proof because their statement freezes are unchanged.  The new theorem makes
+that proof derivable only when a caller also has the matching terminal
+logarithmic range; it does not manufacture the carrier or range premise and
+has not been inserted into those endpoint signatures.
+
+The source constructs no dimension, hierarchy, parameter record, epsilon,
+subset, or range witness and assumes no forest, cumulant, cover, initial-data,
+flow, or correlation object.  It proves neither Proposition 5.18 nor an
+analytic or zero-time estimate.  It has two public declarations and one
+private transport lemma; only the public names enter the registries.
+
+The source has SHA-256
+`60529d2ce17ea85a4bd048d6ca23a257a466a828adcdf62c4bef6cd0926b3864`
+and is 79 lines and 3625 bytes.

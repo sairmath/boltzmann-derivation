@@ -12529,7 +12529,11 @@ claiming that its inequality holds.
 
 The complete outer `n`-series, including `n = 0`, is preserved in both
 branches.  “Every retained subset” means every subset satisfying the explicit
-`A 0` cardinality cap; it does not construct such a subset or its cap proof.
+`A 0` cardinality cap; that theorem itself does not construct such a subset or
+its cap proof.  At that checkpoint no generic paper-carrier range bridge
+supplied the cap.  The later InitialCapRange checkpoint below now derives it
+from the terminal logarithmic range, while leaving the range premise and
+subset themselves explicit.
 The common interface also retains the cover and concrete initial-data package
 even though the empty proof branch does not use them.  The cover remains
 available in the current representation exactly for `d <= 4`, so this is not
@@ -12648,3 +12652,43 @@ The reviewed source
 `Boltzmann/Molecule/Proposition325InitialDensityBridge.lean` has SHA-256
 `11f62b082b883aa1185c5a9fa2f2a803c41ef952308980754e94121a34ce2490`,
 69 lines, and 2902 bytes.
+
+## The terminal logarithmic range now supplies the initial `A 0` cap
+
+Definition 1.6(3), equation (1.32) on printed page 14, gives the terminal
+particle cap and the two exact `10*d` recurrences.  For an already supplied
+`Proposition325Parameters`, `DimensionCompatible d`, and `1 <= d`,
+`A_terminal_le_A_zero` applies the frozen natural-power recurrence and proves
+exactly
+
+`parameters.A parameters.L <= parameters.A 0`.
+
+No real-power approximation is used.  Positivity of `A_L` and of the
+compatible recurrence base controls natural-power monotonicity.
+
+`paperLabelSubset_card_le_A_zero_of_cast_le_log` then takes an arbitrary
+`PaperLabelSubset s` and the source-facing range
+`(s : Real) <= |Real.log parameters.epsilon|`.  The reverse direction of the
+exact `A_terminal_spec` equivalence gives `s <= A_L`; the literal powerset
+carrier gives `H.card <= card [s] = s`; and the terminal-to-initial theorem
+finishes `H.card <= A 0`.  The intermediate theorem for a supplied natural
+range `s <= A_L` is private and absent from the registries.
+
+This closes the generic cardinality seam that earlier A0-polylog and
+all-subsets checkpoints had left as an explicit caller premise.  Those older
+Main theorem signatures remain unchanged and still consume
+`H1.card <= A 0`; a caller may now discharge that premise when the same
+retained subset lies in a paper carrier satisfying the terminal logarithmic
+range.  No downstream endpoint is silently rewired, and the new bridge does
+not construct the subset or prove its logarithmic range.
+
+The module does not choose `d`, `L`, epsilon, or the Definition-1.6
+hierarchy, construct compatible parameters, identify its generic `H` with a
+particular `Q0`, `H0`, or `H1`, or prove any forest, cumulant, analytic,
+Proposition-5.18, correlation, or zero-time estimate.  The all-dimensional
+cover and initial-data-package obstructions are unchanged.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518InitialCapRange.lean` has SHA-256
+`60529d2ce17ea85a4bd048d6ca23a257a466a828adcdf62c4bef6cd0926b3864`,
+79 lines, and 3625 bytes.
