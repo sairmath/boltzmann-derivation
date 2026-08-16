@@ -16,34 +16,33 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`6d78a12bd38d1d8841dc74acb45dac9687cc0f41`
-(`Reduce retained molecule families to bottom-forest data`).  The
-authoritative source and its eight integration companions form an exact staged
-verified checkpoint.  No current checkpoint commit exists.
+`4e08dad98490b4a9d3f6151f4068c17529f39204`
+(`Bridge H0 coverage to the equation 5.80 candidate`).  The authoritative
+source and its eight integration companions form an exact staged verified
+checkpoint.  No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoverageCandidateBridge.lean`,
+`Boltzmann/Main/Proposition518Equation579H0RestrictedTensorMoleculeSpatialDensityLogRangeThreshold.lean`,
 SHA-256
-`d36bcfca01c8dc1a35f5f00a967948f25e83de0744fdfc98e980f44ede5c7f86`,
-312 lines and 14901 bytes.  Its sole direct import is the canonical-`H0`
-restricted-coefficient module; that dependency already reaches the integrated
-equation-(5.80) candidate transitively, so the import surface is irredundant.
+`01e333cf3bf9e002ba1cbdb334b18076ba81dcbdbb5d1780392ee12d614b766b`,
+190 lines and 9989 bytes.  Its four direct imports, in order, are the
+canonical-`H0` coverage-candidate bridge, retained-molecule family reduction,
+initial-cap range, and all-subsets spatial-density candidate threshold.
 
-It has three public declarations and five private implementation
-declarations.  Exactly the three public names enter the declaration and axiom
-registries in source order; all five private names remain absent.  The other
-checkpoint paths are the generated umbrella, those two registries, the four
-chronological documentation ledgers, and this handoff.
+It has three public theorems and no private declaration.  Exactly the three
+public names enter the declaration and axiom registries in source order.  The
+other checkpoint paths are the generated umbrella, those two registries, the
+four chronological documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,406 build jobs;
-- 750 umbrella modules and 751 trust-audited Lean files;
-- a 750-module/1,414-internal-edge import DAG;
-- 4,891 axiom-audited declarations using only
+- 9,407 build jobs;
+- 751 umbrella modules and 752 trust-audited Lean files;
+- a 751-module/1,418-internal-edge import DAG;
+- 4,894 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,044 blueprint declarations;
+- 7,047 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -55,42 +54,40 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The new source supplies a representation bridge from a local canonical-`H0`
-configuration to the equation-(5.80) candidate.  It extends the local
-configuration by zero outside `H0` and proves that restriction to every
-explicit later `H1 subset H0` recovers exactly the original local phase
-coordinates.  This zero extension is a section of that restriction map, not
-an equivalence, uniqueness theorem, or physical far-particle construction.
-
-For `0 < d`, `0 < epsilon`, independent `H0 H1`, the visible inclusion, local
-`zH0`, and a supplied one-particle probability density, the final theorem
-proves
+For fixed `d`, `L`, finite primitive spatial-density constant `rho`, `2 <= d`,
+and `rho != top`, the new source chooses one positive threshold before every
+later parameter record, dependency record, particle number, carrier,
+configuration, representation family, and density premise.  The source
+logarithmic range and all-subsets corrected candidate theorem then discharge,
+for every explicit `H1 subset H0` and local `zH0`,
 
 ```text
 grandCanonicalWeightedEquation579H0RestrictedCoverageSeries
-    H0 H1 hH1 zH0 epsilon f0 <=
-  partitionInverse *
-    tsum n, inverseFactorial(n) * activity(epsilon)^n *
-      equation580PaperCandidateIntegral
-        H1 (equation579H0PaperConfigurationExtension H0 zH0) epsilon f0.
+    H0 H1 hH1 zH0 parameters.epsilon
+      data.initialOneParticleDensity <=
+  ENNReal.ofReal
+    (parameters.epsilon ^ (initialLinkUpsilon d * |H1|)).
 ```
 
-The local external indicator is retained-pairwise nonoverlap times the local
-cross factor.  The proof bounds that product by retained-pairwise nonoverlap,
-applies the exact pointwise equation-(5.80) theorem, and then drops the
-remaining pairwise factor.  The partition normalization, factorial/activity
-weights, tail carrier and nonoverlap domain, density, epsilon, and outer
-particle-number sum are unchanged.  Empty and singleton `H1`, including the
-`n = 0` sector, retain their literal behavior.
+Every epsilon and density is unchanged.  The first theorem is a reusable
+pointwise local-coverage endpoint.  The second supplies the resulting complete
+coverage family to the tensor-retaining aggregate for independent
+`H subset H0` and a caller-supplied dependent retained-term family.  The third
+accepts instead caller-supplied bottom-forest source branches indexed by
+`H1,F,h0Candidate = H0` and applies the committed deterministic conversion.
+It constructs no branch.  Both aggregate conclusions retain the native
+density tensor and actual complete molecule factors and remain almost
+everywhere because the inherited selected-close contact comparison is AE.
 
-The source map is the corrected canonical-`H0` contribution in equation
-(5.79) and the retained-tail candidate in equation (5.80), printed page 55.
-The module does not compare with the smaller ambient external series, reverse
-the known ambient-to-local inequality, restore the outside-`H0` factor, prove
-equation (5.81), choose an epsilon threshold, derive a spatial-density bound,
-construct a molecule or forest, prove full signed (5.79), complete (5.82), a
-cumulant representation, Proposition 5.18, the missing `B0` estimate, the
-zero-time bound, or Theorem 1.
+Empty/singleton `H1`, `s = 0`, and `n = 0` remain included.  The source map is
+equation (1.32), printed page 14; Definition 3.20(1c), printed page 31;
+equations (5.79)--(5.80), printed page 55; and the conservative corrected route
+around printed (5.81) toward the structure associated with (5.82), printed
+page 56.  The module does not derive its `AESpatialDensityBound`, reverse the
+ambient inequality, validate printed (5.81), identify the tensor with printed
+`f^A(0)` through equation (3.16), bound it by one, prove full signed (5.79),
+complete (5.82), a cumulant representation, Proposition 5.18, the missing
+`B0` estimate, the zero-time bound, or Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

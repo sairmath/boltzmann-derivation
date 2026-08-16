@@ -5095,3 +5095,40 @@ Its sole direct import is the canonical-`H0` restricted-coefficient module.
 It has three public declarations and five private implementation
 declarations; exactly the three public names enter both registries in source
 order.
+
+### Spatial-density/log-range canonical-`H0` tensor-molecule capstone
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The upper source range in (1.32), printed page 14, and the corrected canonical-`H0` coverage/candidate bridge across (5.79)--(5.80), printed page 55 | `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579H0RestrictedCoverageSeries_le_rpow_of_aeSpatialDensityBound_of_cast_le_log_fixedScales` | For fixed `d`, `L`, and finite `rho`, supplies one positive threshold that bounds every later local restricted coverage series by the exact epsilon power using the same parameter epsilon and initial density. |
+| The retained tensor and conditional molecule-factor aggregate toward (5.82), printed page 56 | `Boltzmann.Main.exists_pos_abs_equation579H0FilteredAmbientSeriesSum_ae_le_tensor_mul_retainedMoleculeSum_of_aeSpatialDensityBound_of_cast_le_log_fixedScales` | Discharges the complete native coverage family for a caller-supplied dependent retained-term family, keeping independent `H subset H0`, the density tensor, actual complete molecule factors, and an AE conclusion. |
+| Definition 3.20(1c), printed page 31, and the source-facing retained branches used toward (5.82), printed page 56 | `Boltzmann.Main.exists_pos_abs_equation579H0FilteredAmbientSeriesSum_ae_le_tensor_mul_retainedMoleculeSum_of_bottomForestSources_of_aeSpatialDensityBound_of_cast_le_log_fixedScales` | Replaces the preassembled retained-term family by caller-supplied bottom-forest source branches and applies the committed deterministic conversion before the same aggregate. |
+
+The common quantifier order fixes `d`, `L`, finite `rho`, and dimension before
+one threshold.  The parameter record, exact `L`, its same epsilon comparison,
+dependency record, particle count, logarithmic range, carriers, local
+configurations, representation family, and `AESpatialDensityBound` are later.
+The first theorem proves only
+
+```text
+local restricted coverage <= corrected integrated candidate <=
+  ENNReal.ofReal(epsilon ^ (upsilon * |H1|)).
+```
+
+The all-subsets endpoint keeps empty/singleton `H1` and `n = 0`.  Neither
+aggregate reverses this direction or infers a termwise statement from a sum.
+The third theorem constructs no source branch: it only invokes the frozen
+source-to-term map on every supplied `H1,F,h0Candidate = H0` branch.
+
+The conservative spatial-density route does not validate the literal printed
+estimate (5.81).  This checkpoint also proves no equation-(3.16) identification
+with printed `f^A(0)`, tensor bound by one, ambient-to-local reversal, complete
+(5.82), full signed (5.79), cumulant representation, Proposition 5.18,
+missing `B0` estimate, zero-time bound, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579H0RestrictedTensorMoleculeSpatialDensityLogRangeThreshold.lean`
+is frozen at 190 lines and 9989 bytes with SHA-256
+`01e333cf3bf9e002ba1cbdb334b18076ba81dcbdbb5d1780392ee12d614b766b`.
+It has four direct imports, three public theorems, and no private declaration;
+exactly the three public names enter both registries in source order.
