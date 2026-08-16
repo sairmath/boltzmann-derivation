@@ -3674,3 +3674,43 @@ The source is frozen at 285 lines and 13183 bytes with SHA-256
 It has three direct imports, four public declarations, and seven private
 implementation declarations; only the four public names enter the
 registries.
+
+### Weighted majorant for the concrete selected-close product
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.72), printed page 54, and the selected close product in (5.77)--(5.79), printed page 55 | `Boltzmann.Estimates.equation579UnorderedPenroseSelectedCloseProduct_ae_le_weightedSelectedFactor` | For one certified output of the concrete unordered specification, positive epsilon, and any deterministic equality convention on each exact selected edge, bounds the selected non-strict close-indicator product almost everywhere by the product of the printed weighted `initialLinkDistanceFactor` values on that same selected-edge subtype. |
+
+The theorem retains the exact order `H1`, concrete certified output,
+per-selected-edge boundary convention, epsilon, and `0 < epsilon`, after the
+implicit natural dimension and particle number.  The `.near` convention gives
+the scalar inequality pointwise; contact-sphere nullity then transports the
+finite weighted product to the caller's arbitrary conventions almost
+everywhere.  `Finset.prod_attach` changes only the presentation from a
+selected finset product to its subtype product and preserves every edge.
+
+Both branches of (5.72) remain non-strict.  The final result is not upgraded
+to a pointwise statement at equality, does not assume `epsilon < 1`, and does
+not bound `initialLinkFarFactor` by one.  It also inserts no positive
+dimension, positive particle-number, nonoverlap, measurability, integration,
+or nonempty-selected-carrier premise.
+
+The weighted product is not the existing `Molecule.initialLinkFactor`.
+No molecule data, well-formed initial-link carrier, normalized labeling,
+equivalence with the selected concrete edges, or paper-to-molecule
+configuration transport is supplied.  The page-54 `x` versus page-55 `z`
+notation, unordered-pair convention, source choice of `L2`, and singleton or
+no-isolated issue remain visible.
+
+This entry historicalizes the former absence of a weighted equation-(5.72)
+consumer for the selected close product only.  It does not include the
+allowed-far product or complete multiplier, preserve a sign in a combined
+bound, supply the tensor/external/cross/ambient factors, choose `H` or `H0`,
+sum over outputs or retained subsets, or identify an actual cumulant.  No full
+(5.79), Proposition 5.18, `B0` consequence, zero-time rate, Main endpoint, or
+Theorem 1 follows.
+
+The source is frozen at 244 lines and 11591 bytes with SHA-256
+`0bfb8860bdfe178bfe618fef0452446ba9d5e45d850175f62cc3860890c8868e`.
+It has two direct imports, one public theorem, and five private implementation
+theorems; only the public theorem enters the registries.

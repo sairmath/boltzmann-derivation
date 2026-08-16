@@ -2361,6 +2361,52 @@ It has three direct imports, four public declarations, and seven private
 implementation declarations.  Exactly the four public names above enter the
 blueprint and axiom registries; no private name does.
 
+## Concrete unordered weighted-selected-factor freeze
+
+The following theorem is frozen:
+
+- `Boltzmann.Estimates.equation579UnorderedPenroseSelectedCloseProduct_ae_le_weightedSelectedFactor`.
+
+Its source map is the weighted initial-link relation (5.72) on printed page
+54 and the selected close product in (5.77)--(5.79) on printed page 55.  The
+right side uses the exact existing scalar
+`initialLinkDistanceFactor boundary d epsilon distance`: value `1` on the
+near branch and `initialLinkFarFactor d epsilon` on the far branch, with the
+caller choosing the equality convention independently for every selected
+edge.
+
+The public quantifier order is `{d s}`, `H1 : PaperLabelSubset s`, one output
+certified in the concrete unordered specification's range, the boundary
+function on the exact selected-edge subtype, `{epsilon}`, and
+`0 < epsilon`.  The conclusion is an almost-everywhere inequality on
+`PaperConfiguration d s` with respect to volume.  Its left side is the exact
+selected close-indicator finset product; its right side is the weighted
+subtype product on precisely those selected edges.
+
+The proof uses the `.near` convention for the pointwise scalar bound and
+then the positive-radius contact-null theorem to transport the finite product
+to the supplied conventions almost everywhere.  No pointwise boundary
+independence is frozen.  `Finset.prod_attach` preserves the carrier and all
+multiplicities.  Empty selected carriers, dimension zero, and particle number
+zero remain in the statement; no `epsilon < 1`, dimension, nonoverlap,
+positive-particle-number, measurability, or integrability premise is added.
+
+The right side is not frozen as a `Molecule.initialLinkFactor`.  There is no
+molecule datum, well-formed initial-link carrier, normalized labeling,
+selected-edge/link equivalence, or configuration transport.  No source choice
+of `L2`, allowed-far product, complete multiplier, sign, tensor, external,
+cross, or ambient factor, `H`/`H0` choice, signed output/subset sum, individual
+cumulant identity, full equation (5.79), Proposition 5.18, `B0` estimate,
+zero-time rate, Main endpoint, or Theorem 1 is frozen.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579UnorderedPenroseWeightedSelectedFactor.lean`
+is frozen at 244 lines and 11591 bytes with SHA-256
+`0bfb8860bdfe178bfe618fef0452446ba9d5e45d850175f62cc3860890c8868e`.
+It has two direct imports, one public theorem, and five private implementation
+theorems.  Exactly the public name above enters the blueprint and axiom
+registries; no private name does.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
