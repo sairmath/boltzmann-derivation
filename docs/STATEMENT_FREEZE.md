@@ -5464,6 +5464,83 @@ The source is 564 lines and 25969 bytes, with one import, five public
 declarations, and ten private declarations.  Exactly the five public names
 enter both registries in source order; the ten private helpers do not.
 
+## Proposition 5.18 retained-branch zero-time power terminal
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantBranchIntegralRateTerminal.lean`.
+Its four direct imports, in source order, are the retained-branch integral
+consumer, Maxwellian excluded-overlap logarithmic-rate module, canonical-`H0`
+ambient-series representation bridge, and final rate-absorption module.
+
+The two public theorems, in source and registry order, are:
+
+- `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_rpow_of_retainedBranchCertificate_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales`;
+- `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_rpow_of_retainedBranchCertificate_of_concreteSigned_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales`.
+
+Both freeze, before the existential threshold, the binder order
+
+```text
+d, L, beta, A, sourceRate, overlapRate, targetRate,
+2 <= d, 0 < beta, overlapRate < d,
+targetRate < sourceRate, targetRate < overlapRate.
+```
+
+They then freeze one positive `epsilon0`, followed by `T`, its nonnegativity,
+the compatible parameter block with `parameters.epsilon <= epsilon0`, the
+equation-(3.16) data and auxiliary initial-law/flow realization, paper
+solution, and Maxwellian essential-supremum estimate.  The same
+`parameters.epsilon` is used throughout every later premise and the final
+bound.
+
+The first theorem next freezes the current sector `s`, `1 <= s`, the exact
+logarithmic range, and
+
+```text
+forall H0, H0.Nonempty ->
+  Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt
+    data H0.
+```
+
+It finally takes an `Equation579NonemptyH0BottomForestSourceFamily`, its
+`Equation579RetainedBranchIntegralCertificate`, and the explicit premise
+
+```text
+equation579RetainedBranchBoundSum certificate
+  <= ENNReal.ofReal (parameters.epsilon ^ sourceRate).
+```
+
+The conclusion is the generated zero-time `correlationErrorL1` bounded by
+`ENNReal.ofReal (parameters.epsilon ^ targetRate)`.  The proof uses `h316` for
+the conditional branch nonnegativity, pushes supplied termwise bounds through
+the finite branch filter to the aggregate majorant, adds the independent
+excluded-overlap power, and absorbs both larger exponents after one threshold.
+No aggregate premise is used to infer a termwise estimate.
+
+The second theorem freezes the same data, but places one supplied global
+`Proposition518Equation579ConcreteSignedCumulantRepresentation` after the
+solution and Maxwellian premises and before `s`.  That premise is stronger
+than the first theorem's family because it covers all admissible sectors and
+targets, including the empty target.  The logarithmic range and dimension
+compatibility derive `s <= parameters.A 0`; the explicit representation
+bridge then supplies the exact nonempty current-sector family.  The source,
+certificate, and `hboundSum` premise remain after the sector binder.
+
+Neither theorem requires `0 < targetRate`.  Consequently its conclusion is a
+decaying epsilon rate only when that additional fact is available; no decay
+is frozen for an arbitrary real target exponent.  No representation, source
+family, certificate, or finite bound-sum estimate is constructed.  No
+local-mass/combinatorial estimate, complete equation (5.82), Proposition 5.18,
+full paper rate, or Theorem 1 is frozen.
+
+The source map is equations (3.15)--(3.16), printed page 34; equations
+(5.71)--(5.72), printed page 54; equations (5.77)--(5.79), printed page 55;
+equations (5.81)--(5.82), printed page 56; and the Step-5 excluded-overlap
+estimate on printed page 62.  Review evidence dated 2026-08-16 is SHA-256
+`15dbef2b9596dd1939347669b0ed207b62d1e7a732c56168a03748f5f0d1c9e0`.
+The source is 231 lines and 12508 bytes, with four imports, two public
+theorems, and no private declaration.  Exactly the two public names enter both
+registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

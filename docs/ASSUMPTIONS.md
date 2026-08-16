@@ -7101,3 +7101,61 @@ and equations (5.81)--(5.82), printed page 56.  The source has SHA-256
 and is 564 lines and 25969 bytes.  Its sole direct import is the canonical-
 `H0` Maxwellian log-range threshold module.  It has five public declarations
 and ten private declarations.
+
+## The branch-integral rate terminal keeps the representation and branch bounds supplied
+
+The two public theorems in
+`Proposition518Equation579H0FAZeroCumulantBranchIntegralRateTerminal` are
+ordinary proved Lean theorems and add no project axiom.  The source has no
+private declaration, and exactly the two public names enter both registries in
+source order.
+
+Both theorems first fix `d`, `L`, `beta`, `A`, `sourceRate`, `overlapRate`, and
+`targetRate`.  They assume `2 <= d`, `0 < beta`, `overlapRate < d`,
+`targetRate < sourceRate`, and `targetRate < overlapRate` before choosing one
+positive `epsilon0`.  Every later parameter block uses the same
+`parameters.epsilon` in the logarithmic sector range, representation, retained
+branch integrands, finite bound-sum estimate, excluded-overlap estimate, and
+final power bound.
+
+The first theorem takes, after the current sector and its logarithmic range, a
+family of
+`Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt`
+premises for every nonempty target in that sector.  The bottom-forest source
+family, `Equation579RetainedBranchIntegralCertificate`, and explicit
+`equation579RetainedBranchBoundSum certificate <=
+ENNReal.ofReal (parameters.epsilon ^ sourceRate)` premise are also supplied by
+the caller.  Equation (3.16), through the inherited `h316`, is what gives the
+conditional nonnegativity needed by the branch-integral consumer.
+
+The second theorem replaces only that current-sector representation family by
+one supplied
+`Proposition518Equation579ConcreteSignedCumulantRepresentation`.  This is a
+strictly stronger global premise: it occurs before the sector binder and
+quantifies over every admissible sector and target, including the empty
+target.  The proof derives `s <= parameters.A 0` from the logarithmic range and
+uses the explicit representation bridge to recover the nonempty current-sector
+family.  Neither representation interface is proved inhabited.
+
+The termwise certificate is used only in the forward direction to bound the
+finite aggregate majorant integral.  No termwise fact is inferred from an
+aggregate identity, and no source family, certificate, or bound-sum power
+estimate is constructed.  The independent Step-5 excluded-overlap endpoint
+provides the other power.  Their two exponents are absorbed into
+`ENNReal.ofReal (parameters.epsilon ^ targetRate)` after a common threshold.
+
+The resulting inequality is a decaying epsilon rate only when the caller also
+has `0 < targetRate`; that positivity is not required for the proved order
+inequality and is not silently assumed.  The module proves no local-mass or
+combinatorial bound for the supplied certificate, no complete equation (5.82),
+Proposition 5.18, or Theorem 1.
+
+The source map is equations (3.15)--(3.16), printed page 34; equations
+(5.71)--(5.72), printed page 54; equations (5.77)--(5.79), printed page 55;
+equations (5.81)--(5.82), printed page 56; and the Step-5 excluded-overlap
+estimate on printed page 62.  The source has SHA-256
+`15dbef2b9596dd1939347669b0ed207b62d1e7a732c56168a03748f5f0d1c9e0`
+and is 231 lines and 12508 bytes.  Its four direct imports are the retained-
+branch consumer, Maxwellian excluded-overlap endpoint, canonical-`H0`
+representation bridge, and final rate-absorption module.  It has two public
+declarations and no private declaration.
