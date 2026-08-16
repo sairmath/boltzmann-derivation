@@ -3575,3 +3575,33 @@ The source is frozen at 424 lines and 18962 bytes with SHA-256
 `1ef5e003b56cbabd04cdba135e5ac7d8e15f90f25ee26471cba25ff96d95d2da`.
 It has three direct imports, ten public declarations, and twelve private
 implementation declarations; only the ten public names enter the registries.
+
+### Explicit unordered Penrose construction on the page-55 complement
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Page 55, `M = [s] \ H1` and the possible-pair carrier in (5.77) | `Boltzmann.Estimates.Equation579UnorderedPenroseVertex`, `Boltzmann.Estimates.Equation579UnorderedPenroseEdge`, `Boltzmann.Estimates.equation579UnorderedPenrosePossibleEdges`, `Boltzmann.Estimates.equation579UnorderedPenroseEdgeRealization` | Implements one explicit convention: vertices are literal complement labels and edges are all non-diagonal unordered pairs.  The whole-edge support realization is then the identity.  This exposes rather than settles the paper's ordered/unordered notation. |
+| The Penrose fiber identity (5.20), invoked in the construction preceding (5.77) | `Boltzmann.Estimates.equation579UnorderedPenroseData`, `Boltzmann.Estimates.equation579UnorderedPenroseLambda`, `Boltzmann.Estimates.Equation579UnorderedPenroseForest`, `Boltzmann.Estimates.equation579UnorderedPenroseSpecification`, `Boltzmann.Estimates.equation579UnorderedPenrose_equation520` | Instantiates the rooted Penrose construction with every complement vertex as a root and a super-cardinal internal threshold that disables truncation.  It produces one concrete specification and its exact fiber iff.  The threshold is not a paper parameter and the selection range is not identified with all forests. |
+| Equations (5.77)--(5.79), preservation of connected components and the selected forest `L2` | `Boltzmann.Estimates.equation579UnorderedPenrose_rootComponent_selection_eq`, `Boltzmann.Estimates.equation579UnorderedPenrose_reachable_selection_iff`, `Boltzmann.Estimates.equation579UnorderedPenrose_specification_output_forest` | Proves exact preservation of every rooted component, equivalently every pairwise reachability relation, and proves that each certified selected multigraph is an edge-identity-preserving forest. |
+| Equation (5.79), compatibility with the previously frozen selected support `p(L2)` | `Boltzmann.Estimates.equation579UnorderedPenrose_selectedGraph_eq_graphAt_simpleGraph`, `Boltzmann.Estimates.equation579UnorderedPenrose_selectedGraph_isAcyclic` | Identifies the public support-carrier selected graph with the selected multigraph's underlying simple graph and proves Mathlib acyclicity. |
+
+The source fixes one noncanonical finite edge order through an equivalence
+with `Fin`; it does not recover the label-defined ordering suggested by the
+paper.  Its rooted-selection output type is the actual finite range of this
+construction, not a theorem that every forest on the complement occurs.
+Reachability preservation is the precise spanning statement: isolated
+ambient complement vertices remain possible in individual outputs.
+
+No declaration identifies the paper's chosen `L2`, supplies a final
+no-isolated forest on `H0`, or resolves the singleton case.  The selected and
+allowed factors are not specialized to a physical event, and contact equality
+remains only an almost-everywhere/integral convention elsewhere.  The
+unsubscripted tensor `H`, external full-configuration dependence, signed sum
+over outputs and `H1`, actual cumulant, Proposition 5.18, and zero-time bound
+remain open.
+
+The source is frozen at 382 lines and 18124 bytes with SHA-256
+`979fd8dbb291778736a49ef0da822956ffebaf4c1d2f46a17fedd3a54df20ee4`.
+It has three direct imports, fourteen public declarations, and eight private
+implementation declarations; only the fourteen public names enter the
+registries.

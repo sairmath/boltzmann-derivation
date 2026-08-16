@@ -2169,6 +2169,63 @@ It has three direct imports, ten public declarations, and twelve private
 implementation declarations.  Exactly the ten public names above enter the
 blueprint and axiom registries; no private name does.
 
+## Explicit unordered equation-(5.79) Penrose-construction freeze
+
+The following declarations are frozen:
+
+- `Boltzmann.Estimates.Equation579UnorderedPenroseVertex`;
+- `Boltzmann.Estimates.Equation579UnorderedPenroseEdge`;
+- `Boltzmann.Estimates.equation579UnorderedPenroseData`;
+- `Boltzmann.Estimates.equation579UnorderedPenroseLambda`;
+- `Boltzmann.Estimates.equation579UnorderedPenrosePossibleEdges`;
+- `Boltzmann.Estimates.equation579UnorderedPenroseEdgeRealization`;
+- `Boltzmann.Estimates.Equation579UnorderedPenroseForest`;
+- `Boltzmann.Estimates.equation579UnorderedPenroseSpecification`;
+- `Boltzmann.Estimates.equation579UnorderedPenrose_equation520`;
+- `Boltzmann.Estimates.equation579UnorderedPenrose_rootComponent_selection_eq`;
+- `Boltzmann.Estimates.equation579UnorderedPenrose_reachable_selection_iff`;
+- `Boltzmann.Estimates.equation579UnorderedPenrose_specification_output_forest`;
+- `Boltzmann.Estimates.equation579UnorderedPenrose_selectedGraph_eq_graphAt_simpleGraph`;
+- `Boltzmann.Estimates.equation579UnorderedPenrose_selectedGraph_isAcyclic`.
+
+Their source map is the use of the Penrose fiber law (5.20) in the page-55
+construction, the complete possible-pair carrier and selected forest in
+(5.77), and the selected support and `H1 union p(L2) = H0` context of
+(5.78)--(5.79).  The implementation explicitly interprets possible pairs as
+non-diagonal unordered edges of the complete simple graph on the literal
+complement `[s] \ H1`.  It does not freeze that convention as the paper's
+intended ordered-versus-unordered reading.
+
+The whole possible-edge finset and its support realization are constructed.
+Every complement vertex is a root in the rooted Penrose datum.  An internal
+threshold two larger than the vertex-cardinality carrier disables truncation;
+it is not a Definition-1.6 parameter.  A noncanonical finite equivalence with
+`Fin` supplies the edge order.  The concrete specification satisfies the
+exact equation-(5.20) iff, but its selection-range type is not identified
+with all forests.
+
+The frozen theorems prove equality of every rooted component before and after
+selection and hence preservation of all pairwise reachability.  Each
+certified output has the edge-identity-preserving multigraph forest
+certificate.  Its support-carrier selected graph is exactly the underlying
+simple graph, and that graph is acyclic in Mathlib's walk-cycle sense.  These
+are representation and finite-combinatorial theorems, not analytic premises.
+
+No theorem selects the paper's `L2`, proves that every source forest occurs,
+or supplies a final forest without isolated vertices on `H0`; the singleton
+conflict remains.  The physical selected and allowed event factors, contact
+boundary, finite signed sum over outputs and `H1`, actual initial cumulant,
+and full equation (5.79) are not constructed.  The unsubscripted tensor
+carrier `H` remains independent from `H0` and `H1`; full-configuration
+dependence, equations (5.80)--(5.82), Proposition 5.18, zero-time estimate,
+and Theorem 1 remain open.
+
+The source is frozen at 382 lines and 18124 bytes with SHA-256
+`979fd8dbb291778736a49ef0da822956ffebaf4c1d2f46a17fedd3a54df20ee4`.
+It has three direct imports, fourteen public declarations, and eight private
+implementation declarations.  Exactly the fourteen public names above enter
+the blueprint and axiom registries; no private name does.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
