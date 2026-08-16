@@ -16,29 +16,29 @@ module path and namespace substituted for its old `HardSphere` example.
 ### Current checkpoint and verification status
 
 The current integration descends directly from the clean verified predecessor
-`4a6e080573507bd92ca37db6606e0c4ba421459a`
-(`Consume ambient bounds into molecule link factors`).  The new
+`14c676a2d2d7ace3d6c4f870441b03ae24b15bae`
+(`Route log-range ambient bounds to molecule factors`).  The new
 checkpoint commit cannot truthfully record its own not-yet-known hash; after
 checkout, obtain the
 authoritative current hash with `git log -1 --oneline`.  The former starting
 point `32b9f28` is historical and is no longer a continuation point.
 
 This exact nine-path verified checkpoint adds the frozen source
-`Boltzmann/Main/Proposition518Equation579ConcreteTensorMoleculeLogRangeThreshold.lean`,
+`Boltzmann/Estimates/Proposition518Equation579MoleculeRemainingForestCarrier.lean`,
 SHA-256
-`5a8cfbd3fb5e3447f7c0f9a59acb92def9bc1ad8f2bda926c862105d22ad192f`,
-133 lines and 7433 bytes, together with its umbrella import, one public
-registration, four audit-ledger updates, and this handoff update.
+`2d22bbcc33c152b79138f219424335648826214a66170c72a9bdaa6dfc8744c6`,
+136 lines and 7038 bytes, together with its umbrella import, two public
+registrations, four audit-ledger updates, and this handoff update.
 
 On this exact staged nine-path index, the root-owned single full verification
 passed with:
 
-- 9,376 build jobs;
-- 720 umbrella modules and 721 trust-audited Lean files;
-- a 720-module/1,361-internal-edge import DAG;
-- 4,772 axiom-audited declarations using only `Classical.choice`,
+- 9,377 build jobs;
+- 721 umbrella modules and 722 trust-audited Lean files;
+- a 721-module/1,363-internal-edge import DAG;
+- 4,774 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 6,925 blueprint declarations;
+- 6,927 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -49,6 +49,8 @@ predecessor or from source-local and pre-staging static checks.
 
 The immediate predecessor milestones leading into this checkpoint are:
 
+- `14c676a` -- derive the uniform ambient scalar from the logarithmic particle
+  range and route it into the conditional molecule-factor consumer;
 - `4a6e080` -- consume a supplied uniform ambient scalar together with the
   selected product into one actual complete molecule initial-link factor;
 - `7435e7f` -- expose the conditional molecule-link subcarrier, exact complete
@@ -131,7 +133,10 @@ of printed pages 54--56:
     complete molecule factor;
 15. a fixed-scale Main wrapper which derives that pointwise ambient bound for
     every configuration from the exact logarithmic particle range under one
-    earlier epsilon threshold and feeds it to item 14.
+    earlier epsilon threshold and feeds it to item 14;
+16. an explicit remaining-forest carrier theorem which derives the raw
+    complement-cardinality bound from a supplied `L1` forest on `H1`, together
+    with a direct AE scalar-to-molecule consumer using that realization.
 
 The eighth item removes the former realization, specification, and forest
 premises under one visible implementation convention.  It does not prove
@@ -154,8 +159,10 @@ with an explicitly supplied uniform ambient bound.  The fifteenth now
 constructs that bound from the existing logarithmic-range Main endpoint after
 all common later analytic data are fixed, without moving a configuration or
 unproved data family before `epsilon0`.  It still constructs neither the
-molecule bridge nor its complement-cardinality witness.  None of these
-checkpoints restores a sign, identifies an individual cumulant, proves
+molecule bridge nor its complement-cardinality witness.  The sixteenth now
+derives that numeric witness from a supplied forest and finite-carrier
+equivalence, but constructs neither of those representation inputs.  None of
+these checkpoints restores a sign, identifies an individual cumulant, proves
 Proposition 5.18, or proves the zero-time analytic bound.
 
 ### Exact remaining blockers
@@ -187,9 +194,13 @@ Proposition 5.18, or proves the zero-time analytic bound.
    molecule factor.  The new Main log-range wrapper constructs that ambient
    bound uniformly in the configuration under one earlier threshold, while
    retaining the later equation-(3.16), cover, and initial-data inputs.  It
-   does not supply a bridge inhabitant or the complement-cardinality proof.
+   does not supply a bridge inhabitant.  The new remaining-forest carrier can
+   derive the complement-cardinality proof from a supplied `L1` forest on
+   `H1` and an equivalence from remaining molecule links to its edge carrier.
+   It does not construct that forest or equivalence, identify endpoints,
+   build `L1 union L2`, or alter the downstream raw-cardinality signatures.
    The route also drops the allowed factors and already takes an absolute
-   multiplier, so the paper's actual `L1`, `L2`, signed sum over outputs and
+   multiplier, so the paper's complete `L`, signed sum over outputs and
    retained subsets, and initial cumulant remain unconnected.
 4. Equation (5.79) prints an unsubscripted tensor carrier `H`, whereas (5.82)
    prints `H0`.  The new canonical `H0` does not justify a silent choice
@@ -228,7 +239,10 @@ and ambient series when a uniform `hambient` is supplied.  The new Main
 wrapper now supplies `hambient` from the exact logarithmic range without
 changing its threshold dependencies.  The next layer-safe premise-removing
 step is therefore an actual construction of the molecule subcarrier bridge
-and its complement-cardinality proof, not another threshold wrapper.
+together with the `L1` forest and remaining-edge equivalence now sufficient
+for its complement-cardinality proof.  That construction must relate the
+forest endpoints physically to the molecule links and to the concrete `L2`,
+rather than adding another wrapper around the conditional theorem.
 Independently, a true signed printed summand may be defined while keeping
 those witnesses explicit.  It must then assemble the finite signed sum over
 concrete outputs and retained subsets, targeting an exact relationship to the

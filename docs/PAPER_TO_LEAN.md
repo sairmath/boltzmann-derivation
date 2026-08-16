@@ -3868,3 +3868,37 @@ The source is frozen at 133 lines and 7433 bytes with SHA-256
 `5a8cfbd3fb5e3447f7c0f9a59acb92def9bc1ad8f2bda926c862105d22ad192f`.
 It has two direct imports, one public theorem, and no private declaration;
 the public theorem enters both registries.
+
+### Remaining-link forest carrier for the final molecule factor
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.77), printed page 55, and the choice of `L = L1 union L2` after equation (5.82), printed page 56 | `Boltzmann.Estimates.remainingInitialLinks_card_le_H1_of_forestRealization` | Given the selected molecule subcarrier, a finite multigraph forest `L1` on the literal `H1` vertex subtype, and an equivalence from remaining molecule links to the edge identities of `L1`, derives exactly that the number of remaining links is at most `|H1|`. |
+| Equation (5.72), printed page 54, the selected `L2` factor in (5.77), printed page 55, and the final scalar comparison after (5.82), printed page 56 | `Boltzmann.Estimates.rpow_mul_selectedCloseProduct_ae_le_initialLinkFactor_of_forestRealization` | Replaces the raw remaining-cardinality premise of the existing molecule-subcarrier estimate by the explicit supplied `L1` forest carrier.  For `0 < epsilon <= 1`, the conclusion remains the exact AE bound of `epsilon^(upsilon*|H1|)` times the concrete selected-close product by the actual complete molecule initial-link factor. |
+
+The implicit prefix is `d`, `s`, `H1`, one certified concrete output, the
+molecule data, its well-formedness proof, and normalized labeling.  The first
+explicit input is the selected-subcarrier bridge.  A separate finite edge type
+and `Fintype` instance then precede `L1`, its `IsForest` proof, and the exact
+carrier equivalence.  The second theorem inserts the all-link boundary
+convention and `0 < epsilon <= 1` before those forest inputs.
+
+The equivalence preserves the finite carrier and its multiplicity only.  It
+does not identify graph endpoints with molecule-link endpoints or transport
+labels, distances, contact conventions, or products.  The paper-shaped names
+`L1` and `L2` therefore remain interpretations guarded by explicit bridges;
+the module does not build their union or prove that it is the complete
+molecule link carrier.
+
+No support equality `p(L1) = H1`, `p(L) = H0`, no-isolated property,
+singleton construction, all-forest assertion, or equality among `H`, `H1`,
+and `H0` follows.  Contact remains AE.  The existing tensor consumer and Main
+threshold retain their raw cardinality arguments.  Nothing in this checkpoint
+assembles the signed equation-(5.79) summand, restores the allowed-far factor,
+sums over outputs or subsets, identifies a cumulant, proves printed (5.81),
+Proposition 5.18, a zero-time bound, a threshold, or Theorem 1.
+
+The source is frozen at 136 lines and 7038 bytes with SHA-256
+`2d22bbcc33c152b79138f219424335648826214a66170c72a9bdaa6dfc8744c6`.
+It has two direct imports, two public theorems, and no private declaration;
+exactly the two public names enter both registries.
