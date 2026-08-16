@@ -6015,3 +6015,64 @@ and
 `Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries`.
 It has five public theorems and seventeen private implementation
 declarations; only the five public names are registered.
+
+## The full-tensor ambient-series boundary retains a strong representation premise
+
+The six public declarations in
+`Proposition518Equation579FullTensorAmbientSeriesCumulantBoundary` are proved
+definitions or theorems and add no project axiom.  The module privately fixes
+the tensor carrier in `equation579AmbientSeriesRealCoefficient` to the full
+literal particle-label set `[s]` and adapts that coefficient to the existing
+concrete signed boundary.  The coefficient is independent of the target
+`H0` and certified output `F`; the canonical filter and exact Penrose
+multiplier still depend on those variables.
+
+The central
+`Proposition518Equation579FullTensorAmbientSeriesCumulantRepresentation` is a
+strong supplied proposition, not a representation theorem.  For every
+`1 <= s <= parameters.A 0` and every `H0`, it assumes the almost-everywhere
+identity between the actual restricted initial cumulant and the exact
+canonical-`H0` ambient-series sum with full tensor carrier.  The left side
+factors through `restrictPaperConfiguration H0`, while the right side retains
+the full ambient configuration.  Thus this premise supplies, rather than
+proves, the missing factor-through compatibility and individual-cumulant
+identity.
+
+Conditional on that premise, the finite layer-zero `H0` expansion transports
+termwise to the existing cumulant aggregate.  The transport direction is only
+termwise-to-aggregate; no individual identity is inferred from an aggregate
+equality.  Under the additional equation-(3.16) premise, the exact fixed-`n`
+ambient integrals for one fixed `H0` have the actual cumulant integral as their
+`HasSum` limit.  This theorem does not sum analytically over `H0` or integrate
+the tensor-complement-weighted layer-zero aggregate.
+
+The full carrier discharges the predecessor's ambient-integrability premise,
+but it is an explicit Lean implementation choice.  Printed (5.79) does not
+identify its unsubscripted `H` with `[s]`, `H0`, or `H1`.  No generic
+proper-`H` result is obtained, and the complementary-velocity obstruction is
+not repaired.
+
+The final theorem retains the dimension, initial-law, original-flow,
+equations-(3.15)/(3.18), layer-zero truncation, and strong representation
+premises.  It is an equivalence between two conditional bound statements and
+does not prove either bound.  The existing `ENNReal.ofReal` clipping caveat
+for a negative real aggregate remains.
+
+There is no printed fixed-`n` series, pointwise contact identity,
+aggregate-to-termwise inference, factorization theorem, outer analytic `H0`
+sum, all-paper-forest equivalence, paper `L1`, complete `L1 union L2`, support
+equality, or no-isolated theorem.  Consequently the module does not prove the
+representation premise, all of signed (5.79), estimate (5.71), (5.80),
+printed (5.81), full printed (5.82), Proposition 5.18, the `B0` estimate, the
+zero-time bound itself, or Theorem 1.  Existing coefficient, ambient,
+cumulant, forest, spatial-density, Maxwellian, and `B0`/cover APIs are
+unchanged.
+
+The source has SHA-256
+`878754a16f2c5ae763f4dc83b9dbfb14b4ddd10df2a0e1d89f6103539ce6a5e0`
+and is 238 lines and 11878 bytes.  Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579H0FilteredAmbientIntegralTsum`
+and
+`Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary`.
+It has six public declarations and three private implementation declarations;
+only the six public names are registered.

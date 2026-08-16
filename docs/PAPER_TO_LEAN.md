@@ -4703,3 +4703,48 @@ and
 `Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries`.
 It has five public theorems and seventeen private implementation declarations;
 exactly the five public names enter both registries in source order.
+
+### Full-tensor ambient-series specialization at the cumulant boundary
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (3.15), p.34, and (5.74)--(5.79), p.55 | `Boltzmann.Main.Proposition518Equation579FullTensorAmbientSeriesCumulantRepresentation` | Strong supplied proposition: for every admissible `s` and `H0`, the actual restricted cumulant is AE equal to the exact canonical-H0 ambient-series sum with tensor carrier fixed to `[s]`. |
+| Equation (3.15), p.34 | `Boltzmann.Main.proposition518LayerZeroFullTensorAmbientSeriesExpansion` | Defines the finite `H0` sum of tensor complements times the exact full-tensor ambient-series expression. |
+| Equation (3.15), p.34, with the regrouping in (5.78)--(5.79), p.55 | `Boltzmann.Main.proposition518LayerZeroFullTensorAmbientSeriesExpansion_ae_eq_cumulantExpansion` | Transports the supplied per-H0 representation through the finite aggregate in the termwise-to-aggregate direction. |
+| Equation (3.16), p.34, and the particle-number series (5.74)--(5.79), p.55 | `Boltzmann.Main.hasSum_integral_fixedNFullTensorCoefficient_eq_cumulant` | Under equation (3.16) and the strong representation premise, exact fixed-n ambient integrals for one H0 have the actual cumulant integral as their `HasSum` limit. |
+| Equation (1.18), p.6, in the Proposition-5.18 rate context | `Boltzmann.Main.Proposition518LayerZeroFullTensorAmbientSeriesExpansionBound` | Defines the zero-time paper-rate bound for the specialized finite real aggregate; it does not prove the inequality. |
+| Equations (1.11), p.5, (1.18), p.6, and (3.15)/(3.18), p.34 | `Boltzmann.Main.initialSeriesZeroTimeCorrelationBound_iff_fullTensorAmbientSeriesExpansionBound` | Specializes the existing conditional Main equivalence to the actual ambient-series coefficient and full tensor carrier. |
+
+The full carrier `[s]` is fixed definitionally by a private helper.  This
+discharges the full-volume tensor-integrability premise used by the ambient
+`HasSum` theorem, but it is not an identification supplied by printed (5.79).
+In particular, no equality with `H0` or an internally summed `H1` is claimed.
+
+The representation proposition remains an explicit hypothesis.  Its left
+side depends on the restriction `z_H0`, whereas its exact canonical-filtered
+right side is still expressed on full ambient `z`.  The module consumes this
+AE identity and does not prove a factor-through theorem or an individual
+cumulant formula.  The aggregate theorem uses only the supplied
+termwise-to-aggregate direction.
+
+The `HasSum` theorem concerns one fixed `H0` and the exact Boolean fixed-`n`
+summands.  There is no printed fixed-`n` sequence, pointwise contact equality,
+outer analytic sum over `H0`, or theorem commuting the particle-number series
+with the tensor-complement-weighted layer-zero aggregate.
+
+The final equivalence retains all existing dimension, initial-law, flow,
+equations-(3.15)/(3.18), truncation, and representation premises and proves
+neither side.  The concrete certified range is not identified with all paper
+forests; no paper `L1`, complete `L1 union L2`, support equality, or
+no-isolated result is added.  This is therefore not an unconditional/full
+proof of signed (5.79), estimate (5.71), (5.80), printed (5.81), full printed
+(5.82), Proposition 5.18, the `B0` estimate, the zero-time bound, or Theorem 1.
+
+The source is frozen at 238 lines and 11878 bytes with SHA-256
+`878754a16f2c5ae763f4dc83b9dbfb14b4ddd10df2a0e1d89f6103539ce6a5e0`.
+Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579H0FilteredAmbientIntegralTsum`
+and
+`Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary`.
+It has six public declarations and three private implementation declarations;
+exactly the six public names enter both registries in source order.

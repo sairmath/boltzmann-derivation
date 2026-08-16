@@ -3933,6 +3933,93 @@ and
 It has five public theorems and seventeen private implementation declarations.
 Exactly the five public names enter the blueprint and axiom registries.
 
+## Full-tensor ambient-series cumulant-boundary freeze
+
+The source mapping is equation (1.11), printed p.5; equation (1.18), p.6;
+equations (3.15), (3.16), and the zero-layer clause of (3.18), p.34; and
+equations (5.74)--(5.79), p.55.  The full tensor carrier used below is a
+visible Lean specialization and is not an identification attributed to the
+unsubscripted `H` in printed (5.79).
+
+Exactly six public declarations are frozen, in source order:
+
+- `Boltzmann.Main.Proposition518Equation579FullTensorAmbientSeriesCumulantRepresentation`;
+- `Boltzmann.Main.proposition518LayerZeroFullTensorAmbientSeriesExpansion`;
+- `Boltzmann.Main.proposition518LayerZeroFullTensorAmbientSeriesExpansion_ae_eq_cumulantExpansion`;
+- `Boltzmann.Main.hasSum_integral_fixedNFullTensorCoefficient_eq_cumulant`;
+- `Boltzmann.Main.Proposition518LayerZeroFullTensorAmbientSeriesExpansionBound`;
+- `Boltzmann.Main.initialSeriesZeroTimeCorrelationBound_iff_fullTensorAmbientSeriesExpansionBound`.
+
+The representation declaration takes `data` and states, for every natural
+`s`, proofs `1 <= s` and `s <= parameters.A 0`, and every
+`H0 : PaperLabelSubset s`, the AE identity
+
+```text
+(fun z => data.cumulant H0.1 0 (restrictPaperConfiguration H0 z))
+  =ᵐ[volume]
+equation579H0FilteredAmbientSeriesSum data (fullPaperLabelSubset s) H0.
+```
+
+This is a strong supplied proposition.  It does not prove the identity or the
+factor-through property implicit in equating a restricted cumulant to a
+full-ambient expression.
+
+`proposition518LayerZeroFullTensorAmbientSeriesExpansion data s z` is the
+finite sum over `H0` of
+
+```text
+oneParticleTensorComplement (data.fA 0) H0.1 z *
+  equation579H0FilteredAmbientSeriesSum
+    data (fullPaperLabelSubset s) H0 z.
+```
+
+Its AE equality theorem takes the representation premise, `hs1 : 1 <= s`,
+and `hsA : s <= parameters.A 0`, and transports only from the individual
+identities to the finite aggregate.
+
+The `HasSum` theorem additionally quantifies the Proposition-3.25 dependent
+data, class enumerations, and integral realizations and takes
+`h316 : Proposition325Equation316 data classes integrals`, the global
+representation premise, `hs1`, `hsA`, and one `H0`.  Its exact summands are
+the full-ambient integrals of
+`equation579H0FilteredFixedNRealCoefficientSum` with the full tensor carrier;
+its limit is the ambient integral of the actual restricted cumulant.  It does
+not sum over `H0`.
+
+`Proposition518LayerZeroFullTensorAmbientSeriesExpansionBound data` is the
+zero-time paper-rate inequality for the specialized real aggregate.  The
+final theorem states its equivalence with
+`InitialSeriesZeroTimeCorrelationBound`, under the existing dimension,
+initial-law, original-flow, equations-(3.15)/(3.18), truncation, and strong
+representation premises.  It proves neither side.
+
+The three private declarations choose the full label subset, adapt the actual
+ambient coefficient to the generic concrete coefficient family, and transport
+the strong representation to the predecessor boundary.  No private name
+enters either registry.
+
+There is no theorem proving the representation or factor-through premise,
+identifying the printed `H` with `[s]`, `H0`, or `H1`, creating a printed
+fixed-`n` sequence, summing analytically over `H0`, identifying every paper
+forest, constructing paper `L1` or complete `L1 union L2`, or proving support
+or no-isolated properties.  The `ENNReal.ofReal` clipping caveat remains.
+
+This freeze is not an unconditional/full proof of signed (5.79), estimate
+(5.71), (5.80), printed (5.81), full printed (5.82), Proposition 5.18, the
+`B0` estimate, the zero-time bound, or Theorem 1.  Earlier APIs retain their
+signatures.
+
+The source
+`Boltzmann/Main/Proposition518Equation579FullTensorAmbientSeriesCumulantBoundary.lean`
+is frozen at 238 lines and 11878 bytes with SHA-256
+`878754a16f2c5ae763f4dc83b9dbfb14b4ddd10df2a0e1d89f6103539ce6a5e0`.
+Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579H0FilteredAmbientIntegralTsum`
+and
+`Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary`.
+It has six public declarations and three private implementation declarations;
+exactly the six public names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
