@@ -16,39 +16,41 @@ module path and namespace substituted for its old `HardSphere` example.
 ### Current checkpoint and verification status
 
 The current integration descends directly from the clean verified predecessor
-`14c676a2d2d7ace3d6c4f870441b03ae24b15bae`
-(`Route log-range ambient bounds to molecule factors`).  The new
+`cf2646de2ac51b14a70aeb5637b1283d5bd6d59e`
+(`Derive remaining-link bounds from forest carriers`).  The new
 checkpoint commit cannot truthfully record its own not-yet-known hash; after
 checkout, obtain the
 authoritative current hash with `git log -1 --oneline`.  The former starting
 point `32b9f28` is historical and is no longer a continuation point.
 
 This exact nine-path verified checkpoint adds the frozen source
-`Boltzmann/Estimates/Proposition518Equation579MoleculeRemainingForestCarrier.lean`,
+`Boltzmann/Estimates/Proposition518Equation579MoleculeRemainingEndpointForest.lean`,
 SHA-256
-`2d22bbcc33c152b79138f219424335648826214a66170c72a9bdaa6dfc8744c6`,
-136 lines and 7038 bytes, together with its umbrella import, two public
+`550ef3046c7d368cef8b5c448d90601b07d37929d4debf981b53e4e61ce0eb99`,
+234 lines and 12310 bytes, together with its umbrella import, eight public
 registrations, four audit-ledger updates, and this handoff update.
 
 On this exact staged nine-path index, the root-owned single full verification
 passed with:
 
-- 9,377 build jobs;
-- 721 umbrella modules and 722 trust-audited Lean files;
-- a 721-module/1,363-internal-edge import DAG;
-- 4,774 axiom-audited declarations using only `Classical.choice`,
+- 9,378 build jobs;
+- 722 umbrella modules and 723 trust-audited Lean files;
+- a 722-module/1,364-internal-edge import DAG;
+- 4,782 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 6,927 blueprint declarations;
+- 6,935 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
 - a clean generated/dependency gate 10.
 
-These counts come from that single staged full verification run, not from the
-predecessor or from source-local and pre-staging static checks.
+These counts come from this checkpoint's single staged full verification run,
+not from the predecessor or from source-local and pre-staging static checks.
 
 The immediate predecessor milestones leading into this checkpoint are:
 
+- `cf2646d` -- derive the remaining-link cardinality and AE molecule-factor
+  bound from a supplied abstract forest carrier and edge equivalence;
 - `14c676a` -- derive the uniform ambient scalar from the logarithmic particle
   range and route it into the conditional molecule-factor consumer;
 - `4a6e080` -- consume a supplied uniform ambient scalar together with the
@@ -137,6 +139,11 @@ of printed pages 54--56:
 16. an explicit remaining-forest carrier theorem which derives the raw
     complement-cardinality bound from a supplied `L1` forest on `H1`, together
     with a direct AE scalar-to-molecule consumer using that realization.
+17. an actual-endpoint refinement whose edges are definitionally the literal
+    remaining molecule links, whose endpoint bridge recovers their exact
+    `linkLines`, and whose conditional realization requires an embedding of
+    the incident-line support into `H1` plus foresthood of that concrete
+    multigraph.
 
 The eighth item removes the former realization, specification, and forest
 premises under one visible implementation convention.  It does not prove
@@ -161,9 +168,14 @@ all common later analytic data are fixed, without moving a configuration or
 unproved data family before `epsilon0`.  It still constructs neither the
 molecule bridge nor its complement-cardinality witness.  The sixteenth now
 derives that numeric witness from a supplied forest and finite-carrier
-equivalence, but constructs neither of those representation inputs.  None of
-these checkpoints restores a sign, identifies an individual cumulant, proves
-Proposition 5.18, or proves the zero-time analytic bound.
+equivalence, but constructs neither of those representation inputs.  The
+seventeenth removes the arbitrary edge carrier and equivalence: it preserves
+actual remaining-link identities, exact endpoint incidence, and parallel
+multiplicity.  It still requires the incident-support embedding and forest
+proof, proves no surjectivity or support equality, and does not identify its
+graph with the paper's `L1`.  None of these checkpoints restores a sign,
+identifies an individual cumulant, proves Proposition 5.18, or proves the
+zero-time analytic bound.
 
 ### Exact remaining blockers
 
@@ -194,11 +206,16 @@ Proposition 5.18, or proves the zero-time analytic bound.
    molecule factor.  The new Main log-range wrapper constructs that ambient
    bound uniformly in the configuration under one earlier threshold, while
    retaining the later equation-(3.16), cover, and initial-data inputs.  It
-   does not supply a bridge inhabitant.  The new remaining-forest carrier can
-   derive the complement-cardinality proof from a supplied `L1` forest on
-   `H1` and an equivalence from remaining molecule links to its edge carrier.
-   It does not construct that forest or equivalence, identify endpoints,
-   build `L1 union L2`, or alter the downstream raw-cardinality signatures.
+   does not supply a bridge inhabitant.  The abstract remaining-forest carrier
+   can derive the complement-cardinality proof from a supplied `L1` forest and
+   edge equivalence.  The actual-endpoint refinement now removes that
+   arbitrary carrier and equivalence: its edges are literally the remaining
+   molecule links, and forgetting support proofs recovers their exact
+   `linkLines` endpoints.  It still requires an injective placement of the
+   incident-line support into `H1` and foresthood of the resulting multigraph;
+   it constructs neither, does not prove the embedding is onto, does not
+   identify this graph with the paper's `L1`, and does not build
+   `L1 union L2`.  Downstream raw-cardinality signatures remain unchanged.
    The route also drops the allowed factors and already takes an absolute
    multiplier, so the paper's complete `L`, signed sum over outputs and
    retained subsets, and initial cumulant remain unconnected.
@@ -228,25 +245,19 @@ Proposition 5.18, or proves the zero-time analytic bound.
 
 ### Recommended continuation
 
-The next premise-removing milestone is an actual fixed-summand/cumulant
-consumer, not a theorem obtained by merely substituting
-`H := h0Candidate` in the two-carrier magnitude bound.  The selected and
-allowed physical products, selected weighted scalar majorant, and a common
-tensor/external/ambient magnitude consumer for one concrete output are now
-available.  The molecule subcarrier structure and its conditional theorems
-are also available, and the new conditional consumer absorbs both the scalar
-and ambient series when a uniform `hambient` is supplied.  The new Main
-wrapper now supplies `hambient` from the exact logarithmic range without
-changing its threshold dependencies.  The next layer-safe premise-removing
-step is therefore an actual construction of the molecule subcarrier bridge
-together with the `L1` forest and remaining-edge equivalence now sufficient
-for its complement-cardinality proof.  That construction must relate the
-forest endpoints physically to the molecule links and to the concrete `L2`,
-rather than adding another wrapper around the conditional theorem.
-Independently, a true signed printed summand may be defined while keeping
-those witnesses explicit.  It must then assemble the finite signed sum over
-concrete outputs and retained subsets, targeting an exact relationship to the
-actual layer-zero cumulant before any absolute-value majorant is taken.
+The next premise-removing milestone is an actual construction of the
+incident-line embedding into `H1` and foresthood for the concrete
+remaining-link endpoint multigraph, not another wrapper around the new
+conditional realization.  That construction must relate the actual endpoint
+support to the concrete selected `L2` and the complete paper union without
+silently asserting `p(L1) = H1` or identifying the independent tensor
+carriers.  If this representation route remains blocked, the independent
+next target is an actual fixed-summand/cumulant consumer, not a theorem
+obtained merely by substituting `H := h0Candidate` in the two-carrier
+magnitude bound.  Such a consumer must keep the embedding/forest and carrier
+identification premises visible, assemble the finite signed sum over concrete
+outputs and retained subsets, and target an exact relationship to the actual
+layer-zero cumulant before taking an absolute-value majorant.
 
 The consumer must retain the paper's unresolved tensor-carrier choice as a
 visible equality or representation premise, preserve the full configuration

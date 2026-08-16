@@ -3902,3 +3902,47 @@ The source is frozen at 136 lines and 7038 bytes with SHA-256
 `2d22bbcc33c152b79138f219424335648826214a66170c72a9bdaa6dfc8744c6`.
 It has two direct imports, two public theorems, and no private declaration;
 exactly the two public names enter both registries.
+
+### Actual endpoint forest for the remaining molecule links
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.77), printed page 55, and the `L1` forest introduced after equation (5.82), printed page 56 | `Boltzmann.Estimates.equation579MoleculeRemainingIncidentLineFinset` and `Boltzmann.Estimates.Equation579MoleculeRemainingIncidentLine` | Exact finite support and subtype of actual molecule lines incident to literal links outside the selected subcarrier. |
+| The same `L1` carrier interpretation | `Boltzmann.Estimates.equation579MoleculeRemainingLinkLineEndpoints` | Restricts each actual remaining link's exact `linkLines` pair to its incident-line support. |
+| Representation bridge for the implementation carrier | `Boltzmann.Estimates.equation579MoleculeRemainingLinkLineEndpoints_map_subtypeVal` | Mapping the restricted endpoint pair by `Subtype.val` recovers the original molecule endpoint pair exactly. |
+| The supplied `L1` forest in the last paragraph after (5.82) | `Boltzmann.Estimates.equation579MoleculeRemainingInitialLinkGraph` and `Boltzmann.Estimates.Equation579MoleculeRemainingEndpointForestRealization` | Given an embedding of the actual incident-line support into the literal `H1` label subtype, constructs a multigraph with the actual remaining links as edges and packages foresthood as an explicit premise. |
+| The bound `|L1| <= |H1|` used after (5.82) | `Boltzmann.Estimates.remainingInitialLinks_card_le_H1_of_endpointForest` | Derives the exact remaining-link cardinality bound from foresthood of that actual endpoint multigraph, with no arbitrary edge carrier or carrier equivalence. |
+| Equation (5.72), printed page 54, the selected `L2` product in (5.77), and the final comparison after (5.82) | `Boltzmann.Estimates.rpow_mul_selectedCloseProduct_ae_le_initialLinkFactor_of_endpointForest` | For an explicit all-link boundary convention and `0 < epsilon <= 1`, obtains the inherited AE bound of the scalar-times-selected-close product by the actual complete molecule initial-link factor. |
+
+The implicit common data are `d`, `s`, literal `H1`, one certified concrete
+unordered Penrose output, molecule data, its well-formedness proof, and a
+normalized line labeling.  Every representation object is relative to the
+explicit selected-subcarrier bridge.  The realization then contains an
+embedding from the exact remaining-incident line subtype into
+`{label : Nat // label in H1}` and foresthood of the resulting graph.  Its
+edge type is definitionally the remaining molecule-link subtype; its endpoint
+map is the actual `linkLines` pair transported through the embedding.
+
+This is an exact implementation bridge, not an identification with a
+paper-selected `L1`.  The embedding may omit labels of `H1`, foresthood is
+supplied rather than derived from molecule well-formedness, and neither
+`p(L1) = H1` nor a no-isolated property follows.  Loops cannot satisfy the
+forest premise, while parallel links remain distinct edges.  Empty carriers
+are supported; empty or singleton `H1` forces the remaining edge carrier to
+be empty under the realization.
+
+The preceding abstract forest-carrier API remains valid and unchanged; this
+checkpoint removes only its arbitrary edge type and external carrier
+equivalence.  It does not construct the selected bridge, endpoint embedding,
+forest proof, molecule, labeling, configuration map, boundary convention,
+paper `L1` or `L2`, their union, or `H0`.  It provides no physical
+endpoint-distance statement beyond earlier selected-link premises.  Contact
+remains AE, and no sign, allowed-far factor, tensor, external/cross/ambient
+factor, signed equation (5.79), output or subset sum, cumulant, printed
+equation (5.81), Proposition 5.18, zero-time estimate, threshold, Main
+endpoint, or Theorem 1 follows.
+
+The source is frozen at 234 lines and 12310 bytes with SHA-256
+`550ef3046c7d368cef8b5c448d90601b07d37929d4debf981b53e4e61ce0eb99`.
+It has one direct import, eight public declarations, and one private theorem;
+exactly the eight public names enter both registries.

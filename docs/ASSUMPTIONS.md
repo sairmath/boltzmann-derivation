@@ -5179,3 +5179,53 @@ The source has SHA-256
 `2d22bbcc33c152b79138f219424335648826214a66170c72a9bdaa6dfc8744c6`
 and is 136 lines and 7038 bytes.  It has two direct imports, two public
 theorems, and no private declaration; only the public theorems are registered.
+
+## The actual-endpoint forest removes a representation premise, not foresthood
+
+The eight public declarations in
+`Proposition518Equation579MoleculeRemainingEndpointForest` are definitions,
+an exact endpoint transport theorem, a conditional realization structure,
+and two ordinary proved consumers.  They add no axiom.  Relative to an
+explicit selected-subcarrier bridge, the incident-line finset contains
+exactly those actual molecule lines occurring in `linkLines` for literal
+remaining links.  The endpoint transport theorem states that forgetting the
+support proofs recovers the original `Sym2` endpoint pair.
+
+The constructed multigraph needs one later
+`lineEmbedding : RemainingIncidentLine -> H1` that is injective.  Its edges
+are definitionally the actual remaining molecule links, and its endpoints
+are the exact attached `linkLines` pairs mapped by that embedding.  The
+`Equation579MoleculeRemainingEndpointForestRealization` structure additionally
+requires `IsForest` for this graph.  Neither the embedding nor foresthood is
+an inferred project assumption: both remain explicit fields supplied by the
+caller.
+
+`remainingInitialLinks_card_le_H1_of_endpointForest` derives only the exact
+cardinality inequality from those fields.  The AE factor theorem additionally
+requires an explicit all-link boundary convention and exactly positive
+epsilon with `epsilon <= 1`; it introduces no dimension, nonempty-carrier, or
+positive-particle premise.  It consumes the same selected-subcarrier bridge
+and produces the already established scalar-times-selected-close comparison
+with the actual complete molecule initial-link factor.
+
+This checkpoint removes the previous arbitrary edge type and separate
+remaining-link equivalence, but the older generic theorems and all downstream
+signatures remain unchanged.  The support embedding need not be onto `H1`.
+No support equality, no-isolated property, paper `L1`, paper `L2`, complete
+union, `H0`, molecule construction, bridge construction, map regularity, or
+pointwise contact convention is assumed or obtained.  Foresthood is not a
+consequence of `MoleculeData.WellFormed`; a diagonal endpoint pair would be a
+loop and cannot satisfy the premise.
+
+No sign, allowed-far product, density tensor, external/cross/ambient factor,
+signed summand, sum, integral, cumulant, printed (5.81), Proposition 5.18,
+`B0` conclusion, epsilon threshold, zero-time estimate, Main endpoint, or
+Theorem 1 is assumed or proved.  The next open boundary is the actual
+construction of the line embedding and forest proof together with their
+physical relation to the concrete `L2` and complete paper link union.
+
+The source has SHA-256
+`550ef3046c7d368cef8b5c448d90601b07d37929d4debf981b53e4e61ce0eb99`
+and is 234 lines and 12310 bytes.  It has one direct import, eight public
+declarations, and one private theorem; only the public declarations are
+registered.
