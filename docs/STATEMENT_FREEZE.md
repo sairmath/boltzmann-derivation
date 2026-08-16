@@ -2430,9 +2430,12 @@ volume.
 The left side is the existing fixed-Penrose tensor-carrier magnitude series
 with concrete data.  The right side is exactly the initial-density tensor on
 `H` times `ENNReal.ofReal` of the weighted selected-edge product times the
-unchanged external/ambient coverage series on `H1`.  One dependency record
-supplies the same epsilon and initial density to every occurrence.  Neither
-finite product is removed or bounded by one.
+unchanged external/ambient coverage series on `H1`.
+`parameters.epsilon` belongs to
+`parameters : Proposition325Parameters`, while the initial density belongs
+to `data : Proposition325Dependencies d parameters`.  The dependent index
+keeps them in one compatible parameter slice.  Neither finite product is
+removed or bounded by one.
 
 The independent carrier order `H`, `H1` is part of the freeze.  No `H0`,
 support union, or equality among those carriers is introduced.  The weighted
@@ -2453,10 +2456,69 @@ zero-time result, Main endpoint, or Theorem 1 is frozen.
 
 The source
 `Boltzmann/Estimates/Proposition518Equation579ConcreteWeightedTensorConsumer.lean`
-is frozen at 151 lines and 7863 bytes with SHA-256
-`2bb68c10943503bfb8d140e1a44a56e4bfc2686e2dcc7db64b8ba42263d00564`.
+is frozen at 154 lines and 8021 bytes with SHA-256
+`820b776b425a14d3dad4c76242af1c884036e28342c6985c38db59a8d190ae68`.
 It has two direct imports, one public theorem, and no private declaration.
 Exactly the public name above enters the blueprint and axiom registries.
+
+## Conditional molecule-link subcarrier freeze
+
+The source mapping is equation (5.72) on printed page 54, the selected forest
+factor in equations (5.77)--(5.79) on printed page 55, and the last scalar
+comparison in equation (5.82) on printed page 56, with `upsilon` as fixed in
+equation (3.9).  This checkpoint freezes exactly three public declarations:
+
+- `Boltzmann.Estimates.Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge`;
+- `Boltzmann.Estimates.Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge.initialLinkFactor_eq_remaining_mul_weightedSelectedFactor`;
+- `Boltzmann.Estimates.Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge.rpow_mul_selectedCloseProduct_ae_le_initialLinkFactor`.
+
+The structure fixes implicit `d` and `s`, a literal retained subset `H1`, one
+output certified in the concrete unordered Penrose range, a `MoleculeData`,
+its `WellFormed` proof, and a `NormalizedLineLabeling`.  Its fields are a
+finite selected-link subset, an equivalence from the certified selected-edge
+subtype to that link subtype, a map from `PaperConfiguration d s` to the
+molecule configuration space, and pointwise equality of every selected
+initial-link distance with the concrete paper edge distance.  These fields
+are representation premises, not constructed witnesses.
+
+For a supplied bridge, arbitrary link-boundary convention, real epsilon, and
+paper configuration, the first theorem states the exact equality between the
+complete `initialLinkFactor` and the complementary-link product multiplied by
+the transported selected weighted product.  It introduces no positivity or
+smallness premise.
+
+The second theorem keeps the bridge and boundary convention first, then takes
+`0 < epsilon`, `epsilon <= 1`, and the exact natural-cardinality premise that
+the complement of `selectedLinks` in `linkFinset` has cardinality at most
+`H1.card`.  Its conclusion is an almost-everywhere inequality on
+`PaperConfiguration d s`: the literal real power
+`epsilon^(initialLinkUpsilon d * (H1.card : Real))` times the concrete
+selected non-strict close product is at most the complete molecule
+initial-link factor evaluated after the bridge's configuration map.
+
+The scalar factor and AE qualifier are frozen and may not be removed.  The
+result does not imply that the bare weighted-selected product in the earlier
+two-carrier magnitude consumer is bounded by the complete molecule factor.
+It does not construct the bridge or cardinality witness, identify selected
+links with paper `L2`, identify complementary links with `L1`, construct
+`L1 union L2`, choose `H` or `H0`, or prove any forest-support or no-isolated
+claim.  The configuration map has no frozen measurability or
+measure-preserving property, and the page-54 `x` versus page-55 `z` notation
+remains unresolved.
+
+No allowed-far product, sign, tensor, external, cross, ambient, output-sum, or
+retained-subset-sum factor is added.  No signed equation (5.79), printed
+estimate (5.81), individual cumulant identity, Proposition 5.18, `B0`
+estimate, threshold, zero-time statement, Main endpoint, or Theorem 1 is
+frozen.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579UnorderedPenroseMoleculeInitialLinkSubcarrier.lean`
+is frozen at 280 lines and 13925 bytes with SHA-256
+`f745edeff424faf95c0c668ff0b3bfcb9b1c066bc65bfd6d23ad05f0e5cf9409`.
+It has two direct imports, three public declarations, and three private
+implementation theorems.  Exactly the three public names above enter the
+blueprint and axiom registries.
 
 ## Freeze protocol
 

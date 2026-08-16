@@ -19,12 +19,15 @@ output, and physical close event.  It then consumes the equation-(5.72)
 weighted-selected theorem to replace the selected close product almost
 everywhere by the weighted product on exactly the same selected-edge subtype.
 
-The parameter epsilon and initial density on both sides come from one
-`Proposition325Dependencies` record.  The equation-(3.16) realization remains
-the explicit premise `h316`.  The caller also supplies one deterministic
-contact convention for each concrete selected edge and proves the same
-parameter epsilon positive.  Empty tensor and selected carriers, dimension
-zero, and particle number zero remain included; no `epsilon < 1`, nonoverlap,
+The parameter epsilon on both sides is `parameters.epsilon` from the supplied
+`Proposition325Parameters`.  The initial density comes from
+`data : Proposition325Dependencies d parameters`; that dependent index keeps
+the two inputs in one compatible parameter slice.  The equation-(3.16)
+realization remains the explicit premise `h316`.  The caller also supplies
+one deterministic contact convention for each concrete selected edge and
+proves the same parameter epsilon positive.  Empty tensor and selected
+carriers, dimension zero, and particle number zero remain included; no
+`epsilon < 1`, nonoverlap,
 measurability, integration, or additional dimension premise is inserted.
 
 The conclusion is almost everywhere, not pointwise.  Contact-boundary
