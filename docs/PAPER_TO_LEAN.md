@@ -5161,3 +5161,45 @@ is frozen at 142 lines and 7211 bytes with SHA-256
 Its sole direct import is the canonical-`H0` spatial-density/log-range
 capstone.  It has three public declarations and no private declaration;
 exactly the three public names enter both registries in source order.
+
+### Nonempty canonical-`H0` cumulant magnitude consumer
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The individual initial cumulant entering equations (5.79)--(5.82), printed pages 55--56 | `Boltzmann.Main.Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt` | Records, as an explicit premise at one target, `H0` nonempty together with the AE equality from the actual restricted initial cumulant to the corrected ambient series with both carriers equal to `H0`. |
+| Equation (3.16), printed page 34, and the molecule factors used toward equation (5.82), printed page 56 | `Boltzmann.Main.equation579H0FAZeroCumulantMoleculeMajorant` | Multiplies the literal real `f^A(0)` tensor on `H0` by the finite sum of actual complete molecule factors converted from supplied bottom-forest sources. |
+| The nonempty terms of equation (3.15), printed page 34 | `Boltzmann.Main.proposition518LayerZeroNonemptyCumulantMajorant` | Forms the finite sum of the absolute complementary tensor times an arbitrary termwise majorant, filtered to nonempty `H0`. |
+| Equations (5.79)--(5.82), printed pages 55--56 | `Boltzmann.Main.exists_pos_abs_cumulant_ae_le_H0FAZeroTensorMoleculeMajorant` | Under the one-target representation, equation-(3.16) data, dependent sources, and a finite primitive spatial-density bound, transfers the logarithmic-range threshold to the actual individual cumulant. |
+| Equation (3.15), printed page 34 | `Boltzmann.Main.layerZeroCumulantExpansionGapL1_le_majorantIntegral` | Uses `E_empty = 1` and supplied bounds only for nonempty targets to control the extended `L1` norm of the finite layer-zero expansion after its empty tensor is removed. |
+| Equations (1.18), (3.15), (3.16), and (3.18), printed pages 6 and 34 | `Boltzmann.Main.correlationErrorL1_zero_le_H0MajorantIntegral_add_excludedOverlap` | Transports the same generic nonempty termwise bounds to the genuine generated zero-time correlation error and retains the separate product mass outside the hard-core domain. |
+
+The representation predicate is a boundary assumption, not a theorem that
+the corrected series is the paper cumulant.  Its nonempty conjunct means the
+individual threshold requests neither a representation nor a source family
+for the empty subset.  The finite consumer likewise filters to nonempty
+targets and uses the independent empty-cumulant convention for the removed
+term.
+
+Fixed `d`, `L`, finite `rho`, and their side conditions precede the individual
+threshold.  The parameter record, equation-(3.16) data, `1 <= s`, logarithmic
+range, represented `H0`, dependent sources, and spatial-density premise remain
+later.  The generic `L1` and zero-time consumers are separate declarations:
+the module does not assemble a source family for every nonempty target into
+either integral bound.
+
+The generic-majorant integral is an extended nonnegative integral and may
+equal infinity.  Probability normalization makes the excluded-overlap product
+mass finite and at most `1`, but supplies no epsilon-small rate.  This
+checkpoint does not construct the per-target representation, source family,
+or density bound; validate printed (5.81); prove complete (5.82), Proposition
+5.18, the missing `B0` estimate, an epsilon-small excluded-overlap estimate,
+the zero-time epsilon rate, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer.lean`
+is frozen at 397 lines and 19212 bytes with SHA-256
+`e03ca830a288f7d25751bb329efa055d2cc4c38910c7ad44796e53dd42794fbb`.
+Its three direct imports are the correlation-error bridge, the layer-zero
+cumulant-expansion boundary, and the canonical-`H0` `f^A(0)` specialization.
+It has six public and five private declarations; exactly the six public names
+enter both registries in source order.

@@ -15147,3 +15147,53 @@ counts are 9,408 build jobs, 752 umbrella modules, 753 trust-audited Lean
 files, a 752-module/1,419-internal-edge DAG, 4,897 axiom declarations, and
 7,050 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: consume nonempty canonical-`H0` bounds at the actual cumulant
+
+The new Main source
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer.lean`
+introduces an explicit representation proposition at one target `H0`.  It is
+definitionally the conjunction of `H0.1.Nonempty` and the AE equality between
+the actual restricted initial cumulant and the corrected ambient series with
+both tensor and target carriers equal to that same `H0`.  This premise is not
+derived from equation (3.15) or any aggregate equality.
+
+The source-facing individual threshold now transfers the frozen canonical-
+`H0` `f^A(0)` tensor-molecule estimate across that exact representation.  For
+fixed `d`, `L`, and finite primitive density constant `rho`, one epsilon
+threshold works for every later equation-(3.16) realization, nonempty
+logarithmic sector, represented target, dependent bottom-forest source family,
+and concrete spatial-density premise.  The conclusion is an AE bound for the
+actual individual cumulant by the literal `f^A(0)` tensor times the finite sum
+of actual complete molecule factors.
+
+A separate generic finite consumer filters equation (3.15) to nonempty
+subsets.  Its private proof removes the empty term with
+`Proposition325EmptyCumulant`, so the public extended-`L1` theorem assumes
+termwise bounds only for nonempty targets.  The final theorem then uses the
+equation-(3.15)/(3.18) layer-zero interfaces, equation (3.16), and the
+initial-law and flow bridges to bound the genuine generated zero-time
+correlation error by the nonempty-majorant integral plus the literal product
+mass outside the hard-core domain.
+
+This is not yet the Proposition-5.18 rate.  The generic-majorant integral may
+be infinite.  Probability normalization makes the excluded-overlap product
+mass finite and at most `1`, but gives no epsilon-small estimate.  The source
+neither supplies a represented source family for all nonempty targets nor
+bounds the majorant integral by the requested rate.  It constructs no
+representation, molecule source, or `B0` density bridge; validates no printed
+(5.81); and proves no complete (5.82), Proposition 5.18, zero-time epsilon
+rate, or Theorem 1.
+
+The source SHA-256 is
+`e03ca830a288f7d25751bb329efa055d2cc4c38910c7ad44796e53dd42794fbb`;
+the file has 397 lines and 19212 bytes, three direct imports, six public
+declarations, and five private declarations.  Exactly the six public names
+enter both registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `832a86b452c1d3a190a67ddc22ecd30ded9b73f7`.  Its projected
+counts are 9,409 build jobs, 753 umbrella modules, 754 trust-audited Lean
+files, a 753-module/1,422-internal-edge DAG, 4,903 axiom declarations, and
+7,056 blueprint declarations.  These remain projections until the root-owned
+staged full verification.

@@ -6683,3 +6683,64 @@ and is 142 lines and 7211 bytes.  Its sole direct import is the canonical-`H0`
 spatial-density/log-range capstone.  It has three public declarations and no
 private declaration; exactly the three public names are registered in source
 order.
+
+## The nonempty canonical-`H0` cumulant consumer adds no representation axiom
+
+The six public declarations in
+`Proposition518Equation579H0FAZeroCumulantMagnitudeConsumer` are ordinary
+proved definitions or theorems and add no project axiom.  Five finite-set and
+aggregate proof helpers remain private and are absent from both declaration
+registries.
+
+`Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationAt`
+is an explicit proposition supplied at one target `H0`.  Definitionally it
+contains both `H0.1.Nonempty` and the almost-everywhere equality between the
+actual restricted initial cumulant and
+`equation579H0FilteredAmbientSeriesSum data H0 H0`.  The module does not prove
+this proposition, infer it from equation (3.15), reverse an aggregate
+identity, or require it for the empty subset.
+
+`equation579H0FAZeroCumulantMoleculeMajorant` is exactly the literal real
+`f^A(0)` tensor on `H0` times the finite sum of converted complete molecule
+initial-link factors supplied by the dependent bottom-forest source family.
+The individual threshold fixes `d`, `L`, a primitive finite `rho`, and their
+side conditions before one positive epsilon threshold.  Only afterwards come
+the compatible parameter record, dependency record, class and integral
+realizations, equation-(3.16) premise, nonempty logarithmic sector, represented
+`H0`, source family, and `AESpatialDensityBound`.  It uses the supplied
+representation only from the actual cumulant toward the corrected series and
+retains the same `parameters.epsilon`.
+
+The generic
+`proposition518LayerZeroNonemptyCumulantMajorant` filters the finite equation-
+(3.15) subset sum by `H0.1.Nonempty`.  Its public extended-`L1` consumer needs
+termwise majorants only on that filter.  The private proof uses the separate
+`Proposition325EmptyCumulant` premise to remove the empty term exactly, so no
+empty-subset representation or molecule source is smuggled into the finite
+aggregate.
+
+The final consumer combines equations (3.15), (3.18), the layer-zero
+truncation match, equation (3.16), and the initial-law and original-flow
+bridges.  It bounds the genuine generated zero-time correlation error by the
+integral of the finite nonempty-cumulant majorant plus the literal product
+mass outside the hard-core domain.  Finiteness of the product density is
+derived pointwise from the initial law's real representation.
+
+The generic-majorant integral is not proved measurable, integrable, finite,
+or small and may equal `top`.  The excluded-overlap product mass is finite and
+at most `1` by probability normalization, but no epsilon-small rate is proved
+for it.  The source does not combine the individual threshold with a family
+of termwise premises, construct a representation or bottom-forest source,
+derive spatial density from `B0`, validate printed equation (5.81), prove
+complete equation (5.82), close Proposition 5.18, prove the zero-time epsilon
+rate, or establish Theorem 1.
+
+The source map is equation (1.18), printed page 6; equations (3.15), (3.16),
+and (3.18), printed page 34; and equations (5.79)--(5.82), printed pages
+55--56.  The source has SHA-256
+`e03ca830a288f7d25751bb329efa055d2cc4c38910c7ad44796e53dd42794fbb`
+and is 397 lines and 19212 bytes.  Its three direct imports are the
+correlation-error bridge, the layer-zero cumulant-expansion boundary, and the
+canonical-`H0` `f^A(0)` specialization.  It has six public declarations and
+five private declarations; exactly the six public names are registered in
+source order.
