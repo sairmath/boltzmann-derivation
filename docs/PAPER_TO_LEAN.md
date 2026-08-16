@@ -4528,3 +4528,49 @@ and
 `Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseH0FilteredSignedSum`.
 It has seven public declarations and six private implementation theorems;
 exactly the seven public names enter both registries in source order.
+
+### Full-ambient measurability of the fixed-n real coefficient
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The retained-tail integral in (5.75) and the common coefficient in (5.79), printed page 55 | `Boltzmann.Estimates.measurable_equation579FixedNTailCoverageIntegral` | Proves measurability in the full ambient retained configuration for the native fixed-`n` tail coverage integral; the joint ambient-and-tail integrand theorem is private. |
+| Equation (3.16), printed page 34, and the common fixed-`n` coefficient in (5.79), printed page 55 | `Boltzmann.Estimates.measurable_equation579FixedNRealCoefficient` | Uses the explicit equation-(3.16) bridge to prove full-ambient measurability of the real coefficient for fixed independent `H`, fixed `n`, and fixed `H1`. |
+| The particle-number assembly in (5.74)--(5.79), printed page 55 | `Boltzmann.Estimates.measurable_tsum_equation579FixedNRealCoefficient` | Proves measurability of the pointwise real `tsum` for fixed `H` and `H1`; it does not interchange that sum with an ambient integral. |
+
+The tail-integral theorem quantifies implicit `d`, `s`, and `n`, followed by
+explicit `H1`, epsilon, and a normalized one-particle density.  It needs no
+equation-(3.16) premise.  The coefficient theorem quantifies the dependent
+Proposition-3.25 data implicitly and then takes explicit `h316`, `H`, `n`,
+and `H1`.  The `tsum` theorem has the same dependent inputs, explicit `h316`,
+`H`, and `H1`, with the particle number bound by the series.
+
+This closes the previously recorded full-ambient measurability gap for the
+tail scalar, each fixed-sector coefficient, and their pointwise sum.  The
+implementation also proves the ambient-and-tail integrand jointly measurable
+before applying the parameter-integral theorem.  It does not prove ambient
+integrability, dominated convergence, uniform control, or a sum--integral
+interchange.  The `tsum` measurability theorem does not itself supply
+summability, which remains an independent predecessor result.
+
+The tensor carrier `H` remains independent of `H0` and `H1`, and the full
+ambient configuration is not replaced by or proved to factor through
+`z_H0`.  No theorem here establishes measurability of the canonical-`H0`
+signed sums, uses the printed-factor contact identity, identifies an
+individual cumulant, or represents all paper forests.  There is no paper
+`L1`, complete `L1 union L2`, support equality, or no-isolated result.
+
+The literal real epsilon exponent and printed `f^A(0)` tail-integrand display
+are not exported.  Hence this is not full signed (5.79), estimate (5.71),
+(5.80), printed (5.81), full printed (5.82), Proposition 5.18, the `B0`
+estimate, a zero-time bound, or Theorem 1.  Equations (5.70)--(5.72) on
+printed page 54 and the later steps on pages 55--56 remain open.  Existing
+coefficient, summability, canonical-`H0`, cumulant-boundary, forest,
+spatial-density, Maxwellian, and `B0`/cover declarations retain their
+signatures.
+
+The source is frozen at 279 lines and 12034 bytes with SHA-256
+`83092fed966f904584c08398a97073a98b9f89daf6269130bfebd980c33f2944`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient`.  It has
+three public theorems and nine private implementation declarations; exactly
+the three public names enter both registries in source order.
