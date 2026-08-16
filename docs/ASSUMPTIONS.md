@@ -6334,3 +6334,55 @@ and is 214 lines and 10463 bytes.  Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest`.
 It has two public theorems and one private implementation theorem; only the two
 public names are registered.
+
+## The corrected canonical majorant aggregates only under explicit molecule premises
+
+The five public declarations in
+`Proposition518Equation579H0RestrictedMoleculeAggregate` are ordinary proved
+definitions or theorems and add no project axiom.  The representation
+structure records, for one fixed retained carrier `H1` and one certified
+output `F`, caller-supplied molecule data, well-formedness, normalized labels,
+the selected-link equivalence and configuration map, a boundary convention on
+all molecule links, and an endpoint-forest realization.
+
+The dependent family is required only after a proof that the concrete
+`h0Candidate` equals the fixed `H0`.  The pulled-back boundary definition uses
+`.near` on every false filter branch, but the complete summand on such a branch
+is zero.  The target sum retains both literal finite carriers and evaluates
+each actual `Molecule.initialLinkFactor` at the corresponding explicit
+`bridge.configurationMap z`.
+
+The analytic coefficient estimate is a separate premise for every
+`H1 subset H0` and every local configuration.  It bounds the existing real
+corrected coefficient by
+`parameters.epsilon ^ (initialLinkUpsilon d * |H1|)`.  The module does not
+derive this premise, does not infer a native `ENNReal` bound from its `Real`
+form, and does not alter the existing `ENNReal.toReal` behavior.  The tensor
+carrier `H` remains independent of `H0`, with only the visible premise
+`H subset H0`, and every factor uses the same `parameters.epsilon`.
+
+The first comparison applies the supplied coefficient estimate and the
+pointwise weighted-selected-factor absorption separately on each retained
+branch, then passes those facts through the two finite sums.  The second
+comparison composes that pointwise result with the existing almost-everywhere
+close-to-weighted theorem.  No aggregate identity is used to infer a termwise
+statement.
+
+The module constructs no molecule family, bridge, boundary, endpoint forest,
+paper `L1`, or equivalence with all paper forests.  It proves no locality,
+measurability, integrability, or sum-integral theorem for the molecule-factor
+sum.  It does not restore allowed-far factors or cancellation, prove full
+signed (5.79), complete (5.82), estimate (5.71), a cumulant representation,
+Proposition 5.18, the missing `B0` estimate, the zero-time bound, or Theorem 1.
+
+The source map is equation (5.72), printed page 54; the selected carrier and
+canonical organization in (5.77) and (5.79), printed page 55; and the
+scalar-times-selected-factor absorption in the final lines around (5.82),
+printed page 56.  The source has SHA-256
+`f05ec27cf3951e3df34c522398b285bb5c94231c89047f078922ea1a802e913e`
+and is 290 lines and 14265 bytes.  Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant`
+and
+`Boltzmann.Estimates.Proposition518Equation579MoleculeWeightedSelectedFactor`.
+It has five public declarations and no private declaration; exactly the five
+public names are registered in source order.
