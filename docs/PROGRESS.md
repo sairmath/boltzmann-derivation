@@ -13192,3 +13192,62 @@ has SHA-256
 285 lines, and 13183 bytes.  It has three direct imports, four public
 declarations, and seven private implementation declarations; only the four
 public names are registered.
+
+## The concrete selected-close product now has its weighted scalar majorant
+
+Equation (5.72) on printed page 54 assigns value `1` on the non-strict near
+branch and the weighted scalar
+`initialLinkFarFactor d epsilon = Real.rpow epsilon (initialLinkUpsilon d)` on the
+non-strict far branch.  The concrete physical-factor checkpoint above had
+specialized the selected product in (5.77)--(5.79), but had no theorem
+comparing that zero-one close product with the weighted equation-(5.72)
+factor.  The new
+`Proposition518Equation579UnorderedPenroseWeightedSelectedFactor` checkpoint
+closes exactly that scalar-product seam.
+
+For a literal `H1`, one certified output of the concrete unordered
+specification, and an independently chosen deterministic contact convention
+on each member of the exact selected-edge subtype,
+`equation579UnorderedPenroseSelectedCloseProduct_ae_le_weightedSelectedFactor`
+proves almost everywhere that the selected non-strict close-indicator product
+is at most the product of `initialLinkDistanceFactor` on the same selected
+edges.  `Finset.prod_attach` supplies the exact finset/subtype reindexing, so
+edge multiplicities and the selected carrier are unchanged.
+
+The proof first uses the `.near` equality convention.  Its scalar bound is
+pointwise: the close indicator and weighted factor are both `1` on the near
+branch, while outside the close event the indicator is zero and positivity of
+the far factor suffices.  Positive epsilon then makes all deterministic
+contact conventions agree almost everywhere, and finiteness transports that
+equality to the selected product.  The final theorem is therefore valid for
+every supplied convention but remains AE, not pointwise, at contact.
+
+The exact quantifier order is `{d s}`, `H1`, the concrete certified output,
+the per-selected-edge boundary function, epsilon, and `0 < epsilon`.  Empty
+selected carriers, formal dimension zero, and zero particle number remain
+included.  No `epsilon < 1`, nonoverlap, dimension, positive-particle-number,
+measurability, or integration premise is inserted, and the far factor is not
+asserted to be at most one.
+
+This historicalizes only the former absence of a weighted consumer for the
+concrete selected close product.  The right side is not
+`Molecule.initialLinkFactor`: no molecule data, well-formed raw link carrier,
+normalized labeling, link-to-selected-edge equivalence, or configuration
+transport is constructed.  The paper's `x` versus `z` position notation and
+its choice of unordered pairs or `L2` also remain unresolved.
+
+The theorem does not include the allowed-far factors or complete multiplier,
+retain the sign, tensor, external, cross, or ambient factors, choose `H` or
+`H0`, or sum over outputs or retained subsets.  It proves no fixed signed
+summand, individual cumulant identity, Proposition 5.18 bound, `B0` estimate,
+epsilon threshold, zero-time estimate, Main conclusion, or Theorem 1.  A
+genuine next consumer must either bridge the selected subtype to the actual
+molecule initial-link carrier or combine this scalar majorant with all
+remaining fixed-summand factors without silently making that identification.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation579UnorderedPenroseWeightedSelectedFactor.lean`
+has SHA-256
+`0bfb8860bdfe178bfe618fef0452446ba9d5e45d850175f62cc3860890c8868e`,
+244 lines, and 11591 bytes.  It has two direct imports, one public theorem,
+and five private implementation theorems; only the public name is registered.

@@ -16,28 +16,28 @@ module path and namespace substituted for its old `HardSphere` example.
 ### Current checkpoint and verification status
 
 The current integration descends directly from the clean verified predecessor
-`f3e8b8d0cf17c991f13e6908e5d40d7abba55f56`
-(`Expose the layer-zero cumulant boundary`).  The new checkpoint commit cannot
+`9c2292f86f1fb977b2f3dc01c987292921f9f287`
+(`Relate unordered Penrose factors almost everywhere`).  The new checkpoint commit cannot
 truthfully record its own not-yet-known hash; after checkout, obtain the
 authoritative current hash with `git log -1 --oneline`.  The former starting
 point `32b9f28` is historical and is no longer a continuation point.
 
 This exact nine-path checkpoint adds the frozen source
-`Boltzmann/Estimates/Proposition518Equation579UnorderedPenrosePhysicalFactors.lean`,
+`Boltzmann/Estimates/Proposition518Equation579UnorderedPenroseWeightedSelectedFactor.lean`,
 SHA-256
-`abd029cac141b7b5b571d7036676ca68e2ada6f8f28111336286cfb2a183e0b1`,
-285 lines and 13183 bytes, together with its umbrella import, four public
-registrations, four audit-document updates, and this handoff update.
+`0bfb8860bdfe178bfe618fef0452446ba9d5e45d850175f62cc3860890c8868e`,
+244 lines and 11591 bytes, together with its umbrella import, one public
+registration, four audit-document updates, and this handoff update.
 
 On that exact staged index, the root-owned single full verification passed
 with:
 
-- 9,371 build jobs;
-- 715 umbrella modules and 716 trust-audited Lean files;
-- a 715-module/1,351-internal-edge import DAG;
-- 4,765 axiom-audited declarations using only `Classical.choice`,
+- 9,372 build jobs;
+- 716 umbrella modules and 717 trust-audited Lean files;
+- a 716-module/1,353-internal-edge import DAG;
+- 4,766 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 6,918 blueprint declarations;
+- 6,919 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -48,6 +48,8 @@ an inference from the predecessor or from source-local checks.
 
 The immediate predecessor milestones leading into this checkpoint are:
 
+- `9c2292f` -- specialize one concrete unordered multiplier almost everywhere
+  to the exact sign, selected-close product, and allowed printed-far product;
 - `f3e8b8d` -- expose the complete Proposition-3.25 layer-zero cumulant
   aggregate, its conditional initial-series representation, and the exact
   analytic-bound iff;
@@ -103,7 +105,10 @@ of printed pages 54--56:
 10. the concrete unordered position distance, non-strict close and printed
     non-strict far events, and an almost-everywhere equality identifying one
     certified fixed multiplier with its exact sign, selected-close product,
-    and allowed printed-far product.
+    and allowed printed-far product;
+11. an almost-everywhere upper bound of that concrete selected-close product
+    by the equation-(5.72) weighted scalar product on exactly the same
+    selected-edge subtype, for every deterministic contact convention.
 
 The eighth item removes the former realization, specification, and forest
 premises under one visible implementation convention.  It does not prove
@@ -114,8 +119,10 @@ aggregate representation seam: its almost-everywhere exact/truncated match
 and both analytic bounds remain unproved.  The tenth item removes the
 abstract physical-event premise for one concrete certified output, but only
 at almost-everywhere strength and without constructing the remaining fixed
-summand or cumulant.  None of these checkpoints proves Proposition 5.18 or
-the zero-time analytic bound.
+summand or cumulant.  The eleventh item closes only the selected scalar-weight
+majorant: it neither constructs the molecule initial-link carrier nor combines
+the other fixed-summand factors.  None of these checkpoints proves
+Proposition 5.18 or the zero-time analytic bound.
 
 ### Exact remaining blockers
 
@@ -131,11 +138,14 @@ the zero-time analytic bound.
    forest property.  The singleton/no-isolated conflict remains.
 3. For one certified concrete output, the selected and allowed products are
    now specialized to the non-strict physical close/far events and the fixed
-   multiplier is almost everywhere their exact signed product.  This has not
-   been identified with `Molecule.initialLinkFactor`, the paper's `L2`, the
+   multiplier is almost everywhere their exact signed product.  The selected
+   close product is now also almost everywhere bounded by the weighted
+   equation-(5.72) scalar product on its exact selected-edge subtype.  That
+   product has not been identified with `Molecule.initialLinkFactor`: no
+   molecule datum, raw link carrier, normalized labeling, edge equivalence,
+   or configuration transport is supplied.  The paper's `L2`, the
    external/cross/tensor factors, the signed sum over outputs and retained
-   subsets, or the actual initial cumulant.  Absolute-value majorants do not
-   recover those missing identifications or cancellations.
+   subsets, and the actual initial cumulant also remain unconnected.
 4. Equation (5.79) prints an unsubscripted tensor carrier `H`, whereas (5.82)
    prints `H0`.  The new canonical `H0` does not justify a silent choice
    `H = H0` or `H = H1`.  The external factor also still reads the full
@@ -165,25 +175,28 @@ the zero-time analytic bound.
 The next premise-removing milestone is an actual fixed-summand/cumulant
 consumer, not a theorem obtained by merely substituting
 `H := h0Candidate` in the two-carrier magnitude bound.  The selected and
-allowed physical products for one concrete output are now available, so the
-next scratch should combine that AE multiplier with the literal external,
-cross, and tensor factors and the canonical `H0` relation, then assemble the
-finite signed sum over concrete outputs and retained subsets.  Its target is
-an exact relationship to the actual layer-zero cumulant before any
-absolute-value majorant is taken.
+allowed physical products and the selected weighted scalar majorant for one
+concrete output are now available.  The next scratch should either construct
+an explicit equivalence with the actual molecule initial-link carrier and its
+configuration coordinates, or keep that gap visible while combining the AE
+multiplier with the literal external, cross, and tensor factors and canonical
+`H0` relation.  It must then assemble the finite signed sum over concrete
+outputs and retained subsets, targeting an exact relationship to the actual
+layer-zero cumulant before any absolute-value majorant is taken.
 
 The consumer must retain the paper's unresolved tensor-carrier choice as a
 visible equality or representation premise, preserve the full configuration
 dependence until a restriction theorem is proved, and use the contact
 convention only at its established almost-everywhere/integral strength.  It
 must not identify the event product with `Molecule.initialLinkFactor` without
-an explicit bridge.  If the signed-cumulant construction remains blocked,
+an explicit carrier-and-configuration bridge; the new weighted product alone
+is not that theorem.  If the signed-cumulant construction remains blocked,
 record that exact obstruction and continue independently with the
 all-dimensional cover or a genuine proof of the explicit layer-zero
 truncation match rather than adding another aggregate representation wrapper.
-The aggregate-to-series and one-output physical-factor seams are now frozen;
-the full termwise signed equation-(5.79) representation and its analytic
-estimate are not.
+The aggregate-to-series, one-output physical-factor, and selected scalar-
+weight seams are now frozen; the full termwise signed equation-(5.79)
+representation and its analytic estimate are not.
 
 ## 1. Exact starting point
 

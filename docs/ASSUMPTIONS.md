@@ -4932,3 +4932,41 @@ The source has SHA-256
 and is 285 lines and 13183 bytes.  It has three direct imports, four public
 declarations, and seven private implementation declarations; only the public
 declarations are registered.
+
+## The weighted selected-factor bound keeps every carrier premise explicit
+
+`equation579UnorderedPenroseSelectedCloseProduct_ae_le_weightedSelectedFactor`
+is an ordinary proved almost-everywhere inequality and adds no project axiom
+or trust-ledger assumption.  It consumes only the already concrete unordered
+specification and one output certified in its range, an explicit deterministic
+boundary convention for each selected edge, and `0 < epsilon`.
+
+Epsilon positivity proves the far scalar positive and makes fixed contact
+spheres null.  No hidden `epsilon < 1`, dimension, particle-number,
+nonoverlap, nonemptiness, measurability, integrability, normalization,
+summability, or smallness premise is introduced.  In particular, the theorem
+does not assume the far scalar is at most one.  The selected carrier is
+reindexed to its subtype exactly, and an empty selected carrier is retained
+as a unit product.
+
+Arbitrary contact conventions agree only almost everywhere.  The theorem
+does not assume the false pointwise independence at equality or alter either
+non-strict branch printed in (5.72).  The page-54 position variable and
+page-55 phase variable are interpreted through the already explicit position
+projection of `PaperConfiguration`, without treating that interpretation as
+a resolved source identity.
+
+Most importantly, the right side is merely the weighted scalar product on
+the concrete selected-edge subtype.  It is not assumed equal to
+`Molecule.initialLinkFactor`; the molecule data, raw link carrier,
+well-formedness, normalized labeling, link equivalence, and configuration
+transport required for such a theorem remain absent.  No paper `L2`, complete
+multiplier, allowed-edge product, sign, tensor/external/cross factor, carrier
+sum, cumulant formula, Proposition 5.18 bound, `B0` estimate, threshold,
+zero-time result, or Theorem 1 is assumed or proved.
+
+The source has SHA-256
+`0bfb8860bdfe178bfe618fef0452446ba9d5e45d850175f62cc3860890c8868e`
+and is 244 lines and 11591 bytes.  It has two direct imports, one public
+theorem, and five private implementation theorems; only the public theorem is
+registered.
