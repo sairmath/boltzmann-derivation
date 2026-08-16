@@ -6287,3 +6287,50 @@ It has eleven public declarations and four private implementation
 declarations.  The private carrier abbreviations and close-event helpers do
 not occur in any public declaration type; only the eleven public names are
 registered.
+
+## Weighted selected-factor absorption uses explicit molecule premises
+
+The two public theorems in
+`Proposition518Equation579MoleculeWeightedSelectedFactor` are ordinary proved
+theorems and add no project axiom.  They concern one fixed retained carrier
+`H1`, one fixed certified output `F`, and caller-supplied molecule data,
+well-formedness, normalized labeling, selected-subcarrier bridge, boundary
+function, and full paper configuration.  None of these objects is hidden in a
+typeclass or inferred from the canonical finite sum.
+
+The first theorem assumes the literal molecule links outside the bridge's
+selected subcarrier have cardinality at most `|H1|`.  For
+`0 < epsilon <= 1`, every remaining initial-link factor is bounded below by
+`epsilon ^ initialLinkUpsilon d`.  Monotonicity of real powers and the exact
+bridge factorization then prove, pointwise, that
+
+```text
+epsilon ^ (initialLinkUpsilon d * |H1|) * weightedSelectedFactor <=
+  Molecule.initialLinkFactor.
+```
+
+The weighted selected factor uses exactly the certified output's selected-edge
+subtype.  Its boundary is pulled back through `bridge.selectedEdgeEquiv`, its
+distance is the ambient selected-edge distance, and the right side is evaluated
+at `bridge.configurationMap z`.  The same epsilon occurs in the scalar, every
+weighted factor, and the complete molecule factor.  The second theorem merely
+uses a supplied `Equation579MoleculeRemainingEndpointForestRealization` to
+derive the remaining-cardinality premise and then applies the first theorem.
+
+The comparison is pointwise and is not a pointwise replacement of the
+non-strict selected-close product.  The separate close-to-weighted comparison
+remains almost everywhere because of the contact boundary.  This module does
+not construct the bridge, molecule, labeling, boundary function, endpoint
+forest, paper `L1`, or a dependent family over every `H1,F`; assemble the
+canonical finite sum; or identify the remainder links with all paper forests.
+No `H0`, corrected coefficient, signed multiplier, retained tensor, external,
+cross, ambient, integral, or summability factor is introduced.  Full signed
+(5.79), complete (5.82), Proposition 5.18, the zero-time bound, and Theorem 1
+remain open.
+
+The source has SHA-256
+`461ef82a987bdb7af9e6f5a0a136dd1c506ec4b3e4c38fb37691d621abfec6df`
+and is 214 lines and 10463 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest`.
+It has two public theorems and one private implementation theorem; only the two
+public names are registered.

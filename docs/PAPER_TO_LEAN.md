@@ -4910,3 +4910,31 @@ Its sole direct import is
 It has eleven public declarations and four private implementation
 declarations; exactly the eleven public names enter both registries in source
 order.
+
+### Weighted selected factor inside the molecule initial-link factor
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.72), printed page 54, and the final `epsilon^(upsilon * |H1|) * 1_L2` absorption step after (5.82), printed page 56 | `Boltzmann.Estimates.Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge.rpow_mul_weightedSelectedFactor_le_initialLinkFactor` | For one fixed `H1,F` and an explicit molecule subcarrier bridge, proves pointwise that the paper scalar times the transported weighted selected-edge product is at most the complete `Molecule.initialLinkFactor`.  It assumes `0 < epsilon <= 1` and the raw bound that the literal remaining-link carrier has cardinality at most `|H1|`. |
+| The paper's choice of a forest on `H1` in the final line after (5.82) | `Boltzmann.Estimates.rpow_mul_weightedSelectedFactor_le_initialLinkFactor_of_endpointForest` | Uses a caller-supplied `Equation579MoleculeRemainingEndpointForestRealization` solely to derive the remaining-cardinality premise, preserving the same pointwise conclusion. |
+
+The selected-edge product is over the exact certified output carrier from
+(5.77), printed page 55.  Its boundary convention is pulled back through the
+bridge equivalence, its distance is the ambient selected-edge distance, and
+the complete molecule factor is evaluated through the bridge configuration
+map.  This is an explicit Lean representation seam.  It does not identify the
+remaining links with the paper's `L1` or construct `L1 union L2`.
+
+The result is not a pointwise inequality for the non-strict selected-close
+product; the separate close-to-weighted comparison remains almost everywhere.
+The module constructs no dependent molecule/bridge/forest family over the
+canonical `H1,F` finite sum and proves no aggregate weighted-majorant bound,
+restricted-coverage epsilon estimate, full signed (5.79), complete (5.82),
+Proposition 5.18, zero-time bound, or Theorem 1.
+
+The source is frozen at 214 lines and 10463 bytes with SHA-256
+`461ef82a987bdb7af9e6f5a0a136dd1c506ec4b3e4c38fb37691d621abfec6df`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest`.
+It has two public theorems and one private implementation theorem; exactly the
+two public names enter both registries in source order.

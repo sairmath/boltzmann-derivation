@@ -14762,10 +14762,70 @@ abbreviations occur only in the two private close-event helpers; no public
 declaration type leaks a private name.  Exactly the eleven public names enter
 both registries in source order.
 
+This exact-nine-path checkpoint passed the unique root-owned full verification
+and was committed as `886b69d66fc99b3d2ca362bf6866088d2237d47e`.  Its
+authoritative counts are 9,401 build jobs, 745 umbrella modules, 746
+trust-audited Lean files, a 745-module/1,406-internal-edge DAG, 4,872
+axiom-audited declarations, and 7,025 blueprint declarations.
+
+## 2026-08-16: weighted selected factors are absorbed by a molecule factor
+
+The new source
+`Boltzmann/Estimates/Proposition518Equation579MoleculeWeightedSelectedFactor.lean`
+continues the explicit molecule subcarrier and endpoint-forest boundary.  Its
+sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest`.
+
+For fixed `H1`, certified output `F`, molecule data, well-formedness proof,
+normalized labeling, and an explicit
+`Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge`, the first
+theorem retains the exact selected-edge subtype and pulls the molecule-link
+boundary function back through `bridge.selectedEdgeEquiv`.  The existing
+factorization theorem writes the complete molecule initial-link factor as the
+product on literal remaining links times this transported weighted selected
+product.
+
+Under `0 < epsilon <= 1`, every remaining factor is bounded below by
+`epsilon ^ initialLinkUpsilon d`.  If the remaining-link cardinality is at
+most `|H1|`, real-power monotonicity and nonnegative multiplication give the
+pointwise inequality
+
+```text
+epsilon ^ (initialLinkUpsilon d * |H1|) * weightedSelectedFactor <=
+  Molecule.initialLinkFactor.
+```
+
+The same epsilon occurs in every factor.  The left side reads the full paper
+configuration `z`; the right side reads `bridge.configurationMap z`.  The
+second theorem consumes a supplied
+`Equation579MoleculeRemainingEndpointForestRealization` only through the
+existing cardinality theorem, eliminating the raw cardinality premise without
+changing the conclusion.
+
+This is a pointwise weighted-factor theorem.  It does not strengthen the
+separate non-strict-close-to-weighted comparison beyond almost everywhere.
+It does not construct the molecule, labeling, bridge, boundary, endpoint
+forest, paper `L1`, `L1 union L2`, or a dependent family over the canonical
+`H1,F` finite sum.  No `H0`, corrected coefficient, signed multiplier,
+retained tensor, external, cross, ambient, integral, or summability term is
+assembled.  Full signed (5.79), complete (5.82), Proposition 5.18, the
+zero-time bound, and Theorem 1 remain open.
+
+The source map is equation (5.72), printed page 54; the selected `L2` carrier
+from (5.77), printed page 55; and the scalar-times-`1_L2` absorption step in
+the final lines around (5.82), printed page 56.  The explicit bridge and
+endpoint-forest realization are Lean implementation boundaries.
+
+The authoritative source SHA-256 is
+`461ef82a987bdb7af9e6f5a0a136dd1c506ec4b3e4c38fb37691d621abfec6df`;
+the file has 214 lines and 10463 bytes.  It has two public theorems and one
+private implementation theorem.  Exactly the two public names enter both
+registries in source order.
+
 This exact-nine-path working-tree integration descends from clean verified
-commit `9ab85899e00ef73c27c2d30ff2ecceb5abf731c9`.  Before the root-owned full
-verification, its projected counts are 9,401 build jobs, 745 umbrella
-modules, 746 trust-audited Lean files, a 745-module/1,406-internal-edge DAG,
-4,872 axiom-audited declarations, and 7,025 blueprint declarations.  These
-figures remain projections until the staged checkpoint passes the unique full
+commit `886b69d66fc99b3d2ca362bf6866088d2237d47e`.  Before the root-owned full
+verification, its projected counts are 9,402 build jobs, 746 umbrella modules,
+747 trust-audited Lean files, a 746-module/1,407-internal-edge DAG, 4,874
+axiom-audited declarations, and 7,027 blueprint declarations.  These figures
+remain projections until the staged checkpoint passes the unique full
 verification.
