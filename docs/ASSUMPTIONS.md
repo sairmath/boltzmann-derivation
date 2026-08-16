@@ -4768,3 +4768,44 @@ rate, threshold, Main endpoint, or Theorem 1 follows.  The source has SHA-256
 `5b32d0f6d71d942cc9b9eaf53a9054daaba2588c61712b2dbf9ab21d1a96596e`
 and is 141 lines and 7451 bytes.  It exposes three public declarations and no
 private declaration.
+
+## The equation-(5.79) support carrier remains explicitly conditional
+
+`Equation579UnorderedEdgeRealization H1 E` is ordinary visible data.  Its
+single field is an equivalence from the complete finite subtype of one
+abstract edge set `E` to the edge set of the complete simple graph on the
+literal complement `[s] \ H1`.  This premise makes the implementation choice
+of unordered non-diagonal pairs explicit and supplies the exact cardinality
+compatibility needed by that choice; neither fact is inferred from the paper's
+pair notation.
+
+After this realization, an explicit `PenroseMapSpecification E Forest` and a
+certified output in its finite range remain later inputs.  The existing
+`selected_subset` field transports every selected edge through the same
+whole-`E` equivalence.  No independent per-output endpoint assignment is
+assumed.  The selected graph, graph-edge equivalence, finite endpoint support,
+support-membership theorem, disjointness from `H1`, canonical `H0`, exact
+union criterion, and selected-product reindexing are all derived from those
+inputs.
+
+This removes only the former need to postulate a selected support and an
+`H1 union p(L2) = H0` witness after a coherent whole-edge realization has
+been supplied.  It does not remove or construct that realization, `E`, the
+Penrose specification, its output, a forest certificate, a physical event,
+or an actual initial-link/cumulant term.  In particular, the type parameter
+named `Forest` remains semantically opaque, and the selected simple graph is
+not assumed or proved acyclic, spanning, or free of isolated ambient
+vertices.
+
+No equality between the paper's unsubscripted tensor carrier `H` and the
+constructed `H0` is accepted.  The pointwise contact ambiguity, dependence of
+the external factor on the full configuration, finite signs and output sums,
+the initial cumulant expansion, the corrected local-mass and all-dimensional
+cover issues, Proposition 5.18, and the zero-time analytic estimate remain
+ordinary proof obligations.  No trust-ledger row or project axiom is added.
+
+The source has SHA-256
+`1ef5e003b56cbabd04cdba135e5ac7d8e15f90f25ee26471cba25ff96d95d2da`
+and is 424 lines and 18962 bytes.  It exposes ten public declarations and
+twelve private implementation declarations; only the public declarations are
+registered.

@@ -3546,3 +3546,32 @@ The source is frozen at 141 lines and 7451 bytes with SHA-256
 `5b32d0f6d71d942cc9b9eaf53a9054daaba2588c61712b2dbf9ab21d1a96596e`.
 It has three public declarations and no private declaration; all three public
 names enter the declaration registries.
+
+### Conditional selected-graph support and canonical `H0`
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (5.77), possible pairs on `[s] \ H1` | `Boltzmann.Estimates.Equation579UnorderedEdgeRealization` | Supplies one explicit equivalence from the whole abstract edge subtype in `E` to all non-diagonal unordered complement pairs, represented as the edge set of the complete simple graph.  It exposes rather than decides the paper's ordered/unordered convention. |
+| Equations (5.77)--(5.79), one certified selected output | `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.selectedGraph`, `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.selectedEdgeEquiv` | Transports the selected subset through the same whole-`E` equivalence, constructs its simple graph, and proves that its graph-edge subtype is exactly the selected abstract subtype. |
+| Equation (5.79), endpoint support `p(L2)` | `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.particleSupport`, `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.mem_particleSupport_iff_exists_mem_selectedGraph_support` | Defines the finite natural-label endpoint union and proves exact membership equivalence with the support of the selected graph. |
+| Equation (5.79), `H1 union p(L2) = H0` | `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.disjoint_H1_particleSupport`, `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.h0Candidate`, `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.h0Candidate_val`, `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.val_eq_union_particleSupport_iff_eq_h0Candidate` | Proves disjointness from `H1`, constructs the canonical literal subset with value `H1 union p(L2)`, and characterizes every supplied `H0` satisfying the printed relation by equality with that candidate. |
+| Equation (5.79), selected-edge product | `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.prod_selected_eq_prod_selectedGraph_edges` | Reindexes an arbitrary commutative product over the selected abstract edge set to the exact selected graph-edge subtype. |
+
+The whole-edge realization, finite edge carrier, Penrose specification, and
+certified output remain explicit inputs.  The source proves no cardinality
+criterion for the realization and no forest, acyclicity, spanning, or
+no-isolated-ambient-vertex property.  It neither supplies the physical event
+in equations (5.72)/(5.76), identifies the selected graph with the paper's
+`L2`, nor constructs or sums a fixed equation-(5.79) cumulant summand.
+
+The constructed `H0` is conditional on the explicit unordered realization.
+It does not identify the unsubscripted tensor carrier `H` printed in (5.79)
+with this candidate or with `H1`; equation (5.82)'s later use of `H0` remains
+source context, not a silent rewrite.  The external full-configuration
+dependence, contact-boundary issue, signs, forest/cumulant expansion,
+Proposition 5.18, and zero-time analytic bound remain open.
+
+The source is frozen at 424 lines and 18962 bytes with SHA-256
+`1ef5e003b56cbabd04cdba135e5ac7d8e15f90f25ee26471cba25ff96d95d2da`.
+It has three direct imports, ten public declarations, and twelve private
+implementation declarations; only the ten public names enter the registries.

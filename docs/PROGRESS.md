@@ -12943,3 +12943,62 @@ has SHA-256
 `5b32d0f6d71d942cc9b9eaf53a9054daaba2588c61712b2dbf9ab21d1a96596e`,
 141 lines, and 7451 bytes.  It exposes three public declarations and no
 private declaration; all three public names are registered.
+
+## The selected Penrose support and its canonical `H0` carrier are now exact
+
+Equation (5.77) on printed page 55 introduces the possible-edge carrier `E`
+without deciding whether its pairs are ordered or unordered.  Equation (5.79)
+then uses one selected carrier `L2`, its endpoint support `p(L2)`, and the
+relation `H1 union p(L2) = H0`.  The new
+`Equation579UnorderedEdgeRealization H1 E` records an explicit conditional
+implementation choice: the complete abstract edge subtype of `E` is
+equivalent to the edge set of the complete simple graph on the literal
+complement `[s] \ H1`.  This is a supplied representation boundary, not a
+claim that the paper selected unordered non-diagonal pairs.
+
+For one explicit `PenroseMapSpecification E Forest` and one certified output
+in its finite range, `selectedGraph` transports every selected abstract edge
+through that single whole-`E` realization.  `selectedEdgeEquiv` proves that
+the selected abstract subtype is exactly the edge set of the resulting simple
+graph.  Thus endpoint assignments cannot vary independently by output.
+`particleSupport` is the finite set of natural labels appearing in those
+transported endpoints, and
+`mem_particleSupport_iff_exists_mem_selectedGraph_support` identifies it
+exactly with the ordinary support of the derived graph.
+
+All endpoints lie in the literal complement, so
+`disjoint_H1_particleSupport` proves the exact disjointness from `H1`.
+`h0Candidate` constructs the canonical conditional paper subset with value
+`H1 union particleSupport`; `h0Candidate_val` freezes that value, and
+`val_eq_union_particleSupport_iff_eq_h0Candidate` states that an arbitrary
+supplied `H0` satisfies the printed union relation exactly when it equals the
+canonical candidate.  Finally,
+`prod_selected_eq_prod_selectedGraph_edges` reindexes any commutative product
+over the selected abstract edge set across the same exact graph-edge
+equivalence.
+
+This checkpoint closes the former implementation-level absence of one
+coherent endpoint map, selected graph support, and canonical union carrier.
+It does not construct the unordered realization or prove that a source edge
+set has the required cardinality.  It does not choose `E`, construct a
+Penrose map or certified output, prove the selected graph acyclic or a forest,
+specialize the event factors, identify the paper's `L2`, or sum over outputs
+or retained subsets.  The unsubscripted tensor carrier `H` in (5.79) remains
+independent of this canonical `H0`, and the full-configuration, pointwise
+contact, sign, forest, cumulant, and analytic issues remain unchanged.
+
+Consequently no full fixed summand of (5.79), Proposition 5.18,
+`InitialSeriesZeroTimeCorrelationBound`, zero-time rate, Main endpoint, or
+Theorem 1 follows.  The next non-tautological seam is a physical
+fixed-summand/cumulant consumer: it must connect actual initial-link event
+products and a genuine forest/Penrose realization to this support carrier,
+preserve the finite signed sums, and keep any identification of the printed
+tensor `H` explicit.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation579PenroseSupportCarrier.lean` has
+SHA-256
+`1ef5e003b56cbabd04cdba135e5ac7d8e15f90f25ee26471cba25ff96d95d2da`,
+424 lines, and 18962 bytes.  It has three direct imports, ten public
+declarations, and twelve private implementation declarations; only the ten
+public names are registered.
