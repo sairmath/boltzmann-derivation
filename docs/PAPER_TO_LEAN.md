@@ -4973,3 +4973,48 @@ and
 `Boltzmann.Estimates.Proposition518Equation579MoleculeWeightedSelectedFactor`.
 It has five public declarations and no private declaration; exactly the five
 public names enter both registries in source order.
+
+### Tensor-retaining canonical-H0 molecule-factor aggregate
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The retained initial-density tensor beside the canonical `H0` coefficient in (5.79), printed page 55 | `Boltzmann.Estimates.equation579H0LocalTensorRealFactor` | Forms the complete finite native `ENNReal` product on the independent carrier `H`, evaluated on a local `H0` configuration through the explicit premise `H subset H0`, and then applies `toReal` once to that product.  It does not identify this tensor with the printed `f^A(0)` tensor. |
+| The tensor times the finite molecule-factor expression in (5.82), printed page 56 | `Boltzmann.Estimates.equation579H0TensorMoleculeInitialLinkFactorSum` | Multiplies the retained local tensor at `restrictPaperConfiguration H0 z` by the predecessor's two literal finite sums of actual complete molecule initial-link factors. |
+| The native restricted coverage contribution retained in (5.79), printed page 55 | `Boltzmann.Estimates.equation579H0LocalAmbientSeriesRealCoefficient_le_tensor_mul_rpow_of_coverage` | Under a native `ENNReal` restricted-coverage bound only, proves that the corrected local real coefficient is at most the retained tensor times the real epsilon power. |
+| The termwise absorption route from (5.79), printed page 55, to the tensor-retaining molecule expression in (5.82), printed page 56 | `Boltzmann.Estimates.equation579H0RestrictedWeightedSelectedMajorant_le_tensor_mul_retainedMoleculeSum_of_coverage` | Given the dependent molecule family and every local native coverage bound, proves the pointwise finite-aggregate inequality with the same epsilon throughout and the visible premise `H subset H0`. |
+| The canonical signed sum in (5.79), printed page 55, toward (5.82), printed page 56 | `Boltzmann.Estimates.abs_equation579H0FilteredAmbientSeriesSum_ae_le_tensor_mul_retainedMoleculeSum_of_coverage` | Composes the pointwise aggregate theorem with the inherited AE selected-close-to-weighted comparison, retaining the initial-density tensor times actual molecule factors on the right. |
+
+This route corrects the tempting but invalid omission of a normalized density
+tensor: normalization does not give a pointwise bound by one.  Its analytic
+premise is only
+
+```text
+grandCanonicalWeightedEquation579H0RestrictedCoverageSeries ... <=
+  ENNReal.ofReal
+    (parameters.epsilon ^ (initialLinkUpsilon d * |H1|)).
+```
+
+for every `H1 subset H0` and local configuration.  The independent tensor
+carrier satisfies only the explicit `H subset H0` premise.  The dependency
+record supplies finiteness of every tensor entry, hence the complete finite
+native product is not top and its one `toReal` transport does not clip.  The
+supplied coverage bound separately makes the coverage series finite, so
+`toReal` preserves the tensor-times-coverage factorization.  The same
+`parameters.epsilon` appears in the coverage series, epsilon power, weighted
+selected factors, and actual complete molecule factors.
+
+The module neither proves this coverage family nor constructs the dependent
+molecule family.  It does not assume equation (3.16), so no printed `f^A(0)`
+interpretation is claimed.  It also does not set `H = H0`, produce all paper
+forests, restore the full signed equation (5.79), prove complete (5.82), or
+establish a cumulant representation, Proposition 5.18, the missing `B0`
+estimate, the zero-time bound, or Theorem 1.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedTensorMoleculeAggregate.lean`
+is frozen at 333 lines and 15977 bytes with SHA-256
+`ca9f0247ec8f114164277d9ab1db2c4a857991ac56d86b904480001d862e9cd4`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedMoleculeAggregate`.
+It has five public declarations and one private implementation theorem;
+exactly the five public names enter both registries in source order.
