@@ -6205,3 +6205,40 @@ and is 335 lines and 15812 bytes.  Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient`.
 It has five public declarations and one private implementation theorem; only
 the five public names are registered.
+
+## The weighted canonical-H0 majorant adds no representation input
+
+The four public declarations in
+`Proposition518Equation579H0RestrictedWeightedMajorant` are ordinary proved
+definitions or theorems and add no project axiom.  Their boundary argument is
+an explicit dependent family of `InitialLinkBoundaryConvention`; it may vary
+with the retained carrier, certified output, and selected edge.  This argument
+chooses only the value at the equality contact set and is not a hidden
+molecule or forest witness.
+
+The first definition preserves the predecessor's independent `H`, target
+`H0`, explicit `H subset H0`, every `H1` and certified `F`, the exact
+canonical filter, full ambient `z`, and one `parameters.epsilon`.  The
+selected-close product alone is replaced by the weighted selected-edge
+product.  Its nonnegativity follows from the existing positivity theorem for
+each weighted factor.
+
+The AE comparison is first established for every fixed `H1,F` by the existing
+contact-boundary theorem.  Nested finite `eventually_all` combines precisely
+those statements, after which only nonnegative multiplication and finite-sum
+monotonicity are used.  The final theorem composes this direction with the
+already-proved pointwise absolute selected-majorant bound.  There is no
+aggregate-to-termwise inference.
+
+No field in the new signature supplies molecule incidence data, well-formed
+labels, a selected-link equivalence, a configuration map, endpoint-forest
+data, or distance compatibility.  The weighted product remains ambient and
+does not factor through `H0` here.  No epsilon-power or tail estimate,
+complete (5.82), cumulant representation, Proposition 5.18, zero-time bound,
+or Theorem 1 is assumed or proved.
+
+The source has SHA-256
+`4526e590043158951ca4a0901781e1ce53431af3000a572b802196cec1616dac`
+and is 229 lines and 10906 bytes.  Its direct imports are the selected-majorant
+and weighted-selected-factor modules.  It has four public declarations and no
+private declaration; only those four public names are registered.

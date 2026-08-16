@@ -14662,3 +14662,45 @@ the file has 335 lines and 15812 bytes.  Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient`.
 There are five public declarations and one private implementation theorem;
 exactly the five public names are registered in source order.
+
+## The canonical-H0 selected majorant now has a weighted AE successor
+
+The new module
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedWeightedMajorant.lean`
+continues the selected-majorant checkpoint without changing that predecessor's
+source or API.  It defines a second finite sum over every literal retained
+carrier `H1` and every certified concrete output `F`, with the same canonical
+`h0Candidate = H0` filter and the same corrected coefficient.  Its selected
+factor is the equation-(5.72) product of `initialLinkDistanceFactor` over the
+exact selected-edge subtype.
+
+The equality convention is a dependent caller-supplied family.  It may depend
+on `H1`, on the certified output `F`, and on the selected edge itself.  The
+independent tensor carrier `H`, the target `H0`, the explicit inclusion
+`H subset H0`, the full ambient configuration, and the single
+`parameters.epsilon` are unchanged.
+
+For each fixed `H1` and `F`, the existing contact-boundary theorem bounds the
+selected non-strict close product almost everywhere by the corresponding
+weighted product.  Nested `Finset.eventually_all` combines these finitely many
+AE statements before nonnegative multiplication and the two finite sums are
+applied.  The direction is termwise-to-finite-aggregate only.  Composing this
+result with the predecessor's pointwise absolute majorant gives an AE bound
+for the exact canonical ambient-series sum.
+
+This advances the factors in (5.72), (5.77), and (5.79) toward the weighted
+structure used around (5.82).  It does not construct molecule data, a selected
+subcarrier, normalized line labels, an endpoint-forest realization, or any
+configuration-map distance compatibility.  The weighted product still reads
+the full ambient configuration and no `H0` locality is claimed.  No epsilon
+power, tail estimate (5.80)--(5.81), complete (5.82), paper `L1`, cumulant
+identity, Proposition 5.18, zero-time bound, or Theorem 1 follows.
+
+The authoritative source SHA-256 is
+`4526e590043158951ca4a0901781e1ce53431af3000a572b802196cec1616dac`;
+the file has 229 lines and 10906 bytes.  Its two direct imports are
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedSelectedMajorant`
+and
+`Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseWeightedSelectedFactor`.
+It has four public declarations and no private declaration; exactly the four
+public names are registered in source order.
