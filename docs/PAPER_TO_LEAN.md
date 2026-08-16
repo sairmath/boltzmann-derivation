@@ -4881,3 +4881,32 @@ The source is frozen at 229 lines and 10906 bytes with SHA-256
 It has two direct imports, four public declarations, and no private
 declaration; exactly the four public names enter both registries in source
 order.
+
+### Canonical-H0 selected and weighted majorant locality
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The selected graph `L2` on `M = [s] \ H1` in (5.77), printed page 55, together with `H1 union p(L2) = H0` before (5.78)--(5.79) | `Boltzmann.Estimates.equation579UnorderedPenroseSelectedEdge_vertex_mem_H0_of_h0Candidate_eq` | For the explicit Lean unordered realization and the exact premise `h0Candidate = H0`, proves every endpoint of every selected edge belongs to `H0`.  It proves containment only, not support equality or the paper's no-isolated condition. |
+| Explicit transport of a selected unordered pair to the `H0` carrier | `Boltzmann.Estimates.equation579H0SelectedEdge` | Attaches the proved endpoint memberships to a `Sym2` over the literal subtype `H0.1`.  This is Lean's explicit representation bridge, not a representation supplied by the paper. |
+| Selected-edge distance on the local carrier | `Boltzmann.Estimates.equation579H0SelectedEdgeDistance` | Evaluates the physical position distance on `LabelConfiguration d H0.1` without changing the selected edge or its endpoints. |
+| Exact ambient-to-local distance bridge | `Boltzmann.Estimates.equation579UnorderedPenroseEdgeDistance_eq_h0SelectedEdgeDistance` | Proves pointwise equality after `restrictPaperConfiguration H0`. |
+| The selected factor retained in (5.77), (5.79), and the first line of (5.82) | `Boltzmann.Estimates.equation579H0SelectedCloseProduct`; `Boltzmann.Estimates.equation579UnorderedPenroseSelectedCloseProduct_eq_h0SelectedCloseProduct`; `Boltzmann.Estimates.equation579UnorderedPenroseSelectedCloseProduct_factorsThrough_H0` | Defines the local finite close product, proves its exact ambient rewrite, and proves that the ambient selected product factors through restriction to `H0`. |
+| The corrected canonical selected majorant | `Boltzmann.Estimates.equation579H0RestrictedSelectedMajorant_factorsThrough` | Combines the exact selected-product rewrite with the already-local corrected coefficient and preserves every zero filter branch. |
+| The equation-(5.72) weighted product on the same selected carrier | `Boltzmann.Estimates.equation579H0WeightedSelectedProduct`; `Boltzmann.Estimates.equation579UnorderedPenroseWeightedSelectedProduct_eq_h0WeightedSelectedProduct` | Defines the local weighted product and proves its exact pointwise rewrite for the caller's unchanged dependent equality-boundary family.  No contact-null-set theorem is used. |
+| The weighted route from (5.72), (5.77), and (5.79) toward (5.82) | `Boltzmann.Estimates.equation579H0RestrictedWeightedSelectedMajorant_factorsThrough` | Proves the complete corrected weighted majorant factors pointwise through `restrictPaperConfiguration H0`, with independent `H`, explicit `H subset H0`, all `H1,F`, and one `parameters.epsilon`. |
+
+The theorem does not localize allowed edges, the full signed Penrose
+multiplier, the original ambient coefficient, or the original filtered signed
+sum.  It does not identify `H` with `H0`, `H0` with `H1`, or `p(L2)` with
+`H0`; replace the printed far factor pointwise at contact; or construct a
+molecule, endpoint forest, `L1`, or `L1 union L2`.  Full signed (5.79), the
+complete displayed (5.82), Proposition 5.18, the zero-time bound, and Theorem
+1 remain open.
+
+The source is frozen at 388 lines and 18891 bytes with SHA-256
+`9903b4bf06ef0e21058e770ee0981d18318bfb986e93e3226fa39dbf9db86596`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant`.
+It has eleven public declarations and four private implementation
+declarations; exactly the eleven public names enter both registries in source
+order.

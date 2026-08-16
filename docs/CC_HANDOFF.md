@@ -14,73 +14,77 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current staged integration descends directly from the clean verified
-predecessor `c9224a4d67ac973db3d390091c7eb1ca93b5c8bc`
-(`Add H0-restricted selected majorant`).  The authoritative source and its
-eight integration companions form an exact-nine-path verified checkpoint.
-No current checkpoint commit exists.
+The current staged integration descends directly from the clean
+verified predecessor `9ab85899e00ef73c27c2d30ff2ecceb5abf731c9`
+(`Lift H0 majorant to weighted selected factors`).  The authoritative source
+and its eight integration companions form an exact staged nine-path verified
+checkpoint.  No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579H0RestrictedWeightedMajorant.lean`,
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedMajorantLocality.lean`,
 SHA-256
-`4526e590043158951ca4a0901781e1ce53431af3000a572b802196cec1616dac`,
-229 lines and 10906 bytes.  Its two direct imports, in order, are
-`Boltzmann.Estimates.Proposition518Equation579H0RestrictedSelectedMajorant`
-and
-`Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseWeightedSelectedFactor`.
+`9903b4bf06ef0e21058e770ee0981d18318bfb986e93e3226fa39dbf9db86596`,
+388 lines and 18891 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant`.
 
-It has four public declarations and no private declaration.  Exactly the four
-public names enter the declaration and axiom registries in source order.  The
-other checkpoint paths are
-the generated umbrella, those two registries, the four chronological
-documentation ledgers, and this handoff.
+It has eleven public declarations and four private implementation
+declarations.  Exactly the eleven public names enter the declaration and
+axiom registries in source order.  No private carrier abbreviation occurs in
+a public type.  The other checkpoint paths are the generated umbrella, those
+two registries, the four chronological documentation ledgers, and this
+handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,400 build jobs;
-- 744 umbrella modules and 745 trust-audited Lean files;
-- a 744-module/1,405-internal-edge import DAG;
-- 4,861 axiom-audited declarations using only
+- 9,401 build jobs;
+- 745 umbrella modules and 746 trust-audited Lean files;
+- a 745-module/1,406-internal-edge import DAG;
+- 4,872 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,014 blueprint declarations;
+- 7,025 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
 - a clean generated/dependency gate 10.
 
-These are the authoritative measurements from the unique full verification
-on this exact staged index.  Do not run a second full verification merely to
-reproduce them.
+These counts come from the unique full verification run on this exact staged
+index, not from the predecessor, source-local gates, or pre-staging static
+checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The new weighted majorant preserves every literal `H1`, every certified
-output `F`, the exact `h0Candidate = H0` filter, independent tensor carrier
-`H`, explicit `H subset H0`, full ambient `z`, and the same
-`parameters.epsilon`.  It replaces the selected-close product by the product
-of equation-(5.72) `initialLinkDistanceFactor`s on exactly the same selected
-subtype.  The equality convention is an explicit dependent family of `H1`,
-`F`, and selected edge.
+For each certified output satisfying the exact `h0Candidate = H0` filter, the
+selected-graph support API now proves that every selected-edge endpoint lies
+in `H0`.  The module exposes Lean's unordered-edge transport to a literal
+`LabelConfiguration d H0.1` and proves the ambient distance equals the local
+distance after `restrictPaperConfiguration H0`.  This is an explicit Lean
+representation bridge, not a paper-supplied unordered-edge equivalence.
 
-For every fixed `H1,F`, the existing contact-boundary theorem supplies an AE
-selected-close-to-weighted comparison.  Nested finite `eventually_all`
-combines those facts before nonnegative multiplication and the two finite
-sums.  Thus the direction is termwise to aggregate only.  Composition with
-the predecessor's pointwise absolute majorant yields an AE weighted bound for
-the exact canonical ambient-series sum.
+The exact distance equality transports the close event and finite selected
+product.  Combining that pointwise product rewrite with the already-local
+corrected coefficient proves `Function.FactorsThrough` for the complete
+selected majorant, including the exact filter's zero branches.  The same
+argument rewrites the weighted selected product with the unchanged dependent
+boundary family and proves pointwise locality of the complete weighted
+majorant.  This weighted result does not consume the predecessor's AE contact
+comparison.
 
-The product remains evaluated on the full ambient configuration and this
-checkpoint proves no `Function.FactorsThrough` result.  It constructs no
-molecule data, selected subcarrier, normalized labels, configuration map,
-distance compatibility, or endpoint-forest realization.
+The tensor carrier `H` remains independent of `H0` and is related only by the
+visible `H subset H0` premise.  Every literal `H1`, certified output `F`, the
+same `parameters.epsilon`, and the full ambient input before restriction are
+preserved.  The theorem proves endpoint containment, not support surjectivity
+or a no-isolated-vertex result, and it identifies none of `H`, `H0`, `H1`, or
+`p(L2)`.
 
-The tensor carrier `H` remains independent and is related to `H0` only by the
-visible subset premise.  There is no aggregate-to-termwise inference,
-all-paper-forest equivalence, paper `L1`, complete `L1 union L2`, epsilon-power
-bound, (5.80)--(5.81) tail estimate, actual cumulant representation, full
-signed (5.79), complete (5.82), estimate (5.71), Proposition 5.18, the missing
-`B0` estimate, zero-time bound, or Theorem 1 proof.
+There is still no locality theorem for allowed edges, the complete signed
+Penrose multiplier, the original ambient coefficient, or the original
+filtered signed sum.  There is no pointwise printed-far replacement at
+contact, molecule identification, endpoint forest, paper `L1`, complete
+`L1 union L2`, all-paper-forest equivalence, epsilon-power or (5.80)--(5.81)
+tail bound, actual cumulant representation, full signed (5.79), complete
+(5.82), estimate (5.71), Proposition 5.18, the missing `B0` estimate,
+zero-time bound, or Theorem 1 proof.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

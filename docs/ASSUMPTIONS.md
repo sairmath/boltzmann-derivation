@@ -6242,3 +6242,48 @@ The source has SHA-256
 and is 229 lines and 10906 bytes.  Its direct imports are the selected-majorant
 and weighted-selected-factor modules.  It has four public declarations and no
 private declaration; only those four public names are registered.
+
+## Selected and weighted majorant locality adds no representation assumption
+
+The eleven public declarations in
+`Proposition518Equation579H0RestrictedMajorantLocality` are ordinary proved
+definitions or theorems and add no project axiom.  The implementation uses
+Lean's explicit unordered-edge realization.  For a certified output with the
+visible premise `h0Candidate = H0`, the selected-graph support API proves that
+each endpoint of each selected edge belongs to `H0`.  The public transported
+edge and local-distance definitions make that representation bridge explicit;
+the ambient edge distance is exactly the local distance after
+`restrictPaperConfiguration H0`.
+
+That pointwise equality transports the non-strict close event and the complete
+finite selected-close product.  The selected product therefore factors through
+restriction to `H0`.  The corrected coefficient already has the same locality,
+so the exact canonical filter, its zero branches, and the two finite sums give
+`Function.FactorsThrough` for the complete selected majorant.
+
+The weighted product is treated separately with the caller's unchanged
+dependent boundary family.  Every weighted factor evaluates the same boundary
+choice, dimension, epsilon, and distance on the local carrier.  Its product
+rewrite and the complete weighted-majorant locality theorem are pointwise.
+They do not use the predecessor's almost-everywhere contact-boundary
+comparison.  The independent tensor carrier `H`, target `H0`, explicit
+`H subset H0`, every retained carrier `H1`, certified output `F`, and the same
+`parameters.epsilon` remain visible.
+
+These locality results do not apply to allowed edges, the complete signed
+Penrose multiplier, the original ambient coefficient, or the original
+filtered signed sum.  They do not identify `H` with `H0`, `H0` with `H1`, or
+`p(L2)` with `H0`, and endpoint containment is not support surjectivity or a
+no-isolated-vertex theorem.  No printed far factor is replaced pointwise at
+contact.  No molecule data, `L1`, endpoint forest, complete `L1 union L2`,
+full signed (5.79), complete (5.82), Proposition 5.18, zero-time bound, or
+Theorem 1 is assumed or proved.
+
+The source has SHA-256
+`9903b4bf06ef0e21058e770ee0981d18318bfb986e93e3226fa39dbf9db86596`
+and is 388 lines and 18891 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant`.
+It has eleven public declarations and four private implementation
+declarations.  The private carrier abbreviations and close-event helpers do
+not occur in any public declaration type; only the eleven public names are
+registered.
