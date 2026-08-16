@@ -4127,3 +4127,38 @@ The source is frozen at 83 lines and 4080 bytes with SHA-256
 `58aae9d019026673f1ed17f60cabf140d031fcc84e6fde6c31ca750773ec8ec7`.
 It has two direct imports, one public theorem, and no private declaration;
 exactly the public name enters both registries.
+
+### Logarithmic-range supplied-density ambient coverage threshold
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6(3) and equation (1.32) on printed page 14, the initial `A_0` carrier cap used around Proposition 5.18 on printed page 54, and the ambient external and cross coverage factors around equation (5.79) on printed page 55 | `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_rpow_of_aeSpatialDensityBound_of_cast_le_log_fixedScales` | Reuses the supplied-density ambient threshold and derives its retained-set cap from the later exact range `(s : Real) ≤ |Real.log epsilon|`, leaving no explicit `H1.card ≤ A 0` or `1 ≤ s` premise in the public endpoint. |
+
+`paperLabelSubset_card_le_A_zero_of_cast_le_log` transports the exact terminal
+natural cap to `A 0`; it introduces neither a floor nor a rounding convention.
+The positive threshold is the capped supplied-density ambient threshold
+unchanged.  Fixed natural `d`, natural `L`, `rho : ENNReal`, `2 ≤ d`, and
+`rho ≠ ⊤` precede it.
+
+After `epsilon0` come compatible parameters, exact layer equality, the same
+epsilon comparison, natural `s` with its upper logarithmic range, arbitrary
+`H1 : PaperLabelSubset s`, full ambient configuration, normalized density,
+and explicit `AESpatialDensityBound (fun w ↦ f0 w) rho`.  There is no lower
+particle-number bound.  Hence `s = 0`, empty `H1`, and the inherited outer
+grand-canonical `n = 0` sector remain included.
+
+The external and cross coverage factors continue to read the full
+configuration.  The theorem does not restrict them to `H0`.  The old
+B0/cover logarithmic-range endpoint, the capped supplied-density endpoint,
+and downstream signatures remain unchanged; no finite AE boundary is derived
+from the old inputs.
+
+The declaration does not identify its ambient coverage object with full
+signed (5.79), validate printed (5.81) or full printed (5.82), repair the
+contact convention, construct a forest, tensor, or cumulant, prove
+Proposition 5.18, establish the zero-time estimate, or conclude Theorem 1.
+
+The source is frozen at 88 lines and 4301 bytes with SHA-256
+`ee0dd3e08783ccfce1a5eaaf976da1a3e4053e1a18e6ac7ab8bad1e895e4338f`.
+It has two direct imports, one public theorem, and no private declaration;
+exactly the public name enters both registries.

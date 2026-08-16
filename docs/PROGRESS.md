@@ -13807,3 +13807,39 @@ has SHA-256
 `58aae9d019026673f1ed17f60cabf140d031fcc84e6fde6c31ca750773ec8ec7`,
 83 lines, and 4080 bytes.  It has two direct imports, one public theorem, and
 no private declaration; exactly the public name is registered.
+
+## The supplied-density ambient threshold now accepts the logarithmic range
+
+`exists_pos_grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_rpow_of_aeSpatialDensityBound_of_cast_le_log_fixedScales`
+reuses exactly the threshold from the capped supplied-density ambient theorem
+and applies `paperLabelSubset_card_le_A_zero_of_cast_le_log`.  The later upper
+range `(s : Real) ≤ |Real.log parameters.epsilon|` therefore replaces the
+explicit public premise `H1.1.card ≤ parameters.A 0`.  The bridge uses the
+exact terminal natural-cap specification and introduces no floor or rounding
+convention.
+
+Natural `d` and `L` and finite `rho : ENNReal` with `rho ≠ ⊤` remain fixed
+before the one positive `epsilon0`.  Later come compatible parameters, the
+same layer and epsilon comparisons, the logarithmic range proof, arbitrary
+retained subset, full paper configuration, one-particle probability density,
+and explicit `AESpatialDensityBound (fun w ↦ f0 w) rho`.  No lower bound
+`1 ≤ s` is assumed.
+
+The full-configuration external and cross coverage factors remain unchanged.
+The empty retained subset and outer grand-canonical `n = 0` sector are
+inherited from the all-subsets supplied-density endpoint.  The old
+B0/gradient/initial-data/cover log-range theorem, the capped supplied-density
+ambient theorem, and every downstream signature are unchanged.
+
+This remains an ambient candidate boundary.  It validates neither printed
+(5.81) nor full printed (5.82), repairs no contact convention, identifies no
+full signed (5.79) expression, selects no `H0`, and constructs no forest,
+tensor representation, sign, cancellation, or cumulant.  Proposition 5.18,
+the zero-time correlation bound, and Theorem 1 remain unproved.
+
+The frozen source
+`Boltzmann/Main/Proposition518Equation579AmbientCoverageSpatialDensityLogRangeThreshold.lean`
+has SHA-256
+`ee0dd3e08783ccfce1a5eaaf976da1a3e4053e1a18e6ac7ab8bad1e895e4338f`,
+88 lines, and 4301 bytes.  It has two direct imports, one public theorem, and
+no private declaration; exactly the public name is registered.
