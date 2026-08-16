@@ -4020,6 +4020,84 @@ and
 It has six public declarations and three private implementation declarations;
 exactly the six public names enter the blueprint and axiom registries.
 
+## Equation-(5.79) H0 factor-through-obstruction freeze
+
+The source is the locked arXiv:2408.07818v3 paper, SHA-256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`,
+equations (5.74)--(5.79) on printed page 55.  The factorization theorem is an
+exact audit of the already formalized canonical-`H0` ambient sum.  The
+conditional obstruction is not attributed to the paper as a numbered result.
+
+Exactly four public declarations are frozen, in source order:
+
+- `Boltzmann.Estimates.equation579TensorRealFactor`;
+- `Boltzmann.Estimates.equation579AmbientCoverageResidual`;
+- `Boltzmann.Estimates.equation579AmbientSeriesSum_eq_tensorFactor_mul_residual`;
+- `Boltzmann.Estimates.not_factorsThrough_equation579AmbientSeriesSum_of_witnesses`.
+
+`equation579TensorRealFactor data H z` is the `Real` value of the product of
+`data.initialOneParticleDensity` over exactly the explicit paper carrier `H`.
+The dimension `d`, ambient size `s`, parameters, and dependent data remain
+implicit; `H` and the full paper configuration `z` are explicit.  No tensor
+carrier is chosen by the declaration.
+
+`equation579AmbientCoverageResidual data H0 z` is the exact
+`equation579UnorderedPenroseH0FilteredFixedMultiplierSum` with the same
+`parameters.epsilon`.  Its coefficient at each retained carrier is the real
+value of
+`grandCanonicalWeightedEquation579PaperExternalCoverageSeries`; hence the
+grand-canonical partition inverse, factorial series, activity, tail integral,
+external indicator, and tail-coverage normalization remain those of the
+predecessor.
+
+The exact factorization theorem quantifies independent
+`H H0 : PaperLabelSubset s` and every `z : PaperConfiguration d s` and states
+
+```text
+equation579H0FilteredAmbientSeriesSum data H H0 z =
+  equation579TensorRealFactor data H z *
+    equation579AmbientCoverageResidual data H0 z.
+```
+
+The proof distributes the common tensor through the two finite sums.  It
+does not recover an individual summand from this aggregate equality.
+
+The conditional obstruction theorem additionally takes ambient
+configurations `z` and `z'` and the four dependent hypotheses
+
+```text
+restrictPaperConfiguration H0 z = restrictPaperConfiguration H0 z'
+equation579AmbientCoverageResidual data H0 z =
+  equation579AmbientCoverageResidual data H0 z'
+equation579AmbientCoverageResidual data H0 z' ≠ 0
+equation579TensorRealFactor data H z ≠
+  equation579TensorRealFactor data H z'.
+```
+
+Its conclusion is the negation of
+`Function.FactorsThrough (equation579H0FilteredAmbientSeriesSum data H H0)
+  (restrictPaperConfiguration H0)`.  The quantifier order is essential: the
+witness configurations and all three value conditions are supplied for the
+fixed data and carriers.  The theorem does not assert their existence or a
+uniform failure of factorization.
+
+The paper's `[s] \ H1` external factor is unchanged, including in the first
+line of (5.82) on printed page 56.  No `H0 \ H1` coefficient, equality of
+carriers, residual locality, multiplier locality, representation inhabitant,
+or individual cumulant theorem is part of this freeze.  This is not full
+signed (5.79), estimate (5.71), Proposition 5.18, the zero-time bound, or
+Theorem 1.  The four declarations are frozen and proved; they add no external
+or project assumption.
+
+Review evidence dated 2026-08-16 is the source hash
+`b813ea14758b357dac37a3108583e5361ea5d7a1e0346fb3ed36efaeacde9c82`.
+The source
+`Boltzmann/Estimates/Proposition518Equation579H0FactorThroughObstruction.lean`
+is frozen at 134 lines and 5756 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries`.
+It has four public declarations and no private declaration; exactly the four
+public names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

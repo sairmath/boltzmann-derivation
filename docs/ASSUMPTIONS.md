@@ -6076,3 +6076,40 @@ and
 `Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary`.
 It has six public declarations and three private implementation declarations;
 only the six public names are registered.
+
+## The equation-(5.79) factor-through obstruction is conditional
+
+The four public declarations in
+`Proposition518Equation579H0FactorThroughObstruction` are ordinary proved
+definitions or theorems and add no project axiom.  The common-factor theorem
+quantifies an arbitrary tensor carrier `H` independently of the canonical
+target `H0`; it does not freeze the implementation to the full carrier or
+identify two paper carriers.
+
+The non-factorization theorem has four essential supplied witness conditions:
+two ambient configurations restrict equally to `H0`, their residual values
+are equal, the common residual value is nonzero, and their tensor factors
+differ.  Only under those hypotheses does cancellation contradict a proposed
+`Function.FactorsThrough`.  The module supplies no witnesses, does not derive
+them from the input density, and does not state that every canonical sum fails
+to factor.
+
+This diagnostic result leaves the current Main representation premise
+unchanged.  It proves neither locality nor nonlocality of the residual by
+itself, and it supplies no locality theorem for the original full-complement
+Penrose multiplier or the complete finite sum.  In particular, it cannot be
+used to infer an individual cumulant identity from the existing aggregate
+boundary.
+
+The paper source is (5.74)--(5.79), printed page 55.  The original external
+factor still uses `[s] \ H1`; no `H0 \ H1` replacement or equivalence is
+introduced.  There is no paper-forest coverage, `L1`, complete `L1 union L2`,
+support equality, no-isolated result, estimate (5.71), Proposition 5.18,
+zero-time bound, or Theorem 1 proof.
+
+The source has SHA-256
+`b813ea14758b357dac37a3108583e5361ea5d7a1e0346fb3ed36efaeacde9c82`
+and is 134 lines and 5756 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries`.
+It has four public declarations and no private declaration; only the four
+public names are registered.
