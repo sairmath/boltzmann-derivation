@@ -2001,6 +2001,55 @@ The source has one public declaration and one private declaration and is
 frozen at 84 lines and 3750 bytes with SHA-256
 `aeb7616098f26b67ea0bd49b7e52a8aff159d3f2c90bf7774dcab598b256e01e`.
 
+## Literal initial-series zero-time boundary freeze
+
+The following declarations are frozen:
+
+- `Boltzmann.Main.InitialSeriesZeroTimeCorrelationBound`;
+- `Boltzmann.Main.zeroTimeCorrelationBound_iff_initialSeriesZeroTimeCorrelationBound`.
+
+Their source map is Definition 1.3, equations (1.7)--(1.8), the complete
+factorial correlation series in equation (1.11), the zero-time instance of
+equation (1.18), and the generated initial-law representation.  Proposition
+5.18, especially equations (5.70)--(5.82), is the paper's downstream analytic
+route but is not a theorem frozen here.
+
+The first declaration fixes implicit natural `d`, then takes real epsilon and
+a `OneParticleProbabilityDensity d`.  Its proposition quantifies natural
+`s`, `1 <= s`, and `(s : Real) <= |Real.log epsilon|`, in that order.  The
+conclusion is the exact ENNReal integral of `absoluteDifference` between
+`correlationRescaling d epsilon s` times the complete `n : Nat` tail `tsum`
+of `inverseFactorial n` and `initialSectorDensity` head--tail integrals, and
+the existing `boltzmannProductComparison`; the bound is exactly
+`ENNReal.ofReal (Real.rpow epsilon (paperTheta d))`.  The outer `s` is
+positive, while the inner `n = 0` sector is retained.  No positivity,
+dimension, finite-value, or summability premise is part of this definition.
+
+The second declaration takes implicit `d` and epsilon, followed by
+`0 < epsilon`, normalized `f0`, original hard-sphere regularity, and
+`2 <= d`.  It freezes an iff between the existing
+`ZeroTimeCorrelationBound epsilon hepsilon f0 regularity hd` and the literal
+series predicate with the same epsilon and `f0`.  The proof is bidirectional
+rewriting by the exact generated-evolution ENNReal representation; it changes
+no cutoff, factorial, normalization, comparison product, exponent, or
+admissible-`s` dependency.
+
+The underlying almost-everywhere and infinite-series transport was proved in
+the earlier `ZeroTimeCorrelationRepresentation` checkpoint.  The present
+freeze packages that result as a source-facing boundary equivalence; it does
+not prove either analytic boundary.  The series remains unsimplified and may
+take value `infinity`, including equality of infinite ENNReal values under the
+existing `absoluteDifference` convention.
+
+No `B0` initial cumulant estimate, Proposition 5.18, forest or retained-label
+carrier construction, identification among the printed `H`, `H0`, and `H1`,
+smallness threshold, zero-time decay proof, arbitrary-external-evolution
+statement, positive-time assembly, or full Main/Theorem-1 conclusion is
+frozen.  The module has two public declarations and no private declaration.
+
+The source is frozen at 82 lines and 3887 bytes with SHA-256
+`3c1ddef90e992906a39129f3414df9c8c15f4829f527f5b1fb36292372efe077`.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
