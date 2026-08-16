@@ -13364,3 +13364,55 @@ has SHA-256
 280 lines, and 13925 bytes.  It has two direct imports, three public
 declarations, and three private implementation theorems; exactly the three
 public names are registered.
+
+## The ambient scalar and selected product now feed one molecule factor
+
+The `Proposition518Equation579ConcreteTensorMoleculeInitialLinkConsumer`
+checkpoint composes the conditional fixed-output boundaries from Proposition
+3.25 equation (3.16), printed page 34, equation (5.72) on page 54, the selected
+close factor in equation (5.77) on page 55, and the last scalar absorption in
+equation (5.82) on page 56.
+
+`grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_initialDensityProduct_mul_initialLinkFactor_of_ambient_le_rpow`
+starts from the sharp two-carrier magnitude bound.  A supplied pointwise
+`hambient` bounds the complete external/ambient coverage series by
+`ENNReal.ofReal (parameters.epsilon ^ (initialLinkUpsilon d * |H1|))`.
+The molecule-subcarrier AE theorem then absorbs that exact scalar times the
+same selected close product into an actual complete
+`Molecule.initialLinkFactor`.  The conclusion retains the initial-density
+tensor on independent `H` and the full molecule factor and removes the
+ambient series from the right side without bounding either retained factor by
+one.
+
+The dependency order is part of the result.  The complete equation-(3.16)
+premise and independent `H`, `H1` precede the pointwise ambient bound; only
+then come the certified output, implicit molecule/well-formedness/labeling,
+the explicit subcarrier bridge, link-boundary convention, and complement-card
+bound.  Positivity and `epsilon < 1` are taken from the same
+`Proposition325Parameters`, while the initial density is supplied by
+`Proposition325Dependencies d parameters`.  No second epsilon or density is
+introduced.
+
+This historicalizes only the conditional scalar-composition seam.
+`hambient`, the equation-(3.16) premise, molecule, bridge, distance transport,
+and remaining-cardinality witness are not constructed.  In particular, this
+low-level Estimates theorem does not import or apply the Main fixed-scale
+ambient threshold.  The external expression still depends on the full paper
+configuration inside the `hambient` premise.  The tensor carrier `H` remains
+independent of `H1` and any `H0`; no `L1`, `L2`, support union, map
+measurability, pointwise contact statement, forest, no-isolated, singleton,
+or all-output claim is added.
+
+The inherited object is an absolute-value magnitude series whose allowed-far
+factor and sign were already dropped by the sharp majorant.  Hence the result
+does not recover cancellation, construct a signed equation-(5.79) summand,
+sum over outputs or retained subsets, identify an individual cumulant, infer
+a termwise fact from an aggregate, prove printed (5.81), Proposition 5.18,
+`B0`, an epsilon threshold, a zero-time bound, a Main endpoint, or Theorem 1.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation579ConcreteTensorMoleculeInitialLinkConsumer.lean`
+has SHA-256
+`7fc3a2386ad01acb961f266420e3c04f065d21243aa0a3a5209029a4f9fda8af`,
+183 lines, and 9495 bytes.  It has two direct imports, one public theorem, and
+no private declaration; the public name is registered.

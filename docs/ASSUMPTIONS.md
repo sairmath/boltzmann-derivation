@@ -5049,3 +5049,46 @@ The source has SHA-256
 and is 280 lines and 13925 bytes.  It has two direct imports, three public
 declarations, and three private implementation theorems; exactly the public
 surface is registered.
+
+## The tensor-to-molecule consumer keeps both analytic boundaries explicit
+
+`grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_initialDensityProduct_mul_initialLinkFactor_of_ambient_le_rpow`
+is an ordinary proved AE inequality and introduces no trust-ledger
+assumption.  It consumes the explicit equation-(3.16) premise, independent
+literal carriers `H` and `H1`, and the pointwise premise
+
+`ambient(H1,z) <= ofReal(parameters.epsilon^(upsilon*|H1|))`
+
+for every paper configuration `z`.  That ambient premise appears before the
+certified output, molecule representation, and bridge, so it is independent
+of those later choices.
+
+The later explicit obligations are the certified concrete output, a supplied
+molecule subcarrier bridge, an all-link boundary convention, and the natural
+cardinality bound on the complementary links.  Molecule data,
+well-formedness, and normalized labels are implicit parameters of the bridge.
+The theorem uses the positivity and strict-one fields of the same
+`Proposition325Parameters`; `data : Proposition325Dependencies d parameters`
+supplies the initial density.  No hidden second epsilon, density, dimension,
+particle-number, nonempty-carrier, integrability, summability, or smallness
+assumption is inserted.
+
+The ambient bound is not proved here from `A0`, `B0`, a lattice cover, or a
+fixed-scale threshold.  The bridge, distance equalities, configuration map,
+and remaining-cardinality proof are likewise not constructed.  No equality
+among `H`, `H1`, and a paper `H0` is assumed; no `L1`, `L2`, support union,
+map measurability, forest, no-isolated, singleton, or all-output premise is
+silently added.
+
+The conclusion retains both the initial-density tensor and
+`ENNReal.ofReal` of the actual complete molecule factor.  It does not claim a
+pointwise contact identity or restore the sign and allowed-far factors already
+lost by the magnitude majorant.  No signed summand, cancellation, output or
+subset sum, cumulant identity, aggregate-to-termwise inference, printed
+(5.81), Proposition 5.18, `B0`, threshold, zero-time estimate, Main result, or
+Theorem 1 is assumed or proved.
+
+The source has SHA-256
+`7fc3a2386ad01acb961f266420e3c04f065d21243aa0a3a5209029a4f9fda8af`
+and is 183 lines and 9495 bytes.  It has two direct imports, one public
+theorem, and no private declaration; only the public theorem is registered.

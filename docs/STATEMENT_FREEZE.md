@@ -2520,6 +2520,57 @@ It has two direct imports, three public declarations, and three private
 implementation theorems.  Exactly the three public names above enter the
 blueprint and axiom registries.
 
+## Concrete tensor-to-molecule ambient-scalar consumer freeze
+
+The source mapping is Proposition 3.25 equation (3.16) on printed page 34,
+equation (5.72) on page 54, the selected close product in equation (5.77) on
+page 55, and the final scalar absorption in equation (5.82) on page 56.  This
+checkpoint freezes exactly one public theorem:
+
+`Boltzmann.Estimates.grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_initialDensityProduct_mul_initialLinkFactor_of_ambient_le_rpow`.
+
+Its implicit prefix is `{d s}`, `parameters`, `data`, `classes`, and
+`integrals`.  The explicit arguments are the complete equation-(3.16)
+premise, independent literal subsets `H` and `H1`, a pointwise
+all-configuration bound of the external/ambient series by
+`ENNReal.ofReal (parameters.epsilon ^
+(initialLinkUpsilon d * (H1.card : Real)))`, and one output certified in the
+concrete unordered Penrose range.  Implicit molecule data, well-formedness,
+and normalized labeling then precede the explicit subcarrier bridge,
+all-link boundary convention, and the exact natural-cardinality premise on
+the complement of `selectedLinks`.
+
+The conclusion is almost everywhere on `PaperConfiguration d s`.  Its left
+side is the unscaled concrete fixed-output two-carrier magnitude series.  Its
+right side is exactly the initial-density product on `H` multiplied by
+`ENNReal.ofReal` of the complete `Molecule.initialLinkFactor` at the bridge's
+configuration map.  The ambient series and the
+`epsilon^(initialLinkUpsilon d * |H1|)` scalar are absent from the conclusion
+because the pointwise ambient premise and the molecule-subcarrier AE theorem
+consume them together.  The theorem uses the positive and strict-one fields
+of the same `Proposition325Parameters`; it adds no second epsilon.
+
+The ambient bound, equation-(3.16) representation, molecule, bridge, distance
+transport, boundary conventions, and complement-cardinality witness remain
+premises.  No Main threshold is invoked in this Estimates-layer theorem.
+`H` remains independent of `H1` and any `H0`; no `L1`, `L2`, support-union,
+configuration-map measurability, pointwise contact, forest, no-isolated,
+singleton, or all-output result is frozen.
+
+The series is a nonnegative absolute-value magnitude carrier.  The upstream
+sharp bound has already dropped the sign and allowed-edge factors.  No signed
+equation (5.79), cancellation, output or retained-subset sum, individual
+cumulant identity, aggregate-to-termwise inference, printed equation (5.81),
+Proposition 5.18, `B0` estimate, epsilon threshold, zero-time result, Main
+endpoint, or Theorem 1 is frozen.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579ConcreteTensorMoleculeInitialLinkConsumer.lean`
+is frozen at 183 lines and 9495 bytes with SHA-256
+`7fc3a2386ad01acb961f266420e3c04f065d21243aa0a3a5209029a4f9fda8af`.
+It has two direct imports, one public theorem, and no private declaration.
+Exactly that public name enters the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
