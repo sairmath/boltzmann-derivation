@@ -15,34 +15,33 @@ module path and namespace substituted for its old `HardSphere` example.
 
 ### Current checkpoint and verification status
 
-The current integration descends directly from the clean verified predecessor
-`1dafd19c51f6b1285b8dad1ab517218dd0ce9cfc`
-(`Extend spatial-density candidate bounds to all subsets`).  The new
-checkpoint cannot truthfully record its own not-yet-known commit hash; after
-checkout, obtain the authoritative current hash with `git log -1 --oneline`.
-The former starting point `32b9f28` is historical and is no longer a
-continuation point.
+The current integration descends directly from the clean verified
+predecessor `0cc7d6b1bc45da688ac85e09a9ca8c2ca03d7bea`
+(`Bound ambient coverage from spatial density`).  The new checkpoint cannot
+truthfully record its own not-yet-known commit hash; after checkout, obtain
+the authoritative current hash with `git log -1 --oneline`.  The former
+starting point `32b9f28` is historical and is no longer a continuation point.
 
 This exact nine-path verified checkpoint adds the frozen source
-`Boltzmann/Main/Proposition518Equation579AmbientCoverageSpatialDensityThreshold.lean`,
+`Boltzmann/Main/Proposition518Equation579AmbientCoverageSpatialDensityLogRangeThreshold.lean`,
 SHA-256
-`58aae9d019026673f1ed17f60cabf140d031fcc84e6fde6c31ca750773ec8ec7`,
-83 lines and 4080 bytes, together with its umbrella import, one public name in
+`ee0dd3e08783ccfce1a5eaaf976da1a3e4053e1a18e6ac7ab8bad1e895e4338f`,
+88 lines and 4301 bytes, together with its umbrella import, one public name in
 each declaration registry, four documentation-ledger updates, and this
 handoff update.  The source has exactly two direct imports, in order
-`Proposition518Equation579AmbientCoverage` then
-`Proposition518Equation582CorrectedCandidateSpatialDensityAllSubsets`; it has
-one public theorem and no private declaration.
+`Proposition518InitialCapRange` then
+`Proposition518Equation579AmbientCoverageSpatialDensityThreshold`; it has one
+public theorem and no private declaration.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,383 build jobs;
-- 727 umbrella modules and 728 trust-audited Lean files;
-- a 727-module/1,375-internal-edge import DAG;
-- 4,788 axiom-audited declarations using only `Classical.choice`,
+- 9,384 build jobs;
+- 728 umbrella modules and 729 trust-audited Lean files;
+- a 728-module/1,377-internal-edge import DAG;
+- 4,789 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 6,941 blueprint declarations;
+- 6,942 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,6 +53,8 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 The immediate predecessor milestones leading into this checkpoint are:
 
+- `0cc7d6b` -- compose the all-subsets supplied-density candidate bound with
+  the full-configuration ambient external-and-cross coverage inequality;
 - `1dafd19` -- extend the supplied-density candidate-series threshold to
   every capped retained subset by exact empty normalization;
 - `069b81e` -- combine the supplied-density corrected candidate slices with
@@ -177,6 +178,9 @@ of printed pages 54--56:
 22. a parallel ambient external-and-cross coverage threshold which retains
     the full-configuration factors and composes their proved candidate
     inequality with item 21 under the same supplied finite AE boundary.
+23. an exact logarithmic-range wrapper for item 22 which derives the retained
+    `A 0` cap from the later upper range for `s`, with the same epsilon and no
+    lower particle-number premise or rounding convention.
 
 The eighth item removes the former realization, specification, and forest
 premises under one visible implementation convention.  It does not prove
@@ -237,6 +241,12 @@ outer `n = 0` sector.  It neither restricts them to `H0` nor identifies the
 ambient coverage object with the full signed (5.79) expression.  The older
 B0/cover ambient theorem, its log-range wrapper, and downstream molecule
 consumer remain unchanged.
+
+The twenty-third now removes only the explicit retained-set cap from item 22.
+It uses `Proposition518InitialCapRange` with the same later parameter epsilon,
+keeps `s = 0`, empty `H1`, the full configuration, and the outer `n = 0`
+sector, and takes no new threshold.  It does not migrate the downstream
+molecule consumer or alter the older B0/cover log-range endpoint.
 
 ### Exact remaining blockers
 
@@ -300,8 +310,10 @@ consumer remain unchanged.
    variant obtained by exact empty normalization without a new threshold.
    The ambient external-and-cross coverage object now also has a parallel
    supplied-density threshold, retaining its full-configuration factors.
-   The older B0/cover candidate and ambient endpoints are unchanged; the
-   log-range ambient wrapper and later consumers still use that older route.
+   Its parallel log-range wrapper now derives the retained cap from the exact
+   later upper range without adding `1 ≤ s`.  The older B0/cover candidate,
+   ambient, and log-range endpoints are unchanged, and later molecule
+   consumers still use that older route.
    The new empty branch bypasses rather than repairs the false literal
    `k = 0` factorial-tail inequality in (5.82), and no endpoint here proves
    the complete printed equation or signed (5.79) identity.
@@ -311,9 +323,9 @@ consumer remain unchanged.
    the caller to supply the AE density bound directly; it constructs neither
    a cover nor a cover-free B0-to-density bridge.  The supplied-density
    ambient endpoint avoids the cover only because its finite AE boundary is
-   a caller premise; it does not migrate the log-range or molecule consumer.
-   The `B0` cumulant estimate and the complete initial-data-to-zero-time
-   analytic bound remain absent.
+   a caller premise; its log-range wrapper retains that premise and does not
+   migrate the molecule consumer.  The `B0` cumulant estimate and the complete
+   initial-data-to-zero-time analytic bound remain absent.
 8. `Proposition325LayerZeroTruncationMatch` remains an explicit unproved
    almost-everywhere premise, not a pointwise theorem.  The new iff shows that
    `InitialSeriesZeroTimeCorrelationBound` and the complete layer-zero
@@ -353,11 +365,12 @@ consumer as any such derivation.
 The all-dimensional candidate route now covers every retained subset by a
 genuine case split using the exact empty-candidate normalization, and the
 ambient external-and-cross coverage endpoint now composes with it while
-retaining the full configuration.  Any later consumer migrated to this route
-must accept the explicit finite `AESpatialDensityBound`; it must not infer
-that boundary from `B0`, a `Bol` norm, a cover, or Main initial data.
-Existing B0/cover log-range and molecule consumers have not been migrated and
-their signatures remain authoritative.
+retaining the full configuration.  Its parallel log-range endpoint now
+removes the explicit retained cap through the exact source range, with no
+lower bound on `s`.  Any later consumer migrated to this route must accept the
+explicit finite `AESpatialDensityBound`; it must not infer that boundary from
+`B0`, a `Bol` norm, a cover, or Main initial data.  The older B0/cover
+endpoints and the downstream molecule consumer remain authoritative.
 
 The aggregate-to-series, one-output physical-factor, selected scalar-weight,
 two-carrier magnitude-consumer, conditional molecule-subcarrier, and
@@ -365,8 +378,8 @@ ambient-scalar-to-molecule consumer seams are now frozen, as is the corrected
 close-union implication from a caller-supplied finite spatial-density bound
 and its corrected finite-candidate-slice, nonempty-series, and exact
 all-subsets consumers, together with the full-configuration ambient coverage
-consumer.  The full termwise signed equation-(5.79) representation and its
-analytic estimate are not.
+consumer and its exact logarithmic-range wrapper.  The full termwise signed
+equation-(5.79) representation and its analytic estimate are not.
 
 ## 1. Exact starting point
 

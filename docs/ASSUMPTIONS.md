@@ -5414,3 +5414,35 @@ The source has SHA-256
 `58aae9d019026673f1ed17f60cabf140d031fcc84e6fde6c31ca750773ec8ec7`
 and is 83 lines and 4080 bytes.  It has two direct imports, one public theorem,
 and no private declaration; only the public theorem is registered.
+
+## The spatial-density log-range wrapper adds no lower particle bound
+
+The one public theorem in
+`Proposition518Equation579AmbientCoverageSpatialDensityLogRangeThreshold` is
+an ordinary proved implication and adds no project axiom.  Its fixed
+assumptions are natural `d`, natural `L`, `rho : ENNReal`, `2 ≤ d`, and
+`rho ≠ ⊤`.  Every later invocation still supplies the finite primitive
+boundary `AESpatialDensityBound (fun w ↦ f0 w) rho`.
+
+The later inputs are compatible parameters with their exact layer and epsilon
+comparisons, natural `s` satisfying
+`(s : Real) ≤ |Real.log parameters.epsilon|`, an arbitrary retained subset,
+full paper configuration, and one-particle probability density.  The wrapper
+derives the former `H1.1.card ≤ parameters.A 0` premise from
+`Proposition518InitialCapRange`; it neither assumes that cap publicly nor
+adds `1 ≤ s`.  The exact natural-cap bridge uses no new rounding assumption.
+
+No `beta`, `B0`, gradient predicate, concrete initial-data package, or
+`LatticeBallsCover` is assumed.  Empty `H1`, `s = 0`, the full-configuration
+external and cross factors, and the outer grand-canonical `n = 0` sector are
+preserved.  The old B0/cover log-range theorem, the capped supplied-density
+ambient theorem, and all downstream consumers retain their signatures.
+
+No complete signed equation-(5.79) representation, contact repair, `H0`
+identification, forest, tensor, individual cumulant, Proposition 5.18,
+zero-time estimate, Main endpoint, or Theorem 1 is assumed or proved.
+
+The source has SHA-256
+`ee0dd3e08783ccfce1a5eaaf976da1a3e4053e1a18e6ac7ab8bad1e895e4338f`
+and is 88 lines and 4301 bytes.  It has two direct imports, one public theorem,
+and no private declaration; only the public theorem is registered.
