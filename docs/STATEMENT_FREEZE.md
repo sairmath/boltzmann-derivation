@@ -1988,8 +1988,10 @@ Empty `H` is included and both sides are the unit empty product.
 No dimension, epsilon, compatibility, measurability, mass, finiteness, or
 smallness premise is frozen.  No bound by `1` follows: probability-density
 normalization is not a pointwise bound.  The fixed-Penrose absolute coverage
-series remains unchanged and does not consume this theorem, so no complete
-fixed equation-(5.79) summand or majorant is frozen.
+source remains unchanged.  At this checkpoint it did not consume the tensor
+theorem; the later two-carrier freeze below now composes the two declarations
+without identifying their independent carriers.  No complete fixed
+equation-(5.79) summand or majorant is frozen here.
 
 The freeze constructs no parameter or dependency record, equation-(3.16)
 proof, `H0`, Penrose output, signed assembly, forest/cumulant estimate,
@@ -2049,6 +2051,65 @@ frozen.  The module has two public declarations and no private declaration.
 
 The source is frozen at 82 lines and 3887 bytes with SHA-256
 `3c1ddef90e992906a39129f3414df9c8c15f4829f527f5b1fb36292372efe077`.
+
+## Independent fixed-Penrose tensor-carrier freeze
+
+The following declarations are frozen:
+
+- `Boltzmann.Estimates.grandCanonicalWeightedEquation579FixedPenroseTensorCarrierMagnitudeSeries`;
+- `Boltzmann.Estimates.grandCanonicalWeightedEquation579FixedPenroseTensorCarrierMagnitudeSeries_eq_initialDensityProduct_mul_absoluteCoverageSeries`;
+- `Boltzmann.Estimates.grandCanonicalWeightedEquation579FixedPenroseTensorCarrierMagnitudeSeries_le_initialDensityProduct_mul_selected_mul_ambient`.
+
+Their source map is Proposition 3.25 equation (3.16) on printed page 34;
+the fixed Penrose expansion and products in equations (5.76)--(5.77); the
+unsubscripted tensor exponent `H`, `H1`-indexed fixed-output factors, and sign
+placement in equation (5.79) on printed page 55; and the original coverage
+product on the left-hand side of (5.80).  Equation (5.82) on printed page 56
+uses `H0` and is recorded only as the unresolved carrier comparison.
+
+The definition first takes arbitrary decidable edge and output types,
+implicit natural `d` and `s`, an implicit `Proposition325Parameters`, and a
+`Proposition325Dependencies d parameters`.  It then takes independent
+`H H1 : PaperLabelSubset s`, one full paper configuration, a finite edge set,
+an explicit `PenroseMapSpecification`, one certified output in its finite
+range, and an event predicate.  Its value is exactly
+`ENNReal.ofReal` of the absolute finite real `data.fA 0` product on `H`
+multiplied by the existing fixed-Penrose absolute coverage series on `H1`,
+using `parameters.epsilon` and `data.initialOneParticleDensity` from that same
+dependency package.
+
+The equality theorem keeps the same explicit inputs and additionally takes
+the matching class enumeration, integral realization, and complete
+`Proposition325Equation316`.  It replaces only the tensor factor by the exact
+finite product of `data.initialOneParticleDensity` on `H`; the fixed-output
+series on `H1` is unchanged.  The inequality theorem applies the existing
+sharp fixed-output bound and freezes a right side containing, in order, the
+density product on `H`, `ENNReal.ofReal` of the selected-event product, and
+the ambient external-and-coverage series on `H1`.  Neither finite product is
+dropped or bounded by one.
+
+No nonemptiness premise is frozen for either carrier.  Empty `H` gives the
+unit tensor product, but no equality of the complete series with one follows.
+The two carriers remain independent: no equality `H = H0` or `H = H1`, no
+support `p(L2)`, and no union relation `H1 union p(L2) = H0` is frozen.  Thus
+the unsubscripted `H` in (5.79) is not silently identified with the `H0` in
+(5.82).
+
+The old generic tensor and fixed-Penrose modules remain unchanged.  This
+freeze closes only their conditional two-carrier magnitude composition.  It
+does not construct the paper edge carrier, Penrose map/output, forest
+properties, or physical event; repair the contact or full-configuration
+dependence issues; sum over retained subsets or outputs; preserve signed
+cancellation; state the full fixed summand of (5.79); or consume the separate
+candidate inequality in (5.80).
+
+No equation-(3.16) realization, `B0` consequence, forest/cumulant estimate,
+Proposition 5.18, zero-time rate, smallness threshold, Main endpoint, or
+Theorem 1 conclusion is constructed or proved.  The module has three public
+declarations and no private declaration.
+
+The source is frozen at 141 lines and 7451 bytes with SHA-256
+`5b32d0f6d71d942cc9b9eaf53a9054daaba2588c61712b2dbf9ab21d1a96596e`.
 
 ## Freeze protocol
 
