@@ -5270,3 +5270,40 @@ The source has SHA-256
 `7578887b0f2b60a882bf2228b3ffc7fa3475d99522384b3896f3715c589edf6d`
 and is 208 lines and 9272 bytes.  It has two direct imports, two public
 theorems, and three private theorems; only the public theorems are registered.
+
+## The all-dimensional corrected candidate keeps spatial density explicit
+
+The sole public theorem in
+`Proposition518Equation581CorrectedCandidateSpatialDensity` is an ordinary
+proved implication and adds no project axiom.  It fixes `d`, `L`, and a
+spatial-density constant `rho` before the threshold and explicitly assumes
+`rho ≠ ⊤`.  For every later candidate it requires
+`AESpatialDensityBound (fun w ↦ f0 w) rho`; this boundary is supplied by the
+caller, not constructed by the theorem.
+
+The later `f0 : OneParticleProbabilityDensity d` carries the measurability
+used to apply the primitive close-union theorem.  There is no separate
+measurability premise and no theorem here proves measurability of a candidate
+function.  The other later inputs are compatible parameters with the fixed
+layer count and threshold comparison, `s`, `n`, the retained subset with its
+`A 0` cardinality proof, and the full paper configuration.
+
+No `beta`, `B0`, gradient predicate, `LatticeBallsCover`, or concrete
+initial-data package is assumed by the new declaration.  This does not make
+those premises disappear from the older B0 corrected-candidate theorem or
+its downstream consumers: that public theorem and every existing signature
+remain unchanged.  The new variant is all-dimensional only after the caller
+has supplied a finite AE spatial-density boundary, and it derives neither
+that boundary nor an all-dimensional cover.
+
+No complete equation-(5.79) representation, tensor-carrier identification,
+`f^A(0)` bridge, grand-canonical normalization, remaining particle-number
+series, equation (5.82), forest, cumulant, Proposition 5.18, zero-time bound,
+Main endpoint, or Theorem 1 is assumed or proved.  The conclusion is only the
+corrected integrated equation-(5.80) candidate cardinality sum, not the
+inequality printed as (5.81).
+
+The source has SHA-256
+`95b41a15539ae9b8dfbf80c432e728abdb009bea6272b8472729ef0a7a526bdd`
+and is 157 lines and 7517 bytes.  It has two direct imports, one public
+theorem, and no private declaration; only the public theorem is registered.

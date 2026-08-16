@@ -13648,3 +13648,44 @@ SHA-256
 `7578887b0f2b60a882bf2228b3ffc7fa3475d99522384b3896f3715c589edf6d`,
 208 lines, and 9272 bytes.  It has two direct imports, two public theorems,
 and three private theorems; exactly the two public names are registered.
+
+## The corrected candidate now has an all-dimensional supplied-density variant
+
+`exists_pos_equation580PaperCandidateIntegral_le_correctedLocalFactorCardinalitySum_of_aeSpatialDensityBound_fixedScales`
+feeds the primitive spatial-density close-union estimate into the existing
+cardinality-slice majorant for the integrated equation-(5.80) candidate.  It
+specializes the abstract anchors to the retained positions of the supplied
+paper configuration and replaces every selected local-mass factor by the
+corrected `epsilon^(d - 1/2)` bound in the finite cardinality sum.
+
+Natural `d` and `L` and a finite `rho : ENNReal` with `rho ≠ ⊤` are fixed
+before one positive `epsilon0`.  The compatible parameter block, its same
+epsilon comparison, tail cardinality `n`, retained subset and
+`H1.1.card ≤ parameters.A 0` proof, full paper configuration, one-particle
+probability density, and explicit
+`AESpatialDensityBound (fun w ↦ f0 w) rho` all follow the threshold.  The
+probability-density object supplies the measurability proof used internally;
+there is no separate public measurability binder.
+
+The finite range and cutoff are unchanged, so `n = 0`, `H1 = empty`, and an
+admissible `m = 0` slice remain represented.  The earlier B0 theorem
+`exists_pos_equation580PaperCandidateIntegral_le_correctedLocalFactorCardinalitySum_fixedScales`
+is unchanged.  The new parallel API removes `beta`, `B0`, the gradient
+predicate, concrete initial-data package, and `LatticeBallsCover` only by
+requiring the caller to supply the finite AE spatial-density boundary
+directly.  It derives none of those inputs and constructs no all-dimensional
+cover.
+
+This is still the corrected integrated candidate majorant between (5.80) and
+the intended local step near (5.81), not the false comparison printed as
+(5.81).  It does not identify the candidate with the complete signed (5.79)
+integrand, assemble the remaining particle-number series or (5.82), construct
+a Penrose or molecule forest, identify the tensor carrier or `f^A(0)`, prove
+an individual cumulant, Proposition 5.18, a zero-time estimate, or Theorem 1.
+
+The frozen source
+`Boltzmann/Main/Proposition518Equation581CorrectedCandidateSpatialDensity.lean`
+has SHA-256
+`95b41a15539ae9b8dfbf80c432e728abdb009bea6272b8472729ef0a7a526bdd`,
+157 lines, and 7517 bytes.  It has two direct imports, one public theorem, and
+no private declaration; exactly the public name is registered.
