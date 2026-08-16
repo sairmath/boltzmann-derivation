@@ -3794,3 +3794,38 @@ The source is frozen at 280 lines and 13925 bytes with SHA-256
 `f745edeff424faf95c0c668ff0b3bfcb9b1c066bc65bfd6d23ad05f0e5cf9409`.
 It has two direct imports, three public declarations, and three private
 implementation theorems; only the public declarations enter the registries.
+
+### Ambient-scalar consumer with an actual molecule initial-link factor
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Proposition 3.25 equation (3.16), printed page 34; equation (5.72), printed page 54; the selected close product in equation (5.77), printed page 55; and the final scalar absorption in equation (5.82), printed page 56 | `Boltzmann.Estimates.grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_initialDensityProduct_mul_initialLinkFactor_of_ambient_le_rpow` | Given the exact tensor representation, a pointwise bound of the complete ambient series by `ofReal(epsilon^(upsilon*|H1|))`, and the explicit molecule-subcarrier premises, bounds the unscaled concrete fixed-output magnitude series almost everywhere by the initial-density product on independent `H` times the actual complete molecule initial-link factor. |
+
+The implicit arguments are `d`, `s`, the parameter, dependency,
+class-enumeration, and integral records.  The explicit order is the complete
+equation-(3.16) premise, `H`, `H1`, the uniform pointwise `hambient`, the
+certified output, the bridge, boundary convention, and complement-cardinality
+bound; molecule data, well-formedness, and normalized labeling are implicit
+between the output and bridge.  The theorem uses
+`parameters.epsilon_positive` and `parameters.epsilon_lt_one.le` rather than
+adding a second epsilon hypothesis.  The same data record supplies the
+initial density.
+
+This is stronger than merely leaving the scalar and ambient factor visible,
+but it remains conditional.  It neither constructs `hambient` nor imports the
+Main threshold that can supply such a premise under additional fixed-scale
+data.  It does not construct the molecule bridge or cardinality bound,
+identify `H` with `H1` or `H0`, choose paper `L1` or `L2`, or restrict the
+external factor to an `H0` configuration.  Contact remains AE and the
+configuration map gains no measurability or measure-preserving property.
+
+The source object is a nonnegative magnitude majorant.  The upstream sharp
+bound has already removed the allowed-edge factors and sign.  Thus no signed
+equation (5.79), cancellation, output or retained-subset sum, individual
+cumulant identity, printed estimate (5.81), Proposition 5.18, `B0` estimate,
+epsilon threshold, zero-time result, Main endpoint, or Theorem 1 follows.
+
+The source is frozen at 183 lines and 9495 bytes with SHA-256
+`7fc3a2386ad01acb961f266420e3c04f065d21243aa0a3a5209029a4f9fda8af`.
+It has two direct imports, one public theorem, and no private declaration; the
+public theorem enters both registries.
