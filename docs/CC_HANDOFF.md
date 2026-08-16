@@ -16,32 +16,32 @@ module path and namespace substituted for its old `HardSphere` example.
 ### Current checkpoint and verification status
 
 The current integration descends directly from the clean verified
-predecessor `0cc7d6b1bc45da688ac85e09a9ca8c2ca03d7bea`
-(`Bound ambient coverage from spatial density`).  The new checkpoint cannot
+predecessor `21457562be3ed4b0cb44c71235a44196f7fdec8b`
+(`Derive spatial ambient bounds from log range`).  The new checkpoint cannot
 truthfully record its own not-yet-known commit hash; after checkout, obtain
 the authoritative current hash with `git log -1 --oneline`.  The former
 starting point `32b9f28` is historical and is no longer a continuation point.
 
 This exact nine-path verified checkpoint adds the frozen source
-`Boltzmann/Main/Proposition518Equation579AmbientCoverageSpatialDensityLogRangeThreshold.lean`,
+`Boltzmann/Main/Proposition518Equation579ConcreteTensorMoleculeSpatialDensityLogRangeThreshold.lean`,
 SHA-256
-`ee0dd3e08783ccfce1a5eaaf976da1a3e4053e1a18e6ac7ab8bad1e895e4338f`,
-88 lines and 4301 bytes, together with its umbrella import, one public name in
-each declaration registry, four documentation-ledger updates, and this
+`d474b0695ed78feaa344b824b6b93dd64f3c91776300d140b838c5d0e94bea75`,
+132 lines and 7390 bytes, together with its umbrella import, one public name
+in each declaration registry, four documentation-ledger updates, and this
 handoff update.  The source has exactly two direct imports, in order
-`Proposition518InitialCapRange` then
-`Proposition518Equation579AmbientCoverageSpatialDensityThreshold`; it has one
-public theorem and no private declaration.
+`Proposition518Equation579ConcreteTensorMoleculeInitialLinkConsumer` then
+`Proposition518Equation579AmbientCoverageSpatialDensityLogRangeThreshold`;
+it has one public theorem and no private declaration.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,384 build jobs;
-- 728 umbrella modules and 729 trust-audited Lean files;
-- a 728-module/1,377-internal-edge import DAG;
-- 4,789 axiom-audited declarations using only `Classical.choice`,
+- 9,385 build jobs;
+- 729 umbrella modules and 730 trust-audited Lean files;
+- a 729-module/1,379-internal-edge import DAG;
+- 4,790 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 6,942 blueprint declarations;
+- 6,943 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -53,6 +53,8 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 The immediate predecessor milestones leading into this checkpoint are:
 
+- `21457562` -- derive the supplied-density ambient power bound directly from
+  the later logarithmic particle range without an explicit retained-set cap;
 - `0cc7d6b` -- compose the all-subsets supplied-density candidate bound with
   the full-configuration ambient external-and-cross coverage inequality;
 - `1dafd19` -- extend the supplied-density candidate-series threshold to
@@ -181,6 +183,9 @@ of printed pages 54--56:
 23. an exact logarithmic-range wrapper for item 22 which derives the retained
     `A 0` cap from the later upper range for `s`, with the same epsilon and no
     lower particle-number premise or rounding convention.
+24. a parallel concrete tensor-to-molecule log-range wrapper which applies
+    item 23 to `data.initialOneParticleDensity` and feeds the resulting
+    uniform ambient bound into the existing conditional molecule consumer.
 
 The eighth item removes the former realization, specification, and forest
 premises under one visible implementation convention.  It does not prove
@@ -248,6 +253,14 @@ keeps `s = 0`, empty `H1`, the full configuration, and the outer `n = 0`
 sector, and takes no new threshold.  It does not migrate the downstream
 molecule consumer or alter the older B0/cover log-range endpoint.
 
+The twenty-fourth removes the B0, gradient, initial-data, and cover binders
+from the existing Main tensor-to-molecule wrapper only by requiring the
+caller to supply a finite AE boundary for the exact density field already in
+the Proposition-3.25 data.  Its conclusion remains almost everywhere, keeps
+`H` independent of `H1`, and retains one actual complete molecule factor.
+The output, bridge, boundary convention, and remaining-link estimate remain
+explicit; the older B0/cover wrapper is unchanged.
+
 ### Exact remaining blockers
 
 1. The construction explicitly fixes non-diagonal unordered pairs and an
@@ -274,12 +287,16 @@ molecule consumer or alter the older B0/cover log-range endpoint.
    weighted factor appearing in the magnitude consumer.  The magnitude route
    now has a conditional consumer that also assumes the complete ambient
    series is pointwise at most that same scalar and then reaches the complete
-   molecule factor.  The new Main log-range wrapper constructs that ambient
-   bound uniformly in the configuration under one earlier threshold, while
-   retaining the later equation-(3.16), cover, and initial-data inputs.  It
-   does not supply a bridge inhabitant.  The abstract remaining-forest carrier
-   can derive the complement-cardinality proof from a supplied `L1` forest and
-   edge equivalence.  The actual-endpoint refinement now removes that
+   molecule factor.  The existing Main log-range wrapper constructs that
+   ambient bound uniformly in the configuration under one earlier threshold
+   while retaining the later equation-(3.16), cover, and initial-data inputs.
+   A parallel wrapper now replaces those cover-side analytic inputs by an
+   explicit finite AE boundary for `data.initialOneParticleDensity`, but it
+   still retains equation (3.16) and every output and molecule representation
+   input.  Neither wrapper supplies a bridge inhabitant.  The abstract
+   remaining-forest carrier can derive the complement-cardinality proof from
+   a supplied `L1` forest and edge equivalence.  The actual-endpoint refinement
+   now removes that
    arbitrary carrier and equivalence: its edges are literally the remaining
    molecule links, and forgetting support proofs recovers their exact
    `linkLines` endpoints.  It still requires an injective placement of the
@@ -312,8 +329,10 @@ molecule consumer or alter the older B0/cover log-range endpoint.
    supplied-density threshold, retaining its full-configuration factors.
    Its parallel log-range wrapper now derives the retained cap from the exact
    later upper range without adding `1 ≤ s`.  The older B0/cover candidate,
-   ambient, and log-range endpoints are unchanged, and later molecule
-   consumers still use that older route.
+   ambient, and log-range endpoints are unchanged.  The parallel concrete
+   tensor-to-molecule wrapper now consumes the supplied-density route, but it
+   remains conditional on equation (3.16), a certified output, the molecule
+   bridge, boundary conventions, and the remaining-link estimate.
    The new empty branch bypasses rather than repairs the false literal
    `k = 0` factorial-tail inequality in (5.82), and no endpoint here proves
    the complete printed equation or signed (5.79) identity.
@@ -323,9 +342,10 @@ molecule consumer or alter the older B0/cover log-range endpoint.
    the caller to supply the AE density bound directly; it constructs neither
    a cover nor a cover-free B0-to-density bridge.  The supplied-density
    ambient endpoint avoids the cover only because its finite AE boundary is
-   a caller premise; its log-range wrapper retains that premise and does not
-   migrate the molecule consumer.  The `B0` cumulant estimate and the complete
-   initial-data-to-zero-time analytic bound remain absent.
+   a caller premise; its log-range and conditional molecule wrappers retain
+   that same premise.  They derive no cover-free B0-to-density theorem.  The
+   `B0` cumulant estimate and the complete initial-data-to-zero-time analytic
+   bound remain absent.
 8. `Proposition325LayerZeroTruncationMatch` remains an explicit unproved
    almost-everywhere premise, not a pointwise theorem.  The new iff shows that
    `InitialSeriesZeroTimeCorrelationBound` and the complete layer-zero
@@ -367,10 +387,13 @@ genuine case split using the exact empty-candidate normalization, and the
 ambient external-and-cross coverage endpoint now composes with it while
 retaining the full configuration.  Its parallel log-range endpoint now
 removes the explicit retained cap through the exact source range, with no
-lower bound on `s`.  Any later consumer migrated to this route must accept the
-explicit finite `AESpatialDensityBound`; it must not infer that boundary from
-`B0`, a `Bol` norm, a cover, or Main initial data.  The older B0/cover
-endpoints and the downstream molecule consumer remain authoritative.
+lower bound on `s`.  The concrete tensor-to-molecule wrapper now consumes
+that route using the exact initial-density field, while keeping equation
+(3.16), the independent carriers, and every molecule representation premise.
+Any further consumer migrated to this route must accept the explicit finite
+`AESpatialDensityBound`; it must not infer that boundary from `B0`, a `Bol`
+norm, a cover, or Main initial data.  The older B0/cover endpoints and wrapper
+remain authoritative.
 
 The aggregate-to-series, one-output physical-factor, selected scalar-weight,
 two-carrier magnitude-consumer, conditional molecule-subcarrier, and
@@ -378,8 +401,9 @@ ambient-scalar-to-molecule consumer seams are now frozen, as is the corrected
 close-union implication from a caller-supplied finite spatial-density bound
 and its corrected finite-candidate-slice, nonempty-series, and exact
 all-subsets consumers, together with the full-configuration ambient coverage
-consumer and its exact logarithmic-range wrapper.  The full termwise signed
-equation-(5.79) representation and its analytic estimate are not.
+consumer, its exact logarithmic-range wrapper, and the conditional concrete
+tensor-to-molecule consumer.  The full termwise signed equation-(5.79)
+representation and its analytic estimate are not.
 
 ## 1. Exact starting point
 

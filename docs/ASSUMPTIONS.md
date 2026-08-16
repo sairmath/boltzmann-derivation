@@ -5446,3 +5446,36 @@ The source has SHA-256
 `ee0dd3e08783ccfce1a5eaaf976da1a3e4053e1a18e6ac7ab8bad1e895e4338f`
 and is 88 lines and 4301 bytes.  It has two direct imports, one public theorem,
 and no private declaration; only the public theorem is registered.
+
+## The spatial tensor-to-molecule wrapper keeps every representation premise
+
+The one public theorem in
+`Proposition518Equation579ConcreteTensorMoleculeSpatialDensityLogRangeThreshold`
+is an ordinary proved implication and adds no project axiom.  Its fixed
+assumptions are natural `d`, natural `L`, `rho : ENNReal`, `2 ≤ d`, and the
+finiteness condition `rho ≠ ⊤`.  The threshold depends only on those inputs.
+
+After the threshold, the caller supplies compatible parameters, dependent
+Proposition-3.25 data, class and integral realizations, the equation-(3.16)
+premise, logarithmic particle range, independent `H` and `H1`, and
+`AESpatialDensityBound (fun w ↦ data.initialOneParticleDensity w) rho`.
+There is no independent density binder: the AE premise, ambient series, and
+retained density product all use that same data field.
+
+The certified Penrose output, molecule, well-formed normalized labeling,
+selected-link equivalence and configuration transport packaged in the bridge,
+boundary convention, and remaining-link cardinality estimate remain explicit
+later premises.  No `beta`, `B0`, gradient predicate, concrete initial-data
+package, or `LatticeBallsCover` is assumed by the new theorem.  The older
+B0/cover wrapper remains unchanged.
+
+The conclusion is only an almost-everywhere nonnegative magnitude inequality.
+It assumes no `H = H1` or `H0` identification and proves no bridge existence,
+forest, support equality, sign, allowed-far factor, cancellation, full signed
+(5.79), printed (5.81), full printed (5.82), individual cumulant,
+Proposition 5.18, zero-time estimate, Main endpoint, or Theorem 1.
+
+The source has SHA-256
+`d474b0695ed78feaa344b824b6b93dd64f3c91776300d140b838c5d0e94bea75`
+and is 132 lines and 7390 bytes.  It has two direct imports, one public
+theorem, and no private declaration; only the public theorem is registered.

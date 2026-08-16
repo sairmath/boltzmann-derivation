@@ -13843,3 +13843,42 @@ has SHA-256
 `ee0dd3e08783ccfce1a5eaaf976da1a3e4053e1a18e6ac7ab8bad1e895e4338f`,
 88 lines, and 4301 bytes.  It has two direct imports, one public theorem, and
 no private declaration; exactly the public name is registered.
+
+## The concrete tensor-to-molecule wrapper now uses supplied spatial density
+
+`exists_pos_grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_initialDensityProduct_mul_initialLinkFactor_of_aeSpatialDensityBound_of_cast_le_log_fixedScales`
+turns the supplied-density ambient log-range endpoint into the uniform
+full-configuration premise required by the existing concrete
+tensor-to-molecule consumer.  The ambient series and final retained tensor
+product use exactly `data.initialOneParticleDensity`; there is no independent
+public density `f0`.
+
+Natural `d` and `L` and finite `rho : ENNReal` with `rho ≠ ⊤` are fixed
+before one positive `epsilon0`.  Later come compatible parameters, dependent
+Proposition-3.25 data and equation-(3.16) proof, `s` and its logarithmic-range
+proof, independent carriers `H` and `H1`, and
+`AESpatialDensityBound (fun w ↦ data.initialOneParticleDensity w) rho`.
+The certified output, molecule, well-formed labeling, explicit subcarrier
+bridge, boundary convention, and remaining-link cardinality proof remain
+later representation inputs.
+
+The conclusion is almost everywhere in the full paper configuration.  It
+retains the initial-density product over `H` and one actual complete
+`Molecule.initialLinkFactor` supplied by the `H1` bridge.  The old
+B0/gradient/initial-data/cover wrapper is unchanged.  The new theorem removes
+those binders only by requiring the caller to supply the finite AE boundary;
+it derives neither that boundary nor any representation input.
+
+This is a conditional nonnegative magnitude majorant.  It does not recover
+the removed sign or allowed-far factors, identify `H` with `H1` or `H0`,
+construct `L1`, `L2`, a forest, or a molecule bridge, sum over outputs or
+retained subsets, prove full signed (5.79), printed (5.81), full printed
+(5.82), an individual cumulant, Proposition 5.18, the zero-time correlation
+bound, or Theorem 1.
+
+The frozen source
+`Boltzmann/Main/Proposition518Equation579ConcreteTensorMoleculeSpatialDensityLogRangeThreshold.lean`
+has SHA-256
+`d474b0695ed78feaa344b824b6b93dd64f3c91776300d140b838c5d0e94bea75`,
+132 lines, and 7390 bytes.  It has two direct imports, one public theorem, and
+no private declaration; exactly the public name is registered.

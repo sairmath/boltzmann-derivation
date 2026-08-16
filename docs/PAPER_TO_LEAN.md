@@ -4162,3 +4162,42 @@ The source is frozen at 88 lines and 4301 bytes with SHA-256
 `ee0dd3e08783ccfce1a5eaaf976da1a3e4053e1a18e6ac7ab8bad1e895e4338f`.
 It has two direct imports, one public theorem, and no private declaration;
 exactly the public name enters both registries.
+
+### Supplied-density log-range concrete tensor-to-molecule threshold
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6(3) and equation (1.32) on printed page 14, Proposition 3.25 and equation (3.16) on printed page 34, and the weighted selected-link, retained-tensor, external, and molecule-factor route in equations (5.72)--(5.79) on printed pages 54--55 with the scalar step near (5.82) on printed page 56 | `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_initialDensityProduct_mul_initialLinkFactor_of_aeSpatialDensityBound_of_cast_le_log_fixedScales` | Fixes `d`, `L`, and finite `rho` before one threshold, obtains a full-configuration ambient power bound from the later logarithmic range and explicit AE boundary for `data.initialOneParticleDensity`, and feeds it to the conditional consumer that retains the density product on `H` and a complete molecule initial-link factor from the independent `H1` bridge. |
+
+There is no separate `f0`: the ambient theorem and the final tensor product
+use the same `OneParticleProbabilityDensity` field
+`data.initialOneParticleDensity`.  After `epsilon0` come compatible
+parameters, `data`, class and integral realizations, the supplied
+`Proposition325Equation316` proof, `s` with its exact logarithmic upper range,
+independent carriers `H` and `H1`, and the explicit finite boundary
+`AESpatialDensityBound (fun w ↦ data.initialOneParticleDensity w) rho`.
+
+The Penrose output `F`, molecule, well-formed normalized labeling,
+selected-link and configuration bridge, boundary convention, and cardinality
+proof for the remaining links are still caller data.  The spatial ambient
+endpoint gives
+one genuine `∀ z` bound before those later choices; the existing consumer
+then yields an almost-everywhere conclusion because the contact-boundary
+transport has only that strength.
+
+The right side preserves the product of initial densities restricted to `H`
+and the actual complete `Molecule.initialLinkFactor` obtained from the `H1`
+bridge.  `H` and `H1` remain independent.  The older B0/cover concrete
+log-range theorem keeps its exact signature; the new theorem derives no AE
+boundary from `B0`, `Bol`, a cover, or Main initial data.
+
+This declaration does not restore the removed sign or allowed-far factors,
+identify a paper `H0`, build `L1`, `L2`, a forest, or a bridge, sum over
+outputs or retained subsets, prove the full signed (5.79) identity, validate
+printed (5.81) or full printed (5.82), prove an individual cumulant,
+Proposition 5.18, the zero-time estimate, or Theorem 1.
+
+The source is frozen at 132 lines and 7390 bytes with SHA-256
+`d474b0695ed78feaa344b824b6b93dd64f3c91776300d140b838c5d0e94bea75`.
+It has two direct imports, one public theorem, and no private declaration;
+exactly the public name enters both registries.
