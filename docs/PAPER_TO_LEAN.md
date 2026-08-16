@@ -5387,3 +5387,39 @@ is frozen at 131 lines and 6840 bytes with SHA-256
 Its two direct imports are the finite canonical-`H0` majorant-integral module
 and the canonical-`H0` representation bridge.  It has one public declaration
 and no private declaration; exactly that public name enters both registries.
+
+### Exact-Clause-C retained-molecule source normalization
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.20(1c), printed page 31; Remark 5.13 and equation (5.34), printed page 48; equations (5.72), (5.77)--(5.79), and the final step after (5.82), printed pages 54--56 | `Boltzmann.Estimates.Equation579RetainedMoleculeExactClauseCSource` | Records the arbitrary representative, independent root count and explicit `Icc` root interval, selected-edge/molecule-link bridge on the canonical normalized representative, remainder-label inclusion in `H1`, and source-exact Clause-C premise. |
+| The same Definition-3.20 forest and Remark-5.13 normalization | `Boltzmann.Estimates.equation579RetainedMoleculeBottomForestSource_of_exactClauseCSource` | Converts the record to the existing bottom-forest source using the same-data canonical representative, `.near` contact convention, and `ExactDefinition320ClauseC.2`. |
+
+The Remark-5.13 normalization changes only the labeling.  Its explicit
+`remark513NormalizedRepresentativeIso` has identity molecule-data isomorphism,
+so the bottom-initial-link forest transports definitionally from the original
+representative.  The conversion preserves the dependent selected-link bridge
+and remainder-label inclusion rather than silently transporting arbitrary
+bridge data across a relabeling.
+
+The caller still supplies the molecule, `rootCount`, equality of root labels
+with `Finset.Icc 1 rootCount`, selected-link subcarrier bridge, and inclusion
+of every actual remainder-incident physical label in `H1`.  The root count is
+independent of the ambient paper sector and is not identified with `H1`,
+`H0`, or molecule support.  Exact Clause C is not converted into the older
+layer-cluster Clause-C predicate; only its common bottom-forest conjunct is
+used.
+
+No molecule, bridge, remainder inclusion, dependent family, or all-forest
+coverage is constructed.  The module proves no support equality,
+surjectivity, no-isolated property, signed equation (5.79), complete equation
+(5.82), cumulant representation, Proposition 5.18, epsilon rate, zero-time
+bound, or Theorem 1.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579RetainedMoleculeExactClauseCSource.lean`
+is frozen at 139 lines and 6602 bytes with SHA-256
+`84202a05f8c71074508a49466a70458cb21be3d31f0a2862a40044a036e8a53a`.
+Its two direct imports are the retained-molecule family reduction and exact
+Definition-3.20 modules.  It has two public and one private declaration;
+exactly the two public names enter both registries in source order.

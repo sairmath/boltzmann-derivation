@@ -15419,3 +15419,50 @@ counts are 9,414 build jobs, 758 umbrella modules, 759 trust-audited Lean
 files, a 758-module/1,430-internal-edge DAG, 4,918 axiom declarations, and
 7,071 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: normalize exact-Clause-C retained sources explicitly
+
+The new Estimates source
+`Boltzmann/Estimates/Proposition518Equation579RetainedMoleculeExactClauseCSource.lean`
+removes only the constructible normalization, contact-convention, and bottom-
+forest assembly fields from the existing retained-molecule source interface.
+Its input record retains the arbitrary labeled representative, independent
+`rootCount`, equality of the root-label set with `Finset.Icc 1 rootCount`, the
+selected-link/molecule-link bridge, remainder-label inclusion in `H1`, and
+`ExactDefinition320ClauseC`.
+
+The canonical Remark-5.13 representative changes only the labeling and is
+connected to the input by `remark513NormalizedRepresentativeIso`, with
+identity molecule-data isomorphism.  Therefore the bottom-initial-link forest
+is definitionally the `ExactDefinition320ClauseC.2` conjunct for the original
+representative.
+
+The public conversion uses that same-data normalized representative, its
+normalization proof, the supplied dependent bridge and remainder inclusion,
+the fixed exact-contact convention `.near`, and the transported bottom forest.
+The representation change is explicit rather than an implicit transport of
+arbitrary bridge data.
+
+The source constructs no molecule, root interval, selected link subcarrier,
+selected-edge equivalence, configuration map, distance equality, remainder
+inclusion, dependent family, or all-paper-forest coverage.  The independent
+root count is not identified with the ambient sector, `H1`, `H0`, or support.
+Exact Clause C is not turned into the older layer-cluster predicate.  No signed
+equation (5.79), complete equation (5.82), cumulant representation,
+Proposition 5.18, epsilon rate, zero-time bound, or Theorem 1 is proved.
+
+The source map is Definition 3.20(1c), printed page 31; Remark 5.13 and
+equation (5.34), printed page 48; equation (5.72), printed page 54; equations
+(5.77)--(5.79), printed page 55; and the final step after equation (5.82),
+printed page 56.  The source SHA-256 is
+`84202a05f8c71074508a49466a70458cb21be3d31f0a2862a40044a036e8a53a`;
+the file has 139 lines and 6602 bytes, two direct imports, two public
+declarations, and one private declaration.  Exactly the two public names enter
+both registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `a263556ddc2f1fbab415819aad58db7d3760de76`.  Its projected
+counts are 9,415 build jobs, 759 umbrella modules, 760 trust-audited Lean
+files, a 759-module/1,432-internal-edge DAG, 4,920 axiom declarations, and
+7,073 blueprint declarations.  These remain projections until the root-owned
+staged full verification.
