@@ -3121,6 +3121,79 @@ is frozen at 132 lines and 7390 bytes with SHA-256
 It has two direct imports, one public theorem, and no private declaration.
 Exactly the public name enters the blueprint and axiom registries.
 
+## Concrete tensor-to-molecule Maxwellian endpoint-forest threshold freeze
+
+The source mapping is the Boltzmann initial condition in equation (1.13) and
+the essential-supremum Maxwellian estimate (1.16) on printed page 6,
+Definition 1.6(3) and equation (1.32) on printed page 14, Proposition 3.25
+and equation (3.16) on printed page 34, equations (5.72)--(5.80) on printed
+pages 54--55, and the scalar and remaining-forest discussion following the
+problematic display (5.81), around equation (5.82) on printed page 56.
+Exactly two public declarations are frozen:
+
+- `Boltzmann.Main.aeSpatialDensityBound_initial_of_paperSolution_maxwellianEssSupBound`;
+- `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_initialDensityProduct_mul_initialLinkFactor_of_endpointForest_of_maxwellianEssSupBound_of_cast_le_log_fixedScales`.
+
+The first declaration quantifies implicit natural `d` and real `beta`, `A`,
+and `T`, followed by `0 <= T`, an explicit normalized one-particle density,
+an implicit time-dependent density, a `PaperBoltzmannSolution` whose initial
+density is definitionally that normalized density, and
+`maxwellianEssSupBound beta A f T`.  Its conclusion is exactly
+
+```text
+AESpatialDensityBound (fun z => f0 z)
+  (ENNReal.ofReal A * gaussianMass (2 * beta) d).
+```
+
+The proof specializes the Maxwellian bound at time zero using the solution's
+initial identity and then applies the established essential-supremum-to-AE-
+spatial-density theorem.  The declaration makes no separate finiteness claim.
+
+The second declaration fixes natural `d` and `L`, then real `beta`, `A`, and
+`T`, followed by `2 <= d`, `0 < beta`, and `0 <= T`, before one existential
+positive `epsilon0`.  After the threshold it quantifies compatible
+Proposition-3.25 parameters with exact layer and epsilon comparisons,
+dependent data, class and integral realizations, equation (3.16), an explicit
+global time-dependent density, its paper-solution proof and source Maxwellian
+bound, and then `s` with its exact logarithmic upper range.
+
+Later still come independent `H H1 : PaperLabelSubset s`, the certified
+Penrose output, molecule, well-formed normalized labeling, explicit selected-
+link and configuration bridge, boundary convention, and an anonymous premise
+`Equation579MoleculeRemainingEndpointForestRealization bridge`.  The
+conclusion is the same almost-everywhere concrete tensor-carrier magnitude
+bound as the supplied-density endpoint: the right side is the product of the
+same initial density restricted to `H` times the actual complete
+`Molecule.initialLinkFactor` transported through the `H1` bridge.
+
+Positive `beta` makes the exact Gaussian constant finite.  The proof feeds
+the first declaration into the frozen supplied-density threshold and feeds
+`remainingInitialLinks_card_le_H1_of_endpointForest` into that threshold's
+numeric remaining-link premise.  It introduces no new epsilon, density,
+carrier equality, or factor normalization.
+
+The endpoint-forest realization is supplied.  This freeze constructs neither
+its embedding nor forest proof, does not identify its actual endpoint graph
+with a paper-selected `L1`, and proves no support surjectivity, `p(L1) = H1`,
+no-isolated property, `L1 union L2`, or `H0`.  It also constructs no solution,
+Maxwellian estimate, equation-(3.16) proof, Penrose output, molecule bridge,
+or boundary convention.  There is no lattice cover, `B0`, Proposition A.1,
+gradient premise, or standing-bound (1.29) binder.  No explicit `0 <= A`
+premise is frozen.
+
+This freezes no sign, allowed-far factor, cancellation, sum over outputs or
+retained subsets, full signed equation (5.79), literal printed equation
+(5.81), full printed equation (5.82), individual cumulant, Proposition 5.18,
+zero-time correlation estimate, Main endpoint, or Theorem 1.  The previous
+supplied-density and B0/cover concrete wrappers remain unchanged.
+
+The source
+`Boltzmann/Main/Proposition518Equation579ConcreteTensorMoleculeMaxwellianEndpointForestLogRangeThreshold.lean`
+is frozen at 153 lines and 8424 bytes with SHA-256
+`ba91952b0b5fc7325d393b8851d246ba6a84774afc1549c3087395cc7c52dd8c`.
+It has four direct imports, two public theorems, and no private declaration.
+Exactly the two public names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
