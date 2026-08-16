@@ -13060,3 +13060,71 @@ has SHA-256
 382 lines, and 18124 bytes.  It has three direct imports, fourteen public
 declarations, and eight private implementation declarations; only the
 fourteen public names are registered.
+
+## The layer-zero cumulant aggregate now has an explicit series boundary
+
+Definition 1.3, equations (1.7)--(1.8) and (1.11) on printed page 5,
+defines the normalized initial sectors and their complete factorial
+correlation series.  Equation (1.18) on printed page 6 is the corresponding
+zero-time `L1` target.  Proposition 3.25, equation (3.15) on printed page 34,
+expresses the truncated correlation as a finite subset sum plus an error,
+and the zero-layer clause of (3.18) makes that error exactly zero.
+
+`proposition325LayerZeroCumulantExpansion` freezes the complete finite sum
+over every `H : PaperLabelSubset s`.  From the already explicit
+`Proposition325Equation315` and `Proposition325Equation318`,
+`truncatedCorrelation_zero_eq_proposition325LayerZeroCumulantExpansion`
+identifies this sum pointwise with the truncated correlation whenever
+`1 <= s <= A 0`.
+
+The remaining exact-versus-truncated seam is not hidden in that theorem.
+`Proposition325LayerZeroTruncationMatch data` is an explicit premise saying,
+for the same range, that `data.correlation s 0` and
+`data.truncatedCorrelation s 0` agree almost everywhere with respect to the
+paper-configuration volume measure.  It is an almost-everywhere boundary,
+not a pointwise equality, and this checkpoint does not construct it.
+
+Conditional on that boundary, the initial-law and original-flow matching
+records, and equations (3.15) and (3.18),
+`ofReal_proposition325LayerZeroCumulantExpansion_symm_ae_eq_initialSeries`
+transports the aggregate through the paper/configuration measurable
+equivalence and identifies it almost everywhere with the literal
+equation-(1.11) initial series.  The same parameter epsilon, represented
+initial density, correlation rescaling, factorial tail, append convention,
+and measure are retained.  The generated-flow finiteness field is used
+exactly where `ENNReal.ofReal_toReal` requires it.
+
+`Proposition325LayerZeroCumulantExpansionBound` states the equation-(1.18)
+power bound on that complete aggregate.  The equivalence
+`initialSeriesZeroTimeCorrelationBound_iff_proposition325LayerZeroCumulantExpansionBound`
+changes only the represented first argument of `absoluteDifference`.
+Its range conversion is the exact chain
+`s <= |log epsilon|`, `s <= A L`, and `A L <= A 0`, using
+`A_terminal_spec`, dimension compatibility, and the equation-(1.32)
+recurrence.  Both sides keep the same epsilon, comparison product, volume,
+`absoluteDifference`, and `paperTheta d` exponent.
+
+The real aggregate is embedded with `ENNReal.ofReal`, so as a standalone
+definition a negative value would be clipped to zero.  The iff is sound only
+under its displayed almost-everywhere bridge, where the aggregate is
+identified with the nonnegative finite correlation series.  No termwise
+cumulant identity is inferred from the aggregate equality, and infinity and
+`absoluteDifference` retain their existing conventions.
+
+Earlier current-frontier wording that described the layer-zero aggregate-to-
+series representation itself as absent is now historical.  What remains
+unproved is the explicit exact/truncated almost-everywhere premise, either
+analytic bound, and the termwise signed equation-(5.79) realization needed
+to derive the aggregate estimate from Proposition 5.18.  This checkpoint
+does not prove Proposition 5.18, any part of (5.70)--(5.82), the `B0`
+cumulant estimate, a forest or contact construction, a smallness threshold,
+an all-dimensional cover, an arbitrary-external-flow statement, a positive-
+or closed-time estimate, or Theorem 1.
+
+The frozen source
+`Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean` has
+SHA-256
+`6101e5e288926e232706a45c75d1fe77961158ef7216b90b1bd2ee927bc731a9`,
+253 lines, and 12859 bytes.  It has two direct imports, six public
+declarations, and no private declaration; exactly the six public names are
+registered.

@@ -2226,6 +2226,82 @@ It has three direct imports, fourteen public declarations, and eight private
 implementation declarations.  Exactly the fourteen public names above enter
 the blueprint and axiom registries; no private name does.
 
+## Proposition-3.25 layer-zero cumulant-expansion boundary freeze
+
+The following declarations are frozen:
+
+- `Boltzmann.Main.Proposition325LayerZeroTruncationMatch`;
+- `Boltzmann.Main.proposition325LayerZeroCumulantExpansion`;
+- `Boltzmann.Main.truncatedCorrelation_zero_eq_proposition325LayerZeroCumulantExpansion`;
+- `Boltzmann.Main.ofReal_proposition325LayerZeroCumulantExpansion_symm_ae_eq_initialSeries`;
+- `Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBound`;
+- `Boltzmann.Main.initialSeriesZeroTimeCorrelationBound_iff_proposition325LayerZeroCumulantExpansionBound`.
+
+Their source map is Definition 1.3, equations (1.7)--(1.8) and the complete
+factorial series (1.11) on printed page 5; the zero-time `L1` target (1.18)
+on printed page 6; Proposition 3.25, the finite cumulant expansion (3.15) and
+zero-layer error clause in (3.18) on printed page 34; and the terminal-range
+bridge in Definition 1.6(3), equation (1.32).
+
+`Proposition325LayerZeroTruncationMatch data` quantifies natural `s`, then
+`1 <= s`, then `s <= parameters.A 0`, and concludes only almost-everywhere
+equality of `data.correlation s 0` and `data.truncatedCorrelation s 0` with
+respect to volume on `PaperConfiguration d s`.  It is an explicit unproved
+premise, not a pointwise theorem or an all-particle-number statement.
+
+The finite aggregate sums over every `H : PaperLabelSubset s` the exact
+`oneParticleTensorComplement (data.fA 0)` factor times the corresponding
+layer-zero cumulant.  From the supplied equation-(3.15) and equation-(3.18)
+interfaces, the first theorem identifies that aggregate pointwise with the
+truncated correlation for the same `1 <= s <= A 0` range, including the
+empty subset term.
+
+The almost-everywhere representation theorem retains the same parameter
+epsilon and initial density and consumes, in order, the initial-law match,
+generated-original-flow match, equations (3.15) and (3.18), the explicit
+truncation match, and the two range proofs.  It transports across the exact
+paper/configuration measurable equivalence and returns the literal complete
+equation-(1.11) factorial series, including its `n = 0` sector.  Its use of
+`ENNReal.ofReal_toReal` is justified by the finite rescaled-correlation field
+of the flow match.
+
+`Proposition325LayerZeroCumulantExpansionBound data` quantifies
+`s`, `1 <= s`, and `(s : Real) <= |Real.log parameters.epsilon|`, in that
+order.  Its conclusion is the exact volume `lintegral` of
+`absoluteDifference` between `ENNReal.ofReal` of the transported complete
+aggregate and the unchanged Boltzmann comparison product, bounded by
+`ENNReal.ofReal (Real.rpow parameters.epsilon (paperTheta d))`.
+
+The final theorem is an iff with `InitialSeriesZeroTimeCorrelationBound`.
+It is conditional on dimension compatibility, both matching records,
+equations (3.15) and (3.18), and the truncation match.  The conversion
+`s <= |log epsilon|` to `s <= A 0` factors exactly through
+`A_terminal_spec` and `A_terminal_le_A_zero`.  No epsilon, cutoff,
+normalization, factorial, append convention, measure, comparison product,
+`absoluteDifference`, or exponent is changed.
+
+The standalone bound embeds a real signed aggregate by `ENNReal.ofReal`, so
+negative values may be clipped.  The iff uses the explicit almost-everywhere
+bridge to the nonnegative finite initial series; it does not reinterpret the
+standalone predicate as an unconditioned real absolute-value norm.  Aggregate
+equality gives no termwise cumulant identity.
+
+This freeze historicalizes the absence of a named layer-zero aggregate-to-
+initial-series boundary, but not its premises or its analytic conclusion.
+It does not prove the exact/truncated almost-everywhere match, either bound,
+an individual signed equation-(5.79) representation, Proposition 5.18 or
+equations (5.70)--(5.82), the `B0` estimate, a forest or contact construction,
+a smallness threshold, an all-dimensional cover, an arbitrary-external-flow
+statement, a positive- or closed-time estimate, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean` is
+frozen at 253 lines and 12859 bytes with SHA-256
+`6101e5e288926e232706a45c75d1fe77961158ef7216b90b1bd2ee927bc731a9`.
+It has two direct imports, six public declarations, and no private
+declaration.  Exactly the six public names above enter the blueprint and
+axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

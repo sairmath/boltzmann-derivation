@@ -3605,3 +3605,29 @@ The source is frozen at 382 lines and 18124 bytes with SHA-256
 It has three direct imports, fourteen public declarations, and eight private
 implementation declarations; only the fourteen public names enter the
 registries.
+
+### Proposition 3.25 layer-zero aggregate boundary
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Proposition 3.25, equation (3.15), and the zero-layer error clause in (3.18), printed page 34 | `Boltzmann.Main.proposition325LayerZeroCumulantExpansion`, `Boltzmann.Main.truncatedCorrelation_zero_eq_proposition325LayerZeroCumulantExpansion` | Defines the complete finite sum over literal paper subsets and, from the existing equation-(3.15)/(3.18) interfaces, identifies it pointwise with the truncated correlation for `1 <= s <= A 0`.  This does not identify an individual cumulant with equation (5.79). |
+| Definition 1.3, equations (1.7)--(1.8) and (1.11), printed page 5; Proposition 3.25, equations (3.15) and (3.18), printed page 34 | `Boltzmann.Main.Proposition325LayerZeroTruncationMatch`, `Boltzmann.Main.ofReal_proposition325LayerZeroCumulantExpansion_symm_ae_eq_initialSeries` | Keeps the exact-versus-truncated equality as an explicit almost-everywhere premise on `1 <= s <= A 0`.  Under that premise and the initial-law, generated-original-flow, and Proposition-3.25 interfaces, the `ENNReal.ofReal` aggregate is almost everywhere the literal complete initial series.  No pointwise exact/truncated equality or arbitrary-external-flow statement is claimed. |
+| Equation (1.18), printed page 6; Definition 1.6(3), equation (1.32); Proposition 3.25 at layer zero | `Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBound`, `Boltzmann.Main.initialSeriesZeroTimeCorrelationBound_iff_proposition325LayerZeroCumulantExpansionBound` | States the same power bound on the complete aggregate and proves its exact conditional equivalence with `InitialSeriesZeroTimeCorrelationBound`.  The source range `1 <= s <= |log epsilon|` reaches `A 0` through `A_terminal_spec` and `A L <= A 0`; epsilon, normalization, factorials, comparison product, measure, `absoluteDifference`, and `paperTheta d` are unchanged. |
+
+This checkpoint historicalizes only the former absence of a named
+aggregate-to-series boundary.  The exact/truncated almost-everywhere match
+remains an unproved premise.  The real finite sum is embedded by
+`ENNReal.ofReal`, which can clip negative values in the standalone bound;
+the iff consumes the explicit bridge identifying it almost everywhere with
+the nonnegative finite correlation series.  It does not infer termwise
+identities, prove a signed equation-(5.79) representation, Proposition 5.18
+or equations (5.70)--(5.82), construct `B0`, a forest, contact data, a
+smallness threshold, or an all-dimensional cover, or prove a zero-, positive-,
+closed-time, or Theorem-1 estimate.
+
+The source
+`Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean` is
+frozen at 253 lines and 12859 bytes with SHA-256
+`6101e5e288926e232706a45c75d1fe77961158ef7216b90b1bd2ee927bc731a9`.
+It has two direct imports, six public declarations, and no private
+declaration; all six public names enter both registries.

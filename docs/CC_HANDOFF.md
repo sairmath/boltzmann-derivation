@@ -16,26 +16,26 @@ module path and namespace substituted for its old `HardSphere` example.
 ### Current checkpoint and verification status
 
 The current source checkpoint descends directly from the clean verified
-predecessor `6bd6156c43723aca1c6d9ec01e078f20b1c12171`
-(`Add the Penrose support carrier`).  The checkpoint commit cannot
+predecessor `414c9297be681daae83c5503a497aae564468eb0`
+(`Add the unordered Penrose construction`).  The checkpoint commit cannot
 truthfully record its own not-yet-known hash; after checkout, obtain the
 authoritative current hash with `git log -1 --oneline`.  The former starting
 point `32b9f28` is historical and is no longer a continuation point.
 
 This exact nine-path checkpoint adds the frozen source
-`Boltzmann/Estimates/Proposition518Equation579UnorderedPenroseConstruction.lean`,
+`Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean`,
 SHA-256
-`979fd8dbb291778736a49ef0da822956ffebaf4c1d2f46a17fedd3a54df20ee4`,
-382 lines and 18124 bytes, together with its umbrella import, fourteen public
+`6101e5e288926e232706a45c75d1fe77961158ef7216b90b1bd2ee927bc731a9`,
+253 lines and 12859 bytes, together with its umbrella import, six public
 registrations, four audit-document updates, and this handoff update.  On that
 exact staged index, the root-owned single full verification passed with:
 
-- 9,369 build jobs;
-- 713 umbrella modules and 714 trust-audited Lean files;
-- a 713-module/1,346-internal-edge import DAG;
-- 4,755 axiom-audited declarations using only `Classical.choice`,
+- 9,370 build jobs;
+- 714 umbrella modules and 715 trust-audited Lean files;
+- a 714-module/1,348-internal-edge import DAG;
+- 4,761 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 6,908 blueprint declarations;
+- 6,914 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -46,6 +46,8 @@ verification run; it is not inferred from source-local checks.
 
 The immediate predecessor milestones leading into this checkpoint are:
 
+- `414c929` -- construct the explicit unordered Penrose specification and
+  prove its forest, support, and acyclicity properties;
 - `6bd6156` -- add the conditional whole-edge Penrose support carrier and
   canonical `H0`;
 - `1f5be97` -- keep the equation-(5.79) tensor carrier independent of the
@@ -87,13 +89,20 @@ of printed pages 54--56:
    `Lambda = card + 2`, and the construction's finite selection range, with
    the exact equation-(5.20) identity, component and reachability
    preservation, forest output, equality with `selectedGraph`, and
-   acyclicity.
+   acyclicity;
+9. the complete Proposition-3.25 layer-zero cumulant aggregate, its pointwise
+   equality with the truncated correlation from (3.15)/(3.18), an explicit
+   almost-everywhere exact/truncated boundary, conditional transport to the
+   literal initial series, and an iff between the two corresponding
+   equation-(1.18) analytic boundaries.
 
 The eighth item removes the former realization, specification, and forest
 premises under one visible implementation convention.  It does not prove
 that the paper chose unordered pairs, the induced noncanonical `Fin` order,
 the internal `Lambda`, or this finite selection range, and the range is not
-claimed to enumerate all forests.  None of these checkpoints proves
+claimed to enumerate all forests.  The ninth item closes only a conditional
+aggregate representation seam: its almost-everywhere exact/truncated match
+and both analytic bounds remain unproved.  None of these checkpoints proves
 Proposition 5.18 or the zero-time analytic bound.
 
 ### Exact remaining blockers
@@ -126,9 +135,12 @@ Proposition 5.18 or the zero-time analytic bound.
 7. `LatticeBallsCover d` is currently constructible exactly for `d <= 4`, a
    genuine all-dimensional obstruction.  The `B0` cumulant estimate and the
    complete initial-data-to-zero-time analytic bound remain absent.
-8. `InitialSeriesZeroTimeCorrelationBound` remains an explicit analytic
-   premise.  There is no common zero-time threshold, unconditional closed-time
-   capstone, or Theorem-1 conclusion.
+8. `Proposition325LayerZeroTruncationMatch` remains an explicit unproved
+   almost-everywhere premise, not a pointwise theorem.  The new iff shows that
+   `InitialSeriesZeroTimeCorrelationBound` and the complete layer-zero
+   aggregate bound are the same conditional obligation; it proves neither.
+   There is no common zero-time threshold, unconditional closed-time capstone,
+   or Theorem-1 conclusion.
 
 ### Recommended continuation
 
@@ -152,8 +164,10 @@ dependence until a restriction theorem is proved, and use the contact
 convention only at its established almost-everywhere/integral strength.  If
 the physical-event or signed-cumulant construction remains blocked, record
 that exact obstruction and continue independently with the all-dimensional
-cover or the layer-zero cumulant representation boundary rather than adding
-a tautological wrapper.
+cover or a genuine proof of the explicit layer-zero truncation match rather
+than adding another aggregate representation wrapper.  The aggregate-to-
+series seam is now frozen; the termwise signed equation-(5.79) representation
+and its analytic estimate are not.
 
 ## 1. Exact starting point
 
