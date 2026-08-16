@@ -3337,6 +3337,95 @@ and `Boltzmann.Molecule.Definition320`.  It has two public declarations and
 fifteen private implementation declarations.  Exactly the two public names
 enter the blueprint and axiom registries.
 
+## Concrete signed-H0 layer-zero cumulant boundary freeze
+
+The source mapping is equation (1.11), printed page 5, equation (1.18),
+printed page 6, equations (3.15) and the zero-layer clause of (3.18), printed
+page 34, and equations (5.78)--(5.79), printed page 55.  Exactly five public
+declarations are frozen, in source order:
+
+- `Boltzmann.Main.Proposition518Equation579ConcreteSignedCumulantRepresentation`;
+- `Boltzmann.Main.proposition518LayerZeroConcreteSignedEquation579Expansion`;
+- `Boltzmann.Main.proposition518LayerZeroConcreteSignedEquation579Expansion_ae_eq_cumulantExpansion`;
+- `Boltzmann.Main.Proposition518LayerZeroConcreteSignedEquation579ExpansionBound`;
+- `Boltzmann.Main.initialSeriesZeroTimeCorrelationBound_iff_proposition518LayerZeroConcreteSignedEquation579ExpansionBound`.
+
+The first definition quantifies implicit natural `d` and Proposition-3.25
+parameters, explicit dependent data, and a real coefficient depending on
+natural `s`, target `H0`, retained subset `H1`, one certified output of the
+concrete unordered specification, and the full paper configuration.  It is
+the proposition that for every `1 <= s <= parameters.A 0` and every `H0`,
+
+```text
+(fun z => data.cumulant H0.1 0 (restrictPaperConfiguration H0 z))
+  =ᵐ[volume]
+equation579UnorderedPenroseH0FilteredFixedMultiplierSum
+  H0 parameters.epsilon (coefficient s H0).
+```
+
+This is frozen as an explicit premise.  The complete signed function on the
+right is definitionally fixed, rather than supplied as an arbitrary function,
+but the common coefficient is not constructed.
+
+The second definition uses exactly the same data and coefficient.  At natural
+`s` and full configuration `z`, it is the finite sum over every literal
+`H0 : PaperLabelSubset s` of the equation-(3.15) complement tensor times the
+canonical-`H0` filtered fixed-multiplier sum with the single
+`parameters.epsilon`.
+
+The first theorem assumes the representation proposition and the exact
+natural range `1 <= s <= parameters.A 0`.  Its conclusion is the
+almost-everywhere equality between that concrete finite signed aggregate and
+`proposition325LayerZeroCumulantExpansion data s`.  The proof takes the
+supplied individual identities simultaneously over the finite `H0` carrier
+and rewrites each summand; no aggregate-to-termwise converse is frozen.
+
+The bound definition quantifies every natural `s` with `1 <= s` and
+`(s : Real) <= |Real.log parameters.epsilon|`.  It retains the existing
+configuration-space lintegral of `absoluteDifference` between
+`ENNReal.ofReal` of the concrete aggregate and the exact
+`boltzmannProductComparison`, with upper bound
+`ENNReal.ofReal (Real.rpow parameters.epsilon (paperTheta d))`.
+
+The final theorem assumes dimension compatibility, matching initial-law and
+original-flow realizations, equations (3.15) and (3.18),
+`Proposition325LayerZeroTruncationMatch`, and the concrete signed cumulant
+representation.  Its conclusion is exactly the iff between
+`InitialSeriesZeroTimeCorrelationBound` and the new concrete aggregate bound.
+The proof transports the finite aggregate equality through the existing
+paper/zero-based measurable equivalence in both directions.
+
+Almost-everywhere strength is frozen.  It originates in the supplied
+individual representation; no declaration here invokes the upstream printed-
+physical-factor contact theorem.  The common coefficient retains full
+ambient `z` dependence and is not proved to factor through `z_H0`.  No printed
+tensor carrier `H` is selected or identified with `H0` or `H1`; no retained
+tensor, external factor, tail integral, sector coefficient, real partition
+normalization, infinite particle-number sum, measurability, integrability, or
+summability theorem is frozen.  The concrete finite selection range is not
+identified with the type of all paper forests.  There is no `L1`, complete
+`L1 union L2`, support equality, or no-isolated forest construction.
+
+The termwise representation, layer-zero truncation match, source equations,
+and both analytic bounds remain premises or obligations.  The inherited
+`ENNReal.ofReal` may clip a negative standalone real aggregate and is related
+to the nonnegative initial series only by the conditional exact bridge.  This
+freeze is not an individual cumulant proof, full signed equation (5.79),
+estimate (5.71), printed equation (5.81), full printed equation (5.82),
+Proposition 5.18, the `B0` estimate, a zero-time estimate, or Theorem 1.
+Earlier signed-sum, bottom-forest, spatial-density, Maxwellian, and
+`B0`/cover signatures remain unchanged.
+
+The source
+`Boltzmann/Main/Proposition518Equation579ConcreteSignedH0CumulantBoundary.lean`
+is frozen at 263 lines and 13351 bytes with SHA-256
+`0ee5da8476863027bdb70bf14a6677c5630c5e5e87eaca477b4adb26ff1da71e`.
+Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579UnorderedPenroseH0FilteredSignedSum`
+and `Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary`.  It has
+five public declarations and no private declaration.  Exactly the five public
+names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
