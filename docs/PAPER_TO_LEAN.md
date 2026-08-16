@@ -3829,3 +3829,42 @@ The source is frozen at 183 lines and 9495 bytes with SHA-256
 `7fc3a2386ad01acb961f266420e3c04f065d21243aa0a3a5209029a4f9fda8af`.
 It has two direct imports, one public theorem, and no private declaration; the
 public theorem enters both registries.
+
+### Logarithmic-range Main endpoint for the molecule consumer
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6(3), equation (1.32), printed page 14; Proposition 3.25 equation (3.16), printed page 34; equation (5.72), printed page 54; equations (5.77)--(5.79), printed page 55; and the last scalar absorption in equation (5.82), printed page 56 | `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_initialDensityProduct_mul_initialLinkFactor_of_cast_le_log_fixedScales` | Fixes `d`, `L`, `beta`, and `B0` before one positive epsilon threshold.  For every later compatible parameter/data realization and every later literal particle number in the exact logarithmic range, it obtains the uniform ambient scalar from the existing Main endpoint and feeds it to the conditional tensor-to-molecule consumer.  The conclusion remains AE and retains the independent `H` density tensor times one actual complete molecule initial-link factor. |
+
+The exact later order is the compatible parameter record, `parameters.L = L`,
+the comparison with its same epsilon, implicit dependent data/classes/
+integrals, equation (3.16), the logarithmic particle range, independent
+`H` and `H1`, the gradient predicate, lattice cover, and initial-data
+assumptions, followed by the certified output, implicit molecule data,
+well-formedness and labeling, the explicit subcarrier bridge, boundary
+convention, and complement-cardinality bound.  No configuration is moved
+before `epsilon0`: after the common later data are fixed, the pointwise
+ambient theorem is abstracted over all configurations and then consumed.
+
+The logarithmic range internally supplies the old natural `A 0` cap, so this
+signature has no separate `H1.card <= parameters.A 0` premise.  It adds no
+lower bound on `s`.  Every epsilon occurrence is `parameters.epsilon`, and
+the tensor and ambient expressions use `data.initialOneParticleDensity`.
+The positivity and strict-one facts needed by the low-level consumer remain
+fields of that same parameter record.
+
+This endpoint does not construct any later parameter, analytic, geometric,
+or representation input.  In particular, `LatticeBallsCover d` remains a
+premise with current witnesses only for `d <= 4`, and the molecule bridge and
+remaining-link cardinality bound remain explicit.  It does not identify
+`H`, `H1`, and `H0`, construct paper `L1` or `L2`, restore the sign or
+allowed-far factors, sum over outputs or retained subsets, identify a
+cumulant, prove printed (5.81), Proposition 5.18, a zero-time bound, allowed
+threshold dependencies, or Theorem 1.  The inherited equation-(5.80) route
+is provenance for the ambient estimate, not a new pointwise or candidate
+theorem in this module.
+
+The source is frozen at 133 lines and 7433 bytes with SHA-256
+`5a8cfbd3fb5e3447f7c0f9a59acb92def9bc1ad8f2bda926c862105d22ad192f`.
+It has two direct imports, one public theorem, and no private declaration;
+the public theorem enters both registries.

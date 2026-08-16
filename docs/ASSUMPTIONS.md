@@ -5092,3 +5092,49 @@ The source has SHA-256
 `7fc3a2386ad01acb961f266420e3c04f065d21243aa0a3a5209029a4f9fda8af`
 and is 183 lines and 9495 bytes.  It has two direct imports, one public
 theorem, and no private declaration; only the public theorem is registered.
+
+## The log-range Main wrapper removes only the explicit ambient premise
+
+`exists_pos_grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_initialDensityProduct_mul_initialLinkFactor_of_cast_le_log_fixedScales`
+is a proved composition and introduces no axiom or hidden analytic input.
+The fixed scalars `d`, `L`, `beta`, and `B0`, with `2 <= d`, `0 < beta`, and
+`0 <= B0`, precede `exists epsilon0 > 0`.  The parameter record, its
+dimension compatibility and exact scale equality, its epsilon comparison,
+all dependent Proposition-3.25 records, and equation (3.16) follow the
+threshold.  The literal particle number and exact logarithmic-range premise,
+independent `H` and `H1`, gradient predicate, cover, initial-data assumptions,
+output, molecule representation, subcarrier bridge, boundary convention, and
+remaining-link cardinality proof all follow as well.
+
+The inherited ambient theorem is uniform in `z` only after those common later
+inputs have been fixed.  Lambda abstraction supplies exactly the pointwise
+ambient premise required by the Estimates consumer; it does not quantify a
+configuration or an unproved family of data before `epsilon0`.  The same
+`parameters.epsilon` and `data.initialOneParticleDensity` occur throughout.
+The logarithmic range derives the natural `H1.card <= parameters.A 0` fact
+internally, with no lower bound on `s`.
+
+The theorem continues to assume rather than construct its parameter and
+analytic records, `Proposition325Equation316`, the logarithmic-range witness,
+the gradient input, `LatticeBallsCover d`, and the complete initial-data
+package.  It also assumes rather than constructs the certified output,
+molecule, well-formed labeling, selected-link bridge, distance transport,
+boundary convention, and complementary-cardinality proof.  The cover remains
+an all-dimensional obstruction because the current concrete construction is
+available exactly through dimension four.  `B0` is a fixed scalar controlling
+the threshold and a visible initial-data assumption, not a proved cumulant
+conclusion.
+
+No carrier equality among `H`, `H1`, and `H0`, paper `L1`/`L2` choice,
+support or no-isolated theorem, pointwise contact convention, or
+configuration-map measurability is silently added.  The conclusion is still
+an AE nonnegative magnitude bound after sign and allowed-far information has
+been discarded.  It assumes or proves no signed equation (5.79),
+cancellation, carrier sum, individual cumulant, printed (5.81), Proposition
+5.18, zero-time estimate, arbitrary-time result, allowed-dependency theorem,
+or Theorem 1.
+
+The source has SHA-256
+`5a8cfbd3fb5e3447f7c0f9a59acb92def9bc1ad8f2bda926c862105d22ad192f`
+and is 133 lines and 7433 bytes.  It has two direct imports, one public
+theorem, and no private declaration; only the public theorem is registered.

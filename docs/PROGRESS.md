@@ -13416,3 +13416,66 @@ has SHA-256
 `7fc3a2386ad01acb961f266420e3c04f065d21243aa0a3a5209029a4f9fda8af`,
 183 lines, and 9495 bytes.  It has two direct imports, one public theorem, and
 no private declaration; the public name is registered.
+
+## The logarithmic ambient threshold now reaches the molecule consumer
+
+The
+`Proposition518Equation579ConcreteTensorMoleculeLogRangeThreshold`
+checkpoint composes the logarithmic-range Main ambient endpoint with the
+conditional tensor-to-molecule consumer above.  Its source map combines
+Definition 1.6(3), equation (1.32) on printed page 14, Proposition 3.25
+equation (3.16) on printed page 34, equation (5.72) on printed page 54, the
+fixed-output factors in equations (5.77)--(5.79) on printed page 55, and the
+last scalar absorption in equation (5.82) on printed page 56.  Equation
+(5.80) is only inherited provenance for the existing ambient estimate; this
+wrapper does not prove a new candidate relaxation or pointwise equation
+(5.80).
+
+Natural `d` and `L`, real `beta` and `B0`, and `2 <= d`, `0 < beta`, and
+`0 <= B0` precede one positive `epsilon0`.  After that threshold come a
+compatible `Proposition325Parameters`, the exact equality
+`parameters.L = L`, and the comparison using the same
+`parameters.epsilon`.  The dependent data, class enumeration, integral
+realization, and complete equation-(3.16) premise also remain later inputs.
+Only then come `s`, the exact logarithmic-range premise
+`(s : Real) <= |Real.log parameters.epsilon|`, independent literal carriers
+`H` and `H1`, the gradient predicate, `LatticeBallsCover d`, and the concrete
+initial-data assumptions using exactly `data.initialOneParticleDensity`.
+The certified output, molecule representation, subcarrier bridge, boundary
+convention, and complementary-link cardinality proof are later still.
+
+There is no explicit configuration quantified before the threshold.  Once
+the common later analytic data are fixed, the inherited ambient endpoint is
+abstracted over every `z : PaperConfiguration d s`; that uniform pointwise
+bound is then supplied to the conditional Estimates theorem before the later
+output and molecule bridge are consumed.  The conclusion is the same
+almost-everywhere comparison of the unscaled concrete magnitude series with
+the initial-density product on `H` times the actual complete
+`Molecule.initialLinkFactor`.  No second epsilon or density is introduced,
+and no explicit `H1.card <= parameters.A 0` premise remains.
+
+This historicalizes the project-level absence of a Main consumer for the
+ambient premise.  The preceding Estimates theorem still correctly does not
+import Main or prove that premise itself.  The new wrapper does not construct
+the parameter record, logarithmic-range witness, equation-(3.16) premise,
+gradient input, lattice cover, initial-data package, certified output,
+molecule, bridge, distance transport, boundary convention, or
+complement-cardinality witness.  The current lattice-cover construction is
+still available only through dimension four.
+
+The tensor carrier `H` remains independent of `H1` and any paper `H0`; no
+`L1`, `L2`, support union, no-isolated, singleton, all-forest, or
+configuration-map regularity statement is obtained.  Contact remains only
+almost everywhere, and the printed `x`/`z` ambiguity is not resolved.  The
+route is a nonnegative magnitude majorant whose sign and allowed-far factors
+were already discarded.  It proves no signed equation (5.79), cancellation,
+output or retained-subset sum, individual cumulant identity, printed equation
+(5.81), Proposition 5.18, zero-time estimate, allowed-dependency theorem, or
+Theorem 1.
+
+The reviewed source
+`Boltzmann/Main/Proposition518Equation579ConcreteTensorMoleculeLogRangeThreshold.lean`
+has SHA-256
+`5a8cfbd3fb5e3447f7c0f9a59acb92def9bc1ad8f2bda926c862105d22ad192f`,
+133 lines, and 7433 bytes.  It has two direct imports, one public theorem, and
+no private declaration; the public name is registered.
