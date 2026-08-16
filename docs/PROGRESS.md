@@ -14097,3 +14097,74 @@ has SHA-256
 263 lines, and 13351 bytes.  It has two direct imports, five public
 declarations, and no private declaration; exactly the five public names are
 registered.
+
+## One fixed-particle-number equation-(5.79) coefficient is now honest over Real
+
+`equation579FixedNTailCoverageIntegral` now names the literal fixed-`n` tail
+integral from the page-55 coefficient.  It integrates the retained-to-tail
+coverage indicator times the normalized product initial density over the
+exact nonoverlap domain.  The implementation proves internally that this
+native `ENNReal` integral is at most one and finite.  The public theorem
+`equation579FixedNTailCoverageIntegral_toReal_eq_integral` therefore identifies
+its `toReal` value with a genuine ordinary real integral for each fixed full
+ambient configuration.
+
+`equation579FixedNRealGrandCanonicalWeight` transports the complete native
+product
+
+```text
+Z⁻¹ * inverseFactorial n * boltzmannGradActivity d epsilon ^ n
+```
+
+to `Real` once, rather than separately clipping real factors.  Its equality
+theorem displays the real inverse partition function, factorial, and activity
+power.  Positive epsilon supplies the native finiteness used by the complete
+coefficient certificate.
+
+`equation579FixedNRealCoefficient` combines that weight with the
+`f^A(0)` tensor on a still-independent carrier `H`, both external
+nonoverlap factors packaged by `equation579PaperExternalIndicator` on `H1`,
+and the exact tail integral.  The coefficient retains the full paper
+configuration and has no certified-output argument: it is definitionally the
+common coefficient in the Penrose sum.  It also has no `H0` argument.
+
+Under the existing equation-(3.16) premise,
+`equation579FixedNRealCoefficient_nonnegative` shows that every sign must come
+from a later Penrose multiplier, while
+`ofReal_equation579FixedNRealCoefficient` recovers the complete native tensor,
+normalization, external factor, and tail integral without clipping.  This
+historicalizes the previous frontier only at one fixed particle number.  The
+generic canonical-`H0` algebra and the Main cumulant boundary are unchanged;
+a downstream theorem must still eta-expand this coefficient across `H0` and
+certified outputs and prove the actual per-`H0` cumulant representation.
+
+The direct paper source is (5.74)--(5.79), printed page 55.  Proposition 5.18
+and its target (5.70)--(5.72), printed page 54, remain unproved, as do the
+coverage comparison (5.80) on page 55 and the subsequent (5.81)--(5.82) steps
+on page 56.  Equation (3.16), printed page 34, is only a retained premise for
+the tensor rewrite and no-clipping certificates.
+
+The real-integral theorem is for fixed ambient `z`; it supplies no joint
+ambient measurability, coefficient integrability, or summability.  No theorem
+forms the infinite `n`-sum, exchanges a sum and integral, performs partition
+cancellation, or explicitly rewrites the activity power to the literal real
+epsilon exponent.  The tail integrand is not exported as the printed
+`f^A(0)` tensor.
+
+The module does not choose `H`, identify it with `H0` or `H1`, or factor its
+ambient expression through `z_H0`.  It constructs no `H0`-filtered signed
+sum, individual cumulant identity, paper `L1`, complete `L1 union L2`, support
+equality, or no-isolated forest, and it does not prove that the concrete
+selection range contains all paper forests.  Thus it proves neither full
+signed (5.79), estimate (5.71), printed (5.81), full printed (5.82),
+Proposition 5.18, the missing `B0` estimate, a zero-time bound, nor Theorem 1.
+Earlier signed-sum, concrete cumulant-boundary, bottom-forest,
+spatial-density, Maxwellian, and `B0`/cover APIs are unchanged.
+
+The frozen source
+`Boltzmann/Estimates/Proposition518Equation579FixedNRealCoefficient.lean`
+has SHA-256
+`6af3dd9f297f9556393b7e778ef66f90c536fd2b6f1eee9a1635a9aca6d55d47`,
+498 lines, and 22867 bytes.  It has two direct imports, seven public
+declarations, and thirteen private implementation declarations; exactly the
+seven public names are registered.

@@ -4363,3 +4363,51 @@ The source is frozen at 263 lines and 13351 bytes with SHA-256
 `0ee5da8476863027bdb70bf14a6677c5630c5e5e87eaca477b4adb26ff1da71e`.
 It has two direct imports, five public declarations, and no private
 declaration; exactly the five public names enter both registries.
+
+### Fixed-particle-number real coefficient in equation (5.79)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The fixed-`n` tail integral in (5.75) and (5.79), printed page 55 | `Boltzmann.Estimates.equation579FixedNTailCoverageIntegral` | Defines the exact native `ENNReal` integral on the tail nonoverlap domain, with retained-to-tail coverage and the normalized product initial density. |
+| The same fixed-`n` integral | `Boltzmann.Estimates.equation579FixedNTailCoverageIntegral_toReal_eq_integral` | Identifies its finite `toReal` value with the ordinary real integral for each fixed retained subset and ambient configuration. |
+| The partition, factorial, and activity coefficient in (5.74), (5.75), and (5.79), printed page 55 | `Boltzmann.Estimates.equation579FixedNRealGrandCanonicalWeight` | Transports the complete native product `Z⁻¹ * inverseFactorial n * boltzmannGradActivity d epsilon ^ n` once to `Real`. |
+| The same coefficient | `Boltzmann.Estimates.equation579FixedNRealGrandCanonicalWeight_eq` | Displays the real value as the product of the real inverse partition function, inverse factorial, and activity power. |
+| The common coefficient of the signed Penrose factor in (5.79), printed page 55 | `Boltzmann.Estimates.equation579FixedNRealCoefficient` | Multiplies the independent tensor on `H`, fixed-`n` real normalization, full external indicator on `H1`, and exact tail integral; it is definitionally independent of `H0` and of the certified output. |
+| Equation (3.16), printed page 34, and the coefficient in (5.79), printed page 55 | `Boltzmann.Estimates.equation579FixedNRealCoefficient_nonnegative` | Under the existing equation-(3.16) bridge, proves that the complete fixed-`n` real coefficient is nonnegative. |
+| The same displays | `Boltzmann.Estimates.ofReal_equation579FixedNRealCoefficient` | Under equation (3.16), embeds the whole coefficient back into `ENNReal` and recovers the native tensor, normalization, external factor, and tail integral without clipping. |
+
+This is the fixed-particle-number coefficient inside the page-55 derivation,
+not the Proposition-5.18 conclusion on page 54.  Equations (5.70)--(5.72) on
+page 54 remain destination statements.  The module also does not apply the
+coverage estimate (5.80) at the bottom of page 55 or either later step
+(5.81)--(5.82) on page 56.
+
+The tail finiteness and real-integral equality are pointwise in the full
+ambient configuration.  No joint ambient measurability, coefficient
+integrability, or summability is provided.  The public real-weight equality
+uses the project-native Boltzmann--Grad activity; it does not add a separate
+theorem identifying its real power with the literal printed epsilon exponent.
+Equation (3.16) rewrites the retained tensor, but no exported theorem rewrites
+the full tail integrand to the paper's displayed `f^A(0)` notation.
+
+The independent carrier `H` is not chosen or identified with `H0` or `H1`,
+and the full coefficient is not proved to factor through `z_H0`.  There is no
+`H0`-filtered wrapper or certified-output binder in this source.  A later
+consumer may eta-expand the coefficient as a constant-in-output family, but
+this module itself proves no finite signed-sum equality and no individual
+cumulant representation.
+
+There is no infinite particle-number sum, partition cancellation,
+sum--integral interchange, enumeration of all paper forests, paper `L1`,
+complete `L1 union L2`, support equality, or no-isolated result.  Hence this
+is not full signed (5.79), estimate (5.71), (5.80), printed (5.81), full
+printed (5.82), Proposition 5.18, the `B0` estimate, a zero-time bound, or
+Theorem 1.  Existing signed-H0, cumulant-boundary, bottom-forest,
+spatial-density, Maxwellian, and `B0`/cover declarations keep their
+signatures.
+
+The source is frozen at 498 lines and 22867 bytes with SHA-256
+`6af3dd9f297f9556393b7e778ef66f90c536fd2b6f1eee9a1635a9aca6d55d47`.
+It has two direct imports, seven public declarations, and thirteen private
+implementation declarations; exactly the seven public names enter both
+registries in source order.
