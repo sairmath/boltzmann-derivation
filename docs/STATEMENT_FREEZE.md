@@ -2111,6 +2111,64 @@ declarations and no private declaration.
 The source is frozen at 141 lines and 7451 bytes with SHA-256
 `5b32d0f6d71d942cc9b9eaf53a9054daaba2588c61712b2dbf9ab21d1a96596e`.
 
+## Conditional equation-(5.79) Penrose-support carrier freeze
+
+The following declarations are frozen:
+
+- `Boltzmann.Estimates.Equation579UnorderedEdgeRealization`;
+- `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.selectedGraph`;
+- `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.selectedEdgeEquiv`;
+- `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.particleSupport`;
+- `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.mem_particleSupport_iff_exists_mem_selectedGraph_support`;
+- `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.disjoint_H1_particleSupport`;
+- `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.h0Candidate`;
+- `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.h0Candidate_val`;
+- `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.val_eq_union_particleSupport_iff_eq_h0Candidate`;
+- `Boltzmann.Estimates.Equation579UnorderedEdgeRealization.prod_selected_eq_prod_selectedGraph_edges`.
+
+Their source map is the possible-pair carrier in equation (5.77) and the
+selected carrier `L2`, endpoint support `p(L2)`, union relation
+`H1 union p(L2) = H0`, and selected-edge products in equation (5.79), all on
+printed page 55.  The freeze makes one implementation representation
+explicit: the complete abstract edge subtype of `E` is equivalent to all
+non-diagonal unordered pairs in the literal complement `[s] \ H1`, represented
+by the edge set of the complete simple graph.
+
+For one explicit `PenroseMapSpecification E Forest` and one certified output
+in its literal finite range, the public definitions transport the selected
+subtype through the whole-`E` realization, construct the selected simple
+graph, and define the finite natural-label endpoint union.  The frozen
+theorems identify its graph edge set with the selected subtype, identify its
+natural-label support with `SimpleGraph.support`, and prove disjointness from
+`H1`.
+
+The canonical `h0Candidate` has literal value
+`H1 union particleSupport`.  The arbitrary-`H0` theorem is exactly an iff:
+the supplied subset has that value if and only if it equals the canonical
+candidate.  It does not assert a source choice of `H0`.  The product theorem
+reindexes an arbitrary commutative selected-edge product through the same
+public edge equivalence without changing factors or multiplicities.
+
+The realization remains a premise and does not resolve the paper's
+ordered/unordered convention or prove a source edge-cardinality theorem.  No
+edge carrier, Penrose map, output, physical event, forest or acyclicity proof,
+paper `L2`, initial-link factor, signed output sum, or cumulant is constructed.
+The type named `Forest` has no semantic forest field.  The selected graph may
+have isolated ambient complement vertices; its support records exactly the
+vertices that occur in selected edges.
+
+The unsubscripted tensor carrier `H` in equation (5.79) remains independent
+of the constructed conditional `H0`; no `H = H0` or `H = H1` statement is
+frozen.  The pointwise contact, external full-configuration, candidate-side
+(5.80), corrected-(5.81), all-dimensional cover, Proposition-5.18, zero-time,
+and Theorem-1 obligations are unchanged.
+
+The source is frozen at 424 lines and 18962 bytes with SHA-256
+`1ef5e003b56cbabd04cdba135e5ac7d8e15f90f25ee26471cba25ff96d95d2da`.
+It has three direct imports, ten public declarations, and twelve private
+implementation declarations.  Exactly the ten public names above enter the
+blueprint and axiom registries; no private name does.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

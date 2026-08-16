@@ -5,6 +5,144 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
+## 0. Current superseding update (2026-08-15)
+
+This section supersedes Sections 1 and 3--9 below as statements of the
+current checkpoint, active frontier, and recommended priority.  Those
+sections remain a historical record of the Proposition-5.12 work.  Section 2
+remains binding.  Section 10 remains the checkpoint workflow, with the actual
+module path and namespace substituted for its old `HardSphere` example.
+
+### Current checkpoint and verification status
+
+The current source checkpoint descends directly from the clean verified
+predecessor `1f5be97e4579f3936133332a559f238aa8049651`
+(`Keep the Penrose tensor carrier explicit`).  The checkpoint commit cannot
+truthfully record its own not-yet-known hash; after checkout, obtain the
+authoritative current hash with `git log -1 --oneline`.  The former starting
+point `32b9f28` is historical and is no longer a continuation point.
+
+This exact nine-path checkpoint adds the frozen source
+`Boltzmann/Estimates/Proposition518Equation579PenroseSupportCarrier.lean`,
+SHA-256
+`1ef5e003b56cbabd04cdba135e5ac7d8e15f90f25ee26471cba25ff96d95d2da`,
+424 lines and 18962 bytes, together with its umbrella import, ten public
+registrations, four audit-document updates, and this handoff update.  On that
+exact staged index, the checkpoint verification record is:
+
+- 9,368 build jobs;
+- 712 umbrella modules and 713 trust-audited Lean files;
+- a 712-module/1,344-internal-edge import DAG;
+- 4,741 axiom-audited declarations using only `Classical.choice`,
+  `Quot.sound`, and `propext`;
+- 6,894 blueprint declarations;
+- the English check on 16 files;
+- the documentation-link check on 16 files and 11 local links;
+- the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
+- a clean generated/dependency gate 10.
+
+This record is authoritative only together with the root-owned single staged
+verification run performed before the checkpoint commit; do not infer it
+from source-local checks alone.
+
+The immediate predecessor milestones leading into this checkpoint are:
+
+- `1f5be97` -- keep the equation-(5.79) tensor carrier independent of the
+  fixed Penrose coverage carrier;
+- `3197882` -- expose the literal zero-time initial-series boundary;
+- `074db60` -- freeze the generic initial-density tensor representation;
+- `55dc320` -- bound one supplied abstract Penrose output by ambient coverage;
+- `478f829` -- derive the ambient threshold from the logarithmic carrier range;
+- `3495a82` -- bridge the terminal logarithmic range to the initial `A 0` cap;
+- `9bc9d2c` -- bridge equation (3.16) to the initial density;
+- `743ce85` -- bound the ambient equation-(5.79) coverage series.
+
+### Current Proposition-5.18 frontier
+
+The library now contains exact, conditional chains for the following parts
+of printed pages 54--56:
+
+1. the initial nonoverlap representation, contact-boundary almost-everywhere
+   convention, and literal zero-time infinite-series transport;
+2. the equation-(5.80) support, packing, cardinality regrouping, fixed-subset
+   integral factorization, corrected local factor, activity split, and
+   factorial-tail threshold;
+3. exact normalization of the empty retained-subset candidate, followed by
+   one fixed-scale threshold covering every retained subset in the explicit
+   logarithmic range;
+4. the ambient equation-(5.79) retained/cross coverage series and a bound for
+   one explicitly supplied abstract Penrose output;
+5. the exact equation-(3.16) representation of the initial-density tensor on
+   an arbitrary literal subset and a two-carrier magnitude theorem keeping
+   its carrier `H` independent of the fixed-output carrier `H1`;
+6. the new conditional whole-edge realization, selected simple graph,
+   graph-edge equivalence, exact endpoint support `p(L2)`, disjointness from
+   `H1`, canonical `H0 = H1 union p(L2)`, arbitrary-`H0` iff, and selected-edge
+   product reindexing;
+7. an exact equivalence between `ZeroTimeCorrelationBound` and the literal
+   `InitialSeriesZeroTimeCorrelationBound`.
+
+The sixth item is a genuine representation bridge: after one coherent
+unordered realization of the whole edge set is supplied, the selected
+support and canonical union carrier are derived rather than postulated for
+each output.  It does not prove that the paper chose this representation.
+None of these checkpoints proves Proposition 5.18 or the zero-time analytic
+bound.
+
+### Exact remaining blockers
+
+1. `Equation579UnorderedEdgeRealization` remains an explicit premise.  No
+   theorem constructs it, proves the needed source edge cardinality, or
+   decides the paper's ordered/unordered/diagonal convention.
+2. No concrete page-55 Penrose specification or output is constructed for
+   this carrier.  The type parameter named `Forest` is opaque, and the
+   selected simple graph has no acyclicity, forest, spanning, or
+   no-isolated-ambient-vertex theorem.
+3. The selected graph has not been connected to the physical initial-link
+   event product, the paper's `L2`, its allowed-edge product, the signed sum
+   over Penrose outputs and retained subsets, or the actual initial cumulant.
+   Absolute-value majorants do not recover these signs or cancellations.
+4. Equation (5.79) prints an unsubscripted tensor carrier `H`, whereas (5.82)
+   prints `H0`.  The new canonical `H0` does not justify a silent choice
+   `H = H0` or `H = H1`.  The external factor also still reads the full
+   configuration rather than a proved `z_H0` restriction.
+5. The contact-equality seam is closed only almost everywhere and under
+   integrals.  The printed non-strict pointwise relation remains multivalued
+   at contact.
+6. The scalar route uses the corrected close-union estimate and fixed
+   polylogarithmic absorption rather than asserting the problematic printed
+   comparison in (5.81).  The empty branch bypasses rather than repairs the
+   false literal `k = 0` factorial-tail inequality in (5.82).
+7. `LatticeBallsCover d` is currently constructible exactly for `d <= 4`, a
+   genuine all-dimensional obstruction.  The `B0` cumulant estimate and the
+   complete initial-data-to-zero-time analytic bound remain absent.
+8. `InitialSeriesZeroTimeCorrelationBound` remains an explicit analytic
+   premise.  There is no common zero-time threshold, unconditional closed-time
+   capstone, or Theorem-1 conclusion.
+
+### Recommended continuation
+
+The next premise-removing milestone is an actual fixed-summand/cumulant
+consumer, not a theorem obtained by merely substituting
+`H := h0Candidate` in the two-carrier magnitude bound.
+
+In ignored scratch first, connect a concrete page-55 Penrose realization to
+the new selected graph and prove the required forest or acyclicity property.
+Specialize the generic selected-event and allowed-edge products to the actual
+initial-link factors through an explicit boundary convention and the frozen
+graph-edge product equivalence.  Then assemble the finite signed sum over
+certified outputs and retained subsets satisfying the canonical `H0`
+relation, and prove its exact relationship to the initial cumulant before
+taking an absolute-value majorant.
+
+The consumer must retain the paper's unresolved tensor-carrier choice as a
+visible equality or representation premise, preserve the full configuration
+dependence until a restriction theorem is proved, and use the contact
+convention only at its established almost-everywhere/integral strength.  If a
+concrete Penrose or forest construction remains blocked, record that exact
+obstruction and continue independently with the all-dimensional cover or the
+initial cumulant analytic bound rather than adding a tautological wrapper.
+
 ## 1. Exact starting point
 
 - Repository: `/Users/alan/Documents/lean/Boltzmann/boltzmann`
