@@ -4781,3 +4781,43 @@ Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries`.
 It has four public declarations and no private declaration; exactly the four
 public names enter both registries in source order.
+
+### H0-restricted external-factor majorant and coefficient
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The canonical regrouping `H0 = H1 union p(L2)` in (5.78)--(5.79), printed page 55 | `Boltzmann.Estimates.equation579H1_subset_H0_of_h0Candidate_eq` | For a certified concrete output whose canonical candidate equals `H0`, proves `H1.1 subset H0.1`; it does not identify the carriers or cover every paper forest. |
+| The retained-pairwise and retained-to-complement factors in (5.79), printed page 55 | `Boltzmann.Estimates.equation579H0RestrictedExternalIndicator` | Defines the local factor on `z_H0` using retained pairs and the relative complement `H0 \ H1`, under a visible proof `H1 subset H0`. |
+| The full-complement factor in (5.79), printed page 55 | `Boltzmann.Estimates.equation579PaperOutsideH0CrossIndicator` | Defines the remaining cross factor from retained labels to `[s] \ H0` on the full ambient configuration. |
+| The same full-complement factor split by `H0`, printed page 55 | `Boltzmann.Estimates.equation579PaperExternalIndicator_eq_h0Restricted_mul_outside` | Proves the original paper external indicator is exactly the restricted factor times the outside-`H0` factor. |
+| The factor-dropping step leading toward (5.82), printed page 56 | `Boltzmann.Estimates.equation579PaperExternalIndicator_le_h0Restricted` | Drops only the outside zero-one factor and proves the original indicator is bounded by the restricted factor; it is not an equality. |
+| The grand-canonical coefficient series in (5.74)--(5.79), printed page 55 | `Boltzmann.Estimates.grandCanonicalWeightedEquation579H0RestrictedCoverageSeries` | Defines a new local majorant series preserving the partition inverse, factorial, activity, tail carrier, nonoverlap domain, coverage product, product density, and epsilon. |
+| The independent tensor factor and coefficient in (5.74)--(5.79), printed page 55 | `Boltzmann.Estimates.equation579H0LocalAmbientSeriesRealCoefficient` | Defines the real local majorant coefficient with independent `H` and explicit `H subset H0`; retained carriers outside `H0` receive zero. |
+| The implementation lift to the full ambient configuration | `Boltzmann.Estimates.equation579H0RestrictedAmbientSeriesCoefficient` | Defines the corrected coefficient by composing the local coefficient with `restrictPaperConfiguration H0`; the certified output argument remains visible. |
+| The implementation representation boundary for that lift | `Boltzmann.Estimates.equation579H0RestrictedAmbientSeriesCoefficient_factorsThrough` | Proves coefficient-level factorization through restriction by construction; it is not a multiplier or complete-sum locality theorem. |
+
+The exact split preserves the paper's original `[s] \ H1` factor by exposing
+its relative-`H0` and outside-`H0` pieces.  The local coefficient deliberately
+drops the outside piece only through the proved inequality.  It is therefore
+a new majorant boundary and is not equal to, or claimed to formalize, the
+original equation-(5.79) coefficient.  The first line of (5.82), printed page
+56, still displays the full-complement factor before the later bound.
+
+The local series keeps the literal `Equation580TailLabel s n` carrier and its
+equivalence with `Fin n`, rather than silently replacing the paper carrier.
+All grand-canonical weights, the nonoverlap domain, retained-tail coverage,
+product density, and the single epsilon are unchanged.
+
+Coefficient locality alone gives no locality for the full-complement Penrose
+multiplier or the complete canonical finite signed sum.  The module imports no
+Main boundary and proves no cumulant representation, representation
+inhabitant, aggregate-to-termwise result, all-paper-forest equivalence, full
+signed (5.79), estimate (5.71), Proposition 5.18, zero-time bound, or Theorem
+1.
+
+The source is frozen at 306 lines and 13918 bytes with SHA-256
+`05a84bf555addb2a58c959525c52f563e5d5ba97f82b8755e1075eb9536c6da1`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0FactorThroughObstruction`.
+It has nine public declarations and two private implementation declarations;
+exactly the nine public names enter both registries in source order.

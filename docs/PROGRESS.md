@@ -14559,3 +14559,60 @@ has SHA-256
 `Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries`.
 It has four public declarations and no private declaration; exactly the four
 public names are registered in source order.
+
+## The equation-(5.79) external factor now has an exact H0 split and a local majorant
+
+For every certified output whose canonical candidate is `H0`,
+`equation579H1_subset_H0_of_h0Candidate_eq` proves the exact carrier inclusion
+`H1.1 subset H0.1`.  This follows from the existing candidate identity
+`H0 = H1 union p(L2)` and does not identify the two carriers.
+
+Under that visible inclusion, the original paper external indicator splits
+exactly into two zero-one factors.  The first combines retained-pairwise
+nonoverlap with retained-to-`H0 \ H1` separation and depends only on the
+restricted configuration.  The second records retained-to-`[s] \ H0`
+separation on the full ambient configuration.  The exact split theorem keeps
+both factors.  Only after proving the outside factor is at most one does
+`equation579PaperExternalIndicator_le_h0Restricted` drop it and obtain a
+pointwise upper bound.
+
+The new restricted grand-canonical coverage series deliberately uses this
+larger local factor.  It preserves the partition inverse, inverse factorial,
+Boltzmann--Grad activity, literal tail-label carrier and reindexing, tail
+nonoverlap domain, retained-to-tail coverage product, product density, and the
+same epsilon in every occurrence.
+
+`equation579H0LocalAmbientSeriesRealCoefficient` keeps an independent tensor
+carrier `H` with the explicit proof `H.1 subset H0.1`.  It assigns zero when
+`H1` is not contained in `H0`; the canonical-carrier theorem shows that this
+branch removes no term retained by the existing filter.  The full-ambient
+coefficient is an explicit lift through `restrictPaperConfiguration H0`, and
+its final theorem proves coefficient-level `Function.FactorsThrough` by
+construction.
+
+This is an upper-bound implementation boundary, not a new reading of equation
+(5.79).  The original indicator equals the restricted factor multiplied by
+the outside factor, not the restricted factor alone.  Consequently the new
+coefficient is not equal to the original ambient coefficient.  Its locality
+does not prove locality of the original full-complement Penrose multiplier or
+of the complete filtered signed sum.
+
+There is no cumulant representation or inhabitant, Main import,
+aggregate-to-termwise inference, all-paper-forest equivalence, paper `L1`,
+complete `L1 union L2`, support equality, or no-isolated theorem.  Full signed
+(5.79), estimate (5.71), (5.80), printed (5.81), full printed (5.82),
+Proposition 5.18, the `B0` estimate, the zero-time bound, and Theorem 1 remain
+open.
+
+The paper source map is equations (5.74)--(5.79), printed page 55, together
+with the first line of (5.82), printed page 56, where the full-complement
+external factor is still present before it is bounded.
+
+The frozen source
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedCoefficient.lean`
+has SHA-256
+`05a84bf555addb2a58c959525c52f563e5d5ba97f82b8755e1075eb9536c6da1`,
+306 lines, and 13918 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0FactorThroughObstruction`.
+It has nine public declarations and two private implementation declarations;
+exactly the nine public names are registered in source order.
