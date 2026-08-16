@@ -7159,3 +7159,73 @@ and is 231 lines and 12508 bytes.  Its four direct imports are the retained-
 branch consumer, Maxwellian excluded-overlap endpoint, canonical-`H0`
 representation bridge, and final rate-absorption module.  It has two public
 declarations and no private declaration.
+
+## The retained-branch geometric reduction isolates the still-supplied geometry
+
+The ten public declarations in
+`Proposition518Equation579RetainedBranchGeometricReduction` are ordinary
+proved Lean definitions, structures, or theorems and add no project axiom.
+Its five private tensor, product-density, distance-factor, molecule-factor,
+and unit-geometric-certificate helpers remain absent from both registries;
+exactly the ten public names enter them in source order.
+
+`Equation579NonemptyH0ExactClauseCSourceFamily` asks for an exact-Clause-C
+source for every genuinely retained branch, keeping the nonempty `H0` filter,
+literal `H1`, certified output `F`, and exact `h0Candidate F = H0` equality.
+`equation579BottomForestSourcesOfExactClauseC` applies the committed explicit
+normalization/bridge/remainder conversion branch by branch.  It does not
+construct the exact-Clause-C sources, implementation bridges, remainder data,
+or coverage of all paper forests.
+
+Under the supplied equation-(3.16) premise `h316`,
+`ofReal_equation579H0FAZeroRetainedBranchIntegrand_eq_productDensity_mul_initialLinkFactor`
+factors the exact retained branch into the full normalized initial product
+density at `paperConfigurationToConfiguration z` times the complete molecule
+initial-link factor at the supplied source configuration map.  This is an
+exact ENNReal equality.  It uses no measurability or measure-preservation
+claim for the supplied source map.
+
+`Equation579RetainedBranchGeometricIntegralCertificate` retains a branch
+bound, `AEMeasurable` for each genuinely retained source configuration map,
+and the remaining geometric `lintegral` inequality.  The standalone predicate
+`Equation579RetainedConfigurationMapsAEMeasurable` records exactly the same
+map measurability needed by the unit construction.  Both are still caller-
+supplied analytic interfaces; neither asserts that a source map preserves
+measure.
+
+`equation579RetainedBranchIntegralCertificate_of_geometric` transports a
+geometric certificate to the previously committed branch certificate using
+the exact `h316` factorization without changing its bounds.
+`equation579RetainedBranchIntegralCertificate_of_exactClauseC_of_geometric`
+first performs the explicit exact-Clause-C source conversion and then applies
+the same transport.
+
+`equation579RetainedBranchUnitIntegralCertificate` constructs only the
+nondecaying bound `1` for every branch, and it still requires the explicit
+`hmaps` premise.  The molecule factor is bounded pointwise by one.  The
+integral of the remaining full product density is one using the canonical
+`paperConfigurationToConfiguration` measure-preserving equivalence and
+probability normalization.  This is not a measure-preservation statement
+about any supplied source configuration map.
+
+`equation579AllNonemptyH0RetainedBranchCountENNReal` is the literal ENNReal
+finite sum over nonempty `H0`, all `H1`, all certified `F`, and the exact
+retained equality test.  The theorem
+`equation579RetainedBranchBoundSum_unitCertificate_eq_count` identifies the
+unit certificate's bound sum with that count definitionally.  The count is
+finite as a finite sum of zeros and ones, but no positive power of epsilon or
+decay estimate is obtained.
+
+No declaration supplies positive geometric smallness, proves the necessary
+`hmaps`, constructs sources, bridges, or remainder inclusion, establishes
+surjectivity onto all paper forests, proves complete equation (5.82),
+Proposition 5.18, an epsilon rate, or Theorem 1.
+
+The source map is Definition 3.20(1c), printed page 31; equation (3.16),
+printed page 34; Remark 5.13, printed page 48; equations (5.71)--(5.72),
+printed page 54; equations (5.77)--(5.79), printed page 55; and the reduction
+toward equations (5.81)--(5.82), printed page 56.  The source has SHA-256
+`ac0ddb8543692fc5dedb8a27d932e8145a6f906cc2e349260197775328e35e7c`
+and is 425 lines and 20771 bytes.  Its two direct imports are the exact-Clause-C
+source and retained-branch integral consumer modules.  It has ten public and
+five private declarations.

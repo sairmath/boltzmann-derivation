@@ -5541,6 +5541,99 @@ The source is 231 lines and 12508 bytes, with four imports, two public
 theorems, and no private declaration.  Exactly the two public names enter both
 registries in source order.
 
+## Proposition 5.18 retained-branch geometric reduction
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579RetainedBranchGeometricReduction.lean`.
+Its two direct imports, in source order, are the exact-Clause-C retained source
+module and the retained-branch integral consumer.
+
+The ten public declarations, in source and registry order, are:
+
+- `Boltzmann.Main.Equation579NonemptyH0ExactClauseCSourceFamily`;
+- `Boltzmann.Main.equation579BottomForestSourcesOfExactClauseC`;
+- `Boltzmann.Main.ofReal_equation579H0FAZeroRetainedBranchIntegrand_eq_productDensity_mul_initialLinkFactor`;
+- `Boltzmann.Main.Equation579RetainedBranchGeometricIntegralCertificate`;
+- `Boltzmann.Main.Equation579RetainedConfigurationMapsAEMeasurable`;
+- `Boltzmann.Main.equation579RetainedBranchIntegralCertificate_of_geometric`;
+- `Boltzmann.Main.equation579RetainedBranchIntegralCertificate_of_exactClauseC_of_geometric`;
+- `Boltzmann.Main.equation579RetainedBranchUnitIntegralCertificate`;
+- `Boltzmann.Main.equation579AllNonemptyH0RetainedBranchCountENNReal`;
+- `Boltzmann.Main.equation579RetainedBranchBoundSum_unitCertificate_eq_count`.
+
+The source family freezes exact-Clause-C data for every nonempty target `H0`,
+literal carrier `H1`, certified output `F`, and proof of the exact
+`h0Candidate F = H0` equality.  Its bottom-forest conversion applies the
+committed same-data canonical normalization, explicit implementation bridge,
+remainder inclusion, `.near` boundary convention, and exact Clause-C bottom
+forest independently at each branch.  None of those source fields is
+constructed by the abbreviation or conversion.
+
+Given the equation-(3.16) premise `h316`, the factorization theorem freezes
+the exact ENNReal identity
+
+```text
+ENNReal.ofReal (retainedBranchIntegrand z)
+  = productDensity initialDensity (paperConfigurationToConfiguration z)
+      * ENNReal.ofReal (complete initialLinkFactor at sourceMap z).
+```
+
+It combines the complementary tensor with the literal `H0` tensor to obtain
+the full tensor and rewrites every zero-time factor using the normalized
+initial density.  The source configuration map remains only in the complete
+molecule factor.  The identity assumes or proves no measurability or measure
+preservation for that map.
+
+`Equation579RetainedBranchGeometricIntegralCertificate` freezes, for the exact
+same branch indices, an ENNReal bound, `AEMeasurable` for the supplied source
+configuration map, and the integral of the displayed product bounded by that
+branch bound.  `Equation579RetainedConfigurationMapsAEMeasurable` separately
+freezes just the map-measurability family required by the unit construction.
+
+The generic geometric conversion uses the exact factorization to construct
+the committed `Equation579RetainedBranchIntegralCertificate` without changing
+its bounds.  The exact-Clause-C conversion first applies
+`equation579BottomForestSourcesOfExactClauseC` and then performs the same
+conversion.  Both directions are geometric-certificate to branch-certificate;
+no aggregate estimate yields a termwise certificate.
+
+The unit integral certificate still takes `h316` and an explicit `hmaps`.  It
+uses `parameters.epsilon <= 1` to bound every complete molecule initial-link
+factor pointwise by one.  It then invokes only the canonical
+`measurePreserving_paperConfigurationToConfiguration d s` and normalization
+`lintegral_productDensity_eq_one` to bound the remaining integral by one.
+This does not freeze measure preservation for a supplied source configuration
+map; the source map has already disappeared through the pointwise factor
+bound, while its `AEMeasurable` fact remains an explicit certificate field.
+
+The count definition freezes the literal ENNReal expression
+
+```text
+sum H0 in all targets filtered by H0.Nonempty,
+  sum H1 over all targets,
+    sum certified F,
+      if h0Candidate F = H0 then 1 else 0.
+```
+
+The final theorem identifies the unit certificate's retained-branch bound sum
+with this count by reflexivity.  It freezes no epsilon power, positive
+geometric rate, or smallness of the count.
+
+No exact-Clause-C source, implementation bridge, remainder inclusion,
+configuration-map `AEMeasurable` proof, positive geometric estimate, or
+all-paper-forest coverage is constructed.  No complete equation (5.82),
+Proposition 5.18, epsilon rate, or Theorem 1 is frozen.
+
+The source map is Definition 3.20(1c), printed page 31; equation (3.16),
+printed page 34; Remark 5.13, printed page 48; equations (5.71)--(5.72),
+printed page 54; equations (5.77)--(5.79), printed page 55; and the reduction
+toward equations (5.81)--(5.82), printed page 56.  Review evidence dated
+2026-08-16 is SHA-256
+`ac0ddb8543692fc5dedb8a27d932e8145a6f906cc2e349260197775328e35e7c`.
+The source is 425 lines and 20771 bytes, with two imports, ten public
+declarations, and five private declarations.  Exactly the ten public names
+enter both registries in source order; the five private helpers do not.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

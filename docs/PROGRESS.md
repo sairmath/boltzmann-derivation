@@ -15565,3 +15565,55 @@ counts are 9,417 build jobs, 761 umbrella modules, 762 trust-audited Lean
 files, a 761-module/1,437-internal-edge DAG, 4,927 axiom declarations, and
 7,080 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: reduce certified retained branches to explicit geometry
+
+The new Main source
+`Boltzmann/Main/Proposition518Equation579RetainedBranchGeometricReduction.lean`
+connects the exact-Clause-C source interface to the retained-branch integral
+consumer without hiding the remaining analytic input.  A dependent source
+family keeps every nonempty `H0`, literal `H1`, certified output, and exact
+retained equality.  Its public conversion reuses the committed explicit
+normalization, implementation bridge, remainder inclusion, and exact-Clause-C
+bottom forest branch by branch.
+
+Under equation (3.16), the exact retained integrand factors as the full
+normalized initial product density at the canonical paper/configuration
+equivalence times the complete molecule initial-link factor at the supplied
+source configuration map.  A new geometric certificate isolates a branch
+bound, the source map's `AEMeasurable` property, and precisely that remaining
+integral.  It converts directly to the committed branch certificate, with a
+second conversion specialized to the supplied exact-Clause-C family.
+
+The unit construction clarifies the present limit.  Given explicit
+configuration-map measurability, every molecule factor is pointwise at most
+one.  The remaining full product-density integral equals one using only the
+canonical `paperConfigurationToConfiguration` measure-preserving equivalence
+and probability normalization.  No supplied source map is asserted to be
+measure-preserving, and `hmaps` is not derived.
+
+Accordingly, the unit certificate's exact bound sum is the literal ENNReal
+branch count: nonempty `H0`, every `H1`, every certified output, and the exact
+retained test.  This is a finite zero-one sum but carries no positive power of
+epsilon.  The source proves a geometric reduction, not a decay estimate.
+
+The module constructs no exact-Clause-C source, implementation bridge,
+remainder inclusion, configuration-map measurability, positive geometric
+smallness, or surjectivity onto all paper forests.  It proves no complete
+equation (5.82), Proposition 5.18, epsilon rate, or Theorem 1.
+
+The source map is Definition 3.20(1c), printed page 31; equation (3.16),
+printed page 34; Remark 5.13, printed page 48; equations (5.71)--(5.72),
+printed page 54; equations (5.77)--(5.79), printed page 55; and the reduction
+toward equations (5.81)--(5.82), printed page 56.  The source SHA-256 is
+`ac0ddb8543692fc5dedb8a27d932e8145a6f906cc2e349260197775328e35e7c`;
+the file has 425 lines and 20771 bytes, two direct imports, ten public
+declarations, and five private declarations.  Exactly the ten public names
+enter both registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `372d5b7245536e61d86338ab6b1da1b80a6374ea`.  Its projected
+counts are 9,418 build jobs, 762 umbrella modules, 763 trust-audited Lean
+files, a 762-module/1,439-internal-edge DAG, 4,937 axiom declarations, and
+7,090 blueprint declarations.  These remain projections until the root-owned
+staged full verification.
