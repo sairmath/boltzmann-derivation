@@ -3524,6 +3524,81 @@ Its two direct imports, in order, are
 declarations and thirteen private implementation declarations.  Exactly the
 seven public names enter the blueprint and axiom registries.
 
+## Fixed-particle-number real coefficient summability freeze
+
+The source mapping is the fixed-sector and partition weight in (5.74), the
+tensor, external factor, and tail integral in (5.75), and their assembly into
+the common coefficient and particle-number sum in (5.79), all on printed page
+55.  The result historicalizes only pointwise summability of that coefficient
+sequence.  Equations (5.70)--(5.72) on printed page 54 remain destination
+statements; (5.80) on page 55 and (5.81)--(5.82) on page 56 remain downstream.
+Equation (3.16), printed page 34, remains an explicit premise.
+
+Exactly five public theorems are frozen, in source order:
+
+- `Boltzmann.Estimates.equation579FixedNRealCoefficient_le_factorialMajorant`;
+- `Boltzmann.Estimates.summable_equation579FixedNRealCoefficient`;
+- `Boltzmann.Estimates.ofReal_tsum_equation579FixedNRealCoefficient`;
+- `Boltzmann.Estimates.tsum_equation579FixedNRealCoefficient_eq_toReal_ambientSeries`;
+- `Boltzmann.Estimates.tsum_equation579FixedNRealCoefficient_le_expMajorant`.
+
+Each theorem quantifies implicit naturals `d` and `s`, parameters, dependent
+Proposition-3.25 data, class enumerations, and integral realizations.  It then
+takes explicit `h316 : Proposition325Equation316 data classes integrals`,
+independent tensor carrier `H`, retained carrier `H1`, and full ambient
+configuration `z`.  The termwise majorant additionally takes the particle
+number `n` last.
+
+The first theorem bounds the fixed-`n` real coefficient by
+
+```text
+(initial-density tensor(H) * real Z inverse * real external(H1,z))
+  * (real activity ^ n / n!).
+```
+
+The second proves `Summable` for the coefficient sequence.  The third states
+the exact native recovery
+
+```text
+ENNReal.ofReal (∑' n, equation579FixedNRealCoefficient data H n H1 z)
+  = initial-density tensor(H)
+      * grandCanonicalWeightedEquation579PaperExternalCoverageSeries
+          H1 z parameters.epsilon data.initialOneParticleDensity.
+```
+
+The fourth identifies the real `tsum` with `toReal` of that complete native
+right side.  The fifth bounds it by the retained real prefactor times
+`Real.exp (boltzmannGradActivity d parameters.epsilon).toReal`.  The inverse
+partition and complete external factors remain explicit throughout.
+
+The proof privately re-establishes the unit bound on the tail coverage
+integral and privately rewrites the `f^A(0)` tensor using equation (3.16).
+Those helpers add no public premise or declaration.  The countable-sum proof
+is pointwise algebra over the already frozen fixed-sector integrals; it does
+not interchange a sum and an integral.
+
+No theorem supplies ambient or joint measurability, coefficient
+integrability, dominated convergence, or a uniform bound.  No declaration
+chooses `H`, identifies it with `H0` or `H1`, or factors the ambient
+coefficient through `z_H0`.  There is no canonical-`H0` signed-sum insertion,
+individual cumulant identity, all-paper-forest representation, paper `L1`,
+complete `L1 union L2`, support equality, or no-isolated result.
+
+This freeze is not full signed (5.79), estimate (5.71), (5.80), printed
+(5.81), full printed (5.82), Proposition 5.18, the `B0` estimate, a zero-time
+bound, or Theorem 1.  Earlier fixed-sector, signed-H0, concrete cumulant-
+boundary, bottom-forest, spatial-density, Maxwellian, and `B0`/cover
+signatures remain unchanged.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579FixedNRealCoefficientSummability.lean`
+is frozen at 414 lines and 19038 bytes with SHA-256
+`26262197ea62ff54d4617398565320334848b5b80e1644f90895a910ec9d45c7`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient`.  It has
+five public theorems and three private implementation theorems.  Exactly the
+five public names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
