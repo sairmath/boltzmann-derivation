@@ -5031,6 +5031,76 @@ The source is 245 lines and 12673 bytes, with two imports, four public
 declarations, and no private declaration.  Exactly the four public names
 enter both registries in source order.
 
+## Proposition 5.18 Maxwellian excluded-overlap logarithmic rate
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate.lean`.
+Its sole direct import is
+`Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianLogRangeThreshold`.
+
+The three public declarations, in source and registry order, are:
+
+- `Boltzmann.Main.exists_pos_lintegral_productDensity_compl_nonoverlapSet_le_rpow_of_aeSpatialDensityBound_of_cast_le_log`;
+- `Boltzmann.Main.exists_pos_lintegral_initialProduct_compl_nonoverlapSet_le_rpow_of_paperSolution_maxwellianEssSupBound_of_cast_le_log`;
+- `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_allH0FAZeroCumulantMoleculeMajorantIntegral_add_rpow_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales`.
+
+The generic theorem freezes
+
+```text
+d, rho, targetRate, 0 < d, rho != top, targetRate < d
+```
+
+before one positive `epsilon0`.  Afterwards come positive epsilon below that
+threshold, `s` with its logarithmic cap, a normalized initial density, and its
+`AESpatialDensityBound`.  The exact conclusion bounds the product-density
+mass on the complement of `nonoverlapSet d s epsilon` by
+`ENNReal.ofReal (epsilon ^ targetRate)`.
+
+The paper-solution wrapper freezes
+
+```text
+d, beta, A, targetRate, 0 < d, 0 < beta, targetRate < d
+```
+
+before its positive threshold.  Afterwards come `T`, `0 <= T`, the normalized
+initial density, time-dependent density, paper solution, Maxwellian
+essential-supremum bound, positive epsilon below threshold, and the
+logarithmically capped particle number, in that order.
+
+The terminal theorem freezes
+
+```text
+d, L, beta, A, targetRate, 2 <= d, 0 < beta, targetRate < d
+```
+
+before the minimum of the canonical-`H0` and excluded-overlap thresholds.
+Afterwards it preserves the existing all-`H0` endpoint order: final time,
+compatible parameters, exact `L`, and epsilon below threshold,
+equation-(3.16) data, initial law and flow matches, equations (3.15) and
+(3.18), layer-zero and empty-cumulant premises, paper solution and Maxwellian
+bound, logarithmic sector, representations for every nonempty `H0`, and the
+dependent source family.  Its exact right side retains the extended integral
+of the finite nonempty-target tensor-molecule majorant and replaces only the
+excluded-overlap summand by
+`ENNReal.ofReal (parameters.epsilon ^ targetRate)`.
+
+Only `targetRate < d` is frozen as a theorem hypothesis.  Calling the power a
+decaying small-epsilon rate additionally requires `0 < targetRate`, as for
+the paper's positive `d / 2` choice.  The generic-majorant integral may equal
+`top`; no rate for it is frozen.  No construction of a solution, Maxwellian
+bound, representation, or source family; no complete zero-time rate,
+complete equation (5.82), Proposition 5.18, full paper rate, or Theorem 1 is
+frozen.
+
+The source map is equation (1.16), printed page 6; equations (3.15), (3.16),
+and (3.18), printed page 34; the route toward equations (5.79)--(5.82),
+printed pages 55--56; and the excluded-overlap estimate in Step 5, printed
+page 62.  Review evidence dated 2026-08-16 is SHA-256
+`5edbab7add1a8ed3e12021ca5e549199003d20337abdd26340cc4e86c516e85b`.
+The source is 222 lines and 11643 bytes, with one import, three public
+declarations, and no private declaration.  Exactly the three public names
+enter both registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

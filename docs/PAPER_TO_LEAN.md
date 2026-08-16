@@ -5239,3 +5239,41 @@ Its two direct imports are the existing Maxwellian density bridge and the
 canonical-`H0` actual-cumulant consumer.  It has four public declarations and
 no private declaration; exactly the four public names enter both registries in
 source order.
+
+### Excluded-overlap logarithmic rate at the canonical-`H0` zero-time endpoint
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The excluded-overlap estimate in Step 5, printed page 62 | `Boltzmann.Main.exists_pos_lintegral_productDensity_compl_nonoverlapSet_le_rpow_of_aeSpatialDensityBound_of_cast_le_log` | A finite almost-everywhere spatial-density constant bounds the product-density mass outside the nonoverlap domain by `ENNReal.ofReal (epsilon ^ targetRate)` uniformly in the logarithmic particle range, for every `targetRate < d`. |
+| Equation (1.16), printed page 6, and the same Step-5 excluded-overlap term | `Boltzmann.Main.exists_pos_lintegral_initialProduct_compl_nonoverlapSet_le_rpow_of_paperSolution_maxwellianEssSupBound_of_cast_le_log` | Derives that finite density constant at time zero from a supplied later paper solution and Maxwellian essential-supremum bound. |
+| Equations (3.15), (3.16), and (3.18), printed page 34; toward equations (5.79)--(5.82), printed pages 55--56; and Step 5, printed page 62 | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_allH0FAZeroCumulantMoleculeMajorantIntegral_add_rpow_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales` | Intersects the canonical-`H0` actual-cumulant threshold with the independent overlap threshold and replaces only the excluded-overlap summand by the epsilon power. |
+
+For the generic theorem, `d`, `rho`, `targetRate`, positivity of `d`,
+finiteness of `rho`, and `targetRate < d` precede one threshold.  Epsilon and
+its bounds, `s` and its logarithmic cap, the normalized density, and its
+spatial-density premise remain later.  In the Maxwellian wrapper, only `d`,
+`beta`, `A`, `targetRate`, and their dimension, positivity, and exponent side
+conditions precede the threshold; final time, solution, Maxwellian estimate,
+epsilon, and particle number remain later.
+
+The terminal theorem takes the minimum of the overlap and canonical-`H0`
+thresholds.  It retains all later parameter, equation-(3.16), initial-law,
+flow, solution, representation, and source-family binders in their existing
+order.  Its right side is still the integral of the finite nonempty-target
+majorant sum, which may equal infinity, plus the new excluded-overlap epsilon
+power.
+
+The formal hypotheses require only `targetRate < d`; decay additionally
+requires `0 < targetRate`, as for the paper's positive `d / 2` exponent.  The
+module proves no bound on the generic-majorant integral, complete zero-time
+rate, complete equation (5.82), Proposition 5.18, full paper rate, or
+Theorem 1.  Representations, bottom-forest sources, the paper solution, and
+its Maxwellian bound remain supplied.
+
+The source
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate.lean`
+is frozen at 222 lines and 11643 bytes with SHA-256
+`5edbab7add1a8ed3e12021ca5e549199003d20337abdd26340cc4e86c516e85b`.
+Its sole direct import is the Maxwellian all-`H0` zero-time composition module.
+It has three public declarations and no private declaration; exactly the three
+public names enter both registries in source order.
