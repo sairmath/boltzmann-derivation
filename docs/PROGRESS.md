@@ -14899,3 +14899,71 @@ verification, its projected counts are 9,403 build jobs, 747 umbrella modules,
 axiom-audited declarations, and 7,032 blueprint declarations.  These figures
 remain projections until the staged checkpoint passes the unique full
 verification.
+
+## 2026-08-16: retain the initial-density tensor in the molecule aggregate
+
+The new source
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedTensorMoleculeAggregate.lean`
+imports only
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedMoleculeAggregate`.
+It provides an alternative to the predecessor's still-existing stronger
+premise on the entire corrected real coefficient: a paper-aligned native
+bound on only the nonnegative `H0`-restricted coverage series.
+
+`equation579H0LocalTensorRealFactor` keeps the finite product of the native
+initial one-particle density over the independent carrier `H`, evaluates it
+on a local `H0` configuration through the explicit proof `H subset H0`, and
+then transports that complete native `ENNReal` product once by
+`ENNReal.toReal`.
+`equation579H0TensorMoleculeInitialLinkFactorSum` evaluates this tensor after
+`restrictPaperConfiguration H0` and multiplies it by the predecessor's exact
+finite sum of actual complete molecule initial-link factors.  The tensor is
+not discarded or bounded by one.
+
+For every `H1 subset H0` and local configuration, the analytic hypothesis is
+exactly
+
+```text
+grandCanonicalWeightedEquation579H0RestrictedCoverageSeries ... <=
+  ENNReal.ofReal
+    (parameters.epsilon ^ (initialLinkUpsilon d * |H1|)).
+```
+
+The dependency record's initial-density finiteness field makes every entry
+finite and hence makes the complete finite native product not top, so its one
+`toReal` transport does not clip.  The supplied coverage bound separately
+makes the coverage series finite.  The local coefficient theorem then retains
+the transported tensor product and bounds only the coverage factor by the
+real epsilon power.
+
+The aggregate theorem requires both the existing dependent molecule family
+and this family of native coverage inequalities.  On each exact retained
+branch it applies the tensor-times-coverage estimate, keeps the tensor as a
+nonnegative multiplier, and absorbs the same `parameters.epsilon` power and
+weighted selected factor into the supplied endpoint-forest molecule factor.
+The two literal finite sums then give the pointwise result.  The final theorem
+composes it with the predecessor's AE selected-close-to-weighted comparison,
+so only the final signed-sum result is almost everywhere.
+
+The source map is equation (5.79), printed page 55, and the retained tensor
+times finite molecule-factor expression in (5.82), printed page 56.  Equation
+(3.16) is not assumed, so this checkpoint does not identify the native tensor
+with the printed `f^A(0)` tensor.  It also does not prove the coverage premise,
+construct the dependent molecule family, choose `H = H0`, recover all paper
+forests, prove the full signed formula, complete (5.82), a cumulant
+representation, Proposition 5.18, the missing `B0` estimate, the zero-time
+bound, or Theorem 1.
+
+The authoritative source SHA-256 is
+`ca9f0247ec8f114164277d9ab1db2c4a857991ac56d86b904480001d862e9cd4`;
+the file has 333 lines and 15977 bytes.  It has five public declarations and
+one private implementation theorem.  Exactly the five public names enter
+both registries in source order.
+
+This exact-nine-path working-tree integration descends from clean verified
+commit `3801268d2259c49aac141330d94533386b4bb36c`.  Before the root-owned full
+verification, its projected counts are 9,404 build jobs, 748 umbrella modules,
+749 trust-audited Lean files, a 748-module/1,410-internal-edge DAG, 4,884
+axiom-audited declarations, and 7,037 blueprint declarations.  These figures
+remain projections until the staged checkpoint passes the unique full
+verification.

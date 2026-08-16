@@ -6386,3 +6386,63 @@ and
 `Boltzmann.Estimates.Proposition518Equation579MoleculeWeightedSelectedFactor`.
 It has five public declarations and no private declaration; exactly the five
 public names are registered in source order.
+
+## The tensor-retaining molecule aggregate needs only a native coverage bound
+
+The five public declarations in
+`Proposition518Equation579H0RestrictedTensorMoleculeAggregate` are ordinary
+proved definitions or theorems and add no project axiom.  The module retains
+the initial-density tensor that the predecessor's stronger real coefficient
+premise had absorbed.  Its local tensor factor is exactly the finite product
+of `data.initialOneParticleDensity` over the independent carrier `H`, evaluated
+on the local `H0` configuration through the visible proof `H subset H0`, and
+then transports that complete native `ENNReal` product once by
+`ENNReal.toReal`.
+
+The tensor-retaining target is this local real tensor, evaluated after
+`restrictPaperConfiguration H0`, multiplied by the predecessor's literal
+finite sum of actual complete molecule initial-link factors.  It does not
+bound the tensor by one.  Identifying it with the printed `f^A(0)` tensor
+requires equation (3.16), which is not a premise or conclusion of this
+module.
+
+The analytic premise now bounds only the native nonnegative restricted
+coverage series, for every `H1 subset H0` and every local configuration, by
+
+```text
+ENNReal.ofReal
+  (parameters.epsilon ^ (initialLinkUpsilon d * |H1|)).
+```
+
+The dependency record makes every initial-density entry finite, so their
+finite native product is not top; this makes its single `ENNReal.toReal`
+transport non-clipping.  The coverage inequality separately makes the
+restricted series finite, so the proof can pass that bound through
+`ENNReal.toReal` and keep the transported tensor product as a nonnegative
+multiplier.  The same `parameters.epsilon` is used in the native coverage
+series, its real-power bound, every selected-edge factor, and every supplied
+complete molecule factor.
+
+The pointwise aggregate theorem still requires a caller-supplied dependent
+molecule family and the full family of native coverage inequalities.  It
+applies the local tensor-times-coverage comparison on every exact retained
+branch, uses the endpoint-forest absorption theorem, and passes the results
+through the two literal finite sums.  The final theorem then composes this
+pointwise result with the inherited almost-everywhere selected-close-to-
+weighted comparison.  Only that predecessor comparison introduces the AE
+qualifier.
+
+The source map is equation (5.79), printed page 55, and the tensor-retaining
+finite molecule-factor expression in (5.82), printed page 56.  The module
+does not prove the native coverage premise, construct the molecule family,
+identify the tensor with printed `f^A(0)`, choose `H = H0`, restore the full
+signed formula or cancellation, prove complete (5.82), or establish a
+cumulant representation, Proposition 5.18, the missing `B0` estimate, the
+zero-time bound, or Theorem 1.
+
+The source has SHA-256
+`ca9f0247ec8f114164277d9ab1db2c4a857991ac56d86b904480001d862e9cd4`
+and is 333 lines and 15977 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedMoleculeAggregate`.
+It has five public declarations and one private implementation theorem;
+exactly the five public names are registered in source order.

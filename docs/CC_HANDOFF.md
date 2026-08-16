@@ -15,34 +15,33 @@ its older example.
 ### Current checkpoint and verification status
 
 The current staged integration descends directly from the clean
-verified predecessor `69eae3977dbf92c90482c4c083187e44b31c6d08`
-(`Absorb weighted selected factors into molecule links`).  The authoritative
+verified predecessor `3801268d2259c49aac141330d94533386b4bb36c`
+(`Aggregate H0 majorant into molecule link factors`).  The authoritative
 source and its eight integration companions form an exact staged nine-path
 verified checkpoint.  No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579H0RestrictedMoleculeAggregate.lean`,
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedTensorMoleculeAggregate.lean`,
 SHA-256
-`f05ec27cf3951e3df34c522398b285bb5c94231c89047f078922ea1a802e913e`,
-290 lines and 14265 bytes.  Its two direct imports, in order, are
-`Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant`
-and
-`Boltzmann.Estimates.Proposition518Equation579MoleculeWeightedSelectedFactor`.
+`ca9f0247ec8f114164277d9ab1db2c4a857991ac56d86b904480001d862e9cd4`,
+333 lines and 15977 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedMoleculeAggregate`.
 
-It has five public declarations and no private declaration.  Exactly the five
-public names enter the declaration and axiom registries in source order.  The
-other checkpoint paths are the generated umbrella, those two registries, the
-four chronological documentation ledgers, and this handoff.
+It has five public declarations and one private implementation theorem.
+Exactly the five public names enter the declaration and axiom registries in
+source order; the private theorem is intentionally absent.  The other
+checkpoint paths are the generated umbrella, those two registries, the four
+chronological documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,403 build jobs;
-- 747 umbrella modules and 748 trust-audited Lean files;
-- a 747-module/1,409-internal-edge import DAG;
-- 4,879 axiom-audited declarations using only
+- 9,404 build jobs;
+- 748 umbrella modules and 749 trust-audited Lean files;
+- a 748-module/1,410-internal-edge import DAG;
+- 4,884 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,032 blueprint declarations;
+- 7,037 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,42 +53,41 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-For every retained carrier `H1`, certified output `F`, and proof that the
-concrete `h0Candidate` equals the fixed `H0`, the new representation structure
-stores caller-supplied molecule data, well-formedness, normalized labels, an
-explicit selected-link bridge, a boundary convention, and an endpoint-forest
-realization.  No structure is requested for a false filter branch.
+The new route retains the native initial-density tensor over the independent
+carrier `H`.  It evaluates that tensor on the local `H0` configuration through
+the visible premise `H subset H0`, forms the complete finite native `ENNReal`
+product, transports that product once with `ENNReal.toReal`, and multiplies
+the result by the predecessor's literal finite sum of actual complete molecule
+initial-link factors.  A normalized density is not silently bounded by one.
 
-The boundary definition pulls the molecule convention back through
-`bridge.selectedEdgeEquiv`.  The finite target sum preserves the literal
-outer sum over all `H1` and inner sum over certified `F`, and evaluates every
-complete molecule factor at `bridge.configurationMap z`.  Its arbitrary
-`.near` fallback is confined to branches whose summand is zero.
-
-The analytic input remains an explicit premise.  For every `H1 subset H0` and
-local configuration, the caller must prove
+For this new route, the analytic input is only a native restricted-coverage
+premise.  For every `H1 subset H0` and local configuration, the caller must
+prove
 
 ```text
-equation579H0LocalAmbientSeriesRealCoefficient ... H1 zH0 <=
-  parameters.epsilon ^ (initialLinkUpsilon d * |H1|).
+grandCanonicalWeightedEquation579H0RestrictedCoverageSeries ... <=
+  ENNReal.ofReal
+    (parameters.epsilon ^ (initialLinkUpsilon d * |H1|)).
 ```
 
-The pointwise theorem uses the exact filter to derive `H1 subset H0`, applies
-the weighted-selected-factor absorption separately on each retained branch,
-and then uses only the two finite-sum monotonicity steps.  The tensor carrier
-`H` remains independent of `H0` behind an explicit `H subset H0` premise, and
-the same `parameters.epsilon` occurs throughout.  The AE capstone composes
-this pointwise aggregate inequality with the existing close-to-weighted
-comparison and bounds the absolute original canonical signed ambient sum by
-the finite molecule-factor sum.
+The dependency record makes every tensor entry finite and hence the complete
+finite product not top, so its one `toReal` transport does not clip.  The
+supplied bound separately makes the coverage series finite, allowing its
+inequality to pass through `toReal` without clipping.  The pointwise aggregate
+theorem additionally consumes the predecessor's dependent molecule family,
+applies the tensor-times-coverage estimate and endpoint-forest absorption on
+every retained branch, and uses the same
+`parameters.epsilon` throughout.  The AE capstone then composes this
+pointwise result with the inherited selected-close-to-weighted comparison.
 
-The module does not prove the coefficient premise or infer a native `ENNReal`
-estimate from its real form.  It constructs no molecule family, bridge,
-boundary, endpoint forest, paper `L1`, or all-paper-forest equivalence.  It
-does not prove locality or analytic properties of the target sum, restore
-allowed-far factors or cancellation, establish full signed (5.79), complete
-(5.82), estimate (5.71), a cumulant representation, Proposition 5.18, the
-missing `B0` estimate, zero-time bound, or Theorem 1 proof.
+The source map is equation (5.79), printed page 55, and the retained tensor
+times finite molecule-factor expression in (5.82), printed page 56.  Equation
+(3.16) is not assumed, so there is no identification with the printed
+`f^A(0)` tensor.  The module does not prove the native coverage premise,
+construct the molecule family, set `H = H0`, identify all paper forests,
+restore full signed (5.79), prove complete (5.82), establish a cumulant
+representation or Proposition 5.18, supply the missing `B0` estimate, prove
+the zero-time bound, or prove Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

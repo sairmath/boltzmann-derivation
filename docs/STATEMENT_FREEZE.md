@@ -4598,6 +4598,88 @@ The source is 290 lines and 14265 bytes, has two direct imports, five public
 declarations, and no private declaration.  Exactly the five public names
 enter the blueprint and axiom registries in source order.
 
+## Proposition 5.18 tensor-retaining canonical molecule-aggregate boundary
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedTensorMoleculeAggregate.lean`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedMoleculeAggregate`.
+The five public declarations, in source and registry order, are:
+
+- `Boltzmann.Estimates.equation579H0LocalTensorRealFactor`;
+- `Boltzmann.Estimates.equation579H0TensorMoleculeInitialLinkFactorSum`;
+- `Boltzmann.Estimates.equation579H0LocalAmbientSeriesRealCoefficient_le_tensor_mul_rpow_of_coverage`;
+- `Boltzmann.Estimates.equation579H0RestrictedWeightedSelectedMajorant_le_tensor_mul_retainedMoleculeSum_of_coverage`;
+- `Boltzmann.Estimates.abs_equation579H0FilteredAmbientSeriesSum_ae_le_tensor_mul_retainedMoleculeSum_of_coverage`.
+
+For independent `H H0` and the visible premise `hH : H.1 subset H0.1`, the
+first definition freezes exactly the finite product
+
+```text
+(product (label in H)
+  data.initialOneParticleDensity
+    (zH0 <label transported through hH>)).toReal.
+```
+
+The carrier, inclusion transport, multiplication order, and single `toReal`
+on the complete native `ENNReal` product are frozen.  Finiteness of every
+entry makes this finite product not top, so that transport does not clip.  No
+upper bound by one is asserted.  The second definition freezes this local
+tensor, evaluated at
+`restrictPaperConfiguration H0 z`, multiplied by the predecessor's literal
+finite sum of actual complete molecule initial-link factors.
+
+For every `H1` with `H1.1 subset H0.1` and every local `zH0`, the local
+comparison assumes exactly
+
+```text
+grandCanonicalWeightedEquation579H0RestrictedCoverageSeries
+    H0 H1 hH1 zH0 parameters.epsilon
+      data.initialOneParticleDensity <=
+  ENNReal.ofReal
+    (parameters.epsilon ^
+      (initialLinkUpsilon d * (H1.1.card : Real))).
+```
+
+Its conclusion freezes the corrected local real coefficient below the local
+tensor times that real epsilon power.  Finiteness of the complete native
+initial-density product and, separately, the supplied coverage inequality
+justify the `toReal` factorization without clipping; the coverage series alone
+is bounded.
+
+Given the predecessor's dependent molecule family and the full family of
+these native coverage bounds, the fourth declaration freezes the pointwise
+inequality
+
+```text
+equation579H0RestrictedWeightedSelectedMajorant data H H0 hH
+    (equation579H0RetainedMoleculeBoundary H0 family) z <=
+  equation579H0TensorMoleculeInitialLinkFactorSum
+    data H H0 hH family z.
+```
+
+Every native coverage term, epsilon power, weighted selected factor, and
+actual complete molecule factor uses the same `parameters.epsilon`.  The
+proof applies the local estimate and endpoint-forest absorption branchwise,
+then uses the two literal finite-sum monotonicity steps.  The final declaration
+freezes the almost-everywhere bound for the absolute canonical signed ambient
+sum with this tensor-times-molecule target.  Only the inherited selected-
+close-to-weighted comparison introduces the AE qualifier.
+
+The source map is equation (5.79), printed page 55, and the retained tensor
+times molecule-factor expression in (5.82), printed page 56.  Equation (3.16)
+is not assumed, so the native initial-density tensor is not identified with
+the printed `f^A(0)` tensor.  No construction of the molecule or coverage
+families, choice `H = H0`, all-paper-forest equivalence, full signed (5.79),
+complete (5.82), cumulant representation, Proposition 5.18, missing `B0`
+estimate, zero-time bound, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is the source hash
+`ca9f0247ec8f114164277d9ab1db2c4a857991ac56d86b904480001d862e9cd4`.
+The source is 333 lines and 15977 bytes, has one direct import, five public
+declarations, and one private implementation theorem.  Exactly the five
+public names enter the blueprint and axiom registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
