@@ -4523,10 +4523,13 @@ or smallness premise is added.
 The parameter record, dependency record, class enumerations, integral
 realizations, and proof of equation (3.16) are not constructed.  In
 particular, these equalities do not turn the unbundled function `f^A(0)` into
-a new `OneParticleProbabilityDensity`, identify a whole initial sector law,
-or by themselves specialize the ambient equation-(5.79) boundary.  The
-layer-zero cumulant/forest representation, Proposition 5.18, and the
-zero-time correlation estimate remain separate obligations.
+a new `OneParticleProbabilityDensity` or identify a whole initial sector law.
+At that checkpoint they did not lift the pointwise equality to the retained
+equation-(5.79) tensor.  The later retained-tensor bridge below now supplies
+that exact finite-product representation, but still does not specialize or
+assemble the complete ambient equation-(5.79) boundary.  The layer-zero
+cumulant/forest representation, Proposition 5.18, and the zero-time
+correlation estimate remain separate obligations.
 
 The source has two public declarations and no private declaration, SHA-256
 `11f62b082b883aa1185c5a9fa2f2a803c41ef952308980754e94121a34ce2490`,
@@ -4630,9 +4633,11 @@ contact event.  The non-strict contact seam and `z`/position ambiguity remain.
 No `H0`, `p(L2)`, no-isolated condition, graph reindexing, or sum over map
 outputs is supplied.
 
-The absolute series deliberately forgets signed cancellation.  It also omits
-the retained tensor `(f^A(0))^{tensor H1}`; hence no complete fixed summand of
-(5.79), pointwise (5.77) identity, signed (5.79) expansion, cumulant or forest
+The absolute series deliberately forgets signed cancellation.  Equation
+(5.79) prints the retained tensor with an unsubscripted carrier `H`; the series
+omits any such factor and makes no choice `H = H0` or `H = H1`.  Hence no
+complete fixed summand of (5.79), pointwise (5.77) identity, signed (5.79)
+expansion, cumulant or forest
 bound, Proposition 5.18, zero-time estimate, threshold, or Theorem 1 follows.
 The four public declarations enter the registries; three finite-product
 helpers remain private.
@@ -4640,3 +4645,42 @@ helpers remain private.
 The source has SHA-256
 `f8f0a4be97b017790ba935c3d0094f103a6d64df759ca0c98809cd3167e56a7d`
 and is 329 lines and 16020 bytes.
+
+## The generic initial-density tensor bridge adds no pointwise bound
+
+`ofReal_abs_fA_zero_retainedTensor_eq_initialDensityProduct` assumes the
+existing parameter, dependency, class-enumeration, integral-realization, and
+complete `Proposition325Equation316` inputs.  It then quantifies a literal
+`H : PaperLabelSubset s` and paper configuration.  No dimension, epsilon,
+compatibility, measurability, mass, finiteness, or smallness premise is added.
+The proof consumes only the first equation-(3.16) identity, stored
+nonnegativity, the existing one-coordinate `ENNReal.ofReal` bridge, and finite
+product algebra.
+
+Its conclusion is an equality, not an estimate: `ENNReal.ofReal` of the
+absolute product of the real `f^A(0)` values over the exact retained subtype
+equals the product of the represented initial one-particle density values at
+the same restricted coordinates.  This is the explicit representation bridge
+from Proposition 3.25 equation (3.16), printed page 34, to an arbitrary
+literal-subset tensor.  Equation (5.79) on printed page 55 uses an
+unsubscripted `H`, while equation (5.82) on printed page 56 uses `H0`; the
+theorem does not identify its carrier with either one or with `H1`.  Empty `H`
+is included without a new premise and gives two empty products equal to one.
+The generic finite-label transport is private.
+
+No assumption or theorem bounds this product by `1`.  Unit total mass of a
+probability density does not imply a pointwise bound by one.  Therefore the
+retained factor cannot be erased from a future fixed-summand majorant.  The
+existing fixed-Penrose absolute coverage definition is unchanged and does not
+consume this bridge; a full fixed equation-(5.79) assembly must carry the
+density product explicitly and justify which paper carrier it represents.
+
+No initial-data record or equation-(3.16) proof is constructed.  No `H0`,
+Penrose map or output, complete signed summand, forest/cumulant estimate,
+Proposition 5.18, `ZeroTimeCorrelationBound`, threshold, or Theorem 1 follows.
+The public theorem alone enters the registries; its generic helper remains
+private.
+
+The source has SHA-256
+`aeb7616098f26b67ea0bd49b7e52a8aff159d3f2c90bf7774dcab598b256e01e`
+and is 84 lines and 3750 bytes.
