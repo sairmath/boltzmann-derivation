@@ -15244,3 +15244,44 @@ counts are 9,410 build jobs, 754 umbrella modules, 755 trust-audited Lean
 files, a 754-module/1,424-internal-edge DAG, 4,907 axiom declarations, and
 7,060 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: give the excluded-overlap summand its logarithmic epsilon rate
+
+The new Main source
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate.lean`
+first proves an independent bound for the product-density mass outside the
+hard-core nonoverlap domain.  A finite almost-everywhere spatial-density
+constant and the logarithmic particle cap absorb the overlap estimate into
+`ENNReal.ofReal (epsilon ^ targetRate)` for every `targetRate < d`.
+
+A second theorem obtains the required finite density constant from a supplied
+later paper solution and its equation-(1.16) Maxwellian essential-supremum
+bound.  Only `d`, `beta`, `A`, `targetRate`, and the fixed dimension,
+positivity, and exponent conditions precede its threshold.  The final time,
+solution, Maxwellian estimate, epsilon, and particle number remain later.
+
+The terminal theorem takes the minimum of this threshold and the existing
+canonical-`H0` actual-cumulant threshold.  It leaves all parameter,
+equation-(3.16), initial-law, flow, solution, representation, and source-family
+binders later and replaces only the excluded-overlap summand in the generated
+zero-time correlation-error bound by the epsilon power.
+
+The formal scalar result assumes `targetRate < d`; a decaying rate also needs
+`0 < targetRate`, as for the paper's positive `d / 2` exponent.  The retained
+generic-majorant integral may equal infinity and has no epsilon-small bound
+here.  The source constructs no solution, Maxwellian estimate,
+representation, or source family and proves no complete zero-time rate,
+complete equation (5.82), Proposition 5.18, full paper rate, or Theorem 1.
+
+The source SHA-256 is
+`5edbab7add1a8ed3e12021ca5e549199003d20337abdd26340cc4e86c516e85b`;
+the file has 222 lines and 11643 bytes, one direct import, three public
+declarations, and no private declaration.  Exactly the three public names
+enter both registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `0b77df334631bbbe3d3ed0a3ce7c60cb2cc76364`.  Its projected
+counts are 9,411 build jobs, 755 umbrella modules, 756 trust-audited Lean
+files, a 755-module/1,425-internal-edge DAG, 4,910 axiom declarations, and
+7,063 blueprint declarations.  These remain projections until the root-owned
+staged full verification.

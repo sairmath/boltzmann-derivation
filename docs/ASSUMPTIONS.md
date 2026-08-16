@@ -6805,3 +6805,52 @@ The source map is equations (1.13) and (1.16), printed page 6; equations
 and is 245 lines and 12673 bytes.  Its two direct imports are the existing
 Maxwellian density bridge and the canonical-`H0` actual-cumulant consumer.  It
 has four public declarations and no private declaration.
+
+## The excluded-overlap log-rate endpoint adds no rate axiom
+
+The three public theorems in
+`Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate`
+are ordinary proved Lean theorems and add no project axiom.  The module has no
+private declaration; exactly its three public names enter both registries in
+source order.
+
+The generic theorem fixes `d`, a finite almost-everywhere spatial-density
+constant `rho`, and `targetRate < d` before producing one positive epsilon
+threshold.  Epsilon and its positivity and threshold bounds, the particle
+number and logarithmic-range bound, the normalized initial density, and its
+`AESpatialDensityBound` all remain later.  It bounds exactly the product-
+density mass outside the hard-core nonoverlap domain by
+`ENNReal.ofReal (epsilon ^ targetRate)`.
+
+The paper-solution wrapper fixes only `d`, `beta`, `A`, `targetRate`, and the
+dimension, beta-positivity, and exponent side conditions before its threshold.
+The final time, normalized initial density, time-dependent density, paper
+solution, Maxwellian estimate, epsilon, and particle number remain later.  It
+derives the required finite spatial-density constant from the equation-(1.16)
+Maxwellian essential-supremum bound.
+
+The terminal theorem takes the minimum of that overlap threshold and the
+existing canonical-`H0` actual-cumulant threshold.  Only `d`, `L`, `beta`,
+`A`, `targetRate`, and their fixed-scale side conditions precede it; all
+parameter, equation-(3.16), initial-law, flow, solution, representation, and
+bottom-forest source data remain later.  Its conclusion retains the integral
+of the finite nonempty-target tensor-molecule majorant literally and replaces
+only the excluded-overlap summand by
+`ENNReal.ofReal (parameters.epsilon ^ targetRate)`.
+
+The scalar hypotheses require only `targetRate < d`.  Interpreting the right
+side as a decaying small-epsilon rate additionally requires
+`0 < targetRate`, as for the paper's positive `d / 2` choice.  The generic
+molecule-majorant integral may equal `top`; no rate for that term is proved.
+The source constructs no solution, Maxwellian bound, cumulant representation,
+or bottom-forest source family.  It proves no complete zero-time rate,
+equation (5.82), Proposition 5.18, full paper rate, or Theorem 1.
+
+The source map is equation (1.16), printed page 6; equations (3.15), (3.16),
+and (3.18), printed page 34; the route toward equations (5.79)--(5.82),
+printed pages 55--56; and the excluded-overlap estimate in Step 5, printed
+page 62.  The source has SHA-256
+`5edbab7add1a8ed3e12021ca5e549199003d20337abdd26340cc4e86c516e85b`
+and is 222 lines and 11643 bytes.  Its sole direct import is the Maxwellian
+all-`H0` zero-time composition module.  It has three public declarations and
+no private declaration.

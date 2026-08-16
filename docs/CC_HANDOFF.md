@@ -16,32 +16,32 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`c9fd6aba29ca64ab3ac8b9b2344cd477b9fedf9c`
-(`Transfer H0 molecule bounds to actual cumulants`).  The authoritative source
+`0b77df334631bbbe3d3ed0a3ce7c60cb2cc76364`
+(`Compose Maxwellian cumulant bounds at zero time`).  The authoritative source
 and its eight integration companions form an exact staged verified checkpoint.
 No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMaxwellianLogRangeThreshold.lean`,
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate.lean`,
 SHA-256
-`8f154aa73e862a5387468682a4bba7be46c54e00de9d8345a78e48a53a168be4`,
-245 lines and 12673 bytes.  Its two direct imports are the existing Maxwellian
-density bridge and the canonical-`H0` actual-cumulant consumer.
+`5edbab7add1a8ed3e12021ca5e549199003d20337abdd26340cc4e86c516e85b`,
+222 lines and 11643 bytes.  Its sole direct import is the Maxwellian all-`H0`
+zero-time composition module.
 
-It has four public declarations and no private declaration.  Exactly the four
-public names enter the declaration and axiom registries in source order.  The
-other checkpoint paths are the generated umbrella, those two registries, the
-four chronological documentation ledgers, and this handoff.
+It has three public declarations and no private declaration.  Exactly the
+three public names enter the declaration and axiom registries in source order.
+The other checkpoint paths are the generated umbrella, those two registries,
+the four chronological documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,410 build jobs;
-- 754 umbrella modules and 755 trust-audited Lean files;
-- a 754-module/1,424-internal-edge import DAG;
-- 4,907 axiom-audited declarations using only
+- 9,411 build jobs;
+- 755 umbrella modules and 756 trust-audited Lean files;
+- a 755-module/1,425-internal-edge import DAG;
+- 4,910 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,060 blueprint declarations;
+- 7,063 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -53,35 +53,29 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The new source derives the primitive spatial-density premise from a later
-paper solution and its equation-(1.16) Maxwellian bound.  Only `d`, `L`,
-`beta`, `A`, and their dimension and positivity side conditions precede one
-threshold.  The final time, parameter and equation-(3.16) data, solution,
-representations, and source choices remain later.
+The first theorem converts a finite almost-everywhere spatial-density bound
+and the logarithmic particle cap into an epsilon-power estimate for the
+product-density mass outside the hard-core nonoverlap domain.  The second
+derives that density bound from a later paper solution and its equation-(1.16)
+Maxwellian estimate.  Their fixed scalar hypothesis is only
+`targetRate < d`; decay additionally requires `0 < targetRate`, as for the
+paper's positive `d / 2` exponent.
 
-The one-target theorem uses nonemptiness inside `RepresentationAt` to derive
-`1 <= s` and bounds the actual restricted cumulant by the literal real
-`f^A(0)` tensor-molecule majorant.  The public source family asks for
-bottom-forest data only for nonempty targets.  Its total majorant agrees with
-the one-target object there and is zero at the empty target, whose value is
-irrelevant to the generic filtered finite sum.
+The terminal theorem takes the minimum of the independent overlap threshold
+and the existing canonical-`H0` actual-cumulant threshold.  Only `d`, `L`,
+`beta`, `A`, `targetRate`, and their fixed-scale side conditions precede it.
+The parameter and equation-(3.16) data, initial law and flow, solution,
+representations for every nonempty target, and bottom-forest source family all
+remain later.  It replaces only the excluded-overlap summand by
+`ENNReal.ofReal (parameters.epsilon ^ targetRate)`.
 
-The terminal theorem accepts representations and sources only for nonempty
-`H0`, produces every required AE termwise bound with the same threshold,
-derives the upper particle cap from the logarithmic range, and invokes the
-generic zero-time consumer.  Its conclusion is the genuine generated
-correlation-error bound by the integral of the finite nonempty-target
-majorant sum plus the literal product mass outside the hard-core domain.
-
-The source map is equations (1.13), (1.16), and (1.18), printed page 6;
-equations (3.15), (3.16), and (3.18), printed page 34; and the route toward
-equations (5.79)--(5.82), printed pages 55--56.  The generic-majorant integral
-may be infinite.  Probability normalization makes the excluded-overlap mass
-finite and at most `1`, but supplies no epsilon-small rate.  The module
-constructs no solution, Maxwellian bound, representation, or source family;
-uses no lattice cover, `B0`, gradient premise, or concrete Main initial-data
-package; and proves no printed (5.81), complete (5.82), Proposition 5.18,
-zero-time epsilon rate, or Theorem 1.
+The source map is equation (1.16), printed page 6; equations (3.15), (3.16),
+and (3.18), printed page 34; the route toward equations (5.79)--(5.82),
+printed pages 55--56; and the excluded-overlap estimate in Step 5, printed
+page 62.  The retained generic-majorant integral may be infinite, so the
+module proves no complete zero-time rate, complete equation (5.82),
+Proposition 5.18, full paper rate, or Theorem 1.  It constructs no solution,
+Maxwellian bound, representation, or bottom-forest source family.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
