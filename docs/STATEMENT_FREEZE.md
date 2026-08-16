@@ -4447,6 +4447,69 @@ declarations, and four private implementation declarations.  Exactly the
 eleven public names enter the blueprint and axiom registries in source order;
 no private carrier abbreviation occurs in a public declaration type.
 
+## Proposition 5.18 weighted selected-factor absorption boundary
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579MoleculeWeightedSelectedFactor.lean`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest`.
+The two public theorems, in source and registry order, are:
+
+- `Boltzmann.Estimates.Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge.rpow_mul_weightedSelectedFactor_le_initialLinkFactor`;
+- `Boltzmann.Estimates.rpow_mul_weightedSelectedFactor_le_initialLinkFactor_of_endpointForest`.
+
+Fix dimensions `d,s`, a retained carrier `H1`, a certified output `F`,
+`data : MoleculeData`, `wellFormed : data.WellFormed`, normalized `labels`,
+an explicit selected-subcarrier `bridge`, a boundary function on every
+molecule link, and a full `z : PaperConfiguration d s`.  For
+`0 < epsilon <= 1` and
+
+```text
+(data.incidence.linkFinset \ bridge.selectedLinks).card <= H1.1.card,
+```
+
+the first theorem freezes exactly
+
+```text
+epsilon ^ (initialLinkUpsilon d * (H1.1.card : Real)) *
+    product (edge in the exact selected-edge subtype of F)
+      (initialLinkDistanceFactor
+        (boundary (bridge.selectedEdgeEquiv edge).1) d epsilon
+        (equation579UnorderedPenroseEdgeDistance z edge.1)) <=
+  initialLinkFactor wellFormed labels boundary epsilon
+    (bridge.configurationMap z).
+```
+
+The multiplication order, selected-edge carrier, bridge pullback of the
+boundary, ambient distance, configuration map, real-power exponent, and
+single epsilon are frozen.  The proof bounds each literal remaining-link
+factor from below and then uses the existing exact complete-factor
+decomposition.  It does not infer a termwise statement from an aggregate
+identity.
+
+The second theorem has the identical conclusion and replaces only the raw
+cardinality premise by a supplied
+`Equation579MoleculeRemainingEndpointForestRealization bridge`.  The existing
+endpoint-forest cardinality theorem is its sole use of that realization.
+
+The source map is equation (5.72), printed page 54; the selected `L2` carrier
+in (5.77), printed page 55; and the scalar-times-selected-factor absorption in
+the final lines around (5.82), printed page 56.  The selected-subcarrier bridge,
+normalized molecule labeling, configuration map, and endpoint-forest
+realization are explicit Lean representation premises.
+
+No pointwise selected-close-to-weighted theorem, construction of the bridge or
+endpoint forest, dependent family over all `H1,F`, finite canonical sum,
+paper `L1`, complete `L1 union L2`, all-paper-forest equivalence, `H0`,
+corrected coefficient, signed multiplier, ambient factor, full signed (5.79),
+complete (5.82), Proposition 5.18, zero-time bound, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is the source hash
+`461ef82a987bdb7af9e6f5a0a136dd1c506ec4b3e4c38fb37691d621abfec6df`.
+The source is 214 lines and 10463 bytes, has one direct import, two public
+theorems, and one private implementation theorem.  Exactly the two public
+names enter the blueprint and axiom registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

@@ -15,34 +15,33 @@ its older example.
 ### Current checkpoint and verification status
 
 The current staged integration descends directly from the clean
-verified predecessor `9ab85899e00ef73c27c2d30ff2ecceb5abf731c9`
-(`Lift H0 majorant to weighted selected factors`).  The authoritative source
-and its eight integration companions form an exact staged nine-path verified
+verified predecessor `886b69d66fc99b3d2ca362bf6866088d2237d47e`
+(`Localize H0 selected and weighted majorants`).  The authoritative source and
+its eight integration companions form an exact staged nine-path verified
 checkpoint.  No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579H0RestrictedMajorantLocality.lean`,
+`Boltzmann/Estimates/Proposition518Equation579MoleculeWeightedSelectedFactor.lean`,
 SHA-256
-`9903b4bf06ef0e21058e770ee0981d18318bfb986e93e3226fa39dbf9db86596`,
-388 lines and 18891 bytes.  Its sole direct import is
-`Boltzmann.Estimates.Proposition518Equation579H0RestrictedWeightedMajorant`.
+`461ef82a987bdb7af9e6f5a0a136dd1c506ec4b3e4c38fb37691d621abfec6df`,
+214 lines and 10463 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest`.
 
-It has eleven public declarations and four private implementation
-declarations.  Exactly the eleven public names enter the declaration and
-axiom registries in source order.  No private carrier abbreviation occurs in
-a public type.  The other checkpoint paths are the generated umbrella, those
-two registries, the four chronological documentation ledgers, and this
-handoff.
+It has two public theorems and one private implementation theorem.  Exactly
+the two public names enter the declaration and axiom registries in source
+order.  The private remaining-product helper occurs in no public type.  The
+other checkpoint paths are the generated umbrella, those two registries, the
+four chronological documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,401 build jobs;
-- 745 umbrella modules and 746 trust-audited Lean files;
-- a 745-module/1,406-internal-edge import DAG;
-- 4,872 axiom-audited declarations using only
+- 9,402 build jobs;
+- 746 umbrella modules and 747 trust-audited Lean files;
+- a 746-module/1,407-internal-edge import DAG;
+- 4,874 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,025 blueprint declarations;
+- 7,027 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,37 +53,37 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-For each certified output satisfying the exact `h0Candidate = H0` filter, the
-selected-graph support API now proves that every selected-edge endpoint lies
-in `H0`.  The module exposes Lean's unordered-edge transport to a literal
-`LabelConfiguration d H0.1` and proves the ambient distance equals the local
-distance after `restrictPaperConfiguration H0`.  This is an explicit Lean
-representation bridge, not a paper-supplied unordered-edge equivalence.
+For one fixed retained carrier `H1`, certified output `F`, and explicit
+selected-subcarrier bridge, the new pointwise theorem starts from the exact
+factorization of the complete molecule initial-link factor into the remaining
+link product times the transported weighted selected-edge product.  Its
+boundary function is pulled back through `bridge.selectedEdgeEquiv`; the full
+ambient `z` is transported on the right by `bridge.configurationMap`.
 
-The exact distance equality transports the close event and finite selected
-product.  Combining that pointwise product rewrite with the already-local
-corrected coefficient proves `Function.FactorsThrough` for the complete
-selected majorant, including the exact filter's zero branches.  The same
-argument rewrites the weighted selected product with the unchanged dependent
-boundary family and proves pointwise locality of the complete weighted
-majorant.  This weighted result does not consume the predecessor's AE contact
-comparison.
+Under `0 < epsilon <= 1` and the literal premise that the remaining-link
+cardinality is at most `|H1|`, every remaining factor is at least
+`epsilon ^ initialLinkUpsilon d`.  Real-power monotonicity therefore gives
+the exact direction
 
-The tensor carrier `H` remains independent of `H0` and is related only by the
-visible `H subset H0` premise.  Every literal `H1`, certified output `F`, the
-same `parameters.epsilon`, and the full ambient input before restriction are
-preserved.  The theorem proves endpoint containment, not support surjectivity
-or a no-isolated-vertex result, and it identifies none of `H`, `H0`, `H1`, or
-`p(L2)`.
+```text
+epsilon ^ (initialLinkUpsilon d * |H1|) * weightedSelectedFactor <=
+  Molecule.initialLinkFactor.
+```
 
-There is still no locality theorem for allowed edges, the complete signed
-Penrose multiplier, the original ambient coefficient, or the original
-filtered signed sum.  There is no pointwise printed-far replacement at
-contact, molecule identification, endpoint forest, paper `L1`, complete
-`L1 union L2`, all-paper-forest equivalence, epsilon-power or (5.80)--(5.81)
-tail bound, actual cumulant representation, full signed (5.79), complete
-(5.82), estimate (5.71), Proposition 5.18, the missing `B0` estimate,
-zero-time bound, or Theorem 1 proof.
+The second theorem consumes a supplied endpoint-forest realization only to
+derive that cardinality premise.  Both conclusions are pointwise and preserve
+the same epsilon and boundary choice.  They do not turn the non-strict
+selected-close indicator into a pointwise weighted factor; the predecessor's
+close-to-weighted passage remains almost everywhere.
+
+The module constructs no molecule, normalized labeling, bridge, boundary
+function, endpoint forest, paper `L1`, or dependent family over all `H1,F`.
+Consequently it does not yet apply the bound across the canonical finite
+weighted majorant.  It assembles no `H0`, corrected coefficient, signed
+multiplier, retained tensor, external, cross, or ambient factor; proves no
+all-paper-forest equivalence, restricted-coverage epsilon estimate, full
+signed (5.79), complete (5.82), estimate (5.71), Proposition 5.18, the missing
+`B0` estimate, zero-time bound, or Theorem 1 proof.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
