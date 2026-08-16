@@ -5101,6 +5101,88 @@ The source is 222 lines and 11643 bytes, with one import, three public
 declarations, and no private declaration.  Exactly the three public names
 enter both registries in source order.
 
+## Proposition 5.18 finite canonical-`H0` majorant integral
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMajorantIntegral.lean`.
+Its sole direct import is
+`Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianExcludedOverlapLogRate`.
+
+The four public declarations, in source and registry order, are:
+
+- `Boltzmann.Main.equation579AllNonemptyH0RetainedBranchCount`;
+- `Boltzmann.Main.proposition518LayerZeroAllH0FAZeroCumulantMajorant_le_fullTensor_mul_retainedBranchCount`;
+- `Boltzmann.Main.lintegral_proposition518LayerZeroAllH0FAZeroCumulantMajorant_le_ofReal_retainedBranchCount`;
+- `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_allH0FAZeroRetainedBranchCount_add_rpow_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales`.
+
+The count freezes a finite real sum over the literal filtered nonempty target
+`H0`, every retained carrier `H1`, and every certified Penrose output `F`.
+Each summand is exactly one when `h0Candidate F = H0` and zero otherwise.  No
+cardinality-only replacement is frozen.
+
+The pointwise theorem freezes, after implicit `d`, `s`, and parameters,
+
+```text
+data, classes, integrals, equation-(3.16), nonempty-H0 source family, z
+```
+
+in that order.  Its exact conclusion bounds the all-target `f^A(0)` cumulant
+majorant by
+
+```text
+oneParticleTensorComplement (data.fA 0) empty z
+  * equation579AllNonemptyH0RetainedBranchCount s.
+```
+
+The integral theorem freezes the same data through the source family, without
+the point `z`.  Its exact conclusion is
+
+```text
+lintegral (ofReal of the all-target majorant)
+  <= ofReal (equation579AllNonemptyH0RetainedBranchCount s).
+```
+
+The proof freezes the coordinate partition into the full tensor, the
+equation-(3.16) conversion to normalized initial product density, the
+paper/configuration measure-preserving transport, and product-density mass
+one.  It uses `lintegral_mono` and freezes no measurability requirement on the
+sources' arbitrary `configurationMap`.
+
+The terminal theorem freezes
+
+```text
+d, L, beta, A, targetRate, 2 <= d, 0 < beta, targetRate < d
+```
+
+before the unchanged positive Maxwellian excluded-overlap threshold.
+Afterwards it retains final time, compatible parameters and epsilon below the
+threshold, equation-(3.16) data, initial law and flow, equations (3.15) and
+(3.18), layer-zero and empty-cumulant premises, paper solution and Maxwellian
+bound, logarithmic sector, every nonempty-target representation, and the
+dependent source family.  Its exact conclusion replaces the generic
+majorant integral by
+
+```text
+ENNReal.ofReal (equation579AllNonemptyH0RetainedBranchCount s)
+  + ENNReal.ofReal (parameters.epsilon ^ targetRate).
+```
+
+The count is finite but no epsilon-small count estimate is frozen.  The
+terminal right side is finite but is not a decaying zero-time rate, even if
+the caller adds `0 < targetRate`.  Neither `AEMeasurable` nor `Integrable` for
+the real majorant, equation (5.71), complete equation (5.82), Proposition
+5.18, a zero-time epsilon rate, the full paper rate, nor Theorem 1 is frozen.
+No representation or bottom-forest source is constructed.
+
+The source map is equation (3.16), printed page 34; equation (5.71), printed
+page 54; equation (5.79), printed page 55; and equations (5.81)--(5.82),
+printed page 56; and the Step-5 excluded-overlap estimate, printed page 62.
+Review evidence dated 2026-08-16 is SHA-256
+`10b9a8612abfa8c797b19d995c274178ef30bb14a6a3b3121fc780e1a254c806`.
+The source is 409 lines and 18997 bytes, with one import, four public
+declarations, and six private declarations.  Exactly the four public names
+enter both registries in source order; the six private helpers do not.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

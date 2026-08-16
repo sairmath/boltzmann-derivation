@@ -15285,3 +15285,50 @@ counts are 9,411 build jobs, 755 umbrella modules, 756 trust-audited Lean
 files, a 755-module/1,425-internal-edge DAG, 4,910 axiom declarations, and
 7,063 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: make the canonical-`H0` majorant integral finite
+
+The new Main source
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantMajorantIntegral.lean`
+defines the exact finite retained-branch count across literal nonempty targets
+`H0`, all carriers `H1`, all certified Penrose outputs `F`, and the equality
+test `h0Candidate F = H0`.  It uses no cardinality surrogate.
+
+Every complete initial-link product is at most one.  Pointwise, the target
+`H0` tensor and its complementary tensor partition the full `f^A(0)` tensor,
+so the all-target majorant is bounded by that full tensor times the exact
+branch count.  Equation (3.16), the paper/configuration measure-preserving
+equivalence, and probability normalization then make the full-tensor
+extended-integral mass one.
+
+The resulting public theorem bounds the complete majorant integral by
+`ENNReal.ofReal` of the finite count.  Its use of `lintegral_mono` requires no
+measurability field on an arbitrary source `configurationMap`; it does not
+prove `AEMeasurable` or `Integrable` for the real majorant.
+
+The terminal theorem feeds this estimate into the committed Maxwellian
+excluded-overlap endpoint without changing any threshold dependency,
+representation premise, or source-family premise.  Its right side is the
+finite branch count plus
+`ENNReal.ofReal (parameters.epsilon ^ targetRate)`.
+
+The branch count is not proved epsilon-small.  The terminal bound is therefore
+finite but not a decaying zero-time rate, even with `0 < targetRate`.  The
+source proves no equation (5.71), complete equation (5.82), Proposition 5.18,
+full paper rate, or Theorem 1 and constructs no representation or source.
+
+The source map is equation (3.16), printed page 34; equation (5.71), printed
+page 54; equation (5.79), printed page 55; and equations (5.81)--(5.82),
+printed page 56; and the Step-5 excluded-overlap estimate, printed page 62.
+The source SHA-256 is
+`10b9a8612abfa8c797b19d995c274178ef30bb14a6a3b3121fc780e1a254c806`;
+the file has 409 lines and 18997 bytes, one direct import, four public
+declarations, and six private declarations.  Exactly the four public names
+enter both registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `666e81d062b6123c285be334ec9ea9b6d9aa8783`.  Its projected
+counts are 9,412 build jobs, 756 umbrella modules, 757 trust-audited Lean
+files, a 756-module/1,426-internal-edge DAG, 4,914 axiom declarations, and
+7,067 blueprint declarations.  These remain projections until the root-owned
+staged full verification.
