@@ -13983,3 +13983,56 @@ has SHA-256
 187 lines, and 9262 bytes.  It has one direct import, three public
 declarations, and no private declaration; exactly the three public names are
 registered.
+
+## The Definition-3.20 bottom forest now supplies remainder foresthood
+
+Definition 3.20(1c) on printed page 31 requires the initial-link graph on the
+bottom-layer particle lines to be a forest.  The final reduction after
+equation (5.82) on printed page 56 uses forest cardinality for the auxiliary
+`L1`.  The new bottom-forest reduction connects those facts at the exact
+implementation boundary of the actual remaining molecule links.
+
+`equation579MoleculeRemainingEndpointForestRealization_of_bottomInitialLinkForest`
+takes the existing selected-link bridge, an explicit injection of the exact
+remaining-incident line support into the literal `H1` label subtype, and
+`MoleculeData.BottomInitialLinkGraphIsForest`.  It restricts a ranked forest
+orientation of the complete bottom initial-link multigraph to links outside
+the selected subcarrier and transports the endpoints through the supplied
+injection.  The result is the existing
+`Equation579MoleculeRemainingEndpointForestRealization` for the literal
+remainder-link graph.  Link identities, exact unordered `linkLines`
+endpoints, endpoint sharing, loops, and parallel-edge multiplicity are not
+collapsed through a simple graph.
+
+`rpow_mul_selectedCloseProduct_ae_le_initialLinkFactor_of_bottomInitialLinkForest`
+feeds that realization to the predecessor consumer.  For an explicit
+boundary convention and exactly `0 < epsilon <= 1`, it preserves the same
+almost-everywhere comparison between the scalar-times-selected-close product
+and the actual complete molecule `initialLinkFactor`.
+
+This historicalizes only the former separately supplied foresthood field for
+the remainder endpoint graph.  The caller still supplies the line injection
+and the bottom-forest proof; the latter is the second component of
+`Definition320ClauseC` and does not follow from bare molecule well-formedness.
+The module constructs no Definition-3.20 representative or selected-link
+bridge.  It does not identify the complete bottom graph or its remainder
+restriction with a paper-selected `L1`, and the injection need not be
+surjective onto `H1`.  Hence there is no support equality, `p(L1) = H1`,
+no-isolated condition, `L1 union L2`, or `H0` construction.
+
+Empty and singleton `H1` remain legal; the supplied injection and forest
+force any admissible remainder edges to disappear in the degenerate cases
+rather than manufacturing a full-support forest.  Contact remains almost
+everywhere.  No tensor carrier choice, sign, allowed-far product, external or
+ambient factor, finite signed sum, cumulant identity, full (5.79), printed
+(5.81), full printed (5.82), Proposition 5.18, epsilon threshold, zero-time
+estimate, or Theorem 1 follows.  The endpoint-forest, abstract forest-carrier,
+spatial-density, Maxwellian, and `B0`/cover APIs are unchanged.
+
+The frozen source
+`Boltzmann/Estimates/Proposition518Equation579MoleculeRemainingBottomForestReduction.lean`
+has SHA-256
+`ad97f21d7f194938db56887f68ef0e06bd8e21d1dde3e30abdd3ba69ab70a523`,
+413 lines, and 20239 bytes.  It has two direct imports, two public
+declarations, and fifteen private implementation declarations; exactly the
+two public names are registered.

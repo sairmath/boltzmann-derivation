@@ -4275,3 +4275,44 @@ The source is frozen at 187 lines and 9262 bytes with SHA-256
 `43dc81bf13649b2b88de22ef0fa31b24aea06c982f378ac0eae9c6ae0fd1b17f`.
 It has one direct import, three public declarations, and no private
 declaration; exactly the three public names enter both registries.
+
+### Definition-3.20 bottom-forest reduction for the actual remainder links
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.20(1c), printed page 31, requiring the initial-link graph on the bottom-layer particle lines to be a forest; the auxiliary `L1` forest used after (5.82), printed page 56 | `Boltzmann.Estimates.equation579MoleculeRemainingEndpointForestRealization_of_bottomInitialLinkForest` | Restricts the caller-supplied `BottomInitialLinkGraphIsForest` certificate to the literal links outside the selected subcarrier and transports their exact endpoint incidence through a caller-supplied injection into `H1`, producing the existing endpoint-forest realization. |
+| Equation (5.72), printed page 54, the selected `L2` product in (5.77), printed page 55, and the final scalar/forest comparison after (5.82), printed page 56 | `Boltzmann.Estimates.rpow_mul_selectedCloseProduct_ae_le_initialLinkFactor_of_bottomInitialLinkForest` | Feeds the reduced realization into the inherited AE comparison with the actual complete molecule initial-link factor, for an explicit boundary convention and exactly `0 < epsilon <= 1`. |
+
+The common implicit data are natural `d` and `s`, literal `H1`, a certified
+concrete Penrose output, molecule data, its well-formedness proof, and a
+normalized line labeling.  Both declarations are relative to the existing
+selected-link/configuration bridge.  The first then requires an explicit
+embedding of the exact remainder-incident line subtype into
+`{label : Nat // label in H1}` and an explicit
+`MoleculeData.BottomInitialLinkGraphIsForest` proof.  The second additionally
+retains the predecessor's boundary and epsilon premises.
+
+The reduction preserves literal remainder-link identities, raw unordered
+endpoints, endpoint sharing, and parallel multiplicity.  It removes only the
+need to supply a separate forest proof for the already defined remainder
+endpoint graph.  It neither constructs the line embedding nor derives the
+bottom-forest condition from molecule well-formedness.  A caller holding
+`Definition320ClauseC` may project its second conjunct, but no representative
+membership is manufactured here.
+
+The Definition-3.20 bottom graph and the resulting restriction are not
+identified with the paper's chosen `L1`.  There is no surjectivity onto `H1`,
+support equality, `p(L1) = H1`, no-isolated result, `L1 union L2`, or `H0`.
+No molecule, selected bridge, labeling, configuration map, or boundary
+convention is constructed.  The result supplies no tensor choice, sign,
+allowed-far factor, finite signed sum, external or ambient term, integrability,
+cumulant, full (5.79), printed (5.81), full printed (5.82), Proposition 5.18,
+zero-time estimate, threshold, or Theorem 1.  Earlier endpoint-forest,
+forest-carrier, spatial-density, Maxwellian, and `B0`/cover declarations keep
+their signatures.
+
+The source is frozen at 413 lines and 20239 bytes with SHA-256
+`ad97f21d7f194938db56887f68ef0e06bd8e21d1dde3e30abdd3ba69ab70a523`.
+It has two direct imports, two public declarations, and fifteen private
+implementation declarations; exactly the two public names enter both
+registries.

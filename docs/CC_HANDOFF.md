@@ -15,34 +15,35 @@ its older example.
 ### Current checkpoint and verification status
 
 The current staged integration descends directly from the clean verified
-predecessor `b540045af8fb225af5f82561f42a22c87bdeb82c`
-(`Derive molecule bounds from Maxwellian decay`).  The authoritative source
-and its eight integration companions form an exact-nine-path verified
-checkpoint.  No commit hash exists yet for this staged state.
+predecessor `7f462b55c9f2cea3192ca27bfe967f9789c4754b`
+(`Filter signed Penrose sums by H0`).  The authoritative source and its eight
+integration companions form an exact-nine-path verified checkpoint.  No
+commit hash exists yet for this staged state.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579UnorderedPenroseH0FilteredSignedSum.lean`,
+`Boltzmann/Estimates/Proposition518Equation579MoleculeRemainingBottomForestReduction.lean`,
 SHA-256
-`43dc81bf13649b2b88de22ef0fa31b24aea06c982f378ac0eae9c6ae0fd1b17f`,
-187 lines and 9262 bytes.  It has one direct import:
+`ad97f21d7f194938db56887f68ef0e06bd8e21d1dde3e30abdd3ba69ab70a523`,
+413 lines and 20239 bytes.  It has two direct imports, in order:
 
-1. `Boltzmann.Estimates.Proposition518Equation579UnorderedPenrosePhysicalFactors`.
+1. `Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest`;
+2. `Boltzmann.Molecule.Definition320`.
 
-It has two public definitions, one public theorem, and no private declaration.
-Exactly the three public names enter the declaration and axiom registries in
-source order.  The other checkpoint paths are the generated umbrella, those
-two registries, the four chronological documentation ledgers, and this
-handoff.
+It has one public definition, one public theorem, and fifteen private
+implementation declarations.  Exactly the two public names enter the
+declaration and axiom registries in source order.  The other checkpoint paths
+are the generated umbrella, those two registries, the four chronological
+documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,387 build jobs;
-- 731 umbrella modules and 732 trust-audited Lean files;
-- a 731-module/1,384-internal-edge import DAG;
-- 4,795 axiom-audited declarations using only
+- 9,388 build jobs;
+- 732 umbrella modules and 733 trust-audited Lean files;
+- a 732-module/1,386-internal-edge import DAG;
+- 4,797 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 6,948 blueprint declarations;
+- 6,950 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,33 +55,32 @@ reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The new definitions perform the complete finite sums over every literal
-`H1` and every certified output of the concrete unordered Penrose
-specification.  They retain exactly the outputs whose existing canonical
-`h0Candidate = H1 union p(L2)` equals a supplied `H0`.  One sum uses the exact
-Boolean-complement multiplier; the other uses the printed sign,
-selected-close product, and allowed non-strict-far product.  An arbitrary
-real common coefficient is preserved term by term.  The new theorem lifts
-the fixed-output physical-factor identity through both finite sums, at the
-same essential almost-everywhere strength caused by exact contact.
+Definition 3.20(1c), printed page 31, requires the complete bottom
+initial-link graph to be a forest.  The new definition restricts that supplied
+forest certificate to the literal links outside the selected Penrose
+subcarrier, transports exact endpoint incidence through a caller-supplied
+injection into `H1`, and produces the existing remainder endpoint-forest
+realization.  The new theorem feeds that realization into the inherited AE
+comparison with the actual complete molecule initial-link factor.
 
-This closes only the concrete finite Penrose algebra suggested by
-(5.77)--(5.79) on printed page 55.  The coefficient is not specialized, so
-the result constructs no retained tensor, external or tail factor, sector or
-real partition normalization, factor-through-`z_H0`, infinite series, or
-analytic bound.  It neither chooses the printed tensor carrier `H` nor
-identifies it with `H0` or `H1`.  The concrete range is not proved to
-enumerate all paper forests, and there is no `L1`, complete `L1 union L2`,
-full-support or no-isolated forest.
+This historicalizes only the old separate remainder-graph foresthood field.
+The line injection and `BottomInitialLinkGraphIsForest` proof remain explicit;
+the latter is the second component of `Definition320ClauseC` and is not
+derived from bare well-formedness.  Literal link identities, endpoints,
+endpoint sharing, and parallel multiplicity are preserved.  No selected
+bridge, molecule, labeling, boundary convention, or Definition-3.20
+representative is constructed.
 
-No individual cumulant identity or aggregate-to-termwise inference is made.
-Accordingly, full signed (5.79), (5.71), (5.80)--(5.82), Proposition 5.18,
-the zero-time correlation bound, and Theorem 1 remain open.  The previous
-spatial-density, Maxwellian, endpoint-forest, and `B0`/cover wrappers are
-unchanged.  The next honest consumer must instantiate the common coefficient
-and establish an aggregate signed representation plus an integrated budget;
-it must not silently identify `H` with `H0` or infer termwise facts from the
-existing layer-zero aggregate.
+The implementation graph is not identified with the paper's auxiliary `L1`.
+There is no surjectivity onto `H1`, support equality, `p(L1) = H1`,
+no-isolated result, `L1 union L2`, or `H0`.  No tensor choice, sign,
+allowed-far factor, external or ambient term, signed sum, individual cumulant,
+full (5.79), printed (5.81), full (5.82), Proposition 5.18, zero-time bound,
+or Theorem 1 follows.  The existing endpoint-forest, abstract forest-carrier,
+spatial-density, Maxwellian, and `B0`/cover APIs are unchanged.  The next
+representation milestone is construction of the line injection or an honest
+aggregate signed-cumulant consumer, without an `H = H0` shortcut or a
+termwise inference from the layer-zero aggregate.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

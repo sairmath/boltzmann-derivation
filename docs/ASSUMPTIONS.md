@@ -5566,3 +5566,49 @@ The source has SHA-256
 and is 187 lines and 9262 bytes.  It has one direct import, three public
 declarations, and no private declaration; only the public declarations are
 registered.
+
+## The bottom-forest reduction removes only the separate remainder forest proof
+
+The two public declarations in
+`Proposition518Equation579MoleculeRemainingBottomForestReduction` are an
+ordinary definition and a proved almost-everywhere consumer.  They add no
+project axiom.  The first consumes the existing selected-subcarrier bridge,
+an explicit injection from the exact remainder-incident line support into
+the literal `H1` label subtype, and the explicit source-facing premise
+`MoleculeData.BottomInitialLinkGraphIsForest wellFormed`.  It returns the
+already frozen `Equation579MoleculeRemainingEndpointForestRealization`.
+
+The bottom-forest premise is exactly the second conjunct represented by
+`MoleculeData.Definition320ClauseC`; it is not inferred from
+`MoleculeData.WellFormed`.  The proof restricts a forest certificate for the
+complete bottom initial-link multigraph to actual links outside the selected
+subcarrier.  Initial-link well-formedness places each endpoint of such a link
+in the bottom layer, but it neither supplies the global forest condition nor
+the injection into `H1`.
+
+The second declaration additionally assumes an explicit all-link boundary
+convention and exactly positive epsilon with `epsilon <= 1`.  It reuses the
+predecessor endpoint-forest theorem and therefore has the same AE conclusion
+and contact-boundary limitation.  No new dimension, nonempty-carrier,
+positive-particle, density, Maxwellian, `B0`, cover, or threshold premise is
+added.
+
+Neither declaration constructs the injection, selected bridge, molecule,
+normalized labeling, configuration map, boundary convention, or a
+Definition-3.20 representative.  The complete bottom graph and its remainder
+restriction are not assumed or proved to be the paper-selected `L1`.  The
+injection is not assumed onto, so there is no support equality,
+`p(L1) = H1`, no-isolated condition, complete `L1 union L2`, or `H0`.
+
+No tensor-carrier identification, sign, allowed-far product, external or
+ambient factor, finite signed sum, integral, summability, individual cumulant,
+full (5.79), printed (5.81), full printed (5.82), Proposition 5.18,
+zero-time estimate, Main endpoint, or Theorem 1 is assumed or proved.  All
+earlier endpoint-forest, forest-carrier, spatial-density, Maxwellian, and
+`B0`/cover APIs remain unchanged.
+
+The source has SHA-256
+`ad97f21d7f194938db56887f68ef0e06bd8e21d1dde3e30abdd3ba69ab70a523`
+and is 413 lines and 20239 bytes.  It has two direct imports, two public
+declarations, and fifteen private implementation declarations; only the two
+public declarations are registered.

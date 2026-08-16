@@ -3263,6 +3263,80 @@ It has the single direct import
 three public declarations, and no private declaration.  Exactly the three
 public names enter the blueprint and axiom registries.
 
+## Definition-3.20 bottom-forest reduction freeze
+
+The source mapping is Definition 3.20(1c), printed page 31, where the complete
+initial-link graph on the particle lines occurring in the bottom layer is
+required to be a forest, and the final reduction after equation (5.82),
+printed page 56, where the paper chooses an auxiliary forest `L1` with vertex
+set `H1` and uses its cardinality.  Exactly two public declarations are
+frozen, in source order:
+
+- `Boltzmann.Estimates.equation579MoleculeRemainingEndpointForestRealization_of_bottomInitialLinkForest`;
+- `Boltzmann.Estimates.rpow_mul_selectedCloseProduct_ae_le_initialLinkFactor_of_bottomInitialLinkForest`.
+
+Both declarations quantify implicit natural `d` and `s`, a literal
+`H1 : PaperLabelSubset s`, a certified output in the finite range of the
+concrete unordered Penrose specification, molecule data, its well-formedness
+proof, and a normalized line labeling.  Both then take an explicit
+`Equation579UnorderedPenroseMoleculeInitialLinkSubcarrierBridge`.
+
+The first declaration next takes exactly
+
+```text
+lineEmbedding : Equation579MoleculeRemainingIncidentLine bridge ↪
+  {label : Nat // label ∈ H1.1}
+hbottom : data.BottomInitialLinkGraphIsForest wellFormed
+```
+
+and returns
+`Equation579MoleculeRemainingEndpointForestRealization bridge`.  Internally,
+the complete bottom forest is given a ranked orientation, restricted to the
+literal remaining-link subtype, and transported through `lineEmbedding`.
+The frozen result preserves the exact unordered `linkLines` endpoints and
+link identities, including endpoint sharing and parallel-edge multiplicity.
+
+The second declaration takes the same bridge, an explicit function assigning
+an `InitialLinkBoundaryConvention` to every molecule link, implicit real
+epsilon, `0 < epsilon`, and `epsilon <= 1`, followed by the same
+`lineEmbedding` and `hbottom`.  Its conclusion is exactly the inherited
+almost-everywhere statement on `PaperConfiguration d s`: the scalar
+`epsilon^(initialLinkUpsilon d * H1.card)` times the selected-close product is
+at most the actual complete molecule `initialLinkFactor` evaluated through
+the supplied configuration map.
+
+This freeze replaces only the separately supplied `isForest` field for the
+already defined remainder endpoint graph.  `hbottom` is the second component
+of `MoleculeData.Definition320ClauseC`, not a consequence of bare molecule
+well-formedness.  The line embedding remains a premise and is not constructed
+from the selected bridge or labeling.  No Definition-3.20 representative is
+constructed.
+
+The complete bottom graph and its remainder restriction are not identified
+with the paper's `L1`.  No surjectivity onto `H1`, support equality,
+`p(L1) = H1`, no-isolated condition, `L1 union L2`, or `H0` is frozen.  Empty
+and singleton retained carriers remain permitted, with admissible remainder
+edges forced empty rather than a full-support forest manufactured.  Contact
+remains almost everywhere.
+
+No tensor carrier is selected or equated with `H0` or `H1`; no sign,
+allowed-far product, external or ambient factor, finite signed sum, integral,
+cumulant identity, full equation (5.79), printed equation (5.81), full printed
+equation (5.82), Proposition 5.18, epsilon threshold, zero-time estimate,
+Main endpoint, or Theorem 1 is frozen.  Existing endpoint-forest,
+forest-carrier, spatial-density, Maxwellian, and `B0`/cover declarations keep
+their signatures.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579MoleculeRemainingBottomForestReduction.lean`
+is frozen at 413 lines and 20239 bytes with SHA-256
+`ad97f21d7f194938db56887f68ef0e06bd8e21d1dde3e30abdd3ba69ab70a523`.
+Its two direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest`
+and `Boltzmann.Molecule.Definition320`.  It has two public declarations and
+fifteen private implementation declarations.  Exactly the two public names
+enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
