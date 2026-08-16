@@ -13538,3 +13538,67 @@ has SHA-256
 `2d22bbcc33c152b79138f219424335648826214a66170c72a9bdaa6dfc8744c6`,
 136 lines, and 7038 bytes.  It has two direct imports, two public theorems,
 and no private declaration; exactly the public names are registered.
+
+## The remaining molecule links now carry their actual endpoints
+
+The
+`Proposition518Equation579MoleculeRemainingEndpointForest`
+checkpoint refines the preceding abstract remaining-forest boundary using the
+same paper context: equation (5.77) on printed page 55 supplies the selected
+forest `L2`, while the paragraph after equation (5.82) on printed page 56
+chooses a separate forest `L1` on `H1` and uses
+`L = L1 union L2`.  This is an implementation representation of the proposed
+`L1`, not a claim that the paper selected this representation.
+
+`equation579MoleculeRemainingIncidentLineFinset` and its exact subtype
+`Equation579MoleculeRemainingIncidentLine` collect precisely the actual
+molecule lines incident to links outside the selected subcarrier.
+`equation579MoleculeRemainingLinkLineEndpoints` restricts each literal
+`linkLines` pair to that support.  The explicit bridge
+`equation579MoleculeRemainingLinkLineEndpoints_map_subtypeVal` proves that
+forgetting the support proofs recovers the original endpoint pair exactly.
+Thus the representation does not replace molecule endpoints by an arbitrary
+finite carrier.
+
+Given an injective map of that incident support into the literal `H1` label
+subtype, `equation579MoleculeRemainingInitialLinkGraph` forms a finite
+undirected multigraph whose edge identities are definitionally the actual
+remaining links and whose endpoints are the embedded actual endpoint pairs.
+Parallel-edge multiplicity is retained.  The structure
+`Equation579MoleculeRemainingEndpointForestRealization` packages only that
+embedding and an `IsForest` proof for this graph.  From it,
+`remainingInitialLinks_card_le_H1_of_endpointForest` derives the exact
+complement-cardinality bound, and
+`rpow_mul_selectedCloseProduct_ae_le_initialLinkFactor_of_endpointForest`
+feeds the same fact into the existing AE molecule-factor comparison for an
+explicit boundary convention and exactly `0 < epsilon <= 1`.
+
+This historicalizes the earlier need to supply an arbitrary edge type and a
+separate equivalence from remaining links to it.  The earlier generic
+forest-carrier source and its public APIs remain unchanged.  The new caller
+still supplies the selected-subcarrier bridge, the incident-line embedding,
+and foresthood; none is constructed.  The embedding is not required to be
+surjective, so no equality of the incident support with `H1`, no
+`p(L1) = H1`, and no no-isolated statement follows.  For empty or singleton
+`H1`, a realization forces the remaining edge carrier to be empty rather
+than resolving the paper's support issue.
+
+The constructed graph is not identified with a paper-selected `L1`, and no
+`L1 union L2`, `H0`, molecule, normalized labeling, configuration map,
+boundary convention, or selected bridge is produced.  Contact remains AE.
+No sign, allowed-far factor, retained tensor, external/cross/ambient factor,
+signed equation (5.79), output or retained-subset sum, integral, individual
+cumulant, printed equation (5.81), Proposition 5.18, `B0` estimate, epsilon
+threshold, zero-time result, Main endpoint, or Theorem 1 is proved.  Existing
+tensor and Main endpoints retain their raw remaining-cardinality binders.
+The next genuine representation step must construct the support embedding
+and forest proof and relate the resulting graph to the concrete `L2` and
+complete paper union.
+
+The reviewed source
+`Boltzmann/Estimates/Proposition518Equation579MoleculeRemainingEndpointForest.lean`
+has SHA-256
+`550ef3046c7d368cef8b5c448d90601b07d37929d4debf981b53e4e61ce0eb99`,
+234 lines, and 12310 bytes.  It has one direct import, eight public
+declarations, and one private implementation theorem; exactly the public
+names are registered.

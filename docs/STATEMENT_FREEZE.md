@@ -2680,6 +2680,76 @@ is frozen at 136 lines and 7038 bytes with SHA-256
 It has two direct imports, two public theorems, and no private declaration.
 Exactly those two public names enter the blueprint and axiom registries.
 
+## Molecule remaining-endpoint forest freeze
+
+The source mapping is equation (5.77), printed page 55, where `L2` is the
+selected forest on the complement of `H1`, and the final paragraph after
+equation (5.82), printed page 56, where the paper chooses a separate forest
+`L1` on `H1` and puts `L = L1 union L2`.  This checkpoint freezes an exact
+implementation representation for the actual remaining molecule links; it
+does not freeze an identification with the paper's `L1`.  Exactly eight
+public declarations are frozen:
+
+- `Boltzmann.Estimates.equation579MoleculeRemainingIncidentLineFinset`;
+- `Boltzmann.Estimates.Equation579MoleculeRemainingIncidentLine`;
+- `Boltzmann.Estimates.equation579MoleculeRemainingLinkLineEndpoints`;
+- `Boltzmann.Estimates.equation579MoleculeRemainingLinkLineEndpoints_map_subtypeVal`;
+- `Boltzmann.Estimates.equation579MoleculeRemainingInitialLinkGraph`;
+- `Boltzmann.Estimates.Equation579MoleculeRemainingEndpointForestRealization`;
+- `Boltzmann.Estimates.remainingInitialLinks_card_le_H1_of_endpointForest`;
+- `Boltzmann.Estimates.rpow_mul_selectedCloseProduct_ae_le_initialLinkFactor_of_endpointForest`.
+
+The common implicit data are natural `d` and `s`, literal `H1`, one certified
+concrete unordered Penrose output, molecule data, its `WellFormed` proof, and
+a normalized line labeling.  All definitions are relative to one explicit
+selected-subcarrier bridge.  The incident-line finset and subtype are exactly
+the molecule lines occurring in the raw `linkLines` endpoint pairs of links
+in `linkFinset \ selectedLinks`.
+
+For each literal remaining link, the endpoint definition attaches proofs that
+both raw endpoints lie in that support.  The frozen representation theorem
+maps this `Sym2` by `Subtype.val` and concludes exact equality with the
+original molecule `linkLines` pair.  It is the required equivalence bridge
+for the implementation support and does not alter endpoint identities.
+
+Given an explicit embedding of the incident-line subtype into the literal
+`H1` label subtype, the frozen graph has the remaining-link subtype as its
+edge identity type and maps the attached raw endpoints through that embedding.
+The realization structure contains precisely this embedding and an
+`IsForest` proof for the resulting finite multigraph.  Parallel links remain
+distinct edges.  The embedding is not surjective and the structure contains
+no support equality or no-isolated field.
+
+The first consumer concludes exactly
+`(linkFinset \ selectedLinks).card <= H1.card`.  The second inserts an
+all-link boundary convention, implicit real epsilon, `0 < epsilon`, and
+`epsilon <= 1`, followed by the realization, and freezes the inherited AE
+conclusion that
+`epsilon^(initialLinkUpsilon d * (H1.card : Real))` times the concrete
+selected-close product is at most the actual complete molecule
+`initialLinkFactor` after the supplied configuration map.
+
+The embedding and forest proof are premises, not constructed witnesses, and
+foresthood is not derived from molecule well-formedness.  No paper `L1`,
+`L2`, `L1 union L2`, `H0`, molecule, selected bridge, boundary convention, or
+configuration map is constructed.  Empty carriers remain legal; for empty or
+singleton `H1`, a realization forces the remaining edge carrier to be empty
+without resolving the paper's full-support issue.  Contact remains AE.
+
+The preceding abstract forest-carrier statements remain frozen with their
+original signatures; existing tensor and Main consumers retain their raw
+cardinality binders.  No sign, allowed-far factor, tensor, external, cross,
+ambient, signed equation (5.79), sum, integral, individual cumulant, printed
+equation (5.81), Proposition 5.18, `B0` estimate, threshold, zero-time result,
+Main endpoint, or Theorem 1 is frozen here.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579MoleculeRemainingEndpointForest.lean`
+is frozen at 234 lines and 12310 bytes with SHA-256
+`550ef3046c7d368cef8b5c448d90601b07d37929d4debf981b53e4e61ce0eb99`.
+It has one direct import, eight public declarations, and one private theorem.
+Exactly the eight public names enter the blueprint and axiom registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
