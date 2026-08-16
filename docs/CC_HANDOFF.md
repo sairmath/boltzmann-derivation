@@ -16,33 +16,33 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`a263556ddc2f1fbab415819aad58db7d3760de76`
-(`Compose the concrete signed cumulant endpoint`).  The authoritative source
-and its eight integration companions form an exact staged verified checkpoint.
-No current checkpoint commit exists.
+`a1f3b525f0e0365304af5d584f6c5b8bccd31bb6`
+(`Reduce exact clause C molecule sources`).  The authoritative source and its
+eight integration companions form an exact staged verified checkpoint.  No
+current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579RetainedMoleculeExactClauseCSource.lean`,
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantBranchIntegralRateConsumer.lean`,
 SHA-256
-`84202a05f8c71074508a49466a70458cb21be3d31f0a2862a40044a036e8a53a`,
-139 lines and 6602 bytes.  Its two direct imports are the retained-molecule
-family reduction and exact Definition-3.20 modules.
+`306cc8ac5fd5f6caca94adfd164d9d5e4c43e7ca885806be5236db2872ad41e6`,
+564 lines and 25969 bytes.  Its sole direct import is the canonical-`H0`
+Maxwellian log-range threshold module.
 
-It has two public declarations and one private declaration.  Exactly the two
-public names enter the declaration and axiom registries in source order; the
-private bottom-forest helper remains absent.  The other checkpoint paths are
-the generated umbrella, those two registries, the four chronological
-documentation ledgers, and this handoff.
+It has five public declarations and ten private declarations.  Exactly the
+five public names enter the declaration and axiom registries in source order;
+the ten private helpers remain absent.  The other checkpoint paths are the
+generated umbrella, those two registries, the four chronological documentation
+ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,415 build jobs;
-- 759 umbrella modules and 760 trust-audited Lean files;
-- a 759-module/1,432-internal-edge import DAG;
-- 4,920 axiom-audited declarations using only
+- 9,416 build jobs;
+- 760 umbrella modules and 761 trust-audited Lean files;
+- a 760-module/1,433-internal-edge import DAG;
+- 4,925 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,073 blueprint declarations;
+- 7,078 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,26 +54,28 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The source-facing record keeps the arbitrary representative, independent root
-count and explicit `Finset.Icc 1 rootCount` root interval, selected-link/
-molecule-link bridge for the canonical normalized representative, inclusion
-of every remainder-incident physical label in `H1`, and
-`ExactDefinition320ClauseC`.
+The public branch keeps the complementary and `H0` `f^A(0)` tensors, literal
+`H1`, certified output, retained equality, complete molecule factor, and
+supplied configuration map.  It is not unconditionally nonnegative;
+nonnegativity is derived under equation (3.16).
 
-Remark-5.13 normalization changes only the labeling.  Its explicit
-`remark513NormalizedRepresentativeIso` has identity molecule-data isomorphism,
-so `ExactDefinition320ClauseC.2` supplies the normalized bottom forest
-definitionally.  The public conversion retains the supplied bridge and
-remainder inclusion and fixes the exact-contact convention to `.near`.
+The certificate supplies an ENNReal branch bound, `AEMeasurable` for each
+genuinely retained configuration map, and one branch-integral estimate.  The
+exact bound sum preserves the nonempty-`H0` filter, every `H1`, every certified
+`F`, and `h0Candidate F = H0`.  Its finite indexing does not prevent its value
+from being `top`.
 
-The source map is Definition 3.20(1c), printed page 31; Remark 5.13 and
-equation (5.34), printed page 48; equation (5.72), printed page 54; equations
-(5.77)--(5.79), printed page 55; and the final step after equation (5.82),
-printed page 56.  No molecule, bridge, remainder inclusion, family, or
-all-paper-forest coverage is constructed.  The root count is not identified
-with the ambient sector, `H1`, `H0`, or support.  The module proves no signed
-equation (5.79), complete equation (5.82), cumulant representation,
-Proposition 5.18, epsilon rate, zero-time bound, or Theorem 1.
+The first consumer lifts those termwise estimates through finite sums to the
+complete majorant integral; it does not infer termwise facts from an aggregate
+identity.  The second consumes a separate `hboundSum` against
+`epsilon ^ sourceRate`, where `sourceRate` is arbitrary and implies no decay.
+
+The source map is equations (3.15)--(3.16), printed page 34; equations
+(5.71)--(5.72), printed page 54; equations (5.77)--(5.79), printed page 55;
+and equations (5.81)--(5.82), printed page 56.  No certificate, local-mass
+estimate, measure-preserving map, `Integrable` result, complete equation
+(5.82), Proposition 5.18, zero-time bound, epsilon rate, or Theorem 1 is
+constructed or proved.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

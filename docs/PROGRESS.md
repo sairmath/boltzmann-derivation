@@ -15466,3 +15466,49 @@ counts are 9,415 build jobs, 759 umbrella modules, 760 trust-audited Lean
 files, a 759-module/1,432-internal-edge DAG, 4,920 axiom declarations, and
 7,073 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: lift retained-branch certificates through the finite sum
+
+The new Main source
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantBranchIntegralRateConsumer.lean`
+isolates the exact real branch obtained by expanding the nonempty canonical-
+`H0` tensor-molecule majorant.  It keeps the complementary tensor, tensor on
+`H0`, literal `H1`, certified output `F`, exact retained equality, complete
+molecule initial-link factor, and supplied configuration map.
+
+The definition alone has no positivity assertion.  Under equation (3.16),
+the private expansion proves the branch nonnegative.  A public certificate
+then supplies `AEMeasurable` for every genuinely retained configuration map
+and an extended-integral bound for each retained branch; it does not require
+pointwise measurability, measure preservation, or `Integrable`.
+
+The exact bound sum preserves the nonempty-`H0` filter, every `H1`, every
+certified `F`, and the literal `h0Candidate F = H0` test.  Its indexing is
+finite, but its ENNReal value may still be `top` if a supplied bound is `top`.
+
+The first consumer expands the full majorant and interchanges its finite sums
+with `lintegral`, deriving the aggregate integral bound from the termwise
+certificate.  No aggregate identity is used to infer a termwise fact.  The
+second consumer composes this with an explicit `hboundSum` power estimate.
+Its `sourceRate` is an arbitrary real and no positivity or decay follows.
+
+The source constructs no certificate, representation, bottom-forest family,
+local-mass estimate, combinatorial power estimate, measure-preserving map, or
+integrability theorem.  It proves no equation (5.71), equation (5.81),
+complete equation (5.82), Proposition 5.18, zero-time correlation bound,
+epsilon rate, or Theorem 1.
+
+The source map is equations (3.15)--(3.16), printed page 34; equations
+(5.71)--(5.72), printed page 54; equations (5.77)--(5.79), printed page 55;
+and equations (5.81)--(5.82), printed page 56.  The source SHA-256 is
+`306cc8ac5fd5f6caca94adfd164d9d5e4c43e7ca885806be5236db2872ad41e6`;
+the file has 564 lines and 25969 bytes, one direct import, five public
+declarations, and ten private declarations.  Exactly the five public names
+enter both registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `a1f3b525f0e0365304af5d584f6c5b8bccd31bb6`.  Its projected
+counts are 9,416 build jobs, 760 umbrella modules, 761 trust-audited Lean
+files, a 760-module/1,433-internal-edge DAG, 4,925 axiom declarations, and
+7,078 blueprint declarations.  These remain projections until the root-owned
+staged full verification.

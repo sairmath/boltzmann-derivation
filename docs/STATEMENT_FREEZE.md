@@ -5387,6 +5387,83 @@ declarations, and one private declaration.  Exactly the two public names
 enter both registries in source order; the private bottom-forest helper does
 not.
 
+## Proposition 5.18 retained-branch integral consumer
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantBranchIntegralRateConsumer.lean`.
+Its sole direct import is
+`Boltzmann.Main.Proposition518Equation579H0FAZeroCumulantMaxwellianLogRangeThreshold`.
+
+The five public declarations, in source and registry order, are:
+
+- `Boltzmann.Main.equation579H0FAZeroRetainedBranchIntegrand`;
+- `Boltzmann.Main.Equation579RetainedBranchIntegralCertificate`;
+- `Boltzmann.Main.equation579RetainedBranchBoundSum`;
+- `Boltzmann.Main.lintegral_layerZeroMajorant_le_retainedBranchBoundSum`;
+- `Boltzmann.Main.lintegral_layerZeroMajorant_le_rpow_of_retainedBranchCertificate`.
+
+For implicit dimension, sector, and parameters, the exact branch freezes
+
+```text
+data, nonempty-H0 source family, H0, H0.Nonempty, H1,
+certified F, h0Candidate F = H0, paper configuration z
+```
+
+in that order.  Its real value is the absolute complementary `f^A(0)` tensor
+times the literal `H0` tensor times the complete molecule initial-link factor
+evaluated at the supplied source configuration map.  The public definition
+freezes no positivity claim.  Branch and filtered-branch nonnegativity are
+derived privately only after an equation-(3.16) premise `h316` is supplied.
+
+The certificate freezes an ENNReal `bound H0 H1 F`; `AEMeasurable` of the
+converted source's configuration map for every genuinely retained branch;
+and the retained branch's `lintegral` bounded by that branch value.  It does
+not freeze pointwise measurability, measure preservation, or `Integrable`.
+
+The bound sum freezes the literal finite expression
+
+```text
+sum H0 in all targets filtered by H0.Nonempty,
+  sum H1 over all targets,
+    sum certified F,
+      if h0Candidate F = H0 then certificate.bound H0 H1 F else 0.
+```
+
+Finite indexing does not freeze finiteness in ENNReal: a supplied bound and
+the whole sum may equal `top`.
+
+The first consumer freezes `h316`, the source family, and the certificate,
+then bounds the complete nonempty-target majorant integral by the exact bound
+sum.  Its proof expands the majorant into filtered branches and interchanges
+only finite sums with `lintegral`.  No aggregate bound is assumed and no
+termwise estimate is inferred from an aggregate identity.
+
+The second consumer additionally freezes an arbitrary real `sourceRate` and
+
+```text
+equation579RetainedBranchBoundSum certificate
+  <= ENNReal.ofReal (parameters.epsilon ^ sourceRate).
+```
+
+It concludes the same power bound for the complete majorant integral.  No
+positivity of `sourceRate`, small-epsilon decay, threshold, or paper rate is
+frozen.
+
+No certificate, representation, source family, local-mass estimate,
+combinatorial power estimate, measure-preserving configuration transport, or
+integrability theorem is constructed.  No equation (5.71), equation (5.81),
+complete equation (5.82), Proposition 5.18, zero-time correlation bound,
+epsilon rate, or Theorem 1 is frozen.
+
+The source map is equations (3.15)--(3.16), printed page 34; equations
+(5.71)--(5.72), printed page 54; equations (5.77)--(5.79), printed page 55;
+and equations (5.81)--(5.82), printed page 56.  Review evidence dated
+2026-08-16 is SHA-256
+`306cc8ac5fd5f6caca94adfd164d9d5e4c43e7ca885806be5236db2872ad41e6`.
+The source is 564 lines and 25969 bytes, with one import, five public
+declarations, and ten private declarations.  Exactly the five public names
+enter both registries in source order; the ten private helpers do not.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

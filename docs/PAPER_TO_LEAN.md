@@ -5423,3 +5423,41 @@ is frozen at 139 lines and 6602 bytes with SHA-256
 Its two direct imports are the retained-molecule family reduction and exact
 Definition-3.20 modules.  It has two public and one private declaration;
 exactly the two public names enter both registries in source order.
+
+### Termwise integration of the canonical-`H0` cumulant majorant
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (5.71)--(5.72), printed page 54, and equations (5.77)--(5.79), printed page 55 | `Boltzmann.Main.equation579H0FAZeroRetainedBranchIntegrand` | Keeps the complementary and `H0` `f^A(0)` tensors, literal `H1`, certified output, retained equality, complete molecule initial-link factor, and supplied configuration map in one exact real branch. |
+| The local-mass integration step in equations (5.81)--(5.82), printed page 56 | `Boltzmann.Main.Equation579RetainedBranchIntegralCertificate` | Supplies almost-everywhere measurability of each genuinely retained configuration map and an extended-integral bound for each retained branch. |
+| The finite carrier sums in equations (5.77)--(5.82), printed pages 55--56 | `Boltzmann.Main.equation579RetainedBranchBoundSum` | Sums the supplied ENNReal bounds over the nonempty-`H0` filter, every `H1`, every certified `F`, and the exact `h0Candidate F = H0` test. |
+| Equations (3.15)--(3.16), printed page 34, through equations (5.71)--(5.82), printed pages 54--56 | `Boltzmann.Main.lintegral_layerZeroMajorant_le_retainedBranchBoundSum` | Expands the complete majorant into exact filtered branches and lifts the termwise certificate through finite sums to an aggregate extended-integral bound. |
+| The requested power shape toward equation (5.82), printed page 56 | `Boltzmann.Main.lintegral_layerZeroMajorant_le_rpow_of_retainedBranchCertificate` | Composes the finite bound-sum consumer with a separately supplied inequality against `ENNReal.ofReal (epsilon ^ sourceRate)`. |
+
+The real branch definition itself claims no nonnegativity.  Equation (3.16),
+through `h316`, gives nonnegative `f^A(0)` factors and hence conditional branch
+nonnegativity.  The certificate requires only `AEMeasurable` configuration
+maps for retained branches; it asserts neither pointwise measurability nor
+`Integrable`, and uses no measure-preserving transport.
+
+The bound sum preserves the literal combinatorial filters.  Although its
+indexing types are finite, its ENNReal value may be `top` when a supplied
+branch bound is `top`.  The first consumer derives the aggregate estimate from
+termwise data, not conversely.  Only the second consumer's explicit
+`hboundSum` premise supplies a finite power-shaped upper bound.
+
+The real exponent `sourceRate` is arbitrary.  Without an additional positive
+rate hypothesis and an independently proved bound-sum estimate, the final
+display is not an epsilon-decay theorem.  No certificate, representation,
+source family, local-mass bound, combinatorial power estimate,
+measure-preserving map, or integrability theorem is constructed.  The module
+proves no equation (5.71), equation (5.81), complete equation (5.82),
+Proposition 5.18, zero-time correlation bound, paper rate, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantBranchIntegralRateConsumer.lean`
+is frozen at 564 lines and 25969 bytes with SHA-256
+`306cc8ac5fd5f6caca94adfd164d9d5e4c43e7ca885806be5236db2872ad41e6`.
+Its sole direct import is the canonical-`H0` Maxwellian log-range threshold
+module.  It has five public and ten private declarations; exactly the five
+public names enter both registries in source order.

@@ -7047,3 +7047,57 @@ printed page 56.  The source has SHA-256
 and is 139 lines and 6602 bytes.  Its two direct imports are the retained-
 molecule family reduction and exact Definition-3.20 modules.  It has two
 public declarations and one private declaration.
+
+## The branch-integral consumer keeps every termwise certificate explicit
+
+The five public declarations in
+`Proposition518Equation579H0FAZeroCumulantBranchIntegralRateConsumer` are
+ordinary proved Lean definitions or theorems and add no project axiom.  Its
+ten private expansion, measurability, positivity, and finite-sum helpers remain
+absent from both registries; exactly the five public names enter them in source
+order.
+
+`equation579H0FAZeroRetainedBranchIntegrand` is the exact real branch.  It
+retains the complementary `f^A(0)` tensor, literal tensor on `H0`, converted
+complete molecule initial-link factor, and supplied configuration map for the
+literal `H1`, certified `F`, and equality `h0Candidate F = H0`.  The definition
+itself makes no positivity claim.  Nonnegativity is derived only under the
+equation-(3.16) premise `h316`.
+
+`Equation579RetainedBranchIntegralCertificate` supplies a bound for every
+branch, `AEMeasurable` for each genuinely retained configuration map, and an
+extended-integral estimate for each retained branch.  Almost-everywhere
+measurability is not strengthened to pointwise measurability, and neither
+measure preservation nor `Integrable` is assumed or proved.
+
+`equation579RetainedBranchBoundSum` is the exact finite ENNReal sum of those
+bounds.  It retains the nonempty-`H0` filter, every literal `H1`, every
+certified output `F`, and the exact `h0Candidate F = H0` test.  Finite indexing
+does not make its ENNReal value finite: a supplied branch bound, and therefore
+the sum, may equal `top`.
+
+The first consumer expands the complete nonempty-target majorant into the
+filtered branches and interchanges only finite sums with `lintegral`, using the
+certificate's almost-everywhere measurability.  It derives the aggregate
+integral bound from the supplied termwise estimates; it assumes no aggregate
+majorant bound and infers no termwise fact from one.
+
+The second consumer additionally assumes
+`equation579RetainedBranchBoundSum certificate <=
+ENNReal.ofReal (parameters.epsilon ^ sourceRate)` and transfers that bound to
+the complete majorant integral.  `sourceRate` is an arbitrary real: no
+positivity, decay, epsilon threshold, or paper rate follows from the theorem.
+
+No branch certificate, source family, representation, local-mass estimate,
+combinatorial power estimate, or measure-preserving configuration transport
+is constructed.  The module proves no equation (5.71), equation (5.81),
+complete equation (5.82), Proposition 5.18, zero-time correlation bound,
+epsilon rate, or Theorem 1.
+
+The source map is equations (3.15)--(3.16), printed page 34; equations
+(5.71)--(5.72), printed page 54; equations (5.77)--(5.79), printed page 55;
+and equations (5.81)--(5.82), printed page 56.  The source has SHA-256
+`306cc8ac5fd5f6caca94adfd164d9d5e4c43e7ca885806be5236db2872ad41e6`
+and is 564 lines and 25969 bytes.  Its sole direct import is the canonical-
+`H0` Maxwellian log-range threshold module.  It has five public declarations
+and ten private declarations.
