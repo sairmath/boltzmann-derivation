@@ -4015,3 +4015,39 @@ The source is frozen at 157 lines and 7517 bytes with SHA-256
 `95b41a15539ae9b8dfbf80c432e728abdb009bea6272b8472729ef0a7a526bdd`.
 It has two direct imports, one public theorem, and no private declaration;
 exactly the public name enters both registries.
+
+### Nonempty supplied-density threshold for the corrected candidate series
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (1.16)/(1.29), the equation-(5.80) candidate on printed page 55, and the corrected nonempty cardinality-tail route around (5.81)--(5.82) on printed page 56 | `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation580PaperCandidateSeries_le_rpow_of_nonempty_of_aeSpatialDensityBound_fixedScales` | Fixes `d`, `L`, and finite `rho` before one threshold and, for every later nonempty capped `H1`, probability density, and supplied AE spatial-density boundary, bounds the complete grand-canonical weighted candidate series by `ENNReal.ofReal (epsilon^(initialLinkUpsilon d * H1.1.card))`. |
+
+The threshold is the minimum of the all-dimensional local-candidate threshold
+and the existing nonempty factorial-tail threshold.  The local theorem
+supplies one aggregate inequality `hC n` for each natural outer cardinality
+`n`.  The series assembly multiplies each whole inequality by nonnegative
+weights and sums it; it does not infer separate bounds for the cardinality
+summands.  The outer `n = 0` sector is therefore still present exactly.
+
+Fixed `d`, `L`, and `rho`, with `2 ≤ d` and `rho ≠ ⊤`, precede
+`epsilon0`.  The later inputs are compatible parameters with the same layer
+count and epsilon comparison, a literal `H1 : PaperLabelSubset s` with
+`H1.1.card ≤ A 0` and `1 ≤ H1.1.card`, paper configuration `z`,
+`f0 : OneParticleProbabilityDensity d`, and
+`AESpatialDensityBound (fun w ↦ f0 w) rho`.  The last nonemptiness premise
+excludes `H1 = empty`; this theorem does not use the separate exact empty-
+candidate normalization.
+
+The earlier B0/initial-data/cover nonempty threshold and all-subsets endpoint
+retain their signatures.  The new theorem is all-dimensional only because
+the caller supplies the finite AE boundary; it derives no such boundary from
+(1.16)/(1.29), `Bol`, `B0`, `LatticeBallsCover`, or Main initial data.  It
+does not validate printed (5.81), identify the candidate with full signed
+(5.79), prove the complete printed (5.82) route, construct a forest, tensor,
+or cumulant, prove Proposition 5.18, establish the zero-time estimate, or
+conclude Theorem 1.
+
+The source is frozen at 145 lines and 7617 bytes with SHA-256
+`cbecef3835e040e85258e60969ca725170e54cca3ed2f20fea20683a912cd803`.
+It has three direct imports, one public theorem, and no private declaration;
+exactly the public name enters both registries.

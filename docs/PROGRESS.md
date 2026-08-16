@@ -13689,3 +13689,46 @@ has SHA-256
 `95b41a15539ae9b8dfbf80c432e728abdb009bea6272b8472729ef0a7a526bdd`,
 157 lines, and 7517 bytes.  It has two direct imports, one public theorem, and
 no private declaration; exactly the public name is registered.
+
+## The nonempty corrected candidate series now has a supplied-density threshold
+
+`exists_pos_grandCanonicalWeightedEquation580PaperCandidateSeries_le_rpow_of_nonempty_of_aeSpatialDensityBound_fixedScales`
+combines the all-dimensional corrected candidate-slice theorem with the
+existing nonempty factorial-tail threshold.  It chooses the minimum of the
+local and tail thresholds, obtains one complete aggregate cardinality
+inequality `hC n` for every outer particle number, and passes that aggregate
+through the established nonnegative grand-canonical series assembly.  No
+aggregate estimate is reversed into termwise estimates, and the outer
+`n = 0` sector remains in the infinite sum.
+
+Natural `d` and `L` and a finite `rho : ENNReal` with `rho ≠ ⊤` precede the
+single positive threshold.  Later come the compatible parameter block and
+its same epsilon comparison, retained subset with
+`H1.1.card ≤ parameters.A 0` and `1 ≤ H1.1.card`, full paper configuration,
+one-particle probability density, and explicit
+`AESpatialDensityBound (fun w ↦ f0 w) rho`.  The conclusion bounds the
+complete grand-canonical weighted equation-(5.80) candidate series by
+`ENNReal.ofReal (epsilon^(initialLinkUpsilon d * H1.1.card))`.
+
+The strict positive-cardinality premise is inherited from the factorial-tail
+endpoint.  Thus the outer `n = 0` term is retained, but `H1 = empty` and its
+separate exact candidate normalization remain outside this theorem.  The
+older B0/gradient/initial-data/`LatticeBallsCover` nonempty threshold and the
+existing all-subsets theorem are unchanged.  This all-dimensional variant
+instead assumes the finite AE spatial-density boundary directly and does not
+derive it from `Bol`, `B0`, a cover, or the Main initial-data package.
+
+This remains a corrected nonempty candidate-series endpoint.  It does not
+repair the false comparison printed as (5.81), identify the candidate with
+the complete signed expression in (5.79), construct or identify the paper
+carriers, forest, tensor, or `f^A(0)`, prove an individual cumulant,
+Proposition 5.18, a zero-time correlation estimate, or Theorem 1.  It neither
+closes the empty retained-set branch nor merges this threshold with the other
+paper thresholds.
+
+The frozen source
+`Boltzmann/Main/Proposition518Equation582CorrectedCandidateSpatialDensityThreshold.lean`
+has SHA-256
+`cbecef3835e040e85258e60969ca725170e54cca3ed2f20fea20683a912cd803`,
+145 lines, and 7617 bytes.  It has three direct imports, one public theorem,
+and no private declaration; exactly the public name is registered.

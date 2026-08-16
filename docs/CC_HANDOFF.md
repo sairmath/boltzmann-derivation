@@ -16,33 +16,34 @@ module path and namespace substituted for its old `HardSphere` example.
 ### Current checkpoint and verification status
 
 The current integration descends directly from the clean verified predecessor
-`1bd9796be568c00ba20476f777bc4513d9ade1b4`
-(`Add all-dimensional spatial-density close-union bound`).  The new checkpoint
+`69037c2bb83120db330c7cc43dc81ae9c8fd6010`
+(`Route spatial-density bounds into corrected candidate`).  The new checkpoint
 cannot truthfully record its own not-yet-known commit hash; after
 checkout, obtain the authoritative current hash with
 `git log -1 --oneline`.  The former starting point `32b9f28` is historical
 and is no longer a continuation point.
 
 This exact nine-path verified checkpoint adds the frozen source
-`Boltzmann/Main/Proposition518Equation581CorrectedCandidateSpatialDensity.lean`,
+`Boltzmann/Main/Proposition518Equation582CorrectedCandidateSpatialDensityThreshold.lean`,
 SHA-256
-`95b41a15539ae9b8dfbf80c432e728abdb009bea6272b8472729ef0a7a526bdd`,
-157 lines and 7517 bytes, together with its umbrella import, one public name
+`cbecef3835e040e85258e60969ca725170e54cca3ed2f20fea20683a912cd803`,
+145 lines and 7617 bytes, together with its umbrella import, one public name
 in each declaration registry, four documentation-ledger updates, and this
-handoff update.  The source has exactly two direct imports, in order
-`Proposition518Equation580IntegratedFixedK` then
-`Proposition518InitialCloseUnionSpatialDensity`, one public theorem, and no
-private declaration.
+handoff update.  The source has exactly three direct imports, in order
+`Proposition518Equation581CandidateSeriesAssembly`,
+`Proposition518Equation582FixedCardinalityActivityTailThreshold`, then
+`Proposition518Equation581CorrectedCandidateSpatialDensity`; it has one
+public theorem and no private declaration.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,380 build jobs;
-- 724 umbrella modules and 725 trust-audited Lean files;
-- a 724-module/1,368-internal-edge import DAG;
-- 4,785 axiom-audited declarations using only `Classical.choice`,
+- 9,381 build jobs;
+- 725 umbrella modules and 726 trust-audited Lean files;
+- a 725-module/1,371-internal-edge import DAG;
+- 4,786 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 6,938 blueprint declarations;
+- 6,939 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,6 +55,8 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 The immediate predecessor milestones leading into this checkpoint are:
 
+- `69037c2` -- feed a supplied finite AE spatial-density boundary into every
+  corrected equation-(5.80) candidate cardinality slice;
 - `1bd9796` -- derive the all-dimensional primitive close-union estimate from
   a caller-supplied finite AE spatial-density bound;
 - `34d31fa` -- expose the actual remaining-link endpoint graph and retain its
@@ -161,6 +164,10 @@ of printed pages 54--56:
     specializes that primitive boundary to the retained configuration
     positions and substitutes one `epsilon^(d - 1/2)` factor per selected
     coordinate without a `B0`, gradient, initial-data, or cover binder.
+20. a nonempty grand-canonical threshold which sends the complete aggregate
+    candidate inequality for every outer `n` through the existing series
+    assembly and factorial-tail endpoint under the same supplied finite AE
+    spatial-density boundary.
 
 The eighth item removes the former realization, specification, and forest
 premises under one visible implementation convention.  It does not prove
@@ -202,7 +209,11 @@ feeds that bound into the finite corrected candidate cardinality sum for a
 later probability density carrying measurability and an explicit AE boundary.
 It leaves the old B0/cover candidate theorem and all downstream series
 signatures unchanged, derives no spatial boundary, and still proves neither
-the full (5.79) term nor Proposition 5.18 or the zero-time estimate.
+the full (5.79) term nor Proposition 5.18 or the zero-time estimate.  The
+twentieth retains the outer `n = 0` sector but requires
+`1 ≤ H1.1.card`; it therefore supplies no empty-retained-set case or
+all-subsets endpoint.  Its assembly consumes one aggregate `hC n` for each
+outer cardinality and does not manufacture termwise inequalities.
 
 ### Exact remaining blockers
 
@@ -262,8 +273,8 @@ the full (5.79) term nor Proposition 5.18 or the zero-time estimate.
    explicitly supplied finite `AESpatialDensityBound`; it does not derive
    that premise from `B0`, `Bol`, or the concrete initial-data package.  The
    corrected candidate now has a parallel slice theorem using that primitive
-   input, but the grand-canonical candidate-series thresholds still consume
-   the older B0/cover theorem and have not been replaced.  The
+   input and a parallel nonempty grand-canonical threshold.  The all-subsets
+   endpoint and later consumers still use the older B0/cover route.  The
    empty branch bypasses rather than repairs the false literal `k = 0`
    factorial-tail inequality in (5.82).
 7. `LatticeBallsCover d` is currently constructible exactly for `d <= 4`, a
@@ -308,12 +319,18 @@ paper hypotheses, a cover-free B0-to-density bridge, or a proof of the
 explicit layer-zero truncation match.  Do not describe the new primitive
 consumer as any such derivation.
 
+Any continuation of the all-dimensional candidate route to every retained
+subset must use the exact empty-candidate normalization in a genuine case
+split.  The new nonempty threshold cannot be applied at `H1 = empty`, even
+though its outer grand-canonical sum still includes `n = 0`.
+
 The aggregate-to-series, one-output physical-factor, selected scalar-weight,
 two-carrier magnitude-consumer, conditional molecule-subcarrier, and
 ambient-scalar-to-molecule consumer seams are now frozen, as is the corrected
 close-union implication from a caller-supplied finite spatial-density bound
-and its corrected finite-candidate-slice consumer.  The full termwise signed
-equation-(5.79) representation and its analytic estimate are not.
+and its corrected finite-candidate-slice and nonempty-series consumers.  The
+full termwise signed equation-(5.79) representation and its analytic estimate
+are not.
 
 ## 1. Exact starting point
 
