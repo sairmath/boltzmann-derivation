@@ -4842,3 +4842,53 @@ The source has SHA-256
 and is 382 lines and 18124 bytes.  It exposes fourteen public declarations
 and eight private implementation declarations; only the public declarations
 are registered.
+
+## The layer-zero aggregate boundary adds no hidden analytic assumption
+
+`Proposition325LayerZeroTruncationMatch` is an ordinary visible proposition,
+not a project axiom.  It asks, for every natural `s` with
+`1 <= s <= parameters.A 0`, for almost-everywhere equality between the exact
+and truncated layer-zero correlations on the paper-configuration volume
+space.  The new module neither constructs this premise nor upgrades it to a
+pointwise equality.  Its restricted range is not silently extended to
+`s = 0` or to every particle number.
+
+The pointwise equality between the truncated correlation and
+`proposition325LayerZeroCumulantExpansion` consumes the already explicit
+`Proposition325Equation315` and `Proposition325Equation318` records.  The
+almost-everywhere initial-series theorem additionally consumes explicit
+`MatchesInitialLaw`, `MatchesOriginalFlow`, and truncation-match premises.
+The original-flow record supplies the finite-value certificate needed for
+`ENNReal.ofReal_toReal`; no summability or finiteness is inferred from an
+unrelated normalization hypothesis.
+
+The final iff is a proved representation transport, not a proof of either
+analytic side.  Its `1 <= s <= |log epsilon|` range is converted to
+`s <= A 0` only from `A_terminal_spec`, dimension compatibility, the
+positive dimension already present in the original-flow record, and the
+proved equation-(1.32) cap monotonicity.  It introduces no new epsilon,
+parameter, threshold, measure, normalization, or exponent.
+
+`Proposition325LayerZeroCumulantExpansionBound` applies `ENNReal.ofReal` to a
+real aggregate.  Outside the displayed representation premises this map can
+clip a negative value.  Under the iff's hypotheses, the aggregate is almost
+everywhere the nonnegative finite initial correlation series, which is the
+precise reason the `lintegral` rewrite is valid.  The theorem does not derive
+an individual cumulant formula, `fA 0 = f0` termwise, or signed cancellation
+from aggregate equality.
+
+Thus the earlier project-level absence of a named aggregate/initial-series
+seam is historical, while the almost-everywhere truncation premise and both
+analytic bounds remain real obligations.  No equation-(5.79) signed
+realization, Proposition 5.18 or equations (5.70)--(5.82), `B0` estimate,
+forest, contact convention repair, threshold, all-dimensional cover,
+arbitrary external evolution, positive- or closed-time endpoint, or Theorem
+1 is assumed or proved.  No trust-ledger row or project axiom is added.
+
+The source
+`Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean` has
+SHA-256
+`6101e5e288926e232706a45c75d1fe77961158ef7216b90b1bd2ee927bc731a9`
+and is 253 lines and 12859 bytes.  It has two direct imports, six public
+declarations, and no private declaration; only the public declarations are
+registered.
