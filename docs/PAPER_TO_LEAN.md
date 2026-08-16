@@ -4821,3 +4821,38 @@ Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579H0FactorThroughObstruction`.
 It has nine public declarations and two private implementation declarations;
 exactly the nine public names enter both registries in source order.
+
+### Canonical-H0 selected-edge absolute majorant
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The real coefficient and external factors in (5.74)--(5.79), printed page 55 | `Boltzmann.Estimates.equation579AmbientSeriesRealCoefficient_eq_h0Local_mul_outside` | Under explicit `H subset H0` and `H1 subset H0`, proves the original coefficient is exactly the corrected local coefficient times the `toReal` of the outside-`H0` cross indicator. |
+| Positivity of the corrected coefficient used in the absolute-value passage | `Boltzmann.Estimates.equation579H0LocalAmbientSeriesRealCoefficient_nonnegative` | Proves nonnegativity for both the contained branch and the literal zero branch; it assumes no equation-(3.16) identity. |
+| The finite `H1,L2` organization in (5.79), printed page 55, retaining the selected product from (5.77) | `Boltzmann.Estimates.equation579H0RestrictedSelectedMajorant` | Defines the finite canonical-`H0` sum over every `H1` and certified output `F`, with the corrected coefficient times the selected non-strict close product and the same epsilon. |
+| Termwise positivity of that finite selected majorant | `Boltzmann.Estimates.equation579H0RestrictedSelectedMajorant_nonnegative` | Proves the defined majorant is nonnegative, including empty finite carriers and zero filter branches. |
+| The absolute-value passage from (5.79) toward the selected factor retained in (5.82), printed page 56 | `Boltzmann.Estimates.abs_equation579H0FilteredAmbientSeriesSum_le_selectedMajorant` | Applies two finite triangle inequalities, drops the outside-`H0` cross and allowed factors, and retains the selected-close product.  Its left side is the exact ambient-series sum, not an actual cumulant. |
+
+The multiplier estimate is pointwise Boolean algebra: its private helper
+bounds the absolute exact multiplier by the selected-close product.  The
+final theorem does not replace the selected product by one.  That distinction
+is essential for the later molecule-link route in the last lines of (5.82).
+
+Only the corrected coefficient is known to factor through restriction to
+`H0`.  The selected-close product in this checkpoint is still written on the
+full paper configuration, so neither the new majorant nor the complete
+filtered sum is claimed to be `H0`-local.  No endpoint-restriction transport,
+printed-far almost-everywhere identity, contact-boundary repair, weighted
+selected-edge estimate, or molecule realization is consumed here.
+
+The tensor carrier `H` remains independent of `H0` and is related by the
+explicit subset proof only.  There is no aggregate-to-termwise inference,
+all-paper-forest equivalence, `L1`, `L1 union L2`, epsilon-power estimate,
+tail estimate (5.80)--(5.81), full equation (5.82), cumulant representation,
+full signed (5.79), Proposition 5.18, zero-time bound, or Theorem 1 proof.
+
+The source is frozen at 335 lines and 15812 bytes with SHA-256
+`70991939133ad4851b862014d3523e52ebb2b974a7cd055e7d08b1b68f1565f0`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient`.
+It has five public declarations and one private implementation theorem;
+exactly the five public names enter both registries in source order.

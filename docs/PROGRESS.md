@@ -14616,3 +14616,49 @@ has SHA-256
 `Boltzmann.Estimates.Proposition518Equation579H0FactorThroughObstruction`.
 It has nine public declarations and two private implementation declarations;
 exactly the nine public names are registered in source order.
+
+## The H0-filtered signed ambient sum now has a selected-edge majorant
+
+The new module
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedSelectedMajorant.lean`
+continues the restricted-coefficient checkpoint without changing its source
+or API.  It first lifts the exact external-factor split to the complete real
+ambient coefficient: under the explicit inclusions `H subset H0` and
+`H1 subset H0`, the original coefficient is the corrected local coefficient
+times the real outside-`H0` cross indicator.  The local coefficient is proved
+nonnegative without using equation (3.16).
+
+The new finite majorant keeps all retained subsets, every certified concrete
+Penrose output, the exact `h0Candidate = H0` filter, the same epsilon, and the
+selected non-strict close product.  For a retained term the existing carrier
+theorem supplies `H1 subset H0`.  Two finite triangle inequalities then pass
+from the absolute canonical signed sum to a sum of absolute terms.  The
+outside-`H0` cross factor is at most one, while a private zero-one lemma bounds
+the absolute fixed multiplier by its selected product.  Thus only the
+outside cross and allowed factors are dropped.
+
+This is deliberately sharper than the coarse multiplier-by-one bound.  The
+selected factor is the part of (5.77) needed later in the route toward the
+molecule-link factor in (5.82), so discarding it here would close a weaker but
+less useful locality statement.  The present result is pointwise and makes no
+positivity assumption on epsilon.
+
+The selected product still reads the full ambient configuration.  The module
+therefore does not claim `Function.FactorsThrough` for the selected majorant,
+the exact multiplier, or the complete filtered sum.  It consumes no
+endpoint-to-`H0` transport, printed-far almost-everywhere identity, contact
+boundary result, or weighted molecule-link theorem.  Its left side is the
+existing exact ambient-series sum, not a represented cumulant.
+
+The source map is equations (5.74)--(5.79), especially (5.77), on printed
+page 55 and the selected-factor route toward (5.82) on printed page 56.  No
+(5.80)--(5.81) tail estimate, `L1`, full `L1 union L2`, epsilon-power bound,
+all-paper-forest identification, full signed (5.79), full (5.82), estimate
+(5.71), Proposition 5.18, zero-time bound, or Theorem 1 follows.
+
+The authoritative source SHA-256 is
+`70991939133ad4851b862014d3523e52ebb2b974a7cd055e7d08b1b68f1565f0`;
+the file has 335 lines and 15812 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient`.
+There are five public declarations and one private implementation theorem;
+exactly the five public names are registered in source order.

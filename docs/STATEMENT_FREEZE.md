@@ -4201,6 +4201,88 @@ is frozen at 306 lines and 13918 bytes.  Its sole direct import is
 It has nine public declarations and two private implementation declarations;
 exactly the nine public names enter the blueprint and axiom registries.
 
+## Proposition 5.18 equation-(5.79) selected-majorant boundary
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579H0RestrictedSelectedMajorant.lean`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoefficient`.
+The five public declarations, in source and registry order, are:
+
+- `Boltzmann.Estimates.equation579AmbientSeriesRealCoefficient_eq_h0Local_mul_outside`;
+- `Boltzmann.Estimates.equation579H0LocalAmbientSeriesRealCoefficient_nonnegative`;
+- `Boltzmann.Estimates.equation579H0RestrictedSelectedMajorant`;
+- `Boltzmann.Estimates.equation579H0RestrictedSelectedMajorant_nonnegative`;
+- `Boltzmann.Estimates.abs_equation579H0FilteredAmbientSeriesSum_le_selectedMajorant`.
+
+For `data`, independent carriers `H H0 H1`, explicit inclusions
+`hH : H.1 subset H0.1` and `hH1 : H1.1 subset H0.1`, and a full paper
+configuration `z`, the first theorem freezes the exact identity
+
+```text
+equation579AmbientSeriesRealCoefficient data H H1 z =
+  equation579H0LocalAmbientSeriesRealCoefficient
+      data H H0 hH H1 (restrictPaperConfiguration H0 z) *
+    (equation579PaperOutsideH0CrossIndicator
+      H0 H1 z parameters.epsilon).toReal.
+```
+
+The second theorem quantifies `data H H0 hH H1 zH0` and states exactly
+
+```text
+0 <= equation579H0LocalAmbientSeriesRealCoefficient
+  data H H0 hH H1 zH0.
+```
+
+The definition
+`equation579H0RestrictedSelectedMajorant data H H0 hH z` is the finite sum
+over all `H1 : PaperLabelSubset s` and all certified concrete outputs `F`.
+When the exact canonical filter satisfies `h0Candidate = H0`, its summand is
+
+```text
+equation579H0RestrictedAmbientSeriesCoefficient
+    data H H0 hH H1 F z *
+  product (edge in specification.selected F.1)
+    (penroseEventIndicator
+      (equation579UnorderedPenroseCloseEvent
+        z parameters.epsilon edge));
+```
+
+otherwise the summand is zero.  The fourth declaration freezes the
+nonnegativity of this complete finite sum.
+
+The final theorem quantifies the same `data H H0 hH z` and states
+
+```text
+abs (equation579H0FilteredAmbientSeriesSum data H H0 z) <=
+  equation579H0RestrictedSelectedMajorant data H H0 hH z.
+```
+
+This direction and multiplication order are frozen.  The proof uses only
+finite triangle inequalities, the exact coefficient split, the zero-one
+outside-cross upper bound, and the private theorem
+`abs_equation579FixedPenroseMultiplier_le_selected`.  That private theorem
+is the only private declaration and enters neither registry.
+
+The selected-close product remains a function of the full ambient `z`.
+No `Function.FactorsThrough` theorem for the majorant, multiplier, or full
+filtered sum is frozen.  There is no almost-everywhere printed-far rewrite,
+contact-boundary repair, molecule realization, weighted selected-edge bound,
+equation-(3.16) premise, measurability, integrability, or sum-integral
+interchange.
+
+The paper source is (5.74)--(5.79), especially (5.77), on printed page 55,
+and the selected-factor route toward (5.82) on printed page 56.  No claim is
+made for (5.80)--(5.81), the complete displayed (5.82), paper `L1`,
+`L1 union L2`, all forests, an individual cumulant, full signed (5.79),
+estimate (5.71), Proposition 5.18, the zero-time bound, or Theorem 1.
+
+Review evidence dated 2026-08-16 is the source hash
+`70991939133ad4851b862014d3523e52ebb2b974a7cd055e7d08b1b68f1565f0`.
+The source is 335 lines and 15812 bytes, has one direct import, five public
+declarations, and one private implementation theorem.  Exactly the five
+public names enter the blueprint and axiom registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
