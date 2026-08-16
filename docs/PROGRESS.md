@@ -14513,3 +14513,49 @@ has SHA-256
 238 lines, and 11878 bytes.  It has two direct imports, six public declarations,
 and three private implementation declarations; exactly the six public names
 are registered.
+
+## The canonical-H0 ambient sum exposes its tensor-factor obstruction
+
+`equation579TensorRealFactor` isolates the real initial-density tensor for an
+arbitrary explicit carrier `H`.  `equation579AmbientCoverageResidual` retains
+the original external-coverage series, exact Penrose multiplier, canonical
+`H0` filter, and the same `parameters.epsilon`, but removes the common tensor
+from the finite signed sum.
+
+`equation579AmbientSeriesSum_eq_tensorFactor_mul_residual` proves the exact
+pointwise product decomposition for independent `H` and `H0`.  The result is
+finite-sum algebra: it does not specialize the unsubscripted paper carrier,
+change any external factor, or infer a termwise fact from the aggregate
+identity.
+
+`not_factorsThrough_equation579AmbientSeriesSum_of_witnesses` records the
+precise obstruction to the missing locality seam.  If two supplied ambient
+configurations have the same restriction to `H0`, equal nonzero residuals,
+and different tensor factors, then this fixed canonical sum does not factor
+through `restrictPaperConfiguration H0`.  No existence of such witnesses is
+asserted for an arbitrary density, and no universal non-factorization theorem
+is claimed.
+
+The source map is equations (5.74)--(5.79), printed page 55.  In particular,
+the regrouping `H0 = H1 union p(L2)` does not remove the tensor carrier or the
+external factor comparing `H1` with the full complement `[s] \ H1`.  The
+first line of (5.82), printed page 56, still retains that full-complement
+factor.  Thus the new theorem diagnoses the strong representation premise in
+the current Main boundary; it does not discharge it.
+
+There is no identification `H = [s]`, `H = H0`, or `H = H1`, no proof that a
+residual or complete Penrose multiplier sum is `H0`-local, and no replacement
+by a relative-complement coefficient.  No individual cumulant representation,
+all-paper-forest equivalence, paper `L1`, complete `L1 union L2`, support, or
+no-isolated theorem follows.  Full signed (5.79), estimate (5.71), (5.80),
+printed (5.81), full printed (5.82), Proposition 5.18, the `B0` estimate, the
+zero-time bound, and Theorem 1 remain open.
+
+The frozen source
+`Boltzmann/Estimates/Proposition518Equation579H0FactorThroughObstruction.lean`
+has SHA-256
+`b813ea14758b357dac37a3108583e5361ea5d7a1e0346fb3ed36efaeacde9c82`,
+134 lines, and 5756 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries`.
+It has four public declarations and no private declaration; exactly the four
+public names are registered in source order.

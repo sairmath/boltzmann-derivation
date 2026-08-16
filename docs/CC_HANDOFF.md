@@ -15,36 +15,32 @@ its older example.
 ### Current checkpoint and verification status
 
 The current staged integration descends directly from the clean verified
-predecessor `7608451bd64e3a396e824a0c572c61c6d023fbc0`
-(`Integrate H0-filtered ambient coefficient series`).  The authoritative
+predecessor `ab446ae36fc75565f302c6367fcd117b4d2c7f23`
+(`Connect full-tensor equation-579 series to cumulants`).  The authoritative
 source and its eight integration companions form an exact-nine-path verified
 checkpoint.  No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579FullTensorAmbientSeriesCumulantBoundary.lean`,
+`Boltzmann/Estimates/Proposition518Equation579H0FactorThroughObstruction.lean`,
 SHA-256
-`878754a16f2c5ae763f4dc83b9dbfb14b4ddd10df2a0e1d89f6103539ce6a5e0`,
-238 lines and 11878 bytes.  It has two direct imports, in order:
+`b813ea14758b357dac37a3108583e5361ea5d7a1e0346fb3ed36efaeacde9c82`,
+134 lines and 5756 bytes.  Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries`.
 
-1. `Boltzmann.Estimates.Proposition518Equation579H0FilteredAmbientIntegralTsum`;
-2. `Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary`.
-
-It has six public declarations and three private implementation declarations.
-Exactly the six public names enter the
-declaration and axiom registries in source order; no private name is
-registered.  The other checkpoint paths are the generated umbrella, those
-two registries, the four chronological documentation ledgers, and this
-handoff.
+It has four public declarations and no private declaration.  Exactly the four
+public names enter the declaration and axiom registries in source order.  The
+other checkpoint paths are the generated umbrella, those two registries, the
+four chronological documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,396 build jobs;
-- 740 umbrella modules and 741 trust-audited Lean files;
-- a 740-module/1,400-internal-edge import DAG;
-- 4,839 axiom-audited declarations using only
+- 9,397 build jobs;
+- 741 umbrella modules and 742 trust-audited Lean files;
+- a 741-module/1,401-internal-edge import DAG;
+- 4,843 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 6,992 blueprint declarations;
+- 6,996 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -56,38 +52,36 @@ reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The actual ambient-series coefficient is now inserted into the concrete
-canonical-`H0` cumulant boundary with its tensor carrier fixed definitionally
-to the full label set `[s]`.  This is a visible Lean implementation choice,
-not an identification of the unsubscripted `H` in printed (5.79) with `[s]`,
+The exact canonical-`H0` ambient-series sum now has a proved decomposition,
+for arbitrary independent tensor carrier `H`, into its initial-density tensor
+factor times a residual finite signed sum.  The residual retains the original
+external-coverage series, exact Penrose multiplier, canonical filter, and
+epsilon.
+
+A conditional witness theorem exposes the locality obstruction precisely.  If
+two ambient configurations restrict equally to `H0`, have the same nonzero
+residual, and have different tensor factors, then the fixed ambient sum does
+not factor through `restrictPaperConfiguration H0`.  The theorem does not
+construct such witnesses, derive them for every density, or claim universal
+non-factorization.
+
+This advances the audit of the strong Main representation premise without
+discharging it.  The paper's full-complement `[s] \ H1` external factor is
+unchanged, and neither the residual nor the complete original multiplier sum
+is proved local.  The independent paper carrier is not identified with `[s]`,
 `H0`, or `H1`.
 
-The individual cumulant representation remains a strong supplied premise.
-For every admissible `s` and `H0`, it assumes that the restricted actual
-cumulant is AE equal to the exact full-tensor ambient-series H0 sum.  The
-right side still sees full ambient `z`, so the premise supplies rather than
-proves the missing factor-through compatibility.
+The next safe milestone is a separate `H0`-restricted coefficient layer with
+visible carrier inclusions and an explicit lift through restriction.  Its
+documentation must state that coefficient locality alone does not imply
+locality of the original Penrose multiplier or the full filtered sum; any
+later Main representation bridge must remain conditional and explicit.
 
-Conditional on that premise, the finite `H0` aggregate transports in the
-termwise-to-aggregate direction to the layer-zero cumulant expansion.  Under
-equation (3.16), exact fixed-`n` ambient integrals for one fixed `H0` have the
-actual cumulant integral as their `HasSum` limit.  There is no outer analytic
-sum over `H0`, printed fixed-`n` series, or theorem integrating the
-tensor-complement-weighted aggregate.
-
-The final Main theorem is only an equivalence between the existing initial-
-series zero-time boundary and the specialized expansion bound.  It retains
-the dimension, initial-law, flow, equations-(3.15)/(3.18), truncation, and
-representation premises and proves neither bound.  The `ENNReal.ofReal`
-clipping caveat remains.
-
-The concrete range is not identified with all paper forests, and no paper
-`L1`, complete `L1 union L2`, support equality, or no-isolated forest follows.
-All of unconditional signed (5.79), estimate (5.71), (5.80), printed (5.81),
-full printed (5.82), Proposition 5.18, the missing `B0` estimate, the zero-time
-bound itself, and Theorem 1 remain open.  The next honest milestone must prove
-the individual representation/factor-through seam rather than hide it inside
-the strong premise.
+There is no aggregate-to-termwise inference, individual cumulant identity,
+all-paper-forest equivalence, paper `L1`, complete `L1 union L2`, support, or
+no-isolated theorem.  Full signed (5.79), estimate (5.71), (5.80), printed
+(5.81), full printed (5.82), Proposition 5.18, the missing `B0` estimate, the
+zero-time bound itself, and Theorem 1 remain open.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

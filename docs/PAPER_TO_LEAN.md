@@ -4748,3 +4748,36 @@ and
 `Boltzmann.Main.Proposition518Equation579ConcreteSignedH0CumulantBoundary`.
 It has six public declarations and three private implementation declarations;
 exactly the six public names enter both registries in source order.
+
+### Canonical-H0 factor-through obstruction audit
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The tensor factor in (5.74)--(5.75), printed page 55 | `Boltzmann.Estimates.equation579TensorRealFactor` | Defines the real initial-density tensor for the explicit, arbitrary paper carrier `H`; no choice of `H` is made. |
+| The external series and canonical regrouping in (5.75)--(5.79), printed page 55 | `Boltzmann.Estimates.equation579AmbientCoverageResidual` | Defines the exact canonical finite signed residual after removing the common tensor; the external series, Penrose multiplier, `H0` filter, and epsilon are unchanged. |
+| The common tensor in (5.74)--(5.79), printed page 55 | `Boltzmann.Estimates.equation579AmbientSeriesSum_eq_tensorFactor_mul_residual` | Proves for arbitrary independent `H` and `H0` that the exact ambient-series sum is the tensor factor times the residual. |
+| The restricted-cumulant locality seam exposed by the regrouping (5.78)--(5.79), printed page 55 | `Boltzmann.Estimates.not_factorsThrough_equation579AmbientSeriesSum_of_witnesses` | Under supplied equal-restriction, equal-nonzero-residual, and unequal-tensor witnesses, proves that the fixed ambient sum does not factor through restriction to `H0`; it does not assert witness existence. |
+
+The exact decomposition is pointwise finite-sum algebra.  It preserves the
+full ambient configuration, the original `[s] \ H1` external factor, the
+concrete certified output range, and the same normalization.  The first line
+of (5.82), printed page 56, still contains the full-complement factor; the
+paper does not provide an `H0`-restricted replacement at this step.
+
+The conditional obstruction is not a paper theorem being attributed to the
+authors.  It is a Lean audit of the existing implementation and explains why
+the strong full-ambient cumulant-representation premise cannot be treated as
+an automatic factor-through result.  The theorem neither constructs its
+witnesses nor establishes universal non-factorization.
+
+There is no equality `H = [s]`, `H = H0`, or `H = H1`, no residual or
+multiplier locality theorem, no relative-complement coefficient, and no
+aggregate-to-termwise inference.  No individual cumulant, full signed (5.79),
+estimate (5.71), Proposition 5.18, zero-time bound, or Theorem 1 is proved.
+
+The source is frozen at 134 lines and 5756 bytes with SHA-256
+`b813ea14758b357dac37a3108583e5361ea5d7a1e0346fb3ed36efaeacde9c82`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0FilteredRealCoefficientSeries`.
+It has four public declarations and no private declaration; exactly the four
+public names enter both registries in source order.
