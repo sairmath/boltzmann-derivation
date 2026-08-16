@@ -4201,3 +4201,46 @@ The source is frozen at 132 lines and 7390 bytes with SHA-256
 `d474b0695ed78feaa344b824b6b93dd64f3c91776300d140b838c5d0e94bea75`.
 It has two direct imports, one public theorem, and no private declaration;
 exactly the public name enters both registries.
+
+### Maxwellian and endpoint-forest concrete tensor-to-molecule threshold
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The initial condition in (1.13) and the essential-supremum Maxwellian estimate (1.16), printed page 6 | `Boltzmann.Main.aeSpatialDensityBound_initial_of_paperSolution_maxwellianEssSupBound` | Specializes the supplied solution and source Maxwellian bound to time zero and integrates velocity to obtain the AE spatial-density constant `ENNReal.ofReal A * gaussianMass (2 * beta) d` for the same normalized initial density. |
+| Definition 1.6(3) and (1.32), printed page 14; Proposition 3.25 and (3.16), printed page 34; the factors in (5.72)--(5.80), printed pages 54--55; and the scalar and remaining-forest discussion after the problematic (5.81), around (5.82), printed page 56 | `Boltzmann.Main.exists_pos_grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_initialDensityProduct_mul_initialLinkFactor_of_endpointForest_of_maxwellianEssSupBound_of_cast_le_log_fixedScales` | Combines the time-zero Maxwellian-to-spatial bridge, the supplied-density logarithmic threshold, and a supplied endpoint-forest realization of the literal remaining molecule links.  It retains the initial-density product and actual complete molecule factor in an AE nonnegative magnitude bound. |
+
+The primitive theorem assumes `0 <= T`, a normalized initial density, a
+`PaperBoltzmannSolution` with exactly that initial density, and the concrete
+`maxwellianEssSupBound beta A f T`.  The solution's initial identity rewrites
+the bound at time zero, and measurability of the normalized density permits
+the Fubini step in `ae_spatialDensity_le_of_essSup`.  The conclusion uses the
+literal source weight `2 * beta`.  It is an AE density statement, not a
+finiteness theorem for arbitrary `beta`.
+
+The capstone fixes `d`, `L`, `beta`, `A`, and `T`, followed by `2 <= d`,
+`0 < beta`, and `0 <= T`, before its one positive threshold.  Later are the
+compatible parameters, dependent Proposition-3.25 data and equation-(3.16)
+proof, global solution and Maxwellian proofs, logarithmic range, independent
+`H` and `H1`, certified output, and every molecule representation input.
+Positive `beta` proves that the Gaussian spatial constant is finite.  The
+actual-endpoint forest realization supplies only the former numeric
+remaining-link bound; its line embedding and `IsForest` field remain caller
+data.
+
+This does not construct the paper's `L1` or identify the implementation graph
+with it.  There is no support surjectivity, `p(L1) = H1`, no-isolated result,
+`L1 union L2`, `H0`, or equality `H = H1`.  The theorem also constructs no
+solution, Maxwellian estimate, Penrose output, molecule bridge, boundary
+convention, endpoint embedding, or forest proof.  It uses no lattice cover,
+`B0`, Proposition A.1, gradient premise, or standing bound (1.29), and the
+older supplied-density and B0/cover endpoints are unchanged.
+
+The result is not a signed (5.79) identity, does not validate literal printed
+(5.81) or full printed (5.82), and supplies no allowed-far factors,
+cancellation, output or subset sum, cumulant, Proposition-5.18 conclusion,
+zero-time correlation bound, or Theorem-1 conclusion.
+
+The source is frozen at 153 lines and 8424 bytes with SHA-256
+`ba91952b0b5fc7325d393b8851d246ba6a84774afc1549c3087395cc7c52dd8c`.
+It has four direct imports, two public theorems, and no private declaration;
+exactly the two public names enter both registries.

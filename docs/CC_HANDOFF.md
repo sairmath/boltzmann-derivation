@@ -5,7 +5,84 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## 0. Current superseding update (2026-08-15)
+## 0. Current superseding update (2026-08-16)
+
+This section supersedes every later checkpoint description.  Sections 0A and
+1--9 remain historical records.  Section 2 remains binding, and Section 10
+remains the checkpoint workflow with the actual module path substituted for
+its older example.
+
+### Current checkpoint and verification status
+
+The current integration descends directly from the clean verified predecessor
+`2c524e5b21c6ec036c75da04438ce313b66441d2`
+(`Route spatial density into molecule factors`).  The source and its eight
+integration companions form an exact-nine-path verified checkpoint; no commit
+hash exists yet for that staged state.
+
+The authoritative source is
+`Boltzmann/Main/Proposition518Equation579ConcreteTensorMoleculeMaxwellianEndpointForestLogRangeThreshold.lean`,
+SHA-256
+`ba91952b0b5fc7325d393b8851d246ba6a84774afc1549c3087395cc7c52dd8c`,
+153 lines and 8424 bytes.  It has four direct imports, in order:
+
+1. `Boltzmann.Estimates.MaxwellianDensity`;
+2. `Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest`;
+3. `Boltzmann.Main.ConcreteModel`;
+4. `Boltzmann.Main.Proposition518Equation579ConcreteTensorMoleculeSpatialDensityLogRangeThreshold`.
+
+It has two public theorems and no private declaration.  Exactly the two public
+names enter the declaration and axiom registries.  The other checkpoint paths
+are the generated umbrella, those two registries, the four chronological
+documentation ledgers, and this handoff.
+
+On this exact staged nine-path index, the root-owned unique full verification
+passed with:
+
+- 9,386 build jobs;
+- 730 umbrella modules and 731 trust-audited Lean files;
+- a 730-module/1,383-internal-edge import DAG;
+- 4,792 axiom-audited declarations using only `Classical.choice`,
+  `Quot.sound`, and `propext`;
+- 6,945 blueprint declarations;
+- the English check on 16 files;
+- the documentation-link check on 16 files and 11 local links;
+- the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
+- a clean generated/dependency gate 10.
+
+These are the authoritative measurements from the unique full verification
+on this exact staged index.  Do not run a second full verification merely to
+reproduce them.
+
+### Current Proposition-5.18 frontier
+
+The first new theorem transports the source's essential-supremum Maxwellian
+bound (1.16) through the time-zero identity of a supplied paper solution and
+obtains the exact AE spatial-density constant
+`ENNReal.ofReal A * gaussianMass (2 * beta) d` for its normalized initial
+density.  The second fixes `d`, `L`, `beta`, `A`, and `T` before one epsilon
+threshold, derives the former raw spatial-density premise from that bridge,
+and derives the former numeric remaining-link premise from a supplied
+endpoint-forest realization of the literal remaining molecule links.
+
+The resulting capstone keeps the retained initial-density product on `H` and
+the actual complete molecule initial-link factor from the independent `H1`
+bridge.  It is all-dimensional for every fixed `2 <= d` and uses no lattice
+cover, `B0`, Proposition A.1, gradient premise, or standing bound (1.29).
+The prior supplied-density and B0/cover wrappers remain unchanged.
+
+The paper solution, Maxwellian bound, equation-(3.16) proof, Penrose output,
+molecule representation, boundary convention, endpoint embedding, and forest
+proof are still supplied.  The actual endpoint graph is not identified with
+a paper-selected `L1`; there is no support surjectivity, `p(L1) = H1`,
+no-isolated result, `L1 union L2`, `H0`, or equality `H = H1`.
+
+This remains an almost-everywhere nonnegative magnitude majorant.  It proves
+no sign, allowed-far factor, cancellation, output or retained-subset sum,
+full signed (5.79), literal printed (5.81), full printed (5.82), individual
+cumulant, Proposition 5.18, zero-time correlation bound, or Theorem 1.
+
+## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
 This section supersedes Sections 1 and 3--9 below as statements of the
 current checkpoint, active frontier, and recommended priority.  Those

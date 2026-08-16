@@ -13882,3 +13882,59 @@ has SHA-256
 `d474b0695ed78feaa344b824b6b93dd64f3c91776300d140b838c5d0e94bea75`,
 132 lines, and 7390 bytes.  It has two direct imports, one public theorem, and
 no private declaration; exactly the public name is registered.
+
+## The source Maxwellian bound and actual endpoint forest now reach the complete molecule factor
+
+`aeSpatialDensityBound_initial_of_paperSolution_maxwellianEssSupBound`
+uses the initial condition in the supplied `PaperBoltzmannSolution` to
+specialize the essential-supremum Maxwellian estimate (1.16) to time zero.
+The normalized initial density is measurable, so velocity integration gives
+the exact almost-everywhere spatial-density constant
+
+```text
+ENNReal.ofReal A * gaussianMass (2 * beta) d.
+```
+
+The factor `2 * beta` is the literal weight in the concrete source-facing
+Maxwellian predicate.  The helper needs `0 <= T` only to put time zero in the
+closed solution interval.  It does not by itself assert that the Gaussian
+constant is finite; that follows in the threshold theorem from `0 < beta`.
+
+`exists_pos_grandCanonicalWeightedEquation579ConcretePenroseTensorCarrierMagnitudeSeries_ae_le_initialDensityProduct_mul_initialLinkFactor_of_endpointForest_of_maxwellianEssSupBound_of_cast_le_log_fixedScales`
+fixes natural `d` and `L` and real `beta`, `A`, and `T`, together with
+`2 <= d`, `0 < beta`, and `0 <= T`, before one positive epsilon threshold.
+After that threshold come compatible Proposition-3.25 parameters, dependent
+data and equation-(3.16) realization, one global time-dependent density with
+its paper-solution and Maxwellian proofs, and then the logarithmic particle
+range, independent carriers `H` and `H1`, certified Penrose output, molecule
+representation, boundary convention, and endpoint-forest realization.
+
+The Maxwellian helper removes the former raw `AESpatialDensityBound` premise.
+Positive `beta` makes its Gaussian constant finite, so the existing supplied-
+density tensor-to-molecule threshold applies.  The endpoint-forest theorem
+then derives the former numeric remaining-link cardinality premise from the
+supplied embedding and `IsForest` proof for the graph whose edges are the
+literal remaining molecule links.  The conclusion keeps the initial-density
+product on `H` and one actual complete `Molecule.initialLinkFactor` from the
+independent `H1` bridge, almost everywhere in the full paper configuration.
+
+This is an all-dimensional conditional route for every fixed `2 <= d`.  It
+uses no `B0`, lattice cover, Proposition A.1, gradient premise, or standing
+bound (1.29).  It constructs neither the paper solution and Maxwellian bound
+nor the endpoint embedding and forest proof.  In particular it does not
+construct or identify a paper-selected `L1`, prove `p(L1) = H1`, obtain a
+support surjection or no-isolated statement, or form `L1 union L2` or `H0`.
+The previous supplied-density and B0/cover wrappers keep their signatures.
+
+The result is still only a nonnegative almost-everywhere magnitude majorant.
+It supplies no sign, allowed-far factor, or cancellation, sums over no outputs
+or retained subsets, and proves neither full signed (5.79), the literal
+printed (5.81), full printed (5.82), an individual cumulant, Proposition 5.18,
+a zero-time correlation bound, nor Theorem 1.
+
+The frozen source
+`Boltzmann/Main/Proposition518Equation579ConcreteTensorMoleculeMaxwellianEndpointForestLogRangeThreshold.lean`
+has SHA-256
+`ba91952b0b5fc7325d393b8851d246ba6a84774afc1549c3087395cc7c52dd8c`,
+153 lines, and 8424 bytes.  It has four direct imports, two public theorems,
+and no private declaration; exactly the two public names are registered.

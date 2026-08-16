@@ -5479,3 +5479,50 @@ The source has SHA-256
 `d474b0695ed78feaa344b824b6b93dd64f3c91776300d140b838c5d0e94bea75`
 and is 132 lines and 7390 bytes.  It has two direct imports, one public
 theorem, and no private declaration; only the public theorem is registered.
+
+## The Maxwellian endpoint-forest capstone adds no hidden analytic or representation assumption
+
+The two public theorems in
+`Proposition518Equation579ConcreteTensorMoleculeMaxwellianEndpointForestLogRangeThreshold`
+are ordinary proved implications and add no project axiom.  The primitive
+theorem assumes `0 <= T`, a normalized one-particle density, a supplied
+`PaperBoltzmannSolution` with that exact initial density, and the concrete
+essential-supremum Maxwellian bound.  It evaluates that bound at time zero
+and concludes the almost-everywhere spatial-density boundary with constant
+`ENNReal.ofReal A * gaussianMass (2 * beta) d`.
+
+No positivity of `beta` is needed merely to state that conditional AE bound,
+so the helper does not claim its constant is finite in isolation.  The main
+threshold separately assumes `0 < beta`, from which Gaussian finiteness
+follows.  It has no explicit `0 <= A` premise: `ENNReal.ofReal A` is the exact
+normalization in the source-facing Maxwellian predicate, and the theorem
+neither manufactures nonnegativity of `A` nor proves the supplied Maxwellian
+estimate.  The condition `0 <= T` only guarantees that time zero belongs to
+the closed solution interval; `T = 0` is allowed.
+
+The threshold fixes natural `d` and `L` and real `beta`, `A`, and `T` before
+`epsilon0`.  All compatible parameters, dependent data, equation-(3.16)
+realization, global density, solution and Maxwellian proof, logarithmic range,
+carriers, certified Penrose output, and molecule representation data remain
+later.  It derives the spatial-density premise from the first theorem and the
+numeric remaining-link premise from a supplied
+`Equation579MoleculeRemainingEndpointForestRealization`.  The realization's
+embedding and foresthood are assumptions of the invocation, not new axioms
+and not consequences of molecule well-formedness.
+
+No `B0`, `LatticeBallsCover`, Proposition A.1, gradient predicate, or standing
+bound (1.29) is assumed.  This does not construct or identify a paper `L1`,
+prove surjectivity onto `H1`, `p(L1) = H1`, no isolated vertices, `L1 union
+L2`, or `H0`.  The independent carriers `H` and `H1` are not equated.  The
+older spatial-density and B0/cover wrapper signatures are unchanged.
+
+The conclusion remains an almost-everywhere nonnegative magnitude inequality
+with the actual complete molecule initial-link factor.  No sign, allowed-far
+factor, cancellation, full signed (5.79), literal printed (5.81), full printed
+(5.82), output or retained-subset sum, individual cumulant, Proposition 5.18,
+zero-time correlation bound, Main endpoint, or Theorem 1 is assumed or proved.
+
+The source has SHA-256
+`ba91952b0b5fc7325d393b8851d246ba6a84774afc1549c3087395cc7c52dd8c`
+and is 153 lines and 8424 bytes.  It has four direct imports, two public
+theorems, and no private declaration; only the public theorems are registered.
