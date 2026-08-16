@@ -13769,3 +13769,41 @@ has SHA-256
 `872d106717e1330d7f34839100525603d251897f932912e791ad0b6d5f564715`,
 100 lines, and 4914 bytes.  It has two direct imports, one public theorem, and
 no private declaration; exactly the public name is registered.
+
+## The ambient coverage threshold now has a supplied-density variant
+
+`exists_pos_grandCanonicalWeightedEquation579PaperExternalCoverageSeries_le_rpow_of_aeSpatialDensityBound_fixedScales`
+composes the proved ambient external-and-cross coverage inequality with the
+all-subsets supplied-density candidate threshold.  The left side retains both
+external zero-one factors and the retained-to-tail coverage product evaluated
+on the full paper configuration `z`; none is dropped or silently restricted
+to an `H0` carrier.
+
+Natural `d` and `L` and a finite `rho : ENNReal` with `rho ≠ ⊤` are fixed
+before the single positive `epsilon0`.  Later come compatible parameters with
+the same layer and epsilon comparisons, every retained subset satisfying the
+`A 0` cap, a full paper configuration, a one-particle probability density,
+and the explicit `AESpatialDensityBound (fun w ↦ f0 w) rho`.  No `beta`,
+`B0`, gradient predicate, initial-data package, or `LatticeBallsCover` is a
+binder of the new theorem.
+
+The retained subset may be empty because that case is inherited from the
+exact all-subsets candidate normalization; the outer grand-canonical `n = 0`
+sector remains represented.  The earlier B0/gradient/initial-data/cover
+ambient threshold, its log-range wrapper, and later consumers are unchanged.
+The new theorem derives no finite spatial-density boundary from those older
+inputs.
+
+This is an ambient candidate estimate, not an identification with the full
+signed expression in (5.79).  It validates neither printed (5.81) nor the
+full printed (5.82), repairs no contact convention, selects no `H0`, and
+constructs no Penrose forest, tensor representation, sign, cancellation, or
+cumulant.  Proposition 5.18, the zero-time correlation bound, and Theorem 1
+remain unproved.
+
+The frozen source
+`Boltzmann/Main/Proposition518Equation579AmbientCoverageSpatialDensityThreshold.lean`
+has SHA-256
+`58aae9d019026673f1ed17f60cabf140d031fcc84e6fde6c31ca750773ec8ec7`,
+83 lines, and 4080 bytes.  It has two direct imports, one public theorem, and
+no private declaration; exactly the public name is registered.

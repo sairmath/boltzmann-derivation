@@ -5380,3 +5380,37 @@ The source has SHA-256
 `872d106717e1330d7f34839100525603d251897f932912e791ad0b6d5f564715`
 and is 100 lines and 4914 bytes.  It has two direct imports, one public
 theorem, and no private declaration; only the public theorem is registered.
+
+## The supplied-density ambient threshold keeps the full configuration
+
+The one public theorem in
+`Proposition518Equation579AmbientCoverageSpatialDensityThreshold` is an
+ordinary proved implication and adds no project axiom.  Its fixed assumptions
+are natural `d`, natural `L`, `rho : ENNReal`, `2 ≤ d`, and the explicit
+finiteness premise `rho ≠ ⊤`.  Every later invocation supplies
+`AESpatialDensityBound (fun w ↦ f0 w) rho`; the theorem does not construct
+that boundary.
+
+The remaining later inputs are compatible parameters with their exact layer
+and epsilon comparisons, any retained subset satisfying its `A 0` cap, a
+full paper configuration, and a one-particle probability density.  The
+probability density supplies measurability.  No `beta`, `B0`, gradient
+predicate, concrete initial-data package, or `LatticeBallsCover` is assumed.
+
+The theorem retains the external and cross coverage factors on the full
+configuration and assumes no carrier restriction to `H0`.  Its only analytic
+composition is the proved ambient-to-candidate inequality followed by the
+all-subsets supplied-density candidate threshold.  Empty `H1` and the outer
+`n = 0` sector are inherited from the exact candidate normalization without a
+new assumption.
+
+The older B0/cover ambient threshold, its logarithmic-range wrapper, and all
+later consumers retain their signatures.  No complete signed equation-(5.79)
+representation, contact repair, `H0` identification, forest, tensor,
+individual cumulant, Proposition 5.18, zero-time estimate, Main endpoint, or
+Theorem 1 is assumed or proved.
+
+The source has SHA-256
+`58aae9d019026673f1ed17f60cabf140d031fcc84e6fde6c31ca750773ec8ec7`
+and is 83 lines and 4080 bytes.  It has two direct imports, one public theorem,
+and no private declaration; only the public theorem is registered.
