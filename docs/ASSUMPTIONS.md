@@ -6446,3 +6446,68 @@ and is 333 lines and 15977 bytes.  Its sole direct import is
 `Boltzmann.Estimates.Proposition518Equation579H0RestrictedMoleculeAggregate`.
 It has five public declarations and one private implementation theorem;
 exactly the five public names are registered in source order.
+
+## Definition-3.20 source data now builds each retained molecule term
+
+The four public declarations in
+`Proposition518Equation579RetainedMoleculeFamilyReduction` are ordinary
+proved definitions or theorems and add no project axiom.  The source record
+for one literal retained branch keeps a caller-supplied `LabeledMolecule`, a
+Remark-5.13 normalized label set, the explicit selected-edge/molecule-link
+subcarrier bridge, a boundary convention on all molecule links, membership
+of every remainder-incident physical line label in the literal carrier `H1`,
+and the bottom initial-link forest.
+
+Definition 3.20(1c), printed page 31, is a conjunction of the layer-cluster
+forest family and the bottom initial-link forest.  The public Clause-C
+constructor uses exactly its second conjunct.  A caller holding a full
+Definition-3.20 representative may project Clause C before using this
+constructor; the unrelated representative clauses are deliberately absent
+from this minimal API.
+
+The retained-term constructor uses physical-label injectivity and the
+explicit remainder-label inclusion to form an injection from the actual
+remainder-incident line subtype into `H1`.  It feeds that injection, the exact
+bridge, and the bottom forest into the existing endpoint-forest reduction.
+This proves only inclusion into `H1`: it does not prove support equality,
+surjectivity, a no-isolated condition, or a paper `L1` construction.  Empty
+and singleton carriers remain governed by the supplied inclusion and forest
+premises.
+
+For independent `H H0` with `H subset H0`, the final theorem accepts a
+dependent source family indexed by every literal `H1`, every certified
+Penrose output `F`, and the exact equation `h0Candidate F = H0`.  It also
+retains the native coverage premise
+
+```text
+grandCanonicalWeightedEquation579H0RestrictedCoverageSeries ... <=
+  ENNReal.ofReal
+    (parameters.epsilon ^ (initialLinkUpsilon d * |H1|))
+```
+
+for every `H1 subset H0` and local configuration.  The theorem converts the
+source family branchwise and invokes the tensor-retaining aggregate theorem
+with the same density data, tensor carrier, and `parameters.epsilon`.  Its
+conclusion is still almost everywhere because the inherited selected-close-
+to-weighted comparison is almost everywhere; no aggregate statement is
+reversed to obtain a termwise fact.
+
+Neither the source family nor any molecule, normalization, bridge, boundary,
+remainder-label inclusion, bottom forest, or coverage inequality is
+constructed.  The certified Penrose range is not identified with all paper
+forests, and `H`, `H0`, and `H1` are not identified.  Equation (3.16) is not
+assumed, so there is no identification of the native tensor with the printed
+`f^A(0)` tensor and no bound of that tensor by one.  The module proves neither
+full signed (5.79), complete (5.82), a cumulant representation, Proposition
+5.18, the missing `B0` estimate, the zero-time bound, nor Theorem 1.
+
+The source map is Definition 3.20(1c), printed page 31; the literal retained
+branch in equation (5.79), printed page 55; and the molecule-factor absorption
+around equation (5.82), printed page 56.  The source has SHA-256
+`2065640075f969c7677a8bbf76f705e8eae7d6da279e7b0a2c0bc55a8562c2dd`
+and is 216 lines and 10367 bytes.  Its three direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedTensorMoleculeAggregate`,
+`Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingBottomForestReduction`,
+and `Boltzmann.HardSphere.Remark513Equation532PaperCoordinates`.  It has four
+public declarations and two private implementation definitions; exactly the
+four public names are registered in source order.

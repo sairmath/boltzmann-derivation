@@ -15,33 +15,34 @@ its older example.
 ### Current checkpoint and verification status
 
 The current staged integration descends directly from the clean
-verified predecessor `3801268d2259c49aac141330d94533386b4bb36c`
-(`Aggregate H0 majorant into molecule link factors`).  The authoritative
-source and its eight integration companions form an exact staged nine-path
-verified checkpoint.  No current checkpoint commit exists.
+verified predecessor `907a67b116786196bb6a11efccdf39e250ff0b34`
+(`Retain the density tensor in H0 molecule bounds`).  The authoritative source
+and its eight integration companions form an exact staged nine-path verified
+checkpoint.  No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579H0RestrictedTensorMoleculeAggregate.lean`,
+`Boltzmann/Estimates/Proposition518Equation579RetainedMoleculeFamilyReduction.lean`,
 SHA-256
-`ca9f0247ec8f114164277d9ab1db2c4a857991ac56d86b904480001d862e9cd4`,
-333 lines and 15977 bytes.  Its sole direct import is
-`Boltzmann.Estimates.Proposition518Equation579H0RestrictedMoleculeAggregate`.
+`2065640075f969c7677a8bbf76f705e8eae7d6da279e7b0a2c0bc55a8562c2dd`,
+216 lines and 10367 bytes.  Its three direct imports are the tensor-retaining
+aggregate, the Definition-3.20 bottom-forest reduction, and the Remark-5.13
+paper-coordinate module, in that order.
 
-It has five public declarations and one private implementation theorem.
-Exactly the five public names enter the declaration and axiom registries in
-source order; the private theorem is intentionally absent.  The other
+It has four public declarations and two private implementation definitions.
+Exactly the four public names enter the declaration and axiom registries in
+source order; both private names are intentionally absent.  The other
 checkpoint paths are the generated umbrella, those two registries, the four
 chronological documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,404 build jobs;
-- 748 umbrella modules and 749 trust-audited Lean files;
-- a 748-module/1,410-internal-edge import DAG;
-- 4,884 axiom-audited declarations using only
+- 9,405 build jobs;
+- 749 umbrella modules and 750 trust-audited Lean files;
+- a 749-module/1,413-internal-edge import DAG;
+- 4,888 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,037 blueprint declarations;
+- 7,041 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -53,16 +54,21 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The new route retains the native initial-density tensor over the independent
-carrier `H`.  It evaluates that tensor on the local `H0` configuration through
-the visible premise `H subset H0`, forms the complete finite native `ENNReal`
-product, transports that product once with `ENNReal.toReal`, and multiplies
-the result by the predecessor's literal finite sum of actual complete molecule
-initial-link factors.  A normalized density is not silently bounded by one.
+The new source replaces the formerly preassembled retained molecule term by
+source-facing data for every exact `H1,F,h0Candidate = H0` branch.  Each
+record stores a labeled molecule, supplied Remark-5.13 normalized label set,
+explicit selected-edge/molecule-link bridge, all-link boundary, membership of
+every actual remainder-incident physical line label in `H1`, and the complete
+bottom initial-link forest.
 
-For this new route, the analytic input is only a native restricted-coverage
-premise.  For every `H1 subset H0` and local configuration, the caller must
-prove
+The Clause-C constructor uses exactly the bottom-forest second conjunct of
+Definition 3.20(1c).  Physical-label injectivity and the explicit membership
+proof construct the incident-line injection, and the existing bottom-forest
+reduction supplies the endpoint-forest realization.  This is inclusion into
+`H1`, not support surjectivity or a no-isolated assertion.
+
+The final theorem retains the tensor route's native coverage premise.  For
+every `H1 subset H0` and local configuration, the caller must prove
 
 ```text
 grandCanonicalWeightedEquation579H0RestrictedCoverageSeries ... <=
@@ -70,24 +76,19 @@ grandCanonicalWeightedEquation579H0RestrictedCoverageSeries ... <=
     (parameters.epsilon ^ (initialLinkUpsilon d * |H1|)).
 ```
 
-The dependency record makes every tensor entry finite and hence the complete
-finite product not top, so its one `toReal` transport does not clip.  The
-supplied bound separately makes the coverage series finite, allowing its
-inequality to pass through `toReal` without clipping.  The pointwise aggregate
-theorem additionally consumes the predecessor's dependent molecule family,
-applies the tensor-times-coverage estimate and endpoint-forest absorption on
-every retained branch, and uses the same
-`parameters.epsilon` throughout.  The AE capstone then composes this
-pointwise result with the inherited selected-close-to-weighted comparison.
+The converted family is passed to the existing tensor-retaining aggregate
+with the same `H`, `H0`, density data, complete molecule factors, and
+`parameters.epsilon`.  The AE qualifier remains inherited from the selected-
+close-to-weighted contact comparison.
 
-The source map is equation (5.79), printed page 55, and the retained tensor
-times finite molecule-factor expression in (5.82), printed page 56.  Equation
-(3.16) is not assumed, so there is no identification with the printed
-`f^A(0)` tensor.  The module does not prove the native coverage premise,
-construct the molecule family, set `H = H0`, identify all paper forests,
-restore full signed (5.79), prove complete (5.82), establish a cumulant
-representation or Proposition 5.18, supply the missing `B0` estimate, prove
-the zero-time bound, or prove Theorem 1.
+The source map is Definition 3.20(1c), printed page 31; equation (5.79),
+printed page 55; and the molecule-factor step around (5.82), printed page 56.
+The module constructs no source family, molecule, normalization, bridge,
+boundary, remainder membership proof, forest, or coverage bound.  It proves
+no paper `L1`, all-forest range, support equality, `H = H0` or `H = H1`,
+equation-(3.16) identification with printed `f^A(0)`, tensor bound by one,
+full signed (5.79), complete (5.82), cumulant representation, Proposition
+5.18, missing `B0` estimate, zero-time bound, or Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

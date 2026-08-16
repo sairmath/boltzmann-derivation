@@ -4680,6 +4680,60 @@ The source is 333 lines and 15977 bytes, has one direct import, five public
 declarations, and one private implementation theorem.  Exactly the five
 public names enter the blueprint and axiom registries in source order.
 
+## Proposition 5.18 retained molecule source-family reduction
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579RetainedMoleculeFamilyReduction.lean`.
+Its three direct imports are the tensor-retaining aggregate, the
+Definition-3.20 bottom-forest reduction, and the Remark-5.13 paper-coordinate
+module, in that order.  The four public declarations, in source and registry
+order, are:
+
+- `Boltzmann.Estimates.Equation579RetainedMoleculeBottomForestSource`;
+- `Boltzmann.Estimates.equation579RetainedMoleculeBottomForestSource_of_clauseC`;
+- `Boltzmann.Estimates.equation579RetainedMoleculeTerm_of_bottomForestSource`;
+- `Boltzmann.Estimates.abs_equation579H0FilteredAmbientSeriesSum_ae_le_tensor_mul_retainedMoleculeSum_of_bottomForestSources_of_coverage`.
+
+For one literal `H1` and certified `F`, the source record freezes a labeled
+molecule, supplied Remark-5.13 normalized label set, exact selected-edge/
+molecule-link bridge, boundary on every link, membership of every actual
+remainder-incident physical line label in `H1`, and the complete bottom
+initial-link forest.  The Clause-C constructor uses exactly `hClauseC.2`, the
+bottom-forest conjunct of Definition 3.20(1c), printed page 31.
+
+The retained-term constructor freezes the incident-line injection obtained
+from physical-label injectivity and the explicit membership proof.  It applies
+the existing bottom-forest reduction to the exact bridge, injection, and
+forest.  This is inclusion only, not support equality or surjectivity.
+
+For independent `H H0` with `H subset H0`, the final theorem freezes a source
+family in the order
+
+```text
+H1 -> F in certified range -> h0Candidate F = H0 -> source H1 F
+```
+
+and the native coverage premise for every `H1 subset H0` and local
+configuration.  Its AE conclusion keeps the same density tensor, complete
+molecule factors, and `parameters.epsilon` in
+`equation579H0TensorMoleculeInitialLinkFactorSum`.  The public type inlines
+the source-to-term map; the incident embedding and family adapter are private
+and do not leak.
+
+No witness is constructed for the source family, coverage bound,
+normalization, bridge, boundary, or remainder inclusion.  No paper `L1`,
+all-forest equivalence, support surjectivity, or no-isolated result is frozen.
+The carriers `H`, `H0`, and `H1` remain distinct.  No equation-(3.16)
+identification, tensor bound by one, full signed (5.79), complete (5.82),
+cumulant representation, Proposition 5.18, missing `B0` estimate, zero-time
+bound, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is SHA-256
+`2065640075f969c7677a8bbf76f705e8eae7d6da279e7b0a2c0bc55a8562c2dd`.
+The source is 216 lines and 10367 bytes, with three imports, four public
+declarations, and two private definitions.  Exactly the four public names
+enter both registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
