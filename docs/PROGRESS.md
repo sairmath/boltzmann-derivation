@@ -15675,3 +15675,43 @@ counts are 9,419 build jobs, 763 umbrella modules, 764 trust-audited Lean
 files, a 763-module/1,441-internal-edge DAG, 4,941 axiom declarations, and
 7,094 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: retain the selected-forest branch powers before absorption
+
+The new Estimates source
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestPreAbsorption.lean`
+combines the corrected local coefficient with the selected-forest local-mass
+theorem while deliberately stopping before any uniform scalar absorption.
+
+Under equation (3.16), the local corrected coefficient at the explicit tensor
+choice `H = H0` is the finite real `f^A(0)` tensor times the native corrected
+coverage coefficient's `toReal`.  This implementation choice does not identify
+the paper's unsubscripted `H` with `H0`.
+
+For one exact retained `H1,F` branch, a supplied native equation-(5.80)
+coverage bound and an explicit `AESpatialDensityBound` yield the coverage
+power indexed by `|H1|` times one closed-ball local-mass power per selected
+edge.  The same `parameters.epsilon` is used throughout.  The result lifts
+termwise through the two finite dependent branch sums.
+
+The displayed aggregate is a sum of the individual branch `lintegral` values.
+No complete-integrand measurability or integrability and no sum-integral
+interchange is proved.  The mixed branch powers remain explicit: no uniform
+exponent, output count, scalar absorption, rate, outer `H0` sum, full equation
+(5.79), printed equation (5.81), complete equation (5.82), Proposition 5.18,
+or Theorem 1 is supplied.
+
+The source map is equation (3.16), printed page 34; equations (5.79)--(5.80),
+printed page 55; and only the route toward equations (5.81)--(5.82), printed
+page 56.  The source SHA-256 is
+`a0954599e4471fef78bcd5f55bc606605b6a107d01baadef0a84a81ba9354232`;
+the file has 570 lines and 26022 bytes, one direct import, six public
+declarations, and three private declarations.  Exactly the six public names
+enter both registries in source order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `052a95e10da38d0c25b7c7eab2353c73fc4a88ae`.  Its projected
+counts are 9,420 build jobs, 764 umbrella modules, 765 trust-audited Lean
+files, a 764-module/1,442-internal-edge DAG, 4,947 axiom declarations, and
+7,100 blueprint declarations.  These remain projections until the root-owned
+staged full verification.

@@ -5584,3 +5584,36 @@ Its two direct imports are the canonical-`H0` restricted-majorant locality and
 initial-close-union spatial-density modules.  It has four public and thirty-
 four private declarations; exactly the four public names enter both registries
 in source order.
+
+### Selected-forest pre-absorption branch sums
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (3.16), printed page 34 | `Boltzmann.Estimates.equation579H0LocalAmbientSeriesRealCoefficient_eq_fAZeroTensor_mul_coverageToReal` | Under the explicit equation-(3.16) premise, rewrites the corrected local coefficient with tensor carrier `H0` as the finite real `f^A(0)` tensor times the native coverage coefficient's `toReal`. |
+| Equations (5.79)--(5.80), printed page 55 | `Boltzmann.Estimates.lintegral_ofReal_equation579H0LocalAmbientSeriesRealCoefficient_mul_selectedClose_le` | Bounds one exact retained branch by its supplied coverage power times one closed-ball local-mass power per selected edge. |
+| The retained `H1,F` branch sum before absorption | `Boltzmann.Estimates.equation579H0SelectedPreAbsorptionIntegralSum` | Defines the two finite dependent sums of the individual branch `lintegral` values at one literal `H0`. |
+| The branchwise powers retained toward equations (5.81)--(5.82), printed page 56 | `Boltzmann.Estimates.equation579H0SelectedPreAbsorptionMixedPowerSum` | Defines the exact mixed coverage and selected-edge local-mass power sum with the same dependent filters. |
+| Termwise lifting toward equations (5.81)--(5.82) | `Boltzmann.Estimates.equation579H0SelectedPreAbsorptionIntegralSum_le_mixedPowerSum` | Lifts the fixed-branch inequality through the two finite sums without reversing an aggregate bound. |
+| Equation (3.16) inside one pre-absorption branch | `Boltzmann.Estimates.lintegral_equation579H0FAZeroTensor_mul_coverage_mul_selectedClose_le` | Exposes the literal real `f^A(0)` tensor while retaining the native coverage and selected-close factors. |
+
+The coefficient takes the explicit Lean specialization `H = H0`; the paper's
+unsubscripted `H` is not identified with `H0`.  Every branch retains literal
+`H0`, `H1`, certified `F`, and the exact retained equality.  One
+`parameters.epsilon` appears in the supplied coverage bound, coverage series,
+selected-close product, and local-mass factor.
+
+The aggregate is a sum of individual extended integrals, not an asserted
+integral of a finite sum.  No full-integrand measurability, integrability, or
+sum-integral interchange is proved.  No uniform exponent, output count,
+scalar absorption, epsilon rate, outer `H0` sum, allowed-edge multiplier,
+all-forest identification, molecule, branch certificate, full equation
+(5.79), printed equation (5.81), complete equation (5.82), Proposition 5.18,
+or Theorem 1 is obtained.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestPreAbsorption.lean`
+is frozen at 570 lines and 26022 bytes with SHA-256
+`a0954599e4471fef78bcd5f55bc606605b6a107d01baadef0a84a81ba9354232`.
+Its sole direct import is the selected-forest local-mass module.  It has six
+public and three private declarations; exactly the six public names enter both
+registries in source order.

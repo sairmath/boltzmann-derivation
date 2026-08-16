@@ -7291,3 +7291,53 @@ the Penrose identity (5.20); the right selected-close factor in equation
 and is 928 lines and 42200 bytes.  Its two direct imports are the canonical-
 `H0` restricted-majorant locality and initial-close-union spatial-density
 modules.  It has four public and thirty-four private declarations.
+
+## The selected-forest pre-absorption aggregate retains its branch powers
+
+The six public declarations in
+`Proposition518Equation579H0SelectedForestPreAbsorption` are proved Lean
+definitions or theorems and add no project axiom.  Three proof helpers remain
+private and absent from both registries.  The sole direct import is the
+selected-forest local-mass module; its dependency closure already supplies the
+equation-(3.16) initial-density bridge.
+
+`equation579H0LocalAmbientSeriesRealCoefficient_eq_fAZeroTensor_mul_coverageToReal`
+uses a supplied `Proposition325Equation316` premise to identify the corrected
+local coefficient with the finite real product of `data.fA 0` on `H0` times
+the native coverage coefficient's `toReal`.  The tensor carrier is explicitly
+specialized to `H0`; this is a Lean implementation choice, not a claim that
+the paper's unsubscripted `H` equals `H0`.
+
+For fixed `H0`, `H1`, certified output `F`, and exact retained proof
+`h0Candidate F = H0`, the branch theorem consumes `0 < d`, a supplied
+`AESpatialDensityBound` for the initial density, and the pointwise native
+coverage bound motivated by equation (5.80).  It uses the same
+`parameters.epsilon` in that premise, the local coefficient, the selected
+non-strict close product, and the closed-ball mass.  Its right side retains
+the coverage power indexed by `|H1|` and one local-mass power per literal
+selected edge.
+
+`equation579H0SelectedPreAbsorptionIntegralSum` is exactly the two finite
+dependent sums of the individual branch `lintegral` values.  It is not the
+integral of a finite sum.  The companion mixed-power definition uses the same
+`H1`, certified-output, and exact-retained filters.  The aggregate inequality
+lifts the fixed-branch direction termwise through those finite sums; it makes
+no aggregate-to-termwise inference.  The final theorem exposes the same
+fixed-branch estimate with the literal real `f^A(0)` tensor under equation
+(3.16).
+
+No coverage estimate, spatial-density bound, epsilon threshold, uniform
+exponent, output count, scalar absorption, or rate is constructed.  No
+measurability or integrability of the complete branch integrand and no
+sum-integral interchange is proved.  There is no outer `H0` sum, allowed-edge
+factor, full multiplier, cancellation, all-forest identification, molecule,
+configuration map, or retained-branch certificate.  The module proves no
+full equation (5.79), printed equation (5.81), complete equation (5.82),
+Proposition 5.18, zero-time estimate, or Theorem 1.
+
+The source map is equation (3.16), printed page 34; equations (5.79)--(5.80),
+printed page 55; and only the pre-absorption route toward equations
+(5.81)--(5.82), printed page 56.  The source has SHA-256
+`a0954599e4471fef78bcd5f55bc606605b6a107d01baadef0a84a81ba9354232`
+and is 570 lines and 26022 bytes.  It has one direct import, six public
+declarations, and three private declarations.
