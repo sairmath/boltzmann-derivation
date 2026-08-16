@@ -3631,3 +3631,46 @@ frozen at 253 lines and 12859 bytes with SHA-256
 `6101e5e288926e232706a45c75d1fe77961158ef7216b90b1bd2ee927bc731a9`.
 It has two direct imports, six public declarations, and no private
 declaration; all six public names enter both registries.
+
+### Physical events for the concrete unordered Penrose output
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Proposition 5.18, equations (5.72)--(5.73), printed page 54 | `Boltzmann.Estimates.equation579UnorderedPenroseEdgeDistance`, `Boltzmann.Estimates.equation579UnorderedPenroseCloseEvent`, `Boltzmann.Estimates.equation579UnorderedPenrosePrintedFarEvent` | On the already constructed non-diagonal unordered complement edge, evaluates the distance of the two position projections and defines exactly the non-strict close relation `distance <= epsilon` and printed non-strict far relation `epsilon <= distance`. |
+| Equations (5.76)--(5.79), printed page 55, for one concrete certified Penrose output | `Boltzmann.Estimates.equation579UnorderedPenroseFixedMultiplier_ae_eq_printedPhysicalFactors` | For positive epsilon, identifies the fixed multiplier almost everywhere with the unchanged sign `(-1)^(H1.card + selected.card)`, the exact selected-close product, and the exact allowed printed-far product.  The edge carrier, specification, selection, forbidden set, and allowed set are the committed concrete construction, not new abstract premises. |
+
+The theorem quantifies the literal retained subset `H1` and then one output
+certified to lie in the concrete specification's finite range.  Epsilon and
+its positivity proof follow.  There is no arbitrary `Edge`, `Forest`, `E`,
+whole-edge realization, or `PenroseMapSpecification` argument, and no extra
+dimension or particle-number bound.  Empty finite products retain their
+ordinary unit values.
+
+The almost-everywhere conclusion is exact and necessary.  At contact,
+`1 - indicator(distance <= epsilon)` is zero while the printed
+`indicator(epsilon <= distance)` is one, so the corresponding pointwise
+identity is false.  The proof uses positivity of epsilon and the existing
+contact-sphere null theorem, then takes the finite intersection over the
+allowed edges.  It does not replace either printed non-strict relation by a
+strict one.
+
+The paper uses position variables `x` in (5.72)--(5.73) and phase variables
+`z` in the page-55 formulas.  Lean uses the position projection of the full
+`PaperConfiguration`; the bridge records but does not settle that notation
+ambiguity.  It likewise does not assert that the paper chose unordered
+pairs, the construction's noncanonical order, internal threshold, or finite
+selection-range representation.
+
+This entry historicalizes the previous project-level absence of concrete
+physical selected/allowed factors.  It does not identify their product with
+`Molecule.initialLinkFactor`, select a paper `L2`, construct the external,
+cross, or tensor factors, decide `H = H0` or `H = H1`, sum over outputs or
+retained subsets, or connect one signed term to the actual initial cumulant.
+No full (5.79), Proposition 5.18, layer-zero analytic bound, zero-time rate,
+Main endpoint, or Theorem 1 follows.
+
+The source is frozen at 285 lines and 13183 bytes with SHA-256
+`abd029cac141b7b5b571d7036676ca68e2ada6f8f28111336286cfb2a183e0b1`.
+It has three direct imports, four public declarations, and seven private
+implementation declarations; only the four public names enter the
+registries.

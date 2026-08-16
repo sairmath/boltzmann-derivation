@@ -15,37 +15,42 @@ module path and namespace substituted for its old `HardSphere` example.
 
 ### Current checkpoint and verification status
 
-The current source checkpoint descends directly from the clean verified
-predecessor `414c9297be681daae83c5503a497aae564468eb0`
-(`Add the unordered Penrose construction`).  The checkpoint commit cannot
+The current integration descends directly from the clean verified predecessor
+`f3e8b8d0cf17c991f13e6908e5d40d7abba55f56`
+(`Expose the layer-zero cumulant boundary`).  The new checkpoint commit cannot
 truthfully record its own not-yet-known hash; after checkout, obtain the
 authoritative current hash with `git log -1 --oneline`.  The former starting
 point `32b9f28` is historical and is no longer a continuation point.
 
 This exact nine-path checkpoint adds the frozen source
-`Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean`,
+`Boltzmann/Estimates/Proposition518Equation579UnorderedPenrosePhysicalFactors.lean`,
 SHA-256
-`6101e5e288926e232706a45c75d1fe77961158ef7216b90b1bd2ee927bc731a9`,
-253 lines and 12859 bytes, together with its umbrella import, six public
-registrations, four audit-document updates, and this handoff update.  On that
-exact staged index, the root-owned single full verification passed with:
+`abd029cac141b7b5b571d7036676ca68e2ada6f8f28111336286cfb2a183e0b1`,
+285 lines and 13183 bytes, together with its umbrella import, four public
+registrations, four audit-document updates, and this handoff update.
 
-- 9,370 build jobs;
-- 714 umbrella modules and 715 trust-audited Lean files;
-- a 714-module/1,348-internal-edge import DAG;
-- 4,761 axiom-audited declarations using only `Classical.choice`,
+On that exact staged index, the root-owned single full verification passed
+with:
+
+- 9,371 build jobs;
+- 715 umbrella modules and 716 trust-audited Lean files;
+- a 715-module/1,351-internal-edge import DAG;
+- 4,765 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 6,914 blueprint declarations;
+- 6,918 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
 - a clean generated/dependency gate 10.
 
-This record is authoritative only together with that single staged
-verification run; it is not inferred from source-local checks.
+These counts are the result of that single staged full verification run, not
+an inference from the predecessor or from source-local checks.
 
 The immediate predecessor milestones leading into this checkpoint are:
 
+- `f3e8b8d` -- expose the complete Proposition-3.25 layer-zero cumulant
+  aggregate, its conditional initial-series representation, and the exact
+  analytic-bound iff;
 - `414c929` -- construct the explicit unordered Penrose specification and
   prove its forest, support, and acyclicity properties;
 - `6bd6156` -- add the conditional whole-edge Penrose support carrier and
@@ -94,7 +99,11 @@ of printed pages 54--56:
    equality with the truncated correlation from (3.15)/(3.18), an explicit
    almost-everywhere exact/truncated boundary, conditional transport to the
    literal initial series, and an iff between the two corresponding
-   equation-(1.18) analytic boundaries.
+   equation-(1.18) analytic boundaries;
+10. the concrete unordered position distance, non-strict close and printed
+    non-strict far events, and an almost-everywhere equality identifying one
+    certified fixed multiplier with its exact sign, selected-close product,
+    and allowed printed-far product.
 
 The eighth item removes the former realization, specification, and forest
 premises under one visible implementation convention.  It does not prove
@@ -102,8 +111,11 @@ that the paper chose unordered pairs, the induced noncanonical `Fin` order,
 the internal `Lambda`, or this finite selection range, and the range is not
 claimed to enumerate all forests.  The ninth item closes only a conditional
 aggregate representation seam: its almost-everywhere exact/truncated match
-and both analytic bounds remain unproved.  None of these checkpoints proves
-Proposition 5.18 or the zero-time analytic bound.
+and both analytic bounds remain unproved.  The tenth item removes the
+abstract physical-event premise for one concrete certified output, but only
+at almost-everywhere strength and without constructing the remaining fixed
+summand or cumulant.  None of these checkpoints proves Proposition 5.18 or
+the zero-time analytic bound.
 
 ### Exact remaining blockers
 
@@ -117,17 +129,23 @@ Proposition 5.18 or the zero-time analytic bound.
    selection range is not proved to enumerate all forests.  It does not
    select the paper's `L2` or prove the final no-isolated-ambient-vertex
    forest property.  The singleton/no-isolated conflict remains.
-3. The selected graph has not been connected to the physical initial-link
-   event product, the paper's `L2`, its allowed-edge product, the signed sum
-   over Penrose outputs and retained subsets, or the actual initial cumulant.
-   Absolute-value majorants do not recover these signs or cancellations.
+3. For one certified concrete output, the selected and allowed products are
+   now specialized to the non-strict physical close/far events and the fixed
+   multiplier is almost everywhere their exact signed product.  This has not
+   been identified with `Molecule.initialLinkFactor`, the paper's `L2`, the
+   external/cross/tensor factors, the signed sum over outputs and retained
+   subsets, or the actual initial cumulant.  Absolute-value majorants do not
+   recover those missing identifications or cancellations.
 4. Equation (5.79) prints an unsubscripted tensor carrier `H`, whereas (5.82)
    prints `H0`.  The new canonical `H0` does not justify a silent choice
    `H = H0` or `H = H1`.  The external factor also still reads the full
    configuration rather than a proved `z_H0` restriction.
-5. The contact-equality seam is closed only almost everywhere and under
-   integrals.  The printed non-strict pointwise relation remains multivalued
-   at contact.
+5. The concrete multiplier theorem closes the contact-equality seam only
+   almost everywhere: the strict Boolean complement of the close event and
+   the printed non-strict far event disagree at exact contact.  The printed
+   pointwise relation remains multivalued there, and the page-54 `x` versus
+   page-55 `z` notation is represented by, not proved equivalent to, the
+   position projection of the full phase configuration.
 6. The scalar route uses the corrected close-union estimate and fixed
    polylogarithmic absorption rather than asserting the problematic printed
    comparison in (5.81).  The empty branch bypasses rather than repairs the
@@ -146,28 +164,26 @@ Proposition 5.18 or the zero-time analytic bound.
 
 The next premise-removing milestone is an actual fixed-summand/cumulant
 consumer, not a theorem obtained by merely substituting
-`H := h0Candidate` in the two-carrier magnitude bound.
-
-In ignored scratch first, specialize the generic selected-event and
-allowed-edge products of the concrete specification to the physical
-initial-link contact factors through the established almost-everywhere
-boundary convention and the exact graph-edge product equivalence.  Then
-assemble the finite signed sum over concrete outputs and retained subsets
-satisfying the canonical `H0` relation, and prove its exact relationship to
-the actual layer-zero cumulant before taking an absolute-value majorant.  The
-next milestone should be this genuine fixed-summand/cumulant consumer, not an
-`H := h0Candidate` specialization.
+`H := h0Candidate` in the two-carrier magnitude bound.  The selected and
+allowed physical products for one concrete output are now available, so the
+next scratch should combine that AE multiplier with the literal external,
+cross, and tensor factors and the canonical `H0` relation, then assemble the
+finite signed sum over concrete outputs and retained subsets.  Its target is
+an exact relationship to the actual layer-zero cumulant before any
+absolute-value majorant is taken.
 
 The consumer must retain the paper's unresolved tensor-carrier choice as a
 visible equality or representation premise, preserve the full configuration
 dependence until a restriction theorem is proved, and use the contact
-convention only at its established almost-everywhere/integral strength.  If
-the physical-event or signed-cumulant construction remains blocked, record
-that exact obstruction and continue independently with the all-dimensional
-cover or a genuine proof of the explicit layer-zero truncation match rather
-than adding another aggregate representation wrapper.  The aggregate-to-
-series seam is now frozen; the termwise signed equation-(5.79) representation
-and its analytic estimate are not.
+convention only at its established almost-everywhere/integral strength.  It
+must not identify the event product with `Molecule.initialLinkFactor` without
+an explicit bridge.  If the signed-cumulant construction remains blocked,
+record that exact obstruction and continue independently with the
+all-dimensional cover or a genuine proof of the explicit layer-zero
+truncation match rather than adding another aggregate representation wrapper.
+The aggregate-to-series and one-output physical-factor seams are now frozen;
+the full termwise signed equation-(5.79) representation and its analytic
+estimate are not.
 
 ## 1. Exact starting point
 

@@ -4892,3 +4892,43 @@ SHA-256
 and is 253 lines and 12859 bytes.  It has two direct imports, six public
 declarations, and no private declaration; only the public declarations are
 registered.
+
+## The concrete physical-factor bridge adds only explicit epsilon positivity
+
+The four declarations in
+`Proposition518Equation579UnorderedPenrosePhysicalFactors` are ordinary
+definitions and a proved almost-everywhere equality.  They add no project
+axiom or trust-ledger assumption.  The edge carrier, possible-edge finset,
+Penrose specification, selected and forbidden sets, and certified output
+type are the already constructed concrete unordered objects.  No arbitrary
+edge realization, forest semantics, or specification premise is reintroduced.
+
+The public equality takes, in order, a literal `H1`, one certified output in
+that concrete finite range, epsilon, and the explicit hypothesis
+`0 < epsilon`.  Positivity is used only to make each fixed positive-radius
+contact sphere null.  No hidden dimension, particle-number, measurability,
+summability, convergence, normalization, or smallness assumption is added;
+empty selected and allowed finsets are handled by their unit products.
+
+The conclusion is deliberately almost everywhere.  It does not assume or
+prove the false pointwise equality between the strict complement of
+`distance <= epsilon` and the printed relation `epsilon <= distance` at
+contact.  Nor does it alter either relation.  The paper's switch from
+position variables `x` on printed page 54 to phase variables `z` on printed
+page 55 is represented by applying the position projection to a full
+`PaperConfiguration`; no assertion that this is the uniquely intended paper
+reading is accepted.
+
+The checkpoint does not assume that the concrete unordered convention,
+noncanonical order, internal threshold, or selection range is the paper's
+choice.  It supplies no equality with `Molecule.initialLinkFactor`, paper
+`L2`, no-isolated property, tensor-carrier identification, external or cross
+factor, signed carrier sum, termwise cumulant formula, analytic estimate,
+Proposition 5.18, threshold, zero-time conclusion, or Theorem 1.  Those remain
+ordinary proof obligations.
+
+The source has SHA-256
+`abd029cac141b7b5b571d7036676ca68e2ada6f8f28111336286cfb2a183e0b1`
+and is 285 lines and 13183 bytes.  It has three direct imports, four public
+declarations, and seven private implementation declarations; only the public
+declarations are registered.
