@@ -15375,3 +15375,47 @@ counts are 9,413 build jobs, 757 umbrella modules, 758 trust-audited Lean
 files, a 757-module/1,428-internal-edge DAG, 4,917 axiom declarations, and
 7,070 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: feed the global concrete-signed representation to zero time
+
+The new Main source
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantConcreteSignedTerminal.lean`
+composes the representation bridge with the finite canonical-`H0`
+count-plus-power endpoint.  It replaces the family of supplied
+`RepresentationAt` premises for nonempty current targets by one supplied
+global `Proposition518Equation579ConcreteSignedCumulantRepresentation`.
+
+That global premise is stronger: it quantifies over every admissible sector
+and every target, including the empty target.  Because it is independent of
+the current sector, it is placed after the solution and Maxwellian premises
+and before the sector binder.  The endpoint keeps `1 <= s` explicit, while
+the logarithmic range and dimension compatibility derive
+`s <= parameters.A 0` for the representation bridge.
+
+The canonical coefficient uses the explicit implementation specialization
+`H = H0`, without claiming that equation (5.79) identifies those carriers.
+The same `parameters.epsilon` is used by the representation, molecule
+majorant, excluded-overlap estimate, and the count-plus-power conclusion.
+
+The global representation, bottom-forest source family, paper solution, and
+Maxwellian estimate remain supplied rather than constructed.  The proof
+projects termwise data toward the consumer and infers no termwise equality
+from an aggregate identity.  The exact branch count is finite but not proved
+epsilon-small, so the conclusion is not a decaying zero-time rate.  No
+complete equation (5.82), Proposition 5.18, full paper rate, or Theorem 1 is
+proved.
+
+The source map is equation (3.16), printed page 34; equations (5.79)--(5.82),
+printed pages 55--56; and the Step-5 excluded-overlap estimate, printed page
+62.  The source SHA-256 is
+`7d718f6046c692bf54ef86e3a00ebe1688f7e05430ce230492f1703e9611b7e0`;
+the file has 131 lines and 6840 bytes, two direct imports, one public
+declaration, and no private declaration.  Exactly the public name enters both
+registries.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `96aac9b78c1a310232c38eec9b60980016fb2c55`.  Its projected
+counts are 9,414 build jobs, 758 umbrella modules, 759 trust-audited Lean
+files, a 758-module/1,430-internal-edge DAG, 4,918 axiom declarations, and
+7,071 blueprint declarations.  These remain projections until the root-owned
+staged full verification.

@@ -16,33 +16,32 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`aa4237ada1013dc57a578d003dcbce7a5af2ba7f`
-(`Bound the cumulant majorant integral`).  The authoritative source and its
-eight integration companions form an exact staged verified checkpoint.  No
-current checkpoint commit exists.
+`96aac9b78c1a310232c38eec9b60980016fb2c55`
+(`Bridge canonical H0 cumulant representations`).  The authoritative source
+and its eight integration companions form an exact staged verified checkpoint.
+No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge.lean`,
+`Boltzmann/Main/Proposition518Equation579H0FAZeroCumulantConcreteSignedTerminal.lean`,
 SHA-256
-`552863741621eed7d6365670d439253f21637fe189f86b7582193b31a6793c6b`,
-131 lines and 6089 bytes.  Its two direct imports are the existing
-concrete-signed `H0` cumulant boundary and canonical-`H0` cumulant magnitude
-consumer.
+`7d718f6046c692bf54ef86e3a00ebe1688f7e05430ce230492f1703e9611b7e0`,
+131 lines and 6840 bytes.  Its two direct imports are the finite canonical-
+`H0` majorant-integral module and the canonical-`H0` representation bridge.
 
-It has three public declarations and no private declaration.  Exactly the
-three public names enter the declaration and axiom registries in source order.
-The other checkpoint paths are the generated umbrella, those two registries,
-the four chronological documentation ledgers, and this handoff.
+It has one public declaration and no private declaration.  Exactly that public
+name enters the declaration and axiom registries.  The other checkpoint paths
+are the generated umbrella, those two registries, the four chronological
+documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,413 build jobs;
-- 757 umbrella modules and 758 trust-audited Lean files;
-- a 757-module/1,428-internal-edge import DAG;
-- 4,917 axiom-audited declarations using only
+- 9,414 build jobs;
+- 758 umbrella modules and 759 trust-audited Lean files;
+- a 758-module/1,430-internal-edge import DAG;
+- 4,918 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,070 blueprint declarations;
+- 7,071 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,25 +53,24 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The first theorem is an exact one-target equivalence between `RepresentationAt`
-and nonemptiness plus the actual restricted-cumulant identity for the concrete
-canonical-`H0` Penrose sum.  It makes the implementation specialization
-`H = H0` explicit: equation (5.79), printed page 55, displays `H`, while
-equation (5.82), printed page 56, displays `H0`.  It does not claim that the
-paper identifies those carriers.
+The theorem replaces the endpoint's family of nonempty-target representations
+by one supplied stronger global concrete-signed predicate.  That premise is
+placed after the paper solution and Maxwellian estimate but before the sector
+binder because it quantifies over all admissible sectors and every target,
+including the empty target.
 
-The supplied global concrete-signed predicate is stronger: it ranges over all
-admissible sectors and all targets, including the empty target.  One theorem
-projects it to a requested nonempty target and derives `1 <= s` from
-nonemptiness while retaining `s <= parameters.A 0`; another packages all
-nonempty targets in one fixed upper-capped sector.  Their conclusions do not
-remove the global premise's empty-target or other-sector obligations.
+The endpoint retains `1 <= s` explicitly.  Its logarithmic range and dimension
+compatibility derive `s <= parameters.A 0`, allowing the representation bridge
+to supply every nonempty target.  The canonical coefficient uses the explicit
+implementation choice `H = H0`, and the same `parameters.epsilon` occurs in
+the representation, majorant, overlap estimate, and count-plus-power result.
 
-The module constructs no representation inhabitant, proves no factorization
-through the restricted configuration, and gives no completeness theorem for
-the certified output range as all paper forests.  It constructs no `L1` or
-`L1 union L2`, validates no equation (5.81), and proves no complete equation
-(5.82), Proposition 5.18, zero-time rate, full paper rate, or Theorem 1.
+The source map is equation (3.16), printed page 34; equations (5.79)--(5.82),
+printed pages 55--56; and the Step-5 excluded-overlap estimate, printed page
+62.  No representation or source family is constructed, and no termwise fact
+is inferred from an aggregate equality.  The count is finite but not proved
+epsilon-small, so this is no decaying zero-time rate.  The module proves no
+complete equation (5.82), Proposition 5.18, full paper rate, or Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
