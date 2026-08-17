@@ -16093,3 +16093,40 @@ are build 9,428, umbrella 772, trust 773, DAG 772 modules/1,457 internal
 edges, 4,971 axiom declarations, 7,124 blueprint declarations, English 16,
 and documentation links 16 files/11 local links.  They remain projections
 until the root-owned staged full verification.
+
+## 2026-08-16: all nonempty selected targets inherit one cumulant rate
+
+Added
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestAllH0Rate.lean`.
+It intersects the committed fixed-scale per-target integration threshold with
+the all-target mixed-power threshold, preserving one epsilon and the exact
+finite nonempty-`H0` filter.  It then composes that scalar inequality with the
+actual-cumulant integral seam, first under a supplied forward representation
+family and then under the stronger global concrete-signed premise.
+
+The fixed dimension, scale, finite density cap, dimension hypothesis, target
+power, and both strict exponent bounds occur before the threshold.  Later
+parameters, data, logarithmically capped sector, and supplied AE density bound
+use the same `parameters.epsilon`.  The actual gap theorem retains `hEmpty`,
+equation (3.16), and the nonempty representation family; the global adapter
+derives its sector bound internally.
+
+The source map is equations (3.15)--(3.16), printed page 34, equations
+(5.79)--(5.80), printed page 55, the corrected route toward equations
+(5.81)--(5.82), printed page 56, and the imported page-62 scalar and
+full/local infrastructure.  The theorem does not assume the target exponent
+positive, supply a uniform-in-`rho` threshold, construct any premise, reverse
+an aggregate bound, interchange an infinite sum and integral, or prove a
+zero-time, excluded-overlap, full-equation, Proposition-5.18, `B0`, or
+Theorem-1 conclusion.
+
+The authoritative source SHA-256 is
+`61e9d854553dac2f79a3d3245c09921f17f471ebad0def87eef814b7cb19f220`;
+the file has 206 lines and 10552 bytes, three imports, three public theorems,
+and no private declaration.  This pending exact-nine-path unstaged
+integration descends from clean verified commit
+`c747669236eb17d9c7d299830128d70ee780ac87`.  Projected counts are build
+9,429, umbrella 773, trust 774, DAG 773 modules/1,460 internal edges, 4,974
+axiom declarations, 7,127 blueprint declarations, English 16, and links 16
+files/11 local links.  They remain projections until the root-owned staged
+full verification.

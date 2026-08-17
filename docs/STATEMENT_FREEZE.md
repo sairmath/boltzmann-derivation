@@ -6180,6 +6180,45 @@ The source has 249 lines and 11739 bytes, with two imports, three public
 theorems, and three private declarations.  Exactly the public three enter
 both registries in source order; all private declarations remain absent.
 
+## Proposition 5.18 all-target selected-forest cumulant rate
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestAllH0Rate.lean`.
+Its exact direct imports, in order, are the Estimates all-target mixed-power
+module, the Main actual-cumulant integral module, and the Main fixed-scale
+pre-absorption threshold module.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Main.exists_pos_sum_nonemptyH0_equation579H0SelectedPreAbsorptionIntegralSum_le_epsilonPower_fixedScales`;
+- `Boltzmann.Main.exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_fixedScales`;
+- `Boltzmann.Main.exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_concreteSigned_fixedScales`.
+
+All three signatures freeze `d`, `L`, finite `rho`, `2 <= d`, `targetRate`,
+`targetRate < initialLinkUpsilon d`, and `targetRate < d` before the positive
+threshold.  Later parameters, dimension and scale equalities, epsilon bound,
+data, sector and log cap, and the AE density bound use exactly the same
+epsilon.  The scalar endpoint retains the finite nonempty-`H0` filter.  The
+actual endpoints additionally freeze `hEmpty`, equation (3.16), and either a
+forward nonempty-target representation family or the stronger global
+concrete-signed representation; the latter's sector bound is derived inside
+the proof.
+
+No target positivity or uniformity in `rho` is frozen.  No premise is
+constructed, no aggregate estimate is reversed, and no infinite
+sum--integral interchange, `2^s` loss, excluded-overlap or zero-time estimate,
+full equation (5.78), full equation (5.79), printed equation (5.81), complete
+equation (5.82), Proposition 5.18, `B0`, or Theorem 1 is frozen.  The source
+map is equations (3.15)--(3.16), printed page 34, equations (5.79)--(5.80),
+printed page 55, the corrected route toward equations (5.81)--(5.82), printed
+page 56, and the page-62 scalar and full/local infrastructure.
+
+Review evidence dated 2026-08-16 is SHA-256
+`61e9d854553dac2f79a3d3245c09921f17f471ebad0def87eef814b7cb19f220`.
+The source has 206 lines and 10552 bytes, with three imports, three public
+theorems, and no private declaration.  Exactly the public three enter both
+registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

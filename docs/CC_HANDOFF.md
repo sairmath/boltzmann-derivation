@@ -16,31 +16,31 @@ its older example.
 
 The current exact-nine-path staged integration descends directly
 from clean verified predecessor
-`35be5f9ac6409da6939c742697be13b0e1d8bf1c`
-(`Expose selected majorant measurability`).  It adds one source and its
+`c747669236eb17d9c7d299830128d70ee780ac87`
+(`Control the selected forest cumulant layer`).  It adds one source and its
 umbrella import, updates both declaration registries and the four English
 ledgers, and updates this handoff.  The index contains exactly those nine
 paths, the working tree is clean, and no checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579H0SelectedForestCumulantIntegral.lean`,
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestAllH0Rate.lean`,
 SHA-256
-`b4295ec6ba560a846900c05958ab7d622f987ce83606adf2f862f74595bb1efa`,
-249 lines and 11739 bytes.  Its exact direct imports, in order, are the
-selected-aggregate `lintegral` module and the tensor-ambient representation
-bridge.  It has three public theorems and three private declarations.  The
-public names enter both registries in source order; no private name enters
-either registry.
+`61e9d854553dac2f79a3d3245c09921f17f471ebad0def87eef814b7cb19f220`,
+206 lines and 10552 bytes.  Its exact direct imports, in order, are the
+all-target mixed-power module, the actual-cumulant integral module, and the
+fixed-scale pre-absorption threshold module.  It has three public theorems
+and no private declaration.  The public names enter both registries in source
+order.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,428 build jobs;
-- 772 umbrella modules and 773 trust-audited Lean files;
-- a 772-module/1,457-internal-edge import DAG;
-- 4,971 axiom-audited declarations using only `Classical.choice`,
+- 9,429 build jobs;
+- 773 umbrella modules and 774 trust-audited Lean files;
+- a 773-module/1,460-internal-edge import DAG;
+- 4,974 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,124 blueprint declarations;
+- 7,127 blueprint declarations;
 - the English check on 16 files;
 - and the documentation-link check on 16 files and 11 local links.
 
@@ -52,28 +52,30 @@ second full verification merely to reproduce these measurements.
 
 ### Current Proposition-5.18 frontier
 
-At one fixed nonempty target, the first public theorem consumes a supplied
-forward `RepresentationAt` and equation (3.16) to bound the full-configuration
-actual cumulant integral by the exact finite selected-forest pre-absorption
-sum.  It retains the literal restriction to `H0`, makes the explicit Lean
-choice `H = H0`, and uses the same `parameters.epsilon` throughout.
+The first public theorem intersects the fixed-scale per-target integration
+threshold with the all-nonempty-target mixed-power threshold.  The fixed
+dimension, scale, finite `rho`, dimension hypothesis, target exponent, and
+its strict upper bounds by `initialLinkUpsilon d` and `d` all precede the
+positive threshold.  Later parameters, data, logarithmically capped sector,
+and supplied AE spatial-density bound use one unchanged
+`parameters.epsilon`.  The result is the exact finite nonempty-`H0` sum with
+no `2^s` loss.
 
-The second theorem uses the exact empty-cumulant convention and supplied
-representations for every nonempty target.  The committed self-`H0`
-selected-majorant measurability seam justifies the finite
-`lintegral_finsetSum'`, producing exactly the finite outer sum of target
-integral sums with no caller measurability premise and no `2^s` loss.  The
-third theorem projects the stronger global concrete-signed representation to
-that family while retaining the explicit upper-sector bound.
+The second theorem composes this scalar bound with the actual-cumulant
+integral seam, retaining `hEmpty`, equation (3.16), and supplied forward
+representations at every nonempty target.  The third theorem replaces that
+family by the stronger global concrete-signed premise and derives the
+fixed-sector upper bound from the logarithmic cap.
 
 The source map is equations (3.15)--(3.16), printed page 34, equations
 (5.79)--(5.80), printed page 55, the corrected route toward equations
 (5.81)--(5.82), printed page 56, and the imported page-62 full/local product
-split.  No declaration constructs a representation, reverses an aggregate
-bound, interchanges an infinite sum with an integral, compresses the finite
-target sum, or proves finiteness, a threshold, a rate, a zero-time or
-excluded-overlap bound, full equation (5.79), printed equation (5.81),
-complete equation (5.82), Proposition 5.18, `B0`, or Theorem 1.
+split and scalar absorber.  Positivity of the target exponent is not assumed,
+so decay is not asserted; the threshold depends on `rho`.  No declaration
+constructs a premise, reverses an aggregate bound, interchanges an infinite
+sum with an integral, or proves an excluded-overlap or zero-time estimate,
+full equation (5.78), full equation (5.79), printed equation (5.81), complete
+equation (5.82), Proposition 5.18, `B0`, or Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
