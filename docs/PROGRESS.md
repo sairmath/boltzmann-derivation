@@ -17313,3 +17313,65 @@ jobs, 797 umbrella modules, 798 trust files, a 797-module/1,498-edge DAG,
 axiom declarations, 7,247 blueprint declarations, English 16, and links 16
 files/11 local links.  The projected counts remain pending until the
 root-owned staged full verification.
+
+## 2026-08-17: split the main-estimate context at the exact-root-fiber boundary
+
+Added
+`Boltzmann/Estimates/Proposition325ExactRootFiberMainEstimateContextBoundary.lean`.
+The module directly imports `Boltzmann.Estimates.Main` and
+`Boltzmann.Molecule.Proposition325ExactRootFiberFormula`.  It exposes nine
+public declarations and has no private declaration.
+
+`MainEstimateCommonContext` retains exactly the parameter, dimension,
+weight, constant-sequence, solution, and complete dependency fields shared by
+both representations.  The legacy and exact payload structures then carry
+their own class enumerations and integral realizations, with each integral
+package depending on the same common `data.fA` and on its corresponding class
+package.
+
+The existing flat `MainEstimateContext` is proved genuinely equivalent to
+the dependent sigma of a common context and its legacy payload.  This is a
+lossless record decomposition.  The separate legacy-payload-to-exact map is
+not an equivalence: it conditionally restricts already supplied global class
+and integral packages and has no exact-to-global converse.
+
+The exact payload preserves every query carrier.  Regular `F` is indexed by
+all literal `H subset [A_ell]`; `FError` uses
+`1 <= s <= A_ell` at `[s]`; and `FTruncationError` uses the terminal range
+`1 <= s <= A_L` at `[s]` for every positive layer.  No monotonicity of `A`
+or replacement of `A_L` by `A_ell` is used.
+
+`ExactRootFiberMainEstimateContext` and
+`ExactRootFiberProposition325Data` package the exact dependent fields.  The
+two final bridges send a supplied legacy context and legacy formula proof to
+that exact package.  The common parameters, dependency data, initial density
+fields, paper-configuration carriers, and integral dependencies are retained
+definitionally.  Every returned exact object still requires the
+corresponding legacy payload or proof.
+
+The separate representation-neutral consumer view is not duplicated and is
+not a complete formula package.  This milestone does not migrate
+`MainEstimates`, the positive-time context family, or page-62 consumers.  It
+constructs no exact package from common or molecule data alone, no existence
+inhabitant, and no Proposition 5.18 result, analytic rate, or Theorem 1
+result.
+
+The source map is Proposition 3.25 and equations (3.14)--(3.20) on printed
+pages 33--34 and the shared-context motivation in the final assembly on
+printed page 62.
+
+The frozen source SHA-256 is
+`5f7214b86cf5b9852127463c57d3c3e7ec21b6b36decdd661f8e4e2be620db57`;
+the file has 163 lines and 7017 bytes, two direct imports, nine public
+declarations, and no private declaration.  Exactly the public declarations
+enter both registries once in source order.
+
+The clean verified predecessor is
+`c492bd3eaa382ada66b3d3c282363de47576c464`, with actual counts 9,454 build
+jobs, 798 umbrella modules, 799 trust files, a 798-module/1,499-edge DAG,
+5,094 axiom declarations, 7,247 blueprint declarations, English 16, and
+links 16 files/11 local links.  This static integration projects 9,455 build
+jobs, 799 umbrella modules, 800 trust files, a 799-module/1,501-edge DAG,
+5,103 axiom declarations, 7,256 blueprint declarations, English 16, and
+links 16 files/11 local links.  The projected counts remain pending until
+the root-owned staged full verification.
