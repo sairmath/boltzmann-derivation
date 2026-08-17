@@ -16360,3 +16360,48 @@ Static integration checks project 9,435 build jobs, 779 umbrella modules,
 declarations, 7,163 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-17: define the canonical finite-carrier equation-(5.70) target
+
+Added
+`Boltzmann/Main/Proposition518Equation570CanonicalFiniteCorrelationTarget.lean`.
+The module pulls the existing real zero-time correlation on the canonical
+`Fin s` sector back to every finite natural-number carrier through its
+deterministic increasing enumeration.  The definition is total on every
+finite `Q`, while its paper-facing use remains restricted to
+`Q.card <= parameters.A 0`.
+
+On the literal `paperParticleLabelSet s`, the increasing enumeration agrees
+pointwise with the existing one-based paper coordinates.  Under a supplied
+`MatchesOriginalFlow` witness, a separate theorem identifies the
+`ENNReal.ofReal` image of this literal-carrier target almost everywhere with
+the complete zero-time initial factorial series.  The second theorem retains
+the existing AE strength and is not promoted to a pointwise identity.
+
+Arbitrary finite-carrier equivalences introduce coordinate permutations.  A
+new public cross-`Fin` predicate states exactly the required zero-time
+correlation equivariance; conditional on it, the canonical target is natural
+under every label-carrier equivalence.  The predicate itself is not
+constructed from density symmetry or the original-flow API.
+
+No theorem proves `target empty = 1`; the dependency override still requires
+that normalization separately.  The module constructs no raw Penrose family,
+bounded expansion, ambient lift, or locality theorem, and does not discharge
+the equation-(3.15) compatibility condition.  The source map is equation
+(1.11), printed page 5; equation (5.70), printed page 54; and equations
+(5.74)--(5.79), printed page 55.  No unconditional full equation (5.79),
+printed equation (5.81), complete equation (5.82), Proposition 5.18,
+estimate, rate, or Theorem 1 follows.
+
+The source SHA-256 is
+`05ea9c765b327050f4b31889a91296d00b4e029f6bc8f621c0a9a89d6c9876a2`;
+the file has 238 lines and 11071 bytes, with one direct import, five public
+declarations, and five private declarations.  Exactly the public five enter
+both registries in source order; the private transport mechanics enter
+neither.
+
+Static integration checks project 9,436 build jobs, 780 umbrella modules,
+781 trust-audited Lean files, a 780-module/1,470-edge DAG, 5,015 axiom
+declarations, 7,168 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.

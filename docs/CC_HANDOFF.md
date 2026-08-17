@@ -5,7 +5,7 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## 0. Current superseding update (2026-08-16)
+## 0. Current superseding update (2026-08-17)
 
 This section supersedes every later checkpoint description.  Sections 0A and
 1--9 remain historical records.  Section 2 remains binding, and Section 10
@@ -16,30 +16,30 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`991fbb697f26b28c40b5b6392608cb7e085973c8`
-(`Construct equation 5.70 cumulant families`).  It adds one source and its
-umbrella import, updates both declaration registries and the four English
+`f8e98be7694c14395b69a2e9f2c6f11454336089`
+(`Override cumulants with equation 5.70 families`).  It adds one source and
+its umbrella import, updates both declaration registries and the four English
 ledgers, and updates this handoff.  The index contains exactly those nine
 paths, the working tree is clean, and no checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation570CumulantDependencyOverride.lean`,
+`Boltzmann/Main/Proposition518Equation570CanonicalFiniteCorrelationTarget.lean`,
 SHA-256
-`9672c971b7debbefb54bc06b41197cf109c0f0a30f37ad48f724216c5e19db2e`,
-284 lines and 13549 bytes.  Its sole direct import is the unrestricted
-equation-(5.70) cumulant-family constructor.  It has eleven public
-declarations and one private theorem.  The public eleven enter both
-registries in source order; the private time-index helper enters neither.
+`05ea9c765b327050f4b31889a91296d00b4e029f6bc8f621c0a9a89d6c9876a2`,
+238 lines and 11071 bytes.  Its sole direct import is the equation-(5.70)
+cumulant dependency override.  It has five public declarations and five
+private declarations.  The public five enter both registries in source
+order; all private transport mechanics enter neither.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,435 build jobs;
-- 779 umbrella modules and 780 trust-audited Lean files;
-- a 779-module/1,469-internal-edge import DAG;
-- 5,010 axiom-audited declarations using only `Classical.choice`,
+- 9,436 build jobs;
+- 780 umbrella modules and 781 trust-audited Lean files;
+- a 780-module/1,470-internal-edge import DAG;
+- 5,015 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,163 blueprint declarations;
+- 7,168 blueprint declarations;
 - the English check on 16 files;
 - and the documentation-link check on 16 files and 11 local links.
 
@@ -51,33 +51,34 @@ second full verification merely to reproduce these measurements.
 
 ### Current Proposition-5.18 frontier
 
-The new module installs the recursively constructed equation-(5.70) family
-only in the zero-time cumulant field of a supplied dependency package.  The
-initial-law and original-flow matches, equation (3.16), equation (3.18), and
-the layer-zero truncation match are definitionally unchanged.  A separate
-public equality records that every nonzero-time cumulant is unchanged; no
-equation-(3.17) transport theorem is claimed.
+The new module defines the equation-(5.70) target from the existing real
+zero-time canonical-sector correlation.  It pulls that correlation back
+along the deterministic increasing enumeration of every finite
+natural-number carrier.  The Lean definition is total on every finite `Q`;
+only its paper interpretation is restricted to
+`Q.card <= parameters.A 0`.
 
-Equation (3.15) is characterized rather than silently preserved.  Under the
-original equation-(3.15) proof, the override satisfies equation (3.15)
-exactly when the supplied target on every complete canonical paper carrier
-`[s]`, `1 <= s <= A 0`, equals the original complete layer-zero cumulant
-expansion.  This full-carrier iff does not determine individual subset
-coefficients, provide arbitrary-carrier reindexing, or infer the empty case.
-Empty normalization requires its own supplied target-equals-one premise.
+On the literal `paperParticleLabelSet s`, the new target agrees pointwise
+with `data.correlation s 0`, without any permutation premise.  A distinct
+theorem, under `MatchesOriginalFlow`, identifies its `ENNReal.ofReal` image
+almost everywhere with the complete zero-time initial factorial series.  The
+almost-everywhere bridge is not upgraded to a pointwise identity.
 
-The terminal consumes a supplied target, raw family, bounded expansion
-`hraw` for every `Q.card <= A 0`, and admissible nonempty lift `hlift` to
-produce the existing bounded Penrose construction for the overridden
-package.  The next substantive task is still to construct those physical
-inputs from an initial-law/Ursell source and prove their locality and lift;
-none is synthesized here.
+Arbitrary finite-carrier equivalences can introduce coordinate permutations.
+The new cross-`Fin` equivariance predicate states exactly the missing
+correlation-invariance premise, and the relabel theorem is conditional on it.
+No existing density symmetry or flow API is claimed to inhabit that
+predicate.  The module also proves no `target empty = 1` normalization; the
+dependency override requires that premise separately.
 
-The source map is equations (3.15)--(3.18), printed page 34; equation (5.70),
-printed page 54; and equations (5.74)--(5.79), printed page 55.  No
-all-paper-forest identification, unconditional full equation (5.79), printed
-equation (5.81), complete equation (5.82), Proposition 5.18, rate, or Theorem
-1 follows.
+The next substantive tasks are to construct the missing equivariance, raw
+Penrose family, bounded expansion, and ambient-to-local lift, and then to
+discharge the dependency override's exact equation-(3.15) compatibility.
+None is automatic here.  The source map is equation (1.11), printed page 5;
+equation (5.70), printed page 54; and equations (5.74)--(5.79), printed page
+55.  No locality, all-paper-forest identification, unconditional full
+equation (5.79), printed equation (5.81), complete equation (5.82),
+Proposition 5.18, estimate, rate, or Theorem 1 follows.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

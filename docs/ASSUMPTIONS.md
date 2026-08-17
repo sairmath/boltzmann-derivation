@@ -7970,3 +7970,48 @@ authoritative source SHA-256 is
 `9672c971b7debbefb54bc06b41197cf109c0f0a30f37ad48f724216c5e19db2e`;
 the file has 284 lines and 13549 bytes, one direct import, eleven public
 declarations, and one private theorem.
+
+## Canonical finite-carrier equation-(5.70) correlation target assumptions
+
+`Proposition518Equation570CanonicalFiniteCorrelationTarget` has the sole
+direct import `Proposition518Equation570CumulantDependencyOverride`.  Its five
+public declarations define the target, prove the literal-paper-carrier and
+initial-series bridges, state the exact missing equivariance predicate, and
+derive conditional relabeling.  Its five order, configuration, correlation,
+and heterogeneous-equality helpers remain private and enter neither public
+registry.
+
+The target pulls `data.correlation Q.card 0` back along the deterministic
+increasing enumeration of each finite natural-number carrier `Q`.  The Lean
+definition is total on every finite `Q`; its interpretation as the paper's
+equation-(5.70) target is restricted to `Q.card <= parameters.A 0`.  On the
+literal `paperParticleLabelSet s`, increasing enumeration recovers the
+one-based paper configuration pointwise, without a permutation-invariance
+premise.
+
+Under a supplied `MatchesOriginalFlow` witness, the `ENNReal.ofReal` image of
+that literal-carrier target agrees almost everywhere with the complete
+zero-time initial factorial series.  This theorem preserves the strength and
+carrier of the existing almost-everywhere equation-(1.11) representation; it
+does not choose a pointwise representative.
+
+An arbitrary finite-carrier equivalence can differ from the two increasing
+enumerations by a coordinate permutation.  The public
+`Equation570ZeroBasedCorrelationEquivariant` predicate states exactly the
+needed cross-`Fin` correlation invariance, and the relabel theorem is
+conditional on it.  No existing density symmetry or original-flow API is
+claimed to construct that predicate.
+
+The module proves neither `target empty = 1` nor any empty-carrier
+normalization; the dependency override requires that premise separately.  It
+constructs no raw Penrose family, bounded raw expansion, ambient-to-local
+lift, or locality theorem, and does not make equation (3.15) automatic.  No
+unconditional full equation (5.79), printed equation (5.81), complete
+equation (5.82), Proposition 5.18, estimate, rate, or Theorem 1 follows.
+
+The source map is equation (1.11), printed page 5; equation (5.70), printed
+page 54; and equations (5.74)--(5.79), printed page 55.  The authoritative
+source SHA-256 is
+`05ea9c765b327050f4b31889a91296d00b4e029f6bc8f621c0a9a89d6c9876a2`;
+the file has 238 lines and 11071 bytes, one direct import, five public
+declarations, and five private declarations.

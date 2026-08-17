@@ -6038,3 +6038,28 @@ SHA-256
 `9672c971b7debbefb54bc06b41197cf109c0f0a30f37ad48f724216c5e19db2e`,
 284 lines and 13549 bytes, one direct import, eleven public declarations, and
 one private theorem.
+
+### Canonical finite-carrier target for equation (5.70)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The correlation target `f (0, z_Q)` in equation (5.70), printed page 54 | `Boltzmann.Main.equation570CanonicalCorrelationTarget` | Pulls the existing real zero-time canonical-sector correlation back to every finite natural-number carrier by deterministic increasing enumeration.  The definition is total for every finite `Q`; the paper interpretation remains restricted to `Q.card <= parameters.A 0`. |
+| The literal one-based carrier `[s]` used in equation (5.70), printed page 54 | `Boltzmann.Main.equation570CanonicalCorrelationTarget_paperParticleLabelSet` | Proves pointwise compatibility with `data.correlation s 0` on the exact `paperParticleLabelSet s` carrier, with no permutation premise. |
+| Equation (1.11), printed page 5, and the initial factorial series in equations (5.74)--(5.75), printed page 55 | `Boltzmann.Main.ofReal_equation570CanonicalCorrelationTarget_paper_ae_eq_initialSeries` | Under `MatchesOriginalFlow`, identifies the `ENNReal.ofReal` image of the literal-carrier target almost everywhere with the complete zero-time initial factorial series.  It deliberately does not upgrade the existing AE identity to a pointwise one. |
+| The finite coordinate relabeling implicit in passing from `[s]` to arbitrary finite carriers | `Boltzmann.Main.Equation570ZeroBasedCorrelationEquivariant` and `Boltzmann.Main.equation570CanonicalCorrelationTarget_relabel` | Exposes the exact cross-`Fin` correlation-equivariance premise and, conditionally on it, proves naturality under every equivalence of finite label carriers.  The equivariance predicate is not constructed. |
+
+The pointwise literal-carrier compatibility and the almost-everywhere initial-
+series bridge are distinct statements and are not interchanged.  The module
+does not prove `target empty = 1`; the cumulant dependency override retains a
+separate empty-normalization premise.  It constructs no raw Penrose family,
+bounded expansion, ambient lift, or locality theorem, and does not make
+equation (3.15) automatic.  No unconditional full equation (5.79), printed
+equation (5.81), complete equation (5.82), Proposition 5.18, estimate, rate,
+or Theorem 1 is proved.
+
+The source
+`Boltzmann/Main/Proposition518Equation570CanonicalFiniteCorrelationTarget.lean`
+has SHA-256
+`05ea9c765b327050f4b31889a91296d00b4e029f6bc8f621c0a9a89d6c9876a2`,
+238 lines and 11071 bytes, one direct import, five public declarations, and
+five private declarations.

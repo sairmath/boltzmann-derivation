@@ -6472,6 +6472,54 @@ The source has 284 lines and 13549 bytes, with one import, eleven public
 declarations, and one private theorem.  Exactly the public eleven enter both
 registries in source order; the private helper enters neither.
 
+## Proposition 5.18 canonical finite-carrier equation-(5.70) target freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation570CanonicalFiniteCorrelationTarget.lean`.
+Its sole direct import is the equation-(5.70) cumulant dependency override.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Main.equation570CanonicalCorrelationTarget`;
+- `Boltzmann.Main.equation570CanonicalCorrelationTarget_paperParticleLabelSet`;
+- `Boltzmann.Main.ofReal_equation570CanonicalCorrelationTarget_paper_ae_eq_initialSeries`;
+- `Boltzmann.Main.Equation570ZeroBasedCorrelationEquivariant`;
+- `Boltzmann.Main.equation570CanonicalCorrelationTarget_relabel`.
+
+The target freezes the real zero-time canonical-sector correlation on every
+finite natural-number carrier through deterministic increasing enumeration.
+The definition is total for every finite `Q`; its interpretation as the
+paper's equation-(5.70) target remains restricted to
+`Q.card <= parameters.A 0`.
+
+The literal-paper-carrier theorem freezes pointwise equality with
+`data.correlation s 0` on `paperParticleLabelSet s`.  The distinct
+initial-series theorem freezes only an almost-everywhere equality after
+`ENNReal.ofReal`, under a supplied `MatchesOriginalFlow` witness.  It does not
+upgrade the underlying zero-time representation to pointwise equality.
+
+The equivariance predicate freezes the exact cross-`Fin` permutation premise
+needed for arbitrary finite-carrier relabeling.  The final theorem freezes
+naturality under any carrier equivalence only conditionally on that
+predicate; no inhabitance theorem for the predicate is frozen.  All five
+order, configuration, correlation, and heterogeneous-equality mechanics
+remain private and leak into no public signature.
+
+No empty-carrier normalization or `target empty = 1` theorem is frozen; the
+dependency override retains that separate premise.  No raw Penrose family,
+bounded expansion, ambient lift, locality, or automatic equation-(3.15)
+compatibility is frozen.  No unconditional full equation (5.79), printed
+equation (5.81), complete equation (5.82), Proposition 5.18, estimate, rate,
+or Theorem 1 follows.  The source map is equation (1.11), printed page 5;
+equation (5.70), printed page 54; and equations (5.74)--(5.79), printed page
+55.
+
+Review evidence dated 2026-08-17 is SHA-256
+`05ea9c765b327050f4b31889a91296d00b4e029f6bc8f621c0a9a89d6c9876a2`.
+The source has 238 lines and 11071 bytes, with one import, five public
+declarations, and five private declarations.  Exactly the public five enter
+both registries in source order; the private mechanics enter neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
