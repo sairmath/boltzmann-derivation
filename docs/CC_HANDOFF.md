@@ -16,33 +16,32 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`2615eeb63e78d4b6660eb81d96af7da09bb62d54`
-(`Apply fixed scales to selected forest branch powers`).  The authoritative
-source and its eight integration companions form an exact staged verified
-checkpoint.  No current checkpoint commit exists.
+`8686c8619190baa36e09e0dbaed8373c42640ea7`
+(`Compress selected forest branch weights`).  The authoritative source and
+its eight integration companions form an exact staged verified checkpoint.
+No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerCompression.lean`,
+`Boltzmann/Estimates/Proposition518Equation579WeightedOuterLogSqAbsorption.lean`,
 SHA-256
-`529a1ecd2cd1717ea752580192545ff8112ffea53a39e85931e79e537e670a3b`,
-589 lines and 28205 bytes.  Its sole direct import is the selected-forest
-local-mass module.
+`5708806c233eae19afc67c2230ffc754b92cc50fe0be097295e53b3137a33140`,
+247 lines and 10419 bytes.  Its exact direct imports, in order, are the
+page-62 Step-5 logarithmic-rate module and the final finite-sum-rate absorber.
 
-It has eight public and seven private theorems.  Exactly the eight public names
-enter the declaration and axiom registries in source order; all seven private
-helpers remain absent.  The other checkpoint paths are the generated umbrella,
-those two registries, the four chronological documentation ledgers, and this
-handoff.
+It has one public theorem and one private helper.  The public name enters the
+declaration and axiom registries exactly once; the private helper remains
+absent.  The other checkpoint paths are the generated umbrella, those two
+registries, the four chronological documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,422 build jobs;
-- 766 umbrella modules and 767 trust-audited Lean files;
-- a 766-module/1,445-internal-edge import DAG;
-- 4,957 axiom-audited declarations using only
+- 9,423 build jobs;
+- 767 umbrella modules and 768 trust-audited Lean files;
+- a 767-module/1,447-internal-edge import DAG;
+- 4,958 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,110 blueprint declarations;
+- 7,111 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,27 +53,26 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-Concrete certified outputs inject into the exact possible-edge powerset by
-their literal selected finsets.  The weighted selected-cardinality sum is
-bounded by `(1 + q)^|E|`; this is not an enumeration or identification of the
-selection range with all forests.  The possible-edge carrier is bounded by
-`s^2`.
-
-Termwise support accounting proves at most two particle labels per selected
-edge.  Under exact `h0Candidate F = H0`, it preserves
-`|H0| = |H1| + |particleSupport|`.  Nonempty `H0` with empty `H1` therefore
-forces a nonempty selected forest.  The final exact-filter theorem combines
-the nonempty-`H1` weight `a` and empty-`H1` weight `q` into
+The new theorem absorbs the already-compressed scalar mixed outer factor.  A
+finite ENNReal `constant`, positive source powers `alpha,beta`, and
+`targetRate` strictly below both are fixed before a positive `epsilon0` is
+chosen.  Later `epsilon > 0`, `epsilon <= epsilon0`, and
+`s <= |log epsilon|` imply
 
 ```text
-(1 + q)^(s^2) * (s * a * (1 + a)^s + s^2 * q).
+(1 + constant * ofReal (epsilon^beta))^(s^2) *
+  (s * ofReal (epsilon^alpha) * (1 + ofReal (epsilon^alpha))^s +
+    s^2 * constant * ofReal (epsilon^beta))
+  <= ofReal (epsilon^targetRate).
 ```
 
-The source map is equations (5.77)--(5.80), printed page 55, and only the
-corrected finite-sum compression toward equations (5.81)--(5.82), printed page
-56.  No epsilon instantiation, crude output-count multiplier, scalar
-absorption, coverage or spatial-density construction, rate, full equation
-(5.82), Proposition 5.18, or Theorem 1 is constructed or proved.
+The same epsilon occurs in every weight.  Positivity of `targetRate` is not a
+premise, so decay requires an additional caller fact.  Equations
+(5.79)--(5.80), printed page 55, and the route toward equations
+(5.81)--(5.82), printed page 56, are only the motivation; the formal inputs
+are the page-62 logarithmic absorbers.  No `H0`, retained-filter theorem,
+integration or sum-integral interchange, full equation (5.82), Proposition
+5.18, or Theorem 1 is constructed or proved.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

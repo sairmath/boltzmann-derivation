@@ -15799,3 +15799,44 @@ counts are 9,422 build jobs, 766 umbrella modules, 767 trust-audited Lean
 files, a 766-module/1,445-internal-edge DAG, 4,957 axiom declarations, and
 7,110 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: absorb the mixed weighted outer logarithmic-square factor
+
+The new Estimates source
+`Boltzmann/Estimates/Proposition518Equation579WeightedOuterLogSqAbsorption.lean`
+isolates the scalar endpoint after the retained and selected finite sums have
+already been compressed.  Its public theorem is
+`Boltzmann.Estimates.exists_pos_logCap_mixedWeightedOuter_le_epsilonPower`.
+
+A finite ENNReal constant, positive `alpha` and `beta`, and a target strictly
+below both are fixed before the existential positive threshold.  Later, one
+positive small epsilon and `s <= |log epsilon|` feed the exact expression
+
+```text
+(1 + constant * ofReal (epsilon^beta))^(s^2) *
+  (s * ofReal (epsilon^alpha) * (1 + ofReal (epsilon^alpha))^s +
+    s^2 * constant * ofReal (epsilon^beta)).
+```
+
+The conclusion bounds it by `ofReal (epsilon^targetRate)`.  The theorem does
+not assume that the target rate is positive, so no decaying-rate claim is made
+without an additional caller premise.
+
+The source map is only motivational at equations (5.79)--(5.80), printed page
+55, and toward equations (5.81)--(5.82), printed page 56; the proved analytic
+ingredients are the page-62 logarithmic and finite-sum absorbers.  No `H0`,
+integral, sum-integral interchange, complete equation (5.82), Proposition
+5.18, or Theorem 1 is supplied.
+
+The source SHA-256 is
+`5708806c233eae19afc67c2230ffc754b92cc50fe0be097295e53b3137a33140`;
+the file has 247 lines and 10419 bytes, two direct imports, one public theorem,
+and one private helper.  The public name enters both registries exactly once;
+the private helper enters neither.
+
+This pending exact-nine-path unstaged working-tree integration descends from
+clean verified commit `8686c8619190baa36e09e0dbaed8373c42640ea7`.
+Its projected counts are 9,423 build jobs, 767 umbrella modules, 768
+trust-audited Lean files, a 767-module/1,447-internal-edge DAG, 4,958 axiom
+declarations, and 7,111 blueprint declarations.  These remain projections
+until the root-owned staged full verification.

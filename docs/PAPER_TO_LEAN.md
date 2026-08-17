@@ -5679,3 +5679,31 @@ is frozen at 589 lines and 28205 bytes with SHA-256
 Its sole direct import is the selected-forest local-mass module.  It has eight
 public and seven private theorems; exactly the eight public names enter both
 registries in source order.
+
+### Weighted outer logarithmic-square absorption
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The mixed retained/selected outer expression motivated by equations (5.79)--(5.80), printed page 55, on the route toward equations (5.81)--(5.82), printed page 56 | `Boltzmann.Estimates.exists_pos_logCap_mixedWeightedOuter_le_epsilonPower` | For a finite ENNReal constant, positive source powers `alpha,beta`, and `targetRate` strictly below both, chooses a positive threshold and bounds the exact scalar expression by `ofReal (epsilon^targetRate)` whenever later `epsilon` is positive and small and `s <= |log epsilon|`. |
+
+The proof is a scalar page-62 absorption step.  The fixed constant, its
+finiteness proof, both source powers, and both target inequalities precede
+the existential threshold; epsilon and the logarithmically capped particle
+count follow it.  One epsilon is used in the retained weight
+`ofReal (epsilon^alpha)` and selected-edge weight
+`constant * ofReal (epsilon^beta)`.
+
+The paper equations on pages 55--56 identify only the motivation and intended
+downstream placement; this module does not formalize their carriers or claim
+the complete equation (5.82).  In particular it has no `H0`, `H1`, certified
+output, exact retained filter, coefficient, integration, or sum-integral
+interchange.  It assumes no positivity of `targetRate`, so decay requires an
+additional caller premise.  Proposition 5.18 and Theorem 1 are not proved.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579WeightedOuterLogSqAbsorption.lean`
+is frozen at 247 lines and 10419 bytes with SHA-256
+`5708806c233eae19afc67c2230ffc754b92cc50fe0be097295e53b3137a33140`.
+Its exact direct imports, in order, are `PageSixtyTwoStepFiveLogRate` and
+`PageSixtyTwoFinalRateAbsorption`.  It has one public theorem and one private
+helper; only the public name enters both registries.

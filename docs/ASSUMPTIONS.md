@@ -7424,3 +7424,44 @@ corrected finite-sum compression toward equations (5.81)--(5.82), printed page
 `529a1ecd2cd1717ea752580192545ff8112ffea53a39e85931e79e537e670a3b`
 and is 589 lines and 28205 bytes.  It has one direct import, eight public
 theorems, and seven private theorems.
+
+## The mixed weighted outer factor has a scalar small-epsilon absorber
+
+`Boltzmann.Estimates.exists_pos_logCap_mixedWeightedOuter_le_epsilonPower`
+is an ordinary proved Lean theorem and adds no project axiom.  Its private
+`one_add_pow_le_exp_one_of_nat_mul_le_one` helper does not enter either
+registry.  The two direct imports provide, respectively, the page-62
+logarithmic-power estimate and the finite-sum rate absorber.
+
+The finite ENNReal `constant`, positive source powers `alpha` and `beta`, and
+the strict inequalities `targetRate < alpha` and `targetRate < beta` are all
+fixed before the theorem chooses `epsilon0 > 0`.  Only afterwards does it
+quantify over `epsilon > 0`, `epsilon <= epsilon0`, and the particle count
+`s` satisfying `s <= |log epsilon|`.  It uses that same epsilon in both
+weights
+
+```text
+a = ofReal (epsilon^alpha),
+q = constant * ofReal (epsilon^beta),
+```
+
+and proves
+
+```text
+(1 + q)^(s^2) * (s * a * (1 + a)^s + s^2 * q)
+  <= ofReal (epsilon^targetRate).
+```
+
+The theorem does not assume `0 < targetRate`.  Consequently its conclusion
+is a decaying epsilon rate only when a caller separately supplies that
+positivity.  It also has no `H0`, `H1`, certified forest, retained filter,
+coefficient, measure, integral, or sum-integral interchange.  It does not
+prove full equation (5.82), Proposition 5.18, or Theorem 1.
+
+Equations (5.79)--(5.80), printed page 55, and the route toward equations
+(5.81)--(5.82), printed page 56, motivate the scalar expression; the actual
+analytic inputs used by this module are the page-62 logarithmic absorption
+lemmas.  The source has SHA-256
+`5708806c233eae19afc67c2230ffc754b92cc50fe0be097295e53b3137a33140`,
+is 247 lines and 10419 bytes, and has two direct imports, one public theorem,
+and one private theorem.
