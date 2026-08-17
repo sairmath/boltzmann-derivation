@@ -7465,3 +7465,60 @@ lemmas.  The source has SHA-256
 `5708806c233eae19afc67c2230ffc754b92cc50fe0be097295e53b3137a33140`,
 is 247 lines and 10419 bytes, and has two direct imports, one public theorem,
 and one private theorem.
+
+## The exact retained mixed-power sum has a small-epsilon rate
+
+The two public theorems in
+`Proposition518Equation579H0SelectedForestMixedPowerRate` are ordinary proved
+Lean theorems and add no project axiom.  Its two private `ofReal` bridge
+helpers enter neither registry.  Exactly the two public names enter both
+registries in source order.
+
+For one literal nonempty `H0`, the first theorem starts from the exact
+dependent `H1` and certified-output sum with the unchanged test
+`h0Candidate F = H0`.  It explicitly rewrites
+
+```text
+ofReal (epsilon^(initialLinkUpsilon d * |H1|))
+  = ofReal (epsilon^initialLinkUpsilon d)^|H1|
+```
+
+before applying the retained-label and selected-edge generating-function
+bound.  With
+
+```text
+a = ofReal (epsilon^initialLinkUpsilon d),
+q = rho * (ofReal(epsilon)^d * euclideanBallVolumeConstant d),
+```
+
+the exact mixed-power sum is bounded by
+
+```text
+(1 + q)^(s^2) * (s * a * (1 + a)^s + s^2 * q).
+```
+
+The second theorem fixes `d`, finite `rho`, and a target strictly below both
+`initialLinkUpsilon d` and `d` before choosing `epsilon0 > 0`.  Parameters,
+dependencies, the logarithmically capped `s`, and nonempty `H0` are later
+variables.  It uses the same `parameters.epsilon` in every branch weight and
+in `ofReal (parameters.epsilon^targetRate)`.  The further explicit bridge
+
+```text
+ofReal (epsilon^(d : Real)) = ofReal(epsilon)^d
+```
+
+identifies the implementation weight with the scalar absorber's real-power
+representation.
+
+The theorem does not assume `0 < targetRate`; decay needs that separate caller
+fact.  It constructs no coverage or spatial-density premise, bounds no actual
+integral sum, proves no sum--integral interchange or uniform-in-`rho` rate,
+and does not prove complete equation (5.82), Proposition 5.18, or Theorem 1.
+Its source map is equations (5.77)--(5.80), printed page 55, the corrected
+route toward equations (5.81)--(5.82), printed page 56, and the imported
+page-62 scalar absorption infrastructure.
+
+The source SHA-256 is
+`9d976f57cd0b7faf80349534d6add0e8ff10738164607cb968e0eac42a8daf6f`;
+the file has 218 lines and 9980 bytes, three direct imports, two public
+theorems, and two private theorems.

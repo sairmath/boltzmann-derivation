@@ -15840,3 +15840,55 @@ Its projected counts are 9,423 build jobs, 767 umbrella modules, 768
 trust-audited Lean files, a 767-module/1,447-internal-edge DAG, 4,958 axiom
 declarations, and 7,111 blueprint declarations.  These remain projections
 until the root-owned staged full verification.
+
+## 2026-08-16: apply the scalar absorber to the exact mixed retained sum
+
+The new Estimates source
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerRate.lean`
+connects the exact retained mixed-power sum to the weighted generating
+function and then to the scalar small-epsilon endpoint.
+
+For a literal nonempty `H0`, the structural theorem preserves the dependent
+`H1` and certified-output carriers, selected forest, and exact retained test.
+It explicitly changes only the implementation representation
+
+```text
+ofReal (epsilon^(initialLinkUpsilon d * |H1|))
+  = ofReal (epsilon^initialLinkUpsilon d)^|H1|
+```
+
+and applies the committed mixed generating-function bound with
+
+```text
+a = ofReal (epsilon^initialLinkUpsilon d),
+q = rho * (ofReal(epsilon)^d * euclideanBallVolumeConstant d).
+```
+
+The terminal theorem fixes positive `d`, finite `rho`, and `targetRate` below
+both `initialLinkUpsilon d` and `d` before its positive threshold.  Later
+parameters, dependencies, logarithmically capped `s`, and nonempty `H0` use
+one identical `parameters.epsilon`.  The explicit bridge
+`ofReal (epsilon^(d : Real)) = ofReal(epsilon)^d` connects the concrete local-
+mass weight to the page-62 scalar absorber, yielding the exact mixed-sum bound
+by `ofReal (parameters.epsilon^targetRate)`.
+
+The target is not required to be positive, so decay remains conditional on an
+additional caller premise.  No coverage or spatial-density premise, actual
+integral-sum estimate, sum--integral interchange, uniform-in-`rho` rate,
+complete equation (5.82), Proposition 5.18, or Theorem 1 is supplied.  The
+source map is equations (5.77)--(5.80), printed page 55, the corrected route
+toward equations (5.81)--(5.82), printed page 56, and the imported page-62
+scalar absorption infrastructure.
+
+The source SHA-256 is
+`9d976f57cd0b7faf80349534d6add0e8ff10738164607cb968e0eac42a8daf6f`;
+the file has 218 lines and 9980 bytes, three direct imports, two public
+theorems, and two private theorems.  Exactly the public pair enters both
+registries in source order; both private bridge helpers remain absent.
+
+This pending exact-nine-path unstaged working-tree integration descends from
+clean verified commit `e60a48aa805ddac73969d18d5c46318bedf93ad6`.
+Its projected counts are 9,424 build jobs, 768 umbrella modules, 769
+trust-audited Lean files, a 768-module/1,450-internal-edge DAG, 4,960 axiom
+declarations, and 7,113 blueprint declarations.  These remain projections
+until the root-owned staged full verification.

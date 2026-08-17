@@ -5931,6 +5931,81 @@ Review evidence dated 2026-08-16 is SHA-256
 The source is 247 lines and 10419 bytes, with two imports, one public theorem,
 and one private theorem.  Only the public name enters both registries.
 
+## Proposition 5.18 selected-forest mixed-power epsilon rate
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerRate.lean`.
+Its exact direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579H0SelectedForestMixedPowerCompression`,
+`Boltzmann.Estimates.Proposition518Equation579H0SelectedForestPreAbsorption`,
+and
+`Boltzmann.Estimates.Proposition518Equation579WeightedOuterLogSqAbsorption`.
+
+The public declarations, in source order, are
+
+- `Boltzmann.Estimates.equation579H0SelectedPreAbsorptionMixedPowerSum_le_weightedOuter`;
+- `Boltzmann.Estimates.exists_pos_equation579H0SelectedPreAbsorptionMixedPowerSum_le_epsilonPower`.
+
+For a literal nonempty `H0`, the first theorem freezes the exact dependent
+sum with its unchanged retained equality test.  It explicitly bridges
+
+```text
+ofReal (epsilon^(initialLinkUpsilon d * |H1|))
+  = ofReal (epsilon^initialLinkUpsilon d)^|H1|
+```
+
+and freezes the conclusion
+
+```text
+mixedPowerSum data H0 rho
+  <= (1 + q)^(s^2) * (s * a * (1 + a)^s + s^2 * q),
+
+a = ofReal (epsilon^initialLinkUpsilon d),
+q = rho * (ofReal(epsilon)^d * euclideanBallVolumeConstant d).
+```
+
+The second theorem freezes the dependency order
+
+```text
+0 < d, rho != top,
+targetRate < initialLinkUpsilon d,
+targetRate < d
+  -> exists epsilon0 > 0,
+       forall parameters with parameters.epsilon <= epsilon0,
+       forall data and s with s <= |log parameters.epsilon|,
+       forall nonempty H0, ...
+```
+
+and the exact conclusion
+
+```text
+mixedPowerSum data H0 rho
+  <= ofReal (parameters.epsilon^targetRate).
+```
+
+One `parameters.epsilon` occurs in every branch weight and the final power.
+The proof explicitly bridges
+
+```text
+ofReal (epsilon^(d : Real)) = ofReal(epsilon)^d
+```
+
+before applying the page-62 scalar absorber.  Neither bridge changes a
+carrier, filter, normalization, or quantifier dependency.
+
+The source map is equations (5.77)--(5.80), printed page 55, the corrected
+route toward equations (5.81)--(5.82), printed page 56, and the page-62
+logarithmic-power and finite-sum absorbers.  Positivity of `targetRate` is not
+frozen.  No construction of coverage or spatial density, actual integral-sum
+bound, sum--integral interchange, uniform-in-`rho` rate, complete equation
+(5.82), Proposition 5.18, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is SHA-256
+`9d976f57cd0b7faf80349534d6add0e8ff10738164607cb968e0eac42a8daf6f`.
+The source is 218 lines and 9980 bytes, with three imports, two public
+theorems, and two private theorems.  Exactly the two public names enter both
+registries in source order; both private bridge helpers remain absent.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
