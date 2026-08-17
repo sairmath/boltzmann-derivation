@@ -17134,3 +17134,72 @@ trust-audited Lean files, a 795-module/1,496-edge import DAG, 5,056 axiom
 declarations, 7,209 blueprint declarations, English 16, and links 16 files/11
 local links.  These are pending projections until the root-owned staged full
 verification.
+
+## 2026-08-17: add the exact Proposition-3.25 root-fiber boundary
+
+Added
+`Boltzmann/Molecule/Proposition325ExactRootFiberEnumerationBoundary.lean`.
+The module directly imports only the preceding global-`F` enumeration
+obstruction and exposes twenty-three public declarations; five private
+helpers implement carrier monotonicity, subtype enumeration, realization
+lookup, and the filtered-sum reindexing.
+
+`Definition320RootFiber` is the subtype of a Definition-3.20 quotient with
+literal `classRootLabelSet = H`.  Definition 3.3 keeps these natural-number
+root labels in the quotient relation, so the carrier stays a `Finset Nat`.
+The module neither forgets the labels nor identifies that carrier with
+`Fin s`, and it leaves the possible `|H|!` factor in Remark 3.26 unchanged.
+
+`Proposition325ExactRootFiberClassEnumerations` records precisely the fibers
+consumed by equations (3.16)--(3.20):
+
+- `f ell H` for every `H subset [A_ell]`;
+- `fError ell s` for `1 <= s <= A_ell`, at literal root `[s]`;
+- `fTruncationError ell s` for `1 <= s <= A_L`, at literal root `[s]`, with
+  the terminal cap unchanged across the outer layer sum;
+- the existing global `t ell` and `tError ell` enumerations, whose quotient
+  root carriers are already proved equal to `{1}`.
+
+The equation-(3.17) query constructor maps `H subset [s]` through
+`s <= A_ell`, and its inverse takes `s = A_ell`.  Thus the regular-`F` field
+neither misses a queried root carrier nor assumes an unused one.  For the two
+error families, the API deliberately asks only for positive initial segments,
+not every subset of a bounded ambient carrier.
+
+`Proposition325ExactRootFiberIntegralRealizations` carries the same exact
+indices.  Six definitions give the regular-`F`, `FError`, one-class
+`FTruncationError`, summed `FTruncationError`, `T`, and `TError` expressions,
+with their signedness, absolute value, configuration cast, and `L1` carrier
+unchanged.
+
+The two `toExactRootFiber` definitions form a conditional one-way bridge from
+the old global class and integral packages.  Five coherence theorems reindex
+the old filtered sums to the exact subtype enumerations, including direct
+realization provenance for every corresponding quotient class.  There is no
+reverse construction of a global enumeration and no use of an aggregate
+identity to derive a termwise class fact.
+
+The source map is Definition 3.3 on printed page 26; Definition 3.20 on
+printed pages 31--32; Definition 3.23 and the beginning of Proposition 3.25
+on printed page 33; and equations (3.16)--(3.20) with Remark 3.26 on printed
+page 34.  The boundary constructs no fixed-root enumeration or integral
+realization from molecule data, proves no fiber finite, and packages no
+`Proposition325Formulae` or `Proposition325Existence`.  It proves no analytic
+estimate, Proposition 5.18 statement, rate, or Theorem 1 statement.
+
+The frozen source SHA-256 is
+`eca712ed242124a292387854b144517d9306880c373064374718a05c9cfe13e7`;
+the file has 585 lines and 27162 bytes, one direct import, twenty-three public
+declarations, and five private declarations.  The public declarations enter
+both registries exactly once in source order; the private helpers remain
+absent.
+
+The clean verified predecessor is
+`415bae20d2708d340404fa71f2860534dafd585f`, with actual counts 9,451 build
+jobs, 795 umbrella modules, 796 trust files, a 795-module/1,496-edge DAG,
+5,056 axiom declarations, 7,209 blueprint declarations, English 16, and links
+16 files/11 local links.  Static integration projects 9,452 build jobs, 796
+umbrella modules, 797 trust files, a 796-module/1,497-edge DAG, 5,079 axiom
+declarations, 7,232 blueprint declarations, English 16, and links 16 files/11
+local links.  The projected counts remain pending until the root-owned staged
+full verification.

@@ -8787,3 +8787,64 @@ the file has 200 lines and 8479 bytes, one direct import, two public theorems,
 and twelve private declarations.  Exactly the two public theorems enter both
 registries once in source order; all twelve private declarations remain
 absent.
+
+## Exact Proposition-3.25 root-fiber enumeration assumptions
+
+`Proposition325ExactRootFiberEnumerationBoundary` directly imports only
+`Proposition325GlobalFClassEnumerationObstruction`.  Its corrected carrier is
+the subtype of a Definition-3.20 quotient on which
+`classRootLabelSet = H`.  Here `H` remains the literal `Finset Nat` of root
+labels from Definition 3.3; it is neither an unlabeled carrier nor an
+identification with `Fin s`.  The boundary does not change or absorb the
+possible `|H|!` factor mentioned in Remark 3.26.
+
+The enumeration structure records exactly the fibers used by the printed
+sums:
+
+- regular `F` quantifies over each positive layer `ell` and every literal
+  `H` contained in `[A_ell]`;
+- `FError` quantifies over `ell` and the positive cardinalities
+  `1 <= s <= A_ell`, with root carrier exactly `[s]`;
+- `FTruncationError` quantifies over `ell` and
+  `1 <= s <= A_L`, again with root carrier `[s]`; the terminal cap does not
+  become `A_ell` inside the outer layer sum;
+- `T` and `TError` retain their global enumerations because their quotient
+  classes already have the proved literal root carrier `{1}`.
+
+`proposition325Equation317RootIndex` maps every actual equation-(3.17) query
+to the corresponding layer-root index.  The inverse
+`Proposition325FLayerRootIndex.toPaperLabelSubset` takes `s = A_ell`, showing
+that the regular-`F` index asks for exactly the root carriers queried by the
+formula.  The integral-realization structure preserves these dependent
+indices, and the six exact sum definitions retain the signed or absolute
+integral, carrier cast, and `L1` normalization of the existing formulas.
+
+The two `toExactRootFiber` definitions are conditional one-way implementation
+bridges from the legacy global enumeration and integral packages.  They
+restrict the old enumeration to a predicate subtype and recover each old
+realization at the corresponding quotient class.  The five coherence
+theorems prove equality of the legacy filtered sums with the restricted
+fiber sums; they do not construct a global enumeration from fiber data and
+do not make the obstructed legacy premise available.
+
+No fixed-root fiber is proved finite, and no fiber enumeration or integral
+realization is constructed from molecule data.  No `Proposition325Formulae`,
+`Proposition325Existence`, analytic estimate, Proposition 5.18 result, or
+Theorem 1 result follows.  In particular, no class-level fact is inferred
+from an aggregate identity or finite aggregate sum.
+
+The source map is Definition 3.3 on printed page 26; Definition 3.20 on
+printed pages 31--32; Definition 3.23 and the start of Proposition 3.25 on
+printed page 33; and equations (3.16)--(3.20) with Remark 3.26 on printed
+page 34.
+
+The authoritative source SHA-256 is
+`eca712ed242124a292387854b144517d9306880c373064374718a05c9cfe13e7`;
+the file has 585 lines and 27162 bytes, one direct import, twenty-three public
+declarations, and five private declarations.  Exactly the twenty-three public
+declarations enter both registries once in source order; all five private
+helpers remain absent.  Static integration projects 9,452 build jobs, 796
+umbrella modules, 797 trust-audited Lean files, a 796-module/1,497-edge import
+DAG, 5,079 axiom-audited declarations, 7,232 blueprint declarations, the
+English check on 16 files, and the link check on 16 files and 11 local links.
+These are pending projections until the root-owned staged full verification.

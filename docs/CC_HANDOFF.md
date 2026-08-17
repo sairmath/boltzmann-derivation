@@ -16,76 +16,66 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`7778a22306400bcb2617704d575a8b0055d1c775`
-(`Construct the canonical layer-zero context override`).  It adds one source
+`415bae20d2708d340404fa71f2860534dafd585f`
+(`Expose the global F-class enumeration obstruction`).  It adds one source
 and its umbrella import, updates both declaration registries and the four
-English ledgers, and updates this handoff.  The index contains exactly those
-nine paths, the working tree matches that index without unstaged drift, and
-no checkpoint commit exists.  The source and independent final-byte audits,
-the static companion checks, and the root-owned unique full verification all
-passed on this exact staged index.
+English ledgers, and updates this handoff.  The source final-byte audit and an
+independent paper-quantifier audit passed.  The index contains exactly those
+nine paths, the working tree matches the index without unstaged drift, and the
+root-owned unique full verification passed on this exact staged state.  These
+measurements are authoritative and must not be rerun merely for reproduction.
 
 The authoritative source is
-`Boltzmann/Molecule/Proposition325GlobalFClassEnumerationObstruction.lean`,
+`Boltzmann/Molecule/Proposition325ExactRootFiberEnumerationBoundary.lean`,
 SHA-256
-`52e3750a1f8c58f26373eddb082b6d033f9e56884720485d6b3d6eda402c46c7`,
-200 lines and 8479 bytes.  Its sole direct import is `CumulantFormula`.  It
-has two public theorems and twelve private declarations.  Exactly the two
-public theorems enter both registries once in source order; all twelve private
-declarations remain absent.  The public API is:
+`eca712ed242124a292387854b144517d9306880c373064374718a05c9cfe13e7`,
+585 lines and 27162 bytes.  Its sole direct import is
+`Proposition325GlobalFClassEnumerationObstruction`.  It has twenty-three
+public declarations and five private declarations.  Exactly the public
+declarations enter both registries once in source order; all private helpers
+remain absent.
 
-- `definition320F_infinite_of_nonempty_root_representative`;
-- `not_proposition325ClassEnumerations_of_nonemptyFRepresentative`.
-
-On this exact staged nine-path index, the root-owned unique full verification
-passed with:
-
-- 9,451 build jobs;
-- 795 umbrella modules and 796 trust-audited Lean files;
-- a 795-module/1,496-internal-edge import DAG;
-- 5,056 axiom-audited declarations using the permitted trio
-  `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,209 blueprint declarations;
-- the English check on 16 files;
-- the documentation-link check on 16 files and 11 local links;
-- the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
-- and a clean generated/dependency gate 10.
-
-These are authoritative measurements from the unique full verification run,
-not projections from the predecessor or source-local checks.  Do not rerun
-Lean or full verification merely to reproduce them.  CC actualization changes
-only this handoff and reruns only the generator, English, and link checks.
+The unique full verification passed with 9,452 build jobs, 796 generated
+umbrella modules, 797 trust-audited Lean files, a 796-module/1,497-internal-edge
+import DAG, 5,079 axiom-audited declarations using only `Classical.choice`,
+`Quot.sound`, and `propext`, 7,232 blueprint declarations, English 16, and
+links 16 files/11 local links.  Gate 9 skipped as expected because
+`Boltzmann/Examples.lean` is absent, and generated/dependency gate 10 was
+clean.
 
 ### Current Proposition-3.25 enumeration frontier
 
-The module exposes a structural obstruction in the current regular-`F`
-enumeration API.  Definition-3.20 `IsFRepresentative` depends on the
-underlying molecule data, not its natural-number labeling.  Postcomposing an
-admissible representative's labels by an ambient permutation therefore
-preserves admissibility and sends its root-label finset to the corresponding
-permutation image.
+The new additive boundary offers exact alternatives to the three globally
+enumerated `F` families, using the literal fixed-root fibers actually queried
+by Proposition 3.25.  Regular `F`
+uses each positive layer and every `H subset [A_ell]`.  `FError` uses only
+`1 <= s <= A_ell` with root `[s]`.  `FTruncationError` uses only
+`1 <= s <= A_L` with root `[s]`; the cap remains terminal for every term in
+the outer layer sum.  `T` and `TError` remain global because their quotient
+classes already have literal root carrier `{1}`.
 
-Definition 3.3 preserves the literal numerical labels of every root line, so
-the root-label finset is an invariant of each quotient class.  Given one
-admissible representative with nonempty root carrier, the proof fixes its
-least root label and swaps it with
-`max rootLabelSet + 1 + k`.  These fresh labels produce an injective sequence
-from `Nat` into the global `Definition320F` quotient.
+Definition 3.3 preserves natural-number root labels.  The fiber is therefore
+the subtype `classRootLabelSet = H` on the original quotient.  The API does
+not pass to unlabeled molecules, identify the carrier with `Fin s`, or change
+the possible `|H|!` factor discussed in Remark 3.26.  The forward
+equation-(3.17) query map and the converse coverage map certify that the
+regular layer-root index is exact without identifying the query types.
 
-Consequently, for a supplied nonempty-root representative at one positive
-layer, `Proposition325ClassEnumerations.f` cannot be a finite enumeration of
-the global quotient.  The contradiction uses no other field of the package.
-This remains conditional: the module does not construct the representative
-and does not prove the package uninhabited without that explicit witness.
+The exact integral package and six sum definitions retain the dependent
+carriers, signs, absolute values, casts, and `L1` normalization.  Conditional
+legacy bridges restrict an already supplied global enumeration and integral
+package to these fibers.  Five coherence theorems reindex the old filtered
+sums directly.  The bridge is one-way: it neither constructs the obstructed
+global package from fiber data nor infers a termwise class fact from an
+aggregate equality.
 
-The source map is Definition 3.3, Definition 3.20, and equation (3.17),
-printed page 34.  The current formalization globally enumerates the regular
-`F` quotient and filters afterward by `r(M) = H`.  The paper-facing next step
-is a fixed-root fiber API and fiberwise enumeration boundary.  This module
-does not define that repair or prove a fiber finite.  It proves no analogous
-error- or truncation-family obstruction and supplies no class enumeration,
-integral realization, Proposition-3.25 existence witness, analytic estimate,
-Proposition 5.18 result, or Theorem 1.
+The source map is Definition 3.3 on printed page 26; Definition 3.20 on
+printed pages 31--32; Definition 3.23 and the start of Proposition 3.25 on
+printed page 33; and equations (3.16)--(3.20) with Remark 3.26 on printed page
+34.  No fixed-root fiber enumeration, finiteness proof, or integral
+realization is constructed from molecule data.  The module packages no
+`Proposition325Formulae` or `Proposition325Existence` and proves no analytic
+estimate, Proposition 5.18 result, rate, or Theorem 1 result.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
