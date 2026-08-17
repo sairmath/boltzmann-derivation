@@ -16283,3 +16283,38 @@ Static integration checks project 9,433 build jobs, 777 umbrella modules,
 declarations, 7,148 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-16: arbitrary finite targets obtain equation-(5.70) coefficients
+
+Added
+`Boltzmann/Main/Proposition518Equation570CumulantFamilyConstructor.lean`.
+The module takes an arbitrary real target family on every finite label
+carrier and constructs its equation-(5.70) coefficients by strong induction.
+At one carrier `Q`, the recursive equation subtracts every proper-subset
+tensor contribution from the target value.  Since the top-subset complement
+is empty and its tensor is one, no division or nonvanishing hypothesis on the
+one-particle function occurs.
+
+The reconstruction theorem proves the complete finite subset expansion
+pointwise for every `Q`, without a cardinality cap.  The empty-carrier theorem
+then identifies the constructed coefficient with the supplied empty target.
+This unrestricted algebra is intentionally separate from the paper-facing
+Penrose record, whose physical use remains bounded by `Q.card <= A 0`.
+
+The source map is equation (5.70), printed page 54.  The target family is not
+constructed from the equation-(1.7) initial law, the original flow, or
+Definition 4.8.  No relabeling naturality, raw Penrose construction, bounded
+raw expansion, ambient lift, locality, dependency-package update, equation
+(3.15), Proposition 5.18, rate, or Theorem 1 follows.
+
+The source SHA-256 is
+`90dd49de2e7fc1413d366214042eb554484f336920f35f6a28051a42636c1a09`;
+the file has 195 lines and 8234 bytes, with one direct import, four public
+declarations, and five private declarations.  Exactly the public four enter
+both registries in source order; the five private helpers enter neither.
+
+Static integration checks project 9,434 build jobs, 778 umbrella modules,
+779 trust-audited Lean files, a 778-module/1,468-edge DAG, 4,999 axiom
+declarations, 7,152 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.

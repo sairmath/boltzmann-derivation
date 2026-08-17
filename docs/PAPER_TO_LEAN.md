@@ -5988,3 +5988,27 @@ SHA-256 is
 `02316ef3ca986c520772008f85a0b973e361f4a9cfa6c5dbd354619ffc995425`;
 the file has 210 lines and 9559 bytes, one import, seven public declarations,
 and one private theorem.
+
+### Unrestricted finite equation-(5.70) coefficient constructor
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The triangular subset form in equation (5.70), printed page 54 | `Boltzmann.Main.equation570CumulantFamilyOfCorrelation` | Constructs a coefficient family from an arbitrary real target on every finite label carrier by strong induction, without division by the one-particle function. |
+| The top-subset step implicit in equation (5.70), printed page 54 | `Boltzmann.Main.equation570CumulantFamilyOfCorrelation_eq` | Exposes the exact recursive equation: the top coefficient is the target minus all proper-subset tensor contributions. |
+| The complete subset expansion in equation (5.70), printed page 54 | `Boltzmann.Main.equation570Expansion_cumulantFamilyOfCorrelation` | Proves pointwise on every finite carrier that the constructed coefficient family reconstructs the supplied target. |
+| The empty-carrier boundary of the same triangular system | `Boltzmann.Main.equation570CumulantFamilyOfCorrelation_empty` | Identifies the constructed empty coefficient with the supplied empty target. |
+
+The constructor is unrestricted finite algebra, whereas the paper-facing
+Penrose construction uses it only inside the physical cap
+`Q.card <= parameters.A 0`.  The target family is supplied: it is not built
+from the equation-(1.7) initial law, the original flow, or Definition 4.8.
+No relabeling naturality, raw Penrose family, bounded raw expansion, ambient
+lift, locality, dependency-package update, equation (3.15), Proposition 5.18,
+rate, or Theorem 1 is proved.
+
+The source
+`Boltzmann/Main/Proposition518Equation570CumulantFamilyConstructor.lean` has
+SHA-256
+`90dd49de2e7fc1413d366214042eb554484f336920f35f6a28051a42636c1a09`,
+195 lines and 8234 bytes, one direct import, four public declarations, and
+five private declarations.

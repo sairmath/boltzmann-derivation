@@ -7897,3 +7897,35 @@ The authoritative source SHA-256 is
 `02316ef3ca986c520772008f85a0b973e361f4a9cfa6c5dbd354619ffc995425`;
 the file has 210 lines and 9559 bytes, one direct import, seven public
 declarations, and one private theorem.
+
+## Unrestricted finite equation-(5.70) cumulant-family constructor
+
+`Proposition518Equation570CumulantFamilyConstructor` has the sole direct
+import `Proposition518Equation570PenroseCumulantConstruction`.  Its four
+public declarations construct and characterize an equation-(5.70)
+coefficient family for an arbitrary real target family on every finite label
+carrier.  The constructor is unrestricted finite algebra: it has no
+`Proposition325Parameters`, cardinality cap, or physical-sector premise.
+
+Strong induction defines the coefficient at `Q` as the supplied target at
+`Q` minus the complete contribution of the proper subsets.  The top-subset
+tensor coefficient is one, so the construction uses no division and requires
+no positivity or nonvanishing condition on the one-particle function.  The
+reconstruction theorem proves pointwise that the full subset expansion is
+the supplied target on every finite carrier, and the empty-carrier theorem
+recovers the supplied empty target exactly.  All five induction, top-subset,
+erase, tensor, and restriction helpers remain private.
+
+This unrestricted constructor is distinct from the bounded physical use of
+equation (5.70): the existing Penrose construction record still restricts its
+expansion premise to `Q.card <= A 0`.  The new module does not construct its
+target from the equation-(1.7) initial law or Definition 4.8, prove
+relabeling naturality, construct a raw Penrose family, or discharge its
+bounded expansion, ambient lift, or locality obligations.  It does not alter
+a dependency package, prove equation (3.15), Proposition 5.18, a rate, or
+Theorem 1.
+
+The authoritative source SHA-256 is
+`90dd49de2e7fc1413d366214042eb554484f336920f35f6a28051a42636c1a09`;
+the file has 195 lines and 8234 bytes, one direct import, four public
+declarations, and five private declarations.

@@ -16,30 +16,30 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`61f444949d881cf6273055331718fb98187ec686`
-(`Reach the zero-time rate from nonempty Penrose fibers`).  It adds one source
-and its umbrella import, updates both declaration registries and the four
-English ledgers, and updates this handoff.  The index contains exactly those
-nine paths, the working tree is clean, and no checkpoint commit exists.
+`2e17f85be9654f3bd5f6d3ccd660c70122d99953`
+(`Isolate the equation 5.70 cumulant construction`).  It adds one source and
+its umbrella import, updates both declaration registries and the four English
+ledgers, and updates this handoff.  The index contains exactly those nine
+paths, the working tree is clean, and no checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation570PenroseCumulantConstruction.lean`,
+`Boltzmann/Main/Proposition518Equation570CumulantFamilyConstructor.lean`,
 SHA-256
-`02316ef3ca986c520772008f85a0b973e361f4a9cfa6c5dbd354619ffc995425`,
-210 lines and 9559 bytes.  Its sole direct import is the Penrose-fiber
-cumulant representation boundary.  It has seven public declarations and one
-private theorem.  The seven public names enter both registries in source
-order; the private uniqueness theorem enters neither registry.
+`90dd49de2e7fc1413d366214042eb554484f336920f35f6a28051a42636c1a09`,
+195 lines and 8234 bytes.  Its sole direct import is the bounded
+equation-(5.70) Penrose construction.  It has four public declarations and
+five private declarations.  The public four enter both registries in source
+order; all private mechanics enter neither registry.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,433 build jobs;
-- 777 umbrella modules and 778 trust-audited Lean files;
-- a 777-module/1,467-internal-edge import DAG;
-- 4,995 axiom-audited declarations using only `Classical.choice`,
+- 9,434 build jobs;
+- 778 umbrella modules and 779 trust-audited Lean files;
+- a 778-module/1,468-internal-edge import DAG;
+- 4,999 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,148 blueprint declarations;
+- 7,152 blueprint declarations;
 - the English check on 16 files;
 - and the documentation-link check on 16 files and 11 local links.
 
@@ -51,30 +51,27 @@ second full verification merely to reproduce these measurements.
 
 ### Current Proposition-5.18 frontier
 
-The public helper declarations expose the arbitrary finite-carrier cumulant
-family, subset type, restriction, one-particle tensor complement, and full
-subset expansion in equation (5.70).  The construction record requires
-expansion equality for every finite `Q` with `Q.card <= parameters.A 0`; it
-also requires a pointwise raw-local lift with binders `s`, `1 <= s`,
-`s <= A 0`, `H0`, `H0.1.Nonempty`, and ambient configuration.
+The new constructor solves the unrestricted finite triangular algebra behind
+equation (5.70).  Given any real target family on every finite carrier, it
+defines the coefficient at `Q` as the target value minus all proper-subset
+tensor contributions.  The top-subset tensor is one, so no division or
+nonvanishing premise on the one-particle function is needed.  The complete
+subset expansion reconstructs the target pointwise for every finite `Q`, and
+the empty coefficient is the supplied empty target.
 
-The private theorem proves triangular uniqueness by strong induction inside
-the cardinality cap.  Proper subsets remain admissible and the top-subset
-tensor factor is one.  The public terminal derives
-`H0.card <= s <= parameters.A 0` and therefore converts the supplied
-construction into the existing nonempty Penrose-fiber representation.  It
-does not infer termwise coefficients from one complete `[s]` aggregate.
-Downstream zero-time and Maxwellian rate modules may consume the resulting
-predicate; those analytic compositions deliberately remain outside this
-finite-algebra module.
+This unrestricted algebra does not remove the paper's physical cap.  The
+existing `Proposition518Equation570PenroseCumulantConstruction` still uses
+expansion equality only for `Q.card <= parameters.A 0`, together with the
+admissible nonempty ambient raw lift.  The next substantive source task is to
+construct a relabeling-coherent all-finite-carrier zero-time target from the
+equation-(1.7) initial law and flow, prove that the bounded raw Penrose family
+expands that same target, and discharge the ambient-to-local lift.  Current
+Definition-4.8 and zero-time correlation APIs do not provide that package.
 
-The source map is equation (5.70), printed page 54, and its derivation through
-equations (5.74)--(5.79), printed page 55.  The construction record remains a
-premise: no declaration derives it from the equation-(1.7) initial law or
-proves that the ambient raw graph sum is local on `z_H0`.  The Lean
-rooted-selection range is not identified with all paper forests.  No empty
-normalization, unconditional full equation (5.79), printed equation (5.81),
-complete equation (5.82), Proposition 5.18, rate, or Theorem 1 follows.
+The source map is equation (5.70), printed page 54.  No relabeling naturality,
+raw Penrose construction, bounded raw expansion, ambient locality,
+dependency-package update, equation (3.15), unconditional full equation
+(5.79), Proposition 5.18, rate, or Theorem 1 follows.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
