@@ -16854,3 +16854,67 @@ Static integration checks project 9,446 build jobs, 790 umbrella modules,
 declarations, 7,201 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-17: close the raw-aggregate generated zero-time endpoint
+
+Added
+`Boltzmann/Main/Proposition518Equation579RawAggregateZeroTimeRate.lean`.
+Its three public declarations, in source order, are
+`exists_pos_correlationErrorL1_zero_le_epsilonPower_add_excludedOverlap_of_initialLaw_fixedScales`,
+`exists_pos_correlationErrorL1_zero_le_epsilonPower_of_initialLaw_fixedScales`,
+and
+`exists_pos_correlationErrorL1_zero_le_epsilonPower_of_initialLaw_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales`.
+There are no private declarations.
+
+The first theorem composes the constructed raw aggregate layer-zero gap rate
+with the exact equation-(1.18) zero-time correlation-error bridge.  It fixes
+`d`, `L`, a finite AE density cap `rho`, and the target exponent before its
+positive threshold.  For every later parameter and dependency package it
+assumes, in order, `h315`, `h316`, `h318`, `hzero`, `hflow`, and `hinitial`,
+then a nonempty logarithmic-range sector and the density cap.  The conclusion
+keeps exactly one literal product-density integral outside the hard-core
+nonoverlap set.
+
+The second theorem chooses
+`sourceRate = (targetRate + min (initialLinkUpsilon d) d) / 2`.  The first
+theorem and the independent page-62 excluded-overlap estimate are invoked at
+this same midpoint and the same `parameters.epsilon`.  Their thresholds and
+the finite-sum threshold are intersected, and a `Fin 2` family with exactly
+two identical midpoint exponents absorbs the layer-zero gap power and the one
+overlap power into the requested target power.  The overlap is retained once,
+estimated once, and never duplicated.
+
+The third theorem derives `rho` as
+`ENNReal.ofReal A * gaussianMass (2 * beta) d`.  A supplied
+`PaperBoltzmannSolution` and the equation-(1.16) Maxwellian
+essential-supremum estimate provide its AE spatial-density premise.  It keeps
+the same standard six structural hypotheses and reaches the genuine generated
+zero-time power inequality without any explicit representation premise.
+
+None of the three signatures contains `Proposition325EmptyCumulant`,
+`hEmpty`, an individual `RepresentationAt`, or a global `ConcreteSigned`
+representation.  No aggregate-to-termwise inference or infinite
+sum--integral exchange is introduced.  Positivity of `targetRate` is not
+assumed.
+
+This closes the representation-free generated zero-time endpoint under the
+standard structural, law/flow, density, and hard-core inputs.  It does not
+construct a termwise full equation (5.79), prove equation (5.81) or the
+complete equation (5.82), supply the missing `B0` estimate, establish a
+positive-time estimate, complete Proposition 5.18 in full, or prove Theorem
+1.  The source map is equations (1.16) and (1.18), printed page 6; equations
+(3.15), (3.16), and (3.18), printed page 34; equation (5.70), printed page
+54; the selected-forest route on printed pages 55--56; and Step 5 on printed
+page 62.
+
+The source SHA-256 is
+`0b2d16fbb28718e05fa3b34263f48084781c0ba5e84f885e9e8a94d6b96bf52c`;
+the file has 279 lines and 14598 bytes, three direct imports, three public
+theorems, and no private declarations.  Exactly the public three enter both
+registries in source order.
+
+Static integration checks project 9,447 build jobs, 791 umbrella modules,
+792 trust-audited Lean files, a 791-module/1,489-edge DAG, 5,051 axiom
+declarations, 7,204 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.

@@ -6321,3 +6321,40 @@ SHA-256
 386 lines and 18276 bytes, three direct imports, three public theorems, and
 eight private declarations.  Exactly the public three enter both registries
 in source order; the private declarations enter neither.
+
+### Raw aggregate generated zero-time rate
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (1.18), printed page 6; equations (3.15)--(3.16) and (3.18), printed page 34; equation (5.70), printed page 54; the equation-(5.79) selected-forest gap route on printed pages 55--56 | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_add_excludedOverlap_of_initialLaw_fixedScales` | Under exactly `h315`, `h316`, `h318`, `hzero`, `hflow`, and `hinitial`, transports the constructed raw aggregate layer-zero gap rate through the genuine zero-time correlation-error bridge.  The conclusion retains exactly one literal hard-core excluded-overlap integral. |
+| The selected-forest rate on printed pages 55--56 and the excluded-overlap estimate and finite-power absorber in Step 5 on printed page 62 | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_of_initialLaw_fixedScales` | Uses `sourceRate = (targetRate + min (initialLinkUpsilon d) d) / 2` for both the aggregate gap and the one overlap estimate.  One unchanged `parameters.epsilon` enters all three intersected thresholds, and a `Fin 2` family with exactly two midpoint powers gives the requested zero-time power. |
+| Equation (1.16), printed page 6, together with the preceding zero-time rate | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_of_initialLaw_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales` | A supplied paper solution and Maxwellian essential-supremum bound construct the finite density cap `ENNReal.ofReal A * gaussianMass (2 * beta) d`, then discharge the density premise of the generated zero-time endpoint. |
+
+The two fixed-density theorems place `d`, `L`, finite `rho`, and
+`targetRate`, together with the dimensional and initial-link inequalities,
+before the positive threshold.  After the parameter and dependency records,
+the standard premises occur in the exact order `h315`, `h316`, `h318`,
+`hzero`, `hflow`, and `hinitial`, followed by the nonempty logarithmic sector
+and the AE density bound.  The Maxwellian theorem instead fixes `beta` and
+`A`, then quantifies over `T`, the same six premises, the paper solution, and
+the equation-(1.16) bound.
+
+No theorem assumes `Proposition325EmptyCumulant`, an `hEmpty` witness, an
+individual `RepresentationAt`, or a global `ConcreteSigned` representation.
+The complete raw aggregate is consumed only by the imported gap theorem; no
+aggregate equality is inverted termwise and no infinite sum is moved through
+an integral.  The overlap mass appears once in the literal bridge, is bounded
+once, and contributes exactly one of the two midpoint powers.
+
+Positivity of `targetRate` is not assumed.  These declarations do not prove a
+termwise full equation (5.79), printed equation (5.81), the complete equation
+(5.82), the missing `B0` estimate, a positive-time estimate, Proposition 5.18
+in full, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579RawAggregateZeroTimeRate.lean` has
+SHA-256
+`0b2d16fbb28718e05fa3b34263f48084781c0ba5e84f885e9e8a94d6b96bf52c`,
+279 lines and 14598 bytes, three direct imports, three public theorems, and no
+private declarations.  Exactly the public three enter both registries in
+source order.

@@ -6978,6 +6978,58 @@ The source has 386 lines and 18276 bytes, with three imports, three public
 theorems, and eight private declarations.  Exactly the public three enter
 both registries in source order; the private declarations enter neither.
 
+## Proposition 5.18 raw aggregate generated zero-time-rate freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579RawAggregateZeroTimeRate.lean`.
+Its three direct imports, in lexical order, are the Maxwellian
+excluded-overlap logarithmic-rate module, the all-`H0` selected-forest
+zero-time-rate module, and the raw aggregate cumulant-rate module.  Its public
+declarations, in source order, are
+
+- `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_add_excludedOverlap_of_initialLaw_fixedScales`;
+- `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_of_initialLaw_fixedScales`;
+- `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_of_initialLaw_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales`.
+
+There is no private declaration.  The first two statements freeze `d`, `L`,
+finite `rho`, `targetRate`, the dimension lower bound, and the two strict rate
+inequalities before choosing `epsilon0`.  After the parameter and dependency
+records, their standard premises are frozen in exactly this order: `h315`,
+`h316`, `h318`, `hzero`, `hflow`, and `hinitial`.  They then quantify over a
+nonempty sector in the logarithmic range and its supplied AE spatial-density
+bound.  No `Proposition325EmptyCumulant`, `hEmpty`, individual
+`RepresentationAt`, or global `ConcreteSigned` premise is frozen.
+
+The first conclusion freezes the genuine generated zero-time
+`correlationErrorL1` below the constructed raw aggregate gap power plus one
+literal excluded-overlap integral.  The hard-core complement occurs exactly
+once.  The second statement freezes
+`sourceRate = (targetRate + min (initialLinkUpsilon d) d) / 2`, uses the same
+`parameters.epsilon` for the gap, overlap, and scalar thresholds, and freezes
+exactly two midpoint powers through `Fin 2`.  Thus the one retained overlap
+term is estimated once and contributes one, not two, of those powers.
+
+The final statement freezes `d`, `L`, `beta`, `A`, and `targetRate` before
+its positive threshold.  After `T` and the same standard six premises, it
+assumes a supplied paper solution and the equation-(1.16) Maxwellian
+essential-supremum bound.  The derived density cap is
+`ENNReal.ofReal A * gaussianMass (2 * beta) d`; no representation source is
+reintroduced.
+
+The source map is equations (1.16) and (1.18), printed page 6; equations
+(3.15), (3.16), and (3.18), printed page 34; equation (5.70), printed page
+54; the raw aggregate and selected-forest estimates on printed pages 55--56;
+and the excluded-overlap and finite-power steps on printed page 62.  The
+statements freeze no positivity of `targetRate`, termwise full equation
+(5.79), printed equation (5.81), complete equation (5.82), missing `B0`
+estimate, positive-time estimate, full Proposition 5.18, or Theorem 1.
+
+Review evidence dated 2026-08-17 is SHA-256
+`0b2d16fbb28718e05fa3b34263f48084781c0ba5e84f885e9e8a94d6b96bf52c`.
+The source has 279 lines and 14598 bytes, with three imports, three public
+theorems, and no private declaration.  Exactly the public three enter both
+registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

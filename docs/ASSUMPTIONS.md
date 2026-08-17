@@ -8497,3 +8497,65 @@ page 62.  The authoritative source SHA-256 is
 `1cf12af50355affd18a8c67abea6e0f4873dc21a4a23013a670cba06814eee68`;
 the file has 386 lines and 18276 bytes, three direct imports, three public
 theorems, and eight private declarations.
+
+## Raw aggregate generated zero-time-rate assumptions
+
+`Proposition518Equation579RawAggregateZeroTimeRate` directly imports, in
+lexical order, the Maxwellian excluded-overlap logarithmic-rate module, the
+all-`H0` selected-forest zero-time bridge, and the raw aggregate cumulant-rate
+module.  Its three public theorems are, in source order,
+`exists_pos_correlationErrorL1_zero_le_epsilonPower_add_excludedOverlap_of_initialLaw_fixedScales`,
+`exists_pos_correlationErrorL1_zero_le_epsilonPower_of_initialLaw_fixedScales`,
+and
+`exists_pos_correlationErrorL1_zero_le_epsilonPower_of_initialLaw_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales`.
+The module has no private declaration.
+
+The first two statements fix `d`, `L`, a finite AE spatial-density cap `rho`,
+and `targetRate`, with `2 <= d`,
+`targetRate < initialLinkUpsilon d`, and `targetRate < d`, before choosing one
+positive `epsilon0`.  For every later parameter and dependency package they
+assume dimension compatibility, the fixed value of `L`, smallness of
+`parameters.epsilon`, and exactly the standard structural premises, in order:
+`h315`, `h316`, `h318`, `hzero`, `hflow`, and `hinitial`.  The sector is
+nonempty and lies in the logarithmic range, and the AE density bound is
+supplied at `rho`.  There is no `Proposition325EmptyCumulant`, `hEmpty`,
+individual `RepresentationAt`, or global `ConcreteSigned` premise.
+
+The first theorem combines the constructed raw aggregate layer-zero gap rate
+with the exact equation-(1.18) zero-time bridge.  Its conclusion retains one
+literal integral of the initial product density on the complement of the
+hard-core nonoverlap set.  This overlap term occurs once; it is neither
+duplicated nor absorbed in that theorem.
+
+The second theorem sets
+`sourceRate = (targetRate + min (initialLinkUpsilon d) d) / 2`.  It applies the
+first theorem and the independent excluded-overlap estimate at that identical
+midpoint and at the same `parameters.epsilon`.  A `Fin 2` family with exactly
+two entries, both `sourceRate`, absorbs the aggregate-gap power and the single
+overlap power into the requested target power.  The three positive thresholds
+are intersected without introducing a second diameter or a rescaled epsilon.
+
+The Maxwellian terminal replaces the supplied density cap by
+`ENNReal.ofReal A * gaussianMass (2 * beta) d`.  It fixes `d`, `L`, `beta`,
+`A`, and `targetRate` before its threshold, assumes `0 < beta`, and then
+quantifies over `T`, the same standard six structural premises, a supplied
+`PaperBoltzmannSolution`, and the equation-(1.16)
+`maxwellianEssSupBound beta A f T`.  Those inputs construct the finite AE
+spatial-density bound and feed the second theorem; no representation source
+reappears.
+
+The source map is equation (1.16) and the correlation-error definition
+(1.18), printed page 6; equations (3.15), (3.16), and (3.18), printed page
+34; equation (5.70), printed page 54; the raw aggregate and selected-forest
+estimates on printed pages 55--56; and the excluded-overlap estimate and
+finite-power absorption in Step 5 on printed page 62.  Positivity of
+`targetRate` is not assumed.  The module does not prove a termwise full
+equation (5.79), printed equation (5.81), the complete equation (5.82), the
+missing `B0` estimate, a positive-time estimate, Proposition 5.18 in full, or
+Theorem 1.
+
+The authoritative source SHA-256 is
+`0b2d16fbb28718e05fa3b34263f48084781c0ba5e84f885e9e8a94d6b96bf52c`;
+the file has 279 lines and 14598 bytes, three direct imports, three public
+theorems, and no private declaration.  Exactly the public three enter both
+registries in source order.
