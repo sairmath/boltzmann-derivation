@@ -7442,6 +7442,70 @@ enter both registries once in source order.  Static integration projects
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until the root-owned staged full verification.
 
+## Exact-root-fiber main-estimate context boundary freeze
+
+The frozen source is
+`Boltzmann/Estimates/Proposition325ExactRootFiberMainEstimateContextBoundary.lean`.
+Its two direct imports, in lexical order, are
+`Boltzmann.Estimates.Main` and
+`Boltzmann.Molecule.Proposition325ExactRootFiberFormula`.  Its nine public
+declarations, in source order, are
+
+- `Boltzmann.Estimates.MainEstimateCommonContext`;
+- `Boltzmann.Estimates.Proposition325LegacyEnumerationPayload`;
+- `Boltzmann.Estimates.Proposition325ExactRootFiberEnumerationPayload`;
+- `Boltzmann.Estimates.mainEstimateContextEquivCommonLegacy`;
+- `Boltzmann.Estimates.Proposition325LegacyEnumerationPayload.toExactRootFiber`;
+- `Boltzmann.Estimates.ExactRootFiberMainEstimateContext`;
+- `Boltzmann.Estimates.ExactRootFiberProposition325Data`;
+- `Boltzmann.Estimates.MainEstimateContext.toExactRootFiber`;
+- `Boltzmann.Estimates.Proposition325Data.toExactRootFiber`.
+
+There are no private declarations.  The common structure freezes the exact
+representation-independent fields of the legacy main-estimate context.  The
+two payloads freeze dependent class and integral packages over the same
+parameters and `data.fA`; each integral package remains indexed by its own
+class package.  The dependency record, its initial density fields, and its
+paper-configuration carriers are retained definitionally.
+
+The flat legacy context is genuinely equivalent to the dependent sigma of a
+common context and its legacy payload.  This statement is only a lossless
+record decomposition.  The legacy-payload-to-exact declaration freezes a
+different, one-way mathematical restriction and is not an equivalence.  It
+requires a supplied global legacy payload and has no exact-to-global
+converse.
+
+The exact payload freezes regular `F` for every literal
+`H subset [A_ell]`, `FError` for `1 <= s <= A_ell` at `[s]`, and
+`FTruncationError` for `1 <= s <= A_L` at `[s]` for each positive layer.
+No cap monotonicity, carrier replacement, or exchange of `A_ell` with `A_L`
+is frozen.
+
+The exact context and Proposition-3.25 predicate retain the dependent order
+common context, class package, integral package, then complete formula proof.
+The final two bridges freeze only a restriction of an already supplied legacy
+context and legacy formula proof.  No exact object is constructed from common
+context or molecule data alone.
+
+The separate representation-neutral view remains a consumer projection and
+is not a complete formula package.  No `MainEstimates` or positive-time
+family migration, exact existence inhabitant, Proposition 5.18 result,
+analytic rate, allowed-dependency conclusion, or Theorem 1 result is frozen.
+
+The source map is Proposition 3.25 and equations (3.14)--(3.20) on printed
+pages 33--34 and the shared-input use in the final assembly on printed page
+62.
+
+Review evidence dated 2026-08-17 is SHA-256
+`5f7214b86cf5b9852127463c57d3c3e7ec21b6b36decdd661f8e4e2be620db57`.
+The source has 163 lines and 7017 bytes, with two direct imports, nine public
+declarations, and no private declaration.  Exactly the public declarations
+enter both registries once in source order.  Static integration projects
+9,455 build jobs, 799 umbrella modules, 800 trust files, a
+799-module/1,501-edge DAG, 5,103 axiom declarations, 7,256 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until the root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

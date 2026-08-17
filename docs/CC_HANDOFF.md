@@ -15,62 +15,67 @@ its older example.
 ### Current checkpoint and verification status
 
 The current exact-nine-path staged integration descends directly from clean
-verified predecessor `05761939d2672a4bcd52d7ac1b31ca21831afb30`
-(`Add exact Proposition 3.25 root-fiber formulae`).  That predecessor's actual
-full verification recorded 9,453 build jobs, 797 generated umbrella modules,
-798 trust-audited Lean files, a 797-module/1,498-internal-edge import DAG,
-5,088 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
-and `propext`, 7,241 blueprint declarations, English 16, and links 16
-files/11 local links.
+verified predecessor `c492bd3eaa382ada66b3d3c282363de47576c464`
+(`Add a representation-neutral Proposition 3.25 view`).  That predecessor's
+actual full verification recorded 9,454 build jobs, 798 generated umbrella
+modules, 799 trust-audited Lean files, a 798-module/1,499-internal-edge import
+DAG, 5,094 axiom-audited declarations using only `Classical.choice`,
+`Quot.sound`, and `propext`, 7,247 blueprint declarations, English 16, and
+links 16 files/11 local links.
 
 The current integration adds one source and its umbrella import, registers
-its six public declarations in both registries, and updates the five English
+its nine public declarations in both registries, and updates the five English
 documents.  The source and exact-nine-path dirty audits passed independently.
 The index contains exactly those nine paths, the working tree matches the
 index without unstaged drift, and the root-owned unique full verification
 passed on this exact staged state.  These measurements are authoritative and
 must not be rerun merely for reproduction.
 
-The unique full verification passed with 9,454 build jobs, 798 generated
-umbrella modules, 799 trust-audited Lean files, a
-798-module/1,499-internal-edge import DAG, 5,094 axiom-audited declarations
-using only `Classical.choice`, `Quot.sound`, and `propext`, 7,247 blueprint
+The unique full verification passed with 9,455 build jobs, 799 generated
+umbrella modules, 800 trust-audited Lean files, a
+799-module/1,501-internal-edge import DAG, 5,103 axiom-audited declarations
+using only `Classical.choice`, `Quot.sound`, and `propext`, 7,256 blueprint
 declarations, English 16, and links 16 files/11 local links.  Gate 9 skipped as
 expected because `Boltzmann/Examples.lean` is absent, and generated/dependency
 gate 10 was clean.  Do not run a second full verification merely to reproduce
 these results.
 
-### Current Proposition-3.25 consumer-view frontier
+### Current exact-root-fiber main-estimate context frontier
 
 The authoritative new source is
-`Boltzmann/Molecule/Proposition325RepresentationNeutralConsumerView.lean`,
+`Boltzmann/Estimates/Proposition325ExactRootFiberMainEstimateContextBoundary.lean`,
 SHA-256
-`596f6626df6eeea4c7ef2a38f41802ae37de185918941c7f209c77d685d36310`,
-131 lines and 6042 bytes.  Its sole direct import is
-`Proposition325ExactRootFiberFormula`.  It has six public declarations and no
-private declaration.  Exactly the public declarations enter both registries
-once in source order.
+`5f7214b86cf5b9852127463c57d3c3e7ec21b6b36decdd661f8e4e2be620db57`,
+163 lines and 7017 bytes.  Its two direct imports, in lexical order, are
+`Boltzmann.Estimates.Main` and
+`Boltzmann.Molecule.Proposition325ExactRootFiberFormula`.  It has nine public
+declarations and no private declaration.  Exactly the public declarations
+enter both registries once in source order.
 
-The three predicates isolate the initial-value clause of equation (3.16), the
-layer-zero clause of equation (3.18) on `1 <= s <= A_0`, and the positive-layer
-error split on a literal positive layer with `1 <= s <= A_ell`.  The common
-view adds equations (3.14), (3.15), and (3.19) and the empty-cumulant
-convention.  One projection is provided from each complete legacy and exact
-root-fiber formula package.
+`MainEstimateCommonContext` retains the common parameter, dimension, weight,
+constant-sequence, solution, and dependency fields.  The legacy and exact
+payloads retain their dependent class packages and integral realizations over
+the same `data.fA`.  Regular `F` uses every literal
+`H subset [A_ell]`, `FError` uses `1 <= s <= A_ell` at `[s]`, and
+`FTruncationError` uses `1 <= s <= A_L` at `[s]` for every positive layer.
 
-The view is only a downstream consumer interface.  It does not replace either
-complete formula package or discard that package's root carriers, class sums,
-classwise finiteness premises, or terminal `A_L` clauses.  The two complete
-packages are not declared equivalent, and neither projection has a converse.
-No class-level fact is inferred from an aggregate identity.
+The existing flat legacy context is genuinely equivalent to the dependent
+sigma of the common context and its legacy payload.  This is a lossless
+implementation decomposition.  The legacy-payload-to-exact bridge is a
+different, one-way restriction: it requires an already supplied global
+payload and has no exact-to-global converse.  The context and formula bridges
+likewise require the corresponding legacy context and proof.
+
+The separate representation-neutral view remains the consumer interface for
+arguments that do not inspect class sums; it is not a complete formula
+package.  This boundary does not migrate `MainEstimates`, the positive-time
+context family, or the page-62 assembly.  It constructs no exact object from
+common-context or molecule data alone, no existence inhabitant, and no
+Proposition 5.18 result, analytic rate, or Theorem 1 result.
 
 The source map is Proposition 3.25 and equations (3.14)--(3.20) on printed
-pages 33--34, the convention `E_empty = 1` in the hypothesis of Proposition
-5.16 on printed page 49, and the consumer argument on printed page 62.  The
-module remains in the molecule layer so molecule-level and estimate-level
-consumers can import it without a cycle.  It does not migrate
-`MainEstimateContext`, construct a formula or existence inhabitant, or prove
-an analytic estimate, Proposition 5.18 result, rate, or Theorem 1 result.
+pages 33--34 and the common-input motivation in the final assembly on printed
+page 62.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

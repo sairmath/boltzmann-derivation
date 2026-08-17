@@ -6653,3 +6653,44 @@ jobs, 798 umbrella modules, 799 trust files, a 798-module/1,499-edge import
 DAG, 5,094 axiom declarations, 7,247 blueprint declarations, English 16, and
 links 16 files/11 local links.  These counts remain pending until the
 root-owned staged full verification.
+
+### Exact-root-fiber main-estimate context boundary
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Proposition 3.25 and equations (3.14)--(3.20), printed pages 33--34; final assembly, printed page 62 | `Boltzmann.Estimates.MainEstimateCommonContext`, `Boltzmann.Estimates.Proposition325LegacyEnumerationPayload`, `Boltzmann.Estimates.Proposition325ExactRootFiberEnumerationPayload` | Separates the representation-independent parameter, solution, and dependency data from either dependent enumeration/integral implementation payload. |
+| Existing flat main-estimate context | `Boltzmann.Estimates.mainEstimateContextEquivCommonLegacy` | Gives a genuine equivalence with the dependent sigma of the common context and the legacy payload; this is a lossless implementation refactor, not an equivalence between legacy and exact class premises. |
+| Equations (3.16)--(3.20), printed page 34 | `Boltzmann.Estimates.Proposition325LegacyEnumerationPayload.toExactRootFiber` | Conditionally restricts a supplied global legacy payload to the exact fixed-root fibers.  It has no reverse map. |
+| Proposition 3.25 and equations (3.14)--(3.20), printed pages 33--34 | `Boltzmann.Estimates.ExactRootFiberMainEstimateContext`, `Boltzmann.Estimates.ExactRootFiberProposition325Data`, `Boltzmann.Estimates.MainEstimateContext.toExactRootFiber`, `Boltzmann.Estimates.Proposition325Data.toExactRootFiber` | Packages the exact dependent context and transports a supplied legacy context and formula proof to it.  No exact package is produced without the corresponding legacy payload or proof. |
+
+Both payloads use the same common `parameters` and `data.fA`, and each
+integral package depends on its own class package.  The exact carriers remain
+regular `F` at every `H subset [A_ell]`, `FError` at
+`1 <= s <= A_ell` and root `[s]`, and `FTruncationError` at
+`1 <= s <= A_L` and root `[s]` for every positive layer.  The construction
+does not exchange the current-layer and terminal caps.
+
+Only the flat legacy-record decomposition is an equivalence.  The
+mathematical bridge is legacy-to-exact because it restricts global
+enumerations to subtypes; no fixed-root package is extended back to a global
+enumeration.  The common context also retains the original dependent initial
+density fields and paper-configuration carriers definitionally.
+
+The representation-neutral consumer view is owned by its separate molecule
+module and remains a projection from complete formula packages.  It is not a
+replacement for `ExactRootFiberProposition325Data`.  This context boundary
+does not migrate `MainEstimates`, the positive-time family, or the page-62
+assembly, construct an existence inhabitant, or prove Proposition 5.18, an
+analytic rate, or Theorem 1.
+
+The source
+`Boltzmann/Estimates/Proposition325ExactRootFiberMainEstimateContextBoundary.lean`
+has SHA-256
+`5f7214b86cf5b9852127463c57d3c3e7ec21b6b36decdd661f8e4e2be620db57`,
+163 lines and 7017 bytes, two direct imports, nine public declarations, and
+no private declarations.  Exactly the nine public declarations enter both
+registries once in source order.  Static integration projects 9,455 build
+jobs, 799 umbrella modules, 800 trust files, a 799-module/1,501-edge import
+DAG, 5,103 axiom declarations, 7,256 blueprint declarations, English 16,
+and links 16 files/11 local links.  These counts remain pending until the
+root-owned staged full verification.
