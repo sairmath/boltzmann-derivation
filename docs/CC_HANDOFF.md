@@ -16,34 +16,36 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`27081f4272ba391f458e2e1ea4ec57cb45bf5e41`
-(`Package the raw aggregate zero-time boundary`).  It adds one source and its
-umbrella import, updates both declaration registries and the four English
-ledgers, and updates this handoff.  The index contains exactly those nine
-paths, the working tree matches that index without unstaged drift, and no
-checkpoint commit exists.  The source and dirty-tree audits passed, and the
-root-owned unique full verification passed on this exact staged index.
+`efb01d8290a8a65a320d335c013de8d4e6694682`
+(`Close the raw aggregate context-family time interval`).  It adds one source
+and its umbrella import, updates both declaration registries and the four
+English ledgers, and updates this handoff.  The index contains exactly those
+nine paths, the working tree matches that index without unstaged drift, and
+no checkpoint commit exists.  The source and dirty-tree audits passed, and
+the root-owned unique full verification passed on this exact staged index.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579RawAggregateClosedTimeContextFamily.lean`,
+`Boltzmann/Main/Proposition518Equation570CanonicalLayerZeroClosedTimeContextFamily.lean`,
 SHA-256
-`ec9190bd045f78dc5a6a4fc482c04c14521289e11b2738c3db3f2964b78fce35`,
-145 lines and 7069 bytes.  Its two direct imports are the conditional
-closed-time context-family module and the raw-aggregate zero-time boundary,
-in that order.  It has one public theorem and no private declaration.  Exactly
-the public theorem enters both registries once.
+`acd88a6e7cd7848dd9fc40b0fb53fb5717dffaca23662525d2921f750040139e`,
+467 lines and 22799 bytes.  Its direct imports are
+`Proposition518Equation570CanonicalFiniteCorrelationTarget` and
+`Proposition518Equation579RawAggregateClosedTimeContextFamily`, in lexical
+order.  It has one public theorem and nineteen private declarations.  Exactly
+the public theorem enters both registries once in source order; all nineteen
+private declarations remain absent.
 The public API is
-`exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroMatch`.
+`exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride`.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,449 build jobs;
-- 793 umbrella modules and 794 trust-audited Lean files;
-- a 793-module/1,493-internal-edge import DAG;
-- 5,053 axiom-audited declarations using the permitted trio
+- 9,450 build jobs;
+- 794 umbrella modules and 795 trust-audited Lean files;
+- a 794-module/1,495-internal-edge import DAG;
+- 5,054 axiom-audited declarations using the permitted trio
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,206 blueprint declarations;
+- 7,207 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -56,37 +58,44 @@ only this handoff and reruns only the generator, English, and link checks.
 
 ### Current Proposition-5.18 frontier
 
-The new theorem fixes `d`, `L`, positive `T`, `beta`, `maxwellianA`, and
-`Cstar14`, followed by the six scalar side conditions, before its positive
-epsilon threshold.  It intersects the existing conditional closed-time
-threshold with the raw-aggregate zero-time threshold and returns exactly
-`min epsilonPositive epsilonZero`.
+The module maps each supplied positive-time context to an auxiliary
+dependency package.  Its finite-carrier target is one on the empty carrier
+and the canonical exact zero-time correlation on every nonempty carrier.  It
+changes only time-zero `truncatedCorrelation`, setting it to the exact
+correlation, and time-zero `cumulant`, setting it to the recursively
+constructed equation-(5.70) coefficient family.
 
-After the threshold, the common gradient predicate, initial density,
-Boltzmann solution, and generated original flow precede the supplied paper
-solution and global equation-(1.16)
-`maxwellianEssSupBound beta maxwellianA f T`.  The same epsilon indexes the
-positive-time family.  Its analytic inputs are followed by exactly one
-`Proposition325LayerZeroTruncationMatch` for
-`family.context ⟨T, hT, le_rfl⟩`.
+The map preserves the initial-law and original-flow matches and reconstructs
+the complete `Proposition325Formulae` and `MainEstimates`.  Equation (3.15) at
+layer zero uses equation (5.70) and equation (3.18); its positive layers and
+equation (3.14) transport through proved nonzero layer and final times.  The
+positive-time analytic inputs are mapped as well, with the two changed fields
+transported through those nonzero-time rewrites.  Every mapped context has a
+constructed `Proposition325LayerZeroTruncationMatch`.
 
-The proof selects the literal endpoint
-`tTop : Set.Ioc (0 : NNReal) T := ⟨T, hT, le_rfl⟩`.  That context supplies
-the common dimension, `L`, epsilon, data, classes, and integrals;
-`inputs.mainEstimates tTop` supplies equations (3.15), (3.16), and (3.18).
-Family fields supply the initial-law and original-flow matches and the density
-equalities needed to transport the paper solution.  The constructed
-`ZeroTimeCorrelationBound` is rewritten to the same outer epsilon before the
-existing closed-time theorem splits `t = 0` from `0 < t <= T`.
+The public theorem applies the imported conditional closed-time capstone to
+the mapped family and its internally constructed terminal match.  It exposes
+no terminal `hzero` binder and uses one unchanged epsilon for the supplied
+family, mapped family, analytic estimates, generated evolution, and exact
+`paperTheta d` conclusion.  The paper solution and global equation-(1.16)
+Maxwellian bound remain premises.
 
-The source map is equations (1.16)--(1.18), printed page 6; equations
-(3.15)--(3.18), printed page 34; the initial cumulant route on printed pages
-54--56; and the positive-time Propositions 6.1--6.3 assembly and time split on
-printed page 62.  The module constructs no context family, analytic inputs,
-terminal layer-zero match, global Maxwellian bound, or positive-time estimate.
-It proves no dynamic propagation, allowed-dependency result for `L` or
-`Cstar14`, full Proposition 5.18, or Theorem 1, and introduces no `B0` or
-additional initial-data assumption.
+This auxiliary override does not derive the match for the caller's fixed
+original dependency data; that match remains underdetermined by
+`MatchesOriginalFlow`, `Proposition325Formulae`, and `MainEstimates`.  It
+proves no equality with the caller's original cumulants, and its private maps
+consume a supplied family and analytic inputs rather than constructing the
+original family or estimates from scratch.
+
+The source map is equations (1.16) and (1.18), printed page 6; equations
+(3.14)--(3.18), printed page 34; equation (5.70)'s triangular construction on
+printed page 54; and the zero/positive-time assembly on printed page 62.  The
+module constructs no raw Penrose family, locality theorem, individual
+equation-(5.79) representation, relabeling naturality, paper solution, or
+global Maxwellian bound.  Its public API has no separate `hEmpty`, `B0`,
+`RepresentationAt`, `ConcreteSigned`, raw Penrose, or naturality premise.  It
+proves no full Proposition 5.18, allowed dependencies for `L` or `Cstar14`,
+or Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
