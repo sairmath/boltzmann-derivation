@@ -17488,3 +17488,49 @@ jobs, 799 umbrella modules, 800 trust files, a 799-module/1,502-edge DAG,
 axiom declarations, 7,293 blueprint declarations, English 16, and links 16
 files/11 local links.  The projected counts remain pending until the
 root-owned staged full verification.
+
+## 2026-08-17: iterate the Proposition-3.25 layer error through the neutral bundle
+
+Added
+`Boltzmann/Estimates/Proposition325CommonLayerErrorIteration.lean` with five
+lexical direct-owner imports, nine public declarations, and one private
+triangle-inequality helper.  The helper is absent from both public registries.
+
+The three common quantities are the total-error and first-error
+paper-configuration `L1` norms and the equation-(3.19) amplification factor.
+Three `rfl` theorems preserve their exact agreement with the existing legacy
+quantities after the flat/common context equivalence.
+
+The one-step theorem retains only the positive-layer split from equation
+(3.18), equation (3.19), explicit first-error measurability, `1 <= s`,
+`1 <= ell <= L`, and `s <= A_ell`.  The closed theorem additionally consumes
+the initial total-error identity and retains `s <= A_0` plus the cap at every
+used layer.  `RepresentationNeutralMainEstimates.layerErrorNorm_le_sum`
+extracts exactly these three Proposition-3.25 clauses from the neutral bundle.
+No new theorem accepts a complete legacy or exact-root-fiber formula package.
+
+The source map is equations (3.18)--(3.19) on printed page 34, the separate
+first-error estimate (6.4) on printed page 61, and its use after iteration in
+Step 2 on printed page 62.  Equation (3.19) has the factor `2` in
+`-2(d-1) Lambda_ell^2 A_ell`; the page-62 shorthand omits it.  The formal
+factor follows (3.19), and the theorem stops before substituting (6.4).
+
+There is no reverse representation map, formula reconstruction or package
+equivalence, aggregate-to-termwise inference, first-error estimate, rate,
+Proposition 5.18 result, final-time assembly, or Theorem 1 result.
+
+The frozen source SHA-256 is
+`5aace0544bc093a5347bdbe599999f8959acc2ca66ec9606dc32dc0212cb4324`;
+the file has 199 lines and 8792 bytes, five direct imports, nine public
+declarations, and one private theorem.  Exactly the nine public names enter
+both registries once in source order.
+
+The clean verified predecessor is
+`14d2a9e7114b7b38ec8885004c887bae426614eb`, with actual counts 9,456 build
+jobs, 800 umbrella modules, 801 trust files, an 800-module/1,504-edge DAG,
+5,140 axiom declarations, 7,293 blueprint declarations, English 16, and links
+16 files/11 local links.  This static integration projects 9,457 build jobs,
+801 umbrella modules, 802 trust files, an 801-module/1,509-edge DAG, 5,149
+axiom declarations, 7,302 blueprint declarations, English 16, and links 16
+files/11 local links.  The projected counts remain pending until the root-owned
+staged full verification.

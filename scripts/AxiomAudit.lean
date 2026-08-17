@@ -19,6 +19,7 @@ import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
 import Boltzmann.Estimates.PageSixtyTwoStepTwoLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
+import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
 import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
 import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
 import Boltzmann.Estimates.Proposition518Equation579AmbientCoverage
@@ -5497,3 +5498,12 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.ExactRootFiberMainEstimates.toRepresentationNeutral
 #print axioms Boltzmann.Estimates.MainEstimates.toRepresentationNeutral
 #print axioms Boltzmann.Estimates.MainEstimates.toExactRootFiber
+#print axioms Boltzmann.Estimates.commonLayerErrorNorm
+#print axioms Boltzmann.Estimates.commonLayerErrorOneNorm
+#print axioms Boltzmann.Estimates.commonLayerFactor
+#print axioms Boltzmann.Estimates.commonLayerErrorNorm_legacy_eq
+#print axioms Boltzmann.Estimates.commonLayerErrorOneNorm_legacy_eq
+#print axioms Boltzmann.Estimates.commonLayerFactor_legacy_eq
+#print axioms Boltzmann.Estimates.commonLayerErrorNorm_recursion
+#print axioms Boltzmann.Estimates.commonLayerErrorNorm_le_sum
+#print axioms Boltzmann.Estimates.RepresentationNeutralMainEstimates.layerErrorNorm_le_sum
