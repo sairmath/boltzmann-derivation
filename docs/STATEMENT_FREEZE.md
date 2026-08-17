@@ -7393,6 +7393,55 @@ axiom declarations, 7,241 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until the root-owned staged
 full verification.
 
+## Proposition 3.25 representation-neutral consumer-view freeze
+
+The frozen source is
+`Boltzmann/Molecule/Proposition325RepresentationNeutralConsumerView.lean`.
+Its sole direct import is
+`Boltzmann.Molecule.Proposition325ExactRootFiberFormula`.  Its six public
+declarations, in source order, are
+
+- `Boltzmann.Molecule.Proposition325InitialApproximation`;
+- `Boltzmann.Molecule.Proposition325InitialTotalErrorZero`;
+- `Boltzmann.Molecule.Proposition325PositiveLayerTotalErrorSplit`;
+- `Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView`;
+- `Boltzmann.Molecule.Proposition325Formulae.toRepresentationNeutralConsumerView`;
+- `Boltzmann.Molecule.Proposition325ExactRootFiberFormulae.toRepresentationNeutralConsumerView`.
+
+There are no private declarations.  The initial predicate freezes the
+initial-value clause of equation (3.16).  The zero-layer predicate freezes
+the vanishing total error for `1 <= s <= A_0`.  The positive-layer predicate
+freezes the total-error split at a literal `PositiveCumulantLayerIndex L` for
+`1 <= s <= A_ell`.  No particle-cap monotonicity or substitution of `A_L`
+for `A_ell` is frozen.
+
+The view combines those predicates with equation (3.14), equation (3.15),
+the empty-cumulant convention, and equation (3.19).  Its two projections
+require a complete legacy or exact full package, respectively.  Neither
+projection is a converse, a package equivalence, or a reconstruction of the
+other representation.  The view does not replace the omitted full-package
+fields, including equation-(3.16) positive sums, equation (3.17), the
+equation-(3.18) `FError` bound, classwise `L1` premises, and equation (3.20)
+over `1 <= s <= A_L`.  No aggregate identity is inverted into a termwise
+fact.
+
+The source map is Proposition 3.25 on printed pages 33--34.  The convention
+`E_empty = 1` is explicit in Proposition 5.16 on printed page 49 and is
+consumed implicitly in the printed-page-62 empty-subset separation.  No
+downstream context migration, inhabitant, analytic estimate, Proposition
+5.18 result, convergence rate, allowed-dependency conclusion, or Theorem 1
+result is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`596f6626df6eeea4c7ef2a38f41802ae37de185918941c7f209c77d685d36310`.
+The source has 131 lines and 6042 bytes, with one direct import, six public
+declarations, and no private declarations.  Exactly the public declarations
+enter both registries once in source order.  Static integration projects
+9,454 build jobs, 798 umbrella modules, 799 trust files, a
+798-module/1,499-edge DAG, 5,094 axiom declarations, 7,247 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until the root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

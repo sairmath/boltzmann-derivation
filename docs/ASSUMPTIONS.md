@@ -8907,3 +8907,45 @@ import DAG, 5,088 axiom-audited declarations, 7,241 blueprint declarations,
 the English check on 16 files, and the link check on 16 files and 11 local
 links.  These counts are pending projections until the root-owned staged full
 verification.
+
+## Representation-neutral Proposition 3.25 consumer-view assumptions
+
+`Proposition325RepresentationNeutralConsumerView` records only the clauses
+read by the zero-time and printed-page-62 consumer chains: equations (3.14),
+(3.15), and (3.19), the empty-cumulant convention, the initial-value clause
+of equation (3.16), and the zero-layer and positive-layer total-error clauses
+of equation (3.18).
+
+The quantifier dependencies are unchanged.  The zero-layer total error
+vanishes for `1 <= s <= A_0`.  The positive-layer split is indexed by a
+literal `PositiveCumulantLayerIndex L` and uses `1 <= s <= A_ell`.  The view
+assumes no monotonicity of the particle caps and does not replace `A_ell` by
+the terminal cap `A_L`.
+
+The two projection theorems each require a complete source package: one takes
+`Proposition325Formulae`, and the other takes
+`Proposition325ExactRootFiberFormulae`.  The resulting view does not recover
+either full package and supplies no converse or equivalence.  In particular,
+it omits the positive-layer equation-(3.16) sums, equation (3.17), the
+`FError` bound in equation (3.18), the individual classwise `L1` premises,
+and the equation-(3.20) sums over `1 <= s <= A_L`.  Those clauses remain
+mandatory fields of their respective full packages.
+
+The source map is Proposition 3.25 on printed pages 33--34.  The convention
+`E_empty = 1` is stated in Proposition 5.16 on printed page 49 and is consumed
+implicitly when the printed-page-62 argument separates the empty subset.
+This module performs no downstream context migration, constructs no
+inhabitant, and proves no analytic estimate, Proposition 5.18 result,
+convergence rate, or Theorem 1 result.  It never infers a termwise fact from
+an aggregate identity.
+
+The authoritative source
+`Boltzmann/Molecule/Proposition325RepresentationNeutralConsumerView.lean`
+has SHA-256
+`596f6626df6eeea4c7ef2a38f41802ae37de185918941c7f209c77d685d36310`,
+131 lines and 6042 bytes, one direct import, six public declarations, and no
+private declarations.  Static integration projects 9,454 build jobs, 798
+umbrella modules, 799 trust-audited Lean files, a 798-module/1,499-edge import
+DAG, 5,094 axiom-audited declarations, 7,247 blueprint declarations, the
+English check on 16 files, and the link check on 16 files and 11 local links.
+These counts remain pending until the root-owned staged full verification.

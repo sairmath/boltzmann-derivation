@@ -6619,3 +6619,37 @@ integration projects 9,453 build jobs, 797 umbrella modules, 798 trust files,
 a 797-module/1,498-edge import DAG, 5,088 axiom declarations, 7,241
 blueprint declarations, English 16, and links 16 files/11 local links.  These
 counts are pending until the root-owned staged full verification.
+
+### Representation-neutral Proposition-3.25 consumer view
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Initial-value clause of equation (3.16), printed page 34 | `Boltzmann.Molecule.Proposition325InitialApproximation` | Retains the exact initial approximation clause without exposing either implementation of the positive-layer sums. |
+| Zero-layer and positive-layer clauses of equation (3.18), printed page 34 | `Boltzmann.Molecule.Proposition325InitialTotalErrorZero`, `Boltzmann.Molecule.Proposition325PositiveLayerTotalErrorSplit` | Preserves `1 <= s <= A_0` at the zero layer and a literal `PositiveCumulantLayerIndex L` with `1 <= s <= A_ell` at a positive layer. |
+| Proposition 3.25 and equations (3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49; final consumer argument, printed page 62 | `Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView` | Packages equation (3.14), equation (3.15), `E_empty = 1`, the initial clause of equation (3.16), the two selected equation-(3.18) clauses, and equation (3.19). |
+| Complete legacy and exact Proposition-3.25 packages | `Boltzmann.Molecule.Proposition325Formulae.toRepresentationNeutralConsumerView`, `Boltzmann.Molecule.Proposition325ExactRootFiberFormulae.toRepresentationNeutralConsumerView` | Projects each complete package independently to the same consumer view.  Neither projection constructs the other package. |
+
+The empty-cumulant convention is not printed as part of equation (3.15) on
+page 34.  It is stated explicitly in Proposition 5.16 on printed page 49 and
+is used implicitly when the printed-page-62 argument separates the empty
+subset.
+
+The consumer view does not replace either full formula package.  The legacy
+and exact packages retain their implementation-specific positive-layer
+equation-(3.16) sums, equation (3.17), the `FError` bound from equation
+(3.18), individual classwise `L1` premises, and equation-(3.20) sums over the
+terminal range `1 <= s <= A_L`.  There is no converse projection, package
+equivalence, representation reconstruction, downstream context migration,
+or aggregate-to-termwise inference.
+
+The source
+`Boltzmann/Molecule/Proposition325RepresentationNeutralConsumerView.lean`
+has SHA-256
+`596f6626df6eeea4c7ef2a38f41802ae37de185918941c7f209c77d685d36310`,
+131 lines and 6042 bytes, one direct import, six public declarations, and no
+private declarations.  Exactly the six public declarations enter both
+registries once in source order.  Static integration projects 9,454 build
+jobs, 798 umbrella modules, 799 trust files, a 798-module/1,499-edge import
+DAG, 5,094 axiom declarations, 7,247 blueprint declarations, English 16, and
+links 16 files/11 local links.  These counts remain pending until the
+root-owned staged full verification.
