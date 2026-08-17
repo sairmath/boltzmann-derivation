@@ -6086,3 +6086,28 @@ has SHA-256
 `b7d7a1d6dc04ab8d39ae9941463ec1d7991bfd66cad01ab5d4a690458239e6f9`,
 257 lines and 11665 bytes, two direct imports, six public declarations, and
 four private theorems.
+
+### Canonical finite-carrier truncated-correlation target
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The zero-time target in equation (5.70), printed page 54 | `Boltzmann.Main.equation570CanonicalTruncatedCorrelationTarget` | Pulls `data.truncatedCorrelation Q.card 0` back by deterministic increasing enumeration and is defined on every finite carrier `Q`, without a cardinality premise. |
+| The complete canonical carrier `[s]` used in equations (3.15) and (5.70) | `Boltzmann.Main.equation570CanonicalTruncatedCorrelationTarget_paperParticleLabelSet` | Proves pointwise, uncapped equality with `data.truncatedCorrelation s 0` on the literal `paperParticleLabelSet s`. |
+| Equations (3.15) and (3.18), printed page 34 | `Boltzmann.Main.equation570CanonicalTruncatedCorrelationTarget_zeroTargetCompatible` | From supplied `h315` and `h318`, proves equality with the complete layer-zero cumulant aggregate for the same full carrier, `1 <= s <= A 0`; it asserts no termwise identity. |
+| Equation (3.15), printed page 34, after the equation-(5.70) triangular override | `Boltzmann.Main.proposition325DependenciesWithEquation570CanonicalTruncatedCorrelationTarget_equation315` | Uses the exact override iff and the preceding capped aggregate equality to construct the overridden equation-(3.15) proof. |
+| Equation (1.11), printed page 5, and equations (5.74)--(5.75), printed page 55 | `Boltzmann.Main.ofReal_equation570CanonicalTruncatedCorrelationTarget_paper_ae_eq_initialSeries` | Under supplied `hzero` and `hflow`, identifies the `ENNReal.ofReal` literal-carrier target almost everywhere with the initial factorial series for the same `s`, `1 <= s <= A 0`; it makes no pointwise upgrade. |
+
+The total all-`Q` definition, the uncapped literal-carrier pointwise theorem,
+and the capped paper aggregate compatibility are distinct statements.  The
+module proves no empty normalization, permutation equivariance, arbitrary
+relabeling, raw Penrose family, bounded expansion, ambient lift, locality,
+unconditional full equation (5.79), printed equation (5.81), complete
+equation (5.82), Proposition 5.18, estimate, rate, zero-time bound, or
+Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation570CanonicalFiniteTruncatedCorrelationTarget.lean`
+has SHA-256
+`a836e4f19bf2d664e21d8fa293a15eb8ab341b3ac4557feca81490d40738f225`,
+181 lines and 8976 bytes, one direct import, five public declarations, and
+one private definition.

@@ -8055,3 +8055,46 @@ The authoritative source SHA-256 is
 `b7d7a1d6dc04ab8d39ae9941463ec1d7991bfd66cad01ab5d4a690458239e6f9`;
 the file has 257 lines and 11665 bytes, two direct imports, six public
 declarations, and four private theorems.
+
+## Canonical finite-carrier truncated-correlation target assumptions
+
+`Proposition518Equation570CanonicalFiniteTruncatedCorrelationTarget` has the
+sole direct import `Proposition518Equation570CanonicalFiniteCorrelationTarget`.
+Its five public declarations define the target, prove its literal-carrier
+identity, derive the capped full-aggregate compatibility and the resulting
+equation-(3.15) dependency override, and retain the existing almost-everywhere
+initial-series bridge.  The private dependency record update enters neither
+public registry and leaks into no public signature.
+
+The target is defined deterministically on every finite natural-number
+carrier `Q`, without a cardinality premise.  Separately, its identity with
+`data.truncatedCorrelation s 0` on the literal
+`paperParticleLabelSet s` is pointwise and uncapped.  The paper-facing
+full-aggregate compatibility is narrower: supplied proofs of equations
+(3.15) and (3.18) imply it only for the same complete carrier and the exact
+range `1 <= s <= parameters.A 0`.  This aggregate equality is not used to
+infer any individual cumulant equality.
+
+The dependency-override theorem uses the existing exact iff to replace the
+time-zero cumulant family and preserve equation (3.15).  It assumes the
+original equation (3.15) and equation (3.18); it does not construct either
+premise.  Under a separately supplied layer-zero truncation match `hzero`
+and original-flow match `hflow`, the `ENNReal.ofReal` image of the literal
+target agrees almost everywhere with the initial factorial series in
+`initial.oneParticleDensity`, for the same supplied `s`, `1 <= s`, and
+`s <= parameters.A 0`.  This bridge remains almost everywhere and does not
+choose a pointwise representative.
+
+The module proves neither `target empty = 1` nor the empty-cumulant
+normalization.  It proves no permutation equivariance, arbitrary-carrier
+relabeling, raw Penrose family, bounded equation-(5.70) expansion,
+ambient-to-local lift, or locality theorem.  It supplies no unconditional
+full equation (5.79), printed equation (5.81), complete equation (5.82),
+Proposition 5.18, estimate, rate, zero-time bound, or Theorem 1.
+
+The source map is equation (1.11), printed page 5; equations (3.15) and
+(3.18), printed page 34; equation (5.70), printed page 54; and equations
+(5.74)--(5.75), printed page 55.  The authoritative source SHA-256 is
+`a836e4f19bf2d664e21d8fa293a15eb8ab341b3ac4557feca81490d40738f225`;
+the file has 181 lines and 8976 bytes, one direct import, five public
+declarations, and one private definition.
