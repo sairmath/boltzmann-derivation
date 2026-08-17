@@ -6239,3 +6239,30 @@ SHA-256
 726 lines and 33257 bytes, two direct imports, one public theorem, and 20
 private declarations.  Exactly that theorem enters both registries; the
 private helpers enter neither.
+
+### Constructed raw aggregate cumulant representation
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (3.16), printed page 34, and equations (5.74)--(5.79), printed page 55 | `Boltzmann.Main.proposition518Equation579AggregateInitialSeriesIdentity` | Constructs the complete aggregate initial-series source identity from `h316` and the supplied initial-law match. |
+| Equations (3.15), (3.16), and (3.18), printed page 34; equation (5.70), printed page 54; equations (5.74)--(5.79), printed page 55 | `Boltzmann.Main.proposition518Equation579RawAggregateCumulantRepresentation_of_initialLaw` | Composes the constructed source identity with the existing aggregate iff.  Under exactly `h315`, `h316`, `h318`, `hzero`, `hflow`, and `hinitial`, the complete raw all-`H0` Penrose aggregate represents the complete layer-zero cumulant expansion almost everywhere on `1 <= s <= A 0`. |
+
+The conclusion includes every `H0`, including empty, every `H1`, and every
+certified output with one unchanged `parameters.epsilon`.  It is an equality
+of complete aggregates only.  The proof does not project an equality onto an
+individual subset, and it supplies no termwise equation-(5.79)
+representation.
+
+In particular, this composition does not normalize the empty raw summand or
+the actual empty cumulant and does not construct a nonempty
+`RepresentationAt` family.  It proves no factor-through, locality,
+cross-sector coherence, permutation equivariance, raw lift,
+all-paper-forest range, equation (5.81), equation (5.82), Proposition 5.18,
+zero-time estimate or rate, positive-time estimate, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579RawAggregateCumulantRepresentation.lean`
+has SHA-256
+`335a248cea3a46f8962471a563716d3848e33fd545b2064808b10e3248f72aae`,
+79 lines and 3665 bytes, one direct import, one public theorem, and no private
+declaration.  Exactly that theorem enters both registries.
