@@ -8848,3 +8848,62 @@ umbrella modules, 797 trust-audited Lean files, a 796-module/1,497-edge import
 DAG, 5,079 axiom-audited declarations, 7,232 blueprint declarations, the
 English check on 16 files, and the link check on 16 files and 11 local links.
 These are pending projections until the root-owned staged full verification.
+
+## Exact Proposition-3.25 root-fiber formula assumptions
+
+`Proposition325ExactRootFiberFormula` directly imports only
+`Proposition325ExactRootFiberEnumerationBoundary`.  Its exact equation
+predicates replace the legacy implementation sums in equations (3.16),
+(3.17), (3.18), and (3.20), while
+`Proposition325ExactRootFiberFormulae` reuses
+`Proposition325Equation314`, `Proposition325Equation315`,
+`Proposition325EmptyCumulant`, and `Proposition325Equation319` without
+changing their statements.
+
+The current-layer and terminal ranges remain distinct.  Equation (3.17) and
+the `FError` term in equation (3.18) quantify over
+`1 <= s <= A_ell`.  Equation (3.20), including every
+`FTruncationError` sum and its individual class-finiteness premise, quantifies
+over `1 <= s <= A_L` for each positive outer layer.  No monotonicity of
+`A` is assumed, and the terminal range is not replaced by `A_ell`.
+
+`Proposition325ExactRootFiberL1Finiteness` retains the two
+equation-(3.19) premises and the three equation-(3.20) premises.  In the
+legacy compatibility proof, each exact truncation-class index is first sent
+to its underlying quotient class and then to the unique legacy finite index
+given by the old enumeration's `equiv.symm`.  The old
+`equation320TruncationClass` field is applied at that index, and its
+realization is transported pointwise.  This is direct per-index provenance;
+no aggregate sum equality or aggregate finiteness is inverted to obtain a
+termwise fact.
+
+`Proposition325ExactRootFiberExistence` preserves the original dependency
+order: dimension compatibility is followed by dependent data, exact class
+enumerations, exact integral realizations, the initial-law and original-flow
+matches, and the complete exact formula package.  It is only a named
+proposition.  No inhabitant, exact enumeration, integral realization, or
+formula package is constructed from molecule data.
+
+The two public compatibility theorems are conditional and one-way:
+`Proposition325Formulae.toExactRootFiber` and
+`Proposition325Existence.toExactRootFiber` restrict already supplied legacy
+packages to the exact fibers.  There is no exact-to-global bridge and no
+migration of `MainContext`, `PositiveTimeContext`, `MainEstimates`, or any
+other downstream context to the exact package.
+
+The source map is Proposition 3.25 and equation (3.14) beginning on printed
+page 33, followed by equations (3.15)--(3.20) on printed page 34.  The module
+proves no analytic estimate, Proposition 5.18 result, convergence rate,
+allowed-dependency statement, or Theorem 1 result.
+
+The authoritative source SHA-256 is
+`ccf03a528d73c737bf84d6dab40edc59e652fa97d2069b5ba130815cb5636161`;
+the file has 347 lines and 16757 bytes, one direct import, nine public
+declarations, and five private declarations.  Exactly the nine public
+declarations enter both registries once in source order; all five private
+helpers remain absent.  Static integration projects 9,453 build jobs, 797
+umbrella modules, 798 trust-audited Lean files, a 797-module/1,498-edge
+import DAG, 5,088 axiom-audited declarations, 7,241 blueprint declarations,
+the English check on 16 files, and the link check on 16 files and 11 local
+links.  These counts are pending projections until the root-owned staged full
+verification.

@@ -6578,3 +6578,44 @@ projects 9,452 build jobs, 796 umbrella modules, 797 trust files, a
 796-module/1,497-edge import DAG, 5,079 axiom declarations, 7,232 blueprint
 declarations, English 16, and links 16 files/11 local links.  These counts are
 pending until the root-owned staged full verification.
+
+### Exact Proposition-3.25 fixed-root-fiber formulas
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Equation (3.16), printed page 34 | `Boltzmann.Molecule.Proposition325ExactRootFiberEquation316` | Retains the initial value, signed `T` sum, error identity, logarithmic factor, and absolute `TError` sum, but uses the exact enumeration and realization package. |
+| Equation (3.17), printed page 34 | `Boltzmann.Molecule.Proposition325ExactRootFiberEquation317` | Quantifies over every positive layer, `1 <= s <= A_ell`, literal `H subset [s]`, and the same configuration carrier; the regular sum is indexed by the exact root fiber obtained from the equation-(3.17) query map. |
+| Equation (3.18), printed page 34 | `Boltzmann.Molecule.Proposition325ExactRootFiberEquation318` | Preserves the zero-time and positive-time error identities and bounds `errorOne` by the exact `FError` root sum at `1 <= s <= A_ell`. |
+| Equations (3.19)--(3.20), printed page 34 | `Boltzmann.Molecule.Proposition325ExactRootFiberL1Finiteness`, `Boltzmann.Molecule.Proposition325ExactRootFiberEquation320` | Keeps the equation-(3.19) premises and uses `1 <= s <= A_L` for every truncation term and individual truncation-class finiteness premise, independently of the outer layer. |
+| Proposition 3.25 and equations (3.14)--(3.20), printed pages 33--34 | `Boltzmann.Molecule.Proposition325ExactRootFiberFormulae`, `Boltzmann.Molecule.Proposition325ExactRootFiberExistence` | Packages the exact forms of (3.16)--(3.18) and (3.20), while reusing the legacy statements of (3.14), (3.15), the empty-cumulant convention, and (3.19) unchanged.  The existence declaration preserves all dependent witnesses but supplies no inhabitant. |
+| Proposition 3.25 and equations (3.14)--(3.20), printed pages 33--34 | `Boltzmann.Molecule.Proposition325Formulae.toExactRootFiber`, `Boltzmann.Molecule.Proposition325Existence.toExactRootFiber` | Gives a conditional one-way restriction from an already supplied legacy global package to the exact package.  It supplies no reverse construction. |
+
+The equation-(3.17) and equation-(3.18) error binders use the current-layer
+cap `A_ell`.  In contrast, equation (3.20) and its classwise `L1` premises
+use the terminal cap `A_L` under every positive outer layer.  The formal
+statement neither substitutes one cap for the other nor assumes monotonicity
+of `A`.
+
+The classwise finiteness bridge does not reason backward from the reindexed
+equation-(3.20) sum.  For each exact finite index it recovers the underlying
+quotient class, applies `equiv.symm` for the legacy enumeration, invokes the
+legacy classwise premise at that exact old index, and transports the
+corresponding realization pointwise.  Thus aggregate equality is used only
+for the equation-(3.20) formula, never to manufacture a termwise premise.
+
+The exact formula module does not construct a root-fiber enumeration,
+integral realization, formula package, or existence witness from molecule
+data.  It does not migrate the downstream context hierarchy from
+`Proposition325Formulae` to the exact package, and proves no analytic
+estimate, Proposition 5.18 result, convergence rate, or Theorem 1 result.
+
+The source
+`Boltzmann/Molecule/Proposition325ExactRootFiberFormula.lean` has SHA-256
+`ccf03a528d73c737bf84d6dab40edc59e652fa97d2069b5ba130815cb5636161`,
+347 lines and 16757 bytes, one direct import, nine public declarations, and
+five private declarations.  All public declarations enter both registries
+once in source order; every private helper remains absent.  Static
+integration projects 9,453 build jobs, 797 umbrella modules, 798 trust files,
+a 797-module/1,498-edge import DAG, 5,088 axiom declarations, 7,241
+blueprint declarations, English 16, and links 16 files/11 local links.  These
+counts are pending until the root-owned staged full verification.

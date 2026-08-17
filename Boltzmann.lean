@@ -763,6 +763,7 @@ import Boltzmann.Molecule.Parent
 import Boltzmann.Molecule.ParticleLine
 import Boltzmann.Molecule.PhysicalLabelIsomorphism
 import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
+import Boltzmann.Molecule.Proposition325ExactRootFiberFormula
 import Boltzmann.Molecule.Proposition325GlobalFClassEnumerationObstruction
 import Boltzmann.Molecule.Proposition325InitialDensityBridge
 import Boltzmann.Molecule.Proposition325RetainedDensityTensorBridge

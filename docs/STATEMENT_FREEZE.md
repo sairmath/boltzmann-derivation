@@ -7330,6 +7330,69 @@ axiom declarations, 7,232 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until the root-owned staged
 full verification.
 
+## Proposition 3.25 exact root-fiber formula freeze
+
+The frozen source is
+`Boltzmann/Molecule/Proposition325ExactRootFiberFormula.lean`.  Its sole
+direct import is
+`Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary`.  Its
+nine public declarations, in source order, are
+
+- `Boltzmann.Molecule.Proposition325ExactRootFiberEquation316`;
+- `Boltzmann.Molecule.Proposition325ExactRootFiberEquation317`;
+- `Boltzmann.Molecule.Proposition325ExactRootFiberEquation318`;
+- `Boltzmann.Molecule.Proposition325ExactRootFiberL1Finiteness`;
+- `Boltzmann.Molecule.Proposition325ExactRootFiberEquation320`;
+- `Boltzmann.Molecule.Proposition325ExactRootFiberFormulae`;
+- `Boltzmann.Molecule.Proposition325ExactRootFiberExistence`;
+- `Boltzmann.Molecule.Proposition325Formulae.toExactRootFiber`;
+- `Boltzmann.Molecule.Proposition325Existence.toExactRootFiber`.
+
+Five private theorems freeze the conversions for equations (3.16), (3.17),
+(3.18), and (3.20), and for the classwise `L1` premises.  None enters either
+public registry.
+
+The exact equation predicates freeze the fixed-root sums from the preceding
+boundary without altering their signs, absolute values, carrier casts, or
+`L1` normalization.  Equation (3.17) and the `FError` part of equation
+(3.18) use `1 <= s <= A_ell`.  Equation (3.20), including each individual
+`FTruncationError` finiteness premise under the layer sum, uses the terminal
+range `1 <= s <= A_L`.  No monotonicity of `A` or exchange of these ranges is
+frozen.
+
+The exact formula package freezes the legacy statements of equation (3.14),
+equation (3.15), the empty-cumulant convention, and equation (3.19)
+unchanged.  It combines those fields with the exact forms of equations
+(3.16)--(3.18) and (3.20).  The exact existence predicate retains the
+dimension compatibility, dependent data, class enumeration, integral
+realization, initial-law match, original-flow match, and complete formula
+package in their original dependency order.  No witness inhabiting that
+predicate is frozen.
+
+The two public bridges freeze only a conditional legacy-to-exact
+restriction.  The private classwise proof does not invert the equation-(3.20)
+sum equality: for each exact index it recovers the quotient class, uses the
+legacy enumeration's `equiv.symm` to obtain the corresponding old index,
+applies the old termwise premise, and transports the matching realization.
+No reverse global package or aggregate-to-termwise inference is frozen.
+
+The source map is Proposition 3.25 and equation (3.14) beginning on printed
+page 33, with equations (3.15)--(3.20) on printed page 34.  No downstream
+context is migrated to the exact formula package.  No analytic estimate,
+Proposition 5.18 result, convergence rate, allowed-dependency conclusion, or
+Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`ccf03a528d73c737bf84d6dab40edc59e652fa97d2069b5ba130815cb5636161`.
+The source has 347 lines and 16757 bytes, with one direct import, nine public
+declarations, and five private declarations.  Exactly the public
+declarations enter both registries once in source order; all private
+declarations remain absent.  Static integration projects 9,453 build jobs,
+797 umbrella modules, 798 trust files, a 797-module/1,498-edge DAG, 5,088
+axiom declarations, 7,241 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until the root-owned staged
+full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

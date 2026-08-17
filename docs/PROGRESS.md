@@ -17203,3 +17203,60 @@ umbrella modules, 797 trust files, a 796-module/1,497-edge DAG, 5,079 axiom
 declarations, 7,232 blueprint declarations, English 16, and links 16 files/11
 local links.  The projected counts remain pending until the root-owned staged
 full verification.
+
+## 2026-08-17: package Proposition 3.25 on exact root fibers
+
+Added `Boltzmann/Molecule/Proposition325ExactRootFiberFormula.lean`.  It
+directly imports only
+`Proposition325ExactRootFiberEnumerationBoundary` and exposes nine public
+declarations; five private conversion theorems implement the legacy bridge
+and remain outside both declaration registries.
+
+The exact predicates replace the implementation sums in equations (3.16),
+(3.17), (3.18), and (3.20).  The complete exact formula structure reuses
+`Proposition325Equation314`, `Proposition325Equation315`,
+`Proposition325EmptyCumulant`, and `Proposition325Equation319` unchanged, so
+the already accurate statements of (3.14), (3.15), the empty convention, and
+(3.19) are not duplicated.
+
+The range dependencies are literal.  Equation (3.17) and the
+equation-(3.18) `FError` bound use `1 <= s <= A_ell`.  Every
+equation-(3.20) truncation sum and its individual class-finiteness premise
+uses `1 <= s <= A_L` for every positive outer layer.  The implementation
+does not assume cap monotonicity or silently replace the terminal cap by the
+current-layer cap.
+
+`Proposition325ExactRootFiberExistence` preserves the dimension,
+data, class-enumeration, integral-realization, initial-law,
+original-flow, and formula dependencies.  It names the paper-facing
+proposition but constructs no inhabitant.
+
+The two public compatibility theorems are legacy-to-exact only.  The
+equation-(3.20) formula transports the legacy sum by the previously proved
+finite reindexing.  Separately, the classwise `L1` proof maps each exact index
+to its quotient class, chooses the corresponding legacy index with
+`equiv.symm`, invokes the old classwise field there, and transports that
+realization pointwise.  No aggregate identity or aggregate finiteness is
+used to infer a termwise property.
+
+The source map is Proposition 3.25 and equation (3.14) starting on printed
+page 33 and equations (3.15)--(3.20) on printed page 34.  No exact-to-global
+bridge, downstream context migration, analytic estimate, Proposition 5.18
+result, convergence rate, or Theorem 1 result is added.
+
+The frozen source SHA-256 is
+`ccf03a528d73c737bf84d6dab40edc59e652fa97d2069b5ba130815cb5636161`;
+the file has 347 lines and 16757 bytes, one direct import, nine public
+declarations, and five private declarations.  Exactly the public
+declarations enter both registries once in source order; all private helpers
+remain absent.
+
+The clean verified predecessor is
+`656b80d7dc9d749f81d982cdab29367529fa97a0`, with actual counts 9,452
+build jobs, 796 umbrella modules, 797 trust files, a 796-module/1,497-edge
+DAG, 5,079 axiom declarations, 7,232 blueprint declarations, English 16, and
+links 16 files/11 local links.  This static integration projects 9,453 build
+jobs, 797 umbrella modules, 798 trust files, a 797-module/1,498-edge DAG,
+5,088 axiom declarations, 7,241 blueprint declarations, English 16, and
+links 16 files/11 local links.  The projected counts remain pending until the
+root-owned staged full verification.

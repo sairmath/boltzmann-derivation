@@ -15,67 +15,64 @@ its older example.
 ### Current checkpoint and verification status
 
 The current exact-nine-path staged integration descends directly from clean
-verified predecessor
-`415bae20d2708d340404fa71f2860534dafd585f`
-(`Expose the global F-class enumeration obstruction`).  It adds one source
-and its umbrella import, updates both declaration registries and the four
-English ledgers, and updates this handoff.  The source final-byte audit and an
-independent paper-quantifier audit passed.  The index contains exactly those
-nine paths, the working tree matches the index without unstaged drift, and the
-root-owned unique full verification passed on this exact staged state.  These
-measurements are authoritative and must not be rerun merely for reproduction.
+verified predecessor `656b80d7dc9d749f81d982cdab29367529fa97a0`
+(`Add exact Proposition 3.25 root-fiber enumerations`).  That predecessor's
+actual full verification recorded 9,452 build jobs, 796 generated umbrella
+modules, 797 trust-audited Lean files, a
+796-module/1,497-internal-edge import DAG, 5,079 axiom-audited declarations
+using only `Classical.choice`, `Quot.sound`, and `propext`, 7,232 blueprint
+declarations, English 16, and links 16 files/11 local links.
 
-The authoritative source is
-`Boltzmann/Molecule/Proposition325ExactRootFiberEnumerationBoundary.lean`,
-SHA-256
-`eca712ed242124a292387854b144517d9306880c373064374718a05c9cfe13e7`,
-585 lines and 27162 bytes.  Its sole direct import is
-`Proposition325GlobalFClassEnumerationObstruction`.  It has twenty-three
-public declarations and five private declarations.  Exactly the public
-declarations enter both registries once in source order; all private helpers
-remain absent.
+The current integration adds one source and its umbrella import, registers
+its nine public declarations in both registries, and updates the five English
+documents.  The source and exact-nine-path dirty audits passed independently.
+The index contains exactly those nine paths, the working tree matches the
+index without unstaged drift, and the root-owned unique full verification
+passed on this exact staged state.  These measurements are authoritative and
+must not be rerun merely for reproduction.
 
-The unique full verification passed with 9,452 build jobs, 796 generated
-umbrella modules, 797 trust-audited Lean files, a 796-module/1,497-internal-edge
-import DAG, 5,079 axiom-audited declarations using only `Classical.choice`,
-`Quot.sound`, and `propext`, 7,232 blueprint declarations, English 16, and
-links 16 files/11 local links.  Gate 9 skipped as expected because
-`Boltzmann/Examples.lean` is absent, and generated/dependency gate 10 was
-clean.
+The unique full verification passed with 9,453 build jobs, 797 generated
+umbrella modules, 798 trust-audited Lean files, a
+797-module/1,498-internal-edge import DAG, 5,088 axiom-audited declarations
+using only `Classical.choice`, `Quot.sound`, and `propext`, 7,241 blueprint
+declarations, English 16, and links 16 files/11 local links.  Gate 9 skipped as
+expected because `Boltzmann/Examples.lean` is absent, and generated/dependency
+gate 10 was clean.  Do not run a second full verification merely to reproduce
+these results.
 
-### Current Proposition-3.25 enumeration frontier
+### Current Proposition-3.25 exact-formula frontier
 
-The new additive boundary offers exact alternatives to the three globally
-enumerated `F` families, using the literal fixed-root fibers actually queried
-by Proposition 3.25.  Regular `F`
-uses each positive layer and every `H subset [A_ell]`.  `FError` uses only
-`1 <= s <= A_ell` with root `[s]`.  `FTruncationError` uses only
-`1 <= s <= A_L` with root `[s]`; the cap remains terminal for every term in
-the outer layer sum.  `T` and `TError` remain global because their quotient
-classes already have literal root carrier `{1}`.
+The authoritative new source is
+`Boltzmann/Molecule/Proposition325ExactRootFiberFormula.lean`, SHA-256
+`ccf03a528d73c737bf84d6dab40edc59e652fa97d2069b5ba130815cb5636161`,
+347 lines and 16757 bytes.  Its sole direct import is
+`Proposition325ExactRootFiberEnumerationBoundary`.  It has nine public
+declarations and five private declarations.  Exactly the public declarations
+enter both registries once in source order; all private helpers remain absent.
 
-Definition 3.3 preserves natural-number root labels.  The fiber is therefore
-the subtype `classRootLabelSet = H` on the original quotient.  The API does
-not pass to unlabeled molecules, identify the carrier with `Fin s`, or change
-the possible `|H|!` factor discussed in Remark 3.26.  The forward
-equation-(3.17) query map and the converse coverage map certify that the
-regular layer-root index is exact without identifying the query types.
+The exact predicates replace the implementation sums in equations (3.16),
+(3.17), (3.18), and (3.20).  The exact formula package reuses the legacy
+statements of equations (3.14), (3.15), and (3.19), together with the
+empty-cumulant convention, without changing them.  Equation (3.17) and the
+`FError` bound in equation (3.18) use `1 <= s <= A_ell`.  Equation (3.20)
+and every individual `FTruncationError` finiteness premise use
+`1 <= s <= A_L` for each positive outer layer; no monotonicity of `A` is
+assumed.
 
-The exact integral package and six sum definitions retain the dependent
-carriers, signs, absolute values, casts, and `L1` normalization.  Conditional
-legacy bridges restrict an already supplied global enumeration and integral
-package to these fibers.  Five coherence theorems reindex the old filtered
-sums directly.  The bridge is one-way: it neither constructs the obstructed
-global package from fiber data nor infers a termwise class fact from an
-aggregate equality.
+The exact existence declaration preserves all dependent packages and matches
+but is only a proposition, with no constructed inhabitant.  Compatibility is
+conditional and legacy-to-exact only.  In particular, the classwise `L1`
+bridge maps every exact index to its quotient class, obtains its old index by
+the legacy enumeration's `equiv.symm`, applies the old termwise premise, and
+transports the corresponding realization.  It does not infer a termwise
+property from the reindexed aggregate sum.
 
-The source map is Definition 3.3 on printed page 26; Definition 3.20 on
-printed pages 31--32; Definition 3.23 and the start of Proposition 3.25 on
-printed page 33; and equations (3.16)--(3.20) with Remark 3.26 on printed page
-34.  No fixed-root fiber enumeration, finiteness proof, or integral
-realization is constructed from molecule data.  The module packages no
-`Proposition325Formulae` or `Proposition325Existence` and proves no analytic
-estimate, Proposition 5.18 result, rate, or Theorem 1 result.
+The source map is Proposition 3.25 and equation (3.14) beginning on printed
+page 33, followed by equations (3.15)--(3.20) on printed page 34.  No
+root-fiber enumeration, integral realization, or formula witness is
+constructed from molecule data.  No exact-to-global bridge or downstream
+context migration is provided, and no analytic estimate, Proposition 5.18
+result, convergence rate, or Theorem 1 result is proved.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
