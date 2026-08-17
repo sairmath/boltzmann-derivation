@@ -6111,3 +6111,24 @@ has SHA-256
 `a836e4f19bf2d664e21d8fa293a15eb8ab341b3ac4557feca81490d40738f225`,
 181 lines and 8976 bytes, one direct import, five public declarations, and
 one private definition.
+
+### Canonical truncated-correlation Penrose checkpoint
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (3.15)--(3.18), printed page 34, with the remaining unchanged Proposition-3.25 fields | `Boltzmann.Main.proposition325Formulae_withEquation570CanonicalTruncatedCorrelationTarget` | Preserves the full `Proposition325Formulae` package.  It requires an existing package and the explicit normalization `target empty = 1`; the nonempty aggregate theorem does not supply that normalization. |
+| The bounded triangular expansion (5.70), printed page 54 | `Boltzmann.Main.proposition518Equation570CanonicalTruncatedCorrelationPenroseConstruction` | From one supplied raw family, `hraw` on every `Q.card <= A 0`, and `hlift` on every admissible nonempty paper `H0`, constructs the specialized equation-(5.70) witness. |
+| The Penrose graph-fiber expansion (5.74)--(5.79), printed page 55 | `Boltzmann.Main.proposition518Equation579NonemptyPenroseFiberCumulantRepresentation_of_canonicalTruncatedCorrelationTarget` | Projects the same supplied equation-(5.70) witnesses to the committed nonempty raw representation; it does not construct the raw family or its lift. |
+
+The module constructs no empty normalization, raw family, bounded identity,
+ambient lift, locality, cross-sector coherence, relabeling equivariance, or
+all-paper-forest identification.  It proves no unconditional full equation
+(5.79), printed equation (5.81), complete equation (5.82), Proposition 5.18,
+estimate, rate, zero-time bound, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation570CanonicalTruncatedCorrelationPenroseCheckpoint.lean`
+has SHA-256
+`bd4308b12df3635594a7b3f80864065e9d085057883cb1afe27674423c4d5717`,
+204 lines and 9960 bytes, one direct import, three public declarations, and
+two private theorems.

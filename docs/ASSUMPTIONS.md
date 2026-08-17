@@ -8098,3 +8098,46 @@ The source map is equation (1.11), printed page 5; equations (3.15) and
 `a836e4f19bf2d664e21d8fa293a15eb8ab341b3ac4557feca81490d40738f225`;
 the file has 181 lines and 8976 bytes, one direct import, five public
 declarations, and one private definition.
+
+## Canonical truncated-correlation Penrose checkpoint assumptions
+
+`Proposition518Equation570CanonicalTruncatedCorrelationPenroseCheckpoint`
+has the sole direct import
+`Proposition518Equation570CanonicalFiniteTruncatedCorrelationTarget`.  Its
+three public endpoints preserve the complete `Proposition325Formulae`
+package, build the specialized equation-(5.70) Penrose construction, and
+project that construction to the nonempty Penrose-fiber cumulant
+representation.  Its two positive-layer helpers are private and enter
+neither public registry or signature.
+
+The formula-package theorem takes an existing `Proposition325Formulae`
+witness and an explicit premise that the canonical target equals one on the
+empty carrier.  Equation (3.15) uses the committed canonical-target theorem,
+which in turn uses the supplied original equations (3.15) and (3.18).
+Equations (3.16) and (3.18) use the committed exact transports.  Equation
+(3.17) is unchanged because every positive layer time is nonzero.  Equations
+(3.14), (3.19), and (3.20), together with all five `L1Finiteness` fields, are
+transported field by field because the override changes none of the data they
+inspect.  Empty normalization is not inferred from the nonempty paper range.
+
+The construction endpoint takes a supplied raw family.  Its `hraw` premise
+is the equation-(5.70) identity for every finite `Q` and configuration `z`
+with `Q.card <= parameters.A 0`.  Its `hlift` premise ranges over the exact
+admissible sector binders `1 <= s <= parameters.A 0`, every nonempty
+`H0 : PaperLabelSubset s`, and every ambient paper configuration `z`; it
+identifies the restriction of the same raw family with the ambient filtered
+Penrose-fiber graph sum.  The third endpoint uses precisely these witnesses
+to obtain the committed nonempty representation.
+
+The module constructs no empty normalization, raw family, bounded expansion,
+ambient lift, locality, cross-sector coherence, relabeling equivariance, or
+all-paper-forest identification.  It proves no unconditional full equation
+(5.79), printed equation (5.81), complete equation (5.82), Proposition 5.18,
+estimate, rate, zero-time bound, or Theorem 1.  The source map is equations
+(3.15)--(3.18), printed page 34; equation (5.70), printed page 54; and the
+Penrose expansion in equations (5.74)--(5.79), printed page 55.
+
+The authoritative source SHA-256 is
+`bd4308b12df3635594a7b3f80864065e9d085057883cb1afe27674423c4d5717`;
+the file has 204 lines and 9960 bytes, one direct import, three public
+declarations, and two private theorems.
