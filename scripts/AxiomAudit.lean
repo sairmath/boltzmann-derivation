@@ -26,7 +26,9 @@ import Boltzmann.Estimates.PageSixtyTwoStepThreeLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales
 import Boltzmann.Estimates.PageSixtyTwoStepTwoLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
+import Boltzmann.Estimates.PageSixtyTwoStepTwoRateLegacyCommonBridge
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
+import Boltzmann.Estimates.PageSixtyTwoTerminalRateLegacyCommonBridge
 import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
 import Boltzmann.Estimates.Proposition325CommonPageSixtyTwo
 import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
@@ -5552,3 +5554,11 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation.to_explicitBudgetClosureAtPaperTheta
 #print axioms Boltzmann.Estimates.commonFinalLayerStepFourBudget_legacy_eq
 #print axioms Boltzmann.Estimates.FinalLayerPaperRateAllocation.toCommon
+#print axioms Boltzmann.Estimates.commonStepTwoLayerSummand_legacy_eq
+#print axioms Boltzmann.Estimates.commonStepTwoLayerBudget_legacy_eq
+#print axioms Boltzmann.Estimates.stepTwoClosureAtRate_legacy_iff_common
+#print axioms Boltzmann.Estimates.stepTwoPointwiseThresholdAtRate_legacy_iff_common
+#print axioms Boltzmann.Estimates.commonFinalOneParticleGap_legacy_eq
+#print axioms Boltzmann.Estimates.commonFinalMassBound_legacy_eq
+#print axioms Boltzmann.Estimates.commonFinalStepThreeBudget_legacy_eq
+#print axioms Boltzmann.Estimates.commonFinalStepFiveBudget_legacy_eq
