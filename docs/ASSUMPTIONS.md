@@ -9369,3 +9369,48 @@ Relative to clean verified predecessor
 projects an 805-module/1,536-edge import DAG, 5,160 axiom declarations, 7,313
 blueprint declarations, English 16, and links 16 files/11 local links.  These
 current values remain pending until the root-owned staged full verification.
+
+## Representation-neutral final rate-closure assumptions
+
+`PageSixtyTwoCommonFinalRateClosure` adds the conditional scalar endpoint for
+the representation-neutral final assembly.  Its closure predicate is exactly
+
+```text
+commonFinalLayerExplicitBudget ctx s A <=
+  ENNReal.ofReal (Real.rpow ctx.parameters.epsilon rho).
+```
+
+The conclusion uses the same `ctx.parameters.epsilon` and the same `rho`.
+The proof only composes the common final-assembly inequality with this supplied
+comparison by transitivity.  It does not need or prove that the common budget
+is different from `top`; no `toReal`, division, or cancellation through the
+budget occurs.
+
+Every premise of the common final assembly remains explicit: the original-flow
+match, `1 <= s <= A_L`, all first-error and truncated-correlation
+measurability, measurability of `f^A` and every nonempty cumulant, the exact
+all-dimensional remainder `L1` boundary, solution measurability and pointwise
+finiteness, exact unit mass, and the Maxwellian essential-supremum bound.  The
+factor `2` in the equation-(3.19) layer amplification is inherited unchanged;
+the shortened page-62 display is not substituted.
+
+This source constructs no inhabitant of the closure predicate, epsilon
+threshold, rate allocation, or absorption of the five terms.  It adds no
+legacy or exact Formulae wrapper, common-to-legacy extension, reverse
+representation map, enumeration reconstruction, or aggregate-to-termwise
+inference, and proves neither Proposition 5.18 nor Theorem 1.
+
+The authoritative source
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalRateClosure.lean` has SHA-256
+`4b09d774ada4cc65fb364a00e98cfa70f08ba8d2cfb9dc176e7ee294c9c45349`,
+110 lines and 5386 bytes, seven lexical direct-owner imports, two public
+declarations, and no private declaration.  Both public declarations enter
+both registries exactly once in source order.  Relative to clean verified
+predecessor `b1cf9da24e39cf9314c3790039e9aa7857fa1db4`, whose actual counts are
+9,461 build jobs, 805 umbrella modules, 806 trust files, an 805-module/1,536-
+edge import DAG, 5,160 axiom declarations, 7,313 blueprint declarations,
+English 16, and links 16 files/11 local links, this static integration projects
+9,462 build jobs, 806 umbrella modules, 807 trust files, an 806-module/1,543-
+edge DAG, 5,162 axiom declarations, 7,315 blueprint declarations, English 16,
+and links 16 files/11 local links.  The current values remain pending until
+the root-owned staged full verification.

@@ -17739,3 +17739,50 @@ leaves the build, umbrella, and trust counts unchanged and projects an
 805-module/1,536-edge DAG, 5,160 axiom declarations, 7,313 blueprint
 declarations, English 16, and links 16 files/11 local links.  These current
 values remain pending until the root-owned staged full verification.
+
+## 2026-08-17: add the representation-neutral final rate closure
+
+Added `Boltzmann/Estimates/PageSixtyTwoCommonFinalRateClosure.lean` with seven
+lexical direct-owner imports, two public declarations, and no private helper.
+The public API is exactly
+
+- `Boltzmann.Estimates.CommonFinalLayerExplicitBudgetClosureAtRate`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1`.
+
+The predicate records the explicit conditional comparison of the common
+five-term budget with
+`ENNReal.ofReal (Real.rpow ctx.parameters.epsilon rho)`.  The theorem concludes
+the equation-(1.18) correlation-error inequality against the same epsilon and
+the same exponent.  Its proof is only the common final-assembly theorem
+followed by `.trans hclosure`; it introduces no budget-finiteness argument.
+
+The source map remains equation (1.18) on printed page 6, equations
+(3.14)--(3.19) on printed pages 33--34, Proposition 5.16 on printed page 49,
+Propositions 6.1--6.3 on printed page 61, and Steps 1--5 on printed page 62.
+The factor `2` from equation (3.19) remains in the inherited layer products.
+The direct all-dimensional remainder `L1` premise remains explicit, along
+with all flow, range, measurability, pointwise finiteness, unit-mass, and
+Maxwellian hypotheses.
+
+This conditional endpoint constructs no smallness threshold, closure
+inhabitant, rate allocation, or five-term absorption.  It adds no reverse
+representation, Formulae package, legacy enumeration, or
+aggregate-to-termwise inference and proves no Proposition 5.18 or Theorem 1
+conclusion.
+
+The frozen source SHA-256 is
+`4b09d774ada4cc65fb364a00e98cfa70f08ba8d2cfb9dc176e7ee294c9c45349`;
+the file has 110 lines and 5386 bytes, seven imports, two public declarations,
+and no private declaration.  Source-local trust-zero, warnings-as-errors,
+API, axiom, DAG, English, link, and independent final-byte audits passed.
+Exactly the two public names enter both registries once in source order.
+
+The clean verified predecessor is
+`b1cf9da24e39cf9314c3790039e9aa7857fa1db4`, with actual counts 9,461 build
+jobs, 805 umbrella modules, 806 trust files, an 805-module/1,536-edge DAG,
+5,160 axiom declarations, 7,313 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact nine-path static integration projects
+9,462 build jobs, 806 umbrella modules, 807 trust files, an 806-module/1,543-
+edge DAG, 5,162 axiom declarations, 7,315 blueprint declarations, English 16,
+and links 16 files/11 local links.  These current values remain pending until
+the root-owned staged full verification.
