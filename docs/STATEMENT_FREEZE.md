@@ -5884,6 +5884,53 @@ The source is 589 lines and 28205 bytes, with one import, eight public
 theorems, and seven private theorems.  Exactly the eight public names enter
 both registries in source order; the private helpers do not.
 
+## Proposition 5.18 weighted outer logarithmic-square absorption
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579WeightedOuterLogSqAbsorption.lean`.
+Its exact direct imports, in order, are
+`Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate` and
+`Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption`.
+
+The sole public theorem is
+`Boltzmann.Estimates.exists_pos_logCap_mixedWeightedOuter_le_epsilonPower`.
+It freezes the quantifier dependency
+
+```text
+constant != top,
+0 < alpha, 0 < beta,
+targetRate < alpha, targetRate < beta
+  -> exists epsilon0 > 0,
+       forall epsilon > 0 with epsilon <= epsilon0,
+       forall s with s <= |log epsilon|, ...
+```
+
+and the exact conclusion
+
+```text
+(1 + constant * ofReal (epsilon^beta))^(s^2) *
+  (s * ofReal (epsilon^alpha) * (1 + ofReal (epsilon^alpha))^s +
+    s^2 * constant * ofReal (epsilon^beta))
+  <= ofReal (epsilon^targetRate).
+```
+
+Thus the constant, source powers, and target inequalities are dependencies of
+the threshold, while epsilon and the logarithmically capped particle count
+are later variables.  The same epsilon occurs in both weights and the final
+power.  Positivity of `targetRate` is deliberately not frozen; interpreting
+the conclusion as decay requires that additional caller premise.
+
+The source-map role of equations (5.79)--(5.80), printed page 55, and the
+route toward equations (5.81)--(5.82), printed page 56, is motivational.  The
+formal proof uses the page-62 logarithmic-power and finite-sum absorbers.  No
+`H0`, `H1`, certified output, retained filter, integration, sum-integral
+interchange, full equation (5.82), Proposition 5.18, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is SHA-256
+`5708806c233eae19afc67c2230ffc754b92cc50fe0be097295e53b3137a33140`.
+The source is 247 lines and 10419 bytes, with two imports, one public theorem,
+and one private theorem.  Only the public name enters both registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
