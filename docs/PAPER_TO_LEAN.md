@@ -5880,3 +5880,31 @@ equation (5.82), Proposition 5.18, `B0`, or Theorem 1.  The source SHA-256 is
 `61e9d854553dac2f79a3d3245c09921f17f471ebad0def87eef814b7cb19f220`;
 the file has 206 lines and 10552 bytes, three imports, three public theorems,
 and no private declaration.
+
+### Generated zero-time rate from all selected targets
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (1.18), (3.15)--(3.16), and (3.18), printed pages 6 and 34 | `Boltzmann.Main.correlationErrorL1_zero_le_layerZeroCumulantExpansionGapL1_add_excludedOverlap` | Identifies the generated zero-time correlation gap with the literal layer-zero gap almost everywhere and applies the public correlation-error bridge; it is independent of `hEmpty`, any representation, and any density cap. |
+| Equations (5.79)--(5.80), printed page 55, corrected toward equations (5.81)--(5.82), printed page 56 | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_add_excludedOverlap_fixedScales` | Uses the supplied nonempty-target representations and all-target rate to replace the layer gap by an epsilon power while retaining the literal excluded-overlap mass. |
+| Step 5, printed page 62 | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_of_allH0SelectedForest_fixedScales` | Intersects the selected, excluded-overlap, and two-power thresholds at one epsilon using an intermediate exponent strictly above the requested target. |
+| Global canonical representation boundary | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_of_allH0SelectedForest_of_concreteSigned_fixedScales` | Replaces the fixed-sector representation family by the stronger supplied concrete-signed premise. |
+| Equation (1.16), printed page 6, and Step 5, printed page 62 | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_of_allH0SelectedForest_of_concreteSigned_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales` | Derives the finite initial spatial-density cap from a supplied paper solution and Maxwellian bound; it still requires the global representation and all structural identities. |
+
+The fixed dimension, scale and rate data occur before each positive threshold;
+later parameter records, initial law, flow, equations, sector, log cap,
+representations, and density data use the same epsilon.  The first theorem is
+a representation-independent structural seam.  The four rate endpoints keep
+the exact nonempty target filter and never infer a termwise result from an
+aggregate.
+
+Positivity of the requested exponent is absent, so decay is not asserted.
+The generic threshold is not uniform in `rho`, and the Maxwellian threshold
+depends on `A` and `beta`.  No supplied representation or structural premise
+is constructed.  There is no infinite sum--integral interchange, positive-
+time estimate, full equation (5.78), full equation (5.79), printed equation
+(5.81), complete equation (5.82), Proposition 5.18, `B0`, or Theorem 1.  The
+source SHA-256 is
+`756c54df039b54ee0404a228ba41737c0a5be55d6a5f08ab1de9729d2d9e113a`;
+the file has 425 lines and 21943 bytes, two imports, five public theorems, and
+no private declaration.

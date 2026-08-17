@@ -7713,3 +7713,44 @@ infrastructure.  The authoritative source SHA-256 is
 `61e9d854553dac2f79a3d3245c09921f17f471ebad0def87eef814b7cb19f220`;
 the file has 206 lines and 10552 bytes, three direct imports, three public
 theorems, and no private declaration.
+
+## Generated zero-time rate from all selected targets
+
+`Proposition518Equation579H0SelectedForestAllH0ZeroTimeRate` has exact direct
+imports, in order, the Maxwellian excluded-overlap module and the all-target
+selected-forest rate module.  It has five public theorems and no private
+declaration.
+
+The structural theorem requires the initial-law and original-flow matches,
+equations (3.15), (3.18), the layer-zero truncation match, equation (3.16),
+and explicit `1 <= s <= A 0`.  It derives the AE correlation identity and
+initial-tensor equality, applies `lintegral_congr_ae`, and then uses the public
+correlation-error bridge.  Its right side is the literal layer-zero cumulant
+gap norm plus the literal excluded-overlap integral.  It requires no empty-
+cumulant convention, representation, or spatial-density bound.
+
+The next theorem adds `hEmpty`, a forward `RepresentationAt` at every
+nonempty target, and a finite AE spatial-density bound to replace the layer
+gap by one epsilon power while retaining the overlap mass.  The third theorem
+chooses an intermediate exponent and intersects the selected, overlap, and
+two-power thresholds at the same epsilon.  The fourth replaces the fixed-
+sector family by the stronger global concrete-signed representation.  The
+fifth constructs only the finite density cap from a supplied paper solution
+and equation-(1.16) Maxwellian bound; the global representation remains a
+premise.
+
+No target positivity is assumed, so the final inequality is not called
+decay.  The threshold depends on `rho`, or on `A` and `beta` in the Maxwellian
+endpoint.  No structural or representation premise is constructed, no
+aggregate estimate is reversed, and no infinite sum--integral interchange or
+`2^s` loss occurs.  There is no positive-time estimate, full equation (5.78),
+full equation (5.79), printed equation (5.81), complete equation (5.82),
+Proposition 5.18, `B0`, or Theorem 1.
+
+The source map is equations (1.16) and (1.18), printed page 6, equations
+(3.15)--(3.16) and (3.18), printed page 34, equations (5.79)--(5.80), printed
+page 55, the corrected route toward equations (5.81)--(5.82), printed page
+56, and Step 5 on printed page 62.  The authoritative source SHA-256 is
+`756c54df039b54ee0404a228ba41737c0a5be55d6a5f08ab1de9729d2d9e113a`;
+the file has 425 lines and 21943 bytes, two direct imports, five public
+theorems, and no private declaration.

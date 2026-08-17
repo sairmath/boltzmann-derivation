@@ -6219,6 +6219,50 @@ The source has 206 lines and 10552 bytes, with three imports, three public
 theorems, and no private declaration.  Exactly the public three enter both
 registries in source order.
 
+## Proposition 5.18 all-target generated zero-time rate
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestAllH0ZeroTimeRate.lean`.
+Its exact direct imports, in order, are the Maxwellian excluded-overlap rate
+module and the all-target selected-forest rate module.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Main.correlationErrorL1_zero_le_layerZeroCumulantExpansionGapL1_add_excludedOverlap`;
+- `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_add_excludedOverlap_fixedScales`;
+- `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_of_allH0SelectedForest_fixedScales`;
+- `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_of_allH0SelectedForest_of_concreteSigned_fixedScales`;
+- `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_of_allH0SelectedForest_of_concreteSigned_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales`.
+
+The first signature freezes only the initial/flow matches, equations (3.15),
+(3.18), the layer-zero match, equation (3.16), and explicit sector bounds.  It
+does not freeze `hEmpty`, a representation, or a density cap.  Its conclusion
+is the generated zero-time correlation error bounded by the literal layer-
+zero gap norm plus the literal excluded-overlap integral.
+
+The next four signatures successively freeze the nonempty representation
+family and finite density cap, the excluded-overlap absorption, the stronger
+global concrete-signed premise, and finally a supplied paper solution with
+its Maxwellian bound.  Fixed rate inputs precede each threshold, and all later
+data use the same epsilon.  The global representation remains supplied even
+in the terminal theorem.
+
+No target positivity or uniform density threshold is frozen.  No premise is
+constructed, no aggregate result is reversed to termwise form, and no
+infinite sum--integral interchange, positive-time estimate, full equation
+(5.78), full equation (5.79), printed equation (5.81), complete equation
+(5.82), Proposition 5.18, `B0`, or Theorem 1 is frozen.  The source map is
+equations (1.16) and (1.18), printed page 6, equations (3.15)--(3.16) and
+(3.18), printed page 34, equations (5.79)--(5.80), printed page 55, the
+corrected route toward equations (5.81)--(5.82), printed page 56, and Step 5
+on printed page 62.
+
+Review evidence dated 2026-08-16 is SHA-256
+`756c54df039b54ee0404a228ba41737c0a5be55d6a5f08ab1de9729d2d9e113a`.
+The source has 425 lines and 21943 bytes, with two imports, five public
+theorems, and no private declaration.  Exactly the public five enter both
+registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
