@@ -14,28 +14,28 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-eight-path staged integration descends directly from
-clean verified predecessor `8e1fadadf243bdb051b9de4421780c142ea672b3`
-(`Add common page 62 final assembly`).  That predecessor's actual full
-verification recorded 9,461 build jobs, 805 generated umbrella modules, 806
-trust-audited Lean files, an 805-module/1,532-internal-edge import DAG, 5,159
-axiom-audited declarations using only `Classical.choice`, `Quot.sound`, and
-`propext`, 7,312 blueprint declarations, English 16, and links 16 files/11
+The current exact-nine-path staged integration descends directly from
+clean verified predecessor `b1cf9da24e39cf9314c3790039e9aa7857fa1db4`
+(`Delegate legacy page 62 final assembly`).  That predecessor's authoritative
+full verification recorded 9,461 build jobs, 805 generated umbrella modules,
+806 trust-audited Lean files, an 805-module/1,536-internal-edge import DAG,
+5,160 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 7,313 blueprint declarations, English 16, and links 16 files/11
 local links.
 
-The current integration modifies one existing source, registers its sole new
-public declaration once in each registry, and updates the five English
-documents.  `Boltzmann.lean` is unchanged.  The source and direct downstream
-strict checks and an independent final-byte audit passed before integration.
-On this exact staged eight-path index, the root-owned unique full verification
+The current integration adds one frozen source, one umbrella import, two
+public declarations once in each registry, and updates the five English
+documents.  No private declaration is registered.  Source-local strict
+checks and an independent final-byte audit passed before integration.  On
+this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,461 build jobs;
-- 805 generated umbrella modules and 806 trust-audited Lean files;
-- an 805-module/1,536-internal-edge import DAG;
-- 5,160 axiom-audited declarations using only `Classical.choice`,
+- 9,462 build jobs;
+- 806 generated umbrella modules and 807 trust-audited Lean files;
+- an 806-module/1,543-internal-edge import DAG;
+- 5,162 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,313 blueprint declarations;
+- 7,315 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent; and
@@ -47,49 +47,33 @@ unique run, only this handoff section was actualized and restaged; the
 permitted generated-import, English, and documentation-link checks are the
 only post-actualization reruns.
 
-### Current legacy final-assembly projection frontier
+### Current representation-neutral final rate-closure frontier
 
 The authoritative source is
-`Boltzmann/Estimates/PageSixtyTwoCommonFinalAssembly.lean`, SHA-256
-`4297282ad60bcebb4d572f940f989fbb3b5fd798598171f7923739d5ce640d2f`,
-344 lines and 16288 bytes.  It has nine lexical direct-owner imports, two
-public declarations, and two private helpers.  The helpers are absent from
-both registries.
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalRateClosure.lean`, SHA-256
+`4b09d774ada4cc65fb364a00e98cfa70f08ba8d2cfb9dc176e7ee294c9c45349`,
+110 lines and 5386 bytes.  It has seven lexical direct-owner imports, two
+public declarations, and no private helper.
 
-`commonFinalLayerExplicitBudget` names the five explicit page-62 terms:
-terminal truncation, nonempty cumulants, iterated layer error, the Step-3
-tensor gap, and Step-5 excluded overlap.  The assembly theorem bounds the
-exact equation-(1.18) correlation error by that budget.  It derives every
-earlier particle cap from `s <= A_L`, uses the explicit common remainder
-boundary rather than a lattice cover, and retains the factor `2` from
-equation (3.19).
+`CommonFinalLayerExplicitBudgetClosureAtRate` is exactly the conditional
+comparison of `commonFinalLayerExplicitBudget ctx s A` with
+`ENNReal.ofReal (Real.rpow ctx.parameters.epsilon rho)`.  The neutral theorem
+uses the same epsilon and exponent in its conclusion and proves it only by
+composing the common final assembly with the supplied closure through
+transitivity.  No common-budget finiteness theorem is needed or added.
 
-The original-flow realization supplies `2 <= d`; there is no `d <= 4`
-assumption.  First-error and truncated-correlation measurability,
-measurability of `f^A` and every nonempty cumulant, solution measurability and
-pointwise finiteness, unit mass, the Maxwellian essential-supremum bound, and
-the exact flow match all remain explicit.  The source calls no term
-negligible, proves no budget finiteness, chooses no threshold, performs no
-absorption, derives no rate, reconstructs no Formulae, and proves neither
-Proposition 5.18 nor Theorem 1.
+Every final-assembly premise remains explicit, including the direct
+all-dimensional remainder `L1` boundary, all measurability conditions,
+pointwise solution finiteness, exact unit mass, the Maxwellian bound, and the
+original-flow match.  The inherited equation-(3.19) layer factor retains its
+factor `2`, despite the omission in the printed page-62 shorthand.
 
-The modified legacy source is
-`Boltzmann/Estimates/PageSixtyTwoFinalAssembly.lean`, SHA-256
-`45e043efa33b042a5bf7f492e97141f3e46f6e7f289d3bc5fb0f87e0573db9c5`,
-718 lines and 33672 bytes.  Its seven lexical direct-owner imports, eight
-public declarations, and two private helpers are frozen.  Only
-`commonFinalLayerExplicitBudget_legacy_eq` is new; it is `rfl` after the
-lossless common projection of a supplied legacy context.
-
-The public signature of
-`finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1` is unchanged.
-Its proof now projects `MainEstimates` forward to the neutral bundle, applies
-only the forward legacy/common remainder implication, invokes the common
-assembly, and rewrites by the budget equality.  The raw theorem, both
-lattice-cover wrappers, the budget definition and expansion, and budget
-finiteness are unchanged.  No common or exact-root-fiber object is converted
-back to a legacy enumeration, no view is promoted to Formulae, and no
-aggregate fact is inverted to a termwise fact.
+This endpoint constructs no epsilon threshold, closure inhabitant, rate
+allocation, or absorption.  It adds no Formulae reconstruction, reverse
+representation map, legacy enumeration, common-to-legacy extension, or
+aggregate-to-termwise inference, and proves neither Proposition 5.18 nor
+Theorem 1.  Constructing the conditional closure for an arbitrary common
+context remains a later rate-component and allocation migration.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

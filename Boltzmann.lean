@@ -26,6 +26,7 @@ import Boltzmann.Estimates.Main
 import Boltzmann.Estimates.MaxwellianDensity
 import Boltzmann.Estimates.PageSixtyTwo
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
+import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoCommonRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
 import Boltzmann.Estimates.PageSixtyTwoCorrelationError

@@ -7953,6 +7953,58 @@ declarations, 7,313 blueprint declarations, English 16, and links 16 files/11
 local links.  These values remain pending until the root-owned staged full
 verification.
 
+## Representation-neutral final rate-closure freeze
+
+The frozen source is
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalRateClosure.lean`.  Its seven
+lexical direct-owner imports are
+`Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly`,
+`Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+`Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates`,
+`Boltzmann.Kinetic.BolNorm`, `Boltzmann.Molecule.CumulantFormula`, and
+`Boltzmann.Statistical.CorrelationError`.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Estimates.CommonFinalLayerExplicitBudgetClosureAtRate`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1`.
+
+The predicate freezes the exact comparison
+
+```text
+commonFinalLayerExplicitBudget ctx s A <=
+  ENNReal.ofReal (Real.rpow ctx.parameters.epsilon rho).
+```
+
+The theorem freezes the equation-(1.18) correlation-error conclusion with the
+same context epsilon and the same exponent `rho`.  It preserves every
+quantifier and premise of the common final assembly, including the exact
+all-dimensional remainder boundary, and its proof is only that assembly
+bound followed by `.trans hclosure`.  No budget-finiteness theorem is used.
+
+The inherited five-term budget retains the equation-(3.19) factor `2`; no
+bridge to the shortened page-62 product is frozen.  No inhabitant of the
+closure predicate, threshold, allocation, absorption, reverse
+representation, Formulae reconstruction, legacy enumeration,
+aggregate-to-termwise consequence, Proposition 5.18 result, or Theorem 1
+result is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`4b09d774ada4cc65fb364a00e98cfa70f08ba8d2cfb9dc176e7ee294c9c45349`.
+The source has 110 lines and 5386 bytes, seven direct imports, two public
+declarations, and no private declaration.  Source-local and independent
+final-byte audits passed.  Both public declarations enter both registries
+exactly once in source order.  Clean verified predecessor
+`b1cf9da24e39cf9314c3790039e9aa7857fa1db4` has actual counts 9,461 build
+jobs, 805 umbrella modules, 806 trust files, an 805-module/1,536-edge DAG,
+5,160 axiom declarations, 7,313 blueprint declarations, English 16, and links
+16 files/11 local links.  Static integration projects 9,462 build jobs, 806
+umbrella modules, 807 trust files, an 806-module/1,543-edge DAG, 5,162 axiom
+declarations, 7,315 blueprint declarations, English 16, and links 16 files/11
+local links.  These current values remain pending until the root-owned staged
+full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

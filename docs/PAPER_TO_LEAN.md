@@ -6926,3 +6926,35 @@ umbrella modules, and 806 trust files unchanged and projects an
 805-module/1,536-edge import DAG, 5,160 axiom declarations, 7,313 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until the root-owned staged full verification.
+
+### Representation-neutral final scalar rate closure
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Equation (1.18), printed page 6; equations (3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49; Propositions 6.1--6.3, printed page 61; the qualitative closing comparison in Steps 1--5, printed page 62 | `Boltzmann.Estimates.CommonFinalLayerExplicitBudgetClosureAtRate` | States, as an explicit premise-shaped predicate, that the common five-term budget is at most `ENNReal.ofReal (Real.rpow epsilon rho)`.  It uses exactly the context epsilon and the supplied exponent `rho`; it constructs no threshold or allocation. |
+| The same sources and conditional comparison | `Boltzmann.Estimates.RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1` | Composes the representation-neutral final assembly with the supplied closure by transitivity.  It preserves the complete equation-(1.18) carrier and every analytic premise, including the explicit all-dimensional remainder boundary. |
+
+The common assembly already retains the factor `2` from equation (3.19), even
+though the shorthand on printed page 62 omits it.  The rate endpoint does not
+alter that budget.  It needs no common-budget finiteness theorem because the
+proof neither converts the budget with `toReal` nor divides by it; its final
+right-hand side is the supplied finite `ofReal` power.
+
+No small-epsilon threshold, five-term rate allocation, scalar absorption,
+high-dimensional remainder estimate, Formulae reconstruction, reverse
+representation map, legacy enumeration, or aggregate-to-termwise implication
+is mapped here.  Proposition 5.18 and Theorem 1 remain outside the conclusion.
+
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalRateClosure.lean` has SHA-256
+`4b09d774ada4cc65fb364a00e98cfa70f08ba8d2cfb9dc176e7ee294c9c45349`,
+110 lines and 5386 bytes, seven lexical direct-owner imports, two public
+declarations, and no private declaration.  Both public names enter both
+registries exactly once in source order.  Clean verified predecessor
+`b1cf9da24e39cf9314c3790039e9aa7857fa1db4` has actual counts 9,461 build
+jobs, 805 umbrella modules, 806 trust files, an 805-module/1,536-edge import
+DAG, 5,160 axiom declarations, 7,313 blueprint declarations, English 16, and
+links 16 files/11 local links.  This static integration projects 9,462 build
+jobs, 806 umbrella modules, 807 trust files, an 806-module/1,543-edge DAG,
+5,162 axiom declarations, 7,315 blueprint declarations, English 16, and links
+16 files/11 local links.  These values remain pending until the root-owned
+staged full verification.
