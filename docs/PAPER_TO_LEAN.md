@@ -7056,3 +7056,38 @@ integration projects 9,465 build jobs, 809 umbrella modules, 810 trust files,
 an 809-module/1,564-edge DAG, 5,183 axiom declarations, 7,336 blueprint
 declarations, English 16, and links 16 files/11 local links.  These current
 values remain pending until the root-owned staged full verification.
+
+### Legacy-to-common final-rate allocation bridge
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (3.15), printed page 34; the Step-4 term in the five-term sum on printed page 62 | `Boltzmann.Estimates.commonFinalLayerStepFourBudget_legacy_eq` | Literal `rfl`: the common Step-4 budget on the common projection of a supplied legacy context equals the existing legacy Step-4 budget. |
+| Equations (3.15)--(3.19), printed page 34; Steps 1--5, printed page 62 | `Boltzmann.Estimates.FinalLayerPaperRateAllocation.toCommon` | Copies a supplied legacy allocation's four rates, four termwise bounds, and five-power absorption field into the common allocation.  The direction is legacy-to-common only. |
+
+The projection keeps the same epsilon and exact absorption target
+`paperThetaZero d / 2`.  The Step-2 bound still contains the equation-(3.19)
+factor `2` omitted by the page-62 shorthand.  No dimension restriction,
+carrier substitution, terminal normalization, or scalar strengthening is
+introduced.
+
+No common-to-legacy construction, enumeration extension, reverse allocation,
+Formulae reconstruction, aggregate-to-termwise implication, threshold,
+standalone common allocation inhabitant without a supplied legacy allocation,
+high-dimensional remainder estimate, Proposition 5.18 result, uniform-time
+statement, or Theorem 1 conclusion is mapped here.
+
+`Boltzmann/Estimates/PageSixtyTwoFinalRateAllocationLegacyCommonBridge.lean`
+has SHA-256
+`a573df50998d41cfabff02fef73675f06d284d12061cc8696f1b9f5ed787258c`,
+87 lines and 3702 bytes, three lexical direct-owner imports, two public
+declarations, and no private declaration.  Both public names enter both
+registries exactly once in source order.
+
+Clean verified predecessor `8259f7da6220886c542555ae97ea02edebb56629` has
+actual counts 9,465 build jobs, 809 umbrella modules, 810 trust files, an
+809-module/1,564-edge DAG, 5,183 axiom declarations, 7,336 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,466 build jobs, 810 umbrella modules, 811 trust files,
+an 810-module/1,567-edge DAG, 5,185 axiom declarations, 7,338 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until the root-owned staged full verification.

@@ -9560,3 +9560,40 @@ integration projects 9,465 build jobs, 809 umbrella modules, 810 trust files,
 an 809-module/1,564-edge DAG, 5,183 axiom declarations, 7,336 blueprint
 declarations, English 16, and links 16 files/11 local links.  These current
 values remain pending until the root-owned staged full verification.
+
+## Legacy-to-common final-rate allocation compatibility
+
+`PageSixtyTwoFinalRateAllocationLegacyCommonBridge` starts from an already
+supplied legacy context and allocation.  The Step-4 budget of equation (3.15)
+on printed page 34 is definitionally identical after the lossless common
+projection.  `FinalLayerPaperRateAllocation.toCommon` copies, without scalar
+change, the four rates, the four separate Step-2--5 bounds, and the single
+five-power absorption field used by Steps 1--5 on printed page 62.
+
+Consequently the projected allocation retains the same epsilon and exact
+target `paperThetaZero d / 2`.  Its Step-2 field retains the factor `2` from
+equation (3.19), despite the shortened product printed on page 62.  Every
+declaration is all-dimensional and changes no carrier, terminal constant, or
+normalization.
+
+This is compatibility only under a supplied legacy input.  It constructs no
+legacy context, enumeration, or allocation from common data, provides no
+reverse allocation map, and never infers a termwise bound from an aggregate
+budget.  It constructs no standalone allocation from a common context alone,
+small-epsilon threshold, Formulae package, high-dimensional remainder bound,
+Proposition 5.18 result, uniform-time family, or Theorem 1 conclusion.
+
+The source SHA-256 is
+`a573df50998d41cfabff02fef73675f06d284d12061cc8696f1b9f5ed787258c`;
+it has 87 lines and 3702 bytes, three lexical direct-owner imports, two public
+declarations, and no private declaration.  The two public names enter both
+registries exactly once in source order.
+
+Clean verified predecessor `8259f7da6220886c542555ae97ea02edebb56629` has
+actual counts 9,465 build jobs, 809 umbrella modules, 810 trust files, an
+809-module/1,564-edge DAG, 5,183 axiom declarations, 7,336 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,466 build jobs, 810 umbrella modules, 811 trust files,
+an 810-module/1,567-edge DAG, 5,185 axiom declarations, 7,338 blueprint
+declarations, English 16, and links 16 files/11 local links.  These current
+values remain pending until the root-owned staged full verification.
