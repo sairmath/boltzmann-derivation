@@ -7551,6 +7551,87 @@ declarations, 7,258 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until the root-owned
 staged full verification.
 
+## Representation-neutral Section-6 main-estimates freeze
+
+The frozen source is
+`Boltzmann/Estimates/Proposition325RepresentationNeutralMainEstimates.lean`.
+Its two direct imports, in lexical order, are
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`
+and
+`Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView`.  Its
+thirty-five public declarations, in source order, are
+
+- `Boltzmann.Estimates.MainEstimateCommonContext.layerCount`;
+- `Boltzmann.Estimates.MainEstimateCommonContext.time`;
+- `Boltzmann.Estimates.MainEstimateCommonContext.weight`;
+- `Boltzmann.Estimates.MainEstimateCommonContext.exponent`;
+- `Boltzmann.Estimates.MainEstimateCommonContext.layerCount_positive`;
+- `Boltzmann.Estimates.MainEstimateCommonContext.weight_pos`;
+- `Boltzmann.Estimates.MainEstimateCommonContext.exponent_pos`;
+- `Boltzmann.Estimates.MainEstimateCommonContext.weight_anti`;
+- `Boltzmann.Estimates.MainEstimateCommonContext.exponent_anti`;
+- `Boltzmann.Estimates.CommonProposition61At`;
+- `Boltzmann.Estimates.CommonProposition61Bounds`;
+- `Boltzmann.Estimates.CommonProposition62CumulantBound`;
+- `Boltzmann.Estimates.CommonProposition62ErrorBound`;
+- `Boltzmann.Estimates.CommonProposition62At`;
+- `Boltzmann.Estimates.CommonProposition62Bounds`;
+- `Boltzmann.Estimates.CommonProposition62Bounds.of_proposition61`;
+- `Boltzmann.Estimates.CommonProposition63Bounds`;
+- `Boltzmann.Estimates.commonTime_legacy_eq`;
+- `Boltzmann.Estimates.commonWeight_legacy_eq`;
+- `Boltzmann.Estimates.commonExponent_legacy_eq`;
+- `Boltzmann.Estimates.commonProposition61At_legacy_iff`;
+- `Boltzmann.Estimates.commonProposition61Bounds_legacy_iff`;
+- `Boltzmann.Estimates.commonProposition62CumulantBound_legacy_iff`;
+- `Boltzmann.Estimates.commonProposition62ErrorBound_legacy_iff`;
+- `Boltzmann.Estimates.commonProposition62At_legacy_iff`;
+- `Boltzmann.Estimates.commonProposition62Bounds_legacy_iff`;
+- `Boltzmann.Estimates.commonProposition63Bounds_legacy_iff`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.proposition62At`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.cumulantBound`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.errorBound`;
+- `Boltzmann.Estimates.ExactRootFiberMainEstimates`;
+- `Boltzmann.Estimates.ExactRootFiberMainEstimates.toRepresentationNeutral`;
+- `Boltzmann.Estimates.MainEstimates.toRepresentationNeutral`;
+- `Boltzmann.Estimates.MainEstimates.toExactRootFiber`.
+
+There are no private declarations.  The common quantities freeze the exact
+time, weight, and exponent definitions already used by the legacy context.
+The Proposition-6.1 freeze retains equations (6.1)--(6.2) at every
+`ell <= L`.  The Proposition-6.2 freeze retains every nonempty `H`, the exact
+`Cstar 14` exponent, `1 <= s <= A_ell`, and every earlier-layer
+Proposition-6.1 premise.  Proposition 6.3 retains `1 <= s <= A_L` and the
+exact `3^(-d-2)` exponent.
+
+The legacy compatibility declarations freeze definitional equality and iff
+bridges through the genuine flat/common-legacy record equivalence.  No
+equivalence between legacy and exact enumeration premises is frozen.
+`RepresentationNeutralMainEstimates` retains a neutral Proposition-3.25 view
+and all three analytic predicates over the same common context.
+`ExactRootFiberMainEstimates` retains a supplied complete exact package over
+that context.  All three package maps are forward-only and conditional on a
+supplied source package.  No exact-to-legacy map, view-to-formula
+reconstruction, or standalone package inhabitant from a common context is
+frozen.
+
+The source map is Propositions 6.1--6.3 and equations (6.1)--(6.5) on printed
+page 61 and the final consumer argument on printed page 62.  No analytic
+estimate proof, layer-error iteration, tensor-product or overlap estimate,
+rate, Proposition 5.18 result, allowed-dependency conclusion, aggregate-to-
+termwise inference, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`b74dba33fc8536ae8e36048265820b8ebe0846ecfccbb050eb88744f6b73c917`.
+The source has 318 lines and 12949 bytes, with two direct imports, thirty-five
+public declarations, and no private declaration.  Exactly the public
+declarations enter both registries once in source order.  Static integration
+projects 9,456 build jobs, 800 umbrella modules, 801 trust files, an
+800-module/1,504-edge DAG, 5,140 axiom declarations, 7,293 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until the root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

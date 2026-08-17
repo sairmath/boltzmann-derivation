@@ -6727,3 +6727,33 @@ in their original entries.  Static integration projects 9,455 build jobs,
 5,105 axiom declarations, 7,258 blueprint declarations, English 16, and
 links 16 files/11 local links.  These counts remain pending until the
 root-owned staged full verification.
+
+### Representation-neutral Propositions 6.1--6.3
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Proposition 6.1 and equations (6.1)--(6.2), printed page 61 | `Boltzmann.Estimates.CommonProposition61At`, `Boltzmann.Estimates.CommonProposition61Bounds` | Retains the pointwise real decomposition at `ell * tau`, the signed `Bol_{beta_ell}` norm, `epsilon^theta_ell`, and every layer `ell <= L` over the representation-independent common context. |
+| Proposition 6.2 and equations (6.3)--(6.4), printed page 61 | `Boltzmann.Estimates.CommonProposition62CumulantBound`, `Boltzmann.Estimates.CommonProposition62ErrorBound`, `Boltzmann.Estimates.CommonProposition62At`, `Boltzmann.Estimates.CommonProposition62Bounds`, `Boltzmann.Estimates.CommonProposition62Bounds.of_proposition61` | Keeps every nonempty finite `H`, the exact `Cstar 14` exponent, `1 <= s <= A_ell`, `tau^(Lambda_ell/10)`, and every earlier-layer Proposition-6.1 dependency.  The helper supplies those dependencies from an all-layer proof rather than dropping them. |
+| Proposition 6.3 and equation (6.5), printed page 61 | `Boltzmann.Estimates.CommonProposition63Bounds` | Keeps the paper-configuration `L1` carrier, terminal range `1 <= s <= A_L`, and exponent `3^(-d-2)`. |
+| Equation (1.34) and the flat legacy Section-6 statements | `Boltzmann.Estimates.MainEstimateCommonContext.layerCount`, `time`, `weight`, `exponent`, their five order/positivity theorems, and the ten legacy compatibility theorems | Recreates the representation-independent quantities on `MainEstimateCommonContext` and records definitional `rfl`/`Iff.rfl` compatibility through the genuine flat/common-legacy record equivalence.  It does not assert a legacy/exact enumeration equivalence. |
+| Propositions 3.25 and 6.1--6.3 in the printed-page-62 consumer | `Boltzmann.Estimates.RepresentationNeutralMainEstimates`, its three Proposition-6.2 consumers, `Boltzmann.Estimates.ExactRootFiberMainEstimates`, `Boltzmann.Estimates.ExactRootFiberMainEstimates.toRepresentationNeutral`, `Boltzmann.Estimates.MainEstimates.toRepresentationNeutral`, `Boltzmann.Estimates.MainEstimates.toExactRootFiber` | Bundles the common consumer view and analytic predicates over shared data.  The three maps require supplied legacy or exact packages and are forward-only. |
+
+Printed page 62 uses Proposition 3.25, equations (3.14), (3.15), and (3.19),
+and Propositions 6.1--6.3 in the final argument.  The neutral bundle records
+the common inputs but proves no page-62 layer iteration, tensor-product
+estimate, overlap estimate, rate, or final conclusion.  It constructs no
+standalone estimate inhabitant from a common context, does not promote the
+consumer view to complete formulae, supplies no exact-to-legacy extension,
+and never derives a classwise premise from an aggregate identity.
+
+The source
+`Boltzmann/Estimates/Proposition325RepresentationNeutralMainEstimates.lean`
+has SHA-256
+`b74dba33fc8536ae8e36048265820b8ebe0846ecfccbb050eb88744f6b73c917`,
+318 lines and 12949 bytes, two direct imports, thirty-five public declarations,
+and no private declaration.  All public declarations enter both registries
+once in source order.  Static integration projects 9,456 build jobs, 800
+umbrella modules, 801 trust files, an 800-module/1,504-edge import DAG, 5,140
+axiom declarations, 7,293 blueprint declarations, English 16, and links 16
+files/11 local links.  These counts remain pending until the root-owned staged
+full verification.

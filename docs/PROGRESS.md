@@ -17428,3 +17428,63 @@ jobs, 799 umbrella modules, 800 trust files, a 799-module/1,502-edge DAG,
 5,105 axiom declarations, 7,258 blueprint declarations, English 16, and
 links 16 files/11 local links.  The projected counts remain pending until
 the root-owned staged full verification.
+
+## 2026-08-17: make the Section-6 main-estimate bundle representation-neutral
+
+Added
+`Boltzmann/Estimates/Proposition325RepresentationNeutralMainEstimates.lean`.
+Its two lexical direct imports are the exact-root-fiber main-estimate context
+boundary and the molecule-layer representation-neutral Proposition-3.25
+consumer-view owner.  The source exposes thirty-five public declarations and
+has no private declaration.
+
+`MainEstimateCommonContext` now owns definitionally matching versions of the
+layer count, real layer time, equation-(1.34) weight and exponent, together
+with their existing positivity and antitonicity facts.  The common
+Proposition-6.1 predicates retain equations (6.1)--(6.2), the signed Boltzmann
+norm, and all layers `ell <= L` without choosing an enumeration representation.
+
+The common Proposition-6.2 predicates separately retain the cumulant bound
+for every nonempty finite `H` and the first-error bound for
+`1 <= s <= A_ell`.  Their conjunction remains conditional on Proposition 6.1
+at every strictly earlier layer.  The helper obtains those earlier premises
+from a supplied all-layer Proposition-6.1 proof; it does not omit them.
+The common Proposition-6.3 predicate retains the terminal range
+`1 <= s <= A_L` and the exact exponent `3^(-d-2)`.
+
+Ten explicit `rfl`/`Iff.rfl` theorems record that the common quantities and
+predicates are definitionally the original flat legacy statements through
+`mainEstimateContextEquivCommonLegacy`.  This is a genuine equivalence only
+between two record presentations of the legacy context.  It does not equate
+legacy global enumerations with exact fixed-root fibers.
+
+`RepresentationNeutralMainEstimates` bundles the existing neutral
+Proposition-3.25 view with Propositions 6.1--6.3 over one common context and
+provides the discharged Proposition-6.2 component consumers.
+`ExactRootFiberMainEstimates` carries the same analytic proofs with a supplied
+complete exact formula package.  Supplied exact and legacy bundles project
+forward to the neutral bundle, and a supplied legacy bundle restricts forward
+to the exact one.  There is no exact-to-legacy extension, no neutral-view
+reconstruction of formulae, and no standalone inhabitant from common data.
+
+The source map is Propositions 6.1--6.3 and equations (6.1)--(6.5) on printed
+page 61 and their use with Proposition 3.25 on printed page 62.  This milestone
+proves none of the analytic estimates, layer-error iteration, tensor-product
+or overlap bounds, rates, Proposition 5.18, or Theorem 1.  It does not infer
+termwise facts from aggregate identities.
+
+The frozen source SHA-256 is
+`b74dba33fc8536ae8e36048265820b8ebe0846ecfccbb050eb88744f6b73c917`;
+the file has 318 lines and 12949 bytes, two direct imports, thirty-five public
+declarations, and no private declaration.  Exactly the public declarations
+enter both registries once in source order.
+
+The clean verified predecessor is
+`495216b32e7e5f79a04ae483b452203cf23a564c`, with actual counts 9,455 build
+jobs, 799 umbrella modules, 800 trust files, a 799-module/1,502-edge DAG,
+5,105 axiom declarations, 7,258 blueprint declarations, English 16, and links
+16 files/11 local links.  This static integration projects 9,456 build jobs,
+800 umbrella modules, 801 trust files, an 800-module/1,504-edge DAG, 5,140
+axiom declarations, 7,293 blueprint declarations, English 16, and links 16
+files/11 local links.  The projected counts remain pending until the
+root-owned staged full verification.

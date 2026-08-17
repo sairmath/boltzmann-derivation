@@ -9057,3 +9057,63 @@ umbrella modules, 800 trust-audited Lean files, a 799-module/1,502-edge import
 DAG, 5,105 axiom-audited declarations, 7,258 blueprint declarations, the
 English check on 16 files, and the link check on 16 files and 11 local links.
 These counts remain pending until the root-owned staged full verification.
+
+## Representation-neutral Section-6 main-estimate assumptions
+
+`Proposition325RepresentationNeutralMainEstimates` directly imports the
+exact-root-fiber main-estimate context boundary and the representation-neutral
+Proposition-3.25 consumer-view owner, in lexical order.  Its analytic
+predicates depend only on `MainEstimateCommonContext`; neither a legacy global
+enumeration nor an exact fixed-root-fiber enumeration occurs in their types.
+
+The common time is the real coercion of `ell * tau`.  The common weight and
+exponent are exactly `beta_ell` and `theta_ell` from equation (1.34), with the
+same positivity and antitonicity facts as the flat legacy context.  The
+Proposition-6.1 predicate retains the pointwise signed decomposition (6.1),
+the signed `Bol_{beta_ell}` norm in (6.2), and the range `ell <= L`.
+
+The Proposition-6.2 predicate retains both components separately.  Equation
+(6.3) quantifies over every nonempty finite label set `H` and uses the exact
+exponent `3^(-d-2) + (Cstar 14)^(-1) * |H|`.  Equation (6.4) uses the
+paper-configuration `L1` carrier and the exact range `1 <= s <= A_ell`, with
+right side `tau^(Lambda_ell/10)`.  The combined predicate remains conditional
+at every positive layer `ell <= L`: it requires Proposition 6.1 at every
+strictly earlier layer.  The helper discharges those premises only from a
+supplied all-layer Proposition-6.1 proof.  Proposition 6.3 keeps the terminal
+range `1 <= s <= A_L` and the exponent `3^(-d-2)`.
+
+The explicit `rfl` and `Iff.rfl` theorems compare these common quantities and
+predicates with the already existing flat legacy statements.  They are backed
+by `mainEstimateContextEquivCommonLegacy`, the genuine equivalence between the
+flat record and a common context paired with its dependent legacy payload.
+They do not identify the legacy and exact enumeration premises.
+
+`RepresentationNeutralMainEstimates` bundles the common Proposition-3.25
+consumer view with Propositions 6.1--6.3 over the same common context.
+`ExactRootFiberMainEstimates` instead pairs the same analytic predicates with
+a supplied complete exact-root-fiber Proposition-3.25 package.  A supplied
+exact package projects to the neutral bundle.  A supplied legacy
+`MainEstimates` package projects to the neutral bundle and can also restrict
+one-way to the exact-root-fiber bundle.  There is no exact-to-legacy map, no
+consumer-view-to-formula reconstruction, and no standalone inhabitant from a
+common context alone.
+
+The source map is Propositions 6.1--6.3 and equations (6.1)--(6.5) on printed
+page 61, followed by their use with Proposition 3.25 in the final argument on
+printed page 62.  This module does not prove any of the three estimate
+predicates, iterate the layer error, prove a finite-tensor or overlap bound,
+derive a rate, establish Proposition 5.18, or prove Theorem 1.  It never
+infers a termwise fact from an aggregate identity.
+
+The authoritative source
+`Boltzmann/Estimates/Proposition325RepresentationNeutralMainEstimates.lean`
+has SHA-256
+`b74dba33fc8536ae8e36048265820b8ebe0846ecfccbb050eb88744f6b73c917`,
+318 lines and 12949 bytes, two direct imports, thirty-five public declarations,
+and no private declaration.  Exactly the thirty-five public declarations
+enter both registries once in source order.  Static integration projects
+9,456 build jobs, 800 umbrella modules, 801 trust-audited Lean files, an
+800-module/1,504-edge import DAG, 5,140 axiom-audited declarations, 7,293
+blueprint declarations, the English check on 16 files, and the link check on
+16 files and 11 local links.  These counts remain pending until the root-owned
+staged full verification.

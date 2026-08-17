@@ -14,57 +14,58 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-eight-path staged integration descends directly from clean
-verified predecessor `a1bbc066cf071b2ea19435abc9b6c1af3fc6ef66`
-(`Separate exact root-fiber main estimate contexts`).  That predecessor's
+The current exact-nine-path staged integration descends directly from clean
+verified predecessor `495216b32e7e5f79a04ae483b452203cf23a564c`
+(`Neutralize the Proposition 3.25 initial-density bridge`).  That predecessor's
 actual full verification recorded 9,455 build jobs, 799 generated umbrella
-modules, 800 trust-audited Lean files, a 799-module/1,501-internal-edge import
-DAG, 5,103 axiom-audited declarations using only `Classical.choice`,
-`Quot.sound`, and `propext`, 7,256 blueprint declarations, English 16, and
+modules, 800 trust-audited Lean files, a 799-module/1,502-internal-edge import
+DAG, 5,105 axiom-audited declarations using only `Classical.choice`,
+`Quot.sound`, and `propext`, 7,258 blueprint declarations, English 16, and
 links 16 files/11 local links.
 
-The current integration updates one existing source, adds only its two new
-core declarations to both registries, and updates the five English documents.
-It does not change the generated umbrella.  The source and exact-eight-path
-dirty audits passed independently.  On this exact staged index, the
-root-owned unique full verification passed with 9,455 build jobs, 799
-generated umbrella modules, 800 trust-audited Lean files, a
-799-module/1,502-internal-edge import DAG, 5,105 axiom-audited declarations
-using only `Classical.choice`, `Quot.sound`, and `propext`, 7,258 blueprint
-declarations, English 16, and links 16 files/11 local links.  Gate 9 skipped
-as expected because `Boltzmann/Examples.lean` is absent, and gate 10 was
-clean.  These are the authoritative actual results of the unique full run;
-do not rerun the full verification merely to reproduce them.
+The current integration adds one source, its generated umbrella import,
+thirty-five public declarations once in each registry, and updates the five
+English documents.  The source and exact-nine-path dirty audits passed
+independently.  On this exact staged index, the root-owned unique full
+verification passed with 9,456 build jobs, 800 generated umbrella modules,
+801 trust-audited Lean files, an 800-module/1,504-internal-edge import DAG,
+5,140 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 7,293 blueprint declarations, English 16, and links 16
+files/11 local links.  Gate 9 skipped as expected because
+`Boltzmann/Examples.lean` is absent, and gate 10 was clean.  These are the
+authoritative actual results of the unique full run; do not rerun the full
+verification merely to reproduce them.
 
-### Current representation-neutral initial-density frontier
+### Current representation-neutral Section-6 frontier
 
-The authoritative updated source is
-`Boltzmann/Molecule/Proposition325InitialDensityBridge.lean`, SHA-256
-`d733f082fb06207a3c31c71ecf6150858c41e1a780135afa87a75196ea890df1`,
-106 lines and 4822 bytes.  Its two direct imports, in lexical order, are
-`Boltzmann.Molecule.CumulantFormula` and
-`Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView`.  It has
-four public declarations and no private declaration.  Only its two new core
-declarations are new registry entries; the two old wrappers remain registered
-once in their original positions.
+The authoritative new source is
+`Boltzmann/Estimates/Proposition325RepresentationNeutralMainEstimates.lean`,
+SHA-256
+`b74dba33fc8536ae8e36048265820b8ebe0846ecfccbb050eb88744f6b73c917`,
+318 lines and 12949 bytes.  Its two direct imports, in lexical order, are the
+exact-root-fiber main-estimate context boundary and the molecule-layer neutral
+consumer-view owner.  It has thirty-five public declarations and no private
+declaration.
 
-The core declarations consume exactly `Proposition325InitialApproximation`
-and a phase point, with no class-enumeration or integral-realization binder.
-They transport the initial clause `f^A(0)=f0` of equation (3.16), printed page
-34, to the dependency record's `ENNReal.ofReal` carrier and its `toReal`
-companion.
+The common time, weight, exponent, and Propositions 6.1--6.3 retain the exact
+printed-page-61 formulas, norm carriers, ranges, and conditional earlier-layer
+dependencies without an enumeration implementation.  The explicit legacy
+`rfl`/`Iff.rfl` theorems are backed by the genuine equivalence between the flat
+legacy record and the common-context/dependent-legacy-payload sigma; they do
+not equate legacy and exact enumeration premises.
 
-The two existing declarations retain their complete legacy signatures and
-delegate to the core with `h316.1`.  This bridge is one-way.  It neither
-reconstructs equation (3.16) or a complete formula package nor declares the
-legacy and exact packages equivalent.  No aggregate identity is inverted to
-obtain a termwise fact.
+`RepresentationNeutralMainEstimates` combines the existing neutral
+Proposition-3.25 consumer view and the three analytic predicates over one
+common context.  `ExactRootFiberMainEstimates` combines a supplied complete
+exact package with those same predicates.  Supplied legacy and exact packages
+project only forward to the neutral bundle, and a supplied legacy package can
+restrict forward to the exact bundle.
 
-`CumulantFormula` remains a direct import because it owns the legacy public
-types.  The neutral consumer-view module is a separate direct import because
-it owns the new predicate.  This checkpoint performs no positive-time
-migration and proves no initial-sector law, Proposition 5.18 result,
-zero-time correlation bound, analytic rate, or Theorem 1 result.
+There is no exact-to-legacy extension, no view-to-formula reconstruction, no
+standalone inhabitant from common data, and no aggregate-to-termwise
+inference.  This checkpoint proves no analytic estimate, page-62 layer-error
+iteration, tensor-product or overlap estimate, rate, Proposition 5.18 result,
+or Theorem 1 result.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
