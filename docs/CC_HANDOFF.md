@@ -16,32 +16,30 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`a947b2b73a8623f722d5e4c032941e4a6e7241e8`
-(`Prove fixed-N inclusion-exclusion`).  It adds one source and its umbrella
-import, updates both declaration registries and the four English ledgers, and
-updates this handoff.  The index contains exactly those nine paths, the
-working tree matches that index without unstaged drift, and no checkpoint
-commit exists.
+`d4b1ec8ed28e6982c21cb1cd9004cca19394256c`
+(`Construct the aggregate initial series`).  It adds one source and its
+umbrella import, updates both declaration registries and the four English
+ledgers, and updates this handoff.  The index contains exactly those nine
+paths, the working tree matches that index without unstaged drift, and no
+checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579AggregateInitialSeries.lean`,
+`Boltzmann/Main/Proposition518Equation579RawAggregateCumulantRepresentation.lean`,
 SHA-256
-`e6c39cfa3ccd1b540a1ba92a077ba7cd4c9e4e06055e15c95f5f403ec62d6238`,
-726 lines and 33257 bytes.  Its two direct imports, in lexical order, are the
-fixed-`n` inclusion-exclusion identity and the aggregate initial-series
-boundary.  It has one public theorem and 20 private declarations.  The public
-theorem enters both registries exactly once; the private mechanics enter
-neither registry nor the public signature.
+`335a248cea3a46f8962471a563716d3848e33fd545b2064808b10e3248f72aae`,
+79 lines and 3665 bytes.  Its sole direct import is the constructed aggregate
+initial-series module.  It has one public theorem and no private declaration.
+The public theorem enters both registries exactly once.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,443 build jobs;
-- 787 umbrella modules and 788 trust-audited Lean files;
-- a 787-module/1,480-internal-edge import DAG;
-- 5,042 axiom-audited declarations using exactly the permitted trio
+- 9,444 build jobs;
+- 788 umbrella modules and 789 trust-audited Lean files;
+- a 788-module/1,481-internal-edge import DAG;
+- 5,043 axiom-audited declarations using exactly the permitted trio
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,195 blueprint declarations;
+- 7,196 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,29 +52,29 @@ reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The new theorem constructs the previously isolated aggregate initial-series
-source predicate from exactly equation (3.16) and
-`data.MatchesInitialLaw initial`.  It uses the fixed-`n` identity for every
-particle number, retains every `H1`, and keeps one
-`parameters.epsilon` in every rescaling, activity, coverage, nonoverlap, and
-initial-sector factor.  Native fixed-sector finiteness is proved before the
-`toReal`/`ofReal` recovery.
+The new theorem constructs
+`Proposition518Equation579RawAggregateCumulantRepresentation data` from
+exactly `h315`, `h316`, `h318`, `hzero`, `hflow`, and `hinitial`.  Equation
+(3.16) and the initial-law match first construct the aggregate initial-series
+source predicate.  The established aggregate iff then uses equations (3.15),
+(3.16), and (3.18), the layer-zero truncation match, and the original-flow
+match to identify the complete raw Penrose aggregate with the complete
+layer-zero cumulant expansion almost everywhere on every capped canonical
+carrier.
 
-Coefficient summability justifies commuting the real particle-number `tsum`
-with the finite `H1` sum.  Countable almost-everywhere intersection supplies
-all fixed sectors at one visible configuration, and nonnegative `ofReal_tsum`
-recovers the native initial factorial series.  The final coordinate transport
-remains almost everywhere, with no infinite sum/integral swap and no
-pointwise contact claim.  The source map is equation (3.16), printed page 34,
-and equations (5.74)--(5.79), printed page 55.
+This is strictly an aggregate composition.  It retains every `H0`, including
+empty, every `H1`, every certified output, and the same
+`parameters.epsilon`, but it does not infer an equality for any individual
+`H0`.  It supplies no `RepresentationAt` family and no termwise equation
+(5.79).  In particular, merely retaining the empty summand proves neither an
+empty raw-fiber normalization nor an empty-cumulant normalization.
 
-This checkpoint assumes no `h315`, `h318`, `hzero`, or `hflow`, and concludes
-no individual `H0` or termwise identity.  It does not by itself prove the raw
-aggregate cumulant representation; the existing conditional iff and its
-additional premises are still required.  No empty normalization, locality,
-factor-through or cross-sector theorem, all-paper-forest range,
-unconditional full equation (5.79), equation (5.81), equation (5.82),
-Proposition 5.18, zero-time estimate or rate, or Theorem 1 follows.
+The next honest frontier is to analyze that empty raw branch and determine
+whether the aggregate layer-zero gap can be bounded directly by the existing
+nonempty selected-majorant sum without reversing the aggregate equality.
+No locality, factor-through, cross-sector coherence, all-paper-forest range,
+equation (5.81), equation (5.82), Proposition 5.18, zero-time estimate or
+rate, positive-time estimate, or Theorem 1 follows from the current theorem.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

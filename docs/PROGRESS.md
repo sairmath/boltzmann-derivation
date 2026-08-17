@@ -16708,3 +16708,45 @@ Static integration checks project 9,443 build jobs, 787 umbrella modules,
 declarations, 7,195 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-17: construct the raw aggregate cumulant representation
+
+Added
+`Boltzmann/Main/Proposition518Equation579RawAggregateCumulantRepresentation.lean`.
+Its sole public theorem composes the constructed aggregate initial-series
+identity with the existing aggregate equivalence.  It assumes exactly
+equations (3.15), (3.16), and (3.18), the layer-zero truncation match, the
+original-flow match, and the initial-law match, exposed respectively as
+`h315`, `h316`, `h318`, `hzero`, `hflow`, and `hinitial`.
+
+Equation (3.16) and `hinitial` first inhabit the aggregate source predicate.
+The forward direction of the established iff then identifies the complete
+raw all-`H0` Penrose sum with the complete layer-zero cumulant expansion on
+every capped canonical carrier.  The conclusion is almost everywhere and
+retains every `H0`, including empty, every `H1`, every certified output, and
+one unchanged `parameters.epsilon`.
+
+This is a composition of aggregate identities, not a recovery of their
+summands.  No equality for an individual `H0` is inferred, and no
+`RepresentationAt` family or termwise equation-(5.79) formula is produced.
+The empty raw summand is present but is not separately normalized.  There is
+no factor-through, locality, cross-sector coherence, permutation
+equivariance, raw lift, or all-paper-forest conclusion.
+
+Consequently equations (5.81) and (5.82), Proposition 5.18, the actual
+zero-time estimate or rate, the missing `B0` estimate, positive-time control,
+and Theorem 1 remain open.  The source map is equations (3.15)--(3.16) and
+(3.18), printed page 34; equation (5.70), printed page 54; and equations
+(5.74)--(5.79), printed page 55.
+
+The source SHA-256 is
+`335a248cea3a46f8962471a563716d3848e33fd545b2064808b10e3248f72aae`;
+the file has 79 lines and 3665 bytes, one direct import, one public theorem,
+and no private declarations.  Exactly the public theorem enters both
+registries.
+
+Static integration checks project 9,444 build jobs, 788 umbrella modules,
+789 trust-audited Lean files, a 788-module/1,481-edge DAG, 5,043 axiom
+declarations, 7,196 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.

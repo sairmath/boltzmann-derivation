@@ -8340,3 +8340,47 @@ The source map is equation (3.16), printed page 34, and equations
 `e6c39cfa3ccd1b540a1ba92a077ba7cd4c9e4e06055e15c95f5f403ec62d6238`;
 the file has 726 lines and 33257 bytes, two direct imports, one public theorem,
 and 20 private declarations.
+
+## Raw aggregate cumulant representation composition assumptions
+
+`Proposition518Equation579RawAggregateCumulantRepresentation` directly
+imports only `Proposition518Equation579AggregateInitialSeries`.  Its sole
+public theorem is
+`proposition518Equation579RawAggregateCumulantRepresentation_of_initialLaw`;
+the module contains no private declaration.
+
+The theorem assumes exactly `h315 : Proposition325Equation315 data`,
+`h316 : Proposition325Equation316 data classes integrals`,
+`h318 : Proposition325Equation318 data classes integrals`,
+`hzero : Proposition325LayerZeroTruncationMatch data`,
+`hflow : data.MatchesOriginalFlow initial originalFlow`, and
+`hinitial : data.MatchesInitialLaw initial`.  Equation (3.16) and the
+initial-law match first construct the aggregate initial-series source
+identity.  The existing iff then consumes equations (3.15), (3.16), and
+(3.18), the layer-zero truncation match, and the original-flow match to
+produce `Proposition518Equation579RawAggregateCumulantRepresentation data`.
+No premise beyond those six is introduced.
+
+The conclusion is the almost-everywhere equality of two complete finite
+aggregates on every canonical paper carrier with
+`1 <= s <= parameters.A 0`.  The raw side retains every `H0`, including the
+empty carrier, every `H1`, every certified Penrose output, and the same
+`parameters.epsilon`; the target is the complete layer-zero cumulant
+expansion.  The proof is a forward composition of already established
+aggregate theorems and performs no new sum or integral interchange.
+
+This construction does not identify any individual `H0` summand and never
+reverses an aggregate equality termwise.  In particular, the presence of the
+empty summand does not prove an empty-cumulant or empty raw-fiber
+normalization.  No `RepresentationAt`, factor-through, locality,
+cross-sector coherence, permutation equivariance, raw lift, all-paper-forest
+range, termwise full equation (5.79), equation (5.81), equation (5.82),
+Proposition 5.18, zero-time estimate or rate, positive-time estimate, or
+Theorem 1 follows.
+
+The source map is equations (3.15), (3.16), and (3.18), printed page 34;
+equation (5.70), printed page 54; and equations (5.74)--(5.79), printed page
+55.  The authoritative source SHA-256 is
+`335a248cea3a46f8962471a563716d3848e33fd545b2064808b10e3248f72aae`;
+the file has 79 lines and 3665 bytes, one direct import, one public theorem,
+and no private declaration.

@@ -6841,6 +6841,47 @@ The source has 726 lines and 33257 bytes, with two imports, one public theorem,
 and 20 private declarations.  Exactly that theorem enters both registries;
 the private helpers enter neither.
 
+## Proposition 5.18 raw aggregate cumulant representation freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579RawAggregateCumulantRepresentation.lean`.
+Its sole direct import is the constructed aggregate initial-series module.
+Its sole public declaration is
+
+- `Boltzmann.Main.proposition518Equation579RawAggregateCumulantRepresentation_of_initialLaw`.
+
+The public signature freezes exactly
+`h315 : Proposition325Equation315 data`,
+`h316 : Proposition325Equation316 data classes integrals`,
+`h318 : Proposition325Equation318 data classes integrals`,
+`hzero : Proposition325LayerZeroTruncationMatch data`,
+`hflow : data.MatchesOriginalFlow initial originalFlow`, and
+`hinitial : data.MatchesInitialLaw initial`.  Its conclusion is the existing
+`Proposition518Equation579RawAggregateCumulantRepresentation data` predicate;
+no additional premise is hidden in the composition.
+
+The statement freezes the almost-everywhere equality of the complete raw
+all-`H0` Penrose aggregate and the complete layer-zero cumulant expansion for
+every `s` with `1 <= s <= parameters.A 0`.  Every `H0`, including empty,
+every `H1`, every certified output, and one unchanged
+`parameters.epsilon` remain inside the aggregate.
+
+Only the forward composition of the constructed source identity and the
+existing iff is frozen.  No individual `H0` equality, aggregate-to-termwise
+inference, `RepresentationAt`, empty raw-fiber or empty-cumulant
+normalization, factor-through, locality, cross-sector coherence, permutation
+equivariance, raw lift, or all-paper-forest range is frozen.  The statement
+does not freeze termwise full equation (5.79), equation (5.81), equation
+(5.82), Proposition 5.18, a zero-time estimate or rate, a positive-time
+estimate, or Theorem 1.
+
+The source map is equations (3.15), (3.16), and (3.18), printed page 34;
+equation (5.70), printed page 54; and equations (5.74)--(5.79), printed page
+55.  Review evidence dated 2026-08-17 is SHA-256
+`335a248cea3a46f8962471a563716d3848e33fd545b2064808b10e3248f72aae`.
+The source has 79 lines and 3665 bytes, with one import, one public theorem,
+and no private declaration.  Exactly that theorem enters both registries.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
