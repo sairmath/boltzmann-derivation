@@ -17083,3 +17083,54 @@ trust-audited Lean files, a 794-module/1,495-edge import DAG, 5,054 axiom
 declarations, 7,207 blueprint declarations, English 16, and links 16 files/11
 local links.  These are pending projections until the root-owned staged full
 verification.
+
+## 2026-08-17: expose the global regular-F enumeration obstruction
+
+Added
+`Boltzmann/Molecule/Proposition325GlobalFClassEnumerationObstruction.lean`.
+Its public API consists of
+`definition320F_infinite_of_nonempty_root_representative` and
+`not_proposition325ClassEnumerations_of_nonemptyFRepresentative`.  Twelve
+private declarations implement the construction and remain outside both
+registries.
+
+For a supplied Definition-3.20 regular `F` representative with a nonempty
+root-label finset, the proof postcomposes all line labels by ambient
+permutations of `Nat`.  The underlying data and the representative predicate
+are unchanged, while the root-label finset is carried to its permutation
+image.  Because Definition 3.3 preserves literal numerical labels on root
+lines, unequal root-label finsets certify unequal quotient classes.
+
+The injected sequence chooses the least root label as an anchor and swaps it
+with `max rootLabelSet + 1 + k`.  Every new label is outside the original
+carrier and distinct as `k` varies.  Equality of two swapped root images
+forces equality of their fresh labels, yielding an injection from `Nat` into
+the global `Definition320F` quotient.  A `FiniteEnumeration` would instead
+give that quotient a `Fintype`, contradicting its infinitude.
+
+At a supplied positive layer, the second theorem applies this contradiction
+to `Proposition325ClassEnumerations.f`.  Thus the current global package
+cannot coexist with the explicit nonempty-root representative.  This is a
+conditional obstruction, not a proof that such a representative exists and
+not an unconditional proof that the package is empty.
+
+The source map is Definition 3.3, Definition 3.20, and equation (3.17) on
+printed page 34.  The current implementation globally enumerates regular
+`F` classes and only afterward filters by `r(M) = H`; the paper-facing repair
+is to enumerate a fixed-root fiber.  The module neither defines that repaired
+API nor constructs or proves finite any fiber enumeration.  It asserts no
+error- or truncation-family analogue and produces no integral realization,
+Proposition-3.25 existence witness, analytic estimate, Proposition 5.18
+statement, or Theorem 1.
+
+The source SHA-256 is
+`52e3750a1f8c58f26373eddb082b6d033f9e56884720485d6b3d6eda402c46c7`;
+the file has 200 lines and 8479 bytes, one direct import, two public theorems,
+and twelve private declarations.  Exactly the public theorems enter both
+registries in source order; every private declaration remains absent.
+
+Static integration projects 9,451 build jobs, 795 umbrella modules, 796
+trust-audited Lean files, a 795-module/1,496-edge import DAG, 5,056 axiom
+declarations, 7,209 blueprint declarations, English 16, and links 16 files/11
+local links.  These are pending projections until the root-owned staged full
+verification.

@@ -6496,3 +6496,40 @@ has SHA-256
 theorem, and nineteen private declarations.  The public theorem enters both
 declaration registries exactly once in source order; none of the private
 declarations enters either registry.
+
+### Global regular-F class-enumeration obstruction
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.3, Definition 3.20, and equation (3.17), printed page 34 | `Boltzmann.Molecule.definition320F_infinite_of_nonempty_root_representative` | From one supplied regular `F` representative with a nonempty literal root-label carrier, postcomposes labels by fresh swaps and constructs an injection from `Nat` into the global Definition-3.20 quotient. |
+| Definition 3.3, Definition 3.20, and equation (3.17), printed page 34 | `Boltzmann.Molecule.not_proposition325ClassEnumerations_of_nonemptyFRepresentative` | Under the same explicit witness at one positive layer, proves that the current `Proposition325ClassEnumerations` package is impossible because its global `f` field finitely enumerates an infinite quotient. |
+
+Definition-3.20 regular-`F` admissibility reads only the underlying molecule
+data.  Postcomposition by a natural-number permutation consequently preserves
+admissibility and sends the root-label finset to its permutation image.
+Definition-3.3 isomorphisms preserve each numerical root label, making that
+finset an invariant of the quotient class.  Swapping one existing root label
+with the pairwise distinct fresh labels above the carrier maximum therefore
+produces pairwise distinct classes.
+
+The result identifies a mismatch in the current equation-(3.17) encoding:
+`Proposition325ClassEnumerations.f` enumerates the whole regular `F` quotient,
+and `proposition325FAbsoluteRootSum` filters it afterward by
+`classRootLabelSet = H`.  The paper-facing replacement is an enumeration of
+the fixed-root fiber for the chosen `H`, not a finite enumeration of the
+global quotient before filtering.
+
+Both declarations are conditional on a supplied admissible representative
+with nonempty root carrier.  The module constructs no such representative,
+defines no corrected fiber API, and proves no fiber finite.  It asserts
+nothing analogous for the error or truncation class families and constructs
+no class enumeration, integral realization, Proposition-3.25 existence
+witness, estimate, Proposition 5.18 result, or Theorem 1.
+
+The source
+`Boltzmann/Molecule/Proposition325GlobalFClassEnumerationObstruction.lean`
+has SHA-256
+`52e3750a1f8c58f26373eddb082b6d033f9e56884720485d6b3d6eda402c46c7`,
+200 lines and 8479 bytes, one direct import, two public theorems, and twelve
+private declarations.  The public theorems enter both declaration registries
+exactly once in source order; all private declarations remain absent.

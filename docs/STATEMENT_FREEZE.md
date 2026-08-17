@@ -7200,6 +7200,59 @@ theorem, and nineteen private declarations.  Exactly the public theorem
 enters both registries once in source order; all private declarations remain
 absent.
 
+## Proposition 3.25 global regular-F class-enumeration obstruction freeze
+
+The frozen source is
+`Boltzmann/Molecule/Proposition325GlobalFClassEnumerationObstruction.lean`.
+Its sole direct import is `CumulantFormula`.  Its two public declarations, in
+source order, are
+
+- `Boltzmann.Molecule.definition320F_infinite_of_nonempty_root_representative`;
+- `Boltzmann.Molecule.not_proposition325ClassEnumerations_of_nonemptyFRepresentative`.
+
+Twelve private declarations freeze label postcomposition, transport of the
+root-label finset, the quotient-class constructor, the least-label anchor,
+fresh labels, the natural-number class sequence, its injectivity proof, and
+the intermediate finite-enumeration contradiction.  None is public or enters
+either declaration registry.
+
+The first public statement freezes Definition-3.20 parameters, one supplied
+regular `F` representative, and nonemptiness of its literal root-label
+finset.  It concludes `Infinite (Definition320F parameters)`.  Relabeling by
+a permutation preserves the representative predicate because that predicate
+uses only the underlying molecule data.  The root-label finset becomes its
+permutation image, while Definition-3.3 quotient equivalence preserves the
+literal natural-number labels on root lines.
+
+The injected sequence freezes the least root label and swaps it with
+`max rootLabelSet + 1 + k`.  The swapped labels are fresh and pairwise
+distinct.  If two quotient classes were equal, their invariant root-label
+finsets would be equal; membership of the fresh label then forces the two
+indices to agree.  This is the complete infinitude argument.
+
+The second public statement freezes `Proposition325Parameters`, a positive
+layer, and the same kind of explicit representative witness for that layer's
+regular `F` parameters.  Its conclusion is
+`Proposition325ClassEnumerations parameters -> False`.  Only the package's
+global `f` field is used: its finite equivalence would make the quotient a
+`Fintype`, contradicting the first theorem.
+
+The source map is Definition 3.3, Definition 3.20, and equation (3.17),
+printed page 34.  Equation (3.17) uses the fixed condition `r(M) = H`, while
+the current API first finitely enumerates the entire regular `F` quotient and
+then filters by that condition.  A corrected fixed-root fiber enumeration is
+not frozen here.  No fiber finiteness, admissible representative existence,
+unconditional package contradiction, error- or truncation-family analogue,
+integral realization, Proposition-3.25 existence witness, estimate,
+Proposition 5.18 result, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`52e3750a1f8c58f26373eddb082b6d033f9e56884720485d6b3d6eda402c46c7`.
+The source has 200 lines and 8479 bytes, with one direct import, two public
+theorems, and twelve private declarations.  Exactly the two public theorems
+enter both registries once in source order; all private declarations remain
+absent.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

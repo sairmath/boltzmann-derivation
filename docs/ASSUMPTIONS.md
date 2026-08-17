@@ -8736,3 +8736,54 @@ the file has 467 lines and 22799 bytes, two direct imports, one public theorem,
 and nineteen private declarations.  Exactly the public theorem enters both
 registries once, in source order; all nineteen private declarations remain
 absent.
+
+## Global regular-F class-enumeration obstruction assumptions
+
+`Proposition325GlobalFClassEnumerationObstruction` directly imports only
+`CumulantFormula`.  Its two public theorems are
+`definition320F_infinite_of_nonempty_root_representative` and
+`not_proposition325ClassEnumerations_of_nonemptyFRepresentative`.  Twelve
+private definitions and theorems implement relabeling, fresh-label selection,
+the class sequence, and the intermediate finite-enumeration contradiction;
+none is part of the public API.
+
+The first theorem fixes Definition-3.20 parameters and assumes one supplied
+`IsFRepresentative` whose literal root-label finset is nonempty.  The
+representative predicate depends on the underlying molecule data and not on
+its labels.  Postcomposing the injective labeling with a permutation of
+`Nat` therefore preserves the predicate, while the root-label finset becomes
+the image under that permutation.  Definition 3.3 preserves the numerical
+labels on root lines, so this finset descends to `classRootLabelSet` on the
+quotient.
+
+A private sequence swaps the least root label with
+`max rootLabelSet + 1 + k`.  The fresh labels lie outside the original finite
+carrier and are pairwise distinct.  Equality of two resulting quotient
+classes would imply equality of their root-label images and hence equality
+of the two natural-number indices.  This constructs an injection from
+`Nat` and proves that the global `Definition320F` quotient is infinite.
+
+The second public theorem specializes this obstruction to one positive layer
+of `Proposition325Parameters`.  Under the same explicit representative and
+nonempty-root hypotheses, its conclusion is
+`Proposition325ClassEnumerations parameters -> False`.  The contradiction
+uses only the global `classes.f ell` enumeration: its equivalence with a
+finite type would equip the already infinite quotient with a `Fintype`.
+
+The source map is Definition 3.3, Definition 3.20, and equation (3.17) on
+printed page 34.  The current equation-(3.17) API enumerates the entire
+regular `F` quotient and then filters by the literal condition `r(M) = H`.
+The paper-facing repair is to enumerate fixed-root fibers instead.  This
+module neither defines those fibers nor constructs or proves finite any fiber
+enumeration.  It does not construct a nonempty-root representative, so it
+does not prove the class-enumeration package uninhabited without the explicit
+witness.  No analogous result for the error or truncation families, integral
+realization, Proposition-3.25 existence witness, estimate, Proposition 5.18,
+or Theorem 1 is assumed or proved.
+
+The authoritative source SHA-256 is
+`52e3750a1f8c58f26373eddb082b6d033f9e56884720485d6b3d6eda402c46c7`;
+the file has 200 lines and 8479 bytes, one direct import, two public theorems,
+and twelve private declarations.  Exactly the two public theorems enter both
+registries once in source order; all twelve private declarations remain
+absent.

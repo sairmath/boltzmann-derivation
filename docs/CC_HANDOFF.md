@@ -16,36 +16,36 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`efb01d8290a8a65a320d335c013de8d4e6694682`
-(`Close the raw aggregate context-family time interval`).  It adds one source
+`7778a22306400bcb2617704d575a8b0055d1c775`
+(`Construct the canonical layer-zero context override`).  It adds one source
 and its umbrella import, updates both declaration registries and the four
 English ledgers, and updates this handoff.  The index contains exactly those
 nine paths, the working tree matches that index without unstaged drift, and
-no checkpoint commit exists.  The source and dirty-tree audits passed, and
-the root-owned unique full verification passed on this exact staged index.
+no checkpoint commit exists.  The source and independent final-byte audits,
+the static companion checks, and the root-owned unique full verification all
+passed on this exact staged index.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation570CanonicalLayerZeroClosedTimeContextFamily.lean`,
+`Boltzmann/Molecule/Proposition325GlobalFClassEnumerationObstruction.lean`,
 SHA-256
-`acd88a6e7cd7848dd9fc40b0fb53fb5717dffaca23662525d2921f750040139e`,
-467 lines and 22799 bytes.  Its direct imports are
-`Proposition518Equation570CanonicalFiniteCorrelationTarget` and
-`Proposition518Equation579RawAggregateClosedTimeContextFamily`, in lexical
-order.  It has one public theorem and nineteen private declarations.  Exactly
-the public theorem enters both registries once in source order; all nineteen
-private declarations remain absent.
-The public API is
-`exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride`.
+`52e3750a1f8c58f26373eddb082b6d033f9e56884720485d6b3d6eda402c46c7`,
+200 lines and 8479 bytes.  Its sole direct import is `CumulantFormula`.  It
+has two public theorems and twelve private declarations.  Exactly the two
+public theorems enter both registries once in source order; all twelve private
+declarations remain absent.  The public API is:
+
+- `definition320F_infinite_of_nonempty_root_representative`;
+- `not_proposition325ClassEnumerations_of_nonemptyFRepresentative`.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,450 build jobs;
-- 794 umbrella modules and 795 trust-audited Lean files;
-- a 794-module/1,495-internal-edge import DAG;
-- 5,054 axiom-audited declarations using the permitted trio
+- 9,451 build jobs;
+- 795 umbrella modules and 796 trust-audited Lean files;
+- a 795-module/1,496-internal-edge import DAG;
+- 5,056 axiom-audited declarations using the permitted trio
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,207 blueprint declarations;
+- 7,209 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -56,46 +56,36 @@ not projections from the predecessor or source-local checks.  Do not rerun
 Lean or full verification merely to reproduce them.  CC actualization changes
 only this handoff and reruns only the generator, English, and link checks.
 
-### Current Proposition-5.18 frontier
+### Current Proposition-3.25 enumeration frontier
 
-The module maps each supplied positive-time context to an auxiliary
-dependency package.  Its finite-carrier target is one on the empty carrier
-and the canonical exact zero-time correlation on every nonempty carrier.  It
-changes only time-zero `truncatedCorrelation`, setting it to the exact
-correlation, and time-zero `cumulant`, setting it to the recursively
-constructed equation-(5.70) coefficient family.
+The module exposes a structural obstruction in the current regular-`F`
+enumeration API.  Definition-3.20 `IsFRepresentative` depends on the
+underlying molecule data, not its natural-number labeling.  Postcomposing an
+admissible representative's labels by an ambient permutation therefore
+preserves admissibility and sends its root-label finset to the corresponding
+permutation image.
 
-The map preserves the initial-law and original-flow matches and reconstructs
-the complete `Proposition325Formulae` and `MainEstimates`.  Equation (3.15) at
-layer zero uses equation (5.70) and equation (3.18); its positive layers and
-equation (3.14) transport through proved nonzero layer and final times.  The
-positive-time analytic inputs are mapped as well, with the two changed fields
-transported through those nonzero-time rewrites.  Every mapped context has a
-constructed `Proposition325LayerZeroTruncationMatch`.
+Definition 3.3 preserves the literal numerical labels of every root line, so
+the root-label finset is an invariant of each quotient class.  Given one
+admissible representative with nonempty root carrier, the proof fixes its
+least root label and swaps it with
+`max rootLabelSet + 1 + k`.  These fresh labels produce an injective sequence
+from `Nat` into the global `Definition320F` quotient.
 
-The public theorem applies the imported conditional closed-time capstone to
-the mapped family and its internally constructed terminal match.  It exposes
-no terminal `hzero` binder and uses one unchanged epsilon for the supplied
-family, mapped family, analytic estimates, generated evolution, and exact
-`paperTheta d` conclusion.  The paper solution and global equation-(1.16)
-Maxwellian bound remain premises.
+Consequently, for a supplied nonempty-root representative at one positive
+layer, `Proposition325ClassEnumerations.f` cannot be a finite enumeration of
+the global quotient.  The contradiction uses no other field of the package.
+This remains conditional: the module does not construct the representative
+and does not prove the package uninhabited without that explicit witness.
 
-This auxiliary override does not derive the match for the caller's fixed
-original dependency data; that match remains underdetermined by
-`MatchesOriginalFlow`, `Proposition325Formulae`, and `MainEstimates`.  It
-proves no equality with the caller's original cumulants, and its private maps
-consume a supplied family and analytic inputs rather than constructing the
-original family or estimates from scratch.
-
-The source map is equations (1.16) and (1.18), printed page 6; equations
-(3.14)--(3.18), printed page 34; equation (5.70)'s triangular construction on
-printed page 54; and the zero/positive-time assembly on printed page 62.  The
-module constructs no raw Penrose family, locality theorem, individual
-equation-(5.79) representation, relabeling naturality, paper solution, or
-global Maxwellian bound.  Its public API has no separate `hEmpty`, `B0`,
-`RepresentationAt`, `ConcreteSigned`, raw Penrose, or naturality premise.  It
-proves no full Proposition 5.18, allowed dependencies for `L` or `Cstar14`,
-or Theorem 1.
+The source map is Definition 3.3, Definition 3.20, and equation (3.17),
+printed page 34.  The current formalization globally enumerates the regular
+`F` quotient and filters afterward by `r(M) = H`.  The paper-facing next step
+is a fixed-root fiber API and fiberwise enumeration boundary.  This module
+does not define that repair or prove a fiber finite.  It proves no analogous
+error- or truncation-family obstruction and supplies no class enumeration,
+integral realization, Proposition-3.25 existence witness, analytic estimate,
+Proposition 5.18 result, or Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
