@@ -16,30 +16,31 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`9a6446fa1d9e4e96c0338c6e61e6af62997e57cf`
-(`Preserve proposition formulae under canonical truncation`).  It adds one
-source and its umbrella import, updates both declaration registries and the four
-English ledgers, and updates this handoff.  The index contains exactly those
-nine paths, the working tree is clean, and no checkpoint commit exists.
+`20465132cad76e3b5ba6c269416c7d345fb60d4b`
+(`Collapse the layer-zero Penrose aggregate`).  It adds one source and its
+umbrella import, updates both declaration registries and the four English
+ledgers, and updates this handoff.  The index contains exactly those nine
+paths, the working tree is clean, and no checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579LayerZeroAggregateFiniteAlgebra.lean`,
+`Boltzmann/Main/Proposition518Equation579AggregateInitialSeriesBoundary.lean`,
 SHA-256
-`de89a86a2f0abc663701f67747f7318ddac082146161aebd0eab302e616cf0dd`,
-354 lines and 16463 bytes.  Its sole direct import is the Penrose-fiber
-cumulant representation boundary.  It has seven public declarations and
-three private theorems.  The public seven enter both registries in source
-order; the private finite-algebra helpers enter neither.
+`3e622cbcbf70de6236895df5006c25c04c8985a5811f977b7b905174df4c0c13`,
+228 lines and 11526 bytes.  Its two direct imports, in lexical order, are the
+canonical finite truncated-correlation target and the layer-zero aggregate
+finite algebra; both are irredundant.  It has four public declarations and
+one private theorem.  The public four enter both registries in source order;
+the private canonical-target AE-to-real helper enters neither.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,440 build jobs;
-- 784 umbrella modules and 785 trust-audited Lean files;
-- a 784-module/1,475-internal-edge import DAG;
-- 5,036 axiom-audited declarations using only `Classical.choice`,
+- 9,441 build jobs;
+- 785 umbrella modules and 786 trust-audited Lean files;
+- a 785-module/1,477-internal-edge import DAG;
+- 5,040 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,189 blueprint declarations;
+- 7,193 blueprint declarations;
 - the English check on 16 files;
 - and the documentation-link check on 16 files and 11 local links.
 
@@ -51,28 +52,32 @@ second full verification merely to reproduce these measurements.
 
 ### Current Proposition-5.18 frontier
 
-Four new definitions record consecutive pointwise finite aggregates from the
-raw Penrose-fiber expression through the complement-edge
-inclusion-exclusion form.  The first two sum over every paper subset `H0`,
-including empty.  Exact fiber factorization gives the first equality without
-an individual cumulant representation.  The definitions and equalities are
-total in `s` and impose no paper cardinality cap.
+The first public definition names the real form of the literal initial
+factorial series.  The first predicate states the one remaining
+almost-everywhere source identity between that series and the complete `H1`
+inclusion-exclusion aggregate on every
+`1 <= s <= parameters.A 0`.  The finite side retains the same epsilon and
+descends from the complete all-`H0` sum, including empty.
 
-The second equality alone uses equation (3.16) to combine the complementary
-and retained density tensors.  It removes the complete outer filter at the
-unique `h0Candidate`, which may be empty, while retaining every `H1`, every
-certified output, and the same `parameters.epsilon`.  The last equality uses
-the exact equation-(5.23) certified-output collapse and exact signs.
+The second predicate states the desired aggregate-only raw representation on
+the same capped carriers.  Its left side is the complete raw Penrose
+aggregate and its right side is the complete layer-zero cumulant expansion.
+The public theorem proves the two predicates equivalent under exactly
+`h315`, `h316`, `h318`, `hzero`, and `hflow`.  Equation (3.16) supplies the
+finite raw-to-inclusion passage; equations (3.15) and (3.18) supply the
+canonical aggregate compatibility; and the truncation/original-flow bridge
+supplies the almost-everywhere real initial series.
 
-The resulting Boolean factor is the complement of the non-strict close
-event, hence strict far.  The next substantive task is a physical source
-bridge that reconstructs the remaining equation-(5.76) factors and treats
-the contact boundary almost everywhere before any series or integral
-interchange.  The source map is equation (3.16), printed page 34; the finite
-equation-(5.23) identity; and equations (5.75)--(5.79), printed page 55.  No
-individual cumulant representation, termwise inference, locality,
-all-paper-forest range, full printed equation (5.79), equations (5.81) or
-(5.82), Proposition 5.18, zero-time estimate or rate, or Theorem 1 follows.
+The source predicate remains uninhabited.  The next substantive task is the
+equation-(5.76) head/head and head/tail reconstruction together with the
+finite-sum, tail-integral, and particle-series interchange, the supplied
+initial-law density bridge, and the almost-everywhere strict-to-closed
+contact transport.  No aggregate equality is reversed termwise.  No
+individual cumulant representation, locality, empty normalization, full
+printed equation (5.79), equations (5.81) or (5.82), Proposition 5.18,
+zero-time estimate or rate, or Theorem 1 follows.  The source map is
+equations (3.15), (3.16), and (3.18), printed page 34; equation (5.70),
+printed page 54; and equations (5.74)--(5.79), printed page 55.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

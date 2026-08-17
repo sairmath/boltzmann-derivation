@@ -6155,3 +6155,31 @@ has SHA-256
 `de89a86a2f0abc663701f67747f7318ddac082146161aebd0eab302e616cf0dd`,
 354 lines and 16463 bytes, one direct import, seven public declarations, and
 three private theorems.
+
+### Aggregate initial-series almost-everywhere boundary
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (5.74)--(5.79), printed page 55, after the exact all-`H0` finite regrouping | `Boltzmann.Main.equation579ZeroTimeInitialSeriesRealAggregate` and `Boltzmann.Main.Proposition518Equation579AggregateInitialSeriesIdentity` | Names the real form of the literal initial factorial series and the still-missing AE equality from the complete `H1` inclusion-exclusion aggregate.  The predicate is capped by `1 <= s <= A 0`, retains the same epsilon, and assumes no individual-`H0` formula. |
+| Equations (3.15), (3.16), and (3.18), printed page 34; equation (5.70), printed page 54 | `Boltzmann.Main.Proposition518Equation579RawAggregateCumulantRepresentation` and `Boltzmann.Main.proposition518Equation579AggregateInitialSeriesIdentity_iff_rawAggregateCumulantRepresentation` | Under supplied `h315`, `h316`, `h318`, `hzero`, and `hflow`, proves that the missing source identity is equivalent to the complete raw all-`H0` Penrose aggregate representing the complete layer-zero cumulant expansion AE on the same capped carriers. |
+
+The complete raw aggregate inherits every `H0`, including empty, every
+`H1`, every certified output, and the same `parameters.epsilon` from the
+finite-algebra module.  The equivalence uses only aggregate equalities and
+does not recover any subset term.
+
+The source predicate is not constructed.  The remaining work is the
+equation-(5.76) head/head and head/tail reconstruction, the finite-sum and
+particle-series/tail-integral interchange, the initial-law density bridge,
+and the almost-everywhere transport from strict Boolean far to closed
+nonoverlap.  No pointwise contact equality, individual cumulant
+representation, factor-through, locality, empty normalization, unconditional
+full equation (5.79), equations (5.81) or (5.82), Proposition 5.18,
+zero-time estimate or rate, or Theorem 1 is proved.
+
+The source
+`Boltzmann/Main/Proposition518Equation579AggregateInitialSeriesBoundary.lean`
+has SHA-256
+`3e622cbcbf70de6236895df5006c25c04c8985a5811f977b7b905174df4c0c13`,
+228 lines and 11526 bytes, two direct imports, four public declarations, and
+one private theorem.

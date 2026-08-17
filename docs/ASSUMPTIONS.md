@@ -8188,3 +8188,53 @@ authoritative source SHA-256 is
 `de89a86a2f0abc663701f67747f7318ddac082146161aebd0eab302e616cf0dd`;
 the file has 354 lines and 16463 bytes, one direct import, seven public
 declarations, and three private theorems.
+
+## Aggregate initial-series boundary assumptions
+
+`Proposition518Equation579AggregateInitialSeriesBoundary` directly imports
+the canonical finite truncated-correlation target and the layer-zero
+aggregate finite algebra, in lexical order.  Both imports are irredundant.
+Its four public declarations are the real initial-series aggregate, the
+missing aggregate source predicate, the aggregate raw-cumulant predicate,
+and their equivalence.  The canonical-target almost-everywhere real bridge
+is private and enters neither registry nor any public signature.
+
+The source predicate ranges over the exact capped paper sectors
+`1 <= s <= parameters.A 0`.  On each such sector it asks almost everywhere
+for equality of the complete `H1` inclusion-exclusion aggregate with the
+`ENNReal.toReal` image of the literal initial factorial series.  The finite
+aggregate retains the same `parameters.epsilon` and descends from the sum
+over every `H0 : PaperLabelSubset s`, including empty.  The predicate makes
+no assertion about an individual `H0` term.
+
+The raw representation predicate uses the same sector binders and asks only
+for almost-everywhere equality of the complete raw all-`H0` Penrose
+aggregate with the complete layer-zero cumulant expansion.  The equivalence
+between the two predicates assumes exactly supplied witnesses `h315`,
+`h316`, `h318`, `hzero`, and `hflow`.  Equation (3.16) transports the exact
+finite aggregate to the inclusion-exclusion form; equations (3.15) and
+(3.18) identify the canonical truncated target with the complete cumulant
+aggregate; and the truncation and original-flow matches identify that target
+almost everywhere with the real initial series.  Neither direction reverses
+an aggregate equality termwise.
+
+The aggregate source predicate remains an assumption.  The module does not
+prove the equation-(5.76) head/head and head/tail reconstruction, commute the
+finite `H1` sum through the tail integrals or particle-number series, identify
+the dependency package's initial density with the separately supplied
+initial law, or transport the strict Boolean complement to the closed
+nonoverlap convention.  Contact sets justify only an almost-everywhere
+bridge, not pointwise equality.
+
+No individual cumulant representation, `RepresentationAt`, factor-through,
+locality, cross-sector coherence, permutation equivariance, raw lift, empty
+normalization, unconditional full equation (5.79), equation (5.81), equation
+(5.82), Proposition 5.18, zero-time estimate or rate, or Theorem 1 follows.
+The source map is equations (3.15), (3.16), and (3.18), printed page 34;
+equation (5.70), printed page 54; and equations (5.74)--(5.79), printed page
+55.
+
+The authoritative source SHA-256 is
+`3e622cbcbf70de6236895df5006c25c04c8985a5811f977b7b905174df4c0c13`;
+the file has 228 lines and 11526 bytes, two direct imports, four public
+declarations, and one private theorem.
