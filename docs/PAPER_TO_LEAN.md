@@ -6210,3 +6210,32 @@ SHA-256
 1222 lines and 55845 bytes, one direct import, one public theorem, and 26
 private declarations.  Exactly that public theorem enters both registries;
 the private helpers enter neither.
+
+### Constructed aggregate initial-series source identity
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (5.76)--(5.77) inside the particle-number assembly of (5.74)--(5.79), printed page 55 | `Boltzmann.Main.proposition518Equation579AggregateInitialSeriesIdentity` | Uses the fixed-`n` almost-everywhere inclusion-exclusion theorem for every `n`, with every `H1` and one unchanged `parameters.epsilon`.  The native fixed-sector value is proved finite before its real recovery. |
+| The finite-`H1` and countable-`n` assembly in equations (5.74)--(5.79), printed page 55 | `Boltzmann.Main.proposition518Equation579AggregateInitialSeriesIdentity` | Coefficient summability justifies the finite-`H1`/real-`tsum` exchange; countable AE intersection supplies all fixed sectors simultaneously; nonnegativity and `ofReal_tsum` recover the native initial factorial series.  No infinite sum is moved through an integral. |
+| Equation (3.16), printed page 34, and the supplied initial-law identification | `Boltzmann.Main.proposition518Equation579AggregateInitialSeriesIdentity` | From only `Proposition325Equation316` and `data.MatchesInitialLaw initial`, constructs the previously isolated `Proposition518Equation579AggregateInitialSeriesIdentity data initial` predicate.  It does not require equations (3.15), (3.18), a truncation match, or an original-flow match. |
+
+All coordinate changes preserve the almost-everywhere qualification.  The
+conclusion is the complete aggregate source predicate on its capped paper
+sectors, while the analytic equality used in the proof is valid for every
+`s`; no pointwise contact statement is introduced.
+
+The theorem gives no individual `H0` or termwise conclusion.  It does not by
+itself establish the raw aggregate cumulant representation: that still
+requires the existing iff together with the additional `h315`, `h318`,
+`hzero`, and `hflow` inputs.  It proves no empty normalization, locality,
+factor-through or cross-sector property, all-paper-forest range,
+unconditional full equation (5.79), equations (5.81) or (5.82), Proposition
+5.18, zero-time estimate or rate, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579AggregateInitialSeries.lean` has
+SHA-256
+`e6c39cfa3ccd1b540a1ba92a077ba7cd4c9e4e06055e15c95f5f403ec62d6238`,
+726 lines and 33257 bytes, two direct imports, one public theorem, and 20
+private declarations.  Exactly that theorem enters both registries; the
+private helpers enter neither.

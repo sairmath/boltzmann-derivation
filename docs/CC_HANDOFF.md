@@ -16,63 +16,67 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`d979dd597ec4e21ce8ef1f68287bd5e6fa785be2`
-(`Isolate the aggregate initial-series boundary`).  It adds one source and
-its umbrella import, updates both declaration registries and the four English
-ledgers, and updates this handoff.  The index contains exactly those nine
-paths, the working tree is clean, and no checkpoint commit exists.
+`a947b2b73a8623f722d5e4c032941e4a6e7241e8`
+(`Prove fixed-N inclusion-exclusion`).  It adds one source and its umbrella
+import, updates both declaration registries and the four English ledgers, and
+updates this handoff.  The index contains exactly those nine paths, the
+working tree matches that index without unstaged drift, and no checkpoint
+commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation576FixedNInclusionExclusion.lean`,
+`Boltzmann/Main/Proposition518Equation579AggregateInitialSeries.lean`,
 SHA-256
-`69e9a1ca5a8adaa136b33b73bd2ef5989f582f884dc3a805e5e3ea7182bb00a7`,
-1222 lines and 55845 bytes.  Its sole direct import is the layer-zero aggregate
-finite algebra.  It has one public theorem and 26 private declarations.  The
-public theorem enters both registries exactly once; the private mechanics
-enter neither registry nor the public signature.
+`e6c39cfa3ccd1b540a1ba92a077ba7cd4c9e4e06055e15c95f5f403ec62d6238`,
+726 lines and 33257 bytes.  Its two direct imports, in lexical order, are the
+fixed-`n` inclusion-exclusion identity and the aggregate initial-series
+boundary.  It has one public theorem and 20 private declarations.  The public
+theorem enters both registries exactly once; the private mechanics enter
+neither registry nor the public signature.
 
-On this exact staged index, the root-owned unique full verification passed
-with:
+On this exact staged nine-path index, the root-owned unique full verification
+passed with:
 
-- 9,442 build jobs;
-- 786 umbrella modules and 787 trust-audited Lean files;
-- a 786-module/1,478-internal-edge import DAG;
-- 5,041 axiom-audited declarations using only `Classical.choice`,
-  `Quot.sound`, and `propext`;
-- 7,194 blueprint declarations;
+- 9,443 build jobs;
+- 787 umbrella modules and 788 trust-audited Lean files;
+- a 787-module/1,480-internal-edge import DAG;
+- 5,042 axiom-audited declarations using exactly the permitted trio
+  `Classical.choice`, `Quot.sound`, and `propext`;
+- 7,195 blueprint declarations;
 - the English check on 16 files;
-- and the documentation-link check on 16 files and 11 local links.
+- the documentation-link check on 16 files and 11 local links;
+- the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
+- and a clean generated/dependency gate 10.
 
-These are authoritative measurements from the unique full verification on
-this exact staged index, not projections, predecessor counts, or source-local
-checks.  Gate 9 performed the expected skip because
-`Boltzmann/Examples.lean` is absent, and gate 10 was clean.  Do not run a
-second full verification merely to reproduce these measurements.
+These counts are authoritative measurements from the unique full verification
+run on this exact staged index, not projections from the predecessor or
+source-local static checks.  Do not rerun full verification merely to
+reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The new theorem proves the exact equations-(5.76)--(5.77) Boolean/integral
-identity on printed page 55 at one fixed tail cardinality `n`.  Its finite
-left side sums over every `H1 : PaperLabelSubset s` and visibly retains the
-external factor, exact sign, complement possible-edge product, and retained
-tail integral.  Every factor uses the same `epsilon`.
+The new theorem constructs the previously isolated aggregate initial-series
+source predicate from exactly equation (3.16) and
+`data.MatchesInitialLaw initial`.  It uses the fixed-`n` identity for every
+particle number, retains every `H1`, and keeps one
+`parameters.epsilon` in every rescaling, activity, coverage, nonoverlap, and
+initial-sector factor.  Native fixed-sector finiteness is proved before the
+`toReal`/`ofReal` recovery.
 
-The private proof establishes measurability and normalized-density domination
-before legally commuting the finite `H1` sum with the tail integral.  For
-positive `epsilon`, the result holds almost everywhere in the visible
-configuration: closed and strict separation are related only off contact-null
-sets and through the measure-preserving head/tail split.  The final
-unrestricted tail integral returns to the closed full nonoverlap indicator on
-`appendConfiguration z zTail`, including head--head, tail--tail, and
-head--tail pairs.  No pointwise contact claim is made.
+Coefficient summability justifies commuting the real particle-number `tsum`
+with the finite `H1` sum.  Countable almost-everywhere intersection supplies
+all fixed sectors at one visible configuration, and nonnegative `ofReal_tsum`
+recovers the native initial factorial series.  The final coordinate transport
+remains almost everywhere, with no infinite sum/integral swap and no
+pointwise contact claim.  The source map is equation (3.16), printed page 34,
+and equations (5.74)--(5.79), printed page 55.
 
-This checkpoint does not sum over `n`, add factorial or grand-canonical
-weights, use an initial law or equation (3.16), sum over `H0`, reconstruct a
-raw aggregate, represent an individual cumulant, or prove an all-forest
-formula.  No unconditional full equation (5.79), equation (5.81), equation
-(5.82), Proposition 5.18, zero-time estimate, quantitative rate, or Theorem 1
-follows.  The next substantive step remains the particle-number/weighted
-assembly and its initial-law and aggregate bridges.
+This checkpoint assumes no `h315`, `h318`, `hzero`, or `hflow`, and concludes
+no individual `H0` or termwise identity.  It does not by itself prove the raw
+aggregate cumulant representation; the existing conditional iff and its
+additional premises are still required.  No empty normalization, locality,
+factor-through or cross-sector theorem, all-paper-forest range,
+unconditional full equation (5.79), equation (5.81), equation (5.82),
+Proposition 5.18, zero-time estimate or rate, or Theorem 1 follows.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

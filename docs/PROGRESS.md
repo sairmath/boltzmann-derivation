@@ -16659,3 +16659,52 @@ Static integration checks project 9,442 build jobs, 786 umbrella modules,
 declarations, 7,194 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-17: construct the aggregate initial factorial-series identity
+
+Added
+`Boltzmann/Main/Proposition518Equation579AggregateInitialSeries.lean`.
+Its sole public theorem constructs the previously isolated
+`Proposition518Equation579AggregateInitialSeriesIdentity data initial`
+predicate from exactly equation (3.16) and `data.MatchesInitialLaw initial`.
+It needs no equation-(3.15) or (3.18), layer-zero truncation match, or
+original-flow match.
+
+For each fixed `n`, the proof combines the full visible `f^A(0)` tensor, the
+exact real grand-canonical weight, and the complete finite sum over every
+`H1`.  Equation (3.16) and the initial-law match identify the tensor and
+density.  Correlation rescaling, activity, coverage, full nonoverlap, and the
+initial sector all use the same `parameters.epsilon`.  The complete native
+fixed-sector value is proved finite before the `toReal`/`ofReal` recovery.
+
+The existing coefficient summability permits the countable real `tsum` to
+commute with the finite `H1` sum.  Countable almost-everywhere intersection
+retains all fixed-`n` identities simultaneously; termwise nonnegativity and
+`ENNReal.ofReal_tsum_of_nonneg` recover the native initial series.  The final
+paper/zero-based coordinate transport remains almost everywhere.  No
+infinite particle-number sum is interchanged with a tail integral.
+
+The resulting boundary is constructed on every capped sector in its
+definition, and the internal analytic identity holds for every `s`.  This is
+still an aggregate-only source result: it derives no individual `H0` formula
+and makes no termwise inference or pointwise contact claim.  The raw aggregate
+cumulant representation does not follow without separately applying the
+existing conditional iff with `h315`, `h318`, `hzero`, and `hflow`.
+
+No empty-cumulant normalization, locality, factor-through or cross-sector
+coherence, all-paper-forest range, unconditional full equation (5.79),
+equation (5.81), equation (5.82), Proposition 5.18, zero-time estimate or
+rate, or Theorem 1 follows.  The source map is equation (3.16), printed page
+34, and equations (5.74)--(5.79), printed page 55.
+
+The source SHA-256 is
+`e6c39cfa3ccd1b540a1ba92a077ba7cd4c9e4e06055e15c95f5f403ec62d6238`;
+the file has 726 lines and 33257 bytes, two direct imports, one public theorem,
+and 20 private declarations.  Exactly the public theorem enters both
+registries; the private helpers enter neither.
+
+Static integration checks project 9,443 build jobs, 787 umbrella modules,
+788 trust-audited Lean files, a 787-module/1,480-edge DAG, 5,042 axiom
+declarations, 7,195 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.
