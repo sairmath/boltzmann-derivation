@@ -5774,3 +5774,28 @@ is frozen at 97 lines and 4496 bytes with SHA-256
 Its exact direct imports, in order, are the Estimates mixed-power-rate module
 and the Main pre-absorption-threshold module.  It has one public theorem and
 no private declaration; the public name enters both registries exactly once.
+
+### Fixed-H0 selected-majorant integral seam
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (3.16), printed page 34, and equations (5.79)--(5.80), printed page 55 | `Boltzmann.Estimates.lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_preAbsorptionIntegralSum` | Uses the equation-(3.16) mass-one identity and the exact full/local product-measure split to identify the full-z complement-tensor integral of the corrected selected majorant with the finite dependent branch-integral sum. |
+| Corrected route from equations (5.79)--(5.80), printed page 55, toward equations (5.81)--(5.82), printed page 56 | `Boltzmann.Estimates.lintegral_fAZeroComplementTensor_mul_abs_h0FilteredAmbientSeriesSum_le_preAbsorptionIntegralSum` | Applies the pointwise absolute canonical-series bound to the same normalized selected majorant, preserving full ambient z and the single parameter epsilon. |
+
+The proof makes the explicit Lean choice `H = H0`.  Every retained branch
+keeps its literal `H1`, certified output `F`, and exact
+`h0Candidate F = H0` filter.  Measurability of the corrected coverage series
+and selected-close product justifies the two finite `lintegral_finsetSum'`
+steps; it is not an infinite sum--integral interchange or an
+aggregate-to-termwise inference.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedAggregateLIntegral.lean`
+has exact direct imports, in order, the corrected coverage-candidate bridge
+and selected-forest pre-absorption module.  Its two public theorems enter both
+registries in source order; all thirty-one private declarations remain absent.
+No outer `H0` sum, finiteness, rate, cumulant representation, full equation
+(5.79), printed equation (5.81), complete equation (5.82), Proposition 5.18,
+or Theorem 1 is claimed.  The source SHA-256 is
+`f3efe61c3e6d73400a63fada2a12808aae0d8615e661e82f5135488922df53a5`;
+the file has 977 lines and 43908 bytes.
