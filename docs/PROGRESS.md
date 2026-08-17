@@ -16247,3 +16247,39 @@ descends from clean verified commit
 axiom declarations, 7,141 blueprint declarations, English 16, and links 16
 files/11 local links.  They remain projections until the root-owned staged
 full verification.
+
+## 2026-08-16: bounded equation-(5.70) data determine nonempty raw cumulants
+
+Added
+`Boltzmann/Main/Proposition518Equation570PenroseCumulantConstruction.lean`.
+Its seven public declarations expose the arbitrary finite-carrier coefficient
+family, certified subset, restriction, tensor complement, complete triangular
+expansion, source construction record, and terminal nonempty representation
+theorem.  The sole private theorem proves bounded triangular uniqueness.
+
+The construction record follows the exact range of equation (5.70): its
+expansion identity is quantified over every finite `Q` with
+`Q.card <= parameters.A 0`.  Strong induction passes that bound to every
+proper subset, and the top-subset complement tensor is one.  Its separate raw
+lift keeps the source order `s`, `1 <= s`, `s <= A 0`, `H0`, nonemptiness, and
+ambient configuration.  The terminal derives `H0.card <= s <= A 0`; it does
+not infer a coefficient from one fixed-sector aggregate.
+
+The source map is equation (5.70), printed page 54, and the construction
+through equations (5.74)--(5.79), printed page 55.  The source record is not
+constructed from the initial law, and ambient-to-local Penrose locality
+remains an explicit field.  No all-forest identification, empty-target
+normalization, unconditional full equation (5.79), printed equation (5.81),
+complete equation (5.82), Proposition 5.18, rate, or Theorem 1 follows.
+
+The source SHA-256 is
+`02316ef3ca986c520772008f85a0b973e361f4a9cfa6c5dbd354619ffc995425`;
+the file has 210 lines and 9559 bytes, with one direct import, seven public
+declarations, and one private theorem.  Exactly the public seven enter both
+registries in source order; the private uniqueness theorem enters neither.
+
+Static integration checks project 9,433 build jobs, 777 umbrella modules,
+778 trust-audited Lean files, a 777-module/1,467-edge DAG, 4,995 axiom
+declarations, 7,148 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.

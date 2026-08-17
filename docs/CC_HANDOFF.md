@@ -14,33 +14,32 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-nine-path staged integration descends directly
-from clean verified predecessor
-`3645e18161f1b6dbba75b9131d5a74d51312dbfb`
-(`Expose the Penrose fiber cumulant boundary`).  It adds one source and its
-umbrella import, updates both declaration registries and the four English
-ledgers, and updates this handoff.  The index contains exactly those nine
-paths, the working tree is clean, and no checkpoint commit exists.
+The current exact-nine-path staged integration descends directly from clean
+verified predecessor
+`61f444949d881cf6273055331718fb98187ec686`
+(`Reach the zero-time rate from nonempty Penrose fibers`).  It adds one source
+and its umbrella import, updates both declaration registries and the four
+English ledgers, and updates this handoff.  The index contains exactly those
+nine paths, the working tree is clean, and no checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579NonemptyPenroseFiberZeroTimeRate.lean`,
+`Boltzmann/Main/Proposition518Equation570PenroseCumulantConstruction.lean`,
 SHA-256
-`4790572ad9e954673e54f8c6967535c71bdffa751887be56cfd64f591b6e5630`,
-197 lines and 9996 bytes.  Its exact direct imports, in lexical order, are
-the all-`H0` selected-forest zero-time rate and the Penrose-fiber cumulant
-representation boundary.  It has two public theorems and one private theorem.
-The two public names enter both registries in source order; the private name
-enters neither registry.
+`02316ef3ca986c520772008f85a0b973e361f4a9cfa6c5dbd354619ffc995425`,
+210 lines and 9559 bytes.  Its sole direct import is the Penrose-fiber
+cumulant representation boundary.  It has seven public declarations and one
+private theorem.  The seven public names enter both registries in source
+order; the private uniqueness theorem enters neither registry.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,432 build jobs;
-- 776 umbrella modules and 777 trust-audited Lean files;
-- a 776-module/1,466-internal-edge import DAG;
-- 4,988 axiom-audited declarations using only `Classical.choice`,
+- 9,433 build jobs;
+- 777 umbrella modules and 778 trust-audited Lean files;
+- a 777-module/1,467-internal-edge import DAG;
+- 4,995 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,141 blueprint declarations;
+- 7,148 blueprint declarations;
 - the English check on 16 files;
 - and the documentation-link check on 16 files and 11 local links.
 
@@ -52,33 +51,30 @@ second full verification merely to reproduce these measurements.
 
 ### Current Proposition-5.18 frontier
 
-The private adapter specializes a supplied nonempty raw Penrose-fiber
-cumulant identity to the current sector and composes it target by target with
-the committed pointwise raw-to-canonical equality.  It thereby supplies the
-exact nonempty `RepresentationAt` family required by the selected-forest
-endpoint.  It neither assumes nor proves an empty-target normalization or a
-global concrete-signed representation.
+The public helper declarations expose the arbitrary finite-carrier cumulant
+family, subset type, restriction, one-particle tensor complement, and full
+subset expansion in equation (5.70).  The construction record requires
+expansion equality for every finite `Q` with `Q.card <= parameters.A 0`; it
+also requires a pointwise raw-local lift with binders `s`, `1 <= s`,
+`s <= A 0`, `H0`, `H0.1.Nonempty`, and ambient configuration.
 
-The first public theorem preserves the fixed `d`, `L`, finite `rho`, target
-exponent, and same-epsilon dependencies of the all-`H0` zero-time rate.  It
-derives `s <= A 0` from the logarithmic cap and dimension compatibility, then
-uses the private adapter without changing the representation carrier.  The
-second theorem preserves those dependencies while deriving the finite
-density cap from a supplied paper solution and equation-(1.16) Maxwellian
-bound.  The nonempty raw identity remains an explicit premise in both
-endpoints.
+The private theorem proves triangular uniqueness by strong induction inside
+the cardinality cap.  Proper subsets remain admissible and the top-subset
+tensor factor is one.  The public terminal derives
+`H0.card <= s <= parameters.A 0` and therefore converts the supplied
+construction into the existing nonempty Penrose-fiber representation.  It
+does not infer termwise coefficients from one complete `[s]` aggregate.
+Downstream zero-time and Maxwellian rate modules may consume the resulting
+predicate; those analytic compositions deliberately remain outside this
+finite-algebra module.
 
-The source map is equations (1.16) and (1.18), printed page 6, equations
-(3.15)--(3.16) and (3.18), printed page 34, equations (5.76)--(5.77) and
-(5.79), printed page 55, the corrected route toward equations (5.81)--(5.82),
-printed page 56, and Step 5 on printed page 62.  The Lean rooted-selection
-range is not identified with all paper forests.  No declaration constructs
-the supplied nonempty raw identity, adds an empty normalization or global
-concrete-signed obligation, proves an all-forest identification, the
-`L1 ∪ L2` endpoint, full equation (5.78), full equation (5.79), printed
-equation (5.81), complete equation (5.82), Proposition 5.18, `B0`, a
-positive-time estimate, target positivity, a uniform-in-`rho` threshold, or
-Theorem 1.
+The source map is equation (5.70), printed page 54, and its derivation through
+equations (5.74)--(5.79), printed page 55.  The construction record remains a
+premise: no declaration derives it from the equation-(1.7) initial law or
+proves that the ambient raw graph sum is local on `z_H0`.  The Lean
+rooted-selection range is not identified with all paper forests.  No empty
+normalization, unconditional full equation (5.79), printed equation (5.81),
+complete equation (5.82), Proposition 5.18, rate, or Theorem 1 follows.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

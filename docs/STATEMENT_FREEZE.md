@@ -6349,6 +6349,44 @@ The source has 197 lines and 9996 bytes, with two imports, two public theorems,
 and one private theorem.  Exactly the public two enter both registries in
 source order; the private theorem enters neither.
 
+## Proposition 5.18 bounded equation-(5.70) construction freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation570PenroseCumulantConstruction.lean`.
+Its sole direct import is the raw Penrose-fiber cumulant representation
+boundary.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Main.Equation570CumulantFamily`;
+- `Boltzmann.Main.Equation570Subset`;
+- `Boltzmann.Main.equation570Restrict`;
+- `Boltzmann.Main.equation570TensorComplement`;
+- `Boltzmann.Main.equation570Expansion`;
+- `Boltzmann.Main.Proposition518Equation570PenroseCumulantConstruction`;
+- `Boltzmann.Main.proposition518Equation579NonemptyPenroseFiberCumulantRepresentation_of_equation570`.
+
+The construction freezes exact expansion equality for every finite `Q` with
+`Q.card <= parameters.A 0`.  It separately freezes the pointwise raw-local
+lift with binders `s`, `1 <= s`, `s <= parameters.A 0`, `H0`,
+`H0.1.Nonempty`, and ambient `z`.  The private uniqueness proof freezes
+downward-closed strong induction; the terminal derives
+`H0.card <= s <= parameters.A 0` before applying it.  No fixed-sector
+aggregate is reversed into individual coefficients.
+
+The source map is equation (5.70), printed page 54, and equations
+(5.74)--(5.79), printed page 55.  The record itself is supplied, not
+constructed from the equation-(1.7) initial law.  No locality proof for the
+ambient raw graph sum, all-paper-forest identification, empty normalization,
+unconditional full equation (5.79), printed equation (5.81), complete
+equation (5.82), Proposition 5.18, rate, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is SHA-256
+`02316ef3ca986c520772008f85a0b973e361f4a9cfa6c5dbd354619ffc995425`.
+The source has 210 lines and 9559 bytes, with one import, seven public
+declarations, and one private theorem.  Exactly the public seven enter both
+registries in source order; the private theorem enters neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

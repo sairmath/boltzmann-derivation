@@ -7859,3 +7859,41 @@ The authoritative source SHA-256 is
 `4790572ad9e954673e54f8c6967535c71bdffa751887be56cfd64f591b6e5630`;
 the file has 197 lines and 9996 bytes, two direct imports, two public theorems,
 and one private theorem.
+
+## Bounded equation-(5.70) Penrose-cumulant construction
+
+`Proposition518Equation570PenroseCumulantConstruction` has the sole direct
+import `Proposition518Equation579PenroseFiberCumulantRepresentationBoundary`.
+It has seven public declarations and one private theorem.  The public family,
+subset, restriction, tensor-complement, and expansion declarations expose the
+literal finite triangular shape of equation (5.70) on arbitrary finite label
+carriers.
+
+The source record retains two substantive premises.  Its `equation570` field
+requires equality of the actual-cumulant and raw-local expansions for every
+finite `Q` satisfying `Q.card <= parameters.A 0`.  Its `rawLocal_lift` field
+requires, in the order `s`, `1 <= s`, `s <= parameters.A 0`, `H0`,
+`H0.1.Nonempty`, and ambient `z`, that the local raw coefficient equals the
+committed full-configuration Penrose-fiber graph sum.  These are pointwise
+equalities; no almost-everywhere weakening is hidden in the record.
+
+The private theorem proves bounded triangular uniqueness by strong induction.
+Every proper subset remains inside the cardinality cap, while the top-subset
+tensor factor is exactly one.  The public terminal derives
+`H0.1.card <= s <= parameters.A 0` from `H0 subset [s]` and applies this
+uniqueness before the nonempty raw lift.  It thereby inhabits the existing
+nonempty Penrose-fiber representation predicate.  A single complete `[s]`
+aggregate is not used as a substitute for the all-`Q`-within-range premise.
+
+The source map is equation (5.70), printed page 54, and its derivation through
+equations (5.74)--(5.79), printed page 55.  The record is supplied rather than
+constructed from the equation-(1.7) initial law.  It does not prove locality
+of the ambient raw graph expression on `z_H0`, identify the Lean rooted range
+with all paper forests, provide an empty-target normalization, or prove the
+unconditional full equation (5.79), printed equation (5.81), complete
+equation (5.82), Proposition 5.18, a rate, or Theorem 1.
+
+The authoritative source SHA-256 is
+`02316ef3ca986c520772008f85a0b973e361f4a9cfa6c5dbd354619ffc995425`;
+the file has 210 lines and 9559 bytes, one direct import, seven public
+declarations, and one private theorem.
