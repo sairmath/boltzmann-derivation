@@ -6012,3 +6012,29 @@ SHA-256
 `90dd49de2e7fc1413d366214042eb554484f336920f35f6a28051a42636c1a09`,
 195 lines and 8234 bytes, one direct import, four public declarations, and
 five private declarations.
+
+### Equation-(5.70) cumulant dependency override
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The zero-time cumulant slot in equation (3.15), printed page 34, and the triangular family in equation (5.70), printed page 54 | `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant`, `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_zero`, and `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_ne_zero` | Replaces only the time-zero cumulant by the recursively constructed family and retains the original cumulant at every nonzero time. |
+| The initial-law and flow inputs surrounding equations (3.15)--(3.18), printed page 34 | `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_matchesInitialLaw_iff` and `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_matchesOriginalFlow_iff` | Records definitional preservation of the supplied initial-law and original-flow matches. |
+| Equation (3.15), printed page 34 | `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_equation315_iff_zeroTargetCompatible` | Under the original equation-(3.15) proof, gives the exact iff with equality of the supplied target and the original complete layer-zero expansion on every full canonical carrier `[s]`, `1 <= s <= A 0`. |
+| Equations (3.16) and (3.18), printed page 34 | `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_equation316_iff` and `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_equation318_iff` | Records that the one-particle/integral and error predicates are unchanged by the cumulant-only override. |
+| The layer-zero correlation/truncation boundary used with equations (3.15)--(3.18) | `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_layerZeroTruncationMatch_iff` | Records definitional preservation of the layer-zero truncation match. |
+| The empty-carrier boundary of equation (5.70) | `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_emptyCumulant_of` | Preserves the empty-cumulant convention only from an original empty proof and the additional supplied target normalization `target empty = 1`. |
+| Equation (5.70), printed page 54, and the raw construction through equations (5.74)--(5.79), printed page 55 | `Boltzmann.Main.proposition518Equation570PenroseCumulantConstruction_of_correlation` | Builds the committed bounded Penrose construction from a supplied target, raw family, bounded expansion `hraw`, and admissible nonempty ambient lift `hlift`. |
+
+The equation-(3.15) iff is only a full-carrier aggregate statement.  It does
+not recover individual subset coefficients, an arbitrary-carrier reindexing
+law, or the empty case.  The target, raw family, bounded expansion, and lift
+are all premises.  No initial-law/Ursell construction, locality, all-forest
+identification, unconditional full equation (5.79), printed equation (5.81),
+complete equation (5.82), Proposition 5.18, rate, or Theorem 1 is proved.
+
+The source
+`Boltzmann/Main/Proposition518Equation570CumulantDependencyOverride.lean` has
+SHA-256
+`9672c971b7debbefb54bc06b41197cf109c0f0a30f37ad48f724216c5e19db2e`,
+284 lines and 13549 bytes, one direct import, eleven public declarations, and
+one private theorem.

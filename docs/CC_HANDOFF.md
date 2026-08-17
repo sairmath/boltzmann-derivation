@@ -16,30 +16,30 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`2e17f85be9654f3bd5f6d3ccd660c70122d99953`
-(`Isolate the equation 5.70 cumulant construction`).  It adds one source and
-its umbrella import, updates both declaration registries and the four English
+`991fbb697f26b28c40b5b6392608cb7e085973c8`
+(`Construct equation 5.70 cumulant families`).  It adds one source and its
+umbrella import, updates both declaration registries and the four English
 ledgers, and updates this handoff.  The index contains exactly those nine
 paths, the working tree is clean, and no checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation570CumulantFamilyConstructor.lean`,
+`Boltzmann/Main/Proposition518Equation570CumulantDependencyOverride.lean`,
 SHA-256
-`90dd49de2e7fc1413d366214042eb554484f336920f35f6a28051a42636c1a09`,
-195 lines and 8234 bytes.  Its sole direct import is the bounded
-equation-(5.70) Penrose construction.  It has four public declarations and
-five private declarations.  The public four enter both registries in source
-order; all private mechanics enter neither registry.
+`9672c971b7debbefb54bc06b41197cf109c0f0a30f37ad48f724216c5e19db2e`,
+284 lines and 13549 bytes.  Its sole direct import is the unrestricted
+equation-(5.70) cumulant-family constructor.  It has eleven public
+declarations and one private theorem.  The public eleven enter both
+registries in source order; the private time-index helper enters neither.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,434 build jobs;
-- 778 umbrella modules and 779 trust-audited Lean files;
-- a 778-module/1,468-internal-edge import DAG;
-- 4,999 axiom-audited declarations using only `Classical.choice`,
+- 9,435 build jobs;
+- 779 umbrella modules and 780 trust-audited Lean files;
+- a 779-module/1,469-internal-edge import DAG;
+- 5,010 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,152 blueprint declarations;
+- 7,163 blueprint declarations;
 - the English check on 16 files;
 - and the documentation-link check on 16 files and 11 local links.
 
@@ -51,27 +51,33 @@ second full verification merely to reproduce these measurements.
 
 ### Current Proposition-5.18 frontier
 
-The new constructor solves the unrestricted finite triangular algebra behind
-equation (5.70).  Given any real target family on every finite carrier, it
-defines the coefficient at `Q` as the target value minus all proper-subset
-tensor contributions.  The top-subset tensor is one, so no division or
-nonvanishing premise on the one-particle function is needed.  The complete
-subset expansion reconstructs the target pointwise for every finite `Q`, and
-the empty coefficient is the supplied empty target.
+The new module installs the recursively constructed equation-(5.70) family
+only in the zero-time cumulant field of a supplied dependency package.  The
+initial-law and original-flow matches, equation (3.16), equation (3.18), and
+the layer-zero truncation match are definitionally unchanged.  A separate
+public equality records that every nonzero-time cumulant is unchanged; no
+equation-(3.17) transport theorem is claimed.
 
-This unrestricted algebra does not remove the paper's physical cap.  The
-existing `Proposition518Equation570PenroseCumulantConstruction` still uses
-expansion equality only for `Q.card <= parameters.A 0`, together with the
-admissible nonempty ambient raw lift.  The next substantive source task is to
-construct a relabeling-coherent all-finite-carrier zero-time target from the
-equation-(1.7) initial law and flow, prove that the bounded raw Penrose family
-expands that same target, and discharge the ambient-to-local lift.  Current
-Definition-4.8 and zero-time correlation APIs do not provide that package.
+Equation (3.15) is characterized rather than silently preserved.  Under the
+original equation-(3.15) proof, the override satisfies equation (3.15)
+exactly when the supplied target on every complete canonical paper carrier
+`[s]`, `1 <= s <= A 0`, equals the original complete layer-zero cumulant
+expansion.  This full-carrier iff does not determine individual subset
+coefficients, provide arbitrary-carrier reindexing, or infer the empty case.
+Empty normalization requires its own supplied target-equals-one premise.
 
-The source map is equation (5.70), printed page 54.  No relabeling naturality,
-raw Penrose construction, bounded raw expansion, ambient locality,
-dependency-package update, equation (3.15), unconditional full equation
-(5.79), Proposition 5.18, rate, or Theorem 1 follows.
+The terminal consumes a supplied target, raw family, bounded expansion
+`hraw` for every `Q.card <= A 0`, and admissible nonempty lift `hlift` to
+produce the existing bounded Penrose construction for the overridden
+package.  The next substantive task is still to construct those physical
+inputs from an initial-law/Ursell source and prove their locality and lift;
+none is synthesized here.
+
+The source map is equations (3.15)--(3.18), printed page 34; equation (5.70),
+printed page 54; and equations (5.74)--(5.79), printed page 55.  No
+all-paper-forest identification, unconditional full equation (5.79), printed
+equation (5.81), complete equation (5.82), Proposition 5.18, rate, or Theorem
+1 follows.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

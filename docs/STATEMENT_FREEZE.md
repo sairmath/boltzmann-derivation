@@ -6423,6 +6423,55 @@ The source has 195 lines and 8234 bytes, with one import, four public
 declarations, and five private declarations.  Exactly the public four enter
 both registries in source order; all private mechanics enter neither.
 
+## Proposition 5.18 equation-(5.70) cumulant dependency override freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation570CumulantDependencyOverride.lean`.
+Its sole direct import is the unrestricted equation-(5.70) cumulant-family
+constructor.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant`;
+- `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_zero`;
+- `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_ne_zero`;
+- `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_matchesInitialLaw_iff`;
+- `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_matchesOriginalFlow_iff`;
+- `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_equation315_iff_zeroTargetCompatible`;
+- `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_equation316_iff`;
+- `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_equation318_iff`;
+- `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_layerZeroTruncationMatch_iff`;
+- `Boltzmann.Main.proposition325DependenciesWithEquation570Cumulant_emptyCumulant_of`;
+- `Boltzmann.Main.proposition518Equation570PenroseCumulantConstruction_of_correlation`.
+
+The override freezes a change only to the time-zero cumulant field.  The
+initial-law and flow matches, equation (3.16), equation (3.18), and the
+layer-zero truncation match are frozen as definitional iff statements.  No
+separate equation-(3.17) theorem is frozen; the nonzero-time equality is the
+underlying retained-field fact.
+
+Under a supplied original equation-(3.15) proof, the exact equation-(3.15)
+iff freezes equality of the target and original complete layer-zero expansion
+on every full canonical paper carrier `[s]`, `1 <= s <= A 0`.  It freezes no
+individual subset identity, arbitrary-carrier reindexing, or empty inference.
+The empty theorem separately freezes preservation from an original empty
+proof and the premise `target empty = 1`.
+
+The terminal freezes a constructor from supplied `target`, `raw`, bounded
+`hraw` for `Q.card <= A 0`, and nonempty admissible `hlift` with
+`1 <= s <= A 0`.  No witness for those inputs is constructed.  No locality,
+all-paper-forest range, unconditional full equation (5.79), printed equation
+(5.81), complete equation (5.82), Proposition 5.18, rate, or Theorem 1 is
+frozen.  The source map is equations (3.15)--(3.18), printed page 34;
+equation (5.70), printed page 54; and equations (5.74)--(5.79), printed page
+55.
+
+Review evidence dated 2026-08-16 is SHA-256
+`9672c971b7debbefb54bc06b41197cf109c0f0a30f37ad48f724216c5e19db2e`.
+The source has 284 lines and 13549 bytes, with one import, eleven public
+declarations, and one private theorem.  Exactly the public eleven enter both
+registries in source order; the private helper enters neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
