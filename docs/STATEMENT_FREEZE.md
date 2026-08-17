@@ -6926,6 +6926,58 @@ The source has 475 lines and 21176 bytes, with two imports, two public
 theorems, and 13 private declarations.  Exactly the public two enter both
 registries in source order; the private declarations enter neither.
 
+## Proposition 5.18 raw aggregate layer-zero rate freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579RawAggregateCumulantRate.lean`.
+Its three direct imports, in lexical order, are the empty Penrose-fiber
+normalization, the all-`H0` selected-forest rate, and the raw aggregate
+cumulant representation.  Its public declarations, in source order, are
+
+- `Boltzmann.Main.layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate`;
+- `Boltzmann.Main.exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_rawAggregate_fixedScales`;
+- `Boltzmann.Main.exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_initialLaw_fixedScales`.
+
+The first statement freezes, for `1 <= s <= parameters.A 0`, the exact
+inequality from the actual layer-zero cumulant-gap `L1` norm to the finite sum
+of `equation579H0SelectedPreAbsorptionIntegralSum data H0` over all nonempty
+canonical `H0`.  Its only analytic premise is
+`h316 : Proposition325Equation316 data classes integrals`; its representation
+premise is the complete aggregate predicate
+`Proposition518Equation579RawAggregateCumulantRepresentation data`.
+
+The complete aggregate equality is transported almost everywhere and used
+only as a whole.  The raw finite aggregate is then split at the empty carrier.
+The structural empty-fiber theorem makes the raw graph factor one, so the
+full empty summand is exactly
+`oneParticleTensorComplement (data.fA 0) empty z`.  The remaining raw terms
+are bounded by the selected-forest majorant.  No aggregate equality is
+projected onto an individual cumulant, and no `RepresentationAt` or `hEmpty`
+premise is frozen.
+
+The first rate statement keeps the raw aggregate representation explicit and
+uses the all-nonempty-`H0` fixed-scale threshold.  The second rate statement
+constructs that representation internally from exactly `h315`, `h316`,
+`h318`, `hzero`, `hflow`, and `hinitial`.  Each keeps the same
+`parameters.epsilon` in the logarithmic sector range, selected integral
+threshold, and final epsilon power.  Equation (3.16) supplies the required
+measurability of `data.fA 0`; no public measurability premise is added.
+
+These statements freeze the layer-zero cumulant-gap rate, not the genuine
+zero-time `correlationErrorL1` endpoint.  The excluded-overlap estimate and
+finite power absorption remain Step 5 on printed page 62.  No termwise full
+equation (5.79), equation (5.81), equation (5.82), Proposition 5.18, `B0`
+estimate, positive-time estimate, or Theorem 1 is frozen.  The source map is
+equations (3.15), (3.16), and (3.18), printed page 34; equation (5.70),
+printed page 54; the equation-(5.79) and selected-forest estimates on printed
+pages 55--56; and the zero-time decomposition on printed page 62.
+
+Review evidence dated 2026-08-17 is SHA-256
+`1cf12af50355affd18a8c67abea6e0f4873dc21a4a23013a670cba06814eee68`.
+The source has 386 lines and 18276 bytes, with three imports, three public
+theorems, and eight private declarations.  Exactly the public three enter
+both registries in source order; the private declarations enter neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
