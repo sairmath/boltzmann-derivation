@@ -14,65 +14,66 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-eight-path staged integration descends directly from the
-clean verified predecessor
-`728c4f9e3b52867dadacafd3d66e03b95a4e5df5`
-(`Collapse selected forest targets exactly`).  It updates one existing source,
-both declaration registries, the four English ledgers, and this handoff.  No
-module is added, so the existing umbrella import remains byte-identical and
-exact once.  The index contains exactly these eight paths, the working tree is
-clean, and no current checkpoint commit exists.
+The current exact-nine-path staged integration descends directly
+from clean verified predecessor
+`35be5f9ac6409da6939c742697be13b0e1d8bf1c`
+(`Expose selected majorant measurability`).  It adds one source and its
+umbrella import, updates both declaration registries and the four English
+ledgers, and updates this handoff.  The index contains exactly those nine
+paths, the working tree is clean, and no checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579H0SelectedAggregateLIntegral.lean`,
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestCumulantIntegral.lean`,
 SHA-256
-`28f5c2edd91072d0a597b9d6d041c265f1aae528b17175c86d6c6cfcb42b7852`,
-1003 lines and 45230 bytes.  Its two direct imports remain the corrected
-coverage-candidate bridge followed by selected-forest pre-absorption.  It has
-three public theorems and thirty-one private declarations.  The new
-measurability theorem enters both registries before the two unchanged integral
-endpoints; no private declaration enters either registry.
+`b4295ec6ba560a846900c05958ab7d622f987ce83606adf2f862f74595bb1efa`,
+249 lines and 11739 bytes.  Its exact direct imports, in order, are the
+selected-aggregate `lintegral` module and the tensor-ambient representation
+bridge.  It has three public theorems and three private declarations.  The
+public names enter both registries in source order; no private name enters
+either registry.
 
-On this exact staged eight-path index, the root-owned unique full verification
-passed with:
+On this exact staged index, the root-owned unique full verification passed
+with:
 
-- 9,427 build jobs;
-- 771 umbrella modules and 772 trust-audited Lean files;
-- a 771-module/1,455-internal-edge import DAG;
-- 4,968 axiom-audited declarations using only
-  `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,121 blueprint declarations;
+- 9,428 build jobs;
+- 772 umbrella modules and 773 trust-audited Lean files;
+- a 772-module/1,457-internal-edge import DAG;
+- 4,971 axiom-audited declarations using only `Classical.choice`,
+  `Quot.sound`, and `propext`;
+- 7,124 blueprint declarations;
 - the English check on 16 files;
 - and the documentation-link check on 16 files and 11 local links.
 
 These are authoritative measurements from the unique full verification on
-this exact staged index, not projections or predecessor counts.  Gate 9
-performed the expected skip because `Boltzmann/Examples.lean` is absent, and
-gate 10 was clean.  Do not run a second full verification merely to reproduce
-them.
+this exact staged index, not projections, predecessor counts, or source-local
+checks.  Gate 9 performed the expected skip because
+`Boltzmann/Examples.lean` is absent, and gate 10 was clean.  Do not run a
+second full verification merely to reproduce these measurements.
 
 ### Current Proposition-5.18 frontier
 
-The new public theorem states that the complete corrected selected majorant
-with the explicit implementation choice `H = H0` is measurable on the full
-`PaperConfiguration d s` carrier.  It reuses the private local coefficient,
-tail-`lintegral`, selected-close, dependent finite-sum, and exact restriction
-proofs.  It uses the same `parameters.epsilon` as the existing branch
-construction and requires neither `Proposition325Equation316` nor
-`H0.1.Nonempty`.
+At one fixed nonempty target, the first public theorem consumes a supplied
+forward `RepresentationAt` and equation (3.16) to bound the full-configuration
+actual cumulant integral by the exact finite selected-forest pre-absorption
+sum.  It retains the literal restriction to `H0`, makes the explicit Lean
+choice `H = H0`, and uses the same `parameters.epsilon` throughout.
 
-This is the reusable input needed to move a downstream finite outer sum over
-nonempty targets through `lintegral_finsetSum'`.  The theorem itself forms no
-outer sum and changes neither existing fixed-`H0` integral endpoint.  The
-source map remains equation (3.16), printed page 34, equations
-(5.79)--(5.80), printed page 55, and the corrected route toward equations
-(5.81)--(5.82), printed page 56.
+The second theorem uses the exact empty-cumulant convention and supplied
+representations for every nonempty target.  The committed self-`H0`
+selected-majorant measurability seam justifies the finite
+`lintegral_finsetSum'`, producing exactly the finite outer sum of target
+integral sums with no caller measurability premise and no `2^s` loss.  The
+third theorem projects the stronger global concrete-signed representation to
+that family while retaining the explicit upper-sector bound.
 
-There is no infinite sum--integral interchange, aggregate-to-termwise
-inference, integrability or finiteness assertion, spatial-density or coverage
-construction, epsilon threshold, decay rate, cumulant representation, full
-equation (5.79), printed equation (5.81), complete equation (5.82),
-Proposition 5.18, or Theorem 1.
+The source map is equations (3.15)--(3.16), printed page 34, equations
+(5.79)--(5.80), printed page 55, the corrected route toward equations
+(5.81)--(5.82), printed page 56, and the imported page-62 full/local product
+split.  No declaration constructs a representation, reverses an aggregate
+bound, interchanges an infinite sum with an integral, compresses the finite
+target sum, or proves finiteness, a threshold, a rate, a zero-time or
+excluded-overlap bound, full equation (5.79), printed equation (5.81),
+complete equation (5.82), Proposition 5.18, `B0`, or Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
