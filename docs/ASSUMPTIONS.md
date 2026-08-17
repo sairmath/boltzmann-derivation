@@ -7675,3 +7675,41 @@ split.  The authoritative source SHA-256 is
 `b4295ec6ba560a846900c05958ab7d622f987ce83606adf2f862f74595bb1efa`;
 the file has 249 lines and 11739 bytes, two direct imports, three public
 theorems, and three private declarations.
+
+## All-target selected-forest integral and cumulant rates
+
+`Proposition518Equation579H0SelectedForestAllH0Rate` has exact direct
+imports, in order, the all-target mixed-power module, the actual-cumulant
+integral module, and the fixed-scale pre-absorption threshold module.  Its
+three public theorems have no private helper.
+
+The fixed inputs `d`, `L`, finite `rho`, `2 <= d`, `targetRate`, and the
+strict bounds `targetRate < initialLinkUpsilon d` and `targetRate < d` occur
+before the positive threshold.  Parameters, dimension compatibility, the
+fixed value of `L`, the same `parameters.epsilon`, data, the logarithmically
+capped sector, and the supplied AE spatial-density bound occur afterward.
+The first theorem intersects the per-target integration and all-target
+mixed-power thresholds to bound the exact finite sum over nonempty `H0`.
+
+The second theorem additionally consumes the exact empty-cumulant convention,
+equation (3.16), and a forward `RepresentationAt` at every nonempty target to
+bound the actual layer-zero gap.  The third replaces that family by the
+stronger global concrete-signed premise and derives the fixed-sector upper
+bound internally.  The exact nonempty filter is retained and no `2^s` factor
+is introduced.
+
+The target exponent is not assumed positive, so decay is not asserted, and
+the threshold is not uniform in `rho`.  No supplied density, representation,
+empty convention, or equation-(3.16) witness is constructed.  There is no
+aggregate-to-termwise inference, infinite sum--integral interchange,
+excluded-overlap or zero-time estimate, full equation (5.78), full equation
+(5.79), printed equation (5.81), complete equation (5.82), Proposition 5.18,
+`B0`, or Theorem 1.
+
+The source map is equations (3.15)--(3.16), printed page 34, equations
+(5.79)--(5.80), printed page 55, the corrected route toward equations
+(5.81)--(5.82), printed page 56, and the page-62 scalar and full/local
+infrastructure.  The authoritative source SHA-256 is
+`61e9d854553dac2f79a3d3245c09921f17f471ebad0def87eef814b7cb19f220`;
+the file has 206 lines and 10552 bytes, three direct imports, three public
+theorems, and no private declaration.

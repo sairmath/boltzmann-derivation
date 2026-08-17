@@ -5856,3 +5856,27 @@ has SHA-256
 `b4295ec6ba560a846900c05958ab7d622f987ce83606adf2f862f74595bb1efa`,
 249 lines and 11739 bytes, two direct imports, three public theorems, and
 three private declarations.
+
+### All-target selected-forest integral and cumulant rates
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (5.79)--(5.80), printed page 55, corrected toward equations (5.81)--(5.82), printed page 56, with the page-62 absorber | `Boltzmann.Main.exists_pos_sum_nonemptyH0_equation579H0SelectedPreAbsorptionIntegralSum_le_epsilonPower_fixedScales` | Intersects the fixed-scale integration threshold with the all-nonempty-target mixed-power threshold at the same epsilon and bounds the exact finite sum of target `lintegral` values without a target-cardinality factor. |
+| Equations (3.15)--(3.16), printed page 34, composed with the preceding selected-forest route | `Boltzmann.Main.exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_fixedScales` | Uses the empty-target convention, equation (3.16), and supplied forward nonempty-target representations to bound the actual layer-zero cumulant gap. |
+| Same route under the stronger canonical representation boundary | `Boltzmann.Main.exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_concreteSigned_fixedScales` | Projects the global concrete-signed premise to the nonempty fixed-sector family after deriving the upper-sector bound from the logarithmic cap. |
+
+The binders `d`, `L`, finite `rho`, `2 <= d`, `targetRate`, and both strict
+upper bounds for `targetRate` precede the positive threshold.  Later
+parameters, data, sector, log cap, and AE spatial-density bound all use one
+unchanged `parameters.epsilon`.  The target filter is exactly nonempty `H0`;
+the statement does not recover the empty term or introduce a `2^s` loss.
+
+No positivity of `targetRate` is assumed and the threshold depends on `rho`,
+so neither decay nor a uniform-in-`rho` estimate is claimed.  There is no
+representation or density construction, aggregate-to-termwise inference,
+infinite sum--integral interchange, excluded-overlap or zero-time estimate,
+full equation (5.78), full equation (5.79), printed equation (5.81), complete
+equation (5.82), Proposition 5.18, `B0`, or Theorem 1.  The source SHA-256 is
+`61e9d854553dac2f79a3d3245c09921f17f471ebad0def87eef814b7cb19f220`;
+the file has 206 lines and 10552 bytes, three imports, three public theorems,
+and no private declaration.
