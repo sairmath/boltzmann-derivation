@@ -6694,3 +6694,36 @@ jobs, 799 umbrella modules, 800 trust files, a 799-module/1,501-edge import
 DAG, 5,103 axiom declarations, 7,256 blueprint declarations, English 16,
 and links 16 files/11 local links.  These counts remain pending until the
 root-owned staged full verification.
+
+### Representation-neutral initial-density bridge for equation (3.16)
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Initial clause `f^A(0)=f0` of equation (3.16), printed page 34 | `Boltzmann.Molecule.initialOneParticleDensity_eq_ofReal_fA_zero_of_initialApproximation`, `Boltzmann.Molecule.initialOneParticleDensity_toReal_eq_fA_zero_of_initialApproximation` | Uses only `Proposition325InitialApproximation data` to identify the bundled initial density with `ENNReal.ofReal (data.fA 0 z)` and then its `toReal` with `data.fA 0 z`. |
+| The same initial clause through the complete legacy equation-(3.16) package | `Boltzmann.Molecule.initialOneParticleDensity_eq_ofReal_fA_zero`, `Boltzmann.Molecule.initialOneParticleDensity_toReal_eq_fA_zero` | Preserves the previous public signatures exactly and delegates one-way through `h316.1`; it does not recover the remaining equation-(3.16) sums. |
+
+The core declarations quantify only over the dimension, parameter and
+dependency records, the representation-neutral initial predicate, and the
+phase point.  They do not quantify over legacy or exact class enumerations or
+integral realizations.  A complete legacy or exact formula package can reach
+the core through its already frozen projection to the common consumer view,
+but the initial predicate cannot reconstruct either package.
+
+The two lexical direct imports record the two public type owners rather than
+depending on transitive exposure: `CumulantFormula` owns the legacy types,
+while `Proposition325RepresentationNeutralConsumerView` owns the new initial
+predicate.  No representation equivalence, reverse construction,
+aggregate-to-termwise inference, positive-time estimate, Proposition 5.18
+result, analytic rate, or Theorem 1 conclusion is provided.
+
+The source
+`Boltzmann/Molecule/Proposition325InitialDensityBridge.lean` has SHA-256
+`d733f082fb06207a3c31c71ecf6150858c41e1a780135afa87a75196ea890df1`,
+106 lines and 4822 bytes, two direct imports, four public declarations, and
+no private declarations.  Only the two new core declarations are added to
+each registry; the two existing wrapper declarations remain registered once
+in their original entries.  Static integration projects 9,455 build jobs,
+799 umbrella modules, 800 trust files, a 799-module/1,502-edge import DAG,
+5,105 axiom declarations, 7,258 blueprint declarations, English 16, and
+links 16 files/11 local links.  These counts remain pending until the
+root-owned staged full verification.
