@@ -7377,3 +7377,50 @@ printed page 55; and the route toward equations (5.81)--(5.82), printed page
 `2e94e71fbde19d5d04055f1f743e0243724d5f3405eab6a1aa31026398e6d747`
 and is 155 lines and 7678 bytes.  It has two direct imports, two public
 theorems, and no private declaration.
+
+## The weighted selected-forest compression preserves the exact retained filter
+
+The eight public theorems in
+`Proposition518Equation579H0SelectedForestMixedPowerCompression` are ordinary
+proved Lean theorems and add no project axiom.  Its seven private finite-sum,
+powerset, symmetric-pair, and bi-union helpers remain absent from both
+registries; exactly the eight public names enter them in source order.  The
+sole direct import is the selected-forest local-mass module.
+
+The certified-output theorem uses the literal selected finset as an injective
+map from concrete certified outputs into the powerset of the exact possible-
+edge carrier.  It bounds the selected-cardinality weighted sum by
+`(1 + q)^|E|`.  This is a weighted powerset upper bound, not an enumeration or
+identification of the Penrose selection range with all forests.
+
+The possible-edge carrier has cardinality at most `s^2`.  For each certified
+output, the literal particle support has cardinality at most twice the
+selected-edge cardinality.  Under the exact retained equality
+`h0Candidate F = H0`, disjoint carrier accounting gives
+`|H0| = |H1| + |particleSupport|` and hence
+`|H0| <= |H1| + 2 * |selected F|`.  No aggregate identity is used to infer
+any of these termwise facts.
+
+If `H0` is nonempty, `H1` is empty, and the exact retained equality holds,
+the selected forest is nonempty.  The empty-`H1` retained sum therefore keeps
+one literal factor `q` and is bounded by `|E| * q * (1 + q)^|E|`.  The final
+theorem combines this branch with the nonempty-`H1` contribution through the
+unchanged exact retained test and proves
+
+```text
+sum H1, a^|H1| * sum retained F, q^|selected F|
+  <= (1 + q)^(s^2) * (s * a * (1 + a)^s + s^2 * q).
+```
+
+The variables `a` and `q` are arbitrary ENNReal values.  This module does not
+instantiate them with epsilon powers, perform scalar small-epsilon absorption,
+construct coverage or spatial-density premises, or prove a decay rate.  It
+introduces no crude certified-output cardinal factor and proves neither full
+equation (5.82), Proposition 5.18, nor Theorem 1.
+
+The source map is equations (5.77)--(5.80), printed page 55, and only the
+corrected finite-sum compression toward equations (5.81)--(5.82), printed page
+56.  The source has SHA-256
+`529a1ecd2cd1717ea752580192545ff8112ffea53a39e85931e79e537e670a3b`
+and is 589 lines and 28205 bytes.  It has one direct import, eight public
+theorems, and seven private theorems.
