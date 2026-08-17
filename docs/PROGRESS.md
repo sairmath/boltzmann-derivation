@@ -17643,3 +17643,54 @@ jobs, 802 umbrella modules, 803 trust files, an 802-module/1,517-edge DAG,
 axiom declarations, 7,310 blueprint declarations, English 16, and links 16
 files/11 local links.  The projected counts remain pending until the
 root-owned staged full verification.
+
+## 2026-08-17: assemble the common five-term page-62 budget
+
+Added `Boltzmann/Estimates/PageSixtyTwoCommonFinalAssembly.lean` with nine
+lexical direct-owner imports, two public declarations, and two private
+helpers.  The public API is exactly
+
+- `Boltzmann.Estimates.commonFinalLayerExplicitBudget`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1`.
+
+The budget names the five explicit contributions used on printed page 62:
+terminal truncation, nonempty cumulants, iterated layer error, the Step-3
+tensor difference, and Step-5 excluded overlap.  It does not state that the
+budget is finite.  The layer product retains the factor `2` from equation
+(3.19) on printed page 34, rather than the shortened page-62 display.
+
+The theorem starts with only the terminal range `1 <= s <= A_L`; a private
+helper derives every earlier cap from the recursive parameter identities.  It
+then consumes the neutral Steps 1--4, the explicit all-dimensional common
+remainder premise, and the existing Maxwellian overlap estimate.  The
+original-flow realization supplies `2 <= d`, so no `d <= 4` premise is added.
+
+All side conditions remain explicit: first-error and truncated-correlation
+measurability, measurability of `f^A` and each nonempty cumulant, solution
+measurability and pointwise finiteness, exact unit mass, the Maxwellian
+essential-supremum bound, and the original-flow matching relation.  The
+conclusion is the exact equation-(1.18) correlation error on printed page 6.
+The remaining source map is equations (3.14)--(3.19), printed pages 33--34,
+Proposition 5.16, printed page 49, Propositions 6.1--6.3, printed page 61, and
+Steps 1--5, printed page 62.
+
+No finite-sum negligibility statement, epsilon threshold, absorption, rate,
+Formulae wrapper, reverse representation, enumeration extension,
+aggregate-to-termwise inference, Proposition 5.18 result, or Theorem 1 result
+is added.
+
+The frozen source SHA-256 is
+`4297282ad60bcebb4d572f940f989fbb3b5fd798598171f7923739d5ce640d2f`;
+the file has 344 lines and 16288 bytes, nine direct imports, two public
+declarations, and two private declarations.  Exactly the two public names
+enter both registries once in source order; the private helpers enter neither.
+
+The clean verified predecessor is
+`16e0eaf8ea1afbde0bc27debb979439abcceca06`, with actual counts 9,460 build
+jobs, 804 umbrella modules, 805 trust files, an 804-module/1,523-edge DAG,
+5,157 axiom declarations, 7,310 blueprint declarations, English 16, and links
+16 files/11 local links.  This static integration projects 9,461 build jobs,
+805 umbrella modules, 806 trust files, an 805-module/1,532-edge DAG, 5,159
+axiom declarations, 7,312 blueprint declarations, English 16, and links 16
+files/11 local links.  The projected counts remain pending until the
+root-owned staged full verification.

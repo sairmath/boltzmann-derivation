@@ -6857,3 +6857,34 @@ once, common source first and in source order.  Static integration projects
 804-module/1,523-edge import DAG, 5,157 axiom declarations, 7,310 blueprint
 declarations, English 16, and links 16 files/11 local links.  These counts
 remain pending until the root-owned staged full verification.
+
+### Representation-neutral final page-62 assembly
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Equation (1.18), printed page 6; equations (3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49; Propositions 6.1--6.3, printed page 61; Steps 1--5, printed page 62 | `Boltzmann.Estimates.commonFinalLayerExplicitBudget` | Names the five explicit ENNReal terms in order: terminal truncation, nonempty cumulants, iterated layer error, tensor-power remainder, and Maxwellian excluded overlap.  The equation-(3.19) product retains its factor `2`; no finiteness or rate is asserted. |
+| The same sources and budget | `Boltzmann.Estimates.RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1` | Bounds the exact equation-(1.18) correlation error by the named common budget.  It retains `1 <= s <= A_L`, all measurability premises, the explicit all-dimensional remainder boundary, pointwise solution finiteness, unit mass, the Maxwellian essential-supremum premise, and the original-flow match. |
+
+The terminal particle cap is transported to every earlier layer only through
+the recursive parameter identities.  The supplied original-flow realization
+contains `2 <= d`; no `d <= 4` or lattice-cover assumption is used.  The
+Step-3 premise is instead the exact common phase-point `L1` boundary.  The
+page-62 omission of the factor `2` from the equation-(3.19) product is not
+silently adopted.
+
+This endpoint consumes the neutral bundle and adds no legacy or exact
+Formulae wrapper.  It performs no qualitative negligibility step, epsilon
+absorption, threshold construction, rate derivation, reverse representation,
+enumeration extension, or aggregate-to-termwise inference, and proves neither
+Proposition 5.18 nor Theorem 1.
+
+The source
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalAssembly.lean` has SHA-256
+`4297282ad60bcebb4d572f940f989fbb3b5fd798598171f7923739d5ce640d2f`,
+344 lines and 16288 bytes, nine direct imports, two public declarations, and
+two private declarations.  The public names enter both registries exactly
+once in source order; the private helpers remain absent.  Static integration
+projects 9,461 build jobs, 805 umbrella modules, 806 trust files, an
+805-module/1,532-edge import DAG, 5,159 axiom declarations, 7,312 blueprint
+declarations, English 16, and links 16 files/11 local links.  These counts
+remain pending until the root-owned staged full verification.

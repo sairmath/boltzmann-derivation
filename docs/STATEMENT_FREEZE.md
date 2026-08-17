@@ -7830,6 +7830,69 @@ an 804-module/1,523-edge DAG, 5,157 axiom declarations, 7,310 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until the root-owned staged full verification.
 
+## Representation-neutral final page-62 assembly freeze
+
+The frozen source is
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalAssembly.lean`.  Its nine direct
+imports, in lexical order, are
+`Boltzmann.Estimates.MaxwellianDensity`,
+`Boltzmann.Estimates.PageSixtyTwo`,
+`Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary`,
+`Boltzmann.Estimates.PageSixtyTwoCorrelationError`,
+`Boltzmann.Estimates.Proposition325CommonLayerErrorIteration`,
+`Boltzmann.Estimates.Proposition325CommonPageSixtyTwo`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+`Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates`, and
+`Boltzmann.Molecule.CumulantFormula`.  Its public declarations, in source
+order, are
+
+- `Boltzmann.Estimates.commonFinalLayerExplicitBudget`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1`.
+
+The two private helpers are
+`Boltzmann.Estimates.commonTerminalParticleCap_le` and
+`Boltzmann.Estimates.commonPaperConfigurationL1Norm_sub_le_add_sub`; both are
+absent from the registries.
+
+The budget freezes five explicit terms in their assembled order: the
+equation-(6.5) terminal truncation power, the equation-(6.3) nonempty-cumulant
+sum with complement-cardinality mass powers, the equation-(6.4) layer sum,
+the equation-(6.1) tensor-power gap, and the Step-5 Maxwellian overlap term.
+It freezes no assertion that the resulting ENNReal is finite.  Each layer
+factor keeps the exponent `-2(d-1) Lambda_ell^2 A_ell` from equation (3.19);
+no bridge to the page-62 shorthand without `2` is frozen.
+
+The theorem freezes an initial law, original-flow realization and exact flow
+match, `1 <= s <= A_L`, every first-error measurability premise, truncated-
+correlation measurability, measurability of `f^A` and every nonempty cumulant,
+the final-layer common remainder boundary, solution measurability and
+pointwise finiteness, exact unit mass, and the Maxwellian essential-supremum
+bound by `ENNReal.ofReal A`.  The original-flow realization contains
+`2 <= d`; no upper dimension bound or lattice-cover premise is frozen.
+
+The conclusion freezes the equation-(1.18) correlation error on printed page
+6 for the generated original grand-canonical evolution, bounded by the named
+five-term budget.  The remaining source map is equations (3.14)--(3.19) on
+printed pages 33--34, Proposition 5.16 on printed page 49, Propositions
+6.1--6.3 and equations (6.1)--(6.5) on printed page 61, and Steps 1--5 on
+printed page 62.
+
+No complete Formulae wrapper, legacy/exact reverse map, enumeration extension,
+representation equivalence, aggregate-to-termwise inference, qualitative
+negligibility statement, epsilon threshold, absorption, rate, Proposition
+5.18 result, allowed-dependency conclusion, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`4297282ad60bcebb4d572f940f989fbb3b5fd798598171f7923739d5ce640d2f`.
+The source has 344 lines and 16288 bytes, with nine direct imports, two public
+declarations, and two private declarations.  The source and independent
+final-byte audits passed.  Exactly the public declarations enter both
+registries once in source order; both private helpers remain absent.  Static
+integration projects 9,461 build jobs, 805 umbrella modules, 806 trust files,
+an 805-module/1,532-edge DAG, 5,159 axiom declarations, 7,312 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until the root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
