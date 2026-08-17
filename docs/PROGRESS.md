@@ -17019,3 +17019,67 @@ trust-audited Lean files, a 793-module/1,493-edge import DAG, 5,053 axiom
 declarations, 7,206 blueprint declarations, English 16, and links 16 files/11
 local links.  These are pending projections until the root-owned staged full
 verification.
+
+## 2026-08-17: construct a canonical exact layer-zero closed-time override
+
+Added
+`Boltzmann/Main/Proposition518Equation570CanonicalLayerZeroClosedTimeContextFamily.lean`.
+Its sole public theorem is
+`exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride`.
+Nineteen private declarations implement the mapped data, context, family, and
+analytic-input transports.
+
+The construction chooses a finite-carrier target equal to one on the empty
+carrier and to the canonical exact zero-time correlation on every nonempty
+carrier.  It replaces only the zero-time `truncatedCorrelation` with the
+exact correlation and the zero-time `cumulant` with the recursively
+constructed equation-(5.70) coefficient family.  All other dependency fields
+are retained.
+
+Initial-law and original-flow matches transport.  Equation (3.15) at layer
+zero follows from the equation-(5.70) reconstruction and the supplied
+equation-(3.18) zero-error identity; positive layers reuse the original
+formula through their nonzero times.  Equation (3.14) transports at the
+nonzero final time implied by `L_positive`.  These facts reconstruct the full
+`Proposition325Formulae`, `MainEstimates`, positive-time context family, and
+analytic inputs.  The two changed fields discharge their positive-time
+measurability requirements via proved nonzero final- and layer-time rewrites.
+
+Every mapped context has a constructed
+`Proposition325LayerZeroTruncationMatch`.  The public theorem supplies the
+mapped terminal context to the existing conditional closed-time theorem, so
+its API has no terminal `hzero` binder.  The positive epsilon threshold,
+initial density, solution, original flow, epsilon, particle range, closed
+time interval, and `paperTheta d` exponent remain unchanged.  The global
+equation-(1.16) `maxwellianEssSupBound` remains an explicit premise.
+
+This does not derive the match for the caller's original fixed dependency
+package.  Such a match remains underdetermined by `MatchesOriginalFlow`,
+`Proposition325Formulae`, and `MainEstimates`; the override instead creates
+new zero-time auxiliary fields and proves no equality between its recursively
+constructed coefficients and the original cumulants.  The helpers map a
+supplied family and analytic inputs, not the caller's original family or
+estimates from scratch.
+
+The source map is equations (1.16) and (1.18), printed page 6; equations
+(3.14)--(3.18), printed page 34; equation (5.70)'s triangular finite-subset
+algebra on printed page 54; and the zero/positive-time assembly on printed
+page 62.  The module constructs no raw Penrose family, locality result,
+individual equation-(5.79) representation, relabeling naturality, paper
+solution, or global Maxwellian bound.  The public theorem exposes no terminal
+`hzero`, separate `hEmpty`, `B0`, `RepresentationAt`, `ConcreteSigned`, raw
+Penrose, or naturality premise.  It proves neither Proposition 5.18 in full,
+the allowed dependencies of `L` or `Cstar14`, nor Theorem 1.
+
+The source SHA-256 is
+`acd88a6e7cd7848dd9fc40b0fb53fb5717dffaca23662525d2921f750040139e`;
+the file has 467 lines and 22799 bytes, two direct imports in lexical order,
+one public theorem, and nineteen private declarations.  Exactly the public
+theorem enters both registries in source order; all private declarations
+remain absent.
+
+Static integration projects 9,450 build jobs, 794 umbrella modules, 795
+trust-audited Lean files, a 794-module/1,495-edge import DAG, 5,054 axiom
+declarations, 7,207 blueprint declarations, English 16, and links 16 files/11
+local links.  These are pending projections until the root-owned staged full
+verification.

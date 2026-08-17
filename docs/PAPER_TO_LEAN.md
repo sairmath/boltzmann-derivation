@@ -6441,3 +6441,58 @@ has SHA-256
 145 lines and 7069 bytes, two direct imports, one public theorem, and no
 private declaration.  The public theorem enters each declaration registry
 exactly once.
+
+### Canonical exact layer-zero closed-time override
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (1.16) and (1.18), printed page 6; equations (3.14)--(3.18), printed page 34; equation (5.70), printed page 54; and the zero/positive-time assembly on printed page 62 | `Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride` | Maps a supplied positive-time context family to an auxiliary canonical exact layer-zero override, constructs the terminal `Proposition325LayerZeroTruncationMatch` internally, and applies the existing conditional closed-time capstone without a public terminal-match binder. |
+
+The override target is one on the empty finite carrier and the canonical exact
+zero-time correlation on every nonempty carrier.  It changes only the
+zero-time `truncatedCorrelation`, setting it to the exact correlation, and
+the zero-time `cumulant`, setting it to the recursively constructed
+equation-(5.70) coefficient family.  Its paper-label target is therefore the
+original exact correlation at time zero.
+
+`MatchesInitialLaw` and `MatchesOriginalFlow` transport to the mapped data.
+The zero-layer instance of equation (3.15) uses the exact equation-(5.70)
+reconstruction together with equation (3.18); positive layers reuse the
+supplied formula through nonzero layer times.  Equation (3.14) similarly
+uses the nonzero final time implied by `L_positive`.  The complete
+`Proposition325Formulae` and `MainEstimates` are reconstructed for the mapped
+context, and all positive-time analytic inputs transport.  Measurability of
+the two changed fields uses the proved nonzero final- and layer-time
+rewrites.
+
+The public statement retains `d`, `L`, positive `T`, `beta`, `maxwellianA`,
+`Cstar14`, and their six scalar side conditions before the inherited positive
+epsilon threshold.  It then quantifies over the gradient predicate, initial
+density, solution, generated original flow, paper solution, and global
+equation-(1.16) Maxwellian bound.  The same epsilon indexes the supplied and
+mapped context families, the analytic inputs, generated evolution, and
+closed-time conclusion at exponent `paperTheta d`.
+
+This is an auxiliary construction, not a derivation of
+`Proposition325LayerZeroTruncationMatch` for the caller's fixed dependency
+data.  That fixed-data match remains underdetermined by
+`MatchesOriginalFlow`, `Proposition325Formulae`, and `MainEstimates`; no
+equality with the caller's original cumulants is established.  The private
+helpers map a supplied family and analytic inputs rather than constructing
+the caller's original family or estimates from scratch.
+
+The statement exposes no terminal `hzero`, separate `hEmpty`, `B0`,
+`RepresentationAt`, `ConcreteSigned`, raw Penrose, or naturality premise.  It
+constructs no raw Penrose family, locality theorem, individual equation-(5.79)
+representation, paper solution, or global Maxwellian bound, and proves no
+full Proposition 5.18, allowed-dependency result for `L` or `Cstar14`, or
+Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation570CanonicalLayerZeroClosedTimeContextFamily.lean`
+has SHA-256
+`acd88a6e7cd7848dd9fc40b0fb53fb5717dffaca23662525d2921f750040139e`,
+467 lines and 22799 bytes, two direct imports in lexical order, one public
+theorem, and nineteen private declarations.  The public theorem enters both
+declaration registries exactly once in source order; none of the private
+declarations enters either registry.

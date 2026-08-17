@@ -7130,6 +7130,76 @@ The source has 145 lines and 7069 bytes, with two imports, one public theorem,
 and no private declaration.  Exactly that public theorem enters both
 registries once.
 
+## Proposition 5.18 canonical exact layer-zero closed-time override freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation570CanonicalLayerZeroClosedTimeContextFamily.lean`.
+Its direct imports are
+`Proposition518Equation570CanonicalFiniteCorrelationTarget` and
+`Proposition518Equation579RawAggregateClosedTimeContextFamily`, in lexical
+order.  Its sole public declaration is
+
+- `Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride`.
+
+Nineteen private declarations freeze the auxiliary target, mapped dependency
+data, formula transports, mapped estimate context, mapped positive-time
+family, and analytic-input transport.  They are not public declarations.
+
+The target is frozen as one on the empty finite carrier and the canonical
+exact zero-time correlation on each nonempty carrier.  The dependency
+override changes only the time-zero `truncatedCorrelation`, setting it to the
+exact correlation, and the time-zero `cumulant`, setting it to the recursively
+constructed equation-(5.70) family.  No other dependency field changes.
+
+The proof freezes preservation of `MatchesInitialLaw` and
+`MatchesOriginalFlow`.  At layer zero, equation (3.15) is reconstructed from
+equation (5.70) and the supplied equation-(3.18) zero-error identity.  At
+positive layers it is transported through nonzero layer times.  Equation
+(3.14) is transported through the nonzero final time obtained from
+`L_positive`; the rest of `Proposition325Formulae`, including the empty
+cumulant condition, is preserved or reconstructed.  `MainEstimates` is then
+reconstructed for the mapped context.
+
+The positive-time family freeze keeps the original parameters, initial law,
+solution, original flow, and epsilon.  Its analytic-input transport retains
+the positive-time fields; measurability for the changed truncation and
+cumulant fields uses the nonzero final- and layer-time rewrites.  The mapped
+family supplies `Proposition325LayerZeroTruncationMatch` at every context and
+therefore at the terminal context consumed by the imported capstone.
+
+The public statement freezes the same fixed scalar conditions, paper
+solution, and global equation-(1.16) Maxwellian premise as that conditional
+capstone, followed by one inherited positive epsilon threshold.  It accepts a
+supplied context family and analytic inputs, but no terminal `hzero`, and
+concludes the exact `paperTheta d` correlation-error bound at every real time
+in `[0,T]`.  The supplied and mapped families, analytic estimates, generated
+evolution, and conclusion all use the same epsilon.
+
+No match for the caller's fixed original dependency data is frozen.  That
+match remains underdetermined by `MatchesOriginalFlow`,
+`Proposition325Formulae`, and `MainEstimates`; the construction instead
+freezes new auxiliary zero-time fields and no equality with the caller's
+original cumulants.  The private maps consume a supplied family and analytic
+inputs and do not construct the caller's original family or estimates from
+scratch.
+
+The source map is equations (1.16) and (1.18), printed page 6; equations
+(3.14)--(3.18), printed page 34; the triangular equation-(5.70) construction
+on printed page 54; and the zero/positive-time split on printed page 62.  No
+raw Penrose family, locality result, individual equation-(5.79)
+`RepresentationAt`, relabeling naturality, paper solution, or global
+Maxwellian bound is frozen.  The public API freezes no separate `hEmpty`,
+`B0`, global `ConcreteSigned`, raw Penrose, or naturality premise.  No full
+Proposition 5.18, allowed dependency result for `L` or `Cstar14`, or Theorem 1
+is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`acd88a6e7cd7848dd9fc40b0fb53fb5717dffaca23662525d2921f750040139e`.
+The source has 467 lines and 22799 bytes, with two direct imports, one public
+theorem, and nineteen private declarations.  Exactly the public theorem
+enters both registries once in source order; all private declarations remain
+absent.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

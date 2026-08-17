@@ -8662,3 +8662,77 @@ The authoritative source SHA-256 is
 the file has 145 lines and 7069 bytes, two direct imports, one public theorem,
 and no private declaration.  Exactly that public theorem enters both
 registries once.
+
+## Canonical exact layer-zero closed-time override assumptions
+
+`Proposition518Equation570CanonicalLayerZeroClosedTimeContextFamily`
+directly imports
+`Proposition518Equation570CanonicalFiniteCorrelationTarget` and
+`Proposition518Equation579RawAggregateClosedTimeContextFamily`, in lexical
+order.  Its sole public declaration is
+`exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride`.
+Nineteen private definitions and theorems implement the override and its
+transport; none is part of the public API.
+
+For each supplied positive-time context, the private construction first
+chooses an equation-(5.70) finite-carrier target.  Its value is one on the
+empty carrier and the canonical exact zero-time correlation target on every
+nonempty carrier.  Hence its value on a nonempty paper particle-label set is
+the supplied exact correlation at time zero.  The mapped dependency package
+changes only two zero-time fields: `truncatedCorrelation` is set to the exact
+correlation, and `cumulant` is set to
+`equation570CumulantFamilyOfCorrelation (data.fA 0)` of that target.  All
+other dependency fields are retained.
+
+The mapped package preserves `MatchesInitialLaw` and `MatchesOriginalFlow`.
+At layer zero, equation (3.15) follows from the equation-(5.70) reconstruction
+and the supplied equation-(3.18) zero-error identity.  At positive layers the
+old equation (3.15) is reused through the nonzero layer time.  Equation (3.14)
+is transported through the nonzero final time supplied by `L_positive`, and
+the remaining formulae, including the empty-cumulant condition, are
+transported or reconstructed.  This yields the full
+`Proposition325Formulae`, then `MainEstimates`, for the mapped context.
+
+The private family map retains the original parameters, initial law,
+solution, original flow, epsilon, and positive-time contexts while replacing
+their dependency data by this override.  Its analytic-input map reconstructs
+`MainEstimates`; the two changed fields use proved nonzero final- and
+layer-time rewrites for their positive-time measurability obligations.  The
+other positive-time inputs transport directly.  Every mapped context now has
+a constructed `Proposition325LayerZeroTruncationMatch`.
+
+The public theorem has the same fixed scalar and solution premises as the
+conditional terminal-match capstone and inherits its positive epsilon
+threshold.  Given any supplied `PositiveTimeContextFamily` and
+`PositiveTimeAnalyticInputs`, it applies that capstone to the mapped family
+and its internally constructed terminal match.  The same epsilon indexes the
+supplied family, mapped family, analytic estimates, generated evolution, and
+conclusion.  The global equation-(1.16) `maxwellianEssSupBound` remains an
+explicit premise, and the result retains the exact `paperTheta d` exponent
+for every real time in `[0,T]`.
+
+For the caller's fixed dependency data, `MatchesOriginalFlow`,
+`Proposition325Formulae`, and `MainEstimates` still do not determine
+`Proposition325LayerZeroTruncationMatch`.  The theorem constructs an auxiliary
+override rather than proving the match for the original package, and proves
+no equality between the recursively constructed coefficients and the
+caller's original cumulants.  The private helpers map a supplied family and
+its supplied analytic inputs; they do not construct the caller's original
+family, `MainEstimates`, or analytic estimates from scratch.
+
+The source map is equations (1.16) and (1.18), printed page 6; equations
+(3.14)--(3.18), printed page 34; the triangular equation-(5.70) algebra on
+printed page 54; and the zero/positive-time assembly on printed page 62.  The
+module constructs no raw Penrose family, locality statement, individual
+equation-(5.79) representation, relabeling naturality, paper solution, or
+global Maxwellian bound.  The public theorem exposes no terminal `hzero`,
+separate `hEmpty`, `B0`, `RepresentationAt`, `ConcreteSigned`, raw Penrose,
+or naturality premise.  It proves neither Proposition 5.18 in full, the
+allowed dependencies of `L` or `Cstar14`, nor Theorem 1.
+
+The authoritative source SHA-256 is
+`acd88a6e7cd7848dd9fc40b0fb53fb5717dffaca23662525d2921f750040139e`;
+the file has 467 lines and 22799 bytes, two direct imports, one public theorem,
+and nineteen private declarations.  Exactly the public theorem enters both
+registries once, in source order; all nineteen private declarations remain
+absent.
