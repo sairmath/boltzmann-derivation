@@ -16210,3 +16210,40 @@ descends from clean verified commit
 axiom declarations, 7,139 blueprint declarations, English 16, and links 16
 files/11 local links.  They remain projections until the root-owned staged
 full verification.
+
+## 2026-08-16: the nonempty raw Penrose identity reaches the zero-time rate
+
+Added
+`Boltzmann/Main/Proposition518Equation579NonemptyPenroseFiberZeroTimeRate.lean`.
+A private adapter specializes the supplied nonempty raw Penrose-fiber identity
+to the current sector and composes it, target by target, with the committed
+pointwise finite factorization.  The result is exactly the canonical nonempty
+`RepresentationAt` family required by the selected-forest endpoint.  No
+empty-target normalization or global concrete-signed representation is used.
+
+The first public theorem retains the fixed `d`, `L`, finite `rho`, and target
+exponent dependencies of the all-target zero-time rate.  It derives
+`s <= A 0` internally from the logarithmic cap and dimension compatibility,
+then supplies the private representation family at the same epsilon.  The
+second theorem derives the finite density cap from a supplied paper solution
+and equation-(1.16) Maxwellian bound; the nonempty raw identity remains an
+explicit premise.
+
+The source map is equations (1.16) and (1.18), printed page 6, equations
+(3.15)--(3.16) and (3.18), printed page 34, equations (5.76)--(5.77) and
+(5.79), printed page 55, the corrected route toward equations
+(5.81)--(5.82), printed page 56, and Step 5 on printed page 62.  No all-forest
+identification, full equation (5.79), printed equation (5.81), complete
+equation (5.82), Proposition 5.18, `B0`, positive-time estimate, target
+positivity, uniform-in-`rho` threshold, or Theorem 1 is claimed.
+
+The authoritative source SHA-256 is
+`4790572ad9e954673e54f8c6967535c71bdffa751887be56cfd64f591b6e5630`;
+the file has 197 lines and 9996 bytes, two imports, two public theorems, and
+one private theorem.  This pending exact-nine-path unstaged integration
+descends from clean verified commit
+`3645e18161f1b6dbba75b9131d5a74d51312dbfb`.  Projected counts are build
+9,432, umbrella 776, trust 777, DAG 776 modules/1,466 internal edges, 4,988
+axiom declarations, 7,141 blueprint declarations, English 16, and links 16
+files/11 local links.  They remain projections until the root-owned staged
+full verification.

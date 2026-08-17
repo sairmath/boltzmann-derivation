@@ -14,32 +14,33 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-nine-path staged integration descends directly from clean
-verified predecessor
-`80083d045d9fc1caa6e2e1daaabf943c3550d78b`
-(`Prove the selected forest zero-time rate`).  It adds one source and its
+The current exact-nine-path staged integration descends directly
+from clean verified predecessor
+`3645e18161f1b6dbba75b9131d5a74d51312dbfb`
+(`Expose the Penrose fiber cumulant boundary`).  It adds one source and its
 umbrella import, updates both declaration registries and the four English
 ledgers, and updates this handoff.  The index contains exactly those nine
 paths, the working tree is clean, and no checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579PenroseFiberCumulantRepresentationBoundary.lean`,
+`Boltzmann/Main/Proposition518Equation579NonemptyPenroseFiberZeroTimeRate.lean`,
 SHA-256
-`99ba71191602ce9524772818d016aed7344e45be63f659d208530265069caa59`,
-216 lines and 10696 bytes.  Its exact direct imports, in lexical order, are
-the `H0`-filtered real-coefficient series module and the concrete-signed
-`H0` cumulant boundary.  It has seven public declarations and no private
-declaration.  The public names enter both registries in source order.
+`4790572ad9e954673e54f8c6967535c71bdffa751887be56cfd64f591b6e5630`,
+197 lines and 9996 bytes.  Its exact direct imports, in lexical order, are
+the all-`H0` selected-forest zero-time rate and the Penrose-fiber cumulant
+representation boundary.  It has two public theorems and one private theorem.
+The two public names enter both registries in source order; the private name
+enters neither registry.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,431 build jobs;
-- 775 umbrella modules and 776 trust-audited Lean files;
-- a 775-module/1,464-internal-edge import DAG;
-- 4,986 axiom-audited declarations using only `Classical.choice`,
+- 9,432 build jobs;
+- 776 umbrella modules and 777 trust-audited Lean files;
+- a 776-module/1,466-internal-edge import DAG;
+- 4,988 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,139 blueprint declarations;
+- 7,141 blueprint declarations;
 - the English check on 16 files;
 - and the documentation-link check on 16 files and 11 local links.
 
@@ -51,36 +52,33 @@ second full verification merely to reproduce these measurements.
 
 ### Current Proposition-5.18 frontier
 
-The new source defines the literal signed graph sum inside each certified
-Penrose fiber from equations (5.76)--(5.77), retaining the concrete unordered
-carrier, canonical `H0` filter, actual target-dependent ambient coefficient,
-signs, events, and full configuration.  The finite Penrose-fiber theorem
-proves pointwise that this raw expression is exactly the existing canonical
-signed ambient-series sum.
+The private adapter specializes a supplied nonempty raw Penrose-fiber
+cumulant identity to the current sector and composes it target by target with
+the committed pointwise raw-to-canonical equality.  It thereby supplies the
+exact nonempty `RepresentationAt` family required by the selected-forest
+endpoint.  It neither assumes nor proves an empty-target normalization or a
+global concrete-signed representation.
 
-The missing numerical source identity is now named without circularity:
-the actual restricted initial cumulant must equal the raw fiber graph sum
-almost everywhere for each admissible sector and target.  This global raw
-predicate is exactly equivalent to the historical global concrete-signed
-predicate.  A second exact equivalence splits it into the nonempty-target
-identity used by the selected-forest zero-time rate and a separate empty-
-target normalization.
+The first public theorem preserves the fixed `d`, `L`, finite `rho`, target
+exponent, and same-epsilon dependencies of the all-`H0` zero-time rate.  It
+derives `s <= A 0` from the logarithmic cap and dimension compatibility, then
+uses the private adapter without changing the representation carrier.  The
+second theorem preserves those dependencies while deriving the finite
+density cap from a supplied paper solution and equation-(1.16) Maxwellian
+bound.  The nonempty raw identity remains an explicit premise in both
+endpoints.
 
-The next premise-removing milestone is a construction of the nonempty raw
-source identity.  Equation (3.15) and the zero-layer equation-(3.18) clause
-control only the complete aggregate and its error; equation (3.16) identifies
-only `f^A(0)`; and the exact-Clause-C records have geometric bridge and forest
-data but no numerical cumulant equality.  None may be used to infer an
-individual target identity.  The empty normalization is not needed by the
-selected-forest consumer and must not be smuggled into the nonempty source
-family.
-
-The source map is equations (5.76)--(5.77) and the equation-(5.79) regrouping,
-printed page 55, corrected conservatively toward equations (5.81)--(5.82),
-printed page 56.  The Lean rooted-selection range is not identified with all
-paper forests.  No declaration constructs the representation, reverses an
-aggregate equality, or proves full equation (5.79), printed equation (5.81),
-complete equation (5.82), Proposition 5.18, `B0`, or Theorem 1.
+The source map is equations (1.16) and (1.18), printed page 6, equations
+(3.15)--(3.16) and (3.18), printed page 34, equations (5.76)--(5.77) and
+(5.79), printed page 55, the corrected route toward equations (5.81)--(5.82),
+printed page 56, and Step 5 on printed page 62.  The Lean rooted-selection
+range is not identified with all paper forests.  No declaration constructs
+the supplied nonempty raw identity, adds an empty normalization or global
+concrete-signed obligation, proves an all-forest identification, the
+`L1 ∪ L2` endpoint, full equation (5.78), full equation (5.79), printed
+equation (5.81), complete equation (5.82), Proposition 5.18, `B0`, a
+positive-time estimate, target positivity, a uniform-in-`rho` threshold, or
+Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

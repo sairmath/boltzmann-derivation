@@ -6308,6 +6308,47 @@ The source has 216 lines and 10696 bytes, with two imports, seven public
 declarations, and no private declaration.  Exactly the public seven enter
 both registries in source order.
 
+## Proposition 5.18 nonempty raw Penrose-fiber generated zero-time rate
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579NonemptyPenroseFiberZeroTimeRate.lean`.
+Its exact direct imports, in lexical order, are the all-target selected-forest
+zero-time rate and the raw Penrose-fiber representation boundary.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_of_allH0SelectedForest_of_nonemptyPenroseFiber_fixedScales`;
+- `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_of_allH0SelectedForest_of_nonemptyPenroseFiber_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales`.
+
+The sole private theorem freezes the internal conversion from the supplied
+nonempty raw identity at one admissible sector to the canonical nonempty
+`RepresentationAt` family.  It uses the public pointwise Penrose-fiber
+factorization only in the forward direction.  No empty normalization or
+global concrete-signed predicate enters either public signature.
+
+The first public signature fixes `d`, `L`, finite `rho`, `2 <= d`,
+`targetRate`, and both strict exponent bounds before the positive threshold.
+All parameters, structural identities, the supplied nonempty raw
+representation, sector and logarithmic cap, and AE density bound remain
+after it at the same epsilon.  The second signature replaces fixed `rho` by
+fixed `beta` and `A`; final time, paper solution, Maxwellian bound, raw
+representation, and sector remain after the threshold.
+
+The source map is equations (1.16) and (1.18), printed page 6, equations
+(3.15)--(3.16) and (3.18), printed page 34, equations (5.76)--(5.77) and
+(5.79), printed page 55, the corrected route toward equations
+(5.81)--(5.82), printed page 56, and Step 5 on printed page 62.  The source
+does not freeze a construction of the nonempty raw identity, an all-forest
+identification, full equation (5.78), full equation (5.79), printed equation
+(5.81), complete equation (5.82), Proposition 5.18, `B0`, a positive-time
+estimate, target positivity, a uniform-in-`rho` threshold, or Theorem 1.
+
+Review evidence dated 2026-08-16 is SHA-256
+`4790572ad9e954673e54f8c6967535c71bdffa751887be56cfd64f591b6e5630`.
+The source has 197 lines and 9996 bytes, with two imports, two public theorems,
+and one private theorem.  Exactly the public two enter both registries in
+source order; the private theorem enters neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
