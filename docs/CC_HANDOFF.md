@@ -16,34 +16,33 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`052a95e10da38d0c25b7c7eab2353c73fc4a88ae`
-(`Integrate selected forest local mass bounds`).  The authoritative source
-and its eight integration companions form an exact staged verified checkpoint.
-No current checkpoint commit exists.
+`3c792837bc8e3e89d5e730c61f9d52abb57204fc`
+(`Retain selected forest branch powers before absorption`).  The authoritative
+source and its eight integration companions form an exact staged verified
+checkpoint.  No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestPreAbsorption.lean`,
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestPreAbsorptionThreshold.lean`,
 SHA-256
-`a0954599e4471fef78bcd5f55bc606605b6a107d01baadef0a84a81ba9354232`,
-570 lines and 26022 bytes.  Its sole direct import is the selected-forest
-local-mass module; the equation-(3.16) bridge is available through that
-module's existing dependency closure.
+`2e94e71fbde19d5d04055f1f743e0243724d5f3405eab6a1aa31026398e6d747`,
+155 lines and 7678 bytes.  Its two direct imports, in order, are the production
+pre-absorption core and the spatial-density/log-range threshold module.
 
-It has six public declarations and three private declarations.  Exactly the
-six public names enter the declaration and axiom registries in source order;
-the private helpers remain absent.  The other checkpoint paths are the
+It has two public theorems and no private declaration.  Exactly the two public
+names enter the declaration and axiom registries in source order.  The other
+checkpoint paths are the
 generated umbrella, those two registries, the four chronological documentation
 ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,420 build jobs;
-- 764 umbrella modules and 765 trust-audited Lean files;
-- a 764-module/1,442-internal-edge import DAG;
-- 4,947 axiom-audited declarations using only
+- 9,421 build jobs;
+- 765 umbrella modules and 766 trust-audited Lean files;
+- a 765-module/1,444-internal-edge import DAG;
+- 4,949 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,100 blueprint declarations;
+- 7,102 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -55,24 +54,21 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-Under equation (3.16), the corrected local coefficient at the explicit Lean
-choice `H = H0` is the finite real `f^A(0)` tensor times the native coverage
-coefficient's `toReal`.  This does not identify the paper's unsubscripted `H`
-with `H0`.
+The fixed dimension, scale, finite `rho`, dimension inequality, and
+`rho != top` precede the positive threshold.  Parameters, data, the
+logarithmic particle range, dependent retained carriers, and the supplied
+spatial-density bound follow it.  Equation (3.16) is required only by the
+first theorem, which exposes the real `f^A(0)` tensor.
 
-For every exact retained `H1,F` branch, a supplied equation-(5.80) coverage
-power and `AESpatialDensityBound` feed the selected-forest local-mass theorem.
-The same `parameters.epsilon` occurs in every factor.  The resulting mixed
-coverage and selected-edge powers lift only termwise through the two finite
-dependent sums.
+One `parameters.epsilon` feeds the coverage threshold, native coefficient,
+selected-close product, and local-mass power.  The aggregate theorem lifts
+only termwise through the finite dependent sums and retains the mixed powers.
 
 The source map is equation (3.16), printed page 34; equations (5.79)--(5.80),
-printed page 55; and only the pre-absorption route toward equations
-(5.81)--(5.82), printed page 56.  The aggregate is a sum of individual
-`lintegral` values, not an integral of a finite sum.  No complete-integrand
-measurability, integrability, sum-integral interchange, uniform exponent,
-output count, scalar absorption, rate, full equation (5.82), Proposition 5.18,
-or Theorem 1 is constructed or proved.
+printed page 55; and the route toward equations (5.81)--(5.82), printed page
+56.  No uniform exponent, output count, scalar absorption, rate, complete-
+integrand measurability or integrability, sum-integral interchange, full
+equation (5.82), Proposition 5.18, or Theorem 1 is constructed or proved.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

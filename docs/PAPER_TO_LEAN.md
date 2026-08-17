@@ -5617,3 +5617,29 @@ is frozen at 570 lines and 26022 bytes with SHA-256
 Its sole direct import is the selected-forest local-mass module.  It has six
 public and three private declarations; exactly the six public names enter both
 registries in source order.
+
+### Fixed-scale selected-forest pre-absorption threshold
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (3.16), printed page 34, with equations (5.79)--(5.80), printed page 55 | `Boltzmann.Main.exists_pos_lintegral_equation579H0FAZeroTensor_mul_coverage_mul_selectedClose_le_fixedScales` | Fixes `d,L,rho` before `epsilon0`, uses equation (3.16) only for the real `f^A(0)` tensor, and discharges one exact retained branch's native coverage premise at the same epsilon. |
+| The finite retained sums toward equations (5.81)--(5.82), printed page 56 | `Boltzmann.Main.exists_pos_equation579H0SelectedPreAbsorptionIntegralSum_le_mixedPowerSum_fixedScales` | Uses the same threshold for every dependent `H1,F` branch and lifts the termwise estimates through the literal finite sums. |
+
+The threshold depends on fixed `d`, `L`, and finite `rho`; the parameters,
+data, logarithmic particle range, carriers, and supplied spatial-density bound
+occur later.  `h316` belongs only to the first theorem.  Both conclusions use
+one `parameters.epsilon` and retain the separate branchwise exponents.
+
+No uniform exponent, output count, scalar absorption, rate, full-integrand
+measurability or integrability, sum-integral interchange, full equation
+(5.79), printed equation (5.81), complete equation (5.82), Proposition 5.18,
+or Theorem 1 is obtained.
+
+The source
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestPreAbsorptionThreshold.lean`
+is frozen at 155 lines and 7678 bytes with SHA-256
+`2e94e71fbde19d5d04055f1f743e0243724d5f3405eab6a1aa31026398e6d747`.
+Its two direct imports are the production pre-absorption core and the
+spatial-density/log-range threshold module.  It has two public theorems and
+no private declaration; both public names enter both registries in source
+order.

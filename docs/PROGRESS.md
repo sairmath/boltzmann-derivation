@@ -15715,3 +15715,39 @@ counts are 9,420 build jobs, 764 umbrella modules, 765 trust-audited Lean
 files, a 764-module/1,442-internal-edge DAG, 4,947 axiom declarations, and
 7,100 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: discharge selected-forest coverage at fixed scales
+
+The new Main source
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestPreAbsorptionThreshold.lean`
+composes the pre-absorption core with the corrected-coverage spatial-density
+logarithmic-range threshold.
+
+Dimension `d`, scale `L`, finite `rho`, `2 <= d`, and `rho != top` are fixed
+before the positive `epsilon0`.  Parameters, data, the logarithmic particle
+range, exact dependent retained branches, and the supplied
+`AESpatialDensityBound` remain later inputs.  Equation (3.16) is required only
+by the theorem exposing the real `f^A(0)` tensor; the finite aggregate theorem
+stays in the corrected local-coefficient representation.
+
+One `parameters.epsilon` is shared by the coverage threshold, native
+coefficient, selected-close factor, and local-mass power.  The branchwise
+inequalities lift only termwise through the finite `H1,F` sums and retain the
+mixed exponents.  No uniform exponent, output count, scalar absorption, rate,
+complete-integrand measurability or integrability, sum-integral interchange,
+full equation (5.82), Proposition 5.18, or Theorem 1 is supplied.
+
+The source map is equation (3.16), printed page 34; equations (5.79)--(5.80),
+printed page 55; and the route toward equations (5.81)--(5.82), printed page
+56.  The source SHA-256 is
+`2e94e71fbde19d5d04055f1f743e0243724d5f3405eab6a1aa31026398e6d747`;
+the file has 155 lines and 7678 bytes, two direct imports, two public theorems,
+and no private declaration.  Both public names enter both registries in source
+order.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `3c792837bc8e3e89d5e730c61f9d52abb57204fc`.  Its projected
+counts are 9,421 build jobs, 765 umbrella modules, 766 trust-audited Lean
+files, a 765-module/1,444-internal-edge DAG, 4,949 axiom declarations, and
+7,102 blueprint declarations.  These remain projections until the root-owned
+staged full verification.
