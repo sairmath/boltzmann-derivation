@@ -15892,3 +15892,44 @@ Its projected counts are 9,424 build jobs, 768 umbrella modules, 769
 trust-audited Lean files, a 768-module/1,450-internal-edge DAG, 4,960 axiom
 declarations, and 7,113 blueprint declarations.  These remain projections
 until the root-owned staged full verification.
+
+## 2026-08-16: compose the selected-forest integral and rate thresholds
+
+The new Main source
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestRateThreshold.lean`
+composes the fixed-scale retained integral-sum theorem with the committed
+mixed-power epsilon-rate theorem.
+
+The fixed inputs `d`, `L`, finite `rho`, `2 <= d`, `targetRate`, and its
+strict upper bounds by `initialLinkUpsilon d` and `d` precede the existential
+positive threshold.  Parameters, dependencies, logarithmically capped `s`,
+literal nonempty `H0`, and the supplied `AESpatialDensityBound` remain later
+inputs.  Taking the minimum of the two predecessor thresholds preserves one
+identical `parameters.epsilon` and proves only the forward chain
+
+```text
+integralSum data H0
+  <= mixedPowerSum data H0 rho
+  <= ofReal (parameters.epsilon^targetRate).
+```
+
+The first term is still the finite sum of individual branch `lintegral`
+values.  No aggregate-to-termwise reversal, sum--integral interchange,
+spatial-density construction, outer `H0` sum, or cumulant representation is
+introduced.  Since `0 < targetRate` is not required, decay needs an extra
+caller premise.  Printed equation (5.81), complete equation (5.82),
+Proposition 5.18, and Theorem 1 remain unproved.
+
+The source map is equations (5.77)--(5.80), printed page 55, the corrected
+route toward equations (5.81)--(5.82), printed page 56, and the page-62
+logarithmic-power and finite-sum absorbers.  The source SHA-256 is
+`d96d0844a0e6a9c1d368a77205d7a3de27cafccf7d1b3c4ee14f329b6d937f9d`;
+the file has 97 lines and 4496 bytes, two direct imports, one public theorem,
+and no private declaration.
+
+This pending exact-nine-path unstaged working-tree integration descends from
+clean verified commit `42a4dc8c1bc8858f83fddae16981700f36ad858f`.
+Its projected counts are 9,425 build jobs, 769 umbrella modules, 770
+trust-audited Lean files, a 769-module/1,452-internal-edge DAG, 4,961 axiom
+declarations, and 7,114 blueprint declarations.  These remain projections
+until the root-owned staged full verification.

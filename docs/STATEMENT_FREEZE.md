@@ -6006,6 +6006,59 @@ The source is 218 lines and 9980 bytes, with three imports, two public
 theorems, and two private theorems.  Exactly the two public names enter both
 registries in source order; both private bridge helpers remain absent.
 
+## Proposition 5.18 fixed-scale selected-forest integral-sum epsilon power
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestRateThreshold.lean`.
+Its exact direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579H0SelectedForestMixedPowerRate`
+and
+`Boltzmann.Main.Proposition518Equation579H0SelectedForestPreAbsorptionThreshold`.
+
+Its sole public declaration is
+
+- `Boltzmann.Main.exists_pos_equation579H0SelectedPreAbsorptionIntegralSum_le_epsilonPower_fixedScales`.
+
+The signature freezes the dependency order
+
+```text
+d, L, rho, 2 <= d, rho != top,
+targetRate < initialLinkUpsilon d,
+targetRate < d
+  -> exists epsilon0 > 0,
+       forall compatible parameters with parameters.L = L
+         and parameters.epsilon <= epsilon0,
+       forall data and s with s <= |log parameters.epsilon|,
+       forall nonempty H0 and supplied AESpatialDensityBound, ...
+```
+
+The theorem freezes the minimum of the two predecessor thresholds and the
+forward chain
+
+```text
+equation579H0SelectedPreAbsorptionIntegralSum data H0
+  <= equation579H0SelectedPreAbsorptionMixedPowerSum data H0 rho
+  <= ofReal (parameters.epsilon^targetRate).
+```
+
+The same `parameters.epsilon` appears in both predecessor applications and
+the conclusion.  The exact dependent carriers and retained filters are not
+changed, and the first expression remains a finite sum of individual
+`lintegral` values.
+
+The source map is equations (5.77)--(5.80), printed page 55, the corrected
+route toward equations (5.81)--(5.82), printed page 56, and the page-62
+logarithmic-power and finite-sum absorbers.  No target positivity, decay,
+aggregate-to-termwise inference, sum--integral interchange, spatial-density
+construction, outer `H0` sum, cumulant representation, printed equation
+(5.81), complete equation (5.82), Proposition 5.18, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is SHA-256
+`d96d0844a0e6a9c1d368a77205d7a3de27cafccf7d1b3c4ee14f329b6d937f9d`.
+The source is 97 lines and 4496 bytes, with two imports, one public theorem,
+and no private declaration.  The public name enters both registries exactly
+once.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

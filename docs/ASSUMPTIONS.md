@@ -7522,3 +7522,44 @@ The source SHA-256 is
 `9d976f57cd0b7faf80349534d6add0e8ff10738164607cb968e0eac42a8daf6f`;
 the file has 218 lines and 9980 bytes, three direct imports, two public
 theorems, and two private theorems.
+
+## The fixed-scale retained integral sum inherits the epsilon-power bound
+
+The sole public theorem in
+`Proposition518Equation579H0SelectedForestRateThreshold` composes the
+fixed-scale pre-absorption integral estimate with the exact mixed-power rate.
+There are no private declarations.  Its direct imports, in order, are the
+selected-forest mixed-power-rate module and the Main pre-absorption-threshold
+module.
+
+Dimension `d`, scale `L`, finite density factor `rho`, `2 <= d`,
+`rho != top`, `targetRate`, and the strict inequalities
+`targetRate < initialLinkUpsilon d` and `targetRate < d` are fixed before the
+existential positive threshold.  Parameters, dimension compatibility,
+`parameters.L = L`, the threshold comparison, dependencies, the logarithmic
+particle cap, literal nonempty `H0`, and the supplied `AESpatialDensityBound`
+occur later.
+
+The proof takes the minimum of the two positive predecessor thresholds and
+uses the same `parameters.epsilon` in both comparisons.  It chains only
+
+```text
+equation579H0SelectedPreAbsorptionIntegralSum data H0
+  <= equation579H0SelectedPreAbsorptionMixedPowerSum data H0 rho
+  <= ofReal (parameters.epsilon^targetRate).
+```
+
+Thus the exact dependent branch filters and finite sum of individual
+`lintegral` values are unchanged.  No aggregate bound is reversed, and no
+sum--integral interchange is asserted.  The spatial-density bound remains a
+premise.  Positivity of `targetRate` is not assumed, so decay requires an
+additional caller fact.  No outer `H0` sum, cumulant representation, printed
+equation (5.81), complete equation (5.82), Proposition 5.18, or Theorem 1 is
+proved.
+
+The source map is equations (5.77)--(5.80), printed page 55, the corrected
+route toward equations (5.81)--(5.82), printed page 56, and the imported
+page-62 logarithmic-power and finite-sum absorbers.  The source SHA-256 is
+`d96d0844a0e6a9c1d368a77205d7a3de27cafccf7d1b3c4ee14f329b6d937f9d`;
+the file has 97 lines and 4496 bytes, two direct imports, one public theorem,
+and no private declaration.
