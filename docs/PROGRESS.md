@@ -16318,3 +16318,45 @@ Static integration checks project 9,434 build jobs, 778 umbrella modules,
 declarations, 7,152 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-16: equation-(5.70) coefficients enter a dependency package
+
+Added
+`Boltzmann/Main/Proposition518Equation570CumulantDependencyOverride.lean`.
+The module replaces only the zero-time cumulant field of a supplied
+`Proposition325Dependencies` package by the unrestricted triangular family.
+It exposes exact time-zero and nonzero-time equalities.  Initial-law and flow
+matches, equation (3.16), equation (3.18), and the layer-zero truncation match
+are definitionally unchanged.
+
+Equation (3.15) is deliberately not claimed automatically.  Given the
+original equation-(3.15) theorem, the new theorem proves an exact iff: on
+every full canonical paper carrier `[s]`, for `1 <= s <= A 0`, the supplied
+target must equal the original complete layer-zero cumulant expansion.  This
+does not identify subset coefficients, supply reindexing coherence, or infer
+the empty case.  Empty normalization is recovered only from the separate
+premise that the supplied empty target is one.
+
+The final public constructor consumes a supplied target and raw family,
+bounded `hraw` for every `Q.card <= A 0`, and admissible nonempty `hlift` with
+`1 <= s <= A 0`.  It returns the existing bounded equation-(5.70) Penrose
+construction for the overridden package.  The raw graph expression is
+unchanged because the override changes only the cumulant field.
+
+The source map is equations (3.15)--(3.18), printed page 34; equation (5.70),
+printed page 54; and equations (5.74)--(5.79), printed page 55.  No target,
+raw family, bounded expansion, lift, locality theorem, all-forest range,
+unconditional full equation (5.79), printed equation (5.81), complete
+equation (5.82), Proposition 5.18, rate, or Theorem 1 is constructed.
+
+The source SHA-256 is
+`9672c971b7debbefb54bc06b41197cf109c0f0a30f37ad48f724216c5e19db2e`;
+the file has 284 lines and 13549 bytes, with one direct import, eleven public
+declarations, and one private theorem.  Exactly the public eleven enter both
+registries in source order; the private time-index helper enters neither.
+
+Static integration checks project 9,435 build jobs, 779 umbrella modules,
+780 trust-audited Lean files, a 779-module/1,469-edge DAG, 5,010 axiom
+declarations, 7,163 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.

@@ -7929,3 +7929,44 @@ The authoritative source SHA-256 is
 `90dd49de2e7fc1413d366214042eb554484f336920f35f6a28051a42636c1a09`;
 the file has 195 lines and 8234 bytes, one direct import, four public
 declarations, and five private declarations.
+
+## Equation-(5.70) cumulant dependency override assumptions
+
+`Proposition518Equation570CumulantDependencyOverride` has the sole direct
+import `Proposition518Equation570CumulantFamilyConstructor`.  Its eleven
+public declarations replace only the zero-time cumulant field of a supplied
+`Proposition325Dependencies` package, expose the exact zero/nonzero behavior,
+transport the unchanged structural predicates, characterize equation (3.15),
+and build the bounded Penrose construction.  The one time-index helper remains
+private and does not enter either public registry.
+
+The target coefficient family is supplied on every finite carrier.  Under an
+original equation-(3.15) proof, the overridden package satisfies equation
+(3.15) exactly when the target on each complete canonical paper carrier
+`paperParticleLabelSet s`, for `1 <= s <= A 0`, equals the original complete
+layer-zero cumulant expansion.  This iff does not identify individual subset
+coefficients, prove a relabeling or reindexing law, or infer the empty-carrier
+case.  The empty-cumulant convention instead requires the separate supplied
+condition that the target on the empty carrier is one.
+
+The initial-law and original-flow matches, equation (3.16), equation (3.18),
+and the layer-zero truncation match are unchanged because the override changes
+no field used by those predicates.  The module intentionally exposes no
+equation-(3.17) transport theorem; its public nonzero-time equality is only the
+underlying positive-time fact.
+
+The terminal constructor additionally takes a supplied raw family, a bounded
+expansion proof `hraw` for every `Q.card <= A 0`, and a supplied nonempty
+ambient lift `hlift` with `1 <= s`, `s <= A 0`, and `H0.Nonempty`.  It does not
+construct the target, raw family, bounded equality, or lift from the initial
+law, an Ursell object, Definition 4.8, or the flow.  It proves no locality,
+all-paper-forest identification, unconditional full equation (5.79), printed
+equation (5.81), complete equation (5.82), Proposition 5.18, rate, or Theorem
+1.
+
+The source map is equations (3.15)--(3.18), printed page 34; equation (5.70),
+printed page 54; and equations (5.74)--(5.79), printed page 55.  The
+authoritative source SHA-256 is
+`9672c971b7debbefb54bc06b41197cf109c0f0a30f37ad48f724216c5e19db2e`;
+the file has 284 lines and 13549 bytes, one direct import, eleven public
+declarations, and one private theorem.
