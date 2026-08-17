@@ -16750,3 +16750,47 @@ Static integration checks project 9,444 build jobs, 788 umbrella modules,
 declarations, 7,196 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-17: normalize the empty equation-(5.79) Penrose fiber
+
+Added
+`Boltzmann/Main/Proposition518Equation579EmptyPenroseFiberNormalization.lean`.
+Its first public theorem proves, pointwise for arbitrary `d`, `s`, data,
+configuration, and `H0` with empty value, that the raw filtered Penrose-fiber
+graph sum is exactly one.  It has no sector-cap or dimension premise and
+requires no equation-(3.15), equation-(3.16), initial-law match, aggregate
+representation, or empty-cumulant convention.
+
+The proof is structural.  The empty candidate forces `H1` and the selected
+support to be empty; reachability preservation forces the input graph to be
+empty; equation (5.20) makes all possible edges forbidden; and the unique
+empty output has multiplier one.  The empty tensor, external indicator, and
+retained-to-tail coverage product are one.  The residual grand-canonical
+series is exactly the partition series and cancels its inverse, using only
+the positive diameter and normalized density already stored in the records.
+
+The second public theorem consumes exactly
+`Proposition325EmptyCumulant data` and combines the raw pointwise identity
+with the equation-(3.15) convention `E_empty = 1`.  It thereby constructs the
+historical capped, almost-everywhere
+`Proposition518Equation579EmptyPenroseFiberCumulantNormalization data`
+predicate.  This hypothesis is not needed by the raw theorem itself.
+
+No nonempty individual-`H0` representation is proved, and no summand is
+inferred from the aggregate representation or recovered by aggregate
+inversion.  No all-target or nonempty termwise equation (5.79), equation
+(5.81), equation (5.82), Proposition 5.18, zero-time or positive-time rate,
+or Theorem 1 follows.  The source map is equations (5.76)--(5.79), printed
+page 55, and the empty convention in equation (3.15), printed page 34.
+
+The source SHA-256 is
+`61c0118a2a1980b59076d7f207bb6be9ddf3e227b8f67c75154a4ca3f4afc6ce`;
+the file has 475 lines and 21176 bytes, two irredundant direct imports, two
+public theorems, and 13 private declarations.  Exactly the public two enter
+both registries in source order; the private declarations enter neither.
+
+Static integration checks project 9,445 build jobs, 789 umbrella modules,
+790 trust-audited Lean files, a 789-module/1,483-edge DAG, 5,045 axiom
+declarations, 7,198 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.
