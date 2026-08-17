@@ -14,57 +14,62 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-nine-path staged integration descends directly from clean
-verified predecessor `14d2a9e7114b7b38ec8885004c887bae426614eb`
-(`Add representation-neutral Section 6 estimates`).  That predecessor's
-actual full verification recorded 9,456 build jobs, 800 generated umbrella
-modules, 801 trust-audited Lean files, an 800-module/1,504-internal-edge import
-DAG, 5,140 axiom-audited declarations using only `Classical.choice`,
-`Quot.sound`, and `propext`, 7,293 blueprint declarations, English 16, and
+The current exact-nine-path working-tree integration descends directly from
+clean verified predecessor `6183350dff83058676cc73354ed5b61ee3854130`
+(`Add representation-neutral layer-error iteration`).  That predecessor's
+actual full verification recorded 9,457 build jobs, 801 generated umbrella
+modules, 802 trust-audited Lean files, an 801-module/1,509-internal-edge import
+DAG, 5,149 axiom-audited declarations using only `Classical.choice`,
+`Quot.sound`, and `propext`, 7,302 blueprint declarations, English 16, and
 links 16 files/11 local links.
 
-The current integration adds one source, its lexical umbrella import, nine
+The current integration adds one source, its lexical umbrella import, five
 public declarations once in each registry, and updates the five English
-documents.  The source and exact-nine-path dirty audits passed independently.
-On this exact staged index, the root-owned unique full verification passed
-with 9,457 build jobs, 801 umbrella modules, 802 trust-audited Lean files, an
-801-module/1,509-internal-edge import DAG, 5,149 axiom-audited declarations
-using only `Classical.choice`, `Quot.sound`, and `propext`, 7,302 blueprint
-declarations, English 16, and links 16 files/11 local links.  Gate 9 skipped
-as expected because `Boltzmann/Examples.lean` is absent, and gate 10 was
-clean.  These are the authoritative actual results of the unique full run;
-do not rerun the full verification merely to reproduce them.
+documents.  The frozen source and its final-byte audit passed independently.
+The exact nine paths are staged, and the unique root-owned full verification
+passed with 9,458 build jobs, 802 umbrella modules, 803 trust-audited Lean
+files, an 802-module/1,517-internal-edge import DAG, 5,154 axiom-audited
+declarations using only `Classical.choice`, `Quot.sound`, and `propext`, 7,307
+blueprint declarations, English 16, and links 16 files/11 local links.  Gate 9
+performed its expected skip because `Boltzmann/Examples.lean` does not yet
+exist, and gate 10 was clean.  These are authoritative actual results, not
+projections.  Do not rerun the Lean build or full verification merely to
+reproduce them; only the permitted static post-actualization checks remain.
 
-### Current representation-neutral layer-error frontier
+### Current representation-neutral page-62 frontier
 
 The authoritative new source is
-`Boltzmann/Estimates/Proposition325CommonLayerErrorIteration.lean`,
-SHA-256
-`5aace0544bc093a5347bdbe599999f8959acc2ca66ec9606dc32dc0212cb4324`,
-199 lines and 8792 bytes.  It has five lexical direct-owner imports, nine
-public declarations, and one private helper.  The helper is absent from both
-registries.
+`Boltzmann/Estimates/Proposition325CommonPageSixtyTwo.lean`, SHA-256
+`907e18a6096cbbc501db8a401058496c2b04b2c8747a2fd77b92dc5d1ce2058c`,
+536 lines and 24616 bytes.  It has eight lexical direct-owner imports, five
+public declarations, and eleven private helpers.  The helpers are absent from
+both registries.
 
-The three common quantities retain the paper-configuration `L1` norms of the
-total and first errors and the equation-(3.19) amplification factor.  Three
-`rfl` bridges record their definitional agreement with the legacy quantities.
-The recursion core requires only the positive-layer error split and equation
-(3.19), in addition to the explicit first-error measurability premise.  The
-closed sum additionally requires the layer-zero total-error identity and
-retains every particle and layer cap.  The bundle method reads exactly these
-clauses from `RepresentationNeutralMainEstimates`.
+Step 1 combines equation (3.14) with Proposition 6.3 at the terminal cap.
+Step 2 substitutes equation (6.4) into the common layer iteration while
+retaining all finite ranges and dependent particle caps.  Its amplification
+factor follows equation (3.19) on printed page 34 and therefore keeps the
+factor `2` in `-2(d-1) Lambda_ell^2 A_ell`; the page-62 shorthand omits it,
+and no stronger bridge is claimed.
 
-The source map is equations (3.18)--(3.19) on printed page 34, equation (6.4)
-on printed page 61, and Step 2 on printed page 62.  Equation (3.19) contains
-the factor `2` in `-2(d-1) Lambda_ell^2 A_ell`; the page-62 shorthand omits
-it.  The Lean factor preserves equation (3.19).  The symbolic sum stops before
-substituting the first-error estimate (6.4).
+Step 3 is all-dimensional because it accepts the exact phase-point `L1`
+remainder inequality explicitly and uses equation (6.1) only to identify the
+approximation-solution difference.  It preserves the closed-ball volume,
+Gaussian mass, epsilon exponent, coefficient `s*M^(s-1)`, and explicit
+measurability and mass premises.  The old lattice-cover route is not used: its
+geometric premise is equivalent to `d <= 4`.  Step 4 preserves the nonempty
+paper-label filter, label-configuration cumulant norms,
+complement-cardinality mass powers, and the exact Proposition-6.2 exponent.
 
-There is no complete legacy or exact formula-package wrapper, reverse
-construction, representation equivalence, aggregate-to-termwise inference,
-first-error estimate, quantitative rate, Proposition 5.18 result, or Theorem
-1 result.  The next consumer must substitute the already supplied neutral
-equation-(6.4) bound without reconstructing an enumeration package.
+The source consumes a supplied `RepresentationNeutralMainEstimates` bundle
+without introducing legacy or exact Formulae wrappers.  There is no reverse
+package map, view-to-Formulae reconstruction, representation equivalence,
+standalone inhabitant, aggregate-to-termwise inference, quantitative
+negligibility rate, Step 5, Proposition 5.18 result, final assembly, or
+Theorem 1 result.  The next safe frontier is a common all-dimensional
+remainder-boundary and final-assembly migration using these neutral methods;
+it must not recover a complete enumeration package or use the low-dimensional
+lattice boundary as an unconditional premise.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
