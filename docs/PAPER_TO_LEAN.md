@@ -5937,3 +5937,28 @@ nor Theorem 1.  The source SHA-256 is
 `99ba71191602ce9524772818d016aed7344e45be63f659d208530265069caa59`;
 the file has 216 lines and 10696 bytes, two imports, seven public
 declarations, and no private declaration.
+
+### Nonempty raw Penrose-fiber generated zero-time rate
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (1.18), (3.15)--(3.16), and (3.18), printed pages 6 and 34; equations (5.76)--(5.77) and (5.79), printed page 55; corrected toward equations (5.81)--(5.82), printed page 56; and Step 5, printed page 62 | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_of_allH0SelectedForest_of_nonemptyPenroseFiber_fixedScales` | Privately composes each supplied nonempty raw target identity with the pointwise finite Penrose-fiber factorization, derives the fixed-sector upper cap from the logarithmic range, and applies the committed all-target zero-time rate at the same epsilon. |
+| Equation (1.16), printed page 6, and the preceding zero-time route | `Boltzmann.Main.exists_pos_correlationErrorL1_zero_le_epsilonPower_of_allH0SelectedForest_of_nonemptyPenroseFiber_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales` | Derives the finite initial spatial-density cap from a supplied paper solution and Maxwellian bound while retaining the nonempty raw Penrose-fiber representation as an explicit premise. |
+
+The fixed-density signature places `d`, `L`, finite `rho`, the dimension
+hypothesis, target exponent, and both strict exponent bounds before the
+threshold.  The Maxwellian signature instead fixes `beta` and `A`.  All
+parameter, structural, representation, sector, solution, and density inputs
+remain later and use the same `parameters.epsilon`.
+
+Neither theorem asks for an empty-target normalization or a global
+concrete-signed representation.  The nonempty raw numerical identity is
+supplied, not constructed.  There is no all-forest identification,
+aggregate-to-termwise inference, infinite sum--integral interchange, full
+equation (5.78), full equation (5.79), printed equation (5.81), complete
+equation (5.82), Proposition 5.18, `B0`, positive-time estimate, or Theorem 1.
+Positivity of `targetRate` is absent, and the generic threshold is not uniform
+in `rho`.  The source SHA-256 is
+`4790572ad9e954673e54f8c6967535c71bdffa751887be56cfd64f591b6e5630`;
+the file has 197 lines and 9996 bytes, two imports, two public theorems, and
+one private theorem.

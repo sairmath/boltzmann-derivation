@@ -7816,3 +7816,46 @@ source SHA-256 is
 `99ba71191602ce9524772818d016aed7344e45be63f659d208530265069caa59`;
 the file has 216 lines and 10696 bytes, two direct imports, seven public
 declarations, and no private declaration.
+
+## Nonempty raw Penrose-fiber generated zero-time rate
+
+`Proposition518Equation579NonemptyPenroseFiberZeroTimeRate` has exact direct
+imports, in lexical order, the all-target selected-forest zero-time rate and
+the raw Penrose-fiber representation boundary.  It has two public theorems
+and one private theorem.
+
+The private theorem consumes the supplied nonempty raw representation in one
+fixed sector.  For every nonempty `H0`, it composes the AE raw-cumulant
+identity with the pointwise Penrose-fiber factorization to obtain exactly the
+canonical `RepresentationAt data H0`.  The conversion is forward and
+termwise; it uses no empty-target normalization and no globally quantified
+concrete-signed representation.
+
+For the fixed-density theorem, `d`, `L`, finite `rho`, `2 <= d`, `targetRate`,
+and the strict initial-link and dimensional exponent bounds precede the
+positive threshold.  Parameters, dimension compatibility, the fixed scale,
+the same epsilon, structural data, the supplied nonempty raw representation,
+the sector and logarithmic cap, and the AE density bound remain after it.  The
+upper-sector bound is derived internally from that logarithmic cap and
+dimension compatibility.
+
+The Maxwellian terminal replaces fixed `rho` by fixed `beta` and `A`; final
+time, paper solution, equation-(1.16) Maxwellian bound, the nonempty raw
+representation, and the sector all remain after the threshold.  It derives
+only the finite density cap.  The nonempty raw numerical identity remains the
+substantive missing premise and is not constructed.
+
+The source map is equations (1.16) and (1.18), printed page 6, equations
+(3.15)--(3.16) and (3.18), printed page 34, equations (5.76)--(5.77) and
+(5.79), printed page 55, the corrected route toward equations
+(5.81)--(5.82), printed page 56, and Step 5 on printed page 62.  No all-forest
+identification, aggregate-to-termwise inference, infinite sum--integral
+interchange, full equation (5.78), full equation (5.79), printed equation
+(5.81), complete equation (5.82), Proposition 5.18, `B0`, positive-time
+estimate, or Theorem 1 follows.  No positivity of `targetRate` or
+uniform-in-`rho` threshold is claimed.
+
+The authoritative source SHA-256 is
+`4790572ad9e954673e54f8c6967535c71bdffa751887be56cfd64f591b6e5630`;
+the file has 197 lines and 9996 bytes, two direct imports, two public theorems,
+and one private theorem.
