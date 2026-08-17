@@ -6790,3 +6790,39 @@ in source order; the helper remains private.  Static integration projects
 801-module/1,509-edge import DAG, 5,149 axiom declarations, 7,302 blueprint
 declarations, English 16, and links 16 files/11 local links.  These counts
 remain pending until the root-owned staged full verification.
+
+### Representation-neutral Steps 1--4 on printed page 62
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Equation (3.14), printed page 33, and Proposition 6.3/equation (6.5), printed page 61 | `Boltzmann.Estimates.commonCorrelationTruncationGap`, `Boltzmann.Estimates.RepresentationNeutralMainEstimates.stepOne` | Keeps final time, the paper-configuration `L1` carrier, `1 <= s <= A_L`, and exponent `3^(-d-2)`. |
+| Equations (3.18)--(3.19), printed page 34, and Proposition 6.2/equation (6.4), printed page 61; Step 2, printed page 62 | `Boltzmann.Estimates.RepresentationNeutralMainEstimates.stepTwo` | Keeps the zero and positive layer premises, every dependent particle cap, the `Icc` sum and product, `tau^(Lambda_k/10)`, and the direct equation-(3.19) amplification factor. |
+| Proposition 6.1/equations (6.1)--(6.2), printed page 61; Step 3, printed page 62 | `Boltzmann.Estimates.RepresentationNeutralMainEstimates.stepThree` | Uses equation (6.1) and an explicit all-dimensional phase-point `L1` remainder premise with the closed-ball volume, Gaussian mass, and `epsilon^theta_ell`; retains explicit measurability, two common mass bounds, and coefficient `s*M^(s-1)` on the paper carrier. |
+| Equation (3.15), printed page 34, Proposition 5.16, printed page 49, and Proposition 6.2/equation (6.3), printed page 61; Step 4, printed page 62 | `Boltzmann.Estimates.RepresentationNeutralMainEstimates.stepFour` | Separates the empty cumulant, sums over exactly nonempty paper-label subsets, and preserves the label `L1` carrier, complement-cardinality mass power, measurability premises, and exponent `3^(-d-2) + (Cstar 14)^(-1)|H|`. |
+
+Equation (3.19) prints the exponent
+`-2(d-1) Lambda_ell^2 A_ell` on page 34.  The Step-2 shorthand on page 62
+omits the factor `2`.  The formal step follows equation (3.19), and no bridge
+to the stronger shorthand is asserted.  The direct Step-3 remainder premise
+is necessary for an all-dimensional theorem: the available lattice-unit-ball
+covering conversion is equivalent to `d <= 4` and is not silently used.
+
+The source consumes `RepresentationNeutralMainEstimates` and therefore shares
+one common context across Proposition 3.25 and Propositions 6.1--6.3.  The
+flat legacy predicates remain definitionally compatible with the common ones,
+and supplied legacy and exact-root-fiber packages project only forward to the
+neutral bundle.  This module creates no complete Formulae wrapper, reverse
+representation map, package inhabitant, or aggregate-to-termwise inference.
+
+The descriptions of Steps 2 and 4 as negligible on page 62 have no printed
+threshold or rate.  No rate, Step 5, final assembly, Proposition 5.18 result,
+or Theorem 1 conclusion is mapped here.  The source
+`Boltzmann/Estimates/Proposition325CommonPageSixtyTwo.lean` has SHA-256
+`907e18a6096cbbc501db8a401058496c2b04b2c8747a2fd77b92dc5d1ce2058c`,
+536 lines and 24616 bytes, eight direct imports, five public declarations,
+and eleven private declarations.  Exactly the public declarations enter both
+registries once in source order.  Static integration projects 9,458 build
+jobs, 802 umbrella modules, 803 trust files, an 802-module/1,517-edge import
+DAG, 5,154 axiom declarations, 7,307 blueprint declarations, English 16, and
+links 16 files/11 local links.  These counts remain pending until the
+root-owned staged full verification.

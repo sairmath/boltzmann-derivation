@@ -9164,3 +9164,65 @@ integration projects 9,457 build jobs, 801 umbrella modules, 802 trust files,
 an 801-module/1,509-edge import DAG, 5,149 axiom declarations, 7,302 blueprint
 declarations, English 16, and links 16 files/11 local links.  These counts
 remain pending until the root-owned staged full verification.
+
+## Representation-neutral common page-62 consumer assumptions
+
+`Proposition325CommonPageSixtyTwo` proves the first four quantitative steps
+of the final argument over `MainEstimateCommonContext`.  Its eight lexical
+imports name the direct owners of the Gaussian mass, the context-independent
+page-62 integration lemmas, the common layer iteration, the common context,
+the neutral estimate bundle, the tensor-difference estimate, the
+Proposition-3.25 carriers, and the neutral consumer view.  Every public
+theorem is a method of a supplied `RepresentationNeutralMainEstimates`
+package; the remaining public declaration defines the final-time truncation
+gap.
+
+Step 1 combines equation (3.14) with Proposition 6.3, preserving
+`1 <= s <= A_L`, the paper-configuration `L1` carrier, final time, and the
+exact base exponent `3^(-d-2)`.  Step 2 iterates equation (3.19), substitutes
+the equation-(6.4) first-error bound, and preserves the dependent cap
+`s <= A_ell` at every used layer, `s <= A_0`, both `Finset.Icc` ranges, the
+`tau^(Lambda_k/10)` normalization, and every amplification factor.  The
+factor is the exact page-34 equation-(3.19) factor with exponent
+`-2(d-1) Lambda_ell^2 A_ell`.  The shorthand displayed on printed page 62
+omits `2`; no stronger factor or equality with that shorthand is assumed.
+
+Step 3 uses only equation (6.1) from the supplied Proposition-6.1 proof and
+takes the all-dimensional `L1` remainder inequality as an explicit premise.
+That premise retains the phase-point carrier, the closed-unit-position-ball
+volume, `gaussianMass beta_ell d`, and `epsilon^theta_ell`.  The conclusion
+retains the paper-label configuration carrier and the exact coefficient
+`s * M^(s-1)`, together with explicit measurability and the two one-particle
+mass bounds by the same `M`.  No `LatticeBallsCover d` occurs in the public
+type: the existing lattice-ball conversion is valid only for `d <= 4` and
+cannot discharge the all-dimensional boundary.
+
+Step 4 retains a literal `CumulantLayerIndex L`, `1 <= ell`,
+`1 <= s <= A_ell`, the sum over exactly the nonempty paper-label subsets,
+the label-configuration cumulant `L1` norm, the complement-cardinality power
+of the supplied one-particle mass, and explicit measurability hypotheses.  It
+then substitutes Proposition 6.2 with exponent
+`3^(-d-2) + (Cstar 14)^(-1) * |H|`.  The remaining total-error term stays in
+the common paper-configuration `L1` norm.
+
+The common analytic predicates still have their explicit flat/common legacy
+`rfl` and `Iff.rfl` compatibility through
+`mainEstimateContextEquivCommonLegacy`.  A supplied legacy or exact-root-fiber
+estimate package projects forward to the neutral bundle, but this module
+adds no wrapper accepting either complete Formulae representation.  It
+constructs no standalone estimate package, supplies no view-to-Formulae or
+exact-to-legacy map, and infers no termwise fact from an aggregate identity.
+
+Printed page 62 calls the Step-2 and Step-4 contributions negligible without
+giving a quantitative threshold or rate.  This module proves no such rate,
+Step 5, final assembly, Proposition 5.18 result, allowed-dependency conclusion,
+or Theorem 1 result.  The authoritative source
+`Boltzmann/Estimates/Proposition325CommonPageSixtyTwo.lean` has SHA-256
+`907e18a6096cbbc501db8a401058496c2b04b2c8747a2fd77b92dc5d1ce2058c`,
+536 lines and 24616 bytes, eight direct imports, five public declarations,
+and eleven private declarations.  Exactly the five public declarations enter
+both registries once in source order; every private helper enters neither.
+Static integration projects 9,458 build jobs, 802 umbrella modules, 803 trust
+files, an 802-module/1,517-edge import DAG, 5,154 axiom declarations, 7,307
+blueprint declarations, English 16, and links 16 files/11 local links.  These
+counts remain pending until the root-owned staged full verification.

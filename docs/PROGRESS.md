@@ -17534,3 +17534,60 @@ jobs, 800 umbrella modules, 801 trust files, an 800-module/1,504-edge DAG,
 axiom declarations, 7,302 blueprint declarations, English 16, and links 16
 files/11 local links.  The projected counts remain pending until the root-owned
 staged full verification.
+
+## 2026-08-17: consume common Proposition-3.25 estimates in page-62 Steps 1--4
+
+Added `Boltzmann/Estimates/Proposition325CommonPageSixtyTwo.lean`.  Its eight
+lexical imports expose every direct declaration and proof owner despite their
+current transitive availability.  Its public API is exactly
+
+- `Boltzmann.Estimates.commonCorrelationTruncationGap`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.stepOne`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.stepTwo`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.stepThree`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.stepFour`.
+
+The eleven structural and integration helpers are private and absent from
+both registries.  Step 1 combines equation (3.14) with Proposition 6.3 at the
+terminal cap.  Step 2 substitutes the conditional Proposition-6.2 first-error
+bound into the already frozen common layer iteration, retaining every layer
+and particle cap, the exact finite ranges, and the page-34 equation-(3.19)
+factor with exponent `-2(d-1) Lambda_ell^2 A_ell`.  The page-62 shorthand
+omits the factor `2`; no stronger estimate is inferred.
+
+Step 3 uses equation (6.1) to identify the approximation-solution difference
+with `fAError`, but takes its exact phase-point `L1` bound as an explicit
+all-dimensional premise.  The closed-unit-ball volume, Gaussian mass,
+`epsilon^theta_ell`, paper-configuration carrier, coefficient
+`s*M^(s-1)`, measurability assumptions, and two common `M` mass bounds are all
+visible.  The prior lattice-cover route was removed because its geometric
+premise is equivalent to `d <= 4`.
+
+Step 4 separates the empty cumulant and bounds exactly the nonempty
+paper-label subsets.  It retains the label-configuration `L1` carrier,
+complement-cardinality mass power, explicit measurability and mass premises,
+and the Proposition-6.2 exponent
+`3^(-d-2) + (Cstar 14)^(-1) * |H|`.  The resulting total-error term remains
+on the common paper carrier.
+
+The module consumes only a supplied neutral main-estimate bundle.  It adds no
+legacy or exact Formulae wrapper, reverse projection, package reconstruction,
+standalone inhabitant, or aggregate-to-termwise inference.  Printed page 62
+does not quantify the words negligible in Steps 2 and 4, so no rate, Step 5,
+final assembly, Proposition 5.18 result, or Theorem 1 result is claimed.
+
+The frozen source SHA-256 is
+`907e18a6096cbbc501db8a401058496c2b04b2c8747a2fd77b92dc5d1ce2058c`;
+the file has 536 lines and 24616 bytes, eight direct imports, five public
+declarations, and eleven private declarations.  Exactly the five public names
+enter both registries once in source order.
+
+The clean verified predecessor is
+`6183350dff83058676cc73354ed5b61ee3854130`, with actual counts 9,457 build
+jobs, 801 umbrella modules, 802 trust files, an 801-module/1,509-edge DAG,
+5,149 axiom declarations, 7,302 blueprint declarations, English 16, and links
+16 files/11 local links.  This static integration projects 9,458 build jobs,
+802 umbrella modules, 803 trust files, an 802-module/1,517-edge DAG, 5,154
+axiom declarations, 7,307 blueprint declarations, English 16, and links 16
+files/11 local links.  The projected counts remain pending until the
+root-owned staged full verification.

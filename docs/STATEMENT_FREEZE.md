@@ -7698,6 +7698,83 @@ declarations, 7,302 blueprint declarations, English 16, and links 16 files/11
 local links.  These values remain pending until the root-owned staged full
 verification.
 
+## Representation-neutral common page-62 Steps 1--4 freeze
+
+The frozen source is
+`Boltzmann/Estimates/Proposition325CommonPageSixtyTwo.lean`.  Its eight direct
+imports, in lexical order, are
+`Boltzmann.Estimates.MaxwellianDensity`,
+`Boltzmann.Estimates.PageSixtyTwo`,
+`Boltzmann.Estimates.Proposition325CommonLayerErrorIteration`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+`Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates`,
+`Boltzmann.Estimates.TensorDifference`,
+`Boltzmann.Molecule.CumulantFormula`, and
+`Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView`.  They
+name the direct owners rather than relying on the current transitive DAG.
+Its five public declarations, in source order, are
+
+- `Boltzmann.Estimates.commonCorrelationTruncationGap`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.stepOne`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.stepTwo`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.stepThree`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.stepFour`.
+
+All eleven other declarations are private structural or integration helpers
+and are absent from both registries.  Step 1 freezes equation (3.14) followed
+by Proposition 6.3, with final time, `1 <= s <= A_L`, the paper-configuration
+`L1` carrier, and the base exponent `3^(-d-2)`.
+
+Step 2 freezes the direct equation-(3.19) iteration followed by equation
+(6.4).  Its hypotheses retain first-error `AEMeasurable`, `1 <= s`,
+`s <= A_0`, `s <= A_ell` at every used layer, and `ell <= L`.  Its conclusion
+retains both `Finset.Icc` ranges, `tau^(Lambda_k/10)`, and each common layer
+factor.  The factor has the page-34 exponent
+`-2(d-1) Lambda_ell^2 A_ell`; the page-62 shorthand omits `2`, and no equality
+or implication to the stronger shorthand is frozen.
+
+Step 3 freezes `ell <= L`, `1 <= s`, equation (6.1), and an explicit
+all-dimensional phase-point `L1` premise on `fAError`.  The premise retains
+the closed-unit-position-ball volume, Gaussian mass at `beta_ell`, and
+`epsilon^theta_ell`.  The paper-configuration conclusion has the exact
+coefficient `s*M^(s-1)` and retains measurability of `fA` and the real-valued
+solution together with both one-particle mass bounds by `M`.  No
+`LatticeBallsCover d` is frozen: the available conversion proves this boundary
+only under the condition equivalent to `d <= 4`.
+
+Step 4 freezes a literal `CumulantLayerIndex L` together with `1 <= ell`,
+`1 <= s <= A_ell`, measurability of `fA` and every nonempty cumulant, and the
+supplied one-particle mass bound.  Its finite sum is exactly over nonempty
+`PaperLabelSubset s`; it preserves the label-configuration cumulant norm,
+the complement-cardinality power of `M`, and exponent
+`3^(-d-2) + (Cstar 14)^(-1) * |H|`, followed by the common total-error norm.
+
+The methods consume a supplied `RepresentationNeutralMainEstimates`.  The
+flat/common legacy definitions remain connected by their earlier `rfl` and
+`Iff.rfl` bridges, while supplied legacy and exact-root-fiber packages project
+only forward to the neutral bundle.  No complete Formulae wrapper,
+view-to-Formulae reconstruction, exact-to-legacy map, standalone package
+inhabitant, representation equivalence, or aggregate-to-termwise inference is
+frozen.
+
+The source map is equations (3.14)--(3.19) on printed pages 33--34,
+Proposition 5.16 on printed page 49, Propositions 6.1--6.3 and equations
+(6.1)--(6.5) on printed page 61, and Steps 1--4 on printed page 62.  The
+unquantified descriptions of Steps 2 and 4 as negligible freeze no threshold
+or rate.  No Step 5, final assembly, Proposition 5.18 result,
+allowed-dependency conclusion, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`907e18a6096cbbc501db8a401058496c2b04b2c8747a2fd77b92dc5d1ce2058c`.
+The source has 536 lines and 24616 bytes, with eight direct imports, five
+public declarations, and eleven private declarations.  The source and
+independent final-byte audits passed.  Exactly the public declarations enter
+both registries once in source order.  Static integration projects 9,458
+build jobs, 802 umbrella modules, 803 trust files, an 802-module/1,517-edge
+DAG, 5,154 axiom declarations, 7,307 blueprint declarations, English 16, and
+links 16 files/11 local links.  These values remain pending until the
+root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
