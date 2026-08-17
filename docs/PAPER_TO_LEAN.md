@@ -6533,3 +6533,48 @@ has SHA-256
 200 lines and 8479 bytes, one direct import, two public theorems, and twelve
 private declarations.  The public theorems enter both declaration registries
 exactly once in source order; all private declarations remain absent.
+
+### Exact Proposition-3.25 fixed-root-fiber enumeration boundary
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Definition 3.3, printed page 26 | `Boltzmann.Molecule.Definition320RootFiber` | Retains the literal natural-number root labels and cuts out exactly the quotient classes satisfying `classRootLabelSet = H`; it does not pass to unlabeled molecules or identify `H` with `Fin s`. |
+| Definition 3.20, printed pages 31--32; equations (3.17)--(3.20), printed page 34 | `Boltzmann.Molecule.Proposition325FLayerRootIndex`, `Boltzmann.Molecule.Proposition325PositiveCardinalityIndex`, `Boltzmann.Molecule.Proposition325FRootFiber`, `Boltzmann.Molecule.Proposition325FErrorRootFiber`, `Boltzmann.Molecule.Proposition325FTruncationErrorRootFiber` | Fixes the exact regular, error, and truncation root-fiber carriers without a global finite-enumeration premise. |
+| Equation (3.17), printed page 34 | `Boltzmann.Molecule.proposition325Equation317RootIndex`, `Boltzmann.Molecule.Proposition325FLayerRootIndex.toPaperLabelSubset` | Identifies the actual equation-(3.17) queries with all literal subsets of `[A_ell]`: the forward map uses `H subset [s] subset [A_ell]`, and the reverse map takes `s = A_ell`. |
+| Equations (3.16)--(3.20), printed page 34 | `Boltzmann.Molecule.Proposition325ExactRootFiberClassEnumerations`, `Boltzmann.Molecule.Proposition325ExactRootFiberIntegralRealizations` | Enumerates regular `F` at `(ell,H subset [A_ell])`, `FError` at `(ell,1 <= s <= A_ell,[s])`, and `FTruncationError` at `(ell,1 <= s <= A_L,[s])`; keeps the already fixed-root `T` and `TError` quotients global. |
+| Definition 3.23, printed page 33; equations (3.16)--(3.20), printed page 34 | `Boltzmann.Molecule.proposition325ExactFAbsoluteRootSum`, `Boltzmann.Molecule.proposition325ExactFErrorAbsoluteRootSum`, `Boltzmann.Molecule.proposition325ExactFTruncationClassL1`, `Boltzmann.Molecule.proposition325ExactFTruncationErrorL1Sum`, `Boltzmann.Molecule.proposition325ExactTSignedSum`, `Boltzmann.Molecule.proposition325ExactTErrorAbsoluteSum` | Defines the six exact sums on their unchanged literal carriers, retaining signedness, absolute values, carrier casts, and the printed `L1` normalization. |
+| Equations (3.16)--(3.20) and Remark 3.26, printed page 34 | `Boltzmann.Molecule.Proposition325ClassEnumerations.toExactRootFiber`, `Boltzmann.Molecule.Proposition325IntegralRealizations.toExactRootFiber`, `Boltzmann.Molecule.proposition325FAbsoluteRootSum_eq_toExactRootFiber`, `Boltzmann.Molecule.proposition325FErrorAbsoluteRootSum_eq_toExactRootFiber`, `Boltzmann.Molecule.proposition325FTruncationErrorL1Sum_eq_toExactRootFiber`, `Boltzmann.Molecule.proposition325TSignedSum_eq_toExactRootFiber`, `Boltzmann.Molecule.proposition325TErrorAbsoluteSum_eq_toExactRootFiber` | Gives a conditional one-way restriction of the legacy global implementation and proves exact equality of its five sums with the new fiber sums.  It supplies no reverse global enumeration. |
+
+The error and truncation indices are deliberately different.  Equation
+(3.18) uses the current layer cap `A_ell`, whereas every inner truncation sum
+in equation (3.20) uses the same terminal range `A_L`, independently of its
+outer layer index.  Replacing the latter by `A_ell`, or asking for every
+bounded root subset in either error family, would strengthen the paper's
+premise.
+
+The `T` and `TError` fields remain global only because their existing quotient
+theorems identify every literal root carrier with `{1}`.  All three `F`
+families instead carry an equality proof to their requested literal root
+finset.  The resulting `castLabelConfiguration` calls are representation
+bridges on equal `Finset Nat` carriers; they neither erase labels nor insert
+the possible `|H|!` factor discussed in Remark 3.26.
+
+The legacy constructors assume the old global packages and restrict them to
+subtypes.  They do not evade the preceding global-`F` obstruction and do not
+construct any required exact package.  The coherence proofs reindex each
+filtered finite sum directly; none infers an individual class property from
+an aggregate equality.  No fiber finiteness, molecule integral realization,
+`Proposition325Formulae`, `Proposition325Existence`, Proposition 5.18 result,
+analytic estimate, rate, or Theorem 1 result is proved.
+
+The source
+`Boltzmann/Molecule/Proposition325ExactRootFiberEnumerationBoundary.lean`
+has SHA-256
+`eca712ed242124a292387854b144517d9306880c373064374718a05c9cfe13e7`,
+585 lines and 27162 bytes, one direct import, twenty-three public declarations,
+and five private declarations.  All public declarations enter both registries
+once in source order; every private helper remains absent.  Static integration
+projects 9,452 build jobs, 796 umbrella modules, 797 trust files, a
+796-module/1,497-edge import DAG, 5,079 axiom declarations, 7,232 blueprint
+declarations, English 16, and links 16 files/11 local links.  These counts are
+pending until the root-owned staged full verification.

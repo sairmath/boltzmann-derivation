@@ -7253,6 +7253,83 @@ theorems, and twelve private declarations.  Exactly the two public theorems
 enter both registries once in source order; all private declarations remain
 absent.
 
+## Proposition 3.25 exact fixed-root-fiber enumeration boundary freeze
+
+The frozen source is
+`Boltzmann/Molecule/Proposition325ExactRootFiberEnumerationBoundary.lean`.
+Its sole direct import is
+`Boltzmann.Molecule.Proposition325GlobalFClassEnumerationObstruction`.  Its
+twenty-three public declarations, in source order, are
+
+- `Boltzmann.Molecule.Definition320RootFiber`;
+- `Boltzmann.Molecule.Proposition325FLayerRootIndex`;
+- `Boltzmann.Molecule.Proposition325PositiveCardinalityIndex`;
+- `Boltzmann.Molecule.Proposition325FRootFiber`;
+- `Boltzmann.Molecule.Proposition325FErrorRootFiber`;
+- `Boltzmann.Molecule.Proposition325FTruncationErrorRootFiber`;
+- `Boltzmann.Molecule.proposition325Equation317RootIndex`;
+- `Boltzmann.Molecule.Proposition325FLayerRootIndex.toPaperLabelSubset`;
+- `Boltzmann.Molecule.Proposition325ExactRootFiberClassEnumerations`;
+- `Boltzmann.Molecule.Proposition325ClassEnumerations.toExactRootFiber`;
+- `Boltzmann.Molecule.Proposition325ExactRootFiberIntegralRealizations`;
+- `Boltzmann.Molecule.proposition325ExactFAbsoluteRootSum`;
+- `Boltzmann.Molecule.proposition325ExactFErrorAbsoluteRootSum`;
+- `Boltzmann.Molecule.proposition325ExactFTruncationClassL1`;
+- `Boltzmann.Molecule.proposition325ExactFTruncationErrorL1Sum`;
+- `Boltzmann.Molecule.proposition325ExactTSignedSum`;
+- `Boltzmann.Molecule.proposition325ExactTErrorAbsoluteSum`;
+- `Boltzmann.Molecule.Proposition325IntegralRealizations.toExactRootFiber`;
+- `Boltzmann.Molecule.proposition325FAbsoluteRootSum_eq_toExactRootFiber`;
+- `Boltzmann.Molecule.proposition325FErrorAbsoluteRootSum_eq_toExactRootFiber`;
+- `Boltzmann.Molecule.proposition325FTruncationErrorL1Sum_eq_toExactRootFiber`;
+- `Boltzmann.Molecule.proposition325TSignedSum_eq_toExactRootFiber`;
+- `Boltzmann.Molecule.proposition325TErrorAbsoluteSum_eq_toExactRootFiber`.
+
+Five private declarations freeze the paper-label monotonicity proof, finite
+enumeration restriction, realization lookup and its indexed equality, and
+the filtered-sum/subtype-sum equality.  None enters either public registry.
+
+The root-fiber carrier freezes the literal Definition-3.3 natural-number root
+labels through `classRootLabelSet = H`.  No unlabeled quotient or `Fin s`
+identification is frozen, and the possible `|H|!` factor from Remark 3.26 is
+neither inserted nor absorbed.
+
+The regular-`F` enumeration is frozen at every positive layer and every
+`H subset [A_ell]`.  `FError` is frozen only for the initial-segment roots
+`[s]` with `1 <= s <= A_ell`.  `FTruncationError` is frozen only for `[s]`
+with `1 <= s <= A_L`; its cap is terminal and independent of the outer layer
+index.  `T` and `TError` retain their global quotient enumerations because
+their literal root carrier is already proved to be `{1}`.
+
+The two equation-(3.17) query maps freeze both directions between actual
+queries and the regular layer-root index.  The integral package and six sums
+freeze the same dependent carriers, signs, absolute values, configuration
+casts, and `L1` normalization as the printed formulas.
+
+The legacy bridges freeze only a conditional global-to-exact restriction.
+They assume the old global enumerations and integral realizations, restrict
+them to the requested subtype, and prove five sum equalities by direct
+reindexing.  No exact-to-global construction, global enumeration existence,
+or aggregate-to-termwise inference is frozen.
+
+The source map is Definition 3.3 on printed page 26; Definition 3.20 on
+printed pages 31--32; Definition 3.23 and the beginning of Proposition 3.25
+on printed page 33; and equations (3.16)--(3.20) with Remark 3.26 on printed
+page 34.  No fixed-root finiteness theorem, realization constructor from
+molecule data, `Proposition325Formulae`, `Proposition325Existence`, analytic
+estimate, Proposition 5.18 result, rate, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`eca712ed242124a292387854b144517d9306880c373064374718a05c9cfe13e7`.
+The source has 585 lines and 27162 bytes, with one direct import, twenty-three
+public declarations, and five private declarations.  Exactly the public
+declarations enter both registries once in source order; all five private
+declarations remain absent.  Static integration projects 9,452 build jobs,
+796 umbrella modules, 797 trust files, a 796-module/1,497-edge DAG, 5,079
+axiom declarations, 7,232 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until the root-owned staged
+full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
