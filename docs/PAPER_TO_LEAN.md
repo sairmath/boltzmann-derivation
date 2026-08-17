@@ -6293,3 +6293,31 @@ has SHA-256
 475 lines and 21176 bytes, two direct imports, two public theorems, and 13
 private declarations.  Exactly the public two enter both registries in
 source order; the private declarations enter neither.
+
+### Raw aggregate layer-zero cumulant rate
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (3.15)--(3.16), printed page 34; equation (5.70), printed page 54; equations (5.74)--(5.79) and the selected majorant toward equation (5.80), printed pages 55--56 | `Boltzmann.Main.layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate` | From `h316`, a complete raw aggregate representation, and `1 <= s <= A 0`, bounds the actual layer-zero cumulant-gap `L1` norm by the finite sum of exact selected pre-absorption integral sums over nonempty `H0`.  It rewrites the aggregate only as a whole, splits the raw finite sum, and uses the pointwise raw empty graph factor `= 1`; it assumes neither `hEmpty` nor an individual `RepresentationAt`. |
+| The selected-forest fixed-scale estimates toward equations (5.80)--(5.82), printed pages 55--56 | `Boltzmann.Main.exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_rawAggregate_fixedScales` | Transfers the all-nonempty-`H0` threshold to the actual layer-zero gap under `h316` and the raw aggregate representation.  The nonempty logarithmic sector range, supplied AE density bound, and one unchanged `parameters.epsilon` remain explicit; the `A 0` cap is derived internally. |
+| Equations (3.15), (3.16), and (3.18), printed page 34; equation (5.70), printed page 54; equations (5.74)--(5.79) and the selected-forest estimates toward equations (5.80)--(5.82), printed pages 55--56 | `Boltzmann.Main.exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_initialLaw_fixedScales` | Constructs the raw aggregate premise internally from exactly `h315`, `h316`, `h318`, `hzero`, `hflow`, and `hinitial`, then proves the same fixed-scale layer-zero gap rate. |
+
+The complete aggregate equality is never projected onto an individual
+cumulant.  Equation (3.16) derives measurability of `data.fA 0`, and the
+existing selected-majorant measurability justifies the finite extended-
+integral sum; there is no public measurability premise and no infinite
+sum--integral interchange.
+
+These are layer-zero cumulant-gap statements, not the genuine zero-time
+`correlationErrorL1` endpoint.  The excluded-overlap estimate and finite power
+absorption remain Step 5 on printed page 62.  No termwise full equation
+(5.79), equation (5.81), equation (5.82), Proposition 5.18, missing `B0`
+estimate, positive-time estimate, or Theorem 1 is obtained.
+
+The source
+`Boltzmann/Main/Proposition518Equation579RawAggregateCumulantRate.lean` has
+SHA-256
+`1cf12af50355affd18a8c67abea6e0f4873dc21a4a23013a670cba06814eee68`,
+386 lines and 18276 bytes, three direct imports, three public theorems, and
+eight private declarations.  Exactly the public three enter both registries
+in source order; the private declarations enter neither.

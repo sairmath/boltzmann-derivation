@@ -16,32 +16,37 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`387034b62bb6face8419b14499db16ebda6c23fb`
-(`Derive the raw aggregate cumulant representation`).  It adds one source and
-its umbrella import, updates both declaration registries and the four English
-ledgers, and updates this handoff.  The index contains exactly those nine
-paths, the working tree matches that index without unstaged drift, and no
-checkpoint commit exists.
+`307adb4b56cf3eae33ad7a36c2febdf483ea7a0f`
+(`Normalize the empty Penrose fiber`).  It adds one source and its umbrella
+import, updates both declaration registries and the four English ledgers, and
+updates this handoff.  The index contains exactly those nine paths, the
+working tree matches that index without unstaged drift, and no checkpoint
+commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579EmptyPenroseFiberNormalization.lean`,
+`Boltzmann/Main/Proposition518Equation579RawAggregateCumulantRate.lean`,
 SHA-256
-`61c0118a2a1980b59076d7f207bb6be9ddf3e227b8f67c75154a4ca3f4afc6ce`,
-475 lines and 21176 bytes.  Its two direct imports are the Penrose-fiber
-cumulant-representation boundary and the grand-canonical nonoverlap
-representation, in lexical order.  It has two public theorems and 13 private
-declarations.  Exactly the public two enter both registries in source order;
-the private declarations enter neither.
+`1cf12af50355affd18a8c67abea6e0f4873dc21a4a23013a670cba06814eee68`,
+386 lines and 18276 bytes.  Its three direct imports are the empty Penrose-
+fiber normalization, the all-`H0` selected-forest rate, and the raw aggregate
+cumulant representation, in lexical order.  It has three public theorems and
+eight private declarations.  Exactly the public three enter both registries
+in source order; the private declarations enter neither.
+The public API, in source order, is
+`layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate`,
+`exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_rawAggregate_fixedScales`,
+and
+`exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_initialLaw_fixedScales`.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,445 build jobs;
-- 789 umbrella modules and 790 trust-audited Lean files;
-- a 789-module/1,483-internal-edge import DAG;
-- 5,045 axiom-audited declarations using exactly the permitted trio
+- 9,446 build jobs;
+- 790 umbrella modules and 791 trust-audited Lean files;
+- a 790-module/1,486-internal-edge import DAG;
+- 5,048 axiom-audited declarations using exactly the permitted trio
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,198 blueprint declarations;
+- 7,201 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,22 +59,28 @@ reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The first new theorem proves pointwise that the raw filtered Penrose-fiber
-graph sum is one for every empty-valued `H0`.  It has no sector-cap or
-dimension premise and no cumulant, initial-law, or aggregate-representation
-premise.  The empty candidate forces empty retained and selected support,
-the unique empty output has multiplier one, and the residual partition
-series cancels its inverse exactly.
+The first new theorem bounds the actual layer-zero cumulant-gap `L1` norm by
+the exact finite sum of selected pre-absorption integral sums over nonempty
+`H0`.  It assumes equation (3.16), the complete raw aggregate representation,
+and `1 <= s <= A 0`.  The complete aggregate equality is rewritten only as a
+whole; the raw finite sum is then split at the empty carrier, whose raw graph
+factor is structurally one.  No individual cumulant is recovered from the
+aggregate, and no `RepresentationAt` or `hEmpty` premise appears.
 
-The second theorem adds exactly `Proposition325EmptyCumulant data` and uses
-the equation-(3.15) convention `E_empty = 1` to construct the historical
-almost-everywhere empty-normalization predicate.  That premise is required
-only by the cumulant-side bridge, not by the structural raw identity.
+The second theorem combines this inequality with the all-nonempty-`H0`
+threshold to prove the fixed-scale layer-zero gap rate while retaining the
+raw aggregate representation explicitly.  The third constructs that
+representation internally from exactly `h315`, `h316`, `h318`, `hzero`,
+`hflow`, and `hinitial`.  Both terminals use the same
+`parameters.epsilon` throughout and derive the `A 0` cap from the nonempty
+logarithmic sector range.
 
-No nonempty termwise representation, aggregate-to-summand inference,
-aggregate inversion, all-paper-forest range, full equation (5.79), equation
-(5.81), equation (5.82), Proposition 5.18, zero-time or positive-time rate,
-or Theorem 1 follows from these theorems.
+The source map is printed page 34, pages 54--56, and the zero-time
+decomposition on printed page 62.  This does not yet prove the genuine
+zero-time `correlationErrorL1` rate: the excluded-overlap estimate and finite
+power absorption remain downstream in Step 5 on page 62.  No termwise full
+equation (5.79), equation (5.81), equation (5.82), Proposition 5.18, missing
+`B0` estimate, positive-time rate, or Theorem 1 follows.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

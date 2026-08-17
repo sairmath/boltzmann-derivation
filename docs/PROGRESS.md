@@ -16794,3 +16794,63 @@ Static integration checks project 9,445 build jobs, 789 umbrella modules,
 declarations, 7,198 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-17: derive the layer-zero rate from the raw aggregate
+
+Added
+`Boltzmann/Main/Proposition518Equation579RawAggregateCumulantRate.lean`.
+Its public declarations, in source order, are
+`layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate`,
+`exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_rawAggregate_fixedScales`,
+and
+`exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_initialLaw_fixedScales`.
+The first assumes equation (3.16), the complete raw aggregate representation,
+and `1 <= s <= parameters.A 0`.  It bounds the actual
+layer-zero cumulant gap by the exact finite sum of
+`equation579H0SelectedPreAbsorptionIntegralSum data H0` over every nonempty
+canonical `H0`.
+
+The proof transports the aggregate equality almost everywhere to paper
+coordinates and rewrites only the complete aggregate.  It splits the raw
+finite sum at the empty carrier, uses the structural theorem that the raw
+empty graph factor is one, and therefore identifies the full empty summand
+with `oneParticleTensorComplement (data.fA 0) empty z`.  It then bounds each
+remaining raw term by the selected-forest majorant.  No individual cumulant
+identity is projected from the aggregate equality, and no `RepresentationAt`
+family or `Proposition325EmptyCumulant` premise is used.
+
+Equation (3.16) supplies measurability of `data.fA 0`; the existing selected
+majorant is measurable.  These facts justify the finite-sum extended-integral
+step and identify its terms with the exact pre-absorption integral sums.
+There is no infinite sum--integral interchange.
+
+The second public theorem applies the existing all-nonempty-`H0` threshold to
+obtain the fixed-scale epsilon-power gap rate directly from `h316` and the raw
+aggregate representation.  The third constructs that representation
+internally from exactly `h315`, `h316`, `h318`, `hzero`, `hflow`, and
+`hinitial`, and reaches the same rate.  Both retain one unchanged
+`parameters.epsilon`; the sector is nonempty and lies in the logarithmic
+range, while the cap premise is derived internally.
+
+This closes the aggregate-only layer-zero gap route, not the genuine
+zero-time `correlationErrorL1` rate.  The excluded-overlap estimate and its
+finite power absorption remain downstream in Step 5 on printed page 62.  No
+termwise full equation (5.79), equation (5.81), equation (5.82), Proposition
+5.18, missing `B0` estimate, positive-time estimate, or Theorem 1 follows.
+The source map is equations (3.15), (3.16), and (3.18), printed page 34;
+equation (5.70), printed page 54; equations (5.74)--(5.79) and the
+selected-forest estimates toward equations (5.80)--(5.82), printed pages
+55--56; and the downstream zero-time decomposition on printed page 62.
+
+The source SHA-256 is
+`1cf12af50355affd18a8c67abea6e0f4873dc21a4a23013a670cba06814eee68`;
+the file has 386 lines and 18276 bytes, three irredundant direct imports,
+three public theorems, and eight private declarations.  Exactly the public
+three enter both registries in source order; the private declarations enter
+neither.
+
+Static integration checks project 9,446 build jobs, 790 umbrella modules,
+791 trust-audited Lean files, a 790-module/1,486-edge DAG, 5,048 axiom
+declarations, 7,201 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.

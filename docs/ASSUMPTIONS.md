@@ -8429,3 +8429,71 @@ authoritative source SHA-256 is
 `61c0118a2a1980b59076d7f207bb6be9ddf3e227b8f67c75154a4ca3f4afc6ce`;
 the file has 475 lines and 21176 bytes, two direct imports, two public
 theorems, and 13 private declarations.
+
+## Raw aggregate layer-zero cumulant-rate assumptions
+
+`Proposition518Equation579RawAggregateCumulantRate` directly imports, in
+lexical order, `Proposition518Equation579EmptyPenroseFiberNormalization`,
+`Proposition518Equation579H0SelectedForestAllH0Rate`, and
+`Proposition518Equation579RawAggregateCumulantRepresentation`.  Its three
+public theorems are, in source order,
+`layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate`,
+`exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_rawAggregate_fixedScales`,
+and
+`exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_initialLaw_fixedScales`.
+All eight finite-sum, empty-carrier, almost-everywhere, and measurability
+helpers are private and enter neither registry nor a public signature.
+
+The exact core inequality assumes
+`h316 : Proposition325Equation316 data classes integrals`,
+`hrepresentation : Proposition518Equation579RawAggregateCumulantRepresentation data`,
+`hs1 : 1 <= s`, and `hsA : s <= parameters.A 0`.  Its conclusion bounds
+the `paperConfigurationL1Norm` of the layer-zero cumulant expansion minus the
+empty complement tensor by the finite sum of the exact selected
+pre-absorption integral sums over all and only nonempty `H0`.
+
+The aggregate premise is used only to rewrite the complete raw aggregate.
+The proof does not infer a cumulant formula for any individual `H0`.  It
+splits the raw finite sum at the unique empty carrier and uses the pointwise
+structural fact that its graph factor is one; hence the full empty summand is
+the displayed empty complement tensor.  It bounds only the remaining raw
+terms by the existing selected majorant.  Thus no `RepresentationAt` family,
+`Proposition325EmptyCumulant`/`hEmpty` premise, aggregate inversion, or
+aggregate-to-termwise inference is assumed.
+
+Equation (3.16) derives `Measurable (data.fA 0)` internally.  Together with
+the existing measurability of the self-restricted selected majorant, this
+justifies the finite extended-integral sum and its exact identification with
+`equation579H0SelectedPreAbsorptionIntegralSum`.  No public measurability
+hypothesis and no infinite sum--integral interchange is required.
+
+The raw fixed-scale rate additionally has the existing outer assumptions
+`2 <= d`, finite `rho`, `targetRate < initialLinkUpsilon d`, and
+`targetRate < d`.  After choosing one positive `epsilon0`, it assumes
+dimension compatibility, the fixed value of `L`, the smallness of the same
+`parameters.epsilon`, `h316`, the aggregate representation, a nonempty
+sector satisfying `s <= abs (log parameters.epsilon)`, and the supplied AE
+spatial-density bound.  The cap `s <= parameters.A 0` is derived internally;
+no second epsilon or rescaled diameter is introduced.
+
+The initial-law fixed-scale theorem replaces only the explicit aggregate
+premise.  It constructs that premise from exactly
+`h315 : Proposition325Equation315 data`, `h316`,
+`h318 : Proposition325Equation318 data classes integrals`,
+`hzero : Proposition325LayerZeroTruncationMatch data`,
+`hflow : data.MatchesOriginalFlow initial originalFlow`, and
+`hinitial : data.MatchesInitialLaw initial`.  All remaining scale, sector,
+density, and rate assumptions are unchanged.
+
+This module proves only the layer-zero cumulant-gap rate.  The independent
+excluded-overlap estimate and finite power absorption needed for the genuine
+zero-time `correlationErrorL1` rate remain downstream in Step 5 on printed
+page 62.  It proves no termwise full equation (5.79), equation (5.81),
+equation (5.82), Proposition 5.18, missing `B0` estimate, positive-time
+estimate, or Theorem 1.  The source map is equations (3.15), (3.16), and
+(3.18), printed page 34; equation (5.70), printed page 54; the raw aggregate
+and selected-forest estimates on printed pages 55--56; and Step 5 on printed
+page 62.  The authoritative source SHA-256 is
+`1cf12af50355affd18a8c67abea6e0f4873dc21a4a23013a670cba06814eee68`;
+the file has 386 lines and 18276 bytes, three direct imports, three public
+theorems, and eight private declarations.
