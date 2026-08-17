@@ -14,62 +14,56 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-nine-path working-tree integration descends directly from
-clean verified predecessor `6183350dff83058676cc73354ed5b61ee3854130`
-(`Add representation-neutral layer-error iteration`).  That predecessor's
-actual full verification recorded 9,457 build jobs, 801 generated umbrella
-modules, 802 trust-audited Lean files, an 801-module/1,509-internal-edge import
-DAG, 5,149 axiom-audited declarations using only `Classical.choice`,
-`Quot.sound`, and `propext`, 7,302 blueprint declarations, English 16, and
-links 16 files/11 local links.
+The current exact-ten-path working-tree integration descends directly from
+clean verified predecessor `48c9b064bbd799368104e5ec36c44c7b11dbdb96`
+(`Add representation-neutral page 62 steps`).  That predecessor's actual full
+verification recorded 9,458 build jobs, 802 generated umbrella modules, 803
+trust-audited Lean files, an 802-module/1,517-internal-edge import DAG, 5,154
+axiom-audited declarations using only `Classical.choice`, `Quot.sound`, and
+`propext`, 7,307 blueprint declarations, English 16, and links 16 files/11
+local links.
 
-The current integration adds one source, its lexical umbrella import, five
-public declarations once in each registry, and updates the five English
-documents.  The frozen source and its final-byte audit passed independently.
-The exact nine paths are staged, and the unique root-owned full verification
-passed with 9,458 build jobs, 802 umbrella modules, 803 trust-audited Lean
-files, an 802-module/1,517-internal-edge import DAG, 5,154 axiom-audited
-declarations using only `Classical.choice`, `Quot.sound`, and `propext`, 7,307
-blueprint declarations, English 16, and links 16 files/11 local links.  Gate 9
-performed its expected skip because `Boltzmann/Examples.lean` does not yet
-exist, and gate 10 was clean.  These are authoritative actual results, not
-projections.  Do not rerun the Lean build or full verification merely to
-reproduce them; only the permitted static post-actualization checks remain.
+The current integration adds two sources, their lexical umbrella imports,
+three public declarations once in each registry, and updates the five English
+documents.  Both frozen sources passed independent final-byte audits.  The
+exact ten paths are staged, and the unique root-owned full verification passed
+with 9,460 build jobs, 804 umbrella modules, 805 trust-audited Lean files, an
+804-module/1,523-internal-edge import DAG, 5,157 axiom-audited declarations
+using only `Classical.choice`, `Quot.sound`, and `propext`, 7,310 blueprint
+declarations, English 16, and links 16 files/11 local links.  Gate 9 performed
+its expected skip because `Boltzmann/Examples.lean` does not yet exist, and
+gate 10 was clean.  These are authoritative actual results, not projections.
+Do not rerun the Lean build or full verification merely to reproduce them;
+only the permitted static post-actualization checks remain.
 
-### Current representation-neutral page-62 frontier
+### Current common remainder frontier
 
-The authoritative new source is
-`Boltzmann/Estimates/Proposition325CommonPageSixtyTwo.lean`, SHA-256
-`907e18a6096cbbc501db8a401058496c2b04b2c8747a2fd77b92dc5d1ce2058c`,
-536 lines and 24616 bytes.  It has eight lexical direct-owner imports, five
-public declarations, and eleven private helpers.  The helpers are absent from
-both registries.
+The common source is
+`Boltzmann/Estimates/PageSixtyTwoCommonRemainderL1Boundary.lean`, SHA-256
+`6d878eaa3860cbae828986855e91f4ad02df2360f6084885bb3a3a29b9f3b436`,
+117 lines and 5187 bytes.  It has three lexical direct-owner imports, two
+public declarations, and no private declaration.  Its predicate retains the
+exact phase-point `L1` remainder boundary used after Proposition 6.1 on
+printed pages 61--62.  The mass consumer combines it with equation (6.1),
+pointwise solution finiteness, measurability, and a supplied solution-mass
+bound to control the `L1` mass of `f^A`.
 
-Step 1 combines equation (3.14) with Proposition 6.3 at the terminal cap.
-Step 2 substitutes equation (6.4) into the common layer iteration while
-retaining all finite ranges and dependent particle caps.  Its amplification
-factor follows equation (3.19) on printed page 34 and therefore keeps the
-factor `2` in `-2(d-1) Lambda_ell^2 A_ell`; the page-62 shorthand omits it,
-and no stronger bridge is claimed.
+The separate compatibility source is
+`Boltzmann/Estimates/PageSixtyTwoRemainderL1LegacyCommonBridge.lean`, SHA-256
+`974b547c78ed1e6dcb0b9313e9b86f13274a00784e8c904e245b7bd33b0842d4`,
+45 lines and 1842 bytes.  Its sole public theorem is literal `Iff.rfl` between
+the legacy and common predicates after the flat/common legacy-context
+equivalence.  It constructs neither a remainder proof nor a legacy context
+from arbitrary common data.
 
-Step 3 is all-dimensional because it accepts the exact phase-point `L1`
-remainder inequality explicitly and uses equation (6.1) only to identify the
-approximation-solution difference.  It preserves the closed-ball volume,
-Gaussian mass, epsilon exponent, coefficient `s*M^(s-1)`, and explicit
-measurability and mass premises.  The old lattice-cover route is not used: its
-geometric premise is equivalent to `d <= 4`.  Step 4 preserves the nonempty
-paper-label filter, label-configuration cumulant norms,
-complement-cardinality mass powers, and the exact Proposition-6.2 exponent.
-
-The source consumes a supplied `RepresentationNeutralMainEstimates` bundle
-without introducing legacy or exact Formulae wrappers.  There is no reverse
-package map, view-to-Formulae reconstruction, representation equivalence,
-standalone inhabitant, aggregate-to-termwise inference, quantitative
-negligibility rate, Step 5, Proposition 5.18 result, final assembly, or
-Theorem 1 result.  The next safe frontier is a common all-dimensional
-remainder-boundary and final-assembly migration using these neutral methods;
-it must not recover a complete enumeration package or use the low-dimensional
-lattice boundary as an unconditional premise.
+The all-dimensional common premise is deliberately not derived from the
+signed equation-(6.2) `Bol` norm because the available lattice-cover route is
+equivalent to `d <= 4`.  Neither source reconstructs Formulae, extends an
+enumeration, maps exact data back to legacy data, infers a termwise fact from
+an aggregate identity, derives a rate, or proves the final assembly.  The next
+safe checkpoint is the already strict-audited common final assembly: it must
+consume this explicit premise, preserve all five page-62 summands and the
+equation-(3.19) factor `2`, and add no qualitative negligibility claim.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

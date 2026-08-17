@@ -9226,3 +9226,52 @@ Static integration projects 9,458 build jobs, 802 umbrella modules, 803 trust
 files, an 802-module/1,517-edge import DAG, 5,154 axiom declarations, 7,307
 blueprint declarations, English 16, and links 16 files/11 local links.  These
 counts remain pending until the root-owned staged full verification.
+
+## Common page-62 remainder assumptions and legacy compatibility
+
+`PageSixtyTwoCommonRemainderL1Boundary` isolates the exact field-specific
+`L1` premise used in Step 3 on printed page 62.  Its source map is the
+pointwise decomposition (6.1) and signed `Bol_{beta_ell}` estimate (6.2) in
+Proposition 6.1 on printed page 61.  It does not derive the `L1` premise from
+that signed norm: the available lattice-unit-ball conversion is equivalent
+to `d <= 4`, whereas the common predicate itself is meaningful without an
+upper dimension bound.
+
+`CommonProposition61L1RemainderBoundAt ctx ell` keeps the phase-point carrier,
+Lebesgue measure, closed-unit-position-ball volume,
+`gaussianMass (ctx.weight ell) d`, and
+`epsilon^(ctx.exponent ell)`.  The sole consumer combines this explicit
+premise with the equation-(6.1) field of `CommonProposition61At`, pointwise
+finiteness of the extended-nonnegative solution, its `AEMeasurable` property,
+and a supplied mass upper bound.  It concludes the exact approximation-mass
+bound by that mass plus the unchanged remainder constant.  It assumes no
+`LatticeBallsCover` and supplies no tensor-power theorem already owned by the
+neutral Step-3 API.
+
+`PageSixtyTwoRemainderL1LegacyCommonBridge` records only the definitional
+compatibility with the earlier legacy predicate.  For a supplied flat legacy
+context, `proposition61L1RemainderBoundAt_legacy_iff_common` is `Iff.rfl`
+after the lossless `mainEstimateContextEquivCommonLegacy` decomposition.  The
+bridge changes the record presentation but neither constructs a legacy
+context from arbitrary common data nor relates legacy global enumerations to
+exact fixed-root fibers.
+
+Neither source constructs an inhabitant of the remainder predicate, removes
+the lattice-cover obstruction, reconstructs Formulae from a neutral view,
+extends an enumeration, proves an aggregate-to-termwise implication, derives
+a quantitative rate, performs the final page-62 assembly, proves Proposition
+5.18, or proves Theorem 1.
+
+The common source has SHA-256
+`6d878eaa3860cbae828986855e91f4ad02df2360f6084885bb3a3a29b9f3b436`,
+117 lines and 5187 bytes, three direct imports, two public declarations, and
+no private declaration.  The bridge has SHA-256
+`974b547c78ed1e6dcb0b9313e9b86f13274a00784e8c904e245b7bd33b0842d4`,
+45 lines and 1842 bytes, three direct imports, one public declaration, and no
+private declaration.  Exactly the three public declarations enter both
+registries once, with the common source first and each source internally in
+source order.  Static integration projects 9,460 build jobs, 804 umbrella
+modules, 805 trust files, an 804-module/1,523-edge import DAG, 5,157 axiom
+declarations, 7,310 blueprint declarations, English 16, and links 16 files/11
+local links.  These counts remain pending until the root-owned staged full
+verification.

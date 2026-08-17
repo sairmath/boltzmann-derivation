@@ -7775,6 +7775,61 @@ DAG, 5,154 axiom declarations, 7,307 blueprint declarations, English 16, and
 links 16 files/11 local links.  These values remain pending until the
 root-owned staged full verification.
 
+## Common page-62 remainder boundary and compatibility freeze
+
+The first frozen source is
+`Boltzmann/Estimates/PageSixtyTwoCommonRemainderL1Boundary.lean`.  Its three
+direct imports, in lexical order, are
+`Boltzmann.Estimates.MaxwellianDensity`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+and `Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates`.
+Its two public declarations, in source order, are
+
+- `Boltzmann.Estimates.CommonProposition61L1RemainderBoundAt`;
+- `Boltzmann.Estimates.commonLintegral_abs_fA_le_of_remainderL1`.
+
+The predicate freezes the exact phase-point `L1` remainder boundary used in
+Step 3 on printed page 62, with Lebesgue measure, the closed unit ball in
+position space, Gaussian mass at the common equation-(1.34) weight, and the
+common equation-(1.34) epsilon exponent.  It is an explicit premise and not a
+consequence of the signed equation-(6.2) `Bol` norm in this module.
+
+The consumer freezes the direct remainder premise, the equation-(6.1)
+decomposition in `CommonProposition61At`, pointwise solution finiteness,
+solution `AEMeasurable`, and a supplied solution-mass upper bound.  Its
+conclusion is the approximation `L1` mass bounded by that mass plus the exact
+remainder constant.  No lattice-cover hypothesis or tensor-power conclusion
+is frozen.
+
+The second frozen source is
+`Boltzmann/Estimates/PageSixtyTwoRemainderL1LegacyCommonBridge.lean`.  Its
+three direct imports, in lexical order, own the common predicate, the legacy
+predicate, and the flat/common context equivalence.  Its sole public theorem
+is
+`Boltzmann.Estimates.proposition61L1RemainderBoundAt_legacy_iff_common`.
+For a supplied `MainEstimateContext`, it freezes literal `Iff.rfl` equality
+after `mainEstimateContextEquivCommonLegacy`; it freezes no equivalence between
+legacy global enumerations and exact fixed-root fibers.
+
+Both sources have no private declarations.  No inhabitant of either remainder
+predicate, common-to-legacy context constructor, Formulae reconstruction,
+enumeration extension, aggregate-to-termwise inference, all-dimensional
+derivation from the signed `Bol` norm, rate, final assembly, Proposition 5.18
+result, allowed-dependency conclusion, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`6d878eaa3860cbae828986855e91f4ad02df2360f6084885bb3a3a29b9f3b436`
+for the 117-line/5187-byte common source and
+`974b547c78ed1e6dcb0b9313e9b86f13274a00784e8c904e245b7bd33b0842d4`
+for the 45-line/1842-byte bridge.  Each source has three direct imports; the
+common source has two public declarations and the bridge has one.  Independent
+source audits passed.  Exactly the three public declarations enter both
+registries once, common source first and internally in source order.  Static
+integration projects 9,460 build jobs, 804 umbrella modules, 805 trust files,
+an 804-module/1,523-edge DAG, 5,157 axiom declarations, 7,310 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until the root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

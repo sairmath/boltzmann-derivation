@@ -17591,3 +17591,55 @@ jobs, 801 umbrella modules, 802 trust files, an 801-module/1,509-edge DAG,
 axiom declarations, 7,307 blueprint declarations, English 16, and links 16
 files/11 local links.  The projected counts remain pending until the
 root-owned staged full verification.
+
+## 2026-08-17: isolate the common page-62 remainder boundary
+
+Added two representation-boundary sources.  The common source
+`Boltzmann/Estimates/PageSixtyTwoCommonRemainderL1Boundary.lean` has the exact
+public API
+
+- `Boltzmann.Estimates.CommonProposition61L1RemainderBoundAt`;
+- `Boltzmann.Estimates.commonLintegral_abs_fA_le_of_remainderL1`.
+
+The predicate retains the phase-point `L1` carrier and the complete
+closed-ball-volume, Gaussian-mass, and epsilon-exponent constant used after
+Proposition 6.1 on printed pages 61--62.  It remains an explicit premise in
+every dimension because the existing conversion from equation (6.2)'s signed
+`Bol` norm requires the lattice-cover condition equivalent to `d <= 4`.
+
+The mass consumer uses only the direct remainder premise, equation (6.1),
+pointwise solution finiteness, solution `AEMeasurable`, and a supplied mass
+upper bound.  It concludes the exact mass bound for `f^A`.  The tensor-power
+consumer is already provided by the representation-neutral Step 3 and is not
+duplicated.
+
+The separate source
+`Boltzmann/Estimates/PageSixtyTwoRemainderL1LegacyCommonBridge.lean` adds only
+`Boltzmann.Estimates.proposition61L1RemainderBoundAt_legacy_iff_common`.  It is
+`Iff.rfl` under `mainEstimateContextEquivCommonLegacy` for a supplied flat
+legacy context.  It constructs no legacy context from arbitrary common data,
+adds no exact-to-legacy enumeration map, and proves no remainder bound.
+
+Neither source reconstructs Formulae, infers termwise facts from aggregate
+identities, removes the dimensional obstruction, derives a rate, performs the
+final page-62 assembly, proves Proposition 5.18, or proves Theorem 1.  Both
+sources have no private declarations.
+
+The common source SHA-256 is
+`6d878eaa3860cbae828986855e91f4ad02df2360f6084885bb3a3a29b9f3b436`;
+it has 117 lines and 5187 bytes, three direct imports, and two public
+declarations.  The bridge SHA-256 is
+`974b547c78ed1e6dcb0b9313e9b86f13274a00784e8c904e245b7bd33b0842d4`;
+it has 45 lines and 1842 bytes, three direct imports, and one public
+declaration.  Exactly these three declarations enter both registries, common
+source first and internally in source order.
+
+The clean verified predecessor is
+`48c9b064bbd799368104e5ec36c44c7b11dbdb96`, with actual counts 9,458 build
+jobs, 802 umbrella modules, 803 trust files, an 802-module/1,517-edge DAG,
+5,154 axiom declarations, 7,307 blueprint declarations, English 16, and links
+16 files/11 local links.  This static integration projects 9,460 build jobs,
+804 umbrella modules, 805 trust files, an 804-module/1,523-edge DAG, 5,157
+axiom declarations, 7,310 blueprint declarations, English 16, and links 16
+files/11 local links.  The projected counts remain pending until the
+root-owned staged full verification.
