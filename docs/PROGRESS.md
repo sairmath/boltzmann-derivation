@@ -16405,3 +16405,40 @@ Static integration checks project 9,436 build jobs, 780 umbrella modules,
 declarations, 7,168 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-17: isolate the raw Penrose-fiber locality boundary
+
+Added
+`Boltzmann/Main/Proposition518Equation579PenroseFiberRawLocalityBoundary.lean`.
+The module factors the exact raw graph sum into its self-`H0` tensor and the
+full ambient residual.  Since the tensor itself factors through restriction,
+residual locality implies raw locality; the converse and public iff retain an
+explicit everywhere-nonzero tensor premise.
+
+A conditional obstruction theorem takes equal-restriction configurations,
+a nonzero tensor, and unequal residuals as premises.  It does not construct
+counterexample data or witnesses.  The canonical fixed-sector local value is
+defined using the committed zero extension, and its ambient lift is exact iff
+the raw sum factors through `H0`.  A final theorem records that two supplied
+ambient lifts from one global raw family force cross-sector equality for the
+same finite carrier; no global family or lift is constructed.
+
+The source map is equations (5.76)--(5.79), printed page 55.  The external
+factor still compares `H1` with its full complement, so the canonical filter
+and selected-support locality do not prove residual locality.  No
+unconditional locality or nonlocality, equation-(5.70) family, cumulant
+representation, all-paper-forest range, full equation (5.79), printed
+equation (5.81), complete equation (5.82), Proposition 5.18, estimate, rate,
+zero-time bound, or Theorem 1 follows.
+
+The source SHA-256 is
+`b7d7a1d6dc04ab8d39ae9941463ec1d7991bfd66cad01ab5d4a690458239e6f9`;
+the file has 257 lines and 11665 bytes, two direct imports, six public
+declarations, and four private theorems.  Exactly the public six enter both
+registries in source order; the four helpers enter neither.
+
+Static integration checks project 9,437 build jobs, 781 umbrella modules,
+782 trust-audited Lean files, a 781-module/1,472-edge DAG, 5,021 axiom
+declarations, 7,174 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.

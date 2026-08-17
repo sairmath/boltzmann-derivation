@@ -6063,3 +6063,26 @@ has SHA-256
 `05ea9c765b327050f4b31889a91296d00b4e029f6bc8f621c0a9a89d6c9876a2`,
 238 lines and 11071 bytes, one direct import, five public declarations, and
 five private declarations.
+
+### Raw Penrose-fiber locality boundary at equation (5.79)
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Inclusion-exclusion (5.76), the Penrose fiber identity (5.77), and the regrouping (5.78)--(5.79), printed page 55 | `Boltzmann.Main.equation579H0FilteredPenroseFiberGraphSum_eq_selfTensor_mul_residual` | Identifies the literal raw graph sum with the self-`H0` initial-density tensor times the full ambient residual. |
+| The displayed `H0` carrier in (5.78)--(5.79), while the external factor still compares `H1` with its full complement | `Boltzmann.Main.equation579H0FilteredPenroseFiberGraphSum_factorsThrough_iff_residual_of_tensor_ne` and `Boltzmann.Main.not_factorsThrough_equation579H0FilteredPenroseFiberGraphSum_of_residual_witnesses` | Reduces raw locality to residual locality under an everywhere-nonzero tensor and gives only a conditional witness obstruction.  Neither residual locality nor witness existence is asserted. |
+| The local notation in (5.79), implemented explicitly by restriction and zero extension | `Boltzmann.Main.equation579H0LocalPenroseFiberGraphSum` and `Boltzmann.Main.equation579H0FilteredPenroseFiberGraphSum_factorsThrough_iff_canonicalLift` | Defines the canonical fixed-sector local value and proves that its lift is exact iff the ambient raw sum factors through `H0`. |
+| Reusing one finite carrier inside different ambient sectors | `Boltzmann.Main.equation579H0FilteredPenroseFiberGraphSum_crossSector_eq_of_globalRawLift` | Shows that two supplied lifts from one global raw family force equality of the two canonical values; it constructs neither the family nor its lifts. |
+
+The canonical `h0Candidate = H0` filter controls the retained carrier and
+selected support, not the outside-`H0` cross indicator or every allowed-edge
+coordinate.  Thus no unconditional locality or nonlocality, global
+equation-(5.70) raw family, cumulant representation, full equation (5.79),
+printed equation (5.81), complete equation (5.82), Proposition 5.18,
+estimate, rate, zero-time bound, or Theorem 1 is proved.
+
+The source
+`Boltzmann/Main/Proposition518Equation579PenroseFiberRawLocalityBoundary.lean`
+has SHA-256
+`b7d7a1d6dc04ab8d39ae9941463ec1d7991bfd66cad01ab5d4a690458239e6f9`,
+257 lines and 11665 bytes, two direct imports, six public declarations, and
+four private theorems.

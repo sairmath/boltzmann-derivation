@@ -6520,6 +6520,51 @@ The source has 238 lines and 11071 bytes, with one import, five public
 declarations, and five private declarations.  Exactly the public five enter
 both registries in source order; the private mechanics enter neither.
 
+## Proposition 5.18 raw Penrose-fiber locality boundary freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579PenroseFiberRawLocalityBoundary.lean`.
+Its direct imports are the `H0`-restricted coverage-candidate bridge followed
+by the raw Penrose-fiber cumulant representation boundary.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Main.equation579H0FilteredPenroseFiberGraphSum_eq_selfTensor_mul_residual`;
+- `Boltzmann.Main.equation579H0FilteredPenroseFiberGraphSum_factorsThrough_iff_residual_of_tensor_ne`;
+- `Boltzmann.Main.not_factorsThrough_equation579H0FilteredPenroseFiberGraphSum_of_residual_witnesses`;
+- `Boltzmann.Main.equation579H0LocalPenroseFiberGraphSum`;
+- `Boltzmann.Main.equation579H0FilteredPenroseFiberGraphSum_factorsThrough_iff_canonicalLift`;
+- `Boltzmann.Main.equation579H0FilteredPenroseFiberGraphSum_crossSector_eq_of_globalRawLift`.
+
+The factorization freezes the raw graph sum as the self-`H0` tensor times the
+full ambient residual.  Residual locality implies raw locality without a
+nonvanishing premise; the reverse direction and iff freeze an explicit
+everywhere-nonzero tensor assumption.  The obstruction freezes only a
+conditional implication from supplied equal-restriction, nonzero-tensor, and
+unequal-residual witnesses.
+
+The local definition freezes evaluation at the committed zero extension.
+The next theorem freezes exact equivalence between factor-through and the
+canonical lift equality.  The cross-sector theorem freezes only the equality
+forced by two supplied lifts from one raw family on the same finite carrier;
+it freezes no family or lift construction.  All four tensor, directional,
+and restriction-extension proof helpers remain private and leak into no
+public signature.
+
+The source map is equations (5.76)--(5.79), printed page 55.  The retained
+filter localizes `H1` and selected support but leaves the outside-`H0` cross
+indicator and possible allowed-edge dependence in the residual.  No
+unconditional locality or nonlocality, global equation-(5.70) raw family,
+cumulant representation, all-paper-forest identification, full equation
+(5.79), printed equation (5.81), complete equation (5.82), Proposition 5.18,
+estimate, rate, zero-time bound, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`b7d7a1d6dc04ab8d39ae9941463ec1d7991bfd66cad01ab5d4a690458239e6f9`.
+The source has 257 lines and 11665 bytes, with two imports, six public
+declarations, and four private theorems.  Exactly the public six enter both
+registries in source order; the private helpers enter neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

@@ -8015,3 +8015,43 @@ source SHA-256 is
 `05ea9c765b327050f4b31889a91296d00b4e029f6bc8f621c0a9a89d6c9876a2`;
 the file has 238 lines and 11071 bytes, one direct import, five public
 declarations, and five private declarations.
+
+## Raw Penrose-fiber `H0` locality boundary assumptions
+
+`Proposition518Equation579PenroseFiberRawLocalityBoundary` imports the
+`H0`-restricted coverage-candidate bridge and the raw Penrose-fiber cumulant
+representation boundary, in that order.  Its six public declarations expose
+the exact tensor--residual factorization, the conditional locality iff and
+obstruction, the canonical fixed-sector local value and lift iff, and a
+necessary cross-sector equality.  Its four directional and
+restriction-extension helpers remain private and enter neither registry.
+
+The raw graph sum is pointwise the self-`H0` initial-density tensor times the
+full ambient coverage residual.  The self tensor factors through
+`restrictPaperConfiguration H0`; consequently residual locality implies raw
+locality without another premise.  The reverse direction, and hence the
+public iff, explicitly assumes that the self tensor is nonzero at every
+ambient configuration.
+
+The nonlocality theorem is conditional on two supplied configurations with
+equal `H0` restrictions, a nonzero self tensor, and unequal residual values.
+It constructs no such witnesses.  The canonical local definition evaluates
+the raw graph sum at the existing zero extension; equality of its lift with
+the ambient raw sum is equivalent to factor-through.  A single raw family
+lifting the same finite carrier in two ambient sectors would force equality
+of their canonical values, but no global family or lift is constructed.
+
+On printed page 55, equations (5.76)--(5.79) retain the external indicator
+from `H1` to its full complement.  The canonical filter supplies
+`H1 subset H0` and selected-support locality, but does not remove the
+outside-`H0` cross indicator or every allowed-edge dependency.  The module
+therefore proves neither unconditional locality nor unconditional
+nonlocality, and it proves no equation-(5.70) family, cumulant representation,
+all-paper-forest identification, full equation (5.79), printed equation
+(5.81), complete equation (5.82), Proposition 5.18, estimate, rate,
+zero-time bound, or Theorem 1.
+
+The authoritative source SHA-256 is
+`b7d7a1d6dc04ab8d39ae9941463ec1d7991bfd66cad01ab5d4a690458239e6f9`;
+the file has 257 lines and 11665 bytes, two direct imports, six public
+declarations, and four private theorems.

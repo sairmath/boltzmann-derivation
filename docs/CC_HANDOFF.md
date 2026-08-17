@@ -16,30 +16,31 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`f8e98be7694c14395b69a2e9f2c6f11454336089`
-(`Override cumulants with equation 5.70 families`).  It adds one source and
-its umbrella import, updates both declaration registries and the four English
+`28eea3fad9c8249f3d7cd67e56abc1e795a4bdd0`
+(`Define canonical finite correlation targets`).  It adds one source and its
+umbrella import, updates both declaration registries and the four English
 ledgers, and updates this handoff.  The index contains exactly those nine
 paths, the working tree is clean, and no checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation570CanonicalFiniteCorrelationTarget.lean`,
+`Boltzmann/Main/Proposition518Equation579PenroseFiberRawLocalityBoundary.lean`,
 SHA-256
-`05ea9c765b327050f4b31889a91296d00b4e029f6bc8f621c0a9a89d6c9876a2`,
-238 lines and 11071 bytes.  Its sole direct import is the equation-(5.70)
-cumulant dependency override.  It has five public declarations and five
-private declarations.  The public five enter both registries in source
-order; all private transport mechanics enter neither.
+`b7d7a1d6dc04ab8d39ae9941463ec1d7991bfd66cad01ab5d4a690458239e6f9`,
+257 lines and 11665 bytes.  Its two direct imports are the `H0`-restricted
+coverage-candidate bridge and the raw Penrose-fiber cumulant representation
+boundary, in that order.  It has six public declarations and four private
+theorems.  The public six enter both registries in source order; all private
+helpers enter neither.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,436 build jobs;
-- 780 umbrella modules and 781 trust-audited Lean files;
-- a 780-module/1,470-internal-edge import DAG;
-- 5,015 axiom-audited declarations using only `Classical.choice`,
+- 9,437 build jobs;
+- 781 umbrella modules and 782 trust-audited Lean files;
+- a 781-module/1,472-internal-edge import DAG;
+- 5,021 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,168 blueprint declarations;
+- 7,174 blueprint declarations;
 - the English check on 16 files;
 - and the documentation-link check on 16 files and 11 local links.
 
@@ -51,34 +52,29 @@ second full verification merely to reproduce these measurements.
 
 ### Current Proposition-5.18 frontier
 
-The new module defines the equation-(5.70) target from the existing real
-zero-time canonical-sector correlation.  It pulls that correlation back
-along the deterministic increasing enumeration of every finite
-natural-number carrier.  The Lean definition is total on every finite `Q`;
-only its paper interpretation is restricted to
-`Q.card <= parameters.A 0`.
+The new module identifies the exact raw Penrose-fiber graph sum with its
+self-`H0` initial-density tensor times the full ambient residual.  The tensor
+factors through restriction, so residual locality implies raw locality.  The
+reverse direction and public iff visibly require pointwise nonvanishing of
+that tensor.
 
-On the literal `paperParticleLabelSet s`, the new target agrees pointwise
-with `data.correlation s 0`, without any permutation premise.  A distinct
-theorem, under `MatchesOriginalFlow`, identifies its `ENNReal.ofReal` image
-almost everywhere with the complete zero-time initial factorial series.  The
-almost-everywhere bridge is not upgraded to a pointwise identity.
+The nonlocality theorem is conditional on supplied equal-restriction,
+nonzero-tensor, and unequal-residual witnesses; it constructs no
+counterexample.  The canonical fixed-sector local value is evaluation at the
+committed zero extension, and its lift is exact iff the ambient raw sum
+factors through `H0`.  A final theorem records only the cross-sector equality
+forced by two supplied lifts from one raw family on the same finite carrier.
 
-Arbitrary finite-carrier equivalences can introduce coordinate permutations.
-The new cross-`Fin` equivariance predicate states exactly the missing
-correlation-invariance premise, and the relabel theorem is conditional on it.
-No existing density symmetry or flow API is claimed to inhabit that
-predicate.  The module also proves no `target empty = 1` normalization; the
-dependency override requires that premise separately.
-
-The next substantive tasks are to construct the missing equivariance, raw
-Penrose family, bounded expansion, and ambient-to-local lift, and then to
-discharge the dependency override's exact equation-(3.15) compatibility.
-None is automatic here.  The source map is equation (1.11), printed page 5;
-equation (5.70), printed page 54; and equations (5.74)--(5.79), printed page
-55.  No locality, all-paper-forest identification, unconditional full
-equation (5.79), printed equation (5.81), complete equation (5.82),
-Proposition 5.18, estimate, rate, or Theorem 1 follows.
+The next substantive task is to construct residual locality or explicit
+obstruction witnesses and, separately, the global raw family and coherent
+ambient lifts needed by the equation-(5.70) construction.  The source map is
+equations (5.76)--(5.79), printed page 55.  The full-complement external
+indicator and possible allowed-edge dependence remain; the canonical filter
+alone does not localize the residual.  No unconditional locality or
+nonlocality, global raw family, cumulant representation, all-paper-forest
+identification, full equation (5.79), printed equation (5.81), complete
+equation (5.82), Proposition 5.18, estimate, rate, zero-time bound, or Theorem
+1 follows.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
