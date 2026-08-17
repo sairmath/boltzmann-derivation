@@ -17260,3 +17260,56 @@ jobs, 797 umbrella modules, 798 trust files, a 797-module/1,498-edge DAG,
 5,088 axiom declarations, 7,241 blueprint declarations, English 16, and
 links 16 files/11 local links.  The projected counts remain pending until the
 root-owned staged full verification.
+
+## 2026-08-17: isolate the representation-neutral Proposition 3.25 consumer view
+
+Added
+`Boltzmann/Molecule/Proposition325RepresentationNeutralConsumerView.lean`.
+The module directly imports only
+`Proposition325ExactRootFiberFormula` and exposes six public declarations
+with no private helper.
+
+Three predicates isolate exactly the representation-independent clauses
+carried by the downstream arguments.  `Proposition325InitialApproximation`
+is the initial-value clause of equation (3.16).
+`Proposition325InitialTotalErrorZero` retains the equation-(3.18) range
+`1 <= s <= A_0`.  `Proposition325PositiveLayerTotalErrorSplit` quantifies
+over a literal positive layer and retains `1 <= s <= A_ell`.
+
+`Proposition325RepresentationNeutralConsumerView` also carries equations
+(3.14), (3.15), and (3.19) and the empty-cumulant convention.  The two public
+projection theorems construct this same view from a supplied complete legacy
+formula package or a supplied complete exact-root-fiber formula package.
+Neither theorem has a converse, and no equivalence between the complete
+packages is asserted.
+
+The view is not a weakened replacement for either full Proposition-3.25
+package.  The source packages continue to retain every molecule sum, exact
+root carrier, equation-(3.17) field, equation-(3.18) `FError` estimate,
+classwise `L1` premise, and equation-(3.20) terminal `A_L` clause.  No
+aggregate identity is used to derive a class-level statement.
+
+The source map is Proposition 3.25 and equations (3.14)--(3.20) on printed
+pages 33--34, `E_empty = 1` in the hypothesis of Proposition 5.16 on printed
+page 49, and the consumer argument on printed page 62.  The module is placed
+in the molecule layer so both molecule-level initial-density bridges and
+higher estimate-level consumers can import it without a cycle.  It performs
+no context migration and constructs no formula, existence inhabitant, fiber
+enumeration, Proposition 5.18 result, analytic estimate, rate, or Theorem 1
+result.
+
+The frozen source SHA-256 is
+`596f6626df6eeea4c7ef2a38f41802ae37de185918941c7f209c77d685d36310`;
+the file has 131 lines and 6042 bytes, one direct import, six public
+declarations, and no private declaration.  Exactly the public declarations
+enter both registries once in source order.
+
+The clean verified predecessor is
+`05761939d2672a4bcd52d7ac1b31ca21831afb30`, with actual counts 9,453 build
+jobs, 797 umbrella modules, 798 trust files, a 797-module/1,498-edge DAG,
+5,088 axiom declarations, 7,241 blueprint declarations, English 16, and links
+16 files/11 local links.  This static integration projects 9,454 build jobs,
+798 umbrella modules, 799 trust files, a 798-module/1,499-edge DAG, 5,094
+axiom declarations, 7,247 blueprint declarations, English 16, and links 16
+files/11 local links.  The projected counts remain pending until the
+root-owned staged full verification.

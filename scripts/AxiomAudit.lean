@@ -143,6 +143,7 @@ import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
 import Boltzmann.Molecule.Proposition325ExactRootFiberFormula
 import Boltzmann.Molecule.Proposition325GlobalFClassEnumerationObstruction
 import Boltzmann.Molecule.Proposition325InitialDensityBridge
+import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 import Boltzmann.Molecule.Proposition325RetainedDensityTensorBridge
 import Boltzmann.Statistical.ContactBoundary
 import Boltzmann.Statistical.GrandCanonicalActivitySplit
@@ -5442,3 +5443,9 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.Proposition325ExactRootFiberExistence
 #print axioms Boltzmann.Molecule.Proposition325Formulae.toExactRootFiber
 #print axioms Boltzmann.Molecule.Proposition325Existence.toExactRootFiber
+#print axioms Boltzmann.Molecule.Proposition325InitialApproximation
+#print axioms Boltzmann.Molecule.Proposition325InitialTotalErrorZero
+#print axioms Boltzmann.Molecule.Proposition325PositiveLayerTotalErrorSplit
+#print axioms Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
+#print axioms Boltzmann.Molecule.Proposition325Formulae.toRepresentationNeutralConsumerView
+#print axioms Boltzmann.Molecule.Proposition325ExactRootFiberFormulae.toRepresentationNeutralConsumerView
