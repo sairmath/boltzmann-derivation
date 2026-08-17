@@ -16,71 +16,76 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`307adb4b56cf3eae33ad7a36c2febdf483ea7a0f`
-(`Normalize the empty Penrose fiber`).  It adds one source and its umbrella
+`aee36b7cf63ef8dafd56abb6a183b24d06c5ce0d`
+(`Bound the raw aggregate cumulant rate`).  It adds one source and its umbrella
 import, updates both declaration registries and the four English ledgers, and
 updates this handoff.  The index contains exactly those nine paths, the
 working tree matches that index without unstaged drift, and no checkpoint
-commit exists.
+commit exists.  The source passed its independent audit, and the root-owned
+unique full verification passed on this exact staged index.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579RawAggregateCumulantRate.lean`,
+`Boltzmann/Main/Proposition518Equation579RawAggregateZeroTimeRate.lean`,
 SHA-256
-`1cf12af50355affd18a8c67abea6e0f4873dc21a4a23013a670cba06814eee68`,
-386 lines and 18276 bytes.  Its three direct imports are the empty Penrose-
-fiber normalization, the all-`H0` selected-forest rate, and the raw aggregate
-cumulant representation, in lexical order.  It has three public theorems and
-eight private declarations.  Exactly the public three enter both registries
-in source order; the private declarations enter neither.
+`0b2d16fbb28718e05fa3b34263f48084781c0ba5e84f885e9e8a94d6b96bf52c`,
+279 lines and 14598 bytes.  Its three direct imports are the Maxwellian
+excluded-overlap logarithmic-rate module, the all-`H0` selected-forest
+zero-time-rate module, and the raw aggregate cumulant-rate module, in lexical
+order.  It has three public theorems and no private declaration.  Exactly the
+public three enter both registries in source order.
 The public API, in source order, is
-`layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate`,
-`exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_rawAggregate_fixedScales`,
+`exists_pos_correlationErrorL1_zero_le_epsilonPower_add_excludedOverlap_of_initialLaw_fixedScales`,
+`exists_pos_correlationErrorL1_zero_le_epsilonPower_of_initialLaw_fixedScales`,
 and
-`exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_initialLaw_fixedScales`.
+`exists_pos_correlationErrorL1_zero_le_epsilonPower_of_initialLaw_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales`.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,446 build jobs;
-- 790 umbrella modules and 791 trust-audited Lean files;
-- a 790-module/1,486-internal-edge import DAG;
-- 5,048 axiom-audited declarations using exactly the permitted trio
+- 9,447 build jobs;
+- 791 umbrella modules and 792 trust-audited Lean files;
+- a 791-module/1,489-internal-edge import DAG;
+- 5,051 axiom-audited declarations using exactly the permitted trio
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,201 blueprint declarations;
+- 7,204 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
 - and a clean generated/dependency gate 10.
 
-These counts are authoritative measurements from the unique full verification
-run on this exact staged index, not projections from the predecessor or
-source-local static checks.  Do not rerun full verification merely to
-reproduce them.
+These are authoritative measurements from the unique full verification run,
+not projections from the predecessor or source-local checks.  Do not rerun
+Lean or full verification merely to reproduce them.  CC actualization changes
+only this handoff and reruns only the generator, English, and link checks.
 
 ### Current Proposition-5.18 frontier
 
-The first new theorem bounds the actual layer-zero cumulant-gap `L1` norm by
-the exact finite sum of selected pre-absorption integral sums over nonempty
-`H0`.  It assumes equation (3.16), the complete raw aggregate representation,
-and `1 <= s <= A 0`.  The complete aggregate equality is rewritten only as a
-whole; the raw finite sum is then split at the empty carrier, whose raw graph
-factor is structurally one.  No individual cumulant is recovered from the
-aggregate, and no `RepresentationAt` or `hEmpty` premise appears.
+The first new theorem applies the constructed raw aggregate layer-zero gap
+rate to the exact equation-(1.18) zero-time correlation-error bridge.  Under
+the standard premises `h315`, `h316`, `h318`, `hzero`, `hflow`, and
+`hinitial`, it retains exactly one literal hard-core excluded-overlap integral
+beside the requested power.  No `Proposition325EmptyCumulant`, `hEmpty`,
+individual `RepresentationAt`, or global `ConcreteSigned` premise appears.
 
-The second theorem combines this inequality with the all-nonempty-`H0`
-threshold to prove the fixed-scale layer-zero gap rate while retaining the
-raw aggregate representation explicitly.  The third constructs that
-representation internally from exactly `h315`, `h316`, `h318`, `hzero`,
-`hflow`, and `hinitial`.  Both terminals use the same
-`parameters.epsilon` throughout and derive the `A 0` cap from the nonempty
-logarithmic sector range.
+The second theorem chooses
+`sourceRate = (targetRate + min (initialLinkUpsilon d) d) / 2`.  The aggregate
+gap and the one overlap estimate use that same midpoint and the same
+`parameters.epsilon`; a `Fin 2` family with exactly two entries absorbs the
+two powers.  The overlap term is retained once, estimated once, and never
+duplicated.
 
-The source map is printed page 34, pages 54--56, and the zero-time
-decomposition on printed page 62.  This does not yet prove the genuine
-zero-time `correlationErrorL1` rate: the excluded-overlap estimate and finite
-power absorption remain downstream in Step 5 on page 62.  No termwise full
-equation (5.79), equation (5.81), equation (5.82), Proposition 5.18, missing
-`B0` estimate, positive-time rate, or Theorem 1 follows.
+The third theorem derives the finite AE density cap
+`ENNReal.ofReal A * gaussianMass (2 * beta) d` from a supplied paper solution
+and the equation-(1.16) Maxwellian essential-supremum estimate.  It reaches
+the generated zero-time power endpoint with the same six structural and
+law/flow premises and no representation source.
+
+The source map is equations (1.16) and (1.18), printed page 6; equations
+(3.15), (3.16), and (3.18), printed page 34; equation (5.70), printed page
+54; the selected-forest route on printed pages 55--56; and Step 5 on printed
+page 62.  Positivity of `targetRate` is not assumed.  No termwise full
+equation (5.79), equation (5.81), complete equation (5.82), missing `B0`
+estimate, positive-time rate, full Proposition 5.18, or Theorem 1 follows.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
