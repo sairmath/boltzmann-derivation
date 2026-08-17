@@ -16,70 +16,63 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`ecbeb74bf1def2449a35f81a96d83fdb18e7257d`
-(`Bound selected forest branch integrals`).  The authoritative source and its
-eight standard integration companions form an exact staged verified
+`0366c7e745afd87428af8309cac55b08f6c594f7`
+(`Lift selected branch sums to ambient integrals`).  The authoritative source
+and its eight standard integration companions form an exact staged verified
 checkpoint.  No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579H0SelectedAggregateLIntegral.lean`,
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestAllH0MixedPower.lean`,
 SHA-256
-`f3efe61c3e6d73400a63fada2a12808aae0d8615e661e82f5135488922df53a5`,
-977 lines and 43908 bytes.  Its exact direct imports, in order, are the
-corrected coverage-candidate bridge and the selected-forest pre-absorption
-module.  It has two public theorems and thirty-one private declarations.  The
-public pair enters both registries exactly once and in source order; no private
-name enters either registry.
+`1b4a0b1a4cd1b2a26c3f46042fdb9317a655c3e92001e7eddd04c9b28979c326`,
+652 lines and 30633 bytes.  Its sole direct import is the selected-forest
+mixed-power-rate module.  It has four public theorems and nine private
+helpers.  The public four enter both registries exactly once and in source
+order; no private helper enters either registry.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,426 build jobs;
-- 770 umbrella modules and 771 trust-audited Lean files;
-- a 770-module/1,454-internal-edge import DAG;
-- 4,963 axiom-audited declarations using only
+- 9,427 build jobs;
+- 771 umbrella modules and 772 trust-audited Lean files;
+- a 771-module/1,455-internal-edge import DAG;
+- 4,967 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,116 blueprint declarations;
+- 7,120 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
 - and the clean generated/dependency gate 10.
 
-These counts are authoritative measurements from the unique full
-verification on this exact staged index, not projections or predecessor
-counts.  Do not run a second full verification merely to reproduce them.
+These are authoritative measurements from the unique full verification on
+this exact staged index, not projections or predecessor counts.  Do not run a
+second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-At one literal `H0`, the private proof establishes measurability of the
-corrected local coverage coefficient and selected-close product for every
-dependent `H1`, certified output `F`, and exact
-`h0Candidate F = H0` branch.  Two finite `lintegral_finsetSum'` steps
-identify the integral of that literal aggregate with
-`equation579H0SelectedPreAbsorptionIntegralSum`.  No aggregate estimate is
-reversed and no infinite sum is interchanged with an integral.
+In the explicit Lean unordered realization, each certified output has one
+canonical `h0Candidate`.  Summing its literal equality with `H0` over the
+finite carrier of nonempty targets therefore collapses exactly to
+`h0Candidate.Nonempty`; it does not introduce a coarse `2^s` target
+factor.  The resulting dependent `H1,F` mixed-power sum has the same
+weighted-outer control, with separate terms for nonempty `H1` and for the
+selected-edge contribution when `H1` is empty.
 
-Under the explicit equation-(3.16) premise, the complement tensor built from
-`data.fA 0` has absolute one-particle mass one.  The first public theorem
-uses the exact full/local product-measure split and restriction locality to
-prove
+The terminal theorem fixes `d`, finite `rho`, and a target below both
+`initialLinkUpsilon d` and `d` before choosing one positive threshold.
+Later parameters, data, and logarithmically capped `s` use the same
+`parameters.epsilon`.  The threshold depends on `rho`, and positivity of
+the target is not assumed.
 
-```text
-lintegral |fA-zero complement tensor * corrected selected majorant|
-  = equation579H0SelectedPreAbsorptionIntegralSum data H0.
-```
-
-The second public theorem integrates the existing pointwise absolute bound
-for the canonical signed `H0` ambient series against that same complement
-tensor.  Both statements explicitly specialize `H = H0`, retain full
-ambient `z`, and use one `parameters.epsilon`.
-
-The source map is equation (3.16), printed page 34, equations
-(5.79)--(5.80), printed page 55, and the corrected route toward equations
-(5.81)--(5.82), printed page 56.  No outer `H0` sum, `2^s` loss,
-finiteness, rate, cumulant representation, full equation (5.79), printed
-equation (5.81), complete equation (5.82), Proposition 5.18, or Theorem 1 is
-proved.
+The source map is the outer regrouping in equation (5.78) and retained
+relation in equation (5.79), printed page 55, the corrected route toward
+equations (5.81)--(5.82), printed page 56, and the imported page-62 scalar
+absorber.  The result is specific to the Lean unordered implementation and
+does not identify its range with all paper forests.  It sums only nonempty
+`H0`, so full printed equation (5.78) is not proved.  There is no actual
+branch-integral or integral-sum control, sum--integral interchange, full
+equation (5.79), complete equation (5.82), cumulant representation,
+Proposition 5.18, or Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

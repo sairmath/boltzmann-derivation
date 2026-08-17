@@ -7597,3 +7597,40 @@ Theorem 1.  The source map is equation (3.16), printed page 34, equations
 (5.81)--(5.82), printed page 56.  The frozen source SHA-256 is
 `f3efe61c3e6d73400a63fada2a12808aae0d8615e661e82f5135488922df53a5`;
 it has 977 lines and 43908 bytes.
+
+## The nonempty-H0 mixed-power sum collapses through the canonical target
+
+`Proposition518Equation579H0SelectedForestAllH0MixedPower` has the sole
+direct import `Proposition518Equation579H0SelectedForestMixedPowerRate`.  It
+has four public theorems and nine private helpers.
+
+For every retained `H1` and certified output `F`, the explicit Lean unordered
+realization has one canonical `h0Candidate`.  Summing the literal equality
+`h0Candidate F = H0` over the finite carrier of nonempty `H0` therefore
+collapses exactly to the predicate `h0Candidate.Nonempty`; no outer `2^s`
+factor is introduced.  The resulting dependent `H1,F` sum is bounded by a
+weighted outer expression that separately retains the nonempty-`H1` term and
+the possible selected-edge contribution when `H1` is empty.
+
+The terminal scalar theorem fixes `d`, a finite `rho`, and a target below
+both `initialLinkUpsilon d` and `d` before choosing its positive threshold.
+Later parameters, data, and logarithmically capped `s` use the same
+`parameters.epsilon`.  The threshold depends on `rho` and is not uniform in
+it.  Positivity of `targetRate` is not assumed, so decay remains conditional
+on another caller fact.
+
+This is the explicit Lean unordered implementation of the regrouping in
+equation (5.78) and retained relation in equation (5.79), printed page 55,
+followed by the corrected route toward equations (5.81)--(5.82), printed page
+56, and the imported page-62 scalar absorber.  It does not identify the Lean
+range with all paper forests or resolve the ordered/unordered convention.
+The empty `H0` is omitted, so full printed equation (5.78) is not proved.
+There is no signed or full equation (5.79), branch-integral or integral-sum
+control, sum--integral interchange, coverage or spatial-density construction,
+cumulant representation, complete equation (5.82), Proposition 5.18, or
+Theorem 1.
+
+The frozen source SHA-256 is
+`1b4a0b1a4cd1b2a26c3f46042fdb9317a655c3e92001e7eddd04c9b28979c326`;
+the file has 652 lines and 30633 bytes, one direct import, four public
+theorems, and nine private helpers.

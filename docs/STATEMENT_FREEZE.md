@@ -6095,6 +6095,44 @@ The source has 977 lines and 43908 bytes, with two imports, two public
 theorems, and thirty-one private declarations.  Exactly the two public names
 enter both registries in source order; all private declarations remain absent.
 
+## Proposition 5.18 nonempty-H0 mixed-power collapse
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestAllH0MixedPower.lean`.
+Its sole direct import is
+`Boltzmann.Estimates.Proposition518Equation579H0SelectedForestMixedPowerRate`.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Estimates.equation579_sum_H1_nonemptyCandidate_mixed_rpow_le`;
+- `Boltzmann.Estimates.sum_nonemptyH0_equation579H0SelectedPreAbsorptionMixedPowerSum_eq_nonemptyCandidate`;
+- `Boltzmann.Estimates.sum_nonemptyH0_equation579H0SelectedPreAbsorptionMixedPowerSum_le_weightedOuter`;
+- `Boltzmann.Estimates.exists_pos_sum_nonemptyH0_equation579H0SelectedPreAbsorptionMixedPowerSum_le_epsilonPower`.
+
+The statements freeze the explicit Lean unordered `H1`, certified-output,
+selected-edge, and canonical-target carriers.  The outer finite sum ranges
+only over nonempty `H0` and collapses exactly to
+`h0Candidate.Nonempty`, with no target-cardinality factor.  The terminal
+signature fixes `d`, finite `rho`, `targetRate < initialLinkUpsilon d`, and
+`targetRate < d` before the positive threshold; later parameters, data, and
+logarithmically capped `s` use one `parameters.epsilon`.
+
+The source map is equation (5.78) and the retained relation in equation
+(5.79), printed page 55, the corrected route toward equations
+(5.81)--(5.82), printed page 56, and the page-62 scalar absorber.  No
+paper-level all-forest or ordered/unordered identification is frozen.  Since
+the empty target is omitted, full printed equation (5.78) is not frozen.
+There is no target positivity, uniform-in-`rho` threshold, actual branch
+integral or integral-sum bound, sum--integral interchange, full equation
+(5.79), complete equation (5.82), cumulant representation, Proposition 5.18,
+or Theorem 1.
+
+Review evidence dated 2026-08-16 is SHA-256
+`1b4a0b1a4cd1b2a26c3f46042fdb9317a655c3e92001e7eddd04c9b28979c326`.
+The source has 652 lines and 30633 bytes, one import, four public theorems,
+and nine private helpers.  Exactly the public four enter both registries in
+source order; all private helpers remain absent.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
