@@ -16,38 +16,37 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`e60a48aa805ddac73969d18d5c46318bedf93ad6`
-(`Absorb weighted forest branch powers`).  The authoritative source and its
-eight integration companions form an exact staged verified checkpoint.  No
-current checkpoint commit exists.
+`42a4dc8c1bc8858f83fddae16981700f36ad858f`
+(`Derive rates for selected forest powers`).  The authoritative source and its
+eight standard integration companions form an exact staged verified
+checkpoint.  No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerRate.lean`,
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestRateThreshold.lean`,
 SHA-256
-`9d976f57cd0b7faf80349534d6add0e8ff10738164607cb968e0eac42a8daf6f`,
-218 lines and 9980 bytes.  Its exact direct imports, in order, are the
-selected-forest mixed-power compression, selected-forest pre-absorption, and
-weighted outer logarithmic-square absorption modules.
+`d96d0844a0e6a9c1d368a77205d7a3de27cafccf7d1b3c4ee14f329b6d937f9d`,
+97 lines and 4496 bytes.  Its exact direct imports, in order, are the Estimates
+selected-forest mixed-power-rate module and the Main pre-absorption-threshold
+module.
 
-It has two public and two private theorems.  Exactly the two public names enter
-the declaration and axiom registries in source order; both private bridge
-helpers remain absent.  The other checkpoint paths are the generated umbrella,
-those two registries, the four chronological documentation ledgers, and this
-handoff.
+It has one public theorem and no private declaration.  The public name enters
+the declaration and axiom registries exactly once.  The other checkpoint paths
+are the generated umbrella, those two registries, the four chronological
+documentation ledgers, and this handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,424 build jobs;
-- 768 umbrella modules and 769 trust-audited Lean files;
-- a 768-module/1,450-internal-edge import DAG;
-- 4,960 axiom-audited declarations using only
+- 9,425 build jobs;
+- 769 umbrella modules and 770 trust-audited Lean files;
+- a 769-module/1,452-internal-edge import DAG;
+- 4,961 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,113 blueprint declarations;
+- 7,114 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
-- and the generated/dependency gate 10.
+- and the clean generated/dependency gate 10.
 
 These counts come from the unique full verification run on this exact staged
 index, not from the predecessor, source-local gates, or pre-staging static
@@ -55,41 +54,32 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-For one literal nonempty `H0`, the first new theorem preserves the exact
-dependent `H1` and certified-output carriers, selected forest, and retained
-equality test while explicitly bridging
+The new theorem fixes `d`, `L`, finite `rho`, `2 <= d`, `targetRate`, and its
+strict upper bounds by `initialLinkUpsilon d` and `d` before a positive
+`epsilon0`.  Parameters, dimension compatibility, `parameters.L = L`, data,
+the logarithmically capped `s`, literal nonempty `H0`, and a supplied
+`AESpatialDensityBound` occur later.
+
+It takes the minimum of the fixed-scale integral threshold and mixed-power
+rate threshold, uses the same `parameters.epsilon` in both predecessor
+theorems, and proves only
 
 ```text
-ofReal (epsilon^(initialLinkUpsilon d * |H1|))
-  = ofReal (epsilon^initialLinkUpsilon d)^|H1|.
+equation579H0SelectedPreAbsorptionIntegralSum data H0
+  <= equation579H0SelectedPreAbsorptionMixedPowerSum data H0 rho
+  <= ofReal (parameters.epsilon^targetRate).
 ```
 
-It bounds the exact mixed retained sum by
-
-```text
-(1 + q)^(s^2) * (s * a * (1 + a)^s + s^2 * q),
-
-a = ofReal (epsilon^initialLinkUpsilon d),
-q = rho * (ofReal(epsilon)^d * euclideanBallVolumeConstant d).
-```
-
-The terminal theorem fixes positive `d`, finite `rho`, and `targetRate`
-strictly below both `initialLinkUpsilon d` and `d` before a positive
-`epsilon0`.  Parameters, dependencies, the logarithmically capped `s`, and
-nonempty `H0` occur later.  The explicit bridge
-
-```text
-ofReal (epsilon^(d : Real)) = ofReal(epsilon)^d
-```
-
-feeds the same epsilon into the page-62 scalar absorber and yields the bound
-by `ofReal (parameters.epsilon^targetRate)`.  Positivity of `targetRate` is not
-a premise, so decay needs an additional caller fact.  Equations
-(5.77)--(5.80), printed page 55, the corrected route toward equations
-(5.81)--(5.82), printed page 56, and the page-62 scalar infrastructure form
-the source map.  No coverage or spatial-density construction, actual integral
-sum, sum--integral interchange, uniform-in-`rho` rate, complete equation
-(5.82), Proposition 5.18, or Theorem 1 is constructed or proved.
+The first expression remains the finite sum of individual retained-branch
+`lintegral` values with the exact dependent carriers and filters.  No
+aggregate-to-termwise inference or sum--integral interchange occurs.  The
+spatial-density bound remains a premise, and no outer `H0` sum or cumulant
+representation is constructed.  Positivity of `targetRate` is not assumed,
+so decay requires an additional caller fact.  Equations (5.77)--(5.80),
+printed page 55, the corrected route toward equations (5.81)--(5.82), printed
+page 56, and the imported page-62 scalar infrastructure form the source map.
+Printed equation (5.81), complete equation (5.82), Proposition 5.18, and
+Theorem 1 remain downstream.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

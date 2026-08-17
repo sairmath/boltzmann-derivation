@@ -5747,3 +5747,30 @@ Its exact direct imports, in order, are the selected-forest mixed-power
 compression, selected-forest pre-absorption, and weighted outer
 logarithmic-square absorption modules.  It has two public and two private
 theorems; exactly the two public names enter both registries in source order.
+
+### Fixed-scale selected-forest integral-sum epsilon power
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (5.77)--(5.80), printed page 55, toward equations (5.81)--(5.82), printed page 56, with the page-62 scalar absorbers | `Boltzmann.Main.exists_pos_equation579H0SelectedPreAbsorptionIntegralSum_le_epsilonPower_fixedScales` | Takes the minimum of the fixed-scale integral threshold and mixed-power rate threshold, then chains the actual finite sum of branch `lintegral` values to the exact mixed-power sum and to `ofReal (parameters.epsilon^targetRate)` at the same epsilon. |
+
+The fixed inputs before `epsilon0` are `d`, `L`, finite `rho`, `2 <= d`,
+the target power, and its strict upper bounds by `initialLinkUpsilon d` and
+`d`.  Parameters, dependencies, logarithmically capped `s`, literal nonempty
+`H0`, and the supplied almost-everywhere spatial-density bound occur after the
+threshold.  The exact retained carriers and filters are inherited unchanged.
+
+The conclusion is a finite sum of individual extended integrals, not the
+integral of a finite sum.  No aggregate-to-termwise inference, spatial-density
+construction, outer `H0` sum, or cumulant representation is used.  The target
+power is not assumed positive, so decay is not asserted.  Printed equation
+(5.81), complete equation (5.82), Proposition 5.18, and Theorem 1 remain
+downstream.
+
+The source
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestRateThreshold.lean`
+is frozen at 97 lines and 4496 bytes with SHA-256
+`d96d0844a0e6a9c1d368a77205d7a3de27cafccf7d1b3c4ee14f329b6d937f9d`.
+Its exact direct imports, in order, are the Estimates mixed-power-rate module
+and the Main pre-absorption-threshold module.  It has one public theorem and
+no private declaration; the public name enters both registries exactly once.
