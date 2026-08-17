@@ -4922,6 +4922,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.stepFourNonemptySubsetSum_le_binomial
 #print axioms Boltzmann.Estimates.stepFourNonemptySubsetSum_le_paperTheta_of_terminalAbsorption
 #print axioms Boltzmann.Estimates.finalLayerExplicitBudget
+#print axioms Boltzmann.Estimates.commonFinalLayerExplicitBudget_legacy_eq
 #print axioms Boltzmann.Estimates.finalLayerExplicitBudget_eq
 #print axioms Boltzmann.Estimates.finalLayerExplicitBudget_ne_top
 #print axioms Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_explicitBudget

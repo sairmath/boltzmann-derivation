@@ -7893,6 +7893,66 @@ an 805-module/1,532-edge DAG, 5,159 axiom declarations, 7,312 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until the root-owned staged full verification.
 
+## Legacy final-assembly projection freeze
+
+The modified frozen source is
+`Boltzmann/Estimates/PageSixtyTwoFinalAssembly.lean`.  Its seven lexical
+direct-owner imports are
+`Boltzmann.Estimates.MaxwellianDensity`,
+`Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly`,
+`Boltzmann.Estimates.PageSixtyTwoCorrelationError`,
+`Boltzmann.Estimates.PageSixtyTwoRemainderL1Consumers`,
+`Boltzmann.Estimates.PageSixtyTwoRemainderL1LegacyCommonBridge`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+and
+`Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates`.
+
+The sole new public declaration is
+`Boltzmann.Estimates.commonFinalLayerExplicitBudget_legacy_eq`.  For every
+supplied legacy context, particle number, and scalar `A`, it freezes
+
+```text
+commonFinalLayerExplicitBudget
+  (mainEstimateContextEquivCommonLegacy d ctx).1 s A
+    = finalLayerExplicitBudget ctx s A
+```
+
+by `rfl`.  The equality changes only the lossless record presentation.  It
+does not freeze an inverse construction from a common or exact-root-fiber
+context to legacy enumeration data.
+
+The complete public signature of
+`finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1` is preserved.
+Its proof now freezes a one-way implementation path: project the supplied
+`MainEstimates` to `RepresentationNeutralMainEstimates`, transport the
+supplied final-layer remainder proof through the forward direction of the
+legacy/common `Iff`, apply the common final assembly, and rewrite the budget
+by the new equality.  No hypothesis, quantifier dependency, carrier,
+normalization, constant, or conclusion is changed.
+
+The existing raw explicit theorem, both lattice-cover wrappers,
+`finalLayerExplicitBudget`, `finalLayerExplicitBudget_eq`, and
+`finalLayerExplicitBudget_ne_top` remain frozen without statement or body
+changes.  The two existing private helpers remain private and absent from
+both registries.  No `_via_common` alias, reverse representation map,
+enumeration extension, Formulae reconstruction, aggregate-to-termwise
+inference, unconditional remainder theorem, new rate, Proposition 5.18
+result, allowed-dependency conclusion, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-17 is source SHA-256
+`45e043efa33b042a5bf7f492e97141f3e46f6e7f289d3bc5fb0f87e0573db9c5`.
+The source has 718 lines and 33672 bytes, seven direct imports, eight public
+declarations, and two private declarations.  Source-local, direct-downstream,
+API, axiom, and independent final-byte audits passed.  Only the new budget
+bridge enters each registry once at its source-order position; all prior
+public declarations remain present exactly once.  Static integration from
+clean verified predecessor `8e1fadadf243bdb051b9de4421780c142ea672b3`
+leaves the 9,461 build jobs, 805 umbrella modules, and 806 trust files
+unchanged and projects an 805-module/1,536-edge import DAG, 5,160 axiom
+declarations, 7,313 blueprint declarations, English 16, and links 16 files/11
+local links.  These values remain pending until the root-owned staged full
+verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

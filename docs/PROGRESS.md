@@ -17694,3 +17694,48 @@ jobs, 804 umbrella modules, 805 trust files, an 804-module/1,523-edge DAG,
 axiom declarations, 7,312 blueprint declarations, English 16, and links 16
 files/11 local links.  The projected counts remain pending until the
 root-owned staged full verification.
+
+## 2026-08-17: delegate the legacy named final assembly to the common theorem
+
+Modified the existing
+`Boltzmann/Estimates/PageSixtyTwoFinalAssembly.lean` without changing its
+public named-budget remainder signature.  The new public theorem
+`Boltzmann.Estimates.commonFinalLayerExplicitBudget_legacy_eq` states by
+`rfl` that the common five-term budget on the common projection of a supplied
+legacy context equals `finalLayerExplicitBudget` on that context.
+
+The body of
+`finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1` now projects
+the supplied `MainEstimates` through `MainEstimates.toRepresentationNeutral`,
+uses only the forward implication of the legacy/common remainder `Iff`, calls
+the representation-neutral final assembly, and rewrites by the budget bridge.
+Its complete quantifier order, analytic side conditions, carriers,
+normalizations, and conclusion are unchanged.  Its direct downstream
+`PageSixtyTwoFinalRateClosure` continues to compile with the same call.
+
+The raw explicit assembly, both lattice-cover wrappers, the legacy budget
+definition and expansion theorem, and its finiteness proof are unchanged.
+No `_via_common` duplicate declaration was added.  No common or
+exact-root-fiber package is extended to legacy data, no neutral view is
+promoted to Formulae, no aggregate identity is inverted, and no new
+all-dimensional remainder proof, rate, Proposition 5.18 result, or Theorem 1
+result is claimed.
+
+The frozen modified source SHA-256 is
+`45e043efa33b042a5bf7f492e97141f3e46f6e7f289d3bc5fb0f87e0573db9c5`;
+the file has 718 lines and 33672 bytes, seven lexical direct-owner imports,
+eight public declarations, and two private declarations.  Only the new budget
+bridge enters both registries; every previous public name remains registered
+exactly once and both private helpers remain absent.  The source and direct
+downstream strict checks and an independent final-byte audit passed before
+static integration.
+
+The clean verified predecessor is
+`8e1fadadf243bdb051b9de4421780c142ea672b3`, with actual counts 9,461 build
+jobs, 805 umbrella modules, 806 trust files, an 805-module/1,532-edge import
+DAG, 5,159 axiom declarations, 7,312 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact eight-path static integration
+leaves the build, umbrella, and trust counts unchanged and projects an
+805-module/1,536-edge DAG, 5,160 axiom declarations, 7,313 blueprint
+declarations, English 16, and links 16 files/11 local links.  These current
+values remain pending until the root-owned staged full verification.

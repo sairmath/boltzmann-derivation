@@ -14,29 +14,40 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-nine-path working-tree integration descends directly from
-clean verified predecessor `16e0eaf8ea1afbde0bc27debb979439abcceca06`
-(`Add common page 62 remainder boundary`).  That predecessor's actual full
-verification recorded 9,460 build jobs, 804 generated umbrella modules, 805
-trust-audited Lean files, an 804-module/1,523-internal-edge import DAG, 5,157
+The current exact-eight-path staged integration descends directly from
+clean verified predecessor `8e1fadadf243bdb051b9de4421780c142ea672b3`
+(`Add common page 62 final assembly`).  That predecessor's actual full
+verification recorded 9,461 build jobs, 805 generated umbrella modules, 806
+trust-audited Lean files, an 805-module/1,532-internal-edge import DAG, 5,159
 axiom-audited declarations using only `Classical.choice`, `Quot.sound`, and
-`propext`, 7,310 blueprint declarations, English 16, and links 16 files/11
+`propext`, 7,312 blueprint declarations, English 16, and links 16 files/11
 local links.
 
-The current integration adds one source, its lexical umbrella import, two
-public declarations once in each registry, and updates the five English
-documents.  The frozen source passed an independent final-byte audit.  The
-exact nine paths are staged, and the unique root-owned full verification
-passed with 9,461 build jobs, 805 umbrella modules, 806 trust-audited Lean
-files, an 805-module/1,532-internal-edge import DAG, 5,159 axiom-audited
-declarations using only `Classical.choice`, `Quot.sound`, and `propext`, 7,312
-blueprint declarations, English 16, and links 16 files/11 local links.  Gate 9
-performed its expected skip because `Boltzmann/Examples.lean` does not yet
-exist, and gate 10 was clean.  These are authoritative actual results, not
-projections.  Do not rerun the Lean build or full verification merely to
-reproduce them; only the permitted static post-actualization checks remain.
+The current integration modifies one existing source, registers its sole new
+public declaration once in each registry, and updates the five English
+documents.  `Boltzmann.lean` is unchanged.  The source and direct downstream
+strict checks and an independent final-byte audit passed before integration.
+On this exact staged eight-path index, the root-owned unique full verification
+passed with:
 
-### Current representation-neutral final-assembly frontier
+- 9,461 build jobs;
+- 805 generated umbrella modules and 806 trust-audited Lean files;
+- an 805-module/1,536-internal-edge import DAG;
+- 5,160 axiom-audited declarations using only `Classical.choice`,
+  `Quot.sound`, and `propext`;
+- 7,313 blueprint declarations;
+- the English check on 16 files;
+- the documentation-link check on 16 files and 11 local links;
+- the expected gate-9 skip because `Boltzmann/Examples.lean` is absent; and
+- a clean generated/dependency-file gate 10.
+
+These are authoritative actual results, not projections.  Do not rerun the
+Lean build or the full verification merely to reproduce them.  After that
+unique run, only this handoff section was actualized and restaged; the
+permitted generated-import, English, and documentation-link checks are the
+only post-actualization reruns.
+
+### Current legacy final-assembly projection frontier
 
 The authoritative source is
 `Boltzmann/Estimates/PageSixtyTwoCommonFinalAssembly.lean`, SHA-256
@@ -61,6 +72,24 @@ the exact flow match all remain explicit.  The source calls no term
 negligible, proves no budget finiteness, chooses no threshold, performs no
 absorption, derives no rate, reconstructs no Formulae, and proves neither
 Proposition 5.18 nor Theorem 1.
+
+The modified legacy source is
+`Boltzmann/Estimates/PageSixtyTwoFinalAssembly.lean`, SHA-256
+`45e043efa33b042a5bf7f492e97141f3e46f6e7f289d3bc5fb0f87e0573db9c5`,
+718 lines and 33672 bytes.  Its seven lexical direct-owner imports, eight
+public declarations, and two private helpers are frozen.  Only
+`commonFinalLayerExplicitBudget_legacy_eq` is new; it is `rfl` after the
+lossless common projection of a supplied legacy context.
+
+The public signature of
+`finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1` is unchanged.
+Its proof now projects `MainEstimates` forward to the neutral bundle, applies
+only the forward legacy/common remainder implication, invokes the common
+assembly, and rewrites by the budget equality.  The raw theorem, both
+lattice-cover wrappers, the budget definition and expansion, and budget
+finiteness are unchanged.  No common or exact-root-fiber object is converted
+back to a legacy enumeration, no view is promoted to Formulae, and no
+aggregate fact is inverted to a termwise fact.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
