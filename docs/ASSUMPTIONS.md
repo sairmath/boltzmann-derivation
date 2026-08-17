@@ -9414,3 +9414,43 @@ English 16, and links 16 files/11 local links, this static integration projects
 edge DAG, 5,162 axiom declarations, 7,315 blueprint declarations, English 16,
 and links 16 files/11 local links.  The current values remain pending until
 the root-owned staged full verification.
+
+## Legacy delegation to the common final rate closure
+
+`PageSixtyTwoFinalRateClosure` retains byte-identical declaration text for its
+existing closure predicate, remainder-based rate theorem, and lattice-cover
+wrapper.  The only new public declaration is
+`finalLayerExplicitBudgetClosureAtRate_legacy_iff_common`.  For a supplied
+legacy context it identifies the legacy scalar closure with the common scalar
+closure on the lossless common projection by literal `Iff.rfl`.
+
+The remainder-based theorem now projects the supplied `MainEstimates` through
+`MainEstimates.toRepresentationNeutral`, transports the explicit remainder
+premise through only the forward `.1` direction of the legacy/common remainder
+bridge, transports the supplied scalar closure through only the forward `.1`
+direction of the new bridge, and calls the common rate theorem.  No common or
+exact-root-fiber context is extended to legacy enumeration data.
+
+The lattice-cover wrapper and its proof are unchanged, as are all downstream
+public signatures in `PageSixtyTwoFinalRateAllocation`, the final-rate
+constructors, and `Main.FinalLayerRateBridge`.  The migration removes no
+analytic premise, derives no all-dimensional remainder from a lattice cover,
+constructs no threshold or rate allocation, reconstructs no Formulae package,
+and infers no componentwise bound from an aggregate budget inequality.
+
+The authoritative modified source
+`Boltzmann/Estimates/PageSixtyTwoFinalRateClosure.lean` has SHA-256
+`8507e899bca1dfcf2b25364cb77b3437f1ce09c4ba29f16a4c85e35953f9b778`,
+172 lines and 8562 bytes, five lexical direct-owner imports, four public
+declarations, and no private declaration.  The new bridge enters both
+registries exactly once immediately after the closure predicate and before
+the unchanged core theorem; all existing public names remain registered once.
+Relative to clean verified predecessor
+`a097cbdb3236d4856ce9c2e7889fcc3309a0c946`, whose actual counts are 9,462
+build jobs, 806 umbrella modules, 807 trust files, an 806-module/1,543-edge
+import DAG, 5,162 axiom declarations, 7,315 blueprint declarations, English
+16, and links 16 files/11 local links, this static integration projects the
+same 9,462 build jobs, 806 umbrella modules, and 807 trust files, an
+806-module/1,547-edge DAG, 5,163 axiom declarations, 7,316 blueprint
+declarations, English 16, and links 16 files/11 local links.  These current
+values remain pending until the root-owned staged full verification.

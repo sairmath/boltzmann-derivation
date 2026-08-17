@@ -6958,3 +6958,37 @@ jobs, 806 umbrella modules, 807 trust files, an 806-module/1,543-edge DAG,
 5,162 axiom declarations, 7,315 blueprint declarations, English 16, and links
 16 files/11 local links.  These values remain pending until the root-owned
 staged full verification.
+
+### Legacy compatibility for the final scalar rate closure
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| The conditional five-term comparison in Steps 1--5 on printed page 62, under the lossless common projection of a supplied legacy context | `Boltzmann.Estimates.finalLayerExplicitBudgetClosureAtRate_legacy_iff_common` | Gives literal `Iff.rfl` compatibility between the unchanged legacy closure predicate and `CommonFinalLayerExplicitBudgetClosureAtRate`.  It is not a common-to-legacy construction. |
+| Equation (1.18), printed page 6; equations (3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49; Propositions 6.1--6.3, printed page 61; Steps 1--5, printed page 62 | `Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1` | Its public signature is byte-identical to the predecessor.  Its proof projects a supplied legacy estimate package and uses the forward remainder and closure bridges before applying the common theorem. |
+
+`FinalLayerExplicitBudgetClosureAtRate` and the lattice-cover wrapper also keep
+byte-identical declaration text.  The lattice-cover proof is unchanged.  The
+same epsilon and exponent remain in the closure and conclusion, the inherited
+equation-(3.19) product retains its factor `2`, and the direct remainder
+interface remains all-dimensional without claiming that the lattice cover
+supplies it in every dimension.
+
+No reverse representation map, legacy enumeration constructor, Formulae
+reconstruction, aggregate-to-termwise implication, epsilon threshold, rate
+allocation, absorption, Proposition 5.18 result, or Theorem 1 conclusion is
+mapped here.  Existing downstream allocation, constructor, and Main-bridge
+signatures are unchanged.
+
+The modified source has SHA-256
+`8507e899bca1dfcf2b25364cb77b3437f1ce09c4ba29f16a4c85e35953f9b778`,
+172 lines and 8562 bytes, five lexical direct-owner imports, four public
+declarations, and no private declaration.  The bridge enters both registries
+once between the closure predicate and existing core theorem.  Clean verified
+predecessor `a097cbdb3236d4856ce9c2e7889fcc3309a0c946` has actual counts 9,462
+build jobs, 806 umbrella modules, 807 trust files, an 806-module/1,543-edge
+import DAG, 5,162 axiom declarations, 7,315 blueprint declarations, English
+16, and links 16 files/11 local links.  Static integration projects unchanged
+build, umbrella, and trust counts, an 806-module/1,547-edge DAG, 5,163 axiom
+declarations, 7,316 blueprint declarations, English 16, and links 16 files/11
+local links.  These current values remain pending until the root-owned staged
+full verification.

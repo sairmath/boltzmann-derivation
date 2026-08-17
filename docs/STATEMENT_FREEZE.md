@@ -8005,6 +8005,58 @@ declarations, 7,315 blueprint declarations, English 16, and links 16 files/11
 local links.  These current values remain pending until the root-owned staged
 full verification.
 
+## Legacy final rate-closure delegation freeze
+
+The frozen modified source is
+`Boltzmann/Estimates/PageSixtyTwoFinalRateClosure.lean`.  Its five lexical
+direct-owner imports are
+`Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure`,
+`Boltzmann.Estimates.PageSixtyTwoFinalAssembly`,
+`Boltzmann.Estimates.PageSixtyTwoRemainderL1LegacyCommonBridge`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+and `Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates`.
+
+The declaration text of the following existing public names remains
+byte-identical to the predecessor:
+
+- `Boltzmann.Estimates.FinalLayerExplicitBudgetClosureAtRate`;
+- `Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1`;
+- `Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure`.
+
+The sole new public declaration is
+`Boltzmann.Estimates.finalLayerExplicitBudgetClosureAtRate_legacy_iff_common`.
+It freezes literal `Iff.rfl` compatibility between the legacy scalar closure
+and the common scalar closure on the lossless common projection of a supplied
+legacy context.  It freezes no inverse construction.
+
+The core theorem body now freezes only the forward implementation path:
+`MainEstimates.toRepresentationNeutral`, the remainder bridge `.1`, the
+closure bridge `.1`, and the common rate theorem.  Its full quantifier order,
+carriers, normalizations, analytic premises, epsilon, exponent, and conclusion
+are unchanged.  The lattice-cover wrapper body and downstream allocation,
+constructor, and Main-bridge signatures remain unchanged.
+
+The inherited equation-(3.19) factor `2` and explicit all-dimensional
+remainder interface are preserved.  No common-to-legacy extension, Formulae
+reconstruction, aggregate-to-termwise inference, threshold, rate allocation,
+absorption, Proposition 5.18 result, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`8507e899bca1dfcf2b25364cb77b3437f1ce09c4ba29f16a4c85e35953f9b778`.
+The source has 172 lines and 8562 bytes, five direct imports, four public
+declarations, and no private declaration.  The new bridge enters each registry
+once between the predicate and core theorem; every existing name remains
+registered once.  Source-local, downstream, API, axiom, and independent
+final-byte audits passed.  Clean verified predecessor
+`a097cbdb3236d4856ce9c2e7889fcc3309a0c946` has actual counts 9,462 build
+jobs, 806 umbrella modules, 807 trust files, an 806-module/1,543-edge DAG,
+5,162 axiom declarations, 7,315 blueprint declarations, English 16, and links
+16 files/11 local links.  Static integration projects unchanged build,
+umbrella, and trust counts, an 806-module/1,547-edge DAG, 5,163 axiom
+declarations, 7,316 blueprint declarations, English 16, and links 16 files/11
+local links.  These current values remain pending until the root-owned staged
+full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

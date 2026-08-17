@@ -1,4 +1,8 @@
+import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoFinalAssembly
+import Boltzmann.Estimates.PageSixtyTwoRemainderL1LegacyCommonBridge
+import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
 
 /-!
 # The scalar closure boundary for the final page-62 budget
@@ -8,13 +12,30 @@ The exact equation-(3.19)-based final-layer assembly has already been named by
 would turn that complete budget into a specified power of `epsilon`, and shows
 how the existing equation-(1.18) estimate consumes it.
 
+The source map is equation (1.18) on printed page 6, equations
+(3.14)--(3.19) on printed pages 33--34, Proposition 5.16 on printed page 49,
+Propositions 6.1--6.3 on printed page 61, and Steps 1--5 on printed page 62.
+The inherited layer product retains the factor `2` from equation (3.19),
+despite its omission from the page-62 shorthand.
+
 The comparison and the all-dimensional Step-3 remainder boundary remain
 explicit premises.  No epsilon-smallness threshold or high-dimensional
 remainder estimate is constructed, none of the paper's qualitative
 negligibility declarations is promoted to an unconditional inequality, the
 independent Step-5 estimate is unchanged, and no context or uniform-time
 conclusion of Theorem 1 is asserted here.
+
+The remainder-based legacy theorem delegates to the representation-neutral
+endpoint by projecting only a supplied legacy estimate package, remainder
+proof, and scalar closure proof forward to their common forms.  The bridge
+between closure predicates is literal `Iff.rfl`.  No common or
+exact-root-fiber context is extended to legacy enumeration data, no consumer
+view is promoted to Formulae, and no aggregate budget inequality is inverted
+into bounds for individual terms.
 -/
+
+set_option autoImplicit false
+set_option warningAsError true
 
 namespace Boltzmann.Estimates
 
@@ -32,6 +53,17 @@ def FinalLayerExplicitBudgetClosureAtRate
     (ctx : MainEstimateContext d) (s : ℕ) (A rho : ℝ) : Prop :=
   finalLayerExplicitBudget ctx s A ≤
     ENNReal.ofReal (Real.rpow ctx.parameters.epsilon rho)
+
+/-- The legacy and common scalar closure predicates are definitionally equal
+under the lossless common projection of a supplied legacy context.  This is a
+forward compatibility bridge, not a construction of legacy enumeration data
+from an arbitrary common context. -/
+theorem finalLayerExplicitBudgetClosureAtRate_legacy_iff_common
+    (ctx : MainEstimateContext d) (s : ℕ) (A rho : ℝ) :
+    FinalLayerExplicitBudgetClosureAtRate ctx s A rho ↔
+      CommonFinalLayerExplicitBudgetClosureAtRate
+        (mainEstimateContextEquivCommonLegacy d ctx).1 s A rho :=
+  Iff.rfl
 
 /-- The exact final-layer equation-(1.18) estimate reaches the requested power
 once the complete named-budget scalar closure is supplied.  Every analytic and
@@ -75,11 +107,14 @@ theorem finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of
         s ctx.parameters.finalTime
         (ctx.solution (ctx.time ctx.layerCount)) ≤
       ENNReal.ofReal (Real.rpow ctx.parameters.epsilon rho) := by
-  exact
-    (finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1
-      estimates hflow hs1 hsA hmeasErrorOne hmeasTruncated hmeasFA
-      hmeasCumulant hremainder hmeasSolution hfiniteSolution hmassSolution
-      hmaxwellian).trans hclosure
+  exact RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1
+    estimates.toRepresentationNeutral hflow hs1 hsA hmeasErrorOne
+    hmeasTruncated hmeasFA hmeasCumulant
+    ((proposition61L1RemainderBoundAt_legacy_iff_common
+      ctx ctx.layerCount).1 hremainder)
+    hmeasSolution hfiniteSolution hmassSolution hmaxwellian
+    ((finalLayerExplicitBudgetClosureAtRate_legacy_iff_common
+      ctx s A rho).1 hclosure)
 
 /-- The original lattice-cover interface to the final rate closure.  Its cover
 premise constructs the exact final-layer Proposition-6.1 `L1` remainder

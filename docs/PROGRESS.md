@@ -17786,3 +17786,46 @@ jobs, 805 umbrella modules, 806 trust files, an 805-module/1,536-edge DAG,
 edge DAG, 5,162 axiom declarations, 7,315 blueprint declarations, English 16,
 and links 16 files/11 local links.  These current values remain pending until
 the root-owned staged full verification.
+
+## 2026-08-17: delegate the legacy final rate closure to the common theorem
+
+Modified `Boltzmann/Estimates/PageSixtyTwoFinalRateClosure.lean` while keeping
+the declaration text of `FinalLayerExplicitBudgetClosureAtRate`,
+`finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1`,
+and `finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure`
+byte-identical to the verified predecessor.  The sole new public theorem is
+`finalLayerExplicitBudgetClosureAtRate_legacy_iff_common`, a literal `Iff.rfl`
+for the common projection of a supplied legacy context.
+
+The core proof now uses only `MainEstimates.toRepresentationNeutral`, the
+forward `.1` implication of the legacy/common remainder bridge, the forward
+`.1` implication of the closure bridge, and the committed common rate theorem.
+The lattice-cover wrapper body is unchanged.  Strict source checks and direct
+downstream builds for `PageSixtyTwoFinalRateAllocation`, the constructors, and
+`Main.FinalLayerRateBridge` passed without public signature changes.
+
+The source map remains equation (1.18) on printed page 6, equations
+(3.14)--(3.19) on printed pages 33--34, Proposition 5.16 on printed page 49,
+Propositions 6.1--6.3 on printed page 61, and Steps 1--5 on printed page 62.
+The factor `2` and the explicit all-dimensional remainder boundary are
+preserved.  No reverse representation, enumeration extension, Formulae
+package, aggregate-to-termwise inference, threshold, allocation, absorption,
+Proposition 5.18 result, or Theorem 1 conclusion is added.
+
+The frozen source SHA-256 is
+`8507e899bca1dfcf2b25364cb77b3437f1ce09c4ba29f16a4c85e35953f9b778`;
+the file has 172 lines and 8562 bytes, five lexical direct-owner imports, four
+public declarations, and no private declaration.  The existing three
+declarations remain registered exactly once, and the bridge enters each
+registry exactly once at its source-order position.  Independent final-byte
+audit passed before static integration.
+
+The clean verified predecessor is
+`a097cbdb3236d4856ce9c2e7889fcc3309a0c946`, with actual counts 9,462 build
+jobs, 806 umbrella modules, 807 trust files, an 806-module/1,543-edge DAG,
+5,162 axiom declarations, 7,315 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact eight-path static integration projects
+the same 9,462 build jobs, 806 umbrella modules, and 807 trust files, an
+806-module/1,547-edge DAG, 5,163 axiom declarations, 7,316 blueprint
+declarations, English 16, and links 16 files/11 local links.  These current
+values remain pending until the root-owned staged full verification.
