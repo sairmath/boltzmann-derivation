@@ -8305,6 +8305,57 @@ an 812-module/1,573-edge DAG, 5,193 axiom declarations, 7,346 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
 
+## Common Step-2 logarithmic-rate boundary freeze
+
+The frozen source is
+`Boltzmann/Estimates/PageSixtyTwoCommonStepTwoLogRate.lean`.  Its four lexical
+direct-owner imports are
+`Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate`,
+`Boltzmann.Estimates.Proposition325CommonLayerErrorIteration`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+and `Boltzmann.Molecule.CumulantFormula`.  Its public declarations, in source
+order, are
+
+- `Boltzmann.Estimates.commonStepTwoPointwiseThresholdAtRate_of_log`;
+- `Boltzmann.Estimates.commonStepTwoClosureAtRate_of_log`.
+
+The first statement freezes `hell : 1 <= ell` and a logarithmic premise for
+every `k in Finset.Icc 1 ell`, then concludes the common pointwise threshold
+at the same `ell`, `rho`, and context epsilon.  The logarithmic expression
+keeps the future carrier `Finset.Icc (k + 1) ell`, the source power
+`tau^(Lambda_k / 10)`, and the factor `2` in the equation-(3.19) exponent.
+The second statement freezes only the forward composition of that theorem
+with the committed pointwise-to-aggregate finite-sum result.
+
+This is the exact common-context boundary for equations (3.18)--(3.19) on
+printed page 34, equation (6.4) in Proposition 6.2 on printed page 61, and
+Step 2 on printed page 62.  Both theorems are all-dimensional.  No premise is
+weakened, no carrier or normalization is changed, and the page-62 omission of
+the equation-(3.19) factor `2` is not adopted.
+
+The logarithmic comparison remains an explicit premise.  No qualitative
+hierarchy is numerically interpreted, Definition-1.6 threshold or
+across-epsilon family is constructed, aggregate closure is inverted into a
+pointwise fact, or legacy wrapper, reverse representation, Formulae package,
+allocation, high-dimensional remainder estimate, Proposition 5.18 result,
+uniform-time theorem, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`4c4e33e69ffbeb35a6051330c31a18448a1b96566858ccb32c2a5de8cb10007e`.
+The source has 145 lines and 6414 bytes, four imports, two public theorems,
+and one private helper.  Source-local and independent final-byte audits
+passed.  Both public names enter each registry exactly once in source order;
+the private helper enters neither.
+
+Clean verified predecessor `8a8464487cdd6696b1cb604e612d6ba07920427f` has
+actual counts 9,468 build jobs, 812 umbrella modules, 813 trust files, an
+812-module/1,573-edge import DAG, 5,193 axiom declarations, 7,346 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,469 build jobs, 813 umbrella modules, 814 trust files,
+an 813-module/1,577-edge DAG, 5,195 axiom declarations, 7,348 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

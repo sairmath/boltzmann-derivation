@@ -30,6 +30,7 @@ import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoCommonRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
+import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoLogRate
 import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate
 import Boltzmann.Estimates.PageSixtyTwoCorrelationError

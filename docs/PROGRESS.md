@@ -18007,3 +18007,42 @@ ten-path static integration projects 9,468 build jobs, 812 umbrella modules,
 7,346 blueprint declarations, English 16, and links 16 files/11 local links.
 These current values remain pending until the root-owned staged full
 verification.
+
+## 2026-08-17: add the common Step-2 logarithmic-rate boundary
+
+Added `PageSixtyTwoCommonStepTwoLogRate.lean` by mechanically projecting the
+existing Step-2 logarithmic proof to `MainEstimateCommonContext`.  The first
+public theorem converts an explicitly supplied per-layer logarithmic
+comparison into `CommonStepTwoPointwiseThresholdAtRate`; the second composes
+that result with `commonStepTwoClosureAtRate_of_pointwiseThreshold`.
+
+The statements preserve equations (3.18)--(3.19) on printed page 34,
+equation (6.4) in Proposition 6.2 on printed page 61, and Step 2 on printed
+page 62.  Their hypotheses retain `1 <= ell`, the exact outer carrier
+`Finset.Icc 1 ell`, the future carrier `Finset.Icc (k + 1) ell`,
+`tau^(Lambda_k / 10)`, and the factor `2` in the equation-(3.19) exponent.
+The conclusion uses the same `rho` and context epsilon, in every dimension.
+
+The proof direction is only logarithmic premise to pointwise threshold to
+aggregate closure.  The module neither constructs the qualitative
+small-parameter threshold or an across-epsilon family nor reverses the
+aggregate inequality.  It adds no legacy wrapper, reverse representation,
+Formulae package, allocation, high-dimensional remainder estimate,
+Proposition 5.18 result, uniform-time theorem, or Theorem 1 conclusion.
+Source-local and independent final-byte audits passed before integration.
+
+The source is frozen at SHA-256
+`4c4e33e69ffbeb35a6051330c31a18448a1b96566858ccb32c2a5de8cb10007e`
+(145 lines, 6414 bytes, four imports, two public theorems, one private
+helper).  The two public names enter both registries exactly once in source
+order, and the private helper is excluded.
+
+Clean verified predecessor `8a8464487cdd6696b1cb604e612d6ba07920427f` has
+actual counts 9,468 build jobs, 812 umbrella modules, 813 trust files, an
+812-module/1,573-edge import DAG, 5,193 axiom declarations, 7,346 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+nine-path static integration projects 9,469 build jobs, 813 umbrella modules,
+814 trust files, an 813-module/1,577-edge DAG, 5,195 axiom declarations,
+7,348 blueprint declarations, English 16, and links 16 files/11 local links.
+These current values remain pending until the root-owned staged full
+verification.

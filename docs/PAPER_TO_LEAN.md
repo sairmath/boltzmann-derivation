@@ -7134,3 +7134,33 @@ integration projects 9,468 build jobs, 812 umbrella modules, 813 trust files,
 an 812-module/1,573-edge DAG, 5,193 axiom declarations, 7,346 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until the root-owned staged full verification.
+
+### Common Step-2 logarithmic-rate boundary
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (3.18)--(3.19), printed page 34; equation (6.4) in Proposition 6.2, printed page 61; Step 2, printed page 62 | `Boltzmann.Estimates.commonStepTwoPointwiseThresholdAtRate_of_log` | From explicit `1 <= ell` and the displayed logarithmic comparison for every `k in Finset.Icc 1 ell`, exponentiates to the exact common pointwise threshold.  The future carrier is `Finset.Icc (k + 1) ell`, the source power is `tau^(Lambda_k / 10)`, the equation-(3.19) factor `2` is retained, and `rho` and epsilon are unchanged. |
+| The finite positive-layer sum called negligible in Step 2, printed page 62 | `Boltzmann.Estimates.commonStepTwoClosureAtRate_of_log` | Applies the first theorem and then the committed pointwise-to-aggregate sum theorem.  It proves the common closure at the same `ell`, `rho`, and epsilon and does not infer any termwise fact from an aggregate budget. |
+
+The logarithmic comparison is an explicit premise, not a formal consequence
+of the qualitative hierarchy (1.33).  No numerical Definition-1.6 threshold,
+across-epsilon family, varying-`tau` construction, legacy wrapper, reverse
+representation, Formulae reconstruction, aggregate-to-termwise implication,
+allocation, high-dimensional remainder estimate, Proposition 5.18 result,
+uniform-time statement, or Theorem 1 conclusion is mapped here.  Both
+theorems are all-dimensional.
+
+`Boltzmann/Estimates/PageSixtyTwoCommonStepTwoLogRate.lean` has SHA-256
+`4c4e33e69ffbeb35a6051330c31a18448a1b96566858ccb32c2a5de8cb10007e`,
+145 lines and 6414 bytes, four lexical direct-owner imports, two public
+theorems, and one private helper.  The public names enter both registries
+once in source order; the private helper is absent from both.
+
+Clean verified predecessor `8a8464487cdd6696b1cb604e612d6ba07920427f` has
+actual counts 9,468 build jobs, 812 umbrella modules, 813 trust files, an
+812-module/1,573-edge import DAG, 5,193 axiom declarations, 7,346 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,469 build jobs, 813 umbrella modules, 814 trust files,
+an 813-module/1,577-edge DAG, 5,195 axiom declarations, 7,348 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until the root-owned staged full verification.
