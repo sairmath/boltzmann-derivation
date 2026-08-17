@@ -9513,3 +9513,50 @@ integration projects 9,464 build jobs, 808 umbrella modules, 809 trust files,
 an 808-module/1,555-edge DAG, 5,178 axiom declarations, 7,331 blueprint
 declarations, English 16, and links 16 files/11 local links.  These current
 values remain pending until the root-owned staged full verification.
+
+## Common final-rate allocation assumptions
+
+`PageSixtyTwoCommonFinalRateAllocation` names the exact common-context rate
+allocation for the five explicit contributions assembled from equation (1.18)
+on printed page 6, equations (3.14)--(3.19) on printed pages 33--34,
+Proposition 5.16 on printed page 49, Propositions 6.1--6.3 on printed page 61,
+and Steps 1--5 on printed page 62.  The Step-1 theorem uses the same context
+epsilon and proves its fixed source exponent reaches `paperThetaZero d / 2`
+from the stored assumptions `0 < epsilon < 1`.
+
+The Step-4 budget is the literal nonempty-`H` sum with the exact cardinality
+gain and complementary-label mass power.  The five-term decomposition is
+definitionally equal, in the order Step 1, Step 4, Step 2, Step 3, Step 5, to
+`commonFinalLayerExplicitBudget`.  The Step-2 component retains its positive
+layer carrier and the factor `2` from equation (3.19), and all terminal
+constants and normalizations are inherited unchanged.
+
+`CommonFinalLayerPaperRateAllocation` does not assert that an allocation
+exists.  It stores four separate termwise bounds, for Steps 4, 2, 3, and 5,
+and one explicit absorption inequality for the five allocated powers.  Its
+consumer applies those four bounds and then that one absorption field to
+produce `CommonFinalLayerExplicitBudgetClosureAtRate` at exactly
+`paperThetaZero d / 2`, with the same epsilon.  The proof is only
+termwise-to-aggregate; no aggregate inequality is inverted into a component
+bound.
+
+The source is all-dimensional and imports only common rate components and
+their direct owners.  It constructs no threshold, allocation inhabitant,
+legacy enumeration, reverse representation map, Formulae package,
+high-dimensional remainder estimate, Proposition 5.18 result, uniform-time
+statement, or Theorem 1 conclusion.
+
+The authoritative source SHA-256 is
+`23d62c31059e83783383610461e45c810cf3f1a042239a3a924b82b6f9f176f2`;
+it has 182 lines and 8203 bytes, nine lexical direct-owner imports, five
+public declarations, and no private declaration.  The five public names enter
+both registries exactly once in source order.
+
+Clean verified predecessor `a1192b3553b50b52f96cd8043fe740eb4a859b03` has
+actual counts 9,464 build jobs, 808 umbrella modules, 809 trust files, an
+808-module/1,555-edge import DAG, 5,178 axiom declarations, 7,331 blueprint
+declarations, English 16, and links 16 files/11 local links.  This static
+integration projects 9,465 build jobs, 809 umbrella modules, 810 trust files,
+an 809-module/1,564-edge DAG, 5,183 axiom declarations, 7,336 blueprint
+declarations, English 16, and links 16 files/11 local links.  These current
+values remain pending until the root-owned staged full verification.
