@@ -7075,6 +7075,61 @@ The source has 125 lines and 5810 bytes, with two imports, one public theorem,
 and two private declarations.  Exactly the public theorem enters both
 registries; the private declarations enter neither.
 
+## Proposition 5.18 raw aggregate conditional closed-time freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579RawAggregateClosedTimeContextFamily.lean`.
+Its two direct imports are `ClosedTimeContextFamily` and
+`Proposition518Equation579RawAggregateZeroTimeBoundary`, in that order.  Its
+sole declaration is the public theorem
+
+- `Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroMatch`.
+
+There is no private declaration.  The statement freezes `d`, `L`, `T`,
+`beta`, `maxwellianA`, and `Cstar14`, followed by `hd`, `hT`, `hL`, `hTL`,
+`hbeta`, and `hCstar14`, before one positive epsilon threshold.  That
+threshold is frozen as `min epsilonPositive epsilonZero`, intersecting the
+existing closed-time/positive threshold and the raw-aggregate paper-rate
+zero-time threshold.
+
+After the threshold, the statement freezes `gradientBound`, `f0`, the common
+solution `f`, and the generated original-flow realization, followed by the
+supplied `PaperBoltzmannSolution` and global equation-(1.16)
+`maxwellianEssSupBound beta maxwellianA f T`.  The unchanged epsilon and its
+smallness condition then precede the `PositiveTimeContextFamily`, its
+`PositiveTimeAnalyticInputs`, and one
+`Proposition325LayerZeroTruncationMatch` for the literal terminal context
+`family.context ⟨T, hT, le_rfl⟩`.  The final binders are the nonempty
+logarithmic-range sector and a real time in `[0,T]`.
+
+The proof freezes
+`tTop : Set.Ioc (0 : NNReal) T := ⟨T, hT, le_rfl⟩`.  The selected context
+supplies the dimension, fixed `L`, epsilon, dependency data, classes, and
+integrals.  `inputs.mainEstimates tTop` supplies equations (3.15), (3.16), and
+(3.18); family fields supply the initial-law and original-flow matches and
+identify the density and solution.  The data-density paper solution is
+therefore obtained by equality transport, and the raw zero-time boundary is
+rewritten to the same outer epsilon and `f0`.
+
+The existing closed-time theorem then freezes the `t = 0` and `0 < t <= T`
+branches of the exact generated correlation-error conclusion at exponent
+`paperTheta d`.  No dynamic propagation of the zero-time boundary is frozen.
+
+The source map is equations (1.16)--(1.18), printed page 6; equations
+(3.15)--(3.18), printed page 34; the initial cumulant route on printed pages
+54--56; and the positive-time Propositions 6.1--6.3 assembly and time split on
+printed page 62.  No construction of the family, analytic inputs, main
+estimates, terminal layer-zero match, global Maxwellian bound, or positive-time
+estimate is frozen.  No allowed dependency result for `L` or `Cstar14`, `B0`
+or additional initial-data premise, full Proposition 5.18, or Theorem 1 is
+frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`ec9190bd045f78dc5a6a4fc482c04c14521289e11b2738c3db3f2964b78fce35`.
+The source has 145 lines and 7069 bytes, with two imports, one public theorem,
+and no private declaration.  Exactly that public theorem enters both
+registries once.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

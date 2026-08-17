@@ -6394,3 +6394,50 @@ has SHA-256
 125 lines and 5810 bytes, two direct imports, one public theorem, and two
 private declarations.  Exactly the public theorem enters both registries;
 the private declarations enter neither.
+
+### Raw aggregate conditional closed-time context family
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (1.16)--(1.18), printed page 6; equations (3.15)--(3.18), printed page 34; Proposition 5.18's initial cumulant route on printed pages 54--56; and the positive-time Propositions 6.1--6.3 assembly and zero/positive split on printed page 62 | `Boltzmann.Main.exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroMatch` | Intersects the existing closed-time/positive threshold with the raw-aggregate zero-time threshold.  It constructs the required `ZeroTimeCorrelationBound` from one terminal family context, a terminal layer-zero match, and the global Maxwellian bound, then obtains the exact generated correlation-error estimate for every real `t in [0,T]`. |
+
+The fixed inputs are `d`, `L`, `T`, `beta`, `maxwellianA`, and `Cstar14`,
+followed by `hd`, `hT`, `hL`, `hTL`, `hbeta`, and `hCstar14`, all before the
+positive epsilon threshold.  The returned threshold is exactly
+`min epsilonPositive epsilonZero`, where the first component is supplied by
+the existing conditional closed-time theorem and the second by the
+raw-aggregate paper-rate zero-time boundary.
+
+After the threshold, the theorem quantifies over `gradientBound`, `f0`, the
+common solution `f`, and the generated original-flow realization.  A supplied
+`PaperBoltzmannSolution` is followed by the global equation-(1.16)
+`maxwellianEssSupBound beta maxwellianA f T`, the same epsilon and its
+smallness condition, the `PositiveTimeContextFamily`, its
+`PositiveTimeAnalyticInputs`, and exactly one
+`Proposition325LayerZeroTruncationMatch` for
+`family.context ⟨T, hT, le_rfl⟩`.  Particle number, logarithmic range, and
+real time in the closed interval are the final binders.
+
+The proof chooses the literal terminal index
+`tTop : Set.Ioc (0 : NNReal) T := ⟨T, hT, le_rfl⟩`.
+`inputs.mainEstimates tTop` supplies equations (3.15), (3.16), and (3.18);
+the terminal context and family equalities supply the dimension, fixed layer
+count, unchanged epsilon, data packages, initial density, solution, and
+law/flow matches.  These construct `ZeroTimeCorrelationBound` at the same
+outer epsilon.  The existing closed-time theorem then uses its `t = 0` and
+`0 < t <= T` branches without any dynamic propagation argument.
+
+The statement does not construct the family, analytic inputs or main
+estimates, prove the terminal truncation match, derive the global Maxwellian
+bound, or prove the positive-time estimates.  It chooses neither `L` nor
+`Cstar14` with the dependencies allowed by Theorem 1, introduces no `B0` or
+additional initial-data assumption, and establishes neither Proposition 5.18
+in full nor Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579RawAggregateClosedTimeContextFamily.lean`
+has SHA-256
+`ec9190bd045f78dc5a6a4fc482c04c14521289e11b2738c3db3f2964b78fce35`,
+145 lines and 7069 bytes, two direct imports, one public theorem, and no
+private declaration.  The public theorem enters each declaration registry
+exactly once.

@@ -16962,3 +16962,60 @@ Static integration checks project 9,448 build jobs, 792 umbrella modules,
 declarations, 7,205 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-17: close the conditional real-time interval from one terminal context
+
+Added
+`Boltzmann/Main/Proposition518Equation579RawAggregateClosedTimeContextFamily.lean`.
+Its sole declaration is the public theorem
+`exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroMatch`;
+there is no private declaration.
+
+The theorem fixes `d`, `L`, positive `T`, `beta`, `maxwellianA`, and
+`Cstar14`, then the six dimension, horizon, layer-count, width, weight, and
+constant conditions, before selecting its epsilon threshold.  It intersects
+the threshold of the existing conditional closed-time theorem with the
+raw-aggregate zero-time threshold and returns exactly
+`min epsilonPositive epsilonZero`.
+
+After that threshold, the common `gradientBound`, initial density, Boltzmann
+solution, and generated original flow precede the supplied
+`PaperBoltzmannSolution` and global equation-(1.16)
+`maxwellianEssSupBound beta maxwellianA f T`.  The same epsilon then indexes
+the `PositiveTimeContextFamily`; its analytic inputs are followed by exactly
+one `Proposition325LayerZeroTruncationMatch` at the terminal context
+`family.context ⟨T, hT, le_rfl⟩`.
+
+The proof sets `tTop : Set.Ioc (0 : NNReal) T` to that literal endpoint.
+The context supplies the common dimension, fixed `L`, epsilon and Section-3
+data.  `(inputs.mainEstimates tTop).proposition325` supplies equations (3.15),
+(3.16), and (3.18), and the family supplies the initial-law and original-flow
+matches.  The density equalities transport the paper solution to the data
+density, after which the raw boundary gives `ZeroTimeCorrelationBound` at the
+unchanged outer epsilon.
+
+Smallness below the minimum is projected to both thresholds.  The existing
+closed-time theorem then splits `t = 0` from `0 < t <= T` and proves the exact
+`paperTheta d` bound for every real time in `[0,T]`, without propagating a
+zero-time estimate dynamically.
+
+The source map is equations (1.16)--(1.18), printed page 6; equations
+(3.15)--(3.18), printed page 34; the initial cumulant analysis on printed
+pages 54--56; and the Propositions 6.1--6.3 positive-time assembly and time
+split on printed page 62.  The module constructs no context family, analytic
+inputs, terminal layer-zero match, global Maxwellian bound, or positive-time
+estimate.  It supplies no allowed dependencies for `L` or `Cstar14`, adds no
+`B0` or initial-data assumption, and proves neither Proposition 5.18 in full
+nor Theorem 1.
+
+The source SHA-256 is
+`ec9190bd045f78dc5a6a4fc482c04c14521289e11b2738c3db3f2964b78fce35`;
+the file has 145 lines and 7069 bytes, two direct imports, one public theorem,
+and no private declaration.  Exactly the public theorem enters both
+registries.
+
+Static integration projects 9,449 build jobs, 793 umbrella modules, 794
+trust-audited Lean files, a 793-module/1,493-edge import DAG, 5,053 axiom
+declarations, 7,206 blueprint declarations, English 16, and links 16 files/11
+local links.  These are pending projections until the root-owned staged full
+verification.

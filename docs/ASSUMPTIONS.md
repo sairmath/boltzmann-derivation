@@ -8605,3 +8605,60 @@ The authoritative source SHA-256 is
 the file has 125 lines and 5810 bytes, two direct imports, one public theorem,
 and two private declarations.  Exactly the public theorem enters both
 registries, while both private declarations remain absent.
+
+## Raw aggregate conditional closed-time context-family assumptions
+
+`Proposition518Equation579RawAggregateClosedTimeContextFamily` directly
+imports `ClosedTimeContextFamily` and
+`Proposition518Equation579RawAggregateZeroTimeBoundary`, in that order.  Its
+sole declaration is the public theorem
+`exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroMatch`;
+there is no private declaration.
+
+The theorem fixes `d`, `L`, the positive horizon `T`, `beta`, `maxwellianA`,
+and `Cstar14`, followed by the dimension, horizon, layer-count, width, weight,
+and constant positivity conditions, before choosing one positive `epsilon0`.
+It obtains the existing closed-time/positive threshold and the raw-aggregate
+zero-time threshold independently and returns
+`min epsilonPositive epsilonZero`.  Smallness below that minimum is projected
+to both component thresholds without changing epsilon.
+
+After the threshold come `gradientBound`, the common initial density `f0`,
+the common solution `f`, the generated original-flow realization, and the
+supplied `PaperBoltzmannSolution`.  The two remaining substantive inputs are
+the global equation-(1.16)
+`maxwellianEssSupBound beta maxwellianA f T` and, after the epsilon-dependent
+family and its analytic inputs, one
+`Proposition325LayerZeroTruncationMatch` for the literal terminal context
+`family.context ⟨T, hT, le_rfl⟩`.  The latter is not required for every
+positive context in the family.
+
+In the proof, `tTop : Set.Ioc (0 : NNReal) T` is exactly
+`⟨T, hT, le_rfl⟩`.  Its context supplies the common dimension, `L`, epsilon,
+dependency data, class enumeration, and integral realization.
+`inputs.mainEstimates tTop` supplies equations (3.15), (3.16), and (3.18),
+while the family supplies the initial-law and original-flow matches.  The
+initial-density equalities transport the supplied paper solution to the data
+density.  The context zero-time boundary is then rewritten back to the same
+outer epsilon and `f0` before the existing closed-time theorem splits the
+conclusion into `t = 0` and `0 < t <= T`.
+
+Thus the conclusion uses one unchanged epsilon in the family, both threshold
+applications, `ZeroTimeCorrelationBound`, the generated grand-canonical
+evolution, and the exact `paperTheta d` power.  It covers every real
+`t in [0,T]` and every nonempty logarithmic-range sector.
+
+The source map is equations (1.16)--(1.18), printed page 6; equations
+(3.15)--(3.18), printed page 34; the initial cumulant analysis on printed
+pages 54--56; and the positive-time Propositions 6.1--6.3 assembly and time
+split on printed page 62.  The theorem constructs neither the context family
+nor its analytic inputs, the terminal layer-zero match, the global Maxwellian
+bound, or the positive-time estimates.  It proves no dynamic propagation,
+allowed-dependency result for `L` or `Cstar14`, full Proposition 5.18, or
+Theorem 1.  No `B0` or additional initial-data assumption is introduced.
+
+The authoritative source SHA-256 is
+`ec9190bd045f78dc5a6a4fc482c04c14521289e11b2738c3db3f2964b78fce35`;
+the file has 145 lines and 7069 bytes, two direct imports, one public theorem,
+and no private declaration.  Exactly that public theorem enters both
+registries once.

@@ -16,8 +16,8 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`1e06ee3c4c7fb95f3087d5efe77cff4003689e0f`
-(`Close the raw aggregate zero-time rate`).  It adds one source and its
+`27081f4272ba391f458e2e1ea4ec57cb45bf5e41`
+(`Package the raw aggregate zero-time boundary`).  It adds one source and its
 umbrella import, updates both declaration registries and the four English
 ledgers, and updates this handoff.  The index contains exactly those nine
 paths, the working tree matches that index without unstaged drift, and no
@@ -25,25 +25,25 @@ checkpoint commit exists.  The source and dirty-tree audits passed, and the
 root-owned unique full verification passed on this exact staged index.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579RawAggregateZeroTimeBoundary.lean`,
+`Boltzmann/Main/Proposition518Equation579RawAggregateClosedTimeContextFamily.lean`,
 SHA-256
-`8229e06e3555118d727179438facdb6af61f5d1440f70e7a461932b1576df1c5`,
-125 lines and 5810 bytes.  Its two direct imports, in lexical order, are the
-raw aggregate zero-time-rate module and the zero-time correlation-boundary
-module.  It has one public theorem and two private scalar helpers.  Exactly
-the public theorem enters both registries; the private helpers enter neither.
+`ec9190bd045f78dc5a6a4fc482c04c14521289e11b2738c3db3f2964b78fce35`,
+145 lines and 7069 bytes.  Its two direct imports are the conditional
+closed-time context-family module and the raw-aggregate zero-time boundary,
+in that order.  It has one public theorem and no private declaration.  Exactly
+the public theorem enters both registries once.
 The public API is
-`exists_pos_zeroTimeCorrelationBound_of_initialLaw_of_paperSolution_maxwellianEssSupBound_fixedScales`.
+`exists_pos_concreteMainStatementModel_correlationError_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroMatch`.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,448 build jobs;
-- 792 umbrella modules and 793 trust-audited Lean files;
-- a 792-module/1,491-internal-edge import DAG;
-- 5,052 axiom-audited declarations using the permitted trio
+- 9,449 build jobs;
+- 793 umbrella modules and 794 trust-audited Lean files;
+- a 793-module/1,493-internal-edge import DAG;
+- 5,053 axiom-audited declarations using the permitted trio
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,205 blueprint declarations;
+- 7,206 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -56,26 +56,37 @@ only this handoff and reruns only the generator, English, and link checks.
 
 ### Current Proposition-5.18 frontier
 
-The new theorem packages the generated raw aggregate rate at the exact paper
-exponent as `ZeroTimeCorrelationBound`.  It fixes `d`, `L`, `beta`, and `A`,
-then `2 <= d` and `0 < beta`, before its positive threshold.  After `T`, the
-parameter and dependency records, and the fixed-scale conditions, it assumes
-the standard six premises `h315`, `h316`, `h318`, `hzero`, `hflow`, and
-`hinitial` in that order.  A supplied paper solution and the global equation-(1.16)
-`maxwellianEssSupBound beta A f T` complete the boundary.
+The new theorem fixes `d`, `L`, positive `T`, `beta`, `maxwellianA`, and
+`Cstar14`, followed by the six scalar side conditions, before its positive
+epsilon threshold.  It intersects the existing conditional closed-time
+threshold with the raw-aggregate zero-time threshold and returns exactly
+`min epsilonPositive epsilonZero`.
 
-Two private helpers prove `paperTheta d < initialLinkUpsilon d` and
-`paperTheta d < d` under the dimension hypothesis.  No scalar rate premise is
-therefore exposed publicly.  No `B0` premise is needed for this zero-time
-wrapper because the global Maxwellian bound supplies the spatial-density cap;
-this makes no claim about the positive-time use of `B0` in Theorem 1.
+After the threshold, the common gradient predicate, initial density,
+Boltzmann solution, and generated original flow precede the supplied paper
+solution and global equation-(1.16)
+`maxwellianEssSupBound beta maxwellianA f T`.  The same epsilon indexes the
+positive-time family.  Its analytic inputs are followed by exactly one
+`Proposition325LayerZeroTruncationMatch` for
+`family.context ⟨T, hT, le_rfl⟩`.
 
-The source map is equations (1.16) and (1.18), printed page 6; equations
-(3.15)--(3.18), printed page 34; Proposition 5.18 on printed pages 54--56;
-and the zero-time versus positive-time split on printed page 62.  No
-`Proposition325EmptyCumulant`, `hEmpty`, individual `RepresentationAt`, or
-global `ConcreteSigned` premise appears.  No positive-time estimate,
-Proposition 5.18 in full, or Theorem 1 follows.
+The proof selects the literal endpoint
+`tTop : Set.Ioc (0 : NNReal) T := ⟨T, hT, le_rfl⟩`.  That context supplies
+the common dimension, `L`, epsilon, data, classes, and integrals;
+`inputs.mainEstimates tTop` supplies equations (3.15), (3.16), and (3.18).
+Family fields supply the initial-law and original-flow matches and the density
+equalities needed to transport the paper solution.  The constructed
+`ZeroTimeCorrelationBound` is rewritten to the same outer epsilon before the
+existing closed-time theorem splits `t = 0` from `0 < t <= T`.
+
+The source map is equations (1.16)--(1.18), printed page 6; equations
+(3.15)--(3.18), printed page 34; the initial cumulant route on printed pages
+54--56; and the positive-time Propositions 6.1--6.3 assembly and time split on
+printed page 62.  The module constructs no context family, analytic inputs,
+terminal layer-zero match, global Maxwellian bound, or positive-time estimate.
+It proves no dynamic propagation, allowed-dependency result for `L` or
+`Cstar14`, full Proposition 5.18, or Theorem 1, and introduces no `B0` or
+additional initial-data assumption.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
