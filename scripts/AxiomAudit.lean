@@ -12,6 +12,7 @@ import Boltzmann.Estimates.PageSixtyTwoCorrelationError
 import Boltzmann.Estimates.PageSixtyTwoFinalAssembly
 import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
 import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
+import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocationLegacyCommonBridge
 import Boltzmann.Estimates.PageSixtyTwoFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoFinalRateConstructors
 import Boltzmann.Estimates.PageSixtyTwoPaperRateThreshold
@@ -5549,3 +5550,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.commonFinalLayerExplicitBudget_eq_rateComponents
 #print axioms Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation
 #print axioms Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation.to_explicitBudgetClosureAtPaperTheta
+#print axioms Boltzmann.Estimates.commonFinalLayerStepFourBudget_legacy_eq
+#print axioms Boltzmann.Estimates.FinalLayerPaperRateAllocation.toCommon

@@ -8186,6 +8186,51 @@ an 809-module/1,564-edge DAG, 5,183 axiom declarations, 7,336 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
 
+## Legacy-to-common final-rate allocation bridge freeze
+
+The frozen source is
+`Boltzmann/Estimates/PageSixtyTwoFinalRateAllocationLegacyCommonBridge.lean`.
+Its three lexical direct-owner imports are, in order,
+`Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation`,
+`Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation`, and
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`.
+Its public declarations, in source order, are
+
+- `Boltzmann.Estimates.commonFinalLayerStepFourBudget_legacy_eq`;
+- `Boltzmann.Estimates.FinalLayerPaperRateAllocation.toCommon`.
+
+The first statement freezes literal `rfl` equality between the common
+equation-(3.15) Step-4 budget on the common projection of a supplied legacy
+context and the existing legacy budget.  The second freezes the forward map
+from a supplied legacy allocation by copying its four rates, four separate
+component bounds, and one five-power absorption field exactly.
+
+The copied allocation has the same epsilon and absorption target
+`paperThetaZero d / 2`.  Its Step-2 field retains the equation-(3.19) factor
+`2` absent from the printed page-62 shorthand.  All carriers, terminal
+constants, normalizations, and dimensions are unchanged.
+
+No reverse allocation map, common-to-legacy context extension, enumeration,
+Formulae package, aggregate-to-termwise implication, standalone common
+allocation from a common context alone, threshold, high-dimensional remainder
+estimate, Proposition 5.18 result, uniform-time statement, or Theorem 1 result
+is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`a573df50998d41cfabff02fef73675f06d284d12061cc8696f1b9f5ed787258c`.
+The source has 87 lines and 3702 bytes, three imports, two public declarations,
+and no private declaration.  Source-local and independent final-byte audits
+passed; both names enter each registry exactly once in source order.
+
+Clean verified predecessor `8259f7da6220886c542555ae97ea02edebb56629` has
+actual counts 9,465 build jobs, 809 umbrella modules, 810 trust files, an
+809-module/1,564-edge DAG, 5,183 axiom declarations, 7,336 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,466 build jobs, 810 umbrella modules, 811 trust files,
+an 810-module/1,567-edge DAG, 5,185 axiom declarations, 7,338 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

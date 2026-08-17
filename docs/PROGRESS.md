@@ -17919,3 +17919,41 @@ nine-path static integration projects 9,465 build jobs, 809 umbrella modules,
 7,336 blueprint declarations, English 16, and links 16 files/11 local links.
 These current values remain pending until the root-owned staged full
 verification.
+
+## 2026-08-17: bridge legacy and common final-rate allocations
+
+Added `PageSixtyTwoFinalRateAllocationLegacyCommonBridge.lean`.  The first
+public theorem is literal `rfl` compatibility for the equation-(3.15) Step-4
+budget on the common projection of a supplied legacy context.  The second
+public declaration maps a supplied `FinalLayerPaperRateAllocation` to
+`CommonFinalLayerPaperRateAllocation` by copying exactly its four rates, four
+termwise bounds, and one five-power absorption field.
+
+The bridge preserves the same epsilon and target `paperThetaZero d / 2`, the
+equation-(3.19) factor `2` inherited by Step 2, all paper carriers and terminal
+normalizations, and the all-dimensional interface.  It only moves from a
+supplied legacy input to its common scalar representation.  It supplies no
+reverse allocation or context construction and makes no aggregate-to-termwise
+inference.
+
+No standalone common allocation from a common context alone, smallness
+threshold, legacy enumeration, Formulae package, high-dimensional remainder
+estimate, Proposition 5.18 result, uniform-time family, or Theorem 1
+conclusion is constructed.
+
+The frozen source SHA-256 is
+`a573df50998d41cfabff02fef73675f06d284d12061cc8696f1b9f5ed787258c`;
+the file has 87 lines and 3702 bytes, three lexical direct-owner imports, two
+public declarations, and no private declaration.  Source-local target,
+trust-zero, warnings-as-errors, API, axiom, hygiene, and independent final-byte
+audits passed.  Both public names enter both registries exactly once in source
+order.
+
+Clean verified predecessor `8259f7da6220886c542555ae97ea02edebb56629` has
+actual counts 9,465 build jobs, 809 umbrella modules, 810 trust files, an
+809-module/1,564-edge DAG, 5,183 axiom declarations, 7,336 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+nine-path static integration projects 9,466 build jobs, 810 umbrella modules,
+811 trust files, an 810-module/1,567-edge DAG, 5,185 axiom declarations,
+7,338 blueprint declarations, English 16, and links 16 files/11 local links.
+These values remain pending until the root-owned staged full verification.
