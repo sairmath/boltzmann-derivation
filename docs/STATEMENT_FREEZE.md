@@ -6263,6 +6263,51 @@ The source has 425 lines and 21943 bytes, with two imports, five public
 theorems, and no private declaration.  Exactly the public five enter both
 registries in source order.
 
+## Proposition 5.18 raw Penrose-fiber cumulant representation boundary
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579PenroseFiberCumulantRepresentationBoundary.lean`.
+Its exact direct imports, in lexical order, are the `H0`-filtered real
+coefficient series module and the concrete-signed `H0` cumulant boundary.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Main.equation579H0FilteredPenroseFiberGraphSum`;
+- `Boltzmann.Main.equation579H0FilteredPenroseFiberGraphSum_eq_ambientSeriesSum`;
+- `Boltzmann.Main.Proposition518Equation579PenroseFiberCumulantRepresentation`;
+- `Boltzmann.Main.proposition518Equation579PenroseFiberCumulantRepresentation_iff_concreteSigned`;
+- `Boltzmann.Main.Proposition518Equation579NonemptyPenroseFiberCumulantRepresentation`;
+- `Boltzmann.Main.Proposition518Equation579EmptyPenroseFiberCumulantNormalization`;
+- `Boltzmann.Main.proposition518Equation579PenroseFiberCumulantRepresentation_iff_nonempty_and_empty`.
+
+The first declaration freezes the exact raw graph-fiber expression with all
+dependent carriers and the canonical `H0` filter.  The second freezes the
+pointwise finite factorization to the existing canonical signed ambient sum.
+The all-target predicate freezes the quantifier order `s`, `1 <= s`,
+`s <= A 0`, `H0`, followed by the AE numerical identity.  Its iff freezes the
+exact equivalence with the historical concrete-signed predicate at the
+target-dependent ambient coefficient.
+
+The nonempty predicate freezes the same sector order before `H0` and
+`H0.1.Nonempty`.  The empty normalization replaces that last premise by
+`H0.1 = empty`.  The final theorem freezes their exact conjunction as the
+all-target predicate.  It does not freeze a proof of either source identity
+or derive the empty case from the empty-cumulant convention.
+
+The source map is equations (5.76)--(5.77), printed page 55, with equation
+(5.79) motivating the canonical regrouping and the corrected boundary toward
+equations (5.81)--(5.82), printed page 56.  The source uses the explicit Lean
+unordered non-diagonal edge implementation and does not freeze an
+identification with all paper forests.  It constructs no representation,
+reverses no aggregate equality, and proves no full equation (5.79), printed
+equation (5.81), complete equation (5.82), Proposition 5.18, or Theorem 1.
+
+Review evidence dated 2026-08-16 is SHA-256
+`99ba71191602ce9524772818d016aed7344e45be63f659d208530265069caa59`.
+The source has 216 lines and 10696 bytes, with two imports, seven public
+declarations, and no private declaration.  Exactly the public seven enter
+both registries in source order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

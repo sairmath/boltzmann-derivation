@@ -5908,3 +5908,32 @@ source SHA-256 is
 `756c54df039b54ee0404a228ba41737c0a5be55d6a5f08ab1de9729d2d9e113a`;
 the file has 425 lines and 21943 bytes, two imports, five public theorems, and
 no private declaration.
+
+### Raw equation-(5.76)--(5.77) Penrose-fiber representation boundary
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Complement-graph inclusion-exclusion in equation (5.76), printed page 55, grouped through the equation-(5.77) Penrose fibers | `Boltzmann.Main.equation579H0FilteredPenroseFiberGraphSum` | Defines the exact dependent sum over `H1`, certified concrete output, and raw graph fiber, retaining the canonical `h0Candidate = H0` test, full ambient coefficient, sign, and close-event product. |
+| Penrose-fiber factorization in equation (5.77), toward the signed form in equation (5.79), printed page 55 | `Boltzmann.Main.equation579H0FilteredPenroseFiberGraphSum_eq_ambientSeriesSum` | Proves pointwise that the raw graph-fiber sum is the existing canonical-`H0` signed ambient-series sum by finite algebra alone. |
+| Individual initial-cumulant identity needed before the finite factorization | `Boltzmann.Main.Proposition518Equation579PenroseFiberCumulantRepresentation` | Names the missing all-sector, all-target AE numerical representation by the raw fiber sum; it does not assert inhabitance. |
+| Equation-(5.79) canonical concrete-signed consumer boundary | `Boltzmann.Main.proposition518Equation579PenroseFiberCumulantRepresentation_iff_concreteSigned` | Shows that the raw all-target source identity is exactly equivalent to the historical concrete-signed predicate at the target-dependent ambient coefficient. |
+| Nonempty targets used by the selected-forest rate | `Boltzmann.Main.Proposition518Equation579NonemptyPenroseFiberCumulantRepresentation` | Restricts the raw numerical source identity to `H0.1.Nonempty`, without adding an empty-target obligation. |
+| Empty target in the historical global predicate | `Boltzmann.Main.Proposition518Equation579EmptyPenroseFiberCumulantNormalization` | Exposes the empty-target numerical normalization as a separate predicate; no cancellation theorem is claimed to discharge it. |
+| Exact all-target logical split | `Boltzmann.Main.proposition518Equation579PenroseFiberCumulantRepresentation_iff_nonempty_and_empty` | Decomposes the raw global predicate into the nonempty source identity and the independent empty normalization. |
+
+The concrete carrier is the committed Lean unordered, non-diagonal edge
+implementation, and the finite output type is only the literal rooted
+Penrose selection range.  The table does not identify that range with all
+paper forests, construct `L1` or `L1 union L2`, or identify the paper's
+unsubscripted tensor carrier independently of the visible implementation
+choice `H = H0`.
+
+Equations (3.15), (3.18), and (3.16), together with the exact-Clause-C source
+records, do not produce the individual numerical identity: aggregate data
+are never reversed to termwise data.  The boundary is conservative toward
+printed page 56 and proves neither the representation itself, full equation
+(5.79), printed equation (5.81), complete equation (5.82), Proposition 5.18,
+nor Theorem 1.  The source SHA-256 is
+`99ba71191602ce9524772818d016aed7344e45be63f659d208530265069caa59`;
+the file has 216 lines and 10696 bytes, two imports, seven public
+declarations, and no private declaration.

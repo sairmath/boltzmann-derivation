@@ -7754,3 +7754,65 @@ page 55, the corrected route toward equations (5.81)--(5.82), printed page
 `756c54df039b54ee0404a228ba41737c0a5be55d6a5f08ab1de9729d2d9e113a`;
 the file has 425 lines and 21943 bytes, two direct imports, five public
 theorems, and no private declaration.
+
+## Raw Penrose-fiber cumulant representation boundary
+
+`Proposition518Equation579PenroseFiberCumulantRepresentationBoundary` has
+exact direct imports, in lexical order, the `H0`-filtered real-coefficient
+series module and the concrete-signed `H0` cumulant boundary.  It has seven
+public declarations and no private declaration.
+
+`equation579H0FilteredPenroseFiberGraphSum` is the literal finite expression
+immediately before the Penrose-fiber factorization.  For each retained
+`H1` and each output in the concrete rooted-selection range, it keeps the
+canonical equality `h0Candidate = H0`, the actual ambient-series coefficient
+with tensor carrier `H0`, the sign `(-1)^|H1|`, and the signed raw graph sum
+over the exact `penroseFiber`.  Every close event uses the same
+`parameters.epsilon`, and the coefficient retains the full ambient
+configuration.
+
+`equation579H0FilteredPenroseFiberGraphSum_eq_ambientSeriesSum` is
+pointwise and unconditional.  It applies the established finite
+`sum_penroseFiber_factorization` separately in every retained branch and
+therefore identifies the raw expression with
+`equation579H0FilteredAmbientSeriesSum data H0 H0`.  It uses neither a
+cumulant premise nor equation (3.16), and it performs no integral or
+infinite-sum interchange.
+
+`Proposition518Equation579PenroseFiberCumulantRepresentation` quantifies in
+the exact order
+
+`s`, `1 <= s`, `s <= parameters.A 0`, `H0`,
+
+and then asks for the almost-everywhere equality between the actual
+restricted initial cumulant and the raw fiber graph sum.  The iff theorem
+uses only the preceding pointwise factorization to identify this source
+predicate exactly with the historical global concrete-signed predicate at
+the canonical coefficient
+`equation579AmbientSeriesRealCoefficient data H0 H1 z`.
+
+The final three declarations separate the genuinely used nonempty-target
+identity from the extra empty-target normalization.  The nonempty predicate
+adds `H0.1.Nonempty` after `H0`; the empty predicate instead adds
+`H0.1 = empty`.  Their conjunction is equivalent to the all-target raw
+predicate.  No empty normalization is inferred from the empty-cumulant
+convention or partition cancellation.
+
+None of equation (3.15), the zero-layer clause of equation (3.18), equation
+(3.16), or the exact-Clause-C source records constructs the numerical source
+identity.  The first two constrain only the complete aggregate and its error,
+equation (3.16) identifies only `f^A(0)`, and the Clause-C records contain no
+cumulant equality.  No aggregate equality is reversed to obtain an
+individual target.  The explicit unordered non-diagonal Lean edge carrier
+and rooted-selection range are retained; the range is not identified with
+all paper forests.
+
+The source map is equations (5.76)--(5.77), printed page 55, with equation
+(5.79) motivating the canonical `H0` regrouping, and the corrected boundary
+toward equations (5.81)--(5.82), printed page 56.  No declaration constructs
+the representation, proves full equation (5.79), printed equation (5.81),
+complete equation (5.82), Proposition 5.18, or Theorem 1.  The authoritative
+source SHA-256 is
+`99ba71191602ce9524772818d016aed7344e45be63f659d208530265069caa59`;
+the file has 216 lines and 10696 bytes, two direct imports, seven public
+declarations, and no private declaration.
