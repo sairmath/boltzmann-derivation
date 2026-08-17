@@ -6888,3 +6888,41 @@ projects 9,461 build jobs, 805 umbrella modules, 806 trust files, an
 805-module/1,532-edge import DAG, 5,159 axiom declarations, 7,312 blueprint
 declarations, English 16, and links 16 files/11 local links.  These counts
 remain pending until the root-owned staged full verification.
+
+### Legacy named-budget delegation to the common final assembly
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| The five explicit contributions assembled in Steps 1--5 on printed page 62 | `Boltzmann.Estimates.commonFinalLayerExplicitBudget_legacy_eq` | Definitionally identifies the common budget on the lossless common projection of a supplied legacy context with the unchanged legacy `finalLayerExplicitBudget`; the proof is `rfl`. |
+| Equation (1.18), printed page 6, with equations (3.14)--(3.19), printed pages 33--34, Proposition 5.16, printed page 49, Propositions 6.1--6.3, printed page 61, and Steps 1--5, printed page 62 | `Boltzmann.Estimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1` | Keeps its legacy public signature exactly.  Its implementation projects the supplied estimates and remainder premise forward to the common theorem, then rewrites the definitionally equal budget. |
+
+All original hypotheses remain visible: the terminal particle range,
+first-error and truncated-correlation measurability, measurability of `f^A`
+and every nonempty cumulant, the explicit final-layer remainder boundary,
+solution measurability and pointwise finiteness, exact unit mass, the
+Maxwellian essential-supremum bound, and the original-flow matching relation.
+The equation-(1.18) carrier, final time, solution tensor, and five-term bound
+are unchanged.
+
+The raw explicit theorem, both lattice-cover interfaces, the legacy budget
+definition and expansion, and the budget-finiteness theorem are unchanged.
+Consequently no lattice-cover premise is removed and no all-dimensional
+remainder proof is inferred.  The proof uses only
+`MainEstimates.toRepresentationNeutral`, the forward legacy/common remainder
+implication, the common assembly theorem, and the budget `rfl` bridge.  It
+constructs no reverse representation, legacy enumeration, Formulae package,
+or aggregate-to-termwise consequence and derives no new rate, Proposition
+5.18 result, or Theorem 1 result.
+
+The modified source
+`Boltzmann/Estimates/PageSixtyTwoFinalAssembly.lean` has SHA-256
+`45e043efa33b042a5bf7f492e97141f3e46f6e7f289d3bc5fb0f87e0573db9c5`,
+718 lines and 33672 bytes, seven lexical direct-owner imports, eight public
+declarations, and two private declarations.  Only the budget bridge is new
+and it enters both registries exactly once in source order.  Static integration
+from clean verified predecessor
+`8e1fadadf243bdb051b9de4421780c142ea672b3` leaves 9,461 build jobs, 805
+umbrella modules, and 806 trust files unchanged and projects an
+805-module/1,536-edge import DAG, 5,160 axiom declarations, 7,313 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until the root-owned staged full verification.

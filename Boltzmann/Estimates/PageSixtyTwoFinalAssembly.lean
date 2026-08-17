@@ -1,6 +1,10 @@
 import Boltzmann.Estimates.MaxwellianDensity
+import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
 import Boltzmann.Estimates.PageSixtyTwoCorrelationError
 import Boltzmann.Estimates.PageSixtyTwoRemainderL1Consumers
+import Boltzmann.Estimates.PageSixtyTwoRemainderL1LegacyCommonBridge
+import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
 
 /-!
 # The explicit final-layer estimate on page 62
@@ -16,6 +20,13 @@ not claim the final rate in Theorem 1.
 The proof also makes the range dependency explicit.  The paper-facing premise
 is only the terminal bound `s ≤ A_L`; the recursive parameter identities imply
 the per-layer bounds required by the stored error iteration.
+
+The named-budget remainder interface delegates to the representation-neutral
+assembly by projecting a supplied legacy estimate package and its remainder
+premise to the common context.  The common and legacy budgets are
+definitionally equal under that lossless projection.  This constructs no
+legacy object from common or exact-root-fiber data, reconstructs no Formulae
+package from a consumer view, and performs no aggregate-to-termwise inference.
 -/
 
 namespace Boltzmann.Estimates
@@ -453,6 +464,15 @@ noncomputable def finalLayerExplicitBudget
         ((ENNReal.ofReal ctx.parameters.epsilon) ^ d *
           euclideanBallVolumeConstant d))
 
+/-- The common and legacy five-term budgets agree definitionally under the
+lossless flat/common-legacy context decomposition. -/
+theorem commonFinalLayerExplicitBudget_legacy_eq
+    (ctx : MainEstimateContext d) (s : ℕ) (A : ℝ) :
+    commonFinalLayerExplicitBudget
+        (mainEstimateContextEquivCommonLegacy d ctx).1 s A =
+      finalLayerExplicitBudget ctx s A :=
+  rfl
+
 /-- Expanding `finalLayerExplicitBudget` recovers definitionally the explicit
 assembly right-hand side of `finalLayerCorrelationErrorL1_le_explicit`. -/
 theorem finalLayerExplicitBudget_eq
@@ -629,11 +649,19 @@ theorem finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1
         s ctx.parameters.finalTime
         (ctx.solution (ctx.time ctx.layerCount)) ≤
       finalLayerExplicitBudget ctx s A := by
-  simpa [finalLayerExplicitBudget] using
-    finalLayerCorrelationErrorL1_le_explicit_of_remainderL1
-      estimates hflow hs1 hsA
-      hmeasErrorOne hmeasTruncated hmeasFA hmeasCumulant hremainder
-      hmeasSolution hfiniteSolution hmassSolution hmaxwellian
+  have hcommon := estimates.toRepresentationNeutral
+  have hremainderCommon :
+      CommonProposition61L1RemainderBoundAt
+        (mainEstimateContextEquivCommonLegacy d ctx).1 ctx.layerCount :=
+    (proposition61L1RemainderBoundAt_legacy_iff_common
+      ctx ctx.layerCount).1 hremainder
+  have hresult :=
+    RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1
+      hcommon hflow hs1 hsA hmeasErrorOne hmeasTruncated hmeasFA
+      hmeasCumulant hremainderCommon hmeasSolution hfiniteSolution
+      hmassSolution hmaxwellian
+  rw [commonFinalLayerExplicitBudget_legacy_eq] at hresult
+  exact hresult
 
 /-- The original lattice-cover interface to the named explicit budget.  Its
 cover premise constructs the exact final-layer Proposition-6.1 `L1`

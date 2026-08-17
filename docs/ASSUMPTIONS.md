@@ -9327,3 +9327,45 @@ integration projects 9,461 build jobs, 805 umbrella modules, 806 trust files,
 an 805-module/1,532-edge import DAG, 5,159 axiom declarations, 7,312 blueprint
 declarations, English 16, and links 16 files/11 local links.  These counts
 remain pending until the root-owned staged full verification.
+
+## Legacy final-assembly projection assumptions
+
+`PageSixtyTwoFinalAssembly` now records the definitional equality between the
+common and legacy five-term budgets.  For a supplied `MainEstimateContext`,
+`commonFinalLayerExplicitBudget_legacy_eq` is literally `rfl` after applying
+the lossless flat/common-legacy context decomposition.  It changes only the
+record presentation and introduces no new analytic assumption.
+
+The public signature of
+`finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1` is unchanged.
+Its proof projects the supplied `MainEstimates` only forward through
+`MainEstimates.toRepresentationNeutral`, sends the supplied legacy remainder
+proof through the forward direction of
+`proposition61L1RemainderBoundAt_legacy_iff_common`, applies the common
+final-assembly theorem, and rewrites the common budget by the new definitional
+equality.  Every original quantifier, carrier, measurability premise, mass
+normalization, Maxwellian bound, and conclusion is retained.
+
+The raw explicit theorem, both lattice-cover wrappers,
+`finalLayerExplicitBudget`, `finalLayerExplicitBudget_eq`, and
+`finalLayerExplicitBudget_ne_top` are unchanged.  In particular, this
+migration does not remove the lattice-cover premise from an interface that
+already had it or manufacture an all-dimensional remainder proof.  It
+constructs no legacy context or enumeration from common or exact-root-fiber
+data, reconstructs no Formulae package from a neutral view, and infers no
+termwise fact from an aggregate identity.  It proves no new rate,
+Proposition 5.18 result, or Theorem 1 result.
+
+The authoritative modified source has SHA-256
+`45e043efa33b042a5bf7f492e97141f3e46f6e7f289d3bc5fb0f87e0573db9c5`,
+718 lines and 33672 bytes, seven lexical direct-owner imports, eight public
+declarations, and two private declarations.  Only
+`Boltzmann.Estimates.commonFinalLayerExplicitBudget_legacy_eq` is new and it
+enters each registry exactly once at its source-order position; the existing
+declarations remain registered once and the private helpers remain absent.
+Relative to clean verified predecessor
+`8e1fadadf243bdb051b9de4421780c142ea672b3`, static integration leaves the
+9,461 build jobs, 805 umbrella modules, and 806 trust files unchanged, and
+projects an 805-module/1,536-edge import DAG, 5,160 axiom declarations, 7,313
+blueprint declarations, English 16, and links 16 files/11 local links.  These
+current values remain pending until the root-owned staged full verification.
