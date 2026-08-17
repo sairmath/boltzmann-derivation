@@ -5799,3 +5799,29 @@ No outer `H0` sum, finiteness, rate, cumulant representation, full equation
 or Theorem 1 is claimed.  The source SHA-256 is
 `f3efe61c3e6d73400a63fada2a12808aae0d8615e661e82f5135488922df53a5`;
 the file has 977 lines and 43908 bytes.
+
+### Nonempty-H0 mixed-power collapse
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Selected-forest carrier organization surrounding equations (5.78)--(5.79), printed page 55 | `Boltzmann.Estimates.equation579_sum_H1_nonemptyCandidate_mixed_rpow_le` | Bounds the exact dependent `H1,F` sum after retaining the canonical-target nonempty test; the two terms cover nonempty retained sets and the empty-retained selected-edge case. |
+| The outer-H0 regrouping in equation (5.78) and retained relation in equation (5.79), printed page 55 | `Boltzmann.Estimates.sum_nonemptyH0_equation579H0SelectedPreAbsorptionMixedPowerSum_eq_nonemptyCandidate` | Collapses the finite sum over nonempty canonical targets exactly to `h0Candidate.Nonempty` for each certified output, without a target-cardinality factor. |
+| Corrected compression toward equations (5.81)--(5.82), printed page 56 | `Boltzmann.Estimates.sum_nonemptyH0_equation579H0SelectedPreAbsorptionMixedPowerSum_le_weightedOuter` | Combines the exact target collapse with the weighted-outer estimate while retaining the literal Lean unordered carriers. |
+| Corrected route toward equations (5.81)--(5.82), printed page 56, using the page-62 scalar absorber | `Boltzmann.Estimates.exists_pos_sum_nonemptyH0_equation579H0SelectedPreAbsorptionMixedPowerSum_le_epsilonPower` | Fixes dimension, finite `rho`, and both strict exponent inequalities before one positive threshold; later parameters and sectors use the same epsilon. |
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestAllH0MixedPower.lean`
+has the sole direct import of the selected-forest mixed-power-rate module.
+Its four public theorems enter both registries exactly once in source order;
+all nine private helpers remain absent.  The carrier collapse concerns the
+explicit Lean unordered realization and neither identifies its range with all
+paper forests nor resolves the paper's ordered/unordered convention.
+
+Only nonempty `H0` are summed, so full printed equation (5.78) is not proved.
+The target exponent is not assumed positive, the threshold is not uniform in
+`rho`, and no actual branch integral, integral sum, sum--integral interchange,
+coverage or spatial-density construction, full equation (5.79), complete
+equation (5.82), cumulant representation, Proposition 5.18, or Theorem 1 is
+claimed.  The source SHA-256 is
+`1b4a0b1a4cd1b2a26c3f46042fdb9317a655c3e92001e7eddd04c9b28979c326`;
+the file has 652 lines and 30633 bytes.

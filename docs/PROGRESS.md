@@ -15976,3 +15976,44 @@ Its projected counts are 9,426 build jobs, 770 umbrella modules, 771
 trust-audited Lean files, a 770-module/1,454-internal-edge DAG, 4,963 axiom
 declarations, and 7,116 blueprint declarations.  These remain projections
 until the root-owned staged full verification.
+
+## 2026-08-16: collapse the mixed-power sum over all nonempty H0
+
+The new Estimates source
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestAllH0MixedPower.lean`
+imports only the selected-forest mixed-power-rate module.  It turns the outer
+finite sum over nonempty canonical targets into one exact dependent
+`H1,F` expression before applying the weighted scalar absorber.
+
+For each certified output, the literal equality with `H0` has exactly one
+canonical target.  Summing over nonempty `H0` is therefore exactly the test
+that this candidate is nonempty, rather than a coarse multiplication by the
+target-carrier size.  The ensuing weighted bound keeps separate contributions
+from nonempty `H1` and from selected edges when `H1` is empty.
+
+The terminal theorem fixes positive dimension, finite `rho`, and a target
+below both branch exponents before the positive threshold.  Later parameters,
+data, and logarithmically capped `s` use the same `parameters.epsilon`.
+Positivity of the target is not assumed, so decay is not claimed, and the
+threshold remains dependent on `rho`.
+
+The source map is equation (5.78) and the retained relation in equation
+(5.79), printed page 55, the corrected route toward equations
+(5.81)--(5.82), printed page 56, and the imported page-62 scalar absorber.
+The construction is specific to the Lean unordered realization.  The empty
+target is omitted, so it does not prove full printed equation (5.78); it also
+does not prove full equation (5.79), any actual integral control, a
+sum--integral interchange, a cumulant representation, complete equation
+(5.82), Proposition 5.18, or Theorem 1.
+
+The source SHA-256 is
+`1b4a0b1a4cd1b2a26c3f46042fdb9317a655c3e92001e7eddd04c9b28979c326`;
+the file has 652 lines and 30633 bytes, one direct import, four public
+theorems, and nine private helpers.
+
+This pending exact-nine-path unstaged working-tree integration descends from
+clean verified commit `0366c7e745afd87428af8309cac55b08f6c594f7`.
+Its projected counts are 9,427 build jobs, 771 umbrella modules, 772
+trust-audited Lean files, a 771-module/1,455-internal-edge DAG, 4,967 axiom
+declarations, and 7,120 blueprint declarations.  These remain projections
+until the root-owned staged full verification.
