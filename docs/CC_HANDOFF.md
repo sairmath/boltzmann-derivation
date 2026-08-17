@@ -14,28 +14,28 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-eight-path staged integration descends directly from
-clean verified predecessor `a097cbdb3236d4856ce9c2e7889fcc3309a0c946`
-(`Add common page 62 final rate closure`).  That predecessor's authoritative
-full verification recorded 9,462 build jobs, 806 generated umbrella modules,
-807 trust-audited Lean files, an 806-module/1,543-internal-edge import DAG,
-5,162 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
-and `propext`, 7,315 blueprint declarations, English 16, and links 16 files/11
-local links.
+The current exact-ten-path staged integration descends directly from
+clean verified predecessor `3da60e2b5d35c55bd1a0fd2d0e43956058cfb132`
+(`Delegate legacy page 62 final rate closure`).  That predecessor's
+authoritative full verification recorded 9,462 build jobs, 806 generated
+umbrella modules, 807 trust-audited Lean files, an
+806-module/1,547-internal-edge import DAG, 5,163 axiom-audited declarations
+using only `Classical.choice`, `Quot.sound`, and `propext`, 7,316 blueprint
+declarations, English 16, and links 16 files/11 local links.
 
-The current integration modifies one existing source, adds its sole new
-public bridge once in each registry, and updates the five English documents.
-`Boltzmann.lean` is unchanged and the source has no private declaration.
-Source-local, direct-downstream, API, axiom, and independent final-byte audits
-passed before integration.  On this exact staged eight-path index, the
-root-owned unique full verification passed with:
+The current integration adds two frozen sources, two lexical umbrella and
+axiom-audit imports, fifteen public declarations once in each registry, and
+updates the five English ledgers.  Both sources have no private declaration.
+Source-local strict checks and independent final-byte audits passed before
+integration.  On this exact staged ten-path index, the root-owned unique full
+verification passed with:
 
-- the same 9,462 build jobs;
-- the same 806 generated umbrella modules and 807 trust-audited Lean files;
-- an 806-module/1,547-internal-edge import DAG;
-- 5,163 axiom-audited declarations using only `Classical.choice`,
+- 9,464 build jobs;
+- 808 generated umbrella modules and 809 trust-audited Lean files;
+- an 808-module/1,555-internal-edge import DAG;
+- 5,178 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,316 blueprint declarations;
+- 7,331 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent; and
@@ -47,28 +47,36 @@ unique run, only this handoff section was actualized and restaged; the
 permitted generated-import, English, and documentation-link checks are the
 only post-actualization reruns.
 
-### Current legacy final rate-closure delegation frontier
+### Current common Step-2 and terminal rate-component frontier
 
-The authoritative modified source is
-`Boltzmann/Estimates/PageSixtyTwoFinalRateClosure.lean`, SHA-256
-`8507e899bca1dfcf2b25364cb77b3437f1ce09c4ba29f16a4c85e35953f9b778`,
-172 lines and 8562 bytes.  It has five lexical direct-owner imports, four
-public declarations, and no private helper.
+`Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean`, SHA-256
+`3fa52841d27d835108faa41059713392c79280353e23394d74a8c672ed56f604`,
+has 145 lines and 6826 bytes, five lexical direct-owner imports, seven public
+declarations, and no private declaration.  It freezes `Finset.Icc 1 ell`,
+`Finset.Icc (k + 1) ell`, `tau^(Lambda_k / 10)`, and `commonLayerFactor` with
+the equation-(3.19) factor `2` omitted by the printed page-62 shorthand.  Its
+pointwise and uniform thresholds are explicit sufficient assumptions; no
+aggregate inequality is inverted.
 
-The closure predicate, remainder-based core theorem, and lattice-cover wrapper
-retain byte-identical declaration text.  The sole new declaration,
-`finalLayerExplicitBudgetClosureAtRate_legacy_iff_common`, is literal
-`Iff.rfl` for the common projection of a supplied legacy context.
+`Boltzmann/Estimates/PageSixtyTwoCommonTerminalRate.lean`, SHA-256
+`3bee5b1f49a17f9caa9e1225ee864e27ebe6d9960590e4a189e9616336392f76`,
+has 143 lines and 6539 bytes, three lexical direct-owner imports, eight public
+declarations, and no private declaration.  It freezes the closed-unit-ball
+one-particle gap, mass bound `1 + gap`, exact Step-3 tensor term, and exact
+Step-5 Maxwellian overlap term.  Its two monotonicity theorems compare the
+budgets with their terminal-cap instances along `s <= A_L`; its two threshold
+theorems then propagate explicitly supplied terminal bounds.
 
-The core proof uses only `MainEstimates.toRepresentationNeutral`, the forward
-remainder bridge `.1`, the forward closure bridge `.1`, and the common rate
-theorem.  The lattice-cover wrapper body and downstream allocation,
-constructor, and Main-bridge signatures are unchanged.
+Both modules are all-dimensional and mutually independent: neither imports
+the other or any legacy rate module.  The next dependency-honest common
+allocation layer may import both plus the common final closure, but must state
+the Step-4 component and exact five-term decomposition and componentwise
+premises explicitly.  It may not derive termwise bounds from an aggregate
+budget.
 
-No common or exact-root-fiber context is extended to legacy data, no Formulae
-package is reconstructed, and no aggregate budget inequality is inverted to
-a componentwise bound.  The migration constructs no threshold, allocation,
-absorption, Proposition 5.18 result, or Theorem 1 result.
+No Formulae reconstruction, reverse representation, legacy enumeration,
+unprinted threshold, high-dimensional remainder estimate, final allocation,
+absorption, Proposition 5.18 result, or Theorem 1 result is supplied here.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

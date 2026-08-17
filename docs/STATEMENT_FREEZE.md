@@ -8057,6 +8057,82 @@ declarations, 7,316 blueprint declarations, English 16, and links 16 files/11
 local links.  These current values remain pending until the root-owned staged
 full verification.
 
+## Common Step-2 and terminal rate-component freeze
+
+The frozen Step-2 source is
+`Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean`.  Its five lexical
+direct-owner imports are
+`Boltzmann.Estimates.Proposition325CommonLayerErrorIteration`,
+`Boltzmann.Estimates.Proposition325CommonPageSixtyTwo`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+`Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates`, and
+`Boltzmann.Molecule.CumulantFormula`.  Its public declarations, in source
+order, are
+
+- `Boltzmann.Estimates.commonStepTwoLayerSummand`;
+- `Boltzmann.Estimates.commonStepTwoLayerBudget`;
+- `Boltzmann.Estimates.CommonStepTwoClosureAtRate`;
+- `Boltzmann.Estimates.CommonStepTwoPointwiseThresholdAtRate`;
+- `Boltzmann.Estimates.commonStepTwoClosureAtRate_of_pointwiseThreshold`;
+- `Boltzmann.Estimates.commonStepTwoLayerBudget_le_epsilonPower_of_uniform`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.layerErrorNorm_le_epsilonPower_of_commonStepTwoClosure`.
+
+These statements freeze `Finset.Icc 1 ell`, `Finset.Icc (k + 1) ell`, and
+`tau^(Lambda_k / 10)` exactly.  Their products use `commonLayerFactor`, hence
+retain the factor `2` in the equation-(3.19) exponent even though the printed
+page-62 shorthand omits it.  Pointwise and uniform bounds are explicit
+sufficient premises; no aggregate budget is inverted into a termwise fact.
+
+The frozen terminal source is
+`Boltzmann/Estimates/PageSixtyTwoCommonTerminalRate.lean`.  Its three lexical
+direct-owner imports are `Boltzmann.Estimates.MaxwellianDensity`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+and `Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates`.
+Its public declarations, in source order, are
+
+- `Boltzmann.Estimates.commonFinalOneParticleGap`;
+- `Boltzmann.Estimates.commonFinalMassBound`;
+- `Boltzmann.Estimates.commonFinalStepThreeBudget`;
+- `Boltzmann.Estimates.commonFinalStepFiveBudget`;
+- `Boltzmann.Estimates.commonFinalStepThreeBudget_mono_to_terminal`;
+- `Boltzmann.Estimates.commonFinalStepFiveBudget_mono_to_terminal`;
+- `Boltzmann.Estimates.commonFinalStepThreeBudget_le_epsilonPower_of_terminal`;
+- `Boltzmann.Estimates.commonFinalStepFiveBudget_le_epsilonPower_of_terminal`.
+
+The one-particle gap freezes the closed unit-position-ball volume times the
+Gaussian mass at the terminal weight and the terminal epsilon power.  The
+mass is exactly `1 + gap`; Step 3 is
+`s * massBound^(s - 1) * gap`; and Step 5 is exactly
+`s^2 * ((ofReal A * ofReal ((pi / (2 * beta))^(d / 2))) *
+((ofReal epsilon)^d * euclideanBallVolumeConstant d))`.  The two monotonicity
+theorems compare each budget with its terminal-cap instance along `s <= A_L`;
+the two threshold theorems then propagate an explicitly supplied terminal
+bound.
+
+Both sources are all-dimensional and mutually independent: neither imports
+the other or any legacy rate module.  No Formulae package, reverse map,
+aggregate-to-termwise implication, unprinted threshold, final allocation,
+absorption, high-dimensional remainder result, Proposition 5.18 result, or
+Theorem 1 result is frozen.  A later common allocation may import both and the
+common final closure, but must state its Step-4 component and exact budget
+decomposition/componentwise fields explicitly.
+
+Review evidence dated 2026-08-17 is SHA-256
+`3fa52841d27d835108faa41059713392c79280353e23394d74a8c672ed56f604`
+for Step 2 (145 lines, 6826 bytes, five imports, seven public declarations,
+private zero) and
+`3bee5b1f49a17f9caa9e1225ee864e27ebe6d9960590e4a189e9616336392f76`
+for the terminal module (143 lines, 6539 bytes, three imports, eight public
+declarations, private zero).  Clean verified predecessor
+`3da60e2b5d35c55bd1a0fd2d0e43956058cfb132` has actual counts 9,462 build
+jobs, 806 umbrella modules, 807 trust files, an 806-module/1,547-edge DAG,
+5,163 axiom declarations, 7,316 blueprint declarations, English 16, and links
+16 files/11 local links.  Static integration projects 9,464 build jobs, 808
+umbrella modules, 809 trust files, an 808-module/1,555-edge DAG, 5,178 axiom
+declarations, 7,331 blueprint declarations, English 16, and links 16 files/11
+local links.  These values remain pending until root-owned staged full
+verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

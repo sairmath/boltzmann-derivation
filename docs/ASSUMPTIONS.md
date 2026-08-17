@@ -9454,3 +9454,62 @@ same 9,462 build jobs, 806 umbrella modules, and 807 trust files, an
 806-module/1,547-edge DAG, 5,163 axiom declarations, 7,316 blueprint
 declarations, English 16, and links 16 files/11 local links.  These current
 values remain pending until the root-owned staged full verification.
+
+## Common Step-2 and terminal rate-component assumptions
+
+`PageSixtyTwoCommonStepTwoRate` names the exact representation-neutral Step-2
+summands and finite budget.  Its outer carrier is `Finset.Icc 1 ell`, each
+future amplification product uses `Finset.Icc (k + 1) ell`, and the scalar
+prefactor is exactly `tau^(Lambda_k / 10)`.  `commonLayerFactor` retains the
+equation-(3.19) exponent `-2(d-1) Lambda_j^2 A_j`; the shorthand on printed
+page 62 omits `2`, and no stronger bridge is assumed.
+
+The Step-2 closure, pointwise threshold, and uniform-bound consumer are
+explicit scalar hypotheses.  The neutral estimate consumer only composes
+`RepresentationNeutralMainEstimates.stepTwo` with the supplied closure.  No
+small-parameter threshold is constructed, and no pointwise fact is inferred
+from the aggregate budget.
+
+`PageSixtyTwoCommonTerminalRate` independently names the terminal
+one-particle gap
+
+```text
+volume (closedBall 0 1) *
+  (gaussianMass beta_L d * ENNReal.ofReal (epsilon^theta_L)),
+```
+
+the mass bound `1 + gap`, the Step-3 term
+`s * massBound^(s-1) * gap`, and the exact Step-5 Maxwellian overlap term.
+The latter keeps `s^2`, `ENNReal.ofReal A`,
+`(pi / (2 * beta))^(d / 2)`, `epsilon^d`, and
+`euclideanBallVolumeConstant d`.  The two monotonicity theorems compare each
+budget with its terminal-cap instance along `s <= A_L`; the two threshold
+theorems then propagate an explicitly supplied terminal bound.
+
+Both modules are all-dimensional and mutually independent: neither imports
+the other or any legacy rate module.  They construct no Formulae package,
+enumeration extension, reverse representation map, aggregate-to-termwise
+implication, high-dimensional remainder estimate, final allocation,
+absorption, Proposition 5.18 result, or Theorem 1 conclusion.  The next common
+allocation layer may depend on both modules and the common final closure; it
+must state the Step-4 component and exact budget decomposition explicitly
+rather than recover component bounds from an aggregate inequality.
+
+The Step-2 source SHA-256 is
+`3fa52841d27d835108faa41059713392c79280353e23394d74a8c672ed56f604`;
+it has 145 lines and 6826 bytes, five direct imports, seven public
+declarations, and no private declaration.  The terminal source SHA-256 is
+`3bee5b1f49a17f9caa9e1225ee864e27ebe6d9960590e4a189e9616336392f76`;
+it has 143 lines and 6539 bytes, three direct imports, eight public
+declarations, and no private declaration.  The fifteen public declarations
+enter both registries once, Step 2 first and each source internally in source
+order.
+
+Clean verified predecessor `3da60e2b5d35c55bd1a0fd2d0e43956058cfb132` has
+actual counts 9,462 build jobs, 806 umbrella modules, 807 trust files, an
+806-module/1,547-edge DAG, 5,163 axiom declarations, 7,316 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,464 build jobs, 808 umbrella modules, 809 trust files,
+an 808-module/1,555-edge DAG, 5,178 axiom declarations, 7,331 blueprint
+declarations, English 16, and links 16 files/11 local links.  These current
+values remain pending until the root-owned staged full verification.
