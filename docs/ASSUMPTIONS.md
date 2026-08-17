@@ -9275,3 +9275,55 @@ modules, 805 trust files, an 804-module/1,523-edge import DAG, 5,157 axiom
 declarations, 7,310 blueprint declarations, English 16, and links 16 files/11
 local links.  These counts remain pending until the root-owned staged full
 verification.
+
+## Representation-neutral final page-62 assembly assumptions
+
+`PageSixtyTwoCommonFinalAssembly` consumes the common Steps 1--4 and the
+common all-dimensional remainder boundary, then appends the existing Step-5
+excluded-overlap estimate.  The public budget contains exactly five explicit
+terms: the terminal truncation power, the nonempty-cumulant sum, the iterated
+layer-error sum, the tensor-power remainder term, and the Maxwellian
+excluded-overlap term.  This module neither calls those terms finite nor
+proves the named budget different from `top`.
+
+The terminal premise is exactly `1 <= s <= A_L`.  A private arithmetic helper
+uses the recursive `A` and `Lambda` identities to derive the cap at every
+earlier layer.  The layer-error product retains the equation-(3.19) exponent
+`-2(d-1) Lambda_ell^2 A_ell`; the shorthand on printed page 62 omits `2`, and
+the stronger shorthand is not inferred.
+
+The theorem consumes a supplied `RepresentationNeutralMainEstimates`, an
+initial law and original-flow realization, and their exact matching relation.
+It retains first-error and truncated-correlation `AEMeasurable`, measurability
+of `f^A` and every nonempty cumulant, the common final-layer remainder `L1`
+premise, measurable and pointwise finite solution values, exact solution mass
+one, and the Maxwellian essential-supremum bound by `ENNReal.ofReal A`.  The
+original-flow realization supplies `2 <= d`; no upper dimension bound or
+`LatticeBallsCover` premise occurs.
+
+The conclusion is the equation-(1.18) correlation error on printed page 6 for
+the generated original grand-canonical evolution, bounded by
+`commonFinalLayerExplicitBudget`.  Its other source points are equations
+(3.14)--(3.19) on printed pages 33--34, Proposition 5.16 on printed page 49,
+Propositions 6.1--6.3 and equations (6.1)--(6.5) on printed page 61, and Steps
+1--5 on printed page 62.
+
+The nine direct imports are lexical owners of the Maxwellian estimate,
+general page-62 integration lemmas, common remainder boundary,
+equation-(1.18) correlation-error bridge, common layer iteration, common
+Steps 1--4, common context, neutral bundle, and Proposition-3.25 carriers.
+No complete legacy or exact Formulae wrapper is added.  The module constructs
+no reverse representation map or enumeration extension, infers no termwise
+fact from an aggregate identity, chooses no epsilon threshold, absorbs no
+term, derives no rate, and proves neither Proposition 5.18 nor Theorem 1.
+
+The authoritative source
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalAssembly.lean` has SHA-256
+`4297282ad60bcebb4d572f940f989fbb3b5fd798598171f7923739d5ce640d2f`,
+344 lines and 16288 bytes, nine direct imports, two public declarations, and
+two private declarations.  Exactly the public declarations enter both
+registries once in source order; the private helpers enter neither.  Static
+integration projects 9,461 build jobs, 805 umbrella modules, 806 trust files,
+an 805-module/1,532-edge import DAG, 5,159 axiom declarations, 7,312 blueprint
+declarations, English 16, and links 16 files/11 local links.  These counts
+remain pending until the root-owned staged full verification.
