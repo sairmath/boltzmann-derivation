@@ -20,6 +20,7 @@ import Boltzmann.Estimates.PageSixtyTwoStepTwoLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
 import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
+import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
 import Boltzmann.Estimates.Proposition518Equation579AmbientCoverage
 import Boltzmann.Estimates.Proposition518Equation579ConcreteTensorMoleculeInitialLinkConsumer
 import Boltzmann.Estimates.Proposition518Equation579ConcreteWeightedTensorConsumer
@@ -5461,3 +5462,38 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.ExactRootFiberProposition325Data
 #print axioms Boltzmann.Estimates.MainEstimateContext.toExactRootFiber
 #print axioms Boltzmann.Estimates.Proposition325Data.toExactRootFiber
+#print axioms Boltzmann.Estimates.MainEstimateCommonContext.layerCount
+#print axioms Boltzmann.Estimates.MainEstimateCommonContext.time
+#print axioms Boltzmann.Estimates.MainEstimateCommonContext.weight
+#print axioms Boltzmann.Estimates.MainEstimateCommonContext.exponent
+#print axioms Boltzmann.Estimates.MainEstimateCommonContext.layerCount_positive
+#print axioms Boltzmann.Estimates.MainEstimateCommonContext.weight_pos
+#print axioms Boltzmann.Estimates.MainEstimateCommonContext.exponent_pos
+#print axioms Boltzmann.Estimates.MainEstimateCommonContext.weight_anti
+#print axioms Boltzmann.Estimates.MainEstimateCommonContext.exponent_anti
+#print axioms Boltzmann.Estimates.CommonProposition61At
+#print axioms Boltzmann.Estimates.CommonProposition61Bounds
+#print axioms Boltzmann.Estimates.CommonProposition62CumulantBound
+#print axioms Boltzmann.Estimates.CommonProposition62ErrorBound
+#print axioms Boltzmann.Estimates.CommonProposition62At
+#print axioms Boltzmann.Estimates.CommonProposition62Bounds
+#print axioms Boltzmann.Estimates.CommonProposition62Bounds.of_proposition61
+#print axioms Boltzmann.Estimates.CommonProposition63Bounds
+#print axioms Boltzmann.Estimates.commonTime_legacy_eq
+#print axioms Boltzmann.Estimates.commonWeight_legacy_eq
+#print axioms Boltzmann.Estimates.commonExponent_legacy_eq
+#print axioms Boltzmann.Estimates.commonProposition61At_legacy_iff
+#print axioms Boltzmann.Estimates.commonProposition61Bounds_legacy_iff
+#print axioms Boltzmann.Estimates.commonProposition62CumulantBound_legacy_iff
+#print axioms Boltzmann.Estimates.commonProposition62ErrorBound_legacy_iff
+#print axioms Boltzmann.Estimates.commonProposition62At_legacy_iff
+#print axioms Boltzmann.Estimates.commonProposition62Bounds_legacy_iff
+#print axioms Boltzmann.Estimates.commonProposition63Bounds_legacy_iff
+#print axioms Boltzmann.Estimates.RepresentationNeutralMainEstimates
+#print axioms Boltzmann.Estimates.RepresentationNeutralMainEstimates.proposition62At
+#print axioms Boltzmann.Estimates.RepresentationNeutralMainEstimates.cumulantBound
+#print axioms Boltzmann.Estimates.RepresentationNeutralMainEstimates.errorBound
+#print axioms Boltzmann.Estimates.ExactRootFiberMainEstimates
+#print axioms Boltzmann.Estimates.ExactRootFiberMainEstimates.toRepresentationNeutral
+#print axioms Boltzmann.Estimates.MainEstimates.toRepresentationNeutral
+#print axioms Boltzmann.Estimates.MainEstimates.toExactRootFiber
