@@ -14,74 +14,58 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-ten-path staged integration descends directly from clean
-verified predecessor `cb00741b3b0ac3ab078226dd8f90f19e1d4d44bb`.  That
-predecessor's authoritative full verification recorded 9,466 build jobs, 810
-generated umbrella modules, 811 trust-audited Lean files, an
-810-module/1,567-internal-edge import DAG, 5,185 axiom-audited declarations
-using only `Classical.choice`, `Quot.sound`, and `propext`, 7,338 blueprint
-declarations, English 16, and links 16 files/11 local links.
+The current exact-nine-path staged checkpoint descends directly from clean
+verified predecessor `8a8464487cdd6696b1cb604e612d6ba07920427f`.  It adds one
+frozen common logarithmic-rate source, one lexical umbrella and axiom-audit
+import, two public declarations once in each registry, and updates the five
+English ledgers.  Its one private helper is absent from both registries.
 
-The current integration adds two frozen bridge sources, two lexical umbrella
-and axiom-audit imports, eight public declarations once in each registry, and
-updates the five English ledgers.  Both sources have no private declaration.
-Source-local target, trust-zero, warnings-as-errors, API, axiom, hygiene, and
-independent final-byte audits passed before integration.  On this exact
-staged ten-path index, the root-owned unique full verification passed with:
+On this exact staged index, the root-owned unique full verification passed
+with:
 
-- 9,468 build jobs;
-- 812 generated umbrella modules and 813 trust-audited Lean files;
-- an 812-module/1,573-internal-edge import DAG;
-- 5,193 axiom-audited declarations using only `Classical.choice`,
+- 9,469 build jobs;
+- 813 generated umbrella modules and 814 trust-audited Lean files;
+- an 813-module/1,577-internal-edge import DAG;
+- 5,195 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,346 blueprint declarations;
-- the English check on 16 files;
+- 7,348 blueprint declarations;
+- the English check on 16 files; and
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent; and
-- a clean generated/dependency-file gate 10.
+- a clean generated/dependency gate 10.
 
-These are authoritative actual results, not projections.  Do not rerun the
-Lean build or the full verification merely to reproduce them.  After that
-unique run, only this handoff section was actualized and restaged; the
-permitted generated-import, English, and documentation-link checks are the
-only post-actualization reruns.
+These are authoritative actual results from the unique full verification on
+the exact staged index, not projections from source-local or static checks.
+Do not rerun the full verification merely to reproduce them.  After that run,
+only this handoff section was actualized and restaged; only the generated
+umbrella, English-documentation, and documentation-link checks may be rerun
+as post-actualization static confirmation before the final staged audit.
 
-### Current legacy-to-common Step-2 and terminal-rate frontier
+### Current common Step-2 logarithmic-rate frontier
 
-The authoritative Step-2 source is
-`Boltzmann/Estimates/PageSixtyTwoStepTwoRateLegacyCommonBridge.lean`, SHA-256
-`887614b1a4c75d60358741e8673e5f42cbfd7a8894b9da97fbc3c7907cb3e0bb`,
-100 lines and 4241 bytes.  The authoritative terminal source is
-`Boltzmann/Estimates/PageSixtyTwoTerminalRateLegacyCommonBridge.lean`,
-SHA-256
-`4baf37295a21b7f8f990212781382643d8fba5666c6600d98285081e4ecdeb11`,
-95 lines and 3829 bytes.  Each source has three lexical direct-owner imports,
-four public declarations, and no private helper.
+The authoritative source is
+`Boltzmann/Estimates/PageSixtyTwoCommonStepTwoLogRate.lean`, SHA-256
+`4c4e33e69ffbeb35a6051330c31a18448a1b96566858ccb32c2a5de8cb10007e`,
+145 lines and 6414 bytes.  It has four lexical direct-owner imports, two
+public theorems, and one private exponential/logarithmic helper.
 
-The Step-2 bridges preserve equations (3.18)--(3.19) on printed page 34,
-equation (6.4) in Proposition 6.2 on printed page 61, and Step 2 on printed
-page 62.  Literal `rfl` identifies the summand and budget; definitional
-`Iff.rfl` identifies the aggregate closure and pointwise threshold predicates
-at the same `ell`, `rho`, and epsilon.  The exact carriers
-`Finset.Icc 1 ell` and `Finset.Icc (k + 1) ell`, the source power
-`tau^(Lambda_k / 10)`, and the equation-(3.19) factor `2` are unchanged.
+The module preserves equations (3.18)--(3.19) on printed page 34, equation
+(6.4) in Proposition 6.2 on printed page 61, and Step 2 on printed page 62.
+The explicit hypotheses retain `1 <= ell`, `k in Finset.Icc 1 ell`, the
+future carrier `Finset.Icc (k + 1) ell`, `tau^(Lambda_k / 10)`, and the
+equation-(3.19) factor `2`.  The first theorem exponentiates the supplied
+logarithmic comparison to the pointwise threshold at the same `rho` and
+epsilon.  The second only applies the committed pointwise-to-aggregate
+finite-sum theorem.
 
-The terminal quantities occur in the equation-(1.18) assembly on printed
-page 6, whose empty-cumulant normalization is fixed by Proposition 5.16 on
-printed page 49; these bridges do not reprove it.  They preserve the
-Proposition-6.1 terminal gap on printed page 61 and the quantities used by
-Steps 3--5 on printed page 62.  Literal `rfl` retains the closed-ball and
-Gaussian constants, terminal epsilon power, `1 + gap`, tensor coefficient,
-amplitude, dimension, beta, `epsilon^d`, and Euclidean ball-volume
-normalization.
-
-Every statement starts from a supplied legacy context and proceeds only to
-its common projection.  The modules construct no common-to-legacy context,
-enumeration, Formulae package, threshold, allocation, or high-dimensional
-remainder estimate; infer no termwise fact from an aggregate budget; and
-prove no Proposition 5.18 result, uniform-time family, or Theorem 1 result.
-The next dependency-honest frontier remains the common scalar constructors
-and five-power absorption layer.
+No qualitative hierarchy or Definition-1.6 threshold is numerically
+constructed, no fixed `tau` is varied with epsilon, and no across-epsilon
+family is provided.  The module does not reverse aggregate closure into a
+pointwise fact or construct a legacy wrapper, reverse representation,
+Formulae package, allocation, high-dimensional remainder estimate,
+Proposition 5.18 result, uniform-time statement, or Theorem 1 result.  The
+next dependency-honest frontier is the common fixed-scale and explicit
+parameter-family realization of this still-conditional logarithmic premise.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

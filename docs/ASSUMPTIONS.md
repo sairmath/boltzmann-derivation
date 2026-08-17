@@ -9656,3 +9656,47 @@ integration projects 9,468 build jobs, 812 umbrella modules, 813 trust files,
 an 812-module/1,573-edge DAG, 5,193 axiom declarations, 7,346 blueprint
 declarations, English 16, and links 16 files/11 local links.  These current
 values remain pending until the root-owned staged full verification.
+
+## Common Step-2 logarithmic-rate boundary
+
+`PageSixtyTwoCommonStepTwoLogRate` records an exact sufficient logarithmic
+premise over one fixed `MainEstimateCommonContext`.  Equations
+(3.18)--(3.19) on printed page 34 supply the layer recursion, equation (6.4)
+in Proposition 6.2 on printed page 61 supplies its first-error estimate, and
+Step 2 on printed page 62 calls the resulting finite budget negligible
+without printing this quantitative `tau`--`epsilon` comparison.
+
+The premise keeps `hell : 1 <= ell` and quantifies `hlog` over exactly
+`k in Finset.Icc 1 ell`.  Its future-layer sum is over
+`Finset.Icc (k + 1) ell`, its source power is
+`tau^(Lambda_k / 10)`, and every logarithmic layer factor retains the factor
+`2` from equation (3.19).  The page-62 shorthand omission of that factor is
+not used.  The first theorem exponentiates the supplied comparison into
+`CommonStepTwoPointwiseThresholdAtRate` at the same `ell`, `rho`, and context
+epsilon.  The second feeds that pointwise result to the committed finite-sum
+theorem and obtains `CommonStepTwoClosureAtRate` with the same data.
+
+This direction is logarithmic premise to pointwise threshold to aggregate
+closure.  No theorem derives a pointwise bound from the aggregate closure.
+The module does not derive its logarithmic premise from the qualitative
+hierarchy (1.33), construct Definition 1.6's threshold, vary a fixed `tau`
+with epsilon, or provide an across-epsilon family.  It constructs no legacy
+wrapper, reverse representation, enumeration, Formulae package, rate
+allocation, five-power absorption, high-dimensional remainder estimate,
+Proposition 5.18 result, uniform-time statement, or Theorem 1 conclusion.
+Both public theorems are all-dimensional.
+
+The authoritative source SHA-256 is
+`4c4e33e69ffbeb35a6051330c31a18448a1b96566858ccb32c2a5de8cb10007e`;
+it has 145 lines and 6414 bytes, four lexical direct-owner imports, two public
+theorems, and one private helper.  The public names enter both registries
+exactly once in source order; the private helper enters neither registry.
+
+Clean verified predecessor `8a8464487cdd6696b1cb604e612d6ba07920427f` has
+actual counts 9,468 build jobs, 812 umbrella modules, 813 trust files, an
+812-module/1,573-edge import DAG, 5,193 axiom declarations, 7,346 blueprint
+declarations, English 16, and links 16 files/11 local links.  This static
+integration projects 9,469 build jobs, 813 umbrella modules, 814 trust files,
+an 813-module/1,577-edge DAG, 5,195 axiom declarations, 7,348 blueprint
+declarations, English 16, and links 16 files/11 local links.  These current
+values remain pending until the root-owned staged full verification.
