@@ -14,32 +14,32 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-nine-path staged integration descends directly
-from clean verified predecessor
-`1e18a9ff316a6af83d0a4acf7942db544b66c742`
-(`Derive the all-target selected forest rate`).  It adds one source and its
+The current exact-nine-path staged integration descends directly from clean
+verified predecessor
+`80083d045d9fc1caa6e2e1daaabf943c3550d78b`
+(`Prove the selected forest zero-time rate`).  It adds one source and its
 umbrella import, updates both declaration registries and the four English
 ledgers, and updates this handoff.  The index contains exactly those nine
 paths, the working tree is clean, and no checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579H0SelectedForestAllH0ZeroTimeRate.lean`,
+`Boltzmann/Main/Proposition518Equation579PenroseFiberCumulantRepresentationBoundary.lean`,
 SHA-256
-`756c54df039b54ee0404a228ba41737c0a5be55d6a5f08ab1de9729d2d9e113a`,
-425 lines and 21943 bytes.  Its exact direct imports, in order, are the
-Maxwellian excluded-overlap rate module and the all-target selected-forest
-rate module.  It has five public theorems and no private declaration.  The
-public names enter both registries in source order.
+`99ba71191602ce9524772818d016aed7344e45be63f659d208530265069caa59`,
+216 lines and 10696 bytes.  Its exact direct imports, in lexical order, are
+the `H0`-filtered real-coefficient series module and the concrete-signed
+`H0` cumulant boundary.  It has seven public declarations and no private
+declaration.  The public names enter both registries in source order.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,430 build jobs;
-- 774 umbrella modules and 775 trust-audited Lean files;
-- a 774-module/1,462-internal-edge import DAG;
-- 4,979 axiom-audited declarations using only `Classical.choice`,
+- 9,431 build jobs;
+- 775 umbrella modules and 776 trust-audited Lean files;
+- a 775-module/1,464-internal-edge import DAG;
+- 4,986 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,132 blueprint declarations;
+- 7,139 blueprint declarations;
 - the English check on 16 files;
 - and the documentation-link check on 16 files and 11 local links.
 
@@ -51,30 +51,36 @@ second full verification merely to reproduce these measurements.
 
 ### Current Proposition-5.18 frontier
 
-The first public theorem is a representation-independent structural seam.  It
-uses the supplied initial/flow matches, equations (3.15), (3.18), the layer-
-zero match, equation (3.16), and sector bounds to identify the actual
-correlation gap with the literal layer-zero gap and then applies the public
-correlation-error bridge.  Its conclusion retains the literal excluded-
-overlap integral and requires neither `hEmpty`, a representation, nor a
-density cap.
+The new source defines the literal signed graph sum inside each certified
+Penrose fiber from equations (5.76)--(5.77), retaining the concrete unordered
+carrier, canonical `H0` filter, actual target-dependent ambient coefficient,
+signs, events, and full configuration.  The finite Penrose-fiber theorem
+proves pointwise that this raw expression is exactly the existing canonical
+signed ambient-series sum.
 
-The remaining four theorems add the inputs in stages: a forward representation
-at every nonempty target and finite density cap; absorption of the overlap
-mass at the same epsilon; the stronger global concrete-signed representation;
-and finally a supplied paper solution with its equation-(1.16) Maxwellian
-bound.  The final theorem constructs the density cap but still does not
-construct the global representation.
+The missing numerical source identity is now named without circularity:
+the actual restricted initial cumulant must equal the raw fiber graph sum
+almost everywhere for each admissible sector and target.  This global raw
+predicate is exactly equivalent to the historical global concrete-signed
+predicate.  A second exact equivalence splits it into the nonempty-target
+identity used by the selected-forest zero-time rate and a separate empty-
+target normalization.
 
-The source map is equations (1.16) and (1.18), printed page 6, equations
-(3.15)--(3.16) and (3.18), printed page 34, equations (5.79)--(5.80), printed
-page 55, the corrected route toward equations (5.81)--(5.82), printed page
-56, and Step 5 on printed page 62.  Positivity of the target exponent is not
-assumed, so decay is not asserted; thresholds depend on the density data.  No
-declaration reverses an aggregate bound, interchanges an infinite sum with an
-integral, or proves a positive-time estimate, full equation (5.78), full
-equation (5.79), printed equation (5.81), complete equation (5.82),
-Proposition 5.18, `B0`, or Theorem 1.
+The next premise-removing milestone is a construction of the nonempty raw
+source identity.  Equation (3.15) and the zero-layer equation-(3.18) clause
+control only the complete aggregate and its error; equation (3.16) identifies
+only `f^A(0)`; and the exact-Clause-C records have geometric bridge and forest
+data but no numerical cumulant equality.  None may be used to infer an
+individual target identity.  The empty normalization is not needed by the
+selected-forest consumer and must not be smuggled into the nonempty source
+family.
+
+The source map is equations (5.76)--(5.77) and the equation-(5.79) regrouping,
+printed page 55, corrected conservatively toward equations (5.81)--(5.82),
+printed page 56.  The Lean rooted-selection range is not identified with all
+paper forests.  No declaration constructs the representation, reverses an
+aggregate equality, or proves full equation (5.79), printed equation (5.81),
+complete equation (5.82), Proposition 5.18, `B0`, or Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

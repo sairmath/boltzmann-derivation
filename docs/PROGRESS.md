@@ -16167,3 +16167,46 @@ descends from clean verified commit
 axiom declarations, 7,132 blueprint declarations, English 16, and links 16
 files/11 local links.  They remain projections until the root-owned staged
 full verification.
+
+## 2026-08-16: raw Penrose fibers isolate the cumulant representation source
+
+Added
+`Boltzmann/Main/Proposition518Equation579PenroseFiberCumulantRepresentationBoundary.lean`.
+The module defines the literal equation-(5.76)--(5.77) signed graph sum inside
+each certified concrete Penrose fiber.  It keeps the exact `H1`, output,
+canonical `H0` filter, target-dependent ambient coefficient, sign, close
+events, and full configuration.  The finite Penrose-fiber theorem then proves
+pointwise that this raw sum is exactly the existing canonical signed ambient
+series.
+
+The resulting global raw cumulant-representation predicate is proved
+equivalent to the historical concrete-signed predicate at the canonical
+coefficient.  A second exact equivalence splits the global raw predicate into
+the nonempty-target source identity actually consumed by the selected-forest
+rate and a separate empty-target normalization.  No empty normalization or
+individual cumulant identity is constructed.
+
+This identifies the remaining representation frontier without weakening it.
+Equation (3.15) and the zero-layer equation-(3.18) clause constrain an
+aggregate, equation (3.16) identifies `f^A(0)`, and the exact-Clause-C records
+contain geometric data but no numerical cumulant equality.  None can be used
+to infer the required individual identity.  The explicit Lean unordered
+implementation remains visible, and its finite selection range is not
+identified with all paper forests.
+
+The source map is equations (5.76)--(5.77) and the equation-(5.79) regrouping,
+printed page 55, corrected conservatively toward equations (5.81)--(5.82),
+printed page 56.  No construction, all-forest identification, full equation
+(5.79), printed equation (5.81), complete equation (5.82), Proposition 5.18,
+or Theorem 1 is claimed.
+
+The authoritative source SHA-256 is
+`99ba71191602ce9524772818d016aed7344e45be63f659d208530265069caa59`;
+the file has 216 lines and 10696 bytes, two imports, seven public declarations,
+and no private declaration.  This pending exact-nine-path unstaged integration
+descends from clean verified commit
+`80083d045d9fc1caa6e2e1daaabf943c3550d78b`.  Projected counts are build
+9,431, umbrella 775, trust 776, DAG 775 modules/1,464 internal edges, 4,986
+axiom declarations, 7,139 blueprint declarations, English 16, and links 16
+files/11 local links.  They remain projections until the root-owned staged
+full verification.
