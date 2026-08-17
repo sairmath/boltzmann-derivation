@@ -16,31 +16,30 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`20465132cad76e3b5ba6c269416c7d345fb60d4b`
-(`Collapse the layer-zero Penrose aggregate`).  It adds one source and its
-umbrella import, updates both declaration registries and the four English
+`d979dd597ec4e21ce8ef1f68287bd5e6fa785be2`
+(`Isolate the aggregate initial-series boundary`).  It adds one source and
+its umbrella import, updates both declaration registries and the four English
 ledgers, and updates this handoff.  The index contains exactly those nine
 paths, the working tree is clean, and no checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579AggregateInitialSeriesBoundary.lean`,
+`Boltzmann/Main/Proposition518Equation576FixedNInclusionExclusion.lean`,
 SHA-256
-`3e622cbcbf70de6236895df5006c25c04c8985a5811f977b7b905174df4c0c13`,
-228 lines and 11526 bytes.  Its two direct imports, in lexical order, are the
-canonical finite truncated-correlation target and the layer-zero aggregate
-finite algebra; both are irredundant.  It has four public declarations and
-one private theorem.  The public four enter both registries in source order;
-the private canonical-target AE-to-real helper enters neither.
+`69e9a1ca5a8adaa136b33b73bd2ef5989f582f884dc3a805e5e3ea7182bb00a7`,
+1222 lines and 55845 bytes.  Its sole direct import is the layer-zero aggregate
+finite algebra.  It has one public theorem and 26 private declarations.  The
+public theorem enters both registries exactly once; the private mechanics
+enter neither registry nor the public signature.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,441 build jobs;
-- 785 umbrella modules and 786 trust-audited Lean files;
-- a 785-module/1,477-internal-edge import DAG;
-- 5,040 axiom-audited declarations using only `Classical.choice`,
+- 9,442 build jobs;
+- 786 umbrella modules and 787 trust-audited Lean files;
+- a 786-module/1,478-internal-edge import DAG;
+- 5,041 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,193 blueprint declarations;
+- 7,194 blueprint declarations;
 - the English check on 16 files;
 - and the documentation-link check on 16 files and 11 local links.
 
@@ -52,32 +51,28 @@ second full verification merely to reproduce these measurements.
 
 ### Current Proposition-5.18 frontier
 
-The first public definition names the real form of the literal initial
-factorial series.  The first predicate states the one remaining
-almost-everywhere source identity between that series and the complete `H1`
-inclusion-exclusion aggregate on every
-`1 <= s <= parameters.A 0`.  The finite side retains the same epsilon and
-descends from the complete all-`H0` sum, including empty.
+The new theorem proves the exact equations-(5.76)--(5.77) Boolean/integral
+identity on printed page 55 at one fixed tail cardinality `n`.  Its finite
+left side sums over every `H1 : PaperLabelSubset s` and visibly retains the
+external factor, exact sign, complement possible-edge product, and retained
+tail integral.  Every factor uses the same `epsilon`.
 
-The second predicate states the desired aggregate-only raw representation on
-the same capped carriers.  Its left side is the complete raw Penrose
-aggregate and its right side is the complete layer-zero cumulant expansion.
-The public theorem proves the two predicates equivalent under exactly
-`h315`, `h316`, `h318`, `hzero`, and `hflow`.  Equation (3.16) supplies the
-finite raw-to-inclusion passage; equations (3.15) and (3.18) supply the
-canonical aggregate compatibility; and the truncation/original-flow bridge
-supplies the almost-everywhere real initial series.
+The private proof establishes measurability and normalized-density domination
+before legally commuting the finite `H1` sum with the tail integral.  For
+positive `epsilon`, the result holds almost everywhere in the visible
+configuration: closed and strict separation are related only off contact-null
+sets and through the measure-preserving head/tail split.  The final
+unrestricted tail integral returns to the closed full nonoverlap indicator on
+`appendConfiguration z zTail`, including head--head, tail--tail, and
+head--tail pairs.  No pointwise contact claim is made.
 
-The source predicate remains uninhabited.  The next substantive task is the
-equation-(5.76) head/head and head/tail reconstruction together with the
-finite-sum, tail-integral, and particle-series interchange, the supplied
-initial-law density bridge, and the almost-everywhere strict-to-closed
-contact transport.  No aggregate equality is reversed termwise.  No
-individual cumulant representation, locality, empty normalization, full
-printed equation (5.79), equations (5.81) or (5.82), Proposition 5.18,
-zero-time estimate or rate, or Theorem 1 follows.  The source map is
-equations (3.15), (3.16), and (3.18), printed page 34; equation (5.70),
-printed page 54; and equations (5.74)--(5.79), printed page 55.
+This checkpoint does not sum over `n`, add factorial or grand-canonical
+weights, use an initial law or equation (3.16), sum over `H0`, reconstruct a
+raw aggregate, represent an individual cumulant, or prove an all-forest
+formula.  No unconditional full equation (5.79), equation (5.81), equation
+(5.82), Proposition 5.18, zero-time estimate, quantitative rate, or Theorem 1
+follows.  The next substantive step remains the particle-number/weighted
+assembly and its initial-law and aggregate bridges.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

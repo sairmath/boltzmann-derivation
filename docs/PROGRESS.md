@@ -16613,3 +16613,49 @@ Static integration checks project 9,441 build jobs, 785 umbrella modules,
 declarations, 7,193 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-17: prove the fixed-`n` equations-(5.76)--(5.77) identity
+
+Added
+`Boltzmann/Main/Proposition518Equation576FixedNInclusionExclusion.lean`.
+Its sole public theorem evaluates the exact signed finite sum over every
+`H1 : PaperLabelSubset s` at one fixed tail cardinality `n`.  The external
+indicator, `(-1) ^ H1.card`, complement possible-edge product, and exact
+retained-tail coverage integral remain visible in the statement.  The same
+`epsilon` is used by every external, complement, tail-coverage, and final
+nonoverlap factor.
+
+The proof reduces the finite Boolean sum by inclusion-exclusion.  For each
+`H1`, it proves the tail integrand measurable and dominated by the integrable
+normalized product density, then legally commutes the finite `H1` sum with
+the ordinary real tail integral.  The fixed-`H1` scalar remains exactly the
+real form of the existing nonnegative integral on the closed tail
+nonoverlap domain.
+
+The final equality holds almost everywhere in the visible configuration for
+`0 < epsilon`.  Closed and strict separation are identified only away from
+contact-null sets, including through the measure-preserving head/tail split;
+there is no pointwise contact claim.  The endpoint is the unrestricted tail
+integral of the closed full nonoverlap indicator on
+`appendConfiguration z zTail`, so head--head, tail--tail, and head--tail
+pairs are all present.
+
+This closes only the fixed-`n` equations-(5.76)--(5.77) Boolean/integral
+identity on printed page 55.  It does not sum over `n`, introduce factorial
+or grand-canonical weights, use an initial law or equation (3.16), sum over
+`H0`, reconstruct a raw aggregate, represent an individual cumulant, or prove
+an all-forest formula.  No unconditional full equation (5.79), equation
+(5.81), equation (5.82), Proposition 5.18, zero-time estimate, quantitative
+rate, or Theorem 1 follows.
+
+The source SHA-256 is
+`69e9a1ca5a8adaa136b33b73bd2ef5989f582f884dc3a805e5e3ea7182bb00a7`;
+the file has 1222 lines and 55845 bytes, one direct import, one public theorem,
+and 26 private declarations.  Exactly the public theorem enters both
+registries; the private helpers enter neither.
+
+Static integration checks project 9,442 build jobs, 786 umbrella modules,
+787 trust-audited Lean files, a 786-module/1,478-edge DAG, 5,041 axiom
+declarations, 7,194 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.

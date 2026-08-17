@@ -8238,3 +8238,50 @@ The authoritative source SHA-256 is
 `3e622cbcbf70de6236895df5006c25c04c8985a5811f977b7b905174df4c0c13`;
 the file has 228 lines and 11526 bytes, two direct imports, four public
 declarations, and one private theorem.
+
+## Fixed-`n` equation-(5.76)--(5.77) inclusion-exclusion assumptions
+
+`Proposition518Equation576FixedNInclusionExclusion` has the sole direct
+import `Proposition518Equation579LayerZeroAggregateFiniteAlgebra`.  Its sole
+public declaration is
+`equation579FixedNH1TailIntegralSum_ae_eq_fullNonoverlapIntegral`; all 26
+finite-algebra, measurability, integrability, label-transport, contact, and
+append mechanics remain private and enter neither registry nor the public
+signature.
+
+For arbitrary fixed `d`, `s`, and tail cardinality `n`, the theorem assumes
+only `0 < epsilon` and a normalized `OneParticleProbabilityDensity d`.  Its
+left side is the exact signed finite sum over every
+`H1 : PaperLabelSubset s`.  The external indicator, complement possible-edge
+product from equation (5.77), retained-tail coverage integral, and final
+nonoverlap indicator all use that same `epsilon`; no subset-dependent or
+silently rescaled diameter is introduced.
+
+Each fixed-`H1` tail term is the exact real form of the existing nonnegative
+integral on the closed tail nonoverlap domain, with the product density on the
+same tail configuration.  The private proof establishes measurability and
+domination by the integrable normalized product density before commuting the
+finite `H1` sum with the tail integral.  Thus the interchange used for
+equations (5.76)--(5.77), printed page 55, is proved rather than assumed.
+
+The conclusion is almost everywhere in the visible configuration.  Closed
+nonoverlap is replaced by strict separation only off the positive-diameter
+contact-null sets, including after the measure-preserving head/tail split;
+no pointwise equality at contact is asserted.  The right side returns to the
+closed convention and integrates over every tail configuration the full
+`nonoverlapIndicator d (s + n) epsilon` evaluated on
+`appendConfiguration z zTail`.  It therefore includes head--head,
+tail--tail, and head--tail pairs, not merely a retained or cross factor.
+
+This is one fixed-`n` Boolean/integral identity.  It does not sum over `n`,
+introduce factorial or grand-canonical weights, use an initial law or equation
+(3.16), sum over `H0`, reconstruct a raw aggregate, or represent an individual
+cumulant.  It proves no all-forest formula, unconditional full equation
+(5.79), equation (5.81), equation (5.82), Proposition 5.18, zero-time estimate,
+quantitative rate, or Theorem 1.
+
+The source map is equations (5.76)--(5.77), printed page 55.  The authoritative
+source SHA-256 is
+`69e9a1ca5a8adaa136b33b73bd2ef5989f582f884dc3a805e5e3ea7182bb00a7`;
+the file has 1222 lines and 55845 bytes, one direct import, one public theorem,
+and 26 private declarations.

@@ -6183,3 +6183,30 @@ has SHA-256
 `3e622cbcbf70de6236895df5006c25c04c8985a5811f977b7b905174df4c0c13`,
 228 lines and 11526 bytes, two direct imports, four public declarations, and
 one private theorem.
+
+### Fixed-`n` equations-(5.76)--(5.77) inclusion-exclusion identity
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (5.76)--(5.77), printed page 55, at one fixed tail cardinality `n` | `Boltzmann.Main.equation579FixedNH1TailIntegralSum_ae_eq_fullNonoverlapIntegral` | Sums over every `H1 : PaperLabelSubset s` the exact external factor, sign, complement possible-edge product, and retained-tail coverage integral.  Every factor uses the same `epsilon`.  Measurability, normalized-density domination, and the finite-sum/tail-integral interchange are proved internally. |
+| The positive-diameter contact convention for the same fixed-`n` identity | `Boltzmann.Main.equation579FixedNH1TailIntegralSum_ae_eq_fullNonoverlapIntegral` | Holds almost everywhere in the visible configuration.  Contact-null transport is never pointwise.  The final unrestricted tail integral uses the closed full nonoverlap indicator on `appendConfiguration z zTail`, hence contains head--head, tail--tail, and head--tail pairs. |
+
+The theorem assumes `0 < epsilon` and a normalized one-particle probability
+density.  Its fixed-`H1` integral is the exact real form of the existing
+nonnegative integral over the closed tail nonoverlap set, and the right side
+integrates over the full tail configuration space after the closed full
+indicator is appended.
+
+This module does not sum over `n`, add factorial or grand-canonical weights,
+use an initial law or equation (3.16), sum over `H0`, reconstruct a raw
+aggregate, or represent an individual cumulant.  It proves no all-forest
+formula, unconditional full equation (5.79), equations (5.81) or (5.82),
+Proposition 5.18, zero-time estimate, quantitative rate, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation576FixedNInclusionExclusion.lean` has
+SHA-256
+`69e9a1ca5a8adaa136b33b73bd2ef5989f582f884dc3a805e5e3ea7182bb00a7`,
+1222 lines and 55845 bytes, one direct import, one public theorem, and 26
+private declarations.  Exactly that public theorem enters both registries;
+the private helpers enter neither.
