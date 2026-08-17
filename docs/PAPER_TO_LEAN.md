@@ -5962,3 +5962,29 @@ in `rho`.  The source SHA-256 is
 `4790572ad9e954673e54f8c6967535c71bdffa751887be56cfd64f591b6e5630`;
 the file has 197 lines and 9996 bytes, two imports, two public theorems, and
 one private theorem.
+
+### Bounded equation-(5.70) triangular Penrose construction
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Subset carriers and restrictions in equation (5.70), printed page 54 | `Boltzmann.Main.Equation570CumulantFamily`, `Boltzmann.Main.Equation570Subset`, and `Boltzmann.Main.equation570Restrict` | Expose a coefficient family on every finite label carrier and the exact restriction from `Q` to a certified subset. |
+| The tensor over `Q \ H` in equation (5.70), printed page 54 | `Boltzmann.Main.equation570TensorComplement` | Defines the finite one-particle product with factor one on labels in `H`; no division or positivity premise is used. |
+| The complete subset sum in equation (5.70), printed page 54 | `Boltzmann.Main.equation570Expansion` | Defines the triangular finite expansion for one arbitrary carrier `Q`. |
+| Equation (5.70), printed page 54, with the construction through equations (5.74)--(5.79), printed page 55 | `Boltzmann.Main.Proposition518Equation570PenroseCumulantConstruction` | Records equality of actual and raw-local expansions for every `Q` with `Q.card <= A 0`, plus a pointwise nonempty raw-local lift for `1 <= s <= A 0`. |
+| The nonempty coefficient consequence of the preceding bounded construction | `Boltzmann.Main.proposition518Equation579NonemptyPenroseFiberCumulantRepresentation_of_equation570` | Uses downward-closed strong induction and `H0.card <= s <= A 0` to obtain the committed nonempty raw Penrose-fiber representation. |
+
+The private uniqueness theorem removes proper subsets before the top subset,
+whose tensor coefficient is one.  Consequently the premise must cover every
+finite carrier inside the paper cap; one aggregate at a fixed `[s]` does not
+determine its individual coefficients.
+
+The record remains a premise.  No declaration derives it from the initial
+grand-canonical law or proves that the ambient raw graph sum depends only on
+`z_H0`.  The implementation retains its unordered non-diagonal selected
+range without identifying it with all paper forests.  There is no empty
+normalization, unconditional full equation (5.79), printed equation (5.81),
+complete equation (5.82), Proposition 5.18, rate, or Theorem 1.  The source
+SHA-256 is
+`02316ef3ca986c520772008f85a0b973e361f4a9cfa6c5dbd354619ffc995425`;
+the file has 210 lines and 9559 bytes, one import, seven public declarations,
+and one private theorem.
