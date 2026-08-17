@@ -16442,3 +16442,45 @@ Static integration checks project 9,437 build jobs, 781 umbrella modules,
 declarations, 7,174 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-17: connect the canonical equation-(5.70) target to truncated correlation
+
+Added
+`Boltzmann/Main/Proposition518Equation570CanonicalFiniteTruncatedCorrelationTarget.lean`.
+The module changes only the correlation field of a private dependency package
+and reuses the committed increasing-enumeration construction.  Its canonical
+truncated-correlation target is total on every finite carrier `Q`.  On the
+literal `paperParticleLabelSet s`, a separate theorem is pointwise and
+uncapped: the target is exactly `data.truncatedCorrelation s 0`.
+
+Given the original equations (3.15) and (3.18), the next theorem proves the
+full canonical-carrier aggregate compatibility only in the paper range
+`1 <= s <= parameters.A 0`.  It does not extract a termwise cumulant
+identity.  The existing dependency-override iff then supplies equation
+(3.15) for the target's triangular cumulant family.
+
+Under separately supplied layer-zero truncation and original-flow matches,
+the last theorem retains the almost-everywhere `ENNReal.ofReal` bridge from
+the same literal target to the initial factorial series.  Its binders keep
+the same `s`, `1 <= s`, and `s <= parameters.A 0`; it does not strengthen
+the representation to pointwise equality.
+
+The module provides no empty normalization, permutation equivariance,
+arbitrary-carrier relabeling, raw Penrose family, bounded expansion, ambient
+lift, or locality.  The source map is equation (1.11), printed page 5;
+equations (3.15) and (3.18), printed page 34; equation (5.70), printed page
+54; and equations (5.74)--(5.75), printed page 55.  No unconditional full
+equation (5.79), printed equation (5.81), complete equation (5.82),
+Proposition 5.18, estimate, rate, zero-time bound, or Theorem 1 follows.
+
+The source SHA-256 is
+`a836e4f19bf2d664e21d8fa293a15eb8ab341b3ac4557feca81490d40738f225`;
+the file has 181 lines and 8976 bytes, one direct import, five public
+declarations, and one private definition.  Exactly the public five enter
+both registries in source order; the private record update enters neither.
+
+Static integration checks project 9,438 build jobs, 782 umbrella modules,
+783 trust-audited Lean files, a 782-module/1,473-edge DAG, 5,026 axiom
+declarations, 7,179 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.

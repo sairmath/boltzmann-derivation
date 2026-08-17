@@ -6565,6 +6565,54 @@ The source has 257 lines and 11665 bytes, with two imports, six public
 declarations, and four private theorems.  Exactly the public six enter both
 registries in source order; the private helpers enter neither.
 
+## Proposition 5.18 canonical finite truncated-correlation target freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation570CanonicalFiniteTruncatedCorrelationTarget.lean`.
+Its sole direct import is the canonical finite-correlation target module.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Main.equation570CanonicalTruncatedCorrelationTarget`;
+- `Boltzmann.Main.equation570CanonicalTruncatedCorrelationTarget_paperParticleLabelSet`;
+- `Boltzmann.Main.equation570CanonicalTruncatedCorrelationTarget_zeroTargetCompatible`;
+- `Boltzmann.Main.proposition325DependenciesWithEquation570CanonicalTruncatedCorrelationTarget_equation315`;
+- `Boltzmann.Main.ofReal_equation570CanonicalTruncatedCorrelationTarget_paper_ae_eq_initialSeries`.
+
+The target freezes deterministic increasing-enumeration pullback of the real
+zero-time truncated correlation on every finite natural-number carrier `Q`,
+without a cardinality premise.  The literal-paper-carrier theorem separately
+freezes an uncapped pointwise equality with
+`data.truncatedCorrelation s 0` on `paperParticleLabelSet s`.
+
+Under supplied equations (3.15) and (3.18), the compatibility theorem freezes
+equality with the complete layer-zero cumulant aggregate for the same literal
+carrier and exactly `1 <= s <= parameters.A 0`.  It freezes no equality of
+individual cumulants.  The dependency theorem freezes the resulting
+equation-(3.15) override through the existing exact iff.
+
+Under separately supplied `Proposition325LayerZeroTruncationMatch data` and
+`data.MatchesOriginalFlow initial originalFlow`, the final theorem freezes
+the `ENNReal.ofReal` initial-series identity almost everywhere, with the same
+`s`, `1 <= s`, and `s <= parameters.A 0`.  It freezes no pointwise upgrade.
+The one private dependency record update leaks into no public signature and
+enters neither registry.
+
+No empty normalization, permutation equivariance, arbitrary-carrier
+relabeling, raw Penrose family, bounded equation-(5.70) expansion,
+ambient-to-local lift, or locality result is frozen.  No unconditional full
+equation (5.79), printed equation (5.81), complete equation (5.82),
+Proposition 5.18, estimate, rate, zero-time bound, or Theorem 1 follows.  The
+source map is equation (1.11), printed page 5; equations (3.15) and (3.18),
+printed page 34; equation (5.70), printed page 54; and equations
+(5.74)--(5.75), printed page 55.
+
+Review evidence dated 2026-08-17 is SHA-256
+`a836e4f19bf2d664e21d8fa293a15eb8ab341b3ac4557feca81490d40738f225`.
+The source has 181 lines and 8976 bytes, with one import, five public
+declarations, and one private definition.  Exactly the public five enter both
+registries in source order; the private record update enters neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
