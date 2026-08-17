@@ -16567,3 +16567,49 @@ Static integration checks project 9,440 build jobs, 784 umbrella modules,
 declarations, 7,189 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-17: isolate the aggregate initial-series source boundary
+
+Added
+`Boltzmann/Main/Proposition518Equation579AggregateInitialSeriesBoundary.lean`.
+The first public definition names the real form of the literal initial
+factorial series in equations (5.74)--(5.75).  The first predicate states the
+remaining almost-everywhere source identity between that series and the
+complete `H1` inclusion-exclusion aggregate on every
+`1 <= s <= parameters.A 0`.
+
+The second predicate states the desired aggregate-only representation: the
+complete raw Penrose aggregate, whose finite construction retains every
+`H0` including empty, equals the complete layer-zero cumulant expansion
+almost everywhere on the same capped carriers.  It contains no individual
+subset representation.
+
+The public theorem proves the two predicates equivalent under supplied
+`h315`, `h316`, `h318`, `hzero`, and `hflow`.  Equation (3.16) supplies the
+exact finite passage from the raw aggregate to inclusion-exclusion;
+equations (3.15) and (3.18) identify the canonical truncated target with the
+complete cumulant aggregate; and the truncation/original-flow bridge
+identifies that target almost everywhere with the real initial series.  Both
+directions remain aggregate-only and retain the same `parameters.epsilon`.
+
+The source identity itself remains unproved.  No declaration reconstructs
+the equation-(5.76) head/head and head/tail factors, exchanges the finite
+`H1` sum with the tail integrals or particle-number series, identifies the
+dependency initial density with the supplied initial law, or upgrades the
+strict-to-closed contact bridge to pointwise equality.  No individual
+cumulant representation, locality, full equation (5.79), equation (5.81),
+equation (5.82), Proposition 5.18, zero-time estimate or rate, or Theorem 1
+follows.
+
+The source SHA-256 is
+`3e622cbcbf70de6236895df5006c25c04c8985a5811f977b7b905174df4c0c13`;
+the file has 228 lines and 11526 bytes, two irredundant direct imports, four
+public declarations, and one private theorem.  Exactly the public four enter
+both registries in source order; the private AE-to-real helper enters
+neither.
+
+Static integration checks project 9,441 build jobs, 785 umbrella modules,
+786 trust-audited Lean files, a 785-module/1,477-edge DAG, 5,040 axiom
+declarations, 7,193 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.

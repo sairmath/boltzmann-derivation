@@ -6701,6 +6701,52 @@ The source has 354 lines and 16463 bytes, with one import, seven public
 declarations, and three private theorems.  Exactly the public seven enter
 both registries in source order; the private helpers enter neither.
 
+## Proposition 5.18 aggregate initial-series boundary freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579AggregateInitialSeriesBoundary.lean`.
+Its two direct imports, in lexical order, are the canonical finite
+truncated-correlation target and the layer-zero aggregate finite algebra.
+Both are irredundant.  Its public declarations, in source order, are
+
+- `Boltzmann.Main.equation579ZeroTimeInitialSeriesRealAggregate`;
+- `Boltzmann.Main.Proposition518Equation579AggregateInitialSeriesIdentity`;
+- `Boltzmann.Main.Proposition518Equation579RawAggregateCumulantRepresentation`;
+- `Boltzmann.Main.proposition518Equation579AggregateInitialSeriesIdentity_iff_rawAggregateCumulantRepresentation`.
+
+The first definition freezes the `ENNReal.toReal` form of the initial
+factorial series in equations (5.74)--(5.75), printed page 55.  The first
+predicate freezes the still-missing almost-everywhere identity from the
+complete `H1` inclusion-exclusion aggregate to that series for exactly
+`1 <= s <= parameters.A 0`.  It inherits the same epsilon and the complete
+all-`H0` sum, including empty, from the finite-algebra module.
+
+The second predicate freezes the complete raw Penrose aggregate as an
+almost-everywhere representation of the complete layer-zero cumulant
+expansion on the same capped paper carriers.  The equivalence theorem keeps
+the exact premises `h315`, `h316`, `h318`, `hzero`, and `hflow`.  It uses the
+canonical truncated target only as the aggregate bridge between the two
+predicates.  No direction extracts an individual subset term.  The
+canonical-target-to-real-series theorem remains private and leaks into no
+public signature.
+
+The source predicate is not constructed.  No equation-(5.76) head/head or
+head/tail reconstruction, finite-sum/particle-series/tail-integral
+interchange, supplied-initial-law density identification, or pointwise
+strict-to-closed contact equality is frozen.  No `RepresentationAt`,
+factor-through, locality, cross-sector coherence, permutation equivariance,
+empty normalization, unconditional full equation (5.79), equation (5.81),
+equation (5.82), Proposition 5.18, zero-time estimate or rate, or Theorem 1
+is frozen.  The source map is equations (3.15), (3.16), and (3.18), printed
+page 34; equation (5.70), printed page 54; and equations (5.74)--(5.79),
+printed page 55.
+
+Review evidence dated 2026-08-17 is SHA-256
+`3e622cbcbf70de6236895df5006c25c04c8985a5811f977b7b905174df4c0c13`.
+The source has 228 lines and 11526 bytes, with two imports, four public
+declarations, and one private theorem.  Exactly the public four enter both
+registries in source order; the private helper enters neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
