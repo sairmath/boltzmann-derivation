@@ -5807,6 +5807,83 @@ The source is 155 lines and 7678 bytes, with two imports, two public theorems,
 and no private declaration.  Both public names enter both registries in source
 order.
 
+## Proposition 5.18 weighted selected-forest mixed-power compression
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerCompression.lean`.
+Its sole direct import is the selected-forest local-mass module.
+
+The eight public theorems, in source and registry order, are:
+
+- `Boltzmann.Estimates.equation579_sum_certifiedOutput_rpow_selected_card_le`;
+- `Boltzmann.Estimates.equation579_possibleEdges_card_le_sq`;
+- `Boltzmann.Estimates.equation579_particleSupport_card_le_two_mul_selected_card`;
+- `Boltzmann.Estimates.equation579_H0_card_eq_H1_card_add_particleSupport_card`;
+- `Boltzmann.Estimates.equation579_H0_card_le_H1_card_add_two_mul_selected_card`;
+- `Boltzmann.Estimates.equation579_selected_nonempty_of_retained_of_H1_empty`;
+- `Boltzmann.Estimates.equation579_sum_retained_empty_H1_rpow_selected_card_le`;
+- `Boltzmann.Estimates.equation579_sum_H1_retained_mixed_rpow_le`.
+
+For a literal `H1` and arbitrary `q : ENNReal`, the first theorem freezes
+
+```text
+sum certified F, q^|selected F| <= (1 + q)^|possibleEdges H1|.
+```
+
+The proof freezes an explicit injection from certified outputs to their
+selected finsets followed by inclusion in the exact possible-edge powerset.
+It does not freeze an equality between the certified selection range and all
+forests or all subsets.
+
+The next four theorems freeze the termwise carrier bounds
+
+```text
+|possibleEdges H1| <= s^2;
+|particleSupport H1 F| <= 2 * |selected F|;
+|H0| = |H1| + |particleSupport H1 F|;
+|H0| <= |H1| + 2 * |selected F|.
+```
+
+The last two lines require the exact retained equality
+`h0Candidate F = H0`; the equality also uses the already proved disjointness
+of `H1` and the particle support.  These are fixed-branch statements and are
+not recovered from any aggregate finite sum.
+
+For nonempty `H0`, empty `H1`, and the same exact retained equality, the sixth
+theorem freezes that the literal selected finset is nonempty.  Consequently,
+the seventh theorem freezes the exact filtered bound
+
+```text
+sum certified F,
+  if h0Candidate F = H0 then q^|selected F| else 0
+  <= |possibleEdges H1| * q * (1 + q)^|possibleEdges H1|.
+```
+
+Finally, for arbitrary `a q : ENNReal`, the eighth theorem freezes
+
+```text
+sum H1, a^|H1| *
+  sum certified F,
+    if h0Candidate F = H0 then q^|selected F| else 0
+  <= (1 + q)^(s^2) *
+       (s * a * (1 + a)^s + s^2 * q).
+```
+
+The same literal `H0`, `H1`, certified-output carrier, selected finset,
+possible-edge carrier, and retained test occur throughout.  The weighted
+powerset step introduces no crude certified-output cardinality multiplier.
+No epsilon-dependent values of `a` or `q`, logarithmic scalar absorption,
+coverage input, spatial-density construction, rate, full equation (5.82),
+Proposition 5.18, or Theorem 1 is frozen.
+
+The source map is equations (5.77)--(5.80), printed page 55, and only the
+corrected compression toward equations (5.81)--(5.82), printed page 56.
+Review evidence dated 2026-08-16 is SHA-256
+`529a1ecd2cd1717ea752580192545ff8112ffea53a39e85931e79e537e670a3b`.
+The source is 589 lines and 28205 bytes, with one import, eight public
+theorems, and seven private theorems.  Exactly the eight public names enter
+both registries in source order; the private helpers do not.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

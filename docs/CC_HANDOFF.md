@@ -16,33 +16,33 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from the
 clean verified predecessor
-`3c792837bc8e3e89d5e730c61f9d52abb57204fc`
-(`Retain selected forest branch powers before absorption`).  The authoritative
+`2615eeb63e78d4b6660eb81d96af7da09bb62d54`
+(`Apply fixed scales to selected forest branch powers`).  The authoritative
 source and its eight integration companions form an exact staged verified
 checkpoint.  No current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579H0SelectedForestPreAbsorptionThreshold.lean`,
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerCompression.lean`,
 SHA-256
-`2e94e71fbde19d5d04055f1f743e0243724d5f3405eab6a1aa31026398e6d747`,
-155 lines and 7678 bytes.  Its two direct imports, in order, are the production
-pre-absorption core and the spatial-density/log-range threshold module.
+`529a1ecd2cd1717ea752580192545ff8112ffea53a39e85931e79e537e670a3b`,
+589 lines and 28205 bytes.  Its sole direct import is the selected-forest
+local-mass module.
 
-It has two public theorems and no private declaration.  Exactly the two public
-names enter the declaration and axiom registries in source order.  The other
-checkpoint paths are the
-generated umbrella, those two registries, the four chronological documentation
-ledgers, and this handoff.
+It has eight public and seven private theorems.  Exactly the eight public names
+enter the declaration and axiom registries in source order; all seven private
+helpers remain absent.  The other checkpoint paths are the generated umbrella,
+those two registries, the four chronological documentation ledgers, and this
+handoff.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,421 build jobs;
-- 765 umbrella modules and 766 trust-audited Lean files;
-- a 765-module/1,444-internal-edge import DAG;
-- 4,949 axiom-audited declarations using only
+- 9,422 build jobs;
+- 766 umbrella modules and 767 trust-audited Lean files;
+- a 766-module/1,445-internal-edge import DAG;
+- 4,957 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,102 blueprint declarations;
+- 7,110 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -54,21 +54,27 @@ checks.  Do not run a second full verification merely to reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The fixed dimension, scale, finite `rho`, dimension inequality, and
-`rho != top` precede the positive threshold.  Parameters, data, the
-logarithmic particle range, dependent retained carriers, and the supplied
-spatial-density bound follow it.  Equation (3.16) is required only by the
-first theorem, which exposes the real `f^A(0)` tensor.
+Concrete certified outputs inject into the exact possible-edge powerset by
+their literal selected finsets.  The weighted selected-cardinality sum is
+bounded by `(1 + q)^|E|`; this is not an enumeration or identification of the
+selection range with all forests.  The possible-edge carrier is bounded by
+`s^2`.
 
-One `parameters.epsilon` feeds the coverage threshold, native coefficient,
-selected-close product, and local-mass power.  The aggregate theorem lifts
-only termwise through the finite dependent sums and retains the mixed powers.
+Termwise support accounting proves at most two particle labels per selected
+edge.  Under exact `h0Candidate F = H0`, it preserves
+`|H0| = |H1| + |particleSupport|`.  Nonempty `H0` with empty `H1` therefore
+forces a nonempty selected forest.  The final exact-filter theorem combines
+the nonempty-`H1` weight `a` and empty-`H1` weight `q` into
 
-The source map is equation (3.16), printed page 34; equations (5.79)--(5.80),
-printed page 55; and the route toward equations (5.81)--(5.82), printed page
-56.  No uniform exponent, output count, scalar absorption, rate, complete-
-integrand measurability or integrability, sum-integral interchange, full
-equation (5.82), Proposition 5.18, or Theorem 1 is constructed or proved.
+```text
+(1 + q)^(s^2) * (s * a * (1 + a)^s + s^2 * q).
+```
+
+The source map is equations (5.77)--(5.80), printed page 55, and only the
+corrected finite-sum compression toward equations (5.81)--(5.82), printed page
+56.  No epsilon instantiation, crude output-count multiplier, scalar
+absorption, coverage or spatial-density construction, rate, full equation
+(5.82), Proposition 5.18, or Theorem 1 is constructed or proved.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

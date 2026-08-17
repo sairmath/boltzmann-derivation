@@ -15751,3 +15751,51 @@ counts are 9,421 build jobs, 765 umbrella modules, 766 trust-audited Lean
 files, a 765-module/1,444-internal-edge DAG, 4,949 axiom declarations, and
 7,102 blueprint declarations.  These remain projections until the root-owned
 staged full verification.
+
+## 2026-08-16: compress the exact selected-forest mixed powers
+
+The new Estimates source
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerCompression.lean`
+proves the finite combinatorial compression needed after the selected-forest
+local-mass theorem while preserving the exact retained branch filter.
+
+Concrete certified outputs inject into the possible-edge powerset by their
+literal selected finsets.  Their selected-cardinality weighted sum is bounded
+by `(1 + q)^|E|`; this is a weighted powerset upper bound, not an enumeration
+or identification of the selection range with all forests.  The exact
+possible-edge carrier is then bounded by `s^2`.
+
+For each certified output, the literal particle support has at most two
+vertices per selected edge.  Under `h0Candidate F = H0`, disjoint carrier
+accounting gives the exact equality `|H0| = |H1| + |particleSupport|` and the
+derived upper bound `|H0| <= |H1| + 2 * |selected F|`.  These are direct
+termwise facts, not consequences extracted from an aggregate identity.
+
+When `H0` is nonempty and `H1` is empty, exact retention forces the selected
+forest to be nonempty.  The filtered empty-`H1` sum therefore retains one
+factor `q`.  Combining this with the nonempty-`H1` weight `a` yields
+
+```text
+sum H1, a^|H1| * sum retained F, q^|selected F|
+  <= (1 + q)^(s^2) * (s * a * (1 + a)^s + s^2 * q).
+```
+
+The weights remain arbitrary ENNReal values.  No epsilon instantiation,
+scalar absorption, crude output-count multiplier, coverage or spatial-density
+construction, rate, full equation (5.82), Proposition 5.18, or Theorem 1 is
+provided.
+
+The source map is equations (5.77)--(5.80), printed page 55, and only the
+corrected finite-sum compression toward equations (5.81)--(5.82), printed page
+56.  The source SHA-256 is
+`529a1ecd2cd1717ea752580192545ff8112ffea53a39e85931e79e537e670a3b`;
+the file has 589 lines and 28205 bytes, one direct import, eight public
+theorems, and seven private theorems.  Exactly the eight public names enter
+both registries in source order; the private helpers enter neither.
+
+This pending exact-nine-path working-tree integration descends from clean
+verified commit `2615eeb63e78d4b6660eb81d96af7da09bb62d54`.  Its projected
+counts are 9,422 build jobs, 766 umbrella modules, 767 trust-audited Lean
+files, a 766-module/1,445-internal-edge DAG, 4,957 axiom declarations, and
+7,110 blueprint declarations.  These remain projections until the root-owned
+staged full verification.

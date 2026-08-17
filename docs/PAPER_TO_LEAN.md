@@ -5643,3 +5643,39 @@ Its two direct imports are the production pre-absorption core and the
 spatial-density/log-range threshold module.  It has two public theorems and
 no private declaration; both public names enter both registries in source
 order.
+
+### Weighted selected-forest mixed-power compression
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The certified selected-forest sum in equations (5.77)--(5.79), printed page 55 | `Boltzmann.Estimates.equation579_sum_certifiedOutput_rpow_selected_card_le` | Injects the concrete certified outputs by their literal selected finsets and bounds their `q^|selected|` sum by the exact powerset generating function `(1 + q)^|E|`. |
+| The finite possible-edge carrier used in equations (5.77)--(5.80), printed page 55 | `Boltzmann.Estimates.equation579_possibleEdges_card_le_sq` | Bounds the cardinality of the exact unordered possible-edge subtype by `s^2`. |
+| The selected-edge particle carrier before equations (5.78)--(5.79), printed page 55 | `Boltzmann.Estimates.equation579_particleSupport_card_le_two_mul_selected_card` | Bounds the literal particle support by two endpoints per selected edge. |
+| The retained identity `H0 = H1 union p(L2)` before equations (5.78)--(5.79), printed page 55 | `Boltzmann.Estimates.equation579_H0_card_eq_H1_card_add_particleSupport_card` | Under exact `h0Candidate F = H0`, turns the disjoint carrier union into the exact cardinality equality. |
+| The same retained identity and endpoint bound | `Boltzmann.Estimates.equation579_H0_card_le_H1_card_add_two_mul_selected_card` | Combines exact carrier accounting with the two-endpoints-per-edge bound without changing `H0`, `H1`, or `F`. |
+| The empty-`H1`, nonempty-`H0` branch in the retained sum | `Boltzmann.Estimates.equation579_selected_nonempty_of_retained_of_H1_empty` | Shows that an exactly retained branch must contain a selected edge, preserving one positive selected-cardinality power. |
+| The empty-`H1` contribution toward the finite sum in equations (5.79)--(5.80) | `Boltzmann.Estimates.equation579_sum_retained_empty_H1_rpow_selected_card_le` | Keeps the exact retained filter and bounds the branch by `|E| * q * (1 + q)^|E|`. |
+| The mixed `H1,F` sum toward corrected equations (5.81)--(5.82), printed page 56 | `Boltzmann.Estimates.equation579_sum_H1_retained_mixed_rpow_le` | Bounds the literal filtered sum by `(1 + q)^(s^2) * (s * a * (1 + a)^s + s^2 * q)`, using `a` for nonempty `H1` and `q` for empty `H1`. |
+
+The first theorem uses an explicit injective representation into the possible-
+edge powerset.  The resulting weighted binomial bound is not a statement that
+the selection range enumerates all forests.  The family preserves each literal
+object exactly where it occurs: the possible-edge theorem depends only on
+`H1`; the support theorem also fixes one certified `F`; the retained carrier
+theorems additionally fix `H0` and the exact `h0Candidate F = H0` equality;
+the two finite-sum theorems keep that equality as their literal filter.
+Termwise carrier facts are proved directly and are never inferred from an
+aggregate sum.
+
+The final theorem accepts arbitrary ENNReal weights `a` and `q`; it neither
+chooses epsilon powers nor performs logarithmic scalar absorption.  No crude
+certified-output count, coverage estimate, spatial-density construction,
+epsilon rate, full equation (5.82), Proposition 5.18, or Theorem 1 is obtained.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerCompression.lean`
+is frozen at 589 lines and 28205 bytes with SHA-256
+`529a1ecd2cd1717ea752580192545ff8112ffea53a39e85931e79e537e670a3b`.
+Its sole direct import is the selected-forest local-mass module.  It has eight
+public and seven private theorems; exactly the eight public names enter both
+registries in source order.
