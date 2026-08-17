@@ -6387,6 +6387,42 @@ The source has 210 lines and 9559 bytes, with one import, seven public
 declarations, and one private theorem.  Exactly the public seven enter both
 registries in source order; the private theorem enters neither.
 
+## Proposition 5.18 unrestricted equation-(5.70) constructor freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation570CumulantFamilyConstructor.lean`.
+Its sole direct import is the bounded equation-(5.70) Penrose construction
+module.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Main.equation570CumulantFamilyOfCorrelation`;
+- `Boltzmann.Main.equation570CumulantFamilyOfCorrelation_eq`;
+- `Boltzmann.Main.equation570Expansion_cumulantFamilyOfCorrelation`;
+- `Boltzmann.Main.equation570CumulantFamilyOfCorrelation_empty`.
+
+The constructor freezes unrestricted finite algebra on an arbitrary target
+family.  Strong induction defines the coefficient on `Q` by subtracting all
+proper-subset tensor contributions.  The top-subset tensor factor is one, so
+no division, positivity, or nonvanishing assumption on the one-particle
+function is present.  The reconstruction identity is pointwise for every
+finite carrier, and the empty-carrier identity returns the supplied empty
+target.
+
+The unrestricted quantifier is not a claim that the paper's physical regime
+has lost its cap: the existing Penrose construction record still consumes
+expansion equality only for `Q.card <= parameters.A 0`.  No target is
+constructed from the equation-(1.7) initial law or Definition 4.8.  No
+relabeling naturality, raw Penrose family, bounded raw expansion, ambient
+lift, locality, dependency-package construction, equation (3.15),
+Proposition 5.18, rate, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-16 is SHA-256
+`90dd49de2e7fc1413d366214042eb554484f336920f35f6a28051a42636c1a09`.
+The source has 195 lines and 8234 bytes, with one import, four public
+declarations, and five private declarations.  Exactly the public four enter
+both registries in source order; all private mechanics enter neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
