@@ -16,30 +16,30 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`d26d883d767313984a541b738ae4680d59898604`
-(`Define the canonical truncated correlation target`).  It adds one source
-and its umbrella import, updates both declaration registries and the four
+`9a6446fa1d9e4e96c0338c6e61e6af62997e57cf`
+(`Preserve proposition formulae under canonical truncation`).  It adds one
+source and its umbrella import, updates both declaration registries and the four
 English ledgers, and updates this handoff.  The index contains exactly those
 nine paths, the working tree is clean, and no checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation570CanonicalTruncatedCorrelationPenroseCheckpoint.lean`,
+`Boltzmann/Main/Proposition518Equation579LayerZeroAggregateFiniteAlgebra.lean`,
 SHA-256
-`bd4308b12df3635594a7b3f80864065e9d085057883cb1afe27674423c4d5717`,
-204 lines and 9960 bytes.  Its sole direct import is the canonical finite
-truncated-correlation target module.  It has three public declarations and
-two private theorems.  The public three enter both registries in source
-order; the private positive-layer helpers enter neither.
+`de89a86a2f0abc663701f67747f7318ddac082146161aebd0eab302e616cf0dd`,
+354 lines and 16463 bytes.  Its sole direct import is the Penrose-fiber
+cumulant representation boundary.  It has seven public declarations and
+three private theorems.  The public seven enter both registries in source
+order; the private finite-algebra helpers enter neither.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,439 build jobs;
-- 783 umbrella modules and 784 trust-audited Lean files;
-- a 783-module/1,474-internal-edge import DAG;
-- 5,029 axiom-audited declarations using only
-  `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,182 blueprint declarations;
+- 9,440 build jobs;
+- 784 umbrella modules and 785 trust-audited Lean files;
+- a 784-module/1,475-internal-edge import DAG;
+- 5,036 axiom-audited declarations using only `Classical.choice`,
+  `Quot.sound`, and `propext`;
+- 7,189 blueprint declarations;
 - the English check on 16 files;
 - and the documentation-link check on 16 files and 11 local links.
 
@@ -51,27 +51,28 @@ second full verification merely to reproduce these measurements.
 
 ### Current Proposition-5.18 frontier
 
-The first new endpoint preserves the complete `Proposition325Formulae`
-package under the canonical truncated-correlation override.  Equation (3.15)
-uses the committed canonical-target result; equations (3.16) and (3.18) use
-their exact transports; equation (3.17) uses nonzero positive layer times;
-and the remaining formula and finiteness fields inspect only unchanged data.
-The caller still supplies the explicit empty-target value one.
+Four new definitions record consecutive pointwise finite aggregates from the
+raw Penrose-fiber expression through the complement-edge
+inclusion-exclusion form.  The first two sum over every paper subset `H0`,
+including empty.  Exact fiber factorization gives the first equality without
+an individual cumulant representation.  The definitions and equalities are
+total in `s` and impose no paper cardinality cap.
 
-The second endpoint takes one raw family, its bounded equation-(5.70)
-identity for every `Q.card <= parameters.A 0`, and its exact ambient lift for
-every admissible nonempty paper `H0`.  It constructs the specialized
-equation-(5.70) witness.  The third endpoint projects those same premises to
-the committed nonempty Penrose-fiber cumulant representation.
+The second equality alone uses equation (3.16) to combine the complementary
+and retained density tensors.  It removes the complete outer filter at the
+unique `h0Candidate`, which may be empty, while retaining every `H1`, every
+certified output, and the same `parameters.epsilon`.  The last equality uses
+the exact equation-(5.23) certified-output collapse and exact signs.
 
-The next substantive task is to construct the empty normalization and the
-raw family, bounded identity, and coherent lifts that remain premises.  The
-source map is equations (3.15)--(3.18), printed page 34; equation (5.70),
-printed page 54; and equations (5.74)--(5.79), printed page 55.  No empty
-normalization, raw family, locality, cross-sector coherence, relabeling
-equivariance, all-paper-forest range, unconditional full equation (5.79),
-printed equation (5.81), complete equation (5.82), Proposition 5.18,
-estimate, rate, zero-time bound, or Theorem 1 follows.
+The resulting Boolean factor is the complement of the non-strict close
+event, hence strict far.  The next substantive task is a physical source
+bridge that reconstructs the remaining equation-(5.76) factors and treats
+the contact boundary almost everywhere before any series or integral
+interchange.  The source map is equation (3.16), printed page 34; the finite
+equation-(5.23) identity; and equations (5.75)--(5.79), printed page 55.  No
+individual cumulant representation, termwise inference, locality,
+all-paper-forest range, full printed equation (5.79), equations (5.81) or
+(5.82), Proposition 5.18, zero-time estimate or rate, or Theorem 1 follows.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
