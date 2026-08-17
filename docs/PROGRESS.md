@@ -17375,3 +17375,56 @@ jobs, 799 umbrella modules, 800 trust files, a 799-module/1,501-edge DAG,
 5,103 axiom declarations, 7,256 blueprint declarations, English 16, and
 links 16 files/11 local links.  The projected counts remain pending until
 the root-owned staged full verification.
+
+## 2026-08-17: make the equation-(3.16) initial-density bridge representation-neutral
+
+Updated
+`Boltzmann/Molecule/Proposition325InitialDensityBridge.lean` without changing
+either existing public signature.  The source now exposes two core theorems
+whose only formula premise is `Proposition325InitialApproximation data`:
+
+- `initialOneParticleDensity_eq_ofReal_fA_zero_of_initialApproximation`;
+- `initialOneParticleDensity_toReal_eq_fA_zero_of_initialApproximation`.
+
+The source map is the initial identity `f^A(0)=f0` in equation (3.16) on
+printed page 34.  The first core theorem composes that pointwise identity with
+the dependency record's exact `ENNReal.ofReal` bridge.  The second takes
+`ENNReal.toReal` and uses the stored nonnegativity of the real initial
+density.  Their binders retain exactly the dimension, parameter and
+dependency records, the initial predicate, and a phase point; no class or
+integral implementation package remains.
+
+The older `initialOneParticleDensity_eq_ofReal_fA_zero` and
+`initialOneParticleDensity_toReal_eq_fA_zero` declarations keep their
+complete legacy equation-(3.16) types.  Their bodies now project `h316.1`
+and call the neutral cores.  This compatibility direction is intentionally
+one-way.  An initial approximation does not reconstruct the omitted molecule
+sums, error identities, complete legacy formula package, or complete exact
+root-fiber formula package.
+
+The source retains `CumulantFormula` as the direct owner of every legacy type
+appearing in the preserved signatures and directly imports
+`Proposition325RepresentationNeutralConsumerView` as the owner of the new
+predicate.  The imports are lexical.  This avoids using a transitive import
+as the public ownership boundary.
+
+The change makes no package equivalence and performs no
+aggregate-to-termwise inference.  It proves no positive-time statement,
+initial-sector identification, Proposition 5.18 result, zero-time correlation
+bound, analytic rate, or Theorem 1 result.
+
+The frozen source SHA-256 is
+`d733f082fb06207a3c31c71ecf6150858c41e1a780135afa87a75196ea890df1`;
+the file has 106 lines and 4822 bytes, two direct imports, four public
+declarations, and no private declaration.  Only the two new public cores are
+new registry entries; the preserved wrappers remain registered exactly once.
+
+The clean verified predecessor is
+`a1bbc066cf071b2ea19435abc9b6c1af3fc6ef66`, with actual counts 9,455 build
+jobs, 799 umbrella modules, 800 trust files, a 799-module/1,501-edge DAG,
+5,103 axiom declarations, 7,256 blueprint declarations, English 16, and
+links 16 files/11 local links.  This static integration projects 9,455 build
+jobs, 799 umbrella modules, 800 trust files, a 799-module/1,502-edge DAG,
+5,105 axiom declarations, 7,258 blueprint declarations, English 16, and
+links 16 files/11 local links.  The projected counts remain pending until
+the root-owned staged full verification.

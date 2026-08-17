@@ -9015,3 +9015,45 @@ import DAG, 5,103 axiom-audited declarations, 7,256 blueprint declarations,
 the English check on 16 files, and the link check on 16 files and 11 local
 links.  These counts remain pending until the root-owned staged full
 verification.
+
+## Representation-neutral equation-(3.16) initial-density bridge assumptions
+
+The two new core theorems in `Proposition325InitialDensityBridge` consume
+only `Proposition325InitialApproximation data`.  That predicate retains the
+pointwise initial clause of equation (3.16) on printed page 34: for every
+phase point `z`, `data.fA 0 z` equals the real initial one-particle density.
+No class enumeration or integral realization is quantified by either core
+theorem.
+
+The `ENNReal.ofReal` conclusion uses the dependency record's existing exact
+bridge to the bundled nonnegative initial density.  The `ENNReal.toReal`
+companion additionally uses only the recorded nonnegativity of the same real
+density.  Neither theorem adds measurability, mass, finiteness, dimension,
+smallness, or normalization assumptions.
+
+The two older declarations retain their complete
+`Proposition325Equation316 data classes integrals` signatures.  Each is now
+a one-way compatibility wrapper that supplies `h316.1` to the corresponding
+core theorem.  This projection does not reconstruct equation (3.16), a
+legacy formula package, or an exact-root-fiber formula package from the
+initial clause.  It does not declare the complete packages equivalent and
+does not infer a termwise statement from an aggregate identity.
+
+The source intentionally imports both direct type owners in lexical order.
+`CumulantFormula` owns the legacy equation, class, and integral types retained
+by the old signatures.  `Proposition325RepresentationNeutralConsumerView`
+owns `Proposition325InitialApproximation`.  The second import is necessary
+for the neutral predicate; the first prevents the old public API from relying
+on a fragile transitive re-export.
+
+This bridge establishes no positive-time statement, initial sector law,
+hard-sphere evolution, Proposition 5.18 result, zero-time correlation bound,
+analytic rate, or Theorem 1 result.  The authoritative source
+`Boltzmann/Molecule/Proposition325InitialDensityBridge.lean` has SHA-256
+`d733f082fb06207a3c31c71ecf6150858c41e1a780135afa87a75196ea890df1`,
+106 lines and 4822 bytes, two direct imports, four public declarations, and
+no private declaration.  Static integration projects 9,455 build jobs, 799
+umbrella modules, 800 trust-audited Lean files, a 799-module/1,502-edge import
+DAG, 5,105 axiom-audited declarations, 7,258 blueprint declarations, the
+English check on 16 files, and the link check on 16 files and 11 local links.
+These counts remain pending until the root-owned staged full verification.

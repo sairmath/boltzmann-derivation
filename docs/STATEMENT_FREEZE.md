@@ -7506,6 +7506,51 @@ enter both registries once in source order.  Static integration projects
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until the root-owned staged full verification.
 
+## Representation-neutral equation-(3.16) initial-density bridge freeze
+
+The frozen source is
+`Boltzmann/Molecule/Proposition325InitialDensityBridge.lean`.  Its two direct
+imports, in lexical order, are `Boltzmann.Molecule.CumulantFormula` and
+`Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView`.  The
+first directly owns the legacy public signature types; the second directly
+owns the neutral initial predicate.  Its four public declarations, in source
+order, are
+
+- `Boltzmann.Molecule.initialOneParticleDensity_eq_ofReal_fA_zero_of_initialApproximation`;
+- `Boltzmann.Molecule.initialOneParticleDensity_toReal_eq_fA_zero_of_initialApproximation`;
+- `Boltzmann.Molecule.initialOneParticleDensity_eq_ofReal_fA_zero`;
+- `Boltzmann.Molecule.initialOneParticleDensity_toReal_eq_fA_zero`.
+
+There are no private declarations.  The first two statements freeze only the
+pointwise `Proposition325InitialApproximation data` premise, followed by a
+visible phase point.  The `ENNReal.ofReal` equality uses the dependency
+record's exact representation bridge; the `toReal` equality additionally
+uses its stored real nonnegativity.  No class enumeration or integral
+realization appears in either core type.
+
+The final two statements retain their earlier types exactly, including the
+dependent legacy classes, integral realizations, and complete
+`Proposition325Equation316` premise.  Their proofs freeze only a one-way
+call to the core with `h316.1`.  No reverse map, package reconstruction,
+legacy/exact package equivalence, or aggregate-to-termwise inference is
+frozen.
+
+The source map is the initial clause `f^A(0)=f0` of equation (3.16) on printed
+page 34.  No positive-time statement, initial sector law, Proposition 5.18
+result, zero-time correlation bound, analytic rate, allowed-dependency
+conclusion, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`d733f082fb06207a3c31c71ecf6150858c41e1a780135afa87a75196ea890df1`.
+The source has 106 lines and 4822 bytes, with two direct imports, four public
+declarations, and no private declaration.  Exactly the two new core
+declarations enter both registries once before the two previously registered
+wrappers.  Static integration projects 9,455 build jobs, 799 umbrella
+modules, 800 trust files, a 799-module/1,502-edge DAG, 5,105 axiom
+declarations, 7,258 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until the root-owned
+staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

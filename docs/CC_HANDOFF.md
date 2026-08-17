@@ -14,68 +14,57 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-nine-path staged integration descends directly from clean
-verified predecessor `c492bd3eaa382ada66b3d3c282363de47576c464`
-(`Add a representation-neutral Proposition 3.25 view`).  That predecessor's
-actual full verification recorded 9,454 build jobs, 798 generated umbrella
-modules, 799 trust-audited Lean files, a 798-module/1,499-internal-edge import
-DAG, 5,094 axiom-audited declarations using only `Classical.choice`,
-`Quot.sound`, and `propext`, 7,247 blueprint declarations, English 16, and
+The current exact-eight-path staged integration descends directly from clean
+verified predecessor `a1bbc066cf071b2ea19435abc9b6c1af3fc6ef66`
+(`Separate exact root-fiber main estimate contexts`).  That predecessor's
+actual full verification recorded 9,455 build jobs, 799 generated umbrella
+modules, 800 trust-audited Lean files, a 799-module/1,501-internal-edge import
+DAG, 5,103 axiom-audited declarations using only `Classical.choice`,
+`Quot.sound`, and `propext`, 7,256 blueprint declarations, English 16, and
 links 16 files/11 local links.
 
-The current integration adds one source and its umbrella import, registers
-its nine public declarations in both registries, and updates the five English
-documents.  The source and exact-nine-path dirty audits passed independently.
-The index contains exactly those nine paths, the working tree matches the
-index without unstaged drift, and the root-owned unique full verification
-passed on this exact staged state.  These measurements are authoritative and
-must not be rerun merely for reproduction.
+The current integration updates one existing source, adds only its two new
+core declarations to both registries, and updates the five English documents.
+It does not change the generated umbrella.  The source and exact-eight-path
+dirty audits passed independently.  On this exact staged index, the
+root-owned unique full verification passed with 9,455 build jobs, 799
+generated umbrella modules, 800 trust-audited Lean files, a
+799-module/1,502-internal-edge import DAG, 5,105 axiom-audited declarations
+using only `Classical.choice`, `Quot.sound`, and `propext`, 7,258 blueprint
+declarations, English 16, and links 16 files/11 local links.  Gate 9 skipped
+as expected because `Boltzmann/Examples.lean` is absent, and gate 10 was
+clean.  These are the authoritative actual results of the unique full run;
+do not rerun the full verification merely to reproduce them.
 
-The unique full verification passed with 9,455 build jobs, 799 generated
-umbrella modules, 800 trust-audited Lean files, a
-799-module/1,501-internal-edge import DAG, 5,103 axiom-audited declarations
-using only `Classical.choice`, `Quot.sound`, and `propext`, 7,256 blueprint
-declarations, English 16, and links 16 files/11 local links.  Gate 9 skipped as
-expected because `Boltzmann/Examples.lean` is absent, and generated/dependency
-gate 10 was clean.  Do not run a second full verification merely to reproduce
-these results.
+### Current representation-neutral initial-density frontier
 
-### Current exact-root-fiber main-estimate context frontier
+The authoritative updated source is
+`Boltzmann/Molecule/Proposition325InitialDensityBridge.lean`, SHA-256
+`d733f082fb06207a3c31c71ecf6150858c41e1a780135afa87a75196ea890df1`,
+106 lines and 4822 bytes.  Its two direct imports, in lexical order, are
+`Boltzmann.Molecule.CumulantFormula` and
+`Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView`.  It has
+four public declarations and no private declaration.  Only its two new core
+declarations are new registry entries; the two old wrappers remain registered
+once in their original positions.
 
-The authoritative new source is
-`Boltzmann/Estimates/Proposition325ExactRootFiberMainEstimateContextBoundary.lean`,
-SHA-256
-`5f7214b86cf5b9852127463c57d3c3e7ec21b6b36decdd661f8e4e2be620db57`,
-163 lines and 7017 bytes.  Its two direct imports, in lexical order, are
-`Boltzmann.Estimates.Main` and
-`Boltzmann.Molecule.Proposition325ExactRootFiberFormula`.  It has nine public
-declarations and no private declaration.  Exactly the public declarations
-enter both registries once in source order.
+The core declarations consume exactly `Proposition325InitialApproximation`
+and a phase point, with no class-enumeration or integral-realization binder.
+They transport the initial clause `f^A(0)=f0` of equation (3.16), printed page
+34, to the dependency record's `ENNReal.ofReal` carrier and its `toReal`
+companion.
 
-`MainEstimateCommonContext` retains the common parameter, dimension, weight,
-constant-sequence, solution, and dependency fields.  The legacy and exact
-payloads retain their dependent class packages and integral realizations over
-the same `data.fA`.  Regular `F` uses every literal
-`H subset [A_ell]`, `FError` uses `1 <= s <= A_ell` at `[s]`, and
-`FTruncationError` uses `1 <= s <= A_L` at `[s]` for every positive layer.
+The two existing declarations retain their complete legacy signatures and
+delegate to the core with `h316.1`.  This bridge is one-way.  It neither
+reconstructs equation (3.16) or a complete formula package nor declares the
+legacy and exact packages equivalent.  No aggregate identity is inverted to
+obtain a termwise fact.
 
-The existing flat legacy context is genuinely equivalent to the dependent
-sigma of the common context and its legacy payload.  This is a lossless
-implementation decomposition.  The legacy-payload-to-exact bridge is a
-different, one-way restriction: it requires an already supplied global
-payload and has no exact-to-global converse.  The context and formula bridges
-likewise require the corresponding legacy context and proof.
-
-The separate representation-neutral view remains the consumer interface for
-arguments that do not inspect class sums; it is not a complete formula
-package.  This boundary does not migrate `MainEstimates`, the positive-time
-context family, or the page-62 assembly.  It constructs no exact object from
-common-context or molecule data alone, no existence inhabitant, and no
-Proposition 5.18 result, analytic rate, or Theorem 1 result.
-
-The source map is Proposition 3.25 and equations (3.14)--(3.20) on printed
-pages 33--34 and the common-input motivation in the final assembly on printed
-page 62.
+`CumulantFormula` remains a direct import because it owns the legacy public
+types.  The neutral consumer-view module is a separate direct import because
+it owns the new predicate.  This checkpoint performs no positive-time
+migration and proves no initial-sector law, Proposition 5.18 result,
+zero-time correlation bound, analytic rate, or Theorem 1 result.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
