@@ -26,6 +26,7 @@ import Boltzmann.Estimates.Main
 import Boltzmann.Estimates.MaxwellianDensity
 import Boltzmann.Estimates.PageSixtyTwo
 import Boltzmann.Estimates.PageSixtyTwoCommonRateThreshold
+import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
 import Boltzmann.Estimates.PageSixtyTwoCorrelationError
 import Boltzmann.Estimates.PageSixtyTwoFinalAssembly
 import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
@@ -35,6 +36,7 @@ import Boltzmann.Estimates.PageSixtyTwoFinalRateConstructors
 import Boltzmann.Estimates.PageSixtyTwoPaperRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoRemainderL1Boundary
 import Boltzmann.Estimates.PageSixtyTwoRemainderL1Consumers
+import Boltzmann.Estimates.PageSixtyTwoRemainderL1LegacyCommonBridge
 import Boltzmann.Estimates.PageSixtyTwoStepFiveLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepFourLogRate
 import Boltzmann.Estimates.PageSixtyTwoStepFourRate

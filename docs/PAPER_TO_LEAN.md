@@ -6826,3 +6826,34 @@ jobs, 802 umbrella modules, 803 trust files, an 802-module/1,517-edge import
 DAG, 5,154 axiom declarations, 7,307 blueprint declarations, English 16, and
 links 16 files/11 local links.  These counts remain pending until the
 root-owned staged full verification.
+
+### Common Step-3 remainder boundary and legacy compatibility
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Proposition 6.1/equations (6.1)--(6.2), printed page 61, used in Step 3 on printed page 62 | `Boltzmann.Estimates.CommonProposition61L1RemainderBoundAt` | States the exact phase-point `L1` remainder premise with Lebesgue measure, the closed-unit-position-ball volume, Gaussian mass at `beta_ell`, and `epsilon^theta_ell`.  It is explicit in every dimension and is not derived from the signed `Bol` norm. |
+| Equation (6.1), printed page 61, and the one-particle mass input used on printed page 62 | `Boltzmann.Estimates.commonLintegral_abs_fA_le_of_remainderL1` | Combines the direct remainder premise with equation (6.1), pointwise solution finiteness, solution `AEMeasurable`, and a supplied mass bound; concludes the exact `L1` mass of `f^A` is at most that mass plus the remainder constant. |
+| The same Step-3 premise under the lossless flat/common legacy-context decomposition | `Boltzmann.Estimates.proposition61L1RemainderBoundAt_legacy_iff_common` | Proves literal `Iff.rfl` compatibility for a supplied legacy context through `mainEstimateContextEquivCommonLegacy`; it does not identify either enumeration implementation or build a legacy context from arbitrary common data. |
+
+The available lattice-unit-ball conversion of the signed `Bol` estimate is
+equivalent to `d <= 4`, so it is not used to manufacture an unconditional
+common proof.  The common source has no legacy remainder import or bridge;
+the compatibility theorem is isolated in its own module.  Neither module
+duplicates the neutral tensor-power Step 3, constructs Formulae or an
+enumeration, proves a reverse representation map, derives a rate, or performs
+the final assembly.
+
+`Boltzmann/Estimates/PageSixtyTwoCommonRemainderL1Boundary.lean` has SHA-256
+`6d878eaa3860cbae828986855e91f4ad02df2360f6084885bb3a3a29b9f3b436`,
+117 lines and 5187 bytes, three direct imports, two public declarations, and
+no private declaration.
+`Boltzmann/Estimates/PageSixtyTwoRemainderL1LegacyCommonBridge.lean` has
+SHA-256
+`974b547c78ed1e6dcb0b9313e9b86f13274a00784e8c904e245b7bd33b0842d4`,
+45 lines and 1842 bytes, three direct imports, one public declaration, and no
+private declaration.  The three public names enter both registries exactly
+once, common source first and in source order.  Static integration projects
+9,460 build jobs, 804 umbrella modules, 805 trust files, an
+804-module/1,523-edge import DAG, 5,157 axiom declarations, 7,310 blueprint
+declarations, English 16, and links 16 files/11 local links.  These counts
+remain pending until the root-owned staged full verification.
