@@ -6652,6 +6652,55 @@ The source has 204 lines and 9960 bytes, with one import, three public
 declarations, and two private theorems.  Exactly the public three enter both
 registries in source order; the private helpers enter neither.
 
+## Proposition 5.18 layer-zero all-`H0` aggregate finite-algebra freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579LayerZeroAggregateFiniteAlgebra.lean`.
+Its sole direct import is the Penrose-fiber cumulant representation boundary.
+Its public declarations, in source order, are
+
+- `Boltzmann.Main.equation579LayerZeroRawPenroseAggregate`;
+- `Boltzmann.Main.equation579LayerZeroSelfAmbientSeriesAggregate`;
+- `Boltzmann.Main.equation579LayerZeroUnfilteredPenroseAggregate`;
+- `Boltzmann.Main.equation579LayerZeroInclusionExclusionAggregate`;
+- `Boltzmann.Main.equation579LayerZeroRawPenroseAggregate_eq_selfAmbient`;
+- `Boltzmann.Main.equation579LayerZeroSelfAmbientSeriesAggregate_eq_unfiltered`;
+- `Boltzmann.Main.equation579LayerZeroUnfilteredPenroseAggregate_eq_inclusionExclusion`.
+
+The first two definitions freeze complete finite sums over every
+`H0 : PaperLabelSubset s`, including empty.  Their equality freezes exact
+fiber factorization inside that outer sum and assumes no individual cumulant
+representation.
+
+The second equality alone freezes the equation-(3.16) premise.  It combines
+the complement tensor with the retained initial-density tensor and collapses
+the full filter at the unique literal `h0Candidate`; the candidate may be
+empty.  Every `H1`, every certified output, and the same
+`parameters.epsilon` remain explicit.
+
+The final definition and equality freeze equation (5.23) on the exact
+certified output range, including the exact sign, and produce the
+possible-edge product of complements of the non-strict close indicators.
+That Boolean complement is strict far and no pointwise equality with the
+printed non-strict far factor at contact is frozen.  A later physical bridge
+must retain its almost-everywhere contact qualification.  The three tensor,
+coefficient, and equation-(5.23) mechanics remain private and leak into no
+public signature.
+
+No remaining equation-(5.76) reconstruction, particle-series or tail-integral
+interchange, initial-sector or correlation identification, individual-`H0`
+identity, locality, all-paper-forest range, full printed equation (5.79),
+equations (5.81) or (5.82), Proposition 5.18, zero-time estimate or rate, or
+Theorem 1 is frozen.  The source map is equation (3.16), printed page 34; the
+finite equation-(5.23) identity; and equations (5.75)--(5.79), printed page
+55.
+
+Review evidence dated 2026-08-17 is SHA-256
+`de89a86a2f0abc663701f67747f7318ddac082146161aebd0eab302e616cf0dd`.
+The source has 354 lines and 16463 bytes, with one import, seven public
+declarations, and three private theorems.  Exactly the public seven enter
+both registries in source order; the private helpers enter neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

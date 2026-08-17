@@ -16523,3 +16523,47 @@ Static integration checks project 9,439 build jobs, 783 umbrella modules,
 declarations, 7,182 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-17: close the layer-zero all-`H0` finite aggregate algebra
+
+Added
+`Boltzmann/Main/Proposition518Equation579LayerZeroAggregateFiniteAlgebra.lean`.
+Four public definitions record the raw Penrose-fiber aggregate, its
+self-`H0` ambient-series form, the form after removing the outer filter, and
+the final complement-edge inclusion-exclusion form.  All outer sums range
+over every `H0 : PaperLabelSubset s`, including empty, and the definitions
+are total in `s`.
+
+The first adjacent equality transports the committed exact fiber
+factorization through the complete finite `H0` sum.  The second alone uses
+equation (3.16): it combines the complement tensor with the retained
+initial-density tensor and collapses the outer sum at the unique
+`h0Candidate`, without a nonempty exception.  It retains every `H1`, every
+certified output, and the same `parameters.epsilon`.
+
+The third equality applies equation (5.23) on each exact certified output
+range.  Its signs reduce to `(-1) ^ H1.card` times the complement-edge
+product.  Because the event is the non-strict close event, its Boolean
+complement is strict far; equality with the printed non-strict far factor at
+contact is not claimed and must be handled almost everywhere by a later
+physical bridge.
+
+The source map is equation (3.16), printed page 34; the finite equation-(5.23)
+identity; and equations (5.75)--(5.79), printed page 55.  No declaration
+assumes an individual cumulant representation or derives termwise facts.
+The module supplies no remaining equation-(5.76) reconstruction,
+series/integral interchange, initial-sector or correlation identification,
+locality, all-paper-forest range, full printed equation (5.79), equations
+(5.81) or (5.82), Proposition 5.18, zero-time estimate or rate, or Theorem 1.
+
+The source SHA-256 is
+`de89a86a2f0abc663701f67747f7318ddac082146161aebd0eab302e616cf0dd`;
+the file has 354 lines and 16463 bytes, one direct import, seven public
+declarations, and three private theorems.  Exactly the public seven enter
+both registries in source order; the private helpers enter neither.
+
+Static integration checks project 9,440 build jobs, 784 umbrella modules,
+785 trust-audited Lean files, a 784-module/1,475-edge DAG, 5,036 axiom
+declarations, 7,189 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.

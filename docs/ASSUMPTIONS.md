@@ -8141,3 +8141,50 @@ The authoritative source SHA-256 is
 `bd4308b12df3635594a7b3f80864065e9d085057883cb1afe27674423c4d5717`;
 the file has 204 lines and 9960 bytes, one direct import, three public
 declarations, and two private theorems.
+
+## Layer-zero all-`H0` aggregate finite-algebra assumptions
+
+`Proposition518Equation579LayerZeroAggregateFiniteAlgebra` has the sole
+direct import
+`Proposition518Equation579PenroseFiberCumulantRepresentationBoundary`.  Its
+seven public declarations are four consecutive aggregate definitions and
+three equalities between adjacent definitions.  Its three tensor,
+coefficient, and equation-(5.23) mechanics remain private and enter neither
+public registry or signature.
+
+The raw and self-ambient definitions sum over every
+`H0 : PaperLabelSubset s`, including the empty carrier.  Their equality is
+the existing exact Penrose-fiber factorization transported through that
+complete finite sum.  It assumes no individual cumulant representation and
+does not infer a summand identity from an aggregate identity.
+
+The self-ambient-to-unfiltered equality alone assumes equation (3.16).  It
+uses `f^A(0)` only to combine the complementary tensor with the retained
+initial-density tensor into the full `[s]` tensor.  The outer `H0` sum then
+collapses exactly at the unique literal `h0Candidate`; the candidate may be
+empty, and no branch is erased.  Every `H1`, every certified output `F`, and
+the same `parameters.epsilon` remain explicit.
+
+The last equality applies the committed equation-(5.23) finite identity to
+the certified output range for each `H1`.  The selected-output signs combine
+with `(-1) ^ H1.card` exactly, leaving the product of complements of the
+non-strict close indicators on the possible-edge carrier.  This Boolean
+complement is the strict far convention.  It differs pointwise from the
+printed non-strict far factor at exact contact; any physical source bridge
+must handle the contact set almost everywhere.
+
+All definitions and equalities are total in `s` and impose no paper
+cardinality cap.  The module does not reconstruct the remaining head/head
+and head/tail nonoverlap in equation (5.76), commute finite sums through the
+particle-number series or tail integrals, or identify the aggregate with an
+initial-sector, correlation, or truncated-correlation series.  It proves no
+`RepresentationAt`, individual-`H0` identity, locality, all-paper-forest
+range, full printed equation (5.79), equations (5.81) or (5.82), Proposition
+5.18, zero-time estimate or rate, or Theorem 1.
+
+The source map is equation (3.16), printed page 34; the finite equation-(5.23)
+Penrose identity; and equations (5.75)--(5.79), printed page 55.  The
+authoritative source SHA-256 is
+`de89a86a2f0abc663701f67747f7318ddac082146161aebd0eab302e616cf0dd`;
+the file has 354 lines and 16463 bytes, one direct import, seven public
+declarations, and three private theorems.

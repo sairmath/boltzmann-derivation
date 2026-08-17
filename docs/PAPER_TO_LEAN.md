@@ -6132,3 +6132,26 @@ has SHA-256
 `bd4308b12df3635594a7b3f80864065e9d085057883cb1afe27674423c4d5717`,
 204 lines and 9960 bytes, one direct import, three public declarations, and
 two private theorems.
+
+### Layer-zero all-`H0` aggregate finite algebra
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (5.75)--(5.79), printed page 55, before any individual-cumulant representation | `Boltzmann.Main.equation579LayerZeroRawPenroseAggregate`, `Boltzmann.Main.equation579LayerZeroSelfAmbientSeriesAggregate`, and `Boltzmann.Main.equation579LayerZeroRawPenroseAggregate_eq_selfAmbient` | Defines the complete raw and factorized sums over every paper subset `H0`, including empty, and transports the existing exact fiber factorization through that finite sum. |
+| Equation (3.16), printed page 34, and the regrouping by `H0 = H1 union p(L2)` in (5.78)--(5.79) | `Boltzmann.Main.equation579LayerZeroUnfilteredPenroseAggregate` and `Boltzmann.Main.equation579LayerZeroSelfAmbientSeriesAggregate_eq_unfiltered` | Uses `h316` only to combine the complement and retained density tensors, then collapses the full `H0` filter at the unique `h0Candidate`, which may be empty.  Every `H1`, certified output, and the same epsilon remain. |
+| The finite Penrose identity (5.23), applied to the complement-edge product in equation (5.77) on printed page 55 | `Boltzmann.Main.equation579LayerZeroInclusionExclusionAggregate` and `Boltzmann.Main.equation579LayerZeroUnfilteredPenroseAggregate_eq_inclusionExclusion` | Sums the exact certified output range with the exact signs to the possible-edge product of complements of non-strict close indicators.  The resulting strict far convention agrees with the printed non-strict far factor only away from contact. |
+
+The module is pointwise finite algebra, total in `s`, and requires no paper
+cardinality cap.  It neither assumes a `RepresentationAt` predicate nor
+recovers individual summands.  It does not supply the remaining
+equation-(5.76) reconstruction, series/integral interchange, contact-set AE
+bridge, initial-sector or correlation identification, locality,
+all-paper-forest range, full printed equation (5.79), equations (5.81) or
+(5.82), Proposition 5.18, zero-time estimate or rate, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579LayerZeroAggregateFiniteAlgebra.lean`
+has SHA-256
+`de89a86a2f0abc663701f67747f7318ddac082146161aebd0eab302e616cf0dd`,
+354 lines and 16463 bytes, one direct import, seven public declarations, and
+three private theorems.
