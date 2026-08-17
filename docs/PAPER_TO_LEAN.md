@@ -6266,3 +6266,30 @@ has SHA-256
 `335a248cea3a46f8962471a563716d3848e33fd545b2064808b10e3248f72aae`,
 79 lines and 3665 bytes, one direct import, one public theorem, and no private
 declaration.  Exactly that theorem enters both registries.
+
+### Empty-target Penrose-fiber normalization
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (5.76)--(5.79), printed page 55, specialized to the empty canonical carrier | `Boltzmann.Main.equation579H0FilteredPenroseFiberGraphSum_eq_one_of_empty` | Proves pointwise that the raw filtered Penrose-fiber graph sum is exactly one whenever `H0.1 = empty`.  It is total in `d` and `s`, has no sector-cap or dimension premise, and uses no aggregate representation.  Empty candidate support forces the unique empty graph/output and multiplier one; the residual grand-canonical partition series cancels its inverse exactly. |
+| The convention `E_empty = 1` in equation (3.15), printed page 34, together with equations (5.76)--(5.79), printed page 55 | `Boltzmann.Main.proposition518Equation579EmptyPenroseFiberCumulantNormalization_of_emptyCumulant` | From exactly `Proposition325EmptyCumulant data`, combines the structural raw identity with the empty-cumulant convention and constructs the historical AE `Proposition518Equation579EmptyPenroseFiberCumulantNormalization data` predicate. |
+
+The pointwise raw normalization is independent of the cumulant-side premise:
+positivity of `epsilon` and normalization of the one-particle density are
+already stored in the parameter and dependency records.  The second theorem
+is only the bridge to the older capped, almost-everywhere representation
+predicate.
+
+No nonempty `H0` representation is obtained, no summand is projected from an
+aggregate identity, and no aggregate is inverted termwise.  The module does
+not prove the all-target or nonempty termwise form of equation (5.79),
+equations (5.81) or (5.82), Proposition 5.18, a zero-time or positive-time
+rate, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579EmptyPenroseFiberNormalization.lean`
+has SHA-256
+`61c0118a2a1980b59076d7f207bb6be9ddf3e227b8f67c75154a4ca3f4afc6ce`,
+475 lines and 21176 bytes, two direct imports, two public theorems, and 13
+private declarations.  Exactly the public two enter both registries in
+source order; the private declarations enter neither.

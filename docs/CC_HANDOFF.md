@@ -16,30 +16,32 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`d4b1ec8ed28e6982c21cb1cd9004cca19394256c`
-(`Construct the aggregate initial series`).  It adds one source and its
-umbrella import, updates both declaration registries and the four English
+`387034b62bb6face8419b14499db16ebda6c23fb`
+(`Derive the raw aggregate cumulant representation`).  It adds one source and
+its umbrella import, updates both declaration registries and the four English
 ledgers, and updates this handoff.  The index contains exactly those nine
 paths, the working tree matches that index without unstaged drift, and no
 checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579RawAggregateCumulantRepresentation.lean`,
+`Boltzmann/Main/Proposition518Equation579EmptyPenroseFiberNormalization.lean`,
 SHA-256
-`335a248cea3a46f8962471a563716d3848e33fd545b2064808b10e3248f72aae`,
-79 lines and 3665 bytes.  Its sole direct import is the constructed aggregate
-initial-series module.  It has one public theorem and no private declaration.
-The public theorem enters both registries exactly once.
+`61c0118a2a1980b59076d7f207bb6be9ddf3e227b8f67c75154a4ca3f4afc6ce`,
+475 lines and 21176 bytes.  Its two direct imports are the Penrose-fiber
+cumulant-representation boundary and the grand-canonical nonoverlap
+representation, in lexical order.  It has two public theorems and 13 private
+declarations.  Exactly the public two enter both registries in source order;
+the private declarations enter neither.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,444 build jobs;
-- 788 umbrella modules and 789 trust-audited Lean files;
-- a 788-module/1,481-internal-edge import DAG;
-- 5,043 axiom-audited declarations using exactly the permitted trio
+- 9,445 build jobs;
+- 789 umbrella modules and 790 trust-audited Lean files;
+- a 789-module/1,483-internal-edge import DAG;
+- 5,045 axiom-audited declarations using exactly the permitted trio
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,196 blueprint declarations;
+- 7,198 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -52,29 +54,22 @@ reproduce them.
 
 ### Current Proposition-5.18 frontier
 
-The new theorem constructs
-`Proposition518Equation579RawAggregateCumulantRepresentation data` from
-exactly `h315`, `h316`, `h318`, `hzero`, `hflow`, and `hinitial`.  Equation
-(3.16) and the initial-law match first construct the aggregate initial-series
-source predicate.  The established aggregate iff then uses equations (3.15),
-(3.16), and (3.18), the layer-zero truncation match, and the original-flow
-match to identify the complete raw Penrose aggregate with the complete
-layer-zero cumulant expansion almost everywhere on every capped canonical
-carrier.
+The first new theorem proves pointwise that the raw filtered Penrose-fiber
+graph sum is one for every empty-valued `H0`.  It has no sector-cap or
+dimension premise and no cumulant, initial-law, or aggregate-representation
+premise.  The empty candidate forces empty retained and selected support,
+the unique empty output has multiplier one, and the residual partition
+series cancels its inverse exactly.
 
-This is strictly an aggregate composition.  It retains every `H0`, including
-empty, every `H1`, every certified output, and the same
-`parameters.epsilon`, but it does not infer an equality for any individual
-`H0`.  It supplies no `RepresentationAt` family and no termwise equation
-(5.79).  In particular, merely retaining the empty summand proves neither an
-empty raw-fiber normalization nor an empty-cumulant normalization.
+The second theorem adds exactly `Proposition325EmptyCumulant data` and uses
+the equation-(3.15) convention `E_empty = 1` to construct the historical
+almost-everywhere empty-normalization predicate.  That premise is required
+only by the cumulant-side bridge, not by the structural raw identity.
 
-The next honest frontier is to analyze that empty raw branch and determine
-whether the aggregate layer-zero gap can be bounded directly by the existing
-nonempty selected-majorant sum without reversing the aggregate equality.
-No locality, factor-through, cross-sector coherence, all-paper-forest range,
-equation (5.81), equation (5.82), Proposition 5.18, zero-time estimate or
-rate, positive-time estimate, or Theorem 1 follows from the current theorem.
+No nonempty termwise representation, aggregate-to-summand inference,
+aggregate inversion, all-paper-forest range, full equation (5.79), equation
+(5.81), equation (5.82), Proposition 5.18, zero-time or positive-time rate,
+or Theorem 1 follows from these theorems.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

@@ -6882,6 +6882,50 @@ equation (5.70), printed page 54; and equations (5.74)--(5.79), printed page
 The source has 79 lines and 3665 bytes, with one import, one public theorem,
 and no private declaration.  Exactly that theorem enters both registries.
 
+## Proposition 5.18 empty Penrose-fiber normalization freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579EmptyPenroseFiberNormalization.lean`.
+Its two direct imports, in lexical order, are the Penrose-fiber cumulant-
+representation boundary and the grand-canonical nonoverlap representation.
+Its public declarations, in source order, are
+
+- `Boltzmann.Main.equation579H0FilteredPenroseFiberGraphSum_eq_one_of_empty`;
+- `Boltzmann.Main.proposition518Equation579EmptyPenroseFiberCumulantNormalization_of_emptyCumulant`.
+
+The first statement freezes a pointwise equality for every `d`, `s`,
+dependency package, paper configuration, and `H0` whose value is empty.  The
+raw filtered Penrose-fiber graph sum is exactly one.  There is no sector cap,
+dimension premise, cumulant equation, initial-law match, aggregate
+representation, or empty-cumulant premise; positive `epsilon` and normalized
+initial density are already fields of the supplied records.
+
+The proof freezes the exact empty branch: `H1` and selected support are empty,
+reachability preservation makes the input graph empty, equation (5.20) makes
+every possible edge forbidden, and the unique empty output has multiplier
+one.  Empty retained and external factors are one, while the residual
+grand-canonical partition series cancels the inverse partition function.
+The result is pointwise and uses no contact-null relaxation.
+
+The second statement freezes exactly the additional hypothesis
+`hEmpty : Proposition325EmptyCumulant data`.  It combines `E_empty = 1` from
+equation (3.15) with the structural raw identity to construct the historical
+almost-everywhere
+`Proposition518Equation579EmptyPenroseFiberCumulantNormalization data`
+predicate.  It does not add that premise to the raw theorem.
+
+No nonempty termwise representation, aggregate-to-summand inference,
+aggregate inversion, all-target equation (5.79), equation (5.81), equation
+(5.82), Proposition 5.18, zero-time or positive-time rate, or Theorem 1 is
+frozen.  The source map is equations (5.76)--(5.79), printed page 55, and the
+empty convention in equation (3.15), printed page 34.
+
+Review evidence dated 2026-08-17 is SHA-256
+`61c0118a2a1980b59076d7f207bb6be9ddf3e227b8f67c75154a4ca3f4afc6ce`.
+The source has 475 lines and 21176 bytes, with two imports, two public
+theorems, and 13 private declarations.  Exactly the public two enter both
+registries in source order; the private declarations enter neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

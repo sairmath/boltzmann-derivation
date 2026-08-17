@@ -8384,3 +8384,48 @@ equation (5.70), printed page 54; and equations (5.74)--(5.79), printed page
 `335a248cea3a46f8962471a563716d3848e33fd545b2064808b10e3248f72aae`;
 the file has 79 lines and 3665 bytes, one direct import, one public theorem,
 and no private declaration.
+
+## Empty Penrose-fiber normalization assumptions
+
+`Proposition518Equation579EmptyPenroseFiberNormalization` directly imports,
+in lexical order, the Penrose-fiber cumulant-representation boundary and the
+grand-canonical nonoverlap representation.  Its two public theorems are
+`equation579H0FilteredPenroseFiberGraphSum_eq_one_of_empty` and
+`proposition518Equation579EmptyPenroseFiberCumulantNormalization_of_emptyCumulant`;
+all 13 graph, selection, forbidden-edge, multiplier, and partition mechanics
+are private and enter neither registry nor either public signature.
+
+The first theorem is pointwise for arbitrary `d`, `s`, dependency data,
+configuration `z`, and canonical carrier `H0` satisfying only `H0.1 = empty`.
+It has no sector-cap or dimension premise and assumes no equation-(3.15),
+equation-(3.16), initial-law match, aggregate representation, or cumulant
+normalization.  Positivity of `parameters.epsilon` and normalization of
+`data.initialOneParticleDensity` are already fields of the supplied records.
+
+Structurally, an empty candidate forces `H1` and the selected-edge support to
+be empty.  Reachability preservation forces the input graph to be empty,
+equation (5.20) makes every possible edge forbidden, and the unique empty
+output has multiplier one.  The empty tensor, external indicator, and
+retained-to-tail coverage product are one; the remaining grand-canonical
+series is the partition function, which cancels its inverse exactly.  Hence
+the raw filtered Penrose fiber is exactly one, with no almost-everywhere or
+contact-boundary qualification.
+
+The second theorem adds exactly
+`hEmpty : Proposition325EmptyCumulant data`.  It combines the raw pointwise
+identity with the equation-(3.15) convention `E_empty = 1` to construct the
+existing almost-everywhere
+`Proposition518Equation579EmptyPenroseFiberCumulantNormalization data`
+predicate.  The empty-cumulant premise belongs only to this historical
+cumulant-side bridge, not to the raw normalization.
+
+Neither theorem represents a nonempty `H0`, infers a summand identity from
+the all-`H0` aggregate, or inverts an aggregate equality.  The module proves
+no all-target or nonempty termwise equation (5.79), equations (5.81) or
+(5.82), Proposition 5.18, zero-time or positive-time rate, or Theorem 1.
+The source map is equations (5.76)--(5.79), printed page 55, together with
+the empty-cumulant convention in equation (3.15), printed page 34.  The
+authoritative source SHA-256 is
+`61c0118a2a1980b59076d7f207bb6be9ddf3e227b8f67c75154a4ca3f4afc6ce`;
+the file has 475 lines and 21176 bytes, two direct imports, two public
+theorems, and 13 private declarations.
