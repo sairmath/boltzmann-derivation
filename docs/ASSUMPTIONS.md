@@ -7341,3 +7341,39 @@ printed page 55; and only the pre-absorption route toward equations
 `a0954599e4471fef78bcd5f55bc606605b6a107d01baadef0a84a81ba9354232`
 and is 570 lines and 26022 bytes.  It has one direct import, six public
 declarations, and three private declarations.
+
+## The pre-absorption fixed-scale wrapper preserves dependent branch powers
+
+The two public theorems in
+`Proposition518Equation579H0SelectedForestPreAbsorptionThreshold` compose the
+selected-forest pre-absorption core with the corrected-coverage logarithmic-
+range threshold.  There are no private declarations.  Its direct imports are
+the production pre-absorption core followed by the spatial-density/log-range
+threshold module.
+
+Both theorems fix `d`, `L`, a finite `rho`, `2 <= d`, and `rho != top` before
+choosing the positive `epsilon0`.  Parameters, data, the logarithmic particle
+range, dependent retained carriers, and the supplied
+`AESpatialDensityBound` are quantified later.  The first theorem additionally
+takes equation (3.16) and exposes the real `f^A(0)` tensor; `h316` is absent
+from the aggregate theorem because that theorem remains in the corrected
+coefficient representation.
+
+The same `parameters.epsilon` feeds the equation-(5.80) coverage threshold,
+the corrected coverage coefficient, the selected-close factor, and the local-
+mass power.  The aggregate conclusion is obtained only by lifting every
+dependent `H1,F` branch through finite sums and retains the separate
+coverage and selected-edge exponents.
+
+No spatial-density premise is constructed.  No uniform exponent, output
+count, scalar absorption, rate, complete-integrand measurability or
+integrability, sum-integral interchange, full equation (5.79), printed
+equation (5.81), complete equation (5.82), Proposition 5.18, or Theorem 1 is
+proved.
+
+The source map is equation (3.16), printed page 34; equations (5.79)--(5.80),
+printed page 55; and the route toward equations (5.81)--(5.82), printed page
+56.  The source has SHA-256
+`2e94e71fbde19d5d04055f1f743e0243724d5f3405eab6a1aa31026398e6d747`
+and is 155 lines and 7678 bytes.  It has two direct imports, two public
+theorems, and no private declaration.

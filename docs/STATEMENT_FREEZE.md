@@ -5770,6 +5770,43 @@ The source is 570 lines and 26022 bytes, with one import, six public
 declarations, and three private declarations.  Exactly the six public names
 enter both registries in source order; the private helpers do not.
 
+## Proposition 5.18 fixed-scale selected-forest pre-absorption threshold
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestPreAbsorptionThreshold.lean`.
+Its direct imports, in order, are the production pre-absorption core and the
+spatial-density/log-range threshold module.
+
+The two public theorems, in source and registry order, are:
+
+- `Boltzmann.Main.exists_pos_lintegral_equation579H0FAZeroTensor_mul_coverage_mul_selectedClose_le_fixedScales`;
+- `Boltzmann.Main.exists_pos_equation579H0SelectedPreAbsorptionIntegralSum_le_mixedPowerSum_fixedScales`.
+
+Both signatures freeze `d`, `L`, `rho`, `2 <= d`, and `rho != top` before
+the existential positive `epsilon0`.  Parameters, data, logarithmic particle
+range, dependent carriers, and the supplied `AESpatialDensityBound` follow
+the threshold.  The first theorem alone freezes equation (3.16) because it
+exposes the literal real `f^A(0)` tensor.
+
+The same `parameters.epsilon` occurs in the threshold premise, corrected
+coverage coefficient, selected-close product, and local-mass factor.  The
+second theorem lifts only the termwise retained-branch bounds through the
+finite dependent sums and keeps the separate coverage and selected-edge
+exponents.
+
+No spatial-density bound, uniform exponent, output count, scalar absorption,
+rate, complete-integrand measurability or integrability, sum-integral
+interchange, full equation (5.79), printed equation (5.81), complete equation
+(5.82), Proposition 5.18, or Theorem 1 is frozen.
+
+The source map is equation (3.16), printed page 34; equations (5.79)--(5.80),
+printed page 55; and the route toward equations (5.81)--(5.82), printed page
+56.  Review evidence dated 2026-08-16 is SHA-256
+`2e94e71fbde19d5d04055f1f743e0243724d5f3405eab6a1aa31026398e6d747`.
+The source is 155 lines and 7678 bytes, with two imports, two public theorems,
+and no private declaration.  Both public names enter both registries in source
+order.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
