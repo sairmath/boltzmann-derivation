@@ -140,6 +140,7 @@ import Boltzmann.Molecule.InitialLinkBoundaryConvention
 import Boltzmann.Molecule.InitialLinkFactorBounds
 import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
 import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
+import Boltzmann.Molecule.Proposition325ExactRootFiberFormula
 import Boltzmann.Molecule.Proposition325GlobalFClassEnumerationObstruction
 import Boltzmann.Molecule.Proposition325InitialDensityBridge
 import Boltzmann.Molecule.Proposition325RetainedDensityTensorBridge
@@ -5432,3 +5433,12 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.proposition325FTruncationErrorL1Sum_eq_toExactRootFiber
 #print axioms Boltzmann.Molecule.proposition325TSignedSum_eq_toExactRootFiber
 #print axioms Boltzmann.Molecule.proposition325TErrorAbsoluteSum_eq_toExactRootFiber
+#print axioms Boltzmann.Molecule.Proposition325ExactRootFiberEquation316
+#print axioms Boltzmann.Molecule.Proposition325ExactRootFiberEquation317
+#print axioms Boltzmann.Molecule.Proposition325ExactRootFiberEquation318
+#print axioms Boltzmann.Molecule.Proposition325ExactRootFiberL1Finiteness
+#print axioms Boltzmann.Molecule.Proposition325ExactRootFiberEquation320
+#print axioms Boltzmann.Molecule.Proposition325ExactRootFiberFormulae
+#print axioms Boltzmann.Molecule.Proposition325ExactRootFiberExistence
+#print axioms Boltzmann.Molecule.Proposition325Formulae.toExactRootFiber
+#print axioms Boltzmann.Molecule.Proposition325Existence.toExactRootFiber
