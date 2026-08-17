@@ -6059,6 +6059,42 @@ The source is 97 lines and 4496 bytes, with two imports, one public theorem,
 and no private declaration.  The public name enters both registries exactly
 once.
 
+## Proposition 5.18 fixed-H0 selected-majorant integral seam
+
+The frozen source is
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedAggregateLIntegral.lean`.
+Its exact direct imports, in order, are
+`Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoverageCandidateBridge`
+and
+`Boltzmann.Estimates.Proposition518Equation579H0SelectedForestPreAbsorption`.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Estimates.lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_preAbsorptionIntegralSum`;
+- `Boltzmann.Estimates.lintegral_fAZeroComplementTensor_mul_abs_h0FilteredAmbientSeriesSum_le_preAbsorptionIntegralSum`.
+
+The signatures freeze equation (3.16) as an explicit premise, a literal fixed
+`H0`, the implementation specialization `H = H0`, the full ambient
+configuration, and the single `parameters.epsilon`.  Internally, the exact
+dependent branches over `H1`, certified `F`, and
+`h0Candidate F = H0` are measurable and are integrated through two finite
+`lintegral_finsetSum'` steps.  The exact full/local product-measure split and
+the mass-one complement tensor produce the first equality; the pointwise
+canonical-series absolute bound produces the second inequality.
+
+No outer `H0` sum, `2^s` loss, infinite sum--integral interchange,
+aggregate-to-termwise inference, finiteness, rate, cumulant representation,
+full equation (5.79), printed equation (5.81), complete equation (5.82),
+Proposition 5.18, or Theorem 1 is frozen.  The source map is equation (3.16),
+printed page 34, equations (5.79)--(5.80), printed page 55, and the corrected
+route toward equations (5.81)--(5.82), printed page 56.
+
+Review evidence dated 2026-08-16 is SHA-256
+`f3efe61c3e6d73400a63fada2a12808aae0d8615e661e82f5135488922df53a5`.
+The source has 977 lines and 43908 bytes, with two imports, two public
+theorems, and thirty-one private declarations.  Exactly the two public names
+enter both registries in source order; all private declarations remain absent.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

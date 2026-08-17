@@ -15933,3 +15933,46 @@ Its projected counts are 9,425 build jobs, 769 umbrella modules, 770
 trust-audited Lean files, a 769-module/1,452-internal-edge DAG, 4,961 axiom
 declarations, and 7,114 blueprint declarations.  These remain projections
 until the root-owned staged full verification.
+
+## 2026-08-16: integrate the corrected selected majorant at fixed H0
+
+The new Estimates source
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedAggregateLIntegral.lean`
+turns the existing finite sum of individual branch `lintegral` values into a
+literal aggregate integration theorem.  Its exact direct imports are the
+corrected coverage-candidate bridge followed by the selected-forest
+pre-absorption module.
+
+Private measurability lemmas retain every `H1`, certified output `F`, and
+dependent `h0Candidate F = H0` branch.  They justify exactly two finite
+`lintegral_finsetSum'` applications.  Under equation (3.16), the public
+identity then combines this local equality with the exact full/local
+product-measure split and the mass-one `data.fA 0` complement tensor:
+
+```text
+lintegral |fA-zero complement tensor * selected majorant|
+  = equation579H0SelectedPreAbsorptionIntegralSum data H0.
+```
+
+The second public theorem integrates the pointwise absolute bound for the
+canonical signed `H0` ambient series against that same complement tensor.
+The implementation explicitly takes `H = H0`, retains full ambient `z`, and
+uses one `parameters.epsilon` throughout.  No outer `H0` sum, coarse `2^s`
+factor, infinite sum--integral interchange, finiteness, rate, or cumulant
+representation is introduced.  Full equation (5.79), printed equation
+(5.81), complete equation (5.82), Proposition 5.18, and Theorem 1 remain
+downstream.
+
+The source map is equation (3.16), printed page 34, equations
+(5.79)--(5.80), printed page 55, and the corrected route toward equations
+(5.81)--(5.82), printed page 56.  The source SHA-256 is
+`f3efe61c3e6d73400a63fada2a12808aae0d8615e661e82f5135488922df53a5`;
+the file has 977 lines and 43908 bytes, two direct imports, two public
+theorems, and thirty-one private declarations.
+
+This pending exact-nine-path unstaged working-tree integration descends from
+clean verified commit `ecbeb74bf1def2449a35f81a96d83fdb18e7257d`.
+Its projected counts are 9,426 build jobs, 770 umbrella modules, 771
+trust-audited Lean files, a 770-module/1,454-internal-edge DAG, 4,963 axiom
+declarations, and 7,116 blueprint declarations.  These remain projections
+until the root-owned staged full verification.
