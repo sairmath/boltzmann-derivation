@@ -16130,3 +16130,40 @@ integration descends from clean verified commit
 axiom declarations, 7,127 blueprint declarations, English 16, and links 16
 files/11 local links.  They remain projections until the root-owned staged
 full verification.
+
+## 2026-08-16: selected forests reach the generated zero-time error
+
+Added
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestAllH0ZeroTimeRate.lean`.
+The first public theorem is a stronger structural seam: from the supplied
+initial/flow matches, equations (3.15), (3.18), the layer-zero match, equation
+(3.16), and sector bounds, it identifies the actual correlation gap with the
+literal layer-zero gap and applies the public correlation-error bridge.  It
+does not require `hEmpty`, a cumulant representation, or a density bound.
+
+Four rate theorems then add the missing inputs in stages.  The first retains
+the literal excluded-overlap mass, the second absorbs that mass using a
+strictly intermediate exponent and three thresholds at the same epsilon, the
+third consumes a stronger global concrete-signed representation, and the
+fourth derives the finite spatial-density cap from a supplied paper solution
+and Maxwellian estimate.  The representation is never constructed.
+
+The source map is equations (1.16) and (1.18), printed page 6, equations
+(3.15)--(3.16) and (3.18), printed page 34, equations (5.79)--(5.80), printed
+page 55, the corrected route toward equations (5.81)--(5.82), printed page
+56, and Step 5 on printed page 62.  No target positivity, uniform density
+threshold, positive-time result, aggregate-to-termwise inference, infinite
+sum--integral interchange, full equation (5.78), full equation (5.79),
+printed equation (5.81), complete equation (5.82), Proposition 5.18, `B0`, or
+Theorem 1 is claimed.
+
+The authoritative source SHA-256 is
+`756c54df039b54ee0404a228ba41737c0a5be55d6a5f08ab1de9729d2d9e113a`;
+the file has 425 lines and 21943 bytes, two imports, five public theorems, and
+no private declaration.  This pending exact-nine-path unstaged integration
+descends from clean verified commit
+`1e18a9ff316a6af83d0a4acf7942db544b66c742`.  Projected counts are build
+9,430, umbrella 774, trust 775, DAG 774 modules/1,462 internal edges, 4,979
+axiom declarations, 7,132 blueprint declarations, English 16, and links 16
+files/11 local links.  They remain projections until the root-owned staged
+full verification.

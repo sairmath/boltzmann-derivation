@@ -16,31 +16,30 @@ its older example.
 
 The current exact-nine-path staged integration descends directly
 from clean verified predecessor
-`c747669236eb17d9c7d299830128d70ee780ac87`
-(`Control the selected forest cumulant layer`).  It adds one source and its
+`1e18a9ff316a6af83d0a4acf7942db544b66c742`
+(`Derive the all-target selected forest rate`).  It adds one source and its
 umbrella import, updates both declaration registries and the four English
 ledgers, and updates this handoff.  The index contains exactly those nine
 paths, the working tree is clean, and no checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579H0SelectedForestAllH0Rate.lean`,
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestAllH0ZeroTimeRate.lean`,
 SHA-256
-`61e9d854553dac2f79a3d3245c09921f17f471ebad0def87eef814b7cb19f220`,
-206 lines and 10552 bytes.  Its exact direct imports, in order, are the
-all-target mixed-power module, the actual-cumulant integral module, and the
-fixed-scale pre-absorption threshold module.  It has three public theorems
-and no private declaration.  The public names enter both registries in source
-order.
+`756c54df039b54ee0404a228ba41737c0a5be55d6a5f08ab1de9729d2d9e113a`,
+425 lines and 21943 bytes.  Its exact direct imports, in order, are the
+Maxwellian excluded-overlap rate module and the all-target selected-forest
+rate module.  It has five public theorems and no private declaration.  The
+public names enter both registries in source order.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,429 build jobs;
-- 773 umbrella modules and 774 trust-audited Lean files;
-- a 773-module/1,460-internal-edge import DAG;
-- 4,974 axiom-audited declarations using only `Classical.choice`,
+- 9,430 build jobs;
+- 774 umbrella modules and 775 trust-audited Lean files;
+- a 774-module/1,462-internal-edge import DAG;
+- 4,979 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,127 blueprint declarations;
+- 7,132 blueprint declarations;
 - the English check on 16 files;
 - and the documentation-link check on 16 files and 11 local links.
 
@@ -52,30 +51,30 @@ second full verification merely to reproduce these measurements.
 
 ### Current Proposition-5.18 frontier
 
-The first public theorem intersects the fixed-scale per-target integration
-threshold with the all-nonempty-target mixed-power threshold.  The fixed
-dimension, scale, finite `rho`, dimension hypothesis, target exponent, and
-its strict upper bounds by `initialLinkUpsilon d` and `d` all precede the
-positive threshold.  Later parameters, data, logarithmically capped sector,
-and supplied AE spatial-density bound use one unchanged
-`parameters.epsilon`.  The result is the exact finite nonempty-`H0` sum with
-no `2^s` loss.
+The first public theorem is a representation-independent structural seam.  It
+uses the supplied initial/flow matches, equations (3.15), (3.18), the layer-
+zero match, equation (3.16), and sector bounds to identify the actual
+correlation gap with the literal layer-zero gap and then applies the public
+correlation-error bridge.  Its conclusion retains the literal excluded-
+overlap integral and requires neither `hEmpty`, a representation, nor a
+density cap.
 
-The second theorem composes this scalar bound with the actual-cumulant
-integral seam, retaining `hEmpty`, equation (3.16), and supplied forward
-representations at every nonempty target.  The third theorem replaces that
-family by the stronger global concrete-signed premise and derives the
-fixed-sector upper bound from the logarithmic cap.
+The remaining four theorems add the inputs in stages: a forward representation
+at every nonempty target and finite density cap; absorption of the overlap
+mass at the same epsilon; the stronger global concrete-signed representation;
+and finally a supplied paper solution with its equation-(1.16) Maxwellian
+bound.  The final theorem constructs the density cap but still does not
+construct the global representation.
 
-The source map is equations (3.15)--(3.16), printed page 34, equations
-(5.79)--(5.80), printed page 55, the corrected route toward equations
-(5.81)--(5.82), printed page 56, and the imported page-62 full/local product
-split and scalar absorber.  Positivity of the target exponent is not assumed,
-so decay is not asserted; the threshold depends on `rho`.  No declaration
-constructs a premise, reverses an aggregate bound, interchanges an infinite
-sum with an integral, or proves an excluded-overlap or zero-time estimate,
-full equation (5.78), full equation (5.79), printed equation (5.81), complete
-equation (5.82), Proposition 5.18, `B0`, or Theorem 1.
+The source map is equations (1.16) and (1.18), printed page 6, equations
+(3.15)--(3.16) and (3.18), printed page 34, equations (5.79)--(5.80), printed
+page 55, the corrected route toward equations (5.81)--(5.82), printed page
+56, and Step 5 on printed page 62.  Positivity of the target exponent is not
+assumed, so decay is not asserted; thresholds depend on the density data.  No
+declaration reverses an aggregate bound, interchanges an infinite sum with an
+integral, or proves a positive-time estimate, full equation (5.78), full
+equation (5.79), printed equation (5.81), complete equation (5.82),
+Proposition 5.18, `B0`, or Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
