@@ -16,38 +16,34 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`aee36b7cf63ef8dafd56abb6a183b24d06c5ce0d`
-(`Bound the raw aggregate cumulant rate`).  It adds one source and its umbrella
-import, updates both declaration registries and the four English ledgers, and
-updates this handoff.  The index contains exactly those nine paths, the
-working tree matches that index without unstaged drift, and no checkpoint
-commit exists.  The source passed its independent audit, and the root-owned
-unique full verification passed on this exact staged index.
+`1e06ee3c4c7fb95f3087d5efe77cff4003689e0f`
+(`Close the raw aggregate zero-time rate`).  It adds one source and its
+umbrella import, updates both declaration registries and the four English
+ledgers, and updates this handoff.  The index contains exactly those nine
+paths, the working tree matches that index without unstaged drift, and no
+checkpoint commit exists.  The source and dirty-tree audits passed, and the
+root-owned unique full verification passed on this exact staged index.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation579RawAggregateZeroTimeRate.lean`,
+`Boltzmann/Main/Proposition518Equation579RawAggregateZeroTimeBoundary.lean`,
 SHA-256
-`0b2d16fbb28718e05fa3b34263f48084781c0ba5e84f885e9e8a94d6b96bf52c`,
-279 lines and 14598 bytes.  Its three direct imports are the Maxwellian
-excluded-overlap logarithmic-rate module, the all-`H0` selected-forest
-zero-time-rate module, and the raw aggregate cumulant-rate module, in lexical
-order.  It has three public theorems and no private declaration.  Exactly the
-public three enter both registries in source order.
-The public API, in source order, is
-`exists_pos_correlationErrorL1_zero_le_epsilonPower_add_excludedOverlap_of_initialLaw_fixedScales`,
-`exists_pos_correlationErrorL1_zero_le_epsilonPower_of_initialLaw_fixedScales`,
-and
-`exists_pos_correlationErrorL1_zero_le_epsilonPower_of_initialLaw_of_paperSolution_maxwellianEssSupBound_of_cast_le_log_fixedScales`.
+`8229e06e3555118d727179438facdb6af61f5d1440f70e7a461932b1576df1c5`,
+125 lines and 5810 bytes.  Its two direct imports, in lexical order, are the
+raw aggregate zero-time-rate module and the zero-time correlation-boundary
+module.  It has one public theorem and two private scalar helpers.  Exactly
+the public theorem enters both registries; the private helpers enter neither.
+The public API is
+`exists_pos_zeroTimeCorrelationBound_of_initialLaw_of_paperSolution_maxwellianEssSupBound_fixedScales`.
 
 On this exact staged nine-path index, the root-owned unique full verification
 passed with:
 
-- 9,447 build jobs;
-- 791 umbrella modules and 792 trust-audited Lean files;
-- a 791-module/1,489-internal-edge import DAG;
-- 5,051 axiom-audited declarations using exactly the permitted trio
+- 9,448 build jobs;
+- 792 umbrella modules and 793 trust-audited Lean files;
+- a 792-module/1,491-internal-edge import DAG;
+- 5,052 axiom-audited declarations using the permitted trio
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,204 blueprint declarations;
+- 7,205 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
@@ -60,32 +56,26 @@ only this handoff and reruns only the generator, English, and link checks.
 
 ### Current Proposition-5.18 frontier
 
-The first new theorem applies the constructed raw aggregate layer-zero gap
-rate to the exact equation-(1.18) zero-time correlation-error bridge.  Under
-the standard premises `h315`, `h316`, `h318`, `hzero`, `hflow`, and
-`hinitial`, it retains exactly one literal hard-core excluded-overlap integral
-beside the requested power.  No `Proposition325EmptyCumulant`, `hEmpty`,
-individual `RepresentationAt`, or global `ConcreteSigned` premise appears.
+The new theorem packages the generated raw aggregate rate at the exact paper
+exponent as `ZeroTimeCorrelationBound`.  It fixes `d`, `L`, `beta`, and `A`,
+then `2 <= d` and `0 < beta`, before its positive threshold.  After `T`, the
+parameter and dependency records, and the fixed-scale conditions, it assumes
+the standard six premises `h315`, `h316`, `h318`, `hzero`, `hflow`, and
+`hinitial` in that order.  A supplied paper solution and the global equation-(1.16)
+`maxwellianEssSupBound beta A f T` complete the boundary.
 
-The second theorem chooses
-`sourceRate = (targetRate + min (initialLinkUpsilon d) d) / 2`.  The aggregate
-gap and the one overlap estimate use that same midpoint and the same
-`parameters.epsilon`; a `Fin 2` family with exactly two entries absorbs the
-two powers.  The overlap term is retained once, estimated once, and never
-duplicated.
-
-The third theorem derives the finite AE density cap
-`ENNReal.ofReal A * gaussianMass (2 * beta) d` from a supplied paper solution
-and the equation-(1.16) Maxwellian essential-supremum estimate.  It reaches
-the generated zero-time power endpoint with the same six structural and
-law/flow premises and no representation source.
+Two private helpers prove `paperTheta d < initialLinkUpsilon d` and
+`paperTheta d < d` under the dimension hypothesis.  No scalar rate premise is
+therefore exposed publicly.  No `B0` premise is needed for this zero-time
+wrapper because the global Maxwellian bound supplies the spatial-density cap;
+this makes no claim about the positive-time use of `B0` in Theorem 1.
 
 The source map is equations (1.16) and (1.18), printed page 6; equations
-(3.15), (3.16), and (3.18), printed page 34; equation (5.70), printed page
-54; the selected-forest route on printed pages 55--56; and Step 5 on printed
-page 62.  Positivity of `targetRate` is not assumed.  No termwise full
-equation (5.79), equation (5.81), complete equation (5.82), missing `B0`
-estimate, positive-time rate, full Proposition 5.18, or Theorem 1 follows.
+(3.15)--(3.18), printed page 34; Proposition 5.18 on printed pages 54--56;
+and the zero-time versus positive-time split on printed page 62.  No
+`Proposition325EmptyCumulant`, `hEmpty`, individual `RepresentationAt`, or
+global `ConcreteSigned` premise appears.  No positive-time estimate,
+Proposition 5.18 in full, or Theorem 1 follows.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

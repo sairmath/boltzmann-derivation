@@ -7030,6 +7030,51 @@ The source has 279 lines and 14598 bytes, with three imports, three public
 theorems, and no private declaration.  Exactly the public three enter both
 registries in source order.
 
+## Proposition 5.18 raw aggregate zero-time-boundary freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579RawAggregateZeroTimeBoundary.lean`.
+Its two direct imports, in lexical order, are the raw aggregate generated
+zero-time-rate module and the zero-time correlation-boundary module.  Its
+sole public declaration is
+
+- `Boltzmann.Main.exists_pos_zeroTimeCorrelationBound_of_initialLaw_of_paperSolution_maxwellianEssSupBound_fixedScales`.
+
+Two private scalar lemmas freeze the inequalities
+`paperTheta d < initialLinkUpsilon d` and
+`paperTheta d < d` under `2 <= d`.  They are implementation details and enter
+neither registry nor the public theorem signature.
+
+The statement freezes `d`, `L`, `beta`, and `A`, followed by `hd : 2 <= d`
+and `hbeta : 0 < beta`, before the positive epsilon threshold.  After the
+threshold it freezes `T` and `hT`, the parameter block with dimension
+compatibility, fixed `L`, and the unchanged epsilon smallness condition, then
+the dependency data, classes, integrals, initial law, and original flow.  The
+standard six premises are frozen in order as `h315`, `h316`, `h318`, `hzero`,
+`hflow`, and `hinitial`.
+
+The remaining premises are a supplied `PaperBoltzmannSolution` and the global
+equation-(1.16) `maxwellianEssSupBound beta A f T`.  The conclusion is exactly
+`ZeroTimeCorrelationBound parameters.epsilon` for the generated original
+flow and initial one-particle law.  It is uniform over the nonempty
+logarithmic sector range built into that predicate.
+
+No `B0`, `Proposition325EmptyCumulant`, `hEmpty`, individual
+`RepresentationAt`, or global `ConcreteSigned` premise is frozen.  The absent
+`B0` binder reflects only the Maxwellian-derived zero-time density cap; it
+does not weaken the positive-time hypotheses of Theorem 1.  No propagation
+in time, positive-time estimate, Proposition 5.18 in full, or Theorem 1 is
+frozen.
+
+The source map is equations (1.16) and (1.18), printed page 6; equations
+(3.15)--(3.18), printed page 34; Proposition 5.18 on printed pages 54--56;
+and the zero-time and positive-time branches visible on printed page 62.
+Review evidence dated 2026-08-17 is SHA-256
+`8229e06e3555118d727179438facdb6af61f5d1440f70e7a461932b1576df1c5`.
+The source has 125 lines and 5810 bytes, with two imports, one public theorem,
+and two private declarations.  Exactly the public theorem enters both
+registries; the private declarations enter neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

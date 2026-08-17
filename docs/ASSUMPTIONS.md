@@ -8559,3 +8559,49 @@ The authoritative source SHA-256 is
 the file has 279 lines and 14598 bytes, three direct imports, three public
 theorems, and no private declaration.  Exactly the public three enter both
 registries in source order.
+
+## Raw aggregate zero-time boundary assumptions
+
+`Proposition518Equation579RawAggregateZeroTimeBoundary` directly imports, in
+lexical order, `Proposition518Equation579RawAggregateZeroTimeRate` and
+`ZeroTimeCorrelationBoundary`.  Its sole public theorem is
+`exists_pos_zeroTimeCorrelationBound_of_initialLaw_of_paperSolution_maxwellianEssSupBound_fixedScales`.
+The two scalar comparison lemmas are private and enter neither registry nor
+the public signature.
+
+The theorem fixes `d`, `L`, `beta`, and `A`, followed by `hd : 2 <= d` and
+`hbeta : 0 < beta`, before choosing one positive `epsilon0`.  The first
+private lemma proves
+`paperTheta d < initialLinkUpsilon d` for every dimension.  The second proves
+`paperTheta d < d` from `hd`.  Thus the public theorem specializes the raw
+aggregate rate to the paper exponent without exposing either scalar
+inequality as an additional premise.
+
+After the threshold, the binders are exactly `T` and `hT`, then the parameter
+record with dimension compatibility, fixed `L`, and the same epsilon
+smallness condition, followed by the dependency data, class enumeration,
+integral realization, initial law, and original flow.  The standard six
+premises occur in order: `h315`, `h316`, `h318`, `hzero`, `hflow`, and
+`hinitial`.  A supplied `PaperBoltzmannSolution` and the global equation-(1.16)
+`maxwellianEssSupBound beta A f T` then yield
+`ZeroTimeCorrelationBound` for the generated original flow.
+
+No `B0` premise is consumed: the global Maxwellian estimate supplies the
+finite all-dimensional spatial-density cap used by the imported zero-time
+rate.  This is only a zero-time fact and does not remove the role of `B0` in
+the positive-time estimates or in Theorem 1.  The theorem assumes no
+`Proposition325EmptyCumulant`, `hEmpty`, individual `RepresentationAt`, or
+global `ConcreteSigned` representation.
+
+The source map is equations (1.16) and (1.18), printed page 6; equations
+(3.15)--(3.18), printed page 34; the initial cumulant route on
+printed pages 54--56; and the separation of the zero-time and positive-time
+branches on printed page 62.  The module does not construct the standard six premises,
+propagate the boundary to positive time, prove Proposition 5.18 in full, or
+prove Theorem 1.
+
+The authoritative source SHA-256 is
+`8229e06e3555118d727179438facdb6af61f5d1440f70e7a461932b1576df1c5`;
+the file has 125 lines and 5810 bytes, two direct imports, one public theorem,
+and two private declarations.  Exactly the public theorem enters both
+registries, while both private declarations remain absent.

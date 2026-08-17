@@ -16918,3 +16918,47 @@ Static integration checks project 9,447 build jobs, 791 umbrella modules,
 declarations, 7,204 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-17: package the raw-aggregate rate as the zero-time boundary
+
+Added
+`Boltzmann/Main/Proposition518Equation579RawAggregateZeroTimeBoundary.lean`.
+Its sole public theorem is
+`exists_pos_zeroTimeCorrelationBound_of_initialLaw_of_paperSolution_maxwellianEssSupBound_fixedScales`.
+Two private scalar lemmas establish the paper-rate inequalities and remain
+absent from both registries.
+
+The public theorem fixes `d`, `L`, `beta`, and `A`, followed by `2 <= d` and
+`0 < beta`, before selecting one positive epsilon threshold.  It then
+quantifies over `T` and `0 <= T`, the parameter block with dimension
+compatibility, fixed `L`, and the same epsilon smallness condition, then the
+dependency data, class enumeration, integral realization, initial law, and
+original flow.  The standard six premises appear in the exact order `h315`,
+`h316`, `h318`, `hzero`, `hflow`, and `hinitial`.
+
+A supplied `PaperBoltzmannSolution` and the global equation-(1.16)
+`maxwellianEssSupBound beta A f T` discharge the all-dimensional density
+input of the imported raw aggregate rate.  Specializing its exponent to
+`paperTheta d` gives the uniform generated `ZeroTimeCorrelationBound` for
+all nonempty sectors in the logarithmic range.
+
+The wrapper consumes no `B0`, `Proposition325EmptyCumulant`, `hEmpty`,
+individual `RepresentationAt`, or global `ConcreteSigned` premise.  The lack
+of a `B0` binder is specific to this Maxwellian-driven zero-time consequence;
+it does not construct positive-time contexts or estimates.  No positive-time
+rate, Proposition 5.18 in full, or Theorem 1 follows.
+
+The source map is equations (1.16) and (1.18), printed page 6; equations
+(3.15)--(3.18), printed page 34; the initial cumulant estimates on
+printed pages 54--56; and the zero-time versus positive-time split on
+printed page 62.  The source SHA-256 is
+`8229e06e3555118d727179438facdb6af61f5d1440f70e7a461932b1576df1c5`;
+the file has 125 lines and 5810 bytes, two direct imports, one public theorem,
+and two private declarations.  Exactly the public theorem enters both
+registries.
+
+Static integration checks project 9,448 build jobs, 792 umbrella modules,
+793 trust-audited Lean files, a 792-module/1,491-edge DAG, 5,052 axiom
+declarations, 7,205 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.
