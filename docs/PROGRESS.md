@@ -17829,3 +17829,51 @@ the same 9,462 build jobs, 806 umbrella modules, and 807 trust files, an
 806-module/1,547-edge DAG, 5,163 axiom declarations, 7,316 blueprint
 declarations, English 16, and links 16 files/11 local links.  These current
 values remain pending until the root-owned staged full verification.
+
+## 2026-08-17: add common Step-2 and terminal rate components
+
+Added `PageSixtyTwoCommonStepTwoRate.lean`.  Its seven public declarations
+name the exact positive-layer summand and budget, explicit aggregate and
+pointwise rate predicates, two sufficient scalar consumers, and the neutral
+Step-2 estimate consumer.  The carriers are exactly `Finset.Icc 1 ell` and
+`Finset.Icc (k + 1) ell`; the summand retains `tau^(Lambda_k / 10)`, and
+`commonLayerFactor` retains the factor `2` in the equation-(3.19) exponent.
+The page-62 shorthand omission is documented rather than promoted to a
+stronger theorem.
+
+Added the independent `PageSixtyTwoCommonTerminalRate.lean`.  Its eight
+public declarations name the exact terminal one-particle gap, mass bound,
+Step-3 budget, Step-5 budget, and four monotonicity/terminal-threshold
+consumers.  The gap keeps the closed unit-position-ball volume, Gaussian mass
+at the terminal weight, and terminal epsilon power.  Step 3 is exactly
+`s * massBound^(s - 1) * gap`; Step 5 keeps `s^2`, `ofReal A`,
+`(pi / (2 * beta))^(d / 2)`, `epsilon^d`, and the Euclidean ball-volume
+constant.  Its two monotonicity theorems compare the budgets with their
+terminal-cap instances along `s <= A_L`; its two threshold theorems then
+propagate explicitly supplied terminal bounds.
+
+Both sources are all-dimensional, import neither one another nor a legacy
+rate module, and have no private declaration.  They introduce no Formulae
+package, reverse representation, aggregate-to-termwise inference, omitted
+threshold, final allocation, absorption, high-dimensional remainder bound,
+Proposition 5.18 result, or Theorem 1 conclusion.  The next allocation layer
+may depend on both sources and the common final closure, but must supply the
+Step-4 component and exact decomposition/componentwise hypotheses directly.
+
+The Step-2 source is frozen at SHA-256
+`3fa52841d27d835108faa41059713392c79280353e23394d74a8c672ed56f604`
+(145 lines, 6826 bytes, five imports, seven public declarations).  The
+terminal source is frozen at SHA-256
+`3bee5b1f49a17f9caa9e1225ee864e27ebe6d9960590e4a189e9616336392f76`
+(143 lines, 6539 bytes, three imports, eight public declarations).  Their
+fifteen public names enter both registries exactly once in source order.
+
+Clean verified predecessor `3da60e2b5d35c55bd1a0fd2d0e43956058cfb132` has
+actual counts 9,462 build jobs, 806 umbrella modules, 807 trust files, an
+806-module/1,547-edge DAG, 5,163 axiom declarations, 7,316 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+ten-path static integration projects 9,464 build jobs, 808 umbrella modules,
+809 trust files, an 808-module/1,555-edge DAG, 5,178 axiom declarations,
+7,331 blueprint declarations, English 16, and links 16 files/11 local links.
+These current values remain pending until the root-owned staged full
+verification.

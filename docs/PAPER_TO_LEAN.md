@@ -6992,3 +6992,39 @@ build, umbrella, and trust counts, an 806-module/1,547-edge DAG, 5,163 axiom
 declarations, 7,316 blueprint declarations, English 16, and links 16 files/11
 local links.  These current values remain pending until the root-owned staged
 full verification.
+
+### Representation-neutral Step-2 and terminal rate components
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Equations (3.18)--(3.19), printed page 34; equation (6.4) in Proposition 6.2, printed page 61; Step 2, printed page 62 | `Boltzmann.Estimates.commonStepTwoLayerSummand`, `Boltzmann.Estimates.commonStepTwoLayerBudget`, `Boltzmann.Estimates.CommonStepTwoClosureAtRate`, `Boltzmann.Estimates.CommonStepTwoPointwiseThresholdAtRate`, `Boltzmann.Estimates.commonStepTwoClosureAtRate_of_pointwiseThreshold`, `Boltzmann.Estimates.commonStepTwoLayerBudget_le_epsilonPower_of_uniform`, `Boltzmann.Estimates.RepresentationNeutralMainEstimates.layerErrorNorm_le_epsilonPower_of_commonStepTwoClosure` | Freezes the positive-layer carrier `Finset.Icc 1 ell`, the future product carrier `Finset.Icc (k + 1) ell`, and `tau^(Lambda_k / 10)`.  The product uses `commonLayerFactor`, including the equation-(3.19) factor `2` omitted from the page-62 shorthand.  Pointwise and uniform thresholds are explicit sufficient premises, never consequences extracted from the aggregate budget. |
+| Equation (1.18), printed page 6; equation (3.15), printed page 34; Proposition 5.16, printed page 49; Proposition 6.1, printed page 61; Steps 3--4, printed page 62 | `Boltzmann.Estimates.commonFinalOneParticleGap`, `Boltzmann.Estimates.commonFinalMassBound`, `Boltzmann.Estimates.commonFinalStepThreeBudget`, `Boltzmann.Estimates.commonFinalStepThreeBudget_mono_to_terminal`, `Boltzmann.Estimates.commonFinalStepThreeBudget_le_epsilonPower_of_terminal` | Freezes the closed-unit-position-ball volume times the Gaussian mass at the terminal weight and the exact epsilon power, the mass bound `1 + gap`, and `s * massBound^(s - 1) * gap`.  The monotonicity theorem compares with the terminal-cap instance along `s <= A_L`; the threshold theorem then propagates an explicitly supplied terminal bound. |
+| Step 5, printed page 62 | `Boltzmann.Estimates.commonFinalStepFiveBudget`, `Boltzmann.Estimates.commonFinalStepFiveBudget_mono_to_terminal`, `Boltzmann.Estimates.commonFinalStepFiveBudget_le_epsilonPower_of_terminal` | Freezes `s^2 * ((ofReal A * ofReal ((pi / (2 * beta))^(d / 2))) * ((ofReal epsilon)^d * euclideanBallVolumeConstant d))`.  The monotonicity theorem compares with the terminal-cap instance along `s <= A_L`; the threshold theorem then propagates an explicitly supplied terminal bound. |
+
+Both modules depend only on the common representation boundary and are
+all-dimensional.  They do not import one another or a legacy rate module.
+They construct no omitted epsilon threshold, final allocation, absorption,
+high-dimensional remainder estimate, Formulae package, enumeration, reverse
+representation map, aggregate-to-termwise implication, Proposition 5.18
+result, or Theorem 1 conclusion.  A later common allocation layer may import
+both modules and the common final closure, but must state the Step-4 component
+and exact budget decomposition and componentwise premises explicitly.
+
+`Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean` has SHA-256
+`3fa52841d27d835108faa41059713392c79280353e23394d74a8c672ed56f604`,
+145 lines and 6826 bytes, five lexical direct-owner imports, seven public
+declarations, and no private declaration.
+`Boltzmann/Estimates/PageSixtyTwoCommonTerminalRate.lean` has SHA-256
+`3bee5b1f49a17f9caa9e1225ee864e27ebe6d9960590e4a189e9616336392f76`,
+143 lines and 6539 bytes, three lexical direct-owner imports, eight public
+declarations, and no private declaration.  The fifteen names enter both
+registries once, Step 2 first and each source internally in source order.
+
+Clean verified predecessor `3da60e2b5d35c55bd1a0fd2d0e43956058cfb132` has
+actual counts 9,462 build jobs, 806 umbrella modules, 807 trust files, an
+806-module/1,547-edge DAG, 5,163 axiom declarations, 7,316 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,464 build jobs, 808 umbrella modules, 809 trust files,
+an 808-module/1,555-edge DAG, 5,178 axiom declarations, 7,331 blueprint
+declarations, English 16, and links 16 files/11 local links.  These current
+values remain pending until the root-owned staged full verification.

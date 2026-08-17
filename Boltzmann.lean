@@ -29,6 +29,8 @@ import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoCommonRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
+import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate
+import Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate
 import Boltzmann.Estimates.PageSixtyTwoCorrelationError
 import Boltzmann.Estimates.PageSixtyTwoFinalAssembly
 import Boltzmann.Estimates.PageSixtyTwoFinalRateAbsorption
