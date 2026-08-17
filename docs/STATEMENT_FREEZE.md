@@ -6791,6 +6791,56 @@ The source has 1222 lines and 55845 bytes, with one import, one public theorem,
 and 26 private declarations.  Exactly that theorem enters both registries;
 the private helpers enter neither.
 
+## Proposition 5.18 aggregate initial-series construction freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579AggregateInitialSeries.lean`.  Its
+two direct imports, in lexical order, are the fixed-`n` inclusion-exclusion
+identity and the aggregate initial-series boundary.  Its sole public
+declaration is
+
+- `Boltzmann.Main.proposition518Equation579AggregateInitialSeriesIdentity`.
+
+The public signature freezes exactly
+`h316 : Proposition325Equation316 data classes integrals` and
+`hinitial : data.MatchesInitialLaw initial`, concluding the existing
+`Proposition518Equation579AggregateInitialSeriesIdentity data initial`
+predicate.  It freezes no `h315`, `h318`, layer-zero truncation match, or
+original-flow match.
+
+At each fixed `n`, the construction freezes the complete finite sum over every
+`H1`, the exact real grand-canonical weight, and one unchanged
+`parameters.epsilon` in the correlation rescaling, activity, coverage,
+nonoverlap, and initial-sector factors.  It proves pointwise native
+fixed-sector finiteness before recovering the `ENNReal` value from its real
+form.
+
+The particle-number assembly freezes coefficient summability, the legal
+finite-`H1`/real-`tsum` exchange, a countable almost-everywhere intersection,
+termwise nonnegativity, and `ENNReal.ofReal_tsum_of_nonneg`.  The final
+measure-preserving coordinate transport remains almost everywhere.  No
+infinite sum/integral interchange and no pointwise contact equality are
+frozen.
+
+The previously isolated source boundary is therefore inhabited on exactly its
+capped sectors, while the proof's analytic identity is uniform in `s`.  No
+individual `H0` statement or aggregate-to-termwise reversal is frozen.  The
+raw aggregate cumulant representation is not frozen by this theorem alone;
+it still requires combining with the existing conditional iff and its
+additional inputs.
+
+No empty-cumulant normalization, locality, factor-through or cross-sector
+coherence, all-paper-forest range, unconditional full equation (5.79),
+equation (5.81), equation (5.82), Proposition 5.18, zero-time estimate or
+rate, or Theorem 1 is frozen.  The source map is equation (3.16), printed
+page 34, and equations (5.74)--(5.79), printed page 55.
+
+Review evidence dated 2026-08-17 is SHA-256
+`e6c39cfa3ccd1b540a1ba92a077ba7cd4c9e4e06055e15c95f5f403ec62d6238`.
+The source has 726 lines and 33257 bytes, with two imports, one public theorem,
+and 20 private declarations.  Exactly that theorem enters both registries;
+the private helpers enter neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

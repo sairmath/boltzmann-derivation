@@ -8285,3 +8285,58 @@ source SHA-256 is
 `69e9a1ca5a8adaa136b33b73bd2ef5989f582f884dc3a805e5e3ea7182bb00a7`;
 the file has 1222 lines and 55845 bytes, one direct import, one public theorem,
 and 26 private declarations.
+
+## Aggregate initial-series source construction assumptions
+
+`Proposition518Equation579AggregateInitialSeries` directly imports the
+fixed-`n` inclusion-exclusion theorem and the aggregate initial-series
+boundary, in lexical order.  Its sole public theorem is
+`proposition518Equation579AggregateInitialSeriesIdentity`; all 20 fixed-sector,
+summability, native-finiteness, tensor, and coordinate-transport mechanics are
+private and enter neither registry nor the public signature.
+
+The theorem assumes exactly equation (3.16), as
+`Proposition325Equation316 data classes integrals`, and
+`data.MatchesInitialLaw initial`.  These identify the visible `f^A(0)` tensor
+with the normalized density used by the fixed-`n` coefficient and then with
+the separately supplied initial law.  No equation-(3.15) or (3.18), layer-zero
+truncation match, or original-flow match is a premise.
+
+For every fixed `n`, the private certificate multiplies the complete finite
+sum over every `H1 : PaperLabelSubset s` by the exact real grand-canonical
+weight.  The correlation rescaling, activity, coverage factors, full
+nonoverlap indicator, and initial sector density all retain the same
+`parameters.epsilon`.  Pointwise finiteness of the visible initial-density
+product, the normalized tail bound, and positive-diameter activity prove that
+the complete native `ENNReal` fixed-sector value is not top before
+`ENNReal.ofReal_toReal` recovers it.
+
+The existing coefficient summability justifies commuting the countable real
+`tsum` with the finite `H1` sum.  A countable almost-everywhere intersection
+retains every fixed-`n` identity at one visible configuration.  Termwise
+nonnegativity and `ENNReal.ofReal_tsum_of_nonneg` then recover the native
+initial factorial series, and the measure-preserving paper/`Fin` equivalence
+transports the final equality back to the coordinates of the boundary
+predicate.  No infinite sum is interchanged with an integral.
+
+Consequently, the previously isolated
+`Proposition518Equation579AggregateInitialSeriesIdentity data initial`
+boundary is now constructed on every capped carrier in its definition; the
+underlying analytic identity is proved for every `s`.  The conclusion remains
+aggregate-only and almost everywhere, and exact-contact equality remains
+unclaimed.
+
+This theorem does not assume `h315`, `h318`, `hzero`, or `hflow`.  It does not
+infer an individual `H0` identity or reverse an aggregate equality termwise.
+It does not by itself prove the raw aggregate cumulant representation; that
+requires separately combining this result with the existing conditional iff.
+It supplies no empty-cumulant normalization, locality, factor-through or
+cross-sector theorem, all-paper-forest range, unconditional full equation
+(5.79), equation (5.81), equation (5.82), Proposition 5.18, zero-time estimate
+or rate, or Theorem 1.
+
+The source map is equation (3.16), printed page 34, and equations
+(5.74)--(5.79), printed page 55.  The authoritative source SHA-256 is
+`e6c39cfa3ccd1b540a1ba92a077ba7cd4c9e4e06055e15c95f5f403ec62d6238`;
+the file has 726 lines and 33257 bytes, two direct imports, one public theorem,
+and 20 private declarations.
