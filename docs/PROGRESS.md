@@ -16052,3 +16052,44 @@ the projected build, umbrella, trust, and DAG counts remain 9,427, 771, 772,
 and 771 modules/1,455 internal edges.  The projected registry counts are
 4,968 axiom declarations and 7,121 blueprint declarations.  These remain
 projections until the root-owned staged full verification.
+
+## 2026-08-16: actual cumulants enter the finite selected-forest integral sum
+
+Added
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestCumulantIntegral.lean`.
+Its exact two imports are the selected-aggregate `lintegral` module followed
+by the tensor-ambient cumulant representation bridge.  Its three public
+theorems first bound one represented nonempty target, then bound the actual
+layer-zero gap by the finite sum over all nonempty targets, and finally obtain
+the required family from the stronger global concrete-signed premise.  Three
+private helpers derive `data.fA 0` measurability from equation (3.16), package
+the self-`H0` selected-majorant measurability, and perform the finite
+`lintegral_finsetSum'` identity.
+
+The construction keeps full ambient `z`, makes the explicit implementation
+choice `H = H0`, and uses one unchanged `parameters.epsilon` throughout the
+canonical series, selected majorant, and exact dependent branch sum.  It uses
+`RepresentationAt` only in the forward almost-everywhere direction; the
+concrete-signed adapter keeps its stronger all-sector, all-target boundary
+and the explicit upper-sector hypothesis.  The empty-target convention and
+equation (3.16) remain premises.
+
+This maps equations (3.15)--(3.16), printed page 34, equations
+(5.79)--(5.80), printed page 55, the corrected route toward equations
+(5.81)--(5.82), printed page 56, and the imported page-62 full/local product
+split.  It does not construct a representation, reverse an aggregate bound,
+interchange an infinite sum with an integral, compress the finite target sum,
+or prove finiteness, a threshold, a rate, a zero-time or excluded-overlap
+bound, full equation (5.79), printed equation (5.81), complete equation
+(5.82), Proposition 5.18, `B0`, or Theorem 1.
+
+The authoritative source SHA-256 is
+`b4295ec6ba560a846900c05958ab7d622f987ce83606adf2f862f74595bb1efa`;
+the file has 249 lines and 11739 bytes, two direct imports, three public
+theorems, and three private declarations.  This pending exact-nine-path
+unstaged integration descends from clean verified commit
+`35be5f9ac6409da6939c742697be13b0e1d8bf1c`.  Projected verification counts
+are build 9,428, umbrella 772, trust 773, DAG 772 modules/1,457 internal
+edges, 4,971 axiom declarations, 7,124 blueprint declarations, English 16,
+and documentation links 16 files/11 local links.  They remain projections
+until the root-owned staged full verification.

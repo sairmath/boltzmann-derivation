@@ -5827,3 +5827,32 @@ equation (5.82), cumulant representation, Proposition 5.18, or Theorem 1 is
 claimed.  The source SHA-256 is
 `1b4a0b1a4cd1b2a26c3f46042fdb9317a655c3e92001e7eddd04c9b28979c326`;
 the file has 652 lines and 30633 bytes.
+
+### Actual cumulant integration through the selected-forest majorant
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (3.15)--(3.16), printed page 34, and equations (5.79)--(5.80), printed page 55 | `Boltzmann.Main.lintegral_fAZeroComplementTensor_mul_abs_cumulant_le_preAbsorptionIntegralSum` | Uses a supplied forward nonempty-target `RepresentationAt`, the explicit self-carrier choice `H = H0`, and equation (3.16) to bound the full-configuration actual cumulant integral by the exact finite retained-branch integral sum. |
+| Equation (3.15), printed page 34, toward equations (5.81)--(5.82), printed page 56 | `Boltzmann.Main.layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum` | Uses the exact empty-target convention, supplied representations for every nonempty `H0`, and measurable selected majorants to move the finite target sum through `lintegral` without a caller measurability premise. |
+| Same route, with the stronger concrete-signed boundary | `Boltzmann.Main.layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_concreteSigned` | Projects one globally quantified concrete-signed premise to all nonempty targets in the fixed sector; the upper-sector bound remains explicit. |
+
+Every target retains full ambient `z`, the literal restriction to `H0`, the
+same `parameters.epsilon`, and the exact dependent `H1`, certified-output,
+and `h0Candidate = H0` carriers inherited by the selected majorant.  The
+page-62 full/local product split and equation-(3.16) normalization identify
+the target integrals with the committed pre-absorption sums.  The outer sum
+is exactly over `Finset.univ.filter H0.Nonempty`, so no target-cardinality
+factor is introduced.
+
+The representation direction is actual cumulant almost everywhere equal to
+the canonical ambient series; no converse or representation inhabitant is
+proved.  There is no aggregate-to-termwise inference, infinite
+sum--integral interchange, scalar compression, finiteness, epsilon threshold,
+rate, excluded-overlap or zero-time estimate, full equation (5.79), printed
+equation (5.81), complete equation (5.82), Proposition 5.18, `B0` estimate,
+or Theorem 1.  The source
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestCumulantIntegral.lean`
+has SHA-256
+`b4295ec6ba560a846900c05958ab7d622f987ce83606adf2f862f74595bb1efa`,
+249 lines and 11739 bytes, two direct imports, three public theorems, and
+three private declarations.

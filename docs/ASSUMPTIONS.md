@@ -7640,3 +7640,38 @@ The frozen source SHA-256 is
 `1b4a0b1a4cd1b2a26c3f46042fdb9317a655c3e92001e7eddd04c9b28979c326`;
 the file has 652 lines and 30633 bytes, one direct import, four public
 theorems, and nine private helpers.
+
+## Actual cumulant integration through the selected-forest majorant
+
+`Proposition518Equation579H0SelectedForestCumulantIntegral` has exact direct
+imports, in order, the selected-aggregate `lintegral` module and the canonical
+tensor-ambient representation bridge.  It has three public theorems and three
+private measurability and finite-sum helpers.
+
+At one fixed nonempty target, the first theorem assumes equation (3.16) and a
+forward `RepresentationAt` identity.  It makes the explicit Lean choice
+`H = H0`, keeps the full ambient configuration and the same
+`parameters.epsilon`, and bounds the actual restricted cumulant integral by
+`equation579H0SelectedPreAbsorptionIntegralSum`.  The second theorem also
+assumes the exact empty-cumulant convention and a representation at every
+nonempty target.  The committed selected-majorant measurability theorem
+justifies `lintegral_finsetSum'`, so its result is the finite sum of the exact
+target integral sums without a caller-supplied measurability hypothesis.  The
+third theorem obtains that family from the stronger globally quantified
+concrete-signed representation and an explicit upper-sector bound `s <= A 0`.
+
+Nothing constructs the empty convention, equation (3.16), either
+representation, or any selected-forest data.  No aggregate estimate is
+reversed to obtain a termwise statement, and there is no infinite
+sum--integral interchange, `2^s` loss, scalar compression, finiteness,
+threshold, rate, zero-time correlation estimate, excluded-overlap estimate,
+full equation (5.79), printed equation (5.81), complete equation (5.82),
+Proposition 5.18, `B0` estimate, or Theorem 1.
+
+The source map is equations (3.15)--(3.16), printed page 34, equations
+(5.79)--(5.80), printed page 55, the corrected route toward equations
+(5.81)--(5.82), printed page 56, and the imported page-62 full/local product
+split.  The authoritative source SHA-256 is
+`b4295ec6ba560a846900c05958ab7d622f987ce83606adf2f862f74595bb1efa`;
+the file has 249 lines and 11739 bytes, two direct imports, three public
+theorems, and three private declarations.

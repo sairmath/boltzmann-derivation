@@ -6137,6 +6137,49 @@ The source has 652 lines and 30633 bytes, one import, four public theorems,
 and nine private helpers.  Exactly the public four enter both registries in
 source order; all private helpers remain absent.
 
+## Proposition 5.18 actual cumulant selected-forest integral seam
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation579H0SelectedForestCumulantIntegral.lean`,
+with exact direct imports, in order,
+`Boltzmann.Estimates.Proposition518Equation579H0SelectedAggregateLIntegral`
+and
+`Boltzmann.Main.Proposition518Equation579H0TensorAmbientSeriesCumulantRepresentationBridge`.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Main.lintegral_fAZeroComplementTensor_mul_abs_cumulant_le_preAbsorptionIntegralSum`;
+- `Boltzmann.Main.layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum`;
+- `Boltzmann.Main.layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_concreteSigned`.
+
+The first signature freezes equation (3.16), a literal `H0`, and a supplied
+nonempty `RepresentationAt`.  Its carrier is the full
+`PaperConfiguration d s`, while the cumulant is evaluated after restriction
+to `H0`; the canonical coefficient makes the explicit Lean specialization
+`H = H0`.  The second signature freezes the empty-cumulant convention,
+equation (3.16), and a forward representation at every nonempty target.  Its
+right side is exactly the finite `Finset.univ.filter Nonempty` sum of
+`equation579H0SelectedPreAbsorptionIntegralSum`.  The third replaces that
+family by the stronger global concrete-signed premise and an explicit
+`s <= parameters.A 0` hypothesis.  The same `parameters.epsilon` and exact
+dependent branch carriers are preserved throughout.
+
+No representation, empty convention, equation-(3.16) witness, or forest
+data is constructed.  No termwise statement is inferred from an aggregate,
+and no infinite sum--integral interchange, target-cardinality loss, scalar
+compression, finiteness, rate, threshold, excluded-overlap or zero-time
+bound, full equation (5.79), printed equation (5.81), complete equation
+(5.82), Proposition 5.18, `B0`, or Theorem 1 is frozen.  The source map is
+equations (3.15)--(3.16), printed page 34, equations (5.79)--(5.80), printed
+page 55, the corrected route toward equations (5.81)--(5.82), printed page
+56, and the imported page-62 full/local product split.
+
+Review evidence dated 2026-08-16 is SHA-256
+`b4295ec6ba560a846900c05958ab7d622f987ce83606adf2f862f74595bb1efa`.
+The source has 249 lines and 11739 bytes, with two imports, three public
+theorems, and three private declarations.  Exactly the public three enter
+both registries in source order; all private declarations remain absent.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
