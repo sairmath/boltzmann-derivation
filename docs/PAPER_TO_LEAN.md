@@ -6358,3 +6358,39 @@ SHA-256
 279 lines and 14598 bytes, three direct imports, three public theorems, and no
 private declarations.  Exactly the public three enter both registries in
 source order.
+
+### Raw aggregate paper-rate zero-time boundary
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (1.16) and (1.18), printed page 6; equations (3.15)--(3.18), printed page 34; Proposition 5.18 on printed pages 54--56; and the zero-time branch separated from the positive-time assembly on printed page 62 | `Boltzmann.Main.exists_pos_zeroTimeCorrelationBound_of_initialLaw_of_paperSolution_maxwellianEssSupBound_fixedScales` | Specializes the generated raw-aggregate zero-time rate to `paperTheta d` and packages the result as `ZeroTimeCorrelationBound`.  It assumes the standard six structural and law/flow premises, a paper solution, and the global equation-(1.16) Maxwellian bound. |
+
+The theorem fixes `d`, `L`, `beta`, and `A`, then `2 <= d` and `0 < beta`,
+before its positive threshold.  After that threshold it quantifies over `T`
+and `0 <= T`, the parameter block with dimension compatibility, fixed `L`,
+and the same epsilon smallness condition, then the dependency package,
+classes, integrals, initial law, and original flow.  The premises `h315`,
+`h316`, `h318`, `hzero`, `hflow`, and `hinitial` occur in that order, followed
+by the paper solution and the global
+`maxwellianEssSupBound beta A f T`.  The conclusion is the uniform
+`ZeroTimeCorrelationBound` over every nonempty logarithmic-range sector.
+
+Two private scalar lemmas prove
+`paperTheta d < initialLinkUpsilon d` and, under `2 <= d`,
+`paperTheta d < d`.  They discharge the exponent side conditions internally
+and do not enter either registry.
+
+No `B0` premise is required for this zero-time wrapper because the global
+Maxwellian estimate constructs the finite spatial-density cap.  The statement
+does not claim that `B0` is unnecessary for the positive-time argument.  It
+contains no `Proposition325EmptyCumulant`, `hEmpty`, individual
+`RepresentationAt`, or global `ConcreteSigned` premise and proves no
+positive-time estimate, Proposition 5.18 in full, or Theorem 1.
+
+The source
+`Boltzmann/Main/Proposition518Equation579RawAggregateZeroTimeBoundary.lean`
+has SHA-256
+`8229e06e3555118d727179438facdb6af61f5d1440f70e7a461932b1576df1c5`,
+125 lines and 5810 bytes, two direct imports, one public theorem, and two
+private declarations.  Exactly the public theorem enters both registries;
+the private declarations enter neither.
