@@ -14,64 +14,64 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-nine-path staged integration descends directly from the
+The current exact-eight-path staged integration descends directly from the
 clean verified predecessor
-`0366c7e745afd87428af8309cac55b08f6c594f7`
-(`Lift selected branch sums to ambient integrals`).  The authoritative source
-and its eight standard integration companions form an exact staged verified
-checkpoint.  No current checkpoint commit exists.
+`728c4f9e3b52867dadacafd3d66e03b95a4e5df5`
+(`Collapse selected forest targets exactly`).  It updates one existing source,
+both declaration registries, the four English ledgers, and this handoff.  No
+module is added, so the existing umbrella import remains byte-identical and
+exact once.  The index contains exactly these eight paths, the working tree is
+clean, and no current checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestAllH0MixedPower.lean`,
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedAggregateLIntegral.lean`,
 SHA-256
-`1b4a0b1a4cd1b2a26c3f46042fdb9317a655c3e92001e7eddd04c9b28979c326`,
-652 lines and 30633 bytes.  Its sole direct import is the selected-forest
-mixed-power-rate module.  It has four public theorems and nine private
-helpers.  The public four enter both registries exactly once and in source
-order; no private helper enters either registry.
+`28f5c2edd91072d0a597b9d6d041c265f1aae528b17175c86d6c6cfcb42b7852`,
+1003 lines and 45230 bytes.  Its two direct imports remain the corrected
+coverage-candidate bridge followed by selected-forest pre-absorption.  It has
+three public theorems and thirty-one private declarations.  The new
+measurability theorem enters both registries before the two unchanged integral
+endpoints; no private declaration enters either registry.
 
-On this exact staged nine-path index, the root-owned unique full verification
+On this exact staged eight-path index, the root-owned unique full verification
 passed with:
 
 - 9,427 build jobs;
 - 771 umbrella modules and 772 trust-audited Lean files;
 - a 771-module/1,455-internal-edge import DAG;
-- 4,967 axiom-audited declarations using only
+- 4,968 axiom-audited declarations using only
   `Classical.choice`, `Quot.sound`, and `propext`;
-- 7,120 blueprint declarations;
+- 7,121 blueprint declarations;
 - the English check on 16 files;
-- the documentation-link check on 16 files and 11 local links;
-- the expected gate-9 skip because `Boltzmann/Examples.lean` is absent;
-- and the clean generated/dependency gate 10.
+- and the documentation-link check on 16 files and 11 local links.
 
 These are authoritative measurements from the unique full verification on
-this exact staged index, not projections or predecessor counts.  Do not run a
-second full verification merely to reproduce them.
+this exact staged index, not projections or predecessor counts.  Gate 9
+performed the expected skip because `Boltzmann/Examples.lean` is absent, and
+gate 10 was clean.  Do not run a second full verification merely to reproduce
+them.
 
 ### Current Proposition-5.18 frontier
 
-In the explicit Lean unordered realization, each certified output has one
-canonical `h0Candidate`.  Summing its literal equality with `H0` over the
-finite carrier of nonempty targets therefore collapses exactly to
-`h0Candidate.Nonempty`; it does not introduce a coarse `2^s` target
-factor.  The resulting dependent `H1,F` mixed-power sum has the same
-weighted-outer control, with separate terms for nonempty `H1` and for the
-selected-edge contribution when `H1` is empty.
+The new public theorem states that the complete corrected selected majorant
+with the explicit implementation choice `H = H0` is measurable on the full
+`PaperConfiguration d s` carrier.  It reuses the private local coefficient,
+tail-`lintegral`, selected-close, dependent finite-sum, and exact restriction
+proofs.  It uses the same `parameters.epsilon` as the existing branch
+construction and requires neither `Proposition325Equation316` nor
+`H0.1.Nonempty`.
 
-The terminal theorem fixes `d`, finite `rho`, and a target below both
-`initialLinkUpsilon d` and `d` before choosing one positive threshold.
-Later parameters, data, and logarithmically capped `s` use the same
-`parameters.epsilon`.  The threshold depends on `rho`, and positivity of
-the target is not assumed.
+This is the reusable input needed to move a downstream finite outer sum over
+nonempty targets through `lintegral_finsetSum'`.  The theorem itself forms no
+outer sum and changes neither existing fixed-`H0` integral endpoint.  The
+source map remains equation (3.16), printed page 34, equations
+(5.79)--(5.80), printed page 55, and the corrected route toward equations
+(5.81)--(5.82), printed page 56.
 
-The source map is the outer regrouping in equation (5.78) and retained
-relation in equation (5.79), printed page 55, the corrected route toward
-equations (5.81)--(5.82), printed page 56, and the imported page-62 scalar
-absorber.  The result is specific to the Lean unordered implementation and
-does not identify its range with all paper forests.  It sums only nonempty
-`H0`, so full printed equation (5.78) is not proved.  There is no actual
-branch-integral or integral-sum control, sum--integral interchange, full
-equation (5.79), complete equation (5.82), cumulant representation,
+There is no infinite sum--integral interchange, aggregate-to-termwise
+inference, integrability or finiteness assertion, spatial-density or coverage
+construction, epsilon threshold, decay rate, cumulant representation, full
+equation (5.79), printed equation (5.81), complete equation (5.82),
 Proposition 5.18, or Theorem 1.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)

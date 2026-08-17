@@ -27,19 +27,22 @@ events.  These facts justify two applications of `lintegral_finsetSum'` to
 the finite dependent sums over `H1` and certified outputs.  Thus the literal
 local aggregate integrates exactly to the already public
 `equation579H0SelectedPreAbsorptionIntegralSum`; there is no
-aggregate-to-termwise inference.
+aggregate-to-termwise inference.  The full-configuration self-carrier
+selected majorant is also exposed as measurable, so a downstream finite
+outer sum over targets can use `lintegral_finsetSum'` without rebuilding the
+local branch analysis.
 
-The public full-configuration identity then uses the exact product-measure
+The public full-configuration integral identity uses the exact product-measure
 split `lintegral_cumulantTerm_eq`.  The complement density has mass one by
 equation (3.16), while the selected majorant factors exactly through
-`restrictPaperConfiguration H0`.  The second public theorem applies the
+`restrictPaperConfiguration H0`.  The signed-series public bound applies the
 existing pointwise absolute bound from the canonical signed `H0` ambient
 series to that selected majorant.  These are integration seams toward the
 corrected route around equations (5.81)--(5.82), printed on page 56.
 
 ## Representation boundary and nonclaims
 
-Both public statements concern one fixed `H0`; there is no outer sum over
+All three public statements concern one fixed `H0`; there is no outer sum over
 `H0` and no coarse `2^s` loss.  They preserve the full ambient
 configuration on the signed-series side and do not claim that the series
 itself factors through `H0`.  Only its corrected selected majorant is
@@ -889,6 +892,29 @@ private theorem local_lintegral_outerTensor_mul_selectedAggregate_eq_integralSum
     _ = equation579H0SelectedPreAbsorptionIntegralSum data H0 :=
       local_lintegral_selectedAggregate_eq_preAbsorptionIntegralSum_native
         data H0
+
+/-- The complete self-carrier selected majorant is measurable on the full
+paper-configuration carrier.  This public seam exposes the exact fact needed
+to integrate a downstream finite outer sum over targets; it requires neither
+nonemptiness of `H0` nor equation (3.16). -/
+theorem measurable_equation579H0RestrictedSelectedMajorant_self
+    {d s : ℕ} {parameters : Proposition325Parameters}
+    (data : Proposition325Dependencies d parameters)
+    (H0 : PaperLabelSubset s) :
+    Measurable (fun z : PaperConfiguration d s ↦
+      equation579H0RestrictedSelectedMajorant
+        data H0 H0 (fun _ h ↦ h) z) := by
+  have heq : (fun z : PaperConfiguration d s ↦
+      equation579H0RestrictedSelectedMajorant
+        data H0 H0 (fun _ h ↦ h) z) =
+      fun z ↦ localEquation579H0SelectedAggregateRealIntegrand
+        data H0 (restrictPaperConfiguration H0 z) := by
+    funext z
+    exact (local_selectedAggregateReal_eq_selectedMajorant_restrict
+      data H0 z).symm
+  rw [heq]
+  exact (local_measurable_selectedAggregateReal data H0).comp
+    (measurable_restrictPaperConfiguration H0)
 
 /-- Clean theorem-facing form of the exact product-measure identity: the
 existing full-configuration selected majorant factors through `H0`, and its

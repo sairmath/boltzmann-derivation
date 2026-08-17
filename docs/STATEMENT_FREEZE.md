@@ -6070,17 +6070,21 @@ and
 
 Its public declarations, in source order, are
 
+- `Boltzmann.Estimates.measurable_equation579H0RestrictedSelectedMajorant_self`;
 - `Boltzmann.Estimates.lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_preAbsorptionIntegralSum`;
 - `Boltzmann.Estimates.lintegral_fAZeroComplementTensor_mul_abs_h0FilteredAmbientSeriesSum_le_preAbsorptionIntegralSum`.
 
-The signatures freeze equation (3.16) as an explicit premise, a literal fixed
-`H0`, the implementation specialization `H = H0`, the full ambient
-configuration, and the single `parameters.epsilon`.  Internally, the exact
-dependent branches over `H1`, certified `F`, and
+The measurability signature freezes a literal fixed `H0`, the implementation
+specialization `H = H0`, the full ambient configuration, and the single
+`parameters.epsilon`; it requires neither equation (3.16) nor nonemptiness of
+`H0`.  The two integral signatures additionally freeze equation (3.16) as an
+explicit premise.  Internally, the exact dependent branches over `H1`,
+certified `F`, and
 `h0Candidate F = H0` are measurable and are integrated through two finite
 `lintegral_finsetSum'` steps.  The exact full/local product-measure split and
-the mass-one complement tensor produce the first equality; the pointwise
-canonical-series absolute bound produces the second inequality.
+the mass-one complement tensor produce the integral equality; the pointwise
+canonical-series absolute bound produces the signed-series integral
+inequality.
 
 No outer `H0` sum, `2^s` loss, infinite sum--integral interchange,
 aggregate-to-termwise inference, finiteness, rate, cumulant representation,
@@ -6090,9 +6094,9 @@ printed page 34, equations (5.79)--(5.80), printed page 55, and the corrected
 route toward equations (5.81)--(5.82), printed page 56.
 
 Review evidence dated 2026-08-16 is SHA-256
-`f3efe61c3e6d73400a63fada2a12808aae0d8615e661e82f5135488922df53a5`.
-The source has 977 lines and 43908 bytes, with two imports, two public
-theorems, and thirty-one private declarations.  Exactly the two public names
+`28f5c2edd91072d0a597b9d6d041c265f1aae528b17175c86d6c6cfcb42b7852`.
+The source has 1003 lines and 45230 bytes, with two imports, three public
+theorems, and thirty-one private declarations.  Exactly the three public names
 enter both registries in source order; all private declarations remain absent.
 
 ## Proposition 5.18 nonempty-H0 mixed-power collapse

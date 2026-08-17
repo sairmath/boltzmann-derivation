@@ -16017,3 +16017,38 @@ Its projected counts are 9,427 build jobs, 771 umbrella modules, 772
 trust-audited Lean files, a 771-module/1,455-internal-edge DAG, 4,967 axiom
 declarations, and 7,120 blueprint declarations.  These remain projections
 until the root-owned staged full verification.
+
+## 2026-08-16: expose the selected-majorant measurability seam
+
+The existing Estimates source
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedAggregateLIntegral.lean`
+now exports
+`measurable_equation579H0RestrictedSelectedMajorant_self` before its two
+unchanged integral endpoints.  The theorem packages the already proved
+private local-aggregate measurability and exact restriction rewrite on the
+full `PaperConfiguration d s` carrier.  It specializes the independent tensor
+carrier to `H = H0` and uses the source's single `parameters.epsilon`, but
+requires neither equation (3.16) nor `H0.1.Nonempty`.
+
+This is the exact reusable input needed by a downstream finite outer-target
+application of `lintegral_finsetSum'`.  It does not itself form that sum,
+interchange an infinite sum and an integral, or add any outer-`H0`, cumulant,
+integrability, finiteness, threshold, or rate conclusion.  The source map
+remains equation (3.16), printed page 34, equations (5.79)--(5.80), printed
+page 55, and the corrected route toward equations (5.81)--(5.82), printed
+page 56.  Full equation (5.79), printed equation (5.81), complete equation
+(5.82), Proposition 5.18, and Theorem 1 remain downstream.
+
+The authoritative source SHA-256 is
+`28f5c2edd91072d0a597b9d6d041c265f1aae528b17175c86d6c6cfcb42b7852`;
+the file has 1003 lines and 45230 bytes, two direct imports, three public
+theorems, and thirty-one private declarations.  The existing umbrella import
+remains exact once; the new public name is inserted first in both registries.
+
+This pending exact-eight-path unstaged working-tree integration descends from
+clean verified commit `728c4f9e3b52867dadacafd3d66e03b95a4e5df5`
+(`Collapse selected forest targets exactly`).  Because no module was added,
+the projected build, umbrella, trust, and DAG counts remain 9,427, 771, 772,
+and 771 modules/1,455 internal edges.  The projected registry counts are
+4,968 axiom declarations and 7,121 blueprint declarations.  These remain
+projections until the root-owned staged full verification.
