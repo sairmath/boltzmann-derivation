@@ -9117,3 +9117,50 @@ enter both registries once in source order.  Static integration projects
 blueprint declarations, the English check on 16 files, and the link check on
 16 files and 11 local links.  These counts remain pending until the root-owned
 staged full verification.
+
+## Representation-neutral Proposition-3.25 layer-error assumptions
+
+`Proposition325CommonLayerErrorIteration` keeps the page-62 layer recursion
+on `MainEstimateCommonContext`.  Its five lexical direct imports record the
+owners of the abstract legacy iteration, the common-context equivalence, the
+neutral Section-6 bundle, equation (3.19) and its configuration/norm carriers,
+and the two neutral decomposition predicates.  Transitive exposure is not
+used as the public ownership boundary.
+
+Printed page 34 supplies the zero-time identity and positive-layer split in
+equation (3.18), followed by the second-error estimate (3.19).  The one-step
+core assumes exactly the positive split and (3.19), together with the explicit
+`AEMeasurable` premise needed for the `L1` triangle inequality.  The closed
+sum additionally assumes the zero-time total-error identity.  It retains
+`1 <= s`, `s <= A_0`, `s <= A_ell` at every used layer, and `ell <= L`; none
+of these ranges is inferred or exchanged.
+
+The total-error norm, first-error norm, and amplification factor have three
+explicit `rfl` bridges to the older legacy-context definitions.  Equation
+(3.19) on printed page 34 has exponent
+`-2(d-1) Lambda_ell^2 A_ell`, while the Step-2 shorthand on printed page 62
+omits the factor `2`.  The common factor preserves the printed equation
+(3.19), which is the estimate being iterated.
+
+`RepresentationNeutralMainEstimates.layerErrorNorm_le_sum` consumes only the
+neutral bundle's initial total-error identity, positive-layer split, and
+equation-(3.19) field.  The exact symbolic sum is the stage immediately before
+the page-61 first-error bound (6.4) is substituted on page 62.  No complete
+legacy or exact-root-fiber formula package appears in a new recursion wrapper.
+
+The module makes no reverse representation map, formula-package
+reconstruction or equivalence, and no aggregate-to-termwise inference.  It
+proves no first-error estimate, substitution of (6.4), rate, Proposition 5.18
+result, final-time result, or Theorem 1 result.
+
+The authoritative source
+`Boltzmann/Estimates/Proposition325CommonLayerErrorIteration.lean` has
+SHA-256
+`5aace0544bc093a5347bdbe599999f8959acc2ca66ec9606dc32dc0212cb4324`,
+199 lines and 8792 bytes, five direct imports, nine public declarations, and
+one private theorem.  Exactly the nine public declarations enter both
+registries once in source order; the private theorem enters neither.  Static
+integration projects 9,457 build jobs, 801 umbrella modules, 802 trust files,
+an 801-module/1,509-edge import DAG, 5,149 axiom declarations, 7,302 blueprint
+declarations, English 16, and links 16 files/11 local links.  These counts
+remain pending until the root-owned staged full verification.

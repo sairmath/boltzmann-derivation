@@ -7632,6 +7632,72 @@ projects 9,456 build jobs, 800 umbrella modules, 801 trust files, an
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until the root-owned staged full verification.
 
+## Representation-neutral Proposition-3.25 layer-error freeze
+
+The frozen source is
+`Boltzmann/Estimates/Proposition325CommonLayerErrorIteration.lean`.  Its five
+direct imports, in lexical order, are
+`Boltzmann.Estimates.LayerErrorIteration`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+`Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates`,
+`Boltzmann.Molecule.CumulantFormula`, and
+`Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView`.  They
+record the direct owners of the abstract iteration and legacy quantities, the
+common-context equivalence, the neutral Section-6 bundle, equation (3.19) and
+its carriers, and the neutral decomposition predicates.  Its nine public
+declarations, in source order, are
+
+- `Boltzmann.Estimates.commonLayerErrorNorm`;
+- `Boltzmann.Estimates.commonLayerErrorOneNorm`;
+- `Boltzmann.Estimates.commonLayerFactor`;
+- `Boltzmann.Estimates.commonLayerErrorNorm_legacy_eq`;
+- `Boltzmann.Estimates.commonLayerErrorOneNorm_legacy_eq`;
+- `Boltzmann.Estimates.commonLayerFactor_legacy_eq`;
+- `Boltzmann.Estimates.commonLayerErrorNorm_recursion`;
+- `Boltzmann.Estimates.commonLayerErrorNorm_le_sum`;
+- `Boltzmann.Estimates.RepresentationNeutralMainEstimates.layerErrorNorm_le_sum`.
+
+The sole private theorem is
+`Boltzmann.Estimates.commonLayerErrorNorm_le_add`; it is absent from both
+registries.  The three quantity definitions freeze the total-error and
+first-error paper-configuration `L1` norms and the exact equation-(3.19)
+factor.  The three legacy bridges are definitional `rfl` statements through
+`mainEstimateContextEquivCommonLegacy`; they freeze no equivalence between
+legacy and exact enumeration premises.
+
+The recursion theorem freezes the explicit first-error `AEMeasurable`
+premise, `Proposition325PositiveLayerTotalErrorSplit ctx.data`,
+`Proposition325Equation319 ctx.data`, `1 <= s`, `1 <= ell <= L`, and
+`s <= A_ell`.  The closed sum additionally freezes
+`Proposition325InitialTotalErrorZero ctx.data`, `s <= A_0`, and the dependent
+cap `s <= A_ell` at every layer up to `L`.  The bundle method obtains exactly
+these three Proposition-3.25 clauses from a supplied
+`RepresentationNeutralMainEstimates ctx`; it does not accept a complete
+formula package.
+
+The source map is equations (3.18)--(3.19) on printed page 34, equation (6.4)
+on printed page 61, and Step 2 on printed page 62.  The amplification exponent
+is frozen as `-2(d-1) Lambda_ell^2 A_ell` from equation (3.19).  The page-62
+shorthand omits the factor `2`; no equality with that shortened display is
+frozen.  The closed theorem ends at the symbolic sum before the separate
+first-error estimate (6.4) is substituted.
+
+No complete legacy or exact-root-fiber Formulae wrapper, reverse package map,
+formula reconstruction, representation equivalence, aggregate-to-termwise
+inference, first-error estimate, rate, Proposition 5.18 result, final-time
+assembly, allowed-dependency conclusion, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`5aace0544bc093a5347bdbe599999f8959acc2ca66ec9606dc32dc0212cb4324`.
+The source has 199 lines and 8792 bytes, with five direct imports, nine public
+declarations, and one private theorem.  The source and independent final-byte
+audits passed.  Exactly the public declarations enter both registries once in
+source order.  Static integration projects 9,457 build jobs, 801 umbrella
+modules, 802 trust files, an 801-module/1,509-edge DAG, 5,149 axiom
+declarations, 7,302 blueprint declarations, English 16, and links 16 files/11
+local links.  These values remain pending until the root-owned staged full
+verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

@@ -6757,3 +6757,36 @@ umbrella modules, 801 trust files, an 800-module/1,504-edge import DAG, 5,140
 axiom declarations, 7,293 blueprint declarations, English 16, and links 16
 files/11 local links.  These counts remain pending until the root-owned staged
 full verification.
+
+### Representation-neutral Proposition-3.25 layer-error iteration
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Error decomposition (3.18) and second-error estimate (3.19), printed page 34 | `Boltzmann.Estimates.commonLayerErrorNorm`, `commonLayerErrorOneNorm`, `commonLayerFactor`, `commonLayerErrorNorm_recursion` | Keeps the paper-configuration `L1` carriers, the positive-layer split, every particle/layer cap, and the exponent `-2(d-1) Lambda_ell^2 A_ell`.  Measurability remains an explicit premise. |
+| Zero-time clause of (3.18), printed page 34, and the Step-2 iteration, printed page 62 | `Boltzmann.Estimates.commonLayerErrorNorm_le_sum`, `Boltzmann.Estimates.RepresentationNeutralMainEstimates.layerErrorNorm_le_sum` | Iterates from the exact zero identity to the symbolic sum and consumes only the three required neutral Proposition-3.25 clauses.  It stops before substituting equation (6.4). |
+| Legacy context compatibility | `Boltzmann.Estimates.commonLayerErrorNorm_legacy_eq`, `commonLayerErrorOneNorm_legacy_eq`, `commonLayerFactor_legacy_eq` | Three `rfl` bridges preserve the older quantities without adding a full-Formulae wrapper or asserting a legacy/exact enumeration equivalence. |
+
+Equation (6.4) on printed page 61 bounds the first error and is substituted
+only after the iteration in the paper.  The page-62 shorthand writes an
+exponent without the factor `2`, unlike equation (3.19).  The Lean iteration
+uses the factor `2` from (3.19) and does not assert that the two displays are
+equal.
+
+The new public core requires exactly the positive split and equation (3.19),
+and the closed form additionally requires the zero-time identity.  The
+neutral bundle method projects those fields without reconstructing a complete
+legacy or exact-root-fiber formula package.  There is no reverse package map,
+aggregate-to-termwise inference, first-error substitution, analytic rate,
+Proposition 5.18 result, final assembly, or Theorem 1 result.
+
+The source
+`Boltzmann/Estimates/Proposition325CommonLayerErrorIteration.lean` has
+SHA-256
+`5aace0544bc093a5347bdbe599999f8959acc2ca66ec9606dc32dc0212cb4324`,
+199 lines and 8792 bytes, five direct imports, nine public declarations, and
+one private theorem.  The nine public names enter each registry exactly once
+in source order; the helper remains private.  Static integration projects
+9,457 build jobs, 801 umbrella modules, 802 trust files, an
+801-module/1,509-edge import DAG, 5,149 axiom declarations, 7,302 blueprint
+declarations, English 16, and links 16 files/11 local links.  These counts
+remain pending until the root-owned staged full verification.
