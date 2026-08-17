@@ -5707,3 +5707,43 @@ is frozen at 247 lines and 10419 bytes with SHA-256
 Its exact direct imports, in order, are `PageSixtyTwoStepFiveLogRate` and
 `PageSixtyTwoFinalRateAbsorption`.  It has one public theorem and one private
 helper; only the public name enters both registries.
+
+### Selected-forest mixed-power epsilon rate
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| The retained `H1,F` powers in equations (5.77)--(5.80), printed page 55 | `Boltzmann.Estimates.equation579H0SelectedPreAbsorptionMixedPowerSum_le_weightedOuter` | Preserves the literal nonempty `H0`, dependent certified-output carrier, selected forest, and exact retained filter while bounding the mixed sum by its weighted outer generating function. |
+| The corrected rate step toward equations (5.81)--(5.82), printed page 56, using the page-62 scalar absorbers | `Boltzmann.Estimates.exists_pos_equation579H0SelectedPreAbsorptionMixedPowerSum_le_epsilonPower` | Fixes positive `d`, finite `rho`, and a target below both branch exponents before choosing one threshold; every later weight and the conclusion use the same parameter epsilon. |
+
+The first theorem explicitly bridges the coverage representation
+
+```text
+ofReal (epsilon^(initialLinkUpsilon d * |H1|))
+  = ofReal (epsilon^initialLinkUpsilon d)^|H1|.
+```
+
+The second explicitly bridges
+
+```text
+ofReal (epsilon^(d : Real)) = ofReal(epsilon)^d
+```
+
+before invoking the page-62 logarithmic-square scalar endpoint.  For
+nonempty `H0`, the exact mixed retained sum is eventually bounded by
+`ofReal (parameters.epsilon^targetRate)` under
+`s <= |log parameters.epsilon|`.  Parameters, dependencies, `s`, and `H0`
+all occur after the existential threshold.
+
+No aggregate identity is used to infer a termwise fact.  No positivity of
+`targetRate`, construction of `rho` or a spatial-density bound, actual
+integral-sum estimate, sum--integral interchange, uniform-in-`rho` threshold,
+complete equation (5.82), Proposition 5.18, or Theorem 1 is asserted.
+
+The source
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedForestMixedPowerRate.lean`
+is frozen at 218 lines and 9980 bytes with SHA-256
+`9d976f57cd0b7faf80349534d6add0e8ff10738164607cb968e0eac42a8daf6f`.
+Its exact direct imports, in order, are the selected-forest mixed-power
+compression, selected-forest pre-absorption, and weighted outer
+logarithmic-square absorption modules.  It has two public and two private
+theorems; exactly the two public names enter both registries in source order.
