@@ -7569,7 +7569,7 @@ and no private declaration.
 `Proposition518Equation579H0SelectedAggregateLIntegral` closes the finite
 sum--integral seam at one literal `H0`.  Its exact direct imports, in order,
 are the corrected coverage-candidate bridge and the selected-forest
-pre-absorption module.  It has two public theorems and thirty-one private
+pre-absorption module.  It has three public theorems and thirty-one private
 declarations.
 
 The private proof establishes measurability of the corrected local external
@@ -7578,16 +7578,22 @@ countable coverage `tsum`, the selected-close product, and each exact
 `H1,F,h0Candidate F = H0` branch.  Two applications of
 `lintegral_finsetSum'` identify the integral of the literal finite aggregate
 with `equation579H0SelectedPreAbsorptionIntegralSum`; no aggregate bound is
-reversed.
+reversed.  The first public theorem,
+`measurable_equation579H0RestrictedSelectedMajorant_self`, exposes
+measurability of the complete self-carrier selected majorant on
+`PaperConfiguration d s`.  It needs neither equation (3.16) nor nonemptiness
+of `H0`, and lets downstream finite outer target sums reuse the private branch
+analysis.
 
 Under the explicit equation-(3.16) premise, the complement tensor built from
 `data.fA 0` has absolute one-particle mass one.  The public identity combines
 that normalization with the exact `H0`/complement product-measure split and
-the fact that the selected majorant factors through restriction.  The second
+the fact that the selected majorant factors through restriction.  The third
 theorem multiplies the existing pointwise absolute canonical-series bound by
-the same complement tensor and integrates it.  Both statements make the
-implementation choice `H = H0`, retain full ambient `z`, and use the same
-`parameters.epsilon` in the corrected coefficient and selected-close factor.
+the same complement tensor and integrates it.  All three public statements
+make the implementation choice `H = H0`, retain full ambient `z`, and use the
+same `parameters.epsilon` in the corrected coefficient and selected-close
+factor.
 
 There is no outer `H0` sum, `2^s` loss, infinite sum--integral interchange,
 finiteness or decay assertion, cumulant representation, full equation (5.79),
@@ -7595,8 +7601,8 @@ printed equation (5.81), complete equation (5.82), Proposition 5.18, or
 Theorem 1.  The source map is equation (3.16), printed page 34, equations
 (5.79)--(5.80), printed page 55, and the corrected route toward equations
 (5.81)--(5.82), printed page 56.  The frozen source SHA-256 is
-`f3efe61c3e6d73400a63fada2a12808aae0d8615e661e82f5135488922df53a5`;
-it has 977 lines and 43908 bytes.
+`28f5c2edd91072d0a597b9d6d041c265f1aae528b17175c86d6c6cfcb42b7852`;
+it has 1003 lines and 45230 bytes.
 
 ## The nonempty-H0 mixed-power sum collapses through the canonical target
 

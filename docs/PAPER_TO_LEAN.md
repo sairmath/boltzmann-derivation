@@ -5779,6 +5779,7 @@ no private declaration; the public name enters both registries exactly once.
 
 | Paper source | Lean declaration | Exact status |
 |---|---|---|
+| Measurability infrastructure for the corrected route around equations (5.79)--(5.80), printed page 55 | `Boltzmann.Estimates.measurable_equation579H0RestrictedSelectedMajorant_self` | Exposes the full-`PaperConfiguration` self-`H0` selected majorant as measurable, without equation (3.16) or a nonempty-target premise, for downstream finite outer-target integration. |
 | Equation (3.16), printed page 34, and equations (5.79)--(5.80), printed page 55 | `Boltzmann.Estimates.lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_preAbsorptionIntegralSum` | Uses the equation-(3.16) mass-one identity and the exact full/local product-measure split to identify the full-z complement-tensor integral of the corrected selected majorant with the finite dependent branch-integral sum. |
 | Corrected route from equations (5.79)--(5.80), printed page 55, toward equations (5.81)--(5.82), printed page 56 | `Boltzmann.Estimates.lintegral_fAZeroComplementTensor_mul_abs_h0FilteredAmbientSeriesSum_le_preAbsorptionIntegralSum` | Applies the pointwise absolute canonical-series bound to the same normalized selected majorant, preserving full ambient z and the single parameter epsilon. |
 
@@ -5787,18 +5788,19 @@ keeps its literal `H1`, certified output `F`, and exact
 `h0Candidate F = H0` filter.  Measurability of the corrected coverage series
 and selected-close product justifies the two finite `lintegral_finsetSum'`
 steps; it is not an infinite sum--integral interchange or an
-aggregate-to-termwise inference.
+aggregate-to-termwise inference.  The first public theorem packages the
+resulting self-carrier majorant measurability for reuse in a finite outer sum.
 
 The source
 `Boltzmann/Estimates/Proposition518Equation579H0SelectedAggregateLIntegral.lean`
 has exact direct imports, in order, the corrected coverage-candidate bridge
-and selected-forest pre-absorption module.  Its two public theorems enter both
+and selected-forest pre-absorption module.  Its three public theorems enter both
 registries in source order; all thirty-one private declarations remain absent.
 No outer `H0` sum, finiteness, rate, cumulant representation, full equation
 (5.79), printed equation (5.81), complete equation (5.82), Proposition 5.18,
 or Theorem 1 is claimed.  The source SHA-256 is
-`f3efe61c3e6d73400a63fada2a12808aae0d8615e661e82f5135488922df53a5`;
-the file has 977 lines and 43908 bytes.
+`28f5c2edd91072d0a597b9d6d041c265f1aae528b17175c86d6c6cfcb42b7852`;
+the file has 1003 lines and 45230 bytes.
 
 ### Nonempty-H0 mixed-power collapse
 
