@@ -6747,6 +6747,50 @@ The source has 228 lines and 11526 bytes, with two imports, four public
 declarations, and one private theorem.  Exactly the public four enter both
 registries in source order; the private helper enters neither.
 
+## Proposition 5.18 fixed-`n` equations-(5.76)--(5.77) freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation576FixedNInclusionExclusion.lean`.
+Its sole direct import is the layer-zero aggregate finite algebra.  Its sole
+public declaration is
+
+- `Boltzmann.Main.equation579FixedNH1TailIntegralSum_ae_eq_fullNonoverlapIntegral`.
+
+For arbitrary fixed `d`, `s`, and `n`, the statement freezes the assumptions
+`0 < epsilon` and `f0 : OneParticleProbabilityDensity d`.  Its left side is
+the exact finite sum over every `H1 : PaperLabelSubset s`, retaining the
+external indicator, exact sign, equation-(5.77) complement possible-edge
+product, and fixed-`n` retained-tail coverage integral.  One unchanged
+`epsilon` occurs in every external, complement, tail-coverage, and endpoint
+nonoverlap factor.
+
+The proof freezes a legal finite-sum/tail-integral interchange: every Boolean
+tail integrand is measurable and dominated by the integrable normalized
+product density before the finite sum is moved inside.  Each tail scalar is
+the exact real form of the nonnegative integral over the closed tail
+nonoverlap domain; it is not replaced by an abstract coefficient.
+
+The conclusion is frozen only almost everywhere in the visible configuration.
+Strict separation is substituted for closed nonoverlap solely off the
+positive-diameter contact-null sets and through the measure-preserving
+head/tail split.  No pointwise contact equality is frozen.  The endpoint
+returns to the closed convention and is the unrestricted tail integral of
+`nonoverlapIndicator d (s + n) epsilon (appendConfiguration z zTail)`, with
+all head--head, tail--tail, and head--tail pairs.
+
+This freezes only equations (5.76)--(5.77), printed page 55, at one fixed
+`n`.  It freezes no sum over `n`, factorial or grand-canonical weight, initial
+law, equation (3.16), `H0` sum, raw aggregate, individual cumulant
+representation, or all-forest formula.  No unconditional full equation
+(5.79), equation (5.81), equation (5.82), Proposition 5.18, zero-time
+estimate, quantitative rate, or Theorem 1 is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`69e9a1ca5a8adaa136b33b73bd2ef5989f582f884dc3a805e5e3ea7182bb00a7`.
+The source has 1222 lines and 55845 bytes, with one import, one public theorem,
+and 26 private declarations.  Exactly that theorem enters both registries;
+the private helpers enter neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
