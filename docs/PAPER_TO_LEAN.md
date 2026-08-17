@@ -7028,3 +7028,31 @@ integration projects 9,464 build jobs, 808 umbrella modules, 809 trust files,
 an 808-module/1,555-edge DAG, 5,178 axiom declarations, 7,331 blueprint
 declarations, English 16, and links 16 files/11 local links.  These current
 values remain pending until the root-owned staged full verification.
+
+### Representation-neutral final rate allocation
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Equation (1.18), printed page 6; equations (3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49; Propositions 6.1--6.3, printed page 61; Steps 1--5, printed page 62 | `Boltzmann.Estimates.commonFinalLayerStepOneBudget_le_paperTheta`, `Boltzmann.Estimates.commonFinalLayerStepFourBudget`, `Boltzmann.Estimates.commonFinalLayerExplicitBudget_eq_rateComponents` | Proves the Step-1 source power reaches the exact paper exponent and names the literal Step-4 nonempty-subset sum.  The common final budget is definitionally the ordered sum Step 1 + Step 4 + Step 2 + Step 3 + Step 5.  Step 2 inherits its positive carrier and the equation-(3.19) factor `2`; every terminal constant is unchanged and the declarations are all-dimensional. |
+| The scalar allocation implicit in the qualitative negligibility argument of printed page 62 | `Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation`, `Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation.to_explicitBudgetClosureAtPaperTheta` | Stores exactly four termwise bounds and one five-power absorption inequality.  The consumer uses them in the forward direction to prove the aggregate common closure at the same epsilon and `paperThetaZero d / 2`.  It constructs no threshold or allocation inhabitant and does not infer termwise bounds from an aggregate inequality. |
+
+The module depends only on the common Step-2, terminal, final-assembly, and
+final-closure layers and their direct owners.  It imports no legacy rate
+module and constructs no reverse representation, enumeration extension,
+Formulae package, high-dimensional remainder estimate, Proposition 5.18
+result, uniform-time family, or Theorem 1 result.
+
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalRateAllocation.lean` has SHA-256
+`23d62c31059e83783383610461e45c810cf3f1a042239a3a924b82b6f9f176f2`,
+182 lines and 8203 bytes, nine lexical direct-owner imports, five public
+declarations, and no private declaration.  The declarations enter both
+registries exactly once in source order.
+
+Clean verified predecessor `a1192b3553b50b52f96cd8043fe740eb4a859b03` has
+actual counts 9,464 build jobs, 808 umbrella modules, 809 trust files, an
+808-module/1,555-edge import DAG, 5,178 axiom declarations, 7,331 blueprint
+declarations, English 16, and links 16 files/11 local links.  This static
+integration projects 9,465 build jobs, 809 umbrella modules, 810 trust files,
+an 809-module/1,564-edge DAG, 5,183 axiom declarations, 7,336 blueprint
+declarations, English 16, and links 16 files/11 local links.  These current
+values remain pending until the root-owned staged full verification.

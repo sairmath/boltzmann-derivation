@@ -2,6 +2,7 @@ import Boltzmann
 import Boltzmann.Estimates.FinalTimeRepresentationBridge
 import Boltzmann.Estimates.LatticeBallsCoverDimension
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
+import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoCommonRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
@@ -5543,3 +5544,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.commonFinalStepFiveBudget_mono_to_terminal
 #print axioms Boltzmann.Estimates.commonFinalStepThreeBudget_le_epsilonPower_of_terminal
 #print axioms Boltzmann.Estimates.commonFinalStepFiveBudget_le_epsilonPower_of_terminal
+#print axioms Boltzmann.Estimates.commonFinalLayerStepOneBudget_le_paperTheta
+#print axioms Boltzmann.Estimates.commonFinalLayerStepFourBudget
+#print axioms Boltzmann.Estimates.commonFinalLayerExplicitBudget_eq_rateComponents
+#print axioms Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation
+#print axioms Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation.to_explicitBudgetClosureAtPaperTheta

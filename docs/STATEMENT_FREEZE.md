@@ -8133,6 +8133,59 @@ declarations, 7,331 blueprint declarations, English 16, and links 16 files/11
 local links.  These values remain pending until root-owned staged full
 verification.
 
+## Representation-neutral final rate allocation freeze
+
+The frozen source is
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalRateAllocation.lean`.  Its nine
+lexical direct-owner imports are
+`Boltzmann.Basic.Definition16Sequences`,
+`Boltzmann.Estimates.Main`,
+`Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly`,
+`Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure`,
+`Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate`,
+`Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+`Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates`, and
+`Boltzmann.Molecule.CumulantFormula`.
+
+Its public declarations, in source order, are
+
+- `Boltzmann.Estimates.commonFinalLayerStepOneBudget_le_paperTheta`;
+- `Boltzmann.Estimates.commonFinalLayerStepFourBudget`;
+- `Boltzmann.Estimates.commonFinalLayerExplicitBudget_eq_rateComponents`;
+- `Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation`;
+- `Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation.to_explicitBudgetClosureAtPaperTheta`.
+
+The Step-4 definition freezes the literal nonempty paper-label-subset carrier,
+the exact cardinality gain, and complementary-label mass exponent.  The
+five-term theorem is `rfl` in the order Step 1 + Step 4 + Step 2 + Step 3 +
+Step 5.  The imported Step-2 component retains `Finset.Icc 1 ell`, its future
+products, and the equation-(3.19) factor `2`; the terminal definitions retain
+all dimension, Gaussian, mass, amplitude, and excluded-overlap constants.
+
+The allocation structure has exactly four termwise bounds and one explicit
+five-power absorption inequality.  Its consumer uses the four fields only in
+the forward direction and then applies that one absorption inequality.  The
+resulting aggregate closure uses the same context epsilon and exactly
+`paperThetaZero d / 2`.  No aggregate-to-termwise implication is frozen.
+
+The source is all-dimensional and has no private declaration.  No allocation
+inhabitant, epsilon threshold, legacy enumeration, reverse representation,
+Formulae reconstruction, high-dimensional remainder estimate, Proposition
+5.18 result, uniform-time theorem, or Theorem 1 conclusion is frozen.
+
+Review evidence dated 2026-08-17 is SHA-256
+`23d62c31059e83783383610461e45c810cf3f1a042239a3a924b82b6f9f176f2`
+(182 lines, 8203 bytes, nine imports, five public declarations, private zero).
+Clean verified predecessor `a1192b3553b50b52f96cd8043fe740eb4a859b03` has
+actual counts 9,464 build jobs, 808 umbrella modules, 809 trust files, an
+808-module/1,555-edge import DAG, 5,178 axiom declarations, 7,331 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,465 build jobs, 809 umbrella modules, 810 trust files,
+an 809-module/1,564-edge DAG, 5,183 axiom declarations, 7,336 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

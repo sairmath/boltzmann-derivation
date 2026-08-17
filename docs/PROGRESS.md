@@ -17877,3 +17877,45 @@ ten-path static integration projects 9,464 build jobs, 808 umbrella modules,
 7,331 blueprint declarations, English 16, and links 16 files/11 local links.
 These current values remain pending until the root-owned staged full
 verification.
+
+## 2026-08-17: add the representation-neutral final rate allocation
+
+Added `PageSixtyTwoCommonFinalRateAllocation.lean`.  Its five public
+declarations prove the Step-1 source exponent reaches the exact paper exponent,
+name the literal Step-4 nonempty-subset budget, give the definitional five-term
+decomposition, state the common allocation record, and consume that record
+into the common scalar closure.
+
+The decomposition is `rfl` in the exact order Step 1 + Step 4 + Step 2 +
+Step 3 + Step 5.  It uses the committed common Step-2 and terminal quantities,
+so the positive-layer carrier, equation-(3.19) factor `2`, one-particle gap,
+mass bound, tensor coefficient, Maxwellian factor, and excluded-overlap
+normalization are unchanged for every dimension.
+
+`CommonFinalLayerPaperRateAllocation` has four termwise bound fields and one
+five-power absorption field.  Its consumer first applies exactly those four
+bounds with `gcongr` and then applies the single absorption inequality.  The
+conclusion keeps the same context epsilon and exponent
+`paperThetaZero d / 2`.  No aggregate budget is inverted into a termwise
+fact.
+
+The module constructs no allocation inhabitant, epsilon threshold,
+qualitative hierarchy, legacy enumeration, reverse representation, Formulae
+package, high-dimensional remainder estimate, Proposition 5.18 result,
+uniform-time statement, or Theorem 1 conclusion.  Independent final-byte
+audit passed before static integration.
+
+The source is frozen at SHA-256
+`23d62c31059e83783383610461e45c810cf3f1a042239a3a924b82b6f9f176f2`
+(182 lines, 8203 bytes, nine imports, five public declarations, private zero).
+The five names enter both registries exactly once in source order.
+
+Clean verified predecessor `a1192b3553b50b52f96cd8043fe740eb4a859b03` has
+actual counts 9,464 build jobs, 808 umbrella modules, 809 trust files, an
+808-module/1,555-edge import DAG, 5,178 axiom declarations, 7,331 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+nine-path static integration projects 9,465 build jobs, 809 umbrella modules,
+810 trust files, an 809-module/1,564-edge DAG, 5,183 axiom declarations,
+7,336 blueprint declarations, English 16, and links 16 files/11 local links.
+These current values remain pending until the root-owned staged full
+verification.

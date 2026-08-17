@@ -14,28 +14,28 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-ten-path staged integration descends directly from
-clean verified predecessor `3da60e2b5d35c55bd1a0fd2d0e43956058cfb132`
-(`Delegate legacy page 62 final rate closure`).  That predecessor's
-authoritative full verification recorded 9,462 build jobs, 806 generated
-umbrella modules, 807 trust-audited Lean files, an
-806-module/1,547-internal-edge import DAG, 5,163 axiom-audited declarations
-using only `Classical.choice`, `Quot.sound`, and `propext`, 7,316 blueprint
-declarations, English 16, and links 16 files/11 local links.
+The current exact-nine-path staged integration descends directly from clean
+verified predecessor `a1192b3553b50b52f96cd8043fe740eb4a859b03`
+(`Add common page 62 rate components`).  That predecessor's authoritative
+full verification recorded 9,464 build jobs, 808 generated umbrella modules,
+809 trust-audited Lean files, an 808-module/1,555-internal-edge import DAG,
+5,178 axiom-audited declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 7,331 blueprint declarations, English 16, and links 16
+files/11 local links.
 
-The current integration adds two frozen sources, two lexical umbrella and
-axiom-audit imports, fifteen public declarations once in each registry, and
-updates the five English ledgers.  Both sources have no private declaration.
-Source-local strict checks and independent final-byte audits passed before
-integration.  On this exact staged ten-path index, the root-owned unique full
+The current integration adds one frozen source, one lexical umbrella
+and axiom-audit import, five public declarations once in each registry, and
+updates the five English ledgers.  The source has no private declaration.
+Source-local strict checks and an independent final-byte audit passed before
+integration.  On this exact staged nine-path index, the root-owned unique full
 verification passed with:
 
-- 9,464 build jobs;
-- 808 generated umbrella modules and 809 trust-audited Lean files;
-- an 808-module/1,555-internal-edge import DAG;
-- 5,178 axiom-audited declarations using only `Classical.choice`,
+- 9,465 build jobs;
+- 809 generated umbrella modules and 810 trust-audited Lean files;
+- an 809-module/1,564-internal-edge import DAG;
+- 5,183 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,331 blueprint declarations;
+- 7,336 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent; and
@@ -47,7 +47,7 @@ unique run, only this handoff section was actualized and restaged; the
 permitted generated-import, English, and documentation-link checks are the
 only post-actualization reruns.
 
-### Current common Step-2 and terminal rate-component frontier
+### Current common final-rate allocation frontier
 
 `Boltzmann/Estimates/PageSixtyTwoCommonStepTwoRate.lean`, SHA-256
 `3fa52841d27d835108faa41059713392c79280353e23394d74a8c672ed56f604`,
@@ -67,16 +67,28 @@ Step-5 Maxwellian overlap term.  Its two monotonicity theorems compare the
 budgets with their terminal-cap instances along `s <= A_L`; its two threshold
 theorems then propagate explicitly supplied terminal bounds.
 
-Both modules are all-dimensional and mutually independent: neither imports
-the other or any legacy rate module.  The next dependency-honest common
-allocation layer may import both plus the common final closure, but must state
-the Step-4 component and exact five-term decomposition and componentwise
-premises explicitly.  It may not derive termwise bounds from an aggregate
-budget.
+Both component modules are all-dimensional and mutually independent: neither
+imports the other or any legacy rate module.
+
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalRateAllocation.lean`, SHA-256
+`23d62c31059e83783383610461e45c810cf3f1a042239a3a924b82b6f9f176f2`,
+has 182 lines and 8203 bytes, nine lexical direct-owner imports, five public
+declarations, and no private declaration.  Its five-term decomposition is
+literal `rfl` in the order Step 1 + Step 4 + Step 2 + Step 3 + Step 5.
+
+The allocation record has four termwise fields and one five-power absorption
+field.  Its consumer applies the four bounds and then the single absorption
+inequality to obtain the common aggregate closure at the same epsilon and
+exact exponent `paperThetaZero d / 2`.  It never derives a component bound
+from the aggregate budget.  The inherited Step-2 factor `2`, exact terminal
+constants, paper-label carriers, and all-dimensional interface are unchanged.
 
 No Formulae reconstruction, reverse representation, legacy enumeration,
-unprinted threshold, high-dimensional remainder estimate, final allocation,
-absorption, Proposition 5.18 result, or Theorem 1 result is supplied here.
+allocation inhabitant, unprinted threshold, high-dimensional remainder
+estimate, Proposition 5.18 result, uniform-time statement, or Theorem 1 result
+is supplied.  The next dependency-honest frontier is the common scalar
+constructor/absorption layer; it must continue to take the component bounds
+in the forward direction.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
