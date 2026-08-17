@@ -17957,3 +17957,53 @@ nine-path static integration projects 9,466 build jobs, 810 umbrella modules,
 811 trust files, an 810-module/1,567-edge DAG, 5,185 axiom declarations,
 7,338 blueprint declarations, English 16, and links 16 files/11 local links.
 These values remain pending until the root-owned staged full verification.
+
+## 2026-08-17: bridge legacy and common Step-2 and terminal rates
+
+Added `PageSixtyTwoStepTwoRateLegacyCommonBridge.lean` and
+`PageSixtyTwoTerminalRateLegacyCommonBridge.lean`.  Their eight public
+theorems compare already supplied legacy contexts with their lossless common
+projections.  Every proof is definitional: six scalar equalities are literal
+`rfl`, while the two Step-2 predicate bridges state `Iff.rfl` compatibility.
+
+The Step-2 bridges preserve equations (3.18)--(3.19) on printed page 34,
+equation (6.4) in Proposition 6.2 on printed page 61, and the Step-2 carrier
+on printed page 62.  In particular, `Finset.Icc 1 ell`,
+`Finset.Icc (k + 1) ell`, `tau^(Lambda_k / 10)`, and the factor `2` in the
+equation-(3.19) exponent are unchanged.  The closure and pointwise predicates
+use the same `ell`, `rho`, and epsilon.
+
+The terminal quantities occur in the equation-(1.18) assembly from printed
+page 6, whose empty-cumulant normalization is fixed by Proposition 5.16 on
+printed page 49; these bridges do not reprove that normalization.  They
+preserve the Proposition-6.1 gap from printed page 61 and the quantities used
+by Steps 3--5 on printed page 62.  The closed-ball volume, terminal Gaussian
+mass and epsilon power, mass bound `1 + gap`, tensor factor
+`s * massBound^(s - 1) * gap`, and full excluded-overlap constants are
+unchanged in every dimension.
+
+Both modules are supplied legacy-to-common bridges only.  They construct no
+reverse context, enumeration, Formulae package, scalar threshold, rate
+allocation, or high-dimensional remainder estimate, and they infer no
+pointwise fact from an aggregate budget.  They establish no Proposition 5.18
+result, uniform-time family, or Theorem 1 conclusion.  Independent
+final-byte audits passed before integration.
+
+The Step-2 source is frozen at SHA-256
+`887614b1a4c75d60358741e8673e5f42cbfd7a8894b9da97fbc3c7907cb3e0bb`
+(100 lines, 4241 bytes, three imports, four public declarations, private
+zero).  The terminal source is frozen at SHA-256
+`4baf37295a21b7f8f990212781382643d8fba5666c6600d98285081e4ecdeb11`
+(95 lines, 3829 bytes, three imports, four public declarations, private
+zero).  The Step-2 names precede the terminal names in both registries, with
+each source internally in source order.
+
+Clean verified predecessor `cb00741b3b0ac3ab078226dd8f90f19e1d4d44bb` has
+actual counts 9,466 build jobs, 810 umbrella modules, 811 trust files, an
+810-module/1,567-edge import DAG, 5,185 axiom declarations, 7,338 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+ten-path static integration projects 9,468 build jobs, 812 umbrella modules,
+813 trust files, an 812-module/1,573-edge DAG, 5,193 axiom declarations,
+7,346 blueprint declarations, English 16, and links 16 files/11 local links.
+These current values remain pending until the root-owned staged full
+verification.

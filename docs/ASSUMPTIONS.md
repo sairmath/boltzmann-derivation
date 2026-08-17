@@ -9597,3 +9597,62 @@ integration projects 9,466 build jobs, 810 umbrella modules, 811 trust files,
 an 810-module/1,567-edge DAG, 5,185 axiom declarations, 7,338 blueprint
 declarations, English 16, and links 16 files/11 local links.  These current
 values remain pending until the root-owned staged full verification.
+
+## Legacy-to-common Step-2 and terminal-rate compatibility
+
+`PageSixtyTwoStepTwoRateLegacyCommonBridge` and
+`PageSixtyTwoTerminalRateLegacyCommonBridge` start from an already supplied
+`MainEstimateContext` and compare legacy scalars with the corresponding
+scalars on its lossless common projection.  All four Step-2 proofs and all
+four terminal proofs are definitional: the equality bridges are literal
+`rfl`, and the two predicate bridges express `Iff.rfl` compatibility.
+
+For Step 2, equations (3.18)--(3.19) on printed page 34 and equation (6.4) in
+Proposition 6.2 on printed page 61 lead to the layer sum used by Step 2 on
+printed page 62.  The bridge keeps the outer carrier `Finset.Icc 1 ell`, the
+future-layer carrier `Finset.Icc (k + 1) ell`, the factor
+`tau^(Lambda_k / 10)`, and the equation-(3.19) exponent with factor `2`.
+Thus the common and legacy summands, budgets, aggregate closure predicates,
+and pointwise threshold predicates use the same `ell`, `rho`, and epsilon.
+The factor `2` remains present even though it is omitted by the shortened
+product displayed on printed page 62.
+
+For the terminal quantities, equation (1.18) on printed page 6 identifies the
+correlation error eventually assembled into five contributions, Proposition
+5.16 on printed page 49 fixes the empty-cumulant normalization used by that
+assembly, Proposition 6.1 on printed page 61 supplies the terminal
+one-particle approximation gap, and Steps 3--5 on printed page 62 use the
+four bridged scalars.  The terminal gap retains the closed unit-position-ball
+volume, Gaussian mass at the terminal weight, and terminal epsilon power.
+The mass bound remains `1 + gap`; the Step-3 budget remains
+`s * massBound^(s - 1) * gap`; and the Step-5 budget retains `s^2`,
+`ENNReal.ofReal A`, `(pi / (2 * beta))^(d / 2)`, `epsilon^d`, and the
+Euclidean ball-volume constant.
+
+Both modules are all-dimensional and preserve every carrier, parameter,
+constant, power, and normalization.  Their direction is supplied
+legacy-to-common only.  They construct no common-to-legacy context,
+enumeration, integral realization, or Formulae package; prove no closure or
+unprinted threshold; infer no pointwise fact from an aggregate budget; and
+establish no allocation, high-dimensional remainder estimate, Proposition
+5.18 result, uniform-time statement, or Theorem 1 conclusion.
+
+The Step-2 source SHA-256 is
+`887614b1a4c75d60358741e8673e5f42cbfd7a8894b9da97fbc3c7907cb3e0bb`;
+it has 100 lines and 4241 bytes, three lexical direct-owner imports, four
+public declarations, and no private declaration.  The terminal source
+SHA-256 is
+`4baf37295a21b7f8f990212781382643d8fba5666c6600d98285081e4ecdeb11`;
+it has 95 lines and 3829 bytes, three lexical direct-owner imports, four
+public declarations, and no private declaration.  The eight public names
+enter both registries exactly once, Step 2 first and each source internally
+in source order.
+
+Clean verified predecessor `cb00741b3b0ac3ab078226dd8f90f19e1d4d44bb` has
+actual counts 9,466 build jobs, 810 umbrella modules, 811 trust files, an
+810-module/1,567-edge import DAG, 5,185 axiom declarations, 7,338 blueprint
+declarations, English 16, and links 16 files/11 local links.  This static
+integration projects 9,468 build jobs, 812 umbrella modules, 813 trust files,
+an 812-module/1,573-edge DAG, 5,193 axiom declarations, 7,346 blueprint
+declarations, English 16, and links 16 files/11 local links.  These current
+values remain pending until the root-owned staged full verification.

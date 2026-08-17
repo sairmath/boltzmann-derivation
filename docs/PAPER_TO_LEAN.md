@@ -7091,3 +7091,46 @@ integration projects 9,466 build jobs, 810 umbrella modules, 811 trust files,
 an 810-module/1,567-edge DAG, 5,185 axiom declarations, 7,338 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until the root-owned staged full verification.
+
+### Legacy-to-common Step-2 and terminal-rate bridges
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (3.18)--(3.19), printed page 34; equation (6.4) in Proposition 6.2, printed page 61; Step 2, printed page 62 | `Boltzmann.Estimates.commonStepTwoLayerSummand_legacy_eq` | Literal `rfl`: on the common projection of a supplied legacy context, the summand keeps `tau^(Lambda_k / 10)`, the future carrier `Finset.Icc (k + 1) ell`, and the equation-(3.19) factor `2`. |
+| The same Step-2 iteration and positive-layer sum | `Boltzmann.Estimates.commonStepTwoLayerBudget_legacy_eq` | Literal `rfl`: the budget keeps the outer carrier `Finset.Icc 1 ell` and every summand unchanged. |
+| The scalar closure left quantitative only through an explicit premise after Step 2, printed page 62 | `Boltzmann.Estimates.stepTwoClosureAtRate_legacy_iff_common` | Definitional `Iff.rfl` compatibility at the same `ell`, `rho`, and epsilon for a supplied legacy context. |
+| The explicit pointwise sufficient boundary for the same Step-2 carrier | `Boltzmann.Estimates.stepTwoPointwiseThresholdAtRate_legacy_iff_common` | Definitional `Iff.rfl` compatibility; it neither constructs the unprinted threshold nor derives it from the aggregate closure. |
+| Proposition 6.1, printed page 61; Step 3, printed page 62 | `Boltzmann.Estimates.commonFinalOneParticleGap_legacy_eq` | Literal `rfl`: preserves the closed unit-position-ball volume, Gaussian mass at the terminal weight, and terminal epsilon power. |
+| Steps 3--4, printed page 62 | `Boltzmann.Estimates.commonFinalMassBound_legacy_eq` | Literal `rfl`: the terminal mass bound remains exactly one plus the one-particle gap. |
+| Step 3, printed page 62 | `Boltzmann.Estimates.commonFinalStepThreeBudget_legacy_eq` | Literal `rfl`: preserves `s * massBound^(s - 1) * gap`. |
+| Equation (1.18), printed page 6; Proposition 5.16, printed page 49; Step 5, printed page 62 | `Boltzmann.Estimates.commonFinalStepFiveBudget_legacy_eq` | Literal `rfl`: preserves `s^2`, `ENNReal.ofReal A`, the Gaussian factor `(pi / (2 * beta))^(d / 2)`, `epsilon^d`, and the Euclidean ball-volume constant.  Proposition 5.16 supplies the empty-cumulant normalization in the surrounding five-term assembly; this bridge does not reprove it. |
+
+All eight declarations are all-dimensional and begin with a supplied legacy
+context.  No common-to-legacy construction, enumeration extension, Formulae
+reconstruction, aggregate-to-termwise implication, scalar-threshold proof,
+allocation, high-dimensional remainder estimate, Proposition 5.18 result,
+uniform-time statement, or Theorem 1 conclusion is mapped here.  The
+page-62 shorthand omission of the equation-(3.19) factor `2` is not used to
+strengthen either Step-2 expression.
+
+`Boltzmann/Estimates/PageSixtyTwoStepTwoRateLegacyCommonBridge.lean` has
+SHA-256
+`887614b1a4c75d60358741e8673e5f42cbfd7a8894b9da97fbc3c7907cb3e0bb`,
+100 lines and 4241 bytes, three lexical direct-owner imports, four public
+declarations, and no private declaration.
+`Boltzmann/Estimates/PageSixtyTwoTerminalRateLegacyCommonBridge.lean` has
+SHA-256
+`4baf37295a21b7f8f990212781382643d8fba5666c6600d98285081e4ecdeb11`,
+95 lines and 3829 bytes, three lexical direct-owner imports, four public
+declarations, and no private declaration.  The eight names enter both
+registries exactly once, Step 2 first and each source internally in source
+order.
+
+Clean verified predecessor `cb00741b3b0ac3ab078226dd8f90f19e1d4d44bb` has
+actual counts 9,466 build jobs, 810 umbrella modules, 811 trust files, an
+810-module/1,567-edge import DAG, 5,185 axiom declarations, 7,338 blueprint
+declarations, English 16, and links 16 files/11 local links.  This static
+integration projects 9,468 build jobs, 812 umbrella modules, 813 trust files,
+an 812-module/1,573-edge DAG, 5,193 axiom declarations, 7,346 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until the root-owned staged full verification.

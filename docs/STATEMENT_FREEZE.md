@@ -8231,6 +8231,80 @@ an 810-module/1,567-edge DAG, 5,185 axiom declarations, 7,338 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
 
+## Legacy-to-common Step-2 and terminal-rate bridge freeze
+
+The frozen Step-2 source is
+`Boltzmann/Estimates/PageSixtyTwoStepTwoRateLegacyCommonBridge.lean`.  Its
+three lexical direct-owner imports are
+`Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate`,
+`Boltzmann.Estimates.PageSixtyTwoStepTwoRate`, and
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`.
+Its public declarations, in source order, are
+
+- `Boltzmann.Estimates.commonStepTwoLayerSummand_legacy_eq`;
+- `Boltzmann.Estimates.commonStepTwoLayerBudget_legacy_eq`;
+- `Boltzmann.Estimates.stepTwoClosureAtRate_legacy_iff_common`;
+- `Boltzmann.Estimates.stepTwoPointwiseThresholdAtRate_legacy_iff_common`.
+
+The frozen terminal source is
+`Boltzmann/Estimates/PageSixtyTwoTerminalRateLegacyCommonBridge.lean`.  Its
+three lexical direct-owner imports are
+`Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate`,
+`Boltzmann.Estimates.PageSixtyTwoTerminalRate`, and
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`.
+Its public declarations, in source order, are
+
+- `Boltzmann.Estimates.commonFinalOneParticleGap_legacy_eq`;
+- `Boltzmann.Estimates.commonFinalMassBound_legacy_eq`;
+- `Boltzmann.Estimates.commonFinalStepThreeBudget_legacy_eq`;
+- `Boltzmann.Estimates.commonFinalStepFiveBudget_legacy_eq`.
+
+All eight statements start from a supplied `MainEstimateContext`.  The six
+equalities freeze literal `rfl` compatibility, and the two Step-2 predicate
+statements freeze definitional `Iff.rfl` compatibility.  No inverse of the
+common/payload decomposition is used.
+
+The Step-2 declarations preserve equations (3.18)--(3.19) on printed page 34,
+equation (6.4) in Proposition 6.2 on printed page 61, and Step 2 on printed
+page 62: the carriers are exactly `Finset.Icc 1 ell` and
+`Finset.Icc (k + 1) ell`, the source power is `tau^(Lambda_k / 10)`, and the
+equation-(3.19) factor `2` remains in every layer factor.  The two predicates
+retain the same `ell`, `rho`, and epsilon.
+
+The terminal declarations occur in the equation-(1.18) assembly on printed
+page 6, whose empty-cumulant normalization is fixed by Proposition 5.16 on
+printed page 49; no normalization theorem is reproved here.  They preserve
+the Proposition-6.1 terminal gap on printed page 61 and the quantities used
+by Steps 3--5 on printed page 62.  The closed unit-position-ball volume,
+Gaussian mass, terminal epsilon power, `1 + gap`,
+`s * massBound^(s - 1) * gap`, amplitude under `ENNReal.ofReal`, Gaussian
+factor, `epsilon^d`, and Euclidean ball-volume constant are unchanged.
+
+The statements are all-dimensional.  No common-to-legacy context,
+enumeration, integral realization, Formulae package, scalar threshold,
+allocation, aggregate-to-termwise implication, high-dimensional remainder
+estimate, Proposition 5.18 result, uniform-time theorem, or Theorem 1 result
+is frozen.
+
+Review evidence dated 2026-08-17 gives Step-2 SHA-256
+`887614b1a4c75d60358741e8673e5f42cbfd7a8894b9da97fbc3c7907cb3e0bb`
+(100 lines, 4241 bytes, three imports, four public declarations, private zero)
+and terminal SHA-256
+`4baf37295a21b7f8f990212781382643d8fba5666c6600d98285081e4ecdeb11`
+(95 lines, 3829 bytes, three imports, four public declarations, private zero).
+Source-local and independent final-byte audits passed.  All eight names enter
+each registry exactly once, Step 2 first and each source internally in source
+order.
+
+Clean verified predecessor `cb00741b3b0ac3ab078226dd8f90f19e1d4d44bb` has
+actual counts 9,466 build jobs, 810 umbrella modules, 811 trust files, an
+810-module/1,567-edge import DAG, 5,185 axiom declarations, 7,338 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,468 build jobs, 812 umbrella modules, 813 trust files,
+an 812-module/1,573-edge DAG, 5,193 axiom declarations, 7,346 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

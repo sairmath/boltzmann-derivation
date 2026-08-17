@@ -14,28 +14,27 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-nine-path staged integration descends directly from
-clean verified predecessor `8259f7da6220886c542555ae97ea02edebb56629`
-(`Add common page 62 final rate allocation`).  That predecessor's
-authoritative full verification recorded 9,465 build jobs, 809 generated
-umbrella modules, 810 trust-audited Lean files, an
-809-module/1,564-internal-edge import DAG, 5,183 axiom-audited declarations
-using only `Classical.choice`, `Quot.sound`, and `propext`, 7,336 blueprint
+The current exact-ten-path staged integration descends directly from clean
+verified predecessor `cb00741b3b0ac3ab078226dd8f90f19e1d4d44bb`.  That
+predecessor's authoritative full verification recorded 9,466 build jobs, 810
+generated umbrella modules, 811 trust-audited Lean files, an
+810-module/1,567-internal-edge import DAG, 5,185 axiom-audited declarations
+using only `Classical.choice`, `Quot.sound`, and `propext`, 7,338 blueprint
 declarations, English 16, and links 16 files/11 local links.
 
-The current integration adds one frozen bridge source, one lexical umbrella
-and axiom-audit import, two public declarations once in each registry, and
-updates the five English ledgers.  The source has no private declaration.
+The current integration adds two frozen bridge sources, two lexical umbrella
+and axiom-audit imports, eight public declarations once in each registry, and
+updates the five English ledgers.  Both sources have no private declaration.
 Source-local target, trust-zero, warnings-as-errors, API, axiom, hygiene, and
 independent final-byte audits passed before integration.  On this exact
-staged nine-path index, the root-owned unique full verification passed with:
+staged ten-path index, the root-owned unique full verification passed with:
 
-- 9,466 build jobs;
-- 810 generated umbrella modules and 811 trust-audited Lean files;
-- an 810-module/1,567-internal-edge import DAG;
-- 5,185 axiom-audited declarations using only `Classical.choice`,
+- 9,468 build jobs;
+- 812 generated umbrella modules and 813 trust-audited Lean files;
+- an 812-module/1,573-internal-edge import DAG;
+- 5,193 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,338 blueprint declarations;
+- 7,346 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent; and
@@ -47,34 +46,42 @@ unique run, only this handoff section was actualized and restaged; the
 permitted generated-import, English, and documentation-link checks are the
 only post-actualization reruns.
 
-### Current legacy-to-common allocation bridge frontier
+### Current legacy-to-common Step-2 and terminal-rate frontier
 
-The authoritative source is
-`Boltzmann/Estimates/PageSixtyTwoFinalRateAllocationLegacyCommonBridge.lean`,
+The authoritative Step-2 source is
+`Boltzmann/Estimates/PageSixtyTwoStepTwoRateLegacyCommonBridge.lean`, SHA-256
+`887614b1a4c75d60358741e8673e5f42cbfd7a8894b9da97fbc3c7907cb3e0bb`,
+100 lines and 4241 bytes.  The authoritative terminal source is
+`Boltzmann/Estimates/PageSixtyTwoTerminalRateLegacyCommonBridge.lean`,
 SHA-256
-`a573df50998d41cfabff02fef73675f06d284d12061cc8696f1b9f5ed787258c`,
-87 lines and 3702 bytes.  It has three lexical direct-owner imports, two
-public declarations, and no private helper.
+`4baf37295a21b7f8f990212781382643d8fba5666c6600d98285081e4ecdeb11`,
+95 lines and 3829 bytes.  Each source has three lexical direct-owner imports,
+four public declarations, and no private helper.
 
-`commonFinalLayerStepFourBudget_legacy_eq` is literal `rfl` compatibility for
-the equation-(3.15) Step-4 budget on the common projection of a supplied
-legacy context.  `FinalLayerPaperRateAllocation.toCommon` copies the supplied
-legacy allocation's four rates, four separate component bounds, and single
-five-power absorption field into the common allocation.
+The Step-2 bridges preserve equations (3.18)--(3.19) on printed page 34,
+equation (6.4) in Proposition 6.2 on printed page 61, and Step 2 on printed
+page 62.  Literal `rfl` identifies the summand and budget; definitional
+`Iff.rfl` identifies the aggregate closure and pointwise threshold predicates
+at the same `ell`, `rho`, and epsilon.  The exact carriers
+`Finset.Icc 1 ell` and `Finset.Icc (k + 1) ell`, the source power
+`tau^(Lambda_k / 10)`, and the equation-(3.19) factor `2` are unchanged.
 
-The same epsilon and exact target `paperThetaZero d / 2` are retained.  The
-Step-2 field still carries the factor `2` from equation (3.19), despite its
-omission in the page-62 shorthand.  Every carrier, terminal normalization,
-and dimension remains unchanged.
+The terminal quantities occur in the equation-(1.18) assembly on printed
+page 6, whose empty-cumulant normalization is fixed by Proposition 5.16 on
+printed page 49; these bridges do not reprove it.  They preserve the
+Proposition-6.1 terminal gap on printed page 61 and the quantities used by
+Steps 3--5 on printed page 62.  Literal `rfl` retains the closed-ball and
+Gaussian constants, terminal epsilon power, `1 + gap`, tensor coefficient,
+amplitude, dimension, beta, `epsilon^d`, and Euclidean ball-volume
+normalization.
 
-The direction is only supplied legacy to common.  No common-to-legacy context
-or allocation is constructed, and no aggregate budget is inverted into a
-termwise fact.  The module supplies no standalone common allocation without a
-supplied legacy allocation, and no smallness threshold, enumeration,
-Formulae reconstruction, high-dimensional remainder estimate, Proposition
-5.18 result, uniform-time family, or Theorem 1 result.  The next
-dependency-honest frontier remains the common scalar constructor and
-absorption layer.
+Every statement starts from a supplied legacy context and proceeds only to
+its common projection.  The modules construct no common-to-legacy context,
+enumeration, Formulae package, threshold, allocation, or high-dimensional
+remainder estimate; infer no termwise fact from an aggregate budget; and
+prove no Proposition 5.18 result, uniform-time family, or Theorem 1 result.
+The next dependency-honest frontier remains the common scalar constructors
+and five-power absorption layer.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
