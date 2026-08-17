@@ -16,30 +16,30 @@ its older example.
 
 The current exact-nine-path staged integration descends directly from clean
 verified predecessor
-`b3997feaacfb0020c553a59feb631fc01bdc3f6e`
-(`Isolate the Penrose fiber locality frontier`).  It adds one source and its
-umbrella import, updates both declaration registries and the four English
-ledgers, and updates this handoff.  The index contains exactly those nine
-paths, the working tree is clean, and no checkpoint commit exists.
+`d26d883d767313984a541b738ae4680d59898604`
+(`Define the canonical truncated correlation target`).  It adds one source
+and its umbrella import, updates both declaration registries and the four
+English ledgers, and updates this handoff.  The index contains exactly those
+nine paths, the working tree is clean, and no checkpoint commit exists.
 
 The authoritative source is
-`Boltzmann/Main/Proposition518Equation570CanonicalFiniteTruncatedCorrelationTarget.lean`,
+`Boltzmann/Main/Proposition518Equation570CanonicalTruncatedCorrelationPenroseCheckpoint.lean`,
 SHA-256
-`a836e4f19bf2d664e21d8fa293a15eb8ab341b3ac4557feca81490d40738f225`,
-181 lines and 8976 bytes.  Its sole direct import is the canonical
-finite-correlation target module.  It has five public declarations and one
-private definition.  The public five enter both registries in source order;
-the private dependency record update enters neither.
+`bd4308b12df3635594a7b3f80864065e9d085057883cb1afe27674423c4d5717`,
+204 lines and 9960 bytes.  Its sole direct import is the canonical finite
+truncated-correlation target module.  It has three public declarations and
+two private theorems.  The public three enter both registries in source
+order; the private positive-layer helpers enter neither.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,438 build jobs;
-- 782 umbrella modules and 783 trust-audited Lean files;
-- a 782-module/1,473-internal-edge import DAG;
-- 5,026 axiom-audited declarations using only `Classical.choice`,
-  `Quot.sound`, and `propext`;
-- 7,179 blueprint declarations;
+- 9,439 build jobs;
+- 783 umbrella modules and 784 trust-audited Lean files;
+- a 783-module/1,474-internal-edge import DAG;
+- 5,029 axiom-audited declarations using only
+  `Classical.choice`, `Quot.sound`, and `propext`;
+- 7,182 blueprint declarations;
 - the English check on 16 files;
 - and the documentation-link check on 16 files and 11 local links.
 
@@ -51,29 +51,27 @@ second full verification merely to reproduce these measurements.
 
 ### Current Proposition-5.18 frontier
 
-The new target is defined on every finite natural-number carrier `Q`, without
-a cardinality premise.  Its literal-carrier theorem is separately pointwise
-and uncapped: on `paperParticleLabelSet s`, it is exactly
-`data.truncatedCorrelation s 0`.  Under supplied equations (3.15) and (3.18),
-the full-aggregate compatibility holds only for the same complete carrier and
-the exact range `1 <= s <= parameters.A 0`; it is not decomposed into
-termwise cumulant identities.  The existing dependency-override iff then
-constructs equation (3.15) for the target's triangular cumulant family.
+The first new endpoint preserves the complete `Proposition325Formulae`
+package under the canonical truncated-correlation override.  Equation (3.15)
+uses the committed canonical-target result; equations (3.16) and (3.18) use
+their exact transports; equation (3.17) uses nonzero positive layer times;
+and the remaining formula and finiteness fields inspect only unchanged data.
+The caller still supplies the explicit empty-target value one.
 
-Under separately supplied layer-zero truncation and original-flow matches,
-the last theorem identifies the `ENNReal.ofReal` literal target almost
-everywhere with the initial factorial series, preserving the same `s`,
-`1 <= s`, and `s <= parameters.A 0`.  It makes no pointwise upgrade.
+The second endpoint takes one raw family, its bounded equation-(5.70)
+identity for every `Q.card <= parameters.A 0`, and its exact ambient lift for
+every admissible nonempty paper `H0`.  It constructs the specialized
+equation-(5.70) witness.  The third endpoint projects those same premises to
+the committed nonempty Penrose-fiber cumulant representation.
 
-The next substantive task is still to provide empty normalization and the raw
-Penrose bounded expansion and coherent ambient lifts needed by the
-equation-(5.70) construction.  The source map is equation (1.11), printed
-page 5; equations (3.15) and (3.18), printed page 34; equation (5.70), printed
-page 54; and equations (5.74)--(5.75), printed page 55.  No empty
-normalization, permutation equivariance, arbitrary relabeling, raw family,
-bounded expansion, locality, unconditional full equation (5.79), printed
-equation (5.81), complete equation (5.82), Proposition 5.18, estimate, rate,
-zero-time bound, or Theorem 1 follows.
+The next substantive task is to construct the empty normalization and the
+raw family, bounded identity, and coherent lifts that remain premises.  The
+source map is equations (3.15)--(3.18), printed page 34; equation (5.70),
+printed page 54; and equations (5.74)--(5.79), printed page 55.  No empty
+normalization, raw family, locality, cross-sector coherence, relabeling
+equivariance, all-paper-forest range, unconditional full equation (5.79),
+printed equation (5.81), complete equation (5.82), Proposition 5.18,
+estimate, rate, zero-time bound, or Theorem 1 follows.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

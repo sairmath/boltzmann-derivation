@@ -6613,6 +6613,45 @@ The source has 181 lines and 8976 bytes, with one import, five public
 declarations, and one private definition.  Exactly the public five enter both
 registries in source order; the private record update enters neither.
 
+## Proposition 5.18 canonical truncated-correlation Penrose checkpoint freeze
+
+The frozen source is
+`Boltzmann/Main/Proposition518Equation570CanonicalTruncatedCorrelationPenroseCheckpoint.lean`.
+Its sole direct import is the canonical finite truncated-correlation target.
+Its public declarations, in source order, are
+
+- `Boltzmann.Main.proposition325Formulae_withEquation570CanonicalTruncatedCorrelationTarget`;
+- `Boltzmann.Main.proposition518Equation570CanonicalTruncatedCorrelationPenroseConstruction`;
+- `Boltzmann.Main.proposition518Equation579NonemptyPenroseFiberCumulantRepresentation_of_canonicalTruncatedCorrelationTarget`.
+
+The first theorem freezes field-by-field preservation of the complete
+`Proposition325Formulae` package.  Its caller supplies the original package
+and the explicit empty-target normalization.  Equation (3.15) uses the
+canonical target's capped aggregate compatibility, equation (3.17) uses
+nonzero positive layer times, and all other fields use committed transports
+or unchanged dependency fields.  No empty value is inferred from a nonempty
+carrier.
+
+The construction freezes one supplied raw family, the bounded premise
+`hraw` for every finite `Q` with `Q.card <= parameters.A 0`, and the exact
+ambient premise `hlift` for every `1 <= s <= parameters.A 0`, nonempty paper
+`H0`, and paper configuration.  The final theorem freezes only the projection
+of those same witnesses to the nonempty Penrose-fiber representation.
+
+No witness is constructed for empty normalization, the raw family, `hraw`,
+`hlift`, locality, cross-sector coherence, relabeling equivariance, or an
+all-paper-forest range.  No unconditional full equation (5.79), printed
+equation (5.81), complete equation (5.82), Proposition 5.18, estimate, rate,
+zero-time bound, or Theorem 1 is frozen.  The source map is equations
+(3.15)--(3.18), printed page 34; equation (5.70), printed page 54; and
+equations (5.74)--(5.79), printed page 55.
+
+Review evidence dated 2026-08-17 is SHA-256
+`bd4308b12df3635594a7b3f80864065e9d085057883cb1afe27674423c4d5717`.
+The source has 204 lines and 9960 bytes, with one import, three public
+declarations, and two private theorems.  Exactly the public three enter both
+registries in source order; the private helpers enter neither.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

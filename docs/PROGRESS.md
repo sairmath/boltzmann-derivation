@@ -16484,3 +16484,42 @@ Static integration checks project 9,438 build jobs, 782 umbrella modules,
 declarations, 7,179 blueprint declarations, English 16, and links 16 files/11
 local links.  These remain projections until the root-owned staged full
 verification.
+
+## 2026-08-17: preserve Proposition 3.25 through the canonical Penrose checkpoint
+
+Added
+`Boltzmann/Main/Proposition518Equation570CanonicalTruncatedCorrelationPenroseCheckpoint.lean`.
+The first public theorem transports the complete `Proposition325Formulae`
+package to the canonical truncated-correlation override.  Equation (3.15)
+uses the committed canonical-target result; equations (3.16) and (3.18) use
+the existing iff transports; equation (3.17) is unchanged at every positive
+layer time; and the remaining formula and finiteness fields inspect only
+unchanged data.  The empty-cumulant field still requires the explicit premise
+that the target equals one on the empty carrier.
+
+The second endpoint takes a supplied raw family, its bounded equation-(5.70)
+identity `hraw` for every `Q.card <= parameters.A 0`, and its exact lift
+`hlift` for every `1 <= s <= parameters.A 0`, nonempty paper `H0`, and ambient
+configuration.  It builds the specialized equation-(5.70) construction.  The
+third endpoint projects the same witnesses to the committed nonempty
+Penrose-fiber representation.
+
+The source map is equations (3.15)--(3.18), printed page 34; equation (5.70),
+printed page 54; and equations (5.74)--(5.79), printed page 55.  The module
+constructs no empty normalization, raw family, bounded expansion, ambient
+lift, locality, cross-sector coherence, relabeling equivariance, or
+all-paper-forest range.  It proves no unconditional full equation (5.79),
+printed equation (5.81), complete equation (5.82), Proposition 5.18,
+estimate, rate, zero-time bound, or Theorem 1.
+
+The source SHA-256 is
+`bd4308b12df3635594a7b3f80864065e9d085057883cb1afe27674423c4d5717`;
+the file has 204 lines and 9960 bytes, one direct import, three public
+declarations, and two private theorems.  The public three enter both
+registries in source order; the private helpers enter neither.
+
+Static integration checks project 9,439 build jobs, 783 umbrella modules,
+784 trust-audited Lean files, a 783-module/1,474-edge DAG, 5,029 axiom
+declarations, 7,182 blueprint declarations, English 16, and links 16 files/11
+local links.  These remain projections until the root-owned staged full
+verification.
