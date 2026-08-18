@@ -7346,3 +7346,59 @@ integration projects 9,472 build jobs, 816 umbrella modules, 817 trust files,
 an 816-module/1,603-edge DAG, 5,201 axiom declarations, 7,354 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+### Representation-neutral Step-4 logarithmic absorption
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6 and equations (1.32) and (1.34), printed page 14; Proposition 6.2, equation (6.3), printed page 61; Step 4, printed page 62 | `Boltzmann.Estimates.exists_pos_logCap_twoGapBinomial_le_epsilonPower` | Existing context-independent declaration and its private helper move to the common owner byte-for-byte.  Two finite positive-power gaps under every natural `n <= |log epsilon|` are absorbed whenever `targetRate < sourceRate`.  The quantitative threshold is Lean-derived, not a separately printed theorem. |
+| The same sources with the terminal common mass formula | `Boltzmann.Estimates.commonFinalLayerStepFourTerminalBinomial_le_of_logCapScalar` | New common-context consumer of an explicit scalar comparison.  It preserves `mainEstimateBaseExponent d = 3 ^ (-(d + 2))`, `commonFinalMassBound`, the `(Cstar 14)⁻¹` perturbation with coefficient one, the natural terminal cap, and the target-rate conclusion; it does not assert the scalar premise. |
+| Definition 1.6 and equations (1.32) and (1.34), printed page 14; Proposition 6.2, equation (6.3), printed page 61; Step 4, printed page 62 | `Boltzmann.Estimates.exists_pos_commonFinalLayerStepFourTerminalBinomial_le_epsilonPower` | Fixed `d`, positive `beta`, positive `Cstar14`, and `targetRate < mainEstimateBaseExponent d` determine one positive threshold before the common context and epsilon vary.  The context is constrained by `ctx.beta = beta` and `ctx.Cstar 14 = Cstar14`. |
+| The same sources under the existing legacy carrier | `Boltzmann.Estimates.finalLayerStepFourTerminalBinomial_le_of_logCapScalar`; `Boltzmann.Estimates.exists_pos_finalLayerStepFourTerminalBinomial_le_epsilonPower` | The legacy private constant/formula and both public declaration/proof blocks remain byte-identical.  The module imports the moved generic owner and performs no context conversion. |
+
+The `(Cstar 14)⁻¹ * |H|` gain is from Proposition 6.2, equation (6.3).
+Proposition 6.3 and equation (6.5) provide only the
+`3 ^ (-(d + 2))` base exponent for `f^err`; they are not cited as the
+source of the gain.  Neither proposition is proved here.  The quantified
+positive-epsilon threshold is a Lean-derived consequence of the Step-4
+absorption argument and is not stated verbatim in the paper.
+
+The exact terminal base is
+`commonFinalMassBound ctx +
+ENNReal.ofReal (epsilon ^ (ctx.Cstar 14)⁻¹)`.  Expanding the mass term keeps
+the closed-ball volume, `gaussianMass (9 * beta / 20) d`,
+`ENNReal.ofReal (epsilon ^ (9 / 10 * paperThetaZero d))`, and a second gap
+whose coefficient is exactly one.  The whole natural power is multiplied by
+`ENNReal.ofReal (epsilon ^ mainEstimateBaseExponent d)`.
+
+The supplied context retains the full `A_terminal_spec`; the endpoint uses
+only `A_terminal_cast_le_log`, `(A_L : Real) <= |log epsilon|`.  It uses
+neither `|log epsilon| < A_L + 1` nor a real-valued cap equality.  The
+common declarations are all-dimensional.
+
+No hierarchy or context family, rate allocation, threshold combination,
+Formulae package, reverse representation, aggregate-to-termwise inference,
+high-dimensional remainder estimate, Proposition 5.18 result, uniform-time
+statement, or Theorem 1 conclusion is mapped here.
+
+`Boltzmann/Estimates/PageSixtyTwoCommonStepFourLogRate.lean` is frozen at
+SHA-256
+`9c2f1a796b7be0114b4d1dd3745d637ad2a5c8a2dfacaa2e2257349fe37cc1a1`
+(261 lines, 12442 bytes, eight imports, three public declarations, three
+private declarations).  Migrated
+`Boltzmann/Estimates/PageSixtyTwoStepFourLogRate.lean` is frozen at
+SHA-256
+`adcf266e36f536bad0f6aaff1a3d19af0c8445a57d2f839a13e0f64a30aa94f1`
+(149 lines, 6755 bytes, six imports, two public declarations, two private
+declarations).  Independent final-byte audits passed.
+
+The existing generic and legacy registry entries remain exact-once and
+unmoved; only the two new common endpoints are appended in source order.
+Clean verified predecessor `74bb79a0dfe339e171a92c7d1e607b0327f992bc` has
+actual counts 9,472 build jobs, 816 umbrella modules, 817 trust files, an
+816-module/1,603-edge import DAG, 5,201 axiom declarations, 7,354 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,473 build jobs, 817 umbrella modules, 818 trust files,
+an 817-module/1,615-edge DAG, 5,203 axiom declarations, 7,356 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
