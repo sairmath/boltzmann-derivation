@@ -10263,3 +10263,73 @@ projects 9,476 build jobs, 820 umbrella modules, 821 trust files, an
 820-module/1,642-edge DAG, 5,207 axiom declarations, 7,360 blueprint
 declarations, English 16, and links 16 files/11 local links.  These current
 values remain pending until root-owned staged full verification.
+
+## Canonical common paper-rate threshold
+
+`PageSixtyTwoCommonPaperRateThreshold` specializes all four common allocation
+rates to the paper scalar
+
+`7 / 10 * paperThetaZero d`.
+
+The private scalar proof records the exact page-62 average identity
+
+`7 / 10 * theta_0 = (theta_0 / 2 + theta_L) / 2`
+
+using `layerTheta_last`, hence `theta_L = 9 / 10 * theta_0`.  Positivity of
+`theta_0` proves the four identical lower gaps above `theta_0 / 2`.  The
+Step-4 source gap follows from `theta_0 <= mainEstimateBaseExponent d`, the
+Step-3 source gap is the strict comparison with `9 / 10 * theta_0`, and the
+Step-5 source gap follows from `theta_0 < 1` together with `2 <= d`.  Step 2
+requires no additional source-side upper gap.  These are separate scalar
+facts; none is inferred from the aggregate five-power inequality.
+
+The bounded-width declaration keeps `d`, `L`, the positive width bound,
+`beta`, arbitrary real Maxwellian amplitude, and `Cstar 14`, followed by
+`2 <= d`, `1 <= L`, the strict width bound below one, and positivity of
+`beta` and `Cstar 14`, before the existential epsilon threshold.  An
+arbitrary common context and all layer-count, width, beta, Cstar, and epsilon
+relations remain later binders.  The exact-width declaration is only the
+forward equality-to-upper-width specialization.
+
+The full inherited paper map is equation (1.18) on printed page 6; Definition
+1.6 and equations (1.32), (1.34) on printed page 14; Proposition 3.25 and
+equations (3.14)--(3.19) on printed pages 33--34, with equations (3.15),
+(3.18), and (3.19) all on printed page 34; Proposition 5.16 on printed page
+49; Propositions 6.1--6.3 and equations (6.1)--(6.5) on printed page 61; and
+Steps 1--5 on printed page 62.  In particular, the Step-2 positive-layer
+carrier and equation-(3.19) factor `2`, the Step-4 nonempty-subset and
+complement carriers, and the terminal Step-3 and Step-5 budgets remain
+unchanged.  The quantified positive threshold and this formal scalar
+specialization are Lean-derived and are not printed verbatim in the paper.
+
+The dimension range is exactly `2 <= d`, without an upper bound.  The
+Maxwellian amplitude stays beneath `ENNReal.ofReal`; there is no sign premise
+or proof that it is the paper's eventual amplitude bound.  Natural `s` still
+permits zero, so the next representation-neutral selected-final-time
+consumer must add the paper-facing hypothesis `1 <= s` explicitly.
+
+The module constructs no context or parameter family, proves no width
+comparison, consumes no allocation, reconstructs no Formulae, and introduces
+no legacy allocation or reverse representation.  Existing legacy paper-rate
+endpoints remain exact-once and unchanged.  There is no aggregate-to-termwise
+inference, Proposition 5.18 result, uniform-time result, or Theorem 1
+conclusion.
+
+The source is frozen at SHA-256
+`7137cc70b0fc0dbc6a6aac29b6d7bcf1900be675a7d16b8ba173bdc07d501699`
+(169 lines, 7402 bytes, eight lexical imports, two public declarations, and
+eight private declarations).  Strict trust-zero source, target, future
+neutral-consumer, API, private-negative, allowed-axiom, dependency, hygiene,
+and independent final-byte audits passed before integration.
+
+The two public declarations enter both registries in source order; all eight
+private declarations remain absent, and the two legacy paper-rate entries
+remain exact-once and unmoved.  Clean verified predecessor
+`e793d82832d912d0c6dee16c852ee6ac21d9f5ef` has actual counts 9,476 build
+jobs, 820 umbrella modules, 821 trust files, an 820-module/1,642-edge import
+DAG, 5,207 axiom declarations, 7,360 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,477 build jobs, 821 umbrella modules, 822 trust files, an
+821-module/1,650-edge DAG, 5,209 axiom declarations, 7,362 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
