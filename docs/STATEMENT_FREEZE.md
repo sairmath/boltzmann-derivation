@@ -9567,6 +9567,63 @@ projects 9,485 build jobs, 829 umbrella modules, 830 trust files, an
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
 
+## Representation-neutral fixed-N coefficient statement freeze
+
+Two public statements are appended to
+`Boltzmann/Estimates/Proposition518Equation579FixedNRealCoefficient.lean`, in
+this exact order:
+
+1. `Boltzmann.Estimates.equation579FixedNRealCoefficient_nonnegative_of_initialApproximation`;
+2. `Boltzmann.Estimates.ofReal_equation579FixedNRealCoefficient_of_initialApproximation`.
+
+Each quantifies implicit natural numbers `d`, `s`, Proposition-3.25
+parameters, and dependent data.  It then takes exactly
+`hinitial : Proposition325InitialApproximation data`, independent tensor
+carrier `H : PaperLabelSubset s`, tail number `n`, retained carrier
+`H1 : PaperLabelSubset s`, and full ambient
+`z : PaperConfiguration d s`.  The first concludes nonnegativity of
+`equation579FixedNRealCoefficient data H n H1 z`.  The second states the exact
+`ENNReal.ofReal` equality with the initial-density tensor, whole native
+partition/factorial/activity weight, external indicator, and fixed-N tail
+coverage integral.
+
+Neither statement quantifies class enumerations or integral realizations.
+The existing private tensor rewrite has the same neutral premise.  The two
+legacy theorem signatures, including their complete equation-(3.16) binders,
+are byte-identical and unmoved; their bodies now use only the one-way
+projection `h316.1`.  The other five existing public declarations are
+unchanged.
+
+The exact paper map is equation (3.16)'s initial-value clause, printed page
+34, and equations (5.74), (5.75), (5.79), printed page 55.  These fix the
+fixed-N partition sector, separated tensor/normalization/external/tail
+factors, and their common coefficient.  The two neutral overloads are
+Lean-derived and not printed verbatim.
+
+No representation equivalence, reverse legacy construction,
+aggregate-to-termwise implication, particle-number sum, summability,
+sum-integral interchange, carrier identification, full signed equation
+(5.79), equation (5.80), printed equation (5.81), complete equation (5.82),
+Proposition 5.18, `B0`, zero-time bound, or Theorem 1 is frozen here.
+
+Review evidence dated 2026-08-18 gives source SHA-256
+`847bc45dfe361f892d039e71fe583a276c66c597ec20158b6aa25e3b3cf2ada5`
+(617 lines, 28689 bytes, three lexical imports, nine public declarations,
+thirteen private declarations).  The seven old public entries remain
+exact-once and unmoved.  The two new entries occur exact-once in source order
+in both registries; all private declarations remain absent.
+
+Clean verified predecessor
+`086decdc412d30260f1f575095a9e4e24d2890a8` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,730-edge DAG,
+5,231 axiom declarations, 7,384 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact eight-path static integration
+projects 9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,731-edge DAG, 5,233 axiom declarations, 7,386 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.  The next frozen
+dependency should be the representation-neutral fixed-N summability layer.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

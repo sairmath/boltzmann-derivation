@@ -8048,3 +8048,46 @@ links 16 files/11 local links.  Static integration projects 9,485 build jobs,
 axiom declarations, 7,384 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until root-owned staged
 full verification.
+
+### Representation-neutral fixed-N coefficient facts
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Initial-value clause of equation (3.16), printed page 34; fixed-N sector and partition weight in (5.74), separated tensor, normalization, external factors, and tail domain in (5.75), and common coefficient in (5.79), printed page 55 | `Boltzmann.Estimates.equation579FixedNRealCoefficient_nonnegative_of_initialApproximation` | From only `Proposition325InitialApproximation data`, proves nonnegativity of the exact real coefficient on independent `H`, tail number `n`, retained `H1`, and full ambient `z`.  The interface is Lean-derived and not printed verbatim. |
+| The same clauses and literal carriers | `Boltzmann.Estimates.ofReal_equation579FixedNRealCoefficient_of_initialApproximation` | Recovers through `ENNReal.ofReal` the initial-density tensor, complete native partition/factorial/activity weight, external indicator, and exact tail-domain integral without clipping.  No class enumeration or integral realization is quantified. |
+
+The existing private coefficient-to-initial-density rewrite now accepts only
+the neutral initial approximation.  The two legacy theorem statements retain
+their complete class-enumeration and integral-realization binders byte for
+byte and stay at their old registry positions.  Their proofs use only the
+one-way projection `h316.1`; neither theorem reconstructs a complete
+equation-(3.16) package or establishes a representation equivalence.
+
+All three set-valued roles remain separate: `H` is the independent tensor
+carrier, `H1` is the retained carrier, and the tail is indexed by the exact
+particle number `n`; no `H0` is inserted.  The real coefficient continues to
+depend on the full ambient configuration `z`.  No aggregate identity is
+inverted to obtain a termwise fact.
+
+This checkpoint does not prove a particle-number sum, summability,
+sum-integral interchange, full signed equation (5.79), equation (5.80),
+printed equation (5.81), complete equation (5.82), Proposition 5.18, `B0`, a
+zero-time correlation bound, or Theorem 1.  The summability module remains
+the next representation-neutral dependency.
+
+The source is frozen at SHA-256
+`847bc45dfe361f892d039e71fe583a276c66c597ec20158b6aa25e3b3cf2ada5`
+(617 lines, 28689 bytes, imports three, public nine, private thirteen).  Its
+seven existing public entries remain exact-once and unmoved; the two neutral
+names enter both registries exact-once in source order, and no private name is
+registered.
+
+Clean verified predecessor
+`086decdc412d30260f1f575095a9e4e24d2890a8` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,730-edge DAG,
+5,231 axiom declarations, 7,384 blueprint declarations, English 16, and
+links 16 files/11 local links.  Static integration projects 9,485 build jobs,
+829 umbrella modules, 830 trust files, an 829-module/1,731-edge DAG, 5,233
+axiom declarations, 7,386 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until root-owned staged
+full verification.
