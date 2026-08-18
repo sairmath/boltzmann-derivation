@@ -18139,3 +18139,55 @@ declarations, English 16, and links 16 files/11 local links.  This exact
 six-path static integration projects all counts unchanged except for the
 814-module/1,589-edge import DAG.  These current values remain pending until
 the root-owned staged full verification.
+
+## 2026-08-18: commonize the Step-5 logarithmic threshold
+
+Added `PageSixtyTwoCommonStepFiveLogRate.lean` and migrated the existing
+legacy Step-5 logarithmic module.  The context-independent ENNReal absorber
+now has one declaration in the common owner under its unchanged fully
+qualified name; its signature and proof body are byte-identical to the
+predecessor.  The two new common endpoints mirror the exact terminal scalar
+consumer and threshold theorem on `MainEstimateCommonContext`.  The legacy
+module retains its two public signatures and bodies byte-for-byte and keeps
+one private scalar specialization that calls the moved generic theorem.
+
+The direct source map is Theorem 1 on printed page 6, Definition 1.6 and
+equation (1.32) on printed page 14, and Step 5 on printed page 62.  The scalar
+proof does not claim pages 34, 49, or 61 as direct inputs.  Its quantified
+positive-epsilon threshold is a Lean-derived consequence of the Step-5
+absorption argument and is not stated verbatim in the paper.  Both context
+consumers preserve the natural terminal cap, `ENNReal.ofReal A`,
+`(pi / (2 * beta))^(d / 2)`, the Euclidean ball-volume constant, and
+`epsilon^d`.  They use only `A_terminal_cast_le_log`, the lower floor
+comparison `(A_L : Real) <= |log epsilon|`, from the supplied full
+`A_terminal_spec`; they use neither the strict successor inequality nor a
+real-valued cap equality.
+
+The threshold fixes `d`, positive `beta`, `A`, and `targetRate < d` before
+the context and epsilon vary.  It is all-dimensional and introduces no sign
+premise on `A`, which remains under `ENNReal.ofReal`.  Neither source
+constructs a context, hierarchy, allocation, combined threshold, Formulae
+package, reverse representation, high-dimensional remainder estimate,
+Proposition 5.18 result, uniform-time theorem, or Theorem 1 conclusion, and
+neither infers a termwise fact from an aggregate bound.
+
+The common source is frozen at SHA-256
+`38dafb8c2a088ae2faade003b898f08da63095becaa9902b44483fc8db551afd`
+(240 lines, 10753 bytes, five lexical imports, three public theorems, two
+private helpers).  The migrated legacy source is frozen at SHA-256
+`c0709383e54e11757163958f8b3feae5bbe3b90a158dcd3e3328f8f9243a5964`
+(159 lines, 6932 bytes, two lexical imports, two public theorems, one private
+helper).  Strict source, direct-downstream, allowed-axiom, and independent
+final-byte audits passed before integration.
+
+The generic registry entry remains in place and exact-once, as do both
+legacy entries.  Only the two new common names are appended to both
+registries in source order; private declarations remain absent.  Clean
+verified predecessor `422f662eeaf5fc97a98ae01b82791393f6673ad3` has actual
+counts 9,470 build jobs, 814 umbrella modules, 815 trust files, an
+814-module/1,589-edge import DAG, 5,197 axiom declarations, 7,350 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+ten-path static integration projects 9,471 build jobs, 815 umbrella modules,
+816 trust files, an 815-module/1,595-edge DAG, 5,199 axiom declarations,
+7,352 blueprint declarations, English 16, and links 16 files/11 local links.
+These values remain pending until the root-owned staged full verification.

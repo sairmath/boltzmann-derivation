@@ -7246,3 +7246,51 @@ declarations, English 16, and links 16 files/11 local links.  Static
 integration projects the same counts except for the dependency-honest
 814-module/1,589-edge import DAG.  These current values remain pending until
 root-owned staged full verification.
+
+### Representation-neutral Step-5 logarithmic absorption
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| The context-independent logarithmic absorption used in Step 5, printed page 62 | `Boltzmann.Estimates.exists_pos_ennreal_const_mul_absLog_rpow_mul_rpow_le_rpow` | Existing fully qualified declaration moved from the legacy module to the common owner with literal signature and proof body unchanged.  A finite ENNReal constant and fixed logarithmic power are absorbed whenever `targetRate < sourceRate`. |
+| Definition 1.6 and equation (1.32), printed page 14; the terminal-cap use in Step 5, printed page 62 | `Boltzmann.Estimates.commonFinalStepFiveBudget_terminal_le_of_logPowerScalar` | New common-context consumer of an explicit scalar comparison.  It uses only `A_terminal_cast_le_log`, `(A_L : Real) <= |log epsilon|`, from the supplied full floor specification.  It preserves the squared cap and exact terminal budget and does not assert the scalar premise. |
+| Theorem 1, printed page 6; Definition 1.6 and equation (1.32), printed page 14; Step 5, printed page 62 | `Boltzmann.Estimates.exists_pos_commonFinalStepFiveBudget_terminal_le_epsilonPower` | For fixed `d`, positive `beta`, amplitude `A`, and `targetRate < d`, chooses one positive threshold before the common context and its epsilon vary.  It retains `ENNReal.ofReal A`, the Gaussian factor, Euclidean ball-volume constant, and dimensional epsilon power.  No sign premise on `A` is added. |
+| The same direct sources under the existing legacy carrier | `Boltzmann.Estimates.finalStepFiveBudget_terminal_le_of_logPowerScalar`; `Boltzmann.Estimates.exists_pos_finalStepFiveBudget_terminal_le_epsilonPower` | Both legacy signatures and complete theorem bodies remain byte-identical.  The module now obtains only the generic scalar absorber from the common owner; it performs no context conversion. |
+
+The quantified positive-epsilon threshold is a Lean-derived consequence of
+the absorption argument in Step 5; the paper does not state that threshold
+verbatim.  Accordingly, the first table row maps the mechanism used by Step
+5, not a separately printed quantitative threshold theorem.
+
+Equations on printed pages 34 and 49 and Propositions 6.1--6.3 on printed
+page 61 are part of the surrounding final assembly and upstream estimates,
+not direct inputs to these scalar proofs.  The common and legacy consumers
+use the lower floor direction only; neither uses
+`|log epsilon| < A_L + 1` or an equality with the natural cap.  Every common
+declaration is all-dimensional, and the amplitude remains normalized through
+`ENNReal.ofReal` without `0 <= A`.
+
+No hierarchy or context family, rate allocation, combined threshold,
+Formulae package, reverse representation, aggregate-to-termwise inference,
+high-dimensional remainder estimate, Proposition 5.18 result, uniform-time
+statement, or Theorem 1 conclusion is mapped here.
+
+`Boltzmann/Estimates/PageSixtyTwoCommonStepFiveLogRate.lean` is frozen at
+SHA-256
+`38dafb8c2a088ae2faade003b898f08da63095becaa9902b44483fc8db551afd`
+(240 lines, 10753 bytes, five imports, three public declarations, two private
+helpers).  Migrated
+`Boltzmann/Estimates/PageSixtyTwoStepFiveLogRate.lean` is frozen at SHA-256
+`c0709383e54e11757163958f8b3feae5bbe3b90a158dcd3e3328f8f9243a5964`
+(159 lines, 6932 bytes, two imports, two public declarations, one private
+helper).  Independent final-byte audits passed.
+
+The existing generic and legacy registry entries remain exact-once and
+unmoved; only the two new common endpoints are appended in source order.
+Clean verified predecessor `422f662eeaf5fc97a98ae01b82791393f6673ad3`
+has actual counts 9,470 build jobs, 814 umbrella modules, 815 trust files, an
+814-module/1,589-edge import DAG, 5,197 axiom declarations, 7,350 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,471 build jobs, 815 umbrella modules, 816 trust files,
+an 815-module/1,595-edge DAG, 5,199 axiom declarations, 7,352 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.

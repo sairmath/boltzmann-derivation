@@ -9812,3 +9812,65 @@ six-path static integration projects the same build, umbrella, trust, axiom,
 blueprint, English, and link counts, with an 814-module/1,589-edge import
 DAG.  These current values remain pending until the root-owned staged full
 verification.
+
+## Representation-neutral Step-5 logarithmic threshold
+
+`PageSixtyTwoCommonStepFiveLogRate` now owns the context-independent ENNReal
+logarithmic absorber under its unchanged fully qualified name
+`exists_pos_ennreal_const_mul_absLog_rpow_mul_rpow_le_rpow`.  Its literal
+signature and complete declaration body are unchanged from the former legacy
+owner.  The theorem assumes only that its ENNReal constant is finite and that
+the target rate is strictly below the source rate; all fixed data precede the
+positive epsilon threshold and the varying epsilon.
+
+The two new common declarations consume the exact terminal Step-5 budget and
+construct its small-epsilon bound.  Their direct paper sources are Theorem 1
+on printed page 6 for the Maxwellian weight and amplitude, Definition 1.6 and
+equation (1.32) on printed page 14 for the natural terminal cap, and Step 5 on
+printed page 62 for the excluded-overlap term and its logarithmic absorption.
+Pages 34, 49, and 61 belong to the surrounding assembly and upstream
+estimates; they are not claimed as direct sources of this scalar proof.
+The quantified positive-epsilon threshold is a Lean-derived consequence of
+the absorption argument in Step 5; the paper does not state that threshold
+verbatim.
+
+The exact constants remain `ENNReal.ofReal A`,
+`(pi / (2 * beta))^(d / 2)`, the Euclidean ball-volume constant, the squared
+terminal cap, and `epsilon^d`.  The supplied common context retains the full
+`A_terminal_spec`.  The terminal consumer uses only
+`A_terminal_cast_le_log`, namely `(A_L : Real) <= |log epsilon|`; it does not
+use the strict successor inequality or identify the natural cap with the
+real logarithm.  The formal endpoint retains `0 < beta` and
+`targetRate < d`, but introduces no sign premise on `A`, which remains under
+`ENNReal.ofReal`.  The statements are all-dimensional.
+
+`PageSixtyTwoStepFiveLogRate` now imports the common scalar owner and retains
+only its one private legacy scalar specialization and its two existing public
+endpoints.  Both legacy public signatures and complete theorem bodies are
+byte-identical to the predecessor.  No common context is converted into a
+legacy context, and no representation bridge or aggregate-to-termwise
+inference is used.
+
+The common source constructs no context, hierarchy, allocation, combined
+threshold, Formulae package, high-dimensional remainder estimate,
+Proposition 5.18 result, uniform-time statement, or Theorem 1 conclusion.
+Its SHA-256 is
+`38dafb8c2a088ae2faade003b898f08da63095becaa9902b44483fc8db551afd`
+(240 lines, 10753 bytes, five lexical imports, three public theorems, two
+private helpers).  The migrated legacy source SHA-256 is
+`c0709383e54e11757163958f8b3feae5bbe3b90a158dcd3e3328f8f9243a5964`
+(159 lines, 6932 bytes, two lexical imports, two public theorems, one private
+helper).  Independent final-byte audits passed on both.
+
+The generic declaration keeps its one existing entry in each registry; the
+two legacy entries are unchanged.  Only the two new common endpoints enter
+both registries, in common-source order.  All three private helpers are
+excluded.  Clean verified predecessor
+`422f662eeaf5fc97a98ae01b82791393f6673ad3` has actual counts 9,470 build
+jobs, 814 umbrella modules, 815 trust files, an 814-module/1,589-edge import
+DAG, 5,197 axiom declarations, 7,350 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact ten-path static integration
+projects 9,471 build jobs, 815 umbrella modules, 816 trust files, an
+815-module/1,595-edge DAG, 5,199 axiom declarations, 7,352 blueprint
+declarations, English 16, and links 16 files/11 local links.  These current
+values remain pending until the root-owned staged full verification.

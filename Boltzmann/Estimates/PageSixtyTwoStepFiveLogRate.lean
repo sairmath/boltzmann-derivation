@@ -1,17 +1,42 @@
+import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
 
 /-!
-# Small-epsilon absorption for the page-62 Step-5 logarithmic factor
+# Legacy page-62 Step-5 logarithmic endpoint after scalar-owner migration
 
-This module separates a scalar threshold, whose constant and rates are fixed
-before epsilon varies, from the consumer for a fixed page-62 context.  It
-closes the exact logarithmic-power mechanism in Step 5 without manufacturing
-the qualitative parameter hierarchy.
+## Source map and preserved API
 
-The results do not choose the Step-5 target rate, prove that it is stronger
-than the final paper exponent, construct the Step-2--4 scalar gates, or combine
-their thresholds into the global `epsilon_0` required by Theorem 1.
+Definition 1.6 and equation (1.32) on printed page 14 give the natural
+terminal cap.  Theorem 1 on printed page 6 supplies the Maxwellian weight
+and amplitude, and Step 5 on printed page 62 gives the exact
+excluded-overlap term absorbed here.  The two legacy public endpoint
+signatures remain word-for-word unchanged.
+
+The threshold still fixes the dimension, positive Maxwellian weight,
+amplitude, and target rate before a supplied legacy context and its epsilon
+vary.  It preserves the natural terminal cap, `ENNReal.ofReal A`, the full
+Gaussian and Euclidean-ball constants, and the dimensional epsilon power.
+The terminal consumer uses exactly `A_terminal_cast_le_log`,
+`(A_L : Real) <= |log epsilon|`, from the supplied full
+`A_terminal_spec`; it does not use the strict successor direction or identify
+the natural cap with a real number.
+
+The representation-independent ENNReal logarithmic absorber keeps its
+existing fully qualified name, signature, and proof body, but its unique
+declaration now belongs to `PageSixtyTwoCommonStepFiveLogRate`.  This legacy
+module imports that owner and uses the theorem in its one remaining private
+scalar helper.  No common context is extended to a legacy context, no
+representation bridge is used, and no aggregate inequality is inverted.
+
+This module constructs no hierarchy, context family, allocation, combined
+threshold, Formulae package, high-dimensional remainder estimate,
+Proposition 5.18 result, uniform-time statement, or Theorem 1 conclusion.
+Its two lexical imports directly own the moved scalar absorber and the
+unchanged legacy Step-5 budget.
 -/
+
+set_option autoImplicit false
+set_option warningAsError true
 
 namespace Boltzmann.Estimates
 
@@ -20,82 +45,6 @@ open scoped ENNReal
 
 noncomputable section
 
-private theorem exists_pos_real_const_mul_absLog_rpow_mul_rpow_le_rpow
-    (constant logPower sourceRate targetRate : ℝ)
-    (hrate : targetRate < sourceRate) :
-    ∃ ε₀ : ℝ, 0 < ε₀ ∧ ∀ ε : ℝ, 0 < ε → ε ≤ ε₀ →
-      constant * |Real.log ε| ^ logPower * ε ^ sourceRate ≤
-        ε ^ targetRate := by
-  let gap : ℝ := sourceRate - targetRate
-  have hgap : 0 < gap := sub_pos.mpr hrate
-  have hquotient :
-      Tendsto (fun ε : ℝ ↦ |Real.log ε| ^ logPower / ε ^ (-gap))
-        (𝓝[>] 0) (𝓝 0) :=
-    (isLittleO_abs_log_rpow_rpow_nhdsGT_zero logPower
-      (neg_lt_zero.mpr hgap)).tendsto_div_nhds_zero
-  have hproduct :
-      Tendsto (fun ε : ℝ ↦ |Real.log ε| ^ logPower * ε ^ gap)
-        (𝓝[>] 0) (𝓝 0) := by
-    apply hquotient.congr'
-    filter_upwards [eventually_mem_nhdsWithin] with ε hε
-    rw [Real.rpow_neg hε.out.le, div_inv_eq_mul]
-  have hscaled :
-      Tendsto
-        (fun ε : ℝ ↦ constant * (|Real.log ε| ^ logPower * ε ^ gap))
-        (𝓝[>] 0) (𝓝 0) := by
-    simpa using tendsto_const_nhds.mul hproduct
-  have hnear :
-      {ε : ℝ |
-          constant * (|Real.log ε| ^ logPower * ε ^ gap) < 1} ∈
-        𝓝[>] 0 :=
-    hscaled.eventually (Iio_mem_nhds zero_lt_one)
-  obtain ⟨δ, hδ, hball⟩ := Metric.mem_nhdsWithin_iff.mp hnear
-  refine ⟨δ / 2, half_pos hδ, ?_⟩
-  intro ε hε hε₀
-  have hεball : ε ∈ Metric.ball (0 : ℝ) δ := by
-    rw [Metric.mem_ball, Real.dist_eq, sub_zero, abs_of_pos hε]
-    linarith
-  have hsmall :
-      constant * (|Real.log ε| ^ logPower * ε ^ gap) < 1 :=
-    hball ⟨hεball, hε⟩
-  calc
-    constant * |Real.log ε| ^ logPower * ε ^ sourceRate =
-        ε ^ targetRate *
-          (constant * (|Real.log ε| ^ logPower * ε ^ gap)) := by
-      rw [show sourceRate = targetRate + gap by simp [gap], Real.rpow_add hε]
-      ring
-    _ ≤ ε ^ targetRate * 1 :=
-      mul_le_mul_of_nonneg_left hsmall.le
-        (Real.rpow_nonneg hε.le targetRate)
-    _ = ε ^ targetRate := mul_one _
-
-/-- A fixed finite ENNReal constant and a fixed logarithmic power are absorbed
-by any strictly weaker epsilon power below one positive threshold.  The
-constant and all three exponents are quantified before the varying epsilon. -/
-theorem exists_pos_ennreal_const_mul_absLog_rpow_mul_rpow_le_rpow
-    (constant : ℝ≥0∞) (hconstant : constant ≠ ⊤)
-    (logPower sourceRate targetRate : ℝ)
-    (hrate : targetRate < sourceRate) :
-    ∃ ε₀ : ℝ, 0 < ε₀ ∧ ∀ ε : ℝ, 0 < ε → ε ≤ ε₀ →
-      constant * ENNReal.ofReal (|Real.log ε| ^ logPower) *
-          ENNReal.ofReal (ε ^ sourceRate) ≤
-        ENNReal.ofReal (ε ^ targetRate) := by
-  obtain ⟨ε₀, hε₀, hall⟩ :=
-    exists_pos_real_const_mul_absLog_rpow_mul_rpow_le_rpow
-      constant.toReal logPower sourceRate targetRate hrate
-  refine ⟨ε₀, hε₀, ?_⟩
-  intro ε hε hε₀
-  rw [← ENNReal.ofReal_toReal hconstant,
-    ← ENNReal.ofReal_mul ENNReal.toReal_nonneg,
-    ← ENNReal.ofReal_mul
-      (mul_nonneg ENNReal.toReal_nonneg
-        (Real.rpow_nonneg (abs_nonneg _) logPower))]
-  exact ENNReal.ofReal_le_ofReal (hall ε hε hε₀)
-
-/-- The exact dimensional and Maxwellian constant in page-62 Step 5, followed
-by the squared logarithmic cap, is absorbed by every rate strictly below the
-dimensional epsilon power.  The fixed data `d`, `beta`, `A`, and `targetRate`
-all precede the varying epsilon. -/
 private theorem exists_pos_finalStepFiveScalar_le_epsilonPower
     (d : ℕ) (beta A targetRate : ℝ)
     (hrate : targetRate < (d : ℝ)) :
@@ -180,8 +129,7 @@ theorem finalStepFiveBudget_terminal_le_of_logPowerScalar
 
 /-- For fixed dimension, positive Maxwellian weight, amplitude, and target
 rate below the dimensional power, one positive threshold controls the exact
-terminal Step-5 budget for every compatible context below that threshold.  In
-particular, the threshold is chosen before the context's epsilon varies. -/
+terminal Step-5 budget for every compatible legacy context below it. -/
 theorem exists_pos_finalStepFiveBudget_terminal_le_epsilonPower
     (d : ℕ) (beta A targetRate : ℝ)
     (hbeta : 0 < beta)
@@ -206,3 +154,6 @@ theorem exists_pos_finalStepFiveBudget_terminal_le_epsilonPower
 end
 
 end Boltzmann.Estimates
+
+#print axioms Boltzmann.Estimates.finalStepFiveBudget_terminal_le_of_logPowerScalar
+#print axioms Boltzmann.Estimates.exists_pos_finalStepFiveBudget_terminal_le_epsilonPower
