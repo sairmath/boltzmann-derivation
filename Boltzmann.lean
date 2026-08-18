@@ -19,6 +19,7 @@ import Boltzmann.Combinatorics.RootedTruncatedPenroseRegime
 import Boltzmann.Combinatorics.RootedTruncatedPenroseReverse
 import Boltzmann.Estimates.BolToL1
 import Boltzmann.Estimates.ExcludedOverlap
+import Boltzmann.Estimates.FinalTimeCommonContextBridge
 import Boltzmann.Estimates.FinalTimeRepresentationBridge
 import Boltzmann.Estimates.LatticeBallsCoverDimension
 import Boltzmann.Estimates.LayerErrorIteration
