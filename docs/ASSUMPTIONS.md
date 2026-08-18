@@ -10019,3 +10019,69 @@ projects 9,473 build jobs, 817 umbrella modules, 818 trust files, an
 817-module/1,615-edge DAG, 5,203 axiom declarations, 7,356 blueprint
 declarations, English 16, and links 16 files/11 local links.  These current
 values remain pending until root-owned staged full verification.
+
+## Shared representation-independent Step-4 binomial owner
+
+`PageSixtyTwoCommonStepFourRate` now uniquely owns
+`Boltzmann.Estimates.stepFourNonemptySubsetSum_le_binomial`.  The public
+fully qualified name, signature, and complete theorem body are byte-identical
+to the predecessor.  Its real-power factorization helper also moves
+byte-for-byte.  The complement-cardinality helper keeps the same signature
+and literal paper carrier while replacing its dependency on the legacy owner
+by an explicit local equivalence.  The common source imports only the direct
+owner of those paper-label carriers and equivalences.
+
+The direct mathematical source is the finite cumulant expansion (3.15) on
+printed page 34, Proposition 6.2, equation (6.3), on printed page 61, and
+Step 4 on printed page 62.  The exact left side remains a finite sum over
+nonempty `PaperLabelSubset s`, with the
+`PaperParticleLabel` complement subtype, its `Fintype.card`,
+`ENNReal.ofReal`, and exponent `base + gain * H.card`.  Its conclusion is
+exactly
+
+`ENNReal.ofReal (epsilon ^ base) *
+  (massBound + ENNReal.ofReal (epsilon ^ gain)) ^ s`.
+
+The proof enlarges the nonempty carrier to the full powerset and applies the
+finite binomial identity.  This majorant is a Lean-derived calculation behind
+the page-62 word "negligible" and is not stated verbatim in the paper.  It
+does not prove Proposition 6.2 or infer any termwise estimate from an
+aggregate inequality.
+
+`PageSixtyTwoStepFourRate` retains the existing
+`stepFourNonemptySubsetSum_le_paperTheta_of_terminalAbsorption` declaration
+and complete proof body byte-for-byte.  Definition 1.6 and equations (1.32)
+and (1.34) on printed page 14 supply the paper exponent and natural terminal
+cap used by that specialization.  The wrapper converts the literal
+`(s : Real) <= |log epsilon|` range to `s <= A_L` through the supplied full
+`A_terminal_spec`, and still requires the terminal scalar absorption
+inequality explicitly.  It neither constructs a threshold nor identifies the
+natural cap with a real logarithm.
+
+Equation (3.19) on printed page 34 remains the source of the factor `2` in the
+separate Step-2 layer iteration.  This Step-4 ownership migration neither
+consumes, removes, nor changes that factor.  It constructs no context,
+hierarchy, rate allocation, Formulae package, high-dimensional estimate,
+uniform-time statement, or Theorem 1 conclusion; it supplies no
+common-to-legacy map and performs no aggregate-to-termwise inversion.
+
+The common source is frozen at SHA-256
+`644e8726b4cffd7944ab2c618c2abf8a72fba500c09b80bafe343294ecbe40d5`
+(155 lines, 6315 bytes, one lexical import, one public theorem, two private
+theorems).  The migrated legacy source is frozen at SHA-256
+`862140d86cfa0236d87533fa5d8702f54eca72e5c268ee2c6108f64e5eb48a11`
+(114 lines, 4763 bytes, four lexical imports, one public theorem, no private
+declarations).  Strict source, direct-downstream, allowed-axiom, and
+independent final-byte audits passed before integration.
+
+Both existing public registry entries remain exact-once and unmoved, so this
+ownership migration adds no public API name; both private declarations remain
+absent from the registries.  Clean verified predecessor
+`fe484a434e5dc7eb510e332ddaf08031113fee50` has actual counts 9,473 build
+jobs, 817 umbrella modules, 818 trust files, an 817-module/1,615-edge import
+DAG, 5,203 axiom declarations, 7,356 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,474 build jobs, 818 umbrella modules, 819 trust files, an
+818-module/1,619-edge DAG, the same 5,203 axiom declarations and 7,356
+blueprint declarations, English 16, and links 16 files/11 local links.  These
+current values remain pending until root-owned staged full verification.

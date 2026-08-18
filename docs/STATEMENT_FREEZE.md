@@ -8689,6 +8689,66 @@ axiom declarations, 7,356 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until root-owned staged
 full verification.
 
+## Shared representation-independent Step-4 binomial-owner freeze
+
+The new source is
+`Boltzmann/Estimates/PageSixtyTwoCommonStepFourRate.lean`.  Its sole lexical
+import is `Boltzmann.Molecule.CumulantFormula`, the direct owner of the exact
+paper-label carriers and equivalences.  Its one public declaration is
+`Boltzmann.Estimates.stepFourNonemptySubsetSum_le_binomial`; the declaration's
+fully qualified name, signature, and theorem body are byte-identical to the
+predecessor.  Two helper theorems are private.
+
+Equation (3.15) on printed page 34 supplies the finite cumulant expansion,
+Proposition 6.2, equation (6.3), on printed page 61 supplies the nonempty
+cumulant cardinality gain, and Step 4 on printed page 62 supplies the finite
+nonempty-subset sum.  The theorem retains the literal
+`PaperLabelSubset s` carrier, its nonempty filter, the
+`PaperParticleLabel` complement subtype, complement `Fintype.card`,
+`ENNReal.ofReal`, and exponent `base + gain * H.card`.  Its exact conclusion
+is the binomial majorant
+`ENNReal.ofReal (epsilon ^ base) *
+(massBound + ENNReal.ofReal (epsilon ^ gain)) ^ s`.
+
+The proof's passage to the full powerset and finite binomial identity is a
+Lean-derived calculation behind the paper's Step-4 negligibility statement;
+it is not printed verbatim in the paper.  It is not a proof of Proposition
+6.2 and supplies no termwise conclusion from the aggregate inequality.
+
+The migrated `Boltzmann/Estimates/PageSixtyTwoStepFourRate.lean` has four
+lexical imports, no private declarations, and one public theorem,
+`stepFourNonemptySubsetSum_le_paperTheta_of_terminalAbsorption`.  That
+declaration and its complete proof body are byte-identical to the predecessor.
+Definition 1.6 and equations (1.32) and (1.34) on printed page 14 supply its
+paper exponent and terminal cap.  The wrapper uses the supplied full
+`A_terminal_spec` to transport `(s : Real) <= |log epsilon|` to
+`s <= A_L`, while its terminal absorption stays an explicit premise.
+
+Equation (3.19) on printed page 34 retains its factor `2` in the independent
+Step-2 iteration and is unchanged by this Step-4 owner migration.  No context
+or hierarchy, threshold, allocation, Formulae package, reverse
+representation, aggregate-to-termwise inference, high-dimensional estimate,
+uniform-time result, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-18 gives common-source SHA-256
+`644e8726b4cffd7944ab2c618c2abf8a72fba500c09b80bafe343294ecbe40d5`
+(155 lines, 6315 bytes, imports one, public one, private two) and legacy source
+SHA-256
+`862140d86cfa0236d87533fa5d8702f54eca72e5c268ee2c6108f64e5eb48a11`
+(114 lines, 4763 bytes, imports four, public one, private zero).  Strict,
+downstream, allowed-axiom, and independent final-byte audits passed.
+
+The two existing public entries remain exact-once and unmoved in each
+registry; no public name is added and both private names remain excluded.
+Clean verified predecessor `fe484a434e5dc7eb510e332ddaf08031113fee50` has
+actual counts 9,473 build jobs, 817 umbrella modules, 818 trust files, an
+817-module/1,615-edge import DAG, 5,203 axiom declarations, 7,356 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,474 build jobs, 818 umbrella modules, 819 trust files,
+an 818-module/1,619-edge DAG, unchanged 5,203 axiom declarations and 7,356
+blueprint declarations, English 16, and links 16 files/11 local links.  These
+values remain pending until root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

@@ -7402,3 +7402,52 @@ integration projects 9,473 build jobs, 817 umbrella modules, 818 trust files,
 an 817-module/1,615-edge DAG, 5,203 axiom declarations, 7,356 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+### Shared representation-independent Step-4 binomial reduction
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (3.15), printed page 34; Proposition 6.2, equation (6.3), printed page 61; Step 4, printed page 62 | `Boltzmann.Estimates.stepFourNonemptySubsetSum_le_binomial` | Existing public declaration moved to `PageSixtyTwoCommonStepFourRate` with its fully qualified name, signature, and complete body byte-identical.  It preserves the nonempty `PaperLabelSubset s` carrier, complementary `PaperParticleLabel` subtype cardinality, `ENNReal.ofReal`, exponent `base + gain * H.card`, and the exact binomial majorant. |
+| Definition 1.6 and equations (1.32) and (1.34), printed page 14; equation (3.15), printed page 34; Proposition 6.2, equation (6.3), printed page 61; Step 4, printed page 62 | `Boltzmann.Estimates.stepFourNonemptySubsetSum_le_paperTheta_of_terminalAbsorption` | Existing legacy declaration and proof body remain byte-identical.  It specializes the base and gain, transports the literal logarithmic particle range through the supplied `A_terminal_spec`, and consumes an explicit terminal absorption premise. |
+
+The common theorem proves exactly
+`ENNReal.ofReal (epsilon ^ base) *
+(massBound + ENNReal.ofReal (epsilon ^ gain)) ^ s` as an upper bound after
+enlarging the nonempty-subset sum to the full powerset.  This finite binomial
+calculation is Lean-derived from the page-62 Step-4 sum and is not printed
+verbatim in the paper.  It proves no analytic cumulant estimate and derives no
+termwise assertion from the aggregate bound.
+
+Equation (3.19) on printed page 34 governs the separate Step-2 layer
+iteration, including its factor `2`.  The shared Step-4 owner does not use or
+alter that factor.  The legacy wrapper retains the complete
+`A_terminal_spec` and uses only its direction from
+`(s : Real) <= |log epsilon|` to `s <= A_L`; the terminal scalar comparison
+remains a premise rather than a threshold manufactured from qualitative
+smallness.
+
+No context or hierarchy, threshold, rate allocation, Formulae package,
+reverse representation, aggregate-to-termwise inference, high-dimensional
+remainder estimate, Proposition 5.18 result, uniform-time statement, or
+Theorem 1 conclusion is mapped here.
+
+`Boltzmann/Estimates/PageSixtyTwoCommonStepFourRate.lean` is frozen at
+SHA-256
+`644e8726b4cffd7944ab2c618c2abf8a72fba500c09b80bafe343294ecbe40d5`
+(155 lines, 6315 bytes, one import, one public declaration, two private
+declarations).  Migrated
+`Boltzmann/Estimates/PageSixtyTwoStepFourRate.lean` is frozen at SHA-256
+`862140d86cfa0236d87533fa5d8702f54eca72e5c268ee2c6108f64e5eb48a11`
+(114 lines, 4763 bytes, four imports, one public declaration, no private
+declarations).  Independent final-byte audits passed.
+
+The two existing public registry entries remain exact-once and unmoved; no
+new public name is registered and both private names remain excluded.  Clean
+verified predecessor `fe484a434e5dc7eb510e332ddaf08031113fee50` has actual
+counts 9,473 build jobs, 817 umbrella modules, 818 trust files, an
+817-module/1,615-edge import DAG, 5,203 axiom declarations, 7,356 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,474 build jobs, 818 umbrella modules, 819 trust files,
+an 818-module/1,619-edge DAG, unchanged 5,203 axiom declarations and 7,356
+blueprint declarations, English 16, and links 16 files/11 local links.  These
+values remain pending until root-owned staged full verification.

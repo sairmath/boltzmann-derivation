@@ -14,82 +14,69 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-ten-path staged checkpoint descends directly from clean
-verified predecessor `74bb79a0dfe339e171a92c7d1e607b0327f992bc`.  It adds
-one common Step-4 source, migrates its existing legacy counterpart, adds one
-lexical umbrella and axiom-audit import, registers exactly two new common
-public declarations, and updates the five English ledgers.
+The current exact-nine-path verified checkpoint descends directly from clean
+verified predecessor `fe484a434e5dc7eb510e332ddaf08031113fee50`.  It adds
+one shared Step-4 combinatorics source, migrates its existing legacy owner,
+adds one lexical umbrella and axiom-audit import, and updates the five English
+ledgers.  The blueprint registry and `PageSixtyTwoFinalRateConstructors` are
+unchanged.
 
-On this exact staged index, the root-owned unique full verification passed
-with:
+On this exact staged nine-path index, the root-owned unique full verification
+passed with 9,474 build jobs, 818 umbrella modules, 819 trust files, an
+818-module/1,619-edge import DAG, 5,203 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,356 blueprint declarations,
+English 16, and links 16 files/11 local links.  Gate 9 performed its expected
+skip because `Boltzmann/Examples.lean` is absent, and gate 10 was clean.
+These are authoritative results from that unique full run on the exact staged
+index, not static projections.  After this actualization only the generated
+umbrella, English-documentation, and documentation-link checks may be rerun;
+do not run a second full verification.
 
-- 9,473 build jobs;
-- 817 generated umbrella modules and 818 trust-audited Lean files;
-- an 817-module/1,615-internal-edge import DAG;
-- 5,203 axiom-audited declarations using only `Classical.choice`,
-  `Quot.sound`, and `propext`;
-- 7,356 blueprint declarations;
-- the English check on 16 files;
-- the documentation-link check on 16 files and 11 local links;
-- the expected gate-9 skip because `Boltzmann/Examples.lean` is absent; and
-- a clean generated/dependency gate 10.
-
-These are authoritative actual results from the unique full verification on
-the exact staged index, not projections from source-local or static checks.
-Do not rerun the full verification merely to reproduce them.  After that run,
-only this handoff section was actualized and restaged; only the generated
-umbrella, English-documentation, and documentation-link checks may be rerun
-as post-actualization static confirmation before the final staged audit.
-
-### Current common Step-4 logarithmic frontier
+### Current shared Step-4 combinatorics-owner frontier
 
 The authoritative common source is
-`Boltzmann/Estimates/PageSixtyTwoCommonStepFourLogRate.lean`, SHA-256
-`9c2f1a796b7be0114b4d1dd3745d637ad2a5c8a2dfacaa2e2257349fe37cc1a1`,
-261 lines and 12442 bytes, with eight lexical imports, three public theorems,
-and three private declarations.  The migrated legacy source is
-`Boltzmann/Estimates/PageSixtyTwoStepFourLogRate.lean`, SHA-256
-`adcf266e36f536bad0f6aaff1a3d19af0c8445a57d2f839a13e0f64a30aa94f1`,
-149 lines and 6755 bytes, with six lexical imports, two public theorems, and
-two private declarations.
+`Boltzmann/Estimates/PageSixtyTwoCommonStepFourRate.lean`, SHA-256
+`644e8726b4cffd7944ab2c618c2abf8a72fba500c09b80bafe343294ecbe40d5`,
+155 lines and 6315 bytes, with one lexical import, one public theorem, and two
+private theorems.  The migrated legacy source is
+`Boltzmann/Estimates/PageSixtyTwoStepFourRate.lean`, SHA-256
+`862140d86cfa0236d87533fa5d8702f54eca72e5c268ee2c6108f64e5eb48a11`,
+114 lines and 4763 bytes, with four lexical imports, one public theorem, and
+no private declarations.
 
-The context-independent generic absorber moves to the common owner with its
-fully qualified name, literal signature, and full body unchanged.  Its
-private power helper likewise moves byte-for-byte.  The legacy private
-constant/formula and both public theorem blocks remain byte-identical.  Only
-`commonFinalLayerStepFourTerminalBinomial_le_of_logCapScalar` and
-`exists_pos_commonFinalLayerStepFourTerminalBinomial_le_epsilonPower` are
-new.
+`stepFourNonemptySubsetSum_le_binomial` keeps its fully qualified name,
+signature, and complete theorem body byte-for-byte.  Its private real-power
+factorization helper also moves byte-for-byte.  The complement-cardinality
+helper keeps its exact signature and paper carrier while using an explicit
+local equivalence instead of depending on the legacy module.  The legacy
+`stepFourNonemptySubsetSum_le_paperTheta_of_terminalAbsorption` declaration
+and proof body likewise remain byte-identical.
 
-The direct paper map is Definition 1.6 and equations (1.32) and (1.34) on
-printed page 14, Proposition 6.2 and equation (6.3) on printed page 61, and
-Step 4 on printed page 62.  The `(Cstar 14)⁻¹ * |H|` gain is from
-Proposition 6.2, not Proposition 6.3.  The quantified positive-epsilon
-threshold is a Lean-derived consequence of the Step-4 absorption argument
-and is not stated verbatim in the paper.  The exact budget retains
-`mainEstimateBaseExponent d = 3 ^ (-(d + 2))`,
-`commonFinalMassBound ctx`, the coefficient-one
-`ENNReal.ofReal (epsilon ^ (ctx.Cstar 14)⁻¹)` perturbation, and the natural
-terminal power.  Expanding the mass bound preserves
-`gaussianMass (9 * beta / 20) d` and the
-`9 / 10 * paperThetaZero d` exponent.
+The direct sources of the common majorant are equation (3.15) on printed
+page 34 for the finite cumulant expansion, Proposition 6.2, equation (6.3),
+on printed page 61 for the cardinality gain, and Step 4 on printed page 62.
+It preserves the nonempty `PaperLabelSubset s` carrier, complementary
+`PaperParticleLabel` subtype and `Fintype.card`, `ENNReal.ofReal`, exponent
+`base + gain * H.card`, and exact right side
+`ofReal (epsilon ^ base) * (massBound + ofReal (epsilon ^ gain)) ^ s`.
+The powerset/binomial calculation is Lean-derived and is not stated verbatim
+in the paper.
 
-The threshold fixes positive beta and `Cstar14` and a target rate below the
-base exponent, then ranges over contexts satisfying `ctx.beta = beta` and
-`ctx.Cstar 14 = Cstar14`.  The proof uses only
-`A_terminal_cast_le_log`, `(A_L : Real) <= |log epsilon|`, from the full
-`A_terminal_spec`; it uses no strict successor inequality or real-valued
-cap equality.  The common theorems are all-dimensional.
+Definition 1.6 and equations (1.32) and (1.34) on printed page 14 supply the
+legacy specialization's exponent and natural terminal cap.  Its full
+`A_terminal_spec` transports the literal logarithmic particle range to
+`s <= A_L`; the terminal scalar absorption remains explicit.  Equation
+(3.19) on printed page 34 and its factor `2` remain unchanged in the separate
+Step-2 iteration and are not consumed by this shared Step-4 theorem.
 
-The generic and legacy registry entries remain exact-once and unmoved; only
-the two new common endpoints are appended in source order.  No context,
-hierarchy, allocation, threshold combination, reverse representation,
-Formulae package, aggregate-to-termwise inference, high-dimensional remainder
-estimate, Proposition 5.18 result, uniform-time theorem, or Theorem 1
-conclusion is constructed.  The next dependency-honest frontier is to move
-the context-free Step-4 nonempty-subset binomial theorem to a common owner,
-before constructing the common rate-allocation consumer and its combined
-threshold.
+Both existing public registry and axiom-print entries remain exact-once and
+unmoved, so this migration adds no public API name; both private declarations
+remain absent.  No context, hierarchy, threshold, allocation, Formulae
+package, reverse representation, aggregate-to-termwise inference,
+high-dimensional estimate, uniform-time theorem, or Theorem 1 conclusion is
+constructed.  The next dependency-honest frontier is a common final-rate
+constructor that consumes this shared majorant directly, followed by the
+combined common threshold.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
