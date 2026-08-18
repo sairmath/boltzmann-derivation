@@ -8859,6 +8859,74 @@ integration projects only the DAG change to 819 modules and 1,629 edges; all
 other counts remain unchanged and pending until root-owned staged full
 verification.
 
+## Combined common-context rate-threshold freeze
+
+The frozen source is
+`Boltzmann/Estimates/PageSixtyTwoCombinedCommonRateThreshold.lean`.  Its two
+public declarations, in source order, are
+
+- `Boltzmann.Estimates.exists_pos_commonFinalLayerPaperRateAllocation_boundedWidth`;
+- `Boltzmann.Estimates.exists_pos_commonFinalLayerPaperRateAllocation_fixedScales`.
+
+The bounded theorem fixes `d`, `L`, a positive upper width, `beta`, the real
+Maxwellian amplitude, `Cstar 14`, and the Step-4, Step-2, Step-3, and Step-5
+rates before choosing its positive epsilon threshold.  Before that threshold
+it also retains `2 <= d`, `1 <= L`, the strict width bound below one,
+positivity of `beta` and `Cstar 14`, all four paper-rate gaps, and the three
+Step-4, Step-3, and Step-5 source-rate gaps.  Its arbitrary common context
+and the exact layer-count, width, beta, Cstar, and epsilon compatibility
+conditions are later binders, followed by natural `s` and the logarithmic
+cap.
+
+The combined threshold is exactly
+`min epsilon2 (min epsilon3 (min epsilon4 (min epsilon5 epsilonSum)))`.
+The proof projects it in order to the common Step-2, Step-3, Step-4, and
+Step-5 threshold theorems and separately to the context-free five-power
+absorber.  The common allocation constructor receives all four independent
+component inequalities and the independent aggregate inequality at the same
+epsilon.  The exact-width theorem specializes forward by rewriting its width
+equality to the bounded theorem's width inequality.
+
+The source map is equation (1.18) on printed page 6; Definition 1.6 and
+equations (1.32), (1.34) on printed page 14; equations (3.15), (3.18), and
+(3.19) on printed pages 33--34; Proposition 5.16 on printed page 49;
+Proposition 6.1, Proposition 6.2 equations (6.3)--(6.4), and Proposition 6.3
+equation (6.5) on printed page 61; and Steps 1--5 on printed page 62.  The
+five-threshold minimum and its positive quantified threshold are Lean-derived
+and are not printed verbatim in the paper.
+
+The precise dimensional range is `2 <= d`, with no upper bound and no
+lattice-cover hypothesis.  The real amplitude remains under
+`ENNReal.ofReal`, with no sign assumption.  The auxiliary natural-particle
+conclusion allows `s = 0`; any paper-facing downstream theorem must separately
+provide `1 <= s`.
+
+No rate, parameter hierarchy, context family, width compatibility, Formulae
+package, or legacy allocation is frozen.  Existing legacy
+allocation-producing endpoints remain direct and unchanged because only the
+legacy-to-common projection exists; no common-to-legacy construction is
+allowed.  Representation-neutral downstream declarations consume the common
+allocation.  There is no aggregate-to-termwise inference, reverse
+representation, Proposition 5.18 result, uniform-time result, or Theorem 1
+conclusion.
+
+Review evidence dated 2026-08-18 gives source SHA-256
+`ea3dab591a9706135e93c73b1c1a68ac7711e471730ca2a4d68919e641d5cc16`
+(166 lines, 8093 bytes, thirteen imports, two public declarations, private
+zero).  Strict source, API, allowed-axiom, dependency, hygiene, and independent
+final-byte audits passed.
+
+The two public names enter both registries exact-once in source order, and no
+private name is registered.  Clean verified predecessor
+`2964575e3219abf371b928dcbff1029181486fe7` has actual counts 9,475 build
+jobs, 819 umbrella modules, 820 trust files, an 819-module/1,629-edge import
+DAG, 5,205 axiom declarations, 7,358 blueprint declarations, English 16, and
+links 16 files/11 local links.  Static integration projects 9,476 build jobs,
+820 umbrella modules, 821 trust files, an 820-module/1,642-edge DAG, 5,207
+axiom declarations, 7,360 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until root-owned staged
+full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

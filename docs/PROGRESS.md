@@ -18458,3 +18458,64 @@ declarations, English 16, and links 16 files/11 local links.  This exact
 six-path static integration projects only the DAG change to
 819 modules/1,629 edges; every other count is unchanged.  These values remain
 pending until the root-owned staged full verification.
+
+## 2026-08-18: combine all common page-62 rate thresholds
+
+Added `PageSixtyTwoCombinedCommonRateThreshold.lean` with the bounded-width
+and exact-width common allocation endpoints.  All fixed data occur before the
+chosen positive threshold: dimension, layer count, positive width bound,
+`beta`, real Maxwellian amplitude, `Cstar 14`, four allocated rates, the
+dimension and layer hypotheses, the width and positivity hypotheses, four
+paper-rate gaps, and the Step-4, Step-3, and Step-5 source gaps.  Only then is
+an arbitrary compatible common context quantified, followed by its exact
+layer, width, beta, Cstar, and epsilon relations and the natural particle
+number with its logarithmic cap.
+
+The bounded proof takes
+`min epsilon2 (min epsilon3 (min epsilon4 (min epsilon5 epsilonSum)))`.
+The minimum directions are explicit: the first four thresholds feed Step 2,
+Step 3, Step 4, and Step 5 respectively, while the last threshold feeds only
+the ordered five-power absorption.  Four independently supplied component
+bounds and the independent aggregate bound are passed at the same epsilon to
+`CommonFinalLayerPaperRateAllocation.of_scalarBounds`; no aggregate premise
+is inverted.  The fixed-scales theorem is only the forward width-equality
+specialization.
+
+The complete source map is equation (1.18) on printed page 6; Definition 1.6
+and equations (1.32) and (1.34) on printed page 14; equations (3.15), (3.18),
+and (3.19) on printed pages 33--34; Proposition 5.16 on printed page 49;
+Proposition 6.1, Proposition 6.2 with equations (6.3)--(6.4), and Proposition
+6.3 with equation (6.5) on printed page 61; and Steps 1--5 on printed page
+62.  The combined five-minimum threshold is a Lean-derived consequence and
+is not stated verbatim in the paper.
+
+The declarations require `2 <= d` and impose no upper-dimensional or
+lattice-cover restriction.  The real amplitude remains under
+`ENNReal.ofReal`, without a sign premise.  Their auxiliary conclusion permits
+the natural value `s = 0`; a paper-facing downstream theorem must add the
+paper range `1 <= s` separately.
+
+The module does not choose rates, construct a parameter or context family,
+derive width compatibility, reconstruct Formulae, or create a legacy
+allocation.  Legacy allocation-producing endpoints remain unchanged because
+the only representation bridge is legacy-to-common.  Representation-neutral
+downstream code consumes the common allocation directly.  No reverse map,
+aggregate-to-termwise inference, Proposition 5.18 statement, uniform-time
+statement, or Theorem 1 conclusion is introduced.
+
+The source is frozen at SHA-256
+`ea3dab591a9706135e93c73b1c1a68ac7711e471730ca2a4d68919e641d5cc16`
+(166 lines, 8093 bytes, thirteen lexical imports, two public declarations,
+and no private declaration).  Strict source, dependency, API, allowed-axiom,
+hygiene, and independent final-byte audits passed before integration.
+
+Both public names enter the blueprint and axiom registries in source order;
+no private name enters either.  Clean verified predecessor
+`2964575e3219abf371b928dcbff1029181486fe7` has actual counts 9,475 build
+jobs, 819 umbrella modules, 820 trust files, an 819-module/1,629-edge import
+DAG, 5,205 axiom declarations, 7,358 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,476 build jobs, 820 umbrella modules, 821 trust files, an
+820-module/1,642-edge DAG, 5,207 axiom declarations, 7,360 blueprint
+declarations, English 16, and links 16 files/11 local links.  These current
+values remain pending until the root-owned staged full verification.

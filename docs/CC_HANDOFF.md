@@ -14,16 +14,15 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-six-path verified checkpoint descends directly from clean
-verified predecessor `ca92e508035939252e2edf8beb6a19d60b4c1de1`.  It
-dependency-lowers one existing source and updates the five English ledgers.
-`Boltzmann.lean`, `scripts/AxiomAudit.lean`, and `blueprint/lean_decls` are
-strictly unchanged.
+This exact-nine-path verified checkpoint descends directly from clean verified
+predecessor `2964575e3219abf371b928dcbff1029181486fe7`.  It adds one source,
+its generated umbrella import, two exact-once public registry entries, two
+axiom prints, and updates the five English ledgers.
 
-On this exact staged six-path index, the root-owned unique full verification
-passed with 9,475 build jobs, 819 umbrella modules, 820 trust files, an
-819-module/1,629-edge import DAG, 5,205 axiom declarations using only
-`Classical.choice`, `Quot.sound`, and `propext`, 7,358 blueprint declarations,
+On this exact staged nine-path index, the root-owned unique full verification
+passed with 9,476 build jobs, 820 umbrella modules, 821 trust files, an
+820-module/1,642-edge import DAG, 5,207 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,360 blueprint declarations,
 English 16, and links 16 files/11 local links.  Gate 9 performed its expected
 skip because `Boltzmann/Examples.lean` is absent, and gate 10 was clean.
 These are authoritative results from that unique full run on the exact staged
@@ -31,42 +30,59 @@ index, not static projections.  After this actualization only the generated
 umbrella, English-documentation, and documentation-link checks may be rerun;
 do not run a second full verification.
 
-### Current context-free five-power absorption frontier
+### Current combined common-context threshold frontier
 
-The authoritative source is
-`Boltzmann/Estimates/PageSixtyTwoFinalRateAbsorption.lean`, SHA-256
-`d50b00064073607f0ed30a18293715a1dda61a3405abfd20473885e9f9dd4df6`,
-134 lines and 5567 bytes, with exactly two lexical imports, two public
-theorems, and no private declaration.  It imports only the direct owners of
-`paperThetaZero` and `mainEstimateBaseExponent`.
+The authoritative new source is
+`Boltzmann/Estimates/PageSixtyTwoCombinedCommonRateThreshold.lean`, SHA-256
+`ea3dab591a9706135e93c73b1c1a68ac7711e471730ca2a4d68919e641d5cc16`,
+166 lines and 8093 bytes, with thirteen lexical direct-owner imports, two
+public declarations, and no private declaration.  In source order its API is
+`exists_pos_commonFinalLayerPaperRateAllocation_boundedWidth` followed by
+`exists_pos_commonFinalLayerPaperRateAllocation_fixedScales`.
 
-The public theorems remain
-`exists_pos_finset_sum_ofReal_rpow_le_ofReal_rpow` and
-`exists_pos_finalLayerAllocatedPowers_le_paperTheta`.  Both complete
-declaration and proof spans are byte-identical to the predecessor.  Their
-existing registry and axiom-print entries remain exact-once and unmoved.
+The bounded theorem places all fixed data and rate hypotheses before the
+positive threshold: `d`, `L`, the positive upper width, `beta`, the real
+Maxwellian amplitude, `Cstar 14`, four allocated rates, `2 <= d`, `1 <= L`,
+the strict width condition, positivity of `beta` and `Cstar 14`, the four
+paper-rate gaps, and the Step-4, Step-3, and Step-5 source gaps.  It then
+quantifies an arbitrary compatible common context, its layer-count, width,
+beta, Cstar, and epsilon relations, and finally natural `s` with the
+logarithmic cap.
 
-The source map is equation (1.18) on printed page 6 for the final rate,
-equation (1.34) on printed page 14 for `theta_0`, Proposition 6.3 and equation
-(6.5) on printed page 61 for the Step-1 base exponent, and the last five-term
-negligibility argument on printed page 62.  The specialization preserves the
-order Step 1, Step 4, Step 2, Step 3, Step 5 and exact target
-`paperThetaZero d / 2`.
+Its exact threshold is
+`min epsilon2 (min epsilon3 (min epsilon4 (min epsilon5 epsilonSum)))`.
+The projections route `epsilon2`, `epsilon3`, `epsilon4`, and `epsilon5` only
+to Steps 2, 3, 4, and 5 respectively, and `epsilonSum` only to the ordered
+five-power absorption.  The scalar constructor receives four independent
+component bounds and one independent aggregate bound at the same epsilon;
+there is no aggregate-to-termwise inference.  The exact-width endpoint is the
+forward equality-to-upper-bound specialization.
 
-The generic theorem constructs a finite real-power threshold; the
-specialization supplies four strict allocated-rate gaps and proves the fixed
-Step-1 gap from the definitions.  This positive threshold is Lean-derived
-and is not stated verbatim in the paper.
+The complete source map is equation (1.18) on printed page 6; Definition 1.6
+and equations (1.32), (1.34) on printed page 14; equations (3.15), (3.18),
+and (3.19) on printed pages 33--34; Proposition 5.16 on printed page 49;
+Proposition 6.1, Proposition 6.2 equations (6.3)--(6.4), and Proposition 6.3
+equation (6.5) on printed page 61; and Steps 1--5 on printed page 62.  The
+five-minimum positive threshold is Lean-derived and is not printed verbatim
+in the paper.
 
-The module constructs no component Step-2--5 threshold, allocated rate,
-context, context family, or combined minimum.  It supplies no reverse
-representation or Formulae package, performs no aggregate inversion, and
-proves neither Proposition 5.18 nor Theorem 1.  The next dependency-honest
-frontier is to productionize the all-common combined rate threshold.  The
-existing legacy allocation-producing endpoints must remain unchanged because
-only the legacy-to-common projection exists and a common-to-legacy map is
-forbidden.  Representation-neutral downstream declarations should consume the
-common allocation directly.
+The dimensional range is exactly `2 <= d`, with no upper bound or
+lattice-cover premise.  The real amplitude remains beneath `ENNReal.ofReal`,
+without a sign hypothesis.  The auxiliary natural-particle conclusion allows
+`s = 0`; a paper-facing downstream theorem must separately impose `1 <= s`.
+
+The module chooses no rates, constructs no hierarchy or context family,
+derives no width bound, reconstructs no Formulae, and creates no legacy
+allocation.  The legacy allocation-producing endpoints remain direct and
+unchanged because only legacy-to-common projection is available and
+common-to-legacy construction is forbidden.  Representation-neutral
+downstream declarations must consume the common allocation directly.  No
+reverse representation, Proposition 5.18 result, uniform-time result, or
+Theorem 1 conclusion is present.  The next dependency-honest frontier is a
+`PageSixtyTwoCommonPaperRateThreshold` specialization at the canonical
+`7 / 10 * paperThetaZero d` rate.  Only after that specialization should a
+representation-neutral threshold-to-paper-range error consumer add `1 <= s`
+explicitly rather than strengthening this auxiliary threshold API.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

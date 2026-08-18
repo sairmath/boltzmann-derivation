@@ -7535,3 +7535,57 @@ declarations, English 16, and links 16 files/11 local links.  Static
 integration projects only the DAG change to 819 modules and 1,629 edges; all
 other counts remain unchanged and pending until root-owned staged full
 verification.
+
+### Combined common-context page-62 threshold
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (1.18), printed page 6; Definition 1.6 and equations (1.32), (1.34), printed page 14; equations (3.15), (3.18), (3.19), printed pages 33--34; Proposition 5.16, printed page 49; Proposition 6.1, Proposition 6.2 equations (6.3)--(6.4), and Proposition 6.3 equation (6.5), printed page 61; Steps 1--5, printed page 62 | `Boltzmann.Estimates.exists_pos_commonFinalLayerPaperRateAllocation_boundedWidth` | Chooses the nested minimum of the common Step-2, Step-3, Step-4, Step-5, and five-power thresholds, then constructs a common allocation from four independent component bounds and one independent aggregate absorption at the same epsilon for every later compatible common context. |
+| The same sources, with the width fixed exactly | `Boltzmann.Estimates.exists_pos_commonFinalLayerPaperRateAllocation_fixedScales` | Forward-specializes the bounded-width result by rewriting width equality into the required upper-width inequality; it does not reverse a representation or reconstruct a legacy allocation. |
+
+Both declarations quantify `d`, `L`, the positive width bound, `beta`, the
+real Maxwellian amplitude, `Cstar 14`, and all four rates before the positive
+threshold.  The bounded theorem also receives `2 <= d`, `1 <= L`, the strict
+width bound below one, positivity of `beta` and `Cstar 14`, the four target
+rate gaps, and the three Step-4, Step-3, and Step-5 source gaps before that
+threshold.  Its arbitrary `MainEstimateCommonContext`, layer-count, width,
+beta, Cstar, and epsilon compatibility equalities or inequalities occur only
+afterward, followed by a natural `s` and its logarithmic cap.
+
+The exact minimum is
+`min epsilon2 (min epsilon3 (min epsilon4 (min epsilon5 epsilonSum)))`.
+Its projections route `epsilon2` to Step 2, `epsilon3` to Step 3,
+`epsilon4` to Step 4, `epsilon5` to Step 5, and `epsilonSum` only to the
+ordered Step-1, Step-4, Step-2, Step-3, Step-5 absorption.  The same epsilon
+is used in every premise.  The five-way threshold is Lean-derived from the
+page-62 negligibility argument and is not printed verbatim in the paper.
+
+The results assume exactly `2 <= d`, without an upper-dimensional or
+lattice-cover restriction.  The Maxwellian amplitude occurs only through
+`ENNReal.ofReal`, and no positivity or sign premise for it is added.  The
+auxiliary natural-particle conclusion permits `s = 0`; a paper-facing
+consumer must provide `1 <= s` separately.
+
+No rate, context family, width bound, Formulae package, or legacy allocation
+is constructed.  Existing legacy allocation-producing endpoints remain
+unchanged because the available bridge is only legacy-to-common; there is no
+common-to-legacy path.  No aggregate inequality is inverted into termwise
+facts, and no Proposition 5.18, uniform-time, or Theorem 1 result is mapped.
+
+`Boltzmann/Estimates/PageSixtyTwoCombinedCommonRateThreshold.lean` is frozen
+at SHA-256
+`ea3dab591a9706135e93c73b1c1a68ac7711e471730ca2a4d68919e641d5cc16`
+(166 lines, 8093 bytes, thirteen lexical imports, two public declarations,
+and no private declaration).  Strict source, dependency, API, allowed-axiom,
+hygiene, and independent final-byte audits passed.
+
+The public names are appended to both registries in source order, with no
+private entry.  Clean verified predecessor
+`2964575e3219abf371b928dcbff1029181486fe7` has actual counts 9,475 build
+jobs, 819 umbrella modules, 820 trust files, an 819-module/1,629-edge import
+DAG, 5,205 axiom declarations, 7,358 blueprint declarations, English 16, and
+links 16 files/11 local links.  Static integration projects 9,476 build jobs,
+820 umbrella modules, 821 trust files, an 820-module/1,642-edge DAG, 5,207
+axiom declarations, 7,360 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until root-owned staged
+full verification.
