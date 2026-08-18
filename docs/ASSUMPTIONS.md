@@ -10333,3 +10333,72 @@ projects 9,477 build jobs, 821 umbrella modules, 822 trust files, an
 821-module/1,650-edge DAG, 5,209 axiom declarations, 7,362 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## Representation-neutral selected-final-time paper-rate consumer
+
+`PageSixtyTwoCommonPaperRateConsumer` turns the canonical common allocation
+threshold into the exact selected-final-time equation-(1.18) error bound.  Its
+two public endpoints retain the bounded-width and fixed-scales interfaces.
+
+Before choosing `epsilon0`, the bounded endpoint fixes `d`, `L`, the positive
+upper width, `beta`, arbitrary real Maxwellian amplitude, `Cstar 14`, and the
+hypotheses `2 <= d`, `1 <= L`, width below one, `0 < beta`, and
+`0 < Cstar14`.  After that threshold it quantifies an arbitrary compatible
+`MainEstimateCommonContext`, a supplied `RepresentationNeutralMainEstimates`
+package, an initial law and original-flow realization with the explicit match,
+and then `s` together with both `1 <= s` and the logarithmic cap.
+
+Every analytic boundary remains explicit after those binders: AE
+measurability of every layer's `errorOne`, AE measurability of the truncated
+correlation at final time, measurability of terminal-layer `fA`, measurability
+of each nonempty-label cumulant, the exact all-dimensional
+`CommonProposition61L1RemainderBoundAt`, measurability and pointwise finiteness
+of the terminal-layer solution, its unit mass, and the Maxwellian-weighted
+essential-supremum bound.  `Boltzmann.Kinetic.BolNorm` is the lexical direct
+owner of the literal `maxwellianWeight` appearing in that last premise.
+
+The proof obtains a common allocation, converts it only forward to
+`to_explicitBudgetClosureAtPaperTheta`, uses the `.2` direction of
+`A_terminal_spec` to obtain the natural terminal cap from the supplied log
+cap, and invokes the representation-neutral final assembly.  The conclusion
+is exactly `correlationErrorL1` for the generated original evolution at
+`ctx.parameters.finalTime`, compared with the terminal-layer solution, and
+bounded by
+`ENNReal.ofReal (Real.rpow ctx.parameters.epsilon (paperThetaZero d / 2))`.
+
+The complete inherited map is equation (1.18) on printed page 6; Definition
+1.6 and equations (1.32), (1.34) on printed page 14; Proposition 3.25 and
+equations (3.14)--(3.19) on printed pages 33--34; Proposition 5.16 on printed
+page 49; Propositions 6.1--6.3 and equations (6.1)--(6.5) on printed page 61;
+and Steps 1--5 on printed page 62.  The combined positive threshold is
+Lean-derived and not stated verbatim.  The inherited positive-layer carrier
+and equation-(3.19) factor `2`, literal Step-4 carriers, and every terminal
+normalization remain unchanged.
+
+The result assumes exactly `2 <= d`, without an upper-dimensional or
+lattice-cover premise.  The real Maxwellian amplitude remains beneath
+`ENNReal.ofReal`, with no sign premise or identification with the eventual
+paper bound.  No legacy context or Formulae package is reconstructed, no
+representation is reversed, and no aggregate inequality is inverted.  The
+declarations do not cover zero time, establish uniformity in time or later
+paper inputs, construct the common context or analytic premises, or prove
+Proposition 5.18 or Theorem 1.  The next frontier is therefore construction
+of the common parameter/context family and the still-supplied analytic
+premises.
+
+The source is frozen at SHA-256
+`3b73b8afbd601b1c2b466a6a1fffb9e3125f19b5b52a89bda9583542be68f8c7`
+(204 lines, 10360 bytes, eleven lexical imports, two public declarations,
+and no private declaration).  Strict trust-zero source, target, API,
+allowed-axiom, dependency, hygiene, and independent final-byte audits passed
+before integration.
+
+The two public declarations enter both registries in source order.  Clean
+verified predecessor `863716cb5b149ed52d39731502b7710714b57577` has actual
+counts 9,477 build jobs, 821 umbrella modules, 822 trust files, an
+821-module/1,650-edge import DAG, 5,209 axiom declarations, 7,362 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+nine-path static integration projects 9,478 build jobs, 822 umbrella modules,
+823 trust files, an 822-module/1,661-edge DAG, 5,211 axiom declarations,
+7,364 blueprint declarations, English 16, and links 16 files/11 local links.
+These values remain pending until root-owned staged full verification.

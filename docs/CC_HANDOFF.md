@@ -15,14 +15,14 @@ its older example.
 ### Current checkpoint and verification status
 
 This exact-nine-path verified checkpoint descends directly from clean verified
-predecessor `e793d82832d912d0c6dee16c852ee6ac21d9f5ef`.  It adds one source,
-its generated umbrella import, two public registry entries, two axiom prints,
-and updates the five English ledgers.
+predecessor `863716cb5b149ed52d39731502b7710714b57577`.  It adds one source,
+its umbrella import, two source-ordered public registry entries, two axiom
+prints, and updates the five English ledgers.
 
 On this exact staged nine-path index, the root-owned unique full verification
-passed with 9,477 build jobs, 821 umbrella modules, 822 trust files, an
-821-module/1,650-edge import DAG, 5,209 axiom declarations using only
-`Classical.choice`, `Quot.sound`, and `propext`, 7,362 blueprint declarations,
+passed with 9,478 build jobs, 822 umbrella modules, 823 trust files, an
+822-module/1,661-edge import DAG, 5,211 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,364 blueprint declarations,
 English 16, and links 16 files/11 local links.  Gate 9 performed its expected
 skip because `Boltzmann/Examples.lean` is absent, and gate 10 was clean.
 These are authoritative results from that unique full run on the exact staged
@@ -30,56 +30,58 @@ index, not static projections.  After this actualization only the generated
 umbrella, English-documentation, and documentation-link checks may be rerun;
 do not run a second full verification.
 
-### Current canonical common paper-rate frontier
+### Current representation-neutral selected-final-time frontier
 
-The authoritative new source is
-`Boltzmann/Estimates/PageSixtyTwoCommonPaperRateThreshold.lean`, SHA-256
-`7137cc70b0fc0dbc6a6aac29b6d7bcf1900be675a7d16b8ba173bdc07d501699`,
-169 lines and 7402 bytes, with eight lexical direct-owner imports, two public
-declarations, and eight private declarations.  In source order the public API
-is
-`exists_pos_commonFinalLayerPaperRateAllocation_boundedWidth_paperRates`
+The authoritative source is
+`Boltzmann/Estimates/PageSixtyTwoCommonPaperRateConsumer.lean`, SHA-256
+`3b73b8afbd601b1c2b466a6a1fffb9e3125f19b5b52a89bda9583542be68f8c7`,
+204 lines and 10360 bytes, with eleven lexical direct-owner imports, two
+public declarations, and no private declaration.  In source order its API is
+`exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_boundedWidth_of_remainderL1`
 then
-`exists_pos_commonFinalLayerPaperRateAllocation_fixedScales_paperRates`.
+`exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_fixedScales_of_remainderL1`.
 
-Both endpoints instantiate all four allocated rates with
-`7 / 10 * paperThetaZero d`.  The private identity proves that scalar is
-exactly `(paperThetaZero d / 2 + layerTheta L d L) / 2`, using
-`layerTheta_last` to identify the final layer with
-`9 / 10 * paperThetaZero d`.  Positivity gives four lower paper-rate gaps.
-The Step-4 upper source gap uses
-`paperThetaZero d <= mainEstimateBaseExponent d`; the Step-3 gap compares
-strictly with `9 / 10 * paperThetaZero d`; and the Step-5 gap follows from
-`paperThetaZero d < 1` and `2 <= d`.  Step 2 has no source upper-gap premise.
+The fixed dimension, layer count, positive width bound, beta, arbitrary real
+Maxwellian amplitude, Cstar value, and all dimension, layer, width, beta, and
+Cstar hypotheses precede the positive epsilon threshold.  After it come an
+arbitrary compatible common context, a supplied representation-neutral
+estimate package, an initial law, an original-flow realization with the
+explicit match, and natural `s` with both `1 <= s` and the logarithmic cap.
 
-The positive epsilon threshold precedes the arbitrary common context and all
-later layer, width, beta, Cstar, and epsilon relations.  The exact-width
-endpoint is only the forward equality-to-upper-width specialization.  The
-dimension range is exactly `2 <= d`, with no upper bound.  The arbitrary real
-Maxwellian amplitude remains under `ENNReal.ofReal`, with neither a sign
-premise nor identification with the eventual paper amplitude.
+All analytic boundaries remain visible: every-layer `errorOne` AE
+measurability; final-time truncated-correlation AE measurability; terminal
+`fA` and all nonempty cumulant measurability; the exact common L1 remainder
+boundary; terminal-solution measurability, pointwise finiteness, and unit
+mass; and its Maxwellian-weighted essential-supremum bound.  The literal
+`maxwellianWeight` is owned by the direct import `Boltzmann.Kinetic.BolNorm`.
 
-The full inherited source map is equation (1.18) on printed page 6; Definition
-1.6 and equations (1.32), (1.34) on printed page 14; Proposition 3.25 and
-equations (3.14)--(3.19) on printed pages 33--34, with equations (3.15),
-(3.18), and (3.19) all on printed page 34; Proposition 5.16 on printed page
-49; Propositions 6.1--6.3 and equations (6.1)--(6.5) on printed page 61; and
-Steps 1--5 on printed page 62.  The Step-2 positive-layer carrier and factor
-`2`, Step-4 literal nonempty-subset/complement carriers, and terminal Step-3
-and Step-5 budgets are inherited unchanged.  The positive threshold and
-explicit scalar specialization are Lean-derived and not printed verbatim.
+The proof obtains the canonical common allocation, transports it only forward
+through `to_explicitBudgetClosureAtPaperTheta`, derives `s <= A_L` by the
+`.2` direction of `A_terminal_spec`, and invokes the representation-neutral
+final assembly.  Its conclusion is exactly generated-evolution
+`correlationErrorL1` at `ctx.parameters.finalTime` against the terminal-layer
+solution, bounded by
+`ENNReal.ofReal (Real.rpow ctx.parameters.epsilon (paperThetaZero d / 2))`.
 
-The auxiliary conclusion allows natural `s = 0`; it does not silently add the
-paper range.  The next dependency-honest frontier is to productionize the
-representation-neutral selected-final-time consumer, which must separately
-assume `1 <= s` while consuming the common allocation and explicit common
-remainder boundary.
+The complete source map is equation (1.18) on printed page 6; Definition 1.6
+and equations (1.32), (1.34) on printed page 14; Proposition 3.25 and
+equations (3.14)--(3.19) on printed pages 33--34; Proposition 5.16 on printed
+page 49; Propositions 6.1--6.3 and equations (6.1)--(6.5) on printed page 61;
+and Steps 1--5 on printed page 62.  The inherited Step-2 factor `2`, exact
+carriers, and terminal normalizations remain unchanged; the threshold is
+Lean-derived and not printed verbatim.
 
-This source constructs no context or context family, width comparison,
-consumer, Formulae package, legacy allocation, or reverse bridge, and performs
-no aggregate-to-termwise inference.  Existing legacy paper-rate endpoints
-remain exact-once and unchanged.  No Proposition 5.18, uniform-time, or
-Theorem 1 result is claimed.
+The dimensional premise is exactly `2 <= d`, with no upper bound or
+lattice-cover assumption.  The real amplitude remains under
+`ENNReal.ofReal`, with no sign or actual-bound identification.  There is no
+legacy or Formulae reconstruction, reverse representation, or aggregate
+inversion.  The declarations cover no zero-time endpoint, time uniformity,
+or later-input uniformity and prove neither Proposition 5.18 nor Theorem 1.
+The next dependency-honest frontier is the common selected-time bridge and a
+positive-time common-context-family interface.  Actual construction of those
+contexts, neutral estimates, the all-dimensional remainder, and the currently
+explicit analytic inputs remains a separate blocker rather than a consequence
+of this selected-time theorem.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
