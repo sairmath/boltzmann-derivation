@@ -10863,3 +10863,56 @@ projects 9,485 build jobs, 829 umbrella modules, 830 trust files, an
 829-module/1,730-edge DAG, 5,231 axiom declarations, 7,384 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## Representation-neutral fixed-N real coefficient
+
+`Proposition518Equation579FixedNRealCoefficient.lean` now exposes the two
+coefficient conclusions directly from
+`Proposition325InitialApproximation`.  The neutral signatures quantify only
+the dependent data followed by the literal independent tensor carrier `H`,
+tail number `n`, retained carrier `H1`, and full ambient paper configuration
+`z`.  They preserve the complete native grand-canonical weight, both external
+factors, and exact tail-domain coverage integral.  No class enumeration or
+integral realization occurs in either new signature.
+
+The private tensor rewrite now consumes only the neutral initial-value
+clause.  The two legacy public signatures remain byte-identical and in their
+previous source order, while their registry entries remain unmoved; their
+changed proofs pass only
+`h316.1` to the neutral core and initial-density bridge.  This is a one-way
+compatibility projection, not reconstruction of a complete equation-(3.16)
+package or an equivalence between representations.
+
+The exact source map is the initial-value clause of equation (3.16), printed
+page 34; the fixed-N sector and partition weight in equation (5.74), the
+separated tensor, normalization, external factors, and tail domain in
+equation (5.75), and their common coefficient in equation (5.79), all printed
+page 55.  The neutral overloads are Lean-derived and are not printed verbatim.
+
+The checkpoint proves no sum over `n`, summability, sum-integral interchange,
+choice or identification of `H`, full signed equation (5.79), equation
+(5.80), printed equation (5.81), complete equation (5.82), Proposition 5.18,
+`B0` estimate, zero-time correlation bound, or Theorem 1.  It neither reverses
+a legacy representation nor extracts termwise facts from an aggregate
+identity.
+
+The source is frozen at SHA-256
+`847bc45dfe361f892d039e71fe583a276c66c597ec20158b6aa25e3b3cf2ada5`
+(617 lines, 28689 bytes, three lexical imports, nine public declarations,
+thirteen private declarations).  The seven existing public registry entries
+remain exact-once and unmoved; only
+`equation579FixedNRealCoefficient_nonnegative_of_initialApproximation` and
+`ofReal_equation579FixedNRealCoefficient_of_initialApproximation` are appended
+in source order.  All private declarations remain absent from the registries.
+
+Clean verified predecessor
+`086decdc412d30260f1f575095a9e4e24d2890a8` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,730-edge DAG,
+5,231 axiom declarations, 7,384 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact eight-path static integration
+projects 9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,731-edge DAG, 5,233 axiom declarations, 7,386 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.  The next neutral
+dependency is the fixed-N coefficient summability layer, whose legacy
+interfaces still consume complete equation (3.16).

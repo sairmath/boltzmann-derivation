@@ -1,5 +1,6 @@
 import Boltzmann.Estimates.Proposition518Equation579AmbientCoverage
 import Boltzmann.Molecule.Proposition325InitialDensityBridge
+import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Fixed-particle-number real coefficient in equation (5.79)
@@ -13,7 +14,10 @@ grand-canonical normalization
 
 the two retained external indicators, and the tail integral over the exact
 nonoverlap domain.  This module constructs that fixed-`n` coefficient on the
-current literal paper carriers.
+current literal paper carriers.  The fixed sector and partition weight in
+equation (5.74), the separated tensor, normalization, external factors, and
+tail domain in equation (5.75), and their common coefficient in equation
+(5.79) are all printed on page 55.
 
 The normalization is first formed as the native nonnegative `ENNReal`
 product
@@ -35,10 +39,21 @@ The existing canonical-`H0` finite Penrose theorem can consume it downstream
 through the explicit constant-in-output family
 `fun H1 _F z => equation579FixedNRealCoefficient data H n H1 z`.
 
-Equation (3.16), printed page 34, conditionally rewrites the tensor from
-`f^A(0)` to the exact initial probability density.  Under that bridge, the
-real coefficient is nonnegative and `ENNReal.ofReal` recovers every native
-factor without clipping.
+The initial-value clause of equation (3.16), printed page 34, conditionally
+rewrites the tensor from `f^A(0)` to the exact initial probability density.
+The representation-neutral statements below consume only
+`Proposition325InitialApproximation`.  The two legacy statements preserve
+their complete equation-(3.16) signatures and pass only `h316.1` forward.
+Under that minimal bridge, the real coefficient is nonnegative and
+`ENNReal.ofReal` recovers every native factor without clipping.
+
+The three direct imports are intentional.  `AmbientCoverage` owns the
+equation-(5.79) external carrier retained by this established implementation,
+`Proposition325InitialDensityBridge` owns the exact initial-density rewrites,
+and `Proposition325RepresentationNeutralConsumerView` directly owns the new
+public premise type.  No full representation package is reconstructed from
+that premise.  No representation equivalence or reverse legacy bridge is
+proved, and no termwise statement is extracted from an aggregate identity.
 
 This is one fixed particle-number sector.  It does not sum over `n`, prove
 summability or any sum-integral interchange, choose `H`, identify `H` with
@@ -58,6 +73,7 @@ open scoped ENNReal BigOperators
 noncomputable section
 
 set_option autoImplicit false
+set_option warningAsError true
 
 private theorem retainedTailCoverageIndicator_le_one
     {d : ℕ} {P Q : Type*} [Fintype P] [Fintype Q]
@@ -358,10 +374,7 @@ initial-density tensor, without an absolute value or sign loss. -/
 private theorem equation579FixedNRealCoefficient_eq_initialDensity
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals)
+    (hinitial : Proposition325InitialApproximation data)
     (H : PaperLabelSubset s) (n : ℕ)
     (H1 : PaperLabelSubset s)
     (z : PaperConfiguration d s) :
@@ -379,8 +392,9 @@ private theorem equation579FixedNRealCoefficient_eq_initialDensity
   unfold equation579FixedNRealCoefficient
   congr 4
   funext label
-  exact (initialOneParticleDensity_toReal_eq_fA_zero
-    h316 (restrictPaperConfiguration H z label)).symm
+  exact
+    (initialOneParticleDensity_toReal_eq_fA_zero_of_initialApproximation
+      hinitial (restrictPaperConfiguration H z label)).symm
 
 /-- Under equation (3.16), the fixed-`n` common coefficient is nonnegative;
 all signs in the resulting summand are therefore carried by the Penrose
@@ -397,7 +411,7 @@ theorem equation579FixedNRealCoefficient_nonnegative
     (z : PaperConfiguration d s) :
     0 ≤ equation579FixedNRealCoefficient data H n H1 z := by
   rw [equation579FixedNRealCoefficient_eq_initialDensity
-    h316 H n H1 z]
+    h316.1 H n H1 z]
   have htensor : 0 ≤
       ∏ label : {label : ℕ // label ∈ H.1},
         (data.initialOneParticleDensity
@@ -438,7 +452,7 @@ theorem ofReal_equation579FixedNRealCoefficient
           (n := n) H1 z parameters.epsilon
             data.initialOneParticleDensity := by
   rw [equation579FixedNRealCoefficient_eq_initialDensity
-    h316 H n H1 z]
+    h316.1 H n H1 z]
   have htensorNonnegative : 0 ≤
       ∏ label : {label : ℕ // label ∈ H.1},
         (data.initialOneParticleDensity
@@ -457,8 +471,113 @@ theorem ofReal_equation579FixedNRealCoefficient
     apply Finset.prod_congr rfl
     intro label _
     apply ENNReal.ofReal_toReal
-    rw [initialOneParticleDensity_eq_ofReal_fA_zero
-      h316 (restrictPaperConfiguration H z label)]
+    rw [initialOneParticleDensity_eq_ofReal_fA_zero_of_initialApproximation
+      h316.1 (restrictPaperConfiguration H z label)]
+    exact ENNReal.ofReal_ne_top
+  have hweightNonnegative : 0 ≤
+      equation579FixedNRealGrandCanonicalWeight
+        d parameters.epsilon data.initialOneParticleDensity n :=
+    ENNReal.toReal_nonneg
+  have hexternalNonnegative : 0 ≤
+      (equation579PaperExternalIndicator
+        H1 z parameters.epsilon).toReal :=
+    ENNReal.toReal_nonneg
+  have htensorWeight : 0 ≤
+        (∏ label : {label : ℕ // label ∈ H.1},
+          (data.initialOneParticleDensity
+            (restrictPaperConfiguration H z label)).toReal) *
+        equation579FixedNRealGrandCanonicalWeight
+          d parameters.epsilon data.initialOneParticleDensity n :=
+    mul_nonneg htensorNonnegative hweightNonnegative
+  have htensorWeightExternal : 0 ≤
+        (∏ label : {label : ℕ // label ∈ H.1},
+          (data.initialOneParticleDensity
+            (restrictPaperConfiguration H z label)).toReal) *
+        equation579FixedNRealGrandCanonicalWeight
+          d parameters.epsilon data.initialOneParticleDensity n *
+        (equation579PaperExternalIndicator
+          H1 z parameters.epsilon).toReal :=
+    mul_nonneg htensorWeight hexternalNonnegative
+  rw [ENNReal.ofReal_mul htensorWeightExternal]
+  rw [ENNReal.ofReal_mul htensorWeight]
+  rw [ENNReal.ofReal_mul htensorNonnegative]
+  rw [htensor,
+    ofReal_equation579FixedNRealGrandCanonicalWeight
+      d parameters.epsilon_positive data.initialOneParticleDensity n,
+    ofReal_equation579PaperExternalIndicator_toReal,
+    ofReal_equation579FixedNTailCoverageIntegral_toReal]
+
+/-- The representation-neutral initial approximation suffices to prove that
+the fixed-`n` common coefficient is nonnegative.  The literal tensor carrier
+`H`, retained carrier `H1`, tail number `n`, and ambient configuration are
+unchanged. -/
+theorem equation579FixedNRealCoefficient_nonnegative_of_initialApproximation
+    {d s : ℕ} {parameters : Proposition325Parameters}
+    {data : Proposition325Dependencies d parameters}
+    (hinitial : Proposition325InitialApproximation data)
+    (H : PaperLabelSubset s) (n : ℕ)
+    (H1 : PaperLabelSubset s)
+    (z : PaperConfiguration d s) :
+    0 ≤ equation579FixedNRealCoefficient data H n H1 z := by
+  rw [equation579FixedNRealCoefficient_eq_initialDensity
+    hinitial H n H1 z]
+  have htensor : 0 ≤
+      ∏ label : {label : ℕ // label ∈ H.1},
+        (data.initialOneParticleDensity
+          (restrictPaperConfiguration H z label)).toReal := by
+    exact Finset.prod_nonneg fun _ _ ↦ ENNReal.toReal_nonneg
+  exact mul_nonneg
+    (mul_nonneg
+      (mul_nonneg htensor ENNReal.toReal_nonneg)
+      ENNReal.toReal_nonneg)
+    ENNReal.toReal_nonneg
+
+/-- The representation-neutral initial approximation also suffices for the
+exact `ENNReal.ofReal` recovery of every native fixed-`n` coefficient factor.
+No complete equation-(3.16) package is reconstructed. -/
+theorem ofReal_equation579FixedNRealCoefficient_of_initialApproximation
+    {d s : ℕ} {parameters : Proposition325Parameters}
+    {data : Proposition325Dependencies d parameters}
+    (hinitial : Proposition325InitialApproximation data)
+    (H : PaperLabelSubset s) (n : ℕ)
+    (H1 : PaperLabelSubset s)
+    (z : PaperConfiguration d s) :
+    ENNReal.ofReal
+        (equation579FixedNRealCoefficient data H n H1 z) =
+      (∏ label : {label : ℕ // label ∈ H.1},
+          data.initialOneParticleDensity
+            (restrictPaperConfiguration H z label)) *
+        ((grandCanonicalPartitionFunction d parameters.epsilon
+            data.initialOneParticleDensity)⁻¹ *
+          inverseFactorial n *
+            boltzmannGradActivity d parameters.epsilon ^ n) *
+        equation579PaperExternalIndicator
+          H1 z parameters.epsilon *
+        equation579FixedNTailCoverageIntegral
+          (n := n) H1 z parameters.epsilon
+            data.initialOneParticleDensity := by
+  rw [equation579FixedNRealCoefficient_eq_initialDensity
+    hinitial H n H1 z]
+  have htensorNonnegative : 0 ≤
+      ∏ label : {label : ℕ // label ∈ H.1},
+        (data.initialOneParticleDensity
+          (restrictPaperConfiguration H z label)).toReal :=
+    Finset.prod_nonneg fun _ _ ↦ ENNReal.toReal_nonneg
+  have htensor :
+      ENNReal.ofReal
+          (∏ label : {label : ℕ // label ∈ H.1},
+            (data.initialOneParticleDensity
+              (restrictPaperConfiguration H z label)).toReal) =
+        ∏ label : {label : ℕ // label ∈ H.1},
+          data.initialOneParticleDensity
+            (restrictPaperConfiguration H z label) := by
+    rw [ENNReal.ofReal_prod_of_nonneg
+      (fun _ _ ↦ ENNReal.toReal_nonneg)]
+    apply Finset.prod_congr rfl
+    intro label _
+    apply ENNReal.ofReal_toReal
+    rw [initialOneParticleDensity_eq_ofReal_fA_zero_of_initialApproximation
+      hinitial (restrictPaperConfiguration H z label)]
     exact ENNReal.ofReal_ne_top
   have hweightNonnegative : 0 ≤
       equation579FixedNRealGrandCanonicalWeight

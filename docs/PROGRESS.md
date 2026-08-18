@@ -19081,3 +19081,54 @@ projects 9,485 build jobs, 829 umbrella modules, 830 trust files, an
 829-module/1,730-edge DAG, 5,231 axiom declarations, 7,384 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## Fixed-N coefficient facts now consume only the initial approximation
+
+The first neutral raw-representation dependency has been lowered in
+`Proposition518Equation579FixedNRealCoefficient.lean`.  Its private tensor
+rewrite and two new public theorems need only
+`Proposition325InitialApproximation data`.  They keep the independent tensor
+carrier `H`, tail particle number `n`, retained carrier `H1`, full ambient
+configuration `z`, complete native grand-canonical weight, external
+indicator, and exact tail-domain integral unchanged.
+
+All seven old public declarations remain in their previous order.  The two
+affected legacy signatures are byte-identical; only their proofs changed, and
+they pass `h316.1` forward to the neutral initial-density seam.  The two new
+declarations, appended in source order, prove coefficient nonnegativity and
+exact `ENNReal.ofReal` recovery without classes or integral realizations.
+
+The direct source map is the initial-value clause of equation (3.16), printed
+page 34; the fixed-N partition sector in equation (5.74), the separated
+tensor/normalization/external/tail factors in equation (5.75), and the common
+coefficient in equation (5.79), printed page 55.  The neutral interfaces are
+derived and not printed verbatim.
+
+Nothing here reconstructs or equates full representation packages, reverses
+the legacy projection, derives a termwise identity from an aggregate one,
+sums over `n`, proves summability or a sum-integral interchange, identifies
+`H` with `H0` or `H1`, or proves equations (5.80)--(5.82), Proposition 5.18,
+the missing `B0` estimate, a zero-time bound, or Theorem 1.
+
+The source is frozen at SHA-256
+`847bc45dfe361f892d039e71fe583a276c66c597ec20158b6aa25e3b3cf2ada5`
+(617 lines, 28689 bytes, three lexical imports, nine public declarations,
+thirteen private declarations).  Strict trust-zero source, target and direct
+downstream builds, API, allowed-axiom, private-negative, dependency, trust,
+layer, hygiene, and independent final-byte audits passed before static
+integration.
+
+Clean verified predecessor
+`086decdc412d30260f1f575095a9e4e24d2890a8` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,730-edge DAG,
+5,231 axiom declarations, 7,384 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact eight-path static integration
+projects 9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,731-edge DAG, 5,233 axiom declarations, 7,386 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
+The next strongest nonblocked checkpoint is the fixed-N coefficient
+summability owner.  Its new overloads must consume the neutral coefficient
+facts directly while its legacy signatures remain one-way `h316.1` wrappers;
+this layer cannot be skipped by manufacturing a complete equation (3.16).
