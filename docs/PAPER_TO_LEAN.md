@@ -7740,3 +7740,57 @@ links 16 files/11 local links.  Static integration projects 9,479 build jobs,
 axiom declarations, 7,365 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until root-owned staged
 full verification.
+
+### Representation-neutral positive-time context-family capstone
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6 and equation (1.30), printed page 13 | `Boltzmann.Estimates.CommonPositiveTimeContextFamily` | Packages a supplied common context for every `t in (0,T]`, with fixed layer count, exact `tau = t/L`, epsilon, beta, `Cstar 14`, solution, initial density, and initial-law/original-flow matches.  It constructs none of these fields. |
+| Equation (1.16), printed page 6; Proposition 3.25 and equations (3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49; Propositions 6.1--6.3 and equations (6.1)--(6.5), printed page 61; positive-time Steps 1--5, printed page 62 | `Boltzmann.Estimates.CommonPositiveTimeAnalyticInputs` | Packages neutral main estimates and every explicit analytic boundary at each supplied positive time: admissible-range error measurability, terminal truncation, `fA` and cumulant measurability, common L1 remainder, solution measurability/finiteness/mass, and the equation-(1.16) Maxwellian bound. |
+| Equation (1.18), printed page 6; equations (1.32), (1.34), printed page 14; and the full inherited chain above | `Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily` | Chooses one positive epsilon threshold before all later initial densities, solutions, original flows, epsilons, compatible common families, analytic packages, admissible particle numbers, and positive times.  It proves the exact equation-(1.18) correlation-error bound with exponent `paperThetaZero d / 2`. |
+
+The theorem keeps the quantifier dependencies exact.  Before `epsilon0` it
+fixes `d`, `L`, `T`, beta, the real Maxwellian amplitude, `Cstar 14`, and
+`2 <= d`, `0 < T`, `1 <= L`, `T < L`, beta positivity, and `Cstar 14`
+positivity.  After the threshold it quantifies the initial density, solution,
+original flow, positive epsilon below the threshold, supplied family and
+analytic inputs, `s` with `1 <= s <= |log epsilon|`, and finally
+`t : Set.Ioc (0 : NNReal) T`.
+
+For each supplied context, the proof specializes the bounded-width common
+consumer at `T/L`, obtains the exact selected time from the supplied
+equation-(1.30) identity, and transports the family equalities.  Equation
+(1.30) also prints an interval subdivision, but this theorem proves no such
+subdivision.  The threshold is uniform over all later supplied compatible
+families and positive times; no family, context, width identity, estimate
+package, or analytic premise is constructed.
+
+The conclusion is exactly the generated original-evolution
+`correlationErrorL1` at `t.1` against `f (t.1 : Real)`, bounded by
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))`.  The family
+structures and quantified threshold are Lean packaging not stated verbatim
+in the paper.  The dimension range is `2 <= d` with no upper bound or
+lattice-cover premise.  The arbitrary real Maxwellian amplitude remains
+under `ENNReal.ofReal`, with no sign or paper-constant identification.  There
+is no zero-time or closed-time result, reverse representation, Formulae
+reconstruction, aggregate inversion, Proposition 5.18 result, or Theorem 1.
+
+`Boltzmann/Estimates/PositiveTimeCommonContextFamily.lean` is frozen at
+SHA-256
+`5f99d06719846f68ad6de5eb228ed06a03310dd311e9b0b74ed4f0b024578def`
+(248 lines, 12006 bytes, ten lexical imports, three public declarations, one
+private declaration).  Strict trust-zero source, target, API,
+private-negative, allowed-axiom, dependency, hygiene, and independent
+final-byte audits passed.
+
+The three public names enter both registries exact-once in source order; the
+private helper remains absent and the legacy `Boltzmann.Main` positive-time
+family declarations remain unchanged.  Clean verified predecessor
+`5a2d9f17226d028a784b5fc28de532eea7dae0ba` has actual counts 9,479 build
+jobs, 823 umbrella modules, 824 trust files, an 823-module/1,664-edge import
+DAG, 5,212 axiom declarations, 7,365 blueprint declarations, English 16, and
+links 16 files/11 local links.  Static integration projects 9,480 build jobs,
+824 umbrella modules, 825 trust files, an 824-module/1,674-edge DAG, 5,215
+axiom declarations, 7,368 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until root-owned staged
+full verification.

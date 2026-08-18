@@ -15,14 +15,14 @@ its older example.
 ### Current checkpoint and verification status
 
 This exact verified nine-path integration descends directly from clean
-predecessor `eece5e92c63baab73ba37f7d019e304e84221cbc`.  It adds one source,
-its umbrella import, one public registry entry and axiom print, and updates the
-five English ledgers.
+predecessor `5a2d9f17226d028a784b5fc28de532eea7dae0ba`.  It adds one source,
+its umbrella import, three public registry entries and axiom prints, and
+updates the five English ledgers.
 
 On the exact staged index, the root-owned unique full verification passed with
-9,479 build jobs, 823 umbrella modules, 824 trust files, an
-823-module/1,664-edge import DAG, 5,212 axiom declarations using only
-`Classical.choice`, `Quot.sound`, and `propext`, 7,365 blueprint declarations,
+9,480 build jobs, 824 umbrella modules, 825 trust files, an
+824-module/1,674-edge import DAG, 5,215 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,368 blueprint declarations,
 English 16, and links 16 files/11 local links.  Gate 9 performed its expected
 skip because `Boltzmann/Examples.lean` is absent, and gate 10 was clean.  These
 are authoritative measured results, not projections.  After that unique run,
@@ -30,36 +30,56 @@ only this handoff was actualized and restaged; no Lean or full verification was
 rerun.  The permitted post-actualization umbrella, English, and link checks all
 passed.
 
-### Current common-context selected-time bridge frontier
+### Current representation-neutral positive-time family frontier
 
 The authoritative source is
-`Boltzmann/Estimates/FinalTimeCommonContextBridge.lean`, SHA-256
-`fa6644a1cc38b380bb8a15854bfa9bd32fa0d094bb0f405b509da70fa56c9029`,
-41 lines and 1780 bytes, with three lexical direct-owner imports, one public
-declaration, and no private declaration.  Its method is
-`MainEstimateCommonContext.selectedTime_eq_of_tau_eq_div`.
+`Boltzmann/Estimates/PositiveTimeCommonContextFamily.lean`, SHA-256
+`5f99d06719846f68ad6de5eb228ed06a03310dd311e9b0b74ed4f0b024578def`,
+248 lines and 12006 bytes, with ten lexical direct-owner imports, three public
+declarations, and one private declaration.  Its public API is, in source
+order, `CommonPositiveTimeContextFamily`,
+`CommonPositiveTimeAnalyticInputs`, and
+`exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily`.
 
-For a supplied common context and `t : NNReal`, the exact premise is
-`ctx.parameters.tau.1 = t / (ctx.layerCount : NNReal)` and the exact
-conclusion is `ctx.time ctx.layerCount = (t : Real)`.  The proof exposes the
-real cast of `ctx.parameters.finalTime` and exact-casts the existing
-parameter-level `finalTime_eq_of_tau_eq_div`; it changes no parameter, time,
-or carrier.
+The family supplies a common context for every `t in (0,T]`, with fixed layer
+count, exact `tau = t/L`, epsilon, beta, `Cstar 14`, solution, initial density,
+and initial-law/original-flow matches.  The analytic package leaves neutral
+main estimates, every admissible-range measurability premise, the
+all-dimensional common remainder, solution measurability/finiteness/mass, and
+the Maxwellian bound explicit.  Neither structure constructs its fields.
 
-Definition 1.6(1), equation (1.30), on printed page 13 is the direct source.
-Although equation (1.30) also displays the interval subdivision, this bridge
-proves only the conditional terminal-time equality and proves no subdivision.
-It chooses neither `L` nor `tau`, proves no width identity, constructs no
-positive width, context, or family, and covers no zero time, enumeration,
-reverse representation, estimate package, remainder, rate, Proposition 5.18,
-or Theorem 1.
+The theorem fixes the dimension, layer count, positive horizon, beta, real
+Maxwellian amplitude, `Cstar 14`, and their structural/positivity hypotheses
+before choosing one positive `epsilon0`.  All initial data, the solution,
+original flow, epsilon, compatible family, analytic inputs, admissible `s`,
+and positive time follow that threshold.  It therefore gives one threshold
+uniform over every later supplied compatible family and `t in (0,T]`.  Its
+conclusion is the exact generated original-evolution `correlationErrorL1`
+bound with exponent `paperThetaZero d / 2`.
 
-The next dependency-honest frontier is `PositiveTimeCommonContextFamily`.
-Its source map must keep the Definition-1.6(1)/equation-(1.30) selected-time
-clause on printed page 13 separate from the remaining parameter hierarchy on
-printed page 14.  Construction of neutral estimates, the all-dimensional
-remainder, and the selected-time consumer's analytic premises remains a later
-independent boundary.
+The complete map is equations (1.16), (1.18), printed page 6; Definition 1.6
+and equation (1.30), printed page 13; equations (1.32), (1.34), printed page
+14; Proposition 3.25 and equations (3.14)--(3.19), printed pages 33--34;
+Proposition 5.16, printed page 49; Propositions 6.1--6.3 and equations
+(6.1)--(6.5), printed page 61; and positive-time Steps 1--5, printed page 62.
+Equation (1.30)'s interval subdivision is not proved.  The common family and
+uniform threshold are Lean packaging, not verbatim paper declarations.
+
+The theorem constructs no context, family, analytic input, parameter
+hierarchy, width identity, or remainder.  It covers no `t=0` or real closed
+time interval, performs no common-to-legacy conversion or aggregate inversion,
+reconstructs no Formulae, and proves neither Proposition 5.18 nor Theorem 1.
+It assumes `2 <= d` with no upper-dimensional or lattice-cover premise; the
+real Maxwellian amplitude remains under `ENNReal.ofReal` without a sign or
+paper-constant identification.
+
+The next dependency-honest frontier is a representation-neutral/raw
+closed-time theorem combining this common positive-time family with an
+explicit existing `ZeroTimeCorrelationBound` and `PaperBoltzmannSolution`
+over the real interval `[0,T]`.  It must retain `epsilon0` before all later
+objects and proceed without any common-to-legacy reconstruction.  Independent
+construction of the common family and analytic premises remains outside that
+conditional assembly.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

@@ -10449,3 +10449,69 @@ nine-path static integration projects 9,479 build jobs, 823 umbrella modules,
 824 trust files, an 823-module/1,664-edge DAG, 5,212 axiom declarations,
 7,365 blueprint declarations, English 16, and links 16 files/11 local links.
 These values remain pending until root-owned staged full verification.
+
+## The representation-neutral positive-time family is still conditional
+
+`CommonPositiveTimeContextFamily` packages, for every supplied
+`t : Set.Ioc (0 : NNReal) T`, a common main-estimate context with the fixed
+layer count, exact width `tau = t / L`, epsilon, beta, `Cstar 14`, solution,
+initial one-particle density, initial-law match, and original-flow match.
+It constructs none of those objects and does not prove the width identity.
+The associated `CommonPositiveTimeAnalyticInputs` keeps every later boundary
+explicit: representation-neutral main estimates, the paper range
+`1 <= s <= |log epsilon|` for both error measurability fields, terminal `fA`
+and nonempty-cumulant measurability, the all-dimensional common L1 remainder,
+solution measurability and pointwise finiteness, unit mass, and the literal
+Maxwellian-weighted essential-supremum bound.
+
+The positive-time theorem first fixes `d`, `L`, `T`, beta, the real
+Maxwellian amplitude, `Cstar 14`, and the assumptions `2 <= d`, `0 < T`,
+`1 <= L`, `T < L`, `0 < beta`, and `0 < Cstar14`.  It then chooses one
+positive `epsilon0`.  Only afterward are the initial density, solution,
+original flow, positive epsilon below that threshold, compatible common
+family, analytic inputs, admissible `s`, and `t in (0,T]` quantified.  Thus
+the one threshold is uniform over every later supplied compatible family and
+positive time, but the theorem constructs no such family or analytic input.
+
+The proof sets the positive width cap to `T / L`, applies the bounded-width
+common selected-final-time consumer, derives each context's width comparison,
+uses `MainEstimateCommonContext.selectedTime_eq_of_tau_eq_div`, and transports
+only the supplied epsilon, initial density, solution, and original evolution
+equalities.  It performs no common-to-legacy conversion and no
+aggregate-to-termwise inference.  The exact conclusion bounds the generated
+original-evolution `correlationErrorL1` at `t.1` against `f (t.1 : Real)` by
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))`.
+
+The complete source map is equations (1.16) and (1.18) on printed page 6;
+Definition 1.6 and equation (1.30) on printed page 13; equations (1.32) and
+(1.34) on printed page 14; Proposition 3.25 and equations (3.14)--(3.19) on
+printed pages 33--34; Proposition 5.16 on printed page 49; Propositions
+6.1--6.3 and equations (6.1)--(6.5) on printed page 61; and positive-time
+Steps 1--5 on printed page 62.  Equation (1.30) also prints the interval
+subdivision, which is not proved here.  The family structures and quantified
+threshold are Lean packaging and are not printed verbatim in the paper.
+
+The result assumes exactly `2 <= d`, with no upper-dimensional or
+lattice-cover premise.  The real Maxwellian amplitude stays under
+`ENNReal.ofReal`, without a sign premise or identification with an eventual
+paper constant.  There is no `t = 0` case or theorem on a closed interval
+containing zero, no Formulae reconstruction or reverse representation, and
+no Proposition 5.18 or Theorem 1 conclusion.
+
+The source is frozen at SHA-256
+`5f99d06719846f68ad6de5eb228ed06a03310dd311e9b0b74ed4f0b024578def`
+(248 lines, 12006 bytes, ten lexical imports, three public declarations, and
+one private declaration).  Strict trust-zero source, target, API,
+private-negative, allowed-axiom, dependency, hygiene, and independent
+final-byte audits passed before integration.
+
+The three public declarations enter both registries in source order; the
+private evolution-equality helper remains absent.  Clean verified predecessor
+`5a2d9f17226d028a784b5fc28de532eea7dae0ba` has actual counts 9,479 build
+jobs, 823 umbrella modules, 824 trust files, an 823-module/1,664-edge import
+DAG, 5,212 axiom declarations, 7,365 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,480 build jobs, 824 umbrella modules, 825 trust files, an
+824-module/1,674-edge DAG, 5,215 axiom declarations, 7,368 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
