@@ -8990,6 +8990,71 @@ axiom declarations, 7,362 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until root-owned staged
 full verification.
 
+## Selected-final-time common paper-rate consumer freeze
+
+The frozen source is
+`Boltzmann/Estimates/PageSixtyTwoCommonPaperRateConsumer.lean`.  Its public
+declarations, in source order, are
+
+- `Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_boundedWidth_of_remainderL1`;
+- `Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_fixedScales_of_remainderL1`.
+
+Fixed dimension, layer count, positive upper width, beta, arbitrary real
+Maxwellian amplitude, Cstar value, and the dimension, layer, width, beta, and
+Cstar hypotheses precede the existential epsilon.  After that threshold the
+signature quantifies the compatible common context and a supplied
+`RepresentationNeutralMainEstimates`, then the initial law and original flow
+with their match, and then natural `s` with both explicit `1 <= s` and its
+logarithmic cap.
+
+The analytic premises are frozen individually: every-layer `errorOne` AE
+measurability, final-time truncated-correlation AE measurability, terminal
+`fA` measurability, every nonempty cumulant's measurability, the common exact
+L1 remainder boundary, solution measurability and pointwise finiteness, unit
+solution mass, and the Maxwellian-weighted essential-supremum bound.  The
+literal `maxwellianWeight` owner is the direct lexical import
+`Boltzmann.Kinetic.BolNorm`.
+
+The proof path is one-way: canonical common allocation, forward
+`to_explicitBudgetClosureAtPaperTheta`, terminal-cap derivation through
+`(A_terminal_spec s).2`, and the representation-neutral final assembly.  The
+conclusion is exactly the generated original-evolution `correlationErrorL1`
+at selected final time against the terminal-layer solution, bounded by
+`ENNReal.ofReal (Real.rpow ctx.parameters.epsilon (paperThetaZero d / 2))`.
+
+The complete source map is equation (1.18) on printed page 6; Definition 1.6
+and equations (1.32), (1.34) on printed page 14; Proposition 3.25 and
+equations (3.14)--(3.19) on printed pages 33--34; Proposition 5.16 on printed
+page 49; Propositions 6.1--6.3 and equations (6.1)--(6.5) on printed page 61;
+and Steps 1--5 on printed page 62.  The positive threshold is Lean-derived
+and not printed verbatim.  The inherited positive-layer carrier and factor
+`2`, literal Step-4 carriers, and terminal normalizations remain unchanged.
+
+The range is exactly `2 <= d`, without an upper-dimensional or lattice-cover
+premise.  The real amplitude remains under `ENNReal.ofReal`, without a sign
+or actual-bound identification.  No legacy or Formulae representation is
+constructed, no representation is reversed, and no aggregate inequality is
+inverted.  The declarations cover neither zero time nor uniformity in time or
+later paper inputs, and prove neither Proposition 5.18 nor Theorem 1.  The
+common context family and the explicit analytic premises remain to be
+constructed.
+
+Review evidence dated 2026-08-18 gives source SHA-256
+`3b73b8afbd601b1c2b466a6a1fffb9e3125f19b5b52a89bda9583542be68f8c7`
+(204 lines, 10360 bytes, imports eleven, public two, private zero).  Strict
+trust-zero source, target, API, allowed-axiom, dependency, hygiene, and
+independent final-byte audits passed.
+
+The public names enter both registries exact-once in source order.  Clean
+verified predecessor `863716cb5b149ed52d39731502b7710714b57577` has actual
+counts 9,477 build jobs, 821 umbrella modules, 822 trust files, an
+821-module/1,650-edge import DAG, 5,209 axiom declarations, 7,362 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,478 build jobs, 822 umbrella modules, 823 trust files,
+an 822-module/1,661-edge DAG, 5,211 axiom declarations, 7,364 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

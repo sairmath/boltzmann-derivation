@@ -18579,3 +18579,65 @@ projects 9,477 build jobs, 821 umbrella modules, 822 trust files, an
 821-module/1,650-edge DAG, 5,209 axiom declarations, 7,362 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## 2026-08-18: consume the common paper rate at selected final time
+
+Added `PageSixtyTwoCommonPaperRateConsumer.lean` with bounded-width and
+fixed-scales representation-neutral correlation-error endpoints.  The fixed
+dimension, layer count, positive width bound, beta, real Maxwellian amplitude,
+Cstar value, and all their structural and positivity hypotheses occur before
+the positive epsilon threshold.  An arbitrary compatible common context,
+supplied neutral estimate package, initial law, original flow and its match,
+and the paper range `1 <= s` plus logarithmic cap occur afterward.
+
+The consumer deliberately leaves every analytic input visible: AE
+measurability of `errorOne` at every layer and of the final-time truncated
+correlation, measurability of terminal `fA` and every nonempty cumulant, the
+all-dimensional common L1 remainder boundary, solution measurability,
+pointwise finiteness and unit mass, and the Maxwellian-weighted essential-
+supremum premise.  `Boltzmann.Kinetic.BolNorm` is imported directly because
+it owns the literal `maxwellianWeight` in the signature.
+
+The proof obtains the canonical common allocation, derives the natural
+terminal cap from the log cap through `(A_terminal_spec s).2`, projects the
+allocation forward to its explicit paper-theta budget closure, and applies
+the representation-neutral final assembly.  It performs no reverse transport
+and no aggregate-to-termwise inference.  The conclusion is precisely the
+generated original-evolution `correlationErrorL1` at
+`ctx.parameters.finalTime`, against the terminal-layer solution, bounded by
+the epsilon power `paperThetaZero d / 2`.
+
+The full source map is equation (1.18) on printed page 6; Definition 1.6 and
+equations (1.32), (1.34) on printed page 14; Proposition 3.25 and equations
+(3.14)--(3.19) on printed pages 33--34; Proposition 5.16 on printed page 49;
+Propositions 6.1--6.3 and equations (6.1)--(6.5) on printed page 61; and
+Steps 1--5 on printed page 62.  The inherited equation-(3.19) factor `2`,
+positive-layer and literal Step-4 carriers, and all terminal normalizations
+are unchanged.  The combined threshold is Lean-derived and not stated
+verbatim in the paper.
+
+The declarations require exactly `2 <= d`, with no upper-dimensional or
+lattice-cover assumption.  The arbitrary real amplitude remains under
+`ENNReal.ofReal` and is neither signed nor identified with the actual paper
+bound.  They construct no legacy context, Formulae package, common family,
+remainder proof, or other analytic premise; cover no zero-time endpoint;
+establish no time or later-input uniformity; and prove neither Proposition
+5.18 nor Theorem 1.  Constructing the common parameter/context family and the
+explicit analytic premises is the next frontier.
+
+The source is frozen at SHA-256
+`3b73b8afbd601b1c2b466a6a1fffb9e3125f19b5b52a89bda9583542be68f8c7`
+(204 lines, 10360 bytes, eleven lexical imports, two public declarations, no
+private declaration).  Strict trust-zero source, target, API, allowed-axiom,
+dependency, hygiene, and independent final-byte audits passed before
+integration.
+
+The two public names enter both registries in source order.  Clean verified
+predecessor `863716cb5b149ed52d39731502b7710714b57577` has actual counts 9,477
+build jobs, 821 umbrella modules, 822 trust files, an 821-module/1,650-edge
+import DAG, 5,209 axiom declarations, 7,362 blueprint declarations, English
+16, and links 16 files/11 local links.  This exact nine-path static integration
+projects 9,478 build jobs, 822 umbrella modules, 823 trust files, an
+822-module/1,661-edge DAG, 5,211 axiom declarations, 7,364 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.

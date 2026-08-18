@@ -7644,3 +7644,59 @@ links 16 files/11 local links.  Static integration projects 9,477 build jobs,
 axiom declarations, 7,362 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until root-owned staged
 full verification.
+
+### Representation-neutral selected-final-time common consumer
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (1.18), printed page 6; Definition 1.6 and equations (1.32), (1.34), printed page 14; Proposition 3.25 and equations (3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49; Propositions 6.1--6.3 and equations (6.1)--(6.5), printed page 61; Steps 1--5, printed page 62 | `Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_boundedWidth_of_remainderL1` | Chooses the canonical common threshold before every later context and analytic input, then consumes a supplied common allocation through the forward closure and representation-neutral final assembly to obtain the selected-final-time generated-evolution correlation-error bound with exponent `paperThetaZero d / 2`. |
+| The same source chain at exact positive width | `Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_fixedScales_of_remainderL1` | Forward-specializes width equality to the bounded-width endpoint and preserves the complete downstream premise order and conclusion. |
+
+The fixed dimension, layer count, width bound, beta, arbitrary real
+Maxwellian amplitude, Cstar value, and their dimension, layer, width, beta,
+and Cstar hypotheses all precede the existential epsilon.  Later binders are
+the compatible common context, a supplied representation-neutral estimate
+package, an initial law, an original-flow realization and its match, and
+natural `s` with the explicit paper range `1 <= s` and logarithmic cap.
+
+The analytic premises remain separate: every-layer `errorOne` AE
+measurability, final-time truncated-correlation AE measurability, terminal
+`fA` measurability, all nonempty cumulant measurability, the exact common L1
+remainder boundary, solution measurability and pointwise finiteness, solution
+unit mass, and the Maxwellian-weighted essential-supremum bound.  The direct
+owner of the displayed `maxwellianWeight` is `Boltzmann.Kinetic.BolNorm`.
+
+The proof uses only the canonical common allocation, its forward
+`to_explicitBudgetClosureAtPaperTheta`, the `.2` direction of
+`A_terminal_spec`, and the representation-neutral final assembly.  Its exact
+conclusion is the `correlationErrorL1` of the generated original evolution at
+the selected final time against the terminal-layer solution, bounded by
+`ENNReal.ofReal (Real.rpow ctx.parameters.epsilon (paperThetaZero d / 2))`.
+The inherited Step-2
+carrier and factor `2`, literal Step-4 carriers, and terminal normalizations
+are unchanged.
+
+The theorem assumes `2 <= d` and no upper-dimensional or lattice-cover
+condition.  The real amplitude remains under `ENNReal.ofReal`, without a sign
+or actual-paper-bound identification.  No legacy object, Formulae package,
+reverse representation, or aggregate inversion appears.  The result neither
+covers zero time nor proves uniformity in time, later paper inputs,
+Proposition 5.18, or Theorem 1.  It does not construct the common family or
+its analytic hypotheses; those are the next dependencies.
+
+`Boltzmann/Estimates/PageSixtyTwoCommonPaperRateConsumer.lean` is frozen at
+SHA-256
+`3b73b8afbd601b1c2b466a6a1fffb9e3125f19b5b52a89bda9583542be68f8c7`
+(204 lines, 10360 bytes, eleven lexical imports, two public declarations, no
+private declaration).  Strict trust-zero source, target, API, allowed-axiom,
+dependency, hygiene, and independent final-byte audits passed.
+
+The two public names enter both registries exact-once in source order.  Clean
+verified predecessor `863716cb5b149ed52d39731502b7710714b57577` has actual
+counts 9,477 build jobs, 821 umbrella modules, 822 trust files, an
+821-module/1,650-edge import DAG, 5,209 axiom declarations, 7,362 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,478 build jobs, 822 umbrella modules, 823 trust files,
+an 822-module/1,661-edge DAG, 5,211 axiom declarations, 7,364 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
