@@ -14,15 +14,15 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-nine-path verified checkpoint descends directly from clean
-verified predecessor `83ba09c7c3b9723b5340d854a1f72719edc0a07b`.  It adds
-one common final-rate constructor source, its lexical umbrella and axiom-audit
-imports, two public names in each registry, and updates the five English
-ledgers.
+The current exact-six-path verified checkpoint descends directly from clean
+verified predecessor `ca92e508035939252e2edf8beb6a19d60b4c1de1`.  It
+dependency-lowers one existing source and updates the five English ledgers.
+`Boltzmann.lean`, `scripts/AxiomAudit.lean`, and `blueprint/lean_decls` are
+strictly unchanged.
 
-On this exact staged nine-path index, the root-owned unique full verification
+On this exact staged six-path index, the root-owned unique full verification
 passed with 9,475 build jobs, 819 umbrella modules, 820 trust files, an
-819-module/1,628-edge import DAG, 5,205 axiom declarations using only
+819-module/1,629-edge import DAG, 5,205 axiom declarations using only
 `Classical.choice`, `Quot.sound`, and `propext`, 7,358 blueprint declarations,
 English 16, and links 16 files/11 local links.  Gate 9 performed its expected
 skip because `Boltzmann/Examples.lean` is absent, and gate 10 was clean.
@@ -31,45 +31,42 @@ index, not static projections.  After this actualization only the generated
 umbrella, English-documentation, and documentation-link checks may be rerun;
 do not run a second full verification.
 
-### Current common final-rate constructor frontier
+### Current context-free five-power absorption frontier
 
 The authoritative source is
-`Boltzmann/Estimates/PageSixtyTwoCommonFinalRateConstructors.lean`, SHA-256
-`2990db1193a236e8d593c813b590b621f94fee25d428792580320507f703af10`,
-170 lines and 7279 bytes, with nine lexical direct-owner imports, two public
-declarations, and no private declarations.  The public API, in source order,
-is
-`commonFinalLayerStepFourBudget_le_epsilonPower_of_terminal` and
-`CommonFinalLayerPaperRateAllocation.of_scalarBounds`.
+`Boltzmann/Estimates/PageSixtyTwoFinalRateAbsorption.lean`, SHA-256
+`d50b00064073607f0ed30a18293715a1dda61a3405abfd20473885e9f9dd4df6`,
+134 lines and 5567 bytes, with exactly two lexical imports, two public
+theorems, and no private declaration.  It imports only the direct owners of
+`paperThetaZero` and `mainEstimateBaseExponent`.
 
-The Step-4 theorem consumes an explicit terminal comparison and transports it
-to the requested paper particle number.  It preserves the nonempty
-`PaperLabelSubset` carrier, complementary `PaperParticleLabel` subtype and
-cardinality, natural powers, epsilon, and arbitrary rate.  Its only floor use
-is the supplied implication
-`(s : Real) <= |log epsilon| -> s <= A_L`.
+The public theorems remain
+`exists_pos_finset_sum_ofReal_rpow_le_ofReal_rpow` and
+`exists_pos_finalLayerAllocatedPowers_le_paperTheta`.  Both complete
+declaration and proof spans are byte-identical to the predecessor.  Their
+existing registry and axiom-print entries remain exact-once and unmoved.
 
-The allocation constructor takes four rates and four independent termwise
-premises for Steps 4, 2, 3, and 5, all at the same epsilon.  It copies them
-fieldwise.  Its fifth input is the ordered five-power absorption containing
-the Step-1 base power followed by the four allocated rate powers; that
-aggregate premise is copied directly and is never inverted into a component
-bound.
+The source map is equation (1.18) on printed page 6 for the final rate,
+equation (1.34) on printed page 14 for `theta_0`, Proposition 6.3 and equation
+(6.5) on printed page 61 for the Step-1 base exponent, and the last five-term
+negligibility argument on printed page 62.  The specialization preserves the
+order Step 1, Step 4, Step 2, Step 3, Step 5 and exact target
+`paperThetaZero d / 2`.
 
-The complete paper map is Definition 1.6 and equations (1.32) and (1.34) on
-printed page 14; equations (3.15), (3.18), and (3.19) on printed page 34;
-Proposition 5.16 on printed page 49; Proposition 6.1, Proposition 6.2 with
-equations (6.3)--(6.4), and Proposition 6.3 with equation (6.5) on printed
-page 61; and Steps 1--5 on printed page 62.  The declarations are
-all-dimensional and retain the equation-(3.19) factor `2` through the common
-Step-2 closure.
+The generic theorem constructs a finite real-power threshold; the
+specialization supplies four strict allocated-rate gaps and proves the fixed
+Step-1 gap from the definitions.  This positive threshold is Lean-derived
+and is not stated verbatim in the paper.
 
-The module constructs no scalar input, rate choice, epsilon threshold,
-hierarchy, context, Formulae package, legacy enumeration, reverse
-representation, high-dimensional estimate, uniform-time theorem, or Theorem
-1 conclusion.  The next dependency-honest frontier is to move the
-context-free five-power absorber to its shared lower owner and then produce
-the common combined rate threshold.
+The module constructs no component Step-2--5 threshold, allocated rate,
+context, context family, or combined minimum.  It supplies no reverse
+representation or Formulae package, performs no aggregate inversion, and
+proves neither Proposition 5.18 nor Theorem 1.  The next dependency-honest
+frontier is to productionize the all-common combined rate threshold.  The
+existing legacy allocation-producing endpoints must remain unchanged because
+only the legacy-to-common projection exists and a common-to-legacy map is
+forbidden.  Representation-neutral downstream declarations should consume the
+common allocation directly.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

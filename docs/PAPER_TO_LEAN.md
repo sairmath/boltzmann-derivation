@@ -7496,3 +7496,42 @@ links 16 files/11 local links.  Static integration projects 9,475 build jobs,
 axiom declarations, 7,358 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until root-owned staged
 full verification.
+
+### Dependency-lowered final five-power absorption
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Generic finite-power calculus underlying the page-62 absorption | `Boltzmann.Estimates.exists_pos_finset_sum_ofReal_rpow_le_ofReal_rpow` | For a finite index set and rates strictly above a target, chooses one positive epsilon threshold below which the finite sum of `ENNReal.ofReal` powers is bounded by the target power.  Its declaration and proof body are unchanged. |
+| Equation (1.18), printed page 6; equation (1.34), printed page 14; Proposition 6.3, equation (6.5), printed page 61; final five-term negligibility argument, printed page 62 | `Boltzmann.Estimates.exists_pos_finalLayerAllocatedPowers_le_paperTheta` | Specializes the finite theorem to the ordered exponents Step 1, Step 4, Step 2, Step 3, Step 5 and target `paperThetaZero d / 2`.  Its declaration and proof body are unchanged. |
+
+The specialized theorem assumes separately that each of the four allocated
+rates is strictly above `theta_0 / 2`.  The definition of
+`mainEstimateBaseExponent` and positivity of `paperThetaZero` discharge the
+Step-1 rate, after which the proof applies the generic theorem to `Fin 5`.
+The positive epsilon threshold is Lean-derived and is not stated verbatim in
+the paper.
+
+This declaration constructs only the aggregate five-power threshold.  It
+does not construct component Step-2, Step-3, Step-4, or Step-5 thresholds,
+choose the rates, build a context or family, or take their combined minimum.
+It gives no reverse representation or Formulae package, performs no aggregate
+inversion, and maps neither Proposition 5.18 nor Theorem 1.
+
+`Boltzmann/Estimates/PageSixtyTwoFinalRateAbsorption.lean` is frozen at
+SHA-256
+`d50b00064073607f0ed30a18293715a1dda61a3405abfd20473885e9f9dd4df6`
+(134 lines, 5567 bytes, two imports, two public declarations, no private
+declarations).  Its imports are exactly the lexical direct owners
+`Boltzmann.Basic.Definition16Sequences` and `Boltzmann.Estimates.Main`.
+Strict source, three direct-downstream, allowed-axiom, dependency, and
+independent final-byte audits passed.
+
+Both existing registry and axiom-print entries remain exact-once and unmoved;
+the umbrella, axiom audit, and blueprint are unchanged.  Clean verified
+predecessor `ca92e508035939252e2edf8beb6a19d60b4c1de1` has actual counts
+9,475 build jobs, 819 umbrella modules, 820 trust files, an
+819-module/1,628-edge import DAG, 5,205 axiom declarations, 7,358 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects only the DAG change to 819 modules and 1,629 edges; all
+other counts remain unchanged and pending until root-owned staged full
+verification.

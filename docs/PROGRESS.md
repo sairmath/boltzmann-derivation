@@ -18415,3 +18415,46 @@ projects 9,475 build jobs, 819 umbrella modules, 820 trust files, an
 819-module/1,628-edge DAG, 5,205 axiom declarations, 7,358 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until the root-owned staged full verification.
+
+## 2026-08-18: lower the final five-power absorber to direct owners
+
+Migrated `PageSixtyTwoFinalRateAbsorption.lean` from the legacy allocation
+import to the two lexical direct owners
+`Boltzmann.Basic.Definition16Sequences` and `Boltzmann.Estimates.Main`.
+Both existing public theorem declarations and complete proof bodies remain
+byte-identical, and the module has no private declaration.
+
+The source map is equation (1.18) on printed page 6 for the final rate,
+equation (1.34) on printed page 14 for `paperThetaZero`, Proposition 6.3 and
+equation (6.5) on printed page 61 for `mainEstimateBaseExponent`, and the
+five-term negligibility argument on printed page 62.  The specialization
+retains the exact order Step 1, Step 4, Step 2, Step 3, Step 5 and target
+`paperThetaZero d / 2`.
+
+The generic theorem proves finite real-power absorption below a positive
+epsilon threshold.  The specialized theorem uses the four strict rate gaps
+and the fixed Step-1 exponent to apply it to `Fin 5`.  This threshold is a
+Lean-derived consequence and is not stated verbatim in the paper.
+
+The module constructs no component Step-2, Step-3, Step-4, or Step-5
+threshold, chooses no allocated rate, builds no context or context family,
+and takes no combined minimum.  It supplies no reverse representation or
+Formulae package, performs no aggregate inversion, and proves neither
+Proposition 5.18 nor Theorem 1.
+
+The source is frozen at SHA-256
+`d50b00064073607f0ed30a18293715a1dda61a3405abfd20473885e9f9dd4df6`
+(134 lines, 5567 bytes, two lexical imports, two public declarations, no
+private declarations).  Strict source, all three named direct-downstream,
+allowed-axiom, dependency, and independent final-byte audits passed before
+integration.
+
+The existing two registry and axiom-print entries remain exact-once and
+unmoved; the umbrella, axiom audit, and blueprint are unchanged.  Clean
+verified predecessor `ca92e508035939252e2edf8beb6a19d60b4c1de1` has actual
+counts 9,475 build jobs, 819 umbrella modules, 820 trust files, an
+819-module/1,628-edge import DAG, 5,205 axiom declarations, 7,358 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+six-path static integration projects only the DAG change to
+819 modules/1,629 edges; every other count is unchanged.  These values remain
+pending until the root-owned staged full verification.
