@@ -8416,6 +8416,64 @@ files, an 814-module/1,583-edge DAG, 5,197 axiom declarations, 7,350
 blueprint declarations, English 16, and links 16 files/11 local links.
 These values remain pending until root-owned staged full verification.
 
+## Legacy Step-2 fixed-scale delegation freeze
+
+The migrated source is
+`Boltzmann/Estimates/PageSixtyTwoStepTwoFixedScales.lean`.  Its seven lexical
+direct-owner imports are
+`Boltzmann.Estimates.Main`,
+`Boltzmann.Estimates.PageSixtyTwoCommonStepTwoFixedScales`,
+`Boltzmann.Estimates.PageSixtyTwoStepTwoRate`,
+`Boltzmann.Estimates.PageSixtyTwoStepTwoRateLegacyCommonBridge`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+`Boltzmann.Molecule.AssociatedTransport`, and
+`Boltzmann.Molecule.CumulantFormula`.  Its four public declarations, in source
+order, are
+
+- `Boltzmann.Estimates.proposition325_A_eq_terminal_pow`;
+- `Boltzmann.Estimates.proposition325_Lambda_eq_terminal_pow`;
+- `Boltzmann.Estimates.exists_pos_stepTwoClosureAtRate_boundedWidth`;
+- `Boltzmann.Estimates.exists_pos_stepTwoClosureAtRate_fixedScales`.
+
+All four literal public signature spans are byte-identical to clean
+predecessor `c350b149f6726c3eee76cd3a2fc4ecb558f9a63c`.  The two recurrence
+proof bodies are also preserved.  The bounded-width and fixed-width bodies
+are frozen as forward delegation to the matching common theorem, followed by
+the common projection of each supplied legacy context and the exact closure
+predicate compatibility bridge.  No arbitrary common context is extended to
+a legacy context.
+
+Definition 1.6 and equation (1.32), equations (3.18)--(3.19) on printed page
+34, Proposition 6.2 and equation (6.4) on printed page 61, and Step 2 on
+printed page 62 remain the source map.  The endpoints keep their exact
+quantifier order, carriers, `tau^(Lambda_k / 10)`, equation-(3.19) factor
+`2`, and same `rho` and context epsilon.  The supplied parameters retain the
+full `A_terminal_spec`, while the common fixed-scale proof specifically uses
+only its strict successor upper-bound consequence
+`|log epsilon| < A_L + 1`.
+
+The former four private proof helpers are absent from the migrated legacy
+module.  No reverse representation, aggregate-to-termwise implication,
+qualitative hierarchy interpretation, scale/context family, Steps-3--5
+closure, threshold combination, allocation, Formulae package,
+high-dimensional remainder estimate, Proposition 5.18 result, uniform-time
+theorem, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-18 is SHA-256
+`b9f089e7fbec3011eb2841e9829e42f6e656f4c480d92b359a611f7611634cb2`.
+The source has 163 lines and 7289 bytes, seven imports, four public theorems,
+and no private declaration.  Source-local, direct-downstream, and independent
+final-byte audits passed.  The pre-existing registry entries and umbrella
+import remain unchanged.
+
+Clean verified predecessor `c350b149f6726c3eee76cd3a2fc4ecb558f9a63c` has
+actual counts 9,470 build jobs, 814 umbrella modules, 815 trust files, an
+814-module/1,583-edge import DAG, 5,197 axiom declarations, 7,350 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects all counts unchanged except for an
+814-module/1,589-edge DAG.  These values remain pending until root-owned
+staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

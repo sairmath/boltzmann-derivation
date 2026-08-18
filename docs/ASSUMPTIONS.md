@@ -9758,3 +9758,57 @@ modules, 815 trust files, an 814-module/1,583-edge DAG, 5,197 axiom
 declarations, 7,350 blueprint declarations, English 16, and links 16
 files/11 local links.  These current values remain pending until the
 root-owned staged full verification.
+
+## Legacy Step-2 fixed-scale delegation to the common endpoint
+
+`PageSixtyTwoStepTwoFixedScales` now retains only its four established public
+declarations.  The literal signatures of
+`proposition325_A_eq_terminal_pow`,
+`proposition325_Lambda_eq_terminal_pow`,
+`exists_pos_stepTwoClosureAtRate_boundedWidth`, and
+`exists_pos_stepTwoClosureAtRate_fixedScales` are unchanged.  The two exact
+equation-(1.32) recurrence proofs are also preserved.  Existing consumers of
+the recurrence bridges and both fixed-scale endpoints therefore retain the
+same public assumptions and conclusions.
+
+The two endpoint bodies no longer duplicate the common asymptotic argument.
+They call the matching common fixed-scale theorem, project each already
+supplied `MainEstimateContext` through
+`mainEstimateContextEquivCommonLegacy`, and use
+`stepTwoClosureAtRate_legacy_iff_common` only to recover the unchanged closure
+predicate on that same supplied legacy context.  This constructs no legacy
+context from arbitrary common data and adds no reverse representation.
+
+The supplied parameter record still carries the full `A_terminal_spec`.
+The common fixed-scale proof specifically uses only its strict successor
+upper-bound consequence `|log epsilon| < A_L + 1`; neither the delegated
+legacy proof nor its documentation claims to use the lower floor direction.
+The exact quantifier order, `2 <= d`, `1 <= L`, positive upper width below
+one, arbitrary real `rho`, layer-count and width relations, context epsilon,
+carriers `Finset.Icc 1 L` and `Finset.Icc (k + 1) L`,
+`tau^(Lambda_k / 10)`, and equation-(3.19) factor `2` remain unchanged.
+
+The four obsolete private proof helpers have been removed from the legacy
+module; the required asymptotic and monotonicity work remains private to the
+common module.  This migration adds no assumption, threshold family, scale
+or context construction, Steps-3--5 closure, allocation, Formulae package,
+high-dimensional remainder estimate, Proposition 5.18 result, uniform-time
+theorem, or Theorem 1 conclusion.  It infers no termwise fact from an
+aggregate closure.
+
+The authoritative migrated source SHA-256 is
+`b9f089e7fbec3011eb2841e9829e42f6e656f4c480d92b359a611f7611634cb2`;
+it has 163 lines and 7289 bytes, seven lexical direct-owner imports, four
+public theorems, and no private declaration.  The existing four registry
+entries are unchanged, and no registry or umbrella edit is required.
+Source-local, downstream, and independent final-byte audits passed before
+this documentation integration.
+
+Clean verified predecessor `c350b149f6726c3eee76cd3a2fc4ecb558f9a63c` has
+actual counts 9,470 build jobs, 814 umbrella modules, 815 trust files, an
+814-module/1,583-edge import DAG, 5,197 axiom declarations, 7,350 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+six-path static integration projects the same build, umbrella, trust, axiom,
+blueprint, English, and link counts, with an 814-module/1,589-edge import
+DAG.  These current values remain pending until the root-owned staged full
+verification.

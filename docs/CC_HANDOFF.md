@@ -14,18 +14,18 @@ its older example.
 
 ### Current checkpoint and verification status
 
-The current exact-nine-path staged checkpoint descends directly from clean
-verified predecessor `d78c066fa8d0d5a022bc69d2314695c7bdb17da6`.  It adds
-one frozen common fixed-scale source, one lexical umbrella and axiom-audit
-import, two public declarations once in each registry, and updates the five
-English ledgers.  Its six private helpers are absent from both registries.
+The current exact-six-path staged checkpoint descends directly from clean
+verified predecessor `c350b149f6726c3eee76cd3a2fc4ecb558f9a63c`.  It
+migrates one existing legacy source and updates the five English ledgers.  It
+changes no public declaration, umbrella import, axiom-audit entry, or
+blueprint entry.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
 - 9,470 build jobs;
 - 814 generated umbrella modules and 815 trust-audited Lean files;
-- an 814-module/1,583-internal-edge import DAG;
+- an 814-module/1,589-internal-edge import DAG;
 - 5,197 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
 - 7,350 blueprint declarations;
@@ -41,43 +41,39 @@ only this handoff section was actualized and restaged; only the generated
 umbrella, English-documentation, and documentation-link checks may be rerun
 as post-actualization static confirmation before the final staged audit.
 
-### Current common Step-2 fixed-scale frontier
+### Current legacy Step-2 fixed-scale migration
 
 The authoritative source is
-`Boltzmann/Estimates/PageSixtyTwoCommonStepTwoFixedScales.lean`, SHA-256
-`450756ba2b2e62a482092887bc85a288884fe26d09c757769405e0f39a2bd0d0`,
-539 lines and 23683 bytes.  It has six lexical direct-owner imports, two
-public theorems, and six private recurrence and asymptotic helpers.
+`Boltzmann/Estimates/PageSixtyTwoStepTwoFixedScales.lean`, SHA-256
+`b9f089e7fbec3011eb2841e9829e42f6e656f4c480d92b359a611f7611634cb2`,
+163 lines and 7289 bytes.  It has seven lexical direct-owner imports, four
+public theorems, and no private declaration.
 
-`exists_pos_commonStepTwoClosureAtRate_boundedWidth` fixes `d`, `L`, an upper
-positive width below one, and arbitrary real `rho`, assumes `2 <= d` and
-`1 <= L`, and chooses a positive epsilon threshold before the common context
-varies.  The supplied context retains layer count `L`, actual width at most
-the upper width, and epsilon at most the threshold.  The fixed-scale endpoint
-is its forward specialization to equality of the supplied context width with
-the fixed positive width.  No positivity assumption on `rho` is added.
+All four public signature spans are byte-identical to the clean predecessor.
+The two equation-(1.32) recurrence proof bodies are preserved.  The two
+legacy endpoint bodies now call the matching common fixed-scale theorem,
+project each already supplied legacy context forward through
+`mainEstimateContextEquivCommonLegacy`, and use the exact closure-predicate
+bridge on that same supplied legacy context.  The old four private endpoint
+helpers are removed rather than duplicated.
 
-The module preserves Definition 1.6 and equation (1.32), and the supplied
-context retains the full `A_terminal_spec`.  This proof specifically uses
-only its strict successor upper-bound consequence
-`|log epsilon| < A_L + 1`; it never identifies the natural cap with that real
-quantity.  Equations (3.18)--(3.19) on printed page 34, equation (6.4) in
-Proposition 6.2 on printed page 61, and Step 2 on printed page 62 are retained.
-It retains `Finset.Icc 1 L`,
-`Finset.Icc (k + 1) L`, `tau^(Lambda_k / 10)`, and the equation-(3.19)
-factor `2`, rather than the shortened page-62 display.
+The endpoint quantifier order, `2 <= d`, `1 <= L`, upper and actual width
+relations, arbitrary real `rho`, and context epsilon are unchanged.  The
+common theorem retains the exact positive- and future-layer carriers,
+`tau^(Lambda_k / 10)`, and the equation-(3.19) factor `2`.  Supplied
+parameters retain the full `A_terminal_spec`; the common proof specifically
+uses only its strict successor upper-bound consequence
+`|log epsilon| < A_L + 1`.
 
-The qualitative hierarchy (1.33) is not numerically interpreted.  The
-module constructs no layer count, width, common context, scale package,
-across-epsilon context family, legacy wrapper, reverse representation,
-enumeration, or Formulae package; proves no `tau = t_fin / L`; derives no
-upper-width premise; closes none of Steps 3--5; combines no thresholds; and
-constructs no rate allocation.  It does not invert aggregate closure into a
-termwise fact or establish a high-dimensional remainder estimate,
-Proposition 5.18 result, uniform-time theorem, or Theorem 1 conclusion.  The
-next dependency-honest frontier is the common construction of the remaining
+This is supplied legacy-to-common delegation only.  It constructs no legacy
+context from arbitrary common data, reverses no representation equivalence,
+and derives no termwise fact from an aggregate closure.  It adds no scale or
+context family, Steps-3--5 closure, threshold combination, allocation,
+Formulae package, high-dimensional remainder estimate, Proposition 5.18
+result, uniform-time theorem, or Theorem 1 conclusion.  The next
+dependency-honest frontier is the common construction of the remaining
 Step-3--Step-5 rate components and their threshold combination, without
-changing this fixed-scale quantifier order.
+changing the fixed-scale quantifier order.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
