@@ -11162,3 +11162,67 @@ The next honest frontier must keep the remaining supplied inputs explicit:
 the independent terminal truncation match, initial spatial-density bound,
 common family, and analytic inputs.  Proposition 5.18, `B0`, and Theorem 1
 remain separate open obligations.
+
+## Global Maxwellian initial-density boundary for the common terminal consumer
+
+The generic bridge
+`Boltzmann.Main.aeSpatialDensityBound_initial_of_paperSolution_maxwellianEssSupBound`
+has moved, without changing its documentation-and-declaration block, to
+`InitialMaxwellianSpatialDensityBoundary.lean`.  Its exact assumptions are a
+real horizon with `0 ≤ T`, a normalized `OneParticleProbabilityDensity d`, a
+`PaperBoltzmannSolution T (fun z ↦ f0 z) f`, and the global
+`maxwellianEssSupBound beta A f T`.  Its exact conclusion is
+
+```lean
+AESpatialDensityBound (fun z ↦ f0 z)
+  (ENNReal.ofReal A * gaussianMass (2 * beta) d)
+```
+
+The bridge evaluates the supplied all-time bound at zero, rewrites with
+`solution.initial_eq`, and integrates velocity.  It is Lean-derived from
+Definition 1.4 and equation (1.13), together with Theorem 1 equation (1.16),
+all printed on page 6.  It adds no sign premise on `A`; `ENNReal.ofReal`
+retains the existing clipping normalization.
+
+The terminal declaration
+`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_paperSolution_maxwellianEssSupBound`
+has fixed binders `d`, `L`, `T`, `beta`, `maxwellianA`, and `Cstar14`, followed
+by the paper dimension, horizon, layer, time-scale, and positivity assumptions.
+Its threshold precedes `f0`, `f`, the original flow, paper solution, explicit
+global Maxwellian bound, epsilon, common family, analytic inputs, terminal
+truncation match, particle number, and real time.  Relative to the immediately
+preceding endpoint it removes only `rho`, `rho ≠ ⊤`, and the supplied initial
+density bound.  Together with the earlier forward wrapper it also removes the
+old supplied whole raw aggregate.  It retains the family, every positive-time
+analytic input, and the independent terminal truncation match.
+
+Internally it fixes
+`rho = ENNReal.ofReal maxwellianA * gaussianMass (2 * beta) d`; `0 < beta`
+proves this constant is not top, without assuming `0 ≤ maxwellianA`.  The
+global equation-(1.16) premise is not replaced by
+`CommonPositiveTimeAnalyticInputs.maxwellian_bound`: that field controls the
+solution at selected positive times and cannot be reversed into the time-zero
+bound.
+
+The inherited map remains Definition 1.3 and equations (1.7)--(1.8), (1.11),
+page 5; Definition 1.4 and equation (1.13), plus equations (1.16), (1.18),
+page 6; Definition 1.6 and equation (1.30), page 13; equations (1.32), (1.34),
+page 14; Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; equation
+(5.23), page 43; Proposition 5.16, page 49; equations (5.70), (5.74)--(5.80),
+pages 54--55; the corrected route toward (5.81)--(5.82), page 56;
+Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5,
+page 62.  No reverse or legacy representation, aggregate-to-termwise
+inference, Proposition 5.18, `B0`, or Theorem 1 is obtained.
+
+The frozen sources are SHA-256
+`35c8dddea36f2cb07d796bb2c0287b5b3d57c4ec756730086feae9fd0af69ca2`
+(55 lines, 2316 bytes, imports five, public one, private zero),
+`2605c6c86e376e6f82e839fee4c198b869413ee1d0712f038fc6acf50826f9a4`
+(139 lines, 7662 bytes, imports five, public one, private zero), and
+`ca9122fcbc107e191c4582bb273bfe2e43876fcc94923d21a4ad923f02b520c9`
+(258 lines, 14386 bytes, imports sixteen, public three, private zero).  The
+moved block, the heavy owner's remaining block, and the terminal owner's two
+earlier blocks are byte-identical.  Clean predecessor `e70c2999...` has actual
+counts 9,485/829/830/DAG 829-1744/5,240/7,393/English 16/links 16-11; this
+pending exact-eleven-path integration projects
+9,486/830/831/DAG 830-1753/5,241/7,394/English 16/links 16-11.

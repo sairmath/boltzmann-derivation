@@ -1,10 +1,13 @@
 import Boltzmann.Basic.Definition16Sequences
+import Boltzmann.Estimates.MaxwellianDensity
 import Boltzmann.Estimates.PositiveTimeCommonContextFamily
 import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
 import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
 import Boltzmann.Estimates.TwoParticle
 import Boltzmann.Kinetic.PaperSolution
 import Boltzmann.Main.CommonClosedTimeTerminalAggregateBoundary
+import Boltzmann.Main.ConcreteModel
+import Boltzmann.Main.InitialMaxwellianSpatialDensityBoundary
 import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
 import Boltzmann.Main.Proposition518Equation579AggregateInitialSeriesBoundary
 import Boltzmann.Main.Proposition518Equation579RawAggregateCumulantRepresentation
@@ -19,10 +22,11 @@ import Boltzmann.Statistical.CorrelationError
 
 Definition 1.3 and equations (1.7)--(1.8) and (1.11), printed on page 5,
 supply the inherited initial law and hard-sphere correlation.  Definition 1.4
-and equations (1.13), (1.16), and (1.18), printed on page 6, supply the
-inherited Boltzmann solution and Maxwellian setting and the correlation-error
-target.  The finite spatial-density cap below is stated directly on `f0`;
-this theorem does not infer it from the positive terminal Maxwellian input.
+and equations (1.13) and (1.18), printed on page 6, supply the inherited
+Boltzmann solution and the correlation-error target.  Equation (1.16), on the
+same page, supplies the global Maxwellian premise used by the final theorem to
+derive its initial spatial-density cap.  The first two theorems instead state
+that cap directly on `f0`.
 Definition 1.6 and equation (1.30), printed on page 13, provide the inherited
 time convention.  Equations (1.32) and (1.34), printed on page 14, fix the
 hierarchy scales with `A_L = |log epsilon|` and the paper exponent.
@@ -46,21 +50,23 @@ the constructed zero boundary with the positive-time common family, whose
 Propositions 6.1--6.3 and equations (6.1)--(6.5), printed on page 61, feed
 the inherited Steps 1--5 on printed page 62.
 
-The initial spatial-density cap is explicit.  It is not replaced by the
-positive terminal Maxwellian estimate, which controls the solution at the
-selected positive time rather than the initial density.
+The positive-time analytic input controls the solution only at selected
+positive times.  The final theorem therefore keeps the independent global
+equation-(1.16) premise and uses its time-zero specialization rather than
+inferring an initial cap from that positive-time field.
 
 ## Nonclaims
 
 The first theorem keeps the whole raw aggregate explicit.  The second theorem
 constructs that aggregate forward from the terminal neutral view, independent
 truncation match, and family law/flow matches before calling the first theorem.
-Neither theorem constructs the view, truncation match, family, analytic
-inputs, or initial spatial-density bound.  Neither projects an aggregate
-equality to an individual cumulant, constructs a legacy enumeration payload,
-or reverses a representation.  They do not prove printed equation (5.81),
-complete equation (5.82), Proposition 5.18, the missing B0 estimate, or
-Theorem 1.
+The final theorem derives only the initial spatial-density cap from a supplied
+paper solution and global Maxwellian bound before calling the second theorem.
+None constructs the view, truncation match, family, analytic inputs, solution,
+or global Maxwellian premise.  None projects an aggregate equality to an
+individual cumulant, constructs a legacy enumeration payload, or reverses a
+representation.  They do not prove printed equation (5.81), complete equation
+(5.82), Proposition 5.18, the missing B0 estimate, or Theorem 1.
 -/
 
 set_option autoImplicit false
@@ -194,9 +200,59 @@ theorem
     family inputs htruncation (by simpa [terminal] using hraw) hrho
     s hs1 hslog t ht
 
+/-- One common closed-time threshold whose finite initial spatial-density cap
+is derived from a supplied paper solution and global equation-(1.16)
+Maxwellian bound.  The terminal truncation match remains explicit. -/
+theorem
+    exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_paperSolution_maxwellianEssSupBound
+    (d L : ℕ) (T : ℝ≥0) (beta maxwellianA Cstar14 : ℝ)
+    (hd : 2 ≤ d) (hT : 0 < T) (hL : 1 ≤ L)
+    (hTL : (T : ℝ) < (L : ℝ))
+    (hbeta : 0 < beta) (hCstar14 : 0 < Cstar14) :
+    ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
+      ∀ (f0 : Boltzmann.Statistical.OneParticleProbabilityDensity d)
+        (f : TimeDependentDensity d)
+        (originalFlow : Proposition325OriginalFlowRealization d),
+        PaperBoltzmannSolution (T : ℝ) (fun z ↦ f0 z) f →
+        maxwellianEssSupBound beta maxwellianA f (T : ℝ) →
+        ∀ (epsilon : ℝ) (hepsilon : 0 < epsilon), epsilon ≤ epsilon0 →
+          ∀ (family : CommonPositiveTimeContextFamily
+            d L T epsilon beta Cstar14 f0 f originalFlow),
+          CommonPositiveTimeAnalyticInputs family maxwellianA →
+          Proposition325LayerZeroTruncationMatch
+              (family.context ⟨T, hT, le_rfl⟩).data →
+          ∀ (s : ℕ), 1 ≤ s → (s : ℝ) ≤ |Real.log epsilon| →
+            ∀ t : ℝ, t ∈ Icc (0 : ℝ) (T : ℝ) →
+              Boltzmann.Statistical.correlationErrorL1 epsilon
+                  (Boltzmann.Statistical.originalGrandCanonicalEvolution
+                    originalFlow.regularity
+                    originalFlow.dimension_at_least_two hepsilon f0)
+                  s t.toNNReal (f t) ≤
+                ENNReal.ofReal
+                  (Real.rpow epsilon (paperThetaZero d / 2)) := by
+  let rho : ℝ≥0∞ :=
+    ENNReal.ofReal maxwellianA * gaussianMass (2 * beta) d
+  have htwoBeta : 0 < 2 * beta := mul_pos (by norm_num) hbeta
+  have hrho_top : rho ≠ ⊤ :=
+    ENNReal.mul_ne_top ENNReal.ofReal_ne_top
+      (gaussianMass_ne_top htwoBeta d)
+  obtain ⟨epsilon0, hepsilon0, hterminal⟩ :=
+    exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_initialAESpatialDensityBound
+      d L T rho beta maxwellianA Cstar14 hd hT hL hTL hbeta hCstar14
+      hrho_top
+  refine ⟨epsilon0, hepsilon0, ?_⟩
+  intro f0 f originalFlow solution hmax epsilon hepsilon hepsilonBound family
+    inputs htruncation s hs1 hslog t ht
+  exact hterminal f0 f originalFlow solution epsilon hepsilon hepsilonBound
+    family inputs htruncation
+      (aeSpatialDensityBound_initial_of_paperSolution_maxwellianEssSupBound
+        (show (0 : ℝ) ≤ (T : ℝ) by positivity) f0 solution hmax)
+    s hs1 hslog t ht
+
 end
 
 end Boltzmann.Main
 
 #print axioms Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalRawAggregate_of_initialAESpatialDensityBound
 #print axioms Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_initialAESpatialDensityBound
+#print axioms Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_paperSolution_maxwellianEssSupBound

@@ -653,6 +653,7 @@ import Boltzmann.Main.FinalLayerBridge
 import Boltzmann.Main.FinalLayerPaperRateThresholdBridge
 import Boltzmann.Main.FinalLayerRateBridge
 import Boltzmann.Main.FinalLayerRateThresholdBridge
+import Boltzmann.Main.InitialMaxwellianSpatialDensityBoundary
 import Boltzmann.Main.PositiveTimeContextFamily
 import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
 import Boltzmann.Main.Proposition518Equation570CanonicalFiniteCorrelationTarget

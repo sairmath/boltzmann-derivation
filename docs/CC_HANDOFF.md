@@ -14,66 +14,86 @@ its older example.
 
 ### Current checkpoint and verification status
 
-This exact-eight-path verified integration descends directly from clean
-verified predecessor `3dff7f1c1f746ffe582692adca44ee2fe53b5eef`.  It
-removes the supplied whole raw aggregate from the strongest common terminal
-consumer, appends one public declaration to both registries, and updates the
-five English ledgers.  `Boltzmann.lean` is unchanged.
+This exact-eleven-path verified integration descends directly from clean
+verified predecessor `e70c2999a39636f2d1eb40e4d8dbb9b21eec8df1`.  Its
+scope is exactly three sources, `Boltzmann.lean`, the two declaration
+registries, and the five English ledgers.
 
-The touched source passed strict trust-zero, warnings-as-errors,
-auto-implicit-off, target, API, allowed-axiom, dependency, trust, layer,
-hygiene, and independent final-byte review before integration.  The exact
-dirty static scope also passed independent review before the root-owned
-unique full verification.
+Before integration, the frozen source triple passed strict trust-zero,
+warnings-as-errors, auto-implicit-off compilation, focused target and direct
+downstream builds, exact API and allowed-axiom checks, dependency and cycle
+checks, hygiene, and independent final-byte review.  On the exact eleven-path
+dirty scope, the deterministic umbrella reports 830 modules, the trust audit
+831 Lean files, the layer audit 830 modules and 1,753 internal edges, the
+axiom audit 5,241 declarations using only the allowed trio, the blueprint
+audit 7,394 declarations, the English audit 16 files, and the link audit 16
+files/11 local links.  Diff, EOF, UTF-8, and NUL hygiene checks also pass.
 
-That unique full verification passed with 9,485 build jobs, 829 umbrella
-modules, 830 trust files, an 829-module/1,744-internal-edge import DAG, 5,240
-axiom declarations using only `Classical.choice`, `Quot.sound`, and `propext`,
-7,393 blueprint declarations, English 16, and links 16 files/11 local links.
-Gate 9 skipped as expected because the optional `Examples` directory is
-absent, and gate 10 found a clean build tree.  After that unique run, only
-this handoff was actualized and restaged; no Lean or full verification was
-rerun.  Only the permitted post-actualization umbrella, English, and
-documentation-link checks were rerun, and all three passed.
+The root-owned unique full verification then passed with 9,486 build jobs,
+830 umbrella modules, 831 trust files, an 830-module/1,753-internal-edge
+import DAG, 5,241 axiom declarations using only `Classical.choice`,
+`Quot.sound`, and `propext`, 7,394 blueprint declarations, English 16, and
+links 16 files/11 local links.  Gate 9 skipped as expected because the
+optional `Examples` directory is absent, and gate 10 found a clean build
+tree.  After that unique run, only this handoff was actualized and restaged;
+no Lean or full verification was rerun.  Only the permitted
+post-actualization umbrella, English, and documentation-link checks were
+rerun, and all three passed.
 
-### Current terminal common consumer frontier
+### Initial Maxwellian boundary and terminal consumer
 
-`Boltzmann/Main/CommonClosedTimeTerminalRawAggregateBoundary.lean` is frozen
-at SHA-256
-`eb69456edf3d88e9ee71e6e7218c4b5936e8ec640902412c29fb4b88ad699fb4`
-(202 lines, 11016 bytes, thirteen lexical direct-owner imports, two public
-declarations, and no private declarations).  The older terminal-raw theorem's
-full declaration block is byte-identical.  The new declaration
-`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_initialAESpatialDensityBound`
-removes only the terminal whole raw-aggregate premise.  It retains the
-independent terminal truncation match, the explicit finite initial
-`AESpatialDensityBound`, `rho ≠ ⊤`, the paper solution, common family, every
-analytic input, particle range, and raw `Icc 0 T` conclusion with
-`t.toNNReal`.
+The generic existing declaration
+`Boltzmann.Main.aeSpatialDensityBound_initial_of_paperSolution_maxwellianEssSupBound`
+now has the low-level owner
+`Boltzmann/Main/InitialMaxwellianSpatialDensityBoundary.lean`, SHA-256
+`35c8dddea36f2cb07d796bb2c0287b5b3d57c4ec756730086feae9fd0af69ca2`
+(55 lines, 2316 bytes, five lexical direct-owner imports, one public
+declaration, and no private declaration).  Its documentation-and-declaration
+block is byte-identical to the block moved out of the former endpoint-forest
+owner.  The migrated endpoint-forest source is frozen at
+`2605c6c86e376e6f82e839fee4c198b869413ee1d0712f038fc6acf50826f9a4`
+(139 lines, 7662 bytes, five imports, one public declaration, private zero),
+and its remaining public declaration block is byte-identical.
 
-At the literal terminal context, the proof projects the ConsumerView from
-the supplied neutral main estimates and combines it with the truncation seam
-and family flow/law matches.  It constructs the whole raw aggregate forward
-and passes it to the unchanged older endpoint.  No reverse representation or
-aggregate-to-termwise inference occurs.
+`CommonClosedTimeTerminalRawAggregateBoundary.lean` is frozen at SHA-256
+`ca9122fcbc107e191c4582bb273bfe2e43876fcc94923d21a4ad923f02b520c9`
+(258 lines, 14386 bytes, sixteen lexical direct-owner imports, three public
+declarations, and private zero).  Its two earlier public declaration blocks
+are byte-identical.  The appended declaration
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_paperSolution_maxwellianEssSupBound`
+removes `rho`, `rho ≠ ⊤`, and the supplied initial `AESpatialDensityBound`
+from the immediately preceding endpoint.  Across the two forward wrappers it
+also removes the older whole raw-aggregate premise.  A supplied global
+`maxwellianEssSupBound beta maxwellianA f (T : ℝ)` follows the paper-solution
+premise, while the common family, all positive-time analytic inputs, and the
+independent terminal truncation match remain explicit.
+
+The proof sets
+`rho = ENNReal.ofReal maxwellianA * gaussianMass (2 * beta) d`.  Positivity of
+`beta` proves that this constant is finite; no sign premise on `maxwellianA`
+is added.  The global equation-(1.16) bound is evaluated at zero and rewritten
+by `PaperBoltzmannSolution.initial_eq`, then the existing no-raw-aggregate
+endpoint is used forward.  This global premise is distinct from
+`CommonPositiveTimeAnalyticInputs.maxwellian_bound`, which controls selected
+positive times and is not inverted to infer the initial bound.
 
 The complete source map is Definition 1.3 and equations (1.7)--(1.8) and
-(1.11), printed page 5; Definition 1.4 and equations (1.13), (1.16), and
-(1.18), printed page 6; Definition 1.6 and equation (1.30), printed page 13;
-equations (1.32), (1.34), printed page 14; Proposition 3.25 and equations
-(3.14)--(3.19), printed pages 33--34; equation (5.23), printed page 43;
-Proposition 5.16, printed page 49; equations (5.70), (5.74)--(5.80), printed
-pages 54--55; the corrected route toward equations (5.81)--(5.82), printed
-page 56; Propositions 6.1--6.3 and equations (6.1)--(6.5), printed page 61;
-and Steps 1--5, printed page 62.  The neutral view supplies equation (3.15),
-the initial-value clause of equation (3.16), and the zero-layer clause of
-equation (3.18).  The
-truncation match remains an independent almost-everywhere seam.
+(1.11), printed page 5; Definition 1.4 and equation (1.13), Theorem 1 and
+equations (1.16), (1.18), printed page 6; Definition 1.6 and equation (1.30),
+printed page 13; equations (1.32), (1.34), printed page 14; Proposition 3.25
+and equations (3.14)--(3.19), printed pages 33--34; equation (5.23), printed
+page 43; Proposition 5.16, printed page 49; equations (5.70), (5.74)--(5.80),
+printed pages 54--55; the corrected route toward equations (5.81)--(5.82),
+printed page 56; Propositions 6.1--6.3 and equations (6.1)--(6.5), printed
+page 61; and Steps 1--5, printed page 62.  Gaussian velocity integration and
+the final threshold wrapper are Lean-derived, not verbatim paper statements.
 
-The theorem constructs none of the remaining supplied inputs.  The next
-honest frontier keeps the terminal truncation match, initial spatial-density
-bound, common family, and analytic inputs explicit.  Proposition 5.18, the
-missing `B0` estimate, and Theorem 1 remain open.
+No solution, global Maxwellian premise, common family, analytic-input bundle,
+or truncation match is constructed.  No legacy or reverse representation,
+aggregate-to-termwise inference, Proposition 5.18 conclusion, missing `B0`
+estimate, or Theorem 1 result is proved.  The next honest frontier must retain
+the truncation seam, family, and analytic inputs unless each is discharged by
+a separate forward construction.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
