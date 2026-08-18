@@ -7294,3 +7294,55 @@ integration projects 9,471 build jobs, 815 umbrella modules, 816 trust files,
 an 815-module/1,595-edge DAG, 5,199 axiom declarations, 7,352 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+### Representation-neutral Step-3 logarithmic absorption
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6 and equations (1.32) and (1.34), printed page 14; Proposition 6.1 and its upstream `theta_l` one-particle gap, printed page 61; Step 3, printed page 62 | `Boltzmann.Estimates.exists_pos_terminalTensorLogCap_le_epsilonPower` | Existing context-independent declaration moved to the common owner with its private helpers, fully qualified name, signature, and proof body unchanged.  It absorbs `n * (1 + gap)^(n - 1) * gap` for every natural `n <= |log epsilon|` whenever the target rate is strictly below the positive source rate. |
+| The same sources with the exact terminal sequence identities `beta_L = 9 * beta / 20` and `theta_L = 9 * theta_0 / 10` | `Boltzmann.Estimates.commonFinalStepThreeBudget_terminal_le_of_logCapScalar` | New common-context consumer of an explicit scalar comparison.  It preserves the natural terminal cap, Gaussian factor, closed-ball volume, `ENNReal.ofReal` carrier, and the exact particle and mass-bound powers; it does not assert the scalar premise. |
+| Definition 1.6 and equations (1.32) and (1.34), printed page 14; Proposition 6.1, printed page 61; Step 3, printed page 62 | `Boltzmann.Estimates.exists_pos_commonFinalStepThreeBudget_terminal_le_epsilonPower` | For fixed `d`, positive `beta`, and `targetRate < 9 / 10 * paperThetaZero d`, chooses one positive threshold before the common context and its epsilon vary.  The supplied context provides epsilon positivity and the exact floor specification. |
+| The same sources under the existing legacy carrier | `Boltzmann.Estimates.finalStepThreeBudget_terminal_le_of_logCapScalar`; `Boltzmann.Estimates.exists_pos_finalStepThreeBudget_terminal_le_epsilonPower` | Both legacy theorem declarations and proof bodies remain byte-identical.  The module obtains the generic absorber from the common owner and performs no context conversion. |
+
+Proposition 6.1 is mapped as the upstream source of the one-particle gap and
+its layer exponent; this module neither proves that proposition nor
+constructs its estimate package.  The quantified positive-epsilon threshold
+is a Lean-derived consequence of the Step-3 absorption argument on printed
+page 62 and is not stated verbatim in the paper.
+
+For
+`gap = volume (closedBall 0 1) * gaussianMass (9 * beta / 20) d *
+ENNReal.ofReal (epsilon ^ (9 / 10 * paperThetaZero d))`, the retained
+scalar term is exactly `n * (1 + gap)^(n - 1) * gap`.  The parameter record
+retains the full `A_terminal_spec`; both consumers use only the lower
+direction `A_terminal_cast_le_log`,
+`(A_L : Real) <= |log epsilon|`.  Neither uses
+`|log epsilon| < A_L + 1` or a real-valued cap equality.  The common
+declarations are all-dimensional.
+
+No hierarchy or context family, rate allocation, combined threshold,
+Formulae package, reverse representation, aggregate-to-termwise inference,
+high-dimensional remainder estimate, Proposition 5.18 result, uniform-time
+statement, or Theorem 1 conclusion is mapped here.
+
+`Boltzmann/Estimates/PageSixtyTwoCommonStepThreeLogRate.lean` is frozen at
+SHA-256
+`68adcac5974c40bb18ac66c02f8dfbc590d7a7400ffbb11e481dd78523a0f779`
+(245 lines, 11429 bytes, seven imports, three public declarations, four
+private declarations).  Migrated
+`Boltzmann/Estimates/PageSixtyTwoStepThreeLogRate.lean` is frozen at
+SHA-256
+`dc1361875616c2804611c69191f631248992224e0e92fce2dc32475316234a97`
+(135 lines, 5993 bytes, two imports, two public declarations, two private
+declarations).  Independent final-byte audits passed.
+
+The existing generic and legacy registry entries remain exact-once and
+unmoved; only the two new common endpoints are appended in source order.
+Clean verified predecessor `cdb3fda6bc07c8c70e178c2a753725ac12b50fa5`
+has actual counts 9,471 build jobs, 815 umbrella modules, 816 trust files, an
+815-module/1,595-edge import DAG, 5,199 axiom declarations, 7,352 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,472 build jobs, 816 umbrella modules, 817 trust files,
+an 816-module/1,603-edge DAG, 5,201 axiom declarations, 7,354 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.

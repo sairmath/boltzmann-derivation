@@ -9874,3 +9874,75 @@ projects 9,471 build jobs, 815 umbrella modules, 816 trust files, an
 815-module/1,595-edge DAG, 5,199 axiom declarations, 7,352 blueprint
 declarations, English 16, and links 16 files/11 local links.  These current
 values remain pending until the root-owned staged full verification.
+
+## Representation-neutral Step-3 logarithmic threshold
+
+`PageSixtyTwoCommonStepThreeLogRate` now owns the context-independent
+terminal tensor absorber under its unchanged fully qualified name
+`exists_pos_terminalTensorLogCap_le_epsilonPower`.  Its two private scalar
+helpers, literal public signature, and complete public proof body move
+unchanged from the former legacy owner.  The two new common declarations
+consume the exact terminal Step-3 scalar budget and construct its
+small-epsilon bound on an arbitrary supplied `MainEstimateCommonContext`.
+
+The direct source map is Definition 1.6 and equations (1.32) and (1.34) on
+printed page 14 for the natural terminal cap and layer sequences,
+Proposition 6.1 on printed page 61 for the upstream one-particle
+approximation gap with its layer exponent
+`theta_l`, and Step 3 on printed page 62 for the tensor-difference
+amplification.  The terminal sequence identities expose the exact weight
+`9 * beta / 20` and exponent `9 / 10 * paperThetaZero d`.  This module
+does not prove Proposition 6.1 or construct its estimate package; it controls
+the named scalar term used after that upstream estimate.  The quantified
+positive-epsilon threshold is a Lean-derived consequence of the page-62
+absorption argument and is not stated verbatim in the paper.
+
+Writing
+`gap = volume (closedBall 0 1) * gaussianMass (9 * beta / 20) d *
+ENNReal.ofReal (epsilon ^ (9 / 10 * paperThetaZero d))`, the exact
+expression is
+`n * (1 + gap) ^ (n - 1) * gap`.  No factor, natural-number cap,
+`ENNReal.ofReal` coercion, or exponent normalization is changed.  The
+generic theorem fixes a finite ENNReal constant and source and target rates
+before choosing `epsilon_0`; epsilon and every natural `n` below the
+logarithmic cap vary afterward.  The common endpoint fixes `d`, positive
+`beta`, and `targetRate < 9 / 10 * paperThetaZero d` before the threshold,
+then quantifies over every compatible common context and its epsilon.
+
+The supplied parameter record retains the full `A_terminal_spec`, while
+the endpoint uses only `A_terminal_cast_le_log`,
+`(A_L : Real) <= |log epsilon|`.  It uses neither the strict successor
+direction nor equality with the real logarithm.  The statements are
+all-dimensional and assume no lattice-cover or upper-dimension bound.
+
+`PageSixtyTwoStepThreeLogRate` now imports the common scalar owner and
+retains two private legacy specializations and its two existing public
+endpoints.  Both legacy public declarations and proof bodies are
+byte-identical to the predecessor.  No common context is converted into a
+legacy context, no reverse representation is supplied, and no termwise fact
+is inferred from an aggregate bound.
+
+Neither source constructs a context, parameter hierarchy, rate allocation,
+combined threshold, Formulae package, high-dimensional remainder estimate,
+Proposition 5.18 result, uniform-time statement, or Theorem 1 conclusion.
+The common source SHA-256 is
+`68adcac5974c40bb18ac66c02f8dfbc590d7a7400ffbb11e481dd78523a0f779`
+(245 lines, 11429 bytes, seven lexical imports, three public theorems, four
+private declarations).  The migrated legacy source SHA-256 is
+`dc1361875616c2804611c69191f631248992224e0e92fce2dc32475316234a97`
+(135 lines, 5993 bytes, two lexical imports, two public theorems, two private
+declarations).  Strict source, direct-downstream, allowed-axiom, and
+independent final-byte audits passed before integration.
+
+The generic and two legacy registry entries remain exact-once and unmoved.
+Only the two new common endpoints enter both registries, in source order; all
+six private declarations remain absent.  Clean verified predecessor
+`cdb3fda6bc07c8c70e178c2a753725ac12b50fa5` has actual counts 9,471
+build jobs, 815 umbrella modules, 816 trust files, an
+815-module/1,595-edge import DAG, 5,199 axiom declarations, 7,352 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+ten-path static integration projects 9,472 build jobs, 816 umbrella modules,
+817 trust files, an 816-module/1,603-edge DAG, 5,201 axiom declarations,
+7,354 blueprint declarations, English 16, and links 16 files/11 local links.
+These current values remain pending until root-owned staged full
+verification.
