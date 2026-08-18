@@ -7,12 +7,13 @@ import Boltzmann.Kinetic.PaperSolution
 import Boltzmann.Main.CommonClosedTimeTerminalAggregateBoundary
 import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary
 import Boltzmann.Main.Proposition518Equation579AggregateInitialSeriesBoundary
+import Boltzmann.Main.Proposition518Equation579RawAggregateCumulantRepresentation
 import Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
 import Boltzmann.Molecule.CumulantFormula
 import Boltzmann.Statistical.CorrelationError
 
 /-!
-# Common closed time from a terminal raw aggregate and initial density cap
+# Common closed time from terminal neutral data and an initial density cap
 
 ## Source map
 
@@ -32,6 +33,8 @@ and the terminal neutral view supplies the zero-layer clause of equation
 (3.18).  The still-explicit `Proposition325LayerZeroTruncationMatch` is the
 independent almost-everywhere seam between the exact and truncated
 correlations; equation (3.17) is not consumed by the new zero branch.
+Equation (5.23), printed on page 43, supplies the finite Penrose identity used
+inside the forward whole-aggregate constructor.
 Proposition 5.16, printed on page 49, supplies the inherited empty-subset
 normalization.
 Equations (5.70) and (5.74)--(5.80), printed on pages 54--55, motivate the
@@ -49,12 +52,15 @@ selected positive time rather than the initial density.
 
 ## Nonclaims
 
-The theorem constructs neither the supplied raw aggregate representation nor
-the layer-zero truncation match.  It never projects an aggregate equality to
-an individual cumulant, constructs a legacy enumeration payload, or reverses
-a representation.  It does not prove printed equation (5.81), complete
-equation (5.82), Proposition 5.18, the missing B0 estimate, the common family,
-its analytic inputs, or Theorem 1.
+The first theorem keeps the whole raw aggregate explicit.  The second theorem
+constructs that aggregate forward from the terminal neutral view, independent
+truncation match, and family law/flow matches before calling the first theorem.
+Neither theorem constructs the view, truncation match, family, analytic
+inputs, or initial spatial-density bound.  Neither projects an aggregate
+equality to an individual cumulant, constructs a legacy enumeration payload,
+or reverses a representation.  They do not prove printed equation (5.81),
+complete equation (5.82), Proposition 5.18, the missing B0 estimate, or
+Theorem 1.
 -/
 
 set_option autoImplicit false
@@ -136,8 +142,61 @@ theorem
     (by simpa [ctx, terminal] using haggregateAtTerminal)
     s hs1 hslog t ht
 
+/-- One common closed-time threshold whose terminal whole raw aggregate is
+constructed forward from the common neutral view and family law/flow data.
+The truncation match and finite initial spatial-density cap remain explicit. -/
+theorem
+    exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_initialAESpatialDensityBound
+    (d L : ℕ) (T : ℝ≥0) (rho : ℝ≥0∞)
+    (beta maxwellianA Cstar14 : ℝ)
+    (hd : 2 ≤ d) (hT : 0 < T) (hL : 1 ≤ L)
+    (hTL : (T : ℝ) < (L : ℝ))
+    (hbeta : 0 < beta) (hCstar14 : 0 < Cstar14)
+    (hrho_top : rho ≠ ⊤) :
+    ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
+      ∀ (f0 : Boltzmann.Statistical.OneParticleProbabilityDensity d)
+        (f : TimeDependentDensity d)
+        (originalFlow : Proposition325OriginalFlowRealization d),
+        PaperBoltzmannSolution (T : ℝ) (fun z ↦ f0 z) f →
+        ∀ (epsilon : ℝ) (hepsilon : 0 < epsilon), epsilon ≤ epsilon0 →
+          ∀ (family : CommonPositiveTimeContextFamily
+            d L T epsilon beta Cstar14 f0 f originalFlow),
+          CommonPositiveTimeAnalyticInputs family maxwellianA →
+          Proposition325LayerZeroTruncationMatch
+              (family.context ⟨T, hT, le_rfl⟩).data →
+          AESpatialDensityBound (fun w ↦ f0 w) rho →
+          ∀ (s : ℕ), 1 ≤ s → (s : ℝ) ≤ |Real.log epsilon| →
+            ∀ t : ℝ, t ∈ Icc (0 : ℝ) (T : ℝ) →
+              Boltzmann.Statistical.correlationErrorL1 epsilon
+                  (Boltzmann.Statistical.originalGrandCanonicalEvolution
+                    originalFlow.regularity
+                    originalFlow.dimension_at_least_two hepsilon f0)
+                  s t.toNNReal (f t) ≤
+                ENNReal.ofReal
+                  (Real.rpow epsilon (paperThetaZero d / 2)) := by
+  obtain ⟨epsilon0, hepsilon0, hclosed⟩ :=
+    exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalRawAggregate_of_initialAESpatialDensityBound
+      d L T rho beta maxwellianA Cstar14 hd hT hL hTL hbeta hCstar14
+      hrho_top
+  refine ⟨epsilon0, hepsilon0, ?_⟩
+  intro f0 f originalFlow solution epsilon hepsilon hepsilonBound family inputs
+    htruncation hrho s hs1 hslog t ht
+  let terminal : Ioc (0 : ℝ≥0) T := ⟨T, hT, le_rfl⟩
+  have hraw :
+      Proposition518Equation579RawAggregateCumulantRepresentation
+        (family.context terminal).data :=
+    proposition518Equation579RawAggregateCumulantRepresentation_of_representationNeutralConsumerView
+      (inputs.mainEstimates terminal).proposition325
+      (by simpa [terminal] using htruncation)
+      (family.matchesOriginalFlow terminal)
+      (family.matchesInitialLaw terminal)
+  exact hclosed f0 f originalFlow solution epsilon hepsilon hepsilonBound
+    family inputs htruncation (by simpa [terminal] using hraw) hrho
+    s hs1 hslog t ht
+
 end
 
 end Boltzmann.Main
 
 #print axioms Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalRawAggregate_of_initialAESpatialDensityBound
+#print axioms Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_initialAESpatialDensityBound

@@ -19299,3 +19299,61 @@ common context: combine the terminal view and truncation match with the
 family's flow and initial-law matches, then pass the resulting whole raw
 aggregate into the existing terminal theorem.  This composition is not yet
 part of the production API.
+
+## 2026-08-18: eliminate the supplied terminal raw aggregate
+
+`CommonClosedTimeTerminalRawAggregateBoundary.lean` now appends
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_initialAESpatialDensityBound`.
+Its statement is the existing terminal-raw endpoint with exactly one premise
+removed: the whole
+`Proposition518Equation579RawAggregateCumulantRepresentation` at the literal
+terminal context.  The independent terminal truncation match and the finite
+initial `AESpatialDensityBound (fun w ↦ f0 w) rho` remain explicit, as do the
+paper solution, common family, every analytic input, particle range, and raw
+closed-time `Icc 0 T` conclusion with `t.toNNReal`.
+
+The proof takes `(inputs.mainEstimates terminal).proposition325`, the explicit
+truncation seam, `family.matchesOriginalFlow terminal`, and
+`family.matchesInitialLaw terminal`.  It uses the representation-neutral raw
+constructor to build the whole aggregate forward, then invokes the unchanged
+older terminal endpoint.  The older theorem's full declaration block is
+byte-identical.  No view or legacy formula package is reconstructed and no
+whole-sum identity is inverted to obtain an individual term.
+
+The exact source map is Definition 1.3 and equations (1.7)--(1.8), (1.11),
+printed page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), printed
+page 6; Definition 1.6 and equation (1.30), printed page 13; equations (1.32),
+(1.34), printed page 14; Proposition 3.25 and equations (3.14)--(3.19), printed
+pages 33--34; equation (5.23), printed page 43; Proposition 5.16, printed page
+49; equations (5.70), (5.74)--(5.80), printed pages 54--55; the corrected
+route toward equations (5.81)--(5.82), printed page 56; Propositions 6.1--6.3
+and equations (6.1)--(6.5), printed page 61; and Steps 1--5, printed page 62.
+The neutral view supplies equation (3.15), equation (3.16)'s initial-value
+clause, and equation (3.18)'s zero-layer clause.  The truncation match is an
+independent almost-everywhere exact-to-truncated seam.
+
+The new theorem is derived rather than printed verbatim.  It constructs no
+truncation match, initial density bound, common family, analytic inputs,
+Proposition 5.18 estimate, `B0` estimate, or Theorem 1 result.  It adds no
+reverse representation and proves no termwise retained-carrier identity.
+
+The source is frozen at SHA-256
+`eb69456edf3d88e9ee71e6e7218c4b5936e8ec640902412c29fb4b88ad699fb4`
+(202 lines, 11016 bytes, thirteen lexical imports, two public declarations,
+and no private declarations).  Strict trust-zero, warnings-as-errors,
+auto-implicit-off, target, API, allowed-axiom, dependency, trust, layer,
+hygiene, and independent final-byte checks passed before static integration.
+
+Clean verified predecessor
+`3dff7f1c1f746ffe582692adca44ee2fe53b5eef` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,743-edge DAG,
+5,239 axiom declarations, 7,392 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact eight-path static integration projects
+9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,744-edge DAG, 5,240 axiom declarations, 7,393 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
+The next frontier cannot silently package the remaining inputs: the terminal
+truncation seam, initial spatial-density bound, common family, and analytic
+inputs remain supplied.  Proposition 5.18, `B0`, and Theorem 1 remain open.
