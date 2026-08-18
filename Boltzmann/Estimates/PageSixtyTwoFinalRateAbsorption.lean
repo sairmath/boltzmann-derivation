@@ -1,18 +1,40 @@
-import Boltzmann.Estimates.PageSixtyTwoFinalRateAllocation
+import Boltzmann.Basic.Definition16Sequences
+import Boltzmann.Estimates.Main
 
 /-!
-# Finite real-power absorption at small epsilon
+# Context-free final five-power absorption
 
-A finite family of epsilon powers with exponents strictly above a target
-exponent is absorbed by the target power below one positive threshold.  The
-specialization to the five final-layer contributions supplies exactly the
-last scalar field of `FinalLayerPaperRateAllocation`.
+## Source map and exact conclusion
 
-This module constructs only the finite sum-of-powers threshold.  It does not
-construct the individual Step-2, Step-3, Step-4, or Step-5 scalar bounds, nor
-does it combine their separate thresholds into the uniform threshold and
-context family required by Theorem 1.
+Theorem 1 on printed page 6 fixes the final epsilon-power rate.  Definition
+1.6 and equation (1.34) on printed page 14 define `paperThetaZero`, and
+Proposition 6.3, equation (6.5), on printed page 61 supplies the Step-1 base
+power.  The last absorption on printed page 62 declares the ordered sum of
+the Step-1 power and the four allocated powers negligible.
+
+The generic theorem proves that any finite family of epsilon powers whose
+exponents are strictly above a target is absorbed by the target power below
+one positive threshold.  Its five-term specialization keeps the exact order
+Step 1, Step 4, Step 2, Step 3, Step 5, the exact
+`mainEstimateBaseExponent d`, and the target `paperThetaZero d / 2`.  The
+quantified positive threshold is a Lean-derived consequence of finite
+real-power decay and is not stated verbatim in the paper.
+
+The two lexical imports directly own `paperThetaZero` and
+`mainEstimateBaseExponent`.  The declarations are context-free and make no
+dimension restriction beyond their explicit natural parameter.
+
+## Nonclaims
+
+This module constructs no component threshold, allocated rate, termwise
+Step-2, Step-3, Step-4, or Step-5 bound, parameter hierarchy, context, or
+context family.  It does not invert an aggregate inequality, reconstruct a
+Formulae package, prove Proposition 5.18, or prove the uniform-time Theorem 1
+conclusion.
 -/
+
+set_option autoImplicit false
+set_option warningAsError true
 
 namespace Boltzmann.Estimates
 
@@ -65,8 +87,8 @@ theorem exists_pos_finset_sum_ofReal_rpow_le_ofReal_rpow
 
 /-- If each of the four allocated rates is strictly stronger than the paper
 rate, one threshold supplies exactly the five-power ENNReal gate required by
-`FinalLayerPaperRateAllocation`.  The Step-1 exponent is discharged from its
-fixed definition. -/
+the final allocation.  The Step-1 exponent is discharged from its fixed
+definition. -/
 theorem exists_pos_finalLayerAllocatedPowers_le_paperTheta
     (d : ℕ)
     {stepFourRate stepTwoRate stepThreeRate stepFiveRate : ℝ}
@@ -107,3 +129,6 @@ theorem exists_pos_finalLayerAllocatedPowers_le_paperTheta
 end
 
 end Boltzmann.Estimates
+
+#print axioms Boltzmann.Estimates.exists_pos_finset_sum_ofReal_rpow_le_ofReal_rpow
+#print axioms Boltzmann.Estimates.exists_pos_finalLayerAllocatedPowers_le_paperTheta

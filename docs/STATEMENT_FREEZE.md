@@ -8812,6 +8812,53 @@ axiom declarations, 7,358 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until root-owned staged
 full verification.
 
+## Dependency-lowered final five-power absorption freeze
+
+`Boltzmann/Estimates/PageSixtyTwoFinalRateAbsorption.lean` now has exactly two
+lexical imports:
+
+- `Boltzmann.Basic.Definition16Sequences`, owning `paperThetaZero`;
+- `Boltzmann.Estimates.Main`, owning `mainEstimateBaseExponent`.
+
+Its two public declarations remain
+`Boltzmann.Estimates.exists_pos_finset_sum_ofReal_rpow_le_ofReal_rpow` and
+`Boltzmann.Estimates.exists_pos_finalLayerAllocatedPowers_le_paperTheta`.
+Both theorem declaration and proof spans are byte-identical to the
+predecessor.  There are no private declarations.
+
+The direct paper map is equation (1.18) on printed page 6 for the final rate,
+equation (1.34) on printed page 14 for `theta_0`, Proposition 6.3 and equation
+(6.5) on printed page 61 for the Step-1 base exponent, and the final
+five-term negligibility argument on printed page 62.  The specialized
+conclusion preserves the ordered powers Step 1, Step 4, Step 2, Step 3,
+Step 5 and the exact target `paperThetaZero d / 2`.
+
+The finite-power theorem chooses a positive threshold from strict exponent
+gaps; the specialization supplies four allocated gaps and proves the fixed
+Step-1 gap from the definitions.  The threshold is Lean-derived and is not
+stated verbatim in the paper.
+
+No component Step-2, Step-3, Step-4, or Step-5 threshold, allocated rate,
+context, context family, or combined minimum is constructed.  No reverse
+representation, Formulae package, aggregate inversion, Proposition 5.18
+result, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-18 gives source SHA-256
+`d50b00064073607f0ed30a18293715a1dda61a3405abfd20473885e9f9dd4df6`
+(134 lines, 5567 bytes, imports two, public two, private zero).  Strict,
+three-direct-downstream, allowed-axiom, dependency, and independent
+final-byte audits passed.
+
+Both existing registry and axiom-audit entries remain exact-once and
+unmoved; the umbrella, axiom audit, and blueprint are untouched.  Clean
+verified predecessor `ca92e508035939252e2edf8beb6a19d60b4c1de1` has actual
+counts 9,475 build jobs, 819 umbrella modules, 820 trust files, an
+819-module/1,628-edge import DAG, 5,205 axiom declarations, 7,358 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects only the DAG change to 819 modules and 1,629 edges; all
+other counts remain unchanged and pending until root-owned staged full
+verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
