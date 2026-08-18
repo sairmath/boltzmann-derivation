@@ -8474,6 +8474,71 @@ integration projects all counts unchanged except for an
 814-module/1,589-edge DAG.  These values remain pending until root-owned
 staged full verification.
 
+## Representation-neutral Step-5 logarithmic threshold freeze
+
+The new source is
+`Boltzmann/Estimates/PageSixtyTwoCommonStepFiveLogRate.lean`.  Its five
+lexical direct-owner imports are
+`Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+`Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates`,
+`Boltzmann.Estimates.TwoParticle`, and
+`Boltzmann.Molecule.CumulantFormula`.  Its three public declarations, in
+source order, are
+
+- `Boltzmann.Estimates.exists_pos_ennreal_const_mul_absLog_rpow_mul_rpow_le_rpow`;
+- `Boltzmann.Estimates.commonFinalStepFiveBudget_terminal_le_of_logPowerScalar`;
+- `Boltzmann.Estimates.exists_pos_commonFinalStepFiveBudget_terminal_le_epsilonPower`.
+
+The first declaration retains its existing fully qualified name, literal
+signature, and complete body while ownership moves from the legacy module.
+Only the latter two declarations are new.  The first new theorem consumes an
+explicit scalar inequality at the natural terminal cap; the second chooses a
+positive threshold after fixed `d`, positive `beta`, amplitude `A`, and
+`targetRate < d`, but before the common context and epsilon vary.
+
+The direct source map is Theorem 1 on printed page 6, Definition 1.6 and
+equation (1.32) on printed page 14, and Step 5 on printed page 62.  The
+quantified positive-epsilon threshold is a Lean-derived consequence of that
+Step-5 absorption argument and is not stated verbatim in the paper.  The
+exact budget retains `ENNReal.ofReal A`, the Gaussian factor, the Euclidean
+ball-volume constant, and `epsilon^d`; no `0 <= A` premise is introduced.
+The supplied context retains the full `A_terminal_spec`, but the proof uses
+only `A_terminal_cast_le_log`, `(A_L : Real) <= |log epsilon|`.  It neither
+uses the strict successor direction nor identifies the natural cap with a
+real number.  The common declarations are all-dimensional.
+
+The migrated legacy source
+`Boltzmann/Estimates/PageSixtyTwoStepFiveLogRate.lean` has two lexical
+imports, its two byte-identical public declarations, and one private scalar
+specialization.  The two legacy public signatures and complete bodies are
+unchanged.  It imports the moved generic owner and performs no common-to-
+legacy context construction or other representation bridge.
+
+No context or hierarchy, allocation, combined threshold, Formulae package,
+aggregate-to-termwise implication, high-dimensional remainder estimate,
+Proposition 5.18 result, uniform-time theorem, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-18 gives common-source SHA-256
+`38dafb8c2a088ae2faade003b898f08da63095becaa9902b44483fc8db551afd`
+(240 lines, 10753 bytes, imports five, public three, private two) and legacy
+source SHA-256
+`c0709383e54e11757163958f8b3feae5bbe3b90a158dcd3e3328f8f9243a5964`
+(159 lines, 6932 bytes, imports two, public two, private one).  Strict,
+downstream, allowed-axiom, and independent final-byte audits passed.
+
+The generic and legacy registry entries remain exact-once and unmoved.  The
+two new common names enter each registry in source order; all private names
+are excluded.  Clean verified predecessor
+`422f662eeaf5fc97a98ae01b82791393f6673ad3` has actual counts 9,470 build
+jobs, 814 umbrella modules, 815 trust files, an 814-module/1,589-edge import
+DAG, 5,197 axiom declarations, 7,350 blueprint declarations, English 16, and
+links 16 files/11 local links.  Static integration projects 9,471 build jobs,
+815 umbrella modules, 816 trust files, an 815-module/1,595-edge DAG, 5,199
+axiom declarations, 7,352 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until root-owned staged
+full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
