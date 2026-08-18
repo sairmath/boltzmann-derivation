@@ -18364,3 +18364,54 @@ nine-path static integration projects 9,474 build jobs, 818 umbrella modules,
 declarations and 7,356 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until the root-owned staged
 full verification.
+
+## 2026-08-18: add common final-rate constructors
+
+Added `PageSixtyTwoCommonFinalRateConstructors.lean` with two
+all-dimensional public declarations.  The first transports an explicitly
+supplied terminal Step-4 comparison to the requested particle number by the
+shared paper-label binomial theorem and the exact floor direction
+`(s : Real) <= |log epsilon| -> s <= A_L`.  It preserves the nonempty
+`PaperLabelSubset` sum, complementary `PaperParticleLabel` subtype
+cardinality, natural terminal power, epsilon, and arbitrary target rate.
+
+`CommonFinalLayerPaperRateAllocation.of_scalarBounds` then constructs the
+common allocation from four separately supplied termwise inputs: terminal
+Step 4, Step-2 closure, terminal Step 3, and terminal Step 5.  The same epsilon
+and the same four rates populate those four fields.  The independent fifth
+premise is the ordered five-power absorption from the Step-1 base power and
+the four allocated rate powers to `paperThetaZero d / 2`; it is copied
+directly, never inverted to obtain a component bound.
+
+The complete source map is Definition 1.6 and equations (1.32) and (1.34) on
+printed page 14; equations (3.15), (3.18), and (3.19) on printed page 34;
+Proposition 5.16 on printed page 49; Proposition 6.1, Proposition 6.2 with
+equations (6.3)--(6.4), and Proposition 6.3 with equation (6.5) on printed
+page 61; and Steps 1--5 on printed page 62.  The Step-2 closure retains the
+equation-(3.19) factor `2`, while Step 4 retains the equation-(6.3)
+cardinality gain and the five-power premise retains the equation-(6.5)
+Step-1 base exponent.
+
+The module constructs no scalar premise, rate choice, epsilon threshold,
+parameter hierarchy, context, Formulae package, legacy enumeration, reverse
+representation, high-dimensional remainder estimate, Proposition 5.18
+result, uniform-time theorem, or Theorem 1 conclusion.  It performs no
+aggregate-to-termwise inference.
+
+The source is frozen at SHA-256
+`2990db1193a236e8d593c813b590b621f94fee25d428792580320507f703af10`
+(170 lines, 7279 bytes, nine lexical imports, two public declarations, no
+private declarations).  Strict source, future combined-threshold downstream,
+allowed-axiom, dependency, and independent final-byte audits passed before
+integration.
+
+The two public names enter both registries in source order; there is no
+private entry.  Clean verified predecessor
+`83ba09c7c3b9723b5340d854a1f72719edc0a07b` has actual counts 9,474 build
+jobs, 818 umbrella modules, 819 trust files, an 818-module/1,619-edge import
+DAG, 5,203 axiom declarations, 7,356 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,475 build jobs, 819 umbrella modules, 820 trust files, an
+819-module/1,628-edge DAG, 5,205 axiom declarations, 7,358 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until the root-owned staged full verification.

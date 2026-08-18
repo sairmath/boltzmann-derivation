@@ -28,6 +28,7 @@ import Boltzmann.Estimates.PageSixtyTwo
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
+import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateConstructors
 import Boltzmann.Estimates.PageSixtyTwoCommonRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
 import Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate

@@ -10085,3 +10085,66 @@ projects 9,474 build jobs, 818 umbrella modules, 819 trust files, an
 818-module/1,619-edge DAG, the same 5,203 axiom declarations and 7,356
 blueprint declarations, English 16, and links 16 files/11 local links.  These
 current values remain pending until root-owned staged full verification.
+
+## Common final-rate constructors from explicit component bounds
+
+`PageSixtyTwoCommonFinalRateConstructors` adds two all-dimensional
+common-context constructors.  The first,
+`commonFinalLayerStepFourBudget_le_epsilonPower_of_terminal`, transports an
+explicit terminal-cap Step-4 comparison to the requested paper particle
+number.  It applies the shared binomial theorem on the literal nonempty
+`PaperLabelSubset` carrier, including the complementary
+`PaperParticleLabel` subtype and its exact cardinality, and uses exactly the
+supplied implication
+`(s : Real) <= |log epsilon| -> s <= A_L` from the full
+`A_terminal_spec`.  The requested rate `rho` and epsilon are unchanged.
+
+The second,
+`CommonFinalLayerPaperRateAllocation.of_scalarBounds`, constructs the common
+allocation record from four separately supplied termwise premises: the
+Step-4 terminal comparison, the Step-2 closure, the terminal Step-3 bound,
+and the terminal Step-5 bound.  It copies the same epsilon and the same four
+rates into those four fields.  A fifth premise is the single ordered
+five-power absorption
+
+`base + stepFour + stepTwo + stepThree + stepFive <= paperThetaZero / 2`,
+
+with every term represented by the corresponding `ENNReal.ofReal` epsilon
+power.  That aggregate premise is copied directly into its record field; no
+component estimate is inferred from it.
+
+The complete paper map is Definition 1.6 and equations (1.32) and (1.34) on
+printed page 14; equations (3.15), (3.18), and (3.19) on printed page 34;
+Proposition 5.16 on printed page 49; Proposition 6.1, Proposition 6.2 with
+equations (6.3)--(6.4), and Proposition 6.3 with equation (6.5) on printed
+page 61; and Steps 1--5 on printed page 62.  In particular, the Step-2
+closure retains the equation-(3.19) factor `2`, the Step-4 premise retains
+the equation-(6.3) cardinality gain, and the five-power premise retains the
+Step-1 base exponent from equation (6.5).
+
+The module constructs none of its scalar premises, chooses no rate or
+positive-epsilon threshold, builds no parameter hierarchy or context, and
+supplies no Formulae package, legacy enumeration, reverse representation,
+high-dimensional remainder estimate, Proposition 5.18 result, uniform-time
+statement, or Theorem 1 conclusion.  It performs no aggregate-to-termwise
+inference.
+
+The source is frozen at SHA-256
+`2990db1193a236e8d593c813b590b621f94fee25d428792580320507f703af10`
+(170 lines, 7279 bytes, nine lexical imports, two public declarations, no
+private declarations).  Its proof code is the mechanically projected strict
+scratch code after replacing the scratch Step-4 theorem by the committed
+shared owner.  Strict source, future combined-threshold downstream,
+allowed-axiom, dependency, and independent final-byte audits passed before
+integration.
+
+The two public declarations enter both registries in source order; there is
+no private registration.  Clean verified predecessor
+`83ba09c7c3b9723b5340d854a1f72719edc0a07b` has actual counts 9,474 build
+jobs, 818 umbrella modules, 819 trust files, an 818-module/1,619-edge import
+DAG, 5,203 axiom declarations, 7,356 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,475 build jobs, 819 umbrella modules, 820 trust files, an
+819-module/1,628-edge DAG, 5,205 axiom declarations, 7,358 blueprint
+declarations, English 16, and links 16 files/11 local links.  These current
+values remain pending until root-owned staged full verification.

@@ -7451,3 +7451,48 @@ integration projects 9,474 build jobs, 818 umbrella modules, 819 trust files,
 an 818-module/1,619-edge DAG, unchanged 5,203 axiom declarations and 7,356
 blueprint declarations, English 16, and links 16 files/11 local links.  These
 values remain pending until root-owned staged full verification.
+
+### Common final-rate constructors from explicit scalar inputs
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6 and equation (1.32), printed page 14; equation (3.15), printed page 34; Proposition 5.16, printed page 49; Proposition 6.1 and Proposition 6.2, equation (6.3), printed page 61; Step 4, printed page 62 | `Boltzmann.Estimates.commonFinalLayerStepFourBudget_le_epsilonPower_of_terminal` | Applies the shared literal-paper-carrier binomial majorant, transports `(s : Real) <= |log epsilon|` to `s <= A_L` through the supplied full floor specification, and propagates an explicit terminal comparison at the same epsilon and arbitrary requested rate. |
+| Definition 1.6 and equations (1.32) and (1.34), printed page 14; equations (3.15), (3.18), and (3.19), printed page 34; Proposition 5.16, printed page 49; Propositions 6.1--6.3 and equations (6.3)--(6.5), printed page 61; Steps 1--5, printed page 62 | `Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation.of_scalarBounds` | Copies four explicit rates and their separately supplied Step-4, Step-2, Step-3, and Step-5 bounds into the common allocation, then copies one explicit five-power absorption premise.  It uses the same epsilon throughout and derives no component bound from the aggregate inequality. |
+
+The Step-4 theorem retains the finite sum over nonempty
+`PaperLabelSubset s`, the complementary `PaperParticleLabel` subtype and its
+`Fintype.card`, `ENNReal.ofReal`, the equation-(6.3) cardinality gain, and the
+natural terminal power.  Its floor use is exactly
+`(s : Real) <= |log epsilon| -> s <= A_L`; it asserts neither a real-valued
+cap equality nor a quantitative threshold.
+
+The constructor's four termwise inputs remain logically independent of its
+single aggregate input.  The Step-2 field retains the positive-layer carrier
+and the factor `2` from equation (3.19), and the five-power field retains the
+Step-1 base exponent from Proposition 6.3, equation (6.5), followed in order
+by the Step-4, Step-2, Step-3, and Step-5 rate powers.  The declarations are
+all-dimensional.
+
+No scalar comparison, rate choice, positive-epsilon threshold, parameter
+hierarchy, context, Formulae package, legacy enumeration, reverse
+representation, aggregate-to-termwise inference, high-dimensional remainder
+estimate, Proposition 5.18 result, uniform-time statement, or Theorem 1
+conclusion is mapped here.
+
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalRateConstructors.lean` is frozen
+at SHA-256
+`2990db1193a236e8d593c813b590b621f94fee25d428792580320507f703af10`
+(170 lines, 7279 bytes, nine imports, two public declarations, no private
+declarations).  Strict source, future combined-threshold downstream,
+allowed-axiom, dependency, and independent final-byte audits passed.
+
+The two public names are appended to both registries in source order, with no
+private entry.  Clean verified predecessor
+`83ba09c7c3b9723b5340d854a1f72719edc0a07b` has actual counts 9,474 build
+jobs, 818 umbrella modules, 819 trust files, an 818-module/1,619-edge import
+DAG, 5,203 axiom declarations, 7,356 blueprint declarations, English 16, and
+links 16 files/11 local links.  Static integration projects 9,475 build jobs,
+819 umbrella modules, 820 trust files, an 819-module/1,628-edge DAG, 5,205
+axiom declarations, 7,358 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until root-owned staged
+full verification.
