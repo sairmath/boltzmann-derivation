@@ -8215,3 +8215,43 @@ The next paper-facing seam is only a forward terminal consumer composition:
 use the terminal view, independent truncation match, and family flow/law
 matches to produce the already-supplied raw aggregate premise.  It remains
 unproved in this checkpoint.
+
+### Terminal common consumer constructs its whole raw aggregate
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.3 and equations (1.7)--(1.8), (1.11), p. 5; Definition 1.4 and equations (1.13), (1.16), (1.18), p. 6; Definition 1.6 and equation (1.30), p. 13; equations (1.32), (1.34), p. 14; Proposition 3.25 and equations (3.14)--(3.19), pp. 33--34; equation (5.23), p. 43; Proposition 5.16, p. 49; equations (5.70), (5.74)--(5.80), pp. 54--55; corrected route toward (5.81)--(5.82), p. 56; Propositions 6.1--6.3 and equations (6.1)--(6.5), p. 61; Steps 1--5, p. 62 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_initialAESpatialDensityBound` | Preserves the older endpoint's complete threshold dependency and raw closed-time conclusion, removes only its supplied whole raw aggregate, constructs that aggregate forward from the terminal neutral view plus independent truncation and family law/flow matches, and retains the explicit initial `AESpatialDensityBound`. |
+
+The terminal view supplies exactly equation (3.15), the initial-value clause
+of equation (3.16), and the zero-layer clause of equation (3.18).  The
+`Proposition325LayerZeroTruncationMatch` remains a distinct almost-everywhere
+exact-to-truncated seam.  The new theorem is Lean-derived, not a verbatim
+paper statement.  It invokes the existing terminal-raw endpoint after the
+forward whole-aggregate construction; the older theorem's full declaration
+block is byte-identical.
+
+No reverse representation or aggregate-to-termwise inference is used.  The
+new theorem constructs neither the truncation match nor the initial density
+bound, family, analytic inputs, or any legacy payload.  It does not prove
+printed equation (5.81), complete equation (5.82), Proposition 5.18, `B0`,
+or Theorem 1.
+
+The owner is frozen at SHA-256
+`eb69456edf3d88e9ee71e6e7218c4b5936e8ec640902412c29fb4b88ad699fb4`
+(202 lines, 11016 bytes, imports thirteen, public two, private zero).  The
+new public declaration alone is appended to both registries; the old entry
+remains exact-once and unmoved.
+
+Clean verified predecessor
+`3dff7f1c1f746ffe582692adca44ee2fe53b5eef` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,743-edge DAG,
+5,239 axiom declarations, 7,392 blueprint declarations, English 16, and
+links 16 files/11 local links.  Static integration projects 9,485 build jobs,
+829 umbrella modules, 830 trust files, an 829-module/1,744-edge DAG, 5,240
+axiom declarations, 7,393 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until root-owned staged
+full verification.
+
+The remaining theorem-facing inputs are the independent truncation seam,
+initial spatial-density bound, common family, and analytic inputs.  No claim
+is made that Proposition 5.18, `B0`, or Theorem 1 is thereby closed.

@@ -9812,6 +9812,73 @@ terminal ConsumerView plus truncation, family flow, and initial-law matches
 produce the supplied whole raw aggregate.  This checkpoint does not yet
 remove that premise from the terminal theorem.
 
+## Terminal common consumer without a raw-aggregate premise
+
+The frozen new declaration is
+`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_initialAESpatialDensityBound`.
+Its leading binders remain, in order, `d`, `L`, `T`, `rho`, `beta`,
+`maxwellianA`, `Cstar14`, followed by `2 ≤ d`, `0 < T`, `1 ≤ L`, `T < L`,
+the two positive constants, and `rho ≠ ⊤`.  The resulting positive
+`epsilon0` still precedes every initial density, solution, original flow,
+paper-solution proof, epsilon, family, analytic input, particle number, and
+real time.
+
+Relative to the older theorem, the new statement deletes only
+
+```lean
+Proposition518Equation579RawAggregateCumulantRepresentation
+  (family.context ⟨T, hT, le_rfl⟩).data →
+```
+
+It retains
+
+```lean
+Proposition325LayerZeroTruncationMatch
+  (family.context ⟨T, hT, le_rfl⟩).data →
+AESpatialDensityBound (fun w ↦ f0 w) rho →
+```
+
+and the exact raw `correlationErrorL1` conclusion for every paper-range `s`
+and every real `t ∈ Icc 0 T`, with the hard-sphere time argument
+`t.toNNReal`.  The proof projects the terminal ConsumerView from the supplied
+neutral main estimates, combines it with the explicit truncation seam and
+family flow/law matches to construct the whole raw aggregate forward, and
+delegates to the byte-identical older theorem block.
+
+The exact paper map is Definition 1.3 and equations (1.7)--(1.8), (1.11),
+printed page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), printed
+page 6; Definition 1.6 and equation (1.30), printed page 13; equations (1.32),
+(1.34), printed page 14; Proposition 3.25 and equations (3.14)--(3.19), printed
+pages 33--34; equation (5.23), printed page 43; Proposition 5.16, printed page
+49; equations (5.70), (5.74)--(5.80), printed pages 54--55; the corrected
+route toward equations (5.81)--(5.82), printed page 56; Propositions 6.1--6.3
+and equations (6.1)--(6.5), printed page 61; and Steps 1--5, printed page 62.
+The terminal neutral view supplies equation (3.15), the initial-value clause
+of equation (3.16), and the zero-layer clause of equation (3.18).  The
+truncation match remains an independent almost-everywhere seam.
+
+This is a Lean-derived forward wrapper, not a verbatim paper statement.  It
+freezes no construction of the truncation seam, initial spatial-density
+bound, common family, analytic inputs, Proposition 5.18, `B0`, or Theorem 1.
+It establishes no reverse representation or individual retained-carrier
+identity.
+
+Review evidence dated 2026-08-18 gives source SHA-256
+`eb69456edf3d88e9ee71e6e7218c4b5936e8ec640902412c29fb4b88ad699fb4`
+(202 lines, 11016 bytes, imports thirteen, public two, private zero).  The old
+public entry remains exact-once and unmoved; only the new declaration is
+appended to both registries.
+
+Clean verified predecessor
+`3dff7f1c1f746ffe582692adca44ee2fe53b5eef` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,743-edge DAG,
+5,239 axiom declarations, 7,392 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact eight-path static integration projects
+9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,744-edge DAG, 5,240 axiom declarations, 7,393 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
