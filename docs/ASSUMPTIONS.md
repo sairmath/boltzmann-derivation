@@ -10916,3 +10916,68 @@ declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.  The next neutral
 dependency is the fixed-N coefficient summability layer, whose legacy
 interfaces still consume complete equation (3.16).
+
+## Representation-neutral fixed-N coefficient summability
+
+`Proposition518Equation579FixedNRealCoefficientSummability.lean` now isolates
+the only Proposition-3.25 premise used by its pointwise particle-number
+argument.  Its two new public declarations quantify implicit `d`, `s`,
+parameters, and dependent data, followed by
+`Proposition325InitialApproximation data`, the independent tensor carrier
+`H`, retained carrier `H1`, and full ambient configuration `z`.  The first
+proves summability in the tail particle number `n`; the second identifies the
+real `tsum` with `toReal` of the complete native initial-density tensor times
+`grandCanonicalWeightedEquation579PaperExternalCoverageSeries`.  The same
+`parameters.epsilon` is retained throughout.
+
+All five pre-existing public signatures remain byte-identical and in their
+previous relative order.  Their revised proofs use a neutral private
+factorial majorant, neutral private `ENNReal.ofReal` sum identity, and the two
+new public endpoints.  Every occurrence of the legacy equation-(3.16)
+premise in those proofs is only the forward projection `h316.1`; no class
+enumeration or integral realization occurs in either new signature.  The
+three lexical imports directly own the fixed-N coefficient facts, the exact
+initial-density rewrite, and the neutral premise type.
+
+The exact paper map is only Proposition 3.25 equation (3.16)'s initial-value
+clause, printed page 34, together with the fixed sector in equation (5.74),
+the separated tensor, normalization, external, and tail factors in equation
+(5.75), and the particle-number sum in equation (5.79), all printed page 55.
+The summability and whole-native-product `toReal` identity are Lean-derived;
+they are not printed verbatim.
+
+Every result remains pointwise for fixed `H`, `H1`, and `z`.  The checkpoint
+proves no uniform carrier or ambient-configuration bound, ambient
+measurability, joint integrability, or sum-integral interchange.  It does not
+construct the signed full equation (5.79), equation (5.80), printed equation
+(5.81), complete equation (5.82), Proposition 5.18, `B0`, or Theorem 1.  No
+legacy package is reconstructed, no reverse bridge is supplied, and no
+termwise fact is inferred from an aggregate identity.
+
+The source is frozen at SHA-256
+`b778693f67f48ad4b8905eb5fecc6a957f4c85768f85816c30a89d938d44518e`
+(505 lines, 23549 bytes, three lexical imports, seven public declarations,
+and five private declarations).  Its five old public registry entries remain
+exact-once and unmoved; only
+`summable_equation579FixedNRealCoefficient_of_initialApproximation` and
+`tsum_equation579FixedNRealCoefficient_eq_toReal_ambientSeries_of_initialApproximation`
+are appended in their source order.  All private declarations remain absent
+from both registries.
+
+Clean verified predecessor
+`2d17e9181aa8b7c4d6d9a1d3f08b78a2a1bc57da` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,731-edge DAG,
+5,233 axiom declarations, 7,386 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact eight-path static integration projects
+9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,733-edge DAG, 5,235 axiom declarations, 7,388 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
+The next dependency-honest checkpoint is
+`Proposition518Equation579LayerZeroAggregateFiniteAlgebra.lean`.  It should
+lower only the private tensor-times-ambient helper and the whole finite
+aggregate equality to `Proposition325InitialApproximation`, while preserving
+the old public signature through `h316.1`.  It must not manufacture a raw
+representation, an individual-`H0` equality, or an aggregate-to-termwise
+implication.

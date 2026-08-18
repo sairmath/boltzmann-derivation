@@ -8091,3 +8091,42 @@ links 16 files/11 local links.  Static integration projects 9,485 build jobs,
 axiom declarations, 7,386 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until root-owned staged
 full verification.
+
+### Representation-neutral fixed-N coefficient summability
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Initial-value clause of Proposition 3.25 equation (3.16), printed page 34; fixed sector in equation (5.74), separated tensor, normalization, external, and tail factors in equation (5.75), and particle-number sum in equation (5.79), printed page 55 | `Boltzmann.Estimates.summable_equation579FixedNRealCoefficient_of_initialApproximation` | For fixed independent `H`, retained `H1`, and full ambient `z`, proves summability over the literal tail number `n` from only `Proposition325InitialApproximation data`.  The same `parameters.epsilon` and complete real fixed-`n` coefficient are retained. |
+| The same clauses and carriers | `Boltzmann.Estimates.tsum_equation579FixedNRealCoefficient_eq_toReal_ambientSeries_of_initialApproximation` | Identifies the real `tsum` with `toReal` of the whole native initial-density tensor times `grandCanonicalWeightedEquation579PaperExternalCoverageSeries`; no native factor is separately clipped. |
+
+Both declarations are Lean-derived and are not printed verbatim.  The five
+existing public statements keep their complete legacy equation-(3.16)
+signatures and registry positions.  Their proof bodies project only
+`h316.1` to the neutral initial-approximation seam.  The neutral private
+factorial majorant and neutral private `ofReal`-`tsum` identity remain
+implementation details.
+
+The interfaces are pointwise in `H`, `H1`, and `z`.  They provide no uniform
+carrier or ambient bound, ambient measurability, joint integrability, or
+sum-integral interchange.  They do not prove the signed full equation (5.79),
+equation (5.80), printed equation (5.81), complete equation (5.82),
+Proposition 5.18, `B0`, or Theorem 1.  No legacy package is reconstructed,
+no reverse representation bridge is given, and no aggregate identity is
+inverted into a termwise fact.
+
+The source is frozen at SHA-256
+`b778693f67f48ad4b8905eb5fecc6a957f4c85768f85816c30a89d938d44518e`
+(505 lines, 23549 bytes, imports three, public seven, private five).  The five
+old declarations remain exact-once and unmoved in both registries.  The two
+neutral declarations enter both registries exact-once in their source order;
+all private declarations remain absent.
+
+Clean verified predecessor
+`2d17e9181aa8b7c4d6d9a1d3f08b78a2a1bc57da` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,731-edge DAG,
+5,233 axiom declarations, 7,386 blueprint declarations, English 16, and links
+16 files/11 local links.  Static integration projects 9,485 build jobs, 829
+umbrella modules, 830 trust files, an 829-module/1,733-edge DAG, 5,235 axiom
+declarations, 7,388 blueprint declarations, English 16, and links 16 files/11
+local links.  These values remain pending until root-owned staged full
+verification.
