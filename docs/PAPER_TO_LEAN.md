@@ -7917,3 +7917,49 @@ jobs, 826 umbrella modules, 827 trust files, an 826-module/1,689-edge DAG,
 827-module/1,699-edge DAG, 5,223 axiom declarations, 7,376 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+### Representation-neutral raw aggregate gap and rate
+
+| Direct or inherited paper source | Lean declaration | Exact status |
+|---|---|---|
+| Initial-value clause of equation (3.16), printed page 34; equations (5.79)--(5.80), printed page 55 | `Boltzmann.Estimates.lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_preAbsorptionIntegralSum_of_initialApproximation` | Uses only `Proposition325InitialApproximation` to normalize the literal complement tensor and integrates the fixed-`H0` selected majorant to the exact pre-absorption branch sum. |
+| Equation (3.15) and the initial-value clause of equation (3.16), printed page 34; equation (5.70), printed page 54; equations (5.74)--(5.80), printed page 55 | `Boltzmann.Main.layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate_of_initialApproximation` | Consumes a complete supplied raw aggregate representation as a whole and bounds the literal aggregate gap by the finite sum over nonempty `H0`; it assumes no termwise representation. |
+| Equation (1.32), printed page 14; the preceding aggregate sources; corrected route toward equations (5.81)--(5.82), printed page 56 | `Boltzmann.Main.exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_rawAggregate_of_initialApproximation_fixedScales` | Chooses one fixed-scale positive threshold before every later compatible parameter/data record, initial approximation, supplied raw representation, logarithmic particle number, and spatial-density bound. |
+
+The rate retains the exact target-rate restrictions, terminal-cap floor,
+literal paper-configuration norm, same epsilon in the target power, complete
+raw-representation premise, and `AESpatialDensityBound`.  It is a derived
+Lean interface toward the printed argument, not a verbatim statement of
+equations (5.81)--(5.82).
+
+The established fixed-`H0`, raw-gap, raw-rate, and final initial-law public
+signatures remain byte-for-byte unchanged.  The four compatibility paths use
+only `h316.1`; the final initial-law theorem remains unchanged
+because its construction of the raw representation still needs the complete
+legacy package.  The signed ambient-series neutral seam stays private.
+
+The neutral cores use neither the zero-layer clause of equation (3.18) nor a
+zero-error or truncation-match premise.  They do not construct the supplied
+raw representation or density bound, reverse a legacy representation,
+reconstruct Formulae, or extract a summand from an aggregate equality.
+Proposition 5.18, the excluded-overlap estimate, finite two-term absorption,
+the terminal aggregate bound, and Theorem 1 are not proved.
+
+The H0 source is frozen at SHA-256
+`484b4c2807878aca17a839cbba3b83afc582fbe16c635905bfa73847b4b17375`
+(1028 lines, 46603 bytes, imports four, public four, private 31).  The raw-rate
+source is frozen at SHA-256
+`023a8cfe0b18211ffa0dcc408b722dca97b652c9c466d07bd73a2c7a68dcea4f`
+(444 lines, 21621 bytes, imports six, public five, private seven).  The three
+new declarations enter both registries exact-once in source order; the
+private neutral signed seam is absent.
+
+Clean verified predecessor
+`145667f810dd78c1a32b38c3c627ca657e8b88bc` has actual counts 9,483 build
+jobs, 827 umbrella modules, 828 trust files, an 827-module/1,699-edge DAG,
+5,223 axiom declarations, 7,376 blueprint declarations, English 16, and links
+16 files/11 local links.  Static integration projects 9,483 build jobs, 827
+umbrella modules, 828 trust files, an 827-module/1,704-edge DAG, 5,226 axiom
+declarations, 7,379 blueprint declarations, English 16, and links 16 files/11
+local links.  These values remain pending until root-owned staged full
+verification.

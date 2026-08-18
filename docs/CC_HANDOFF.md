@@ -14,21 +14,23 @@ its older example.
 
 ### Current checkpoint and verification status
 
-This exact-nine-path verified integration descends directly from clean
-verified predecessor `433ea2fa5c4d57f97d122843f8e40df242d6ece6`.  It adds one
-source and its umbrella import, registers one public declaration in both
-registries, and updates the five English ledgers.  Strict trust-zero source,
-target, API, allowed-axiom, dependency, and hygiene checks passed before the
-root-owned unique full verification on the exact staged index.
+This exact-nine-path verified integration descends directly from clean verified
+predecessor `145667f810dd78c1a32b38c3c627ca657e8b88bc`.  It refactors two
+existing source owners, registers three new public declarations in both
+registries, and updates the five English ledgers.  `Boltzmann.lean` is
+unchanged because no module is added.  Strict trust-zero source, target,
+direct-downstream, API, allowed-axiom, dependency, and hygiene checks, followed
+by an independent final-byte source audit, passed before the root-owned unique
+full verification on the exact staged index.
 
-The predecessor's authoritative counts are 9,482 build jobs, 826 umbrella
-modules, 827 trust files, an 826-module/1,689-internal-edge import DAG, 5,222
+The predecessor's authoritative counts are 9,483 build jobs, 827 umbrella
+modules, 828 trust files, an 827-module/1,699-internal-edge import DAG, 5,223
 axiom declarations using only `Classical.choice`, `Quot.sound`, and `propext`,
-7,375 blueprint declarations, English 16, and links 16 files/11 local links.
+7,376 blueprint declarations, English 16, and links 16 files/11 local links.
 The root-owned unique full verification on the exact staged nine-path index
 passed with 9,483 build jobs, 827 umbrella modules, 828 trust files, an
-827-module/1,699-internal-edge DAG, 5,223 axiom declarations using only
-`Classical.choice`, `Quot.sound`, and `propext`, 7,376 blueprint declarations,
+827-module/1,704-internal-edge DAG, 5,226 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,379 blueprint declarations,
 English 16, and links 16 files/11 local links.  Gate 9 skipped as expected
 because `Boltzmann/Examples.lean` is absent, and generated/dependency gate 10
 was clean.  After that unique run, only this handoff was actualized and
@@ -36,54 +38,54 @@ restaged; no Lean or full verification was rerun.  Only the permitted
 post-actualization umbrella, English, and documentation-link checks were
 rerun, and all three passed.
 
-### Current terminal aggregate closed-time frontier
+### Current representation-neutral raw aggregate rate frontier
 
-`Boltzmann/Main/CommonClosedTimeTerminalAggregateBoundary.lean` is frozen at
-SHA-256
-`8c53cda3e6d0c211687d8b2cd0ea0d985fd01d2a737ccb15d31e329a3c495a0e`
-(125 lines, 6705 bytes, ten lexical direct-owner imports, one public
-declaration, no private declaration).  Its theorem is
-`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound`.
+`Boltzmann/Estimates/Proposition518Equation579H0SelectedAggregateLIntegral.lean`
+is frozen at SHA-256
+`484b4c2807878aca17a839cbba3b83afc582fbe16c635905bfa73847b4b17375`
+(1028 lines, 46603 bytes, four lexical direct-owner imports, four public
+declarations, and 31 private declarations).  It adds the public neutral core
+`Boltzmann.Estimates.lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_preAbsorptionIntegralSum_of_initialApproximation`.
+The analogous signed ambient-series neutral seam remains private.
 
-The fixed `d`, `L`, `T`, `beta`, real Maxwellian amplitude, `Cstar 14`, and
-all six structural hypotheses precede the positive epsilon threshold.  The
-initial density, solution, original flow, paper-solution proof, epsilon,
-common family, analytic inputs, both terminal structural premises, particle
-number, and real time all follow that threshold.  Both extra premises use the
-same literal terminal context `family.context ⟨T, hT, le_rfl⟩`: one is
-`Proposition325LayerZeroTruncationMatch`, and the other is the complete
-`Proposition325LayerZeroCumulantExpansionBound`.
+`Boltzmann/Main/Proposition518Equation579RawAggregateCumulantRate.lean` is
+frozen at SHA-256
+`023a8cfe0b18211ffa0dcc408b722dca97b652c9c466d07bd73a2c7a68dcea4f`
+(444 lines, 21621 bytes, six lexical direct-owner imports, five public
+declarations, and seven private declarations).  It adds, in source order,
+`Boltzmann.Main.layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate_of_initialApproximation`
+and
+`Boltzmann.Main.exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_rawAggregate_of_initialApproximation_fixedScales`.
 
-At that context, the terminal neutral consumer view is projected from
-`inputs.mainEstimates`.  The exact aggregate equivalence is consumed only in
-its forward `.2` direction to produce `ZeroTimeCorrelationBound`; the stored
-epsilon and initial-density equalities transport that boundary to the outer
-objects, after which the existing common closed-time theorem is applied
-forward.  The conclusion is unchanged: the raw generated
-`correlationErrorL1` is bounded on real `Icc (0 : ℝ) T`, with nonnegative-real
-time argument exactly `t.toNNReal` and exponent `paperThetaZero d / 2`.
+The neutral cores retain the literal fixed-`H0` carriers, the complete supplied
+`Proposition518Equation579RawAggregateCumulantRepresentation`, the exact
+finite nonempty-`H0` sum, and, for the rate theorem, the supplied
+`AESpatialDensityBound`.  They replace only the complete equation-(3.16)
+package by `Proposition325InitialApproximation`.  Every established public
+signature is byte-for-byte unchanged; the compatibility proofs project only
+`h316.1` in the forward direction.  The final initial-law theorem and its
+body are unchanged because constructing the raw aggregate representation
+still genuinely consumes the complete legacy premises.
 
-The complete map is Definition 1.3 and equations (1.7)--(1.8), (1.11),
-printed page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), printed
-page 6; Definition 1.6 and equation (1.30), printed page 13; equations (1.32),
-(1.34), printed page 14; Proposition 3.25 and equations (3.14)--(3.19),
-printed pages 33--34, with only equation (3.15) and the zero-layer clause of
-equation (3.18) used in the new zero branch; Proposition 5.16, printed page
-49; Proposition 5.18 and equations (5.70)--(5.82), printed pages 54--56;
-Propositions 6.1--6.3 and equations (6.1)--(6.5), printed page 61; and the
-final assembly on printed page 62.
+The source map is equation (1.32), printed page 14, for terminal-cap transport;
+equation (3.15) and only the initial-value clause of equation (3.16), printed
+page 34; equation (5.70), printed page 54; equations (5.74)--(5.80), printed
+page 55; and the corrected analytic route toward equations (5.81)--(5.82),
+printed page 56.  The neutral gap and threshold are Lean-derived interfaces,
+not statements printed verbatim.  They use no zero-layer clause of equation
+(3.18), `Proposition325InitialTotalErrorZero`, or layer-zero truncation match.
 
-Proposition 5.18 is not proved: its complete aggregate estimate remains the
-second explicit terminal premise.  The theorem also constructs no truncation
-match, family, analytic input, hierarchy, interval subdivision, or actual
-Maxwellian-amplitude identification.  It introduces no legacy payload,
-reverse representation, Formulae reconstruction, or aggregate-to-termwise
-inference, and proves no Theorem 1 conclusion.
+No theorem constructs the supplied whole raw representation or density bound,
+reconstructs equation (3.16) or a Formulae package, reverses a representation,
+or infers an individual summand from an aggregate identity.  Proposition 5.18,
+the excluded-overlap estimate and finite-power absorption, the terminal
+aggregate bound, and Theorem 1 remain unproved.
 
-The next dependency-honest blockers are construction of the complete
-terminal aggregate bound from the representation-neutral Proposition-5.18
-route and construction of the terminal exact-versus-truncated correlation
-match.  Neither can be inferred from the supplied whole-aggregate identity.
+The next dependency-honest frontier is to combine this neutral raw aggregate
+gap with the literal excluded-overlap term and its finite two-term absorption
+on the way to the terminal aggregate bound.  Construction of the terminal
+layer-zero truncation/zero boundary remains an independent branch; it cannot
+be extracted from the whole raw aggregate.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

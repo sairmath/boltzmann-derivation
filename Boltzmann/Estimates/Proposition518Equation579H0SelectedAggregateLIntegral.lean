@@ -1,16 +1,20 @@
 import Boltzmann.Estimates.Proposition518Equation579H0RestrictedCoverageCandidateBridge
 import Boltzmann.Estimates.Proposition518Equation579H0SelectedForestPreAbsorption
+import Boltzmann.Molecule.Proposition325InitialDensityBridge
+import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Integrating the corrected selected majorant at one H0
 
 ## Source map and scope
 
-Equation (3.16), printed on page 34, identifies `data.fA 0` with the
-time-zero one-particle density.  Under the explicit
-`Proposition325Equation316` premise, its absolute mass is one.  This module
-uses that normalization only for the tensor on the complement of a fixed
-`H0`.
+The initial-value clause of equation (3.16), printed on page 34, identifies
+`data.fA 0` with the time-zero one-particle density.  Its exact content here
+is `Proposition325InitialApproximation`; together with the stored probability
+normalization, it makes the absolute mass one.  The representation-neutral
+core uses only that clause.  The pre-existing equation-(3.16) interfaces are
+retained as one-way wrappers through the first projection of
+`Proposition325Equation316`.
 
 Equations (5.79)--(5.80), printed on page 55, motivate the corrected local
 coverage coefficient and selected-close majorant.  The Lean implementation
@@ -33,20 +37,28 @@ outer sum over targets can use `lintegral_finsetSum'` without rebuilding the
 local branch analysis.
 
 The public full-configuration integral identity uses the exact product-measure
-split `lintegral_cumulantTerm_eq`.  The complement density has mass one by
-equation (3.16), while the selected majorant factors exactly through
-`restrictPaperConfiguration H0`.  The signed-series public bound applies the
-existing pointwise absolute bound from the canonical signed `H0` ambient
-series to that selected majorant.  These are integration seams toward the
-corrected route around equations (5.81)--(5.82), printed on page 56.
+split `lintegral_cumulantTerm_eq`.  The complement density has mass one by the
+initial-value clause of equation (3.16), while the selected majorant factors
+exactly through `restrictPaperConfiguration H0`.  The signed-series public
+bound applies the existing pointwise absolute bound from the canonical signed
+`H0` ambient series to that selected majorant.  Equation (5.70), printed on
+page 54, is the inherited layer-zero cumulant target; equations
+(5.79)--(5.80), printed on page 55, provide the aggregate/selected-forest
+context; and equations (5.81)--(5.82), printed on page 56, motivate the
+downstream analytic rate.
 
 ## Representation boundary and nonclaims
 
-All three public statements concern one fixed `H0`; there is no outer sum over
+All four public statements concern one fixed `H0`; there is no outer sum over
 `H0` and no coarse `2^s` loss.  They preserve the full ambient
 configuration on the signed-series side and do not claim that the series
 itself factors through `H0`.  Only its corrected selected majorant is
 transported through restriction.
+
+The one-way legacy wrappers neither reconstruct a complete formula package
+from the initial approximation nor assert an equivalence between those
+representations.  In particular, no aggregate identity is inverted to infer
+an individual summand.
 
 No infinite sum is interchanged with an integral.  No finiteness,
 integrability, spatial-density bound, coverage power, output-count estimate,
@@ -703,25 +715,21 @@ private theorem local_selectedAggregateReal_eq_selectedMajorant_restrict
 private theorem local_measurable_fA_zero
     {d : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals) :
+    (hinitial : Proposition325InitialApproximation data) :
     Measurable (data.fA 0) := by
   have heq : data.fA 0 = fun w ↦
       (data.initialOneParticleDensity w).toReal := by
     funext w
-    exact (initialOneParticleDensity_toReal_eq_fA_zero h316 w).symm
+    exact
+      (initialOneParticleDensity_toReal_eq_fA_zero_of_initialApproximation
+        hinitial w).symm
   rw [heq]
   exact data.initialOneParticleDensity.measurable_toFun.ennreal_toReal
 
 private theorem local_lintegral_ofReal_abs_fA_zero_eq_one
     {d : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals) :
+    (hinitial : Proposition325InitialApproximation data) :
     (∫⁻ w : Boltzmann.PhasePoint d,
         ENNReal.ofReal |data.fA 0 w| ∂volume) = 1 := by
   have hpoint : (fun w : Boltzmann.PhasePoint d ↦
@@ -729,8 +737,10 @@ private theorem local_lintegral_ofReal_abs_fA_zero_eq_one
       fun w ↦ data.initialOneParticleDensity w := by
     funext w
     rw [abs_of_nonneg]
-    · exact (initialOneParticleDensity_eq_ofReal_fA_zero h316 w).symm
-    · rw [h316.1]
+    · exact
+        (initialOneParticleDensity_eq_ofReal_fA_zero_of_initialApproximation
+          hinitial w).symm
+    · rw [hinitial]
       exact data.initialOneParticleDensityReal_nonnegative w
   rw [hpoint]
   exact data.initialOneParticleDensity.lintegral_eq_one
@@ -860,10 +870,7 @@ the committed sum of branch integrals. -/
 private theorem local_lintegral_outerTensor_mul_selectedAggregate_eq_integralSum
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals)
+    (hinitial : Proposition325InitialApproximation data)
     (H0 : PaperLabelSubset s) :
     (∫⁻ z : PaperConfiguration d s,
         ENNReal.ofReal
@@ -872,9 +879,9 @@ private theorem local_lintegral_outerTensor_mul_selectedAggregate_eq_integralSum
               (restrictPaperConfiguration H0 z)| ∂volume) =
       equation579H0SelectedPreAbsorptionIntegralSum data H0 := by
   rw [lintegral_cumulantTerm_eq H0
-    (local_measurable_fA_zero h316)
+    (local_measurable_fA_zero hinitial)
     (local_measurable_selectedAggregateReal data H0)]
-  rw [local_lintegral_ofReal_abs_fA_zero_eq_one h316, one_pow, mul_one]
+  rw [local_lintegral_ofReal_abs_fA_zero_eq_one hinitial, one_pow, mul_one]
   calc
     (∫⁻ zH0 : LabelConfiguration d H0.1,
         ENNReal.ofReal
@@ -916,16 +923,14 @@ theorem measurable_equation579H0RestrictedSelectedMajorant_self
   exact (local_measurable_selectedAggregateReal data H0).comp
     (measurable_restrictPaperConfiguration H0)
 
-/-- Clean theorem-facing form of the exact product-measure identity: the
-existing full-configuration selected majorant factors through `H0`, and its
-normalized complement-tensor integral is the committed branch-integral sum. -/
-theorem lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_preAbsorptionIntegralSum
+/-- Representation-neutral theorem-facing form of the exact product-measure
+identity.  The full-configuration selected majorant factors through `H0`, and
+the initial approximation alone normalizes its complement-tensor integral to
+the committed branch-integral sum. -/
+theorem lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_preAbsorptionIntegralSum_of_initialApproximation
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals)
+    (hinitial : Proposition325InitialApproximation data)
     (H0 : PaperLabelSubset s) :
     (∫⁻ z : PaperConfiguration d s,
         ENNReal.ofReal
@@ -949,7 +954,27 @@ theorem lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_pre
         rw [local_selectedAggregateReal_eq_selectedMajorant_restrict]
     _ = equation579H0SelectedPreAbsorptionIntegralSum data H0 :=
       local_lintegral_outerTensor_mul_selectedAggregate_eq_integralSum
-        h316 H0
+        hinitial H0
+
+/-- Compatibility form of the selected-majorant integral identity.  It uses
+only the initial-value projection of the supplied equation-(3.16) package. -/
+theorem lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_preAbsorptionIntegralSum
+    {d s : ℕ} {parameters : Proposition325Parameters}
+    {data : Proposition325Dependencies d parameters}
+    {classes : Proposition325ClassEnumerations parameters}
+    {integrals : Proposition325IntegralRealizations d parameters data.fA
+      classes}
+    (h316 : Proposition325Equation316 data classes integrals)
+    (H0 : PaperLabelSubset s) :
+    (∫⁻ z : PaperConfiguration d s,
+        ENNReal.ofReal
+          |oneParticleTensorComplement (data.fA 0) H0.1 z *
+            equation579H0RestrictedSelectedMajorant
+              data H0 H0 (fun _ h ↦ h) z| ∂volume) =
+      equation579H0SelectedPreAbsorptionIntegralSum data H0 := by
+  exact
+    lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_preAbsorptionIntegralSum_of_initialApproximation
+      h316.1 H0
 
 /-- The full-configuration complement tensor times the canonical signed
 `H0` ambient series is controlled by the same selected-branch integral sum.
@@ -996,7 +1021,7 @@ theorem lintegral_fAZeroComplementTensor_mul_abs_h0FilteredAmbientSeriesSum_le_p
               data H0 z).symm
     _ = equation579H0SelectedPreAbsorptionIntegralSum data H0 :=
       local_lintegral_outerTensor_mul_selectedAggregate_eq_integralSum
-        h316 H0
+        h316.1 H0
 
 end
 

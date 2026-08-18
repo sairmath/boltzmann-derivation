@@ -9384,6 +9384,71 @@ The next frozen frontier must construct the terminal complete aggregate bound
 and the terminal exact-versus-truncated match without reversing a legacy
 package or extracting termwise data from an aggregate statement.
 
+## Representation-neutral raw aggregate rate freeze
+
+Three new public declarations are frozen in exact source order:
+
+- `Boltzmann.Estimates.lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_preAbsorptionIntegralSum_of_initialApproximation`;
+- `Boltzmann.Main.layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate_of_initialApproximation`;
+- `Boltzmann.Main.exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_rawAggregate_of_initialApproximation_fixedScales`.
+
+The first takes only `Proposition325InitialApproximation data` and a literal
+`PaperLabelSubset s`; it preserves the full configuration carrier,
+complement tensor, self-carrier selected majorant, and exact branch-integral
+sum.  The second also takes a complete supplied
+`Proposition518Equation579RawAggregateCumulantRepresentation data`, together
+with `1 <= s <= A 0`, and concludes the unchanged finite nonempty-`H0`
+aggregate-gap bound.  The third fixes `d`, `L`, finite `rho`, dimension and
+target-rate inequalities before choosing `epsilon0`; every compatible
+parameter/data record, initial approximation, supplied raw representation,
+logarithmic particle number, and `AESpatialDensityBound` follows the
+threshold.
+
+The established selected-majorant identity, signed ambient-series bound,
+raw-gap theorem, raw-rate theorem, and final initial-law theorem retain their
+byte-for-byte public signatures.  The compatibility proofs use only
+`h316.1`, while the complete final initial-law declaration and proof are
+unchanged.  The neutral signed ambient seam remains private and is not
+registered.
+
+The source map is equation (1.32), printed page 14; equation (3.15) and the
+initial-value clause of equation (3.16), printed page 34; equation (5.70),
+printed page 54; equations (5.74)--(5.80), printed page 55; and the corrected
+route toward equations (5.81)--(5.82), printed page 56.  The neutral gap and
+threshold are Lean-derived and not printed verbatim.
+
+No neutral core uses the zero-layer clause of equation (3.18),
+`Proposition325InitialTotalErrorZero`, or a layer-zero truncation match.  The
+whole raw representation and density bound remain explicit.  Nothing
+constructs either premise, reverses a representation, reconstructs Formulae,
+or derives a summand from an aggregate identity.  Proposition 5.18,
+excluded-overlap control, finite two-term absorption, the terminal aggregate
+bound, and Theorem 1 remain outside this freeze.
+
+Review evidence dated 2026-08-18 gives H0 source SHA-256
+`484b4c2807878aca17a839cbba3b83afc582fbe16c635905bfa73847b4b17375`
+(1028 lines, 46603 bytes, four lexical imports, four public declarations,
+31 private declarations) and raw-rate source SHA-256
+`023a8cfe0b18211ffa0dcc408b722dca97b652c9c466d07bd73a2c7a68dcea4f`
+(444 lines, 21621 bytes, six lexical imports, five public declarations, seven
+private declarations).  Strict source, target, direct-downstream, API,
+allowed-axiom, dependency, hygiene, and independent final-byte audits passed.
+
+Clean verified predecessor
+`145667f810dd78c1a32b38c3c627ca657e8b88bc` has actual counts 9,483 build
+jobs, 827 umbrella modules, 828 trust files, an 827-module/1,699-edge DAG,
+5,223 axiom declarations, 7,376 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact nine-path static integration projects
+9,483 build jobs, 827 umbrella modules, 828 trust files, an
+827-module/1,704-edge DAG, 5,226 axiom declarations, 7,379 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
+The next theorem-facing frontier is the neutral terminal aggregate gap plus
+the literal excluded-overlap term and finite two-term absorption.  The
+terminal truncation match and zero-boundary construction remain independent;
+neither follows from the supplied whole raw aggregate.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
