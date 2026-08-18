@@ -7829,3 +7829,47 @@ integration projects 9,481 build jobs, 825 umbrella modules, 826 trust files,
 an 825-module/1,681-edge DAG, 5,216 axiom declarations, 7,369 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+### Representation-neutral layer-zero and generated-error bridge
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Proposition 3.25, equations (3.15) and the zero-layer clause of (3.18), printed page 34 | `Boltzmann.Main.truncatedCorrelation_zero_eq_proposition325LayerZeroCumulantExpansion_of_initialTotalErrorZero` | Uses exactly `Proposition325Equation315` and `Proposition325InitialTotalErrorZero` on `1 <= s <= A 0`; no class enumeration or integral realization occurs. |
+| Definition 1.3 and equations (1.7)--(1.8), (1.11), printed page 5; equation (1.32), printed page 14; Proposition 3.25, equation (3.15) and the zero-layer clause of equation (3.18), printed page 34 | `Boltzmann.Main.ofReal_proposition325LayerZeroCumulantExpansion_symm_ae_eq_initialSeries_of_initialTotalErrorZero`; `Boltzmann.Main.initialSeriesZeroTimeCorrelationBound_iff_proposition325LayerZeroCumulantExpansionBound_of_initialTotalErrorZero` | Identifies the complete finite subset aggregate almost everywhere with the literal factorial-tail initial series, then transports both directions of the aggregate `L1` bound without projecting a summand. |
+| Equation (1.18), printed page 6, with the preceding aggregate representation | `Boltzmann.Main.zeroTimeCorrelationBound_iff_proposition325LayerZeroCumulantExpansionBound_of_representationNeutralConsumerView` | Projects equation (3.15) and the layer-zero equation-(3.18) clause from the neutral view and gives the exact generated zero-time boundary iff the complete aggregate bound. |
+| Definition 1.3 and equations (1.7)--(1.8), (1.11), printed page 5; inherited Definition 1.4 and equation (1.13), and equation (1.18), printed page 6; Proposition 3.25, equation (3.15), the initial-value clause of equation (3.16), and the zero-layer clause of equation (3.18), printed page 34; Proposition 5.18, printed pages 54--56; Step 5, printed page 62 | `Boltzmann.Main.correlationErrorL1_zero_le_layerZeroCumulantExpansionGapL1_add_excludedOverlap_of_initialClauses`; `Boltzmann.Main.correlationErrorL1_zero_le_layerZeroCumulantExpansionGapL1_add_excludedOverlap_of_representationNeutralConsumerView` | Bounds the genuine generated zero-time error by the complete aggregate-gap norm plus one literal hard-core complement integral.  The first theorem takes exactly equation (3.15), `Proposition325InitialApproximation`, and `Proposition325InitialTotalErrorZero`; the second only projects those fields from the neutral view. |
+
+Equation (1.13) is inherited paper-facing context for comparison with `f_0`;
+the bridge takes the normalized initial density directly and neither assumes
+nor proves a solution initial condition.  Proposition 5.18 and equations
+(5.70)--(5.82), printed pages 54--56, remain the unproved analytic source for
+the complete aggregate estimate.  Step 5 on printed page 62 is downstream:
+the structural bridge does not bound or remove its overlap integral.
+
+The three established legacy theorem signatures in
+`Proposition325LayerZeroCumulantExpansionBoundary.lean` are byte-for-byte
+unchanged.  Their bodies delegate through `h318.1` to the minimal cores.  No
+complete equation-(3.16) or equation-(3.18) package is reconstructed; no
+Formulae representation is reversed; and no individual cumulant,
+fixed-subset, or termwise fact is inferred from the whole aggregate.
+
+The owner source is frozen at SHA-256
+`0198155dd2dd989d839059f262ca95309af2c216d0db1fa7e72047a8afbf4367`
+(368 lines, 19604 bytes, four lexical imports, ten public declarations, no
+private declaration).  The bridge is frozen at SHA-256
+`7e725ce636ede752c0ca2d2289a5933b524a5b95800b7ce08171791a69937fd1`
+(161 lines, 7999 bytes, six lexical imports, two public declarations, no
+private declaration).  The existing six owner declarations and new four are
+registered in exact source order; the bridge's two declarations follow in
+their source order.  Strict source, target, critical downstream, API,
+allowed-axiom, trust, layer, hygiene, and independent final-byte audits passed.
+
+Clean verified predecessor
+`81f8c98f3843feab440252873281d7ca2dfd24d5` has actual counts 9,481 build
+jobs, 825 umbrella modules, 826 trust files, an 825-module/1,681-edge DAG,
+5,216 axiom declarations, 7,369 blueprint declarations, English 16, and links
+16 files/11 local links.  Static integration projects 9,482 build jobs, 826
+umbrella modules, 827 trust files, an 826-module/1,689-edge DAG, 5,222 axiom
+declarations, 7,375 blueprint declarations, English 16, and links 16 files/11
+local links.  These values remain pending until root-owned staged full
+verification.

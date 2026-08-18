@@ -14,69 +14,73 @@ its older example.
 
 ### Current checkpoint and verification status
 
-This exact verified nine-path integration descends directly from clean
-predecessor `d4b245c853a0a431f1a80e8c940a2bd73dce255b`.  It adds one source,
-its umbrella import, one public registry entry and axiom print, and updates the
-five English ledgers.
+This verified exact-ten-path integration descends directly from clean
+predecessor `81f8c98f3843feab440252873281d7ca2dfd24d5`.  It refactors one
+existing source, adds one source, adds the latter to the umbrella, registers
+six new public declarations in both registries, and updates the five English
+ledgers.  Root staged exactly ten paths and ran the unique full verification
+on that exact index.
 
-On the exact staged index, the root-owned unique full verification passed with
-9,481 build jobs, 825 umbrella modules, 826 trust files, an
-825-module/1,681-edge import DAG, 5,216 axiom declarations using only
-`Classical.choice`, `Quot.sound`, and `propext`, 7,369 blueprint declarations,
-English 16, and links 16 files/11 local links.  Gate 9 performed its expected
-skip because `Boltzmann/Examples.lean` is absent, and gate 10 was clean.  These
-are authoritative measured results, not projections.  After that unique run,
-only this handoff was actualized and restaged; no Lean or full verification was
-rerun.  The permitted post-actualization umbrella, English, and link checks all
-passed.
+The authoritative result is 9,482 build jobs, 826 umbrella modules, 827 trust
+files, an 826-module/1,689-internal-edge import DAG, 5,222 axiom declarations
+using only `Classical.choice`, `Quot.sound`, and `propext`, 7,375 blueprint
+declarations, English 16, and links 16 files/11 local links.  Gate 9 skipped as
+expected because `Boltzmann/Examples.lean` is absent, and generated/dependency
+gate 10 was clean.  After that unique run, only this current handoff section
+was actualized and restaged; no Lean target or full verification was rerun.
+Only the permitted post-actualization umbrella, English, and documentation-
+link checks were rerun, and all three passed.
 
-### Current representation-neutral closed-time frontier
+### Current representation-neutral zero-time frontier
 
-The authoritative source is `Boltzmann/Main/CommonClosedTimeContextFamily.lean`,
-SHA-256
-`c3917043a64ddd88b2302b461c759ec92ef31b6fa4b84cbc628d5ae935a75c91`,
-108 lines and 5254 bytes, with seven lexical direct-owner imports, one public
-declaration, and no private declaration.  Its theorem is
-`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary`.
+The refactored owner
+`Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean` is
+frozen at SHA-256
+`0198155dd2dd989d839059f262ca95309af2c216d0db1fa7e72047a8afbf4367`
+(368 lines, 19604 bytes, four lexical direct-owner imports, ten public
+declarations, no private declaration).  Three new minimal cores replace the
+legacy dependency on complete equation (3.18) by exactly equation (3.15) and
+`Proposition325InitialTotalErrorZero`.  The three established legacy theorem
+signatures are byte-for-byte unchanged and delegate only through `h318.1`.
+One consumer-view theorem gives the exact generated
+`ZeroTimeCorrelationBound` iff the complete layer-zero aggregate bound.
 
-The dimension, layer count, positive horizon, beta, real Maxwellian amplitude,
-`Cstar 14`, and their six structural or positivity hypotheses precede one
-positive `epsilon0`.  Only afterward come the initial density, solution,
-original flow, `PaperBoltzmannSolution`, epsilon, explicit
-`ZeroTimeCorrelationBound`, common positive-time family, analytic inputs,
-`1 <= s <= |log epsilon|`, and real `t in [0,T]`.  The conclusion is the raw
-generated-evolution `correlationErrorL1` at the canonical nonnegative-real
-time `t.toNNReal`, against `f t`, bounded by
-`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))`.
+The new structural source
+`Boltzmann/Main/Proposition518RepresentationNeutralZeroTimeBridge.lean` is
+frozen at SHA-256
+`7e725ce636ede752c0ca2d2289a5933b524a5b95800b7ce08171791a69937fd1`
+(161 lines, 7999 bytes, six lexical direct-owner imports, two public
+declarations, no private declaration).  Its minimal core consumes equation
+(3.15), `Proposition325InitialApproximation`, and
+`Proposition325InitialTotalErrorZero`.  It bounds the genuine generated
+zero-time error by the literal complete aggregate-gap norm plus one literal
+hard-core complement integral.  Its sole convenience wrapper projects those
+three clauses from `Proposition325RepresentationNeutralConsumerView`.
 
-The zero branch uses only the supplied zero boundary, the printed initial
-condition, and `paperTheta d = paperThetaZero d / 2`.  The positive branch
-maps the supplied real time canonically into `Ioc (0,T]` and invokes the common
-positive-time family theorem.  The same initial density, solution, flow, and
-epsilon occur in both branches.
+The direct map is Definition 1.3 and equations (1.7)--(1.8) and (1.11),
+printed page 5; Definition 1.4 and equations (1.13) and (1.18), printed page
+6; equation (1.32), printed page 14; Proposition 3.25, equation (3.15), the
+initial-value clause of equation (3.16), and the zero-layer clause of equation
+(3.18), printed page 34; Proposition 5.18 and equations
+(5.70)--(5.82), printed pages 54--56, only as the still-unproved analytic
+aggregate source; and Step 5 on printed page 62 as the downstream overlap
+estimate.  Equation (1.13) is inherited paper context: the new structural
+theorems take the normalized initial density directly and prove no solution
+initial condition.
 
-The complete map is Definition 1.3 and equations (1.7)--(1.8) and (1.11),
-printed page 5; Definition 1.4 and equations (1.13), (1.16), and (1.18),
-printed page 6; Definition 1.6 and equation (1.30), printed page 13; equations
-(1.32), (1.34), printed page 14; Proposition 3.25 and equations
-(3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49;
-Proposition 5.18, printed pages 54--56, only as the still-unproved source of
-the explicit zero boundary; Propositions 6.1--6.3 and equations
-(6.1)--(6.5), printed page 61; and the final assembly on printed page 62.
-The family and closed-time packaging are Lean-derived, not verbatim paper
-statements.
+Every statement remains aggregate-level.  Both directions of the boundary
+equivalence use an almost-everywhere equality of whole integrands; no
+individual cumulant or fixed-subset fact is inferred.  Neither source
+constructs a formula package, class enumeration, integral realization,
+layer-zero truncation match, analytic aggregate estimate, excluded-overlap
+rate, Proposition 5.18, or Theorem 1.  There is no reverse representation.
 
-The theorem constructs no zero boundary, paper solution, context, family,
-analytic input, parameter hierarchy, width identity, or remainder.  It proves
-no equation-(1.30) interval subdivision, introduces no legacy context or
-reverse representation, reconstructs no Formulae, infers no termwise fact
-from an aggregate identity, and proves neither Proposition 5.18 nor Theorem 1.
-
-The next dependency-honest frontier is to discharge a genuine missing premise,
-with priority on the Proposition-5.18 zero-time estimate or construction of
-the supplied common context family and analytic inputs.  A legacy-family to
-common-family projection is compatible and one-way but is only an interface
-bridge; it does not prove either missing boundary.
+The next dependency-honest theorem-facing node is the already strict ignored
+terminal common composition: retain the closed-time threshold and raw
+conclusion, but replace its explicit `ZeroTimeCorrelationBound` premise by a
+terminal `Proposition325LayerZeroTruncationMatch` and
+`Proposition325LayerZeroCumulantExpansionBound`.  The terminal common context's
+neutral view supplies the exact bridge; no legacy payload is introduced.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
