@@ -18641,3 +18641,43 @@ projects 9,478 build jobs, 822 umbrella modules, 823 trust files, an
 822-module/1,661-edge DAG, 5,211 axiom declarations, 7,364 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## 2026-08-18: add the common-context selected-time bridge
+
+Added `FinalTimeCommonContextBridge.lean` with the method
+`MainEstimateCommonContext.selectedTime_eq_of_tau_eq_div`.  Given a supplied
+common context, `t : NNReal`, and the exact identity
+`ctx.parameters.tau.1 = t / (ctx.layerCount : NNReal)`, it proves
+`ctx.time ctx.layerCount = (t : Real)`.
+
+The proof only changes the selected time to the real cast of the stored final
+time and exact-casts the already proved parameter identity.  Definition
+1.6(1), equation (1.30), printed page 13 is the direct paper source.  The
+interval subdivision displayed in equation (1.30) is not proved by this
+bridge; only its conditional terminal-time equality is formalized.
+
+No layer count, width, common context, or context family is constructed, and
+the supplied width identity is not derived.  The module covers no zero-time
+case, enumeration carrier, reverse representation, neutral estimate package,
+remainder boundary, rate selection, Proposition 5.18 result, or Theorem 1
+conclusion.  The next `PositiveTimeCommonContextFamily` step must distinguish
+the selected-time material on printed page 13 from the remaining parameter-
+hierarchy material on printed page 14.
+
+The source is frozen at SHA-256
+`fa6644a1cc38b380bb8a15854bfa9bd32fa0d094bb0f405b509da70fa56c9029`
+(41 lines, 1780 bytes, three lexical imports, one public declaration, no
+private declaration).  Strict trust-zero source, target, API, allowed-axiom,
+dependency, hygiene, and independent final-byte audits passed before
+integration.
+
+The public method enters both registries once.  The parameter-level theorem
+and legacy-context bridge remain exact-once and unmoved.  Clean verified
+predecessor `eece5e92c63baab73ba37f7d019e304e84221cbc` has actual counts
+9,478 build jobs, 822 umbrella modules, 823 trust files, an
+822-module/1,661-edge import DAG, 5,211 axiom declarations, 7,364 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+nine-path static integration projects 9,479 build jobs, 823 umbrella modules,
+824 trust files, an 823-module/1,664-edge DAG, 5,212 axiom declarations,
+7,365 blueprint declarations, English 16, and links 16 files/11 local links.
+These values remain pending until root-owned staged full verification.

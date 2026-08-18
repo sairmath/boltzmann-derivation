@@ -14,74 +14,52 @@ its older example.
 
 ### Current checkpoint and verification status
 
-This exact-nine-path verified checkpoint descends directly from clean verified
-predecessor `863716cb5b149ed52d39731502b7710714b57577`.  It adds one source,
-its umbrella import, two source-ordered public registry entries, two axiom
-prints, and updates the five English ledgers.
+This exact verified nine-path integration descends directly from clean
+predecessor `eece5e92c63baab73ba37f7d019e304e84221cbc`.  It adds one source,
+its umbrella import, one public registry entry and axiom print, and updates the
+five English ledgers.
 
-On this exact staged nine-path index, the root-owned unique full verification
-passed with 9,478 build jobs, 822 umbrella modules, 823 trust files, an
-822-module/1,661-edge import DAG, 5,211 axiom declarations using only
-`Classical.choice`, `Quot.sound`, and `propext`, 7,364 blueprint declarations,
+On the exact staged index, the root-owned unique full verification passed with
+9,479 build jobs, 823 umbrella modules, 824 trust files, an
+823-module/1,664-edge import DAG, 5,212 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,365 blueprint declarations,
 English 16, and links 16 files/11 local links.  Gate 9 performed its expected
-skip because `Boltzmann/Examples.lean` is absent, and gate 10 was clean.
-These are authoritative results from that unique full run on the exact staged
-index, not static projections.  After this actualization only the generated
-umbrella, English-documentation, and documentation-link checks may be rerun;
-do not run a second full verification.
+skip because `Boltzmann/Examples.lean` is absent, and gate 10 was clean.  These
+are authoritative measured results, not projections.  After that unique run,
+only this handoff was actualized and restaged; no Lean or full verification was
+rerun.  The permitted post-actualization umbrella, English, and link checks all
+passed.
 
-### Current representation-neutral selected-final-time frontier
+### Current common-context selected-time bridge frontier
 
 The authoritative source is
-`Boltzmann/Estimates/PageSixtyTwoCommonPaperRateConsumer.lean`, SHA-256
-`3b73b8afbd601b1c2b466a6a1fffb9e3125f19b5b52a89bda9583542be68f8c7`,
-204 lines and 10360 bytes, with eleven lexical direct-owner imports, two
-public declarations, and no private declaration.  In source order its API is
-`exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_boundedWidth_of_remainderL1`
-then
-`exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_fixedScales_of_remainderL1`.
+`Boltzmann/Estimates/FinalTimeCommonContextBridge.lean`, SHA-256
+`fa6644a1cc38b380bb8a15854bfa9bd32fa0d094bb0f405b509da70fa56c9029`,
+41 lines and 1780 bytes, with three lexical direct-owner imports, one public
+declaration, and no private declaration.  Its method is
+`MainEstimateCommonContext.selectedTime_eq_of_tau_eq_div`.
 
-The fixed dimension, layer count, positive width bound, beta, arbitrary real
-Maxwellian amplitude, Cstar value, and all dimension, layer, width, beta, and
-Cstar hypotheses precede the positive epsilon threshold.  After it come an
-arbitrary compatible common context, a supplied representation-neutral
-estimate package, an initial law, an original-flow realization with the
-explicit match, and natural `s` with both `1 <= s` and the logarithmic cap.
+For a supplied common context and `t : NNReal`, the exact premise is
+`ctx.parameters.tau.1 = t / (ctx.layerCount : NNReal)` and the exact
+conclusion is `ctx.time ctx.layerCount = (t : Real)`.  The proof exposes the
+real cast of `ctx.parameters.finalTime` and exact-casts the existing
+parameter-level `finalTime_eq_of_tau_eq_div`; it changes no parameter, time,
+or carrier.
 
-All analytic boundaries remain visible: every-layer `errorOne` AE
-measurability; final-time truncated-correlation AE measurability; terminal
-`fA` and all nonempty cumulant measurability; the exact common L1 remainder
-boundary; terminal-solution measurability, pointwise finiteness, and unit
-mass; and its Maxwellian-weighted essential-supremum bound.  The literal
-`maxwellianWeight` is owned by the direct import `Boltzmann.Kinetic.BolNorm`.
+Definition 1.6(1), equation (1.30), on printed page 13 is the direct source.
+Although equation (1.30) also displays the interval subdivision, this bridge
+proves only the conditional terminal-time equality and proves no subdivision.
+It chooses neither `L` nor `tau`, proves no width identity, constructs no
+positive width, context, or family, and covers no zero time, enumeration,
+reverse representation, estimate package, remainder, rate, Proposition 5.18,
+or Theorem 1.
 
-The proof obtains the canonical common allocation, transports it only forward
-through `to_explicitBudgetClosureAtPaperTheta`, derives `s <= A_L` by the
-`.2` direction of `A_terminal_spec`, and invokes the representation-neutral
-final assembly.  Its conclusion is exactly generated-evolution
-`correlationErrorL1` at `ctx.parameters.finalTime` against the terminal-layer
-solution, bounded by
-`ENNReal.ofReal (Real.rpow ctx.parameters.epsilon (paperThetaZero d / 2))`.
-
-The complete source map is equation (1.18) on printed page 6; Definition 1.6
-and equations (1.32), (1.34) on printed page 14; Proposition 3.25 and
-equations (3.14)--(3.19) on printed pages 33--34; Proposition 5.16 on printed
-page 49; Propositions 6.1--6.3 and equations (6.1)--(6.5) on printed page 61;
-and Steps 1--5 on printed page 62.  The inherited Step-2 factor `2`, exact
-carriers, and terminal normalizations remain unchanged; the threshold is
-Lean-derived and not printed verbatim.
-
-The dimensional premise is exactly `2 <= d`, with no upper bound or
-lattice-cover assumption.  The real amplitude remains under
-`ENNReal.ofReal`, with no sign or actual-bound identification.  There is no
-legacy or Formulae reconstruction, reverse representation, or aggregate
-inversion.  The declarations cover no zero-time endpoint, time uniformity,
-or later-input uniformity and prove neither Proposition 5.18 nor Theorem 1.
-The next dependency-honest frontier is the common selected-time bridge and a
-positive-time common-context-family interface.  Actual construction of those
-contexts, neutral estimates, the all-dimensional remainder, and the currently
-explicit analytic inputs remains a separate blocker rather than a consequence
-of this selected-time theorem.
+The next dependency-honest frontier is `PositiveTimeCommonContextFamily`.
+Its source map must keep the Definition-1.6(1)/equation-(1.30) selected-time
+clause on printed page 13 separate from the remaining parameter hierarchy on
+printed page 14.  Construction of neutral estimates, the all-dimensional
+remainder, and the selected-time consumer's analytic premises remains a later
+independent boundary.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

@@ -7700,3 +7700,43 @@ integration projects 9,478 build jobs, 822 umbrella modules, 823 trust files,
 an 822-module/1,661-edge DAG, 5,211 axiom declarations, 7,364 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+### Common-context equation-(1.30) selected-time bridge
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6(1), equation (1.30), printed page 13 | `Boltzmann.Estimates.MainEstimateCommonContext.selectedTime_eq_of_tau_eq_div` | From the explicit `NNReal` identity `ctx.parameters.tau.1 = t / (ctx.layerCount : NNReal)`, proves exactly `ctx.time ctx.layerCount = (t : Real)` for the supplied common context and nonnegative `t`. |
+
+The proof exposes the selected terminal time as the real cast of
+`ctx.parameters.finalTime` and exact-casts the existing parameter theorem
+`Proposition325Parameters.finalTime_eq_of_tau_eq_div`.  It is a conditional,
+representation-neutral common-context method and changes no carrier or
+parameter.
+
+Equation (1.30) also prints the interval subdivision.  That subdivision is
+not established here: the theorem proves only the terminal-time equality.
+It chooses neither `L` nor `tau`, constructs no positive width, context, or
+family, and does not prove its width identity.  It covers no zero-time case,
+adds no enumeration or reverse bridge, supplies no estimate package,
+remainder boundary, or rate, and maps neither Proposition 5.18 nor Theorem 1.
+
+The next `PositiveTimeCommonContextFamily` milestone must preserve the source
+split: Definition 1.6(1) and equation (1.30) selected time on p13, separately
+from the remaining hierarchy data printed on p14.
+
+`Boltzmann/Estimates/FinalTimeCommonContextBridge.lean` is frozen at SHA-256
+`fa6644a1cc38b380bb8a15854bfa9bd32fa0d094bb0f405b509da70fa56c9029`
+(41 lines, 1780 bytes, three lexical imports, one public declaration, no
+private declaration).  Strict trust-zero source, target, API, allowed-axiom,
+dependency, hygiene, and independent final-byte audits passed.
+
+The method enters both registries exact-once; the parameter-level and legacy
+bridge declarations remain exact-once and unmoved.  Clean verified predecessor
+`eece5e92c63baab73ba37f7d019e304e84221cbc` has actual counts 9,478 build
+jobs, 822 umbrella modules, 823 trust files, an 822-module/1,661-edge import
+DAG, 5,211 axiom declarations, 7,364 blueprint declarations, English 16, and
+links 16 files/11 local links.  Static integration projects 9,479 build jobs,
+823 umbrella modules, 824 trust files, an 823-module/1,664-edge DAG, 5,212
+axiom declarations, 7,365 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until root-owned staged
+full verification.
