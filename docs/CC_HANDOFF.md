@@ -15,14 +15,14 @@ its older example.
 ### Current checkpoint and verification status
 
 This exact verified nine-path integration descends directly from clean
-predecessor `5a2d9f17226d028a784b5fc28de532eea7dae0ba`.  It adds one source,
-its umbrella import, three public registry entries and axiom prints, and
-updates the five English ledgers.
+predecessor `d4b245c853a0a431f1a80e8c940a2bd73dce255b`.  It adds one source,
+its umbrella import, one public registry entry and axiom print, and updates the
+five English ledgers.
 
 On the exact staged index, the root-owned unique full verification passed with
-9,480 build jobs, 824 umbrella modules, 825 trust files, an
-824-module/1,674-edge import DAG, 5,215 axiom declarations using only
-`Classical.choice`, `Quot.sound`, and `propext`, 7,368 blueprint declarations,
+9,481 build jobs, 825 umbrella modules, 826 trust files, an
+825-module/1,681-edge import DAG, 5,216 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,369 blueprint declarations,
 English 16, and links 16 files/11 local links.  Gate 9 performed its expected
 skip because `Boltzmann/Examples.lean` is absent, and gate 10 was clean.  These
 are authoritative measured results, not projections.  After that unique run,
@@ -30,56 +30,53 @@ only this handoff was actualized and restaged; no Lean or full verification was
 rerun.  The permitted post-actualization umbrella, English, and link checks all
 passed.
 
-### Current representation-neutral positive-time family frontier
+### Current representation-neutral closed-time frontier
 
-The authoritative source is
-`Boltzmann/Estimates/PositiveTimeCommonContextFamily.lean`, SHA-256
-`5f99d06719846f68ad6de5eb228ed06a03310dd311e9b0b74ed4f0b024578def`,
-248 lines and 12006 bytes, with ten lexical direct-owner imports, three public
-declarations, and one private declaration.  Its public API is, in source
-order, `CommonPositiveTimeContextFamily`,
-`CommonPositiveTimeAnalyticInputs`, and
-`exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily`.
+The authoritative source is `Boltzmann/Main/CommonClosedTimeContextFamily.lean`,
+SHA-256
+`c3917043a64ddd88b2302b461c759ec92ef31b6fa4b84cbc628d5ae935a75c91`,
+108 lines and 5254 bytes, with seven lexical direct-owner imports, one public
+declaration, and no private declaration.  Its theorem is
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary`.
 
-The family supplies a common context for every `t in (0,T]`, with fixed layer
-count, exact `tau = t/L`, epsilon, beta, `Cstar 14`, solution, initial density,
-and initial-law/original-flow matches.  The analytic package leaves neutral
-main estimates, every admissible-range measurability premise, the
-all-dimensional common remainder, solution measurability/finiteness/mass, and
-the Maxwellian bound explicit.  Neither structure constructs its fields.
+The dimension, layer count, positive horizon, beta, real Maxwellian amplitude,
+`Cstar 14`, and their six structural or positivity hypotheses precede one
+positive `epsilon0`.  Only afterward come the initial density, solution,
+original flow, `PaperBoltzmannSolution`, epsilon, explicit
+`ZeroTimeCorrelationBound`, common positive-time family, analytic inputs,
+`1 <= s <= |log epsilon|`, and real `t in [0,T]`.  The conclusion is the raw
+generated-evolution `correlationErrorL1` at the canonical nonnegative-real
+time `t.toNNReal`, against `f t`, bounded by
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))`.
 
-The theorem fixes the dimension, layer count, positive horizon, beta, real
-Maxwellian amplitude, `Cstar 14`, and their structural/positivity hypotheses
-before choosing one positive `epsilon0`.  All initial data, the solution,
-original flow, epsilon, compatible family, analytic inputs, admissible `s`,
-and positive time follow that threshold.  It therefore gives one threshold
-uniform over every later supplied compatible family and `t in (0,T]`.  Its
-conclusion is the exact generated original-evolution `correlationErrorL1`
-bound with exponent `paperThetaZero d / 2`.
+The zero branch uses only the supplied zero boundary, the printed initial
+condition, and `paperTheta d = paperThetaZero d / 2`.  The positive branch
+maps the supplied real time canonically into `Ioc (0,T]` and invokes the common
+positive-time family theorem.  The same initial density, solution, flow, and
+epsilon occur in both branches.
 
-The complete map is equations (1.16), (1.18), printed page 6; Definition 1.6
-and equation (1.30), printed page 13; equations (1.32), (1.34), printed page
-14; Proposition 3.25 and equations (3.14)--(3.19), printed pages 33--34;
-Proposition 5.16, printed page 49; Propositions 6.1--6.3 and equations
-(6.1)--(6.5), printed page 61; and positive-time Steps 1--5, printed page 62.
-Equation (1.30)'s interval subdivision is not proved.  The common family and
-uniform threshold are Lean packaging, not verbatim paper declarations.
+The complete map is Definition 1.3 and equations (1.7)--(1.8) and (1.11),
+printed page 5; Definition 1.4 and equations (1.13), (1.16), and (1.18),
+printed page 6; Definition 1.6 and equation (1.30), printed page 13; equations
+(1.32), (1.34), printed page 14; Proposition 3.25 and equations
+(3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49;
+Proposition 5.18, printed pages 54--56, only as the still-unproved source of
+the explicit zero boundary; Propositions 6.1--6.3 and equations
+(6.1)--(6.5), printed page 61; and the final assembly on printed page 62.
+The family and closed-time packaging are Lean-derived, not verbatim paper
+statements.
 
-The theorem constructs no context, family, analytic input, parameter
-hierarchy, width identity, or remainder.  It covers no `t=0` or real closed
-time interval, performs no common-to-legacy conversion or aggregate inversion,
-reconstructs no Formulae, and proves neither Proposition 5.18 nor Theorem 1.
-It assumes `2 <= d` with no upper-dimensional or lattice-cover premise; the
-real Maxwellian amplitude remains under `ENNReal.ofReal` without a sign or
-paper-constant identification.
+The theorem constructs no zero boundary, paper solution, context, family,
+analytic input, parameter hierarchy, width identity, or remainder.  It proves
+no equation-(1.30) interval subdivision, introduces no legacy context or
+reverse representation, reconstructs no Formulae, infers no termwise fact
+from an aggregate identity, and proves neither Proposition 5.18 nor Theorem 1.
 
-The next dependency-honest frontier is a representation-neutral/raw
-closed-time theorem combining this common positive-time family with an
-explicit existing `ZeroTimeCorrelationBound` and `PaperBoltzmannSolution`
-over the real interval `[0,T]`.  It must retain `epsilon0` before all later
-objects and proceed without any common-to-legacy reconstruction.  Independent
-construction of the common family and analytic premises remains outside that
-conditional assembly.
+The next dependency-honest frontier is to discharge a genuine missing premise,
+with priority on the Proposition-5.18 zero-time estimate or construction of
+the supplied common context family and analytic inputs.  A legacy-family to
+common-family projection is compatible and one-way but is only an interface
+bridge; it does not prove either missing boundary.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

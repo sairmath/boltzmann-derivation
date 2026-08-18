@@ -10515,3 +10515,54 @@ projects 9,480 build jobs, 824 umbrella modules, 825 trust files, an
 824-module/1,674-edge DAG, 5,215 axiom declarations, 7,368 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## The representation-neutral closed-time theorem retains the zero boundary
+
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary`
+combines the common positive-time family with an explicit
+`ZeroTimeCorrelationBound` and the printed initial condition carried by
+`PaperBoltzmannSolution`.  It does not derive either premise.  The structural
+scalars and their hypotheses precede one positive `epsilon0`; the initial
+density, solution, original flow, paper-solution proof, epsilon, zero boundary,
+common family, analytic inputs, particle number, and real time follow it.
+
+For `t = 0`, the proof uses only the supplied zero boundary, the paper
+solution's initial equality, and
+`paperTheta d = paperThetaZero d / 2`.  For positive `t in [0,T]`, it sends
+the canonical `t.toNNReal` to `Ioc (0,T]` and invokes the common positive-time
+theorem.  Thus one threshold controls the raw generated-evolution
+`correlationErrorL1` over the real closed interval, with the same epsilon,
+initial density, solution, and original flow in both branches.
+
+The source map is Definition 1.3, equations (1.7)--(1.8), and equation
+(1.11), printed page 5; Definition 1.4 and equations (1.13), (1.16), and
+(1.18), printed page 6; Definition 1.6 and equation (1.30), printed page 13;
+equations (1.32), (1.34), printed page 14; Proposition 3.25 and equations
+(3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49;
+Proposition 5.18, printed pages 54--56, as the unproved source of the explicit
+zero boundary; Propositions 6.1--6.3 and equations (6.1)--(6.5), printed page
+61; and the final assembly on printed page 62.  The closed-time packaging is
+Lean-derived and is not a verbatim paper theorem.
+
+No zero boundary, context family, analytic package, hierarchy, width identity,
+remainder, or actual Maxwellian constant is constructed.  There is no
+equation-(1.30) subdivision proof, common-to-legacy conversion, Formulae
+reconstruction, aggregate-to-termwise implication, Proposition 5.18 proof, or
+Theorem 1 conclusion.
+
+The source is frozen at SHA-256
+`c3917043a64ddd88b2302b461c759ec92ef31b6fa4b84cbc628d5ae935a75c91`
+(108 lines, 5254 bytes, seven lexical imports, one public declaration, and no
+private declaration).  Strict trust-zero source, target, API, allowed-axiom,
+dependency, hygiene, and independent final-byte audits passed before
+integration.
+
+Clean verified predecessor
+`d4b245c853a0a431f1a80e8c940a2bd73dce255b` has actual counts 9,480 build
+jobs, 824 umbrella modules, 825 trust files, an 824-module/1,674-edge import
+DAG, 5,215 axiom declarations, 7,368 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,481 build jobs, 825 umbrella modules, 826 trust files, an
+825-module/1,681-edge DAG, 5,216 axiom declarations, 7,369 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.

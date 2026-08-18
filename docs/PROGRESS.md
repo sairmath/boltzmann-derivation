@@ -18746,3 +18746,51 @@ projects 9,480 build jobs, 824 umbrella modules, 825 trust files, an
 824-module/1,674-edge DAG, 5,215 axiom declarations, 7,368 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## 2026-08-18: assemble the raw common closed-time conclusion
+
+Added `CommonClosedTimeContextFamily.lean` with
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary`.
+The theorem reuses the threshold from the common positive-time family before
+quantifying any initial density, solution, original flow, paper-solution
+proof, epsilon, zero boundary, common family, analytic package, particle
+number, or real time.
+
+At zero, the proof applies the supplied `ZeroTimeCorrelationBound`, rewrites
+the paper solution's initial value, and uses the definitional paper exponent
+identity.  At nonzero `t in [0,T]`, it derives positivity, forms the canonical
+`t.toNNReal : Ioc (0,T]`, and invokes the representation-neutral positive-time
+capstone.  The result bounds the raw generated-evolution
+`correlationErrorL1` against `f t` by
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))`.
+
+The direct and inherited map is Definition 1.3 and equations (1.7)--(1.8) and
+(1.11), printed page 5; Definition 1.4 and equations (1.13), (1.16), and
+(1.18), printed page 6; Definition 1.6 and equation (1.30), printed page 13;
+equations (1.32), (1.34), printed page 14; Proposition 3.25 and equations
+(3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49;
+Proposition 5.18, printed pages 54--56, only as the unproved zero-boundary
+source; Propositions 6.1--6.3 and equations (6.1)--(6.5), printed page 61;
+and final assembly on printed page 62.  The closed-time wrapper is
+Lean-derived and not verbatim.
+
+The theorem supplies no zero boundary, context, family, analytic input,
+hierarchy, remainder, actual Maxwellian constant, or equation-(1.30)
+subdivision.  It uses no legacy or reverse representation and performs no
+aggregate inversion.  It proves neither Proposition 5.18 nor Theorem 1.
+
+The source is frozen at SHA-256
+`c3917043a64ddd88b2302b461c759ec92ef31b6fa4b84cbc628d5ae935a75c91`
+(108 lines, 5254 bytes, imports seven, public one, private zero).  Strict
+trust-zero source, target, API, allowed-axiom, dependency, hygiene, and two
+independent final-byte audits passed before integration.
+
+Clean verified predecessor
+`d4b245c853a0a431f1a80e8c940a2bd73dce255b` has actual counts 9,480 build
+jobs, 824 umbrella modules, 825 trust files, an 824-module/1,674-edge import
+DAG, 5,215 axiom declarations, 7,368 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,481 build jobs, 825 umbrella modules, 826 trust files, an
+825-module/1,681-edge DAG, 5,216 axiom declarations, 7,369 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
