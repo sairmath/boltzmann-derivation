@@ -18248,3 +18248,62 @@ ten-path static integration projects 9,472 build jobs, 816 umbrella modules,
 817 trust files, an 816-module/1,603-edge DAG, 5,201 axiom declarations,
 7,354 blueprint declarations, English 16, and links 16 files/11 local links.
 These values remain pending until the root-owned staged full verification.
+
+## 2026-08-18: commonize the Step-4 logarithmic threshold
+
+Added `PageSixtyTwoCommonStepFourLogRate.lean` and migrated the existing
+legacy Step-4 logarithmic module.  The context-independent
+`exists_pos_logCap_twoGapBinomial_le_epsilonPower` and its private power
+helper now have one owner in the common module; the generic theorem keeps its
+fully qualified name, signature, and complete body byte-for-byte.  The two
+new common endpoints expose the exact terminal scalar consumer and threshold
+theorem on `MainEstimateCommonContext`.  The legacy Gaussian constant,
+terminal formula, and both public declaration/proof blocks remain
+byte-identical to the predecessor.
+
+The direct source map is Definition 1.6 and equations (1.32) and (1.34) on
+printed page 14, Proposition 6.2 and equation (6.3) on printed page 61, and
+Step 4 on printed page 62.  The `(Cstar 14)⁻¹ * |H|` gain comes from
+equation (6.3).  Proposition 6.3 and equation (6.5) contain only the
+`3 ^ (-(d + 2))` base exponent for `f^err`, not that gain.  The
+quantified positive-epsilon threshold is Lean-derived from the page-62
+absorption argument and is not stated verbatim in the paper.
+
+The common budget retains
+`mainEstimateBaseExponent d = 3 ^ (-(d + 2))`,
+`commonFinalMassBound ctx`, the coefficient-one perturbation
+`ENNReal.ofReal (epsilon ^ (ctx.Cstar 14)⁻¹)`, and the natural terminal
+power.  Expanding the mass bound keeps the terminal `9 * beta / 20`
+Gaussian weight and `9 / 10 * paperThetaZero d` exponent.  Fixed `d`,
+positive `beta`, positive `Cstar14`, and a target rate strictly below the
+base exponent precede the threshold; the later common context satisfies
+`ctx.beta = beta` and `ctx.Cstar 14 = Cstar14`.
+
+The proof uses only `A_terminal_cast_le_log`,
+`(A_L : Real) <= |log epsilon|`, from the full supplied
+`A_terminal_spec`; it uses neither the strict successor direction nor a
+real-valued cap equality.  It is all-dimensional.  Neither module constructs
+a context, hierarchy, allocation, threshold combination, Formulae package,
+reverse representation, high-dimensional remainder estimate, Proposition
+5.18 result, uniform-time theorem, or Theorem 1 conclusion, and neither
+infers a termwise fact from an aggregate inequality.
+
+The common source is frozen at SHA-256
+`9c2f1a796b7be0114b4d1dd3745d637ad2a5c8a2dfacaa2e2257349fe37cc1a1`
+(261 lines, 12442 bytes, eight lexical imports, three public theorems, three
+private declarations).  The migrated legacy source is frozen at SHA-256
+`adcf266e36f536bad0f6aaff1a3d19af0c8445a57d2f839a13e0f64a30aa94f1`
+(149 lines, 6755 bytes, six lexical imports, two public theorems, two private
+declarations).  Strict source, direct-downstream, allowed-axiom, and
+independent final-byte audits passed before integration.
+
+The generic and legacy registry entries remain exact-once and unmoved; only
+the two new common names are appended to both registries in source order.
+Clean verified predecessor `74bb79a0dfe339e171a92c7d1e607b0327f992bc` has
+actual counts 9,472 build jobs, 816 umbrella modules, 817 trust files, an
+816-module/1,603-edge import DAG, 5,201 axiom declarations, 7,354 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+ten-path static integration projects 9,473 build jobs, 817 umbrella modules,
+818 trust files, an 817-module/1,615-edge DAG, 5,203 axiom declarations,
+7,356 blueprint declarations, English 16, and links 16 files/11 local links.
+These values remain pending until the root-owned staged full verification.
