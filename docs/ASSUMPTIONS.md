@@ -10804,3 +10804,62 @@ jobs, 827 umbrella modules, 828 trust files, an 827-module/1,704-edge DAG,
 828-module/1,718-edge DAG, 5,230 axiom declarations, 7,383 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## Common closed time from a terminal raw aggregate
+
+`CommonClosedTimeTerminalRawAggregateBoundary.lean` closes the raw
+correlation-error estimate on the real interval `Icc 0 T` from a supplied
+common positive-time family and three terminal or initial boundary inputs.
+It fixes `d`, `L`, `T`, finite `rho`, `beta`, `maxwellianA`, and `Cstar14`,
+together with `2 <= d`, `0 < T`, `1 <= L`, `T < L`, positivity of the two
+analytic constants, and `rho != top`, before choosing one positive
+`epsilon0`.  The initial density `f0`, Boltzmann solution, original flow,
+epsilon, common family and analytic inputs, terminal truncation match, whole
+raw aggregate representation, explicit initial `AESpatialDensityBound`,
+particle number, and real time all remain universally quantified after that
+threshold.  The conclusion retains the literal time carrier `t.toNNReal`
+for every `t` in `Icc 0 T`.
+
+The initial density cap is transported only forward.  At the terminal
+context, `matchesInitialLaw` and `initialDensity_eq` give the two equality
+steps identifying `data.initialOneParticleDensity` with `f0`; the supplied
+cap on `f0` is then reused.  It is not inferred from the positive-time
+Maxwellian estimate, which concerns the solution at the selected terminal
+time.  The whole raw representation and density cap both remain premises.
+
+The terminal neutral view supplies the zero-layer clause of equation (3.18).
+The separately supplied `Proposition325LayerZeroTruncationMatch` is instead
+the independent almost-everywhere seam between exact and truncated
+correlations.  The proof first constructs one whole layer-zero aggregate
+bound, then uses that bound only in the forward terminal closed-time theorem;
+it never extracts individual cumulant identities from the aggregate.
+
+The complete source map is Definition 1.3 and equations (1.7)--(1.8) and
+(1.11), printed page 5; Definition 1.4 and equations (1.13), (1.16), and
+(1.18), printed page 6; Definition 1.6 and equation (1.30), printed page 13;
+equations (1.32), (1.34), printed page 14; Proposition 3.25 and equations
+(3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49;
+equations (5.70), (5.74)--(5.80), printed pages 54--55; the corrected derived
+route toward equations (5.81)--(5.82), printed page 56; Propositions
+6.1--6.3 and equations (6.1)--(6.5), printed page 61; and Steps 1--5 on
+printed page 62.  The closed terminal theorem is Lean-derived and is not
+printed verbatim.
+
+Nothing constructs the common family, analytic inputs, raw aggregate,
+initial density cap, or truncation match; reverses a representation; or
+infers a termwise statement.  Printed equation (5.81), complete equation
+(5.82), Proposition 5.18, the missing `B0` estimate, and Theorem 1 remain
+unproved.
+
+The source is frozen at SHA-256
+`2f3f4f95ce449e7fc2014396343437b9772cc49f1791215cda5abc9d5d14f1c6`
+(143 lines, 7479 bytes, twelve lexical imports, one public declaration, no
+private declarations).  Clean verified predecessor
+`beaea51ef0d92240ceb6a1a3dd3e59055310d64e` has actual counts 9,484 build
+jobs, 828 umbrella modules, 829 trust files, an 828-module/1,718-edge DAG,
+5,230 axiom declarations, 7,383 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,730-edge DAG, 5,231 axiom declarations, 7,384 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.

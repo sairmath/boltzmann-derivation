@@ -15,21 +15,21 @@ its older example.
 ### Current checkpoint and verification status
 
 This exact-nine-path verified integration descends directly from clean verified
-predecessor `99bf983490649aeb95468f748eaa97b85e444134`.  It adds one source
-module, its umbrella import, four public declarations in both registries, and
+predecessor `beaea51ef0d92240ceb6a1a3dd3e59055310d64e`.  It adds one source
+module, its umbrella import, one public declaration in both registries, and
 updates the five English ledgers.  Strict trust-zero source, target,
 direct-downstream, API, allowed-axiom, dependency, and hygiene checks, followed
 by an independent final-byte source audit, passed before the root-owned unique
 full verification on the exact staged index.
 
-The predecessor's authoritative counts are 9,483 build jobs, 827 umbrella
-modules, 828 trust files, an 827-module/1,704-internal-edge import DAG, 5,226
+The predecessor's authoritative counts are 9,484 build jobs, 828 umbrella
+modules, 829 trust files, an 828-module/1,718-internal-edge import DAG, 5,230
 axiom declarations using only `Classical.choice`, `Quot.sound`, and `propext`,
-7,379 blueprint declarations, English 16, and links 16 files/11 local links.
+7,383 blueprint declarations, English 16, and links 16 files/11 local links.
 The root-owned unique full verification on the exact staged nine-path index
-passed with 9,484 build jobs, 828 umbrella modules, 829 trust files, an
-828-module/1,718-internal-edge DAG, 5,230 axiom declarations using only
-`Classical.choice`, `Quot.sound`, and `propext`, 7,383 blueprint declarations,
+passed with 9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,730-internal-edge DAG, 5,231 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,384 blueprint declarations,
 English 16, and links 16 files/11 local links.  Gate 9 skipped as expected
 because `Boltzmann/Examples.lean` is absent, and generated/dependency gate 10
 was clean.  After that unique run, only this handoff was actualized and
@@ -37,51 +37,48 @@ restaged; no Lean or full verification was rerun.  Only the permitted
 post-actualization umbrella, English, and documentation-link checks were
 rerun, and all three passed.
 
-### Current representation-neutral aggregate-bound frontier
+### Current terminal raw-aggregate closed-time frontier
 
-`Boltzmann/Main/Proposition518RepresentationNeutralRawAggregateBoundary.lean`
-is frozen at SHA-256
-`aafc585995cd5ca2a35373b9ec8f5a11c114fc6d8cff3ce147b13ac65587358c`
-(432 lines, 21619 bytes, fourteen lexical direct-owner imports, four public
-declarations, and seven private declarations).  Its public surface, in source
-order, is:
+`Boltzmann/Main/CommonClosedTimeTerminalRawAggregateBoundary.lean` is frozen
+at SHA-256
+`2f3f4f95ce449e7fc2014396343437b9772cc49f1791215cda5abc9d5d14f1c6`
+(143 lines, 7479 bytes, twelve lexical direct-owner imports, one public
+declaration, and no private declaration).  Its public theorem is
+`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalRawAggregate_of_initialAESpatialDensityBound`.
 
-1. `Boltzmann.Main.layerZeroCumulantExpansionBoundaryIntegral_le_gap_add_excludedOverlap_of_initialApproximation`;
-2. `Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_initialApproximation_of_rawAggregate_of_aeSpatialDensityBound_fixedScales`;
-3. `Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_representationNeutralConsumerView_of_rawAggregate_of_aeSpatialDensityBound_fixedScales`;
-4. `Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_commonContext_of_rawAggregate_of_aeSpatialDensityBound_fixedScales`.
+The theorem preserves the exact fixed-before-threshold dependencies and then
+quantifies the initial density, Boltzmann solution, original flow, epsilon,
+common family and analytic inputs, terminal truncation match, terminal whole
+raw aggregate representation, finite initial `AESpatialDensityBound`, paper
+particle range, and real time in `Icc 0 T`.  Its conclusion is the raw
+correlation error at `t.toNNReal` with exponent `paperThetaZero d / 2`.
 
-The structural theorem bounds the complete layer-zero boundary integrand by
-the unrestricted whole-aggregate gap plus exactly one literal excluded-overlap
-integral.  The real aggregate may be negative: a private clipping lemma proves
-that embedding it with `ENNReal.ofReal` cannot increase its distance from the
-nonnegative product density, rather than fabricating a sign assumption.  The
-fixed-scale rate gives the aggregate gap and overlap term one midpoint rate at
-the same epsilon and absorbs their `Fin 2` family into the exact paper rate.
+The initial density cap is transported forward through exactly the terminal
+`matchesInitialLaw` projection and `initialDensity_eq`; it is not inferred from
+the terminal Maxwellian estimate on `f(T)`.  The neutral view supplies the
+zero-layer clause of equation (3.18), while
+`Proposition325LayerZeroTruncationMatch` remains the independent
+almost-everywhere seam between exact and truncated correlations.  The theorem
+constructs the whole aggregate bound from its supplied raw representation and
+density cap, then delegates forward to the existing closed-time theorem.  It
+never reverses a representation or splits an aggregate equality termwise.
 
-The whole raw representation and finite initial `AESpatialDensityBound` remain
-explicit inputs.  The neutral-view wrapper projects only
-`initialApproximation`; the common-context wrapper projects only
-`estimates.proposition325`.  No theorem constructs those inputs, consumes a
-zero-time boundary or layer-zero truncation match, reverses a representation,
-or extracts any termwise statement from a whole-aggregate equality.
+The complete source map is Definition 1.3 and equations (1.7)--(1.8), (1.11),
+printed page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), printed
+page 6; Definition 1.6 and equation (1.30), printed page 13; equations (1.32),
+(1.34), printed page 14; Proposition 3.25 and equations (3.14)--(3.19), printed
+pages 33--34; Proposition 5.16, printed page 49; equations (5.70),
+(5.74)--(5.80), printed pages 54--55; the corrected derived route toward, but
+not verbatim statements of, equations (5.81)--(5.82), printed page 56;
+Propositions 6.1--6.3 and equations (6.1)--(6.5), printed page 61; and Steps
+1--5 on printed page 62.
 
-The direct source map is equation (1.18), printed page 6; equations (1.32),
-(1.34), printed page 14; equation (3.15) and only the initial-value clause of
-equation (3.16), printed page 34; equation (5.70), printed page 54; equations
-(5.74)--(5.80), printed page 55; the corrected Lean-derived route toward, but
-not verbatim statements of, equations (5.81)--(5.82), printed page 56; and
-Step 5 on printed page 62.  Printed equation (5.81), complete equation (5.82),
-Proposition 5.18, the missing `B0` estimate, and Theorem 1 remain unproved.
-
-The next dependency-honest frontier is a terminal common-family consumer.  At
-the same terminal context it must retain the independently supplied
-`Proposition325LayerZeroTruncationMatch`, whole raw aggregate representation,
-and an initial-density `AESpatialDensityBound`.  The neutral view supplies the
-zero-layer clause of equation (3.18); the truncation match is instead the
-independent almost-everywhere seam between exact and truncated correlations.
-The positive-time terminal Maxwellian premise constrains `f(T)` and therefore
-does not by itself supply the required bound on `f0`.
+The next honest frontier keeps three branches separate: construct the whole
+raw representation forward from neutral Proposition-3.25 clauses, finite
+algebra, and the initial law and flow; construct the independent truncation
+almost-everywhere seam; and prove the full Proposition-5.18/`B0` analytic
+branch.  Printed equation (5.81), complete equation (5.82), Proposition 5.18,
+the missing `B0` estimate, and Theorem 1 remain open.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
@@ -849,3 +846,58 @@ jobs, 827 umbrella modules, 828 trust files, an 827-module/1,704-edge DAG,
 828 umbrella modules, 829 trust files, an 828-module/1,718-edge DAG, 5,230
 axiom declarations, 7,383 blueprint declarations, English 16, and links 16
 files/11 local links.
+
+## 12. Terminal raw aggregate closed-time consumer
+
+`CommonClosedTimeTerminalRawAggregateBoundary.lean` now supplies the next
+dependency-honest consumer.  It fixes `d`, `L`, `T`, finite `rho`, the three
+analytic constants, and all structural hypotheses before selecting one
+positive threshold.  After that threshold it quantifies the initial density,
+Boltzmann solution, original flow, epsilon, common family and analytic inputs,
+terminal truncation match, whole raw aggregate representation, initial
+`AESpatialDensityBound`, the paper particle range, and every real time in
+`Icc 0 T`.  Its raw conclusion uses `t.toNNReal` and the exact exponent
+`paperThetaZero d / 2`.
+
+The initial density cap is transported forward through exactly two equality
+steps: the terminal `matchesInitialLaw` projection and
+`initialDensity_eq`.  It is not recovered from the terminal Maxwellian bound.
+The neutral Proposition-3.25 view supplies equation (3.18)'s zero-layer
+clause; the separately supplied `Proposition325LayerZeroTruncationMatch`
+remains the independent almost-everywhere exact-to-truncated seam.  The whole
+raw aggregate and density cap remain supplied inputs, and the resulting
+whole aggregate bound is passed forward to the existing terminal closed-time
+theorem.  No aggregate equality is inverted or split termwise.
+
+The complete source map is Definition 1.3 and equations (1.7)--(1.8), (1.11),
+printed page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), printed
+page 6; Definition 1.6 and equation (1.30), printed page 13; equations
+(1.32), (1.34), printed page 14; Proposition 3.25 and equations
+(3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49;
+equations (5.70), (5.74)--(5.80), printed pages 54--55; the corrected derived
+route toward equations (5.81)--(5.82), printed page 56; Propositions
+6.1--6.3 and equations (6.1)--(6.5), printed page 61; and Steps 1--5 on
+printed page 62.  The theorem is derived and not printed verbatim.
+
+No declaration here constructs the family, analytic inputs, truncation match,
+raw aggregate, or initial density cap; reconstructs a legacy package; reverses
+a representation; or infers termwise facts.  Printed equation (5.81), complete
+equation (5.82), Proposition 5.18, the missing `B0` estimate, and Theorem 1
+remain open.  The next honest frontier keeps three branches separate: build
+the whole raw aggregate forward from neutral Proposition-3.25 clauses,
+finite algebra, and the initial law and flow; build the independent
+truncation almost-everywhere seam; and prove the full Proposition-5.18/`B0`
+analytic branch.  No branch follows from either of the others, and no common
+representation is reversed.
+
+The source is frozen at SHA-256
+`2f3f4f95ce449e7fc2014396343437b9772cc49f1791215cda5abc9d5d14f1c6`
+(143 lines, 7479 bytes, twelve lexical imports, one public declaration, no
+private declarations).  Clean verified predecessor
+`beaea51ef0d92240ceb6a1a3dd3e59055310d64e` has actual counts 9,484 build
+jobs, 828 umbrella modules, 829 trust files, an 828-module/1,718-edge DAG,
+5,230 axiom declarations, 7,383 blueprint declarations, English 16, and
+links 16 files/11 local links.  Pending static projections are 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,730-edge DAG,
+5,231 axiom declarations, 7,384 blueprint declarations, English 16, and
+links 16 files/11 local links.

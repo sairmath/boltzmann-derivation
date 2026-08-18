@@ -8007,3 +8007,44 @@ umbrella modules, 829 trust files, an 828-module/1,718-edge DAG, 5,230 axiom
 declarations, 7,383 blueprint declarations, English 16, and links 16 files/11
 local links.  These values remain pending until root-owned staged full
 verification.
+
+### Common closed time from the terminal raw aggregate
+
+| Direct or inherited paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.3 and equations (1.7)--(1.8), (1.11), printed page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), printed page 6; Definition 1.6 and equation (1.30), printed page 13; equations (1.32), (1.34), printed page 14; Proposition 3.25 and equations (3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49; equations (5.70), (5.74)--(5.80), printed pages 54--55; corrected derived route toward equations (5.81)--(5.82), printed page 56; Propositions 6.1--6.3 and equations (6.1)--(6.5), printed page 61; Steps 1--5, printed page 62 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalRawAggregate_of_initialAESpatialDensityBound` | Selects one positive threshold before all solution, epsilon, common-family, terminal-boundary, particle, and time data, and proves the raw `correlationErrorL1` estimate for every real `t` in `Icc 0 T`, evaluated at `t.toNNReal`.  The theorem is Lean-derived and is not printed verbatim. |
+
+The whole raw aggregate representation and
+`Proposition325LayerZeroTruncationMatch` are explicit premises on the same
+terminal common context.  The separate initial `AESpatialDensityBound` on
+`f0` is transported forward using `matchesInitialLaw` followed by
+`initialDensity_eq`; it is not inferred from the terminal Maxwellian bound.
+The neutral view supplies equation (3.18)'s zero-layer clause, whereas the
+truncation match is the independent almost-everywhere exact-to-truncated
+correlation seam.  The proof consumes the whole aggregate bound forward and
+does not infer any individual cumulant identity.
+
+The public theorem preserves the full dependency order: fixed dimension,
+layer count, time horizon, finite initial spatial-density cap constant,
+analytic constants, and their hypotheses precede `epsilon0`; all objects,
+epsilon data, common family and inputs, terminal premises, particle range,
+and time follow it.  No common
+family, analytic input, truncation match, raw representation, density bound,
+legacy representation, reverse bridge, printed equation (5.81), complete
+equation (5.82), Proposition 5.18, `B0` estimate, or Theorem 1 is produced.
+
+The source is frozen at SHA-256
+`2f3f4f95ce449e7fc2014396343437b9772cc49f1791215cda5abc9d5d14f1c6`
+(143 lines, 7479 bytes, imports twelve, public one, private zero).  The public
+declaration enters both registries exact-once; there are no private
+declarations to register.
+
+Clean verified predecessor
+`beaea51ef0d92240ceb6a1a3dd3e59055310d64e` has actual counts 9,484 build
+jobs, 828 umbrella modules, 829 trust files, an 828-module/1,718-edge DAG,
+5,230 axiom declarations, 7,383 blueprint declarations, English 16, and
+links 16 files/11 local links.  Static integration projects 9,485 build jobs,
+829 umbrella modules, 830 trust files, an 829-module/1,730-edge DAG, 5,231
+axiom declarations, 7,384 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until root-owned staged
+full verification.

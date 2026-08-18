@@ -19019,3 +19019,65 @@ jobs, 827 umbrella modules, 828 trust files, an 827-module/1,704-edge DAG,
 828-module/1,718-edge DAG, 5,230 axiom declarations, 7,383 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## Common terminal raw aggregate closes the real time interval
+
+`CommonClosedTimeTerminalRawAggregateBoundary.lean` adds one public theorem
+that composes the raw-aggregate boundary constructor with the existing common
+terminal aggregate closed-time boundary.  Fixed `d`, `L`,
+`T`, finite `rho`, analytic constants, and their structural hypotheses all
+precede one positive `epsilon0`.  The initial density and solution, original
+flow, epsilon, common family and analytic inputs, terminal truncation match,
+whole raw aggregate, explicit initial `AESpatialDensityBound`, particle
+range, and real time follow the threshold.  The conclusion is the raw
+correlation-error bound for every `t` in `Icc 0 T`, with the nonnegative time
+argument exactly `t.toNNReal`.
+
+The density premise is genuinely initial: `matchesInitialLaw` and
+`initialDensity_eq` transport the supplied cap on `f0` forward to the
+terminal context.  The positive-time Maxwellian estimate is not used to
+manufacture this premise.  At the same terminal context, the neutral view
+supplies equation (3.18)'s zero-layer clause, while the explicit
+`Proposition325LayerZeroTruncationMatch` remains an independent
+almost-everywhere exact-to-truncated seam.  The whole raw aggregate and
+density bound are both retained; the proof constructs a whole aggregate
+bound and consumes it forward, without aggregate-to-termwise inference.
+
+The complete source map is Definition 1.3 and equations (1.7)--(1.8), (1.11),
+printed page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), printed
+page 6; Definition 1.6 and equation (1.30), printed page 13; equations
+(1.32), (1.34), printed page 14; Proposition 3.25 and equations
+(3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49;
+equations (5.70), (5.74)--(5.80), printed pages 54--55; the corrected derived
+route toward equations (5.81)--(5.82), printed page 56; Propositions
+6.1--6.3 and equations (6.1)--(6.5), printed page 61; and Steps 1--5 on
+printed page 62.  This terminal composition is derived and not printed
+verbatim.
+
+The checkpoint constructs neither the common family and analytic inputs nor
+the terminal truncation, raw aggregate, and density premises.  It does not
+reverse a representation, reconstruct a legacy package, split an aggregate
+identity, prove printed equation (5.81), complete equation (5.82),
+Proposition 5.18, the missing `B0` estimate, or Theorem 1.  The remaining
+frontier has three independent branches: construct the whole raw aggregate
+forward from neutral Proposition-3.25 clauses, finite algebra, and the
+initial law and flow; construct the separate truncation almost-everywhere
+seam; and prove the full Proposition-5.18/`B0` analytic estimate.  None of
+these branches may be inferred from either of the others.
+
+The source is frozen at SHA-256
+`2f3f4f95ce449e7fc2014396343437b9772cc49f1791215cda5abc9d5d14f1c6`
+(143 lines, 7479 bytes, twelve lexical imports, one public declaration, no
+private declarations).  Strict source, target, API, allowed-axiom,
+dependency, trust, layer, hygiene, and independent final-byte audits passed
+before static integration.
+
+Clean verified predecessor
+`beaea51ef0d92240ceb6a1a3dd3e59055310d64e` has actual counts 9,484 build
+jobs, 828 umbrella modules, 829 trust files, an 828-module/1,718-edge DAG,
+5,230 axiom declarations, 7,383 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,730-edge DAG, 5,231 axiom declarations, 7,384 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
