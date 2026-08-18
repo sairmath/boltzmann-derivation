@@ -646,6 +646,7 @@ import Boltzmann.Kinetic.PaperSolution
 import Boltzmann.Kinetic.StandingBound
 import Boltzmann.Main.ClosedTimeContextFamily
 import Boltzmann.Main.CommonClosedTimeContextFamily
+import Boltzmann.Main.CommonClosedTimeTerminalAggregateBoundary
 import Boltzmann.Main.ConcreteModel
 import Boltzmann.Main.FinalLayerBridge
 import Boltzmann.Main.FinalLayerPaperRateThresholdBridge

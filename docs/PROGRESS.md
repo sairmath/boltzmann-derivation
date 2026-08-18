@@ -18849,3 +18849,57 @@ jobs, 825 umbrella modules, 826 trust files, an 825-module/1,681-edge DAG,
 826-module/1,689-edge DAG, 5,222 axiom declarations, 7,375 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## 2026-08-18: discharge the common closed-time zero boundary from terminal aggregate inputs
+
+Added `CommonClosedTimeTerminalAggregateBoundary.lean` with
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound`.
+The theorem retains the exact fixed inputs, positive threshold, later-object
+dependency order, logarithmic particle range, and raw closed-time conclusion
+of the common closed-time theorem.
+
+Both new premises refer to the same terminal common context
+`family.context ⟨T, hT, le_rfl⟩`.  One supplies the exact-versus-truncated
+layer-zero match and the other supplies the complete layer-zero cumulant
+aggregate bound.  The proof projects the neutral Proposition-3.25 view from
+the terminal analytic package, applies the aggregate equivalence only in its
+forward `.2` direction to obtain `ZeroTimeCorrelationBound`, transports the
+stored epsilon and initial-density identities, and delegates to the existing
+closed-time result.
+
+The conclusion remains the generated original-flow `correlationErrorL1`
+against `f t` for every real `t in Icc (0 : ℝ) T`, with the exact
+nonnegative-real argument `t.toNNReal` and exponent `paperThetaZero d / 2`.
+
+The complete map is Definition 1.3 and equations (1.7)--(1.8), (1.11),
+printed page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), printed
+page 6; Definition 1.6 and equation (1.30), printed page 13; equations (1.32),
+(1.34), printed page 14; Proposition 3.25 and equations (3.14)--(3.19),
+printed pages 33--34, with only equation (3.15) and the zero-layer clause of
+equation (3.18) used in the new zero step; Proposition 5.16, printed page 49;
+Proposition 5.18 and equations (5.70)--(5.82), printed pages 54--56;
+Propositions 6.1--6.3 and equations (6.1)--(6.5), printed page 61; and the
+final assembly on printed page 62.
+
+Proposition 5.18 is still not proved, and neither terminal premise is
+constructed.  No legacy payload or reverse representation is introduced, no
+Formulae package is reconstructed, and no component or termwise fact is
+inferred from the whole aggregate.  The remaining theorem-facing blockers
+are a representation-neutral construction of the terminal aggregate bound
+and a construction of the terminal layer-zero truncation match.
+
+The source is frozen at SHA-256
+`8c53cda3e6d0c211687d8b2cd0ea0d985fd01d2a737ccb15d31e329a3c495a0e`
+(125 lines, 6705 bytes, imports ten, public one, private zero).  Strict
+trust-zero source, target, API, allowed-axiom, dependency, hygiene,
+production-byte, and independent owner audits passed before integration.
+
+Clean verified predecessor
+`433ea2fa5c4d57f97d122843f8e40df242d6ece6` has actual counts 9,482 build
+jobs, 826 umbrella modules, 827 trust files, an 826-module/1,689-edge DAG,
+5,222 axiom declarations, 7,375 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact nine-path static integration projects
+9,483 build jobs, 827 umbrella modules, 828 trust files, an
+827-module/1,699-edge DAG, 5,223 axiom declarations, 7,376 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.

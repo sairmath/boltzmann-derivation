@@ -7873,3 +7873,47 @@ umbrella modules, 827 trust files, an 826-module/1,689-edge DAG, 5,222 axiom
 declarations, 7,375 blueprint declarations, English 16, and links 16 files/11
 local links.  These values remain pending until root-owned staged full
 verification.
+
+### Terminal aggregate common closed-time assembly
+
+| Direct or inherited paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.3 and equations (1.7)--(1.8), (1.11), printed page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), printed page 6; Definition 1.6 and equation (1.30), printed page 13; equations (1.32), (1.34), printed page 14; Proposition 3.25 and equations (3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49; Proposition 5.18 and equations (5.70)--(5.82), printed pages 54--56; Propositions 6.1--6.3 and equations (6.1)--(6.5), printed page 61; final assembly, printed page 62 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound` | Preserves the common closed-time epsilon threshold and raw equation-(1.18) conclusion while replacing the explicit zero-boundary premise by a terminal `Proposition325LayerZeroTruncationMatch` and terminal complete `Proposition325LayerZeroCumulantExpansionBound` on the same common context.  The new zero branch projects only equation (3.15) and the zero-layer clause of equation (3.18) from the neutral view. |
+
+The fixed dimension, layer count, positive horizon, beta, real Maxwellian
+amplitude, `Cstar 14`, and all six structural hypotheses precede the positive
+epsilon threshold.  The initial density, solution, original flow,
+paper-solution proof, epsilon, family, analytic package, both terminal
+premises, particle number, and real time follow it.
+
+The proof obtains the terminal neutral consumer view from
+`inputs.mainEstimates`.  It applies the exact whole-aggregate equivalence only
+in its `.2` direction, transports the resulting zero boundary through the
+stored epsilon and initial-density identities, and invokes the common
+closed-time theorem forward.  Its conclusion uses the literal real interval
+`Icc (0 : ℝ) T`, time carrier `t.toNNReal`, generated original evolution,
+unchanged solution, and exponent `paperThetaZero d / 2`.
+
+The positive branch inherits the complete Proposition-3.25 source map; the
+new zero step uses no equation-(3.17) clause or positive-layer part of
+equation (3.18).  Proposition 5.18 remains unproved: the complete aggregate
+bound is an explicit premise, as is the exact-versus-truncated correlation
+match.  The theorem constructs no family, analytic estimate, hierarchy,
+interval subdivision, actual Maxwellian constant, legacy package, reverse
+representation, Formulae reconstruction, component bound, or Theorem 1.
+
+The source is frozen at SHA-256
+`8c53cda3e6d0c211687d8b2cd0ea0d985fd01d2a737ccb15d31e329a3c495a0e`
+(125 lines, 6705 bytes, ten lexical imports, one public declaration, no
+private declaration).  Strict trust-zero source, target, API, allowed-axiom,
+dependency, hygiene, production-byte, and independent owner audits passed.
+
+Clean verified predecessor
+`433ea2fa5c4d57f97d122843f8e40df242d6ece6` has actual counts 9,482 build
+jobs, 826 umbrella modules, 827 trust files, an 826-module/1,689-edge DAG,
+5,222 axiom declarations, 7,375 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact nine-path static integration projects
+9,483 build jobs, 827 umbrella modules, 828 trust files, an
+827-module/1,699-edge DAG, 5,223 axiom declarations, 7,376 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
