@@ -15,23 +15,23 @@ its older example.
 ### Current checkpoint and verification status
 
 This exact-eight-path verified integration descends directly from clean
-verified predecessor `086decdc412d30260f1f575095a9e4e24d2890a8`.  It
-lowers one existing fixed-`N` coefficient owner to representation-neutral
-initial data, appends two public declarations to both registries, and updates
-the five English ledgers.  `Boltzmann.lean` is unchanged.  Strict trust-zero
-source, target, direct-downstream, API, allowed-axiom, dependency, and hygiene
-checks, followed by independent final-byte source and dirty-static audits,
-passed before the root-owned unique full verification on the exact staged
-index.
+verified predecessor `2d17e9181aa8b7c4d6d9a1d3f08b78a2a1bc57da`.  It
+lowers the existing fixed-`N` coefficient summability owner to
+representation-neutral initial data, appends two public declarations to both
+registries, and updates the five English ledgers.  `Boltzmann.lean` is
+unchanged.  Strict trust-zero source, target, direct-downstream, API,
+allowed-axiom, private-negative, dependency, trust, layer, and hygiene checks,
+followed by independent final-byte source and dirty-static audits, passed
+before the root-owned unique full verification on the exact staged index.
 
 The predecessor's authoritative counts are 9,485 build jobs, 829 umbrella
-modules, 830 trust files, an 829-module/1,730-internal-edge import DAG, 5,231
+modules, 830 trust files, an 829-module/1,731-internal-edge import DAG, 5,233
 axiom declarations using only `Classical.choice`, `Quot.sound`, and `propext`,
-7,384 blueprint declarations, English 16, and links 16 files/11 local links.
+7,386 blueprint declarations, English 16, and links 16 files/11 local links.
 The root-owned unique full verification on the exact staged eight-path index
 passed with 9,485 build jobs, 829 umbrella modules, 830 trust files, an
-829-module/1,731-internal-edge DAG, 5,233 axiom declarations using only
-`Classical.choice`, `Quot.sound`, and `propext`, 7,386 blueprint declarations,
+829-module/1,733-internal-edge import DAG, 5,235 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,388 blueprint declarations,
 English 16, and links 16 files/11 local links.  Gate 9 skipped as expected
 because `Boltzmann/Examples.lean` is absent, and generated/dependency gate 10
 was clean.  After that unique run, only this handoff was actualized and
@@ -39,48 +39,45 @@ restaged; no Lean or full verification was rerun.  Only the permitted
 post-actualization umbrella, English, and documentation-link checks were
 rerun, and all three passed.
 
-### Current representation-neutral fixed-`N` coefficient frontier
+### Current representation-neutral fixed-`N` summability frontier
 
-`Boltzmann/Estimates/Proposition518Equation579FixedNRealCoefficient.lean` is
-frozen at SHA-256
-`847bc45dfe361f892d039e71fe583a276c66c597ec20158b6aa25e3b3cf2ada5`
-(617 lines, 28689 bytes, three lexical direct-owner imports, nine public
-declarations, and thirteen private declarations).  The seven pre-existing
-public declarations retain their order and signatures.  In particular, the
-legacy `equation579FixedNRealCoefficient_nonnegative` and
-`ofReal_equation579FixedNRealCoefficient` signatures are byte-identical to
-the predecessor; their bodies now project only `h316.1` into the neutral core.
+`Boltzmann/Estimates/Proposition518Equation579FixedNRealCoefficientSummability.lean`
+is frozen at SHA-256
+`b778693f67f48ad4b8905eb5fecc6a957f4c85768f85816c30a89d938d44518e`
+(505 lines, 23549 bytes, three lexical direct-owner imports, seven public
+declarations, and five private declarations).  The five pre-existing public
+declarations retain their relative order and byte-identical signatures.  In
+their proof bodies every legacy equation-(3.16) premise is used only through
+the forward projection `h316.1` into neutral public or private seams.
 
-The two new public declarations, appended in source order, are
-`Boltzmann.Estimates.equation579FixedNRealCoefficient_nonnegative_of_initialApproximation`
+The two new public declarations, registered in mutual source order, are
+`Boltzmann.Estimates.summable_equation579FixedNRealCoefficient_of_initialApproximation`
 and
-`Boltzmann.Estimates.ofReal_equation579FixedNRealCoefficient_of_initialApproximation`.
+`Boltzmann.Estimates.tsum_equation579FixedNRealCoefficient_eq_toReal_ambientSeries_of_initialApproximation`.
 They require only `Proposition325InitialApproximation data`, followed by the
-literal independent carriers `H`, `n`, `H1`, and ambient configuration `z`.
-They preserve the native partition normalization, inverse factorial,
-activity power, external factor, and tail integral exactly.  The private
-coefficient-to-initial-density helper is likewise lowered to the same neutral
-initial-approximation clause.  Every legacy endpoint delegates only in the
-forward legacy-to-neutral direction; no neutral clause reconstructs the
-legacy equation-(3.16) bundle.
+literal independent tensor carrier `H`, retained carrier `H1`, and full
+ambient configuration `z`.  The first is pointwise summability over the tail
+number `n`; the second preserves the whole native initial-density tensor times
+ambient coverage series under one final `toReal`, at the same epsilon.  The
+neutral private factorial majorant and `ofReal`-`tsum` identity remain private.
 
-The exact paper map is the initial-value clause of Proposition 3.25,
-equation (3.16), printed page 34, together with the fixed-`N` partition sector
-in equation (5.74), the tensor/normalization/external/tail factors in equation
-(5.75), and the common coefficient in equation (5.79), all printed page 55.
-The neutral fixed-`N` consequences are Lean-derived and are not printed
-verbatim in the paper.
+The exact paper map is only the initial-value clause of Proposition 3.25
+equation (3.16), printed page 34, and equations (5.74), (5.75), and (5.79),
+printed page 55.  These fix the sector, separated factors, and
+particle-number sum.  The new consequences are Lean-derived and not printed
+verbatim.
 
-This checkpoint does not construct the equation-(5.79) classes or integrals,
-does not recover the full equation-(3.16) representation, and does not infer
-any summand from an aggregate equality.  It proves no summability, `n`-series
-identity, sum-integral interchange, equation (5.80), printed equation (5.81),
-complete equation (5.82), Proposition 5.18, `B0`, zero- or closed-time bound,
-or Theorem 1.  The next dependency-honest checkpoint lowers
-`Proposition518Equation579FixedNRealCoefficientSummability.lean` to the same
-neutral initial-approximation clause while preserving its five existing
-public signatures and exposing only the neutral pointwise summability and
-`tsum`-to-ambient-series endpoints.
+This checkpoint supplies no uniform bound in `H`, `H1`, or `z`, ambient
+measurability, joint integrability, sum-integral interchange, signed full
+equation (5.79), equation (5.80), printed equation (5.81), complete equation
+(5.82), Proposition 5.18, `B0`, or Theorem 1.  It reconstructs no legacy
+package, proves no reverse representation bridge, and extracts no termwise
+fact from an aggregate identity.  The next dependency-honest checkpoint is
+`Proposition518Equation579LayerZeroAggregateFiniteAlgebra.lean`: lower only
+its private tensor-times-ambient helper and whole self-ambient finite
+aggregate equality to `Proposition325InitialApproximation`, retain the old
+endpoint as an `h316.1` wrapper, and make no individual-`H0` equality or raw
+representation construction claim.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

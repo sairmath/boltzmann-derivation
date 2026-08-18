@@ -9624,6 +9624,66 @@ declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.  The next frozen
 dependency should be the representation-neutral fixed-N summability layer.
 
+## Representation-neutral fixed-N summability statement freeze
+
+Two public statements are added to
+`Boltzmann/Estimates/Proposition518Equation579FixedNRealCoefficientSummability.lean`
+in this mutual source order:
+
+1. `Boltzmann.Estimates.summable_equation579FixedNRealCoefficient_of_initialApproximation`;
+2. `Boltzmann.Estimates.tsum_equation579FixedNRealCoefficient_eq_toReal_ambientSeries_of_initialApproximation`.
+
+Each first quantifies implicit `d`, `s`, Proposition-3.25 parameters, and
+dependent data.  It then takes exactly
+`hinitial : Proposition325InitialApproximation data`, independent tensor
+carrier `H : PaperLabelSubset s`, retained carrier
+`H1 : PaperLabelSubset s`, and full ambient
+`z : PaperConfiguration d s`.  The first concludes summability of
+`fun n => equation579FixedNRealCoefficient data H n H1 z`.  The second gives
+the exact real equality between that `tsum` and `toReal` of the whole native
+initial-density tensor times
+`grandCanonicalWeightedEquation579PaperExternalCoverageSeries`, using the
+same `parameters.epsilon`.
+
+The five old public signatures are byte-identical and keep their relative
+source and registry order.  Their bodies now pass only `h316.1` to neutral
+public or private seams.  The neutral private factorial majorant and neutral
+private `ofReal`-`tsum` identity are not public declarations.  No class
+enumeration or integral realization occurs in either new statement.
+
+The exact paper map is Proposition 3.25 equation (3.16)'s initial-value
+clause, printed page 34, and equations (5.74), (5.75), and (5.79), printed
+page 55.  These supply the fixed sector, separated factors, and
+particle-number sum.  The two frozen consequences are Lean-derived and not
+printed verbatim.
+
+Neither statement supplies a uniform bound over `H`, `H1`, or `z`, ambient
+measurability, joint integrability, or a sum-integral interchange.  No signed
+full equation (5.79), equation (5.80), printed equation (5.81), complete
+equation (5.82), Proposition 5.18, `B0`, or Theorem 1 is frozen.  There is no
+legacy reconstruction, reverse representation bridge, or
+aggregate-to-termwise implication.
+
+Review evidence dated 2026-08-18 gives source SHA-256
+`b778693f67f48ad4b8905eb5fecc6a957f4c85768f85816c30a89d938d44518e`
+(505 lines, 23549 bytes, three lexical imports, seven public declarations,
+and five private declarations).  The old five public entries remain
+exact-once and unmoved.  The new two occur exact-once in both registries in
+their source order; all five private declarations remain absent.
+
+Clean verified predecessor
+`2d17e9181aa8b7c4d6d9a1d3f08b78a2a1bc57da` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,731-edge DAG,
+5,233 axiom declarations, 7,386 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact eight-path static integration projects
+9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,733-edge DAG, 5,235 axiom declarations, 7,388 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.  The next frozen
+dependency should be the one-way initial-approximation overload of
+`Proposition518Equation579LayerZeroAggregateFiniteAlgebra.lean`; it must not
+claim an individual-`H0` equality or a raw-representation construction.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

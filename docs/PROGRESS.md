@@ -19132,3 +19132,61 @@ The next strongest nonblocked checkpoint is the fixed-N coefficient
 summability owner.  Its new overloads must consume the neutral coefficient
 facts directly while its legacy signatures remain one-way `h316.1` wrappers;
 this layer cannot be skipped by manufacturing a complete equation (3.16).
+
+## Fixed-N coefficient summability now consumes only the initial approximation
+
+`Proposition518Equation579FixedNRealCoefficientSummability.lean` now exposes
+pointwise tail-particle summability directly from
+`Proposition325InitialApproximation data`.  Its neutral signature keeps the
+independent tensor carrier `H`, retained carrier `H1`, full ambient
+configuration `z`, and the exact `parameters.epsilon`.  A second neutral
+endpoint identifies the real coefficient `tsum` with `toReal` of the whole
+native initial-density tensor times the complete ambient coverage series;
+the native product is not split into separately clipped real factors.
+
+The five old public theorem signatures are byte-identical and retain their
+relative source and registry order.  Their bodies now use only the forward
+projection `h316.1` into the neutral summability, factorial-majorant, and
+native-sum seams.  The private coefficient-to-initial-density helper is also
+neutral, and the new private factorial-majorant and `ofReal`-`tsum` helpers
+remain unregistered.  The two new public declarations are appended to both
+registries in source order.
+
+The direct source is the initial-value clause of Proposition 3.25 equation
+(3.16), printed page 34; equation (5.74)'s fixed sector, equation (5.75)'s
+separated tensor, normalization, external, and tail factors, and equation
+(5.79)'s particle-number sum, all printed page 55.  The two neutral
+consequences are Lean-derived and not printed verbatim.
+
+The result is pointwise in `H`, `H1`, and `z`.  It supplies no uniform
+carrier bound, ambient measurability, joint integrability, or sum-integral
+interchange.  It does not construct the signed full equation (5.79), equation
+(5.80), printed equation (5.81), complete equation (5.82), Proposition 5.18,
+the missing `B0` estimate, or Theorem 1.  No full equation-(3.16) package is
+reconstructed or reversed, and no summand is extracted from an aggregate
+identity.
+
+The source is frozen at SHA-256
+`b778693f67f48ad4b8905eb5fecc6a957f4c85768f85816c30a89d938d44518e`
+(505 lines, 23549 bytes, three lexical direct-owner imports, seven public
+declarations, and five private declarations).  Strict source, target,
+direct-downstream, API, allowed-axiom, external-private, dependency, trust,
+layer, hygiene, and independent final-byte audits passed before static
+integration.
+
+Clean verified predecessor
+`2d17e9181aa8b7c4d6d9a1d3f08b78a2a1bc57da` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,731-edge DAG,
+5,233 axiom declarations, 7,386 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact eight-path static integration projects
+9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,733-edge DAG, 5,235 axiom declarations, 7,388 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
+The next nonblocked owner is
+`Proposition518Equation579LayerZeroAggregateFiniteAlgebra.lean`.  Its minimal
+neutral seam is the whole finite self-ambient aggregate equality from
+`Proposition325InitialApproximation`, with the established endpoint retained
+as an `h316.1` wrapper.  That step does not construct the raw representation,
+prove any individual-`H0` identity, or invert an aggregate equality.

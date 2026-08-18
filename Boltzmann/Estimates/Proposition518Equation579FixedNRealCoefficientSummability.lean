@@ -1,4 +1,6 @@
 import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficient
+import Boltzmann.Molecule.Proposition325InitialDensityBridge
+import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Pointwise particle-number summability for the equation-(5.79) coefficient
@@ -9,9 +11,15 @@ coefficient: the independent retained tensor on `H`, the true partition,
 factorial, and Boltzmann--Grad activity normalization, the full ambient
 external factor, and the literal tail coverage integral over the nonoverlap
 domain.  This module proves that those real coefficients are summable in
-`n` for every fixed `H`, `H1`, and full ambient configuration `z`,
-conditional on the equation-(3.16) initial-density representation from
-printed page 34.
+`n` for every fixed `H`, `H1`, and full ambient configuration `z`.
+The only Proposition 3.25 input used by the proof is the initial-value
+clause of equation (3.16), printed page 34.  The representation-neutral
+endpoints therefore consume `Proposition325InitialApproximation` directly.
+The five established equation-(3.16) endpoints retain their complete
+signatures and pass only `h316.1` to the neutral cores.
+The sector weight, separated factors, and resulting particle-number sum are
+the expressions in equations (5.74), (5.75), and (5.79), all printed on
+page 55.
 
 The proof first bounds the literal tail coverage integral by the unit mass
 of the normalized finite-product density.  This gives the termwise real
@@ -31,6 +39,12 @@ native initial-density tensor times
 only countable-sum algebra on the already defined sector integrals; it does
 not interchange a sum and an integral.  The real companion deliberately
 takes `toReal` of that complete native product as a whole.
+
+The three direct imports record the owners of the fixed-`n` coefficient,
+the exact initial-density rewrite, and the representation-neutral premise
+type.  No full Proposition 3.25 formula package is reconstructed, no
+equivalence or reverse bridge is asserted, and no termwise conclusion is
+inferred from an aggregate identity.
 
 All statements are pointwise in `z`.  They prove no ambient measurability,
 joint integrability, dominated-convergence boundary, or sum--integral
@@ -55,6 +69,7 @@ open scoped ENNReal BigOperators
 noncomputable section
 
 set_option autoImplicit false
+set_option warningAsError true
 
 private theorem retainedTailCoverageIndicator_le_one
     {d : ℕ} {P Q : Type*} [Fintype P] [Fintype Q]
@@ -120,10 +135,7 @@ private theorem equation579FixedNTailCoverageIntegral_le_one
 private theorem equation579FixedNRealCoefficient_eq_initialDensity
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals)
+    (hinitial : Proposition325InitialApproximation data)
     (H : PaperLabelSubset s) (n : ℕ)
     (H1 : PaperLabelSubset s)
     (z : PaperConfiguration d s) :
@@ -141,16 +153,15 @@ private theorem equation579FixedNRealCoefficient_eq_initialDensity
   unfold equation579FixedNRealCoefficient
   congr 4
   funext label
-  exact (initialOneParticleDensity_toReal_eq_fA_zero
-    h316 (restrictPaperConfiguration H z label)).symm
+  exact
+    (initialOneParticleDensity_toReal_eq_fA_zero_of_initialApproximation
+      hinitial (restrictPaperConfiguration H z label)).symm
 
-theorem equation579FixedNRealCoefficient_le_factorialMajorant
+private theorem
+    equation579FixedNRealCoefficient_le_factorialMajorant_of_initialApproximation
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals)
+    (hinitial : Proposition325InitialApproximation data)
     (H : PaperLabelSubset s) (H1 : PaperLabelSubset s)
     (z : PaperConfiguration d s) (n : ℕ) :
     equation579FixedNRealCoefficient data H n H1 z ≤
@@ -164,7 +175,7 @@ theorem equation579FixedNRealCoefficient_le_factorialMajorant
       ((boltzmannGradActivity d parameters.epsilon).toReal ^ n /
         (n.factorial : ℝ)) := by
   rw [equation579FixedNRealCoefficient_eq_initialDensity
-    h316 H n H1 z]
+    hinitial H n H1 z]
   have htail :
       (equation579FixedNTailCoverageIntegral
         (n := n) H1 z parameters.epsilon
@@ -217,13 +228,35 @@ theorem equation579FixedNRealCoefficient_le_factorialMajorant
       rw [equation579FixedNRealGrandCanonicalWeight_eq]
       ring
 
-theorem summable_equation579FixedNRealCoefficient
+theorem equation579FixedNRealCoefficient_le_factorialMajorant
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
     {classes : Proposition325ClassEnumerations parameters}
     {integrals : Proposition325IntegralRealizations d parameters data.fA
       classes}
     (h316 : Proposition325Equation316 data classes integrals)
+    (H : PaperLabelSubset s) (H1 : PaperLabelSubset s)
+    (z : PaperConfiguration d s) (n : ℕ) :
+    equation579FixedNRealCoefficient data H n H1 z ≤
+      ((∏ label : {label : ℕ // label ∈ H.1},
+          (data.initialOneParticleDensity
+            (restrictPaperConfiguration H z label)).toReal) *
+        (grandCanonicalPartitionFunction d parameters.epsilon
+          data.initialOneParticleDensity).toReal⁻¹ *
+        (equation579PaperExternalIndicator
+          H1 z parameters.epsilon).toReal) *
+      ((boltzmannGradActivity d parameters.epsilon).toReal ^ n /
+        (n.factorial : ℝ)) := by
+  exact
+    equation579FixedNRealCoefficient_le_factorialMajorant_of_initialApproximation
+      h316.1 H H1 z n
+
+/-- The representation-neutral summability core retains the exact tensor,
+retained-subset, and full ambient-configuration carriers. -/
+theorem summable_equation579FixedNRealCoefficient_of_initialApproximation
+    {d s : ℕ} {parameters : Proposition325Parameters}
+    {data : Proposition325Dependencies d parameters}
+    (hinitial : Proposition325InitialApproximation data)
     (H : PaperLabelSubset s) (H1 : PaperLabelSubset s)
     (z : PaperConfiguration d s) :
     Summable (fun n : ℕ ↦
@@ -243,20 +276,34 @@ theorem summable_equation579FixedNRealCoefficient
     (Real.summable_pow_div_factorial
       (boltzmannGradActivity d parameters.epsilon).toReal).mul_left prefactor
   apply Summable.of_nonneg_of_le
-    (fun n ↦ equation579FixedNRealCoefficient_nonnegative
-      h316 H n H1 z)
+    (fun n ↦
+      equation579FixedNRealCoefficient_nonnegative_of_initialApproximation
+        hinitial H n H1 z)
     (fun n ↦ ?_) hmajorant
   simpa only [prefactor] using
-    equation579FixedNRealCoefficient_le_factorialMajorant
-      h316 H H1 z n
+    equation579FixedNRealCoefficient_le_factorialMajorant_of_initialApproximation
+      hinitial H H1 z n
 
-theorem ofReal_tsum_equation579FixedNRealCoefficient
+theorem summable_equation579FixedNRealCoefficient
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
     {classes : Proposition325ClassEnumerations parameters}
     {integrals : Proposition325IntegralRealizations d parameters data.fA
       classes}
     (h316 : Proposition325Equation316 data classes integrals)
+    (H : PaperLabelSubset s) (H1 : PaperLabelSubset s)
+    (z : PaperConfiguration d s) :
+    Summable (fun n : ℕ ↦
+      equation579FixedNRealCoefficient data H n H1 z) := by
+  exact
+    summable_equation579FixedNRealCoefficient_of_initialApproximation
+      h316.1 H H1 z
+
+private theorem
+    ofReal_tsum_equation579FixedNRealCoefficient_of_initialApproximation
+    {d s : ℕ} {parameters : Proposition325Parameters}
+    {data : Proposition325Dependencies d parameters}
+    (hinitial : Proposition325InitialApproximation data)
     (H : PaperLabelSubset s) (H1 : PaperLabelSubset s)
     (z : PaperConfiguration d s) :
     ENNReal.ofReal
@@ -285,10 +332,11 @@ theorem ofReal_tsum_equation579FixedNRealCoefficient
           ENNReal.ofReal
             (equation579FixedNRealCoefficient data H n H1 z) :=
       ENNReal.ofReal_tsum_of_nonneg
-        (fun n ↦ equation579FixedNRealCoefficient_nonnegative
-          h316 H n H1 z)
-        (summable_equation579FixedNRealCoefficient
-          h316 H H1 z)
+        (fun n ↦
+          equation579FixedNRealCoefficient_nonnegative_of_initialApproximation
+            hinitial H n H1 z)
+        (summable_equation579FixedNRealCoefficient_of_initialApproximation
+          hinitial H H1 z)
     _ = ∑' n : ℕ,
         tensor *
           (partitionInverse * inverseFactorial n *
@@ -297,7 +345,8 @@ theorem ofReal_tsum_equation579FixedNRealCoefficient
       apply tsum_congr
       intro n
       simpa only [tensor, partitionInverse, external, tail] using
-        ofReal_equation579FixedNRealCoefficient h316 H n H1 z
+        ofReal_equation579FixedNRealCoefficient_of_initialApproximation
+          hinitial H n H1 z
     _ = ∑' n : ℕ,
         (tensor * external * partitionInverse) *
           (inverseFactorial n *
@@ -305,6 +354,7 @@ theorem ofReal_tsum_equation579FixedNRealCoefficient
       apply tsum_congr
       intro n
       ac_rfl
+
     _ = (tensor * external * partitionInverse) *
         ∑' n : ℕ, inverseFactorial n *
           (boltzmannGradActivity d parameters.epsilon ^ n * tail n) :=
@@ -324,6 +374,51 @@ theorem ofReal_tsum_equation579FixedNRealCoefficient
               (boltzmannGradActivity d parameters.epsilon ^ n * tail n)))
       ac_rfl
 
+theorem ofReal_tsum_equation579FixedNRealCoefficient
+    {d s : ℕ} {parameters : Proposition325Parameters}
+    {data : Proposition325Dependencies d parameters}
+    {classes : Proposition325ClassEnumerations parameters}
+    {integrals : Proposition325IntegralRealizations d parameters data.fA
+      classes}
+    (h316 : Proposition325Equation316 data classes integrals)
+    (H : PaperLabelSubset s) (H1 : PaperLabelSubset s)
+    (z : PaperConfiguration d s) :
+    ENNReal.ofReal
+        (∑' n : ℕ, equation579FixedNRealCoefficient data H n H1 z) =
+      (∏ label : {label : ℕ // label ∈ H.1},
+          data.initialOneParticleDensity
+            (restrictPaperConfiguration H z label)) *
+        grandCanonicalWeightedEquation579PaperExternalCoverageSeries
+          H1 z parameters.epsilon data.initialOneParticleDensity := by
+  exact
+    ofReal_tsum_equation579FixedNRealCoefficient_of_initialApproximation
+      h316.1 H H1 z
+
+/-- The representation-neutral real companion transports the complete native
+product through `toReal` as a whole. -/
+theorem
+    tsum_equation579FixedNRealCoefficient_eq_toReal_ambientSeries_of_initialApproximation
+    {d s : ℕ} {parameters : Proposition325Parameters}
+    {data : Proposition325Dependencies d parameters}
+    (hinitial : Proposition325InitialApproximation data)
+    (H : PaperLabelSubset s) (H1 : PaperLabelSubset s)
+    (z : PaperConfiguration d s) :
+    (∑' n : ℕ, equation579FixedNRealCoefficient data H n H1 z) =
+      ((∏ label : {label : ℕ // label ∈ H.1},
+          data.initialOneParticleDensity
+            (restrictPaperConfiguration H z label)) *
+        grandCanonicalWeightedEquation579PaperExternalCoverageSeries
+          H1 z parameters.epsilon data.initialOneParticleDensity).toReal := by
+  have hnonnegative : 0 ≤
+      ∑' n : ℕ, equation579FixedNRealCoefficient data H n H1 z :=
+    tsum_nonneg fun n ↦
+      equation579FixedNRealCoefficient_nonnegative_of_initialApproximation
+        hinitial H n H1 z
+  have h := congrArg ENNReal.toReal
+    (ofReal_tsum_equation579FixedNRealCoefficient_of_initialApproximation
+      hinitial H H1 z)
+  simpa only [ENNReal.toReal_ofReal hnonnegative] using h
+
 theorem tsum_equation579FixedNRealCoefficient_eq_toReal_ambientSeries
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
@@ -339,14 +434,9 @@ theorem tsum_equation579FixedNRealCoefficient_eq_toReal_ambientSeries
             (restrictPaperConfiguration H z label)) *
         grandCanonicalWeightedEquation579PaperExternalCoverageSeries
           H1 z parameters.epsilon data.initialOneParticleDensity).toReal := by
-  have hnonnegative : 0 ≤
-      ∑' n : ℕ, equation579FixedNRealCoefficient data H n H1 z :=
-    tsum_nonneg fun n ↦ equation579FixedNRealCoefficient_nonnegative
-      h316 H n H1 z
-  have h := congrArg ENNReal.toReal
-    (ofReal_tsum_equation579FixedNRealCoefficient
-      h316 H H1 z)
-  simpa only [ENNReal.toReal_ofReal hnonnegative] using h
+  exact
+    tsum_equation579FixedNRealCoefficient_eq_toReal_ambientSeries_of_initialApproximation
+      h316.1 H H1 z
 
 theorem tsum_equation579FixedNRealCoefficient_le_expMajorant
     {d s : ℕ} {parameters : Proposition325Parameters}
@@ -374,8 +464,9 @@ theorem tsum_equation579FixedNRealCoefficient_le_expMajorant
         data.initialOneParticleDensity).toReal⁻¹ *
       (equation579PaperExternalIndicator
         H1 z parameters.epsilon).toReal
-  have hcoeff := summable_equation579FixedNRealCoefficient
-    h316 H H1 z
+  have hcoeff :=
+    summable_equation579FixedNRealCoefficient_of_initialApproximation
+      h316.1 H H1 z
   have hmajorant : Summable (fun n : ℕ ↦
       prefactor *
         ((boltzmannGradActivity d parameters.epsilon).toReal ^ n /
@@ -390,8 +481,8 @@ theorem tsum_equation579FixedNRealCoefficient_le_expMajorant
       exact hcoeff.tsum_le_tsum
         (fun n ↦ by
           simpa only [prefactor] using
-            equation579FixedNRealCoefficient_le_factorialMajorant
-              h316 H H1 z n)
+            equation579FixedNRealCoefficient_le_factorialMajorant_of_initialApproximation
+              h316.1 H H1 z n)
         hmajorant
     _ = prefactor *
         (∑' n : ℕ,
