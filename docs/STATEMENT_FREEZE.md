@@ -9449,6 +9449,68 @@ the literal excluded-overlap term and finite two-term absorption.  The
 terminal truncation match and zero-boundary construction remain independent;
 neither follows from the supplied whole raw aggregate.
 
+## Representation-neutral raw aggregate boundary freeze
+
+Four public declarations are frozen in exact source order:
+
+- `Boltzmann.Main.layerZeroCumulantExpansionBoundaryIntegral_le_gap_add_excludedOverlap_of_initialApproximation`;
+- `Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_initialApproximation_of_rawAggregate_of_aeSpatialDensityBound_fixedScales`;
+- `Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_representationNeutralConsumerView_of_rawAggregate_of_aeSpatialDensityBound_fixedScales`;
+- `Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_commonContext_of_rawAggregate_of_aeSpatialDensityBound_fixedScales`.
+
+The first theorem takes only `Proposition325InitialApproximation data` and
+keeps the literal configuration carrier, complete real aggregate,
+`ENNReal.ofReal` embedding, nonoverlap comparison, paper-configuration gap
+norm, and hard-core complement integral.  Its proof does not assume the
+aggregate nonnegative: it proves by cases that clipping a negative real value
+to zero cannot enlarge the distance to a nonnegative product density.
+
+The minimal threshold theorem fixes `d`, `L`, finite `rho`, `2 <= d`, and
+`rho != top` before choosing `epsilon0`.  Parameters, dimension and layer
+equalities, epsilon bound, data, initial approximation, supplied whole raw
+representation, and initial `AESpatialDensityBound` follow the threshold in
+that order.  A common midpoint exponent controls both the aggregate gap and
+literal excluded-overlap term; a `Fin 2` absorption uses the same epsilon in
+both entries and concludes the exact `paperTheta d` bound.
+
+The third theorem replaces only the initial approximation by a
+`Proposition325RepresentationNeutralConsumerView`.  The fourth quantifies a
+`MainEstimateCommonContext`, its layer-count equality and epsilon bound, then
+the representation-neutral main estimates, whole raw representation, and
+density bound.  It projects only
+`estimates.proposition325.initialApproximation` and keeps every other premise
+and conclusion unchanged.
+
+The paper map is equation (1.18), printed page 6; equations (1.32), (1.34),
+printed page 14; equation (3.15) and the initial-value clause of equation
+(3.16), printed page 34; equation (5.70), printed page 54; equations
+(5.74)--(5.80), printed page 55; the corrected derived route toward equations
+(5.81)--(5.82), printed page 56; and Step 5 on printed page 62.  The threshold
+and structural bridge are derived and not printed verbatim.
+
+No declaration uses the zero-layer clause of equation (3.18), a zero-error
+premise, or a truncation match.  The whole raw representation and density
+bound remain inputs.  No initial law, flow, common family, raw representation,
+density bound, legacy package, reverse map, termwise identity, printed
+equation (5.81), complete equation (5.82), `B0` estimate, Proposition 5.18,
+or Theorem 1 is produced.
+
+Review evidence dated 2026-08-18 gives source SHA-256
+`aafc585995cd5ca2a35373b9ec8f5a11c114fc6d8cff3ce147b13ac65587358c`
+(432 lines, 21619 bytes, fourteen lexical imports, four public declarations,
+seven private declarations).  The four public declarations are registered
+exact-once in source order; all private helpers remain absent.
+
+Clean verified predecessor
+`99bf983490649aeb95468f748eaa97b85e444134` has actual counts 9,483 build
+jobs, 827 umbrella modules, 828 trust files, an 827-module/1,704-edge DAG,
+5,226 axiom declarations, 7,379 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact nine-path static integration projects
+9,484 build jobs, 828 umbrella modules, 829 trust files, an
+828-module/1,718-edge DAG, 5,230 axiom declarations, 7,383 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
