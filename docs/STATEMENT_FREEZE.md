@@ -8356,6 +8356,66 @@ an 813-module/1,577-edge DAG, 5,195 axiom declarations, 7,348 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
 
+## Common Step-2 fixed-scale threshold freeze
+
+The frozen source is
+`Boltzmann/Estimates/PageSixtyTwoCommonStepTwoFixedScales.lean`.  Its six
+lexical direct-owner imports are
+`Boltzmann.Estimates.PageSixtyTwoCommonStepTwoLogRate`,
+`Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+`Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates`,
+`Boltzmann.Molecule.AssociatedTransport`, and
+`Boltzmann.Molecule.CumulantFormula`.  Its public declarations, in source
+order, are
+
+- `Boltzmann.Estimates.exists_pos_commonStepTwoClosureAtRate_boundedWidth`;
+- `Boltzmann.Estimates.exists_pos_commonStepTwoClosureAtRate_fixedScales`.
+
+The bounded-width statement freezes `d`, `L`, `tauMax`, and `rho`, with
+`2 <= d`, `1 <= L`, and a positive `tauMax < 1`, before asserting the
+existence of a positive epsilon threshold.  That threshold precedes the
+quantified `MainEstimateCommonContext`; the context must have layer count
+`L`, actual positive width at most `tauMax`, and epsilon at most the
+threshold.  The fixed-scale statement is the forward specialization with
+context width equal to the fixed positive width.  Both conclusions preserve
+the same context epsilon and arbitrary real `rho`; neither statement assumes
+that `rho` is positive.
+
+This is the fixed-hierarchy common-context boundary for Definition 1.6 and
+equation (1.32), equations (3.18)--(3.19) on printed page 34, Proposition 6.2
+and equation (6.4) on printed page 61, and Step 2 on printed page 62.  The
+statements preserve `Finset.Icc 1 L`, `Finset.Icc (k + 1) L`,
+`tau^(Lambda_k / 10)`, the equation-(3.19) factor `2`, and the supplied
+context's full `A_terminal_spec`.  The proof specifically uses only its
+strict successor upper-bound consequence `|log epsilon| < A_L + 1`; it does
+not replace the natural terminal cap by the real quantity `|log epsilon|` or
+adopt the shortened page-62 display.
+
+No numerical interpretation of (1.33), hierarchy/context/width
+construction, proof of `tau = t_fin / L`, derived upper-width condition,
+across-epsilon context family, Steps-3--5 closure, threshold combination, or
+rate allocation is frozen.  No legacy wrapper, reverse representation,
+enumeration, Formulae package, aggregate-to-termwise implication,
+high-dimensional remainder estimate, Proposition 5.18 result, uniform-time
+theorem, or Theorem 1 result is asserted.
+
+Review evidence dated 2026-08-18 is SHA-256
+`450756ba2b2e62a482092887bc85a288884fe26d09c757769405e0f39a2bd0d0`.
+The source has 539 lines and 23683 bytes, six imports, two public theorems,
+and six private helpers.  Source-local and independent final-byte audits
+passed.  Both public names enter each registry exactly once in source order;
+all private helpers enter neither.
+
+Clean verified predecessor `d78c066fa8d0d5a022bc69d2314695c7bdb17da6` has
+actual counts 9,469 build jobs, 813 umbrella modules, 814 trust files, an
+813-module/1,577-edge import DAG, 5,195 axiom declarations, 7,348 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,470 build jobs, 814 umbrella modules, 815 trust
+files, an 814-module/1,583-edge DAG, 5,197 axiom declarations, 7,350
+blueprint declarations, English 16, and links 16 files/11 local links.
+These values remain pending until root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

@@ -6,6 +6,7 @@ import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
 import Boltzmann.Estimates.PageSixtyTwoCommonRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoCommonRemainderL1Boundary
+import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoFixedScales
 import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoLogRate
 import Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate
 import Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate
@@ -5565,3 +5566,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.commonFinalStepFiveBudget_legacy_eq
 #print axioms Boltzmann.Estimates.commonStepTwoPointwiseThresholdAtRate_of_log
 #print axioms Boltzmann.Estimates.commonStepTwoClosureAtRate_of_log
+#print axioms Boltzmann.Estimates.exists_pos_commonStepTwoClosureAtRate_boundedWidth
+#print axioms Boltzmann.Estimates.exists_pos_commonStepTwoClosureAtRate_fixedScales

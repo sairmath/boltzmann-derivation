@@ -18046,3 +18046,52 @@ nine-path static integration projects 9,469 build jobs, 813 umbrella modules,
 7,348 blueprint declarations, English 16, and links 16 files/11 local links.
 These current values remain pending until the root-owned staged full
 verification.
+
+## 2026-08-18: realize the common Step-2 logarithmic premise at fixed scales
+
+Added `PageSixtyTwoCommonStepTwoFixedScales.lean`.  The bounded-width public
+endpoint fixes `d`, `L`, an upper positive layer width below one, and an
+arbitrary real `rho`, then chooses a positive epsilon threshold before the
+common context and its epsilon vary.  A supplied context must have dimension
+`d`, layer count exactly `L`, actual positive width no larger than the fixed
+upper width, and epsilon no larger than the threshold.  The second public
+endpoint specializes this result to equality with one fixed positive width.
+
+The implementation mechanically transports the established fixed-scale
+argument to `MainEstimateCommonContext`.  It uses Definition 1.6 and equation
+(1.32).  The supplied parameter record retains the full `A_terminal_spec`,
+while this proof specifically uses only its strict successor upper-bound
+consequence `|log epsilon| < A_L + 1`.  It preserves
+equations (3.18)--(3.19) on printed page 34, equation (6.4) in Proposition
+6.2 on printed page 61, and Step 2 on printed page 62.  The exact carriers
+remain `Finset.Icc 1 L` and `Finset.Icc (k + 1) L`; the source remains
+`tau^(Lambda_k / 10)`; and the equation-(3.19) exponent retains its factor
+`2`.  The page-62 shorthand beginning at layer zero and omitting that factor
+is not substituted for the proved recursion.  The result is all-dimensional
+under `2 <= d`, and `rho` remains algebraically arbitrary.
+
+The source does not numerically interpret (1.33), choose the hierarchy or a
+context, prove `tau = t_fin / L`, derive the upper-width premise, vary one
+fixed width with epsilon, or construct an across-epsilon context family.  It
+does not close Steps 3--5, combine thresholds, construct a rate allocation,
+or provide a legacy wrapper, reverse representation, enumeration, Formulae
+package, high-dimensional remainder estimate, Proposition 5.18 result,
+uniform-time theorem, or Theorem 1 conclusion.  No aggregate closure is
+inverted into a termwise estimate.
+
+The source is frozen at SHA-256
+`450756ba2b2e62a482092887bc85a288884fe26d09c757769405e0f39a2bd0d0`
+(539 lines, 23683 bytes, six lexical direct-owner imports, two public
+theorems, six private helpers).  Source-local and independent final-byte
+audits passed.  The two public names enter both registries exactly once in
+source order, and all six private helpers are excluded.
+
+Clean verified predecessor `d78c066fa8d0d5a022bc69d2314695c7bdb17da6` has
+actual counts 9,469 build jobs, 813 umbrella modules, 814 trust files, an
+813-module/1,577-edge import DAG, 5,195 axiom declarations, 7,348 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+nine-path static integration projects 9,470 build jobs, 814 umbrella
+modules, 815 trust files, an 814-module/1,583-edge DAG, 5,197 axiom
+declarations, 7,350 blueprint declarations, English 16, and links 16
+files/11 local links.  These current values remain pending until the
+root-owned staged full verification.

@@ -5,7 +5,7 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## 0. Current superseding update (2026-08-17)
+## 0. Current superseding update (2026-08-18)
 
 This section supersedes every later checkpoint description.  Sections 0A and
 1--9 remain historical records.  Section 2 remains binding, and Section 10
@@ -15,21 +15,21 @@ its older example.
 ### Current checkpoint and verification status
 
 The current exact-nine-path staged checkpoint descends directly from clean
-verified predecessor `8a8464487cdd6696b1cb604e612d6ba07920427f`.  It adds one
-frozen common logarithmic-rate source, one lexical umbrella and axiom-audit
+verified predecessor `d78c066fa8d0d5a022bc69d2314695c7bdb17da6`.  It adds
+one frozen common fixed-scale source, one lexical umbrella and axiom-audit
 import, two public declarations once in each registry, and updates the five
-English ledgers.  Its one private helper is absent from both registries.
+English ledgers.  Its six private helpers are absent from both registries.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,469 build jobs;
-- 813 generated umbrella modules and 814 trust-audited Lean files;
-- an 813-module/1,577-internal-edge import DAG;
-- 5,195 axiom-audited declarations using only `Classical.choice`,
+- 9,470 build jobs;
+- 814 generated umbrella modules and 815 trust-audited Lean files;
+- an 814-module/1,583-internal-edge import DAG;
+- 5,197 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,348 blueprint declarations;
-- the English check on 16 files; and
+- 7,350 blueprint declarations;
+- the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent; and
 - a clean generated/dependency gate 10.
@@ -41,31 +41,43 @@ only this handoff section was actualized and restaged; only the generated
 umbrella, English-documentation, and documentation-link checks may be rerun
 as post-actualization static confirmation before the final staged audit.
 
-### Current common Step-2 logarithmic-rate frontier
+### Current common Step-2 fixed-scale frontier
 
 The authoritative source is
-`Boltzmann/Estimates/PageSixtyTwoCommonStepTwoLogRate.lean`, SHA-256
-`4c4e33e69ffbeb35a6051330c31a18448a1b96566858ccb32c2a5de8cb10007e`,
-145 lines and 6414 bytes.  It has four lexical direct-owner imports, two
-public theorems, and one private exponential/logarithmic helper.
+`Boltzmann/Estimates/PageSixtyTwoCommonStepTwoFixedScales.lean`, SHA-256
+`450756ba2b2e62a482092887bc85a288884fe26d09c757769405e0f39a2bd0d0`,
+539 lines and 23683 bytes.  It has six lexical direct-owner imports, two
+public theorems, and six private recurrence and asymptotic helpers.
 
-The module preserves equations (3.18)--(3.19) on printed page 34, equation
-(6.4) in Proposition 6.2 on printed page 61, and Step 2 on printed page 62.
-The explicit hypotheses retain `1 <= ell`, `k in Finset.Icc 1 ell`, the
-future carrier `Finset.Icc (k + 1) ell`, `tau^(Lambda_k / 10)`, and the
-equation-(3.19) factor `2`.  The first theorem exponentiates the supplied
-logarithmic comparison to the pointwise threshold at the same `rho` and
-epsilon.  The second only applies the committed pointwise-to-aggregate
-finite-sum theorem.
+`exists_pos_commonStepTwoClosureAtRate_boundedWidth` fixes `d`, `L`, an upper
+positive width below one, and arbitrary real `rho`, assumes `2 <= d` and
+`1 <= L`, and chooses a positive epsilon threshold before the common context
+varies.  The supplied context retains layer count `L`, actual width at most
+the upper width, and epsilon at most the threshold.  The fixed-scale endpoint
+is its forward specialization to equality of the supplied context width with
+the fixed positive width.  No positivity assumption on `rho` is added.
 
-No qualitative hierarchy or Definition-1.6 threshold is numerically
-constructed, no fixed `tau` is varied with epsilon, and no across-epsilon
-family is provided.  The module does not reverse aggregate closure into a
-pointwise fact or construct a legacy wrapper, reverse representation,
-Formulae package, allocation, high-dimensional remainder estimate,
-Proposition 5.18 result, uniform-time statement, or Theorem 1 result.  The
-next dependency-honest frontier is the common fixed-scale and explicit
-parameter-family realization of this still-conditional logarithmic premise.
+The module preserves Definition 1.6 and equation (1.32), and the supplied
+context retains the full `A_terminal_spec`.  This proof specifically uses
+only its strict successor upper-bound consequence
+`|log epsilon| < A_L + 1`; it never identifies the natural cap with that real
+quantity.  Equations (3.18)--(3.19) on printed page 34, equation (6.4) in
+Proposition 6.2 on printed page 61, and Step 2 on printed page 62 are retained.
+It retains `Finset.Icc 1 L`,
+`Finset.Icc (k + 1) L`, `tau^(Lambda_k / 10)`, and the equation-(3.19)
+factor `2`, rather than the shortened page-62 display.
+
+The qualitative hierarchy (1.33) is not numerically interpreted.  The
+module constructs no layer count, width, common context, scale package,
+across-epsilon context family, legacy wrapper, reverse representation,
+enumeration, or Formulae package; proves no `tau = t_fin / L`; derives no
+upper-width premise; closes none of Steps 3--5; combines no thresholds; and
+constructs no rate allocation.  It does not invert aggregate closure into a
+termwise fact or establish a high-dimensional remainder estimate,
+Proposition 5.18 result, uniform-time theorem, or Theorem 1 conclusion.  The
+next dependency-honest frontier is the common construction of the remaining
+Step-3--Step-5 rate components and their threshold combination, without
+changing this fixed-scale quantifier order.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
