@@ -1,6 +1,7 @@
 import Boltzmann
 import Boltzmann.Estimates.FinalTimeRepresentationBridge
 import Boltzmann.Estimates.LatticeBallsCoverDimension
+import Boltzmann.Estimates.PageSixtyTwoCombinedCommonRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalRateClosure
@@ -5581,3 +5582,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.exists_pos_commonFinalLayerStepFourTerminalBinomial_le_epsilonPower
 #print axioms Boltzmann.Estimates.commonFinalLayerStepFourBudget_le_epsilonPower_of_terminal
 #print axioms Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation.of_scalarBounds
+#print axioms Boltzmann.Estimates.exists_pos_commonFinalLayerPaperRateAllocation_boundedWidth
+#print axioms Boltzmann.Estimates.exists_pos_commonFinalLayerPaperRateAllocation_fixedScales

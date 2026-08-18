@@ -10193,3 +10193,73 @@ declarations, English 16, and links 16 files/11 local links.  This exact
 six-path static integration projects the same counts except for the lowered
 819-module/1,629-edge DAG.  These current values remain pending until
 root-owned staged full verification.
+
+## Combined common-context rate threshold
+
+`PageSixtyTwoCombinedCommonRateThreshold` adds two all-dimensional common
+allocation endpoints.  In source order they are
+`exists_pos_commonFinalLayerPaperRateAllocation_boundedWidth` and
+`exists_pos_commonFinalLayerPaperRateAllocation_fixedScales`.  The bounded
+endpoint quantifies the fixed dimension, layer count, positive upper width,
+`beta`, Maxwellian amplitude, `Cstar 14`, and four allocated rates before the
+chosen positive threshold.  It also keeps explicit `2 <= d`, `1 <= L`, the
+strict upper-width condition, positivity of `beta` and `Cstar 14`, the four
+paper-rate gaps, and the Step-4, Step-3, and Step-5 source-rate gaps.  Only
+after the threshold is chosen does it quantify an arbitrary compatible
+`MainEstimateCommonContext`, its layer-count, width, beta, Cstar, and epsilon
+relations, and then a natural particle number with its logarithmic cap.
+
+The threshold is definitionally the nested minimum
+
+`min epsilon2 (min epsilon3 (min epsilon4 (min epsilon5 epsilonSum)))`.
+
+The five projections are not interchangeable: `epsilon2`, `epsilon3`,
+`epsilon4`, and `epsilon5` feed respectively the Step-2, Step-3, Step-4, and
+Step-5 bounds, while `epsilonSum` feeds only the ordered five-power
+absorption.  The common scalar constructor receives four independently
+proved component bounds and that separate aggregate bound at exactly the
+same epsilon.  It never recovers a component inequality from the aggregate
+identity.  The exact-width endpoint is only the forward specialization from
+width equality to the required upper-width inequality.
+
+The paper map is equation (1.18) on printed page 6; Definition 1.6 and
+equations (1.32) and (1.34) on printed page 14; equations (3.15), (3.18), and
+(3.19) on printed pages 33--34; Proposition 5.16 on printed page 49;
+Proposition 6.1, Proposition 6.2 with equations (6.3)--(6.4), and Proposition
+6.3 with equation (6.5) on printed page 61; and Steps 1--5 on printed page
+62.  The five-way minimum and its quantified positive threshold are
+Lean-derived consequences of the page-62 negligibility argument and are not
+printed verbatim in the paper.
+
+The dimension assumption is exactly `2 <= d`, with no upper-dimensional or
+lattice-cover premise.  The real Maxwellian amplitude remains underneath
+`ENNReal.ofReal`; no sign assumption is introduced.  Since the auxiliary
+conclusion quantifies `s : Nat`, it also permits `s = 0`.  A paper-facing
+downstream theorem must supply the separate paper range `1 <= s` when that
+range is needed.
+
+The module chooses no allocated rate, constructs no parameter or context
+family, derives no width hypothesis, and provides no Formulae package or
+legacy allocation.  The legacy allocation-producing endpoints remain
+unchanged: only a legacy-to-common projection is available, and no
+common-to-legacy construction is admitted.  Representation-neutral
+downstream code must consume the common allocation directly.  There is no
+aggregate-to-termwise inference, reverse representation, Proposition 5.18
+result, uniform-time result, or Theorem 1 conclusion.
+
+The source is frozen at SHA-256
+`ea3dab591a9706135e93c73b1c1a68ac7711e471730ca2a4d68919e641d5cc16`
+(166 lines, 8093 bytes, thirteen lexical imports, two public declarations,
+and no private declaration).  Strict source, dependency, allowed-axiom, API,
+hygiene, and independent final-byte audits passed before integration.
+
+The two public declarations enter both registries in source order; there is
+no private registration.  Clean verified predecessor
+`2964575e3219abf371b928dcbff1029181486fe7` has actual counts 9,475 build
+jobs, 819 umbrella modules, 820 trust files, an 819-module/1,629-edge import
+DAG, 5,205 axiom declarations, 7,358 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,476 build jobs, 820 umbrella modules, 821 trust files, an
+820-module/1,642-edge DAG, 5,207 axiom declarations, 7,360 blueprint
+declarations, English 16, and links 16 files/11 local links.  These current
+values remain pending until root-owned staged full verification.
