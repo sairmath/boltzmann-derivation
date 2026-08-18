@@ -1,28 +1,38 @@
 import Boltzmann.Main.Proposition518Equation579PenroseFiberCumulantRepresentationBoundary
+import Boltzmann.Molecule.Proposition325InitialDensityBridge
+import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Exact layer-zero aggregate algebra around equation (5.79)
 
 ## Source map
 
-Equation (3.16) on printed page 34 identifies `f^A(0)` with the normalized
-initial one-particle density.  On printed page 55, equation (5.75) separates
-the visible-particle tensor from the tail series, equation (5.76) introduces
-the retained subset `H1`, equation (5.77) applies the Penrose expansion on
-the complement of `H1`, and equations (5.78)--(5.79) regroup the result by
-`H0 = H1 union p(L2)`.
+The initial-value clause of equation (3.16) on printed page 34 identifies
+`f^A(0)` with the normalized initial one-particle density.  On printed page
+55, equation (5.75) separates the visible-particle tensor from the tail
+series, equation (5.76) introduces the retained subset `H1`, equation (5.77)
+applies the Penrose expansion on the complement of `H1`, and equations
+(5.78)--(5.79) regroup the result by `H0 = H1 union p(L2)`.
 
 This module records the finite algebra of that regrouping without assuming a
 representation for any individual cumulant.  The first aggregate sums the
 existing raw Penrose-fiber graph expression over every
 `H0 : PaperLabelSubset s`, including the empty carrier.  Exact fiber
-factorization gives the self-`H0` ambient-series aggregate.  Under equation
-(3.16), the complementary tensor times the self-`H0` density tensor is the
-full `[s]` tensor, so the finite outer sum removes the literal
+factorization gives the self-`H0` ambient-series aggregate.  Under only the
+initial-value clause of equation (3.16), the complementary tensor times the
+self-`H0` density tensor is the full `[s]` tensor, so the finite outer sum
+removes the literal
 `h0Candidate = H0` filter.  Every `H1`, every certified output, and the same
-`parameters.epsilon` remain visible.  Finally, equation (5.23) sums the
-certified Penrose outputs to the complement-edge inclusion-exclusion product
-used in (5.77).
+`parameters.epsilon` remain visible.  Finally, equation (5.23), printed page
+43, sums the certified Penrose outputs to the complement-edge
+inclusion-exclusion product used in (5.77).
+
+The representation-neutral equality below consumes only
+`Proposition325InitialApproximation`.  The established equation-(3.16)
+statement retains its exact signature and passes only `h316.1` forward.  The
+three lexical imports directly own the Penrose-fiber boundary, the exact
+initial-density rewrite, and the neutral premise type.  No full
+representation package is reconstructed or reversed.
 
 All equalities here are pointwise finite algebra and are total in `s`; no
 paper cardinality cap is needed.  The exact Boolean multiplier uses the
@@ -44,8 +54,9 @@ locality property, equality of an individual `H0` summand, or any inference
 from an aggregate equality to its terms.  The complete outer sum does not
 impose a separate empty-cumulant normalization.  This module proves neither
 the full printed equation (5.79), equations (5.81) or (5.82), Proposition
-5.18, a zero-time estimate or rate, nor Theorem 1.  It also makes no claim
-that the concrete certified range is the paper's type of all forests.
+5.18, a zero-time estimate or rate, a `B0` estimate, nor Theorem 1.  It also
+makes no claim that the concrete certified range is the paper's type of all
+forests.
 -/
 
 namespace Boltzmann.Main
@@ -174,10 +185,7 @@ private theorem
     oneParticleTensorComplement_mul_ambientSeriesCoefficient_eq_full
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals)
+    (hinitial : Proposition325InitialApproximation data)
     (H0 H1 : PaperLabelSubset s) (z : PaperConfiguration d s) :
     oneParticleTensorComplement (data.fA 0) H0.1 z *
         equation579AmbientSeriesRealCoefficient data H0 H1 z =
@@ -195,7 +203,9 @@ private theorem
           data.fA 0 (restrictPaperConfiguration H0 z label) := by
     apply Finset.prod_congr rfl
     intro label _
-    exact initialOneParticleDensity_toReal_eq_fA_zero h316 _
+    exact
+      initialOneParticleDensity_toReal_eq_fA_zero_of_initialApproximation
+        hinitial _
   rw [htensor]
   calc
     oneParticleTensorComplement (data.fA 0) H0.1 z *
@@ -293,15 +303,14 @@ theorem equation579LayerZeroRawPenroseAggregate_eq_selfAmbient
   intro H0 _
   rw [equation579H0FilteredPenroseFiberGraphSum_eq_ambientSeriesSum]
 
-/-- Equation (3.16) removes the complete outer `H0` filter pointwise.  The
-unique candidate may be empty; no term is erased or treated separately. -/
-theorem equation579LayerZeroSelfAmbientSeriesAggregate_eq_unfiltered
+/-- The initial-value clause of equation (3.16) alone removes the complete
+outer `H0` filter.  The candidate may be empty, and every literal finite
+carrier and the ambient configuration remain unchanged. -/
+theorem
+    equation579LayerZeroSelfAmbientSeriesAggregate_eq_unfiltered_of_initialApproximation
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals)
+    (hinitial : Proposition325InitialApproximation data)
     (z : PaperConfiguration d s) :
     equation579LayerZeroSelfAmbientSeriesAggregate data z =
       equation579LayerZeroUnfilteredPenroseAggregate data z := by
@@ -324,7 +333,7 @@ theorem equation579LayerZeroSelfAmbientSeriesAggregate_eq_unfiltered
   · simp only [candidate, if_true]
     conv_lhs => rw [← mul_assoc]
     rw [oneParticleTensorComplement_mul_ambientSeriesCoefficient_eq_full
-      h316
+      hinitial
         ((equation579UnorderedPenroseEdgeRealization H1).h0Candidate
           (equation579UnorderedPenroseSpecification H1) F)
         H1 z]
@@ -332,6 +341,23 @@ theorem equation579LayerZeroSelfAmbientSeriesAggregate_eq_unfiltered
     have hcandidate : candidate ≠ H0 := Ne.symm hne
     simp [candidate, hcandidate]
   · simp
+
+/-- The initial-value clause of equation (3.16) removes the complete outer
+`H0` filter pointwise.  The unique candidate may be empty; no term is erased
+or treated separately. -/
+theorem equation579LayerZeroSelfAmbientSeriesAggregate_eq_unfiltered
+    {d s : ℕ} {parameters : Proposition325Parameters}
+    {data : Proposition325Dependencies d parameters}
+    {classes : Proposition325ClassEnumerations parameters}
+    {integrals : Proposition325IntegralRealizations d parameters data.fA
+      classes}
+    (h316 : Proposition325Equation316 data classes integrals)
+    (z : PaperConfiguration d s) :
+    equation579LayerZeroSelfAmbientSeriesAggregate data z =
+      equation579LayerZeroUnfilteredPenroseAggregate data z := by
+  exact
+    equation579LayerZeroSelfAmbientSeriesAggregate_eq_unfiltered_of_initialApproximation
+      h316.1 z
 
 /-- Equation (5.23) sums the certified Penrose outputs exactly to the
 complement-edge inclusion-exclusion product in equation (5.77). -/

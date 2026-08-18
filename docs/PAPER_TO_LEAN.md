@@ -8130,3 +8130,45 @@ umbrella modules, 830 trust files, an 829-module/1,733-edge DAG, 5,235 axiom
 declarations, 7,388 blueprint declarations, English 16, and links 16 files/11
 local links.  These values remain pending until root-owned staged full
 verification.
+
+### Representation-neutral layer-zero finite aggregate algebra
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Initial-value clause of equation (3.16), printed page 34; equation (5.23), printed page 43; equations (5.75)--(5.79), printed page 55 | `Boltzmann.Main.equation579LayerZeroSelfAmbientSeriesAggregate_eq_unfiltered_of_initialApproximation` | From only `Proposition325InitialApproximation data` and full ambient `z`, identifies the complete finite self-ambient aggregate with the unfiltered Penrose aggregate.  Literal `H0`, retained `H1`, certified outputs, the same epsilon, and the empty `H0` case are preserved. |
+
+This consequence is Lean-derived and is not printed verbatim.  Its proof
+evaluates the complete finite `H0` sum at the unique supported candidate;
+this forward use of `Finset.sum_eq_single` is not an aggregate-to-termwise
+inference.  All seven old public signatures and registry positions remain
+unchanged.  The four aggregate definitions and the raw-to-self and
+unfiltered-to-inclusion-exclusion declaration blocks are byte-identical; the
+old self-to-unfiltered endpoint now projects only `h316.1`.
+
+No class/integral formula package or reverse bridge is constructed.  The
+module proves no individual-`H0` equality by inversion, tail sum-integral
+interchange, aggregate initial-series identity, exact-to-truncated
+correlation seam, full printed equation (5.79), equation (5.81), complete
+equation (5.82), Proposition 5.18, rate, `B0`, or Theorem 1.
+
+The source is frozen at SHA-256
+`2d0ccbd0f8909f3f878517827b434b8cf30300782360acfb1ec62f1d1c96ecc3`
+(380 lines, 17755 bytes, imports three, public eight, private three).  The old
+seven declarations remain exact-once and unmoved in both registries; only
+the neutral theorem is appended, and every private declaration remains
+absent.
+
+Clean verified predecessor
+`0e5ee6b5a4294b3babd605e5639bff01b1581820` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,733-edge DAG,
+5,235 axiom declarations, 7,388 blueprint declarations, English 16, and
+links 16 files/11 local links.  Static integration projects 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,735-edge DAG,
+5,236 axiom declarations, 7,389 blueprint declarations, English 16, and
+links 16 files/11 local links.  These values remain pending until root-owned
+staged full verification.
+
+The next exact nine-path checkpoint should modify only the two direct owners
+of the remaining construction: the aggregate initial-series source and the
+raw aggregate representation constructors.  It must not modify the terminal
+consumer or introduce a neutral-to-legacy direction.
