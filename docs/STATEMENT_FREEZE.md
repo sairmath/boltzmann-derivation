@@ -9684,6 +9684,69 @@ dependency should be the one-way initial-approximation overload of
 `Proposition518Equation579LayerZeroAggregateFiniteAlgebra.lean`; it must not
 claim an individual-`H0` equality or a raw-representation construction.
 
+## Representation-neutral layer-zero finite aggregate statement freeze
+
+The new public statement is
+`Boltzmann.Main.equation579LayerZeroSelfAmbientSeriesAggregate_eq_unfiltered_of_initialApproximation`.
+It quantifies implicit `d`, `s`, `parameters`, and dependent `data`, then
+takes exactly
+
+```lean
+(hinitial : Proposition325InitialApproximation data)
+(z : PaperConfiguration d s)
+```
+
+and concludes
+
+```lean
+equation579LayerZeroSelfAmbientSeriesAggregate data z =
+  equation579LayerZeroUnfilteredPenroseAggregate data z
+```
+
+All literal `H0`, retained `H1`, certified outputs, the same epsilon, and the
+empty `H0` candidate remain internal to the complete finite equality.  The
+proof evaluates the finite sum at its unique supported candidate in the
+forward direction; it does not infer any individual summand from an aggregate
+identity.
+
+All seven prior public signatures and their relative registry positions are
+frozen byte-for-byte.  The four aggregate definitions and the raw-to-self and
+unfiltered-to-inclusion-exclusion declaration blocks are also byte-identical.
+The old self-to-unfiltered proof alone delegates through `h316.1`; its public
+signature remains unchanged.  The three private declarations stay absent
+from both registries.
+
+The exact paper map is the initial-value clause of equation (3.16), printed
+page 34; equation (5.23), printed page 43; and equations (5.75)--(5.79),
+printed page 55.  The statement is Lean-derived and not printed verbatim.  It
+freezes no class/integral reconstruction, reverse representation bridge,
+individual-`H0` consequence, tail sum-integral interchange, aggregate
+initial-series source, exact-to-truncated correlation seam, full printed
+equation (5.79), equations (5.81)--(5.82), Proposition 5.18, rate, `B0`, or
+Theorem 1.
+
+Review evidence dated 2026-08-18 gives source SHA-256
+`2d0ccbd0f8909f3f878517827b434b8cf30300782360acfb1ec62f1d1c96ecc3`
+(380 lines, 17755 bytes, three lexical imports, eight public declarations,
+and three private declarations).  The old seven entries remain exact-once
+and unmoved; the new theorem occurs exact-once at the registry tail in both
+registries.
+
+Clean verified predecessor
+`0e5ee6b5a4294b3babd605e5639bff01b1581820` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,733-edge DAG,
+5,235 axiom declarations, 7,388 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact eight-path static integration
+projects 9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,735-edge DAG, 5,236 axiom declarations, 7,389 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
+The next statement freeze should be the exact nine-path two-owner neutral raw
+representation construction: first the aggregate initial-series source,
+then explicit neutral-clause and ConsumerView constructors.  It must leave the
+terminal common consumer unchanged and add no neutral-to-legacy direction.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

@@ -10981,3 +10981,60 @@ aggregate equality to `Proposition325InitialApproximation`, while preserving
 the old public signature through `h316.1`.  It must not manufacture a raw
 representation, an individual-`H0` equality, or an aggregate-to-termwise
 implication.
+
+## Representation-neutral layer-zero finite aggregate algebra
+
+`Proposition518Equation579LayerZeroAggregateFiniteAlgebra.lean` now exposes
+`equation579LayerZeroSelfAmbientSeriesAggregate_eq_unfiltered_of_initialApproximation`.
+Its implicit binders are the exact dimension `d`, visible-particle count `s`,
+Proposition-3.25 parameters, and dependent data.  Its only Proposition-3.25 premise is
+`Proposition325InitialApproximation data`, followed by the full ambient
+configuration `z : PaperConfiguration d s`.  The conclusion is the whole
+finite equality from `equation579LayerZeroSelfAmbientSeriesAggregate data z`
+to `equation579LayerZeroUnfilteredPenroseAggregate data z`.
+
+The proof keeps every literal `H0`, retained `H1`, certified output `F`, the
+full `z`, and the same `parameters.epsilon`.  It evaluates the finite outer
+`H0` sum at the uniquely supported candidate by `Finset.sum_eq_single`; that
+is a forward finite-sum calculation, not an inference from an aggregate
+identity to an individual summand.  The candidate may be empty, and no
+cardinality cap or separate empty-carrier normalization is added.
+
+All seven pre-existing public signatures remain byte-identical and in their
+previous registry positions.  The four public aggregate definitions and the
+raw-to-self and unfiltered-to-inclusion-exclusion declaration blocks remain
+byte-identical.  Only the established self-to-unfiltered proof body changes:
+it projects `h316.1` forward to the new theorem.  The private
+tensor-times-ambient helper now consumes the same initial approximation.
+
+The direct source map is the initial-value clause of equation (3.16), printed
+page 34; equation (5.23), printed page 43; and equations (5.75)--(5.79),
+printed page 55.  The neutral interface and its finite-sum proof are
+Lean-derived and are not printed verbatim.
+
+This checkpoint does not reconstruct a class/integral formula package, give
+a reverse bridge, prove an individual-`H0` identity from an aggregate one,
+interchange a tail sum and integral, construct the aggregate initial-series
+identity, identify an exact correlation with its truncation, or prove the
+full printed equation (5.79), equations (5.81)--(5.82), Proposition 5.18, a
+rate, `B0`, or Theorem 1.
+
+The source is frozen at SHA-256
+`2d0ccbd0f8909f3f878517827b434b8cf30300782360acfb1ec62f1d1c96ecc3`
+(380 lines, 17755 bytes, three lexical direct-owner imports, eight public
+declarations, and three private declarations).  Clean verified predecessor
+`0e5ee6b5a4294b3babd605e5639bff01b1581820` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,733-edge DAG,
+5,235 axiom declarations, 7,388 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact eight-path static integration
+projects 9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,735-edge DAG, 5,236 axiom declarations, 7,389 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
+The next dependency-honest checkpoint is an exact nine-path, two-owner
+change: add the neutral aggregate initial-series source in
+`Proposition518Equation579AggregateInitialSeries.lean`, then add forward
+clause and ConsumerView constructors in
+`Proposition518Equation579RawAggregateCumulantRepresentation.lean`.  It must
+not modify the terminal consumer or reverse a neutral representation.
