@@ -18191,3 +18191,60 @@ ten-path static integration projects 9,471 build jobs, 815 umbrella modules,
 816 trust files, an 815-module/1,595-edge DAG, 5,199 axiom declarations,
 7,352 blueprint declarations, English 16, and links 16 files/11 local links.
 These values remain pending until the root-owned staged full verification.
+
+## 2026-08-18: commonize the Step-3 logarithmic threshold
+
+Added `PageSixtyTwoCommonStepThreeLogRate.lean` and migrated the existing
+legacy Step-3 logarithmic module.  The two private scalar helpers and the
+context-independent theorem
+`exists_pos_terminalTensorLogCap_le_epsilonPower` now have one owner in the
+common module; the public theorem keeps its fully qualified name, signature,
+and complete body byte-for-byte.  The two new common endpoints expose the
+terminal scalar consumer and threshold theorem on
+`MainEstimateCommonContext`.  The legacy private specializations and both
+legacy public declaration/proof blocks are byte-identical to the predecessor.
+
+The direct source map is Definition 1.6 and equations (1.32) and (1.34) on
+printed page 14 for the natural terminal cap and layer sequences,
+Proposition 6.1 on printed page 61 for the upstream one-particle
+approximation gap with `theta_l`, and Step 3 on
+printed page 62 for tensor amplification.  The terminal identities retain
+`9 * beta / 20` and `9 / 10 * paperThetaZero d`.  Proposition 6.1 remains
+an upstream estimate rather than a theorem proved or packaged here.  The
+quantified positive-epsilon threshold is Lean-derived from the page-62
+absorption argument and is not stated verbatim in the paper.
+
+With the exact terminal one-particle `gap`, the scalar budget remains
+`n * (1 + gap)^(n - 1) * gap`.  The common theorem fixes `d`, positive
+`beta`, and a target rate strictly below `9 * theta_0 / 10` before choosing
+the threshold and before the common context and epsilon vary.  It uses only
+`A_terminal_cast_le_log`, the lower floor comparison
+`(A_L : Real) <= |log epsilon|`, from the full supplied
+`A_terminal_spec`; it uses neither the strict successor direction nor a
+real-valued cap equality.  It is all-dimensional.
+
+Neither module constructs a context, hierarchy, allocation, combined
+threshold, Formulae package, reverse representation, high-dimensional
+remainder estimate, Proposition 5.18 result, uniform-time theorem, or
+Theorem 1 conclusion, and neither infers a termwise fact from an aggregate
+bound.
+
+The common source is frozen at SHA-256
+`68adcac5974c40bb18ac66c02f8dfbc590d7a7400ffbb11e481dd78523a0f779`
+(245 lines, 11429 bytes, seven lexical imports, three public theorems, four
+private declarations).  The migrated legacy source is frozen at SHA-256
+`dc1361875616c2804611c69191f631248992224e0e92fce2dc32475316234a97`
+(135 lines, 5993 bytes, two lexical imports, two public theorems, two private
+declarations).  Strict source, direct-downstream, allowed-axiom, and
+independent final-byte audits passed before integration.
+
+The generic and legacy registry entries remain exact-once and unmoved; only
+the two new common names are appended to both registries in source order.
+Clean verified predecessor `cdb3fda6bc07c8c70e178c2a753725ac12b50fa5`
+has actual counts 9,471 build jobs, 815 umbrella modules, 816 trust files, an
+815-module/1,595-edge import DAG, 5,199 axiom declarations, 7,352 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+ten-path static integration projects 9,472 build jobs, 816 umbrella modules,
+817 trust files, an 816-module/1,603-edge DAG, 5,201 axiom declarations,
+7,354 blueprint declarations, English 16, and links 16 files/11 local links.
+These values remain pending until the root-owned staged full verification.

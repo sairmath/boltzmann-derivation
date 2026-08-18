@@ -15,20 +15,20 @@ its older example.
 ### Current checkpoint and verification status
 
 The current exact-ten-path staged checkpoint descends directly from clean
-verified predecessor `422f662eeaf5fc97a98ae01b82791393f6673ad3`.  It adds
-one common Step-5 source, migrates its existing legacy counterpart, adds one
+verified predecessor `cdb3fda6bc07c8c70e178c2a753725ac12b50fa5`.  It adds
+one common Step-3 source, migrates its existing legacy counterpart, adds one
 lexical umbrella and axiom-audit import, registers exactly two new common
 public declarations, and updates the five English ledgers.
 
 On this exact staged index, the root-owned unique full verification passed
 with:
 
-- 9,471 build jobs;
-- 815 generated umbrella modules and 816 trust-audited Lean files;
-- an 815-module/1,595-internal-edge import DAG;
-- 5,199 axiom-audited declarations using only `Classical.choice`,
+- 9,472 build jobs;
+- 816 generated umbrella modules and 817 trust-audited Lean files;
+- an 816-module/1,603-internal-edge import DAG;
+- 5,201 axiom-audited declarations using only `Classical.choice`,
   `Quot.sound`, and `propext`;
-- 7,352 blueprint declarations;
+- 7,354 blueprint declarations;
 - the English check on 16 files;
 - the documentation-link check on 16 files and 11 local links;
 - the expected gate-9 skip because `Boltzmann/Examples.lean` is absent; and
@@ -41,34 +41,38 @@ only this handoff section was actualized and restaged; only the generated
 umbrella, English-documentation, and documentation-link checks may be rerun
 as post-actualization static confirmation before the final staged audit.
 
-### Current common Step-5 logarithmic frontier
+### Current common Step-3 logarithmic frontier
 
 The authoritative common source is
-`Boltzmann/Estimates/PageSixtyTwoCommonStepFiveLogRate.lean`, SHA-256
-`38dafb8c2a088ae2faade003b898f08da63095becaa9902b44483fc8db551afd`,
-240 lines and 10753 bytes, with five lexical imports, three public theorems,
-and two private helpers.  The migrated legacy source is
-`Boltzmann/Estimates/PageSixtyTwoStepFiveLogRate.lean`, SHA-256
-`c0709383e54e11757163958f8b3feae5bbe3b90a158dcd3e3328f8f9243a5964`,
-159 lines and 6932 bytes, with two lexical imports, two public theorems, and
-one private helper.
+`Boltzmann/Estimates/PageSixtyTwoCommonStepThreeLogRate.lean`, SHA-256
+`68adcac5974c40bb18ac66c02f8dfbc590d7a7400ffbb11e481dd78523a0f779`,
+245 lines and 11429 bytes, with seven lexical imports, three public theorems,
+and four private declarations.  The migrated legacy source is
+`Boltzmann/Estimates/PageSixtyTwoStepThreeLogRate.lean`, SHA-256
+`dc1361875616c2804611c69191f631248992224e0e92fce2dc32475316234a97`,
+135 lines and 5993 bytes, with two lexical imports, two public theorems, and
+two private declarations.
 
 The context-independent generic absorber moves to the common owner with its
-fully qualified name, literal signature, and full body unchanged.  Both
-legacy public declarations likewise retain byte-identical signatures and
-bodies.  Only `commonFinalStepFiveBudget_terminal_le_of_logPowerScalar` and
-`exists_pos_commonFinalStepFiveBudget_terminal_le_epsilonPower` are new.
+fully qualified name, literal signature, and full body unchanged.  Its two
+private helpers likewise move byte-for-byte.  Both legacy public theorem
+blocks and both private legacy specializations remain byte-identical.  Only
+`commonFinalStepThreeBudget_terminal_le_of_logCapScalar` and
+`exists_pos_commonFinalStepThreeBudget_terminal_le_epsilonPower` are new.
 
-The direct paper map is Theorem 1 on printed page 6, Definition 1.6 and
-equation (1.32) on printed page 14, and Step 5 on printed page 62.  The
-quantified positive-epsilon threshold is a Lean-derived consequence of the
-Step-5 absorption argument and is not stated verbatim in the paper.  The
-exact constants, `ENNReal.ofReal A`, natural terminal cap, Gaussian factor,
-Euclidean ball-volume constant, and `epsilon^d` are unchanged.  The common
-and legacy consumers use only `A_terminal_cast_le_log`,
-`(A_L : Real) <= |log epsilon|`, from the full `A_terminal_spec`; they use no
-strict successor inequality or equality with the real logarithm.  The common
-theorems are all-dimensional, and no sign premise on `A` is added.
+The direct paper map is Definition 1.6 and equations (1.32) and (1.34) on
+printed page 14, Proposition 6.1 and its upstream `theta_l` one-particle gap
+on printed page 61, and Step 3 on printed page 62.  The module does not prove
+Proposition 6.1.  The quantified positive-epsilon threshold is a Lean-derived
+consequence of the Step-3 absorption argument and is not stated verbatim in
+the paper.  The exact scalar term is
+`n * (1 + gap)^(n - 1) * gap`, where the terminal gap retains the
+closed-ball volume, `gaussianMass (9 * beta / 20) d`, and
+`ENNReal.ofReal (epsilon ^ (9 / 10 * paperThetaZero d))`.  The common and
+legacy consumers use only `A_terminal_cast_le_log`,
+`(A_L : Real) <= |log epsilon|`, from the full `A_terminal_spec`; they use
+no strict successor inequality or real-valued cap equality.  The common
+theorems are all-dimensional.
 
 The generic and legacy registry entries remain exact-once and unmoved; only
 the two new common endpoints are appended in source order.  No context,
@@ -76,8 +80,8 @@ hierarchy, allocation, combined threshold, reverse representation, Formulae
 package, aggregate-to-termwise inference, high-dimensional remainder
 estimate, Proposition 5.18 result, uniform-time theorem, or Theorem 1
 conclusion is constructed.  The next dependency-honest frontier is to move
-the remaining Step-3 and Step-4 logarithmic rate components to common owners
-before combining their thresholds.
+the remaining Step-4 logarithmic rate component to a common owner before
+removing legacy rate dependencies from combined threshold consumers.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

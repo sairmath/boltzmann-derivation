@@ -8539,6 +8539,79 @@ axiom declarations, 7,352 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until root-owned staged
 full verification.
 
+## Representation-neutral Step-3 logarithmic threshold freeze
+
+The new source is
+`Boltzmann/Estimates/PageSixtyTwoCommonStepThreeLogRate.lean`.  Its seven
+lexical direct-owner imports are
+`Boltzmann.Basic.Definition16Sequences`,
+`Boltzmann.Estimates.MaxwellianDensity`,
+`Boltzmann.Estimates.PageSixtyTwoCommonStepFiveLogRate`,
+`Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+`Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates`, and
+`Boltzmann.Molecule.CumulantFormula`.  Its three public declarations, in
+source order, are
+
+- `Boltzmann.Estimates.exists_pos_terminalTensorLogCap_le_epsilonPower`;
+- `Boltzmann.Estimates.commonFinalStepThreeBudget_terminal_le_of_logCapScalar`;
+- `Boltzmann.Estimates.exists_pos_commonFinalStepThreeBudget_terminal_le_epsilonPower`.
+
+The first declaration and its two private scalar helpers move from the legacy
+owner byte-for-byte.  Only the latter two declarations are new.  The first
+new theorem consumes an explicit scalar inequality; the second fixes `d`,
+positive `beta`, and
+`targetRate < 9 / 10 * paperThetaZero d` before choosing one positive
+threshold and before the supplied common context and epsilon vary.
+
+The direct source map is Definition 1.6 and equations (1.32) and (1.34) on
+printed page 14, the upstream Proposition 6.1 one-particle gap with
+`theta_l` on printed page 61, and Step 3 on printed page 62.
+Proposition 6.1 is not proved or
+packaged here.  The quantified positive-epsilon threshold is a Lean-derived
+consequence of the Step-3 absorption argument and is not stated verbatim in
+the paper.
+
+The exact terminal gap keeps the closed-ball volume,
+`gaussianMass (9 * beta / 20) d`, and
+`ENNReal.ofReal (epsilon ^ (9 / 10 * paperThetaZero d))`.  The scalar term
+is exactly `n * (1 + gap)^(n - 1) * gap`.  The supplied context retains the
+full `A_terminal_spec`, but the proof uses only
+`A_terminal_cast_le_log`, `(A_L : Real) <= |log epsilon|`; it uses neither
+the strict successor direction nor a real-valued cap equality.  The common
+declarations are all-dimensional.
+
+The migrated
+`Boltzmann/Estimates/PageSixtyTwoStepThreeLogRate.lean` has two lexical
+imports, two private legacy declarations, and its two byte-identical public
+declaration/proof blocks.  It imports the moved generic owner and performs no
+common-to-legacy context construction.
+
+No context or hierarchy, allocation, combined threshold, Formulae package,
+reverse representation, aggregate-to-termwise inference, high-dimensional
+remainder estimate, Proposition 5.18 result, uniform-time theorem, or
+Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-18 gives common-source SHA-256
+`68adcac5974c40bb18ac66c02f8dfbc590d7a7400ffbb11e481dd78523a0f779`
+(245 lines, 11429 bytes, imports seven, public three, private four) and legacy
+source SHA-256
+`dc1361875616c2804611c69191f631248992224e0e92fce2dc32475316234a97`
+(135 lines, 5993 bytes, imports two, public two, private two).  Strict,
+downstream, allowed-axiom, and independent final-byte audits passed.
+
+The generic and legacy registry entries remain exact-once and unmoved.  The
+two new common names enter each registry in source order; all six private
+names are excluded.  Clean verified predecessor
+`cdb3fda6bc07c8c70e178c2a753725ac12b50fa5` has actual counts 9,471
+build jobs, 815 umbrella modules, 816 trust files, an
+815-module/1,595-edge import DAG, 5,199 axiom declarations, 7,352 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,472 build jobs, 816 umbrella modules, 817 trust files,
+an 816-module/1,603-edge DAG, 5,201 axiom declarations, 7,354 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
