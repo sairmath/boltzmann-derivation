@@ -14,64 +14,66 @@ its older example.
 
 ### Current checkpoint and verification status
 
-This exact-eight-path verified integration descends directly from clean
-verified predecessor `0e5ee6b5a4294b3babd605e5639bff01b1581820`.  It
-lowers the existing whole layer-zero finite aggregate equality to the
-representation-neutral initial approximation, appends one public declaration
-to both registries, and updates the five English ledgers.  `Boltzmann.lean`
-is unchanged.  The touched source passed strict trust-zero, warnings-as-errors,
+This exact-nine-path verified integration descends directly from clean
+verified predecessor `bbf185a5a8dc26ce4781d4815df03d08168b3b09`.  It
+lowers the aggregate initial-series source to its exact neutral premises,
+adds forward neutral-clause and ConsumerView constructors for the whole raw
+aggregate, appends three public declarations to both registries, and updates
+the five English ledgers.  `Boltzmann.lean` is unchanged.
+
+Both touched sources passed strict trust-zero, warnings-as-errors,
 auto-implicit-off, target, direct-downstream, API, allowed-axiom,
 private-negative, dependency, trust, layer, hygiene, and independent
 final-byte review before integration.  The exact dirty static scope also
 passed independent review before the root-owned unique full verification.
 
 That unique full verification passed with 9,485 build jobs, 829 umbrella
-modules, 830 trust files, an 829-module/1,735-internal-edge import DAG, 5,236
+modules, 830 trust files, an 829-module/1,743-internal-edge import DAG, 5,239
 axiom declarations using only `Classical.choice`, `Quot.sound`, and `propext`,
-7,389 blueprint declarations, English 16, and links 16 files/11 local links.
+7,392 blueprint declarations, English 16, and links 16 files/11 local links.
 Gate 9 skipped as expected because the optional `Examples` directory is
 absent, and gate 10 found a clean build tree.  After that unique run, only
 this handoff was actualized and restaged; no Lean or full verification was
 rerun.  Only the permitted post-actualization umbrella, English, and
 documentation-link checks were rerun, and all three passed.
 
-### Current representation-neutral layer-zero finite aggregate frontier
+### Current representation-neutral whole raw aggregate frontier
 
-`Boltzmann/Main/Proposition518Equation579LayerZeroAggregateFiniteAlgebra.lean`
+`Boltzmann/Main/Proposition518Equation579AggregateInitialSeries.lean` is
+frozen at SHA-256
+`337cd95107325317067534d8fe5c4b308fff45ae676fd1fb3e7fd467b6a69b36`
+(744 lines, 34546 bytes, five lexical direct-owner imports, two public
+declarations, and twenty private declarations).  Its new theorem assumes
+only `Proposition325InitialApproximation data` and equality of the dependency
+record's initial one-particle density with the supplied initial law.  Its old
+public signature is byte-identical and delegates only through `h316.1` and
+`hinitial.1`.
+
+`Boltzmann/Main/Proposition518Equation579RawAggregateCumulantRepresentation.lean`
 is frozen at SHA-256
-`2d0ccbd0f8909f3f878517827b434b8cf30300782360acfb1ec62f1d1c96ecc3`
-(380 lines, 17755 bytes, three lexical direct-owner imports, eight public
-declarations, and three private declarations).  The new declaration is
-`Boltzmann.Main.equation579LayerZeroSelfAmbientSeriesAggregate_eq_unfiltered_of_initialApproximation`.
-It takes only `Proposition325InitialApproximation data` and full ambient
-configuration `z` after the exact implicit `d`, `s`, parameters, and dependent
-data, and concludes the whole finite self-ambient to unfiltered equality.
+`851cb776a3249eee9c3e0a07f75a567724c67a2f9d9723ca1f0ce56cabc0df75`
+(233 lines, 11984 bytes, six lexical direct-owner imports, three public
+declarations, and three private declarations).  Its explicit constructor
+keeps equation (3.15), the initial approximation, zero-layer error,
+independent truncation match, original-flow match, and density equality.  Its
+ConsumerView wrapper projects exactly the first three clauses and retains the
+truncation, flow, and initial-law matches.  The old `_of_initialLaw` block is
+byte-identical.
 
-Literal `H0`, retained `H1`, certified outputs, the same epsilon, and the
-empty-`H0` candidate remain unchanged.  `Finset.sum_eq_single` evaluates the
-finite outer sum forward at the unique supported candidate; it does not infer
-an individual summand from an aggregate identity.  All seven old public
-signatures are byte-identical and their registry entries remain unmoved.  The
-four aggregate definitions and the raw-to-self and
-unfiltered-to-inclusion-exclusion declaration blocks are byte-identical.  The
-old self-to-unfiltered proof alone delegates through `h316.1`.
+The new path composes only whole aggregate equalities in the forward
+direction.  It calls neither direction of the aggregate-boundary equivalence
+and extracts no individual `H0` fact.  The exact paper map is equation
+(3.15), the initial-value clause of equation (3.16), and the zero-layer clause
+of equation (3.18), printed page 34; equation (5.23), printed page 43;
+equation (5.70), printed page 54; and equations (5.74)--(5.79), printed page
+55.  The constructors are derived and not printed verbatim.
 
-The exact paper map is the initial-value clause of equation (3.16), printed
-page 34; equation (5.23), printed page 43; and equations (5.75)--(5.79),
-printed page 55.  The neutral equality is Lean-derived and not printed
-verbatim.  It constructs no class/integral package or reverse bridge, proves
-no individual-`H0` consequence or tail sum-integral interchange, and does not
-supply the aggregate initial-series source, exact-to-truncated correlation
-seam, full printed equation (5.79), equations (5.81)--(5.82), Proposition
-5.18, rate, `B0`, or Theorem 1.
-
-The next dependency-honest checkpoint is the exact nine-path two-owner
-construction: first add the neutral aggregate initial-series source in
-`Proposition518Equation579AggregateInitialSeries.lean`, then add explicit
-neutral-clause and ConsumerView constructors in
-`Proposition518Equation579RawAggregateCumulantRepresentation.lean`.  The
-terminal common consumer remains unchanged, and no neutral representation is
-projected back to a legacy package.
+No declaration here constructs those premises, a legacy class/integral
+package, Proposition 5.18, a rate, `B0`, or Theorem 1.  The next narrow
+frontier is only a terminal common-context composition: use its terminal view
+and truncation match together with the family's flow and initial-law matches
+to produce the whole raw aggregate premise forward.  That consumer premise
+has not yet been removed, and the terminal theorem is unchanged.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
@@ -991,3 +993,51 @@ neutral-clause and ConsumerView constructors in
 `Proposition518Equation579RawAggregateCumulantRepresentation.lean`.  Keep the
 terminal common consumer unchanged: this checkpoint constructs its supplied
 whole raw representation premise but does not alter or reverse the consumer.
+
+## 15. Representation-neutral whole raw aggregate construction
+
+The two direct owners now close the supplied whole raw representation premise
+from exact neutral inputs.  The aggregate source theorem
+`proposition518Equation579AggregateInitialSeriesIdentity_of_initialApproximation`
+takes only `Proposition325InitialApproximation data` and the explicit equality
+with the supplied initial law's one-particle density.  Its legacy wrapper
+retains the old signature and uses only `h316.1` and `hinitial.1`.
+
+The raw owner adds
+`proposition518Equation579RawAggregateCumulantRepresentation_of_representationNeutralClauses`
+and its ConsumerView wrapper.  The clauses remain explicit and dependency
+ordered: equation (3.15), initial approximation, zero-layer error,
+independent truncation match, original-flow match, and density equality.  The
+view supplies only the first three; truncation, flow, and initial-law matches
+are separate.  The old raw `_of_initialLaw` declaration block remains
+byte-identical.
+
+The source map is equation (3.15), the initial-value clause of equation
+(3.16), and the zero-layer clause of equation (3.18), printed page 34;
+equation (5.23), printed page 43; equation (5.70), printed page 54; and
+equations (5.74)--(5.79), printed page 55.  The new declarations are derived
+and not printed verbatim.  Their proof is whole-aggregate and forward-only;
+it calls no direction of the old boundary equivalence and establishes no
+individual `H0` equality.
+
+The aggregate source is frozen at SHA-256
+`337cd95107325317067534d8fe5c4b308fff45ae676fd1fb3e7fd467b6a69b36`
+(744 lines, 34546 bytes, imports five, public two, private twenty).  The raw
+owner is frozen at SHA-256
+`851cb776a3249eee9c3e0a07f75a567724c67a2f9d9723ca1f0ce56cabc0df75`
+(233 lines, 11984 bytes, imports six, public three, private three).
+
+No theorem constructs the displayed premises, a legacy package, Proposition
+5.18, rate, `B0`, or Theorem 1.  The next safe milestone is only to compose
+the terminal common view and truncation match with the family's flow and law
+matches, then feed the resulting raw aggregate into the existing terminal
+consumer.  That composition remains open.
+
+Clean verified predecessor
+`bbf185a5a8dc26ce4781d4815df03d08168b3b09` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,735-edge DAG,
+5,236 axiom declarations, 7,389 blueprint declarations, English 16, and
+links 16 files/11 local links.  Pending static projections are 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,743-edge DAG,
+5,239 axiom declarations, 7,392 blueprint declarations, English 16, and
+links 16 files/11 local links.

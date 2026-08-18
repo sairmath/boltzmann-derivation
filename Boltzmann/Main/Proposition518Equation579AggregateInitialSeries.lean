@@ -1,5 +1,8 @@
+import Boltzmann.Estimates.Proposition518Equation579FixedNRealCoefficientSummability
 import Boltzmann.Main.Proposition518Equation576FixedNInclusionExclusion
 import Boltzmann.Main.Proposition518Equation579AggregateInitialSeriesBoundary
+import Boltzmann.Molecule.Proposition325InitialDensityBridge
+import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Aggregate initial-series identity for equation (5.79)
@@ -19,9 +22,12 @@ signed expression using `equation579FixedNRealCoefficient`.  The coefficient's
 independent tensor carrier is chosen to be empty because the complete visible
 tensor already multiplies the whole finite `H1` sum; this is an algebraic
 factorization and does not identify the paper's unsubscripted `H` with `H1`
-or an individual cumulant carrier.  Equation (3.16) supplies pointwise
-finiteness and identifies the visible `f^A(0)` tensor with the initial-density
-tensor.
+or an individual cumulant carrier.  The initial-value clause of equation
+(3.16), printed page 34, supplies pointwise finiteness and identifies the
+visible `f^A(0)` tensor with the initial-density tensor.  Equation (5.23),
+printed page 43, is the finite Penrose identity used upstream.  Equations
+(5.74)--(5.79), printed page 55, fix the particle sectors, retained-subset
+expansion, and complete aggregate source used here.
 
 The same `parameters.epsilon` is retained in the correlation rescaling,
 Boltzmann--Grad activity, fixed-`n` grand-canonical weight, coverage factors,
@@ -43,14 +49,25 @@ visible configuration; nonnegativity and `ENNReal.ofReal_tsum_of_nonneg`
 then recover the complete native initial series without interchanging an
 infinite sum and an integral.
 
-The final theorem needs only equation (3.16) and the match with the supplied
-initial law.  It proves the named aggregate source predicate on every
-admissible carrier (in fact, the analytic identity is established for every
-`s`).  It assumes or concludes no representation for an individual `H0`,
-never extracts a term from an aggregate equality, and makes no pointwise
-claim at hard-sphere contact.  It proves neither a termwise cumulant formula,
-equations (5.81)--(5.82), the Proposition 5.18 estimate, a zero-time rate,
-nor Theorem 1.
+The representation-neutral theorem needs only
+`Proposition325InitialApproximation data` and the explicit equality between
+`data.initialOneParticleDensity` and the supplied initial law's one-particle
+density.  The established theorem keeps its exact equation-(3.16) and
+`MatchesInitialLaw` signature and projects only `h316.1` and `hinitial.1`
+forward.  The five lexical imports directly own fixed-coefficient
+summability, fixed-sector inclusion-exclusion, the aggregate source
+predicate, the initial-density rewrites, and the neutral premise type.
+
+Both public conclusions are whole aggregate identities on every admissible
+carrier (in fact, the analytic identity is established for every `s`).  They
+assume or conclude no representation for an individual `H0`, never extract a
+term from an aggregate equality, and make no pointwise claim at hard-sphere
+contact.  This module constructs neither the equation-(3.15) cumulant
+expansion nor equation-(3.18)'s zero layer, a truncation or flow match, a
+ConsumerView, the full printed equation (5.79), equations (5.81)--(5.82),
+Proposition 5.18, a zero-time rate, `B0`, nor Theorem 1.  The neutral theorem
+and its exact premise reduction are Lean-derived and are not printed
+verbatim.
 -/
 
 namespace Boltzmann.Main
@@ -172,10 +189,7 @@ private theorem
     summable_equation579LayerZeroFixedNInclusionExclusionAggregate
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals)
+    (hinitialApprox : Proposition325InitialApproximation data)
     (z : PaperConfiguration d s) :
     Summable (fun n : ℕ ↦
       equation579LayerZeroFixedNInclusionExclusionAggregate data n z) := by
@@ -184,17 +198,14 @@ private theorem
   apply Summable.mul_left
   apply summable_fintype_sum
   intro H1
-  exact (summable_equation579FixedNRealCoefficient
-    h316 (emptyPaperLabelSubset s) H1 z).mul_right _
+  exact (summable_equation579FixedNRealCoefficient_of_initialApproximation
+    hinitialApprox (emptyPaperLabelSubset s) H1 z).mul_right _
 
 private theorem
     tsum_equation579LayerZeroFixedNInclusionExclusionAggregate_eq_layerZero
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals)
+    (hinitialApprox : Proposition325InitialApproximation data)
     (z : PaperConfiguration d s) :
     (∑' n : ℕ,
       equation579LayerZeroFixedNInclusionExclusionAggregate data n z) =
@@ -211,8 +222,8 @@ private theorem
       data (emptyPaperLabelSubset s) n H1 z * sign H1
   have hterm : ∀ H1, Summable (term H1) := by
     intro H1
-    exact (summable_equation579FixedNRealCoefficient
-      h316 (emptyPaperLabelSubset s) H1 z).mul_right (sign H1)
+    exact (summable_equation579FixedNRealCoefficient_of_initialApproximation
+      hinitialApprox (emptyPaperLabelSubset s) H1 z).mul_right (sign H1)
   unfold equation579LayerZeroFixedNInclusionExclusionAggregate
     equation579LayerZeroInclusionExclusionAggregate
   change
@@ -229,10 +240,10 @@ private theorem
   rw [Finset.mul_sum]
   apply Finset.sum_congr rfl
   intro H1 _
-  rw [(summable_equation579FixedNRealCoefficient
-    h316 (emptyPaperLabelSubset s) H1 z).tsum_mul_right]
-  rw [tsum_equation579FixedNRealCoefficient_eq_toReal_ambientSeries
-    h316 (emptyPaperLabelSubset s) H1 z]
+  rw [(summable_equation579FixedNRealCoefficient_of_initialApproximation
+    hinitialApprox (emptyPaperLabelSubset s) H1 z).tsum_mul_right]
+  rw [tsum_equation579FixedNRealCoefficient_eq_toReal_ambientSeries_of_initialApproximation
+    hinitialApprox (emptyPaperLabelSubset s) H1 z]
   simp only [emptyPaperLabelSubset, Finset.univ_eq_empty,
     Finset.prod_empty, one_mul]
   ring
@@ -326,25 +337,20 @@ private theorem fullNonoverlapTailLIntegral_toReal_eq_integral
 private theorem productDensity_initialOneParticleDensity_ne_top
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals)
+    (hinitialApprox : Proposition325InitialApproximation data)
     (z : Boltzmann.Configuration d s) :
     productDensity (fun w ↦ data.initialOneParticleDensity w) z ≠ ⊤ := by
   unfold productDensity
   exact ENNReal.prod_ne_top fun label _ ↦ by
     change data.initialOneParticleDensity (z label) ≠ ⊤
-    rw [initialOneParticleDensity_eq_ofReal_fA_zero h316]
+    rw [initialOneParticleDensity_eq_ofReal_fA_zero_of_initialApproximation
+      hinitialApprox]
     exact ENNReal.ofReal_ne_top
 
 private theorem oneParticleTensorComplement_empty_eq_productDensity_toReal
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals)
+    (hinitialApprox : Proposition325InitialApproximation data)
     (z : Boltzmann.Configuration d s) :
     oneParticleTensorComplement (data.fA 0) ∅
         ((paperConfigurationMeasurableEquiv d s).symm z) =
@@ -355,7 +361,9 @@ private theorem oneParticleTensorComplement_empty_eq_productDensity_toReal
   rw [ENNReal.toReal_prod]
   apply Finset.prod_congr rfl
   intro label _
-  exact (initialOneParticleDensity_toReal_eq_fA_zero h316 (z label)).symm
+  exact
+    (initialOneParticleDensity_toReal_eq_fA_zero_of_initialApproximation
+      hinitialApprox (z label)).symm
 
 private theorem correlationRescaling_mul_fixedInitialSectorTailIntegral
     {d s n : ℕ} {epsilon : ℝ} (hepsilon : 0 < epsilon)
@@ -442,25 +450,23 @@ private theorem correlationRescaling_mul_fixedInitialSectorTailIntegral
 private theorem fixedInitialSectorNative_ne_top
     {d s n : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
     {initial : Proposition325InitialLaw d parameters}
-    (h316 : Proposition325Equation316 data classes integrals)
-    (hinitial : data.MatchesInitialLaw initial)
+    (hinitialApprox : Proposition325InitialApproximation data)
+    (hinitialDensity :
+      data.initialOneParticleDensity = initial.oneParticleDensity)
     (z : Boltzmann.Configuration d s) :
     correlationRescaling d parameters.epsilon s * inverseFactorial n *
         (∫⁻ zTail : Boltzmann.Configuration d n,
           initialSectorDensity parameters.epsilon
             initial.oneParticleDensity
             (appendConfiguration z zTail) ∂volume) ≠ ⊤ := by
-  rw [← hinitial.1]
+  rw [← hinitialDensity]
   rw [correlationRescaling_mul_fixedInitialSectorTailIntegral
     parameters.epsilon_positive data.initialOneParticleDensity z
-      (productDensity_initialOneParticleDensity_ne_top h316 z)]
+      (productDensity_initialOneParticleDensity_ne_top hinitialApprox z)]
   apply ENNReal.mul_ne_top
   · apply ENNReal.mul_ne_top
-    · exact productDensity_initialOneParticleDensity_ne_top h316 z
+    · exact productDensity_initialOneParticleDensity_ne_top hinitialApprox z
     · exact ENNReal.mul_ne_top
         (ENNReal.mul_ne_top
           (ENNReal.inv_ne_top.mpr
@@ -479,12 +485,10 @@ private theorem fixedInitialSectorNative_ne_top
 private theorem equation579FixedNInclusionExclusionSector_ae_eq_initialSectorDensity
     {d s n : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
     {initial : Proposition325InitialLaw d parameters}
-    (h316 : Proposition325Equation316 data classes integrals)
-    (hinitial : data.MatchesInitialLaw initial) :
+    (hinitialApprox : Proposition325InitialApproximation data)
+    (hinitialDensity :
+      data.initialOneParticleDensity = initial.oneParticleDensity) :
     (fun z : Boltzmann.Configuration d s ↦
       oneParticleTensorComplement (data.fA 0) ∅
           ((paperConfigurationMeasurableEquiv d s).symm z) *
@@ -517,25 +521,24 @@ private theorem equation579FixedNInclusionExclusionSector_ae_eq_initialSectorDen
         data.initialOneParticleDensity
   filter_upwards [hcore] with z hz
   rw [hz]
-  rw [oneParticleTensorComplement_empty_eq_productDensity_toReal h316 z]
+  rw [oneParticleTensorComplement_empty_eq_productDensity_toReal
+    hinitialApprox z]
   rw [← fullNonoverlapTailLIntegral_toReal_eq_integral
     z parameters.epsilon data.initialOneParticleDensity]
   unfold equation579FixedNRealGrandCanonicalWeight
   rw [← ENNReal.toReal_mul, ← ENNReal.toReal_mul]
   rw [← correlationRescaling_mul_fixedInitialSectorTailIntegral
     parameters.epsilon_positive data.initialOneParticleDensity z
-      (productDensity_initialOneParticleDensity_ne_top h316 z)]
-  rw [hinitial.1]
+      (productDensity_initialOneParticleDensity_ne_top hinitialApprox z)]
+  rw [hinitialDensity]
 
 private theorem aggregateInitialSeries_of_fixedNCertificate
     {d : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
     {initial : Proposition325InitialLaw d parameters}
-    (h316 : Proposition325Equation316 data classes integrals)
-    (hinitial : data.MatchesInitialLaw initial)
+    (hinitialApprox : Proposition325InitialApproximation data)
+    (hinitialDensity :
+      data.initialOneParticleDensity = initial.oneParticleDensity)
     (hfixed : ∀ (s n : ℕ),
       ∀ᵐ z : PaperConfiguration d s ∂volume,
         0 ≤ equation579LayerZeroFixedNInclusionExclusionAggregate data n z ∧
@@ -583,7 +586,7 @@ private theorem aggregateInitialSeries_of_fixedNCertificate
               (paperConfigurationToConfiguration z) zTail) ∂volume
     have hsummable :=
       summable_equation579LayerZeroFixedNInclusionExclusionAggregate
-        h316 z
+        hinitialApprox z
     have hnonnegative : ∀ n : ℕ,
         0 ≤ equation579LayerZeroFixedNInclusionExclusionAggregate data n z :=
       fun n ↦ (hz n).1
@@ -619,11 +622,11 @@ private theorem aggregateInitialSeries_of_fixedNCertificate
             equation579LayerZeroFixedNInclusionExclusionAggregate
               data n z :=
         (tsum_equation579LayerZeroFixedNInclusionExclusionAggregate_eq_layerZero
-          h316 z).symm
+          hinitialApprox z).symm
       _ = equation579ZeroTimeInitialSeriesRealAggregate parameters initial
           (paperConfigurationToConfiguration z) := by
         unfold equation579ZeroTimeInitialSeriesRealAggregate
-        rw [← hinitial.1]
+        rw [← hinitialDensity]
         rw [← ENNReal.tsum_mul_left]
         simpa only [ENNReal.toReal_ofReal hsumNonnegative, mul_assoc] using hreal
   have hsymm :=
@@ -647,12 +650,10 @@ private theorem aggregateInitialSeries_of_fixedNCertificate
 private theorem equation579LayerZeroFixedNCertificate
     {d s n : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
     {initial : Proposition325InitialLaw d parameters}
-    (h316 : Proposition325Equation316 data classes integrals)
-    (hinitial : data.MatchesInitialLaw initial) :
+    (hinitialApprox : Proposition325InitialApproximation data)
+    (hinitialDensity :
+      data.initialOneParticleDensity = initial.oneParticleDensity) :
     ∀ᵐ z : PaperConfiguration d s ∂volume,
       0 ≤ equation579LayerZeroFixedNInclusionExclusionAggregate data n z ∧
         ENNReal.ofReal
@@ -665,7 +666,7 @@ private theorem equation579LayerZeroFixedNCertificate
                   (paperConfigurationToConfiguration z) zTail) ∂volume := by
   have hsector :=
     equation579FixedNInclusionExclusionSector_ae_eq_initialSectorDensity
-      (s := s) (n := n) h316 hinitial
+      (s := s) (n := n) hinitialApprox hinitialDensity
   have hsectorPaper :=
     (measurePreserving_paperConfigurationToConfiguration d s)
       |>.quasiMeasurePreserving.ae_eq_comp hsector
@@ -677,7 +678,7 @@ private theorem equation579LayerZeroFixedNCertificate
     change (paperConfigurationMeasurableEquiv d s).symm
         ((paperConfigurationMeasurableEquiv d s) z) = z
     exact MeasurableEquiv.symm_apply_apply _ _
-  rw [hinverse, ← hinitial.1] at hz
+  rw [hinverse, ← hinitialDensity] at hz
   have hfixed :
       equation579LayerZeroFixedNInclusionExclusionAggregate data n z =
         oneParticleTensorComplement (data.fA 0) ∅ z *
@@ -699,15 +700,31 @@ private theorem equation579LayerZeroFixedNCertificate
     ring
   rw [hfixed, hz]
   have hne := fixedInitialSectorNative_ne_top
-    (s := s) (n := n) h316 hinitial
+    (s := s) (n := n) hinitialApprox hinitialDensity
       (paperConfigurationToConfiguration z)
-  rw [← hinitial.1] at hne
+  rw [← hinitialDensity] at hne
   exact ⟨ENNReal.toReal_nonneg, ENNReal.ofReal_toReal hne⟩
 
-/-- Equation (3.16), the fixed-sector inclusion-exclusion identity, and the
-supplied initial law prove the complete aggregate equation-(5.79) source.
-The conclusion is aggregate-only and almost everywhere; no individual
-`H0` representation is inferred. -/
+/-- The initial-value clause of equation (3.16), the fixed-sector
+inclusion-exclusion identity, and an explicit one-particle-density equality
+prove the complete aggregate equation-(5.79) source.  No individual `H0`
+representation is inferred. -/
+theorem
+    proposition518Equation579AggregateInitialSeriesIdentity_of_initialApproximation
+    {d : ℕ} {parameters : Proposition325Parameters}
+    {data : Proposition325Dependencies d parameters}
+    {initial : Proposition325InitialLaw d parameters}
+    (hinitialApprox : Proposition325InitialApproximation data)
+    (hinitialDensity :
+      data.initialOneParticleDensity = initial.oneParticleDensity) :
+    Proposition518Equation579AggregateInitialSeriesIdentity data initial := by
+  exact aggregateInitialSeries_of_fixedNCertificate
+    hinitialApprox hinitialDensity
+    (fun _s _n ↦
+      equation579LayerZeroFixedNCertificate hinitialApprox hinitialDensity)
+
+/-- The established equation-(3.16) and initial-law interface delegates
+forward to the representation-neutral aggregate source. -/
 theorem proposition518Equation579AggregateInitialSeriesIdentity
     {d : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
@@ -718,8 +735,9 @@ theorem proposition518Equation579AggregateInitialSeriesIdentity
     (h316 : Proposition325Equation316 data classes integrals)
     (hinitial : data.MatchesInitialLaw initial) :
     Proposition518Equation579AggregateInitialSeriesIdentity data initial := by
-  exact aggregateInitialSeries_of_fixedNCertificate h316 hinitial
-    (fun _s _n ↦ equation579LayerZeroFixedNCertificate h316 hinitial)
+  exact
+    proposition518Equation579AggregateInitialSeriesIdentity_of_initialApproximation
+      h316.1 hinitial.1
 
 end
 
