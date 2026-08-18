@@ -9879,6 +9879,85 @@ jobs, 829 umbrella modules, 830 trust files, an 829-module/1,743-edge DAG,
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
 
+## Initial Maxwellian spatial-density and common terminal freeze
+
+The existing public declaration
+
+```lean
+Boltzmann.Main.aeSpatialDensityBound_initial_of_paperSolution_maxwellianEssSupBound
+```
+
+is now owned by `Boltzmann/Main/InitialMaxwellianSpatialDensityBoundary.lean`.
+Its exact binder order is `{d}`, `{beta A T}`, `0 ≤ T`, normalized `f0`,
+implicit `f`, `PaperBoltzmannSolution T (fun z ↦ f0 z) f`, and
+`maxwellianEssSupBound beta A f T`.  Its result is exactly
+
+```lean
+AESpatialDensityBound (fun z ↦ f0 z)
+  (ENNReal.ofReal A * gaussianMass (2 * beta) d)
+```
+
+The moved documentation-and-declaration block is byte-identical.  Its source
+is Definition 1.4 and equation (1.13), and Theorem 1 equation (1.16), printed
+page 6.  The velocity integration is Lean-derived.  No nonnegativity premise
+on `A` is introduced.
+
+The newly frozen public declaration is
+
+```lean
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_paperSolution_maxwellianEssSupBound
+```
+
+Its fixed binder order is `d`, `L`, `T`, `beta`, `maxwellianA`, `Cstar14`,
+then `2 ≤ d`, `0 < T`, `1 ≤ L`, `(T : ℝ) < (L : ℝ)`, `0 < beta`, and
+`0 < Cstar14`.  The resulting positive `epsilon0` precedes `f0`, `f`, the
+original flow, paper solution, global
+`maxwellianEssSupBound beta maxwellianA f (T : ℝ)`, epsilon and its bounds,
+the common family, all analytic inputs, the terminal
+`Proposition325LayerZeroTruncationMatch`, `s`, its paper range, and real
+`t ∈ Icc 0 T`.  The raw conclusion continues to use `t.toNNReal` and
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))`.
+
+Relative to the immediately preceding terminal endpoint, this signature
+removes `rho`, `rho ≠ ⊤`, and the supplied initial density bound.  Relative to
+the original terminal endpoint, the two forward wrappers also remove the
+supplied whole raw aggregate.  The proof locally fixes
+`ENNReal.ofReal maxwellianA * gaussianMass (2 * beta) d`, proves it finite from
+`0 < beta`, derives the initial density cap from the global equation-(1.16)
+premise and `solution.initial_eq`, and delegates forward.  It does not infer
+the initial bound from the selected-positive-time `inputs.maxwellian_bound`.
+
+The full inherited source map is Definition 1.3 and equations (1.7)--(1.8),
+(1.11), page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6;
+Definition 1.6 and equation (1.30), page 13; equations (1.32), (1.34), page
+14; Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; equation
+(5.23), page 43; Proposition 5.16, page 49; equations (5.70), (5.74)--(5.80),
+pages 54--55; the corrected route toward (5.81)--(5.82), page 56;
+Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5,
+page 62.  The endpoint is derived, not printed verbatim.
+
+The freeze makes no construction of the paper solution, global Maxwellian
+premise, terminal truncation seam, common family, or analytic inputs.  It
+adds no reverse/legacy representation or aggregate-to-termwise inference and
+proves no Proposition 5.18 conclusion, missing `B0` estimate, or Theorem 1.
+
+Source SHA-256 evidence is
+`35c8dddea36f2cb07d796bb2c0287b5b3d57c4ec756730086feae9fd0af69ca2`
+(55 lines, 2316 bytes, imports five, public one, private zero),
+`2605c6c86e376e6f82e839fee4c198b869413ee1d0712f038fc6acf50826f9a4`
+(139 lines, 7662 bytes, imports five, public one, private zero), and
+`ca9122fcbc107e191c4582bb273bfe2e43876fcc94923d21a4ad923f02b520c9`
+(258 lines, 14386 bytes, imports sixteen, public three, private zero).  The
+heavy remaining declaration and terminal earlier two declarations are
+byte-identical.  The moved FQN remains exact-once and unmoved in both
+registries; only the new terminal declaration is appended.
+
+Clean predecessor `e70c2999...` has actual
+9,485/829/830/DAG 829-1744/5,240/7,393/English 16/links 16-11.  This pending
+exact-eleven-path static integration projects
+9,486/830/831/DAG 830-1753/5,241/7,394/English 16/links 16-11.  No full
+verification, staging, or commit has yet occurred for this checkpoint.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

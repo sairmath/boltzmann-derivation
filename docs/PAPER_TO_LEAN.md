@@ -8255,3 +8255,43 @@ full verification.
 The remaining theorem-facing inputs are the independent truncation seam,
 initial spatial-density bound, common family, and analytic inputs.  No claim
 is made that Proposition 5.18, `B0`, or Theorem 1 is thereby closed.
+
+### Global Maxwellian specialization of the common terminal endpoint
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.4 and equation (1.13), plus Theorem 1 equation (1.16), printed page 6 | `Boltzmann.Main.aeSpatialDensityBound_initial_of_paperSolution_maxwellianEssSupBound` | Evaluates the supplied global weighted essential-supremum bound at time zero, rewrites by the paper solution's exact initial condition, and integrates velocity to obtain `AESpatialDensityBound (fun z ↦ f0 z) (ENNReal.ofReal A * gaussianMass (2 * beta) d)`. |
+| Definition 1.3 and equations (1.7)--(1.8), (1.11), p. 5; Definition 1.4 and equation (1.13), Theorem 1 equations (1.16), (1.18), p. 6; Definition 1.6 and equation (1.30), p. 13; equations (1.32), (1.34), p. 14; Proposition 3.25 and equations (3.14)--(3.19), pp. 33--34; equation (5.23), p. 43; Proposition 5.16, p. 49; equations (5.70), (5.74)--(5.80), pp. 54--55; corrected route toward (5.81)--(5.82), p. 56; Propositions 6.1--6.3 and equations (6.1)--(6.5), p. 61; Steps 1--5, p. 62 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_paperSolution_maxwellianEssSupBound` | Removes `rho`, its finiteness proof, and the supplied initial spatial-density bound from the no-raw-aggregate endpoint.  A global `maxwellianEssSupBound` follows the supplied paper solution; the common family, positive-time analytic inputs, and independent terminal truncation seam remain explicit. |
+
+The density bridge's existing fully qualified name and registry position are
+unchanged; only its direct owner is now
+`InitialMaxwellianSpatialDensityBoundary.lean`.  Its moved documentation and
+declaration are byte-identical.  The former endpoint-forest owner's remaining
+public declaration and both earlier terminal declaration blocks are also
+byte-identical.
+
+The final proof sets
+`rho = ENNReal.ofReal maxwellianA * gaussianMass (2 * beta) d`; positivity of
+`beta` proves finiteness without a sign assumption on `maxwellianA`.  It uses
+the global equation-(1.16) premise at zero and does not infer that premise
+from the selected-positive-time `inputs.maxwellian_bound`.  Relative to the
+oldest terminal endpoint, the two forward wrappers eliminate both the whole
+raw aggregate and the density premises.  No whole aggregate is inverted to
+obtain a termwise statement.
+
+Both new compositions are Lean-derived and not verbatim paper statements.
+They construct no paper solution, global Maxwellian bound, terminal
+truncation match, common family, or analytic inputs, and prove no reverse or
+legacy representation, Proposition 5.18, printed equation (5.81), complete
+equation (5.82), missing `B0` estimate, or Theorem 1.
+
+Frozen source evidence is
+`35c8dddea36f2cb07d796bb2c0287b5b3d57c4ec756730086feae9fd0af69ca2`
+(55/2316, imports five, public one, private zero),
+`2605c6c86e376e6f82e839fee4c198b869413ee1d0712f038fc6acf50826f9a4`
+(139/7662, imports five, public one, private zero), and
+`ca9122fcbc107e191c4582bb273bfe2e43876fcc94923d21a4ad923f02b520c9`
+(258/14386, imports sixteen, public three, private zero).  Predecessor
+`e70c2999...` has actual counts
+9,485/829/830/DAG 829-1744/5,240/7,393/16/16-11; pending static counts are
+9,486/830/831/DAG 830-1753/5,241/7,394/16/16-11.

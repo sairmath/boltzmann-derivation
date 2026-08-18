@@ -1,6 +1,7 @@
 import Boltzmann.Estimates.MaxwellianDensity
 import Boltzmann.Estimates.Proposition518Equation579MoleculeRemainingEndpointForest
 import Boltzmann.Main.ConcreteModel
+import Boltzmann.Main.InitialMaxwellianSpatialDensityBoundary
 import Boltzmann.Main.Proposition518Equation579ConcreteTensorMoleculeSpatialDensityLogRangeThreshold
 
 /-!
@@ -9,8 +10,8 @@ import Boltzmann.Main.Proposition518Equation579ConcreteTensorMoleculeSpatialDens
 The Boltzmann equation (1.13) and its initial condition, together with the
 essential-supremum Maxwellian estimate (1.16) on printed page 6, give at time
 zero the almost-everywhere spatial-density bound obtained by integrating the
-velocity Gaussian.  The first theorem below records that exact bridge for a
-normalized one-particle density.  Its constant is
+velocity Gaussian.  The imported initial-density boundary records that exact
+bridge for a normalized one-particle density.  Its constant is
 `ENNReal.ofReal A * gaussianMass (2 * beta) d`, with the factor `2 * beta`
 coming literally from (1.16).
 
@@ -21,7 +22,7 @@ one-particle density.  Equations (5.72)--(5.80) on printed pages 54--55
 separate the retained tensor, external coverage, fixed Penrose factor, and
 weighted initial links.  The scalar comparison following the problematic
 display (5.81), around (5.82) on printed page 56, needs the remaining actual
-molecule links to have cardinality at most `|H1|`.  The second theorem obtains
+molecule links to have cardinality at most `|H1|`.  The theorem below obtains
 that cardinality only from an explicit endpoint-forest realization of those
 literal molecule links, then consumes the spatial-density log-range endpoint.
 
@@ -58,22 +59,7 @@ open scoped ENNReal BigOperators
 noncomputable section
 
 set_option autoImplicit false
-
-/-- The time-zero identity of a paper solution transports the source's
-essential-supremum Maxwellian estimate (1.16) to the normalized initial
-density, and velocity integration gives its exact finite-dimensional Gaussian
-spatial-density constant. -/
-theorem aeSpatialDensityBound_initial_of_paperSolution_maxwellianEssSupBound
-    {d : ℕ} {beta A T : ℝ} (hT : 0 ≤ T)
-    (f0 : OneParticleProbabilityDensity d) {f : TimeDependentDensity d}
-    (solution : PaperBoltzmannSolution T (fun z ↦ f0 z) f)
-    (hmax : maxwellianEssSupBound beta A f T) :
-    AESpatialDensityBound (fun z ↦ f0 z)
-      (ENNReal.ofReal A * gaussianMass (2 * beta) d) := by
-  have hzero : (0 : ℝ) ∈ Set.Icc (0 : ℝ) T := ⟨le_rfl, hT⟩
-  have hweighted := hmax 0 hzero
-  rw [solution.initial_eq] at hweighted
-  exact ae_spatialDensity_le_of_essSup f0.measurable_toFun hweighted
+set_option warningAsError true
 
 /-- A paper solution with the source Maxwellian estimate and an explicit
 endpoint-forest realization supplies the concrete tensor-to-molecule

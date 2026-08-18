@@ -19357,3 +19357,71 @@ remain pending until root-owned staged full verification.
 The next frontier cannot silently package the remaining inputs: the terminal
 truncation seam, initial spatial-density bound, common family, and analytic
 inputs remain supplied.  Proposition 5.18, `B0`, and Theorem 1 remain open.
+
+## 2026-08-18: derive the initial density cap from the global Maxwellian bound
+
+The generic theorem
+`aeSpatialDensityBound_initial_of_paperSolution_maxwellianEssSupBound` has
+been moved to the new direct owner
+`Boltzmann/Main/InitialMaxwellianSpatialDensityBoundary.lean`.  Its complete
+documentation-and-declaration block is byte-identical.  The old
+endpoint-forest owner now imports that boundary; its remaining public theorem
+block is byte-identical and continues to call the same fully qualified name.
+
+`CommonClosedTimeTerminalRawAggregateBoundary.lean` appends
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_paperSolution_maxwellianEssSupBound`.
+The fixed threshold parameters are `d`, `L`, `T`, `beta`, `maxwellianA`, and
+`Cstar14`.  The new interface deletes the earlier fixed `rho`, `rho ≠ ⊤`, and
+later `AESpatialDensityBound`; after the paper solution it adds the explicit
+global `maxwellianEssSupBound beta maxwellianA f (T : ℝ)`.  The family, every
+positive-time analytic input, terminal truncation match, particle range, and
+raw real-time `Icc 0 T` conclusion remain unchanged.  Across this and the
+previous wrapper, the formerly supplied whole raw aggregate is absent as
+well.  Both pre-existing terminal declaration blocks are byte-identical.
+
+The proof derives
+`rho = ENNReal.ofReal maxwellianA * gaussianMass (2 * beta) d`, uses
+`0 < beta` to prove it finite, and adds no sign hypothesis on `maxwellianA`.
+It evaluates the supplied global bound at zero, rewrites by
+`PaperBoltzmannSolution.initial_eq`, and calls the existing terminal endpoint
+forward.  It does not use the selected-positive-time
+`CommonPositiveTimeAnalyticInputs.maxwellian_bound` to infer an initial
+estimate, and that analytic field remains supplied.
+
+The direct new paper input is Definition 1.4 and equation (1.13), together
+with Theorem 1 equation (1.16), printed page 6.  The full inherited map remains
+Definition 1.3 and equations (1.7)--(1.8), (1.11), page 5; equation (1.18),
+page 6; Definition 1.6 and equation (1.30), page 13; equations (1.32), (1.34),
+page 14; Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; equation
+(5.23), page 43; Proposition 5.16, page 49; equations (5.70), (5.74)--(5.80),
+pages 54--55; the corrected route toward (5.81)--(5.82), page 56;
+Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5,
+page 62.  The Gaussian integration and terminal wrapper are Lean-derived and
+not printed verbatim.
+
+No solution, global Maxwellian bound, truncation seam, family, or analytic
+input is constructed.  No legacy/reverse representation, aggregate-to-termwise
+inference, Proposition 5.18, `B0`, or Theorem 1 is proved.  The remaining
+theorem-facing frontier must still discharge the independent truncation seam,
+family, and analytic inputs by separate forward arguments.
+
+The frozen sources are
+`35c8dddea36f2cb07d796bb2c0287b5b3d57c4ec756730086feae9fd0af69ca2`
+(55 lines/2316 bytes/imports five/public one/private zero),
+`2605c6c86e376e6f82e839fee4c198b869413ee1d0712f038fc6acf50826f9a4`
+(139/7662/imports five/public one/private zero), and
+`ca9122fcbc107e191c4582bb273bfe2e43876fcc94923d21a4ad923f02b520c9`
+(258/14386/imports sixteen/public three/private zero).  Strict source,
+target/downstream, API, allowed-axiom, dependency, trust, layer, hygiene, and
+independent final-byte reviews passed before integration.
+
+Clean verified predecessor
+`e70c2999a39636f2d1eb40e4d8dbb9b21eec8df1` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,744-edge DAG,
+5,240 axiom declarations, 7,393 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact eleven-path static integration projects
+9,486 build jobs, 830 umbrella modules, 831 trust files, an
+830-module/1,753-edge DAG, 5,241 axiom declarations, 7,394 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification; no full run or
+staging has occurred in this integration phase.
