@@ -18681,3 +18681,68 @@ nine-path static integration projects 9,479 build jobs, 823 umbrella modules,
 824 trust files, an 823-module/1,664-edge DAG, 5,212 axiom declarations,
 7,365 blueprint declarations, English 16, and links 16 files/11 local links.
 These values remain pending until root-owned staged full verification.
+
+## 2026-08-18: package the common positive-time family and capstone
+
+Added `PositiveTimeCommonContextFamily.lean` with two supplied-data structures
+and one representation-neutral positive-time theorem.
+`CommonPositiveTimeContextFamily` indexes common contexts by the exact
+nonnegative-real interval `(0,T]`; it retains fixed `L`, epsilon, beta,
+`Cstar 14`, solution, initial density, and original flow, together with the
+exact width identity `tau = t/L` and both match predicates.
+`CommonPositiveTimeAnalyticInputs` retains neutral main estimates and every
+explicit analytic premise of the selected-final-time consumer, including the
+paper range `1 <= s <= |log epsilon|`, the all-dimensional common remainder,
+solution measurability/finiteness/mass, and the literal Maxwellian bound.
+
+The theorem fixes all structural scalars and their hypotheses before choosing
+one positive `epsilon0`.  Initial density, solution, original flow, epsilon,
+the supplied compatible family and analytic package, admissible `s`, and
+`t in (0,T]` all follow that threshold.  It is therefore uniform over every
+later supplied compatible family and positive time, while constructing none
+of them.
+
+The proof applies the bounded-width common paper-rate consumer with width cap
+`T/L`.  It derives each supplied context's cap from `t <= T`, converts the
+exact family width through
+`MainEstimateCommonContext.selectedTime_eq_of_tau_eq_div`, and transports
+only the stored epsilon, initial density, solution, and original-evolution
+equalities.  The exact conclusion is the generated original-evolution
+`correlationErrorL1` at `t.1` against `f (t.1 : Real)`, bounded by the
+epsilon power `paperThetaZero d / 2`.
+
+The complete source map is equations (1.16), (1.18), printed page 6;
+Definition 1.6 and equation (1.30), printed page 13; equations (1.32), (1.34),
+printed page 14; Proposition 3.25 and equations (3.14)--(3.19), printed pages
+33--34; Proposition 5.16, printed page 49; Propositions 6.1--6.3 and equations
+(6.1)--(6.5), printed page 61; and the positive-time Steps 1--5 on printed
+page 62.  Equation (1.30)'s interval subdivision is not proved.  The common
+family packaging and quantified threshold are Lean-derived and not stated
+verbatim.
+
+The result assumes `2 <= d` without an upper-dimensional or lattice-cover
+premise.  Its real Maxwellian amplitude remains below `ENNReal.ofReal`, with
+no sign or actual-paper-bound identification.  It constructs no context,
+family, analytic input, parameter hierarchy, width identity, or remainder
+estimate; covers neither `t=0` nor a closed interval containing zero; and
+performs no legacy reverse conversion, Formulae reconstruction, or
+aggregate-to-termwise inference.  It proves neither Proposition 5.18 nor
+Theorem 1.
+
+The source is frozen at SHA-256
+`5f99d06719846f68ad6de5eb228ed06a03310dd311e9b0b74ed4f0b024578def`
+(248 lines, 12006 bytes, ten lexical imports, three public declarations, one
+private declaration).  Strict trust-zero source, target, API,
+private-negative, allowed-axiom, dependency, hygiene, and independent
+final-byte audits passed before integration.
+
+All three public declarations enter both registries in source order; the
+private helper remains absent.  Clean verified predecessor
+`5a2d9f17226d028a784b5fc28de532eea7dae0ba` has actual counts 9,479 build
+jobs, 823 umbrella modules, 824 trust files, an 823-module/1,664-edge import
+DAG, 5,212 axiom declarations, 7,365 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,480 build jobs, 824 umbrella modules, 825 trust files, an
+824-module/1,674-edge DAG, 5,215 axiom declarations, 7,368 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.

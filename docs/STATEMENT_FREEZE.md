@@ -9105,6 +9105,82 @@ an 823-module/1,664-edge DAG, 5,212 axiom declarations, 7,365 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
 
+## Representation-neutral positive-time context-family freeze
+
+The frozen source is
+`Boltzmann/Estimates/PositiveTimeCommonContextFamily.lean`.  Its public
+declarations, in source order, are
+
+- `Boltzmann.Estimates.CommonPositiveTimeContextFamily`;
+- `Boltzmann.Estimates.CommonPositiveTimeAnalyticInputs`;
+- `Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily`.
+
+The family structure supplies a common context at every
+`t : Set.Ioc (0 : NNReal) T`.  It freezes the layer count `L`, exact width
+`tau = t/L`, epsilon, beta, `Cstar 14`, solution, initial one-particle
+density, and the initial-law and original-flow matches.  The analytic-input
+structure separately freezes representation-neutral main estimates,
+admissible-range error and truncation measurability, terminal `fA` and every
+nonempty cumulant's measurability, the common all-dimensional L1 remainder,
+solution measurability and pointwise finiteness, unit mass, and the literal
+Maxwellian-weighted essential-supremum boundary.
+
+The theorem's quantifier order is frozen.  The dimension, layer count,
+positive horizon, beta, real Maxwellian amplitude, `Cstar 14`, and their six
+structural/positivity hypotheses precede the existential epsilon threshold.
+The initial density, solution, original flow, positive epsilon and threshold
+comparison, supplied family, analytic inputs, `s` with
+`1 <= s <= |log epsilon|`, and finally `t in (0,T]` follow it.  One
+`epsilon0` therefore works for every later supplied compatible family and
+positive time.
+
+The conclusion is exactly
+
+`correlationErrorL1 epsilon (originalGrandCanonicalEvolution ...) s t.1
+  (f (t.1 : Real)) <=
+  ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))`.
+
+The proof specializes the existing bounded-width common consumer to `T/L`,
+uses the supplied width relation and the common selected-time bridge, and
+transports the stored epsilon, initial density, solution, and original flow.
+It introduces no reverse representation and extracts no termwise bound from
+an aggregate inequality.
+
+The exact source map is equations (1.16), (1.18), printed page 6; Definition
+1.6 and equation (1.30), printed page 13; equations (1.32), (1.34), printed
+page 14; Proposition 3.25 and equations (3.14)--(3.19), printed pages 33--34;
+Proposition 5.16, printed page 49; Propositions 6.1--6.3 and equations
+(6.1)--(6.5), printed page 61; and positive-time Steps 1--5, printed page 62.
+Equation (1.30)'s interval subdivision is expressly not frozen by this
+theorem.  The structures and one uniform positive threshold are Lean
+packaging, not verbatim paper declarations.
+
+No context, family, analytic premise, parameter hierarchy, width identity,
+or remainder estimate is constructed.  The statement has `2 <= d` and no
+upper-dimensional or lattice-cover assumption.  It covers neither `t=0` nor
+a closed interval containing zero, reconstructs no Formulae or legacy
+context, and proves neither Proposition 5.18 nor Theorem 1.  The arbitrary
+real Maxwellian amplitude remains under `ENNReal.ofReal`, without a sign or
+paper-constant identification.
+
+Review evidence dated 2026-08-18 gives source SHA-256
+`5f99d06719846f68ad6de5eb228ed06a03310dd311e9b0b74ed4f0b024578def`
+(248 lines, 12006 bytes, imports ten, public three, private one).  Strict
+trust-zero source, target, API, private-negative, allowed-axiom, dependency,
+hygiene, and independent final-byte audits passed.
+
+The three public declarations enter both registries exact-once in source
+order; the private evolution helper remains absent and the legacy positive-
+time family declarations remain unchanged.  Clean verified predecessor
+`5a2d9f17226d028a784b5fc28de532eea7dae0ba` has actual counts 9,479 build
+jobs, 823 umbrella modules, 824 trust files, an 823-module/1,664-edge import
+DAG, 5,212 axiom declarations, 7,365 blueprint declarations, English 16, and
+links 16 files/11 local links.  Static integration projects 9,480 build jobs,
+824 umbrella modules, 825 trust files, an 824-module/1,674-edge DAG, 5,215
+axiom declarations, 7,368 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until root-owned staged
+full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
