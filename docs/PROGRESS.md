@@ -18307,3 +18307,60 @@ ten-path static integration projects 9,473 build jobs, 817 umbrella modules,
 818 trust files, an 817-module/1,615-edge DAG, 5,203 axiom declarations,
 7,356 blueprint declarations, English 16, and links 16 files/11 local links.
 These values remain pending until the root-owned staged full verification.
+
+## 2026-08-18: move the shared Step-4 binomial majorant to a common owner
+
+Added `PageSixtyTwoCommonStepFourRate.lean` and migrated the existing legacy
+Step-4 module.  The public
+`stepFourNonemptySubsetSum_le_binomial` keeps its fully qualified name,
+signature, and complete theorem body byte-for-byte.  Its private real-power
+factorization helper also moves byte-for-byte; the complement-cardinality
+helper keeps its signature and exact carrier while using an explicit local
+paper-label equivalence rather than importing the legacy module.
+
+Equation (3.15) on printed page 34 supplies the finite cumulant expansion,
+Proposition 6.2, equation (6.3), on printed page 61 supplies the
+cardinality-dependent gain, and Step 4 on printed page 62 supplies the
+nonempty-subset sum.  The common theorem retains `PaperLabelSubset s`, the
+nonempty filter, the complementary `PaperParticleLabel` subtype and its
+`Fintype.card`, `ENNReal.ofReal`, and the real exponent
+`base + gain * H.card`.  It enlarges that finite sum to the full powerset and
+proves the exact binomial majorant
+`ofReal (epsilon ^ base) * (massBound + ofReal (epsilon ^ gain)) ^ s`.
+This calculation is Lean-derived and is not stated verbatim in the paper.
+
+The legacy
+`stepFourNonemptySubsetSum_le_paperTheta_of_terminalAbsorption` declaration
+and proof body remain byte-identical.  Definition 1.6 and equations (1.32)
+and (1.34) on printed page 14 supply its paper exponent and natural terminal
+cap.  It still converts the literal logarithmic range to `s <= A_L` through
+the supplied `A_terminal_spec` and consumes the terminal absorption as an
+explicit premise.  Equation (3.19) on printed page 34 and its factor `2`
+remain confined to the separate Step-2 iteration; this migration does not
+alter them.
+
+Neither module constructs a context, hierarchy, threshold, allocation,
+Formulae package, reverse representation, high-dimensional remainder
+estimate, uniform-time theorem, or Theorem 1 conclusion, and neither infers a
+termwise fact from an aggregate inequality.
+
+The common source is frozen at SHA-256
+`644e8726b4cffd7944ab2c618c2abf8a72fba500c09b80bafe343294ecbe40d5`
+(155 lines, 6315 bytes, one lexical import, one public theorem, two private
+theorems).  The migrated legacy source is frozen at SHA-256
+`862140d86cfa0236d87533fa5d8702f54eca72e5c268ee2c6108f64e5eb48a11`
+(114 lines, 4763 bytes, four lexical imports, one public theorem, no private
+declarations).  Strict source, direct-downstream, allowed-axiom, and
+independent final-byte audits passed before integration.
+
+The two existing public names remain exact-once and unmoved in both
+registries; no new name is added and the private declarations remain absent.
+Clean verified predecessor `fe484a434e5dc7eb510e332ddaf08031113fee50` has
+actual counts 9,473 build jobs, 817 umbrella modules, 818 trust files, an
+817-module/1,615-edge import DAG, 5,203 axiom declarations, 7,356 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+nine-path static integration projects 9,474 build jobs, 818 umbrella modules,
+819 trust files, an 818-module/1,619-edge DAG, unchanged 5,203 axiom
+declarations and 7,356 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until the root-owned staged
+full verification.
