@@ -19242,3 +19242,60 @@ neutral-clause and ConsumerView constructors in
 `Proposition518Equation579RawAggregateCumulantRepresentation.lean`.  The
 terminal consumer remains unchanged; no raw representation is projected back
 to a legacy package.
+
+## 2026-08-18: construct the whole raw aggregate from neutral clauses
+
+The aggregate initial-series owner now isolates its exact minimal premises:
+`Proposition325InitialApproximation data` and equality of the dependency
+record's initial one-particle density with the supplied initial law.  The new
+public theorem proves the complete aggregate initial-series source.  The old
+public signature is byte-identical and delegates only through `h316.1` and
+`hinitial.1`; its twenty implementation helpers are neutral as well.
+
+The raw representation owner now provides an explicit-clause constructor and
+a ConsumerView wrapper.  The explicit theorem retains equation (3.15), the
+initial approximation, equation (3.18)'s zero-layer error, the independent
+truncation match, original-flow match, and density equality.  The wrapper
+projects exactly the first three clauses from the view and still requires the
+truncation, flow, and initial-law matches.  The pre-existing
+`_of_initialLaw` theorem block remains byte-identical.
+
+The construction is whole-aggregate and one way: raw equals self-ambient,
+then unfiltered, inclusion-exclusion, initial series, canonical target, and
+the complete layer-zero cumulant expansion.  No direction of the old
+aggregate-boundary equivalence is used by the new path, and no individual
+`H0` fact is inferred from the full sum.
+
+The source map is equation (3.15), the initial-value clause of equation
+(3.16), and the zero-layer clause of equation (3.18), printed page 34;
+equation (5.23), printed page 43; equation (5.70), printed page 54; and
+equations (5.74)--(5.79), printed page 55.  The three interfaces are derived
+and not printed verbatim.  They construct none of their premises, no legacy
+package or reverse bridge, and no termwise full equation (5.79), equations
+(5.81)--(5.82), Proposition 5.18, rate, `B0`, or Theorem 1.
+
+The aggregate source is frozen at SHA-256
+`337cd95107325317067534d8fe5c4b308fff45ae676fd1fb3e7fd467b6a69b36`
+(744 lines, 34546 bytes, imports five, public two, private twenty).  The raw
+owner is frozen at SHA-256
+`851cb776a3249eee9c3e0a07f75a567724c67a2f9d9723ca1f0ce56cabc0df75`
+(233 lines, 11984 bytes, imports six, public three, private three).  Strict
+source, target, downstream, API, allowed-axiom, external-private, dependency,
+trust, layer, hygiene, and independent final-byte audits passed before static
+integration.
+
+Clean verified predecessor
+`bbf185a5a8dc26ce4781d4815df03d08168b3b09` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,735-edge DAG,
+5,236 axiom declarations, 7,389 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,743-edge DAG, 5,239 axiom declarations, 7,392 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
+The next narrow milestone is to consume these constructors at the terminal
+common context: combine the terminal view and truncation match with the
+family's flow and initial-law matches, then pass the resulting whole raw
+aggregate into the existing terminal theorem.  This composition is not yet
+part of the production API.

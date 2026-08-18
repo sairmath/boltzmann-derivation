@@ -9747,6 +9747,71 @@ representation construction: first the aggregate initial-series source,
 then explicit neutral-clause and ConsumerView constructors.  It must leave the
 terminal common consumer unchanged and add no neutral-to-legacy direction.
 
+## Representation-neutral whole raw aggregate statement freeze
+
+The aggregate source statement is
+`Boltzmann.Main.proposition518Equation579AggregateInitialSeriesIdentity_of_initialApproximation`:
+
+```lean
+(hinitialApprox : Proposition325InitialApproximation data)
+(hinitialDensity :
+  data.initialOneParticleDensity = initial.oneParticleDensity) :
+Proposition518Equation579AggregateInitialSeriesIdentity data initial
+```
+
+The explicit raw constructor is
+`Boltzmann.Main.proposition518Equation579RawAggregateCumulantRepresentation_of_representationNeutralClauses`.
+After implicit `d`, parameters, dependent data, initial law, and original
+flow, its premises are exactly equation (3.15), the initial approximation,
+the zero-layer error, the independent truncation match, the original-flow
+match, and the initial-density equality.  It concludes the complete
+`Proposition518Equation579RawAggregateCumulantRepresentation data`.
+
+The ConsumerView constructor
+`Boltzmann.Main.proposition518Equation579RawAggregateCumulantRepresentation_of_representationNeutralConsumerView`
+takes the view, independent truncation match, original-flow match, and
+`MatchesInitialLaw`.  It projects only `equation315`,
+`initialApproximation`, and `initialTotalErrorZero` from the view and uses only
+the density equality from the initial-law match.
+
+The old aggregate-source signature is byte-identical and forwards only
+`h316.1` and `hinitial.1`.  The old raw `_of_initialLaw` declaration block is
+byte-identical.  The new proof is a forward chain of whole aggregate
+equalities; it calls neither direction of the aggregate-boundary equivalence
+and yields no individual `H0` statement.
+
+The exact paper map is equation (3.15), the initial-value clause of equation
+(3.16), and the zero-layer clause of equation (3.18), printed page 34;
+equation (5.23), printed page 43; equation (5.70), printed page 54; and
+equations (5.74)--(5.79), printed page 55.  The statements are Lean-derived
+and not printed verbatim.  They freeze no construction of their premises,
+legacy package, reverse bridge, termwise full equation (5.79), equations
+(5.81)--(5.82), Proposition 5.18, rate, `B0`, or Theorem 1.
+
+Review evidence dated 2026-08-18 gives aggregate-source SHA-256
+`337cd95107325317067534d8fe5c4b308fff45ae676fd1fb3e7fd467b6a69b36`
+(744 lines, 34546 bytes, imports five, public two, private twenty) and raw
+owner SHA-256
+`851cb776a3249eee9c3e0a07f75a567724c67a2f9d9723ca1f0ce56cabc0df75`
+(233 lines, 11984 bytes, imports six, public three, private three).  Only the
+three new declarations enter both registries, in dependency/source order;
+all twenty-three private declarations remain absent.
+
+Clean verified predecessor
+`bbf185a5a8dc26ce4781d4815df03d08168b3b09` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,735-edge DAG,
+5,236 axiom declarations, 7,389 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,743-edge DAG, 5,239 axiom declarations, 7,392 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
+The next statement must be only the terminal forward consumer composition:
+terminal ConsumerView plus truncation, family flow, and initial-law matches
+produce the supplied whole raw aggregate.  This checkpoint does not yet
+remove that premise from the terminal theorem.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

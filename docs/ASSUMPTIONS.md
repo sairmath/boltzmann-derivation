@@ -11038,3 +11038,68 @@ change: add the neutral aggregate initial-series source in
 clause and ConsumerView constructors in
 `Proposition518Equation579RawAggregateCumulantRepresentation.lean`.  It must
 not modify the terminal consumer or reverse a neutral representation.
+
+## Representation-neutral construction of the whole raw aggregate
+
+`Proposition518Equation579AggregateInitialSeries.lean` now exposes
+`proposition518Equation579AggregateInitialSeriesIdentity_of_initialApproximation`.
+After implicit dimension, Proposition-3.25 parameters, dependent data, and
+initial law, it assumes exactly `Proposition325InitialApproximation data` and
+the equality
+`data.initialOneParticleDensity = initial.oneParticleDensity`.  Its conclusion
+is the complete aggregate initial-series identity; no class enumeration or
+integral realization occurs in the new statement.
+
+`Proposition518Equation579RawAggregateCumulantRepresentation.lean` then adds
+two forward constructors.  The clauses constructor assumes, in order,
+equation (3.15), the initial approximation, equation (3.18)'s zero-layer
+error, the independent layer-zero truncation match, the original-flow match,
+and the same initial-density equality.  The ConsumerView wrapper projects
+only `equation315`, `initialApproximation`, and `initialTotalErrorZero` from
+the view; it continues to require the truncation match, flow match, and
+`MatchesInitialLaw` separately, using only its density component.
+
+The old aggregate-source public signature is byte-identical and its body
+passes only `h316.1` and `hinitial.1` forward.  The old raw
+`_of_initialLaw` declaration block is byte-identical.  The new proof follows
+the whole aggregate chain
+raw-to-self-to-unfiltered-to-inclusion-exclusion-to-initial-series-to-canonical-target-to-layer-zero
+cumulant expansion.  It does not call either direction of the aggregate
+boundary equivalence and never derives an individual `H0` term from the
+whole sum.
+
+The exact source map is equation (3.15), the initial-value clause of equation
+(3.16), and the zero-layer clause of equation (3.18), printed page 34;
+equation (5.23), printed page 43; equation (5.70), printed page 54; and
+equations (5.74)--(5.79), printed page 55.  The three new interfaces are
+Lean-derived and are not printed verbatim.
+
+Neither module constructs the initial approximation, zero-layer error,
+truncation match, flow match, density equality, initial law, or ConsumerView.
+They reconstruct no legacy class/integral package, add no reverse bridge, and
+prove no termwise full equation (5.79), equations (5.81)--(5.82), Proposition
+5.18, zero-time rate, `B0`, or Theorem 1.
+
+The aggregate source is frozen at SHA-256
+`337cd95107325317067534d8fe5c4b308fff45ae676fd1fb3e7fd467b6a69b36`
+(744 lines, 34546 bytes, five lexical imports, two public declarations, and
+twenty private declarations).  The raw owner is frozen at SHA-256
+`851cb776a3249eee9c3e0a07f75a567724c67a2f9d9723ca1f0ce56cabc0df75`
+(233 lines, 11984 bytes, six lexical imports, three public declarations, and
+three private declarations).
+
+Clean verified predecessor
+`bbf185a5a8dc26ce4781d4815df03d08168b3b09` has actual counts 9,485 build
+jobs, 829 umbrella modules, 830 trust files, an 829-module/1,735-edge DAG,
+5,236 axiom declarations, 7,389 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,743-edge DAG, 5,239 axiom declarations, 7,392 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
+The next narrow frontier is a terminal common-context consumer that uses the
+terminal ConsumerView together with the independent truncation match and the
+family's flow and initial-law matches to construct the supplied whole raw
+aggregate premise forward.  This checkpoint has not yet discharged that
+consumer premise or changed the terminal theorem.
