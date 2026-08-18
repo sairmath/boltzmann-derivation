@@ -8749,6 +8749,69 @@ an 818-module/1,619-edge DAG, unchanged 5,203 axiom declarations and 7,356
 blueprint declarations, English 16, and links 16 files/11 local links.  These
 values remain pending until root-owned staged full verification.
 
+## Common final-rate constructor freeze
+
+The new source is
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalRateConstructors.lean`.  Its nine
+lexical direct-owner imports are
+`Boltzmann.Basic.Definition16Sequences`,
+`Boltzmann.Estimates.Main`,
+`Boltzmann.Estimates.PageSixtyTwoCommonFinalRateAllocation`,
+`Boltzmann.Estimates.PageSixtyTwoCommonStepFourRate`,
+`Boltzmann.Estimates.PageSixtyTwoCommonStepTwoRate`,
+`Boltzmann.Estimates.PageSixtyTwoCommonTerminalRate`,
+`Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary`,
+`Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates`, and
+`Boltzmann.Molecule.CumulantFormula`.  Its two public declarations, in source
+order, are
+
+- `Boltzmann.Estimates.commonFinalLayerStepFourBudget_le_epsilonPower_of_terminal`;
+- `Boltzmann.Estimates.CommonFinalLayerPaperRateAllocation.of_scalarBounds`.
+
+The first declaration transports an explicit terminal Step-4 comparison to
+the requested particle number.  It preserves the literal nonempty
+`PaperLabelSubset` sum, complementary `PaperParticleLabel` subtype
+cardinality, `ENNReal.ofReal`, natural powers, epsilon, and target rate, and
+uses exactly `(s : Real) <= |log epsilon| -> s <= A_L` from the supplied full
+`A_terminal_spec`.
+
+The second declaration copies four explicit rates and four separately
+supplied termwise premises into the common allocation: Step 4, Step 2, Step 3,
+and Step 5.  Its fifth input is one ordered five-power absorption premise,
+which it copies directly into the allocation.  The same epsilon appears in
+every power.  No component field is inferred from the aggregate field.
+
+The complete source map is Definition 1.6 and equations (1.32) and (1.34) on
+printed page 14; equations (3.15), (3.18), and (3.19) on printed page 34;
+Proposition 5.16 on printed page 49; Proposition 6.1, Proposition 6.2 with
+equations (6.3)--(6.4), and Proposition 6.3 with equation (6.5) on printed
+page 61; and Steps 1--5 on printed page 62.  The Step-2 premise retains the
+equation-(3.19) factor `2`, the Step-4 premise retains the equation-(6.3)
+cardinality gain, and the aggregate field retains the equation-(6.5) Step-1
+base exponent.  Both declarations are all-dimensional.
+
+No scalar premise, rate choice, epsilon threshold, hierarchy, context,
+Formulae package, legacy enumeration, reverse representation,
+aggregate-to-termwise inference, high-dimensional estimate, Proposition 5.18
+result, uniform-time result, or Theorem 1 result is frozen.
+
+Review evidence dated 2026-08-18 gives source SHA-256
+`2990db1193a236e8d593c813b590b621f94fee25d428792580320507f703af10`
+(170 lines, 7279 bytes, imports nine, public two, private zero).  Strict,
+future-downstream, allowed-axiom, dependency, and independent final-byte
+audits passed.
+
+The two public names enter both registries in source order; no private name is
+registered.  Clean verified predecessor
+`83ba09c7c3b9723b5340d854a1f72719edc0a07b` has actual counts 9,474 build
+jobs, 818 umbrella modules, 819 trust files, an 818-module/1,619-edge import
+DAG, 5,203 axiom declarations, 7,356 blueprint declarations, English 16, and
+links 16 files/11 local links.  Static integration projects 9,475 build jobs,
+819 umbrella modules, 820 trust files, an 819-module/1,628-edge DAG, 5,205
+axiom declarations, 7,358 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until root-owned staged
+full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

@@ -15,16 +15,15 @@ its older example.
 ### Current checkpoint and verification status
 
 The current exact-nine-path verified checkpoint descends directly from clean
-verified predecessor `fe484a434e5dc7eb510e332ddaf08031113fee50`.  It adds
-one shared Step-4 combinatorics source, migrates its existing legacy owner,
-adds one lexical umbrella and axiom-audit import, and updates the five English
-ledgers.  The blueprint registry and `PageSixtyTwoFinalRateConstructors` are
-unchanged.
+verified predecessor `83ba09c7c3b9723b5340d854a1f72719edc0a07b`.  It adds
+one common final-rate constructor source, its lexical umbrella and axiom-audit
+imports, two public names in each registry, and updates the five English
+ledgers.
 
 On this exact staged nine-path index, the root-owned unique full verification
-passed with 9,474 build jobs, 818 umbrella modules, 819 trust files, an
-818-module/1,619-edge import DAG, 5,203 axiom declarations using only
-`Classical.choice`, `Quot.sound`, and `propext`, 7,356 blueprint declarations,
+passed with 9,475 build jobs, 819 umbrella modules, 820 trust files, an
+819-module/1,628-edge import DAG, 5,205 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,358 blueprint declarations,
 English 16, and links 16 files/11 local links.  Gate 9 performed its expected
 skip because `Boltzmann/Examples.lean` is absent, and gate 10 was clean.
 These are authoritative results from that unique full run on the exact staged
@@ -32,51 +31,45 @@ index, not static projections.  After this actualization only the generated
 umbrella, English-documentation, and documentation-link checks may be rerun;
 do not run a second full verification.
 
-### Current shared Step-4 combinatorics-owner frontier
+### Current common final-rate constructor frontier
 
-The authoritative common source is
-`Boltzmann/Estimates/PageSixtyTwoCommonStepFourRate.lean`, SHA-256
-`644e8726b4cffd7944ab2c618c2abf8a72fba500c09b80bafe343294ecbe40d5`,
-155 lines and 6315 bytes, with one lexical import, one public theorem, and two
-private theorems.  The migrated legacy source is
-`Boltzmann/Estimates/PageSixtyTwoStepFourRate.lean`, SHA-256
-`862140d86cfa0236d87533fa5d8702f54eca72e5c268ee2c6108f64e5eb48a11`,
-114 lines and 4763 bytes, with four lexical imports, one public theorem, and
-no private declarations.
+The authoritative source is
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalRateConstructors.lean`, SHA-256
+`2990db1193a236e8d593c813b590b621f94fee25d428792580320507f703af10`,
+170 lines and 7279 bytes, with nine lexical direct-owner imports, two public
+declarations, and no private declarations.  The public API, in source order,
+is
+`commonFinalLayerStepFourBudget_le_epsilonPower_of_terminal` and
+`CommonFinalLayerPaperRateAllocation.of_scalarBounds`.
 
-`stepFourNonemptySubsetSum_le_binomial` keeps its fully qualified name,
-signature, and complete theorem body byte-for-byte.  Its private real-power
-factorization helper also moves byte-for-byte.  The complement-cardinality
-helper keeps its exact signature and paper carrier while using an explicit
-local equivalence instead of depending on the legacy module.  The legacy
-`stepFourNonemptySubsetSum_le_paperTheta_of_terminalAbsorption` declaration
-and proof body likewise remain byte-identical.
+The Step-4 theorem consumes an explicit terminal comparison and transports it
+to the requested paper particle number.  It preserves the nonempty
+`PaperLabelSubset` carrier, complementary `PaperParticleLabel` subtype and
+cardinality, natural powers, epsilon, and arbitrary rate.  Its only floor use
+is the supplied implication
+`(s : Real) <= |log epsilon| -> s <= A_L`.
 
-The direct sources of the common majorant are equation (3.15) on printed
-page 34 for the finite cumulant expansion, Proposition 6.2, equation (6.3),
-on printed page 61 for the cardinality gain, and Step 4 on printed page 62.
-It preserves the nonempty `PaperLabelSubset s` carrier, complementary
-`PaperParticleLabel` subtype and `Fintype.card`, `ENNReal.ofReal`, exponent
-`base + gain * H.card`, and exact right side
-`ofReal (epsilon ^ base) * (massBound + ofReal (epsilon ^ gain)) ^ s`.
-The powerset/binomial calculation is Lean-derived and is not stated verbatim
-in the paper.
+The allocation constructor takes four rates and four independent termwise
+premises for Steps 4, 2, 3, and 5, all at the same epsilon.  It copies them
+fieldwise.  Its fifth input is the ordered five-power absorption containing
+the Step-1 base power followed by the four allocated rate powers; that
+aggregate premise is copied directly and is never inverted into a component
+bound.
 
-Definition 1.6 and equations (1.32) and (1.34) on printed page 14 supply the
-legacy specialization's exponent and natural terminal cap.  Its full
-`A_terminal_spec` transports the literal logarithmic particle range to
-`s <= A_L`; the terminal scalar absorption remains explicit.  Equation
-(3.19) on printed page 34 and its factor `2` remain unchanged in the separate
-Step-2 iteration and are not consumed by this shared Step-4 theorem.
+The complete paper map is Definition 1.6 and equations (1.32) and (1.34) on
+printed page 14; equations (3.15), (3.18), and (3.19) on printed page 34;
+Proposition 5.16 on printed page 49; Proposition 6.1, Proposition 6.2 with
+equations (6.3)--(6.4), and Proposition 6.3 with equation (6.5) on printed
+page 61; and Steps 1--5 on printed page 62.  The declarations are
+all-dimensional and retain the equation-(3.19) factor `2` through the common
+Step-2 closure.
 
-Both existing public registry and axiom-print entries remain exact-once and
-unmoved, so this migration adds no public API name; both private declarations
-remain absent.  No context, hierarchy, threshold, allocation, Formulae
-package, reverse representation, aggregate-to-termwise inference,
-high-dimensional estimate, uniform-time theorem, or Theorem 1 conclusion is
-constructed.  The next dependency-honest frontier is a common final-rate
-constructor that consumes this shared majorant directly, followed by the
-combined common threshold.
+The module constructs no scalar input, rate choice, epsilon threshold,
+hierarchy, context, Formulae package, legacy enumeration, reverse
+representation, high-dimensional estimate, uniform-time theorem, or Theorem
+1 conclusion.  The next dependency-honest frontier is to move the
+context-free five-power absorber to its shared lower owner and then produce
+the common combined rate threshold.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
