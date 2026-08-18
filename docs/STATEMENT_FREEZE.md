@@ -9233,6 +9233,80 @@ an 825-module/1,681-edge DAG, 5,216 axiom declarations, 7,369 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
 
+## Representation-neutral layer-zero structural freeze
+
+The owner module adds four public declarations while preserving its six
+established declarations in their exact source order:
+
+- `Boltzmann.Main.truncatedCorrelation_zero_eq_proposition325LayerZeroCumulantExpansion_of_initialTotalErrorZero`;
+- `Boltzmann.Main.ofReal_proposition325LayerZeroCumulantExpansion_symm_ae_eq_initialSeries_of_initialTotalErrorZero`;
+- `Boltzmann.Main.initialSeriesZeroTimeCorrelationBound_iff_proposition325LayerZeroCumulantExpansionBound_of_initialTotalErrorZero`;
+- `Boltzmann.Main.zeroTimeCorrelationBound_iff_proposition325LayerZeroCumulantExpansionBound_of_representationNeutralConsumerView`.
+
+The first three use exactly `Proposition325Equation315` and
+`Proposition325InitialTotalErrorZero` in place of the full legacy
+equation-(3.18) package.  The fourth projects those same clauses from
+`Proposition325RepresentationNeutralConsumerView`.  The established
+truncated-correlation, almost-everywhere initial-series, and aggregate-bound
+equivalence signatures are byte-for-byte unchanged; their implementations
+delegate to the new cores through `h318.1`.
+
+The downstream bridge freezes two more public declarations, in source order:
+
+- `Boltzmann.Main.correlationErrorL1_zero_le_layerZeroCumulantExpansionGapL1_add_excludedOverlap_of_initialClauses`;
+- `Boltzmann.Main.correlationErrorL1_zero_le_layerZeroCumulantExpansionGapL1_add_excludedOverlap_of_representationNeutralConsumerView`.
+
+The minimal theorem takes equation (3.15),
+`Proposition325InitialApproximation`, and
+`Proposition325InitialTotalErrorZero`; the convenience theorem only projects
+those clauses from the neutral view.  Both retain the literal complete
+layer-zero aggregate-gap `L1` norm and one integral over the hard-core
+complement.  They assume the same initial-law and original-flow matches, the
+explicit layer-zero truncation match, and `1 <= s <= A 0`.
+
+The source map is Definition 1.3 and equations (1.7)--(1.8) and (1.11),
+printed page 5; inherited Definition 1.4 and equation (1.13), together with
+the equation-(1.18) target, printed page 6; equation (1.32), printed page 14;
+Proposition 3.25, equation (3.15), the initial-value clause of equation (3.16),
+and the zero-layer clause of equation (3.18), printed page 34; Proposition
+5.18 and equations (5.70)--(5.82), printed pages 54--56, as the still-unproved
+analytic aggregate source; and Step 5 on printed page 62 as the downstream
+overlap estimate.  Equation (1.13) is inherited context only: the bridge
+takes the normalized initial density directly and neither assumes nor proves
+a solution initial condition.
+
+Every conclusion remains aggregate-level.  Both directions of the boundary
+equivalence transport one almost-everywhere equality of complete integrands;
+no individual cumulant, subset term, or fixed-label fact follows from an
+aggregate identity.  No theorem reconstructs a Formulae package, class
+enumeration, integral realization, full equation-(3.16)/(3.18) payload,
+layer-zero truncation match, analytic aggregate bound, excluded-overlap rate,
+Proposition 5.18, or Theorem 1.
+
+Review evidence dated 2026-08-18 gives owner SHA-256
+`0198155dd2dd989d839059f262ca95309af2c216d0db1fa7e72047a8afbf4367`
+(368 lines, 19604 bytes, four lexical imports, ten public declarations, no
+private declaration) and bridge SHA-256
+`7e725ce636ede752c0ca2d2289a5933b524a5b95800b7ce08171791a69937fd1`
+(161 lines, 7999 bytes, six lexical imports, two public declarations, no
+private declaration).  Strict source, target, critical downstream, API,
+allowed-axiom, trust, layer, hygiene, and independent final-byte audits passed.
+
+Clean verified predecessor
+`81f8c98f3843feab440252873281d7ca2dfd24d5` has actual counts 9,481 build
+jobs, 825 umbrella modules, 826 trust files, an 825-module/1,681-edge DAG,
+5,216 axiom declarations, 7,369 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact ten-path static integration projects
+9,482 build jobs, 826 umbrella modules, 827 trust files, an
+826-module/1,689-edge DAG, 5,222 axiom declarations, 7,375 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
+The next theorem-facing seam is the already strict-prototyped terminal common
+composition: replace the explicit closed-time zero-boundary premise by a
+terminal common-context layer-zero truncation match and the complete
+layer-zero aggregate bound, without any common-to-legacy conversion.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

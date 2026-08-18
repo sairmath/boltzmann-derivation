@@ -10566,3 +10566,62 @@ projects 9,481 build jobs, 825 umbrella modules, 826 trust files, an
 825-module/1,681-edge DAG, 5,216 axiom declarations, 7,369 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## Representation-neutral zero-time structural assumptions
+
+The refactored layer-zero boundary now separates the exact formula clauses
+from their legacy implementation payload.  Its first three new cores assume
+`Proposition325Equation315` and `Proposition325InitialTotalErrorZero`; they do
+not assume the positive-layer parts of equation (3.18), class enumerations,
+or integral realizations.  The generated-boundary equivalence additionally
+assumes the existing initial-law and original-flow matches,
+`Proposition325LayerZeroTruncationMatch`, and dimension compatibility.  Its
+consumer-view entry point merely projects the two formula clauses.
+
+The new zero-time error bridge adds exactly
+`Proposition325InitialApproximation`, the initial-value clause of equation
+(3.16).  It retains the initial-law and original-flow matches, the explicit
+layer-zero truncation match, and `1 <= s <= A 0`.  Its conclusion leaves the
+complete aggregate-gap norm and the hard-core complement integral literal;
+neither analytic term is assumed bounded or silently discarded.
+
+Definition 1.3 and equations (1.7)--(1.8) and (1.11), printed page 5, supply
+the inherited initial-series representation.  Definition 1.4 and equation
+(1.13), printed page 6, are inherited paper context for comparison with
+`f_0`; the structural bridge takes the normalized initial density directly
+and neither assumes nor proves a solution initial condition.  Equation
+(1.18), page 6, is the target error; equation (1.32), page 14, supplies the
+cap transport; Proposition 3.25, equation (3.15), the initial-value clause of
+equation (3.16), and the zero-layer clause of equation (3.18), printed page
+34, supply the exact structural clauses.  Proposition 5.18 and equations (5.70)--(5.82),
+pages 54--56, remain the unproved analytic aggregate source.  Step 5 on page
+62 is only the downstream source for bounding the retained overlap term.
+
+The three legacy theorem signatures are byte-for-byte unchanged and their
+bodies delegate to the minimal cores only through `h318.1`.  No theorem
+reconstructs complete equation (3.16), equation (3.18), either Formulae
+package, a class enumeration, or an integral realization.  Both directions
+of the aggregate-bound equivalence use the same almost-everywhere equality of
+whole integrands; no summand, individual cumulant, or fixed-subset fact is
+inferred from an aggregate identity.  No layer-zero truncation match,
+aggregate estimate, excluded-overlap rate, Proposition 5.18, or Theorem 1 is
+proved.
+
+The owner source is frozen at SHA-256
+`0198155dd2dd989d839059f262ca95309af2c216d0db1fa7e72047a8afbf4367`
+(368 lines, 19604 bytes, four lexical imports, ten public declarations, no
+private declaration).  The bridge is frozen at SHA-256
+`7e725ce636ede752c0ca2d2289a5933b524a5b95800b7ce08171791a69937fd1`
+(161 lines, 7999 bytes, six lexical imports, two public declarations, no
+private declaration).  Strict source, target, critical downstream, API,
+allowed-axiom, trust, layer, hygiene, and independent final-byte audits passed.
+
+Clean verified predecessor
+`81f8c98f3843feab440252873281d7ca2dfd24d5` has actual counts 9,481 build
+jobs, 825 umbrella modules, 826 trust files, an 825-module/1,681-edge DAG,
+5,216 axiom declarations, 7,369 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact ten-path static integration projects
+9,482 build jobs, 826 umbrella modules, 827 trust files, an
+826-module/1,689-edge DAG, 5,222 axiom declarations, 7,375 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.

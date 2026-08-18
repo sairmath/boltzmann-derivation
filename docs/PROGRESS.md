@@ -18794,3 +18794,58 @@ projects 9,481 build jobs, 825 umbrella modules, 826 trust files, an
 825-module/1,681-edge DAG, 5,216 axiom declarations, 7,369 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## 2026-08-18: neutralize the layer-zero Proposition-3.25 seam
+
+Refactored `Proposition325LayerZeroCumulantExpansionBoundary.lean` without
+changing any of its three established theorem signatures.  Three new cores
+replace the complete legacy equation-(3.18) input by exactly
+`Proposition325Equation315` and `Proposition325InitialTotalErrorZero`; the old
+bodies delegate through `h318.1`.  A fourth theorem projects those clauses
+from `Proposition325RepresentationNeutralConsumerView` and proves that the
+generated `ZeroTimeCorrelationBound` is exactly the bound on the complete
+layer-zero cumulant aggregate.
+
+Added `Proposition518RepresentationNeutralZeroTimeBridge.lean`.  Its minimal
+core also consumes `Proposition325InitialApproximation`, the initial-value
+clause of equation (3.16), and bounds the genuine generated zero-time error by
+the literal complete aggregate-gap norm plus one hard-core complement
+integral.  Its second theorem only projects the three exact clauses from the
+neutral consumer view.  No legacy class enumeration or integral realization
+occurs in either new signature.
+
+The direct and inherited map is Definition 1.3 and equations (1.7)--(1.8) and
+(1.11), printed page 5; inherited Definition 1.4 and equation (1.13), and the
+target equation (1.18), printed page 6; equation (1.32), printed page 14;
+Proposition 3.25, equation (3.15), the initial-value clause of equation (3.16),
+and the zero-layer clause of equation (3.18), printed page 34; Proposition
+5.18 and equations (5.70)--(5.82), printed pages 54--56, only as the unproved
+analytic aggregate source; and Step 5 on printed page 62 as the downstream
+overlap estimate.  The new bridge directly takes the normalized initial
+density and neither assumes nor proves a solution initial condition.
+
+Every result remains aggregate-level.  The two directions of the boundary
+equivalence transport one almost-everywhere equality of whole integrands; no
+individual cumulant or fixed-subset fact is inferred.  No Formulae package,
+layer-zero truncation match, analytic aggregate estimate, excluded-overlap
+rate, Proposition 5.18, or Theorem 1 is constructed.
+
+The frozen owner SHA-256 is
+`0198155dd2dd989d839059f262ca95309af2c216d0db1fa7e72047a8afbf4367`
+(368 lines, 19604 bytes, imports four, public ten, private zero).  The frozen
+bridge SHA-256 is
+`7e725ce636ede752c0ca2d2289a5933b524a5b95800b7ce08171791a69937fd1`
+(161 lines, 7999 bytes, imports six, public two, private zero).  Both strict
+sources, their targets, the full raw-aggregate zero-time downstream target,
+API preservation, allowed axioms, trust, layers, hygiene, and an independent
+final-byte audit passed before static integration.
+
+Clean verified predecessor
+`81f8c98f3843feab440252873281d7ca2dfd24d5` has actual counts 9,481 build
+jobs, 825 umbrella modules, 826 trust files, an 825-module/1,681-edge DAG,
+5,216 axiom declarations, 7,369 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact ten-path static integration projects
+9,482 build jobs, 826 umbrella modules, 827 trust files, an
+826-module/1,689-edge DAG, 5,222 axiom declarations, 7,375 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
