@@ -7963,3 +7963,47 @@ umbrella modules, 828 trust files, an 827-module/1,704-edge DAG, 5,226 axiom
 declarations, 7,379 blueprint declarations, English 16, and links 16 files/11
 local links.  These values remain pending until root-owned staged full
 verification.
+
+### Representation-neutral complete raw aggregate boundary
+
+| Direct or inherited paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (1.18), printed page 6; equation (3.15) and the initial-value clause of equation (3.16), printed page 34 | `Boltzmann.Main.layerZeroCumulantExpansionBoundaryIntegral_le_gap_add_excludedOverlap_of_initialApproximation` | Bounds the complete aggregate/nonoverlap-product integral by the unrestricted aggregate gap plus one literal excluded-overlap integral.  A separate clipping inequality handles negative aggregate values; no nonnegativity is assumed. |
+| Equations (1.32), (1.34), printed page 14; equation (5.70), printed page 54; equations (5.74)--(5.80), printed page 55; corrected route toward equations (5.81)--(5.82), printed page 56; Step 5, printed page 62 | `Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_initialApproximation_of_rawAggregate_of_aeSpatialDensityBound_fixedScales` | Fixes `d`, `L`, finite `rho`, and their dimension/finiteness hypotheses before one positive threshold.  It keeps the whole raw representation and initial spatial-density bound explicit and absorbs the gap and overlap powers at the same epsilon through `Fin 2`. |
+| The preceding sources and the representation-neutral projection of Proposition 3.25 | `Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_representationNeutralConsumerView_of_rawAggregate_of_aeSpatialDensityBound_fixedScales` | Replaces only the initial approximation by the neutral consumer view; it neither constructs nor equates full representation packages. |
+| The preceding sources in a `MainEstimateCommonContext` | `Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_commonContext_of_rawAggregate_of_aeSpatialDensityBound_fixedScales` | Projects only `RepresentationNeutralMainEstimates.proposition325.initialApproximation`; the supplied whole raw representation and initial density cap remain premises. |
+
+The fixed-scale interface preserves `2 <= d`, the exact logarithmic particle
+range in `Proposition325LayerZeroCumulantExpansionBound`, `paperTheta d`, and
+the same `parameters.epsilon` in the aggregate-gap bound, excluded-overlap
+bound, two-power absorption, and conclusion.  The real aggregate is not
+silently treated as nonnegative: `ENNReal.ofReal` clipping is proved
+distance-decreasing against the nonnegative product density.
+
+Equation (1.32) supplies the surrounding hierarchy scale at fixed `L`, while
+equation (1.34) supplies the paper exponent.  The threshold and structural
+inequality are Lean-derived and are not printed verbatim.  The corrected
+selected-forest argument is only a route toward equations (5.81)--(5.82), not
+a proof of printed equation (5.81) or complete equation (5.82).
+
+No new declaration uses the zero-layer clause of equation (3.18), a
+zero-error premise, or a truncation match.  No initial law, original flow,
+raw aggregate representation, density bound, common family, legacy package,
+individual cumulant identity, `B0` estimate, Proposition 5.18, or Theorem 1
+is constructed.
+
+The source is frozen at SHA-256
+`aafc585995cd5ca2a35373b9ec8f5a11c114fc6d8cff3ce147b13ac65587358c`
+(432 lines, 21619 bytes, imports fourteen, public four, private seven).  The
+four declarations enter both public registries exact-once in source order;
+all seven private helpers are absent.
+
+Clean verified predecessor
+`99bf983490649aeb95468f748eaa97b85e444134` has actual counts 9,483 build
+jobs, 827 umbrella modules, 828 trust files, an 827-module/1,704-edge DAG,
+5,226 axiom declarations, 7,379 blueprint declarations, English 16, and links
+16 files/11 local links.  Static integration projects 9,484 build jobs, 828
+umbrella modules, 829 trust files, an 828-module/1,718-edge DAG, 5,230 axiom
+declarations, 7,383 blueprint declarations, English 16, and links 16 files/11
+local links.  These values remain pending until root-owned staged full
+verification.

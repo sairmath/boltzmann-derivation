@@ -15,22 +15,21 @@ its older example.
 ### Current checkpoint and verification status
 
 This exact-nine-path verified integration descends directly from clean verified
-predecessor `145667f810dd78c1a32b38c3c627ca657e8b88bc`.  It refactors two
-existing source owners, registers three new public declarations in both
-registries, and updates the five English ledgers.  `Boltzmann.lean` is
-unchanged because no module is added.  Strict trust-zero source, target,
+predecessor `99bf983490649aeb95468f748eaa97b85e444134`.  It adds one source
+module, its umbrella import, four public declarations in both registries, and
+updates the five English ledgers.  Strict trust-zero source, target,
 direct-downstream, API, allowed-axiom, dependency, and hygiene checks, followed
 by an independent final-byte source audit, passed before the root-owned unique
 full verification on the exact staged index.
 
 The predecessor's authoritative counts are 9,483 build jobs, 827 umbrella
-modules, 828 trust files, an 827-module/1,699-internal-edge import DAG, 5,223
+modules, 828 trust files, an 827-module/1,704-internal-edge import DAG, 5,226
 axiom declarations using only `Classical.choice`, `Quot.sound`, and `propext`,
-7,376 blueprint declarations, English 16, and links 16 files/11 local links.
+7,379 blueprint declarations, English 16, and links 16 files/11 local links.
 The root-owned unique full verification on the exact staged nine-path index
-passed with 9,483 build jobs, 827 umbrella modules, 828 trust files, an
-827-module/1,704-internal-edge DAG, 5,226 axiom declarations using only
-`Classical.choice`, `Quot.sound`, and `propext`, 7,379 blueprint declarations,
+passed with 9,484 build jobs, 828 umbrella modules, 829 trust files, an
+828-module/1,718-internal-edge DAG, 5,230 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,383 blueprint declarations,
 English 16, and links 16 files/11 local links.  Gate 9 skipped as expected
 because `Boltzmann/Examples.lean` is absent, and generated/dependency gate 10
 was clean.  After that unique run, only this handoff was actualized and
@@ -38,54 +37,51 @@ restaged; no Lean or full verification was rerun.  Only the permitted
 post-actualization umbrella, English, and documentation-link checks were
 rerun, and all three passed.
 
-### Current representation-neutral raw aggregate rate frontier
+### Current representation-neutral aggregate-bound frontier
 
-`Boltzmann/Estimates/Proposition518Equation579H0SelectedAggregateLIntegral.lean`
+`Boltzmann/Main/Proposition518RepresentationNeutralRawAggregateBoundary.lean`
 is frozen at SHA-256
-`484b4c2807878aca17a839cbba3b83afc582fbe16c635905bfa73847b4b17375`
-(1028 lines, 46603 bytes, four lexical direct-owner imports, four public
-declarations, and 31 private declarations).  It adds the public neutral core
-`Boltzmann.Estimates.lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_preAbsorptionIntegralSum_of_initialApproximation`.
-The analogous signed ambient-series neutral seam remains private.
+`aafc585995cd5ca2a35373b9ec8f5a11c114fc6d8cff3ce147b13ac65587358c`
+(432 lines, 21619 bytes, fourteen lexical direct-owner imports, four public
+declarations, and seven private declarations).  Its public surface, in source
+order, is:
 
-`Boltzmann/Main/Proposition518Equation579RawAggregateCumulantRate.lean` is
-frozen at SHA-256
-`023a8cfe0b18211ffa0dcc408b722dca97b652c9c466d07bd73a2c7a68dcea4f`
-(444 lines, 21621 bytes, six lexical direct-owner imports, five public
-declarations, and seven private declarations).  It adds, in source order,
-`Boltzmann.Main.layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate_of_initialApproximation`
-and
-`Boltzmann.Main.exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_rawAggregate_of_initialApproximation_fixedScales`.
+1. `Boltzmann.Main.layerZeroCumulantExpansionBoundaryIntegral_le_gap_add_excludedOverlap_of_initialApproximation`;
+2. `Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_initialApproximation_of_rawAggregate_of_aeSpatialDensityBound_fixedScales`;
+3. `Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_representationNeutralConsumerView_of_rawAggregate_of_aeSpatialDensityBound_fixedScales`;
+4. `Boltzmann.Main.exists_pos_proposition325LayerZeroCumulantExpansionBound_of_commonContext_of_rawAggregate_of_aeSpatialDensityBound_fixedScales`.
 
-The neutral cores retain the literal fixed-`H0` carriers, the complete supplied
-`Proposition518Equation579RawAggregateCumulantRepresentation`, the exact
-finite nonempty-`H0` sum, and, for the rate theorem, the supplied
-`AESpatialDensityBound`.  They replace only the complete equation-(3.16)
-package by `Proposition325InitialApproximation`.  Every established public
-signature is byte-for-byte unchanged; the compatibility proofs project only
-`h316.1` in the forward direction.  The final initial-law theorem and its
-body are unchanged because constructing the raw aggregate representation
-still genuinely consumes the complete legacy premises.
+The structural theorem bounds the complete layer-zero boundary integrand by
+the unrestricted whole-aggregate gap plus exactly one literal excluded-overlap
+integral.  The real aggregate may be negative: a private clipping lemma proves
+that embedding it with `ENNReal.ofReal` cannot increase its distance from the
+nonnegative product density, rather than fabricating a sign assumption.  The
+fixed-scale rate gives the aggregate gap and overlap term one midpoint rate at
+the same epsilon and absorbs their `Fin 2` family into the exact paper rate.
 
-The source map is equation (1.32), printed page 14, for terminal-cap transport;
-equation (3.15) and only the initial-value clause of equation (3.16), printed
-page 34; equation (5.70), printed page 54; equations (5.74)--(5.80), printed
-page 55; and the corrected analytic route toward equations (5.81)--(5.82),
-printed page 56.  The neutral gap and threshold are Lean-derived interfaces,
-not statements printed verbatim.  They use no zero-layer clause of equation
-(3.18), `Proposition325InitialTotalErrorZero`, or layer-zero truncation match.
+The whole raw representation and finite initial `AESpatialDensityBound` remain
+explicit inputs.  The neutral-view wrapper projects only
+`initialApproximation`; the common-context wrapper projects only
+`estimates.proposition325`.  No theorem constructs those inputs, consumes a
+zero-time boundary or layer-zero truncation match, reverses a representation,
+or extracts any termwise statement from a whole-aggregate equality.
 
-No theorem constructs the supplied whole raw representation or density bound,
-reconstructs equation (3.16) or a Formulae package, reverses a representation,
-or infers an individual summand from an aggregate identity.  Proposition 5.18,
-the excluded-overlap estimate and finite-power absorption, the terminal
-aggregate bound, and Theorem 1 remain unproved.
+The direct source map is equation (1.18), printed page 6; equations (1.32),
+(1.34), printed page 14; equation (3.15) and only the initial-value clause of
+equation (3.16), printed page 34; equation (5.70), printed page 54; equations
+(5.74)--(5.80), printed page 55; the corrected Lean-derived route toward, but
+not verbatim statements of, equations (5.81)--(5.82), printed page 56; and
+Step 5 on printed page 62.  Printed equation (5.81), complete equation (5.82),
+Proposition 5.18, the missing `B0` estimate, and Theorem 1 remain unproved.
 
-The next dependency-honest frontier is to combine this neutral raw aggregate
-gap with the literal excluded-overlap term and its finite two-term absorption
-on the way to the terminal aggregate bound.  Construction of the terminal
-layer-zero truncation/zero boundary remains an independent branch; it cannot
-be extracted from the whole raw aggregate.
+The next dependency-honest frontier is a terminal common-family consumer.  At
+the same terminal context it must retain the independently supplied
+`Proposition325LayerZeroTruncationMatch`, whole raw aggregate representation,
+and an initial-density `AESpatialDensityBound`.  The neutral view supplies the
+zero-layer clause of equation (3.18); the truncation match is instead the
+independent almost-everywhere seam between exact and truncated correlations.
+The positive-time terminal Maxwellian premise constrains `f(T)` and therefore
+does not by itself supply the required bound on `f0`.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
@@ -798,3 +794,58 @@ The work is ready for a local checkpoint only when the exact staged index is
 stable, every public declaration has a permitted axiom surface, the source
 hashes are frozen in the progress documents, and there are no unstaged or
 nonignored untracked files.  Do not push unless explicitly requested.
+
+## 11. Representation-neutral terminal aggregate frontier
+
+`Proposition518RepresentationNeutralRawAggregateBoundary.lean` now closes the
+complete layer-zero aggregate bound from three supplied neutral inputs: the
+initial approximation, the whole raw aggregate representation, and a finite
+initial spatial-density bound.  Its common-context endpoint projects only the
+neutral Proposition-3.25 view and does not reconstruct a legacy package.
+
+Keep three paper dependencies separate in the next terminal composition:
+
+1. the positive-time estimates inherit the complete Proposition-3.25 context,
+   equations (3.14)--(3.19), printed pages 33--34;
+2. the new aggregate-bound construction itself uses only equation (3.15) and
+   the initial-value clause of equation (3.16), printed page 34;
+3. the terminal neutral view supplies the zero-layer clause of equation
+   (3.18), while the separately supplied
+   `Proposition325LayerZeroTruncationMatch` is the independent almost-
+   everywhere seam between the exact and truncated correlations.
+
+The next strongest terminal consumer should therefore take, on the same
+terminal context, the truncation match, whole raw aggregate representation,
+and initial `AESpatialDensityBound`.  It may combine the new common-context
+endpoint with
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound`
+only in the forward direction.  The raw representation does not imply the
+truncation match, and the terminal positive-time Maxwellian premise does not
+by itself supply the required initial spatial-density bound.
+
+The new source also proves the exact structural inequality with a potentially
+negative real aggregate: `ENNReal.ofReal` clipping is controlled by a distance
+inequality rather than a fabricated nonnegativity fact.  The rate combines
+the aggregate gap and literal excluded-overlap integral using a two-element
+power family at one epsilon.  Do not split the whole raw equality into
+termwise identities or reverse a common representation into a legacy one.
+
+The complete source map is equation (1.18), printed page 6; equations (1.32),
+(1.34), printed page 14; equation (3.15) and the initial-value clause of
+equation (3.16), printed page 34; equation (5.70), printed page 54; equations
+(5.74)--(5.80), printed page 55; the corrected derived route toward equations
+(5.81)--(5.82), printed page 56; and Step 5 on printed page 62.  Neither
+printed equation (5.81), complete equation (5.82), Proposition 5.18, the
+missing `B0` estimate, nor Theorem 1 has been proved.
+
+The source is frozen at SHA-256
+`aafc585995cd5ca2a35373b9ec8f5a11c114fc6d8cff3ce147b13ac65587358c`
+(432 lines, 21619 bytes, fourteen lexical imports, four public declarations,
+seven private declarations).  Clean verified predecessor
+`99bf983490649aeb95468f748eaa97b85e444134` has actual counts 9,483 build
+jobs, 827 umbrella modules, 828 trust files, an 827-module/1,704-edge DAG,
+5,226 axiom declarations, 7,379 blueprint declarations, English 16, and links
+16 files/11 local links.  Pending static projections are 9,484 build jobs,
+828 umbrella modules, 829 trust files, an 828-module/1,718-edge DAG, 5,230
+axiom declarations, 7,383 blueprint declarations, English 16, and links 16
+files/11 local links.

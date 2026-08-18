@@ -18956,3 +18956,66 @@ jobs, 827 umbrella modules, 828 trust files, an 827-module/1,699-edge DAG,
 827-module/1,704-edge DAG, 5,226 axiom declarations, 7,379 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## 2026-08-18: close the representation-neutral raw aggregate boundary
+
+Added `Proposition518RepresentationNeutralRawAggregateBoundary.lean`.  Its
+structural theorem compares the complete real layer-zero aggregate, embedded
+with `ENNReal.ofReal`, directly against the equation-(1.18) nonoverlap product.
+It bounds that integral by the unrestricted aggregate gap plus exactly one
+literal excluded-overlap integral.
+
+The aggregate need not be nonnegative.  A private real/extended-nonnegative
+bridge proves that clipping a negative aggregate to zero does not increase
+its distance from the nonnegative product density.  Thus no sign premise is
+inserted into Proposition 5.18 or inferred from the supplied raw aggregate.
+
+The fixed-scale theorem holds `d`, `L`, finite `rho`, `2 <= d`, and
+`rho != top` fixed before selecting a positive `epsilon0`.  Every compatible
+parameter/data record, initial approximation, complete raw aggregate
+representation, and `AESpatialDensityBound` follows the threshold.  It gives
+the aggregate gap and excluded-overlap terms one midpoint rate and absorbs
+the resulting `Fin 2` family, evaluated at one common epsilon, into the exact
+paper rate.  Neutral-view and common-context wrappers project only the
+initial-approximation field.
+
+The direct map is equation (1.18), printed page 6; equations (1.32), (1.34),
+printed page 14; equation (3.15) and only the initial-value clause of equation
+(3.16), printed page 34; equation (5.70), printed page 54; equations
+(5.74)--(5.80), printed page 55; the corrected Lean-derived route toward
+equations (5.81)--(5.82), printed page 56; and Step 5 on printed page 62.  The
+new interfaces are derived and are not printed verbatim.
+
+The whole raw representation and initial spatial-density bound remain
+explicit.  The module uses no zero-layer clause of equation (3.18), zero-time
+boundary, initial law, flow, or truncation match.  It constructs no common
+family, representation, density bound, or `B0` estimate, reverses no package,
+and derives no termwise statement from an aggregate identity.  Printed
+equation (5.81), complete equation (5.82), Proposition 5.18, and Theorem 1
+remain outside the checkpoint.
+
+The next terminal consumer must keep three sources distinct: the positive
+branch inherits Proposition-3.25 equations (3.14)--(3.19), the new aggregate
+bound uses only equation (3.15) and the initial clause of equation (3.16),
+and the terminal neutral view supplies the zero-layer clause of equation
+(3.18).  The explicit terminal `Proposition325LayerZeroTruncationMatch`
+remains a separate almost-everywhere seam between the exact and truncated
+correlations.  The consumer must also retain the terminal whole raw
+representation and initial spatial-density bound.
+
+The source is frozen at SHA-256
+`aafc585995cd5ca2a35373b9ec8f5a11c114fc6d8cff3ce147b13ac65587358c`
+(432 lines, 21619 bytes, fourteen lexical imports, four public declarations,
+seven private declarations).  Strict source, target, API, allowed-axiom,
+external-private, terminal downstream, trust, layer, English, link, hygiene,
+and independent final-byte audits passed before static integration.
+
+Clean verified predecessor
+`99bf983490649aeb95468f748eaa97b85e444134` has actual counts 9,483 build
+jobs, 827 umbrella modules, 828 trust files, an 827-module/1,704-edge DAG,
+5,226 axiom declarations, 7,379 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact nine-path static integration projects
+9,484 build jobs, 828 umbrella modules, 829 trust files, an
+828-module/1,718-edge DAG, 5,230 axiom declarations, 7,383 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
