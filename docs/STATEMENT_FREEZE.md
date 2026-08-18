@@ -9307,6 +9307,83 @@ composition: replace the explicit closed-time zero-boundary premise by a
 terminal common-context layer-zero truncation match and the complete
 layer-zero aggregate bound, without any common-to-legacy conversion.
 
+## Terminal aggregate common closed-time freeze
+
+The frozen public declaration is
+`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound`.
+It has no private companion.
+
+The fixed binders are `d`, `L`, `T`, `beta`, an arbitrary real Maxwellian
+amplitude, and `Cstar 14`, followed by `2 <= d`, `0 < T`, `1 <= L`,
+`T < L`, `0 < beta`, and `0 < Cstar14`.  Only then is a positive `epsilon0`
+chosen.  The initial density, time-dependent solution, original flow,
+`PaperBoltzmannSolution`, epsilon and its positivity/bound, common context
+family, common analytic inputs, both terminal structural premises, `s` with
+`1 <= s <= |log epsilon|`, and real `t in [0,T]` all follow that threshold.
+
+The two extra predicates use exactly the same terminal data:
+
+`Proposition325LayerZeroTruncationMatch
+  (family.context ⟨T, hT, le_rfl⟩).data`
+
+and
+
+`Proposition325LayerZeroCumulantExpansionBound
+  (family.context ⟨T, hT, le_rfl⟩).data`.
+
+The proof projects the terminal neutral consumer view, applies
+`zeroTimeCorrelationBound_iff_proposition325LayerZeroCumulantExpansionBound_of_representationNeutralConsumerView`
+only in its whole-aggregate `.2` direction, and transports the resulting zero
+boundary through the exact stored epsilon and initial-density equalities.  It
+then invokes the existing common closed-time theorem forward.
+
+The exact conclusion remains
+
+`correlationErrorL1 epsilon
+    (originalGrandCanonicalEvolution originalFlow.regularity
+      originalFlow.dimension_at_least_two hepsilon f0)
+    s t.toNNReal (f t) <=
+  ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))`
+
+for every `t in Icc (0 : ℝ) (T : ℝ)`.  No carrier, normalization, solution,
+epsilon, or exponent is replaced.
+
+The paper map is Definition 1.3 and equations (1.7)--(1.8), (1.11), printed
+page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), printed page 6;
+Definition 1.6 and equation (1.30), printed page 13; equations (1.32), (1.34),
+printed page 14; Proposition 3.25 and equations (3.14)--(3.19), printed pages
+33--34, with only equation (3.15) and the zero-layer clause of equation (3.18)
+used in the added zero branch; Proposition 5.16, printed page 49; Proposition
+5.18 and equations (5.70)--(5.82), printed pages 54--56; Propositions 6.1--6.3
+and equations (6.1)--(6.5), printed page 61; and final assembly on printed
+page 62.
+
+The aggregate bound and truncation match remain explicit inputs.
+Proposition 5.18, the common family, analytic inputs, hierarchy, interval
+subdivision, and actual Maxwellian constant are not constructed.  There is no
+legacy payload, reverse representation, Formulae reconstruction,
+aggregate-to-termwise implication, component estimate, or Theorem 1 proof.
+
+Review evidence dated 2026-08-18 gives source SHA-256
+`8c53cda3e6d0c211687d8b2cd0ea0d985fd01d2a737ccb15d31e329a3c495a0e`
+(125 lines, 6705 bytes, ten lexical imports, one public declaration, no
+private declaration).  Strict trust-zero source, target, API, allowed-axiom,
+dependency, hygiene, production-byte, and independent owner audits passed.
+
+Clean verified predecessor
+`433ea2fa5c4d57f97d122843f8e40df242d6ece6` has actual counts 9,482 build
+jobs, 826 umbrella modules, 827 trust files, an 826-module/1,689-edge DAG,
+5,222 axiom declarations, 7,375 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact nine-path static integration projects
+9,483 build jobs, 827 umbrella modules, 828 trust files, an
+827-module/1,699-edge DAG, 5,223 axiom declarations, 7,376 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
+The next frozen frontier must construct the terminal complete aggregate bound
+and the terminal exact-versus-truncated match without reversing a legacy
+package or extracting termwise data from an aggregate statement.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

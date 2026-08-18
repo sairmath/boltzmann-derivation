@@ -14,73 +14,76 @@ its older example.
 
 ### Current checkpoint and verification status
 
-This verified exact-ten-path integration descends directly from clean
-predecessor `81f8c98f3843feab440252873281d7ca2dfd24d5`.  It refactors one
-existing source, adds one source, adds the latter to the umbrella, registers
-six new public declarations in both registries, and updates the five English
-ledgers.  Root staged exactly ten paths and ran the unique full verification
-on that exact index.
+This exact-nine-path verified integration descends directly from clean
+verified predecessor `433ea2fa5c4d57f97d122843f8e40df242d6ece6`.  It adds one
+source and its umbrella import, registers one public declaration in both
+registries, and updates the five English ledgers.  Strict trust-zero source,
+target, API, allowed-axiom, dependency, and hygiene checks passed before the
+root-owned unique full verification on the exact staged index.
 
-The authoritative result is 9,482 build jobs, 826 umbrella modules, 827 trust
-files, an 826-module/1,689-internal-edge import DAG, 5,222 axiom declarations
-using only `Classical.choice`, `Quot.sound`, and `propext`, 7,375 blueprint
-declarations, English 16, and links 16 files/11 local links.  Gate 9 skipped as
-expected because `Boltzmann/Examples.lean` is absent, and generated/dependency
-gate 10 was clean.  After that unique run, only this current handoff section
-was actualized and restaged; no Lean target or full verification was rerun.
-Only the permitted post-actualization umbrella, English, and documentation-
-link checks were rerun, and all three passed.
+The predecessor's authoritative counts are 9,482 build jobs, 826 umbrella
+modules, 827 trust files, an 826-module/1,689-internal-edge import DAG, 5,222
+axiom declarations using only `Classical.choice`, `Quot.sound`, and `propext`,
+7,375 blueprint declarations, English 16, and links 16 files/11 local links.
+The root-owned unique full verification on the exact staged nine-path index
+passed with 9,483 build jobs, 827 umbrella modules, 828 trust files, an
+827-module/1,699-internal-edge DAG, 5,223 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,376 blueprint declarations,
+English 16, and links 16 files/11 local links.  Gate 9 skipped as expected
+because `Boltzmann/Examples.lean` is absent, and generated/dependency gate 10
+was clean.  After that unique run, only this handoff was actualized and
+restaged; no Lean or full verification was rerun.  Only the permitted
+post-actualization umbrella, English, and documentation-link checks were
+rerun, and all three passed.
 
-### Current representation-neutral zero-time frontier
+### Current terminal aggregate closed-time frontier
 
-The refactored owner
-`Boltzmann/Main/Proposition325LayerZeroCumulantExpansionBoundary.lean` is
-frozen at SHA-256
-`0198155dd2dd989d839059f262ca95309af2c216d0db1fa7e72047a8afbf4367`
-(368 lines, 19604 bytes, four lexical direct-owner imports, ten public
-declarations, no private declaration).  Three new minimal cores replace the
-legacy dependency on complete equation (3.18) by exactly equation (3.15) and
-`Proposition325InitialTotalErrorZero`.  The three established legacy theorem
-signatures are byte-for-byte unchanged and delegate only through `h318.1`.
-One consumer-view theorem gives the exact generated
-`ZeroTimeCorrelationBound` iff the complete layer-zero aggregate bound.
+`Boltzmann/Main/CommonClosedTimeTerminalAggregateBoundary.lean` is frozen at
+SHA-256
+`8c53cda3e6d0c211687d8b2cd0ea0d985fd01d2a737ccb15d31e329a3c495a0e`
+(125 lines, 6705 bytes, ten lexical direct-owner imports, one public
+declaration, no private declaration).  Its theorem is
+`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound`.
 
-The new structural source
-`Boltzmann/Main/Proposition518RepresentationNeutralZeroTimeBridge.lean` is
-frozen at SHA-256
-`7e725ce636ede752c0ca2d2289a5933b524a5b95800b7ce08171791a69937fd1`
-(161 lines, 7999 bytes, six lexical direct-owner imports, two public
-declarations, no private declaration).  Its minimal core consumes equation
-(3.15), `Proposition325InitialApproximation`, and
-`Proposition325InitialTotalErrorZero`.  It bounds the genuine generated
-zero-time error by the literal complete aggregate-gap norm plus one literal
-hard-core complement integral.  Its sole convenience wrapper projects those
-three clauses from `Proposition325RepresentationNeutralConsumerView`.
+The fixed `d`, `L`, `T`, `beta`, real Maxwellian amplitude, `Cstar 14`, and
+all six structural hypotheses precede the positive epsilon threshold.  The
+initial density, solution, original flow, paper-solution proof, epsilon,
+common family, analytic inputs, both terminal structural premises, particle
+number, and real time all follow that threshold.  Both extra premises use the
+same literal terminal context `family.context ⟨T, hT, le_rfl⟩`: one is
+`Proposition325LayerZeroTruncationMatch`, and the other is the complete
+`Proposition325LayerZeroCumulantExpansionBound`.
 
-The direct map is Definition 1.3 and equations (1.7)--(1.8) and (1.11),
-printed page 5; Definition 1.4 and equations (1.13) and (1.18), printed page
-6; equation (1.32), printed page 14; Proposition 3.25, equation (3.15), the
-initial-value clause of equation (3.16), and the zero-layer clause of equation
-(3.18), printed page 34; Proposition 5.18 and equations
-(5.70)--(5.82), printed pages 54--56, only as the still-unproved analytic
-aggregate source; and Step 5 on printed page 62 as the downstream overlap
-estimate.  Equation (1.13) is inherited paper context: the new structural
-theorems take the normalized initial density directly and prove no solution
-initial condition.
+At that context, the terminal neutral consumer view is projected from
+`inputs.mainEstimates`.  The exact aggregate equivalence is consumed only in
+its forward `.2` direction to produce `ZeroTimeCorrelationBound`; the stored
+epsilon and initial-density equalities transport that boundary to the outer
+objects, after which the existing common closed-time theorem is applied
+forward.  The conclusion is unchanged: the raw generated
+`correlationErrorL1` is bounded on real `Icc (0 : ℝ) T`, with nonnegative-real
+time argument exactly `t.toNNReal` and exponent `paperThetaZero d / 2`.
 
-Every statement remains aggregate-level.  Both directions of the boundary
-equivalence use an almost-everywhere equality of whole integrands; no
-individual cumulant or fixed-subset fact is inferred.  Neither source
-constructs a formula package, class enumeration, integral realization,
-layer-zero truncation match, analytic aggregate estimate, excluded-overlap
-rate, Proposition 5.18, or Theorem 1.  There is no reverse representation.
+The complete map is Definition 1.3 and equations (1.7)--(1.8), (1.11),
+printed page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), printed
+page 6; Definition 1.6 and equation (1.30), printed page 13; equations (1.32),
+(1.34), printed page 14; Proposition 3.25 and equations (3.14)--(3.19),
+printed pages 33--34, with only equation (3.15) and the zero-layer clause of
+equation (3.18) used in the new zero branch; Proposition 5.16, printed page
+49; Proposition 5.18 and equations (5.70)--(5.82), printed pages 54--56;
+Propositions 6.1--6.3 and equations (6.1)--(6.5), printed page 61; and the
+final assembly on printed page 62.
 
-The next dependency-honest theorem-facing node is the already strict ignored
-terminal common composition: retain the closed-time threshold and raw
-conclusion, but replace its explicit `ZeroTimeCorrelationBound` premise by a
-terminal `Proposition325LayerZeroTruncationMatch` and
-`Proposition325LayerZeroCumulantExpansionBound`.  The terminal common context's
-neutral view supplies the exact bridge; no legacy payload is introduced.
+Proposition 5.18 is not proved: its complete aggregate estimate remains the
+second explicit terminal premise.  The theorem also constructs no truncation
+match, family, analytic input, hierarchy, interval subdivision, or actual
+Maxwellian-amplitude identification.  It introduces no legacy payload,
+reverse representation, Formulae reconstruction, or aggregate-to-termwise
+inference, and proves no Theorem 1 conclusion.
+
+The next dependency-honest blockers are construction of the complete
+terminal aggregate bound from the representation-neutral Proposition-5.18
+route and construction of the terminal exact-versus-truncated correlation
+match.  Neither can be inferred from the supplied whole-aggregate identity.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 
