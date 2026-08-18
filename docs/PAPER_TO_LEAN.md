@@ -7794,3 +7794,38 @@ links 16 files/11 local links.  Static integration projects 9,480 build jobs,
 axiom declarations, 7,368 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until root-owned staged
 full verification.
+
+### Representation-neutral raw closed-time assembly
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.3 and equations (1.7)--(1.8), plus equation (1.11), printed page 5; Definition 1.4 and equations (1.13), (1.16), and (1.18), printed page 6; Definition 1.6 and equation (1.30), printed page 13; equations (1.32), (1.34), printed page 14; Proposition 3.25 and equations (3.14)--(3.19), printed pages 33--34; Proposition 5.16, printed page 49; Proposition 5.18, printed pages 54--56, as an explicit unproved zero-boundary input; Propositions 6.1--6.3 and equations (6.1)--(6.5), printed page 61; final assembly, printed page 62 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary` | Chooses one positive epsilon threshold before every later initial density, solution, original flow, paper-solution proof, epsilon, zero boundary, common family, analytic package, particle number, and real time.  It concludes the raw equation-(1.18) error bound over real `[0,T]`, using `t.toNNReal` as the literal nonnegative-real time argument. |
+
+The zero branch consumes the explicit `ZeroTimeCorrelationBound` and
+`PaperBoltzmannSolution.initial_eq`.  The positive branch transports a
+nonzero real `t in [0,T]` to `Ioc (0,T]` and consumes the common positive-time
+theorem.  Both branches retain the same epsilon, initial density, solution,
+and generated original flow; neither changes the time carrier or exponent.
+
+Proposition 5.18 is not proved: its zero-time conclusion remains a premise.
+The theorem constructs no paper solution, common family, analytic input,
+hierarchy, width identity, or remainder.  It proves no interval subdivision,
+uses no legacy representation or reverse map, reconstructs no Formulae, and
+infers no component estimate from an aggregate identity.  The closed-time
+packaging is Lean-derived and not printed verbatim.
+
+`Boltzmann/Main/CommonClosedTimeContextFamily.lean` is frozen at SHA-256
+`c3917043a64ddd88b2302b461c759ec92ef31b6fa4b84cbc628d5ae935a75c91`
+(108 lines, 5254 bytes, seven lexical imports, one public declaration, no
+private declaration).  Strict trust-zero source, target, API, allowed-axiom,
+dependency, hygiene, and independent final-byte audits passed.
+
+The public theorem enters both registries exact-once.  Clean verified
+predecessor `d4b245c853a0a431f1a80e8c940a2bd73dce255b` has actual counts
+9,480 build jobs, 824 umbrella modules, 825 trust files, an
+824-module/1,674-edge import DAG, 5,215 axiom declarations, 7,368 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,481 build jobs, 825 umbrella modules, 826 trust files,
+an 825-module/1,681-edge DAG, 5,216 axiom declarations, 7,369 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.

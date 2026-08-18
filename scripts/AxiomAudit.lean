@@ -101,6 +101,7 @@ import Boltzmann.Estimates.Proposition518InitialCapLog
 import Boltzmann.Estimates.Proposition518InitialCapRange
 import Boltzmann.Estimates.Proposition518InitialCloseUnionSpatialDensity
 import Boltzmann.Main.ClosedTimeContextFamily
+import Boltzmann.Main.CommonClosedTimeContextFamily
 import Boltzmann.Main.FinalLayerBridge
 import Boltzmann.Main.FinalLayerPaperRateThresholdBridge
 import Boltzmann.Main.FinalLayerRateBridge
@@ -5596,3 +5597,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.CommonPositiveTimeContextFamily
 #print axioms Boltzmann.Estimates.CommonPositiveTimeAnalyticInputs
 #print axioms Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily
+#print axioms Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary
