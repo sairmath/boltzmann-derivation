@@ -10683,3 +10683,62 @@ jobs, 826 umbrella modules, 827 trust files, an 826-module/1,689-edge DAG,
 827-module/1,699-edge DAG, 5,223 axiom declarations, 7,376 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## Representation-neutral raw aggregate rate assumptions
+
+The fixed-`H0` neutral integral core assumes only
+`Proposition325InitialApproximation data` and a literal
+`PaperLabelSubset s`.  It preserves the full paper-configuration carrier,
+the complement tensor, the selected majorant with self-carrier `H0`, and the
+exact pre-absorption integral sum.  The signed ambient-series neutral seam is
+kept private; its established public interface still takes the complete
+equation-(3.16) package and projects only `h316.1`.
+
+The neutral raw-gap theorem additionally assumes the complete supplied
+`Proposition518Equation579RawAggregateCumulantRepresentation data` and the
+exact range `1 <= s <= A 0`.  Its conclusion is unchanged: the complete
+layer-zero aggregate gap is bounded by the finite sum over literal nonempty
+`H0`.  The fixed-scale neutral rate first fixes `d`, `L`, finite `rho`, and a
+target rate below both `initialLinkUpsilon d` and `d`; its positive threshold
+precedes every compatible parameter record, data record, initial
+approximation, supplied raw representation, logarithmic particle number, and
+`AESpatialDensityBound`.  The whole raw representation and density premise
+remain explicit inputs.
+
+Equation (1.32), printed page 14, supplies the cap transport.  Equation
+(3.15) and only the initial-value clause of equation (3.16), printed page 34,
+supply the aggregate target and density normalization.  Equation (5.70),
+printed page 54, is the canonical target; equations (5.74)--(5.80), printed
+page 55, give the raw Penrose aggregate and selected-forest context; and the
+corrected route toward equations (5.81)--(5.82), printed page 56, motivates
+the analytic rate.  The neutral interfaces are Lean-derived and are not
+printed verbatim.
+
+All established public signatures are byte-for-byte unchanged, and the
+final initial-law declaration and proof remain unchanged.  Compatibility
+uses only the forward projection `h316.1`.  The neutral cores use no
+`Proposition325InitialTotalErrorZero`, zero-layer clause of equation (3.18),
+or layer-zero truncation match.  They construct no raw representation or
+density bound, reconstruct no formula package, reverse no representation,
+and infer no individual term from an aggregate identity.  Proposition 5.18,
+the excluded-overlap estimate and finite two-term absorption, the terminal
+aggregate bound, and Theorem 1 remain open.
+
+The H0 source is frozen at SHA-256
+`484b4c2807878aca17a839cbba3b83afc582fbe16c635905bfa73847b4b17375`
+(1028 lines, 46603 bytes, four lexical imports, four public declarations,
+31 private declarations).  The raw-rate source is frozen at SHA-256
+`023a8cfe0b18211ffa0dcc408b722dca97b652c9c466d07bd73a2c7a68dcea4f`
+(444 lines, 21621 bytes, six lexical imports, five public declarations, seven
+private declarations).  Strict source, target, direct-downstream, API,
+allowed-axiom, dependency, hygiene, and independent final-byte audits passed.
+
+Clean verified predecessor
+`145667f810dd78c1a32b38c3c627ca657e8b88bc` has actual counts 9,483 build
+jobs, 827 umbrella modules, 828 trust files, an 827-module/1,699-edge DAG,
+5,223 axiom declarations, 7,376 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact nine-path static integration projects
+9,483 build jobs, 827 umbrella modules, 828 trust files, an
+827-module/1,704-edge DAG, 5,226 axiom declarations, 7,379 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.

@@ -1,6 +1,9 @@
+import Boltzmann.Estimates.Proposition518Equation579H0SelectedAggregateLIntegral
 import Boltzmann.Main.Proposition518Equation579EmptyPenroseFiberNormalization
 import Boltzmann.Main.Proposition518Equation579H0SelectedForestAllH0Rate
 import Boltzmann.Main.Proposition518Equation579RawAggregateCumulantRepresentation
+import Boltzmann.Molecule.Proposition325InitialDensityBridge
+import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 
 /-!
 # Raw aggregate cumulant rate for equation (5.79)
@@ -8,11 +11,11 @@ import Boltzmann.Main.Proposition518Equation579RawAggregateCumulantRepresentatio
 ## Source map
 
 Equation (3.15) on printed page 34 is the complete finite subset expansion
-of the layer-zero cumulant target.  Equation (3.16) identifies its
-one-particle tensor with the normalized initial density, while the zero-layer
-clause of equation (3.18) and the layer-zero truncation match connect that
-target to the zero-time correlation.  Equation (5.70) on printed page 54 is
-the corresponding canonical target.
+of the layer-zero cumulant target.  The initial-value clause of equation
+(3.16) identifies its one-particle tensor with the normalized initial
+density, while the zero-layer clause of equation (3.18) and the layer-zero
+truncation match connect that target to the zero-time correlation.  Equation
+(5.70) on printed page 54 is the corresponding canonical target.
 
 On printed page 55, equations (5.74)--(5.79) reconstruct that target as the
 complete raw Penrose aggregate.  The imported representation theorem proves
@@ -25,14 +28,17 @@ raw term is identified pointwise with its canonical signed ambient series and
 bounded in the forward direction by the selected-forest majorant used toward
 equations (5.80)--(5.82) on printed pages 55--56.
 
-Equation (3.16) supplies measurability of `data.fA 0` and the exact normalized
-complement-tensor product integral.  The finite nonempty-`H0` sum consequently
-passes through the extended integral and becomes the existing sum of exact
-pre-absorption branch integrals.  The all-target threshold then gives the
-epsilon-power layer-zero gap rate with the same `parameters.epsilon` in every
-factor.  The final theorem constructs the aggregate representation internally
-from equations (3.15), (3.16), and (3.18), the layer-zero match, and the
-supplied initial-law and original-flow matches.
+Only `Proposition325InitialApproximation`, the initial-value clause of
+equation (3.16), supplies measurability of `data.fA 0` and the exact normalized
+complement-tensor product integral in the representation-neutral cores.  The
+finite nonempty-`H0` sum consequently passes through the extended integral and
+becomes the existing sum of exact pre-absorption branch integrals.  The
+all-target threshold then gives the epsilon-power layer-zero gap rate with the
+same `parameters.epsilon` in every factor.  The pre-existing raw-aggregate
+interfaces are retained as one-way wrappers through `h316.1`.  The final
+initial-law theorem remains on the complete package because constructing its
+raw aggregate representation still uses equations (3.15), (3.16), and (3.18),
+the layer-zero match, and the supplied initial-law and original-flow matches.
 
 ## Scope and nonclaims
 
@@ -49,6 +55,10 @@ finite power absorption remain downstream in Step 5 on printed page 62.  It
 does not prove a termwise form of full equation (5.79), equations (5.81) or
 (5.82), Proposition 5.18, the missing `B0` estimate, a positive-time estimate,
 or Theorem 1.
+
+The neutral cores do not reconstruct `Proposition325Equation316`, assert an
+equivalence with it, or provide the raw aggregate representation.  The legacy
+wrappers project only the initial approximation in the forward direction.
 -/
 
 namespace Boltzmann.Main
@@ -175,25 +185,21 @@ private theorem
 private theorem measurable_fA_zero_for_rawAggregateRate
     {d : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals) :
+    (hinitial : Proposition325InitialApproximation data) :
     Measurable (data.fA 0) := by
   have heq : data.fA 0 = fun w ↦
       (data.initialOneParticleDensity w).toReal := by
     funext w
-    exact (initialOneParticleDensity_toReal_eq_fA_zero h316 w).symm
+    exact
+      (initialOneParticleDensity_toReal_eq_fA_zero_of_initialApproximation
+        hinitial w).symm
   rw [heq]
   exact data.initialOneParticleDensity.measurable_toFun.ennreal_toReal
 
 private theorem measurable_selectedLayerTargetTerm_for_rawAggregateRate
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals)
+    (hinitial : Proposition325InitialApproximation data)
     (H0 : PaperLabelSubset s) :
     Measurable (fun z : PaperConfiguration d s ↦
       ENNReal.ofReal
@@ -201,7 +207,7 @@ private theorem measurable_selectedLayerTargetTerm_for_rawAggregateRate
           equation579H0RestrictedSelectedMajorant
             data H0 H0 (fun _ h ↦ h) z)) := by
   exact (((measurable_oneParticleTensorComplement
-      (measurable_fA_zero_for_rawAggregateRate h316) H0.1).abs).mul
+      (measurable_fA_zero_for_rawAggregateRate hinitial) H0.1).abs).mul
     (measurable_equation579H0RestrictedSelectedMajorant_self
       data H0)).ennreal_ofReal
 
@@ -209,10 +215,7 @@ private theorem
     lintegral_layerZeroNonemptyH0RestrictedSelectedMajorant_eq_sum_preAbsorptionIntegralSum_for_rawAggregateRate
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals) :
+    (hinitial : Proposition325InitialApproximation data) :
     (∫⁻ z : PaperConfiguration d s,
         ENNReal.ofReal
           (proposition518LayerZeroNonemptyCumulantMajorant data
@@ -249,24 +252,22 @@ private theorem
     simpa [abs_mul, abs_of_nonneg
       (equation579H0RestrictedSelectedMajorant_nonnegative
         data H0 H0 (fun _ h ↦ h) _)] using
-      lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_preAbsorptionIntegralSum
-        h316 H0
+      lintegral_fAZeroComplementTensor_mul_h0RestrictedSelectedMajorant_eq_preAbsorptionIntegralSum_of_initialApproximation
+        hinitial H0
   · intro H0 _
     exact
       (measurable_selectedLayerTargetTerm_for_rawAggregateRate
-        h316 H0).aemeasurable
+        hinitial H0).aemeasurable
 
-/-- A complete raw aggregate representation controls the actual layer-zero
-cumulant gap by the exact finite sum of nonempty selected-forest
-pre-absorption integrals.  No termwise cumulant representation is assumed. -/
+/-- From the initial approximation, a complete raw aggregate representation
+controls the actual layer-zero cumulant gap by the exact finite sum of
+nonempty selected-forest pre-absorption integrals.  No termwise cumulant
+representation is assumed. -/
 theorem
-    layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate
+    layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate_of_initialApproximation
     {d s : ℕ} {parameters : Proposition325Parameters}
     {data : Proposition325Dependencies d parameters}
-    {classes : Proposition325ClassEnumerations parameters}
-    {integrals : Proposition325IntegralRealizations d parameters data.fA
-      classes}
-    (h316 : Proposition325Equation316 data classes integrals)
+    (hinitial : Proposition325InitialApproximation data)
     (hrepresentation :
       Proposition518Equation579RawAggregateCumulantRepresentation data)
     (hs1 : 1 ≤ s) (hsA : s ≤ parameters.A 0) :
@@ -294,10 +295,72 @@ theorem
       exact ENNReal.ofReal_le_ofReal hz
     _ = _ :=
       lintegral_layerZeroNonemptyH0RestrictedSelectedMajorant_eq_sum_preAbsorptionIntegralSum_for_rawAggregateRate
-        h316
+        hinitial
 
-/-- The fixed-scale all-target selected-forest threshold transfers to the
-actual layer-zero cumulant gap from an aggregate-only raw representation. -/
+/-- Compatibility form of the raw aggregate gap bound.  It uses only the
+initial-value projection of the supplied equation-(3.16) package. -/
+theorem
+    layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate
+    {d s : ℕ} {parameters : Proposition325Parameters}
+    {data : Proposition325Dependencies d parameters}
+    {classes : Proposition325ClassEnumerations parameters}
+    {integrals : Proposition325IntegralRealizations d parameters data.fA
+      classes}
+    (h316 : Proposition325Equation316 data classes integrals)
+    (hrepresentation :
+      Proposition518Equation579RawAggregateCumulantRepresentation data)
+    (hs1 : 1 ≤ s) (hsA : s ≤ parameters.A 0) :
+    paperConfigurationL1Norm (fun z : PaperConfiguration d s ↦
+        proposition325LayerZeroCumulantExpansion data s z -
+          oneParticleTensorComplement (data.fA 0) ∅ z) ≤
+      ∑ H0 ∈ (Finset.univ : Finset (PaperLabelSubset s)).filter
+          (fun H0 ↦ H0.1.Nonempty),
+        equation579H0SelectedPreAbsorptionIntegralSum data H0 := by
+  exact
+    layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate_of_initialApproximation
+      h316.1 hrepresentation hs1 hsA
+
+/-- The fixed-scale all-target selected-forest threshold transfers from an
+initial approximation and an aggregate-only raw representation to the actual
+layer-zero cumulant gap. -/
+theorem
+    exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_rawAggregate_of_initialApproximation_fixedScales
+    (d L : ℕ) (rho : ℝ≥0∞)
+    (hd : 2 ≤ d) (hrho_top : rho ≠ ⊤)
+    (targetRate : ℝ)
+    (htargetUpsilon : targetRate < initialLinkUpsilon d)
+    (htargetDimension : targetRate < (d : ℝ)) :
+    ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
+      ∀ (parameters : Proposition325Parameters),
+        parameters.DimensionCompatible d → parameters.L = L →
+        parameters.epsilon ≤ epsilon0 →
+        ∀ (data : Proposition325Dependencies d parameters),
+          Proposition325InitialApproximation data →
+          Proposition518Equation579RawAggregateCumulantRepresentation data →
+          ∀ {s : ℕ}, 1 ≤ s →
+            (s : ℝ) ≤ |Real.log parameters.epsilon| →
+            AESpatialDensityBound
+                (fun w ↦ data.initialOneParticleDensity w) rho →
+            paperConfigurationL1Norm (fun z : PaperConfiguration d s ↦
+                proposition325LayerZeroCumulantExpansion data s z -
+                  oneParticleTensorComplement (data.fA 0) ∅ z) ≤
+              ENNReal.ofReal (parameters.epsilon ^ targetRate) := by
+  obtain ⟨epsilon0, hepsilon0, hrate⟩ :=
+    exists_pos_sum_nonemptyH0_equation579H0SelectedPreAbsorptionIntegralSum_le_epsilonPower_fixedScales
+      d L rho hd hrho_top targetRate htargetUpsilon htargetDimension
+  refine ⟨epsilon0, hepsilon0, ?_⟩
+  intro parameters hdimension hL hepsilon data hinitial
+    hrepresentation s hs1 hslog hrho
+  have hsA : s ≤ parameters.A 0 :=
+    ((parameters.A_terminal_spec s).2 hslog).trans
+      (A_terminal_le_A_zero parameters hdimension (by omega))
+  exact
+    (layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate_of_initialApproximation
+      hinitial hrepresentation hs1 hsA).trans
+      (hrate parameters hdimension hL hepsilon data hslog hrho)
+
+/-- Compatibility form of the aggregate-only fixed-scale rate.  It projects
+only the initial approximation from the supplied equation-(3.16) package. -/
 theorem
     exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_rawAggregate_fixedScales
     (d L : ℕ) (rho : ℝ≥0∞)
@@ -324,18 +387,13 @@ theorem
                   oneParticleTensorComplement (data.fA 0) ∅ z) ≤
               ENNReal.ofReal (parameters.epsilon ^ targetRate) := by
   obtain ⟨epsilon0, hepsilon0, hrate⟩ :=
-    exists_pos_sum_nonemptyH0_equation579H0SelectedPreAbsorptionIntegralSum_le_epsilonPower_fixedScales
+    exists_pos_layerZeroCumulantExpansionGapL1_le_epsilonPower_of_rawAggregate_of_initialApproximation_fixedScales
       d L rho hd hrho_top targetRate htargetUpsilon htargetDimension
   refine ⟨epsilon0, hepsilon0, ?_⟩
   intro parameters hdimension hL hepsilon data classes integrals h316
     hrepresentation s hs1 hslog hrho
-  have hsA : s ≤ parameters.A 0 :=
-    ((parameters.A_terminal_spec s).2 hslog).trans
-      (A_terminal_le_A_zero parameters hdimension (by omega))
-  exact
-    (layerZeroCumulantExpansionGapL1_le_sum_preAbsorptionIntegralSum_of_rawAggregate
-      h316 hrepresentation hs1 hsA).trans
-      (hrate parameters hdimension hL hepsilon data hslog hrho)
+  exact hrate parameters hdimension hL hepsilon data h316.1 hrepresentation
+    hs1 hslog hrho
 
 /-- The constructed aggregate initial-series representation discharges the
 raw aggregate premise in the preceding layer-zero rate. -/

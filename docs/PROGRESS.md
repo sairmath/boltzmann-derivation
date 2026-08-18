@@ -18903,3 +18903,56 @@ jobs, 826 umbrella modules, 827 trust files, an 826-module/1,689-edge DAG,
 827-module/1,699-edge DAG, 5,223 axiom declarations, 7,376 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
+
+## 2026-08-18: lower the raw aggregate rate to the initial approximation
+
+Refactored `Proposition518Equation579H0SelectedAggregateLIntegral.lean` so
+its density-measurability and complement-mass normalization helpers use only
+`Proposition325InitialApproximation`.  Added one public neutral selected-
+majorant integral identity.  The signed ambient-series neutral seam remains
+private, while both established public interfaces preserve their exact
+signatures and project only `h316.1`.
+
+Refactored `Proposition518Equation579RawAggregateCumulantRate.lean` with two
+new neutral declarations: the supplied-raw-representation aggregate-gap bound
+and its fixed-scale epsilon-power rate.  The latter removes class enumeration
+and integral realization from its new signature while retaining the complete
+raw representation, `AESpatialDensityBound`, target-rate inequalities,
+terminal-cap floor, logarithmic particle range, and same epsilon.  The legacy
+gap and rate are forward wrappers through `h316.1`.  The final initial-law
+theorem, including its representation constructor, is byte-for-byte
+unchanged.
+
+The direct map is equation (1.32), printed page 14; equation (3.15) and only
+the initial-value clause of equation (3.16), printed page 34; equation (5.70),
+printed page 54; equations (5.74)--(5.80), printed page 55; and the corrected
+route toward equations (5.81)--(5.82), printed page 56.  These neutral
+interfaces are derived and not printed verbatim.  They use no zero-layer
+clause of equation (3.18), zero-error premise, or truncation match.
+
+No result constructs the supplied raw representation or density bound,
+reverses a representation, reconstructs Formulae, or infers a termwise fact
+from the whole aggregate.  Proposition 5.18, the excluded-overlap estimate
+and finite two-term absorption, the terminal aggregate bound, and Theorem 1
+remain open.  The next strongest common frontier combines the neutral raw gap
+with the literal overlap term and its finite absorption; terminal truncation
+and the resulting zero boundary remain a separate dependency.
+
+The frozen H0 source SHA-256 is
+`484b4c2807878aca17a839cbba3b83afc582fbe16c635905bfa73847b4b17375`
+(1028 lines, 46603 bytes, imports four, public four, private 31).  The frozen
+raw-rate SHA-256 is
+`023a8cfe0b18211ffa0dcc408b722dca97b652c9c466d07bd73a2c7a68dcea4f`
+(444 lines, 21621 bytes, imports six, public five, private seven).  Strict
+source, target, direct downstream, API preservation, allowed axioms, trust,
+layer, dependency, hygiene, and independent final-byte audits passed.
+
+Clean verified predecessor
+`145667f810dd78c1a32b38c3c627ca657e8b88bc` has actual counts 9,483 build
+jobs, 827 umbrella modules, 828 trust files, an 827-module/1,699-edge DAG,
+5,223 axiom declarations, 7,376 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact nine-path static integration projects
+9,483 build jobs, 827 umbrella modules, 828 trust files, an
+827-module/1,704-edge DAG, 5,226 axiom declarations, 7,379 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
