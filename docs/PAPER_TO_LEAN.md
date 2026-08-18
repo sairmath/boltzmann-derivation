@@ -7589,3 +7589,58 @@ links 16 files/11 local links.  Static integration projects 9,476 build jobs,
 axiom declarations, 7,360 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until root-owned staged
 full verification.
+
+### Canonical common paper-rate specialization
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (1.18), printed page 6; Definition 1.6 and equations (1.32), (1.34), printed page 14; Proposition 3.25 and equations (3.14)--(3.19), printed pages 33--34, with equations (3.15), (3.18), (3.19) all on printed page 34; Proposition 5.16, printed page 49; Propositions 6.1--6.3 and equations (6.1)--(6.5), printed page 61; Steps 1--5, printed page 62 | `Boltzmann.Estimates.exists_pos_commonFinalLayerPaperRateAllocation_boundedWidth_paperRates` | Specializes every allocated rate to `7 / 10 * paperThetaZero d`, proves four lower target gaps and the distinct Step-4, Step-3, and Step-5 upper source gaps, and preserves the positive-threshold-before-common-context quantifier order. |
+| The same sources with exact width | `Boltzmann.Estimates.exists_pos_commonFinalLayerPaperRateAllocation_fixedScales_paperRates` | Forward-specializes width equality to the bounded-width hypothesis without constructing a reverse representation. |
+
+The private identity is exactly
+`7 / 10 * theta_0 = (theta_0 / 2 + theta_L) / 2`, with
+`theta_L = 9 / 10 * theta_0` by `layerTheta_last`.  Positivity of `theta_0`
+gives the four lower gaps.  The Step-4 rate is strictly below
+`mainEstimateBaseExponent d` using `theta_0 <=` that exponent, the Step-3
+rate is strictly below `9 / 10 * theta_0`, and the Step-5 rate is strictly
+below `d` using `theta_0 < 1` and `2 <= d`.  Step 2 has no corresponding
+upper source-gap premise.
+
+All fixed parameters and scalar hypotheses precede the existential epsilon
+threshold; the arbitrary `MainEstimateCommonContext` and its layer, width,
+beta, Cstar, and epsilon relations follow it.  The inherited Step-2
+positive-layer carrier and equation-(3.19) factor `2`, Step-4 literal
+nonempty-subset/complement carriers, and terminal Step-3 and Step-5 budgets
+are unchanged.  The threshold and formal average specialization are
+Lean-derived rather than printed verbatim.
+
+The result assumes `2 <= d` with no upper-dimensional bound.  The real
+Maxwellian amplitude remains beneath `ENNReal.ofReal`, with no sign or paper-
+identification premise.  Its auxiliary natural `s` may be zero; the next
+representation-neutral selected-final-time consumer must add `1 <= s`.
+
+No layer count, width, common context or family, allocation consumer,
+Formulae package, legacy object, or reverse bridge is constructed.  Existing
+legacy paper-rate declarations remain unchanged.  No aggregate inequality is
+inverted, and no Proposition 5.18, uniform-time, or Theorem 1 result is
+claimed.
+
+`Boltzmann/Estimates/PageSixtyTwoCommonPaperRateThreshold.lean` is frozen at
+SHA-256
+`7137cc70b0fc0dbc6a6aac29b6d7bcf1900be675a7d16b8ba173bdc07d501699`
+(169 lines, 7402 bytes, eight lexical imports, two public declarations, eight
+private declarations).  Strict trust-zero source, target, future-consumer,
+API, private-negative, allowed-axiom, dependency, hygiene, and independent
+final-byte audits passed.
+
+The two public declarations enter both registries in source order; private
+names remain absent and the legacy paper-rate entries remain exact-once and
+unmoved.  Clean verified predecessor
+`e793d82832d912d0c6dee16c852ee6ac21d9f5ef` has actual counts 9,476 build
+jobs, 820 umbrella modules, 821 trust files, an 820-module/1,642-edge import
+DAG, 5,207 axiom declarations, 7,360 blueprint declarations, English 16, and
+links 16 files/11 local links.  Static integration projects 9,477 build jobs,
+821 umbrella modules, 822 trust files, an 821-module/1,650-edge DAG, 5,209
+axiom declarations, 7,362 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until root-owned staged
+full verification.

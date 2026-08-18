@@ -8927,6 +8927,69 @@ axiom declarations, 7,360 blueprint declarations, English 16, and links 16
 files/11 local links.  These values remain pending until root-owned staged
 full verification.
 
+## Canonical common paper-rate threshold freeze
+
+The source
+`Boltzmann/Estimates/PageSixtyTwoCommonPaperRateThreshold.lean` has two public
+declarations in exact source order:
+
+- `Boltzmann.Estimates.exists_pos_commonFinalLayerPaperRateAllocation_boundedWidth_paperRates`;
+- `Boltzmann.Estimates.exists_pos_commonFinalLayerPaperRateAllocation_fixedScales_paperRates`.
+
+Both fix every allocation rate to `7 / 10 * paperThetaZero d`.  The private
+rate identity is
+`7 / 10 * theta_0 = (theta_0 / 2 + theta_L) / 2`, with
+`theta_L = 9 / 10 * theta_0` by `layerTheta_last`.  Positivity proves the
+four lower target gaps.  The three upper source gaps are respectively below
+`mainEstimateBaseExponent d`, `9 / 10 * theta_0`, and `d`; the last uses
+`theta_0 < 1` and `2 <= d`.  Step 2 has no upper source-gap requirement.
+
+The bounded signature keeps the dimension, layer count, positive width
+bound, beta, arbitrary real Maxwellian amplitude, Cstar value, dimensional
+and layer hypotheses, strict width bound, and beta/Cstar positivity before
+the existential epsilon.  Its arbitrary common context and all compatibility
+relations occur afterward.  The exact-width signature is the forward
+equality-to-upper-bound specialization.
+
+The full inherited source map is equation (1.18) on printed page 6; Definition
+1.6 and equations (1.32), (1.34) on printed page 14; Proposition 3.25 and
+equations (3.14)--(3.19) on printed pages 33--34, with equations (3.15),
+(3.18), and (3.19) all on printed page 34; Proposition 5.16 on printed page
+49; Propositions 6.1--6.3 and equations (6.1)--(6.5) on printed page 61; and
+Steps 1--5 on printed page 62.  The positive threshold and explicit scalar
+specialization are Lean-derived and are not printed verbatim.  The inherited
+Step-2 positive-layer carrier and factor `2`, Step-4 nonempty-subset and
+complement carriers, and terminal Step-3 and Step-5 budgets do not change.
+
+The theorem range is exactly `2 <= d`, with no upper-dimensional premise.
+The Maxwellian amplitude remains under `ENNReal.ofReal`; no sign or
+identification with the eventual paper bound is assumed.  Natural `s` may be
+zero, so the next representation-neutral consumer must supply `1 <= s`.
+
+No layer count, width comparison, context or context family, allocation
+consumer, Formulae package, legacy allocation, reverse representation,
+aggregate-to-termwise inference, Proposition 5.18 result, uniform-time
+result, or Theorem 1 conclusion is frozen.  The existing legacy paper-rate
+endpoints remain unchanged.
+
+Review evidence dated 2026-08-18 gives source SHA-256
+`7137cc70b0fc0dbc6a6aac29b6d7bcf1900be675a7d16b8ba173bdc07d501699`
+(169 lines, 7402 bytes, imports eight, public two, private eight).  Strict
+trust-zero source, target, future neutral-consumer, API, private-negative,
+allowed-axiom, dependency, hygiene, and independent final-byte audits passed.
+
+The two public names enter both registries exact-once in source order; eight
+private names remain absent and the two legacy paper-rate entries remain
+exact-once and unmoved.  Clean verified predecessor
+`e793d82832d912d0c6dee16c852ee6ac21d9f5ef` has actual counts 9,476 build
+jobs, 820 umbrella modules, 821 trust files, an 820-module/1,642-edge import
+DAG, 5,207 axiom declarations, 7,360 blueprint declarations, English 16, and
+links 16 files/11 local links.  Static integration projects 9,477 build jobs,
+821 umbrella modules, 822 trust files, an 821-module/1,650-edge DAG, 5,209
+axiom declarations, 7,362 blueprint declarations, English 16, and links 16
+files/11 local links.  These values remain pending until root-owned staged
+full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

@@ -18519,3 +18519,63 @@ projects 9,476 build jobs, 820 umbrella modules, 821 trust files, an
 820-module/1,642-edge DAG, 5,207 axiom declarations, 7,360 blueprint
 declarations, English 16, and links 16 files/11 local links.  These current
 values remain pending until the root-owned staged full verification.
+
+## 2026-08-18: specialize the common threshold to the paper rate
+
+Added `PageSixtyTwoCommonPaperRateThreshold.lean` with bounded-width and
+exact-width common allocation thresholds at the canonical rate
+`7 / 10 * paperThetaZero d` for each of Steps 4, 2, 3, and 5.  The scalar is
+the exact average of `paperThetaZero d / 2` and the last-layer exponent
+`9 / 10 * paperThetaZero d`, so it matches the page-62 rate choice.
+
+Eight private scalar declarations prove the average identity, four identical
+strict lower gaps above `paperThetaZero d / 2`, and the three distinct upper
+source gaps.  Step 4 uses
+`paperThetaZero d <= mainEstimateBaseExponent d`; Step 3 compares with
+`9 / 10 * paperThetaZero d`; Step 5 uses `paperThetaZero d < 1` and
+`2 <= d` to compare with `d`.  Step 2 requires no upper source gap.  No
+component fact is extracted from the five-power aggregate inequality.
+
+Both public signatures preserve the positive epsilon threshold before the
+arbitrary common context and all its compatibility relations.  The fixed-
+scales theorem is only a forward width-equality specialization.  The exact
+dimension range is `2 <= d`, with no upper bound, and the arbitrary real
+Maxwellian amplitude remains under `ENNReal.ofReal` without a sign or paper-
+identification assumption.
+
+The full inherited source map is equation (1.18) on printed page 6; Definition
+1.6 and equations (1.32), (1.34) on printed page 14; Proposition 3.25 and
+equations (3.14)--(3.19) on printed pages 33--34, with equations (3.15),
+(3.18), and (3.19) all on printed page 34; Proposition 5.16 on printed page
+49; Propositions 6.1--6.3 and equations (6.1)--(6.5) on printed page 61; and
+Steps 1--5 on printed page 62.  The Step-2 positive-layer carrier and factor
+`2`, Step-4 nonempty-subset and complement carriers, and terminal Step-3 and
+Step-5 budgets are inherited exactly.  The quantified threshold and scalar
+specialization are Lean-derived and not stated verbatim in the paper.
+
+The auxiliary conclusion still permits natural `s = 0`.  The next
+representation-neutral selected-final-time consumer will impose `1 <= s`
+explicitly while consuming the common allocation.  This module itself
+constructs no context or context family, width comparison, consumer,
+Formulae, legacy allocation, reverse bridge, Proposition 5.18 statement,
+uniform-time statement, or Theorem 1 conclusion; it performs no aggregate-
+to-termwise inference.  Existing legacy paper-rate endpoints are unchanged.
+
+The source is frozen at SHA-256
+`7137cc70b0fc0dbc6a6aac29b6d7bcf1900be675a7d16b8ba173bdc07d501699`
+(169 lines, 7402 bytes, eight lexical imports, two public declarations, eight
+private declarations).  Strict trust-zero source, target, future-consumer,
+API, private-negative, allowed-axiom, dependency, hygiene, and independent
+final-byte audits passed before integration.
+
+Both public names enter the blueprint and axiom registries in source order;
+all private names remain absent and the legacy paper-rate names stay
+exact-once and unmoved.  Clean verified predecessor
+`e793d82832d912d0c6dee16c852ee6ac21d9f5ef` has actual counts 9,476 build
+jobs, 820 umbrella modules, 821 trust files, an 820-module/1,642-edge import
+DAG, 5,207 axiom declarations, 7,360 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,477 build jobs, 821 umbrella modules, 822 trust files, an
+821-module/1,650-edge DAG, 5,209 axiom declarations, 7,362 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
