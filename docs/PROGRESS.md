@@ -18095,3 +18095,47 @@ modules, 815 trust files, an 814-module/1,583-edge DAG, 5,197 axiom
 declarations, 7,350 blueprint declarations, English 16, and links 16
 files/11 local links.  These current values remain pending until the
 root-owned staged full verification.
+
+## 2026-08-18: delegate legacy Step-2 fixed scales to the common proof
+
+Migrated `PageSixtyTwoStepTwoFixedScales.lean` without changing any of its
+four public signatures.  The two equation-(1.32) recurrence declarations and
+their proof bodies remain exact.  The bounded-width and exact-width endpoint
+bodies now call their committed common counterparts, project each supplied
+legacy context through `mainEstimateContextEquivCommonLegacy`, and use the
+exact Step-2 closure compatibility bridge.  The migration constructs no
+legacy context from common data.
+
+All theorem-facing dependencies remain fixed: `2 <= d`, `1 <= L`, positive
+width below one, arbitrary `rho`, the epsilon threshold before the context,
+the layer-count and width hypotheses, and the same context epsilon.  The
+common proof preserves `Finset.Icc 1 L`, `Finset.Icc (k + 1) L`,
+`tau^(Lambda_k / 10)`, and the factor `2` from equation (3.19) on printed
+page 34, rather than the shortened display in Step 2 on printed page 62.
+The supplied parameter record retains the full `A_terminal_spec`; this
+fixed-scale proof specifically uses only the strict successor upper bound
+`|log epsilon| < A_L + 1`.
+
+The four duplicate private endpoint helpers were removed from the legacy
+source.  Their work is encapsulated in the common module, while downstream
+users keep the same legacy API.  No reverse representation, aggregate-to-
+termwise inference, parameter-family construction, remaining-step closure,
+rate allocation, Formulae package, high-dimensional remainder estimate,
+Proposition 5.18 result, uniform-time theorem, or Theorem 1 conclusion was
+added.
+
+The migrated source is frozen at SHA-256
+`b9f089e7fbec3011eb2841e9829e42f6e656f4c480d92b359a611f7611634cb2`
+(163 lines, 7289 bytes, seven lexical direct-owner imports, four public
+theorems, private zero).  Literal signature comparison, strict source and
+direct-downstream builds, allowed-axiom review, and independent final-byte
+audit passed before static integration.  No umbrella or registry changes are
+needed.
+
+Clean verified predecessor `c350b149f6726c3eee76cd3a2fc4ecb558f9a63c` has
+actual counts 9,470 build jobs, 814 umbrella modules, 815 trust files, an
+814-module/1,583-edge import DAG, 5,197 axiom declarations, 7,350 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+six-path static integration projects all counts unchanged except for the
+814-module/1,589-edge import DAG.  These current values remain pending until
+the root-owned staged full verification.

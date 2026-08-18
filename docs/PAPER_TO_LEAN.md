@@ -7205,3 +7205,44 @@ files, an 814-module/1,583-edge DAG, 5,197 axiom declarations, 7,350
 blueprint declarations, English 16, and links 16 files/11 local links.
 These current values remain pending until root-owned staged full
 verification.
+
+### Legacy fixed-scale Step-2 delegation to the common theorem
+
+| Paper source | Lean declaration | Exact migration status |
+|---|---|---|
+| Definition 1.6 and equation (1.32) | `Boltzmann.Estimates.proposition325_A_eq_terminal_pow`; `Boltzmann.Estimates.proposition325_Lambda_eq_terminal_pow` | Both public signatures and both recurrence proof bodies are preserved exactly.  They continue to express the natural `A` and `Lambda` caps as powers of the terminal cap; no real-valued surrogate is introduced. |
+| Equations (3.18)--(3.19), printed page 34; Proposition 6.2 and equation (6.4), printed page 61; Step 2, printed page 62 | `Boltzmann.Estimates.exists_pos_stepTwoClosureAtRate_boundedWidth` | Its public signature is unchanged.  Its body calls the common bounded-width theorem, projects each supplied legacy context forward through `mainEstimateContextEquivCommonLegacy`, and uses the exact closure-predicate bridge on that same context. |
+| The same fixed hierarchy and Step-2 sources | `Boltzmann.Estimates.exists_pos_stepTwoClosureAtRate_fixedScales` | Its public signature is unchanged.  Its body delegates to the common exact-width theorem by the same supplied-legacy-context route. |
+
+The migrated endpoints preserve the threshold before the context, the same
+`d`, `L`, width, `rho`, and epsilon dependencies, the carriers
+`Finset.Icc 1 L` and `Finset.Icc (k + 1) L`,
+`tau^(Lambda_k / 10)`, and the equation-(3.19) factor `2`.  The shortened
+page-62 display is not substituted.  The supplied parameters retain the full
+`A_terminal_spec`, while the common fixed-scale proof specifically invokes
+only its strict successor upper-bound consequence
+`|log epsilon| < A_L + 1`.
+
+This is supplied legacy-to-common delegation only.  It constructs no legacy
+context from arbitrary common data, reverses no representation equivalence,
+and infers no termwise bound from aggregate closure.  It adds no qualitative
+threshold interpretation, Steps-3--5 closure, rate allocation, Formulae
+package, high-dimensional remainder estimate, Proposition 5.18 result,
+uniform-time theorem, or Theorem 1 conclusion.
+
+The migrated
+`Boltzmann/Estimates/PageSixtyTwoStepTwoFixedScales.lean` has SHA-256
+`b9f089e7fbec3011eb2841e9829e42f6e656f4c480d92b359a611f7611634cb2`,
+163 lines and 7289 bytes, seven lexical direct-owner imports, four public
+theorems, and no private declaration.  The former four private endpoint
+helpers are removed; both declaration registries and the umbrella remain
+unchanged.  Source-local, direct-downstream, and independent final-byte
+audits passed before integration.
+
+Clean verified predecessor `c350b149f6726c3eee76cd3a2fc4ecb558f9a63c` has
+actual counts 9,470 build jobs, 814 umbrella modules, 815 trust files, an
+814-module/1,583-edge import DAG, 5,197 axiom declarations, 7,350 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects the same counts except for the dependency-honest
+814-module/1,589-edge import DAG.  These current values remain pending until
+root-owned staged full verification.
