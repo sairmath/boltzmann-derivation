@@ -9511,6 +9511,62 @@ jobs, 827 umbrella modules, 828 trust files, an 827-module/1,704-edge DAG,
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification.
 
+## Common terminal raw aggregate closed-time statement freeze
+
+The frozen public declaration is
+`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalRawAggregate_of_initialAESpatialDensityBound`.
+It first quantifies `d`, `L`, `T`, finite `rho`, `beta`, `maxwellianA`, and
+`Cstar14`, followed by `2 <= d`, `0 < T`, `1 <= L`, `T < L`, positivity of
+`beta` and `Cstar14`, and `rho != top`.  Only then does it select one positive
+`epsilon0`.  The initial density, solution, original flow, paper-solution
+premise, epsilon and its bound, common family and analytic inputs, terminal
+truncation match, whole raw aggregate representation, initial
+`AESpatialDensityBound`, particle range, and real time all follow that
+threshold.  Its exact conclusion uses every `t` in `Icc 0 T`, the literal
+time `t.toNNReal`, and exponent `paperThetaZero d / 2`.
+
+The f0 spatial-density bound is transported forward through
+`matchesInitialLaw` and `initialDensity_eq`; the theorem does not infer it
+from a terminal Maxwellian estimate.  The terminal neutral view supplies the
+zero-layer clause of equation (3.18).  The explicit
+`Proposition325LayerZeroTruncationMatch` is a separate almost-everywhere seam
+between exact and truncated correlations.  The supplied whole raw aggregate
+and density cap build one whole aggregate bound, which is consumed only in
+the forward closed-time direction.
+
+The source map is Definition 1.3 and equations (1.7)--(1.8), (1.11), printed
+page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), printed page 6;
+Definition 1.6 and equation (1.30), printed page 13; equations (1.32), (1.34),
+printed page 14; Proposition 3.25 and equations (3.14)--(3.19), printed pages
+33--34; Proposition 5.16, printed page 49; equations (5.70), (5.74)--(5.80),
+printed pages 54--55; the corrected derived route toward equations
+(5.81)--(5.82), printed page 56; Propositions 6.1--6.3 and equations
+(6.1)--(6.5), printed page 61; and Steps 1--5 on printed page 62.  The
+statement is derived and not printed verbatim.
+
+The statement does not construct the common family, analytic inputs,
+truncation match, raw aggregate, or initial density cap.  It provides no
+legacy reconstruction or reverse bridge and infers no termwise identity from
+the aggregate.  Printed equation (5.81), complete equation (5.82),
+Proposition 5.18, the missing `B0` estimate, and Theorem 1 remain outside the
+freeze.
+
+Review evidence dated 2026-08-18 gives source SHA-256
+`2f3f4f95ce449e7fc2014396343437b9772cc49f1791215cda5abc9d5d14f1c6`
+(143 lines, 7479 bytes, twelve lexical imports, one public declaration, no
+private declarations).  The declaration is registered exact-once in both
+public registries.
+
+Clean verified predecessor
+`beaea51ef0d92240ceb6a1a3dd3e59055310d64e` has actual counts 9,484 build
+jobs, 828 umbrella modules, 829 trust files, an 828-module/1,718-edge DAG,
+5,230 axiom declarations, 7,383 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact nine-path static integration
+projects 9,485 build jobs, 829 umbrella modules, 830 trust files, an
+829-module/1,730-edge DAG, 5,231 axiom declarations, 7,384 blueprint
+declarations, English 16, and links 16 files/11 local links.  These values
+remain pending until root-owned staged full verification.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
