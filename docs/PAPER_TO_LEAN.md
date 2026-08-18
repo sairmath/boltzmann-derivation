@@ -7164,3 +7164,44 @@ integration projects 9,469 build jobs, 813 umbrella modules, 814 trust files,
 an 813-module/1,577-edge DAG, 5,195 axiom declarations, 7,348 blueprint
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until the root-owned staged full verification.
+
+### Common fixed-scale realization of Step 2
+
+| Paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6 and equation (1.32); equations (3.18)--(3.19), printed page 34; Proposition 6.2 and equation (6.4), printed page 61; Step 2, printed page 62 | `Boltzmann.Estimates.exists_pos_commonStepTwoClosureAtRate_boundedWidth` | For fixed `d`, `L`, upper positive width `tauMax`, and arbitrary real `rho`, assumes `2 <= d`, `1 <= L`, and `tauMax < 1`; chooses a positive epsilon threshold before the common context varies; and proves the exact common Step-2 closure whenever the supplied context has layer count `L`, actual width at most `tauMax`, and epsilon below that threshold.  The supplied context retains the full `A_terminal_spec`; this proof specifically uses only its strict upper-bound consequence `|log epsilon| < A_L + 1`, never an equality between the natural terminal cap and `|log epsilon|`. |
+| The same fixed hierarchy and Step-2 sources | `Boltzmann.Estimates.exists_pos_commonStepTwoClosureAtRate_fixedScales` | Forward specialization of the bounded-width theorem when the supplied context width equals the fixed positive width.  It preserves the same context epsilon and `rho` and introduces no converse representation. |
+
+Both declarations retain the outer carrier `Finset.Icc 1 L`, the future
+carrier `Finset.Icc (k + 1) L`, the source power
+`tau^(Lambda_k / 10)`, and the equation-(3.19) factor `2`.  They do not
+identify those formulae with the shortened Step-2 display on page 62, which
+starts at layer zero and omits that factor.  They apply in every dimension
+satisfying the explicit paper assumption `2 <= d`, use common contexts with
+no enumeration payload, and impose no positivity assumption on `rho`.
+
+No numerical interpretation of the qualitative hierarchy (1.33), choice of
+`L` or width, construction of a context or scale package, proof of
+`tau = t_fin / L`, upper-width derivation, across-epsilon context family,
+Steps-3--5 closure, threshold combination, or rate allocation is mapped
+here.  There is no legacy wrapper, reverse representation, Formulae
+construction, aggregate-to-termwise inference, high-dimensional remainder
+estimate, Proposition 5.18 result, uniform-time theorem, or Theorem 1
+conclusion.
+
+`Boltzmann/Estimates/PageSixtyTwoCommonStepTwoFixedScales.lean` has SHA-256
+`450756ba2b2e62a482092887bc85a288884fe26d09c757769405e0f39a2bd0d0`,
+539 lines and 23683 bytes, six lexical direct-owner imports, two public
+theorems, and six private helpers.  The two public names enter each registry
+exactly once in source order; the private helpers are absent from both.
+Source-local and independent final-byte audits passed before integration.
+
+Clean verified predecessor `d78c066fa8d0d5a022bc69d2314695c7bdb17da6` has
+actual counts 9,469 build jobs, 813 umbrella modules, 814 trust files, an
+813-module/1,577-edge import DAG, 5,195 axiom declarations, 7,348 blueprint
+declarations, English 16, and links 16 files/11 local links.  Static
+integration projects 9,470 build jobs, 814 umbrella modules, 815 trust
+files, an 814-module/1,583-edge DAG, 5,197 axiom declarations, 7,350
+blueprint declarations, English 16, and links 16 files/11 local links.
+These current values remain pending until root-owned staged full
+verification.

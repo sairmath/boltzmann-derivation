@@ -9700,3 +9700,61 @@ integration projects 9,469 build jobs, 813 umbrella modules, 814 trust files,
 an 813-module/1,577-edge DAG, 5,195 axiom declarations, 7,348 blueprint
 declarations, English 16, and links 16 files/11 local links.  These current
 values remain pending until the root-owned staged full verification.
+
+## Common Step-2 fixed-scale threshold
+
+`PageSixtyTwoCommonStepTwoFixedScales` discharges the logarithmic premise of
+the preceding common Step-2 boundary for one fixed finite layer hierarchy.
+Definition 1.6 and equation (1.32) provide the natural-valued `A_ell` and
+`Lambda_ell` recurrences.  The supplied parameter record retains the full
+`A_terminal_spec`, hence both exact floor bounds.  This proof specifically
+uses only its strict successor upper-bound consequence
+`|log epsilon| < A_L + 1`; it does not replace the natural terminal cap by
+the real number `|log epsilon|`.  Equations (3.18)--(3.19) on printed page 34,
+Proposition 6.2 and equation (6.4) on printed page 61, and Step 2 on printed
+page 62 determine the closure that is obtained.
+
+The bounded-width theorem fixes `d`, `L`, an upper positive layer width
+`tauMax`, and `rho`, assumes `2 <= d`, `1 <= L`, and `tauMax < 1`, and then
+chooses one positive `epsilon0`.  That threshold is chosen before the
+quantified common context.  Each supplied context must have layer count
+exactly `L`, actual positive width at most `tauMax`, and epsilon at most
+`epsilon0`.  The conclusion is `CommonStepTwoClosureAtRate ctx L rho` at the
+same context epsilon and the same algebraically arbitrary `rho`; no
+positivity hypothesis on `rho` is present.  The fixed-scale theorem is only
+the forward specialization in which the supplied context width equals the
+fixed positive width.
+
+The proof retains `Finset.Icc 1 L`, each future carrier
+`Finset.Icc (k + 1) L`, the source power `tau^(Lambda_k / 10)`, and the
+factor `2` in the equation-(3.19) exponent.  It does not adopt the shortened
+page-62 display, which begins at layer zero and omits that factor.  The
+common contexts carry no enumeration payload, and the result is
+all-dimensional subject only to the explicit paper condition `2 <= d`.
+
+The module gives no numerical meaning to the qualitative hierarchy (1.33).
+It does not choose `L`, `tauMax`, an actual width, a common context, or a
+Definition-1.6 scale package; prove `tau = t_fin / L`; derive the upper-width
+condition; vary one fixed width with epsilon; construct an across-epsilon
+context family; close Steps 3--5; combine thresholds; or construct a rate
+allocation.  It supplies no legacy wrapper, reverse representation,
+enumeration, Formulae package, high-dimensional remainder estimate,
+Proposition 5.18 result, uniform-time theorem, or Theorem 1 conclusion, and
+it never infers a pointwise fact from an aggregate closure.
+
+The authoritative source SHA-256 is
+`450756ba2b2e62a482092887bc85a288884fe26d09c757769405e0f39a2bd0d0`;
+it has 539 lines and 23683 bytes, six lexical direct-owner imports, two
+public theorems, and six private helpers.  The public names enter both
+registries exactly once in source order; all private helpers enter neither.
+Source-local and independent final-byte audits passed before integration.
+
+Clean verified predecessor `d78c066fa8d0d5a022bc69d2314695c7bdb17da6` has
+actual counts 9,469 build jobs, 813 umbrella modules, 814 trust files, an
+813-module/1,577-edge import DAG, 5,195 axiom declarations, 7,348 blueprint
+declarations, English 16, and links 16 files/11 local links.  This exact
+nine-path static integration projects 9,470 build jobs, 814 umbrella
+modules, 815 trust files, an 814-module/1,583-edge DAG, 5,197 axiom
+declarations, 7,350 blueprint declarations, English 16, and links 16
+files/11 local links.  These current values remain pending until the
+root-owned staged full verification.
