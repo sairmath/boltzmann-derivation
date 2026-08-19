@@ -117,4 +117,60 @@ theorem card_le_sq_of_covered (h : data.WellFormed)
   calc clusters.card * cap ≤ cap * cap := Nat.mul_le_mul_right _ hcard
     _ = cap ^ 2 := (sq cap).symm
 
+/-! ## Discharging the covering hypothesis -/
+
+/-- A line carrying a layer `C`-atom belongs to that atom's cluster.
+
+`layerClusterOf` is total: it is the component map of the layer `C`-skeleton, so
+every layer `C`-atom lies in exactly one cluster.  The line therefore lands in
+that cluster's line set by definition. -/
+theorem mem_layerClusterLines_layerClusterOf (h : data.WellFormed)
+    (layer : AtomLayer data.layers.bounds)
+    (atom : data.LayerCAtom layer) (line : data.incidence.Line)
+    (hon : data.incidence.AtomOnLine atom.1.1 line) :
+    line ∈ data.layerClusterLines h layer
+      (data.layerClusterOf h layer atom) := by
+  classical
+  simp only [layerClusterLines, Finset.mem_filter]
+  exact ⟨Finset.mem_univ _, atom,
+    (data.mem_layerClusterCAtoms h layer _ atom).mpr rfl, hon⟩
+
+/-- **The covering hypothesis, reduced to a more primitive one.**
+
+The earlier counting lemmas take as a hypothesis that each line of the family is
+covered by some cluster.  That is now derivable from the more primitive
+condition that each line carries a `C`-atom of the layer -- which is a statement
+about the incidence data alone, with no reference to the cluster decomposition.
+
+This is a genuine weakening of what a caller must supply, not a renaming: the
+cluster decomposition no longer appears in the hypothesis. -/
+theorem covered_of_hasLayerCAtom (h : data.WellFormed)
+    (layer : AtomLayer data.layers.bounds)
+    (lines : Finset data.incidence.Line)
+    (hlines : ∀ line ∈ lines, ∃ atom : data.LayerCAtom layer,
+      data.incidence.AtomOnLine atom.1.1 line) :
+    ∀ line ∈ lines, ∃ cluster ∈ data.layerClusterFinset h layer,
+      line ∈ data.layerClusterLines h layer cluster := by
+  intro line hline
+  obtain ⟨atom, hon⟩ := hlines line hline
+  exact ⟨data.layerClusterOf h layer atom,
+    Finset.mem_univ _,
+    mem_layerClusterLines_layerClusterOf h layer atom line hon⟩
+
+/-- The multiplicative step with the primitive hypothesis in place.
+
+Every cluster of the layer is available, so the count is against the total
+number of clusters. -/
+theorem card_le_card_layerClusterFinset_mul (h : data.WellFormed)
+    (layer : AtomLayer data.layers.bounds)
+    (lines : Finset data.incidence.Line) (cap : ℕ)
+    (hcap : ∀ cluster : data.LayerCluster h layer,
+      data.layerClusterParticleNumber h layer cluster ≤ cap)
+    (hlines : ∀ line ∈ lines, ∃ atom : data.LayerCAtom layer,
+      data.incidence.AtomOnLine atom.1.1 line) :
+    lines.card ≤ (data.layerClusterFinset h layer).card * cap :=
+  card_le_card_mul_of_covered h layer _ lines cap
+    (fun cluster _ => hcap cluster)
+    (covered_of_hasLayerCAtom h layer lines hlines)
+
 end Boltzmann.Molecule

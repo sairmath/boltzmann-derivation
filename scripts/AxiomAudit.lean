@@ -5705,3 +5705,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.card_le_sum_layerClusterParticleNumber
 #print axioms Boltzmann.Molecule.card_le_card_mul_of_covered
 #print axioms Boltzmann.Molecule.card_le_sq_of_covered
+#print axioms Boltzmann.Molecule.mem_layerClusterLines_layerClusterOf
+#print axioms Boltzmann.Molecule.covered_of_hasLayerCAtom
+#print axioms Boltzmann.Molecule.card_le_card_layerClusterFinset_mul

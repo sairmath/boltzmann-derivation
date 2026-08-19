@@ -20579,3 +20579,33 @@ quotient where the source only ever needs the fibre over a fixed root carrier.
 Proving those fibres finite needs a size bound: with counts bounded, the
 underlying incidence data ranges over finitely many possibilities, and the fibre
 becomes a quotient of a finite type.  This is the first link of that chain.
+
+## The covering hypothesis, discharged
+
+The counting step landed last increment took as a hypothesis that each line of
+the family is covered by some cluster.  That hypothesis is now derivable from a
+more primitive one.
+
+`layerClusterOf` is total: it is the component map of the layer `C`-skeleton, so
+every layer `C`-atom lies in exactly one cluster, and `layerClusterFinset` is all
+of them.  A line carrying a layer `C`-atom therefore lands in that atom's
+cluster's line set by definition.
+
+So the caller no longer supplies a statement about the cluster decomposition.
+What is required now is that each line carries a `C`-atom of the layer, which
+mentions only the incidence data.  That is a genuine weakening of the
+hypothesis, not a renaming: the cluster decomposition has left the statement.
+
+Being precise about what changed, since the distinction matters: no theorem lost
+a hypothesis.  The counting lemma still takes a covering assumption.  What is
+new is a route to that assumption from something more primitive, and a combined
+form that takes the primitive condition directly.
+
+### Where this leaves the size bound
+
+The multiplicative arithmetic is proved and its input is now primitive.  What
+remains for Proposition 7.2's Part 1 is the structural side the source states in
+one clause: that the lines of a layer do carry `C`-atoms of that layer, and that
+components number at most `particleCap` because each contains a root line, which
+is Definition 3.20(1b)'s content.  Neither is done here, and nothing yet bounds
+`atomCount`.
