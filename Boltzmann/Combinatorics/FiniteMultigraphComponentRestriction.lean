@@ -289,6 +289,130 @@ theorem circuitRank_le_edgeSubgraph_add
   simp only [circuitRank, hcard]
   omega
 
+/-! ## Dropping vertices -/
+
+/-- The edges surviving the deletion of a vertex set. -/
+abbrev KeptEdge (G : FiniteUndirectedMultigraph Vertex Edge)
+    (removed : Finset Vertex) :=
+  {edge : Edge // ∀ w ∈ G.endpoints edge, w ∉ removed}
+
+/-- The vertices surviving the deletion of a vertex set. -/
+abbrev KeptVertex {Vertex : Type u} (removed : Finset Vertex) :=
+  {vertex : Vertex // vertex ∉ removed}
+
+instance keptEdgeFintype (G : FiniteUndirectedMultigraph Vertex Edge)
+    (removed : Finset Vertex) : Fintype (G.KeptEdge removed) :=
+  Fintype.ofFinite _
+
+instance keptVertexFintype (removed : Finset Vertex) :
+    Fintype (KeptVertex removed) :=
+  Fintype.ofFinite _
+
+/-- A retraction onto the surviving vertices, chosen relative to a surviving
+edge so that it exists even when everything else is deleted.  It is the
+identity on the surviving vertices. -/
+def toKeptVertex (G : FiniteUndirectedMultigraph Vertex Edge)
+    {removed : Finset Vertex} (edge : G.KeptEdge removed) (vertex : Vertex) :
+    KeptVertex removed := by
+  classical
+  exact if h : vertex ∉ removed then ⟨vertex, h⟩
+    else ⟨G.edgeVertex edge.1, edge.2 _ (G.edgeVertex_mem edge.1)⟩
+
+@[simp] theorem toKeptVertex_of_notMem
+    (G : FiniteUndirectedMultigraph Vertex Edge) {removed : Finset Vertex}
+    (edge : G.KeptEdge removed) {vertex : Vertex} (h : vertex ∉ removed) :
+    G.toKeptVertex edge vertex = ⟨vertex, h⟩ := by
+  classical
+  simp [toKeptVertex, h]
+
+/-- **The induced subgraph left by deleting a vertex set.** -/
+def vertexDeletion (G : FiniteUndirectedMultigraph Vertex Edge)
+    (removed : Finset Vertex) :
+    FiniteUndirectedMultigraph (KeptVertex removed) (G.KeptEdge removed) where
+  endpoints := fun edge => Sym2.map (G.toKeptVertex edge) (G.endpoints edge.1)
+
+theorem sameComponent_of_vertexDeletion
+    (G : FiniteUndirectedMultigraph Vertex Edge) (removed : Finset Vertex)
+    {u v : KeptVertex removed}
+    (h : (G.vertexDeletion removed).SameComponent u v) :
+    G.SameComponent u.1 v.1 := by
+  induction h with
+  | rel x y hadj =>
+      obtain ⟨edge, hedge⟩ := hadj
+      obtain ⟨a, b, hab⟩ := G.exists_endpoint_pair edge.1
+      have ha : a ∉ removed := edge.2 a (by rw [hab]; exact Sym2.mem_mk_left _ _)
+      have hb : b ∉ removed := edge.2 b (by rw [hab]; exact Sym2.mem_mk_right _ _)
+      have hmapped : Sym2.mk (⟨a, ha⟩ : KeptVertex removed) ⟨b, hb⟩ =
+          Sym2.mk x y := by
+        rw [← hedge]
+        show _ = Sym2.map (G.toKeptVertex edge) (G.endpoints edge.1)
+        rw [hab, Sym2.map_mk, G.toKeptVertex_of_notMem edge ha,
+          G.toKeptVertex_of_notMem edge hb]
+      rcases Sym2.eq_iff.mp hmapped with ⟨h1, h2⟩ | ⟨h1, h2⟩
+      · refine Relation.EqvGen.rel _ _ ⟨edge.1, ?_⟩
+        show G.endpoints edge.1 = Sym2.mk x.1 y.1
+        rw [hab, ← congrArg Subtype.val h1, ← congrArg Subtype.val h2]
+      · refine Relation.EqvGen.symm _ _ (Relation.EqvGen.rel _ _ ⟨edge.1, ?_⟩)
+        show G.endpoints edge.1 = Sym2.mk y.1 x.1
+        rw [hab, ← congrArg Subtype.val h1, ← congrArg Subtype.val h2]
+  | refl x => exact Relation.EqvGen.refl _
+  | symm x y _ ih => exact Relation.EqvGen.symm _ _ ih
+  | trans x y z _ _ ih₁ ih₂ => exact Relation.EqvGen.trans _ _ _ ih₁ ih₂
+
+/-- **Deleting vertices costs at most one component apiece.** -/
+theorem card_component_le_of_vertexDeletion
+    (G : FiniteUndirectedMultigraph Vertex Edge) (removed : Finset Vertex) :
+    Fintype.card G.Component ≤
+      Fintype.card (G.vertexDeletion removed).Component + removed.card := by
+  classical
+  have hsurj : Function.Surjective
+      (fun x : (G.vertexDeletion removed).Component ⊕
+          {vertex : Vertex // vertex ∈ removed} =>
+        match x with
+        | .inl component => G.componentOf (Quotient.out component).1
+        | .inr vertex => G.componentOf vertex.1) := by
+    intro component
+    by_cases hmem : Quotient.out component ∈ removed
+    · exact ⟨.inr ⟨Quotient.out component, hmem⟩, Quotient.out_eq component⟩
+    · refine ⟨.inl ((G.vertexDeletion removed).componentOf
+        ⟨Quotient.out component, hmem⟩), ?_⟩
+      have hsub := G.sameComponent_of_vertexDeletion removed
+        (((G.vertexDeletion removed).componentOf_eq_iff _ _).mp
+          (Quotient.out_eq ((G.vertexDeletion removed).componentOf
+            ⟨Quotient.out component, hmem⟩)))
+      show G.componentOf (Quotient.out ((G.vertexDeletion removed).componentOf
+        ⟨Quotient.out component, hmem⟩)).1 = component
+      rw [(G.componentOf_eq_iff _ _).mpr hsub]
+      exact Quotient.out_eq component
+  have hle := Fintype.card_le_of_surjective _ hsurj
+  rwa [Fintype.card_sum, Fintype.card_coe] at hle
+
+/-- **The circuit rank grows by at most the number of edges lost.** -/
+theorem circuitRank_le_vertexDeletion_add
+    (G : FiniteUndirectedMultigraph Vertex Edge) (removed : Finset Vertex) :
+    G.circuitRank ≤ (G.vertexDeletion removed).circuitRank +
+      ((Fintype.card Edge : ℤ) -
+        (Fintype.card (G.KeptEdge removed) : ℤ)) := by
+  classical
+  have hcomponent : (Fintype.card G.Component : ℤ) ≤
+      (Fintype.card (G.vertexDeletion removed).Component : ℤ) +
+        (removed.card : ℤ) := by
+    exact_mod_cast G.card_component_le_of_vertexDeletion removed
+  have hvertex : removed.card + Fintype.card (KeptVertex removed) =
+      Fintype.card Vertex := by
+    have hfilter : (Finset.univ.filter fun vertex : Vertex => vertex ∉ removed)
+        = removedᶜ := by
+      ext vertex
+      simp
+    rw [Fintype.card_subtype, hfilter, Finset.card_compl]
+    have hle := Finset.card_le_univ removed
+    omega
+  have hvertexInt : (removed.card : ℤ) +
+      (Fintype.card (KeptVertex removed) : ℤ) = (Fintype.card Vertex : ℤ) := by
+    exact_mod_cast hvertex
+  simp only [circuitRank]
+  omega
+
 end
 
 end FiniteUndirectedMultigraph
