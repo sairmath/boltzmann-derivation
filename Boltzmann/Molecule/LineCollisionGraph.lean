@@ -903,6 +903,163 @@ theorem card_atom_le_of_atomBondMultigraph (M : RawIncidence)
   have heq := M.circuitRank_atomBond_eq_lineCollision h htop hbottom hcomponents
   omega
 
+
+/-! ## Lines carrying no atom are isolated -/
+
+/-- Adjacent lines both carry the collision that joins them. -/
+theorem atomsOnLine_nonempty_of_adjacent (M : RawIncidence)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {u v : M.Line}
+    (hadj : (M.lineCollisionGraph hbottom).Adjacent u v) :
+    (M.atomsOnLine u).Nonempty ∧ (M.atomsOnLine v).Nonempty := by
+  classical
+  obtain ⟨atom, hconnects⟩ := hadj
+  have hmem : ∀ p : M.Port, p ∈ M.bottomPortsAt atom →
+      atom ∈ M.atomsOnLine (M.lineOfEdge (M.portEdge p)) := by
+    intro p hp
+    rw [M.mem_atomsOnLine]
+    exact ⟨p, ((M.mem_bottomPortsAt atom p).mp hp).1, rfl⟩
+  have hfirst := hmem (M.bottomPortPair hbottom atom).first
+    (BottomPortPair.first_mem _)
+  have hsecond := hmem (M.bottomPortPair hbottom atom).second
+    (BottomPortPair.second_mem _)
+  have hpair : (M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom).first)
+        = u ∧
+      M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom).second) = v) ∨
+      (M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom).first) = v ∧
+        M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom).second)
+          = u) := by
+    have := hconnects
+    unfold FiniteUndirectedMultigraph.Connects lineCollisionGraph
+      lineEndpoints at this
+    exact Sym2.eq_iff.mp this
+  rcases hpair with ⟨h1, h2⟩ | ⟨h1, h2⟩
+  · exact ⟨⟨atom, h1 ▸ hfirst⟩, ⟨atom, h2 ▸ hsecond⟩⟩
+  · exact ⟨⟨atom, h2 ▸ hsecond⟩, ⟨atom, h1 ▸ hfirst⟩⟩
+
+/-- **A line carrying no atom is alone in its component.** -/
+theorem eq_of_sameComponent_of_atomsOnLine_eq_empty (M : RawIncidence)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {u v : M.Line}
+    (h : (M.lineCollisionGraph hbottom).SameComponent u v) :
+    M.atomsOnLine u = ∅ ∨ M.atomsOnLine v = ∅ → u = v := by
+  induction h with
+  | rel x y hadj =>
+      intro hempty
+      exfalso
+      obtain ⟨hx, hy⟩ := M.atomsOnLine_nonempty_of_adjacent hbottom hadj
+      rcases hempty with he | he
+      · exact absurd he (Finset.nonempty_iff_ne_empty.mp hx)
+      · exact absurd he (Finset.nonempty_iff_ne_empty.mp hy)
+  | refl x =>
+      intro _
+      rfl
+  | symm x y _ ih =>
+      intro hempty
+      exact (ih hempty.symm).symm
+  | trans x y z _ _ ih₁ ih₂ =>
+      intro hempty
+      rcases hempty with he | he
+      · have hxy := ih₁ (Or.inl he)
+        have hy : M.atomsOnLine y = ∅ := by
+          rw [← hxy]
+          exact he
+        exact hxy.trans (ih₂ (Or.inl hy))
+      · have hyz := ih₂ (Or.inr he)
+        have hy : M.atomsOnLine y = ∅ := by
+          rw [hyz]
+          exact he
+        exact (ih₁ (Or.inr hy)).trans hyz
+
+/-- Distinct lines carrying no atom lie in distinct components. -/
+theorem eq_of_componentOf_eq_of_atomsOnLine_eq_empty (M : RawIncidence)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {u v : M.Line}
+    (hu : M.atomsOnLine u = ∅)
+    (hcomp : (M.lineCollisionGraph hbottom).componentOf u =
+      (M.lineCollisionGraph hbottom).componentOf v) : u = v :=
+  M.eq_of_sameComponent_of_atomsOnLine_eq_empty hbottom
+    (((M.lineCollisionGraph hbottom).componentOf_eq_iff u v).mp hcomp)
+    (Or.inl hu)
+
+/-! ## The lines carrying no atom are the empty ends -/
+
+/-- A line carrying no atom has an empty bottom end. -/
+theorem bottom_emptyEnd_of_atomsOnLine_eq_empty (M : RawIncidence)
+    (h : M.LinePathWellFormed) (line : M.Line)
+    (hempty : M.atomsOnLine line = ∅) :
+    M.edgeForm (h.lineEnds.bottomEndOf line).1 = .emptyEnd := by
+  classical
+  have hcard : (M.edgesOfLine line).card = 1 := by
+    rw [M.card_edgesOfLine_eq_card_atomsOnLine_add_one h line, hempty]
+    simp
+  have hbot : (h.lineEnds.bottomEndOf line).1 ∈ M.edgesOfLine line := by
+    rw [M.mem_edgesOfLine]
+    exact h.lineEnds.lineOfEdge_bottomEndOf line
+  have htop : (h.lineEnds.topEndOf line).1 ∈ M.edgesOfLine line := by
+    rw [M.mem_edgesOfLine]
+    exact h.lineEnds.lineOfEdge_topEndOf line
+  have heq : (h.lineEnds.bottomEndOf line).1 = (h.lineEnds.topEndOf line).1 :=
+    Finset.card_le_one.mp (le_of_eq hcard) _ hbot _ htop
+  have hinter : (h.lineEnds.bottomEndOf line).1 ∈
+      M.bottomEndEdges ∩ M.topEndEdges := by
+    refine Finset.mem_inter.mpr ⟨(h.lineEnds.bottomEndOf line).2, ?_⟩
+    rw [heq]
+    exact (h.lineEnds.topEndOf line).2
+  rw [M.bottomEndEdges_inter_topEndEdges h, M.mem_emptyEndEdges] at hinter
+  exact hinter
+
+
+/-- The lines carrying no atom. -/
+def atomlessLines (M : RawIncidence) : Finset M.Line :=
+  Finset.univ.filter fun line => M.atomsOnLine line = ∅
+
+@[simp] theorem mem_atomlessLines (M : RawIncidence) (line : M.Line) :
+    line ∈ M.atomlessLines ↔ M.atomsOnLine line = ∅ := by
+  simp [atomlessLines]
+
+/-- **The lines carrying no atom are counted by the empty ends.**
+
+Each such line owns exactly one edge, which is both its bottom and its top end
+and therefore empty; conversely an empty end is the bottom end of its own line,
+which then carries no atom. -/
+theorem card_atomlessLines (M : RawIncidence) (h : M.LinePathWellFormed) :
+    M.atomlessLines.card = M.emptyEndEdges.card := by
+  classical
+  refine Finset.card_bij (fun line _ => (h.lineEnds.bottomEndOf line).1)
+    ?_ ?_ ?_
+  · intro line hline
+    rw [M.mem_atomlessLines] at hline
+    rw [M.mem_emptyEndEdges]
+    exact M.bottom_emptyEnd_of_atomsOnLine_eq_empty h line hline
+  · intro a _ b _ hEq
+    have hline := congrArg M.lineOfEdge hEq
+    rwa [h.lineEnds.lineOfEdge_bottomEndOf,
+      h.lineEnds.lineOfEdge_bottomEndOf] at hline
+  · intro e he
+    rw [M.mem_emptyEndEdges] at he
+    have hbot : M.IsBottomEnd e := M.emptyEnd_mem_bottomEndEdges he
+    have hkey : (h.lineEnds.bottomEndOf (M.lineOfEdge e)).1 = e :=
+      congrArg Subtype.val
+        (h.lineEnds.bottomEndOf_lineOfEdge (⟨e, hbot⟩ : M.BottomEnd))
+    refine ⟨M.lineOfEdge e, ?_, hkey⟩
+    rw [M.mem_atomlessLines]
+    refine M.atomsOnLine_eq_empty_of_bottom_emptyEnd h _ ?_
+    rw [hkey]
+    exact he
+
+
+/-- The empty ends contribute one line component each. -/
+theorem card_emptyEndEdges_le_card_lineComponent (M : RawIncidence)
+    (h : M.LinePathWellFormed) (hbottom : M.AtomsHaveTwoBottomPorts) :
+    M.emptyEndEdges.card ≤
+      Fintype.card (M.lineCollisionGraph hbottom).Component := by
+  classical
+  rw [← M.card_atomlessLines h, ← Finset.card_univ]
+  refine Finset.card_le_card_of_injOn
+    (fun line => (M.lineCollisionGraph hbottom).componentOf line)
+    (fun _ _ => Finset.mem_univ _) ?_
+  intro a ha _ _ hEq
+  exact M.eq_of_componentOf_eq_of_atomsOnLine_eq_empty hbottom
+    ((M.mem_atomlessLines a).mp (Finset.mem_coe.mp ha)) hEq
+
 end RawIncidence
 
 end Boltzmann.Molecule
