@@ -20865,3 +20865,36 @@ after `O`-deletion.
 
 Nothing here claims Proposition 7.2 or any part of it.  The collision bound
 remains open, and everything over `MainEstimateContext` is still vacuous.
+
+## The incidence count is now a theorem
+
+With every collision known to lie on exactly two lines, the total number of
+line/collision incidences is twice the number of collisions.  Counting the
+incidences by collision and by line agrees, which is an ordinary double count,
+and the collision side is `2` per collision.
+
+So `sum over lines of (collisions on that line) = 2 * (number of collisions)` is
+proved, unconditionally, from the well-formedness the development already
+assumes.
+
+### Where `BondLineCount` stands now
+
+The predicate asserts `#bonds + #lines = 2 * #collisions`.  Its right-hand side
+is exactly the incidence count just proved.  What remains is to identify the
+left-hand side with it, which needs
+
+```text
+  #bonds = sum over lines of (collisions on that line) - #lines,
+```
+
+that is, each line carries one fewer bond than it carries collisions.  At the
+level of *raw edges* that is proved.  The gap is the passage to bonds, which are
+`C`-skeleton edges joining consecutive *retained* collisions after the `O`-atoms
+are deleted.
+
+So `BondLineCount` has gone from two open halves to one, and the remaining half
+is no longer "each line is a path" in general -- that is known -- but
+specifically the `O`-deletion bookkeeping on a single line.
+
+Nothing here claims Proposition 7.2 or any part of it.  The collision bound
+remains open and everything over `MainEstimateContext` is still vacuous.

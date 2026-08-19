@@ -274,6 +274,50 @@ theorem card_linesAtAtom (M : RawIncidence) (hpath : M.LinePathWellFormed)
   rw [M.linesAtAtom_eq_union, heq, Finset.union_self]
   exact hbot
 
+/-! ## Double counting the line/collision incidences -/
+
+/-- The collisions lying on a particle line. -/
+def atomsOnLine (M : RawIncidence) (line : M.Line) : Finset M.Atom := by
+  classical
+  exact Finset.univ.filter fun atom => line ∈ M.linesAtAtom atom
+
+/-- Counting the incidences by collision and by line agrees. -/
+theorem sum_card_linesAtAtom (M : RawIncidence) :
+    (∑ atom : M.Atom, (M.linesAtAtom atom).card) =
+      ∑ line : M.Line, (M.atomsOnLine line).card := by
+  classical
+  have hleft : ∀ atom : M.Atom, (M.linesAtAtom atom).card =
+      ∑ line : M.Line, if line ∈ M.linesAtAtom atom then 1 else 0 := by
+    intro atom
+    rw [Finset.sum_boole]
+    congr 1
+    simp
+  have hright : ∀ line : M.Line, (M.atomsOnLine line).card =
+      ∑ atom : M.Atom, if line ∈ M.linesAtAtom atom then 1 else 0 := by
+    intro line
+    rw [Finset.sum_boole]
+    rfl
+  simp only [hleft, hright]
+  exact Finset.sum_comm
+
+/-- **The incidence count.**
+
+Every collision lies on exactly two lines, so the total number of
+line/collision incidences is twice the number of collisions.
+
+This is one of the two halves of `BondLineCount`, and it is now a theorem rather
+than an assumption. -/
+theorem sum_card_atomsOnLine_eq_two_mul (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    (∑ line : M.Line, (M.atomsOnLine line).card) =
+      2 * Fintype.card M.Atom := by
+  classical
+  rw [← M.sum_card_linesAtAtom]
+  rw [Finset.sum_congr rfl fun atom _ =>
+    M.card_linesAtAtom hpath htop hbottom atom]
+  rw [Finset.sum_const, Finset.card_univ, smul_eq_mul, Nat.mul_comm]
+
 end RawIncidence
 
 end Boltzmann.Molecule
