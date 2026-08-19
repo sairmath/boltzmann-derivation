@@ -22148,3 +22148,35 @@ That is an analysis, not a proof; none of it is written.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## The C-skeleton clusters are the deleted clusters, on collisions
+
+Both directions, so the bond side now matches the line side.
+
+The converse needed the two-sided formulation identified last entry: along the
+deleted-cluster relation, every collision bounding one edge's segment has a
+counterpart bounding the other's in the same `C`-skeleton cluster, and
+conversely.  Stated that way the transitivity step composes two existence
+statements and never has to produce a collision on the intermediate edge.  The
+`O`-serial clause keeps the segment, and the collision clause supplies the
+counterpart directly.
+
+Closing it: a collision bounds the segment of its own edge, so two collisions
+with the same deleted cluster are linked through a counterpart, and two
+collisions bounding one segment are in one cluster.
+
+### What is still missing
+
+The rank comparison itself.  Both graphs' components are now known to be the
+clusters -- the line graph's from earlier, the bond graph's from here -- but
+identifying the two *component types* and cancelling their cardinalities in
+
+```text
+  rank(collision-only line graph) <= rank(C-skeleton bond graph)
+```
+
+is a further step, and the counting inequality has to be plugged in.  None of it
+is written.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
