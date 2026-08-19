@@ -1655,6 +1655,22 @@ theorem card_cAtom_eq_sum_of_cCollisionComponents (M : RawIncidence)
     M.card_cAtom_eq_of_cCollisionComponent hbottom component
 
 
+
+/-- **The collision incidences, counted.**
+
+Each collision joins two distinct lines, so the collision-only line graph has no
+loops and the incidences number twice the collisions.
+
+This is the `C`-atom analogue of the earlier count over all atoms: that one
+included the overlaps, this one does not. -/
+theorem sum_card_incidentEdges_cCollisionLineGraph (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hbottom : M.AtomsHaveTwoBottomPorts) :
+    (∑ line : M.Line,
+        ((M.cCollisionLineGraph hbottom).incidentEdges line).card) =
+      2 * Fintype.card M.CAtom :=
+  (M.cCollisionLineGraph hbottom).sum_card_incidentEdges
+    fun atom => M.lineEndpoints_not_isDiag hpath hbottom atom.1
+
 end RawIncidence
 
 end Boltzmann.Molecule
