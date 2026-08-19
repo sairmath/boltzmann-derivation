@@ -21826,3 +21826,48 @@ count is what the recollision number is about.  Neither step is written.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## What a bond is, a correction, and the mirror lemmas
+
+### Read
+
+A `C`-skeleton edge *is* a maximal ov-segment -- the two are the same type.  Its
+form is decided by an endpoint slot count: the retained `C`-atoms below its
+first edge and above its last edge, and it is a bond exactly when both are
+present.  So the bonds of a line are its segments with a collision at each end.
+
+### A correction
+
+The plan recorded last entry was `(bonds of a line) + 2 = (segments of that
+line)`.  That is wrong for a line carrying no collision: such a line is a single
+segment, which is not a bond, so the identity would read `0 + 2 = 1`.
+
+The correct per-line statement, and the one the cluster inequality actually
+needs, is
+
+```text
+  (collisions on a line) <= (bonds on that line) + 1,
+```
+
+which holds in both cases.  Summing it over a cluster's lines, with the
+handshake count on the left, is exactly `2 * collisions <= bonds + lines`.
+
+### Proved
+
+The mirror of the two lemmas from the last entries, at the other end of a
+segment: in a chain an element the relation does not *reach* is the first one;
+the edge above a collision therefore starts its segment; and an ov-segment has
+only one edge with no predecessor.
+
+These are what an injection from a line's collisions to the segments *above*
+them will need -- that map is the one whose image consists of bonds, except for
+the topmost.
+
+### What is still missing
+
+That injection, and the fact that a segment in its image fails to be a bond only
+when it is the line's topmost.  Then the summation over a cluster.  None of it
+is written.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.

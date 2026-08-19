@@ -2016,6 +2016,64 @@ theorem card_collisionsOnLine_add_one_le (M : RawIncidence)
       (Finset.ssubset_iff_of_subset hsub |>.mpr ⟨topSegment, hmemTop, hnotMem⟩)
     omega
 
+
+/-! ## The mirror statements, at the bottom of a segment -/
+
+/-- **A chain member with no predecessor is the first one.** -/
+theorem eq_head_of_isChain_of_no_previous {α : Type*} {R : α → α → Prop} :
+    ∀ (l : List α) (hne : l ≠ []), l.IsChain R → ∀ a ∈ l,
+      (∀ b : α, ¬ R b a) → a = l.head hne := by
+  intro l
+  induction l with
+  | nil =>
+      intro hne _ _ _ _
+      exact absurd rfl hne
+  | cons x rest ih =>
+      intro hne hchain a ha hno
+      cases rest with
+      | nil =>
+          simp only [List.mem_cons, List.not_mem_nil, or_false] at ha
+          simpa [List.head] using ha
+      | cons y tail =>
+          cases hchain with
+          | cons_cons hxy hrest =>
+              simp only [List.mem_cons] at ha
+              rcases ha with rfl | ha
+              · rfl
+              · have hy : a = y :=
+                  ih (by simp) hrest a (List.mem_cons.mpr ha) hno
+                exact absurd hxy (by rw [← hy] at hxy ⊢; exact hno x)
+
+/-- **The edge above a collision starts its ov-segment.** -/
+theorem eq_firstEdge_of_cAtom_below (M : RawIncidence)
+    (h : M.LinePathWellFormed) {atom : M.Atom} (hkind : M.atomKind atom = .C)
+    {lower upper : M.Edge} (hserial : M.SerialAt atom lower upper)
+    {segment : M.OvSegment} (hmem : upper ∈ segment.edges) :
+    upper = segment.firstEdge :=
+  eq_head_of_isChain_of_no_previous segment.edges segment.nonempty
+    segment.chain upper hmem
+    (fun other => M.not_oSerialNext_of_cAtom_below h hkind hserial other)
+
+/-- **An ov-segment has one edge with no predecessor.** -/
+theorem eq_of_sameMaximalOvSegment_of_no_previous (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {first second : M.Edge}
+    (hfirst : ∀ other : M.Edge, ¬ M.OSerialNext other first)
+    (hsecond : ∀ other : M.Edge, ¬ M.OSerialNext other second)
+    (hsame : M.SameMaximalOvSegment first second) : first = second := by
+  obtain ⟨segment, _, hmem, hedges⟩ :=
+    OvSegment.LinePathWellFormed.exists_isMaximal_ovSegment_containing hpath
+      first
+  have hsecondMem : second ∈ segment.edges := by
+    rw [← List.mem_toFinset, hedges, M.mem_maximalOvSegmentEdges]
+    exact hsame
+  have hfirstHead : first = segment.firstEdge :=
+    eq_head_of_isChain_of_no_previous segment.edges segment.nonempty
+      segment.chain first hmem hfirst
+  have hsecondHead : second = segment.firstEdge :=
+    eq_head_of_isChain_of_no_previous segment.edges segment.nonempty
+      segment.chain second hsecondMem hsecond
+  rw [hfirstHead, hsecondHead]
+
 end RawIncidence
 
 end Boltzmann.Molecule
