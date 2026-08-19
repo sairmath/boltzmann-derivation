@@ -171,6 +171,29 @@ theorem circuitRank_bond_eq_line_of_components (M : RawIncidence)
   have h := M.circuitRank_bond_sub_line bondCount components components hcount
   omega
 
+/-! ## A line carries one more edge than it carries atoms -/
+
+/-- **Each line is a path, counted.**
+
+The line-path certificate presents a nonempty line as a traversal with nodup
+edges and nodup atoms whose edge set is exactly the line's.  A path with `k`
+atoms has `k + 1` edges, which the development already proves for traversals, so
+the line's edge count exceeds its atom count by one.
+
+This is the raw-edge form of the second half behind `BondLineCount`.  What
+`BondLineCount` needs is the `C`-skeleton form, where the bonds join consecutive
+*retained* collisions after the `O`-atoms are deleted; passing between the two
+needs the deletion argument and is not done here. -/
+theorem card_edgesOfLine_eq_card_atoms_add_one (M : RawIncidence)
+    {line : M.Line} {bottom top : M.Edge} {startAtom : M.Atom}
+    (walk : M.LineTraversal bottom startAtom top)
+    (hedges : walk.edges.Nodup) (hatoms : walk.atoms.Nodup)
+    (hfinset : walk.edges.toFinset = M.edgesOfLine line) :
+    (M.edgesOfLine line).card = walk.atoms.toFinset.card + 1 := by
+  rw [← hfinset, List.toFinset_card_of_nodup hedges,
+    List.toFinset_card_of_nodup hatoms]
+  exact LineTraversal.length_edges_eq_length_atoms_add_one walk
+
 end RawIncidence
 
 end Boltzmann.Molecule

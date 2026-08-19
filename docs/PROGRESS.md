@@ -20803,3 +20803,31 @@ package to be restated fibrewise, which is what everything over
 Three increments ago the blocker was "the line graph is missing".  Two ago it
 was "the two ranks are not compared".  It is now two named structural facts
 about incidence data.  Nothing here claims Proposition 7.2 or any part of it.
+
+## Each line is a path, counted
+
+The second half behind `BondLineCount` turns out to be available at the raw-edge
+level, and from pieces that were already there.
+
+The line-path certificate presents a nonempty line as a traversal with nodup
+edges and nodup atoms whose edge set is exactly the line's, and the development
+already proves that a traversal with `k` atoms has `k + 1` edges.  So a line's
+edge count exceeds its atom count by one.  That is now stated as a Finset
+identity.
+
+### What still separates this from `BondLineCount`
+
+`BondLineCount` is about *bonds*, which are `C`-skeleton edges joining
+consecutive retained collisions after the `O`-atoms are deleted.  What is proved
+here is about *raw* edges.  Passing between them needs the deletion argument:
+the `O`-atoms on a line have to be removed and the surviving segments identified
+with bonds.
+
+So the two halves behind `BondLineCount` now stand differently.  "Each line is a
+path of its collisions" is proved at the raw level and needs only the deletion
+passage.  "Each collision lies on exactly two lines" is still untouched; the two
+bottom ports give two distinct lines, but nothing yet rules out a third line
+arriving through a top port.
+
+Nothing here claims Proposition 7.2 or any part of it, and the collision bound
+remains open, so everything over `MainEstimateContext` is still vacuous.
