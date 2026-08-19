@@ -20941,3 +20941,59 @@ latter still needs the bond count, and the bond count still needs the
 `O`-deletion bookkeeping described in the previous entry.  Nothing here claims
 Proposition 7.2 or any part of it, and everything over `MainEstimateContext`
 remains vacuous.
+
+## The bond count, and a defect in `BondLineCount`
+
+The previous entry bounded the atoms by the edges.  The bound is in fact an
+equality, and the missing inclusion is the easy one: every atom a traversal
+visits carries a port on one of the traversal's edges, so it lies on the line.
+With both inclusions,
+
+```text
+  (edges a line owns) = (atoms on that line) + 1
+```
+
+for every line, empty or not, and summing gives the exact edge count
+
+```text
+  (edges) = 2 * (atoms) + (lines).
+```
+
+### Counting the ends
+
+The edges split into the bonds and the ends.  The ends split differently: every
+end is a bottom end or a top end, and an end is *both* exactly when it is empty,
+because a nonempty end carries one port and that port has one side.  Each line
+owns exactly one bottom end and exactly one top end, so
+
+```text
+  (ends) + (empty ends) = 2 * (lines),
+```
+
+and combining with the edge count gives the bond count
+
+```text
+  (bonds) + (lines) = 2 * (atoms) + (empty ends).
+```
+
+### The defect
+
+`BondLineCount` was introduced as `bonds + lines = 2 * atoms`.  Against the
+identity just proved, that predicate is wrong by exactly the number of empty
+ends.  A line whose bottom end is empty carries no atom and no bond, yet still
+counts as a line, so the predicate fails as soon as one such line exists.
+
+The predicate is kept, because it is the shape the circuit-rank comparison
+consumes and because a caller may supply a bond count other than the raw one,
+but its docstring now records the discrepancy and points at the corrected
+identity.  `bondLineCount_bondEdges` proves the predicate for the raw bond count
+under the hypothesis that there are no empty ends.
+
+This is a defect in this development's own modelling, not in the source.
+
+### Scope
+
+Both halves of the counting relation are now theorems rather than assumptions.
+What is still missing for the collision bound is the comparison of the two
+component counts.  Nothing here claims Proposition 7.2 or any part of it, and
+everything over `MainEstimateContext` remains vacuous.

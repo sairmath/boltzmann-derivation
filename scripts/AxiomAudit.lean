@@ -5743,3 +5743,15 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.card_atomsOnLine_add_one_le_card_edgesOfLine
 #print axioms Boltzmann.Molecule.RawIncidence.sum_card_edgesOfLine
 #print axioms Boltzmann.Molecule.RawIncidence.two_mul_card_atom_add_card_line_le_card_edge
+#print axioms Boltzmann.Molecule.RawIncidence.LineTraversal.exists_port_of_mem_atoms
+#print axioms Boltzmann.Molecule.RawIncidence.traversal_atoms_subset_atomsOnLine
+#print axioms Boltzmann.Molecule.RawIncidence.card_edgesOfLine_eq_card_atomsOnLine_add_one
+#print axioms Boltzmann.Molecule.RawIncidence.card_edge_eq_two_mul_card_atom_add_card_line
+#print axioms Boltzmann.Molecule.RawIncidence.card_edge_eq_card_bondEdges_add_card_endEdges
+#print axioms Boltzmann.Molecule.RawIncidence.card_bottomEndEdges
+#print axioms Boltzmann.Molecule.RawIncidence.card_topEndEdges
+#print axioms Boltzmann.Molecule.RawIncidence.bottomEndEdges_union_topEndEdges
+#print axioms Boltzmann.Molecule.RawIncidence.bottomEndEdges_inter_topEndEdges
+#print axioms Boltzmann.Molecule.RawIncidence.card_endEdges_add_card_emptyEndEdges
+#print axioms Boltzmann.Molecule.RawIncidence.card_bondEdges_add_card_line
+#print axioms Boltzmann.Molecule.RawIncidence.bondLineCount_bondEdges

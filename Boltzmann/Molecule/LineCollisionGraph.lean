@@ -128,9 +128,16 @@ its collisions, and summing over lines gives `#bonds = (total incidences) -
 #lines`.  Each collision lies on exactly two lines, so the total incidence count
 is `2 * #collisions`.
 
-Both halves are structural facts about the incidence data, and both are
-hypotheses here rather than theorems: the development has neither, and inventing
-either would be assuming the shape of the answer. -/
+Both halves are now theorems for the raw bond count, but the relation as stated
+here is *false* in the presence of empty ends: a line whose bottom end is empty
+carries no atom and no bond, yet still counts as a line.  The corrected identity
+is `card_bondEdges_add_card_line`, which differs from this predicate by exactly
+the number of empty ends; `bondLineCount_bondEdges` recovers this predicate when
+there are none.
+
+It is kept as a predicate because it is the shape the circuit-rank comparison
+below consumes, and because a caller may supply a bond count other than the raw
+one. -/
 def BondLineCount (M : RawIncidence) (bondCount : ℕ) : Prop :=
   bondCount + Fintype.card M.Line = 2 * Fintype.card M.Atom
 
@@ -583,6 +590,232 @@ theorem two_mul_card_atom_add_card_line_le_card_edge (M : RawIncidence)
     Nat.mul_one, M.sum_card_atomsOnLine_eq_two_mul h htop hbottom,
     M.sum_card_edgesOfLine] at hsum
   exact hsum
+
+
+/-! ## The exact edge count -/
+
+/-- Every atom of a traversal carries a port on one of its edges. -/
+theorem LineTraversal.exists_port_of_mem_atoms {M : RawIncidence}
+    {incoming top : M.Edge} {startAtom : M.Atom}
+    (walk : M.LineTraversal incoming startAtom top) :
+    ∀ a ∈ walk.atoms, ∃ port : M.Port, M.portAtom port = a ∧
+      M.portEdge port ∈ walk.edges := by
+  induction walk with
+  | @finish incoming top atom serial =>
+      intro a ha
+      simp only [LineTraversal.atoms, List.mem_cons, List.not_mem_nil,
+        or_false] at ha
+      subst ha
+      obtain ⟨pb, hbAtom, _, hbEdge⟩ :=
+        (M.edgeAtAtomOnSide_iff a .bottom incoming).mp serial.1
+      exact ⟨pb, hbAtom, by simp [hbEdge]⟩
+  | @step incoming bond top child parent serial parentVia rest ih =>
+      intro a ha
+      simp only [LineTraversal.atoms, List.mem_cons] at ha
+      rcases ha with rfl | ha
+      · obtain ⟨pb, hbAtom, _, hbEdge⟩ :=
+          (M.edgeAtAtomOnSide_iff a .bottom incoming).mp serial.1
+        exact ⟨pb, hbAtom, by simp [hbEdge]⟩
+      · obtain ⟨port, hp, hpe⟩ := ih a ha
+        refine ⟨port, hp, ?_⟩
+        simp only [LineTraversal.edges, List.mem_cons]
+        exact Or.inr hpe
+
+/-- A traversal only visits atoms on its own line. -/
+theorem traversal_atoms_subset_atomsOnLine (M : RawIncidence) (line : M.Line)
+    {incoming top : M.Edge} {startAtom : M.Atom}
+    (walk : M.LineTraversal incoming startAtom top)
+    (hfinset : walk.edges.toFinset = M.edgesOfLine line) :
+    walk.atoms.toFinset ⊆ M.atomsOnLine line := by
+  intro a ha
+  rw [List.mem_toFinset] at ha
+  obtain ⟨port, hp, hpe⟩ := walk.exists_port_of_mem_atoms a ha
+  rw [M.mem_atomsOnLine]
+  refine ⟨port, hp, ?_⟩
+  have hmem : M.portEdge port ∈ M.edgesOfLine line := by
+    rw [← hfinset, List.mem_toFinset]
+    exact hpe
+  exact (M.mem_edgesOfLine line _).mp hmem
+
+/-- **A line owns exactly one more edge than it carries atoms.** -/
+theorem card_edgesOfLine_eq_card_atomsOnLine_add_one (M : RawIncidence)
+    (h : M.LinePathWellFormed) (line : M.Line) :
+    (M.edgesOfLine line).card = (M.atomsOnLine line).card + 1 := by
+  classical
+  by_cases hempty : M.edgeForm (h.lineEnds.bottomEndOf line).1 = .emptyEnd
+  · rw [M.atomsOnLine_eq_empty_of_bottom_emptyEnd h line hempty,
+      h.edgesOfLine_eq_singleton_of_bottom_emptyEnd line hempty]
+    simp
+  · obtain ⟨_, startAtom, walk, hedges, hatoms, hfinset⟩ :=
+      h.exists_traversal_of_bottom_not_emptyEnd line hempty
+    have heq : M.atomsOnLine line = walk.atoms.toFinset :=
+      Finset.Subset.antisymm
+        (M.atomsOnLine_subset_traversal_atoms h line walk hfinset)
+        (M.traversal_atoms_subset_atomsOnLine line walk hfinset)
+    rw [heq]
+    exact M.card_edgesOfLine_eq_card_atoms_add_one walk hedges hatoms hfinset
+
+/-- **The edge count, exactly.**
+
+Every edge belongs to exactly one line, a line owns one more edge than it
+carries atoms, and every atom lies on exactly two lines. -/
+theorem card_edge_eq_two_mul_card_atom_add_card_line (M : RawIncidence)
+    (h : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    Fintype.card M.Edge = 2 * Fintype.card M.Atom + Fintype.card M.Line := by
+  classical
+  rw [← M.sum_card_edgesOfLine,
+    Finset.sum_congr rfl fun line _ =>
+      M.card_edgesOfLine_eq_card_atomsOnLine_add_one h line,
+    Finset.sum_add_distrib, Finset.sum_const, Finset.card_univ, smul_eq_mul,
+    Nat.mul_one, M.sum_card_atomsOnLine_eq_two_mul h htop hbottom]
+
+/-- The edges split into the bonds and the ends. -/
+theorem card_edge_eq_card_bondEdges_add_card_endEdges (M : RawIncidence) :
+    Fintype.card M.Edge = M.bondEdges.card + M.endEdges.card := by
+  classical
+  have hdisj : Disjoint M.bondEdges M.endEdges := by
+    refine Finset.disjoint_left.mpr fun e he hend => ?_
+    rw [M.mem_bondEdges] at he
+    rw [M.mem_endEdges] at hend
+    rcases hend with hform | hform | hform <;> rw [he] at hform <;>
+      exact absurd hform (by simp)
+  have hunion : M.bondEdges ∪ M.endEdges = Finset.univ := by
+    refine Finset.eq_univ_of_forall fun e => ?_
+    rw [Finset.mem_union, M.mem_bondEdges, M.mem_endEdges]
+    cases hform : M.edgeForm e with
+    | bond => exact Or.inl rfl
+    | nonemptyEnd status =>
+        cases status with
+        | free => exact Or.inr (Or.inl rfl)
+        | fixed => exact Or.inr (Or.inr (Or.inl rfl))
+    | emptyEnd => exact Or.inr (Or.inr (Or.inr rfl))
+  rw [← Finset.card_univ, ← hunion, Finset.card_union_of_disjoint hdisj]
+
+
+/-! ## Counting the ends -/
+
+/-- Each line owns exactly one bottom end, so the bottom ends number the
+lines. -/
+theorem card_bottomEndEdges (M : RawIncidence) (h : M.LineEndWellFormed) :
+    M.bottomEndEdges.card = Fintype.card M.Line := by
+  classical
+  have hfiber : M.bottomEndEdges.card =
+      ∑ line : M.Line, (M.bottomEndsOfLine line).card :=
+    Finset.card_eq_sum_card_fiberwise fun _ _ => Finset.mem_univ _
+  rw [hfiber, Finset.sum_congr rfl fun line _ => h.bottomEnd_card line,
+    Finset.sum_const, Finset.card_univ, smul_eq_mul, Nat.mul_one]
+
+/-- Each line owns exactly one top end, so the top ends number the lines. -/
+theorem card_topEndEdges (M : RawIncidence) (h : M.LineEndWellFormed) :
+    M.topEndEdges.card = Fintype.card M.Line := by
+  classical
+  have hfiber : M.topEndEdges.card =
+      ∑ line : M.Line, (M.topEndsOfLine line).card :=
+    Finset.card_eq_sum_card_fiberwise fun _ _ => Finset.mem_univ _
+  rw [hfiber, Finset.sum_congr rfl fun line _ => h.topEnd_card line,
+    Finset.sum_const, Finset.card_univ, smul_eq_mul, Nat.mul_one]
+
+/-- Every end is a bottom end or a top end. -/
+theorem bottomEndEdges_union_topEndEdges (M : RawIncidence)
+    (h : M.LinePathWellFormed) :
+    M.bottomEndEdges ∪ M.topEndEdges = M.endEdges := by
+  classical
+  have hb : ∀ x : M.Edge, x ∈ M.bottomEndEdges ↔ x ∈ M.endEdges ∧
+      (M.edgeForm x = .emptyEnd ∨
+        ∃ p ∈ M.portsOfEdge x, M.portSide p = Side.bottom) :=
+    fun x => M.isBottomEnd_iff x
+  have ht : ∀ x : M.Edge, x ∈ M.topEndEdges ↔ x ∈ M.endEdges ∧
+      (M.edgeForm x = .emptyEnd ∨
+        ∃ p ∈ M.portsOfEdge x, M.portSide p = Side.top) :=
+    fun x => M.isTopEnd_iff x
+  ext e
+  simp only [Finset.mem_union, hb, ht]
+  constructor
+  · rintro (⟨hend, _⟩ | ⟨hend, _⟩) <;> exact hend
+  · intro hend
+    by_cases hform : M.edgeForm e = .emptyEnd
+    · exact Or.inl ⟨hend, Or.inl hform⟩
+    · have hcard : (M.portsOfEdge e).card = 1 := by
+        rcases (M.mem_endEdges e).mp hend with hf | hf | hf
+        · exact h.nonemptyEndArity e .free hf
+        · exact h.nonemptyEndArity e .fixed hf
+        · exact absurd hf hform
+      obtain ⟨port, hports⟩ := Finset.card_eq_one.mp hcard
+      have hport : port ∈ M.portsOfEdge e := by
+        rw [hports]
+        simp
+      cases hside : M.portSide port with
+      | bottom => exact Or.inl ⟨hend, Or.inr ⟨port, hport, hside⟩⟩
+      | top => exact Or.inr ⟨hend, Or.inr ⟨port, hport, hside⟩⟩
+
+/-- An edge is both a bottom end and a top end exactly when it is empty. -/
+theorem bottomEndEdges_inter_topEndEdges (M : RawIncidence)
+    (h : M.LinePathWellFormed) :
+    M.bottomEndEdges ∩ M.topEndEdges = M.emptyEndEdges := by
+  classical
+  have hb : ∀ x : M.Edge, x ∈ M.bottomEndEdges ↔ x ∈ M.endEdges ∧
+      (M.edgeForm x = .emptyEnd ∨
+        ∃ p ∈ M.portsOfEdge x, M.portSide p = Side.bottom) :=
+    fun x => M.isBottomEnd_iff x
+  have ht : ∀ x : M.Edge, x ∈ M.topEndEdges ↔ x ∈ M.endEdges ∧
+      (M.edgeForm x = .emptyEnd ∨
+        ∃ p ∈ M.portsOfEdge x, M.portSide p = Side.top) :=
+    fun x => M.isTopEnd_iff x
+  ext e
+  simp only [Finset.mem_inter, hb, ht, M.mem_emptyEndEdges]
+  constructor
+  · rintro ⟨⟨hend, hb⟩, ⟨_, ht⟩⟩
+    rcases hb with hform | ⟨pb, hpb, hsb⟩
+    · exact hform
+    rcases ht with hform | ⟨pt, hpt, hst⟩
+    · exact hform
+    exfalso
+    have hcard : (M.portsOfEdge e).card ≤ 1 :=
+      M.card_portsOfEdge_le_one_of_mem_endEdges h hend
+    refine M.not_two_ports_of_card_le_one hcard
+      ((M.mem_portsOfEdge e pb).mp hpb) ((M.mem_portsOfEdge e pt).mp hpt) ?_
+    intro hEq
+    rw [hEq, hst] at hsb
+    simp at hsb
+  · intro hform
+    have hend : e ∈ M.endEdges := by
+      rw [M.mem_endEdges]
+      exact Or.inr (Or.inr hform)
+    exact ⟨⟨hend, Or.inl hform⟩, ⟨hend, Or.inl hform⟩⟩
+
+/-- **The ends number twice the lines, less the empty ends.** -/
+theorem card_endEdges_add_card_emptyEndEdges (M : RawIncidence)
+    (h : M.LinePathWellFormed) :
+    M.endEdges.card + M.emptyEndEdges.card = 2 * Fintype.card M.Line := by
+  classical
+  have hkey := Finset.card_union_add_card_inter M.bottomEndEdges M.topEndEdges
+  rw [M.bottomEndEdges_union_topEndEdges h, M.bottomEndEdges_inter_topEndEdges h,
+    M.card_bottomEndEdges h.lineEnds, M.card_topEndEdges h.lineEnds] at hkey
+  omega
+
+/-- **The bond count.**
+
+This is the left half of `BondLineCount`, and it is now a theorem.  It differs
+from that predicate by exactly the number of empty ends: a line whose bottom end
+is empty carries no atom and no bond, yet still counts as a line. -/
+theorem card_bondEdges_add_card_line (M : RawIncidence)
+    (h : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    M.bondEdges.card + Fintype.card M.Line =
+      2 * Fintype.card M.Atom + M.emptyEndEdges.card := by
+  have h1 := M.card_edge_eq_card_bondEdges_add_card_endEdges
+  have h2 := M.card_edge_eq_two_mul_card_atom_add_card_line h htop hbottom
+  have h3 := M.card_endEdges_add_card_emptyEndEdges h
+  omega
+
+/-- Without empty ends, the bonds satisfy the counting relation exactly. -/
+theorem bondLineCount_bondEdges (M : RawIncidence) (h : M.LinePathWellFormed)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    (hempty : M.emptyEndEdges = ∅) : M.BondLineCount M.bondEdges.card := by
+  have h1 := M.card_bondEdges_add_card_line h htop hbottom
+  rw [hempty, Finset.card_empty, Nat.add_zero] at h1
+  exact h1
 
 end RawIncidence
 
