@@ -8295,3 +8295,45 @@ Frozen source evidence is
 `e70c2999...` has actual counts
 9,485/829/830/DAG 829-1744/5,240/7,393/16/16-11; pending static counts are
 9,486/830/831/DAG 830-1753/5,241/7,394/16/16-11.
+
+### Common canonical layer-zero override
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Proposition 3.25, equation (3.15), the initial-value clause of (3.16), and the zero-layer clause of (3.18), pp. 33--34; equation (5.70), p. 54 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound` | Constructs new auxiliary dependency data whose zero-time truncated correlation is the exact correlation and whose zero-time cumulants are the canonical triangular coefficients.  The match is for the overridden data only, never for the caller's original data. |
+| Definition 1.3 and equations (1.7)--(1.8), (1.11), p. 5; Definition 1.4 and equations (1.13), (1.16), (1.18), p. 6; Definition 1.6 and equation (1.30), p. 13; equations (1.32), (1.34), p. 14; the positive branch of Proposition 3.25 and equations (3.14)--(3.19), pp. 33--34; equation (5.23), p. 43; Proposition 5.16, p. 49; equations (5.74)--(5.80), p. 55; corrected route toward (5.81)--(5.82), p. 56; Propositions 6.1--6.3 and equations (6.1)--(6.5), p. 61; Steps 1--5, p. 62 | same declaration | Transports the complete supplied common positive-time family and analytic-input bundle to the override and calls the existing global-Maxwellian, no-raw-aggregate, no-density terminal endpoint. |
+
+The new theorem keeps the exact binder order of that common endpoint but
+removes the terminal `Proposition325LayerZeroTruncationMatch` premise.  Its
+threshold precedes the normalized initial density, time-dependent density,
+original flow, paper solution, global Maxwellian bound, epsilon, common
+family, analytic inputs, particle number, and real closed-interval time.  The
+conclusion remains the raw `correlationErrorL1` bound at `t.toNNReal` with
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))` normalization.
+
+The common context retains the parameter block, dimension proof, beta,
+`Cstar`, solution, and every dependency field except the two explicit
+zero-time overrides.  The common family retains its layer-count, width,
+epsilon, beta, `Cstar14`, solution, initial-law, density, law-match, and
+flow-match fields.  The analytic bundle retains the neutral main estimates,
+all measurability fields, common remainder, solution finiteness and mass, and
+selected-positive-time Maxwellian bound.  Positive layer and final times are
+nonzero, so the original cumulant and truncated-correlation fields are used
+there definitionally.
+
+The global equation-(1.16) premise is separate from the selected-positive-
+time Maxwellian field and is not inferred from it.  The zero route uses no
+equation (3.17).  The construction is Lean-derived, not printed verbatim, and
+does not reconstruct complete Formulae or enumerations, reverse a
+representation, infer individual terms from an aggregate, identify the new
+cumulants with the old ones, prove Proposition 5.18, supply `B0`, or conclude
+Theorem 1.
+
+The frozen source is SHA-256
+`2546dc70833f87d9b04412d5cc4f472e0091b662ecb54b88553e7681822da705`
+(751 lines/37347 bytes/imports three/public two/private twenty-six).  The
+legacy public block remains byte-identical at SHA-256
+`c0eda33ccdc83a42f4ca400a4bea9558975eab0983bd8745c9cb7fc6b1ea7b09`.
+Predecessor `cdda3a5a...` has actual counts
+9,486/830/831/DAG 830-1753/5,241/7,394/16/16-11; pending counts are
+9,486/830/831/DAG 830-1754/5,242/7,395/16/16-11.

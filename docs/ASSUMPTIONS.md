@@ -11226,3 +11226,68 @@ earlier blocks are byte-identical.  Clean predecessor `e70c2999...` has actual
 counts 9,485/829/830/DAG 829-1744/5,240/7,393/English 16/links 16-11; this
 pending exact-eleven-path integration projects
 9,486/830/831/DAG 830-1753/5,241/7,394/English 16/links 16-11.
+
+## Representation-neutral canonical layer-zero override
+
+`Boltzmann/Main/Proposition518Equation570CanonicalLayerZeroClosedTimeContextFamily.lean`
+is frozen at SHA-256
+`2546dc70833f87d9b04412d5cc4f472e0091b662ecb54b88553e7681822da705`
+(751 lines, 37347 bytes, three lexical imports, two public declarations, and
+twenty-six private declarations).  Its existing legacy public declaration
+block is byte-identical, with SHA-256
+`c0eda33ccdc83a42f4ca400a4bea9558975eab0983bd8745c9cb7fc6b1ea7b09`.
+
+The new public declaration is
+`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound`.
+Its fixed binders are `d`, `L`, `T`, `beta`, `maxwellianA`, and `Cstar14`,
+followed by `2 <= d`, `0 < T`, `1 <= L`, `T < L`, and positivity of `beta`
+and `Cstar14`.  The positive threshold precedes `f0`, `f`, the original flow,
+paper solution, global `maxwellianEssSupBound`, epsilon and its bounds, the
+supplied common family, all common analytic inputs, the particle range, and
+real `t in Icc 0 T`.  No terminal truncation-match premise appears in this
+public signature.
+
+That omission is not a theorem about the caller's original data.  The proof
+constructs auxiliary `Proposition325Dependencies` whose
+time-zero `truncatedCorrelation` is set equal to the caller's exact
+correlation and whose time-zero cumulant is the canonical equation-(5.70)
+triangular family.  At every nonzero time both fields retain the caller's
+original values.  The proof then explicitly builds a new
+`MainEstimateCommonContext`, `CommonPositiveTimeContextFamily`, and
+`CommonPositiveTimeAnalyticInputs` around those dependencies.  The resulting
+`Proposition325LayerZeroTruncationMatch` belongs only to that overridden
+terminal data.
+
+The neutral Proposition-3.25 view is reconstructed from equation (3.15),
+equation (3.18)'s initial total-error-zero clause, the unchanged final-time
+equation (3.14), empty normalization, initial approximation, positive-layer
+error split, and equation (3.19).  Propositions 6.1 and 6.3 transport
+definitionally because every field they read is unchanged.  Conditional
+Proposition 6.2 uses a positive layer, so the overridden cumulant reduces to
+the original one while the error field is unchanged.  The common remainder,
+measurability, solution, mass, pointwise-finiteness, and selected-time
+Maxwellian fields also transport unchanged.  No complete
+`Proposition325Formulae`, legacy enumeration payload, or reverse conversion
+is constructed.
+
+The global equation-(1.16) Maxwellian premise remains explicit and is not
+inferred from `CommonPositiveTimeAnalyticInputs.maxwellian_bound`, which
+controls selected positive contexts only.  The source map is Definition 1.3
+and equations (1.7)--(1.8), (1.11), page 5; Definition 1.4 and equations
+(1.13), (1.16), (1.18), page 6; Definition 1.6 and equation (1.30), page 13;
+equations (1.32), (1.34), page 14; Proposition 3.25 and equations
+(3.14)--(3.19), pages 33--34; equation (5.23), page 43; Proposition 5.16,
+page 49; equation (5.70), page 54; equations (5.74)--(5.80), page 55; the
+corrected route toward (5.81)--(5.82), page 56; Propositions 6.1--6.3 and
+equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.  The zero route
+specifically consumes (3.15), the initial-value clause of (3.16), and the
+zero-layer clause of (3.18), not (3.17); the full positive branch is inherited.
+
+The override and threshold are Lean-derived, not verbatim paper statements.
+They prove no match for the original data, individual raw Penrose statement,
+aggregate-to-termwise implication, reverse or legacy representation,
+printed (5.81), complete (5.82), Proposition 5.18, `B0`, or Theorem 1.
+Clean predecessor `cdda3a5a...` has actual counts
+9,486/830/831/DAG 830-1753/5,241/7,394/English 16/links 16-11.  This pending
+exact-eight-path integration projects
+9,486/830/831/DAG 830-1754/5,242/7,395/English 16/links 16-11.

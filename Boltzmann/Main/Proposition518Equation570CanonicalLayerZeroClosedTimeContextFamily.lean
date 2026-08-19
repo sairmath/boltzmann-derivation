@@ -1,19 +1,36 @@
+import Boltzmann.Main.CommonClosedTimeTerminalRawAggregateBoundary
 import Boltzmann.Main.Proposition518Equation570CanonicalFiniteCorrelationTarget
 import Boltzmann.Main.Proposition518Equation579RawAggregateClosedTimeContextFamily
 
 /-!
 # Canonical exact layer-zero override
 
-Equations (1.16) and (1.18) on printed page 6 give the global Maxwellian
-hypothesis and the correlation-error target.  Equations (3.14)--(3.18) on
-printed page 34 separate the final-time
-correlation/truncation decomposition, the layerwise cumulant expansion, the
-one-particle recurrence, the positive-layer cumulant estimate, and the error
-decomposition.  At layer zero, equation (3.18) makes the total error vanish.
-Equation (5.70) on printed page 54 is a triangular finite-subset expansion:
-for any chosen target, the existing constructor supplies a recursively
-constructed coefficient family.  The time assembly and zero/positive time
-split on printed page 62 provide the final closed-interval consumer.
+Definition 1.3 and equations (1.7)--(1.8) and (1.11), printed on page 5,
+supply the inherited initial law and original-flow match.  Definition 1.4 and
+equations (1.13), (1.16), and (1.18), printed on page 6, give the paper
+solution, global Maxwellian hypothesis, and correlation-error target.
+Definition 1.6 and equation (1.30), printed on page 13, and equations (1.32)
+and (1.34), printed on page 14, provide the inherited time and hierarchy
+scales.  Proposition 3.25 and equations (3.14)--(3.19), printed on pages
+33--34, supply the inherited positive-time branch.  The new zero-time route
+specifically consumes equation (3.15), the initial-value clause of equation
+(3.16) in the downstream raw-aggregate construction, and the zero-layer
+clause of equation (3.18); it does not consume equation (3.17).  Equations
+(3.14), the positive-layer clauses of (3.16) and (3.18), and equation (3.19)
+remain transported positive-time data rather than direct zero-override
+inputs.
+
+Equation (5.23), printed on page 43, underlies the inherited finite Penrose
+identity.  Proposition 5.16, printed on page 49, supplies the empty-cumulant
+normalization.  Equation (5.70), printed on page 54, is a triangular
+finite-subset expansion: for any chosen target, the existing constructor
+supplies a recursively constructed coefficient family.  The imported
+forward raw-aggregate route uses equations (5.74)--(5.80), printed on page
+55, and the corrected route toward equations (5.81)--(5.82), printed on page
+56.  Propositions 6.1--6.3 and equations (6.1)--(6.5), printed on page 61,
+feed the time assembly and zero/positive-time split in Steps 1--5 on printed
+page 62.  The canonical override and the resulting threshold are Lean-derived
+and are not stated verbatim in the paper.
 
 This module chooses target value one on the empty carrier and the canonical
 finite-carrier extension of the exact zero-time correlation on every nonempty
@@ -25,32 +42,43 @@ the new zero-layer formula directly; every positive layer retains the supplied
 data.  The complete `Proposition325Formulae`, `MainEstimates`, context family,
 and positive-time analytic inputs therefore transport to the override.
 
-The final theorem applies the existing conditional closed-time capstone to
-that mapped family, removing its terminal-match binder without changing the
-initial density, solution, original flow, epsilon, particle range, time
-interval, or paper exponent.  In particular, the family, its override, the
-raw zero-time threshold, the positive-time threshold, and the conclusion use
-one unchanged epsilon.  Every positive-time field is retained; the two
-changed fields transport at positive final and layer times through the proved
-nonzero-time rewrites.  `MainEstimates` is reconstructed over the mapped
-context.  The global equation-(1.16) `maxwellianEssSupBound` remains an
-explicit premise.
+The first public theorem applies the legacy conditional closed-time capstone
+to that mapped family.  The second applies the representation-neutral common
+capstone to an explicitly mapped `MainEstimateCommonContext`,
+`CommonPositiveTimeContextFamily`, and `CommonPositiveTimeAnalyticInputs`.
+It reconstructs only `RepresentationNeutralMainEstimates`, never a complete
+formula package or enumeration payload.  Both public endpoints remove their
+terminal-match binder without changing the initial density, solution,
+original flow, epsilon, particle range, time interval, or paper exponent.
+The family, its override, the zero-time and positive-time thresholds, and the
+conclusion use one unchanged epsilon.  Every positive-time field is retained;
+the two changed fields transport at positive final and layer times through
+the proved nonzero-time rewrites.  The global equation-(1.16)
+`maxwellianEssSupBound` remains an explicit premise.  It is not inferred from
+`CommonPositiveTimeAnalyticInputs.maxwellian_bound`, which controls only the
+selected positive contexts and is transported unchanged.
 
 For a fixed supplied dependency package, the exact/truncated match remains
-underdetermined by `MatchesOriginalFlow`, `Proposition325Formulae`, and
-`MainEstimates`.  This construction does not derive that match for the
-caller's original data.  It instead creates new zero-time auxiliary
-`truncatedCorrelation` and `cumulant` fields, and asserts no equality between
-those coefficients and the caller's original cumulants.  It constructs no
-raw Penrose family, locality statement, individual equation-(5.79)
-representation, relabeling naturality, paper solution, or global Maxwellian
-bound.  The private helpers map a supplied context family and its supplied
-analytic inputs to the override; they do not construct the caller's original
-family, `MainEstimates`, or analytic estimates from scratch.  The public
-theorem exposes no terminal `hzero`, separate `hEmpty`, `B0`, individual
-`RepresentationAt`, global `ConcreteSigned`, raw Penrose, or naturality
-premise.  It does not prove Proposition 5.18 in full, the allowed dependencies
-of `L` or `Cstar14`, or Theorem 1.
+underdetermined by `MatchesOriginalFlow`, either consumer/formula package, and
+either estimate bundle.  This construction does not derive that match for
+the caller's original data.  It instead creates a new dependency package with
+new zero-time auxiliary `truncatedCorrelation` and `cumulant` fields, and
+asserts no equality between those coefficients and the caller's original
+cumulants.  In the common branch, the match belongs only to the data inside
+the explicitly overridden common context and family.
+
+The module constructs no original family, analytic-input bundle, paper
+solution, or global Maxwellian bound.  It constructs no individual raw
+Penrose family, locality statement, individual equation-(5.79)
+representation, relabeling naturality, legacy enumeration payload, or reverse
+representation.  The imported common terminal route constructs only the
+whole raw aggregate forward from the overridden neutral view and does not
+infer an individual term from it.  The public theorems expose no terminal
+`hzero`, separate `hEmpty`, `B0`, individual `RepresentationAt`, global
+`ConcreteSigned`, raw Penrose, or naturality premise.  They do not prove
+printed equation (5.81), complete equation (5.82), Proposition 5.18 in full,
+the allowed dependencies of `L` or `Cstar14`, the missing `B0` estimate, or
+Theorem 1.
 -/
 
 namespace Boltzmann.Main
@@ -459,6 +487,262 @@ theorem
     hepsilon_le (canonicalExactLayerZeroFamily family)
     (canonicalExactLayerZeroFamily_analyticInputs inputs)
     (canonicalExactLayerZeroFamily_match family ⟨T, hT, le_rfl⟩)
+    s hs1 hslog t ht
+
+private theorem
+    canonicalExactLayerZeroData_equation315_of_initialTotalErrorZero
+    {d : ℕ} {parameters : Proposition325Parameters}
+    {data : Proposition325Dependencies d parameters}
+    (h315 : Proposition325Equation315 data)
+    (hzero : Proposition325InitialTotalErrorZero data) :
+    Proposition325Equation315 (canonicalExactLayerZeroData data) := by
+  intro ell s hs1 hsA z
+  by_cases hell : ell.1 = 0
+  · have hsA0 : s ≤ parameters.A 0 := by simpa [hell] using hsA
+    rw [show parameters.layerTime ell.1 = 0 by
+      simp [Proposition325Parameters.layerTime, hell]]
+    simp only [canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant_zero, if_true]
+    change data.correlation s 0 z =
+      equation570Expansion (data.fA 0)
+        (equation570CumulantFamilyOfCorrelation (data.fA 0)
+          (canonicalExactLayerZeroTarget data))
+        (paperParticleLabelSet s) z + data.totalError s 0 z
+    rw [equation570Expansion_cumulantFamilyOfCorrelation,
+      canonicalExactLayerZeroTarget_paper data s hs1 z,
+      hzero s hs1 hsA0 z, add_zero]
+  · have ht := layerTime_ne_zero_of_ne_zero parameters hell
+    simpa [canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant, ht] using
+      h315 ell s hs1 hsA z
+
+private theorem canonicalExactLayerZeroData_consumerView
+    {d : ℕ} {parameters : Proposition325Parameters}
+    {data : Proposition325Dependencies d parameters}
+    (view : Proposition325RepresentationNeutralConsumerView data) :
+    Proposition325RepresentationNeutralConsumerView
+      (canonicalExactLayerZeroData data) where
+  equation314 := canonicalExactLayerZeroData_equation314 view.equation314
+  equation315 :=
+    canonicalExactLayerZeroData_equation315_of_initialTotalErrorZero
+      view.equation315 view.initialTotalErrorZero
+  emptyCumulant := canonicalExactLayerZeroData_emptyCumulant
+    view.emptyCumulant
+  initialApproximation := by
+    simpa [Proposition325InitialApproximation,
+      canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant] using
+      view.initialApproximation
+  initialTotalErrorZero := by
+    simpa [Proposition325InitialTotalErrorZero,
+      canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant] using
+      view.initialTotalErrorZero
+  positiveLayerTotalErrorSplit := by
+    simpa [Proposition325PositiveLayerTotalErrorSplit,
+      canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant] using
+      view.positiveLayerTotalErrorSplit
+  equation319 := by
+    simpa [Proposition325Equation319, canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant] using
+      view.equation319
+
+private noncomputable def canonicalExactLayerZeroCommonContext
+    {d : ℕ} (ctx : MainEstimateCommonContext d) :
+    MainEstimateCommonContext d :=
+  { ctx with data := canonicalExactLayerZeroData ctx.data }
+
+private theorem canonicalExactLayerZeroCommonContext_mainEstimates
+    {d : ℕ} {ctx : MainEstimateCommonContext d}
+    (estimates : RepresentationNeutralMainEstimates ctx) :
+    RepresentationNeutralMainEstimates
+      (canonicalExactLayerZeroCommonContext ctx) := by
+  refine
+    { proposition325 := canonicalExactLayerZeroData_consumerView
+        estimates.proposition325
+      proposition61 := ?_
+      proposition62 := ?_
+      proposition63 := ?_ }
+  · simpa [CommonProposition61Bounds, CommonProposition61At,
+      canonicalExactLayerZeroCommonContext, canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant,
+      MainEstimateCommonContext.time, MainEstimateCommonContext.weight,
+      MainEstimateCommonContext.exponent] using estimates.proposition61
+  · intro ell hone hL hpast
+    have hpast' : ∀ ell' : ℕ, ell' < ell → CommonProposition61At ctx ell' := by
+      intro ell' hell'
+      simpa [CommonProposition61At, canonicalExactLayerZeroCommonContext,
+        canonicalExactLayerZeroData,
+        proposition325DependenciesWithEquation570Cumulant,
+        MainEstimateCommonContext.time, MainEstimateCommonContext.weight,
+        MainEstimateCommonContext.exponent] using hpast ell' hell'
+    have hold := estimates.proposition62 ell hone hL hpast'
+    have ht := layerTime_ne_zero_of_ne_zero ctx.parameters
+      (Nat.ne_of_gt hone)
+    simpa [CommonProposition62At, CommonProposition62CumulantBound,
+      CommonProposition62ErrorBound, canonicalExactLayerZeroCommonContext,
+      canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant,
+      MainEstimateCommonContext.time, MainEstimateCommonContext.weight,
+      MainEstimateCommonContext.exponent, ht] using hold
+  · simpa [CommonProposition63Bounds,
+      canonicalExactLayerZeroCommonContext, canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant] using
+      estimates.proposition63
+
+private noncomputable def canonicalExactLayerZeroCommonFamily
+    {d L : ℕ} {T : ℝ≥0} {epsilon beta Cstar14 : ℝ}
+    {f0 : Boltzmann.Statistical.OneParticleProbabilityDensity d}
+    {f : TimeDependentDensity d}
+    {originalFlow : Proposition325OriginalFlowRealization d}
+    (family : CommonPositiveTimeContextFamily d L T epsilon beta Cstar14
+      f0 f originalFlow) :
+    CommonPositiveTimeContextFamily d L T epsilon beta Cstar14
+      f0 f originalFlow where
+  context t := canonicalExactLayerZeroCommonContext (family.context t)
+  layerCount_eq t := by
+    simpa [canonicalExactLayerZeroCommonContext] using family.layerCount_eq t
+  tau_eq_div t := by
+    simpa [canonicalExactLayerZeroCommonContext] using family.tau_eq_div t
+  epsilon_eq t := by
+    simpa [canonicalExactLayerZeroCommonContext] using family.epsilon_eq t
+  beta_eq t := by
+    simpa [canonicalExactLayerZeroCommonContext] using family.beta_eq t
+  Cstar14_eq t := by
+    simpa [canonicalExactLayerZeroCommonContext] using family.Cstar14_eq t
+  solution_eq t := by
+    simpa [canonicalExactLayerZeroCommonContext] using family.solution_eq t
+  initial t := family.initial t
+  initialDensity_eq t := family.initialDensity_eq t
+  matchesInitialLaw t := canonicalExactLayerZeroData_matchesInitialLaw
+    (family.matchesInitialLaw t)
+  matchesOriginalFlow t := canonicalExactLayerZeroData_matchesOriginalFlow
+    (family.matchesOriginalFlow t)
+
+private theorem canonicalExactLayerZeroCommonFamily_match
+    {d L : ℕ} {T : ℝ≥0} {epsilon beta Cstar14 : ℝ}
+    {f0 : Boltzmann.Statistical.OneParticleProbabilityDensity d}
+    {f : TimeDependentDensity d}
+    {originalFlow : Proposition325OriginalFlowRealization d}
+    (family : CommonPositiveTimeContextFamily d L T epsilon beta Cstar14
+      f0 f originalFlow) (t : Set.Ioc (0 : ℝ≥0) T) :
+    Proposition325LayerZeroTruncationMatch
+      ((canonicalExactLayerZeroCommonFamily family).context t).data := by
+  exact canonicalExactLayerZeroData_layerZeroTruncationMatch
+    (family.context t).data
+
+private theorem canonicalExactLayerZeroCommonFamily_analyticInputs
+    {d L : ℕ} {T : ℝ≥0} {epsilon beta Cstar14 maxwellianA : ℝ}
+    {f0 : Boltzmann.Statistical.OneParticleProbabilityDensity d}
+    {f : TimeDependentDensity d}
+    {originalFlow : Proposition325OriginalFlowRealization d}
+    {family : CommonPositiveTimeContextFamily d L T epsilon beta Cstar14
+      f0 f originalFlow}
+    (inputs : CommonPositiveTimeAnalyticInputs family maxwellianA) :
+    CommonPositiveTimeAnalyticInputs
+      (canonicalExactLayerZeroCommonFamily family) maxwellianA := by
+  refine
+    { mainEstimates := fun t =>
+        canonicalExactLayerZeroCommonContext_mainEstimates
+          (inputs.mainEstimates t)
+      errorOne_aemeasurable := ?_
+      truncatedCorrelation_aemeasurable := ?_
+      fA_measurable := ?_
+      cumulant_measurable := ?_
+      remainderL1 := ?_
+      solution_measurable := ?_
+      solution_ne_top := ?_
+      solution_mass := ?_
+      maxwellian_bound := ?_ }
+  · intro t s hs1 hslog ell
+    simpa [canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext, canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant] using
+      inputs.errorOne_aemeasurable t s hs1 hslog ell
+  · intro t s hs1 hslog
+    have ht := finalTime_ne_zero (family.context t).parameters
+    simpa [canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext, canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant, ht] using
+      inputs.truncatedCorrelation_aemeasurable t s hs1 hslog
+  · intro t
+    simpa [canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext, canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant] using
+      inputs.fA_measurable t
+  · intro t s hs1 hslog H hH
+    have ht : (family.context t).parameters.layerTime
+        (family.context t).layerCount ≠ 0 :=
+      finalTime_ne_zero (family.context t).parameters
+    simpa [canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext, canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant, ht] using
+      inputs.cumulant_measurable t s hs1 hslog H hH
+  · intro t
+    simpa [CommonProposition61L1RemainderBoundAt,
+      canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext, canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant,
+      MainEstimateCommonContext.weight,
+      MainEstimateCommonContext.exponent] using inputs.remainderL1 t
+  · intro t
+    simpa [canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext,
+      MainEstimateCommonContext.time] using inputs.solution_measurable t
+  · intro t z
+    simpa [canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext,
+      MainEstimateCommonContext.time] using inputs.solution_ne_top t z
+  · intro t
+    simpa [canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext,
+      MainEstimateCommonContext.time] using inputs.solution_mass t
+  · intro t
+    simpa [canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext,
+      MainEstimateCommonContext.time] using inputs.maxwellian_bound t
+
+/-- The canonical override maps a supplied representation-neutral common
+family to new data whose layer-zero exact and truncated correlations agree,
+then applies the global-Maxwellian common closed-time capstone.  It makes no
+such claim about the caller's original dependency package. -/
+theorem
+    exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound
+    (d L : ℕ) (T : ℝ≥0)
+    (beta maxwellianA Cstar14 : ℝ)
+    (hd : 2 ≤ d) (hT : 0 < T) (hL : 1 ≤ L)
+    (hTL : (T : ℝ) < (L : ℝ))
+    (hbeta : 0 < beta) (hCstar14 : 0 < Cstar14) :
+    ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
+      ∀ (f0 : Boltzmann.Statistical.OneParticleProbabilityDensity d)
+        (f : TimeDependentDensity d)
+        (originalFlow : Proposition325OriginalFlowRealization d),
+        PaperBoltzmannSolution (T : ℝ) (fun z ↦ f0 z) f →
+        maxwellianEssSupBound beta maxwellianA f (T : ℝ) →
+        ∀ (epsilon : ℝ) (hepsilon : 0 < epsilon), epsilon ≤ epsilon0 →
+          ∀ (family : CommonPositiveTimeContextFamily
+            d L T epsilon beta Cstar14 f0 f originalFlow),
+          CommonPositiveTimeAnalyticInputs family maxwellianA →
+          ∀ (s : ℕ), 1 ≤ s → (s : ℝ) ≤ |Real.log epsilon| →
+            ∀ t : ℝ, t ∈ Set.Icc (0 : ℝ) (T : ℝ) →
+              Boltzmann.Statistical.correlationErrorL1 epsilon
+                  (Boltzmann.Statistical.originalGrandCanonicalEvolution
+                    originalFlow.regularity
+                    originalFlow.dimension_at_least_two hepsilon f0)
+                  s t.toNNReal (f t) ≤
+                ENNReal.ofReal
+                  (Real.rpow epsilon (paperThetaZero d / 2)) := by
+  obtain ⟨epsilon0, hepsilon0, hclosed⟩ :=
+    exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_paperSolution_maxwellianEssSupBound
+      d L T beta maxwellianA Cstar14 hd hT hL hTL hbeta hCstar14
+  refine ⟨epsilon0, hepsilon0, ?_⟩
+  intro f0 f originalFlow solution hmax epsilon hepsilon hepsilon_le family
+    inputs s hs1 hslog t ht
+  exact hclosed f0 f originalFlow solution hmax epsilon hepsilon hepsilon_le
+    (canonicalExactLayerZeroCommonFamily family)
+    (canonicalExactLayerZeroCommonFamily_analyticInputs inputs)
+    (canonicalExactLayerZeroCommonFamily_match family ⟨T, hT, le_rfl⟩)
     s hs1 hslog t ht
 
 

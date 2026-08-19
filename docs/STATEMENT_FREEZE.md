@@ -9958,6 +9958,65 @@ exact-eleven-path static integration projects
 9,486/830/831/DAG 830-1753/5,241/7,394/English 16/links 16-11.  No full
 verification, staging, or commit has yet occurred for this checkpoint.
 
+## Common canonical layer-zero override freeze
+
+The newly frozen public declaration is
+
+```lean
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound
+```
+
+Its fixed binders are `d`, `L`, `T`, `beta`, `maxwellianA`, and `Cstar14`,
+then `2 <= d`, `0 < T`, `1 <= L`, `T < L`, `0 < beta`, and
+`0 < Cstar14`.  The resulting positive threshold precedes `f0`, `f`, the
+original flow, `PaperBoltzmannSolution`, the explicit global
+`maxwellianEssSupBound`, epsilon and its bounds, the
+`CommonPositiveTimeContextFamily`, all `CommonPositiveTimeAnalyticInputs`,
+`s` with `1 <= s <= |log epsilon|`, and real `t in Icc 0 T`.  Its raw
+conclusion uses `t.toNNReal` and
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))`.
+
+The theorem has no terminal truncation-match binder.  This is achieved only
+by constructing auxiliary dependencies, a common context, a common family,
+and an analytic-input bundle.  The auxiliary data changes
+`truncatedCorrelation` and `cumulant` at time zero; it leaves the caller's
+original data untouched.  The exact/truncated match is proved only for the
+overridden terminal data.  The common parameter, dimension, beta, `Cstar`,
+solution, law, flow, Section-6 estimate, remainder, measurability, mass,
+finiteness, and selected-positive-time Maxwellian fields are transported.
+
+The global Maxwellian premise following the paper solution is not inferred
+from the selected-positive-time analytic field.  The direct zero map is
+equation (3.15), the initial-value clause of (3.16), and the zero-layer clause
+of (3.18), pages 33--34, with no use of (3.17).  The complete inherited map is
+Definition 1.3/equations (1.7)--(1.8), (1.11), page 5; Definition 1.4/
+equations (1.13), (1.16), (1.18), page 6; Definition 1.6/equation (1.30),
+page 13; equations (1.32), (1.34), page 14; the positive branch of
+Proposition 3.25/equations (3.14)--(3.19), pages 33--34; equation (5.23),
+page 43; Proposition 5.16, page 49; equation (5.70), page 54; equations
+(5.74)--(5.80), page 55; the corrected route toward (5.81)--(5.82), page 56;
+Propositions 6.1--6.3/equations (6.1)--(6.5), page 61; and Steps 1--5,
+page 62.  The override and threshold are Lean-derived, not verbatim.
+
+The freeze asserts no match for the original data, equality of original and
+canonical zero-time cumulants, complete Formulae or enumeration construction,
+reverse representation, aggregate-to-termwise implication, printed (5.81),
+complete (5.82), Proposition 5.18, `B0`, or Theorem 1.
+
+The source is SHA-256
+`2546dc70833f87d9b04412d5cc4f472e0091b662ecb54b88553e7681822da705`
+(751 lines, 37347 bytes, imports three, public two, private twenty-six).  The
+existing legacy public declaration block is byte-identical at SHA-256
+`c0eda33ccdc83a42f4ca400a4bea9558975eab0983bd8745c9cb7fc6b1ea7b09`.
+Only the new common declaration is appended to both registries; the old entry
+remains exact-once and unmoved.
+
+Predecessor `cdda3a5a...` has actual
+9,486/830/831/DAG 830-1753/5,241/7,394/English 16/links 16-11.  The pending
+exact-eight-path integration projects
+9,486/830/831/DAG 830-1754/5,242/7,395/English 16/links 16-11.  No staging or
+full verification has occurred for this checkpoint.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
