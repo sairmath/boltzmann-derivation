@@ -3264,6 +3264,59 @@ theorem circuitRank_cCollision_le_cSkeletonBond (M : RawIncidence)
     M.card_cSkeletonBondMultigraph_component hpath]
   omega
 
+
+/-- **The collisions, bounded by the lines and the per-cluster ranks.**
+
+The line graph's identity expresses the collisions as lines minus components
+plus its own rank; the comparison replaces that rank by the bond graph's; and
+the additivity of circuit rank over components splits the latter into one term
+per cluster, since the bond graph's components are the clusters.
+
+This is the shape a per-cluster recollision bound plugs into: bound each
+summand and the collisions are bounded by the lines. -/
+theorem card_cAtom_le_sum_circuitRank_cSkeletonBondComponent (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    (Fintype.card M.CAtom : ℤ) ≤ (Fintype.card M.Line : ℤ) +
+      ∑ component : (M.cSkeletonBondMultigraph hpath).Component,
+        ((M.cSkeletonBondMultigraph hpath).componentSubgraph
+          component).circuitRank := by
+  classical
+  have hcompare := M.circuitRank_cCollision_le_cSkeletonBond hpath htop hbottom
+  have hsplit :=
+    (M.cSkeletonBondMultigraph hpath).sum_circuitRank_componentSubgraph
+  have hnonneg : (0 : ℤ) ≤
+      (Fintype.card (M.cCollisionLineGraph hbottom).Component : ℤ) := by
+    positivity
+  simp only [FiniteUndirectedMultigraph.circuitRank] at hcompare
+  rw [hsplit]
+  simp only [FiniteUndirectedMultigraph.circuitRank]
+  omega
+
+
+/-- **There are no more clusters than lines.**
+
+A cluster is sent to a line through one of its collisions; two clusters sharing
+such a line have their collisions on one line, hence in one deleted cluster,
+hence in one cluster. -/
+theorem card_cSkeletonCluster_le_card_line (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hbottom : M.AtomsHaveTwoBottomPorts) :
+    Fintype.card (M.CSkeletonCluster hpath) ≤ Fintype.card M.Line := by
+  classical
+  refine Fintype.card_le_of_injective
+    (fun cluster => M.lineOfAtom hbottom (Quotient.out cluster).1) ?_
+  intro first second heq
+  have hcluster : M.deletedClusterOfCAtom hbottom (Quotient.out first) =
+      M.deletedClusterOfCAtom hbottom (Quotient.out second) :=
+    M.deletedClusterOfEdge_eq_of_lineOfEdge_eq hpath heq
+  have hsame := M.sameCSkeletonCluster_of_deletedClusterOfCAtom_eq hpath hbottom
+    hcluster
+  calc first = cSkeletonClusterOf hpath (Quotient.out first) :=
+        (Quotient.out_eq first).symm
+    _ = cSkeletonClusterOf hpath (Quotient.out second) :=
+        (cSkeletonClusterOf_eq_iff hpath _ _).mpr hsame
+    _ = second := Quotient.out_eq second
+
 end RawIncidence
 
 end Boltzmann.Molecule
