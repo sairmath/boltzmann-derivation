@@ -5893,3 +5893,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.sameCSkeletonCluster_both_ways
 #print axioms Boltzmann.Molecule.RawIncidence.sameCSkeletonCluster_of_deletedClusterOfCAtom_eq
 #print axioms Boltzmann.Molecule.RawIncidence.cSkeletonClusterOf_eq_iff_deletedClusterOfCAtom_eq
+#print axioms Boltzmann.Molecule.RawIncidence.collisionFreeLines
+#print axioms Boltzmann.Molecule.RawIncidence.two_mul_card_cAtom_add_card_collisionFreeLines_le

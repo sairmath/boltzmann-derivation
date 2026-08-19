@@ -2927,6 +2927,54 @@ theorem cSkeletonClusterOf_eq_iff_deletedClusterOfCAtom_eq (M : RawIncidence)
     exact (cSkeletonClusterOf_eq_iff hpath first second).mpr
       (M.sameCSkeletonCluster_of_deletedClusterOfCAtom_eq hpath hbottom heq)
 
+
+/-! ## The collision-free lines, and the sharpened count -/
+
+/-- The lines carrying no collision. -/
+noncomputable def collisionFreeLines (M : RawIncidence) : Finset M.Line := by
+  classical
+  exact Finset.univ.filter fun line => M.collisionsOnLine line = ∅
+
+/-- **The sharpened counting inequality.**
+
+Every line contributes one unit of slack, and a collision-free line uses none of
+it, so the slack can be recorded explicitly.  This is what the circuit-rank
+comparison needs, because a collision-free line is a cluster of the line graph
+with no counterpart among the collisions. -/
+theorem two_mul_card_cAtom_add_card_collisionFreeLines_le (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    2 * Fintype.card M.CAtom + M.collisionFreeLines.card ≤
+      Fintype.card (M.CSkeletonBond hpath) + Fintype.card M.Line := by
+  classical
+  have hhand : (∑ line : M.Line, (M.collisionsOnLine line).card) =
+      2 * Fintype.card M.CAtom := by
+    rw [← M.sum_card_incidentEdges_cCollisionLineGraph hpath hbottom]
+    exact (Finset.sum_congr rfl fun line _ =>
+      M.card_incidentEdges_eq_card_collisionsOnLine hpath htop hbottom line).symm
+  have hfree : (∑ line : M.Line,
+      if M.collisionsOnLine line = ∅ then 1 else 0) =
+      M.collisionFreeLines.card := by
+    rw [Finset.sum_boole]
+    rfl
+  have hle : (∑ line : M.Line,
+      ((M.collisionsOnLine line).card +
+        if M.collisionsOnLine line = ∅ then 1 else 0)) ≤
+      ∑ line : M.Line, ((M.bondsOnLine hpath line).card + 1) := by
+    refine Finset.sum_le_sum fun line _ => ?_
+    by_cases hz : M.collisionsOnLine line = ∅
+    · rw [hz, Finset.card_empty]
+      simp
+    · rw [if_neg hz]
+      have hbound :=
+        M.card_collisionsOnLine_le_card_bondsOnLine_add_one hpath htop hbottom
+          line
+      omega
+  rw [Finset.sum_add_distrib, Finset.sum_add_distrib, Finset.sum_const,
+    Finset.card_univ, smul_eq_mul, Nat.mul_one, hhand, hfree] at hle
+  rw [M.card_cSkeletonBond_eq_sum_card_bondsOnLine hpath]
+  omega
+
 end RawIncidence
 
 end Boltzmann.Molecule
