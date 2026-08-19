@@ -21149,3 +21149,39 @@ per-cluster `C`-skeleton bond multigraph; the `O`-deletion, the layer
 restriction and the cluster restriction all still separate the two, and none of
 those passages exists here.  Nothing above claims Proposition 7.2 or any part of
 it, and everything over `MainEstimateContext` remains vacuous.
+
+## What the finiteness argument actually needs
+
+Reading the consumer rather than guessing at it changes the target.
+
+`definition511FError_fixedParticleCount_finite_of_collisionAtoms_bound` takes a
+single input: a uniform bound on `collisionAtoms.card`, the number of `C`-atoms,
+over the normalized fixed-particle-count representatives.  It does not want the
+`Lambda + Gamma` shape, and it does not mention the recollision number.  All the
+other raw counts -- edges, ports, lines, links -- it derives itself, the overlap
+atoms from the exact-cluster forest condition.
+
+So the collision bound proved in the last entry can feed it directly, once the
+circuit rank is bounded.  That reduction is now recorded: a bound on the
+atom/bond circuit rank gives a bound on the `C`-atoms.
+
+### Where the remaining bound would come from
+
+The `F_Lambda^err` membership conditions already carry, for every cluster, both
+`particleNumber <= Lambda` and `recollisionNumber <= Gamma`, the recollision
+number being the circuit rank of that cluster's bond multigraph.  So the
+ingredients for a rank bound are present in the hypotheses; what is missing is
+the passage from the per-cluster ranks to the global one.
+
+That passage is plausible in outline -- the exact-cluster graph being a forest
+is exactly the condition that no cycles are created between clusters -- but it
+is an outline, not a proof, and none of it is written.  It is recorded here as
+the identified route, not as a result.
+
+### Scope
+
+The rank in all of this is that of the raw atom/bond graph.  The cluster
+restriction still separates it from the per-cluster recollision numbers, and the
+`O`-deletion and layer restrictions still separate those from Definition 3.20's.
+Nothing here claims Proposition 7.2 or any part of it, and everything over
+`MainEstimateContext` remains vacuous.
