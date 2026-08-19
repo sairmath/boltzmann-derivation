@@ -231,6 +231,64 @@ theorem sum_circuitRank_componentSubgraph
     Finset.card_univ]
   simp
 
+/-! ## Dropping edges -/
+
+/-- The subgraph keeping every vertex and a chosen set of edge identities. -/
+def edgeSubgraph (G : FiniteUndirectedMultigraph Vertex Edge)
+    (kept : Finset Edge) :
+    FiniteUndirectedMultigraph Vertex {edge : Edge // edge ∈ kept} where
+  endpoints := fun edge => G.endpoints edge.1
+
+theorem sameComponent_of_edgeSubgraph
+    (G : FiniteUndirectedMultigraph Vertex Edge) (kept : Finset Edge)
+    {u v : Vertex} (h : (G.edgeSubgraph kept).SameComponent u v) :
+    G.SameComponent u v := by
+  induction h with
+  | rel x y hadj =>
+      obtain ⟨edge, hedge⟩ := hadj
+      exact Relation.EqvGen.rel _ _ ⟨edge.1, hedge⟩
+  | refl x => exact Relation.EqvGen.refl _
+  | symm x y _ ih => exact Relation.EqvGen.symm _ _ ih
+  | trans x y z _ _ ih₁ ih₂ => exact Relation.EqvGen.trans _ _ _ ih₁ ih₂
+
+/-- **Dropping edges cannot decrease the number of components.** -/
+theorem card_component_le_of_edgeSubgraph
+    (G : FiniteUndirectedMultigraph Vertex Edge) (kept : Finset Edge) :
+    Fintype.card G.Component ≤
+      Fintype.card (G.edgeSubgraph kept).Component := by
+  classical
+  refine Fintype.card_le_of_surjective
+    (fun component => G.componentOf (Quotient.out component)) ?_
+  intro component
+  refine ⟨(G.edgeSubgraph kept).componentOf (Quotient.out component), ?_⟩
+  have hsub : (G.edgeSubgraph kept).SameComponent
+      (Quotient.out ((G.edgeSubgraph kept).componentOf
+        (Quotient.out component))) (Quotient.out component) :=
+    ((G.edgeSubgraph kept).componentOf_eq_iff _ _).mp (Quotient.out_eq _)
+  have hG := G.sameComponent_of_edgeSubgraph kept hsub
+  show G.componentOf (Quotient.out ((G.edgeSubgraph kept).componentOf
+    (Quotient.out component))) = component
+  rw [(G.componentOf_eq_iff _ _).mpr hG]
+  exact Quotient.out_eq component
+
+/-- **The circuit rank grows by at most the number of dropped edges.**
+
+Removing an edge either closes a cycle or splits a component, so a rank bound
+for a subgraph gives a rank bound for the whole up to the count of what was
+removed. -/
+theorem circuitRank_le_edgeSubgraph_add
+    (G : FiniteUndirectedMultigraph Vertex Edge) (kept : Finset Edge) :
+    G.circuitRank ≤ (G.edgeSubgraph kept).circuitRank +
+      ((Fintype.card Edge : ℤ) - (kept.card : ℤ)) := by
+  classical
+  have hcomponent : (Fintype.card G.Component : ℤ) ≤
+      (Fintype.card (G.edgeSubgraph kept).Component : ℤ) := by
+    exact_mod_cast G.card_component_le_of_edgeSubgraph kept
+  have hcard : Fintype.card {edge : Edge // edge ∈ kept} = kept.card :=
+    Fintype.card_coe kept
+  simp only [circuitRank, hcard]
+  omega
+
 end
 
 end FiniteUndirectedMultigraph

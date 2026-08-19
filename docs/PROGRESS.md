@@ -21263,3 +21263,45 @@ application is not made here.
 
 Nothing here claims Proposition 7.2 or any part of it, and everything over
 `MainEstimateContext` remains vacuous.
+
+## What a C-skeleton bond is, and dropping edges
+
+### Read first
+
+A `C`-skeleton edge is an `OvSegment`: a nonempty duplicate-free list of raw
+edges chained by serial transitions through `O`-atoms.  So a bond of the
+`C`-skeleton is a maximal chain of raw edges passing through `O`-atoms, not a
+single raw edge.
+
+An `O`-atom is an ordinary atom as far as the raw graph is concerned: the
+well-formedness conditions give every atom two top and two bottom ports, so an
+`O`-atom is a vertex of the raw atom/bond graph with up to four incident raw
+edges.  Deleting it can therefore split the graph, which is exactly why the
+development has a separate multigraph with clusters as vertices and `O`-atoms as
+edges.
+
+This rules out the simplest guess, that the clusters partition the vertices and
+edges of a component's atom/bond graph.  They do not: the `O`-atoms are vertices
+of the raw graph belonging to no cluster, and each raw edge inside an ov-segment
+is not a bond of any cluster.
+
+### Added
+
+A general tool that does not depend on any of that.  Keeping every vertex and
+only a chosen set of edges gives a subgraph, and dropping edges cannot decrease
+the number of components, so
+
+```text
+  rank(G) <= rank(G with only the kept edges) + (number of dropped edges).
+```
+
+Together with the additivity over components proved in the last entry, this is
+the pair of general facts a divide-and-conquer rank bound needs: split into
+components, and account for the edges that a subgraph does not keep.
+
+Neither is applied to the molecule graphs here.  The passage from the
+per-cluster recollision numbers to the global rank remains unwritten, and the
+reading above says what shape it will have to take.
+
+Nothing here claims Proposition 7.2 or any part of it, and everything over
+`MainEstimateContext` remains vacuous.
