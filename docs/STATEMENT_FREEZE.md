@@ -10396,6 +10396,69 @@ verification, staging, or commit has occurred.  The next checkpoint adds the
 three terminal-raw core companions; canonical and global-Maxwellian core
 capstones remain later.
 
+## Three terminal-raw closed-time endpoints over the eight-field core
+
+The authoritative source is
+`Boltzmann/Main/CommonClosedTimeTerminalRawAggregateBoundary.lean`, SHA-256
+`cdc0d0bcc230ab27dfee8be1ce15572fc9617fb0232d833cc65f242423591dd6`
+(451 lines, 25916 bytes, imports sixteen, public six, private zero).  Its
+original three ten-field theorem blocks remain byte-identical.  Freeze these
+appended declarations in source order:
+
+```lean
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalRawAggregate_of_initialAESpatialDensityBound_of_coreAnalyticInputs
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_initialAESpatialDensityBound_of_coreAnalyticInputs
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputs
+```
+
+Each signature changes only the analytic package from ten fields to the
+eight-field core.  The first still requires explicit terminal truncation,
+whole raw representation, and initial spatial-density cap.  The second
+constructs the whole raw representation forward and retains explicit
+truncation and density.  The third additionally derives only the density cap
+from the supplied `PaperBoltzmannSolution` and independent global
+equation-(1.16) bound; it retains explicit truncation and does not infer the
+global bound from the selected-positive-time Maxwellian field.  It uses the
+constant `ENNReal.ofReal maxwellianA * gaussianMass (2 * beta) d` and assumes
+no sign on `maxwellianA`.
+
+The three zero-time stages are separate.  The raw constructor projects
+equation (3.15), initial-value equation (3.16), and zero-layer equation (3.18)
+from the neutral view, never equation (3.17), and separately uses truncation,
+law, and flow seams.  The explicit-raw fixed-scale aggregate constructor
+projects only `initialApproximation`, the initial-value clause of (3.16), and
+uses the supplied raw representation plus density cap; it uses no (3.15),
+zero-layer (3.18), or truncation seam.  The later aggregate-to-zero step uses
+only (3.15), zero-layer (3.18), and the independent truncation/law/flow seams,
+not (3.16) or (3.17).  The displayed iff is used only in its `.2` direction,
+from the resulting aggregate bound to `ZeroTimeCorrelationBound`; no termwise
+fact is inferred.
+
+The complete map is Definition 1.3 and equations (1.7)--(1.8), (1.11), page
+5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6; Definition
+1.6 and equation (1.30), page 13; equations (1.32), (1.34), page 14; positive
+Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; equation (5.23),
+page 43; Proposition 5.16, page 49; equation (5.70) and equations
+(5.74)--(5.80), pages 54--55; the corrected route toward equations
+(5.81)--(5.82), page 56; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and Steps 1--5, page 62.  The companions are Lean-derived and retain
+equation (3.19)'s factor `2`.
+
+All thresholds, fixed binders, epsilon bounds, families, particle/log ranges,
+real closed-time intervals, `t.toNNReal`, and raw
+`paperThetaZero d / 2` conclusions remain unchanged.  The core companions
+construct no family, core package, solution, truncation seam, or global bound;
+change no representative; and prove no pointwise finiteness, printed (5.81),
+complete (5.82), Proposition 5.18, reverse representation, Formulae,
+aggregate-to-termwise implication, `B0`, or Theorem 1.  Predecessor
+`4cbaa4c...` has actual
+9,487/831/832/DAG 831-1768/5,259/7,412/English 16/links 16-11.  This pending
+exact-eight-path integration projects
+9,487/831/832/DAG 831-1768/5,262/7,415/English 16/links 16-11.  No full
+verification, staging, or commit has occurred.  Next is the canonical
+auxiliary-override core companion, without a truncation theorem for the
+original data, then the final global-seven-field capstone.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
