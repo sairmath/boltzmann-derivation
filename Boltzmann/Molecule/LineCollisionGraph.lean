@@ -3394,6 +3394,35 @@ theorem edgeComponent_cSkeletonBondMultigraph (M : RawIncidence)
   · rw [hlow]
   · rw [hup, ← hadj]
 
+/-- **A bond's lower boundary collision has the bond's own deleted cluster.**
+
+The lower boundary collision sits on the `.top` side of the bond's first
+oriented edge, and every edge at a collision carries that collision's
+cluster. -/
+theorem deletedClusterOfCAtom_cSkeletonBondLowerCAtom (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hbottom : M.AtomsHaveTwoBottomPorts)
+    (bond : M.CSkeletonBond hpath) :
+    M.deletedClusterOfCAtom hbottom (M.cSkeletonBondLowerCAtom hpath bond) =
+      M.deletedClusterOfEdge
+        (M.orientedCSkeletonEdge hpath bond.1).firstEdge :=
+  (M.deletedClusterOfCAtom_eq hbottom _
+    ((M.mem_cAtomsAtEdgeSide _ _ _).mp
+      (M.cSkeletonBondLowerCAtom_mem hpath bond))).symm
+
+/-- **A bond's upper boundary collision has the bond's own deleted cluster.**
+
+The upper boundary collision sits on the `.bottom` side of the bond's last
+oriented edge. -/
+theorem deletedClusterOfCAtom_cSkeletonBondUpperCAtom (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hbottom : M.AtomsHaveTwoBottomPorts)
+    (bond : M.CSkeletonBond hpath) :
+    M.deletedClusterOfCAtom hbottom (M.cSkeletonBondUpperCAtom hpath bond) =
+      M.deletedClusterOfEdge
+        (M.orientedCSkeletonEdge hpath bond.1).lastEdge :=
+  (M.deletedClusterOfCAtom_eq hbottom _
+    ((M.mem_cAtomsAtEdgeSide _ _ _).mp
+      (M.cSkeletonBondUpperCAtom_mem hpath bond))).symm
+
 end RawIncidence
 
 end Boltzmann.Molecule
