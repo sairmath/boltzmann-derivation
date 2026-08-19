@@ -8458,3 +8458,33 @@ counts are 9,487/831/832/DAG 831-1768/5,253/7,406/16/16-11.  The next node is
 the seven-field global-Maxwellian package, the forward nine-to-seven
 projection, the equation-(1.16) seven-to-eight upgrader, and a positive-time
 endpoint; the closed-time core chain remains separate.
+
+### Common positive-time core without selected Maxwellian: nine fields to seven
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (1.16), (1.18), p. 6; Definition 1.6 and equation (1.30), p. 13; equations (1.32), (1.34), p. 14; positive branch of Proposition 3.25 and equations (3.14)--(3.19), pp. 33--34; Proposition 5.16, p. 49; Propositions 6.1--6.3 and equations (6.1)--(6.5), p. 61; Steps 1--5, p. 62 | `Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian` | Seven-field Lean package containing neutral estimates, error-one/truncated/cumulant measurability, common all-dimensional remainder, solution measurability, and exact unit mass.  It contains no selected-time Maxwellian field, explicit `fA` measurability, or pointwise solution-finiteness field. |
+| Same positive inherited map | `Boltzmann.Main.CommonPositiveTimeAnalyticInputsWithoutMaxwellian.toCore` | Forward nine-to-seven projection deleting only explicit `fA` measurability and pointwise solution finiteness; no converse or reconstruction. |
+| Equation (1.16), p. 6, specialized with the supplied Definition-1.6/equation-(1.30) `tau = t/L` identity, p. 13 | `Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian.toCommonPositiveTimeCoreAnalyticInputs_of_maxwellianEssSupBound` | Forward seven-to-eight upgrade adding only the selected-time Maxwellian field.  It proves neither equation (1.30)'s interval subdivision nor a converse from selected to global control. |
+| Same positive inherited map and exact paper particle range | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian` | Calls the eight-field positive core theorem.  It has no `PaperBoltzmannSolution` premise and preserves the fixed binders, threshold dependency, supplied family, `1 <= s <= |log epsilon|`, `t in (0,T]`, and raw `paperThetaZero d / 2` conclusion. |
+
+The source is frozen at SHA-256
+`c5af66e1326db3958f046f2be5be16624c595f7f48297749fb0aa7d2716204dc`
+(345 lines/18185 bytes/imports eleven/public seven/private zero).  Its former
+three public blocks are byte-identical.  The old closed theorem retains its
+separate page-5/6/13/14/33--34/43/49/54--56/61/62 route, including the
+canonical zero use of equation (3.15), the initial-value clause of (3.16),
+and the zero-layer clause of (3.18), but not equation (3.17).  The new
+positive endpoint uses neither that zero route nor the page-54--56 raw-
+aggregate construction.
+
+These packages are Lean-derived, not verbatim paper claims.  They construct
+no family or seven analytic proofs, infer no global bound from selected-time
+data, impose no amplitude sign, change no representative, and prove no zero-
+or closed-time claim, reverse representation, aggregate-to-termwise
+implication, Proposition 5.18, `B0`, or Theorem 1.  Predecessor `e3ff130...`
+has actual counts 9,487/831/832/DAG 831-1768/5,253/7,406/16/16-11; the pending
+exact-eight-path counts are 9,487/831/832/DAG 831-1768/5,257/7,410/16/16-11.
+The next nodes migrate closed-time core companions forward through the zero-
+boundary, terminal aggregate/raw, canonical-override, and global-capstone
+layers.

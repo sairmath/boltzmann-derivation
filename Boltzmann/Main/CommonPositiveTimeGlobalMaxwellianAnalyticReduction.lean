@@ -16,15 +16,18 @@ import Boltzmann.Statistical.CorrelationError
 The global equation-(1.16) essential-supremum premise on the real interval
 `[0, T]` already implies the selected positive-time Maxwellian field once a
 common family supplies its beta, solution, layer-count, and width equalities.
-This module removes exactly that redundant field from the analytic input
-bundle and applies the resulting bundle to the common canonical layer-zero
-closed-time theorem.
+This module removes exactly that redundant field from the original analytic
+input bundle and applies the resulting nine-field bundle to the common
+canonical layer-zero closed-time theorem.  It also packages the AE-minimal
+seven fields, restores only the selected-time Maxwellian field to obtain the
+eight-field core, and feeds the positive-time core theorem.
 
 The direct new source map is equation (1.16), printed page 6, specialized at
 each selected real time, together with Definition 1.6 and equation (1.30),
 printed page 13, which identify that time from `tau = t / L`.  This module
 transports the supplied width identity and does not prove the interval
-subdivision also displayed in equation (1.30).  The wrapper inherits
+subdivision also displayed in equation (1.30).  The former closed-time
+wrapper inherits
 Definition 1.3 and equations (1.7)--(1.8), (1.11), page 5; Definition 1.4 and
 equations (1.13), (1.16), (1.18), page 6; equations (1.32), (1.34), page 14;
 the positive branch of Proposition 3.25 and equations (3.14)--(3.19), pages
@@ -34,19 +37,32 @@ equations (5.81)--(5.82), page 56; Propositions 6.1--6.3 and equations
 (6.1)--(6.5), page 61; and Steps 1--5, page 62.  The inherited canonical zero
 route uses equation (3.15), the initial-value clause of equation (3.16), and
 the zero-layer clause of equation (3.18); it does not use equation (3.17).
-The reduced bundle and specialization are Lean-derived, not verbatim paper
-statements.
+The new positive-time endpoint instead inherits equations (1.16), (1.18),
+page 6; Definition 1.6 and equation (1.30), page 13; equations (1.32),
+(1.34), page 14; the positive branch of Proposition 3.25 and equations
+(3.14)--(3.19), pages 33--34; Proposition 5.16, page 49; Propositions
+6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.  It
+does not use the canonical zero route or the page-54--56 raw-aggregate
+construction.  The reduced bundles and specializations are Lean-derived,
+not verbatim paper statements.
 
-This reduction constructs no common family and none of the nine remaining
-analytic fields: representation-neutral main estimates, the four
-measurability families, the common remainder, solution measurability,
-pointwise finiteness, and unit mass all remain explicit.  It does not infer
+Apart from the forward nine-to-seven projection, this reduction constructs
+no common family and none of the seven core analytic fields: neutral main
+estimates, error-one and truncated-correlation AE measurability, cumulant
+measurability, the common remainder, solution measurability, and unit mass
+all remain explicit.  The old nine-field and full ten-field compatibility
+interfaces remain unchanged.  The seven-to-eight upgrader supplies only the
+selected-time Maxwellian field from the independent global bound; intrinsic
+`fA` measurability and solution finiteness only almost everywhere are still
+discharged downstream by the committed final assembly.  It does not infer
 the global bound from selected-time data, strengthen an essential-supremum
-bound to a pointwise bound, impose a sign on the Maxwellian amplitude,
-reconstruct Formulae or an enumeration payload, reverse a representation, or
-infer termwise information from an aggregate statement.  It proves neither
-printed equation (5.81), complete equation (5.82), Proposition 5.18, `B0`,
-nor Theorem 1.
+bound to a pointwise bound, change a representative, impose a sign on the
+Maxwellian amplitude, reconstruct Formulae or an enumeration payload,
+reverse a representation, or infer termwise information from an aggregate
+statement.  The positive endpoint covers no zero or closed time, and no
+closed-time theorem is migrated to the core packages here.  The module
+proves neither printed equation (5.81), complete equation (5.82),
+Proposition 5.18, `B0`, nor Theorem 1.
 -/
 
 set_option autoImplicit false
@@ -184,6 +200,138 @@ theorem
       hmax)
     s hs1 hslog t ht
 
+/-- The seven AE-minimal fields not supplied by the global equation-(1.16)
+Maxwellian bound. -/
+structure CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian
+    {d L : ℕ} {T : ℝ≥0} {epsilon beta Cstar14 : ℝ}
+    {f0 : Boltzmann.Statistical.OneParticleProbabilityDensity d}
+    {f : TimeDependentDensity d}
+    {originalFlow : Proposition325OriginalFlowRealization d}
+    (family : CommonPositiveTimeContextFamily
+      d L T epsilon beta Cstar14 f0 f originalFlow) : Prop where
+  mainEstimates : ∀ t,
+    RepresentationNeutralMainEstimates (family.context t)
+  errorOne_aemeasurable : ∀ t (s : ℕ), 1 ≤ s →
+    (s : ℝ) ≤ |Real.log epsilon| → ∀ ell,
+      AEMeasurable
+        (fun z : PaperConfiguration d s ↦
+          ENNReal.ofReal
+            |(family.context t).data.errorOne s
+              ((family.context t).parameters.layerTime ell) z|) volume
+  truncatedCorrelation_aemeasurable : ∀ t (s : ℕ), 1 ≤ s →
+    (s : ℝ) ≤ |Real.log epsilon| →
+      AEMeasurable
+        ((family.context t).data.truncatedCorrelation s
+          (family.context t).parameters.finalTime) volume
+  cumulant_measurable : ∀ t (s : ℕ), 1 ≤ s →
+    (s : ℝ) ≤ |Real.log epsilon| →
+      ∀ H : PaperLabelSubset s, H.1.Nonempty →
+        Measurable
+          ((family.context t).data.cumulant H.1
+            ((family.context t).parameters.layerTime
+              (family.context t).layerCount))
+  remainderL1 : ∀ t,
+    CommonProposition61L1RemainderBoundAt
+      (family.context t) (family.context t).layerCount
+  solution_measurable : ∀ t,
+    Measurable
+      ((family.context t).solution
+        ((family.context t).time (family.context t).layerCount))
+  solution_mass : ∀ t,
+    (∫⁻ z : Boltzmann.PhasePoint d,
+      (family.context t).solution
+        ((family.context t).time (family.context t).layerCount) z ∂volume) = 1
+
+/-- Forget the two stronger fields already discharged by the AE-minimal
+consumer.  This is a forward projection from the existing nine-field bundle. -/
+theorem CommonPositiveTimeAnalyticInputsWithoutMaxwellian.toCore
+    {d L : ℕ} {T : ℝ≥0} {epsilon beta Cstar14 : ℝ}
+    {f0 : Boltzmann.Statistical.OneParticleProbabilityDensity d}
+    {f : TimeDependentDensity d}
+    {originalFlow : Proposition325OriginalFlowRealization d}
+    {family : CommonPositiveTimeContextFamily
+      d L T epsilon beta Cstar14 f0 f originalFlow}
+    (inputs : CommonPositiveTimeAnalyticInputsWithoutMaxwellian family) :
+    CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian family where
+  mainEstimates := inputs.mainEstimates
+  errorOne_aemeasurable := inputs.errorOne_aemeasurable
+  truncatedCorrelation_aemeasurable :=
+    inputs.truncatedCorrelation_aemeasurable
+  cumulant_measurable := inputs.cumulant_measurable
+  remainderL1 := inputs.remainderL1
+  solution_measurable := inputs.solution_measurable
+  solution_mass := inputs.solution_mass
+
+/-- The global equation-(1.16) bound supplies the selected-time Maxwellian
+field of the eight-field core.  No converse is asserted. -/
+theorem
+    CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian.toCommonPositiveTimeCoreAnalyticInputs_of_maxwellianEssSupBound
+    {d L : ℕ} {T : ℝ≥0} {epsilon beta Cstar14 maxwellianA : ℝ}
+    {f0 : Boltzmann.Statistical.OneParticleProbabilityDensity d}
+    {f : TimeDependentDensity d}
+    {originalFlow : Proposition325OriginalFlowRealization d}
+    {family : CommonPositiveTimeContextFamily
+      d L T epsilon beta Cstar14 f0 f originalFlow}
+    (inputs : CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian family)
+    (hmax : maxwellianEssSupBound beta maxwellianA f (T : ℝ)) :
+    CommonPositiveTimeCoreAnalyticInputs family maxwellianA where
+  mainEstimates := inputs.mainEstimates
+  errorOne_aemeasurable := inputs.errorOne_aemeasurable
+  truncatedCorrelation_aemeasurable :=
+    inputs.truncatedCorrelation_aemeasurable
+  cumulant_measurable := inputs.cumulant_measurable
+  remainderL1 := inputs.remainderL1
+  solution_measurable := inputs.solution_measurable
+  solution_mass := inputs.solution_mass
+  maxwellian_bound t := by
+    have htau_ctx :
+        (family.context t).parameters.tau.1 =
+          t.1 / ((family.context t).layerCount : ℝ≥0) := by
+      rw [family.tau_eq_div t, family.layerCount_eq t]
+    have hselected :
+        (family.context t).time (family.context t).layerCount =
+          (t.1 : ℝ) :=
+      (family.context t).selectedTime_eq_of_tau_eq_div t.1 htau_ctx
+    rw [family.beta_eq t, family.solution_eq t, hselected]
+    exact hmax (t.1 : ℝ)
+      ⟨by exact_mod_cast t.2.1.le, by exact_mod_cast t.2.2⟩
+
+/-- The positive-time theorem needs only the seven fields independent of the
+global equation-(1.16) Maxwellian premise. -/
+theorem
+    exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian
+    (d L : ℕ) (T : ℝ≥0)
+    (beta maxwellianA Cstar14 : ℝ)
+    (hd : 2 ≤ d) (hT : 0 < T) (hL : 1 ≤ L)
+    (hTL : (T : ℝ) < (L : ℝ))
+    (hbeta : 0 < beta) (hCstar14 : 0 < Cstar14) :
+    ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
+      ∀ (f0 : Boltzmann.Statistical.OneParticleProbabilityDensity d)
+        (f : TimeDependentDensity d)
+        (originalFlow : Proposition325OriginalFlowRealization d),
+        maxwellianEssSupBound beta maxwellianA f (T : ℝ) →
+        ∀ (epsilon : ℝ) (hepsilon : 0 < epsilon), epsilon ≤ epsilon0 →
+          ∀ (family : CommonPositiveTimeContextFamily
+            d L T epsilon beta Cstar14 f0 f originalFlow),
+          CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian family →
+          ∀ (s : ℕ), 1 ≤ s → (s : ℝ) ≤ |Real.log epsilon| →
+            ∀ t : Ioc (0 : ℝ≥0) T,
+              Boltzmann.Statistical.correlationErrorL1 epsilon
+                  (Boltzmann.Statistical.originalGrandCanonicalEvolution
+                    originalFlow.regularity
+                    originalFlow.dimension_at_least_two hepsilon f0)
+                  s t.1 (f (t.1 : ℝ)) ≤
+                ENNReal.ofReal
+                  (Real.rpow epsilon (paperThetaZero d / 2)) := by
+  obtain ⟨epsilon0, hepsilon0, hpositive⟩ :=
+    exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_coreAnalyticInputs
+      d L T beta maxwellianA Cstar14 hd hT hL hTL hbeta hCstar14
+  refine ⟨epsilon0, hepsilon0, ?_⟩
+  intro f0 f originalFlow hmax epsilon hepsilon hepsilon_le family inputs
+  exact hpositive f0 f originalFlow epsilon hepsilon hepsilon_le family
+    (inputs.toCommonPositiveTimeCoreAnalyticInputs_of_maxwellianEssSupBound
+      hmax)
+
 end
 
 end Boltzmann.Main
@@ -191,3 +339,7 @@ end Boltzmann.Main
 #print axioms Boltzmann.Main.CommonPositiveTimeAnalyticInputsWithoutMaxwellian
 #print axioms Boltzmann.Main.CommonPositiveTimeAnalyticInputsWithoutMaxwellian.toCommonPositiveTimeAnalyticInputs_of_maxwellianEssSupBound
 #print axioms Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_analyticInputsWithoutMaxwellian
+#print axioms Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian
+#print axioms Boltzmann.Main.CommonPositiveTimeAnalyticInputsWithoutMaxwellian.toCore
+#print axioms Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian.toCommonPositiveTimeCoreAnalyticInputs_of_maxwellianEssSupBound
+#print axioms Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian
