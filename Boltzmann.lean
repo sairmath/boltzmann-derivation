@@ -5,6 +5,7 @@ import Boltzmann.Combinatorics.FiniteMultigraph
 import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
 import Boltzmann.Combinatorics.FiniteMultigraphIso
 import Boltzmann.Combinatorics.PenroseExpansion
+import Boltzmann.Combinatorics.PlaneTreeCounting
 import Boltzmann.Combinatorics.RootedTruncatedPenrose
 import Boltzmann.Combinatorics.RootedTruncatedPenroseAllowed
 import Boltzmann.Combinatorics.RootedTruncatedPenroseBridge
