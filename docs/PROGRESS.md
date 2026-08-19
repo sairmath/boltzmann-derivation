@@ -21736,3 +21736,36 @@ inequality.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## A line has at least as many ov-segments as collisions
+
+### Proved
+
+The count, in the form that avoids naming the edge below a collision.  Work with
+the *bottom ports* of collisions whose edge lies on the line: a port carries its
+atom and its edge, so no choice has to be made.  Send such a port to the
+ov-segment of its edge.
+
+The map lands in the segments meeting the line, since the edge is on the line.
+It is injective: the edge below a collision has no `O`-serial successor, a
+segment has only one such edge, so the edges coincide; and a port is determined
+by its edge and side, so the ports do.
+
+Hence
+
+```text
+  (collision bottom ports on a line) <= (ov-segments meeting that line).
+```
+
+### What is still missing
+
+That the left-hand side counts the line's collisions.  A collision has two
+bottom ports, on its two distinct lines, so exactly one of them lies on a given
+line -- the two-lines fact is proved, the counting consequence is not drawn.
+
+Then the `+1` for the topmost segment, which no collision sits below; then the
+passage to the per-cluster inequality, which is where the bonds of a cluster
+finally have to enter.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
