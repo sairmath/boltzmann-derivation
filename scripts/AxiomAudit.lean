@@ -5847,3 +5847,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.mem_collisionsOnLine
 #print axioms Boltzmann.Molecule.RawIncidence.card_collisionBottomPortsOnLine
 #print axioms Boltzmann.Molecule.RawIncidence.card_collisionsOnLine_le
+#print axioms Boltzmann.Molecule.RawIncidence.injOn_maximalOvSegmentOf_portEdge
+#print axioms Boltzmann.Molecule.RawIncidence.mapsTo_maximalOvSegmentOf_portEdge
+#print axioms Boltzmann.Molecule.RawIncidence.not_oSerialNext_of_topEnd
+#print axioms Boltzmann.Molecule.RawIncidence.card_collisionsOnLine_add_one_le

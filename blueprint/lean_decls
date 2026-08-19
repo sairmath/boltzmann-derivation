@@ -7606,3 +7606,7 @@ Boltzmann.Molecule.RawIncidence.collisionsOnLine
 Boltzmann.Molecule.RawIncidence.mem_collisionsOnLine
 Boltzmann.Molecule.RawIncidence.card_collisionBottomPortsOnLine
 Boltzmann.Molecule.RawIncidence.card_collisionsOnLine_le
+Boltzmann.Molecule.RawIncidence.injOn_maximalOvSegmentOf_portEdge
+Boltzmann.Molecule.RawIncidence.mapsTo_maximalOvSegmentOf_portEdge
+Boltzmann.Molecule.RawIncidence.not_oSerialNext_of_topEnd
+Boltzmann.Molecule.RawIncidence.card_collisionsOnLine_add_one_le

@@ -21797,3 +21797,32 @@ for the first time.  Neither is written.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## A line has one more ov-segment than collisions
+
+### Proved
+
+The `+1`.  The segment carrying a line's top end is not in the image of the
+collision ports: a nonempty top end lies on no atom's bottom side, so it has no
+`O`-serial successor, and if it shared a segment with the edge below a collision
+the two edges would coincide -- contradicting that one of them *is* on an atom's
+bottom side.
+
+The image already has one segment per collision, so adding the top segment gives
+
+```text
+  (collisions on a line) + 1 <= (ov-segments meeting that line).
+```
+
+An empty line is handled separately: it carries no collision and owns one edge,
+so the inequality reads `0 + 1 <= 1`.
+
+### What is still missing
+
+The passage from segments to bonds, and from there to the per-cluster
+inequality.  A line's bonds are its segments other than the two extreme ones, so
+what is proved gives the segments, not yet the bonds; and the cluster's bond
+count is what the recollision number is about.  Neither step is written.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
