@@ -19968,3 +19968,50 @@ counts are 9,487/831/832/DAG 831-1768/5,263/7,416/English 16/links 16-11.
 No Lean or full verification, staging, or commit occurred during integration.
 Next add the final global-seven-field capstone in
 `CommonPositiveTimeGlobalMaxwellianAnalyticReduction`, forward only.
+
+## 2026-08-18: close the global-seven-field canonical capstone
+
+`CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean` is frozen at
+SHA-256
+`18849c9f05cd182f3670d72237a8931ae60b7d078b5a39eb28bd805f79f3c70a`
+(405 lines, 21956 bytes, imports eleven, public eight, private zero).  The old
+seven declaration blocks and source-local axiom prints are byte-identical.
+One appended theorem gives the closed-time canonical endpoint over
+`CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian`.
+
+The theorem retains the supplied paper solution, common family, independent
+global Maxwellian bound, and all seven fields.  The same global equation-
+(1.16) hypothesis is used forward twice: the local seven-to-eight upgrader
+restores the selected-positive-time field, while the canonical terminal route
+uses it with the paper initial equality to derive the zero-time initial
+spatial-density cap.  Neither direction is reversible.  Fixed binders,
+threshold and epsilon dependency, particle/log range, raw real-Icc result,
+`t.toNNReal`, and exponent `paperThetaZero d / 2` are unchanged.
+
+Positive contexts inherit Proposition 3.25 and equations (3.14)--(3.19).
+The auxiliary zero construction uses equation (3.15), the initial-value
+clause of (3.16), and the zero-layer clause of (3.18), never (3.17).  Its
+truncation match is proved only for the overridden dependency package, not
+for the caller's original dependency package.  Intrinsic `fA` measurability
+and only AE solution/product finiteness arise downstream, with no pointwise
+or representative strengthening.
+
+The full map remains pages 5, 6, 13, 14, 33--34, 43, 49, 54--56, 61, and 62:
+Definitions 1.3, 1.4, 1.6; equations (1.7)--(1.8), (1.11), (1.13), (1.16),
+(1.18), (1.30), (1.32), (1.34), (3.14)--(3.19), (5.23), (5.70),
+(5.74)--(5.80), corrected route toward (5.81)--(5.82), Propositions 5.16 and
+6.1--6.3, equations (6.1)--(6.5), and Steps 1--5.  The wrapper is
+Lean-derived, not verbatim, and proves no subdivision, reverse
+representation, aggregate-to-termwise result, full Proposition 5.18, `B0`,
+or Theorem 1.
+
+Clean predecessor `6ecf9b6...` records
+9,487/831/832/DAG 831-1768/5,263/7,416/English 16/links 16-11.  Pending static
+counts are 9,487/831/832/DAG 831-1768/5,264/7,417/English 16/links 16-11.
+No Lean or full verification, staging, or commit occurred during integration.
+
+No all-dimensional deletion of another field is now justified.  The next
+optional exact node is a conditional `d <= 4` remainder elimination: derive
+`LatticeBallsCover d`, package six supplied fields, and call this theorem.
+That side endpoint is not an all-dimensional replacement.  A
+legacy-to-common projection is lower priority.

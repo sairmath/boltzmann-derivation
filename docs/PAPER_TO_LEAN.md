@@ -8629,3 +8629,38 @@ aggregate-to-termwise implication, `B0`, or Theorem 1.  Predecessor
 9,487/831/832/DAG 831-1768/5,263/7,416/16/16-11.  The next exact node is the
 final global-seven-field capstone in
 `CommonPositiveTimeGlobalMaxwellianAnalyticReduction`.
+
+### Final closed-time canonical capstone over the seven-field global core
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.3 and equations (1.7)--(1.8), (1.11), p. 5; Definition 1.4 and equations (1.13), (1.16), (1.18), p. 6; Definition 1.6 and equation (1.30), p. 13; equations (1.32), (1.34), p. 14; Proposition 3.25 and equations (3.14)--(3.19), pp. 33--34; equation (5.23), p. 43; Proposition 5.16, p. 49; equation (5.70), p. 54; equations (5.74)--(5.80), p. 55; corrected route toward (5.81)--(5.82), p. 56; Propositions 6.1--6.3 and equations (6.1)--(6.5), p. 61; Steps 1--5, p. 62 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian` | Final all-dimensional closed-time wrapper over the supplied seven-field package.  It uses the independent global equation-(1.16) premise to restore the selected-time Maxwellian core field and passes that same premise through the canonical route to the zero-time initial-density bound.  It retains the paper solution, family, seven fields, threshold order, particle/log range, real closed interval, `t.toNNReal`, and raw exponent. |
+
+The authoritative source is frozen at SHA-256
+`18849c9f05cd182f3670d72237a8931ae60b7d078b5a39eb28bd805f79f3c70a`
+(405 lines/21956 bytes/imports eleven/public eight/private zero).  All seven
+former declaration blocks and prints are byte-identical.  The new theorem
+constructs none of the seven fields, the family, the
+`PaperBoltzmannSolution`, or the global Maxwellian premise.  The two uses of
+that premise are forward and distinct; no selected-time field implies a
+global or zero-time estimate.
+
+The positive branch retains equations (3.14)--(3.19).  The canonical zero
+route uses equation (3.15), the initial-value clause of equation (3.16), and
+the zero-layer clause of equation (3.18), not (3.17), only after constructing
+auxiliary overridden data.  Its truncation match is not a result about the
+caller's original data.
+Downstream assembly derives intrinsic `fA` measurability and only AE
+solution/product finiteness, with no representative or pointwise
+strengthening.
+
+This Lean-derived wrapper proves no interval subdivision, reverse
+representation, aggregate-to-termwise implication, printed (5.81), complete
+(5.82), full Proposition 5.18, `B0`, or Theorem 1.  Predecessor
+`6ecf9b6...` has actual counts
+9,487/831/832/DAG 831-1768/5,263/7,416/16/16-11; pending counts are
+9,487/831/832/DAG 831-1768/5,264/7,417/16/16-11.  The next safe reduction is
+only a conditional `d <= 4` side route: derive the remainder from the lattice
+cover and expose a six-field endpoint.  It cannot replace this
+all-dimensional seven-field theorem; legacy-to-common projection remains
+secondary.

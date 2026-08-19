@@ -14,6 +14,87 @@ its older example.
 
 ### Current checkpoint and verification status
 
+Checkpoint 16 is an exact-eight-path verified integration descending from
+clean verified predecessor
+`6ecf9b6dde2c1d1ded8c1ac8e48ff7f4a11bd3f3`.  Its scope is exactly the
+modified global-Maxwellian reduction source, both declaration registries, and
+the five English ledgers; `Boltzmann.lean` is unchanged.  The root-owned
+unique full verification on this exact staged index passed with 9,487 build
+jobs, 831 umbrella modules, 832 trust files, an 831-module/1,768-internal-edge
+DAG, 5,264 axiom declarations using only `Classical.choice`, `Quot.sound`,
+and `propext`, 7,417 blueprint declarations, English 16, and links 16 files/11
+local links.  Gate 9 performed the expected skip because
+`Boltzmann/Examples.lean` is absent, and generated- and dependency-file gate
+10 was clean.
+
+The frozen source passed strict trust-zero, warnings-as-errors,
+auto-implicit-off compilation, the 8,895-job focused target, exact API and
+allowed-trio review, the 832-file trust audit, the 831-module/1,768-edge
+dependency/layer audit, hygiene, and independent final-byte review.  No
+production module below the umbrella directly imports it; the unchanged
+umbrella and axiom registry are its only tracked direct importers.  On the
+complete exact-eight working tree, the non-Lean dirty static checks passed
+with umbrella 831, trust 832, DAG 831-1768, axiom registry 5,264, blueprint
+7,417, English 16, links 16 files/11 local links, and clean diff, EOF, UTF-8,
+and NUL checks before staging.  After the unique full run, only this handoff
+was actualized and restaged; no Lean or full verification was rerun.  Only
+the permitted post-actualization umbrella, English, and documentation-link
+checks were rerun, and all three passed.
+
+#### Final closed-time capstone over the seven-field global core
+
+`Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean` is
+frozen at SHA-256
+`18849c9f05cd182f3670d72237a8931ae60b7d078b5a39eb28bd805f79f3c70a`
+(405 lines, 21956 bytes, eleven lexical imports, eight public declarations,
+and no private declaration).  Its former seven declaration blocks and seven
+source-local axiom prints are byte-identical.  The appended closed-time
+theorem consumes the supplied
+`CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian`, whose seven fields
+remain explicit, and preserves every fixed binder, threshold dependency,
+epsilon and particle/log range, real `Icc`, `t.toNNReal`, and raw
+`paperThetaZero d / 2` conclusion.
+
+The paper solution, common family, independent global equation-(1.16)
+Maxwellian bound, and all seven analytic fields remain premises.  The same
+global bound has two distinct forward uses: the local seven-to-eight upgrader
+restores the selected-positive-time Maxwellian field, and the canonical
+terminal route combines it with `PaperBoltzmannSolution.initial_eq` to derive
+the zero-time initial spatial-density cap.  Neither use is reversed, and no
+selected-time premise implies a global or initial-time bound.
+
+Positive contexts inherit Proposition 3.25 and equations (3.14)--(3.19).
+The canonical zero route constructs auxiliary data and consumes equation
+(3.15), the initial-value clause of equation (3.16), and the zero-layer clause
+of equation (3.18), never equation (3.17).  The resulting
+`Proposition325LayerZeroTruncationMatch` belongs only to the overridden
+auxiliary dependency package; it is not a theorem about the caller's original
+data.  Intrinsic `fA` measurability and only AE solution/product finiteness
+are obtained downstream, with no representative or pointwise strengthening.
+
+The complete inherited map is Definition 1.3 and equations (1.7)--(1.8),
+(1.11), page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6;
+Definition 1.6 and equation (1.30), page 13; equations (1.32), (1.34), page
+14; Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; equation
+(5.23), page 43; Proposition 5.16, page 49; equation (5.70), page 54;
+equations (5.74)--(5.80), page 55; corrected route toward equations
+(5.81)--(5.82), page 56; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and Steps 1--5, page 62.  The specialization and closed composition
+are Lean-derived, not verbatim.
+
+This checkpoint constructs neither a family, a paper solution, nor a global
+bound, and it constructs none of the seven analytic fields.  It proves no
+equation-(1.30) subdivision, reverse representation,
+aggregate-to-termwise implication, printed equation (5.81),
+complete equation (5.82), full Proposition 5.18, `B0`, or Theorem 1.  No
+further all-dimensional field deletion is justified by the present library.
+The next optional exact node is a conditional `d <= 4` side endpoint that
+derives `LatticeBallsCover d`, removes only `remainderL1`, and exposes six
+supplied fields.  It is not an all-dimensional replacement.  Legacy-to-common
+projection remains lower-priority compatibility work.
+
+### Superseded checkpoint 15 record
+
 Checkpoint 15 is an exact-eight-path verified integration descending from
 clean verified predecessor
 `3f4477625e12396dbbef8e922e17b268f1b06203`.  Its scope is exactly the
