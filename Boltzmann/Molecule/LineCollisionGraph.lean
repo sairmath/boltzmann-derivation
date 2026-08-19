@@ -1828,38 +1828,45 @@ Send a collision's bottom port on the line to the ov-segment of the edge below
 it.  That edge has no `O`-serial successor, and a segment has only one such
 edge, so the edge is determined; a port is determined by its edge and side, so
 the port is too. -/
+theorem injOn_maximalOvSegmentOf_portEdge (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (line : M.Line) :
+    Set.InjOn (fun port => M.maximalOvSegmentOf (M.portEdge port))
+      (M.collisionBottomPortsOnLine line) := by
+  intro first hfirst second hsecond heq
+  obtain ⟨hfirstSide, hfirstKind, _⟩ :=
+    (M.mem_collisionBottomPortsOnLine line first).mp (Finset.mem_coe.mp hfirst)
+  obtain ⟨hsecondSide, hsecondKind, _⟩ :=
+    (M.mem_collisionBottomPortsOnLine line second).mp
+      (Finset.mem_coe.mp hsecond)
+  have hclass :
+      M.SameMaximalOvSegment (M.portEdge first) (M.portEdge second) :=
+    (M.maximalOvSegmentEdges_eq_iff _ _).mp (congrArg Subtype.val heq)
+  have hedge : M.portEdge first = M.portEdge second :=
+    M.eq_of_sameMaximalOvSegment_of_no_next hpath
+      (M.not_oSerialNext_of_collision_bottomPort hpath hfirstSide hfirstKind)
+      (M.not_oSerialNext_of_collision_bottomPort hpath hsecondSide hsecondKind)
+      hclass
+  exact M.port_eq_of_portEdge_of_portSide hpath rfl hfirstSide hedge.symm
+    hsecondSide
+
+theorem mapsTo_maximalOvSegmentOf_portEdge (M : RawIncidence) (line : M.Line)
+    {port : M.Port} (hport : port ∈ M.collisionBottomPortsOnLine line) :
+    M.maximalOvSegmentOf (M.portEdge port) ∈ M.ovSegmentsOfLine line := by
+  classical
+  obtain ⟨_, _, hline⟩ := (M.mem_collisionBottomPortsOnLine line port).mp hport
+  show M.maximalOvSegmentOf (M.portEdge port) ∈
+    (M.edgesOfLine line).image M.maximalOvSegmentOf
+  exact Finset.mem_image.mpr
+    ⟨M.portEdge port, (M.mem_edgesOfLine line _).mpr hline, rfl⟩
+
 theorem card_collisionBottomPortsOnLine_le (M : RawIncidence)
     (hpath : M.LinePathWellFormed) (line : M.Line) :
     (M.collisionBottomPortsOnLine line).card ≤
-      (M.ovSegmentsOfLine line).card := by
-  classical
-  refine Finset.card_le_card_of_injOn
-    (fun port => M.maximalOvSegmentOf (M.portEdge port)) ?_ ?_
-  · intro port hport
-    obtain ⟨_, _, hline⟩ :=
-      (M.mem_collisionBottomPortsOnLine line port).mp (Finset.mem_coe.mp hport)
-    refine Finset.mem_coe.mpr ?_
-    show M.maximalOvSegmentOf (M.portEdge port) ∈
-      (M.edgesOfLine line).image M.maximalOvSegmentOf
-    exact Finset.mem_image.mpr
-      ⟨M.portEdge port, (M.mem_edgesOfLine line _).mpr hline, rfl⟩
-  · intro first hfirst second hsecond heq
-    obtain ⟨hfirstSide, hfirstKind, _⟩ :=
-      (M.mem_collisionBottomPortsOnLine line first).mp (Finset.mem_coe.mp hfirst)
-    obtain ⟨hsecondSide, hsecondKind, _⟩ :=
-      (M.mem_collisionBottomPortsOnLine line second).mp
-        (Finset.mem_coe.mp hsecond)
-    have hclass :
-        M.SameMaximalOvSegment (M.portEdge first) (M.portEdge second) :=
-      (M.maximalOvSegmentEdges_eq_iff _ _).mp (congrArg Subtype.val heq)
-    have hedge : M.portEdge first = M.portEdge second :=
-      M.eq_of_sameMaximalOvSegment_of_no_next hpath
-        (M.not_oSerialNext_of_collision_bottomPort hpath hfirstSide hfirstKind)
-        (M.not_oSerialNext_of_collision_bottomPort hpath hsecondSide
-          hsecondKind)
-        hclass
-    exact M.port_eq_of_portEdge_of_portSide hpath rfl hfirstSide hedge.symm
-      hsecondSide
+      (M.ovSegmentsOfLine line).card :=
+  Finset.card_le_card_of_injOn _
+    (fun _ hport => Finset.mem_coe.mpr
+      (M.mapsTo_maximalOvSegmentOf_portEdge line (Finset.mem_coe.mp hport)))
+    (M.injOn_maximalOvSegmentOf_portEdge hpath line)
 
 
 /-- The collisions lying on a given line. -/
@@ -1929,6 +1936,85 @@ theorem card_collisionsOnLine_le (M : RawIncidence)
     (M.collisionsOnLine line).card ≤ (M.ovSegmentsOfLine line).card := by
   rw [← M.card_collisionBottomPortsOnLine hpath htop hbottom line]
   exact M.card_collisionBottomPortsOnLine_le hpath line
+
+
+/-- A nonempty top end has no `O`-serial successor: it is on no atom's bottom
+side. -/
+theorem not_oSerialNext_of_topEnd (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {edge : M.Edge} (hend : M.IsTopEnd edge)
+    (hnonempty : M.edgeForm edge ≠ .emptyEnd) (other : M.Edge) :
+    ¬ M.OSerialNext edge other := by
+  rintro ⟨overlap, _, hserial⟩
+  exact hpath.not_edgeAtAtomOnSide_bottom_of_topEnd hend hnonempty overlap
+    hserial.1
+
+/-- **A line has one more ov-segment than collisions, at least.**
+
+The segment of the line's top end carries no collision below it, so it is
+outside the image of the collision ports, and the image already has one segment
+per collision. -/
+theorem card_collisionsOnLine_add_one_le (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (line : M.Line) :
+    (M.collisionsOnLine line).card + 1 ≤ (M.ovSegmentsOfLine line).card := by
+  classical
+  rw [← M.card_collisionBottomPortsOnLine hpath htop hbottom line]
+  by_cases hempty : M.edgeForm (hpath.lineEnds.bottomEndOf line).1 = .emptyEnd
+  · have hcollisions : M.collisionBottomPortsOnLine line = ∅ := by
+      refine Finset.eq_empty_of_forall_notMem fun port hport => ?_
+      obtain ⟨hside, hkind, hline⟩ :=
+        (M.mem_collisionBottomPortsOnLine line port).mp hport
+      have hatom : M.portAtom port ∈ M.atomsOnLine line :=
+        (M.mem_atomsOnLine line _).mpr ⟨port, rfl, hline⟩
+      rw [M.atomsOnLine_eq_empty_of_bottom_emptyEnd hpath line hempty] at hatom
+      simp at hatom
+    rw [hcollisions, Finset.card_empty, Nat.zero_add]
+    refine Finset.card_pos.mpr ⟨M.maximalOvSegmentOf
+      (hpath.lineEnds.bottomEndOf line).1, ?_⟩
+    show M.maximalOvSegmentOf (hpath.lineEnds.bottomEndOf line).1 ∈
+      (M.edgesOfLine line).image M.maximalOvSegmentOf
+    exact Finset.mem_image.mpr ⟨_, (M.mem_edgesOfLine line _).mpr
+      (hpath.lineEnds.lineOfEdge_bottomEndOf line), rfl⟩
+  · obtain ⟨htopNonempty, _⟩ :=
+      hpath.exists_traversal_of_bottom_not_emptyEnd line hempty
+    set topSegment := M.maximalOvSegmentOf (hpath.lineEnds.topEndOf line).1
+      with htopSegment
+    have hmemTop : topSegment ∈ M.ovSegmentsOfLine line := by
+      show topSegment ∈ (M.edgesOfLine line).image M.maximalOvSegmentOf
+      exact Finset.mem_image.mpr ⟨_, (M.mem_edgesOfLine line _).mpr
+        (hpath.lineEnds.lineOfEdge_topEndOf line), rfl⟩
+    have hnotMem : topSegment ∉
+        (M.collisionBottomPortsOnLine line).image
+          fun port => M.maximalOvSegmentOf (M.portEdge port) := by
+      intro hmem
+      obtain ⟨port, hport, heq⟩ := Finset.mem_image.mp hmem
+      obtain ⟨hside, hkind, _⟩ :=
+        (M.mem_collisionBottomPortsOnLine line port).mp hport
+      have hclass : M.SameMaximalOvSegment (M.portEdge port)
+          (hpath.lineEnds.topEndOf line).1 :=
+        (M.maximalOvSegmentEdges_eq_iff _ _).mp (congrArg Subtype.val heq)
+      have hedge : M.portEdge port = (hpath.lineEnds.topEndOf line).1 :=
+        M.eq_of_sameMaximalOvSegment_of_no_next hpath
+          (M.not_oSerialNext_of_collision_bottomPort hpath hside hkind)
+          (M.not_oSerialNext_of_topEnd hpath (hpath.lineEnds.topEndOf line).2
+            htopNonempty) hclass
+      refine hpath.not_edgeAtAtomOnSide_bottom_of_topEnd
+        (hpath.lineEnds.topEndOf line).2 htopNonempty (M.portAtom port) ?_
+      rw [← hedge]
+      exact ⟨port, (M.mem_portsAtAtomOnSide _ _ port).mpr ⟨rfl, hside⟩, rfl⟩
+    have hsub : (M.collisionBottomPortsOnLine line).image
+        (fun port => M.maximalOvSegmentOf (M.portEdge port)) ⊆
+        M.ovSegmentsOfLine line := by
+      intro segment hsegment
+      obtain ⟨port, hport, rfl⟩ := Finset.mem_image.mp hsegment
+      exact M.mapsTo_maximalOvSegmentOf_portEdge line hport
+    have hcard : ((M.collisionBottomPortsOnLine line).image
+        fun port => M.maximalOvSegmentOf (M.portEdge port)).card =
+        (M.collisionBottomPortsOnLine line).card :=
+      Finset.card_image_of_injOn (M.injOn_maximalOvSegmentOf_portEdge hpath line)
+    have hlt := Finset.card_lt_card
+      (Finset.ssubset_iff_of_subset hsub |>.mpr ⟨topSegment, hmemTop, hnotMem⟩)
+    omega
 
 end RawIncidence
 
