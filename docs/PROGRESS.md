@@ -20544,3 +20544,38 @@ everything resting on `MainEstimateContext` remains vacuous.
 What it settles is the diagnosis: the defect is a mis-stated index, not an
 impossible demand, and the repair is to restate the enumeration fibrewise rather
 than to weaken any estimate.
+
+## The multiplicative step of Proposition 7.2's size bound
+
+Definition 3.20(1a) already carries the per-cluster caps this development needs:
+`Definition320ClauseAAt` bounds each cluster's particle number by `clusterCap`,
+its recollision number by `recollisionCap`, and the number of clusters in a
+component by `clusterCap`.  What the source compresses into "as each component
+has at most `Lambda` clusters" is a counting step, and that step is now proved.
+
+A family of lines covered by finitely many clusters is bounded by the total
+number of lines those clusters carry; if each carries at most `cap`, the family
+has at most `clusters.card * cap` members; and with at most `cap` clusters, at
+most `cap^2`.  The source performs this twice -- clusters to components, then
+components to the layer -- so it is stated once and applied at whichever level a
+caller needs.
+
+### What is a hypothesis, and why
+
+That the lines of a component are covered by the lines of the clusters meeting
+it is not assumed silently.  It is a structural relation between the
+`LayerComponent` and `LayerCluster` decompositions, and whether this
+development's definitions have it is a separate question from the counting.  So
+the covering is an explicit hypothesis at whichever level the caller is counting.
+
+This file proves the arithmetic of Part 1, not Part 1.  Nothing here bounds
+`atomCount`, and nothing claims Proposition 7.2.
+
+### Why this is on the critical path
+
+The class-enumeration package is inconsistent as stated, and the recorded
+diagnosis is that it demands a finite enumeration of the whole Definition-3.20
+quotient where the source only ever needs the fibre over a fixed root carrier.
+Proving those fibres finite needs a size bound: with counts bounded, the
+underlying incidence data ranges over finitely many possibilities, and the fibre
+becomes a quotient of a finite type.  This is the first link of that chain.

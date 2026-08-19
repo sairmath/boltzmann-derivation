@@ -740,6 +740,7 @@ import Boltzmann.Molecule.Connections
 import Boltzmann.Molecule.Core
 import Boltzmann.Molecule.CumulantFormula
 import Boltzmann.Molecule.Definition320
+import Boltzmann.Molecule.Definition320SizeBound
 import Boltzmann.Molecule.Definition320TError
 import Boltzmann.Molecule.DeletedClusterGraph
 import Boltzmann.Molecule.DeletedClusterGraphComponents

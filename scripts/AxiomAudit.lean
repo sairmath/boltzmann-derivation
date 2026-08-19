@@ -5702,3 +5702,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Estimates.not_mainEstimateContext_of_nonemptyFRepresentative
 #print axioms Boltzmann.Molecule.Definition320FFiber
 #print axioms Boltzmann.Molecule.classRootLabelSet_globalFClassSequence_injective
+#print axioms Boltzmann.Molecule.card_le_sum_layerClusterParticleNumber
+#print axioms Boltzmann.Molecule.card_le_card_mul_of_covered
+#print axioms Boltzmann.Molecule.card_le_sq_of_covered

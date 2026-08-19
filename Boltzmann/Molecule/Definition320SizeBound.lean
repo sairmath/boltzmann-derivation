@@ -1,0 +1,120 @@
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Boltzmann.Molecule.Definition320
+
+/-!
+# The multiplicative step of Proposition 7.2's size bound
+
+Proposition 7.2's proof opens (page 63) by bounding the size of an admissible
+molecule:
+
+> "each cluster of `M_ell'` has at most `Lambda_ell'` particle lines and at most
+> `Lambda_ell' + Gamma` collisions ... Then each component has at most
+> `Lambda^2_ell'` particle lines ... (as each component has at most `Lambda_ell`
+> clusters).  Then each `M_ell'` has at most `A_ell' Lambda^2_ell'` particle
+> lines"
+
+Definition 3.20(1a) already supplies the per-cluster caps, and this development
+already carries them: `Definition320ClauseAAt` bounds the particle number of
+each cluster by `clusterCap`, the recollision number by `recollisionCap`, and
+the number of clusters in a component by `clusterCap`.
+
+What the source compresses into "as each component has at most `Lambda` clusters"
+is a counting step, and it is what this file supplies: a family of lines covered
+by finitely many clusters, each of bounded size, is itself bounded by the
+product.  The source performs that step twice, once to pass from clusters to
+components and once from components to the whole layer, so it is stated once and
+applied at whichever level a caller needs.
+
+## What is a hypothesis here, and why
+
+That the lines of a component are covered by the lines of the clusters meeting
+it is *not* assumed silently.  It is a structural relation between the
+`LayerComponent` and `LayerCluster` decompositions, and whether the development's
+definitions have it is a separate question from the counting.  So the covering
+is an explicit hypothesis, and a caller must supply it at the level being
+counted.
+
+This file therefore proves the arithmetic of Part 1, not Part 1.  Nothing here
+bounds `atomCount`, and nothing claims Proposition 7.2.
+
+## Why this matters beyond Section 7
+
+`Proposition325ClassEnumerations` is inconsistent as stated, and the recorded
+diagnosis is that it asks for a finite enumeration of the whole Definition-3.20
+quotient where the source only ever needs the fibre over a fixed root carrier.
+Proving those fibres finite needs exactly the size bound this step feeds:
+bounded counts make the underlying incidence data range over finitely many
+possibilities.
+-/
+
+namespace Boltzmann.Molecule
+
+open MoleculeData
+
+variable {data : MoleculeData}
+
+/-- A finite family of lines covered by the lines of finitely many clusters has
+at most the total number of lines of those clusters. -/
+theorem card_le_sum_layerClusterParticleNumber (h : data.WellFormed)
+    (layer : AtomLayer data.layers.bounds)
+    (clusters : Finset (data.LayerCluster h layer))
+    (lines : Finset data.incidence.Line)
+    (hcover : ∀ line ∈ lines, ∃ cluster ∈ clusters,
+      line ∈ data.layerClusterLines h layer cluster) :
+    lines.card ≤
+      ∑ cluster ∈ clusters,
+        data.layerClusterParticleNumber h layer cluster := by
+  classical
+  have hsub : lines ⊆ clusters.biUnion
+      (fun cluster => data.layerClusterLines h layer cluster) := by
+    intro line hline
+    obtain ⟨cluster, hcl, hmem⟩ := hcover line hline
+    exact Finset.mem_biUnion.mpr ⟨cluster, hcl, hmem⟩
+  refine le_trans (Finset.card_le_card hsub) ?_
+  simpa [layerClusterParticleNumber] using
+    Finset.card_biUnion_le (s := clusters)
+      (t := fun cluster => data.layerClusterLines h layer cluster)
+
+/-- **The multiplicative step.**
+
+If every cluster in the family has at most `cap` lines, a family of lines
+covered by them has at most `clusters.card * cap` members.
+
+This is what the source's "as each component has at most `Lambda` clusters" does,
+and it is applied at two levels: clusters inside a component, and components
+inside a layer. -/
+theorem card_le_card_mul_of_covered (h : data.WellFormed)
+    (layer : AtomLayer data.layers.bounds)
+    (clusters : Finset (data.LayerCluster h layer))
+    (lines : Finset data.incidence.Line) (cap : ℕ)
+    (hcap : ∀ cluster ∈ clusters,
+      data.layerClusterParticleNumber h layer cluster ≤ cap)
+    (hcover : ∀ line ∈ lines, ∃ cluster ∈ clusters,
+      line ∈ data.layerClusterLines h layer cluster) :
+    lines.card ≤ clusters.card * cap := by
+  classical
+  refine le_trans
+    (card_le_sum_layerClusterParticleNumber h layer clusters lines hcover) ?_
+  have hsum := Finset.sum_le_card_nsmul clusters
+    (fun cluster => data.layerClusterParticleNumber h layer cluster) cap hcap
+  simpa [smul_eq_mul] using hsum
+
+/-- The form the source uses at the component level: with at most `clusterCap`
+clusters, each carrying at most `clusterCap` lines, a covered family of lines
+has at most `clusterCap^2` members. -/
+theorem card_le_sq_of_covered (h : data.WellFormed)
+    (layer : AtomLayer data.layers.bounds)
+    (clusters : Finset (data.LayerCluster h layer))
+    (lines : Finset data.incidence.Line) (cap : ℕ)
+    (hcard : clusters.card ≤ cap)
+    (hcap : ∀ cluster ∈ clusters,
+      data.layerClusterParticleNumber h layer cluster ≤ cap)
+    (hcover : ∀ line ∈ lines, ∃ cluster ∈ clusters,
+      line ∈ data.layerClusterLines h layer cluster) :
+    lines.card ≤ cap ^ 2 := by
+  refine le_trans
+    (card_le_card_mul_of_covered h layer clusters lines cap hcap hcover) ?_
+  calc clusters.card * cap ≤ cap * cap := Nat.mul_le_mul_right _ hcard
+    _ = cap ^ 2 := (sq cap).symm
+
+end Boltzmann.Molecule
