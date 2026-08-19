@@ -5721,3 +5721,10 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.circuitRank_bond_sub_line
 #print axioms Boltzmann.Molecule.RawIncidence.circuitRank_bond_eq_line_of_components
 #print axioms Boltzmann.Molecule.RawIncidence.card_edgesOfLine_eq_card_atoms_add_one
+#print axioms Boltzmann.Molecule.RawIncidence.linesAtAtom
+#print axioms Boltzmann.Molecule.RawIncidence.bottomLinesAtAtom
+#print axioms Boltzmann.Molecule.RawIncidence.topLinesAtAtom
+#print axioms Boltzmann.Molecule.RawIncidence.linesAtAtom_eq_union
+#print axioms Boltzmann.Molecule.RawIncidence.card_bottomLinesAtAtom
+#print axioms Boltzmann.Molecule.RawIncidence.bottomLinesAtAtom_subset_topLinesAtAtom
+#print axioms Boltzmann.Molecule.RawIncidence.card_linesAtAtom

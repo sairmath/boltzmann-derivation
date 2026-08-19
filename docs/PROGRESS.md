@@ -20831,3 +20831,37 @@ arriving through a top port.
 
 Nothing here claims Proposition 7.2 or any part of it, and the collision bound
 remains open, so everything over `MainEstimateContext` is still vacuous.
+
+## A collision lies on exactly two particle lines
+
+The first half behind `BondLineCount` is proved, and it needed no new
+hypotheses beyond the well-formedness already assumed.
+
+`SerialAt` turns out to carry the decisive clause itself: it says an atom joins
+a bottom edge to a top edge *and that the two lie on the same line*.  So a line
+does not stop at a collision, it continues through it.
+
+The count follows.  The two bottom ports of an atom reach two distinct lines,
+which the development already proves.  Each of those lines continues through the
+atom to a top port, by the serial existence lemma.  The atom has only two top
+ports, so the top ports reach no further lines, and the two sides see the same
+pair.  Hence exactly two lines meet a collision.
+
+### What this leaves
+
+`BondLineCount` asserts `#bonds + #lines = 2 * #collisions`.  Its two halves now
+stand as follows.
+
+Each collision on exactly two lines: **proved**, unconditionally.
+
+Each line a path of its collisions: proved at the level of *raw edges* in the
+previous increment.  What is still needed is the passage to *bonds*, which are
+`C`-skeleton edges joining consecutive retained collisions after the `O`-atoms
+are deleted.  That deletion argument is the remaining gap in this half.
+
+So `BondLineCount` is now one structural step away rather than two, and the step
+is a specific one: relate the raw-edge path count of a line to its bond count
+after `O`-deletion.
+
+Nothing here claims Proposition 7.2 or any part of it.  The collision bound
+remains open, and everything over `MainEstimateContext` is still vacuous.

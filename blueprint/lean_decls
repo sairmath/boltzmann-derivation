@@ -7480,3 +7480,10 @@ Boltzmann.Molecule.RawIncidence.BondLineCount
 Boltzmann.Molecule.RawIncidence.circuitRank_bond_sub_line
 Boltzmann.Molecule.RawIncidence.circuitRank_bond_eq_line_of_components
 Boltzmann.Molecule.RawIncidence.card_edgesOfLine_eq_card_atoms_add_one
+Boltzmann.Molecule.RawIncidence.linesAtAtom
+Boltzmann.Molecule.RawIncidence.bottomLinesAtAtom
+Boltzmann.Molecule.RawIncidence.topLinesAtAtom
+Boltzmann.Molecule.RawIncidence.linesAtAtom_eq_union
+Boltzmann.Molecule.RawIncidence.card_bottomLinesAtAtom
+Boltzmann.Molecule.RawIncidence.bottomLinesAtAtom_subset_topLinesAtAtom
+Boltzmann.Molecule.RawIncidence.card_linesAtAtom
