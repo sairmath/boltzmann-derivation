@@ -22180,3 +22180,53 @@ is written.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## The component counts do not match, and the slack that covers it
+
+### The finding
+
+The rank comparison
+
+```text
+  rank(collision-only line graph) <= rank(C-skeleton bond graph)
+```
+
+reduces, after the ranks are written out, to
+
+```text
+  2 * (collisions) <= (bonds) + (lines) + Cb - Cl,
+```
+
+where `Cl` and `Cb` are the two component counts.  The counting inequality
+proved earlier is the case `Cb = Cl`, so the comparison would follow if the two
+counts agreed.
+
+They do not.  The line graph's components correspond to the deleted clusters,
+and every cluster contains a line.  The bond graph's components correspond to
+the deleted clusters *containing a collision*.  A cluster with no collision --
+a single line carrying none -- is therefore counted on the left and not on the
+right, so `Cb <= Cl` and the naive comparison fails exactly there.
+
+Checking the smallest case confirms it rather than the reverse: one
+collision-free line gives `Cl = 1`, `Cb = 0`, and both ranks are zero, the
+difference being absorbed by slack in the counting.
+
+### What was proved
+
+The sharpened count, which records that slack:
+
+```text
+  2 * (collisions) + (collision-free lines) <= (bonds) + (lines).
+```
+
+Per line this is the earlier inequality when the line carries a collision, and
+`0 + 1 <= 0 + 1` when it does not.
+
+### What is still missing
+
+That `Cl - Cb` is at most the number of collision-free lines.  That is what
+turns the sharpened count into the rank comparison, and it is not proved --
+neither is the comparison, nor anything downstream of it.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
