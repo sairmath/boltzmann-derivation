@@ -11846,3 +11846,67 @@ the current library.  A next conditional side endpoint may remove
 six-field package only in those dimensions; it is not an all-dimensional
 replacement.  A legacy-to-common projection remains lower-priority
 compatibility work.
+
+## 2026-08-18: conditional dimension-at-most-four six-field side endpoint
+
+The all-dimensional seven-field capstone remains unchanged.  The new public
+theorem
+`Boltzmann.Estimates.commonProposition61L1RemainderBoundAt_of_dimension_le_four`
+assumes `d <= 4` and `CommonProposition61At ctx ell`.  It obtains the printed
+Euclidean lattice-ball cover from
+`latticeBallsCover_iff_dimension_le_four`, applies the signed
+`Bol`-to-`L1` conversion, and reads only equation (6.2), the second conjunct
+of Proposition 6.1.  Equation (6.1) is consumed later by Step 3, not by this
+constructor.
+
+`CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder` has exactly
+six fields: neutral main estimates, error-one AE measurability,
+truncated-correlation AE measurability, cumulant measurability, solution
+measurability, and unit solution mass.  Its forward upgrader uses `d <= 4`
+and the supplied terminal-layer Proposition-6.1 estimate at each selected
+context to construct only `remainderL1`.  It constructs none of the six
+fields and does not restore the separately omitted selected-time Maxwellian
+field.
+
+The conditional endpoint retains `2 <= d` and adds `d <= 4` immediately
+after it.  Every other threshold, `PaperBoltzmannSolution`, independent global
+equation-(1.16) Maxwellian premise, later epsilon, family, particle/log range,
+real `Icc`, `t.toNNReal`, and raw `paperThetaZero d / 2` conclusion is the
+same as in the all-dimensional theorem.  The global bound still has its two
+forward uses at selected positive times and in the zero-time initial-density
+construction.  The canonical truncation match still belongs only to
+auxiliary overridden data.
+
+The new direct source is equation (1.15), printed page 6, and equation (6.2),
+printed page 61; equation (6.1) and the resulting common remainder meet in
+Step 3, printed page 62.  The inherited closed map remains Definitions 1.3,
+1.4, 1.6 and equations (1.7)--(1.8), (1.11), (1.13), (1.16), (1.18),
+(1.30), (1.32), (1.34), pages 5--14; positive Proposition 3.25 and equations
+(3.14)--(3.19), pages 33--34; equation (5.23), page 43; Proposition 5.16,
+page 49; equation (5.70), page 54; equations (5.74)--(5.80), page 55; the
+corrected route toward (5.81)--(5.82), page 56; Propositions 6.1--6.3 and
+equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.  The auxiliary zero
+route uses equation (3.15), the initial-value clause of (3.16), and the
+zero-layer clause of (3.18), never (3.17).
+
+The common remainder owner is frozen at SHA-256
+`c8cfa9251106073c8b83b35dc526a55bf76332acabcc4a267503e11e4d2aa955`
+(193 lines/9252 bytes/imports five/public four/private one), and the global
+owner at
+`7fe65f5f7e226eb0a7bec9f5e5e4a35ee918558853249b98bc9030b7dab23ec7`
+(528 lines/28871 bytes/imports eleven/public eleven/private zero).  From
+predecessor `feb754b...`, actual
+9,487/831/832/DAG 831-1768/5,264/7,417/16/16-11 projects to
+9,487/831/832/DAG 831-1770/5,268/7,421/16/16-11 in this exact-nine-path
+integration; `Boltzmann.lean` is unchanged.
+
+This conditional side endpoint is not an all-dimensional remainder theorem
+or a replacement for the seven-field capstone.  It changes no unit ball and
+proves no cover in dimension five or above.  It constructs no inhabitant of the
+common family or six-field package, no paper solution, global bound, Formulae,
+or enumeration payload and
+proves no subdivision, pointwise strengthening, reverse representation,
+aggregate-to-termwise implication, printed (5.81), complete (5.82), full
+Proposition 5.18, `B0`, or Theorem 1.  No further all-dimensional field
+deletion is justified; the remaining mathematical frontier is forward
+construction of the common family and the six supplied fields.

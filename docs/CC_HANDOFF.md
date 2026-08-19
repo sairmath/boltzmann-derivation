@@ -14,6 +14,93 @@ its older example.
 
 ### Current checkpoint and verification status
 
+Checkpoint 17 is an exact-nine-path verified integration descending from
+clean verified predecessor
+`feb754b039a6077e1855fbff02a3a4f9846fc349`.  Its scope is exactly the two
+modified sources, both declaration registries, and the five English ledgers;
+`Boltzmann.lean` is unchanged.  The root-owned unique full verification on
+this exact staged index passed with 9,487 build jobs, 831 umbrella modules,
+832 trust files, an 831-module/1,770-internal-edge DAG, 5,268 axiom
+declarations using only `Classical.choice`, `Quot.sound`, and `propext`, 7,421
+blueprint declarations, English 16, and links 16 files/11 local links.  Gate
+9 performed the expected skip because `Boltzmann/Examples.lean` is absent,
+and generated- and dependency-file gate 10 was clean.
+
+The two sources passed strict trust-zero, warnings-as-errors,
+auto-implicit-off compilation, the focused target and five direct downstream
+checks, exact API and allowed-trio review, the 832-file trust audit, the
+831-module/1,770-edge dependency/layer audit, hygiene, and independent
+final-byte review.  On the complete exact-nine working tree, the non-Lean
+dirty static umbrella, trust, DAG, registry-count, English,
+documentation-link, diff, EOF, UTF-8, and NUL checks passed with the projected
+counts above.  After the unique full run, only this handoff was actualized and
+restaged; no Lean or full verification was rerun.  Only the permitted
+post-actualization umbrella, English, and documentation-link checks were
+rerun, and all three passed.
+
+#### Conditional `2 <= d <= 4` six-field side endpoint
+
+`Boltzmann/Estimates/PageSixtyTwoCommonRemainderL1Boundary.lean` is frozen at
+SHA-256
+`c8cfa9251106073c8b83b35dc526a55bf76332acabcc4a267503e11e4d2aa955`
+(193 lines, 9252 bytes, five lexical imports, four public declarations, and
+one private declaration).  Its former definition and three theorem blocks
+are byte-identical.  The new public theorem
+`commonProposition61L1RemainderBoundAt_of_dimension_le_four` assumes
+`d <= 4`, obtains the exact Euclidean lattice-ball cover of equation (1.15),
+and converts equation (6.2), the second conjunct of the supplied common
+Proposition-6.1 proof, into the exact common `L1` remainder premise.  It does
+not consume equation (6.1); Step 3 consumes that identity later.
+
+`Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean` is
+frozen at SHA-256
+`7fe65f5f7e226eb0a7bec9f5e5e4a35ee918558853249b98bc9030b7dab23ec7`
+(528 lines, 28871 bytes, eleven lexical imports, eleven public declarations,
+and no private declaration).  All former eight declaration blocks and source
+prints are byte-identical.  The appended
+`CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder` has exactly
+six fields: neutral main estimates, error-one and truncated-correlation AE
+measurability, cumulant measurability, solution measurability, and exact unit
+mass.  Its forward `d <= 4` upgrader uses each selected context's supplied
+terminal-layer Proposition-6.1 estimate to construct only `remainderL1`.
+
+The new closed theorem is a conditional side wrapper, not an all-dimensional
+replacement.  It retains `hd : 2 <= d`, adds `hd4 : d <= 4` immediately after
+it, and otherwise preserves the fixed binders, threshold dependency,
+`PaperBoltzmannSolution`, independent global equation-(1.16) Maxwellian
+premise, later epsilon, common family, particle/log range, real `Icc`,
+`t.toNNReal`, and raw `paperThetaZero d / 2` conclusion of the unchanged
+seven-field capstone.  The same global premise still supplies the selected
+positive-time Maxwellian field and, with the paper initial equality, the
+zero-time initial spatial-density cap; neither use is reversed.  The
+canonical truncation match is still proved only for auxiliary overridden
+data, never for the caller's original dependency package.
+
+The new direct map is equation (1.15), page 6, and equation (6.2), page 61;
+equation (6.1) and the resulting remainder meet in Step 3, page 62.  The
+complete inherited map remains Definition 1.3 and equations (1.7)--(1.8),
+(1.11), page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6;
+Definition 1.6 and equation (1.30), page 13; equations (1.32), (1.34), page
+14; positive Proposition 3.25 and equations (3.14)--(3.19), pages 33--34;
+equation (5.23), page 43; Proposition 5.16, page 49; equation (5.70), page 54;
+equations (5.74)--(5.80), page 55; the corrected route toward equations
+(5.81)--(5.82), page 56; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and Steps 1--5, page 62.  The auxiliary zero route uses equation
+(3.15), the initial-value clause of (3.16), and the zero-layer clause of
+(3.18), never (3.17).  The route is Lean-derived, not verbatim.
+
+This checkpoint changes no unit ball and proves no cover in dimension five or
+above.  It constructs no common family, six-field package inhabitant, paper
+solution, global Maxwellian bound, Formulae, or enumeration payload and proves
+no interval subdivision, pointwise strengthening, representative change,
+legacy reverse, aggregate-to-termwise inference, printed equation (5.81),
+complete equation (5.82), full Proposition 5.18, `B0`, or Theorem 1.  No
+further all-dimensional field deletion is justified.  The remaining
+mathematical frontier is forward construction of the common family and the
+six explicit fields; legacy-to-common projection is secondary compatibility.
+
+### Superseded checkpoint 16 record
+
 Checkpoint 16 is an exact-eight-path verified integration descending from
 clean verified predecessor
 `6ecf9b6dde2c1d1ded8c1ac8e48ff7f4a11bd3f3`.  Its scope is exactly the

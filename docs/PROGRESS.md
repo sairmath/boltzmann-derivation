@@ -20015,3 +20015,68 @@ optional exact node is a conditional `d <= 4` remainder elimination: derive
 `LatticeBallsCover d`, package six supplied fields, and call this theorem.
 That side endpoint is not an all-dimensional replacement.  A
 legacy-to-common projection is lower priority.
+
+## 2026-08-18: add the conditional six-field endpoint for `2 <= d <= 4`
+
+Checkpoint 17 is an atomic two-source reduction.  The common remainder owner
+is frozen at
+`c8cfa9251106073c8b83b35dc526a55bf76332acabcc4a267503e11e4d2aa955`
+(193 lines, 9252 bytes, five imports, four public declarations, one private
+declaration).  It appends
+`commonProposition61L1RemainderBoundAt_of_dimension_le_four`.  The global
+analytic-reduction owner is frozen at
+`7fe65f5f7e226eb0a7bec9f5e5e4a35ee918558853249b98bc9030b7dab23ec7`
+(528 lines, 28871 bytes, eleven imports, eleven public declarations, no
+private declaration).  All former declaration blocks in both files are
+byte-identical.
+
+The new package
+`CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder` contains
+exactly six fields: neutral main estimates; error-one and
+truncated-correlation AE measurability; cumulant measurability; solution
+measurability; and unit solution mass.  The forward six-to-seven theorem
+assumes `d <= 4`, derives the exact equation-(1.15) Euclidean lattice cover,
+and applies equation (6.2), the second conjunct of the supplied terminal-layer
+Proposition-6.1 estimate, at every selected context.  It constructs only the
+common `remainderL1` field.  Equation (6.1) is consumed downstream in Step 3,
+not by the remainder constructor.
+
+The conditional closed endpoint keeps the prior `hd : 2 <= d`, places
+`hd4 : d <= 4` immediately after it, and replaces only the seven-field package
+by the six-field package.  It retains the threshold before all later data,
+the `PaperBoltzmannSolution`, global equation-(1.16) Maxwellian premise,
+epsilon dependency, common family, particle/log range, real `Icc`,
+`t.toNNReal`, and `ENNReal.ofReal (Real.rpow epsilon
+(paperThetaZero d / 2))` conclusion.  The preceding all-dimensional
+seven-field capstone is byte-identical and remains available.
+
+The new direct map is equation (1.15), page 6, and equation (6.2), page 61;
+equation (6.1) joins the resulting remainder in Step 3, page 62.  The complete
+inherited map remains Definitions 1.3, 1.4, 1.6 and equations (1.7)--(1.8),
+(1.11), (1.13), (1.16), (1.18), (1.30), (1.32), (1.34), pages 5--14;
+positive Proposition 3.25 and equations (3.14)--(3.19), pages 33--34;
+equation (5.23), page 43; Proposition 5.16, page 49; equation (5.70), page
+54; equations (5.74)--(5.80), page 55; the corrected route toward
+(5.81)--(5.82), page 56; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and Steps 1--5, page 62.  The auxiliary zero route uses equation
+(3.15), the initial-value clause of (3.16), and the zero-layer clause of
+(3.18), never (3.17).
+
+The same global Maxwellian premise still has the selected-time and zero-time
+initial-density uses; neither is reversed.  The canonical truncation match is
+still only for auxiliary overridden data.  This side route constructs no
+inhabitant of the family or six-field package, no paper solution, global bound,
+Formulae, or enumeration and proves no high-dimensional cover, subdivision, pointwise
+strengthening, reverse representation, aggregate-to-termwise implication,
+printed (5.81), complete (5.82), Proposition 5.18, `B0`, or Theorem 1.
+
+Clean predecessor `feb754b...` has actual counts
+9,487/831/832/DAG 831-1768/5,264/7,417/English 16/links 16-11.  This pending
+exact-nine-path integration projects
+9,487/831/832/DAG 831-1770/5,268/7,421/English 16/links 16-11.  It changes
+only the two frozen sources, both declaration registries, and five English
+ledgers; `Boltzmann.lean` is unchanged.  No Lean or full verification,
+staging, or commit occurs during static integration.  There is no next
+all-dimensional field deletion in the current library: the mathematical
+frontier is forward construction of the common family and six supplied
+fields, while legacy-to-common projection remains secondary compatibility.
