@@ -15,6 +15,84 @@ its older example.
 ### Current checkpoint and verification status
 
 This exact-eight-path verified integration descends directly from clean
+verified predecessor `d98ea1f431d9a22f5e0f9c5876944e9cd5992e51`.  Its
+scope is exactly the modified terminal aggregate source, both declaration
+registries, and the five English ledgers; `Boltzmann.lean` is unchanged.  The
+root-owned unique full verification on this exact staged index passed with
+9,487 build jobs, 831 umbrella modules, 832 trust files, an 831-module/1,768-
+internal-edge DAG, 5,259 axiom declarations using only `Classical.choice`,
+`Quot.sound`, and `propext`, 7,412 blueprint declarations, English 16, and
+links 16 files/11 local links.  Gate 9 performed the expected skip because
+`Boltzmann/Examples.lean` is absent, and generated- and dependency-file gate
+10 was clean.
+
+The frozen source passed strict trust-zero, warnings-as-errors,
+auto-implicit-off checking, the 8,756-job focused target, direct downstream,
+API and allowed-axiom checks, trust and dependency/layer checks, hygiene, and
+independent final-byte review.  The exact-eight dirty static umbrella, trust,
+DAG, registry-count, English, documentation-link, diff, EOF, UTF-8, and NUL
+checks passed before staging.  After the unique full run, only this handoff
+was actualized and restaged; no Lean or full verification was rerun.  Only
+the permitted post-actualization umbrella, English, and documentation-link
+checks were rerun, and all three passed.
+
+#### Eight-field terminal whole-aggregate boundary
+
+`Boltzmann/Main/CommonClosedTimeTerminalAggregateBoundary.lean` is frozen at
+SHA-256
+`582af98ffa630ab536c18a4ec7edde6874ba8a424948ed79398a45160603794f`
+(197 lines, 11058 bytes, ten lexical imports, two public declarations, and no
+private declaration).  Its original ten-field theorem block is byte-
+identical.  The appended
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound_of_coreAnalyticInputs`
+changes only the positive analytic package to the committed eight-field core
+and calls the core zero-boundary theorem.
+
+The threshold remains before every later density, solution, original flow,
+paper-solution proof, epsilon, family, analytic package, terminal premise,
+particle number, and real time.  Both terminal premises stay explicit on the
+same literal context `family.context ⟨T, hT, le_rfl⟩`: the independent AE
+exact-correlation/truncated-correlation match and the whole layer-zero
+cumulant-aggregate bound.  The proof projects the neutral view from the core
+main estimates, uses only equation (3.15) and the zero-layer clause of
+equation (3.18), and separately consumes the supplied initial-law and
+original-flow representation seams.  It consumes neither equation (3.16)
+nor equation (3.17).  The truncation match is not the equation-(3.18) field.
+The displayed equivalence is used only in its `.2` direction, from the
+supplied whole aggregate bound to `ZeroTimeCorrelationBound`; no individual
+or termwise fact is inferred.
+
+Every other binder and the conclusion are unchanged: explicit
+`PaperBoltzmannSolution`; positive epsilon and its threshold inequality; all
+eight core fields; `1 <= s <= |log epsilon|`; real `t in [0,T]`; the raw
+equation-(1.18) error at `t.toNNReal`; and exponent `paperThetaZero d / 2`.
+The core requires neither deleted ten-field premise.  Downstream positive
+assembly obtains intrinsic `fA` measurability and only almost-everywhere
+solution/product finiteness, without changing a representative or proving a
+pointwise statement.
+
+The complete map is Definition 1.3 and equations (1.7)--(1.8), (1.11), page
+5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6; Definition
+1.6 and equation (1.30), page 13; equations (1.32), (1.34), page 14; the
+positive branch of Proposition 3.25 and equations (3.14)--(3.19), pages
+33--34; Proposition 5.16, page 49; Proposition 5.18 and equations
+(5.70)--(5.82), pages 54--56, only as motivation for the still-supplied whole
+aggregate; Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and
+Steps 1--5 plus the zero/positive split, page 62.  The direct zero route is
+exactly equation (3.15) plus the zero-layer clause of (3.18), with no use of
+(3.16) or (3.17).  The composition is Lean-derived, not verbatim.
+
+This checkpoint constructs neither terminal premise, family, core proof,
+solution, raw representation, density bound, nor global Maxwellian premise.
+It proves no interval subdivision, Proposition 5.18 estimate, hierarchy,
+reverse representation, Formulae reconstruction, aggregate-to-termwise
+implication, `B0`, or Theorem 1.  The next forward checkpoint migrates all
+three terminal-raw endpoints to the eight-field core; canonical and global-
+Maxwellian core capstones remain later.
+
+### Superseded checkpoint 12 record
+
+This exact-eight-path verified integration descends directly from clean
 verified predecessor `d192815980d1a9d75c039e9d30a5ffad21773f17`.  Its
 scope is exactly the modified common closed-time source, both declaration
 registries, and the five English ledgers; `Boltzmann.lean` is unchanged.  The

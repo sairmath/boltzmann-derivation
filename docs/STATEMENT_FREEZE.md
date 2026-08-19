@@ -10341,6 +10341,61 @@ verification, staging, or commit has occurred during integration.  The next
 nodes are terminal aggregate core, terminal raw and initial-density/global-
 Maxwellian companions, canonical override, and final global capstone.
 
+## Terminal whole-aggregate boundary over the eight-field core
+
+The authoritative source is
+`Boltzmann/Main/CommonClosedTimeTerminalAggregateBoundary.lean`, SHA-256
+`582af98ffa630ab536c18a4ec7edde6874ba8a424948ed79398a45160603794f`
+(197 lines, 11058 bytes, imports ten, public two, private zero).  Its original
+ten-field theorem block remains byte-identical.  Freeze this appended public
+declaration:
+
+```lean
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound_of_coreAnalyticInputs
+```
+
+Its type changes only the positive analytic package to the eight-field core.
+The fixed dimension/layer/horizon/beta/amplitude/`Cstar 14` assumptions,
+threshold dependency, later densities and flow, `PaperBoltzmannSolution`,
+positive epsilon and threshold inequality, both terminal premises, particle/
+log range, real `t in [0,T]`, `t.toNNReal`, and the raw
+`paperThetaZero d / 2` conclusion are preserved.
+
+Both terminal premises refer to the same literal terminal common context.
+The neutral view supplies equation (3.15) and the zero-layer clause of
+equation (3.18); the proof separately consumes supplied initial-law and
+original-flow representation seams and consumes neither equation (3.16) nor
+equation (3.17).  The layer-zero truncation match is the independent AE exact-
+correlation/truncated-correlation seam, not equation (3.18).  The displayed
+iff is used only in its `.2` direction, from the supplied whole aggregate
+bound to `ZeroTimeCorrelationBound`.  No termwise or individual-cumulant fact
+is inferred.
+
+The complete map is Definition 1.3 and equations (1.7)--(1.8), (1.11), page
+5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6; Definition
+1.6 and equation (1.30), page 13; equations (1.32), (1.34), page 14; positive
+Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; Proposition 5.16,
+page 49; Proposition 5.18 and equations (5.70)--(5.82), pages 54--56, only as
+motivation for the supplied aggregate; Propositions 6.1--6.3 and equations
+(6.1)--(6.5), page 61; and Steps 1--5 plus the zero/positive split, page 62.
+The direct zero use is exactly equation (3.15) plus the zero-layer clause of
+(3.18), with no use of (3.16) or (3.17).  The companion is Lean-derived.
+
+The core requires neither deleted ten-field premise.  Downstream positive
+assembly obtains intrinsic `fA` measurability and only AE solution/product
+finiteness, without changing a representative or proving a pointwise result.
+This freeze constructs neither terminal premise, family, core proof, raw
+representation, density bound, nor global Maxwellian premise and proves no
+interval subdivision, Proposition 5.18 estimate, hierarchy, reverse
+representation, Formulae, aggregate-to-termwise implication, `B0`, or
+Theorem 1.  Predecessor `d98ea1f...` has actual
+9,487/831/832/DAG 831-1768/5,258/7,411/English 16/links 16-11.  This pending
+exact-eight-path integration projects
+9,487/831/832/DAG 831-1768/5,259/7,412/English 16/links 16-11.  No full
+verification, staging, or commit has occurred.  The next checkpoint adds the
+three terminal-raw core companions; canonical and global-Maxwellian core
+capstones remain later.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

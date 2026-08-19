@@ -8513,3 +8513,40 @@ reverse representation, aggregate-to-termwise implication, Proposition 5.18,
 counts are 9,487/831/832/DAG 831-1768/5,258/7,411/16/16-11.  The next forward
 companions are terminal aggregate, terminal raw and initial-density/global-
 Maxwellian, canonical override, and the final global capstone.
+
+### Terminal whole-aggregate zero boundary over the eight-field core
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.3 and equations (1.7)--(1.8), (1.11), p. 5; Definition 1.4 and equations (1.13), (1.16), (1.18), p. 6; Definition 1.6 and equation (1.30), p. 13; equations (1.32), (1.34), p. 14; positive Proposition 3.25 and equations (3.14)--(3.19), pp. 33--34; Proposition 5.16, p. 49; Proposition 5.18 and equations (5.70)--(5.82), pp. 54--56, only as motivation for the supplied whole aggregate; Propositions 6.1--6.3 and equations (6.1)--(6.5), p. 61; Steps 1--5 and the zero/positive split, p. 62 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound_of_coreAnalyticInputs` | Eight-field companion to the terminal aggregate theorem.  It keeps a terminal AE truncation match and whole cumulant-aggregate bound on the same common context, projects the neutral view, and uses the displayed iff only in its `.2` direction from the supplied whole aggregate bound to the zero boundary before calling the core closed-time theorem. |
+
+The source is frozen at SHA-256
+`582af98ffa630ab536c18a4ec7edde6874ba8a424948ed79398a45160603794f`
+(197 lines/11058 bytes/imports ten/public two/private zero), and its original
+ten-field theorem block is byte-identical.  The companion changes only the
+analytic package from ten fields to eight.  All fixed binders, threshold
+dependency, `PaperBoltzmannSolution`, epsilon range, particle/log range, real
+closed-time interval, `t.toNNReal`, and raw `paperThetaZero d / 2` conclusion
+remain unchanged.
+
+At zero, the terminal neutral view supplies equation (3.15) and the zero-layer
+clause of equation (3.18).  The proof separately consumes the supplied
+initial-law and original-flow representation seams.  It consumes neither
+equation (3.16) nor equation (3.17).  The explicit layer-zero truncation match
+is an independent AE exact-correlation/truncated-correlation seam, not the
+equation-(3.18) field.  The displayed iff is used only in its `.2` direction,
+from the supplied whole aggregate bound to `ZeroTimeCorrelationBound`; no
+individual cumulant or termwise statement is inferred.
+
+The core reduction is Lean-derived, not verbatim.  It requires neither
+deleted ten-field premise: downstream assembly obtains intrinsic `fA`
+measurability and only AE solution/product finiteness, without a pointwise
+result or representative change.  This checkpoint constructs no terminal
+premise, family, analytic proof, raw representation, density bound, or global
+Maxwellian bound, and proves no Proposition 5.18 estimate, reverse
+representation, Formulae, aggregate-to-termwise implication, `B0`, or
+Theorem 1.  Predecessor `d98ea1f...` has actual counts
+9,487/831/832/DAG 831-1768/5,258/7,411/16/16-11; the pending exact-eight-path
+counts are 9,487/831/832/DAG 831-1768/5,259/7,412/16/16-11.  The next node is
+the three-companion terminal-raw core migration, followed later by canonical
+and global-Maxwellian core capstones.

@@ -19809,3 +19809,60 @@ implication, Proposition 5.18, `B0`, or Theorem 1.  Next migrate the terminal
 aggregate core companion, then terminal raw and initial-density/global-
 Maxwellian companions, canonical override, and final global capstone, all in
 the forward direction.
+
+## 2026-08-18: migrate the terminal whole-aggregate boundary to the core
+
+`Boltzmann/Main/CommonClosedTimeTerminalAggregateBoundary.lean` is frozen at
+SHA-256
+`582af98ffa630ab536c18a4ec7edde6874ba8a424948ed79398a45160603794f`
+(197 lines, 11058 bytes, imports ten, public two, private zero).  The original
+ten-field terminal theorem block is byte-identical.  Its appended companion
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound_of_coreAnalyticInputs`
+changes only the analytic-input type to
+`CommonPositiveTimeCoreAnalyticInputs` and calls the committed eight-field
+zero-boundary theorem.
+
+The two explicit terminal premises remain on the same literal terminal
+context: an independent AE exact-correlation/truncated-correlation seam and a
+whole layer-zero cumulant-aggregate bound.  The companion projects the
+terminal neutral view from `inputs.mainEstimates`, uses only its
+equation-(3.15) and equation-(3.18) zero-layer fields, separately consumes the
+supplied initial-law and original-flow representation seams, and uses the
+displayed equivalence only in its `.2` direction, from the supplied whole
+aggregate bound to `ZeroTimeCorrelationBound`.  It consumes
+neither equation (3.16) nor equation (3.17), and it does not identify the
+truncation seam with equation (3.18).
+
+All threshold dependencies, fixed parameters, `PaperBoltzmannSolution`,
+epsilon range, eight remaining analytic fields, particle/log cap, real
+closed-time interval, `t.toNNReal`, and raw `paperThetaZero d / 2` conclusion
+are unchanged.  The core requires neither deleted ten-field premise.
+Intrinsic `fA` measurability and only AE solution/product finiteness are
+obtained by the downstream positive assembly, with no representative change
+or pointwise conclusion.
+
+The complete map is Definition 1.3 and equations (1.7)--(1.8), (1.11), page
+5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6; Definition
+1.6 and equation (1.30), page 13; equations (1.32), (1.34), page 14; the
+positive branch of Proposition 3.25 and equations (3.14)--(3.19), pages
+33--34; Proposition 5.16, page 49; Proposition 5.18 and equations
+(5.70)--(5.82), pages 54--56, only as motivation for the supplied aggregate;
+Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5 plus
+the zero/positive split, page 62.  The direct zero route uses only equation
+(3.15) and the zero-layer clause of (3.18), not (3.16) or (3.17).  The
+composition is Lean-derived.
+
+Strict source, focused-target, direct-downstream, API, allowed-axiom,
+trust/layer/DAG, hygiene, and independent final-byte checks passed before
+integration.  Clean predecessor `d98ea1f...` has actual counts
+9,487/831/832/DAG 831-1768/5,258/7,411/English 16/links 16-11.  This pending
+exact-eight-path static integration keeps build/module/trust/DAG counts and
+projects 5,259 axiom declarations, 7,412 blueprint declarations, English 16,
+and links 16-11.  No full verification, staging, or commit has occurred.
+
+This node constructs no terminal premise, family, analytic proof, raw
+representation, density bound, or global Maxwellian bound and proves no
+interval subdivision, Proposition 5.18 estimate, hierarchy, reverse
+representation, Formulae reconstruction, aggregate-to-termwise implication,
+`B0`, or Theorem 1.  Next migrate the three terminal-raw endpoints to the
+eight-field core; canonical and global-Maxwellian core capstones remain later.
