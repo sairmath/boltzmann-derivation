@@ -12115,3 +12115,66 @@ exact-eight-path dirty static integration changes only the registries to
 5,278/7,431; `Boltzmann.lean`, module/trust counts, and the DAG are unchanged.
 The index is empty, and no integrated Lean/full verification, staging, or
 commit occurs during static integration.
+
+## 2026-08-19: closed-time core from an explicit initial equality
+
+`Boltzmann/Main/CommonClosedTimeContextFamily.lean` now appends
+`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary_of_initial_eq_of_coreAnalyticInputs`.
+The source is frozen at SHA-256
+`1b7e4ae1a580e0ffb1fa7ce47bddaa2f20176e57ea4167e4c2ef33bce022dd7f`
+(237 lines, 12430 bytes, seven imports, three public declarations, no private
+declaration).  Its two former public doc-and-declaration blocks remain
+byte-identical at SHA-256
+`f65b8a220444c3dba120badadc52314b2cbc7f3200da9b3daeb0994a573c2407`
+and
+`37c86926cd8a50bdfa5c0fad87d01712dec2fd796c40140fb90b62412a146890`.
+
+Relative to the former eight-field closed-time core theorem, the new
+signature deletes only
+`PaperBoltzmannSolution (T : Real) (fun z => f0 z) f` and supplies instead
+the exact initial equality `f 0 = (fun z => f0 z)` in the same position after
+`originalFlow`.  Every threshold, epsilon, explicit
+`ZeroTimeCorrelationBound`, common family, eight-field analytic core,
+particle/log range, real `Icc`, `t.toNNReal`, raw `correlationErrorL1`
+carrier, and `paperThetaZero d / 2` conclusion is unchanged.
+
+The positive branch is exactly the committed eight-field core route.  It
+still consumes the selected-time equation-(1.16) Maxwellian field and
+inherits equations (1.18), page 6; Definition 1.6/equation (1.30), page 13,
+without proving the displayed subdivision; equations (1.32), (1.34), page
+14; positive Proposition 3.25 and all equations (3.14)--(3.19), pages
+33--34; Proposition 5.16, page 49; Propositions 6.1--6.3/equations
+(6.1)--(6.5), page 61; and Steps 1--5, page 62.  In particular its positive
+route still includes equation (3.17).
+
+At zero, the new theorem consumes only the supplied zero boundary and the
+initial-value clause of equation (1.13), page 6, now exposed as the explicit
+equality.  It consumes neither `PaperBoltzmannSolution.collision_finite` nor
+`PaperBoltzmannSolution.characteristic_deriv`; it does not derive mass,
+measurability, or the equality from the family or its initial-law fields.
+Proposition 5.18 on pages 54--56 remains only the unconstructed paper source
+of the explicitly supplied zero boundary.
+
+This is a strict forward premise reduction, not a converse or a construction
+of a paper solution, family, zero boundary, or analytic field.  It proves no
+equation-(1.30) subdivision, representative or pointwise strengthening,
+Formulae/enumeration reconstruction, reverse representation,
+aggregate-to-termwise inference, printed (5.81), complete (5.82), full
+Proposition 5.18, `B0`, allowed parameter dependence, or Theorem 1.
+
+The downstream propagation has two independent legs: move the explicit
+initial equality through the terminal/raw/canonical closed-time chain, and
+replace the separate `PaperBoltzmannSolution.initial_eq` use in the initial
+spatial-density bridge.  Only after those legs meet can the final global
+closed capstones drop the paper-solution package.  Separately, checkpoint 22
+is the next planned fixed-scale parameter/family shell: it may construct the
+per-time common contexts from supplied data, an initial-density equality, and
+a flow-match witness, but it still constructs none of the six analytic
+fields, `f 0 = f0`, or the zero boundary.
+
+Clean predecessor `b202c21...` has actual
+9,488/832/833/DAG 832-1776/5,278/7,431/English 16/links 16-11.  This pending
+exact-eight-path dirty static integration projects only the registries to
+5,279/7,432; `Boltzmann.lean`, build/module/trust counts, and the DAG remain
+unchanged.  The index is empty, and no integrated Lean/full verification,
+staging, or commit occurs during static integration.

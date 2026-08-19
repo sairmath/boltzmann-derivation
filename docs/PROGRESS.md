@@ -20276,3 +20276,60 @@ API/blueprint counts to 5,278/7,431.  The dirty integration scope is exactly
 the source, two registries, and five English ledgers; `Boltzmann.lean` remains
 unchanged, the index stays empty, and no integrated Lean/full verification,
 staging, or commit is performed.
+
+## 2026-08-19: reduce the base closed-time solution premise to initial equality
+
+Appended
+`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary_of_initial_eq_of_coreAnalyticInputs`
+to `Boltzmann/Main/CommonClosedTimeContextFamily.lean`.  The final source is
+SHA-256
+`1b7e4ae1a580e0ffb1fa7ce47bddaa2f20176e57ea4167e4c2ef33bce022dd7f`
+(237 lines, 12430 bytes, seven imports, three public declarations, no private
+declaration).  The old ten-field and eight-field theorem blocks remain
+byte-identical at `f65b8a22...` and `37c86926...`, respectively.
+
+The new theorem is an actual premise reduction: against the existing
+eight-field closed core signature it changes only the full
+`PaperBoltzmannSolution` premise to
+`hinitial : f 0 = (fun z => f0 z)`.  Its proof changes only
+`solution.initial_eq` to `hinitial`.  Every other binder, dependency,
+threshold, explicit zero boundary, family/core input, time carrier, and raw
+conclusion remains exact.
+
+The positive branch continues through the eight-field positive consumer and
+therefore still uses the selected-time equation-(1.16) field and the full
+positive Proposition-3.25 route, equations (3.14)--(3.19), including (3.17).
+Its inherited map remains pages 6/13/14/33--34/49/61/62: equation (1.18),
+Definition 1.6/equation (1.30) as a supplied width equality, equations
+(1.32)/(1.34), Proposition 5.16, Propositions 6.1--6.3/equations
+(6.1)--(6.5), and Steps 1--5.  The zero branch reads only the supplied
+`ZeroTimeCorrelationBound` and the initial-value clause of equation (1.13).
+It does not use the paper solution's collision-finiteness or characteristic-
+derivative fields.
+
+Strict trust-zero, warnings-as-errors, auto-implicit-off compilation, the
+focused prototype, direct downstream target, allowed-axiom trio, unchanged
+832-module/1776-edge layer audit, old-block comparisons, and source hygiene
+passed before integration.  Independent final-byte review also passed.
+
+This theorem constructs no paper solution, family, initial equality, zero
+boundary, mass proof, or analytic field and proves no converse, subdivision,
+pointwise strengthening, representative change, reverse representation,
+Formulae/enumeration reconstruction, aggregate-to-termwise implication,
+printed (5.81), complete (5.82), full Proposition 5.18, `B0`, or Theorem 1.
+The family compatibility fields do not imply `hinitial`.
+
+Next, propagate the reduced premise along two independent legs: the terminal/
+raw/canonical closed-time consumers and the initial spatial-density bridge.
+After they converge, the global capstones can drop the full solution package.
+Separately, checkpoint 22 is the next planned fixed-scale parameter/family
+shell.  It can build the per-time common contexts from supplied data, an
+initial-density equality, and a flow-match witness, but it constructs none of
+the six analytic fields, `f 0 = f0`, or the zero boundary.
+
+From clean predecessor `b202c21...`, actual
+9,488/832/833/DAG 832-1776/5,278/7,431/English 16/links 16-11 projects only
+API/blueprint counts to 5,279/7,432.  The dirty scope is exactly the source,
+two registries, and five English ledgers; `Boltzmann.lean` is unchanged, the
+index remains empty, and no integrated Lean/full verification, staging, or
+commit is performed.
