@@ -8369,3 +8369,33 @@ predecessor `ad1bba4c...` has actual counts
 9,486/830/831/DAG 830-1754/5,242/7,395/16/16-11; pending exact-nine-path
 counts are 9,487/831/832/DAG 831-1765/5,245/7,398/16/16-11.  No Lean or full
 verification, staging, or commit has occurred for this checkpoint.
+
+### Common final-assembly almost-everywhere finiteness reduction
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Proposition 6.1 and equation (6.1), p. 61; the exact Step-3 remainder input on p. 62 | `Boltzmann.Estimates.commonLintegral_abs_fA_le_of_remainderL1_of_ae_solution_ne_top` | Consumes the explicit all-dimensional common remainder, solution measurability and mass control, and only almost-everywhere solution finiteness.  It does not derive that remainder from equation (6.2), strengthen finiteness pointwise, or change a representative. |
+| Equation (1.18), p. 6; equations (3.14)--(3.19), pp. 33--34; Proposition 5.16, p. 49; Propositions 6.1--6.3 and equations (6.1)--(6.5), p. 61; Steps 1--5, p. 62 | `Boltzmann.Estimates.RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1_core` | Preserves the five-term common final budget and the printed factor `2` from equation (3.19).  It derives intrinsic `fA` measurability and almost-everywhere solution and product-density finiteness, while leaving unit mass, solution measurability, the common remainder, all other analytic premises, and the Maxwellian bound explicit. |
+
+The new core differs from the old final-assembly API only by deleting the
+explicit `fA`-measurability and pointwise solution-finiteness arguments.
+Solution AE finiteness follows from the supplied measurable solution and
+unit integral.  Product-density AE finiteness follows from finite-product
+measurability and the Tonelli formula, whose integral becomes `1 ^ s`.
+Neither derivation is pointwise and neither alters a representative.  Both
+old public signatures remain byte-identical and delegate forward; the four
+private implementation declarations are not registered.
+
+The two frozen sources are
+`8fb9a15f4a4d5d498e8941850674a2855e095ce3f2320c32d6385fa777dbb6b0`
+(168 lines/7810 bytes/imports three/public three/private one) and
+`cede7226aee061373b0e822c7965df95b7f52aa4aa2ce33aafa1291eb791d34b`
+(459 lines/22349 bytes/imports twelve/public three/private three).  The
+measure-theoretic reduction is Lean-derived, not verbatim.  It proves no
+rate, epsilon threshold, absorption, representation reversal,
+aggregate-to-termwise implication, Proposition 5.18, or Theorem 1.
+
+Predecessor `c7b8d899...` has actual counts
+9,487/831/832/DAG 831-1765/5,245/7,398/16/16-11; pending exact-nine-path
+counts are 9,487/831/832/DAG 831-1768/5,247/7,400/16/16-11.  No Lean or full
+verification, staging, or commit has occurred for this checkpoint.

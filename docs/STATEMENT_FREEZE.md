@@ -10084,6 +10084,56 @@ strict, target, API, allowed-axiom, dependency/layer, hygiene, and independent
 final-byte gates passed before integration.  No Lean or full verification,
 staging, or commit has occurred in this integration phase.
 
+## Common final-assembly AE-finiteness freeze
+
+The frozen sources are
+`Boltzmann/Estimates/PageSixtyTwoCommonRemainderL1Boundary.lean`, SHA-256
+`8fb9a15f4a4d5d498e8941850674a2855e095ce3f2320c32d6385fa777dbb6b0`
+(168 lines, 7810 bytes, imports three, public three, private one), and
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalAssembly.lean`, SHA-256
+`cede7226aee061373b0e822c7965df95b7f52aa4aa2ce33aafa1291eb791d34b`
+(459 lines, 22349 bytes, imports twelve, public three, private three).  They
+freeze these new public declarations in source dependency order:
+
+```lean
+Boltzmann.Estimates.commonLintegral_abs_fA_le_of_remainderL1_of_ae_solution_ne_top
+Boltzmann.Estimates.RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1_core
+```
+
+The first declaration weakens only pointwise solution finiteness to
+almost-everywhere finiteness.  The second removes only explicit `fA`
+measurability and pointwise solution finiteness from the former final-
+assembly signature.  It obtains `fA` measurability from the formal carrier,
+solution AE finiteness from measurable unit mass, and product-density AE
+finiteness from finite-product measurability plus the exact Tonelli integral
+`1 ^ s`.  Unit mass, solution measurability, the all-dimensional common
+remainder and every other analytic premise remain explicit.  The two old
+public signatures remain byte-identical and their bodies delegate forward.
+No pointwise strengthening or representative change is frozen.
+
+The source map is equation (1.18), page 6; equations (3.14)--(3.19), pages
+33--34; Proposition 5.16, page 49; Propositions 6.1--6.3 and equations
+(6.1)--(6.5), page 61; and Steps 1--5, page 62.  The printed factor `2` in
+equation (3.19) is preserved.  The AE reduction is Lean-derived, not a
+verbatim paper claim.  The freeze proves no quantitative rate, epsilon
+threshold, absorption, reverse representation, aggregate-to-termwise
+inference, Proposition 5.18, or Theorem 1, and migrates no analytic-input
+record or closed-time capstone.
+
+Predecessor `c7b8d899...` has actual
+9,487/831/832/DAG 831-1765/5,245/7,398/English 16/links 16-11.  This pending
+exact-nine-path integration projects
+9,487/831/832/DAG 831-1768/5,247/7,400/English 16/links 16-11.  Source-local
+strict, focused-target, downstream, API, allowed-axiom, dependency/layer,
+hygiene, and independent final-byte gates passed before integration.  No
+Lean or full verification, staging, or commit has occurred in this
+integration phase.
+
+The immediate next checkpoint is the corresponding forward core in the
+common rate closure and its theorem-facing consumer.  Analytic-record
+packaging from ten fields to eight and from nine fields to seven follows
+only after that consumer path is ready.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

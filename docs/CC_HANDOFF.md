@@ -15,6 +15,71 @@ its older example.
 ### Current checkpoint and verification status
 
 This exact-nine-path verified integration descends directly from clean
+verified predecessor `c7b8d899d7c57dae7fbbd5e7602454b01dd87b0f`.  Its
+scope is exactly the two modified common source owners, both declaration
+registries, and the five English ledgers; `Boltzmann.lean` is unchanged.  The
+root-owned unique full verification on this exact staged index passed with
+9,487 build jobs, 831 umbrella modules, 832 trust files, an 831-module/1,768-
+internal-edge DAG, 5,247 axiom declarations using only `Classical.choice`,
+`Quot.sound`, and `propext`, 7,400 blueprint declarations, English 16, and
+links 16 files/11 local links.  Gate 9 performed the expected skip because
+`Boltzmann/Examples.lean` is absent, and generated- and dependency-file gate
+10 was clean.
+
+The two frozen sources passed strict trust-zero, warnings-as-errors,
+auto-implicit-off checking, three direct downstream checks, the focused
+target, external API and allowed-axiom checks, dependency/cycle and layer
+checks, hygiene, and independent final-byte review.  The exact-nine dirty
+static umbrella, trust, DAG, registry-count, English, documentation-link,
+diff, EOF, UTF-8, and NUL checks passed before staging.  After the unique full
+run, only this handoff was actualized and restaged; no Lean or full
+verification was rerun.  Only the permitted post-actualization umbrella,
+English, and documentation-link checks were rerun, and all three passed.
+
+### Common final-assembly AE-finiteness reduction
+
+`PageSixtyTwoCommonRemainderL1Boundary.lean` is frozen at SHA-256
+`8fb9a15f4a4d5d498e8941850674a2855e095ce3f2320c32d6385fa777dbb6b0`
+(168 lines, 7810 bytes, three lexical imports, three public declarations,
+and one private declaration).  Its new public theorem accepts solution
+finiteness only almost everywhere.  The old pointwise-finiteness signature
+is byte-identical and delegates forward.  The all-dimensional common
+remainder remains an explicit premise and is not derived unconditionally
+from equation (6.2).
+
+`PageSixtyTwoCommonFinalAssembly.lean` is frozen at SHA-256
+`cede7226aee061373b0e822c7965df95b7f52aa4aa2ce33aafa1291eb791d34b`
+(459 lines, 22349 bytes, twelve lexical imports, three public declarations,
+and three private declarations).  Its new core removes only explicit `fA`
+measurability and pointwise solution finiteness from the old public API.
+Intrinsic carrier measurability supplies the first; solution measurability
+and exact unit mass supply only AE finiteness.  Product-density AE finiteness
+comes from finite-product measurability and the Tonelli identity with
+integral `1 ^ s`.  No representative is changed and no pointwise statement
+is inferred.  Unit mass, solution measurability, the common remainder, all
+other measurability premises, flow match, particle cap, and Maxwellian bound
+remain explicit.  The old final signature is byte-identical and forwards
+its two stronger arguments to the shared implementation.
+
+The complete source map is equation (1.18), page 6; equations
+(3.14)--(3.19), pages 33--34; Proposition 5.16, page 49; Propositions
+6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.  The
+equation-(3.19) factor `2` is retained.  The AE reduction is Lean-derived,
+not verbatim.  It proves no rate, epsilon threshold, absorption, reverse
+representation, aggregate-to-termwise implication, Proposition 5.18, or
+Theorem 1, and it migrates no analytic-input record or closed-time capstone.
+
+The next strongest checkpoint is the corresponding forward core in the
+common rate closure and its theorem-facing consumer.  After that path is
+ready, the full analytic package can be reduced from ten fields to eight and
+the global-Maxwellian-reduced package from nine fields to seven.  The common
+family and all remaining fields are still supplied; compatibility projection
+must not replace their construction or introduce a common-to-legacy reverse
+bridge.
+
+### Superseded checkpoint 8 record
+
+This exact-nine-path verified integration descends directly from clean
 verified predecessor `ad1bba4cd80120023422cccfd38bcd7452186fee`.  Its scope
 is exactly the new source, `Boltzmann.lean`, both declaration registries, and
 the five English ledgers.  The root-owned unique full verification on this
@@ -35,7 +100,7 @@ actualized and restaged; no Lean or full verification was rerun.  Only the
 permitted post-actualization umbrella, English, and documentation-link checks
 were rerun, and all three passed.
 
-### Global Maxwellian reduction of common analytic inputs
+#### Global Maxwellian reduction of common analytic inputs
 
 `Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean`
 is frozen at SHA-256

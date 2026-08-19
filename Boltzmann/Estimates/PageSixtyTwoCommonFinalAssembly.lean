@@ -6,7 +6,10 @@ import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
 import Boltzmann.Estimates.Proposition325CommonPageSixtyTwo
 import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
 import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
+import Boltzmann.Molecule.AssociatedIntegral
 import Boltzmann.Molecule.CumulantFormula
+import Boltzmann.Statistical.GrandCanonical
+import Boltzmann.Statistical.SymmetricDensity
 
 /-!
 # Representation-neutral final page-62 assembly
@@ -35,19 +38,26 @@ boundary explicitly.  The equation-(3.19) products retain the printed factor
 `2` in `-2(d-1) Lambda_ell^2 A_ell`; the shorthand on page 62 omits that
 factor, and no stronger bridge is claimed.
 
-All analytic side conditions remain visible: first-error and truncated-
-correlation measurability, measurability of `f^A` and every nonempty cumulant,
-measurability and pointwise finiteness of the solution, its exact unit mass,
-and the Maxwellian essential-supremum bound by `ENNReal.ofReal A`.  The
-theorem removes no one of these dependencies.
+All substantive analytic side conditions remain visible: first-error and
+truncated-correlation measurability, measurability of every nonempty cumulant,
+measurability and exact unit mass of the solution, and the Maxwellian
+essential-supremum bound by `ENNReal.ofReal A`.  The minimal core obtains
+measurability of `f^A` from its Definition-3.23 formal carrier and derives
+solution finiteness only almost everywhere from measurability and unit mass.
+This Lean measure-theoretic reduction does not produce pointwise finiteness,
+change a representative, or derive the still-explicit mass premise.  The
+former public signature, including its explicit `f^A`-measurability and
+pointwise-finiteness arguments, remains as a forward compatibility wrapper.
 
-The nine lexical imports name the direct owners of every estimate, carrier,
-context, and neutral bundle used by the assembly.  This module does not call
+The twelve lexical imports name the direct owners of every estimate, carrier,
+context, neutral bundle, intrinsic `f^A` measurability field, finite-product
+measurability, and Tonelli identity used by the assembly.  This module does not call
 either finite sum negligible, prove the named budget finite, choose an
 epsilon threshold, absorb any contribution, or derive a rate.  It constructs
 no complete Formulae package, reverse representation map, enumeration
-extension, or aggregate-to-termwise implication, and proves neither
-Proposition 5.18 nor Theorem 1.
+extension, analytic-input-record or closed-time-capstone migration, or
+aggregate-to-termwise implication, and proves neither Proposition 5.18 nor
+Theorem 1.
 -/
 
 set_option autoImplicit false
@@ -156,11 +166,10 @@ noncomputable def commonFinalLayerExplicitBudget
         ((ENNReal.ofReal ctx.parameters.epsilon) ^ d *
           euclideanBallVolumeConstant d))
 
-/-- The representation-neutral five-term final-layer assembly underlying
-printed page 62.  Every measurability, finiteness, mass, and Maxwellian input
-remains explicit, and the Step-3 remainder boundary has no upper-dimensional
-restriction. -/
-theorem RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1
+/-- The shared final-assembly implementation needs measurability of `f^A`
+and solution finiteness only almost everywhere.  The Step-3 remainder
+boundary has no upper-dimensional restriction. -/
+private theorem finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1_of_ae_solution_ne_top_impl
     {ctx : MainEstimateCommonContext d}
     (estimates : RepresentationNeutralMainEstimates ctx)
     {initial : Proposition325InitialLaw d ctx.parameters}
@@ -184,7 +193,7 @@ theorem RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_expli
       ctx ctx.layerCount)
     (hmeasSolution : Measurable
       (ctx.solution (ctx.time ctx.layerCount)))
-    (hfiniteSolution : ∀ z : Boltzmann.PhasePoint d,
+    (hfiniteSolution : ∀ᵐ z : Boltzmann.PhasePoint d ∂volume,
       ctx.solution (ctx.time ctx.layerCount) z ≠ ⊤)
     (hmassSolution : (∫⁻ z : Boltzmann.PhasePoint d,
       ctx.solution (ctx.time ctx.layerCount) z ∂volume) = 1)
@@ -222,7 +231,8 @@ theorem RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_expli
           |ctx.data.fA (ctx.parameters.layerTime ctx.layerCount) z| ∂volume) ≤
         massBound := by
     simpa [massBound, oneParticleGap] using
-      commonLintegral_abs_fA_le_of_remainderL1 hremainder h61Final
+      commonLintegral_abs_fA_le_of_remainderL1_of_ae_solution_ne_top
+        hremainder h61Final
         hfiniteSolution hmeasSolution.aemeasurable hmassSolution.le
   have hsolutionMass :
       (∫⁻ z : Boltzmann.PhasePoint d,
@@ -239,9 +249,10 @@ theorem RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_expli
               |(ctx.solution (ctx.time ctx.layerCount) z).toReal| ∂volume) =
             ∫⁻ z : Boltzmann.PhasePoint d,
               ctx.solution (ctx.time ctx.layerCount) z ∂volume := by
-          refine lintegral_congr fun z ↦ ?_
+          refine lintegral_congr_ae ?_
+          filter_upwards [hfiniteSolution] with z hz
           rw [abs_of_nonneg ENNReal.toReal_nonneg,
-            ENNReal.ofReal_toReal (hfiniteSolution z)]
+            ENNReal.ofReal_toReal hz]
         _ = 1 := hmassSolution
     rw [heq]
     exact le_add_right le_rfl
@@ -322,10 +333,15 @@ theorem RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_expli
   have hproductFinite :
       ∀ᵐ z : Boltzmann.Configuration d s ∂volume,
         Boltzmann.Statistical.productDensity
-            (ctx.solution (ctx.time ctx.layerCount)) z ≠ ⊤ :=
-    Filter.Eventually.of_forall fun z ↦ by
-      unfold Boltzmann.Statistical.productDensity
-      exact ENNReal.prod_ne_top fun i _ ↦ hfiniteSolution (z i)
+            (ctx.solution (ctx.time ctx.layerCount)) z ≠ ⊤ := by
+    have hproductMeas : Measurable
+        (Boltzmann.Statistical.productDensity
+          (N := s) (ctx.solution (ctx.time ctx.layerCount))) :=
+      Boltzmann.Statistical.measurable_productDensity hmeasSolution
+    refine (ae_lt_top hproductMeas ?_).mono fun z hz ↦ hz.ne
+    rw [Boltzmann.Statistical.lintegral_productDensity hmeasSolution,
+      hmassSolution, one_pow]
+    exact ENNReal.one_ne_top
   have hbridge :=
     correlationErrorL1_le_paperCorrelationTensorGap_add_excludedOverlap
       hflow s ctx.parameters.finalTime
@@ -338,6 +354,105 @@ theorem RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_expli
       ctx.parameters.epsilon
   simpa [commonFinalLayerExplicitBudget, oneParticleGap, massBound, add_assoc]
     using hbridge.trans (add_le_add hpaperGap hoverlap)
+
+/-- The former explicit-measurability and pointwise-finiteness API delegates
+forward to the AE implementation without changing its public signature. -/
+theorem RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1
+    {ctx : MainEstimateCommonContext d}
+    (estimates : RepresentationNeutralMainEstimates ctx)
+    {initial : Proposition325InitialLaw d ctx.parameters}
+    {originalFlow : Proposition325OriginalFlowRealization d}
+    (hflow : ctx.data.MatchesOriginalFlow initial originalFlow)
+    {s : ℕ} (hs1 : 1 ≤ s)
+    (hsA : s ≤ ctx.parameters.A ctx.layerCount)
+    (hmeasErrorOne : ∀ ell : ℕ,
+      AEMeasurable (fun z : PaperConfiguration d s ↦
+        ENNReal.ofReal
+          |ctx.data.errorOne s (ctx.parameters.layerTime ell) z|) volume)
+    (hmeasTruncated : AEMeasurable
+      (ctx.data.truncatedCorrelation s ctx.parameters.finalTime) volume)
+    (hmeasFA : Measurable
+      (ctx.data.fA (ctx.parameters.layerTime ctx.layerCount)))
+    (hmeasCumulant : ∀ H : PaperLabelSubset s, H.1.Nonempty →
+      Measurable
+        (ctx.data.cumulant H.1
+          (ctx.parameters.layerTime ctx.layerCount)))
+    (hremainder : CommonProposition61L1RemainderBoundAt
+      ctx ctx.layerCount)
+    (hmeasSolution : Measurable
+      (ctx.solution (ctx.time ctx.layerCount)))
+    (hfiniteSolution : ∀ z : Boltzmann.PhasePoint d,
+      ctx.solution (ctx.time ctx.layerCount) z ≠ ⊤)
+    (hmassSolution : (∫⁻ z : Boltzmann.PhasePoint d,
+      ctx.solution (ctx.time ctx.layerCount) z ∂volume) = 1)
+    {A : ℝ}
+    (hmaxwellian : essSup (fun z : Boltzmann.PhasePoint d ↦
+      maxwellianWeight (2 * ctx.beta) z *
+        ctx.solution (ctx.time ctx.layerCount) z) volume ≤ ENNReal.ofReal A) :
+    Boltzmann.Statistical.correlationErrorL1 ctx.parameters.epsilon
+        (Boltzmann.Statistical.originalGrandCanonicalEvolution
+          originalFlow.regularity originalFlow.dimension_at_least_two
+          ctx.parameters.epsilon_positive initial.oneParticleDensity)
+        s ctx.parameters.finalTime
+        (ctx.solution (ctx.time ctx.layerCount)) ≤
+      commonFinalLayerExplicitBudget ctx s A := by
+  exact
+    finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1_of_ae_solution_ne_top_impl
+      estimates hflow hs1 hsA hmeasErrorOne hmeasTruncated hmeasFA
+      hmeasCumulant hremainder hmeasSolution
+      (Filter.Eventually.of_forall hfiniteSolution) hmassSolution hmaxwellian
+
+/-- The minimal public final assembly derives measurability of `f^A` from its
+Definition-3.23 carrier and solution finiteness almost everywhere from
+measurability and exact unit mass. -/
+theorem RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1_core
+    {ctx : MainEstimateCommonContext d}
+    (estimates : RepresentationNeutralMainEstimates ctx)
+    {initial : Proposition325InitialLaw d ctx.parameters}
+    {originalFlow : Proposition325OriginalFlowRealization d}
+    (hflow : ctx.data.MatchesOriginalFlow initial originalFlow)
+    {s : ℕ} (hs1 : 1 ≤ s)
+    (hsA : s ≤ ctx.parameters.A ctx.layerCount)
+    (hmeasErrorOne : ∀ ell : ℕ,
+      AEMeasurable (fun z : PaperConfiguration d s ↦
+        ENNReal.ofReal
+          |ctx.data.errorOne s (ctx.parameters.layerTime ell) z|) volume)
+    (hmeasTruncated : AEMeasurable
+      (ctx.data.truncatedCorrelation s ctx.parameters.finalTime) volume)
+    (hmeasCumulant : ∀ H : PaperLabelSubset s, H.1.Nonempty →
+      Measurable
+        (ctx.data.cumulant H.1
+          (ctx.parameters.layerTime ctx.layerCount)))
+    (hremainder : CommonProposition61L1RemainderBoundAt
+      ctx ctx.layerCount)
+    (hmeasSolution : Measurable
+      (ctx.solution (ctx.time ctx.layerCount)))
+    (hmassSolution : (∫⁻ z : Boltzmann.PhasePoint d,
+      ctx.solution (ctx.time ctx.layerCount) z ∂volume) = 1)
+    {A : ℝ}
+    (hmaxwellian : essSup (fun z : Boltzmann.PhasePoint d ↦
+      maxwellianWeight (2 * ctx.beta) z *
+        ctx.solution (ctx.time ctx.layerCount) z) volume ≤ ENNReal.ofReal A) :
+    Boltzmann.Statistical.correlationErrorL1 ctx.parameters.epsilon
+        (Boltzmann.Statistical.originalGrandCanonicalEvolution
+          originalFlow.regularity originalFlow.dimension_at_least_two
+          ctx.parameters.epsilon_positive initial.oneParticleDensity)
+        s ctx.parameters.finalTime
+        (ctx.solution (ctx.time ctx.layerCount)) ≤
+      commonFinalLayerExplicitBudget ctx s A := by
+  have hmeasFA : Measurable
+      (ctx.data.fA (ctx.parameters.layerTime ctx.layerCount)) :=
+    ctx.data.fA.measurable_phase _
+  have hfiniteSolution : ∀ᵐ z : Boltzmann.PhasePoint d ∂volume,
+      ctx.solution (ctx.time ctx.layerCount) z ≠ ⊤ := by
+    refine (ae_lt_top hmeasSolution ?_).mono fun z hz ↦ hz.ne
+    rw [hmassSolution]
+    exact ENNReal.one_ne_top
+  exact
+    finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1_of_ae_solution_ne_top_impl
+      estimates hflow hs1 hsA hmeasErrorOne hmeasTruncated hmeasFA
+      hmeasCumulant hremainder hmeasSolution hfiniteSolution hmassSolution
+      hmaxwellian
 
 end
 

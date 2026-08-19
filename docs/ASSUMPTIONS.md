@@ -11350,3 +11350,50 @@ exact-nine-path integration projects
 9,487/831/832/DAG 831-1765/5,245/7,398/English 16/links 16-11.  No Lean or
 full verification, staging, or commit has occurred in this integration
 phase.
+
+## 2026-08-18: almost-everywhere finiteness in the common final assembly
+
+`PageSixtyTwoCommonRemainderL1Boundary.lean` is frozen at SHA-256
+`8fb9a15f4a4d5d498e8941850674a2855e095ce3f2320c32d6385fa777dbb6b0`
+(168 lines, 7810 bytes, three lexical imports, three public declarations,
+and one private declaration).  Its new public theorem
+`Boltzmann.Estimates.commonLintegral_abs_fA_le_of_remainderL1_of_ae_solution_ne_top`
+replaces the former pointwise solution-finiteness premise by an
+almost-everywhere premise.  The old public signature is byte-identical and
+its body delegates forward by turning the pointwise hypothesis into an
+eventual one.  The all-dimensional `CommonProposition61L1RemainderBoundAt`
+remains an explicit premise; this checkpoint does not derive it from the
+dimension-sensitive conversion of equation (6.2).
+
+`PageSixtyTwoCommonFinalAssembly.lean` is frozen at SHA-256
+`cede7226aee061373b0e822c7965df95b7f52aa4aa2ce33aafa1291eb791d34b`
+(459 lines, 22349 bytes, twelve lexical imports, three public declarations,
+and three private declarations).  Relative to the existing public final
+assembly, the new
+`Boltzmann.Estimates.RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_explicitBudget_of_remainderL1_core`
+removes only explicit `fA` measurability and pointwise solution finiteness.
+It obtains the former from the intrinsic measurable-phase carrier of
+`ctx.data.fA`; solution measurability and exact unit mass imply only
+almost-everywhere finiteness.  Product-density finiteness is likewise only
+almost everywhere, from measurable finite products and the Tonelli identity
+whose integral is the supplied unit mass raised to `s`.  No representative
+is changed and no pointwise conclusion is inferred.  Unit mass, solution
+measurability, the common remainder, all error and cumulant measurability,
+the flow match, particle cap, and Maxwellian bound remain explicit.
+
+The old final-assembly signature is byte-identical; its compatibility body
+passes its explicit `fA` measurability and pointwise-finiteness arguments to
+the shared AE implementation.  The paper map remains equation (1.18), page
+6; equations (3.14)--(3.19), pages 33--34; Proposition 5.16, page 49;
+Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5,
+page 62.  The equation-(3.19) factor `2` is retained.  The AE reduction is
+Lean-derived, not a verbatim paper statement.  It supplies no rate,
+threshold, absorption, reverse representation, aggregate-to-termwise
+inference, Proposition 5.18, or Theorem 1.
+
+Clean predecessor `c7b8d899...` has actual counts
+9,487/831/832/DAG 831-1765/5,245/7,398/English 16/links 16-11.  This pending
+exact-nine-path static integration keeps the build/module/trust counts and
+projects DAG 831-1768, 5,247 axiom declarations, 7,400 blueprint
+declarations, English 16, and links 16-11.  No Lean or full verification,
+staging, or commit has occurred in this integration phase.
