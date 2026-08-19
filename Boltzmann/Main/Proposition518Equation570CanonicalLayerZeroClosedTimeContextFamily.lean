@@ -45,18 +45,27 @@ and positive-time analytic inputs therefore transport to the override.
 The first public theorem applies the legacy conditional closed-time capstone
 to that mapped family.  The second applies the representation-neutral common
 capstone to an explicitly mapped `MainEstimateCommonContext`,
-`CommonPositiveTimeContextFamily`, and `CommonPositiveTimeAnalyticInputs`.
-It reconstructs only `RepresentationNeutralMainEstimates`, never a complete
-formula package or enumeration payload.  Both public endpoints remove their
-terminal-match binder without changing the initial density, solution,
-original flow, epsilon, particle range, time interval, or paper exponent.
+`CommonPositiveTimeContextFamily`, and ten-field
+`CommonPositiveTimeAnalyticInputs`.  The third performs the same auxiliary
+override for the eight-field `CommonPositiveTimeCoreAnalyticInputs`.  It
+changes only the analytic-package type and calls the core terminal endpoint;
+all quantifiers and the raw closed-time conclusion are unchanged.  The common
+routes reconstruct only `RepresentationNeutralMainEstimates`, never a
+complete formula package or enumeration payload.  All three public endpoints
+remove their terminal-match binder without changing the initial density,
+solution, original flow, epsilon, particle range, time interval, or paper
+exponent.
 The family, its override, the zero-time and positive-time thresholds, and the
 conclusion use one unchanged epsilon.  Every positive-time field is retained;
 the two changed fields transport at positive final and layer times through
 the proved nonzero-time rewrites.  The global equation-(1.16)
 `maxwellianEssSupBound` remains an explicit premise.  It is not inferred from
-`CommonPositiveTimeAnalyticInputs.maxwellian_bound`, which controls only the
-selected positive contexts and is transported unchanged.
+the selected-context Maxwellian field in either analytic package, which
+controls only the positive contexts and is transported unchanged.  The core
+companion requires neither the deleted `fA_measurable` premise nor the deleted
+pointwise `solution_ne_top` premise.  The downstream positive assembly obtains
+intrinsic `fA` measurability and only almost-everywhere solution/product
+finiteness; it changes no representative and proves no pointwise statement.
 
 For a fixed supplied dependency package, the exact/truncated match remains
 underdetermined by `MatchesOriginalFlow`, either consumer/formula package, and
@@ -67,8 +76,11 @@ asserts no equality between those coefficients and the caller's original
 cumulants.  In the common branch, the match belongs only to the data inside
 the explicitly overridden common context and family.
 
-The module constructs no original family, analytic-input bundle, paper
-solution, or global Maxwellian bound.  It constructs no individual raw
+Apart from forward transport of a supplied ten-field or eight-field analytic
+package to the auxiliary family, the module constructs no original family,
+analytic proof, paper solution, or global Maxwellian bound.  It does not
+construct or consume the seven-field global-Maxwellian core and does not
+derive the global bound from selected positive-time data.  It constructs no individual raw
 Penrose family, locality statement, individual equation-(5.79)
 representation, relabeling naturality, legacy enumeration payload, or reverse
 representation.  The imported common terminal route constructs only the
@@ -703,6 +715,66 @@ private theorem canonicalExactLayerZeroCommonFamily_analyticInputs
       canonicalExactLayerZeroCommonContext,
       MainEstimateCommonContext.time] using inputs.maxwellian_bound t
 
+private theorem canonicalExactLayerZeroCommonFamily_coreAnalyticInputs
+    {d L : ℕ} {T : ℝ≥0} {epsilon beta Cstar14 maxwellianA : ℝ}
+    {f0 : Boltzmann.Statistical.OneParticleProbabilityDensity d}
+    {f : TimeDependentDensity d}
+    {originalFlow : Proposition325OriginalFlowRealization d}
+    {family : CommonPositiveTimeContextFamily d L T epsilon beta Cstar14
+      f0 f originalFlow}
+    (inputs : CommonPositiveTimeCoreAnalyticInputs family maxwellianA) :
+    CommonPositiveTimeCoreAnalyticInputs
+      (canonicalExactLayerZeroCommonFamily family) maxwellianA := by
+  refine
+    { mainEstimates := fun t =>
+        canonicalExactLayerZeroCommonContext_mainEstimates
+          (inputs.mainEstimates t)
+      errorOne_aemeasurable := ?_
+      truncatedCorrelation_aemeasurable := ?_
+      cumulant_measurable := ?_
+      remainderL1 := ?_
+      solution_measurable := ?_
+      solution_mass := ?_
+      maxwellian_bound := ?_ }
+  · intro t s hs1 hslog ell
+    simpa [canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext, canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant] using
+      inputs.errorOne_aemeasurable t s hs1 hslog ell
+  · intro t s hs1 hslog
+    have ht := finalTime_ne_zero (family.context t).parameters
+    simpa [canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext, canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant, ht] using
+      inputs.truncatedCorrelation_aemeasurable t s hs1 hslog
+  · intro t s hs1 hslog H hH
+    have ht : (family.context t).parameters.layerTime
+        (family.context t).layerCount ≠ 0 :=
+      finalTime_ne_zero (family.context t).parameters
+    simpa [canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext, canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant, ht] using
+      inputs.cumulant_measurable t s hs1 hslog H hH
+  · intro t
+    simpa [CommonProposition61L1RemainderBoundAt,
+      canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext, canonicalExactLayerZeroData,
+      proposition325DependenciesWithEquation570Cumulant,
+      MainEstimateCommonContext.weight,
+      MainEstimateCommonContext.exponent] using inputs.remainderL1 t
+  · intro t
+    simpa [canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext,
+      MainEstimateCommonContext.time] using inputs.solution_measurable t
+  · intro t
+    simpa [canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext,
+      MainEstimateCommonContext.time] using inputs.solution_mass t
+  · intro t
+    simpa [canonicalExactLayerZeroCommonFamily,
+      canonicalExactLayerZeroCommonContext,
+      MainEstimateCommonContext.time] using inputs.maxwellian_bound t
+
 /-- The canonical override maps a supplied representation-neutral common
 family to new data whose layer-zero exact and truncated correlations agree,
 then applies the global-Maxwellian common closed-time capstone.  It makes no
@@ -742,6 +814,49 @@ theorem
   exact hclosed f0 f originalFlow solution hmax epsilon hepsilon hepsilon_le
     (canonicalExactLayerZeroCommonFamily family)
     (canonicalExactLayerZeroCommonFamily_analyticInputs inputs)
+    (canonicalExactLayerZeroCommonFamily_match family ⟨T, hT, le_rfl⟩)
+    s hs1 hslog t ht
+
+/-- The canonical override maps a supplied representation-neutral common
+family and eight-field analytic core to auxiliary data whose layer-zero exact
+and truncated correlations agree, then applies the core global-Maxwellian
+closed-time capstone.  It makes no such claim about the caller's original
+dependency package. -/
+theorem
+    exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputs
+    (d L : ℕ) (T : ℝ≥0)
+    (beta maxwellianA Cstar14 : ℝ)
+    (hd : 2 ≤ d) (hT : 0 < T) (hL : 1 ≤ L)
+    (hTL : (T : ℝ) < (L : ℝ))
+    (hbeta : 0 < beta) (hCstar14 : 0 < Cstar14) :
+    ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
+      ∀ (f0 : Boltzmann.Statistical.OneParticleProbabilityDensity d)
+        (f : TimeDependentDensity d)
+        (originalFlow : Proposition325OriginalFlowRealization d),
+        PaperBoltzmannSolution (T : ℝ) (fun z ↦ f0 z) f →
+        maxwellianEssSupBound beta maxwellianA f (T : ℝ) →
+        ∀ (epsilon : ℝ) (hepsilon : 0 < epsilon), epsilon ≤ epsilon0 →
+          ∀ (family : CommonPositiveTimeContextFamily
+            d L T epsilon beta Cstar14 f0 f originalFlow),
+          CommonPositiveTimeCoreAnalyticInputs family maxwellianA →
+          ∀ (s : ℕ), 1 ≤ s → (s : ℝ) ≤ |Real.log epsilon| →
+            ∀ t : ℝ, t ∈ Set.Icc (0 : ℝ) (T : ℝ) →
+              Boltzmann.Statistical.correlationErrorL1 epsilon
+                  (Boltzmann.Statistical.originalGrandCanonicalEvolution
+                    originalFlow.regularity
+                    originalFlow.dimension_at_least_two hepsilon f0)
+                  s t.toNNReal (f t) ≤
+                ENNReal.ofReal
+                  (Real.rpow epsilon (paperThetaZero d / 2)) := by
+  obtain ⟨epsilon0, hepsilon0, hclosed⟩ :=
+    exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputs
+      d L T beta maxwellianA Cstar14 hd hT hL hTL hbeta hCstar14
+  refine ⟨epsilon0, hepsilon0, ?_⟩
+  intro f0 f originalFlow solution hmax epsilon hepsilon hepsilon_le family
+    inputs s hs1 hslog t ht
+  exact hclosed f0 f originalFlow solution hmax epsilon hepsilon hepsilon_le
+    (canonicalExactLayerZeroCommonFamily family)
+    (canonicalExactLayerZeroCommonFamily_coreAnalyticInputs inputs)
     (canonicalExactLayerZeroCommonFamily_match family ⟨T, hT, le_rfl⟩)
     s hs1 hslog t ht
 

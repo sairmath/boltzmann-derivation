@@ -14,6 +14,83 @@ its older example.
 
 ### Current checkpoint and verification status
 
+Checkpoint 15 is an exact-eight-path verified integration descending from
+clean verified predecessor
+`3f4477625e12396dbbef8e922e17b268f1b06203`.  Its scope is exactly the
+modified canonical-override source, both declaration registries, and the five
+English ledgers; `Boltzmann.lean` is unchanged.  The root-owned unique full
+verification on this exact staged index passed with 9,487 build jobs, 831
+umbrella modules, 832 trust files, an 831-module/1,768-internal-edge DAG,
+5,263 axiom declarations using only `Classical.choice`, `Quot.sound`, and
+`propext`, 7,416 blueprint declarations, English 16, and links 16 files/11
+local links.  Gate 9 performed the expected skip because
+`Boltzmann/Examples.lean` is absent, and generated- and dependency-file gate
+10 was clean.
+
+The frozen source passed strict trust-zero, warnings-as-errors,
+auto-implicit-off compilation, focused target and direct downstream checks,
+API and exact allowed-trio review, the 832-file trust audit, the
+831-module/1,768-edge dependency/layer audit, hygiene, and independent
+final-byte review.  On the complete exact-eight working tree, the non-Lean
+dirty static checks passed with umbrella 831, trust 832, DAG 831-1768, axiom
+registry 5,263, blueprint 7,416, English 16, links 16 files/11 local links,
+and clean diff, EOF, UTF-8, and NUL checks before staging.  After the unique
+full run, only this handoff was actualized and restaged; no Lean or full
+verification was rerun.  Only the permitted post-actualization umbrella,
+English, and documentation-link checks were rerun, and all three passed.
+
+#### Canonical auxiliary override over the eight-field core
+
+`Boltzmann/Main/Proposition518Equation570CanonicalLayerZeroClosedTimeContextFamily.lean`
+is frozen at SHA-256
+`7982b81da15b3e7691121b86b2cfb59031d4461b795837d3bcb92df3a10adce5`
+(866 lines, 43598 bytes, three lexical imports, three public declarations,
+and twenty-seven private declarations).  Its original two public theorem
+blocks are byte-identical.  One private mapper and one public tail companion
+are new.  The public theorem changes only the ten-field positive analytic
+package to `CommonPositiveTimeCoreAnalyticInputs`; all fixed binders,
+threshold dependencies, epsilon and particle/log ranges, real closed-time
+interval, `t.toNNReal`, and raw `paperThetaZero d / 2` conclusion remain
+unchanged.
+
+The private mapper transports exactly the eight core fields to the canonical
+auxiliary family.  Every positive context retains the supplied
+Proposition-3.25 branch and equations (3.14)--(3.19).  At zero the downstream
+raw construction consumes equation (3.15), the initial-value clause of
+equation (3.16), and the zero-layer clause of equation (3.18), never equation
+(3.17).  The resulting `Proposition325LayerZeroTruncationMatch` belongs only
+to the overridden auxiliary data.  The theorem proves no truncation match
+for the caller's original dependency package.
+
+The global equation-(1.16) `maxwellianEssSupBound` remains an explicit
+premise.  It is not inferred from the selected-positive-time Maxwellian field
+in the core.  The deleted explicit `fA` measurability and pointwise
+solution-finiteness fields are not recovered: downstream assembly obtains
+intrinsic `fA` measurability and only AE solution/product finiteness, changes
+no representative, and proves no pointwise statement.  This checkpoint does
+not consume or construct the seven-field global-Maxwellian core.
+
+The complete map is Definition 1.3 and equations (1.7)--(1.8), (1.11), page
+5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6; Definition
+1.6 and equation (1.30), page 13; equations (1.32), (1.34), page 14;
+Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; equation (5.23),
+page 43; Proposition 5.16, page 49; equation (5.70), page 54; equations
+(5.74)--(5.80), page 55; the corrected route toward equations
+(5.81)--(5.82), page 56; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and Steps 1--5, page 62.  The override and threshold are
+Lean-derived, not verbatim.
+
+The checkpoint constructs no original family, analytic proof, paper
+solution, global Maxwellian bound, or seven-field package and proves no
+interval subdivision, printed equation (5.81), complete equation (5.82),
+full Proposition 5.18, reverse representation, aggregate-to-termwise
+implication, `B0`, or Theorem 1.  The next exact forward node is the final
+global-seven-field capstone in
+`CommonPositiveTimeGlobalMaxwellianAnalyticReduction`; no common-to-legacy
+reverse bridge is planned.
+
+### Superseded checkpoint 14 record
+
 This exact-eight-path verified integration descends directly from clean
 verified predecessor `4cbaa4cc2181c67ff71f407976da0d2d6c0b66f1`.  Its
 scope is exactly the modified terminal-raw source, both declaration

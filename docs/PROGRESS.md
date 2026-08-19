@@ -19927,3 +19927,44 @@ complete equation (5.82), Proposition 5.18, reverse representation,
 Formulae, aggregate-to-termwise implication, `B0`, or Theorem 1.  Next add
 the canonical auxiliary-override core companion without claiming truncation
 for the original data; the final global-seven-field capstone then remains.
+
+## 2026-08-18: canonical auxiliary override over the eight-field core
+
+The canonical closed-time owner is frozen at
+`7982b81da15b3e7691121b86b2cfb59031d4461b795837d3bcb92df3a10adce5`
+(866 lines, 43598 bytes, imports three, public three, private twenty-seven).
+Both former public theorem blocks are byte-identical.  The new public theorem
+appends `_of_coreAnalyticInputs` and changes only the ten-field positive
+analytic input to the eight-field core; all other binders, threshold
+dependencies, epsilon, particle/log, real-Icc, `t.toNNReal`, and exponent
+data remain exact.
+
+One new private mapper transports the eight core fields to the canonical
+auxiliary family.  Positive contexts retain the supplied Proposition-3.25
+branch, equations (3.14)--(3.19).  The auxiliary zero path consumes equation
+(3.15), the initial-value clause of (3.16) in the raw construction, and the
+zero-layer clause of (3.18), never (3.17).  Its truncation match belongs only
+to the overridden data and is not a theorem about the caller's original
+data.  The proof then calls the third checkpoint-14 core endpoint.
+
+The supplied global equation-(1.16) Maxwellian bound remains independent of
+the selected-time Maxwellian field.  The core route is AE-minimal: intrinsic
+`fA` measurability and only AE solution/product finiteness are obtained
+downstream, with no representative or pointwise strengthening.  It neither
+constructs nor consumes the seven-field global package.
+
+The complete map remains pages 5, 6, 13, 14, 33--34, 43, 49, 54--56, 61,
+and 62: Definitions 1.3, 1.4, 1.6; equations (1.7)--(1.8), (1.11), (1.13),
+(1.16), (1.18), (1.30), (1.32), (1.34), (3.14)--(3.19), (5.23), (5.70),
+(5.74)--(5.80), the corrected route toward (5.81)--(5.82), Propositions 5.16
+and 6.1--6.3, equations (6.1)--(6.5), and Steps 1--5.  The composition is
+Lean-derived.  It proves no interval subdivision, full Proposition 5.18,
+reverse representation, aggregate-to-termwise implication, `B0`, or Theorem
+1.
+
+Clean predecessor `3f44776...` records
+9,487/831/832/DAG 831-1768/5,262/7,415/English 16/links 16-11.  Pending static
+counts are 9,487/831/832/DAG 831-1768/5,263/7,416/English 16/links 16-11.
+No Lean or full verification, staging, or commit occurred during integration.
+Next add the final global-seven-field capstone in
+`CommonPositiveTimeGlobalMaxwellianAnalyticReduction`, forward only.

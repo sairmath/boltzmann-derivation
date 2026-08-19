@@ -8601,3 +8601,31 @@ aggregate-to-termwise implication, `B0`, or Theorem 1.  Predecessor
 counts are 9,487/831/832/DAG 831-1768/5,262/7,415/16/16-11.  Next comes the
 canonical auxiliary-override core companion, which does not prove
 truncation for the original data, and then the global-seven-field capstone.
+
+### Canonical auxiliary zero-layer override over the eight-field core
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.3 and equations (1.7)--(1.8), (1.11), p. 5; Definition 1.4 and equations (1.13), (1.16), (1.18), p. 6; Definition 1.6 and equation (1.30), p. 13; equations (1.32), (1.34), p. 14; positive Proposition 3.25 and equations (3.14)--(3.19), pp. 33--34; equation (5.23), p. 43; Proposition 5.16, p. 49; equation (5.70), p. 54; equations (5.74)--(5.80), p. 55; corrected route toward (5.81)--(5.82), p. 56; Propositions 6.1--6.3 and equations (6.1)--(6.5), p. 61; Steps 1--5, p. 62 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputs` | Changes only the positive analytic package from ten fields to the eight-field core.  It maps that core to an auxiliary canonical family, obtains a truncation match only for the auxiliary terminal data, and calls the committed core terminal endpoint.  The global Maxwellian premise, solution, family, threshold order, epsilon/particle/time ranges, and raw conclusion are unchanged. |
+
+The source is frozen at SHA-256
+`7982b81da15b3e7691121b86b2cfb59031d4461b795837d3bcb92df3a10adce5`
+(866 lines/43598 bytes/imports three/public three/private twenty-seven).
+Its two old public theorem blocks are byte-identical.  The new private mapper
+transports exactly the eight core fields.  Positive contexts retain equations
+(3.14)--(3.19); the auxiliary zero route consumes equation (3.15), the
+initial-value clause of (3.16), and the zero-layer clause of (3.18), not
+(3.17).  No truncation theorem is obtained for the original data.
+
+The selected-time Maxwellian field does not imply the still-explicit global
+equation-(1.16) bound.  The AE-minimal positive assembly supplies intrinsic
+`fA` measurability and only AE solution/product finiteness; it changes no
+representative and proves no pointwise fact.  The theorem consumes no
+seven-field global package and proves no interval subdivision, printed
+(5.81), complete (5.82), Proposition 5.18, reverse representation,
+aggregate-to-termwise implication, `B0`, or Theorem 1.  Predecessor
+`3f44776...` has actual counts
+9,487/831/832/DAG 831-1768/5,262/7,415/16/16-11; pending counts are
+9,487/831/832/DAG 831-1768/5,263/7,416/16/16-11.  The next exact node is the
+final global-seven-field capstone in
+`CommonPositiveTimeGlobalMaxwellianAnalyticReduction`.
