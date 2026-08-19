@@ -22431,3 +22431,60 @@ no proved statement discharges.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## The two cluster bond graphs are the same graph, and the collision bound
+
+### Proved
+
+Two boundary lemmas in the molecule layer: the lower boundary collision of a
+post-deletion bond has the deleted cluster of the bond's first oriented edge,
+and the upper one has that of its last oriented edge.  Both are the observation
+that every edge at a collision carries that collision's cluster, applied to the
+boundary slot the collision sits in.
+
+With the lower one, the bond membership dictionary: a bond belongs to an exact
+cluster exactly when it lies in the corresponding component of the global
+`C`-skeleton bond multigraph.  The chain is the bond's component is its lower
+collision's component, components of collisions are their `C`-skeleton
+clusters, and `C`-skeleton clusters agree exactly when the deleted clusters do.
+The edge equivalence then falls out as a change of predicate on a subtype, in
+the same way the vertex equivalence did.
+
+Then the endpoint compatibility: the vertex and edge equivalences carry the
+endpoints of the exact cluster's bond multigraph to the endpoints of the
+component subgraph.  The retraction used to build the component subgraph's
+endpoints is the identity here because the bond lies in the component.  These
+three assemble into a carrier-exact multigraph isomorphism, so the recollision
+number of an exact cluster is exactly the circuit rank of the corresponding
+component subgraph -- every component is named by one of its collisions, and
+that collision's own deleted cluster is the cluster in question.
+
+Hence the hypothesis of the molecule layer's collision bound is discharged by
+Definition 5.7's own per-cluster recollision bound: for a labeled molecule
+satisfying `Definition57ExactEveryClusterWithinBounds`, the number of
+collisions is at most the number of particle lines times `1 + Gamma`.
+
+The hypothesis has not been removed; it has been replaced by a more primitive
+one, and one the paper already imposes rather than one invented here.
+
+### Correcting an earlier claim
+
+The previous entry said the identification would need an isomorphism notion
+the `Combinatorics` layer did not have.  That was wrong: the layer already has
+`FiniteUndirectedMultigraphIso` with circuit-rank invariance, and a sibling
+module already compares the exact cluster bond multigraph with the generic
+deleted-cluster one.  Two boundary-choice lemmas written here duplicated that
+module exactly, name for name, and were deleted in favour of it; the earlier
+grep that missed it was malformed.
+
+### What this does not do
+
+It bounds collisions and nothing else.  The four remaining raw counts are not
+bounded, so no fibre is finite yet, no enumeration is fibrewise, and
+`MainEstimateContext` is still uninhabited -- everything over it remains
+vacuous.  Nothing claims Proposition 7.2 or any part of it.
+
+The rank identified here is the circuit rank of the `C`-skeleton bond
+multigraph's component subgraph, which is the paper's recollision number for
+that cluster.  It is not the recollision number of a development, and no claim
+is made about the two agreeing.
