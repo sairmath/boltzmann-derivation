@@ -22488,3 +22488,61 @@ The rank identified here is the circuit rank of the `C`-skeleton bond
 multigraph's component subgraph, which is the paper's recollision number for
 that cluster.  It is not the recollision number of a development, and no claim
 is made about the two agreeing.
+
+## Correcting the previous entry: the fibres were already finite
+
+### What I got wrong
+
+The previous entry said the collision bound left everything downstream blocked
+-- "the four remaining raw counts are not bounded, so no fibre is finite yet,
+no enumeration is fibrewise, and `MainEstimateContext` is still uninhabited".
+The first two clauses were false when I wrote them.
+
+`Remark513Equation532Definition57GlobalCollisionBound.lean` already proves a
+global collision bound `p * (Lambda + Gamma)` by an independent route: a
+bottom-branch equivalence bounds the retained collisions of each exact cluster
+by its particle number plus its recollision number, and the clusters are
+indexed by particle lines.  With it,
+`Remark513Equation532Definition511FiniteSummability.lean` already proves that
+every fixed-particle-count fibre of the Definition-5.11 error quotient is
+finite, that the whole quotient is finite, and that equation (5.32)'s outer
+class sum is summable.
+
+So the previous cycle's bound did not unblock anything.  I had walked the
+dependency chain upwards from the molecule layer without checking whether its
+upper end was already closed.
+
+### What the previous cycle is actually worth
+
+Two things, neither of which is an unblock.
+
+The identification of the paper's per-cluster recollision number with the
+circuit rank of a component subgraph of the *global* `C`-skeleton bond
+multigraph.  The pre-existing bridge compares the exact cluster bond
+multigraph with the generic deleted-cluster one; it does not reach the global
+graph.
+
+And a sharper constant: this cycle records
+`collisionAtoms_card_le_of_definition57ExactEveryClusterWithinBounds`, giving
+`lineCount * (1 + Gamma)` where the existing route gives `p * (Lambda +
+Gamma)` -- `Lambda` replaced by `1`.  Nothing downstream needs the sharper
+constant, so this is recorded and not wired in.
+
+### Where the frontier actually is
+
+`MainEstimateContext` needs a `Proposition325ClassEnumerations`: an explicit
+`FiniteEnumeration` -- a `card` together with an `Fin card ≃ alpha` -- for
+each of the five Definition 3.20 class families, at every layer.  Those
+families are quotients by `MoleculeData.IsFRepresentative` and its four
+siblings, in the molecule layer.  The finiteness that exists is for
+`Definition511FError`, a different quotient in the hard-sphere layer.  Whether
+those two are related is not established here and is not assumed.
+
+This paragraph is a reading of the definitions, not a result.
+
+### What this cycle did not do
+
+It did not build any enumeration, did not relate the Definition 3.20 families
+to the Definition 5.11 ones, and did not inhabit `MainEstimateContext`.
+Everything over `MainEstimateContext` remains vacuous.  Proposition 7.2 is
+still not claimed.
