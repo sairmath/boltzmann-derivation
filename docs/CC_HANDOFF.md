@@ -14,12 +14,12 @@ its older example.
 
 ### Current checkpoint and verification status
 
-Checkpoint 22 is a pending exact-ten-path dirty static integration from clean
+Checkpoint 22 is an exact-ten-path verified inherited integration from clean
 verified predecessor
-`2b1301d8f31468547091ec00544c761faf146edd`.  Its exact scope is the two new
+`2b1301d8f31468547091ec00544c761faf146edd`, committed at
+`d62cad47d5c802d550442d3b59ca832bb84ff406`.  Its exact scope is the two new
 construction owners, generated umbrella, both declaration registries, and
-five English ledgers.  The index is empty.  No integrated Lean/full
-verification, staging, or commit has been performed for this checkpoint.
+five English ledgers.
 
 Freeze
 `Boltzmann/Molecule/Proposition325ParameterConstruction.lean` at SHA-256
@@ -64,14 +64,16 @@ route-specific initial, zero, or terminal premises.
 Both sources passed strict trust-zero, warnings-as-errors,
 auto-implicit-off compilation, focused target and direct-downstream checks,
 exact API and allowed-axiom-trio probes, trust/dependency checks, and hygiene.
-Independent final-byte review passed.  On the exact-ten dirty tree, all
-authorized non-Lean static checks passed: generated umbrella 834, trust files
-835, dependency DAG 834 modules/1779 internal edges, axiom-registry count
-5283, blueprint count 7436, English 16, documentation links 16 files/11 local
-links, exact scope, diff, EOF, UTF-8, and NUL hygiene.  Predecessor actual
-9,488/832/833/DAG 832-1776/5,279/7,432/English 16/links 16-11 therefore
-projects to 9,490/834/835/DAG 834-1779/5,283/7,436/English 16/links 16-11;
-the build-job count remains pending a later root-owned full verification.
+Independent final-byte review passed.  The unique full verification passed
+with 9,490 build jobs, generated umbrella 834, trust files 835, dependency
+DAG 834 modules/1779 internal edges, 5,283 axiom-registry declarations using
+only `Classical.choice`, `Quot.sound`, and `propext`, blueprint count 7,436,
+English 16, and documentation links 16 files/11 local links.  Gate 9 performed
+the expected skip because `Boltzmann/Examples.lean` is absent, and generated-
+and dependency-file gate 10 was clean.  After the unique full run, only this
+handoff was actualized and restaged; no Lean or full verification was rerun.
+Only the permitted post-actualization umbrella, English, and
+documentation-link checks were rerun, and all three passed.
 
 ### Superseded checkpoint 21 record
 
