@@ -1,4 +1,5 @@
 import Mathlib.Algebra.BigOperators.Ring.Finset
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Boltzmann.Combinatorics.FiniteMultigraph
 
 /-!
@@ -427,6 +428,58 @@ theorem circuitRank_le_card_edge (G : FiniteUndirectedMultigraph Vertex Edge) :
     exact_mod_cast G.card_component_le_card_vertex
   simp only [circuitRank]
   omega
+
+/-! ## The handshake count -/
+
+/-- The vertices incident to one edge. -/
+def incidentVertices (G : FiniteUndirectedMultigraph Vertex Edge)
+    (edge : Edge) : Finset Vertex := by
+  classical
+  exact Finset.univ.filter fun vertex => vertex ∈ G.endpoints edge
+
+/-- The edges incident to one vertex. -/
+def incidentEdges (G : FiniteUndirectedMultigraph Vertex Edge)
+    (vertex : Vertex) : Finset Edge := by
+  classical
+  exact Finset.univ.filter fun edge => vertex ∈ G.endpoints edge
+
+/-- A non-loop edge has exactly two incident vertices. -/
+theorem card_incidentVertices (G : FiniteUndirectedMultigraph Vertex Edge)
+    {edge : Edge} (hloop : ¬ (G.endpoints edge).IsDiag) :
+    (G.incidentVertices edge).card = 2 := by
+  classical
+  obtain ⟨first, second, hpair⟩ := G.exists_endpoint_pair edge
+  have hne : first ≠ second := by
+    intro hEq
+    exact hloop (by rw [hpair, hEq]; exact Sym2.mk_isDiag_iff.mpr rfl)
+  have hset : G.incidentVertices edge = {first, second} := by
+    ext vertex
+    simp only [incidentVertices, Finset.mem_filter, Finset.mem_univ, true_and,
+      hpair, Sym2.mem_iff, Finset.mem_insert, Finset.mem_singleton]
+  rw [hset, Finset.card_pair hne]
+
+/-- **The handshake count.**
+
+In a multigraph without loops the incidences number twice the edges. -/
+theorem sum_card_incidentEdges (G : FiniteUndirectedMultigraph Vertex Edge)
+    (hloop : ∀ edge : Edge, ¬ (G.endpoints edge).IsDiag) :
+    (∑ vertex : Vertex, (G.incidentEdges vertex).card) =
+      2 * Fintype.card Edge := by
+  classical
+  have hleft : ∀ vertex : Vertex, (G.incidentEdges vertex).card =
+      ∑ edge : Edge, if vertex ∈ G.endpoints edge then 1 else 0 := by
+    intro vertex
+    rw [Finset.sum_boole]
+    rfl
+  have hright : ∀ edge : Edge, (G.incidentVertices edge).card =
+      ∑ vertex : Vertex, if vertex ∈ G.endpoints edge then 1 else 0 := by
+    intro edge
+    rw [Finset.sum_boole]
+    rfl
+  rw [Finset.sum_congr rfl fun vertex _ => hleft vertex, Finset.sum_comm]
+  rw [← Finset.sum_congr rfl fun edge _ => hright edge]
+  rw [Finset.sum_congr rfl fun edge _ => G.card_incidentVertices (hloop edge),
+    Finset.sum_const, Finset.card_univ, smul_eq_mul, Nat.mul_comm]
 
 end
 
