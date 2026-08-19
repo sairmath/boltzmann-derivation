@@ -5708,3 +5708,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.mem_layerClusterLines_layerClusterOf
 #print axioms Boltzmann.Molecule.covered_of_hasLayerCAtom
 #print axioms Boltzmann.Molecule.card_le_card_layerClusterFinset_mul
+#print axioms Boltzmann.Molecule.MoleculeData.LineMeetsAtMostOneLayerComponent
+#print axioms Boltzmann.Molecule.card_layerComponent_le_card_linesCrossingAt

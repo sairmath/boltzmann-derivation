@@ -173,4 +173,45 @@ theorem card_le_card_layerClusterFinset_mul (h : data.WellFormed)
     (fun cluster _ => hcap cluster)
     (covered_of_hasLayerCAtom h layer lines hlines)
 
+/-! ## Counting the components of a layer -/
+
+/-- A line meets at most one component of the layer.
+
+This is stated rather than proved, and it is the single structural fact the
+component count below needs.  It is not automatic: `LayerComponent` is a
+component of the *bond* graph on the layer's atoms, while a particle line may
+carry several atoms, and nothing in `BondComponent` makes the atoms of one line
+bond-connected.  Whether the development's `WellFormed` conditions force it is a
+separate question, not settled here. -/
+def MoleculeData.LineMeetsAtMostOneLayerComponent (data : MoleculeData)
+    (layer : AtomLayer data.layers.bounds) : Prop :=
+  ∀ (line : data.incidence.Line) (first second : data.LayerComponent layer),
+    data.LineMeetsLayerComponent layer first line →
+    data.LineMeetsLayerComponent layer second line → first = second
+
+/-- **The component count of a layer.**
+
+Definition 3.20(1b) says every component of the layer is met by some line
+crossing that layer.  With the uniqueness above, choosing such a line is
+injective, so there are at most as many components as crossing lines -- and
+Definition 3.20(1a) bounds the crossing lines by `particleCap`.
+
+This is the step the source states as "each component must contain a root
+particle line, and there are `s_ell' <= A_ell'` of them". -/
+theorem card_layerComponent_le_card_linesCrossingAt
+    (layer : AtomLayer data.layers.bounds)
+    (hmeets : ∀ component : data.LayerComponent layer,
+      ∃ rootLine ∈ data.layers.linesCrossingAt layer,
+        data.LineMeetsLayerComponent layer component rootLine)
+    (huniq : data.LineMeetsAtMostOneLayerComponent layer) :
+    Fintype.card (data.LayerComponent layer) ≤
+      (data.layers.linesCrossingAt layer).card := by
+  classical
+  choose rootLine hmem hmeet using hmeets
+  rw [← Finset.card_univ]
+  refine Finset.card_le_card_of_injOn rootLine (fun c _ => hmem c) ?_
+  intro first _ second _ hEq
+  exact huniq (rootLine first) first second (hmeet first)
+    (by rw [hEq]; exact hmeet second)
+
 end Boltzmann.Molecule

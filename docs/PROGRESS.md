@@ -20609,3 +20609,34 @@ one clause: that the lines of a layer do carry `C`-atoms of that layer, and that
 components number at most `particleCap` because each contains a root line, which
 is Definition 3.20(1b)'s content.  Neither is done here, and nothing yet bounds
 `atomCount`.
+
+## Counting the components of a layer
+
+Definition 3.20(1b) already says every component of a layer is met by some line
+crossing that layer.  Turning that into a count needs one more fact, and the
+count is now proved from it: choosing a crossing line for each component is
+injective, so there are at most as many components as crossing lines, which
+Definition 3.20(1a) bounds by `particleCap`.  This is the source's "each
+component must contain a root particle line, and there are `s_ell' <= A_ell'` of
+them".
+
+### The one fact that is assumed, and why
+
+That a line meets at most one component is a hypothesis, not a theorem here, and
+it is not a technicality.  `LayerComponent` is a component of the *bond* graph on
+the layer's atoms, while a particle line may carry several atoms, and nothing in
+`BondComponent` makes the atoms of a single line bond-connected.  So the
+uniqueness could fail for the development's definitions as they stand.
+
+Whether the `WellFormed` conditions force it is a separate question and is not
+settled here.  It is isolated as a named predicate so that a caller must supply
+it explicitly and so that proving it later is a single, well-posed target.
+
+### Where Part 1 stands
+
+Three of its four steps are now available: the multiplicative arithmetic, the
+covering reduced to a primitive condition, and the component count conditional
+on the uniqueness above.  What is still missing is the passage from lines to
+`atomCount`, which is what fibre finiteness actually needs, and the two
+structural facts named here and in the previous increment.  Nothing yet claims
+Proposition 7.2.
