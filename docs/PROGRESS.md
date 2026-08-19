@@ -19763,3 +19763,49 @@ or Theorem 1.  The next sequence adds closed-time core companions in forward
 dependency order: zero boundary, terminal aggregate/raw, canonical override,
 then the global capstone.  It must not introduce a common-to-legacy reverse
 bridge.
+
+## 2026-08-18: migrate the explicit-zero closed-time theorem to the core
+
+`Boltzmann/Main/CommonClosedTimeContextFamily.lean` is frozen at SHA-256
+`1e053201197521093a720e83d16c09f09c53d7f33ef7c909b2613ebc41d47579`
+(173 lines, 8806 bytes, imports seven, public two, private zero).  The original
+ten-field closed-time theorem block is byte-identical.  Its new companion
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary_of_coreAnalyticInputs`
+changes only the analytic-input type to the eight-field positive-time core and
+calls the committed core theorem on nonzero times.
+
+The fixed dimension/layer/horizon/beta/amplitude/`Cstar 14` assumptions,
+threshold dependency, later `f0`, solution, original flow, explicit
+`PaperBoltzmannSolution`, positive epsilon and threshold inequality,
+`ZeroTimeCorrelationBound`, supplied family, particle/log range, real
+`t in [0,T]`, `t.toNNReal`, and raw `paperThetaZero d / 2` conclusion are
+unchanged.  The new positive branch uses downstream intrinsic `fA`
+measurability and only-AE solution/product finiteness.  It changes no
+representative and proves no pointwise statement.  The zero branch remains
+the same explicit boundary plus paper initial-condition proof.
+
+The complete map is Definition 1.3 and equations (1.7)--(1.8), (1.11), page
+5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6; Definition
+1.6 and equation (1.30), page 13; equations (1.32), (1.34), page 14;
+Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; Proposition
+5.16, page 49; Proposition 5.18, pages 54--56, only as the unconstructed
+source of the still-explicit zero boundary; Propositions 6.1--6.3 and
+equations (6.1)--(6.5), page 61; and positive Steps 1--5 plus the zero/
+positive split, page 62.  The interface migration is Lean-derived.
+
+Source strict checking, the focused target, direct downstream, API/allowed-
+axiom, trust/layer/DAG, hygiene, and independent final-byte review passed
+before integration.  Clean predecessor
+`d192815980d1a9d75c039e9d30a5ffad21773f17` has actual counts
+9,487/831/832/DAG 831-1768/5,257/7,410/English 16/links 16-11.  This pending
+exact-eight-path static integration keeps build/module/trust/DAG counts and
+projects 5,258 axiom declarations, 7,411 blueprint declarations, English 16,
+and links 16-11.  No Lean or full verification, staging, or commit has
+occurred during integration.
+
+This node constructs no later object or proof and establishes no interval
+subdivision, hierarchy, reverse representation, aggregate-to-termwise
+implication, Proposition 5.18, `B0`, or Theorem 1.  Next migrate the terminal
+aggregate core companion, then terminal raw and initial-density/global-
+Maxwellian companions, canonical override, and final global capstone, all in
+the forward direction.
