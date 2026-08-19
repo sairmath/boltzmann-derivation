@@ -11733,3 +11733,56 @@ and 7,415.  No full verification, staging, or commit has occurred.  The next
 forward node is the canonical auxiliary-override core companion, which does
 not prove a truncation match for the caller's original data; the final
 global-seven-field capstone follows later.
+
+## 2026-08-18: canonical auxiliary override over the eight-field core
+
+`Boltzmann/Main/Proposition518Equation570CanonicalLayerZeroClosedTimeContextFamily.lean`
+is frozen at SHA-256
+`7982b81da15b3e7691121b86b2cfb59031d4461b795837d3bcb92df3a10adce5`
+(866 lines, 43598 bytes, three lexical imports, three public declarations,
+and twenty-seven private declarations).  Its two former public theorem blocks
+are byte-identical.  The appended
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputs`
+changes only the supplied analytic package from ten fields to
+`CommonPositiveTimeCoreAnalyticInputs`; every fixed binder, threshold,
+epsilon dependency, particle/log range, raw real-Icc conclusion,
+`t.toNNReal`, and `paperThetaZero d / 2` is unchanged.
+
+The new private mapper transports exactly the eight core fields to the
+canonical auxiliary family.  At every positive context it retains the
+caller-supplied data and the positive Proposition-3.25 branch, equations
+(3.14)--(3.19).  At zero it constructs auxiliary truncated-correlation and
+cumulant fields: the downstream raw route consumes equation (3.15), the
+initial-value clause of (3.16), and the zero-layer clause of (3.18), never
+(3.17).  The resulting `Proposition325LayerZeroTruncationMatch` belongs only
+to the overridden auxiliary data; no match is proved for the caller's
+original dependency package.
+
+The global equation-(1.16) `maxwellianEssSupBound` remains an explicit
+premise and is not inferred from the selected-positive-time Maxwellian field
+inside the core.  The core omits explicit `fA` measurability and pointwise
+solution finiteness; downstream assembly obtains intrinsic `fA`
+measurability and only AE solution/product finiteness, changes no
+representative, and proves no pointwise statement.  This checkpoint does not
+consume or construct the seven-field global-Maxwellian core.
+
+The complete inherited map is Definition 1.3 and equations (1.7)--(1.8),
+(1.11), page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6;
+Definition 1.6 and equation (1.30), page 13; equations (1.32), (1.34), page
+14; Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; equation
+(5.23), page 43; Proposition 5.16, page 49; equation (5.70), page 54;
+equations (5.74)--(5.80), page 55; the corrected route toward equations
+(5.81)--(5.82), page 56; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and Steps 1--5, page 62.  The override and threshold are
+Lean-derived, not verbatim.
+
+It constructs no original family, analytic proof, paper solution, global
+Maxwellian bound, or seven-field package and proves no interval subdivision,
+printed equation (5.81), complete equation (5.82), Proposition 5.18, reverse
+representation, aggregate-to-termwise implication, `B0`, or Theorem 1.
+Clean predecessor `3f44776...` has actual counts
+9,487/831/832/DAG 831-1768/5,262/7,415/English 16/links 16-11.  This pending
+exact-eight-path integration changes only the registry counts to 5,263 and
+7,416.  No Lean or full verification, staging, or commit has occurred during
+integration.  The next exact frontier is the final global-seven-field
+capstone in `CommonPositiveTimeGlobalMaxwellianAnalyticReduction`.

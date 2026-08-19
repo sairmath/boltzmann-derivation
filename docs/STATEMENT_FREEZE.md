@@ -10459,6 +10459,58 @@ verification, staging, or commit has occurred.  Next is the canonical
 auxiliary-override core companion, without a truncation theorem for the
 original data, then the final global-seven-field capstone.
 
+## Canonical auxiliary override over the eight-field positive core
+
+The authoritative source is
+`Boltzmann/Main/Proposition518Equation570CanonicalLayerZeroClosedTimeContextFamily.lean`,
+SHA-256
+`7982b81da15b3e7691121b86b2cfb59031d4461b795837d3bcb92df3a10adce5`
+(866 lines, 43598 bytes, imports three, public three, private twenty-seven).
+Its two former public theorem blocks remain byte-identical.  Freeze the new
+tail declaration:
+
+```lean
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputs
+```
+
+Apart from the declaration-name suffix, its sole signature delta is the
+replacement of the ten-field positive analytic package by
+`CommonPositiveTimeCoreAnalyticInputs`.  It retains the fixed
+dimension/layer/horizon/beta/amplitude/`Cstar 14` assumptions, explicit
+`PaperBoltzmannSolution`, independent global equation-(1.16) Maxwellian
+bound, threshold dependency, later epsilon, family, eight-field core,
+particle/log range, real `t in [0,T]`, `t.toNNReal`, and raw
+`paperThetaZero d / 2` conclusion.
+
+The private core mapper transports exactly the eight core fields to the
+canonical auxiliary family.  Positive contexts inherit Proposition 3.25 and
+equations (3.14)--(3.19).  At zero, the raw route uses equation (3.15), the
+initial-value clause of (3.16), and the zero-layer clause of (3.18), not
+(3.17).  The constructed truncation match is only for the auxiliary data;
+the original dependency package remains unconstrained.
+
+The complete map is Definition 1.3 and equations (1.7)--(1.8), (1.11), page
+5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6; Definition
+1.6 and equation (1.30), page 13; equations (1.32), (1.34), page 14;
+Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; equation (5.23),
+page 43; Proposition 5.16, page 49; equation (5.70), page 54; equations
+(5.74)--(5.80), page 55; corrected route toward (5.81)--(5.82), page 56;
+Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5,
+page 62.  The theorem is Lean-derived.
+
+The selected-time Maxwellian field does not imply the explicit global
+bound.  The core path obtains only AE solution/product finiteness and
+intrinsic `fA` measurability, changes no representative, and proves no
+pointwise statement.  It consumes no seven-field global package and proves
+no interval subdivision, printed (5.81), complete (5.82), full Proposition
+5.18, reverse representation, aggregate-to-termwise implication, `B0`, or
+Theorem 1.  Predecessor `3f44776...` has actual
+9,487/831/832/DAG 831-1768/5,262/7,415/English 16/links 16-11; this pending
+exact-eight-path integration projects
+9,487/831/832/DAG 831-1768/5,263/7,416/English 16/links 16-11.  The next exact
+frontier is the final global-seven-field capstone in
+`CommonPositiveTimeGlobalMaxwellianAnalyticReduction`.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
