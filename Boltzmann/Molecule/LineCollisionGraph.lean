@@ -194,6 +194,86 @@ theorem card_edgesOfLine_eq_card_atoms_add_one (M : RawIncidence)
     List.toFinset_card_of_nodup hatoms]
   exact LineTraversal.length_edges_eq_length_atoms_add_one walk
 
+/-! ## A collision lies on exactly two lines -/
+
+/-- The particle lines meeting an atom. -/
+def linesAtAtom (M : RawIncidence) (atom : M.Atom) : Finset M.Line :=
+  (M.portsAtAtom atom).image fun port => M.lineOfEdge (M.portEdge port)
+
+/-- The lines reached through the bottom ports of an atom. -/
+def bottomLinesAtAtom (M : RawIncidence) (atom : M.Atom) : Finset M.Line :=
+  (M.bottomPortsAt atom).image fun port => M.lineOfEdge (M.portEdge port)
+
+/-- The lines reached through the top ports of an atom. -/
+def topLinesAtAtom (M : RawIncidence) (atom : M.Atom) : Finset M.Line :=
+  (M.topPortsAt atom).image fun port => M.lineOfEdge (M.portEdge port)
+
+theorem linesAtAtom_eq_union (M : RawIncidence) (atom : M.Atom) :
+    M.linesAtAtom atom =
+      M.bottomLinesAtAtom atom ∪ M.topLinesAtAtom atom := by
+  classical
+  unfold linesAtAtom bottomLinesAtAtom topLinesAtAtom
+  rw [← Finset.image_union]
+  congr 1
+  ext port
+  simp only [RawIncidence.mem_portsAtAtom, Finset.mem_union,
+    RawIncidence.bottomPortsAt, RawIncidence.topPortsAt,
+    RawIncidence.mem_portsAtAtomOnSide]
+  constructor
+  · intro hp
+    cases hside : M.portSide port with
+    | bottom => exact Or.inl ⟨hp, rfl⟩
+    | top => exact Or.inr ⟨hp, rfl⟩
+  · rintro (⟨hp, _⟩ | ⟨hp, _⟩) <;> exact hp
+
+/-- The two bottom ports reach two distinct lines. -/
+theorem card_bottomLinesAtAtom (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hbottom : M.AtomsHaveTwoBottomPorts)
+    (atom : M.Atom) : (M.bottomLinesAtAtom atom).card = 2 := by
+  classical
+  have hpair := M.bottomPortPair hbottom atom
+  unfold bottomLinesAtAtom
+  rw [hpair.exact_ports, Finset.image_insert, Finset.image_singleton,
+    Finset.card_insert_of_notMem, Finset.card_singleton]
+  simp only [Finset.mem_singleton]
+  exact BottomPortPair.lineOfPortEdge_ne hpath hpair
+
+/-- Each bottom line is also reached from the top, because the line continues
+through the atom. -/
+theorem bottomLinesAtAtom_subset_topLinesAtAtom (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (atom : M.Atom) :
+    M.bottomLinesAtAtom atom ⊆ M.topLinesAtAtom atom := by
+  classical
+  intro line hline
+  obtain ⟨port, hport, rfl⟩ := Finset.mem_image.mp hline
+  obtain ⟨upper, hserial⟩ := hpath.exists_serialAt_portEdge hport
+  obtain ⟨topPort, htopPort, htopEdge⟩ := hserial.2.1
+  refine Finset.mem_image.mpr ⟨topPort, htopPort, ?_⟩
+  rw [htopEdge]
+  exact hserial.2.2.symm
+
+/-- **A collision lies on exactly two particle lines.**
+
+The two bottom ports reach two distinct lines, and each of them continues
+through the atom to a top port, so the top ports reach no others.  This is the
+first half behind `BondLineCount`. -/
+theorem card_linesAtAtom (M : RawIncidence) (hpath : M.LinePathWellFormed)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    (atom : M.Atom) : (M.linesAtAtom atom).card = 2 := by
+  classical
+  have hbot : (M.bottomLinesAtAtom atom).card = 2 :=
+    M.card_bottomLinesAtAtom hpath hbottom atom
+  have hsub : M.bottomLinesAtAtom atom ⊆ M.topLinesAtAtom atom :=
+    M.bottomLinesAtAtom_subset_topLinesAtAtom hpath atom
+  have htopcard : (M.topLinesAtAtom atom).card ≤ 2 := by
+    unfold topLinesAtAtom
+    refine le_trans (Finset.card_image_le) ?_
+    exact le_of_eq (htop atom)
+  have heq : M.topLinesAtAtom atom = M.bottomLinesAtAtom atom :=
+    (Finset.eq_of_subset_of_card_le hsub (by omega)).symm
+  rw [M.linesAtAtom_eq_union, heq, Finset.union_self]
+  exact hbot
+
 end RawIncidence
 
 end Boltzmann.Molecule
