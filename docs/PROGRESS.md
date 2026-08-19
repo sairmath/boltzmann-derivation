@@ -22333,3 +22333,31 @@ neither is written.
 Nothing here bounds anything: the sum on the right is unbounded.  Nothing claims
 Proposition 7.2 or any part of it, and everything over `MainEstimateContext`
 remains vacuous.
+
+## The collision bound from a uniform per-cluster rank bound
+
+```text
+  (collisions) <= (lines) * (1 + gamma)
+```
+
+whenever every cluster's bond-graph rank is at most `gamma`.  Each cluster
+contributes at most `gamma` to the sum, the clusters number at most the lines,
+and the line graph's identity supplies the remaining `lines`.
+
+This is the first statement in this line of work whose right-hand side is
+bounded by data the `F_Lambda^err` conditions actually carry -- the particle
+count and a recollision cap -- rather than by another circuit rank.
+
+### Scope, unchanged and important
+
+The hypothesis is about the per-cluster circuit rank of the *global*
+`C`-skeleton bond multigraph built here.  That is Definition 3.13's shape, but
+it is **not** the development's recollision number, which is the circuit rank of
+a per-layer, per-cluster multigraph living in the hard-sphere layer.  This layer
+cannot import that one, so identifying the two has to happen on the hard-sphere
+side or through an abstract hypothesis; neither is written.
+
+So nothing is bounded unconditionally yet: the bound is conditional on a
+hypothesis that no proved statement currently discharges.  Nothing claims
+Proposition 7.2 or any part of it, and everything over `MainEstimateContext`
+remains vacuous.

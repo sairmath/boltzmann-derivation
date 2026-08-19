@@ -3317,6 +3317,55 @@ theorem card_cSkeletonCluster_le_card_line (M : RawIncidence)
         (cSkeletonClusterOf_eq_iff hpath _ _).mpr hsame
     _ = second := Quotient.out_eq second
 
+
+/-- **The collision bound from a uniform per-cluster rank bound.**
+
+Each cluster contributes at most `gamma`, the clusters number at most the
+lines, and the line graph's identity supplies the remaining `lines`.
+
+The hypothesis is the per-cluster circuit rank of the global `C`-skeleton bond
+multigraph.  It is Definition 3.13's shape but not the development's recollision
+number, which lives on a per-layer, per-cluster multigraph in the hard-sphere
+layer; the two are not identified here. -/
+theorem card_cAtom_le_of_componentSubgraph_circuitRank_le (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (gamma : ℤ) (hgamma₀ : 0 ≤ gamma)
+    (hgamma : ∀ component : (M.cSkeletonBondMultigraph hpath).Component,
+      ((M.cSkeletonBondMultigraph hpath).componentSubgraph
+        component).circuitRank ≤ gamma) :
+    (Fintype.card M.CAtom : ℤ) ≤ (Fintype.card M.Line : ℤ) * (1 + gamma) := by
+  classical
+  have hsum :=
+    M.card_cAtom_le_sum_circuitRank_cSkeletonBondComponent hpath htop hbottom
+  have hbound : (∑ component : (M.cSkeletonBondMultigraph hpath).Component,
+        ((M.cSkeletonBondMultigraph hpath).componentSubgraph
+          component).circuitRank) ≤
+      (Fintype.card (M.cSkeletonBondMultigraph hpath).Component : ℤ) * gamma := by
+    calc (∑ component : (M.cSkeletonBondMultigraph hpath).Component,
+          ((M.cSkeletonBondMultigraph hpath).componentSubgraph
+            component).circuitRank)
+        ≤ ∑ _component : (M.cSkeletonBondMultigraph hpath).Component, gamma :=
+          Finset.sum_le_sum fun component _ => hgamma component
+      _ = (Fintype.card (M.cSkeletonBondMultigraph hpath).Component : ℤ) *
+            gamma := by
+          rw [Finset.sum_const, Finset.card_univ, nsmul_eq_mul]
+  have hcl : (Fintype.card (M.cSkeletonBondMultigraph hpath).Component : ℤ) ≤
+      (Fintype.card M.Line : ℤ) := by
+    rw [M.card_cSkeletonBondMultigraph_component hpath]
+    exact_mod_cast M.card_cSkeletonCluster_le_card_line hpath hbottom
+  calc (Fintype.card M.CAtom : ℤ)
+      ≤ (Fintype.card M.Line : ℤ) +
+        ∑ component : (M.cSkeletonBondMultigraph hpath).Component,
+          ((M.cSkeletonBondMultigraph hpath).componentSubgraph
+            component).circuitRank := hsum
+    _ ≤ (Fintype.card M.Line : ℤ) +
+        (Fintype.card (M.cSkeletonBondMultigraph hpath).Component : ℤ) *
+          gamma := by linarith
+    _ ≤ (Fintype.card M.Line : ℤ) + (Fintype.card M.Line : ℤ) * gamma := by
+        have hmul := mul_le_mul_of_nonneg_right hcl hgamma₀
+        linarith
+    _ = (Fintype.card M.Line : ℤ) * (1 + gamma) := by ring
+
 end RawIncidence
 
 end Boltzmann.Molecule
