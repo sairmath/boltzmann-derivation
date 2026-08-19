@@ -11609,3 +11609,61 @@ exact-eight-path integration changes only the registry counts to 5,258 and
 integration.  The next nodes are terminal aggregate core, terminal raw and
 initial-density/global-Maxwellian companions, canonical override, and the
 final global capstone, all forward only.
+
+## 2026-08-18: terminal aggregate boundary over the eight-field core
+
+`Boltzmann/Main/CommonClosedTimeTerminalAggregateBoundary.lean` is frozen at
+SHA-256
+`582af98ffa630ab536c18a4ec7edde6874ba8a424948ed79398a45160603794f`
+(197 lines, 11058 bytes, ten lexical imports, two public declarations, and no
+private declaration).  Its original ten-field theorem block is byte-
+identical.  The appended
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound_of_coreAnalyticInputs`
+changes only the positive analytic package to the eight-field
+`CommonPositiveTimeCoreAnalyticInputs` and delegates the closed-time split to
+the committed core zero-boundary theorem.
+
+The threshold still precedes every later initial density, solution, original
+flow, paper-solution proof, epsilon, common family, analytic package, terminal
+premise, particle number, and real time.  Both terminal premises remain
+explicit and refer to the same literal context
+`family.context ⟨T, hT, le_rfl⟩`: the independent almost-everywhere exact-
+correlation/truncated-correlation match and the whole layer-zero cumulant-
+aggregate bound.  The proof projects the terminal neutral view from the core
+main estimates, combines its equation-(3.15) and equation-(3.18) zero-layer
+fields with the supplied initial-law and original-flow representation seams,
+and uses the displayed equivalence only in its `.2` direction, from the
+supplied whole aggregate bound to `ZeroTimeCorrelationBound`.  It does not
+consume equation (3.16) or
+equation (3.17), and the truncation match is not the equation-(3.18) clause.
+
+Every other premise and the conclusion are unchanged: explicit
+`PaperBoltzmannSolution`; positive epsilon and its threshold inequality; all
+eight core fields; `1 <= s <= |log epsilon|`; real `t in [0,T]`; the raw
+equation-(1.18) error at `t.toNNReal`; and exponent `paperThetaZero d / 2`.
+The core requires neither deleted ten-field premise.  Intrinsic `fA`
+measurability and only almost-everywhere solution/product finiteness are
+obtained downstream without changing a representative or proving a
+pointwise statement.
+
+The full inherited map is Definition 1.3 and equations (1.7)--(1.8), (1.11),
+page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6;
+Definition 1.6 and equation (1.30), page 13; equations (1.32), (1.34), page
+14; the positive branch of Proposition 3.25 and equations (3.14)--(3.19),
+pages 33--34; Proposition 5.16, page 49; Proposition 5.18 and equations
+(5.70)--(5.82), pages 54--56, only as motivation for the still-supplied whole
+aggregate bound; Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61;
+and Steps 1--5 plus the zero/positive split, page 62.  The zero construction
+itself uses only equation (3.15) and the zero-layer clause of (3.18), not
+(3.16) or (3.17).  This composition is Lean-derived, not verbatim.
+
+This checkpoint constructs neither terminal premise, family, core proof,
+solution, raw representation, density bound, nor global Maxwellian premise.
+It proves no interval subdivision, Proposition 5.18 estimate, hierarchy,
+reverse representation, Formulae reconstruction, aggregate-to-termwise
+implication, `B0`, or Theorem 1.  Clean predecessor `d98ea1f...` has actual
+counts 9,487/831/832/DAG 831-1768/5,258/7,411/English 16/links 16-11.  The
+pending exact-eight-path static integration changes only the registry counts
+to 5,259 and 7,412.  No full verification, staging, or commit has occurred.
+The next forward checkpoint adds the three terminal-raw core companions;
+canonical and global-Maxwellian core capstones remain later.
