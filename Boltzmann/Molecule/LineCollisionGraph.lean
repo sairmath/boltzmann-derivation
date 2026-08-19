@@ -2332,6 +2332,39 @@ theorem not_oSerialNext_lastEdge (M : RawIncidence)
   · exact OvSegment.LinePathWellFormed.oSerialNext_transGen_irrefl hpath _
       (Relation.TransGen.head hnext htrans)
 
+
+/-- **A maximal segment whose last edge carries no collision above it ends the
+line.**
+
+An overlap above the last edge would give an `O`-serial successor, which
+maximality forbids, so nothing at all sits above it, and the only such edge of a
+line is its top end. -/
+theorem lastEdge_eq_topEnd_of_no_cAtom_above (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {line : M.Line}
+    (hnonempty : M.edgeForm (hpath.lineEnds.bottomEndOf line).1 ≠ .emptyEnd)
+    {segment : M.OvSegment} (hmax : segment.IsMaximal)
+    (hline : M.lineOfEdge segment.lastEdge = line)
+    (hno : ∀ atom : M.CAtom,
+      ¬ M.EdgeAtAtomOnSide atom.1 .bottom segment.lastEdge) :
+    segment.lastEdge = (hpath.lineEnds.topEndOf line).1 := by
+  classical
+  obtain ⟨_, startAtom, walk, _, _, hfinset⟩ :=
+    hpath.exists_traversal_of_bottom_not_emptyEnd line hnonempty
+  have hmem : segment.lastEdge ∈ walk.edges := by
+    rw [← List.mem_toFinset, hfinset, M.mem_edgesOfLine]
+    exact hline
+  refine walk.eq_top_of_no_atom_above segment.lastEdge hmem ?_
+  intro atom hatom
+  cases hkind : M.atomKind atom with
+  | C => exact hno ⟨atom, hkind⟩ hatom
+  | O =>
+      obtain ⟨port, hportAtom, hportSide, hportEdge⟩ :=
+        (M.edgeAtAtomOnSide_iff atom .bottom segment.lastEdge).mp hatom
+      obtain ⟨upper, hserial⟩ := hpath.exists_serialAt_portEdge
+        ((M.mem_bottomPortsAt atom port).mpr ⟨hportAtom, hportSide⟩)
+      rw [hportEdge] at hserial
+      exact M.not_oSerialNext_lastEdge hpath hmax upper ⟨atom, hkind, hserial⟩
+
 end RawIncidence
 
 end Boltzmann.Molecule

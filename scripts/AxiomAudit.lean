@@ -5868,3 +5868,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.LineTraversal.eq_top_of_no_atom_above
 #print axioms Boltzmann.Molecule.RawIncidence.transGen_getLast_of_isChain
 #print axioms Boltzmann.Molecule.RawIncidence.not_oSerialNext_lastEdge
+#print axioms Boltzmann.Molecule.RawIncidence.lastEdge_eq_topEnd_of_no_cAtom_above
