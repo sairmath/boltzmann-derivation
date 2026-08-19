@@ -118,6 +118,59 @@ theorem card_atom_le_of_lineCollisionGraph
     exact_mod_cast hcomponent
   omega
 
+/-! ## Comparing the two circuit ranks -/
+
+/-- The counting relation between bonds, collisions and lines.
+
+A bond is a `C`-skeleton edge: a segment of a particle line joining two
+consecutive collisions on it.  So the bonds carried by a line are one fewer than
+its collisions, and summing over lines gives `#bonds = (total incidences) -
+#lines`.  Each collision lies on exactly two lines, so the total incidence count
+is `2 * #collisions`.
+
+Both halves are structural facts about the incidence data, and both are
+hypotheses here rather than theorems: the development has neither, and inventing
+either would be assuming the shape of the answer. -/
+def BondLineCount (M : RawIncidence) (bondCount : ℕ) : Prop :=
+  bondCount + Fintype.card M.Line = 2 * Fintype.card M.Atom
+
+/-- **The two circuit ranks differ only by their component counts.**
+
+The bond multigraph has the collisions as vertices and the bonds as edges; the
+line/collision graph has the lines as vertices and the collisions as edges.
+Under the counting relation, their circuit ranks differ by exactly the
+difference of their component counts.
+
+This is the comparison the collision bound was waiting on, reduced to its
+arithmetic core.  What it shows is that the two ranks are *equal* whenever the
+two graphs have equally many components -- so the remaining question is a
+connectivity question, not a counting one.
+
+The counting relation and the component comparison are both hypotheses.  Neither
+is proved here, and this theorem asserts nothing about whether they hold for the
+development's definitions. -/
+theorem circuitRank_bond_sub_line (M : RawIncidence)
+    (bondCount bondComponents lineComponents : ℕ)
+    (hcount : M.BondLineCount bondCount) :
+    ((bondCount : ℤ) - (Fintype.card M.Atom : ℤ) + (bondComponents : ℤ)) -
+        ((Fintype.card M.Atom : ℤ) - (Fintype.card M.Line : ℤ) +
+          (lineComponents : ℤ)) =
+      (bondComponents : ℤ) - (lineComponents : ℤ) := by
+  unfold RawIncidence.BondLineCount at hcount
+  have hcast : (bondCount : ℤ) + (Fintype.card M.Line : ℤ) =
+      2 * (Fintype.card M.Atom : ℤ) := by exact_mod_cast hcount
+  omega
+
+/-- The equality case, stated for use: equal component counts make the ranks
+equal. -/
+theorem circuitRank_bond_eq_line_of_components (M : RawIncidence)
+    (bondCount components : ℕ) (hcount : M.BondLineCount bondCount) :
+    (bondCount : ℤ) - (Fintype.card M.Atom : ℤ) + (components : ℤ) =
+      (Fintype.card M.Atom : ℤ) - (Fintype.card M.Line : ℤ) +
+        (components : ℤ) := by
+  have h := M.circuitRank_bond_sub_line bondCount components components hcount
+  omega
+
 end RawIncidence
 
 end Boltzmann.Molecule

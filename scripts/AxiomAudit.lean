@@ -5717,3 +5717,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.lineEndpoints_not_isDiag
 #print axioms Boltzmann.Molecule.RawIncidence.card_atom_eq_of_lineCollisionGraph
 #print axioms Boltzmann.Molecule.RawIncidence.card_atom_le_of_lineCollisionGraph
+#print axioms Boltzmann.Molecule.RawIncidence.BondLineCount
+#print axioms Boltzmann.Molecule.RawIncidence.circuitRank_bond_sub_line
+#print axioms Boltzmann.Molecule.RawIncidence.circuitRank_bond_eq_line_of_components

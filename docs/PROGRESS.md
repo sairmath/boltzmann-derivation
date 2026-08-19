@@ -20760,3 +20760,46 @@ So the single blocker identified last increment has moved one step and is now
 sharper: not "the line graph is missing" but "the two circuit ranks are not
 compared".  Nothing here claims Proposition 7.2 or any part of it, and the fibre
 finiteness chain remains open at exactly this point.
+
+## The two circuit ranks differ only by their component counts
+
+The blocker was that the recollision number is the circuit rank of the bond
+multigraph while the collision count needs the circuit rank of the line graph,
+with no comparison between them.  The comparison is now reduced to its
+arithmetic core, and what falls out is sharper than expected.
+
+A bond is a `C`-skeleton edge, a segment of a particle line joining two
+consecutive collisions on it.  So a line carries one fewer bond than it carries
+collisions, and summing over lines gives `#bonds = (total incidences) - #lines`;
+and since each collision lies on exactly two lines, the total incidence count is
+`2 * #collisions`.  Together: `#bonds + #lines = 2 * #collisions`.
+
+Under that relation the two circuit ranks differ by exactly the difference of
+their component counts.  In particular they are *equal* whenever the two graphs
+have equally many components.
+
+So the remaining question is no longer a counting question.  It is a
+connectivity question: do the bond graph and the line graph have the same number
+of components?
+
+### What is assumed here
+
+The counting relation is a hypothesis, named `BondLineCount`, not a theorem.
+Both halves behind it -- that each collision lies on exactly two lines, and that
+each line is a path of its collisions -- are structural facts about the
+incidence data that the development does not currently carry.  Inventing either
+would be assuming the shape of the answer, so neither is invented.
+
+The component comparison is likewise a hypothesis of the equality form.
+
+### Where the chain now stands
+
+`collision bound <- circuit rank comparison <- component comparison + counting
+relation`, and then the existing machinery takes over: bounded collisions give
+bounded raw counts, which give finite fibres, which allow the class-enumeration
+package to be restated fibrewise, which is what everything over
+`MainEstimateContext` is waiting on.
+
+Three increments ago the blocker was "the line graph is missing".  Two ago it
+was "the two ranks are not compared".  It is now two named structural facts
+about incidence data.  Nothing here claims Proposition 7.2 or any part of it.
