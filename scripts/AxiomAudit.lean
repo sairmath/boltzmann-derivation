@@ -5755,3 +5755,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.card_endEdges_add_card_emptyEndEdges
 #print axioms Boltzmann.Molecule.RawIncidence.card_bondEdges_add_card_line
 #print axioms Boltzmann.Molecule.RawIncidence.bondLineCount_bondEdges
+#print axioms Boltzmann.Molecule.RawIncidence.atomBondMultigraph
+#print axioms Boltzmann.Molecule.RawIncidence.card_bondEdge
+#print axioms Boltzmann.Molecule.RawIncidence.circuitRank_atomBond_sub_lineCollision
+#print axioms Boltzmann.Molecule.RawIncidence.circuitRank_atomBond_eq_lineCollision
+#print axioms Boltzmann.Molecule.RawIncidence.card_atom_le_of_atomBondMultigraph
