@@ -10511,6 +10511,64 @@ exact-eight-path integration projects
 frontier is the final global-seven-field capstone in
 `CommonPositiveTimeGlobalMaxwellianAnalyticReduction`.
 
+## Final closed-time capstone over the seven-field global core
+
+The authoritative source is
+`Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean`,
+SHA-256
+`18849c9f05cd182f3670d72237a8931ae60b7d078b5a39eb28bd805f79f3c70a`
+(405 lines, 21956 bytes, imports eleven, public eight, private zero).  Its old
+seven declaration blocks and prints remain byte-identical.  Freeze the new
+tail declaration:
+
+```lean
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian
+```
+
+Its fixed binders are `d`, `L`, `T`, `beta`, `maxwellianA`, and `Cstar14`
+with the unchanged dimension, positivity, width, and time/layer hypotheses.
+The threshold precedes every later `f0`, solution, original flow,
+`PaperBoltzmannSolution`, global equation-(1.16) bound, epsilon, family,
+seven-field package, particle number, and real time.  The conclusion remains
+the raw equation-(1.18) `correlationErrorL1` at `t.toNNReal`, for
+`1 <= s <= |log epsilon|` and `t in [0,T]`, bounded by
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))`.
+
+All seven core fields remain explicit.  The same global bound is used forward
+to restore the selected-time Maxwellian field and is passed independently
+through the canonical route, where the paper solution's initial equality
+derives the zero-time initial spatial-density cap.  No converse is asserted.
+The canonical truncation match is constructed only for auxiliary overridden
+data.  The positive branch keeps equations (3.14)--(3.19); the zero route
+uses equation (3.15), initial-value (3.16), and zero-layer (3.18), never
+(3.17).
+
+The complete map is Definition 1.3 and equations (1.7)--(1.8), (1.11), page
+5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6; Definition
+1.6 and equation (1.30), page 13; equations (1.32), (1.34), page 14;
+Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; equation (5.23),
+page 43; Proposition 5.16, page 49; equation (5.70), page 54; equations
+(5.74)--(5.80), page 55; corrected route toward (5.81)--(5.82), page 56;
+Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5,
+page 62.  The composition is Lean-derived.
+
+The theorem constructs no family and none of the seven analytic fields,
+paper solution, or global bound.  It derives only intrinsic `fA`
+measurability and AE solution/product finiteness downstream, with no
+pointwise or representative change.  It proves no interval subdivision,
+reverse representation,
+aggregate-to-termwise implication, printed (5.81), complete (5.82), full
+Proposition 5.18, `B0`, or Theorem 1.  Predecessor `6ecf9b6...` has actual
+9,487/831/832/DAG 831-1768/5,263/7,416/English 16/links 16-11; this pending
+exact-eight-path integration projects
+9,487/831/832/DAG 831-1768/5,264/7,417/English 16/links 16-11.
+
+No further all-dimensional field deletion is currently justified.  A
+conditional `d <= 4` side endpoint may derive the common remainder from
+`LatticeBallsCover d` and present a six-field package; it is not a
+replacement for this theorem.
+Legacy-to-common projection remains lower-priority compatibility work.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

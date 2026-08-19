@@ -11786,3 +11786,63 @@ exact-eight-path integration changes only the registry counts to 5,263 and
 7,416.  No Lean or full verification, staging, or commit has occurred during
 integration.  The next exact frontier is the final global-seven-field
 capstone in `CommonPositiveTimeGlobalMaxwellianAnalyticReduction`.
+
+## 2026-08-18: final closed-time capstone over the seven-field global core
+
+`Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean` is
+frozen at SHA-256
+`18849c9f05cd182f3670d72237a8931ae60b7d078b5a39eb28bd805f79f3c70a`
+(405 lines, 21956 bytes, eleven lexical imports, eight public declarations,
+and no private declaration).  Its former seven public declaration blocks and
+their seven source-local axiom prints are byte-identical.  The appended
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian`
+is the final closed-time companion over
+`CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian`.
+
+The seven fields remain explicit: neutral main estimates; error-one and
+truncated-correlation AE measurability; cumulant measurability; the exact
+common all-dimensional remainder premise; solution measurability; and exact
+unit mass.  The theorem also retains the supplied `PaperBoltzmannSolution`,
+common family, and independent global equation-(1.16)
+`maxwellianEssSupBound`.  It constructs none of them.  It uses that same
+global bound in two forward ways: to add the selected-positive-time
+Maxwellian field to the eight-field core, and through the canonical terminal
+route plus `PaperBoltzmannSolution.initial_eq` to derive the zero-time initial
+spatial-density cap.  Neither use is reversed.
+
+The positive branch inherits Proposition 3.25 and equations (3.14)--(3.19).
+The canonical zero branch constructs auxiliary data whose downstream raw
+route consumes equation (3.15), the initial-value clause of (3.16), and the
+zero-layer clause of (3.18), never (3.17).  The resulting layer-zero
+truncation match belongs only to the auxiliary overridden data, not the
+caller's original dependency package.  The theorem changes no threshold,
+epsilon dependency, particle/log range, real `Icc` time, `t.toNNReal`, or raw
+`paperThetaZero d / 2` conclusion.
+
+The complete inherited map is Definition 1.3 and equations (1.7)--(1.8),
+(1.11), page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6;
+Definition 1.6 and equation (1.30), page 13; equations (1.32), (1.34), page
+14; Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; equation
+(5.23), page 43; Proposition 5.16, page 49; equation (5.70), page 54;
+equations (5.74)--(5.80), page 55; the corrected route toward equations
+(5.81)--(5.82), page 56; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and Steps 1--5, page 62.  The seven-to-eight specialization and
+closed composition are Lean-derived, not verbatim.
+
+Intrinsic `fA` measurability and only AE solution/product finiteness are
+obtained downstream; no representative is changed and no pointwise statement
+is proved.
+The checkpoint proves no equation-(1.30) subdivision, global-from-selected
+converse, reverse representation, aggregate-to-termwise implication, printed
+(5.81), complete (5.82), full Proposition 5.18, `B0`, or Theorem 1.  Clean
+predecessor `6ecf9b6...` has actual counts
+9,487/831/832/DAG 831-1768/5,263/7,416/English 16/links 16-11.  Pending counts
+change only the registries to 5,264 and 7,417.  No Lean or full verification,
+staging, or commit occurred during integration.
+
+There is no further all-dimensional field deletion from this interface in
+the current library.  A next conditional side endpoint may remove
+`remainderL1` by deriving `LatticeBallsCover d` from `d <= 4`, yielding a
+six-field package only in those dimensions; it is not an all-dimensional
+replacement.  A legacy-to-common projection remains lower-priority
+compatibility work.

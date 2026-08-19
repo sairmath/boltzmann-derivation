@@ -11,7 +11,7 @@ import Boltzmann.Molecule.CumulantFormula
 import Boltzmann.Statistical.CorrelationError
 
 /-!
-# Global Maxwellian reduction for common positive-time inputs
+# Global Maxwellian reduction for common analytic inputs
 
 The global equation-(1.16) essential-supremum premise on the real interval
 `[0, T]` already implies the selected positive-time Maxwellian field once a
@@ -20,16 +20,18 @@ This module removes exactly that redundant field from the original analytic
 input bundle and applies the resulting nine-field bundle to the common
 canonical layer-zero closed-time theorem.  It also packages the AE-minimal
 seven fields, restores only the selected-time Maxwellian field to obtain the
-eight-field core, and feeds the positive-time core theorem.
+eight-field core, and feeds both the positive-time core theorem and the final
+canonical auxiliary-override closed-time core theorem.
 
 The direct new source map is equation (1.16), printed page 6, specialized at
 each selected real time, together with Definition 1.6 and equation (1.30),
 printed page 13, which identify that time from `tau = t / L`.  This module
 transports the supplied width identity and does not prove the interval
 subdivision also displayed in equation (1.30).  The former closed-time
-wrapper inherits
+wrappers inherit
 Definition 1.3 and equations (1.7)--(1.8), (1.11), page 5; Definition 1.4 and
-equations (1.13), (1.16), (1.18), page 6; equations (1.32), (1.34), page 14;
+equations (1.13), (1.16), (1.18), page 6; Definition 1.6 and equation (1.30),
+page 13; equations (1.32), (1.34), page 14;
 the positive branch of Proposition 3.25 and equations (3.14)--(3.19), pages
 33--34; equation (5.23), page 43; Proposition 5.16, page 49; equation (5.70),
 page 54; equations (5.74)--(5.80), page 55; the corrected route toward
@@ -43,8 +45,11 @@ page 6; Definition 1.6 and equation (1.30), page 13; equations (1.32),
 (3.14)--(3.19), pages 33--34; Proposition 5.16, page 49; Propositions
 6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.  It
 does not use the canonical zero route or the page-54--56 raw-aggregate
-construction.  The reduced bundles and specializations are Lean-derived,
-not verbatim paper statements.
+construction.  The appended closed endpoint instead retains the complete
+closed map.  It uses the same global bound both to restore the selected-time
+field and, through the canonical auxiliary override, to derive the zero-time
+initial spatial-density cap; neither use is reversed.  The reduced bundles
+and specializations are Lean-derived, not verbatim paper statements.
 
 Apart from the forward nine-to-seven projection, this reduction constructs
 no common family and none of the seven core analytic fields: neutral main
@@ -59,10 +64,22 @@ the global bound from selected-time data, strengthen an essential-supremum
 bound to a pointwise bound, change a representative, impose a sign on the
 Maxwellian amplitude, reconstruct Formulae or an enumeration payload,
 reverse a representation, or infer termwise information from an aggregate
-statement.  The positive endpoint covers no zero or closed time, and no
-closed-time theorem is migrated to the core packages here.  The module
-proves neither printed equation (5.81), complete equation (5.82),
-Proposition 5.18, `B0`, nor Theorem 1.
+statement.  The positive endpoint still covers no zero or closed time.  The
+appended closed endpoint keeps the `PaperBoltzmannSolution`, global
+Maxwellian bound, common family, and all seven core fields explicit.  It
+constructs none of them; it only upgrades the supplied seven-field package
+to the eight-field core and calls the canonical theorem.  The canonical
+truncation match belongs only to auxiliary overridden data, never to the
+caller's original package.
+
+No current all-dimensional argument removes the seven-field common
+remainder premise: the existing `Bol`-to-`L1` route needs
+`LatticeBallsCover d`, available exactly for `d <= 4`.  A later conditional
+six-field package may therefore remove that premise under `d <= 4`, but it
+cannot be advertised as the paper's all-dimensional endpoint.  A legacy
+projection is lower-priority compatibility work.  This module proves neither
+printed equation (5.81), complete equation (5.82), Proposition 5.18, `B0`,
+nor Theorem 1.
 -/
 
 set_option autoImplicit false
@@ -332,6 +349,48 @@ theorem
     (inputs.toCommonPositiveTimeCoreAnalyticInputs_of_maxwellianEssSupBound
       hmax)
 
+/-- The final closed-time canonical endpoint needs only the seven analytic
+fields independent of the supplied global equation-(1.16) Maxwellian bound.
+The canonical truncation match is constructed only for auxiliary overridden
+data, not for the caller's original dependency package. -/
+theorem
+    exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian
+    (d L : ℕ) (T : ℝ≥0)
+    (beta maxwellianA Cstar14 : ℝ)
+    (hd : 2 ≤ d) (hT : 0 < T) (hL : 1 ≤ L)
+    (hTL : (T : ℝ) < (L : ℝ))
+    (hbeta : 0 < beta) (hCstar14 : 0 < Cstar14) :
+    ∃ epsilon0 : ℝ, 0 < epsilon0 ∧
+      ∀ (f0 : Boltzmann.Statistical.OneParticleProbabilityDensity d)
+        (f : TimeDependentDensity d)
+        (originalFlow : Proposition325OriginalFlowRealization d),
+        PaperBoltzmannSolution (T : ℝ) (fun z ↦ f0 z) f →
+        maxwellianEssSupBound beta maxwellianA f (T : ℝ) →
+        ∀ (epsilon : ℝ) (hepsilon : 0 < epsilon), epsilon ≤ epsilon0 →
+          ∀ (family : CommonPositiveTimeContextFamily
+            d L T epsilon beta Cstar14 f0 f originalFlow),
+          CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian family →
+          ∀ (s : ℕ), 1 ≤ s → (s : ℝ) ≤ |Real.log epsilon| →
+            ∀ t : ℝ, t ∈ Set.Icc (0 : ℝ) (T : ℝ) →
+              Boltzmann.Statistical.correlationErrorL1 epsilon
+                  (Boltzmann.Statistical.originalGrandCanonicalEvolution
+                    originalFlow.regularity
+                    originalFlow.dimension_at_least_two hepsilon f0)
+                  s t.toNNReal (f t) ≤
+                ENNReal.ofReal
+                  (Real.rpow epsilon (paperThetaZero d / 2)) := by
+  obtain ⟨epsilon0, hepsilon0, hclosed⟩ :=
+    exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputs
+      d L T beta maxwellianA Cstar14 hd hT hL hTL hbeta hCstar14
+  refine ⟨epsilon0, hepsilon0, ?_⟩
+  intro f0 f originalFlow solution hmax epsilon hepsilon hepsilon_le family
+    inputs s hs1 hslog t ht
+  exact hclosed f0 f originalFlow solution hmax epsilon hepsilon hepsilon_le
+    family
+    (inputs.toCommonPositiveTimeCoreAnalyticInputs_of_maxwellianEssSupBound
+      hmax)
+    s hs1 hslog t ht
+
 end
 
 end Boltzmann.Main
@@ -343,3 +402,4 @@ end Boltzmann.Main
 #print axioms Boltzmann.Main.CommonPositiveTimeAnalyticInputsWithoutMaxwellian.toCore
 #print axioms Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian.toCommonPositiveTimeCoreAnalyticInputs_of_maxwellianEssSupBound
 #print axioms Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian
+#print axioms Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian
