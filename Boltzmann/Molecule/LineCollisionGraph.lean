@@ -1489,6 +1489,117 @@ theorem deletedClusterOfEdge_eq_of_cAtom (M : RawIncidence) {atom : M.Atom}
   exact Relation.EqvGen.rel _ _
     (Or.inl ⟨atom, firstSide, secondSide, hkind, hfirst, hsecond⟩)
 
+
+/-! ## The line graph built from the collisions alone -/
+
+/-- **The line graph whose edges are the collisions only.**
+
+The full line/collision graph takes every atom as an edge.  This one takes only
+the `C`-atoms, so overlaps do not join lines. -/
+noncomputable def cCollisionLineGraph (hbottom : M.AtomsHaveTwoBottomPorts) :
+    FiniteUndirectedMultigraph M.Line M.CAtom where
+  endpoints := fun atom => M.lineEndpoints hbottom atom.1
+
+/-- All lines meeting one collision lie in one component of the collision-only
+line graph. -/
+theorem sameComponent_cCollision_of_mem_linesAtAtom (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (atom : M.CAtom)
+    {u v : M.Line} (hu : u ∈ M.linesAtAtom atom.1)
+    (hv : v ∈ M.linesAtAtom atom.1) :
+    (M.cCollisionLineGraph hbottom).SameComponent u v := by
+  classical
+  rw [M.linesAtAtom_eq_bottomLinesAtAtom hpath htop hbottom atom.1,
+    M.bottomLinesAtAtom_eq_pair hbottom atom.1, Finset.mem_insert,
+    Finset.mem_singleton] at hu hv
+  have hadj : (M.cCollisionLineGraph hbottom).Adjacent
+      (M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom.1).first))
+      (M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom.1).second)) :=
+    ⟨atom, rfl⟩
+  rcases hu with rfl | rfl <;> rcases hv with rfl | rfl
+  · exact Relation.EqvGen.refl _
+  · exact Relation.EqvGen.rel _ _ hadj
+  · exact Relation.EqvGen.symm _ _ (Relation.EqvGen.rel _ _ hadj)
+  · exact Relation.EqvGen.refl _
+
+/-- **Lines in one component of the collision-only graph lie in one cluster.** -/
+theorem deletedClusterOfEdge_eq_of_sameComponent_cCollision (M : RawIncidence)
+    (h : M.LinePathWellFormed) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {u v : M.Line} (hsame : (M.cCollisionLineGraph hbottom).SameComponent u v) :
+    ∀ first second : M.Edge, M.lineOfEdge first = u →
+      M.lineOfEdge second = v →
+      M.deletedClusterOfEdge first = M.deletedClusterOfEdge second := by
+  induction hsame with
+  | rel x y hadj =>
+      intro first second hfirst hsecond
+      obtain ⟨atom, hconnects⟩ := hadj
+      have hmk : Sym2.mk
+          (M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom.1).first))
+          (M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom.1).second))
+          = Sym2.mk x y := hconnects
+      have hport : ∀ port : M.Port, port ∈ M.bottomPortsAt atom.1 →
+          M.EdgeAtAtomOnSide atom.1 .bottom (M.portEdge port) := by
+        intro port hp
+        exact ⟨port, hp, rfl⟩
+      have hcluster : M.deletedClusterOfEdge
+            (M.portEdge (M.bottomPortPair hbottom atom.1).first) =
+          M.deletedClusterOfEdge
+            (M.portEdge (M.bottomPortPair hbottom atom.1).second) :=
+        M.deletedClusterOfEdge_eq_of_cAtom atom.2
+          (hport _ (BottomPortPair.first_mem _))
+          (hport _ (BottomPortPair.second_mem _))
+      rcases Sym2.eq_iff.mp hmk with ⟨h₁, h₂⟩ | ⟨h₁, h₂⟩
+      · rw [M.deletedClusterOfEdge_eq_of_lineOfEdge_eq h
+            (first := first)
+            (second := M.portEdge (M.bottomPortPair hbottom atom.1).first)
+            (by rw [hfirst, h₁]),
+          hcluster]
+        exact M.deletedClusterOfEdge_eq_of_lineOfEdge_eq h (by rw [h₂, hsecond])
+      · rw [M.deletedClusterOfEdge_eq_of_lineOfEdge_eq h
+            (first := first)
+            (second := M.portEdge (M.bottomPortPair hbottom atom.1).second)
+            (by rw [hfirst, h₂]),
+          ← hcluster]
+        exact M.deletedClusterOfEdge_eq_of_lineOfEdge_eq h (by rw [h₁, hsecond])
+  | refl x =>
+      intro first second hfirst hsecond
+      exact M.deletedClusterOfEdge_eq_of_lineOfEdge_eq h
+        (by rw [hfirst, hsecond])
+  | symm x y _ ih =>
+      intro first second hfirst hsecond
+      exact (ih second first hsecond hfirst).symm
+  | trans x y z _ _ ih₁ ih₂ =>
+      intro first second hfirst hsecond
+      exact (ih₁ first (h.lineEnds.bottomEndOf y).1 hfirst
+          (h.lineEnds.lineOfEdge_bottomEndOf y)).trans
+        (ih₂ (h.lineEnds.bottomEndOf y).1 second
+          (h.lineEnds.lineOfEdge_bottomEndOf y) hsecond)
+
+/-- **Lines in one cluster lie in one component of the collision-only graph.** -/
+theorem sameComponent_cCollision_of_sameDeletedCluster (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {first second : M.Edge}
+    (hsame : M.SameDeletedCluster first second) :
+    (M.cCollisionLineGraph hbottom).SameComponent (M.lineOfEdge first)
+      (M.lineOfEdge second) := by
+  induction hsame with
+  | rel x y hadj =>
+      rcases hadj with ⟨atom, firstSide, secondSide, hkind, hx, hy⟩ | hO
+      · refine M.sameComponent_cCollision_of_mem_linesAtAtom hpath htop hbottom
+          ⟨atom, hkind⟩ ?_ ?_
+        · obtain ⟨port, hport, hedge⟩ := (M.edgeAtAtomOnSide_iff _ _ _).mp hx
+          exact (M.mem_linesAtAtom atom _).mpr ⟨port, hport, by rw [hedge.2]⟩
+        · obtain ⟨port, hport, hedge⟩ := (M.edgeAtAtomOnSide_iff _ _ _).mp hy
+          exact (M.mem_linesAtAtom atom _).mpr ⟨port, hport, by rw [hedge.2]⟩
+      · rcases hO with ⟨o, _, hserial⟩ | ⟨o, _, hserial⟩
+        · rw [hserial.2.2]
+          exact Relation.EqvGen.refl _
+        · rw [hserial.2.2]
+          exact Relation.EqvGen.refl _
+  | refl x => exact Relation.EqvGen.refl _
+  | symm x y _ ih => exact Relation.EqvGen.symm _ _ ih
+  | trans x y z _ _ ih₁ ih₂ => exact Relation.EqvGen.trans _ _ _ ih₁ ih₂
+
 end RawIncidence
 
 end Boltzmann.Molecule
