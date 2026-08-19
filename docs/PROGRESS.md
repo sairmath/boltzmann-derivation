@@ -21411,3 +21411,48 @@ bond count, which is where the circularity above bites.
 
 Nothing here claims Proposition 7.2 or any part of it, and everything over
 `MainEstimateContext` remains vacuous.
+
+## What a cluster is, and what relativizing the bound would cost
+
+This entry is an assessment, not a result.  No Lean was added.
+
+### Clusters are collision components of the lines
+
+Two readings settle the shape of the remaining work.
+
+`definition57ExactClusterOfLine` assigns every particle line a single cluster,
+so the clusters partition the lines.  And `deletedClusterOfEdge_eq_of_oSerialAt`
+says serial passage through an `O`-atom does not change an edge's cluster: an
+overlap is transparent *along* a line.  What an `O`-atom does instead is join the
+clusters of the two distinct lines it meets, which is exactly the auxiliary
+multigraph with clusters as vertices and `O`-atoms as edges.
+
+So a cluster is a set of lines closed under collisions -- a connected component
+of the line graph if only the `C`-atoms are taken as edges.  The line/collision
+graph built here uses *all* atoms, `C` and `O` alike, so its components are
+coarser: they merge clusters joined by an overlap.
+
+### What that means for the per-cluster bound
+
+It makes the relativization look natural rather than arbitrary.  The
+`C`-atom-only line graph would have the clusters as its components, and circuit
+rank is already known to be additive over components, so the decomposition would
+come for free at the graph level rather than requiring a restricted
+`RawIncidence`.
+
+It does not make it cheap.  The bound's proof rests on the counting identity
+`bonds + lines = 2 * atoms + empty ends`, which was derived per line and summed
+over all lines and *all* atoms.  Restricted to `C`-atoms the per-line count
+changes: a line's edges are cut by its `O`-atoms as well as its collisions, so
+"one more edge than atoms" is a statement about all atoms and has no immediate
+`C`-only analogue.  Every step of that derivation would have to be redone.
+
+### What is not established
+
+That the components of the `C`-atom-only line graph *are* the clusters.  It is
+consistent with both readings above and is the natural guess, but the cluster
+relation has three generating clauses and only one was read.  Nothing here
+assumes it.
+
+Nothing in this entry claims Proposition 7.2 or any part of it, and everything
+over `MainEstimateContext` remains vacuous.
