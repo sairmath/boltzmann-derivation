@@ -8550,3 +8550,54 @@ Theorem 1.  Predecessor `d98ea1f...` has actual counts
 counts are 9,487/831/832/DAG 831-1768/5,259/7,412/16/16-11.  The next node is
 the three-companion terminal-raw core migration, followed later by canonical
 and global-Maxwellian core capstones.
+
+### Three terminal-raw closed-time endpoints over the eight-field core
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Full inherited page-5/6/13/14/33--34/43/49/54--56/61/62 map; explicit whole raw representation and finite initial spatial-density cap | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalRawAggregate_of_initialAESpatialDensityBound_of_coreAnalyticInputs` | Changes only the analytic package from ten fields to eight.  It retains the terminal AE truncation seam, supplied whole raw representation, and explicit density cap, constructs the whole aggregate bound at fixed scales, and calls the eight-field terminal aggregate endpoint. |
+| Equation (3.15), initial-value clause of (3.16), and zero-layer clause of (3.18), pp. 33--34; equation (5.23), p. 43; equation (5.70) and equations (5.74)--(5.79), pp. 54--55 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_initialAESpatialDensityBound_of_coreAnalyticInputs` | Removes only the supplied raw representation by constructing it forward from the terminal neutral view plus independent truncation, initial-law, and original-flow seams.  The initial density cap remains explicit. |
+| Definition 1.4 and equations (1.13), (1.16), p. 6, with the same inherited map | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputs` | Removes only the explicit density cap by specializing the separately supplied global Maxwellian bound at time zero through `PaperBoltzmannSolution.initial_eq`; the truncation seam remains explicit. |
+
+The authoritative source SHA-256 is
+`cdc0d0bcc230ab27dfee8be1ce15572fc9617fb0232d833cc65f242423591dd6`
+(451 lines/25916 bytes/imports sixteen/public six/private zero).  The original
+three theorem blocks are byte-identical.  Each appended signature differs
+from its counterpart only in its suffix and the ten-to-eight analytic-package
+replacement; all threshold, epsilon, family, particle/log, real-Icc,
+`t.toNNReal`, and raw `paperThetaZero d / 2` data are unchanged.
+
+The zero chain has three separate stages.  Constructing the raw representation
+uses neutral-view equation (3.15), the initial-value clause of (3.16), and the
+zero-layer clause of (3.18), never (3.17), together with separate truncation,
+law, and flow seams.  When the raw representation is already supplied, the
+fixed-scale aggregate-bound constructor projects only
+`initialApproximation`, corresponding to the initial-value clause of (3.16),
+and consumes the supplied raw representation and density cap; it uses no
+equation (3.15), zero-layer (3.18), or truncation seam.  The later
+aggregate-to-zero step uses equation (3.15), zero-layer (3.18), and the
+independent truncation/law/flow seams, but neither (3.16) nor (3.17).  It uses
+the displayed iff only in its `.2` direction, from the resulting whole
+aggregate bound to `ZeroTimeCorrelationBound`, and derives no termwise fact.
+
+The full inherited map also includes Definition 1.3 and equations
+(1.7)--(1.8), (1.11), page 5; equations (1.18), page 6; Definition 1.6 and
+equation (1.30), page 13; equations (1.32), (1.34), page 14; positive
+Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; Proposition 5.16,
+page 49; equation (5.80), page 55; the corrected route toward equations
+(5.81)--(5.82), page 56; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and Steps 1--5, page 62.  The factor `2` in equation (3.19) remains.
+
+The global equation-(1.16) bound in the third theorem is independent of the
+selected-positive-time Maxwellian field in the eight-field core and remains
+an explicit premise.  The construction imposes no sign on the Maxwellian
+amplitude and constructs no solution, family, core package, truncation match,
+or global bound.  It changes no representative and establishes only AE
+finiteness downstream.  It proves no interval subdivision, printed (5.81),
+complete (5.82), Proposition 5.18, reverse representation, Formulae,
+aggregate-to-termwise implication, `B0`, or Theorem 1.  Predecessor
+`4cbaa4c...` has actual counts
+9,487/831/832/DAG 831-1768/5,259/7,412/16/16-11; the pending exact-eight-path
+counts are 9,487/831/832/DAG 831-1768/5,262/7,415/16/16-11.  Next comes the
+canonical auxiliary-override core companion, which does not prove
+truncation for the original data, and then the global-seven-field capstone.

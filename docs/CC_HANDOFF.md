@@ -15,6 +15,97 @@ its older example.
 ### Current checkpoint and verification status
 
 This exact-eight-path verified integration descends directly from clean
+verified predecessor `4cbaa4cc2181c67ff71f407976da0d2d6c0b66f1`.  Its
+scope is exactly the modified terminal-raw source, both declaration
+registries, and the five English ledgers; `Boltzmann.lean` is unchanged.  The
+root-owned unique full verification on this exact staged index passed with
+9,487 build jobs, 831 umbrella modules, 832 trust files, an 831-module/1,768-
+internal-edge DAG, 5,262 axiom declarations using only `Classical.choice`,
+`Quot.sound`, and `propext`, 7,415 blueprint declarations, English 16, and
+links 16 files/11 local links.  Gate 9 performed the expected skip because
+`Boltzmann/Examples.lean` is absent, and generated- and dependency-file gate
+10 was clean.
+
+The frozen source passed strict trust-zero, warnings-as-errors,
+auto-implicit-off checking, the 8,873-job focused target, direct canonical
+downstream, API and allowed-axiom checks, trust and dependency/layer checks,
+hygiene, and independent final-byte review.  The exact-eight dirty static
+umbrella, trust, DAG, registry-count, English, documentation-link, diff, EOF,
+UTF-8, and NUL checks passed before staging.  After the unique full run, only
+this handoff was actualized and restaged; no Lean or full verification was
+rerun.  Only the permitted post-actualization umbrella, English, and
+documentation-link checks were rerun, and all three passed.
+
+#### Three terminal-raw endpoints over the eight-field core
+
+`Boltzmann/Main/CommonClosedTimeTerminalRawAggregateBoundary.lean` is frozen
+at SHA-256
+`cdc0d0bcc230ab27dfee8be1ce15572fc9617fb0232d833cc65f242423591dd6`
+(451 lines, 25916 bytes, sixteen lexical imports, six public declarations,
+and no private declaration).  Its original three ten-field theorem blocks
+are byte-identical.  Three appended declarations, in source and dependency
+order, add `_of_coreAnalyticInputs`; each changes only the positive analytic
+package from ten fields to `CommonPositiveTimeCoreAnalyticInputs`.
+
+The first core endpoint retains explicit terminal
+`Proposition325LayerZeroTruncationMatch`, whole raw representation, and finite
+initial spatial-density cap.  It constructs the fixed-scale whole aggregate
+bound and calls the checkpoint-13 aggregate core endpoint.  The second
+eliminates only the raw-representation premise by constructing that whole
+representation forward from the terminal neutral view and family
+initial-law/original-flow seams; truncation and density remain explicit.  The
+third eliminates only the density premise by specializing the independently
+supplied global equation-(1.16) Maxwellian bound at zero through the supplied
+`PaperBoltzmannSolution`; truncation remains explicit.  Its density constant
+is `ENNReal.ofReal maxwellianA * gaussianMass (2 * beta) d`, with no sign
+assumption on `maxwellianA`.
+
+The zero chain has three distinct stages.  The raw constructor projects
+equation (3.15), the initial-value clause of equation (3.16), and the
+zero-layer clause of equation (3.18), but not equation (3.17), from the
+neutral view and separately consumes the independent truncation, law, and
+flow seams.  In the explicit-raw endpoint, the fixed-scale aggregate-bound
+constructor projects only `initialApproximation`, corresponding to the
+initial-value clause of (3.16), and consumes the raw representation plus
+density cap; it uses neither (3.15), zero-layer (3.18), nor truncation.  The
+later aggregate-to-zero step uses only (3.15), zero-layer (3.18), and the
+independent truncation/law/flow seams, never (3.16) or (3.17).  The displayed
+iff is used only in its `.2` direction, from the resulting whole aggregate
+bound to `ZeroTimeCorrelationBound`; no termwise fact is inferred.
+
+Every other dependency is unchanged: fixed dimension, layer, horizon, beta,
+amplitude, and `Cstar 14`; a positive threshold before every later density,
+solution, flow, epsilon, family, analytic package, terminal premise, particle
+number, and time; explicit `PaperBoltzmannSolution`; positive epsilon and its
+threshold inequality; all eight core fields; `1 <= s <= |log epsilon|`; and
+real `t in [0,T]`.  The raw equation-(1.18) conclusion remains at
+`t.toNNReal`, with exponent `paperThetaZero d / 2`.  Intrinsic `fA`
+measurability and only AE solution/product finiteness are obtained downstream,
+with no representative change or pointwise claim.
+
+The complete map is Definition 1.3 and equations (1.7)--(1.8), (1.11), page
+5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6; Definition
+1.6 and equation (1.30), page 13; equations (1.32), (1.34), page 14; positive
+Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; equation (5.23),
+page 43; Proposition 5.16, page 49; equation (5.70) and equations
+(5.74)--(5.80), pages 54--55; the corrected route toward equations
+(5.81)--(5.82), page 56; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and Steps 1--5, page 62.  The companions are Lean-derived and retain
+equation (3.19)'s factor `2`.
+
+The selected-positive-time Maxwellian field in the core does not imply the
+global bound required by the third endpoint.  This checkpoint constructs no
+family, core package, solution, truncation match, or global Maxwellian bound
+and proves no interval subdivision, printed equation (5.81), complete
+equation (5.82), Proposition 5.18, reverse representation, Formulae,
+aggregate-to-termwise implication, `B0`, or Theorem 1.  The next forward node
+is the canonical auxiliary-override core companion; it will construct an
+overridden auxiliary datum rather than prove truncation for the caller's
+original data.  The final global-seven-field capstone follows later.
+
+### Superseded checkpoint 13 record
+
+This exact-eight-path verified integration descends directly from clean
 verified predecessor `d98ea1f431d9a22f5e0f9c5876944e9cd5992e51`.  Its
 scope is exactly the modified terminal aggregate source, both declaration
 registries, and the five English ledgers; `Boltzmann.lean` is unchanged.  The

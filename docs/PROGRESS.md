@@ -19866,3 +19866,64 @@ interval subdivision, Proposition 5.18 estimate, hierarchy, reverse
 representation, Formulae reconstruction, aggregate-to-termwise implication,
 `B0`, or Theorem 1.  Next migrate the three terminal-raw endpoints to the
 eight-field core; canonical and global-Maxwellian core capstones remain later.
+
+## 2026-08-18: migrate all three terminal-raw endpoints to the core
+
+`Boltzmann/Main/CommonClosedTimeTerminalRawAggregateBoundary.lean` is frozen
+at SHA-256
+`cdc0d0bcc230ab27dfee8be1ce15572fc9617fb0232d833cc65f242423591dd6`
+(451 lines, 25916 bytes, imports sixteen, public six, private zero).  The
+original three ten-field theorem blocks remain byte-identical.  Three new
+tail declarations, in dependency order, add `_of_coreAnalyticInputs` and
+replace only the positive analytic package by
+`CommonPositiveTimeCoreAnalyticInputs`; normalized signatures are otherwise
+identical.
+
+The first core theorem still accepts explicit terminal truncation, whole raw
+aggregate, and finite initial-density-cap premises.  It derives the fixed-
+scale whole aggregate bound and calls the checkpoint-13 core endpoint.  The
+second retains truncation and density but eliminates the raw premise by
+constructing the whole representation forward from the terminal neutral view
+and family law/flow data.  The third retains truncation but eliminates the
+density premise through the explicit paper solution and independently
+supplied global equation-(1.16) Maxwellian bound.  Its derived constant is
+`ENNReal.ofReal maxwellianA * gaussianMass (2 * beta) d`; no amplitude sign is
+assumed.  The selected-time Maxwellian field inside the core cannot be used
+in reverse to obtain that global premise.
+
+The proof route distinguishes three stages.  The raw constructor projects
+equation (3.15), the initial-value clause of equation (3.16), and the zero-
+layer clause of equation (3.18), but not equation (3.17), and separately uses
+the independent truncation, law, and flow seams.  The explicit-raw fixed-scale
+aggregate constructor projects only `initialApproximation`, corresponding to
+the initial-value clause of (3.16), and consumes the raw representation plus
+density cap; it uses no (3.15), zero-layer (3.18), or truncation seam.  The
+later aggregate-to-zero step uses only (3.15), zero-layer (3.18), and the
+separate truncation/law/flow seams, never (3.16) or (3.17).  The displayed iff
+is consumed only in its `.2` direction, from the resulting whole aggregate
+bound to `ZeroTimeCorrelationBound`; no aggregate is decomposed termwise.
+
+The complete inherited map is Definition 1.3 and equations (1.7)--(1.8),
+(1.11), page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6;
+Definition 1.6 and equation (1.30), page 13; equations (1.32), (1.34), page
+14; positive Proposition 3.25 and equations (3.14)--(3.19), pages 33--34;
+equation (5.23), page 43; Proposition 5.16, page 49; equation (5.70) and
+equations (5.74)--(5.80), pages 54--55; the corrected route toward
+(5.81)--(5.82), page 56; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and Steps 1--5, page 62.  These compositions are Lean-derived, not
+verbatim, and preserve equation (3.19)'s factor `2`.
+
+Source strict, focused-target, canonical-downstream, API, allowed-axiom,
+trust/layer/DAG, hygiene, and independent final-byte checks passed before
+integration.  Clean predecessor `4cbaa4c...` has actual counts
+9,487/831/832/DAG 831-1768/5,259/7,412/English 16/links 16-11.  This pending
+exact-eight-path static integration keeps build/module/trust/DAG counts and
+projects 5,262 axiom declarations, 7,415 blueprint declarations, English 16,
+and links 16-11.  No full verification, staging, or commit has occurred.
+
+This checkpoint constructs no family, core package, solution, truncation
+match, or global Maxwellian bound and proves no printed equation (5.81),
+complete equation (5.82), Proposition 5.18, reverse representation,
+Formulae, aggregate-to-termwise implication, `B0`, or Theorem 1.  Next add
+the canonical auxiliary-override core companion without claiming truncation
+for the original data; the final global-seven-field capstone then remains.
