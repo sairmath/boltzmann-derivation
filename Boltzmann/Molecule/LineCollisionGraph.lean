@@ -2975,6 +2975,131 @@ theorem two_mul_card_cAtom_add_card_collisionFreeLines_le (M : RawIncidence)
   rw [M.card_cSkeletonBond_eq_sum_card_bondsOnLine hpath]
   omega
 
+
+/-! ## Collisions of one cluster choose lines in one component -/
+
+theorem lineOfEdge_lastEdge_eq_lineOfSegment (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (segment : M.CSkeletonEdge) :
+    M.lineOfEdge (M.orientedCSkeletonEdge hpath segment).lastEdge =
+      M.lineOfSegment hpath segment := by
+  have hclass : M.maximalOvSegmentEdges
+      (M.orientedCSkeletonEdge hpath segment).firstEdge = segment.1 :=
+    M.eq_of_mem_maximalOvSegments_of_mem
+      (M.maximalOvSegmentEdges_mem_maximalOvSegments _) segment.2
+      (M.self_mem_maximalOvSegmentEdges _)
+      (M.firstEdge_mem_segment hpath segment)
+  have hlastMem : (M.orientedCSkeletonEdge hpath segment).lastEdge ∈
+      M.maximalOvSegmentEdges
+        (M.orientedCSkeletonEdge hpath segment).firstEdge := by
+    rw [hclass]
+    exact M.lastEdge_mem_segment hpath segment
+  exact (M.lineOfEdge_eq_of_sameMaximalOvSegment
+    ((M.mem_maximalOvSegmentEdges _ _).mp hlastMem)).symm
+
+/-- A boundary collision of a segment lies on the segment's line. -/
+theorem mem_linesAtAtom_lineOfSegment (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (segment : M.CSkeletonEdge)
+    {atom : M.CAtom}
+    (hatom : atom ∈ M.cSkeletonEndpoints hpath segment) :
+    M.lineOfSegment hpath segment ∈ M.linesAtAtom atom.1 := by
+  rw [M.mem_cSkeletonEndpoints] at hatom
+  rcases hatom with hfirst | hlast
+  · obtain ⟨port, hportAtom, _, hportEdge⟩ :=
+      (M.edgeAtAtomOnSide_iff atom.1 .top _).mp hfirst
+    exact (M.mem_linesAtAtom atom.1 _).mpr
+      ⟨port, hportAtom, by rw [hportEdge]; rfl⟩
+  · obtain ⟨port, hportAtom, _, hportEdge⟩ :=
+      (M.edgeAtAtomOnSide_iff atom.1 .bottom _).mp hlast
+    exact (M.mem_linesAtAtom atom.1 _).mpr
+      ⟨port, hportAtom, by
+        rw [hportEdge]
+        exact M.lineOfEdge_lastEdge_eq_lineOfSegment hpath segment⟩
+
+/-- **Collisions in one `C`-skeleton cluster choose lines in one component.** -/
+theorem componentOf_lineOfAtom_congr_cCollision (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {first second : M.CAtom}
+    (hsame : M.SameCSkeletonCluster hpath first second) :
+    (M.cCollisionLineGraph hbottom).componentOf
+        (M.lineOfAtom hbottom first.1) =
+      (M.cCollisionLineGraph hbottom).componentOf
+        (M.lineOfAtom hbottom second.1) := by
+  induction hsame with
+  | rel a b hadj =>
+      obtain ⟨_, bond, ha, hb⟩ := hadj
+      have hstep : ∀ c : M.CAtom,
+          c ∈ M.cSkeletonEndpoints hpath bond.1 →
+          (M.cCollisionLineGraph hbottom).componentOf
+              (M.lineOfAtom hbottom c.1) =
+            (M.cCollisionLineGraph hbottom).componentOf
+              (M.lineOfSegment hpath bond.1) := by
+        intro c hc
+        refine ((M.cCollisionLineGraph hbottom).componentOf_eq_iff _ _).mpr ?_
+        exact M.sameComponent_cCollision_of_mem_linesAtAtom hpath htop hbottom c
+          (M.lineOfAtom_mem_linesAtAtom hbottom c.1)
+          (M.mem_linesAtAtom_lineOfSegment hpath bond.1 hc)
+      rw [hstep a ha, hstep b hb]
+  | refl a => rfl
+  | symm a b _ ih => exact ih.symm
+  | trans a b c _ _ ih₁ ih₂ => exact ih₁.trans ih₂
+
+
+noncomputable instance cSkeletonClusterFintype (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) : Fintype (M.CSkeletonCluster hpath) :=
+  Fintype.ofFinite _
+
+/-- **Every line component comes from a cluster or from a collision-free
+line.** -/
+theorem surjective_cCollisionComponentSource (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    Function.Surjective
+      (fun x : M.CSkeletonCluster hpath ⊕
+          {line : M.Line // line ∈ M.collisionFreeLines} =>
+        match x with
+        | .inl cluster => (M.cCollisionLineGraph hbottom).componentOf
+            (M.lineOfAtom hbottom (Quotient.out cluster).1)
+        | .inr line => (M.cCollisionLineGraph hbottom).componentOf line.1) := by
+  classical
+  intro component
+  have hLC : (M.cCollisionLineGraph hbottom).componentOf
+      (Quotient.out component) = component := Quotient.out_eq component
+  by_cases hfree : M.collisionsOnLine (Quotient.out component) = ∅
+  · refine ⟨.inr ⟨Quotient.out component, ?_⟩, hLC⟩
+    show Quotient.out component ∈ M.collisionFreeLines
+    simp [collisionFreeLines, hfree]
+  · obtain ⟨atom, hatom⟩ := Finset.nonempty_iff_ne_empty.mpr hfree
+    obtain ⟨honLine, hkind⟩ := (M.mem_collisionsOnLine _ atom).mp hatom
+    refine ⟨.inl (cSkeletonClusterOf hpath ⟨atom, hkind⟩), ?_⟩
+    have hsame : M.SameCSkeletonCluster hpath
+        (Quotient.out (cSkeletonClusterOf hpath ⟨atom, hkind⟩))
+        ⟨atom, hkind⟩ :=
+      (cSkeletonClusterOf_eq_iff hpath _ _).mp (Quotient.out_eq _)
+    have hline : (M.cCollisionLineGraph hbottom).componentOf
+          (M.lineOfAtom hbottom atom) =
+        (M.cCollisionLineGraph hbottom).componentOf (Quotient.out component) :=
+      ((M.cCollisionLineGraph hbottom).componentOf_eq_iff _ _).mpr
+        (M.sameComponent_cCollision_of_mem_linesAtAtom hpath htop hbottom
+          ⟨atom, hkind⟩ (M.lineOfAtom_mem_linesAtAtom hbottom atom)
+          ((M.mem_linesAtAtom atom _).mpr honLine))
+    show (M.cCollisionLineGraph hbottom).componentOf
+      (M.lineOfAtom hbottom
+        (Quotient.out (cSkeletonClusterOf hpath ⟨atom, hkind⟩)).1) = component
+    rw [M.componentOf_lineOfAtom_congr_cCollision hpath htop hbottom hsame,
+      hline, hLC]
+
+/-- **The line components are at most the clusters plus the collision-free
+lines.** -/
+theorem card_cCollisionComponent_le (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    Fintype.card (M.cCollisionLineGraph hbottom).Component ≤
+      Fintype.card (M.CSkeletonCluster hpath) + M.collisionFreeLines.card := by
+  classical
+  have hle := Fintype.card_le_of_surjective _
+    (M.surjective_cCollisionComponentSource hpath htop hbottom)
+  rwa [Fintype.card_sum, Fintype.card_coe] at hle
+
 end RawIncidence
 
 end Boltzmann.Molecule
