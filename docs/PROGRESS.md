@@ -21531,3 +21531,36 @@ proved.  Nothing here bounds anything.
 
 Nothing claims Proposition 7.2 or any part of it, and everything over
 `MainEstimateContext` remains vacuous.
+
+## The per-cluster collision count, and a correction
+
+### Proved
+
+A component subgraph has exactly one component, so its circuit rank identity
+reads directly: the collisions of a component number one fewer than its lines,
+plus its circuit rank.  Since the components of the collision-only line graph
+are the clusters, this is the source's `Lambda + Gamma` shape for a single
+cluster.  Summing over components -- every collision belongs to exactly one --
+assembles the total.
+
+### A correction to an earlier entry
+
+An earlier entry said the per-cluster statement `C-atoms <= lines - 1 +
+recollisions` "has to be proved on the cluster's own graphs" and called it the
+real cost.  That was too pessimistic about which half is hard.  The Euler half
+is immediate once the clusters are known to be components, which they now are;
+it needed no per-line counting at all.
+
+What actually remains is the *rank comparison*: the rank appearing above is that
+of the collision-only line graph restricted to the cluster, while the
+development's recollision number is the circuit rank of the cluster's bond
+multigraph.  Globally those two were compared, at the cost of the counting
+identity and a surjection between component sets.  Per cluster neither is
+available, and nothing here supplies them.
+
+### What this does not do
+
+It does not bound the collisions.  The right-hand side contains a circuit rank
+that nothing yet bounds, and identifying that rank with `Gamma` is exactly the
+comparison just described.  Nothing here claims Proposition 7.2 or any part of
+it, and everything over `MainEstimateContext` remains vacuous.
