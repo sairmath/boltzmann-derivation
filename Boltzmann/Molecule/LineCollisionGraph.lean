@@ -2738,6 +2738,87 @@ theorem deletedClusterOfEdge_eq_of_cSkeletonAdjacent (M : RawIncidence)
     M.deletedClusterOfEdge_eq_of_mem_cSkeletonEndpoints hpath bond.1
       hsecondMem hsecond]
 
+
+/-! ## The cluster of a collision -/
+
+/-- The deleted cluster of a collision, read off one of its bottom ports. -/
+noncomputable def deletedClusterOfCAtom (M : RawIncidence)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (atom : M.CAtom) :
+    M.DeletedCluster :=
+  M.deletedClusterOfEdge
+    (M.portEdge (M.bottomPortPair hbottom atom.1).first)
+
+/-- **Any edge at a collision has the collision's cluster.** -/
+theorem deletedClusterOfCAtom_eq (M : RawIncidence)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (atom : M.CAtom) {edge : M.Edge}
+    {side : Side} (hedge : M.EdgeAtAtomOnSide atom.1 side edge) :
+    M.deletedClusterOfEdge edge = M.deletedClusterOfCAtom hbottom atom := by
+  have hbot : M.EdgeAtAtomOnSide atom.1 .bottom
+      (M.portEdge (M.bottomPortPair hbottom atom.1).first) :=
+    ⟨(M.bottomPortPair hbottom atom.1).first, BottomPortPair.first_mem _, rfl⟩
+  exact M.deletedClusterOfEdge_eq_of_cAtom atom.2 hedge hbot
+
+/-- **Collisions in one `C`-skeleton cluster lie in one deleted cluster.** -/
+theorem deletedClusterOfCAtom_eq_of_sameCSkeletonCluster (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {first second : M.CAtom}
+    (hsame : M.SameCSkeletonCluster hpath first second) :
+    M.deletedClusterOfCAtom hbottom first =
+      M.deletedClusterOfCAtom hbottom second := by
+  induction hsame with
+  | rel a b hadj =>
+      have hedgeA : M.EdgeAtAtomOnSide a.1 .bottom
+          (M.portEdge (M.bottomPortPair hbottom a.1).first) :=
+        ⟨(M.bottomPortPair hbottom a.1).first, BottomPortPair.first_mem _, rfl⟩
+      have hedgeB : M.EdgeAtAtomOnSide b.1 .bottom
+          (M.portEdge (M.bottomPortPair hbottom b.1).first) :=
+        ⟨(M.bottomPortPair hbottom b.1).first, BottomPortPair.first_mem _, rfl⟩
+      exact M.deletedClusterOfEdge_eq_of_cSkeletonAdjacent hpath hadj hedgeA
+        hedgeB
+  | refl a => rfl
+  | symm a b _ ih => exact ih.symm
+  | trans a b c _ _ ih₁ ih₂ => exact ih₁.trans ih₂
+
+
+/-- **A collision on an edge is a boundary endpoint of that edge's segment.**
+
+Above the collision the edge starts the segment; below it, the edge ends it. -/
+theorem mem_cSkeletonEndpoints_of_edgeAtAtomOnSide (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {atom : M.CAtom} {edge : M.Edge}
+    {side : Side} (hedge : M.EdgeAtAtomOnSide atom.1 side edge) :
+    atom ∈ M.cSkeletonEndpoints hpath (M.maximalOvSegmentOf edge) := by
+  classical
+  have hmem : edge ∈
+      (M.orientedCSkeletonEdge hpath (M.maximalOvSegmentOf edge)).edges := by
+    rw [← List.mem_toFinset,
+      M.orientedCSkeletonEdge_toFinset hpath (M.maximalOvSegmentOf edge)]
+    exact M.mem_maximalOvSegmentOf edge
+  rw [M.mem_cSkeletonEndpoints]
+  cases side with
+  | top =>
+      obtain ⟨lower, hserial⟩ := hpath.exists_serialAt_of_top_incidence hedge
+      have hfirst := M.eq_firstEdge_of_cAtom_below hpath atom.2 hserial hmem
+      exact Or.inl (by rw [← hfirst]; exact hedge)
+  | bottom =>
+      obtain ⟨port, hportAtom, hportSide, hportEdge⟩ :=
+        (M.edgeAtAtomOnSide_iff atom.1 .bottom edge).mp hedge
+      obtain ⟨upper, hserial⟩ := hpath.exists_serialAt_portEdge
+        ((M.mem_bottomPortsAt atom.1 port).mpr ⟨hportAtom, hportSide⟩)
+      rw [hportEdge] at hserial
+      have hlast := M.eq_lastEdge_of_cAtom_above hpath atom.2 hserial hmem
+      exact Or.inr (by rw [← hlast]; exact hedge)
+
+/-- **Two collisions on one edge lie in one `C`-skeleton cluster.** -/
+theorem cSkeletonClusterOf_eq_of_edgeAtAtomOnSide (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {first second : M.CAtom} {edge : M.Edge}
+    {firstSide secondSide : Side}
+    (hfirst : M.EdgeAtAtomOnSide first.1 firstSide edge)
+    (hsecond : M.EdgeAtAtomOnSide second.1 secondSide edge) :
+    M.cSkeletonClusterOf hpath first = M.cSkeletonClusterOf hpath second :=
+  M.cSkeletonClusterOf_eq_of_mem_endpoints hpath (M.maximalOvSegmentOf edge)
+    (M.mem_cSkeletonEndpoints_of_edgeAtAtomOnSide hpath hfirst)
+    (M.mem_cSkeletonEndpoints_of_edgeAtAtomOnSide hpath hsecond)
+
 end RawIncidence
 
 end Boltzmann.Molecule
