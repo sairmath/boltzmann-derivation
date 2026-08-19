@@ -5832,3 +5832,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Combinatorics.FiniteUndirectedMultigraph.card_incidentVertices
 #print axioms Boltzmann.Combinatorics.FiniteUndirectedMultigraph.sum_card_incidentEdges
 #print axioms Boltzmann.Molecule.RawIncidence.sum_card_incidentEdges_cCollisionLineGraph
+#print axioms Boltzmann.Molecule.RawIncidence.not_oSerialNext_of_cAtom_above
+#print axioms Boltzmann.Molecule.RawIncidence.not_oSerialNext_of_cAtom_below

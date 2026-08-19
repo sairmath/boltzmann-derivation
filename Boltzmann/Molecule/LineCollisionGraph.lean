@@ -1671,6 +1671,34 @@ theorem sum_card_incidentEdges_cCollisionLineGraph (M : RawIncidence)
   (M.cCollisionLineGraph hbottom).sum_card_incidentEdges
     fun atom => M.lineEndpoints_not_isDiag hpath hbottom atom.1
 
+
+/-! ## Ov-segments stop at collisions -/
+
+/-- **A collision above an edge blocks every O-serial successor.**
+
+An `O`-serial step out of an edge passes through the atom above it, and that
+atom is unique.  If it is a collision, there is no such step. -/
+theorem not_oSerialNext_of_cAtom_above (M : RawIncidence)
+    (h : M.LinePathWellFormed) {atom : M.Atom} (hkind : M.atomKind atom = .C)
+    {lower upper : M.Edge} (hserial : M.SerialAt atom lower upper)
+    (other : M.Edge) : ¬ M.OSerialNext lower other := by
+  rintro ⟨overlap, hoverlap, hoSerial⟩
+  have heq : overlap = atom :=
+    h.eq_atom_of_edgeAtAtomOnSide hoSerial.1 hserial.1
+  rw [heq, hkind] at hoverlap
+  exact absurd hoverlap (by simp)
+
+/-- **A collision below an edge blocks every O-serial predecessor.** -/
+theorem not_oSerialNext_of_cAtom_below (M : RawIncidence)
+    (h : M.LinePathWellFormed) {atom : M.Atom} (hkind : M.atomKind atom = .C)
+    {lower upper : M.Edge} (hserial : M.SerialAt atom lower upper)
+    (other : M.Edge) : ¬ M.OSerialNext other upper := by
+  rintro ⟨overlap, hoverlap, hoSerial⟩
+  have heq : overlap = atom :=
+    h.eq_atom_of_edgeAtAtomOnSide hoSerial.2.1 hserial.2.1
+  rw [heq, hkind] at hoverlap
+  exact absurd hoverlap (by simp)
+
 end RawIncidence
 
 end Boltzmann.Molecule
