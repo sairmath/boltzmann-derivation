@@ -15,6 +15,74 @@ its older example.
 ### Current checkpoint and verification status
 
 This exact-nine-path verified integration descends directly from clean
+verified predecessor `6ffa86fb7dc069ca5962e8be58b519f765e809fc`.  Its
+scope is exactly the two modified common rate/consumer sources, both
+declaration registries, and the five English ledgers; `Boltzmann.lean` is
+unchanged.  The root-owned unique full verification on this exact staged
+index passed with 9,487 build jobs, 831 umbrella modules, 832 trust files, an
+831-module/1,768-internal-edge DAG, 5,250 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,403 blueprint declarations,
+English 16, and links 16 files/11 local links.  Gate 9 performed the expected
+skip because `Boltzmann/Examples.lean` is absent, and generated- and
+dependency-file gate 10 was clean.
+
+The frozen sources passed strict trust-zero, warnings-as-errors,
+auto-implicit-off checking, direct downstream checks, the focused target,
+external API and allowed-axiom checks, dependency/cycle and layer checks,
+hygiene, and independent final-byte review.  The exact-nine dirty static
+umbrella, trust, DAG, registry-count, English, documentation-link, diff, EOF,
+UTF-8, and NUL checks passed before staging.  After the unique full run, only
+this handoff was actualized and restaged; no Lean or full verification was
+rerun.  Only the permitted post-actualization umbrella, English, and
+documentation-link checks were rerun, and all three passed.
+
+### AE-minimal common rate and selected-final-time consumers
+
+`PageSixtyTwoCommonFinalRateClosure.lean` is frozen at SHA-256
+`124011a34361534bcc46f7fe3671e8580c0d0f394eded0eac6ec9fb32e467f11`
+(162 lines, 8531 bytes, seven lexical imports, three public declarations,
+and no private declaration).  Its new core is the old scalar-closure theorem
+with only explicit `fA` measurability and pointwise solution finiteness
+deleted.  It preserves every other binder, the all-dimensional common
+remainder, remaining measurability, solution mass, flow, Maxwellian bound,
+epsilon/rate carrier, supplied scalar closure, and conclusion.  It invokes
+the committed final-assembly core and then the same scalar comparison; it
+constructs no rate or threshold.
+
+`PageSixtyTwoCommonPaperRateConsumer.lean` is frozen at SHA-256
+`e737b2bc47574c8135dc593fb64b2c537b52c063ab461713f8a0f06964a94681`
+(347 lines, 17910 bytes, eleven lexical imports, four public declarations,
+and no private declaration).  Its bounded-width and fixed-scales cores make
+the same two-premise deletion while retaining the fixed binders, positive
+threshold before later contexts, width bound or exact `tau`, epsilon
+inequality, `s` and log cap, every remaining analytic premise, and the raw
+selected-final-time `paperThetaZero d / 2` conclusion.  Fixed scales remains
+only the forward equality specialization.  The old scalar, bounded-width,
+and fixed-scales declaration blocks are byte-identical and continue to expose
+their pointwise APIs.
+
+The omitted facts come only from the prior final-assembly core: formal-carrier
+measurability supplies `fA`, and supplied measurable unit mass plus finite-
+product measurability and Tonelli yield only AE solution/product-density
+finiteness.  No representative is changed and no pointwise conclusion is
+inferred.  The complete inherited map is equation (1.18), page 6; equations
+(3.14)--(3.19), pages 33--34; Proposition 5.16, page 49; Propositions
+6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.  The
+consumer additionally uses Definition 1.6 and equations (1.32), (1.34), page
+14.  The equation-(3.19) factor `2` and all-dimensional remainder remain
+unchanged.
+
+This Lean-derived interface reduction constructs no zero- or uniform-time
+endpoint, representation reversal, aggregate-to-termwise implication,
+Proposition 5.18, or Theorem 1.  No analytic-input record, positive-time
+family, or closed-time capstone is migrated.  The next honest checkpoint is
+packaging from ten fields to eight and from the global-Maxwellian-reduced nine
+fields to seven, followed by forward migration of family/capstone consumers;
+it must not introduce a common-to-legacy reverse bridge.
+
+### Superseded checkpoint 9 record
+
+This exact-nine-path verified integration descends directly from clean
 verified predecessor `c7b8d899d7c57dae7fbbd5e7602454b01dd87b0f`.  Its
 scope is exactly the two modified common source owners, both declaration
 registries, and the five English ledgers; `Boltzmann.lean` is unchanged.  The
@@ -36,7 +104,7 @@ run, only this handoff was actualized and restaged; no Lean or full
 verification was rerun.  Only the permitted post-actualization umbrella,
 English, and documentation-link checks were rerun, and all three passed.
 
-### Common final-assembly AE-finiteness reduction
+#### Common final-assembly AE-finiteness reduction
 
 `PageSixtyTwoCommonRemainderL1Boundary.lean` is frozen at SHA-256
 `8fb9a15f4a4d5d498e8941850674a2855e095ce3f2320c32d6385fa777dbb6b0`

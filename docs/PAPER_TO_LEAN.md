@@ -8370,6 +8370,37 @@ predecessor `ad1bba4c...` has actual counts
 counts are 9,487/831/832/DAG 831-1765/5,245/7,398/16/16-11.  No Lean or full
 verification, staging, or commit has occurred for this checkpoint.
 
+### AE-minimal common rate closure and paper-rate endpoints
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (1.18), p. 6; equations (3.14)--(3.19), pp. 33--34; Proposition 5.16, p. 49; Propositions 6.1--6.3 and equations (6.1)--(6.5), p. 61; Steps 1--5, p. 62 | `Boltzmann.Estimates.RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1_core` | Calls the AE-minimal final assembly and the same supplied scalar closure.  Relative to the old theorem, it deletes only explicit `fA` measurability and pointwise solution finiteness; it neither constructs a rate/threshold nor changes the epsilon-power conclusion. |
+| Definition 1.6 and equations (1.32), (1.34), p. 14, together with the complete inherited map above | `Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_boundedWidth_of_remainderL1_core`; `Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_fixedScales_of_remainderL1_core` | Preserve the exact threshold dependencies, bounded or fixed width, common context, `s` and log cap, remaining analytic premises, and raw `paperThetaZero d / 2` conclusion.  Fixed scales is only the forward equality specialization. |
+
+The final-assembly core supplies intrinsic `fA` measurability and derives
+only almost-everywhere solution and product-density finiteness from the
+still-supplied solution measurability and unit mass.  It does not change a
+representative or prove pointwise finiteness.  The common all-dimensional
+remainder, all remaining measurability assumptions, flow, Maxwellian bound,
+and scalar closure remain explicit.  The old three theorem blocks are
+byte-identical and retain their pointwise interfaces.
+
+The frozen sources are
+`124011a34361534bcc46f7fe3671e8580c0d0f394eded0eac6ec9fb32e467f11`
+(162 lines/8531 bytes/imports seven/public three/private zero) and
+`e737b2bc47574c8135dc593fb64b2c537b52c063ab461713f8a0f06964a94681`
+(347 lines/17910 bytes/imports eleven/public four/private zero).  The factor
+`2` from equation (3.19) is unchanged.  The reductions are Lean-derived and
+prove no zero- or uniform-time endpoint, rate construction in the scalar
+closure, reverse map, aggregate-to-termwise inference, Proposition 5.18, or
+Theorem 1.  No analytic-input record, family, or closed-time capstone is
+migrated.
+
+Predecessor `6ffa86fb...` has actual counts
+9,487/831/832/DAG 831-1768/5,247/7,400/16/16-11; pending exact-nine-path
+counts are 9,487/831/832/DAG 831-1768/5,250/7,403/16/16-11.  No Lean or full
+verification, staging, or commit has occurred for this integration.
+
 ### Common final-assembly almost-everywhere finiteness reduction
 
 | Direct paper source | Lean declaration | Exact status |

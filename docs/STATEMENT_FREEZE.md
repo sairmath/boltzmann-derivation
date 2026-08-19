@@ -10134,6 +10134,58 @@ common rate closure and its theorem-facing consumer.  Analytic-record
 packaging from ten fields to eight and from nine fields to seven follows
 only after that consumer path is ready.
 
+## Common rate-closure and paper-consumer AE-core freeze
+
+The frozen sources are
+`Boltzmann/Estimates/PageSixtyTwoCommonFinalRateClosure.lean`, SHA-256
+`124011a34361534bcc46f7fe3671e8580c0d0f394eded0eac6ec9fb32e467f11`
+(162 lines, 8531 bytes, imports seven, public three, private zero), and
+`Boltzmann/Estimates/PageSixtyTwoCommonPaperRateConsumer.lean`, SHA-256
+`e737b2bc47574c8135dc593fb64b2c537b52c063ab461713f8a0f06964a94681`
+(347 lines, 17910 bytes, imports eleven, public four, private zero).  They
+freeze these declarations in dependency order:
+
+```lean
+Boltzmann.Estimates.RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1_core
+Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_boundedWidth_of_remainderL1_core
+Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_selectedFinalTime_le_paperTheta_fixedScales_of_remainderL1_core
+```
+
+Each declaration is its old counterpart with only explicit `fA`
+measurability and pointwise solution finiteness removed.  Every other binder,
+threshold dependency, width relation, epsilon carrier, particle/log range,
+remaining measurability, common remainder, unit mass, flow, Maxwellian or
+scalar-closure premise, and conclusion is unchanged.  The fixed-scales
+declaration is only the forward equality specialization.  The old three
+theorem blocks and the scalar-closure definition remain byte-identical.
+
+The committed final-assembly core obtains `fA` measurability from its formal
+carrier and derives only AE solution/product-density finiteness from supplied
+measurability, exact unit mass, finite-product measurability, and Tonelli.  No
+representative is changed and no pointwise result is frozen.  The source map
+is equation (1.18), page 6; equations (3.14)--(3.19), pages 33--34;
+Proposition 5.16, page 49; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; Steps 1--5, page 62; and, for the consumer, Definition 1.6 and
+equations (1.32), (1.34), page 14.  The factor `2` and all-dimensional
+remainder remain unchanged.
+
+The freeze constructs no rate or threshold in the scalar closure, zero- or
+uniform-time statement, reverse representation, aggregate-to-termwise
+implication, Proposition 5.18, or Theorem 1.  It migrates no analytic-input
+record, positive-time family, or closed-time capstone.
+
+Predecessor `6ffa86fb...` has actual
+9,487/831/832/DAG 831-1768/5,247/7,400/English 16/links 16-11.  This pending
+exact-nine-path integration projects
+9,487/831/832/DAG 831-1768/5,250/7,403/English 16/links 16-11.  Source-local
+strict, focused-target, downstream, API, allowed-axiom, dependency/layer,
+hygiene, and independent final-byte gates passed before integration.  No
+Lean or full verification, staging, or commit has occurred during
+integration.
+
+The next checkpoint packages the reduction as ten-to-eight and nine-to-seven
+analytic records before moving the family and capstone consumers forward.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
