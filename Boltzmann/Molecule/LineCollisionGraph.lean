@@ -2675,6 +2675,69 @@ theorem two_mul_card_cAtom_le_card_cSkeletonBond (M : RawIncidence)
   rw [M.card_cSkeletonBond_eq_sum_card_bondsOnLine hpath]
   exact M.two_mul_card_cAtom_le_sum_card_bondsOnLine hpath htop hbottom
 
+
+/-! ## The C-skeleton adjacency respects the deleted cluster -/
+
+theorem lastEdge_mem_segment (M : RawIncidence) (hpath : M.LinePathWellFormed)
+    (segment : M.CSkeletonEdge) :
+    (M.orientedCSkeletonEdge hpath segment).lastEdge ∈ segment.1 := by
+  rw [← M.orientedCSkeletonEdge_toFinset hpath segment, List.mem_toFinset]
+  exact OvSegment.lastEdge_mem _
+
+/-- The two boundary edges of a segment lie in one deleted cluster. -/
+theorem deletedClusterOfEdge_firstEdge_eq_lastEdge (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (segment : M.CSkeletonEdge) :
+    M.deletedClusterOfEdge (M.orientedCSkeletonEdge hpath segment).firstEdge =
+      M.deletedClusterOfEdge
+        (M.orientedCSkeletonEdge hpath segment).lastEdge := by
+  have hclass : M.maximalOvSegmentEdges
+      (M.orientedCSkeletonEdge hpath segment).firstEdge = segment.1 :=
+    M.eq_of_mem_maximalOvSegments_of_mem
+      (M.maximalOvSegmentEdges_mem_maximalOvSegments _) segment.2
+      (M.self_mem_maximalOvSegmentEdges _)
+      (M.firstEdge_mem_segment hpath segment)
+  have hlastMem : (M.orientedCSkeletonEdge hpath segment).lastEdge ∈
+      M.maximalOvSegmentEdges
+        (M.orientedCSkeletonEdge hpath segment).firstEdge := by
+    rw [hclass]
+    exact M.lastEdge_mem_segment hpath segment
+  have hfirst : M.SameMaximalOvSegment
+      (M.orientedCSkeletonEdge hpath segment).firstEdge
+      (M.orientedCSkeletonEdge hpath segment).lastEdge :=
+    (M.mem_maximalOvSegmentEdges _ _).mp hlastMem
+  exact M.deletedClusterOfEdge_eq_of_lineOfEdge_eq hpath
+    (M.lineOfEdge_eq_of_sameMaximalOvSegment hfirst)
+
+/-- An edge at a boundary collision of a bond lies in the bond's cluster. -/
+theorem deletedClusterOfEdge_eq_of_mem_cSkeletonEndpoints (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (segment : M.CSkeletonEdge) {atom : M.CAtom}
+    (hatom : atom ∈ M.cSkeletonEndpoints hpath segment) {edge : M.Edge}
+    {side : Side} (hedge : M.EdgeAtAtomOnSide atom.1 side edge) :
+    M.deletedClusterOfEdge edge =
+      M.deletedClusterOfEdge
+        (M.orientedCSkeletonEdge hpath segment).firstEdge := by
+  rw [M.mem_cSkeletonEndpoints] at hatom
+  rcases hatom with hfirst | hlast
+  · exact M.deletedClusterOfEdge_eq_of_cAtom atom.2 hedge hfirst
+  · rw [M.deletedClusterOfEdge_eq_of_cAtom atom.2 hedge hlast]
+    exact (M.deletedClusterOfEdge_firstEdge_eq_lastEdge hpath segment).symm
+
+/-- **`C`-skeleton adjacency keeps the deleted cluster.**
+
+Two collisions joined by a bond have all their edges in one cluster. -/
+theorem deletedClusterOfEdge_eq_of_cSkeletonAdjacent (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {first second : M.CAtom}
+    (hadj : M.CSkeletonAdjacent hpath first second)
+    {firstEdge secondEdge : M.Edge} {firstSide secondSide : Side}
+    (hfirst : M.EdgeAtAtomOnSide first.1 firstSide firstEdge)
+    (hsecond : M.EdgeAtAtomOnSide second.1 secondSide secondEdge) :
+    M.deletedClusterOfEdge firstEdge = M.deletedClusterOfEdge secondEdge := by
+  obtain ⟨_, bond, hfirstMem, hsecondMem⟩ := hadj
+  rw [M.deletedClusterOfEdge_eq_of_mem_cSkeletonEndpoints hpath bond.1
+      hfirstMem hfirst,
+    M.deletedClusterOfEdge_eq_of_mem_cSkeletonEndpoints hpath bond.1
+      hsecondMem hsecond]
+
 end RawIncidence
 
 end Boltzmann.Molecule
