@@ -1861,6 +1861,75 @@ theorem card_collisionBottomPortsOnLine_le (M : RawIncidence)
     exact M.port_eq_of_portEdge_of_portSide hpath rfl hfirstSide hedge.symm
       hsecondSide
 
+
+/-- The collisions lying on a given line. -/
+def collisionsOnLine (M : RawIncidence) (line : M.Line) : Finset M.Atom := by
+  classical
+  exact (M.atomsOnLine line).filter fun atom => M.atomKind atom = .C
+
+@[simp] theorem mem_collisionsOnLine (M : RawIncidence) (line : M.Line)
+    (atom : M.Atom) :
+    atom ∈ M.collisionsOnLine line ↔
+      M.AtomOnLine atom line ∧ M.atomKind atom = .C := by
+  classical
+  simp [collisionsOnLine]
+
+/-- **A line's collision bottom ports count its collisions.**
+
+A collision has two bottom ports reaching two distinct lines, so exactly one of
+them lies on any given line through it. -/
+theorem card_collisionBottomPortsOnLine (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (line : M.Line) :
+    (M.collisionBottomPortsOnLine line).card =
+      (M.collisionsOnLine line).card := by
+  classical
+  refine Finset.card_bij (fun port _ => M.portAtom port) ?_ ?_ ?_
+  · intro port hport
+    obtain ⟨_, hkind, hline⟩ := (M.mem_collisionBottomPortsOnLine line port).mp hport
+    exact (M.mem_collisionsOnLine line _).mpr ⟨⟨port, rfl, hline⟩, hkind⟩
+  · intro first hfirst second hsecond heq
+    obtain ⟨hfirstSide, _, hfirstLine⟩ :=
+      (M.mem_collisionBottomPortsOnLine line first).mp hfirst
+    obtain ⟨hsecondSide, _, hsecondLine⟩ :=
+      (M.mem_collisionBottomPortsOnLine line second).mp hsecond
+    have hpair := M.bottomPortPair hbottom (M.portAtom first)
+    have hfirstMem : first ∈ M.bottomPortsAt (M.portAtom first) :=
+      (M.mem_bottomPortsAt _ first).mpr ⟨rfl, hfirstSide⟩
+    have hsecondMem : second ∈ M.bottomPortsAt (M.portAtom first) :=
+      (M.mem_bottomPortsAt _ second).mpr ⟨heq.symm, hsecondSide⟩
+    rw [hpair.exact_ports, Finset.mem_insert, Finset.mem_singleton] at hfirstMem
+    rw [hpair.exact_ports, Finset.mem_insert, Finset.mem_singleton] at hsecondMem
+    have hne := BottomPortPair.lineOfPortEdge_ne hpath hpair
+    rcases hfirstMem with hf | hf <;> rcases hsecondMem with hs | hs
+    · rw [hf, hs]
+    · exact absurd (by rw [← hf, ← hs]; exact hfirstLine.trans hsecondLine.symm)
+        hne
+    · exact absurd (by rw [← hs, ← hf]; exact hsecondLine.trans hfirstLine.symm)
+        hne
+    · rw [hf, hs]
+  · intro atom hatom
+    obtain ⟨honLine, hkind⟩ := (M.mem_collisionsOnLine line atom).mp hatom
+    have hmem : line ∈ M.linesAtAtom atom := (M.mem_linesAtAtom atom line).mpr honLine
+    rw [M.linesAtAtom_eq_bottomLinesAtAtom hpath htop hbottom atom] at hmem
+    obtain ⟨port, hport, hline⟩ := Finset.mem_image.mp hmem
+    obtain ⟨hportAtom, hportSide⟩ := (M.mem_bottomPortsAt atom port).mp hport
+    refine ⟨port, ?_, hportAtom⟩
+    exact (M.mem_collisionBottomPortsOnLine line port).mpr
+      ⟨hportSide, by rw [hportAtom]; exact hkind, hline⟩
+
+
+/-- **A line has at least as many ov-segments as collisions.**
+
+The count in its intended terms, immediate from the port count and the
+bijection. -/
+theorem card_collisionsOnLine_le (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (line : M.Line) :
+    (M.collisionsOnLine line).card ≤ (M.ovSegmentsOfLine line).card := by
+  rw [← M.card_collisionBottomPortsOnLine hpath htop hbottom line]
+  exact M.card_collisionBottomPortsOnLine_le hpath line
+
 end RawIncidence
 
 end Boltzmann.Molecule

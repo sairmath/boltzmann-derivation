@@ -21769,3 +21769,31 @@ finally have to enter.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## A line's collisions, counted
+
+### Proved
+
+The bottom ports used in the last entry do count the line's collisions: a
+collision has two bottom ports reaching two distinct lines, so exactly one of
+them lies on a given line through it.  The bijection sends a port to its atom;
+injectivity is the distinctness of the two lines, surjectivity is that a
+collision on a line reaches it through one of its bottom ports.
+
+So, in its intended terms,
+
+```text
+  (collisions on a line) <= (ov-segments meeting that line).
+```
+
+### What is still missing
+
+The `+1`.  The topmost ov-segment of a line has no collision below it, so the
+inequality should be strict by one, and that is what the bond count needs: the
+bonds of a line are its segments other than the two extreme ones.
+
+Then the passage to the per-cluster inequality, where a cluster's bonds enter
+for the first time.  Neither is written.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
