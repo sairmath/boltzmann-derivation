@@ -277,9 +277,13 @@ theorem card_linesAtAtom (M : RawIncidence) (hpath : M.LinePathWellFormed)
 /-! ## Double counting the line/collision incidences -/
 
 /-- The collisions lying on a particle line. -/
-def atomsOnLine (M : RawIncidence) (line : M.Line) : Finset M.Atom := by
-  classical
-  exact Finset.univ.filter fun atom => line ∈ M.linesAtAtom atom
+def atomsOnLine (M : RawIncidence) (line : M.Line) : Finset M.Atom :=
+  Finset.univ.filter fun atom => line ∈ M.linesAtAtom atom
+
+@[simp] theorem mem_atomsOnLine (M : RawIncidence) (line : M.Line)
+    (atom : M.Atom) : atom ∈ M.atomsOnLine line ↔ M.AtomOnLine atom line := by
+  simp only [atomsOnLine, Finset.mem_filter, Finset.mem_univ, true_and,
+    linesAtAtom, Finset.mem_image, M.mem_portsAtAtom, RawIncidence.AtomOnLine]
 
 /-- Counting the incidences by collision and by line agrees. -/
 theorem sum_card_linesAtAtom (M : RawIncidence) :
@@ -317,6 +321,268 @@ theorem sum_card_atomsOnLine_eq_two_mul (M : RawIncidence)
   rw [Finset.sum_congr rfl fun atom _ =>
     M.card_linesAtAtom hpath htop hbottom atom]
   rw [Finset.sum_const, Finset.card_univ, smul_eq_mul, Nat.mul_comm]
+
+
+/-! ## Every atom on a line is visited by its traversal -/
+
+/-- An end edge carries at most one port. -/
+theorem card_portsOfEdge_le_one_of_mem_endEdges (M : RawIncidence)
+    (h : M.LinePathWellFormed) {edge : M.Edge} (hend : edge ∈ M.endEdges) :
+    (M.portsOfEdge edge).card ≤ 1 := by
+  rcases (M.mem_endEdges edge).mp hend with hform | hform | hform
+  · exact le_of_eq (h.nonemptyEndArity edge .free hform)
+  · exact le_of_eq (h.nonemptyEndArity edge .fixed hform)
+  · rw [h.emptyEndArity edge hform]
+    omega
+
+/-- Two distinct ports cannot sit on an edge that carries at most one. -/
+theorem not_two_ports_of_card_le_one (M : RawIncidence) {edge : M.Edge}
+    {p q : M.Port} (hcard : (M.portsOfEdge edge).card ≤ 1)
+    (hp : M.portEdge p = edge) (hq : M.portEdge q = edge) (hne : p ≠ q) :
+    False := by
+  classical
+  have hsub : ({p, q} : Finset M.Port) ⊆ M.portsOfEdge edge := by
+    intro x hx
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hx
+    rcases hx with rfl | rfl
+    · exact (M.mem_portsOfEdge edge _).mpr hp
+    · exact (M.mem_portsOfEdge edge _).mpr hq
+  have hle := Finset.card_le_card hsub
+  rw [Finset.card_pair hne] at hle
+  omega
+
+/-- Each edge carries at most one port on each side. -/
+theorem card_portsOfEdgeOnSide_le_one (M : RawIncidence)
+    (h : M.LinePathWellFormed) (edge : M.Edge) (side : Side) :
+    (M.portsOfEdgeOnSide edge side).card ≤ 1 := by
+  classical
+  by_cases hbond : M.edgeForm edge = .bond
+  · cases side with
+    | bottom => exact le_of_eq (h.bondOrientation.bottomPort_card edge hbond)
+    | top => exact le_of_eq (h.bondOrientation.topPort_card edge hbond)
+  · have hsub : M.portsOfEdgeOnSide edge side ⊆ M.portsOfEdge edge := by
+      intro x hx
+      rw [M.mem_portsOfEdgeOnSide] at hx
+      exact (M.mem_portsOfEdge edge x).mpr hx.1
+    have hend : edge ∈ M.endEdges := by
+      rw [M.mem_endEdges]
+      cases hform : M.edgeForm edge with
+      | bond => exact absurd hform hbond
+      | nonemptyEnd status =>
+          cases status with
+          | free => exact Or.inl rfl
+          | fixed => exact Or.inr (Or.inl rfl)
+      | emptyEnd => exact Or.inr (Or.inr rfl)
+    exact le_trans (Finset.card_le_card hsub)
+      (M.card_portsOfEdge_le_one_of_mem_endEdges h hend)
+
+/-- The port of an edge on a given side is unique when it exists. -/
+theorem port_eq_of_portEdge_of_portSide (M : RawIncidence)
+    (h : M.LinePathWellFormed) {edge : M.Edge} {side : Side} {p q : M.Port}
+    (hp : M.portEdge p = edge) (hps : M.portSide p = side)
+    (hq : M.portEdge q = edge) (hqs : M.portSide q = side) : p = q :=
+  Finset.card_le_one.mp (M.card_portsOfEdgeOnSide_le_one h edge side) p
+    ((M.mem_portsOfEdgeOnSide edge side p).mpr ⟨hp, hps⟩) q
+    ((M.mem_portsOfEdgeOnSide edge side q).mpr ⟨hq, hqs⟩)
+
+/-- A traversal begins with a bottom port of its first atom on its first edge. -/
+theorem LineTraversal.exists_bottom_port {M : RawIncidence}
+    {incoming top : M.Edge} {atom : M.Atom}
+    (walk : M.LineTraversal incoming atom top) :
+    ∃ p : M.Port, M.portAtom p = atom ∧ M.portSide p = .bottom ∧
+      M.portEdge p = incoming := by
+  cases walk with
+  | finish serial => exact (M.edgeAtAtomOnSide_iff _ _ _).mp serial.1
+  | step serial _ _ => exact (M.edgeAtAtomOnSide_iff _ _ _).mp serial.1
+
+/-- **A traversal visits every atom incident to one of its edges.**
+
+The only exception is a port on the top side of the traversal's first edge:
+that port sits at the atom immediately below the traversal, which the traversal
+does not reach.  At the bottom end of a line no such port exists, so the
+exception is empty there. -/
+theorem LineTraversal.portAtom_mem_atoms {M : RawIncidence}
+    (h : M.LinePathWellFormed) {incoming top : M.Edge} {startAtom : M.Atom}
+    (walk : M.LineTraversal incoming startAtom top) :
+    (M.portsOfEdge top).card ≤ 1 →
+      ∀ port : M.Port, M.portEdge port ∈ walk.edges →
+        (M.portSide port = .bottom ∨ M.portEdge port ≠ incoming) →
+        M.portAtom port ∈ walk.atoms := by
+  induction walk with
+  | @finish incoming top atom serial =>
+      intro htop port hedge hguard
+      simp only [LineTraversal.edges, List.mem_cons, List.not_mem_nil,
+        or_false] at hedge
+      simp only [LineTraversal.atoms, List.mem_cons, List.not_mem_nil, or_false]
+      obtain ⟨pb, hbAtom, hbSide, hbEdge⟩ :=
+        (M.edgeAtAtomOnSide_iff atom .bottom incoming).mp serial.1
+      obtain ⟨pt, htAtom, htSide, htEdge⟩ :=
+        (M.edgeAtAtomOnSide_iff atom .top top).mp serial.2.1
+      by_cases hinc : M.portEdge port = incoming
+      · have hside : M.portSide port = Side.bottom := by
+          rcases hguard with hs | hne
+          · exact hs
+          · exact absurd hinc hne
+        have hEq : port = pb :=
+          M.port_eq_of_portEdge_of_portSide h hinc hside hbEdge hbSide
+        rw [hEq, hbAtom]
+      · have htopEdge : M.portEdge port = top := by
+          rcases hedge with hi | ht
+          · exact absurd hi hinc
+          · exact ht
+        by_cases hside : M.portSide port = Side.bottom
+        · exfalso
+          refine M.not_two_ports_of_card_le_one htop htopEdge htEdge ?_
+          intro hEq
+          rw [hEq, htSide] at hside
+          simp at hside
+        · have hside' : M.portSide port = Side.top := by
+            cases hs : M.portSide port with
+            | bottom => exact absurd hs hside
+            | top => rfl
+          have hEq : port = pt :=
+            M.port_eq_of_portEdge_of_portSide h htopEdge hside' htEdge htSide
+          rw [hEq, htAtom]
+  | @step incoming bond top child parent serial parentVia rest ih =>
+      intro htop port hedge hguard
+      simp only [LineTraversal.edges, List.mem_cons] at hedge
+      simp only [LineTraversal.atoms, List.mem_cons]
+      obtain ⟨pb, hbAtom, hbSide, hbEdge⟩ :=
+        (M.edgeAtAtomOnSide_iff child .bottom incoming).mp serial.1
+      by_cases hinc : M.portEdge port = incoming
+      · have hside : M.portSide port = Side.bottom := by
+          rcases hguard with hs | hne
+          · exact hs
+          · exact absurd hinc hne
+        have hEq : port = pb :=
+          M.port_eq_of_portEdge_of_portSide h hinc hside hbEdge hbSide
+        exact Or.inl (by rw [hEq, hbAtom])
+      · have hrest : M.portEdge port ∈ rest.edges := by
+          rcases hedge with hi | hr
+          · exact absurd hi hinc
+          · exact hr
+        by_cases hside : M.portSide port = Side.bottom
+        · exact Or.inr (ih htop port hrest (Or.inl hside))
+        · have hside' : M.portSide port = Side.top := by
+            cases hs : M.portSide port with
+            | bottom => exact absurd hs hside
+            | top => rfl
+          by_cases hb : M.portEdge port = bond
+          · obtain ⟨_, pt, _, _, _, htAtom, htSide, htEdge⟩ :=
+              M.exists_ports_of_parentVia parentVia
+            have hEq : port = pt :=
+              M.port_eq_of_portEdge_of_portSide h hb hside' htEdge htSide
+            exact Or.inl (by rw [hEq, htAtom])
+          · exact Or.inr (ih htop port hrest (Or.inr hb))
+
+
+
+/-- An empty line carries no atoms. -/
+theorem atomsOnLine_eq_empty_of_bottom_emptyEnd (M : RawIncidence)
+    (h : M.LinePathWellFormed) (line : M.Line)
+    (hempty : M.edgeForm (h.lineEnds.bottomEndOf line).1 = .emptyEnd) :
+    M.atomsOnLine line = ∅ := by
+  classical
+  refine Finset.eq_empty_of_forall_notMem fun atom hatom => ?_
+  rw [M.mem_atomsOnLine] at hatom
+  obtain ⟨port, _, hportLine⟩ := hatom
+  have hmem : M.portEdge port ∈ M.edgesOfLine line :=
+    (M.mem_edgesOfLine line _).mpr hportLine
+  rw [h.edgesOfLine_eq_singleton_of_bottom_emptyEnd line hempty,
+    Finset.mem_singleton] at hmem
+  have hport : port ∈ M.portsOfEdge (h.lineEnds.bottomEndOf line).1 :=
+    (M.mem_portsOfEdge _ port).mpr hmem
+  rw [M.portsOfEdge_eq_empty_of_emptyEnd h.emptyEndArity hempty] at hport
+  simp at hport
+
+/-- **A line's traversal reaches every atom on the line.**
+
+This is the direction that bounds the atoms: it says the traversal misses
+nothing, so the atoms on a line are no more numerous than its traversal's
+atoms. -/
+theorem atomsOnLine_subset_traversal_atoms (M : RawIncidence)
+    (h : M.LinePathWellFormed) (line : M.Line) {startAtom : M.Atom}
+    (walk : M.LineTraversal (h.lineEnds.bottomEndOf line).1 startAtom
+      (h.lineEnds.topEndOf line).1)
+    (hfinset : walk.edges.toFinset = M.edgesOfLine line) :
+    M.atomsOnLine line ⊆ walk.atoms.toFinset := by
+  classical
+  have htop := M.card_portsOfEdge_le_one_of_mem_endEdges h
+    (((M.isTopEnd_iff _).mp (h.lineEnds.topEndOf line).2).1)
+  have hbot := M.card_portsOfEdge_le_one_of_mem_endEdges h
+    (((M.isBottomEnd_iff _).mp (h.lineEnds.bottomEndOf line).2).1)
+  obtain ⟨pb, _, hbSide, hbEdge⟩ := walk.exists_bottom_port
+  intro atom hatom
+  rw [M.mem_atomsOnLine] at hatom
+  obtain ⟨port, hportAtom, hportLine⟩ := hatom
+  have hmem : M.portEdge port ∈ walk.edges := by
+    rw [← List.mem_toFinset, hfinset, M.mem_edgesOfLine]
+    exact hportLine
+  have hguard : M.portSide port = Side.bottom ∨
+      M.portEdge port ≠ (h.lineEnds.bottomEndOf line).1 := by
+    by_cases hside : M.portSide port = Side.bottom
+    · exact Or.inl hside
+    · refine Or.inr fun hEq => ?_
+      have hside' : M.portSide port = Side.top := by
+        cases hs : M.portSide port with
+        | bottom => exact absurd hs hside
+        | top => rfl
+      refine M.not_two_ports_of_card_le_one hbot hEq hbEdge ?_
+      intro hEq2
+      rw [hEq2, hbSide] at hside'
+      simp at hside'
+  rw [List.mem_toFinset, ← hportAtom]
+  exact walk.portAtom_mem_atoms h htop port hmem hguard
+
+/-- **A line carries one more edge than it carries atoms.**
+
+The inequality holds for every line, empty or not: an empty line owns exactly
+its one empty end and no atom. -/
+theorem card_atomsOnLine_add_one_le_card_edgesOfLine (M : RawIncidence)
+    (h : M.LinePathWellFormed) (line : M.Line) :
+    (M.atomsOnLine line).card + 1 ≤ (M.edgesOfLine line).card := by
+  classical
+  by_cases hempty : M.edgeForm (h.lineEnds.bottomEndOf line).1 = .emptyEnd
+  · rw [M.atomsOnLine_eq_empty_of_bottom_emptyEnd h line hempty,
+      h.edgesOfLine_eq_singleton_of_bottom_emptyEnd line hempty]
+    simp
+  · obtain ⟨_, startAtom, walk, hedges, hatoms, hfinset⟩ :=
+      h.exists_traversal_of_bottom_not_emptyEnd line hempty
+    have hsub := Finset.card_le_card
+      (M.atomsOnLine_subset_traversal_atoms h line walk hfinset)
+    have hcard := M.card_edgesOfLine_eq_card_atoms_add_one walk hedges hatoms
+      hfinset
+    omega
+
+/-- The edges are partitioned by the line that owns them. -/
+theorem sum_card_edgesOfLine (M : RawIncidence) :
+    (∑ line : M.Line, (M.edgesOfLine line).card) = Fintype.card M.Edge := by
+  classical
+  symm
+  rw [← Finset.card_univ]
+  exact Finset.card_eq_sum_card_fiberwise fun _ _ => Finset.mem_univ _
+
+/-- **Twice the atoms plus the lines is at most the edges.**
+
+Each line owns one more edge than it carries atoms, and each atom lies on
+exactly two lines.  Summing the first over all lines and using the second to
+evaluate the total gives the bound.
+
+This is the structural inequality the collision bound needs: it turns a count
+of collisions into a count of edges. -/
+theorem two_mul_card_atom_add_card_line_le_card_edge (M : RawIncidence)
+    (h : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    2 * Fintype.card M.Atom + Fintype.card M.Line ≤ Fintype.card M.Edge := by
+  classical
+  have hsum : (∑ line : M.Line, ((M.atomsOnLine line).card + 1)) ≤
+      ∑ line : M.Line, (M.edgesOfLine line).card :=
+    Finset.sum_le_sum fun line _ =>
+      M.card_atomsOnLine_add_one_le_card_edgesOfLine h line
+  rw [Finset.sum_add_distrib, Finset.sum_const, Finset.card_univ, smul_eq_mul,
+    Nat.mul_one, M.sum_card_atomsOnLine_eq_two_mul h htop hbottom,
+    M.sum_card_edgesOfLine] at hsum
+  exact hsum
 
 end RawIncidence
 
