@@ -5811,3 +5811,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Combinatorics.FiniteUndirectedMultigraph.card_component_le_of_vertexDeletion
 #print axioms Boltzmann.Combinatorics.FiniteUndirectedMultigraph.circuitRank_le_vertexDeletion_add
 #print axioms Boltzmann.Combinatorics.FiniteUndirectedMultigraph.KeptVertex
+#print axioms Boltzmann.Molecule.RawIncidence.card_portsAtAtom
+#print axioms Boltzmann.Molecule.RawIncidence.card_bondEdges_meeting_le
+#print axioms Boltzmann.Molecule.RawIncidence.circuitRank_atomBond_le_vertexDeletion
