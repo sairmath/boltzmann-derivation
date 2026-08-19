@@ -21185,3 +21185,50 @@ restriction still separates it from the per-cluster recollision numbers, and the
 `O`-deletion and layer restrictions still separate those from Definition 3.20's.
 Nothing here claims Proposition 7.2 or any part of it, and everything over
 `MainEstimateContext` remains vacuous.
+
+## What the cluster restriction really costs
+
+Two things were established by reading, and one hypothesis was made more
+primitive.
+
+### The per-cluster bound is Proposition 7.2 itself
+
+The `F_Lambda^err` conditions bound, per cluster, the particle number by
+`Lambda` and the recollision number by `Gamma`.  Turning that into a bound on
+the `C`-atoms requires, for each cluster,
+
+```text
+  (C-atoms of the cluster) <= (lines of the cluster) - 1 + (its recollisions),
+```
+
+which is exactly Proposition 7.2's Part 1, restricted to a cluster.  It is the
+same statement as the bound proved two entries ago, on the cluster's own graphs
+rather than the whole molecule's.  There is no arithmetic shortcut past it: the
+global counting identities relate bonds, atoms, lines and ends, but the number
+of bonds inside a cluster is not bounded by anything already available, so the
+cluster-level path argument has to be made.
+
+This is a narrowing, not a result.  What it rules out is the hope that the
+global bound plus the existing hypotheses would suffice.
+
+### The restriction machinery is unconditional
+
+`canonicalRestrictionWellFormed` gives full molecule well-formedness for the
+restriction to any finite family of complete molecule components, with no side
+condition.  So the bound can be applied to a restricted molecule.  That reduces
+the global rank bound to a per-component one; it does not yet reach clusters,
+which are finer than components.  None of that transfer is written.
+
+### A hypothesis replaced
+
+The collision bound asked for at least one component of the line/collision
+graph.  It now asks for a particle line instead, which is more primitive and is
+what a caller actually has; the component follows.  This removes a hypothesis
+from the caller's side without weakening the statement.
+
+### Scope
+
+The rank is still that of the raw atom/bond graph, and the cluster restriction
+still separates it from the per-cluster recollision numbers.  Nothing here
+claims Proposition 7.2 or any part of it, and everything over
+`MainEstimateContext` remains vacuous.

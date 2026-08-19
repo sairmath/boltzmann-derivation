@@ -1223,12 +1223,18 @@ theorem circuitRank_lineCollision_le_atomBond (M : RawIncidence)
     exact_mod_cast M.card_lineComponent_le hpath htop hbottom
   omega
 
+/-- One particle line already supplies one line component. -/
+theorem one_le_card_lineComponent (M : RawIncidence)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (line : M.Line) :
+    1 ≤ Fintype.card (M.lineCollisionGraph hbottom).Component :=
+  Fintype.card_pos_iff.mpr ⟨(M.lineCollisionGraph hbottom).componentOf line⟩
+
 /-- **The collision bound.**
 
 The collisions number at most one fewer than the lines, plus the circuit rank of
 the atom/bond graph.  This is the shape of the source's `Lambda + Gamma`, and
 the only hypotheses are the development's own well-formedness together with the
-existence of one line component.
+existence of one particle line.
 
 The rank here is that of the *raw* atom/bond graph.  It is not the
 development's recollision number, which lives on the per-layer, per-cluster
@@ -1236,11 +1242,11 @@ development's recollision number, which lives on the per-layer, per-cluster
 made here. -/
 theorem card_atom_le_card_line_add_circuitRank (M : RawIncidence)
     (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
-    (hbottom : M.AtomsHaveTwoBottomPorts)
-    (hcomponent : 1 ≤ Fintype.card (M.lineCollisionGraph hbottom).Component) :
+    (hbottom : M.AtomsHaveTwoBottomPorts) (line : M.Line) :
     (Fintype.card M.Atom : ℤ) ≤ (Fintype.card M.Line : ℤ) - 1 +
       (M.atomBondMultigraph hpath.bondOrientation).circuitRank := by
-  have hle := M.card_atom_le_of_lineCollisionGraph hbottom hcomponent
+  have hle := M.card_atom_le_of_lineCollisionGraph hbottom
+    (M.one_le_card_lineComponent hbottom line)
   have hrank := M.circuitRank_lineCollision_le_atomBond hpath htop hbottom
   omega
 
@@ -1258,14 +1264,13 @@ global, so the two are still separated by the cluster restriction. -/
 theorem card_collisionAtoms_le_of_circuitRank_le (M : RawIncidence)
     (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
     (hbottom : M.AtomsHaveTwoBottomPorts)
-    (hcomponent : 1 ≤ Fintype.card (M.lineCollisionGraph hbottom).Component)
-    (rankBound : ℕ)
+    (line : M.Line) (rankBound : ℕ)
     (hrank : (M.atomBondMultigraph hpath.bondOrientation).circuitRank ≤
       (rankBound : ℤ)) :
     M.collisionAtoms.card + 1 ≤ Fintype.card M.Line + rankBound := by
   classical
   have hbound :=
-    M.card_atom_le_card_line_add_circuitRank hpath htop hbottom hcomponent
+    M.card_atom_le_card_line_add_circuitRank hpath htop hbottom line
   have hsub : M.collisionAtoms.card ≤ Fintype.card M.Atom := by
     rw [← Finset.card_univ]
     exact Finset.card_le_card (Finset.subset_univ _)

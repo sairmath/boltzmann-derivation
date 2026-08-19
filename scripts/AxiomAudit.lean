@@ -5781,3 +5781,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.circuitRank_lineCollision_le_atomBond
 #print axioms Boltzmann.Molecule.RawIncidence.card_atom_le_card_line_add_circuitRank
 #print axioms Boltzmann.Molecule.RawIncidence.card_collisionAtoms_le_of_circuitRank_le
+#print axioms Boltzmann.Molecule.RawIncidence.one_le_card_lineComponent
