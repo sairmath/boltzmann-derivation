@@ -5759,7 +5759,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.card_bondEdge
 #print axioms Boltzmann.Molecule.RawIncidence.circuitRank_atomBond_sub_lineCollision
 #print axioms Boltzmann.Molecule.RawIncidence.circuitRank_atomBond_eq_lineCollision
-#print axioms Boltzmann.Molecule.RawIncidence.card_atom_le_of_atomBondMultigraph
 #print axioms Boltzmann.Molecule.RawIncidence.atomsOnLine_nonempty_of_adjacent
 #print axioms Boltzmann.Molecule.RawIncidence.eq_of_sameComponent_of_atomsOnLine_eq_empty
 #print axioms Boltzmann.Molecule.RawIncidence.eq_of_componentOf_eq_of_atomsOnLine_eq_empty
@@ -5768,3 +5767,16 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.mem_atomlessLines
 #print axioms Boltzmann.Molecule.RawIncidence.card_atomlessLines
 #print axioms Boltzmann.Molecule.RawIncidence.card_emptyEndEdges_le_card_lineComponent
+#print axioms Boltzmann.Molecule.RawIncidence.mem_linesAtAtom
+#print axioms Boltzmann.Molecule.RawIncidence.linesAtAtom_eq_bottomLinesAtAtom
+#print axioms Boltzmann.Molecule.RawIncidence.bottomLinesAtAtom_eq_pair
+#print axioms Boltzmann.Molecule.RawIncidence.adjacent_lineEndpoints
+#print axioms Boltzmann.Molecule.RawIncidence.sameComponent_of_mem_linesAtAtom
+#print axioms Boltzmann.Molecule.RawIncidence.atomOnLine_portOnSide
+#print axioms Boltzmann.Molecule.RawIncidence.lineOfAtom
+#print axioms Boltzmann.Molecule.RawIncidence.lineOfAtom_mem_linesAtAtom
+#print axioms Boltzmann.Molecule.RawIncidence.componentOf_lineOfAtom_congr
+#print axioms Boltzmann.Molecule.RawIncidence.surjective_lineComponentSource
+#print axioms Boltzmann.Molecule.RawIncidence.card_lineComponent_le
+#print axioms Boltzmann.Molecule.RawIncidence.circuitRank_lineCollision_le_atomBond
+#print axioms Boltzmann.Molecule.RawIncidence.card_atom_le_card_line_add_circuitRank
