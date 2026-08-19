@@ -1,3 +1,4 @@
+import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 import Boltzmann.Molecule.DeletedClusterGraph
 
 /-!
@@ -1276,6 +1277,122 @@ theorem card_collisionAtoms_le_of_circuitRank_le (M : RawIncidence)
     exact Finset.card_le_card (Finset.subset_univ _)
   have hcast : (M.collisionAtoms.card : ℤ) ≤ (Fintype.card M.Atom : ℤ) := by
     exact_mod_cast hsub
+  omega
+
+
+/-! ## Deleting the overlap atoms from the atom/bond graph -/
+
+/-- Every atom carries exactly four ports. -/
+theorem card_portsAtAtom (M : RawIncidence) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (atom : M.Atom) :
+    (M.portsAtAtom atom).card = 4 := by
+  classical
+  rw [← M.topPortsAt_union_bottomPortsAt atom,
+    Finset.card_union_of_disjoint (M.disjoint_topPortsAt_bottomPortsAt atom),
+    htop atom, hbottom atom]
+
+/-- **The bonds meeting a set of atoms number at most four per atom.** -/
+theorem card_bondEdges_meeting_le (M : RawIncidence)
+    (h : M.BondOrientationWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (removed : Finset M.Atom) :
+    (Finset.univ.filter fun bond : M.BondEdge =>
+        ¬ (M.portAtom (h.portOnSide bond .bottom) ∉ removed ∧
+            M.portAtom (h.portOnSide bond .top) ∉ removed)).card ≤
+      4 * removed.card := by
+  classical
+  set chosen : M.BondEdge → M.Port := fun bond =>
+    if M.portAtom (h.portOnSide bond .bottom) ∈ removed then
+      h.portOnSide bond .bottom else h.portOnSide bond .top with hchosen
+  have hedge : ∀ bond : M.BondEdge, M.portEdge (chosen bond) = bond.1 := by
+    intro bond
+    by_cases hb : M.portAtom (h.portOnSide bond .bottom) ∈ removed <;>
+      simp [hchosen, hb, h.portEdge_portOnSide]
+  have hatom : ∀ bond : M.BondEdge,
+      ¬ (M.portAtom (h.portOnSide bond .bottom) ∉ removed ∧
+          M.portAtom (h.portOnSide bond .top) ∉ removed) →
+      M.portAtom (chosen bond) ∈ removed := by
+    intro bond hbond
+    by_cases hb : M.portAtom (h.portOnSide bond .bottom) ∈ removed
+    · simp [hchosen, hb]
+    · have htopmem : M.portAtom (h.portOnSide bond .top) ∈ removed := by
+        by_contra htopnot
+        exact hbond ⟨hb, htopnot⟩
+      simpa [hchosen, hb] using htopmem
+  have hinj : (Finset.univ.filter fun bond : M.BondEdge =>
+      ¬ (M.portAtom (h.portOnSide bond .bottom) ∉ removed ∧
+          M.portAtom (h.portOnSide bond .top) ∉ removed)).card ≤
+      (removed.biUnion M.portsAtAtom).card := by
+    refine Finset.card_le_card_of_injOn chosen ?_ ?_
+    · intro bond hbond
+      refine Finset.mem_biUnion.mpr ⟨M.portAtom (chosen bond), ?_, ?_⟩
+      · exact hatom bond (Finset.mem_filter.mp (Finset.mem_coe.mp hbond)).2
+      · exact (M.mem_portsAtAtom _ _).mpr rfl
+    · intro b₁ _ b₂ _ heq
+      exact Subtype.ext ((hedge b₁).symm.trans
+        ((congrArg M.portEdge heq).trans (hedge b₂)))
+  refine le_trans hinj (le_trans Finset.card_biUnion_le ?_)
+  have hconst : ∀ atom ∈ removed, (M.portsAtAtom atom).card = 4 :=
+    fun atom _ => M.card_portsAtAtom htop hbottom atom
+  rw [Finset.sum_congr rfl hconst, Finset.sum_const, smul_eq_mul,
+    Nat.mul_comm]
+
+
+/-- **Deleting atoms from the atom/bond graph costs at most four bonds per
+atom.**
+
+Applied to the `O`-atoms this removes from the graph exactly the vertices that
+belong to no cluster, at a cost controlled by their number. -/
+theorem circuitRank_atomBond_le_vertexDeletion (M : RawIncidence)
+    (h : M.BondOrientationWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (removed : Finset M.Atom) :
+    (M.atomBondMultigraph h).circuitRank ≤
+      ((M.atomBondMultigraph h).vertexDeletion removed).circuitRank +
+        4 * (removed.card : ℤ) := by
+  classical
+  have hpred : ∀ bond : M.BondEdge,
+      (∀ w ∈ (M.atomBondMultigraph h).endpoints bond, w ∉ removed) ↔
+        (M.portAtom (h.portOnSide bond .bottom) ∉ removed ∧
+          M.portAtom (h.portOnSide bond .top) ∉ removed) := by
+    intro bond
+    show (∀ w ∈ Sym2.mk (M.portAtom (h.portOnSide bond .bottom))
+        (M.portAtom (h.portOnSide bond .top)), w ∉ removed) ↔ _
+    constructor
+    · intro hall
+      exact ⟨hall _ (Sym2.mem_mk_left _ _), hall _ (Sym2.mem_mk_right _ _)⟩
+    · rintro ⟨h₁, h₂⟩ w hw
+      rcases Sym2.mem_iff.mp hw with rfl | rfl
+      · exact h₁
+      · exact h₂
+  have hfilter : (Finset.univ.filter fun bond : M.BondEdge =>
+      ∀ w ∈ (M.atomBondMultigraph h).endpoints bond, w ∉ removed) =
+      (Finset.univ.filter fun bond : M.BondEdge =>
+        M.portAtom (h.portOnSide bond .bottom) ∉ removed ∧
+          M.portAtom (h.portOnSide bond .top) ∉ removed) := by
+    ext bond
+    simp only [Finset.mem_filter, Finset.mem_univ, true_and]
+    exact hpred bond
+  have hkept : Fintype.card ((M.atomBondMultigraph h).KeptEdge removed) =
+      (Finset.univ.filter fun bond : M.BondEdge =>
+        M.portAtom (h.portOnSide bond .bottom) ∉ removed ∧
+          M.portAtom (h.portOnSide bond .top) ∉ removed).card := by
+    rw [Fintype.card_subtype, hfilter]
+  have hsplit := Finset.card_filter_add_card_filter_not
+    (s := (Finset.univ : Finset M.BondEdge))
+    (p := fun bond : M.BondEdge =>
+      M.portAtom (h.portOnSide bond .bottom) ∉ removed ∧
+        M.portAtom (h.portOnSide bond .top) ∉ removed)
+  have hmeet := M.card_bondEdges_meeting_le h htop hbottom removed
+  have hcount : Fintype.card M.BondEdge ≤
+      Fintype.card ((M.atomBondMultigraph h).KeptEdge removed) +
+        4 * removed.card := by
+    rw [hkept, ← Finset.card_univ]
+    omega
+  have hcountInt : (Fintype.card M.BondEdge : ℤ) ≤
+      (Fintype.card ((M.atomBondMultigraph h).KeptEdge removed) : ℤ) +
+        4 * (removed.card : ℤ) := by
+    exact_mod_cast hcount
+  have hbase := (M.atomBondMultigraph h).circuitRank_le_vertexDeletion_add
+    removed
   omega
 
 end RawIncidence

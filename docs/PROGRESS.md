@@ -21338,3 +21338,37 @@ the global rank remains unwritten.
 
 Nothing here claims Proposition 7.2 or any part of it, and everything over
 `MainEstimateContext` remains vacuous.
+
+## The overlap atoms come out of the atom/bond graph
+
+First application of the three general tools to the molecule graphs.
+
+Every atom carries exactly four ports -- two top, two bottom -- so a set of
+atoms meets at most four bonds apiece: send each meeting bond to one of its
+ports at a removed atom, which recovers the bond because a port determines its
+edge.  The development had this four only as an inline step inside two private
+proofs; it is now a lemma.
+
+With the vertex-deletion bound, deleting any set of atoms from the atom/bond
+graph costs at most four per atom:
+
+```text
+  rank(atom/bond) <= rank(atom/bond minus those atoms) + 4 * (number removed).
+```
+
+Applied to the `O`-atoms this removes exactly the vertices belonging to no
+cluster, and their number is already bounded by the particle count under the
+exact-cluster forest condition.
+
+### What this does not do
+
+It does not identify the remaining graph with the clusters' bond graphs.  A
+`C`-skeleton bond is an ov-segment, a chain of raw edges through `O`-atoms, and
+deleting the `O`-atoms breaks such a chain into its pieces rather than
+contracting it.  So the graph left after the deletion has, in place of one
+cluster bond, several disconnected raw edges.  Relating its rank to the
+per-cluster recollision numbers still needs that contraction, and none of it is
+written.
+
+Nothing here claims Proposition 7.2 or any part of it, and everything over
+`MainEstimateContext` remains vacuous.
