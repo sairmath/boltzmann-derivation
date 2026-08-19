@@ -8430,3 +8430,31 @@ Predecessor `c7b8d899...` has actual counts
 9,487/831/832/DAG 831-1765/5,245/7,398/16/16-11; pending exact-nine-path
 counts are 9,487/831/832/DAG 831-1768/5,247/7,400/16/16-11.  No Lean or full
 verification, staging, or commit has occurred for this checkpoint.
+
+### Common positive-time analytic package: ten fields to eight
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equations (1.16), (1.18), p. 6; Definition 1.6 and equation (1.30), p. 13; equations (1.32), (1.34), p. 14; Proposition 3.25 and equations (3.14)--(3.19), pp. 33--34; Proposition 5.16, p. 49; Propositions 6.1--6.3 and equations (6.1)--(6.5), p. 61; Steps 1--5, p. 62 | `Boltzmann.Estimates.CommonPositiveTimeCoreAnalyticInputs` | Eight-field Lean package retaining neutral estimates, error-one/truncated/cumulant measurability, common all-dimensional remainder, solution measurability and unit mass, and selected-time Maxwellian bound.  It omits only explicit `fA` measurability and pointwise solution finiteness. |
+| Same inherited map and exact positive-time particle range | `Boltzmann.Estimates.CommonPositiveTimeAnalyticInputs.toCore` | One-way projection of a supplied ten-field package.  It is not an equivalence and reconstructs neither deleted premise. |
+| Same inherited map; equation (1.30) supplies only the `tau = t/L` identity | `Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_coreAnalyticInputs` | Calls the AE-minimal bounded-width consumer and preserves the old theorem's fixed binders, threshold order, `1 <= s <= |log epsilon|`, `t in (0,T]`, and raw `paperThetaZero d / 2` conclusion. |
+
+The source is frozen at SHA-256
+`e32bd9e5dbcf371cc5612de7b73cd561b68f4b06812a365e34862a52e3bc0173`
+(424 lines/20910 bytes/imports ten/public six/private one).  Its former three
+public declaration blocks are byte-identical.  Formal-carrier measurability
+and measurable unit mass discharge the two omitted arguments only through
+the committed final-assembly core; the resulting finiteness statement is AE,
+not pointwise, and no representative is changed.  The factor `2` in equation
+(3.19) remains present.
+
+This packaging is Lean-derived, not a verbatim paper statement.  It proves
+no interval subdivision, global Maxwellian bound, zero- or closed-time
+claim, representation reversal, aggregate-to-termwise implication,
+Proposition 5.18, or Theorem 1, and it constructs no common family or new
+analytic proof.  Predecessor `7429adb...` has actual counts
+9,487/831/832/DAG 831-1768/5,250/7,403/16/16-11; the pending exact-eight-path
+counts are 9,487/831/832/DAG 831-1768/5,253/7,406/16/16-11.  The next node is
+the seven-field global-Maxwellian package, the forward nine-to-seven
+projection, the equation-(1.16) seven-to-eight upgrader, and a positive-time
+endpoint; the closed-time core chain remains separate.

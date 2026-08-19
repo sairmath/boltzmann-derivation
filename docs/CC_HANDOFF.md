@@ -14,6 +14,75 @@ its older example.
 
 ### Current checkpoint and verification status
 
+This exact-eight-path verified integration descends directly from clean
+verified predecessor `7429adb82abda319b0bef5494cc85b7bcbcc4c69`.  Its
+scope is exactly the modified positive-time common source, both declaration
+registries, and the five English ledgers; `Boltzmann.lean` is unchanged.  The
+root-owned unique full verification on this exact staged index passed with
+9,487 build jobs, 831 umbrella modules, 832 trust files, an 831-module/1,768-
+internal-edge DAG, 5,253 axiom declarations using only `Classical.choice`,
+`Quot.sound`, and `propext`, 7,406 blueprint declarations, English 16, and
+links 16 files/11 local links.  Gate 9 performed the expected skip because
+`Boltzmann/Examples.lean` is absent, and generated- and dependency-file gate
+10 was clean.
+
+The frozen source passed strict trust-zero, warnings-as-errors,
+auto-implicit-off checking, the 8,742-job focused target, four direct
+downstream checks, external API and allowed-axiom checks, dependency/cycle
+and layer checks, hygiene, and independent final-byte review.  The exact-
+eight dirty static umbrella, trust, DAG, registry-count, English,
+documentation-link, diff, EOF, UTF-8, and NUL checks all passed.  This
+section records the unique full result.  After that run, only this handoff
+was actualized and restaged; no Lean or full verification was rerun.  Only
+the permitted post-actualization umbrella, English, and documentation-link
+checks were rerun, and all three passed.
+
+#### Eight-field common positive-time analytic core
+
+`Boltzmann/Estimates/PositiveTimeCommonContextFamily.lean` is frozen at
+SHA-256
+`e32bd9e5dbcf371cc5612de7b73cd561b68f4b06812a365e34862a52e3bc0173`
+(424 lines, 20910 bytes, ten lexical imports, six public declarations, and
+one private declaration).  Its former context-family structure, ten-field
+analytic-input structure, and positive-time theorem declaration blocks are
+byte-identical.  The new tail is, in source order,
+`CommonPositiveTimeCoreAnalyticInputs`,
+`CommonPositiveTimeAnalyticInputs.toCore`, and
+`exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_coreAnalyticInputs`.
+
+The core contains exactly eight fields: representation-neutral main
+estimates; error-one and truncated-correlation AE measurability; cumulant
+measurability; the common all-dimensional remainder; solution measurability;
+exact unit mass; and the selected-time Maxwellian bound.  It deletes only
+explicit `fA` measurability and pointwise solution finiteness.  The old-to-
+core theorem is a forward projection, not an equivalence.  Formal-carrier
+measurability and measurable unit mass discharge the deleted facts only in
+the committed assembly core, yielding AE rather than pointwise finiteness and
+changing no representative.
+
+The theorem companion calls the checkpoint-10 bounded-width core and keeps
+the former fixed dimension/layer/horizon/beta/amplitude/`Cstar 14` binders,
+threshold before later families, positive epsilon, particle/log range,
+positive-time carrier, every remaining analytic field, and the raw
+`paperThetaZero d / 2` conclusion.  The complete map is equations (1.16),
+(1.18), page 6; Definition 1.6 and equation (1.30), page 13; equations
+(1.32), (1.34), page 14; Proposition 3.25 and equations (3.14)--(3.19), pages
+33--34; Proposition 5.16, page 49; Propositions 6.1--6.3 and equations
+(6.1)--(6.5), page 61; and Steps 1--5, page 62.  The equation-(3.19) factor
+`2` remains exact, while equation (1.30)'s interval subdivision is not
+proved.
+
+This Lean-derived packaging constructs no common family, new analytic proof,
+global Maxwellian estimate, zero- or closed-time endpoint, reverse
+representation, aggregate-to-termwise implication, Proposition 5.18, or
+Theorem 1.  The next honest checkpoint is the seven-field global-Maxwellian
+package, the forward nine-to-seven projection, the equation-(1.16)
+seven-to-eight global-to-selected upgrader, and a positive-time endpoint.
+Migrating the closed-time canonical override through the core chain remains
+later and must not use a common-to-legacy reverse bridge.
+
+### Superseded checkpoint 10 record
+
 This exact-nine-path verified integration descends directly from clean
 verified predecessor `6ffa86fb7dc069ca5962e8be58b519f765e809fc`.  Its
 scope is exactly the two modified common rate/consumer sources, both
@@ -36,7 +105,7 @@ this handoff was actualized and restaged; no Lean or full verification was
 rerun.  Only the permitted post-actualization umbrella, English, and
 documentation-link checks were rerun, and all three passed.
 
-### AE-minimal common rate and selected-final-time consumers
+#### AE-minimal common rate and selected-final-time consumers
 
 `PageSixtyTwoCommonFinalRateClosure.lean` is frozen at SHA-256
 `124011a34361534bcc46f7fe3671e8580c0d0f394eded0eac6ec9fb32e467f11`

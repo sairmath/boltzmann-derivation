@@ -11453,3 +11453,50 @@ occurred during integration.  The next honest step is analytic packaging
 from ten fields to eight and from the Maxwellian-reduced nine fields to
 seven, followed by explicit family/capstone migration rather than a reverse
 legacy bridge.
+
+### Eight-field common positive-time analytic core
+
+`PositiveTimeCommonContextFamily.lean` is frozen at SHA-256
+`e32bd9e5dbcf371cc5612de7b73cd561b68f4b06812a365e34862a52e3bc0173`
+(424 lines, 20910 bytes, ten lexical imports, six public declarations, and
+one private declaration).  It appends
+`CommonPositiveTimeCoreAnalyticInputs`, the forward theorem
+`CommonPositiveTimeAnalyticInputs.toCore`, and
+`exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_coreAnalyticInputs`.
+The old context family, ten-field analytic package, and positive-time theorem
+declaration blocks are byte-identical.
+
+The core has exactly eight fields: neutral main estimates; error-one AE
+measurability; truncated-correlation AE measurability; cumulant
+measurability; the all-dimensional common remainder; solution measurability;
+exact solution unit mass; and the selected-time Maxwellian bound.  Relative
+to the ten-field package it deletes only explicit `fA` measurability and
+pointwise solution finiteness.  The committed minimal assembly obtains the
+former from the formal carrier and the latter only almost everywhere from
+the still-supplied measurable unit mass.  The projection is one-way; it
+changes no representative and proves no new pointwise statement.
+
+The core theorem preserves `2 <= d`, `1 <= L`, `0 < T`, `T < L`, all fixed
+beta/amplitude/`Cstar 14` binders, threshold dependency, later supplied
+family, positive epsilon, `1 <= s <= |log epsilon|`, every remaining core
+field, and the raw conclusion for each `t in (0,T]`.  It calls the committed
+bounded-width core and does not cover zero time.  Its inherited map is
+equations (1.16), (1.18), page 6; Definition 1.6 and equation (1.30), page
+13; equations (1.32), (1.34), page 14; Proposition 3.25 and equations
+(3.14)--(3.19), pages 33--34; Proposition 5.16, page 49; Propositions
+6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.
+Equation (1.30)'s subdivision is not proved, and equation (3.19)'s factor
+`2` remains unchanged.
+
+This Lean-derived packaging constructs no family, new analytic proof, width
+identity, remainder, global Maxwellian estimate, zero- or closed-time
+endpoint, reverse representation, aggregate-to-termwise implication,
+Proposition 5.18, or Theorem 1.  Clean predecessor `7429adb...` has actual
+counts 9,487/831/832/DAG 831-1768/5,250/7,403/English 16/links 16-11.  This
+pending exact-eight-path integration keeps build/module/trust/DAG counts and
+projects 5,253 axiom declarations, 7,406 blueprint declarations, English 16,
+and links 16-11.  No Lean or full verification, staging, or commit has
+occurred during integration.  The next checkpoint is the seven-field
+global-Maxwellian package, the forward nine-to-seven projection, the
+equation-(1.16) seven-to-eight global-to-selected upgrader, and its positive-
+time endpoint; the closed-time core chain remains later.
