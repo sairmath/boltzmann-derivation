@@ -19546,3 +19546,54 @@ jobs, 830 umbrella modules, 831 trust files, an 830-module/1,754-edge DAG,
 links 16 files/11 local links.  This exact-nine-path static integration
 projects 9,487/831/832/DAG 831-1765/5,245/7,398/16/16-11.  No Lean or full
 verification, staging, or commit has occurred in this integration phase.
+
+## 2026-08-18: common final assembly needs only AE finiteness
+
+The representation-neutral remainder and final-assembly owners are frozen at
+SHA-256 `8fb9a15f4a4d5d498e8941850674a2855e095ce3f2320c32d6385fa777dbb6b0`
+(168 lines, 7810 bytes, imports three, public three, private one) and
+`cede7226aee061373b0e822c7965df95b7f52aa4aa2ce33aafa1291eb791d34b`
+(459 lines, 22349 bytes, imports twelve, public three, private three).
+
+The remainder owner now exposes an AE-finiteness version of its existing
+mass estimate.  Its former pointwise theorem keeps its exact signature and
+delegates forward.  The final owner centralizes the proof in an AE
+implementation and appends a public core that deletes only two arguments
+from the old API: explicit `fA` measurability and pointwise solution
+finiteness.  Intrinsic `fA` measurability comes from the formal carrier.
+Solution measurability plus exact unit mass gives AE finiteness, and
+finite-product measurability plus the product-density Tonelli identity gives
+AE finiteness of the `s`-particle product.  These are AE conclusions only;
+they neither strengthen a representative pointwise nor replace the supplied
+unit-mass equality.  The old final signature remains byte-identical and its
+body forwards its two stronger arguments to the shared implementation.
+
+Every other analytic input remains explicit: error-one and truncated-
+correlation measurability, all nonempty-cumulant measurability, the exact
+all-dimensional common remainder, solution measurability and mass, the flow
+match, terminal particle cap, and Maxwellian essential-supremum bound.  The
+inherited source map is equation (1.18), page 6; equations (3.14)--(3.19),
+pages 33--34; Proposition 5.16, page 49; Propositions 6.1--6.3 and equations
+(6.1)--(6.5), page 61; and Steps 1--5, page 62.  The factor `2` in equation
+(3.19) is unchanged.  The AE interface reduction is Lean-derived, not
+verbatim, and establishes no rate, threshold, absorption, reverse map,
+aggregate-to-termwise inference, Proposition 5.18, or Theorem 1.
+
+Strict trust-zero, warnings-as-errors, auto-implicit-off checks for both
+sources, three direct downstream checks, the focused target, external API
+and allowed-axiom checks, dependency/layer and hygiene checks, and
+independent final-byte review passed before integration.  Clean predecessor
+`c7b8d899d7c57dae7fbbd5e7602454b01dd87b0f` has actual counts 9,487 build
+jobs, 831 umbrella modules, 832 trust files, an 831-module/1,765-edge DAG,
+5,245 axiom declarations, 7,398 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact-nine-path static integration
+projects the same build/module/trust counts, DAG 831-1768, 5,247 axiom
+declarations, 7,400 blueprint declarations, English 16, and links 16-11.
+No Lean or full verification, staging, or commit has occurred in this
+integration phase.
+
+The next honest checkpoint is to add corresponding forward cores to the
+common rate closure and its theorem-facing consumer.  Only after that should
+the analytic packages be reduced from ten fields to eight and from the
+global-Maxwellian-reduced nine fields to seven.  This checkpoint itself
+migrates no analytic-input record or closed-time capstone.
