@@ -14,77 +14,86 @@ its older example.
 
 ### Current checkpoint and verification status
 
-This exact-eight-path verified integration descends directly from clean
-verified predecessor `cdda3a5a6c2877798bfd04cb7761050db825eb9f`.  Its scope
-is exactly the modified canonical owner, the two declaration registries, and
-the five English ledgers.  `Boltzmann.lean` is unchanged.  The exact scope is
-staged for local commit; no commit has occurred.
+This exact-nine-path verified integration descends directly from clean
+verified predecessor `ad1bba4cd80120023422cccfd38bcd7452186fee`.  Its scope
+is exactly the new source, `Boltzmann.lean`, both declaration registries, and
+the five English ledgers.  The root-owned unique full verification on this
+exact staged index passed with 9,487 build jobs, 831 umbrella modules, 832
+trust files, an 831-module/1,765-internal-edge DAG, 5,245 axiom declarations
+using only `Classical.choice`, `Quot.sound`, and `propext`, 7,398 blueprint
+declarations, English 16, and links 16 files/11 local links.  Gate 9 performed
+the expected skip because `Boltzmann/Examples.lean` is absent, and generated-
+and dependency-file gate 10 was clean.
 
 The frozen source passed strict trust-zero, warnings-as-errors,
 auto-implicit-off checking, the focused target, external API and allowed-
 axiom checks, dependency/cycle and layer checks, hygiene, and independent
-final-byte review.  The unique root-owned full verification passed with
-9,486 build jobs, 830 umbrella modules, 831 trust files, an
-830-module/1,754-internal-edge DAG,
-5,242 axiom declarations using only `Classical.choice`, `Quot.sound`, and
-`propext`, 7,395 blueprint declarations, English 16, and links 16 files/11
-local links.  Gate 9 skipped as expected because there is no `Examples`
-directory, and gate 10 was clean.  Diff, EOF, UTF-8, and NUL checks also
-pass.  After that unique run, only this handoff was actualized and restaged;
-no Lean or full verification was rerun.  Only the permitted post-
-actualization umbrella, English, and documentation-link checks were rerun,
-and all three passed.
+final-byte review.  The exact-nine dirty static umbrella, trust, DAG,
+registry-count, English, documentation-link, diff, EOF, UTF-8, and NUL gates
+also passed before staging.  After the unique full run, only this handoff was
+actualized and restaged; no Lean or full verification was rerun.  Only the
+permitted post-actualization umbrella, English, and documentation-link checks
+were rerun, and all three passed.
 
-### Representation-neutral canonical layer-zero override
+### Global Maxwellian reduction of common analytic inputs
 
-`Boltzmann/Main/Proposition518Equation570CanonicalLayerZeroClosedTimeContextFamily.lean`
+`Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean`
 is frozen at SHA-256
-`2546dc70833f87d9b04412d5cc4f472e0091b662ecb54b88553e7681822da705`
-(751 lines, 37347 bytes, three lexical imports, two public declarations, and
-twenty-six private declarations).  The existing legacy public block remains
-byte-identical at SHA-256
-`c0eda33ccdc83a42f4ca400a4bea9558975eab0983bd8745c9cb7fc6b1ea7b09`.
+`56e6d2175fbc691382057cbbd67cceaf18169346a6fb94c94c8a9ab8f76df9d1`
+(193 lines, 9848 bytes, eleven lexical imports, three public declarations,
+and no private declarations).  `CommonPositiveTimeAnalyticInputsWithoutMaxwellian`
+contains exactly nine fields and no `maxwellianA` parameter: neutral main
+estimates, four measurability families, the common remainder, solution
+measurability, pointwise finiteness, and unit mass.
 
-The new declaration is
-`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound`.
-It keeps the full common closed-time binder order and explicit paper solution
-and global Maxwellian premise, but has no terminal layer-zero truncation-match
-binder.  The common family, every common positive-time analytic input,
-particle range, real interval `Icc 0 T`, `t.toNNReal`, and exact
-`paperThetaZero d / 2` conclusion remain unchanged.
+Its public upgrader consumes the reduced bundle and the separately supplied
+global equation-(1.16) `maxwellianEssSupBound`.  It uses the common family's
+supplied `tau = t / L`, layer-count, beta, and solution equalities to restrict
+that global bound to each selected real time from Definition 1.6 and equation
+(1.30), page 13.  It does not prove the interval subdivision in (1.30),
+strengthen an essential-supremum estimate pointwise, impose a sign on
+`maxwellianA`, recover the global premise from selected-time data, or prove a
+converse.
 
-This is not a truncation-match theorem for the caller's original dependency
-package.  The proof creates auxiliary dependencies whose time-zero truncated
-correlation is the exact correlation and whose time-zero cumulants are the
-canonical equation-(5.70) triangular coefficients.  It explicitly builds an
-overridden `MainEstimateCommonContext`, `CommonPositiveTimeContextFamily`,
-and `CommonPositiveTimeAnalyticInputs`.  Only that overridden terminal data
-receives the match.  All parameter, dimension, beta, `Cstar`, solution, law,
-flow, neutral Proposition-3.25 view, Section-6 estimate, remainder,
-measurability, finiteness, mass, and selected-time Maxwellian fields are
-transported.  The changed fields equal the originals at every positive layer
-and final time.
+The capstone changes only the full analytic-input premise of the existing
+canonical common theorem.  Its fixed binders, threshold and epsilon
+dependencies, paper solution, explicit global Maxwellian premise, common
+family, particle range, raw real `Icc 0 T` conclusion at `t.toNNReal`, and
+exact exponent `paperThetaZero d / 2` remain unchanged.
 
-The global equation-(1.16) premise is not inferred from the analytic bundle's
-selected-positive-time Maxwellian field.  The direct zero route consumes
-equation (3.15), the initial-value clause of (3.16), and the zero-layer clause
-of (3.18), not (3.17).  The complete inherited source map is Definition 1.3
-and equations (1.7)--(1.8), (1.11), page 5; Definition 1.4 and equations
-(1.13), (1.16), (1.18), page 6; Definition 1.6 and equation (1.30), page 13;
-equations (1.32), (1.34), page 14; the positive branch of Proposition 3.25
-and equations (3.14)--(3.19), pages 33--34; equation (5.23), page 43;
+The complete inherited source map is Definition 1.3 and equations
+(1.7)--(1.8), (1.11), page 5; Definition 1.4 and equations (1.13), (1.16),
+(1.18), page 6; Definition 1.6 and equation (1.30), page 13; equations
+(1.32), (1.34), page 14; the positive branch of Proposition 3.25 and
+equations (3.14)--(3.19), pages 33--34; equation (5.23), page 43;
 Proposition 5.16, page 49; equation (5.70), page 54; equations
-(5.74)--(5.80), page 55; the corrected route toward (5.81)--(5.82), page 56;
-Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5,
-page 62.  The override and threshold are Lean-derived, not verbatim.
+(5.74)--(5.80), page 55; the corrected route toward (5.81)--(5.82), page
+56; Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps
+1--5, page 62.  The canonical zero route uses only equation (3.15), the
+initial-value clause of (3.16), and the zero-layer clause of (3.18), never
+(3.17).  The reduction is Lean-derived, not verbatim.
 
-No original-data match, complete Formulae, enumeration payload, individual
-raw Penrose representation, reverse representation, or aggregate-to-termwise
-implication is proved.  The caller's common family and analytic-input bundle
-remain supplied premises; the proof only transports them to the override.
-Printed (5.81), complete (5.82), Proposition 5.18, `B0`, and Theorem 1 remain
-open.  The next honest frontier is construction of that still-supplied common
-family and analytic-input bundle; those cannot be hidden inside this override.
+The common family and all nine reduced fields remain supplied, as do the
+paper solution, global Maxwellian bound, initial density, flow, epsilon, and
+paper hypotheses.  No Formulae or enumeration reconstruction, reverse
+representation, aggregate-to-termwise inference, printed (5.81), complete
+(5.82), Proposition 5.18, `B0`, or Theorem 1 is proved.  A supplied
+legacy-family-to-common projection is a lower-priority compatibility route:
+it repackages an already supplied legacy family and full analytic bundle and
+therefore does not construct these common premises.
+
+The next strongest honest frontier is to derive `fA` measurability from its
+formal carrier and replace the supplied pointwise solution-finiteness field
+by almost-everywhere finiteness derived from solution measurability and unit
+mass.  This lowers the full common analytic record from ten fields to an
+eight-field core and the global-Maxwellian-reduced record from nine fields to
+seven without constructing a paper solution or strengthening an essential-
+supremum bound pointwise.  Forward construction of the remaining common
+family and seven fields then remains explicit.  The common remainder is only
+conditionally derivable in dimensions at most four and cannot be removed
+from the all-dimensional endpoint.  Compatibility projection work must not
+replace theorem-facing construction or introduce a common-to-legacy reverse
+bridge.
 
 ## 0A. Superseded spatial-density checkpoint (2026-08-15)
 

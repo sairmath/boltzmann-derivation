@@ -8337,3 +8337,35 @@ legacy public block remains byte-identical at SHA-256
 Predecessor `cdda3a5a...` has actual counts
 9,486/830/831/DAG 830-1753/5,241/7,394/16/16-11; pending counts are
 9,486/830/831/DAG 830-1754/5,242/7,395/16/16-11.
+
+### Global Maxwellian reduction for common positive-time analytic inputs
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Theorem 1 equation (1.16), p. 6; Definition 1.6 and equation (1.30), p. 13 | `Boltzmann.Main.CommonPositiveTimeAnalyticInputsWithoutMaxwellian.toCommonPositiveTimeAnalyticInputs_of_maxwellianEssSupBound` | Restricts the supplied global weighted essential-supremum bound to each selected positive family time using the supplied `tau = t / L`, layer-count, beta, and solution identities.  It does not prove the interval subdivision in (1.30), a pointwise bound, a sign for the amplitude, the converse, or global-from-selected recovery. |
+| Definition 1.3 and equations (1.7)--(1.8), (1.11), p. 5; Definition 1.4 and equations (1.13), (1.16), (1.18), p. 6; Definition 1.6 and equation (1.30), p. 13; equations (1.32), (1.34), p. 14; the positive branch of Proposition 3.25 and equations (3.14)--(3.19), pp. 33--34; equation (5.23), p. 43; Proposition 5.16, p. 49; equation (5.70), p. 54; equations (5.74)--(5.80), p. 55; corrected route toward (5.81)--(5.82), p. 56; Propositions 6.1--6.3 and equations (6.1)--(6.5), p. 61; Steps 1--5, p. 62 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_analyticInputsWithoutMaxwellian` | Reuses the canonical common theorem after restoring only the omitted selected-time Maxwellian field.  The zero route consumes (3.15), the initial-value clause of (3.16), and the zero-layer clause of (3.18), not (3.17). |
+
+`CommonPositiveTimeAnalyticInputsWithoutMaxwellian` contains exactly nine
+fields and no `maxwellianA` parameter: neutral main estimates, four
+measurability families, the common remainder, solution measurability,
+pointwise finiteness, and unit mass.  Relative to the full-input canonical
+theorem, the capstone changes only that analytic-input premise.  It preserves
+the fixed binders, threshold and epsilon dependencies, paper solution,
+explicit global bound, common family, raw real-time `Icc 0 T` conclusion,
+`t.toNNReal`, and exponent `paperThetaZero d / 2`.
+
+The reduction is Lean-derived, not printed verbatim.  It constructs neither
+the common family nor any of the nine remaining fields, the solution, or the
+global Maxwellian premise.  It proves no interval subdivision, Formulae or
+enumeration reconstruction, reverse representation, aggregate-to-termwise
+inference, printed (5.81), complete (5.82), Proposition 5.18, `B0`, or
+Theorem 1.  A supplied legacy-to-common family projection remains only a
+lower-priority compatibility route.
+
+The frozen source is SHA-256
+`56e6d2175fbc691382057cbbd67cceaf18169346a6fb94c94c8a9ab8f76df9d1`
+(193 lines/9848 bytes/imports eleven/public three/private zero).  Clean
+predecessor `ad1bba4c...` has actual counts
+9,486/830/831/DAG 830-1754/5,242/7,395/16/16-11; pending exact-nine-path
+counts are 9,487/831/832/DAG 831-1765/5,245/7,398/16/16-11.  No Lean or full
+verification, staging, or commit has occurred for this checkpoint.

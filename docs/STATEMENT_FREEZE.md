@@ -10017,6 +10017,73 @@ exact-eight-path integration projects
 9,486/830/831/DAG 830-1754/5,242/7,395/English 16/links 16-11.  No staging or
 full verification has occurred for this checkpoint.
 
+## Common positive-time global-Maxwellian reduction freeze
+
+The frozen source
+`Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean`
+has SHA-256
+`56e6d2175fbc691382057cbbd67cceaf18169346a6fb94c94c8a9ab8f76df9d1`
+(193 lines, 9848 bytes, eleven lexical imports, three public declarations,
+and no private declarations).  It freezes these public declarations in
+source order:
+
+```lean
+Boltzmann.Main.CommonPositiveTimeAnalyticInputsWithoutMaxwellian
+Boltzmann.Main.CommonPositiveTimeAnalyticInputsWithoutMaxwellian.toCommonPositiveTimeAnalyticInputs_of_maxwellianEssSupBound
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_analyticInputsWithoutMaxwellian
+```
+
+The first is a proposition-valued bundle with exactly nine fields and no
+`maxwellianA` parameter: neutral main estimates, error-one measurability,
+truncated-correlation measurability, final-density measurability, cumulant
+measurability, the common remainder, solution measurability, pointwise
+finiteness, and unit mass.  It differs from the full positive-time analytic
+bundle only by omitting its selected-time Maxwellian field.
+
+The second declaration consumes the reduced bundle and an independent
+global `maxwellianEssSupBound`.  It transports the supplied common-family
+equalities for width `tau = t / L`, layer count, beta, and solution, then
+restricts equation (1.16), page 6, to the selected real time identified by
+Definition 1.6 and equation (1.30), page 13.  The statement and proof assert
+no interval subdivision, no pointwise strengthening, no amplitude sign, no
+global-from-selected implication, and no converse.
+
+The capstone changes only the analytic-input premise of the preceding
+canonical common theorem.  It retains the fixed binder order, all positivity
+assumptions, positive threshold before the variable data, exact epsilon
+dependencies, normalized initial density, evolving density, original flow,
+paper solution, explicit global Maxwellian bound, common family, particle
+range, real `t in Icc 0 T`, raw `correlationErrorL1` at `t.toNNReal`, and
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))` conclusion.
+
+The complete map is Definition 1.3/equations (1.7)--(1.8), (1.11), page 5;
+Definition 1.4/equations (1.13), (1.16), (1.18), page 6; Definition
+1.6/equation (1.30), page 13; equations (1.32), (1.34), page 14; the
+positive branch of Proposition 3.25/equations (3.14)--(3.19), pages 33--34;
+equation (5.23), page 43; Proposition 5.16, page 49; equation (5.70), page
+54; equations (5.74)--(5.80), page 55; the corrected route toward
+(5.81)--(5.82), page 56; Propositions 6.1--6.3/equations (6.1)--(6.5), page
+61; and Steps 1--5, page 62.  The inherited zero route specifically uses
+equation (3.15), the initial-value clause of (3.16), and the zero-layer
+clause of (3.18), not (3.17).  These reductions are Lean-derived, not
+verbatim paper statements.
+
+The freeze constructs no common family, no one of the nine remaining
+analytic fields, no paper solution, and no global Maxwellian bound.  It
+proves no Formulae or enumeration reconstruction, representation reversal,
+aggregate-to-termwise implication, printed (5.81), complete (5.82),
+Proposition 5.18, `B0`, or Theorem 1.  A supplied legacy-to-common projection
+is only lower-priority compatibility and does not discharge the common
+premises.
+
+Predecessor `ad1bba4c...` has actual
+9,486/830/831/DAG 830-1754/5,242/7,395/English 16/links 16-11.  This pending
+exact-nine-path integration projects
+9,487/831/832/DAG 831-1765/5,245/7,398/English 16/links 16-11.  Source-local
+strict, target, API, allowed-axiom, dependency/layer, hygiene, and independent
+final-byte gates passed before integration.  No Lean or full verification,
+staging, or commit has occurred in this integration phase.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

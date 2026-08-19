@@ -19486,3 +19486,63 @@ jobs, 830 umbrella modules, 831 trust files, an 830-module/1,753-edge DAG,
 projects the same build/module/trust counts, DAG 830-1754, 5,242 axiom
 declarations, 7,395 blueprint declarations, English 16, and links 16-11.
 No staging or full verification has occurred for this checkpoint.
+
+## 2026-08-18: global Maxwellian reduction of common analytic inputs
+
+`CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean` is frozen at
+SHA-256
+`56e6d2175fbc691382057cbbd67cceaf18169346a6fb94c94c8a9ab8f76df9d1`
+(193 lines, 9848 bytes, eleven lexical imports, three public declarations,
+and no private declarations).  Its new
+`CommonPositiveTimeAnalyticInputsWithoutMaxwellian` structure has exactly
+nine fields and no amplitude parameter: representation-neutral main
+estimates, four measurability families, the common remainder, solution
+measurability, pointwise finiteness, and unit mass.
+
+The public upgrader takes the independent global equation-(1.16)
+`maxwellianEssSupBound` on the full real interval, then uses the common
+family's supplied `tau = t / L`, layer-count, beta, and solution equalities
+to reach every selected positive context.  This is the selected-time
+specialization associated with Definition 1.6 and equation (1.30), page 13;
+it does not establish the interval subdivision in (1.30), a pointwise
+Maxwellian estimate, an amplitude sign, a converse, or the global bound from
+the selected-time statements.
+
+The capstone accepts the reduced bundle and otherwise preserves the entire
+canonical common theorem: fixed binders and positivity assumptions, the
+positive threshold before all varying objects, epsilon dependencies, paper
+solution, explicit global bound, common family, particle range, real
+`Icc 0 T`, `t.toNNReal`, raw correlation error, and exponent
+`paperThetaZero d / 2`.  It restores the full bundle forward and delegates.
+
+The complete inherited source map is Definition 1.3 and equations
+(1.7)--(1.8), (1.11), page 5; Definition 1.4 and equations (1.13), (1.16),
+(1.18), page 6; Definition 1.6 and equation (1.30), page 13; equations
+(1.32), (1.34), page 14; the positive branch of Proposition 3.25 and
+equations (3.14)--(3.19), pages 33--34; equation (5.23), page 43;
+Proposition 5.16, page 49; equation (5.70), page 54; equations
+(5.74)--(5.80), page 55; the corrected route toward (5.81)--(5.82), page
+56; Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps
+1--5, page 62.  The direct canonical zero route uses (3.15), the
+initial-value clause of (3.16), and the zero-layer clause of (3.18), never
+(3.17).  The reduction is Lean-derived, not verbatim.
+
+The common family, all nine reduced inputs, paper solution, global bound,
+initial density, flow, and epsilon remain supplied.  No Formulae,
+enumeration, reverse representation, aggregate-to-termwise inference,
+printed (5.81), complete (5.82), Proposition 5.18, `B0`, or Theorem 1 is
+proved.  An ignored strict legacy-family-to-common projection is a
+lower-priority compatibility route because it only repackages a supplied
+legacy family and full analytic bundle; it does not construct the common
+premises.
+
+Strict trust-zero, warnings-as-errors, auto-implicit-off source checking,
+the focused target, external API and allowed-axiom checks, dependency/layer
+and hygiene checks, and independent final-byte review passed before
+integration.  Clean predecessor
+`ad1bba4cd80120023422cccfd38bcd7452186fee` has actual counts 9,486 build
+jobs, 830 umbrella modules, 831 trust files, an 830-module/1,754-edge DAG,
+5,242 axiom declarations, 7,395 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact-nine-path static integration
+projects 9,487/831/832/DAG 831-1765/5,245/7,398/16/16-11.  No Lean or full
+verification, staging, or commit has occurred in this integration phase.
