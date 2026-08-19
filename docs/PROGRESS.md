@@ -19425,3 +19425,64 @@ jobs, 829 umbrella modules, 830 trust files, an 829-module/1,744-edge DAG,
 declarations, English 16, and links 16 files/11 local links.  These values
 remain pending until root-owned staged full verification; no full run or
 staging has occurred in this integration phase.
+
+## 2026-08-18: common canonical zero-layer override
+
+`Proposition518Equation570CanonicalLayerZeroClosedTimeContextFamily.lean`
+now appends the representation-neutral common counterpart of its legacy
+canonical override.  The source is frozen at SHA-256
+`2546dc70833f87d9b04412d5cc4f472e0091b662ecb54b88553e7681822da705`
+(751 lines, 37347 bytes, three lexical imports, two public and twenty-six
+private declarations).  The old public declaration block remains
+byte-identical at `c0eda33c...`.
+
+The new declaration
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound`
+retains the fixed dimension, layer, horizon, beta, amplitude, and `Cstar14`
+binders and every paper positivity condition.  Its positive epsilon threshold
+precedes the normalized initial density, solution density, original flow,
+paper solution, explicit global Maxwellian bound, epsilon, common family,
+common analytic inputs, particle range, and real time.  Relative to the
+previous common terminal endpoint it removes only the explicit terminal
+truncation-match binder.
+
+The proof does not derive that match for the supplied family's original
+dependencies.  It creates a new dependency package with a time-zero exact
+truncated correlation and canonical equation-(5.70) cumulants, then places
+that data in a new common context and a new common positive-time family.  A
+new neutral estimate bundle is built from the supplied consumer view and all
+three common Section-6 estimates.  Every family field and every analytic
+field is transported: the changed cumulant and truncated-correlation fields
+agree with the originals at the strictly positive layer and final times.
+Only the overridden terminal context receives the constructed match.
+
+The direct zero route is equation (3.15), the initial-value clause of (3.16),
+and the zero-layer clause of (3.18), pages 33--34; it does not consume (3.17).
+The inherited map is Definition 1.3 and equations (1.7)--(1.8), (1.11), page
+5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6; Definition
+1.6 and equation (1.30), page 13; equations (1.32), (1.34), page 14; the
+positive branch of Proposition 3.25 and equations (3.14)--(3.19), pages
+33--34; equation (5.23), page 43; Proposition 5.16, page 49; equation (5.70),
+page 54; equations (5.74)--(5.80), page 55; the corrected route toward
+(5.81)--(5.82), page 56; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and Steps 1--5, page 62.
+
+The global equation-(1.16) premise remains independent of the analytic
+bundle's selected-positive-time Maxwellian field.  The caller's common family
+and analytic inputs remain supplied premises and are only transported to the
+override; no original-data truncation match is proved, and no complete
+Formulae, enumeration payload, reverse representation,
+aggregate-to-termwise implication, printed (5.81), complete (5.82), full
+Proposition 5.18, `B0`, or Theorem 1 follows.
+
+Strict trust-zero, warnings-as-errors, auto-implicit-off source checking, the
+focused target, external API and allowed-axiom checks, dependency/cycle and
+layer checks, hygiene, and independent final-byte review passed before
+integration.  Clean predecessor
+`cdda3a5a6c2877798bfd04cb7761050db825eb9f` has actual counts 9,486 build
+jobs, 830 umbrella modules, 831 trust files, an 830-module/1,753-edge DAG,
+5,241 axiom declarations, 7,394 blueprint declarations, English 16, and links
+16 files/11 local links.  This exact-eight-path dirty static integration
+projects the same build/module/trust counts, DAG 830-1754, 5,242 axiom
+declarations, 7,395 blueprint declarations, English 16, and links 16-11.
+No staging or full verification has occurred for this checkpoint.
