@@ -22017,3 +22017,41 @@ separate step, as is the summation over a cluster's lines that turns this into
 Neither is written.  Nothing here bounds anything: the inequality is per line
 and both sides are unbounded.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## The counting inequality, summed
+
+```text
+  2 * (collisions) <= (sum over lines of that line's bonds) + (lines).
+```
+
+The collisions incident to a line in the collision-only graph are exactly the
+collisions on that line -- the graph's endpoints of a collision are its two
+bottom lines, and those are all the lines it meets.  So the handshake count
+gives the left-hand side, and summing the per-line inequality gives the right.
+
+### Why the global form is the useful one
+
+The plan had been to sum per cluster.  That is unnecessary.  The clusters are
+the components of the collision-only line graph, and they are also the
+components of the `C`-skeleton bond graph, so in the comparison
+
+```text
+  rank(collision-only line graph) <= rank(C-skeleton bond graph)
+```
+
+the two component counts cancel and what is left is exactly the inequality just
+proved, globally.  The per-cluster statement then follows from the additivity of
+circuit rank over components, which is already available.
+
+That is the route, not a result: neither the rank comparison nor the per-cluster
+consequence is written.
+
+### What is still missing
+
+That the sum over lines of a line's bonds is the total number of `C`-skeleton
+bonds.  Each maximal ov-segment lies on a single line, so the bonds are
+partitioned by line, but that count is not drawn.  Then the rank comparison
+above, and only then a bound on anything.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
