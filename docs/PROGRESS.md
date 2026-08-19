@@ -20898,3 +20898,46 @@ specifically the `O`-deletion bookkeeping on a single line.
 
 Nothing here claims Proposition 7.2 or any part of it.  The collision bound
 remains open and everything over `MainEstimateContext` is still vacuous.
+
+## A line's traversal reaches every atom on the line
+
+The development knew that a nonempty line comes with a traversal whose edges are
+exactly the edges the line owns.  It did not know that the traversal's *atoms*
+are exactly the atoms on the line.  One inclusion is easy and useless; the other
+is what bounds the atoms, and it is now proved.
+
+The proof is an induction along the traversal.  Its statement has to admit one
+exception: a port on the top side of the traversal's first edge sits at the atom
+immediately below, which the traversal does not reach.  The exception is real
+for a partial traversal and empty at the bottom end of a line, because an end
+edge carries only one port and that port is already the first atom's.
+
+Three small facts were needed and are proved here: an end edge carries at most
+one port; each edge carries at most one port on each side, so a port is
+determined by its edge and side; and a traversal begins with a bottom port of
+its first atom.
+
+### What this gives
+
+Each line owns one more edge than it carries atoms.  The inequality holds for
+every line, including an empty one, which owns its single empty end and no atom.
+
+Summing over lines, and using that each atom lies on exactly two lines to
+evaluate the total, gives
+
+```text
+  2 * (number of atoms) + (number of lines) <= (number of edges).
+```
+
+This is unconditional, in the sense that it needs only the well-formedness the
+development already assumes.  It is the first bound in this development that
+constrains the number of collisions by the ambient combinatorics rather than
+assuming it.
+
+### Scope
+
+It bounds collisions by *edges*, not by lines and recollisions.  Getting to the
+latter still needs the bond count, and the bond count still needs the
+`O`-deletion bookkeeping described in the previous entry.  Nothing here claims
+Proposition 7.2 or any part of it, and everything over `MainEstimateContext`
+remains vacuous.
