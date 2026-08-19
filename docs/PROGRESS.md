@@ -20672,3 +20672,50 @@ bonds still unbounded by anything.
 That is the honest state.  `atomCount` is not bounded, so the fibres are not yet
 finite, so the class-enumeration package is still inconsistent as stated and
 everything resting on `MainEstimateContext` is still vacuous.
+
+## One missing bound blocks everything
+
+Tracing the size bound turned up that the finiteness machinery it was meant to
+feed already exists, and that it stalls at the same single point.
+
+`definition511FError_fixedParticleCount_finite_of_collisionAtoms_bound` proves
+that a uniform bound on collision atoms makes the fixed-particle-count fibre of
+the Definition-5.11 error class finite, by routing through explicit raw-count
+bounds and a finite code.  Its own docstring says it "does not inhabit or
+otherwise justify that uniform bound".
+
+So the picture is not that several things are missing.  It is that one thing is:
+a bound on the number of collisions in an admissible molecule.  Everything else
+on this path is either already proved or reduces to it.
+
+- Fibre finiteness for the Definition-3.20 classes needs bounded raw counts,
+  which needs the collision bound.
+- The existing Definition-5.11 finiteness needs the same bound, explicitly.
+- The class-enumeration package is inconsistent as stated, and its repair needs
+  the fibres finite.
+- Everything over `MainEstimateContext` is vacuous until that repair.
+
+### Why the bound is hard here, precisely
+
+It is Proposition 7.2's Part 1, and the source's argument for it runs on a graph
+this development does not have: vertices the particle lines, edges the
+collisions.  On that graph a collision structure without recollisions is a tree,
+so collisions number one fewer than lines, and each recollision adds one, giving
+`Lambda + Gamma`.
+
+The development's cluster multigraph is the other one -- vertices the `C`-atoms,
+edges the bonds -- and Definition 3.13's excess identity is about that.  The two
+are related, but no passage between them exists here, and the previous increment
+records that the identity therefore bounds collisions against bonds rather than
+against lines.
+
+### What this changes about priorities
+
+Building the line graph is not one task among several.  It is the task.  Until
+it exists, additional estimates elsewhere accumulate under a hypothesis stack
+whose consistency is unproved, which is the reviewer objection already recorded
+against the inherited tree.
+
+Also recorded, because the "grep before writing" rule caught it: the four-ports
+fact and `portCount = 4 * atomCount` already exist, twice, both private.  A third
+copy was nearly written.
