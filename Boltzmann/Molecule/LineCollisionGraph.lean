@@ -1785,6 +1785,82 @@ theorem eq_of_cAtom_above_of_sameMaximalOvSegment (M : RawIncidence)
     (M.not_oSerialNext_of_cAtom_above hpath hfirstKind hfirstSerial)
     (M.not_oSerialNext_of_cAtom_above hpath hsecondKind hsecondSerial) hsame
 
+
+/-! ## Counting a line's collisions against its ov-segments -/
+
+/-- The bottom ports of collisions whose edge lies on a given line. -/
+def collisionBottomPortsOnLine (M : RawIncidence) (line : M.Line) :
+    Finset M.Port := by
+  classical
+  exact M.portFinset.filter fun port =>
+    M.portSide port = .bottom ∧ M.atomKind (M.portAtom port) = .C ∧
+      M.lineOfEdge (M.portEdge port) = line
+
+/-- The maximal ov-segments meeting a given line. -/
+noncomputable def ovSegmentsOfLine (M : RawIncidence) (line : M.Line) :
+    Finset M.MaximalOvSegment := by
+  classical
+  exact (M.edgesOfLine line).image M.maximalOvSegmentOf
+
+/-- The edge below a collision has no `O`-serial successor. -/
+theorem not_oSerialNext_of_collision_bottomPort (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {port : M.Port}
+    (hside : M.portSide port = .bottom)
+    (hkind : M.atomKind (M.portAtom port) = .C) (other : M.Edge) :
+    ¬ M.OSerialNext (M.portEdge port) other := by
+  obtain ⟨upper, hserial⟩ := hpath.exists_serialAt_portEdge
+    (atom := M.portAtom port)
+    ((M.mem_bottomPortsAt _ port).mpr ⟨rfl, hside⟩)
+  exact M.not_oSerialNext_of_cAtom_above hpath hkind hserial other
+
+/-- Membership in the collision bottom ports of a line. -/
+@[simp] theorem mem_collisionBottomPortsOnLine (M : RawIncidence)
+    (line : M.Line) (port : M.Port) :
+    port ∈ M.collisionBottomPortsOnLine line ↔
+      M.portSide port = .bottom ∧ M.atomKind (M.portAtom port) = .C ∧
+        M.lineOfEdge (M.portEdge port) = line := by
+  classical
+  simp [collisionBottomPortsOnLine]
+
+/-- **A line has at least as many ov-segments as collisions.**
+
+Send a collision's bottom port on the line to the ov-segment of the edge below
+it.  That edge has no `O`-serial successor, and a segment has only one such
+edge, so the edge is determined; a port is determined by its edge and side, so
+the port is too. -/
+theorem card_collisionBottomPortsOnLine_le (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (line : M.Line) :
+    (M.collisionBottomPortsOnLine line).card ≤
+      (M.ovSegmentsOfLine line).card := by
+  classical
+  refine Finset.card_le_card_of_injOn
+    (fun port => M.maximalOvSegmentOf (M.portEdge port)) ?_ ?_
+  · intro port hport
+    obtain ⟨_, _, hline⟩ :=
+      (M.mem_collisionBottomPortsOnLine line port).mp (Finset.mem_coe.mp hport)
+    refine Finset.mem_coe.mpr ?_
+    show M.maximalOvSegmentOf (M.portEdge port) ∈
+      (M.edgesOfLine line).image M.maximalOvSegmentOf
+    exact Finset.mem_image.mpr
+      ⟨M.portEdge port, (M.mem_edgesOfLine line _).mpr hline, rfl⟩
+  · intro first hfirst second hsecond heq
+    obtain ⟨hfirstSide, hfirstKind, _⟩ :=
+      (M.mem_collisionBottomPortsOnLine line first).mp (Finset.mem_coe.mp hfirst)
+    obtain ⟨hsecondSide, hsecondKind, _⟩ :=
+      (M.mem_collisionBottomPortsOnLine line second).mp
+        (Finset.mem_coe.mp hsecond)
+    have hclass :
+        M.SameMaximalOvSegment (M.portEdge first) (M.portEdge second) :=
+      (M.maximalOvSegmentEdges_eq_iff _ _).mp (congrArg Subtype.val heq)
+    have hedge : M.portEdge first = M.portEdge second :=
+      M.eq_of_sameMaximalOvSegment_of_no_next hpath
+        (M.not_oSerialNext_of_collision_bottomPort hpath hfirstSide hfirstKind)
+        (M.not_oSerialNext_of_collision_bottomPort hpath hsecondSide
+          hsecondKind)
+        hclass
+    exact M.port_eq_of_portEdge_of_portSide hpath rfl hfirstSide hedge.symm
+      hsecondSide
+
 end RawIncidence
 
 end Boltzmann.Molecule
