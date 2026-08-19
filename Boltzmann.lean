@@ -764,6 +764,7 @@ import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
 import Boltzmann.Molecule.Isomorphism
 import Boltzmann.Molecule.Labeling
 import Boltzmann.Molecule.Layering
+import Boltzmann.Molecule.LineCollisionGraph
 import Boltzmann.Molecule.LinePath
 import Boltzmann.Molecule.NonrootLabelPermutations
 import Boltzmann.Molecule.OCreationDeletedClusterGraph

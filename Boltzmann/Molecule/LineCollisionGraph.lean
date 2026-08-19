@@ -1,0 +1,123 @@
+import Boltzmann.Molecule.DeletedClusterGraph
+
+/-!
+# The graph carrying Proposition 7.2's collision count
+
+Proposition 7.2's Part 1 bounds the collisions of a cluster by its particle
+lines plus its recollisions.  The source's argument runs on a graph this
+development did not have: its vertices are the particle lines and its edges are
+the collisions.  On that graph a collision structure free of recollisions is a
+tree, so collisions number one fewer than lines, and each recollision adds one.
+
+This file builds that graph.  The existing auxiliary multigraph of Definition
+3.11 is a different one -- vertices the all-`O`-deleted clusters, edges the
+`O`-atoms -- and the cluster multigraph used for the recollision number is a
+third, with `C`-atoms as vertices and bonds as edges.  Definition 3.13's excess
+identity is about the third, which is why it bounds collisions against bonds
+rather than against lines.
+
+## What makes the construction work
+
+Every atom carries exactly two bottom ports, and the line-path condition forces
+the two lines reached through them to be distinct.  Both facts are already in
+the development, so an atom determines an unordered pair of distinct lines with
+no further hypotheses, and that pair is the edge's endpoint pair.
+
+The choice of bottom-port presentation is classical, exactly as in the
+Definition-3.11 construction, and the endpoints are independent of it in the
+same sense: the pair is unordered.
+
+## What this does and does not give
+
+The circuit rank of a finite multigraph is `#edges - #vertices + #components` by
+definition, so on this graph it reads
+
+```text
+  #collisions = #lines - #components + (circuit rank).
+```
+
+That identity is proved below, together with the bound by `#lines - 1 + circuit
+rank` that it gives when the graph has at least one component.  That is the
+shape of the source's `Lambda + Gamma`.
+
+What is *not* supplied is a bound on this graph's circuit rank.  The development
+carries a recollision number, but it is the circuit rank of the bond multigraph,
+a different graph, and no comparison between the two is proved here or
+elsewhere.  Until that comparison exists, the collision count is bounded by the
+line count only up to an unbounded quantity, and the chain to fibre finiteness
+stays open at that point.
+
+Nothing here claims Proposition 7.2 or any part of it.
+-/
+
+namespace Boltzmann.Molecule
+
+open Boltzmann.Combinatorics
+
+namespace RawIncidence
+
+variable (M : RawIncidence)
+
+/-- The unordered pair of particle lines joined by a collision.
+
+The two bottom ports of the atom reach two lines, and the line-path condition
+makes them distinct. -/
+noncomputable def lineEndpoints (hbottom : M.AtomsHaveTwoBottomPorts)
+    (atom : M.Atom) : Sym2 M.Line :=
+  s(M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom).first),
+    M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom).second))
+
+/-- **The line/collision multigraph.**
+
+Vertices are the particle lines, edges are the atoms, and an atom joins the two
+lines its bottom ports reach.  This is the graph on which the source's
+collision count is a tree count. -/
+noncomputable def lineCollisionGraph (hbottom : M.AtomsHaveTwoBottomPorts) :
+    FiniteUndirectedMultigraph M.Line M.Atom where
+  endpoints := M.lineEndpoints hbottom
+
+/-- The graph has no loops: a collision joins two distinct lines. -/
+theorem lineEndpoints_not_isDiag (hpath : M.LinePathWellFormed)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (atom : M.Atom) :
+    ¬ (M.lineEndpoints hbottom atom).IsDiag := by
+  simp only [lineEndpoints, Sym2.mk_isDiag_iff]
+  exact BottomPortPair.lineOfPortEdge_ne hpath (M.bottomPortPair hbottom atom)
+
+/-- **The collision count identity.**
+
+On the line/collision graph the circuit rank is, by definition,
+`#collisions - #lines + #components`.  Read the other way it expresses the
+number of collisions. -/
+theorem card_atom_eq_of_lineCollisionGraph
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    (Fintype.card M.Atom : ℤ) =
+      (Fintype.card M.Line : ℤ) -
+        (Fintype.card (M.lineCollisionGraph hbottom).Component : ℤ) +
+        (M.lineCollisionGraph hbottom).circuitRank := by
+  simp only [FiniteUndirectedMultigraph.circuitRank]
+  ring
+
+/-- **The shape of the source's `Lambda + Gamma`.**
+
+With at least one component, the collisions number at most one fewer than the
+lines, plus the circuit rank.
+
+The circuit rank appearing here is that of *this* graph.  The development's
+recollision number is the circuit rank of the bond multigraph, and no comparison
+between the two is available, so this does not yet bound collisions by
+`Lambda + Gamma`. -/
+theorem card_atom_le_of_lineCollisionGraph
+    (hbottom : M.AtomsHaveTwoBottomPorts)
+    (hcomponent : 1 ≤ Fintype.card (M.lineCollisionGraph hbottom).Component) :
+    (Fintype.card M.Atom : ℤ) ≤
+      (Fintype.card M.Line : ℤ) - 1 +
+        (M.lineCollisionGraph hbottom).circuitRank := by
+  have hid := M.card_atom_eq_of_lineCollisionGraph hbottom
+  have hcomp : (1 : ℤ) ≤
+      (Fintype.card (M.lineCollisionGraph hbottom).Component : ℤ) := by
+    exact_mod_cast hcomponent
+  omega
+
+end RawIncidence
+
+end Boltzmann.Molecule

@@ -20719,3 +20719,44 @@ against the inherited tree.
 Also recorded, because the "grep before writing" rule caught it: the four-ports
 fact and `portCount = 4 * atomCount` already exist, twice, both private.  A third
 copy was nearly written.
+
+## The graph carrying Proposition 7.2's collision count
+
+The graph the source's Part 1 argument runs on now exists: vertices the particle
+lines, edges the collisions, an atom joining the two lines its bottom ports
+reach.
+
+It could be built with no new hypotheses.  Every atom carries exactly two bottom
+ports, and the line-path condition forces the two lines reached through them to
+be distinct; both facts were already in the development, so the endpoint pair is
+well defined and the graph is loopless.
+
+Three multigraphs now coexist and they must not be confused.  Definition 3.11's
+auxiliary graph has the all-`O`-deleted clusters as vertices and the `O`-atoms as
+edges.  The cluster multigraph behind the recollision number has `C`-atoms as
+vertices and bonds as edges; Definition 3.13's excess identity is about that one,
+which is why the previous increment could only bound collisions against bonds.
+This new one is the third.
+
+On it, the circuit rank is by definition `#collisions - #lines + #components`, so
+
+```text
+  #collisions = #lines - #components + (circuit rank),
+```
+
+and with at least one component, `#collisions <= #lines - 1 + (circuit rank)`.
+That is the shape of the source's `Lambda + Gamma`.
+
+### What is still missing, precisely
+
+A bound on *this* graph's circuit rank.  The development's recollision number is
+the circuit rank of the bond multigraph, a different graph, and no comparison
+between the two is proved anywhere.  Definition 3.20(1a) caps the recollision
+number, so a comparison would immediately give the source's bound; without one,
+the collision count is controlled by the line count only up to an unbounded
+quantity.
+
+So the single blocker identified last increment has moved one step and is now
+sharper: not "the line graph is missing" but "the two circuit ranks are not
+compared".  Nothing here claims Proposition 7.2 or any part of it, and the fibre
+finiteness chain remains open at exactly this point.

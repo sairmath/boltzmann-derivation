@@ -5712,3 +5712,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.card_layerComponent_le_card_linesCrossingAt
 #print axioms Boltzmann.Molecule.card_layerClusterCAtoms_le_card_layerClusterBonds
 #print axioms Boltzmann.Molecule.card_layerClusterBonds_le_of_recollisionCap
+#print axioms Boltzmann.Molecule.RawIncidence.lineEndpoints
+#print axioms Boltzmann.Molecule.RawIncidence.lineCollisionGraph
+#print axioms Boltzmann.Molecule.RawIncidence.lineEndpoints_not_isDiag
+#print axioms Boltzmann.Molecule.RawIncidence.card_atom_eq_of_lineCollisionGraph
+#print axioms Boltzmann.Molecule.RawIncidence.card_atom_le_of_lineCollisionGraph
