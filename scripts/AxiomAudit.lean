@@ -5911,3 +5911,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.card_cAtom_le_sum_circuitRank_cSkeletonBondComponent
 #print axioms Boltzmann.Molecule.RawIncidence.card_cSkeletonCluster_le_card_line
 #print axioms Boltzmann.Molecule.RawIncidence.card_cAtom_le_of_componentSubgraph_circuitRank_le
+#print axioms Boltzmann.Molecule.RawIncidence.edgeComponent_cSkeletonBondMultigraph

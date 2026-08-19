@@ -3366,6 +3366,34 @@ theorem card_cAtom_le_of_componentSubgraph_circuitRank_le (M : RawIncidence)
         linarith
     _ = (Fintype.card M.Line : ℤ) * (1 + gamma) := by ring
 
+
+/-- **A bond's component is the component of its lower boundary collision.**
+
+The bond joins its two boundary collisions, so whichever endpoint is chosen to
+name the bond's component gives the same answer. -/
+theorem edgeComponent_cSkeletonBondMultigraph (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (bond : M.CSkeletonBond hpath) :
+    (M.cSkeletonBondMultigraph hpath).edgeComponent bond =
+      (M.cSkeletonBondMultigraph hpath).componentOf
+        (M.cSkeletonBondLowerCAtom hpath bond) := by
+  classical
+  have hadj : (M.cSkeletonBondMultigraph hpath).componentOf
+      (M.cSkeletonBondLowerCAtom hpath bond) =
+      (M.cSkeletonBondMultigraph hpath).componentOf
+        (M.cSkeletonBondUpperCAtom hpath bond) :=
+    ((M.cSkeletonBondMultigraph hpath).componentOf_eq_iff _ _).mpr
+      (Relation.EqvGen.rel _ _ ⟨bond, rfl⟩)
+  have hmem := (M.cSkeletonBondMultigraph hpath).edgeVertex_mem bond
+  have hend : (M.cSkeletonBondMultigraph hpath).endpoints bond =
+      Sym2.mk (M.cSkeletonBondLowerCAtom hpath bond)
+        (M.cSkeletonBondUpperCAtom hpath bond) := rfl
+  rw [hend, Sym2.mem_iff] at hmem
+  show (M.cSkeletonBondMultigraph hpath).componentOf
+      ((M.cSkeletonBondMultigraph hpath).edgeVertex bond) = _
+  rcases hmem with hlow | hup
+  · rw [hlow]
+  · rw [hup, ← hadj]
+
 end RawIncidence
 
 end Boltzmann.Molecule

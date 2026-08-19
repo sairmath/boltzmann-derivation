@@ -22361,3 +22361,45 @@ So nothing is bounded unconditionally yet: the bound is conditional on a
 hypothesis that no proved statement currently discharges.  Nothing claims
 Proposition 7.2 or any part of it, and everything over `MainEstimateContext`
 remains vacuous.
+
+## Whether the two cluster bond graphs match: an assessment
+
+An assessment, plus one lemma it identified as needed.  Reading, not proving.
+
+### The two carriers
+
+The development's `Definition57ExactClusterBond` is the bonds whose oriented
+first edge lies in a given *deleted* cluster; its `Definition57ExactClusterCAtom`
+is the collisions incident to an edge of that cluster.  The component subgraph
+built here has, for a component of the bond multigraph, the collisions in that
+component and the bonds both of whose endpoints are in it.
+
+Those match, for a cluster containing a collision.  A collision is incident to
+an edge of a cluster exactly when its own cluster is that one, which is what its
+component records; and a bond's endpoints are its two boundary collisions, whose
+cluster is that of its first edge.
+
+### The index mismatch is harmless
+
+The library indexes by deleted clusters, this layer by `C`-skeleton clusters,
+and those were shown earlier not to be equinumerous: a cluster with no collision
+has no counterpart.  That does not obstruct anything here.  Such a cluster
+indexes no component of the bond multigraph, so it never appears in the sum
+being bounded, and on the library's side its bond graph is empty with rank zero.
+The correspondence is needed only where both sides are non-trivial.
+
+### What this is not
+
+No isomorphism is constructed and no rank is identified.  Doing it needs a
+vertex equivalence, an edge equivalence and the endpoint compatibility, in a new
+module on the hard-sphere side, since this layer cannot import that one.  None
+of that is written, so the collision bound remains conditional on a hypothesis
+no proved statement discharges.
+
+### Proved
+
+One lemma the edge correspondence will need: a bond's component is the component
+of its lower boundary collision, whichever endpoint is chosen to name it.
+
+Nothing claims Proposition 7.2 or any part of it, and everything over
+`MainEstimateContext` remains vacuous.
