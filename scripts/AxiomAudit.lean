@@ -5873,3 +5873,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.eq_of_collisionTopPorts_of_not_bond
 #print axioms Boltzmann.Molecule.RawIncidence.bondsOnLine
 #print axioms Boltzmann.Molecule.RawIncidence.card_collisionsOnLine_le_card_bondsOnLine_add_one
+#print axioms Boltzmann.Molecule.RawIncidence.card_incidentEdges_eq_card_collisionsOnLine
+#print axioms Boltzmann.Molecule.RawIncidence.two_mul_card_cAtom_le_sum_card_bondsOnLine

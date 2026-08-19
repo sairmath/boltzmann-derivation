@@ -2524,6 +2524,66 @@ theorem card_collisionsOnLine_le_card_bondsOnLine_add_one (M : RawIncidence)
         haNot hbNot
     omega
 
+
+/-! ## Summing the per-line inequality -/
+
+/-- The collisions incident to a line in the collision-only graph are exactly
+the collisions on that line. -/
+theorem card_incidentEdges_eq_card_collisionsOnLine (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (line : M.Line) :
+    ((M.cCollisionLineGraph hbottom).incidentEdges line).card =
+      (M.collisionsOnLine line).card := by
+  classical
+  have hpair : ∀ atom : M.Atom, line ∈ M.lineEndpoints hbottom atom ↔
+      M.AtomOnLine atom line := by
+    intro atom
+    rw [← M.mem_linesAtAtom atom line,
+      M.linesAtAtom_eq_bottomLinesAtAtom hpath htop hbottom atom,
+      M.bottomLinesAtAtom_eq_pair hbottom atom, Finset.mem_insert,
+      Finset.mem_singleton]
+    exact Sym2.mem_iff
+  refine Finset.card_bij (fun atom _ => atom.1) ?_ ?_ ?_
+  · intro atom hatom
+    have hmem : line ∈ M.lineEndpoints hbottom atom.1 := by
+      simpa [FiniteUndirectedMultigraph.incidentEdges, cCollisionLineGraph]
+        using hatom
+    exact (M.mem_collisionsOnLine line atom.1).mpr
+      ⟨(hpair atom.1).mp hmem, atom.2⟩
+  · intro first _ second _ heq
+    exact Subtype.ext heq
+  · intro atom hatom
+    obtain ⟨honLine, hkind⟩ := (M.mem_collisionsOnLine line atom).mp hatom
+    refine ⟨⟨atom, hkind⟩, ?_, rfl⟩
+    simpa [FiniteUndirectedMultigraph.incidentEdges, cCollisionLineGraph]
+      using (hpair atom).mpr honLine
+
+/-- **Twice the collisions is at most the bonds plus the lines.**
+
+Summing the per-line inequality, with the handshake count on the left. -/
+theorem two_mul_card_cAtom_le_sum_card_bondsOnLine (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    2 * Fintype.card M.CAtom ≤
+      (∑ line : M.Line, (M.bondsOnLine hpath line).card) +
+        Fintype.card M.Line := by
+  classical
+  have hhandshake :=
+    M.sum_card_incidentEdges_cCollisionLineGraph hpath hbottom
+  have hrewrite : (∑ line : M.Line,
+      ((M.cCollisionLineGraph hbottom).incidentEdges line).card) =
+      ∑ line : M.Line, (M.collisionsOnLine line).card :=
+    Finset.sum_congr rfl fun line _ =>
+      M.card_incidentEdges_eq_card_collisionsOnLine hpath htop hbottom line
+  have hle : (∑ line : M.Line, (M.collisionsOnLine line).card) ≤
+      ∑ line : M.Line, ((M.bondsOnLine hpath line).card + 1) :=
+    Finset.sum_le_sum fun line _ =>
+      M.card_collisionsOnLine_le_card_bondsOnLine_add_one hpath htop hbottom
+        line
+  rw [Finset.sum_add_distrib, Finset.sum_const, Finset.card_univ, smul_eq_mul,
+    Nat.mul_one] at hle
+  omega
+
 end RawIncidence
 
 end Boltzmann.Molecule
