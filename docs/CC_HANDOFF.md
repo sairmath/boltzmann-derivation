@@ -15,6 +15,82 @@ its older example.
 ### Current checkpoint and verification status
 
 This exact-eight-path verified integration descends directly from clean
+verified predecessor `e3ff1307fe0f485ad03ec92c391e1f629251b864`.  Its
+scope is exactly the modified global-Maxwellian analytic-reduction source,
+both declaration registries, and the five English ledgers; `Boltzmann.lean`
+is unchanged.  The root-owned unique full verification on this exact staged
+index passed with 9,487 build jobs, 831 umbrella modules, 832 trust files, an
+831-module/1,768-internal-edge DAG, 5,257 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,410 blueprint declarations,
+English 16, and links 16 files/11 local links.  Gate 9 performed the expected
+skip because `Boltzmann/Examples.lean` is absent, and generated- and
+dependency-file gate 10 was clean.
+
+The frozen source passed strict trust-zero, warnings-as-errors,
+auto-implicit-off checking, the focused target, API and allowed-axiom checks,
+dependency/cycle and layer checks, hygiene, and independent final-byte
+review.  The exact-eight dirty static umbrella, trust, DAG, registry-count,
+English, documentation-link, diff, EOF, UTF-8, and NUL checks passed before
+staging.  After the unique full run, only this handoff was actualized and
+restaged; no Lean or full verification was rerun.  Only the permitted post-
+actualization umbrella, English, and documentation-link checks were rerun,
+and all three passed.
+
+#### Seven-field global-Maxwellian positive-time core
+
+`Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean` is
+frozen at SHA-256
+`c5af66e1326db3958f046f2be5be16624c595f7f48297749fb0aa7d2716204dc`
+(345 lines, 18185 bytes, eleven lexical imports, seven public declarations,
+and no private declaration).  Its former nine-field package, global-to-full
+upgrader, and closed-time canonical capstone declaration blocks are byte-
+identical.  The new source tail is, in order,
+`CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian`,
+`CommonPositiveTimeAnalyticInputsWithoutMaxwellian.toCore`,
+`CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian.toCommonPositiveTimeCoreAnalyticInputs_of_maxwellianEssSupBound`,
+and
+`exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian`.
+
+The seven-field package contains neutral main estimates; error-one and
+truncated-correlation AE measurability; cumulant measurability; the common
+all-dimensional remainder; solution measurability; and exact unit mass.  The
+nine-to-seven theorem is a forward projection deleting only explicit `fA`
+measurability and pointwise solution finiteness.  The seven-to-eight theorem
+adds only the selected-time Maxwellian field, by specializing the independent
+global equation-(1.16) essential-supremum bound using the supplied family
+equalities for `tau = t/L`, layer count, beta, and solution.  It proves no
+interval subdivision, converse, amplitude sign, or pointwise strengthening.
+
+The positive-time endpoint has no `PaperBoltzmannSolution` premise.  It keeps
+the fixed dimension/layer/horizon/beta/amplitude/`Cstar 14` binders, chooses
+the threshold before later densities and families, then accepts `f0`, `f`,
+the original flow, the global Maxwellian bound, positive epsilon and its
+threshold inequality, a supplied common family, the seven core fields,
+`1 <= s <= |log epsilon|`, and `t in (0,T]`.  Its raw correlation-error
+conclusion and `paperThetaZero d / 2` exponent are unchanged.
+
+The new positive route maps equations (1.16), (1.18), page 6; Definition 1.6
+and equation (1.30), page 13; equations (1.32), (1.34), page 14; the positive
+branch of Proposition 3.25 and equations (3.14)--(3.19), pages 33--34;
+Proposition 5.16, page 49; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and Steps 1--5, page 62.  It uses neither the canonical zero route
+nor the page-54--56 raw-aggregate construction.  The unchanged closed route
+retains its fuller page-5/6/13/14/33--34/43/49/54--56/61/62 map and uses at zero
+only equation (3.15), the initial-value clause of (3.16), and the zero-layer
+clause of (3.18), not equation (3.17).
+
+This Lean-derived packaging constructs no family or seven analytic proofs,
+does not infer the global bound from selected-time data, changes no
+representative, and supplies no zero- or closed-time endpoint, reverse
+representation, aggregate-to-termwise inference, Proposition 5.18, `B0`, or
+Theorem 1.  The next honest sequence is to add closed-time core companions
+forward through the zero-boundary, terminal aggregate/raw, canonical-
+override, and global capstone layers.  No common-to-legacy reverse bridge is
+permitted.
+
+### Superseded checkpoint 11-A record
+
+This exact-eight-path verified integration descends directly from clean
 verified predecessor `7429adb82abda319b0bef5494cc85b7bcbcc4c69`.  Its
 scope is exactly the modified positive-time common source, both declaration
 registries, and the five English ledgers; `Boltzmann.lean` is unchanged.  The

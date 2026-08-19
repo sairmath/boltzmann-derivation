@@ -10237,6 +10237,63 @@ package, the forward nine-to-seven projection, the equation-(1.16)
 seven-to-eight upgrader, and a positive-time endpoint; the closed-time core
 chain remains later.
 
+## Global-Maxwellian positive-time analytic core (nine fields to seven)
+
+The authoritative source is
+`Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean`,
+SHA-256
+`c5af66e1326db3958f046f2be5be16624c595f7f48297749fb0aa7d2716204dc`
+(345 lines, 18185 bytes, imports eleven, public seven, private zero).  Its old
+three public declaration blocks are byte-identical.  Freeze these four new
+declarations in source order:
+
+```lean
+Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian
+Boltzmann.Main.CommonPositiveTimeAnalyticInputsWithoutMaxwellian.toCore
+Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian.toCommonPositiveTimeCoreAnalyticInputs_of_maxwellianEssSupBound
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian
+```
+
+The first declaration contains exactly seven fields: neutral main estimates;
+error-one and truncated-correlation AE measurability; cumulant measurability;
+the all-dimensional common remainder; solution measurability; and exact unit
+mass.  The second is only the forward projection from the supplied nine-field
+package, deleting explicit `fA` measurability and pointwise solution
+finiteness.  The third adds only selected-time Maxwellian control, forward
+from the global equation-(1.16) premise through the supplied family
+equalities.  It proves neither the equation-(1.30) subdivision nor a converse
+or pointwise statement.
+
+The theorem endpoint has no `PaperBoltzmannSolution` premise.  It retains all
+fixed scalar assumptions, threshold dependency, `f0`, `f`, original flow,
+global Maxwellian bound, positive epsilon and threshold inequality, supplied
+family, seven-field package, `1 <= s <= |log epsilon|`, `t in (0,T]`, and the
+raw `paperThetaZero d / 2` conclusion.  The positive source map is equations
+(1.16), (1.18), page 6; Definition 1.6 and equation (1.30), page 13;
+equations (1.32), (1.34), page 14; the positive branch of Proposition 3.25
+and equations (3.14)--(3.19), pages 33--34; Proposition 5.16, page 49;
+Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5,
+page 62.
+
+The unchanged old closed theorem retains its separate page-5/6/13/14/33--34/
+43/49/54--56/61/62 route and the canonical zero clauses (3.15), initial-value
+(3.16), and zero-layer (3.18), not (3.17).  The new positive endpoint uses
+neither that zero route nor the raw-aggregate route.  All new packaging is
+Lean-derived, not verbatim.  It constructs no family or core proofs, imposes
+no amplitude sign, changes no representative, and proves no zero- or closed-
+time result, reverse representation, aggregate-to-termwise implication,
+Proposition 5.18, `B0`, or Theorem 1.
+
+Predecessor `e3ff130...` has actual
+9,487/831/832/DAG 831-1768/5,253/7,406/English 16/links 16-11.  This pending
+exact-eight-path integration projects
+9,487/831/832/DAG 831-1768/5,257/7,410/English 16/links 16-11.  Source-local
+strict, focused-target, API, allowed-axiom, trust/layer, hygiene, and
+independent final-byte gates passed before integration.  No Lean or full
+verification, staging, or commit has occurred.  The next checkpoint adds
+closed-time core companions forward through zero-boundary, terminal
+aggregate/raw, canonical-override, and global-capstone owners.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

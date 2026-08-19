@@ -19705,3 +19705,61 @@ checkpoint is the seven-field global-Maxwellian package, the forward
 nine-to-seven projection, the equation-(1.16) seven-to-eight upgrader, and a
 positive-time endpoint.  Migrating the closed-time canonical override chain
 remains a later node.
+
+## 2026-08-18: package the seven-field global-Maxwellian positive-time core
+
+`Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean` is
+frozen at SHA-256
+`c5af66e1326db3958f046f2be5be16624c595f7f48297749fb0aa7d2716204dc`
+(345 lines, 18185 bytes, imports eleven, public seven, private zero).  Its old
+nine-field package, global-to-ten-field upgrader, and closed-time canonical
+capstone blocks are byte-identical.  The source appends the seven-field
+`CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian`, the one-way
+nine-to-seven `CommonPositiveTimeAnalyticInputsWithoutMaxwellian.toCore`, the
+global-to-selected
+`CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian.toCommonPositiveTimeCoreAnalyticInputs_of_maxwellianEssSupBound`,
+and the positive-time theorem consuming those seven fields and the global
+Maxwellian premise.
+
+The seven fields are neutral main estimates; error-one and truncated-
+correlation AE measurability; cumulant measurability; the common all-
+dimensional remainder; solution measurability; and exact unit mass.  The
+projection removes only explicit `fA` measurability and pointwise solution
+finiteness.  The next forward theorem restores only the eighth core field by
+specializing the global equation-(1.16) bound at each selected positive time,
+using supplied `tau = t/L`, layer-count, beta, and solution equalities.  It
+does not prove equation (1.30)'s interval subdivision, a selected-to-global
+converse, a pointwise bound, or a sign condition on the amplitude.
+
+The positive endpoint has no `PaperBoltzmannSolution` premise.  It preserves
+the fixed dimension/layer/horizon/beta/amplitude/`Cstar 14` assumptions,
+threshold-before-later-objects dependency, `f0`, `f`, original flow, global
+Maxwellian bound, positive epsilon and threshold inequality, supplied common
+family, all seven fields, `1 <= s <= |log epsilon|`, every `t in (0,T]`, and
+the raw correlation-error conclusion at exponent `paperThetaZero d / 2`.
+
+Its map is equations (1.16), (1.18), page 6; Definition 1.6 and equation
+(1.30), page 13; equations (1.32), (1.34), page 14; the positive branch of
+Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; Proposition
+5.16, page 49; Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and
+Steps 1--5, page 62.  The unchanged closed route retains its page-5/6/13/14/
+33--34/43/49/54--56/61/62 map and canonical zero clauses (3.15), initial
+(3.16), and zero-layer (3.18), with no use of (3.17).  The packaging is
+Lean-derived, not verbatim.
+
+Source strict checking, the focused target, API/allowed-axiom, trust/layer/
+DAG, hygiene, and independent final-byte review passed before integration.
+Clean predecessor `e3ff1307fe0f485ad03ec92c391e1f629251b864` has actual
+counts 9,487/831/832/DAG 831-1768/5,253/7,406/English 16/links 16-11.  This
+pending exact-eight-path static integration keeps build/module/trust/DAG
+counts and projects 5,257 axiom declarations, 7,410 blueprint declarations,
+English 16, and links 16-11.  No Lean or full verification, staging, or
+commit has occurred during integration.
+
+This checkpoint constructs no family or core proof, changes no
+representative, and proves no zero- or closed-time endpoint, reverse
+representation, aggregate-to-termwise implication, Proposition 5.18, `B0`,
+or Theorem 1.  The next sequence adds closed-time core companions in forward
+dependency order: zero boundary, terminal aggregate/raw, canonical override,
+then the global capstone.  It must not introduce a common-to-legacy reverse
+bridge.

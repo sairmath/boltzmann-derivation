@@ -11500,3 +11500,62 @@ occurred during integration.  The next checkpoint is the seven-field
 global-Maxwellian package, the forward nine-to-seven projection, the
 equation-(1.16) seven-to-eight global-to-selected upgrader, and its positive-
 time endpoint; the closed-time core chain remains later.
+
+## 2026-08-18: seven-field global-Maxwellian positive-time core
+
+`Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean` is
+frozen at SHA-256
+`c5af66e1326db3958f046f2be5be16624c595f7f48297749fb0aa7d2716204dc`
+(345 lines, 18185 bytes, eleven lexical imports, seven public declarations,
+and no private declaration).  The old nine-field package, its global-bound
+upgrader to the ten-field package, and its closed-time canonical theorem
+blocks remain byte-identical.  Four declarations are appended in source
+order: `CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian`,
+`CommonPositiveTimeAnalyticInputsWithoutMaxwellian.toCore`,
+`CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian.toCommonPositiveTimeCoreAnalyticInputs_of_maxwellianEssSupBound`,
+and
+`exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian`.
+
+The new package has exactly seven fields: representation-neutral main
+estimates; error-one and truncated-correlation AE measurability; cumulant
+measurability; the common all-dimensional remainder; solution measurability;
+and exact unit mass.  The nine-to-seven theorem only projects these supplied
+fields forward, deleting explicit `fA` measurability and pointwise solution
+finiteness.  The seven-to-eight theorem adds only the selected-time
+Maxwellian field.  It specializes the independent global
+`maxwellianEssSupBound beta maxwellianA f T` using the supplied family's beta,
+solution, layer-count, and `tau = t/L` equalities.  It neither proves the
+interval subdivision in equation (1.30) nor infers the global bound from
+selected-time data, and it imposes no sign on `maxwellianA`.
+
+The positive theorem keeps `2 <= d`, `0 < T`, `1 <= L`, `T < L`, positive
+beta and `Cstar 14`, and chooses one positive epsilon threshold before every
+later density, flow, epsilon, family, analytic package, particle number, and
+time.  After `f0`, `f`, and the original flow it takes the global Maxwellian
+bound directly; it has no `PaperBoltzmannSolution` premise.  It then retains
+positive epsilon, the threshold inequality, the supplied common family, all
+seven core fields, `1 <= s <= |log epsilon|`, `t in (0,T]`, and the raw
+`paperThetaZero d / 2` conclusion.
+
+The new positive route maps equations (1.16), (1.18), page 6; Definition 1.6
+and equation (1.30), page 13; equations (1.32), (1.34), page 14; the positive
+branch of Proposition 3.25 and equations (3.14)--(3.19), pages 33--34;
+Proposition 5.16, page 49; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and Steps 1--5, page 62.  The old closed theorem retains the fuller
+page-5/6/13/14/33--34/43/49/54--56/61/62 route; its canonical zero branch
+uses equation (3.15), the initial-value clause of (3.16), and the zero-layer
+clause of (3.18), not equation (3.17).  Both reductions are Lean-derived,
+not verbatim paper statements.
+
+This checkpoint constructs no family or remaining analytic proof, supplies
+no zero- or closed-time result, changes no representative, and proves no
+reverse representation, aggregate-to-termwise implication, printed equation
+(5.81), complete equation (5.82), Proposition 5.18, `B0`, or Theorem 1.
+Clean predecessor `e3ff130...` has actual counts
+9,487/831/832/DAG 831-1768/5,253/7,406/English 16/links 16-11.  The pending
+exact-eight-path static integration keeps build/module/trust/DAG counts and
+projects 5,257 axiom declarations, 7,410 blueprint declarations, English 16,
+and links 16-11.  No Lean or full verification, staging, or commit has
+occurred.  The next sequence migrates closed-time core companions forward
+through zero-boundary, terminal aggregate/raw, canonical-override, and global
+capstone owners without a common-to-legacy reverse bridge.
