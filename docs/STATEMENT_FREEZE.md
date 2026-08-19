@@ -10186,6 +10186,57 @@ integration.
 The next checkpoint packages the reduction as ten-to-eight and nine-to-seven
 analytic records before moving the family and capstone consumers forward.
 
+## Common positive-time analytic core (ten fields to eight)
+
+The authoritative source is
+`Boltzmann/Estimates/PositiveTimeCommonContextFamily.lean`, SHA-256
+`e32bd9e5dbcf371cc5612de7b73cd561b68f4b06812a365e34862a52e3bc0173`
+(424 lines, 20910 bytes, imports ten, public six, private one).  Its former
+three public declaration blocks remain byte-identical.  The new declarations
+are frozen in source order:
+
+```lean
+Boltzmann.Estimates.CommonPositiveTimeCoreAnalyticInputs
+Boltzmann.Estimates.CommonPositiveTimeAnalyticInputs.toCore
+Boltzmann.Estimates.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_coreAnalyticInputs
+```
+
+The core retains exactly eight fields: representation-neutral main
+estimates; error-one and truncated-correlation AE measurability; cumulant
+measurability; the common all-dimensional remainder; solution measurability;
+exact unit mass; and the selected-time Maxwellian bound.  It deletes only
+explicit `fA` measurability and pointwise solution finiteness.  The projection
+from the old ten-field package is forward only.  The theorem companion calls
+the AE-minimal bounded-width consumer while keeping the old fixed binders,
+threshold dependency, positive epsilon, family, `1 <= s <= |log epsilon|`,
+positive-time carrier, and raw `paperThetaZero d / 2` conclusion.
+
+The omitted facts are discharged only downstream: formal-carrier
+measurability supplies `fA`, and supplied solution measurability plus exact
+unit mass yields solution/product-density finiteness only almost everywhere.
+No representative is changed and no pointwise statement is frozen.  The
+source map is equations (1.16), (1.18), page 6; Definition 1.6 and equation
+(1.30), page 13; equations (1.32), (1.34), page 14; Proposition 3.25 and
+equations (3.14)--(3.19), pages 33--34; Proposition 5.16, page 49;
+Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5,
+page 62.  The factor `2` in equation (3.19) remains exact.  Equation (1.30)'s
+interval subdivision is not proved.
+
+This Lean-derived package constructs no family, new analytic proof, global
+Maxwellian bound, zero- or closed-time result, reverse representation,
+aggregate-to-termwise implication, Proposition 5.18, or Theorem 1.
+Predecessor `7429adb...` has actual
+9,487/831/832/DAG 831-1768/5,250/7,403/English 16/links 16-11.  This pending
+exact-eight-path integration projects
+9,487/831/832/DAG 831-1768/5,253/7,406/English 16/links 16-11.  Source-local
+strict, focused-target, four-downstream, API, allowed-axiom, trust/layer,
+hygiene, and independent final-byte gates passed before integration.  No
+Lean or full verification, staging, or commit has occurred during
+integration.  The next checkpoint is the seven-field global-Maxwellian
+package, the forward nine-to-seven projection, the equation-(1.16)
+seven-to-eight upgrader, and a positive-time endpoint; the closed-time core
+chain remains later.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

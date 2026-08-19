@@ -19652,3 +19652,56 @@ The next checkpoint is to package the now-proved reduction into an
 eight-field full analytic record and a seven-field global-Maxwellian-reduced
 record, then migrate the positive-time and closed-time consumers forward.
 It must not introduce a common-to-legacy reverse bridge.
+
+## 2026-08-18: package the eight-field positive-time analytic core
+
+`Boltzmann/Estimates/PositiveTimeCommonContextFamily.lean` is frozen at
+SHA-256
+`e32bd9e5dbcf371cc5612de7b73cd561b68f4b06812a365e34862a52e3bc0173`
+(424 lines, 20910 bytes, imports ten, public six, private one).  Its former
+context-family structure, ten-field analytic-input structure, and positive-
+time theorem blocks remain byte-identical.  Three tail declarations add the
+eight-field `CommonPositiveTimeCoreAnalyticInputs`, the one-way theorem
+`CommonPositiveTimeAnalyticInputs.toCore`, and the positive-time theorem
+companion consuming that core.
+
+The new package deletes exactly `fA_measurable` and `solution_ne_top` from
+the old ten fields.  It retains neutral main estimates, the error-one and
+truncated-correlation AE measurability families, cumulant measurability, the
+common all-dimensional remainder, solution measurability, exact unit mass,
+and the selected-time Maxwellian bound.  The committed final-assembly core
+supplies intrinsic `fA` measurability and derives only AE solution/product
+finiteness from measurable unit mass; it changes no representative and
+proves no pointwise statement.  The projection forgets the two stronger
+fields only in the forward direction.
+
+The theorem companion calls the checkpoint-10 bounded-width core.  Its
+dimension, layer, horizon, beta, amplitude, `Cstar 14`, epsilon-threshold,
+family, particle/log-range, positive-time, and raw correlation-error binders
+and conclusion agree with the former theorem, apart from the analytic-input
+type.  The inherited map is equations (1.16), (1.18), page 6; Definition 1.6
+and equation (1.30), page 13; equations (1.32), (1.34), page 14; Proposition
+3.25 and equations (3.14)--(3.19), pages 33--34; Proposition 5.16, page 49;
+Propositions 6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5,
+page 62.  It transports the supplied width identity but proves no interval
+subdivision, and the equation-(3.19) factor `2` remains exact.
+
+Strict trust-zero, warnings-as-errors, auto-implicit-off source checking, the
+8,742-job focused target, four direct downstream checks, public API and
+allowed-axiom checks, trust/layer/DAG and hygiene checks, and independent
+final-byte review passed before integration.  Clean predecessor
+`7429adb82abda319b0bef5494cc85b7bcbcc4c69` has actual counts 9,487 build
+jobs, 831 umbrella modules, 832 trust files, an 831-module/1,768-edge DAG,
+5,250 axiom declarations, 7,403 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact-eight-path static integration
+projects unchanged build/module/trust/DAG counts, 5,253 axiom declarations,
+7,406 blueprint declarations, English 16, and links 16-11.  No Lean or full
+verification, staging, or commit has occurred during integration.
+
+The packaging itself constructs no family, new analytic proof, global
+Maxwellian bound, zero- or closed-time endpoint, reverse representation,
+aggregate-to-termwise implication, Proposition 5.18, or Theorem 1.  The next
+checkpoint is the seven-field global-Maxwellian package, the forward
+nine-to-seven projection, the equation-(1.16) seven-to-eight upgrader, and a
+positive-time endpoint.  Migrating the closed-time canonical override chain
+remains a later node.
