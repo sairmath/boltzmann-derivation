@@ -5728,3 +5728,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.card_bottomLinesAtAtom
 #print axioms Boltzmann.Molecule.RawIncidence.bottomLinesAtAtom_subset_topLinesAtAtom
 #print axioms Boltzmann.Molecule.RawIncidence.card_linesAtAtom
+#print axioms Boltzmann.Molecule.RawIncidence.atomsOnLine
+#print axioms Boltzmann.Molecule.RawIncidence.sum_card_linesAtAtom
+#print axioms Boltzmann.Molecule.RawIncidence.sum_card_atomsOnLine_eq_two_mul

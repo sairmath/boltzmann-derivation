@@ -7487,3 +7487,6 @@ Boltzmann.Molecule.RawIncidence.linesAtAtom_eq_union
 Boltzmann.Molecule.RawIncidence.card_bottomLinesAtAtom
 Boltzmann.Molecule.RawIncidence.bottomLinesAtAtom_subset_topLinesAtAtom
 Boltzmann.Molecule.RawIncidence.card_linesAtAtom
+Boltzmann.Molecule.RawIncidence.atomsOnLine
+Boltzmann.Molecule.RawIncidence.sum_card_linesAtAtom
+Boltzmann.Molecule.RawIncidence.sum_card_atomsOnLine_eq_two_mul
