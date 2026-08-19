@@ -1244,6 +1244,35 @@ theorem card_atom_le_card_line_add_circuitRank (M : RawIncidence)
   have hrank := M.circuitRank_lineCollision_le_atomBond hpath htop hbottom
   omega
 
+
+/-- **The collision-atom bound the finiteness argument consumes.**
+
+The fixed-particle-count finiteness argument in
+`Remark513Equation532FixedCountRawCountReduction` needs only a bound on the
+`C`-atoms, not the full `Lambda + Gamma` shape.  This supplies one, from a bound
+on the atom/bond circuit rank.
+
+What it does *not* supply is that rank bound.  The `F_Lambda^err` conditions
+carry a recollision bound cluster by cluster, and the circuit rank here is
+global, so the two are still separated by the cluster restriction. -/
+theorem card_collisionAtoms_le_of_circuitRank_le (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts)
+    (hcomponent : 1 ≤ Fintype.card (M.lineCollisionGraph hbottom).Component)
+    (rankBound : ℕ)
+    (hrank : (M.atomBondMultigraph hpath.bondOrientation).circuitRank ≤
+      (rankBound : ℤ)) :
+    M.collisionAtoms.card + 1 ≤ Fintype.card M.Line + rankBound := by
+  classical
+  have hbound :=
+    M.card_atom_le_card_line_add_circuitRank hpath htop hbottom hcomponent
+  have hsub : M.collisionAtoms.card ≤ Fintype.card M.Atom := by
+    rw [← Finset.card_univ]
+    exact Finset.card_le_card (Finset.subset_univ _)
+  have hcast : (M.collisionAtoms.card : ℤ) ≤ (Fintype.card M.Atom : ℤ) := by
+    exact_mod_cast hsub
+  omega
+
 end RawIncidence
 
 end Boltzmann.Molecule
