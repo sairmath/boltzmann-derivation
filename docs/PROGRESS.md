@@ -21305,3 +21305,36 @@ reading above says what shape it will have to take.
 
 Nothing here claims Proposition 7.2 or any part of it, and everything over
 `MainEstimateContext` remains vacuous.
+
+## Deleting vertices
+
+The remaining general fact of the three.  Deleting a set of vertices, together
+with every edge touching it, satisfies
+
+```text
+  rank(G) <= rank(G minus the vertices) + (number of edges lost).
+```
+
+The arithmetic behind it is that deleting a vertex costs at most one component:
+putting a vertex back joins some components into one and adds itself, so the
+component count changes by at most one each way.  Summing, the whole graph has
+at most `(components after) + (vertices removed)` components, and the vertex
+terms in the two circuit ranks then cancel exactly.
+
+The construction repeats the retraction device from the component subgraph, with
+one wrinkle: the surviving vertices can be empty, so there is no basepoint to
+send deleted vertices to.  The retraction is therefore chosen *per edge* -- a
+surviving edge has a surviving endpoint, which serves as the basepoint.  On the
+endpoints the edge actually has, it is the identity, which is all the endpoint
+map sees.
+
+### Why this one
+
+`O`-atoms are vertices of the raw atom/bond graph belonging to no cluster, so
+the cluster decomposition cannot be reached by dropping edges alone; the
+`O`-atoms have to come out as vertices.  This is the tool for that step.  It is
+not applied here, and the passage from the per-cluster recollision numbers to
+the global rank remains unwritten.
+
+Nothing here claims Proposition 7.2 or any part of it, and everything over
+`MainEstimateContext` remains vacuous.
