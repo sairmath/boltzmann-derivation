@@ -21987,3 +21987,33 @@ the summation over a cluster's lines afterwards.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## The per-line inequality
+
+```text
+  (collisions on a line) <= (bonds on that line) + 1.
+```
+
+Each collision has the ov-segment above it; those segments are distinct, since
+the edge above a collision has no `O`-serial predecessor and a segment has only
+one such edge; and the segment above a collision already fills its lower
+endpoint slot.  A segment fails to be a bond only when its upper slot is empty,
+which forces its last edge to be the line's top end, and at most one segment can
+do that.  An empty line has no collisions, so it is handled separately.
+
+This is what the last several entries were assembling.
+
+### Scope
+
+The bonds here are the `C`-skeleton bonds meeting the line, defined as the
+segments of that line whose endpoint slot count is two.  Relating them to a
+*cluster's* bond count -- the one the recollision number is about -- is a
+separate step, as is the summation over a cluster's lines that turns this into
+
+```text
+  2 * (collisions of a cluster) <= (bonds of the cluster) + (its lines).
+```
+
+Neither is written.  Nothing here bounds anything: the inequality is per line
+and both sides are unbounded.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
