@@ -390,7 +390,7 @@ These are proof dependencies, but not bibliography-supplied external inputs.
 | Fubini, Tonelli, and reordering finite or nonnegative countable sums | Grand canonical correlations, equations (5.67)-(5.69), Proposition 8.14 | Background mathlib results. |
 | Change of variables, polar and spherical integration, and Jacobian formulas | Proposition 7.5, Propositions 9.1-9.3, and Section 14 | Background measure theory plus project-local collision-kernel lemmas. |
 | Multinomial and binomial identities | Sections 5.3-5.5 | Background mathlib results. |
-| Tree and forest enumeration bounds | Proposition 7.2 and page 172 | Internal finite-combinatorics theorems built from mathlib primitives. |
+| Tree and forest enumeration bounds | Proposition 7.2, Part 2, printed page 63 | The rooted-plane-tree finite-family kernel is proved internally from mathlib primitives.  The final forest bound and the transfer from plane trees to the paper's unlabeled tree/molecule carriers remain internal obligations. |
 | Euclidean packing bound used in the initial cumulants | Equation (5.80) and its proof | The exact conditional `3^d` packing, page carriers, selected-neighbor cardinality, selected product-one term, candidate powerset sum, and external-factor pointwise split are proved.  Identification with an actual (5.79) expression, the remaining factors and integration, cardinality reindexing, and the later analytic estimates remain internal. |
 | Generalized Gronwall estimate with kernel `(t-s)^(-1/2)` | Proposition A.1, page 189 | Background analysis lemma; project-local if absent from mathlib. |
 | Boltzmann mass conservation | Proof of Theorem 1 on page 62 | Internal kinetic theorem or reviewed solution-interface field. |
@@ -12237,3 +12237,64 @@ exact-eight-path dirty static integration projects only the registries to
 5,279/7,432; `Boltzmann.lean`, build/module/trust counts, and the DAG remain
 unchanged.  The index is empty, and no integrated Lean/full verification,
 staging, or commit occurs during static integration.
+
+## 2026-08-19: rooted-plane-tree finite-family counting kernel
+
+Freeze `Boltzmann/Combinatorics/PlaneTreeCounting.lean` at SHA-256
+`829b623a1be616868711d2d489e7dd7c1dd0fff7348631e512ba774d58a31745`
+(295 lines, 11392 bytes, one import, 23 public declarations, no private
+declaration).  Its final theorem is
+`Boltzmann.Combinatorics.card_le_pow`.  For every supplied finite family
+`S : Finset PlaneTree`, if each member has exactly `n` nodes and at most `k`
+ordered children at every node, it proves
+`S.card <= (k + 1) ^ n`.  The proof encodes each tree by its preorder list of
+child counts and injects equal-length bounded codes into the base-`k+1`
+range.  `PlaneForest` is used internally by the mutual parser and recursion.
+
+This is the finite-family plane-tree kernel behind Proposition 7.2, Part 2,
+on printed page 63.  Specializing `k = 3` yields the `4 ^ n` bound needed for
+the paper's at-most-ternary reduction, and the arithmetic direction toward
+`10 ^ n` is correct, but neither specialization is a separately named Lean
+theorem.  The file constructs no `Finset` or `Fintype` of all bounded trees
+and proves no final forest-cardinality theorem.  It also does not formalize
+the transfer from rooted plane trees to unlabeled trees or molecules, nor any
+`rho`, layer, recollision, logarithmic, or full Proposition-7.2 estimate.
+
+## 2026-08-19: terminal aggregate closed core from initial equality
+
+The inherited mixed commit also appends
+`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound_of_initial_eq_of_coreAnalyticInputs`
+to `Boltzmann/Main/CommonClosedTimeTerminalAggregateBoundary.lean`.  Freeze
+that source at SHA-256
+`a047ceaa2f9d74da3a1af1df2882ec317c6e7381fbaa994ff0110f8699f6e66b`
+(266 lines, 15329 bytes, ten imports, three public declarations, no private
+declaration).  Against the former terminal-aggregate eight-field core theorem,
+the sole signature delta is replacement of the complete
+`PaperBoltzmannSolution` premise by
+`hinitial : f 0 = (fun z => f0 z)`.  The terminal truncation match, whole
+aggregate bound, threshold, family, eight analytic fields, particle and time
+ranges, and raw conclusion remain explicit and unchanged.
+
+The positive branch remains the full equations-(3.14)--(3.19) route,
+including (3.17), together with its inherited pages 6/13/14/33--34/49/61/62
+map.  The terminal aggregate-to-zero step uses the displayed equivalence only
+in its `.2` direction, from the supplied whole aggregate bound to
+`ZeroTimeCorrelationBound`; it projects equation (3.15) and the zero-layer
+clause of equation (3.18), uses the supplied initial-law and original-flow
+seams plus the independent almost-everywhere truncation match, and consumes
+neither equation (3.16) nor equation (3.17).  The downstream zero split then
+uses only `hinitial`, the equation-(1.13) initial-value clause.
+
+No raw-representation, initial-density, canonical-override, or global-
+Maxwellian consumer is migrated.  The theorem constructs no family, analytic
+field, terminal premise, initial equality, paper solution, Proposition-5.18
+estimate, printed (5.81), complete (5.82), `B0`, or Theorem 1 and proves no
+reverse representation or aggregate-to-termwise implication.
+
+Clean inherited HEAD `04bedc9...` has verified actual
+9,491/835/836/DAG 835-1779/5,306/7,459/English 16/links 16-11.  The pending
+exact-seven-path reconciliation changes only both registries and these five
+English ledgers, appending the terminal theorem to project 5,307/7,460.
+Both sources and `Boltzmann.lean` remain unchanged; the index is empty, and no
+new integrated Lean/full verification, staging, or commit occurs during this
+reconciliation.

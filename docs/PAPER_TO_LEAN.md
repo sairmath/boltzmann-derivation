@@ -8927,3 +8927,50 @@ From clean predecessor `2b1301d...`, freeze actual-to-pending counts
 paths: the two new sources, umbrella, both registries, and five English
 ledgers.  During dirty static integration the index is empty and no integrated
 Lean/full verification, staging, or commit occurs.
+
+### Proposition-7.2 plane-tree counting kernel
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Proposition 7.2, Part 2, printed p. 63: root a degree-at-most-four tree and reduce to binary/ternary tree counting | `Boltzmann.Combinatorics.PlaneTree`, `Boltzmann.Combinatorics.PlaneForest` and their code/parser API | Lean-only rooted-plane representation.  The preorder child-count code has one digit per node and is injective; the forest type supports the mutual parsing proof. |
+| The same printed-p. 63 counting sentence | `Boltzmann.Combinatorics.card_le_pow` | For a supplied `S : Finset PlaneTree` whose members have `n` nodes and child bound `k`, proves `S.card <= (k + 1) ^ n`.  At `k = 3` this specializes to `4 ^ n`, in the direction needed for the paper's coarser `10 ^ n` estimate. |
+
+Freeze `Boltzmann/Combinatorics/PlaneTreeCounting.lean` at SHA-256
+`829b623a1be616868711d2d489e7dd7c1dd0fff7348631e512ba774d58a31745`
+(295 lines/11392 bytes/imports one/public 23/private zero).  The theorem is a
+universal bound for a supplied finite family; it does not enumerate all
+bounded trees as a `Finset` or `Fintype`.  There is no final forest-cardinality
+theorem and no named theorem stating either the ternary `4 ^ n` specialization
+or `4 ^ n <= 10 ^ n`.  The root/plane-to-unlabeled-tree and tree/forest-to-
+molecule transfers are not formalized.  No `rho`, layer, recollision,
+logarithmic, or full Proposition-7.2 conclusion is proved.
+
+### Terminal aggregate closed core with explicit initial equality
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.4/equation (1.13), p. 6; positive equations (3.14)--(3.19), pp. 33--34; terminal equation (3.15) and zero-layer clause of (3.18); Proposition 5.18 and equations (5.70)--(5.82), pp. 54--56, only as motivation for supplied terminal premises | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound_of_initial_eq_of_coreAnalyticInputs` | Replaces only `PaperBoltzmannSolution` by `f 0 = (fun z => f0 z)` in the terminal-aggregate eight-field core theorem.  It retains the supplied terminal truncation match and whole aggregate bound.  The aggregate equivalence is used only in its `.2`, whole-aggregate-to-zero direction. |
+
+Freeze `Boltzmann/Main/CommonClosedTimeTerminalAggregateBoundary.lean` at
+SHA-256
+`a047ceaa2f9d74da3a1af1df2882ec317c6e7381fbaa994ff0110f8699f6e66b`
+(266 lines/15329 bytes/imports ten/public three/private zero).  The positive
+branch preserves the full equations-(3.14)--(3.19) route, including (3.17),
+and its pages 6/13/14/33--34/49/61/62 map.  The terminal aggregate-to-zero
+construction projects only equation (3.15) and the zero-layer clause of
+(3.18), separately consumes supplied initial-law/original-flow seams and the
+almost-everywhere truncation match, and consumes neither (3.16) nor (3.17).
+The resulting zero branch uses the explicit equation-(1.13) initial equality.
+
+No terminal premise, family, analytic field, initial equality, paper solution,
+raw representation, initial-density bound, canonical override, global
+Maxwellian premise, Proposition-5.18 estimate, printed (5.81), complete
+(5.82), `B0`, or Theorem 1 is constructed.  There is no reverse map or
+aggregate-to-termwise inference.
+
+Clean inherited HEAD `04bedc9...` records verified actual
+9,491/835/836/DAG 835-1779/5,306/7,459/English 16/links 16-11.  The pending
+exact-seven reconciliation touches only the two registries and five English
+ledgers and projects the registry counts to 5,307/7,460.  The two sources and
+`Boltzmann.lean` remain unchanged; the index is empty and no new integrated
+Lean/full verification, staging, or commit occurs.

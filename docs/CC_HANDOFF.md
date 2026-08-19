@@ -14,6 +14,71 @@ its older example.
 
 ### Current checkpoint and verification status
 
+The current task is a pending exact-seven-path registry-and-ledger
+reconciliation on clean inherited mixed commit
+`04bedc9cd4e08d4c3e66c18ceb010c04f6d0d372`.  That commit itself changed
+exactly six paths: the new plane-tree source, the terminal-aggregate source,
+the umbrella, both registries, and `PROGRESS.md`.  Its unique full verification
+passed with 9,491 build jobs, generated umbrella 835, trust files 836,
+dependency DAG 835 modules/1779 internal edges, 5,306 registered declarations
+using only `Classical.choice`, `Quot.sound`, and `propext`, blueprint count
+7,459, English 16, and documentation links 16 files/11 local links.  Gate 9
+performed the expected skip because `Boltzmann/Examples.lean` is absent, and
+generated- and dependency-file gate 10 was clean.
+
+Freeze `Boltzmann/Combinatorics/PlaneTreeCounting.lean` at SHA-256
+`829b623a1be616868711d2d489e7dd7c1dd0fff7348631e512ba774d58a31745`
+(295 lines, 11392 bytes, one import, 23 public declarations, no private
+declaration).  All 23 declarations are already present once at the tails of
+both registries in source order.  The final theorem,
+`Boltzmann.Combinatorics.card_le_pow`, proves that every supplied finite
+`S : Finset PlaneTree` of `n`-node rooted plane trees with child bound `k`
+satisfies `S.card <= (k + 1) ^ n`.  This is the plane-tree finite-family
+kernel behind Proposition 7.2, Part 2, on printed page 63.
+
+At `k = 3` the theorem specializes to `4 ^ n`, in the direction of the
+paper's coarser `10 ^ n` bound, but neither that specialization nor
+`4 ^ n <= 10 ^ n` is a named theorem.  The source does not enumerate all
+bounded trees as a `Finset` or `Fintype`, state a final forest-cardinality
+bound, formalize the plane-to-unlabeled-tree or tree/forest-to-molecule
+transfer, or prove any `rho`, layer, recollision, logarithmic, or complete
+Proposition-7.2 estimate.
+
+The same inherited commit freezes
+`Boltzmann/Main/CommonClosedTimeTerminalAggregateBoundary.lean` at SHA-256
+`a047ceaa2f9d74da3a1af1df2882ec317c6e7381fbaa994ff0110f8699f6e66b`
+(266 lines, 15329 bytes, ten imports, three public declarations, no private
+declaration).  Its appended theorem is
+`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound_of_initial_eq_of_coreAnalyticInputs`.
+Against the former terminal-aggregate eight-field core theorem, its sole
+signature delta is replacement of the complete `PaperBoltzmannSolution`
+premise by `hinitial : f 0 = (fun z => f0 z)`.  All terminal premises,
+threshold and family/core inputs, particle/time ranges, and the raw conclusion
+remain explicit and unchanged.
+
+The positive branch retains the full equations-(3.14)--(3.19) route,
+including (3.17).  The terminal aggregate-to-zero step uses the displayed iff
+only in `.2`, from the supplied whole aggregate bound to
+`ZeroTimeCorrelationBound`; it projects equation (3.15) and the zero-layer
+clause of (3.18), separately consumes supplied initial-law/original-flow seams
+and the independent almost-everywhere truncation match, and uses neither
+(3.16) nor (3.17).  The downstream zero split uses `hinitial`, the
+equation-(1.13) initial-value clause.  No raw, initial-density, canonical, or
+global-Maxwellian consumer is migrated, and no terminal premise, family,
+analytic input, paper solution, Proposition-5.18 estimate, printed (5.81),
+complete (5.82), `B0`, or Theorem 1 is constructed.
+
+The inherited commit omitted only that terminal theorem from both registries
+and documented the plane-tree source only in `PROGRESS.md`.  This pending
+exact-seven reconciliation changes exactly
+`blueprint/lean_decls`, `scripts/AxiomAudit.lean`, and the five English
+ledgers.  It appends the missing FQN once at both registry tails, projecting
+only the counts to 5,307/7,460.  Both sources and `Boltzmann.lean` remain
+unchanged.  The index is empty, and no new integrated Lean/full verification,
+staging, or commit occurs during this reconciliation.
+
+### Superseded checkpoint 22 record
+
 Checkpoint 22 is an exact-ten-path verified inherited integration from clean
 verified predecessor
 `2b1301d8f31468547091ec00544c761faf146edd`, committed at

@@ -1,6 +1,7 @@
 import Boltzmann.Basic.Definition16Sequences
 import Boltzmann.Kinetic.StandingBound
 import Boltzmann.Molecule.CumulantFormula
+import Boltzmann.Molecule.Proposition325GlobalFClassEnumerationObstruction
 
 /-!
 # The shared context and the three main estimates of Section 6
@@ -263,6 +264,37 @@ theorem errorBound (estimates : MainEstimates ctx) {ell : ℕ}
   (estimates.proposition62At hone hL).2
 
 end MainEstimates
+
+/-! ## The context is uninhabited under the class-enumeration obstruction -/
+
+/-- **Every theorem quantified over a `MainEstimateContext` is vacuous once a
+single admissible `F` representative with a nonempty root carrier exists.**
+
+`Boltzmann.Molecule.not_proposition325ClassEnumerations_of_nonemptyFRepresentative`
+shows that the Definition-3.20 `F` quotient is infinite in that situation, so no
+finite enumeration of it exists.  The context carries such an enumeration as a
+field, so the context itself cannot exist either.
+
+This is recorded because the consequence is otherwise invisible.  The page-62
+estimates, and everything else stated for a `ctx : MainEstimateContext d`, are
+conditional on a structure that the development itself proves impossible under a
+hypothesis the source's own setting satisfies: equation (3.17) sums over
+molecules with `r(M) = H`, and the interesting case is `H` nonempty.
+
+The defect is in the quotient, not in the estimates.  Remark 5.19 fixes the
+convention that from Section 6 onward `M` denotes *unlabeled* molecules, with
+labelings of root particles only; the Definition-3.20 quotient here still admits
+relabeling of non-root particles by fresh natural numbers, which is what
+produces the infinitude.  Repairing it means quotienting by root-fixing
+relabeling, not weakening any estimate. -/
+theorem not_mainEstimateContext_of_nonemptyFRepresentative {d : ℕ}
+    (ctx : MainEstimateContext d)
+    (ell : PositiveCumulantLayerIndex ctx.parameters.L)
+    (M : LabeledMolecule)
+    (hM : MoleculeData.IsFRepresentative (ctx.parameters.fParameters ell) M)
+    (hroot : (M.labels.rootLabelSet M.data.layers).Nonempty) : False :=
+  not_proposition325ClassEnumerations_of_nonemptyFRepresentative
+    ctx.parameters ell M hM hroot ctx.classes
 
 end
 
