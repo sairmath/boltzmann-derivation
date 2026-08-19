@@ -2198,6 +2198,68 @@ theorem card_collisionTopPortsOnLine (M : RawIncidence)
     exact (M.mem_collisionTopPortsOnLine line port).mpr
       ⟨hportSide, by rw [hportAtom]; exact hkind, hline⟩
 
+
+/-! ## The segment above a collision has its lower slot filled -/
+
+/-- The edge above a collision is the first edge of the oriented representative
+of its ov-segment. -/
+theorem firstEdge_orientedCSkeletonEdge_of_collision_topPort (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {port : M.Port}
+    (hside : M.portSide port = .top)
+    (hkind : M.atomKind (M.portAtom port) = .C) :
+    (M.orientedCSkeletonEdge hpath
+        (M.maximalOvSegmentOf (M.portEdge port))).firstEdge =
+      M.portEdge port := by
+  classical
+  obtain ⟨lower, hserial⟩ := hpath.exists_serialAt_of_top_incidence
+    (atom := M.portAtom port)
+    ⟨port, (M.mem_portsAtAtomOnSide _ _ port).mpr ⟨rfl, hside⟩, rfl⟩
+  have hmem : M.portEdge port ∈
+      (M.orientedCSkeletonEdge hpath
+        (M.maximalOvSegmentOf (M.portEdge port))).edges := by
+    rw [← List.mem_toFinset,
+      M.orientedCSkeletonEdge_toFinset hpath
+        (M.maximalOvSegmentOf (M.portEdge port))]
+    exact M.mem_maximalOvSegmentOf (M.portEdge port)
+  exact (M.eq_firstEdge_of_cAtom_below hpath hkind hserial hmem).symm
+
+/-- **The ov-segment above a collision has a retained endpoint below it.**
+
+The oriented representative's lower boundary is the top side of its first edge,
+and that first edge is the edge above the collision. -/
+theorem card_cAtomsAtEdgeSide_firstEdge_of_collision_topPort (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {port : M.Port}
+    (hside : M.portSide port = .top)
+    (hkind : M.atomKind (M.portAtom port) = .C) :
+    (M.cAtomsAtEdgeSide (M.orientedCSkeletonEdge hpath
+        (M.maximalOvSegmentOf (M.portEdge port))).firstEdge .top).card = 1 := by
+  classical
+  refine le_antisymm (M.card_cAtomsAtEdgeSide_le_one hpath _ _) ?_
+  refine Finset.card_pos.mpr ⟨⟨M.portAtom port, hkind⟩, ?_⟩
+  rw [M.mem_cAtomsAtEdgeSide,
+    M.firstEdge_orientedCSkeletonEdge_of_collision_topPort hpath hside hkind]
+  exact ⟨port, (M.mem_portsAtAtomOnSide _ _ port).mpr ⟨rfl, hside⟩, rfl⟩
+
+/-- **The ov-segment above a collision fills at least one endpoint slot.**
+
+It is a bond exactly when the other slot is filled too. -/
+theorem one_le_cSkeletonEndpointSlotNumber_of_collision_topPort
+    (M : RawIncidence) (hpath : M.LinePathWellFormed) {port : M.Port}
+    (hside : M.portSide port = .top)
+    (hkind : M.atomKind (M.portAtom port) = .C) :
+    1 ≤ M.cSkeletonEndpointSlotNumber hpath
+      (M.maximalOvSegmentOf (M.portEdge port)) := by
+  have hcard :=
+    M.card_cAtomsAtEdgeSide_firstEdge_of_collision_topPort hpath hside hkind
+  have hslot : M.cSkeletonEndpointSlotNumber hpath
+        (M.maximalOvSegmentOf (M.portEdge port)) =
+      (M.cAtomsAtEdgeSide (M.orientedCSkeletonEdge hpath
+          (M.maximalOvSegmentOf (M.portEdge port))).firstEdge .top).card +
+        (M.cAtomsAtEdgeSide (M.orientedCSkeletonEdge hpath
+          (M.maximalOvSegmentOf (M.portEdge port))).lastEdge .bottom).card :=
+    rfl
+  omega
+
 end RawIncidence
 
 end Boltzmann.Molecule
