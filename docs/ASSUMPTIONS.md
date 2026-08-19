@@ -11559,3 +11559,53 @@ and links 16-11.  No Lean or full verification, staging, or commit has
 occurred.  The next sequence migrates closed-time core companions forward
 through zero-boundary, terminal aggregate/raw, canonical-override, and global
 capstone owners without a common-to-legacy reverse bridge.
+
+## 2026-08-18: eight-field common closed-time zero-boundary companion
+
+`Boltzmann/Main/CommonClosedTimeContextFamily.lean` is frozen at SHA-256
+`1e053201197521093a720e83d16c09f09c53d7f33ef7c909b2613ebc41d47579`
+(173 lines, 8806 bytes, seven lexical imports, two public declarations, and
+no private declaration).  Its original ten-field closed-time theorem block
+is byte-identical.  The appended
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary_of_coreAnalyticInputs`
+has the same signature except that the analytic package is the committed
+eight-field `CommonPositiveTimeCoreAnalyticInputs`.  Its positive branch calls
+the positive-time core theorem; its zero branch is unchanged.
+
+The threshold remains before every later initial density, solution, flow,
+paper-solution proof, epsilon, zero boundary, family, analytic package,
+particle number, and time.  The companion still requires explicit
+`PaperBoltzmannSolution`, positive epsilon and its threshold inequality,
+`ZeroTimeCorrelationBound`, a common family, all eight core fields,
+`1 <= s <= |log epsilon|`, and real `t in [0,T]`.  Its conclusion is the same
+raw equation-(1.18) `correlationErrorL1` at `t.toNNReal`, with exponent
+`paperThetaZero d / 2`.
+
+The AE-minimal reduction applies only to the positive branch.  Formal-carrier
+measurability and measurable unit mass discharge explicit `fA` measurability
+and solution/product finiteness only almost everywhere downstream; no
+representative is changed and no pointwise statement is proved.  At zero the
+theorem still uses the supplied zero boundary together with
+`PaperBoltzmannSolution.initial_eq`.  It does not infer that boundary from a
+terminal aggregate.
+
+The full inherited map is Definition 1.3 and equations (1.7)--(1.8), (1.11),
+page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6;
+Definition 1.6 and equation (1.30), page 13; equations (1.32), (1.34), page
+14; Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; Proposition
+5.16, page 49; Proposition 5.18, pages 54--56, only as the unproved paper
+source of the explicit zero boundary; Propositions 6.1--6.3 and equations
+(6.1)--(6.5), page 61; and positive Steps 1--5 plus the zero/positive split,
+page 62.  The core companion is Lean-derived, not verbatim.
+
+It constructs no solution, family, analytic proof, zero boundary, terminal
+aggregate, or global Maxwellian premise; recovers neither deleted pointwise
+field; and proves no interval subdivision, hierarchy, reverse representation,
+Formulae, aggregate-to-termwise implication, Proposition 5.18, `B0`, or
+Theorem 1.  Clean predecessor `d192815...` has actual counts
+9,487/831/832/DAG 831-1768/5,257/7,410/English 16/links 16-11.  This pending
+exact-eight-path integration changes only the registry counts to 5,258 and
+7,411.  No Lean or full verification, staging, or commit has occurred during
+integration.  The next nodes are terminal aggregate core, terminal raw and
+initial-density/global-Maxwellian companions, canonical override, and the
+final global capstone, all forward only.

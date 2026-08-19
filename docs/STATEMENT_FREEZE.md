@@ -10294,6 +10294,53 @@ verification, staging, or commit has occurred.  The next checkpoint adds
 closed-time core companions forward through zero-boundary, terminal
 aggregate/raw, canonical-override, and global-capstone owners.
 
+## Common closed-time eight-field zero-boundary companion
+
+The authoritative source is
+`Boltzmann/Main/CommonClosedTimeContextFamily.lean`, SHA-256
+`1e053201197521093a720e83d16c09f09c53d7f33ef7c909b2613ebc41d47579`
+(173 lines, 8806 bytes, imports seven, public two, private zero).  The former
+ten-field theorem block remains byte-identical.  Freeze this appended public
+declaration:
+
+```lean
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary_of_coreAnalyticInputs
+```
+
+Its type differs from the former theorem only by replacing the ten-field
+analytic package with `CommonPositiveTimeCoreAnalyticInputs`.  Every fixed
+assumption, threshold dependency, later `f0`, `f`, original flow,
+`PaperBoltzmannSolution`, positive epsilon and threshold inequality, explicit
+`ZeroTimeCorrelationBound`, family, particle/log range, real `t in [0,T]`,
+`t.toNNReal`, and raw `paperThetaZero d / 2` conclusion is preserved.
+
+The positive branch calls the committed core theorem, which discharges
+intrinsic `fA` measurability and solution/product finiteness only almost
+everywhere downstream.  No representative is changed and no pointwise result
+is frozen.  The zero branch is unchanged and still uses the explicit zero
+boundary with `PaperBoltzmannSolution.initial_eq`; no aggregate is inverted.
+
+The complete source map is Definition 1.3 and equations (1.7)--(1.8), (1.11),
+page 5; Definition 1.4 and equations (1.13), (1.16), (1.18), page 6;
+Definition 1.6 and equation (1.30), page 13; equations (1.32), (1.34), page
+14; Proposition 3.25 and equations (3.14)--(3.19), pages 33--34; Proposition
+5.16, page 49; Proposition 5.18, pages 54--56, only as the unproved source of
+the explicit zero boundary; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and positive Steps 1--5 plus the zero/positive split, page 62.  The
+companion is Lean-derived, not verbatim.
+
+The freeze constructs no solution, family, core proof, zero boundary,
+terminal aggregate, or global Maxwellian premise, recovers no deleted
+pointwise field, and proves no interval subdivision, hierarchy, reverse
+representation, Formulae reconstruction, aggregate-to-termwise implication,
+Proposition 5.18, `B0`, or Theorem 1.  Predecessor `d192815...` has actual
+9,487/831/832/DAG 831-1768/5,257/7,410/English 16/links 16-11.  This pending
+exact-eight-path integration projects
+9,487/831/832/DAG 831-1768/5,258/7,411/English 16/links 16-11.  No Lean or full
+verification, staging, or commit has occurred during integration.  The next
+nodes are terminal aggregate core, terminal raw and initial-density/global-
+Maxwellian companions, canonical override, and final global capstone.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

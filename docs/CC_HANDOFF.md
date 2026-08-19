@@ -15,6 +15,75 @@ its older example.
 ### Current checkpoint and verification status
 
 This exact-eight-path verified integration descends directly from clean
+verified predecessor `d192815980d1a9d75c039e9d30a5ffad21773f17`.  Its
+scope is exactly the modified common closed-time source, both declaration
+registries, and the five English ledgers; `Boltzmann.lean` is unchanged.  The
+root-owned unique full verification on this exact staged index passed with
+9,487 build jobs, 831 umbrella modules, 832 trust files, an 831-module/1,768-
+internal-edge DAG, 5,258 axiom declarations using only `Classical.choice`,
+`Quot.sound`, and `propext`, 7,411 blueprint declarations, English 16, and
+links 16 files/11 local links.  Gate 9 performed the expected skip because
+`Boltzmann/Examples.lean` is absent, and generated- and dependency-file gate
+10 was clean.
+
+The frozen source passed strict trust-zero, warnings-as-errors,
+auto-implicit-off checking, the focused target, direct downstream, API and
+allowed-axiom checks, dependency/cycle and layer checks, hygiene, and
+independent final-byte review.  The exact-eight dirty static umbrella, trust,
+DAG, registry-count, English, documentation-link, diff, EOF, UTF-8, and NUL
+checks passed before staging.  After the unique full run, only this handoff
+was actualized and restaged; no Lean or full verification was rerun.  Only
+the permitted post-actualization umbrella, English, and documentation-link
+checks were rerun, and all three passed.
+
+#### Eight-field common closed-time zero-boundary companion
+
+`Boltzmann/Main/CommonClosedTimeContextFamily.lean` is frozen at SHA-256
+`1e053201197521093a720e83d16c09f09c53d7f33ef7c909b2613ebc41d47579`
+(173 lines, 8806 bytes, seven lexical imports, two public declarations, and
+no private declaration).  Its original ten-field theorem block is byte-
+identical.  The appended
+`exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary_of_coreAnalyticInputs`
+changes only the analytic-input type to
+`CommonPositiveTimeCoreAnalyticInputs` and calls the committed positive-time
+core theorem on the nonzero branch.
+
+Every other binder and dependency is unchanged: fixed dimension, layer,
+horizon, beta, amplitude, and `Cstar 14`; a positive threshold before all
+later objects; `f0`, `f`, original flow; explicit `PaperBoltzmannSolution`;
+positive epsilon and its threshold inequality; explicit
+`ZeroTimeCorrelationBound`; supplied common family; all eight core fields;
+`1 <= s <= |log epsilon|`; and real `t in [0,T]`.  The conclusion remains the
+raw equation-(1.18) correlation error at `t.toNNReal` and exponent
+`paperThetaZero d / 2`.
+
+Only the positive branch uses the AE-minimal core: intrinsic `fA`
+measurability and solution/product finiteness only almost everywhere are
+discharged downstream, without changing a representative or proving a
+pointwise statement.  The zero branch is unchanged.  It still consumes the
+explicit zero boundary and `PaperBoltzmannSolution.initial_eq`; it does not
+derive zero-time control from an aggregate identity.
+
+The full map is Definition 1.3 and equations (1.7)--(1.8), (1.11), page 5;
+Definition 1.4 and equations (1.13), (1.16), (1.18), page 6; Definition 1.6
+and equation (1.30), page 13; equations (1.32), (1.34), page 14; Proposition
+3.25 and equations (3.14)--(3.19), pages 33--34; Proposition 5.16, page 49;
+Proposition 5.18, pages 54--56, only as the still-unconstructed source of the
+explicit zero boundary; Propositions 6.1--6.3 and equations (6.1)--(6.5),
+page 61; and the positive Steps 1--5 plus zero/positive split, page 62.  The
+core interface reduction is Lean-derived, not verbatim.
+
+This checkpoint constructs no solution, family, core proof, zero boundary,
+terminal aggregate, or global Maxwellian premise.  It recovers neither
+deleted pointwise premise, proves no equation-(1.30) subdivision, hierarchy,
+reverse representation, Formulae reconstruction, aggregate-to-termwise
+implication, Proposition 5.18, `B0`, or Theorem 1.  The next forward nodes are
+the terminal aggregate core companion, terminal raw and initial-density/
+global-Maxwellian companions, canonical override, and final global capstone.
+
+### Superseded checkpoint 11-B record
+
+This exact-eight-path verified integration descends directly from clean
 verified predecessor `e3ff1307fe0f485ad03ec92c391e1f629251b864`.  Its
 scope is exactly the modified global-Maxwellian analytic-reduction source,
 both declaration registries, and the five English ledgers; `Boltzmann.lean`

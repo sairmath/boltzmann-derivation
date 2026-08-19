@@ -8488,3 +8488,28 @@ exact-eight-path counts are 9,487/831/832/DAG 831-1768/5,257/7,410/16/16-11.
 The next nodes migrate closed-time core companions forward through the zero-
 boundary, terminal aggregate/raw, canonical-override, and global-capstone
 layers.
+
+### Common closed time with an eight-field positive branch
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.3 and equations (1.7)--(1.8), (1.11), p. 5; Definition 1.4 and equations (1.13), (1.16), (1.18), p. 6; Definition 1.6 and equation (1.30), p. 13; equations (1.32), (1.34), p. 14; Proposition 3.25 and equations (3.14)--(3.19), pp. 33--34; Proposition 5.16, p. 49; Proposition 5.18, pp. 54--56, as the unconstructed source of the explicit zero boundary; Propositions 6.1--6.3 and equations (6.1)--(6.5), p. 61; positive Steps 1--5 and the zero/positive split, p. 62 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary_of_coreAnalyticInputs` | Same closed-time theorem with only the positive analytic package changed from ten fields to the eight-field core.  The positive branch calls the AE-minimal theorem; the zero branch still consumes explicit `ZeroTimeCorrelationBound` and `PaperBoltzmannSolution.initial_eq`.  All threshold, particle/log-range, real-Icc, `t.toNNReal`, and raw `paperThetaZero d / 2` data are unchanged. |
+
+The source is frozen at SHA-256
+`1e053201197521093a720e83d16c09f09c53d7f33ef7c909b2613ebc41d47579`
+(173 lines/8806 bytes/imports seven/public two/private zero).  The old theorem
+block is byte-identical.  The new positive branch deletes no additional core
+field: intrinsic `fA` measurability and only-AE solution/product finiteness
+are discharged downstream, with no pointwise strengthening or representative
+change.  The zero boundary, paper solution, solution initial condition, and
+all remaining core premises stay explicit.
+
+This companion is Lean-derived, not a verbatim paper statement.  It constructs
+no zero boundary, family, analytic proof, terminal aggregate, or global
+Maxwellian premise, and proves no equation-(1.30) subdivision, hierarchy,
+reverse representation, aggregate-to-termwise implication, Proposition 5.18,
+`B0`, or Theorem 1.  Predecessor `d192815...` has actual counts
+9,487/831/832/DAG 831-1768/5,257/7,410/16/16-11; the pending exact-eight-path
+counts are 9,487/831/832/DAG 831-1768/5,258/7,411/16/16-11.  The next forward
+companions are terminal aggregate, terminal raw and initial-density/global-
+Maxwellian, canonical override, and the final global capstone.
