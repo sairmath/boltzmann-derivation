@@ -11965,3 +11965,84 @@ inputs.  It cannot construct the family or analytic proofs from a
 `PaperBoltzmannSolution`; that predicate supplies only its collision
 finiteness, initial equality, and characteristic equation.  No
 common-to-legacy map is justified.
+
+## 2026-08-18: genuine legacy seven-field projection to common endpoints
+
+`Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean` is a new compatibility
+leaf frozen at SHA-256
+`d7d80315f05becbdde369e8278d4d50774f5ee6626a8945715d2f883109d23e8`
+(270 lines, 14556 bytes, six lexical imports, five public declarations, and
+no private declaration).  Its public declarations, in source and registry
+order, are:
+
+1. `Boltzmann.Main.PositiveTimeContextFamily.toCommon`;
+2. `Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellian`;
+3. `Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellian.toCommon`;
+4. `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_legacyContextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian`;
+5. `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_legacyContextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian`.
+
+The family map forgets the supplied dependent legacy enumeration payload
+pointwise and transports exactly the eleven common-family fields.  The
+legacy-native reduced package has exactly seven fields: legacy
+`MainEstimates`, error-one and truncated-correlation AE measurability,
+cumulant measurability, the legacy all-dimensional `remainderL1`, solution
+measurability, and exact unit mass.  It assumes none of the three deleted
+full-input fields: `fA_measurable`, pointwise `solution_ne_top`, or the
+selected-context `maxwellian_bound`.  There is deliberately no old-ten-field
+to seven-field convenience projection.  The caller supplies the genuine
+reduced package directly.
+
+The seven-field common projection uses
+`MainEstimates.toRepresentationNeutral` and the displayed remainder iff only
+in its `.1`, legacy-to-common direction.  All other analytic fields are
+definitionally transported.  No common-to-legacy map, global enumeration
+extension, Formulae reconstruction, remainder proof, or new analytic
+inhabitant is supplied.
+
+The positive wrapper retains the global equation-(1.16) Maxwellian premise,
+legacy family, all seven fields, threshold/epsilon dependencies,
+particle/log range, and `t : Ioc (0 : NNReal) T`.  It needs no
+`PaperBoltzmannSolution`, real closed-time binder, zero-time density bridge,
+canonical auxiliary override, or truncation match.  Its map is equations
+(1.16), (1.18), page 6; Definition 1.6 and the supplied equation-(1.30)
+`tau = t / L` identity, page 13, without proving the displayed subdivision;
+equations (1.32), (1.34), page 14; positive Proposition 3.25 and all equations
+(3.14)--(3.19), pages 33--34; Proposition 5.16, page 49; Propositions
+6.1--6.3/equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.  The
+remainder is supplied, so this checkpoint uses neither equation (1.15) nor a
+`d <= 4` premise.  It includes positive equation (3.17) and uses no canonical
+zero route, equation (5.23), page-54--56 raw aggregate, or auxiliary `htrunc`.
+
+The closed wrapper retains the independent `PaperBoltzmannSolution`, global
+Maxwellian bound, legacy family, and seven fields.  Its full inherited map is
+Definition 1.3/equations (1.7)--(1.8), (1.11), page 5; Definition
+1.4/equations (1.13), (1.16), (1.18), page 6; Definition 1.6/equation (1.30),
+page 13; equations (1.32), (1.34), page 14; positive Proposition 3.25 and
+equations (3.14)--(3.19), pages 33--34; equation (5.23), page 43;
+Proposition 5.16, page 49; equation (5.70), page 54; equations
+(5.74)--(5.80), page 55; the corrected route toward equations
+(5.81)--(5.82), page 56; Propositions 6.1--6.3/equations (6.1)--(6.5), page
+61; and Steps 1--5, page 62.  Its auxiliary zero route uses equation (3.15),
+the initial-value clause of (3.16), and the zero-layer clause of (3.18), never
+(3.17).  The same global bound restores the selected-time field and, together
+with `PaperBoltzmannSolution.initial_eq`, yields the zero-time initial-density
+cap.  The truncation match belongs only to auxiliary overridden data.
+
+Both wrappers are Lean-derived forward delegations and preserve the raw
+`correlationErrorL1` carrier and `paperThetaZero d / 2` exponent.  They
+construct no family, seven-field inhabitant, paper solution, global bound,
+remainder, enumeration, or formula package; prove no amplitude sign,
+global-from-selected converse, pointwise strengthening, representative
+change, aggregate-to-termwise implication, printed (5.81), complete (5.82),
+full Proposition 5.18, `B0`, or Theorem 1.  The next optional compatibility
+side route is a genuine legacy six-field package projected forward to the
+committed conditional common `d <= 4` endpoints.  It cannot replace the
+all-dimensional seven-field route, and constructing either legacy family or
+its analytic fields from `PaperBoltzmannSolution` remains blocked.
+
+Clean predecessor `b43e509...` has actual
+9,487/831/832/DAG 831-1770/5,269/7,422/English 16/links 16-11.  This pending
+exact-nine-path dirty static integration projects
+9,488/832/833/DAG 832-1776/5,274/7,427/English 16/links 16-11.  The index is
+empty; no Lean/full verification, staging, or commit occurs during static
+integration.

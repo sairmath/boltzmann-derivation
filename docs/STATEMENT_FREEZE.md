@@ -10698,6 +10698,101 @@ eight paths: this source, both registries, and five English ledgers.
 `Boltzmann.lean` remains unchanged.  During dirty static integration the index
 is empty and no Lean/full verification, staging, or commit occurs.
 
+## Genuine legacy seven-field projection to positive and closed common endpoints
+
+Freeze the new owner
+`Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean` at SHA-256
+`d7d80315f05becbdde369e8278d4d50774f5ee6626a8945715d2f883109d23e8`
+(270 lines, 14556 bytes, imports six, public five, private zero).  Freeze the
+five public declarations and both registries in this exact source order:
+
+```lean
+Boltzmann.Main.PositiveTimeContextFamily.toCommon
+Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellian
+Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellian.toCommon
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_legacyContextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_legacyContextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian
+```
+
+`PositiveTimeContextFamily.toCommon` maps each legacy context through
+`(mainEstimateContextEquivCommonLegacy d ...).1` and transports the remaining
+ten family fields definitionally.  The result has exactly the same fixed
+`d`, `L`, `T`, epsilon, beta, `Cstar14`, initial density, solution, and
+original-flow carriers.  There is no common-to-legacy declaration.
+
+`PositiveTimeCoreAnalyticInputsWithoutMaxwellian` is a genuine seven-field
+legacy record over the original legacy family.  Its exact fields are
+`mainEstimates`, `errorOne_aemeasurable`,
+`truncatedCorrelation_aemeasurable`, `cumulant_measurable`, `remainderL1`,
+`solution_measurable`, and `solution_mass`.  Its `mainEstimates` field retains
+the legacy `MainEstimates`; its remainder retains
+`Proposition61L1RemainderBoundAt`.  It contains no `fA_measurable`, pointwise
+`solution_ne_top`, or selected-context Maxwellian field.  Freeze the absence
+of a projection from the old ten-field `PositiveTimeAnalyticInputs`: callers
+supply this reduced record directly.
+
+The record's `.toCommon` theorem uses
+`MainEstimates.toRepresentationNeutral` and
+`proposition61L1RemainderBoundAt_legacy_iff_common` only in the `.1`
+legacy-to-common direction.  It constructs no remainder or analytic fact and
+never extends the common context to a legacy enumeration.
+
+The positive wrapper has fixed binders `d`, `L`, `T`, `beta`,
+`maxwellianA`, `Cstar14`, followed by `hd`, `hT`, `hL`, `hTL`, `hbeta`, and
+`hCstar14`.  After the threshold it retains `f0`, `f`, `originalFlow`, the
+global `maxwellianEssSupBound`, epsilon and its range proof, the legacy
+family, the exact seven-field package, the particle/log range, and
+`t : Ioc (0 : NNReal) T`.  It has no `PaperBoltzmannSolution` binder.  Its
+conclusion remains raw `correlationErrorL1` at `t.1` and `f (t.1 : Real)`,
+bounded by
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))`.
+
+The positive source map is equations (1.16), (1.18), page 6; Definition 1.6
+and equation (1.30), page 13, using only the supplied `tau = t / L` equality;
+equations (1.32), (1.34), page 14; positive Proposition 3.25 and all equations
+(3.14)--(3.19), pages 33--34; Proposition 5.16, page 49; Propositions
+6.1--6.3/equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.  Its
+supplied all-dimensional remainder means it has no equation-(1.15), `d <= 4`,
+canonical zero, equation-(5.23), page-54--56 aggregate, or `htrunc` input.
+Equation (3.17) remains in its positive branch.
+
+The closed wrapper has the same fixed scalars and threshold order, then
+retains `f0`, `f`, `originalFlow`, `PaperBoltzmannSolution`, the global bound,
+epsilon, the legacy family, the exact seven fields, particle/log range, and
+`t : Real` with `t in Icc 0 T`.  The conclusion remains raw
+`correlationErrorL1` at `t.toNNReal`, bounded by the same literal
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))`.
+
+Its full map is Definition 1.3/equations (1.7)--(1.8), (1.11), page 5;
+Definition 1.4/equations (1.13), (1.16), (1.18), page 6; Definition
+1.6/equation (1.30), page 13; equations (1.32), (1.34), page 14; positive
+Proposition 3.25/equations (3.14)--(3.19), pages 33--34; equation (5.23),
+page 43; Proposition 5.16, page 49; equation (5.70), page 54; equations
+(5.74)--(5.80), page 55; the corrected route toward (5.81)--(5.82), page 56;
+Propositions 6.1--6.3/equations (6.1)--(6.5), page 61; and Steps 1--5, page
+62.  The auxiliary zero route uses equation (3.15), the initial-value clause
+of (3.16), and the zero-layer clause of (3.18), never (3.17); the positive
+branch still carries (3.17).  The same global bound restores the selected
+field and, together with `PaperBoltzmannSolution.initial_eq`, yields the
+zero-time initial-density cap.  Its truncation match is auxiliary-only.
+
+Freeze that all five declarations are Lean-derived forward packaging.  They
+construct no family, seven-field inhabitant, paper solution, global bound,
+remainder, Formulae, or enumeration; prove no equation-(1.30) subdivision,
+amplitude sign, global-from-selected converse, pointwise strengthening,
+representative change, reverse representation, aggregate-to-termwise result,
+printed (5.81), complete (5.82), Proposition 5.18, `B0`, or Theorem 1.  A
+future legacy six-field route may project forward only to the conditional
+common `d <= 4` endpoints.  `PaperBoltzmannSolution` still cannot construct
+the family or seven analytic fields.
+
+From clean predecessor `b43e509...`, freeze actual-to-pending counts
+9,487/831/832/DAG 831-1770/5,269/7,422/English 16/links 16-11 to
+9,488/832/833/DAG 832-1776/5,274/7,427/English 16/links 16-11 in exactly nine
+paths: the new source, `Boltzmann.lean`, both registries, and five English
+ledgers.  During dirty static integration the index is empty and no Lean/full
+verification, staging, or commit occurs.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
