@@ -2819,6 +2819,114 @@ theorem cSkeletonClusterOf_eq_of_edgeAtAtomOnSide (M : RawIncidence)
     (M.mem_cSkeletonEndpoints_of_edgeAtAtomOnSide hpath hfirst)
     (M.mem_cSkeletonEndpoints_of_edgeAtAtomOnSide hpath hsecond)
 
+
+/-! ## Collisions of one deleted cluster form one C-skeleton cluster -/
+
+/-- **The two-sided transfer along the deleted-cluster relation.**
+
+Stated both ways because the transitivity step has to pass through an
+intermediate edge, and an edge need not carry a collision. -/
+theorem sameCSkeletonCluster_both_ways (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {first second : M.Edge}
+    (hsame : M.SameDeletedCluster first second) :
+    (∀ a : M.CAtom,
+        a ∈ M.cSkeletonEndpoints hpath (M.maximalOvSegmentOf first) →
+        ∃ b : M.CAtom,
+          b ∈ M.cSkeletonEndpoints hpath (M.maximalOvSegmentOf second) ∧
+            M.SameCSkeletonCluster hpath a b) ∧
+      (∀ b : M.CAtom,
+        b ∈ M.cSkeletonEndpoints hpath (M.maximalOvSegmentOf second) →
+        ∃ a : M.CAtom,
+          a ∈ M.cSkeletonEndpoints hpath (M.maximalOvSegmentOf first) ∧
+            M.SameCSkeletonCluster hpath a b) := by
+  induction hsame with
+  | rel x y hadj =>
+      rcases hadj with ⟨atom, sideX, sideY, hkind, hx, hy⟩ | hO
+      · have hmemX : (⟨atom, hkind⟩ : M.CAtom) ∈
+            M.cSkeletonEndpoints hpath (M.maximalOvSegmentOf x) :=
+          M.mem_cSkeletonEndpoints_of_edgeAtAtomOnSide hpath hx
+        have hmemY : (⟨atom, hkind⟩ : M.CAtom) ∈
+            M.cSkeletonEndpoints hpath (M.maximalOvSegmentOf y) :=
+          M.mem_cSkeletonEndpoints_of_edgeAtAtomOnSide hpath hy
+        refine ⟨fun a ha => ⟨⟨atom, hkind⟩, hmemY, ?_⟩,
+          fun b hb => ⟨⟨atom, hkind⟩, hmemX, ?_⟩⟩
+        · rw [← cSkeletonClusterOf_eq_iff]
+          exact cSkeletonClusterOf_eq_of_mem_endpoints hpath _ ha hmemX
+        · rw [← cSkeletonClusterOf_eq_iff]
+          exact cSkeletonClusterOf_eq_of_mem_endpoints hpath _ hmemY hb
+      · have hseg : M.maximalOvSegmentOf x = M.maximalOvSegmentOf y :=
+          Subtype.ext ((M.maximalOvSegmentEdges_eq_iff x y).mpr
+            (M.sameMaximalOvSegment_of_oSerialAdjacent hO))
+        refine ⟨fun a ha => ⟨a, ?_, Relation.EqvGen.refl a⟩,
+          fun b hb => ⟨b, ?_, Relation.EqvGen.refl b⟩⟩
+        · rw [← hseg]
+          exact ha
+        · rw [hseg]
+          exact hb
+  | refl x =>
+      exact ⟨fun a ha => ⟨a, ha, Relation.EqvGen.refl a⟩,
+        fun b hb => ⟨b, hb, Relation.EqvGen.refl b⟩⟩
+  | symm x y _ ih =>
+      refine ⟨fun a ha => ?_, fun b hb => ?_⟩
+      · obtain ⟨c, hc, hsame⟩ := ih.2 a ha
+        exact ⟨c, hc, Relation.EqvGen.symm _ _ hsame⟩
+      · obtain ⟨c, hc, hsame⟩ := ih.1 b hb
+        exact ⟨c, hc, Relation.EqvGen.symm _ _ hsame⟩
+  | trans x y z _ _ ih₁ ih₂ =>
+      refine ⟨fun a ha => ?_, fun c hc => ?_⟩
+      · obtain ⟨b, hb, hab⟩ := ih₁.1 a ha
+        obtain ⟨d, hd, hbd⟩ := ih₂.1 b hb
+        exact ⟨d, hd, Relation.EqvGen.trans _ _ _ hab hbd⟩
+      · obtain ⟨b, hb, hbc⟩ := ih₂.2 c hc
+        obtain ⟨a, ha, hab⟩ := ih₁.2 b hb
+        exact ⟨a, ha, Relation.EqvGen.trans _ _ _ hab hbc⟩
+
+
+/-- **Collisions with the same deleted cluster lie in one `C`-skeleton
+cluster.** -/
+theorem sameCSkeletonCluster_of_deletedClusterOfCAtom_eq (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {first second : M.CAtom}
+    (heq : M.deletedClusterOfCAtom hbottom first =
+      M.deletedClusterOfCAtom hbottom second) :
+    M.SameCSkeletonCluster hpath first second := by
+  classical
+  have hfirstEdge : M.EdgeAtAtomOnSide first.1 .bottom
+      (M.portEdge (M.bottomPortPair hbottom first.1).first) :=
+    ⟨(M.bottomPortPair hbottom first.1).first, BottomPortPair.first_mem _, rfl⟩
+  have hsecondEdge : M.EdgeAtAtomOnSide second.1 .bottom
+      (M.portEdge (M.bottomPortPair hbottom second.1).first) :=
+    ⟨(M.bottomPortPair hbottom second.1).first, BottomPortPair.first_mem _, rfl⟩
+  have hcluster : M.SameDeletedCluster
+      (M.portEdge (M.bottomPortPair hbottom first.1).first)
+      (M.portEdge (M.bottomPortPair hbottom second.1).first) := by
+    rw [← M.deletedClusterOfEdge_eq_iff]
+    exact heq
+  obtain ⟨middle, hmiddle, hsame⟩ :=
+    (M.sameCSkeletonCluster_both_ways hpath hcluster).1 first
+      (M.mem_cSkeletonEndpoints_of_edgeAtAtomOnSide hpath hfirstEdge)
+  refine Relation.EqvGen.trans _ _ _ hsame ?_
+  show SameCSkeletonCluster hpath middle second
+  rw [← cSkeletonClusterOf_eq_iff]
+  exact cSkeletonClusterOf_eq_of_mem_endpoints hpath _ hmiddle
+    (M.mem_cSkeletonEndpoints_of_edgeAtAtomOnSide hpath hsecondEdge)
+
+/-- **The clusters of the `C`-skeleton are the deleted clusters, on
+collisions.** -/
+theorem cSkeletonClusterOf_eq_iff_deletedClusterOfCAtom_eq (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hbottom : M.AtomsHaveTwoBottomPorts)
+    (first second : M.CAtom) :
+    M.cSkeletonClusterOf hpath first = M.cSkeletonClusterOf hpath second ↔
+      M.deletedClusterOfCAtom hbottom first =
+        M.deletedClusterOfCAtom hbottom second := by
+  constructor
+  · intro heq
+    exact M.deletedClusterOfCAtom_eq_of_sameCSkeletonCluster hpath hbottom
+      ((cSkeletonClusterOf_eq_iff hpath first second).mp heq)
+  · intro heq
+    exact (cSkeletonClusterOf_eq_iff hpath first second).mpr
+      (M.sameCSkeletonCluster_of_deletedClusterOfCAtom_eq hpath hbottom heq)
+
 end RawIncidence
 
 end Boltzmann.Molecule
