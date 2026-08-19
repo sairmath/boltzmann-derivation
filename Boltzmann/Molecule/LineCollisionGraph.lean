@@ -1699,6 +1699,50 @@ theorem not_oSerialNext_of_cAtom_below (M : RawIncidence)
   rw [heq, hkind] at hoverlap
   exact absurd hoverlap (by simp)
 
+
+/-- **A chain member with no successor is the last one.**
+
+In a chain every element but the last is related to the next, so an element the
+relation does not leave must be the last. -/
+theorem eq_getLast_of_isChain_of_no_next {α : Type*} {R : α → α → Prop} :
+    ∀ (l : List α) (hne : l ≠ []), l.IsChain R → ∀ a ∈ l,
+      (∀ b : α, ¬ R a b) → a = l.getLast hne := by
+  intro l
+  induction l with
+  | nil =>
+      intro hne _ _ _ _
+      exact absurd rfl hne
+  | cons x rest ih =>
+      intro hne hchain a ha hno
+      cases rest with
+      | nil =>
+          simp only [List.mem_cons, List.not_mem_nil, or_false] at ha
+          simpa [List.getLast] using ha
+      | cons y tail =>
+          cases hchain with
+          | cons_cons hxy hrest =>
+              simp only [List.mem_cons] at ha
+              rcases ha with rfl | ha
+              · exact absurd hxy (hno y)
+              · rw [List.getLast_cons (by simp)]
+                exact ih (by simp) hrest a (List.mem_cons.mpr ha) hno
+
+
+/-- **The edge below a collision ends its ov-segment.**
+
+Since a collision blocks every `O`-serial successor, the edge below it cannot be
+followed inside its chain, so it is the chain's last edge.  A chain has one last
+edge, so distinct collisions on one line sit below edges in distinct
+segments. -/
+theorem eq_lastEdge_of_cAtom_above (M : RawIncidence)
+    (h : M.LinePathWellFormed) {atom : M.Atom} (hkind : M.atomKind atom = .C)
+    {lower upper : M.Edge} (hserial : M.SerialAt atom lower upper)
+    {segment : M.OvSegment} (hmem : lower ∈ segment.edges) :
+    lower = segment.lastEdge :=
+  eq_getLast_of_isChain_of_no_next segment.edges segment.nonempty
+    segment.chain lower hmem
+    (M.not_oSerialNext_of_cAtom_above h hkind hserial)
+
 end RawIncidence
 
 end Boltzmann.Molecule

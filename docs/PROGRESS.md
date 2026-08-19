@@ -21676,3 +21676,34 @@ proved, the no-return half is not.  Nothing here bounds anything.
 
 Nothing claims Proposition 7.2 or any part of it, and everything over
 `MainEstimateContext` remains vacuous.
+
+## The edge below a collision ends its ov-segment
+
+### A cheaper route than the one planned
+
+The plan was to show that the two edges across a collision lie in different
+segments, which needed ruling out a chain that leaves one edge and returns to
+the other -- an ordering argument along the line.
+
+That is avoidable.  What the count actually needs is an injection from the
+collisions of a line into its segments, and there is a direct one: send a
+collision to the segment of the edge below it.  A chain has exactly one last
+edge, so if two collisions gave the same segment their edges would both be that
+last edge and the collisions would coincide.
+
+### Proved
+
+Two steps.  First, as general list combinatorics: in a chain, an element the
+relation does not leave is the last one, since every earlier element is related
+to its successor.  Second, the edge below a collision has no `O`-serial
+successor, proved last entry, so it is the last edge of any chain containing it.
+
+### What is still missing
+
+The injection itself, and the `+1` for the topmost segment, which is the one no
+collision sits below.  Both are assembly on top of what is now proved, but
+neither is written.  And the count still has to be turned into the per-cluster
+inequality afterwards.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
