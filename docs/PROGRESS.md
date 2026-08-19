@@ -21641,3 +21641,38 @@ bounds anything.
 
 Nothing claims Proposition 7.2 or any part of it, and everything over
 `MainEstimateContext` remains vacuous.
+
+## Ov-segments stop at collisions
+
+### What the file already had
+
+`OvSegment.lean` turns out to carry more than the previous entry assumed.  A
+maximal ov-segment class is realised by an ordered chain -- an `OvSegment` with
+its `nodup` edge list and its `IsChain` certificate -- and the two are matched
+by an equivalence.  The `O`-serial successor and predecessor of an edge are
+unique.  So the class is not merely a set of edges on a line; it comes with an
+order.
+
+### Proved
+
+The step the count needs at each collision.  An `O`-serial step out of an edge
+passes through the atom above it, and that atom is unique, so a collision above
+an edge blocks every `O`-serial successor; symmetrically a collision below an
+edge blocks every predecessor.
+
+That is the precise sense in which a maximal ov-segment cannot cross a
+collision: it runs out of steps in both directions.
+
+### What is still missing
+
+Not that the two edges across a collision are in *different* segments.  Blocking
+the direct step leaves open, formally, that a chain leaves one edge downward and
+returns to the other, and ruling that out needs the line's path structure --
+that the traversal's edges are duplicate-free and the chain cannot double back.
+The material for that is in the file; the argument is not made here.
+
+So the obstacle named last entry is now partly dismantled: the blocking half is
+proved, the no-return half is not.  Nothing here bounds anything.
+
+Nothing claims Proposition 7.2 or any part of it, and everything over
+`MainEstimateContext` remains vacuous.
