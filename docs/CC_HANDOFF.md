@@ -14,6 +14,67 @@ its older example.
 
 ### Current checkpoint and verification status
 
+Checkpoint 22 is a pending exact-ten-path dirty static integration from clean
+verified predecessor
+`2b1301d8f31468547091ec00544c761faf146edd`.  Its exact scope is the two new
+construction owners, generated umbrella, both declaration registries, and
+five English ledgers.  The index is empty.  No integrated Lean/full
+verification, staging, or commit has been performed for this checkpoint.
+
+Freeze
+`Boltzmann/Molecule/Proposition325ParameterConstruction.lean` at SHA-256
+`9be5c163d4c799909c3f2c0458f82a82578752f1e72702112ec330de1dff65a3`
+(158 lines, 6547 bytes, one import, three public declarations, five private
+declarations) and
+`Boltzmann/Estimates/PositiveTimeCommonContextFamilyConstruction.lean` at
+SHA-256
+`fb480e42c9cd75151ad2f37e6ee4b45ae5d12d38f66075d2e6a7fbebe63bea62`
+(98 lines, 4333 bytes, two imports, one public declaration, no private
+declaration).  The four public declarations are, in source and registry
+order:
+
+1. `Boltzmann.Molecule.Proposition325Parameters.ofFixedScales`;
+2. `Boltzmann.Molecule.Proposition325Parameters.ofPositiveTimeFixedScales`;
+3. `Boltzmann.Molecule.Proposition325Dependencies.toInitialLaw`;
+4. `Boltzmann.Estimates.CommonPositiveTimeContextFamily.ofFixedScales`.
+
+The parameter owner projects Definition 1.3/equation (1.7), page 5;
+specializes only the selected-time Definition-1.6(1)/equation-(1.30) identity,
+page 13, without proving a subdivision; and realizes the exact
+Definition-1.6(2)--(3)/equation-(1.32) recurrences, page 14.  The paper's real
+terminal cap is represented by a natural floor with an exact range theorem,
+not by a definitional equality between `Nat` and `Real`.
+
+The family owner constructs the common shell from fixed scalars plus supplied
+`data`, `hinitialDensity`, and `hflow`.  It uses equation (1.7) for the
+initial law and copies the supplied equation-(1.11) flow seam.  The selected
+equation-(1.30) identity and equation-(1.32) floor/recurrence refinement are
+the only parameter constructions.  Equations (1.31), (1.33), and (1.34),
+including any allowed-dependency theorem, remain unproved.
+
+These declarations construct no time-dependent data, initial-density
+equality, flow match, original flow, six analytic fields, initial equality
+`f 0 = f0`, zero boundary, Formulae/enumeration or exact-root-fiber payload,
+Proposition 5.18, `B0`, or Theorem 1.  The shell alone feeds no current
+endpoint.  The dimension-at-most-four positive route additionally needs the
+six-field package, `d <= 4`, and the global Maxwellian premise;
+all-dimensional and closed routes retain their seven/eight-field and
+route-specific initial, zero, or terminal premises.
+
+Both sources passed strict trust-zero, warnings-as-errors,
+auto-implicit-off compilation, focused target and direct-downstream checks,
+exact API and allowed-axiom-trio probes, trust/dependency checks, and hygiene.
+Independent final-byte review passed.  On the exact-ten dirty tree, all
+authorized non-Lean static checks passed: generated umbrella 834, trust files
+835, dependency DAG 834 modules/1779 internal edges, axiom-registry count
+5283, blueprint count 7436, English 16, documentation links 16 files/11 local
+links, exact scope, diff, EOF, UTF-8, and NUL hygiene.  Predecessor actual
+9,488/832/833/DAG 832-1776/5,279/7,432/English 16/links 16-11 therefore
+projects to 9,490/834/835/DAG 834-1779/5,283/7,436/English 16/links 16-11;
+the build-job count remains pending a later root-owned full verification.
+
+### Superseded checkpoint 21 record
+
 Checkpoint 21 is an exact-eight-path verified integration from clean verified
 predecessor `b202c216cdef108499df63f3e9f9d48dcc15adc4`.  Its scope is exactly
 `Boltzmann/Main/CommonClosedTimeContextFamily.lean`, both declaration
