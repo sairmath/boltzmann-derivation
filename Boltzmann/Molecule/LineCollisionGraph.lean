@@ -1600,6 +1600,60 @@ theorem sameComponent_cCollision_of_sameDeletedCluster (M : RawIncidence)
   | symm x y _ ih => exact Relation.EqvGen.symm _ _ ih
   | trans x y z _ _ ih₁ ih₂ => exact Relation.EqvGen.trans _ _ _ ih₁ ih₂
 
+
+/-! ## The per-cluster collision count -/
+
+/-- **The collisions of one cluster, counted.**
+
+A component subgraph has one component, so its circuit rank identity reads: the
+collisions of a component number one fewer than its lines, plus its circuit
+rank.  By the correspondence above the components are the clusters, so this is
+the shape of the source's `Lambda + Gamma` for a single cluster.
+
+The rank here is that of the collision-only line graph restricted to the
+cluster.  It is not the development's recollision number, which is the circuit
+rank of the cluster's *bond* multigraph; no comparison between the two is made
+here. -/
+theorem card_cAtom_eq_of_cCollisionComponent (M : RawIncidence)
+    (hbottom : M.AtomsHaveTwoBottomPorts)
+    (component : (M.cCollisionLineGraph hbottom).Component) :
+    (Fintype.card ((M.cCollisionLineGraph hbottom).ComponentEdge component) :
+        ℤ) =
+      (Fintype.card
+          ((M.cCollisionLineGraph hbottom).ComponentVertex component) : ℤ) -
+        1 + ((M.cCollisionLineGraph hbottom).componentSubgraph
+          component).circuitRank := by
+  have hone := (M.cCollisionLineGraph hbottom).card_component_componentSubgraph
+    component
+  simp only [FiniteUndirectedMultigraph.circuitRank, hone]
+  push_cast
+  ring
+
+/-- **The collisions, assembled from the clusters.**
+
+Every collision belongs to exactly one component, so the total is the sum of the
+per-cluster counts. -/
+theorem card_cAtom_eq_sum_of_cCollisionComponents (M : RawIncidence)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    (Fintype.card M.CAtom : ℤ) =
+      ∑ component : (M.cCollisionLineGraph hbottom).Component,
+        ((Fintype.card
+            ((M.cCollisionLineGraph hbottom).ComponentVertex component) : ℤ) -
+          1 + ((M.cCollisionLineGraph hbottom).componentSubgraph
+            component).circuitRank) := by
+  classical
+  have hsum := (M.cCollisionLineGraph hbottom).sum_card_componentEdge
+  have hcast : (Fintype.card M.CAtom : ℤ) =
+      ∑ component : (M.cCollisionLineGraph hbottom).Component,
+        (Fintype.card
+          ((M.cCollisionLineGraph hbottom).ComponentEdge component) : ℤ) := by
+    rw [← hsum]
+    push_cast
+    ring
+  rw [hcast]
+  exact Finset.sum_congr rfl fun component _ =>
+    M.card_cAtom_eq_of_cCollisionComponent hbottom component
+
 end RawIncidence
 
 end Boltzmann.Molecule
