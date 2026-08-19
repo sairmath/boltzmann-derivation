@@ -214,4 +214,33 @@ theorem card_layerComponent_le_card_linesCrossingAt
   exact huniq (rootLine first) first second (hmeet first)
     (by rw [hEq]; exact hmeet second)
 
+/-! ## Collisions inside a cluster -/
+
+/-- A cluster has at most one more collision than it has bonds.
+
+This is Definition 3.13's excess identity read through nonnegativity of the
+circuit rank, which Remark 3.14 supplies.  It holds with no cap hypothesis. -/
+theorem card_layerClusterCAtoms_le_card_layerClusterBonds
+    (h : data.WellFormed) (layer : AtomLayer data.layers.bounds)
+    (cluster : data.LayerCluster h layer) :
+    (data.layerClusterCAtoms h layer cluster).card ≤
+      (data.layerClusterBonds h layer cluster).card + 1 := by
+  have hid := data.layerClusterRecollisionNumber_eq_card_excess h layer cluster
+  have hnn := data.layerClusterRecollisionNumber_nonneg h layer cluster
+  rw [hid] at hnn
+  omega
+
+/-- Under the Definition 3.20(1a) recollision cap, a cluster has at most
+`recollisionCap` more bonds than collisions, less one. -/
+theorem card_layerClusterBonds_le_of_recollisionCap
+    (h : data.WellFormed) (layer : AtomLayer data.layers.bounds)
+    (cluster : data.LayerCluster h layer) (recollisionCap : ℕ)
+    (hcap : data.layerClusterRecollisionNumber h layer cluster ≤
+      (recollisionCap : ℤ)) :
+    (data.layerClusterBonds h layer cluster).card + 1 ≤
+      (data.layerClusterCAtoms h layer cluster).card + recollisionCap := by
+  have hid := data.layerClusterRecollisionNumber_eq_card_excess h layer cluster
+  rw [hid] at hcap
+  omega
+
 end Boltzmann.Molecule

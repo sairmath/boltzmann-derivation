@@ -20640,3 +20640,35 @@ on the uniqueness above.  What is still missing is the passage from lines to
 `atomCount`, which is what fibre finiteness actually needs, and the two
 structural facts named here and in the previous increment.  Nothing yet claims
 Proposition 7.2.
+
+## Collisions inside a cluster, and where the atom bound actually stalls
+
+Definition 3.13's excess identity is already in the development, together with
+Remark 3.14's nonnegativity of the circuit rank.  Read together they give, with
+no cap hypothesis, that a cluster has at most one more collision than it has
+bonds; and under Definition 3.20(1a)'s recollision cap, that it has at most
+`recollisionCap` more bonds than collisions, less one.  Both are now stated.
+
+### Why this does not yet bound `atomCount`
+
+It bounds collisions against *bonds*, and the fibre-finiteness argument needs
+them bounded against *lines*.  Those are different, and the gap is structural,
+not arithmetic.
+
+The source's Part 1 says a cluster with at most `Lambda` particle lines has at
+most `Lambda + Gamma` collisions.  That argument runs on the graph whose
+vertices are particle lines and whose edges are collisions: a collision structure
+without recollisions is a tree on the lines, so it has one fewer collision than
+lines, and each recollision adds one.  The development's cluster multigraph is
+the other one -- its vertices are `C`-atoms and its edges are bonds -- and the
+excess identity is about that.
+
+So the missing link is a passage between the two graphs, or a direct bound on
+bonds by lines.  Neither exists here, and neither is invented.  The counting
+chain therefore stands at: lines per cluster capped, clusters per component
+capped, components per layer counted, collisions bounded against bonds -- with
+bonds still unbounded by anything.
+
+That is the honest state.  `atomCount` is not bounded, so the fibres are not yet
+finite, so the class-enumeration package is still inconsistent as stated and
+everything resting on `MainEstimateContext` is still vacuous.
