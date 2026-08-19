@@ -8669,7 +8669,7 @@ secondary.
 
 | Direct paper source | Lean declaration | Exact status |
 |---|---|---|
-| Equation (1.15), p. 6; equation (6.2) in Proposition 6.1, p. 61 | `Boltzmann.Estimates.commonProposition61L1RemainderBoundAt_of_dimension_le_four` | From `d <= 4`, derives the exact Euclidean lattice-ball cover and converts the supplied signed `Bol` bound into `CommonProposition61L1RemainderBoundAt`.  The proof reads only the equation-(6.2) conjunct; equation (6.1) remains downstream. |
+| Equation (1.15), p. 6; equation (6.2) in Proposition 6.1, p. 61 | `Boltzmann.Estimates.commonProposition61L1RemainderBoundAt_of_dimension_le_four` | Uses the equation-(1.15) Euclidean-unit-ball `Bol` norm, derives the exact cover in Lean from `d <= 4`, and converts the supplied equation-(6.2) signed bound into `CommonProposition61L1RemainderBoundAt`.  Equation (6.1) remains downstream. |
 | Lean packaging; no verbatim paper record | `Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder` | Exactly six fields: neutral main estimates, error-one and truncated-correlation AE measurability, cumulant measurability, solution measurability, and exact unit mass.  Relative to the eight-field core, it omits only the already-globalized Maxwellian field and `remainderL1`. |
 | Equation (1.15), p. 6; equation (6.2), p. 61 | `Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder.toCommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian_of_dimension_le_four` | Forward six-to-seven upgrade.  For every selected context, uses its supplied terminal-layer Proposition-6.1 estimate and `d <= 4` to construct only `remainderL1`. |
 | Complete inherited closed map below, plus the conditional equation-(1.15)/(6.2) conversion | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four` | Conditional side endpoint for `2 <= d <= 4`.  Apart from `hd4` after `hd` and the six-field package replacing the seven-field package, its binders, threshold dependencies, real closed-time range, `t.toNNReal`, and raw exponent are unchanged. |
@@ -8797,3 +8797,49 @@ conditional compatibility side node may define a genuine legacy six-field
 package and project it forward to the committed common `d <= 4` consumers;
 it cannot replace this all-dimensional route or construct the missing data
 from `PaperBoltzmannSolution`.
+
+### Conditional legacy six-field family projected to common consumers
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Lean packaging; no new paper assertion | `Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder` | Genuine legacy-native six-field input containing `MainEstimates`, error-one and truncated-correlation AE measurability, cumulant measurability, solution measurability, and exact unit mass.  It omits both the selected Maxwellian field and the all-dimensional remainder. |
+| Forward representation transport only | `Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder.toCommon` | Applies `MainEstimates.toRepresentationNeutral` and transports the other five fields definitionally.  It uses neither direction of the legacy/common remainder iff and constructs no legacy remainder. |
+| Equation (1.15), p. 6; equations (1.16), (1.18), p. 6; Definition 1.6/equation (1.30), p. 13; equations (1.32), (1.34), p. 14; positive Proposition 3.25/equations (3.14)--(3.19), pp. 33--34; Proposition 5.16, p. 49; Propositions 6.1--6.3/equations (6.1)--(6.5), p. 61; Steps 1--5, p. 62 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_legacyContextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four` | Conditional `2 <= d <= 4` positive wrapper.  It retains the global Maxwellian premise, legacy family and six fields, but has no `PaperBoltzmannSolution` or zero-time machinery. |
+| The preceding conditional remainder source plus the full closed map: Definitions 1.3, 1.4, 1.6 and equations (1.7)--(1.8), (1.11), (1.13), (1.15), (1.16), (1.18), (1.30), (1.32), (1.34), pp. 5--14; Proposition 3.25/equations (3.14)--(3.19), pp. 33--34; equation (5.23), p. 43; Proposition 5.16, p. 49; equation (5.70), p. 54; equations (5.74)--(5.80), p. 55; corrected route toward (5.81)--(5.82), p. 56; Propositions 6.1--6.3/equations (6.1)--(6.5), p. 61; Steps 1--5, p. 62 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_legacyContextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four` | Conditional closed wrapper retaining `PaperBoltzmannSolution`, the independent global bound, real `Icc`, canonical auxiliary override, and the exact raw conclusion. |
+
+The omitted common remainder is constructed only downstream of the legacy
+projection.  The equation-(1.15) Euclidean-unit-ball `Bol` norm, together
+with the exact cover derived in Lean from `hd4 : d <= 4` and only the
+equation-(6.2) second conjunct of the projected Proposition-6.1 estimate,
+produces the common `L1` remainder premise.  Equation (6.1) remains for the
+downstream Step-3 consumer.  No legacy remainder is constructed, and the
+legacy/common remainder iff is not used in either direction.
+
+The positive endpoint includes equation (3.17) and excludes the canonical
+zero route, equation (5.23), pages 54--56, and auxiliary `htrunc`.  The closed
+endpoint's zero branch uses equation (3.15), the initial-value clause of
+(3.16), and the zero-layer clause of (3.18), never (3.17); its positive branch
+still includes (3.17).  Its global bound is used both at selected times and,
+with `PaperBoltzmannSolution.initial_eq`, for the zero-time density cap.
+
+The source is frozen at SHA-256
+`1c4065dcc4aa66615cada550b3bcff0ee209d5e3c4785e25d3322a6d9d674cf5`
+(453 lines/24985 bytes/imports six/public nine/private zero).  All five former
+public declaration blocks remain byte-identical; the four new declarations
+are appended in the table's structure/projection/positive/closed order.  The
+unchanged all-dimensional legacy seven-field APIs remain the primary route
+outside `d <= 4`.
+
+The declarations construct no legacy family, six-field inhabitant, paper
+solution, global Maxwellian premise, legacy remainder, Formulae, or
+enumeration and define no common-to-legacy map.  They prove no equation-(1.30)
+subdivision, amplitude sign, global-from-selected converse, pointwise
+strengthening, representative change, dimension-five cover,
+aggregate-to-termwise result, printed (5.81), complete (5.82), full
+Proposition 5.18, `B0`, or Theorem 1.
+
+From clean predecessor `a3fa8ec...`, actual
+9,488/832/833/DAG 832-1776/5,274/7,427/English 16/links 16-11 projects only
+the registries to 5,278/7,431 in this exact-eight-path integration.
+`Boltzmann.lean` is unchanged, the index is empty, and no integrated Lean/full
+verification, staging, or commit occurs during dirty static integration.

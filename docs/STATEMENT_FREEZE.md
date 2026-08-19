@@ -10598,8 +10598,9 @@ The structure has exactly six fields: `mainEstimates`,
 upgrader takes this package followed by `hd4 : d <= 4`; it constructs only
 the omitted `remainderL1` field from the supplied terminal-layer
 `proposition61` proof at every selected context.  The common theorem obtains
-the exact equation-(1.15) lattice cover and reads only `h61.2`, equation
-(6.2).  Equation (6.1) is consumed later by the Step-3 assembly.
+the equation-(1.15) Euclidean-unit-ball `Bol` norm, derives the exact cover in
+Lean from `d <= 4`, and reads only `h61.2`, equation (6.2).  Equation (6.1) is
+consumed later by the Step-3 assembly.
 
 The conditional capstone's fixed binders are `d`, `L`, `T`, `beta`,
 `maxwellianA`, and `Cstar14`.  Its scalar hypotheses begin with `hd : 2 <= d`
@@ -10792,6 +10793,79 @@ From clean predecessor `b43e509...`, freeze actual-to-pending counts
 paths: the new source, `Boltzmann.lean`, both registries, and five English
 ledgers.  During dirty static integration the index is empty and no Lean/full
 verification, staging, or commit occurs.
+
+## Conditional legacy six-field projection and endpoints
+
+Freeze `Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean` at SHA-256
+`1c4065dcc4aa66615cada550b3bcff0ee209d5e3c4785e25d3322a6d9d674cf5`
+(453 lines, 24985 bytes, imports six, public nine, private zero).  The prior
+five declarations remain byte-identical.  Append the following four public
+declarations and registry entries in this exact source order:
+
+```lean
+Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder
+Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder.toCommon
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_legacyContextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_legacyContextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four
+```
+
+The structure has exactly six fields: `mainEstimates`,
+`errorOne_aemeasurable`, `truncatedCorrelation_aemeasurable`,
+`cumulant_measurable`, `solution_measurable`, and `solution_mass`.  It has no
+legacy `remainderL1`.  Its `.toCommon` theorem uses
+`MainEstimates.toRepresentationNeutral` and definitionally transports the
+other five fields.  Freeze that it invokes neither direction of
+`proposition61L1RemainderBoundAt_legacy_iff_common` and constructs no legacy
+remainder.
+
+Both wrapper signatures insert `(hd4 : d <= 4)` immediately after
+`(hd : 2 <= d)` and otherwise preserve the corresponding common-six consumer
+binders, dependencies, carriers, and conclusion.  The common downstream
+upgrader alone creates the omitted common remainder from the equation-(1.15)
+Euclidean-unit-ball `Bol` norm, the exact cover derived in Lean from the
+supplied dimension bound, and the equation-(6.2) second conjunct of projected
+Proposition 6.1.  Equation (6.1) stays with downstream Step 3.  Freeze that
+the old all-dimensional seven-field wrappers are unchanged and that there is
+no seven-to-six adapter.
+
+The positive wrapper retains `f0`, `f`, `originalFlow`, the global Maxwellian
+bound, epsilon/range proof, legacy family, exact six fields, `s`/log range,
+and `t : Ioc (0 : NNReal) T`.  It has no `PaperBoltzmannSolution`.  Its map is
+equations (1.15), (1.16), (1.18), page 6; Definition 1.6/equation (1.30), page
+13, with no subdivision proof; equations (1.32), (1.34), page 14; positive
+Proposition 3.25/equations (3.14)--(3.19), pages 33--34; Proposition 5.16,
+page 49; Propositions 6.1--6.3/equations (6.1)--(6.5), page 61; and Steps 1--5,
+page 62.  It includes (3.17) and has no zero route, equation (5.23),
+page-54--56 aggregate construction, or auxiliary truncation match.
+
+The closed wrapper retains the same fixed and threshold binders plus
+`PaperBoltzmannSolution`, real `Icc`, and `t.toNNReal`.  Its full inherited map
+is Definitions 1.3, 1.4, and 1.6 and equations (1.7)--(1.8), (1.11), (1.13),
+(1.15), (1.16), (1.18), (1.30), (1.32), (1.34), pages 5--14; positive
+Proposition 3.25/equations (3.14)--(3.19), pages 33--34; equation (5.23), page
+43; Proposition 5.16, page 49; equation (5.70), page 54; equations
+(5.74)--(5.80), page 55; the corrected route toward (5.81)--(5.82), page 56;
+Propositions 6.1--6.3/equations (6.1)--(6.5), page 61; and Steps 1--5, page
+62.  Its auxiliary zero branch consumes (3.15), the initial-value clause of
+(3.16), and the zero-layer clause of (3.18), never (3.17); its positive branch
+still contains (3.17).  Its truncation match is auxiliary-only.
+
+Freeze that the same global premise has two non-reversed uses in the closed
+route: the selected-time field and, together with
+`PaperBoltzmannSolution.initial_eq`, the zero-time initial-density cap.  The
+new declarations construct no family, six-field inhabitant, paper solution,
+global bound, legacy remainder, Formulae, or enumeration; define no
+common-to-legacy map; and prove no equation-(1.30) subdivision,
+all-dimensional six-field result, cover above dimension four, pointwise
+strengthening, representative change, aggregate-to-termwise inference,
+printed (5.81), complete (5.82), full Proposition 5.18, `B0`, or Theorem 1.
+
+From clean predecessor `a3fa8ec...`, freeze actual-to-pending counts
+9,488/832/833/DAG 832-1776/5,274/7,427/English 16/links 16-11 to
+9,488/832/833/DAG 832-1776/5,278/7,431/English 16/links 16-11 in exactly eight
+paths: the source, both registries, and five English ledgers.  `Boltzmann.lean`
+is unchanged.  During dirty static integration the index is empty and no
+integrated Lean/full verification, staging, or commit occurs.
 
 ## Freeze protocol
 

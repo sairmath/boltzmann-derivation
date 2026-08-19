@@ -11852,9 +11852,9 @@ compatibility work.
 The all-dimensional seven-field capstone remains unchanged.  The new public
 theorem
 `Boltzmann.Estimates.commonProposition61L1RemainderBoundAt_of_dimension_le_four`
-assumes `d <= 4` and `CommonProposition61At ctx ell`.  It obtains the printed
-Euclidean lattice-ball cover from
-`latticeBallsCover_iff_dimension_le_four`, applies the signed
+assumes `d <= 4` and `CommonProposition61At ctx ell`.  It uses the
+equation-(1.15) Euclidean-unit-ball `Bol` norm, derives the exact cover in
+Lean through `latticeBallsCover_iff_dimension_le_four`, applies the signed
 `Bol`-to-`L1` conversion, and reads only equation (6.2), the second conjunct
 of Proposition 6.1.  Equation (6.1) is consumed later by Step 3, not by this
 constructor.
@@ -11924,12 +11924,13 @@ The six fields are neutral main estimates, error-one AE measurability,
 truncated-correlation AE measurability, cumulant measurability, solution
 measurability, and exact unit solution mass.
 
-The six-to-seven upgrader still constructs only `remainderL1`: it derives the
-equation-(1.15) lattice cover from `d <= 4` and reads equation (6.2) from the
-supplied neutral Proposition-6.1 estimate.  The global Maxwellian bound is
-then used only to restore the selected-positive-time field.  Unlike the
-closed endpoint, this route does not use the paper initial equality to obtain
-a zero-time density cap and constructs no auxiliary truncation match.
+The six-to-seven upgrader still constructs only `remainderL1`: it uses the
+equation-(1.15) Euclidean-unit-ball `Bol` norm, derives the exact cover in
+Lean from `d <= 4`, and reads equation (6.2) from the supplied neutral
+Proposition-6.1 estimate.  The global Maxwellian bound is then used only to
+restore the selected-positive-time field.  Unlike the closed endpoint, this
+route does not use the paper initial equality to obtain a zero-time density
+cap and constructs no auxiliary truncation match.
 
 The positive source map is equations (1.15), (1.16), and (1.18), page 6;
 Definition 1.6 and the supplied `tau = t / L` identity from equation (1.30),
@@ -12046,3 +12047,71 @@ exact-nine-path dirty static integration projects
 9,488/832/833/DAG 832-1776/5,274/7,427/English 16/links 16-11.  The index is
 empty; no Lean/full verification, staging, or commit occurs during static
 integration.
+
+## 2026-08-19: conditional legacy six-field projection to common endpoints
+
+`Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean` now also exposes the
+conditional legacy-native six-field package
+`Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder`,
+its forward `.toCommon` projection, and positive/closed wrappers whose names
+end in
+`_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four`.
+The source is frozen at SHA-256
+`1c4065dcc4aa66615cada550b3bcff0ee209d5e3c4785e25d3322a6d9d674cf5`
+(453 lines, 24985 bytes, six imports, nine public declarations, no private
+declaration).  The former code region, including all five old public
+declarations, is byte-identical at SHA-256
+`35eb382c7476f1a04f35051d6839ea517d1099cfdf550865d8e45325cf9ff458`.
+
+The new record contains exactly six supplied legacy fields: `MainEstimates`,
+error-one and truncated-correlation AE measurability, cumulant measurability,
+solution measurability, and exact unit mass.  It omits the legacy remainder
+instead of asking callers first to inhabit the seven-field package.  Its
+`.toCommon` theorem applies `MainEstimates.toRepresentationNeutral` and
+transports the other five fields definitionally.  It uses no direction of
+`proposition61L1RemainderBoundAt_legacy_iff_common` and constructs no legacy
+remainder.
+
+Both wrappers retain `hd : 2 <= d` followed immediately by `hd4 : d <= 4`.
+The common downstream upgrader alone constructs the omitted common remainder:
+the equation-(1.15) Euclidean-unit-ball `Bol` norm, page 6, together with the
+exact cover derived in Lean from `d <= 4` and only the second conjunct of
+Proposition 6.1/equation (6.2), page 61, turns the projected common main
+estimates into `CommonProposition61L1RemainderBoundAt`.  Equation (6.1)
+remains for the downstream Step-3 consumer.  This proves no cover in dimension
+five or above and does not replace the unchanged all-dimensional legacy
+seven-field endpoints.
+
+The positive wrapper has no `PaperBoltzmannSolution`, zero-time route,
+equation (5.23), page-54--56 aggregate chain, or auxiliary truncation match.
+Its full positive map is equations (1.15), (1.16), (1.18), page 6; Definition
+1.6/equation (1.30), page 13, only through the supplied width identity;
+equations (1.32), (1.34), page 14; positive Proposition 3.25/equations
+(3.14)--(3.19), pages 33--34, including (3.17); Proposition 5.16, page 49;
+Propositions 6.1--6.3/equations (6.1)--(6.5), page 61; and Steps 1--5, page
+62.  Its global equation-(1.16) premise is consumed only at selected positive
+times.
+
+The closed wrapper additionally retains `PaperBoltzmannSolution`, real
+`Icc`, `t.toNNReal`, and the full closed map on pages 5--6, 13--14, 33--34,
+43, 49, 54--56, and 61--62.  Its auxiliary zero route uses equation (3.15),
+the initial-value clause of (3.16), and the zero-layer clause of (3.18), never
+(3.17); its positive branch still includes (3.17).  The same global bound is
+used for the selected field and, with `PaperBoltzmannSolution.initial_eq`,
+the zero-time initial-density cap.  The truncation match remains auxiliary.
+
+These are Lean-derived, one-way compatibility declarations.  They construct
+no family, six-field inhabitant, paper solution, global bound, legacy
+remainder, Formulae, or enumeration; define no common-to-legacy map; and prove
+no subdivision, all-dimensional six-field result, high-dimensional cover,
+pointwise strengthening, representative change, aggregate-to-termwise
+inference, printed (5.81), complete (5.82), full Proposition 5.18, `B0`, or
+Theorem 1.  Constructing either family or its six fields from
+`PaperBoltzmannSolution` remains blocked.
+
+Clean predecessor `a3fa8ec...` has actual
+9,488/832/833/DAG 832-1776/5,274/7,427/English 16/links 16-11.  This pending
+exact-eight-path dirty static integration changes only the registries to
+5,278/7,431; `Boltzmann.lean`, module/trust counts, and the DAG are unchanged.
+The index is empty, and no integrated Lean/full verification, staging, or
+commit occurs during static integration.

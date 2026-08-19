@@ -5,7 +5,7 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## 0. Current superseding update (2026-08-18)
+## 0. Current superseding update (2026-08-19)
 
 This section supersedes every later checkpoint description.  Sections 0A and
 1--9 remain historical records.  Section 2 remains binding, and Section 10
@@ -13,6 +13,97 @@ remains the checkpoint workflow with the actual module path substituted for
 its older example.
 
 ### Current checkpoint and verification status
+
+Checkpoint 20 is an exact-eight-path verified integration from clean verified
+predecessor `a3fa8ec8ffdedb889a64bf9fc1247be911efeed2`.  Its scope is exactly
+the modified legacy/common bridge source, both declaration registries, and
+five English ledgers; `Boltzmann.lean` is unchanged.  The root-owned unique
+full verification on this exact staged index passed with 9,488 build jobs,
+832 umbrella modules, 833 trust files, an 832-module/1,776-internal-edge DAG,
+5,278 axiom declarations using only `Classical.choice`, `Quot.sound`, and
+`propext`, 7,431 blueprint declarations, English 16, and links 16 files/11
+local links.  Gate 9 performed the expected skip because
+`Boltzmann/Examples.lean` is absent, and generated- and dependency-file gate
+10 was clean.
+
+Before integration, the frozen source passed strict trust-zero,
+warnings-as-errors, auto-implicit-off compilation, its focused target,
+external API and allowed-trio checks, the unchanged 832-module/1776-edge
+dependency/layer audit, old-code byte comparison, and file hygiene.  An
+independent final-byte review passed.  The source is frozen at SHA-256
+`1c4065dcc4aa66615cada550b3bcff0ee209d5e3c4785e25d3322a6d9d674cf5`
+(453 lines, 24985 bytes, six imports, nine public declarations, no private
+declaration).  The complete former code region, including all five checkpoint
+19 declarations, is byte-identical at SHA-256
+`35eb382c7476f1a04f35051d6839ea517d1099cfdf550865d8e45325cf9ff458`.
+On the complete exact-eight dirty tree, the permitted non-Lean static checks
+passed: generated umbrella 832, trust files 833, dependency/layer DAG 832
+modules and 1776 internal edges, axiom-registry count 5278, blueprint count
+7431, English 16, documentation links 16 files/11 local links, plus scope,
+diff, EOF, UTF-8, and NUL hygiene.  The staged integration and unique full
+verification were root-owned; commit remains a later root-owned operation.
+After the unique full run, only this handoff was actualized and restaged; no
+Lean or full verification was rerun.  Only the permitted post-actualization
+umbrella, English, and documentation-link checks were rerun, and all three
+passed.
+
+#### Conditional legacy six-field positive and closed endpoints
+
+The four appended public declarations, in source and registry order, are:
+
+1. `Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder`;
+2. `Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder.toCommon`;
+3. `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_legacyContextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four`;
+4. `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_legacyContextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four`.
+
+The genuine legacy six-field record contains `MainEstimates`, error-one and
+truncated-correlation AE measurability, cumulant measurability, solution
+measurability, and exact unit mass.  It omits the remainder instead of first
+requiring the seven-field package.  Its forward common projection uses
+`MainEstimates.toRepresentationNeutral` and transports the other five fields
+definitionally.  It calls neither direction of the legacy/common remainder
+iff and constructs no legacy remainder.
+
+Both wrappers retain `hd : 2 <= d` followed by `hd4 : d <= 4`.  Only the
+common downstream upgrader constructs the omitted common remainder: the
+equation-(1.15) Euclidean-unit-ball `Bol` norm, printed page 6, is combined
+with the exact cover derived in Lean from `d <= 4` and the second conjunct of
+Proposition 6.1/equation (6.2), printed page 61.  Equation (6.1) remains for
+downstream Step 3.  The existing legacy seven-field wrappers remain unchanged
+and all-dimensional.
+
+The positive endpoint keeps the global equation-(1.16) bound, legacy family,
+six fields, epsilon/threshold order, particle/log range, `Ioc` time, and raw
+exponent but has no `PaperBoltzmannSolution`.  Its map is equations (1.15),
+(1.16), (1.18), page 6; Definition 1.6/equation (1.30), page 13, with no
+subdivision proof; equations (1.32), (1.34), page 14; positive Proposition
+3.25/equations (3.14)--(3.19), pages 33--34; Proposition 5.16, page 49;
+Propositions 6.1--6.3/equations (6.1)--(6.5), page 61; and Steps 1--5, page
+62.  It includes (3.17) and has no canonical zero route, equation (5.23),
+page-54--56 aggregate chain, or auxiliary truncation match.
+
+The closed endpoint also keeps `PaperBoltzmannSolution`, real `Icc`,
+`t.toNNReal`, and the complete pages-5--6/13--14/33--34/43/49/54--56/61--62
+map.  Its auxiliary zero route uses (3.15), the initial-value clause of
+(3.16), and the zero-layer clause of (3.18), never (3.17); its positive branch
+still includes (3.17).  Its global premise supplies the selected-time field
+and, with `PaperBoltzmannSolution.initial_eq`, the zero-time density cap.  The
+truncation match remains auxiliary-only.
+
+The declarations are one-way Lean packaging.  They construct no family,
+six-field inhabitant, paper solution, global bound, legacy remainder,
+Formulae, or enumeration; define no common-to-legacy map; and prove no
+subdivision, all-dimensional six-field result, cover in dimension five or
+above, pointwise strengthening, representative change, aggregate-to-termwise
+result, printed (5.81), complete (5.82), full Proposition 5.18, `B0`, or
+Theorem 1.  Constructing the supplied family or six analytic fields from
+`PaperBoltzmannSolution` remains blocked.
+
+The verified exact-eight staged index has actual counts
+9,488/832/833/DAG 832-1776/5,278/7,431/English 16/links 16-11.  Relative to
+the clean predecessor, only the two registry counts changed.
+
+### Superseded checkpoint 19 record
 
 Checkpoint 19 is an exact-nine-path verified integration from clean verified
 predecessor `b43e50943fbd9b49a3b0805849819e440f065604`.  Its scope is
@@ -220,10 +311,11 @@ SHA-256
 one private declaration).  Its former definition and three theorem blocks
 are byte-identical.  The new public theorem
 `commonProposition61L1RemainderBoundAt_of_dimension_le_four` assumes
-`d <= 4`, obtains the exact Euclidean lattice-ball cover of equation (1.15),
-and converts equation (6.2), the second conjunct of the supplied common
-Proposition-6.1 proof, into the exact common `L1` remainder premise.  It does
-not consume equation (6.1); Step 3 consumes that identity later.
+`d <= 4`, uses the equation-(1.15) Euclidean-unit-ball `Bol` norm, derives the
+exact cover in Lean from the dimension bound, and converts equation (6.2), the
+second conjunct of the supplied common Proposition-6.1 proof, into the exact
+common `L1` remainder premise.  It does not consume equation (6.1); Step 3
+consumes that identity later.
 
 `Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean` is
 frozen at SHA-256
