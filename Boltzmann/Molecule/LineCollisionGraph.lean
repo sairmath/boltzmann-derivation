@@ -1,4 +1,5 @@
 import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
+import Boltzmann.Molecule.ComponentRestrictionDeletedClusters
 import Boltzmann.Molecule.DeletedClusterGraphComponents
 
 /-!
@@ -3099,6 +3100,169 @@ theorem card_cCollisionComponent_le (M : RawIncidence)
   have hle := Fintype.card_le_of_surjective _
     (M.surjective_cCollisionComponentSource hpath htop hbottom)
   rwa [Fintype.card_sum, Fintype.card_coe] at hle
+
+
+/-! ## The C-skeleton bond multigraph -/
+
+/-- **The bond multigraph of the `C`-skeleton.**
+
+Vertices are the collisions, edges are the `C`-skeleton bonds, and a bond joins
+the two collisions in its endpoint slots. -/
+noncomputable def cSkeletonBondMultigraph (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) :
+    FiniteUndirectedMultigraph M.CAtom (M.CSkeletonBond hpath) where
+  endpoints := fun bond => Sym2.mk (M.cSkeletonBondLowerCAtom hpath bond)
+    (M.cSkeletonBondUpperCAtom hpath bond)
+
+theorem mem_cSkeletonEndpoints_lowerCAtom (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (bond : M.CSkeletonBond hpath) :
+    M.cSkeletonBondLowerCAtom hpath bond ∈
+      M.cSkeletonEndpoints hpath bond.1 := by
+  rw [M.mem_cSkeletonEndpoints]
+  exact Or.inl ((M.mem_cAtomsAtEdgeSide _ _ _).mp
+    (M.cSkeletonBondLowerCAtom_mem hpath bond))
+
+theorem mem_cSkeletonEndpoints_upperCAtom (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (bond : M.CSkeletonBond hpath) :
+    M.cSkeletonBondUpperCAtom hpath bond ∈
+      M.cSkeletonEndpoints hpath bond.1 := by
+  rw [M.mem_cSkeletonEndpoints]
+  exact Or.inr ((M.mem_cAtomsAtEdgeSide _ _ _).mp
+    (M.cSkeletonBondUpperCAtom_mem hpath bond))
+
+/-- **Adjacency in the bond multigraph keeps the cluster.** -/
+theorem cSkeletonClusterOf_eq_of_adjacent (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {a b : M.CAtom}
+    (hadj : (M.cSkeletonBondMultigraph hpath).Adjacent a b) :
+    cSkeletonClusterOf hpath a = cSkeletonClusterOf hpath b := by
+  obtain ⟨bond, hconnects⟩ := hadj
+  have hpair := Sym2.eq_iff.mp
+    (show Sym2.mk (M.cSkeletonBondLowerCAtom hpath bond)
+        (M.cSkeletonBondUpperCAtom hpath bond) = Sym2.mk a b from hconnects)
+  have hlower := M.mem_cSkeletonEndpoints_lowerCAtom hpath bond
+  have hupper := M.mem_cSkeletonEndpoints_upperCAtom hpath bond
+  rcases hpair with ⟨h₁, h₂⟩ | ⟨h₁, h₂⟩
+  · rw [← h₁, ← h₂]
+    exact cSkeletonClusterOf_eq_of_mem_endpoints hpath _ hlower hupper
+  · rw [← h₁, ← h₂]
+    exact cSkeletonClusterOf_eq_of_mem_endpoints hpath _ hupper hlower
+
+/-- **The `C`-skeleton adjacency is adjacency in the bond multigraph.** -/
+theorem adjacent_of_cSkeletonAdjacent (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {a b : M.CAtom}
+    (hadj : M.CSkeletonAdjacent hpath a b) :
+    (M.cSkeletonBondMultigraph hpath).Adjacent a b := by
+  obtain ⟨hne, bond, ha, hb⟩ := hadj
+  rw [M.mem_cSkeletonEndpoints] at ha hb
+  refine ⟨bond, ?_⟩
+  show Sym2.mk (M.cSkeletonBondLowerCAtom hpath bond)
+    (M.cSkeletonBondUpperCAtom hpath bond) = Sym2.mk a b
+  rcases ha with ha | ha <;> rcases hb with hb | hb
+  · exact absurd (((M.eq_cSkeletonBondLowerCAtom_of_mem hpath bond a
+      ((M.mem_cAtomsAtEdgeSide _ _ a).mpr ha)).trans
+      (M.eq_cSkeletonBondLowerCAtom_of_mem hpath bond b
+        ((M.mem_cAtomsAtEdgeSide _ _ b).mpr hb)).symm)) hne
+  · rw [← M.eq_cSkeletonBondLowerCAtom_of_mem hpath bond a
+      ((M.mem_cAtomsAtEdgeSide _ _ a).mpr ha),
+      ← M.eq_cSkeletonBondUpperCAtom_of_mem hpath bond b
+      ((M.mem_cAtomsAtEdgeSide _ _ b).mpr hb)]
+  · rw [← M.eq_cSkeletonBondUpperCAtom_of_mem hpath bond a
+      ((M.mem_cAtomsAtEdgeSide _ _ a).mpr ha),
+      ← M.eq_cSkeletonBondLowerCAtom_of_mem hpath bond b
+      ((M.mem_cAtomsAtEdgeSide _ _ b).mpr hb)]
+    exact Sym2.eq_swap
+  · exact absurd (((M.eq_cSkeletonBondUpperCAtom_of_mem hpath bond a
+      ((M.mem_cAtomsAtEdgeSide _ _ a).mpr ha)).trans
+      (M.eq_cSkeletonBondUpperCAtom_of_mem hpath bond b
+        ((M.mem_cAtomsAtEdgeSide _ _ b).mpr hb)).symm)) hne
+
+
+/-- **The bond multigraph's components are the `C`-skeleton clusters.** -/
+theorem cSkeletonBondMultigraph_componentOf_eq_iff (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (a b : M.CAtom) :
+    (M.cSkeletonBondMultigraph hpath).componentOf a =
+        (M.cSkeletonBondMultigraph hpath).componentOf b ↔
+      cSkeletonClusterOf hpath a = cSkeletonClusterOf hpath b := by
+  rw [(M.cSkeletonBondMultigraph hpath).componentOf_eq_iff,
+    cSkeletonClusterOf_eq_iff]
+  constructor
+  · intro hsame
+    induction hsame with
+    | rel x y hadj =>
+        rw [← cSkeletonClusterOf_eq_iff]
+        exact M.cSkeletonClusterOf_eq_of_adjacent hpath hadj
+    | refl x => exact Relation.EqvGen.refl x
+    | symm x y _ ih => exact Relation.EqvGen.symm _ _ ih
+    | trans x y z _ _ ih₁ ih₂ => exact Relation.EqvGen.trans _ _ _ ih₁ ih₂
+  · intro hsame
+    induction hsame with
+    | rel x y hadj =>
+        exact Relation.EqvGen.rel _ _ (M.adjacent_of_cSkeletonAdjacent hpath hadj)
+    | refl x => exact Relation.EqvGen.refl x
+    | symm x y _ ih => exact Relation.EqvGen.symm _ _ ih
+    | trans x y z _ _ ih₁ ih₂ => exact Relation.EqvGen.trans _ _ _ ih₁ ih₂
+
+/-- **The bond multigraph has exactly as many components as there are
+clusters.** -/
+theorem card_cSkeletonBondMultigraph_component (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) :
+    Fintype.card (M.cSkeletonBondMultigraph hpath).Component =
+      Fintype.card (M.CSkeletonCluster hpath) := by
+  classical
+  refine le_antisymm ?_ ?_
+  · refine Fintype.card_le_of_surjective
+      (fun cluster => (M.cSkeletonBondMultigraph hpath).componentOf
+        (Quotient.out cluster)) ?_
+    intro component
+    refine ⟨cSkeletonClusterOf hpath (Quotient.out component), ?_⟩
+    show (M.cSkeletonBondMultigraph hpath).componentOf (Quotient.out
+      (cSkeletonClusterOf hpath (Quotient.out component))) = component
+    rw [(M.cSkeletonBondMultigraph_componentOf_eq_iff hpath _ _).mpr
+      (Quotient.out_eq _)]
+    exact Quotient.out_eq component
+  · refine Fintype.card_le_of_surjective
+      (fun component => cSkeletonClusterOf hpath (Quotient.out component)) ?_
+    intro cluster
+    refine ⟨(M.cSkeletonBondMultigraph hpath).componentOf
+      (Quotient.out cluster), ?_⟩
+    show cSkeletonClusterOf hpath (Quotient.out
+      ((M.cSkeletonBondMultigraph hpath).componentOf
+        (Quotient.out cluster))) = cluster
+    have hout : (M.cSkeletonBondMultigraph hpath).componentOf
+        (Quotient.out ((M.cSkeletonBondMultigraph hpath).componentOf
+          (Quotient.out cluster))) =
+        (M.cSkeletonBondMultigraph hpath).componentOf (Quotient.out cluster) :=
+      Quotient.out_eq _
+    rw [(M.cSkeletonBondMultigraph_componentOf_eq_iff hpath _ _).mp hout]
+    exact Quotient.out_eq cluster
+
+
+/-- **The rank comparison.**
+
+The circuit rank of the collision-only line graph is at most that of the
+`C`-skeleton bond multigraph.
+
+The two ingredients are the sharpened counting inequality and the bound on the
+line graph's component count; the collision-free lines appear on opposite sides
+of the two and cancel. -/
+theorem circuitRank_cCollision_le_cSkeletonBond (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    (M.cCollisionLineGraph hbottom).circuitRank ≤
+      (M.cSkeletonBondMultigraph hpath).circuitRank := by
+  classical
+  have hcount : (2 * Fintype.card M.CAtom + M.collisionFreeLines.card : ℤ) ≤
+      (Fintype.card (M.CSkeletonBond hpath) : ℤ) +
+        (Fintype.card M.Line : ℤ) := by
+    exact_mod_cast
+      M.two_mul_card_cAtom_add_card_collisionFreeLines_le hpath htop hbottom
+  have hcomp : (Fintype.card (M.cCollisionLineGraph hbottom).Component : ℤ) ≤
+      (Fintype.card (M.CSkeletonCluster hpath) : ℤ) +
+        (M.collisionFreeLines.card : ℤ) := by
+    exact_mod_cast M.card_cCollisionComponent_le hpath htop hbottom
+  simp only [FiniteUndirectedMultigraph.circuitRank,
+    M.card_cSkeletonBondMultigraph_component hpath]
+  omega
 
 end RawIncidence
 

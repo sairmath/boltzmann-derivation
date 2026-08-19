@@ -22265,3 +22265,36 @@ components, is not done.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## The rank comparison
+
+```text
+  rank(collision-only line graph) <= rank(C-skeleton bond multigraph).
+```
+
+The bond multigraph had to be built: the development carries the `C`-skeleton
+clusters as a quotient and the two boundary collisions of a bond as functions,
+but not the graph itself.  Its adjacency and the `C`-skeleton adjacency agree --
+one direction reads the endpoints off the slots, the other uses that a collision
+in a slot *is* the selected endpoint -- so its components are the clusters, and
+the two counts agree.
+
+The comparison is then arithmetic: the sharpened counting inequality and the
+bound on the line graph's component count carry the collision-free lines on
+opposite sides, and they cancel.
+
+This is the comparison that the collision bound has been waiting for since the
+raw version was proved, now in `C`-skeleton terms.
+
+### Scope
+
+The rank on the right is that of the *global* `C`-skeleton bond multigraph.  It
+is Definition 3.13's shape, but the development's recollision number is the
+circuit rank of the *per-layer, per-cluster* bond multigraph.  Relating the two
+still needs the layer restriction and the cluster restriction; circuit rank is
+additive over components and the components here are the clusters, so the
+cluster half is within reach, but neither is written.
+
+Nothing here bounds anything: both ranks are unbounded.  Nothing claims
+Proposition 7.2 or any part of it, and everything over `MainEstimateContext`
+remains vacuous.

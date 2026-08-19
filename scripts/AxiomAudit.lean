@@ -5900,3 +5900,11 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.componentOf_lineOfAtom_congr_cCollision
 #print axioms Boltzmann.Molecule.RawIncidence.surjective_cCollisionComponentSource
 #print axioms Boltzmann.Molecule.RawIncidence.card_cCollisionComponent_le
+#print axioms Boltzmann.Molecule.RawIncidence.cSkeletonBondMultigraph
+#print axioms Boltzmann.Molecule.RawIncidence.mem_cSkeletonEndpoints_lowerCAtom
+#print axioms Boltzmann.Molecule.RawIncidence.mem_cSkeletonEndpoints_upperCAtom
+#print axioms Boltzmann.Molecule.RawIncidence.cSkeletonClusterOf_eq_of_adjacent
+#print axioms Boltzmann.Molecule.RawIncidence.adjacent_of_cSkeletonAdjacent
+#print axioms Boltzmann.Molecule.RawIncidence.cSkeletonBondMultigraph_componentOf_eq_iff
+#print axioms Boltzmann.Molecule.RawIncidence.card_cSkeletonBondMultigraph_component
+#print axioms Boltzmann.Molecule.RawIncidence.circuitRank_cCollision_le_cSkeletonBond
