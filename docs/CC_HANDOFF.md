@@ -14,6 +14,105 @@ its older example.
 
 ### Current checkpoint and verification status
 
+Checkpoint 19 is an exact-nine-path verified integration from clean verified
+predecessor `b43e50943fbd9b49a3b0805849819e440f065604`.  Its scope is
+exactly the new legacy/common bridge source, generated umbrella, both
+declaration registries, and five English ledgers.  The root-owned unique full
+verification on this exact staged index passed with 9,488 build jobs, 832
+umbrella modules, 833 trust files, an 832-module/1,776-internal-edge DAG,
+5,274 axiom declarations using only `Classical.choice`, `Quot.sound`, and
+`propext`, 7,427 blueprint declarations, English 16, and links 16 files/11
+local links.  Gate 9 performed the expected skip because
+`Boltzmann/Examples.lean` is absent, and generated- and dependency-file gate
+10 was clean.
+
+Before integration, the frozen source passed strict trust-zero,
+warnings-as-errors, auto-implicit-off compilation, its focused target,
+external API and allowed-trio checks, dependency/layer and hygiene checks,
+plus independent final-byte review.  It is frozen at SHA-256
+`d7d80315f05becbdde369e8278d4d50774f5ee6626a8945715d2f883109d23e8`
+(270 lines, 14556 bytes, six lexical imports, five public declarations, and
+no private declaration).  On the complete exact-nine dirty tree, the
+permitted non-Lean static checks passed: generated umbrella 832, trust files
+833, dependency/layer DAG 832 modules and 1776 internal edges, axiom-registry
+count 5274, blueprint count 7427, English 16, documentation links 16 files/11
+local links, plus scope, diff, EOF, UTF-8, and NUL hygiene.  The staged
+integration and unique full verification were root-owned; commit remains a
+later root-owned operation.  After the unique full run, only this handoff was
+actualized and restaged; no Lean or full verification was rerun.  Only the
+permitted post-actualization umbrella, English, and documentation-link checks
+were rerun, and all three passed.
+
+#### Genuine legacy seven-field projection to positive and closed endpoints
+
+The new owner is
+`Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean`.  Its public API, in
+source and registry order, is:
+
+1. `Boltzmann.Main.PositiveTimeContextFamily.toCommon`;
+2. `Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellian`;
+3. `Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellian.toCommon`;
+4. `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_legacyContextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian`;
+5. `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_legacyContextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian`.
+
+The family projection forgets only the supplied dependent legacy enumeration
+payload through `(mainEstimateContextEquivCommonLegacy ...).1` and transports
+all eleven common-family fields.  The legacy-native reduced package has
+exactly seven fields: `MainEstimates`, error-one and truncated-correlation AE
+measurability, cumulant measurability, the explicit all-dimensional legacy
+remainder, solution measurability, and exact unit mass.  It does not require
+`fA_measurable`, pointwise `solution_ne_top`, or selected-context
+`maxwellian_bound`.  There is deliberately no old-ten-field-to-seven adapter.
+The seven-field projection uses `MainEstimates.toRepresentationNeutral` and
+the legacy/common remainder iff only in its `.1`, legacy-to-common direction;
+there is no common-to-legacy operation.
+
+The positive wrapper retains the independent global equation-(1.16) bound,
+legacy family, seven fields, threshold/epsilon order, particle/log range,
+`Ioc` time, and raw exponent, but needs no `PaperBoltzmannSolution`, canonical
+zero route, equation (5.23), page-54--56 aggregate chain, or auxiliary
+truncation match.  Its map is equations (1.16), (1.18), page 6; Definition
+1.6/equation (1.30), page 13, only as a supplied width identity; equations
+(1.32), (1.34), page 14; positive Proposition 3.25/all equations
+(3.14)--(3.19), pages 33--34; Proposition 5.16, page 49; Propositions
+6.1--6.3/equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.  It
+includes positive equation (3.17).  Since the remainder is supplied, it uses
+neither equation (1.15) nor a `d <= 4` premise.  Its global bound is consumed
+only at selected positive times.
+
+The closed wrapper retains `PaperBoltzmannSolution`, the same global bound,
+legacy family and seven fields, real `Icc`, `t.toNNReal`, and the raw exponent.
+Its complete map is Definition 1.3/equations (1.7)--(1.8), (1.11), page 5;
+Definition 1.4/equations (1.13), (1.16), (1.18), page 6; Definition
+1.6/equation (1.30), page 13; equations (1.32), (1.34), page 14; positive
+Proposition 3.25/equations (3.14)--(3.19), pages 33--34; equation (5.23),
+page 43; Proposition 5.16, page 49; equation (5.70), page 54; equations
+(5.74)--(5.80), page 55; the corrected route toward (5.81)--(5.82), page 56;
+Propositions 6.1--6.3/equations (6.1)--(6.5), page 61; and Steps 1--5, page
+62.  The auxiliary zero route uses equation (3.15), the initial-value clause
+of (3.16), and the zero-layer clause of (3.18), never (3.17); its positive
+branch still includes (3.17).  The same global bound restores the selected
+field and, together with `PaperBoltzmannSolution.initial_eq`, yields the
+zero-time initial-density cap.  The truncation match is auxiliary-only.
+
+All five declarations are Lean-derived forward packaging.  They construct
+no family, seven-field inhabitant, paper solution, global bound, remainder,
+Formulae, or enumeration and prove no subdivision, amplitude sign,
+global-from-selected converse, pointwise strengthening, representative
+change, aggregate-to-termwise result, printed (5.81), complete (5.82), full
+Proposition 5.18, `B0`, or Theorem 1.  A possible next compatibility side
+node is a genuine legacy six-field package projected forward to the committed
+common `d <= 4` endpoints; it is conditional and cannot replace this
+all-dimensional route.  Constructing the family or analytic fields from
+`PaperBoltzmannSolution` remains blocked.
+
+The clean predecessor has actual counts
+9,487/831/832/DAG 831-1770/5,269/7,422/English 16/links 16-11.  The verified
+exact-nine tree has actual counts
+9,488/832/833/DAG 832-1776/5,274/7,427/English 16/links 16-11.
+
+### Superseded checkpoint 18 record
+
 Checkpoint 18 is an exact-eight-path verified integration from clean verified
 predecessor `1ef35f36387e0cf60d1e3edfef1b968515a3d3f8`.  Its scope is exactly the
 modified global-Maxwellian reduction source, both declaration registries, and

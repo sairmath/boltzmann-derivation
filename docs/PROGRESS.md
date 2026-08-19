@@ -20131,3 +20131,80 @@ verification, staging, or commit occurs during static integration.  The next
 safe compatibility node is a one-way legacy-family-to-common projection with
 genuine reduced legacy packages; constructing the family or six fields from
 the paper solution remains blocked.
+
+## 2026-08-18: project a genuine legacy seven-field family to both common endpoints
+
+Added the new compatibility leaf
+`Boltzmann/Main/PositiveTimeLegacyCommonBridge.lean`, frozen at SHA-256
+`d7d80315f05becbdde369e8278d4d50774f5ee6626a8945715d2f883109d23e8`
+(270 lines, 14556 bytes, six imports, five public declarations, no private
+declaration).  Its declarations are, in source order:
+
+- `Boltzmann.Main.PositiveTimeContextFamily.toCommon`;
+- `Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellian`;
+- `Boltzmann.Main.PositiveTimeCoreAnalyticInputsWithoutMaxwellian.toCommon`;
+- `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_legacyContextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian`;
+- `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_legacyContextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellian`.
+
+The family projection uses the lossless legacy/common context equivalence
+only in its `.1` direction and transports all eleven common-family fields.
+The analytic structure is a genuine legacy-native seven-field input, not a
+view of the old ten-field record.  It contains `MainEstimates`, error-one and
+truncated-correlation AE measurability, cumulant measurability, the explicit
+all-dimensional legacy remainder, solution measurability, and exact unit
+mass.  It has no `fA_measurable`, pointwise `solution_ne_top`, or selected
+Maxwellian field.  No old-ten-field adapter is registered.
+
+The analytic projection sends `MainEstimates` through
+`toRepresentationNeutral` and the remainder iff through `.1`; the other five
+fields transport definitionally.  This is one-way legacy-to-common
+repackaging, with no enumeration extension or common-to-legacy operation.
+
+Both consumers are included in the same owner because they share the entire
+projection surface and add no distinct dependency edge.  The positive
+consumer is not redundant with the closed one: it retains the independent
+global equation-(1.16) bound and genuine seven fields but needs no
+`PaperBoltzmannSolution`, canonical override, zero-time density bridge, or
+auxiliary `htrunc`.  It ranges over `t : Ioc (0 : NNReal) T`.  Its map is
+equations (1.16), (1.18), page 6; Definition 1.6/equation (1.30), page 13, as
+a supplied width equality without a subdivision proof; equations (1.32),
+(1.34), page 14; positive Proposition 3.25/all equations (3.14)--(3.19),
+pages 33--34; Proposition 5.16, page 49; Propositions 6.1--6.3/equations
+(6.1)--(6.5), page 61; and Steps 1--5, page 62.  The explicit remainder
+means this route has no equation-(1.15) or `d <= 4` dependency.  It includes
+positive equation (3.17) and excludes the zero route, equation (5.23),
+page-54--56 aggregate chain, and truncation match.
+
+The closed consumer retains `PaperBoltzmannSolution`, the global bound,
+legacy family and seven fields, real `Icc`, `t.toNNReal`, and the exact raw
+exponent.  Its complete map remains Definitions 1.3, 1.4, 1.6 and equations
+(1.7)--(1.8), (1.11), (1.13), (1.16), (1.18), (1.30), (1.32), (1.34), pages
+5--14; positive Proposition 3.25/equations (3.14)--(3.19), pages 33--34;
+equation (5.23), page 43; Proposition 5.16, page 49; equation (5.70), page 54;
+equations (5.74)--(5.80), page 55; the corrected route toward
+(5.81)--(5.82), page 56; Propositions 6.1--6.3/equations (6.1)--(6.5), page
+61; and Steps 1--5, page 62.  The auxiliary zero route uses equation (3.15),
+the initial-value clause of (3.16), and the zero-layer clause of (3.18), not
+(3.17); the positive branch still includes (3.17).  The same global premise
+serves the selected field and, with `PaperBoltzmannSolution.initial_eq`, the
+zero-time initial-density cap.  The canonical truncation match is
+auxiliary-only.
+
+Strict trust-zero, warnings-as-errors, auto-implicit-off source compilation,
+the focused target, external API and allowed-trio checks, dependency/layer
+audit, and byte hygiene passed before integration.  Independent final-byte
+review also passed.  The bridges construct no family, seven-field inhabitant,
+paper solution, global bound, remainder proof, Formulae, or enumeration and
+prove no global-from-selected converse, amplitude sign, pointwise
+strengthening, representative change, aggregate-to-termwise result, printed
+(5.81), complete (5.82), Proposition 5.18, `B0`, or Theorem 1.
+
+From clean predecessor `b43e509...`, actual
+9,487/831/832/DAG 831-1770/5,269/7,422/English 16/links 16-11 projects to
+9,488/832/833/DAG 832-1776/5,274/7,427/English 16/links 16-11 in exactly nine
+paths: the new source, generated umbrella, two registries, and five English
+ledgers.  Dirty static integration keeps the index empty and runs no Lean or
+full verification, staging, or commit.  The next optional compatibility side
+route is a genuine legacy six-field package projected forward to the common
+`d <= 4` consumers.  It is not an all-dimensional replacement; construction
+of either family or its fields from `PaperBoltzmannSolution` remains blocked.
