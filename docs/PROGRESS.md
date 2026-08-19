@@ -22115,3 +22115,36 @@ get bounded.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## The cluster of a collision
+
+### Proved
+
+A collision has a deleted cluster: read it off any of its edges, which is
+well defined since edges meeting at a collision share a cluster.  Collisions in
+one `C`-skeleton cluster have the same deleted cluster, by induction over the
+`C`-skeleton connectivity with last entry's step as the base case.
+
+And the incidence fact the converse will need: a collision on an edge is a
+*boundary endpoint* of that edge's segment -- above the collision the edge
+starts the segment, below it the edge ends it.  Hence two collisions on one edge
+lie in one `C`-skeleton cluster.
+
+### What the converse needs, and a subtlety found
+
+The converse is that collisions with the same deleted cluster lie in one
+`C`-skeleton cluster.  The natural induction over the deleted-cluster relation
+does not go through as stated: its transitivity step needs a collision on the
+intermediate edge, and an edge need not carry one -- an interior edge of a long
+ov-segment carries none.
+
+What does work is a two-sided formulation: for each collision bounding one
+edge's segment there is one bounding the other's, in the same `C`-skeleton
+cluster, and conversely.  Transitivity then composes, and the vacuous case
+cannot arise because a step between distinct segments is witnessed by a
+collision.
+
+That is an analysis, not a proof; none of it is written.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.

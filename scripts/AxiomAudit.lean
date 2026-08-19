@@ -5885,3 +5885,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.deletedClusterOfEdge_firstEdge_eq_lastEdge
 #print axioms Boltzmann.Molecule.RawIncidence.deletedClusterOfEdge_eq_of_mem_cSkeletonEndpoints
 #print axioms Boltzmann.Molecule.RawIncidence.deletedClusterOfEdge_eq_of_cSkeletonAdjacent
+#print axioms Boltzmann.Molecule.RawIncidence.deletedClusterOfCAtom
+#print axioms Boltzmann.Molecule.RawIncidence.deletedClusterOfCAtom_eq
+#print axioms Boltzmann.Molecule.RawIncidence.deletedClusterOfCAtom_eq_of_sameCSkeletonCluster
+#print axioms Boltzmann.Molecule.RawIncidence.mem_cSkeletonEndpoints_of_edgeAtAtomOnSide
+#print axioms Boltzmann.Molecule.RawIncidence.cSkeletonClusterOf_eq_of_edgeAtAtomOnSide
