@@ -195,6 +195,62 @@ theorem not_proposition325ClassEnumerations_of_nonemptyFRepresentative
   exact no_globalF_finiteEnumeration_of_nonempty_root_representative
     (parameters.fParameters ell) M hM hroot (classes.f ell)
 
+/-! ## The obstruction is confined to the root labels -/
+
+/-- The fibre of the Definition-3.20 `F` quotient over a fixed root-label set.
+
+Every molecule sum in Proposition 3.25 carries the side condition `r(M) = H`:
+equations (3.17), (3.18) and (3.20) all restrict to a fixed root carrier.  So
+what those sums range over is this fibre, not the whole quotient. -/
+def Definition320FFiber (parameters : MoleculeData.Definition320Parameters)
+    (H : Finset ℕ) : Type :=
+  {c : Definition320F parameters // classRootLabelSet c = H}
+
+/-- **The infinitude comes entirely from the root labels.**
+
+The classes exhibited by the obstruction have pairwise different root-label
+sets, so they lie in pairwise different fibres.  The argument therefore shows
+nothing about the fibre over a fixed root carrier, which is what the source's
+sums actually range over.
+
+This is the precise sense in which the class-enumeration package is mis-stated
+rather than hopeless: it asks for a finite enumeration of the whole quotient,
+where the source only ever needs one fibre at a time. -/
+theorem classRootLabelSet_globalFClassSequence_injective
+    (parameters : MoleculeData.Definition320Parameters)
+    (M : LabeledMolecule)
+    (hM : MoleculeData.IsFRepresentative parameters M)
+    (hroot : (M.labels.rootLabelSet M.data.layers).Nonempty) :
+    Function.Injective fun k : ℕ ↦
+      classRootLabelSet (globalFClassSequence parameters M hM hroot k) := by
+  intro k l hkl
+  refine globalFClassSequence_injective parameters M hM hroot ?_
+  simp only [globalFClassSequence] at hkl ⊢
+  rw [classRootLabelSet_globalFRelabelClass,
+    classRootLabelSet_globalFRelabelClass] at hkl
+  have hfreshK : globalFFreshRoot M hroot k ∈
+      (M.labels.rootLabelSet M.data.layers).image
+        (Equiv.swap (globalFRootAnchor M hroot)
+          (globalFFreshRoot M hroot k)) :=
+    Finset.mem_image.mpr ⟨globalFRootAnchor M hroot,
+      globalFRootAnchor_mem M hroot, Equiv.swap_apply_left _ _⟩
+  rw [hkl] at hfreshK
+  obtain ⟨source, hsource, hsourceImage⟩ := Finset.mem_image.mp hfreshK
+  have hsource_ne_freshL : source ≠ globalFFreshRoot M hroot l := by
+    intro heq
+    subst source
+    exact globalFFreshRoot_not_mem M hroot l hsource
+  by_cases hsource_anchor : source = globalFRootAnchor M hroot
+  · subst source
+    rw [Equiv.swap_apply_left] at hsourceImage
+    have : k = l := globalFFreshRoot_injective M hroot hsourceImage.symm
+    subst this
+    rfl
+  · rw [Equiv.swap_apply_of_ne_of_ne hsource_anchor hsource_ne_freshL]
+      at hsourceImage
+    exact absurd (hsourceImage ▸ hsource)
+      (globalFFreshRoot_not_mem M hroot k)
+
 end
 
 end Boltzmann.Molecule

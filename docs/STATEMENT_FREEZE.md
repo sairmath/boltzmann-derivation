@@ -10988,6 +10988,100 @@ paths: both sources, umbrella, both registries, and five English ledgers.
 During dirty static integration the index is empty and no integrated
 Lean/full verification, staging, or commit occurs.
 
+## Proposition-7.2 rooted-plane-tree finite-family kernel
+
+Freeze `Boltzmann/Combinatorics/PlaneTreeCounting.lean` at SHA-256
+`829b623a1be616868711d2d489e7dd7c1dd0fff7348631e512ba774d58a31745`
+(295 lines, 11392 bytes, one import, 23 public declarations, no private
+declaration).  Freeze its public declarations in this exact source, print,
+and registry order:
+
+```lean
+Boltzmann.Combinatorics.PlaneTree
+Boltzmann.Combinatorics.PlaneForest
+Boltzmann.Combinatorics.PlaneTree.numNodes
+Boltzmann.Combinatorics.PlaneForest.numNodes
+Boltzmann.Combinatorics.PlaneForest.length
+Boltzmann.Combinatorics.PlaneTree.code
+Boltzmann.Combinatorics.PlaneForest.code
+Boltzmann.Combinatorics.PlaneTree.Bounded
+Boltzmann.Combinatorics.PlaneForest.Bounded
+Boltzmann.Combinatorics.PlaneTree.length_code
+Boltzmann.Combinatorics.PlaneForest.length_code
+Boltzmann.Combinatorics.PlaneTree.code_append_inj
+Boltzmann.Combinatorics.PlaneForest.code_append_inj
+Boltzmann.Combinatorics.PlaneTree.code_injective
+Boltzmann.Combinatorics.PlaneTree.code_le_of_bounded
+Boltzmann.Combinatorics.PlaneForest.code_le_of_bounded
+Boltzmann.Combinatorics.evalBase
+Boltzmann.Combinatorics.foldl_lt
+Boltzmann.Combinatorics.evalBase_lt
+Boltzmann.Combinatorics.evalBase_concat
+Boltzmann.Combinatorics.base_digit_unique
+Boltzmann.Combinatorics.evalBase_inj
+Boltzmann.Combinatorics.card_le_pow
+```
+
+The paper map is Proposition 7.2, Part 2, printed page 63.  The final theorem
+quantifies over a supplied finite family `S : Finset PlaneTree`; if every
+member has `n` nodes and is bounded by `k` children at each ordered node, it
+proves exactly `S.card <= (k + 1) ^ n`.  The preorder child-count code is
+injective and evaluates into the base-`k+1` range.  The mutual forest type is
+used only to parse tree codes.
+
+At `k = 3` the theorem specializes to a `4 ^ n` finite-family bound, in the
+correct direction for the paper's coarser `10 ^ n` estimate.  Freeze that no
+separate specialization or `4 ^ n <= 10 ^ n` theorem is declared.  The source
+constructs no finite family or `Fintype` of all bounded trees, states no final
+forest-cardinality bound, and formalizes no rooted-plane-to-unlabeled-tree or
+tree/forest-to-molecule transfer.  It proves no `rho`, layer, recollision,
+logarithmic, or complete Proposition-7.2 estimate.
+
+## Terminal aggregate initial-equality core reconciliation
+
+Freeze `Boltzmann/Main/CommonClosedTimeTerminalAggregateBoundary.lean` at
+SHA-256
+`a047ceaa2f9d74da3a1af1df2882ec317c6e7381fbaa994ff0110f8699f6e66b`
+(266 lines, 15329 bytes, ten imports, three public declarations, no private
+declaration).  Preserve its former two public theorem blocks and append this
+single declaration and registry tail:
+
+```lean
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound_of_initial_eq_of_coreAnalyticInputs
+```
+
+Against the former terminal-aggregate eight-field core theorem, apart from
+the declaration-name suffix, the sole signature delta is replacement of
+`PaperBoltzmannSolution (T : Real) (fun z => f0 z) f` by
+`hinitial : f 0 = (fun z => f0 z)` immediately after `originalFlow`.  Every
+threshold, epsilon dependency, family and eight-field core, terminal
+truncation match, whole aggregate bound, particle/log range, real `Icc`,
+`t.toNNReal`, raw carrier, and exponent remains unchanged.
+
+The positive branch retains its selected-time equation-(1.16) field and the
+full positive equations-(3.14)--(3.19) route, including (3.17), with the
+inherited pages 6/13/14/33--34/49/61/62 map.  The terminal aggregate-to-zero
+construction uses the displayed iff only in `.2`, from the supplied whole
+aggregate bound to `ZeroTimeCorrelationBound`.  It projects equation (3.15)
+and the zero-layer clause of (3.18), separately consumes supplied initial-law
+and original-flow seams plus the independent almost-everywhere truncation
+match, and consumes neither (3.16) nor (3.17).  The downstream zero branch
+uses `hinitial`, the equation-(1.13) initial-value clause.
+
+Freeze that no raw representation, initial-density bound, canonical override,
+global-Maxwellian consumer, terminal premise, family, analytic input, initial
+equality, or paper solution is constructed.  There is no reverse
+representation, aggregate-to-termwise inference, full Proposition 5.18,
+printed (5.81), complete (5.82), `B0`, or Theorem 1.
+
+Clean inherited HEAD `04bedc9...` has verified actual
+9,491/835/836/DAG 835-1779/5,306/7,459/English 16/links 16-11.  Freeze the
+pending reconciliation as exactly seven paths: both registries and these five
+English ledgers.  Appending the terminal theorem projects only the registry
+counts to 5,307/7,460; the two sources and `Boltzmann.lean` remain unchanged,
+the index is empty, and no new integrated Lean/full verification, staging, or
+commit occurs.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

@@ -20389,13 +20389,15 @@ staging, or commit occurs during dirty static integration.
 Section 7 had no modules at all.  This is its first: the combinatorial bound
 that Part 2 of Proposition 7.2's proof uses and does not prove.
 
-The source writes, on page 63, that "the number of trees (and forests) with
-`|M|` atoms and each atom having at most 4 bonds can be bounded by `10^{|M|}`",
-justifying it as a "well-known counting upper bound for the number of binary and
-ternary trees".  That is now a theorem: rooted plane trees with `n` nodes, every
-node having at most `k` children, number at most `(k+1)^n`.  At `k = 3` -- the
-"at most ternary" case the source reduces to -- this gives `4^n`, well inside
-the source's `10^n`.
+The source writes, on printed page 63, that "the number of trees (and forests)
+with `|M|` atoms and each atom having at most 4 bonds can be bounded by
+`10^{|M|}`", justifying it as a "well-known counting upper bound for the
+number of binary and ternary trees".  The formal theorem is the exact finite-
+family kernel: for every supplied `S : Finset PlaneTree` of rooted plane trees
+with `n` nodes and at most `k` children at each node,
+`S.card <= (k + 1) ^ n`.  At `k = 3`, the at-most-ternary case, it specializes
+to `4 ^ n`; the arithmetic direction toward the paper's coarser `10 ^ n`
+bound is correct but is not a separately named Lean theorem.
 
 The content is that a rooted plane tree is determined by the preorder sequence
 of its child counts.  The sequence has one entry per node, its entries are
@@ -20419,3 +20421,126 @@ The bound is on *plane* trees, where a node's children are ordered.  The source
 counts unlabeled trees, of which there are no more, so the inequality runs in
 the direction the source needs -- but that transfer is not formalized here, and
 nothing in this file claims Proposition 7.2.
+
+Freeze `Boltzmann/Combinatorics/PlaneTreeCounting.lean` at SHA-256
+`829b623a1be616868711d2d489e7dd7c1dd0fff7348631e512ba774d58a31745`
+(295 lines/11392 bytes/import one/public 23/private zero).  The source defines
+no finite enumeration or `Fintype` of all bounded trees and proves no final
+forest-cardinality theorem.  Its mutual `PlaneForest` type is an internal
+parser device.  It also proves no plane-to-unlabeled-tree or molecule
+transfer, and no `rho`, layer, recollision, `|log epsilon|`, or full
+Proposition-7.2 estimate.
+
+## 2026-08-19: reconcile the terminal initial-equality consumer and tree kernel
+
+The same inherited commit appends one theorem to
+`Boltzmann/Main/CommonClosedTimeTerminalAggregateBoundary.lean`:
+
+```lean
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_terminalLayerZeroTruncationMatch_of_terminalLayerZeroCumulantExpansionBound_of_initial_eq_of_coreAnalyticInputs
+```
+
+Freeze the source at SHA-256
+`a047ceaa2f9d74da3a1af1df2882ec317c6e7381fbaa994ff0110f8699f6e66b`
+(266 lines/15329 bytes/imports ten/public three/private zero).  Relative to
+the former terminal-aggregate eight-field core theorem, the new signature
+deletes only the complete `PaperBoltzmannSolution` premise and supplies
+`hinitial : f 0 = (fun z => f0 z)`.  The terminal truncation match and whole
+aggregate bound, threshold, family/core inputs, particle/time ranges, and raw
+conclusion are unchanged.
+
+The positive branch keeps the complete equations-(3.14)--(3.19) route,
+including (3.17), and the inherited pages 6/13/14/33--34/49/61/62 map.  The
+terminal aggregate-to-zero proof uses the displayed iff only in its `.2`
+direction, from the supplied whole aggregate bound to
+`ZeroTimeCorrelationBound`.  That construction projects equation (3.15) and
+the zero-layer clause of (3.18), consumes the supplied initial-law and
+original-flow seams plus the independent almost-everywhere truncation match,
+and uses neither (3.16) nor (3.17).  The downstream zero split then consumes
+only `hinitial`, the equation-(1.13) initial-value clause.
+
+No raw-representation, initial-density, canonical-override, or global-
+Maxwellian consumer is migrated.  The theorem constructs none of its terminal
+premises, family, analytic inputs, initial equality, or paper solution and
+proves no reverse representation, aggregate-to-termwise conclusion, full
+Proposition 5.18, printed (5.81), complete (5.82), `B0`, or Theorem 1.
+
+Clean inherited HEAD `04bedc9...` is an exact-six-path verified commit with
+actual 9,491 build jobs, 835 umbrella modules, 836 trust files, DAG 835
+modules/1779 internal edges, 5,306 registered declarations using only the
+allowed axiom trio, 7,459 blueprint declarations, English 16, and links 16
+files/11 local links.  This pending exact-seven reconciliation appends only
+the terminal theorem to both registry tails and completes the five ledgers,
+projecting 5,307/7,460.  The two sources and `Boltzmann.lean` remain unchanged;
+the index is empty, and no new integrated Lean/full verification, staging, or
+commit occurs.
+
+## The shared context is uninhabited, and the page-62 estimates are vacuous
+
+An audit of the inherited tree turned up a proved negative result that had not
+been propagated: `not_proposition325ClassEnumerations_of_nonemptyFRepresentative`
+shows the Proposition-3.25 class-enumeration package is impossible as soon as one
+admissible `F` representative with a nonempty root carrier exists, because the
+Definition-3.20 `F` quotient is then infinite.
+
+`MainEstimateContext` carries such an enumeration as a field.  So the context is
+uninhabited under the same hypothesis, and every theorem quantified over it --
+which is all of the page-62 work -- is vacuously true there.  That consequence is
+now a theorem rather than something a reader has to notice.
+
+This is worth stating without hedging: the page-62 chain proved earlier is, as it
+stands, conditional on a structure the development itself proves impossible in
+the situation the source is about.  Equation (3.17) sums over molecules with
+`r(M) = H`, and the case that matters is `H` nonempty.
+
+### Where the defect is
+
+Not in the estimates.  In the quotient.
+
+Remark 5.19 fixes the convention that from Section 6 onward `M` denotes
+*unlabeled* molecules, with labelings of root particles only, and Remark 3.4
+says the same.  The Definition-3.20 quotient in this development still admits
+relabeling of non-root particles by fresh natural numbers; postcomposing labels
+by fresh swaps injects the naturals into the quotient, which is exactly the
+recorded mechanism.  So the enumeration is being asked to enumerate a class the
+source never intended to be a class.
+
+Repairing it means quotienting by root-fixing relabeling.  That is a change to
+the model, not a weakening of any estimate, and the machinery for it partly
+exists: the Definition-5.37 relabeling covariance work, and `anchor_faithful`,
+which says root-fixing molecule automorphisms are trivial and so makes the orbit
+count exact rather than an over-count.
+
+Until that is done, no conditional statement resting on `MainEstimateContext`
+should be read as saying anything about hard spheres.
+
+## Localizing the class-enumeration obstruction
+
+The obstruction is confined to the root labels, and that changes what it means.
+
+Its injection works by swapping the root anchor with a fresh natural number.
+The resulting classes have pairwise different root-label sets, which is now a
+theorem rather than a step buried inside the impossibility proof.  So they lie
+in pairwise different fibres of the quotient, and the argument says nothing at
+all about the fibre over a fixed root carrier.
+
+That matters because every molecule sum in Proposition 3.25 carries the side
+condition `r(M) = H`.  Equations (3.17), (3.18) and (3.20) all fix the root
+carrier.  What those sums range over is one fibre, never the whole quotient.
+
+So the class-enumeration package is not asking for something hopeless; it is
+asking for the wrong thing.  It demands a finite enumeration of
+`Definition320F parameters` entire, where the source needs
+`Definition320FFiber parameters H` for the `H` at hand.  The fibre type is now
+defined.
+
+### What this does and does not settle
+
+It does not prove the fibres finite.  That needs the Definition-3.20 caps to
+bound molecule size and then a finiteness argument, and it is not done here.
+Until it is, the enumeration package remains inconsistent as stated and
+everything resting on `MainEstimateContext` remains vacuous.
+
+What it settles is the diagnosis: the defect is a mis-stated index, not an
+impossible demand, and the repair is to restate the enumeration fibrewise rather
+than to weaken any estimate.
