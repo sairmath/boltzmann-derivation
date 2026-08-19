@@ -1743,6 +1743,48 @@ theorem eq_lastEdge_of_cAtom_above (M : RawIncidence)
     segment.chain lower hmem
     (M.not_oSerialNext_of_cAtom_above h hkind hserial)
 
+
+/-- **An ov-segment has one edge with no successor.**
+
+Two edges the `O`-serial relation does not leave, lying in one maximal
+ov-segment, are equal: realise the segment by a maximal chain, and both are its
+last edge.
+
+This is the injectivity the count needs, in the form that avoids naming an edge
+below a collision. -/
+theorem eq_of_sameMaximalOvSegment_of_no_next (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {first second : M.Edge}
+    (hfirst : ∀ other : M.Edge, ¬ M.OSerialNext first other)
+    (hsecond : ∀ other : M.Edge, ¬ M.OSerialNext second other)
+    (hsame : M.SameMaximalOvSegment first second) : first = second := by
+  obtain ⟨segment, _, hmem, hedges⟩ :=
+    OvSegment.LinePathWellFormed.exists_isMaximal_ovSegment_containing hpath
+      first
+  have hsecondMem : second ∈ segment.edges := by
+    rw [← List.mem_toFinset, hedges, M.mem_maximalOvSegmentEdges]
+    exact hsame
+  have hfirstLast : first = segment.lastEdge :=
+    eq_getLast_of_isChain_of_no_next segment.edges segment.nonempty
+      segment.chain first hmem hfirst
+  have hsecondLast : second = segment.lastEdge :=
+    eq_getLast_of_isChain_of_no_next segment.edges segment.nonempty
+      segment.chain second hsecondMem hsecond
+  rw [hfirstLast, hsecondLast]
+
+/-- **Distinct collisions sit below edges in distinct ov-segments.** -/
+theorem eq_of_cAtom_above_of_sameMaximalOvSegment (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {firstAtom secondAtom : M.Atom}
+    (hfirstKind : M.atomKind firstAtom = .C)
+    (hsecondKind : M.atomKind secondAtom = .C)
+    {firstLower firstUpper secondLower secondUpper : M.Edge}
+    (hfirstSerial : M.SerialAt firstAtom firstLower firstUpper)
+    (hsecondSerial : M.SerialAt secondAtom secondLower secondUpper)
+    (hsame : M.SameMaximalOvSegment firstLower secondLower) :
+    firstLower = secondLower :=
+  M.eq_of_sameMaximalOvSegment_of_no_next hpath
+    (M.not_oSerialNext_of_cAtom_above hpath hfirstKind hfirstSerial)
+    (M.not_oSerialNext_of_cAtom_above hpath hsecondKind hsecondSerial) hsame
+
 end RawIncidence
 
 end Boltzmann.Molecule

@@ -21707,3 +21707,32 @@ inequality afterwards.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## The injectivity the count needs
+
+### Proved
+
+An ov-segment has only one edge the `O`-serial relation does not leave.  Realise
+the segment by a maximal chain -- the development supplies one containing any
+given edge, with its edge set equal to the class -- and both edges are its last
+edge, so they coincide.
+
+In the form the count uses: two collisions whose lower edges lie in one
+ov-segment have the same lower edge.  Distinct collisions on a line therefore
+sit below edges in distinct segments.
+
+The statement is deliberately about *edges with no successor* rather than about
+*edges below collisions*.  That avoids having to name the edge below a collision
+on a given line, a function the development does not have.
+
+### What is still missing
+
+The count itself.  Turning this into `collisions of a line <= segments of that
+line` needs the map from a line's collisions to its segments, which needs
+exactly the edge-below-a-collision-on-a-line that was avoided above -- or a
+reformulation over the bottom ports, where the choice is already made.  Then the
+`+1` for the topmost segment, and after that the passage to the per-cluster
+inequality.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
