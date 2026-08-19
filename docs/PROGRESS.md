@@ -22298,3 +22298,38 @@ cluster half is within reach, but neither is written.
 Nothing here bounds anything: both ranks are unbounded.  Nothing claims
 Proposition 7.2 or any part of it, and everything over `MainEstimateContext`
 remains vacuous.
+
+## The collisions, in terms of per-cluster ranks
+
+### A per-cluster comparison is not needed
+
+The plan was to prove the rank comparison cluster by cluster.  That is
+unnecessary and was dropped.  The line graph's identity already expresses the
+collisions globally, the comparison replaces its rank by the bond graph's, and
+the additivity of circuit rank over components splits *that* into one term per
+cluster.  So
+
+```text
+  (collisions) <= (lines) + sum over clusters of that cluster's bond rank,
+```
+
+which is exactly the shape a per-cluster recollision bound plugs into.  Dropping
+the per-cluster comparison also avoids a real obstacle: the two graphs'
+component sets are different types and, as recorded earlier, not even
+equinumerous.
+
+Alongside: there are no more clusters than lines, since a cluster is determined
+by a line through one of its collisions.
+
+### What is still missing
+
+That each summand is the development's recollision number.  The summand is the
+circuit rank of the global bond graph restricted to a cluster; the development's
+recollision number is the circuit rank of a per-layer, per-cluster bond
+multigraph living in the hard-sphere layer, which this layer cannot import.
+Matching them has to happen on that side, or through an abstract hypothesis, and
+neither is written.
+
+Nothing here bounds anything: the sum on the right is unbounded.  Nothing claims
+Proposition 7.2 or any part of it, and everything over `MainEstimateContext`
+remains vacuous.
