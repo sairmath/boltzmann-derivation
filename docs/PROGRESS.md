@@ -20997,3 +20997,59 @@ Both halves of the counting relation are now theorems rather than assumptions.
 What is still missing for the collision bound is the comparison of the two
 component counts.  Nothing here claims Proposition 7.2 or any part of it, and
 everything over `MainEstimateContext` remains vacuous.
+
+## The missing middle graph, and what the recollision number actually sits on
+
+The comparison of circuit ranks was stated between the line/collision graph and
+"the bond multigraph".  Checking what the development's recollision number is
+the circuit rank of shows the two are not comparable as they stand.
+
+`layerClusterRecollisionNumber` is the circuit rank of
+`layerClusterBondMultigraph`.  That graph is per-layer and per-cluster: its
+vertices are the `C`-atoms of one layer lying in one cluster, and its edges are
+that layer's `C`-skeleton bonds.  The line/collision graph is global: its
+vertices are all particle lines and its edges are all atoms, `C` and `O` alike.
+Three restrictions separate them -- the `O`-deletion, the layer, and the cluster
+-- and none of them is a passage this development has.
+
+### What is added
+
+The missing middle graph: the raw atom/bond multigraph, with all atoms as
+vertices and the raw bonds as edges, a bond joining the atoms of its two ports.
+Against it the counting work pays off immediately.  Since
+
+```text
+  (bonds) + (lines) = 2 * (atoms) + (empty ends)
+```
+
+is now a theorem, the difference of the two circuit ranks is
+
+```text
+  rank(atom/bond) - rank(line/collision)
+    = (empty ends) + (components of atom/bond) - (components of line/collision),
+```
+
+unconditionally.  So the ranks agree exactly when the line/collision graph has
+as many components as the atom/bond graph, up to the empty ends -- a purely
+connectivity question, with no counting left in it.
+
+Under that one hypothesis, and with at least one component,
+
+```text
+  (atoms) <= (lines) - 1 + rank(atom/bond),
+```
+
+which is the shape of the source's `Lambda + Gamma` bound.
+
+### Scope
+
+The hypothesis is visible and unproved; it is passed explicitly, not packaged.
+The rank in the bound is that of the *raw* atom/bond graph, which is not the
+recollision number: crossing to that still needs the `O`-deletion, the layer
+restriction and the cluster restriction described above.  Nothing here claims
+Proposition 7.2 or any part of it, and everything over `MainEstimateContext`
+remains vacuous.
+
+Two docstrings that had become stale were corrected: the one claiming no
+comparison of ranks is available, and the one claiming the bond count needs the
+`C`-skeleton form before anything can be said.

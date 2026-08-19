@@ -102,9 +102,11 @@ theorem card_atom_eq_of_lineCollisionGraph
 With at least one component, the collisions number at most one fewer than the
 lines, plus the circuit rank.
 
-The circuit rank appearing here is that of *this* graph.  The development's
-recollision number is the circuit rank of the bond multigraph, and no comparison
-between the two is available, so this does not yet bound collisions by
+The circuit rank appearing here is that of *this* graph.
+`card_atom_le_of_atomBondMultigraph` below rewrites it as the rank of the raw
+atom/bond graph, at the cost of one connectivity hypothesis.  Neither rank is
+the development's recollision number, which lives on the per-layer, per-cluster
+`C`-skeleton bond multigraph, so this does not yet bound collisions by
 `Lambda + Gamma`. -/
 theorem card_atom_le_of_lineCollisionGraph
     (hbottom : M.AtomsHaveTwoBottomPorts)
@@ -187,10 +189,10 @@ edges and nodup atoms whose edge set is exactly the line's.  A path with `k`
 atoms has `k + 1` edges, which the development already proves for traversals, so
 the line's edge count exceeds its atom count by one.
 
-This is the raw-edge form of the second half behind `BondLineCount`.  What
-`BondLineCount` needs is the `C`-skeleton form, where the bonds join consecutive
-*retained* collisions after the `O`-atoms are deleted; passing between the two
-needs the deletion argument and is not done here. -/
+This is the raw-edge form of the second half behind `BondLineCount`, and it is
+what `card_bondEdges_add_card_line` below turns into the raw bond count.  The
+`C`-skeleton form, where the bonds join consecutive *retained* collisions after
+the `O`-atoms are deleted, is a different statement and is not proved here. -/
 theorem card_edgesOfLine_eq_card_atoms_add_one (M : RawIncidence)
     {line : M.Line} {bottom top : M.Edge} {startAtom : M.Atom}
     (walk : M.LineTraversal bottom startAtom top)
@@ -816,6 +818,90 @@ theorem bondLineCount_bondEdges (M : RawIncidence) (h : M.LinePathWellFormed)
   have h1 := M.card_bondEdges_add_card_line h htop hbottom
   rw [hempty, Finset.card_empty, Nat.add_zero] at h1
   exact h1
+
+
+/-! ## The atom/bond multigraph -/
+
+/-- **The bond multigraph on all atoms.**
+
+Vertices are the atoms, edges are the bonds, and a bond joins the atoms of its
+two ports.  This is the raw counterpart of the cluster bond multigraph that
+carries the recollision number, and it is the graph the line/collision graph has
+to be compared with.
+
+It is *not* that cluster multigraph: this one is global, its vertices are all
+atoms rather than the `C`-atoms of one layer, and its edges are the raw bonds
+rather than the `C`-skeleton bonds left after the `O`-atoms are deleted. -/
+noncomputable def atomBondMultigraph (h : M.BondOrientationWellFormed) :
+    FiniteUndirectedMultigraph M.Atom M.BondEdge where
+  endpoints := fun bond =>
+    s(M.portAtom (h.portOnSide bond .bottom),
+      M.portAtom (h.portOnSide bond .top))
+
+theorem card_bondEdge (M : RawIncidence) :
+    Fintype.card M.BondEdge = M.bondEdges.card := by
+  classical
+  rw [Fintype.card_subtype]
+  rfl
+
+/-- **The two circuit ranks differ by the empty ends and the component counts.**
+
+Both counting inputs are theorems now, so this comparison is unconditional.
+What it leaves is a purely connectivity question. -/
+theorem circuitRank_atomBond_sub_lineCollision (M : RawIncidence)
+    (h : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    (M.atomBondMultigraph h.bondOrientation).circuitRank -
+        (M.lineCollisionGraph hbottom).circuitRank =
+      (M.emptyEndEdges.card : ℤ) +
+        (Fintype.card (M.atomBondMultigraph h.bondOrientation).Component : ℤ) -
+        (Fintype.card (M.lineCollisionGraph hbottom).Component : ℤ) := by
+  have hcount := M.card_bondEdges_add_card_line h htop hbottom
+  have hcast : (M.bondEdges.card : ℤ) + (Fintype.card M.Line : ℤ) =
+      2 * (Fintype.card M.Atom : ℤ) + (M.emptyEndEdges.card : ℤ) := by
+    exact_mod_cast hcount
+  simp only [FiniteUndirectedMultigraph.circuitRank, M.card_bondEdge]
+  omega
+
+/-- The two ranks agree exactly when the component counts match up to the
+empty ends. -/
+theorem circuitRank_atomBond_eq_lineCollision (M : RawIncidence)
+    (h : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts)
+    (hcomponents : Fintype.card (M.lineCollisionGraph hbottom).Component =
+      Fintype.card (M.atomBondMultigraph h.bondOrientation).Component +
+        M.emptyEndEdges.card) :
+    (M.atomBondMultigraph h.bondOrientation).circuitRank =
+      (M.lineCollisionGraph hbottom).circuitRank := by
+  have hdiff := M.circuitRank_atomBond_sub_lineCollision h htop hbottom
+  have hcast : (Fintype.card (M.lineCollisionGraph hbottom).Component : ℤ) =
+      (Fintype.card (M.atomBondMultigraph h.bondOrientation).Component : ℤ) +
+        (M.emptyEndEdges.card : ℤ) := by
+    exact_mod_cast hcomponents
+  omega
+
+/-- **The collisions are bounded by the lines and the bond circuit rank.**
+
+This is the shape of the source's `Lambda + Gamma` bound, for the raw graphs,
+under one visible hypothesis: that the line/collision graph has as many
+components as the atom/bond graph, up to the empty ends.
+
+The rank appearing here is that of the *raw* atom/bond graph.  It is not the
+development's recollision number, which is the circuit rank of the per-layer,
+per-cluster `C`-skeleton bond multigraph; relating the two is a separate
+passage that is not made here. -/
+theorem card_atom_le_of_atomBondMultigraph (M : RawIncidence)
+    (h : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts)
+    (hcomponents : Fintype.card (M.lineCollisionGraph hbottom).Component =
+      Fintype.card (M.atomBondMultigraph h.bondOrientation).Component +
+        M.emptyEndEdges.card)
+    (hcomponent : 1 ≤ Fintype.card (M.lineCollisionGraph hbottom).Component) :
+    (Fintype.card M.Atom : ℤ) ≤ (Fintype.card M.Line : ℤ) - 1 +
+      (M.atomBondMultigraph h.bondOrientation).circuitRank := by
+  have hle := M.card_atom_le_of_lineCollisionGraph hbottom hcomponent
+  have heq := M.circuitRank_atomBond_eq_lineCollision h htop hbottom hcomponents
+  omega
 
 end RawIncidence
 
