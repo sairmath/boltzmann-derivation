@@ -2,6 +2,7 @@ import Boltzmann.Basic.Definition16Sequences
 import Boltzmann.Basic.Measure
 import Boltzmann.Basic.PhaseSpace
 import Boltzmann.Combinatorics.FiniteMultigraph
+import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
 import Boltzmann.Combinatorics.FiniteMultigraphInsertEdge
 import Boltzmann.Combinatorics.FiniteMultigraphIso
 import Boltzmann.Combinatorics.PenroseExpansion
