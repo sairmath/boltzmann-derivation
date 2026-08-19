@@ -11910,3 +11910,58 @@ aggregate-to-termwise implication, printed (5.81), complete (5.82), full
 Proposition 5.18, `B0`, or Theorem 1.  No further all-dimensional field
 deletion is justified; the remaining mathematical frontier is forward
 construction of the common family and the six supplied fields.
+
+## 2026-08-18: conditional six-field positive-time endpoint
+
+The conditional six-field package now has a positive-time endpoint as well as
+the existing closed-time endpoint.  The new theorem keeps `hd : 2 <= d`,
+`hd4 : d <= 4`, the global equation-(1.16) Maxwellian bound, the common
+family, and all six analytic fields explicit.  It removes the
+`PaperBoltzmannSolution` and every canonical zero-time premise because its
+time variable lies in `Ioc (0 : NNReal) T`.  It neither constructs nor
+weakens any of its remaining premises.
+The six fields are neutral main estimates, error-one AE measurability,
+truncated-correlation AE measurability, cumulant measurability, solution
+measurability, and exact unit solution mass.
+
+The six-to-seven upgrader still constructs only `remainderL1`: it derives the
+equation-(1.15) lattice cover from `d <= 4` and reads equation (6.2) from the
+supplied neutral Proposition-6.1 estimate.  The global Maxwellian bound is
+then used only to restore the selected-positive-time field.  Unlike the
+closed endpoint, this route does not use the paper initial equality to obtain
+a zero-time density cap and constructs no auxiliary truncation match.
+
+The positive source map is equations (1.15), (1.16), and (1.18), page 6;
+Definition 1.6 and the supplied `tau = t / L` identity from equation (1.30),
+page 13, without a subdivision proof; equations (1.32), (1.34), page 14; the
+positive branch of Proposition 3.25 and all equations (3.14)--(3.19), pages
+33--34, including equation (3.17); Proposition 5.16, page 49; Propositions
+6.1--6.3 and equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.
+Equation (6.1) is consumed downstream in Step 3.  The route uses no canonical
+zero clause, equation (5.23), page-54--56 raw aggregate, or truncation-match
+seam.
+
+The all-dimensional seven-field positive endpoint and the conditional
+six-field closed endpoint remain byte-identical and available.  This new side
+endpoint proves no zero- or closed-time result, high-dimensional cover,
+global-from-selected converse, pointwise strengthening, representative
+change, reverse representation, aggregate-to-termwise implication, printed
+equation (5.81), complete equation (5.82), full Proposition 5.18, `B0`, or
+Theorem 1.
+
+The frozen source is SHA-256
+`3dfa3a8e92758a8198996c5bd0f796a818cac0a49d519f156e9b9839bf34fe18`
+(572 lines/31743 bytes/imports eleven/public twelve/private zero).  From clean
+predecessor `1ef35f3...`, actual
+9,487/831/832/DAG 831-1770/5,268/7,421/English 16/links 16-11 projects to
+9,487/831/832/DAG 831-1770/5,269/7,422/English 16/links 16-11 in this
+exact-eight-path pending static integration; `Boltzmann.lean` and the index
+remain unchanged, and no Lean or full verification, staging, or commit has
+occurred during integration.
+
+The next compatibility frontier can package a supplied legacy context family
+forward into common form and expose genuine legacy seven- and six-field
+inputs.  It cannot construct the family or analytic proofs from a
+`PaperBoltzmannSolution`; that predicate supplies only its collision
+finiteness, initial equality, and characteristic equation.  No
+common-to-legacy map is justified.

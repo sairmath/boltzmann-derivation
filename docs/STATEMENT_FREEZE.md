@@ -10642,6 +10642,62 @@ exact-nine-path static integration projects
 currently justified; the remaining frontier is forward construction of the
 common family and the six supplied fields.
 
+## Conditional six-field positive-time endpoint
+
+Freeze the source at SHA-256
+`3dfa3a8e92758a8198996c5bd0f796a818cac0a49d519f156e9b9839bf34fe18`
+(572 lines, 31743 bytes, imports eleven, public twelve, private zero).  The
+former eleven public declaration blocks remain byte-identical, and their
+source-local print order remains unchanged.  Append this sole public
+declaration and registry entry:
+
+```lean
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four
+```
+
+Its fixed binder order is `d`, `L`, `T`, `beta`, `maxwellianA`, `Cstar14`,
+then `hd : 2 <= d`, `hd4 : d <= 4`, `hT`, `hL`, `hTL`, `hbeta`, and
+`hCstar14`.  After the threshold it retains `f0`, `f`, `originalFlow`, the
+global `maxwellianEssSupBound`, epsilon and its range proof, the common family,
+the exact six-field package, `s` and its paper/log range, and
+`t : Ioc (0 : NNReal) T`.  It has no `PaperBoltzmannSolution` binder.  The
+conclusion remains raw `correlationErrorL1` at `t.1` and `f (t.1 : Real)`,
+bounded by
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))`.
+The six supplied fields are `mainEstimates`, `errorOne_aemeasurable`,
+`truncatedCorrelation_aemeasurable`, `cumulant_measurable`,
+`solution_measurable`, and `solution_mass`.
+
+The source map is equations (1.15), (1.16), (1.18), page 6; Definition 1.6
+and equation (1.30), page 13, without proving the subdivision; equations
+(1.32), (1.34), page 14; positive Proposition 3.25 and all equations
+(3.14)--(3.19), pages 33--34; Proposition 5.16, page 49; Propositions
+6.1--6.3/equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.  The
+positive branch includes equation (3.17).  Freeze the absence of the
+canonical zero route, equation (5.23), page-54--56 aggregate chain, and any
+auxiliary truncation match.  The global Maxwellian bound is used only at
+selected positive times.
+
+The theorem is Lean-derived and constructs no family, six-field package,
+global bound, or cover above dimension four.  It proves no closed-time or
+zero-time result, interval subdivision, pointwise strengthening,
+representative change, reverse representation, aggregate-to-termwise
+inference, printed equation (5.81), complete equation (5.82), Proposition
+5.18, `B0`, or Theorem 1.  The all-dimensional seven-field positive endpoint
+and conditional six-field closed endpoint remain unchanged.
+
+The next compatibility node is a one-way legacy-family-to-common projection
+with genuine reduced legacy packages.  `PaperBoltzmannSolution` cannot
+construct the common family or the six supplied fields, and no
+common-to-legacy map is justified.
+
+From clean predecessor `1ef35f3...`, freeze actual-to-pending counts
+9,487/831/832/DAG 831-1770/5,268/7,421/English 16/links 16-11 to
+9,487/831/832/DAG 831-1770/5,269/7,422/English 16/links 16-11 in exactly
+eight paths: this source, both registries, and five English ledgers.
+`Boltzmann.lean` remains unchanged.  During dirty static integration the index
+is empty and no Lean/full verification, staging, or commit occurs.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

@@ -8709,3 +8709,46 @@ representative is changed and no pointwise statement is proved; and there is
 no legacy payload, reverse representation, aggregate-to-termwise inference,
 printed (5.81), complete (5.82), full Proposition 5.18, `B0`, or Theorem 1.  The
 all-dimensional seven-field theorem remains the primary capstone.
+
+### Conditional six-field positive-time endpoint
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (1.15), p. 6; equation (6.2) in Proposition 6.1, p. 61 | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four` | For `2 <= d <= 4`, forwards the six-field package through the existing remainder upgrader and positive seven-field endpoint.  It retains the global Maxwellian bound and every six-field premise, but requires no `PaperBoltzmannSolution` or zero-time construction. |
+
+The theorem has the same fixed scalar hypotheses as the conditional closed
+endpoint, but its later time is `t : Ioc (0 : NNReal) T`.  Its conclusion is
+the raw `correlationErrorL1` at `t.1` against `f (t.1 : Real)`, bounded by
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))`.  The global
+equation-(1.16) premise restores only the selected-positive-time Maxwellian
+field; it is not used to derive a zero-time initial-density cap.
+The supplied package still consists exactly of neutral main estimates,
+error-one and truncated-correlation AE measurability, cumulant measurability,
+solution measurability, and exact unit mass.
+
+The complete positive map is equations (1.15), (1.16), (1.18), p. 6;
+Definition 1.6/equation (1.30), p. 13, with the supplied width equality but no
+subdivision proof; equations (1.32), (1.34), p. 14; the positive branch of
+Proposition 3.25 and equations (3.14)--(3.19), pp. 33--34; Proposition 5.16,
+p. 49; Propositions 6.1--6.3/equations (6.1)--(6.5), p. 61; and Steps 1--5,
+p. 62.  Equation (3.17) remains part of the positive branch.  There is no
+canonical zero route, equation (5.23), p. 43, page-54--56 raw aggregate, or
+auxiliary truncation match.
+
+The frozen source SHA is
+`3dfa3a8e92758a8198996c5bd0f796a818cac0a49d519f156e9b9839bf34fe18`
+(572 lines/31743 bytes/imports eleven/public twelve/private zero).  All former
+eleven declaration blocks are byte-identical.  Clean predecessor
+`1ef35f3...` has actual
+9,487/831/832/DAG 831-1770/5,268/7,421/16/16-11; pending exact-eight counts
+are 9,487/831/832/DAG 831-1770/5,269/7,422/16/16-11, with the umbrella
+unchanged.
+
+This is a conditional positive-time side endpoint, not an all-dimensional or
+closed-time replacement.  It constructs no family, six-field input, global
+bound, high-dimensional cover, Formulae, or enumeration and proves no
+global-from-selected converse, pointwise strengthening, representative
+change, reverse representation, aggregate-to-termwise inference, printed
+(5.81), complete (5.82), Proposition 5.18, `B0`, or Theorem 1.  A future
+legacy-to-common bridge can only project supplied legacy data forward; it
+cannot manufacture these premises from the paper solution.

@@ -20080,3 +20080,54 @@ staging, or commit occurs during static integration.  There is no next
 all-dimensional field deletion in the current library: the mathematical
 frontier is forward construction of the common family and six supplied
 fields, while legacy-to-common projection remains secondary compatibility.
+
+## 2026-08-18: expose the conditional six-field positive-time endpoint
+
+The global-Maxwellian reduction owner is now frozen at SHA-256
+`3dfa3a8e92758a8198996c5bd0f796a818cac0a49d519f156e9b9839bf34fe18`
+(572 lines, 31743 bytes, eleven imports, twelve public declarations, no
+private declaration).  Its former eleven declarations remain byte-identical,
+and the source-local axiom-print order is unchanged.  One public theorem and one source
+print are appended at the tail:
+
+`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four`.
+
+The new theorem keeps `2 <= d <= 4`, the global Maxwellian bound, common
+family, exact six-field package, threshold/epsilon dependency, particle/log
+range, and raw `correlationErrorL1` conclusion over `t : Ioc (0 : NNReal) T`.
+It forwards the six-to-seven remainder upgrader into the existing
+all-dimensional seven-field positive endpoint.  Consequently it requires no
+`PaperBoltzmannSolution`, real closed-time binder, canonical auxiliary
+override, zero-time density construction, or truncation-match seam.
+The six fields remain neutral main estimates, error-one and
+truncated-correlation AE measurability, cumulant measurability, solution
+measurability, and exact unit mass.
+
+The direct conditional conversion uses equation (1.15), page 6, and equation
+(6.2), page 61; equation (6.1) remains downstream in Step 3, page 62.  The
+positive route additionally inherits equations (1.16), (1.18), page 6;
+Definition 1.6/equation (1.30), page 13, only as the supplied selected-time
+identity; equations (1.32), (1.34), page 14; positive Proposition 3.25 and
+all equations (3.14)--(3.19), pages 33--34; Proposition 5.16, page 49;
+Propositions 6.1--6.3/equations (6.1)--(6.5), page 61; and Steps 1--5, page
+62.  It includes positive equation (3.17) and consumes no zero branch,
+equation (5.23), page-54--56 aggregate route, or auxiliary `htrunc`.
+
+The global equation-(1.16) premise is used only at selected positive times in
+this theorem.  The prior closed six-field endpoint remains byte-identical and
+still uses the same global premise independently at positive and zero time.
+The prior all-dimensional seven-field endpoint also remains unchanged.  The
+new result constructs no family, six-field package inhabitant, global bound,
+cover in dimension five or above, Formulae, or enumeration payload and proves
+no subdivision, pointwise strengthening, representative change, reverse
+representation, aggregate-to-termwise implication, printed (5.81), complete
+(5.82), Proposition 5.18, `B0`, or Theorem 1.
+
+Clean predecessor `1ef35f3...` has actual counts
+9,487/831/832/DAG 831-1770/5,268/7,421/English 16/links 16-11.  This pending
+exact-eight-path integration projects only the registry counts to 5,269 and
+7,422; `Boltzmann.lean` is unchanged, the index is empty, and no Lean/full
+verification, staging, or commit occurs during static integration.  The next
+safe compatibility node is a one-way legacy-family-to-common projection with
+genuine reduced legacy packages; constructing the family or six fields from
+the paper solution remains blocked.

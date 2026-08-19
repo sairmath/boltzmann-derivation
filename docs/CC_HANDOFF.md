@@ -14,6 +14,80 @@ its older example.
 
 ### Current checkpoint and verification status
 
+Checkpoint 18 is an exact-eight-path verified integration from clean verified
+predecessor `1ef35f36387e0cf60d1e3edfef1b968515a3d3f8`.  Its scope is exactly the
+modified global-Maxwellian reduction source, both declaration registries, and
+the five English ledgers; `Boltzmann.lean` is unchanged.  The root-owned unique
+full verification on this exact staged index passed with 9,487 build jobs, 831
+umbrella modules, 832 trust files, an 831-module/1,770-internal-edge DAG,
+5,269 axiom declarations using only `Classical.choice`, `Quot.sound`, and
+`propext`, 7,422 blueprint declarations, English 16, and links 16 files/11
+local links.  Gate 9 performed the expected skip because
+`Boltzmann/Examples.lean` is absent, and generated- and dependency-file gate
+10 was clean.
+
+Before static integration, the frozen source passed strict trust-zero,
+warnings-as-errors, auto-implicit-off compilation, the focused target,
+external API and allowed-trio checks, the 832-file trust audit, the
+831-module/1,770-edge dependency/layer audit, umbrella generation, diff,
+EOF, UTF-8, and NUL checks, plus independent final-byte review.  On the
+complete exact-eight dirty tree, the non-Lean static umbrella, trust, DAG,
+registry-count, English, documentation-link, diff, EOF, UTF-8, and NUL checks
+passed with the actual counts above.  After the unique full run, only this
+handoff was actualized and restaged; no Lean or full verification was rerun.
+Only the permitted post-actualization umbrella, English, and documentation-
+link checks were rerun, and all three passed.
+
+#### Conditional `2 <= d <= 4` six-field positive-time endpoint
+
+`Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean` is
+frozen at SHA-256
+`3dfa3a8e92758a8198996c5bd0f796a818cac0a49d519f156e9b9839bf34fe18`
+(572 lines, 31743 bytes, eleven lexical imports, twelve public declarations,
+and no private declaration).  Its former eleven declaration blocks are
+byte-identical, and the source-local axiom-print order is unchanged.  The sole appended
+public theorem is
+`exists_pos_commonCorrelationErrorL1_positiveTime_le_paperTheta_of_contextFamily_of_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four`.
+
+The new endpoint retains `hd : 2 <= d`, `hd4 : d <= 4`, the independent
+global equation-(1.16) Maxwellian bound, the supplied common family, the
+exact six-field package, all threshold/epsilon and particle/log dependencies,
+and the raw positive-time conclusion over `t : Ioc (0 : NNReal) T`.  It
+forwards the six-to-seven remainder upgrader into the unchanged
+all-dimensional seven-field positive theorem.  It therefore has no
+`PaperBoltzmannSolution`, real closed-time binder, canonical auxiliary
+override, zero-time density construction, or truncation-match premise.  The
+global Maxwellian bound is used only at selected positive times in this new
+route.  The prior conditional closed endpoint remains byte-identical and
+retains both selected-time and zero-time uses of the same global premise.
+The six fields remain neutral main estimates, error-one and
+truncated-correlation AE measurability, cumulant measurability, solution
+measurability, and exact unit mass.
+
+The direct conditional map is equation (1.15), page 6, and equation (6.2),
+page 61; equation (6.1) remains downstream in Step 3, page 62.  The complete
+positive map additionally includes equations (1.16), (1.18), page 6;
+Definition 1.6/equation (1.30), page 13, only as a supplied width identity;
+equations (1.32), (1.34), page 14; positive Proposition 3.25 and all equations
+(3.14)--(3.19), pages 33--34; Proposition 5.16, page 49; Propositions
+6.1--6.3/equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.  Positive
+equation (3.17) remains in scope.  The route consumes no canonical zero
+branch, equation (5.23), page-54--56 raw aggregate, or auxiliary `htrunc`.
+
+This is a conditional positive-time side endpoint, not an all-dimensional or
+closed-time replacement.  It constructs no family, six-field input, global
+bound, cover above dimension four, Formulae, or enumeration payload and
+proves no interval subdivision, global-from-selected converse, pointwise
+strengthening, representative change, reverse representation,
+aggregate-to-termwise inference, printed equation (5.81), complete equation
+(5.82), full Proposition 5.18, `B0`, or Theorem 1.  A next compatibility
+owner may project supplied legacy family data one-way into genuine common
+seven- or six-field packages; neither that bridge nor the paper solution can
+construct the missing family and analytic proofs, and no common-to-legacy map
+is claimed.
+
+### Superseded checkpoint 17 record
+
 Checkpoint 17 is an exact-nine-path verified integration descending from
 clean verified predecessor
 `feb754b039a6077e1855fbff02a3a4f9846fc349`.  Its scope is exactly the two
