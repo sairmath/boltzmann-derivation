@@ -2584,6 +2584,97 @@ theorem two_mul_card_cAtom_le_sum_card_bondsOnLine (M : RawIncidence)
     Nat.mul_one] at hle
   omega
 
+
+/-! ## Bonds are partitioned by their line -/
+
+/-- The line an ov-segment lies on. -/
+noncomputable def lineOfSegment (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (segment : M.CSkeletonEdge) : M.Line :=
+  M.lineOfEdge (M.orientedCSkeletonEdge hpath segment).firstEdge
+
+theorem firstEdge_mem_segment (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (segment : M.CSkeletonEdge) :
+    (M.orientedCSkeletonEdge hpath segment).firstEdge ∈ segment.1 := by
+  rw [← M.orientedCSkeletonEdge_toFinset hpath segment, List.mem_toFinset]
+  exact OvSegment.firstEdge_mem _
+
+/-- **A segment meets a line exactly when it lies on it.** -/
+theorem mem_ovSegmentsOfLine_iff (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (line : M.Line)
+    (segment : M.CSkeletonEdge) :
+    segment ∈ M.ovSegmentsOfLine line ↔
+      M.lineOfSegment hpath segment = line := by
+  classical
+  constructor
+  · intro hmem
+    obtain ⟨edge, hedge, hseg⟩ := Finset.mem_image.mp hmem
+    have hline : M.lineOfEdge edge = line := (M.mem_edgesOfLine line edge).mp hedge
+    have hval : segment.1 = M.maximalOvSegmentEdges edge :=
+      (congrArg Subtype.val hseg).symm
+    have hfirst := M.firstEdge_mem_segment hpath segment
+    rw [hval] at hfirst
+    have hsame : M.SameMaximalOvSegment edge
+        (M.orientedCSkeletonEdge hpath segment).firstEdge :=
+      (M.mem_maximalOvSegmentEdges _ _).mp hfirst
+    rw [lineOfSegment, ← M.lineOfEdge_eq_of_sameMaximalOvSegment hsame]
+    exact hline
+  · intro hline
+    refine Finset.mem_image.mpr
+      ⟨(M.orientedCSkeletonEdge hpath segment).firstEdge, ?_, ?_⟩
+    · exact (M.mem_edgesOfLine line _).mpr hline
+    · have hclass : M.maximalOvSegmentEdges
+          (M.orientedCSkeletonEdge hpath segment).firstEdge = segment.1 :=
+        M.eq_of_mem_maximalOvSegments_of_mem
+          (M.maximalOvSegmentEdges_mem_maximalOvSegments _) segment.2
+          (M.self_mem_maximalOvSegmentEdges _)
+          (M.firstEdge_mem_segment hpath segment)
+      exact Subtype.ext hclass
+
+theorem ovSegmentsOfLine_eq_filter (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (line : M.Line) :
+    M.ovSegmentsOfLine line =
+      Finset.univ.filter fun segment : M.CSkeletonEdge =>
+        M.lineOfSegment hpath segment = line := by
+  classical
+  ext segment
+  rw [Finset.mem_filter]
+  simp only [Finset.mem_univ, true_and]
+  exact M.mem_ovSegmentsOfLine_iff hpath line segment
+
+/-- **The bonds are partitioned by the line they lie on.** -/
+theorem card_cSkeletonBond_eq_sum_card_bondsOnLine (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) :
+    Fintype.card (M.CSkeletonBond hpath) =
+      ∑ line : M.Line, (M.bondsOnLine hpath line).card := by
+  classical
+  rw [Fintype.card_subtype]
+  rw [Finset.card_eq_sum_card_fiberwise
+    (f := fun segment : M.CSkeletonEdge => M.lineOfSegment hpath segment)
+    (t := Finset.univ) (fun _ _ => Finset.mem_univ _)]
+  refine Finset.sum_congr rfl fun line _ => ?_
+  congr 1
+  show (Finset.univ.filter fun segment : M.CSkeletonEdge =>
+      M.cSkeletonEdgeForm hpath segment = .bond).filter
+      (fun segment => M.lineOfSegment hpath segment = line) =
+    M.bondsOnLine hpath line
+  rw [Finset.filter_filter]
+  show _ = (M.ovSegmentsOfLine line).filter fun segment =>
+    M.cSkeletonEdgeForm hpath segment = .bond
+  rw [M.ovSegmentsOfLine_eq_filter hpath line, Finset.filter_filter]
+  exact Finset.filter_congr fun segment _ => by tauto
+
+
+/-- **The counting inequality, in the intended terms.**
+
+Twice the collisions is at most the `C`-skeleton bonds plus the lines. -/
+theorem two_mul_card_cAtom_le_card_cSkeletonBond (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    2 * Fintype.card M.CAtom ≤
+      Fintype.card (M.CSkeletonBond hpath) + Fintype.card M.Line := by
+  rw [M.card_cSkeletonBond_eq_sum_card_bondsOnLine hpath]
+  exact M.two_mul_card_cAtom_le_sum_card_bondsOnLine hpath htop hbottom
+
 end RawIncidence
 
 end Boltzmann.Molecule

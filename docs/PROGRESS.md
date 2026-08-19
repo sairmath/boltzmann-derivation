@@ -22055,3 +22055,33 @@ above, and only then a bound on anything.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## The counting inequality, in the intended terms
+
+```text
+  2 * (collisions) <= (C-skeleton bonds) + (lines).
+```
+
+The remaining step was that a line's bonds partition the bonds.  A maximal
+ov-segment lies on a single line, so it has a line; a segment meets a line
+exactly when that is its line; and the bonds therefore split into fibres over
+the lines.  Summing gives the total, and the inequality of the last entry
+becomes the display above.
+
+This is the `C`-skeleton counterpart of the raw identity proved much earlier,
+and it is the counting half of the comparison between the collision-only line
+graph and the `C`-skeleton bond graph.
+
+### What is still missing
+
+The comparison itself: that the collision-only line graph's circuit rank is at
+most the `C`-skeleton bond graph's.  The counting above is what it needs, and
+the two graphs' component counts cancel because both sets of components are the
+clusters -- but the clusters-are-components fact is proved only for the line
+graph, not yet for the bond graph, and the comparison is not written.
+
+After that, the per-cluster statement by additivity of circuit rank, and only
+then a bound on anything.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
