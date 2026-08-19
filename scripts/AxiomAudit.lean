@@ -5710,3 +5710,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.card_le_card_layerClusterFinset_mul
 #print axioms Boltzmann.Molecule.MoleculeData.LineMeetsAtMostOneLayerComponent
 #print axioms Boltzmann.Molecule.card_layerComponent_le_card_linesCrossingAt
+#print axioms Boltzmann.Molecule.card_layerClusterCAtoms_le_card_layerClusterBonds
+#print axioms Boltzmann.Molecule.card_layerClusterBonds_le_of_recollisionCap
