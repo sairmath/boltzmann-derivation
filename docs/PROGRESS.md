@@ -21932,3 +21932,29 @@ Then the summation over a cluster's lines.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## Nothing above an edge means it is the top
+
+Two facts the upper slot needs, both proved.
+
+An edge of a traversal with no atom above it is the traversal's top edge.  The
+induction is short: each constructor supplies, for the edge it introduces, an
+atom sitting above it, so only the final edge escapes.
+
+The last edge of a maximal ov-segment has no `O`-serial successor.  A successor
+would lie in the segment by maximality, and a chain reaches its last element
+from every member, so the step back would close an `O`-serial cycle -- which the
+development already rules out.  The chain-reachability step is general list
+combinatorics and is proved here alongside.
+
+### What is still missing
+
+Putting them together.  If the upper slot of a segment is empty, no collision
+sits above its last edge; an overlap there would give an `O`-serial successor,
+which is now excluded; so no atom sits above it at all, and it is the line's top
+end.  Hence at most one segment above a collision fails to be a bond.  That
+assembly is not written, nor the per-line inequality it yields, nor the
+summation over a cluster's lines.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
