@@ -2260,6 +2260,78 @@ theorem one_le_cSkeletonEndpointSlotNumber_of_collision_topPort
     rfl
   omega
 
+
+/-! ## The only edge with nothing above it is the top end -/
+
+/-- **An edge of a traversal with no atom above it is the traversal's top
+edge.** -/
+theorem LineTraversal.eq_top_of_no_atom_above {M : RawIncidence}
+    {incoming top : M.Edge} {startAtom : M.Atom}
+    (walk : M.LineTraversal incoming startAtom top) :
+    ∀ edge ∈ walk.edges,
+      (∀ atom : M.Atom, ¬ M.EdgeAtAtomOnSide atom .bottom edge) →
+      edge = top := by
+  induction walk with
+  | @finish incoming top atom serial =>
+      intro edge hedge hno
+      simp only [LineTraversal.edges, List.mem_cons, List.not_mem_nil,
+        or_false] at hedge
+      rcases hedge with rfl | rfl
+      · exact absurd serial.1 (hno atom)
+      · rfl
+  | @step incoming bond top child parent serial parentVia rest ih =>
+      intro edge hedge hno
+      simp only [LineTraversal.edges, List.mem_cons] at hedge
+      rcases hedge with rfl | hedge
+      · exact absurd serial.1 (hno child)
+      · exact ih edge hedge hno
+
+/-- **A chain reaches its last element from every member.** -/
+theorem transGen_getLast_of_isChain {α : Type*} {R : α → α → Prop} :
+    ∀ (l : List α) (hne : l ≠ []), l.IsChain R → ∀ a ∈ l,
+      a = l.getLast hne ∨ Relation.TransGen R a (l.getLast hne) := by
+  intro l
+  induction l with
+  | nil =>
+      intro hne _ _ _
+      exact absurd rfl hne
+  | cons x rest ih =>
+      intro hne hchain a ha
+      cases rest with
+      | nil =>
+          simp only [List.mem_cons, List.not_mem_nil, or_false] at ha
+          exact Or.inl (by simpa [List.getLast] using ha)
+      | cons y tail =>
+          cases hchain with
+          | cons_cons hxy hrest =>
+              rw [List.getLast_cons (by simp)]
+              simp only [List.mem_cons] at ha
+              rcases ha with rfl | ha
+              · rcases ih (by simp) hrest y (by simp) with hy | hy
+                · exact Or.inr (hy ▸ Relation.TransGen.single hxy)
+                · exact Or.inr (Relation.TransGen.head hxy hy)
+              · exact ih (by simp) hrest a (List.mem_cons.mpr ha)
+
+
+/-- **The last edge of a maximal ov-segment has no `O`-serial successor.**
+
+A successor would lie in the segment by maximality, and the chain reaches its
+last edge from there, closing an `O`-serial cycle. -/
+theorem not_oSerialNext_lastEdge (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {segment : M.OvSegment}
+    (hmax : segment.IsMaximal) (other : M.Edge) :
+    ¬ M.OSerialNext segment.lastEdge other := by
+  intro hnext
+  have hmem : other ∈ segment.edges :=
+    hmax.mem_of_oSerialNext_of_mem hpath segment.lastEdge_mem hnext
+  rcases transGen_getLast_of_isChain segment.edges segment.nonempty
+    segment.chain other hmem with heq | htrans
+  · rw [heq] at hnext
+    exact OvSegment.LinePathWellFormed.oSerialNext_transGen_irrefl hpath _
+      (Relation.TransGen.single hnext)
+  · exact OvSegment.LinePathWellFormed.oSerialNext_transGen_irrefl hpath _
+      (Relation.TransGen.head hnext htrans)
+
 end RawIncidence
 
 end Boltzmann.Molecule

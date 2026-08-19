@@ -5865,3 +5865,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.firstEdge_orientedCSkeletonEdge_of_collision_topPort
 #print axioms Boltzmann.Molecule.RawIncidence.card_cAtomsAtEdgeSide_firstEdge_of_collision_topPort
 #print axioms Boltzmann.Molecule.RawIncidence.one_le_cSkeletonEndpointSlotNumber_of_collision_topPort
+#print axioms Boltzmann.Molecule.RawIncidence.LineTraversal.eq_top_of_no_atom_above
+#print axioms Boltzmann.Molecule.RawIncidence.transGen_getLast_of_isChain
+#print axioms Boltzmann.Molecule.RawIncidence.not_oSerialNext_lastEdge
