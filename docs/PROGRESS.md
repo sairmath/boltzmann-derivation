@@ -21602,3 +21602,42 @@ will need.  It is not applied here.
 
 Nothing in this entry bounds anything.  Nothing claims Proposition 7.2 or any
 part of it, and everything over `MainEstimateContext` remains vacuous.
+
+## The collision incidences, and where the per-line count is stuck
+
+A thin entry.  One theorem, and an assessment of the piece that is not done.
+
+### Proved
+
+The collision-only line graph has no loops, since a collision joins two
+distinct lines, so the handshake count applies: the incidences number twice the
+collisions.  This is the `C`-atom analogue of the earlier count, which included
+the overlaps.
+
+### The per-line count, and its obstacle
+
+What the per-cluster inequality needs is, per line, that the bonds on a line are
+one fewer than its collisions.  The bonds of a line are its ov-segments other
+than the two extreme ones, so this is the statement
+
+```text
+  (ov-segments of a line) = (collisions on that line) + 1.
+```
+
+The plan is an induction along the line's traversal: consecutive edges lie in
+the same ov-segment exactly when the atom between them is an overlap, so the
+segments are the blocks the collisions cut the line into.
+
+One direction of that is immediate -- an overlap between two edges puts them in
+one segment, by definition.  The other is not: two edges of a line could be
+joined by a chain of overlaps that does not run monotonically along the line,
+and ruling that out is the statement that a maximal ov-segment occupies a
+*contiguous* stretch of its line.  The development has that a segment lies on
+one line, but not that it is contiguous on it.  Nothing here assumes it.
+
+So the obstacle is now named precisely, and it is a single structural fact
+rather than a family of them.  It is not proved, and nothing in this entry
+bounds anything.
+
+Nothing claims Proposition 7.2 or any part of it, and everything over
+`MainEstimateContext` remains vacuous.
