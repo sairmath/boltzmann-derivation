@@ -21901,3 +21901,34 @@ Then the summation over a cluster's lines.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## The segment above a collision fills one endpoint slot
+
+### Read
+
+A `C`-skeleton edge's oriented representative runs bottom to top, and its two
+endpoint slots are the retained atom *below* its first edge and the retained
+atom *above* its last edge.  The representative's edge set is exactly the class,
+so the mirror lemmas apply to it: the edge above a collision, being in the
+class, is that representative's first edge.
+
+### Proved
+
+Hence the lower slot of the segment above a collision is filled, by that very
+collision, and the slot count is at least one.  A segment is a bond when the
+count is two, so what remains for the per-line inequality is the upper slot.
+
+### What is still missing
+
+That the upper slot is filled except for the line's topmost segment.  The shape
+of the argument is visible: the last edge of a maximal segment has no `O`-serial
+successor, so the atom above it, if any, is a collision and fills the slot; the
+segment therefore fails to be a bond only when its last edge has no atom above
+it at all, which should force it to be the line's top end.  That last step is
+not proved, and the development does not yet have "an edge with no atom above it
+is the line's top end".
+
+Then the summation over a cluster's lines.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
