@@ -21456,3 +21456,43 @@ assumes it.
 
 Nothing in this entry claims Proposition 7.2 or any part of it, and everything
 over `MainEstimateContext` remains vacuous.
+
+## The cluster relation, read in full, and the first step of the relativization
+
+### Read
+
+`DeletedClusterAdjacent` has exactly two clauses.  Two raw edges are adjacent
+when they meet at a `C`-atom, on any sides; or when they are serially adjacent
+through an `O`-atom.  So at a collision every incident edge stays connected,
+while at an overlap only the serial pair on one particle line does.
+
+That confirms the reading of the previous entry, which had been based on one
+clause: a cluster is a set of lines closed under collisions.  The guess is no
+longer a guess about the definition -- though the correspondence with the
+components of a `C`-atom-only line graph is still not proved as a theorem.
+
+### Proved
+
+Serial passage through *any* atom keeps the deleted cluster: through a `C`-atom
+by the first clause, through an `O`-atom by a lemma the development already had.
+By induction along a traversal, every edge of a line therefore has the same
+cluster, and so
+
+```text
+  the cluster of an edge depends only on its line.
+```
+
+Separately, and directly from the first clause, two edges meeting at one
+collision have the same cluster.  Together these say the two lines of a
+collision belong to one cluster, which is the adjacency half of the
+correspondence.
+
+### What this does not do
+
+It does not prove the converse -- that lines in one cluster are joined by a
+chain of collisions -- and so does not establish the correspondence.  It does
+not touch the counting identity, which is where the earlier assessment said the
+real cost lies.  Nothing here bounds anything.
+
+Nothing claims Proposition 7.2 or any part of it, and everything over
+`MainEstimateContext` remains vacuous.

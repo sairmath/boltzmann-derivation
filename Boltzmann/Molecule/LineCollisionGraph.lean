@@ -1413,6 +1413,82 @@ theorem circuitRank_atomBond_le_card_keptEdge (M : RawIncidence)
     ((M.atomBondMultigraph h).vertexDeletion removed).circuitRank_le_card_edge
   omega
 
+
+/-! ## The cluster of an edge depends only on its line -/
+
+/-- Serial passage through any atom keeps the deleted cluster. -/
+theorem deletedClusterOfEdge_eq_of_serialAt (M : RawIncidence) {atom : M.Atom}
+    {lower upper : M.Edge} (hserial : M.SerialAt atom lower upper) :
+    M.deletedClusterOfEdge lower = M.deletedClusterOfEdge upper := by
+  cases hkind : M.atomKind atom with
+  | C =>
+      rw [M.deletedClusterOfEdge_eq_iff]
+      exact Relation.EqvGen.rel _ _
+        (Or.inl ⟨atom, .bottom, .top, hkind, hserial.1, hserial.2.1⟩)
+  | O => exact M.deletedClusterOfEdge_eq_of_oSerialAt ⟨atom, hkind⟩ hserial
+
+/-- A traversal stays inside one deleted cluster. -/
+theorem deletedClusterOfEdge_eq_of_mem_traversal (M : RawIncidence)
+    {incoming top : M.Edge} {startAtom : M.Atom}
+    (walk : M.LineTraversal incoming startAtom top) :
+    ∀ edge ∈ walk.edges,
+      M.deletedClusterOfEdge edge = M.deletedClusterOfEdge incoming := by
+  induction walk with
+  | @finish incoming top atom serial =>
+      intro edge hedge
+      simp only [LineTraversal.edges, List.mem_cons, List.not_mem_nil,
+        or_false] at hedge
+      rcases hedge with rfl | rfl
+      · rfl
+      · exact (M.deletedClusterOfEdge_eq_of_serialAt serial).symm
+  | @step incoming bond top child parent serial parentVia rest ih =>
+      intro edge hedge
+      simp only [LineTraversal.edges, List.mem_cons] at hedge
+      rcases hedge with rfl | hrest
+      · rfl
+      · rw [ih edge hrest]
+        exact (M.deletedClusterOfEdge_eq_of_serialAt serial).symm
+
+/-- **Edges of one particle line lie in one deleted cluster.** -/
+theorem deletedClusterOfEdge_eq_of_lineOfEdge_eq (M : RawIncidence)
+    (h : M.LinePathWellFormed) {first second : M.Edge}
+    (hline : M.lineOfEdge first = M.lineOfEdge second) :
+    M.deletedClusterOfEdge first = M.deletedClusterOfEdge second := by
+  classical
+  set line := M.lineOfEdge first with hlinedef
+  have hfirst : first ∈ M.edgesOfLine line := (M.mem_edgesOfLine line _).mpr rfl
+  have hsecond : second ∈ M.edgesOfLine line :=
+    (M.mem_edgesOfLine line _).mpr hline.symm
+  by_cases hempty : M.edgeForm (h.lineEnds.bottomEndOf line).1 = .emptyEnd
+  · rw [h.edgesOfLine_eq_singleton_of_bottom_emptyEnd line hempty,
+      Finset.mem_singleton] at hfirst hsecond
+    rw [hfirst, hsecond]
+  · obtain ⟨_, startAtom, walk, _, _, hfinset⟩ :=
+      h.exists_traversal_of_bottom_not_emptyEnd line hempty
+    have hmemFirst : first ∈ walk.edges := by
+      rw [← List.mem_toFinset, hfinset]
+      exact hfirst
+    have hmemSecond : second ∈ walk.edges := by
+      rw [← List.mem_toFinset, hfinset]
+      exact hsecond
+    rw [M.deletedClusterOfEdge_eq_of_mem_traversal walk first hmemFirst,
+      M.deletedClusterOfEdge_eq_of_mem_traversal walk second hmemSecond]
+
+/-- **Two edges meeting at one collision lie in one deleted cluster.**
+
+With the previous lemma this says that the two particle lines of a collision
+belong to the same cluster: the clusters are the components of the line graph
+built from the `C`-atoms alone. -/
+theorem deletedClusterOfEdge_eq_of_cAtom (M : RawIncidence) {atom : M.Atom}
+    (hkind : M.atomKind atom = .C) {firstSide secondSide : Side}
+    {first second : M.Edge}
+    (hfirst : M.EdgeAtAtomOnSide atom firstSide first)
+    (hsecond : M.EdgeAtAtomOnSide atom secondSide second) :
+    M.deletedClusterOfEdge first = M.deletedClusterOfEdge second := by
+  rw [M.deletedClusterOfEdge_eq_iff]
+  exact Relation.EqvGen.rel _ _
+    (Or.inl ⟨atom, firstSide, secondSide, hkind, hfirst, hsecond⟩)
+
 end RawIncidence
 
 end Boltzmann.Molecule
