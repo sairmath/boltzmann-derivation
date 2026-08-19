@@ -1,5 +1,5 @@
 import Boltzmann.Combinatorics.FiniteMultigraphComponentRestriction
-import Boltzmann.Molecule.DeletedClusterGraph
+import Boltzmann.Molecule.DeletedClusterGraphComponents
 
 /-!
 # The graph carrying Proposition 7.2's collision count
@@ -2073,6 +2073,130 @@ theorem eq_of_sameMaximalOvSegment_of_no_previous (M : RawIncidence)
     eq_head_of_isChain_of_no_previous segment.edges segment.nonempty
       segment.chain second hsecondMem hsecond
   rw [hfirstHead, hsecondHead]
+
+
+/-! ## The top-port mirror -/
+
+/-- Every atom's two top ports reach two distinct lines. -/
+theorem card_topLinesAtAtom (M : RawIncidence) (hpath : M.LinePathWellFormed)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    (atom : M.Atom) : (M.topLinesAtAtom atom).card = 2 := by
+  classical
+  have hsub := M.bottomLinesAtAtom_subset_topLinesAtAtom hpath atom
+  have hbot := M.card_bottomLinesAtAtom hpath hbottom atom
+  have htopcard : (M.topLinesAtAtom atom).card ≤ 2 := by
+    unfold topLinesAtAtom
+    exact le_trans Finset.card_image_le (le_of_eq (htop atom))
+  have heq : M.bottomLinesAtAtom atom = M.topLinesAtAtom atom :=
+    Finset.eq_of_subset_of_card_le hsub (by omega)
+  rw [← heq]
+  exact hbot
+
+theorem linesAtAtom_eq_topLinesAtAtom (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (atom : M.Atom) :
+    M.linesAtAtom atom = M.topLinesAtAtom atom := by
+  classical
+  have hsub := M.bottomLinesAtAtom_subset_topLinesAtAtom hpath atom
+  have hbot := M.card_bottomLinesAtAtom hpath hbottom atom
+  have htopcard : (M.topLinesAtAtom atom).card ≤ 2 := by
+    unfold topLinesAtAtom
+    exact le_trans Finset.card_image_le (le_of_eq (htop atom))
+  have heq : M.bottomLinesAtAtom atom = M.topLinesAtAtom atom :=
+    Finset.eq_of_subset_of_card_le hsub (by omega)
+  rw [M.linesAtAtom_eq_bottomLinesAtAtom hpath htop hbottom atom, heq]
+
+/-- The top ports of one atom reach distinct lines. -/
+theorem injOn_lineOfPortEdge_topPortsAt (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (atom : M.Atom) :
+    Set.InjOn (fun port => M.lineOfEdge (M.portEdge port))
+      (M.topPortsAt atom) := by
+  classical
+  refine Finset.card_image_iff.mp ?_
+  rw [show (M.topPortsAt atom).image
+      (fun port => M.lineOfEdge (M.portEdge port)) = M.topLinesAtAtom atom from
+    rfl, M.card_topLinesAtAtom hpath htop hbottom atom, htop atom]
+
+/-- The top ports of collisions whose edge lies on a given line. -/
+def collisionTopPortsOnLine (M : RawIncidence) (line : M.Line) :
+    Finset M.Port := by
+  classical
+  exact M.portFinset.filter fun port =>
+    M.portSide port = .top ∧ M.atomKind (M.portAtom port) = .C ∧
+      M.lineOfEdge (M.portEdge port) = line
+
+@[simp] theorem mem_collisionTopPortsOnLine (M : RawIncidence) (line : M.Line)
+    (port : M.Port) :
+    port ∈ M.collisionTopPortsOnLine line ↔
+      M.portSide port = .top ∧ M.atomKind (M.portAtom port) = .C ∧
+        M.lineOfEdge (M.portEdge port) = line := by
+  classical
+  simp [collisionTopPortsOnLine]
+
+/-- The edge above a collision has no `O`-serial predecessor. -/
+theorem not_oSerialNext_of_collision_topPort (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {port : M.Port}
+    (hside : M.portSide port = .top)
+    (hkind : M.atomKind (M.portAtom port) = .C) (other : M.Edge) :
+    ¬ M.OSerialNext other (M.portEdge port) := by
+  obtain ⟨lower, hserial⟩ := hpath.exists_serialAt_of_top_incidence
+    (atom := M.portAtom port)
+    ⟨port, (M.mem_portsAtAtomOnSide _ _ port).mpr ⟨rfl, hside⟩, rfl⟩
+  exact M.not_oSerialNext_of_cAtom_below hpath hkind hserial other
+
+theorem injOn_maximalOvSegmentOf_topPortEdge (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (line : M.Line) :
+    Set.InjOn (fun port => M.maximalOvSegmentOf (M.portEdge port))
+      (M.collisionTopPortsOnLine line) := by
+  intro first hfirst second hsecond heq
+  obtain ⟨hfirstSide, hfirstKind, _⟩ :=
+    (M.mem_collisionTopPortsOnLine line first).mp (Finset.mem_coe.mp hfirst)
+  obtain ⟨hsecondSide, hsecondKind, _⟩ :=
+    (M.mem_collisionTopPortsOnLine line second).mp (Finset.mem_coe.mp hsecond)
+  have hclass :
+      M.SameMaximalOvSegment (M.portEdge first) (M.portEdge second) :=
+    (M.maximalOvSegmentEdges_eq_iff _ _).mp (congrArg Subtype.val heq)
+  have hedge : M.portEdge first = M.portEdge second :=
+    M.eq_of_sameMaximalOvSegment_of_no_previous hpath
+      (M.not_oSerialNext_of_collision_topPort hpath hfirstSide hfirstKind)
+      (M.not_oSerialNext_of_collision_topPort hpath hsecondSide hsecondKind)
+      hclass
+  exact M.port_eq_of_portEdge_of_portSide hpath rfl hfirstSide hedge.symm
+    hsecondSide
+
+/-- **A line's collision top ports count its collisions.** -/
+theorem card_collisionTopPortsOnLine (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (line : M.Line) :
+    (M.collisionTopPortsOnLine line).card =
+      (M.collisionsOnLine line).card := by
+  classical
+  refine Finset.card_bij (fun port _ => M.portAtom port) ?_ ?_ ?_
+  · intro port hport
+    obtain ⟨_, hkind, hline⟩ := (M.mem_collisionTopPortsOnLine line port).mp hport
+    exact (M.mem_collisionsOnLine line _).mpr ⟨⟨port, rfl, hline⟩, hkind⟩
+  · intro first hfirst second hsecond heq
+    obtain ⟨hfirstSide, _, hfirstLine⟩ :=
+      (M.mem_collisionTopPortsOnLine line first).mp hfirst
+    obtain ⟨hsecondSide, _, hsecondLine⟩ :=
+      (M.mem_collisionTopPortsOnLine line second).mp hsecond
+    refine M.injOn_lineOfPortEdge_topPortsAt hpath htop hbottom
+      (M.portAtom first) ?_ ?_ ?_
+    · exact Finset.mem_coe.mpr ((M.mem_topPortsAt _ first).mpr ⟨rfl, hfirstSide⟩)
+    · exact Finset.mem_coe.mpr
+        ((M.mem_topPortsAt _ second).mpr ⟨heq.symm, hsecondSide⟩)
+    · exact hfirstLine.trans hsecondLine.symm
+  · intro atom hatom
+    obtain ⟨honLine, hkind⟩ := (M.mem_collisionsOnLine line atom).mp hatom
+    have hmem : line ∈ M.linesAtAtom atom :=
+      (M.mem_linesAtAtom atom line).mpr honLine
+    rw [M.linesAtAtom_eq_topLinesAtAtom hpath htop hbottom atom] at hmem
+    obtain ⟨port, hport, hline⟩ := Finset.mem_image.mp hmem
+    obtain ⟨hportAtom, hportSide⟩ := (M.mem_topPortsAt atom port).mp hport
+    refine ⟨port, ?_, hportAtom⟩
+    exact (M.mem_collisionTopPortsOnLine line port).mpr
+      ⟨hportSide, by rw [hportAtom]; exact hkind, hline⟩
 
 end RawIncidence
 

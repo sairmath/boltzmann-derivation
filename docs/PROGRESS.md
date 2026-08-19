@@ -21871,3 +21871,33 @@ is written.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## The top-port mirror
+
+### Proved
+
+The whole bottom-port apparatus, again at the top of a collision, which is the
+side the bond count needs: the map sends a collision to the segment *above* it,
+and those segments are the bonds -- except the topmost.
+
+The pieces: an atom's two top ports reach two distinct lines, since the two
+top-side lines are the same pair as the two bottom-side ones and there are two
+of them; a collision's top port therefore identifies the line, and the top ports
+of collisions on a line count those collisions; the edge above a collision has
+no `O`-serial predecessor, so distinct such ports give distinct segments.
+
+`exists_serialAt_of_top_incidence` supplied the serial witness at the top side;
+it lives in the deleted-cluster components module, now imported here.
+
+### What is still missing
+
+The step that makes these segments bonds.  A segment above a collision has a
+collision below its first edge, so one of its two endpoint slots is filled; it
+is a bond when the other is too, and it fails only for the line's topmost
+segment.  That is the remaining piece of the per-line inequality, and it is not
+written.
+
+Then the summation over a cluster's lines.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
