@@ -2365,6 +2365,165 @@ theorem lastEdge_eq_topEnd_of_no_cAtom_above (M : RawIncidence)
       rw [hportEdge] at hserial
       exact M.not_oSerialNext_lastEdge hpath hmax upper ⟨atom, hkind, hserial⟩
 
+
+/-! ## At most one collision of a line has a non-bond segment above it -/
+
+/-- A collision whose segment above is not a bond has that segment reaching the
+line's top end. -/
+theorem sameMaximalOvSegment_topEnd_of_collisionTopPort_of_not_bond
+    (M : RawIncidence) (hpath : M.LinePathWellFormed) {line : M.Line}
+    (hnonempty : M.edgeForm (hpath.lineEnds.bottomEndOf line).1 ≠ .emptyEnd)
+    {port : M.Port} (hport : port ∈ M.collisionTopPortsOnLine line)
+    (hnot : M.cSkeletonEdgeForm hpath
+      (M.maximalOvSegmentOf (M.portEdge port)) ≠ .bond) :
+    M.SameMaximalOvSegment (M.portEdge port)
+      (hpath.lineEnds.topEndOf line).1 := by
+  classical
+  obtain ⟨hside, hkind, hlinePort⟩ :=
+    (M.mem_collisionTopPortsOnLine line port).mp hport
+  have hlastMem : (M.orientedCSkeletonEdge hpath
+      (M.maximalOvSegmentOf (M.portEdge port))).lastEdge ∈
+      (M.maximalOvSegmentOf (M.portEdge port)).1 := by
+    rw [← M.orientedCSkeletonEdge_toFinset hpath
+      (M.maximalOvSegmentOf (M.portEdge port)), List.mem_toFinset]
+    exact OvSegment.lastEdge_mem _
+  have hsameLast : M.SameMaximalOvSegment (M.portEdge port)
+      (M.orientedCSkeletonEdge hpath
+        (M.maximalOvSegmentOf (M.portEdge port))).lastEdge :=
+    (M.mem_maximalOvSegmentEdges _ _).mp hlastMem
+  have hline : M.lineOfEdge (M.orientedCSkeletonEdge hpath
+      (M.maximalOvSegmentOf (M.portEdge port))).lastEdge = line := by
+    rw [← M.lineOfEdge_eq_of_sameMaximalOvSegment hsameLast]
+    exact hlinePort
+  have hlower :=
+    M.card_cAtomsAtEdgeSide_firstEdge_of_collision_topPort hpath hside hkind
+  have hslot : M.cSkeletonEndpointSlotNumber hpath
+        (M.maximalOvSegmentOf (M.portEdge port)) =
+      (M.cAtomsAtEdgeSide (M.orientedCSkeletonEdge hpath
+          (M.maximalOvSegmentOf (M.portEdge port))).firstEdge .top).card +
+        (M.cAtomsAtEdgeSide (M.orientedCSkeletonEdge hpath
+          (M.maximalOvSegmentOf (M.portEdge port))).lastEdge .bottom).card :=
+    rfl
+  have hnotTwo : M.cSkeletonEndpointSlotNumber hpath
+      (M.maximalOvSegmentOf (M.portEdge port)) ≠ 2 := by
+    intro htwo
+    exact hnot ((M.cSkeletonEdgeForm_eq_bond_iff hpath _).mpr htwo)
+  have hupperLe := M.card_cAtomsAtEdgeSide_le_one hpath
+    (M.orientedCSkeletonEdge hpath
+      (M.maximalOvSegmentOf (M.portEdge port))).lastEdge .bottom
+  have hupper : (M.cAtomsAtEdgeSide (M.orientedCSkeletonEdge hpath
+      (M.maximalOvSegmentOf (M.portEdge port))).lastEdge .bottom).card = 0 := by
+    omega
+  have hno : ∀ atom : M.CAtom, ¬ M.EdgeAtAtomOnSide atom.1 .bottom
+      (M.orientedCSkeletonEdge hpath
+        (M.maximalOvSegmentOf (M.portEdge port))).lastEdge := by
+    intro atom hatom
+    rw [Finset.card_eq_zero, Finset.eq_empty_iff_forall_notMem] at hupper
+    exact hupper atom ((M.mem_cAtomsAtEdgeSide _ _ atom).mpr hatom)
+  have hlast := M.lastEdge_eq_topEnd_of_no_cAtom_above hpath hnonempty
+    (M.orientedCSkeletonEdge_isMaximal hpath
+      (M.maximalOvSegmentOf (M.portEdge port))) hline hno
+  rw [hlast] at hsameLast
+  exact hsameLast
+
+/-- **At most one collision of a line has a non-bond segment above it.** -/
+theorem eq_of_collisionTopPorts_of_not_bond (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {line : M.Line}
+    (hnonempty : M.edgeForm (hpath.lineEnds.bottomEndOf line).1 ≠ .emptyEnd)
+    {first second : M.Port}
+    (hfirst : first ∈ M.collisionTopPortsOnLine line)
+    (hsecond : second ∈ M.collisionTopPortsOnLine line)
+    (hfirstNot : M.cSkeletonEdgeForm hpath
+      (M.maximalOvSegmentOf (M.portEdge first)) ≠ .bond)
+    (hsecondNot : M.cSkeletonEdgeForm hpath
+      (M.maximalOvSegmentOf (M.portEdge second)) ≠ .bond) :
+    first = second := by
+  obtain ⟨hfirstSide, hfirstKind, _⟩ :=
+    (M.mem_collisionTopPortsOnLine line first).mp hfirst
+  obtain ⟨hsecondSide, hsecondKind, _⟩ :=
+    (M.mem_collisionTopPortsOnLine line second).mp hsecond
+  have hsame : M.SameMaximalOvSegment (M.portEdge first) (M.portEdge second) :=
+    M.sameMaximalOvSegment_trans
+      (M.sameMaximalOvSegment_topEnd_of_collisionTopPort_of_not_bond hpath
+        hnonempty hfirst hfirstNot)
+      (M.sameMaximalOvSegment_symm
+        (M.sameMaximalOvSegment_topEnd_of_collisionTopPort_of_not_bond hpath
+          hnonempty hsecond hsecondNot))
+  have hedge : M.portEdge first = M.portEdge second :=
+    M.eq_of_sameMaximalOvSegment_of_no_previous hpath
+      (M.not_oSerialNext_of_collision_topPort hpath hfirstSide hfirstKind)
+      (M.not_oSerialNext_of_collision_topPort hpath hsecondSide hsecondKind)
+      hsame
+  exact M.port_eq_of_portEdge_of_portSide hpath rfl hfirstSide hedge.symm
+    hsecondSide
+
+
+/-- The `C`-skeleton bonds carried by a line. -/
+noncomputable def bondsOnLine (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (line : M.Line) :
+    Finset M.CSkeletonEdge := by
+  classical
+  exact (M.ovSegmentsOfLine line).filter fun segment =>
+    M.cSkeletonEdgeForm hpath segment = .bond
+
+/-- **A line carries at most one more collision than bonds.**
+
+Each collision has the ov-segment above it, those segments are distinct, and all
+but at most one of them is a bond. -/
+theorem card_collisionsOnLine_le_card_bondsOnLine_add_one (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (line : M.Line) :
+    (M.collisionsOnLine line).card ≤ (M.bondsOnLine hpath line).card + 1 := by
+  classical
+  by_cases hempty : M.edgeForm (hpath.lineEnds.bottomEndOf line).1 = .emptyEnd
+  · have hzero : M.collisionsOnLine line = ∅ := by
+      unfold collisionsOnLine
+      rw [M.atomsOnLine_eq_empty_of_bottom_emptyEnd hpath line hempty]
+      exact Finset.filter_empty _
+    rw [hzero, Finset.card_empty]
+    omega
+  · rw [← M.card_collisionTopPortsOnLine hpath htop hbottom line]
+    have hsplit := Finset.card_filter_add_card_filter_not
+      (s := M.collisionTopPortsOnLine line)
+      (p := fun port : M.Port => M.cSkeletonEdgeForm hpath
+        (M.maximalOvSegmentOf (M.portEdge port)) = .bond)
+    have hbond : ((M.collisionTopPortsOnLine line).filter
+        fun port : M.Port => M.cSkeletonEdgeForm hpath
+          (M.maximalOvSegmentOf (M.portEdge port)) = .bond).card ≤
+        (M.bondsOnLine hpath line).card := by
+      refine Finset.card_le_card_of_injOn
+        (fun port => M.maximalOvSegmentOf (M.portEdge port)) ?_ ?_
+      · intro port hport
+        obtain ⟨hmem, hform⟩ :=
+          Finset.mem_filter.mp (Finset.mem_coe.mp hport)
+        obtain ⟨_, _, hline⟩ :=
+          (M.mem_collisionTopPortsOnLine line port).mp hmem
+        refine Finset.mem_coe.mpr ?_
+        show M.maximalOvSegmentOf (M.portEdge port) ∈
+          (M.ovSegmentsOfLine line).filter fun segment =>
+            M.cSkeletonEdgeForm hpath segment = .bond
+        refine Finset.mem_filter.mpr ⟨?_, hform⟩
+        show M.maximalOvSegmentOf (M.portEdge port) ∈
+          (M.edgesOfLine line).image M.maximalOvSegmentOf
+        exact Finset.mem_image.mpr
+          ⟨M.portEdge port, (M.mem_edgesOfLine line _).mpr hline, rfl⟩
+      · intro a ha b hb heq
+        refine M.injOn_maximalOvSegmentOf_topPortEdge hpath line ?_ ?_ heq
+        · exact Finset.mem_coe.mpr
+            (Finset.mem_filter.mp (Finset.mem_coe.mp ha)).1
+        · exact Finset.mem_coe.mpr
+            (Finset.mem_filter.mp (Finset.mem_coe.mp hb)).1
+    have hnotbond : ((M.collisionTopPortsOnLine line).filter
+        fun port : M.Port => ¬ (M.cSkeletonEdgeForm hpath
+          (M.maximalOvSegmentOf (M.portEdge port)) = .bond)).card ≤ 1 := by
+      refine Finset.card_le_one.mpr ?_
+      intro a ha b hb
+      obtain ⟨haMem, haNot⟩ := Finset.mem_filter.mp ha
+      obtain ⟨hbMem, hbNot⟩ := Finset.mem_filter.mp hb
+      exact M.eq_of_collisionTopPorts_of_not_bond hpath hempty haMem hbMem
+        haNot hbNot
+    omega
+
 end RawIncidence
 
 end Boltzmann.Molecule

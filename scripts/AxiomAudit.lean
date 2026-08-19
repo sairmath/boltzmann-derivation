@@ -5869,3 +5869,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.transGen_getLast_of_isChain
 #print axioms Boltzmann.Molecule.RawIncidence.not_oSerialNext_lastEdge
 #print axioms Boltzmann.Molecule.RawIncidence.lastEdge_eq_topEnd_of_no_cAtom_above
+#print axioms Boltzmann.Molecule.RawIncidence.sameMaximalOvSegment_topEnd_of_collisionTopPort_of_not_bond
+#print axioms Boltzmann.Molecule.RawIncidence.eq_of_collisionTopPorts_of_not_bond
+#print axioms Boltzmann.Molecule.RawIncidence.bondsOnLine
+#print axioms Boltzmann.Molecule.RawIncidence.card_collisionsOnLine_le_card_bondsOnLine_add_one
