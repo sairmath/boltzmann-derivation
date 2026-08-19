@@ -132,6 +132,7 @@ import Boltzmann.Estimates.TensorDifference
 import Boltzmann.Estimates.TwoParticle
 import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
+import Boltzmann.HardSphere.ClusterBondGraphComparison
 import Boltzmann.HardSphere.ClusterExpansion
 import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentBridge
 import Boltzmann.HardSphere.ClusterExpansionCanonicalComponentFamily

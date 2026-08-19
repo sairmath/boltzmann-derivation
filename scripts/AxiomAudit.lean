@@ -5912,3 +5912,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.card_cSkeletonCluster_le_card_line
 #print axioms Boltzmann.Molecule.RawIncidence.card_cAtom_le_of_componentSubgraph_circuitRank_le
 #print axioms Boltzmann.Molecule.RawIncidence.edgeComponent_cSkeletonBondMultigraph
+#print axioms Boltzmann.HardSphere.definition57_mem_exactClusterCAtoms_iff_deletedClusterOfCAtom
+#print axioms Boltzmann.HardSphere.clusterCAtomEquiv

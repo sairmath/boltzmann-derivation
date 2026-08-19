@@ -22403,3 +22403,31 @@ of its lower boundary collision, whichever endpoint is chosen to name it.
 
 Nothing claims Proposition 7.2 or any part of it, and everything over
 `MainEstimateContext` remains vacuous.
+
+## The vertex half of the comparison
+
+A new module on the hard-sphere side, which is where the two layers can meet:
+this one may import the molecule layer, and the molecule layer may not import
+it.
+
+### Proved
+
+The membership dictionary: a collision belongs to an exact cluster exactly when
+its own deleted cluster is that one.  Forward, any edge at a collision carries
+the collision's cluster; backward, the collision's own bottom-port edge is such
+an edge.
+
+With it, the vertex equivalence falls out as a change of predicate on a
+subtype -- the collisions of an exact cluster are the collisions in the
+corresponding component of the global bond multigraph, the cluster being named
+by one of its collisions.
+
+### What is still missing
+
+The edge equivalence, the compatibility of endpoints, and hence the isomorphism
+and the equality of circuit ranks.  Until those exist the recollision bound
+cannot be transferred, and the collision bound stays conditional on a hypothesis
+no proved statement discharges.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
