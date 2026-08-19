@@ -413,6 +413,21 @@ theorem circuitRank_le_vertexDeletion_add
   simp only [circuitRank]
   omega
 
+/-- Components are no more numerous than vertices. -/
+theorem card_component_le_card_vertex
+    (G : FiniteUndirectedMultigraph Vertex Edge) :
+    Fintype.card G.Component ≤ Fintype.card Vertex :=
+  Fintype.card_le_of_surjective (fun vertex => G.componentOf vertex)
+    (fun component => ⟨Quotient.out component, Quotient.out_eq component⟩)
+
+/-- **The circuit rank never exceeds the edge count.** -/
+theorem circuitRank_le_card_edge (G : FiniteUndirectedMultigraph Vertex Edge) :
+    G.circuitRank ≤ (Fintype.card Edge : ℤ) := by
+  have hle : (Fintype.card G.Component : ℤ) ≤ (Fintype.card Vertex : ℤ) := by
+    exact_mod_cast G.card_component_le_card_vertex
+  simp only [circuitRank]
+  omega
+
 end
 
 end FiniteUndirectedMultigraph

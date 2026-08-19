@@ -1395,6 +1395,24 @@ theorem circuitRank_atomBond_le_vertexDeletion (M : RawIncidence)
     removed
   omega
 
+
+/-- **The atom/bond circuit rank is bounded by a raw count.**
+
+Deleting a set of atoms costs at most four bonds apiece, and what is left has
+circuit rank at most its own edge count.  So the rank is bounded by the number
+of bonds avoiding the deleted atoms, plus four per deleted atom -- with no
+circuit rank left on the right. -/
+theorem circuitRank_atomBond_le_card_keptEdge (M : RawIncidence)
+    (h : M.BondOrientationWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (removed : Finset M.Atom) :
+    (M.atomBondMultigraph h).circuitRank ≤
+      (Fintype.card ((M.atomBondMultigraph h).KeptEdge removed) : ℤ) +
+        4 * (removed.card : ℤ) := by
+  have hdelete := M.circuitRank_atomBond_le_vertexDeletion h htop hbottom removed
+  have hrank :=
+    ((M.atomBondMultigraph h).vertexDeletion removed).circuitRank_le_card_edge
+  omega
+
 end RawIncidence
 
 end Boltzmann.Molecule

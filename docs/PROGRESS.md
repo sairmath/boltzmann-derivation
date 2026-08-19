@@ -21372,3 +21372,42 @@ written.
 
 Nothing here claims Proposition 7.2 or any part of it, and everything over
 `MainEstimateContext` remains vacuous.
+
+## A raw bound on the atom/bond rank, and a route that turns out to be circular
+
+### Added
+
+The circuit rank never exceeds the edge count, since components never outnumber
+vertices.  Combined with the deletion bound, the atom/bond rank satisfies
+
+```text
+  rank(atom/bond) <= (bonds avoiding the deleted atoms) + 4 * (atoms deleted),
+```
+
+with no circuit rank left on the right-hand side.  Applied to the `O`-atoms, the
+right-hand side is a count of raw bonds plus four per overlap.
+
+### A route closed off
+
+The obvious next step looked like bounding the surviving graph by the clusters:
+each surviving bond is a `C`-skeleton bond, so the surviving edge count is at
+most the total number of cluster bonds, and the per-cluster recollision bound
+would then finish it.
+
+It does not.  Per cluster, `recollisions = bonds - C-atoms + 1`, so bounding a
+cluster's bonds by `Gamma` needs a bound on that cluster's `C`-atoms -- which is
+exactly what the whole argument is trying to prove.  The detour is circular.
+
+This confirms from a second direction what was recorded earlier: the per-cluster
+statement `C-atoms <= lines - 1 + recollisions` has to be proved on the cluster's
+own graphs.  It is Proposition 7.2's Part 1, and neither the counting identities
+nor the general rank tools substitute for it.
+
+### What this step does not do
+
+It does not bound the surviving bond count by anything, so it does not bound the
+rank.  It converts the problem from one about circuit ranks to one about a raw
+bond count, which is where the circularity above bites.
+
+Nothing here claims Proposition 7.2 or any part of it, and everything over
+`MainEstimateContext` remains vacuous.
