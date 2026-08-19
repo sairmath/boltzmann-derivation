@@ -10923,6 +10923,71 @@ paths: the source, both registries, and five English ledgers.  `Boltzmann.lean`
 is unchanged.  During dirty static integration the index is empty and no
 integrated Lean/full verification, staging, or commit occurs.
 
+## Fixed-scale Proposition-3.25 parameters and common family construction
+
+Freeze the following four public declarations in this exact dependency,
+source, print, and registry order:
+
+```lean
+Boltzmann.Molecule.Proposition325Parameters.ofFixedScales
+Boltzmann.Molecule.Proposition325Parameters.ofPositiveTimeFixedScales
+Boltzmann.Molecule.Proposition325Dependencies.toInitialLaw
+Boltzmann.Estimates.CommonPositiveTimeContextFamily.ofFixedScales
+```
+
+Freeze `Boltzmann/Molecule/Proposition325ParameterConstruction.lean` at
+SHA-256
+`9be5c163d4c799909c3f2c0458f82a82578752f1e72702112ec330de1dff65a3`
+(158 lines, 6547 bytes, one import, three public declarations, five private
+declarations).  Freeze
+`Boltzmann/Estimates/PositiveTimeCommonContextFamilyConstruction.lean` at
+SHA-256
+`fb480e42c9cd75151ad2f37e6ee4b45ae5d12d38f66075d2e6a7fbebe63bea62`
+(98 lines, 4333 bytes, two imports, one public declaration, no private
+declaration).  The five private cap helpers remain source-local and absent
+from both registries.
+
+`ofFixedScales` takes already chosen `d`, `L`, positive epsilon data,
+`Gamma`, and one positive parameter `Cstar`, plus an arbitrary positive
+width.  It freezes the exact Definition-1.6(2)--(3), equation-(1.32)
+recurrences `Lambda_ell = A_ell^(10*d)` and
+`A_(ell-1) = Lambda_ell^(10*d)`.  For the terminal field it stores
+`Nat.floor |Real.log epsilon|` and proves the literal range equivalence
+between a natural particle index and the paper's real cap.  Freeze that this
+is a Lean refinement, not definitional equality of a natural and a real.
+
+`ofPositiveTimeFixedScales` changes only the width to the selected
+`t/L` expression from Definition 1.6(1)/equation (1.30), page 13.  The
+quantifier is one supplied `t : Ioc 0 T`; no interval subdivision is proved.
+`toInitialLaw` projects exactly the supplied Definition-1.3/equation-(1.7)
+initial-law fields on page 5.
+
+`CommonPositiveTimeContextFamily.ofFixedScales` retains fixed `d`, `L`, `T`,
+epsilon, beta, `Cstar14`, `f0`, `f`, and `originalFlow`, followed by their
+fixed-scale hypotheses and both parameter/context `Cstar` choices.  Its
+genuinely time-dependent arguments remain exactly `data`,
+`hinitialDensity`, and `hflow`.  It constructs the context at each selected
+time, uses the equation-(1.7) initial-law projection, copies the supplied
+equation-(1.11) flow seam, and fills the family equalities definitionally.
+Its equation-(1.30) claim is selected-time only, and its equation-(1.32)
+content is the imported natural-floor recurrence refinement.
+
+Freeze the nonclaims: neither owner proves equations (1.31), (1.33), or
+(1.34), an allowed-dependency hierarchy, or the displayed equation-(1.30)
+subdivision.  Neither chooses the fixed scalars or constructs Section-4--5
+data, `hinitialDensity`, `hflow`, the original hard-sphere flow, six reduced
+analytic fields, `f 0 = f0`, `ZeroTimeCorrelationBound`, an exact-root-fiber
+or Formulae/enumeration payload, Proposition 5.18, `B0`, or Theorem 1.  The
+family shell alone therefore cannot inhabit a current positive or closed
+capstone.
+
+From clean predecessor `2b1301d...`, freeze actual-to-pending counts
+9,488/832/833/DAG 832-1776/5,279/7,432/English 16/links 16-11 to
+9,490/834/835/DAG 834-1779/5,283/7,436/English 16/links 16-11 in exactly ten
+paths: both sources, umbrella, both registries, and five English ledgers.
+During dirty static integration the index is empty and no integrated
+Lean/full verification, staging, or commit occurs.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

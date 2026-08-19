@@ -8888,3 +8888,42 @@ From clean predecessor `b202c21...`, actual
 the registries to 5,279/7,432 in this exact-eight-path integration.
 `Boltzmann.lean` is unchanged, the index is empty, and no integrated Lean/full
 verification, staging, or commit occurs during dirty static integration.
+
+### Fixed-scale Proposition-3.25 parameters and common family shell
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.6(2)--(3), equation (1.32), p. 14 | `Boltzmann.Molecule.Proposition325Parameters.ofFixedScales` | From already chosen scalars, constructs the exact cap recurrences.  The real terminal cap is refined to `Nat.floor |log epsilon|`, with an exact range equivalence rather than a definitional real/natural equality. |
+| Definition 1.6(1), equation (1.30), p. 13 | `Boltzmann.Molecule.Proposition325Parameters.ofPositiveTimeFixedScales` | Specializes `tau` to `t/L` for one supplied `t : Ioc 0 T`; proves no global interval subdivision. |
+| Definition 1.3, equation (1.7), p. 5 | `Boltzmann.Molecule.Proposition325Dependencies.toInitialLaw` | Projects the one-particle density, its real realization, and initial sector law already stored in supplied Section-4--5 dependency data. |
+| Definition 1.3/equation (1.7) and supplied equation-(1.11) seam, p. 5; Definition 1.6(1)/equation (1.30), p. 13; Definition 1.6(2)--(3)/equation (1.32), p. 14 | `Boltzmann.Estimates.CommonPositiveTimeContextFamily.ofFixedScales` | Constructs the common positive-time family shell from fixed scalars plus supplied `data`, `hinitialDensity`, and `hflow`.  The initial-law match is definitional; the initial-density and original-flow witnesses remain premises. |
+
+Freeze the parameter owner at SHA-256
+`9be5c163d4c799909c3f2c0458f82a82578752f1e72702112ec330de1dff65a3`
+(158 lines/6547 bytes/imports one/public three/private five) and the family
+owner at
+`fb480e42c9cd75151ad2f37e6ee4b45ae5d12d38f66075d2e6a7fbebe63bea62`
+(98 lines/4333 bytes/imports two/public one/private zero).  Register only the
+four public declarations in table order; none of the five private recurrence
+helpers is an API declaration.
+
+Equation (1.30) is consumed separately at each selected positive time and is
+not promoted to the displayed subdivision.  Equation (1.32)'s paper-level
+real terminal cap and Lean's natural cardinality cap are connected by the
+proved floor/range refinement, not by a false type-level equality.  Equations
+(1.31), (1.33), and (1.34), including their allowed-dependency content, are
+not proved or implemented.
+
+The shell is not a construction of the theorem premises that remain
+mathematical.  It still requires the time-dependent dependency data, exact
+initial-density equality, and flow-match witness, and it supplies none of the
+six reduced analytic inputs, the initial equality `f 0 = f0`, or the explicit
+zero boundary.  It constructs no original flow, Formulae/enumeration or
+exact-root-fiber payload, Proposition 5.18 estimate, `B0`, or Theorem 1.
+
+From clean predecessor `2b1301d...`, freeze actual-to-pending counts
+9,488/832/833/DAG 832-1776/5,279/7,432/English 16/links 16-11 to
+9,490/834/835/DAG 834-1779/5,283/7,436/English 16/links 16-11 in exactly ten
+paths: the two new sources, umbrella, both registries, and five English
+ledgers.  During dirty static integration the index is empty and no integrated
+Lean/full verification, staging, or commit occurs.

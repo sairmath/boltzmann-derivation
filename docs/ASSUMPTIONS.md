@@ -12116,6 +12116,65 @@ exact-eight-path dirty static integration changes only the registries to
 The index is empty, and no integrated Lean/full verification, staging, or
 commit occurs during static integration.
 
+## 2026-08-19: fixed-scale parameters and a common positive-time family shell
+
+Two new owners separate the exact finite-scale bookkeeping from the remaining
+time-dependent mathematical premises.  Freeze
+`Boltzmann/Molecule/Proposition325ParameterConstruction.lean` at SHA-256
+`9be5c163d4c799909c3f2c0458f82a82578752f1e72702112ec330de1dff65a3`
+(158 lines, 6547 bytes, one import, three public declarations, five private
+declarations), and freeze
+`Boltzmann/Estimates/PositiveTimeCommonContextFamilyConstruction.lean` at
+SHA-256
+`fb480e42c9cd75151ad2f37e6ee4b45ae5d12d38f66075d2e6a7fbebe63bea62`
+(98 lines, 4333 bytes, two imports, one public declaration, no private
+declaration).  The four public declarations, in source and registry order,
+are:
+
+1. `Boltzmann.Molecule.Proposition325Parameters.ofFixedScales`;
+2. `Boltzmann.Molecule.Proposition325Parameters.ofPositiveTimeFixedScales`;
+3. `Boltzmann.Molecule.Proposition325Dependencies.toInitialLaw`;
+4. `Boltzmann.Estimates.CommonPositiveTimeContextFamily.ofFixedScales`.
+
+The first constructor packages already chosen `L`, epsilon, `Gamma`, and a
+positive parameter `Cstar`.  It implements Definition 1.6(2)--(3) and the
+two exact cap recurrences in equation (1.32), page 14.  Because the paper's
+terminal cap is real while Lean stores a natural cardinality cap, Lean uses
+`Nat.floor |Real.log epsilon|` and proves the exact range equivalence; it does
+not identify the natural and real values definitionally.  The positive-time
+specialization supplies only the selected identity `tau = t / L` from
+Definition 1.6(1)/equation (1.30), page 13.  It proves no interval
+subdivision.  `toInitialLaw` merely projects the supplied Definition-1.3,
+equation-(1.7) initial-law fields on page 5.
+
+The family constructor builds a `CommonPositiveTimeContextFamily` shell from
+those fixed choices and three still-explicit time-dependent premises:
+`data`, `hinitialDensity`, and `hflow`.  Its page-5 map is equation (1.7)
+through `toInitialLaw` and the supplied equation-(1.11)
+`MatchesOriginalFlow` seam.  For each selected `t : Ioc 0 T` it uses only
+the equation-(1.30) width identity, and it inherits the equation-(1.32)
+natural-floor refinement and recurrences.  It proves the initial-law match
+definitionally but neither constructs the initial-density equality nor the
+original-flow match.
+
+Equations (1.31) and (1.33) remain qualitative, unquantified hierarchy
+requirements; no allowed-dependency theorem or equation (1.34) is supplied.
+The constructors choose none of their fixed scalar inputs and construct no
+Section-4--5 dependency data, original flow, exact-root-fiber payload,
+Formulae/enumeration package, six reduced analytic fields, initial equality
+`f 0 = f0`, `ZeroTimeCorrelationBound`, Proposition 5.18, `B0`, or Theorem
+1.  The shell alone feeds no current endpoint.  The dimension-at-most-four
+positive route additionally needs the six-field package, `d <= 4`, and the
+global Maxwellian premise; all-dimensional and closed routes retain their
+seven/eight-field and route-specific initial, zero, or terminal premises.
+
+Clean predecessor `2b1301d...` has actual
+9,488/832/833/DAG 832-1776/5,279/7,432/English 16/links 16-11.  This pending
+exact-ten-path dirty static integration projects
+9,490/834/835/DAG 834-1779/5,283/7,436/English 16/links 16-11.  The index is
+empty, and no integrated Lean/full verification, staging, or commit occurs
+during static integration.
+
 ## 2026-08-19: closed-time core from an explicit initial equality
 
 `Boltzmann/Main/CommonClosedTimeContextFamily.lean` now appends

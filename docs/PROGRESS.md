@@ -20333,3 +20333,53 @@ API/blueprint counts to 5,279/7,432.  The dirty scope is exactly the source,
 two registries, and five English ledgers; `Boltzmann.lean` is unchanged, the
 index remains empty, and no integrated Lean/full verification, staging, or
 commit is performed.
+
+## 2026-08-19: construct fixed-scale parameters and the common family shell
+
+Added two production owners.  Freeze
+`Boltzmann/Molecule/Proposition325ParameterConstruction.lean` at
+`9be5c163d4c799909c3f2c0458f82a82578752f1e72702112ec330de1dff65a3`
+(158 lines/6547 bytes/import one/public three/private five) and
+`Boltzmann/Estimates/PositiveTimeCommonContextFamilyConstruction.lean` at
+`fb480e42c9cd75151ad2f37e6ee4b45ae5d12d38f66075d2e6a7fbebe63bea62`
+(98 lines/4333 bytes/imports two/public one/private zero).
+
+The public declarations are, in dependency and registry order:
+
+1. `Boltzmann.Molecule.Proposition325Parameters.ofFixedScales`;
+2. `Boltzmann.Molecule.Proposition325Parameters.ofPositiveTimeFixedScales`;
+3. `Boltzmann.Molecule.Proposition325Dependencies.toInitialLaw`;
+4. `Boltzmann.Estimates.CommonPositiveTimeContextFamily.ofFixedScales`.
+
+The parameter layer packages already chosen fixed scalars.  It projects the
+Definition-1.3/equation-(1.7) initial law on page 5, specializes only the
+selected-time equation-(1.30) equality on page 13, and realizes the exact
+equation-(1.32) cap recurrences on page 14.  Since the paper's terminal cap is
+real and Lean's is natural, the implementation uses the natural floor and
+proves an exact range equivalence; it does not assert definitional equality.
+
+The family layer then constructs each common context and all family
+equalities from fixed choices plus supplied `data`, `hinitialDensity`, and
+`hflow`.  Its page-5 map combines the projected equation-(1.7) initial law
+with the supplied equation-(1.11) `MatchesOriginalFlow` seam.  Its page-13
+width equality is selected-time only, not a proof of subdivision.  Its
+page-14 parameter fields inherit the exact floor/recurrence refinement.
+
+Strict trust-zero, warnings-as-errors, auto-implicit-off compilation of both
+sources, their targets and direct downstream, exact API and allowed-axiom
+trio checks, dependency/trust checks, source hygiene, and independent
+final-byte review passed before integration.  This checkpoint does not prove
+equations (1.31), (1.33), or (1.34), choose the fixed scalars, construct the
+time-dependent data, initial-density equality, flow witness, six analytic
+fields, `hinitial`, or `hzero`, or establish Formulae/enumeration,
+Proposition 5.18, `B0`, or Theorem 1.
+
+The shell alone feeds no current endpoint.  The dimension-at-most-four
+positive route additionally needs the six-field package, `d <= 4`, and the
+global Maxwellian premise; all-dimensional and closed routes retain their
+seven/eight-field and route-specific initial, zero, or terminal premises.
+None of those premises is inferred here.  From clean predecessor `2b1301d...`, actual
+9,488/832/833/DAG 832-1776/5,279/7,432/English 16/links 16-11 projects to
+9,490/834/835/DAG 834-1779/5,283/7,436/English 16/links 16-11 in exact ten
+paths.  The index remains empty, and no integrated Lean/full verification,
+staging, or commit occurs during dirty static integration.
