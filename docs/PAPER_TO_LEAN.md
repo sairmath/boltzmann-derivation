@@ -8843,3 +8843,48 @@ From clean predecessor `a3fa8ec...`, actual
 the registries to 5,278/7,431 in this exact-eight-path integration.
 `Boltzmann.lean` is unchanged, the index is empty, and no integrated Lean/full
 verification, staging, or commit occurs during dirty static integration.
+
+### Closed-time core with only the equation-(1.13) initial equality
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 1.4, initial-value clause of equation (1.13), p. 6; the positive route inherits equation (1.16) and the complete positive map; Proposition 5.18, pp. 54--56, remains only the unconstructed source of the supplied zero boundary | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary_of_initial_eq_of_coreAnalyticInputs` | Replaces the full `PaperBoltzmannSolution` premise by exactly `f 0 = (fun z => f0 z)`.  Its positive branch is the unchanged eight-field core theorem; its zero branch uses only this equality and the explicit `ZeroTimeCorrelationBound`. |
+
+The theorem has the same fixed scalars, side conditions, threshold position,
+epsilon dependencies, common family, eight-field analytic core, particle/log
+range, real `Icc`, `t.toNNReal`, raw carrier, and literal
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))` conclusion as the
+previous closed core theorem.  The equality occupies the former paper-
+solution binder position immediately after `originalFlow`.
+
+The positive branch still consumes the selected-context equation-(1.16)
+field.  Its inherited source map is equation (1.18), page 6; Definition
+1.6/equation (1.30), page 13, as a supplied `tau = t / L` equality with no
+subdivision proof; equations (1.32), (1.34), page 14; positive Proposition
+3.25/equations (3.14)--(3.19), pages 33--34, including (3.17); Proposition
+5.16, page 49; Propositions 6.1--6.3/equations (6.1)--(6.5), page 61; and
+Steps 1--5, page 62.  At `t = 0`, only the equation-(1.13) initial-value
+identity and the supplied zero boundary are read.
+
+No collision-finiteness or characteristic-derivative field is consumed or
+reconstructed.  The theorem derives no mass, measurability, family, analytic
+field, zero boundary, paper solution, subdivision, pointwise fact,
+representative change, reverse map, Formulae/enumeration payload,
+aggregate-to-termwise result, printed (5.81), complete (5.82), Proposition
+5.18, `B0`, or Theorem 1.  The family does not imply the initial equality.
+
+The source freeze is
+`1b7e4ae1a580e0ffb1fa7ce47bddaa2f20176e57ea4167e4c2ef33bce022dd7f`
+(237 lines/12430 bytes/imports seven/public three/private zero).  Both former
+public blocks are byte-identical.  The next two forward legs are the
+terminal/raw/canonical closed chain and the independent initial-density
+bridge.  Separately, the planned checkpoint-22 fixed-scale family shell can
+construct the per-time common contexts from supplied data, an initial-density
+equality, and a flow-match witness; it still supplies none of the six analytic
+fields, `f 0 = f0`, or the zero boundary.
+
+From clean predecessor `b202c21...`, actual
+9,488/832/833/DAG 832-1776/5,278/7,431/English 16/links 16-11 projects only
+the registries to 5,279/7,432 in this exact-eight-path integration.
+`Boltzmann.lean` is unchanged, the index is empty, and no integrated Lean/full
+verification, staging, or commit occurs during dirty static integration.

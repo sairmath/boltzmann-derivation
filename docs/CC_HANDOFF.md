@@ -14,6 +14,72 @@ its older example.
 
 ### Current checkpoint and verification status
 
+Checkpoint 21 is an exact-eight-path verified integration from clean verified
+predecessor `b202c216cdef108499df63f3e9f9d48dcc15adc4`.  Its scope is exactly
+`Boltzmann/Main/CommonClosedTimeContextFamily.lean`, both declaration
+registries, and five English ledgers; `Boltzmann.lean` is unchanged.  The
+root-owned unique full verification on this exact staged index passed with
+9,488 build jobs, 832 umbrella modules, 833 trust files, an
+832-module/1,776-internal-edge DAG, 5,279 axiom declarations using only
+`Classical.choice`, `Quot.sound`, and `propext`, 7,432 blueprint declarations,
+English 16, and links 16 files/11 local links.  Gate 9 performed the expected
+skip because `Boltzmann/Examples.lean` is absent, and generated- and
+dependency-file gate 10 was clean.
+
+The source appends exactly one public theorem,
+`Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary_of_initial_eq_of_coreAnalyticInputs`.
+It is frozen at SHA-256
+`1b7e4ae1a580e0ffb1fa7ce47bddaa2f20176e57ea4167e4c2ef33bce022dd7f`
+(237 lines, 12430 bytes, seven imports, three public declarations, no private
+declaration).  Both former public theorem blocks remain byte-identical and
+in their old order; the new theorem and registry entry are sole tails.
+
+Against the former eight-field core theorem, the new signature deletes only
+the complete `PaperBoltzmannSolution` premise and puts the exact initial
+equality `f 0 = (fun z => f0 z)` in its place after `originalFlow`.  Every
+other binder, threshold, explicit `ZeroTimeCorrelationBound`, common family,
+eight-field core, particle/log range, real `Icc`, `t.toNNReal`, raw carrier,
+and exponent is unchanged.  The proof changes only
+`solution.initial_eq` to the supplied equality.
+
+The positive branch remains the full eight-field positive route: it still
+uses the selected-time equation-(1.16) field and inherits positive equations
+(3.14)--(3.19), including (3.17), together with the pages
+6/13/14/33--34/49/61/62 map.  At zero, only the explicit boundary and the
+equation-(1.13) initial-value equality are consumed.  Neither
+`collision_finite` nor `characteristic_deriv` is used, and the theorem derives
+no mass, measurability, paper solution, family, analytic field, or initial
+equality.
+
+The source passed strict trust-zero, warnings-as-errors, auto-implicit-off
+compilation, focused and direct-downstream checks, exact API and allowed-
+axiom-trio probes, unchanged 832-module/1776-edge dependency audit, old-block
+comparison, and hygiene.  Independent final-byte review passed.  On the
+complete exact-eight dirty tree, the permitted non-Lean static checks passed:
+generated umbrella 832, trust files 833, dependency DAG 832 modules/1776
+internal edges, axiom-registry count 5279, blueprint count 7432, English 16,
+documentation links 16 files/11 local links, exact scope, diff, EOF, UTF-8,
+and NUL hygiene.  The staged integration and unique full verification were
+root-owned; commit remains a later root-owned operation.  After the unique
+full run, only this handoff was actualized and restaged; no Lean or full
+verification was rerun.  Only the permitted post-actualization umbrella,
+English, and documentation-link checks were rerun, and all three passed.
+
+No converse or full-solution reconstruction, family inference,
+equation-(1.30) subdivision, pointwise strengthening, representative change,
+reverse representation, Formulae/enumeration reconstruction,
+aggregate-to-termwise result, printed (5.81), complete (5.82), full
+Proposition 5.18, `B0`, or Theorem 1 is claimed.  Next are two independent
+forward migrations: the terminal/raw/canonical consumers and the initial
+spatial-density bridge.  After they meet, the global closed endpoints may
+drop the full solution package.  Separately, checkpoint 22 is the next
+planned fixed-scale parameter/family shell: it may construct per-time common
+contexts from supplied data, an initial-density equality, and a flow-match
+witness, but it constructs none of the six analytic fields, `f 0 = f0`, or
+the zero boundary.
+
+### Superseded checkpoint 20 record
+
 Checkpoint 20 is an exact-eight-path verified integration from clean verified
 predecessor `a3fa8ec8ffdedb889a64bf9fc1247be911efeed2`.  Its scope is exactly
 the modified legacy/common bridge source, both declaration registries, and

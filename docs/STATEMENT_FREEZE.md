@@ -10867,6 +10867,62 @@ paths: the source, both registries, and five English ledgers.  `Boltzmann.lean`
 is unchanged.  During dirty static integration the index is empty and no
 integrated Lean/full verification, staging, or commit occurs.
 
+## Closed-time core with explicit equation-(1.13) initial equality
+
+Freeze `Boltzmann/Main/CommonClosedTimeContextFamily.lean` at SHA-256
+`1b7e4ae1a580e0ffb1fa7ce47bddaa2f20176e57ea4167e4c2ef33bce022dd7f`
+(237 lines, 12430 bytes, imports seven, public three, private zero).  Preserve
+the two former public doc-and-declaration blocks byte-for-byte and append this
+single registry declaration:
+
+```lean
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_zeroBoundary_of_initial_eq_of_coreAnalyticInputs
+```
+
+Against the previous eight-field closed core theorem, apart from its name,
+the sole signature delta is replacement of
+`PaperBoltzmannSolution (T : Real) (fun z => f0 z) f` by
+`hinitial : f 0 = (fun z => f0 z)`.  The binder remains directly after
+`originalFlow`.  All threshold, epsilon, explicit-zero-boundary, common-
+family, eight-field-core, particle/log-range, real-`Icc`, `t.toNNReal`, raw-
+carrier, and `paperThetaZero d / 2` conclusion bytes otherwise agree.
+
+The positive branch still consumes the selected-time equation-(1.16)
+Maxwellian field and inherits equation (1.18), page 6; Definition
+1.6/equation (1.30), page 13, without a subdivision theorem; equations
+(1.32), (1.34), page 14; positive Proposition 3.25/equations
+(3.14)--(3.19), pages 33--34; Proposition 5.16, page 49; Propositions
+6.1--6.3/equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.  Equation
+(3.17) remains in that positive branch.  At zero the theorem uses only the
+explicit boundary and `hinitial`, the initial-value clause of equation
+(1.13), page 6.  Proposition 5.18 on pages 54--56 remains the unconstructed
+source of the supplied zero boundary.
+
+Freeze that no collision-finiteness or characteristic-derivative field is
+used and no mass, measurability, initial equality, family, zero boundary, or
+analytic input is constructed.  The family does not imply the equality.
+There is no converse/full-solution reconstruction, equation-(1.30)
+subdivision, pointwise strengthening, representative change, Formulae or
+enumeration construction, reverse representation, aggregate-to-termwise
+inference, printed (5.81), complete (5.82), full Proposition 5.18, `B0`,
+allowed-dependency theorem, or Theorem 1.
+
+The two next forward legs are terminal/raw/canonical propagation of this
+base closed theorem and an independent initial-equality version of the
+initial spatial-density bridge.  Only after both are available should global
+closed capstones drop `PaperBoltzmannSolution`.  Separately, checkpoint 22 is
+the next planned fixed-scale parameter/family shell: it may construct the
+per-time common contexts from supplied data, an initial-density equality, and
+a flow-match witness, but not the six analytic fields, `f 0 = f0`, or the zero
+boundary.
+
+From clean predecessor `b202c21...`, freeze actual-to-pending counts
+9,488/832/833/DAG 832-1776/5,278/7,431/English 16/links 16-11 to
+9,488/832/833/DAG 832-1776/5,279/7,432/English 16/links 16-11 in exactly eight
+paths: the source, both registries, and five English ledgers.  `Boltzmann.lean`
+is unchanged.  During dirty static integration the index is empty and no
+integrated Lean/full verification, staging, or commit occurs.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,
