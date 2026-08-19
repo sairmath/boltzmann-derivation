@@ -22230,3 +22230,38 @@ neither is the comparison, nor anything downstream of it.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## The component count, bounded by the clusters and the collision-free lines
+
+```text
+  (components of the collision-only line graph)
+      <= (C-skeleton clusters) + (collision-free lines).
+```
+
+This is the missing half of the previous entry: the sharpened counting
+inequality carries the collision-free lines on the left, and this carries them
+on the right, so the two now meet.
+
+The surjection sends a cluster to the component of a line through one of its
+collisions, and a collision-free line to its own component.  Well-definedness on
+clusters is an induction over the `C`-skeleton connectivity whose base case is
+that the two boundary collisions of a bond both lie on the bond's line -- proved
+here, together with the fact that a segment's last edge lies on the segment's
+line.
+
+### What is still missing
+
+The rank comparison.  Both ingredients are now in hand -- the sharpened count
+and this component bound -- but assembling them into
+
+```text
+  rank(collision-only line graph) <= rank(C-skeleton bond graph)
+```
+
+needs the bond graph itself as a `FiniteUndirectedMultigraph`, whose components
+are the `C`-skeleton clusters.  The development has the clusters as a quotient
+but not that multigraph, and building it, along with the identification of its
+components, is not done.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.

@@ -5895,3 +5895,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.cSkeletonClusterOf_eq_iff_deletedClusterOfCAtom_eq
 #print axioms Boltzmann.Molecule.RawIncidence.collisionFreeLines
 #print axioms Boltzmann.Molecule.RawIncidence.two_mul_card_cAtom_add_card_collisionFreeLines_le
+#print axioms Boltzmann.Molecule.RawIncidence.lineOfEdge_lastEdge_eq_lineOfSegment
+#print axioms Boltzmann.Molecule.RawIncidence.mem_linesAtAtom_lineOfSegment
+#print axioms Boltzmann.Molecule.RawIncidence.componentOf_lineOfAtom_congr_cCollision
+#print axioms Boltzmann.Molecule.RawIncidence.surjective_cCollisionComponentSource
+#print axioms Boltzmann.Molecule.RawIncidence.card_cCollisionComponent_le
