@@ -21958,3 +21958,32 @@ summation over a cluster's lines.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## A segment with no collision above it ends the line
+
+### Proved
+
+The assembly of the last two entries.  If no collision sits above a maximal
+segment's last edge, then nothing at all does: an overlap there would give an
+`O`-serial successor, which maximality forbids.  And an edge of a line with
+nothing above it is the line's top end.
+
+So a maximal segment whose upper endpoint slot is empty has its last edge equal
+to the line's top end.
+
+### What is still missing
+
+The counting consequence.  Two collisions whose segments both have an empty
+upper slot would have segments sharing that top end, hence the same segment,
+hence -- by the injectivity already proved -- the same collision.  So at most one
+of a line's collisions has a non-bond segment above it, which gives
+
+```text
+  (collisions on a line) <= (bonds on that line) + 1.
+```
+
+That step is not written, nor is the definition of a line's bonds it needs, nor
+the summation over a cluster's lines afterwards.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.

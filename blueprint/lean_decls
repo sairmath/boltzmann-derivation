@@ -7627,3 +7627,4 @@ Boltzmann.Molecule.RawIncidence.one_le_cSkeletonEndpointSlotNumber_of_collision_
 Boltzmann.Molecule.RawIncidence.LineTraversal.eq_top_of_no_atom_above
 Boltzmann.Molecule.RawIncidence.transGen_getLast_of_isChain
 Boltzmann.Molecule.RawIncidence.not_oSerialNext_lastEdge
+Boltzmann.Molecule.RawIncidence.lastEdge_eq_topEnd_of_no_cAtom_above
