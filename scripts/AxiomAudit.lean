@@ -5827,3 +5827,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.sameComponent_cCollision_of_sameDeletedCluster
 #print axioms Boltzmann.Molecule.RawIncidence.card_cAtom_eq_of_cCollisionComponent
 #print axioms Boltzmann.Molecule.RawIncidence.card_cAtom_eq_sum_of_cCollisionComponents
+#print axioms Boltzmann.Combinatorics.FiniteUndirectedMultigraph.incidentVertices
+#print axioms Boltzmann.Combinatorics.FiniteUndirectedMultigraph.incidentEdges
+#print axioms Boltzmann.Combinatorics.FiniteUndirectedMultigraph.card_incidentVertices
+#print axioms Boltzmann.Combinatorics.FiniteUndirectedMultigraph.sum_card_incidentEdges

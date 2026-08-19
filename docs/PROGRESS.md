@@ -21564,3 +21564,41 @@ It does not bound the collisions.  The right-hand side contains a circuit rank
 that nothing yet bounds, and identifying that rank with `Gamma` is exactly the
 comparison just described.  Nothing here claims Proposition 7.2 or any part of
 it, and everything over `MainEstimateContext` remains vacuous.
+
+## What the per-cluster comparison reduces to, and a shell caught in the act
+
+### The reduction
+
+The recollision number of a connected cluster is `bonds - collisions + 1`, and
+the rank proved last entry is `collisions - lines + 1`.  So the comparison of
+the two holds exactly when
+
+```text
+  2 * (collisions of the cluster) <= (bonds of the cluster) + (lines of it).
+```
+
+That is the per-cluster analogue of the global counting identity
+`bonds + lines = 2 * atoms + empty ends`.  The global one was derived per line
+from the raw edges; the cluster version would have to be derived per line from
+the ov-segments, since the bonds of a cluster are ov-segments and not raw edges.
+None of that is done.
+
+This reduction is recorded here rather than as a theorem, deliberately.  Two
+theorems stating it were written and then deleted: with the counting inequality
+as a hypothesis, each of their conclusions was equivalent to that hypothesis
+given the identity already proved.  Hypothesis and conclusion coinciding is the
+definition of an empty statement, so they were removed rather than committed.
+
+### Added instead
+
+The handshake count, as general graph theory: in a multigraph without loops the
+incidences number twice the edges.  A non-loop edge has exactly two incident
+vertices, and counting the incidences by vertex and by edge agrees.
+
+This is the general form of the double count used earlier for lines and
+collisions, and the collision-only line graph has no loops, since a collision
+joins two distinct lines.  It is one of the ingredients the per-cluster count
+will need.  It is not applied here.
+
+Nothing in this entry bounds anything.  Nothing claims Proposition 7.2 or any
+part of it, and everything over `MainEstimateContext` remains vacuous.

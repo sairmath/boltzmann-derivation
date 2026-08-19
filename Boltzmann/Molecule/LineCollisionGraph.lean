@@ -1654,6 +1654,7 @@ theorem card_cAtom_eq_sum_of_cCollisionComponents (M : RawIncidence)
   exact Finset.sum_congr rfl fun component _ =>
     M.card_cAtom_eq_of_cCollisionComponent hbottom component
 
+
 end RawIncidence
 
 end Boltzmann.Molecule
