@@ -10569,6 +10569,79 @@ conditional `d <= 4` side endpoint may derive the common remainder from
 replacement for this theorem.
 Legacy-to-common projection remains lower-priority compatibility work.
 
+## Conditional dimension-at-most-four six-field closed endpoint
+
+The two authoritative sources are frozen as follows:
+
+- `Boltzmann/Estimates/PageSixtyTwoCommonRemainderL1Boundary.lean`:
+  SHA-256
+  `c8cfa9251106073c8b83b35dc526a55bf76332acabcc4a267503e11e4d2aa955`,
+  193 lines, 9252 bytes, imports five, public four, private one;
+- `Boltzmann/Main/CommonPositiveTimeGlobalMaxwellianAnalyticReduction.lean`:
+  SHA-256
+  `7fe65f5f7e226eb0a7bec9f5e5e4a35ee918558853249b98bc9030b7dab23ec7`,
+  528 lines, 28871 bytes, imports eleven, public eleven, private zero.
+
+All former declaration blocks remain byte-identical.  Freeze these four new
+public declarations in dependency and source order:
+
+```lean
+Boltzmann.Estimates.commonProposition61L1RemainderBoundAt_of_dimension_le_four
+Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder
+Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder.toCommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian_of_dimension_le_four
+Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four
+```
+
+The structure has exactly six fields: `mainEstimates`,
+`errorOne_aemeasurable`, `truncatedCorrelation_aemeasurable`,
+`cumulant_measurable`, `solution_measurable`, and `solution_mass`.  The
+upgrader takes this package followed by `hd4 : d <= 4`; it constructs only
+the omitted `remainderL1` field from the supplied terminal-layer
+`proposition61` proof at every selected context.  The common theorem obtains
+the exact equation-(1.15) lattice cover and reads only `h61.2`, equation
+(6.2).  Equation (6.1) is consumed later by the Step-3 assembly.
+
+The conditional capstone's fixed binders are `d`, `L`, `T`, `beta`,
+`maxwellianA`, and `Cstar14`.  Its scalar hypotheses begin with `hd : 2 <= d`
+and `hd4 : d <= 4`, followed by the unchanged horizon, layer, width, beta,
+and `Cstar14` hypotheses.  The threshold still precedes the later `f0`, `f`,
+original flow, `PaperBoltzmannSolution`, global `maxwellianEssSupBound`,
+epsilon, family, six-field package, particle/log range, and real time.  The
+result remains raw `correlationErrorL1` at `t.toNNReal`, bounded by
+`ENNReal.ofReal (Real.rpow epsilon (paperThetaZero d / 2))` for
+`t in Icc 0 T`.
+
+The direct conditional map is equation (1.15), page 6, and equation (6.2),
+page 61; equation (6.1) and the common remainder are combined in Step 3,
+page 62.  The full inherited map is Definition 1.3 and equations
+(1.7)--(1.8), (1.11), page 5; Definition 1.4 and equations (1.13), (1.16),
+(1.18), page 6; Definition 1.6 and equation (1.30), page 13; equations
+(1.32), (1.34), page 14; positive Proposition 3.25 and equations
+(3.14)--(3.19), pages 33--34; equation (5.23), page 43; Proposition 5.16,
+page 49; equation (5.70), page 54; equations (5.74)--(5.80), page 55;
+corrected route toward (5.81)--(5.82), page 56; Propositions 6.1--6.3 and
+equations (6.1)--(6.5), page 61; and Steps 1--5, page 62.  The canonical zero
+route uses equation (3.15), the initial-value clause of (3.16), and the
+zero-layer clause of (3.18), never (3.17).
+
+This is a conditional side endpoint, not an all-dimensional replacement.
+The preceding seven-field theorem and its declaration block remain unchanged.
+The global Maxwellian premise retains its selected-time and zero-time
+initial-density uses, and the truncation match remains auxiliary-only.  No
+family, six-field package inhabitant, paper solution, or global premise is
+constructed.  There is no cover for dimension five or above, interval
+subdivision, pointwise strengthening, representative change, legacy payload,
+reverse representation, aggregate-to-termwise result, printed (5.81),
+complete (5.82), full Proposition 5.18, `B0`, or Theorem 1.
+
+Clean predecessor `feb754b...` has actual
+9,487/831/832/DAG 831-1768/5,264/7,417/English 16/links 16-11.  This pending
+exact-nine-path static integration projects
+9,487/831/832/DAG 831-1770/5,268/7,421/English 16/links 16-11 and leaves
+`Boltzmann.lean` unchanged.  No further all-dimensional field deletion is
+currently justified; the remaining frontier is forward construction of the
+common family and the six supplied fields.
+
 ## Freeze protocol
 
 Each stable entry must record source version, printed page, section and number,

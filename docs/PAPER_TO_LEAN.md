@@ -8664,3 +8664,48 @@ only a conditional `d <= 4` side route: derive the remainder from the lattice
 cover and expose a six-field endpoint.  It cannot replace this
 all-dimensional seven-field theorem; legacy-to-common projection remains
 secondary.
+
+### Conditional `d <= 4` common remainder and six-field endpoint
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Equation (1.15), p. 6; equation (6.2) in Proposition 6.1, p. 61 | `Boltzmann.Estimates.commonProposition61L1RemainderBoundAt_of_dimension_le_four` | From `d <= 4`, derives the exact Euclidean lattice-ball cover and converts the supplied signed `Bol` bound into `CommonProposition61L1RemainderBoundAt`.  The proof reads only the equation-(6.2) conjunct; equation (6.1) remains downstream. |
+| Lean packaging; no verbatim paper record | `Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder` | Exactly six fields: neutral main estimates, error-one and truncated-correlation AE measurability, cumulant measurability, solution measurability, and exact unit mass.  Relative to the eight-field core, it omits only the already-globalized Maxwellian field and `remainderL1`. |
+| Equation (1.15), p. 6; equation (6.2), p. 61 | `Boltzmann.Main.CommonPositiveTimeCoreAnalyticInputsWithoutMaxwellianAndRemainder.toCommonPositiveTimeCoreAnalyticInputsWithoutMaxwellian_of_dimension_le_four` | Forward six-to-seven upgrade.  For every selected context, uses its supplied terminal-layer Proposition-6.1 estimate and `d <= 4` to construct only `remainderL1`. |
+| Complete inherited closed map below, plus the conditional equation-(1.15)/(6.2) conversion | `Boltzmann.Main.exists_pos_commonCorrelationErrorL1_closedTime_le_paperTheta_of_contextFamily_of_canonicalLayerZeroOverride_of_paperSolution_maxwellianEssSupBound_of_coreAnalyticInputsWithoutMaxwellianAndRemainder_of_dimension_le_four` | Conditional side endpoint for `2 <= d <= 4`.  Apart from `hd4` after `hd` and the six-field package replacing the seven-field package, its binders, threshold dependencies, real closed-time range, `t.toNNReal`, and raw exponent are unchanged. |
+
+The common remainder owner is frozen at SHA-256
+`c8cfa9251106073c8b83b35dc526a55bf76332acabcc4a267503e11e4d2aa955`
+(193 lines/9252 bytes/imports five/public four/private one).  The global owner
+is frozen at SHA-256
+`7fe65f5f7e226eb0a7bec9f5e5e4a35ee918558853249b98bc9030b7dab23ec7`
+(528 lines/28871 bytes/imports eleven/public eleven/private zero).  Every
+former declaration block remains byte-identical.
+
+Clean predecessor `feb754b...` records
+9,487/831/832/DAG 831-1768/5,264/7,417/English 16/links 16-11.  This pending
+exact-nine-path integration leaves build, umbrella, and trust counts fixed,
+adds only two dependency edges, and projects
+9,487/831/832/DAG 831-1770/5,268/7,421/English 16/links 16-11;
+`Boltzmann.lean` is unchanged.
+
+The inherited map is Definition 1.3 and equations (1.7)--(1.8), (1.11), p.
+5; Definition 1.4 and equations (1.13), (1.16), (1.18), p. 6; Definition 1.6
+and equation (1.30), p. 13, with the supplied `tau = t / L` identity but no
+subdivision proof; equations (1.32), (1.34), p. 14; positive Proposition 3.25
+and equations (3.14)--(3.19), pp. 33--34; equation (5.23), p. 43;
+Proposition 5.16, p. 49; equation (5.70), p. 54; equations (5.74)--(5.80),
+p. 55; the corrected route toward (5.81)--(5.82), p. 56; Propositions
+6.1--6.3 and equations (6.1)--(6.5), p. 61; and Steps 1--5, p. 62.  The
+auxiliary zero branch uses (3.15), the initial-value clause of (3.16), and the
+zero-layer clause of (3.18), never (3.17).  The new common conversion itself
+uses only (1.15) and (6.2); downstream Step 3 uses (6.1).
+
+The same global Maxwellian premise remains explicit and serves both the
+selected-positive field and the zero-time initial-density cap.  The paper
+solution, common family, and all six fields remain explicit.  The canonical
+truncation match is auxiliary-only.  No cover is inferred for `d >= 5`; no
+representative is changed and no pointwise statement is proved; and there is
+no legacy payload, reverse representation, aggregate-to-termwise inference,
+printed (5.81), complete (5.82), full Proposition 5.18, `B0`, or Theorem 1.  The
+all-dimensional seven-field theorem remains the primary capstone.

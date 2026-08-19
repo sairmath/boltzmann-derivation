@@ -1,4 +1,6 @@
+import Boltzmann.Estimates.LatticeBallsCoverDimension
 import Boltzmann.Estimates.MaxwellianDensity
+import Boltzmann.Estimates.PageSixtyTwo
 import Boltzmann.Estimates.Proposition325ExactRootFiberMainEstimateContextBoundary
 import Boltzmann.Estimates.Proposition325RepresentationNeutralMainEstimates
 
@@ -11,8 +13,13 @@ Proposition 6.1 on printed page 61 gives the pointwise signed decomposition
 from that `Bol` norm uses the lattice-unit-ball covering condition, which is
 equivalent to `d <= 4`; it cannot justify an unconditional statement in every
 dimension.  This module therefore records the exact common-context `L1`
-remainder inequality as an explicit premise rather than deriving it from
-equation (6.2).
+remainder inequality as an explicit premise in the all-dimensional consumer.
+In the exact range `d <= 4`, the Euclidean lattice balls of equation (1.15),
+printed page 6, do cover position space, so the signed `Bol`-to-`L1`
+conversion derives that premise from equation (6.2) in Proposition 6.1,
+printed page 61.  The construction reads only the second conjunct; equation
+(6.1) remains for the downstream Step-3 consumer.  This conditional
+implication is recorded below without weakening the all-dimensional interface.
 
 The premise preserves the phase-point carrier, Lebesgue measure, the volume
 of the closed unit ball in position space, `gaussianMass beta_ell d`, and the
@@ -24,16 +31,18 @@ not a pointwise strengthening or a change of representative.  The former
 pointwise-finiteness declaration keeps its exact public signature and
 delegates forward to the new AE core.
 
-The three lexical imports name the direct owners of the Gaussian mass, the
-common main-estimate context, and the common Proposition-6.1 predicate.  This
-module does not import the legacy remainder-boundary module and provides no
-legacy bridge, lattice-cover implication, or proof that the new premise is
-inhabited.  The representation-neutral Step 3 already owns the tensor-power
-consumer, so it is not duplicated here.  No complete Formulae package,
-enumeration extension, reverse representation map, aggregate-to-termwise
-inference, quantitative rate, final assembly, analytic-input-record migration,
-closed-time capstone, Proposition 5.18 result, or Theorem 1 result is
-constructed.
+The five lexical imports name the direct owners of the exact lattice-cover
+dimension range, Gaussian mass, signed page-62 conversion, common
+main-estimate context, and common Proposition-6.1 predicate.  This module does
+not import the legacy remainder-boundary module and provides no legacy bridge
+or common-to-legacy reconstruction.  The conditional theorem does not repair
+equation (1.15) in dimension five or above, change the spatial domain, or
+derive the premise without `d <= 4`.  The representation-neutral Step 3
+already owns the tensor-power consumer, so it is not duplicated here.  No
+complete Formulae package, enumeration extension, reverse representation map,
+aggregate-to-termwise inference, quantitative rate, final assembly,
+analytic-input-record migration, closed-time capstone, Proposition 5.18
+result, or Theorem 1 result is constructed.
 -/
 
 set_option autoImplicit false
@@ -59,6 +68,20 @@ def CommonProposition61L1RemainderBoundAt
     volume (Metric.closedBall (0 : Boltzmann.Position d) 1) *
       (gaussianMass (ctx.weight ell) d *
         ENNReal.ofReal (ctx.parameters.epsilon ^ ctx.exponent ell))
+
+/-- In dimensions at most four, the printed Euclidean lattice balls cover
+position space, so equation (6.2) supplies the common `L1` remainder premise. -/
+theorem commonProposition61L1RemainderBoundAt_of_dimension_le_four
+    {ctx : MainEstimateCommonContext d} {ell : ℕ}
+    (hd4 : d ≤ 4) (h61 : CommonProposition61At ctx ell) :
+    CommonProposition61L1RemainderBoundAt ctx ell := by
+  unfold CommonProposition61L1RemainderBoundAt
+  refine (lintegral_ofReal_abs_le_bolNormReal
+    (beta := ctx.weight ell)
+    ((latticeBallsCover_iff_dimension_le_four).2 hd4)
+    (ctx.data.fAError (ctx.parameters.layerTime ell))).trans ?_
+  gcongr
+  exact h61.2
 
 /-- The shared remainder implementation needs solution finiteness only almost
 everywhere. -/
@@ -166,3 +189,5 @@ theorem commonLintegral_abs_fA_le_of_remainderL1_of_ae_solution_ne_top
 end
 
 end Boltzmann.Estimates
+
+#print axioms Boltzmann.Estimates.commonProposition61L1RemainderBoundAt_of_dimension_le_four
