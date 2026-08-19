@@ -11397,3 +11397,59 @@ exact-nine-path static integration keeps the build/module/trust counts and
 projects DAG 831-1768, 5,247 axiom declarations, 7,400 blueprint
 declarations, English 16, and links 16-11.  No Lean or full verification,
 staging, or commit has occurred in this integration phase.
+
+## 2026-08-18: AE-minimal common rate closure and paper-rate consumers
+
+`PageSixtyTwoCommonFinalRateClosure.lean` is frozen at SHA-256
+`124011a34361534bcc46f7fe3671e8580c0d0f394eded0eac6ec9fb32e467f11`
+(162 lines, 8531 bytes, seven lexical imports, three public declarations,
+and no private declaration).  Its appended
+`RepresentationNeutralMainEstimates.finalLayerCorrelationErrorL1_le_epsilonPower_of_explicitBudgetClosure_of_remainderL1_core`
+differs from the old scalar-closure theorem only by deleting explicit `fA`
+measurability and pointwise solution finiteness.  It retains the same
+context, flow, particle range, error-one, truncated-correlation and cumulant
+measurability, common all-dimensional remainder, solution measurability and
+unit mass, Maxwellian estimate, scalar budget closure, epsilon carrier, rate,
+and conclusion.  It invokes the committed final-assembly core and then the
+same supplied scalar comparison; it constructs no rate or threshold.
+
+`PageSixtyTwoCommonPaperRateConsumer.lean` is frozen at SHA-256
+`e737b2bc47574c8135dc593fb64b2c537b52c063ab461713f8a0f06964a94681`
+(347 lines, 17910 bytes, eleven lexical imports, four public declarations,
+and no private declaration).  Its bounded-width and fixed-scales `_core`
+theorems likewise delete only those two arguments.  All fixed binders,
+dimension and layer assumptions, width bound or exact `tau`, beta,
+Maxwellian amplitude, `Cstar 14`, positive threshold, later common context,
+epsilon inequality, neutral estimates, flow match, `s`, `1 <= s`, logarithmic
+cap, remaining measurability, remainder, unit mass, Maxwellian bound, and raw
+selected-final-time conclusion are unchanged.  The fixed-scales core remains
+only the forward equality specialization of the bounded-width core.
+
+The omitted facts are discharged only through the preceding final-assembly
+core: `fA` measurability comes from its formal carrier, while solution and
+product-density finiteness are obtained almost everywhere from supplied
+measurability, unit mass, finite-product measurability, and the Tonelli
+identity.  No representative is changed and no pointwise finiteness result
+is inferred.  The old closure, bounded-width, and fixed-scales declaration
+blocks are byte-identical and continue to expose their former pointwise APIs.
+No analytic-input record, positive-time family, or closed-time capstone is
+migrated here.
+
+The closure inherits equation (1.18), page 6; equations (3.14)--(3.19),
+pages 33--34; Proposition 5.16, page 49; Propositions 6.1--6.3 and equations
+(6.1)--(6.5), page 61; and Steps 1--5, page 62.  The consumer additionally
+uses Definition 1.6 and equations (1.32), (1.34), page 14.  The factor `2`
+from equation (3.19) and the explicit all-dimensional common remainder are
+unchanged.  These interface reductions are Lean-derived, not verbatim.  They
+construct no zero- or uniform-time statement, reverse representation,
+aggregate-to-termwise inference, Proposition 5.18, or Theorem 1.
+
+Clean predecessor `6ffa86fb...` has actual counts
+9,487/831/832/DAG 831-1768/5,247/7,400/English 16/links 16-11.  This pending
+exact-nine-path integration keeps the build/module/trust/DAG counts and
+projects 5,250 axiom declarations, 7,403 blueprint declarations, English 16,
+and links 16-11.  No Lean or full verification, staging, or commit has
+occurred during integration.  The next honest step is analytic packaging
+from ten fields to eight and from the Maxwellian-reduced nine fields to
+seven, followed by explicit family/capstone migration rather than a reverse
+legacy bridge.

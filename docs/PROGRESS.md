@@ -19597,3 +19597,58 @@ common rate closure and its theorem-facing consumer.  Only after that should
 the analytic packages be reduced from ten fields to eight and from the
 global-Maxwellian-reduced nine fields to seven.  This checkpoint itself
 migrates no analytic-input record or closed-time capstone.
+
+## 2026-08-18: propagate the AE-minimal assembly through paper rates
+
+The common scalar closure and selected-final-time consumer are frozen at
+SHA-256 `124011a34361534bcc46f7fe3671e8580c0d0f394eded0eac6ec9fb32e467f11`
+(162 lines, 8531 bytes, imports seven, public three, private zero) and
+`e737b2bc47574c8135dc593fb64b2c537b52c063ab461713f8a0f06964a94681`
+(347 lines, 17910 bytes, imports eleven, public four, private zero).
+
+The scalar owner appends a core that calls the committed final-assembly core
+and then the unchanged supplied explicit-budget comparison.  The consumer
+appends bounded-width and fixed-scales cores that call the new scalar core.
+Each new signature is its old counterpart with exactly two arguments
+deleted: explicit `fA` measurability and pointwise solution finiteness.  Every
+other binder and dependency remains in place, including the fixed
+dimension/layer/width/beta/amplitude/`Cstar 14` data, threshold before later
+contexts, exact context width relation, epsilon inequality, flow, particle
+range and log cap, remaining measurability, common remainder, solution
+measurability and unit mass, Maxwellian estimate, scalar closure, and raw
+correlation-error conclusion.  Fixed scales remains a forward equality
+specialization.  The old three public theorem blocks are byte-identical.
+
+The two deleted premises are handled only by the prior final-assembly core:
+formal-carrier measurability supplies `fA`, and measurable unit mass plus the
+finite-product Tonelli identity yields only AE finiteness for the solution
+and product density.  This changes no representative and proves no
+pointwise-finiteness statement.  The all-dimensional common remainder and
+all other analytic premises stay explicit.
+
+The inherited map is equation (1.18), page 6; equations (3.14)--(3.19),
+pages 33--34; Proposition 5.16, page 49; Propositions 6.1--6.3 and equations
+(6.1)--(6.5), page 61; and Steps 1--5, page 62.  The consumer additionally
+uses Definition 1.6 and equations (1.32), (1.34), page 14.  The equation-
+(3.19) factor `2` and all-dimensional remainder interface are unchanged.
+The reduction is Lean-derived, not verbatim.  It constructs no rate in the
+scalar closure, zero- or uniform-time endpoint, reverse representation,
+aggregate-to-termwise implication, Proposition 5.18, or Theorem 1, and it
+migrates no analytic record, family, or capstone.
+
+Strict trust-zero, warnings-as-errors, auto-implicit-off source checks,
+direct downstream checks, the focused target, external API and allowed-axiom
+checks, dependency/layer and hygiene checks, and independent final-byte
+review passed before integration.  Clean predecessor
+`6ffa86fb7dc069ca5962e8be58b519f765e809fc` has actual counts 9,487 build
+jobs, 831 umbrella modules, 832 trust files, an 831-module/1,768-edge DAG,
+5,247 axiom declarations, 7,400 blueprint declarations, English 16, and
+links 16 files/11 local links.  This exact-nine-path static integration
+projects unchanged build/module/trust/DAG counts, 5,250 axiom declarations,
+7,403 blueprint declarations, English 16, and links 16-11.  No Lean or full
+verification, staging, or commit has occurred during integration.
+
+The next checkpoint is to package the now-proved reduction into an
+eight-field full analytic record and a seven-field global-Maxwellian-reduced
+record, then migrate the positive-time and closed-time consumers forward.
+It must not introduce a common-to-legacy reverse bridge.
