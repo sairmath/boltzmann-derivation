@@ -103,11 +103,10 @@ With at least one component, the collisions number at most one fewer than the
 lines, plus the circuit rank.
 
 The circuit rank appearing here is that of *this* graph.
-`card_atom_le_of_atomBondMultigraph` below rewrites it as the rank of the raw
-atom/bond graph, at the cost of one connectivity hypothesis.  Neither rank is
-the development's recollision number, which lives on the per-layer, per-cluster
-`C`-skeleton bond multigraph, so this does not yet bound collisions by
-`Lambda + Gamma`. -/
+`card_atom_le_card_line_add_circuitRank` below rewrites it as the rank of the
+raw atom/bond graph, with no extra hypothesis.  Neither rank is the
+development's recollision number, which lives on the per-layer, per-cluster
+`C`-skeleton bond multigraph. -/
 theorem card_atom_le_of_lineCollisionGraph
     (hbottom : M.AtomsHaveTwoBottomPorts)
     (hcomponent : 1 ≤ Fintype.card (M.lineCollisionGraph hbottom).Component) :
@@ -880,30 +879,6 @@ theorem circuitRank_atomBond_eq_lineCollision (M : RawIncidence)
     exact_mod_cast hcomponents
   omega
 
-/-- **The collisions are bounded by the lines and the bond circuit rank.**
-
-This is the shape of the source's `Lambda + Gamma` bound, for the raw graphs,
-under one visible hypothesis: that the line/collision graph has as many
-components as the atom/bond graph, up to the empty ends.
-
-The rank appearing here is that of the *raw* atom/bond graph.  It is not the
-development's recollision number, which is the circuit rank of the per-layer,
-per-cluster `C`-skeleton bond multigraph; relating the two is a separate
-passage that is not made here. -/
-theorem card_atom_le_of_atomBondMultigraph (M : RawIncidence)
-    (h : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
-    (hbottom : M.AtomsHaveTwoBottomPorts)
-    (hcomponents : Fintype.card (M.lineCollisionGraph hbottom).Component =
-      Fintype.card (M.atomBondMultigraph h.bondOrientation).Component +
-        M.emptyEndEdges.card)
-    (hcomponent : 1 ≤ Fintype.card (M.lineCollisionGraph hbottom).Component) :
-    (Fintype.card M.Atom : ℤ) ≤ (Fintype.card M.Line : ℤ) - 1 +
-      (M.atomBondMultigraph h.bondOrientation).circuitRank := by
-  have hle := M.card_atom_le_of_lineCollisionGraph hbottom hcomponent
-  have heq := M.circuitRank_atomBond_eq_lineCollision h htop hbottom hcomponents
-  omega
-
-
 /-! ## Lines carrying no atom are isolated -/
 
 /-- Adjacent lines both carry the collision that joins them. -/
@@ -1059,6 +1034,215 @@ theorem card_emptyEndEdges_le_card_lineComponent (M : RawIncidence)
   intro a ha _ _ hEq
   exact M.eq_of_componentOf_eq_of_atomsOnLine_eq_empty hbottom
     ((M.mem_atomlessLines a).mp (Finset.mem_coe.mp ha)) hEq
+
+
+/-! ## Every line component with a collision comes from a bond component -/
+
+@[simp] theorem mem_linesAtAtom (M : RawIncidence) (atom : M.Atom)
+    (line : M.Line) :
+    line ∈ M.linesAtAtom atom ↔ M.AtomOnLine atom line := by
+  simp only [linesAtAtom, Finset.mem_image, M.mem_portsAtAtom,
+    RawIncidence.AtomOnLine]
+
+theorem linesAtAtom_eq_bottomLinesAtAtom (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (atom : M.Atom) :
+    M.linesAtAtom atom = M.bottomLinesAtAtom atom := by
+  classical
+  have hsub := M.bottomLinesAtAtom_subset_topLinesAtAtom hpath atom
+  have hbot := M.card_bottomLinesAtAtom hpath hbottom atom
+  have htopcard : (M.topLinesAtAtom atom).card ≤ 2 := by
+    unfold topLinesAtAtom
+    exact le_trans Finset.card_image_le (le_of_eq (htop atom))
+  have heq : M.bottomLinesAtAtom atom = M.topLinesAtAtom atom :=
+    Finset.eq_of_subset_of_card_le hsub (by omega)
+  rw [M.linesAtAtom_eq_union, ← heq, Finset.union_self]
+
+theorem bottomLinesAtAtom_eq_pair (M : RawIncidence)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (atom : M.Atom) :
+    M.bottomLinesAtAtom atom =
+      {M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom).first),
+        M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom).second)} := by
+  classical
+  unfold bottomLinesAtAtom
+  rw [(M.bottomPortPair hbottom atom).exact_ports, Finset.image_insert,
+    Finset.image_singleton]
+
+/-- The two lines a collision joins are adjacent in the line/collision graph. -/
+theorem adjacent_lineEndpoints (M : RawIncidence)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (atom : M.Atom) :
+    (M.lineCollisionGraph hbottom).Adjacent
+      (M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom).first))
+      (M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom).second)) :=
+  ⟨atom, rfl⟩
+
+/-- **All lines meeting one collision lie in one component.** -/
+theorem sameComponent_of_mem_linesAtAtom (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (atom : M.Atom)
+    {u v : M.Line} (hu : u ∈ M.linesAtAtom atom)
+    (hv : v ∈ M.linesAtAtom atom) :
+    (M.lineCollisionGraph hbottom).SameComponent u v := by
+  classical
+  rw [M.linesAtAtom_eq_bottomLinesAtAtom hpath htop hbottom atom,
+    M.bottomLinesAtAtom_eq_pair hbottom atom, Finset.mem_insert,
+    Finset.mem_singleton] at hu hv
+  have hadj := M.adjacent_lineEndpoints hbottom atom
+  rcases hu with rfl | rfl <;> rcases hv with rfl | rfl
+  · exact Relation.EqvGen.refl _
+  · exact Relation.EqvGen.rel _ _ hadj
+  · exact Relation.EqvGen.symm _ _ (Relation.EqvGen.rel _ _ hadj)
+  · exact Relation.EqvGen.refl _
+
+/-- **The two atoms of a bond lie on the bond's own line.** -/
+theorem atomOnLine_portOnSide (M : RawIncidence)
+    (h : M.BondOrientationWellFormed) (bond : M.BondEdge) (side : Side) :
+    M.AtomOnLine (M.portAtom (h.portOnSide bond side))
+      (M.lineOfEdge bond.1) :=
+  ⟨h.portOnSide bond side, rfl, by rw [h.portEdge_portOnSide]⟩
+
+/-- A chosen line through a collision. -/
+noncomputable def lineOfAtom (M : RawIncidence)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (atom : M.Atom) : M.Line :=
+  M.lineOfEdge (M.portEdge (M.bottomPortPair hbottom atom).first)
+
+theorem lineOfAtom_mem_linesAtAtom (M : RawIncidence)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (atom : M.Atom) :
+    M.lineOfAtom hbottom atom ∈ M.linesAtAtom atom := by
+  classical
+  refine Finset.mem_image.mpr ⟨(M.bottomPortPair hbottom atom).first, ?_, rfl⟩
+  have hmem := BottomPortPair.first_mem (M.bottomPortPair hbottom atom)
+  rw [M.mem_bottomPortsAt] at hmem
+  rw [M.mem_portsAtAtom]
+  exact hmem.1
+
+/-- **Bond-connected collisions choose lines in one line component.** -/
+theorem componentOf_lineOfAtom_congr (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {a b : M.Atom}
+    (hab : (M.atomBondMultigraph hpath.bondOrientation).SameComponent a b) :
+    (M.lineCollisionGraph hbottom).componentOf (M.lineOfAtom hbottom a) =
+      (M.lineCollisionGraph hbottom).componentOf (M.lineOfAtom hbottom b) := by
+  classical
+  induction hab with
+  | rel x y hadj =>
+      obtain ⟨bond, hconnects⟩ := hadj
+      have hpair :
+          (M.portAtom (hpath.bondOrientation.portOnSide bond .bottom) = x ∧
+            M.portAtom (hpath.bondOrientation.portOnSide bond .top) = y) ∨
+          (M.portAtom (hpath.bondOrientation.portOnSide bond .bottom) = y ∧
+            M.portAtom (hpath.bondOrientation.portOnSide bond .top) = x) := by
+        have := hconnects
+        unfold FiniteUndirectedMultigraph.Connects atomBondMultigraph at this
+        exact Sym2.eq_iff.mp this
+      have hstep : ∀ z : M.Atom, M.AtomOnLine z (M.lineOfEdge bond.1) →
+          (M.lineCollisionGraph hbottom).componentOf (M.lineOfAtom hbottom z) =
+            (M.lineCollisionGraph hbottom).componentOf
+              (M.lineOfEdge bond.1) := by
+        intro z hz
+        refine ((M.lineCollisionGraph hbottom).componentOf_eq_iff _ _).mpr ?_
+        exact M.sameComponent_of_mem_linesAtAtom hpath htop hbottom z
+          (M.lineOfAtom_mem_linesAtAtom hbottom z)
+          ((M.mem_linesAtAtom z _).mpr hz)
+      have hbot := M.atomOnLine_portOnSide hpath.bondOrientation bond .bottom
+      have htp := M.atomOnLine_portOnSide hpath.bondOrientation bond .top
+      rcases hpair with ⟨h1, h2⟩ | ⟨h1, h2⟩
+      · rw [hstep x (h1 ▸ hbot), hstep y (h2 ▸ htp)]
+      · rw [hstep x (h2 ▸ htp), hstep y (h1 ▸ hbot)]
+  | refl x => rfl
+  | symm x y _ ih => exact ih.symm
+  | trans x y z _ _ ih₁ ih₂ => exact ih₁.trans ih₂
+
+
+/-- **Every line component comes from a bond component or from a line carrying
+no collision.** -/
+theorem surjective_lineComponentSource (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    Function.Surjective
+      (fun x : (M.atomBondMultigraph hpath.bondOrientation).Component ⊕
+          {line : M.Line // line ∈ M.atomlessLines} =>
+        match x with
+        | .inl c => (M.lineCollisionGraph hbottom).componentOf
+            (M.lineOfAtom hbottom (Quotient.out c))
+        | .inr line => (M.lineCollisionGraph hbottom).componentOf line.1) := by
+  classical
+  intro C
+  have hLC : (M.lineCollisionGraph hbottom).componentOf (Quotient.out C) = C :=
+    Quotient.out_eq C
+  by_cases hempty : M.atomsOnLine (Quotient.out C) = ∅
+  · exact ⟨.inr ⟨Quotient.out C, (M.mem_atomlessLines _).mpr hempty⟩, hLC⟩
+  · obtain ⟨a, ha⟩ := Finset.nonempty_iff_ne_empty.mpr hempty
+    have haL : M.AtomOnLine a (Quotient.out C) :=
+      (M.mem_atomsOnLine _ a).mp ha
+    refine ⟨.inl ((M.atomBondMultigraph hpath.bondOrientation).componentOf a),
+      ?_⟩
+    have hsame : (M.atomBondMultigraph hpath.bondOrientation).SameComponent
+        (Quotient.out
+          ((M.atomBondMultigraph hpath.bondOrientation).componentOf a)) a :=
+      (((M.atomBondMultigraph hpath.bondOrientation).componentOf_eq_iff _ _).mp
+        (Quotient.out_eq _))
+    have h2 : (M.lineCollisionGraph hbottom).componentOf
+          (M.lineOfAtom hbottom a) =
+        (M.lineCollisionGraph hbottom).componentOf (Quotient.out C) :=
+      ((M.lineCollisionGraph hbottom).componentOf_eq_iff _ _).mpr
+        (M.sameComponent_of_mem_linesAtAtom hpath htop hbottom a
+          (M.lineOfAtom_mem_linesAtAtom hbottom a)
+          ((M.mem_linesAtAtom a _).mpr haL))
+    show (M.lineCollisionGraph hbottom).componentOf
+      (M.lineOfAtom hbottom (Quotient.out
+        ((M.atomBondMultigraph hpath.bondOrientation).componentOf a))) = C
+    rw [M.componentOf_lineOfAtom_congr hpath htop hbottom hsame, h2, hLC]
+
+/-- **The line components are at most the bond components plus the empty
+ends.** -/
+theorem card_lineComponent_le (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    Fintype.card (M.lineCollisionGraph hbottom).Component ≤
+      Fintype.card (M.atomBondMultigraph hpath.bondOrientation).Component +
+        M.emptyEndEdges.card := by
+  classical
+  have hle := Fintype.card_le_of_surjective _
+    (M.surjective_lineComponentSource hpath htop hbottom)
+  rw [Fintype.card_sum, Fintype.card_coe, M.card_atomlessLines hpath] at hle
+  exact hle
+
+/-- **The line/collision rank never exceeds the atom/bond rank.** -/
+theorem circuitRank_lineCollision_le_atomBond (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) :
+    (M.lineCollisionGraph hbottom).circuitRank ≤
+      (M.atomBondMultigraph hpath.bondOrientation).circuitRank := by
+  have hdiff := M.circuitRank_atomBond_sub_lineCollision hpath htop hbottom
+  have hcast :
+      (Fintype.card (M.lineCollisionGraph hbottom).Component : ℤ) ≤
+        (Fintype.card
+            (M.atomBondMultigraph hpath.bondOrientation).Component : ℤ) +
+          (M.emptyEndEdges.card : ℤ) := by
+    exact_mod_cast M.card_lineComponent_le hpath htop hbottom
+  omega
+
+/-- **The collision bound.**
+
+The collisions number at most one fewer than the lines, plus the circuit rank of
+the atom/bond graph.  This is the shape of the source's `Lambda + Gamma`, and
+the only hypotheses are the development's own well-formedness together with the
+existence of one line component.
+
+The rank here is that of the *raw* atom/bond graph.  It is not the
+development's recollision number, which lives on the per-layer, per-cluster
+`C`-skeleton bond multigraph; crossing to that is a separate passage and is not
+made here. -/
+theorem card_atom_le_card_line_add_circuitRank (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts)
+    (hcomponent : 1 ≤ Fintype.card (M.lineCollisionGraph hbottom).Component) :
+    (Fintype.card M.Atom : ℤ) ≤ (Fintype.card M.Line : ℤ) - 1 +
+      (M.atomBondMultigraph hpath.bondOrientation).circuitRank := by
+  have hle := M.card_atom_le_of_lineCollisionGraph hbottom hcomponent
+  have hrank := M.circuitRank_lineCollision_le_atomBond hpath htop hbottom
+  omega
 
 end RawIncidence
 
