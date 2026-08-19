@@ -20383,3 +20383,39 @@ None of those premises is inferred here.  From clean predecessor `2b1301d...`, a
 9,490/834/835/DAG 834-1779/5,283/7,436/English 16/links 16-11 in exact ten
 paths.  The index remains empty, and no integrated Lean/full verification,
 staging, or commit occurs during dirty static integration.
+
+## The counting fact behind Proposition 7.2
+
+Section 7 had no modules at all.  This is its first: the combinatorial bound
+that Part 2 of Proposition 7.2's proof uses and does not prove.
+
+The source writes, on page 63, that "the number of trees (and forests) with
+`|M|` atoms and each atom having at most 4 bonds can be bounded by `10^{|M|}`",
+justifying it as a "well-known counting upper bound for the number of binary and
+ternary trees".  That is now a theorem: rooted plane trees with `n` nodes, every
+node having at most `k` children, number at most `(k+1)^n`.  At `k = 3` -- the
+"at most ternary" case the source reduces to -- this gives `4^n`, well inside
+the source's `10^n`.
+
+The content is that a rooted plane tree is determined by the preorder sequence
+of its child counts.  The sequence has one entry per node, its entries are
+bounded exactly when the tree's child counts are, and the tree can be read back
+because a subtree's code occupies an unambiguous prefix.  The count then follows
+by reading the sequence as a base-`k+1` numeral, which lands injectively below
+`(k+1)^n`.
+
+Trees and forests are a mutual inductive rather than a tree type nested in
+`List`.  That was not a stylistic choice: the nested version's induction
+principle is not usable for the parsing argument, and the mutual recursor is.
+
+### Scope
+
+This is the kernel only.  It says nothing about molecules, about the parameter
+`rho` of Definition 7.1, or about Proposition 7.2 itself, whose statement also
+involves the layer structure, the recollision count, and the `|log eps|`
+bookkeeping.
+
+The bound is on *plane* trees, where a node's children are ordered.  The source
+counts unlabeled trees, of which there are no more, so the inequality runs in
+the direction the source needs -- but that transfer is not formalized here, and
+nothing in this file claims Proposition 7.2.
