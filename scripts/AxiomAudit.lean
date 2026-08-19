@@ -5881,3 +5881,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.ovSegmentsOfLine_eq_filter
 #print axioms Boltzmann.Molecule.RawIncidence.card_cSkeletonBond_eq_sum_card_bondsOnLine
 #print axioms Boltzmann.Molecule.RawIncidence.two_mul_card_cAtom_le_card_cSkeletonBond
+#print axioms Boltzmann.Molecule.RawIncidence.lastEdge_mem_segment
+#print axioms Boltzmann.Molecule.RawIncidence.deletedClusterOfEdge_firstEdge_eq_lastEdge
+#print axioms Boltzmann.Molecule.RawIncidence.deletedClusterOfEdge_eq_of_mem_cSkeletonEndpoints
+#print axioms Boltzmann.Molecule.RawIncidence.deletedClusterOfEdge_eq_of_cSkeletonAdjacent

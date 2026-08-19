@@ -22085,3 +22085,33 @@ then a bound on anything.
 
 Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
 and everything over `MainEstimateContext` remains vacuous.
+
+## The C-skeleton adjacency keeps the cluster
+
+### Read
+
+The development already has the global `C`-skeleton connectivity: an adjacency
+of retained collisions witnessed by a bond having both as boundary endpoints,
+and the clusters as its equivalence classes.  No new graph had to be built for
+that side.
+
+### Proved
+
+Two collisions joined by a bond have all their edges in one deleted cluster.
+The bond is a segment; its two boundary edges lie in one cluster because they
+lie on one line; and an edge at a boundary collision lies in the cluster of the
+boundary edge it meets, because edges meeting at a collision share a cluster.
+
+This is the bond side's forward direction, matching the line side's from
+earlier.
+
+### What is still missing
+
+The converse -- that collisions in one cluster are joined by a chain of bonds --
+and with it the identification of the clusters with the components of the
+`C`-skeleton bond graph.  Only then do the component counts cancel in the rank
+comparison, which is itself still unwritten, and only after that does anything
+get bounded.
+
+Nothing here bounds anything.  Nothing claims Proposition 7.2 or any part of it,
+and everything over `MainEstimateContext` remains vacuous.
