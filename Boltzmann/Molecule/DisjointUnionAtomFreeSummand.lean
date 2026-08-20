@@ -246,6 +246,55 @@ theorem lineCrossesAt_withAtomFreeLine (layer : AtomLayer M.layers.bounds)
     disjointUnionLayers_startLayer_inl, disjointUnionLayers_finishLayer_inl]
   exact Iff.rfl
 
+/-! ## Local incidences at a collision come from the molecule -/
+
+/-- **An edge incident to an atom of the molecule is an edge of the
+molecule.**
+
+The port witnessing the incidence sits on that edge; if the edge belonged to
+the summand the port would too, and then its atom would belong to the summand
+as well. -/
+theorem edgeAtAtomOnSide_withAtomFreeLine_cases (atom : M.incidence.Atom)
+    (side : Side) (edge : M.withAtomFreeLine.incidence.Edge)
+    (hedge : M.withAtomFreeLine.incidence.EdgeAtAtomOnSide
+      (atomEquiv M atom) side edge) :
+    ∃ source : M.incidence.Edge,
+      edge = inlEdge M.incidence (emptyLineData M.layers.bounds).incidence
+          source ∧
+        M.incidence.EdgeAtAtomOnSide atom side source := by
+  refine disjointUnion_edge_cases M.incidence
+    (emptyLineData M.layers.bounds).incidence
+    (fun edge => M.withAtomFreeLine.incidence.EdgeAtAtomOnSide
+        (atomEquiv M atom) side edge →
+      ∃ source : M.incidence.Edge,
+        edge = inlEdge M.incidence
+            (emptyLineData M.layers.bounds).incidence source ∧
+          M.incidence.EdgeAtAtomOnSide atom side source) ?_ ?_ edge hedge
+  · intro source hsource
+    refine ⟨source, rfl, ?_⟩
+    rcases (RawIncidence.edgeAtAtomOnSide_iff _ _ _ _).mp hsource with
+      ⟨port, hportAtom, hportSide, hportEdge⟩
+    obtain ⟨sourcePort, rfl, hsourcePort⟩ :=
+      exists_eq_inlPort_of_portEdge_eq_inl M.incidence
+        (emptyLineData M.layers.bounds).incidence hportEdge
+    have hportAtom' := (disjointUnion_portAtom_inl M.incidence
+      (emptyLineData M.layers.bounds).incidence sourcePort).symm.trans hportAtom
+    have hportSide' := (disjointUnion_portSide_inl M.incidence
+      (emptyLineData M.layers.bounds).incidence sourcePort).symm.trans hportSide
+    refine (RawIncidence.edgeAtAtomOnSide_iff _ _ _ _).mpr
+      ⟨sourcePort, ?_, hportSide', hsourcePort⟩
+    exact (inlAtom M.incidence
+      (emptyLineData M.layers.bounds).incidence).injective hportAtom'
+  · intro source hsource
+    exfalso
+    rcases (RawIncidence.edgeAtAtomOnSide_iff _ _ _ _).mp hsource with
+      ⟨port, hportAtom, _, hportEdge⟩
+    obtain ⟨sourcePort, rfl, _⟩ :=
+      exists_eq_inrPort_of_portEdge_eq_inr M.incidence
+        (emptyLineData M.layers.bounds).incidence hportEdge
+    exact ((atomFreeSummandAtomIsEmpty M).false
+      ((emptyLineData M.layers.bounds).incidence.portAtom sourcePort)).elim
+
 end MoleculeData
 
 end Boltzmann.Molecule
