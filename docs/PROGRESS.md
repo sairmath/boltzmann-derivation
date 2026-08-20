@@ -22781,3 +22781,50 @@ and did not bridge the two `F` predicates.
 `MainEstimateContext` remains refuted by an explicit witness rather than
 merely unfilled, everything over it stays vacuous, and Proposition 7.2 is not
 claimed.
+
+## Clause (1b) and the atom-free lines
+
+### Proved
+
+Clause (1b) of Definition 3.20 offers every line occurring in a layer two
+alternatives: cross that layer, or be connected to a crossing line through
+atoms of that layer.  Connection through atoms requires an atom on the line.
+So an atom-free line that occurs in a layer must cross it, and is therefore
+counted by clause (1a).
+
+Combining with the previous cycle's split, the occurring lines of a layer are
+the crossing ones together with lines that both carry an atom and finish
+exactly at that layer.
+
+Neither statement is long.  The first is the useful one: it removes atom-free
+occurring lines from the list of uncontrolled terms.
+
+### Where the line count still escapes
+
+One term survives, and it is not the one I expected.  Ordered lifespans are
+asserted only for a line carrying an atom, so an atom-free line may finish
+below where it starts, and such a line occurs in no layer at all.  Reading the
+four clauses: (1a), (1b) and (1d) all quantify over the occurring or crossing
+lines of a layer, and (1c) over the cluster and initial-link graphs, which are
+built from atoms.  None of them mentions a line that occurs nowhere.
+
+If that reading is right, the fixed-root fibre of the Definition-3.20 `F`
+quotient would be infinite for a second reason, unrelated to the root-label
+renaming the obstruction module already exhibits, and the root-fibre
+replacement package would be no more fillable than the one it replaces.
+
+I am recording this as a candidate, not a result.  Establishing it needs a
+family of representatives differing only in atom-free non-occurring lines, and
+this cycle constructs none; refuting it needs a clause that constrains such
+lines, and this cycle finds none.  Either way the reading above is a reading of
+definitions, not a theorem.
+
+### What this cycle did not do
+
+It did not bound `lineCount`, did not touch the other four raw counts, did not
+prove any Definition-3.20 root fibre finite, did not bridge the two `F`
+predicates, and did not construct or refute the candidate obstruction above.
+
+`MainEstimateContext` remains refuted by an explicit witness rather than
+merely unfilled, everything over it stays vacuous, and Proposition 7.2 is not
+claimed.
