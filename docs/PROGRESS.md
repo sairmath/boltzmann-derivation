@@ -22988,3 +22988,43 @@ four raw counts untouched, no Definition-3.20 root fibre proved finite, and the
 two `F` predicates unbridged.  `MainEstimateContext` remains refuted by an
 explicit witness rather than merely unfilled, everything over it stays vacuous,
 and Proposition 7.2 is not claimed.
+
+## Starting the coproduct transport, and the friction it runs into
+
+### Proved
+
+The first transport lemma: an atom named by the molecule lies in a layer of
+the coproduct with the atom-free summand exactly when it lies in that layer of
+the molecule.  With it, the summand's atom carrier is empty, so the coproduct's
+layer atoms are exactly the molecule's.
+
+### The friction, recorded because it explains the shape of the statement
+
+`DisjointUnion`'s naming embeddings land in `AtomId (left.atomCount +
+right.atomCount)`, while the coproduct's atom carrier is stated through
+`(disjointUnion left right).atomCount`.  These are equal by unfolding but not
+at instance transparency, so `rw` and `simp` fail on membership statements
+that mix them, reporting a `Membership` instance mismatch.
+
+Two things follow, and both are why the lemma reads as it does.  The
+coproduct atom is passed as a separate variable with its naming equation
+rather than written inline.  And the right summand must be spelled
+`(emptyLineData bounds).incidence`, not `emptyLineIncidence`, or the existing
+`disjointUnionLayers_atomLayer_inl` will not match even though the two spellings
+are definitionally equal.
+
+This is friction in the existing `DisjointUnion` interface, not a fact about
+molecules, and it is presumably why that module proves nothing at the layer
+level.
+
+### What this cycle did not do
+
+It transported one thing.  The layer components, the layer clusters, the three
+cluster numbers and the crossing-line sets are all untransported, and no
+Definition-3.20 clause is established under the coproduct.
+
+The candidate obstruction remains undecided.  `lineCount` is still unbounded,
+the other four raw counts untouched, no Definition-3.20 root fibre proved
+finite, and the two `F` predicates unbridged.  `MainEstimateContext` remains
+refuted by an explicit witness rather than merely unfilled, everything over it
+stays vacuous, and Proposition 7.2 is not claimed.
