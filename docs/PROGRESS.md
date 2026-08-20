@@ -22604,3 +22604,50 @@ No bridge between the exact and non-exact Definition-3.20 `T` carriers, no
 enumeration of any class or root fibre, and nothing inhabited.  Everything
 over `MainEstimateContext` remains vacuous, and now demonstrably so for a
 sharper reason than before.  Proposition 7.2 is not claimed.
+
+## An enumeration of the exact Definition-3.20 `T` quotient
+
+### Proved
+
+`Finite (Definition511F parameters ell s)` was already available outright, and
+`Definition511T parameters ell` is by definition its `s = 1` case.  The bridge
+module carries that quotient to `ExactDefinition320T` under the explicit
+compatibility data `Definition57320ExactTCompatibility` -- numerical parameter
+agreement together with the implication that a Definition-5.7 representative
+has no initial links.  Composing gives `exactDefinition320T_finite`, and with
+last cycle's `FiniteEnumeration.ofFinite`, an explicit
+`exactDefinition320TEnumeration`.
+
+The compatibility hypothesis is carried explicitly and is not discharged
+here.  This is a new path to an enumeration, not the removal of a hypothesis.
+
+The enumeration itself is one line on top of the finiteness; the finiteness is
+where the content is.
+
+### Why this does not fill any package field
+
+The Proposition-3.25 enumeration packages, both the legacy one and the
+root-fibre replacement, index their `t` field by `Proposition325TClass`, which
+is the non-exact `Definition320T`.  Its clusters are a quotient of retained
+`C`-atoms, so a particle line that occurs in the layer but meets no retained
+`C`-atom has no representative -- exactly the defect `ExactDefinition320` was
+written to repair, in that module's own words.  `ExactDefinition320T` quotients
+occurring lines instead.
+
+No comparison between the two carriers exists anywhere in this development:
+there is no `iff` between `IsTRepresentative` and `ExactIsTRepresentative`,
+and no relation between `Definition320TClauseA` and its exact counterpart.  I
+have not assumed one and have not claimed the two agree or disagree; I have
+only read their definitions.
+
+That gap -- non-exact versus exact Definition-3.20 layer carriers, inside the
+enumeration packages' own field types -- is recorded here as an interface
+defect of this development, not resolved.
+
+### What this cycle did not do
+
+It did not relate the exact and non-exact `T` carriers, did not enumerate any
+`F` root fibre, and did not construct a
+`Proposition325ExactRootFiberClassEnumerations`.  `MainEstimateContext` is
+still refuted rather than merely unfilled, everything over it remains vacuous,
+and Proposition 7.2 is not claimed.

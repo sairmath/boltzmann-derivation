@@ -7688,3 +7688,5 @@ Boltzmann.HardSphere.card_collisionAtoms_eq_card_cAtom
 Boltzmann.HardSphere.collisionAtoms_card_le_of_definition57ExactEveryClusterWithinBounds
 Boltzmann.Molecule.FiniteEnumeration.ofFinite
 Boltzmann.Molecule.FiniteEnumeration.ofFinite_card
+Boltzmann.HardSphere.exactDefinition320T_finite
+Boltzmann.HardSphere.exactDefinition320TEnumeration
