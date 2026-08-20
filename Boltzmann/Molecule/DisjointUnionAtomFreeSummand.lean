@@ -593,6 +593,129 @@ theorem linesCrossingAt_withAtomFreeLine
       exact absurd hname (inlLine_ne_inrLine M.incidence
         (emptyLineData M.layers.bounds).incidence other source)
 
+/-! ## The occurring lines of a layer -/
+
+/-- A line of the molecule occurs in a layer of the coproduct exactly when it
+occurs in that layer of the molecule. -/
+theorem lineOccursAt_withAtomFreeLine (layer : AtomLayer M.layers.bounds)
+    (line : M.incidence.Line) :
+    M.withAtomFreeLine.layers.LineOccursAt
+        (inlLine M.incidence (emptyLineData M.layers.bounds).incidence line)
+        layer ↔
+      M.layers.LineOccursAt line layer := by
+  show (disjointUnionLayers M (emptyLineData M.layers.bounds) rfl).LineOccursAt
+      (inlLine M.incidence (emptyLineData M.layers.bounds).incidence line)
+      layer ↔ M.layers.LineOccursAt line layer
+  rw [LayerData.lineOccursAt_iff_endpointIndex,
+    LayerData.lineOccursAt_iff_endpointIndex,
+    disjointUnionLayers_startLayer_inl, disjointUnionLayers_finishLayer_inl]
+  exact Iff.rfl
+
+/-- The summand's line occurs in no layer of the coproduct. -/
+theorem not_lineOccursAt_inrLine (hlt : M.layers.bounds.ellLo <
+      M.layers.bounds.ellHi)
+    (summandLine : (emptyLineData M.layers.bounds).incidence.Line)
+    (layer : AtomLayer M.layers.bounds) :
+    ¬ M.withAtomFreeLine.layers.LineOccursAt
+      (inrLine M.incidence (emptyLineData M.layers.bounds).incidence
+        summandLine) layer := by
+  intro hoccurs
+  have hoccurs' : (disjointUnionLayers M (emptyLineData M.layers.bounds)
+      rfl).LineOccursAt
+      (inrLine M.incidence (emptyLineData M.layers.bounds).incidence
+        summandLine) layer := hoccurs
+  rw [LayerData.lineOccursAt_iff_endpointIndex,
+    disjointUnionLayers_startLayer_inr,
+    disjointUnionLayers_finishLayer_inr] at hoccurs'
+  simp only [AtomLayer.cast, FinishLayer.cast, id_eq] at hoccurs'
+  have hbound : M.layers.bounds.ellHi ≤ layer.1 ∧
+      layer.1 ≤ M.layers.bounds.ellLo := hoccurs'
+  omega
+
+/-- **The occurring lines of a layer are the molecule's, named across.** -/
+theorem linesOccurringAt_withAtomFreeLine
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
+    (layer : AtomLayer M.layers.bounds) :
+    M.withAtomFreeLine.layers.linesOccurringAt layer =
+      (M.layers.linesOccurringAt layer).image
+        (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence) := by
+  classical
+  ext target
+  refine disjointUnion_line_cases M.incidence
+    (emptyLineData M.layers.bounds).incidence
+    (fun target => target ∈ M.withAtomFreeLine.layers.linesOccurringAt layer ↔
+      target ∈ (M.layers.linesOccurringAt layer).image
+        (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence)) ?_ ?_ target
+  · intro source
+    constructor
+    · intro hmem
+      refine Finset.mem_image.mpr ⟨source, ?_, rfl⟩
+      refine (M.layers.mem_linesOccurringAt layer source).mpr ?_
+      exact (lineOccursAt_withAtomFreeLine M layer source).mp
+        ((M.withAtomFreeLine.layers.mem_linesOccurringAt layer _).mp hmem)
+    · intro hmem
+      obtain ⟨other, hother, hname⟩ := Finset.mem_image.mp hmem
+      have hsame : other = source :=
+        (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence).injective hname
+      subst hsame
+      refine (M.withAtomFreeLine.layers.mem_linesOccurringAt layer _).mpr ?_
+      exact (lineOccursAt_withAtomFreeLine M layer other).mpr
+        ((M.layers.mem_linesOccurringAt layer other).mp hother)
+  · intro source
+    constructor
+    · intro hmem
+      exact absurd
+        ((M.withAtomFreeLine.layers.mem_linesOccurringAt layer _).mp hmem)
+        (not_lineOccursAt_inrLine M hlt source layer)
+    · intro hmem
+      obtain ⟨other, _, hname⟩ := Finset.mem_image.mp hmem
+      exact absurd hname (inlLine_ne_inrLine M.incidence
+        (emptyLineData M.layers.bounds).incidence other source)
+
+/-! ## Atoms on lines, and connection through a layer -/
+
+/-- **An atom of the molecule lies on a line of the molecule in the coproduct
+exactly when it does in the molecule.** -/
+theorem atomOnLine_withAtomFreeLine (atom : M.incidence.Atom)
+    (line : M.incidence.Line) :
+    M.withAtomFreeLine.incidence.AtomOnLine (atomEquiv M atom)
+        (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence line) ↔
+      M.incidence.AtomOnLine atom line := by
+  constructor
+  · intro hon
+    rcases atomOnLine_disjointUnion_cases M.incidence
+      (emptyLineData M.layers.bounds).incidence hon with
+      ⟨sourceAtom, sourceLine, hatomName, hlineName, hsource⟩ |
+      ⟨sourceAtom, _, _, _, _⟩
+    · have hatomEq : atom = sourceAtom :=
+        (inlAtom M.incidence
+          (emptyLineData M.layers.bounds).incidence).injective hatomName
+      have hlineEq : line = sourceLine :=
+        (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence).injective hlineName
+      rw [hatomEq, hlineEq]
+      exact hsource
+    · exact ((atomFreeSummandAtomIsEmpty M).false sourceAtom).elim
+  · rintro ⟨port, hportAtom, hportLine⟩
+    refine ⟨inlPort M.incidence
+      (emptyLineData M.layers.bounds).incidence port, ?_, ?_⟩
+    · exact (disjointUnion_portAtom_inl M.incidence
+        (emptyLineData M.layers.bounds).incidence port).trans
+        (congrArg (inlAtom M.incidence
+          (emptyLineData M.layers.bounds).incidence) hportAtom)
+    · refine Eq.trans ?_ (congrArg (inlLine M.incidence
+        (emptyLineData M.layers.bounds).incidence) hportLine)
+      exact (congrArg (RawIncidence.disjointUnion M.incidence
+          (emptyLineData M.layers.bounds).incidence).lineOfEdge
+        (disjointUnion_portEdge_inl M.incidence
+          (emptyLineData M.layers.bounds).incidence port)).trans
+        (disjointUnion_lineOfEdge_inl M.incidence
+          (emptyLineData M.layers.bounds).incidence (M.incidence.portEdge port))
+
 /-! ## The cluster data left as an assumption
 
 Definition 3.20's clause (1a) also bounds the cluster numbers of a layer, and

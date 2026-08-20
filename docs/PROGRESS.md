@@ -23420,3 +23420,37 @@ unbridged.  `MainEstimateContext` is refuted as soon as one admissible `F`
 representative with a nonempty root carrier exists, and no such representative
 is exhibited here; everything over it stays vacuous, and Proposition 7.2 is not
 claimed.
+
+## Occurring lines, and atoms on lines
+
+### Proved
+
+The occurring lines of a layer of the coproduct are the molecule's, named
+across -- the same three steps as for the crossing lines, with the summand's
+line occurring in no layer for the same reason it crosses none.
+
+And an atom of the molecule lies on a line of the molecule in the coproduct
+exactly when it does in the molecule.  Forward by the coproduct's own case
+analysis, with the summand branch killed by its empty atom carrier; backward by
+naming the port and composing the two naming lemmas.
+
+These are the two ingredients clause (1b) quantifies over, and the second is
+also what connection through a layer's atoms is built from.
+
+### What this cycle did not do
+
+No Definition-3.20 clause is proved.  Clause (1b) needs connection through a
+layer -- `LinesConnectedVia`, which combines atoms on lines with bond
+connectivity -- and its second conjunct needs the component cluster numbers,
+which are assumed rather than proved.  Clause (1d) additionally needs the
+initial-link predicate under the coproduct, which is untouched.
+
+Segment orientation, `C`-skeleton bonds, layer clusters and their numbers
+remain untransported, and the candidate obstruction remains undecided.
+
+`lineCount` is still unbounded, the other four raw counts untouched, no
+Definition-3.20 root fibre proved finite, and the two `F` predicates
+unbridged.  `MainEstimateContext` is refuted as soon as one admissible `F`
+representative with a nonempty root carrier exists, and no such representative
+is exhibited here; everything over it stays vacuous, and Proposition 7.2 is not
+claimed.
