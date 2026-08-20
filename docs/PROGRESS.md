@@ -23116,3 +23116,45 @@ Definition-3.20 root fibre proved finite, and the two `F` predicates
 unbridged.  `MainEstimateContext` remains refuted by an explicit witness rather
 than merely unfilled, everything over it stays vacuous, and Proposition 7.2 is
 not claimed.
+
+## The vertex side of the layer cluster graph, and why the edge side is harder
+
+### A finding about the remaining work
+
+The layer clusters are the components of the layer `C`-skeleton multigraph,
+whose vertices are the layer's retained collisions and whose edges are its
+layer `C`-skeleton bonds.  The vertex side transports the same way everything
+else has.  The edge side does not.
+
+`DisjointUnion` contains no ov-segment or `C`-skeleton lemma of any kind.
+Layer components rest on `Parent`, which that module does cover, which is why
+the component transport went through.  Layer `C`-skeleton bonds rest on
+maximal ov-segments, which it does not cover at all, so the edge side needs
+ov-segment transport across a coproduct built from nothing.
+
+So the cluster transport is materially harder than the component transport
+was, and the remaining work is larger than the previous cycles suggested.
+This is a reading of what exists, not a claim about how the mathematics will
+come out.
+
+### Proved
+
+The collisions are unchanged by the atom-free summand, and so are the
+collisions of any single layer: `cAtomEquiv` and `layerCAtomEquiv`, the vertex
+side of the layer `C`-skeleton multigraph.
+
+Both needed the interface workaround from earlier cycles -- rewriting fails
+across the coproduct abbreviation, so the naming lemmas are applied through
+`iff_of_eq (congrArg ...)` instead.
+
+### What this cycle did not do
+
+The edge side is untouched: no transport of layer `C`-skeleton bonds, so no
+cluster equivalence, no cluster numbers, no crossing lines, and no
+Definition-3.20 clause.  The candidate obstruction is still undecided.
+
+`lineCount` is still unbounded, the other four raw counts untouched, no
+Definition-3.20 root fibre proved finite, and the two `F` predicates
+unbridged.  `MainEstimateContext` remains refuted by an explicit witness rather
+than merely unfilled, everything over it stays vacuous, and Proposition 7.2 is
+not claimed.
