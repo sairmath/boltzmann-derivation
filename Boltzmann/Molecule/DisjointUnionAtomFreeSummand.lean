@@ -86,6 +86,70 @@ noncomputable def atomInLayerEquiv (layer : AtomLayer M.layers.bounds) :
   (Equiv.subtypeEquiv (atomEquiv M) fun atom =>
     (mem_atomsAt_withAtomFreeLine M layer atom (atomEquiv M atom) rfl).symm)
 
+/-! ## Bond connectivity is unchanged -/
+
+/-- **Parent bonds are unchanged by the atom-free summand.**
+
+Forward, a parent bond of the coproduct decomposes into one summand, and the
+summand with no atoms cannot be that one.  Backward, the left injection
+preserves oriented parent bonds. -/
+theorem parent_atomEquiv_iff (parent child : M.incidence.Atom) :
+    M.withAtomFreeLine.incidence.Parent (atomEquiv M parent)
+        (atomEquiv M child) ↔
+      M.incidence.Parent parent child := by
+  constructor
+  · intro hparent
+    rcases parent_disjointUnion_cases M.incidence
+      (emptyLineData M.layers.bounds).incidence hparent with
+      ⟨leftParent, leftChild, hparentName, hchildName, hleft⟩ |
+      ⟨rightParent, _, _, _, _⟩
+    · have hparentEq : parent = leftParent :=
+        (inlAtom M.incidence
+          (emptyLineData M.layers.bounds).incidence).injective hparentName
+      have hchildEq : child = leftChild :=
+        (inlAtom M.incidence
+          (emptyLineData M.layers.bounds).incidence).injective hchildName
+      rw [hparentEq, hchildEq]
+      exact hleft
+    · exact ((atomFreeSummandAtomIsEmpty M).false rightParent).elim
+  · rintro ⟨edge, hvia⟩
+    exact ⟨inlEdge M.incidence (emptyLineData M.layers.bounds).incidence edge,
+      disjointUnion_parentVia_inl M.incidence
+        (emptyLineData M.layers.bounds).incidence hvia⟩
+
+/-- **Bond adjacency is unchanged by the atom-free summand.** -/
+theorem bondAdjacent_atomEquiv_iff (first second : M.incidence.Atom) :
+    M.withAtomFreeLine.incidence.BondAdjacent (atomEquiv M first)
+        (atomEquiv M second) ↔
+      M.incidence.BondAdjacent first second := by
+  constructor
+  · rintro (hforward | hbackward)
+    · exact Or.inl ((parent_atomEquiv_iff M first second).mp hforward)
+    · exact Or.inr ((parent_atomEquiv_iff M second first).mp hbackward)
+  · rintro (hforward | hbackward)
+    · exact Or.inl ((parent_atomEquiv_iff M first second).mpr hforward)
+    · exact Or.inr ((parent_atomEquiv_iff M second first).mpr hbackward)
+
+/-- **Bond connectivity inside a layer transports to the coproduct.**
+
+Only this direction is proved here; the converse needs the coproduct-side
+equivalence closure to be pulled back and is not established. -/
+theorem sameBondComponentWithin_withAtomFreeLine
+    (layer : AtomLayer M.layers.bounds)
+    (first second : AtomIn M.incidence (M.layers.atomsAt layer))
+    (hsame : M.incidence.SameBondComponentWithin (M.layers.atomsAt layer)
+      first second) :
+    M.withAtomFreeLine.incidence.SameBondComponentWithin
+      (M.withAtomFreeLine.layers.atomsAt layer)
+      (atomInLayerEquiv M layer first) (atomInLayerEquiv M layer second) := by
+  induction hsame with
+  | rel x y hxy =>
+      exact Relation.EqvGen.rel _ _
+        ((bondAdjacent_atomEquiv_iff M x.1 y.1).mpr hxy)
+  | refl x => exact Relation.EqvGen.refl _
+  | symm x y _ ih => exact Relation.EqvGen.symm _ _ ih
+  | trans x y z _ _ ihxy ihyz => exact Relation.EqvGen.trans _ _ _ ihxy ihyz
+
 end MoleculeData
 
 end Boltzmann.Molecule
