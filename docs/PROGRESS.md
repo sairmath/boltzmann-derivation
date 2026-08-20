@@ -23060,3 +23060,30 @@ the other four raw counts untouched, no Definition-3.20 root fibre proved
 finite, and the two `F` predicates unbridged.  `MainEstimateContext` remains
 refuted by an explicit witness rather than merely unfilled, everything over it
 stays vacuous, and Proposition 7.2 is not claimed.
+
+## Bond connectivity under the atom-free summand
+
+### Proved
+
+Parent bonds are unchanged: a parent bond of the coproduct decomposes into one
+summand by `parent_disjointUnion_cases`, and the summand with no atoms cannot
+be that one, while the left injection preserves oriented parent bonds in the
+other direction.  Bond adjacency follows, being parenthood in either order.
+
+One direction of connectivity: bond connectivity inside a layer transports
+forward to the coproduct, by induction on the equivalence closure.
+
+### What this cycle did not do
+
+The converse direction is not proved.  Transporting connectivity backwards
+means inducting on the coproduct-side closure and pulling each step back
+through the equivalence, which is a different induction from the one done
+here, not a corollary of it.  Without both directions there is no
+`LayerComponent` equivalence, and after that there are still the clusters, the
+three cluster numbers, the crossing lines, and the four clauses.
+
+The candidate obstruction remains undecided.  `lineCount` is still unbounded,
+the other four raw counts untouched, no Definition-3.20 root fibre proved
+finite, and the two `F` predicates unbridged.  `MainEstimateContext` remains
+refuted by an explicit witness rather than merely unfilled, everything over it
+stays vacuous, and Proposition 7.2 is not claimed.
