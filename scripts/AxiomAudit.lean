@@ -5946,3 +5946,4 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.LayerData.linesOccurringAt_subset_linesCrossingAt_union_finishingAt
 #print axioms Boltzmann.Molecule.MoleculeData.crossesAt_of_atomFree_of_occursAt
 #print axioms Boltzmann.Molecule.MoleculeData.linesOccurringAt_subset_linesCrossingAt_union_atomCarrying_finishingAt
+#print axioms Boltzmann.Molecule.RawIncidence.mem_atomFreeLines_of_bottom_emptyEnd

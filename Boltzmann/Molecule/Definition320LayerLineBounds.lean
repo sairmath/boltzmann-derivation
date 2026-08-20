@@ -1,5 +1,6 @@
 import Boltzmann.Molecule.LayerLineAggregation
 import Boltzmann.Molecule.Definition320
+import Boltzmann.Molecule.LinePath
 
 /-!
 # What Definition 3.20's clause (1b) says about atom-free lines
@@ -21,9 +22,44 @@ Definition 3.20 quantifies over it: clauses (1a), (1b) and (1d) range over the
 occurring or crossing lines of a layer, and clause (1c) over the cluster and
 initial-link graphs.  That is a reading of the definitions, not a theorem, and
 in particular no claim is made here that such representatives exist.
+
+The structural condition for a line to carry no atom is settled below: a line
+whose bottom end is an empty end owns that one edge and nothing else, and an
+empty end has no ports.  So atom-free lines are not excluded by the incidence
+certificates.  Whether a Definition-3.20 representative can carry one is a
+separate question, not answered here.
 -/
 
 namespace Boltzmann.Molecule
+
+namespace RawIncidence
+
+/-- **A line whose bottom end is an empty end carries no atom.**
+
+Such a line owns exactly that one edge, and an empty end has no ports, so no
+port of any atom lies on it.  This is the structural condition under which
+`atomFreeLines` is inhabited. -/
+theorem mem_atomFreeLines_of_bottom_emptyEnd (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (line : M.Line)
+    (hempty : M.edgeForm (hpath.lineEnds.bottomEndOf line).1 = .emptyEnd) :
+    line ∈ M.atomFreeLines := by
+  classical
+  refine (M.mem_atomFreeLines line).mpr ?_
+  rintro ⟨atom, port, hportAtom, hportLine⟩
+  have hmem : M.portEdge port ∈ M.edgesOfLine line :=
+    (M.mem_edgesOfLine line _).mpr hportLine
+  rw [hpath.edgesOfLine_eq_singleton_of_bottom_emptyEnd line hempty,
+    Finset.mem_singleton] at hmem
+  have hports : (M.portsOfEdge (hpath.lineEnds.bottomEndOf line).1).card = 0 :=
+    hpath.emptyEndArity _ hempty
+  have hportMem : port ∈
+      M.portsOfEdge (hpath.lineEnds.bottomEndOf line).1 := by
+    simp only [portsOfEdge, Finset.mem_filter]
+    exact ⟨M.mem_portFinset port, hmem⟩
+  rw [Finset.card_eq_zero] at hports
+  simp [hports] at hportMem
+
+end RawIncidence
 
 namespace MoleculeData
 
