@@ -228,6 +228,24 @@ noncomputable def layerCAtomEquiv (layer : AtomLayer M.layers.bounds) :
       (disjointUnionLayers_atomLayer_inl M (emptyLineData M.layers.bounds) rfl
         atom.1))).symm
 
+/-! ## Crossing lines -/
+
+/-- **A line of the molecule crosses a layer of the coproduct exactly when it
+crosses that layer of the molecule.** -/
+theorem lineCrossesAt_withAtomFreeLine (layer : AtomLayer M.layers.bounds)
+    (line : M.incidence.Line) :
+    M.withAtomFreeLine.layers.LineCrossesAt
+        (inlLine M.incidence (emptyLineData M.layers.bounds).incidence line)
+        layer ↔
+      M.layers.LineCrossesAt line layer := by
+  show (disjointUnionLayers M (emptyLineData M.layers.bounds) rfl).LineCrossesAt
+      (inlLine M.incidence (emptyLineData M.layers.bounds).incidence line)
+      layer ↔ M.layers.LineCrossesAt line layer
+  rw [LayerData.lineCrossesAt_iff_endpointIndex,
+    LayerData.lineCrossesAt_iff_endpointIndex,
+    disjointUnionLayers_startLayer_inl, disjointUnionLayers_finishLayer_inl]
+  exact Iff.rfl
+
 end MoleculeData
 
 end Boltzmann.Molecule

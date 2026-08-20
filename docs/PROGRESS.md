@@ -23158,3 +23158,42 @@ Definition-3.20 root fibre proved finite, and the two `F` predicates
 unbridged.  `MainEstimateContext` remains refuted by an explicit witness rather
 than merely unfilled, everything over it stays vacuous, and Proposition 7.2 is
 not claimed.
+
+## No bond in the atom-free carrier, and crossing lines transport
+
+### Proved
+
+The atom-free carrier has no retained collision, so every deleted-skeleton
+edge of it has zero retained endpoint slots, and a bond needs two.  Hence
+`emptyLineIncidence_cSkeletonBond_isEmpty`: that carrier contributes no
+`C`-skeleton bond at all.
+
+Separately, a line of the molecule crosses a layer of the coproduct exactly
+when it crosses that layer of the molecule.
+
+Both are short.  The first needed the module to import `Clusters`; the second
+needed the coproduct abbreviation to be unfolded by hand with `show` before
+the naming lemmas would apply, which is the same interface friction as before.
+
+### Why this does not finish the edge side
+
+Knowing the summand has no bond is not the same as knowing every bond of the
+coproduct comes from the molecule.  The bonds are maximal ov-segments of the
+coproduct, and that the coproduct's segments decompose as those of its two
+summands is not proved anywhere and does not follow from either summand's
+bond count.  That decomposition is the actual missing piece, and it has to be
+built against `OvSegment` with no support from `DisjointUnion`.
+
+This is an assessment of what remains, not a claim about the outcome.
+
+### What this cycle did not do
+
+No layer `C`-skeleton bond transport, so still no cluster equivalence, no
+cluster numbers, and no Definition-3.20 clause.  The candidate obstruction
+remains undecided.
+
+`lineCount` is still unbounded, the other four raw counts untouched, no
+Definition-3.20 root fibre proved finite, and the two `F` predicates
+unbridged.  `MainEstimateContext` remains refuted by an explicit witness rather
+than merely unfilled, everything over it stays vacuous, and Proposition 7.2 is
+not claimed.
