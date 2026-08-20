@@ -5957,3 +5957,12 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.emptyLineIncidence_mem_endEdgesOnSide
 #print axioms Boltzmann.Molecule.RawIncidence.emptyLineIncidence_lineEndWellFormed
 #print axioms Boltzmann.Molecule.RawIncidence.emptyLineIncidence_linePathWellFormed
+#print axioms Boltzmann.Molecule.emptyLineLayers
+#print axioms Boltzmann.Molecule.emptyLineLayers_bounds
+#print axioms Boltzmann.Molecule.emptyLineLayers_wellFormed
+#print axioms Boltzmann.Molecule.emptyLineLayers_not_lineOccursAt
+#print axioms Boltzmann.Molecule.emptyLineLayers_not_isRootLine
+#print axioms Boltzmann.Molecule.emptyLineData
+#print axioms Boltzmann.Molecule.emptyLineData_incidence
+#print axioms Boltzmann.Molecule.emptyLineData_layers_bounds
+#print axioms Boltzmann.Molecule.emptyLineData_wellFormed

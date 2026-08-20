@@ -1,4 +1,5 @@
 import Boltzmann.Molecule.LinePath
+import Boltzmann.Molecule.Core
 
 /-!
 # The one-line, atom-free incidence carrier
@@ -8,9 +9,13 @@ and no initial links.  It is the smallest carrier exhibiting an atom-free
 line, and the intended summand for adjoining such a line to an existing
 molecule through the disjoint union.
 
-This module builds the carrier and its line-path certificate only.  It does
-not build layer data, does not build a labeled molecule, and makes no claim
-about Definition-3.20 representatives.
+Layer data is chosen with the start above the finish, so the line occurs in no
+layer at all whenever the layer interval has more than one point.  Ordered
+lifespans permit this precisely because the line carries no atom.
+
+This module builds the carrier, the layer data, the molecule and its
+well-formedness.  It does not build a labeled molecule, does not form any
+coproduct, and makes no claim about Definition-3.20 representatives.
 -/
 
 namespace Boltzmann.Molecule
@@ -111,5 +116,96 @@ theorem emptyLineIncidence_linePathWellFormed :
       exact emptyLineIncidence_edge_subsingleton _ _
 
 end RawIncidence
+
+/-! ## Layer data with a reversed lifespan -/
+
+open RawIncidence
+
+/-- Layer data putting the single line's start above its finish.
+
+The line therefore occurs in no layer at all, provided the layer interval has
+more than one point.  Ordered lifespans do not forbid this, because the line
+carries no atom. -/
+def emptyLineLayers (bounds : LayerBounds) : LayerData emptyLineIncidence where
+  bounds := bounds
+  atomLayer atom := (Identity.equivFin atom).elim0
+  startLayer _ := bounds.top
+  finishLayer _ := .physical bounds.bottom
+
+@[simp] theorem emptyLineLayers_bounds (bounds : LayerBounds) :
+    (emptyLineLayers bounds).bounds = bounds := rfl
+
+theorem emptyLineLayers_wellFormed (bounds : LayerBounds) :
+    (emptyLineLayers bounds).WellFormed where
+  parentLayersMonotone := by
+    intro parent _ _
+    exact (Identity.equivFin parent).elim0
+  atomsWithinLifespans := by
+    intro atom _ _
+    exact (Identity.equivFin atom).elim0
+
+/-- **The single line occurs in no layer**, as soon as the layer interval has
+more than one point. -/
+theorem emptyLineLayers_not_lineOccursAt (bounds : LayerBounds)
+    (hlt : bounds.ellLo < bounds.ellHi) (line : emptyLineIncidence.Line)
+    (layer : AtomLayer bounds) :
+    ¬ (emptyLineLayers bounds).LineOccursAt line layer := by
+  intro hoccurs
+  rw [(emptyLineLayers bounds).lineOccursAt_iff_endpointIndex] at hoccurs
+  have hstart : ((emptyLineLayers bounds).startLayer line).1 = bounds.ellHi :=
+    rfl
+  have hfinish :
+      ((emptyLineLayers bounds).finishLayer line).endpointIndex =
+        bounds.ellLo := rfl
+  rw [hstart, hfinish] at hoccurs
+  omega
+
+/-- The single line is not a root line: its finish is a physical layer. -/
+theorem emptyLineLayers_not_isRootLine (bounds : LayerBounds)
+    (line : emptyLineIncidence.Line) :
+    ¬ (emptyLineLayers bounds).IsRootLine line := by
+  intro hroot
+  have hphysical :
+      (FinishLayer.physical bounds.bottom : FinishLayer bounds) =
+        .rootSentinel := hroot
+  exact absurd hphysical (by simp)
+
+/-! ## The molecule -/
+
+/-- The one-line atom-free molecule over a chosen layer interval. -/
+def emptyLineData (bounds : LayerBounds) : MoleculeData where
+  incidence := emptyLineIncidence
+  layers := emptyLineLayers bounds
+  links := ⟨fun link => (Identity.equivFin link).elim0⟩
+
+@[simp] theorem emptyLineData_incidence (bounds : LayerBounds) :
+    (emptyLineData bounds).incidence = emptyLineIncidence := rfl
+
+@[simp] theorem emptyLineData_layers_bounds (bounds : LayerBounds) :
+    (emptyLineData bounds).layers.bounds = bounds := rfl
+
+theorem emptyLineData_wellFormed (bounds : LayerBounds) :
+    (emptyLineData bounds).WellFormed where
+  linePathWellFormed := emptyLineIncidence_linePathWellFormed
+  atomsHaveTwoTopPorts := by
+    intro atom
+    exact (Identity.equivFin atom).elim0
+  atomsHaveTwoBottomPorts := by
+    intro atom
+    exact (Identity.equivFin atom).elim0
+  parentAcyclic := by
+    intro atom _
+    exact (Identity.equivFin atom).elim0
+  layerWellFormed := emptyLineLayers_wellFormed bounds
+  initialLinkWellFormed :=
+    { linkEnds_injective := by
+        intro link _ _
+        exact (Identity.equivFin link).elim0
+      ellLo_eq_one := by
+        intro link
+        exact (Identity.equivFin link).elim0
+      endpoints_start_at_one := by
+        intro link
+        exact (Identity.equivFin link).elim0 }
 
 end Boltzmann.Molecule

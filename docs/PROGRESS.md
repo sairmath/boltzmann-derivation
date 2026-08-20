@@ -22913,3 +22913,36 @@ the other four raw counts untouched, no Definition-3.20 root fibre proved
 finite, and the two `F` predicates unbridged.  `MainEstimateContext` remains
 refuted by an explicit witness rather than merely unfilled, everything over it
 stays vacuous, and Proposition 7.2 is not claimed.
+
+## The atom-free summand as a molecule
+
+### Proved
+
+Layer data for the one-line carrier, chosen with the start above the finish:
+`emptyLineLayers`.  Its well-formedness holds because both clauses quantify
+over atoms and there are none.  With it, `emptyLineData` and
+`emptyLineData_wellFormed` -- a complete `MoleculeData` with no atoms, no
+ports and no initial links.
+
+Two facts about it, and these are the ones the candidate needs.  The line
+occurs in no layer at all, as soon as the layer interval has more than one
+point; this is where the hypothesis `ellLo < ellHi` enters, and it is carried
+explicitly rather than assumed away.  And the line is not a root line, since
+its finish is a physical layer, so adjoining this summand leaves the root
+label set alone.
+
+The well-formedness obligations are all vacuous, so that part is short.  The
+non-occurrence statement is the substantive one.
+
+### What this cycle did not do
+
+No labeled molecule, no coproduct, and above all no check that adjoining this
+summand preserves the four Definition-3.20 clauses.  That check is what the
+candidate obstruction actually turns on, and until it is done the candidate is
+undecided -- I am not treating the pieces built so far as evidence for it.
+
+`lineCount` is still unbounded, the other four raw counts untouched, no
+Definition-3.20 root fibre proved finite, and the two `F` predicates
+unbridged.  `MainEstimateContext` remains refuted by an explicit witness rather
+than merely unfilled, everything over it stays vacuous, and Proposition 7.2 is
+not claimed.
