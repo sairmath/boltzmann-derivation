@@ -6002,3 +6002,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.MoleculeData.maximalOvSegmentEdges_inl
 #print axioms Boltzmann.Molecule.MoleculeData.eq_inrEdge_of_sameMaximalOvSegment
 #print axioms Boltzmann.Molecule.MoleculeData.maximalOvSegmentEdges_inrEdge
+#print axioms Boltzmann.Molecule.MoleculeData.not_lineCrossesAt_inrLine
+#print axioms Boltzmann.Molecule.MoleculeData.linesCrossingAt_withAtomFreeLine
+#print axioms Boltzmann.Molecule.MoleculeData.AtomFreeSummandPreservesClusterData

@@ -524,6 +524,125 @@ theorem maximalOvSegmentEdges_inrEdge
     rw [Finset.mem_singleton.mp htarget]
     exact M.withAtomFreeLine.incidence.self_mem_maximalOvSegmentEdges _
 
+/-! ## The crossing lines of a layer -/
+
+/-- The summand's line never crosses a layer of the coproduct.
+
+This needs the layer interval to have more than one point, which is exactly
+where the reversed lifespan lives. -/
+theorem not_lineCrossesAt_inrLine (hlt : M.layers.bounds.ellLo <
+      M.layers.bounds.ellHi)
+    (summandLine : (emptyLineData M.layers.bounds).incidence.Line)
+    (layer : AtomLayer M.layers.bounds) :
+    ¬ M.withAtomFreeLine.layers.LineCrossesAt
+      (inrLine M.incidence (emptyLineData M.layers.bounds).incidence
+        summandLine) layer := by
+  intro hcross
+  have hcross' : (disjointUnionLayers M (emptyLineData M.layers.bounds)
+      rfl).LineCrossesAt
+      (inrLine M.incidence (emptyLineData M.layers.bounds).incidence
+        summandLine) layer := hcross
+  rw [LayerData.lineCrossesAt_iff_endpointIndex,
+    disjointUnionLayers_startLayer_inr,
+    disjointUnionLayers_finishLayer_inr] at hcross'
+  simp only [AtomLayer.cast, FinishLayer.cast, id_eq] at hcross'
+  have hbound : M.layers.bounds.ellHi ≤ layer.1 ∧
+      layer.1 + 1 ≤ M.layers.bounds.ellLo := hcross'
+  omega
+
+/-- **The crossing lines of a layer are the molecule's, named across.** -/
+theorem linesCrossingAt_withAtomFreeLine
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
+    (layer : AtomLayer M.layers.bounds) :
+    M.withAtomFreeLine.layers.linesCrossingAt layer =
+      (M.layers.linesCrossingAt layer).image
+        (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence) := by
+  classical
+  ext target
+  refine disjointUnion_line_cases M.incidence
+    (emptyLineData M.layers.bounds).incidence
+    (fun target => target ∈ M.withAtomFreeLine.layers.linesCrossingAt layer ↔
+      target ∈ (M.layers.linesCrossingAt layer).image
+        (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence)) ?_ ?_ target
+  · intro source
+    constructor
+    · intro hmem
+      refine Finset.mem_image.mpr ⟨source, ?_, rfl⟩
+      refine (M.layers.mem_linesCrossingAt layer source).mpr ?_
+      exact (lineCrossesAt_withAtomFreeLine M layer source).mp
+        ((M.withAtomFreeLine.layers.mem_linesCrossingAt layer _).mp hmem)
+    · intro hmem
+      obtain ⟨other, hother, hname⟩ := Finset.mem_image.mp hmem
+      have hsame : other = source :=
+        (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence).injective hname
+      subst hsame
+      refine (M.withAtomFreeLine.layers.mem_linesCrossingAt layer _).mpr ?_
+      exact (lineCrossesAt_withAtomFreeLine M layer other).mpr
+        ((M.layers.mem_linesCrossingAt layer other).mp hother)
+  · intro source
+    constructor
+    · intro hmem
+      exact absurd
+        ((M.withAtomFreeLine.layers.mem_linesCrossingAt layer _).mp hmem)
+        (not_lineCrossesAt_inrLine M hlt source layer)
+    · intro hmem
+      obtain ⟨other, _, hname⟩ := Finset.mem_image.mp hmem
+      exact absurd hname (inlLine_ne_inrLine M.incidence
+        (emptyLineData M.layers.bounds).incidence other source)
+
+/-! ## The cluster data left as an assumption
+
+Definition 3.20's clause (1a) also bounds the cluster numbers of a layer, and
+clause (1c) asks the layer cluster graph to be a forest.  Both are stated for
+the layer `C`-skeleton multigraph, whose edges are the layer's `C`-skeleton
+bonds, and those are maximal ov-segments together with an orientation.  The
+orientation is not transported across the coproduct anywhere in this
+development, so the cluster quantities are not known to agree on the two
+sides.
+
+They are therefore assumed, explicitly, by the structure below.  This is a
+gap made visible, not a gap closed: nothing here proves any of these fields,
+and a molecule satisfying them is not exhibited. -/
+
+/-- **Assumed agreement of the cluster data across the atom-free coproduct.**
+
+Every field is an assumption.  See the section comment for why: the layer
+`C`-skeleton bonds carry an orientation that is not transported here. -/
+structure AtomFreeSummandPreservesClusterData (h : M.WellFormed)
+    (hunion : M.withAtomFreeLine.WellFormed) : Prop where
+  /-- Assumed: a layer's component cluster numbers agree, component by
+  component, under the transported component naming. -/
+  componentClusterNumber :
+    ∀ (layer : AtomLayer M.layers.bounds) (component : M.LayerComponent layer),
+      M.withAtomFreeLine.layerComponentClusterNumber hunion layer
+          (layerComponentEquiv M layer component) =
+        M.layerComponentClusterNumber h layer component
+  /-- Assumed: every cluster of a layer of the coproduct has a particle
+  number bounded by one of the molecule's. -/
+  clusterParticleNumber :
+    ∀ (layer : AtomLayer M.layers.bounds)
+      (cluster : M.withAtomFreeLine.LayerCluster hunion layer),
+      ∃ source : M.LayerCluster h layer,
+        M.withAtomFreeLine.layerClusterParticleNumber hunion layer cluster =
+          M.layerClusterParticleNumber h layer source
+  /-- Assumed: every cluster of a layer of the coproduct has the recollision
+  number of one of the molecule's. -/
+  clusterRecollisionNumber :
+    ∀ (layer : AtomLayer M.layers.bounds)
+      (cluster : M.withAtomFreeLine.LayerCluster hunion layer),
+      ∃ source : M.LayerCluster h layer,
+        M.withAtomFreeLine.layerClusterRecollisionNumber hunion layer cluster =
+          M.layerClusterRecollisionNumber h layer source
+  /-- Assumed: the layer cluster graphs of the coproduct are forests when the
+  molecule's are. -/
+  clusterGraphIsForest :
+    ∀ layer : AtomLayer M.layers.bounds,
+      M.LayerClusterGraphIsForest h layer →
+        M.withAtomFreeLine.LayerClusterGraphIsForest hunion layer
+
 end MoleculeData
 
 end Boltzmann.Molecule
