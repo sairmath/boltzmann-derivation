@@ -7775,3 +7775,4 @@ Boltzmann.Molecule.MoleculeData.definition320ClauseBAt_withAtomFreeLine
 Boltzmann.Molecule.MoleculeData.atomFreeSummandLinkIsEmpty
 Boltzmann.Molecule.MoleculeData.linkEquiv
 Boltzmann.Molecule.MoleculeData.linkEquiv_apply
+Boltzmann.Molecule.MoleculeData.linkLines_withAtomFreeLine

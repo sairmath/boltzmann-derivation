@@ -844,6 +844,32 @@ noncomputable def linkEquiv :
       inlLink M.incidence (emptyLineData M.layers.bounds).incidence link :=
   rfl
 
+/-- **The lines of an initial link are the molecule's, named across.** -/
+theorem linkLines_withAtomFreeLine (h : M.WellFormed)
+    (hunion : M.withAtomFreeLine.WellFormed) (link : M.incidence.Link) :
+    M.withAtomFreeLine.links.linkLines hunion.lineEndWellFormed
+        (linkEquiv M link) =
+      Sym2.map (inlLine M.incidence
+        (emptyLineData M.layers.bounds).incidence)
+        (M.links.linkLines h.lineEndWellFormed link) := by
+  classical
+  have hends : M.withAtomFreeLine.links.linkEnds (linkEquiv M link) =
+      Sym2.map (inlBottomEnd M.incidence
+        (emptyLineData M.layers.bounds).incidence)
+        (M.links.linkEnds link) :=
+    disjointUnionLinks_linkEnds_inl M (emptyLineData M.layers.bounds) link
+  unfold InitialLinkData.linkLines
+  rw [hends]
+  generalize M.links.linkEnds link = ends
+  induction ends using Sym2.ind with
+  | _ first second =>
+      rw [Sym2.map_mk]
+      exact congrArg₂ Sym2.mk
+        (disjointUnion_lineOfEdge_inl M.incidence
+          (emptyLineData M.layers.bounds).incidence first.1)
+        (disjointUnion_lineOfEdge_inl M.incidence
+          (emptyLineData M.layers.bounds).incidence second.1)
+
 /-! ## The cluster data left as an assumption
 
 Definition 3.20's clause (1a) also bounds the cluster numbers of a layer, and

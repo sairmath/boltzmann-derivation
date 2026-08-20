@@ -23521,3 +23521,36 @@ unbridged.  `MainEstimateContext` is refuted as soon as one admissible `F`
 representative with a nonempty root carrier exists, and no such representative
 is exhibited here; everything over it stays vacuous, and Proposition 7.2 is not
 claimed.
+
+## The lines of an initial link
+
+### Proved
+
+The lines of an initial link of the coproduct are the molecule's, named
+across.  The link's endpoint pair is the named image of the molecule's, and the
+line of a named edge is the named line, so the computation goes through on the
+unordered pair.
+
+This is the piece clause (1d) was missing at the bottom layer: its
+initial-link alternatives are stated through `LineIncident`, which is
+membership in exactly this pair.
+
+### What this cycle did not do
+
+Clause (1d) is still not proved.  Membership in the named pair has to be turned
+into the initial-link predicate itself -- `LineHasInitialLink` quantifies over
+links, so the coproduct's link has to be recognised as a named one and the
+membership pulled back through the naming.  That step is not taken here, and
+the clause's two branches are not assembled.
+
+Clauses (1a) and (1c) are untouched; their cluster parts would come from the
+assumed structure, which remains an assumption.  Segment orientation,
+`C`-skeleton bonds and layer clusters remain untransported, and the candidate
+obstruction remains undecided.
+
+`lineCount` is still unbounded, the other four raw counts untouched, no
+Definition-3.20 root fibre proved finite, and the two `F` predicates
+unbridged.  `MainEstimateContext` is refuted as soon as one admissible `F`
+representative with a nonempty root carrier exists, and no such representative
+is exhibited here; everything over it stays vacuous, and Proposition 7.2 is not
+claimed.
