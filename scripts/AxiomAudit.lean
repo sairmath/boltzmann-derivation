@@ -5999,3 +5999,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.MoleculeData.sameMaximalOvSegment_withAtomFreeLine
 #print axioms Boltzmann.Molecule.MoleculeData.exists_eq_inlEdge_of_sameMaximalOvSegment
 #print axioms Boltzmann.Molecule.MoleculeData.sameMaximalOvSegment_withAtomFreeLine_iff
+#print axioms Boltzmann.Molecule.MoleculeData.maximalOvSegmentEdges_inl
+#print axioms Boltzmann.Molecule.MoleculeData.eq_inrEdge_of_sameMaximalOvSegment
+#print axioms Boltzmann.Molecule.MoleculeData.maximalOvSegmentEdges_inrEdge

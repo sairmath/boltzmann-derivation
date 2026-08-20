@@ -454,6 +454,76 @@ theorem sameMaximalOvSegment_withAtomFreeLine_iff
     rwa [htargetEq]
   · exact sameMaximalOvSegment_withAtomFreeLine M first second
 
+/-- **The segment of an edge of the molecule is the image of its segment
+there.**
+
+A maximal ov-segment is represented by its edge class, so this is the class
+statement corresponding to the membership equivalence. -/
+theorem maximalOvSegmentEdges_inl (edge : M.incidence.Edge) :
+    M.withAtomFreeLine.incidence.maximalOvSegmentEdges
+        (inlEdge M.incidence
+          (emptyLineData M.layers.bounds).incidence edge) =
+      (M.incidence.maximalOvSegmentEdges edge).image
+        (inlEdge M.incidence
+          (emptyLineData M.layers.bounds).incidence) := by
+  classical
+  ext target
+  constructor
+  · intro hmem
+    have hsame :=
+      (M.withAtomFreeLine.incidence.mem_maximalOvSegmentEdges _ _).mp hmem
+    obtain ⟨source, rfl, hchain⟩ :=
+      exists_eq_inlEdge_of_sameMaximalOvSegment M edge _ hsame
+    exact Finset.mem_image.mpr ⟨source,
+      (M.incidence.mem_maximalOvSegmentEdges edge source).mpr hchain, rfl⟩
+  · intro hmem
+    obtain ⟨source, hsource, rfl⟩ := Finset.mem_image.mp hmem
+    exact (M.withAtomFreeLine.incidence.mem_maximalOvSegmentEdges _ _).mpr
+      (sameMaximalOvSegment_withAtomFreeLine M edge source
+        ((M.incidence.mem_maximalOvSegmentEdges edge source).mp hsource))
+
+/-- A chain out of the summand's edge never leaves it. -/
+theorem eq_inrEdge_of_sameMaximalOvSegment
+    (summandEdge : (emptyLineData M.layers.bounds).incidence.Edge)
+    (target : M.withAtomFreeLine.incidence.Edge)
+    (hsame : M.withAtomFreeLine.incidence.SameMaximalOvSegment
+      (inrEdge M.incidence (emptyLineData M.layers.bounds).incidence
+        summandEdge) target) :
+    target = inrEdge M.incidence
+      (emptyLineData M.layers.bounds).incidence summandEdge := by
+  induction hsame with
+  | refl => rfl
+  | tail _ hstep ih =>
+      rw [ih] at hstep
+      rcases hstep with hforward | hbackward
+      · exact absurd hforward
+          (not_oSerialNext_inrEdge_left M summandEdge _)
+      · exact absurd hbackward
+          (not_oSerialNext_inrEdge_right M summandEdge _)
+
+/-- **The summand's edge is a maximal ov-segment on its own.**
+
+Together with the previous lemma this is the shape of the segment
+decomposition: the coproduct's segments are those of the molecule, named
+across, together with this one extra singleton. -/
+theorem maximalOvSegmentEdges_inrEdge
+    (summandEdge : (emptyLineData M.layers.bounds).incidence.Edge) :
+    M.withAtomFreeLine.incidence.maximalOvSegmentEdges
+        (inrEdge M.incidence
+          (emptyLineData M.layers.bounds).incidence summandEdge) =
+      {inrEdge M.incidence
+        (emptyLineData M.layers.bounds).incidence summandEdge} := by
+  classical
+  ext target
+  constructor
+  · intro hmem
+    refine Finset.mem_singleton.mpr ?_
+    exact eq_inrEdge_of_sameMaximalOvSegment M summandEdge target
+      ((M.withAtomFreeLine.incidence.mem_maximalOvSegmentEdges _ _).mp hmem)
+  · intro htarget
+    rw [Finset.mem_singleton.mp htarget]
+    exact M.withAtomFreeLine.incidence.self_mem_maximalOvSegmentEdges _
+
 end MoleculeData
 
 end Boltzmann.Molecule

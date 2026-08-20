@@ -23305,3 +23305,31 @@ the other four raw counts untouched, no Definition-3.20 root fibre proved
 finite, and the two `F` predicates unbridged.  `MainEstimateContext` remains
 refuted by an explicit witness rather than merely unfilled, everything over it
 stays vacuous, and Proposition 7.2 is not claimed.
+
+## The segment decomposition, as edge classes
+
+### Proved
+
+A maximal ov-segment is represented by its edge class, so the membership
+equivalence of the previous cycle becomes a statement about classes: the class
+of an edge named by the molecule is the image of its class there.
+
+And the summand's edge is a maximal ov-segment on its own -- a chain out of it
+never leaves it, by the isolation lemmas.
+
+Together these are the shape the decomposition has to take: the coproduct's
+segments are the molecule's, named across, together with one extra singleton.
+
+### What this cycle did not do
+
+It did not build the decomposition as an equivalence of segment carriers, and
+it did not transport the `C`-skeleton bonds.  A bond is a segment with two
+retained endpoint slots, and the slot count needs the segment's orientation --
+its first and last edge -- which is not transported here.  So still no cluster
+equivalence, no cluster numbers, and no Definition-3.20 clause.
+
+The candidate obstruction remains undecided.  `lineCount` is still unbounded,
+the other four raw counts untouched, no Definition-3.20 root fibre proved
+finite, and the two `F` predicates unbridged.  `MainEstimateContext` remains
+refuted by an explicit witness rather than merely unfilled, everything over it
+stays vacuous, and Proposition 7.2 is not claimed.
