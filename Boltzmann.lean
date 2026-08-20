@@ -756,6 +756,7 @@ import Boltzmann.Molecule.EdgeOrder
 import Boltzmann.Molecule.ExactClusterIsomorphism
 import Boltzmann.Molecule.ExactDefinition320
 import Boltzmann.Molecule.ExactDefinition320TError
+import Boltzmann.Molecule.FiniteEnumerationOfFinite
 import Boltzmann.Molecule.Governing
 import Boltzmann.Molecule.GoverningSoundness
 import Boltzmann.Molecule.Incidence
