@@ -5968,3 +5968,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.emptyLineData_wellFormed
 #print axioms Boltzmann.Molecule.emptyLineLayers_linesCrossingAt_eq_empty
 #print axioms Boltzmann.Molecule.emptyLineLayers_linesOccurringAt_eq_empty
+#print axioms Boltzmann.Molecule.MoleculeData.withAtomFreeLine
+#print axioms Boltzmann.Molecule.MoleculeData.withAtomFreeLine_bounds
+#print axioms Boltzmann.Molecule.MoleculeData.mem_atomsAt_withAtomFreeLine
+#print axioms Boltzmann.Molecule.MoleculeData.atomFreeSummand_atom_isEmpty
