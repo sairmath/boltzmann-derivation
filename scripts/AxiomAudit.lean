@@ -5991,3 +5991,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.RawIncidence.emptyLineIncidence_cSkeletonBond_isEmpty
 #print axioms Boltzmann.Molecule.MoleculeData.lineCrossesAt_withAtomFreeLine
 #print axioms Boltzmann.Molecule.MoleculeData.edgeAtAtomOnSide_withAtomFreeLine_cases
+#print axioms Boltzmann.Molecule.MoleculeData.oSerialNext_withAtomFreeLine_cases
+#print axioms Boltzmann.Molecule.MoleculeData.not_oSerialNext_inrEdge_left
+#print axioms Boltzmann.Molecule.MoleculeData.not_oSerialNext_inrEdge_right
