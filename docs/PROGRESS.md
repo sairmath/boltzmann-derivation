@@ -23376,3 +23376,47 @@ The candidate obstruction remains undecided, `lineCount` unbounded, the other
 four raw counts untouched, no Definition-3.20 root fibre proved finite, the two
 `F` predicates unbridged, everything over `MainEstimateContext` vacuous, and
 Proposition 7.2 not claimed.
+
+## Deferring the cluster data, and finishing the crossing lines
+
+### The decision
+
+Segment orientation comes from an equivalence with the maximal *oriented*
+segments, so transporting it means carrying edge lists with chain and nodup
+conditions across the coproduct.  After several cycles of transport I judged
+that too large to keep drilling, and switched to making the remaining gap
+explicit instead.
+
+That is deferring the problem, not solving it.  The cluster quantities are now
+an assumption; they were never a theorem, and nothing here brings them closer
+to being one.
+
+### Proved
+
+The summand's line never crosses a layer of the coproduct -- this is exactly
+where the reversed lifespan and the hypothesis `ellLo < ellHi` are used -- and
+hence the crossing lines of a layer of the coproduct are the molecule's, named
+across.  That is the whole content of clause (1a)'s particle cap and of clause
+(1d)'s quantification under the coproduct.
+
+### Assumed, visibly
+
+`AtomFreeSummandPreservesClusterData`: the component cluster numbers agree, the
+cluster particle and recollision numbers of the coproduct are realised by the
+molecule's, and layer cluster graphs stay forests.  Every field is an
+assumption, the structure's docstring says so and says why, and no molecule
+satisfying it is exhibited.
+
+### What this cycle did not do
+
+It proved no clause of Definition 3.20 in full -- clause (1b)'s second conjunct
+still needs the component cluster numbers, and (1a) needs the assumed fields.
+It did not transport segment orientation, `C`-skeleton bonds, layer clusters or
+their numbers.  The candidate obstruction remains undecided.
+
+`lineCount` is still unbounded, the other four raw counts untouched, no
+Definition-3.20 root fibre proved finite, and the two `F` predicates
+unbridged.  `MainEstimateContext` is refuted as soon as one admissible `F`
+representative with a nonempty root carrier exists, and no such representative
+is exhibited here; everything over it stays vacuous, and Proposition 7.2 is not
+claimed.
