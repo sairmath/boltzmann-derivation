@@ -5927,3 +5927,5 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.card_cAtom_le_of_definition57ExactEveryClusterWithinBounds
 #print axioms Boltzmann.HardSphere.card_collisionAtoms_eq_card_cAtom
 #print axioms Boltzmann.HardSphere.collisionAtoms_card_le_of_definition57ExactEveryClusterWithinBounds
+#print axioms Boltzmann.Molecule.FiniteEnumeration.ofFinite
+#print axioms Boltzmann.Molecule.FiniteEnumeration.ofFinite_card

@@ -22546,3 +22546,61 @@ It did not build any enumeration, did not relate the Definition 3.20 families
 to the Definition 5.11 ones, and did not inhabit `MainEstimateContext`.
 Everything over `MainEstimateContext` remains vacuous.  Proposition 7.2 is
 still not claimed.
+
+## Correcting the target: `MainEstimateContext` cannot be inhabited
+
+### What I have been getting wrong for several cycles
+
+Every recent entry has ended with the line that `MainEstimateContext` is
+uninhabited and everything above it vacuous, with the implication that the
+task is to inhabit it.  That target is impossible, and this development
+already proved so.
+
+`Proposition325GlobalFClassEnumerationObstruction.lean` proves that a single
+admissible Definition-3.20 `F` representative with a nonempty root-label set
+makes the global `F` quotient infinite -- one injects a sequence of classes by
+swapping in a fresh root label -- and hence that
+`Proposition325ClassEnumerations` implies `False`.  `MainEstimateContext`
+carries such an enumeration package as a field.  So the structure is not
+merely uninhabited pending work; it is refuted by an explicit witness.
+
+The development's replacement is already present:
+`Proposition325ExactRootFiberEnumerationBoundary` asks for enumerations of the
+`F` and `F`-truncation-error *root fibres* rather than the whole classes, and
+`Proposition325ExactRootFiberMainEstimateContextBoundary` splits
+`MainEstimateContext` into a representation-independent common context and a
+dependent enumeration payload, with a one-way restriction from the legacy
+payload to the root-fibre one.  That root-fibre payload, not
+`MainEstimateContext`, is the honest target.
+
+I should have read the obstruction module before repeating the target.  The
+statements I made about vacuity were true; the implied plan was not.
+
+### The distance to the root-fibre payload, as read off the definitions
+
+Not a result, a reading.  The root-fibre package still asks for full-class
+enumerations of `Proposition325TClass` and `Proposition325TErrorClass`, which
+are the non-exact Definition-3.20 `T` quotients.  The finiteness this
+development has proved is for `Definition511FError`, in the hard-sphere layer.
+The only quotient-level bridge between the two developments is
+`definition511TEquivExactDefinition320T`, which is conditional on
+`Definition57320ExactTCompatibility` -- parameter agreement plus the
+implication that a Definition-5.7 representative has no initial links -- and
+lands on `ExactDefinition320T`, the exact-layer variant, not on
+`Definition320T`.  Whether the exact and non-exact `T` carriers agree is not
+established here and is not assumed.
+
+### Proved this cycle
+
+`FiniteEnumeration.ofFinite`: a finite type carries an enumeration, with
+`card = Nat.card` and the equivalence from choice.  Nothing in the
+development converted `Finite` into the explicit enumeration its packages ask
+for.  This is small, and it does not make any package inhabitable -- the `F`
+field above has no enumeration to convert.
+
+### What this cycle did not do
+
+No bridge between the exact and non-exact Definition-3.20 `T` carriers, no
+enumeration of any class or root fibre, and nothing inhabited.  Everything
+over `MainEstimateContext` remains vacuous, and now demonstrably so for a
+sharper reason than before.  Proposition 7.2 is not claimed.
