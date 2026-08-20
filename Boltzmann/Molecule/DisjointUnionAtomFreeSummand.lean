@@ -784,6 +784,66 @@ theorem lineMeetsLayerComponent_withAtomFreeLine
   rw [← hcomponent, layerComponentEquiv_atomBondComponent]
   rfl
 
+/-! ## Clause (1b) -/
+
+/-- **Clause (1b) survives adjoining the atom-free summand.**
+
+Every occurring line of the coproduct is one of the molecule's, so the first
+alternative transports along the connection lemma and the second along the
+crossing-line naming.  Every component of the coproduct is a named component of
+the molecule, so the witness for the second conjunct transports too. -/
+theorem definition320ClauseBAt_withAtomFreeLine
+    (h : M.WellFormed) (hunion : M.withAtomFreeLine.WellFormed)
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
+    (layer : AtomLayer M.layers.bounds)
+    (hclause : M.Definition320ClauseBAt h layer) :
+    M.withAtomFreeLine.Definition320ClauseBAt hunion layer := by
+  classical
+  constructor
+  · intro line hline
+    rw [linesOccurringAt_withAtomFreeLine M hlt layer] at hline
+    obtain ⟨source, hsource, rfl⟩ := Finset.mem_image.mp hline
+    rcases hclause.1 source hsource with ⟨rootLine, hroot, hconnected⟩ | hcross
+    · refine Or.inl ⟨inlLine M.incidence
+        (emptyLineData M.layers.bounds).incidence rootLine, ?_, ?_⟩
+      · rw [linesCrossingAt_withAtomFreeLine M hlt layer]
+        exact Finset.mem_image.mpr ⟨rootLine, hroot, rfl⟩
+      · exact (linesConnectedVia_withAtomFreeLine M layer source
+          rootLine).mpr hconnected
+    · refine Or.inr ?_
+      rw [linesCrossingAt_withAtomFreeLine M hlt layer]
+      exact Finset.mem_image.mpr ⟨source, hcross, rfl⟩
+  · intro component
+    obtain ⟨rootLine, hroot, hmeets⟩ :=
+      hclause.2 ((layerComponentEquiv M layer).symm component)
+    refine ⟨inlLine M.incidence
+      (emptyLineData M.layers.bounds).incidence rootLine, ?_, ?_⟩
+    · rw [linesCrossingAt_withAtomFreeLine M hlt layer]
+      exact Finset.mem_image.mpr ⟨rootLine, hroot, rfl⟩
+    · have hmapped := lineMeetsLayerComponent_withAtomFreeLine M layer
+        ((layerComponentEquiv M layer).symm component) rootLine hmeets
+      rwa [(layerComponentEquiv M layer).apply_symm_apply] at hmapped
+
+/-! ## The initial links -/
+
+instance atomFreeSummandLinkIsEmpty :
+    IsEmpty (emptyLineData M.layers.bounds).incidence.Link :=
+  ⟨fun link => (Identity.equivFin link).elim0⟩
+
+/-- **The coproduct has the molecule's initial links**, since the summand has
+none. -/
+noncomputable def linkEquiv :
+    M.incidence.Link ≃ M.withAtomFreeLine.incidence.Link :=
+  (Equiv.sumEmpty M.incidence.Link
+      (emptyLineData M.layers.bounds).incidence.Link).symm.trans
+    (disjointUnionLinkEquiv M.incidence
+      (emptyLineData M.layers.bounds).incidence)
+
+@[simp] theorem linkEquiv_apply (link : M.incidence.Link) :
+    linkEquiv M link =
+      inlLink M.incidence (emptyLineData M.layers.bounds).incidence link :=
+  rfl
+
 /-! ## The cluster data left as an assumption
 
 Definition 3.20's clause (1a) also bounds the cluster numbers of a layer, and

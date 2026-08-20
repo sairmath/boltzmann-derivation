@@ -6012,3 +6012,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.MoleculeData.linesConnectedVia_withAtomFreeLine
 #print axioms Boltzmann.Molecule.MoleculeData.layerComponentEquiv_atomBondComponent
 #print axioms Boltzmann.Molecule.MoleculeData.lineMeetsLayerComponent_withAtomFreeLine
+#print axioms Boltzmann.Molecule.MoleculeData.definition320ClauseBAt_withAtomFreeLine
+#print axioms Boltzmann.Molecule.MoleculeData.atomFreeSummandLinkIsEmpty
+#print axioms Boltzmann.Molecule.MoleculeData.linkEquiv
+#print axioms Boltzmann.Molecule.MoleculeData.linkEquiv_apply
