@@ -23271,3 +23271,37 @@ the other four raw counts untouched, no Definition-3.20 root fibre proved
 finite, and the two `F` predicates unbridged.  `MainEstimateContext` remains
 refuted by an explicit witness rather than merely unfilled, everything over it
 stays vacuous, and Proposition 7.2 is not claimed.
+
+## Maximal ov-segments transport
+
+### Proved
+
+Membership of a maximal ov-segment is unchanged by the atom-free summand, for
+edges named by the molecule.  Both directions.
+
+Forward is the easy one: serial passage and serial adjacency are preserved by
+the left naming, and the segment relation is a reflexive-transitive closure, so
+one induction carries it.
+
+Backward is where the isolation lemmas pay off.  A chain leaving an edge of the
+molecule cannot reach the summand's edge, so every point of the chain is named
+by the molecule; the induction produces that naming along with the
+corresponding chain in the molecule, and injectivity of the edge naming turns
+it into the stated equivalence.
+
+The segment relation is `Relation.ReflTransGen`, not an equivalence closure,
+which made the backward induction shorter than the connectivity one.
+
+### What this cycle did not do
+
+The layer `C`-skeleton bonds are still not transported.  Segments are one
+thing; maximal segments as a carrier, their orientation, and the endpoint slot
+count that decides which of them are bonds are another, and none of that is
+done here.  So still no cluster equivalence, no cluster numbers, and no
+Definition-3.20 clause.
+
+The candidate obstruction remains undecided.  `lineCount` is still unbounded,
+the other four raw counts untouched, no Definition-3.20 root fibre proved
+finite, and the two `F` predicates unbridged.  `MainEstimateContext` remains
+refuted by an explicit witness rather than merely unfilled, everything over it
+stays vacuous, and Proposition 7.2 is not claimed.

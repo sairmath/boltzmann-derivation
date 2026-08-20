@@ -15,11 +15,16 @@ This module starts them.  It identifies the atoms of a layer of the coproduct
 with those of the original molecule, and lifts that identification to the
 subtype the bond components are a quotient of.
 
-The atoms, the bond adjacency, the bond connectivity inside a layer and the
-layer components themselves are all transported here.
+Transported here: the atoms, the bond adjacency, the bond connectivity inside
+a layer, the layer components, the collisions of a layer, the crossing lines,
+and membership of a maximal ov-segment.
 
-The clusters, the cluster numbers and the crossing lines are not, and no
-Definition-3.20 clause is established.
+Not transported: the layer `C`-skeleton bonds, the layer clusters and their
+numbers.  No Definition-3.20 clause is established.
+
+The edge carrier is genuinely different -- the summand contributes one edge --
+so segment statements are phrased for edges named by the molecule rather than
+as an equivalence of carriers.
 -/
 
 namespace Boltzmann.Molecule
@@ -358,6 +363,96 @@ theorem not_oSerialNext_inrEdge_right
   exact inlEdge_ne_inrEdge M.incidence
     (emptyLineData M.layers.bounds).incidence sourceUpper summandEdge
     hupper.symm
+
+/-! ## Maximal ov-segments -/
+
+/-- Serial passage is preserved by the left naming. -/
+theorem oSerialNext_inl (lower upper : M.incidence.Edge)
+    (hnext : M.incidence.OSerialNext lower upper) :
+    M.withAtomFreeLine.incidence.OSerialNext
+      (inlEdge M.incidence (emptyLineData M.layers.bounds).incidence lower)
+      (inlEdge M.incidence
+        (emptyLineData M.layers.bounds).incidence upper) := by
+  obtain ⟨atom, hkind, hserial⟩ := hnext
+  refine ⟨inlAtom M.incidence (emptyLineData M.layers.bounds).incidence atom,
+    ?_, disjointUnion_serialAt_inl M.incidence
+      (emptyLineData M.layers.bounds).incidence hserial⟩
+  exact (disjointUnion_atomKind_inl M.incidence
+    (emptyLineData M.layers.bounds).incidence atom).trans hkind
+
+/-- Serial adjacency is preserved by the left naming. -/
+theorem oSerialAdjacent_inl (first second : M.incidence.Edge)
+    (hadj : M.incidence.OSerialAdjacent first second) :
+    M.withAtomFreeLine.incidence.OSerialAdjacent
+      (inlEdge M.incidence (emptyLineData M.layers.bounds).incidence first)
+      (inlEdge M.incidence
+        (emptyLineData M.layers.bounds).incidence second) := by
+  rcases hadj with hforward | hbackward
+  · exact Or.inl (oSerialNext_inl M _ _ hforward)
+  · exact Or.inr (oSerialNext_inl M _ _ hbackward)
+
+/-- **Segment membership transports to the coproduct.** -/
+theorem sameMaximalOvSegment_withAtomFreeLine (first second : M.incidence.Edge)
+    (hsame : M.incidence.SameMaximalOvSegment first second) :
+    M.withAtomFreeLine.incidence.SameMaximalOvSegment
+      (inlEdge M.incidence (emptyLineData M.layers.bounds).incidence first)
+      (inlEdge M.incidence
+        (emptyLineData M.layers.bounds).incidence second) := by
+  induction hsame with
+  | refl => exact Relation.ReflTransGen.refl
+  | tail _ hstep ih => exact ih.tail (oSerialAdjacent_inl M _ _ hstep)
+
+/-- **A segment chain leaving an edge of the molecule stays in the
+molecule.**
+
+The summand's edge is isolated, so no chain can reach it from an edge of the
+molecule; every point of the chain is therefore named by the molecule. -/
+theorem exists_eq_inlEdge_of_sameMaximalOvSegment
+    (first : M.incidence.Edge) (target : M.withAtomFreeLine.incidence.Edge)
+    (hsame : M.withAtomFreeLine.incidence.SameMaximalOvSegment
+      (inlEdge M.incidence
+        (emptyLineData M.layers.bounds).incidence first) target) :
+    ∃ second : M.incidence.Edge,
+      target = inlEdge M.incidence
+          (emptyLineData M.layers.bounds).incidence second ∧
+        M.incidence.SameMaximalOvSegment first second := by
+  induction hsame with
+  | refl => exact ⟨first, rfl, Relation.ReflTransGen.refl⟩
+  | tail _ hstep ih =>
+      obtain ⟨middle, rfl, hchain⟩ := ih
+      rcases hstep with hforward | hbackward
+      · obtain ⟨sourceLower, sourceUpper, hlower, hupper, hnext⟩ :=
+          oSerialNext_withAtomFreeLine_cases M _ _ hforward
+        have hmiddle : middle = sourceLower :=
+          (inlEdge M.incidence
+            (emptyLineData M.layers.bounds).incidence).injective hlower
+        subst hmiddle
+        exact ⟨sourceUpper, hupper, hchain.tail (Or.inl hnext)⟩
+      · obtain ⟨sourceLower, sourceUpper, hlower, hupper, hnext⟩ :=
+          oSerialNext_withAtomFreeLine_cases M _ _ hbackward
+        have hmiddle : middle = sourceUpper :=
+          (inlEdge M.incidence
+            (emptyLineData M.layers.bounds).incidence).injective hupper
+        subst hmiddle
+        exact ⟨sourceLower, hlower, hchain.tail (Or.inr hnext)⟩
+
+/-- **Segment membership is unchanged by the atom-free summand.** -/
+theorem sameMaximalOvSegment_withAtomFreeLine_iff
+    (first second : M.incidence.Edge) :
+    M.withAtomFreeLine.incidence.SameMaximalOvSegment
+        (inlEdge M.incidence (emptyLineData M.layers.bounds).incidence first)
+        (inlEdge M.incidence
+          (emptyLineData M.layers.bounds).incidence second) ↔
+      M.incidence.SameMaximalOvSegment first second := by
+  constructor
+  · intro hsame
+    obtain ⟨target, htarget, hchain⟩ :=
+      exists_eq_inlEdge_of_sameMaximalOvSegment M first _ hsame
+    have htargetEq : second = target :=
+      (inlEdge M.incidence
+        (emptyLineData M.layers.bounds).incidence).injective htarget
+    rwa [htargetEq]
+  · exact sameMaximalOvSegment_withAtomFreeLine M first second
 
 end MoleculeData
 

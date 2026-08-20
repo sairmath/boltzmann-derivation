@@ -5994,3 +5994,8 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.MoleculeData.oSerialNext_withAtomFreeLine_cases
 #print axioms Boltzmann.Molecule.MoleculeData.not_oSerialNext_inrEdge_left
 #print axioms Boltzmann.Molecule.MoleculeData.not_oSerialNext_inrEdge_right
+#print axioms Boltzmann.Molecule.MoleculeData.oSerialNext_inl
+#print axioms Boltzmann.Molecule.MoleculeData.oSerialAdjacent_inl
+#print axioms Boltzmann.Molecule.MoleculeData.sameMaximalOvSegment_withAtomFreeLine
+#print axioms Boltzmann.Molecule.MoleculeData.exists_eq_inlEdge_of_sameMaximalOvSegment
+#print axioms Boltzmann.Molecule.MoleculeData.sameMaximalOvSegment_withAtomFreeLine_iff
