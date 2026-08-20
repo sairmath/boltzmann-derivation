@@ -58,6 +58,34 @@ theorem atomFreeSummand_atom_isEmpty :
     IsEmpty (emptyLineData M.layers.bounds).incidence.Atom :=
   ⟨fun atom => (Identity.equivFin atom).elim0⟩
 
+/-! ## The atom carrier is unchanged -/
+
+instance atomFreeSummandAtomIsEmpty :
+    IsEmpty (emptyLineData M.layers.bounds).incidence.Atom :=
+  atomFreeSummand_atom_isEmpty M
+
+/-- **The coproduct has the molecule's atoms**, since the summand has none. -/
+noncomputable def atomEquiv :
+    M.incidence.Atom ≃ M.withAtomFreeLine.incidence.Atom :=
+  (Equiv.sumEmpty M.incidence.Atom
+      (emptyLineData M.layers.bounds).incidence.Atom).symm.trans
+    (disjointUnionAtomEquiv M.incidence
+      (emptyLineData M.layers.bounds).incidence)
+
+@[simp] theorem atomEquiv_apply (atom : M.incidence.Atom) :
+    atomEquiv M atom =
+      inlAtom M.incidence (emptyLineData M.layers.bounds).incidence atom :=
+  rfl
+
+/-- **The atoms of one layer are unchanged**, as a literal equivalence of the
+carriers the bond components are a quotient of. -/
+noncomputable def atomInLayerEquiv (layer : AtomLayer M.layers.bounds) :
+    AtomIn M.incidence (M.layers.atomsAt layer) ≃
+      AtomIn M.withAtomFreeLine.incidence
+        (M.withAtomFreeLine.layers.atomsAt layer) :=
+  (Equiv.subtypeEquiv (atomEquiv M) fun atom =>
+    (mem_atomsAt_withAtomFreeLine M layer atom (atomEquiv M atom) rfl).symm)
+
 end MoleculeData
 
 end Boltzmann.Molecule

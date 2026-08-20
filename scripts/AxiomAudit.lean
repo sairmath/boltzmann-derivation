@@ -5972,3 +5972,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.MoleculeData.withAtomFreeLine_bounds
 #print axioms Boltzmann.Molecule.MoleculeData.mem_atomsAt_withAtomFreeLine
 #print axioms Boltzmann.Molecule.MoleculeData.atomFreeSummand_atom_isEmpty
+#print axioms Boltzmann.Molecule.MoleculeData.atomFreeSummandAtomIsEmpty
+#print axioms Boltzmann.Molecule.MoleculeData.atomEquiv
+#print axioms Boltzmann.Molecule.MoleculeData.atomEquiv_apply
+#print axioms Boltzmann.Molecule.MoleculeData.atomInLayerEquiv

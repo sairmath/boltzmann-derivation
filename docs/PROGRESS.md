@@ -23028,3 +23028,35 @@ the other four raw counts untouched, no Definition-3.20 root fibre proved
 finite, and the two `F` predicates unbridged.  `MainEstimateContext` remains
 refuted by an explicit witness rather than merely unfilled, everything over it
 stays vacuous, and Proposition 7.2 is not claimed.
+
+## The atom carrier of the coproduct
+
+### Proved
+
+The summand has no atoms, so the coproduct has exactly the molecule's:
+`atomEquiv`, obtained by cancelling the empty summand inside the coproduct's
+own atom equivalence.  It sends an atom to its left naming, which is where the
+previous cycle's interface friction disappears -- going through `Equiv.sumEmpty`
+avoids ever writing a membership statement that mixes the two spellings.
+
+Restricting it to one layer gives `atomInLayerEquiv`, an equivalence of exactly
+the carriers the bond components are a quotient of.
+
+Both are short, once the route is right.  The previous cycle's difficulty was
+the route, not the mathematics.
+
+### What this cycle did not do
+
+The components themselves are not transported.  That needs the generating
+relation carried both ways: `SameBondComponentWithin` is the equivalence
+closure of bond adjacency, and adjacency in a coproduct has to be decomposed
+with `parent_disjointUnion_cases` in one direction and rebuilt in the other.
+Neither direction is proved here, so there is no `LayerComponent` equivalence
+yet, and after it there are still the clusters, the three cluster numbers, the
+crossing lines, and the four clauses.
+
+The candidate obstruction remains undecided.  `lineCount` is still unbounded,
+the other four raw counts untouched, no Definition-3.20 root fibre proved
+finite, and the two `F` predicates unbridged.  `MainEstimateContext` remains
+refuted by an explicit witness rather than merely unfilled, everything over it
+stays vacuous, and Proposition 7.2 is not claimed.
