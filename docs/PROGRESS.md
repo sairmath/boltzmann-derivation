@@ -22828,3 +22828,45 @@ predicates, and did not construct or refute the candidate obstruction above.
 `MainEstimateContext` remains refuted by an explicit witness rather than
 merely unfilled, everything over it stays vacuous, and Proposition 7.2 is not
 claimed.
+
+## Atom-free lines are structurally possible; one wrong turn corrected
+
+### A wrong turn, corrected before it was used
+
+While chasing the candidate obstruction I formed a second one: since
+`IsFRepresentative` says nothing about labels, relabelling a non-root line
+should produce a new class in the same fixed-root fibre, making the fibre
+infinite for a trivial reason.  That is wrong.  `LabeledMoleculeIso` requires
+only the *root* labels to be preserved -- `rootLabel_map` is restricted to root
+lines -- so non-root labels are quotiented away and relabelling one produces
+the same class.  Recording this because the predicate really is silent about
+labels, and the silence is not what it looks like.
+
+### Proved
+
+The structural condition for a line to carry no atom.  A line whose bottom end
+is an empty end owns exactly that one edge, and an empty end has no ports, so
+no port of any atom lies on it.  Hence such a line is in `atomFreeLines`.
+
+This is what the candidate obstruction rests on: the incidence certificates do
+not exclude atom-free lines.  It is a short proof.
+
+### What is still undecided
+
+Whether a Definition-3.20 `F` representative can carry an atom-free line that
+occurs in no layer.  The certificates permit such lines; the clauses appear not
+to mention them.  Deciding it needs either a representative family exhibiting
+them, which this cycle does not construct, or a clause excluding them, which
+this cycle does not find.  Adjoining a line to an existing representative
+changes the raw incidence carrier -- unlike the root-label obstruction, which
+only permutes labels on a fixed carrier -- so that construction is
+substantially larger than the one already in the repository.
+
+### What this cycle did not do
+
+It did not decide the candidate, did not bound `lineCount`, did not touch the
+other four raw counts, did not prove any Definition-3.20 root fibre finite, and
+did not bridge the two `F` predicates.
+
+`MainEstimateContext` remains refuted by an explicit witness rather than merely
+unfilled, everything over it stays vacuous, and Proposition 7.2 is not claimed.
