@@ -208,4 +208,41 @@ theorem emptyLineData_wellFormed (bounds : LayerBounds) :
         intro link
         exact (Identity.equivFin link).elim0 }
 
+/-! ## The summand contributes no layer structure
+
+The single line never crosses a layer, since it does not even occur in one.
+
+Definition 3.20's layer components and layer clusters are quotients of the
+atoms of a layer, so this molecule has none of either.  That is not stated
+here, because those carriers live in a module this one does not import.
+-/
+
+/-- The single line never crosses a layer. -/
+theorem emptyLineLayers_linesCrossingAt_eq_empty (bounds : LayerBounds)
+    (hlt : bounds.ellLo < bounds.ellHi) (layer : AtomLayer bounds) :
+    (emptyLineLayers bounds).linesCrossingAt layer = ∅ := by
+  classical
+  refine Finset.eq_empty_of_forall_notMem ?_
+  intro line hline
+  simp only [LayerData.linesCrossingAt, Finset.mem_filter] at hline
+  rw [(emptyLineLayers bounds).lineCrossesAt_iff_endpointIndex] at hline
+  have hstart : ((emptyLineLayers bounds).startLayer line).1 = bounds.ellHi :=
+    rfl
+  have hfinish :
+      ((emptyLineLayers bounds).finishLayer line).endpointIndex =
+        bounds.ellLo := rfl
+  rw [hstart, hfinish] at hline
+  omega
+
+/-- The single line never occurs in a layer, so no layer of the summand has
+any occurring line. -/
+theorem emptyLineLayers_linesOccurringAt_eq_empty (bounds : LayerBounds)
+    (hlt : bounds.ellLo < bounds.ellHi) (layer : AtomLayer bounds) :
+    (emptyLineLayers bounds).linesOccurringAt layer = ∅ := by
+  classical
+  refine Finset.eq_empty_of_forall_notMem ?_
+  intro line hline
+  simp only [LayerData.linesOccurringAt, Finset.mem_filter] at hline
+  exact emptyLineLayers_not_lineOccursAt bounds hlt line layer hline.2
+
 end Boltzmann.Molecule

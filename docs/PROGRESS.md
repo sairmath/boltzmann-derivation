@@ -22946,3 +22946,45 @@ Definition-3.20 root fibre proved finite, and the two `F` predicates
 unbridged.  `MainEstimateContext` remains refuted by an explicit witness rather
 than merely unfilled, everything over it stays vacuous, and Proposition 7.2 is
 not claimed.
+
+## The decisive reading, and the summand's empty layer sets
+
+### The reading that decides the candidate
+
+Definition 3.20's clause (1b) has a second conjunct quantifying over the
+*layer components*, demanding each contains a crossing line.  If a component
+were a quotient of lines, the atom-free summand would contribute one with no
+crossing line and clause (1b) would fail, refuting the candidate outright.
+
+It is a quotient of atoms.  `LayerComponent data layer` is
+`data.incidence.BondComponent (data.layers.atomsAt layer)`, the bond components
+of the atoms in that layer, and `LayerCluster` is a component of the layer
+`C`-skeleton multigraph, whose vertices are retained `C`-atoms.  A molecule
+with no atoms therefore contributes neither.
+
+So the candidate is not refuted by clause (1b), which was the most likely way
+for it to die.  This is a reading of the definitions; it is not yet a proof
+that the four clauses survive the coproduct.
+
+### Proved
+
+The summand's own layer sets are empty: its single line never crosses a layer,
+and never occurs in one, under the same explicit `ellLo < ellHi`.
+
+The corresponding statement that the summand has no layer components was
+written and then dropped: those carriers live in `Definition320`, which this
+module does not import.  It belongs in the module that will do the clause
+transport, not here.
+
+### What this cycle did not do
+
+No labeled molecule, no coproduct, and no clause preserved under the
+coproduct.  The transport lemmas that the check needs -- layer components,
+layer clusters, crossing and occurring line sets of a disjoint union -- were
+not found in `DisjointUnion` and are not written here.
+
+The candidate remains undecided.  `lineCount` is still unbounded, the other
+four raw counts untouched, no Definition-3.20 root fibre proved finite, and the
+two `F` predicates unbridged.  `MainEstimateContext` remains refuted by an
+explicit witness rather than merely unfilled, everything over it stays vacuous,
+and Proposition 7.2 is not claimed.

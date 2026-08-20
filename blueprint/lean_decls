@@ -7725,3 +7725,5 @@ Boltzmann.Molecule.emptyLineData
 Boltzmann.Molecule.emptyLineData_incidence
 Boltzmann.Molecule.emptyLineData_layers_bounds
 Boltzmann.Molecule.emptyLineData_wellFormed
+Boltzmann.Molecule.emptyLineLayers_linesCrossingAt_eq_empty
+Boltzmann.Molecule.emptyLineLayers_linesOccurringAt_eq_empty
