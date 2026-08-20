@@ -6005,3 +6005,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.MoleculeData.not_lineCrossesAt_inrLine
 #print axioms Boltzmann.Molecule.MoleculeData.linesCrossingAt_withAtomFreeLine
 #print axioms Boltzmann.Molecule.MoleculeData.AtomFreeSummandPreservesClusterData
+#print axioms Boltzmann.Molecule.MoleculeData.lineOccursAt_withAtomFreeLine
+#print axioms Boltzmann.Molecule.MoleculeData.not_lineOccursAt_inrLine
+#print axioms Boltzmann.Molecule.MoleculeData.linesOccurringAt_withAtomFreeLine
+#print axioms Boltzmann.Molecule.MoleculeData.atomOnLine_withAtomFreeLine
