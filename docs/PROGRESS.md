@@ -23333,3 +23333,46 @@ the other four raw counts untouched, no Definition-3.20 root fibre proved
 finite, and the two `F` predicates unbridged.  `MainEstimateContext` remains
 refuted by an explicit witness rather than merely unfilled, everything over it
 stays vacuous, and Proposition 7.2 is not claimed.
+
+## Correcting my own phrasing, and an inaccurate docstring
+
+### My phrasing has been too strong
+
+I have been closing entries with "`MainEstimateContext` is refuted by an
+explicit witness".  That overstates it.  The refutation,
+`not_mainEstimateContext_of_nonemptyFRepresentative`, takes the admissible
+Definition-3.20 `F` representative and its nonempty root carrier as
+*hypotheses*.  Nothing in this development constructs such a representative.
+
+So the accurate statement is: `MainEstimateContext` is refuted as soon as one
+admissible `F` representative with a nonempty root-label set exists, and no such
+representative is exhibited here.  That is still much stronger than "unfilled" --
+the source's own sums are over exactly that situation -- but it is conditional,
+and I should have said so.
+
+### An inaccurate docstring in the development, now fixed
+
+`Estimates/Main.lean` attributed the infinitude to "relabeling of non-root
+particles by fresh natural numbers".  That is wrong twice over.
+`LabeledMoleculeIso` requires only the *root* labels to be preserved, so a
+non-root relabeling yields the same class; and the sequence the obstruction
+actually exhibits moves a *root* label to a fresh value, its classes having
+pairwise different root-label sets by
+`classRootLabelSet_globalFClassSequence_injective`.  The docstring now says
+that, and says the repair is to enumerate one fixed root fibre at a time.
+
+This is the same confusion I fell into myself two dozen cycles ago and
+corrected then; it was also written into the development.
+
+### What this cycle did not do
+
+No Lean content beyond the corrected docstring.  The segment orientation, which
+is what the bond transport needs, comes from an equivalence with the maximal
+oriented segments, and transporting it means transporting oriented segments --
+edge lists with chain and nodup conditions -- across the coproduct.  That was
+assessed, not built.
+
+The candidate obstruction remains undecided, `lineCount` unbounded, the other
+four raw counts untouched, no Definition-3.20 root fibre proved finite, the two
+`F` predicates unbridged, everything over `MainEstimateContext` vacuous, and
+Proposition 7.2 not claimed.

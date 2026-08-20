@@ -281,12 +281,15 @@ conditional on a structure that the development itself proves impossible under a
 hypothesis the source's own setting satisfies: equation (3.17) sums over
 molecules with `r(M) = H`, and the interesting case is `H` nonempty.
 
-The defect is in the quotient, not in the estimates.  Remark 5.19 fixes the
-convention that from Section 6 onward `M` denotes *unlabeled* molecules, with
-labelings of root particles only; the Definition-3.20 quotient here still admits
-relabeling of non-root particles by fresh natural numbers, which is what
-produces the infinitude.  Repairing it means quotienting by root-fixing
-relabeling, not weakening any estimate. -/
+The defect is in the quotient, not in the estimates.  It is not caused by
+relabeling *non-root* particles: `LabeledMoleculeIso` requires only the root
+labels to be preserved, so a non-root relabeling produces the same class.  The
+sequence exhibited by the obstruction moves a *root* label to a fresh natural
+number, and the classes it produces have pairwise different root-label sets --
+`Boltzmann.Molecule.classRootLabelSet_globalFClassSequence_injective` says
+exactly that.  So the infinitude lives entirely in the root labels, and the
+repair is to enumerate one fixed root fibre at a time, which is what equation
+(3.17) sums over anyway.  No estimate is weakened. -/
 theorem not_mainEstimateContext_of_nonemptyFRepresentative {d : ℕ}
     (ctx : MainEstimateContext d)
     (ell : PositiveCumulantLayerIndex ctx.parameters.L)
