@@ -206,6 +206,28 @@ noncomputable def layerComponentEquiv (layer : AtomLayer M.layers.bounds) :
   Quotient.congr (atomInLayerEquiv M layer) fun first second =>
     (sameBondComponentWithin_withAtomFreeLine_iff M layer first second).symm
 
+/-! ## The retained collisions of a layer -/
+
+/-- **The collisions are unchanged by the atom-free summand.** -/
+noncomputable def cAtomEquiv :
+    M.incidence.CAtom ≃ M.withAtomFreeLine.incidence.CAtom :=
+  Equiv.subtypeEquiv (atomEquiv M) fun atom =>
+    (iff_of_eq (congrArg (fun kind => kind = AtomKind.C)
+      (disjointUnion_atomKind_inl M.incidence
+        (emptyLineData M.layers.bounds).incidence atom))).symm
+
+@[simp] theorem cAtomEquiv_val (atom : M.incidence.CAtom) :
+    (cAtomEquiv M atom).1 = atomEquiv M atom.1 := rfl
+
+/-- **The collisions of one layer are unchanged.**  This is the vertex side of
+the layer `C`-skeleton multigraph. -/
+noncomputable def layerCAtomEquiv (layer : AtomLayer M.layers.bounds) :
+    M.LayerCAtom layer ≃ M.withAtomFreeLine.LayerCAtom layer :=
+  Equiv.subtypeEquiv (cAtomEquiv M) fun atom =>
+    (iff_of_eq (congrArg (fun target => target = layer)
+      (disjointUnionLayers_atomLayer_inl M (emptyLineData M.layers.bounds) rfl
+        atom.1))).symm
+
 end MoleculeData
 
 end Boltzmann.Molecule

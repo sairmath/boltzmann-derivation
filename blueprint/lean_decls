@@ -7741,3 +7741,6 @@ Boltzmann.Molecule.MoleculeData.sameBondComponentWithin_withAtomFreeLine
 Boltzmann.Molecule.MoleculeData.sameBondComponentWithin_of_withAtomFreeLine
 Boltzmann.Molecule.MoleculeData.sameBondComponentWithin_withAtomFreeLine_iff
 Boltzmann.Molecule.MoleculeData.layerComponentEquiv
+Boltzmann.Molecule.MoleculeData.cAtomEquiv
+Boltzmann.Molecule.MoleculeData.cAtomEquiv_val
+Boltzmann.Molecule.MoleculeData.layerCAtomEquiv
