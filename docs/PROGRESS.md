@@ -23236,3 +23236,38 @@ Definition-3.20 root fibre proved finite, and the two `F` predicates
 unbridged.  `MainEstimateContext` remains refuted by an explicit witness rather
 than merely unfilled, everything over it stays vacuous, and Proposition 7.2 is
 not claimed.
+
+## Serial passages come from the molecule
+
+### Proved
+
+A serial passage through an O-atom in the coproduct is one in the molecule.
+The O-atom belongs to the molecule because the summand has none; both edges
+then come from the molecule by the previous cycle's decomposition; and the two
+owning lines agree because the line naming is injective.
+
+Two consequences: the summand's single edge is isolated, on either side of a
+serial passage.
+
+### An asymmetry worth recording
+
+The atom carrier of the coproduct is the molecule's, because the summand has
+no atoms.  The edge carrier is not -- the summand contributes one edge.  So the
+segment transport cannot be an equivalence of edge carriers the way the
+component transport was an equivalence of atom carriers.  What the isolation
+lemmas say is that the extra edge forms a segment of its own, which is the
+shape the decomposition will have to take.
+
+### What this cycle did not do
+
+No transport of `SameMaximalOvSegment`.  That needs an induction over the
+coproduct-side closure with the extra edge excluded from every chain starting
+in the molecule, which the isolation lemmas make possible but do not carry
+out.  So still no segment decomposition, no bond transport, no cluster
+equivalence, no cluster numbers, and no Definition-3.20 clause.
+
+The candidate obstruction remains undecided.  `lineCount` is still unbounded,
+the other four raw counts untouched, no Definition-3.20 root fibre proved
+finite, and the two `F` predicates unbridged.  `MainEstimateContext` remains
+refuted by an explicit witness rather than merely unfilled, everything over it
+stays vacuous, and Proposition 7.2 is not claimed.

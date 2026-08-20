@@ -295,6 +295,70 @@ theorem edgeAtAtomOnSide_withAtomFreeLine_cases (atom : M.incidence.Atom)
     exact ((atomFreeSummandAtomIsEmpty M).false
       ((emptyLineData M.layers.bounds).incidence.portAtom sourcePort)).elim
 
+/-! ## Serial passage through an O-atom comes from the molecule -/
+
+/-- **A serial passage in the coproduct is one in the molecule.**
+
+The O-atom must belong to the molecule, since the summand has none; then both
+edges are edges of the molecule by the previous decomposition, and the two
+owning lines agree because the line naming is injective. -/
+theorem oSerialNext_withAtomFreeLine_cases
+    (lower upper : M.withAtomFreeLine.incidence.Edge)
+    (hnext : M.withAtomFreeLine.incidence.OSerialNext lower upper) :
+    ∃ sourceLower sourceUpper : M.incidence.Edge,
+      lower = inlEdge M.incidence
+          (emptyLineData M.layers.bounds).incidence sourceLower ∧
+        upper = inlEdge M.incidence
+            (emptyLineData M.layers.bounds).incidence sourceUpper ∧
+          M.incidence.OSerialNext sourceLower sourceUpper := by
+  obtain ⟨atom, hkind, hbottom, htop, hline⟩ := hnext
+  obtain ⟨sourceAtom, rfl⟩ : ∃ sourceAtom : M.incidence.Atom,
+      atom = atomEquiv M sourceAtom := ⟨(atomEquiv M).symm atom,
+        ((atomEquiv M).apply_symm_apply atom).symm⟩
+  obtain ⟨sourceLower, rfl, hsourceBottom⟩ :=
+    edgeAtAtomOnSide_withAtomFreeLine_cases M sourceAtom .bottom lower hbottom
+  obtain ⟨sourceUpper, rfl, hsourceTop⟩ :=
+    edgeAtAtomOnSide_withAtomFreeLine_cases M sourceAtom .top upper htop
+  refine ⟨sourceLower, sourceUpper, rfl, rfl, sourceAtom, ?_, hsourceBottom,
+    hsourceTop, ?_⟩
+  · exact (disjointUnion_atomKind_inl M.incidence
+      (emptyLineData M.layers.bounds).incidence sourceAtom).symm.trans hkind
+  · refine (inlLine M.incidence
+      (emptyLineData M.layers.bounds).incidence).injective ?_
+    refine ((disjointUnion_lineOfEdge_inl M.incidence
+      (emptyLineData M.layers.bounds).incidence sourceLower).symm.trans
+      hline).trans ?_
+    exact disjointUnion_lineOfEdge_inl M.incidence
+      (emptyLineData M.layers.bounds).incidence sourceUpper
+
+/-- **The summand's edge is isolated on the left of a serial passage.** -/
+theorem not_oSerialNext_inrEdge_left
+    (summandEdge : (emptyLineData M.layers.bounds).incidence.Edge)
+    (edge : M.withAtomFreeLine.incidence.Edge) :
+    ¬ M.withAtomFreeLine.incidence.OSerialNext
+      (inrEdge M.incidence (emptyLineData M.layers.bounds).incidence
+        summandEdge) edge := by
+  intro hnext
+  obtain ⟨sourceLower, _, hlower, _, _⟩ :=
+    oSerialNext_withAtomFreeLine_cases M _ _ hnext
+  exact inlEdge_ne_inrEdge M.incidence
+    (emptyLineData M.layers.bounds).incidence sourceLower summandEdge
+    hlower.symm
+
+/-- **The summand's edge is isolated on the right of a serial passage.** -/
+theorem not_oSerialNext_inrEdge_right
+    (summandEdge : (emptyLineData M.layers.bounds).incidence.Edge)
+    (edge : M.withAtomFreeLine.incidence.Edge) :
+    ¬ M.withAtomFreeLine.incidence.OSerialNext edge
+      (inrEdge M.incidence (emptyLineData M.layers.bounds).incidence
+        summandEdge) := by
+  intro hnext
+  obtain ⟨_, sourceUpper, _, hupper, _⟩ :=
+    oSerialNext_withAtomFreeLine_cases M _ _ hnext
+  exact inlEdge_ne_inrEdge M.incidence
+    (emptyLineData M.layers.bounds).incidence sourceUpper summandEdge
+    hupper.symm
+
 end MoleculeData
 
 end Boltzmann.Molecule
