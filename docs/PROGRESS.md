@@ -23454,3 +23454,35 @@ unbridged.  `MainEstimateContext` is refuted as soon as one admissible `F`
 representative with a nonempty root carrier exists, and no such representative
 is exhibited here; everything over it stays vacuous, and Proposition 7.2 is not
 claimed.
+
+## Connection through a layer, and lines meeting a component
+
+### Proved
+
+Connection through the atoms of a layer is unchanged by the atom-free summand.
+Both witnessing atoms belong to the molecule, both incidences transport, and so
+does bond connectivity inside the layer -- the three ingredients proved over
+the last several cycles, assembled.
+
+The component naming agrees with the component of an atom, definitionally, and
+with it: a line meeting a component of a layer in the molecule still meets the
+named component in the coproduct.
+
+These are the two alternatives clause (1b) offers and the witness its second
+conjunct asks for.
+
+### What this cycle did not do
+
+Clause (1b) itself is still not stated or proved for the coproduct, and neither
+is any other Definition-3.20 clause.  Clause (1d) needs the initial-link
+predicate under the coproduct, untouched.  The cluster conditions remain
+assumptions in `AtomFreeSummandPreservesClusterData`, not theorems.  Segment
+orientation, `C`-skeleton bonds and layer clusters remain untransported, and
+the candidate obstruction remains undecided.
+
+`lineCount` is still unbounded, the other four raw counts untouched, no
+Definition-3.20 root fibre proved finite, and the two `F` predicates
+unbridged.  `MainEstimateContext` is refuted as soon as one admissible `F`
+representative with a nonempty root carrier exists, and no such representative
+is exhibited here; everything over it stays vacuous, and Proposition 7.2 is not
+claimed.

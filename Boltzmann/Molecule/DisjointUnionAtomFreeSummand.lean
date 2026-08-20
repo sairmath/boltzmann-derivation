@@ -716,6 +716,74 @@ theorem atomOnLine_withAtomFreeLine (atom : M.incidence.Atom)
         (disjointUnion_lineOfEdge_inl M.incidence
           (emptyLineData M.layers.bounds).incidence (M.incidence.portEdge port))
 
+/-- **Connection through the atoms of a layer is unchanged.**
+
+Both witnessing atoms belong to the molecule, both incidences transport, and
+so does bond connectivity inside the layer. -/
+theorem linesConnectedVia_withAtomFreeLine (layer : AtomLayer M.layers.bounds)
+    (first second : M.incidence.Line) :
+    M.withAtomFreeLine.incidence.LinesConnectedVia
+        (M.withAtomFreeLine.layers.atomsAt layer)
+        (inlLine M.incidence (emptyLineData M.layers.bounds).incidence first)
+        (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence second) ↔
+      M.incidence.LinesConnectedVia (M.layers.atomsAt layer) first second := by
+  constructor
+  · rintro ⟨firstAtom, secondAtom, hfirstMem, hsecondMem, hfirstOn, hsecondOn,
+      hconnected⟩
+    obtain ⟨sourceFirst, rfl⟩ : ∃ source, firstAtom = atomEquiv M source :=
+      ⟨(atomEquiv M).symm firstAtom,
+        ((atomEquiv M).apply_symm_apply firstAtom).symm⟩
+    obtain ⟨sourceSecond, rfl⟩ : ∃ source, secondAtom = atomEquiv M source :=
+      ⟨(atomEquiv M).symm secondAtom,
+        ((atomEquiv M).apply_symm_apply secondAtom).symm⟩
+    have hfirstSource : sourceFirst ∈ M.layers.atomsAt layer :=
+      (mem_atomsAt_withAtomFreeLine M layer sourceFirst _ rfl).mp hfirstMem
+    have hsecondSource : sourceSecond ∈ M.layers.atomsAt layer :=
+      (mem_atomsAt_withAtomFreeLine M layer sourceSecond _ rfl).mp hsecondMem
+    refine ⟨sourceFirst, sourceSecond, hfirstSource, hsecondSource,
+      (atomOnLine_withAtomFreeLine M sourceFirst first).mp hfirstOn,
+      (atomOnLine_withAtomFreeLine M sourceSecond second).mp hsecondOn, ?_⟩
+    refine (sameBondComponentWithin_withAtomFreeLine_iff M layer
+      ⟨sourceFirst, hfirstSource⟩ ⟨sourceSecond, hsecondSource⟩).mp ?_
+    exact hconnected
+  · rintro ⟨firstAtom, secondAtom, hfirstMem, hsecondMem, hfirstOn, hsecondOn,
+      hconnected⟩
+    refine ⟨atomEquiv M firstAtom, atomEquiv M secondAtom,
+      (mem_atomsAt_withAtomFreeLine M layer firstAtom _ rfl).mpr hfirstMem,
+      (mem_atomsAt_withAtomFreeLine M layer secondAtom _ rfl).mpr hsecondMem,
+      (atomOnLine_withAtomFreeLine M firstAtom first).mpr hfirstOn,
+      (atomOnLine_withAtomFreeLine M secondAtom second).mpr hsecondOn, ?_⟩
+    exact (sameBondComponentWithin_withAtomFreeLine_iff M layer
+      ⟨firstAtom, hfirstMem⟩ ⟨secondAtom, hsecondMem⟩).mpr hconnected
+
+/-- The component naming agrees with the component of an atom. -/
+theorem layerComponentEquiv_atomBondComponent
+    (layer : AtomLayer M.layers.bounds)
+    (atom : AtomIn M.incidence (M.layers.atomsAt layer)) :
+    layerComponentEquiv M layer
+        (M.incidence.atomBondComponent (M.layers.atomsAt layer) atom) =
+      M.withAtomFreeLine.incidence.atomBondComponent
+        (M.withAtomFreeLine.layers.atomsAt layer)
+        (atomInLayerEquiv M layer atom) :=
+  rfl
+
+/-- **A line meets a component of a layer exactly when it does in the
+molecule**, under the component naming. -/
+theorem lineMeetsLayerComponent_withAtomFreeLine
+    (layer : AtomLayer M.layers.bounds) (component : M.LayerComponent layer)
+    (line : M.incidence.Line)
+    (hmeets : M.LineMeetsLayerComponent layer component line) :
+    M.withAtomFreeLine.LineMeetsLayerComponent layer
+      (layerComponentEquiv M layer component)
+      (inlLine M.incidence
+        (emptyLineData M.layers.bounds).incidence line) := by
+  obtain ⟨atom, ⟨hmem, hcomponent⟩, hon⟩ := hmeets
+  refine ⟨atomEquiv M atom, ⟨(mem_atomsAt_withAtomFreeLine M layer atom _
+    rfl).mpr hmem, ?_⟩, (atomOnLine_withAtomFreeLine M atom line).mpr hon⟩
+  rw [← hcomponent, layerComponentEquiv_atomBondComponent]
+  rfl
+
 /-! ## The cluster data left as an assumption
 
 Definition 3.20's clause (1a) also bounds the cluster numbers of a layer, and
