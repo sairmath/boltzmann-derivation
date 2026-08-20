@@ -5938,3 +5938,9 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.HardSphere.finishLayerFinite
 #print axioms Boltzmann.HardSphere.layerDataWithBoundsEquiv
 #print axioms Boltzmann.HardSphere.layerDataWithBounds_finite
+#print axioms Boltzmann.Molecule.RawIncidence.atomFreeLines
+#print axioms Boltzmann.Molecule.RawIncidence.mem_atomFreeLines
+#print axioms Boltzmann.Molecule.LayerData.lineOccursAt_startLayer
+#print axioms Boltzmann.Molecule.LayerData.lineFinset_subset_biUnion_linesOccurringAt_union_atomFreeLines
+#print axioms Boltzmann.Molecule.LayerData.lineCount_le_sum_card_linesOccurringAt_add_card_atomFreeLines
+#print axioms Boltzmann.Molecule.LayerData.linesOccurringAt_subset_linesCrossingAt_union_finishingAt
