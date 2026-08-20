@@ -145,6 +145,7 @@ import Boltzmann.HardSphere.CollisionMeasure
 import Boltzmann.HardSphere.CollisionNormalReversal
 import Boltzmann.HardSphere.CollisionQuotient
 import Boltzmann.HardSphere.Contact
+import Boltzmann.HardSphere.Definition511FRootFiber
 import Boltzmann.HardSphere.Definition536PaperRootSectorFamilyIdentification
 import Boltzmann.HardSphere.Definition537BaseMoleculeRelabelBridge
 import Boltzmann.HardSphere.Definition537CanonicalPairOrientationTransport

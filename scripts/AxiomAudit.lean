@@ -5931,3 +5931,7 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.FiniteEnumeration.ofFinite_card
 #print axioms Boltzmann.HardSphere.exactDefinition320T_finite
 #print axioms Boltzmann.HardSphere.exactDefinition320TEnumeration
+#print axioms Boltzmann.HardSphere.classRootLabelSet_definition511F
+#print axioms Boltzmann.HardSphere.definition511FEquivRootFiber
+#print axioms Boltzmann.HardSphere.definition511FRootFiber_finite
+#print axioms Boltzmann.HardSphere.definition511FRootFiberEnumeration

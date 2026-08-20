@@ -7690,3 +7690,7 @@ Boltzmann.Molecule.FiniteEnumeration.ofFinite
 Boltzmann.Molecule.FiniteEnumeration.ofFinite_card
 Boltzmann.HardSphere.exactDefinition320T_finite
 Boltzmann.HardSphere.exactDefinition320TEnumeration
+Boltzmann.HardSphere.classRootLabelSet_definition511F
+Boltzmann.HardSphere.definition511FEquivRootFiber
+Boltzmann.HardSphere.definition511FRootFiber_finite
+Boltzmann.HardSphere.definition511FRootFiberEnumeration
