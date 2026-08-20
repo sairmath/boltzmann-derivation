@@ -22651,3 +22651,55 @@ It did not relate the exact and non-exact `T` carriers, did not enumerate any
 `Proposition325ExactRootFiberClassEnumerations`.  `MainEstimateContext` is
 still refuted rather than merely unfilled, everything over it remains vacuous,
 and Proposition 7.2 is not claimed.
+
+## The Definition-5.11 regular quotient is a fixed-root fibre
+
+### The state of the root-fibre target
+
+The obstruction module ends by locating the infinitude precisely: the classes
+it exhibits have pairwise different root-label sets, so the argument says
+nothing about the fibre over a fixed root carrier, which is what the paper's
+sums range over.  The root-fibre boundary module then states in its own
+header that no declaration in it proves a fixed-root fibre finite.  That is
+still true; this cycle does not change it for the Definition-3.20 predicates.
+
+### Proved
+
+On the Definition-5.7 side the root labels are not free: the regular
+representative predicate contains the clause that they are the initial segment
+`[s]`.  So `classRootLabelSet_definition511F` -- every Definition-5.11 regular
+class has root-label set exactly `[s]` -- and hence
+`definition511FEquivRootFiber`, exhibiting the whole quotient as its own fibre
+over that root carrier.  The fibre condition restricts nothing.
+
+With the already unconditional `definition511F_finite` this gives
+`definition511FRootFiber_finite` and an explicit
+`definition511FRootFiberEnumeration`.
+
+The content is the first two statements.  The finiteness and the enumeration
+are one line each on top of them.
+
+### Why this fills no package field
+
+Two mismatches, both read off the definitions rather than proved.
+
+The package's `f` field asks for fibres of
+`MoleculeData.IsFRepresentative`, a Definition-3.20 predicate.  What is
+enumerated here is a fibre of `Definition57ExactIsFRepresentative`.  No bridge
+between the two `F` predicates exists in this development; the only
+representative-level bridge is the `T` one at `s = 1`, which additionally
+lands on the exact Definition-3.20 variant rather than the one the package
+uses.
+
+And the package indexes `f` by every `H ⊆ [A_ell]`, while the Definition-5.7
+side only ever produces the initial segments `[s]`.  The boundary module's own
+header acknowledges this shape, noting that a bounded package would ask for
+unused non-initial-segment fibres.
+
+### What this cycle did not do
+
+It did not prove any Definition-3.20 root fibre finite, did not bridge the two
+`F` predicates, and did not construct any field of
+`Proposition325ExactRootFiberClassEnumerations`.  `MainEstimateContext`
+remains refuted rather than unfilled, everything over it stays vacuous, and
+Proposition 7.2 is not claimed.
