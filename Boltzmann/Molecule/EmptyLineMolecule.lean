@@ -1,5 +1,6 @@
 import Boltzmann.Molecule.LinePath
 import Boltzmann.Molecule.Core
+import Boltzmann.Molecule.Clusters
 
 /-!
 # The one-line, atom-free incidence carrier
@@ -114,6 +115,46 @@ theorem emptyLineIncidence_linePathWellFormed :
       exact emptyLineIncidence_line_subsingleton _ _
     · intro other _
       exact emptyLineIncidence_edge_subsingleton _ _
+
+end RawIncidence
+
+/-! ## No retained collisions, and hence no `C`-skeleton bond -/
+
+namespace RawIncidence
+
+theorem emptyLineIncidence_cAtom_isEmpty : IsEmpty emptyLineIncidence.CAtom :=
+  ⟨fun atom => (Identity.equivFin atom.1).elim0⟩
+
+@[simp] theorem emptyLineIncidence_cAtomsAtEdgeSide
+    (edge : emptyLineIncidence.Edge) (side : Side) :
+    emptyLineIncidence.cAtomsAtEdgeSide edge side = ∅ := by
+  classical
+  refine Finset.eq_empty_of_forall_notMem ?_
+  intro atom _
+  exact emptyLineIncidence_cAtom_isEmpty.false atom
+
+/-- Every deleted-skeleton edge of the atom-free carrier has no retained
+endpoint slot at all. -/
+theorem emptyLineIncidence_cSkeletonEndpointSlotNumber
+    (edge : emptyLineIncidence.CSkeletonEdge) :
+    emptyLineIncidence.cSkeletonEndpointSlotNumber
+      emptyLineIncidence_linePathWellFormed edge = 0 := by
+  simp [cSkeletonEndpointSlotNumber]
+
+/-- **The atom-free carrier has no `C`-skeleton bond.**
+
+A bond needs two retained endpoint slots, and this carrier has no retained
+collision to fill either. -/
+theorem emptyLineIncidence_cSkeletonBond_isEmpty :
+    IsEmpty (emptyLineIncidence.CSkeletonBond
+      emptyLineIncidence_linePathWellFormed) := by
+  constructor
+  intro bond
+  have hslots :=
+    (emptyLineIncidence.cSkeletonEdgeForm_eq_bond_iff
+      emptyLineIncidence_linePathWellFormed bond.1).mp bond.2
+  rw [emptyLineIncidence_cSkeletonEndpointSlotNumber] at hslots
+  exact absurd hslots (by decide)
 
 end RawIncidence
 
