@@ -7731,3 +7731,7 @@ Boltzmann.Molecule.MoleculeData.withAtomFreeLine
 Boltzmann.Molecule.MoleculeData.withAtomFreeLine_bounds
 Boltzmann.Molecule.MoleculeData.mem_atomsAt_withAtomFreeLine
 Boltzmann.Molecule.MoleculeData.atomFreeSummand_atom_isEmpty
+Boltzmann.Molecule.MoleculeData.atomFreeSummandAtomIsEmpty
+Boltzmann.Molecule.MoleculeData.atomEquiv
+Boltzmann.Molecule.MoleculeData.atomEquiv_apply
+Boltzmann.Molecule.MoleculeData.atomInLayerEquiv
