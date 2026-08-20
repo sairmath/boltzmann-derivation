@@ -23087,3 +23087,32 @@ the other four raw counts untouched, no Definition-3.20 root fibre proved
 finite, and the two `F` predicates unbridged.  `MainEstimateContext` remains
 refuted by an explicit witness rather than merely unfilled, everything over it
 stays vacuous, and Proposition 7.2 is not claimed.
+
+## The layer components are unchanged
+
+### Proved
+
+The converse direction of connectivity: bond connectivity inside a layer pulls
+back from the coproduct.  As expected this is its own induction, on the
+coproduct-side equivalence closure, with each generating step pulled back
+through the atom equivalence; it is not a corollary of the forward transport
+proved last cycle.
+
+With both directions, connectivity inside a layer is unchanged, and hence
+`layerComponentEquiv`: the layer components of the coproduct with the
+atom-free summand are exactly those of the molecule.
+
+This was the hardest item on the transport list, and it is now done.
+
+### What this cycle did not do
+
+The layer clusters are not transported, nor the component cluster number, the
+cluster particle number, or the cluster recollision number, nor the crossing
+line sets.  No Definition-3.20 clause is established under the coproduct, so
+the candidate obstruction is still undecided.
+
+`lineCount` is still unbounded, the other four raw counts untouched, no
+Definition-3.20 root fibre proved finite, and the two `F` predicates
+unbridged.  `MainEstimateContext` remains refuted by an explicit witness rather
+than merely unfilled, everything over it stays vacuous, and Proposition 7.2 is
+not claimed.

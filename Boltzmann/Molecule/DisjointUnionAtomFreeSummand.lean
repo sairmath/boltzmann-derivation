@@ -15,8 +15,11 @@ This module starts them.  It identifies the atoms of a layer of the coproduct
 with those of the original molecule, and lifts that identification to the
 subtype the bond components are a quotient of.
 
-It does not yet transport the components themselves, the clusters, the cluster
-numbers, or the crossing lines, and it establishes no Definition-3.20 clause.
+The atoms, the bond adjacency, the bond connectivity inside a layer and the
+layer components themselves are all transported here.
+
+The clusters, the cluster numbers and the crossing lines are not, and no
+Definition-3.20 clause is established.
 -/
 
 namespace Boltzmann.Molecule
@@ -149,6 +152,59 @@ theorem sameBondComponentWithin_withAtomFreeLine
   | refl x => exact Relation.EqvGen.refl _
   | symm x y _ ih => exact Relation.EqvGen.symm _ _ ih
   | trans x y z _ _ ihxy ihyz => exact Relation.EqvGen.trans _ _ _ ihxy ihyz
+
+/-- **Bond connectivity inside a layer pulls back from the coproduct.**
+
+This is a separate induction from the forward transport: it runs on the
+coproduct-side equivalence closure and pulls each generating step back through
+the atom equivalence. -/
+theorem sameBondComponentWithin_of_withAtomFreeLine
+    (layer : AtomLayer M.layers.bounds)
+    (first second : AtomIn M.withAtomFreeLine.incidence
+      (M.withAtomFreeLine.layers.atomsAt layer))
+    (hsame : M.withAtomFreeLine.incidence.SameBondComponentWithin
+      (M.withAtomFreeLine.layers.atomsAt layer) first second) :
+    M.incidence.SameBondComponentWithin (M.layers.atomsAt layer)
+      ((atomInLayerEquiv M layer).symm first)
+      ((atomInLayerEquiv M layer).symm second) := by
+  induction hsame with
+  | rel x y hxy =>
+      refine Relation.EqvGen.rel _ _ ?_
+      refine (bondAdjacent_atomEquiv_iff M
+        ((atomInLayerEquiv M layer).symm x).1
+        ((atomInLayerEquiv M layer).symm y).1).mp ?_
+      have hx : atomEquiv M ((atomInLayerEquiv M layer).symm x).1 = x.1 :=
+        congrArg Subtype.val ((atomInLayerEquiv M layer).apply_symm_apply x)
+      have hy : atomEquiv M ((atomInLayerEquiv M layer).symm y).1 = y.1 :=
+        congrArg Subtype.val ((atomInLayerEquiv M layer).apply_symm_apply y)
+      rw [hx, hy]
+      exact hxy
+  | refl x => exact Relation.EqvGen.refl _
+  | symm x y _ ih => exact Relation.EqvGen.symm _ _ ih
+  | trans x y z _ _ ihxy ihyz => exact Relation.EqvGen.trans _ _ _ ihxy ihyz
+
+/-- **Bond connectivity inside a layer is unchanged by the atom-free
+summand.** -/
+theorem sameBondComponentWithin_withAtomFreeLine_iff
+    (layer : AtomLayer M.layers.bounds)
+    (first second : AtomIn M.incidence (M.layers.atomsAt layer)) :
+    M.withAtomFreeLine.incidence.SameBondComponentWithin
+        (M.withAtomFreeLine.layers.atomsAt layer)
+        (atomInLayerEquiv M layer first) (atomInLayerEquiv M layer second) ↔
+      M.incidence.SameBondComponentWithin (M.layers.atomsAt layer)
+        first second := by
+  constructor
+  · intro hsame
+    have hpull := sameBondComponentWithin_of_withAtomFreeLine M layer _ _ hsame
+    rwa [(atomInLayerEquiv M layer).symm_apply_apply,
+      (atomInLayerEquiv M layer).symm_apply_apply] at hpull
+  · exact sameBondComponentWithin_withAtomFreeLine M layer first second
+
+/-- **The layer components are unchanged by the atom-free summand.** -/
+noncomputable def layerComponentEquiv (layer : AtomLayer M.layers.bounds) :
+    M.LayerComponent layer ≃ M.withAtomFreeLine.LayerComponent layer :=
+  Quotient.congr (atomInLayerEquiv M layer) fun first second =>
+    (sameBondComponentWithin_withAtomFreeLine_iff M layer first second).symm
 
 end MoleculeData
 
