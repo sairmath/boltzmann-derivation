@@ -7694,3 +7694,6 @@ Boltzmann.HardSphere.classRootLabelSet_definition511F
 Boltzmann.HardSphere.definition511FEquivRootFiber
 Boltzmann.HardSphere.definition511FRootFiber_finite
 Boltzmann.HardSphere.definition511FRootFiberEnumeration
+Boltzmann.HardSphere.finishLayerFinite
+Boltzmann.HardSphere.layerDataWithBoundsEquiv
+Boltzmann.HardSphere.layerDataWithBounds_finite

@@ -346,6 +346,7 @@ import Boltzmann.HardSphere.ExactPenrosePhysicalEquation526Unrooting
 import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
 import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
 import Boltzmann.HardSphere.ExtendedDynamics
+import Boltzmann.HardSphere.FixedBoundsLayerDataFinite
 import Boltzmann.HardSphere.FreeFlight
 import Boltzmann.HardSphere.InteractionIndicators
 import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
