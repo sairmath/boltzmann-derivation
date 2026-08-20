@@ -770,6 +770,7 @@ import Boltzmann.Molecule.InitialLinkFactorBounds
 import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
 import Boltzmann.Molecule.Isomorphism
 import Boltzmann.Molecule.Labeling
+import Boltzmann.Molecule.LayerLineAggregation
 import Boltzmann.Molecule.Layering
 import Boltzmann.Molecule.LineCollisionGraph
 import Boltzmann.Molecule.LinePath

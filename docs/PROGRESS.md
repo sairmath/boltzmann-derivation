@@ -22742,3 +22742,42 @@ predicates.
 
 `MainEstimateContext` remains refuted rather than unfilled, everything over it
 stays vacuous, and Proposition 7.2 is not claimed.
+
+## Aggregating Definition 3.20's per-layer line bounds
+
+### What was investigated
+
+Clause (1a) of Definition 3.20 bounds `|r(M_k)|`, the lines crossing one
+layer, once for each layer.  Any route to a bound on the raw `lineCount` --
+the first of the five raw counts the finite code needs -- has to aggregate
+those bounds over layers.  Nothing in the development aggregated them.
+
+### Proved
+
+A line carrying an atom occurs in its own start layer, because ordered
+lifespans are asserted for such a line.  Hence the per-layer occurring sets
+cover the line carrier apart from the atom-free lines, and
+
+`lineCount ≤ (sum over layers of |p(M_k)|) + |atom-free lines|`.
+
+The atom-free term is not an artefact of the proof.  Ordered lifespans are
+asserted only for a line that carries an atom, so an atom-free line may finish
+below where it starts and then occur in no layer at all.  Nothing here
+controls that term.
+
+Separately, and this makes the remaining gap precise rather than vague: the
+lines occurring in a layer are contained in the lines crossing it together
+with the lines whose lifespan finishes exactly there.  So clause (1a)'s cap on
+`r(M_k)` does not by itself bound `p(M_k)`.
+
+### What this cycle did not do
+
+It did not bound `lineCount`.  Two terms in the inequality above are
+uncontrolled -- the atom-free lines, and, at each layer, the lines finishing
+there -- and this cycle supplies no bound for either.  It did not touch the
+other four raw counts, did not prove any Definition-3.20 root fibre finite,
+and did not bridge the two `F` predicates.
+
+`MainEstimateContext` remains refuted by an explicit witness rather than
+merely unfilled, everything over it stays vacuous, and Proposition 7.2 is not
+claimed.
