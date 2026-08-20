@@ -5979,3 +5979,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.MoleculeData.parent_atomEquiv_iff
 #print axioms Boltzmann.Molecule.MoleculeData.bondAdjacent_atomEquiv_iff
 #print axioms Boltzmann.Molecule.MoleculeData.sameBondComponentWithin_withAtomFreeLine
+#print axioms Boltzmann.Molecule.MoleculeData.sameBondComponentWithin_of_withAtomFreeLine
+#print axioms Boltzmann.Molecule.MoleculeData.sameBondComponentWithin_withAtomFreeLine_iff
+#print axioms Boltzmann.Molecule.MoleculeData.layerComponentEquiv
