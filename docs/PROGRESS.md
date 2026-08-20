@@ -22703,3 +22703,42 @@ It did not prove any Definition-3.20 root fibre finite, did not bridge the two
 `Proposition325ExactRootFiberClassEnumerations`.  `MainEstimateContext`
 remains refuted rather than unfilled, everything over it stays vacuous, and
 Proposition 7.2 is not claimed.
+
+## Layer data over a fixed layer interval is finite
+
+### What was investigated
+
+The remaining gap is the one the root-fibre boundary module names in its own
+header: nothing proves a fixed-root fibre of a Definition-3.20 quotient
+finite.  The hard-sphere side reaches its finiteness through a bounded finite
+code -- bounded raw counts, then layer data, initial-link data, and a
+normalized line labeling, each finite over the fixed carrier.
+
+Reading that pipeline shows it is specialized to single-layer molecules, and
+the Definition-3.20 `F` families are not single-layer: they run from layer `1`
+to layer `ell`.  The two `F` predicates themselves differ only in their clause
+(1a) and clause (1c) variants -- the non-exact ones use the retained-`C`-atom
+layer quotient, the exact ones the occurring-line quotient.  Clauses (1b) and
+(1d) are shared verbatim.  That is a reading of the definitions, not a result.
+
+### Proved
+
+The single-layer hypothesis is not needed for the layer-data ingredient.
+Pinning the layer interval already makes `LayerData` exactly three functions
+into finite carriers, so `layerDataWithBoundsEquiv` and
+`layerDataWithBounds_finite`.  This strictly generalizes the pipeline's
+`singleLayerData_finite`, which is the case of a one-point interval.
+
+A finiteness instance for the finish carrier of a fixed interval is proved
+along the way.
+
+### What this cycle did not do
+
+It did not prove any Definition-3.20 root fibre finite.  Two further
+ingredients are missing and are not supplied here: bounds for the five raw
+counts of a Definition-3.20 representative, and a normalization of the
+non-root labels within a fixed-root fibre.  Nor did it bridge the two `F`
+predicates.
+
+`MainEstimateContext` remains refuted rather than unfilled, everything over it
+stays vacuous, and Proposition 7.2 is not claimed.
