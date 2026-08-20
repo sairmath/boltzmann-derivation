@@ -6009,3 +6009,6 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.MoleculeData.not_lineOccursAt_inrLine
 #print axioms Boltzmann.Molecule.MoleculeData.linesOccurringAt_withAtomFreeLine
 #print axioms Boltzmann.Molecule.MoleculeData.atomOnLine_withAtomFreeLine
+#print axioms Boltzmann.Molecule.MoleculeData.linesConnectedVia_withAtomFreeLine
+#print axioms Boltzmann.Molecule.MoleculeData.layerComponentEquiv_atomBondComponent
+#print axioms Boltzmann.Molecule.MoleculeData.lineMeetsLayerComponent_withAtomFreeLine
