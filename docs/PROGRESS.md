@@ -22870,3 +22870,46 @@ did not bridge the two `F` predicates.
 
 `MainEstimateContext` remains refuted by an explicit witness rather than merely
 unfilled, everything over it stays vacuous, and Proposition 7.2 is not claimed.
+
+## The one-line atom-free carrier, and an assessment of the construction
+
+### Assessment, not a result
+
+Deciding the candidate obstruction means exhibiting representatives that
+differ only by atom-free lines occurring in no layer.  Adjoining a line
+changes the raw incidence carrier, so this looked much larger than the
+existing root-label obstruction, which permutes labels on a fixed carrier.
+
+It is smaller than it looked.  `DisjointUnion.lean` already builds the
+coproduct of two molecules and carries it all the way up: the line-path
+certificate, parent acyclicity, layer data under equal bounds, initial links,
+`disjointUnionData_wellFormed`, and the labeled coproduct with its label set.
+And `MoleculeDataIso.lineCount_eq` is already available, which is the
+injectivity engine such a family needs -- summands with different line counts
+cannot be isomorphic.
+
+So the missing piece is one summand: a molecule consisting of a single
+atom-free line.
+
+### Proved
+
+That summand's carrier, and its line-path certificate.
+`emptyLineIncidence` has one line, one edge of empty-end form, and no atoms,
+ports or initial links.  Its `LinePathWellFormed` holds: the bond clauses are
+vacuous because no edge is a bond, the nonempty-end clause because no edge is
+a nonempty end, the empty-end clause because there are no ports at all, and
+the path clause takes the empty alternative.
+
+### What this cycle did not do
+
+It built no layer data for this carrier, no `MoleculeData`, no labeled
+molecule, and no coproduct.  In particular it did not check that adjoining
+this summand preserves the four Definition-3.20 clauses, which is the step the
+candidate actually turns on -- and note that a reversed lifespan needs at
+least two layers, so any such family would be stated for `ell` at least two.
+
+The candidate obstruction remains undecided.  `lineCount` is still unbounded,
+the other four raw counts untouched, no Definition-3.20 root fibre proved
+finite, and the two `F` predicates unbridged.  `MainEstimateContext` remains
+refuted by an explicit witness rather than merely unfilled, everything over it
+stays vacuous, and Proposition 7.2 is not claimed.

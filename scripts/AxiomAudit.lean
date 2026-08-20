@@ -5947,3 +5947,13 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.MoleculeData.crossesAt_of_atomFree_of_occursAt
 #print axioms Boltzmann.Molecule.MoleculeData.linesOccurringAt_subset_linesCrossingAt_union_atomCarrying_finishingAt
 #print axioms Boltzmann.Molecule.RawIncidence.mem_atomFreeLines_of_bottom_emptyEnd
+#print axioms Boltzmann.Molecule.RawIncidence.emptyLineIncidence
+#print axioms Boltzmann.Molecule.RawIncidence.emptyLineIncidence_edgeForm
+#print axioms Boltzmann.Molecule.RawIncidence.emptyLineIncidence_port_isEmpty
+#print axioms Boltzmann.Molecule.RawIncidence.emptyLineIncidence_atom_isEmpty
+#print axioms Boltzmann.Molecule.RawIncidence.emptyLineIncidence_edge_subsingleton
+#print axioms Boltzmann.Molecule.RawIncidence.emptyLineIncidence_line_subsingleton
+#print axioms Boltzmann.Molecule.RawIncidence.emptyLineIncidence_portsOfEdge
+#print axioms Boltzmann.Molecule.RawIncidence.emptyLineIncidence_mem_endEdgesOnSide
+#print axioms Boltzmann.Molecule.RawIncidence.emptyLineIncidence_lineEndWellFormed
+#print axioms Boltzmann.Molecule.RawIncidence.emptyLineIncidence_linePathWellFormed

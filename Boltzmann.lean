@@ -757,6 +757,7 @@ import Boltzmann.Molecule.DisjointUnion
 import Boltzmann.Molecule.DisjointUnionComponents
 import Boltzmann.Molecule.DisjointUnionNaturality
 import Boltzmann.Molecule.EdgeOrder
+import Boltzmann.Molecule.EmptyLineMolecule
 import Boltzmann.Molecule.ExactClusterIsomorphism
 import Boltzmann.Molecule.ExactDefinition320
 import Boltzmann.Molecule.ExactDefinition320TError
