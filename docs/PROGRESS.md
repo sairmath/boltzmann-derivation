@@ -23554,3 +23554,39 @@ unbridged.  `MainEstimateContext` is refuted as soon as one admissible `F`
 representative with a nonempty root carrier exists, and no such representative
 is exhibited here; everything over it stays vacuous, and Proposition 7.2 is not
 claimed.
+
+## Clause (1d) holds for the coproduct
+
+### Proved
+
+A line of the molecule has an initial link in the coproduct exactly when it has
+one in the molecule: the coproduct's link is a named one, and membership in the
+named line pair pulls back because the line naming is injective.
+
+With it, clause (1d) in both its branches.  At the bottom layer each of the
+three alternatives transports -- connection to another crossing line, connection
+to a line carrying an initial link, and carrying one directly.  Above the bottom
+layer the predecessor layer is kept and its crossing lines transport the same
+way.
+
+Like clause (1b), this uses none of the assumed cluster data.  Two of Definition
+3.20's four clauses are now proved for the coproduct outright.
+
+### What this cycle did not do
+
+Clauses (1a) and (1c) are still not stated for the coproduct.  Both have their
+crossing-line parts available, but (1a)'s cluster bounds and (1c)'s layer
+cluster forest would come from `AtomFreeSummandPreservesClusterData`, which
+remains an assumption and not a theorem, and (1c) also needs the bottom
+initial-link graph, which is untouched.
+
+Segment orientation, `C`-skeleton bonds and layer clusters remain
+untransported, and the candidate obstruction remains undecided -- two clauses
+are not four, and the representative predicate is their conjunction.
+
+`lineCount` is still unbounded, the other four raw counts untouched, no
+Definition-3.20 root fibre proved finite, and the two `F` predicates
+unbridged.  `MainEstimateContext` is refuted as soon as one admissible `F`
+representative with a nonempty root carrier exists, and no such representative
+is exhibited here; everything over it stays vacuous, and Proposition 7.2 is not
+claimed.
