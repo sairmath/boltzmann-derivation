@@ -756,6 +756,7 @@ import Boltzmann.Molecule.DeletedClusterGraphIsomorphism
 import Boltzmann.Molecule.DeletedClusters
 import Boltzmann.Molecule.DisjointUnion
 import Boltzmann.Molecule.DisjointUnionAtomFreeSummand
+import Boltzmann.Molecule.DisjointUnionAtomFreeSummandAuxiliaryClusters
 import Boltzmann.Molecule.DisjointUnionAtomFreeSummandCSkeleton
 import Boltzmann.Molecule.DisjointUnionAtomFreeSummandLayerClusters
 import Boltzmann.Molecule.DisjointUnionComponents

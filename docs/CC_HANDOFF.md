@@ -2456,3 +2456,49 @@ witness stage by stage, and remove the cluster-data premise from the
 fixed-root infinitude route.  Keep the existing regular-`F` representative
 and strict multi-layer hypotheses: no representative witness is currently
 known, and no unconditional Proposition-3.25 contradiction may be claimed.
+
+## 20. Auxiliary cluster graph and complete cluster-data construction
+
+The clean verified predecessor is
+`00c790c95668cb6d236578a455afe8187cdea726`.  CYCLE 187 adds
+`DisjointUnionAtomFreeSummandAuxiliaryClusters.lean`, importing only the
+CYCLE 186 layer-cluster module.  It gives exact equivalences of O-atoms and
+layer O-atoms, inverts arbitrary target serial passages and branches to the
+public source carriers, and preserves and reflects the complete
+`LayerOAtomJoinsClusters` predicate, including its universal branch clause.
+
+The auxiliary-edge subtype is equivalent edge for edge.  The selected
+unordered endpoints commute with the cluster equivalence, so the auxiliary
+layer-cluster multigraphs are exactly isomorphic and their forest predicates
+are equivalent.  The final
+`atomFreeSummandPreservesClusterData_construct` theorem fills all four fields:
+the three numerical fields from CYCLE 186 and the forest field from this
+auxiliary graph isomorphism.  It needs only source and coproduct
+well-formedness, not a strict interval or a representative hypothesis.
+
+The source is frozen at SHA-256
+`a6303170bcdfc26d6481f5a11448a62b55bd93bca936e33bbd19e891ba31a2d3`
+(520 lines, 26078 bytes, one lexical direct import, nineteen public
+declarations, no private declarations).  The strict source check, focused
+959-job build, independent semantic audit, and exact public axiom audit pass.
+All nineteen declarations have exact axiom closure `[propext,
+Classical.choice, Quot.sound]` and enter both registries once in source order.
+The staged full verification passes all ten gates: 9508 build jobs, 852
+umbrella modules, 853 trust-audited Lean files, an 852-module/1813-edge
+internal DAG, 5731 audited declarations, English 16, documentation links 16
+files/11 local links, and 7884 blueprint declarations.
+
+The next checkpoint should introduce a downstream representative/obstruction
+module rather than create an import cycle in the foundational atom-free file.
+First expose the canonical one-step theorem with
+`atomFreeSummandPreservesClusterData_construct` supplied automatically.  Then
+construct `IteratedAtomFreeSummandPreservesClusterData` by applying the same
+constructor at every `withAtomFreeFreshLines n`, and instantiate the existing
+conditional quotient sequence and fixed-root theorems.
+
+Retain the source `IsFRepresentative` witness and strict multi-layer premise
+in every public conclusion.  The candidate obstruction is thereby decided
+only conditionally on an existing regular-`F` representative; none is
+constructed here.  Do not call the result an actual Proposition-3.25
+counterexample, and do not claim Proposition 5.18, Proposition 7.2, a rate,
+or Theorem 1.

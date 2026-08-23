@@ -25,8 +25,10 @@ The cluster bridge is factored into downstream modules to avoid an import
 cycle.  `DisjointUnionAtomFreeSummandCSkeleton` transports ordered maximal
 ov-segments and literal C-skeleton bonds, while
 `DisjointUnionAtomFreeSummandLayerClusters` transports the layer multigraphs,
-cluster quotients, and their three numerical invariants.  This foundational
-module states the complete interface below and assembles representative
+cluster quotients, and their three numerical invariants.
+`DisjointUnionAtomFreeSummandAuxiliaryClusters` transports the auxiliary
+cluster graph and constructs the complete interface witness.  This
+foundational module states that interface below and assembles representative
 transport from an explicit witness and the strict multi-layer condition.
 
 The edge carrier is genuinely different -- the summand contributes one edge --
@@ -1007,8 +1009,8 @@ transport theorems in this foundational dependency layer.
 Downstream modules construct the ordered C-skeleton and layer-cluster
 representation bridges.  In particular, the component cluster count,
 cluster particle number, and cluster recollision number are proved there by
-explicit equivalences.  The remaining forest field requires the separate
-auxiliary-cluster-graph bridge. -/
+explicit equivalences.  The separate auxiliary-cluster-graph bridge proves
+the forest field and packages all four results into this interface. -/
 
 /-- Cluster data required to transport Definition 3.20 across the atom-free
 coproduct.  Each field retains the paper's layer and cluster dependencies. -/
@@ -1021,16 +1023,16 @@ structure AtomFreeSummandPreservesClusterData (h : M.WellFormed)
       M.withAtomFreeLine.layerComponentClusterNumber hunion layer
           (layerComponentEquiv M layer component) =
         M.layerComponentClusterNumber h layer component
-  /-- Every cluster of a layer of the coproduct has a particle
-  number bounded by one of the molecule's. -/
+  /-- Every cluster of a layer of the coproduct has exactly the particle
+  number of one of the molecule's clusters. -/
   clusterParticleNumber :
     ∀ (layer : AtomLayer M.layers.bounds)
       (cluster : M.withAtomFreeLine.LayerCluster hunion layer),
       ∃ source : M.LayerCluster h layer,
         M.withAtomFreeLine.layerClusterParticleNumber hunion layer cluster =
           M.layerClusterParticleNumber h layer source
-  /-- Every cluster of a layer of the coproduct has the recollision
-  number of one of the molecule's. -/
+  /-- Every cluster of a layer of the coproduct has exactly the recollision
+  number of one of the molecule's clusters. -/
   clusterRecollisionNumber :
     ∀ (layer : AtomLayer M.layers.bounds)
       (cluster : M.withAtomFreeLine.LayerCluster hunion layer),

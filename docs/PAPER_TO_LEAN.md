@@ -6685,6 +6685,45 @@ helper is registered.  The staged full verification passes all ten gates:
 documentation files, 16 documentation files with 11 local links, and 7865
 blueprint declarations.
 
+### Atom-free auxiliary cluster graph and complete cluster-data constructor
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Definition 3.10, printed page 28 (Figure 6 on printed page 29) | `Boltzmann.Molecule.MoleculeData.oAtomEquiv_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.layerOAtomEquiv_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.cSkeletonEdgeMap_withAtomFreeLine_maximalOvSegmentOf`, `Boltzmann.Molecule.MoleculeData.layerBranchReachesCAtom_withAtomFreeLine_iff`, `Boltzmann.Molecule.MoleculeData.serialAt_withAtomFreeLine_cases`, `Boltzmann.Molecule.MoleculeData.serialAt_withAtomFreeLine_iff`, `Boltzmann.Molecule.MoleculeData.oLineBranch_withAtomFreeLine_cases`, `Boltzmann.Molecule.MoleculeData.oLineBranch_withAtomFreeLine_iff` | Gives exact O-atom and layer-O-atom equivalences, then preserves and reflects every serial passage and O-line branch through a retained O-atom.  An arbitrary target branch is proved source-named; the new atom-free line cannot create a branch because it has no atom. |
+| Definition 3.11, printed page 29 | `Boltzmann.Molecule.MoleculeData.layerOLineBranchMeetsCluster_withAtomFreeLine_iff`, `Boltzmann.Molecule.MoleculeData.layerOAtomJoinsClusters_withAtomFreeLine_iff`, `Boltzmann.Molecule.MoleculeData.isLayerAuxiliaryClusterEdge_withAtomFreeLine_iff`, `Boltzmann.Molecule.MoleculeData.layerAuxiliaryClusterEdgeEquiv_withAtomFreeLine` | Preserves and reflects the complete predicate that an O-atom joins two clusters.  In particular, the universal clause over every branch is transported in both directions; it is not replaced by the two selected witness lines.  The exact auxiliary-edge subtype therefore has an explicit equivalence. |
+| Definition 3.11, printed page 29 | `Boltzmann.Molecule.MoleculeData.layerAuxiliaryClusterEndpoints_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.layerAuxiliaryClusterMultigraphIso_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.layerClusterGraphIsForest_withAtomFreeLine_iff` | Proves that the selected unordered endpoints are the `Sym2` image of the source endpoints and builds a carrier-exact auxiliary multigraph isomorphism.  Joining O-atoms remain distinct edge identities, so parallel edges and loops are preserved.  Foresthood is equivalent in both directions. |
+| Definition 3.20(1a) and (1c), printed page 31 | `Boltzmann.Molecule.MoleculeData.atomFreeSummandPreservesClusterData_construct` | Constructs the formerly explicit four-field interface for arbitrary source and coproduct well-formedness proofs.  The three numerical fields use the layer-cluster equivalence and its canonical inverse cluster; the fourth uses the exact auxiliary-graph forest equivalence.  No strict-layer or representative hypothesis is added. |
+
+The auxiliary cluster graph is distinct from the layer C-skeleton bond graph.
+Its vertices are layer clusters and its literal edges are joining layer
+O-atoms.  The O-atom subtype, branch predicates, joining predicate, selected
+endpoints, and multigraph are all connected by named representation bridges.
+No aggregate identity is used to recover a branch, endpoint, cluster, or
+edge-level fact.
+
+The complete `AtomFreeSummandPreservesClusterData` witness is now constructed
+at one atom-free coproduct step.  This module does not itself specialize the
+existing conditional representative theorem, construct a regular-`F`
+representative, iterate the witness, or state fixed-root infinitude.  The
+strict multi-layer condition remains necessary when representative transport
+is specialized because the singleton-layer case violates clause (1b).  Thus
+this checkpoint is not an unconditional Proposition-3.25 counterexample and
+proves no Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+The source
+`Boltzmann/Molecule/DisjointUnionAtomFreeSummandAuxiliaryClusters.lean` is
+frozen at SHA-256
+`a6303170bcdfc26d6481f5a11448a62b55bd93bca936e33bbd19e891ba31a2d3`
+(520 lines, 26078 bytes, one direct import, nineteen public declarations, and
+no private declarations).  The strict source check, focused 959-job build,
+independent semantic audit, and exact public axiom audit pass; every public
+declaration uses only `propext`, `Classical.choice`, and `Quot.sound`, and all
+nineteen enter both registries exactly once in source order.  The staged full
+verification passes all ten gates: 9508 build jobs, 852 umbrella modules, 853
+trust-audited Lean files, an 852-module/1813-edge internal DAG, 5731 audited
+declarations, 16 English documentation files, 16 documentation files with 11
+local links, and 7884 blueprint declarations.
+
 ### Exact Proposition-3.25 fixed-root-fiber formulas
 
 | Paper source | Lean declarations | Exact status |
