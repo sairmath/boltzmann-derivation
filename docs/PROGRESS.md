@@ -24251,13 +24251,13 @@ invariance for an integral oracle, sum, formula, existence package,
 finiteness, nonemptiness, Proposition 3.25, Proposition 5.18, Proposition
 7.2, analytic rate, or Theorem 1.
 
-The next principal frontier is the missing multi-layer bridge from the
-Definition-5.7 exact regular-F representation to this source-exact
-Definition-3.20 fiber.  Such a bridge must give representative maps,
-respectfulness for Definition-3.3 equivalence, quotient inverses,
-`classRootLabelSet` naturality, and the final fixed-root subtype equivalence.
-The existing Definition-5.7/3.20 bridge covers only the conditional
-single-root, single-layer T case.
+The next principal frontier is the missing dependent-sequence bridge from
+the one-layer Definition-5.7 exact regular-F pieces to this source-exact
+multi-layer Definition-3.20 fiber.  Equation (5.88) requires induced-layer
+extraction, adjacent root-line identifications, and global gluing before any
+Definition-3.3 quotient or fixed-root equivalence can be considered.  The
+existing Definition-5.7/3.20 bridge covers only the conditional single-root,
+single-layer T case.
 
 ### Freeze and verification
 
@@ -24277,3 +24277,69 @@ all ten gates: 9514 build jobs, 858 umbrella modules, 859 trust-audited Lean
 files, an 858-module/1825-edge internal DAG, 5768 audited declarations,
 English 16, documentation links 16 files/11 local links, and 7921 blueprint
 declarations.
+
+## Arbitrary-root Definition-5.7 carrier and first-layer regular-F bridge
+
+### Correct source shape for equation (5.88)
+
+Definition 5.7 on printed page 41 fixes the root-label set as `[s]` for its
+one-layer representative.  In the reconstruction surrounding equation
+(5.88) on printed pages 57--58, the paper explicitly replaces `[s]` by the
+literal set `H_ell`.  `Definition57ExactIsFRepresentativeAtRoot` records that
+variant without requiring `H.card = s`, nonemptiness, containment, or a
+normalization to `Fin H.card`.  All exact component, cluster-bound,
+recollision, auxiliary-forest, and strict component-cap quantifiers are
+unchanged.
+
+`Definition57ExactFAtRoot` is the corresponding representative subtype.
+At `H = Finset.Icc 1 s`, an explicit identity-on-underlying-molecule
+equivalence connects it to the existing `Definition57ExactF`; no silent
+predicate or carrier identification is used.  The displayed-root theorem
+recovers the literal equality for every member.
+
+### Proved first-layer bridge and incompatibility boundary
+
+`Definition57320ExactFOneLayerParameterAgreement` identifies only the
+terminal layer and the two common cluster caps.  It deliberately has no
+particle-cap field because Definition 5.7 does not state that cap.
+
+Under this agreement, every corrected Definition-3.20 regular representative
+on layer `1` maps to the arbitrary-root Definition-5.7 exact predicate at the
+same literal `H`.  The proof uses the canonical one-layer cluster and
+component equivalences to transport component-root coverage, both cluster
+bounds, the exact auxiliary forest, and the strict component cluster cap.  It
+only forgets Definition 3.20's extra particle cap, all-line lifespan,
+bottom-link forest, and clause-(1d) conclusions.  Separate corollaries use
+the representative's own root set and the existing `[s]` implementation.
+
+The converse general multi-layer comparison is not a same-representative
+predicate equivalence.  If a Definition-5.7 one-layer exact representative
+and a corrected Definition-3.20 regular representative have the same
+underlying labeled molecule, their literal lower and upper bounds force both
+terminal indices to equal `1`.  Thus the paper's general (5.88) route must be
+formalized as a dependent sequence of induced one-layer pieces, adjacent
+root-line identifications, and global gluing.
+
+### Scope and verification
+
+No induced-layer constructor, cross-layer line gluing, quotient equivalence,
+fixed-root enumeration, integral realization, formula, Proposition 3.25,
+Proposition 5.18, Proposition 7.2, rate, or Theorem 1 is constructed here.
+The arbitrary-root carrier is a necessary representation boundary, not the
+missing multi-layer assembly.
+
+The clean verified predecessor is
+`5041817ba6ade89518f81c5b653e0a82877694c4`.  Freeze
+`Boltzmann/HardSphere/ExactDefinition57Definition320RegularFBaseBridge.lean`
+at SHA-256
+`14c98b92f7097d018725f6ecc07f0e12929252be494108bcede47f5f42afe8e3`
+(221 lines, 9966 bytes, one direct import, twelve public declarations, no
+private declaration).  Strict final-byte compilation, the forbidden-
+construct scan, and the exact twelve-declaration public axiom audit pass.
+The parameter-agreement structure has empty axiom closure; every other
+declaration has exact closure `[propext, Classical.choice, Quot.sound]`.
+Every declaration occurs once in both registries in source order.  The staged
+full verification passes all ten gates: 9515 build jobs, 859 umbrella
+modules, 860 trust-audited Lean files, an 859-module/1826-edge internal DAG,
+5780 audited declarations, English 16, documentation links 16 files/11 local
+links, and 7933 blueprint declarations.

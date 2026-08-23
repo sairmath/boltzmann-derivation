@@ -9174,7 +9174,8 @@ surrounding formulas delimit the nonclaims rather than enlarge this module's
 carrier.
 
 No legacy quotient is retyped, no legacy/source-exact equivalence is
-constructed, and no Definition-5.7 multi-layer bridge, finite fiber,
+constructed, and no equation-(5.88) dependent layer-sequence/gluing bridge,
+finite fiber,
 enumeration inhabitant, integral realization, formula, existence package,
 complete Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or
 Theorem 1 is proved.
@@ -9225,3 +9226,28 @@ exact-seven reconciliation touches only the two registries and five English
 ledgers and projects the registry counts to 5,307/7,460.  The two sources and
 `Boltzmann.lean` remain unchanged; the index is empty and no new integrated
 Lean/full verification, staging, or commit occurs.
+
+### Arbitrary-root Definition-5.7 and first-layer Definition-3.20 bridge
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 5.7, printed p. 41, and the explicit replacement of `[s]` by `H_ell` below equation (5.88), printed p. 58 | `Boltzmann.HardSphere.Definition57ExactCommonRepresentativeConditionsAtRoot`, `Boltzmann.HardSphere.Definition57ExactIsFRepresentativeAtRoot` | Repeats the exact one-layer regular-F predicate with only the root equation changed to the literal `rootLabelSet = H`.  No cardinality, nonempty, subset, or normalization premise is inserted. |
+| Definition 5.7's original `[s]` implementation | `Boltzmann.HardSphere.definition57ExactIsFRepresentativeAtRoot_Icc_iff`, `Boltzmann.HardSphere.definition57ExactFAtRootIccEquiv` | Definitional predicate iff and explicit identity-on-molecule representative equivalence at `H = Finset.Icc 1 s`.  The representation bridge is recorded in both directions. |
+| Definition 3.20(1), printed pp. 31--32, restricted to its first-layer case; Definition 5.7(3), printed p. 41 | `Boltzmann.HardSphere.Definition57320ExactFOneLayerParameterAgreement`, `Boltzmann.HardSphere.exactIsFRepresentative_to_definition57ExactIsFRepresentativeAtRoot_one` | Under exact layer/cluster-cap/recollision-cap agreement, forgets the stronger corrected Definition-3.20 conclusions and transports every Definition-5.7 exact component, cluster, and forest clause at the same literal H. |
+| Equation (5.88), printed pp. 57--58, as a carrier-shape boundary | `Boltzmann.HardSphere.layers_eq_one_of_definition57ExactIsFRepresentativeAtRoot_and_exactIsFRepresentative` | A one-layer Definition-5.7 representative and a multi-layer corrected Definition-3.20 representative cannot be the same labeled molecule: simultaneous satisfaction forces both terminal indices to be `1`. |
+
+The general equation-(5.88) route therefore remains a dependent-sequence
+problem: construct or extract one Definition-5.7 piece per layer, identify
+adjacent root/crossing lines, glue lifespans and incidences, and prove every
+corrected Definition-3.20 clause.  No quotient equivalence, fixed-root
+enumeration, integral realization, formula, Proposition 3.25, Proposition
+5.18, Proposition 7.2, rate, or Theorem 1 follows from this first-layer
+bridge.
+
+Freeze
+`Boltzmann/HardSphere/ExactDefinition57Definition320RegularFBaseBridge.lean`
+at SHA-256
+`14c98b92f7097d018725f6ecc07f0e12929252be494108bcede47f5f42afe8e3`
+(221 lines/9966 bytes/imports one/public twelve/private zero), with clean
+predecessor `5041817ba6ade89518f81c5b653e0a82877694c4` and verified totals
+9515/859/860/DAG 859-1826/5780/7933/English 16/links 16-11.
