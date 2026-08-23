@@ -870,6 +870,125 @@ theorem linkLines_withAtomFreeLine (h : M.WellFormed)
         (disjointUnion_lineOfEdge_inl M.incidence
           (emptyLineData M.layers.bounds).incidence second.1)
 
+/-- **A line of the molecule has an initial link in the coproduct exactly when
+it has one in the molecule.** -/
+theorem lineHasInitialLink_withAtomFreeLine (h : M.WellFormed)
+    (hunion : M.withAtomFreeLine.WellFormed) (line : M.incidence.Line) :
+    M.withAtomFreeLine.LineHasInitialLink hunion
+        (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence line) ↔
+      M.LineHasInitialLink h line := by
+  constructor
+  · rintro ⟨link, hincident⟩
+    obtain ⟨source, rfl⟩ : ∃ source, link = linkEquiv M source :=
+      ⟨(linkEquiv M).symm link,
+        ((linkEquiv M).apply_symm_apply link).symm⟩
+    refine ⟨source, ?_⟩
+    have hmem : inlLine M.incidence
+        (emptyLineData M.layers.bounds).incidence line ∈
+        Sym2.map (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence)
+          (M.links.linkLines h.lineEndWellFormed source) :=
+      (linkLines_withAtomFreeLine M h hunion source) ▸ hincident
+    obtain ⟨other, hother, hname⟩ := Sym2.mem_map.mp hmem
+    have hsame : other = line :=
+      (inlLine M.incidence
+        (emptyLineData M.layers.bounds).incidence).injective hname
+    rwa [hsame] at hother
+  · rintro ⟨link, hincident⟩
+    refine ⟨linkEquiv M link, ?_⟩
+    have hmem : inlLine M.incidence
+        (emptyLineData M.layers.bounds).incidence line ∈
+        Sym2.map (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence)
+          (M.links.linkLines h.lineEndWellFormed link) :=
+      Sym2.mem_map.mpr ⟨line, hincident, rfl⟩
+    rw [← linkLines_withAtomFreeLine M h hunion link] at hmem
+    exact hmem
+
+/-! ## Clause (1d) -/
+
+/-- Connection to another crossing line transports. -/
+theorem connectedToAnotherCrossingLine_withAtomFreeLine
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
+    (layer : AtomLayer M.layers.bounds) (line : M.incidence.Line)
+    (hconn : M.ConnectedToAnotherCrossingLine layer line) :
+    M.withAtomFreeLine.ConnectedToAnotherCrossingLine layer
+      (inlLine M.incidence
+        (emptyLineData M.layers.bounds).incidence line) := by
+  obtain ⟨other, hother, hne, hvia⟩ := hconn
+  refine ⟨inlLine M.incidence
+    (emptyLineData M.layers.bounds).incidence other, ?_, ?_, ?_⟩
+  · rw [linesCrossingAt_withAtomFreeLine M hlt layer]
+    exact Finset.mem_image.mpr ⟨other, hother, rfl⟩
+  · intro heq
+    exact hne ((inlLine M.incidence
+      (emptyLineData M.layers.bounds).incidence).injective heq)
+  · exact (linesConnectedVia_withAtomFreeLine M layer line other).mpr hvia
+
+/-- Clause (1d) at the bottom layer transports. -/
+theorem definition320ClauseDBottom_withAtomFreeLine (h : M.WellFormed)
+    (hunion : M.withAtomFreeLine.WellFormed)
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
+    (hclause : M.Definition320ClauseDBottom h) :
+    M.withAtomFreeLine.Definition320ClauseDBottom hunion := by
+  intro line hline
+  rw [linesCrossingAt_withAtomFreeLine M hlt _] at hline
+  obtain ⟨source, hsource, rfl⟩ := Finset.mem_image.mp hline
+  rcases hclause source hsource with hconn | ⟨linked, hlinked, hvia⟩ | hself
+  · exact Or.inl (connectedToAnotherCrossingLine_withAtomFreeLine M hlt _
+      source hconn)
+  · refine Or.inr (Or.inl ⟨inlLine M.incidence
+      (emptyLineData M.layers.bounds).incidence linked, ?_, ?_⟩)
+    · exact (lineHasInitialLink_withAtomFreeLine M h hunion linked).mpr hlinked
+    · exact (linesConnectedVia_withAtomFreeLine M _ source linked).mpr hvia
+  · exact Or.inr (Or.inr
+      ((lineHasInitialLink_withAtomFreeLine M h hunion source).mpr hself))
+
+/-- Clause (1d) above the bottom layer transports. -/
+theorem definition320ClauseDAbove_withAtomFreeLine
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
+    (layer previous : AtomLayer M.layers.bounds)
+    (hclause : M.Definition320ClauseDAbove layer previous) :
+    M.withAtomFreeLine.Definition320ClauseDAbove layer previous := by
+  refine ⟨hclause.1, ?_⟩
+  intro line hline
+  rw [linesCrossingAt_withAtomFreeLine M hlt layer] at hline
+  obtain ⟨source, hsource, rfl⟩ := Finset.mem_image.mp hline
+  rcases hclause.2 source hsource with hconn | ⟨previousLine, hprev, hvia⟩ |
+    hcross
+  · exact Or.inl (connectedToAnotherCrossingLine_withAtomFreeLine M hlt layer
+      source hconn)
+  · refine Or.inr (Or.inl ⟨inlLine M.incidence
+      (emptyLineData M.layers.bounds).incidence previousLine, ?_, ?_⟩)
+    · rw [linesCrossingAt_withAtomFreeLine M hlt previous]
+      exact Finset.mem_image.mpr ⟨previousLine, hprev, rfl⟩
+    · exact (linesConnectedVia_withAtomFreeLine M layer source
+        previousLine).mpr hvia
+  · refine Or.inr (Or.inr ?_)
+    rw [linesCrossingAt_withAtomFreeLine M hlt previous]
+    exact Finset.mem_image.mpr ⟨source, hcross, rfl⟩
+
+/-- **Clause (1d) survives adjoining the atom-free summand.** -/
+theorem definition320ClauseDAt_withAtomFreeLine (h : M.WellFormed)
+    (hunion : M.withAtomFreeLine.WellFormed)
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
+    (layer : AtomLayer M.layers.bounds)
+    (hclause : M.Definition320ClauseDAt h layer) :
+    M.withAtomFreeLine.Definition320ClauseDAt hunion layer := by
+  classical
+  by_cases hbottom : layer = M.layers.bounds.bottom
+  · have hbottom' : layer = M.withAtomFreeLine.layers.bounds.bottom := hbottom
+    have hsource : M.Definition320ClauseDBottom h := Eq.mp (if_pos hbottom) hclause
+    exact Eq.mpr (if_pos hbottom')
+      (definition320ClauseDBottom_withAtomFreeLine M h hunion hlt hsource)
+  · have hbottom' : ¬ layer = M.withAtomFreeLine.layers.bounds.bottom := hbottom
+    have hsource : ∃ previous, M.Definition320ClauseDAbove layer previous :=
+      Eq.mp (if_neg hbottom) hclause
+    obtain ⟨previous, habove⟩ := hsource
+    exact Eq.mpr (if_neg hbottom') ⟨previous,
+      definition320ClauseDAbove_withAtomFreeLine M hlt layer previous habove⟩
+
 /-! ## The cluster data left as an assumption
 
 Definition 3.20's clause (1a) also bounds the cluster numbers of a layer, and
