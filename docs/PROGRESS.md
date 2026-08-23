@@ -24501,3 +24501,74 @@ both registries in source order.  The staged full verification passes all ten
 gates: 9519 build jobs, 863 umbrella modules, 864 trust-audited Lean files,
 an 863-module/1834-edge internal DAG, 5852 audited declarations, English 16,
 documentation links 16 files/11 local links, and 8005 blueprint declarations.
+
+## 2026-08-23 - Exact pregluing line carriers and equation-(5.89) checkpoint
+
+- Added `Equation588ExactRegularPregluingData`, which extends the coherent
+  equation-(5.87) representative sequence by the literal equality between
+  the first piece's `initialLinkLabelSet` and `H_0`.  The first positive and
+  zero root indices are explicit interval subtypes, and the existing
+  label-level root descent is converted, through the registered label/line
+  bridge, to line-level descent into exactly `linesWithInitialLink` of the
+  first piece.
+- Constructed the finite tagged line pushout generated only by adjacent
+  interface equivalences.  Equality of quotient classes is exactly
+  `Relation.EqvGen` of those displayed generators, and an explicit
+  equivalence transports the quotient to the canonical `Identity .line n`
+  carrier required by `RawIncidence`.  Equal natural labels do not generate
+  an identification.
+- Proved that source piece labels descend to the tagged quotient and isolated
+  their injectivity as `Equation588InheritedLabelKernelExact`.  The inherited
+  quotient label is injective if and only if that exact kernel condition
+  holds; under it, the label function is exposed as an embedding.  The C193
+  sequence does not supply this cross-piece condition.
+- Formalized the first carrier identity in equation (5.89) as an explicit
+  equivalence between global non-root raw-line identities and the sigma type
+  of layer-occurring lines which do not cross beyond their tagged layer.  A
+  non-root line is sent pointwise to its physical finish layer.  Both
+  directions preserve the raw identity and the separate Definition-3.3
+  label.
+- The equation-(5.89) equivalence uses
+  `AllParticleLinesHaveNonemptyLifespan` pointwise.  This boundary is
+  necessary: without it, an atom-free non-root line can have reversed
+  physical endpoints and occur in no layer.  No cardinality or aggregate
+  identity is used to infer any termwise statement.
+
+This checkpoint constructs no matched-end removal, replacement bond,
+port redirection, full `RawIncidence`, global layer or lifespan data,
+well-formed merged molecule, second carrier identity in (5.89), equation
+(5.88), corrected Definition-3.20 representative, enumeration, integral
+realization, complete Proposition 3.25, Proposition 5.18, Proposition 7.2,
+rate, or Theorem 1.  Empty ends which can be both top and bottom remain a
+separate incidence-gluing obstruction.
+
+The clean verified predecessor is `d8371e3`.  Freeze the three production
+owners as follows:
+
+- `Equation588ExactRegularPregluingData.lean`: SHA-256
+  `7bf4a68ca268a9546e3f98074d3079ff7a1fc4634e75710b96361bd3ba0877a2`,
+  139 lines, 5992 bytes, one direct import, eleven public declarations, no
+  private declaration;
+- `Equation588TaggedLinePushout.lean`: SHA-256
+  `9e279e362d20bc6415f536c8c170d187c6a86df17ff2fc739aa0b2cc089aa235`,
+  257 lines, 11536 bytes, one direct import, eighteen public declarations, no
+  private declaration; and
+- `Equation589NonrootLineDecomposition.lean`: SHA-256
+  `a89d678b12805adf7d7658e11f7e98d56517546c98c3619c531eab3e3934d411`,
+  263 lines, 11105 bytes, one direct import, twenty public declarations, no
+  private declaration.
+
+Strict final-byte compilation and the exact forty-nine-declaration public
+axiom audit pass.  Every declaration has exact closure
+`[propext, Classical.choice, Quot.sound]` and occurs once in both registries
+in source order.  Full verification passes all ten gates at 9522 build jobs,
+866 umbrella modules, 867 trust-audited Lean files, an 866-module/1837-edge
+internal DAG, 5901 audited declarations, 8054 blueprint declarations,
+English 16, and documentation links 16 files/11 local links.
+
+Next frontier: construct a matched-end replacement carrier which distinguishes
+an empty end's two adjacent interface roles, insert one fresh bond per
+interface, and prove owner/side laws before attempting the remaining
+`RawIncidence` and lifespan fields.  In parallel, determine whether coherent
+freshening can prove the inherited-label kernel condition without changing
+the literal `H_k` dependencies.

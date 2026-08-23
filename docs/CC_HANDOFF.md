@@ -2807,3 +2807,61 @@ well-formedness, and corrected Definition-3.20 clauses.  Equation (5.89)
 must be an explicit tagged/disjoint-carrier equivalence, never an inference
 from a cardinality identity.  No equation (5.88), Proposition 3.25,
 Proposition 5.18, Proposition 7.2, rate, or Theorem 1 is proved here.
+
+## 27. Exact pregluing line carriers and the first equation-(5.89) identity
+
+The clean verified predecessor is `d8371e3`.  CYCLE 194 adds three separate
+interfaces and deliberately does not combine them into a purported merged
+molecule.
+
+Use `Equation588ExactRegularPregluingData parameters ell H` when the coherent
+sequence also satisfies the paper's first-piece boundary.  Its additional
+field is the exact equality
+`initialLinkLabelSet M_1 = H_0`, not either inclusion.  The theorem
+`firstPiece_rootDescendsIntoInitialLinks` is only a fact about the first
+selected representative; it is not global corrected Definition-3.20 clause
+(1d).
+
+Use `Equation588PushoutLine sequence` for the least quotient of tagged piece
+lines by adjacent interface matches.  The quotient equality theorem exposes
+the exact `EqvGen` relation, and `equation588PushoutLineEquivIdentity` is the
+mandatory implementation bridge to a canonical `RawIncidence` line carrier.
+Do not add a generator merely because two tagged lines have the same natural
+label.
+
+The descended label function need not be injective across pieces.
+`Equation588InheritedLabelKernelExact` names the precise missing condition,
+and `equation588PushoutLineLabel_injective_iff` proves it is equivalent to
+injectivity.  A future freshening argument may establish this condition, but
+it must preserve every literal `H_k` dependency and every adjacent interface
+label law.
+
+Use
+`M.data.equation589NonrootLineEquivTaggedNoncrossingLayerLine hcoverage`
+for the first carrier decomposition in equation (5.89).  It sends each global
+non-root line to its unique physical finish layer, where that same raw line
+occurs and does not cross.  The explicit forward/inverse raw-line and label
+laws are part of the interface.  Keep the all-line lifespan premise: it is
+essential for atom-free lines and cannot be replaced by ordinary molecule
+well-formedness.
+
+Freeze the three sources at
+`7bf4a68ca268a9546e3f98074d3079ff7a1fc4634e75710b96361bd3ba0877a2`,
+`9e279e362d20bc6415f536c8c170d187c6a86df17ff2fc739aa0b2cc089aa235`,
+and `a89d678b12805adf7d7658e11f7e98d56517546c98c3619c531eab3e3934d411`,
+with statistics 139/5992/imports 1/public 11, 257/11536/imports 1/public 18,
+and 263/11105/imports 1/public 20.  All forty-nine declarations close exactly
+over `[propext, Classical.choice, Quot.sound]`.  Full verification passes all
+ten gates at 9522/866/867/DAG 866-1837/5901/8054/English 16/links 16-11.
+No push was made.
+
+The next incidence obstruction is not the line quotient.  Matched top and
+bottom ends must be removed and replaced by one bond for each adjacent
+interface.  An empty end can be both a top and a bottom end and can therefore
+participate in two distinct interfaces; a simple edge quotient can collapse
+two required bonds into one.  After resolving that carrier, port ownership,
+edge forms, line paths, global layer endpoints, parent acyclicity, and all
+well-formedness certificates remain independent obligations.  Do not claim
+equation (5.88), the second identity in (5.89), a corrected Definition-3.20
+representative, Proposition 3.25, Proposition 5.18, Proposition 7.2, a rate,
+or Theorem 1.

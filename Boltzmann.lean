@@ -177,6 +177,8 @@ import Boltzmann.HardSphere.Definition57OrderPreservingLabelPostcomposition
 import Boltzmann.HardSphere.Definition57PostcomposeLabelsCarrierInvariance
 import Boltzmann.HardSphere.Definition57PostcomposeLabelsRetainedClassAction
 import Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence
+import Boltzmann.HardSphere.Equation588ExactRegularPregluingData
+import Boltzmann.HardSphere.Equation588TaggedLinePushout
 import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
 import Boltzmann.HardSphere.ExactClusterRestrictionRecollisionBridge
 import Boltzmann.HardSphere.ExactDefinition320TEnumeration
@@ -772,6 +774,7 @@ import Boltzmann.Molecule.DisjointUnionNaturality
 import Boltzmann.Molecule.EdgeOrder
 import Boltzmann.Molecule.EmptyLineMolecule
 import Boltzmann.Molecule.Equation588AdjacentInterface
+import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 import Boltzmann.Molecule.ExactClusterIsomorphism
 import Boltzmann.Molecule.ExactDefinition320
 import Boltzmann.Molecule.ExactDefinition320TError
