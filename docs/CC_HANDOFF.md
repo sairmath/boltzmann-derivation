@@ -2554,3 +2554,59 @@ No representative is constructed here, so no fixed root fiber is shown
 inhabited or infinite without that explicit hypothesis.  Do not describe this
 as a refutation of printed Proposition 3.25, and do not claim Proposition
 5.18, Proposition 7.2, an analytic rate, or Theorem 1.
+
+## 22. All-line lifespan boundary and legacy-predicate diagnosis
+
+The clean verified predecessor is
+`663ad4d3fecfb011f0bc09f1a3999a1b183357d3`.  CYCLE 189 resolves the source-
+representative question raised after C188, but the resolution is a Lean
+representation gap rather than a paper counterexample.
+
+The locked source must be read cumulatively.  Definition 3.1 on printed
+pages 25--26 does not separately print `ell1[p] <= ell2[p]` for an atom-free
+line.  Appendix B, Table 3 on printed page 189 defines a lifespan by the
+layers where the particle is present, and Proposition 10.4(5) on printed
+pages 96--97 explicitly places every particle line in some layer.  The
+layer-union uses in equations (5.88)--(5.89), printed pages 57--58, and the
+global line-count step in Proposition 7.2, Part 1, printed page 63, confirm
+that an invisible raw line is not intended.
+
+The new `AllParticleLinesHaveNonemptyLifespan` boundary quantifies over the
+complete raw line carrier.  It is equivalent to both ordered endpoints and
+occurrence in some physical layer.  It gives exact equality between the raw
+line finset and the non-disjoint union of all Definition-3.18 layer line
+finsets, plus the required cardinality bound.  An explicit
+`MoleculeDataIso` iff transports the boundary through the line equivalence
+and dependent bounds casts.  Never replace that theorem with a silent
+source/target carrier identification.
+
+The corrected exact F, F-error, and F-truncation-error predicates now include
+this boundary.  T remains statement-identical because singleton bounds imply
+coverage.  No root-nonempty condition is introduced, and empty ends remain
+legal whenever they occur in at least one physical layer.
+
+The strict reversed-lifespan empty-line construction still proves that the
+legacy `IsFRepresentative` does not imply the boundary.  It also proves that
+the old atom-free extension cannot satisfy any corrected exact F predicate.
+Treat all C159--C188 fixed-root infinitude conclusions as legacy-predicate
+diagnostics.  Their public statements remain intact, but the C188 owner now
+says this explicitly.  They are not statements about the corrected exact
+quotient and do not refute Proposition 3.25.
+
+The five source hashes, the amended exact owner, and the C188 comment-only
+hash are frozen in `docs/PROGRESS.md` and `docs/STATEMENT_FREEZE.md`.  Twenty
+new public declarations are registered once in exact source order.  Their
+axiom closures are exactly `[propext, Classical.choice, Quot.sound]`.  Full
+verification passes all ten gates at 9513 build jobs, 857 umbrella modules,
+858 trust-audited Lean files, DAG 857/1823, 5760 audited declarations,
+English 16, documentation links 16/11, and 7913 blueprint declarations.
+
+The next task is not to cast the old enumeration package.  Introduce a
+corrected exact Definition-3.20 F root fiber and audit the boundary of
+`Proposition325FRootFiber` and
+`Proposition325ExactRootFiberClassEnumerations`.  If a bridge to an existing
+representation is claimed, construct a fieldwise equivalence and prove both
+directions.  A legacy finite enumeration gives no enumeration of the new
+quotient without such a theorem.  Keep the separate Definition-5.7 F bridge
+open, and do not claim full Proposition 3.25, Proposition 5.18, Proposition
+7.2, a rate, or Theorem 1.

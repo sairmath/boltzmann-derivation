@@ -24089,3 +24089,114 @@ verification passes all ten gates: 9509 build jobs, 853 umbrella modules, 854
 trust-audited Lean files, an 853-module/1815-edge internal DAG, 5740 audited
 declarations, English 16, documentation links 16 files/11 local links, and
 7893 blueprint declarations.
+
+## All-particle-line lifespan coverage and the legacy Definition-3.20 gap
+
+### Paper audit and proved boundary
+
+A complete locked-source audit found that the reversed-lifespan atom-free
+line admitted by the local legacy `IsFRepresentative` is not a paper
+counterexample.  Definition 3.1 on printed pages 25--26 gives the local
+start/finish data but does not separately print the endpoint inequality for
+an atom-free line.  Appendix B, Table 3 on printed page 189 identifies the
+lifespan with the layers in which the particle is present.  Proposition
+10.4(5) on printed pages 96--97 explicitly states that every particle line
+belongs to at least one layer and gives the two atom-based occurrence laws.
+Proposition 7.2, Part 1 on printed page 63 and the decompositions (5.88)--
+(5.89) on printed pages 57--58 also rely on there being no invisible raw
+particle-line remainder.
+
+`LayerData.AllParticleLinesHaveNonemptyLifespan` is the resulting named
+boundary.  It quantifies over the complete raw `Line` carrier and is proved
+equivalent, line by line, both to endpoint order and to existence of a
+physical layer where that line occurs.  The complete raw line finset is then
+exactly the union of the literal Definition-3.18 occurring-line finsets; the
+union is not asserted disjoint.  Its cardinality is bounded by the sum of the
+per-layer cardinalities without an atom-free remainder.  The second and third
+sentences of Proposition 10.4(5) follow from the existing atom-lifespan law
+without adding another premise.
+
+The boundary is invariant under `MoleculeDataIso` through an explicit
+particle-line equivalence and explicit dependent casts across `bounds_eq`.
+No source and target carrier is identified by definitional equality.  Equal
+lower and upper layer bounds imply the boundary automatically, so the
+single-layer `ExactIsTRepresentative` statement is unchanged.
+
+The corrected `ExactIsFRepresentative`, `ExactIsFErrorRepresentative`, and
+`ExactIsFTruncationErrorRepresentative` predicates now carry the boundary as
+an explicit conjunction.  Their projection theorems expose it, while the T
+projection derives it from the existing singleton bounds.  This correction
+does not require a nonempty root set and does not forbid empty ends: an
+atom-free line with a nonempty physical lifespan remains allowed.
+
+### Diagnostic consequence and obstruction scope
+
+On every strict interval, the existing reversed-lifespan `emptyLineData` and
+the corresponding `withAtomFreeLine` coproduct fail the boundary.  Therefore
+that coproduct cannot inhabit any of the three corrected exact F predicates,
+regardless of labeling.  Conversely, a fully checked construction proves
+that for every legacy Definition-3.20 parameter record with `1 < ell`, there
+exists an `IsFRepresentative` satisfying all four literal legacy clauses but
+failing all-line coverage.  This is a non-implication theorem for the Lean
+encoding, not a counterexample to the paper.
+
+Accordingly, the C159--C188 atom-free infinitude and non-enumerability route
+is now classified as a result about the legacy `IsFRepresentative` carrier.
+The C188 source comments have been amended without changing any theorem
+statement.  Those results do not apply to corrected
+`ExactIsFRepresentative`, and no claim that Proposition 3.25 is false is
+made.
+
+### Scope and next frontier
+
+The current `Proposition325FRootFiber` and its enumeration package still use
+the legacy predicate.  They have not been silently reinterpreted as the
+corrected quotient.  The next theorem-facing milestone is a new corrected
+exact root-fiber/enumeration boundary, together with an explicit bridge for
+any representation change.  A finite enumeration of the legacy quotient
+cannot simply be restricted or cast into an enumeration of a different
+quotient type.
+
+The distinct Definition-5.7 F predicate still has no bridge to either
+Definition-3.20 predicate.  No source-exact multi-layer F representative is
+constructed, and this checkpoint proves no complete Proposition 3.25,
+Proposition 5.18, Proposition 7.2, analytic rate, or Theorem 1.
+
+### Freeze and verification
+
+The clean verified predecessor is
+`663ad4d3fecfb011f0bc09f1a3999a1b183357d3`.  Freeze the production sources
+as follows:
+
+- `AllParticleLineLifespanCoverage.lean`: SHA-256
+  `7d4cecad2aa30188c676472393214aa118a7314b502ed68a4817f633a05cb4f1`,
+  162 lines, 6746 bytes, one direct import, nine public declarations, no
+  private declaration;
+- `AllParticleLineLifespanCoverageIsomorphism.lean`: SHA-256
+  `e676e9bd1760714a2fc901f7545aecfa0cffaa16637fe252c403c7aabb04a622`,
+  48 lines, 1809 bytes, two direct imports, one public declaration, no
+  private declaration;
+- `AtomFreeLineLifespanCoverageBoundary.lean`: SHA-256
+  `001f12839fd42687fa3bf476da6662a2c28f13156f0a7afbd851b173a346e70d`,
+  108 lines, 4896 bytes, three direct imports, five public declarations, no
+  private declaration;
+- `Definition320LifespanCoverageGap.lean`: SHA-256
+  `030648d0eda7b07ab99279a323ac1189252c986e79b58ce7db555ffb51597751`,
+  255 lines, 10847 bytes, one direct import, one public declaration, fifteen
+  private construction declarations;
+- the amended `ExactDefinition320.lean`: SHA-256
+  `7550fec247389bbb6053e1bed8a800f1ab54393ce2eaa911397b667604c92962`,
+  1188 lines and 54616 bytes; and
+- the comment-only scope amendment to
+  `Definition320AtomFreeClusterPremiseFreeObstruction.lean`: SHA-256
+  `f280c9f978eea364b9ea27fd5d67cebd0212711d7c1e6ffb974f89b91dd00517`,
+  186 lines and 9105 bytes, with all nine public statements unchanged.
+
+Strict final-byte compilation, the forbidden-construct scan, and the exact
+twenty-declaration public axiom audit pass.  Every newly registered
+declaration has exact axiom closure `[propext, Classical.choice, Quot.sound]`
+and occurs once in both registries in source order.  The staged full
+verification passes all ten gates: 9513 build jobs, 857 umbrella modules,
+858 trust-audited Lean files, an 857-module/1823-edge internal DAG, 5760
+audited declarations, English 16, documentation links 16 files/11 local
+links, and 7913 blueprint declarations.

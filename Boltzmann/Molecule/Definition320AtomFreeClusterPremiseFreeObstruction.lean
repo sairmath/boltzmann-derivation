@@ -16,6 +16,13 @@ or infinite without that explicit hypothesis.  They do not by themselves
 refute Proposition 3.25, and they do not alter the literal root-set subset
 condition in the exact class-enumeration obstruction.
 
+The subsequent all-line lifespan audit identifies `IsFRepresentative` as the
+legacy local encoding: it omits the nonempty-lifespan boundary required by
+Proposition 10.4(5).  Every result in this file is therefore about that legacy
+predicate and does not transport the corrected `ExactIsFRepresentative`.
+The word `Exact` in the final package type refers to its enumeration payload,
+not to the corrected representative predicate.
+
 The implementation reuses the explicit particle-line carrier equivalence
 inside a Definition-3.3 molecule equivalence to separate stages by line count,
 and the fieldwise equivalence between `Definition320FFiber` and
@@ -41,8 +48,9 @@ noncomputable section
 
 namespace MoleculeData
 
-/-- Adjoining one atom-free line preserves a Definition-3.20 representative
-on a strict multi-layer interval.  The target labeling remains arbitrary. -/
+/-- Adjoining one atom-free line preserves the legacy local
+Definition-3.20 representative predicate on a strict multi-layer interval.
+The target labeling remains arbitrary. -/
 theorem isFRepresentative_withAtomFreeLine
     (parameters : Definition320Parameters) (M : LabeledMolecule)
     (hunion : M.data.withAtomFreeLine.WellFormed)
@@ -62,8 +70,8 @@ end MoleculeData
 
 namespace LabeledMolecule
 
-/-- The canonical fresh-labeled atom-free extension preserves a
-Definition-3.20 representative on a strict multi-layer interval. -/
+/-- The canonical fresh-labeled atom-free extension preserves the legacy
+Definition-3.20 representative predicate on a strict multi-layer interval. -/
 theorem isFRepresentative_withAtomFreeFreshLine
     (parameters : MoleculeData.Definition320Parameters)
     (M : LabeledMolecule)
@@ -85,8 +93,8 @@ theorem iteratedAtomFreeSummandPreservesClusterData
     (M.withAtomFreeFreshLines n).wellFormed
     (M.withAtomFreeFreshLines (n + 1)).wellFormed
 
-/-- A source representative remains a representative through every finite
-atom-free iteration, with no separate cluster-data premise. -/
+/-- A source legacy representative remains a legacy representative through
+every finite atom-free iteration, with no separate cluster-data premise. -/
 theorem isFRepresentative_withAtomFreeFreshLines
     (parameters : MoleculeData.Definition320Parameters)
     (M : LabeledMolecule)
@@ -97,7 +105,7 @@ theorem isFRepresentative_withAtomFreeFreshLines
   isFRepresentative_withAtomFreeFreshLines_of_iteratedAtomFreeSummandPreservesClusterData
     parameters M hlt (iteratedAtomFreeSummandPreservesClusterData M) hM
 
-/-- The original Definition-3.20 fixed-`F` fiber at the source's literal root
+/-- The legacy Definition-3.20 fixed-`F` fiber at the source's literal root
 carrier is infinite, assuming an explicit source representative. -/
 theorem definition320FFiber_infinite_of_strictMultiLayerFRepresentative
     (parameters : MoleculeData.Definition320Parameters)
@@ -110,8 +118,8 @@ theorem definition320FFiber_infinite_of_strictMultiLayerFRepresentative
   definition320FFiber_infinite_of_iteratedAtomFreeSummandPreservesClusterData
     parameters M hlt (iteratedAtomFreeSummandPreservesClusterData M) hM
 
-/-- The generic fixed-root presentation corresponding to the source's literal
-root carrier is infinite, assuming an explicit source representative. -/
+/-- The generic legacy fixed-root presentation corresponding to the source's
+literal root carrier is infinite, assuming an explicit source representative. -/
 theorem definition320RootFiber_infinite_of_strictMultiLayerFRepresentative
     (parameters : MoleculeData.Definition320Parameters)
     (M : LabeledMolecule)
@@ -124,8 +132,9 @@ theorem definition320RootFiber_infinite_of_strictMultiLayerFRepresentative
   definition320RootFiber_infinite_of_iteratedAtomFreeSummandPreservesClusterData
     parameters M hlt (iteratedAtomFreeSummandPreservesClusterData M) hM
 
-/-- The corrected regular-`F` fiber used by Proposition 3.25 is infinite at
-the source representative's unchanged literal root carrier. -/
+/-- The currently encoded Proposition-3.25 regular-`F` fiber, whose predicate
+is still the legacy `IsFRepresentative`, is infinite at the source
+representative's unchanged literal root carrier. -/
 theorem proposition325FRootFiber_infinite_of_strictMultiLayerFRepresentative
     (parameters : Proposition325Parameters)
     (ell : PositiveCumulantLayerIndex parameters.L)
@@ -138,7 +147,7 @@ theorem proposition325FRootFiber_infinite_of_strictMultiLayerFRepresentative
   proposition325FRootFiber_infinite_of_iteratedAtomFreeSummandPreservesClusterData
     parameters ell M hlt (iteratedAtomFreeSummandPreservesClusterData M) hM
 
-/-- No finite enumeration exists for the exact generic regular-`F` root
+/-- No finite enumeration exists for the generic legacy regular-`F` root
 fiber selected by the source representative. -/
 theorem no_finiteEnumeration_definition320RootFiber_of_strictMultiLayerFRepresentative
     (parameters : MoleculeData.Definition320Parameters)
@@ -153,8 +162,10 @@ theorem no_finiteEnumeration_definition320RootFiber_of_strictMultiLayerFRepresen
   no_finiteEnumeration_definition320RootFiber_of_iteratedAtomFreeSummandPreservesClusterData
     parameters M hlt (iteratedAtomFreeSummandPreservesClusterData M) hM
 
-/-- The exact Proposition-3.25 root-fiber enumeration package is impossible
-when it includes the literal root carrier of the supplied representative. -/
+/-- The current Proposition-3.25 enumeration package is impossible when its
+legacy regular-`F` field includes the literal root carrier of the supplied
+representative.  This theorem does not apply to the corrected exact
+representative predicate. -/
 theorem not_proposition325ExactRootFiberClassEnumerations_of_strictMultiLayerFRepresentative
     (parameters : Proposition325Parameters)
     (ell : PositiveCumulantLayerIndex parameters.L)

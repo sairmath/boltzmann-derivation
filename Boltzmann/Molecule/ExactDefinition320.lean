@@ -1,5 +1,6 @@
 import Boltzmann.Molecule.Definition320
 import Boltzmann.Molecule.DeletedClusterGraph
+import Boltzmann.Molecule.AllParticleLineLifespanCoverageIsomorphism
 
 /-!
 # Exact layer clusters for paper Definition 3.20
@@ -1047,11 +1048,15 @@ def ExactDefinition320TClauseA (parameters : Definition320TParameters)
           (parameters.recollisionCap : ℤ)
 
 /-- Corrected representative predicate for `F_Lambda_ell`.  Clauses (1b)
-and (1d) do not use the defective C-atom quotient and are reused unchanged. -/
+and (1d) do not use the defective C-atom quotient and are reused unchanged.
+The named all-line lifespan boundary records the first sentence of
+Proposition 10.4(5), which the local wording of Definition 3.1 leaves
+implicit for atom-free lines. -/
 def ExactIsFRepresentative (parameters : Definition320Parameters)
     (M : LabeledMolecule) : Prop :=
   M.data.layers.bounds.ellLo = 1 ∧
     M.data.layers.bounds.ellHi = parameters.ell ∧
+    M.data.layers.AllParticleLinesHaveNonemptyLifespan ∧
     (∀ layer : AtomLayer M.data.layers.bounds,
       ExactDefinition320ClauseAAt parameters M.data M.wellFormed layer) ∧
     (∀ layer : AtomLayer M.data.layers.bounds,
@@ -1060,11 +1065,13 @@ def ExactIsFRepresentative (parameters : Definition320Parameters)
     ∀ layer : AtomLayer M.data.layers.bounds,
       M.data.Definition320ClauseDAt M.wellFormed layer
 
-/-- Corrected representative predicate for `F_Lambda_ell^err`. -/
+/-- Corrected representative predicate for `F_Lambda_ell^err`, including
+the same all-particle-line lifespan boundary as regular `F`. -/
 def ExactIsFErrorRepresentative (parameters : Definition320Parameters)
     (M : LabeledMolecule) : Prop :=
   M.data.layers.bounds.ellLo = 1 ∧
     M.data.layers.bounds.ellHi = parameters.ell ∧
+    M.data.layers.AllParticleLinesHaveNonemptyLifespan ∧
     (∀ layer : AtomLayer M.data.layers.bounds,
       layer.1 < parameters.ell →
         ExactDefinition320ClauseAAt parameters M.data M.wellFormed layer) ∧
@@ -1090,14 +1097,41 @@ def ExactIsTRepresentative (parameters : Definition320TParameters)
       M.data.layers.bounds.top ∧
     M.data.BottomInitialLinkGraphIsForest M.wellFormed
 
+/-- A corrected regular-`F` representative exposes the complete raw-line
+lifespan boundary directly. -/
+theorem ExactIsFRepresentative.allParticleLinesHaveNonemptyLifespan
+    {parameters : Definition320Parameters} {M : LabeledMolecule}
+    (h : ExactIsFRepresentative parameters M) :
+    M.data.layers.AllParticleLinesHaveNonemptyLifespan :=
+  h.2.2.1
+
+/-- The corrected regular-error predicate carries the same lifespan
+boundary. -/
+theorem ExactIsFErrorRepresentative.allParticleLinesHaveNonemptyLifespan
+    {parameters : Definition320Parameters} {M : LabeledMolecule}
+    (h : ExactIsFErrorRepresentative parameters M) :
+    M.data.layers.AllParticleLinesHaveNonemptyLifespan :=
+  h.2.2.1
+
+/-- A corrected single-layer `T` representative has all-line coverage
+automatically from its equal lower and upper layer bounds. -/
+theorem ExactIsTRepresentative.allParticleLinesHaveNonemptyLifespan
+    {parameters : Definition320TParameters} {M : LabeledMolecule}
+    (h : ExactIsTRepresentative parameters M) :
+    M.data.layers.AllParticleLinesHaveNonemptyLifespan :=
+  M.data.layers.allParticleLinesHaveNonemptyLifespan_of_ellLo_eq_ellHi
+    (h.1.trans h.2.1.symm)
+
 /-- Corrected representative predicate for
 `F_Lambda_ell^trc.err`.  The exceptional top clause itself uses the complete
 line count and atom-set recollision number already, so only the lower-layer
-cluster clauses and forests are replaced. -/
+cluster clauses and forests are replaced.  The all-line lifespan boundary is
+retained on the complete molecule. -/
 def ExactIsFTruncationErrorRepresentative
     (parameters : Definition320Parameters) (M : LabeledMolecule) : Prop :=
   M.data.layers.bounds.ellLo = 1 ∧
     M.data.layers.bounds.ellHi = parameters.ell ∧
+    M.data.layers.AllParticleLinesHaveNonemptyLifespan ∧
     (∀ layer : AtomLayer M.data.layers.bounds,
       layer.1 < parameters.ell →
         ExactDefinition320ClauseAAt parameters M.data M.wellFormed layer) ∧
@@ -1112,6 +1146,14 @@ def ExactIsFTruncationErrorRepresentative
       layer.1 < parameters.ell →
         M.data.Definition320ClauseDAt M.wellFormed layer) ∧
     Definition320TruncationTopClause parameters M.data M.wellFormed
+
+/-- The corrected truncation-error predicate carries the complete raw-line
+lifespan boundary. -/
+theorem ExactIsFTruncationErrorRepresentative.allParticleLinesHaveNonemptyLifespan
+    {parameters : Definition320Parameters} {M : LabeledMolecule}
+    (h : ExactIsFTruncationErrorRepresentative parameters M) :
+    M.data.layers.AllParticleLinesHaveNonemptyLifespan :=
+  h.2.2.1
 
 end
 
