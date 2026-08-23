@@ -23665,3 +23665,52 @@ unbridged.  `MainEstimateContext` is refuted as soon as one admissible `F`
 representative with a nonempty root carrier exists, and no such representative
 is exhibited here; everything over it stays vacuous, and Proposition 7.2 is not
 claimed.
+
+## Conditional full representative transport and the fresh root-label bridge
+
+### Proved
+
+All four transported clauses are now assembled into the exact
+`IsFRepresentative` predicate.  The logically strongest core theorem permits
+an arbitrary injective target `LineLabeling` on the exact data-level coproduct
+and an arbitrary proof of its well-formedness.  It preserves the two bound
+equalities, every layer quantifier, every parameter and each complete clause.
+Its name and signature explicitly retain
+`AtomFreeSummandPreservesClusterData`; this is a conditional assembly, not a
+construction of that premise.
+
+A concrete labeled coproduct is also constructed.  The added line receives the
+canonical label one above the supremum of the finite source label image, so the
+two label images are disjoint and the combined labeling is injective.  Every
+source line keeps its literal label.  The source-line naming preserves and
+reflects root status, while the added line is non-root; consequently the
+literal root-label finset is exactly unchanged.  The concrete representative
+corollary uses this labeled coproduct and the same explicit cluster-data
+assumption.
+
+The strict hypothesis `ellLo < ellHi` is essential, not merely a limitation of
+the proof.  On a singleton physical-layer interval the added line occurs in the
+only layer, does not cross it and meets no atom, so it violates clause (1b)'s
+alternative for occurring lines.  The construction therefore does not claim
+representative transport for `parameters.ell = 1`.
+
+The source map is Definition 3.3, printed page 26, for root labels and
+Definitions 3.18--3.20, printed pages 31--32, for occurring and crossing lines
+and the four representative clauses.
+
+### What this cycle did not do
+
+No witness of `AtomFreeSummandPreservesClusterData` is constructed, hence no
+unconditional representative or representative existence theorem is proved.
+There is no iteration carrying compatible cluster bridges, and no theorem yet
+shows that repeated coproducts give pairwise distinct Definition-3.3 quotient
+classes.  In particular, changing only a non-root fresh label cannot establish
+class distinctness because Definition 3.3 forgets non-root labels; a future
+argument must use a structural invariant such as the increasing line count.
+Thus the candidate fixed-root-fibre obstruction remains undecided.
+
+No raw-count bound is added, no Definition-3.20 root fibre is proved finite or
+infinite, and the two `F` predicates remain unbridged.  `MainEstimateContext`
+is refuted as soon as one admissible `F` representative with a nonempty root
+carrier exists, and no such representative is exhibited here; everything over
+it stays vacuous, and Proposition 7.2 is not claimed.

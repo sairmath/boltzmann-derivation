@@ -18,10 +18,15 @@ without any cluster hypothesis.  Clauses (1a) and (1c) survive only after
 explicitly supplying `AtomFreeSummandPreservesClusterData` below; the
 bottom-initial-link half of (1c) is transported constructively.
 
+The module also gives the extra non-root line a canonical fresh label while
+preserving every source label and the literal root-label set.
+
 Not transported: the orientation of maximal ov-segments, the layer
 `C`-skeleton bonds, the layer clusters or their numerical invariants.  The
 cluster-preservation structure is an assumption rather than a constructed
-bridge; the full representative predicate is not yet assembled.
+bridge.  Full representative transport is assembled below only under that
+explicit assumption and the strict multi-layer condition; no witness of the
+assumption or of the representative predicate is constructed.
 
 The edge carrier is genuinely different -- the summand contributes one edge --
 so segment statements are phrased for edges named by the molecule rather than
@@ -1256,6 +1261,196 @@ theorem definition320ClauseC_withAtomFreeLine
   ⟨fun layer ↦ hagrees.clusterGraphIsForest layer (hclause.1 layer),
     bottomInitialLinkGraphIsForest_withAtomFreeLine M h hunion hlt hclause.2⟩
 
+/-! ## The full representative predicate, still conditional -/
+
+/-- **Full conditional Definition-3.20 representative transport.**
+
+The target labeling is arbitrary because `IsFRepresentative` does not inspect
+physical labels.  The theorem nevertheless keeps the exact target molecule,
+bounds, four layer quantifiers and all source parameters.  Its name records
+that `AtomFreeSummandPreservesClusterData` is an explicit, unconstructed
+premise.  The strict layer-width premise is essential: in a singleton layer
+the new line occurs without crossing or meeting an atom, so clause (1b) would
+not transport. -/
+theorem isFRepresentative_withAtomFreeLine_of_atomFreeSummandPreservesClusterData
+    (parameters : Definition320Parameters) (M : LabeledMolecule)
+    (hunion : M.data.withAtomFreeLine.WellFormed)
+    (labels : LineLabeling M.data.withAtomFreeLine.incidence ℕ)
+    (hlt : M.data.layers.bounds.ellLo < M.data.layers.bounds.ellHi)
+    (hagrees : M.data.AtomFreeSummandPreservesClusterData
+      M.wellFormed hunion)
+    (hM : IsFRepresentative parameters M) :
+    IsFRepresentative parameters
+      { data := M.data.withAtomFreeLine
+        wellFormed := hunion
+        labels := labels } := by
+  rcases hM with ⟨hlo, hhi, hA, hB, hC, hD⟩
+  refine ⟨hlo, hhi, ?_, ?_, ?_, ?_⟩
+  · intro layer
+    exact definition320ClauseAAt_withAtomFreeLine M.data parameters
+      M.wellFormed hunion hlt hagrees layer (hA layer)
+  · intro layer
+    exact definition320ClauseBAt_withAtomFreeLine M.data M.wellFormed
+      hunion hlt layer (hB layer)
+  · exact definition320ClauseC_withAtomFreeLine M.data M.wellFormed
+      hunion hlt hagrees hC
+  · intro layer
+    exact definition320ClauseDAt_withAtomFreeLine M.data M.wellFormed
+      hunion hlt layer (hD layer)
+
 end MoleculeData
+
+namespace LabeledMolecule
+
+open RawIncidence
+
+/-! ## A canonically fresh physical label for the added line -/
+
+/-- A canonical natural number strictly above every source label. -/
+private def freshAtomFreeLineLabel (M : LabeledMolecule) : ℕ :=
+  M.labels.labelSet.sup id + 1
+
+private theorem freshAtomFreeLineLabel_not_mem (M : LabeledMolecule) :
+    freshAtomFreeLineLabel M ∉ M.labels.labelSet := by
+  intro hmem
+  have hle : freshAtomFreeLineLabel M ≤ M.labels.labelSet.sup id :=
+    Finset.le_sup (f := id) hmem
+  simp only [freshAtomFreeLineLabel] at hle
+  omega
+
+/-- Give the unique line of the atom-free summand its fresh label. -/
+private def atomFreeSummandLabeling (label : ℕ) :
+    LineLabeling emptyLineIncidence ℕ where
+  toEmbedding := ⟨fun _ ↦ label,
+    fun first second _ ↦ emptyLineIncidence_line_subsingleton first second⟩
+
+/-- The atom-free summand with a label fresh for the source molecule. -/
+private def labeledAtomFreeSummand (M : LabeledMolecule) :
+    LabeledMolecule where
+  data := emptyLineData M.data.layers.bounds
+  wellFormed := emptyLineData_wellFormed M.data.layers.bounds
+  labels := atomFreeSummandLabeling (freshAtomFreeLineLabel M)
+
+private theorem atomFreeSummandLabelSets_disjoint (M : LabeledMolecule) :
+    Disjoint M.labels.labelSet
+      (labeledAtomFreeSummand M).labels.labelSet := by
+  rw [Finset.disjoint_left]
+  intro label hsource hsummand
+  rw [LineLabeling.mem_labelSet] at hsummand
+  rcases hsummand with ⟨line, hline⟩
+  change freshAtomFreeLineLabel M = label at hline
+  rw [← hline] at hsource
+  exact freshAtomFreeLineLabel_not_mem M hsource
+
+/-- The canonically fresh-labeled coproduct with one atom-free non-root line. -/
+def withAtomFreeFreshLine (M : LabeledMolecule) : LabeledMolecule :=
+  LabeledMolecule.disjointUnion M (labeledAtomFreeSummand M) rfl
+    (atomFreeSummandLabelSets_disjoint M)
+
+/-- The labeled construction has exactly the data-level atom-free coproduct. -/
+@[simp]
+theorem withAtomFreeFreshLine_data (M : LabeledMolecule) :
+    M.withAtomFreeFreshLine.data = M.data.withAtomFreeLine :=
+  rfl
+
+/-- Every source line retains its physical label literally. -/
+@[simp]
+theorem withAtomFreeFreshLine_label_inl (M : LabeledMolecule)
+    (line : M.data.incidence.Line) :
+    M.withAtomFreeFreshLine.labels
+        (inlLine M.data.incidence
+          (emptyLineData M.data.layers.bounds).incidence line) =
+      M.labels line := by
+  exact LabeledMolecule.disjointUnion_label_inl M
+    (labeledAtomFreeSummand M) rfl
+      (atomFreeSummandLabelSets_disjoint M) line
+
+/-- The source-line naming preserves and reflects the root-line predicate. -/
+theorem withAtomFreeFreshLine_isRootLine_inl_iff (M : LabeledMolecule)
+    (line : M.data.incidence.Line) :
+    M.withAtomFreeFreshLine.data.layers.IsRootLine
+        (inlLine M.data.incidence
+          (emptyLineData M.data.layers.bounds).incidence line) ↔
+      M.data.layers.IsRootLine line := by
+  change (MoleculeData.disjointUnionLayers M.data
+      (emptyLineData M.data.layers.bounds) rfl).IsRootLine
+        (inlLine M.data.incidence
+          (emptyLineData M.data.layers.bounds).incidence line) ↔
+      M.data.layers.IsRootLine line
+  unfold LayerData.IsRootLine
+  rw [MoleculeData.disjointUnionLayers_finishLayer_inl]
+  rfl
+
+/-- The newly adjoined atom-free line is not a root line. -/
+theorem withAtomFreeFreshLine_not_isRootLine_inr (M : LabeledMolecule)
+    (line : (emptyLineData M.data.layers.bounds).incidence.Line) :
+    ¬ M.withAtomFreeFreshLine.data.layers.IsRootLine
+        (inrLine M.data.incidence
+          (emptyLineData M.data.layers.bounds).incidence line) := by
+  change ¬ (MoleculeData.disjointUnionLayers M.data
+      (emptyLineData M.data.layers.bounds) rfl).IsRootLine
+        (inrLine M.data.incidence
+          (emptyLineData M.data.layers.bounds).incidence line)
+  unfold LayerData.IsRootLine
+  rw [MoleculeData.disjointUnionLayers_finishLayer_inr]
+  exact emptyLineLayers_not_isRootLine M.data.layers.bounds line
+
+/-- The fresh atom-free line is non-root, so the literal root-label set is
+unchanged by the canonical labeled coproduct. -/
+theorem withAtomFreeFreshLine_rootLabelSet (M : LabeledMolecule) :
+    M.withAtomFreeFreshLine.labels.rootLabelSet
+        M.withAtomFreeFreshLine.data.layers =
+      M.labels.rootLabelSet M.data.layers := by
+  ext label
+  rw [LineLabeling.mem_rootLabelSet, LineLabeling.mem_rootLabelSet]
+  constructor
+  · rintro ⟨line, hroot, hlabel⟩
+    obtain ⟨source, rfl⟩ :=
+      (RawIncidence.disjointUnionLineEquiv M.data.incidence
+        (emptyLineData M.data.layers.bounds).incidence).surjective line
+    cases source with
+    | inl sourceLine =>
+        refine ⟨sourceLine,
+          (withAtomFreeFreshLine_isRootLine_inl_iff M sourceLine).mp hroot, ?_⟩
+        change (LabeledMolecule.disjointUnionLabeling M
+              (labeledAtomFreeSummand M)
+              (atomFreeSummandLabelSets_disjoint M))
+              (RawIncidence.inlLine M.data.incidence
+                (labeledAtomFreeSummand M).data.incidence sourceLine) =
+            label at hlabel
+        rw [LabeledMolecule.disjointUnionLabeling_inl] at hlabel
+        exact hlabel
+    | inr sourceLine =>
+        exact (withAtomFreeFreshLine_not_isRootLine_inr M sourceLine hroot).elim
+  · rintro ⟨line, hroot, hlabel⟩
+    refine ⟨RawIncidence.inlLine M.data.incidence
+      (emptyLineData M.data.layers.bounds).incidence line, ?_, ?_⟩
+    · exact (withAtomFreeFreshLine_isRootLine_inl_iff M line).mpr hroot
+    · change (LabeledMolecule.disjointUnionLabeling M
+          (labeledAtomFreeSummand M)
+          (atomFreeSummandLabelSets_disjoint M))
+          (RawIncidence.inlLine M.data.incidence
+            (labeledAtomFreeSummand M).data.incidence line) = label
+      rw [LabeledMolecule.disjointUnionLabeling_inl]
+      exact hlabel
+
+/-- **Conditional representative transport for the canonical labeled
+coproduct.**
+
+The strict multi-layer premise is essential, and the full cluster-data
+preservation structure remains an explicit, unconstructed premise. -/
+theorem isFRepresentative_withAtomFreeFreshLine_of_atomFreeSummandPreservesClusterData
+    (parameters : MoleculeData.Definition320Parameters)
+    (M : LabeledMolecule)
+    (hlt : M.data.layers.bounds.ellLo < M.data.layers.bounds.ellHi)
+    (hagrees : M.data.AtomFreeSummandPreservesClusterData M.wellFormed
+      M.withAtomFreeFreshLine.wellFormed)
+    (hM : MoleculeData.IsFRepresentative parameters M) :
+    MoleculeData.IsFRepresentative parameters M.withAtomFreeFreshLine := by
+  exact MoleculeData.isFRepresentative_withAtomFreeLine_of_atomFreeSummandPreservesClusterData
+    parameters M M.withAtomFreeFreshLine.wellFormed
+      M.withAtomFreeFreshLine.labels hlt hagrees hM
+
+end LabeledMolecule
 
 end Boltzmann.Molecule
