@@ -23714,3 +23714,80 @@ infinite, and the two `F` predicates remain unbridged.  `MainEstimateContext`
 is refuted as soon as one admissible `F` representative with a nonempty root
 carrier exists, and no such representative is exhibited here; everything over
 it stays vacuous, and Proposition 7.2 is not claimed.
+
+## Conditional infinitude inside one fixed regular-F root fibre
+
+### Proved
+
+The canonical fresh-labeled atom-free coproduct is now iterated.  At stage
+`n`, its line count is exactly the source line count plus `n`, its complete
+layer bounds are unchanged, and its literal root-label finset is exactly the
+source finset.  The finite-stage representative theorem exposes only the
+cluster-preservation witnesses at earlier stages.  The all-stage theorem
+packages their exact dependency as
+`IteratedAtomFreeSummandPreservesClusterData`; this proposition is a visible
+premise and is not constructed.
+
+The quotient-class distinctness proof uses a structural invariant rather than
+fresh non-root label names.  An explicit theorem derives equality of line
+counts from a Definition-3.3 `LabeledMoleculeEquivalent` witness through the
+actual `dataIso.incidenceIso.lineEquiv`.  Since the iterated counts are
+`base + n`, equality of quotient classes forces equality of the natural-number
+indices.
+
+Every iterated class lies over the same literal root-label finset.  The older
+`Definition320FFiber` presentation and the generic `Definition320RootFiber`
+presentation used by the corrected Proposition-3.25 boundary are connected
+by a fieldwise explicit equivalence with separately defined forward and
+inverse maps.  Mapping the injective sequence through this bridge proves,
+under the stagewise cluster premise, that both presentations and the exact
+`Proposition325FRootFiber` are infinite.
+
+Consequently a `FiniteEnumeration` of that selected fiber is impossible under
+the same hypotheses.  At a positive Proposition-3.25 layer, a final theorem
+conditionally contradicts
+`Proposition325ExactRootFiberClassEnumerations`.  It retains the separate
+literal premise
+`rootLabelSet M subset paperParticleLabelSet (A ell)` required to select the
+equation-(3.17) index; no carrier-membership fact is inferred from a count.
+
+The exact source map is Definition 3.1(2) on printed pages 25--26 for the
+particle-line carrier; Definition 3.3 on printed page 26 for equivalence and
+root labels; Definition 3.6(2) on printed page 27 for the particle-line count
+`|M|_p`; Definitions 3.18--3.20 on printed pages 31--32; and equation (3.17),
+including the fixed condition `r(M) = H`, on printed page 34.
+
+### Scope and remaining obstruction
+
+This is a conditional fixed-root obstruction, not an unconditional decision
+of the candidate obstruction.  No witness of
+`AtomFreeSummandPreservesClusterData` is
+constructed at even one stage, and no regular-`F` representative is
+constructed.  Therefore no fixed root fiber is proved unconditionally
+infinite, no finite-fiber assertion from the paper is refuted, and Proposition
+3.25 is not contradicted.
+
+The strict multi-layer hypothesis remains essential.  On a singleton physical
+layer interval the added empty line occurs in that layer without crossing it
+or meeting an atom, so Definition 3.20(1b) fails.  The result does not cover
+that case, bridge the two unrelated `F` predicates elsewhere in the library,
+construct a class integral realization, or prove Proposition 5.18,
+Proposition 7.2, any rate, or Theorem 1.
+
+The remaining mathematical frontier is the construction of
+`AtomFreeSummandPreservesClusterData`.  The oriented maximal-ov-segment map,
+canonical oriented C-skeleton edge equality, and both directions of the
+global C-skeleton-bond correspondence have strict ignored-scratch prototypes.
+Layer C-skeleton bonds, the layer multigraph isomorphism, component quotients,
+and the four cluster fields still require production proofs.
+
+The source
+`Boltzmann/Molecule/Definition320AtomFreeFixedRootFiberObstruction.lean`
+is frozen at SHA-256
+`a5b215dd1c4982120369e0251e2dcbfdc1d5f9c47824540515e94867bedcf386`
+(361 lines, 15818 bytes, two lexical direct imports, twenty-two public
+declarations, no private declarations).  The strict source check, focused
+8,701-job build, independent import/signature audit, and exact public axiom
+audit pass; every public declaration uses only `propext`,
+`Classical.choice`, and `Quot.sound`.  All twenty-two declarations enter both
+registries exactly once in source order.

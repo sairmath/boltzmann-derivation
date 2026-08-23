@@ -6579,6 +6579,40 @@ projects 9,452 build jobs, 796 umbrella modules, 797 trust files, a
 declarations, English 16, and links 16 files/11 local links.  These counts are
 pending until the root-owned staged full verification.
 
+### Conditional atom-free obstruction inside one fixed regular-F fiber
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Definition 3.1(2), printed pages 25--26; Definition 3.3, printed page 26; Definition 3.6(2), printed page 27; Definitions 3.18--3.20, printed pages 31--32 | `Boltzmann.Molecule.LabeledMolecule.withAtomFreeFreshLines`, `Boltzmann.Molecule.LabeledMolecule.withAtomFreeFreshLines_lineCount`, `Boltzmann.Molecule.LabeledMolecule.withAtomFreeFreshLines_bounds`, `Boltzmann.Molecule.LabeledMolecule.withAtomFreeFreshLines_rootLabelSet` | Iterates the canonical atom-free non-root coproduct and proves the exact identities `lineCount = source + n`, unchanged layer bounds, and unchanged literal root-label finset.  The implementation count is explicitly mapped to the paper's number `|M|_p` of particle lines. |
+| Definition 3.20, printed pages 31--32 | `Boltzmann.Molecule.LabeledMolecule.IteratedAtomFreeSummandPreservesClusterData`, `Boltzmann.Molecule.LabeledMolecule.isFRepresentative_withAtomFreeFreshLines_of_atomFreeSummandPreservesClusterDataUpTo`, `Boltzmann.Molecule.LabeledMolecule.isFRepresentative_withAtomFreeFreshLines_of_iteratedAtomFreeSummandPreservesClusterData` | Names the still-unconstructed stagewise cluster premise.  A finite stage uses only the preceding witnesses; an all-stage witness transports the complete regular-`F` representative predicate through every iteration. |
+| Definition 3.1(2), printed pages 25--26; Definition 3.3, printed page 26; Definition 3.6(2), printed page 27 | `Boltzmann.Molecule.lineCount_eq_of_labeledMoleculeEquivalent`, `Boltzmann.Molecule.LabeledMolecule.iteratedAtomFreeFClass_injective` | Uses the explicit particle-line carrier equivalence inside `LabeledMoleculeIso` to prove that Definition-3.3 equivalent representatives have equal `|M|_p`.  The strictly increasing count then distinguishes the iterated quotient classes; non-root label names are not used for distinctness. |
+| Definition 3.3, printed page 26; equation (3.17), printed page 34 | `Boltzmann.Molecule.definition320FFiberEquivDefinition320RootFiber`, `Boltzmann.Molecule.LabeledMolecule.definition320FFiber_infinite_of_iteratedAtomFreeSummandPreservesClusterData`, `Boltzmann.Molecule.LabeledMolecule.definition320RootFiber_infinite_of_iteratedAtomFreeSummandPreservesClusterData`, `Boltzmann.Molecule.LabeledMolecule.proposition325FRootFiber_infinite_of_iteratedAtomFreeSummandPreservesClusterData` | Gives a fieldwise explicit equivalence between the two library presentations of the fixed regular-`F` fiber, maps the injective sequence across it, and conditionally proves infinitude on both the older carrier and the corrected Proposition-3.25 carrier. |
+| Equation (3.17), printed page 34 | `Boltzmann.Molecule.LabeledMolecule.no_finiteEnumeration_definition320RootFiber_of_iteratedAtomFreeSummandPreservesClusterData`, `Boltzmann.Molecule.LabeledMolecule.not_proposition325ExactRootFiberClassEnumerations_of_iteratedAtomFreeSummandPreservesClusterData` | Conditionally rules out a finite enumeration of the selected regular-`F` fiber.  The package-level theorem retains the separate literal premise that the source root finset is contained in `[A_ell]`; it is not inferred from a cardinality bound. |
+
+Every infinitude and non-enumerability conclusion above assumes an existing
+regular-`F` representative, a strict multi-layer interval, and one explicit
+`AtomFreeSummandPreservesClusterData` witness at every iteration.  The module
+constructs none of those cluster witnesses.  Thus it exposes the exact
+conditional fixed-root obstruction but does not decide whether it is
+inhabited, prove a fixed-root fiber unconditionally infinite, refute the
+paper's Proposition 3.25, or prove any formula, integral realization,
+estimate, Proposition 5.18 result, rate, or Theorem 1 result.
+
+The strict interval hypothesis cannot be dropped for this construction.  On
+a singleton layer interval the newly adjoined empty line occurs in the only
+physical layer but neither crosses it nor meets an atom, so Definition
+3.20(1b) fails.  The corrected package-level obstruction also requires the
+literal subset condition on root labels because equation (3.17) indexes only
+`H subset [A_ell]`.
+
+The source
+`Boltzmann/Molecule/Definition320AtomFreeFixedRootFiberObstruction.lean`
+has SHA-256
+`a5b215dd1c4982120369e0251e2dcbfdc1d5f9c47824540515e94867bedcf386`,
+361 lines and 15818 bytes, two direct imports in lexical order, twenty-two
+public declarations, and no private declarations.  All public declarations
+enter both registries exactly once in source order.
+
 ### Exact Proposition-3.25 fixed-root-fiber formulas
 
 | Paper source | Lean declarations | Exact status |
