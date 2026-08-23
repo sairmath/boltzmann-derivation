@@ -11,16 +11,15 @@ clause by clause, with the original molecule.  `DisjointUnion` carries the
 well-formedness certificates across but proves nothing about layers, layer
 components or layer clusters, so those comparisons have to be built.
 
-This module starts them.  It identifies the atoms of a layer of the coproduct
-with those of the original molecule, and lifts that identification to the
-subtype the bond components are a quotient of.
+This module transports the atom, line, component, connection and initial-link
+data needed by Definition 3.20.  Clauses (1b) and (1d) survive the coproduct
+without any cluster hypothesis.  Clause (1a) survives only after explicitly
+supplying `AtomFreeSummandPreservesClusterData` below.
 
-Transported here: the atoms, the bond adjacency, the bond connectivity inside
-a layer, the layer components, the collisions of a layer, the crossing lines,
-and membership of a maximal ov-segment.
-
-Not transported: the layer `C`-skeleton bonds, the layer clusters and their
-numbers.  No Definition-3.20 clause is established.
+Not transported: the orientation of maximal ov-segments, the layer
+`C`-skeleton bonds, the layer clusters or their numerical invariants.  The
+cluster-preservation structure is an assumption rather than a constructed
+bridge; clause (1c) and the full representative predicate are not established.
 
 The edge carrier is genuinely different -- the summand contributes one edge --
 so segment statements are phrased for edges named by the molecule rather than
@@ -1038,6 +1037,56 @@ structure AtomFreeSummandPreservesClusterData (h : M.WellFormed)
     ∀ layer : AtomLayer M.layers.bounds,
       M.LayerClusterGraphIsForest h layer →
         M.withAtomFreeLine.LayerClusterGraphIsForest hunion layer
+
+/-! ## Clause (1a), conditional on the assumed cluster data -/
+
+/-- **Clause (1a) survives adjoining the atom-free summand, conditional on
+the explicitly supplied cluster-data bridge.**
+
+The crossing-line count is transported by the injective line naming.  The
+three cluster bounds use the corresponding fields of
+`AtomFreeSummandPreservesClusterData`; this theorem does not construct that
+assumption or any oriented segment, `C`-skeleton bond or layer cluster. -/
+theorem definition320ClauseAAt_withAtomFreeLine
+    (parameters : Definition320Parameters)
+    (h : M.WellFormed) (hunion : M.withAtomFreeLine.WellFormed)
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
+    (hagrees : M.AtomFreeSummandPreservesClusterData h hunion)
+    (layer : AtomLayer M.layers.bounds)
+    (hclause : Definition320ClauseAAt parameters M h layer) :
+    Definition320ClauseAAt parameters M.withAtomFreeLine hunion layer := by
+  classical
+  rcases hclause with ⟨hcrossing, hcomponents, hclusters⟩
+  constructor
+  · calc
+      (M.withAtomFreeLine.layers.linesCrossingAt layer).card =
+          ((M.layers.linesCrossingAt layer).image
+            (inlLine M.incidence
+              (emptyLineData M.layers.bounds).incidence)).card :=
+        congrArg Finset.card (linesCrossingAt_withAtomFreeLine M hlt layer)
+      _ = (M.layers.linesCrossingAt layer).card :=
+        Finset.card_image_of_injective _
+          (inlLine M.incidence
+            (emptyLineData M.layers.bounds).incidence).injective
+      _ ≤ parameters.particleCap layer.1 := hcrossing
+  constructor
+  · intro component
+    let source := (layerComponentEquiv M layer).symm component
+    have heq := hagrees.componentClusterNumber layer source
+    have hbound := hcomponents source
+    rw [(layerComponentEquiv M layer).apply_symm_apply] at heq
+    rw [heq]
+    exact hbound
+  · intro cluster
+    obtain ⟨particleSource, hparticle⟩ :=
+      hagrees.clusterParticleNumber layer cluster
+    obtain ⟨recollisionSource, hrecollision⟩ :=
+      hagrees.clusterRecollisionNumber layer cluster
+    constructor
+    · rw [hparticle]
+      exact (hclusters particleSource).1
+    · rw [hrecollision]
+      exact (hclusters recollisionSource).2
 
 end MoleculeData
 
