@@ -2325,3 +2325,47 @@ links 16 files/11 local links.  Pending static projections are 9,485 build
 jobs, 829 umbrella modules, 830 trust files, an 829-module/1,744-edge DAG,
 5,240 axiom declarations, 7,393 blueprint declarations, English 16, and
 links 16 files/11 local links.
+
+## 17. Conditional fixed-root atom-free obstruction
+
+The recovered CYCLE 180 work and the subsequent clause-(1a), clause-(1c), and
+conditional full-representative checkpoints are committed locally through
+`1fdc9c2fab8a143ddb503c2a10955c41d727e64b`.  The concrete
+`withAtomFreeFreshLine` construction preserves old labels and the literal
+root-label finset, gives the added line a fresh non-root label, and transports
+the full Definition-3.20 regular-`F` predicate only under the explicit
+`AtomFreeSummandPreservesClusterData` premise and a strict multi-layer
+interval.
+
+`Definition320AtomFreeFixedRootFiberObstruction.lean` iterates that conditional
+construction.  Its structural quotient separator is the exact particle-line
+count: stage `n` has count `base + n`, and a Definition-3.3 equivalence yields
+an explicit equivalence of line carriers and hence equal counts.  Root labels
+stay literally fixed.  A fieldwise explicit equivalence connects the older
+`Definition320FFiber` representation to the generic `Definition320RootFiber`
+used by the corrected Proposition-3.25 package.
+
+Under an existing regular-`F` representative, the strict layer interval, and
+one cluster-preservation witness at every stage, the selected corrected
+regular-`F` root fiber is infinite.  With the separate literal premise
+`rootLabelSet subset [A_ell]`, the exact root-fiber enumeration package is
+therefore conditionally impossible.  The root bound is not derived from a
+cardinality identity, and the result needs no nonempty-root premise.
+
+This does not unconditionally decide the candidate obstruction.  No
+`AtomFreeSummandPreservesClusterData` witness and no regular-`F`
+representative are constructed.  The strongest next production slice is the
+already strict-prototyped orientation bridge: map ordered maximal ov-segments
+edgewise into the coproduct, preserve first/last edges and maximality, prove
+the canonical oriented C-skeleton edge equality, and package the global
+C-skeleton-bond equivalence.  After that, transport layer C-skeleton bonds,
+build the exact layer multigraph isomorphism, transport component quotients
+and the four cluster fields, and finally construct the formerly assumed
+cluster-preservation record.
+
+The CYCLE 184 source is frozen at SHA-256
+`a5b215dd1c4982120369e0251e2dcbfdc1d5f9c47824540515e94867bedcf386`
+(361 lines, 15818 bytes, two lexical direct imports, twenty-two public
+declarations, no private declarations).  Every public declaration is
+registered exactly once in source order and has axiom closure exactly
+`[propext, Classical.choice, Quot.sound]`.
