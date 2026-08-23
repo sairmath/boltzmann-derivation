@@ -21,12 +21,13 @@ bottom-initial-link half of (1c) is transported constructively.
 The module also gives the extra non-root line a canonical fresh label while
 preserving every source label and the literal root-label set.
 
-Not transported: the orientation of maximal ov-segments, the layer
-`C`-skeleton bonds, the layer clusters or their numerical invariants.  The
-cluster-preservation structure is an assumption rather than a constructed
-bridge.  Full representative transport is assembled below only under that
-explicit assumption and the strict multi-layer condition; no witness of the
-assumption or of the representative predicate is constructed.
+The cluster bridge is factored into downstream modules to avoid an import
+cycle.  `DisjointUnionAtomFreeSummandCSkeleton` transports ordered maximal
+ov-segments and literal C-skeleton bonds, while
+`DisjointUnionAtomFreeSummandLayerClusters` transports the layer multigraphs,
+cluster quotients, and their three numerical invariants.  This foundational
+module states the complete interface below and assembles representative
+transport from an explicit witness and the strict multi-layer condition.
 
 The edge carrier is genuinely different -- the summand contributes one edge --
 so segment statements are phrased for edges named by the molecule rather than
@@ -996,34 +997,31 @@ theorem definition320ClauseDAt_withAtomFreeLine (h : M.WellFormed)
     exact Eq.mpr (if_neg hbottom') ⟨previous,
       definition320ClauseDAbove_withAtomFreeLine M hlt layer previous habove⟩
 
-/-! ## The cluster data left as an assumption
+/-! ## Interface for the cluster data
 
 Definition 3.20's clause (1a) also bounds the cluster numbers of a layer, and
-clause (1c) asks the layer cluster graph to be a forest.  Both are stated for
-the layer `C`-skeleton multigraph, whose edges are the layer's `C`-skeleton
-bonds, and those are maximal ov-segments together with an orientation.  The
-orientation is not transported across the coproduct anywhere in this
-development, so the cluster quantities are not known to agree on the two
-sides.
+clause (1c) asks the auxiliary cluster graph of every layer to be a forest.
+The structure below records exactly the four facts needed by the clause
+transport theorems in this foundational dependency layer.
 
-They are therefore assumed, explicitly, by the structure below.  This is a
-gap made visible, not a gap closed: nothing here proves any of these fields,
-and a molecule satisfying them is not exhibited. -/
+Downstream modules construct the ordered C-skeleton and layer-cluster
+representation bridges.  In particular, the component cluster count,
+cluster particle number, and cluster recollision number are proved there by
+explicit equivalences.  The remaining forest field requires the separate
+auxiliary-cluster-graph bridge. -/
 
-/-- **Assumed agreement of the cluster data across the atom-free coproduct.**
-
-Every field is an assumption.  See the section comment for why: the layer
-`C`-skeleton bonds carry an orientation that is not transported here. -/
+/-- Cluster data required to transport Definition 3.20 across the atom-free
+coproduct.  Each field retains the paper's layer and cluster dependencies. -/
 structure AtomFreeSummandPreservesClusterData (h : M.WellFormed)
     (hunion : M.withAtomFreeLine.WellFormed) : Prop where
-  /-- Assumed: a layer's component cluster numbers agree, component by
+  /-- A layer's component cluster numbers agree, component by
   component, under the transported component naming. -/
   componentClusterNumber :
     ∀ (layer : AtomLayer M.layers.bounds) (component : M.LayerComponent layer),
       M.withAtomFreeLine.layerComponentClusterNumber hunion layer
           (layerComponentEquiv M layer component) =
         M.layerComponentClusterNumber h layer component
-  /-- Assumed: every cluster of a layer of the coproduct has a particle
+  /-- Every cluster of a layer of the coproduct has a particle
   number bounded by one of the molecule's. -/
   clusterParticleNumber :
     ∀ (layer : AtomLayer M.layers.bounds)
@@ -1031,7 +1029,7 @@ structure AtomFreeSummandPreservesClusterData (h : M.WellFormed)
       ∃ source : M.LayerCluster h layer,
         M.withAtomFreeLine.layerClusterParticleNumber hunion layer cluster =
           M.layerClusterParticleNumber h layer source
-  /-- Assumed: every cluster of a layer of the coproduct has the recollision
+  /-- Every cluster of a layer of the coproduct has the recollision
   number of one of the molecule's. -/
   clusterRecollisionNumber :
     ∀ (layer : AtomLayer M.layers.bounds)
@@ -1039,22 +1037,22 @@ structure AtomFreeSummandPreservesClusterData (h : M.WellFormed)
       ∃ source : M.LayerCluster h layer,
         M.withAtomFreeLine.layerClusterRecollisionNumber hunion layer cluster =
           M.layerClusterRecollisionNumber h layer source
-  /-- Assumed: the layer cluster graphs of the coproduct are forests when the
+  /-- The layer cluster graphs of the coproduct are forests when the
   molecule's are. -/
   clusterGraphIsForest :
     ∀ layer : AtomLayer M.layers.bounds,
       M.LayerClusterGraphIsForest h layer →
         M.withAtomFreeLine.LayerClusterGraphIsForest hunion layer
 
-/-! ## Clause (1a), conditional on the assumed cluster data -/
+/-! ## Clause (1a), conditional on the cluster-data interface -/
 
 /-- **Clause (1a) survives adjoining the atom-free summand, conditional on
 the explicitly supplied cluster-data bridge.**
 
 The crossing-line count is transported by the injective line naming.  The
 three cluster bounds use the corresponding fields of
-`AtomFreeSummandPreservesClusterData`; this theorem does not construct that
-assumption or any oriented segment, `C`-skeleton bond or layer cluster. -/
+`AtomFreeSummandPreservesClusterData`; this theorem consumes the complete
+interface witness rather than constructing it at this dependency level. -/
 theorem definition320ClauseAAt_withAtomFreeLine
     (parameters : Definition320Parameters)
     (h : M.WellFormed) (hunion : M.withAtomFreeLine.WellFormed)
@@ -1096,7 +1094,7 @@ theorem definition320ClauseAAt_withAtomFreeLine
     · rw [hrecollision]
       exact (hclusters recollisionSource).2
 
-/-! ## Clause (1c), conditional on the assumed layer-cluster data -/
+/-! ## Clause (1c), conditional on the layer-cluster data -/
 
 /-- Bottom-layer occurring lines are carried exactly by the left line naming. -/
 private def bottomLayerLineMap_withAtomFreeLine
@@ -1268,8 +1266,8 @@ theorem definition320ClauseC_withAtomFreeLine
 The target labeling is arbitrary because `IsFRepresentative` does not inspect
 physical labels.  The theorem nevertheless keeps the exact target molecule,
 bounds, four layer quantifiers and all source parameters.  Its name records
-that `AtomFreeSummandPreservesClusterData` is an explicit, unconstructed
-premise.  The strict layer-width premise is essential: in a singleton layer
+that `AtomFreeSummandPreservesClusterData` is an explicit premise at this
+dependency level.  The strict layer-width premise is essential: in a singleton layer
 the new line occurs without crossing or meeting an atom, so clause (1b) would
 not transport. -/
 theorem isFRepresentative_withAtomFreeLine_of_atomFreeSummandPreservesClusterData
@@ -1437,8 +1435,8 @@ theorem withAtomFreeFreshLine_rootLabelSet (M : LabeledMolecule) :
 /-- **Conditional representative transport for the canonical labeled
 coproduct.**
 
-The strict multi-layer premise is essential, and the full cluster-data
-preservation structure remains an explicit, unconstructed premise. -/
+The strict multi-layer premise is essential, and the complete cluster-data
+preservation witness remains an explicit premise of this theorem. -/
 theorem isFRepresentative_withAtomFreeFreshLine_of_atomFreeSummandPreservesClusterData
     (parameters : MoleculeData.Definition320Parameters)
     (M : LabeledMolecule)

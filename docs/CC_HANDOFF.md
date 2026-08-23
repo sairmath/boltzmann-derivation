@@ -2407,3 +2407,52 @@ The CYCLE 185 source is frozen at SHA-256
 declarations, four private implementation declarations).  All public
 declarations are registered exactly once in source order and have axiom
 closure exactly `[propext, Classical.choice, Quot.sound]`.
+
+## 19. Layer clusters and the three numerical preservation fields
+
+The clean verified predecessor for this checkpoint is
+`da75fd71f6486b8fc4688269c7d1deeaa31b788c`.  CYCLE 186 adds
+`DisjointUnionAtomFreeSummandLayerClusters.lean`, importing only the CYCLE 185
+C-skeleton module.  It exposes the exact source-line injection, transports
+layer O-serial connectivity in both directions, restricts the literal global
+bond equivalence to each layer, and constructs the exact layer C-skeleton
+multigraph isomorphism.
+
+Connected-component quotients are transported by an explicit equivalence
+whose `layerClusterOf` naturality is public.  Corresponding cluster C-atom and
+bond fibers are then equivalent, and their induced bond multigraphs are
+isomorphic.  This proves exact recollision-number equality.  Exact image
+theorems for cluster lines and component-filtered cluster finsets prove the
+particle-number and component-cluster-number equalities.  Thus the three
+numeric fields of `AtomFreeSummandPreservesClusterData` are constructively
+available; the auxiliary-graph forest field is the only remaining field.
+
+The source is frozen at SHA-256
+`0e109353f92245bc19916113995288d449c9c22e77ae1c8111327608b4db6d6f`
+(878 lines, 44407 bytes, one lexical direct import, thirty public declarations,
+two private relation-closure helpers).  Strict source compilation, the focused
+958-job build, and a separate thirty-declaration axiom audit pass.  Every
+public declaration has exact axiom closure `[propext, Classical.choice,
+Quot.sound]`; both private helpers remain absent from the registries.  The
+staged full verification passes all ten gates: 9507 build jobs, 851 umbrella
+modules, 852 trust-audited Lean files, an 851-module/1812-edge internal DAG,
+5712 audited declarations, English 16, documentation links 16 files/11 local
+links, and 7865 blueprint declarations.
+
+The next production slice is the frozen
+`tmp/ClusterAuxiliaryGraphContinuation.lean` lines 1219--1700, slice SHA-256
+`cf86f78d6ab84ec5c92a2a128db3f6bf5c4af50640396d0f87b2e1617c63a63c`.
+Import the CYCLE 186 layer-cluster module, replace every obsolete
+`sourceEdgeName` and `sourceLineName` occurrence by the public source maps,
+and reuse both public injectivity theorems.  The slice gives O-atom and
+layer-O-atom equivalences, branch and joining iff theorems, the exact
+auxiliary-cluster-edge equivalence, selected-endpoint naturality, the
+auxiliary multigraph isomorphism, the forest iff, and finally
+`atomFreeSummandPreservesClusterData_construct`.
+
+After that constructor is committed, specialize the existing conditional
+one-step representative theorem with it, construct the iterated preservation
+witness stage by stage, and remove the cluster-data premise from the
+fixed-root infinitude route.  Keep the existing regular-`F` representative
+and strict multi-layer hypotheses: no representative witness is currently
+known, and no unconditional Proposition-3.25 contradiction may be claimed.

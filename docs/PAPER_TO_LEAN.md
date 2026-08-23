@@ -6644,6 +6644,47 @@ four private implementation declarations).  The public declarations enter
 both registries exactly once in source order; no private helper enters either
 registry.
 
+### Atom-free layer C-skeleton and numerical cluster data
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Definition 3.1(2), printed page 26 | `Boltzmann.Molecule.MoleculeData.sourceLineMap_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.sourceLineMap_withAtomFreeLine_injective` | Names the exact injective left map on particle-line identities.  This map is kept explicit because the coproduct has one additional line and the global line carriers are not equivalent. |
+| Definition 3.10, printed page 28 (Figure 6 on printed page 29) | `Boltzmann.Molecule.MoleculeData.layerOSerialAdjacent_withAtomFreeLine_cases`, `Boltzmann.Molecule.MoleculeData.layerOSerialAdjacent_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.exists_eq_sourceEdgeMap_of_sameLayerOvSegment`, `Boltzmann.Molecule.MoleculeData.sameLayerOvSegment_withAtomFreeLine_iff` | Preserves and reflects layer-restricted serial adjacency and its equivalence closure.  The reverse direction proves that a target edge connected to a named source edge is itself source-named; the atom-free singleton cannot enter through an O-serial step. |
+| Definitions 3.10--3.11, printed pages 28--29 | `Boltzmann.Molecule.MoleculeData.mem_cSkeletonEndpoints_withAtomFreeLine_iff`, `Boltzmann.Molecule.MoleculeData.atomLayer_cAtomEquiv_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.isLayerCSkeletonEdge_withAtomFreeLine_iff`, `Boltzmann.Molecule.MoleculeData.isLayerCSkeletonBond_withAtomFreeLine_iff`, `Boltzmann.Molecule.MoleculeData.layerCSkeletonBondEquiv_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.layerCSkeletonMultigraphIso_withAtomFreeLine` | Restricts the global bond equivalence to a physical layer, transports both literal endpoints, and supplies an edge-identity-preserving isomorphism of the exact finite layer C-skeleton multigraphs. |
+| Definition 3.11, printed page 29 | `Boltzmann.Molecule.MoleculeData.layerClusterEquiv_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.layerClusterEquiv_withAtomFreeLine_layerClusterOf`, `Boltzmann.Molecule.MoleculeData.layerClusterCAtomEquiv_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.layerClusterBondEquiv_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.layerClusterBondMultigraphIso_withAtomFreeLine` | Maps the connected-component quotient of the layer C-skeleton explicitly and transports the C-atom and bond fibers of each corresponding cluster.  Loops, parallel bonds, and edge identities are retained. |
+| Definition 3.13 and Remark 3.14, printed page 29 | `Boltzmann.Molecule.MoleculeData.layerClusterRecollisionNumber_withAtomFreeLine` | Derives exact recollision-number equality from the induced-cluster multigraph isomorphism and its circuit-rank equality. |
+| Definition 3.6(2), printed page 27; Definition 3.20(1a), printed page 31 | `Boltzmann.Molecule.MoleculeData.atomOnLine_withAtomFreeLine_cases`, `Boltzmann.Molecule.MoleculeData.layerClusterLines_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.layerClusterParticleNumber_withAtomFreeLine` | Proves that the target particle-line finset of a corresponding cluster is exactly the injective image of the source finset, then takes cardinalities.  It does not identify this cluster-local carrier with the distinct `p(M_layer)` notation of Definition 3.18. |
+| Definitions 3.11 and 3.20(1a), printed pages 29 and 31 | `Boltzmann.Molecule.MoleculeData.atomBelongsToLayerComponent_withAtomFreeLine_iff`, `Boltzmann.Molecule.MoleculeData.layerClusterMeetsComponent_withAtomFreeLine_iff`, `Boltzmann.Molecule.MoleculeData.layerComponentClusterNumber_withAtomFreeLine` | Preserves and reflects component membership and identifies the filtered finset of clusters meeting each corresponding atom component, giving exact componentwise cluster-count equality. |
+
+The ordered segments, literal bond multigraphs, quotient components, cluster
+fibers, and cluster-line finsets are separate implementation carriers.  Each
+change of carrier is exposed by a named equivalence, multigraph isomorphism,
+or exact finset-image theorem.  No aggregate identity is used to recover a
+termwise or ordered fact.
+
+This module supplies the three numerical facts required by
+`AtomFreeSummandPreservesClusterData`, but it does not transport Definition
+3.11's auxiliary cluster graph or its forest predicate.  Therefore it does
+not yet construct that complete record, remove any premise from a
+Definition-3.20 representative theorem, prove unconditional fixed-root
+infinitude, or prove Proposition 3.25, Proposition 5.18, Proposition 7.2, a
+rate, or Theorem 1.
+
+The source
+`Boltzmann/Molecule/DisjointUnionAtomFreeSummandLayerClusters.lean` is frozen
+at SHA-256
+`0e109353f92245bc19916113995288d449c9c22e77ae1c8111327608b4db6d6f`
+(878 lines, 44407 bytes, one direct import, thirty public declarations, and
+two private closure helpers).  The strict source check, focused 958-job
+build, and exact public axiom audit pass; every public declaration uses only
+`propext`, `Classical.choice`, and `Quot.sound`.  All thirty declarations
+enter both registries exactly once in source order, and neither private
+helper is registered.  The staged full verification passes all ten gates:
+9507 build jobs, 851 umbrella modules, 852 trust-audited Lean files, an
+851-module/1812-edge internal DAG, 5712 audited declarations, 16 English
+documentation files, 16 documentation files with 11 local links, and 7865
+blueprint declarations.
+
 ### Exact Proposition-3.25 fixed-root-fiber formulas
 
 | Paper source | Lean declarations | Exact status |

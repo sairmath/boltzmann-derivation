@@ -23859,3 +23859,85 @@ declarations, four private implementation declarations).  The strict source
 check, focused 957-job build, and exact public axiom audit pass; every public
 declaration uses only `propext`, `Classical.choice`, and `Quot.sound`.  All
 eighteen declarations enter both registries exactly once in source order.
+
+## Layer C-skeleton and numerical cluster transport for the atom-free coproduct
+
+### Proved
+
+The exact source-line injection is now a public representation map with a
+separate injectivity theorem.  A target layer-restricted O-serial adjacency
+is inverted to two source-named edges and a source adjacency, while every
+source adjacency maps forward.  Two private closure lemmas lift these facts
+from one adjacency to the exact `SameLayerOvSegment` equivalence relation.
+In particular, any target edge equivalent to a named source edge is itself
+source-named.
+
+Endpoint membership and retained-C-atom layer names are preserved and
+reflected.  Hence the global C-skeleton-bond equivalence restricts to an
+explicit equivalence of layer bond identities.  Its lower and upper C-atoms
+and subtype endpoints agree literally under the C-atom equivalence, producing
+an edge-identity-preserving finite multigraph isomorphism for the whole layer
+C-skeleton.
+
+The layer multigraph isomorphism induces an explicit equivalence of connected
+component quotients, with a naturality theorem for `layerClusterOf`.  Exact
+subtype equivalences then identify the C-atom and bond fibers of each
+corresponding cluster.  The induced cluster bond multigraphs are isomorphic,
+so their circuit ranks and Definition-3.13 recollision numbers are equal.
+Loops and parallel bond identities are preserved throughout.
+
+Any target line incident to a corresponding cluster atom is proved
+source-named.  The target cluster-line finset is therefore exactly the image
+of the source finset under the injective line map, yielding exact particle
+number equality.  Atom-component membership and the predicate that a cluster
+meets a component are also preserved and reflected.  The filtered target
+cluster finset is the exact image of the filtered source finset, yielding
+componentwise cluster-count equality.  These three conclusions close the
+three numerical fields of `AtomFreeSummandPreservesClusterData` constructively.
+
+Every carrier transition is named: ordered layer connectivity, literal layer
+bond identity, layer multigraph, connected-component quotient, cluster atom
+and bond fibers, cluster-line finset, and component-filtered cluster finset.
+No cardinality equality is used to infer membership, orientation, or a
+termwise fact.
+
+The locked-paper map is Definition 3.10 on printed page 28, with Figure 6 on
+printed page 29; Definitions 3.11 and 3.13 on printed page 29; Definition
+3.6(2) on printed page 27; and Definition 3.20(1a) on printed page 31.  This
+module does not implement the distinct occurrence/crossing and connected-via
+notions of Definitions 3.18--3.19.
+
+### Scope and next frontier
+
+The Definition-3.11 auxiliary cluster graph is not the layer C-skeleton bond
+multigraph proved isomorphic here.  Its edges are layer O-atoms satisfying the
+two-branch cluster-joining predicate.  Its exact edge carrier, selected
+endpoints, multigraph, and forest predicate remain for the next checkpoint.
+Consequently the complete `AtomFreeSummandPreservesClusterData` record is not
+yet constructed and all representative and fixed-root results retain their
+explicit cluster-data premise.
+
+The next frozen slice is
+`tmp/ClusterAuxiliaryGraphContinuation.lean` lines 1219--1700.  It transports
+O-atoms and O-line branches, proves the exact auxiliary-edge predicate iff,
+constructs the auxiliary multigraph isomorphism and forest equivalence, and
+assembles the full record.  Production migration must use the public
+`sourceEdgeMap_withAtomFreeLine` and `sourceLineMap_withAtomFreeLine` APIs.
+
+No regular-`F` representative is constructed here, and this checkpoint proves
+no unconditional fixed-root infinitude, Proposition 3.25, Proposition 5.18,
+Proposition 7.2, rate, or Theorem 1.
+
+The source
+`Boltzmann/Molecule/DisjointUnionAtomFreeSummandLayerClusters.lean` is frozen
+at SHA-256
+`0e109353f92245bc19916113995288d449c9c22e77ae1c8111327608b4db6d6f`
+(878 lines, 44407 bytes, one lexical direct import, thirty public
+declarations, two private closure helpers).  The strict source check, focused
+958-job build, and exact public axiom audit pass; all thirty public
+declarations have axiom closure exactly `[propext, Classical.choice,
+Quot.sound]` and enter both registries once in source order.  The staged full
+verification passes all ten gates: 9507 build jobs, 851 umbrella modules, 852
+trust-audited Lean files, an 851-module/1812-edge internal DAG, 5712 audited
+declarations, English 16, documentation links 16 files/11 local links, and
+7865 blueprint declarations.
