@@ -2752,3 +2752,58 @@ well-defined quotient transport.  The repository still has no induced-layer
 target constructor or global lifespan/incidence gluing operation.  Do not
 claim equation (5.88), any fixed-root enumeration, Proposition 3.25,
 Proposition 5.18, Proposition 7.2, a rate, or Theorem 1.
+
+## 26. Arbitrary-root classes and coherent equation-(5.87) sequences
+
+The clean verified predecessor is `44d6a45`.  CYCLE 193 adds the first fully
+typed representative/class domain for the sequence sum on printed page 57
+and the exact adjacent-end interface described before equation (5.88).
+
+Use `Definition511FAtRoot parameters ell H` for a Definition-5.11 class with
+an arbitrary literal root finset.  Its Icc equivalence is the only registered
+bridge to the old `[s]` quotient.  It preserves `classRootLabelSet` and
+commutes with representative class constructors; do not replace it by a
+definitional identification.
+
+Use `Equation587ExactRegularRepresentativeSequence parameters ell H` for the
+coherent representative-level sequence.  Its `roots` are indexed by
+`[0:ell]`; its `pieces` by `[1:ell]`; every piece uses its absolute
+`(Lambda_k,Gamma)`, has root set `H_k`, and carries the exact conjunction
+`H_{k-1} ⊆ p(M_k)` plus Definition-5.14 descent.  The terminal root equality
+is literal.  Every piece also exposes its coarse Definition-5.11 class.
+
+For adjacent pieces, consume `sequence.interfaceLineEquiv` or
+`sequence.interfaceEndEquiv`.  These are explicit label-preserving
+equivalences from left root lines/top ends to the right pullback
+lines/bottom ends.  They do not insert bonds.  The generic owner/label laws
+must remain visible in any future gluing proof.
+
+`initialLinkLabelSet M` is exactly the labels of all lines satisfying
+`LineHasInitialLink`; its pullback is exactly `linesWithInitialLink M`.
+This formalizes the paper's required `H_0` carrier, but the sequence does not
+assume its roots-at-zero field equals that finset.  Add that equality as a
+separate field before calling a future structure pregluing data.
+
+The representative choice is essential: coarse Definition-3.3 equivalence
+does not preserve all non-root labels, while `H_{k-1}` in `M_k` can be
+non-root.  Do not lift `rootDescends` pointwise to an ordinary product of
+coarse classes without a physical-label-preserving relation or an explicit
+coherent-representative quotient theorem.
+
+Freeze the three owners at
+`5bd430c104e023a1371d04c67c828312127cefab1409f41da6927f581bfc7609`,
+`64637e57d91d642907651b09b56430aaaa93eea72b11bd576b0e690cdf3936a0`,
+and `25e2049da006e09f6a5e89949dc0d18c3799542cb52dcb133f56b4f323c3d165`
+with statistics 111/4651/imports 3/public 8, 292/12207/imports 1/public 22,
+and 334/14367/imports 2/public 27.  All fifty-seven declarations close
+exactly over `[propext, Classical.choice, Quot.sound]`.  Full verification
+passes all ten gates at 9519/863/864/DAG 863-1834/5852/8005/English 16/links
+16-11.  No push was made.
+
+The remaining principal obstruction is a finite tagged carrier pushout which
+identifies only adjacent interface lines, replaces matched top/bottom ends by
+bonds, and reconstructs all incidence, edge-form, lifespan, path,
+well-formedness, and corrected Definition-3.20 clauses.  Equation (5.89)
+must be an explicit tagged/disjoint-carrier equivalence, never an inference
+from a cardinality identity.  No equation (5.88), Proposition 3.25,
+Proposition 5.18, Proposition 7.2, rate, or Theorem 1 is proved here.

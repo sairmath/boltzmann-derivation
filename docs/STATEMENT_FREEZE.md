@@ -11352,3 +11352,139 @@ private declaration).  The clean predecessor is
 and the exact public audit give only `[propext, Classical.choice,
 Quot.sound]`.  Full verification passes all ten gates at
 9516/860/861/DAG 860-1828/5795/7948/English 16/links 16-11.
+
+## Arbitrary-root classes and equation-(5.87) sequence freeze
+
+Freeze the eight arbitrary-root Definition-5.11 declarations in exact source
+and registry order:
+
+```lean
+Boltzmann.HardSphere.definition57ExactFAtRootRepresentativeSetoid
+Boltzmann.HardSphere.Definition511FAtRoot
+Boltzmann.HardSphere.definition511FAtRootClass
+Boltzmann.HardSphere.definition511FAtRootClass_eq_iff
+Boltzmann.HardSphere.classRootLabelSet_definition511FAtRoot
+Boltzmann.HardSphere.definition511FAtRootIccEquiv
+Boltzmann.HardSphere.definition511FAtRootIccEquiv_mk
+Boltzmann.HardSphere.definition511FAtRootIccEquiv_classRootLabelSet
+```
+
+Freeze the twenty-two adjacent-interface and exact-`H_0` declarations next:
+
+```lean
+Boltzmann.Molecule.LineLabeling.rootLineEquivRootLabelSet
+Boltzmann.Molecule.LineLabeling.rootLineEquivRootLabelSet_apply_val
+Boltzmann.Molecule.LineLabeling.adjacentInterfaceLineEquiv
+Boltzmann.Molecule.LineLabeling.adjacentInterfaceLineEquiv_label
+Boltzmann.Molecule.LineLabeling.adjacentInterfaceLineEquiv_symm_label
+Boltzmann.Molecule.RootTopEnd
+Boltzmann.Molecule.LinesLabeledByBottomEnd
+Boltzmann.Molecule.rootLineEquivRootTopEnd
+Boltzmann.Molecule.linesLabeledByEquivBottomEnd
+Boltzmann.Molecule.adjacentInterfaceEndEquiv
+Boltzmann.Molecule.adjacentInterfaceEndEquiv_owner
+Boltzmann.Molecule.adjacentInterfaceEndEquiv_owner_label
+Boltzmann.Molecule.lineHasInitialLink_iff_linksAtLine_nonempty
+Boltzmann.Molecule.linesWithInitialLink
+Boltzmann.Molecule.mem_linesWithInitialLink
+Boltzmann.Molecule.initialLinkLabelSet
+Boltzmann.Molecule.mem_initialLinkLabelSet
+Boltzmann.Molecule.initialLinkLabelSet_subset_labelSet
+Boltzmann.Molecule.linesLabeledBy_initialLinkLabelSet
+Boltzmann.Molecule.initialLinkLabelSet_eq_iff
+Boltzmann.Molecule.definition514RootDescendsIntoLabels_initialLinkLabelSet_iff
+Boltzmann.Molecule.definition514RootDescendsIntoLabels_of_initialLinkLabelSet_eq_iff
+```
+
+Freeze the twenty-seven parameter, index, sequence, and projection
+declarations last:
+
+```lean
+Boltzmann.Molecule.Proposition325Parameters.definition57ParametersAt
+Boltzmann.Molecule.Proposition325Parameters.definition57ParametersAt_Lambda
+Boltzmann.Molecule.Proposition325Parameters.definition57ParametersAt_Gamma
+Boltzmann.HardSphere.equation587AmbientPositiveLayer
+Boltzmann.HardSphere.equation587AmbientPositiveLayer_value
+Boltzmann.HardSphere.equation587TerminalPositiveLayer
+Boltzmann.HardSphere.equation587TerminalPositiveLayer_value
+Boltzmann.HardSphere.equation587AmbientPositiveLayer_terminal
+Boltzmann.HardSphere.equation587CurrentRootIndex
+Boltzmann.HardSphere.equation587CurrentRootIndex_value
+Boltzmann.HardSphere.equation587PreviousRootIndex
+Boltzmann.HardSphere.equation587PreviousRootIndex_value
+Boltzmann.HardSphere.equation587CurrentRootIndex_eq_previousRootIndex_of_succ
+Boltzmann.HardSphere.equation587TerminalRootIndex
+Boltzmann.HardSphere.equation587TerminalRootIndex_value
+Boltzmann.HardSphere.equation587CurrentRootIndex_terminal
+Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence
+Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence.piece_rootLabelSet_eq
+Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence.pieceClass
+Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence.pieceClass_rootLabelSet
+Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence.previousRoot_subset_labelSet
+Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence.interfaceLineEquiv
+Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence.interfaceLineEquiv_label
+Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence.interfaceEndEquiv
+Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence.interfaceEndEquiv_owner_label
+Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence.terminalPiece_rootLabelSet_eq
+Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence.terminalPieceClass_rootLabelSet_eq
+```
+
+Freeze the arbitrary-root quotient literally.  Its representative predicate
+is exactly the C191 Definition-5.7 arbitrary-root predicate and its relation
+is exactly Definition-3.3 equivalence on that subtype.  Every class has
+literal root set H.  The Icc bridge is an explicit `Quotient.congr`
+equivalence, commutes with both representative constructors, and preserves
+`classRootLabelSet`; no cardinality normalization is part of its statement.
+
+Freeze the adjacent interface carriers separately.  A left root line maps
+through its literal label to the unique right line in the C192 pullback.  The
+restricted top-end and bottom-end carriers are connected only through the
+well-formed line/end equivalences and that label bridge.  Both line and owner
+label laws are pointwise; no equality of raw line or end identities across
+two molecules is asserted.
+
+Freeze `initialLinkLabelSet M` as the exact image of the finset of all lines
+satisfying `LineHasInitialLink`.  Its label pullback is exactly that line
+finset.  The substitution theorem requires the literal equality
+`initialLinkLabelSet M = H0`; neither direction may be weakened to a subset.
+
+Freeze the sequence dependencies exactly.  `roots` has carrier
+`CumulantLayerIndex ell`, `pieces` has carrier
+`PositiveCumulantLayerIndex ell`, the local layer embeds as the same absolute
+natural in `[1:L]`, and its Definition-5.7 parameters are exactly
+`(Lambda_k,Gamma)`.  Each piece root is `H_k`; each `rootDescends` field is
+the full C192 conjunction for `H_{k-1}`; and the terminal root finset equals
+the queried H.  Adjacent line/end equivalences use only the proved successor
+index equality, the left root equality, and the right subset projection.
+
+Freeze the representative-level boundary.  Each piece exposes a coarse
+Definition-5.11 class, but non-root labels need not be preserved by
+Definition-3.3 equivalence.  Therefore no ordinary quotient-class product is
+identified with the coherent sequence.  The sequence also has no built-in
+equality between its zero root finset and `initialLinkLabelSet` of the first
+piece.
+
+No coherent sequence quotient, tagged carrier pushout, bond insertion,
+incidence or lifespan reconstruction, equation-(5.89) equivalence, equation
+(5.88), corrected Definition-3.20 representative, fixed-root equivalence,
+enumeration, integral realization, complete Proposition 3.25, Proposition
+5.18, Proposition 7.2, rate, or Theorem 1 is frozen here.
+
+Freeze the three production owners as follows:
+
+```text
+ExactDefinition57AtRootClasses.lean
+  5bd430c104e023a1371d04c67c828312127cefab1409f41da6927f581bfc7609
+  111 lines / 4651 bytes / imports 3 / public 8 / private 0
+Equation588AdjacentInterface.lean
+  64637e57d91d642907651b09b56430aaaa93eea72b11bd576b0e690cdf3936a0
+  292 lines / 12207 bytes / imports 1 / public 22 / private 0
+Equation587ExactRegularRepresentativeSequence.lean
+  25e2049da006e09f6a5e89949dc0d18c3799542cb52dcb133f56b4f323c3d165
+  334 lines / 14367 bytes / imports 2 / public 27 / private 0
+```
+
+The clean predecessor is `44d6a45`.  Strict final-byte compilation and the
+exact fifty-seven-declaration audit give only `[propext, Classical.choice,
+Quot.sound]`.  Full verification passes all ten gates at
+9519/863/864/DAG 863-1834/5852/8005/English 16/links 16-11.
