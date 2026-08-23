@@ -11225,7 +11225,8 @@ fiber equivalence.
 Freeze the nonclaims: the enumeration record is not constructed; no fiber is
 proved finite or unconditionally inhabited.  F-error, T, T-error, and
 truncation-error carriers are not migrated.  No Definition-3.23 integral
-semantics, formula, main context, Definition-5.7 multi-layer bridge, complete
+semantics, formula, main context, equation-(5.88) dependent
+layer-sequence/gluing bridge, complete
 Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1 is
 included.
 
@@ -11239,3 +11240,58 @@ private noncomputable transport helper).  The clean predecessor is
 and the exact public audit give only `[propext, Classical.choice,
 Quot.sound]`.  Full verification passes all ten gates at
 9514/858/859/DAG 858-1825/5768/7921/English 16/links 16-11.
+
+## Arbitrary-root Definition-5.7 and first-layer regular-F bridge freeze
+
+Freeze these twelve public declarations in exact source, print, and registry
+order:
+
+```lean
+Boltzmann.HardSphere.Definition57ExactCommonRepresentativeConditionsAtRoot
+Boltzmann.HardSphere.Definition57ExactIsFRepresentativeAtRoot
+Boltzmann.HardSphere.definition57ExactIsFRepresentativeAtRoot_Icc_iff
+Boltzmann.HardSphere.Definition57ExactFAtRoot
+Boltzmann.HardSphere.definition57ExactFAtRoot_rootLabelSet_eq
+Boltzmann.HardSphere.definition57ExactFAtRootIccEquiv
+Boltzmann.HardSphere.Definition57320ExactFOneLayerParameterAgreement
+Boltzmann.HardSphere.exactIsFRepresentative_to_definition57ExactIsFRepresentativeAtRoot_one
+Boltzmann.HardSphere.exactIsFRepresentative_to_definition57ExactIsFRepresentativeAtOwnRoot_one
+Boltzmann.HardSphere.exactIsFRepresentative_to_definition57ExactIsFRepresentative_one
+Boltzmann.HardSphere.layers_eq_one_of_definition57ExactIsFRepresentativeAtRoot_and_exactIsFRepresentative
+Boltzmann.HardSphere.layers_eq_one_of_definition57ExactIsFRepresentative_and_exactIsFRepresentative
+```
+
+Freeze the arbitrary-root predicate literally.  It differs from the existing
+Definition-5.7 exact regular predicate only by replacing the equation
+`rootLabelSet = Finset.Icc 1 s` with `rootLabelSet = H`.  It preserves
+`1 <= ell`, equal single-layer bounds, every exact component containing a
+root, both exact per-cluster bounds, the exact auxiliary cluster forest, and
+the strict exact component cluster cap.  No fact about the cardinality,
+nonemptiness, containment, or normalized representation of H is included.
+
+Freeze the `[s]` bridge as an explicit identity-on-underlying-molecule
+`Equiv`, not as an unregistered definitional identification.  Freeze the
+first-layer Definition-3.20-to-Definition-5.7 bridge only under the displayed
+layer and cap equalities.  It is one-way and forgetful; it does not add a
+particle cap to Definition 5.7 or infer omitted bottom-link and clause-(1d)
+properties from that predicate.
+
+Freeze the multi-layer obstruction exactly: if the two predicates hold on
+the same labeled molecule, their literal bounds imply `ell = 1` and
+`earlier.ell = 1`.  This rules out a direct same-representative bridge beyond
+the base layer.  It does not rule out, construct, or even state the dependent
+sequence and global gluing equivalence required by equation (5.88).
+
+No induced-layer extraction, cross-layer line equivalence, lifespan gluing,
+quotient equivalence, fixed-root enumeration, integral semantics, formula,
+complete Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or
+Theorem 1 is frozen here.
+
+Freeze the owner at SHA-256
+`14c98b92f7097d018725f6ecc07f0e12929252be494108bcede47f5f42afe8e3`
+(221 lines, 9966 bytes, one direct import, twelve public declarations, no
+private declaration).  The clean predecessor is
+`5041817ba6ade89518f81c5b653e0a82877694c4`.  The parameter-agreement
+structure has empty axiom closure; all other declarations close exactly over
+`[propext, Classical.choice, Quot.sound]`.  Full verification passes all ten
+gates at 9515/859/860/DAG 859-1826/5780/7933/English 16/links 16-11.

@@ -2649,12 +2649,60 @@ verification passes all ten gates at 9514 build jobs, 858 umbrella modules,
 859 trust-audited files, DAG 858/1825, 5768 audited declarations, English 16,
 documentation links 16/11, and 7921 blueprint declarations.
 
-Next, audit and construct the multi-layer Definition-5.7 exact regular-F to
-source-exact Definition-3.20 bridge.  It must transport representatives,
-respect equivalence relations, descend to quotient inverses, preserve
-`classRootLabelSet`, and restrict fieldwise to each fixed root.  A naked
-carrier equivalence does not transport Definition-3.23 integral semantics.
+Next, audit and construct the equation-(5.88) dependent sequence of
+Definition-5.7 exact regular-F layer pieces, its adjacent root-line
+identifications, and its source-exact Definition-3.20 gluing bridge.  Only
+after that construction may one transport equivalence relations, descend to
+quotient inverses, preserve `classRootLabelSet`, and restrict fieldwise to
+each fixed root.  A naked carrier equivalence does not transport
+Definition-3.23 integral semantics.
 Keep F-error, T/T-error, and truncation-error migration as separate later
 checkpoints.  Do not claim any enumeration inhabitant, finiteness, integral
 formula, complete Proposition 3.25, Proposition 5.18, Proposition 7.2, rate,
 or Theorem 1.
+
+## 24. Arbitrary-root Definition-5.7 and first-layer regular-F bridge
+
+The clean verified predecessor is
+`5041817ba6ade89518f81c5b653e0a82877694c4`.  CYCLE 191 corrects the shape of
+the bridge requested after C190 and proves its strongest same-molecule base
+case.
+
+Definition 5.7 is a one-layer predicate.  Equation (5.88) does not identify
+one such molecule with a multi-layer Definition-3.20 molecule; it assembles a
+dependent sequence of one-layer pieces.  Printed page 58 explicitly replaces
+the Definition-5.7 root set `[s]` by the literal `H_ell`.  Use
+`Definition57ExactIsFRepresentativeAtRoot parameters ell H M` for that
+source-exact arbitrary-root predicate.  Do not add `H.card = s`, `H.Nonempty`,
+a subset premise, or a `Fin H.card` normalization.
+
+The representative subtype `Definition57ExactFAtRoot` has an explicit
+identity-on-molecule equivalence to the existing `Definition57ExactF` at
+`H = Finset.Icc 1 s`.  The equivalence is the implementation bridge; do not
+replace it by an unrecorded definitional cast.
+
+`exactIsFRepresentative_to_definition57ExactIsFRepresentativeAtRoot_one`
+is the proved first-layer direction.  Its parameter agreement contains only
+`earlier.ell = 1`, the cluster-cap equality at layer `1`, and the recollision-
+cap equality.  It retains the literal H and all Definition-5.7 exact carrier
+quantifiers while forgetting only conclusions not requested by Definition
+5.7.  The own-root and `[s]` corollaries are registered separately.
+
+The two final theorems prove that simultaneous Definition-5.7 exact and
+corrected Definition-3.20 regular predicates on the same labeled molecule
+force both layer indices to be `1`.  Therefore never propose a direct
+multi-layer predicate iff or identity representative map.  The next genuine
+frontier is an induced-layer extraction type, adjacent crossing/root-line
+identification data, lifespan-compatible gluing, and proofs that the glued
+molecule satisfies all corrected Definition-3.20 clauses.  Quotient and
+fixed-root equivalences come only after that representative construction.
+
+Freeze the production source at SHA-256
+`14c98b92f7097d018725f6ecc07f0e12929252be494108bcede47f5f42afe8e3`
+(221 lines, 9966 bytes, one import, twelve public declarations, no private
+declaration).  The agreement structure has empty axiom closure; the other
+eleven declarations have exact closure `[propext, Classical.choice,
+Quot.sound]`.  All declarations are registered once in source order.  Full
+verification passes all ten gates at 9515 build jobs, 859 umbrella modules,
+860 trust files, DAG 859/1826, 5780 audited declarations, English 16, links
+16/11, and 7933 blueprint declarations.  No push was made.
