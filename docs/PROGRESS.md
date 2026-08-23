@@ -23625,3 +23625,43 @@ unbridged.  `MainEstimateContext` is refuted as soon as one admissible `F`
 representative with a nonempty root carrier exists, and no such representative
 is exhibited here; everything over it stays vacuous, and Proposition 7.2 is not
 claimed.
+
+## Clause (1c) transports under the explicit cluster assumption
+
+### Proved
+
+The complete `Definition320ClauseC` now transports from a molecule to its
+coproduct with the atom-free summand, conditional on the already named
+`AtomFreeSummandPreservesClusterData` assumption.  Its layer-cluster-forest
+conjunct uses exactly the assumption's `clusterGraphIsForest` field.
+
+The bottom initial-link graph is transported constructively rather than
+assumed.  Under the existing strict layer-interval hypothesis, the bottom
+occurring-line carrier is exactly the injective image of the source carrier;
+the new atom-free line does not occur there.  Initial links, the actual
+edge-subtype carrier, and unordered endpoints are all preserved and reflected.
+These equivalences assemble into a carrier-exact finite-undirected-multigraph
+isomorphism, so foresthood follows while retaining link identity, loops, and
+parallel edges.  No additional `ellLo = 1` premise is needed.
+
+This matches Definition 3.20(1c)'s two separate statements on printed page 31:
+every layer's cluster graph is a forest, and the initial-link graph on the
+bottom layer's occurring particle lines is a forest.
+
+### What this cycle did not do
+
+`AtomFreeSummandPreservesClusterData` remains entirely an assumption.  No
+orientation of maximal ov-segments, `C`-skeleton bond, layer cluster, or
+cluster invariant is constructed.  Thus the layer-cluster half of (1c) is
+conditional even though its bottom-graph half is constructive.  The theorem is
+only in the source-to-coproduct direction and does not cover a singleton layer
+interval.  The four transported clauses have not yet been assembled into a
+conditional `IsFRepresentative` theorem, and the candidate obstruction remains
+undecided.
+
+`lineCount` is still unbounded, the other four raw counts are untouched, no
+Definition-3.20 root fibre is proved finite, and the two `F` predicates remain
+unbridged.  `MainEstimateContext` is refuted as soon as one admissible `F`
+representative with a nonempty root carrier exists, and no such representative
+is exhibited here; everything over it stays vacuous, and Proposition 7.2 is not
+claimed.
