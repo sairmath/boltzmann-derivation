@@ -392,6 +392,7 @@ import Boltzmann.Molecule.ODeletionCSkeleton
 import Boltzmann.Molecule.PhysicalLabelIsomorphism
 import Boltzmann.Molecule.RecollisionMultigraph
 import Boltzmann.Molecule.RootDescent
+import Boltzmann.Molecule.RootDescentLabels
 
 #print axioms Boltzmann.HardSphere.postCollision_momentum
 #print axioms Boltzmann.HardSphere.postCollision_energy
@@ -694,6 +695,21 @@ import Boltzmann.Molecule.RootDescent
 #print axioms Boltzmann.Molecule.definition514RootDescendsInto_iff_remark515
 #print axioms Boltzmann.Molecule.definition514RootDescendsInto_at_of_mem
 #print axioms Boltzmann.Molecule.definition514RootDescendsInto_mono
+#print axioms Boltzmann.Molecule.LineLabeling.linesLabeledBy
+#print axioms Boltzmann.Molecule.LineLabeling.mem_linesLabeledBy
+#print axioms Boltzmann.Molecule.LineLabeling.image_linesLabeledBy
+#print axioms Boltzmann.Molecule.LineLabeling.image_linesLabeledBy_of_subset
+#print axioms Boltzmann.Molecule.LineLabeling.linesLabeledBy_mono
+#print axioms Boltzmann.Molecule.LineLabeling.linesLabeledBy_labelSet
+#print axioms Boltzmann.Molecule.LineLabeling.linesLabeledBy_rootLabelSet
+#print axioms Boltzmann.Molecule.LineLabeling.linesLabeledByEquiv
+#print axioms Boltzmann.Molecule.LineLabeling.linesLabeledByEquiv_apply
+#print axioms Boltzmann.Molecule.LineLabeling.linesLabeledByEquiv_symm_label
+#print axioms Boltzmann.Molecule.LineLabeling.card_linesLabeledBy_of_subset
+#print axioms Boltzmann.Molecule.Definition514RootDescendsIntoLabels
+#print axioms Boltzmann.Molecule.definition514RootDescendsIntoLabels_iff
+#print axioms Boltzmann.Molecule.definition514RootDescendsIntoLabels_mono
+#print axioms Boltzmann.Molecule.definition514RootDescendsIntoLabels_rootLabelSet
 #print axioms Boltzmann.Combinatorics.RootedTruncatedPenroseData.selection_isForest
 #print axioms Boltzmann.Combinatorics.RootedTruncatedPenroseData.card_truncatedRootComponentVertices
 #print axioms Boltzmann.Combinatorics.RootedTruncatedPenroseData.disjoint_forbiddenSet

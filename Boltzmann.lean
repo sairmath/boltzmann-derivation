@@ -836,6 +836,7 @@ import Boltzmann.Molecule.Remark513NormalizedOrbit
 import Boltzmann.Molecule.Remark513OrbitAverage
 import Boltzmann.Molecule.Remark513OrbitTransport
 import Boltzmann.Molecule.RootDescent
+import Boltzmann.Molecule.RootDescentLabels
 import Boltzmann.Molecule.Submolecule
 import Boltzmann.Molecule.TopologicalReduction
 import Boltzmann.Molecule.TrajectoryPieceTransport

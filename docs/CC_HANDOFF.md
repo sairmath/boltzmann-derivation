@@ -2706,3 +2706,49 @@ Quot.sound]`.  All declarations are registered once in source order.  Full
 verification passes all ten gates at 9515 build jobs, 859 umbrella modules,
 860 trust files, DAG 859/1826, 5780 audited declarations, English 16, links
 16/11, and 7933 blueprint declarations.  No push was made.
+
+## 25. Literal-label root-descent carrier bridge
+
+The clean verified predecessor is
+`e66f808226f9dd1b6f2989f8039dbb4411a6ea50`.  CYCLE 192 resolves the first
+concrete carrier mismatch in the equation-(5.88) sequence interface.
+
+Definition 5.14 consumes a finset of identities in `M.Line`, whereas the
+paper's `H_{k - 1}` is a literal natural-number label finset with the separate
+premise `H_{k - 1} ⊆ p(M_k)`.  Use
+`M.labels.linesLabeledBy H` for the canonical line pullback and never coerce
+the label finset directly to the raw line carrier.  The exact image is
+`H ∩ M.labels.labelSet`; only under the explicit subset premise does it become
+`H`.
+
+`LineLabeling.linesLabeledByEquiv` is the required implementation bridge
+between the pulled-back line subtype and the literal-label subtype.  It uses
+injectivity of the Definition-3.3 labeling and exposes both forward and
+inverse label equations.  The root specialization proves that pulling back
+`rootLabelSet` gives exactly `rootLines`; do not replace this with a silent
+carrier identification.
+
+Use `Definition514RootDescendsIntoLabels M H` for the label-level paper
+interface.  Its first conjunct is still the printed subset premise and its
+second conjunct is exactly the existing line-level Definition 5.14 on the
+pullback.  This fact alone is not corrected Definition-3.20 clause (1d) for a
+glued molecule.
+
+The source is frozen at SHA-256
+`b81c51c88cab27e4125099904fb153ff9f689d5ef57af331ea80e877745fc833`
+(194 lines, 7949 bytes, two imports, fifteen public declarations, no private
+declaration).  All fifteen declarations have exact axiom closure `[propext,
+Classical.choice, Quot.sound]` and are registered once in source order.  Full
+verification passes all ten gates at 9516 build jobs, 860 umbrella modules,
+861 trust files, DAG 860/1828, 5795 audited declarations, English 16, links
+16/11, and 7948 blueprint declarations.  No push was made.
+
+The next safe frontier is the arbitrary-root Definition-5.11 quotient needed
+for the equation-(5.87) class sum, followed by a representative-aware
+dependent sequence with roots indexed by `[0:ell]` and one-layer pieces by
+`[1:ell]`.  Keep every previous-label subset and root-descent field on its
+chosen representative until a label-preserving isomorphism theorem proves
+well-defined quotient transport.  The repository still has no induced-layer
+target constructor or global lifespan/incidence gluing operation.  Do not
+claim equation (5.88), any fixed-root enumeration, Proposition 3.25,
+Proposition 5.18, Proposition 7.2, a rate, or Theorem 1.

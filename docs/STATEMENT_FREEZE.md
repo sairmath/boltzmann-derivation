@@ -11295,3 +11295,60 @@ private declaration).  The clean predecessor is
 structure has empty axiom closure; all other declarations close exactly over
 `[propext, Classical.choice, Quot.sound]`.  Full verification passes all ten
 gates at 9515/859/860/DAG 859-1826/5780/7933/English 16/links 16-11.
+
+## Literal-label root-descent carrier bridge freeze
+
+Freeze these fifteen public declarations in exact source, print, and registry
+order:
+
+```lean
+Boltzmann.Molecule.LineLabeling.linesLabeledBy
+Boltzmann.Molecule.LineLabeling.mem_linesLabeledBy
+Boltzmann.Molecule.LineLabeling.image_linesLabeledBy
+Boltzmann.Molecule.LineLabeling.image_linesLabeledBy_of_subset
+Boltzmann.Molecule.LineLabeling.linesLabeledBy_mono
+Boltzmann.Molecule.LineLabeling.linesLabeledBy_labelSet
+Boltzmann.Molecule.LineLabeling.linesLabeledBy_rootLabelSet
+Boltzmann.Molecule.LineLabeling.linesLabeledByEquiv
+Boltzmann.Molecule.LineLabeling.linesLabeledByEquiv_apply
+Boltzmann.Molecule.LineLabeling.linesLabeledByEquiv_symm_label
+Boltzmann.Molecule.LineLabeling.card_linesLabeledBy_of_subset
+Boltzmann.Molecule.Definition514RootDescendsIntoLabels
+Boltzmann.Molecule.definition514RootDescendsIntoLabels_iff
+Boltzmann.Molecule.definition514RootDescendsIntoLabels_mono
+Boltzmann.Molecule.definition514RootDescendsIntoLabels_rootLabelSet
+```
+
+Freeze the carrier distinction literally.  Definition 5.14 uses a finset of
+raw line identities; each `H_{k - 1}` below equation (5.88) is a literal
+label finset with a separate `H_{k - 1} ⊆ p(M_k)` premise.  The canonical
+pullback filters the complete raw line finset by label membership.  Its label
+image is `H ∩ labelSet`, becoming exactly H only under the displayed subset
+premise.
+
+Freeze `linesLabeledByEquiv` as the explicit bidirectional representation
+bridge.  Its source is the subtype of pulled-back line identities and its
+target is the subtype of literal labels in H.  Both forward and inverse label
+equations are part of the registered API.  The root-label pullback equality
+must continue to be proved through label injectivity, not definitional
+carrier equality.
+
+Freeze `Definition514RootDescendsIntoLabels` as exactly the conjunction of
+the literal subset premise and line-level Definition 5.14 on the pullback.
+Its monotonicity theorem retains the larger-set subset premise.  The complete
+root-label theorem relies on Definition 5.14's equality alternative and does
+not assert any adjacent-layer gluing conclusion.
+
+No arbitrary-root Definition-5.11 quotient, dependent sequence, induced
+layer, cross-layer equivalence, global gluing, quotient equivalence,
+enumeration, integral realization, equation (5.88), complete Proposition
+3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1 is frozen here.
+
+Freeze `Boltzmann/Molecule/RootDescentLabels.lean` at SHA-256
+`b81c51c88cab27e4125099904fb153ff9f689d5ef57af331ea80e877745fc833`
+(194 lines, 7949 bytes, two direct imports, fifteen public declarations, no
+private declaration).  The clean predecessor is
+`e66f808226f9dd1b6f2989f8039dbb4411a6ea50`.  Strict final-byte compilation
+and the exact public audit give only `[propext, Classical.choice,
+Quot.sound]`.  Full verification passes all ten gates at
+9516/860/861/DAG 860-1828/5795/7948/English 16/links 16-11.
