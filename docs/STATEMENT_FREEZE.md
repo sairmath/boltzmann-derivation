@@ -11594,3 +11594,264 @@ lifespan reconstruction, second equation-(5.89) carrier, equation (5.88),
 corrected Definition-3.20 representative, enumeration, integral realization,
 complete Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or
 Theorem 1 is frozen here.
+
+## Equation-(5.88) coherent freshening, matched-end boundary, and piece-birth freeze
+
+Freeze the three CYCLE-195 production modules as separate statement
+boundaries.  Coherent freshening is conditional on an exact prescribed-label
+kernel, matched-end replacement stops before any actual incidence gluing, and
+the piece-birth equivalence describes the pregluing line pushout rather than
+the line carrier of an already constructed merged molecule.
+
+Freeze `Equation588RequiredTaggedLine sequence` as exactly the tagged lines
+whose old literal label lies in the displayed previous or current root
+finset.  Freeze `Equation588RequiredLabelKernelExact sequence` as the
+pointwise implication that equal labels on two such required lines already
+belong to the generated adjacent-interface relation.  This is not derivable
+from the C193 sequence fields.  Its negation is exactly the existence of a
+required equal-label collision outside that relation.  Such a collision
+conditionally rules out every freshening which preserves all required
+literal labels and has the adjacent relation as its exact equality kernel;
+no realized Definition-5.7 sequence with that collision is frozen.
+
+Under the required-label kernel, freeze `equation588FreshPushoutLabel` as the
+literal label on a required quotient class and as a fresh number above the
+complete old source-label bound on every other class.  Its injectivity is
+pointwise.  Freeze the fresh piece, sequence, tagged-line equivalence,
+interface-step and generated-relation transports, and pregluing package
+literally.  They preserve the underlying molecule data, current root sets,
+previous-root pullbacks and descent, terminal `H`, and the exact `H_0`
+initial-link label equality.  The old and fresh dependent Sigma carriers are
+connected by the registered equivalence, never by definitional equality.
+The conclusion is the full inherited-label kernel for the fresh sequence.
+
+Freeze `Equation588InterfaceOccurrence sequence` as the sigma type of a
+nonterminal adjacent index and a root line of its left piece.  It is not a
+bond carrier.  Freeze the distinct `leftTop` and `rightBottom` roles and
+their exact tagged source edge, end-side, pushout-owner, and literal owner-
+label laws.  Freeze `Equation588InterfaceEndpointsNonempty` as the exact
+eligibility boundary: the two source port fibers total two precisely when
+both ends are nonempty.  Only the eligible subtype is named
+`Equation588EligibleInterfaceBond`.  Its two chosen ports belong to the
+literal source-edge fibers, have the exact top and bottom sides, and form an
+injective role-indexed tagged-port map.
+
+Freeze the empty-middle theorem as an obstruction, not a construction.  If
+an incoming right-bottom role and an outgoing left-top role share one empty
+edge, both naive per-interface candidates are ineligible because the empty
+end has no ports.  The earlier idea that this situation automatically
+requires two distinct bonds is not frozen.  `Equation588CandidateReplacementSlot`
+is only candidate bookkeeping with a finite identity bridge and owner/label
+laws.  It supplies no edge form, no `RawIncidence`, and no empty-run
+compression.
+
+Freeze `Equation589PieceBirthCarrier data` as the tagged disjoint union of
+the raw lines in each literal `p(M_k) \ H_{k-1}` pullback and the separate
+natural-label subtype `H_0`.  The latter is converted to its unique first-
+piece line only by the registered label-pullback bridge.  Freeze the
+predecessor normalizer as following exact adjacent interface equivalences
+toward smaller piece indices until the line reaches its unique birth
+summand.  Coverage and kernel are structural relation statements.
+
+Freeze `equation589PushoutLineEquivPieceBirthCarrier data` as the paper-facing
+equivalence from the exact adjacent-interface line pushout to the piece-birth
+carrier.  Its inverse orientation, quotient-constructor normalizer law,
+retained raw-line laws, initial `H_0` laws, projection laws, and both
+pointwise literal-label laws remain separate declarations.  This is the
+representation-level second carrier identity associated with equation
+(5.89); it is not inferred from cardinality and is not yet a theorem about
+the line carrier of a merged Definition-3.20 molecule.
+
+Freeze all 157 public declarations below, one per line and in the exact
+three-source/registry order:
+
+```lean
+Boltzmann.HardSphere.Equation588RequiredTaggedLine
+Boltzmann.HardSphere.Equation588RequiredLabelKernelExact
+Boltzmann.HardSphere.Equation588RequiredLabelCollisionOutsideInterface
+Boltzmann.HardSphere.equation588RequiredLabelCollisionOutsideInterface_iff_not_kernel
+Boltzmann.HardSphere.equation588RequiredLabelKernelExact_of_literal_preserving_freshening
+Boltzmann.HardSphere.equation588NoLiteralPreservingExactFreshening_of_collision
+Boltzmann.HardSphere.Equation588RequiredPushoutClass
+Boltzmann.HardSphere.equation588TaggedLineLabelBound
+Boltzmann.HardSphere.equation588TaggedLineLabel_le_bound
+Boltzmann.HardSphere.equation588FreshPushoutLabel
+Boltzmann.HardSphere.equation588FreshPushoutLabel_mk_of_required
+Boltzmann.HardSphere.equation588FreshPushoutLabel_mk_of_required_class
+Boltzmann.HardSphere.equation588FreshPushoutLabel_injective
+Boltzmann.HardSphere.equation588RequiredLabelKernelExact_iff_exists_literal_preserving_freshening
+Boltzmann.HardSphere.equation588FreshPushoutLabelEmbedding
+Boltzmann.HardSphere.equation588FreshPieceLabeling
+Boltzmann.HardSphere.equation588FreshPieceLabeling_apply_of_required
+Boltzmann.HardSphere.equation588FreshPieceLabeling_apply_of_required_class
+Boltzmann.HardSphere.equation588TaggedLineLabelBound_lt_freshPieceLabeling_of_not_required_class
+Boltzmann.HardSphere.equation588FreshPieceLabeling_apply_root
+Boltzmann.HardSphere.equation588FreshPieceLabeling_apply_previous
+Boltzmann.HardSphere.equation588FreshPiece
+Boltzmann.HardSphere.equation588FreshPiece_data
+Boltzmann.HardSphere.equation588FreshPiece_label
+Boltzmann.HardSphere.equation588FreshPiece_rootLabelSet_eq
+Boltzmann.HardSphere.equation588FreshPiece_rootLabelSet_eq_current
+Boltzmann.HardSphere.equation588PreviousRootLabel_le_bound
+Boltzmann.HardSphere.equation588FreshPiece_linesLabeledBy_previous_eq
+Boltzmann.HardSphere.equation588FreshPiece_previousRoot_subset_labelSet
+Boltzmann.HardSphere.equation588FreshPiece_isFRepresentativeAtRoot
+Boltzmann.HardSphere.equation588FreshSequence
+Boltzmann.HardSphere.equation588FreshSequence_roots
+Boltzmann.HardSphere.equation588FreshSequence_piece
+Boltzmann.HardSphere.equation588FreshSequence_piece_data
+Boltzmann.HardSphere.equation588FreshSequence_rootDescends
+Boltzmann.HardSphere.equation588FreshSequence_terminalRoot_eq
+Boltzmann.HardSphere.equation588FreshTaggedLineEquiv
+Boltzmann.HardSphere.equation588FreshTaggedLineEquiv_piece
+Boltzmann.HardSphere.equation588FreshTaggedLineEquiv_line
+Boltzmann.HardSphere.equation588FreshSequence_interfaceLineEquiv_val
+Boltzmann.HardSphere.equation588FreshTaggedLineInterfaceStep_iff
+Boltzmann.HardSphere.equation588FreshTaggedLineEqvGen_iff
+Boltzmann.HardSphere.equation588FreshTaggedLineLabel
+Boltzmann.HardSphere.equation588FreshSequence_inheritedLabelKernelExact
+Boltzmann.HardSphere.equation588FreshFirstPiece_initialLinkLabelSet_eq_old
+Boltzmann.HardSphere.equation588FreshFirstPiece_initialLinkLabelSet_eq_H0
+Boltzmann.HardSphere.equation588FreshPregluingData
+Boltzmann.HardSphere.equation588FreshPregluingData_inheritedLabelKernelExact
+Boltzmann.HardSphere.Equation588AdjacentInterfaceIndex
+Boltzmann.HardSphere.equation588AdjacentInterfaceNext
+Boltzmann.HardSphere.equation588AdjacentInterfaceNext_value
+Boltzmann.HardSphere.equation588AdjacentInterface_succ_next
+Boltzmann.HardSphere.Equation588InterfaceOccurrence
+Boltzmann.HardSphere.equation588InterfaceOccurrenceFintype
+Boltzmann.HardSphere.equation588InterfaceOccurrenceEquivIdentity
+Boltzmann.HardSphere.Equation588MatchedEndRoleTag
+Boltzmann.HardSphere.Equation588MatchedEndRole
+Boltzmann.HardSphere.Equation588TaggedEdge
+Boltzmann.HardSphere.Equation588TaggedPort
+Boltzmann.HardSphere.equation588TaggedPortEdge
+Boltzmann.HardSphere.equation588TaggedPortSide
+Boltzmann.HardSphere.equation588InterfaceLeftTopEnd
+Boltzmann.HardSphere.equation588InterfaceRightBottomEnd
+Boltzmann.HardSphere.equation588MatchedEndRoleSource
+Boltzmann.HardSphere.equation588MatchedEndRoleSource_leftTop_isTopEnd
+Boltzmann.HardSphere.equation588MatchedEndRoleSource_rightBottom_isBottomEnd
+Boltzmann.HardSphere.equation588TaggedEdgeOwner
+Boltzmann.HardSphere.equation588TaggedEdgeForm
+Boltzmann.HardSphere.equation588InterfaceOccurrenceOwner
+Boltzmann.HardSphere.equation588MatchedEndRoleSource_leftTop_owner
+Boltzmann.HardSphere.equation588MatchedEndRoleSource_rightBottom_owner
+Boltzmann.HardSphere.equation588MatchedEndRoleSource_owner_label
+Boltzmann.HardSphere.equation588_end_ports_card_eq_one_iff_not_empty
+Boltzmann.HardSphere.equation588_end_ports_card_eq_zero_iff_empty
+Boltzmann.HardSphere.equation588_nonemptyEndForm_of_end_of_not_empty
+Boltzmann.HardSphere.Equation588InterfaceEndpointsNonempty
+Boltzmann.HardSphere.equation588InterfaceSourcePortCount
+Boltzmann.HardSphere.equation588Interface_left_ports_card_eq_one_iff
+Boltzmann.HardSphere.equation588Interface_right_ports_card_eq_one_iff
+Boltzmann.HardSphere.equation588InterfaceSourcePortCount_eq_two_iff
+Boltzmann.HardSphere.equation588Interface_existsUnique_oriented_source_ports
+Boltzmann.HardSphere.equation588Interface_not_endpointsNonempty_of_left_empty
+Boltzmann.HardSphere.equation588Interface_not_endpointsNonempty_of_right_empty
+Boltzmann.HardSphere.equation588_sharedEmptyMiddle_obstructs_candidateSlots
+Boltzmann.HardSphere.Equation588EligibleInterfaceBond
+Boltzmann.HardSphere.equation588EligibleInterfaceLeftPort
+Boltzmann.HardSphere.equation588EligibleInterfaceRightPort
+Boltzmann.HardSphere.equation588EligibleInterfaceLeftPort_spec
+Boltzmann.HardSphere.equation588EligibleInterfaceRightPort_spec
+Boltzmann.HardSphere.equation588EligibleInterfacePortByRole
+Boltzmann.HardSphere.equation588EligibleInterfacePortByRole_edge
+Boltzmann.HardSphere.equation588EligibleInterfacePortByRole_side
+Boltzmann.HardSphere.equation588EligibleInterfacePortByRole_injective
+Boltzmann.HardSphere.equation588EligibleInterfaceBondFintype
+Boltzmann.HardSphere.equation588EligibleInterfaceBondEquivIdentity
+Boltzmann.HardSphere.equation588MatchedTaggedEndEdges
+Boltzmann.HardSphere.equation588_mem_matchedTaggedEndEdges
+Boltzmann.HardSphere.Equation588RetainedTaggedEdge
+Boltzmann.HardSphere.Equation588CandidateReplacementSlot
+Boltzmann.HardSphere.equation588CandidateReplacementSlotFintype
+Boltzmann.HardSphere.equation588CandidateReplacementSlotEquivIdentity
+Boltzmann.HardSphere.equation588InterfaceReplacementSlot
+Boltzmann.HardSphere.equation588InterfaceReplacementSlot_injective
+Boltzmann.HardSphere.equation588CandidateSlotOfMatchedEndRole
+Boltzmann.HardSphere.equation588CandidateSlotOfMatchedEndRole_eq_iff
+Boltzmann.HardSphere.equation588CandidateSlotOfMatchedEndRole_sameInterface
+Boltzmann.HardSphere.equation588CandidateSlotOfMatchedEndRole_ne_of_sharedSource
+Boltzmann.HardSphere.equation588CandidateReplacementSlotOwner
+Boltzmann.HardSphere.equation588CandidateReplacementSlotOwner_fresh
+Boltzmann.HardSphere.equation588CandidateReplacementSlotOwner_fresh_label
+Boltzmann.HardSphere.Equation589PieceBirthSequence
+Boltzmann.HardSphere.Equation589RetainedPieceLine
+Boltzmann.HardSphere.Equation589InitialBoundaryLabel
+Boltzmann.HardSphere.Equation589PieceBirthCarrier
+Boltzmann.HardSphere.equation589PieceBirthCarrierLabel
+Boltzmann.HardSphere.equation589InitialBoundary_subset_firstPieceLabelSet
+Boltzmann.HardSphere.equation589InitialBoundaryLine
+Boltzmann.HardSphere.equation589InitialBoundaryLine_label
+Boltzmann.HardSphere.equation589PieceBirthCarrierTaggedLine
+Boltzmann.HardSphere.equation589PieceBirthCarrierTaggedLine_retained
+Boltzmann.HardSphere.equation589PieceBirthCarrierTaggedLine_initial_layer
+Boltzmann.HardSphere.equation589PieceBirthCarrierTaggedLine_label
+Boltzmann.HardSphere.equation589PieceBirthCarrierToPushoutLine
+Boltzmann.HardSphere.equation589PieceBirthCarrierToPushoutLine_label
+Boltzmann.HardSphere.equation589PieceBirthPreviousPositiveLayer
+Boltzmann.HardSphere.equation589PieceBirthPreviousPositiveLayer_value
+Boltzmann.HardSphere.equation589PieceBirthPreviousPositiveLayer_succ
+Boltzmann.HardSphere.equation589PieceBirthPreviousCurrentRootIndex_eq
+Boltzmann.HardSphere.equation589PieceBirthPredecessorRootLine
+Boltzmann.HardSphere.equation589PieceBirthPredecessorRootLine_label
+Boltzmann.HardSphere.equation589PieceBirthPredecessor_interfaceStep
+Boltzmann.HardSphere.Equation589PieceBirthComponentCoverage
+Boltzmann.HardSphere.Equation589PieceBirthComponentKernel
+Boltzmann.HardSphere.equation589PieceBirthComponentCoverage
+Boltzmann.HardSphere.equation589NormalizeTaggedLineToBirth
+Boltzmann.HardSphere.equation589NormalizeTaggedLineToBirth_retained
+Boltzmann.HardSphere.equation589NormalizeTaggedLineToBirth_initial
+Boltzmann.HardSphere.equation589NormalizeTaggedLineToBirth_canonical
+Boltzmann.HardSphere.equation589NormalizeTaggedLineToBirth_of_previous
+Boltzmann.HardSphere.equation589PieceBirthInterfaceTarget_mem_previousRoot
+Boltzmann.HardSphere.Equation588TaggedLineInterfaceStep.normalizeToBirth_eq
+Boltzmann.HardSphere.equation589TaggedLineEqv_normalizeToBirth_eq
+Boltzmann.HardSphere.equation589PieceBirthComponentKernel
+Boltzmann.HardSphere.equation589NormalizeTaggedLineToBirth_spec
+Boltzmann.HardSphere.equation589PieceBirthCarrierToPushoutLine_injective
+Boltzmann.HardSphere.equation589PieceBirthCarrierToPushoutLine_surjective
+Boltzmann.HardSphere.equation589PieceBirthCarrierEquivPushoutLine
+Boltzmann.HardSphere.equation589PushoutLineEquivPieceBirthCarrier
+Boltzmann.HardSphere.equation589PieceBirthCarrierEquivPushoutLine_apply
+Boltzmann.HardSphere.equation589PieceBirthCarrierEquivPushoutLine_retained
+Boltzmann.HardSphere.equation589PieceBirthCarrierEquivPushoutLine_initial
+Boltzmann.HardSphere.equation589PieceBirthCarrierEquivPushoutLine_label
+Boltzmann.HardSphere.equation589PushoutLineEquivPieceBirthCarrier_projection
+Boltzmann.HardSphere.equation589PushoutLineEquivPieceBirthCarrier_mk
+Boltzmann.HardSphere.equation589PushoutLineEquivPieceBirthCarrier_label
+Boltzmann.HardSphere.equation589PushoutLineEquivPieceBirthCarrier_retained
+Boltzmann.HardSphere.equation589PushoutLineEquivPieceBirthCarrier_initial
+```
+
+Freeze the three production sources as follows:
+
+```text
+Equation588CoherentLabelFreshening.lean
+  903baec650aa86a57aa9d702fa1c63ef4728dbcec32f6620a834be1c5ea93a60
+  1002 lines / 47713 bytes / imports 2 / public 48 / private 0
+Equation588MatchedEndReplacementBoundary.lean
+  c7d97c030095abf741812ee2ac726f0ccb2830ac3696d10c0965e64751a6ad30
+  1057 lines / 48888 bytes / imports 1 / public 62 / private 0
+Equation589PieceBirthDecomposition.lean
+  79629614bc247c1322a48dd17c9e79bac59a6f9abc83444832a8d2eb44dfc038
+  804 lines / 39750 bytes / imports 2 / public 47 / private 0
+```
+
+The clean predecessor is `95683e0`.  `Equation588MatchedEndRoleTag` has
+empty axiom closure; each of the other 156 declarations has exact closure
+`[propext, Classical.choice, Quot.sound]`.  Strict final-byte compilation,
+the exact declaration-order audit, and the trust-zero audit pass.  Full
+verification passes all ten gates at 9525 build jobs, 869 umbrella modules,
+870 trust-audited Lean files, an 869-module/1842-edge internal DAG, 6058
+audited declarations, 8211 blueprint declarations, English 16, and
+documentation links 16 files/11 local links.
+
+No unconditional proof of the required-label kernel, empty-run compression,
+global atom/edge/port carrier, port redirection, `portAtom`, edge form,
+bond orientation, line path, lifespan, layered well-formedness, merged
+`RawIncidence` or molecule, global equation (5.89), equation (5.88),
+corrected Definition-3.20 representative, quotient equivalence, fixed-root
+enumeration, integral realization, complete Proposition 3.25, Proposition
+5.18, Proposition 7.2, rate, or Theorem 1 is frozen here.

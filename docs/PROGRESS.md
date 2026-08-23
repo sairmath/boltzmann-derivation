@@ -24572,3 +24572,135 @@ interface, and prove owner/side laws before attempting the remaining
 `RawIncidence` and lifespan fields.  In parallel, determine whether coherent
 freshening can prove the inherited-label kernel condition without changing
 the literal `H_k` dependencies.
+
+## 2026-08-23 - CYCLE 195: coherent labels, piece births, and matched-end replacement
+
+### Coherent literal-label freshening
+
+The C193 sequence fixes the displayed root-label family and supplies exact
+adjacent line interfaces, but it does not impose global coherence on repeated
+natural labels in different pieces.  The new
+`Equation588RequiredTaggedLine` predicate marks exactly the lines in piece
+`k` whose old labels lie in `H_{k - 1} ∪ H_k`.  For the first piece, the
+pregluing equality identifies `H_0` with precisely the labels of lines
+involved in initial links.
+
+`Equation588RequiredLabelKernelExact` is an explicit additional premise, not
+a consequence of the C193 fields.  It says that two required occurrences
+with the same literal label already lie in one closure of the displayed
+adjacent-interface generators.  The collision predicate gives the exact
+conditional obstruction when this fails: no exact global freshening can both
+retain the two prescribed labels and avoid identifying lines outside the
+interface closure.  This is only a conditional obstruction theorem; the
+library does not claim that an actual Definition-5.7 sequence realizing such
+a collision exists.  Conversely, the required kernel is proved necessary and
+sufficient for a literal-preserving exact freshening, so it is the minimum
+extra interface used by this construction rather than a disguised full
+inherited-label assumption.
+
+Prescribed pushout classes keep their old natural labels.  Every other class
+is assigned a label strictly above a finite supremum of all old tagged-line
+labels, with the finite quotient coordinate separating the fresh values.
+Restricting this embedding to each piece gives an injective Definition-3.3
+labeling.  The
+fresh pieces retain their original molecule data, satisfy the same exact
+Definition-5.7 representative predicates, have exactly the displayed current
+root sets, pull back every previous root set to the same raw lines, and retain
+all label-level root-descent conclusions.  The terminal root set remains the
+queried `H`, and the fresh first piece still has initial-link label set exactly
+`H_0`.
+
+The old and fresh dependent tagged-line Sigma carriers are compared through
+the explicit `equation588FreshTaggedLineEquiv`.  Separate theorems transport
+the raw target of each adjacent line equivalence, each interface generator,
+and the entire generated closure in both directions.  Only after these
+implementation bridges does the fresh sequence obtain the full
+`Equation588InheritedLabelKernelExact`.  No silent equality of dependent
+carriers is used in that conclusion.
+
+### Representation-level second carrier identity in equation (5.89)
+
+The right-hand carrier is formalized literally as
+
+`(Σ k, {line of M_k // label line ∉ H_{k - 1}}) ⊕ {label // label ∈ H_0}`.
+
+Every retained summand keeps its piece tag and raw line identity, while the
+`H_0` summand remains a literal-label subtype until the explicit first-piece
+label pullback maps it into the tagged-line pushout.  A structural
+first-appearance normalizer follows the exact adjacent predecessor interface
+toward strictly smaller piece indices.  Its generator and generated-closure
+invariance prove both component coverage and the unique birth representative
+for every pushout class.  Equal natural labels in unrelated pieces never
+generate an identification.
+
+The resulting forward and inverse equivalences between the piece-birth
+carrier and `Equation588PushoutLine` require no coverage or kernel parameter.
+They expose retained and `H_0` branch laws, the projection of a quotient
+representative to its normal form, the inverse-on-`mk` law, and pointwise
+literal-label preservation in both directions.  This is the exact
+representation-level carrier statement available before a merged molecule
+exists; no cardinality identity is used to manufacture a termwise fact.
+
+### Matched-end roles and the exact eligibility boundary
+
+For every root line of every nonterminal piece, the canonical adjacent
+interface occurrence retains two distinct roles: the lower piece's left top
+end and the upper piece's right bottom end.  Pointwise theorems record the
+source tagged edge, top/bottom status, owner line, and literal owner label.
+Keeping the roles separate is essential because one empty middle edge can
+support role occurrences from two adjacent interfaces without supplying the
+ports required by either naive replacement bond.
+
+`Equation588InterfaceEndpointsNonempty` is exactly equivalent to the two
+source role port fibers having total cardinality two.  Under that predicate,
+the source supplies unique left and right oriented ports, with membership,
+source-edge, side, and role-port injectivity laws.  Only eligible occurrences
+enter `Equation588EligibleInterfaceBond`.  The shared-empty-middle theorem
+proves that both adjacent naive candidates are ineligible; it does not invent
+an empty-run compression.
+
+The candidate replacement-slot carrier retains unmatched tagged source edges
+and one unresolved slot for each interface occurrence.  Its finite identity bridge,
+source-role map, injectivity laws, owner bookkeeping, and fresh owner-label
+law are established.  A fresh slot is not yet an actual edge: no edge form,
+global port redirection, `portAtom`, or `RawIncidence` is supplied.
+
+### Exact scope, freeze, and verification
+
+These modules do not construct the merged incidence, atom or port carriers,
+replacement bonds for empty interface runs, global line paths or lifespans,
+the equation-(5.88) molecule, a corrected Definition-3.20 representative,
+an enumeration, an integral realization, complete Proposition 3.25,
+Proposition 5.18, Proposition 7.2, a rate, or Theorem 1.  In particular, the
+conditional required-label collision is not an actual counterexample, the
+piece-birth equivalence is not a global `p(M)` identity for a molecule which
+has not been built, and an eligible interface name is not a completed bond.
+
+The clean verified predecessor is
+`95683e063d42914f8da70f3c5ea609f9c05e41ab`.  Freeze the three production
+owners as follows:
+
+- `Equation588CoherentLabelFreshening.lean`: SHA-256
+  `903baec650aa86a57aa9d702fa1c63ef4728dbcec32f6620a834be1c5ea93a60`,
+  1002 lines, 47713 bytes, two direct imports, forty-eight public
+  declarations, no private declaration;
+- `Equation589PieceBirthDecomposition.lean`: SHA-256
+  `79629614bc247c1322a48dd17c9e79bac59a6f9abc83444832a8d2eb44dfc038`,
+  804 lines, 39750 bytes, two direct imports, forty-seven public declarations,
+  no private declaration; and
+- `Equation588MatchedEndReplacementBoundary.lean`: SHA-256
+  `c7d97c030095abf741812ee2ac726f0ccb2830ac3696d10c0965e64751a6ad30`,
+  1057 lines, 48888 bytes, one direct import, sixty-two public declarations,
+  no private declaration.
+
+Strict final-byte compilation, forbidden-construct scans, and the exact
+157-declaration local public axiom audits pass; no project axiom appears, and
+all closures stay within `[propext, Classical.choice, Quot.sound]`.
+Full verification passes all ten gates at 9525 build jobs, 869 umbrella
+modules, 870 trust-audited Lean files, an 869-module/1842-edge internal DAG,
+6058 audited declarations, 8211 blueprint declarations, English 16, and
+documentation links 16 files/11 local links.
+
+Next frontier: design an exact empty-run compression or another source-faithful
+replacement construction, then add edge forms and global port/atom maps before
+attempting `RawIncidence`, layer/lifespan reconstruction, or equation (5.88).
