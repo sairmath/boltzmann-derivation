@@ -827,6 +827,7 @@ import Boltzmann.Molecule.Proposition325InitialDensityBridge
 import Boltzmann.Molecule.Proposition325ParameterConstruction
 import Boltzmann.Molecule.Proposition325RepresentationNeutralConsumerView
 import Boltzmann.Molecule.Proposition325RetainedDensityTensorBridge
+import Boltzmann.Molecule.Proposition325SourceExactFRootFiberEnumerationBoundary
 import Boltzmann.Molecule.Recollision
 import Boltzmann.Molecule.RecollisionMultigraph
 import Boltzmann.Molecule.Remark513Normalization

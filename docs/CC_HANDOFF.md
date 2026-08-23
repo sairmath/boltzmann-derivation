@@ -2610,3 +2610,51 @@ directions.  A legacy finite enumeration gives no enumeration of the new
 quotient without such a theorem.  Keep the separate Definition-5.7 F bridge
 open, and do not claim full Proposition 3.25, Proposition 5.18, Proposition
 7.2, a rate, or Theorem 1.
+
+## 23. Source-exact regular-F root-fiber boundary
+
+The clean verified predecessor is
+`b662bb201ce2c472f21b1a36429bb1af9a686f6a`.  CYCLE 190 adds a parallel
+regular-F carrier for equation (3.17) and deliberately leaves every legacy
+carrier unchanged.
+
+Use `Proposition325SourceExactFRootFiber parameters ell H` for the corrected
+`ExactIsFRepresentative` quotient at the literal root finset `H`.  The
+existing `Proposition325FLayerRootIndex` is retained verbatim, so the
+dependency is still every positive `ell` and every `H ⊆ [A_ell]`.
+`ExactDefinition320FRootFiber.mk` inserts a supplied corrected representative
+into its literal root fiber but proves no unconditional inhabitance.
+
+The quotient-specific subtype and generic predicate-indexed root fiber are
+connected by
+`exactDefinition320FRootFiberEquivDefinition320RootFiber`.  This is a
+fieldwise two-way equivalence; do not replace it with definitional equality.
+Legacy enumeration transport is separately conditional on
+`Proposition325LegacyToSourceExactFRootFiberEquivalences`, quantified over
+every `ell, H`.  Only with that entire family can `.toSourceExactF` construct
+the new regular-F enumeration premise.
+
+The theorem
+`not_forall_isFRepresentative_iff_exactIsFRepresentative` uses the strict
+multi-layer C189 witness to rule out pointwise equality of the two predicates.
+It blocks the identity-representative predicate-iff route but does not claim
+that every abstract fiber equivalence is impossible.
+
+The source is frozen at SHA-256
+`602eb681a291378a1f907e5d6644e986c8836df7693c01da08f2b49a4eda8acc`
+(133 lines, 5967 bytes, two imports, eight public declarations, one private
+helper).  All eight declarations have exact axiom closure `[propext,
+Classical.choice, Quot.sound]` and are registered once in source order.  Full
+verification passes all ten gates at 9514 build jobs, 858 umbrella modules,
+859 trust-audited files, DAG 858/1825, 5768 audited declarations, English 16,
+documentation links 16/11, and 7921 blueprint declarations.
+
+Next, audit and construct the multi-layer Definition-5.7 exact regular-F to
+source-exact Definition-3.20 bridge.  It must transport representatives,
+respect equivalence relations, descend to quotient inverses, preserve
+`classRootLabelSet`, and restrict fieldwise to each fixed root.  A naked
+carrier equivalence does not transport Definition-3.23 integral semantics.
+Keep F-error, T/T-error, and truncation-error migration as separate later
+checkpoints.  Do not claim any enumeration inhabitant, finiteness, integral
+formula, complete Proposition 3.25, Proposition 5.18, Proposition 7.2, rate,
+or Theorem 1.

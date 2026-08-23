@@ -9147,6 +9147,38 @@ the legacy predicate.  No equivalence to a corrected exact quotient is
 claimed.  This checkpoint proves no complete Proposition 3.25, Proposition
 5.18, Proposition 7.2, rate, or Theorem 1.
 
+### Source-exact regular-F root fiber in equation (3.17)
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.3, printed p. 26; Definition 3.20(1), printed p. 31; equation (3.17), printed p. 34 | `Boltzmann.Molecule.ExactDefinition320FRootFiber`, `Boltzmann.Molecule.Proposition325SourceExactFRootFiber` | The class is the corrected `ExactDefinition320F` quotient, restricted to the literal equation-(3.17) root finset `H`.  At Proposition-3.25 parameters it keeps the existing dependent query `ell` and `H ⊆ [A_ell]`. |
+| The same fixed-root condition, as an implementation-representation obligation | `Boltzmann.Molecule.exactDefinition320FRootFiberEquivDefinition320RootFiber` | Explicit fieldwise equivalence between the subtype of the named corrected quotient and the generic predicate-indexed root-fiber implementation.  Neither direction uses silent carrier identification. |
+| Conditional representative insertion, not a paper existence assertion | `Boltzmann.Molecule.ExactDefinition320FRootFiber.mk` | A supplied corrected representative enters the fiber over its own literal `rootLabelSet`.  It constructs no representative and proves no unconditional nonemptiness. |
+| Equation (3.17), printed p. 34, as a premise boundary for a finite Lean sum | `Boltzmann.Molecule.Proposition325SourceExactFRootFiberEnumerations` | Records an explicit `FiniteEnumeration` for each dependent query.  The paper states a class sum but does not construct Lean's `Fin card ≃ fiber`; this record is not an inhabitance or finiteness theorem. |
+| Implementation compatibility boundary only | `Boltzmann.Molecule.Proposition325LegacyToSourceExactFRootFiberEquivalences`, `Boltzmann.Molecule.Proposition325ExactRootFiberClassEnumerations.toSourceExactF` | A legacy enumeration is transported only after a fiber equivalence is supplied separately for every `ell, H`.  The enumeration index and cardinal are retained; no equivalence is inferred from matching root labels or aggregate sums. |
+| C189 encoding diagnostic | `Boltzmann.Molecule.not_forall_isFRepresentative_iff_exactIsFRepresentative` | For `1 < ell`, the legacy and corrected representative predicates are not pointwise equivalent.  This excludes the identity-representative predicate-iff bridge, not every conceivable abstract equivalence of particular quotient fibers. |
+
+The boundary is deliberately regular-F only.  Equation (3.16)'s T/T-error
+families, equation (3.18)'s F-error family, and equation (3.20)'s
+truncation-error family are not migrated.  No integral realization or formula
+is transported by a bare carrier equivalence.
+
+Freeze
+`Boltzmann/Molecule/Proposition325SourceExactFRootFiberEnumerationBoundary.lean`
+at SHA-256
+`602eb681a291378a1f907e5d6644e986c8836df7693c01da08f2b49a4eda8acc`
+(133 lines/5967 bytes/imports two/public eight/private one).  The locked-paper
+map also includes Definition 3.23 and the start of Proposition 3.25 on printed
+page 33, equations (3.15)--(3.20) and Remark 3.26 on printed page 34; those
+surrounding formulas delimit the nonclaims rather than enlarge this module's
+carrier.
+
+No legacy quotient is retyped, no legacy/source-exact equivalence is
+constructed, and no Definition-5.7 multi-layer bridge, finite fiber,
+enumeration inhabitant, integral realization, formula, existence package,
+complete Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or
+Theorem 1 is proved.
+
 ### Proposition-7.2 plane-tree counting kernel
 
 | Direct paper source | Lean declaration | Exact status |

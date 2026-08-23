@@ -24200,3 +24200,80 @@ verification passes all ten gates: 9513 build jobs, 857 umbrella modules,
 858 trust-audited Lean files, an 857-module/1823-edge internal DAG, 5760
 audited declarations, English 16, documentation links 16 files/11 local
 links, and 7913 blueprint declarations.
+
+## Source-exact regular-F root fiber for equation (3.17)
+
+### Proved boundary
+
+The regular-`F` carrier used by equation (3.17) now has a parallel source-
+exact API.  `ExactDefinition320FRootFiber` is the subtype of the corrected
+`ExactDefinition320F` quotient whose literal class root-label finset is a
+specified `H : Finset ℕ`.  `Proposition325SourceExactFRootFiber`
+specializes it at every positive cumulant layer without changing the existing
+`H ⊆ [A_ell]` query index.
+
+An explicit fieldwise equivalence connects this quotient-specific subtype to
+the generic `Definition320RootFiber (ExactIsFRepresentative ...) H`
+implementation.  A supplied corrected representative can be inserted into
+the fiber over its literal root-label set; this conditional constructor does
+not prove that any fiber is unconditionally inhabited.
+
+`Proposition325SourceExactFRootFiberEnumerations` records only the regular-F
+enumeration premise needed by equation (3.17).  It constructs neither an
+enumeration nor finiteness.  The existing
+`Proposition325ExactRootFiberClassEnumerations` can yield this new premise
+only after the caller supplies an explicit equivalence between the legacy and
+source-exact fiber for every dependent pair `ell, H`.  The transport keeps the
+same enumeration cardinal and composes its `Fin card` equivalence with that
+supplied carrier equivalence.
+
+On every strict multi-layer interval, the C189 witness proves that legacy
+`IsFRepresentative` and corrected `ExactIsFRepresentative` are not
+pointwise equivalent.  This formally rules out the identity-representative
+predicate-iff route.  It does not assert that no unrelated abstract
+equivalence of two particular fibers could ever be constructed; such an
+equivalence remains the explicit premise of the conditional migration API.
+
+### Scope and next frontier
+
+No existing legacy declaration is retyped.  In particular,
+`Proposition325FRootFiber`,
+`Proposition325ExactRootFiberClassEnumerations`, their integral realizations,
+formulae, main contexts, and the C159--C188 diagnostic infinitude theorems
+retain the legacy predicate.  The name `ExactRootFiber` in that old package
+means exact restriction to a root query, not the corrected representative
+carrier.
+
+This checkpoint covers only the regular-F sum (3.17).  It does not migrate
+the separate T/T-error sum (3.16), F-error sum (3.18), or truncation-error sum
+(3.20).  It supplies no Definition-3.23 integral realization, representation
+invariance for an integral oracle, sum, formula, existence package,
+finiteness, nonemptiness, Proposition 3.25, Proposition 5.18, Proposition
+7.2, analytic rate, or Theorem 1.
+
+The next principal frontier is the missing multi-layer bridge from the
+Definition-5.7 exact regular-F representation to this source-exact
+Definition-3.20 fiber.  Such a bridge must give representative maps,
+respectfulness for Definition-3.3 equivalence, quotient inverses,
+`classRootLabelSet` naturality, and the final fixed-root subtype equivalence.
+The existing Definition-5.7/3.20 bridge covers only the conditional
+single-root, single-layer T case.
+
+### Freeze and verification
+
+The clean verified predecessor is
+`b662bb201ce2c472f21b1a36429bb1af9a686f6a`.  Freeze
+`Boltzmann/Molecule/Proposition325SourceExactFRootFiberEnumerationBoundary.lean`
+at SHA-256
+`602eb681a291378a1f907e5d6644e986c8836df7693c01da08f2b49a4eda8acc`
+(133 lines, 5967 bytes, two direct imports, eight public declarations, one
+private enumeration-transport helper).
+
+Strict final-byte compilation, the forbidden-construct scan, and the exact
+eight-declaration public axiom audit pass.  Every public declaration has
+axiom closure exactly `[propext, Classical.choice, Quot.sound]` and occurs
+once in both registries in source order.  The staged full verification passes
+all ten gates: 9514 build jobs, 858 umbrella modules, 859 trust-audited Lean
+files, an 858-module/1825-edge internal DAG, 5768 audited declarations,
+English 16, documentation links 16 files/11 local links, and 7921 blueprint
+declarations.
