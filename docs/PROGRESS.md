@@ -23941,3 +23941,80 @@ verification passes all ten gates: 9507 build jobs, 851 umbrella modules, 852
 trust-audited Lean files, an 851-module/1812-edge internal DAG, 5712 audited
 declarations, English 16, documentation links 16 files/11 local links, and
 7865 blueprint declarations.
+
+## Auxiliary cluster graph and the complete atom-free cluster-data constructor
+
+### Proved
+
+Deleted O-atoms and O-atoms restricted to one physical layer now have named
+exact equivalences across the atom-free coproduct.  The canonical maximal
+ov-segment owner of a named source edge commutes with the C-skeleton edge map.
+Reaching a retained layer C-endpoint along a named branch is preserved and
+reflected using the previously established canonical-orientation equality and
+same-layer segment equivalence.
+
+Every target `SerialAt` passage through a retained source atom is inverted to
+two uniquely source-named edges and a source serial passage.  Consequently
+every target O-line branch through a corresponding layer O-atom is the exact
+name of one source branch.  The forward and reverse branch iff theorems reuse
+the public source edge and line injections; the extra atom-free line has no
+atom and cannot supply an additional branch.
+
+The theorem for `LayerOAtomJoinsClusters` preserves the full quantifier
+structure.  In the target-to-source direction, every source branch is named
+and passed to the target universal clause.  In the source-to-target direction,
+an arbitrary target branch is first inverted to its unique source branch and
+then passed to the source universal clause.  Thus the statement is not
+weakened to the existence of two selected branches.
+
+The exact auxiliary-edge subtype is transported by an explicit equivalence of
+layer O-atoms.  Its chosen unordered endpoint pair is proved to be the
+`Sym2.map` image of the source pair.  This produces an exact finite multigraph
+isomorphism with the layer-cluster equivalence on vertices and the O-atom
+equivalence on edges.  Parallel joining O-atoms, loops, and literal edge
+identities are retained.  Foresthood is equivalent in both directions.
+
+The final theorem constructs
+`AtomFreeSummandPreservesClusterData` for arbitrary source and target
+well-formedness proofs.  It fills the component cluster-count equality from
+CYCLE 186; for each target cluster it chooses the explicit inverse cluster
+under `layerClusterEquiv_withAtomFreeLine` and uses the exact particle and
+recollision equalities; and it fills the forest field from the auxiliary
+multigraph isomorphism.  No strict layer interval, representative predicate,
+or additional cluster assumption enters this constructor.
+
+The exact paper map is Definition 3.10 on printed page 28, with Figure 6 on
+printed page 29; Definition 3.11 on printed page 29; and Definition 3.20(1a)
+and (1c) on printed page 31.  The auxiliary cluster graph here is distinct
+from the layer C-skeleton bond graph proved isomorphic in CYCLE 186.
+
+### Consequence and next frontier
+
+The one-step cluster-data premise that conditioned the atom-free
+representative route is now genuinely discharged.  This checkpoint retains
+the earlier conditional theorem as a dependency-level API and does not yet
+register its premise-free specialization.  The next theorem-facing milestone
+is to specialize canonical fresh-line representative transport, construct the
+stagewise `IteratedAtomFreeSummandPreservesClusterData` witness, and expose the
+fixed-root infinitude and non-enumerability conclusions without an explicit
+cluster premise.
+
+Those conclusions must still assume an existing regular-`F` representative
+and a strict multi-layer interval.  No such representative is constructed in
+the library, so this checkpoint is not an inhabited counterexample, does not
+refute Proposition 3.25, and proves no Proposition 5.18, Proposition 7.2,
+rate, or Theorem 1.
+
+The source
+`Boltzmann/Molecule/DisjointUnionAtomFreeSummandAuxiliaryClusters.lean` is
+frozen at SHA-256
+`a6303170bcdfc26d6481f5a11448a62b55bd93bca936e33bbd19e891ba31a2d3`
+(520 lines, 26078 bytes, one lexical direct import, nineteen public
+declarations, no private declarations).  Strict source compilation, the
+focused 959-job build, an independent paper/quantifier/direction audit, and
+the exact nineteen-declaration axiom audit pass.  Every declaration has axiom
+closure exactly `[propext, Classical.choice, Quot.sound]` and is registered
+once in source order.  The staged full verification passes all ten gates:
+9508 build jobs, 852 umbrella modules, 853 trust-audited Lean files, an
+852-module/1813-edge internal DAG, 5731 audited declarations, English 16,
+documentation links 16 files/11 local links, and 7884 blueprint declarations.
