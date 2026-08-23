@@ -23791,3 +23791,71 @@ declarations, no private declarations).  The strict source check, focused
 audit pass; every public declaration uses only `propext`,
 `Classical.choice`, and `Quot.sound`.  All twenty-two declarations enter both
 registries exactly once in source order.
+
+## Ordered C-skeleton orientation and bond equivalence for the atom-free coproduct
+
+### Proved
+
+The source edge carrier now has a named exact left injection into the
+atom-free coproduct, together with its injectivity theorem.  An ordered source
+ov-segment maps edge for edge along that injection.  The mapped list remains
+nonempty and nodup, preserves every `OSerialNext` transition, and has exactly
+the mapped first edge, last edge, and edge finset.  A maximal source segment
+remains maximal by the previously proved equality of maximal-segment edge
+classes.
+
+Extensional C-skeleton edges are mapped by imaging their finite edge carrier.
+The central theorem proves that the target's canonical source-facing
+`orientedCSkeletonEdge` is literally the ordered edgewise map of the source's
+canonical orientation.  This uses the line-path-well-formed uniqueness theorem
+for oriented ov-segments with equal edge finsets; it does not recover an
+ordered fact from an aggregate numerical identity.
+
+Raw endpoint incidence and its retained-C-atom specialization are preserved
+and reflected.  Consequently the lower and upper boundary-slot membership
+predicates are exact under `cAtomEquiv`.  Explicit subtype equivalences of
+both slot fibers preserve their separate cardinalities, so the total
+`cSkeletonEndpointSlotNumber` and the full `cSkeletonEdgeForm` are unchanged.
+
+Every source C-skeleton bond therefore maps to a target bond.  Conversely, a
+target bond has endpoint-slot number two; the one-slot upper bounds force its
+lower slot to be occupied.  That retained C-atom forces the canonical first
+edge to be source-named, and the unique maximal-segment owner pulls the entire
+target edge class back to the source.  The source and target bond carriers are
+thus connected by an explicit equivalence, with a public theorem identifying
+its underlying C-skeleton edge map.  The added atom-free singleton segment is
+not silently discarded: it is excluded from the bond carrier because it has
+no retained C-endpoint slots.
+
+The exact source map is Definition 3.1(2) and (4), printed page 26, for the
+directed particle-line path and maximal ov-segment; Definition 3.10, printed
+pages 28--29, for O-atom deletion without breaking those paths; and Definition
+3.11, printed page 29, for the connected components after deletion.  Ordered
+ov-segment lists and extensional C-skeleton carriers are explicit derived Lean
+representations, not additional paper objects.
+
+### Scope and next frontier
+
+No layer restriction, layer C-skeleton multigraph, cluster equivalence,
+cluster count, or auxiliary cluster-graph forest is asserted in this module.
+It does not construct `AtomFreeSummandPreservesClusterData` and therefore does
+not remove any conditional premise from the representative or fixed-root
+results.  It proves no Proposition 3.25, Proposition 5.18, Proposition 7.2,
+rate, or Theorem 1.
+
+The ignored strict prototypes now go farther than this checkpoint.  They
+construct the exact layer C-skeleton multigraph and component equivalences,
+all three numerical cluster-preservation fields, the auxiliary cluster-graph
+isomorphism, and the remaining forest-field equivalence.  The next production
+milestone is to migrate those layer and cluster bridges and assemble the
+previously assumed `AtomFreeSummandPreservesClusterData` record.
+
+The source
+`Boltzmann/Molecule/DisjointUnionAtomFreeSummandCSkeleton.lean` is frozen at
+SHA-256
+`a018e66857a7622cd031d0873ffb3e119665e5ec98c73c926118bf693cde5a70`
+(442 lines, 20955 bytes, one lexical direct import, eighteen public
+declarations, four private implementation declarations).  The strict source
+check, focused 957-job build, and exact public axiom audit pass; every public
+declaration uses only `propext`, `Classical.choice`, and `Quot.sound`.  All
+eighteen declarations enter both registries exactly once in source order.

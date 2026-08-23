@@ -2369,3 +2369,41 @@ The CYCLE 184 source is frozen at SHA-256
 declarations, no private declarations).  Every public declaration is
 registered exactly once in source order and has axiom closure exactly
 `[propext, Classical.choice, Quot.sound]`.
+
+## 18. Ordered C-skeleton orientation and global bond equivalence
+
+`DisjointUnionAtomFreeSummandCSkeleton.lean` closes the first constructive
+part of the cluster-preservation premise.  It maps ordered maximal ov-segments
+edge for edge through the exact source-edge injection, preserves first and
+last edges, edge finsets, and maximality, and proves that the canonical target
+orientation is literally the mapped canonical source orientation.
+
+The orientation theorem transports both C-endpoint slots separately, hence
+their total slot number and exact post-deletion edge form.  The final explicit
+equivalence is surjective because every target bond has an occupied C-slot,
+which forces its canonical first edge and unique maximal owner into the source
+carrier.  The additional atom-free singleton has zero retained slots and
+cannot enter the target bond subtype.
+
+This checkpoint stops before layer restriction.  The next frozen ignored
+slice is `tmp/ClusterOrientationBridgeCheckpoint.lean` lines 388--1218, with
+the already produced duplicate bond-equivalence value theorem omitted and
+`sourceEdgeName` replaced by the public source-edge map.  It builds the layer
+C-skeleton multigraph isomorphism, cluster and cluster-fiber equivalences, and
+the recollision, particle, and component-cluster count equalities.  Introduce
+a public injective source-line naming map in that module.
+
+The following frozen slice is
+`tmp/ClusterAuxiliaryGraphContinuation.lean` lines 1219--1700.  It builds the
+O-atom and branch bridges, auxiliary-cluster-edge equivalence, exact auxiliary
+multigraph isomorphism, forest equivalence, and finally the complete
+`AtomFreeSummandPreservesClusterData` constructor.  Keep these two slices as
+separate production checkpoints; the explicit assumption is removed only at
+the second endpoint.
+
+The CYCLE 185 source is frozen at SHA-256
+`a018e66857a7622cd031d0873ffb3e119665e5ec98c73c926118bf693cde5a70`
+(442 lines, 20955 bytes, one lexical direct import, eighteen public
+declarations, four private implementation declarations).  All public
+declarations are registered exactly once in source order and have axiom
+closure exactly `[propext, Classical.choice, Quot.sound]`.
