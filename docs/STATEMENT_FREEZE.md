@@ -11488,3 +11488,109 @@ The clean predecessor is `44d6a45`.  Strict final-byte compilation and the
 exact fifty-seven-declaration audit give only `[propext, Classical.choice,
 Quot.sound]`.  Full verification passes all ten gates at
 9519/863/864/DAG 863-1834/5852/8005/English 16/links 16-11.
+
+## Equation-(5.88) pregluing line carriers and equation-(5.89) non-root lines
+
+Freeze the exact `H_0` boundary as an extension of the coherent C193
+representative sequence.  The additional field is the literal equality
+between the first representative's complete initial-link label set and the
+zero-indexed root finset.  The resulting first-piece descent theorem must not
+be restated as a global corrected Definition-3.20 clause.
+
+Freeze the line pushout on the sigma type of piece-tagged raw lines.  Its only
+generators are the exact adjacent interface equivalences, and quotient
+equality is the generated equivalence relation.  The explicit equivalence to
+`Identity .line n` is part of the statement boundary.  Natural label equality
+is not a pushout generator.
+
+Freeze the inherited-label obstruction separately.  Source labels descend to
+the quotient, but they are injective exactly when equal tagged labels already
+belong to the generated interface relation.  This kernel condition is not
+silently assumed and may not be folded into the line setoid.
+
+Freeze the first equation-(5.89) carrier identity pointwise.  Under the
+all-particle-line lifespan condition, every global non-root line is sent to
+its physical finish layer and the same raw line in that layer's occurring,
+noncrossing subtype.  The inverse, raw-line, finish-layer, dependent-cast, and
+literal-label laws remain registered.  No cardinality identity can replace
+this equivalence, and ordinary well-formedness cannot replace the all-line
+coverage premise for atom-free lines.
+
+The exact public declarations, in production-source order, are:
+
+```lean
+Boltzmann.HardSphere.equation588FirstPositiveLayer
+Boltzmann.HardSphere.equation588FirstPositiveLayer_value
+Boltzmann.HardSphere.equation588ZeroRootIndex
+Boltzmann.HardSphere.equation588ZeroRootIndex_value
+Boltzmann.HardSphere.equation588PreviousRootIndex_first_eq_zeroRootIndex
+Boltzmann.HardSphere.Equation588ExactRegularPregluingData
+Boltzmann.HardSphere.Equation588ExactRegularPregluingData.firstPiece
+Boltzmann.HardSphere.Equation588ExactRegularPregluingData.firstPiece_initialLinkLabelSet_eq
+Boltzmann.HardSphere.Equation588ExactRegularPregluingData.firstPiece_rootDescendsIntoLabels
+Boltzmann.HardSphere.Equation588ExactRegularPregluingData.firstPiece_rootDescendsIntoLabels_iff
+Boltzmann.HardSphere.Equation588ExactRegularPregluingData.firstPiece_rootDescendsIntoInitialLinks
+Boltzmann.HardSphere.Equation588TaggedLine
+Boltzmann.HardSphere.Equation588TaggedLineInterfaceStep
+Boltzmann.HardSphere.Equation588TaggedLineSetoid
+Boltzmann.HardSphere.Equation588PushoutLine
+Boltzmann.HardSphere.equation588PushoutLineFintype
+Boltzmann.HardSphere.equation588PushoutLineMk
+Boltzmann.HardSphere.equation588PushoutLineMk_eq_iff
+Boltzmann.HardSphere.equation588PushoutLineMk_interface_eq
+Boltzmann.HardSphere.equation588PushoutLineEquivIdentity
+Boltzmann.HardSphere.equation588TaggedLineLabel
+Boltzmann.HardSphere.Equation588TaggedLineInterfaceStep.label_eq
+Boltzmann.HardSphere.equation588TaggedLineEqv_label_eq
+Boltzmann.HardSphere.equation588PushoutLineLabel
+Boltzmann.HardSphere.equation588PushoutLineLabel_mk
+Boltzmann.HardSphere.Equation588InheritedLabelKernelExact
+Boltzmann.HardSphere.equation588PushoutLineLabel_injective_iff
+Boltzmann.HardSphere.equation588PushoutLineLabelEmbedding
+Boltzmann.HardSphere.equation588PushoutLineLabelEmbedding_mk
+Boltzmann.Molecule.MoleculeData.Equation589NoncrossingLayerLine
+Boltzmann.Molecule.MoleculeData.Equation589TaggedNoncrossingLayerLine
+Boltzmann.Molecule.MoleculeData.equation589NoncrossingLayerLine_cast_rawLine
+Boltzmann.Molecule.MoleculeData.equation589NonrootFinishLayer
+Boltzmann.Molecule.MoleculeData.finishLayer_eq_physical_equation589NonrootFinishLayer
+Boltzmann.Molecule.MoleculeData.lineOccursAt_equation589NonrootFinishLayer
+Boltzmann.Molecule.MoleculeData.not_lineCrossesAt_equation589NonrootFinishLayer
+Boltzmann.Molecule.MoleculeData.equation589NonrootLineToTaggedNoncrossingLayerLine
+Boltzmann.Molecule.MoleculeData.equation589NonrootLineToTaggedNoncrossingLayerLine_layer
+Boltzmann.Molecule.MoleculeData.equation589NonrootLineToTaggedNoncrossingLayerLine_rawLine
+Boltzmann.Molecule.MoleculeData.equation589NonrootFinishLayer_eq_of_occurs_not_crosses
+Boltzmann.Molecule.MoleculeData.equation589TaggedNoncrossingLayerLineToNonrootLine
+Boltzmann.Molecule.MoleculeData.equation589TaggedNoncrossingLayerLineToNonrootLine_rawLine
+Boltzmann.Molecule.MoleculeData.equation589NonrootLineEquivTaggedNoncrossingLayerLine
+Boltzmann.Molecule.MoleculeData.equation589NonrootLineEquivTaggedNoncrossingLayerLine_layer
+Boltzmann.Molecule.MoleculeData.equation589NonrootLineEquivTaggedNoncrossingLayerLine_rawLine
+Boltzmann.Molecule.MoleculeData.equation589NonrootLineEquivTaggedNoncrossingLayerLine_finishLayer
+Boltzmann.Molecule.MoleculeData.equation589NonrootLineEquivTaggedNoncrossingLayerLine_symm_rawLine
+Boltzmann.Molecule.equation589NonrootLineEquivTaggedNoncrossingLayerLine_label
+Boltzmann.Molecule.equation589NonrootLineEquivTaggedNoncrossingLayerLine_symm_label
+```
+
+Freeze the three production owners as follows:
+
+```text
+Equation588ExactRegularPregluingData.lean
+  7bf4a68ca268a9546e3f98074d3079ff7a1fc4634e75710b96361bd3ba0877a2
+  139 lines / 5992 bytes / imports 1 / public 11 / private 0
+Equation588TaggedLinePushout.lean
+  9e279e362d20bc6415f536c8c170d187c6a86df17ff2fc739aa0b2cc089aa235
+  257 lines / 11536 bytes / imports 1 / public 18 / private 0
+Equation589NonrootLineDecomposition.lean
+  a89d678b12805adf7d7658e11f7e98d56517546c98c3619c531eab3e3934d411
+  263 lines / 11105 bytes / imports 1 / public 20 / private 0
+```
+
+The clean predecessor is `d8371e3`.  Strict final-byte compilation and the
+exact forty-nine-declaration audit give only `[propext, Classical.choice,
+Quot.sound]`.  Full verification passes all ten gates at
+9522/866/867/DAG 866-1837/5901/8054/English 16/links 16-11.
+
+No end-edge replacement, bond insertion, port ownership, incidence or
+lifespan reconstruction, second equation-(5.89) carrier, equation (5.88),
+corrected Definition-3.20 representative, enumeration, integral realization,
+complete Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or
+Theorem 1 is frozen here.

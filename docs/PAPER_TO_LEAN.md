@@ -9304,3 +9304,29 @@ bond insertion, lifespan reconstruction, tagged equation-(5.89)
 decomposition, equation (5.88), corrected Definition-3.20 representative,
 enumeration, integral realization, complete Proposition 3.25, Proposition
 5.18, Proposition 7.2, rate, or Theorem 1 is proved here.
+
+### Pregluing line carriers and the first identity in equation (5.89)
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| The second bullet after equation (5.88), printed p. 58 | `Boltzmann.HardSphere.Equation588ExactRegularPregluingData`, `Boltzmann.HardSphere.Equation588ExactRegularPregluingData.firstPiece_rootDescendsIntoInitialLinks` | Adds the literal equality `initialLinkLabelSet M_1 = H_0` to the coherent representative sequence and transports Definition-5.14 descent through the exact label pullback.  This is a first-piece boundary, not global clause (1d). |
+| The adjacent merge between equations (5.87) and (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.Equation588TaggedLineInterfaceStep`, `Boltzmann.HardSphere.Equation588PushoutLine`, `Boltzmann.HardSphere.equation588PushoutLineMk_eq_iff` | Forms the least quotient of the sigma type of piece-tagged raw lines by exactly the adjacent interface matches.  Same natural labels alone do not generate an equality. |
+| The implementation carrier required for a future merged `RawIncidence` | `Boltzmann.HardSphere.equation588PushoutLineEquivIdentity` | Explicitly equates the abstract finite quotient with the canonical `Identity .line n` representation; the two carriers are not silently identified. |
+| Literal particle labels in the merge, printed pp. 57--58 | `Boltzmann.HardSphere.Equation588InheritedLabelKernelExact`, `Boltzmann.HardSphere.equation588PushoutLineLabel_injective_iff` | Labels descend because every interface preserves them.  Their cross-piece injectivity is exactly the named kernel condition and is not a field of the C193 sequence. |
+| First identity in equation (5.89), printed p. 58 | `Boltzmann.Molecule.MoleculeData.equation589NonrootLineEquivTaggedNoncrossingLayerLine` | Gives an explicit equivalence from global non-root raw lines to layer-tagged occurring lines which do not cross their tagged layer.  The tag is the unique physical finish layer and the all-line lifespan premise retains atom-free lines. |
+| Definition 3.3 labels under the first equation-(5.89) carrier transport | `Boltzmann.Molecule.equation589NonrootLineEquivTaggedNoncrossingLayerLine_label`, `Boltzmann.Molecule.equation589NonrootLineEquivTaggedNoncrossingLayerLine_symm_label` | Both directions preserve the literal natural label pointwise while the raw-line laws preserve internal identity.  No aggregate count is used. |
+
+Freeze `Equation588ExactRegularPregluingData.lean`,
+`Equation588TaggedLinePushout.lean`, and
+`Equation589NonrootLineDecomposition.lean` at respective SHA-256 values
+`7bf4a68ca268a9546e3f98074d3079ff7a1fc4634e75710b96361bd3ba0877a2`,
+`9e279e362d20bc6415f536c8c170d187c6a86df17ff2fc739aa0b2cc089aa235`,
+and `a89d678b12805adf7d7658e11f7e98d56517546c98c3619c531eab3e3934d411`,
+with verified totals 9522/866/867/DAG 866-1837/5901/8054/English 16/links
+16-11.
+
+No matched-end deletion, replacement bond, port redirection, full incidence
+or lifespan reconstruction, second carrier identity in (5.89), equation
+(5.88), corrected Definition-3.20 representative, enumeration, integral
+realization, complete Proposition 3.25, Proposition 5.18, Proposition 7.2,
+rate, or Theorem 1 is proved by these line-carrier interfaces.
