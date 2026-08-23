@@ -2865,3 +2865,118 @@ well-formedness certificates remain independent obligations.  Do not claim
 equation (5.88), the second identity in (5.89), a corrected Definition-3.20
 representative, Proposition 3.25, Proposition 5.18, Proposition 7.2, a rate,
 or Theorem 1.
+
+## 28. CYCLE 195: coherent freshening, matched-end eligibility, and piece births
+
+The clean verified predecessor is `95683e0`.  CYCLE 195 adds three production
+boundaries around the equation-(5.88) gluing problem.  They are deliberately
+separate: label freshening is conditional, matched-end replacement stops at
+an eligibility and obstruction boundary, and the second equation-(5.89)
+carrier is proved only for the pregluing line pushout.
+
+### Coherent label freshening
+
+Use `Equation588RequiredTaggedLine sequence` for exactly the tagged lines
+whose literal labels are prescribed by `H_{k-1}` or `H_k`.  The condition
+`Equation588RequiredLabelKernelExact sequence` says that equal prescribed
+labels already lie in one generated adjacent-interface class.  It is an
+explicit hypothesis, not a consequence of the C193 sequence.  Its negation
+is exactly `Equation588RequiredLabelCollisionOutsideInterface`; the collision
+theorem rules out every exact freshening which both preserves all prescribed
+labels and has the adjacent-interface closure as its equality kernel.  The
+library does not construct an actual sequence realizing such a collision.
+
+Under the required-label kernel, `equation588FreshPushoutLabel` preserves the
+literal label of each required pushout class and gives every other class a
+fresh label strictly above every old source label.  It is injective.  The
+resulting `equation588FreshPiece`, `equation588FreshSequence`, and
+`equation588FreshPregluingData` keep the underlying molecule data, every
+current root set, every previous-root pullback and descent field, terminal
+`H`, and the exact `H_0` initial-link equality.  An explicit tagged-line
+equivalence transports the interface generator and its generated closure;
+the fresh sequence then satisfies the full
+`Equation588InheritedLabelKernelExact` condition.  Never replace that
+equivalence by a definitional identification of the old and fresh dependent
+Sigma carriers.
+
+### Matched-end roles and the empty-run obstruction
+
+Use `Equation588InterfaceOccurrence sequence`, not a bond carrier, for one
+root-line occurrence at a nonterminal adjacent interface.  Its two roles are
+`leftTop` and `rightBottom`; their tagged source edges, end sides, pushout-line
+owners, and literal owner labels are all pointwise theorems.  The exact
+eligibility predicate is `Equation588InterfaceEndpointsNonempty`.  The two
+source port fibers have total cardinality two if and only if both matched
+ends are nonempty.  Under that condition the lower role has one unique top
+port and the upper role has one unique bottom port, with exact source-edge
+and side laws and an injective two-role port map.  Only the resulting subtype
+is named `Equation588EligibleInterfaceBond`.
+
+The previous C194 suggestion that a middle empty end requires two distinct
+bonds was too strong.  An empty end has no ports and represents an entire
+atom-free line.  If the incoming right-bottom role and outgoing left-top role
+share that empty edge, both naive per-interface bond candidates are
+ineligible.  `Equation588CandidateReplacementSlot` therefore records only
+candidate bookkeeping and owner/label laws.  It has no edge form and is not
+an actual `RawIncidence.Edge` carrier.  A faithful construction needs a
+separate compression of the whole empty run; no such compression is
+constructed or claimed here.
+
+### The second equation-(5.89) carrier at the pregluing level
+
+Use `Equation589PieceBirthCarrier data` for the literal tagged disjoint union
+of the retained piece lines `p(M_k) \ H_{k-1}` and the separate natural-label
+subtype `H_0`.  The initial summand is pulled back to its unique first-piece
+raw line only at the pushout boundary.  A structural normalizer follows
+adjacent predecessor root lines toward smaller piece indices until it reaches
+the unique birth summand.  Coverage and kernel theorems prove an unconditional
+equivalence
+`equation589PushoutLineEquivPieceBirthCarrier data` from the exact pregluing
+line pushout to that carrier.  Both directions preserve literal labels;
+retained summands preserve their piece tag and raw line, while initial
+summands preserve their literal `H_0` label.  No aggregate cardinality
+identity is used to infer any termwise statement.
+
+The intended workflow is: first supply or prove the required-label kernel;
+then use `equation588FreshPregluingData` to obtain coherent injective labels;
+use the piece-birth equivalence for the line-carrier presentation; and inspect
+each matched-end occurrence through the eligibility boundary before any
+incidence construction.  Do not turn all interface occurrences into bonds.
+
+The remaining actual-gluing obligations include empty-run compression, the
+retained atom/edge/port carriers, global port redirection and `portAtom`, edge
+forms, canonical line ownership on implementation identities, bond
+orientation, particle-line paths, global lifespan endpoints, layer and
+parent compatibility, initial links, all molecule well-formedness fields,
+and every corrected Definition-3.20 clause.  The required-label kernel also
+remains a hypothesis unless a separate theorem proves it for the sequence in
+use.
+
+This checkpoint does not construct a merged `RawIncidence` or molecule, prove
+the global equation (5.89) for such a molecule, prove equation (5.88), build a
+corrected Definition-3.20 representative or quotient equivalence, establish
+fixed-root finiteness or enumeration, realize any integral formula, or prove
+complete Proposition 3.25, Proposition 5.18, Proposition 7.2, a convergence
+rate, or Theorem 1.
+
+Freeze the three production sources, in registry order, as follows:
+
+```text
+Equation588CoherentLabelFreshening.lean
+  903baec650aa86a57aa9d702fa1c63ef4728dbcec32f6620a834be1c5ea93a60
+  1002 lines / 47713 bytes / imports 2 / public 48 / private 0
+Equation588MatchedEndReplacementBoundary.lean
+  c7d97c030095abf741812ee2ac726f0ccb2830ac3696d10c0965e64751a6ad30
+  1057 lines / 48888 bytes / imports 1 / public 62 / private 0
+Equation589PieceBirthDecomposition.lean
+  79629614bc247c1322a48dd17c9e79bac59a6f9abc83444832a8d2eb44dfc038
+  804 lines / 39750 bytes / imports 2 / public 47 / private 0
+```
+
+`Equation588MatchedEndRoleTag` has empty axiom closure.  Each of the other
+156 declarations has exact closure `[propext, Classical.choice, Quot.sound]`.
+All 157 declarations are registered once in production-source order.  Full
+verification passes all ten gates at 9525 build jobs, 869 umbrella modules,
+870 trust-audited Lean files, an 869-module/1842-edge internal DAG, 6058
+audited declarations, 8211 blueprint declarations, English 16, and
+documentation links 16 files/11 local links.  No push was made.
