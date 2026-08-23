@@ -23590,3 +23590,38 @@ unbridged.  `MainEstimateContext` is refuted as soon as one admissible `F`
 representative with a nonempty root carrier exists, and no such representative
 is exhibited here; everything over it stays vacuous, and Proposition 7.2 is not
 claimed.
+
+## Clause (1a) transports under the explicit cluster assumption
+
+### Proved
+
+The complete one-layer `Definition320ClauseAAt` now transports from a molecule
+to its coproduct with the atom-free summand, conditional on the already named
+`AtomFreeSummandPreservesClusterData` assumption.  The crossing-line count is
+unchanged because the coproduct crossing set is the injective image of the
+original set.  A coproduct component is pulled back through
+`layerComponentEquiv`, and the component cluster-number bound is then
+transported by the assumption's equality field.  For each coproduct cluster,
+the particle-number and recollision-number bounds use the corresponding
+source-cluster witnesses supplied by the assumption; these witnesses are not
+required to be the same cluster.
+
+The module summary was also corrected: clauses (1b) and (1d) are unconditional,
+while clause (1a) is conditional on the visible cluster-data assumption.
+
+### What this cycle did not do
+
+`AtomFreeSummandPreservesClusterData` remains entirely an assumption.  No
+orientation of maximal ov-segments, `C`-skeleton bond, layer cluster, or
+cluster invariant is constructed.  Clause (1c) is still absent: its layer
+cluster-forest conjunct can use the assumption's `clusterGraphIsForest` field,
+but its bottom initial-link graph still needs a separate forward forest
+argument.  Consequently no conditional `IsFRepresentative` theorem is yet
+assembled and the candidate obstruction remains undecided.
+
+`lineCount` is still unbounded, the other four raw counts are untouched, no
+Definition-3.20 root fibre is proved finite, and the two `F` predicates remain
+unbridged.  `MainEstimateContext` is refuted as soon as one admissible `F`
+representative with a nonempty root carrier exists, and no such representative
+is exhibited here; everything over it stays vacuous, and Proposition 7.2 is not
+claimed.
