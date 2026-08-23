@@ -24343,3 +24343,58 @@ full verification passes all ten gates: 9515 build jobs, 859 umbrella
 modules, 860 trust-audited Lean files, an 859-module/1826-edge internal DAG,
 5780 audited declarations, English 16, documentation links 16 files/11 local
 links, and 7933 blueprint declarations.
+
+## Literal-label carrier bridge for Definition 5.14 and equation (5.88)
+
+### Paper carrier audit and exact implementation bridge
+
+Definition 5.14 on printed page 49 takes a subset of the particle lines of a
+molecule.  The reconstruction surrounding equation (5.88) on printed pages
+57--58 instead displays literal label finsets `H_{k - 1}` and separately
+requires `H_{k - 1} ⊆ p(M_k)`.  These are not definitionally the same Lean
+carrier.  `LineLabeling.linesLabeledBy` is the canonical pullback of a label
+finset along the injective Definition-3.3 labeling; it filters the complete
+raw particle-line finset and does not identify a label with a line identity.
+
+The exact image theorem is
+`image_linesLabeledBy`: the labels of the pulled-back lines are
+`H ∩ labels.labelSet`.  Under the printed subset premise, the image is exactly
+`H`, and `linesLabeledByEquiv` gives an explicit equivalence between the line
+subtype and the literal-label subtype.  Its forward and inverse label laws
+are registered separately.  The cardinality theorem is derived from the
+injective finset image equality; no aggregate identity is used to infer a
+termwise statement.
+
+The pullback of the complete `labelSet` is the complete raw line finset.  The
+pullback of the literal `rootLabelSet` is exactly `rootLines`, proved through
+label injectivity.  `Definition514RootDescendsIntoLabels M H` retains
+`H ⊆ M.labels.labelSet` as an explicit first conjunct and applies the existing
+line-level Definition 5.14 only to the canonical pullback.  Its monotonicity
+theorem requires the larger literal finset to satisfy the same subset
+premise.  Every molecule descends into its complete literal root-label set,
+including an atom-free root line through Definition 5.14's equality
+alternative.
+
+### Scope, freeze, and verification
+
+This checkpoint constructs no class sequence, arbitrary-root Definition-5.11
+quotient, induced-layer molecule, adjacent-layer identification, gluing
+operation, quotient equivalence, enumeration, integral realization, equation
+(5.88), complete Proposition 3.25, Proposition 5.18, Proposition 7.2, rate,
+or Theorem 1.  In particular, a label-level descent fact is not promoted to
+global corrected Definition-3.20 clause (1d) without an explicit gluing
+proof.
+
+The clean verified predecessor is
+`e66f808226f9dd1b6f2989f8039dbb4411a6ea50`.  Freeze
+`Boltzmann/Molecule/RootDescentLabels.lean` at SHA-256
+`b81c51c88cab27e4125099904fb153ff9f689d5ef57af331ea80e877745fc833`
+(194 lines, 7949 bytes, two direct imports, fifteen public declarations, no
+private declaration).  Strict final-byte compilation, the forbidden-
+construct scan, and the exact fifteen-declaration public axiom audit pass.
+Every declaration has exact axiom closure `[propext, Classical.choice,
+Quot.sound]` and occurs once in both registries in source order.  The staged
+full verification passes all ten gates: 9516 build jobs, 860 umbrella
+modules, 861 trust-audited Lean files, an 860-module/1828-edge internal DAG,
+5795 audited declarations, English 16, documentation links 16 files/11 local
+links, and 7948 blueprint declarations.

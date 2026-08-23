@@ -9251,3 +9251,24 @@ at SHA-256
 (221 lines/9966 bytes/imports one/public twelve/private zero), with clean
 predecessor `5041817ba6ade89518f81c5b653e0a82877694c4` and verified totals
 9515/859/860/DAG 859-1826/5780/7933/English 16/links 16-11.
+
+### Literal-label interface for Definition 5.14 in equation (5.88)
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.3, printed p. 26; the particle-label sets below equation (5.88), printed pp. 57--58 | `Boltzmann.Molecule.LineLabeling.linesLabeledBy`, `Boltzmann.Molecule.LineLabeling.image_linesLabeledBy` | Pulls a literal label finset back to the complete raw particle-line carrier.  The exact label image is `H ∩ labelSet`; labels and line identities are not definitionally identified. |
+| The printed premise `H_{k - 1} ⊆ p(M_k)` below equation (5.88), printed p. 58 | `Boltzmann.Molecule.LineLabeling.image_linesLabeledBy_of_subset`, `Boltzmann.Molecule.LineLabeling.linesLabeledByEquiv` | Under that literal pointwise subset, proves exact image `H` and an explicit equivalence between the pulled-back line subtype and the label subtype.  Forward and inverse label laws witness the representation bridge. |
+| Definition 3.3 root labels, printed p. 26; Definition 5.14 and Remark 5.15, printed p. 49 | `Boltzmann.Molecule.LineLabeling.linesLabeledBy_rootLabelSet`, `Boltzmann.Molecule.Definition514RootDescendsIntoLabels` | The root-label pullback is exactly the root-line finset.  The label-level descent predicate retains `H ⊆ labelSet` as a conjunct and applies the existing exact Definition-5.14 predicate to the canonical pullback. |
+| Definition 5.14's equality alternative and the complete root-label choice | `Boltzmann.Molecule.definition514RootDescendsIntoLabels_rootLabelSet` | Every root descends into the molecule's complete literal root-label set, including an empty root line; this is not a construction of the adjacent sets required by equation (5.88). |
+
+Freeze `Boltzmann/Molecule/RootDescentLabels.lean` at SHA-256
+`b81c51c88cab27e4125099904fb153ff9f689d5ef57af331ea80e877745fc833`
+(194 lines/7949 bytes/imports two/public fifteen/private zero), with clean
+predecessor `e66f808226f9dd1b6f2989f8039dbb4411a6ea50` and verified totals
+9516/860/861/DAG 860-1828/5795/7948/English 16/links 16-11.
+
+No arbitrary-root Definition-5.11 class, dependent sequence, induced-layer
+constructor, adjacent-label identification, global gluing, quotient
+equivalence, enumeration, integral realization, equation (5.88), complete
+Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1 is
+proved by this carrier bridge.
