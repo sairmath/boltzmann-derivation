@@ -6613,6 +6613,37 @@ has SHA-256
 public declarations, and no private declarations.  All public declarations
 enter both registries exactly once in source order.
 
+### Atom-free C-skeleton orientation and bond equivalence
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Definition 3.1(2) and (4), printed page 26 | `Boltzmann.Molecule.MoleculeData.sourceEdgeMap_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.sourceEdgeMap_withAtomFreeLine_injective`, `Boltzmann.Molecule.MoleculeData.ovSegmentMap_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.ovSegmentMap_withAtomFreeLine_firstEdge`, `Boltzmann.Molecule.MoleculeData.ovSegmentMap_withAtomFreeLine_lastEdge`, `Boltzmann.Molecule.MoleculeData.ovSegmentMap_withAtomFreeLine_toFinset`, `Boltzmann.Molecule.MoleculeData.ovSegmentMap_withAtomFreeLine_isMaximal` | Names the exact left injection of source edge identities and maps each source-facing ordered ov-segment edge for edge.  The map preserves its ordered endpoints, extensional edge finset, and maximality. |
+| Definition 3.10, printed pages 28--29 | `Boltzmann.Molecule.MoleculeData.cSkeletonEdgeMap_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.orientedCSkeletonEdge_withAtomFreeLine` | Maps an extensional maximal segment to the image of its exact edge carrier and proves that the library's canonical source-facing orientation is literally the mapped canonical source orientation.  This is a derived implementation bridge for deleting O-atoms without breaking ov-segments. |
+| Definitions 3.10--3.11, printed pages 28--29 | `Boltzmann.Molecule.MoleculeData.edgeAtAtomOnSide_withAtomFreeLine_iff`, `Boltzmann.Molecule.MoleculeData.edgeAtAtomOnSide_cAtom_withAtomFreeLine_iff`, `Boltzmann.Molecule.MoleculeData.mem_lowerBoundary_withAtomFreeLine_iff`, `Boltzmann.Molecule.MoleculeData.mem_upperBoundary_withAtomFreeLine_iff`, `Boltzmann.Molecule.MoleculeData.cSkeletonEndpointSlotNumber_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.cSkeletonEdgeForm_withAtomFreeLine` | Preserves and reflects raw and retained-C endpoint incidence, then transports the two boundary-slot fibers, their total cardinality, and the exact bond/end form after O-atom deletion. |
+| Definitions 3.10--3.11, printed pages 28--29 | `Boltzmann.Molecule.MoleculeData.cSkeletonBondEquiv_withAtomFreeLine`, `Boltzmann.Molecule.MoleculeData.cSkeletonBondEquiv_withAtomFreeLine_val` | Gives an explicit equivalence of literal C-skeleton bond identities and identifies its underlying C-skeleton edge map.  Surjectivity uses a target bond's occupied lower C-slot to force a source-named first edge; the added singleton edge has zero retained slots and is not a bond. |
+
+The paper defines deletion of O-atoms and the resulting connected components,
+not the library's ordered-list and extensional-finset implementation.  The
+canonical-orientation equality is therefore the explicit representation
+bridge; no unordered aggregate identity is used to infer an ordered or
+termwise fact.
+
+This module does not restrict the bonds to one physical layer, construct a
+layer C-skeleton multigraph, identify its connected-component quotient,
+transport a cluster count or auxiliary cluster graph, construct
+`AtomFreeSummandPreservesClusterData`, or change any Definition-3.20
+representative theorem.  It proves no unconditional fixed-root infinitude,
+Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+The source
+`Boltzmann/Molecule/DisjointUnionAtomFreeSummandCSkeleton.lean` is frozen at
+SHA-256
+`a018e66857a7622cd031d0873ffb3e119665e5ec98c73c926118bf693cde5a70`
+(442 lines, 20955 bytes, one direct import, eighteen public declarations, and
+four private implementation declarations).  The public declarations enter
+both registries exactly once in source order; no private helper enters either
+registry.
+
 ### Exact Proposition-3.25 fixed-root-fiber formulas
 
 | Paper source | Lean declarations | Exact status |
