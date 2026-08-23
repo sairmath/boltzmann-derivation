@@ -757,6 +757,7 @@ import Boltzmann.Molecule.DeletedClusters
 import Boltzmann.Molecule.DisjointUnion
 import Boltzmann.Molecule.DisjointUnionAtomFreeSummand
 import Boltzmann.Molecule.DisjointUnionAtomFreeSummandCSkeleton
+import Boltzmann.Molecule.DisjointUnionAtomFreeSummandLayerClusters
 import Boltzmann.Molecule.DisjointUnionComponents
 import Boltzmann.Molecule.DisjointUnionNaturality
 import Boltzmann.Molecule.EdgeOrder
