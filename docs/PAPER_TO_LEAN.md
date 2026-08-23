@@ -6584,19 +6584,22 @@ pending until the root-owned staged full verification.
 | Paper source | Lean declarations | Exact status |
 |---|---|---|
 | Definition 3.1(2), printed pages 25--26; Definition 3.3, printed page 26; Definition 3.6(2), printed page 27; Definitions 3.18--3.20, printed pages 31--32 | `Boltzmann.Molecule.LabeledMolecule.withAtomFreeFreshLines`, `Boltzmann.Molecule.LabeledMolecule.withAtomFreeFreshLines_lineCount`, `Boltzmann.Molecule.LabeledMolecule.withAtomFreeFreshLines_bounds`, `Boltzmann.Molecule.LabeledMolecule.withAtomFreeFreshLines_rootLabelSet` | Iterates the canonical atom-free non-root coproduct and proves the exact identities `lineCount = source + n`, unchanged layer bounds, and unchanged literal root-label finset.  The implementation count is explicitly mapped to the paper's number `|M|_p` of particle lines. |
-| Definition 3.20, printed pages 31--32 | `Boltzmann.Molecule.LabeledMolecule.IteratedAtomFreeSummandPreservesClusterData`, `Boltzmann.Molecule.LabeledMolecule.isFRepresentative_withAtomFreeFreshLines_of_atomFreeSummandPreservesClusterDataUpTo`, `Boltzmann.Molecule.LabeledMolecule.isFRepresentative_withAtomFreeFreshLines_of_iteratedAtomFreeSummandPreservesClusterData` | Names the still-unconstructed stagewise cluster premise.  A finite stage uses only the preceding witnesses; an all-stage witness transports the complete regular-`F` representative predicate through every iteration. |
+| Definition 3.20, printed pages 31--32 | `Boltzmann.Molecule.LabeledMolecule.IteratedAtomFreeSummandPreservesClusterData`, `Boltzmann.Molecule.LabeledMolecule.isFRepresentative_withAtomFreeFreshLines_of_atomFreeSummandPreservesClusterDataUpTo`, `Boltzmann.Molecule.LabeledMolecule.isFRepresentative_withAtomFreeFreshLines_of_iteratedAtomFreeSummandPreservesClusterData` | Defines the stagewise cluster-preservation interface used by the conditional transport API.  A finite stage uses only the preceding witnesses; an all-stage witness transports the complete regular-`F` representative predicate.  The interface is constructed downstream by `Boltzmann.Molecule.LabeledMolecule.iteratedAtomFreeSummandPreservesClusterData`, while these conditional declarations remain available unchanged. |
 | Definition 3.1(2), printed pages 25--26; Definition 3.3, printed page 26; Definition 3.6(2), printed page 27 | `Boltzmann.Molecule.lineCount_eq_of_labeledMoleculeEquivalent`, `Boltzmann.Molecule.LabeledMolecule.iteratedAtomFreeFClass_injective` | Uses the explicit particle-line carrier equivalence inside `LabeledMoleculeIso` to prove that Definition-3.3 equivalent representatives have equal `|M|_p`.  The strictly increasing count then distinguishes the iterated quotient classes; non-root label names are not used for distinctness. |
 | Definition 3.3, printed page 26; equation (3.17), printed page 34 | `Boltzmann.Molecule.definition320FFiberEquivDefinition320RootFiber`, `Boltzmann.Molecule.LabeledMolecule.definition320FFiber_infinite_of_iteratedAtomFreeSummandPreservesClusterData`, `Boltzmann.Molecule.LabeledMolecule.definition320RootFiber_infinite_of_iteratedAtomFreeSummandPreservesClusterData`, `Boltzmann.Molecule.LabeledMolecule.proposition325FRootFiber_infinite_of_iteratedAtomFreeSummandPreservesClusterData` | Gives a fieldwise explicit equivalence between the two library presentations of the fixed regular-`F` fiber, maps the injective sequence across it, and conditionally proves infinitude on both the older carrier and the corrected Proposition-3.25 carrier. |
 | Equation (3.17), printed page 34 | `Boltzmann.Molecule.LabeledMolecule.no_finiteEnumeration_definition320RootFiber_of_iteratedAtomFreeSummandPreservesClusterData`, `Boltzmann.Molecule.LabeledMolecule.not_proposition325ExactRootFiberClassEnumerations_of_iteratedAtomFreeSummandPreservesClusterData` | Conditionally rules out a finite enumeration of the selected regular-`F` fiber.  The package-level theorem retains the separate literal premise that the source root finset is contained in `[A_ell]`; it is not inferred from a cardinality bound. |
 
-Every infinitude and non-enumerability conclusion above assumes an existing
-regular-`F` representative, a strict multi-layer interval, and one explicit
-`AtomFreeSummandPreservesClusterData` witness at every iteration.  The module
-constructs none of those cluster witnesses.  Thus it exposes the exact
-conditional fixed-root obstruction but does not decide whether it is
-inhabited, prove a fixed-root fiber unconditionally infinite, refute the
-paper's Proposition 3.25, or prove any formula, integral realization,
-estimate, Proposition 5.18 result, rate, or Theorem 1 result.
+The C184 infinitude and non-enumerability declarations above assume an
+existing regular-`F` representative, a strict multi-layer interval, and one
+explicit `AtomFreeSummandPreservesClusterData` witness at every iteration.
+That module itself constructs neither the cluster witnesses nor the source
+representative.  C187 constructs the one-step witness, and the downstream
+C188 module constructs the stagewise witness and specializes the conditional
+API.  Neither route constructs the source representative.  Hence no fixed
+root fiber is proved inhabited or infinite without that explicit hypothesis,
+and no unconditional Proposition-3.25 counterexample, formula, integral
+realization, Proposition 5.18 result, estimate, rate, or Theorem 1 result
+follows.
 
 The strict interval hypothesis cannot be dropped for this construction.  On
 a singleton layer interval the newly adjoined empty line occurs in the only
@@ -6723,6 +6726,44 @@ verification passes all ten gates: 9508 build jobs, 852 umbrella modules, 853
 trust-audited Lean files, an 852-module/1813-edge internal DAG, 5731 audited
 declarations, 16 English documentation files, 16 documentation files with 11
 local links, and 7884 blueprint declarations.
+
+### Atom-free fixed-root obstruction after discharging the cluster-data premise
+
+| Paper source | Lean declarations | Exact status |
+|---|---|---|
+| Definition 3.20(1a) and (1c), printed page 31 | `Boltzmann.Molecule.LabeledMolecule.iteratedAtomFreeSummandPreservesClusterData` | Constructs the exact stagewise interface by applying the C187 four-field constructor at every canonical `withAtomFreeFreshLines n` step.  No stagewise cluster-data binder remains. |
+| Definitions 3.18--3.20, printed pages 31--32 | `Boltzmann.Molecule.MoleculeData.isFRepresentative_withAtomFreeLine`, `Boltzmann.Molecule.LabeledMolecule.isFRepresentative_withAtomFreeFreshLine`, `Boltzmann.Molecule.LabeledMolecule.isFRepresentative_withAtomFreeFreshLines` | Specializes one-step, canonical one-step, and all-stage Definition-3.20 representative transport.  Only the cluster-data premise is discharged: the supplied source `IsFRepresentative` and strict inequality `ellLo < ellHi` remain explicit. |
+| Definition 3.1(2), printed pages 25--26; Definition 3.3, printed page 26; Definition 3.6(2), printed page 27; equation (3.17), printed page 34 | `Boltzmann.Molecule.LabeledMolecule.definition320FFiber_infinite_of_strictMultiLayerFRepresentative`, `Boltzmann.Molecule.LabeledMolecule.definition320RootFiber_infinite_of_strictMultiLayerFRepresentative`, `Boltzmann.Molecule.LabeledMolecule.proposition325FRootFiber_infinite_of_strictMultiLayerFRepresentative` | Proves that the unchanged literal root-label fiber is infinite for every supplied strict-multi-layer representative.  Stage `n` has line count `base + n`; quotient separation uses the explicit particle-line carrier equivalence supplied by Definition-3.3 molecule equivalence, not an equivalence between a molecule and its one-line extension.  The generic-root result is transported through the fieldwise `definition320FFiberEquivDefinition320RootFiber`, not by definitional equality. |
+| Definition 3.3, printed page 26; equation (3.17), printed page 34 | `Boltzmann.Molecule.LabeledMolecule.no_finiteEnumeration_definition320RootFiber_of_strictMultiLayerFRepresentative`, `Boltzmann.Molecule.LabeledMolecule.not_proposition325ExactRootFiberClassEnumerations_of_strictMultiLayerFRepresentative` | Rules out a finite enumeration of that selected fiber.  The exact package obstruction separately retains `M.labels.rootLabelSet M.data.layers ⊆ paperParticleLabelSet (parameters.A ell.1)`; no cardinality bound is substituted for pointwise label membership. |
+
+These declarations discharge only the cluster-data premise.  Every infinitude
+and non-enumerability conclusion still assumes a supplied Definition-3.20
+regular-`F` representative and a strict multi-layer interval.  They do not
+construct the required source `IsFRepresentative`; consequently they prove no
+fixed root fiber inhabited or infinite without that explicit hypothesis.  A
+singleton interval remains excluded because the atom-free line violates
+clause (1b).  No root-nonempty premise is added; the package theorem instead
+retains its separate literal root-subset premise.
+
+The Definition-5.7 `F` predicate remains a distinct formal carrier with no
+bridge to this Definition-3.20 representative predicate.  These results do
+not assert that the printed Proposition 3.25 is refuted and prove no
+Proposition 5.18, Proposition 7.2, analytic rate, or Theorem 1 result.  No
+aggregate identity is used to infer a termwise property.
+
+The source
+`Boltzmann/Molecule/Definition320AtomFreeClusterPremiseFreeObstruction.lean`
+is frozen at SHA-256
+`255e21ccd12db8dca5db56e1996dc1ce10abdf489754e31195c9bdfe341daf2a`
+(175 lines, 8459 bytes, two direct imports in lexical order, nine public
+declarations, and no private declarations).  Strict source compilation, the
+focused build, the forbidden-construct scan, and the exact public axiom audit
+pass; every declaration has axiom closure exactly `[propext,
+Classical.choice, Quot.sound]` and enters both registries once in source order.
+The staged full verification passes all ten gates: 9509 build jobs, 853
+umbrella modules, 854 trust-audited Lean files, an 853-module/1815-edge
+internal DAG, 5740 audited declarations, 16 English documentation files, 16
+documentation files with 11 local links, and 7893 blueprint declarations.
 
 ### Exact Proposition-3.25 fixed-root-fiber formulas
 

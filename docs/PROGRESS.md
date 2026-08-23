@@ -24018,3 +24018,74 @@ once in source order.  The staged full verification passes all ten gates:
 9508 build jobs, 852 umbrella modules, 853 trust-audited Lean files, an
 852-module/1813-edge internal DAG, 5731 audited declarations, English 16,
 documentation links 16 files/11 local links, and 7884 blueprint declarations.
+
+## Cluster-data premise discharged from the atom-free fixed-root obstruction
+
+### Proved
+
+The C187 four-field constructor now fills the formerly explicit one-step
+`AtomFreeSummandPreservesClusterData` premise automatically.  Applying it to
+every consecutive pair `withAtomFreeFreshLines n` and
+`withAtomFreeFreshLines (n + 1)` constructs the complete stagewise
+`IteratedAtomFreeSummandPreservesClusterData` witness for every labeled
+molecule.
+
+The one-step theorem with arbitrary target labels, its canonical fresh-label
+specialization, and the all-stage representative theorem now require no
+separate cluster-data argument.  They retain exactly the supplied source
+`IsFRepresentative` and strict interval hypothesis
+`layers.bounds.ellLo < layers.bounds.ellHi`.
+
+For every supplied strict-multi-layer Definition-3.20 regular-`F`
+representative, the sequence of canonical atom-free extensions lies in the
+same literal root-label fiber and gives infinitely many distinct quotient
+classes.  Therefore the older `Definition320FFiber`, the generic
+`Definition320RootFiber`, and the corrected Proposition-3.25 regular-`F`
+fiber are infinite at that exact source root finset.  A finite enumeration of
+the selected generic fiber is impossible.  The exact package-level
+obstruction additionally retains the literal pointwise premise
+`M.labels.rootLabelSet M.data.layers ⊆ paperParticleLabelSet
+(parameters.A ell.1)`.
+
+The quotient separator remains the particle-line count `base + n`.  Equality
+of that count under Definition-3.3 equivalence uses its explicit
+particle-line carrier equivalence; it does not identify a molecule's global
+line carrier with the strictly larger carrier of its atom-free extension.
+The two fixed-root presentations are connected by the fieldwise explicit
+`definition320FFiberEquivDefinition320RootFiber`.  No carrier is changed by
+silent definitional equality, and no aggregate identity is used to infer a
+termwise property.
+
+### Scope and next frontier
+
+Only the cluster-data premise has been discharged.  Every infinitude and
+non-enumerability theorem still assumes a supplied source
+`IsFRepresentative` and a strict multi-layer interval.  The library
+constructs no such representative.  The singleton-layer case is not covered:
+the new atom-free line occurs in its sole physical layer but neither crosses
+it nor meets an atom, so Definition 3.20(1b) fails.
+
+No root-nonempty hypothesis is introduced.  The final exact-package theorem
+instead needs its original literal root-subset premise, which is not replaced
+by a cardinality bound.  The distinct Definition-5.7 `F` predicate still has
+no bridge to the Definition-3.20 representative predicate.  Thus this
+checkpoint is not an unconditional Proposition-3.25 counterexample and proves
+no Proposition 5.18, Proposition 7.2, analytic rate, or Theorem 1 result.  The
+next theorem-facing obstruction is construction or nonexistence of a strict
+multi-layer source representative, together with any exact bridge to the
+Definition-5.7 `F` carrier.
+
+The clean verified predecessor is
+`3a257caca6bed630753ba74e7c73df520430f2cc`.  The source
+`Boltzmann/Molecule/Definition320AtomFreeClusterPremiseFreeObstruction.lean`
+is frozen at SHA-256
+`255e21ccd12db8dca5db56e1996dc1ce10abdf489754e31195c9bdfe341daf2a`
+(175 lines, 8459 bytes, two lexical direct imports, nine public declarations,
+and no private declarations).  Strict source compilation, the focused build,
+the forbidden-construct scan, and the exact nine-declaration axiom audit pass;
+every declaration has axiom closure exactly `[propext, Classical.choice,
+Quot.sound]` and is registered once in source order.  The staged full
+verification passes all ten gates: 9509 build jobs, 853 umbrella modules, 854
+trust-audited Lean files, an 853-module/1815-edge internal DAG, 5740 audited
+declarations, English 16, documentation links 16 files/11 local links, and
+7893 blueprint declarations.

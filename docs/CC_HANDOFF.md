@@ -2502,3 +2502,55 @@ only conditionally on an existing regular-`F` representative; none is
 constructed here.  Do not call the result an actual Proposition-3.25
 counterexample, and do not claim Proposition 5.18, Proposition 7.2, a rate,
 or Theorem 1.
+
+## 21. Cluster-data premise discharged in the fixed-root obstruction
+
+The clean verified predecessor is
+`3a257caca6bed630753ba74e7c73df520430f2cc`.  CYCLE 188 adds the downstream
+module `Definition320AtomFreeClusterPremiseFreeObstruction.lean`; keeping this
+specialization downstream avoids an import cycle through the foundational
+atom-free modules.
+
+The C187 exact four-field constructor now supplies the one-step
+`AtomFreeSummandPreservesClusterData` argument automatically.  Applying it at
+every `withAtomFreeFreshLines n` stage constructs the full
+`IteratedAtomFreeSummandPreservesClusterData` witness.  The canonical one-step
+and all-stage representative theorems therefore no longer expose a
+cluster-data premise.
+
+The strongest result is exact but conditional: for every supplied
+strict-multi-layer Definition-3.20 regular-`F` representative, its unchanged
+literal root-label fiber is infinite.  The quotient classes are separated by
+the exact particle-line count `base + n`; count invariance under
+Definition-3.3 equivalence uses the explicit particle-line carrier
+equivalence.  The generic root-fiber theorem uses the fieldwise explicit
+`definition320FFiberEquivDefinition320RootFiber`, not silent definitional
+equality.
+
+The corresponding generic fiber has no finite enumeration.  The exact
+Proposition-3.25 enumeration-package obstruction additionally retains the
+literal pointwise premise
+`M.labels.rootLabelSet M.data.layers ⊆ paperParticleLabelSet
+(parameters.A ell.1)`; it does not replace membership with a cardinality
+bound.  No root-nonempty hypothesis is added.
+
+The source is frozen at SHA-256
+`255e21ccd12db8dca5db56e1996dc1ce10abdf489754e31195c9bdfe341daf2a`
+(175 lines, 8459 bytes, two lexical direct imports, nine public declarations,
+and no private declarations).  Strict source compilation, the focused build,
+the forbidden-construct scan, and the exact public axiom audit pass.  Every
+declaration has axiom closure exactly `[propext, Classical.choice,
+Quot.sound]` and enters both registries once in source order.  The staged full
+verification passes all ten gates: 9509 build jobs, 853 umbrella modules, 854
+trust-audited Lean files, an 853-module/1815-edge internal DAG, 5740 audited
+declarations, English 16, documentation links 16 files/11 local links, and
+7893 blueprint declarations.
+
+The remaining obstruction is construction or nonexistence of a
+strict-multi-layer source `IsFRepresentative`, and any exact bridge to the
+distinct Definition-5.7 `F` predicate.  The singleton-layer interval cannot
+serve as a shortcut because the added line violates Definition 3.20(1b).
+No representative is constructed here, so no fixed root fiber is shown
+inhabited or infinite without that explicit hypothesis.  Do not describe this
+as a refutation of printed Proposition 3.25, and do not claim Proposition
+5.18, Proposition 7.2, an analytic rate, or Theorem 1.
