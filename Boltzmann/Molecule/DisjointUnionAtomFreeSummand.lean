@@ -1,6 +1,7 @@
 import Boltzmann.Molecule.DisjointUnion
 import Boltzmann.Molecule.Definition320
 import Boltzmann.Molecule.EmptyLineMolecule
+import Boltzmann.Combinatorics.FiniteMultigraphIso
 
 /-!
 # Adjoining the atom-free summand
@@ -13,13 +14,14 @@ components or layer clusters, so those comparisons have to be built.
 
 This module transports the atom, line, component, connection and initial-link
 data needed by Definition 3.20.  Clauses (1b) and (1d) survive the coproduct
-without any cluster hypothesis.  Clause (1a) survives only after explicitly
-supplying `AtomFreeSummandPreservesClusterData` below.
+without any cluster hypothesis.  Clauses (1a) and (1c) survive only after
+explicitly supplying `AtomFreeSummandPreservesClusterData` below; the
+bottom-initial-link half of (1c) is transported constructively.
 
 Not transported: the orientation of maximal ov-segments, the layer
 `C`-skeleton bonds, the layer clusters or their numerical invariants.  The
 cluster-preservation structure is an assumption rather than a constructed
-bridge; clause (1c) and the full representative predicate are not established.
+bridge; the full representative predicate is not yet assembled.
 
 The edge carrier is genuinely different -- the summand contributes one edge --
 so segment statements are phrased for edges named by the molecule rather than
@@ -31,6 +33,7 @@ namespace Boltzmann.Molecule
 namespace MoleculeData
 
 open RawIncidence
+open Boltzmann.Combinatorics
 
 variable (M : MoleculeData)
 
@@ -1087,6 +1090,171 @@ theorem definition320ClauseAAt_withAtomFreeLine
       exact (hclusters particleSource).1
     · rw [hrecollision]
       exact (hclusters recollisionSource).2
+
+/-! ## Clause (1c), conditional on the assumed layer-cluster data -/
+
+/-- Bottom-layer occurring lines are carried exactly by the left line naming. -/
+private def bottomLayerLineMap_withAtomFreeLine
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi) :
+    M.BottomLayerLine → M.withAtomFreeLine.BottomLayerLine :=
+  fun line ↦ ⟨inlLine M.incidence
+    (emptyLineData M.layers.bounds).incidence line.1, by
+      rw [linesOccurringAt_withAtomFreeLine M hlt]
+      exact Finset.mem_image.mpr ⟨line.1, line.2, rfl⟩⟩
+
+private theorem bottomLayerLineMap_withAtomFreeLine_injective
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi) :
+    Function.Injective (bottomLayerLineMap_withAtomFreeLine M hlt) := by
+  intro first second heq
+  apply Subtype.ext
+  apply (inlLine M.incidence
+    (emptyLineData M.layers.bounds).incidence).injective
+  exact congrArg Subtype.val heq
+
+private theorem bottomLayerLineMap_withAtomFreeLine_surjective
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi) :
+    Function.Surjective (bottomLayerLineMap_withAtomFreeLine M hlt) := by
+  intro target
+  have htarget : target.1 ∈
+      M.withAtomFreeLine.layers.linesOccurringAt M.layers.bounds.bottom :=
+    target.2
+  have himage : target.1 ∈
+      (M.layers.linesOccurringAt M.layers.bounds.bottom).image
+        (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence) := by
+    rw [← linesOccurringAt_withAtomFreeLine M hlt]
+    exact htarget
+  obtain ⟨source, hsource, hname⟩ := Finset.mem_image.mp himage
+  refine ⟨⟨source, hsource⟩, ?_⟩
+  apply Subtype.ext
+  exact hname
+
+/-- Exact vertex equivalence for the two bottom initial-link multigraphs. -/
+private noncomputable def bottomLayerLineEquiv_withAtomFreeLine
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi) :
+    M.BottomLayerLine ≃ M.withAtomFreeLine.BottomLayerLine :=
+  Equiv.ofBijective (bottomLayerLineMap_withAtomFreeLine M hlt)
+    ⟨bottomLayerLineMap_withAtomFreeLine_injective M hlt,
+      bottomLayerLineMap_withAtomFreeLine_surjective M hlt⟩
+
+@[simp]
+private theorem bottomLayerLineEquiv_withAtomFreeLine_apply
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
+    (line : M.BottomLayerLine) :
+    (bottomLayerLineEquiv_withAtomFreeLine M hlt line).1 =
+      inlLine M.incidence (emptyLineData M.layers.bounds).incidence line.1 :=
+  rfl
+
+/-- One named link joins the named bottom vertices exactly when the source
+link joins the source vertices.  No `ellLo = 1` assumption is used. -/
+private theorem bottomInitialLinkJoins_withAtomFreeLine_iff
+    (h : M.WellFormed) (hunion : M.withAtomFreeLine.WellFormed)
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
+    (link : M.incidence.Link) (first second : M.BottomLayerLine) :
+    M.withAtomFreeLine.BottomInitialLinkJoins hunion (linkEquiv M link)
+        (bottomLayerLineEquiv_withAtomFreeLine M hlt first)
+        (bottomLayerLineEquiv_withAtomFreeLine M hlt second) ↔
+      M.BottomInitialLinkJoins h link first second := by
+  unfold BottomInitialLinkJoins
+  rw [linkLines_withAtomFreeLine M h hunion link]
+  change Sym2.map (inlLine M.incidence
+      (emptyLineData M.layers.bounds).incidence)
+        (M.links.linkLines h.lineEndWellFormed link) =
+      Sym2.mk (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence first.1)
+        (inlLine M.incidence
+          (emptyLineData M.layers.bounds).incidence second.1) ↔ _
+  rw [← Sym2.map_mk]
+  exact (Sym2.map.injective
+    (inlLine M.incidence
+      (emptyLineData M.layers.bounds).incidence).injective).eq_iff
+
+/-- The bottom-edge predicate is preserved and reflected without using an
+`ellLo = 1` premise; it is transported on its actual subtype carrier. -/
+private theorem isBottomInitialLinkEdge_withAtomFreeLine_iff
+    (h : M.WellFormed) (hunion : M.withAtomFreeLine.WellFormed)
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
+    (link : M.incidence.Link) :
+    M.withAtomFreeLine.IsBottomInitialLinkEdge hunion (linkEquiv M link) ↔
+      M.IsBottomInitialLinkEdge h link := by
+  constructor
+  · rintro ⟨first, second, hjoins⟩
+    let sourceFirst := (bottomLayerLineEquiv_withAtomFreeLine M hlt).symm first
+    let sourceSecond := (bottomLayerLineEquiv_withAtomFreeLine M hlt).symm second
+    refine ⟨sourceFirst, sourceSecond,
+      (bottomInitialLinkJoins_withAtomFreeLine_iff M h hunion hlt
+        _ sourceFirst sourceSecond).mp ?_⟩
+    simpa [sourceFirst, sourceSecond] using hjoins
+  · rintro ⟨first, second, hjoins⟩
+    exact ⟨bottomLayerLineEquiv_withAtomFreeLine M hlt first,
+      bottomLayerLineEquiv_withAtomFreeLine M hlt second,
+      (bottomInitialLinkJoins_withAtomFreeLine_iff M h hunion hlt
+        link first second).mpr hjoins⟩
+
+/-- Exact edge-identity equivalence for the bottom initial-link graphs. -/
+private noncomputable def bottomInitialLinkEdgeEquiv_withAtomFreeLine
+    (h : M.WellFormed) (hunion : M.withAtomFreeLine.WellFormed)
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi) :
+    M.BottomInitialLinkEdge h ≃
+      M.withAtomFreeLine.BottomInitialLinkEdge hunion :=
+  Equiv.subtypeEquiv (linkEquiv M) fun link ↦
+    (isBottomInitialLinkEdge_withAtomFreeLine_iff M h hunion hlt link).symm
+
+@[simp]
+private theorem bottomInitialLinkEdgeEquiv_withAtomFreeLine_apply
+    (h : M.WellFormed) (hunion : M.withAtomFreeLine.WellFormed)
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
+    (edge : M.BottomInitialLinkEdge h) :
+    (bottomInitialLinkEdgeEquiv_withAtomFreeLine M h hunion hlt edge).1 =
+      linkEquiv M edge.1 :=
+  rfl
+
+/-- The complete bottom initial-link multigraph is carrier-exactly unchanged. -/
+noncomputable def bottomInitialLinkMultigraphIso_withAtomFreeLine
+    (h : M.WellFormed) (hunion : M.withAtomFreeLine.WellFormed)
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi) :
+    FiniteUndirectedMultigraphIso
+      (M.bottomInitialLinkMultigraph h)
+      (M.withAtomFreeLine.bottomInitialLinkMultigraph hunion) where
+  vertexEquiv := bottomLayerLineEquiv_withAtomFreeLine M hlt
+  edgeEquiv := bottomInitialLinkEdgeEquiv_withAtomFreeLine M h hunion hlt
+  endpoints_map edge := by
+    change M.withAtomFreeLine.bottomInitialLinkEndpoints hunion
+        (bottomInitialLinkEdgeEquiv_withAtomFreeLine M h hunion hlt edge) =
+      Sym2.map (bottomLayerLineEquiv_withAtomFreeLine M hlt)
+        (M.bottomInitialLinkEndpoints h edge)
+    generalize hp : M.bottomInitialLinkEndpoints h edge = endpoints
+    induction endpoints using Sym2.inductionOn with
+    | _ first second =>
+        rw [Sym2.map_mk]
+        apply (M.withAtomFreeLine.bottomInitialLinkEndpoints_eq_iff hunion
+          (bottomInitialLinkEdgeEquiv_withAtomFreeLine M h hunion hlt edge)
+          (bottomLayerLineEquiv_withAtomFreeLine M hlt first)
+          (bottomLayerLineEquiv_withAtomFreeLine M hlt second)).mpr
+        apply (bottomInitialLinkJoins_withAtomFreeLine_iff M h hunion hlt
+          edge.1 first second).mpr
+        exact (M.bottomInitialLinkEndpoints_eq_iff h edge first second).mp hp
+
+/-- Foresthood of the bottom initial-link graph transports without an
+`ellLo = 1` premise. -/
+theorem bottomInitialLinkGraphIsForest_withAtomFreeLine
+    (h : M.WellFormed) (hunion : M.withAtomFreeLine.WellFormed)
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
+    (hforest : M.BottomInitialLinkGraphIsForest h) :
+    M.withAtomFreeLine.BottomInitialLinkGraphIsForest hunion :=
+  (bottomInitialLinkMultigraphIso_withAtomFreeLine M h hunion hlt).isForest_iff.mp
+    hforest
+
+/-- Clause (1c) transports conditionally on the already explicit layer-cluster
+bridge; the bottom initial-link graph itself is transported constructively. -/
+theorem definition320ClauseC_withAtomFreeLine
+    (h : M.WellFormed) (hunion : M.withAtomFreeLine.WellFormed)
+    (hlt : M.layers.bounds.ellLo < M.layers.bounds.ellHi)
+    (hagrees : M.AtomFreeSummandPreservesClusterData h hunion)
+    (hclause : M.Definition320ClauseC h) :
+    M.withAtomFreeLine.Definition320ClauseC hunion :=
+  ⟨fun layer ↦ hagrees.clusterGraphIsForest layer (hclause.1 layer),
+    bottomInitialLinkGraphIsForest_withAtomFreeLine M h hunion hlt hclause.2⟩
 
 end MoleculeData
 
