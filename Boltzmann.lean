@@ -746,6 +746,7 @@ import Boltzmann.Molecule.Connections
 import Boltzmann.Molecule.Core
 import Boltzmann.Molecule.CumulantFormula
 import Boltzmann.Molecule.Definition320
+import Boltzmann.Molecule.Definition320AtomFreeClusterPremiseFreeObstruction
 import Boltzmann.Molecule.Definition320AtomFreeFixedRootFiberObstruction
 import Boltzmann.Molecule.Definition320LayerLineBounds
 import Boltzmann.Molecule.Definition320SizeBound
