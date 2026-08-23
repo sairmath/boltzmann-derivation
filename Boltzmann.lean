@@ -725,12 +725,15 @@ import Boltzmann.Main.StatementCandidate
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
 import Boltzmann.Molecule.AllODeletionNormalForm
+import Boltzmann.Molecule.AllParticleLineLifespanCoverage
+import Boltzmann.Molecule.AllParticleLineLifespanCoverageIsomorphism
 import Boltzmann.Molecule.AssociatedIntegral
 import Boltzmann.Molecule.AssociatedIntegralNaturality
 import Boltzmann.Molecule.AssociatedReductionAdjacency
 import Boltzmann.Molecule.AssociatedReductionIsoTransport
 import Boltzmann.Molecule.AssociatedTopologicalReduction
 import Boltzmann.Molecule.AssociatedTransport
+import Boltzmann.Molecule.AtomFreeLineLifespanCoverageBoundary
 import Boltzmann.Molecule.CMoleculeCSkeleton
 import Boltzmann.Molecule.CMoleculeReduction
 import Boltzmann.Molecule.Classification
@@ -749,6 +752,7 @@ import Boltzmann.Molecule.Definition320
 import Boltzmann.Molecule.Definition320AtomFreeClusterPremiseFreeObstruction
 import Boltzmann.Molecule.Definition320AtomFreeFixedRootFiberObstruction
 import Boltzmann.Molecule.Definition320LayerLineBounds
+import Boltzmann.Molecule.Definition320LifespanCoverageGap
 import Boltzmann.Molecule.Definition320SizeBound
 import Boltzmann.Molecule.Definition320TError
 import Boltzmann.Molecule.DeletedClusterGraph

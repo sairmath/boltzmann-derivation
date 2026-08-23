@@ -11088,3 +11088,98 @@ Each stable entry must record source version, printed page, section and number,
 equations, fully qualified Lean declaration, assumptions, quantifier
 dependencies, normalizations, representation bridges, status, reviewer, date,
 and a statement hash.
+
+## All-line lifespan boundary and corrected exact F predicates
+
+Freeze the following twenty new public declarations in exact dependency,
+source, print, and registry order:
+
+```lean
+Boltzmann.Molecule.LayerData.AllParticleLinesHaveNonemptyLifespan
+Boltzmann.Molecule.LayerData.exists_lineOccursAt_iff_finishLayer_contains_startLayer
+Boltzmann.Molecule.LayerData.allParticleLinesHaveNonemptyLifespan_iff
+Boltzmann.Molecule.LayerData.allParticleLinesHaveNonemptyLifespan_of_ellLo_eq_ellHi
+Boltzmann.Molecule.LayerData.lineOccursAt_atomLayer_of_atomOnLine
+Boltzmann.Molecule.LayerData.lineOccursAt_of_between_atomLayers
+Boltzmann.Molecule.LayerData.lineFinset_subset_biUnion_linesOccurringAt_of_allParticleLines
+Boltzmann.Molecule.LayerData.lineFinset_eq_biUnion_linesOccurringAt_of_allParticleLines
+Boltzmann.Molecule.LayerData.lineCount_le_sum_card_linesOccurringAt_of_allParticleLines
+Boltzmann.Molecule.MoleculeDataIso.allParticleLinesHaveNonemptyLifespan_iff
+Boltzmann.Molecule.MoleculeData.ExactIsFRepresentative.allParticleLinesHaveNonemptyLifespan
+Boltzmann.Molecule.MoleculeData.ExactIsFErrorRepresentative.allParticleLinesHaveNonemptyLifespan
+Boltzmann.Molecule.MoleculeData.ExactIsTRepresentative.allParticleLinesHaveNonemptyLifespan
+Boltzmann.Molecule.MoleculeData.ExactIsFTruncationErrorRepresentative.allParticleLinesHaveNonemptyLifespan
+Boltzmann.Molecule.MoleculeData.emptyLineData_not_allParticleLinesHaveNonemptyLifespan
+Boltzmann.Molecule.MoleculeData.withAtomFreeLine_not_allParticleLinesHaveNonemptyLifespan
+Boltzmann.Molecule.MoleculeData.not_exactIsFRepresentative_withAtomFreeLine
+Boltzmann.Molecule.MoleculeData.not_exactIsFErrorRepresentative_withAtomFreeLine
+Boltzmann.Molecule.MoleculeData.not_exactIsFTruncationErrorRepresentative_withAtomFreeLine
+Boltzmann.Molecule.exists_isFRepresentative_not_allParticleLinesHaveNonemptyLifespan
+```
+
+Freeze the existing declaration statements of
+`MoleculeData.ExactIsFRepresentative`,
+`MoleculeData.ExactIsFErrorRepresentative`, and
+`MoleculeData.ExactIsFTruncationErrorRepresentative` with exactly one new
+conjunction after their two layer-bound equalities:
+
+```lean
+M.data.layers.AllParticleLinesHaveNonemptyLifespan
+```
+
+All pre-existing clause-(1a)--(1d) carriers, dependent layer quantifiers,
+strict-top guards, caps, graph forest conclusions, and truncation-top clause
+remain literal after this insertion.  Freeze
+`MoleculeData.ExactIsTRepresentative` byte-for-byte at its former statement;
+coverage follows from its two singleton-bound equalities and is exposed only
+by the new projection theorem.
+
+The source interpretation is Definition 3.1, printed pages 25--26; Definition
+3.18, printed page 31; Definition 3.20, printed pages 31--32; Proposition
+10.4(5), printed pages 96--97; and Appendix B, Table 3, printed page 189.
+Equations (5.88)--(5.89), printed pages 57--58, and Proposition 7.2, Part 1,
+printed page 63, are downstream consistency checks, not additional premises.
+
+Freeze the exact representation bridge: the source and target raw line
+quantifiers are related only by `MoleculeDataIso.incidenceIso.lineEquiv`, and
+the dependent physical layers are related only by explicit `bounds_eq` casts
+and `FinishLayer.contains_cast`.  No definitional equality between carriers
+is part of the statement.
+
+Freeze the nonclaims.  The boundary adds no root-nonempty condition and does
+not exclude an atom-free line with a nonempty lifespan.  The legacy
+`IsFRepresentative` statement is unchanged and does not imply the boundary
+when `1 < parameters.ell`.  The C159--C188 atom-free fiber results therefore
+remain legacy-encoding diagnostics and do not apply to the corrected exact
+predicate.  No corrected Proposition-3.25 root-fiber enumeration, bridge to
+Definition 5.7, complete Proposition 3.25, Proposition 5.18, Proposition 7.2,
+rate, or Theorem 1 is frozen here.
+
+Freeze the production owners as follows:
+
+```text
+AllParticleLineLifespanCoverage.lean
+  7d4cecad2aa30188c676472393214aa118a7314b502ed68a4817f633a05cb4f1
+  162 lines / 6746 bytes / imports 1 / public 9 / private 0
+AllParticleLineLifespanCoverageIsomorphism.lean
+  e676e9bd1760714a2fc901f7545aecfa0cffaa16637fe252c403c7aabb04a622
+  48 lines / 1809 bytes / imports 2 / public 1 / private 0
+AtomFreeLineLifespanCoverageBoundary.lean
+  001f12839fd42687fa3bf476da6662a2c28f13156f0a7afbd851b173a346e70d
+  108 lines / 4896 bytes / imports 3 / public 5 / private 0
+Definition320LifespanCoverageGap.lean
+  030648d0eda7b07ab99279a323ac1189252c986e79b58ce7db555ffb51597751
+  255 lines / 10847 bytes / imports 1 / public 1 / private 15
+ExactDefinition320.lean
+  7550fec247389bbb6053e1bed8a800f1ab54393ce2eaa911397b667604c92962
+  1188 lines / 54616 bytes / imports 3 / lexical public 97 / private 0
+Definition320AtomFreeClusterPremiseFreeObstruction.lean
+  f280c9f978eea364b9ea27fd5d67cebd0212711d7c1e6ffb974f89b91dd00517
+  186 lines / 9105 bytes / theorem statements unchanged
+```
+
+The clean predecessor is
+`663ad4d3fecfb011f0bc09f1a3999a1b183357d3`.  Strict final-byte compilation
+and the exact twenty-declaration audit give only `[propext,
+Classical.choice, Quot.sound]`.  Full verification passes all ten gates at
+9513/857/858/DAG 857-1823/5760/7913/English 16/links 16-11.

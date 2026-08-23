@@ -65,7 +65,7 @@ locally numbered equation.
 
 | Stable ID | Kind | Section | Printed page | Equations | Tier | Frozen content and direct dependencies |
 |---|---|---:|---:|---|---|---|
-| D-3.1 | Definition | 3.1 | 25 | - | LB | Layered molecule incidence structure: atoms, edges, bonds, ends, particle lines, layers, and links. Depends on D-1.6. |
+| D-3.1 | Definition | 3.1 | 25 | - | LB | Layered molecule incidence structure: atoms, edges, bonds, ends, particle lines, layers, and links.  The lifespan endpoints of every raw particle line are read with the nonempty-occurrence semantics made explicit by P-10.4(5); Appendix B, Table 3 corroborates the first/last-occurrence reading. Depends on D-1.6. |
 | D-3.2 | Definition | 3.1 | 26 | - | LB | Full molecule, meaning no fixed ends. Depends on D-3.1. |
 | D-3.3 | Definition | 3.1 | 26 | - | LB | Labels and root particle lines. Depends on D-3.1. |
 | D-3.5 | Definition | 3.1 | 27 | - | LB | Parent and descendant ordering of atoms. Depends on D-3.1. |
@@ -166,7 +166,7 @@ locally numbered equation.
 |---|---|---:|---:|---|---|---|
 | P-10.1 | Proposition | 10 | 95-96 | 10.1-10.2 | LB | Replace the initial-link forest by degree-1 or degree-2 pathlike link sets. Depends on P-5.18 and finite forest theory. |
 | D-10.3 | Definition | 10 | 96 | - | LB | Layer-interval notation. Depends on D-3.18. |
-| P-10.4 | Proposition | 10 | 96-98 | - | LB | Nine structural invariants used by all cutting algorithms. Depends on D-3.20, D-3.8, P-7.2, P-10.1, and D-10.3. Property (2) crosses the physical-realization boundary. |
+| P-10.4 | Proposition | 10 | 96-98 | - | LB | Nine structural invariants used by all cutting algorithms.  Property (5) explicitly places every raw particle line in at least one D-3.18 layer and gives the atom-layer/intermediate-layer occurrence laws. Depends on D-3.20, D-3.18, D-3.8, P-7.2, P-10.1, and D-10.3. Property (2) crosses the physical-realization boundary. |
 
 ### 3.10 Section 11 - toy algorithms
 

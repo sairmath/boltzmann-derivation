@@ -9114,6 +9114,39 @@ paths: the two new sources, umbrella, both registries, and five English
 ledgers.  During dirty static integration the index is empty and no integrated
 Lean/full verification, staging, or commit occurs.
 
+### All-particle-line lifespan coverage and Definition-3.20 encoding gap
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1, printed pp. 25--26; Appendix B, Table 3, printed p. 189; Proposition 10.4(5), printed pp. 96--97 | `Boltzmann.Molecule.LayerData.AllParticleLinesHaveNonemptyLifespan`, `Boltzmann.Molecule.LayerData.exists_lineOccursAt_iff_finishLayer_contains_startLayer`, `Boltzmann.Molecule.LayerData.allParticleLinesHaveNonemptyLifespan_iff` | Quantifies over every identity in the complete raw line carrier.  Endpoint order is equivalent to occurrence in at least one physical layer.  Table 3 supplies the first/last-occurrence reading; Proposition 10.4(5) supplies the explicit all-line assertion omitted locally for atom-free lines in Definition 3.1. |
+| Definition 3.18, printed p. 31; Proposition 10.4(5), printed pp. 96--97; downstream consistency with (5.88)--(5.89), printed pp. 57--58, and Proposition 7.2, Part 1, printed p. 63 | `Boltzmann.Molecule.LayerData.lineFinset_subset_biUnion_linesOccurringAt_of_allParticleLines`, `Boltzmann.Molecule.LayerData.lineFinset_eq_biUnion_linesOccurringAt_of_allParticleLines`, `Boltzmann.Molecule.LayerData.lineCount_le_sum_card_linesOccurringAt_of_allParticleLines` | The complete raw line finset equals the union of literal layer-occurrence finsets, and its cardinality is bounded by the sum of their cardinalities.  The union is deliberately not made disjoint; no aggregate equality is used to infer a termwise fact. |
+| Proposition 10.4(5), second and third sentences, printed pp. 96--97 | `Boltzmann.Molecule.LayerData.lineOccursAt_atomLayer_of_atomOnLine`, `Boltzmann.Molecule.LayerData.lineOccursAt_of_between_atomLayers` | Reuses the existing `AtomsWithinLifespans` law.  The intermediate-layer theorem keeps the two atom identities, their common line, and both numerical layer inequalities explicit. |
+| Definition 3.20(3), printed p. 32 | `Boltzmann.Molecule.LayerData.allParticleLinesHaveNonemptyLifespan_of_ellLo_eq_ellHi`, `Boltzmann.Molecule.MoleculeData.ExactIsTRepresentative.allParticleLinesHaveNonemptyLifespan` | Equal lower and upper bounds force coverage for every raw line, including an atom-free line.  `ExactIsTRepresentative` itself is not strengthened. |
+| Definition 3.3, printed p. 26, as an implementation-representation obligation | `Boltzmann.Molecule.MoleculeDataIso.allParticleLinesHaveNonemptyLifespan_iff` | Explicitly transports the complete line quantifier through `lineEquiv` and physical layers through `bounds_eq`; this is an implementation bridge, not a new paper theorem. |
+| Definition 3.20(1), (2), and (4), printed pp. 31--32, read with Proposition 10.4(5) | `Boltzmann.Molecule.MoleculeData.ExactIsFRepresentative`, `Boltzmann.Molecule.MoleculeData.ExactIsFErrorRepresentative`, `Boltzmann.Molecule.MoleculeData.ExactIsFTruncationErrorRepresentative` and their `allParticleLinesHaveNonemptyLifespan` projections | Each corrected exact predicate now carries the all-line boundary explicitly.  All former clause carriers, quantifiers, caps, forest conditions, and exceptional-top conclusions remain in the same order after that conjunction. |
+| Lean encoding diagnostic, not a paper result | `Boltzmann.Molecule.MoleculeData.emptyLineData_not_allParticleLinesHaveNonemptyLifespan`, `Boltzmann.Molecule.MoleculeData.withAtomFreeLine_not_allParticleLinesHaveNonemptyLifespan`, the three `not_exact..._withAtomFreeLine` theorems, and `Boltzmann.Molecule.exists_isFRepresentative_not_allParticleLinesHaveNonemptyLifespan` | The reversed atom-free line fails coverage on a strict interval, while a fully constructed witness satisfies all four legacy `IsFRepresentative` clauses.  This proves a legacy-predicate non-implication and blocks the old coproduct from the corrected predicates; it is not a paper counterexample. |
+
+No root-nonempty premise is introduced.  Empty ends are not excluded: only a
+line absent from every physical layer violates the boundary.  The
+`MoleculeDataIso` theorem is the required bidirectional representation bridge;
+neither its line carrier nor its dependent layer carrier is silently cast.
+
+Freeze the five changed/new mathematical owners at SHA-256
+`7d4cecad2aa30188c676472393214aa118a7314b502ed68a4817f633a05cb4f1`,
+`e676e9bd1760714a2fc901f7545aecfa0cffaa16637fe252c403c7aabb04a622`,
+`001f12839fd42687fa3bf476da6662a2c28f13156f0a7afbd851b173a346e70d`,
+`030648d0eda7b07ab99279a323ac1189252c986e79b58ce7db555ffb51597751`,
+and `7550fec247389bbb6053e1bed8a800f1ab54393ce2eaa911397b667604c92962`
+in the source order recorded in `docs/PROGRESS.md`.  The C188 comment-only
+scope correction is frozen at
+`f280c9f978eea364b9ea27fd5d67cebd0212711d7c1e6ffb974f89b91dd00517`;
+its theorem statements are unchanged.
+
+The current Proposition-3.25 F root fiber and enumeration package still use
+the legacy predicate.  No equivalence to a corrected exact quotient is
+claimed.  This checkpoint proves no complete Proposition 3.25, Proposition
+5.18, Proposition 7.2, rate, or Theorem 1.
+
 ### Proposition-7.2 plane-tree counting kernel
 
 | Direct paper source | Lean declaration | Exact status |
