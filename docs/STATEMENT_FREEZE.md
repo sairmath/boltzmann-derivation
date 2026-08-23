@@ -11183,3 +11183,59 @@ The clean predecessor is
 and the exact twenty-declaration audit give only `[propext,
 Classical.choice, Quot.sound]`.  Full verification passes all ten gates at
 9513/857/858/DAG 857-1823/5760/7913/English 16/links 16-11.
+
+## Source-exact regular-F root-fiber enumeration boundary
+
+Freeze these eight public declarations in exact source, print, and registry
+order:
+
+```lean
+Boltzmann.Molecule.ExactDefinition320FRootFiber
+Boltzmann.Molecule.ExactDefinition320FRootFiber.mk
+Boltzmann.Molecule.exactDefinition320FRootFiberEquivDefinition320RootFiber
+Boltzmann.Molecule.Proposition325SourceExactFRootFiber
+Boltzmann.Molecule.Proposition325SourceExactFRootFiberEnumerations
+Boltzmann.Molecule.Proposition325LegacyToSourceExactFRootFiberEquivalences
+Boltzmann.Molecule.Proposition325ExactRootFiberClassEnumerations.toSourceExactF
+Boltzmann.Molecule.not_forall_isFRepresentative_iff_exactIsFRepresentative
+```
+
+The paper carrier is the regular-F summand of equation (3.17), printed page
+34, with Definition 3.3 labels on printed page 26 and Definition 3.20(1) on
+printed page 31.  Freeze the dependencies literally: every positive cumulant
+layer `ell`, every `H : Finset ℕ` satisfying the existing subtype premise
+`H ⊆ paperParticleLabelSet (A ell)`, the corrected
+`ExactIsFRepresentative (fParameters ell)` quotient, and equality of its
+class root-label finset to `H`.
+
+Freeze the two implementation representations separately.  The named
+quotient-specific fiber is a subtype of `ExactDefinition320F`; the generic
+fiber is `Definition320RootFiber` applied to exactly the corrected predicate.
+They are connected only by the registered fieldwise `Equiv`.  The conditional
+constructor retains the representative's literal root finset.
+
+Freeze legacy migration as a premise, not an identification.  The equivalence
+family is quantified separately over every dependent `ell, H`, and
+`.toSourceExactF` reads that exact field before composing the old
+`FiniteEnumeration.equiv`.  On `1 < parameters.ell`, the final theorem proves
+that the identity representative map cannot obtain such a bridge from a
+pointwise predicate iff.  It does not assert nonexistence of an arbitrary
+fiber equivalence.
+
+Freeze the nonclaims: the enumeration record is not constructed; no fiber is
+proved finite or unconditionally inhabited.  F-error, T, T-error, and
+truncation-error carriers are not migrated.  No Definition-3.23 integral
+semantics, formula, main context, Definition-5.7 multi-layer bridge, complete
+Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1 is
+included.
+
+Freeze
+`Boltzmann/Molecule/Proposition325SourceExactFRootFiberEnumerationBoundary.lean`
+at SHA-256
+`602eb681a291378a1f907e5d6644e986c8836df7693c01da08f2b49a4eda8acc`
+(133 lines, 5967 bytes, two direct imports, eight public declarations, one
+private noncomputable transport helper).  The clean predecessor is
+`b662bb201ce2c472f21b1a36429bb1af9a686f6a`.  Strict final-byte compilation
+and the exact public audit give only `[propext, Classical.choice,
+Quot.sound]`.  Full verification passes all ten gates at
+9514/858/859/DAG 858-1825/5768/7921/English 16/links 16-11.
