@@ -9272,3 +9272,35 @@ constructor, adjacent-label identification, global gluing, quotient
 equivalence, enumeration, integral realization, equation (5.88), complete
 Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1 is
 proved by this carrier bridge.
+
+### Equation-(5.87) classes, coherent sequences, and adjacent interfaces
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.3, printed p. 26; Definitions 5.7 and 5.11, printed pp. 41 and 48; equation (5.87), printed p. 57 | `Boltzmann.HardSphere.Definition511FAtRoot`, `Boltzmann.HardSphere.classRootLabelSet_definition511FAtRoot` | Quotients the exact arbitrary-root one-layer representatives by the unchanged Definition-3.3 relation.  Every class retains the displayed literal root finset H. |
+| The original `[s]` Definition-5.11 implementation | `Boltzmann.HardSphere.definition511FAtRootIccEquiv`, `Boltzmann.HardSphere.definition511FAtRootIccEquiv_mk` | Explicit quotient equivalence at `H = Finset.Icc 1 s`; it commutes with representative class constructors and preserves the literal class root-label set. |
+| Equation (5.87), printed p. 57 | `Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence` | Stores literal roots on `[0:ell]` and coherent one-layer representatives on `[1:ell]`.  The piece at absolute k uses exactly `(Lambda_k,Gamma)`, has root set `H_k`, retains `H_{k-1} ⊆ p(M_k)`, and satisfies the full label-level Definition-5.14 descent predicate. |
+| The merge construction between (5.87) and (5.88), printed pp. 57--58 | `Boltzmann.Molecule.LineLabeling.adjacentInterfaceLineEquiv`, `Boltzmann.Molecule.adjacentInterfaceEndEquiv`, `Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence.interfaceEndEquiv` | Explicit label-preserving equivalences between left root lines/top ends and right same-labeled lines/bottom ends.  They identify no unrelated equal labels and construct no bond or quotient carrier. |
+| The second bullet after (5.88), printed p. 58 | `Boltzmann.Molecule.initialLinkLabelSet`, `Boltzmann.Molecule.linesLabeledBy_initialLinkLabelSet`, `Boltzmann.Molecule.definition514RootDescendsIntoLabels_of_initialLinkLabelSet_eq_iff` | Defines exactly the literal labels of lines involved in initial links and proves the exact line pullback.  Equality with a displayed `H_0` remains an explicit premise. |
+
+The sequence uses representatives because a previous root set can label
+non-root lines of the current piece, data not preserved by the coarse
+Definition-3.3 relation.  Its exposed `pieceClass` therefore does not imply
+that every coherence field descends pointwise to a product of quotient
+classes.
+
+Freeze `ExactDefinition57AtRootClasses.lean`,
+`Equation588AdjacentInterface.lean`, and
+`Equation587ExactRegularRepresentativeSequence.lean` at respective SHA-256
+values
+`5bd430c104e023a1371d04c67c828312127cefab1409f41da6927f581bfc7609`,
+`64637e57d91d642907651b09b56430aaaa93eea72b11bd576b0e690cdf3936a0`,
+and `25e2049da006e09f6a5e89949dc0d18c3799542cb52dcb133f56b4f323c3d165`,
+with verified totals 9519/863/864/DAG 863-1834/5852/8005/English 16/links
+16-11.
+
+No exact `H_0` sequence field, coherent-sequence quotient, gluing pushout,
+bond insertion, lifespan reconstruction, tagged equation-(5.89)
+decomposition, equation (5.88), corrected Definition-3.20 representative,
+enumeration, integral realization, complete Proposition 3.25, Proposition
+5.18, Proposition 7.2, rate, or Theorem 1 is proved here.

@@ -24398,3 +24398,106 @@ full verification passes all ten gates: 9516 build jobs, 860 umbrella
 modules, 861 trust-audited Lean files, an 860-module/1828-edge internal DAG,
 5795 audited declarations, English 16, documentation links 16 files/11 local
 links, and 7948 blueprint declarations.
+
+## Arbitrary-root classes and the exact equation-(5.87) sequence interface
+
+### Arbitrary-root Definition-5.11 quotient
+
+Equation (5.87) on printed page 57 sums over Definition-3.3 classes of a
+single-layer Definition-5.7 representative at every positive layer.  The new
+`Definition511FAtRoot parameters ell H` is the quotient of exactly the C191
+arbitrary-root predicate.  Its class constructor and equality theorem retain
+the existing Definition-3.3 relation without adding physical-label data.
+Every class has literal `classRootLabelSet = H`.
+
+At `H = Finset.Icc 1 s`, `definition511FAtRootIccEquiv` is an explicit
+quotient equivalence to the existing `Definition511F`.  It commutes with the
+two representative class constructors and preserves the literal class root
+finset.  This is a two-way implementation bridge, not a normalization by
+cardinality.
+
+### Adjacent line/end carriers and the exact initial-link set
+
+The construction preceding equation (5.88) merges, for every label in
+`H_k`, the unique top end of a root line in `M_k` with the unique bottom end
+of the same-labeled line in `M_{k + 1}`.  `rootLineEquivRootLabelSet` first
+identifies the left root-line subtype with its literal root-label subtype.
+`adjacentInterfaceLineEquiv` then composes that equivalence with the C192
+label-pullback equivalence on the right.  Both directions have registered
+pointwise label laws.
+
+`RootTopEnd` and `LinesLabeledByBottomEnd` are restricted end-edge carriers,
+not raw line aliases.  The well-formed line/top-end and line/bottom-end
+equivalences yield `adjacentInterfaceEndEquiv`; its owner and owner-label laws
+state exactly which line each matched end belongs to.  No end identities are
+silently identified.
+
+The paper's bullet after (5.88) says `H_0` is precisely the particle lines
+involved in initial links.  `linesWithInitialLink` and `initialLinkLabelSet`
+give those exact line and literal-label finsets.  Membership is bidirectional,
+the label set lies in the complete label set, and its C192 pullback is exactly
+the initial-link line finset.  The two Definition-5.14 iff theorems expose the
+canonical and substituted `H_0` interfaces without turning root descent into
+global clause (1d).
+
+### Coherent representative sequence
+
+`Equation587ExactRegularRepresentativeSequence parameters ell H` keeps the
+paper's dependencies literally:
+
+- `roots` is indexed by `CumulantLayerIndex ell`, the exact interval
+  `[0 : ell]`;
+- `pieces` is indexed by `PositiveCumulantLayerIndex ell`, the exact interval
+  `[1 : ell]`;
+- the piece at local and absolute layer `k` uses exactly `(Lambda_k, Gamma)`
+  through an explicit embedding into `[1 : L]`;
+- its root set is `H_k`, its label-level Definition-5.14 field contains both
+  `H_{k - 1} ⊆ p(M_k)` and the full root-descent predicate; and
+- the terminal literal root set is exactly the queried `H`.
+
+Each coherent representative exposes its arbitrary-root Definition-5.11
+class and exact class root set.  For adjacent indices, a proved equality of
+the current and previous root indices supplies the line and restricted-end
+interface equivalences with no extra matching premise.  The terminal
+representative and terminal class both retain root set `H`.
+
+The structure deliberately stores representatives.  Definition 3.3
+preserves root labels but can forget a previous-layer label when that label
+belongs to a non-root line of the current piece.  Thus the ordinary product
+of coarse quotient classes is not silently treated as a coherent dependent
+sequence.
+
+### Scope, freeze, and verification
+
+No equality `H_0 = initialLinkLabelSet M_1` is built into the displayed
+equation-(5.87) carrier; that additional exact premise is available for a
+future pregluing structure.  No coherent-sequence quotient, finite carrier
+pushout, bond insertion, lifespan/incidence reconstruction, tagged
+decomposition (5.89), equation (5.88), corrected Definition-3.20
+representative, fixed-root equivalence, enumeration, integral realization,
+complete Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or
+Theorem 1 is constructed here.
+
+The clean verified predecessor is
+`44d6a45`.  Freeze the three production owners as follows:
+
+- `ExactDefinition57AtRootClasses.lean`: SHA-256
+  `5bd430c104e023a1371d04c67c828312127cefab1409f41da6927f581bfc7609`,
+  111 lines, 4651 bytes, three direct imports, eight public declarations,
+  no private declaration;
+- `Equation588AdjacentInterface.lean`: SHA-256
+  `64637e57d91d642907651b09b56430aaaa93eea72b11bd576b0e690cdf3936a0`,
+  292 lines, 12207 bytes, one direct import, twenty-two public declarations,
+  no private declaration; and
+- `Equation587ExactRegularRepresentativeSequence.lean`: SHA-256
+  `25e2049da006e09f6a5e89949dc0d18c3799542cb52dcb133f56b4f323c3d165`,
+  334 lines, 14367 bytes, two direct imports, twenty-seven public
+  declarations, no private declaration.
+
+Strict final-byte compilation, the forbidden-construct scan, and the exact
+fifty-seven-declaration public axiom audit pass.  Every declaration has exact
+axiom closure `[propext, Classical.choice, Quot.sound]` and occurs once in
+both registries in source order.  The staged full verification passes all ten
+gates: 9519 build jobs, 863 umbrella modules, 864 trust-audited Lean files,
+an 863-module/1834-edge internal DAG, 5852 audited declarations, English 16,
+documentation links 16 files/11 local links, and 8005 blueprint declarations.
