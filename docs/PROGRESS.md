@@ -26084,3 +26084,58 @@ Next frontier: prove pointwise that a fixed source-piece line maps to a
 candidate line occurring in that exact layer and conversely recover a unique
 source line from any candidate occurrence.  Package this as an explicit
 `Equiv`, then construct the corresponding atom and crossing-line bridges.
+
+## 2026-08-23 - CYCLE 213: exact occurring-line and atom-layer carriers
+
+CYCLE 213 constructs two explicit fixed-piece carrier equivalences.  First,
+a literal source atom is encoded through the registered tagged-atom
+equivalence.  Restricting that equivalence to the candidate's exact physical
+layer gives a source `Atom` equivalence with candidate `atomsAt`; the inverse
+proof decodes the raw atom, recovers its dependent piece tag pointwise, and
+then aligns the source atom carrier.  No atom count is used.
+
+Second, a literal source line is sent through the exact tagged-line quotient
+and `equation588PushoutLineEquivIdentity`.  The forward theorem shows that its
+candidate image occurs at the source piece's exact layer using the least and
+greatest full literal occurrences.
+
+The reverse theorem decodes an arbitrary candidate line occurring at the
+fixed layer.  A physical finish directly bounds the layer by the greatest
+occurrence.  For a root-sentinel finish, a new theorem proves that the
+greatest literal occurrence must be terminal: a nonterminal sentinel is a
+source root line, so the adjacent interface constructs a strictly later
+occurrence with the same owner, contradicting maximality.  Order-connectedness
+of the full occurrence-index set then recovers a literal source line in the
+requested piece.  Fixed-piece quotient injectivity gives uniqueness, and the
+pointwise map is packaged as a genuine `Equiv` with the candidate
+`linesOccurringAt` subtype.
+
+The frozen production files are:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateAtomLayerEquiv.lean
+  d912a4348f9486c96f8843b11931fc32bac7fc7c025bfe9a91ed112780bf7a9f
+  103 lines / 4209 bytes / imports 1 / public 4 / private 0
+Boltzmann/HardSphere/Equation588CandidateOccurringLineEquiv.lean
+  8603028f43f4d178d39dddd5ddfe2b6c42ec122233ca4f6167e7713ec6d12009
+  358 lines / 17359 bytes / imports 1 / public 12 / private 0
+```
+
+The clean verified predecessor is
+`0e4b7b56d08ca6c3e1246b903f48652682715d2f`.  All sixteen explicit public
+declarations are registered exactly once in their two source orders and
+audited within `[propext, Classical.choice, Quot.sound]`.  Full staged
+verification passes all ten gates at 9572 build jobs, 916 umbrella modules,
+917 trust-audited Lean files, a 916-module/1923-edge internal DAG, 6771
+audited declarations, 8924 blueprint declarations, English 16, and
+documentation links 16 files/11 local links.  No push.
+
+This checkpoint proves no crossing-line or terminal-root equivalence, root
+label set, component or cluster transport, Definition-3.20 clause,
+representative membership, equation (5.88), or downstream enumeration or
+analytic result.
+
+Next frontier: characterize candidate crossing at a fixed piece exactly by
+the source piece's `RootLine` predicate, package the resulting explicit
+equivalence, specialize it at the terminal piece, and prove the conditional
+candidate root-label set is exactly `H`.

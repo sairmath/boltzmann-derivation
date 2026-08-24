@@ -9812,3 +9812,27 @@ This checkpoint does not prove any layer component, cluster, crossing-line,
 or auxiliary-forest field; it therefore proves no corrected representative,
 terminal root fiber, equation (5.88), or downstream enumeration or analytic
 result.
+
+### CYCLE 213: exact fixed-piece atom and occurring-line carriers
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| The source-piece atoms retained in the merge before equation (5.88), printed pp. 57--58; Definition 3.18's induced layer molecule | `Boltzmann.HardSphere.equation588PieceAtomEquivCandidateAtomsAt`, `Boltzmann.HardSphere.equation588PieceAtomEquivCandidateAtomsAt_value`, `Boltzmann.HardSphere.equation588PieceAtomEquivCandidateAtomsAt_tag`, `Boltzmann.HardSphere.equation588PieceAtomEquivCandidateAtomsAt_layer` | Restricts the registered tagged-atom implementation equivalence to the exact candidate `atomsAt` subtype.  The inverse recovers the dependent source-piece tag pointwise; no atom-cardinality equality is used. |
+| Equations (5.89)--(5.91), printed p. 58; Definition 3.18's `p(M_k)` | `Boltzmann.HardSphere.equation588PieceLineToCandidateRaw_lineOccursAt`, `Boltzmann.HardSphere.equation588LastOccurrence_piece_eq_terminal_of_rootSentinel`, `Boltzmann.HardSphere.equation588CandidateLineOccursAt_exists_pieceLine`, `Boltzmann.HardSphere.equation588_exists_pieceLine_iff_mem_candidateLinesOccurringAt`, `Boltzmann.HardSphere.equation588PieceLineEquivCandidateLinesOccurringAt` | Proves both directions between literal fixed-piece lines and candidate lines occurring in that layer.  A nonterminal root sentinel is ruled out by constructing the next interface occurrence; an intermediate source occurrence is recovered through order-connectedness of the full literal occurrence set.  The final result is an explicit carrier equivalence, not a count. |
+
+Freeze `Boltzmann/HardSphere/Equation588CandidateAtomLayerEquiv.lean` at
+SHA-256
+`d912a4348f9486c96f8843b11931fc32bac7fc7c025bfe9a91ed112780bf7a9f`
+with 103 lines, 4209 bytes, one import, four explicit public declarations,
+and no private declarations.  Freeze
+`Boltzmann/HardSphere/Equation588CandidateOccurringLineEquiv.lean` at SHA-256
+`8603028f43f4d178d39dddd5ddfe2b6c42ec122233ca4f6167e7713ec6d12009`
+with 358 lines, 17359 bytes, one import, twelve explicit public declarations,
+and no private declarations.  Exact source-order registration and the public
+axiom audit pass within `[propext, Classical.choice, Quot.sound]`.  Full staged
+verification passes at
+9572/916/917/DAG 916-1923/6771/8924/English 16/links 16-11.
+
+This checkpoint does not prove a crossing-line or terminal-root equivalence,
+the terminal root-label set, any Definition-3.20 clause or representative,
+equation (5.88), or a downstream enumeration or analytic result.

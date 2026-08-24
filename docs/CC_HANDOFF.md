@@ -4121,3 +4121,54 @@ one literal source piece's line carrier and the candidate
 and use fixed-piece quotient injectivity for uniqueness; do not use equal
 cardinalities.  CYCLE 212 itself proves no representative clause, root fiber,
 or equation (5.88).
+
+## 46. CYCLE 213: exact fixed-piece atom and occurring-line carriers
+
+The clean verified predecessor is `0e4b7b5`.  CYCLE 213 adds two production
+modules and replaces both relevant cardinality-level intuitions by actual
+dependent carrier equivalences.
+
+Use `equation588PieceAtomEquivCandidateAtomsAt` for atoms.  Its value is
+literally `equation588TaggedAtomEquivIdentity sequence` applied to the tagged
+pair `⟨piece, atom⟩`.  The `_tag` law recovers that full dependent pair and the
+`_layer` law names the exact candidate physical layer.
+
+For lines, the raw map is `equation588PieceLineToCandidateRaw`.  It first
+forms `equation588PushoutLineMk sequence ⟨piece, line⟩` and then crosses the
+registered pushout-to-raw equivalence.  Its fixed-piece injectivity must remain
+pointwise.
+
+The crucial reverse boundary is
+`equation588LastOccurrence_piece_eq_terminal_of_rootSentinel`.  Do not assume
+that a source root sentinel is automatically terminal.  The proof constructs
+the next positive piece, transports the root through `interfaceLineEquiv`,
+uses `equation588PushoutLineMk_interface_eq`, and contradicts the greatest
+full occurrence.  This feeds
+`equation588CandidateLineOccursAt_exists_pieceLine`, whose intermediate
+literal occurrence is obtained from the existing `OrdConnected` theorem.
+
+The final carrier endpoint is
+`equation588PieceLineEquivCandidateLinesOccurringAt`.  It is built from a
+pointwise bijective subtype map, not from equal finite cardinalities.
+
+Freeze the sources:
+
+```text
+Equation588CandidateAtomLayerEquiv.lean
+  d912a4348f9486c96f8843b11931fc32bac7fc7c025bfe9a91ed112780bf7a9f
+  103 lines / 4209 bytes / imports 1 / public 4 / private 0
+Equation588CandidateOccurringLineEquiv.lean
+  8603028f43f4d178d39dddd5ddfe2b6c42ec122233ca4f6167e7713ec6d12009
+  358 lines / 17359 bytes / imports 1 / public 12 / private 0
+```
+
+All sixteen declarations are registered exactly once in source order and
+audited within `[propext, Classical.choice, Quot.sound]`.  The final ten-gate
+metrics are 9572/916/917/DAG 916-1923/6771/8924, English 16, links 16-11.  No
+push.
+
+Next, prove `source RootLine` iff the encoded candidate line crosses the exact
+piece layer, then package the crossing subtype equivalence.  The last-occurrence
+terminal theorem is available, but the proof still must recover a root line at
+the cut through an actual interface occurrence.  CYCLE 213 itself proves no
+root fiber, representative, or equation (5.88).
