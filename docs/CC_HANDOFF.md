@@ -3609,3 +3609,92 @@ packaging `LinePathWellFormed`.  CYCLE 203 proves none of those global facts,
 and it still proves no parent acyclicity, lifespan, layers, links, molecule,
 corrected representative, equation (5.88) or (5.89), Proposition 3.25,
 Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+## 37. CYCLE 204: complete dependent fold, endpoints, and global nodup
+
+The clean verified predecessor is `12a3e94`.  CYCLE 204 adds six production
+modules and closes the ordered-fold construction and global list-nodup
+obligations.  It does not close reverse edge-fiber coverage.
+
+`Equation588NonemptyOccurrenceIndex sequence owner` is the exact occurrence
+index subtype carrying pointwise nonemptiness.  Use
+`equation588OrderedNonemptyOccurrenceIndicesAttached_map_val` whenever proof
+fields must be forgotten; do not identify this subtype list definitionally
+with the base list.  The right-associated construction is
+`equation588OrderedRawTraversalFold`.  Its `whole` equality is essential: it
+names the exact adjacent compression bond at each recursive splice.
+
+The exact fold edge membership API is
+
+```text
+equation588OrderedRawTraversalFold_edge_mem_iff_exists_chosenSourceSegment
+```
+
+and returns a witnessed attached index, membership in the folded suffix, and
+membership in that chosen segment's complete edge list.  Its underlying
+`toFinset` theorem is an edge-set equality only.  Do not infer list nodup or
+reverse owner-fiber coverage from it.  The separate
+`equation588OrderedRawTraversalFold_edge_mem_ownerFiber` theorem is only the
+forward pointwise inclusion.
+
+Atom nodup uses a literal list equality with a flat-map and pairwise
+disjointness for every strictly ordered pair of attached indices.  Edge nodup
+uses the independent pointwise theorem
+`equation588ChosenSourceSegment_lowerPrefix_disjoint_later`.  Its four role
+branches remain explicit.  The only order-compatible collision is identified
+with the immediate bridge from the complete lower tagged source line and is
+excluded because the lower proper prefix has removed its top edge.  The fold
+induction then proves both bridge exclusions and prefix/suffix-tail
+disjointness before applying the splice list law.
+
+The complete mixed traversal is
+`equation588OrderedRawTraversalFull`.  The head and last indices cross the
+explicit occurrence/index equivalence before their raw targets are identified
+with the candidate selected bottom and top ends.  The strongest packaged
+certificate is
+
+```text
+equation588OrderedRawTraversalFull_selectedEndpoints_nodup_ownerFiber
+```
+
+It supplies a concrete dependent traversal, edge nodup, atom nodup, and
+forward pointwise owner-fiber inclusion.  It intentionally does not supply
+the equality of the traversal edge finset with the owner fiber required by
+the mixed `FormsOrientedLinePath` alternative.
+
+Freeze the six sources:
+
+```text
+Equation588OrderedRawTraversalFold.lean
+  2c82b4154e2af0ae0f41e9424447ad8454df2c88cc344260be92a5de3b07e467
+  325 lines / 15776 bytes / imports 3 / public 21 / private 0
+Equation588OrderedRawTraversalFoldAtomNodup.lean
+  22218f470300795623c5d51c6500de9e8dfd64a368a80ee5e240e90dbcd8e13f
+  155 lines / 6911 bytes / imports 1 / public 6 / private 0
+Equation588OrderedRawTraversalFoldEdgeSet.lean
+  7ffd96bda476527c5bc1215997a45660c611a99228c64c4d1516cc4a82530d46
+  194 lines / 9827 bytes / imports 2 / public 4 / private 0
+Equation588OrderedRawTraversalFoldEndpoints.lean
+  05b07b5b946246c67861acc9f448582363b4d84c7191779ef8832b8ea8487128
+  367 lines / 17982 bytes / imports 2 / public 14 / private 0
+Equation588OrderedRawTraversalFoldEdgeNodup.lean
+  97d38a1ecaa816e0c81fca93bf7341de5c4f96ea0a9affc5d6ab04a62f5ef7be
+  337 lines / 16770 bytes / imports 3 / public 3 / private 0
+Equation588OrderedRawTraversalFullNodup.lean
+  3ae98e4fe78da4933472aab9aa41be69e5d0b4fb88273eb5c63dcf4695e82362
+  126 lines / 5854 bytes / imports 4 / public 4 / private 0
+```
+
+All fifty-two explicit declarations are registered exactly once and audited
+within `[propext, Classical.choice, Quot.sound]`.  The final ten-gate metrics
+are 9562/906/907/DAG 906-1904/6666/8819, English 16, links 16-11.  No push.
+
+The next strongest nonblocked milestone is reverse source-or-bond coverage.
+For a raw edge decoded through the exact owner-resolved source-or-bond
+equivalence, show pointwise that a surviving source slot occurs in its chosen
+source traversal and that a compression-bond slot occurs in the traversal of
+its exact adjacent pair.  Then combine that reverse inclusion with the
+current edge-set theorem and endpoint/nodup package to prove the mixed
+`FormsOrientedLinePath` alternative.  Until that equality is proved, do not
+claim `LinePathWellFormed`, equation (5.88), a molecule, a representative,
+Proposition 7.2, the rate, or Theorem 1.

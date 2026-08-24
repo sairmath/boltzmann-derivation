@@ -9594,3 +9594,33 @@ complete `LinePathWellFormed`, parent acyclicity, lifespan, layers, initial
 links, molecule, corrected Definition-3.20 representative, equation (5.88)
 or (5.89), fixed-root enumeration, Proposition 3.25, Proposition 5.18,
 Proposition 7.2, rate, or Theorem 1.
+
+### CYCLE 204: complete ordered raw traversal and global nodup
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1(2)'s oriented traversal alternative, printed pp. 25--26; the ordered adjacent merge preceding equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588OrderedRawTraversalFold`, `Boltzmann.HardSphere.equation588OrderedRawTraversalFold_edge_mem_iff_exists_chosenSourceSegment` | Constructs the right-associated dependent splice over every pointwise nonempty occurrence in exact increasing order.  Edge membership is equivalent to membership in one witnessed complete chosen source segment.  The theorem does not assert reverse owner-fiber coverage. |
+| The no-repetition clauses in Definition 3.1(2), printed pp. 25--26 | `Boltzmann.HardSphere.equation588OrderedRawTraversalFold_atoms_nodup`, `Boltzmann.HardSphere.equation588OrderedRawTraversalFold_edges_nodup` | Proves global atom and edge list nodup.  Atom nodup uses exact flat-map lists and pairwise tagged-source-atom disjointness.  Edge nodup uses a four-role pointwise collision classification and the exact bridge positions at every splice, not a finset or cardinality inference. |
+| Definition 3.1(2)'s certified bottom and top traversal endpoints, printed pp. 25--26 | `Boltzmann.HardSphere.equation588ChosenFirstSegmentIncoming_eq_candidateFirstBottom`, `Boltzmann.HardSphere.equation588ChosenFullFoldTop_eq_candidateLastTop`, `Boltzmann.HardSphere.equation588OrderedRawTraversalFull_selectedEndpoints` | Aligns the first and last attached indices with the literal first and last nonempty occurrences through the explicit occurrence/index equivalence, then presents the complete fold at the selected candidate raw ends. |
+| Definition 3.1(2)'s exact owned-edge requirement, printed pp. 25--26 | `Boltzmann.HardSphere.equation588OrderedRawTraversalFull_edge_mem_ownerFiber`, `Boltzmann.HardSphere.equation588OrderedRawTraversalFull_selectedEndpoints_nodup_ownerFiber` | Packages the selected-endpoint traversal with edge and atom nodup and proves that every traversal edge belongs to the encoded owner fiber.  This is only forward inclusion; the reverse inclusion needed for `FormsOrientedLinePath` remains open. |
+
+Freeze the six source owners in dependency order at SHA-256 values
+`2c82b4154e2af0ae0f41e9424447ad8454df2c88cc344260be92a5de3b07e467`,
+`22218f470300795623c5d51c6500de9e8dfd64a368a80ee5e240e90dbcd8e13f`,
+`7ffd96bda476527c5bc1215997a45660c611a99228c64c4d1516cc4a82530d46`,
+`05b07b5b946246c67861acc9f448582363b4d84c7191779ef8832b8ea8487128`,
+`97d38a1ecaa816e0c81fca93bf7341de5c4f96ea0a9affc5d6ab04a62f5ef7be`,
+and `3ae98e4fe78da4933472aab9aa41be69e5d0b4fb88273eb5c63dcf4695e82362`.
+They contain respectively 21, 6, 4, 14, 3, and 4 explicit public
+declarations and no private declarations.  Exact registration of all
+fifty-two declarations and the public axiom audit pass within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes at
+9562/906/907/DAG 906-1904/6666/8819/English 16/links 16-11.
+
+This checkpoint proves a complete selected-endpoint mixed traversal with
+global edge and atom nodup and forward owner inclusion.  It proves no reverse
+edge-fiber coverage, mixed `FormsOrientedLinePath`, complete candidate
+`LinePathWellFormed`, parent acyclicity, lifespan, layers, initial links,
+molecule, corrected Definition-3.20 representative, equation (5.88) or
+(5.89), fixed-root enumeration, Proposition 3.25, Proposition 5.18,
+Proposition 7.2, rate, or Theorem 1.

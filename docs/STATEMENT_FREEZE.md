@@ -12695,3 +12695,107 @@ thirty-one explicit declarations with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
 all ten gates at
 9556/900/901/DAG 900-1889/6614/8767/English 16/links 16-11.
+
+## CYCLE 204 freeze: complete ordered fold with global edge and atom nodup
+
+Freeze `Equation588NonemptyOccurrenceIndex` as the subtype of exact pushout
+occurrence indices carrying the pointwise nonemptiness predicate.  Forgetting
+its proof fields through
+`equation588OrderedNonemptyOccurrenceIndicesAttached_map_val` must recover the
+established ordered base-index list exactly.  Do not replace this explicit
+map equality by a definitional carrier identification.
+
+Freeze `equation588OrderedRawTraversalFold` as the right-associated dependent
+splice over an exact nonempty suffix of the attached list.  Its `whole`
+argument must remain an equality with the complete attached list and must
+continue to determine the adjacent compression bond at every recursion step.
+Each attached index uses the single fixed
+`equation588ChosenSourceSegmentData`; adjacent splice data must be built from
+those same choices.
+
+Freeze the edge-set statement as
+
+```text
+(equation588OrderedRawTraversalFold ...).edges.toFinset =
+  (equation588ChosenSourceSegmentRawEdgeLists ...).toFinset
+```
+
+and freeze the separate pointwise membership equivalence with a witnessed
+attached index and membership in its complete chosen segment.  Endpoint
+duplicates remain in the flat-map list and are removed only by the exact
+splice list formula.  This theorem is not an owner-fiber equality and must
+not be used to infer list nodup.
+
+Freeze the atom list as a literal flat-map equality.  Its nodup proof must
+retain pointwise segment nodup and pairwise list disjointness obtained from
+strict attached-index order, the inverse occurrence/index piece law, and the
+explicit tagged-source-atom carrier.  No adjacent-only disjointness premise or
+aggregate count may replace this proof.
+
+Freeze
+`equation588ChosenSourceSegment_lowerPrefix_disjoint_later` pointwise for
+every later attached index.  A common raw edge must be decoded to exact local
+source-fiber members, representation witnesses, one dependent compression
+bond, and two unrestricted roles.  The lower-`leftTop`/later-`rightBottom`
+branch must identify the bond from the complete tagged lower source line with
+the exact immediate adjacent bond, and then exclude its raw edge from the
+lower proper prefix.  The other three branches remain contradictions from
+strict source-piece order.
+
+Freeze `equation588OrderedRawTraversalFold_edges_nodup` as a genuine
+recursive list proof.  Every splice must retain lower-prefix nodup,
+suffix-tail nodup, the lower-top bridge exclusion, the suffix-incoming bridge
+exclusion, and lower-prefix/suffix-tail `List.Disjoint`.  Neither the one-
+splice nodup theorem nor the global edge finset equality may replace these
+recursive premises.
+
+Freeze the first/last attached-index equalities and the two selected endpoint
+identities through their explicit occurrence/index equivalence bridges.
+Freeze `equation588OrderedRawTraversalFull_selectedEndpoints_nodup_ownerFiber`
+as a dependent certificate carrying one concrete traversal between the
+selected candidate raw bottom and top ends, edge nodup, atom nodup, and the
+pointwise implication from traversal edge membership to encoded owner-fiber
+membership.
+
+The explicit negative freeze is:
+
+- no reverse inclusion from the encoded owner fiber to the full fold;
+- no equality between the full fold edge finset and the owner fiber;
+- no mixed/nonempty `RawIncidence.FormsOrientedLinePath`;
+- no complete candidate `LinePathWellFormed`;
+- no parent acyclicity, lifespan, `LayerData`, `InitialLinkData`,
+  `MoleculeData`, or well-formed merged molecule;
+- no corrected Definition-3.20 representative, equation (5.88) or (5.89),
+  fixed-root enumeration, integral realization, Proposition 3.25,
+  Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/HardSphere/Equation588OrderedRawTraversalFold.lean
+  2c82b4154e2af0ae0f41e9424447ad8454df2c88cc344260be92a5de3b07e467
+  325 lines / 15776 bytes / imports 3 / public 21 / private 0
+Boltzmann/HardSphere/Equation588OrderedRawTraversalFoldAtomNodup.lean
+  22218f470300795623c5d51c6500de9e8dfd64a368a80ee5e240e90dbcd8e13f
+  155 lines / 6911 bytes / imports 1 / public 6 / private 0
+Boltzmann/HardSphere/Equation588OrderedRawTraversalFoldEdgeSet.lean
+  7ffd96bda476527c5bc1215997a45660c611a99228c64c4d1516cc4a82530d46
+  194 lines / 9827 bytes / imports 2 / public 4 / private 0
+Boltzmann/HardSphere/Equation588OrderedRawTraversalFoldEndpoints.lean
+  05b07b5b946246c67861acc9f448582363b4d84c7191779ef8832b8ea8487128
+  367 lines / 17982 bytes / imports 2 / public 14 / private 0
+Boltzmann/HardSphere/Equation588OrderedRawTraversalFoldEdgeNodup.lean
+  97d38a1ecaa816e0c81fca93bf7341de5c4f96ea0a9affc5d6ab04a62f5ef7be
+  337 lines / 16770 bytes / imports 3 / public 3 / private 0
+Boltzmann/HardSphere/Equation588OrderedRawTraversalFullNodup.lean
+  3ae98e4fe78da4933472aab9aa41be69e5d0b4fb88273eb5c63dcf4695e82362
+  126 lines / 5854 bytes / imports 4 / public 4 / private 0
+```
+
+The clean verified predecessor is
+`12a3e94bd2542f264ef93bf6f145f9f328c2cce9`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit:
+fifty-two explicit declarations with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at
+9562/906/907/DAG 906-1904/6666/8819/English 16/links 16-11.

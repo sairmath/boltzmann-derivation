@@ -25518,3 +25518,102 @@ index, and build a right-associated dependent splice fold.  The fold proof
 must retain the exact bridge positions and prove global edge/atom nodup and
 pointwise source-or-bond coverage; one-splice nodup alone cannot supply those
 global invariants.
+
+## 2026-08-23 - CYCLE 204: the complete ordered fold is globally nodup
+
+CYCLE 204 constructs the complete right-associated raw traversal fold over
+the exact increasing list of nonempty occurrences of one pushout line.  The
+base list is lifted to a subtype carrying pointwise nonemptiness; forgetting
+only those proof fields recovers the established occurrence-index list
+exactly.  One fixed source traversal and its explicit candidate raw lift are
+chosen at every attached index.  Every recursive splice retains the exact
+prefix decomposition naming its adjacent compression bond.
+
+The fold edge finset is identified pointwise with the finset of the flat-map
+of all complete chosen source-segment edge lists.  Membership therefore has
+the exact form
+
+```text
+rawEdge ∈ fold.edges ↔
+  ∃ index ∈ head :: tail,
+    rawEdge ∈ chosenSourceSegmentRawWalk(index).edges.
+```
+
+This equality keeps endpoint duplicates on the flat-map side and removes
+them only through the splice list law.  It implies pointwise inclusion of
+every fold edge in the encoded owner fiber.  It is not reverse coverage and
+is not an equality with the final owner fiber.
+
+The atom list has the stronger literal list formula: it is exactly the
+flat-map of the chosen segment atom lists in attached-index order.  Strict
+index order crosses the inverse occurrence/index equivalence to strict source
+piece order, so atom lists from any earlier and later pieces are disjoint.
+Pointwise source atom nodup plus this pairwise disjointness gives global fold
+atom nodup.
+
+Global edge nodup is independent of the finset equality.  The proper prefix
+of one chosen segment is disjoint from the complete chosen segment at every
+later attached index.  A hypothetical collision is decoded to two literal
+source-fiber members and one dependent compression bond with two unrestricted
+roles.  Three role pairs contradict source-piece order.  In the remaining
+lower-`leftTop`/later-`rightBottom` case, the complete tagged lower source line
+identifies the bond with the exact immediate adjacent bridge, which is absent
+from the lower proper prefix.  The recursive proof then checks lower-prefix
+nodup, suffix-tail nodup, both bridge exclusions, and residual disjointness
+for every splice.
+
+The head and last attached indices are aligned with the existing first and
+last nonempty occurrences only through the explicit occurrence/index
+equivalence and the exact attached-list map equality.  The complete fold is
+therefore a concrete dependent traversal between the selected candidate raw
+bottom and top ends.  Its final certificate carries edge nodup, atom nodup,
+and pointwise owner-fiber inclusion.  The certificate deliberately contains
+no reverse coverage conclusion.
+
+The six frozen production files are:
+
+```text
+Boltzmann/HardSphere/Equation588OrderedRawTraversalFold.lean
+  2c82b4154e2af0ae0f41e9424447ad8454df2c88cc344260be92a5de3b07e467
+  325 lines / 15776 bytes / imports 3 / public 21 / private 0
+Boltzmann/HardSphere/Equation588OrderedRawTraversalFoldAtomNodup.lean
+  22218f470300795623c5d51c6500de9e8dfd64a368a80ee5e240e90dbcd8e13f
+  155 lines / 6911 bytes / imports 1 / public 6 / private 0
+Boltzmann/HardSphere/Equation588OrderedRawTraversalFoldEdgeSet.lean
+  7ffd96bda476527c5bc1215997a45660c611a99228c64c4d1516cc4a82530d46
+  194 lines / 9827 bytes / imports 2 / public 4 / private 0
+Boltzmann/HardSphere/Equation588OrderedRawTraversalFoldEndpoints.lean
+  05b07b5b946246c67861acc9f448582363b4d84c7191779ef8832b8ea8487128
+  367 lines / 17982 bytes / imports 2 / public 14 / private 0
+Boltzmann/HardSphere/Equation588OrderedRawTraversalFoldEdgeNodup.lean
+  97d38a1ecaa816e0c81fca93bf7341de5c4f96ea0a9affc5d6ab04a62f5ef7be
+  337 lines / 16770 bytes / imports 3 / public 3 / private 0
+Boltzmann/HardSphere/Equation588OrderedRawTraversalFullNodup.lean
+  3ae98e4fe78da4933472aab9aa41be69e5d0b4fb88273eb5c63dcf4695e82362
+  126 lines / 5854 bytes / imports 4 / public 4 / private 0
+```
+
+The clean verified predecessor is
+`12a3e94bd2542f264ef93bf6f145f9f328c2cce9`.  All fifty-two explicit public
+declarations are registered exactly once.  Strict final-byte compilation,
+the forbidden scan, and the public axiom audit pass within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9562 build jobs, 906 umbrella modules, 907 trust-audited Lean
+files, a 906-module/1904-edge internal DAG, 6666 audited declarations, 8819
+blueprint declarations, English 16, and documentation links 16 files/11
+local links.  No push.
+
+This checkpoint proves neither reverse owner-fiber coverage nor the mixed
+alternative of `RawIncidence.FormsOrientedLinePath`.  Consequently it proves
+no complete candidate `LinePathWellFormed`, parent acyclicity, lifespan,
+layer or initial-link data, `MoleculeData`, well-formed merged molecule,
+corrected Definition-3.20 representative, equation (5.88), equation (5.89),
+fixed-root enumeration, integral realization, Proposition 3.25, Proposition
+5.18, Proposition 7.2, rate, or Theorem 1.
+
+Next frontier: prove reverse source-or-bond coverage pointwise.  Every
+surviving source slot must be represented by its exact chosen source
+traversal, and every owner-resolved compression-bond slot must be represented
+by its exact adjacent pair.  Only after combining that reverse inclusion with
+the current fold edge-set equality may the mixed
+`FormsOrientedLinePath` alternative be packaged.
