@@ -25236,3 +25236,90 @@ position-sensitive source-traversal lift and adjacent-pair/gap bridge needed
 to iterate the registered splice while proving global edge and atom nodup and
 exact owner-fiber coverage.  Layers, lifespans, initial links, and a molecule
 remain later obligations.
+
+## 2026-08-23 - CYCLE 201: exact candidate line-end well-formedness
+
+### First and last nonempty occurrences
+
+For every pushout-line owner with a nonempty occurrence,
+`equation588FirstNonemptyOccurrenceIndex` and
+`equation588LastNonemptyOccurrenceIndex` are the exact minimum and maximum of
+the finite nonempty-occurrence index set.  Their specifications retain the
+dependent owner subtype, and the literal occurrences are recovered only
+through the inverse of `equation588PushoutLineOccurrenceEquivIndex`.  The
+selectors agree with the head and last entry of the ordered list frozen in
+CYCLE 200.  Occurrences strictly outside the selected interval are proved
+literally empty.
+
+For every nonempty literal occurrence, its top edge is consumed exactly when
+there is a later nonempty occurrence index, and its bottom edge is consumed
+exactly when there is an earlier one.  The reverse implications construct the
+corresponding maximal empty gap and global compression bond with the correct
+roles: lower `.leftTop` and upper `.rightBottom`.  Consequently the selected
+first bottom edge and last top edge survive.  These are pointwise statements;
+no endpoint fact is recovered from an aggregate edge or port count.
+
+### Raw endpoint classification and singleton fibers
+
+Endpoint predicates for a surviving source slot are transported through the
+exact side-resolved local/raw port-fiber equivalence.  A source slot is a raw
+bottom or top end exactly when its literal local edge is the corresponding
+endpoint of its own source occurrence.  Compression bonds are pointwise
+excluded from both endpoint classes, while the distinguished all-empty edge
+is both a bottom and a top end under Definition 3.1's empty-end convention.
+
+On a line with a nonempty occurrence, an arbitrary raw endpoint is decoded
+through
+`equation588CandidateRawHasNonemptyLineEdgeFiberEquivSourceOrBond`.  The bond
+branch is impossible; survival plus the exact consumption criteria force the
+source branch to be the selected first bottom or last top.  This yields literal
+singleton finset equalities for `bottomEndsOfLine` and `topEndsOfLine`.  The
+all-empty branch uses the independent CYCLE-200 singleton edge-fiber equality.
+Finally, `equation588CandidateRawIncidence_lineEndWellFormed` decodes every
+implementation line through `equation588PushoutLineEquivIdentity.symm` and
+packages the two exact singleton formulas as the complete candidate
+`RawIncidence.LineEndWellFormed` certificate.
+
+### Scope, freeze, and verification
+
+This checkpoint proves line-end well-formedness only for the registered
+candidate raw incidence.  It does not prove `LinePathWellFormed`, parent
+acyclicity, lifespan or layer data, initial links, a molecule, a corrected
+Definition-3.20 representative, equation (5.88), either identity in (5.89),
+fixed-root enumeration, integral realization, Proposition 3.25,
+Proposition 5.18, Proposition 7.2, the rate, or Theorem 1.
+
+The clean verified predecessor is
+`8e0a9362c607caecba8c72203f8f0853e880ea88`.  Freeze the four production
+files at their final-byte values:
+
+```text
+Boltzmann/HardSphere/Equation588GlobalLineEndpointOccurrence.lean
+  efd639295286435bf217708332ba2f3345dd870993f0a785a2a1f681fd51f48c
+  456 lines / 20075 bytes / imports 1 / public 28 / private 0
+Boltzmann/HardSphere/Equation588SourceEndConsumption.lean
+  714989830ea82a4494fe830cf15c166ca290de85f1c59f83d624f1c938c929e5
+  462 lines / 22360 bytes / imports 1 / public 15 / private 0
+Boltzmann/HardSphere/Equation588CandidateRawEndTransport.lean
+  96363f7cd30191d5d8e7e9574dd738074a45f0727f592636235824d50c7aa87a
+  269 lines / 12619 bytes / imports 1 / public 10 / private 0
+Boltzmann/HardSphere/Equation588CandidateLineEndWellFormed.lean
+  1920fe9bebb130ccbd4ab370a1ac8261114fd566a818cca303f060b5294bb69e
+  664 lines / 30945 bytes / imports 3 / public 18 / private 0
+```
+
+All seventy-one public declarations are registered once.  Strict final-byte
+compilation, the forbidden scan, and the exact public axiom audit pass within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9541 build jobs, 885 umbrella modules, 886 trust-audited Lean
+files, an 885-module/1864-edge internal DAG, 6478 audited declarations, 8631
+blueprint declarations, English 16, and documentation links 16 files/11
+local links.
+
+Next frontier: lift every source piece's oriented line traversal into the
+candidate incidence with its position-sensitive incoming and outgoing edge
+redirections.  Relate adjacent entries of the exact ordered nonempty-index
+list to their maximal-gap compression bond, iterate the registered splice,
+and prove cross-piece atom and edge disjointness, global list nodup, and exact
+equality between traversal edges and the full raw owner fiber before
+packaging `LinePathWellFormed`.
