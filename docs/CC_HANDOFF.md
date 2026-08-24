@@ -3698,3 +3698,57 @@ current edge-set theorem and endpoint/nodup package to prove the mixed
 `FormsOrientedLinePath` alternative.  Until that equality is proved, do not
 claim `LinePathWellFormed`, equation (5.88), a molecule, a representative,
 Proposition 7.2, the rate, or Theorem 1.
+
+## 38. CYCLE 205: reverse mixed edge coverage is exact
+
+The clean verified predecessor is `3cc4a5e`.  CYCLE 205 adds one production
+module and proves the exact edge-finset equality for the complete fold of
+every owner with a nonempty occurrence.
+
+Use
+`equation588CandidateRawEdge_mem_fullFold_of_ownerFiber` for the reverse
+pointwise direction.  It decodes the raw owner-fiber subtype through
+`equation588CandidateRawHasNonemptyLineEdgeFiberEquivSourceOrBond` and does
+not use the final equality recursively.  In the source branch,
+`equation588SurvivingSourceRawEdge_mem_chosenSegment` reconstructs the
+dependent occurrence and attached index, transports the local edge, uses the
+exact source traversal edge fiber and its `Forall₂` raw representation, and
+then applies the survival target identity.  In the bond branch,
+`equation588CompressionBondRawEdge_mem_chosenSegment` inverts
+`equation588GlobalOrderedAdjacentPairEquivCompressionBond`, preserves the
+owner explicitly, and identifies the original bond with the selected lower
+segment's top bridge through `apply_symm_apply`.
+
+The public endpoint is:
+
+```text
+equation588OrderedRawTraversalFull_edges_toFinset_eq_ownerFiber
+```
+
+It is an exact finset equality.  Global edge and atom list nodup remain the
+independent CYCLE-204 theorems; do not derive either from this equality.  The
+proof contains no cardinality or length argument.
+
+Freeze the source:
+
+```text
+Equation588OrderedRawTraversalFullEdgeSet.lean
+  844e872af9747123bc9644f36d41a2313b14debe1da4189e1db8397b63dd1535
+  429 lines / 19853 bytes / imports 3 / public 11 / private 0
+```
+
+All eleven declarations are registered exactly once and audited within
+`[propext, Classical.choice, Quot.sound]`.  The final ten-gate metrics are
+9563/907/908/DAG 907-1907/6677/8830, English 16, links 16-11.  No push.
+
+The next strongest nonblocked milestone is the mixed
+`RawIncidence.FormsOrientedLinePath` witness.  Combine the selected first
+and last nonempty endpoint-form witnesses, the typed complete fold, the
+independent edge/atom nodup theorems, and the new exact owner-fiber equality.
+After that, decode every implementation line through
+`equation588PushoutLineEquivIdentity.symm` and combine the mixed witness with
+the existing all-empty witness to package candidate
+`RawIncidence.LinePathWellFormed`.  CYCLE 205 itself still proves no
+`FormsOrientedLinePath`, `LinePathWellFormed`, parent acyclicity, lifespan,
+layers, links, molecule, corrected representative, equation (5.88) or (5.89),
+Proposition 7.2, rate, or Theorem 1.

@@ -25617,3 +25617,75 @@ traversal, and every owner-resolved compression-bond slot must be represented
 by its exact adjacent pair.  Only after combining that reverse inclusion with
 the current fold edge-set equality may the mixed
 `FormsOrientedLinePath` alternative be packaged.
+
+## 2026-08-23 - CYCLE 205: exact mixed owner-fiber edge coverage
+
+CYCLE 205 closes the reverse edge-fiber coverage obligation for every
+pushout-line owner with a nonempty occurrence.  An arbitrary candidate raw
+edge in the encoded owner fiber is first decoded through
+`equation588CandidateRawHasNonemptyLineEdgeFiberEquivSourceOrBond`; the two
+resulting slot branches remain separate throughout the pointwise proof.
+
+For a surviving source slot, the literal tagged edge determines its exact
+source occurrence and hence an occurrence index through the explicit
+occurrence/index equivalence.  The proof transports the dependent local edge
+to the recovered occurrence, places it in the literal source edge fiber,
+rewrites by the chosen source traversal's exact edge-finset equality, and
+uses the pointwise `Forall₂` certificate to recover an explicit raw target.
+The source survival witness then identifies that target with the original
+encoded source slot.  No source edge is inferred from an aggregate identity.
+
+For a compression-bond slot, the proof inverts the owner-preserving global
+ordered-adjacent-pair/compression-bond equivalence.  The inverse pair retains
+an explicit before/after decomposition of the ordered nonempty-index list.
+Its lower attached index selects the same fixed source segment used by the
+full fold.  The chosen segment's top bridge is identified with the
+reconstructed adjacent-pair bond, and the equivalence inverse law identifies
+that bond with the original slot.
+
+Both branches enter the complete fold through the exact witnessed
+chosen-segment membership theorem.  Consequently,
+
+```text
+(equation588OrderedRawTraversalFull
+  sequence owner hasNonempty).edges.toFinset =
+  (equation588CandidateRawIncidence sequence).edgesOfLine
+    (equation588PushoutLineEquivIdentity sequence owner)
+```
+
+is now proved by two pointwise inclusions.  The forward direction remains the
+previous fold membership theorem; the reverse direction is the new explicit
+source-or-bond analysis.  The equality does not itself supply list nodup, and
+the proof does not use list length, finset cardinality, or any other
+aggregate-to-pointwise inference.
+
+The frozen production file is:
+
+```text
+Boltzmann/HardSphere/Equation588OrderedRawTraversalFullEdgeSet.lean
+  844e872af9747123bc9644f36d41a2313b14debe1da4189e1db8397b63dd1535
+  429 lines / 19853 bytes / imports 3 / public 11 / private 0
+```
+
+The clean verified predecessor is
+`3cc4a5e1a2c727db577707076963be4d03f2cd3b`.  All eleven explicit public
+declarations are registered exactly once and audited within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9563 build jobs, 907 umbrella modules, 908 trust-audited Lean
+files, a 907-module/1907-edge internal DAG, 6677 audited declarations, 8830
+blueprint declarations, English 16, and documentation links 16 files/11
+local links.  No push.
+
+This checkpoint still does not package the mixed
+`RawIncidence.FormsOrientedLinePath` alternative, so it proves no complete
+candidate `LinePathWellFormed`, parent acyclicity, lifespan, layer or
+initial-link data, `MoleculeData`, well-formed merged molecule, corrected
+Definition-3.20 representative, equation (5.88), equation (5.89), fixed-root
+enumeration, integral realization, Proposition 3.25, Proposition 5.18,
+Proposition 7.2, rate, or Theorem 1.
+
+Next frontier: combine the exact full-fold edge equality with the independently
+proved edge and atom list nodup and the selected nonempty endpoint forms to
+construct the mixed `FormsOrientedLinePath` witness.  Then combine that
+mixed branch with the already complete all-empty branch through the explicit
+pushout-line equivalence to obtain candidate `LinePathWellFormed`.

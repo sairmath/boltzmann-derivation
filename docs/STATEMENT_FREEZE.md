@@ -12799,3 +12799,70 @@ fifty-two explicit declarations with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
 all ten gates at
 9562/906/907/DAG 906-1904/6666/8819/English 16/links 16-11.
+
+## CYCLE 205 freeze: exact complete-fold owner-fiber edge set
+
+Freeze
+`equation588NonemptyOccurrenceIndex_mem_orderedAttached` as the pointwise
+bridge from an arbitrary nonempty occurrence-index subtype value to the exact
+attached ordered list.  Its proof must continue to use the established
+`map Subtype.val` equality; do not replace that bridge by a definitional
+carrier identification.
+
+Freeze
+`equation588SurvivingSourceRawEdge_mem_chosenSegment` with its explicit
+dependent occurrence reconstruction, occurrence/index equivalence, local
+edge transport, source `edgesOfLine` membership, source traversal exactness,
+and pointwise `Forall₂` raw representation.  The final raw target equality
+must continue to use the source survival witness.  No aggregate count may
+replace any of these pointwise steps.
+
+Freeze
+`equation588CompressionBondRawEdge_mem_chosenSegment` through the inverse of
+`equation588GlobalOrderedAdjacentPairEquivCompressionBond`.  The inverse
+pair's owner and before/after ordered-list decomposition must remain explicit.
+Identification of the reconstructed adjacent bond with the original bond
+must use the equivalence inverse law, and membership must enter through the
+chosen lower segment's exact top bridge.
+
+Freeze the reverse pointwise theorem
+`equation588CandidateRawEdge_mem_fullFold_of_ownerFiber` as a case split
+after the explicit owner-resolved source-or-bond equivalence.  Freeze the
+final statement exactly as:
+
+```text
+(equation588OrderedRawTraversalFull
+  sequence owner hasNonempty).edges.toFinset =
+  (equation588CandidateRawIncidence sequence).edgesOfLine
+    (equation588PushoutLineEquivIdentity sequence owner)
+```
+
+The forward and reverse inclusions must remain pointwise.  This finset
+equality must not be used to infer edge-list nodup, atom-list nodup, ordering,
+or any termwise representation fact.
+
+The explicit negative freeze is:
+
+- no mixed/nonempty `RawIncidence.FormsOrientedLinePath`;
+- no complete candidate `LinePathWellFormed`;
+- no parent acyclicity, lifespan, `LayerData`, `InitialLinkData`,
+  `MoleculeData`, or well-formed merged molecule;
+- no corrected Definition-3.20 representative, equation (5.88) or (5.89),
+  fixed-root enumeration, integral realization, Proposition 3.25,
+  Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/HardSphere/Equation588OrderedRawTraversalFullEdgeSet.lean
+  844e872af9747123bc9644f36d41a2313b14debe1da4189e1db8397b63dd1535
+  429 lines / 19853 bytes / imports 3 / public 11 / private 0
+```
+
+The clean verified predecessor is
+`3cc4a5e1a2c727db577707076963be4d03f2cd3b`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit:
+eleven explicit declarations with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at
+9563/907/908/DAG 907-1907/6677/8830/English 16/links 16-11.

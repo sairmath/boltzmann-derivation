@@ -9624,3 +9624,29 @@ edge-fiber coverage, mixed `FormsOrientedLinePath`, complete candidate
 molecule, corrected Definition-3.20 representative, equation (5.88) or
 (5.89), fixed-root enumeration, Proposition 3.25, Proposition 5.18,
 Proposition 7.2, rate, or Theorem 1.
+
+### CYCLE 205: exact edge coverage of the complete mixed traversal
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1(2)'s requirement that the oriented traversal contains exactly the bonds of its particle line, printed pp. 25--26 | `Boltzmann.HardSphere.equation588SurvivingSourceRawEdge_mem_chosenSegment`, `Boltzmann.HardSphere.equation588CandidateRawEdge_mem_fullFold_of_ownerFiber` | Decodes every surviving literal source slot through the explicit occurrence/index equivalence, exact source edge fiber, and pointwise raw representation, then proves that every raw owner-fiber edge occurs in the complete fold. |
+| The adjacent-end compression preceding equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588OrderedAdjacentCompressionBond_eq_globalOrderedPair`, `Boltzmann.HardSphere.equation588CompressionBondRawEdge_mem_chosenSegment` | Inverts the owner-preserving ordered-adjacent-pair/compression-bond equivalence and identifies each compression-bond slot with the exact chosen lower-segment top bridge.  The before/after list decomposition and dependent owner remain explicit. |
+| Definition 3.1(2)'s exact owned-edge traversal conclusion, printed pp. 25--26 | `Boltzmann.HardSphere.equation588OrderedRawTraversalFull_edges_toFinset_eq_ownerFiber` | Combines the new pointwise reverse coverage with the existing forward inclusion to prove equality between the complete fold edge finset and the encoded owner fiber.  Edge and atom list nodup are separate theorems and are not inferred from this finset equality. |
+
+Freeze
+`Boltzmann/HardSphere/Equation588OrderedRawTraversalFullEdgeSet.lean` at
+SHA-256
+`844e872af9747123bc9644f36d41a2313b14debe1da4189e1db8397b63dd1535`.
+It contains 429 lines, 19853 bytes, three imports, eleven explicit public
+declarations, and no private declarations.  Exact registration and the public
+axiom audit pass within `[propext, Classical.choice, Quot.sound]`.  Full
+staged verification passes at
+9563/907/908/DAG 907-1907/6677/8830/English 16/links 16-11.
+
+This checkpoint proves exact mixed owner-fiber coverage, but does not yet
+package the endpoint forms, typed fold, exact edge equality, and independent
+nodup proofs into `RawIncidence.FormsOrientedLinePath`.  It therefore proves
+no complete candidate `LinePathWellFormed`, parent acyclicity, lifespan,
+layers, initial links, molecule, corrected Definition-3.20 representative,
+equation (5.88) or (5.89), fixed-root enumeration, Proposition 3.25,
+Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
