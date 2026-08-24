@@ -25747,3 +25747,64 @@ explicit well-founded source-piece/within-piece rank, including the
 upper-to-lower orientation of each compression bond, and package global
 parent acyclicity.  In parallel, transport the exact source lifespan data
 through the candidate atom equivalence and compression interfaces.
+
+## 2026-08-23 - CYCLE 207: complete candidate parent acyclicity
+
+CYCLE 207 proves `RawIncidence.ParentAcyclic` for the equation-(5.88)
+candidate raw incidence.  An arbitrary candidate `ParentVia` witness is first
+expanded into explicit raw bottom- and top-port incidences.  Each raw port is
+decoded through `equation588TaggedPortEquivIdentity.symm`, and the common raw
+edge is reflected through `equation588GlobalEdgeSlotEquivIdentity` before the
+global slot is classified.
+
+In the surviving-source branch, the two exact port-target equalities force
+both tagged ports onto one literal tagged edge and therefore into one selected
+source piece.  Their local atom, side, edge, and bond-form facts reconstruct a
+literal source `ParentVia` witness.  In the compression branch, the exact
+bond-fiber characterization identifies each port with one of the two boundary
+roles.  The side equalities force the bottom port to be `.rightBottom` and the
+top port to be `.leftTop`, yielding the displayed compression parent and child
+atoms.  The retained all-empty slot is excluded pointwise because it has no
+source-port fiber.
+
+The resulting parent classification maps each candidate atom, through the
+inverse atom-carrier equivalence, into a dependent `PSigma`.  Its lexicographic
+relation uses strict reverse natural order on the piece index and the original
+source parent relation inside a fixed piece.  Every compression parent step
+uses the exact `lower_lt_upper` certificate of its maximal empty-run bond;
+every source step uses the corresponding selected piece's existing parent
+relation.  Well-foundedness therefore follows from the finite piece order and
+each source molecule's already certified parent acyclicity.  No strict layer
+descent is assumed: Definition 3.1(5c) permits parent and child atoms in the
+same layer.
+
+The frozen production file is:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateParentAcyclic.lean
+  8fe95651b524dd66f7b088b4232e0eb9ebcc02ccfbafb58122f1f742f98242c4
+  348 lines / 16168 bytes / imports 1 / public 17 / private 0
+```
+
+The clean verified predecessor is
+`7751afe269d49872542e295973934f65db89d2ad`.  All seventeen explicit public
+declarations are registered exactly once and audited within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9565 build jobs, 909 umbrella modules, 910 trust-audited Lean
+files, a 909-module/1911-edge internal DAG, 6698 audited declarations, 8851
+blueprint declarations, English 16, and documentation links 16 files/11 local
+links.  No push.
+
+This checkpoint proves the complete parent-acyclicity field for the candidate
+raw incidence.  It still proves no complete lifespan compatibility,
+`LayerData`, `InitialLinkData`, `MoleculeData`, well-formed merged molecule,
+corrected Definition-3.20 representative, equation (5.88) or (5.89),
+fixed-root enumeration, integral realization, Proposition 3.25, Proposition
+5.18, Proposition 7.2, rate, or Theorem 1.
+
+Next frontier: construct full pushout-occurrence extrema for every candidate
+line.  Lifespans must use the first and last literal occurrences, including
+empty prefixes and suffixes, rather than the first and last nonempty traversal
+occurrences.  In parallel, transport the unchanged initial links through the
+explicit equivalence showing that every tagged link belongs to the first
+selected piece.

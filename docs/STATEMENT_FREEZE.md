@@ -12926,3 +12926,74 @@ four explicit declarations with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
 all ten gates at
 9564/908/909/DAG 908-1910/6681/8834/English 16/links 16-11.
+
+## CYCLE 207 freeze: complete candidate parent acyclicity
+
+Freeze `Equation588CandidateRawParentViaClassification` as the exact
+two-branch classification of a candidate raw parent bond.  The source branch
+must retain one surviving tagged edge, two literal source atoms in that edge's
+dependent source piece, the exact raw edge/atom names, and a literal source
+`ParentVia` witness.  The compression branch must retain one exact global
+compression bond and all three raw edge/parent/child names.
+
+Freeze `equation588CandidateRaw_parentVia_classification` with its explicit
+inverse port-carrier decoding.  In the source branch, both tagged port targets
+must be compared pointwise with the same surviving source slot.  In the
+compression branch, the role identities must be obtained from the exact
+bond-port fiber and the two side equalities.  A retained all-empty slot must
+remain impossible because its source-port fiber is empty.  No edge or port
+cardinality may replace these termwise facts.
+
+Freeze `equation588CandidateRaw_parent_iff_classification` as a genuine
+equivalence.  Its reverse source branch must rebuild the candidate parent
+witness through the established local-parent port lift, and its reverse
+compression branch must use the exact compression-bond `ParentVia` theorem.
+
+Freeze the atom-rank representation through
+`Equation588CandidateRawTaggedAtomPSigma`,
+`equation588CandidateRawAtomPSigma`, and the two exact encoding equations.
+Implementation atoms must continue to cross
+`equation588TaggedAtomEquivIdentity.symm`; they are not definitionally equal
+to tagged atoms.
+
+Freeze `Equation588CandidateParentLex` with strict piece decrease as its left
+lexicographic branch and the selected source piece's literal parent relation
+as its right branch.  Freeze
+`equation588CandidateRaw_parent_mapsToLex` so source steps remain in one piece
+and compression steps use the exact maximal-run `lower_lt_upper` theorem.
+Do not replace this order with strict atom-layer descent.
+
+Freeze `equation588CandidateRawIncidence_parent_wellFounded` and the final
+certificate
+`equation588CandidateRawIncidence_parentAcyclic`.  The latter must conclude
+exactly
+
+```text
+(equation588CandidateRawIncidence sequence).ParentAcyclic
+```
+
+through well-foundedness of the literal candidate parent relation.
+
+The explicit negative freeze is:
+
+- no complete lifespan compatibility or `LayerData`;
+- no `InitialLinkData`, `MoleculeData`, or well-formed merged molecule;
+- no corrected Definition-3.20 representative, equation (5.88) or (5.89),
+  fixed-root enumeration, integral realization, Proposition 3.25,
+  Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateParentAcyclic.lean
+  8fe95651b524dd66f7b088b4232e0eb9ebcc02ccfbafb58122f1f742f98242c4
+  348 lines / 16168 bytes / imports 1 / public 17 / private 0
+```
+
+The clean verified predecessor is
+`7751afe269d49872542e295973934f65db89d2ad`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit:
+seventeen explicit declarations with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at
+9565/909/910/DAG 909-1911/6698/8851/English 16/links 16-11.
