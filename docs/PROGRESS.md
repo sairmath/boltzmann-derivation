@@ -26036,3 +26036,51 @@ lines, and terminal roots.  Use those bridges to prove the terminal root-label
 set is `H`; do not assemble `ExactIsFRepresentative` until every cluster,
 connectivity, auxiliary-forest, initial-link-forest, and particle-cap field is
 available.
+
+## 2026-08-23 - CYCLE 212: complete candidate lifespan coverage
+
+CYCLE 212 closes the two layer-bound and all-particle-line lifespan fields at
+the front of the corrected Definition-3.20 representative predicate.  The
+candidate bounds are definitionally the exact interval `[1, ell]`.
+
+For an arbitrary raw candidate line, the proof first decodes its abstract
+pushout owner through `equation588PushoutLineEquivIdentity.symm`.  The least
+and greatest indices are selected from the full literal occurrence carrier,
+so the existing minimum theorem applied to the selected maximum gives the
+pointwise order `first <= last`.  If the source finish at the greatest
+occurrence is physical, the explicit occurrence/index equivalence transports
+that order to its exact source-piece index.  If it is the root sentinel, the
+containment conclusion is immediate.
+
+The resulting theorem quantifies over the complete raw-line carrier and thus
+includes atom-free lines.  It is not inferred from atom incidence,
+well-formedness, line counts, or an aggregate identity.  The same certificate
+is exposed directly on the assembled candidate `MoleculeData`.
+
+The frozen production file is:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateLifespanCoverage.lean
+  0a22f5d8deb55e4188b0128e37145269c904f1d259f11e5d1471e133b63114aa
+  105 lines / 4660 bytes / imports 2 / public 6 / private 0
+```
+
+The clean verified predecessor is
+`2807700c3ddd0c728990e230ce03c734fd4b4d82`.  All six explicit public
+declarations are registered exactly once in source order and audited within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9570 build jobs, 914 umbrella modules, 915 trust-audited Lean
+files, a 914-module/1921-edge internal DAG, 6755 audited declarations, 8908
+blueprint declarations, English 16, and documentation links 16 files/11 local
+links.  No push.
+
+This checkpoint proves no layer occurrence, crossing, atom, component, or
+cluster equivalence.  It proves no Definition-3.20 clause, terminal root-label
+equality, representative membership, equation (5.88) or (5.89), fixed-root
+enumeration, Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or
+Theorem 1.
+
+Next frontier: prove pointwise that a fixed source-piece line maps to a
+candidate line occurring in that exact layer and conversely recover a unique
+source line from any candidate occurrence.  Package this as an explicit
+`Equiv`, then construct the corresponding atom and crossing-line bridges.

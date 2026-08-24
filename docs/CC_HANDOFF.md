@@ -4074,3 +4074,50 @@ Do not yet claim `ExactIsFRepresentative`, `Definition320F` membership,
 result.  The still-missing representative fields include layer component and
 cluster transport, C-skeleton and O-auxiliary multigraph transport, the bottom
 initial-link forest, and the intermediate particle-cap hypotheses.
+
+## 45. CYCLE 212: all candidate raw lines have nonempty lifespans
+
+The clean verified predecessor is `2807700c`.  CYCLE 212 adds
+`Equation588CandidateLifespanCoverage.lean` and closes the exact lower bound,
+upper bound, and complete raw-line lifespan fields needed before any corrected
+representative can be assembled.
+
+The public extrema theorem is
+`equation588FirstOccurrenceIndex_le_lastOccurrenceIndex`.  It applies the
+already proved full-occurrence minimum law to the full-occurrence maximum;
+the carrier includes every literal source occurrence, including empty
+prefixes, empty suffixes, and all-empty lines.
+
+`equation588CandidateFinishLayer_contains_startLayer` is the pointwise core.
+It decodes each raw line through the inverse registered pushout equivalence.
+In the physical branch, use
+`equation588PushoutLineOccurrenceEquivIndex_symm_piece` to transport the
+maximum index back to the exact last occurrence.  The root-sentinel branch is
+separate and immediate.  Do not replace this proof by atom incidence or a
+line-count argument.
+
+The final two endpoints are:
+
+```text
+equation588CandidateLayerData_allParticleLinesHaveNonemptyLifespan
+equation588CandidateMoleculeData_allParticleLinesHaveNonemptyLifespan
+```
+
+Freeze the source:
+
+```text
+Equation588CandidateLifespanCoverage.lean
+  0a22f5d8deb55e4188b0128e37145269c904f1d259f11e5d1471e133b63114aa
+  105 lines / 4660 bytes / imports 2 / public 6 / private 0
+```
+
+All six declarations are registered exactly once in source order and audited
+within `[propext, Classical.choice, Quot.sound]`.  The final ten-gate metrics
+are 9570/914/915/DAG 914-1921/6755/8908, English 16, links 16-11.  No push.
+
+The next strongest nonblocked milestone is the explicit equivalence between
+one literal source piece's line carrier and the candidate
+`linesOccurringAt` carrier at that exact layer.  Prove the pointwise iff first
+and use fixed-piece quotient injectivity for uniqueness; do not use equal
+cardinalities.  CYCLE 212 itself proves no representative clause, root fiber,
+or equation (5.88).
