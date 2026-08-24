@@ -24701,6 +24701,7 @@ modules, 870 trust-audited Lean files, an 869-module/1842-edge internal DAG,
 6058 audited declarations, 8211 blueprint declarations, English 16, and
 documentation links 16 files/11 local links.
 
+
 Next frontier: design an exact empty-run compression or another source-faithful
 replacement construction, then add edge forms and global port/atom maps before
 attempting `RawIncidence`, layer/lifespan reconstruction, or equation (5.88).
@@ -24812,3 +24813,114 @@ full ten-gate verification metrics are 9529 build jobs, 873 umbrella modules,
 874 trust-audited Lean files, an 873-module/1848-edge internal DAG, 6182
 audited declarations, 8335 blueprint declarations, English 16, and
 documentation links 16 files/11 local links.
+
+## 2026-08-23 - CYCLE 197: global empty-run partition and prospective edge slots
+
+### Complete ordered empty-run classification
+
+The finite occurrence indices of each exact pushout line are now classified
+without assuming that the paper's matched ends are nonempty.  For an abstract
+finite linear order, every empty index lies in exactly one of four branches:
+the entire carrier is empty, the index occurs before the first nonempty
+index, it lies strictly between two consecutive nonempty indices, or it
+occurs after the last nonempty index.  Nearest predecessor and successor
+constructions supply the maximal-gap endpoints, and the region type is
+subsingleton at a fixed index.  Total occurrence coverage keeps the retained
+nonempty case separate.  These are pointwise coverage and uniqueness
+theorems; no cardinality identity is used.
+
+The exact equation-(5.88) specialization defines index nonemptiness through
+the inverse of the already established
+`equation588PushoutLineOccurrenceEquivIndex`.  It proves the all-empty branch
+equivalent on both representations and transports generic maximal gaps to
+`Equation588MaximalEmptyRunCompression` in both directions.  The resulting
+`equation588MaximalEmptyGapEquivCompression` is the explicit representation
+bridge; the dependent occurrence carrier and its finite ordered index carrier
+are never identified definitionally.
+
+### Adjacent-safe maximal gaps
+
+`Equation588MaximalEmptyGapIndex sequence owner` contains every pair of
+consecutive nonempty occurrence indices on one pushout line.  Its strict
+interior is pointwise empty.  In particular, adjacent nonempty indices form a
+valid maximal gap with vacuously empty strict interior; maximal gaps are not
+incorrectly enumerated as the image of empty occurrences.
+
+The owner-local enumeration uses
+`Equation588PushoutLineNonterminalNonemptyIndex`: a nonempty lower index with
+some later nonempty witness determines its unique nearest-nonempty successor.
+The equivalence
+`equation588NonterminalNonemptyIndexEquivMaximalEmptyGapIndex` proves coverage
+and kernel in both directions and yields a finite maximal-gap carrier.
+`equation588GlobalNonterminalNonemptyIndexEquivCompressionBond` extends this
+equivalence across the dependent sigma of pushout owners.  The mixed branch
+is exactly the complement of
+`Equation588PushoutLineAllOccurrencesEmpty`.  Every adjacent cut crossed by a
+gap still has a literal interface occurrence with the same pushout owner.
+
+### Unconditional prospective edge-slot carrier
+
+`Equation588GlobalEdgeSlot sequence` is the finite three-way implementation
+carrier consisting of surviving literal source edges, one compression-bond
+slot for every owner/maximal-gap pair, and one all-empty slot for every pure
+all-empty pushout line.  A source edge survives only when its literal owner
+occurrence is nonempty and it is not one of the two endpoint edges consumed
+by a compression gap.  Empty prefix, suffix, and interior occurrences are
+therefore absorbed rather than turned into one bond per adjacent interface.
+
+The carrier has an explicit equivalence to the canonical finite
+`Identity .edge` implementation, a pushout-line owner function, and a
+candidate edge-form function.  Surviving slots retain their literal source
+form, compression slots receive `.bond`, and all-empty slots receive
+`.emptyEnd`.  This form assignment is not an edge-arity theorem.  The two
+oriented endpoint ports selected by every compression bond have exact source
+edge and side laws and are globally injective across owner, gap, and role.
+Every literal source edge satisfies the pointwise disjunction that it
+survives, is consumed by a compression boundary, or belongs to an empty
+source occurrence.  That theorem is not a bijection from source edges to
+slots and should not be described as one.
+
+### Exact scope, freeze, and verification
+
+This checkpoint is a source-faithful implementation boundary required by the
+empty-end case omitted from the prose merge before equation (5.88).  It does
+not prove equation (5.88).  In particular, it does not construct a total
+source-port redirection, `portAtom`, a merged `RawIncidence`, edge-arity
+certificates, bond orientation, particle-line paths, lifespan or layer data,
+initial-link transport, a well-formed molecule, or a corrected
+Definition-3.20 representative.  It proves no global equation (5.89),
+fixed-root enumeration, integral realization, Proposition 3.25, Proposition
+5.18, Proposition 7.2, rate, or Theorem 1.
+
+The clean verified predecessor is
+`167857ee0cdddbe00a3369b1b30eb3c3e88a06b7`.  Freeze the three production
+owners in registry order as follows:
+
+- `Equation588GlobalEmptyRunPartition.lean`: SHA-256
+  `141729e4ca1b3a2a89555c3cdcc74637e28fba3fa603539953b6313977258b4f`,
+  1045 lines, 48276 bytes, one direct import, sixty public declarations, no
+  private declaration;
+- `Equation588MaximalEmptyGapIndex.lean`: SHA-256
+  `db3cba395e930af36db48ea2d62091a37962bf5bccda7d81abbf1e87922b4ac3`,
+  361 lines, 16658 bytes, one direct import, eighteen public declarations, no
+  private declaration; and
+- `Equation588GlobalEdgeSlotCarrier.lean`: SHA-256
+  `cef15002fd4de1f9cdc043a1be4d75fe8048f9cfea6d1a5295db3ca2e0496af6`,
+  625 lines, 27411 bytes, one direct import, thirty-five public declarations,
+  no private declaration.
+
+Strict final-byte compilation and forbidden-construct scans pass for all
+three modules.  The exact 113-declaration registration and public axiom audit
+stay within `[propext, Classical.choice, Quot.sound]`; full verification
+passes at 9532 build jobs, 876 umbrella modules, 877 trust-audited Lean files,
+an 876-module/1851-edge internal DAG, 6295 audited declarations, 8448
+blueprint declarations, English 16, and documentation links 16 files/11 local
+links.
+
+Next frontier: define a total tagged-source-port map to this prospective edge
+carrier.  Prove, pointwise, that every port on a consumed endpoint edge is the
+unique selected compression role port, every remaining port lies on a unique
+surviving edge, and empty occurrences supply no ports.  Only after the map,
+its kernel, its `portAtom` transport, and every edge-arity law are explicit
+should the carrier be promoted to a `RawIncidence`; line paths, layers,
+lifespans, links, and molecule well-formedness remain later obligations.

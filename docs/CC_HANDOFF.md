@@ -3058,3 +3058,84 @@ The clean predecessor is `85e5df5`.  All 124 declarations are registered
 once in production-source order and use only the permitted axiom set.  Full
 verification passes all ten gates at 9529/873/874/DAG 873-1848/6182/8335,
 English 16, and links 16-11.  No push was made.
+
+## 30. CYCLE 197: complete empty-run indexing and the global edge-slot boundary
+
+The clean verified predecessor is `167857e`.  CYCLE 197 replaces the missing
+global empty-run enumeration from CYCLE 196 with a finite, owner-wise
+construction, but it still stops before incidence.
+
+Use `equation588EmptyRunRegionOf` for the complete generic classification of
+an empty finite-order index.  Its four branches are all-empty, before-first,
+between consecutive nonempty endpoints, and after-last.  The instance
+`equation588EmptyRunRegionSubsingleton` makes the branch and endpoint data
+unique at a fixed index.  At a pushout line, nonemptiness is defined through
+the inverse of `equation588PushoutLineOccurrenceEquivIndex`; preserve this
+explicit bridge.  Use `equation588MaximalEmptyGapEquivCompression`, not a cast,
+to move between finite ordered gaps and the dependent occurrence-carrier
+compression API from CYCLE 196.
+
+Use `Equation588MaximalEmptyGapIndex sequence owner` for all consecutive
+nonempty endpoint pairs.  Do not enumerate it from empty interior witnesses:
+two adjacent nonempty indices are a legitimate gap because their strict
+interior is empty vacuously.  The exact owner-local enumeration is
+`equation588NonterminalNonemptyIndexEquivMaximalEmptyGapIndex`, from all and
+only nonterminal nonempty lower indices; its dependent global sigma extension
+is `equation588GlobalNonterminalNonemptyIndexEquivCompressionBond`.  The pure
+all-empty owner branch is the exact complement of
+`Equation588PushoutLineHasNonemptyOccurrence`.
+
+`Equation588GlobalEdgeSlot sequence` is the prospective finite edge carrier:
+
+```text
+Equation588SurvivingTaggedEdge sequence
+  + Equation588GlobalCompressionBond sequence
+  + Equation588AllEmptyPushoutLine sequence
+```
+
+The registered identity equivalence is mandatory before any implementation
+with `Identity .edge`.  `equation588GlobalEdgeSlotOwner` gives exact line
+ownership.  `equation588GlobalEdgeSlotForm` assigns the retained source form,
+`.bond`, or `.emptyEnd`, but proves no arity or incidence law.
+`equation588GlobalCompressionBoundaryPort_injective` gives the globally
+injective two-role source-port selection for all compression gaps.  The final
+source-edge disjunction is only pointwise logical coverage; it is not an
+equivalence, cardinality identity, or proved mutually disjoint source-edge
+quotient.
+
+The paper-scope description must remain narrow.  This construction is the
+source-faithful implementation response to the empty-end branch left implicit
+in the prose merge on printed pages 57--58.  It is not equation (5.88), and
+the edge slots are not a `RawIncidence` or molecule.  There is still no total
+port redirect, `portAtom`, edge arity, bond orientation, line-path/lifespan or
+layer reconstruction, initial-link transport, molecule well-formedness,
+corrected Definition-3.20 representative, or downstream enumeration and
+estimate theorem.
+
+Freeze, in registry order, the three files and current final-byte values:
+
+```text
+Equation588GlobalEmptyRunPartition.lean
+  141729e4ca1b3a2a89555c3cdcc74637e28fba3fa603539953b6313977258b4f
+  1045 lines / 48276 bytes / imports 1 / public 60 / private 0
+Equation588MaximalEmptyGapIndex.lean
+  db3cba395e930af36db48ea2d62091a37962bf5bccda7d81abbf1e87922b4ac3
+  361 lines / 16658 bytes / imports 1 / public 18 / private 0
+Equation588GlobalEdgeSlotCarrier.lean
+  cef15002fd4de1f9cdc043a1be4d75fe8048f9cfea6d1a5295db3ca2e0496af6
+  625 lines / 27411 bytes / imports 1 / public 35 / private 0
+```
+
+Final registry/axiom result: `[propext, Classical.choice, Quot.sound]`.  Final ten-gate metrics:
+`9532/876/877/DAG
+876-1851/6295/
+8448/English 16/links
+16-11`.  No push.
+
+The strongest next theorem-facing milestone is the total source-port
+redirection into `Equation588GlobalEdgeSlot`: establish exact unique-role
+coverage on every consumed endpoint, retain every other source port on its
+literal surviving edge, prove empty occurrences have no ports, and transport
+`portAtom` pointwise.  Then prove edge arities before filling a candidate
+`RawIncidence`.  Never infer these termwise facts from the source-edge
+disjunction or from a cardinality equality.

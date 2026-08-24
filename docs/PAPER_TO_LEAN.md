@@ -9388,3 +9388,29 @@ No global maximal-gap partition, replacement edge form, merged
 `RawIncidence`, molecule well-formedness, equation (5.88), corrected
 Definition-3.20 representative, Proposition 3.25, Proposition 5.18,
 Proposition 7.2, rate, or Theorem 1 follows from these boundary results.
+
+### CYCLE 197: complete empty-run indexing before the equation-(5.88) incidence
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1's empty-end alternative, printed pp. 25--26; the adjacent merge before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.Equation588EmptyRunRegion`, `Boltzmann.HardSphere.equation588EmptyRunRegionOf`, `Boltzmann.HardSphere.equation588EmptyRunRegionSubsingleton`, `Boltzmann.HardSphere.equation588Occurrence_region_coverage` | Gives pointwise existence and uniqueness of the all-empty, prefix, consecutive-nonempty-gap, and suffix branches on any finite linear occurrence order.  The retained nonempty branch remains separate.  This is the finite implementation classification needed because the prose merge does not state matched-end nonemptiness. |
+| The exact adjacent-interface line pushout used between equations (5.87) and (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.Equation588PushoutLineOccurrenceIndexIsNonempty`, `Boltzmann.HardSphere.equation588PushoutLineAllOccurrencesEmpty_iff_index_allEmpty`, `Boltzmann.HardSphere.equation588MaximalEmptyGapEquivCompression` | Specializes the generic order through the explicit occurrence/index equivalence and transports maximal gaps bidirectionally to the dependent occurrence compression from CYCLE 196.  No definitional identification of the carriers is used. |
+| Consecutive nonempty line pieces in the same merge paragraph, including the case of no empty piece strictly between them | `Boltzmann.HardSphere.Equation588MaximalEmptyGapIndex`, `Boltzmann.HardSphere.Equation588PushoutLineNonterminalNonemptyIndex`, `Boltzmann.HardSphere.equation588NonterminalNonemptyIndexEquivMaximalEmptyGapIndex`, `Boltzmann.HardSphere.equation588GlobalNonterminalNonemptyIndexEquivCompressionBond` | Enumerates every consecutive nonempty endpoint pair by its nonterminal lower index, owner-locally and across the dependent owner sigma.  Adjacent nonempty indices are included because the strict-interior emptiness condition is vacuous; the gap carrier is not the image of empty occurrences. |
+| Definition 3.1 edge forms, printed pp. 25--26; the prospective merged incidence described before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.Equation588GlobalEdgeSlot`, `Boltzmann.HardSphere.equation588GlobalEdgeSlotEquivIdentity`, `Boltzmann.HardSphere.equation588GlobalEdgeSlotOwner`, `Boltzmann.HardSphere.equation588GlobalEdgeSlotForm` | Defines a finite prospective edge carrier from surviving literal source edges, one bond slot per owner/maximal gap, and one empty-end slot per pure all-empty owner.  It has an explicit canonical implementation equivalence, owner, and candidate form.  The form function alone is not a `RawIncidence` or an edge-arity proof. |
+| Definition 3.1's oriented end ports and bond arity, printed pp. 25--26, as required by the same merge | `Boltzmann.HardSphere.equation588GlobalCompressionBoundaryPort_edge`, `Boltzmann.HardSphere.equation588GlobalCompressionBoundaryPort_side`, `Boltzmann.HardSphere.equation588GlobalCompressionBoundaryPort_injective`, `Boltzmann.HardSphere.equation588TaggedEdge_survives_or_consumed_or_empty` | Selects the exact top/bottom source ports for every compression gap and proves global injectivity.  Source-edge coverage is a pointwise logical disjunction.  There is no total source-port redirect, no proof that the displayed candidate forms have the required port arities, and no source-edge-to-slot equivalence. |
+
+Freeze the three source owners in table order at SHA-256 values
+`141729e4ca1b3a2a89555c3cdcc74637e28fba3fa603539953b6313977258b4f`,
+`db3cba395e930af36db48ea2d62091a37962bf5bccda7d81abbf1e87922b4ac3`,
+and `cef15002fd4de1f9cdc043a1be4d75fe8048f9cfea6d1a5295db3ca2e0496af6`.
+They contain respectively 60, 18, and 35 public declarations and no private
+declarations.  The exact 113-declaration registry suffix is audited within
+`[propext, Classical.choice, Quot.sound]`.  Full verification passes at
+9532/876/877/DAG 876-1851/6295/8448/English 16/links 16-11.
+
+This is a source-faithful implementation boundary prompted by the paper's
+unstated empty-end case, not a proof of equation (5.88).  No total port map,
+`portAtom`, edge-arity package, merged `RawIncidence`, well-formed molecule,
+global equation (5.89), corrected Definition-3.20 representative,
+Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1
+follows.

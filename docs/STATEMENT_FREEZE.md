@@ -11470,6 +11470,7 @@ incidence or lifespan reconstruction, equation-(5.89) equivalence, equation
 enumeration, integral realization, complete Proposition 3.25, Proposition
 5.18, Proposition 7.2, rate, or Theorem 1 is frozen here.
 
+
 Freeze the three production owners as follows:
 
 ```text
@@ -11976,3 +11977,119 @@ No merged `RawIncidence`, global mixed-run edge partition, equation (5.88),
 global equation (5.89), corrected Definition-3.20 representative, fixed-root
 enumeration, integral realization, complete Proposition 3.25, Proposition
 5.18, Proposition 7.2, rate, or Theorem 1 is frozen here.
+
+## CYCLE 197: global ordered empty-run and edge-slot freeze
+
+Freeze the generic classification with all dependencies visible:
+
+```text
+ι : Type*
+[Fintype ι] [LinearOrder ι]
+NonemptyAt : ι -> Prop
+[DecidablePred NonemptyAt]
+x : ι
+x_empty : not NonemptyAt x
+------------------------------------------------------------
+Equation588EmptyRunRegion NonemptyAt x
+```
+
+At each fixed empty index the region is subsingleton.  The four constructors
+are all-empty, a unique first-nonempty prefix endpoint, a unique consecutive
+nonempty lower/upper pair containing `x`, and a unique last-nonempty suffix
+endpoint.  Total occurrence coverage adds the literal `NonemptyAt x` branch.
+These are pointwise statements, not consequences of an aggregate count.
+
+For an exact pushout owner, freeze the representation bridge rather than a
+carrier cast:
+
+```text
+equation588MaximalEmptyGapEquivCompression sequence owner :
+  Equation588MaximalEmptyGap
+      (Equation588PushoutLineOccurrenceIndexIsNonempty sequence owner)
+    ≃ Equation588MaximalEmptyRunCompression sequence owner
+```
+
+The index predicate is defined by applying the inverse of
+`equation588PushoutLineOccurrenceEquivIndex` and testing literal source
+occurrence emptiness.  The all-empty occurrence and all-empty index predicates
+are equivalent in both directions.
+
+Freeze maximal-gap enumeration as
+
+```text
+equation588NonterminalNonemptyIndexEquivMaximalEmptyGapIndex
+    sequence owner :
+  Equation588PushoutLineNonterminalNonemptyIndex sequence owner
+    ≃ Equation588MaximalEmptyGapIndex sequence owner
+```
+
+The source subtype retains a nonempty lower index and a dependent witness of
+some later nonempty index.  Its image uses the nearest later nonempty index.
+The definition includes adjacent nonempty endpoint pairs; it does not require
+or choose an empty interior witness.
+
+Freeze the prospective global edge carrier exactly as the nested sum
+
+```text
+Equation588GlobalEdgeSlot sequence :=
+  Equation588SurvivingTaggedEdge sequence
+    ⊕ (Equation588GlobalCompressionBond sequence
+      ⊕ Equation588AllEmptyPushoutLine sequence)
+```
+
+with the explicit equivalence
+
+```text
+equation588GlobalEdgeSlotEquivIdentity sequence :
+  Equation588GlobalEdgeSlot sequence ≃
+    Identity .edge (Fintype.card (Equation588GlobalEdgeSlot sequence))
+```
+
+The owner function lands in the exact pushout-line carrier.  The candidate
+form function is source form on the surviving branch, `.bond` on the gap
+branch, and `.emptyEnd` on the all-empty branch.  It is frozen only as a
+function; no edge-arity or incidence well-formedness conclusion is attached.
+
+For compression boundaries, freeze the exact source laws and global
+injectivity:
+
+```text
+equation588GlobalCompressionBoundaryPort boundary
+  -- lies on equation588GlobalCompressionBoundaryEdgeByRole
+  -- has side top for leftTop and bottom for rightBottom
+
+Function.Injective
+  (@equation588GlobalCompressionBoundaryPort parameters ell H sequence)
+```
+
+Freeze `equation588TaggedEdge_survives_or_consumed_or_empty` only as its
+pointwise three-way disjunction.  It is not frozen as a bijection, a
+cardinality formula, or a complete mutually disjoint quotient theorem.
+
+Freeze the three production sources at the following current final-byte
+values:
+
+```text
+Equation588GlobalEmptyRunPartition.lean
+  141729e4ca1b3a2a89555c3cdcc74637e28fba3fa603539953b6313977258b4f
+  1045 lines / 48276 bytes / imports 1 / public 60 / private 0
+Equation588MaximalEmptyGapIndex.lean
+  db3cba395e930af36db48ea2d62091a37962bf5bccda7d81abbf1e87922b4ac3
+  361 lines / 16658 bytes / imports 1 / public 18 / private 0
+Equation588GlobalEdgeSlotCarrier.lean
+  cef15002fd4de1f9cdc043a1be4d75fe8048f9cfea6d1a5295db3ca2e0496af6
+  625 lines / 27411 bytes / imports 1 / public 35 / private 0
+```
+
+The clean predecessor is
+`167857ee0cdddbe00a3369b1b30eb3c3e88a06b7`.  The exact 113-declaration
+registry suffix is audited within `[propext, Classical.choice, Quot.sound]`.
+Full verification passes at
+9532/876/877/DAG 876-1851/6295/8448/English 16/links 16-11.
+
+No total port redirection, `portAtom`, edge arity, complete source-edge
+quotient equivalence, `RawIncidence`, particle-line path, lifespan, layer or
+link reconstruction, molecule well-formedness, equation (5.88), global
+equation (5.89), corrected Definition-3.20 representative, fixed-root
+enumeration, integral realization, Proposition 3.25, Proposition 5.18,
+Proposition 7.2, rate, or Theorem 1 is frozen here.
