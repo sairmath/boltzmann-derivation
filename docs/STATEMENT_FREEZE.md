@@ -13297,3 +13297,63 @@ and the forbidden scan pass.  Exact public registration and axiom audit: six
 explicit declarations in source order with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes at
 9570/914/915/DAG 914-1921/6755/8908/English 16/links 16-11.
+
+## CYCLE 213 freeze: exact fixed-piece induced-layer carriers
+
+Freeze `equation588PieceAtomEquivCandidateAtomsAt` as an explicit equivalence
+from the literal source-piece `Atom` carrier to the subtype of candidate raw
+atoms in `atomsAt (equation588CandidatePieceLayer piece)`.  Its forward value
+must be the registered tagged-atom equivalence on `⟨piece, atom⟩`; freeze the
+value, dependent-tag inverse, and exact-layer naming laws.  No atom count may
+replace the equivalence.
+
+Freeze `equation588PieceLineToCandidateRaw` as the literal composition
+
+```text
+source piece line
+  -> equation588PushoutLineMk sequence ⟨piece, line⟩
+  -> equation588PushoutLineEquivIdentity sequence
+```
+
+and freeze its fixed-piece pointwise injectivity and exact `LineOccursAt`
+theorem.
+
+Freeze
+`equation588LastOccurrence_piece_eq_terminal_of_rootSentinel`.  Its premise is
+the literal source finish at the greatest full occurrence.  If that occurrence
+is nonterminal, the proof must construct its exact next positive piece, use
+the source root line and adjacent interface equivalence to build another
+occurrence with the same owner, and contradict greatest-index maximality.
+
+Freeze `equation588CandidateLineOccursAt_exists_pieceLine` using the least and
+greatest literal occurrence witnesses and
+`equation588PushoutLineOccurrenceIndex_ordConnected`.  Freeze the resulting
+pointwise membership iff and the actual equivalence
+`equation588PieceLineEquivCandidateLinesOccurringAt`.  Equal finite
+cardinalities are not an acceptable substitute.
+
+The explicit negative freeze is:
+
+- no crossing-line or terminal-root equivalence and no root-label equality;
+- no component, cluster, skeleton, auxiliary-graph, or connectivity transport;
+- no Definition-3.20 clause, representative membership, equation (5.88), or
+  downstream enumeration or analytic result.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateAtomLayerEquiv.lean
+  d912a4348f9486c96f8843b11931fc32bac7fc7c025bfe9a91ed112780bf7a9f
+  103 lines / 4209 bytes / imports 1 / public 4 / private 0
+Boltzmann/HardSphere/Equation588CandidateOccurringLineEquiv.lean
+  8603028f43f4d178d39dddd5ddfe2b6c42ec122233ca4f6167e7713ec6d12009
+  358 lines / 17359 bytes / imports 1 / public 12 / private 0
+```
+
+The clean verified predecessor is
+`0e4b7b56d08ca6c3e1246b903f48652682715d2f`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit:
+sixteen explicit declarations in their two source orders with closure
+contained in `[propext, Classical.choice, Quot.sound]`.  Full staged
+verification passes at
+9572/916/917/DAG 916-1923/6771/8924/English 16/links 16-11.
