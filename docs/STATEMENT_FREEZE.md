@@ -12093,3 +12093,94 @@ link reconstruction, molecule well-formedness, equation (5.88), global
 equation (5.89), corrected Definition-3.20 representative, fixed-root
 enumeration, integral realization, Proposition 3.25, Proposition 5.18,
 Proposition 7.2, rate, or Theorem 1 is frozen here.
+
+## CYCLE 198: pointwise global port-redirection freeze
+
+Freeze nonemptiness of the exact source occurrence for every dependent tagged
+source port:
+
+```text
+port : Equation588TaggedPort sequence
+------------------------------------------------------------
+¬ Equation588PushoutLineOccurrenceIsEmpty
+  (equation588TaggedEdgeOccurrence sequence
+    (equation588TaggedPortEdge sequence port))
+```
+
+Freeze consumed-port classification as the exact unique dependent boundary
+biconditional:
+
+```text
+Equation588TaggedEdgeConsumed
+    (equation588TaggedPortEdge sequence port)
+  ↔ ∃! boundary : Equation588GlobalCompressionBoundaryRole sequence,
+      port = equation588GlobalCompressionBoundaryPort boundary
+```
+
+The selected boundary retains the pushout owner, maximal gap, and endpoint
+role.  Its recovery laws are part of the freeze; no owner or role is erased.
+
+Freeze the representation bridge, rather than an equality of carriers:
+
+```text
+equation588TaggedPortEquivSurvivingOrBoundary sequence :
+  Equation588TaggedPort sequence
+    ≃ Equation588SurvivingTaggedPort sequence
+      + Equation588GlobalCompressionBoundaryRole sequence
+```
+
+The two partition-fiber iff theorems are frozen with it.  They are pointwise
+inverse laws, not consequences of an aggregate cardinality formula.
+
+Freeze the total target and owner law:
+
+```text
+equation588GlobalPortEdge :
+  Equation588TaggedPort sequence -> Equation588GlobalEdgeSlot sequence
+
+equation588GlobalEdgeSlotOwner sequence
+    (equation588GlobalPortEdge port)
+  = equation588PushoutLineMk sequence
+      (equation588TaggedEdgeOwner sequence
+        (equation588TaggedPortEdge sequence port))
+```
+
+A surviving port targets its literal source slot, a boundary port targets its
+compression-bond slot, and no tagged port targets the retained all-empty slot.
+The boundary target's owner and the source port's role-prescribed side remain
+separate frozen pointwise laws.
+
+Freeze the three exact slot-fiber representations:
+
+```text
+equation588GlobalSourceSlotPortFiberEquiv edge :
+  Equation588GlobalEdgeSlotPortFiber (Sum.inl edge)
+    ≃ Equation588TaggedEdgePortFiber edge.1
+
+equation588GlobalCompressionBondRoleEquivPortFiber bond :
+  Equation588MatchedEndRoleTag
+    ≃ Equation588GlobalEdgeSlotPortFiber (Sum.inr (Sum.inl bond))
+
+equation588GlobalAllEmptySlotPortFiberEquivEmpty line :
+  Equation588GlobalEdgeSlotPortFiber (Sum.inr (Sum.inr line)) ≃ Empty
+```
+
+Do not strengthen the first equivalence to a piece-local `portsOfEdge` fiber:
+that explicit dependent transport bridge is not present in this checkpoint.
+Consequently, no edge-arity field, `RawIncidence`, line path, lifespan, layer,
+link, molecule-well-formedness, equation-(5.88) correspondence, or downstream
+enumeration or estimate theorem is frozen here.
+
+Freeze the production source at the current final-byte values:
+
+```text
+Equation588GlobalPortRedirection.lean
+  2bac3956bb98503a79dc53fa30b33d83f81955ca726e228080a726263c9819e2
+  696 lines / 31755 bytes / imports 2 / public 30 / private 0
+```
+
+The clean verified predecessor is
+`013be86f37fd275a19354cca45b99bb802b9b49a`.  Strict final-byte compilation
+and forbidden scan: `PASS on the frozen final bytes; forbidden scan clean`.  Exact public
+registration and axiom audit: `30 declarations; exact closure [propext, Classical.choice, Quot.sound]`.  Full
+staged verification: `10/10 at 9533/877/878/DAG 877-1853/6325/8478/English 16/links 16-11`.

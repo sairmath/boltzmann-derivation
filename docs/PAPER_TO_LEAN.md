@@ -9414,3 +9414,26 @@ unstated empty-end case, not a proof of equation (5.88).  No total port map,
 global equation (5.89), corrected Definition-3.20 representative,
 Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1
 follows.
+
+### CYCLE 198: pointwise port redirection before the equation-(5.88) incidence
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1's empty-end no-port alternative, printed pp. 25--26; the adjacent merge preceding equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588TaggedPortOccurrence_nonempty`, `Boltzmann.HardSphere.equation588TaggedPortEdge_consumed_iff_existsUnique_boundaryPort`, `Boltzmann.HardSphere.equation588GlobalCompressionBoundaryOfConsumedPort_port` | Proves pointwise that a tagged port's exact source occurrence is nonempty and that a consumed source edge selects one unique dependent owner/gap/role boundary port.  The proof uses local empty-end and one-port endpoint laws, not aggregate counts. |
+| The paper's instruction to merge the matching lower top end and upper bottom end into one bond, printed pp. 57--58 | `Boltzmann.HardSphere.equation588TaggedPortEquivSurvivingOrBoundary`, `Boltzmann.HardSphere.equation588TaggedPortPartition_eq_source_iff`, `Boltzmann.HardSphere.equation588TaggedPortPartition_eq_boundary_iff` | Gives an explicit equivalence between every dependent tagged source port and either a surviving literal port or a globally role-tagged maximal-gap boundary.  No definitional carrier identification is used. |
+| Definition 3.1 edge ownership and bond/end forms, printed pp. 25--26; the same adjacent merge before (5.88) | `Boltzmann.HardSphere.equation588GlobalPortEdge`, `Boltzmann.HardSphere.equation588GlobalPortEdge_eq_source_iff`, `Boltzmann.HardSphere.equation588GlobalPortEdge_eq_bond_iff`, `Boltzmann.HardSphere.equation588GlobalPortEdge_ne_allEmpty`, `Boltzmann.HardSphere.equation588GlobalPortEdge_owner` | Defines the total port target into the C197 three-branch edge-slot carrier.  A port targets exactly its surviving source slot or the appropriate compression bond, never an all-empty slot, and the target retains the exact pushout-line owner. |
+| Definition 3.1 port fibers and required edge arities, printed pp. 25--26 | `Boltzmann.HardSphere.equation588GlobalSourceSlotPortFiberEquiv`, `Boltzmann.HardSphere.equation588GlobalCompressionBondRoleEquivPortFiber`, `Boltzmann.HardSphere.equation588GlobalAllEmptySlotPortFiberEquivEmpty` | Represents source, bond, and all-empty slot fibers respectively by the tagged-source-edge fiber, the two boundary-role carrier, and `Empty`.  The source result does not yet bridge the tagged-edge fiber to a piece-local `portsOfEdge` fiber, so these results are not a complete arity package or a `RawIncidence`. |
+| Equation (5.88) and its explanatory bullets, printed pp. 57--58 | All declarations in `Boltzmann.HardSphere.Equation588GlobalPortRedirection` | Supplies only the source-faithful pointwise port implementation for the prospective carrier.  It constructs no merged incidence or well-formed molecule and proves neither the sequence-to-molecule correspondence in (5.88) nor the subsequent identities. |
+
+Freeze `Equation588GlobalPortRedirection.lean` at SHA-256
+`2bac3956bb98503a79dc53fa30b33d83f81955ca726e228080a726263c9819e2`,
+696 lines, 31755 bytes, two direct imports, thirty public declarations, and no
+private declaration.  Strict compilation/forbidden scan:
+`PASS on the frozen final bytes; forbidden scan clean`; exact registration and axiom audit:
+`30 declarations; exact closure [propext, Classical.choice, Quot.sound]`; full staged verification:
+`10/10 at 9533/877/878/DAG 877-1853/6325/8478/English 16/links 16-11`.
+
+No edge-arity theorem, merged `RawIncidence`, particle-line reconstruction,
+well-formed molecule, global equation (5.89), corrected Definition-3.20
+representative, equation (5.88), Proposition 3.25, Proposition 5.18,
+Proposition 7.2, rate, or Theorem 1 follows.

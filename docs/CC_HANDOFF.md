@@ -3139,3 +3139,71 @@ literal surviving edge, prove empty occurrences have no ports, and transport
 `portAtom` pointwise.  Then prove edge arities before filling a candidate
 `RawIncidence`.  Never infer these termwise facts from the source-edge
 disjunction or from a cardinality equality.
+
+## 31. CYCLE 198: total global port redirection and exact edge-slot fibers
+
+The clean verified predecessor is `013be86`.  CYCLE 198 fills the pointwise
+source-port kernel for the unconditional C197 edge-slot carrier, but it still
+stops before edge arity and incidence.
+
+Use `equation588TaggedPortOccurrence_nonempty` before classifying a tagged
+port: a literal local port cannot live on an empty pushout-line occurrence.
+For a consumed source edge, use
+`equation588TaggedPortEdge_consumed_iff_existsUnique_boundaryPort`; it gives
+existence and uniqueness of the full dependent owner/gap/role boundary whose
+selected port is the source port.  Do not replace this pointwise theorem by a
+source-edge count or a non-dependent endpoint assertion.
+
+The mandatory implementation bridge is
+
+```text
+equation588TaggedPortEquivSurvivingOrBoundary sequence :
+  Equation588TaggedPort sequence
+    ≃ Equation588SurvivingTaggedPort sequence
+      + Equation588GlobalCompressionBoundaryRole sequence
+```
+
+`equation588GlobalPortEdge` is now total on tagged source ports.  It lands in
+the surviving source slot on the left branch and the unique compression bond
+on the right branch; no port lands in an all-empty slot.  Preserve
+`equation588GlobalPortEdge_owner`, which states exact pushout-line ownership,
+and the separate compression-boundary owner and side laws.
+
+Use the three explicit fiber bridges, not cardinalities:
+
+```text
+equation588GlobalSourceSlotPortFiberEquiv
+  : global source-slot fiber ≃ tagged-edge port fiber
+equation588GlobalCompressionBondRoleEquivPortFiber
+  : matched-end role tag ≃ global bond-slot fiber
+equation588GlobalAllEmptySlotPortFiberEquivEmpty
+  : global all-empty-slot fiber ≃ Empty
+```
+
+The first bridge deliberately ends at
+`Equation588TaggedEdgePortFiber`.  There is still no registered equivalence
+from that fiber to the represented piece's local `portsOfEdge` fiber, so do
+not claim that the C197 edge forms satisfy the edge-arity predicates associated
+with `RawIncidence`.  There is no merged incidence, molecule, or
+equation-(5.88) correspondence.
+
+Freeze the production source at its current final bytes:
+
+```text
+Equation588GlobalPortRedirection.lean
+  2bac3956bb98503a79dc53fa30b33d83f81955ca726e228080a726263c9819e2
+  696 lines / 31755 bytes / imports 2 / public 30 / private 0
+```
+
+Final strict compilation and forbidden scan:
+`PASS on the frozen final bytes; forbidden scan clean`.  Final registry/axiom result:
+`30 declarations; exact closure [propext, Classical.choice, Quot.sound]`.  Final ten-gate metrics:
+`10/10 at 9533/877/878/DAG 877-1853/6325/8478/English 16/links 16-11`.  No push.
+
+The strongest next theorem-facing milestone is the exact surviving-source
+fiber bridge back to a single piece-local edge and its local port fiber.  Use
+that bridge, the two-role bond fiber, and the empty all-empty fiber to prove
+the required edge arities pointwise.  Then construct the candidate
+`RawIncidence` from the existing explicit finite carriers, total `portEdge`,
+and `portAtom`; do not start line-path or molecule reconstruction before the
+incidence laws are complete.
