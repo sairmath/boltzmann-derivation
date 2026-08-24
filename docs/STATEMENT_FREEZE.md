@@ -13242,3 +13242,58 @@ and the forbidden scan pass.  Exact public registration and axiom audit: six
 explicit declarations in source order with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes at
 9569/913/914/DAG 913-1919/6749/8902/English 16/links 16-11.
+
+## CYCLE 212 freeze: complete candidate lifespan coverage
+
+Freeze the candidate layer-bound naming laws with conclusions exactly
+
+```text
+(equation588CandidateLayerData sequence).bounds.ellLo = 1
+(equation588CandidateLayerData sequence).bounds.ellHi = ell.1
+```
+
+Freeze `equation588FirstOccurrenceIndex_le_lastOccurrenceIndex` on the full
+literal pushout-occurrence index carrier.  The proof must compare the selected
+`min'` and `max'` pointwise and must not use a line count or any aggregate
+identity.
+
+Freeze `equation588CandidateFinishLayer_contains_startLayer` for every raw
+line in `equation588CandidateRawIncidence sequence`.  Raw lines must be
+decoded through `equation588PushoutLineEquivIdentity.symm`.  In the physical
+finish branch, the selected maximum must return to the literal last
+occurrence through the explicit occurrence/index equivalence and its
+`_symm_piece` naming theorem.  Preserve the separate root-sentinel branch.
+
+Freeze both all-line conclusions exactly as
+
+```text
+(equation588CandidateLayerData sequence).AllParticleLinesHaveNonemptyLifespan
+(equation588CandidateMoleculeData sequence).layers.AllParticleLinesHaveNonemptyLifespan
+```
+
+The quantifier is over the complete raw-line carrier, including atom-free
+lines.  Do not derive it from `AtomsWithinLifespans`, which only constrains
+atom-bearing lines.
+
+The explicit negative freeze is:
+
+- no layer occurrence, crossing, atom, component, or cluster equivalence;
+- no Definition-3.20 clause, terminal root-label equality, representative
+  membership, or equation (5.88);
+- no fixed-root enumeration, Proposition 3.25, Proposition 5.18,
+  Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateLifespanCoverage.lean
+  0a22f5d8deb55e4188b0128e37145269c904f1d259f11e5d1471e133b63114aa
+  105 lines / 4660 bytes / imports 2 / public 6 / private 0
+```
+
+The clean verified predecessor is
+`2807700c3ddd0c728990e230ce03c734fd4b4d82`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit: six
+explicit declarations in source order with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes at
+9570/914/915/DAG 914-1921/6755/8908/English 16/links 16-11.

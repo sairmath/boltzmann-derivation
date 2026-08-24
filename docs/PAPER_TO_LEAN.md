@@ -9791,3 +9791,24 @@ membership, the terminal root-label equality, equation (5.88) or (5.89),
 fixed-root enumeration, Proposition 3.25, Proposition 5.18, Proposition 7.2,
 rate, or Theorem 1.  No inherited-label kernel is derived for an arbitrary
 unfreshened sequence.
+
+### CYCLE 212: complete candidate lifespan coverage
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1's physical layer interval, printed pp. 25--26; the selected interval through layer `ell` before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588CandidateLayerData_ellLo_eq_one`, `Boltzmann.HardSphere.equation588CandidateLayerData_ellHi_eq` | Exposes the candidate bounds as exactly `1` and `ell.1`; no shifted or ambient coordinate is substituted. |
+| Definition 3.1's line lifespan and Proposition 10.4(5)'s all-line occurrence boundary, printed pp. 25--26 and 96--97; equations (5.89)--(5.91), printed p. 58 | `Boltzmann.HardSphere.equation588FirstOccurrenceIndex_le_lastOccurrenceIndex`, `Boltzmann.HardSphere.equation588CandidateFinishLayer_contains_startLayer`, `Boltzmann.HardSphere.equation588CandidateLayerData_allParticleLinesHaveNonemptyLifespan`, `Boltzmann.HardSphere.equation588CandidateMoleculeData_allParticleLinesHaveNonemptyLifespan` | Compares the minimum and maximum of the full literal occurrence carrier for every implemented raw line.  Physical finishes are transported back through the explicit occurrence/index equivalence; root sentinels are handled separately.  Atom-free lines are included pointwise. |
+
+Freeze
+`Boltzmann/HardSphere/Equation588CandidateLifespanCoverage.lean` at SHA-256
+`0a22f5d8deb55e4188b0128e37145269c904f1d259f11e5d1471e133b63114aa`.
+It contains 105 lines, 4660 bytes, two imports, six explicit public
+declarations, and no private declarations.  Exact source-order registration
+and the public axiom audit pass within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes at
+9570/914/915/DAG 914-1921/6755/8908/English 16/links 16-11.
+
+This checkpoint does not prove any layer component, cluster, crossing-line,
+or auxiliary-forest field; it therefore proves no corrected representative,
+terminal root fiber, equation (5.88), or downstream enumeration or analytic
+result.
