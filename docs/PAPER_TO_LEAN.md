@@ -9437,3 +9437,26 @@ No edge-arity theorem, merged `RawIncidence`, particle-line reconstruction,
 well-formed molecule, global equation (5.89), corrected Definition-3.20
 representative, equation (5.88), Proposition 3.25, Proposition 5.18,
 Proposition 7.2, rate, or Theorem 1 follows.
+
+### CYCLE 199: implemented incidence before the equation-(5.88) line paths
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1 port incidence, printed pp. 25--26; the adjacent-end merge before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.Equation588LocalEdgePortFiber`, `Boltzmann.HardSphere.equation588LocalEdgePortFiberEquivTagged`, `Boltzmann.HardSphere.Equation588CandidateRawEdgePortFiber`, `Boltzmann.HardSphere.equation588GlobalEdgeSlotPortFiberEquivCandidateRaw` | Supplies explicit dependent bridges from one piece-local edge fiber to the tagged source-edge fiber and from one mathematical final-slot fiber to its canonical `Identity .port` implementation.  Equality transports across the piece sigma are retained; no carrier is identified from a count. |
+| Definition 3.1 finite incidence data, printed pp. 25--26; the prospective merged incidence before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588TaggedAtomKind`, `Boltzmann.HardSphere.equation588CandidateRawIncidence`, and its six `*_naming` theorems | Implements the five finite carriers and all six raw maps through the registered identity equivalences.  This is a complete `RawIncidence` record, not `MoleculeData` or a well-formed molecule; the raw link field has no endpoint map. |
+| Definition 3.1 bond/end arities and atom valence, printed pp. 25--26; Figure 11's oriented lower-top/upper-bottom merge, printed p. 58 | `Boltzmann.HardSphere.equation588SourcePortsOfEdgeOnSideEquivCandidateRaw`, `Boltzmann.HardSphere.equation588CompressionBondRoleSideFiberEquivCandidateRaw`, `Boltzmann.HardSphere.equation588CandidateRaw_allEmpty_portsOfEdge_card`, `Boltzmann.HardSphere.equation588LocalAtomPortSideFiberEquivCandidateRaw`, `Boltzmann.HardSphere.equation588CandidateRawIncidence_bondOrientationWellFormed`, `Boltzmann.HardSphere.equation588CandidateRawIncidence_arityWellFormed` | Surviving slots retain their exact local fibers, each compression bond has one port of each prescribed side, all-empty slots have empty fibers, and every atom-side fiber transports to one source piece.  The resulting raw incidence satisfies bond orientation and all five arity conjuncts.  Every cardinal conclusion follows from a pointwise `Equiv`. |
+| Equation (5.88) and its explanatory bullets, printed pp. 57--58 | All declarations in `Boltzmann.HardSphere.Equation588CandidateRawIncidence` | Supplies only the incidence-local prerequisite for the asserted representative correspondence.  It proves no line ends or paths, parent acyclicity, layers/lifespans, initial-link data, corrected Definition-3.20 representative, quotient correspondence, or equation (5.88). |
+
+Freeze `Equation588CandidateRawIncidence.lean` at SHA-256
+`50cf8e84f69a35fe3063124451dfcaf97b84b45955b2ca4182a26f400f7f5647`,
+813 lines, 38858 bytes, one direct import, forty-three public declarations,
+and no private declaration.  Strict compilation and the forbidden scan pass;
+the exact registry and axiom audit stay within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes at
+9534/878/879/DAG 878-1854/6368/8521/English 16/links 16-11.
+
+No `LineEndWellFormed`, `LinePathWellFormed`, `LayerData`, `InitialLinkData`,
+`MoleculeData`, well-formed merged molecule, equation (5.88), global equation
+(5.89), corrected Definition-3.20 representative, fixed-root enumeration,
+integral realization, Proposition 3.25, Proposition 5.18, Proposition 7.2,
+rate, or Theorem 1 follows.

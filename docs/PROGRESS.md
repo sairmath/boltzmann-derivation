@@ -25029,3 +25029,88 @@ pointwise.  Only then combine the already explicit finite implementation
 bridges, `portEdge`, and `portAtom` into a candidate `RawIncidence`; line paths,
 lifespans, layers, links, and molecule well-formedness remain later
 obligations.
+
+## 2026-08-23 - CYCLE 199: implemented raw incidence with exact orientation and arity
+
+### Pointwise representation bridges
+
+The remaining source-edge fiber gap from CYCLE 198 is now closed by
+`equation588LocalEdgePortFiberEquivTagged`.  It carries the exact port fiber
+of one literal edge in one selected piece to the dependent tagged-edge fiber,
+including the equality transport across the sigma piece index.  The separate
+bridge `equation588GlobalEdgeSlotPortFiberEquivCandidateRaw` carries a
+mathematical final-slot fiber to the corresponding canonical `Identity .port`
+fiber of the implemented raw incidence.  Side-resolved fibers have explicit
+flattening equivalences between nested dependent subtypes and the ordinary
+`portsOfEdgeOnSide` finite sets.  None of these carriers is identified by a
+cast or by an equality of cardinalities.
+
+`equation588CandidateRawIncidence` now fills all eleven fields of
+`RawIncidence`.  Its atom, edge, port, line, and link counts use the five
+previously registered equivalences from tagged atoms, global edge slots,
+tagged ports, pushout lines, and tagged links to their canonical finite
+identity carriers.  Six pointwise naming laws commute `atomKind`, `edgeForm`,
+`portEdge`, `portAtom`, `portSide`, and `lineOfEdge` with those bridges.  The
+link field at this level is only a finite carrier; no initial-link endpoints
+or matching data are present in `RawIncidence`.
+
+### Complete incidence-local certificates
+
+Every orientation and arity conclusion is downstream of an explicit fiber
+equivalence.  A surviving source slot is transported back to the exact
+piece-local edge fiber, both with and without a fixed side.  A compression
+bond's side fiber is equivalent to the unique role having that side, with
+`leftTop` mapped to `top` and `rightBottom` mapped to `bottom`.  A retained
+all-empty slot has a port fiber equivalent to `Empty`.  Finally, each
+implemented atom-side fiber is explicitly equivalent through the tagged
+atom and tagged port carriers to the corresponding fiber in one source
+piece.
+
+These pointwise results assemble
+`equation588CandidateRawIncidence_bondOrientationWellFormed`, proving one
+bottom and one top port for every bond, and
+`equation588CandidateRawIncidence_arityWellFormed`, proving all five arity
+clauses: two ports per bond, one port per nonempty end, no ports on an empty
+end, and exactly two top and two bottom ports at every atom.  Bond arity is
+derived from the side-resolved orientation certificate; no total port count
+is used to infer either side.
+
+### Paper scope, freeze, and verification
+
+Printed pages 57--58 describe merging the unique lower top end and upper
+bottom end for every adjacent root label and then assert the representative-
+level correspondence in equation (5.88).  They do not spell out the legal
+empty-end implementation branch.  CYCLE 199 is the conservative local
+incidence boundary required by that prose: it implements the three-way
+empty-run repair and proves the Definition-3.1 orientation and arity clauses,
+but it does not prove the displayed correspondence.
+
+In particular, this checkpoint constructs no `LineEndWellFormed` or
+`LinePathWellFormed` certificate, parent acyclicity, lifespan or `LayerData`,
+`InitialLinkData`, `MoleculeData`, well-formed merged molecule, corrected
+Definition-3.20 representative, equation (5.88), either identity in (5.89),
+fixed-root enumeration, integral realization, Proposition 3.25, Proposition
+5.18, Proposition 7.2, rate, or Theorem 1.
+
+The clean verified predecessor is
+`58be33e100d9f3f0156b99a20745e1ec79dd68aa`.  Freeze
+`Boltzmann/HardSphere/Equation588CandidateRawIncidence.lean` at SHA-256
+`50cf8e84f69a35fe3063124451dfcaf97b84b45955b2ca4182a26f400f7f5647`
+(813 lines, 38858 bytes, one direct import, forty-three public declarations,
+and no private declaration).
+
+Strict final-byte compilation and the forbidden-construct scan pass.  The
+exact forty-three-declaration registration and public axiom audit stay within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9534 build jobs, 878 umbrella modules, 879 trust-audited Lean
+files, an 878-module/1854-edge internal DAG, 6368 audited declarations, 8521
+blueprint declarations, English 16, and documentation links 16 files/11
+local links.
+
+Next frontier: construct the exact edge fiber of every pushout line and its
+ordered bottom-to-top traversal.  The has-nonempty branch must splice the
+surviving local traversals through every maximal-gap compression bond; the
+all-empty branch must retain exactly one empty end.  Prove complete fiber
+coverage and `Nodup` before packaging `LineEndWellFormed` or
+`LinePathWellFormed`.  Layers, lifespans, initial links, and a molecule remain
+later obligations.

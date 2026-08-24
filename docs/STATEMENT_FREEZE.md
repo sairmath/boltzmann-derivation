@@ -12184,3 +12184,93 @@ The clean verified predecessor is
 and forbidden scan: `PASS on the frozen final bytes; forbidden scan clean`.  Exact public
 registration and axiom audit: `30 declarations; exact closure [propext, Classical.choice, Quot.sound]`.  Full
 staged verification: `10/10 at 9533/877/878/DAG 877-1853/6325/8478/English 16/links 16-11`.
+
+## CYCLE 199: implemented raw-incidence orientation and arity freeze
+
+Freeze the literal piece-local source-edge fiber and its exact dependent
+bridge:
+
+```text
+Equation588LocalEdgePortFiber edge :=
+  {port : (sequence.pieces edge.1).1.data.incidence.Port //
+    (sequence.pieces edge.1).1.data.incidence.portEdge port = edge.2}
+
+equation588LocalEdgePortFiberEquivTagged edge :
+  Equation588LocalEdgePortFiber edge
+    ≃ Equation588TaggedEdgePortFiber edge
+```
+
+Freeze `equation588CandidateRawIncidence` only through the five registered
+carrier equivalences to `Identity .atom`, `.edge`, `.port`, `.line`, and
+`.link`.  Its six naming laws for `atomKind`, `edgeForm`, `portEdge`,
+`portAtom`, `portSide`, and `lineOfEdge` are part of the freeze.  They are
+pointwise commuting laws, not definitional identifications of the carriers.
+The raw link field is only a finite identity carrier.
+
+Freeze the implementation port-fiber bridge:
+
+```text
+equation588GlobalEdgeSlotPortFiberEquivCandidateRaw slot :
+  Equation588GlobalEdgeSlotPortFiber slot
+    ≃ Equation588CandidateRawEdgePortFiber slot
+```
+
+The side-resolved flattening equivalences are also frozen.  They explicitly
+relate the nested dependent edge-and-side fibers to the ordinary
+`portsOfEdgeOnSide` finite-set subtypes; Lean is not asked to identify those
+representations definitionally.
+
+Freeze the three edge-slot branches and the atom-side branch pointwise:
+
+1. a surviving source slot is equivalent to the represented piece-local
+   edge fiber, with a separate equivalence on each side;
+2. a compression-bond side fiber is equivalent to the unique matched-end
+   role on that side, with `leftTop` mapped to `top` and `rightBottom` to
+   `bottom`;
+3. an all-empty slot's port fiber is equivalent to `Empty`;
+4. a canonical raw atom-side fiber is equivalent through the tagged atom and
+   port carriers to the corresponding piece-local atom-side fiber.
+
+Only after those exact bridges, freeze the assembled conclusions:
+
+```text
+equation588CandidateRawIncidence_bondOrientationWellFormed sequence :
+  (equation588CandidateRawIncidence sequence).BondOrientationWellFormed
+
+equation588CandidateRawIncidence_arityWellFormed sequence :
+  (equation588CandidateRawIncidence sequence).ArityWellFormed
+```
+
+`ArityWellFormed` means exactly two ports on every bond, one port on every
+nonempty end, no ports on every empty end, and two top and two bottom ports
+at every atom.  Bond arity is derived from the separate one-port side fibers;
+no aggregate two-port equality is used to infer a side.
+
+The explicit negative freeze is:
+
+- no `LineEndWellFormed` or `LinePathWellFormed` and no assertion that one
+  pushout-line edge fiber is an oriented connected `Nodup` path;
+- no parent acyclicity;
+- no `LayerData`, lifespans, roots, or all-line lifespan;
+- no `InitialLinkData`, link endpoints, or initial-link well-formedness;
+- no `MoleculeData` or well-formed merged molecule;
+- no corrected Definition 3.20(1a)--(1d), literal root-set result, or
+  representative quotient correspondence;
+- no equation (5.88), either identity in (5.89), equations (5.90)--(5.94),
+  fixed-root enumeration, integral realization, Proposition 3.25,
+  Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Equation588CandidateRawIncidence.lean
+  50cf8e84f69a35fe3063124451dfcaf97b84b45955b2ca4182a26f400f7f5647
+  813 lines / 38858 bytes / imports 1 / public 43 / private 0
+```
+
+The clean verified predecessor is
+`58be33e100d9f3f0156b99a20745e1ec79dd68aa`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit:
+forty-three declarations with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9534/878/879/DAG 878-1854/6368/8521/English 16/links 16-11.

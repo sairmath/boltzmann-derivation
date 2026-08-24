@@ -3207,3 +3207,70 @@ the required edge arities pointwise.  Then construct the candidate
 `RawIncidence` from the existing explicit finite carriers, total `portEdge`,
 and `portAtom`; do not start line-path or molecule reconstruction before the
 incidence laws are complete.
+
+## 32. CYCLE 199: implemented raw incidence with orientation and arity
+
+The clean verified predecessor is `58be33e`.  CYCLE 199 fills the complete
+`RawIncidence` record, but it remains only the incidence candidate for the
+paper's merged molecule.
+
+Use the representation chain explicitly.  For a surviving source edge, the
+relevant bridges are
+
+```text
+piece-local edge port fiber
+  ≃ Equation588TaggedEdgePortFiber
+  ≃ Equation588GlobalEdgeSlotPortFiber
+  ≃ Equation588CandidateRawEdgePortFiber
+```
+
+The side-resolved version includes two additional flattening equivalences
+between the ordinary finite-set fibers and the nested dependent subtypes.
+Never replace this chain by a carrier cast or an aggregate cardinality
+identity.
+
+`equation588CandidateRawIncidence` uses the registered canonical identity
+equivalences for all five finite carriers.  Its six naming theorems are the
+required commuting laws whenever a future proof crosses between the
+mathematical carriers and `RawIncidence`.  Tagged links currently determine
+only `linkCount`; their endpoint pairs belong to later `InitialLinkData`, not
+to `LinePathWellFormed`.
+
+For edge-local proofs, split `Equation588GlobalEdgeSlot` into its three
+branches:
+
+- a surviving source slot uses the exact piece-local edge or edge-side fiber;
+- a compression-bond slot uses
+  `equation588CompressionBondRoleSideFiberEquivCandidateRaw`, with
+  `leftTop` on `top` and `rightBottom` on `bottom`;
+- an all-empty slot uses the empty global port-fiber equivalence.
+
+For atom valence, use
+`equation588LocalAtomPortSideFiberEquivCandidateRaw`; it preserves the piece
+tag and fixed side pointwise.  The terminal certificates are
+`equation588CandidateRawIncidence_bondOrientationWellFormed` and
+`equation588CandidateRawIncidence_arityWellFormed`.  The latter contains
+exactly the five `ArityWellFormed` conjuncts and says nothing about line
+connectivity, endpoint uniqueness, parent acyclicity, or layers.
+
+Freeze the production source as follows:
+
+```text
+Equation588CandidateRawIncidence.lean
+  50cf8e84f69a35fe3063124451dfcaf97b84b45955b2ca4182a26f400f7f5647
+  813 lines / 38858 bytes / imports 1 / public 43 / private 0
+```
+
+All forty-three declarations are registered once in source order.  Strict
+compilation, the forbidden scan, and the exact public axiom audit pass within
+`[propext, Classical.choice, Quot.sound]`.  The final ten-gate metrics are
+9534/878/879/DAG 878-1854/6368/8521, English 16, links 16-11.  No push was
+made.
+
+The next safe theorem-facing milestone is an explicit per-pushout-line edge
+fiber and an ordered traversal spanning every nonempty occurrence and every
+maximal-gap compression bond, with a separate singleton all-empty branch.
+Require exact coverage and `Nodup` before asserting `LineEndWellFormed` or
+`LinePathWellFormed`.  Do not construct layers, initial-link data, a
+`MoleculeData`, a corrected Definition-3.20 representative, or equation
+(5.88) from incidence arity alone.
