@@ -3861,3 +3861,61 @@ bottom-end pairs only through explicit link and bottom-end carrier maps.
 CYCLE 207 itself proves no complete lifespan compatibility, layer or
 initial-link data, molecule, corrected Definition-3.20 representative,
 equation (5.88) or (5.89), Proposition 7.2, rate, or Theorem 1.
+
+## 41. CYCLE 208: candidate LayerData.WellFormed is complete
+
+The clean verified predecessor is `368540d`.  CYCLE 208 adds one production
+module and constructs the exact global candidate layer data on
+`equation588CandidateRawIncidence sequence`.
+
+Use `equation588FirstOccurrenceIndex` and
+`equation588LastOccurrenceIndex` for lifespan extrema.  Their carrier is the
+full dependent pushout-line occurrence type, proved nonempty from a quotient
+representative.  Do not substitute the nonempty traversal selectors from the
+line-path construction: literal empty prefixes and suffixes, including every
+occurrence of an all-empty line, determine the lifespan.
+
+`equation588CandidateLayerData` has bounds `[1, ell]`.  Its atom layer is the
+tagged source-piece index, its start layer is the least literal occurrence,
+and its finish kind is inherited from the greatest literal occurrence.  A
+physical finish is re-embedded at that exact piece index, and a source root
+sentinel remains a root sentinel.
+
+Use `equation588CandidateRawAtomOnLine_exists_occurrence` for an arbitrary raw
+incidence witness.  It decodes the raw atom, line, and port only through the
+registered explicit equivalences and returns an occurrence of the same owner
+in the atom's exact source piece.  This pointwise theorem is the core of
+`equation588CandidateLayerData_atomsWithinLifespans`; no count or aggregate
+identity is used.
+
+The other Definition 3.1(5c) field is
+`equation588CandidateLayerData_parentLayersMonotone`.  It reuses the CYCLE-207
+dependent parent rank: source steps keep one piece and compression steps move
+from an upper-piece parent to a lower-piece child.  The final endpoint is:
+
+```text
+equation588CandidateLayerData_wellFormed
+```
+
+Freeze the source:
+
+```text
+Equation588CandidateLayerData.lean
+  e541986d4634bfdaa1e44af36d2925bf6044c8183d2a11dccc42f0df609abe71
+  374 lines / 18224 bytes / imports 1 / public 22 / private 0
+```
+
+All twenty-two declarations are registered exactly once and audited within
+`[propext, Classical.choice, Quot.sound]`.  The final ten-gate metrics are
+9566/910/911/DAG 910-1912/6720/8873, English 16, links 16-11.  No push.
+
+The next strongest nonblocked milestone is candidate initial-link data.  All
+tagged links must first be identified with first-piece source links, then both
+source bottom ends must be mapped injectively into candidate bottom ends.  To
+prove the start-at-one field, use the actual first-piece occurrence together
+with the lower bound on every literal occurrence; do not infer it from the
+existence of a nonempty traversal.
+
+CYCLE 208 itself proves no `InitialLinkData`, molecule, corrected
+Definition-3.20 representative, equation (5.88) or (5.89), Proposition 7.2,
+rate, or Theorem 1.

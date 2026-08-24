@@ -25808,3 +25808,65 @@ empty prefixes and suffixes, rather than the first and last nonempty traversal
 occurrences.  In parallel, transport the unchanged initial links through the
 explicit equivalence showing that every tagged link belongs to the first
 selected piece.
+
+## 2026-08-23 - CYCLE 208: complete candidate layer-data well-formedness
+
+CYCLE 208 constructs the exact `LayerData` carried by the equation-(5.88)
+candidate raw incidence and proves both Definition 3.1(5c) obligations.  The
+global physical layer interval is `[1, ell]`, and every candidate atom keeps
+the absolute index of its selected equation-(5.87) source piece.
+
+For each mathematical pushout-line owner, the full dependent source-occurrence
+carrier is nonempty by an explicit quotient representative.  Its minimum and
+maximum are therefore selected in the finite occurrence-index carrier.  These
+are literal occurrences, not the first and last nonempty traversal selectors:
+empty prefixes, empty suffixes, and an all-empty line all remain visible.  The
+candidate start layer is the minimum occurrence index.  The finish constructor
+is inherited from the maximum occurrence; a physical finish is placed at that
+occurrence's exact source-piece index, while the root sentinel remains the root
+sentinel.
+
+An arbitrary implementation `AtomOnLine` witness is decoded pointwise through
+the inverse tagged-port, tagged-atom, and pushout-line equivalences.  The proof
+recovers one literal occurrence of the same owner in the atom's exact source
+piece, then compares it independently with the selected minimum and maximum.
+This proves `AtomsWithinLifespans` without deriving a termwise fact from a
+cardinality or aggregate identity.
+
+For `ParentLayersMonotone`, the atom layer is identified with the first
+component of the existing dependent parent-rank representation from CYCLE 207.
+A surviving source parent step stays in one source piece; a compression parent
+in the upper piece and child in the lower piece uses the exact
+`lower_lt_upper` certificate.  The resulting conclusion is the required weak
+child-layer inequality, not a false strict descent assertion for same-layer
+source bonds.
+
+The frozen production file is:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateLayerData.lean
+  e541986d4634bfdaa1e44af36d2925bf6044c8183d2a11dccc42f0df609abe71
+  374 lines / 18224 bytes / imports 1 / public 22 / private 0
+```
+
+The clean verified predecessor is
+`368540d5e443d42ebfe2b8d4659f093543981bc6`.  All twenty-two explicit public
+declarations are registered exactly once and audited within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9566 build jobs, 910 umbrella modules, 911 trust-audited Lean
+files, a 910-module/1912-edge internal DAG, 6720 audited declarations, 8873
+blueprint declarations, English 16, and documentation links 16 files/11 local
+links.  No push.
+
+This checkpoint proves the complete candidate `LayerData.WellFormed`
+certificate.  It still proves no `InitialLinkData`, `MoleculeData`,
+well-formed merged molecule, corrected Definition-3.20 representative,
+equation (5.88) or (5.89), fixed-root enumeration, integral realization,
+Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Next frontier: transport the initial links through the explicit equivalence
+showing that every tagged source link lies in the first selected piece.  Map
+its two unordered bottom ends into the candidate carrier, prove the endpoint
+map injective, and use the full-occurrence minimum to show that every linked
+candidate line starts at layer one before packaging
+`InitialLinkData.WellFormed`.
