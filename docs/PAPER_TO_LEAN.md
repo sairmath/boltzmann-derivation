@@ -9532,3 +9532,37 @@ raw owner fiber.  It also constructs no parent acyclicity, lifespan, layers,
 initial links, `MoleculeData`, corrected Definition-3.20 representative,
 equation (5.88), equation (5.89), Proposition 3.25, Proposition 5.18,
 Proposition 7.2, rate, or Theorem 1.
+
+### CYCLE 202: exact source traversal segments and one adjacent splice
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1(2)'s oriented traversal, printed pp. 25--26; the line merge preceding equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.Equation588CandidateRawTraversalSegment`, `Boltzmann.HardSphere.equation588CandidateRawTraversalSegment_exists_of_nonempty_occurrence` | Lifts one exact source traversal position by position into the candidate incidence.  Atoms, ports, edge representations, terminal atom, and endpoint targets retain explicit carrier and port witnesses.  This is not an iterated merge. |
+| The same merge's identification of matched top and bottom ends as a new bond, printed pp. 57--58 | `Boltzmann.HardSphere.Equation588GlobalPortTargetCollision`, `Boltzmann.HardSphere.equation588CandidateRawTraversalSegment_edge_mem_eq_iff_sameCompressionBond_of_piece_ne` | Classifies target equality pointwise as one surviving tagged edge or explicit roles of one dependent compression bond.  The cross-piece theorem retains both local positions and roles and deliberately does not assert residual disjointness. |
+| Definition 3.1(2)'s no-repeated-edge and no-repeated-atom traversal clauses, printed pp. 25--26 | `Boltzmann.HardSphere.Equation588CandidateRawTraversalSegment.rawWalk_edges_nodup`, `Boltzmann.HardSphere.Equation588CandidateRawTraversalSegment.rawWalk_atoms_nodup`, `Boltzmann.Molecule.RawIncidence.LineTraversal.splice_nodup` | Fixed-piece edge nodup follows from a bi-unique exact representation relation; atom nodup and cross-piece atom disjointness follow from the explicit atom equivalence.  Generic splice nodup keeps every bridge and disjointness premise explicit. |
+| Consecutive nonempty pieces in Figure 11 and the discussion before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.Equation588OrderedAdjacentNonemptyOccurrenceIndexPair`, `Boltzmann.HardSphere.equation588GlobalOrderedAdjacentPairEquivCompressionBond`, `Boltzmann.HardSphere.equation588OrderedAdjacentCompressionBond` | Represents exact adjacent entries of the ordered nonempty-index list by their full list decomposition and gives an owner-preserving equivalence to all dependent compression bonds.  Direct adjacency is included without inventing an empty occurrence. |
+| Figure 11's lower-top/upper-bottom orientation and the same merge paragraph, printed p. 58 | `Boltzmann.HardSphere.equation588OrderedAdjacentCompressionBond_parentVia_segments`, `Boltzmann.HardSphere.equation588OrderedAdjacentRawTraversalSplice`, `Boltzmann.HardSphere.Equation588OrderedAdjacentSourceSegmentPair.splicedWalk` | Recovers the two literal occurrences through the inverse occurrence/index equivalence, proves the exact `.leftTop`/`.rightBottom` boundary identities, parent/child orientation and owner equalities, and constructs one typed traversal splice.  It proves no spliced-list nodup or complete edge-fiber coverage. |
+
+Freeze the ten source owners in table order at SHA-256 values
+`eb91b988b5f97923c7221dde67852ae111e8f9738dc1e474275a162a87de82e9`,
+`ca41ec055cb0520edc63468f0efcdd5754a9137b8f01573a6bb97422336013d9`,
+`dae9d4698576c3ea1ac6d4bb2cc9dd20c0f9da76f03ced5e5bcba3554c1f1208`,
+`ca76651d6e47cb79b6f8192fa3a542bced43b3ccc4453e6b4ae2b1ccd169d961`,
+`944923105cac9cf9470cd7d326fd7f91aa5a48fb8ffd0beaafbb40387124394f`,
+`1f74cd535ec878b5da16db4ca695d3187bf1014cf6b7c015ebd3bdd3971e021b`,
+`b688f7378e27c9d4d132150403e8a46883ca143907f3f11534be68d84843787d`,
+`ea435a8a00117ca155ca0871821436a46103c9c7d811057b2ebc4702f8e3ffe3`,
+`128cd52ec7ab7a6c598a677e2da32d9fd6cf29518eed1b2463d1cd848a84fe4f`,
+and `053f4578594c0fda81f1b82d4f20cabd1b2a50d08c8ec637fb9dc5ce0754b8c0`.
+They contain respectively 30, 3, 18, 10, 1, 8, 4, 4, 7, and 20 explicit
+public declarations and no private declarations.  The exact 105-declaration
+registry suffix is audited within `[propext, Classical.choice, Quot.sound]`.
+Full verification passes at
+9551/895/896/DAG 895-1878/6583/8736/English 16/links 16-11.
+
+This checkpoint still proves no complete candidate `LinePathWellFormed`,
+parent acyclicity, lifespan, layer or initial-link data, `MoleculeData`,
+well-formed merged molecule, corrected Definition-3.20 representative,
+equation (5.88), equation (5.89), fixed-root enumeration, integral
+realization, Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or
+Theorem 1.

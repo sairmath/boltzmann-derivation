@@ -25323,3 +25323,117 @@ list to their maximal-gap compression bond, iterate the registered splice,
 and prove cross-piece atom and edge disjointness, global list nodup, and exact
 equality between traversal edges and the full raw owner fiber before
 packaging `LinePathWellFormed`.
+
+## 2026-08-23 - CYCLE 202: exact source traversal lift and adjacent splice
+
+### Pointwise source segments and collision control
+
+Every literal source `LineTraversal` now has an exact candidate raw segment.
+Atoms and ports cross the registered carrier equivalences, and every raw edge
+position retains a local-edge witness, a source port, and its exact final
+global target.  The resulting `List.Forall₂` certificate preserves list order,
+while the atom list and terminal atom are literal images under the atom
+equivalence.  Incoming and outgoing targets are classified pointwise as
+surviving source slots or exact compression slots according to the occurrence
+position.  No raw list fact is inferred from an edge count.
+
+Global equality of two port targets has an exact two-branch classifier: the
+same surviving tagged edge, or two explicit roles of one dependent compression
+bond.  On a fixed source piece the second branch cannot identify distinct
+local edges, so the local-edge/raw-edge representation relation is bi-unique;
+source edge nodup therefore transfers through `List.Forall₂` to the raw
+segment.  The atom equivalence likewise transfers source atom nodup and proves
+literal disjointness of raw atom lists from distinct pieces.  For raw edges
+from distinct pieces, equality is classified only as a common dependent
+compression bond with both roles and source positions retained.  This is not
+yet a residual-list disjointness theorem.
+
+The generic `LineTraversal` API now records that a nodup traversal's final top
+edge is absent from `edgesBeforeTop`, its incoming edge is absent from
+`edges.tail`, and gives the corresponding exact membership and equality
+characterizations.  `LineTraversal.splice_nodup` keeps all bridge exclusions,
+residual edge disjointness, and cross-list atom disjointness as explicit caller
+hypotheses.
+
+### Ordered adjacency and the exact typed splice
+
+An adjacent decomposition of the exact increasing nonempty-occurrence list
+determines a unique maximal empty gap.  The lower index gives the existing
+nonterminal-index enumeration, and an explicit owner-preserving equivalence
+identifies the global carrier of adjacent pairs with all global compression
+bonds.  The construction includes direct nonempty/nonempty adjacency; its
+strict interior is empty vacuously, not by selecting an empty occurrence.
+
+The lower and upper literal occurrences are recovered only through
+`equation588PushoutLineOccurrenceEquivIndex.symm`.  For their exact ordered
+bond, the lower segment's top target is the `.leftTop` compression edge and
+the upper segment's incoming target is the `.rightBottom` compression edge.
+The selected ports are the corresponding boundary ports, the bond parent is
+the upper segment's starting raw atom, and the child is the lower segment's
+terminal raw atom.  These pointwise identities give the exact `ParentVia` and
+both owner equalities required by `RawIncidence.LineTraversal.splice`; the
+registered construction therefore produces a correctly typed spliced walk.
+
+### Scope, freeze, and verification
+
+This checkpoint constructs exact single-piece raw segments and one exact
+adjacent-pair splice.  It does not prove residual cross-piece edge
+disjointness, nodup of the spliced walk, an ordered fold over every nonempty
+occurrence, equality of the final traversal finset with the full raw owner
+fiber, or `LinePathWellFormed`.  It also proves no parent acyclicity, lifespan
+or layer data, initial links, molecule, corrected Definition-3.20
+representative, equation (5.88), either identity in (5.89), fixed-root
+enumeration, integral realization, Proposition 3.25, Proposition 5.18,
+Proposition 7.2, the rate, or Theorem 1.
+
+The clean verified predecessor is
+`6dc9c798f893a9d551d3a06a220dc95f5bca1cc9`.  Freeze the ten production files
+at their final-byte values:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateSourceTraversalLift.lean
+  eb91b988b5f97923c7221dde67852ae111e8f9738dc1e474275a162a87de82e9
+  1051 lines / 52488 bytes / imports 2 / public 30 / private 0
+Boltzmann/HardSphere/Equation588GlobalPortTargetCollision.lean
+  ca41ec055cb0520edc63468f0efcdd5754a9137b8f01573a6bb97422336013d9
+  134 lines / 6388 bytes / imports 1 / public 3 / private 0
+Boltzmann/HardSphere/Equation588OrderedAdjacentCompressionBond.lean
+  dae9d4698576c3ea1ac6d4bb2cc9dd20c0f9da76f03ced5e5bcba3554c1f1208
+  402 lines / 18495 bytes / imports 1 / public 18 / private 0
+Boltzmann/HardSphere/Equation588OrderedAdjacentCompressionBondEquiv.lean
+  ca76651d6e47cb79b6f8192fa3a542bced43b3ccc4453e6b4ae2b1ccd169d961
+  208 lines / 9525 bytes / imports 1 / public 10 / private 0
+Boltzmann/Molecule/LineTraversalSpliceNodup.lean
+  944923105cac9cf9470cd7d326fd7f91aa5a48fb8ffd0beaafbb40387124394f
+  60 lines / 2588 bytes / imports 1 / public 1 / private 0
+Boltzmann/HardSphere/Equation588CandidateSourceAtomDisjointness.lean
+  1f74cd535ec878b5da16db4ca695d3187bf1014cf6b7c015ebd3bdd3971e021b
+  180 lines / 8422 bytes / imports 1 / public 8 / private 0
+Boltzmann/HardSphere/Equation588CandidateSourceEdgeCollision.lean
+  b688f7378e27c9d4d132150403e8a46883ca143907f3f11534be68d84843787d
+  267 lines / 13342 bytes / imports 2 / public 4 / private 0
+Boltzmann/HardSphere/Equation588CandidateSourceEdgeNodup.lean
+  ea435a8a00117ca155ca0871821436a46103c9c7d811057b2ebc4702f8e3ffe3
+  173 lines / 8376 bytes / imports 2 / public 4 / private 0
+Boltzmann/Molecule/LineTraversalEndpointPosition.lean
+  128cd52ec7ab7a6c598a677e2da32d9fd6cf29518eed1b2463d1cd848a84fe4f
+  143 lines / 5418 bytes / imports 1 / public 7 / private 0
+Boltzmann/HardSphere/Equation588OrderedAdjacentSourceTraversalSplice.lean
+  053f4578594c0fda81f1b82d4f20cabd1b2a50d08c8ec637fb9dc5ce0754b8c0
+  654 lines / 32703 bytes / imports 2 / public 20 / private 0
+```
+
+All 105 explicit public declarations are registered once.  Strict final-byte
+compilation, the forbidden scan, and the exact public axiom audit pass within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9551 build jobs, 895 umbrella modules, 896 trust-audited Lean
+files, an 895-module/1878-edge internal DAG, 6583 audited declarations, 8736
+blueprint declarations, English 16, and documentation links 16 files/11 local
+links.
+
+Next frontier: use the exact cross-piece collision classifier together with
+the role-to-endpoint and endpoint-position theorems to prove the bridge and
+residual edge exclusions for adjacent segments.  Then establish the splice
+disjointness invariant, fold over the complete ordered nonempty-occurrence
+list, prove exact owner-fiber coverage (including the all-empty branch), and
+package candidate `LinePathWellFormed`.

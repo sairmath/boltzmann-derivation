@@ -12501,3 +12501,110 @@ seventy-one declarations with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
 all ten gates at
 9541/885/886/DAG 885-1864/6478/8631/English 16/links 16-11.
+
+## CYCLE 202 freeze: exact source traversal segments and adjacent splice
+
+Freeze `Equation588CandidateRawTraversalSegment` as a representation-neutral
+single-source lift.  Its raw atoms and ports must use the registered explicit
+equivalences.  Its edge list must remain related position by position to the
+literal source list through `Equation588CandidateRawEdgeRepresentsLocal`; its
+atom list and terminal atom must remain literal images.  Endpoint target
+theorems must retain the selected source port and the exact surviving source
+slot or dependent compression bond.  No cardinality statement may replace
+these witnesses.
+
+Freeze `Equation588GlobalPortTargetCollision` as the exhaustive pointwise
+classifier for equal port targets.  Its source branch retains both survival
+proofs and literal tagged-edge equality.  Its compression branch retains one
+dependent global bond, two explicit unrestricted roles, and the two exact
+boundary-port equalities.  In the distinct-piece lift, keep all local list
+members and port witnesses; do not strengthen the result to list disjointness.
+
+Freeze the fixed-piece bi-uniqueness result and its consequence:
+
+```text
+Equation588CandidateRawTraversalSegment.rawWalk_edges_nodup_iff
+Equation588CandidateRawTraversalSegment.rawWalk_edges_nodup
+```
+
+The first remains an iff transported through the exact `List.Forall₂`
+relation.  Atom nodup and cross-piece atom disjointness remain separate
+consequences of the explicit atom equivalence.  The generic splice nodup
+theorem must keep lower and upper edge and atom nodup, both bridge exclusions,
+residual edge disjointness, and atom disjointness as explicit hypotheses.
+
+Freeze the ordered adjacent carrier as an exact list decomposition with
+dependent owner-index endpoints.  Its equivalence to nonterminal nonempty
+indices and then to global compression bonds must remain an explicit `Equiv`;
+neither equality of carriers nor a cardinality identity is admissible.  Direct
+nonempty/nonempty adjacency remains included through vacuous strict-interior
+emptiness.
+
+Freeze `Equation588OccurrenceOfIndex` as
+`equation588PushoutLineOccurrenceEquivIndex.symm`.  For the exact ordered bond,
+freeze lower `.leftTop` and upper `.rightBottom`, the lower top and upper
+incoming raw edge equalities, the selected boundary ports, parent equal to the
+upper starting raw atom, child equal to the lower terminal raw atom, the exact
+`ParentVia`, and both line-owner equalities.  The resulting
+`Equation588OrderedAdjacentSourceSegmentPair.splicedWalk` is a typed
+`LineTraversal.splice`; it carries no spliced-list nodup or coverage field.
+
+Freeze the generic endpoint-position theorems pointwise under `List.Nodup`:
+the final top is absent from `edgesBeforeTop`, the incoming edge is absent from
+`edges.tail`, and the registered membership/equality iff statements preserve
+those exact residual lists.
+
+The explicit negative freeze is:
+
+- no residual cross-piece edge disjointness or proof that the only collision
+  is removed by the splice;
+- no spliced-walk nodup, global ordered fold, exact traversal finset coverage,
+  all-empty path package, or `LinePathWellFormed`;
+- no parent acyclicity, lifespan, `LayerData`, `InitialLinkData`,
+  `MoleculeData`, or well-formed merged molecule;
+- no corrected Definition-3.20 representative, equation (5.88) or (5.89),
+  fixed-root enumeration, integral realization, Proposition 3.25,
+  Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateSourceTraversalLift.lean
+  eb91b988b5f97923c7221dde67852ae111e8f9738dc1e474275a162a87de82e9
+  1051 lines / 52488 bytes / imports 2 / public 30 / private 0
+Boltzmann/HardSphere/Equation588GlobalPortTargetCollision.lean
+  ca41ec055cb0520edc63468f0efcdd5754a9137b8f01573a6bb97422336013d9
+  134 lines / 6388 bytes / imports 1 / public 3 / private 0
+Boltzmann/HardSphere/Equation588OrderedAdjacentCompressionBond.lean
+  dae9d4698576c3ea1ac6d4bb2cc9dd20c0f9da76f03ced5e5bcba3554c1f1208
+  402 lines / 18495 bytes / imports 1 / public 18 / private 0
+Boltzmann/HardSphere/Equation588OrderedAdjacentCompressionBondEquiv.lean
+  ca76651d6e47cb79b6f8192fa3a542bced43b3ccc4453e6b4ae2b1ccd169d961
+  208 lines / 9525 bytes / imports 1 / public 10 / private 0
+Boltzmann/Molecule/LineTraversalSpliceNodup.lean
+  944923105cac9cf9470cd7d326fd7f91aa5a48fb8ffd0beaafbb40387124394f
+  60 lines / 2588 bytes / imports 1 / public 1 / private 0
+Boltzmann/HardSphere/Equation588CandidateSourceAtomDisjointness.lean
+  1f74cd535ec878b5da16db4ca695d3187bf1014cf6b7c015ebd3bdd3971e021b
+  180 lines / 8422 bytes / imports 1 / public 8 / private 0
+Boltzmann/HardSphere/Equation588CandidateSourceEdgeCollision.lean
+  b688f7378e27c9d4d132150403e8a46883ca143907f3f11534be68d84843787d
+  267 lines / 13342 bytes / imports 2 / public 4 / private 0
+Boltzmann/HardSphere/Equation588CandidateSourceEdgeNodup.lean
+  ea435a8a00117ca155ca0871821436a46103c9c7d811057b2ebc4702f8e3ffe3
+  173 lines / 8376 bytes / imports 2 / public 4 / private 0
+Boltzmann/Molecule/LineTraversalEndpointPosition.lean
+  128cd52ec7ab7a6c598a677e2da32d9fd6cf29518eed1b2463d1cd848a84fe4f
+  143 lines / 5418 bytes / imports 1 / public 7 / private 0
+Boltzmann/HardSphere/Equation588OrderedAdjacentSourceTraversalSplice.lean
+  053f4578594c0fda81f1b82d4f20cabd1b2a50d08c8ec637fb9dc5ce0754b8c0
+  654 lines / 32703 bytes / imports 2 / public 20 / private 0
+```
+
+The clean verified predecessor is
+`6dc9c798f893a9d551d3a06a220dc95f5bca1cc9`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit: 105
+explicit declarations with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at
+9551/895/896/DAG 895-1878/6583/8736/English 16/links 16-11.
