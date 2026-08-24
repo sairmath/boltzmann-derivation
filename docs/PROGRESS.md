@@ -25437,3 +25437,84 @@ residual edge exclusions for adjacent segments.  Then establish the splice
 disjointness invariant, fold over the complete ordered nonempty-occurrence
 list, prove exact owner-fiber coverage (including the all-empty branch), and
 package candidate `LinePathWellFormed`.
+
+## 2026-08-23 - CYCLE 203: exact one-splice nodup and the all-empty path
+
+CYCLE 203 closes the position-sensitive residual-disjointness obligations for
+one ordered adjacent source-segment splice.  An arbitrary common residual raw
+edge is decoded through exact source-fiber membership and the distinct-piece
+collision classifier.  The two boundary roles remain explicit.  Three role
+combinations contradict the strict recovered source-piece order.  In the
+remaining lower-`.leftTop`/upper-`.rightBottom` case, pointwise source-fiber
+membership identifies the dependent compression bond with the exact ordered
+adjacent bond, so the common edge is the bridge already excluded from the
+lower proper prefix.  This supplies every premise of
+`RawIncidence.LineTraversal.splice_nodup` and proves both edge-list and
+atom-list nodup for the canonical one-bond splice.
+
+The source-segment membership layer is now bidirectional.  Raw list
+membership is equivalent to an explicit local list member together with an
+`Equation588CandidateRawEdgeRepresentsLocal` witness; the corresponding
+`toFinset` and exact source-fiber forms are separate registered theorems.
+Every raw segment edge is also propagated pointwise into the exact encoded
+pushout owner fiber.  This is only source-segment inclusion, not reverse
+coverage.
+
+The all-empty line branch is complete.  The selected candidate bottom and top
+ends are each identified with the distinguished encoded all-empty edge; its
+`.emptyEnd` form and the exact singleton owner fiber prove the empty
+alternative of `RawIncidence.FormsOrientedLinePath`.  An arbitrary
+implementation line is decoded only through
+`equation588PushoutLineEquivIdentity.symm`.  No singleton fact is inferred
+from a card identity.
+
+For a mixed owner, the selected bottom and top ends are identified with the
+surviving first-bottom and last-top source slots.  Each has an explicit
+`EdgeForm.nonemptyEnd status` witness.  Bottom/top side orientation is retained
+by the endpoint subtype and unique side-port theorems, whose uniqueness is
+transported pointwise through the registered side-resolved port-fiber
+equivalence rather than inferred from an arity count.
+
+The five frozen production files are:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateSourceEdgeMembership.lean
+  391fe6e0a46a4bf97213f96377fac48a0f157d33725eb36c5c122caffdadccd5
+  144 lines / 6540 bytes / imports 2 / public 4 / private 0
+Boltzmann/HardSphere/Equation588CandidateSourceEdgeOwner.lean
+  bb95e47a6883eaa7fb8d164860a17dabbb7232fcb3544110e346ac299f3294d0
+  83 lines / 3682 bytes / imports 1 / public 2 / private 0
+Boltzmann/HardSphere/Equation588CandidateAllEmptyLinePath.lean
+  c0c64e42090584513d14535a94b381c975859d16400f4cb1368930e3e1b06ea5
+  136 lines / 6569 bytes / imports 2 / public 7 / private 0
+Boltzmann/HardSphere/Equation588CandidateMixedEndpointForms.lean
+  e5c0dc594fe19ee16a230584be7c5814094392ee301cf91a882b5d1261b321d5
+  361 lines / 17250 bytes / imports 1 / public 8 / private 0
+Boltzmann/HardSphere/Equation588OrderedAdjacentSpliceNodup.lean
+  c71aaae43d94a11ece6815ea94b2e1aa74c095b16e0bb63dc6fae60b036e589c
+  406 lines / 20421 bytes / imports 5 / public 10 / private 0
+```
+
+The clean verified predecessor is
+`30ef5bb9613bef10b2de5f9e32e0a6fb480bd7d9`.  All thirty-one explicit
+public declarations are registered exactly once and audited within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9556 build jobs, 900 umbrella modules, 901 trust-audited Lean
+files, a 900-module/1889-edge internal DAG, 6614 audited declarations, 8767
+blueprint declarations, English 16, and documentation links 16 files/11
+local links.
+
+This checkpoint still proves no iterated traversal over all nonempty
+occurrences, mixed/nonempty `FormsOrientedLinePath`, reverse source-or-bond
+coverage by a final traversal, complete candidate `LinePathWellFormed`, parent
+acyclicity, lifespan, layer or initial-link data, `MoleculeData`, well-formed
+merged molecule, corrected Definition-3.20 representative, equation (5.88),
+equation (5.89), fixed-root enumeration, integral realization, Proposition
+3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Next frontier: attach the exact nonemptiness witnesses to the established
+ordered occurrence list, choose one reusable source segment at each attached
+index, and build a right-associated dependent splice fold.  The fold proof
+must retain the exact bridge positions and prove global edge/atom nodup and
+pointwise source-or-bond coverage; one-splice nodup alone cannot supply those
+global invariants.

@@ -9566,3 +9566,31 @@ well-formed merged molecule, corrected Definition-3.20 representative,
 equation (5.88), equation (5.89), fixed-root enumeration, integral
 realization, Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or
 Theorem 1.
+
+### CYCLE 203: exact residual splice disjointness and the all-empty path
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1(2)'s exact owned-edge traversal, printed pp. 25--26 | `Boltzmann.HardSphere.Equation588CandidateRawTraversalSegment.rawWalk_edge_mem_iff_sourceFiber`, `Boltzmann.HardSphere.Equation588CandidateRawTraversalSegment.rawWalk_edge_mem_ownerFiber` | Decodes raw segment membership to a literal source-fiber member and explicit representation witness, and proves the pointwise owner-fiber inclusion.  It does not prove reverse global coverage. |
+| The empty-line alternative in Definition 3.1(2), printed pp. 25--26 | `Boltzmann.HardSphere.equation588CandidateRaw_formsOrientedLinePath_allEmpty`, `Boltzmann.HardSphere.equation588CandidateRaw_formsOrientedLinePath_of_decoded_allEmpty` | Identifies the selected bottom and top with the distinguished `.emptyEnd` edge and uses the exact singleton owner fiber.  Arbitrary implementation lines cross the inverse pushout-line equivalence explicitly. |
+| Definition 3.1's nonempty bottom/top ends and their incident side ports, printed pp. 25--26 | `Boltzmann.HardSphere.equation588CandidateRaw_mixed_bottomEndOf_exists_nonemptyEndForm`, `Boltzmann.HardSphere.equation588CandidateRaw_mixed_topEndOf_exists_nonemptyEndForm`, `Boltzmann.HardSphere.equation588CandidateRaw_mixed_bottomEndOf_existsUnique_bottomPort`, `Boltzmann.HardSphere.equation588CandidateRaw_mixed_topEndOf_existsUnique_topPort` | Identifies the selected endpoints with first-bottom/last-top surviving source slots, supplies their exact `.nonemptyEnd status` forms, and transports unique side ports pointwise through the source/raw side-fiber equivalence.  Side is not encoded in `EdgeForm`. |
+| Figure 11 and the lower-top/upper-bottom merge preceding equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588OrderedAdjacentSourceSegmentPair_raw_residual_edges_disjoint`, `Boltzmann.HardSphere.equation588OrderedAdjacentSourceSegmentPair_splicedWalk_nodup` | Classifies every residual cross-piece collision by its two explicit boundary roles.  The only order-compatible role pair is identified pointwise with the exact adjacent bridge removed by the splice; the resulting one-bond traversal has nodup edge and atom lists.  This is not the iterated equation-(5.88) path. |
+
+Freeze the five source owners in table-dependency order at SHA-256 values
+`391fe6e0a46a4bf97213f96377fac48a0f157d33725eb36c5c122caffdadccd5`,
+`bb95e47a6883eaa7fb8d164860a17dabbb7232fcb3544110e346ac299f3294d0`,
+`c0c64e42090584513d14535a94b381c975859d16400f4cb1368930e3e1b06ea5`,
+`e5c0dc594fe19ee16a230584be7c5814094392ee301cf91a882b5d1261b321d5`,
+and `c71aaae43d94a11ece6815ea94b2e1aa74c095b16e0bb63dc6fae60b036e589c`.
+They contain respectively 4, 2, 7, 8, and 10 explicit public declarations and
+no private declarations.  Exact registration of all thirty-one declarations
+and the public axiom audit pass within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes at
+9556/900/901/DAG 900-1889/6614/8767/English 16/links 16-11.
+
+This checkpoint proves the all-empty path and one adjacent splice nodup, but
+no global ordered fold, mixed/nonempty path, exact final traversal coverage,
+complete `LinePathWellFormed`, parent acyclicity, lifespan, layers, initial
+links, molecule, corrected Definition-3.20 representative, equation (5.88)
+or (5.89), fixed-root enumeration, Proposition 3.25, Proposition 5.18,
+Proposition 7.2, rate, or Theorem 1.
