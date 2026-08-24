@@ -3529,3 +3529,83 @@ results proves parent acyclicity, lifespan, layers, initial links,
 `MoleculeData`, corrected Definition-3.20 representative, equation (5.88) or
 (5.89), Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or
 Theorem 1.
+
+## 36. CYCLE 203: one adjacent splice is nodup; all-empty paths are complete
+
+The clean verified predecessor is `30ef5bb`.  CYCLE 203 adds five production
+modules and closes two independent Definition-3.1(2) obligations without
+claiming the global mixed line path.
+
+Use
+`Equation588CandidateRawTraversalSegment.rawWalk_edge_mem_iff_sourceFiber`
+whenever a raw segment member must be decoded.  It returns a literal local
+edge in the exact source line fiber together with the explicit representation
+witness.  The reverse direction is equally explicit.  The separate
+`rawWalk_edge_mem_ownerFiber` theorem proves only inclusion of a source
+segment into the encoded pushout owner fiber; do not use it as coverage.
+
+For one exact `Equation588OrderedAdjacentSourceSegmentPair`, the following are
+now production theorems:
+
+```text
+equation588OrderedAdjacentSourceSegmentPair_bridge_not_lowerPrefix
+equation588OrderedAdjacentSourceSegmentPair_bridge_not_upperTail
+equation588OrderedAdjacentSourceSegmentPair_raw_residual_edges_disjoint
+equation588OrderedAdjacentSourceSegmentPair_splicedWalk_nodup
+```
+
+The residual proof keeps both local members, both ports, one dependent bond,
+and two unrestricted roles from the collision classifier.  The
+left-top/right-bottom case identifies that bond from its exact lower tagged
+line and then identifies the raw edge with the ordered bridge.  No owner of
+the arbitrary classified bond is assumed, no aggregate count is used, and no
+global fold or coverage conclusion is present.
+
+The all-empty alternative is separately complete through
+`equation588CandidateRaw_formsOrientedLinePath_allEmpty` and
+`equation588CandidateRaw_formsOrientedLinePath_of_decoded_allEmpty`.  The
+proof uses the exact singleton owner fiber, selected bottom edge, and
+`.emptyEnd` form.  It does not reuse the mixed traversal branch.
+
+For a mixed owner, exact selector equalities and nonempty-end witnesses are in
+`Equation588CandidateMixedEndpointForms.lean`.  `EdgeForm` carries only
+`.nonemptyEnd status`; bottom/top side is retained by the selector subtype and
+the two `ExistsUnique` side-port theorems transported through the explicit
+source/raw side-fiber equivalence.  Do not invent a side-indexed edge-form
+constructor or derive port uniqueness from arity.
+
+Freeze the five sources:
+
+```text
+Equation588CandidateSourceEdgeMembership.lean
+  391fe6e0a46a4bf97213f96377fac48a0f157d33725eb36c5c122caffdadccd5
+  144 lines / 6540 bytes / imports 2 / public 4 / private 0
+Equation588CandidateSourceEdgeOwner.lean
+  bb95e47a6883eaa7fb8d164860a17dabbb7232fcb3544110e346ac299f3294d0
+  83 lines / 3682 bytes / imports 1 / public 2 / private 0
+Equation588CandidateAllEmptyLinePath.lean
+  c0c64e42090584513d14535a94b381c975859d16400f4cb1368930e3e1b06ea5
+  136 lines / 6569 bytes / imports 2 / public 7 / private 0
+Equation588CandidateMixedEndpointForms.lean
+  e5c0dc594fe19ee16a230584be7c5814094392ee301cf91a882b5d1261b321d5
+  361 lines / 17250 bytes / imports 1 / public 8 / private 0
+Equation588OrderedAdjacentSpliceNodup.lean
+  c71aaae43d94a11ece6815ea94b2e1aa74c095b16e0bb63dc6fae60b036e589c
+  406 lines / 20421 bytes / imports 5 / public 10 / private 0
+```
+
+All thirty-one declarations are registered exactly once; trust remains
+within `[propext, Classical.choice, Quot.sound]`.  The final ten-gate metrics
+are 9556/900/901/DAG 900-1889/6614/8767, English 16, links 16-11.  No push.
+
+The next strongest nonblocked milestone is the dependent ordered fold.  A
+safe route is to lift the ordered base-index list to a subtype carrying
+pointwise occurrence nonemptiness, choose one exact source segment per subtype
+element, and right-associate splices.  Prove an exact abstract edge-position
+representation or an equally pointwise invariant that rules out collisions
+between the accumulated suffix and the next source segment.  Then prove
+source-or-bond pointwise coverage and the mixed endpoint forms before
+packaging `LinePathWellFormed`.  CYCLE 203 proves none of those global facts,
+and it still proves no parent acyclicity, lifespan, layers, links, molecule,
+corrected representative, equation (5.88) or (5.89), Proposition 3.25,
+Proposition 5.18, Proposition 7.2, rate, or Theorem 1.

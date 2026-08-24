@@ -12608,3 +12608,90 @@ explicit declarations with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
 all ten gates at
 9551/895/896/DAG 895-1878/6583/8736/English 16/links 16-11.
+
+## CYCLE 203 freeze: one-splice nodup and all-empty path
+
+Freeze source-segment raw membership as the exact bidirectional statement
+
+```text
+rawEdge ∈ segment.rawWalk.edges ↔
+  ∃ localEdge, localEdge ∈ sourceWalk.edges ∧
+    Equation588CandidateRawEdgeRepresentsLocal piece localEdge rawEdge
+```
+
+and freeze its `toFinset` and source-edge-fiber specializations separately.
+The local edge and representation witness must remain present.  Freeze
+`rawWalk_edge_mem_ownerFiber` only as pointwise inclusion into the encoded
+pushout owner fiber; it is not reverse coverage or equality.
+
+Freeze the all-empty selected-end identities, their `.emptyEnd` form, and the
+exact equality of the selected bottom and top raw edges.  The corresponding
+`FormsOrientedLinePath` theorem must continue to use
+`equation588CandidateRaw_edgesOfLine_allEmpty`, not a card-one consequence.
+For an arbitrary implementation line, the pushout owner must be decoded
+through `equation588PushoutLineEquivIdentity.symm` and rewritten back by the
+equivalence inverse law.
+
+Freeze the mixed endpoint selector equalities with the surviving first-bottom
+and last-top source slots.  Each selected endpoint conclusion is existential
+in `status` with form `.nonemptyEnd status`; do not add a side parameter to
+`EdgeForm`.  Bottom/top orientation remains in `IsBottomEnd`/`IsTopEnd` and in
+the exact unique bottom-side/top-side raw port theorems.  Those uniqueness
+proofs must continue to cross
+`equation588SourcePortsOfEdgeOnSideEquivCandidateRaw` pointwise and must not
+be replaced by an arity cardinality argument.
+
+Freeze adjacent residual disjointness pointwise.  A common residual edge must
+be decoded to two literal source-fiber members and one dependent compression
+bond with two unrestricted roles.  The lower-left-top/upper-right-bottom case
+must identify the classified bond with the ordered adjacent bond through the
+exact tagged lower source line.  The other three role cases must remain
+contradictions from strict piece order.  No hidden equality of bond owners and
+no aggregate cardinality argument may replace this analysis.
+
+Freeze
+`equation588OrderedAdjacentSourceSegmentPair_splicedWalk_nodup` as the
+conjunction of edge-list and atom-list nodup for one canonical adjacent
+splice.  Its proof obligations remain lower and upper raw nodup, both exact
+bridge exclusions, residual edge `List.Disjoint`, and cross-piece atom
+`List.Disjoint`.  This theorem is not an iterated fold and contains no
+edge-fiber coverage conclusion.
+
+The explicit negative freeze is:
+
+- no ordered fold over all nonempty occurrences;
+- no mixed/nonempty `FormsOrientedLinePath`, reverse final traversal coverage,
+  or complete candidate `LinePathWellFormed`;
+- no parent acyclicity, lifespan, `LayerData`, `InitialLinkData`,
+  `MoleculeData`, or well-formed merged molecule;
+- no corrected Definition-3.20 representative, equation (5.88) or (5.89),
+  fixed-root enumeration, integral realization, Proposition 3.25,
+  Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateSourceEdgeMembership.lean
+  391fe6e0a46a4bf97213f96377fac48a0f157d33725eb36c5c122caffdadccd5
+  144 lines / 6540 bytes / imports 2 / public 4 / private 0
+Boltzmann/HardSphere/Equation588CandidateSourceEdgeOwner.lean
+  bb95e47a6883eaa7fb8d164860a17dabbb7232fcb3544110e346ac299f3294d0
+  83 lines / 3682 bytes / imports 1 / public 2 / private 0
+Boltzmann/HardSphere/Equation588CandidateAllEmptyLinePath.lean
+  c0c64e42090584513d14535a94b381c975859d16400f4cb1368930e3e1b06ea5
+  136 lines / 6569 bytes / imports 2 / public 7 / private 0
+Boltzmann/HardSphere/Equation588CandidateMixedEndpointForms.lean
+  e5c0dc594fe19ee16a230584be7c5814094392ee301cf91a882b5d1261b321d5
+  361 lines / 17250 bytes / imports 1 / public 8 / private 0
+Boltzmann/HardSphere/Equation588OrderedAdjacentSpliceNodup.lean
+  c71aaae43d94a11ece6815ea94b2e1aa74c095b16e0bb63dc6fae60b036e589c
+  406 lines / 20421 bytes / imports 5 / public 10 / private 0
+```
+
+The clean verified predecessor is
+`30ef5bb9613bef10b2de5f9e32e0a6fb480bd7d9`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit:
+thirty-one explicit declarations with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at
+9556/900/901/DAG 900-1889/6614/8767/English 16/links 16-11.
