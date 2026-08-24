@@ -3274,3 +3274,84 @@ Require exact coverage and `Nodup` before asserting `LineEndWellFormed` or
 `LinePathWellFormed`.  Do not construct layers, initial-link data, a
 `MoleculeData`, a corrected Definition-3.20 representative, or equation
 (5.88) from incidence arity alone.
+
+## 33. CYCLE 200: exact line-edge fibers and traversal splice boundary
+
+The clean verified predecessor is `2a449fe`.  CYCLE 200 closes the exact
+owner-fiber boundary for the candidate incidence and supplies local traversal
+splice infrastructure, but it deliberately stops before either line
+well-formedness package.
+
+Use the implementation bridge
+
+```text
+equation588CandidateRawLineEdgeFiberEquivGlobal owner :
+  Equation588CandidateRawLineEdgeFiber owner
+    ≃ Equation588GlobalLineEdgeSlotFiber owner
+```
+
+whenever a proof crosses from raw `Identity .edge` values to mathematical
+global slots.  On an all-empty owner,
+`equation588CandidateRaw_edgesOfLine_allEmpty` is the exact singleton finset
+theorem; its proof is pointwise.  On a has-nonempty owner, use
+
+```text
+equation588CandidateRawHasNonemptyLineEdgeFiberEquivSourceOrBond
+```
+
+to obtain the disjoint sum of owner-resolved surviving source slots and
+owner-resolved compression bonds.  The corresponding raw encoding has a
+proved equality kernel and `∃!` pointwise coverage.  Do not replace either
+fact with a cardinality calculation.
+
+`equation588OrderedNonemptyOccurrenceIndices` is now the canonical ordered
+list for one owner.  Its registered laws give exact membership, nodup,
+pairwise strict increase, and the nonnil/has-nonempty equivalence.  They do
+not yet identify its head or last element with a surviving line end.
+
+The generic splice API is in
+`Boltzmann.Molecule.RawIncidence.LineTraversal`.  Its exact edge formula is
+
+```text
+edgesBeforeTop lower ++ bridge :: upper.edges.tail
+```
+
+and its atom formula is `lower.atoms ++ upper.atoms`.  The candidate-specific
+`equation588CandidateRawCompressionBond_parentVia` orients every compression
+bond with the upper bottom-port atom as parent and the lower top-port atom as
+child.  These theorems provide local construction and list identities only;
+they prove no list disjointness, nodup, or full line-fiber coverage.
+
+Freeze the production sources:
+
+```text
+LineTraversalSplice.lean
+  a02b8dc5268d69305de0eb9a8125fda204fb0307b5fb44c2ada9a7fd6eacff5c
+  142 lines / 6424 bytes / imports 1 / public 9 / private 0
+Equation588GlobalLineEdgeFiber.lean
+  712a23848a2e5073c40beb3f4d1352fc3937839edf7384f2add6b15bd3a0dcc8
+  542 lines / 25120 bytes / imports 1 / public 26 / private 1
+Equation588CompressionBondTraversal.lean
+  1feccf5d4737e0b29a4a212d5478ddad66711f8ea46bf176864f09ef1b14de38
+  106 lines / 4790 bytes / imports 2 / public 4 / private 0
+```
+
+All thirty-nine public declarations are registered exactly once.  Strict
+compilation and the forbidden scan pass; the public trust closure is exactly
+within `[propext, Classical.choice, Quot.sound]`.  The final ten-gate metrics
+are 9537/881/882/DAG 881-1858/6407/8560, English 16, links 16-11.  No push.
+
+The next strongest nonblocked route is `LineEndWellFormed`.  Construct exact
+first and last nonempty occurrence selectors, prove the first bottom and last
+top source ends survive, prove every other bottom/top source end is consumed
+by the unique consecutive-nonempty maximal gap, and transport the source end
+predicate through the explicit port-fiber bridges.  Only after that should
+the traversal route build a context-sensitive source walk lift, identify
+adjacent entries of the sorted list with compression bonds, iterate `splice`,
+and prove cross-piece atom/edge disjointness, nodup, and exact finset coverage.
+Do not claim `LinePathWellFormed` before all of those obligations are present.
+
+This checkpoint proves no parent acyclicity, lifespan or layer data, initial
+links, `MoleculeData`, corrected Definition-3.20 representative, equation
+(5.88), equation (5.89), Proposition 3.25, Proposition 5.18, Proposition 7.2,
+rate, or Theorem 1.

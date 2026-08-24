@@ -12274,3 +12274,141 @@ and the forbidden scan pass.  Exact public registration and axiom audit:
 forty-three declarations with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
 all ten gates at 9534/878/879/DAG 878-1854/6368/8521/English 16/links 16-11.
+
+## CYCLE 200: exact line-edge fiber and traversal-splice freeze
+
+Freeze the mathematical and implementation line-edge fibers with the owner
+equality and raw finset membership still visible:
+
+```text
+Equation588GlobalLineEdgeSlotFiber owner :=
+  {slot : Equation588GlobalEdgeSlot sequence //
+    equation588GlobalEdgeSlotOwner sequence slot = owner}
+
+Equation588CandidateRawLineEdgeFiber owner :=
+  {edge : (equation588CandidateRawIncidence sequence).Edge //
+    edge in (equation588CandidateRawIncidence sequence).edgesOfLine
+      (equation588PushoutLineEquivIdentity sequence owner)}
+
+equation588CandidateRawLineEdgeFiberEquivGlobal owner :
+  Equation588CandidateRawLineEdgeFiber owner
+    ≃ Equation588GlobalLineEdgeSlotFiber owner
+```
+
+The raw-membership/owner-equality iff theorem is part of this freeze.  The
+two representations are related by this explicit `Equiv`, not by equal
+cardinality or a carrier cast.
+
+Freeze the all-empty branch pointwise:
+
+```text
+equation588CandidateRaw_edgesOfLine_allEmpty line :
+  (equation588CandidateRawIncidence sequence).edgesOfLine
+      (equation588PushoutLineEquivIdentity sequence line.1)
+    = {equation588CandidateRawAllEmptyEdge line}
+```
+
+The mathematical and raw owner fibers are separately equivalent to `PUnit`,
+and the encoded edge's `.emptyEnd` form and exact owner are separate frozen
+laws.  This is literal singleton finset equality, not merely a card-one
+statement.
+
+Freeze the has-nonempty owner-resolved sum and its raw bridge:
+
+```text
+Equation588OwnerSourceOrBondSlotFiber owner :=
+  Equation588OwnerSurvivingSourceSlotFiber owner
+    + Equation588OwnerCompressionBondSlotFiber owner
+
+equation588CandidateRawHasNonemptyLineEdgeFiberEquivSourceOrBond
+    owner hasNonempty :
+  Equation588CandidateRawLineEdgeFiber owner
+    ≃ Equation588OwnerSourceOrBondSlotFiber owner
+```
+
+The raw encoding membership law, exact equality kernel, and `ExistsUnique`
+coverage theorem are frozen with this equivalence.  In particular, a later
+path proof must use the unique source-or-bond preimage of each raw edge; it
+must not reconstruct pointwise coverage from a total edge count.
+
+Freeze `equation588OrderedNonemptyOccurrenceIndices sequence owner` as the
+sorted list of the exact nonempty-occurrence finset.  Its registered laws are:
+
+- membership if and only if
+  `Equation588PushoutLineOccurrenceIndexIsNonempty sequence owner index`;
+- list `Nodup`;
+- pairwise weak order and pairwise strict order;
+- nonnil if and only if
+  `Equation588PushoutLineHasNonemptyOccurrence sequence owner`.
+
+No first or last occurrence selector and no endpoint survival theorem is
+frozen in this checkpoint.
+
+Freeze the generic traversal surgery in
+`Boltzmann.Molecule.RawIncidence.LineTraversal`.  `replaceIncoming` replaces
+only the initial edge under an exact bottom-incidence and owner equality.
+`splice` requires an exact `ParentVia` bridge and both owner equalities.  Its
+frozen list laws are
+
+```text
+(splice lower upper bridgeVia bridgeOwnerLower bridgeOwnerUpper).edges
+  = edgesBeforeTop lower ++ bridge :: upper.edges.tail
+
+(splice lower upper bridgeVia bridgeOwnerLower bridgeOwnerUpper).atoms
+  = lower.atoms ++ upper.atoms
+```
+
+These formulas assert positions in the constructed lists.  They do not state
+that the bridge edge identity is absent from the remaining lists, or that the
+edge or atom list is nodup.
+
+Freeze the candidate compression-bond orientation:
+
+```text
+equation588CandidateRawCompressionBond_parentVia bond :
+  (equation588CandidateRawIncidence sequence).ParentVia
+    (equation588CandidateRawCompressionBondEdge bond)
+    (equation588CandidateRawCompressionBondParentAtom bond)
+    (equation588CandidateRawCompressionBondChildAtom bond)
+```
+
+The parent is the upper occurrence's redirected bottom-port atom; the child
+is the lower occurrence's redirected top-port atom.  Both incidences are
+pointwise port witnesses.  Do not reverse this direction and do not infer it
+from bond arity.
+
+The explicit negative freeze is:
+
+- no identification of the first nonempty bottom or last nonempty top;
+- no theorem that those two source ends survive or that every other source
+  end is consumed by a unique maximal gap;
+- no `LineEndWellFormed`;
+- no context-sensitive source-traversal lift, adjacent sorted-pair/gap bridge,
+  cross-piece disjointness, global edge or atom nodup, or final traversal
+  finset coverage;
+- no `LinePathWellFormed` or parent acyclicity;
+- no lifespan, `LayerData`, `InitialLinkData`, `MoleculeData`, well-formed
+  merged molecule, corrected Definition-3.20 representative, equation (5.88)
+  or (5.89), fixed-root enumeration, integral realization, Proposition 3.25,
+  Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/Molecule/LineTraversalSplice.lean
+  a02b8dc5268d69305de0eb9a8125fda204fb0307b5fb44c2ada9a7fd6eacff5c
+  142 lines / 6424 bytes / imports 1 / public 9 / private 0
+Boltzmann/HardSphere/Equation588GlobalLineEdgeFiber.lean
+  712a23848a2e5073c40beb3f4d1352fc3937839edf7384f2add6b15bd3a0dcc8
+  542 lines / 25120 bytes / imports 1 / public 26 / private 1
+Boltzmann/HardSphere/Equation588CompressionBondTraversal.lean
+  1feccf5d4737e0b29a4a212d5478ddad66711f8ea46bf176864f09ef1b14de38
+  106 lines / 4790 bytes / imports 2 / public 4 / private 0
+```
+
+The clean verified predecessor is
+`2a449fe9e6402e05d29c8e64e3fb527c4994217e`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit:
+thirty-nine declarations with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9537/881/882/DAG 881-1858/6407/8560/English 16/links 16-11.
