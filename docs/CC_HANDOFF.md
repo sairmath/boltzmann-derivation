@@ -3919,3 +3919,61 @@ existence of a nonempty traversal.
 CYCLE 208 itself proves no `InitialLinkData`, molecule, corrected
 Definition-3.20 representative, equation (5.88) or (5.89), Proposition 7.2,
 rate, or Theorem 1.
+
+## 42. CYCLE 209: candidate InitialLinkData.WellFormed is complete
+
+The clean verified predecessor is `7d3af26`.  CYCLE 209 adds one production
+module and closes all candidate initial-link obligations.
+
+Use `equation588TaggedLink_piece_eq_first` before forgetting a tagged link's
+dependent piece.  The proof eliminates every later single-layer piece through
+its existing `InitialLinkData.WellFormed.linkFinset_eq_empty_of_ellLo_ne_one`
+theorem and a literal membership witness.  The exact representation bridge is
+`equation588CandidateRawLinkEquivFirstPieceLink`, an explicit equivalence from
+the implementation link carrier to the first-piece source link carrier.
+
+`equation588FirstPieceLineToCandidateRaw` crosses the pushout projection and
+raw-line equivalence.  Its injectivity is reflected through the pushout label
+and the source label embedding.  The endpoint map
+`equation588FirstPieceBottomEndToCandidateRaw` uses the candidate's unique
+bottom end on that line.  Its owner law and injectivity are the named theorems
+ending in `_lineOfEdge` and `_injective`; do not replace them with a bottom-end
+cardinality argument.
+
+`equation588CandidateInitialLinkData` maps the literal first-piece unordered
+endpoint pair with `Sym2.map`.  Its `linkEnds` map is injective by three
+pointwise injections: the source link endpoint presentation, the bottom-end
+map on `Sym2`, and the raw-link equivalence.
+
+For the layer-one endpoint requirement, use
+`equation588FirstOccurrenceIndex_eq_one_of_firstPiece_occurrence`.  It inserts
+an actual first-piece quotient occurrence and compares it with the minimum of
+the full literal occurrence carrier.  The resulting line and bottom-end
+theorems feed `Sym2.mem_map` pointwise.  The final registered endpoint is:
+
+```text
+equation588CandidateInitialLinkData_wellFormed
+```
+
+Freeze the source:
+
+```text
+Equation588CandidateInitialLinkData.lean
+  f837c33db0349bf17c465d8ff17792c1c79df578ffece25b1472005b87f7ecb7
+  389 lines / 18585 bytes / imports 3 / public 18 / private 0
+```
+
+All eighteen declarations are registered exactly once in source order and
+audited within `[propext, Classical.choice, Quot.sound]`.  The final ten-gate
+metrics are 9567/911/912/DAG 911-1915/6738/8891, English 16, links 16-11.  No
+push.
+
+The next strongest nonblocked milestone is the candidate `MoleculeData` and
+its combined `WellFormed` certificate.  The required component theorems now
+exist: candidate line paths, atom top/bottom valence, parent acyclicity, layer
+well-formedness, and initial-link well-formedness.  Bundle exactly those
+carriers before adding labels or claiming equation (5.88).
+
+CYCLE 209 itself proves no bundled molecule, corrected Definition-3.20
+representative, equation (5.88) or (5.89), Proposition 7.2, rate, or Theorem
+1.

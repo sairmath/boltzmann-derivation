@@ -25870,3 +25870,69 @@ its two unordered bottom ends into the candidate carrier, prove the endpoint
 map injective, and use the full-occurrence minimum to show that every linked
 candidate line starts at layer one before packaging
 `InitialLinkData.WellFormed`.
+
+## 2026-08-23 - CYCLE 209: complete candidate initial-link well-formedness
+
+CYCLE 209 constructs the exact `InitialLinkData` for the equation-(5.88)
+candidate and proves all three Definition 3.1(3) fields.  Every tagged source
+link is first shown to belong to the first selected piece.  If its piece index
+were later than one, exact single-layer bounds would give `ellLo != 1`, while
+that source molecule's existing initial-link certificate makes its link
+finset empty; the literal tagged link membership is then impossible.
+
+The forced tag yields an explicit equivalence between the tagged link carrier
+and the first-piece source link carrier.  Composed with the existing
+implementation equivalence, this gives a named equivalence from candidate raw
+links to first-piece links.  No equality of finite cardinalities is used.
+
+A first-piece source line is mapped through the exact pushout quotient and the
+registered raw-line equivalence.  This map is injective because a quotient
+equality reflects to the inherited pushout label and then through the source
+piece's literal label embedding.  A first-piece bottom end is mapped to the
+candidate's unique bottom end on that encoded line.  Its owner-naming law and
+injectivity are proved through the candidate and source line-end bijections,
+not through endpoint counts.
+
+Candidate unordered endpoint pairs are the first-piece pairs transported by
+`Sym2.map` along that injective bottom-end map.  Pointwise injectivity of the
+source endpoint presentation, the `Sym2` map, and the raw-link equivalence
+therefore proves the candidate `linkEnds` map injective.
+
+For the start-layer clause, an actual literal occurrence of every first-piece
+line is inserted into its pushout owner.  The minimum of the full occurrence
+carrier is at most this index and is at least one by its positive-index
+carrier, hence it equals one.  The transported bottom-end owner law transfers
+this fact to each endpoint recovered pointwise through `Sym2.mem_map`.  Thus
+the proof does not substitute a nonempty traversal selector for the literal
+lifespan carrier.
+
+The frozen production file is:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateInitialLinkData.lean
+  f837c33db0349bf17c465d8ff17792c1c79df578ffece25b1472005b87f7ecb7
+  389 lines / 18585 bytes / imports 3 / public 18 / private 0
+```
+
+The clean verified predecessor is
+`7d3af26be132b1efe2cd49cc04f4964ed26bcef2`.  All eighteen explicit public
+declarations are registered exactly once in source order and audited within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9567 build jobs, 911 umbrella modules, 912 trust-audited Lean
+files, a 911-module/1915-edge internal DAG, 6738 audited declarations, 8891
+blueprint declarations, English 16, and documentation links 16 files/11 local
+links.  No push.
+
+This checkpoint proves the complete candidate `InitialLinkData.WellFormed`
+certificate.  It still does not assemble `MoleculeData` or its combined
+well-formedness certificate, and proves no corrected Definition-3.20
+representative, equation (5.88) or (5.89), fixed-root enumeration, integral
+realization, Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or
+Theorem 1.
+
+Next frontier: bundle the candidate raw incidence, CYCLE-208 layer data, and
+CYCLE-209 initial-link data into one `MoleculeData`.  Combine the already
+proved line paths, atom top/bottom valences, parent acyclicity, layer
+well-formedness, and initial-link well-formedness to obtain the complete
+implemented `MoleculeData.WellFormed` certificate before addressing labels
+and Definition 3.20.

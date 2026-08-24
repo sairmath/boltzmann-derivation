@@ -9721,3 +9721,27 @@ not construct initial-link data, molecule data, a well-formed merged molecule,
 a corrected Definition-3.20 representative, equation (5.88) or (5.89),
 fixed-root enumeration, Proposition 3.25, Proposition 5.18, Proposition 7.2,
 rate, or Theorem 1.
+
+### CYCLE 209: candidate Definition 3.1(3) initial links
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1(3)'s initial-link identities, printed pp. 25--26; the identification of `H_0` with the first selected piece's initial-link support before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588TaggedLink_piece_eq_first`, `Boltzmann.HardSphere.equation588CandidateRawLinkEquivFirstPieceLink` | Proves pointwise that a tagged link cannot belong to a later single-layer piece and gives an explicit equivalence from implemented candidate links to literal first-piece source links.  No cardinality equality identifies the carriers. |
+| Definition 3.1(2)--(3)'s bottom-end incidence and unordered initial-link endpoint pair, printed pp. 25--26 | `Boltzmann.HardSphere.equation588FirstPieceBottomEndToCandidateRaw`, `Boltzmann.HardSphere.equation588FirstPieceBottomEndToCandidateRaw_lineOfEdge`, `Boltzmann.HardSphere.equation588FirstPieceBottomEndToCandidateRaw_injective`, `Boltzmann.HardSphere.equation588CandidateInitialLinkData` | Maps a first-piece end to the unique candidate bottom end of its explicit pushout line, proves its exact owner and injectivity through line/end bijections, and transports the source unordered pair with `Sym2.map`. |
+| Definition 3.1(3)'s requirement that both linked lines start at layer one, printed pp. 25--26; the merged lifespan construction in equations (5.89)--(5.91), printed pp. 57--58 | `Boltzmann.HardSphere.equation588FirstOccurrenceIndex_eq_one_of_firstPiece_occurrence`, `Boltzmann.HardSphere.equation588FirstPieceBottomEndToCandidateRaw_startsAtOne`, `Boltzmann.HardSphere.equation588CandidateInitialLinkData_endpoints_start_at_one` | Uses an actual first-piece literal occurrence and the minimum of the full occurrence carrier, then recovers each mapped endpoint pointwise through `Sym2.mem_map`.  Empty/nonempty traversal filtering plays no role. |
+| Definition 3.1(3)'s injectivity, lower-bound, and endpoint-start conjunction, printed pp. 25--26 | `Boltzmann.HardSphere.equation588CandidateInitialLinkData_linkEnds_injective`, `Boltzmann.HardSphere.equation588CandidateInitialLinkData_ellLo_eq_one`, `Boltzmann.HardSphere.equation588CandidateInitialLinkData_wellFormed` | Packages exactly the three fields of `InitialLinkData.WellFormed` for the candidate layer data. |
+
+Freeze
+`Boltzmann/HardSphere/Equation588CandidateInitialLinkData.lean` at SHA-256
+`f837c33db0349bf17c465d8ff17792c1c79df578ffece25b1472005b87f7ecb7`.
+It contains 389 lines, 18585 bytes, three imports, eighteen explicit public
+declarations, and no private declarations.  Exact source-order registration
+and the public axiom audit pass within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes at
+9567/911/912/DAG 911-1915/6738/8891/English 16/links 16-11.
+
+This checkpoint proves complete candidate initial-link well-formedness.  It
+does not yet bundle molecule data, prove a well-formed merged molecule, build a
+corrected Definition-3.20 representative, prove equation (5.88) or (5.89),
+fixed-root enumeration, Proposition 3.25, Proposition 5.18, Proposition 7.2,
+rate, or Theorem 1.

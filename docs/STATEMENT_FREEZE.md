@@ -13064,3 +13064,71 @@ twenty-two explicit declarations with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
 all ten gates at
 9566/910/911/DAG 910-1912/6720/8873/English 16/links 16-11.
+
+## CYCLE 209 freeze: complete candidate initial-link well-formedness
+
+Freeze `equation588TaggedLink_piece_eq_first` as a pointwise theorem about the
+dependent tagged link itself.  Every later source piece must be excluded using
+its exact single-layer lower bound, its existing initial-link well-formedness
+certificate, and the literal link membership witness.  Do not replace this
+argument by a link-count equality.
+
+Freeze `equation588CandidateRawLinkEquivFirstPieceLink` as the explicit
+representation bridge from the candidate implementation link carrier to the
+first selected source piece's link carrier.  It must remain a genuine `Equiv`,
+not a cardinality identification.
+
+Freeze `equation588FirstPieceLineToCandidateRaw` through the exact pushout
+projection and raw-line equivalence.  Freeze its injectivity through the
+pushout label and source label embedding.  Freeze
+`equation588FirstPieceBottomEndToCandidateRaw` at the candidate's unique
+bottom end on that encoded line, together with the exact `_lineOfEdge` naming
+law and pointwise injectivity through the source and candidate line-end
+certificates.
+
+Freeze `equation588CandidateInitialLinkData` so every unordered source endpoint
+pair is transported only by `Sym2.map` along the bottom-end map.  Freeze
+`equation588CandidateInitialLinkData_linkEnds_injective` through the explicit
+raw-link equivalence, source endpoint injectivity, and `Sym2.map` injectivity.
+
+Freeze
+`equation588FirstOccurrenceIndex_eq_one_of_firstPiece_occurrence` over the
+full literal pushout-occurrence carrier.  Its upper inequality must use an
+actual first-piece occurrence; its lower inequality must use the positive
+piece-index carrier.  Do not substitute the first nonempty traversal
+occurrence.  Freeze the derived first-piece line and bottom-end start-at-one
+theorems and the pointwise `Sym2.mem_map` endpoint recovery.
+
+Freeze the final certificate
+`equation588CandidateInitialLinkData_wellFormed`.  It must conclude exactly
+
+```text
+(equation588CandidateInitialLinkData sequence).WellFormed
+  (equation588CandidateLayerData sequence)
+```
+
+with injective link endpoints, the link-indexed `ellLo = 1` condition, and
+both endpoints starting at one.
+
+The explicit negative freeze is:
+
+- no bundled `MoleculeData` or combined well-formed merged molecule;
+- no corrected Definition-3.20 representative, equation (5.88) or (5.89),
+  fixed-root enumeration, integral realization, Proposition 3.25,
+  Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateInitialLinkData.lean
+  f837c33db0349bf17c465d8ff17792c1c79df578ffece25b1472005b87f7ecb7
+  389 lines / 18585 bytes / imports 3 / public 18 / private 0
+```
+
+The clean verified predecessor is
+`7d3af26be132b1efe2cd49cc04f4964ed26bcef2`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit:
+eighteen explicit declarations in source order with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at
+9567/911/912/DAG 911-1915/6738/8891/English 16/links 16-11.
