@@ -3434,3 +3434,98 @@ well-formedness alone proves no parent acyclicity, lifespan, layer data,
 initial links, `MoleculeData`, corrected Definition-3.20 representative,
 equation (5.88) or (5.89), Proposition 3.25, Proposition 5.18,
 Proposition 7.2, rate, or Theorem 1.
+
+## 35. CYCLE 202: exact source segments and adjacent typed splice
+
+The clean verified predecessor is `6dc9c79`.  CYCLE 202 closes the exact
+single-source traversal lift and the local adjacent-pair splice boundary, but
+not the complete candidate line path.
+
+Use `Equation588CandidateRawTraversalSegment piece walk` as the exact bridge
+from one source traversal.  Its `edges_exact` field is a `List.Forall₂` of
+`Equation588CandidateRawEdgeRepresentsLocal`; its `atoms_exact` and
+`terminal_atom_exact` are literal atom-equivalence formulas.  Endpoint targets
+remain port-indexed.  Use the four position-sensitive methods on the segment
+to distinguish first/last surviving endpoints from earlier/later compression
+targets.  Do not identify a local edge with its raw implementation carrier.
+
+Port-target equality is governed by
+`Equation588GlobalPortTargetCollision`.  For distinct source pieces,
+`equation588CandidateRawTraversalSegment_edge_mem_eq_iff_sameCompressionBond_of_piece_ne`
+retains the common dependent bond, both unrestricted roles, both local list
+members, and both ports.  It is only a collision classifier.  For one fixed
+piece, `equation588CandidateRawEdgeRepresentsLocal_biUnique` and
+`rawWalk_edges_nodup_iff` justify raw edge nodup.  Atom nodup and cross-piece
+atom disjointness use the independent atom equivalence; never derive either
+from an aggregate count.
+
+The exact ordered-pair carrier is
+`Equation588OrderedAdjacentNonemptyOccurrenceIndexPair sequence owner`.
+Its owner-preserving global representation bridge is
+`equation588GlobalOrderedAdjacentPairEquivCompressionBond`.  For a concrete
+list decomposition, `equation588OrderedAdjacentCompressionBond` is the unique
+bond.  The lower and upper occurrences must be recovered as
+`Equation588OccurrenceOfIndex`, which is the inverse of the explicit
+occurrence/index equivalence.
+
+`Equation588OrderedAdjacentSourceSegmentPair` retains both source walks,
+their source nodup and exact source edge-fiber finset equalities, and their raw
+segments.  Its `splicedWalk` is a genuine candidate raw `LineTraversal`.
+The proof fixes lower `.leftTop` and upper `.rightBottom`, identifies the parent
+with the upper start raw atom and the child with the lower terminal raw atom,
+and supplies both exact owner equalities.  It does not prove the spliced edge
+or atom lists nodup.  Apply `LineTraversal.splice_nodup` only after proving all
+of its explicit hypotheses.  The endpoint-position API supplies top/prefix and
+incoming/tail exclusion for an already nodup traversal; it does not itself
+prove cross-piece residual disjointness.
+
+Freeze the production sources:
+
+```text
+Equation588CandidateSourceTraversalLift.lean
+  eb91b988b5f97923c7221dde67852ae111e8f9738dc1e474275a162a87de82e9
+  1051 lines / 52488 bytes / imports 2 / public 30 / private 0
+Equation588GlobalPortTargetCollision.lean
+  ca41ec055cb0520edc63468f0efcdd5754a9137b8f01573a6bb97422336013d9
+  134 lines / 6388 bytes / imports 1 / public 3 / private 0
+Equation588OrderedAdjacentCompressionBond.lean
+  dae9d4698576c3ea1ac6d4bb2cc9dd20c0f9da76f03ced5e5bcba3554c1f1208
+  402 lines / 18495 bytes / imports 1 / public 18 / private 0
+Equation588OrderedAdjacentCompressionBondEquiv.lean
+  ca76651d6e47cb79b6f8192fa3a542bced43b3ccc4453e6b4ae2b1ccd169d961
+  208 lines / 9525 bytes / imports 1 / public 10 / private 0
+LineTraversalSpliceNodup.lean
+  944923105cac9cf9470cd7d326fd7f91aa5a48fb8ffd0beaafbb40387124394f
+  60 lines / 2588 bytes / imports 1 / public 1 / private 0
+Equation588CandidateSourceAtomDisjointness.lean
+  1f74cd535ec878b5da16db4ca695d3187bf1014cf6b7c015ebd3bdd3971e021b
+  180 lines / 8422 bytes / imports 1 / public 8 / private 0
+Equation588CandidateSourceEdgeCollision.lean
+  b688f7378e27c9d4d132150403e8a46883ca143907f3f11534be68d84843787d
+  267 lines / 13342 bytes / imports 2 / public 4 / private 0
+Equation588CandidateSourceEdgeNodup.lean
+  ea435a8a00117ca155ca0871821436a46103c9c7d811057b2ebc4702f8e3ffe3
+  173 lines / 8376 bytes / imports 2 / public 4 / private 0
+LineTraversalEndpointPosition.lean
+  128cd52ec7ab7a6c598a677e2da32d9fd6cf29518eed1b2463d1cd848a84fe4f
+  143 lines / 5418 bytes / imports 1 / public 7 / private 0
+Equation588OrderedAdjacentSourceTraversalSplice.lean
+  053f4578594c0fda81f1b82d4f20cabd1b2a50d08c8ec637fb9dc5ce0754b8c0
+  654 lines / 32703 bytes / imports 2 / public 20 / private 0
+```
+
+All 105 explicit declarations are registered exactly once.  Strict
+compilation and forbidden scans pass; the public trust closure is within
+`[propext, Classical.choice, Quot.sound]`.  The final ten-gate metrics are
+9551/895/896/DAG 895-1878/6583/8736, English 16, links 16-11.  No push.
+
+The next strongest nonblocked route is exact residual edge disjointness.
+Combine the distinct-piece collision classifier with the ordered bond role
+identities and `LineTraversal` endpoint-position lemmas to show that the only
+cross-piece collision is the bridge position removed by `splice`.  Then prove
+the fold invariant over the full ordered list, exact raw owner-fiber coverage,
+the all-empty path, and candidate `LinePathWellFormed`.  None of the current
+results proves parent acyclicity, lifespan, layers, initial links,
+`MoleculeData`, corrected Definition-3.20 representative, equation (5.88) or
+(5.89), Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or
+Theorem 1.
