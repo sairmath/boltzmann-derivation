@@ -9495,3 +9495,40 @@ owner fiber.  It also constructs no parent acyclicity, lifespan, layers,
 initial links, `MoleculeData`, corrected Definition-3.20 representative,
 equation (5.88), equation (5.89), Proposition 3.25, Proposition 5.18,
 Proposition 7.2, rate, or Theorem 1.
+
+### CYCLE 201: exact candidate line ends before the equation-(5.88) line paths
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1's unique bottom/top ends, printed pp. 25--26; the adjacent-end merge before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588FirstNonemptyOccurrenceIndex`, `Boltzmann.HardSphere.equation588LastNonemptyOccurrenceIndex`, `Boltzmann.HardSphere.equation588FirstNonemptyOccurrence`, `Boltzmann.HardSphere.equation588LastNonemptyOccurrence` | Selects the exact minimum and maximum nonempty occurrence indices for one dependent pushout-line owner.  Literal occurrences are recovered only through the explicit occurrence/index equivalence, and the selectors agree with the ordered list's head and last element. |
+| The same merge of the lower top end with the next upper bottom end, printed pp. 57--58 | `Boltzmann.HardSphere.equation588OccurrenceTopEdge_consumed_iff_exists_later_nonempty`, `Boltzmann.HardSphere.equation588OccurrenceBottomEdge_consumed_iff_exists_earlier_nonempty` | Characterizes source-end consumption pointwise.  Each constructive direction builds the exact maximal empty gap and compression bond with the paper's lower-top/upper-bottom roles; no aggregate port or edge count supplies either endpoint. |
+| Definition 3.1 endpoint forms and the candidate implementation representation | `Boltzmann.HardSphere.equation588CandidateRaw_source_isEndOnSide_iff`, `Boltzmann.HardSphere.equation588CandidateRaw_compression_not_isEndOnSide`, `Boltzmann.HardSphere.equation588CandidateRaw_allEmpty_isBottomEnd`, `Boltzmann.HardSphere.equation588CandidateRaw_allEmpty_isTopEnd` | Transports source endpoint witnesses through the side-resolved port-fiber equivalence, excludes compression bonds pointwise, and implements the literal empty-end convention for all-empty lines. |
+| Definition 3.1's one bottom and one top end per particle line, printed pp. 25--26 | `Boltzmann.HardSphere.equation588CandidateRaw_bottomEndsOfLine_hasNonempty`, `Boltzmann.HardSphere.equation588CandidateRaw_topEndsOfLine_hasNonempty`, `Boltzmann.HardSphere.equation588CandidateRaw_bottomEndsOfLine_allEmpty`, `Boltzmann.HardSphere.equation588CandidateRaw_topEndsOfLine_allEmpty`, `Boltzmann.HardSphere.equation588CandidateRawIncidence_lineEndWellFormed` | Proves literal singleton endpoint finsets in both mixed and all-empty branches and packages the complete candidate `RawIncidence.LineEndWellFormed`.  Arbitrary raw lines are decoded through the explicit inverse pushout-line equivalence; endpoint uniqueness is proved before taking cards. |
+
+Freeze the four production sources at SHA-256 values
+`efd639295286435bf217708332ba2f3345dd870993f0a785a2a1f681fd51f48c`,
+`714989830ea82a4494fe830cf15c166ca290de85f1c59f83d624f1c938c929e5`,
+`96363f7cd30191d5d8e7e9574dd738074a45f0727f592636235824d50c7aa87a`,
+and `1920fe9bebb130ccbd4ab370a1ac8261114fd566a818cca303f060b5294bb69e`
+for `Equation588GlobalLineEndpointOccurrence.lean`,
+`Equation588SourceEndConsumption.lean`,
+`Equation588CandidateRawEndTransport.lean`, and
+`Equation588CandidateLineEndWellFormed.lean`, respectively.  Their metrics
+are 456/20075/imports one/public 28/private zero,
+462/22360/imports one/public 15/private zero,
+269/12619/imports one/public 10/private zero, and
+664/30945/imports three/public 18/private zero.  Strict compilation, exact
+registration of all seventy-one public declarations, and the public axiom
+audit pass within `[propext, Classical.choice, Quot.sound]`.  Full staged
+verification passes at
+9541/885/886/DAG 885-1864/6478/8631/English 16/links 16-11.
+
+This checkpoint proves `LineEndWellFormed` for the candidate incidence but
+still proves no `LinePathWellFormed`.  The remaining line-path obligations are
+a position-sensitive lift of the local source traversals, the exact
+adjacent-sorted-pair/maximal-gap bond bridge, cross-piece atom and edge
+disjointness, list nodup, and equality of traversal edges with the complete
+raw owner fiber.  It also constructs no parent acyclicity, lifespan, layers,
+initial links, `MoleculeData`, corrected Definition-3.20 representative,
+equation (5.88), equation (5.89), Proposition 3.25, Proposition 5.18,
+Proposition 7.2, rate, or Theorem 1.

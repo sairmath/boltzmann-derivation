@@ -3355,3 +3355,82 @@ This checkpoint proves no parent acyclicity, lifespan or layer data, initial
 links, `MoleculeData`, corrected Definition-3.20 representative, equation
 (5.88), equation (5.89), Proposition 3.25, Proposition 5.18, Proposition 7.2,
 rate, or Theorem 1.
+
+## 34. CYCLE 201: candidate line ends are now well formed
+
+The clean verified predecessor is `8e0a936`.  CYCLE 201 closes the complete
+`LineEndWellFormed` boundary for the candidate equation-(5.88) raw incidence.
+
+Use the first/last selectors only with their exact owner:
+
+```text
+equation588FirstNonemptyOccurrence sequence owner hasNonempty
+equation588LastNonemptyOccurrence sequence owner hasNonempty
+```
+
+They are obtained through the inverse of the explicit occurrence/index
+equivalence.  Their index images are the minimum and maximum of the exact
+nonempty-occurrence finset and the head and last of the CYCLE-200 ordered
+list.  Do not replace these dependent selectors by a bare piece index.
+
+For a nonempty occurrence, use
+`equation588OccurrenceTopEdge_consumed_iff_exists_later_nonempty` and
+`equation588OccurrenceBottomEdge_consumed_iff_exists_earlier_nonempty`.
+Their constructive directions retain the exact maximal gap and compression
+bond, with lower `.leftTop` and upper `.rightBottom`.  The selected first
+bottom and last top therefore define surviving source slots.
+
+Raw endpoint transport is pointwise.  A surviving source edge crosses the
+side-resolved local/raw port-fiber `Equiv`; a compression bond is never a raw
+end; the all-empty slot is both ends.  In the mixed branch, decode an arbitrary
+raw line-edge member through
+`equation588CandidateRawHasNonemptyLineEdgeFiberEquivSourceOrBond`.  Source
+survival and the consumption criteria identify the source slot with the first
+bottom or last top, while the bond branch is impossible.  The terminal exact
+formulas are:
+
+```text
+equation588CandidateRaw_bottomEndsOfLine_hasNonempty
+equation588CandidateRaw_topEndsOfLine_hasNonempty
+equation588CandidateRaw_bottomEndsOfLine_allEmpty
+equation588CandidateRaw_topEndsOfLine_allEmpty
+equation588CandidateRawIncidence_lineEndWellFormed
+```
+
+The first four are literal singleton finset equalities.  The final theorem
+decodes every implementation line through the inverse pushout-line
+equivalence before splitting into mixed and all-empty cases.  No termwise
+fact is inferred from the resulting cardinality one.
+
+Freeze the production sources:
+
+```text
+Equation588GlobalLineEndpointOccurrence.lean
+  efd639295286435bf217708332ba2f3345dd870993f0a785a2a1f681fd51f48c
+  456 lines / 20075 bytes / imports 1 / public 28 / private 0
+Equation588SourceEndConsumption.lean
+  714989830ea82a4494fe830cf15c166ca290de85f1c59f83d624f1c938c929e5
+  462 lines / 22360 bytes / imports 1 / public 15 / private 0
+Equation588CandidateRawEndTransport.lean
+  96363f7cd30191d5d8e7e9574dd738074a45f0727f592636235824d50c7aa87a
+  269 lines / 12619 bytes / imports 1 / public 10 / private 0
+Equation588CandidateLineEndWellFormed.lean
+  1920fe9bebb130ccbd4ab370a1ac8261114fd566a818cca303f060b5294bb69e
+  664 lines / 30945 bytes / imports 3 / public 18 / private 0
+```
+
+All seventy-one declarations are registered exactly once.  Strict
+compilation and the forbidden scan pass; the public trust closure is within
+`[propext, Classical.choice, Quot.sound]`.  The final ten-gate metrics are
+9541/885/886/DAG 885-1864/6478/8631, English 16, links 16-11.  No push.
+
+The next strongest nonblocked route is `LinePathWellFormed`.  Build the
+position-sensitive source-traversal lift, prove that each adjacent pair in the
+ordered nonempty-index list determines its exact maximal-gap compression bond,
+and iterate `RawIncidence.LineTraversal.splice`.  Before packaging the line
+path, prove cross-piece atom and edge disjointness, edge and atom list nodup,
+and exact finset equality with the complete owner fiber.  Line-end
+well-formedness alone proves no parent acyclicity, lifespan, layer data,
+initial links, `MoleculeData`, corrected Definition-3.20 representative,
+equation (5.88) or (5.89), Proposition 3.25, Proposition 5.18,
+Proposition 7.2, rate, or Theorem 1.

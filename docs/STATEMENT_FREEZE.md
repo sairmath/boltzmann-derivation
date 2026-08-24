@@ -12412,3 +12412,92 @@ and the forbidden scan pass.  Exact public registration and axiom audit:
 thirty-nine declarations with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
 all ten gates at 9537/881/882/DAG 881-1858/6407/8560/English 16/links 16-11.
+
+## CYCLE 201 freeze: exact candidate line-end well-formedness
+
+Freeze the first and last index selectors as the minimum and maximum of
+`equation588PushoutLineNonemptyOccurrenceIndices sequence owner`.  Their
+literal occurrence selectors must remain the inverse images under
+`equation588PushoutLineOccurrenceEquivIndex sequence owner`; no bare natural
+piece index or nondependent carrier may replace that bridge.  Freeze their
+head/getLast laws, least/greatest specifications, nonemptiness, and the
+literal emptiness of occurrences strictly before or after them.
+
+Freeze the pointwise source consumption statements:
+
+```text
+Equation588TaggedEdgeConsumed
+  (equation588PushoutLineOccurrenceTopEdge occurrence)
+  ↔ ∃ later nonempty occurrence index, occurrenceIndex < later
+
+Equation588TaggedEdgeConsumed
+  (equation588PushoutLineOccurrenceBottomEdge occurrence)
+  ↔ ∃ earlier nonempty occurrence index, earlier < occurrenceIndex
+```
+
+The occurrence hypothesis remains literal nonemptiness on the same dependent
+owner.  The reverse directions must continue to construct exact maximal gaps
+and global compression bonds.  Freeze the roles as lower `.leftTop` and upper
+`.rightBottom`; do not reverse them or recover them from bond cardinality.
+
+Freeze the raw endpoint representation boundary.  Surviving source endpoint
+witnesses cross the explicit side-resolved local/raw port-fiber equivalence.
+The exact classifications are: source endpoints are their own occurrence's
+local bottom/top edges; compression bonds are neither bottom nor top ends; the
+distinguished all-empty edge is both.  No carrier cast or aggregate count may
+replace these pointwise statements.
+
+Freeze the mixed and all-empty endpoint finset identities:
+
+```text
+equation588CandidateRaw_bottomEndsOfLine_hasNonempty
+equation588CandidateRaw_topEndsOfLine_hasNonempty
+equation588CandidateRaw_bottomEndsOfLine_allEmpty
+equation588CandidateRaw_topEndsOfLine_allEmpty
+```
+
+Each conclusion is literal equality with a singleton finset.  In the mixed
+proof, arbitrary members are decoded through the exact raw owner-fiber
+equivalence into a surviving source slot or compression bond.  In the
+all-empty proof, use the independent exact singleton edge-fiber theorem.
+Freeze
+`equation588CandidateRawIncidence_lineEndWellFormed` as the complete
+candidate `RawIncidence.LineEndWellFormed`; every implementation line is
+decoded through `equation588PushoutLineEquivIdentity.symm` before the two
+branches are split.
+
+The explicit negative freeze is:
+
+- no `LinePathWellFormed`, context-sensitive source-traversal lift, iterated
+  splice, cross-piece atom or edge disjointness, global list nodup, or exact
+  traversal finset coverage;
+- no parent acyclicity, lifespan, `LayerData`, `InitialLinkData`,
+  `MoleculeData`, or well-formed merged molecule;
+- no corrected Definition-3.20 representative, equation (5.88) or (5.89),
+  fixed-root enumeration, integral realization, Proposition 3.25,
+  Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/HardSphere/Equation588GlobalLineEndpointOccurrence.lean
+  efd639295286435bf217708332ba2f3345dd870993f0a785a2a1f681fd51f48c
+  456 lines / 20075 bytes / imports 1 / public 28 / private 0
+Boltzmann/HardSphere/Equation588SourceEndConsumption.lean
+  714989830ea82a4494fe830cf15c166ca290de85f1c59f83d624f1c938c929e5
+  462 lines / 22360 bytes / imports 1 / public 15 / private 0
+Boltzmann/HardSphere/Equation588CandidateRawEndTransport.lean
+  96363f7cd30191d5d8e7e9574dd738074a45f0727f592636235824d50c7aa87a
+  269 lines / 12619 bytes / imports 1 / public 10 / private 0
+Boltzmann/HardSphere/Equation588CandidateLineEndWellFormed.lean
+  1920fe9bebb130ccbd4ab370a1ac8261114fd566a818cca303f060b5294bb69e
+  664 lines / 30945 bytes / imports 3 / public 18 / private 0
+```
+
+The clean verified predecessor is
+`8e0a9362c607caecba8c72203f8f0853e880ea88`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit:
+seventy-one declarations with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at
+9541/885/886/DAG 885-1864/6478/8631/English 16/links 16-11.
