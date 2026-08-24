@@ -9674,3 +9674,26 @@ not prove parent acyclicity, lifespan compatibility, layers, initial links,
 molecule data, a well-formed merged molecule, corrected Definition-3.20
 representative, equation (5.88) or (5.89), fixed-root enumeration,
 Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+### CYCLE 207: candidate RawIncidence.ParentAcyclic
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1(1c)'s parent orientation and Definition 3.1(5b)'s prohibition of parent cycles, printed pp. 25--26 | `Boltzmann.HardSphere.equation588CandidateRaw_parentVia_classification`, `Boltzmann.HardSphere.equation588CandidateRaw_parent_iff_classification` | Decodes arbitrary candidate raw ports through the explicit implementation equivalences and classifies every parent step as either one literal surviving source bond or one exact compression bond.  Source ports retain their dependent piece carrier; compression roles are forced pointwise by side. |
+| The upper-bottom/lower-top merge in Figure 11 before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588CandidateRaw_parent_mapsToLex` | Maps a compression parent in the upper piece and child in the lower piece to the strict source-piece order using the maximal-run `lower_lt_upper` certificate.  Same-piece source parents use only the literal source parent relation. |
+| Definition 3.1(5b), printed p. 26 | `Boltzmann.HardSphere.equation588CandidateRawIncidence_parent_wellFounded`, `Boltzmann.HardSphere.equation588CandidateRawIncidence_parentAcyclic` | Proves well-foundedness through a dependent lexicographic relation and packages the exact candidate `ParentAcyclic` certificate.  The proof does not use strict layer monotonicity, counts, or an aggregate identity. |
+
+Freeze
+`Boltzmann/HardSphere/Equation588CandidateParentAcyclic.lean` at SHA-256
+`8fe95651b524dd66f7b088b4232e0eb9ebcc02ccfbafb58122f1f742f98242c4`.
+It contains 348 lines, 16168 bytes, one import, seventeen explicit public
+declarations, and no private declarations.  Exact registration and the public
+axiom audit pass within `[propext, Classical.choice, Quot.sound]`.  Full staged
+verification passes at
+9565/909/910/DAG 909-1911/6698/8851/English 16/links 16-11.
+
+This checkpoint proves candidate parent acyclicity.  It does not yet construct
+full-occurrence lifespan extrema, layer data, initial-link data, molecule data,
+a well-formed merged molecule, a corrected Definition-3.20 representative,
+equation (5.88) or (5.89), fixed-root enumeration, Proposition 3.25,
+Proposition 5.18, Proposition 7.2, rate, or Theorem 1.

@@ -3802,3 +3802,62 @@ orientation.  A second independent frontier is candidate lifespan
 compatibility.  CYCLE 206 still proves no parent acyclicity, lifespan,
 layers, links, molecule, corrected representative, equation (5.88) or (5.89),
 Proposition 7.2, rate, or Theorem 1.
+
+## 40. CYCLE 207: candidate ParentAcyclic is complete
+
+The clean verified predecessor is `7751afe`.  CYCLE 207 adds one production
+module and proves the exact parent-acyclicity field for
+`equation588CandidateRawIncidence sequence`.
+
+Use `equation588CandidateRaw_parentVia_classification` when a consumer needs
+the edge witness.  Its source branch returns a surviving tagged source edge,
+literal parent and child atoms in the edge's dependent piece, all three exact
+raw names, and the local source `ParentVia` proof.  Its compression branch
+returns the exact global compression bond and the raw edge, parent, and child
+names.  The proof decodes both incidence ports through the tagged-port
+equivalence and never reasons from port counts.
+
+Use `equation588CandidateRaw_parent_iff_classification` when the edge identity
+is not required.  This theorem is bidirectional; the reverse branches rebuild
+the raw parent relation from the existing local source lift or compression
+bond theorem.
+
+The rank map is `equation588CandidateRawAtomPSigma`.  It crosses the inverse
+atom equivalence before mapping the parent relation into
+`Equation588CandidateParentLex`.  In that lexicographic relation, compression
+steps strictly decrease the piece index from upper parent to lower child, and
+source steps use the existing parent relation inside one piece.  The main
+endpoints are:
+
+```text
+equation588CandidateRawIncidence_parent_wellFounded
+equation588CandidateRawIncidence_parentAcyclic
+```
+
+Do not rewrite this proof as strict layer descent: Definition 3.1(5c) permits
+equal atom layers along a parent step.
+
+Freeze the source:
+
+```text
+Equation588CandidateParentAcyclic.lean
+  8fe95651b524dd66f7b088b4232e0eb9ebcc02ccfbafb58122f1f742f98242c4
+  348 lines / 16168 bytes / imports 1 / public 17 / private 0
+```
+
+All seventeen declarations are registered exactly once and audited within
+`[propext, Classical.choice, Quot.sound]`.  The final ten-gate metrics are
+9565/909/910/DAG 909-1911/6698/8851, English 16, links 16-11.  No push.
+
+The next strongest nonblocked milestone is exact candidate lifespan data.
+Use the first and last indices of the full pushout-occurrence carrier, not the
+first and last nonempty traversal occurrences: empty prefixes, empty suffixes,
+and all-empty lines still contribute literal lifespan layers.  A parallel
+independent frontier is initial-link transport.  All tagged link identities
+are forced into the first selected piece because a well-formed single-layer
+piece above layer one has an empty link carrier; transport their unordered
+bottom-end pairs only through explicit link and bottom-end carrier maps.
+
+CYCLE 207 itself proves no complete lifespan compatibility, layer or
+initial-link data, molecule, corrected Definition-3.20 representative,
+equation (5.88) or (5.89), Proposition 7.2, rate, or Theorem 1.
