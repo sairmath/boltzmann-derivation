@@ -25114,3 +25114,125 @@ all-empty branch must retain exactly one empty end.  Prove complete fiber
 coverage and `Nodup` before packaging `LineEndWellFormed` or
 `LinePathWellFormed`.  Layers, lifespans, initial links, and a molecule remain
 later obligations.
+
+## 2026-08-23 - CYCLE 200: exact line-edge fibers and traversal splice boundary
+
+### Pointwise owner fibers
+
+`Equation588GlobalLineEdgeSlotFiber` retains the exact mathematical subtype
+of final slots with one fixed pushout-line owner, while
+`Equation588CandidateRawLineEdgeFiber` retains the literal raw
+`edgesOfLine` membership subtype over the encoded owner.  The bridge
+`equation588CandidateRawLineEdgeFiberEquivGlobal` is an explicit `Equiv`
+between these two representations.  Its membership theorem identifies raw
+membership with mathematical owner equality pointwise; no carrier cast or
+cardinality identity replaces that equality.
+
+For an all-empty pushout line,
+`equation588GlobalEdgeSlot_eq_allEmpty_of_owner_eq` excludes both surviving
+source slots and compression bonds and identifies every owner slot with the
+distinguished all-empty slot.  The mathematical and raw fibers are separately
+equivalent to `PUnit`, and
+`equation588CandidateRaw_edgesOfLine_allEmpty` proves literal finset equality
+with the one encoded empty-end edge.  The edge's form and owner are also
+registered explicitly.
+
+For a line with at least one nonempty occurrence, the exact owner fiber is
+equivalent to the disjoint sum
+
+```text
+Equation588OwnerSurvivingSourceSlotFiber owner
+  + Equation588OwnerCompressionBondSlotFiber owner.
+```
+
+The same decomposition is transported to the raw line-edge fiber.  The
+encoding map has an exact equality kernel, and
+`equation588CandidateRawHasNonemptyLineEdge_pointwise_coverage` gives a
+unique source-or-bond preimage for every raw edge member.  This is a
+pointwise coverage theorem, not a conclusion extracted from an aggregate
+edge count.
+
+### Ordered occurrences and local traversal surgery
+
+`equation588OrderedNonemptyOccurrenceIndices` sorts the exact finite subtype
+of nonempty occurrence indices.  Its membership theorem is the original
+nonemptiness predicate, its list is nodup and pairwise strictly increasing,
+and it is nonnil exactly on the has-nonempty branch.  It does not yet select
+or characterize the first and last nonempty endpoints.
+
+The generic `RawIncidence.LineTraversal` API now has an exact incoming-edge
+replacement and a splice through one supplied parent bond.  The splice edge
+formula is
+
+```text
+edgesBeforeTop lower ++ bridge :: upper.edges.tail,
+```
+
+and its atom formula is `lower.atoms ++ upper.atoms`.  Thus the construction
+removes the lower final top position and the upper incoming bottom position
+and inserts one bridge position.  These list identities do not assert that
+the bridge identity is absent elsewhere, or that either resulting list is
+nodup.
+
+For every equation-(5.88) compression bond,
+`equation588CandidateRawCompressionBond_parentVia` constructs the exact
+candidate `ParentVia`: the upper occurrence's redirected bottom-port atom is
+the parent and the lower occurrence's redirected top-port atom is the child.
+Both incidences come from the already established pointwise boundary ports;
+bond arity alone is not used to recover either endpoint.
+
+### Paper scope, freeze, and verification
+
+The merge paragraph on printed pages 57--58 instructs the reader to merge
+the unique lower top end and upper bottom end for each adjacent root label,
+then states equation (5.88).  It does not supply the ordered traversal,
+cross-piece nodup, or exact raw-fiber proofs required by Lean.  CYCLE 200
+provides those local representation and splice prerequisites only.
+
+In particular, this checkpoint does not prove `LineEndWellFormed` or
+`LinePathWellFormed`.  The remaining line-end route must characterize the
+first nonempty bottom and last nonempty top, prove those endpoints survive,
+and prove every other source end is consumed by the unique adjacent maximal
+gap.  The line-path route additionally needs a context-sensitive lift of each
+source traversal, an adjacent sorted-pair/compression-bond bridge,
+cross-piece atom and edge disjointness, list nodup, and exact equality of the
+spliced traversal finset with the full owner fiber.  None of these may be
+replaced by an edge-cardinality identity.
+
+There is still no parent-acyclicity certificate, lifespan or `LayerData`,
+`InitialLinkData`, `MoleculeData`, well-formed merged molecule, corrected
+Definition-3.20 representative, equation (5.88), either identity in (5.89),
+fixed-root enumeration, integral realization, Proposition 3.25,
+Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+The clean verified predecessor is
+`2a449fe9e6402e05d29c8e64e3fb527c4994217e`.  Freeze the three production
+files at their final-byte values:
+
+```text
+Boltzmann/Molecule/LineTraversalSplice.lean
+  a02b8dc5268d69305de0eb9a8125fda204fb0307b5fb44c2ada9a7fd6eacff5c
+  142 lines / 6424 bytes / imports 1 / public 9 / private 0
+Boltzmann/HardSphere/Equation588GlobalLineEdgeFiber.lean
+  712a23848a2e5073c40beb3f4d1352fc3937839edf7384f2add6b15bd3a0dcc8
+  542 lines / 25120 bytes / imports 1 / public 26 / private 1
+Boltzmann/HardSphere/Equation588CompressionBondTraversal.lean
+  1feccf5d4737e0b29a4a212d5478ddad66711f8ea46bf176864f09ef1b14de38
+  106 lines / 4790 bytes / imports 2 / public 4 / private 0
+```
+
+All thirty-nine public declarations are registered once.  Strict
+final-byte compilation, the forbidden scan, and the exact public axiom audit
+pass within `[propext, Classical.choice, Quot.sound]`.  Full staged
+verification passes all ten gates at 9537 build jobs, 881 umbrella modules,
+882 trust-audited Lean files, an 881-module/1858-edge internal DAG, 6407
+audited declarations, 8560 blueprint declarations, English 16, and
+documentation links 16 files/11 local links.
+
+Next frontier: construct first and last nonempty occurrence selectors and the
+pointwise survival/consumption classification of source bottom and top ends.
+Use that classification to prove `LineEndWellFormed`.  Then build the
+position-sensitive source-traversal lift and adjacent-pair/gap bridge needed
+to iterate the registered splice while proving global edge and atom nodup and
+exact owner-fiber coverage.  Layers, lifespans, initial links, and a molecule
+remain later obligations.

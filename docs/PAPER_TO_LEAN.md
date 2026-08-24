@@ -9460,3 +9460,38 @@ No `LineEndWellFormed`, `LinePathWellFormed`, `LayerData`, `InitialLinkData`,
 (5.89), corrected Definition-3.20 representative, fixed-root enumeration,
 integral realization, Proposition 3.25, Proposition 5.18, Proposition 7.2,
 rate, or Theorem 1 follows.
+
+### CYCLE 200: exact line-edge fibers before the equation-(5.88) line paths
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1 particle-line ownership, printed pp. 25--26; the adjacent-end merge before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.Equation588GlobalLineEdgeSlotFiber`, `Boltzmann.HardSphere.Equation588CandidateRawLineEdgeFiber`, `Boltzmann.HardSphere.equation588CandidateRawLineEdgeFiberEquivGlobal` | Identifies the exact mathematical owner subtype with the raw `edgesOfLine` membership subtype through an explicit `Equiv`.  Raw membership is pointwise equivalent to mathematical owner equality; no cardinality identifies the representations. |
+| The empty-line convention in Definition 3.1 and the possible empty occurrences left implicit by the same merge | `Boltzmann.HardSphere.equation588GlobalEdgeSlot_eq_allEmpty_of_owner_eq`, `Boltzmann.HardSphere.equation588CandidateRaw_edgesOfLine_allEmpty`, `Boltzmann.HardSphere.equation588CandidateRawAllEmptyLineEdgeFiberEquivPUnit` | An all-empty pushout line owns exactly its distinguished encoded empty-end edge.  The result is literal finset equality and a fiber equivalence to `PUnit`, with the edge form and owner recorded separately. |
+| Consecutive nonempty occurrences in the merge before equation (5.88), including empty gaps and direct nonempty/nonempty adjacency | `Boltzmann.HardSphere.equation588CandidateRawHasNonemptyLineEdgeFiberEquivSourceOrBond`, `Boltzmann.HardSphere.equation588OwnerSourceOrBondRawEdge_kernel`, `Boltzmann.HardSphere.equation588CandidateRawHasNonemptyLineEdge_pointwise_coverage`, `Boltzmann.HardSphere.equation588OrderedNonemptyOccurrenceIndices` and its five registered laws | A has-nonempty raw owner fiber is exactly the disjoint sum of owner-resolved surviving source slots and compression bonds.  The encoding is injective and every raw member has a unique preimage.  The exact nonempty occurrence indices are listed without repetition in strict order, but no head/last endpoint theorem is asserted. |
+| Definition 3.1(2)'s oriented parent-bond traversal, printed pp. 25--26 | `Boltzmann.Molecule.RawIncidence.LineTraversal.replaceIncoming`, `Boltzmann.Molecule.RawIncidence.LineTraversal.splice`, `Boltzmann.Molecule.RawIncidence.LineTraversal.splice_edges`, `Boltzmann.Molecule.RawIncidence.LineTraversal.splice_atoms` | Gives generic local traversal surgery.  The exact edge list removes the lower final top position and upper incoming bottom position and inserts a bridge position; the atom lists concatenate.  These identities do not prove cross-piece disjointness, list nodup, or complete edge-fiber coverage. |
+| Figure 11 and the lower-top/upper-bottom bond orientation in the equation-(5.88) merge, printed p. 58 | `Boltzmann.HardSphere.equation588CandidateRawCompressionBondEdge`, `Boltzmann.HardSphere.equation588CandidateRawCompressionBondParentAtom`, `Boltzmann.HardSphere.equation588CandidateRawCompressionBondChildAtom`, `Boltzmann.HardSphere.equation588CandidateRawCompressionBond_parentVia` | The compression edge has an exact `ParentVia` certificate from the upper redirected bottom-port atom to the lower redirected top-port atom.  Both incidences are witnessed pointwise by the retained source ports; bond arity is not used to infer the endpoints. |
+
+Freeze the three production sources at SHA-256 values
+`a02b8dc5268d69305de0eb9a8125fda204fb0307b5fb44c2ada9a7fd6eacff5c`,
+`712a23848a2e5073c40beb3f4d1352fc3937839edf7384f2add6b15bd3a0dcc8`,
+and `1feccf5d4737e0b29a4a212d5478ddad66711f8ea46bf176864f09ef1b14de38`
+for `LineTraversalSplice.lean`, `Equation588GlobalLineEdgeFiber.lean`, and
+`Equation588CompressionBondTraversal.lean`, respectively.  Their metrics are
+142/6424/imports one/public 9/private zero,
+542/25120/imports one/public 26/private one, and
+106/4790/imports two/public 4/private zero.  Strict compilation, exact
+registration of all thirty-nine public declarations, and the public axiom
+audit pass within `[propext, Classical.choice, Quot.sound]`.  Full staged
+verification passes at
+9537/881/882/DAG 881-1858/6407/8560/English 16/links 16-11.
+
+This checkpoint still proves no `LineEndWellFormed` or
+`LinePathWellFormed`.  The missing obligations are the exact first/last
+nonempty endpoint classification, pointwise survival or unique consumption of
+every source end, a position-sensitive lift of source traversals, the
+adjacent-sorted-pair/compression-bond bridge, cross-piece atom and edge
+disjointness, nodup, and equality of the final traversal finset with the full
+owner fiber.  It also constructs no parent acyclicity, lifespan, layers,
+initial links, `MoleculeData`, corrected Definition-3.20 representative,
+equation (5.88), equation (5.89), Proposition 3.25, Proposition 5.18,
+Proposition 7.2, rate, or Theorem 1.
