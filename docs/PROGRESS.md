@@ -24924,3 +24924,108 @@ surviving edge, and empty occurrences supply no ports.  Only after the map,
 its kernel, its `portAtom` transport, and every edge-arity law are explicit
 should the carrier be promoted to a `RawIncidence`; line paths, layers,
 lifespans, links, and molecule well-formedness remain later obligations.
+
+## 2026-08-23 - CYCLE 198: pointwise global port redirection and exact slot fibers
+
+### Nonempty port occurrences and unique consumed boundaries
+
+Every `Equation588TaggedPort sequence` retains its dependent source-piece
+index and literal local port.  The theorem
+`equation588TaggedPortOccurrence_nonempty` proves pointwise that the exact
+pushout-line occurrence owning its source edge is not empty.  The proof uses
+the singleton-edge description of an empty line together with the exact
+empty-end no-port law; it does not infer a termwise fact from a cardinality
+identity.
+
+For a source port on a consumed edge,
+`equation588TaggedPortEdge_consumed_iff_existsUnique_boundaryPort` gives the
+exact biconditional: the edge is consumed if and only if there exists a unique
+global compression-boundary role whose selected source port is the given
+port.  The endpoint proof treats the lower top and upper bottom roles
+separately and uses the corresponding one-port end theorem.  The explicit
+selector `equation588GlobalCompressionBoundaryOfConsumedPort`, its port law,
+and its recovery theorem preserve the dependent owner, gap, and role data.
+
+### Explicit tagged-port partition and total edge-slot target
+
+`Equation588SurvivingTaggedPort sequence` is the exact subtype of tagged
+ports whose literal source edge survives.  The noncomputable pointwise
+partition is packaged as the explicit representation equivalence
+
+```text
+equation588TaggedPortEquivSurvivingOrBoundary sequence :
+  Equation588TaggedPort sequence
+    ≃ Equation588SurvivingTaggedPort sequence
+      + Equation588GlobalCompressionBoundaryRole sequence
+```
+
+with exact left- and right-fiber iff theorems.  This bridge is an `Equiv`; the
+two implementation representations are not identified by a cast or by equal
+cardinality.
+
+The total function `equation588GlobalPortEdge` sends a surviving port to its
+literal surviving source slot and a consumed boundary port to the unique
+compression-bond slot.  Its source-slot and bond-slot iff theorems are
+pointwise, and `equation588GlobalPortEdge_ne_allEmpty` proves that retained
+all-empty slots have no source-port preimage.  The owner theorem proves that
+the target slot has exactly the pushout-line owner of the literal source
+edge.  Separate boundary theorems retain the exact owner and the top/bottom
+side prescribed by the role.
+
+### Exact slot fibers and the remaining local bridge
+
+`Equation588GlobalEdgeSlotPortFiber` and
+`Equation588TaggedEdgePortFiber` keep both maps in dependent subtype form.
+The three final-slot branches now have explicit representation theorems:
+
+- `equation588GlobalSourceSlotPortFiberEquiv` identifies a surviving source
+  slot fiber with the corresponding tagged-source-edge port fiber;
+- `equation588GlobalCompressionBondRoleEquivPortFiber` identifies a fixed
+  compression-bond fiber with `Equation588MatchedEndRoleTag`; and
+- `equation588GlobalAllEmptySlotPortFiberEquivEmpty` identifies a retained
+  all-empty slot fiber with `Empty`.
+
+The source equivalence stops at `Equation588TaggedEdgePortFiber`.  This module
+does not yet construct an explicit equivalence from that dependent global
+fiber to the piece-local port fiber of the represented local edge.  Therefore
+the three branch equivalences are not promoted to the edge-arity predicates
+needed for incidence well-formedness; in particular, the C197 candidate
+edge-form function has not been certified against all of these fibers.
+
+### Paper scope, freeze, and verification
+
+The merge paragraph on printed pages 57--58 takes each label in an adjacent
+root set, selects the unique top end in the lower one-layer molecule and the
+unique bottom end in the upper one, and says to merge them into one bond.
+Equation (5.88) then asserts a correspondence between the sequence sum and a
+sum over merged multi-layer molecules.  The paper does not spell out the
+empty-end implementation branch isolated in C196--C197.  CYCLE 198 supplies
+the exact pointwise port kernel for the C197 prospective carrier; it does not
+prove the asserted molecule correspondence.
+
+This checkpoint constructs no edge-arity package, merged `RawIncidence`, line
+path, lifespan, layer data, link transport, molecule well-formedness, corrected
+Definition-3.20 representative, equation (5.88), global equation (5.89),
+fixed-root enumeration, integral realization, Proposition 3.25, Proposition
+5.18, Proposition 7.2, rate, or Theorem 1.
+
+The clean verified predecessor is
+`013be86f37fd275a19354cca45b99bb802b9b49a`.  Freeze
+`Boltzmann/HardSphere/Equation588GlobalPortRedirection.lean` at SHA-256
+`2bac3956bb98503a79dc53fa30b33d83f81955ca726e228080a726263c9819e2`
+(696 lines, 31755 bytes, two direct imports, thirty public declarations, no
+private declaration).
+
+Strict final-byte compilation and the forbidden-construct scan:
+`PASS on the frozen final bytes; forbidden scan clean`.  Exact thirty-declaration registration
+and public axiom audit: `30 declarations; exact closure [propext, Classical.choice, Quot.sound]`.  Full staged
+verification: `10/10 at 9533/877/878/DAG 877-1853/6325/8478/English 16/links 16-11`.
+
+Next frontier: construct an explicit equivalence from each surviving tagged
+edge's dependent tagged-port fiber to the exact piece-local
+`portsOfEdge` fiber, including all equality transports.  Use it with the bond
+role and all-empty fiber equivalences to prove every edge-form arity law
+pointwise.  Only then combine the already explicit finite implementation
+bridges, `portEdge`, and `portAtom` into a candidate `RawIncidence`; line paths,
+lifespans, layers, links, and molecule well-formedness remain later
+obligations.
