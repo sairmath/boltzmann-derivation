@@ -2980,3 +2980,81 @@ verification passes all ten gates at 9525 build jobs, 869 umbrella modules,
 870 trust-audited Lean files, an 869-module/1842-edge internal DAG, 6058
 audited declarations, 8211 blueprint declarations, English 16, and
 documentation links 16 files/11 local links.  No push was made.
+
+## 29. CYCLE 196: empty-root nonimplication and exact compression carriers
+
+The prose bond merge before equation (5.88) cannot use endpoint nonemptiness
+as an implicit consequence of Definition 5.7 or of the exact equation-(5.87)
+sequence.  `equation588RootedEmptyLineMolecule_isExactFRepresentativeAtRoot`
+constructs a regular one-root representative with one empty end and no atoms
+under the sharp strict component cap `1 < Lambda`.
+`equation588RootedEmptyLineExactSequence` extends it pointwise to an exact
+sequence, and `equation588_exists_exactSequence_interface_with_both_ends_empty`
+exhibits an actual adjacent occurrence with both source ends empty whenever
+there are at least two pieces.  The theorem
+`equation588_exists_exactSequence_interface_not_endpointsNonempty` is the
+formal nonimplication boundary.  Treat it as a missing gluing premise or an
+unimplemented empty-line branch, not as a counterexample to a paper theorem.
+
+For source diagnostics, use
+`equation588Interface_endpointsNonempty_iff_atomBearing`: eligibility is
+exactly the conjunction that the two dependent owner lines carry atoms.
+`Equation588AtomFreeRunStep` retains the necessary tagged-source equality;
+every occurrence in a nontrivial `Equation588AtomFreeInterfaceRun` is
+ineligible for the naive per-interface bond construction.
+
+For the unconditional structural route, use
+`Equation588PushoutLineOccurrence` and
+`equation588PushoutLineOccurrenceEquivIndex`.  The exact occurrence indices
+of each pushout component are order-connected, and every crossed adjacent
+cut has a literal interface occurrence.  A
+`Equation588MaximalEmptyRunCompression` retains two nonempty boundary
+occurrences, requires all strict interior occurrences to be empty, and gives
+an explicit two-role equivalence to its two tagged source ports.  A pure
+`Equation588AllEmptyPushoutLine` instead retains one literal empty source end
+with a `PUnit` singleton equivalence.  These are local compression carriers;
+there is no proved global partition of all mixed components.
+
+For the separate conditional positive route, keep
+`Equation588AllInterfaceEndpointsNonempty` explicit.  Under it,
+`equation588MatchedEndRoleSource_injective`,
+`equation588TaggedPortEdge_mem_iff_existsUnique_rolePort`, and
+`equation588CandidatePortEdge` give exact global role/source uniqueness and
+port redirection.  `Equation588TaggedAtom`, `Equation588TaggedPort`, and
+`Equation588TaggedLink` all have explicit canonical finite-identity bridges.
+Do not drop the hypothesis: the exact empty-root sequence above refutes that
+inference.
+
+The next safe theorem-facing milestone is a global edge carrier which
+partitions each mixed pushout component into maximal nonempty-to-nonempty
+compression gaps plus the pure all-empty branch, with an explicit equivalence
+back to retained source edges and roles.  Only after proving its coverage and
+kernel may it receive edge forms and the current candidate port/atom maps.
+Do not construct one candidate slot per interface inside an empty run, and do
+not call a carrier a `RawIncidence` until every implementation identity and
+field law has been transported explicitly.
+
+This checkpoint still has no merged incidence or molecule, equation (5.88),
+global equation (5.89), corrected Definition-3.20 representative, fixed-root
+enumeration, Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or
+Theorem 1.  Freeze the four production files as follows:
+
+```text
+Equation588AllEligiblePortRedirection.lean
+  67dd108a41b05bdbddf22f14a0cfa86151c520f3cdece121a290d7c437ccb9e2
+  617 lines / 28890 bytes / imports 1 / public 30 / private 0
+Equation588AtomFreeRunBoundary.lean
+  fca42f525ad2e8d1244df8c6c4c3e0e7f8534e0d955d7e5a29245b9486458d9a
+  465 lines / 21272 bytes / imports 1 / public 21 / private 0
+Equation588Definition57RootEmptyNonimplication.lean
+  a5d42748764c0385048483f8e2e01db86b41697dda1bd4a947f59ea116f48ea4
+  357 lines / 15605 bytes / imports 2 / public 24 / private 0
+Equation588EmptyRunCompressionBoundary.lean
+  715a2caba8acb136d420e4075547f94c92b06834453f9e6e06abb0687287a618
+  916 lines / 44176 bytes / imports 2 / public 49 / private 0
+```
+
+The clean predecessor is `85e5df5`.  All 124 declarations are registered
+once in production-source order and use only the permitted axiom set.  Full
+verification passes all ten gates at 9529/873/874/DAG 873-1848/6182/8335,
+English 16, and links 16-11.  No push was made.

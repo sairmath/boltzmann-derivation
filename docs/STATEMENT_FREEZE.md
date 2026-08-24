@@ -11855,3 +11855,124 @@ bond orientation, line path, lifespan, layered well-formedness, merged
 corrected Definition-3.20 representative, quotient equivalence, fixed-root
 enumeration, integral realization, complete Proposition 3.25, Proposition
 5.18, Proposition 7.2, rate, or Theorem 1 is frozen here.
+
+## CYCLE 196: empty-root nonimplication and compression-carrier freeze
+
+The exact Definition-5.7 nonimplication witness is frozen with the following
+dependency shape:
+
+```text
+parameters : Definition57Parameters
+ell label : Nat
+hell : 1 <= ell
+hLambda : 1 < parameters.Lambda
+------------------------------------------------------------
+exists M : Definition57ExactFAtRoot parameters ell {label},
+  exists root : RootLine M.1.data.layers,
+    M.1.data.incidence.edgeForm
+      (rootLineEquivRootTopEnd M.1 root).1.1 = EdgeForm.emptyEnd
+```
+
+The sequence-level nonimplication retains every quantifier dependency:
+
+```text
+parameters : Proposition325Parameters
+ell : PositiveCumulantLayerIndex parameters.L
+label : Nat
+hell : 2 <= ell.1
+hLambda : forall k : PositiveCumulantLayerIndex ell.1,
+  1 < parameters.Lambda k.1
+------------------------------------------------------------
+exists sequence :
+    Equation587ExactRegularRepresentativeSequence parameters ell {label},
+  exists interface : Equation588InterfaceOccurrence sequence,
+    not Equation588InterfaceEndpointsNonempty sequence interface
+```
+
+The stronger witness theorem keeps two separate pointwise conclusions: the
+lower top end is `emptyEnd` and the upper bottom end is `emptyEnd`.  Neither
+is inferred from their aggregate source-port count.  The theorem is a
+nonimplication for the current merge interface, not a negation of equation
+(5.88) or of a paper theorem.
+
+For arbitrary exact line paths and adjacent occurrences, freeze the
+pointwise equivalences
+
+```text
+FormsEmptyParticleLinePath line <->
+  not (exists atom, incidence.AtomOnLine atom line)
+
+Equation588InterfaceEndpointsNonempty sequence interface <->
+  AtomBearing leftOwnerLine and AtomBearing rightOwnerLine
+```
+
+where the two owner lines remain in their respective dependent piece
+carriers.  `Equation588AtomFreeRunStep` additionally requires the literal
+equality of the incoming right-bottom and outgoing left-top tagged source
+edges.  For `0 < n`, every occurrence of an
+`Equation588AtomFreeInterfaceRun sequence n run` is frozen as ineligible.
+
+The compression carrier statements preserve the implementation boundary:
+
+- `Equation588PushoutLineOccurrence sequence owner` is equivalent to the
+  subtype of occupied positive piece indices, and the latter set is
+  `Set.OrdConnected`;
+- every adjacent cut between two occupied indices has an exact
+  `Equation588PushoutLineInterfaceOccurrence sequence owner`;
+- `Equation588MaximalEmptyRunCompression sequence owner` stores strictly
+  ordered nonempty endpoint occurrences and pointwise emptiness of every
+  strict interior occurrence;
+- its selected lower-top and upper-bottom ports are related to the two role
+  tags by an explicit dependent equivalence, with exact source-edge and side
+  laws; and
+- `Equation588AllEmptyPushoutLine sequence` retains one literal empty source
+  edge with empty port fiber and an explicit `PUnit` equivalence to its
+  singleton implementation carrier.
+
+No global partition or coverage equivalence between all source edges and a
+sum of these local compression carriers is frozen.
+
+The conditional port-redirection statements retain the premise
+
+```text
+Equation588AllInterfaceEndpointsNonempty sequence :=
+  forall interface, Equation588InterfaceEndpointsNonempty sequence interface
+```
+
+Under exactly this premise, `equation588MatchedEndRoleSource sequence` and
+`equation588MatchedEndRolePort sequence hall` are injective.  Matched-edge
+membership of a tagged port is equivalent to existence of a unique role
+whose selected port is that tagged port.  `equation588CandidatePortEdge`
+maps a role port to its interface slot and an unmatched port to its exact
+retained tagged source edge.  The tagged atom, port, and link carriers are
+transported to their canonical `Identity` carriers only through the three
+registered explicit equivalences.  Candidate slots receive no edge form and
+are not frozen as a `RawIncidence.Edge` carrier.
+
+Freeze the four production sources, in exact registry order, as follows:
+
+```text
+Equation588AllEligiblePortRedirection.lean
+  67dd108a41b05bdbddf22f14a0cfa86151c520f3cdece121a290d7c437ccb9e2
+  617 lines / 28890 bytes / imports 1 / public 30 / private 0
+Equation588AtomFreeRunBoundary.lean
+  fca42f525ad2e8d1244df8c6c4c3e0e7f8534e0d955d7e5a29245b9486458d9a
+  465 lines / 21272 bytes / imports 1 / public 21 / private 0
+Equation588Definition57RootEmptyNonimplication.lean
+  a5d42748764c0385048483f8e2e01db86b41697dda1bd4a947f59ea116f48ea4
+  357 lines / 15605 bytes / imports 2 / public 24 / private 0
+Equation588EmptyRunCompressionBoundary.lean
+  715a2caba8acb136d420e4075547f94c92b06834453f9e6e06abb0687287a618
+  916 lines / 44176 bytes / imports 2 / public 49 / private 0
+```
+
+The clean predecessor is `85e5df5`.  The exact production-source-order
+suffix has 124 declarations and occurs once in each registry.  Trust-zero
+compilation, forbidden-token scans, and the public axiom audit permit only
+`[propext, Classical.choice, Quot.sound]`.  Full verification passes at
+9529/873/874/DAG 873-1848/6182/8335/English 16/links 16-11.
+
+No merged `RawIncidence`, global mixed-run edge partition, equation (5.88),
+global equation (5.89), corrected Definition-3.20 representative, fixed-root
+enumeration, integral realization, complete Proposition 3.25, Proposition
+5.18, Proposition 7.2, rate, or Theorem 1 is frozen here.
