@@ -4022,3 +4022,55 @@ the inherited kernel from the separate exact required-label kernel.
 CYCLE 210 itself proves no `LabeledMolecule`, corrected Definition-3.20
 representative, equation (5.88) or (5.89), Proposition 7.2, rate, or Theorem
 1.
+
+## 44. CYCLE 211: conditional candidate LabeledMolecule is complete
+
+The clean verified predecessor is `a164700c`.  CYCLE 211 adds the production
+module `Equation588CandidateLabeledMolecule.lean` and closes the exact label
+transport boundary without weakening it.
+
+Use `equation588CandidateLineLabeling` only with an explicit
+`Equation588InheritedLabelKernelExact sequence`.  Its embedding is literally
+
+```text
+(equation588PushoutLineEquivIdentity sequence).symm.toEmbedding.trans
+  (equation588PushoutLineLabelEmbedding sequence hkernel)
+```
+
+so the implemented `Identity .line _` carrier is decoded back to the abstract
+pushout before any natural label is read.  The three registered naming laws
+end in `_apply`, `_owner`, and `_mk`; the last recovers the tagged source
+piece's literal label.
+
+`equation588CandidateLabeledMolecule` bundles that labeling with the exact
+CYCLE-210 data and well-formedness theorem.  The full inherited-label kernel
+remains a visible argument.  The separate
+`equation588FreshCandidateLabeledMolecule` begins with exact pregluing data and
+`Equation588RequiredLabelKernelExact`, uses coherent freshening, and supplies
+the full kernel only via
+`equation588FreshPregluingData_inheritedLabelKernelExact`.
+
+Freeze the source:
+
+```text
+Equation588CandidateLabeledMolecule.lean
+  17dfc5830f7ba126ef21e29dc526418c0ce31480a7c0a69f6e68da84e66a1309
+  104 lines / 4654 bytes / imports 2 / public 6 / private 0
+```
+
+All six declarations are registered exactly once in source order and audited
+within `[propext, Classical.choice, Quot.sound]`.  The final ten-gate metrics
+are 9569/913/914/DAG 913-1919/6749/8902, English 16, links 16-11.  No push.
+
+The next strongest nonblocked milestone is the induced-layer carrier spine:
+global bounds, nonempty lifespans, and explicit equivalences from each literal
+source piece to the candidate's `atomsAt`, `linesOccurringAt`, and
+`linesCrossingAt` carriers, followed by the terminal root-label equality.
+Keep fresh/original quotient comparison behind a newly induced explicit
+quotient equivalence if it becomes necessary.
+
+Do not yet claim `ExactIsFRepresentative`, `Definition320F` membership,
+`rootLabelSet = H`, equation (5.88), or any downstream enumeration or analytic
+result.  The still-missing representative fields include layer component and
+cluster transport, C-skeleton and O-auxiliary multigraph transport, the bottom
+initial-link forest, and the intermediate particle-cap hypotheses.

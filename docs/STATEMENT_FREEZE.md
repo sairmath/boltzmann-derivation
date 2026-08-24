@@ -13180,3 +13180,65 @@ explicit declarations in source order with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
 all ten gates at
 9568/912/913/DAG 912-1917/6743/8896/English 16/links 16-11.
+
+## CYCLE 211 freeze: conditional candidate labeling
+
+Freeze `equation588CandidateLineLabeling` with the exact premise
+
+```text
+hkernel : Equation588InheritedLabelKernelExact sequence
+```
+
+and the exact embedding composition
+
+```text
+(equation588PushoutLineEquivIdentity sequence).symm.toEmbedding.trans
+  (equation588PushoutLineLabelEmbedding sequence hkernel)
+```
+
+The inverse explicit equivalence is mandatory.  The implemented raw-line
+`Identity` carrier must not be identified with the abstract pushout or with
+natural paper labels by definitional equality.
+
+Freeze the `_apply`, `_owner`, and `_mk` naming laws.  They must expose,
+respectively, inverse raw-line decoding, the `symm_apply_apply` owner round
+trip, and the literal tagged source label obtained through
+`equation588PushoutLineLabelEmbedding_mk`.
+
+Freeze `equation588CandidateLabeledMolecule` with the same full kernel premise
+and fields exactly equal to the CYCLE-210 molecule data, its well-formedness
+certificate, and the transported labeling.  Freeze
+`equation588FreshCandidateLabeledMolecule` only under exact pregluing data and
+
+```text
+hkernel : Equation588RequiredLabelKernelExact
+  data.toEquation587ExactRegularRepresentativeSequence
+```
+
+with the full kernel supplied by
+`equation588FreshPregluingData_inheritedLabelKernelExact`.
+
+The explicit negative freeze is:
+
+- no full kernel for an arbitrary unfreshened representative sequence;
+- no definitional identification of fresh and original Sigma, quotient, or
+  candidate carriers;
+- no terminal `rootLabelSet = H`, `ExactIsFRepresentative`, or
+  `Definition320F` membership;
+- no equation (5.88) or (5.89), fixed-root enumeration, integral realization,
+  Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateLabeledMolecule.lean
+  17dfc5830f7ba126ef21e29dc526418c0ce31480a7c0a69f6e68da84e66a1309
+  104 lines / 4654 bytes / imports 2 / public 6 / private 0
+```
+
+The clean verified predecessor is
+`a164700c492f295dbd465f14a4c2a60826b68158`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit: six
+explicit declarations in source order with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes at
+9569/913/914/DAG 913-1919/6749/8902/English 16/links 16-11.

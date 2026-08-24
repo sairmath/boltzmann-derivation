@@ -7143,3 +7143,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.equation588CandidateMoleculeData_layers
 #print axioms Boltzmann.HardSphere.equation588CandidateMoleculeData_links
 #print axioms Boltzmann.HardSphere.equation588CandidateMoleculeData_wellFormed
+#print axioms Boltzmann.HardSphere.equation588CandidateLineLabeling
+#print axioms Boltzmann.HardSphere.equation588CandidateLineLabeling_apply
+#print axioms Boltzmann.HardSphere.equation588CandidateLineLabeling_owner
+#print axioms Boltzmann.HardSphere.equation588CandidateLineLabeling_mk
+#print axioms Boltzmann.HardSphere.equation588CandidateLabeledMolecule
+#print axioms Boltzmann.HardSphere.equation588FreshCandidateLabeledMolecule

@@ -9768,3 +9768,26 @@ label needs its explicit kernel condition.  It therefore does not prove a
 corrected Definition-3.20 representative, equation (5.88) or (5.89),
 fixed-root enumeration, Proposition 3.25, Proposition 5.18, Proposition 7.2,
 rate, or Theorem 1.
+
+### CYCLE 211: conditional Definition-3.3 labeling of the merge candidate
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.3's injective natural particle labels; the label-preserving adjacent-piece identifications before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588CandidateLineLabeling`, `Boltzmann.HardSphere.equation588CandidateLineLabeling_apply`, `Boltzmann.HardSphere.equation588CandidateLineLabeling_owner`, `Boltzmann.HardSphere.equation588CandidateLineLabeling_mk` | Transports the inherited quotient label through the inverse of the registered pushout-to-raw-line equivalence.  The exact inherited-label kernel is a named premise, and encoded tagged source lines recover their literal source labels.  Internal `Identity` coordinates are never read as physical labels. |
+| Definition 3.3's labeled molecule; the candidate obtained by merging the selected one-layer pieces before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588CandidateLabeledMolecule` | Packages the exact CYCLE-210 molecule data, complete well-formedness certificate, and conditional transported labeling.  This is a labeled candidate only; no Definition-3.20 clause or root fiber is asserted. |
+| The literal root-label preservation needed by the construction before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588FreshCandidateLabeledMolecule` | Starting from exact pregluing data and the separate required-label kernel, coherent freshening supplies the full inherited-label kernel before the candidate constructor is instantiated.  It does not identify the fresh and original dependent carriers or prove the terminal root-label set. |
+
+Freeze
+`Boltzmann/HardSphere/Equation588CandidateLabeledMolecule.lean` at SHA-256
+`17dfc5830f7ba126ef21e29dc526418c0ce31480a7c0a69f6e68da84e66a1309`.
+It contains 104 lines, 4654 bytes, two imports, six explicit public
+declarations, and no private declarations.  Exact source-order registration
+and the public axiom audit pass within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes at
+9569/913/914/DAG 913-1919/6749/8902/English 16/links 16-11.
+
+This checkpoint does not prove `ExactIsFRepresentative`, `Definition320F`
+membership, the terminal root-label equality, equation (5.88) or (5.89),
+fixed-root enumeration, Proposition 3.25, Proposition 5.18, Proposition 7.2,
+rate, or Theorem 1.  No inherited-label kernel is derived for an arbitrary
+unfreshened sequence.
