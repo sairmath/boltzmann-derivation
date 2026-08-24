@@ -26139,3 +26139,59 @@ Next frontier: characterize candidate crossing at a fixed piece exactly by
 the source piece's `RootLine` predicate, package the resulting explicit
 equivalence, specialize it at the terminal piece, and prove the conditional
 candidate root-label set is exactly `H`.
+
+## 2026-08-23 - CYCLE 214: exact crossing/root carrier and conditional root fiber
+
+CYCLE 214 identifies the candidate crossing carrier pointwise.  If a literal
+source line has a strictly later occurrence with the same pushout owner, the
+proof recovers an occurrence at the exact adjacent interface and uses
+fixed-piece quotient injectivity to show that the original line is a source
+root.  Occurrences of one owner in one source piece are equal, so root status
+also transports across the equal-piece case.
+
+These facts give the exact equivalence
+`equation588PieceLineToCandidateRaw_crosses_iff_isRoot`.  Its reverse direction
+uses the actual fixed-piece occurrence and splits the greatest source finish
+into physical and root-sentinel cases.  The induced map from source
+`RootLine` to candidate `linesCrossingAt` is proved injective and surjective
+pointwise and packaged as
+`equation588RootLineEquivCandidateLinesCrossingAt`; no line count or aggregate
+identity is used.
+
+The terminal selected piece is then shown to occupy the candidate top layer.
+At that layer `linesCrossingAt` equals `rootLines`, and an explicit subtype
+equivalence is composed with the fixed-piece equivalence to obtain
+`equation588TerminalRootLineEquivCandidateRootLines`.  Under the still-visible
+premise `Equation588InheritedLabelKernelExact sequence`, the candidate
+labeling preserves every terminal source-root label and its `rootLabelSet` is
+exactly `H`.
+
+The frozen production file is:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateCrossingRootEquiv.lean
+  8109bd1994ba827c107e4eeffa776cbea8b8d00106299a838b4bc30089ee2285
+  491 lines / 22875 bytes / imports 2 / public 18 / private 0
+```
+
+The clean verified predecessor is
+`b89ac16bd913d98265d6ab5f18f681047d894a9f`.  All eighteen explicit public
+declarations are registered exactly once in source order and audited within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9573 build jobs, 917 umbrella modules, 918 trust-audited Lean
+files, a 917-module/1925-edge internal DAG, 6789 audited declarations, 8942
+blueprint declarations, English 16, and documentation links 16 files/11 local
+links.  No push.
+
+This checkpoint proves the candidate's conditional terminal root-label fiber,
+not membership in that fiber by a corrected Definition-3.20 representative.
+It proves no component, cluster, skeleton, auxiliary-forest,
+initial-link-forest, particle-cap, or complete representative clause, and
+therefore no equation (5.88), equation (5.89), fixed-root enumeration,
+Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Next frontier: transport fixed-piece layer adjacency and connectivity through
+the explicit atom and occurring-line equivalences, then construct the exact
+`LayerComponent` equivalence needed by corrected Definition 3.20.  Keep the
+crossing carrier bridge explicit and do not replace component transport by a
+cardinality equality.

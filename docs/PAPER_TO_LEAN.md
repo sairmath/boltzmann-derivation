@@ -9836,3 +9836,25 @@ verification passes at
 This checkpoint does not prove a crossing-line or terminal-root equivalence,
 the terminal root-label set, any Definition-3.20 clause or representative,
 equation (5.88), or a downstream enumeration or analytic result.
+
+### CYCLE 214: exact crossing/root carrier and conditional root-label fiber
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| The adjacent-piece line identifications used in the merge before equation (5.88), printed pp. 57--58; equations (5.89)--(5.91), printed p. 58 | `Boltzmann.HardSphere.equation588SourceLine_isRoot_of_laterOccurrence`, `Boltzmann.HardSphere.equation588PieceLineToCandidateRaw_crosses_iff_isRoot` | A strictly later occurrence is routed through the literal adjacent interface and recovered as the original source line by fixed-piece quotient injectivity.  The resulting theorem is a pointwise iff between source root status and candidate crossing at the exact piece layer. |
+| Definition 3.18's induced-layer crossing lines and root lines, printed pp. 30--31 | `Boltzmann.HardSphere.equation588RootLineEquivCandidateLinesCrossingAt`, `Boltzmann.HardSphere.equation588CandidateTerminalCrossingEquivRootLines`, `Boltzmann.HardSphere.equation588TerminalRootLineEquivCandidateRootLines` | Gives an explicit fixed-piece `RootLine`/`linesCrossingAt` equivalence, rewrites terminal crossing lines to candidate root lines at the exact top layer, and explicitly composes the two equivalences.  No equality of carrier cardinalities is used. |
+| Corrected Definition 3.20's prescribed root-label fiber, printed pp. 31--32; the terminal prescribed set in the construction before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588TerminalRootLineEquivCandidateRootLines_label`, `Boltzmann.HardSphere.equation588CandidateRootLabelSet_eq`, `Boltzmann.HardSphere.equation588CandidateLabeledMolecule_rootLabelSet_eq` | Under the explicit inherited-label-kernel premise, transports each terminal source-root label through the carrier equivalence and proves the candidate root-label set exactly equal to `H`.  This is a conditional fiber equality, not a proof of representative membership. |
+
+Freeze
+`Boltzmann/HardSphere/Equation588CandidateCrossingRootEquiv.lean` at SHA-256
+`8109bd1994ba827c107e4eeffa776cbea8b8d00106299a838b4bc30089ee2285`.
+It contains 491 lines, 22875 bytes, two imports, eighteen explicit public
+declarations, and no private declarations.  Exact source-order registration
+and the public axiom audit pass within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes at
+9573/917/918/DAG 917-1925/6789/8942/English 16/links 16-11.
+
+This checkpoint proves no component, cluster, skeleton, auxiliary-graph,
+initial-link-forest, or particle-cap field of corrected Definition 3.20.  It
+therefore proves no representative membership, equation (5.88), fixed-root
+enumeration, or downstream analytic result.
