@@ -3752,3 +3752,53 @@ the existing all-empty witness to package candidate
 `FormsOrientedLinePath`, `LinePathWellFormed`, parent acyclicity, lifespan,
 layers, links, molecule, corrected representative, equation (5.88) or (5.89),
 Proposition 7.2, rate, or Theorem 1.
+
+## 39. CYCLE 206: candidate LinePathWellFormed is complete
+
+The clean verified predecessor is `7fefdf3`.  CYCLE 206 adds one production
+module and packages the complete line-path certificate for
+`equation588CandidateRawIncidence sequence`.
+
+Use `equation588CandidateRaw_mixed_fullFold_exact` when consumers need the
+concrete mixed traversal data.  It returns explicit bottom and top
+`.nonemptyEnd status` equalities, the exact dependent start atom and walk,
+edge and atom list nodup, and equality of the walk edge finset with the
+encoded owner fiber.  The theorem does not hide these fields inside the path
+disjunction.
+
+Use `equation588CandidateRaw_formsOrientedLinePath_mixed` for a named
+pushout owner and
+`equation588CandidateRaw_formsOrientedLinePath_of_decoded_hasNonempty` for
+an arbitrary implementation line.  The latter crosses only the inverse
+pushout-line equivalence.  The final registered certificate is:
+
+```text
+equation588CandidateRawIncidence_linePathWellFormed
+```
+
+Its `formsPath` proof decodes each raw line, splits by exact all-emptiness,
+reuses the production all-empty singleton path, and obtains the mixed branch
+from the exact equivalence between has-nonempty and not-all-empty.  Its other
+four fields are the previously proved exact bond-orientation, end-arity, and
+line-end certificates.
+
+Freeze the source:
+
+```text
+Equation588CandidateLinePathWellFormed.lean
+  0a423b8777285aab73f2a6face76d2765b727a4a39605638084eb5df07bde7da
+  153 lines / 7039 bytes / imports 3 / public 4 / private 0
+```
+
+All four declarations are registered exactly once and audited within
+`[propext, Classical.choice, Quot.sound]`.  The final ten-gate metrics are
+9564/908/909/DAG 908-1910/6681/8834, English 16, links 16-11.  No push.
+
+The next strongest nonblocked milestone is global candidate parent
+acyclicity.  Every source-internal parent step must be transported through
+the explicit atom equivalence, while every compression-bond parent step must
+decrease the exact source-piece order fixed by its upper-parent/lower-child
+orientation.  A second independent frontier is candidate lifespan
+compatibility.  CYCLE 206 still proves no parent acyclicity, lifespan,
+layers, links, molecule, corrected representative, equation (5.88) or (5.89),
+Proposition 7.2, rate, or Theorem 1.

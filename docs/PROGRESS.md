@@ -25689,3 +25689,61 @@ proved edge and atom list nodup and the selected nonempty endpoint forms to
 construct the mixed `FormsOrientedLinePath` witness.  Then combine that
 mixed branch with the already complete all-empty branch through the explicit
 pushout-line equivalence to obtain candidate `LinePathWellFormed`.
+
+## 2026-08-23 - CYCLE 206: complete candidate line-path well-formedness
+
+CYCLE 206 closes every `RawIncidence.LinePathWellFormed` field for the
+equation-(5.88) candidate raw incidence.  For a decoded pushout-line owner
+with a nonempty occurrence,
+`equation588CandidateRaw_mixed_fullFold_exact` retains the exact
+nonempty-end status of both selected endpoints and supplies one concrete
+dependent traversal between those same selectors.  Its edge and atom lists
+are independently duplicate-free, and its edge finset is exactly the encoded
+owner fiber.
+
+The mixed data is packaged into the nonempty alternative of
+`RawIncidence.FormsOrientedLinePath` without changing endpoint selectors.
+The two inequalities against `.emptyEnd` are derived from the concrete
+`.nonemptyEnd status` equalities.  An arbitrary candidate implementation
+line is handled only by decoding it through
+`equation588PushoutLineEquivIdentity.symm` and rewriting back through
+`apply_symm_apply`.
+
+The final theorem
+`equation588CandidateRawIncidence_linePathWellFormed` uses the already
+proved exact bond orientation, nonempty-end arity, empty-end arity, and
+line-end certificate.  Its `formsPath` field splits the explicitly decoded
+pushout owner into the exact all-empty and has-nonempty cases.  The all-empty
+case reuses the established singleton empty path, while the other case uses
+the new complete mixed fold.  Thus every implementation line is covered and
+the same `lineEndWellFormed` value is used in all five structure fields.
+
+The frozen production file is:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateLinePathWellFormed.lean
+  0a423b8777285aab73f2a6face76d2765b727a4a39605638084eb5df07bde7da
+  153 lines / 7039 bytes / imports 3 / public 4 / private 0
+```
+
+The clean verified predecessor is
+`7fefdf33ea44a78927c9e4551714e5450310b0cc`.  All four explicit public
+declarations are registered exactly once and audited within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9564 build jobs, 908 umbrella modules, 909 trust-audited Lean
+files, a 908-module/1910-edge internal DAG, 6681 audited declarations, 8834
+blueprint declarations, English 16, and documentation links 16 files/11
+local links.  No push.
+
+This checkpoint proves the complete line-path certificate for the candidate
+raw incidence, but it still proves no global parent acyclicity, lifespan
+compatibility, layer or initial-link data, `MoleculeData`, well-formed
+merged molecule, corrected Definition-3.20 representative, equation (5.88),
+equation (5.89), fixed-root enumeration, integral realization, Proposition
+3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Next frontier: prove that every candidate raw parent step strictly follows an
+explicit well-founded source-piece/within-piece rank, including the
+upper-to-lower orientation of each compression bond, and package global
+parent acyclicity.  In parallel, transport the exact source lifespan data
+through the candidate atom equivalence and compression interfaces.
