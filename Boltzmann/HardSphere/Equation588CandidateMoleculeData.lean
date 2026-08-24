@@ -1,0 +1,77 @@
+import Boltzmann.HardSphere.Equation588CandidateInitialLinkData
+import Boltzmann.HardSphere.Equation588CandidateLinePathWellFormed
+
+/-!
+# Equation (5.88) candidate molecule data
+
+This module bundles the already constructed equation-(5.88) candidate raw
+incidence, full-occurrence layer data, and transported initial-link data into
+one `MoleculeData`.  It then packages the exact component certificates into
+the complete implemented `MoleculeData.WellFormed` conjunction.
+
+No new carrier identification or counting argument is introduced here.  In
+particular, the result is not yet a `LabeledMolecule`: injective inherited
+labels still require the separate explicit label-kernel boundary.  Thus this
+module does not by itself prove equation (5.88) or a Definition 3.20
+representative statement.
+-/
+
+set_option autoImplicit false
+set_option warningAsError true
+
+namespace Boltzmann.HardSphere
+
+open Boltzmann.Molecule
+
+noncomputable section
+
+variable {parameters : Proposition325Parameters}
+variable {ell : PositiveCumulantLayerIndex parameters.L} {H : Finset ℕ}
+variable
+  (sequence : Equation587ExactRegularRepresentativeSequence parameters ell H)
+
+/-- The exact implemented molecule data assembled on the candidate raw
+incidence carrier. -/
+def equation588CandidateMoleculeData : MoleculeData where
+  incidence := equation588CandidateRawIncidence sequence
+  layers := equation588CandidateLayerData sequence
+  links := equation588CandidateInitialLinkData sequence
+
+/-- Naming law for the bundled candidate incidence. -/
+@[simp] theorem equation588CandidateMoleculeData_incidence :
+    (equation588CandidateMoleculeData sequence).incidence =
+      equation588CandidateRawIncidence sequence :=
+  rfl
+
+/-- Naming law for the bundled full-occurrence layer data. -/
+@[simp] theorem equation588CandidateMoleculeData_layers :
+    (equation588CandidateMoleculeData sequence).layers =
+      equation588CandidateLayerData sequence :=
+  rfl
+
+/-- Naming law for the bundled transported initial-link data. -/
+@[simp] theorem equation588CandidateMoleculeData_links :
+    (equation588CandidateMoleculeData sequence).links =
+      equation588CandidateInitialLinkData sequence :=
+  rfl
+
+/-- Complete implemented Definition 3.1 well-formedness for the assembled
+equation-(5.88) candidate molecule data. -/
+theorem equation588CandidateMoleculeData_wellFormed :
+    (equation588CandidateMoleculeData sequence).WellFormed where
+  linePathWellFormed :=
+    equation588CandidateRawIncidence_linePathWellFormed sequence
+  atomsHaveTwoTopPorts :=
+    equation588CandidateRawIncidence_atomsHaveTwoTopPorts sequence
+  atomsHaveTwoBottomPorts :=
+    equation588CandidateRawIncidence_atomsHaveTwoBottomPorts sequence
+  parentAcyclic :=
+    equation588CandidateRawIncidence_parentAcyclic sequence
+  layerWellFormed :=
+    equation588CandidateLayerData_wellFormed sequence
+  initialLinkWellFormed :=
+    equation588CandidateInitialLinkData_wellFormed sequence
+
+end
+
+end Boltzmann.HardSphere

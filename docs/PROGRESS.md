@@ -25936,3 +25936,49 @@ proved line paths, atom top/bottom valences, parent acyclicity, layer
 well-formedness, and initial-link well-formedness to obtain the complete
 implemented `MoleculeData.WellFormed` certificate before addressing labels
 and Definition 3.20.
+
+## 2026-08-23 - CYCLE 210: complete candidate MoleculeData well-formedness
+
+CYCLE 210 assembles the equation-(5.88) candidate raw incidence, the CYCLE-208
+full-occurrence layer data, and the CYCLE-209 initial-link data into one exact
+`MoleculeData`.  All three dependent fields elaborate on the same literal raw
+incidence carrier, so no cast, transport, or implementation identification is
+introduced by the bundle.
+
+The combined well-formedness theorem fills the six fields of
+`MoleculeData.WellFormed` one for one: complete candidate line paths, two top
+ports at every atom, two bottom ports at every atom, global parent acyclicity,
+layer well-formedness, and initial-link well-formedness against those same
+layers.  Each field is the previously audited exact candidate theorem; no
+counting argument or new hypothesis is used.
+
+The frozen production file is:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateMoleculeData.lean
+  952231421107fdd463a4ae5df97630f6ccacff4fa70a6aef8ea4b8592c45c23f
+  77 lines / 2962 bytes / imports 2 / public 5 / private 0
+```
+
+The clean verified predecessor is
+`c6c4551245aff9c7ad711e57ed397c0903218e5a`.  All five explicit public
+declarations are registered exactly once in source order and audited within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9568 build jobs, 912 umbrella modules, 913 trust-audited Lean
+files, a 912-module/1917-edge internal DAG, 6743 audited declarations, 8896
+blueprint declarations, English 16, and documentation links 16 files/11 local
+links.  No push.
+
+This checkpoint proves the complete implemented Definition-3.1 core for the
+candidate `MoleculeData`.  It deliberately does not construct a
+`LabeledMolecule`: injectivity of the inherited quotient label still requires
+the explicit `Equation588InheritedLabelKernelExact` condition.  It therefore
+proves no corrected Definition-3.20 representative, equation (5.88) or
+(5.89), fixed-root enumeration, integral realization, Proposition 3.25,
+Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Next frontier: under the explicit inherited-label kernel, transport the
+pushout label embedding back across the inverse candidate raw-line
+equivalence, construct the exact candidate `LineLabeling`, and package the
+first conditional `LabeledMolecule`.  Then instantiate that condition with the
+already proved freshening theorem from an exact required-label kernel.

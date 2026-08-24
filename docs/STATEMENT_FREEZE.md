@@ -13132,3 +13132,51 @@ eighteen explicit declarations in source order with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
 all ten gates at
 9567/911/912/DAG 911-1915/6738/8891/English 16/links 16-11.
+
+## CYCLE 210 freeze: complete candidate MoleculeData well-formedness
+
+Freeze `equation588CandidateMoleculeData` with incidence exactly
+`equation588CandidateRawIncidence sequence`, layers exactly
+`equation588CandidateLayerData sequence`, and links exactly
+`equation588CandidateInitialLinkData sequence`.  Freeze all three projection
+naming laws as definitional equalities.  No cast, isomorphism, or carrier
+identification may be inserted at this assembly boundary.
+
+Freeze `equation588CandidateMoleculeData_wellFormed` so it concludes exactly
+
+```text
+(equation588CandidateMoleculeData sequence).WellFormed
+```
+
+and populates all six fields with the established candidate theorems:
+
+- `linePathWellFormed`;
+- `atomsHaveTwoTopPorts`;
+- `atomsHaveTwoBottomPorts`;
+- `parentAcyclic`;
+- `layerWellFormed`;
+- `initialLinkWellFormed` against the same candidate layers.
+
+The explicit negative freeze is:
+
+- no candidate `LineLabeling` or `LabeledMolecule` without an explicit
+  inherited-label kernel;
+- no corrected Definition-3.20 representative, equation (5.88) or (5.89),
+  fixed-root enumeration, integral realization, Proposition 3.25,
+  Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateMoleculeData.lean
+  952231421107fdd463a4ae5df97630f6ccacff4fa70a6aef8ea4b8592c45c23f
+  77 lines / 2962 bytes / imports 2 / public 5 / private 0
+```
+
+The clean verified predecessor is
+`c6c4551245aff9c7ad711e57ed397c0903218e5a`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit: five
+explicit declarations in source order with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at
+9568/912/913/DAG 912-1917/6743/8896/English 16/links 16-11.

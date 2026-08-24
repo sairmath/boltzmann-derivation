@@ -9745,3 +9745,26 @@ does not yet bundle molecule data, prove a well-formed merged molecule, build a
 corrected Definition-3.20 representative, prove equation (5.88) or (5.89),
 fixed-root enumeration, Proposition 3.25, Proposition 5.18, Proposition 7.2,
 rate, or Theorem 1.
+
+### CYCLE 210: assembled candidate MoleculeData.WellFormed
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1's incidence, layer, and initial-link data, printed pp. 25--26; the merge construction before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588CandidateMoleculeData`, `Boltzmann.HardSphere.equation588CandidateMoleculeData_incidence`, `Boltzmann.HardSphere.equation588CandidateMoleculeData_layers`, `Boltzmann.HardSphere.equation588CandidateMoleculeData_links` | Bundles the already constructed candidate data on one literal raw-incidence carrier.  The three projections are definitional equalities and contain no cast or representation shortcut. |
+| The complete implemented Definition 3.1 well-formedness conjunction, printed pp. 25--26 | `Boltzmann.HardSphere.equation588CandidateMoleculeData_wellFormed` | Combines exact line paths, both atom-valence clauses, parent acyclicity, full-occurrence layer compatibility, and initial-link compatibility into the six fields of `MoleculeData.WellFormed`. |
+
+Freeze `Boltzmann/HardSphere/Equation588CandidateMoleculeData.lean` at
+SHA-256
+`952231421107fdd463a4ae5df97630f6ccacff4fa70a6aef8ea4b8592c45c23f`.
+It contains 77 lines, 2962 bytes, two imports, five explicit public
+declarations, and no private declarations.  Exact source-order registration
+and the public axiom audit pass within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes at
+9568/912/913/DAG 912-1917/6743/8896/English 16/links 16-11.
+
+This checkpoint proves the complete candidate molecule-data core.  It does
+not construct an injectively labeled molecule, because the inherited pushout
+label needs its explicit kernel condition.  It therefore does not prove a
+corrected Definition-3.20 representative, equation (5.88) or (5.89),
+fixed-root enumeration, Proposition 3.25, Proposition 5.18, Proposition 7.2,
+rate, or Theorem 1.
