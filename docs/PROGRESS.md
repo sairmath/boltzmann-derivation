@@ -25982,3 +25982,57 @@ pushout label embedding back across the inverse candidate raw-line
 equivalence, construct the exact candidate `LineLabeling`, and package the
 first conditional `LabeledMolecule`.  Then instantiate that condition with the
 already proved freshening theorem from an exact required-label kernel.
+
+## 2026-08-23 - CYCLE 211: conditional candidate labeling is complete
+
+CYCLE 211 constructs the first injectively labeled equation-(5.88) candidate
+without identifying implementation coordinates with paper labels.  A raw
+candidate line is decoded through the inverse of
+`equation588PushoutLineEquivIdentity` and only then sent through the inherited
+pushout-label embedding.  The required
+`Equation588InheritedLabelKernelExact` hypothesis is an explicit argument;
+it is not inferred from the representative sequence.
+
+Three naming laws expose the complete representation boundary.  They identify
+the label of an arbitrary decoded raw line, the label after encoding an
+abstract pushout owner, and the label of an encoded tagged source line.  The
+last law recovers the literal source-piece label through the quotient label
+theorem rather than through a cardinality or definitional-equality shortcut.
+
+The labeling is packaged with the CYCLE-210 candidate molecule data and its
+well-formedness certificate to obtain a conditional `LabeledMolecule`.  A
+second constructor starts from exact pregluing data and the weaker explicit
+`Equation588RequiredLabelKernelExact` condition, performs coherent
+freshening, invokes the proved full inherited-kernel theorem, and then uses
+the same conditional constructor.  No fresh carrier is silently identified
+with the original dependent Sigma or quotient carrier.
+
+The frozen production file is:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateLabeledMolecule.lean
+  17dfc5830f7ba126ef21e29dc526418c0ce31480a7c0a69f6e68da84e66a1309
+  104 lines / 4654 bytes / imports 2 / public 6 / private 0
+```
+
+The clean verified predecessor is
+`a164700c492f295dbd465f14a4c2a60826b68158`.  All six explicit public
+declarations are registered exactly once in source order and audited within
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at 9569 build jobs, 913 umbrella modules, 914 trust-audited Lean
+files, a 913-module/1919-edge internal DAG, 6749 audited declarations, 8902
+blueprint declarations, English 16, and documentation links 16 files/11 local
+links.  No push.
+
+This checkpoint proves neither a Definition-3.20 representative nor the
+root-label equality required by the equation-(5.88) fiber.  It also proves no
+equation (5.88) or (5.89), fixed-root enumeration, integral realization,
+Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Next frontier: build the candidate induced-layer carrier spine.  Establish
+the exact global bounds and nonempty lifespans, then construct explicit
+source-piece equivalences with candidate atoms, occurring lines, crossing
+lines, and terminal roots.  Use those bridges to prove the terminal root-label
+set is `H`; do not assemble `ExactIsFRepresentative` until every cluster,
+connectivity, auxiliary-forest, initial-link-forest, and particle-cap field is
+available.
