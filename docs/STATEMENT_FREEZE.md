@@ -12997,3 +12997,70 @@ seventeen explicit declarations with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
 all ten gates at
 9565/909/910/DAG 909-1911/6698/8851/English 16/links 16-11.
+
+## CYCLE 208 freeze: complete candidate layer-data well-formedness
+
+Freeze `equation588CandidateLayerBounds` at the exact global physical interval
+with `ellLo = 1` and `ellHi = ell`.  Freeze
+`equation588CandidateAtomLayer` so an implementation atom crosses
+`equation588TaggedAtomEquivIdentity.symm` and keeps its tagged source-piece
+index.
+
+Freeze the lifespan selectors
+`equation588FirstOccurrenceIndex` and
+`equation588LastOccurrenceIndex` over the full dependent
+`Equation588PushoutLineOccurrenceIndex` carrier.  Their nonemptiness must come
+from an actual quotient representative.  Do not replace this carrier by the
+nonempty traversal-occurrence carrier: empty prefixes, empty suffixes, and
+all-empty lines are literal lifespan occurrences.
+
+Freeze `equation588CandidateStartLayer` at the least literal occurrence.
+Freeze `equation588CandidateFinishLayer` so it inspects the greatest literal
+source occurrence.  A physical finish must be re-embedded at that occurrence's
+exact absolute piece index; a root sentinel must remain a root sentinel.
+
+Freeze `equation588CandidateRawAtomOnLine_exists_occurrence` as the pointwise
+incidence bridge.  Every implementation atom, port, and line must be decoded
+through the explicit registered equivalences, and the conclusion must retain
+both the same pushout owner and equality with the atom's exact source piece.
+No cardinality, fiber count, or aggregate identity may replace this witness.
+
+Freeze `equation588CandidateLayerData_atomsWithinLifespans` with both
+Definition 3.1(5c) inequalities derived from that exact occurrence and the
+independent minimum/maximum comparison.  Freeze
+`equation588CandidateLayerData_parentLayersMonotone` at the required weak
+child-layer inequality.  Source parent steps may stay in one layer;
+compression steps use the CYCLE-207 exact upper-parent/lower-child
+classification and `lower_lt_upper`.
+
+Freeze the final certificate
+`equation588CandidateLayerData_wellFormed`.  It must conclude exactly
+
+```text
+(equation588CandidateLayerData sequence).WellFormed
+```
+
+with both `ParentLayersMonotone` and `AtomsWithinLifespans` populated.
+
+The explicit negative freeze is:
+
+- no `InitialLinkData`, `MoleculeData`, or well-formed merged molecule;
+- no corrected Definition-3.20 representative, equation (5.88) or (5.89),
+  fixed-root enumeration, integral realization, Proposition 3.25,
+  Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateLayerData.lean
+  e541986d4634bfdaa1e44af36d2925bf6044c8183d2a11dccc42f0df609abe71
+  374 lines / 18224 bytes / imports 1 / public 22 / private 0
+```
+
+The clean verified predecessor is
+`368540d5e443d42ebfe2b8d4659f093543981bc6`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit:
+twenty-two explicit declarations with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at
+9566/910/911/DAG 910-1912/6720/8873/English 16/links 16-11.

@@ -9697,3 +9697,27 @@ full-occurrence lifespan extrema, layer data, initial-link data, molecule data,
 a well-formed merged molecule, a corrected Definition-3.20 representative,
 equation (5.88) or (5.89), fixed-root enumeration, Proposition 3.25,
 Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+### CYCLE 208: candidate Definition 3.1(5c) layer data
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1(5c)'s physical layer interval and atom-layer assignment, printed pp. 25--26; the single-layer pieces used before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588CandidateLayerBounds`, `Boltzmann.HardSphere.equation588CandidateAtomLayer`, `Boltzmann.HardSphere.equation588CandidateLayerData` | Uses the exact global interval `[1, ell]` and assigns every implementation atom the absolute index of its decoded tagged source piece.  The carrier crossing is the explicit inverse atom equivalence. |
+| The merge construction preceding equation (5.88) and the resulting line lifespans in equations (5.89)--(5.91), printed pp. 57--58 | `Boltzmann.HardSphere.equation588FirstOccurrenceIndex`, `Boltzmann.HardSphere.equation588LastOccurrenceIndex`, `Boltzmann.HardSphere.equation588CandidateStartLayer`, `Boltzmann.HardSphere.equation588CandidateFinishLayer` | Selects extrema of the full literal pushout-occurrence carrier.  Empty prefixes, empty suffixes, and all-empty lines remain included.  The greatest occurrence supplies the finish kind; physical finishes use its exact piece index and root sentinels are preserved. |
+| Definition 3.1(5c)'s requirement that every atom on a line lies in that line's lifespan, printed p. 26 | `Boltzmann.HardSphere.equation588CandidateRawAtomOnLine_exists_occurrence`, `Boltzmann.HardSphere.equation588CandidateLayerData_atomsWithinLifespans` | Decodes an arbitrary raw atom-on-line witness through the explicit port, atom, line, and occurrence equivalences, recovers a same-owner occurrence in the atom's exact piece, and compares it pointwise with both extrema. |
+| Definition 3.1(5c)'s weak parent-layer monotonicity, printed p. 26; Figure 11's upper-bottom/lower-top compression, printed pp. 57--58 | `Boltzmann.HardSphere.equation588CandidateLayerData_parentLayersMonotone`, `Boltzmann.HardSphere.equation588CandidateLayerData_wellFormed` | Same-piece source parents yield equality of layer indices; compression parents lie in the later upper piece and children in the earlier lower piece.  The two layer obligations are packaged exactly as `LayerData.WellFormed`. |
+
+Freeze
+`Boltzmann/HardSphere/Equation588CandidateLayerData.lean` at SHA-256
+`e541986d4634bfdaa1e44af36d2925bf6044c8183d2a11dccc42f0df609abe71`.
+It contains 374 lines, 18224 bytes, one import, twenty-two explicit public
+declarations, and no private declarations.  Exact registration and the public
+axiom audit pass within `[propext, Classical.choice, Quot.sound]`.  Full staged
+verification passes at
+9566/910/911/DAG 910-1912/6720/8873/English 16/links 16-11.
+
+This checkpoint proves complete candidate layer-data well-formedness.  It does
+not construct initial-link data, molecule data, a well-formed merged molecule,
+a corrected Definition-3.20 representative, equation (5.88) or (5.89),
+fixed-root enumeration, Proposition 3.25, Proposition 5.18, Proposition 7.2,
+rate, or Theorem 1.
