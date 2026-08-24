@@ -12866,3 +12866,63 @@ eleven explicit declarations with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
 all ten gates at
 9563/907/908/DAG 907-1907/6677/8830/English 16/links 16-11.
+
+## CYCLE 206 freeze: complete candidate line-path certificate
+
+Freeze `equation588CandidateRaw_mixed_fullFold_exact` with two explicit
+`EndStatus` witnesses and exact edge-form equalities for the selected
+bottom and top endpoints.  The dependent walk must remain typed between those
+same `lineEndWellFormed.bottomEndOf` and `topEndOf` selectors.  Edge and
+atom `List.Nodup` must continue to come from their independent recursive
+proofs, and the walk edge finset must remain exactly the encoded owner fiber.
+
+Freeze `equation588CandidateRaw_formsOrientedLinePath_mixed` as the
+nonempty alternative of the source definition.  The two endpoint
+inequalities against `.emptyEnd` must be obtained from the concrete
+`.nonemptyEnd status` equalities; do not replace them by an abstract
+assumption or encode side in `EdgeForm`.
+
+Freeze
+`equation588CandidateRaw_formsOrientedLinePath_of_decoded_hasNonempty` with
+the exact inverse of `equation588PushoutLineEquivIdentity`.  Arbitrary
+implementation lines must not be identified definitionally with pushout
+owners.
+
+Freeze `equation588CandidateRawIncidence_linePathWellFormed` with exactly
+these five fields:
+
+- the established candidate bond-orientation certificate;
+- the established nonempty-end one-port certificate;
+- the established empty-end no-port certificate;
+- the established candidate line-end certificate;
+- a path proof for every implementation line, obtained by decoding its owner
+  and splitting the exact all-empty versus has-nonempty alternatives.
+
+The all-empty path branch must continue to reuse the exact singleton owner
+fiber.  The mixed path branch must continue to use the complete ordered fold.
+No cardinality or length identity may supply a pointwise path fact.
+
+The explicit negative freeze is:
+
+- no global candidate parent acyclicity or lifespan compatibility;
+- no `LayerData`, `InitialLinkData`, `MoleculeData`, or well-formed
+  merged molecule;
+- no corrected Definition-3.20 representative, equation (5.88) or (5.89),
+  fixed-root enumeration, integral realization, Proposition 3.25,
+  Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateLinePathWellFormed.lean
+  0a423b8777285aab73f2a6face76d2765b727a4a39605638084eb5df07bde7da
+  153 lines / 7039 bytes / imports 3 / public 4 / private 0
+```
+
+The clean verified predecessor is
+`7fefdf33ea44a78927c9e4551714e5450310b0cc`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit:
+four explicit declarations with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes
+all ten gates at
+9564/908/909/DAG 908-1910/6681/8834/English 16/links 16-11.

@@ -9650,3 +9650,27 @@ no complete candidate `LinePathWellFormed`, parent acyclicity, lifespan,
 layers, initial links, molecule, corrected Definition-3.20 representative,
 equation (5.88) or (5.89), fixed-root enumeration, Proposition 3.25,
 Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+### CYCLE 206: candidate RawIncidence.LinePathWellFormed
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1(2)'s nonempty oriented particle-line path, printed pp. 25--26 | `Boltzmann.HardSphere.equation588CandidateRaw_mixed_fullFold_exact`, `Boltzmann.HardSphere.equation588CandidateRaw_formsOrientedLinePath_mixed` | Retains concrete nonempty forms for both selected ends, one typed traversal between those exact ends, independent edge and atom list nodup, and exact equality between traversal edges and the encoded owner fiber; then packages precisely the nonempty path alternative. |
+| Definition 3.1(2) for every implemented particle line and the equation-(5.88) pushout representation, printed pp. 25--26 and pp. 57--58 | `Boltzmann.HardSphere.equation588CandidateRaw_formsOrientedLinePath_of_decoded_hasNonempty` | Transports the mixed path to an arbitrary candidate implementation line only through the inverse of the explicit pushout-line equivalence and its inverse law. |
+| Definition 3.1's complete particle-line well-formedness block, printed pp. 25--26 | `Boltzmann.HardSphere.equation588CandidateRawIncidence_linePathWellFormed` | Combines exact bond orientation, nonempty- and empty-end arity, unique line ends, the all-empty singleton path, and the mixed complete fold into one `RawIncidence.LinePathWellFormed` certificate covering every raw line. |
+
+Freeze
+`Boltzmann/HardSphere/Equation588CandidateLinePathWellFormed.lean` at
+SHA-256
+`0a423b8777285aab73f2a6face76d2765b727a4a39605638084eb5df07bde7da`.
+It contains 153 lines, 7039 bytes, three imports, four explicit public
+declarations, and no private declarations.  Exact registration and the public
+axiom audit pass within `[propext, Classical.choice, Quot.sound]`.  Full
+staged verification passes at
+9564/908/909/DAG 908-1910/6681/8834/English 16/links 16-11.
+
+This checkpoint proves complete candidate line-path well-formedness.  It does
+not prove parent acyclicity, lifespan compatibility, layers, initial links,
+molecule data, a well-formed merged molecule, corrected Definition-3.20
+representative, equation (5.88) or (5.89), fixed-root enumeration,
+Proposition 3.25, Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
