@@ -4172,3 +4172,63 @@ piece layer, then package the crossing subtype equivalence.  The last-occurrence
 terminal theorem is available, but the proof still must recover a root line at
 the cut through an actual interface occurrence.  CYCLE 213 itself proves no
 root fiber, representative, or equation (5.88).
+
+## 47. CYCLE 214: exact crossing/root carrier and conditional root fiber
+
+The clean verified predecessor is `b89ac16b`.  CYCLE 214 adds
+`Equation588CandidateCrossingRootEquiv.lean` and closes the crossing/root
+carrier boundary without using finite cardinalities.
+
+The forward direction of
+`equation588PieceLineToCandidateRaw_crosses_iff_isRoot` must retain its two
+literal routes.  A genuinely later greatest occurrence passes through
+`equation588PushoutLine_exists_interface_at_cut`; fixed-piece pushout
+injectivity then identifies the recovered interface root with the original
+line.  In the equal-piece root-sentinel branch,
+`equation588PushoutLineOccurrencePiece_injective` identifies the two literal
+occurrences before root status is transported.  The reverse direction starts
+from an actual fixed-piece occurrence and handles the greatest physical
+finish and root sentinel separately.
+
+Use `equation588RootLineEquivCandidateLinesCrossingAt` as the required
+representation bridge.  It is `Equiv.ofBijective` on the explicit encoded
+line map.  At the terminal piece,
+`equation588CandidateTerminalCrossingEquivRootLines` rewrites the crossing
+subtype to the candidate root subtype, and
+`equation588TerminalRootLineEquivCandidateRootLines` is their explicit
+composition.  Do not treat either carrier as definitionally equal.
+
+The label endpoints
+`equation588TerminalRootLineEquivCandidateRootLines_label`,
+`equation588CandidateRootLabelSet_eq`, and
+`equation588CandidateLabeledMolecule_rootLabelSet_eq` all retain the exact
+premise `Equation588InheritedLabelKernelExact sequence`.  They do not derive
+that premise for an arbitrary sequence and do not identify a freshened
+candidate with the original one.
+
+Freeze the source:
+
+```text
+Equation588CandidateCrossingRootEquiv.lean
+  8109bd1994ba827c107e4eeffa776cbea8b8d00106299a838b4bc30089ee2285
+  491 lines / 22875 bytes / imports 2 / public 18 / private 0
+```
+
+All eighteen declarations are registered exactly once in source order and
+audited within `[propext, Classical.choice, Quot.sound]`.  The final ten-gate
+metrics are 9573/917/918/DAG 917-1925/6789/8942, English 16, links 16-11.  No
+push.
+
+The next strongest nonblocked milestone is the fixed-piece connectivity
+spine.  Transport layer-local bond adjacency through
+`equation588PieceAtomEquivCandidateAtomsAt`, use
+`equation588PieceLineEquivCandidateLinesOccurringAt` for the line witnesses,
+and then package an explicit `LayerComponent` equivalence.  Inspect the exact
+corrected Definition-3.20 clauses before choosing the public theorem surface.
+Do not infer connectivity, components, or clusters from equal counts.
+
+CYCLE 214 itself proves no corrected Definition-3.20 clause or representative
+membership.  In particular, the component/cluster and C-skeleton fields,
+O-auxiliary and bottom initial-link forests, and intermediate particle caps
+remain open.  Consequently it proves no equation (5.88), equation (5.89),
+Proposition 7.2, rate, or Theorem 1.

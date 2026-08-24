@@ -13357,3 +13357,59 @@ sixteen explicit declarations in their two source orders with closure
 contained in `[propext, Classical.choice, Quot.sound]`.  Full staged
 verification passes at
 9572/916/917/DAG 916-1923/6771/8924/English 16/links 16-11.
+
+## CYCLE 214 freeze: crossing/root carriers and conditional root-label fiber
+
+Freeze `equation588PieceLineToCandidateRaw_crosses_iff_isRoot` as the exact
+pointwise equivalence between `LineCrossesAt` for the explicitly encoded
+source line at `equation588CandidatePieceLayer piece` and that source line's
+`LayerData.IsRootLine` predicate.  A later occurrence must recover an actual
+adjacent-interface root; no line count or aggregate identity may replace this
+argument.
+
+Freeze `equation588RootLineEquivCandidateLinesCrossingAt` as an explicit
+`Equiv.ofBijective` from the source-piece `RootLine` carrier to the candidate
+`linesCrossingAt` subtype.  Freeze
+`equation588CandidateTerminalCrossingEquivRootLines` as the explicit subtype
+equivalence induced by the exact terminal crossing/root finset equality, and
+freeze `equation588TerminalRootLineEquivCandidateRootLines` as their explicit
+composition.  None of these carriers may be identified by definitional
+equality.
+
+Freeze the terminal label theorem and both root-label-set conclusions with the
+premise exactly
+
+```text
+hkernel : Equation588InheritedLabelKernelExact sequence
+```
+
+and the final equality exactly `rootLabelSet = H`.  The proof must transport
+individual roots through
+`equation588TerminalRootLineEquivCandidateRootLines` and use the terminal
+piece's exact prescribed root-label set.  Equal counts, label-surjectivity
+without the carrier bridge, or an unstated freshening identification are not
+acceptable substitutes.
+
+The explicit negative freeze is:
+
+- no inherited-label kernel for an arbitrary unfreshened sequence;
+- no component, cluster, C-skeleton, O-auxiliary, bottom initial-link-forest,
+  or intermediate particle-cap field;
+- no corrected Definition-3.20 representative membership or equation (5.88);
+- no equation (5.89), fixed-root enumeration, Proposition 3.25,
+  Proposition 5.18, Proposition 7.2, rate, or Theorem 1.
+
+Freeze the production bytes as:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateCrossingRootEquiv.lean
+  8109bd1994ba827c107e4eeffa776cbea8b8d00106299a838b4bc30089ee2285
+  491 lines / 22875 bytes / imports 2 / public 18 / private 0
+```
+
+The clean verified predecessor is
+`b89ac16bd913d98265d6ab5f18f681047d894a9f`.  Strict final-byte compilation
+and the forbidden scan pass.  Exact public registration and axiom audit:
+eighteen explicit declarations in source order with closure contained in
+`[propext, Classical.choice, Quot.sound]`.  Full staged verification passes at
+9573/917/918/DAG 917-1925/6789/8942/English 16/links 16-11.
