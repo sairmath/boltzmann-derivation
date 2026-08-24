@@ -3977,3 +3977,48 @@ carriers before adding labels or claiming equation (5.88).
 CYCLE 209 itself proves no bundled molecule, corrected Definition-3.20
 representative, equation (5.88) or (5.89), Proposition 7.2, rate, or Theorem
 1.
+
+## 43. CYCLE 210: candidate MoleculeData.WellFormed is complete
+
+The clean verified predecessor is `c6c4551`.  CYCLE 210 adds one production
+module and bundles the candidate incidence, layers, and links into
+`equation588CandidateMoleculeData`.
+
+The three projection theorems are all definitional naming laws.  In
+particular, `layers` and `links` are indexed by exactly
+`equation588CandidateRawIncidence sequence`; no incidence isomorphism or cast
+is hidden in the bundle.
+
+The final endpoint is:
+
+```text
+equation588CandidateMoleculeData_wellFormed
+```
+
+It populates exactly the six fields of `MoleculeData.WellFormed` using the
+existing candidate line-path, top-valence, bottom-valence, parent-acyclicity,
+layer, and initial-link certificates.  No new assumption, label, count, or
+aggregate identity appears.
+
+Freeze the source:
+
+```text
+Equation588CandidateMoleculeData.lean
+  952231421107fdd463a4ae5df97630f6ccacff4fa70a6aef8ea4b8592c45c23f
+  77 lines / 2962 bytes / imports 2 / public 5 / private 0
+```
+
+All five declarations are registered exactly once in source order and audited
+within `[propext, Classical.choice, Quot.sound]`.  The final ten-gate metrics
+are 9568/912/913/DAG 912-1917/6743/8896, English 16, links 16-11.  No push.
+
+The next strongest nonblocked milestone is a conditional candidate
+`LabeledMolecule`.  Require `Equation588InheritedLabelKernelExact sequence`
+explicitly, compose the inverse raw-line equivalence with
+`equation588PushoutLineLabelEmbedding`, and package that labeling with the new
+molecule-data certificate.  Afterward use coherent freshening to discharge
+the inherited kernel from the separate exact required-label kernel.
+
+CYCLE 210 itself proves no `LabeledMolecule`, corrected Definition-3.20
+representative, equation (5.88) or (5.89), Proposition 7.2, rate, or Theorem
+1.
