@@ -9362,3 +9362,29 @@ replacement, no empty-run compression, and no lifespan reconstruction.
 They do not prove equation (5.88), construct a corrected Definition-3.20
 representative, close the Proposition-3.25 (`Prop325`) formula or estimate,
 prove Proposition 5.18 or Proposition 7.2, or establish Theorem 1.
+
+### CYCLE 196: the empty-line branch hidden by the equation-(5.88) prose merge
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.1's empty end convention, printed pp. 25--26; Definition 5.7(3), printed p. 41 | `Boltzmann.HardSphere.equation588RootedEmptyLineMolecule_isExactFRepresentativeAtRoot`, `Boltzmann.HardSphere.equation588_exists_exactFRepresentativeAtRoot_with_empty_root_top` | Constructs the exact one-line, one-empty-end, atom-free regular representative under `1 < Lambda`.  The component contains its root, its one deleted cluster has particle number one and recollision number zero, and its cluster graph is a forest.  Definition 5.7 therefore does not imply that a root top end is nonempty. |
+| Definition 5.14 and Remark 5.15, printed pp. 48--49; equation (5.87), printed p. 57 | `Boltzmann.HardSphere.equation588RootedEmptyLineExactSequence`, `Boltzmann.HardSphere.equation588_exists_exactSequence_interface_with_both_ends_empty`, `Boltzmann.HardSphere.equation588_exists_exactSequence_interface_not_endpointsNonempty` | Packages the rooted empty line as a complete exact representative sequence.  With at least two pieces it has an actual adjacent interface whose lower top and upper bottom ends are both empty.  This is a formal nonimplication for the current gluing premise, not a counterexample to the asserted summation identity. |
+| Definition 3.1 line paths and atomic incidences, printed pp. 25--26; the merge paragraph before equation (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588_formsEmptyParticleLinePath_iff_atomFree`, `Boltzmann.HardSphere.equation588Interface_endpointsNonempty_iff_atomBearing` | An exact line is the one-edge empty alternative exactly when it carries no atom.  The two-source-port eligibility predicate is exactly equivalent to both dependent owner lines carrying atoms; no aggregate atom or port count is used to infer either pointwise fact. |
+| Repeated adjacent interfaces in the same merge paragraph | `Boltzmann.HardSphere.Equation588AtomFreeRunStep`, `Boltzmann.HardSphere.equation588AtomFreeInterfaceRun_all_ineligible` | A run step includes the explicit equality between the incoming and outgoing tagged source edges.  Every interface occurrence in a nontrivial coherent atom-free run is ineligible for the naive one-bond-per-interface construction. |
+| The adjacent-interface identification used to build the prospective multi-layer particle lines, printed pp. 57--58 | `Boltzmann.HardSphere.equation588PushoutLineOccurrenceEquivIndex`, `Boltzmann.HardSphere.equation588PushoutLineOccurrenceIndex_ordConnected`, `Boltzmann.HardSphere.equation588PushoutLine_exists_interface_at_cut` | Within one exact pushout class, a tagged occurrence is explicitly equivalent to its piece index, the occupied indices are order-connected, and each crossed cut has a literal interface occurrence.  Only the exact generated interface relation is used; equal natural labels in unrelated components remain distinct. |
+| Compressing the empty-line cases required before the prose instruction can become Definition-3.1 incidence data | `Boltzmann.HardSphere.Equation588MaximalEmptyRunCompression`, `Boltzmann.HardSphere.equation588MaximalEmptyRunCompressionPortEquiv`, `Boltzmann.HardSphere.Equation588AllEmptyPushoutLine`, `Boltzmann.HardSphere.equation588AllEmptyCompressedEndEquiv` | A nonempty-to-nonempty maximal gap retains exactly its two oriented boundary source ports through an explicit dependent equivalence.  A pure all-empty pushout line retains one literal empty source end through a singleton equivalence.  These are local carrier presentations, not a global edge partition or a merged incidence. |
+| The ordinary all-nonempty special case of the same merge | `Boltzmann.HardSphere.Equation588AllInterfaceEndpointsNonempty`, `Boltzmann.HardSphere.equation588MatchedEndRoleSource_injective`, `Boltzmann.HardSphere.equation588CandidatePortEdge`, `Boltzmann.HardSphere.equation588TaggedAtomEquivIdentity`, `Boltzmann.HardSphere.equation588TaggedPortEquivIdentity`, `Boltzmann.HardSphere.equation588TaggedLinkEquivIdentity` | Under the explicit global nonemptiness hypothesis, roles have distinct source edges, matched source ports have a unique role representation, and every source port redirects exactly to an interface slot or retained source edge.  Atom, port, and link implementations are bridged to canonical identities.  The hypothesis is not derived from equation (5.87), and candidate slots still have no edge form. |
+
+Freeze the four source owners in table order at SHA-256 values
+`a5d42748764c0385048483f8e2e01db86b41697dda1bd4a947f59ea116f48ea4`,
+`fca42f525ad2e8d1244df8c6c4c3e0e7f8534e0d955d7e5a29245b9486458d9a`,
+`715a2caba8acb136d420e4075547f94c92b06834453f9e6e06abb0687287a618`,
+and `67dd108a41b05bdbddf22f14a0cfa86151c520f3cdece121a290d7c437ccb9e2`.
+The exact 124-declaration audit stays within
+`[propext, Classical.choice, Quot.sound]`, with verified totals
+9529/873/874/DAG 873-1848/6182/8335/English 16/links 16-11.
+
+No global maximal-gap partition, replacement edge form, merged
+`RawIncidence`, molecule well-formedness, equation (5.88), corrected
+Definition-3.20 representative, Proposition 3.25, Proposition 5.18,
+Proposition 7.2, rate, or Theorem 1 follows from these boundary results.

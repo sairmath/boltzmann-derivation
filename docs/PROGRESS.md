@@ -24704,3 +24704,111 @@ documentation links 16 files/11 local links.
 Next frontier: design an exact empty-run compression or another source-faithful
 replacement construction, then add edge forms and global port/atom maps before
 attempting `RawIncidence`, layer/lifespan reconstruction, or equation (5.88).
+
+## 2026-08-23 - CYCLE 196: exact empty-root nonimplication and compression boundary
+
+### Definition-5.7 nonimplication witness
+
+The current equation-(5.87) sequence does not imply that the endpoints used
+by the prose merge before equation (5.88) are nonempty.  The smallest witness
+is now formalized rather than left as a paper/API observation.  It has one
+particle line, one empty end, no atoms, ports, or initial links, a singleton
+literal root label set, and one exact complete component.  Under the sharp
+component-cap condition `1 < Lambda`, it is an exact regular Definition-5.7
+representative: every component contains the unique root, every deleted
+cluster has particle number one and recollision number zero, the component
+cluster count is one, and the deleted-cluster graph is a forest.
+
+The same molecule gives a constant singleton-root
+`Equation587ExactRegularRepresentativeSequence` whenever the strict cap holds
+at every selected positive layer.  If there are at least two pieces, the
+sequence has a literal adjacent interface whose lower top end and upper
+bottom end are both `emptyEnd`.  Consequently the sequence fields do not
+imply `Equation588InterfaceEndpointsNonempty`.  This is a precise missing
+premise or missing empty-line branch in the implementation of the merge; it
+is not stated as a counterexample to equation (5.88), Proposition 5.18, or
+the main theorem.
+
+### Atom-bearing and finite empty-run boundaries
+
+For any exact oriented particle-line path, the one-edge empty alternative is
+equivalent to the absence of an atom on that line.  The same equivalence is
+proved from either certified endpoint.  At an adjacent equation-(5.88)
+occurrence, the lower and upper owner lines are kept in their dependent piece
+carriers, with explicit owner equalities to the root line and the adjacent
+interface image.  Per-interface bond eligibility is exactly equivalent to
+both owner lines being atom-bearing.  A coherent atom-free middle step keeps
+an explicit equality between the two tagged source edges; every occurrence
+of a nontrivial finite run of such steps is ineligible for the naive
+one-bond-per-interface construction.
+
+Inside one exact tagged-line pushout component, a raw line occurrence is
+explicitly equivalent to its occupied piece index.  The occurrence-index set
+is order-connected, proved by an intermediate-value theorem for the exact
+`EqvGen` path; arbitrary equality of natural labels is never a generator.
+Every adjacent cut crossed by the component has a literal interface
+occurrence with the same pushout owner.
+
+`Equation588MaximalEmptyRunCompression` records two strictly ordered,
+nonempty endpoint occurrences with every strict intermediate occurrence
+empty.  It retains the unique lower top-side and upper bottom-side source
+ports, proves their source-edge and side laws, proves the two ports distinct,
+and gives an explicit equivalence between the two role tags and the dependent
+tagged source-port carrier.  The pure all-empty component branch instead
+chooses one literal source occurrence through `Quotient.out`, proves that its
+edge is empty and has no ports, and gives an explicit `PUnit` equivalence to
+the singleton retained-end carrier.  These are local compression carriers;
+no global maximal-gap partition or merged edge carrier is claimed.
+
+### Conditional all-nonempty port redirection
+
+The independent positive branch keeps
+`Equation588AllInterfaceEndpointsNonempty sequence` as an explicit global
+hypothesis.  Under it, the matched-role source-edge map is injective, the
+chosen role-port map is injective, and every tagged port over a matched source
+edge is exactly the selected port of one unique role.  The total candidate
+port-edge map sends matched ports to their precise interface replacement slot
+and unmatched ports to their exact retained tagged source edge.  Tagged atom,
+port, and link carriers, together with `portAtom`, have explicit equivalences
+to the canonical finite `Identity` carriers.  Candidate slots still have no
+edge form, so this module deliberately stops before constructing a
+`RawIncidence`.
+
+### Exact scope, freeze, and verification
+
+These modules do not construct a global partition of mixed empty runs, an
+actual replacement-edge carrier, edge forms, a merged `RawIncidence`, bond
+orientation, line paths, lifespan or layer data, initial-link endpoints, a
+well-formed merged molecule, equation (5.88), or a corrected Definition-3.20
+representative.  They do not establish a global equation (5.89), fixed-root
+finiteness or enumeration, an integral realization, complete Proposition
+3.25, Proposition 5.18, Proposition 7.2, a rate, or Theorem 1.
+
+The clean verified predecessor is
+`85e5df5b598b455ec260d0a9afba43086e03711e`.  Freeze the four production
+owners in registry order as follows:
+
+- `Equation588AllEligiblePortRedirection.lean`: SHA-256
+  `67dd108a41b05bdbddf22f14a0cfa86151c520f3cdece121a290d7c437ccb9e2`,
+  617 lines, 28890 bytes, one direct import, thirty public declarations, no
+  private declaration;
+- `Equation588AtomFreeRunBoundary.lean`: SHA-256
+  `fca42f525ad2e8d1244df8c6c4c3e0e7f8534e0d955d7e5a29245b9486458d9a`,
+  465 lines, 21272 bytes, one direct import, twenty-one public declarations,
+  no private declaration;
+- `Equation588Definition57RootEmptyNonimplication.lean`: SHA-256
+  `a5d42748764c0385048483f8e2e01db86b41697dda1bd4a947f59ea116f48ea4`,
+  357 lines, 15605 bytes, two direct imports, twenty-four public declarations,
+  no private declaration; and
+- `Equation588EmptyRunCompressionBoundary.lean`: SHA-256
+  `715a2caba8acb136d420e4075547f94c92b06834453f9e6e06abb0687287a618`,
+  916 lines, 44176 bytes, two direct imports, forty-nine public declarations,
+  no private declaration.
+
+Strict final-byte compilation and exact 124-declaration registration pass.
+Every public declaration remains within the permitted axiom set
+`[propext, Classical.choice, Quot.sound]`; no project axiom is used.  The
+full ten-gate verification metrics are 9529 build jobs, 873 umbrella modules,
+874 trust-audited Lean files, an 873-module/1848-edge internal DAG, 6182
+audited declarations, 8335 blueprint declarations, English 16, and
+documentation links 16 files/11 local links.
