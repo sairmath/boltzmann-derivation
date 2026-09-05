@@ -7,14 +7,14 @@ audit trail.
 
 ## Current operational frontier (2026-09-05)
 
-CYCLE 227 constructs actual same-layer source subtraversals with complete
-atom/edge membership iff, both boundary owners, original order and nodup.
-Four explicit finite carrier Equivs now construct actual RawIncidence
-with all stored-field laws; initial linkCount remains a supplied parameter.
-See Section 60 and the CYCLE-227 entry in `PROGRESS.md`.
-Target end forms and full cut paths/MoleculeData, reverse coverage,
-source-class descent, finite enumeration, and full (5.88) remain open.
-The previous verified commit is `1e580a3`.
+CYCLE 228 proves actual raw arity and bond-orientation certificates,
+exact incidence/serial/parent naming iffs, and genuine target traversals
+with complete target edge fibers and exact atom fibers. Induced-empty
+lines have exact singleton edge and both end fibers; linkCount is supplied.
+See Section 61 and the CYCLE-228 entry in `PROGRESS.md`.
+Nonempty target end forms, global line-path certificates, cut MoleculeData,
+reverse coverage, source-class descent, finite fibers, and (5.88) remain open.
+The previous verified commit is `7261ab3`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
 workflow. The exact forward constructor is proved under the displayed
@@ -5100,3 +5100,76 @@ opaque hypotheses. General source-class descent, arbitrary-source
 required kernels, full reverse coverage, finite root fibers, complete
 (5.71)/(5.88), singleton summation resolution, Proposition 7.2, and
 Theorem 1 remain open. No unconditional qualifying existence or push.
+
+## 61. CYCLE 228: actual raw certificates, full target traversals, and empty end fibers
+
+Verified predecessor: `7261ab3`. ArityWellFormed and
+BondOrientationWellFormed now hold for the ACTUAL finite-named
+layerCutRawIncidence. Actual relation bridges construct target
+traversals with full owned-edge fibers; induced-empty end fibers close.
+
+1. LayerCutRawArity: complete decoded raw-edge and atom-side port Equivs,
+   then all five actual arity fields, including both free/fixed ends.
+2. LayerCutRawBondOrientation: complete raw edge-SIDE fiber Equiv,
+   exact one-port-per-side laws, and both actual orientation fields.
+3. LayerCutRawRelations: full actual incidence/owner/serial/ParentVia
+   naming iffs; internal-bond form iff and pointwise all-ports retention.
+4. LineTraversalTransport: actual constructor transport, exact mapped
+   lists, and nodup from only listed-domain InjOn.
+5. LayerCutNamingExtensions: total extensions agree with fixed naming
+   on the whole retained domains. Actual port witnesses prove no
+   recorded atom or edge ever uses an outside fallback.
+6. LayerCutRawTraversal: all generic local relation premises are proved
+   for the actual target raw incidence; exact lists and nodup follow.
+7. LayerCutRawTraversalCoverage: arbitrary actual layer-bearing line,
+   genuine target traversal, entire target edgesOfLine equality,
+   exact encoded atom iff, and both nodup properties. Fallbacks are
+   internally derived; synthetic same-owner slots are explicitly excluded.
+8. LayerCutRawEmptyLines: actual induced-empty slot is the WHOLE owned
+   edge fiber and BOTH entire end fibers, with actual emptyEnd form.
+
+```text
+Boltzmann/Molecule/LayerCutRawArity.lean
+  7e97d81a0d23d0195bdfbed16cc65eb6e53f8083dcb8c098910e6b613f10be04
+  173 lines / 9862 bytes / imports 1 / public 12 / private 0
+Boltzmann/Molecule/LayerCutRawBondOrientation.lean
+  fd67fa48ead8803e4960ffa1cc0981e3157b7029c19aa8d394efac572250a735
+  103 lines / 5571 bytes / imports 1 / public 6 / private 0
+Boltzmann/Molecule/LayerCutRawRelations.lean
+  71304483c7dc7f17a95b321cbb636d451c667da06b79e109987f07add91dbcfb
+  167 lines / 8809 bytes / imports 1 / public 6 / private 0
+Boltzmann/Molecule/LineTraversalTransport.lean
+  dbe4801eeb6a07cb4bf5ea4b0058171c7093cc32520570596835cce24f193a6c
+  130 lines / 6245 bytes / imports 1 / public 5 / private 0
+Boltzmann/Molecule/LayerCutNamingExtensions.lean
+  621f2c7f0e6738c93ddc150499edbd97a975c33f0beb592c9612a3e426b53d48
+  102 lines / 5211 bytes / imports 2 / public 7 / private 0
+Boltzmann/Molecule/LayerCutRawTraversal.lean
+  a6b52ef1d6ac3961ae7acc97b7bed4c418db100dccd292a36ca9d22e999d8726
+  98 lines / 5618 bytes / imports 3 / public 1 / private 0
+Boltzmann/Molecule/LayerCutRawTraversalCoverage.lean
+  16a70f58914cd082a5398ccc573d9dc87b87ea6542df46030091225948da693a
+  100 lines / 5317 bytes / imports 2 / public 1 / private 0
+Boltzmann/Molecule/LayerCutRawEmptyLines.lean
+  23d98d4e847ded33a465dae0c15236bfdafeb44ef27c6acd7745b9b861e6822b
+  121 lines / 5875 bytes / imports 1 / public 6 / private 0
+```
+
+Eight final sources contain 994 lines / 52508 bytes / 12 imports / 44 public /
+0 private declarations.
+All eight final sources, umbrella, and public audit pass strict trust-zero
+compilation. All 44 public registrations and eight imports occur once.
+Full staged ten-gate evidence, complete paper reads/Figure 11, explicit
+target-record elaboration repair, and independent source/ledger audits
+are in CYCLE-228 progress. Supplied linkCount remains arbitrary.
+
+NEXT: actual nonempty target boundary end forms and unique end fibers,
+then global LineEndWellFormed/LinePathWellFormed using the complete
+target walks and empty branch now proved. Parent acyclicity, actual
+layer/link data, temporal cut MoleculeData, single-layer regularity,
+and arbitrary-target reassembly remain. Full target edge coverage does
+not itself prove nonempty boundary end forms.
+General source-class descent, arbitrary-source required kernels, reverse
+coverage, finite root fibers, full (5.71)/(5.88), singleton summation
+resolution, Proposition 7.2, and Theorem 1 remain open.
+No unconditional qualifying existence or push.

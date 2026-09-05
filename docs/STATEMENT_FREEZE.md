@@ -14228,3 +14228,80 @@ single-layer regularity, full reverse coverage, arbitrary-source kernels,
 general source-class descent, finite root fibers, unconditional qualifying
 existence, full (5.71)/(5.88), singleton summation resolution, Proposition
 7.2, and Theorem 1 are not claimed.
+
+## 2026-09-05 - CYCLE 228: actual raw certificates and full target traversal fibers
+
+Locked arXiv:2408.07818v3 SHA256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Source: complete pages 25--27 (Definition 3.1), 31--32 (actual layer
+occurrence), 40--42 (Definition 5.7), 57--58 (merge before (5.88),
+Figure 11), and 67--68 (ordinary Definition 8.1(3) retained forms).
+
+Frozen raw structure: all five ArityWellFormed and both
+BondOrientationWellFormed fields hold for the EXISTING finitely named
+raw incidence. COMPLETE explicit port-fiber Equivs precede every
+pointwise cardinality transfer; orientation never follows from total2.
+
+Frozen relations: actual port witnesses preserve and reflect side
+incidence. Actual owner naming injectivity preserves line identities.
+SerialAt and ParentVia naming iffs retain actual atoms and original
+edges. Full induced-bond specification and original side-port uniqueness
+prove all-ports retention when both original bond endpoints are retained.
+
+Frozen walks: original constructors produce actual target LineTraversal,
+with exact mapped original lists. Generic local relation premises are
+fully discharged in the concrete consumer. Total naming extensions
+are equal to the fixed Equivs and injective on the whole retained
+domains; actual recorded port witnesses exclude outside fallback use.
+
+Frozen coverage: source WellFormed plus actual layer intersection
+constructs a target walk with BOTH nodup and its ENTIRE target edge
+ownership fiber. Exact encoded-atom membership iff preserves original
+AtomOnLine. No fallback, complete target fiber, target path, or
+relation-preservation hypothesis occurs in the final arbitrary-line API.
+Every target sum edge is decoded; same-owner synthetic empty slots
+are excluded by the actual layer-atom witness.
+
+Frozen empty branch: any supplied actual induced-empty line has exactly
+its own named empty slot as its whole edge fiber AND each of its whole
+bottom/top end fibers. Actual empty form supplies both end conventions.
+This is not a global end-certificate or an existence assertion.
+Raw linkCount remains arbitrary; actual link endpoints and layer data
+are still absent. No paper normalization or quantifier changes.
+
+```text
+Boltzmann/Molecule/LayerCutRawArity.lean
+  7e97d81a0d23d0195bdfbed16cc65eb6e53f8083dcb8c098910e6b613f10be04
+  173 lines / 9862 bytes / imports 1 / public 12 / private 0
+Boltzmann/Molecule/LayerCutRawBondOrientation.lean
+  fd67fa48ead8803e4960ffa1cc0981e3157b7029c19aa8d394efac572250a735
+  103 lines / 5571 bytes / imports 1 / public 6 / private 0
+Boltzmann/Molecule/LayerCutRawRelations.lean
+  71304483c7dc7f17a95b321cbb636d451c667da06b79e109987f07add91dbcfb
+  167 lines / 8809 bytes / imports 1 / public 6 / private 0
+Boltzmann/Molecule/LineTraversalTransport.lean
+  dbe4801eeb6a07cb4bf5ea4b0058171c7093cc32520570596835cce24f193a6c
+  130 lines / 6245 bytes / imports 1 / public 5 / private 0
+Boltzmann/Molecule/LayerCutNamingExtensions.lean
+  621f2c7f0e6738c93ddc150499edbd97a975c33f0beb592c9612a3e426b53d48
+  102 lines / 5211 bytes / imports 2 / public 7 / private 0
+Boltzmann/Molecule/LayerCutRawTraversal.lean
+  a6b52ef1d6ac3961ae7acc97b7bed4c418db100dccd292a36ca9d22e999d8726
+  98 lines / 5618 bytes / imports 3 / public 1 / private 0
+Boltzmann/Molecule/LayerCutRawTraversalCoverage.lean
+  16a70f58914cd082a5398ccc573d9dc87b87ea6542df46030091225948da693a
+  100 lines / 5317 bytes / imports 2 / public 1 / private 0
+Boltzmann/Molecule/LayerCutRawEmptyLines.lean
+  23d98d4e847ded33a465dae0c15236bfdafeb44ef27c6acd7745b9b861e6822b
+  121 lines / 5875 bytes / imports 1 / public 6 / private 0
+```
+
+Eight final sources contain 994 lines / 52508 bytes / 12 imports / 44 public /
+0 private declarations.
+All eight strict source checks pass; 44 exact public registrations.
+Predecessor `7261ab3`; full gates and independent audits are in CYCLE-228
+progress. No nonempty boundary end forms, global line-end/path certificate,
+full cut MoleculeData, single-layer regularity, reverse coverage,
+arbitrary-source kernels, general class descent, finite root fibers,
+unconditional qualifying existence, full (5.71)/(5.88), singleton
+summation resolution, Proposition 7.2, or Theorem 1 is claimed.

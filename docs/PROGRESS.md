@@ -27572,3 +27572,146 @@ the singleton/no-isolated summation issue, Proposition 7.2, and Theorem 1
 remain open. The CYCLE-224 coherent-source interface remains relevant.
 No unconditional qualifying representative existence is asserted.
 No push.
+
+## 2026-09-05 - CYCLE 228: actual raw incidence certificates and complete target traversal fibers
+
+CYCLE 228 constructs the actual finite-named raw incidence's complete
+arity and bond-orientation certificates. It preserves and reflects the
+actual local incidences, seriality, and parent bonds. Genuine traversals
+are then built in this SAME target raw incidence, with complete target
+edge fibers and exact encoded atom fibers for all layer-bearing lines.
+For each actual induced-empty line, the entire edge, bottom-end, and
+top-end fibers are the same exact named singleton.
+
+LayerCutRawArity first proves full raw-edge-port and atom-side-port
+fiber Equivs through the fixed port decoder. Only then does it transport
+the pointwise literal cardinalities and construct ALL FIVE actual
+ArityWellFormed clauses: bond 2, either free or fixed nonempty end 1,
+empty end 0, and each atom's top and bottom port counts 2.
+LayerCutRawBondOrientation separately identifies COMPLETE raw edge-side
+fibers with their literal counterparts and constructs BOTH actual
+BondOrientationWellFormed fields. Each side's one-port law comes from
+the same original bond's side fiber, never from splitting total arity 2.
+
+LayerCutRawRelations preserves and reflects EdgeAtAtomOnSide through
+actual port witnesses. Owner equality uses injectivity of actual line
+naming, not equality of external labels. SerialAt retains both local
+sides and those actual owners. The induced form is bond iff the original
+edge satisfies the complete internal-bond specification. If both actual
+endpoints of an original ParentVia bond lie in this layer, EVERY original
+port is retained, using its own side and original same-edge side-port
+uniqueness. This proves the full actual ParentVia naming iff.
+
+LineTraversalTransport uses original finish/step constructors to produce
+an actual target walk. Its generic serial and parent preservation
+premises are localized to the original recorded transitions, edges,
+and endpoint atoms. The full target atom and edge lists are exactly
+List.map of the originals, preserving order and both indexed boundaries.
+Nodup needs only injectivity on the actual listed carriers.
+
+LayerCutNamingExtensions makes the exact finite atom/retained-edge
+naming total using supplied ACTUAL retained fallback values. It proves
+exact agreement with the fixed carrier Equivs and injectivity on the
+WHOLE retained domains. Outside identifications are never used in a
+recorded walk: actual transition-port witnesses first prove that EVERY
+recorded edge meets the layer when every recorded atom lies there.
+
+LayerCutRawTraversal discharges ALL generic relation-preservation
+premises with the actual naming iffs. Thus its final constructor has
+no target relation-preservation or target-WF assumption. Exact mapped
+lists and both nodup certificates hold in the actual layerCutRawIncidence.
+The implementation's target RawIncidence is specified explicitly at
+each generic application: atom and edge tags/counts alone cannot infer
+the whole record. A scoped elaboration budget changes no statement,
+premise, kernel rule, or trust setting.
+
+LayerCutRawTraversalCoverage derives its retained fallbacks internally
+from the actual source start atom and incoming edge. Its final theorem
+takes only source WellFormed, physical layer, supplied raw link count,
+an actual ExactLayerLine, and a real layer-atom intersection witness.
+It constructs an actual target traversal whose edge finset is EXACTLY
+the entire target edgesOfLine fiber, with both nodup properties.
+An encoded layer atom occurs iff its original atom lies on this actual
+original line. The reverse edge proof decodes the ENTIRE target sum
+carrier: retained edges use original owner-and-incidence exhaustion;
+synthetic empty slots of that owner contradict the real atom witness.
+
+LayerCutRawEmptyLines handles precisely the complementary actual
+induced-empty carrier. Decoding every named raw edge gives the WHOLE
+owned-edge singleton. Its actual form is emptyEnd, so the SAME slot is
+both a bottom and a top end by the original convention. BOTH complete
+end fibers are that exact singleton, not merely sets of cardinality one.
+No existence of an induced-empty line is asserted.
+
+Complete locked-paper pages 25--27, 31--32, 40--42, 57--58, and 67--68
+were read with surrounding prose; Figure 11 was visually reinspected.
+The locked PDF SHA256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Initial linkCount stays a supplied natural number: no universal zero-link
+condition, link endpoints, or first-piece link erasure is introduced.
+The ordinary Definition 8.1(3) retained-form rule is not confused with
+Definition 8.3 asymmetric cutting. No paper carrier, quantifier dependency,
+measure, BG/input factor, normalization, error, or conclusion changes.
+
+```text
+Boltzmann/Molecule/LayerCutRawArity.lean
+  7e97d81a0d23d0195bdfbed16cc65eb6e53f8083dcb8c098910e6b613f10be04
+  173 lines / 9862 bytes / imports 1 / public 12 / private 0
+Boltzmann/Molecule/LayerCutRawBondOrientation.lean
+  fd67fa48ead8803e4960ffa1cc0981e3157b7029c19aa8d394efac572250a735
+  103 lines / 5571 bytes / imports 1 / public 6 / private 0
+Boltzmann/Molecule/LayerCutRawRelations.lean
+  71304483c7dc7f17a95b321cbb636d451c667da06b79e109987f07add91dbcfb
+  167 lines / 8809 bytes / imports 1 / public 6 / private 0
+Boltzmann/Molecule/LineTraversalTransport.lean
+  dbe4801eeb6a07cb4bf5ea4b0058171c7093cc32520570596835cce24f193a6c
+  130 lines / 6245 bytes / imports 1 / public 5 / private 0
+Boltzmann/Molecule/LayerCutNamingExtensions.lean
+  621f2c7f0e6738c93ddc150499edbd97a975c33f0beb592c9612a3e426b53d48
+  102 lines / 5211 bytes / imports 2 / public 7 / private 0
+Boltzmann/Molecule/LayerCutRawTraversal.lean
+  a6b52ef1d6ac3961ae7acc97b7bed4c418db100dccd292a36ca9d22e999d8726
+  98 lines / 5618 bytes / imports 3 / public 1 / private 0
+Boltzmann/Molecule/LayerCutRawTraversalCoverage.lean
+  16a70f58914cd082a5398ccc573d9dc87b87ea6542df46030091225948da693a
+  100 lines / 5317 bytes / imports 2 / public 1 / private 0
+Boltzmann/Molecule/LayerCutRawEmptyLines.lean
+  23d98d4e847ded33a465dae0c15236bfdafeb44ef27c6acd7745b9b861e6822b
+  121 lines / 5875 bytes / imports 1 / public 6 / private 0
+```
+
+Verified predecessor: `7261ab34439111e7246e0b9e8de8e200a1e4ddb6`.
+Eight final sources contain 994 lines / 52508 bytes / 12 imports / 44 public /
+0 private declarations.
+All eight ignored prototypes passed strict compilation before promotion.
+Every final source, the umbrella, and the public audit pass
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+All 44 explicit public declarations occur exactly once in source order
+in both ledgers, including attributed declarations; eight imports occur once.
+Strict logs: `tmp/c228-umbrella-strict.log` and
+`tmp/c228-axioms-strict.log`. The stable staged
+`tmp/c228-verify.log` passes all ten gates:
+9644 build jobs, 988 umbrella modules, 989 trust-scanned Lean files,
+988-module/2071-edge DAG, 7406 audited public declarations, 9559 blueprint
+declarations, English 16, and documentation links 16 files/11 local links.
+Only `[propext, Classical.choice, Quot.sound]` are used. Gate 9 skips
+the absent Examples target; it is not reported as compiled.
+Complete independent semantic audits cover all eight modules, including
+concrete consumers and all target-edge branches. Final normalized sources,
+hashes, exact registrations, and the four latest ledgers are independently
+audited. Elaboration repairs preserve all statements and premises.
+
+NEXT: establish the nonempty target boundaries' actual end forms and
+their unique bottom/top end fibers. Combine them with the now actual
+full target traversals and proved empty branch to construct global
+LineEndWellFormed and LinePathWellFormed. Parent acyclicity, actual
+layer/link data, full temporal cut MoleculeData, exact single-layer
+regularity, and arbitrary-target reassembly remain.
+
+The complete target walk and edge fiber are stronger than ambient
+source restriction, but the nonempty boundary end forms are NOT yet
+proved. No global FormsOrientedLinePath or complete cut-WF claim is made.
+General source-class descent, arbitrary-source required kernels, full
+reverse coverage, finite root fibers, complete (5.71)/(5.88), singleton
+summation resolution, Proposition 7.2, and Theorem 1 remain open.
+No unconditional qualifying representative existence is asserted. No push.
