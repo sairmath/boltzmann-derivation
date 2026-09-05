@@ -10462,3 +10462,71 @@ reverse coverage, general source-class descent, arbitrary-source kernels,
 finite root fibers, complete (5.71)/(5.88), singleton summation resolution,
 Proposition 7.2, and Theorem 1 remain open. No unconditional qualifying
 representative existence is asserted.
+
+## 2026-09-05 - CYCLE 228: exact raw incidence and target-path bridges
+
+Definition 3.1, actual layer occurrence, and the merge before (5.88)
+have the following further exact implementation bridges.
+
+- `Boltzmann/Molecule/LayerCutRawArity.lean`: complete raw edge and
+  atom-side fiber Equivs, all five actual arity clauses.
+- `Boltzmann/Molecule/LayerCutRawBondOrientation.lean`: complete raw
+  edge-side fiber Equiv, actual side-specific laws and orientation.
+- `Boltzmann/Molecule/LayerCutRawRelations.lean`: actual incidence,
+  owner equality, seriality and ParentVia naming iffs, including
+  exact induced-bond identification and all-ports retention.
+- `Boltzmann/Molecule/LineTraversalTransport.lean`: genuine constructor
+  transport, exact lists, and listed-domain-only nodup transport.
+- `Boltzmann/Molecule/LayerCutNamingExtensions.lean`: exact naming
+  extensions, retained-domain InjOn, and actual walk-port retention.
+- `Boltzmann/Molecule/LayerCutRawTraversal.lean`: concrete target walks
+  with all local relation-preservation obligations discharged.
+- `Boltzmann/Molecule/LayerCutRawTraversalCoverage.lean`: arbitrary
+  layer-bearing line target walks with full target owned-edge fiber,
+  exact encoded atom iff, order, and both nodup properties.
+- `Boltzmann/Molecule/LayerCutRawEmptyLines.lean`: complete induced-empty
+  edge and both end fibers equal the actual named singleton.
+
+Complete pages 25--27, 31--32, 40--42, 57--58, and 67--68 were read;
+Figure 11 was inspected and the locked hash is unchanged.
+Definition 8.1(3) forms are not Definition 8.3 asymmetric surgery.
+Initial links are not silently erased; linkCount stays supplied.
+No paper carrier, dependency, measure, or normalization changes.
+
+```text
+Boltzmann/Molecule/LayerCutRawArity.lean
+  7e97d81a0d23d0195bdfbed16cc65eb6e53f8083dcb8c098910e6b613f10be04
+  173 lines / 9862 bytes / imports 1 / public 12 / private 0
+Boltzmann/Molecule/LayerCutRawBondOrientation.lean
+  fd67fa48ead8803e4960ffa1cc0981e3157b7029c19aa8d394efac572250a735
+  103 lines / 5571 bytes / imports 1 / public 6 / private 0
+Boltzmann/Molecule/LayerCutRawRelations.lean
+  71304483c7dc7f17a95b321cbb636d451c667da06b79e109987f07add91dbcfb
+  167 lines / 8809 bytes / imports 1 / public 6 / private 0
+Boltzmann/Molecule/LineTraversalTransport.lean
+  dbe4801eeb6a07cb4bf5ea4b0058171c7093cc32520570596835cce24f193a6c
+  130 lines / 6245 bytes / imports 1 / public 5 / private 0
+Boltzmann/Molecule/LayerCutNamingExtensions.lean
+  621f2c7f0e6738c93ddc150499edbd97a975c33f0beb592c9612a3e426b53d48
+  102 lines / 5211 bytes / imports 2 / public 7 / private 0
+Boltzmann/Molecule/LayerCutRawTraversal.lean
+  a6b52ef1d6ac3961ae7acc97b7bed4c418db100dccd292a36ca9d22e999d8726
+  98 lines / 5618 bytes / imports 3 / public 1 / private 0
+Boltzmann/Molecule/LayerCutRawTraversalCoverage.lean
+  16a70f58914cd082a5398ccc573d9dc87b87ea6542df46030091225948da693a
+  100 lines / 5317 bytes / imports 2 / public 1 / private 0
+Boltzmann/Molecule/LayerCutRawEmptyLines.lean
+  23d98d4e847ded33a465dae0c15236bfdafeb44ef27c6acd7745b9b861e6822b
+  121 lines / 5875 bytes / imports 1 / public 6 / private 0
+```
+
+Eight final sources contain 994 lines / 52508 bytes / 12 imports / 44 public /
+0 private declarations.
+All eight final sources pass strict trust-zero compilation; all 44 public
+declarations are registered once in source order. Full gates and
+independent audits are in CYCLE-228 progress.
+Nonempty target end forms and unique ends, global line-path certificates,
+full temporal MoleculeData, single-layer regularity, reverse coverage,
+general source-class descent, arbitrary-source kernels, finite root
+fibers, full (5.71)/(5.88), singleton summation resolution, Proposition 7.2,
+and Theorem 1 remain open. No unconditional qualifying existence claim.
