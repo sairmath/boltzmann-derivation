@@ -7,14 +7,14 @@ audit trail.
 
 ## Current operational frontier (2026-09-05)
 
-CYCLE 224 proves full candidate MoleculeDataIso under actual compatible
-piecewise maps, then LabeledMoleculeIso with both full label kernels, and
-equality of supplied qualifying constructors in the exact root fiber.
-Every carrier, incidence field, layer, finish sentinel, and initial-link
-pair is retained. See Section 57 and the CYCLE-224 entry in `PROGRESS.md`.
-General source-class descent, reverse coverage, finite enumeration, and
-the full (5.88) identity remain open.
-The previous verified commit is `d116db0`.
+CYCLE 225 proves arbitrary-target layer occurrence recovery: the actual
+adjacent-layer quotient is equivalent to the whole raw Line carrier under
+the existing all-line boundary, supplied by every corrected exact F.
+Exact crossing interfaces and literal layer atom/port fibers are also
+proved. See Section 58 and the CYCLE-225 entry in `PROGRESS.md`.
+Full temporal cut molecules, reverse molecule coverage, general source-class
+descent, finite enumeration, and the full (5.88) identity remain open.
+The previous verified commit is `f04ad16`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
 workflow. The exact forward constructor is proved under the displayed
@@ -4901,3 +4901,67 @@ General source-class descent, universal required kernel, reverse coverage,
 finite root fibers, complete (5.71)/(5.88), singleton summation resolution,
 Proposition 7.2, and Theorem 1 remain open. No unconditional qualifying
 representative existence is asserted. No push.
+
+## 58. CYCLE 225: arbitrary-target occurrence recovery and exact layer port fibers
+
+The verified predecessor is `f04ad16`. This cycle proves an exact
+arbitrary-target LINE-carrier recovery result, not merely a theorem about
+the image of a supplied equation-(5.88) forward sequence.
+
+1. `LayerOccurrenceRelation` defines the literal physical-layer occurrence
+   carrier and same-raw-line adjacent generator. Its full EqvGen relation
+   is PROVED equivalent to raw-line equality by actual interval induction.
+   No all-line boundary, molecule well-formedness, label, or kernel is used.
+2. `LayerOccurrenceQuotient` uses that generator's actual quotient.
+   The owner is injective without coverage. It is surjective IFF the
+   original all-particle-line lifespan boundary holds. The complete
+   quotient/raw-Line equivalence has explicit inverse at stored startLayer.
+   `layerOccurrenceQuotientEquivLineOfExactF` applies to EVERY supplied
+   arbitrary corrected exact F representative, including atom-free lines.
+3. The canonical TARGET occurrence label-kernel iff is proved from the
+   original injective LineLabeling. It does NOT prove a kernel for any
+   arbitrary forward source sequence; keep those old assumptions explicit.
+4. `LayerOccurrenceInterfaces` proves actual crossing lines equivalent to
+   equal-raw-line pairs of adjacent occurrences, including both projection
+   directions. Top crossing/root equivalence uses the existing sentinel
+   theorem and introduces no out-of-bounds physical layer.
+5. `LayerAtomPortCarriers` restricts actual atoms and ports by physical
+   layer. Full and side-resolved port fibers are explicitly equivalent to
+   the original fibers at the SAME retained atom. Per-atom arity follows
+   pointwise. The port's literal raw line occurs there by the supplied
+   original atom-lifespan law.
+
+```text
+Boltzmann/Molecule/LayerOccurrenceRelation.lean
+  f20852f51193bd9d0e1620df406fe6dde48a5ac14ba760c7aab7bfcdcac06f9e
+  117 lines / 5379 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LayerOccurrenceInterfaces.lean
+  21099a9756efa485a59763c5425eebd56072f25320de2819aaee20f29beaf540
+  126 lines / 5884 bytes / imports 1 / public 11 / private 0
+Boltzmann/Molecule/LayerAtomPortCarriers.lean
+  ec4a9a25d484b0f8099be27bb1a6c892ad19f2d636cf7b1122901f214d6af47d
+  207 lines / 9742 bytes / imports 1 / public 16 / private 0
+Boltzmann/Molecule/LayerOccurrenceQuotient.lean
+  7be587affc151355e08bf32838a0069a9e06dfbd749f5672e344e4831d021907
+  177 lines / 8186 bytes / imports 1 / public 18 / private 0
+```
+
+Four final sources, 627 lines / 29191 bytes / 4 imports / 49 public /
+0 private; all strict trust-zero checks, umbrella, and full public audit
+pass. Each new explicit public declaration is registered once in source
+order in both ledgers. Full staged ten-gate metrics and logs, complete
+paper context and Figure 11, and independent reviews are recorded in the
+CYCLE-225 progress entry.
+
+NEXT: actual temporal cut edge/end/path carriers, complete cut MoleculeData
+well-formedness and exact single-layer regularity, then full reverse
+reassembly. Neither Submolecule nor component restriction already provides
+that temporal cut. The line quotient now covers arbitrary corrected
+targets, but no complete forward preimage follows just from line recovery.
+Coherent-source quotient/reindexing and root-only source-class interface
+obstructions from CYCLE 224 also remain.
+
+General source-class descent, arbitrary-source required kernels, full
+reverse molecule coverage, finite root fibers, complete (5.71)/(5.88),
+singleton summation resolution, Proposition 7.2, and Theorem 1 remain open.
+No unconditional qualifying representative existence is asserted. No push.

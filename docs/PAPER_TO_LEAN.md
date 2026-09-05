@@ -10277,3 +10277,59 @@ source-class descent, universal required kernel, reverse coverage, finite
 root fibers, complete (5.71)/(5.88), singleton summation resolution,
 Proposition 7.2, and Theorem 1 remain open. No unconditional qualifying
 representative existence is asserted.
+
+## 2026-09-05 - CYCLE 225: arbitrary-target occurrence recovery dependencies
+
+Definitions 3.1 and 3.18--3.20, printed pages 25--27 and 31--32, and the
+same-line layer merge preceding (5.88), pages 57--58 with Figure 11, map
+to four exact structural helpers. These do not replace the full (5.88)
+source quotient, sum, integral, or reverse coverage statement.
+
+- `Boltzmann/Molecule/LayerOccurrenceRelation.lean`: actual dependent
+  layer/occurring-line carrier, adjacent same-raw-line generator, interval
+  membership, and complete EqvGen iff raw-line equality.
+- `Boltzmann/Molecule/LayerOccurrenceQuotient.lean`: quotient by THAT
+  generator, unconditional owner injectivity, surjectivity iff the existing
+  all-line lifespan boundary, explicit whole quotient/raw-Line equivalence
+  using stored startLayer, and an arbitrary corrected ExactF consumer.
+  Its label-kernel iff is only for the literal target occurrence carrier.
+- `Boltzmann/Molecule/LayerOccurrenceInterfaces.lean`: crossing iff two
+  adjacent literal occurrences, whole equal-raw-line pair equivalence,
+  both projection directions, and exact top crossing/root equivalence.
+- `Boltzmann/Molecule/LayerAtomPortCarriers.lean`: original layer atoms
+  and ports, restricted atom map, explicit full and side-resolved fibers
+  at each same atom, exact fiber cardinalities, pointwise top/bottom
+  arities, and actual raw port-owner occurrence/incidence.
+
+Atom-free occurring lines are kept. The owner map is surjective precisely
+at the all-particle-line boundary already stored in corrected ExactF;
+generally reversed lifespans are not silently forced to occur.
+The new arbitrary-target line equivalence does not require a supplied
+forward sequence, but it does not construct the missing cut edges,
+artificial ends, full cut molecule, or exact single-layer regularity.
+No full reverse molecule preimage follows solely from this carrier result.
+
+```text
+Boltzmann/Molecule/LayerOccurrenceRelation.lean
+  f20852f51193bd9d0e1620df406fe6dde48a5ac14ba760c7aab7bfcdcac06f9e
+  117 lines / 5379 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LayerOccurrenceInterfaces.lean
+  21099a9756efa485a59763c5425eebd56072f25320de2819aaee20f29beaf540
+  126 lines / 5884 bytes / imports 1 / public 11 / private 0
+Boltzmann/Molecule/LayerAtomPortCarriers.lean
+  ec4a9a25d484b0f8099be27bb1a6c892ad19f2d636cf7b1122901f214d6af47d
+  207 lines / 9742 bytes / imports 1 / public 16 / private 0
+Boltzmann/Molecule/LayerOccurrenceQuotient.lean
+  7be587affc151355e08bf32838a0069a9e06dfbd749f5672e344e4831d021907
+  177 lines / 8186 bytes / imports 1 / public 18 / private 0
+```
+
+49 public declarations are registered once in exact source order; all four
+sources pass strict trust-zero compilation. Full verification is in the
+CYCLE-225 progress entry. The PDF hash is unchanged; complete pages
+25--27, 31--32, and 57--58 were read and Figure 11 inspected.
+No analytic normalization, carrier, or quantifier change is made.
+General source-class descent, arbitrary-source required kernel, full
+reverse molecule coverage, finite root fibers, complete (5.71)/(5.88),
+singleton summation resolution, Proposition 7.2, and Theorem 1 remain open.
+No unconditional qualifying representative existence is asserted.
