@@ -26446,3 +26446,107 @@ prove unconditional existence for arbitrary sequences, compatibility under
 changing source class representatives, reverse coverage, any finite
 enumeration, equation (5.88) as a sum/integral identity, Proposition 7.2, or
 Theorem 1. No push.
+
+## 2026-09-05 - CYCLE 218: terminal caps and literal initial-forest forward construction
+
+CYCLE 218 replaces the independent intermediate root-cap and first-piece
+forest premises by their exact source-domain content. The final forward
+constructor uses the original coherent sequence, its explicit
+inherited-label kernel, the outer terminal cap, an actual equation-(5.71)
+forest summand on H0, and complete endpoint-pair identification with the
+first piece. All corrected representative clauses and the prescribed exact
+root-fiber member are then derived.
+
+First, a complete-component-to-root injection and explicit cluster/line
+fiber counts prove the full source bound
+`particleLineNumber <= |H| * (Lambda - 1) * Lambda`.
+This retains atom-free lines and handles Lambda zero or one. The strict
+factor is needed for the scale-dimension-zero case; no extra positive
+dimension premise is introduced. The equation-(1.32) recurrences absorb
+the cap into the preceding A value. Literal previous-root subset inclusion
+in the full source label set then gives a one-step cap, and decreasing
+induction proves all root caps on `[0 : ell]` from `H.card <= A ell`.
+A direct `PaperLabelSubset` corollary supplies that terminal cap from the
+actual outer summation domain. Complete representative membership under
+pregluing and the label kernel now has exactly terminal cap and first-piece
+forest as its remaining conditions.
+
+Second, the literal source forest in (5.71) is represented by a finite set
+of unordered pairs on H0, with the printed forest and no-isolated-vertex
+requirements. `Equation571InitialForestSummand.Realizes` is only equality
+of the COMPLETE natural-label endpoint-pair finsets with the first piece.
+It is not support equality, a target-forest field, or a supplied graph
+isomorphism. Actual link and label injectivity recover the complete edge
+equivalence, while full support derives the exact initial-link label set
+and an H0-to-bottom-line embedding.
+
+The independent generic multigraph theorem derives a ranked certificate
+from the source's actual forest predicate. An injective vertex map,
+bijective full-edge map, and exact endpoint map transport it to a target
+with extra isolated vertices. Thus the first piece's unlinked bottom lines
+are retained and its full bottom forest follows from the source forest
+and endpoint identification. No edge identity, loop case, or parallel-edge
+possibility is silently discarded.
+
+Finally, `equation588PregluingDataOfLiteralInitialForest` derives the
+pregluing support field and retains the original sequence definitionally.
+`equation588Candidate_exactIsFRepresentative_of_literalInitialForest`
+proves all corrected Definition-3.20 requirements.
+`equation588CandidateSourceExactFRootFiberOfLiteralInitialForest` inserts
+that same candidate into the prescribed exact root fiber H, with a literal
+quotient-class naming law. No independent support, intermediate-cap,
+candidate recollision, or target bottom-forest premise remains.
+
+The complete locked-paper context on printed page 14 and pages 49--51,
+54--56, and 57--58 was reread. In particular, the forest restriction is
+explicit after (5.71), and (5.87) imports that same L. This fills the
+source-domain information missing from bare pregluing; it does not derive
+a forest from its vertex support.
+
+```text
+Boltzmann/HardSphere/Definition57ExactRegularParticleBound.lean
+  c30a5b2a562a2bacab49e0e5db44487914a38d65028d1a03e4daff945b7114a1
+  123 lines / 5656 bytes / imports 1 / public 1 / private 1
+Boltzmann/HardSphere/Equation588CandidateTerminalRootCap.lean
+  ad59c0971802141e16b44674866157608c9d7260d9a55bf6760cbaa035ac285e
+  231 lines / 11471 bytes / imports 2 / public 9 / private 0
+Boltzmann/Combinatorics/FiniteMultigraphForestEmbedding.lean
+  62d15397c2b19612ec0f3280b8542de6eef1cec1e1c89490db704653d586c086
+  164 lines / 7177 bytes / imports 1 / public 2 / private 7
+Boltzmann/HardSphere/Equation588InitialForestSummandBridge.lean
+  4349b23485ae9ff52772dc40a5d63a4d1ac3e95280a548272fa7227bf2669cba
+  361 lines / 19125 bytes / imports 4 / public 28 / private 0
+```
+
+The verified predecessor is `6451e184cbfe9edac5565e577e889f8e88c08435`.
+All four final sources pass strict trust-zero compilation with warnings as
+errors and automatic implicit parameters disabled. All 40 public
+declarations are registered exactly once in source order. The strict
+umbrella and full public-audit logs are `tmp/c218-umbrella-strict.log`
+and `tmp/c218-axioms-strict.log`; the final staged gate transcript is
+`tmp/c218-verify.log`. Full verification passes all ten gates at
+9590 build jobs, 934 umbrella modules, 935 trust-scanned Lean files, a
+934-module/1967-edge DAG, 6951 audited declarations, and 9104 blueprint
+declarations, with English 16 and documentation links 16 files/11 local
+links. Every audited declaration uses only
+`[propext, Classical.choice, Quot.sound]`. Explicit strict umbrella and
+full public-audit compilation pass. Independent semantic, exact final
+proof-transform, registration, and source-hash reviews pass.
+
+Scope remains exact: this is a forward constructor conditional on the
+actual supplied source forest and its full endpoint realization, not a
+construction of that realization for arbitrary stored source pieces.
+The inherited-label kernel still cannot be asserted for an arbitrary
+unfreshened sequence. Source-class representative independence, coherent
+freshening with the required label bridges, reverse layer coverage, and
+the quotient/sum/integral identity (5.88) remain open. The full (5.71)
+summation proof and its recorded singleton/no-isolated support issue are
+not solved here; no aggregate bound has been used termwise. Fixed-root
+enumeration, Proposition 7.2, and Theorem 1 remain unproved. No push.
+
+Next safe frontier: characterize the literal forest-realization domain
+from complete first-piece links, rather than merely their support, and
+construct the required representative/quotient compatibility bridges.
+For the reverse forest direction, retain all ambient isolated vertices and
+the exact edge identity carrier. Do not attempt to prove the known-false
+universal inherited-label-kernel assertion.

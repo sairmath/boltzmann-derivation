@@ -9954,3 +9954,35 @@ All 44 public declarations are registered once in source order. The final
 sources pass strict trust-zero compilation; full checkpoint evidence is in
 the CYCLE-217 progress entry. This conditional forward constructor is not
 the full equation-(5.88) sum/integral identity or a downstream analytic result.
+
+### CYCLE 218: terminal caps and exact literal-forest source inputs
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 5.7(3), printed p. 41; complete source particle bound in Proposition 5.16, printed pp. 49--51 | `Boltzmann.HardSphere.definition57ExactFAtRoot_particleLineNumber_le` | Full line count is bounded by literal root count times `(Lambda - 1) * Lambda`, through actual component-root injection and complete cluster/line fibers. |
+| Exact parameter hierarchy (1.32), printed p. 14; literal root subsets in (5.86)--(5.87), printed p. 57 | `Boltzmann.HardSphere.equation587Parameter_strictParticleCap_le_previous`, `Boltzmann.HardSphere.equation587Sequence_allRootCaps_of_terminalCap`, `Boltzmann.HardSphere.equation587Sequence_allRootCaps_of_paperLabelSubset` | Exact recurrence and literal subset inclusion propagate all caps, including zero, from the actual terminal source-domain cap. Dimension zero is proved separately, not excluded. |
+| Definition 3.20 and (5.88), printed pp. 31--32 and 58 | `Boltzmann.HardSphere.equation588Candidate_exactIsFRepresentative_iff_terminalCap_and_firstForest` | Under pregluing and the explicit label kernel, complete representative membership is equivalent to terminal cap and first-piece bottom forest. |
+| The literal no-isolated forest L after (5.71), printed p. 54, carried into (5.87), printed p. 57 | `Boltzmann.HardSphere.Equation571InitialForestSummand`, `Boltzmann.HardSphere.Equation571InitialForestSummand.Realizes`, `Boltzmann.HardSphere.Equation571InitialForestSummand.linkEquivOfRealizes` | Models the exact unordered pair summand and recovers all actual initial-link identities from full endpoint-pair equality. No graph result is inserted as a realization field. |
+| H0 support and complete bottom initial links, Definition 3.1(3) and correspondence after (5.88), printed pp. 25 and 58 | `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.isForest_of_vertexEmbedding_edgeEquiv`, `Boltzmann.HardSphere.Equation571InitialForestSummand.bottomInitialLinkGraphIsForest_of_realizes` | Derives source ranked orientation and extends the graph along an actual vertex embedding and complete edge equivalence. Unlinked bottom lines remain isolated rather than being removed. |
+| Full Definition 3.20 and the prescribed root fiber after (5.88), printed pp. 31--32 and 58 | `Boltzmann.HardSphere.equation588PregluingDataOfLiteralInitialForest`, `Boltzmann.HardSphere.equation588Candidate_exactIsFRepresentative_of_literalInitialForest`, `Boltzmann.HardSphere.equation588CandidateSourceExactFRootFiberOfLiteralInitialForest` | Derives pregluing support, every corrected representative clause, and the actual H root-fiber member from the sequence, label kernel, terminal cap, literal source forest, and complete endpoint realization. Forward construction only. |
+
+```text
+Boltzmann/HardSphere/Definition57ExactRegularParticleBound.lean
+  c30a5b2a562a2bacab49e0e5db44487914a38d65028d1a03e4daff945b7114a1
+  123 lines / 5656 bytes / imports 1 / public 1 / private 1
+Boltzmann/HardSphere/Equation588CandidateTerminalRootCap.lean
+  ad59c0971802141e16b44674866157608c9d7260d9a55bf6760cbaa035ac285e
+  231 lines / 11471 bytes / imports 2 / public 9 / private 0
+Boltzmann/Combinatorics/FiniteMultigraphForestEmbedding.lean
+  62d15397c2b19612ec0f3280b8542de6eef1cec1e1c89490db704653d586c086
+  164 lines / 7177 bytes / imports 1 / public 2 / private 7
+Boltzmann/HardSphere/Equation588InitialForestSummandBridge.lean
+  4349b23485ae9ff52772dc40a5d63a4d1ac3e95280a548272fa7227bf2669cba
+  361 lines / 19125 bytes / imports 4 / public 28 / private 0
+```
+
+The 40 public declarations have exact source-order registration and every
+final source passes strict trust-zero compilation. Full checkpoint evidence
+is in the CYCLE-218 progress entry. No arbitrary source realization,
+quotient coherence, reverse coverage, full (5.71)/(5.88) sum identity,
+enumeration, Proposition 7.2, or Theorem 1 is asserted.
