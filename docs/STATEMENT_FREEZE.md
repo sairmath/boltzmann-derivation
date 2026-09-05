@@ -13527,3 +13527,59 @@ No source root-cap or initial-link-forest certificate, inherited-label
 kernel, C-skeleton transport, quotient coherence, reverse coverage,
 equation-(5.88) sum/integral identity, Proposition 7.2, or Theorem 1 is
 claimed by this checkpoint.
+
+## CYCLE 217 freeze: literal C-skeleton transport and exact root-fiber constructor
+
+Source: ordered ov-segments and C-skeleton, Definitions 3.5--3.13, printed
+pages 26--30; induced layers and corrected Definition 3.20, printed pages
+30--32; equation (3.17), printed page 34; Definition 5.7(3b), printed page
+41; and the gluing correspondence after (5.88), printed page 58.
+
+Freeze the C-anchor constructor with actual side-incidence and
+`SameLayerOvSegment` premises. It must retain the existing canonical
+ordered maximal segment and prove its first/last edge laws. The two
+endpoint slots need not have distinct atom identities. Only layer-to-ambient
+reachability is generic.
+
+Freeze candidate/source reachability with explicit raw/local edge
+representations, the literal C-atom and skeleton-bond equivalences, and
+both ordered endpoint maps. Candidate connectivity is layer-restricted;
+ambient-to-layer conversion is used only on the exact single-layer source.
+Freeze the complete layer multigraph and restricted cluster multigraph
+isomorphisms, preserving loops, parallel bonds, empty fibers, and connected
+component counts. Recollision equality precedes the actual source cap.
+
+Freeze `equation588Candidate_exactLayerClusterRecollisionNumber_le` with
+only the exact sequence input and complete layer/cluster quantifiers.
+Its conclusion is the integer bound `<= (parameters.Gamma : Int)`.
+
+Freeze the strengthened representative iff with exact pregluing and the
+explicit inherited-label kernel. Its right side is exactly positive-layer
+root caps and the first-piece bottom forest. Freeze the root-fiber
+constructor with those certificates still explicit, target
+`Proposition325SourceExactFRootFiber parameters ell H`, literal
+`Quotient.mk`, and exact root-label equality H. No source class is
+identified by equal cardinalities or an unstated relabeling.
+
+```text
+Boltzmann/Molecule/LayerCSkeletonBondCAnchors.lean
+  7edaac4774567705d310af54100bed7e81bd310154dccfae81ad6f8e6453d2f2
+  224 lines / 11474 bytes / imports 2 / public 10 / private 0
+Boltzmann/HardSphere/Equation588CandidateCSkeletonEquiv.lean
+  2f1ad1ed93dfdb3edd74f59f51a213ea404afd7ed916ac17bd7e742aeed5cf31
+  676 lines / 38657 bytes / imports 4 / public 23 / private 0
+Boltzmann/HardSphere/Equation588CandidateClusterRecollision.lean
+  7ea0aa6126de83f895cbece6cdb9bab07307596a6ee26b19de79dc83d460266f
+  175 lines / 9277 bytes / imports 3 / public 7 / private 0
+Boltzmann/HardSphere/Equation588CandidateExactRootFiber.lean
+  083141c37f85f2fca536aec30615b73487f7a13d2df3c5ed7f008b181fc08414
+  116 lines / 5865 bytes / imports 3 / public 4 / private 0
+```
+
+All four frozen sources pass final-byte strict trust-zero compilation;
+44 public declarations have exact source-order registration. The verified
+predecessor is `6dd19e6`; gate evidence is in the CYCLE-217 progress entry.
+
+No universal root caps, first-piece forest, inherited-label kernel,
+source-quotient coherence, reverse coverage, finite enumeration, complete
+equation (5.88), Proposition 7.2, or Theorem 1 is claimed here.
