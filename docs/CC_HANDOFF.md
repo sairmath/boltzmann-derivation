@@ -7,13 +7,14 @@ audit trail.
 
 ## Current operational frontier (2026-09-05)
 
-CYCLE 222 proves exact input-interface and literal initial-forest naturality
-under explicit supported-label laws. Actual incoming lines and bottom ends,
-root top ends, both adjacent matching squares, every initial-link pair, and
-the same forest's edge-to-link square are retained. See Section 55 and the
-CYCLE-222 entry in `PROGRESS.md` for verification and scope. CYCLE 221's
-fresh/original full candidate compatibility remains available in Section 54.
-The previous verified commit is `5c3bb0d`.
+CYCLE 223 proves complete global line-carrier and line-layer naturality
+under actual compatible piecewise data isomorphisms. The entire generated
+quotient, both implementation bridges, and every physical lifespan are
+transported. See Section 56 and the CYCLE-223 entry in `PROGRESS.md` for
+verification and scope. Full arbitrary piecewise molecule naturality still
+requires the other carriers and redirected incidence. CYCLE 222's local
+interface and literal-forest squares remain available in Section 55.
+The previous verified commit is `a064c88`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
 workflow. The exact forward constructor is proved under the displayed
@@ -4733,3 +4734,77 @@ coverage, root-fiber enumeration, complete (5.71)/(5.88), singleton
 summation resolution, Proposition 7.2, or Theorem 1. The forward kernel
 and qualifying-representative existence boundaries remain unchanged.
 No push.
+
+## 56. CYCLE 223: complete compatible piecewise line and layer transport
+
+The verified predecessor is `a064c88`. The structural core now transports
+the entire global line carrier, not only the specified freshening case.
+
+1. `Equation588PiecewiseInterfaceCompatible` is exactly the actual
+   FORWARD adjacent-interface square for supplied piecewise MoleculeDataIso
+   maps. It does not package or assume the desired global molecule map.
+2. `equation588TaggedLineEquivOfPieceIso` retains every piece index.
+   The generator iff derives the reverse direction using the actual
+   inverse root-line equivalence. The full EqvGen iff and Quotient.congr
+   yield `equation588PushoutLineEquivOfPieceIso`, with both constructor laws.
+3. `equation588CandidateRawLineEquivOfPieceIso` crosses BOTH source and
+   target identity/enumeration bridges. Forward and inverse identity and
+   fixed-piece projection laws retain the actual carriers.
+4. `Equation588PiecewiseLineLayers` proves complete occurring, crossing,
+   root, start-layer, finish-layer, and exact finish-code transport.
+   Nonempty lifespans are derived for the actual CANDIDATE only; the
+   root sentinel is handled separately.
+5. `Equation588LabeledInterfaceCompatibility` derives positive current
+   root-set equality and the exact interface square from root-label maps
+   plus the supported incoming-label law on actual adjacent pairs.
+   It does not require H0 equality, full root-family equality, or any
+   first-piece incoming law. Physical-label maps discharge this law.
+
+Source and target share only their displayed outer parameters, ell, and H.
+No extra label, kernel, forest, or root-family equality is assumed by the
+structural core beyond its exact interface square. Labels are explicit
+only in the separately named sufficient-input bridge.
+
+```text
+Boltzmann/HardSphere/Equation588PiecewisePushoutEquiv.lean
+  f572cb33ae1611af87775461c8560f1f6e1906000b64e3426f98b8146192f573
+  216 lines / 11577 bytes / imports 2 / public 11 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRawLineEquiv.lean
+  045678014e119f3f1cc32bb6955cd1a07d3d3d13c032a0bbad3fef7ea9444aaf
+  97 lines / 4541 bytes / imports 2 / public 5 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseLineLayers.lean
+  c781fa3dc92dd1a2a12f46fed96e4cc01561073112a20ce2a3eb8353e9a742ee
+  210 lines / 10936 bytes / imports 3 / public 6 / private 0
+Boltzmann/HardSphere/Equation588LabeledInterfaceCompatibility.lean
+  e514f9a2dcc9e91edcca0bf2806eaaf99d2864898c85e69ce77b21cc3846e99b
+  149 lines / 7787 bytes / imports 3 / public 5 / private 0
+```
+
+All four sources and the umbrella/public audit pass strict trust-zero
+compilation. All 27 public declarations and four umbrella imports are
+registered exactly once; source-order registration is checked. Full staged
+ten-gate evidence is recorded in the CYCLE-223 progress entry. The complete
+relevant locked-paper context and Figure 11 were checked.
+
+NEXT: generalize the other actual tagged and implemented carriers, then
+emptiness/compression and complete global edge slots, and all redirected
+port incidence. Assemble the full candidate MoleculeDataIso using these
+maps plus the now-complete line-layer and initial-link laws. Full arbitrary
+piecewise molecule naturality is NOT yet asserted. The explicit kernels
+needed to form labeled candidates remain required for a labeled comparison.
+The immediate tagged Atom/Port/Link/Edge equivalences and raw
+Atom/Port/Link identity bridges need only piecewise data maps, not interface
+compatibility. Use the exact carrier laws in
+`Equation588FreshTaggedCarriers` as the template, replacing identity maps
+with actual piece carrier maps. For later boundary-port naturality,
+`equation588TaggedPort_eq_globalCompressionBoundaryPort_of_edge_eq`
+reduces selected-port equality to the transported boundary edge and actual
+portEdge law; no new choice-coherence premise is needed. Empty occurrence
+transport requires actual bottomEndOf/topEndOf and edgeForm laws, and all
+three global edge-slot branches must be transported before assembling
+RawIncidenceIso. These are next-step API findings, not completed proofs.
+Do NOT infer supported interface laws from bare Definition-3.3 classes.
+General source-class descent, reverse coverage, root-fiber enumeration,
+complete (5.71)/(5.88), singleton summation resolution, Proposition 7.2,
+and Theorem 1 remain open. No unconditional qualifying representative
+existence is asserted. No push.

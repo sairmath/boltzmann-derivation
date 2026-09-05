@@ -13864,3 +13864,66 @@ root-only equivalence, arbitrary piecewise global gluing isomorphism,
 universal required kernel, reverse coverage, finite root fiber, unconditional
 qualifying representative existence, full (5.71)/(5.88), singleton
 summation resolution, Proposition 7.2, or Theorem 1 is claimed.
+
+## 2026-09-05 - CYCLE 223: compatible complete line-carrier naturality
+
+Source identity: locked arXiv:2408.07818v3,
+SHA256 61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed;
+Definitions 3.1, 3.3, and 3.6, printed pages 25--27; the exact root sets
+in (5.87) and adjacent merge preceding (5.88), pages 57--58 with Figure 11.
+
+Frozen helper conclusions: actual piece-index-preserving tagged-line
+equivalence; iff for the complete interface-generator and EqvGen relations;
+whole quotient-line equivalence with both constructor laws; implemented
+raw-line equivalence with forward/inverse identity and piece projection
+laws; exact iff for occurring, crossing, and root state; equality of both
+lifespan endpoints including the separate root sentinel and physical
+finish code. These are line-carrier/layer statements, not a full molecule
+isomorphism.
+
+Frozen dependencies: source and target are exact sequences at the same
+displayed parameters, ell, and H. Piecewise MoleculeDataIso maps and ONLY
+the actual forward interface square are structural inputs. No additional
+label law, kernel, forest, root-family equality, or global target molecule
+isomorphism is assumed. Inverse root-line transport derives the reverse
+generator implication; the full generated relation is transported.
+Both independent implemented identity bridges are explicit. Endpoint
+recovery uses actual candidate-specific nonempty lifespans, not a changed
+definition or a general nonempty-lifespan axiom.
+
+The separately named labeled bridge derives equality of current positive
+root sets from piecewise LabeledMoleculeIso maps. Its extra incoming law
+applies only to next-piece source lines carrying the current source root
+labels for actual adjacent pairs. No equality at H0 or of the whole root
+family is assumed or concluded. Existing sequence certificates supply
+coverage; target-label injectivity identifies the original target matching.
+Physical-label isomorphisms explicitly discharge the supported law.
+
+No analytic measure, Boltzmann--Grad factor, input factor, integration
+normalization, error term, carrier, or quantifier dependency is changed.
+
+```text
+Boltzmann/HardSphere/Equation588PiecewisePushoutEquiv.lean
+  f572cb33ae1611af87775461c8560f1f6e1906000b64e3426f98b8146192f573
+  216 lines / 11577 bytes / imports 2 / public 11 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRawLineEquiv.lean
+  045678014e119f3f1cc32bb6955cd1a07d3d3d13c032a0bbad3fef7ea9444aaf
+  97 lines / 4541 bytes / imports 2 / public 5 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseLineLayers.lean
+  c781fa3dc92dd1a2a12f46fed96e4cc01561073112a20ce2a3eb8353e9a742ee
+  210 lines / 10936 bytes / imports 3 / public 6 / private 0
+Boltzmann/HardSphere/Equation588LabeledInterfaceCompatibility.lean
+  e514f9a2dcc9e91edcca0bf2806eaaf99d2864898c85e69ce77b21cc3846e99b
+  149 lines / 7787 bytes / imports 3 / public 5 / private 0
+```
+
+All four final sources pass strict trust-zero compilation. The 27 public
+declarations have exact source-order registration. The predecessor is
+`a064c88`; full checkpoint evidence is in the CYCLE-223 progress entry.
+Complete relevant pages and Figure 11 were reviewed.
+
+No full arbitrary piecewise glued-molecule isomorphism, general source-class
+descent, automatic interface law from root-only equivalence, universal
+required kernel, reverse coverage, finite root fiber, unconditional
+qualifying representative existence, complete (5.71)/(5.88), singleton
+summation resolution, Proposition 7.2, or Theorem 1 is claimed.
