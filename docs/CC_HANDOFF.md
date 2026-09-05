@@ -7,14 +7,14 @@ audit trail.
 
 ## Current operational frontier (2026-09-05)
 
-CYCLE 226 proves the complete literal temporal-layer edge carrier, exact
-source-determined edge forms, actual per-edge 2/1/0 arity and each bond's
-side uniqueness, plus contiguous same-layer blocks in actual traversals.
-Induced empty lines are proved to cross their layer under clause (1b).
-See Section 59 and the CYCLE-226 entry in `PROGRESS.md`.
-Full cut oriented paths and MoleculeData, reverse molecule coverage,
+CYCLE 227 constructs actual same-layer source subtraversals with complete
+atom/edge membership iff, both boundary owners, original order and nodup.
+Four explicit finite carrier Equivs now construct actual RawIncidence
+with all stored-field laws; initial linkCount remains a supplied parameter.
+See Section 60 and the CYCLE-227 entry in `PROGRESS.md`.
+Target end forms and full cut paths/MoleculeData, reverse coverage,
 source-class descent, finite enumeration, and full (5.88) remain open.
-The previous verified commit is `aca9d5d`.
+The previous verified commit is `1e580a3`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
 workflow. The exact forward constructor is proved under the displayed
@@ -5035,3 +5035,68 @@ General source-class descent, arbitrary-source required kernels, full
 reverse molecule coverage, finite root fibers, complete (5.71)/(5.88),
 singleton summation resolution, Proposition 7.2, and Theorem 1 remain open.
 No unconditional qualifying representative existence is asserted. No push.
+
+## 60. CYCLE 227: genuine source layer paths and explicit finite raw naming
+
+The verified predecessor is `1e580a3`. Actual same-layer source paths,
+complete retained-edge exhaustion, and finite-named RawIncidence are now
+constructed without a target path or reverse-preimage premise.
+
+1. LineTraversalRestriction constructs suffix/prefix/block traversals
+   with actual constructors, exact aligned edge slices including both
+   boundary edges, and both literal nodup properties.
+2. LineTraversalIncidenceCoverage proves actual transition/port witnesses
+   and the converse same-owner port coverage. Original serial-pair
+   uniqueness excludes other lines at an atom; no counts replace fibers.
+3. LayerBearingLineTraversals derives a full original nodup path from a
+   real layer-atom witness, excluding the source empty-line branch.
+4. LayerTraversalRestriction constructs an arbitrary actual line's
+   layer subwalk with ALL AND ONLY its layer atoms and retained edges,
+   both endpoint owners, original order, and nodup. Source WellFormed
+   and actual intersection are the final theorem's only inputs.
+5. LayerCutRawIncidence provides four explicit carrier Equivs, eight
+   inverse laws, actual raw incidence, five count laws, and six stored
+   field naming laws. The complete empty-slot edge branch is retained.
+
+The link count stays an explicit parameter. Complete pages 40--42 and
+Definition 5.7 do not supply a universal zero-link condition. First-piece
+links, actual endpoint data, and layer data remain to be constructed.
+The ambient subwalk endpoints can be original bonds: no target end-form
+or FormsOrientedLinePath certificate has been inferred.
+
+```text
+Boltzmann/Molecule/LineTraversalRestriction.lean
+  4744283f70c2b62a1ef97a4df30d55a150b726816317e9195388e02b8dc836d5
+  126 lines / 6311 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LineTraversalIncidenceCoverage.lean
+  aba328279893d0b1ce041c7ed7df754b77b6d5320fbf6c2b569eee419cdc16a4
+  146 lines / 7166 bytes / imports 1 / public 6 / private 0
+Boltzmann/Molecule/LayerCutRawIncidence.lean
+  90fec2e6c54cc9e85de4fb07863c0f08745a397c430798985cac3a62d59951c7
+  219 lines / 11468 bytes / imports 1 / public 25 / private 0
+Boltzmann/Molecule/LayerBearingLineTraversals.lean
+  10a47bf38e45369748657da4bc8ec6810dbd9ad889cd70faad19850fcc8e832b
+  54 lines / 2632 bytes / imports 3 / public 1 / private 0
+Boltzmann/Molecule/LayerTraversalRestriction.lean
+  7e20aa69cf238bd18bf897171b67c396c6c4582780d43ed9f3a4cbfcb6da3b1b
+  152 lines / 8496 bytes / imports 3 / public 3 / private 0
+```
+
+Five final sources contain 697 lines / 36073 bytes / 9 imports / 39 public /
+0 private declarations.
+All final sources, umbrella, and public audit pass strict trust-zero
+compilation. All 39 explicit public registrations, including the named
+instance, and all five imports occur exactly once.
+Full staged ten-gate evidence, complete paper context, Figure 11, and
+independent semantic/normalization/frozen-ledger audits are in CYCLE-227
+progress.
+
+NEXT: actual raw arity and oriented-path transport via these Equivs,
+cut boundary end forms and unique ends, then complete target line-path
+certificates including induced-empty lines. Actual layer/link data,
+full temporal cut MoleculeData, exact single-layer regularity, and
+arbitrary-target reassembly follow. Do not replace missing results with
+opaque hypotheses. General source-class descent, arbitrary-source
+required kernels, full reverse coverage, finite root fibers, complete
+(5.71)/(5.88), singleton summation resolution, Proposition 7.2, and
+Theorem 1 remain open. No unconditional qualifying existence or push.

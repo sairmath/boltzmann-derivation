@@ -10402,3 +10402,63 @@ full reverse coverage, general source-class descent, arbitrary-source
 required kernels, finite root fibers, complete (5.71)/(5.88), singleton
 summation resolution, Proposition 7.2, and Theorem 1 remain open.
 No unconditional qualifying representative existence is asserted.
+
+## 2026-09-05 - CYCLE 227: actual layer path and finite-naming bridges
+
+Definition 3.1 (complete pages 25--27), actual layer occurrence in
+Definitions 3.18--3.20 (pages 31--32), Definition 5.7 (pages 40--42),
+and the same-line merge before (5.88) (pages 57--58/Figure 11) now have
+these additional exact implementation dependencies.
+
+- `Boltzmann/Molecule/LineTraversalRestriction.lean`: genuine source
+  suffix/prefix/block traversals, exact aligned original edge slices,
+  both boundary edges, and both nodup properties.
+- `Boltzmann/Molecule/LineTraversalIncidenceCoverage.lean`: actual
+  serial transitions and ports, converse same-owner port coverage,
+  and exact traversal-edge incidence characterization.
+- `Boltzmann/Molecule/LayerBearingLineTraversals.lean`: actual layer
+  intersection excludes the original empty branch and supplies a
+  certified full path with nonempty literal layer filter.
+- `Boltzmann/Molecule/LayerTraversalRestriction.lean`: arbitrary
+  same-layer source subwalks, both endpoint owners, exact original
+  atom/edge membership iff, order, nodup, and boundary exhaustion.
+- `Boltzmann/Molecule/LayerCutRawIncidence.lean`: four explicit full
+  carrier Equivs to Identity, both inverse laws, actual raw incidence,
+  five count projections, and all six stored-field naming laws.
+
+Raw linkCount remains supplied because Definition 5.7 does not erase
+first-piece links. The full empty-slot carrier is preserved. These
+are explicit representation bridges, not target end-form/path
+certificates, complete temporal cut MoleculeData, or reverse (5.88).
+
+```text
+Boltzmann/Molecule/LineTraversalRestriction.lean
+  4744283f70c2b62a1ef97a4df30d55a150b726816317e9195388e02b8dc836d5
+  126 lines / 6311 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LineTraversalIncidenceCoverage.lean
+  aba328279893d0b1ce041c7ed7df754b77b6d5320fbf6c2b569eee419cdc16a4
+  146 lines / 7166 bytes / imports 1 / public 6 / private 0
+Boltzmann/Molecule/LayerCutRawIncidence.lean
+  90fec2e6c54cc9e85de4fb07863c0f08745a397c430798985cac3a62d59951c7
+  219 lines / 11468 bytes / imports 1 / public 25 / private 0
+Boltzmann/Molecule/LayerBearingLineTraversals.lean
+  10a47bf38e45369748657da4bc8ec6810dbd9ad889cd70faad19850fcc8e832b
+  54 lines / 2632 bytes / imports 3 / public 1 / private 0
+Boltzmann/Molecule/LayerTraversalRestriction.lean
+  7e20aa69cf238bd18bf897171b67c396c6c4582780d43ed9f3a4cbfcb6da3b1b
+  152 lines / 8496 bytes / imports 3 / public 3 / private 0
+```
+
+Five final sources contain 697 lines / 36073 bytes / 9 imports / 39 public /
+0 private declarations.
+All five final sources pass strict trust-zero compilation and all 39
+public declarations are registered once in source order.
+Full staged gates and independent audits are in CYCLE-227 progress.
+Complete pages 25--27, 31--32, 40--42, and 57--58 were read; Figure 11
+was inspected and the locked PDF hash is unchanged.
+No paper carrier, dependency, or analytic normalization changes.
+Target cut paths, full temporal MoleculeData, single-layer regularity,
+reverse coverage, general source-class descent, arbitrary-source kernels,
+finite root fibers, complete (5.71)/(5.88), singleton summation resolution,
+Proposition 7.2, and Theorem 1 remain open. No unconditional qualifying
+representative existence is asserted.
