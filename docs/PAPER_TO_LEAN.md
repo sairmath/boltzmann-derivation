@@ -10088,3 +10088,48 @@ is in the CYCLE-221 progress entry. Complete relevant source pages and
 Figure 11 were inspected. No universal kernel, arbitrary source-class
 compatibility, reverse coverage, root-fiber enumeration, complete (5.71)/
 (5.88), Proposition 7.2, or Theorem 1 is asserted.
+
+## 2026-09-05 - CYCLE 222: exact input-compatibility squares
+
+The same-label adjacent merge between (5.87) and (5.88), printed pages
+57--58 with Figure 11, now has exact line and end naturality helpers.
+`Equation588AdjacentInterfaceNaturality` derives full incoming membership
+reflection from source H coverage and preservation of source H-line labels,
+then restricts the actual line equivalence and proves both matching squares.
+The left map uses Definition 3.3's root-label law; the right map requires
+only molecule-data isomorphism plus its displayed supported label law.
+
+`Equation588AdjacentEndNaturality` transports Definition 3.1(2)'s actual
+top and bottom ends, using the Definition 3.6(1) line/end bijections
+(printed pages 26--27). Root and incoming restrictions retain the original
+edge identities and owners. Both line/end conversions and the entire
+restricted adjacent-end matching square commute, including empty ends.
+
+`Equation571InitialForestNaturality` transports Definition 3.1(3)'s
+complete unordered initial-link pairs, then their entire natural-label
+finset. It preserves realization of the SAME literal forest L from (5.71),
+printed page 54, reused in (5.87), page 57. The actual forest-edge-to-link
+square also commutes. Core hypotheses contain only MoleculeDataIso and
+label preservation on source incident lines, without an extra root-label
+or target-realization requirement. The physical-label corollaries supply
+these explicit supported laws.
+
+```text
+Boltzmann/Molecule/Equation588AdjacentInterfaceNaturality.lean
+  5a018c0f49fb94918abf95adc8a6a7a90cadea8da1b549e2b22f49911db6a094
+  175 lines / 8007 bytes / imports 2 / public 6 / private 0
+Boltzmann/Molecule/Equation588AdjacentEndNaturality.lean
+  f2b5be0ee1fcc18804ba01f6eb38afa670e4160cc0711b1b7befecc26cae185e
+  163 lines / 8388 bytes / imports 1 / public 10 / private 0
+Boltzmann/HardSphere/Equation571InitialForestNaturality.lean
+  191f9cda254856195a0f282edaef182bbb73043b7629a8a2f1f5cfbe51a22313
+  156 lines / 7914 bytes / imports 3 / public 8 / private 0
+```
+
+All 24 public declarations are registered once in source order and all
+three final sources pass strict trust-zero compilation. Full checkpoint
+evidence is in the CYCLE-222 progress entry. The locked PDF hash is
+unchanged, complete relevant context was read, and Figure 11 was inspected.
+No source-class descent, global arbitrary piecewise gluing isomorphism,
+reverse coverage, root-fiber enumeration, complete (5.71)/(5.88),
+singleton summation resolution, Proposition 7.2, or Theorem 1 is asserted.

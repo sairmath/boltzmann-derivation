@@ -13803,3 +13803,64 @@ No arbitrary source-class representative independence, derived universal
 required kernel, reverse coverage, unconditional qualifying representative
 existence, root-fiber enumeration, complete (5.71)/(5.88), singleton
 summation resolution, Proposition 7.2, or Theorem 1 is claimed.
+
+## 2026-09-05 - CYCLE 222: supported-label input naturality
+
+Source identity: locked arXiv:2408.07818v3,
+SHA256 61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed;
+Definitions 3.1(2)--(3), 3.3, and 3.6(1), printed pages 25--27;
+literal no-isolated forest L after (5.71), page 54; the same L in (5.87)
+and same-label adjacent merge with Figure 11, pages 57--58.
+
+Frozen helper conclusions: exact source/target incoming membership iff
+and restricted actual line equivalence; naturality of raw and restricted
+adjacent line matching; actual root-top/incoming-bottom endpoint
+equivalences, owner and line/end conversion laws, and full adjacent-end
+naturality; per-link complete line/label pair transport, complete label-pair
+finset equality, same literal forest Realizes iff, and exact forest-edge-
+to-link naturality. Physical-label isomorphism corollaries are explicit.
+
+Dependencies: all maps are actual MoleculeDataIso carrier isomorphisms.
+Incoming membership requires source coverage of the SAME literal H and
+preservation of source H-line labels only; reverse membership is derived.
+The matching square additionally uses a root-label-preserving left map
+and both existing interface certificates. Initial-forest transport needs
+only source initial-link-incident label preservation, with no root-label,
+lowest-layer, support, additional molecule-graph foresthood, reverse-label,
+or target-realization premise. The supplied literal
+Equation571InitialForestSummand retains its defining forest and full-support
+restrictions. The forest L and H0 remain literally unchanged.
+
+Representation bridges: Equiv.subtypeEquiv restricts the stored carrier
+maps; exact raw top/bottom-end laws preserve edge identities; target
+bottom-end/line injectivity recovers actual end equality. The CYCLE-221
+Sym2 endpoint/line equivalence transports every raw link. Full linkEquiv
+reindexes the pair finset. The forest-edge square uses the derived target
+realization and actual label-pair injectivity, not support equality.
+
+No analytic measure, Boltzmann--Grad factor, integration normalization,
+input factor, or error term is changed. These are exact structural input
+helpers, not substituted statements for equations (5.71) or (5.88).
+
+```text
+Boltzmann/Molecule/Equation588AdjacentInterfaceNaturality.lean
+  5a018c0f49fb94918abf95adc8a6a7a90cadea8da1b549e2b22f49911db6a094
+  175 lines / 8007 bytes / imports 2 / public 6 / private 0
+Boltzmann/Molecule/Equation588AdjacentEndNaturality.lean
+  f2b5be0ee1fcc18804ba01f6eb38afa670e4160cc0711b1b7befecc26cae185e
+  163 lines / 8388 bytes / imports 1 / public 10 / private 0
+Boltzmann/HardSphere/Equation571InitialForestNaturality.lean
+  191f9cda254856195a0f282edaef182bbb73043b7629a8a2f1f5cfbe51a22313
+  156 lines / 7914 bytes / imports 3 / public 8 / private 0
+```
+
+All three final sources pass strict trust-zero compilation. The 24 public
+declarations have exact source-order registration. The predecessor is
+`5c3bb0d`; full checkpoint evidence is in the CYCLE-222 progress entry.
+Complete relevant pages and Figure 11 were reviewed.
+
+No general source-class descent, automatic supported-label law from
+root-only equivalence, arbitrary piecewise global gluing isomorphism,
+universal required kernel, reverse coverage, finite root fiber, unconditional
+qualifying representative existence, full (5.71)/(5.88), singleton
+summation resolution, Proposition 7.2, or Theorem 1 is claimed.
