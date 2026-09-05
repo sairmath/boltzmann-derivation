@@ -13583,3 +13583,59 @@ predecessor is `6dd19e6`; gate evidence is in the CYCLE-217 progress entry.
 No universal root caps, first-piece forest, inherited-label kernel,
 source-quotient coherence, reverse coverage, finite enumeration, complete
 equation (5.88), Proposition 7.2, or Theorem 1 is claimed here.
+
+## CYCLE 218 freeze: source caps and literal forest realization
+
+Source: equation (1.32), printed page 14; Definition 5.7(3), printed page
+41; Proposition 5.16 and its full source particle count, printed pages
+49--51; equation (5.71), printed page 54; and (5.87)--(5.88), printed
+pages 57--58, of the locked v3 paper.
+
+Freeze the complete source particle bound with factor
+`|H| * (Lambda - 1) * Lambda`. Component roots are actual owner witnesses,
+and complete particle/cluster fibers precede counts. Retain Lambda zero
+and one and the scale-dimension-zero parameter branch without extra
+positivity assumptions. The backward cap induction covers every literal
+root index `[0 : ell]`, not just positive pieces. Freeze the terminal iff
+and the actual `PaperLabelSubset s`, `s <= A ell` corollary.
+
+Freeze the literal `Equation571InitialForestSummand` pair carrier on H0,
+its source forest, and its full-support requirement. Freeze `Realizes`
+as equality of the complete natural-label endpoint-pair finsets, not as
+support equality or target foresthood. The proof must recover a full edge
+equivalence from actual link/label injectivity, then derive the support and
+vertex embedding. Freeze the generic vertex-extension forest theorem with
+injective vertices, bijective literal edges, and exact Sym2 endpoint map.
+It retains all extra isolated vertices.
+
+Freeze the derived pregluing constructor and its original-sequence rfl law.
+The final exact representative and prescribed root-fiber constructor retain
+exactly: the original source sequence, its inherited-label-kernel proof,
+terminal `H.card <= A ell`, actual source forest over the zero-root set,
+and its complete first-piece endpoint realization. There is no independent
+support, intermediate cap, recollision cap, or target forest premise.
+The root-fiber class is literally the candidate's quotient class.
+
+```text
+Boltzmann/HardSphere/Definition57ExactRegularParticleBound.lean
+  c30a5b2a562a2bacab49e0e5db44487914a38d65028d1a03e4daff945b7114a1
+  123 lines / 5656 bytes / imports 1 / public 1 / private 1
+Boltzmann/HardSphere/Equation588CandidateTerminalRootCap.lean
+  ad59c0971802141e16b44674866157608c9d7260d9a55bf6760cbaa035ac285e
+  231 lines / 11471 bytes / imports 2 / public 9 / private 0
+Boltzmann/Combinatorics/FiniteMultigraphForestEmbedding.lean
+  62d15397c2b19612ec0f3280b8542de6eef1cec1e1c89490db704653d586c086
+  164 lines / 7177 bytes / imports 1 / public 2 / private 7
+Boltzmann/HardSphere/Equation588InitialForestSummandBridge.lean
+  4349b23485ae9ff52772dc40a5d63a4d1ac3e95280a548272fa7227bf2669cba
+  361 lines / 19125 bytes / imports 4 / public 28 / private 0
+```
+
+All four final sources pass strict trust-zero compilation; 40 public
+declarations have exact source-order registration. The predecessor is
+`6451e18`; full checkpoint evidence is in the CYCLE-218 progress entry.
+
+No arbitrary-H0 forest existence, singleton resolution, arbitrary-sequence
+realization or inherited-label kernel, source-class coherence, reverse
+coverage, finite enumeration, full (5.71)/(5.88) sum identity, Proposition
+7.2, or Theorem 1 is claimed.

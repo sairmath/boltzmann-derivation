@@ -5,16 +5,19 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier (2026-09-04)
+## Current operational frontier (2026-09-05)
 
-CYCLE 217 closes exact C-skeleton recollision transport and constructs the
-corrected root-fiber member under explicit pregluing, inherited-label kernel,
-root caps, and first-piece forest inputs. See Section 50 and the latest
-CYCLE-217 entry in `PROGRESS.md` for hashes and verification.
-The previous verified commit is `6dd19e6`.
+CYCLE 218 constructs the exact candidate root-fiber member from the coherent
+sequence, inherited-label kernel, terminal cap, literal source forest, and
+complete first-piece endpoint realization. Intermediate caps, pregluing
+support, and target foresthood are derived. See Section 51 and the latest
+CYCLE-218 entry in `PROGRESS.md` for hashes and verification.
+The previous verified commit is `6451e18`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
-workflow.  The complete representative and equation (5.88) remain open.
+workflow. The exact forward constructor is proved under the displayed
+source inputs. Full source-quotient correspondence and equation (5.88)
+remain open.
 
 ## 0. Historical superseding update (2026-08-19)
 
@@ -4420,3 +4423,68 @@ retained to derive the first-piece forest.
 The inherited-label kernel, quotient coherence, reverse coverage, finite
 enumeration, and the full equation-(5.88) sum/integral identity remain
 separate. No Proposition 7.2 or Theorem 1 is claimed. No push.
+
+## 51. CYCLE 218: source-domain forward construction of the exact root fiber
+
+The verified predecessor is `6451e18`. Independent intermediate root
+caps and target bottom-forest hypotheses have been replaced by their exact
+paper source content.
+
+Use `definition57ExactFAtRoot_particleLineNumber_le` for the full
+`|H| * (Lambda - 1) * Lambda` source count, and
+`equation587Sequence_allRootCaps_of_terminalCap` for every literal root
+index including zero. The strict factor handles the zero-scale-dimension
+case without adding a premise. The `PaperLabelSubset` corollary records
+the actual outer summation-domain source of the terminal cap.
+
+Use `Equation571InitialForestSummand` for the literal pair forest on H0,
+and `Realizes` ONLY for complete natural-label endpoint-pair finset
+equality. From this equality, actual link and label injectivity derive a
+full edge equivalence; full support derives the exact initial-link label
+support and the bottom-line vertex embedding. The generic
+`isForest_of_vertexEmbedding_edgeEquiv` transports the actual source
+forest while retaining every extra bottom line as an isolated vertex.
+
+`equation588PregluingDataOfLiteralInitialForest` derives the old support
+field and keeps the same source sequence by rfl. The final
+`equation588Candidate_exactIsFRepresentative_of_literalInitialForest`
+and `equation588CandidateSourceExactFRootFiberOfLiteralInitialForest`
+consume the original sequence, explicit inherited-label kernel, terminal
+cap, actual source forest, and its complete first-piece endpoint
+realization. All corrected representative clauses and the prescribed
+candidate quotient class then follow. No independent support, intermediate
+cap, recollision cap, or target forest field remains.
+
+```text
+Boltzmann/HardSphere/Definition57ExactRegularParticleBound.lean
+  c30a5b2a562a2bacab49e0e5db44487914a38d65028d1a03e4daff945b7114a1
+  123 lines / 5656 bytes / imports 1 / public 1 / private 1
+Boltzmann/HardSphere/Equation588CandidateTerminalRootCap.lean
+  ad59c0971802141e16b44674866157608c9d7260d9a55bf6760cbaa035ac285e
+  231 lines / 11471 bytes / imports 2 / public 9 / private 0
+Boltzmann/Combinatorics/FiniteMultigraphForestEmbedding.lean
+  62d15397c2b19612ec0f3280b8542de6eef1cec1e1c89490db704653d586c086
+  164 lines / 7177 bytes / imports 1 / public 2 / private 7
+Boltzmann/HardSphere/Equation588InitialForestSummandBridge.lean
+  4349b23485ae9ff52772dc40a5d63a4d1ac3e95280a548272fa7227bf2669cba
+  361 lines / 19125 bytes / imports 4 / public 28 / private 0
+```
+
+All four final files pass strict trust-zero compilation with exactly
+40 public declarations registered once in source order. Full checkpoint
+and strict transcript evidence is in the CYCLE-218 progress entry.
+
+The remaining source realization is structural and explicit: no theorem
+here attaches an arbitrary L to arbitrary previously stored source pieces
+or proves their realization exists. The no-isolated forest restriction
+comes directly from (5.71); its full summation proof and recorded singleton
+issue are not repaired by this carrier. The inherited-label kernel remains
+separate and is known not to hold for arbitrary unfreshened sequences.
+
+Next characterize the literal realization domain by complete first-piece
+links, with exact reverse forest transport retaining isolated vertices,
+and construct the required representative/quotient compatibility bridges.
+Do not call this forward constructor equation (5.88): source-class
+independence, reverse layer coverage, and the sum/integral identity still
+remain. Fixed-root enumeration, Proposition 7.2, and Theorem 1 remain open.
+No push.
