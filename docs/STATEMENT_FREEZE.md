@@ -14162,3 +14162,69 @@ single-layer regularity, full reverse molecule coverage, arbitrary-source
 required kernel, general source-class descent, finite root fiber,
 unconditional qualifying existence, complete (5.71)/(5.88), singleton
 summation resolution, Proposition 7.2, or Theorem 1 is claimed.
+
+## 2026-09-05 - CYCLE 227: ambient layer path exhaustion and explicit raw naming
+
+Locked arXiv:2408.07818v3 SHA256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Source: Definition 3.1, complete pages 25--27; actual occurring lines and
+Definition 3.20, pages 31--32; Definition 5.7, pages 40--42; layer merge
+before (5.88), pages 57--58/Figure 11.
+
+Frozen traversal representation: actual original LineTraversal
+constructors, not an arbitrary list or connectivity witness. A nonempty
+literal consecutive atom block gives the aligned drop/take edge slice,
+including both original boundary edges, with original nodup. Intermediate
+finish may have a bond endpoint: source restriction is not target ends.
+
+Frozen coverage: every listed atom has an actual serial transition;
+every listed edge has an actual port at a listed atom. Conversely every
+port at a listed atom with the same original line owner is covered,
+by original same-atom/same-line serial-pair uniqueness. No aggregate
+identity, valence premise, or desired full-fiber premise is used.
+
+Frozen arbitrary-layer consumer: source WellFormed plus actual atom-layer
+intersection supplies a full original path, a nonempty literal filter,
+and a genuine layer subwalk. Both endpoint owners and both nodup
+certificates hold. Exact atom membership iff retains atomsAt and
+AtomOnLine; exact edge membership iff retains original owner and actual
+EdgeMeetsAtomSubmolecule. No target path, forward sequence, or reverse
+(5.88) preimage is supplied.
+
+Frozen naming: four full literal carriers are explicitly equivalent to
+the four finite tagged Identity carriers; all inverse/count/stored-field
+laws hold. The edge carrier retains both original incident edges and
+the existing induced-empty slots. Initial linkCount is an arbitrary
+supplied parameter, not zero or a claimed source-domain choice.
+Target endpoint data, layer data, and target well-formedness are absent.
+
+```text
+Boltzmann/Molecule/LineTraversalRestriction.lean
+  4744283f70c2b62a1ef97a4df30d55a150b726816317e9195388e02b8dc836d5
+  126 lines / 6311 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LineTraversalIncidenceCoverage.lean
+  aba328279893d0b1ce041c7ed7df754b77b6d5320fbf6c2b569eee419cdc16a4
+  146 lines / 7166 bytes / imports 1 / public 6 / private 0
+Boltzmann/Molecule/LayerCutRawIncidence.lean
+  90fec2e6c54cc9e85de4fb07863c0f08745a397c430798985cac3a62d59951c7
+  219 lines / 11468 bytes / imports 1 / public 25 / private 0
+Boltzmann/Molecule/LayerBearingLineTraversals.lean
+  10a47bf38e45369748657da4bc8ec6810dbd9ad889cd70faad19850fcc8e832b
+  54 lines / 2632 bytes / imports 3 / public 1 / private 0
+Boltzmann/Molecule/LayerTraversalRestriction.lean
+  7e20aa69cf238bd18bf897171b67c396c6c4582780d43ed9f3a4cbfcb6da3b1b
+  152 lines / 8496 bytes / imports 3 / public 3 / private 0
+```
+
+Five final sources contain 697 lines / 36073 bytes / 9 imports / 39 public /
+0 private declarations.
+All five strict source checks pass, with 39 exact public registrations.
+Predecessor `1e580a3`; full gates and independent audits are in CYCLE-227
+progress. Complete relevant pages and Figure 11 were inspected.
+No paper quantifier, carrier, measure, BG/input factor, normalization,
+error, or analytic conclusion is changed.
+Target end forms, unique ends and full cut paths, temporal MoleculeData,
+single-layer regularity, full reverse coverage, arbitrary-source kernels,
+general source-class descent, finite root fibers, unconditional qualifying
+existence, full (5.71)/(5.88), singleton summation resolution, Proposition
+7.2, and Theorem 1 are not claimed.
