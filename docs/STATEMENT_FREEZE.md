@@ -14087,3 +14087,78 @@ reverse molecule reassembly, arbitrary-source required kernel, general
 source-class descent, finite root fiber, unconditional qualifying
 representative existence, complete (5.71)/(5.88), singleton summation
 resolution, Proposition 7.2, or Theorem 1 is claimed.
+
+## 2026-09-05 - CYCLE 226: temporal edge carrier, exact forms and arity, actual path intervals
+
+Locked arXiv:2408.07818v3 SHA256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Source: Definition 3.1(1)--(2),(5), pages 25--27; occurring/crossing and
+clause (1b) in Definitions 3.18--3.20, pages 31--32; layer merge before
+(5.88), pages 57--58/Figure 11; ordinary sub-molecule rule in Definition
+8.1(3), complete pages 67--68. Definition 8.3 is explicitly NOT this rule.
+
+Frozen edge representation: sum of RetainedSubmoleculeEdge at atomsAt
+and the existing IsInducedEmptyLineAt raw-line subtype. The actual owner
+is in ExactLayerLine; every occurring line has a candidate edge. Each
+induced-empty owner fiber is explicitly equivalent to Unit with the
+actual empty slot as inverse. Original port and raw-line identities are
+preserved. No original edge enumeration or cardinality substitutes for
+that carrier, and globally nonempty but layer-empty lines are included.
+
+Frozen edge forms: chosen form EQUALS a form iff the existing complete
+AtomSubmoleculeInducedEdgeForm specifies it. Internal/crossing/inherited
+cases preserve bond/free/original status. Empty slots have emptyEnd
+form; retained edges cannot. No arbitrary IsFull assertion is added.
+
+Frozen arity: explicit full and side actual cut-port fiber equivalences
+to the SAME original edge's retained fibers. The complete total arity
+matches actual EdgeForm (2/1/0), including free AND fixed inherited ends.
+Each side of every actual bond has exactly one port. Original
+same-edge laws and actual retained/omitted witnesses supply the proof;
+no aggregate-to-pointwise inference or target-well-formedness input occurs.
+
+Frozen traversal: actual LineTraversal plus ONLY ParentLayersMonotone
+gives non-strict actual-index monotonicity, equal-layer interval
+convexity, order-connected index fibers, and original-list decomposition
+around its exact same-layer filter with strictly lower/higher outside
+blocks. The filter is an actual infix. No cut edge path is assumed.
+
+Frozen induced empty-line consumer: actual clause (1b) forces every
+layer-empty occurrence to cross that layer; the exact F adapter applies
+to arbitrary supplied representatives. The raw-identity crossing
+embedding is not an equivalence or a global-root theorem.
+
+```text
+Boltzmann/Molecule/LayerCutEdgeCarriers.lean
+  27e728560f03558e0607ca3d3bdb97cdb6830ba32c7ffe10593f772de61f8ed3
+  203 lines / 9649 bytes / imports 2 / public 20 / private 0
+Boltzmann/Molecule/LayerCutEdgeForms.lean
+  cb0f69564a002c6ce997ba54b5643cc75c5fd5414e03a41fef2b382f57a97bd8
+  157 lines / 7442 bytes / imports 1 / public 13 / private 0
+Boltzmann/Molecule/LayerEdgePortFibers.lean
+  bb4ebfbf21679f054758aa39e196b3a2cc6a2353fc21338c2b2d0fdc91b2ec67
+  247 lines / 12723 bytes / imports 1 / public 22 / private 0
+Boltzmann/Molecule/LayerTraversalIntervals.lean
+  7160c3c73a876c4af28682f7822f3b36516685ccae99667c436633a2912b0754
+  160 lines / 7867 bytes / imports 4 / public 6 / private 1
+Boltzmann/Molecule/LayerInducedEmptyRoots.lean
+  73473cb7bc464c135ab9f802e228125a946b7266063c43253a2ceb3c20119693
+  79 lines / 3719 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LayerCutEdgeArity.lean
+  a9cf57a7d8b6226937eede8cd06dce5fe9bce7fc960f07181da2feb4c5828d02
+  181 lines / 8753 bytes / imports 2 / public 8 / private 2
+```
+
+Six final sources contain 1027 lines / 50153 bytes / 11 imports / 73 public /
+3 private declarations.
+All six strict source checks pass, with 73 exact public registrations.
+Predecessor `aca9d5d`; full verification and independent audits are in
+CYCLE-226 progress. Complete relevant source pages and Figure 11 were
+inspected. No paper carrier, quantifier, analytic measure, BG/input factor,
+normalization, error, or conclusion is changed.
+
+No full cut oriented path, finite-named temporal MoleculeData, exact
+single-layer regularity, full reverse molecule coverage, arbitrary-source
+required kernel, general source-class descent, finite root fiber,
+unconditional qualifying existence, complete (5.71)/(5.88), singleton
+summation resolution, Proposition 7.2, or Theorem 1 is claimed.

@@ -10333,3 +10333,72 @@ General source-class descent, arbitrary-source required kernel, full
 reverse molecule coverage, finite root fibers, complete (5.71)/(5.88),
 singleton summation resolution, Proposition 7.2, and Theorem 1 remain open.
 No unconditional qualifying representative existence is asserted.
+
+## 2026-09-05 - CYCLE 226: exact temporal edge and traversal dependencies
+
+Definitions 3.1, 3.18--3.20, and the same-line merge before (5.88),
+printed pages 25--27, 31--32, and 57--58 with Figure 11, now have the
+following further exact implementation bridges. Retained forms use the
+ordinary Definition 8.1(3) rule on complete pages 67--68, not the distinct
+Definition 8.3 asymmetric surgery.
+
+- `Boltzmann/Molecule/LayerCutEdgeCarriers.lean`: literal original
+  incident edges plus existing induced-empty-line carrier; actual port
+  and owner maps; whole occurring-line coverage; exact singleton empty
+  owner fiber; complete raw-port identity equivalence.
+- `Boltzmann/Molecule/LayerCutEdgeForms.lean`: equality iff the original
+  unique induced-form specification; bond/free/inherited status cases;
+  exact empty-branch and zero-actual-port characterizations.
+- `Boltzmann/Molecule/LayerEdgePortFibers.lean`: original full/side port
+  fiber equivalences and exact SAME-edge retained 2/1/0 arity, including
+  one port per side of a fully retained bond.
+- `Boltzmann/Molecule/LayerCutEdgeArity.lean`: full/side fiber transport
+  to the actual candidate map, total actual-form arity and each-side-one
+  bond law. No desired arity or target molecule is an input.
+- `Boltzmann/Molecule/LayerTraversalIntervals.lean`: actual walk-index
+  monotonicity, exact same-layer interval fibers, and literal filtered
+  atom-block decomposition/infix with strict outside bounds.
+- `Boltzmann/Molecule/LayerInducedEmptyRoots.lean`: existing induced
+  empty convention implies local crossing under clause (1b), arbitrary
+  ExactF adapter, and identity-preserving embedding.
+
+These are exact structural dependencies, not the full (5.88) quotient,
+sum, integral, or reverse molecule reconstruction. Empty slots retain all
+actual occurring layer-empty lines, including globally nonempty ones;
+local roots are not confused with roots of the whole molecule. Inherited
+free/fixed status is not overwritten. Counts are derived from explicit
+same-edge fibers, never used in place of incidence identity.
+
+```text
+Boltzmann/Molecule/LayerCutEdgeCarriers.lean
+  27e728560f03558e0607ca3d3bdb97cdb6830ba32c7ffe10593f772de61f8ed3
+  203 lines / 9649 bytes / imports 2 / public 20 / private 0
+Boltzmann/Molecule/LayerCutEdgeForms.lean
+  cb0f69564a002c6ce997ba54b5643cc75c5fd5414e03a41fef2b382f57a97bd8
+  157 lines / 7442 bytes / imports 1 / public 13 / private 0
+Boltzmann/Molecule/LayerEdgePortFibers.lean
+  bb4ebfbf21679f054758aa39e196b3a2cc6a2353fc21338c2b2d0fdc91b2ec67
+  247 lines / 12723 bytes / imports 1 / public 22 / private 0
+Boltzmann/Molecule/LayerTraversalIntervals.lean
+  7160c3c73a876c4af28682f7822f3b36516685ccae99667c436633a2912b0754
+  160 lines / 7867 bytes / imports 4 / public 6 / private 1
+Boltzmann/Molecule/LayerInducedEmptyRoots.lean
+  73473cb7bc464c135ab9f802e228125a946b7266063c43253a2ceb3c20119693
+  79 lines / 3719 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LayerCutEdgeArity.lean
+  a9cf57a7d8b6226937eede8cd06dce5fe9bce7fc960f07181da2feb4c5828d02
+  181 lines / 8753 bytes / imports 2 / public 8 / private 2
+```
+
+Six final sources contain 1027 lines / 50153 bytes / 11 imports / 73 public /
+3 private declarations.
+All six final sources pass strict trust-zero compilation; all 73 public
+declarations are registered exactly once in source order. Full verification
+is in CYCLE-226 progress. Complete pages 25--27, 31--32, 57--58, and
+67--68 were read, Figure 11 inspected, and the locked hash is unchanged.
+No paper quantifier, carrier, or analytic normalization changes.
+Full cut paths and temporal MoleculeData, exact single-layer regularity,
+full reverse coverage, general source-class descent, arbitrary-source
+required kernels, finite root fibers, complete (5.71)/(5.88), singleton
+summation resolution, Proposition 7.2, and Theorem 1 remain open.
+No unconditional qualifying representative existence is asserted.
