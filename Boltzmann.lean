@@ -884,8 +884,12 @@ import Boltzmann.Molecule.InitialLinkFactorBounds
 import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
 import Boltzmann.Molecule.Isomorphism
 import Boltzmann.Molecule.Labeling
+import Boltzmann.Molecule.LayerAtomPortCarriers
 import Boltzmann.Molecule.LayerCSkeletonBondCAnchors
 import Boltzmann.Molecule.LayerLineAggregation
+import Boltzmann.Molecule.LayerOccurrenceInterfaces
+import Boltzmann.Molecule.LayerOccurrenceQuotient
+import Boltzmann.Molecule.LayerOccurrenceRelation
 import Boltzmann.Molecule.Layering
 import Boltzmann.Molecule.LineCollisionGraph
 import Boltzmann.Molecule.LinePath

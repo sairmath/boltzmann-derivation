@@ -14022,3 +14022,68 @@ general source-class descent, universal required kernel, reverse coverage,
 finite root fiber, unconditional qualifying representative existence,
 complete (5.71)/(5.88), singleton summation resolution, Proposition 7.2,
 or Theorem 1 is claimed.
+
+## 2026-09-05 - CYCLE 225: exact arbitrary-target layer quotient and port fibers
+
+Source: locked arXiv:2408.07818v3, SHA256
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed;
+actual molecule/lifespan carriers in Definition 3.1, pages 25--27;
+occurring/crossing sets and corrected regular F in Definitions 3.18--3.20,
+pages 31--32; same-line merge before (5.88), pages 57--58 and Figure 11.
+
+Frozen relation: for ANY MoleculeData and TWO actual layer occurrences,
+EqvGen of same-line ADJACENT physical-layer steps iff actual raw-line
+equality. The converse constructs every intermediate occurrence from
+endpoint lifespan inequalities. No owner-equality quotient, all-line
+coverage, atom witness, label, kernel, sequence, or target equivalence
+is assumed.
+
+Frozen whole carrier: `layerOccurrenceQuotientEquivLine` is an explicit
+equivalence from that generated quotient to the ORIGINAL raw Line carrier
+under the EXISTING AllParticleLinesHaveNonemptyLifespan boundary.
+The owner is injective unconditionally; its surjectivity iff that boundary
+is independently proved. The inverse uses each raw line's actual startLayer,
+including atom-free lines. The ExactF adapter extracts that boundary from
+the arbitrary supplied corrected representative, not from a presumed
+forward sequence. The target occurrence label-kernel iff remains limited
+to that target's original injective LineLabeling.
+
+Frozen interfaces: literal crossing-line carrier iff/equivalence with
+actual adjacent occurring-line pairs of the same raw line; both projections
+and inverse projections preserve identity. Top crossing/root equivalence
+uses the original sentinel predicate, not a fabricated physical layer.
+
+Frozen port fibers: literal atomsAt subtype and original ports selected by
+their original atom's layer, complete original full/side fiber equivalences,
+raw erasure laws, exact per-fiber cardinality, and pointwise two-top/two-bottom
+arity at every retained atom. The port-owner ExactLayerLine map uses only
+the supplied original atom-lifespan condition and preserves raw incidence.
+No aggregate identity is used to infer per-atom or per-line facts.
+
+```text
+Boltzmann/Molecule/LayerOccurrenceRelation.lean
+  f20852f51193bd9d0e1620df406fe6dde48a5ac14ba760c7aab7bfcdcac06f9e
+  117 lines / 5379 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LayerOccurrenceInterfaces.lean
+  21099a9756efa485a59763c5425eebd56072f25320de2819aaee20f29beaf540
+  126 lines / 5884 bytes / imports 1 / public 11 / private 0
+Boltzmann/Molecule/LayerAtomPortCarriers.lean
+  ec4a9a25d484b0f8099be27bb1a6c892ad19f2d636cf7b1122901f214d6af47d
+  207 lines / 9742 bytes / imports 1 / public 16 / private 0
+Boltzmann/Molecule/LayerOccurrenceQuotient.lean
+  7be587affc151355e08bf32838a0069a9e06dfbd749f5672e344e4831d021907
+  177 lines / 8186 bytes / imports 1 / public 18 / private 0
+```
+
+All four sources pass strict trust-zero compilation; all 49 explicit public
+declarations are registered once in source order. Predecessor `f04ad16`;
+full staged verification and independent audits are in CYCLE-225 progress.
+Complete relevant pages and Figure 11 were inspected. No paper carrier,
+quantifier dependency, measure, BG factor, input factor, normalization,
+error term, or analytic conclusion changes.
+
+No standalone temporal cut molecule, exact cut regularity, complete
+reverse molecule reassembly, arbitrary-source required kernel, general
+source-class descent, finite root fiber, unconditional qualifying
+representative existence, complete (5.71)/(5.88), singleton summation
+resolution, Proposition 7.2, or Theorem 1 is claimed.
