@@ -10046,3 +10046,45 @@ is in the CYCLE-220 progress entry. The required-label kernel, general
 source-quotient compatibility, reverse layer coverage, complete (5.71)/(5.88)
 identities, root-fiber enumeration, Proposition 7.2, and Theorem 1 remain
 outside these claims.
+
+### CYCLE 221: full fresh/original candidate isomorphism
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Bottom-end/particle-line bijection, Definitions 3.1(2)--(3) and 3.6(1), printed pp. 26--27 | `Boltzmann.Molecule.RawIncidenceIso.bottomEndPairToLinePair_map`, `Boltzmann.Molecule.RawIncidenceIso.linkEnds_map_iff_linkLines_map` | Actual incidence-isomorphism transport of complete unordered bottom-end pairs is equivalent to complete line-pair transport; no pair orientation, diagonal case, or raw identity is lost. |
+| Full source incidence, Definition 3.1, printed pp. 25--26; merge before (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588FreshTaggedAtomEquiv`, `Boltzmann.HardSphere.equation588FreshCandidateRawPortEquiv` and carrier naming laws | All actual tagged atom/port/link/edge entities and implemented atom/port/link carriers are transported through explicit equivalences, retaining incidence and exact atom layers. |
+| Complete line/end compression and Figure 11, printed pp. 57--58 | `Boltzmann.HardSphere.equation588FreshCompressionRunEquiv`, `Boltzmann.HardSphere.equation588FreshGlobalCompressionBondEquiv`, `Boltzmann.HardSphere.equation588FreshGlobalEdgeSlotEquiv` | Whole occurrence/run witnesses, both boundary roles and ports, and all three final edge branches are equivalent; no finite-enumeration identification. |
+| Particle-line lifespans and roots, Definitions 3.1(2) and 3.3, printed p. 26 | `Boltzmann.HardSphere.equation588FreshCandidate_startLayer`, `Boltzmann.HardSphere.equation588FreshCandidate_finishLayer`, `Boltzmann.HardSphere.equation588FreshCandidate_rootLabel` | Actual occurring/crossing witnesses and candidate-specific coverage give full endpoint preservation. Root labels additionally require the original full inherited kernel. |
+| Complete molecule structure, Definition 3.1, printed pp. 25--26; merge after (5.88), printed p. 58 | `Boltzmann.HardSphere.equation588FreshGlobalPortEdge_map`, `Boltzmann.HardSphere.equation588FreshCandidateRawIncidenceIso`, `Boltzmann.HardSphere.equation588FreshCandidateMoleculeDataIso` | Full port partition, all five raw carriers and maps, exact layers, and full initial-link endpoints construct a real structural isomorphism under the required kernel. |
+| Definition 3.3 root-label equivalence, printed p. 26; exact H fiber after (5.88), printed p. 58 | `Boltzmann.HardSphere.equation588FreshCandidateLabeledMoleculeIsoOriginal`, `Boltzmann.HardSphere.equation588FreshCandidateSourceExactFRootFiberOfLiteralInitialForest_eq_original` | With the original inherited kernel and displayed forest/cap inputs, an actual labeled isomorphism proves equality of the two forward root-fiber values. Not arbitrary source-class independence. |
+
+```text
+Boltzmann/Molecule/InitialLinkEndpointIsomorphism.lean
+  1bacf8b4cd2ac84ddfda5fa68379bdf551c532cd0a1f7316bf567c4d41b0a9f8
+  53 lines / 2250 bytes / imports 1 / public 2 / private 0
+Boltzmann/HardSphere/Equation588FreshTaggedCarriers.lean
+  e7107ce1af16aeb20278a2944108bc4aee3ebfa1af7362ed28123f1d17f9be62
+  378 lines / 21167 bytes / imports 2 / public 31 / private 0
+Boltzmann/HardSphere/Equation588FreshGlobalEdgeSlots.lean
+  bebbcea0c8480f80238d8ad01b53dd943251102eb757d06d92ffbcb1c0b82ee0
+  345 lines / 18526 bytes / imports 3 / public 22 / private 0
+Boltzmann/HardSphere/Equation588FreshLineLayers.lean
+  8dd29e4025907318391dacb4859087dcc3534ef493674c4ad6e465667531e596
+  238 lines / 12971 bytes / imports 3 / public 7 / private 0
+Boltzmann/HardSphere/Equation588FreshInitialLinkLines.lean
+  c7a4ff8274c38ef3bbf37495dcb37922c2ecd22812206f15f4f22f87acab3299
+  79 lines / 3636 bytes / imports 2 / public 3 / private 0
+Boltzmann/HardSphere/Equation588FreshRawIncidenceIso.lean
+  568242cf095ef6b3386ff26120730352d1a08f1a58cb674f2f9a7f6781412085
+  105 lines / 5112 bytes / imports 1 / public 3 / private 0
+Boltzmann/HardSphere/Equation588FreshCandidateMoleculeIso.lean
+  7a7b1221a673243ade5ed73915d6962192578c34dbb603fa411f27ee8b557e8f
+  117 lines / 5824 bytes / imports 5 / public 5 / private 0
+```
+
+All 73 public declarations are registered once in source order, and every
+final source passes strict trust-zero compilation. Full checkpoint evidence
+is in the CYCLE-221 progress entry. Complete relevant source pages and
+Figure 11 were inspected. No universal kernel, arbitrary source-class
+compatibility, reverse coverage, root-fiber enumeration, complete (5.71)/
+(5.88), Proposition 7.2, or Theorem 1 is asserted.
