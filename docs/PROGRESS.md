@@ -27321,3 +27321,132 @@ full reverse molecule coverage, fixed-root finite enumeration, complete
 (5.71)/(5.88), the recorded singleton/no-isolated summation issue,
 Proposition 7.2, and Theorem 1 remain open. No unconditional qualifying
 representative existence is asserted. No push.
+
+## 2026-09-05 - CYCLE 226: literal temporal edge forms, full pointwise arity, and path intervals
+
+CYCLE 226 closes the local edge-incidence and actual atom-contiguity
+dependencies for arbitrary-target temporal layer recovery. The complete
+candidate edge carrier, owner and port maps, exact source-determined
+forms, and ALL per-edge arities are now constructed and proved.
+No cut MoleculeData, target path certificate, or reverse preimage is assumed.
+
+The carrier is the disjoint sum of original edges meeting the actual
+atomsAt layer and the EXISTING IsInducedEmptyLineAt raw-line subtype.
+The latter contributes ONE synthetic empty slot per actual occurring line
+with no atom in that layer. This includes ambient nonempty lines passing
+through atom-free layers, not only globally empty particle lines.
+Original empty ends cannot enter the retained atomic-incidence branch.
+All actual layer ports map to their original retained edge identity.
+Each complete edge owner is an actual ExactLayerLine, and every occurring
+line has a candidate edge. The owner fiber of each induced empty line is
+explicitly equivalent to Unit: its one actual empty slot. No retained
+edge has that owner, by the original atom-intersection witness.
+
+Retained forms use the unique AtomSubmoleculeInducedEdgeForm and an
+explicit equality IFF that original source specification. Internal bonds
+remain bonds; boundary bonds become FREE nonempty ends by Definition
+8.1(3); inherited nonbond ends keep their original free/fixed status.
+This is NOT the asymmetric free/fixed operation of Definition 8.3.
+The synthetic branch has emptyEnd form. The complete candidate has
+emptyEnd form iff it is in that branch, and iff it has no actual layer
+port. No IsFull premise is invented for arbitrary corrected ExactF.
+
+Full and side-resolved original edge fibers are explicitly equivalent
+to the literal filtered original port finsets, preserving raw ports in
+both directions. All-retained bonds keep both ports and one on EACH
+side. A crossing bond has one retained port by an actual retained and
+omitted witness in THAT same original two-port fiber. Retained original
+nonempty ends have one port, and original empty/absent edges have none.
+Each invocation uses the original arity law at the SAME edge. No termwise
+fact is inferred from an aggregate count.
+
+The final LayerCutEdgeArity consumer connects these actual fibers to the
+ACTUAL candidate port-to-edge map through explicit full/side equivalences.
+Its total theorem matches the actual assigned EdgeForm: bond gives 2,
+either free or fixed nonemptyEnd gives 1, and emptyEnd gives 0.
+Branch corollaries and the actual-bond side theorem retain this exact
+carrier. Each side of a bond has one port by original orientation, not
+by splitting a total count of two. The private source-specification
+induction assumes neither a target arity nor target well-formedness.
+
+For an actual original LineTraversal, ParentLayersMonotone alone proves
+non-strict layer ordering at all exact finite atom positions. Equal layer
+endpoints force every intermediate atom to have that layer. The exact
+position fiber is order-connected, and the original atom list decomposes
+as a strictly lower-layer prefix, its LITERAL same-layer filter, and a
+strictly higher-layer suffix. The filter is an actual list infix,
+including absent-layer and zero-step cases. No strict parent inequality,
+nodup/coverage hypothesis, or path enumeration replacement is introduced.
+
+Original clause (1b) also forces every induced empty line to cross its
+physical layer: the connection alternative supplies a forbidden layer
+atom. The arbitrary ExactF adapter extracts its actual clause (1b).
+The raw-identity embedding into the crossing carrier is NOT advertised
+as an equivalence: crossing lines can have atoms. A local crossing line
+need not be a root of the whole molecule.
+
+Complete locked-paper pages 25--27, 31--32, 57--58, and 67--68 were read,
+including surrounding prose, and Figure 11 was visually reinspected.
+The locked PDF SHA256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No particle carrier, quantifier dependency, measure, BG factor, input
+factor, normalization, error term, or analytic conclusion is changed.
+
+```text
+Boltzmann/Molecule/LayerCutEdgeCarriers.lean
+  27e728560f03558e0607ca3d3bdb97cdb6830ba32c7ffe10593f772de61f8ed3
+  203 lines / 9649 bytes / imports 2 / public 20 / private 0
+Boltzmann/Molecule/LayerCutEdgeForms.lean
+  cb0f69564a002c6ce997ba54b5643cc75c5fd5414e03a41fef2b382f57a97bd8
+  157 lines / 7442 bytes / imports 1 / public 13 / private 0
+Boltzmann/Molecule/LayerEdgePortFibers.lean
+  bb4ebfbf21679f054758aa39e196b3a2cc6a2353fc21338c2b2d0fdc91b2ec67
+  247 lines / 12723 bytes / imports 1 / public 22 / private 0
+Boltzmann/Molecule/LayerTraversalIntervals.lean
+  7160c3c73a876c4af28682f7822f3b36516685ccae99667c436633a2912b0754
+  160 lines / 7867 bytes / imports 4 / public 6 / private 1
+Boltzmann/Molecule/LayerInducedEmptyRoots.lean
+  73473cb7bc464c135ab9f802e228125a946b7266063c43253a2ceb3c20119693
+  79 lines / 3719 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LayerCutEdgeArity.lean
+  a9cf57a7d8b6226937eede8cd06dce5fe9bce7fc960f07181da2feb4c5828d02
+  181 lines / 8753 bytes / imports 2 / public 8 / private 2
+```
+
+The verified predecessor is
+`aca9d5de974be2601dd56b10126236e87e488859`.
+Six final sources contain 1027 lines / 50153 bytes / 11 imports / 73 public /
+3 private declarations.
+Every final source passes
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+All 73 explicit public declarations are registered exactly once in source
+order in both ledgers, and all six new umbrella imports occur once.
+Strict umbrella and full public-audit logs are
+`tmp/c226-umbrella-strict.log` and `tmp/c226-axioms-strict.log`.
+The stable staged `tmp/c226-verify.log` passes all ten gates:
+9631 build jobs, 975 umbrella modules, 976 trust-scanned Lean files,
+975-module/2050-edge DAG, 7323 audited public declarations, 9476 blueprint
+declarations, English 16, and documentation links 16 files/11 local links.
+Only `[propext, Classical.choice, Quot.sound]` are used. Gate 9 skips
+the absent Examples target; it is not described as a compiled example.
+All six ignored prototypes were strictly compiled before promotion.
+Independent complete semantic reviews cover all six modules; normalized
+proof bodies, source hashes, exact registrations, and all four ledgers
+are independently audited. Prototype elaboration fixes preserve statements
+and introduce no weakened premises.
+
+NEXT: use the proved contiguous actual atom block to construct its complete
+oriented edge traversal. Prove that the two immediate boundary edges and
+internal edges exhaust the retained ownership fiber, preserving actual
+seriality, ParentVia, nodup, unique ends, and empty-slot conventions.
+Then transport the complete literal carriers to finite Identity carriers,
+construct full temporal cut MoleculeData, and prove exact single-layer
+regularity and arbitrary-target reassembly. Local edge arity and atom
+contiguity do not themselves imply a full oriented path certificate.
+
+The CYCLE-224 coherent-source quotient/reindexing frontier also remains.
+General source-class descent, arbitrary-source required kernels, full
+reverse molecule coverage, finite root fibers, complete (5.71)/(5.88),
+the singleton/no-isolated summation issue, Proposition 7.2, and Theorem 1
+remain open. No unconditional qualifying representative existence is
+asserted. No push.

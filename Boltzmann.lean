@@ -886,10 +886,16 @@ import Boltzmann.Molecule.Isomorphism
 import Boltzmann.Molecule.Labeling
 import Boltzmann.Molecule.LayerAtomPortCarriers
 import Boltzmann.Molecule.LayerCSkeletonBondCAnchors
+import Boltzmann.Molecule.LayerCutEdgeArity
+import Boltzmann.Molecule.LayerCutEdgeCarriers
+import Boltzmann.Molecule.LayerCutEdgeForms
+import Boltzmann.Molecule.LayerEdgePortFibers
+import Boltzmann.Molecule.LayerInducedEmptyRoots
 import Boltzmann.Molecule.LayerLineAggregation
 import Boltzmann.Molecule.LayerOccurrenceInterfaces
 import Boltzmann.Molecule.LayerOccurrenceQuotient
 import Boltzmann.Molecule.LayerOccurrenceRelation
+import Boltzmann.Molecule.LayerTraversalIntervals
 import Boltzmann.Molecule.Layering
 import Boltzmann.Molecule.LineCollisionGraph
 import Boltzmann.Molecule.LinePath

@@ -7,14 +7,14 @@ audit trail.
 
 ## Current operational frontier (2026-09-05)
 
-CYCLE 225 proves arbitrary-target layer occurrence recovery: the actual
-adjacent-layer quotient is equivalent to the whole raw Line carrier under
-the existing all-line boundary, supplied by every corrected exact F.
-Exact crossing interfaces and literal layer atom/port fibers are also
-proved. See Section 58 and the CYCLE-225 entry in `PROGRESS.md`.
-Full temporal cut molecules, reverse molecule coverage, general source-class
-descent, finite enumeration, and the full (5.88) identity remain open.
-The previous verified commit is `f04ad16`.
+CYCLE 226 proves the complete literal temporal-layer edge carrier, exact
+source-determined edge forms, actual per-edge 2/1/0 arity and each bond's
+side uniqueness, plus contiguous same-layer blocks in actual traversals.
+Induced empty lines are proved to cross their layer under clause (1b).
+See Section 59 and the CYCLE-226 entry in `PROGRESS.md`.
+Full cut oriented paths and MoleculeData, reverse molecule coverage,
+source-class descent, finite enumeration, and full (5.88) remain open.
+The previous verified commit is `aca9d5d`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
 workflow. The exact forward constructor is proved under the displayed
@@ -4960,6 +4960,76 @@ that temporal cut. The line quotient now covers arbitrary corrected
 targets, but no complete forward preimage follows just from line recovery.
 Coherent-source quotient/reindexing and root-only source-class interface
 obstructions from CYCLE 224 also remain.
+
+General source-class descent, arbitrary-source required kernels, full
+reverse molecule coverage, finite root fibers, complete (5.71)/(5.88),
+singleton summation resolution, Proposition 7.2, and Theorem 1 remain open.
+No unconditional qualifying representative existence is asserted. No push.
+
+## 59. CYCLE 226: actual temporal edge incidence and contiguous layer blocks
+
+The verified predecessor is `aca9d5d`. The candidate temporal-layer
+edge carrier, actual incidence maps, source-determined forms, and complete
+pointwise edge arity are now PROVED without a target molecule hypothesis.
+
+1. LayerCutEdgeCarriers keeps original edges meeting atomsAt and exactly
+   one IsInducedEmptyLineAt slot per actual occurring layer-empty line.
+   Full owner coverage, literal port ownership, raw-identity fiber
+   equivalence, and the WHOLE empty owner fiber equivalence to Unit hold.
+2. LayerCutEdgeForms chooses the unique ordinary sub-molecule edge form
+   with an explicit iff bridge. Internal bonds stay bonds, boundary bonds
+   become free ends, and inherited end status is retained. This is
+   Definition 8.1(3), NOT Definition 8.3 asymmetric cutting. Complete
+   empty-form iff and zero-actual-port iff identify precisely the empty
+   slot branch. Do not silently assume arbitrary ExactF is full.
+3. LayerEdgePortFibers retains full and side-resolved original port
+   fibers, using explicit raw-identity equivalences. Same-edge arity laws
+   prove the exact 2/1/0 cases with actual retained/omitted witnesses.
+4. LayerCutEdgeArity transports those laws to the actual candidate
+   port-to-edge map and its actual assigned form. The total match theorem,
+   all form-specific cases, and each-side-one bond theorem are PROVED.
+5. LayerTraversalIntervals proves actual finite-index monotonicity,
+   same-layer interval convexity, and a literal same-layer FILTER BLOCK
+   in the original traversal list. Only ParentLayersMonotone is required.
+6. LayerInducedEmptyRoots uses actual clause (1b) to prove empty
+   occurrences cross their layer, with an arbitrary ExactF adapter and
+   raw-identity embedding. Local crossing is not global-root status.
+
+```text
+Boltzmann/Molecule/LayerCutEdgeCarriers.lean
+  27e728560f03558e0607ca3d3bdb97cdb6830ba32c7ffe10593f772de61f8ed3
+  203 lines / 9649 bytes / imports 2 / public 20 / private 0
+Boltzmann/Molecule/LayerCutEdgeForms.lean
+  cb0f69564a002c6ce997ba54b5643cc75c5fd5414e03a41fef2b382f57a97bd8
+  157 lines / 7442 bytes / imports 1 / public 13 / private 0
+Boltzmann/Molecule/LayerEdgePortFibers.lean
+  bb4ebfbf21679f054758aa39e196b3a2cc6a2353fc21338c2b2d0fdc91b2ec67
+  247 lines / 12723 bytes / imports 1 / public 22 / private 0
+Boltzmann/Molecule/LayerTraversalIntervals.lean
+  7160c3c73a876c4af28682f7822f3b36516685ccae99667c436633a2912b0754
+  160 lines / 7867 bytes / imports 4 / public 6 / private 1
+Boltzmann/Molecule/LayerInducedEmptyRoots.lean
+  73473cb7bc464c135ab9f802e228125a946b7266063c43253a2ceb3c20119693
+  79 lines / 3719 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LayerCutEdgeArity.lean
+  a9cf57a7d8b6226937eede8cd06dce5fe9bce7fc960f07181da2feb4c5828d02
+  181 lines / 8753 bytes / imports 2 / public 8 / private 2
+```
+
+Six final sources contain 1027 lines / 50153 bytes / 11 imports / 73 public /
+3 private declarations.
+All six final sources, umbrella, and public audit pass strict trust-zero
+compilation; 73 exact public registrations and six imports each occur once.
+Full staged ten-gate evidence, paper context, Figure 11, and independent
+semantic/proof-transform/frozen-ledger audits are in CYCLE-226 progress.
+
+NEXT: actual boundary/internal-edge exhaustion and the full restricted
+LineTraversal/FormsOrientedLinePath, including nodup and unique ends.
+The existing contiguous atom block is stronger than connectivity but does
+not yet provide this edge traversal. Then actual finite-carrier naming,
+full temporal cut MoleculeData, exact single-layer regularity, and
+arbitrary-target reassembly. Do not package those missing conclusions as
+new opaque assumptions. CYCLE-224 source-interface descent remains open.
 
 General source-class descent, arbitrary-source required kernels, full
 reverse molecule coverage, finite root fibers, complete (5.71)/(5.88),
