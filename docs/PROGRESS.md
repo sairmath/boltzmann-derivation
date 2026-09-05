@@ -26195,3 +26195,72 @@ the explicit atom and occurring-line equivalences, then construct the exact
 `LayerComponent` equivalence needed by corrected Definition 3.20.  Keep the
 crossing carrier bridge explicit and do not replace component transport by a
 cardinality equality.
+
+## 2026-09-04 - CYCLE 215: complete candidate Definition 3.20(1b)
+
+CYCLE 215 closes both quantified conjuncts of corrected Definition 3.20(1b)
+at every physical layer of the equation-(5.88) candidate, from the exact
+source representative sequence alone.  No inherited-label kernel, cluster
+transport assumption, or additional forest or particle-cap premise is used.
+
+First, candidate parent adjacency between two encoded atoms of one fixed
+piece is equivalent to source parent adjacency.  The reverse classification
+excludes a cross-piece compression bond by its strict piece-index increase.
+The exact layer-atom equivalence transports bond adjacency and the generated
+bond relation in both directions, then descends through `Quotient.congr` to
+an explicit atom-bond `LayerComponent` equivalence with an atom-owner law.
+
+Next, encoded `AtomOnLine` is proved equivalent to literal source incidence.
+Its reverse proof decodes the actual raw port, recovers its dependent source
+piece from the port atom, and reflects the line owner through fixed-piece
+injectivity.  This gives exact `LinesConnectedVia` and
+`LineMeetsLayerComponent` equivalences.  Finally, the exact Definition-5.7/
+3.20 source bridge supplies each source piece's complete clause (1b);
+occurring lines, crossing lines, and component witnesses are transported
+pointwise.  An explicit piece-index/candidate-layer equivalence extends the
+result to all physical candidate layers.
+
+The locked PDF hash was checked, and printed pages 31--32 and 57--58 were
+reread, including the two clause-(1b) requirements and the gluing
+correspondence following equation (5.88).
+
+The frozen production files are:
+
+```text
+Boltzmann/HardSphere/Equation588CandidateLayerComponentEquiv.lean
+  230c573c5418d1fbd8cb8c7f0c388df373a153abd198b6b0dc97ceeb780b9031
+  272 lines / 12488 bytes / imports 2 / public 11 / private 0
+Boltzmann/HardSphere/Equation588CandidateLayerIncidenceEquiv.lean
+  243148b9c2787be5e1ec1ee3997c8fb4846c6c7f9c33050c569b8ae83cd58916
+  166 lines / 8322 bytes / imports 1 / public 3 / private 0
+Boltzmann/HardSphere/Equation588CandidateClauseB.lean
+  a9013315e24442665559e77c6834ba0369c56f93baf2fd066d383dd0fb868bba
+  144 lines / 6793 bytes / imports 3 / public 6 / private 0
+```
+
+The clean verified predecessor is
+`6b12670f1442384f307f20f0a7494bc05aeee133`.  All three production files
+pass strict final-byte compilation with trust zero, warnings as errors, and
+automatic implicit parameters disabled.  All twenty explicit public
+declarations are registered exactly once in source order in both registries.
+Full verification passes all ten gates: 9576 build jobs, 920 umbrella
+modules, 921 trust-scanned Lean files, a 920-module/1931-edge DAG, 6809
+audited declarations, 8962 blueprint declarations, English 16, and links
+16 files/11 local links.  Every audited declaration uses only
+`[propext, Classical.choice, Quot.sound]`.  The umbrella and full public
+audit also pass explicit strict trust-zero compilation.  Independent
+read-only semantic, registration, and hash-ledger review passes.
+The local verification output is kept in `tmp/c215-verify.log`, with
+separate strict logs `tmp/c215-umbrella-strict.log` and
+`tmp/c215-axioms-strict.log`.  No push.
+
+This closes clause (1b), not the complete representative.  The line-based
+`ExactLayerComponent` and `ExactLayerCluster` used by corrected clauses
+(1a)/(1c) are separate carriers from the atom-bond components proved here.
+Their transport and the C-skeleton recollision comparison, O-auxiliary
+forest, bottom initial-link forest, intermediate root caps, and clause (1d)
+remain the production frontier.  An arbitrary stored sequence has no
+bottom-link-forest or intermediate-root-cap premise; the stronger source
+summation domain must supply those conditions.  The inherited-label kernel
+also remains explicit.  No equation (5.88), Proposition 7.2, or Theorem 1
+is asserted.
