@@ -9963,7 +9963,7 @@ the full equation-(5.88) sum/integral identity or a downstream analytic result.
 | Exact parameter hierarchy (1.32), printed p. 14; literal root subsets in (5.86)--(5.87), printed p. 57 | `Boltzmann.HardSphere.equation587Parameter_strictParticleCap_le_previous`, `Boltzmann.HardSphere.equation587Sequence_allRootCaps_of_terminalCap`, `Boltzmann.HardSphere.equation587Sequence_allRootCaps_of_paperLabelSubset` | Exact recurrence and literal subset inclusion propagate all caps, including zero, from the actual terminal source-domain cap. Dimension zero is proved separately, not excluded. |
 | Definition 3.20 and (5.88), printed pp. 31--32 and 58 | `Boltzmann.HardSphere.equation588Candidate_exactIsFRepresentative_iff_terminalCap_and_firstForest` | Under pregluing and the explicit label kernel, complete representative membership is equivalent to terminal cap and first-piece bottom forest. |
 | The literal no-isolated forest L after (5.71), printed p. 54, carried into (5.87), printed p. 57 | `Boltzmann.HardSphere.Equation571InitialForestSummand`, `Boltzmann.HardSphere.Equation571InitialForestSummand.Realizes`, `Boltzmann.HardSphere.Equation571InitialForestSummand.linkEquivOfRealizes` | Models the exact unordered pair summand and recovers all actual initial-link identities from full endpoint-pair equality. No graph result is inserted as a realization field. |
-| H0 support and complete bottom initial links, Definition 3.1(3) and correspondence after (5.88), printed pp. 25 and 58 | `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.isForest_of_vertexEmbedding_edgeEquiv`, `Boltzmann.HardSphere.Equation571InitialForestSummand.bottomInitialLinkGraphIsForest_of_realizes` | Derives source ranked orientation and extends the graph along an actual vertex embedding and complete edge equivalence. Unlinked bottom lines remain isolated rather than being removed. |
+| H0 support and complete bottom initial links, Definition 3.1(3) and correspondence after (5.88), printed pp. 26 and 58 | `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.isForest_of_vertexEmbedding_edgeEquiv`, `Boltzmann.HardSphere.Equation571InitialForestSummand.bottomInitialLinkGraphIsForest_of_realizes` | Derives source ranked orientation and extends the graph along an actual vertex embedding and complete edge equivalence. Unlinked bottom lines remain isolated rather than being removed. |
 | Full Definition 3.20 and the prescribed root fiber after (5.88), printed pp. 31--32 and 58 | `Boltzmann.HardSphere.equation588PregluingDataOfLiteralInitialForest`, `Boltzmann.HardSphere.equation588Candidate_exactIsFRepresentative_of_literalInitialForest`, `Boltzmann.HardSphere.equation588CandidateSourceExactFRootFiberOfLiteralInitialForest` | Derives pregluing support, every corrected representative clause, and the actual H root-fiber member from the sequence, label kernel, terminal cap, literal source forest, and complete endpoint realization. Forward construction only. |
 
 ```text
@@ -9986,3 +9986,35 @@ final source passes strict trust-zero compilation. Full checkpoint evidence
 is in the CYCLE-218 progress entry. No arbitrary source realization,
 quotient coherence, reverse coverage, full (5.71)/(5.88) sum identity,
 enumeration, Proposition 7.2, or Theorem 1 is asserted.
+
+### CYCLE 219: exact canonical forest realization and uniqueness
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Complete initial-link graph, Definition 3.1(3), printed p. 26; forest L after (5.71), printed p. 54 | `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.isForest_of_vertexEmbedding_edgeEquiv_reverse`, `Boltzmann.Combinatorics.FiniteUndirectedMultigraph.isForest_iff_of_vertexEmbedding_edgeEquiv` | Generic exact bridge: complete edge equivalence and endpoint equality reflect and preserve foresthood through a vertex embedding, retaining extra isolated vertices. |
+| Literal unordered pair forest on H0 after (5.71), printed p. 54 | `Boltzmann.HardSphere.Equation571InitialForestSummand.equivPairSubtype`, its `eq_of_realizes` and `finite` theorems | Explicit pair carrier and injective label erasure prove uniqueness for fixed molecule/H0; finite only for these literal forest summands, not root fibers. |
+| Definition 3.1(3), printed p. 26; exact H0 support after (5.88), printed p. 58 | `Boltzmann.HardSphere.equation571RawLinkEquivCanonicalInitialPair`, `Boltzmann.HardSphere.equation571CanonicalInitialPairEquivBottomLink`, `Boltzmann.HardSphere.equation571CanonicalInitialForest` and its `_realizes` theorem | Recovers all actual pairs on exact incident support and reflects the full bottom forest at lowest layer one. No arbitrary-H0 existence. |
+| Same L in (5.87), printed p. 57; initial-link identification after (5.88), printed p. 58 | `Boltzmann.HardSphere.equation571InitialForest_existsUnique_realizes_iff`, `Boltzmann.HardSphere.equation571InitialForestRealizationEquivSupportAndBottomForest` | Unique literal realization is exactly support equality plus bottom forest, with an explicit canonical inverse. |
+| Complete Definition 3.20 and forward candidate in (5.88), printed pp. 31--32 and 58 | `Boltzmann.HardSphere.equation588Candidate_exactIsFRepresentative_iff_terminalCap_and_uniqueLiteralForest` | Under exact pregluing and inherited-label kernel, full representative membership is equivalent to terminal cap and unique first-piece forest realization. Not full quotient correspondence. |
+
+```text
+Boltzmann/Combinatorics/FiniteMultigraphForestReflection.lean
+  6b223509ad3781b09ff810d9c9f3e6fa4f4ecda9160886fe15937c619e8265fe
+  102 lines / 4814 bytes / imports 1 / public 2 / private 0
+Boltzmann/HardSphere/Equation571InitialForestUniqueness.lean
+  7b082b0f65344bdc34f9c465e5aac27a9e3095dfc75eacee3efa95cbe9336b7f
+  69 lines / 2834 bytes / imports 1 / public 6 / private 0
+Boltzmann/HardSphere/Equation571CanonicalInitialForest.lean
+  c43e30e9293b1c601258a65e37bb12b697340d20ecb1e91b932d27d05feff3bf
+  221 lines / 11101 bytes / imports 2 / public 18 / private 0
+Boltzmann/HardSphere/Equation588InitialForestRealizationCharacterization.lean
+  b12387955e98b210ca2bf835b8cad8bab642a1c4ac89c964abf8344c7688a973
+  119 lines / 5877 bytes / imports 2 / public 6 / private 0
+```
+
+All 32 public declarations are registered once in source order, and every
+final source passes strict trust-zero compilation. Full checkpoint evidence
+is in the CYCLE-219 progress entry. The complete source context on printed
+pages 25--26 and 54--58 was reread. No arbitrary source realization,
+source-quotient coherence, reverse layer coverage, root-fiber enumeration,
+full (5.71)/(5.88), Proposition 7.2, or Theorem 1 is asserted.

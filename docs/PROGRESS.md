@@ -26550,3 +26550,92 @@ construct the required representative/quotient compatibility bridges.
 For the reverse forest direction, retain all ambient isolated vertices and
 the exact edge identity carrier. Do not attempt to prove the known-false
 universal inherited-label-kernel assertion.
+
+## 2026-09-05 - CYCLE 219: exact existence and uniqueness of the literal initial forest
+
+CYCLE 219 closes the literal first-piece forest-realization domain, not the
+full equation-(5.88) quotient correspondence. At lowest layer one, a unique
+forest on H0 realizes a given molecule if and only if its complete actual
+initial-link support is H0 and its complete bottom initial-link graph is a
+forest. The inverse constructs the actual unordered endpoint-pair forest.
+
+The generic reverse graph theorem pulls a target ranked certificate back
+through the injective vertex map and complete edge equivalence. Each parent
+and child has a literal source preimage because the full Sym2 endpoint
+pairs commute. Thus the forest predicate is equivalent in both directions
+while all extra ambient bottom lines remain isolated vertices. No source
+forest, edge deletion, simple-graph replacement, or certificate premise is
+inserted.
+
+The canonical construction attaches exact support witnesses to every raw
+link's label pair. Erasure preserves the original pair, and actual link
+injectivity gives a complete raw-link/pair-edge equivalence before any
+forest inference. The bottom-link equivalence uses lowest layer one; full
+support follows from actual incident-link witnesses. The resulting source
+forest realizes the original molecule on its exact initial-link support.
+
+An explicit pair-subtype equivalence and injective label erasure show that
+any two forests realizing the same molecule on the same H0 are equal. The
+finite result is ONLY about literal forest summands on fixed H0, not
+molecule representatives or fixed-root fibers. The realization subtype is
+explicitly equivalent to PLift of exact support equality and actual bottom
+foresthood; its inverse is the canonical construction, not a cardinality
+shortcut or an assumed graph isomorphism.
+
+The sequence theorem retains exact support equality as a condition. For
+pregluing data that field is already genuinely present, so unique literal
+forest realization is equivalent to the actual first-piece bottom forest.
+Under this pregluing data and the explicit inherited-label kernel, the full
+corrected representative predicate is now equivalent to the terminal root
+cap and unique literal first-piece forest realization.
+
+The complete locked-paper context on printed pages 25--26 and 54--58 was
+reread, including the full page-56 discussion. The PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Definition 3.1(3) is on printed page 26; the earlier CYCLE-218 mapping's
+page-25 reference is corrected. No-isolated support remains literal,
+including empty and singleton cases without an arbitrary-existence claim.
+
+```text
+Boltzmann/Combinatorics/FiniteMultigraphForestReflection.lean
+  6b223509ad3781b09ff810d9c9f3e6fa4f4ecda9160886fe15937c619e8265fe
+  102 lines / 4814 bytes / imports 1 / public 2 / private 0
+Boltzmann/HardSphere/Equation571InitialForestUniqueness.lean
+  7b082b0f65344bdc34f9c465e5aac27a9e3095dfc75eacee3efa95cbe9336b7f
+  69 lines / 2834 bytes / imports 1 / public 6 / private 0
+Boltzmann/HardSphere/Equation571CanonicalInitialForest.lean
+  c43e30e9293b1c601258a65e37bb12b697340d20ecb1e91b932d27d05feff3bf
+  221 lines / 11101 bytes / imports 2 / public 18 / private 0
+Boltzmann/HardSphere/Equation588InitialForestRealizationCharacterization.lean
+  b12387955e98b210ca2bf835b8cad8bab642a1c4ac89c964abf8344c7688a973
+  119 lines / 5877 bytes / imports 2 / public 6 / private 0
+```
+
+The verified predecessor is `25c4d322cc10a097dc05f790736dce396aa57616`.
+All four final sources pass strict trust-zero compilation with warnings as
+errors and automatic implicit parameters disabled. All 32 public
+declarations are registered exactly once in source order. Strict umbrella
+and full public-audit logs are `tmp/c219-umbrella-strict.log` and
+`tmp/c219-axioms-strict.log`; the stable staged ten-gate transcript is
+`tmp/c219-verify.log`. Full verification passes all ten gates at
+9594 build jobs, 938 umbrella modules, 939 trust-scanned Lean files, a
+938-module/1973-edge DAG, 6983 audited declarations, and 9136 blueprint
+declarations, with English 16 and documentation links 16 files/11 local
+links. Every audited declaration uses only
+`[propext, Classical.choice, Quot.sound]`. Explicit strict umbrella and
+full public-audit compilation pass. Independent semantic, final proof-
+transform, source-hash, and exact registration reviews pass.
+
+The retained inherited-label kernel is not derivable for arbitrary
+unfreshened sequences. The next conservative route is to prove that the
+existing coherent freshening preserves the actual source piece quotient
+classes and COMPLETE initial-link label pairs, then reuse the literal-
+forest forward constructor under the required-label kernel. This required
+kernel must not be silently removed: source-class equality only fixes
+current roots, not every non-root interface label.
+
+Arbitrary-source realization, full source-class representative independence,
+reverse layer coverage, fixed-root enumeration, complete (5.71)/(5.88)
+sum/integral identities, Proposition 7.2, and Theorem 1 remain open. The
+recorded singleton/no-isolated summation issue is not resolved by the
+canonical carrier; no aggregate identity is used termwise. No push.
