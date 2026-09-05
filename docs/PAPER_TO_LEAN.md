@@ -10133,3 +10133,61 @@ unchanged, complete relevant context was read, and Figure 11 was inspected.
 No source-class descent, global arbitrary piecewise gluing isomorphism,
 reverse coverage, root-fiber enumeration, complete (5.71)/(5.88),
 singleton summation resolution, Proposition 7.2, or Theorem 1 is asserted.
+
+## 2026-09-05 - CYCLE 223: whole line-pushout and physical-layer transport
+
+The adjacent same-line merge between (5.87) and (5.88), printed pages
+57--58 with Figure 11, now has complete line-carrier naturality under
+actual compatible piecewise data maps. This is a structural supporting
+construction, not a substituted statement for the full identity (5.88).
+
+`Equation588PiecewisePushoutEquiv` maps the exact dependent tagged line
+carrier, preserving each piece index. Its only extra compatibility input
+is the actual forward adjacent-interface square. Reverse root-line
+transport proves the reverse generator direction, and complete EqvGen
+transport induces the entire quotient-line equivalence. Forward/inverse
+constructor laws retain the actual original quotient projections.
+
+`Equation588PiecewiseRawLineEquiv` crosses both independent implemented
+identity bridges. Its identity and fixed-piece laws in both directions
+connect the paper-facing whole quotient to the actual raw candidate line
+carrier; a cardinality equality or label identification is not used.
+
+`Equation588PiecewiseLineLayers` preserves Definitions 3.1 and 3.3's
+physical occurring, crossing, and root states, both exact layer endpoints,
+and the distinct root finish sentinel (printed pages 25--26).
+Candidate-specific lifespan nonemptiness and actual occurrence iff justify
+endpoint recovery, without changing the permitted general molecule data.
+
+`Equation588LabeledInterfaceCompatibility` connects Definition 3.3's
+root-label equivalence and the exact positive current root sets of (5.87)
+to the actual adjacent square. Supported incoming-label preservation is
+required separately only on actual adjacent pairs. Positive root-set
+equality is derived, whereas H0 and full root-family equality are neither
+premises nor conclusions. Physical-label maps supply the supported law.
+The common-H and original target interfaces are explicitly identified
+through label injectivity.
+
+```text
+Boltzmann/HardSphere/Equation588PiecewisePushoutEquiv.lean
+  f572cb33ae1611af87775461c8560f1f6e1906000b64e3426f98b8146192f573
+  216 lines / 11577 bytes / imports 2 / public 11 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRawLineEquiv.lean
+  045678014e119f3f1cc32bb6955cd1a07d3d3d13c032a0bbad3fef7ea9444aaf
+  97 lines / 4541 bytes / imports 2 / public 5 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseLineLayers.lean
+  c781fa3dc92dd1a2a12f46fed96e4cc01561073112a20ce2a3eb8353e9a742ee
+  210 lines / 10936 bytes / imports 3 / public 6 / private 0
+Boltzmann/HardSphere/Equation588LabeledInterfaceCompatibility.lean
+  e514f9a2dcc9e91edcca0bf2806eaaf99d2864898c85e69ce77b21cc3846e99b
+  149 lines / 7787 bytes / imports 3 / public 5 / private 0
+```
+
+All 27 public declarations are registered once in source order and all
+four final sources pass strict trust-zero compilation. Full checkpoint
+evidence is in the CYCLE-223 progress entry. The locked PDF hash is
+unchanged, complete printed pages 25--27 and 57--58 were read, and
+Figure 11 was inspected. No analytic normalization or quantifier changes
+are made. Full arbitrary piecewise molecule naturality, source-class
+descent, reverse coverage, root-fiber enumeration, complete (5.71)/(5.88),
+singleton summation resolution, Proposition 7.2, and Theorem 1 remain open.

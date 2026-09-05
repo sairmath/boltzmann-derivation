@@ -26948,3 +26948,108 @@ Reverse layer coverage, fixed-root enumeration, the full (5.71)
 summation and recorded singleton/no-isolated issue, the complete (5.88)
 quotient/sum/integral identity, Proposition 7.2, and Theorem 1 remain open.
 No unconditional qualifying representative existence is asserted. No push.
+
+## 2026-09-05 - CYCLE 223: compatible piecewise pushout and complete line-layer naturality
+
+CYCLE 223 transports the complete global line carrier under actual
+piecewise MoleculeDataIso maps, then transports every implemented
+candidate line and its complete layer data. This extends CYCLE 222's
+local interface squares beyond CYCLE 221's specified freshening case.
+
+Equation588PiecewiseInterfaceCompatible is ONLY the forward square for
+the actual adjacent interface maps. The source and target retain the
+same outer parameters, ell, and H, but each sequence retains its own
+root family, pieces, and interface certificates. No full target
+glued-molecule isomorphism, label law, label kernel, forest, or equality
+of the entire root family is an additional premise of the structural core.
+
+The actual piecewise line equivalences induce a dependent tagged-line
+equivalence retaining the exact piece index. The inverse root-line
+equivalence derives the reverse interface-generator implication from
+the one forward square. Both directions of the complete generated
+relation include arbitrary reflexive, symmetric, and transitive paths.
+Quotient.congr then gives an equivalence of the ENTIRE quotient-line
+carrier, with forward and inverse constructor laws.
+
+The raw candidate line equivalence explicitly crosses the source
+identity bridge, this abstract quotient equivalence, and the target
+identity bridge. Both independent finite enumerations remain visible.
+Its identity and fixed-piece projection laws are proved in both directions;
+equal cardinalities or labels are not used as substitute carrier maps.
+
+The complete occurring, crossing, and root predicates are preserved and
+reflected on actual raw lines. Start and finish layers are equal under
+the same equivalence. The endpoint argument uses previously proved
+CANDIDATE-SPECIFIC nonempty lifespans and actual occurrence membership;
+it does not assume arbitrary molecule lifespans are nonempty. The root
+finish sentinel is handled separately, and exact physical finish codes
+are retained. These six results cover every implemented line, not only
+a chosen set of representatives.
+
+The labeled input bridge proves equality of literal CURRENT root sets
+at POSITIVE layers from the actual piecewise root-label isomorphisms.
+It neither assumes nor proves H0 equality or equality of the whole root
+family. For each actual adjacent pair, the extra law preserves only
+next-piece source lines whose label belongs to the current source root
+set. Coverage and root certificates come from the two exact sequences.
+CYCLE 222's local square is applied, and target-label injectivity
+explicitly identifies the common-H matching with the original target
+matching. There is no first-piece incoming or H0 label obligation.
+The packaged result supplies exactly the core compatibility predicate.
+Physical-label isomorphisms discharge the supported law; bare root-label
+isomorphisms do not.
+
+The complete locked-paper printed pages 25--27 and 57--58 were reread,
+including Definitions 3.1, 3.3, and 3.6 and the adjacent merge before
+(5.88). Figure 11 on page 58 was visually reinspected. The locked PDF
+SHA256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No integration measure, Boltzmann--Grad factor, input factor, error
+normalization, paper carrier, or quantifier dependency is changed.
+
+```text
+Boltzmann/HardSphere/Equation588PiecewisePushoutEquiv.lean
+  f572cb33ae1611af87775461c8560f1f6e1906000b64e3426f98b8146192f573
+  216 lines / 11577 bytes / imports 2 / public 11 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRawLineEquiv.lean
+  045678014e119f3f1cc32bb6955cd1a07d3d3d13c032a0bbad3fef7ea9444aaf
+  97 lines / 4541 bytes / imports 2 / public 5 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseLineLayers.lean
+  c781fa3dc92dd1a2a12f46fed96e4cc01561073112a20ce2a3eb8353e9a742ee
+  210 lines / 10936 bytes / imports 3 / public 6 / private 0
+Boltzmann/HardSphere/Equation588LabeledInterfaceCompatibility.lean
+  e514f9a2dcc9e91edcca0bf2806eaaf99d2864898c85e69ce77b21cc3846e99b
+  149 lines / 7787 bytes / imports 3 / public 5 / private 0
+```
+
+The verified predecessor is
+`a064c88033f0b9bcb4d9394ecfa9766aa72b75bf`. All four final sources pass
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`. Their 27 public
+declarations are registered exactly once in source order in both ledgers;
+all four umbrella imports occur exactly once. Strict umbrella and full
+public-audit transcripts are `tmp/c223-umbrella-strict.log` and
+`tmp/c223-axioms-strict.log`.
+The stable staged `tmp/c223-verify.log` passes all ten gates:
+9611 build jobs, 955 umbrella modules, 956 trust-scanned Lean files,
+955-module/2012-edge DAG, 7127 audited declarations, 9280 blueprint
+declarations, English 16, and documentation links 16 files/11 local links.
+Every audited declaration uses only
+`[propext, Classical.choice, Quot.sound]`. Strict umbrella and full
+public-audit compilation pass. Independent semantic, exact proof-transform,
+source-hash, registration, import, and documentation-ledger reviews pass.
+
+NEXT: transport the other actual tagged/implemented carriers, complete
+compression and global edge slots, and every redirected port incidence
+under arbitrary compatible piecewise maps. Combine those laws with this
+cycle's complete line layers and exact initial-link transport to construct
+the full MoleculeDataIso. This cycle does NOT yet construct that full
+isomorphism. A labeled candidate comparison also requires the explicit
+kernels needed to form the labeled candidates.
+
+General source-class descent still needs the actual supported interface
+laws or an exact source-domain reindexing bridge: Definition 3.3 alone
+does not fix non-root interface labels. The required-label kernel is not
+made universal. Reverse layer coverage, fixed-root enumeration, the full
+(5.71) summation and recorded singleton/no-isolated issue, complete (5.88)
+quotient/sum/integral identity, Proposition 7.2, and Theorem 1 remain open.
+No unconditional qualifying representative existence is asserted. No push.
