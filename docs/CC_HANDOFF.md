@@ -7,12 +7,13 @@ audit trail.
 
 ## Current operational frontier (2026-09-05)
 
-CYCLE 218 constructs the exact candidate root-fiber member from the coherent
-sequence, inherited-label kernel, terminal cap, literal source forest, and
-complete first-piece endpoint realization. Intermediate caps, pregluing
-support, and target foresthood are derived. See Section 51 and the latest
-CYCLE-218 entry in `PROGRESS.md` for hashes and verification.
-The previous verified commit is `6451e18`.
+CYCLE 219 proves the exact existence and uniqueness domain of the literal
+initial forest. At lowest layer one, a canonical forest realizes a molecule
+precisely when its actual support matches H0 and its full bottom initial-link
+graph is a forest. Under pregluing and the label kernel, complete representative
+membership is terminal cap plus unique literal realization. See Section 52
+and the latest CYCLE-219 entry in `PROGRESS.md` for verification.
+The previous verified commit is `25c4d32`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
 workflow. The exact forward constructor is proved under the displayed
@@ -4487,4 +4488,65 @@ and construct the required representative/quotient compatibility bridges.
 Do not call this forward constructor equation (5.88): source-class
 independence, reverse layer coverage, and the sum/integral identity still
 remain. Fixed-root enumeration, Proposition 7.2, and Theorem 1 remain open.
+No push.
+
+## 52. CYCLE 219: canonical and unique literal initial-forest realization
+
+The verified predecessor is `25c4d32`. The literal forest-realization
+domain is now exact in both directions at lowest layer one.
+
+Use `isForest_iff_of_vertexEmbedding_edgeEquiv` for a complete graph
+correspondence with injective vertices, bijective edges, and commuting
+unordered endpoints. Extra ambient isolated vertices are retained.
+Use `equation571CanonicalInitialForest` and its `_realizes` theorem
+to recover the actual pair forest from a molecule's full bottom forest on
+its exact initial-link support. Complete raw-link and bottom-link carrier
+equivalences precede the forest reflection.
+
+Use `Equation571InitialForestSummand.eq_of_realizes` for literal forest
+uniqueness. Its `finite` theorem concerns ONLY summands on fixed H0; it is
+not an enumeration or existence result for molecules or root fibers.
+`equation571InitialForest_existsUnique_realizes_iff` and
+`equation571InitialForestRealizationEquivSupportAndBottomForest`
+give the exact domain characterization and explicit inverse.
+
+For original source sequences, the characterization keeps exact support
+and first-piece bottom forest as conditions. Under actual pregluing data,
+`equation588Candidate_exactIsFRepresentative_iff_terminalCap_and_uniqueLiteralForest`
+retains the inherited-label kernel and reduces complete representative
+membership to terminal cap and unique literal forest realization. This is
+not reverse layer decomposition or a source-quotient correspondence.
+
+```text
+Boltzmann/Combinatorics/FiniteMultigraphForestReflection.lean
+  6b223509ad3781b09ff810d9c9f3e6fa4f4ecda9160886fe15937c619e8265fe
+  102 lines / 4814 bytes / imports 1 / public 2 / private 0
+Boltzmann/HardSphere/Equation571InitialForestUniqueness.lean
+  7b082b0f65344bdc34f9c465e5aac27a9e3095dfc75eacee3efa95cbe9336b7f
+  69 lines / 2834 bytes / imports 1 / public 6 / private 0
+Boltzmann/HardSphere/Equation571CanonicalInitialForest.lean
+  c43e30e9293b1c601258a65e37bb12b697340d20ecb1e91b932d27d05feff3bf
+  221 lines / 11101 bytes / imports 2 / public 18 / private 0
+Boltzmann/HardSphere/Equation588InitialForestRealizationCharacterization.lean
+  b12387955e98b210ca2bf835b8cad8bab642a1c4ac89c964abf8344c7688a973
+  119 lines / 5877 bytes / imports 2 / public 6 / private 0
+```
+
+All four final files pass strict trust-zero compilation, and all 32 public
+declarations are registered exactly once in source order. Full staged
+checkpoint and strict transcript evidence is in the CYCLE-219 progress
+entry. The locked source hash remains unchanged.
+
+Next prove freshening compatibility with the actual single-piece quotient
+classes and complete first-piece endpoint-pair sets. Existing root-label
+and previous-interface-label laws should supply these bridges; using the
+fresh sequence then reduces the forward construction to the required-label
+kernel. Preserve that kernel: it cannot be asserted for an arbitrary
+stored sequence, and current-root class equivalence does not by itself
+preserve non-root previous-interface labels. Ignored CYCLE-220 prototypes
+are independent work until strictly verified and checkpointed.
+
+No arbitrary-source realization, full source-class independence, reverse
+coverage, root-fiber enumeration, full (5.71)/(5.88), Proposition 7.2, or
+Theorem 1 is claimed. The singleton/no-isolated summation issue remains.
 No push.

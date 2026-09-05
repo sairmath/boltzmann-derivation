@@ -13639,3 +13639,55 @@ No arbitrary-H0 forest existence, singleton resolution, arbitrary-sequence
 realization or inherited-label kernel, source-class coherence, reverse
 coverage, finite enumeration, full (5.71)/(5.88) sum identity, Proposition
 7.2, or Theorem 1 is claimed.
+
+## CYCLE 219 freeze: canonical and unique literal forest realization
+
+Source: Definition 3.1(3), printed page 26; equation (5.71), printed
+page 54; and (5.87)--(5.88), printed pages 57--58, of the locked v3 paper.
+
+Freeze generic forest reflection and equivalence with the actual vertex
+embedding, complete edge equivalence, and full Sym2 endpoint naming law.
+Source endpoint preimages come from actual membership; no edge identity,
+loop case, parallel-edge possibility, or ambient isolated vertex is lost.
+
+Freeze the canonical pair carrier on the exact initial-link support, its
+erasure law, complete raw-link and bottom-link equivalences, support
+embedding, endpoint map, and derived full-support proof. The canonical
+forest construction retains lowest layer one and the actual full bottom
+forest hypothesis; it does not choose an unrelated source forest.
+
+Freeze the explicit forest/pair-subtype equivalence, injective pair and
+label-pair projections, uniqueness of realizing forests, and finite fixed-
+H0 forest carrier. These do not imply any realization existence or finite
+molecule root fiber. Freeze the canonical realization subtype inverse and
+its explicit equivalence to PLift of exact support plus bottom forest.
+
+The exact sequence characterization retains both conditions. Under the
+genuine pregluing support field and inherited-label kernel, complete
+corrected representative membership is equivalent to the terminal cap and
+unique literal first-piece forest realization. The original statements and
+source normalizations are unchanged.
+
+```text
+Boltzmann/Combinatorics/FiniteMultigraphForestReflection.lean
+  6b223509ad3781b09ff810d9c9f3e6fa4f4ecda9160886fe15937c619e8265fe
+  102 lines / 4814 bytes / imports 1 / public 2 / private 0
+Boltzmann/HardSphere/Equation571InitialForestUniqueness.lean
+  7b082b0f65344bdc34f9c465e5aac27a9e3095dfc75eacee3efa95cbe9336b7f
+  69 lines / 2834 bytes / imports 1 / public 6 / private 0
+Boltzmann/HardSphere/Equation571CanonicalInitialForest.lean
+  c43e30e9293b1c601258a65e37bb12b697340d20ecb1e91b932d27d05feff3bf
+  221 lines / 11101 bytes / imports 2 / public 18 / private 0
+Boltzmann/HardSphere/Equation588InitialForestRealizationCharacterization.lean
+  b12387955e98b210ca2bf835b8cad8bab642a1c4ac89c964abf8344c7688a973
+  119 lines / 5877 bytes / imports 2 / public 6 / private 0
+```
+
+All four final sources pass strict trust-zero compilation; 32 public
+declarations have exact source-order registration. The predecessor is
+`25c4d32`; full checkpoint evidence is in the CYCLE-219 progress entry.
+
+No arbitrary-H0 or arbitrary-source realization, removal of the label
+kernel, full source-class compatibility, reverse layer coverage, molecule
+fiber enumeration, full (5.71)/(5.88), singleton summation resolution,
+Proposition 7.2, or Theorem 1 is claimed.
