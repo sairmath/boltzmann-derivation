@@ -13691,3 +13691,52 @@ No arbitrary-H0 or arbitrary-source realization, removal of the label
 kernel, full source-class compatibility, reverse layer coverage, molecule
 fiber enumeration, full (5.71)/(5.88), singleton summation resolution,
 Proposition 7.2, or Theorem 1 is claimed.
+
+## CYCLE 220 freeze: fresh source classes, complete line carriers, and initial forest
+
+Source: Definition 3.3, printed page 26; the literal forest after (5.71),
+printed page 54; and (5.87)--(5.88), printed pages 57--58, of the locked
+v3 paper.
+
+Freeze the actual fresh-to-original piece isomorphism with identity raw
+data and exact current-root labels, its structural naming law, and the
+arbitrary-root Definition-5.11 class equalities. Do not strengthen this to
+invariance of non-root incoming labels on arbitrary coarse representatives.
+
+Freeze the full fresh/original pushout equivalence, both quotient constructor
+laws, and the actual fresh-label formula. Old labels are preserved only on
+explicitly required classes. Freeze the implemented raw-line equivalence
+through both registered Identity bridges and all bidirectional identity
+and fixed-piece projection laws. This is not a full molecule isomorphism.
+
+Freeze per-link unordered endpoint-pair equality, complete pair-finset
+equality, and equivalence of realization by the SAME original forest. Raw
+initial-link identities and all endpoint labels are retained through the
+actual H0 support and previous-interface-label law.
+
+The final fresh representative and exact root-fiber constructor retain the
+original sequence, required-label kernel, terminal cap, source forest, and
+full original realization. The stronger inherited-label kernel is derived
+for the fresh sequence. The final class is literally the fresh candidate's
+quotient class, with no equality to an original candidate assumed.
+
+```text
+Boltzmann/HardSphere/Equation588FreshPieceClass.lean
+  5867c21afc96fa4c2873b6a24166970d6ff15c7cbd972ba1738d388d72583487
+  84 lines / 4095 bytes / imports 2 / public 4 / private 0
+Boltzmann/HardSphere/Equation588FreshPushoutLineEquiv.lean
+  030525f4fb71104d1d4c87eb94ed554b31eccac0cce9ac6bcf1246eec9b34904
+  166 lines / 8681 bytes / imports 2 / public 10 / private 0
+Boltzmann/HardSphere/Equation588FreshInitialForest.lean
+  25e22324242e24091638d1c83fd9bcd1909a2bcaf2d090e66508d6abc4ad6205
+  160 lines / 8005 bytes / imports 2 / public 6 / private 0
+```
+
+All three final sources pass strict trust-zero compilation; 20 public
+declarations have exact source-order registration. The predecessor is
+`f65e8f4`; full checkpoint evidence is in the CYCLE-220 progress entry.
+
+No arbitrary required kernel, actual qualified collision example, general
+source-class gluing independence, full candidate isomorphism, reverse
+coverage, root-fiber enumeration, full (5.71)/(5.88), singleton summation
+resolution, Proposition 7.2, or Theorem 1 is claimed.

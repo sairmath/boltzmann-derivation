@@ -7,13 +7,13 @@ audit trail.
 
 ## Current operational frontier (2026-09-05)
 
-CYCLE 219 proves the exact existence and uniqueness domain of the literal
-initial forest. At lowest layer one, a canonical forest realizes a molecule
-precisely when its actual support matches H0 and its full bottom initial-link
-graph is a forest. Under pregluing and the label kernel, complete representative
-membership is terminal cap plus unique literal realization. See Section 52
-and the latest CYCLE-219 entry in `PROGRESS.md` for verification.
-The previous verified commit is `25c4d32`.
+CYCLE 220 preserves each actual source piece class and the complete initial
+forest through coherent freshening, with explicit pushout and implemented
+line equivalences. The full fresh candidate and exact H root-fiber member
+now use the original sequence, required-label kernel, terminal cap, and
+original literal forest realization; the fresh inherited kernel is derived.
+See Section 53 and the CYCLE-220 entry in `PROGRESS.md` for verification.
+The previous verified commit is `f65e8f4`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
 workflow. The exact forward constructor is proved under the displayed
@@ -4550,3 +4550,57 @@ No arbitrary-source realization, full source-class independence, reverse
 coverage, root-fiber enumeration, full (5.71)/(5.88), Proposition 7.2, or
 Theorem 1 is claimed. The singleton/no-isolated summation issue remains.
 No push.
+
+## 53. CYCLE 220: source-class-preserving freshened forward construction
+
+The verified predecessor is `f65e8f4`. Full exact candidate membership
+and prescribed root-fiber insertion after freshening now require only the
+original sequence's required-label kernel, terminal cap, literal forest,
+and complete original first-piece realization. The stronger fresh inherited
+kernel is derived; no arbitrary-sequence kernel theorem is claimed.
+
+Use `equation588FreshPieceIsoOriginal` and
+`equation588FreshSequence_pieceClass_eq` for the actual piecewise
+Definition-3.3 and Definition-5.11 class bridges. The raw data isomorphism
+is literally the identity; this does not preserve arbitrary non-root labels
+on other representatives of the same coarse class.
+
+Use `equation588FreshPushoutLineEquiv` and
+`equation588FreshCandidateRawLineEquiv` for the complete quotient and
+implemented line carriers, respectively. Both directions have constructor
+and fixed-piece projection laws. The old natural label is preserved only
+under the explicit required-class premise; otherwise the formula uses the
+actual fresh embedding. No finite-carrier identification is implicit.
+
+Use `equation588FreshFirstPiece_initialLinkLabelPairs_eq_old` and
+`equation588FreshFirstPiece_realizes_iff_old` for COMPLETE initial-link
+pair preservation and the SAME source forest. The final
+`equation588FreshCandidate_exactIsFRepresentative_of_literalInitialForest`
+and `equation588FreshCandidateSourceExactFRootFiberOfLiteralInitialForest`
+construct the full corrected fresh candidate and its exact H fiber. Its
+class naming law identifies only the fresh candidate's class.
+
+```text
+Boltzmann/HardSphere/Equation588FreshPieceClass.lean
+  5867c21afc96fa4c2873b6a24166970d6ff15c7cbd972ba1738d388d72583487
+  84 lines / 4095 bytes / imports 2 / public 4 / private 0
+Boltzmann/HardSphere/Equation588FreshPushoutLineEquiv.lean
+  030525f4fb71104d1d4c87eb94ed554b31eccac0cce9ac6bcf1246eec9b34904
+  166 lines / 8681 bytes / imports 2 / public 10 / private 0
+Boltzmann/HardSphere/Equation588FreshInitialForest.lean
+  25e22324242e24091638d1c83fd9bcd1909a2bcaf2d090e66508d6abc4ad6205
+  160 lines / 8005 bytes / imports 2 / public 6 / private 0
+```
+
+All three final files pass strict trust-zero compilation; all 20 public
+declarations have exact source-order registration. Full gate and strict
+transcript evidence is in the CYCLE-220 progress entry.
+
+Next transport the actual remaining candidate carriers, incidences, and
+layers through the explicit line bridge if proving fresh/original molecule
+compatibility. General source-quotient well-definedness still has a separate
+interface-label problem: Definition 3.3 fixes current roots, not all
+non-root incoming labels. Retain the required kernel and every interface
+dependency. Full candidate isomorphism, reverse coverage, full (5.71)/(5.88),
+root-fiber enumeration, Proposition 7.2, and Theorem 1 are not proved. The
+singleton/no-isolated summation issue remains. No push.

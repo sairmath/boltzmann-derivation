@@ -26639,3 +26639,92 @@ reverse layer coverage, fixed-root enumeration, complete (5.71)/(5.88)
 sum/integral identities, Proposition 7.2, and Theorem 1 remain open. The
 recorded singleton/no-isolated summation issue is not resolved by the
 canonical carrier; no aggregate identity is used termwise. No push.
+
+## 2026-09-05 - CYCLE 220: freshening preserves source classes and the complete initial forest
+
+CYCLE 220 constructs the full forward exact root-fiber member after
+coherent freshening from the original source sequence, the weaker required-
+label kernel, terminal cap, and the original literal forest realization.
+The full inherited-label kernel is derived for the fresh sequence. The
+original source classes and the same complete initial forest are retained
+through explicit bridges, not inferred from equal cardinalities.
+
+Each fresh piece has identical raw molecule data and preserves every
+current-root label. A literal Definition-3.3 isomorphism therefore identifies
+its exact arbitrary-root Definition-5.11 class with the original class.
+The structural isomorphism has an explicit identity naming law. This is
+piecewise source-class preservation, not general independence of gluing
+from arbitrary coarse-class representative choices.
+
+The explicit tagged-line and interface-closure equivalences descend to an
+actual full pushout-line equivalence, with both quotient constructor laws.
+The fresh quotient label is the existing fresh embedding of the original
+pushout class; the old label is preserved only on the explicitly prescribed
+classes. The actual implemented raw-line equivalence crosses BOTH registered
+quotient-to-Identity equivalences. Both identity and every fixed-piece
+projection commute, without equating dependent carriers or enumerations.
+A line equivalence is not used to assert a full molecule isomorphism.
+
+For every first-piece initial link, each actual endpoint label belongs to
+H0 and is fixed by previous-interface preservation. The whole unordered
+endpoint pair is therefore unchanged. The complete raw-link carrier is
+unchanged, so the full label-pair finset agrees, and the SAME literal forest
+realizes the fresh piece if and only if it realizes the original piece.
+No unrelated forest or mere support equality replaces these complete pairs.
+
+The final representative theorem and root-fiber constructor use the fresh
+sequence with its DERIVED full inherited kernel, the original literal
+forest and realization, and the original terminal cap. The inserted
+quotient class is exactly the fresh candidate's class. No equality with an
+unfreshened merged candidate class is asserted.
+
+The locked-paper context remains Definition 3.3, printed page 26, the
+literal L after (5.71), printed page 54, and source classes/interfaces and
+initial links in (5.87)--(5.88), printed pages 57--58. These were checked
+against the complete relevant locked-paper context reread in CYCLE 219.
+The authoritative required-kernel necessity and freshening APIs were
+reread before promoting the independent ignored prototypes.
+
+```text
+Boltzmann/HardSphere/Equation588FreshPieceClass.lean
+  5867c21afc96fa4c2873b6a24166970d6ff15c7cbd972ba1738d388d72583487
+  84 lines / 4095 bytes / imports 2 / public 4 / private 0
+Boltzmann/HardSphere/Equation588FreshPushoutLineEquiv.lean
+  030525f4fb71104d1d4c87eb94ed554b31eccac0cce9ac6bcf1246eec9b34904
+  166 lines / 8681 bytes / imports 2 / public 10 / private 0
+Boltzmann/HardSphere/Equation588FreshInitialForest.lean
+  25e22324242e24091638d1c83fd9bcd1909a2bcaf2d090e66508d6abc4ad6205
+  160 lines / 8005 bytes / imports 2 / public 6 / private 0
+```
+
+The verified predecessor is `f65e8f46b71a2ec4ac86ae528a7c82851abf136f`.
+All three final sources pass strict trust-zero compilation with warnings
+as errors and automatic implicit parameters disabled. All 20 public
+declarations are registered exactly once in source order. Strict umbrella
+and full public-audit transcripts are `tmp/c220-umbrella-strict.log` and
+`tmp/c220-axioms-strict.log`; the stable staged ten-gate transcript is
+`tmp/c220-verify.log`. Full verification passes all ten gates at
+9597 build jobs, 941 umbrella modules, 942 trust-scanned Lean files, a
+941-module/1979-edge DAG, 7003 audited declarations, and 9156 blueprint
+declarations, with English 16 and documentation links 16 files/11 local
+links. Every audited declaration uses only
+`[propext, Classical.choice, Quot.sound]`. Strict umbrella and full public-
+audit compilation pass. Independent full semantic, final proof-transform,
+source-hash, registration, and ledger reviews pass.
+
+Remaining: the REQUIRED label kernel is still explicit and has a proved
+necessity for literal-preserving exact freshening. Arbitrary source-class
+replacement only fixes current-root labels and need not preserve non-root
+previous-interface labels. General source-quotient gluing compatibility,
+a full fresh/original candidate structure isomorphism, reverse layer
+coverage, and the complete (5.88) quotient/sum/integral identity remain
+open. No required-label collision is claimed realized by an actual
+qualified sequence here. Fixed-root enumeration, the complete (5.71)
+summation and recorded singleton/no-isolated issue, Proposition 7.2, and
+Theorem 1 remain open. No push.
+
+Next use the explicit raw-line and piece-projection bridges to transport
+remaining actual candidate carriers and incidence/layer data if proving
+fresh/original structural compatibility. Do not infer that isomorphism
+from line counts or piecewise class equality, and do not silently forget
+the interface-label dependencies when descending gluing to coarse classes.
