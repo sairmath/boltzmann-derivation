@@ -7,13 +7,13 @@ audit trail.
 
 ## Current operational frontier (2026-09-05)
 
-CYCLE 221 proves a full fresh/original candidate MoleculeDataIso under the
-required-label kernel, retaining every carrier, incidence, layer, and initial
-endpoint. If the original full inherited kernel is also supplied, the actual
-LabeledMoleculeIso proves equality of the two forward values in the exact H
-root fiber with the same forest realization and terminal cap. See Section 54
-and the CYCLE-221 entry in `PROGRESS.md` for verification and scope.
-The previous verified commit is `20604cc`.
+CYCLE 222 proves exact input-interface and literal initial-forest naturality
+under explicit supported-label laws. Actual incoming lines and bottom ends,
+root top ends, both adjacent matching squares, every initial-link pair, and
+the same forest's edge-to-link square are retained. See Section 55 and the
+CYCLE-222 entry in `PROGRESS.md` for verification and scope. CYCLE 221's
+fresh/original full candidate compatibility remains available in Section 54.
+The previous verified commit is `5c3bb0d`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
 workflow. The exact forward constructor is proved under the displayed
@@ -4672,4 +4672,64 @@ be silently omitted from the labeled comparison.
 Reverse coverage, root-fiber enumeration, complete (5.71)/(5.88), the
 singleton/no-isolated summation issue, Proposition 7.2, and Theorem 1 remain
 open. No unconditional qualifying representative existence is claimed.
+No push.
+
+## 55. CYCLE 222: exact input-interface and initial-forest naturality
+
+The verified predecessor is `5c3bb0d`. Use the new local input squares
+when extending gluing beyond CYCLE 221's specified coherent freshening.
+
+1. `LineLabeling.linesLabeledBy_map_mem_iff_of_labelPreservingOn` and
+   `linesLabeledByLineEquivOfLabelPreservingOn` restrict the ACTUAL
+   line equivalence. They require source H coverage and a one-way label
+   law only on source H-lines. Target-label injectivity derives reflection;
+   no target coverage or all-line label law is assumed by these helpers.
+2. `LineLabeling.adjacentInterfaceLineEquiv_natural` and its subtype
+   version compare both existing interfaces. The left map preserves root
+   labels; the right map is only a MoleculeDataIso with the supported
+   incoming-label law. The source and target interface certificates are
+   retained explicitly.
+3. `MoleculeDataIso.rootTopEndEquiv` and
+   `linesLabeledByBottomEndEquiv` restrict the actual raw endpoint maps.
+   Their exact owner and conversion laws prove
+   `adjacentInterfaceEndEquiv_natural` on the full restricted end carriers.
+4. Initial-link naturality transports each complete line pair and label
+   pair, then the full pair finset through the raw linkEquiv.
+   `Equation571InitialForestSummand.realizes_iff_of_incidentLabelPreservingIso`
+   fixes the same literal forest and H0 using only a MoleculeDataIso plus
+   labels on source initial-link-incident lines.
+   `linkEquivOfRealizes_natural` also retains the actual forest-edge-to-link
+   square, with the target realization derived from the source one.
+
+Physical-label isomorphisms supply both supported label laws in explicit
+corollaries. Neither global label preservation nor a target realization is
+hidden inside the core results. Empty ends, diagonal pairs, shared endpoints,
+and actual raw identities are retained.
+
+```text
+Boltzmann/Molecule/Equation588AdjacentInterfaceNaturality.lean
+  5a018c0f49fb94918abf95adc8a6a7a90cadea8da1b549e2b22f49911db6a094
+  175 lines / 8007 bytes / imports 2 / public 6 / private 0
+Boltzmann/Molecule/Equation588AdjacentEndNaturality.lean
+  f2b5be0ee1fcc18804ba01f6eb38afa670e4160cc0711b1b7befecc26cae185e
+  163 lines / 8388 bytes / imports 1 / public 10 / private 0
+Boltzmann/HardSphere/Equation571InitialForestNaturality.lean
+  191f9cda254856195a0f282edaef182bbb73043b7629a8a2f1f5cfbe51a22313
+  156 lines / 7914 bytes / imports 3 / public 8 / private 0
+```
+
+All three final files pass strict trust-zero compilation. All 24 public
+declarations are registered exactly once in source order. The full staged
+ten-gate and strict umbrella/public-audit evidence is recorded in the
+CYCLE-222 progress entry. Complete relevant source context and Figure 11
+were checked.
+
+NEXT: assemble an actual interface-compatible piecewise diagram and its
+global carrier/pushout transport, or prove the precise source-domain
+reindexing that supplies such compatibility. Do NOT use root-only
+Definition-3.3 class equality to infer the incoming or incident-label laws.
+This milestone does not prove arbitrary source-class descent, reverse
+coverage, root-fiber enumeration, complete (5.71)/(5.88), singleton
+summation resolution, Proposition 7.2, or Theorem 1. The forward kernel
+and qualifying-representative existence boundaries remain unchanged.
 No push.

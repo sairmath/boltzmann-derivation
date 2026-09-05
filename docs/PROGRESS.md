@@ -26845,3 +26845,106 @@ and recorded singleton/no-isolated issue, the complete (5.88) quotient/
 sum/integral identity, Proposition 7.2, and Theorem 1 remain open. No
 qualified required-label collision example or unconditional qualifying
 representative existence is asserted. No push.
+
+## 2026-09-05 - CYCLE 222: exact interface and literal-forest naturality
+
+CYCLE 222 proves input-level naturality under explicit SUPPORTED label
+preservation, beyond the identity-data freshening case of CYCLE 221.
+Actual molecule-data isomorphisms now transport the complete incoming line
+and bottom-end carriers. Same-label adjacent matching commutes on both
+lines and actual ends. The same literal initial forest is realized in both
+directions, and its edge-to-link equivalence commutes with the raw link map.
+
+For incoming lines, the only labeling law is
+target.labels (iso.lineEquiv line) = source.labels line
+WHEN the source label belongs to the fixed literal H. Complete source
+coverage H subset source.labels.labelSet and target-label injectivity
+derive the reverse membership implication: choose the source line carrying
+the target H-label, apply the supported label law there, and use both
+injectivities to recover the original line. No global label preservation,
+target coverage premise, or cardinality argument is needed for this
+restricted carrier equivalence.
+
+For the adjacent matching square, the left map is a LabeledMoleculeIso,
+since the matched outgoing lines are roots. The right map needs ONLY a
+MoleculeDataIso and the displayed source-H label law. Both existing
+interfaces retain their own root-set and coverage certificates. Equality
+of target right labels identifies the actual matched line. A separate
+theorem states equality on the full restricted line subtypes.
+
+The root-top-end equivalence restricts the actual topEndEquiv using root
+state transport. The incoming-bottom-end equivalence restricts the actual
+bottomEndEquiv using the derived membership iff. Exact underlying endpoint
+and owner laws, and both line/end conversion squares, are proved. The
+final adjacentInterfaceEndEquiv_natural theorem recovers the literal
+bottom end through the target's actual bottom-end/line bijection. Empty
+ends remain in the original carriers; no edge identity is discarded.
+
+For initial links, MoleculeDataIso alone transports every complete
+unordered line pair through CYCLE 221's endpoint/line-pair bridge. The
+extra labeling law is required ONLY for source lines that satisfy
+LineHasInitialLink. Sym2.map_congr applies it at each actual endpoint.
+The full raw linkEquiv reindexes all target links and proves equality of
+the entire natural-label pair finsets, retaining diagonal pairs, shared
+endpoints, and every link identity.
+
+Equation571InitialForestSummand.realizes_iff_of_incidentLabelPreservingIso
+then preserves the SAME literal forest L on the SAME H0. No reverse-label,
+lowest-layer, additional molecule-graph foresthood, support-equality, or
+target-realization premise is added. The supplied literal forest retains
+its defining forest and full-support restrictions.
+The new linkEquivOfRealizes_natural theorem uses the derived
+target realization and proves the actual forest-edge-to-link square.
+PhysicalLabeledMoleculeIso corollaries discharge the explicit supported
+label premises via their existing all-line label_map field.
+
+The complete locked-paper printed pages 25--27, 54, and 57--58 were reread.
+The unchanged Figure 11 render on page 58 was visually reinspected.
+The locked PDF SHA256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+These structural input-compatibility results preserve all original
+carriers and quantifier dependencies. No integration measure,
+Boltzmann--Grad power, input factor, or error normalization is changed.
+
+```text
+Boltzmann/Molecule/Equation588AdjacentInterfaceNaturality.lean
+  5a018c0f49fb94918abf95adc8a6a7a90cadea8da1b549e2b22f49911db6a094
+  175 lines / 8007 bytes / imports 2 / public 6 / private 0
+Boltzmann/Molecule/Equation588AdjacentEndNaturality.lean
+  f2b5be0ee1fcc18804ba01f6eb38afa670e4160cc0711b1b7befecc26cae185e
+  163 lines / 8388 bytes / imports 1 / public 10 / private 0
+Boltzmann/HardSphere/Equation571InitialForestNaturality.lean
+  191f9cda254856195a0f282edaef182bbb73043b7629a8a2f1f5cfbe51a22313
+  156 lines / 7914 bytes / imports 3 / public 8 / private 0
+```
+
+The verified predecessor is
+`5c3bb0d49f02b82a81873e60f02d4b1141276003`. All three final sources pass
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`. The 24 public
+declarations are registered exactly once in source order in both public
+ledgers. The strict umbrella and full public-audit transcripts are
+`tmp/c222-umbrella-strict.log` and `tmp/c222-axioms-strict.log`.
+The stable staged `tmp/c222-verify.log` passes all ten gates:
+9607 build jobs, 951 umbrella modules, 952 trust-scanned Lean files,
+951-module/2002-edge DAG, 7100 audited declarations, 9253 blueprint
+declarations, English 16, and documentation links 16 files/11 local links.
+Every audited declaration uses only
+`[propext, Classical.choice, Quot.sound]`. Explicit strict umbrella and
+full public-audit compilation pass. Independent semantic, final proof-
+transform, exact registration, source-hash, and ledger reviews pass.
+
+The precise remaining seam is still general source-quotient gluing:
+Definition 3.3 fixes root labels but not non-root incoming-interface or
+initial-link-incident labels. This cycle PROVES naturality when the actual
+supported laws are supplied; it does not derive those laws from a bare
+coarse source-class equality. A general correspondence must transport the
+actual interfaces and dependent H sets, or prove the exact source-sum
+reindexing bridge. These lemmas now provide the local input squares for
+such a construction; a full arbitrary piecewise gluing isomorphism is
+not asserted.
+
+The required-label kernel remains explicit in the forward construction.
+Reverse layer coverage, fixed-root enumeration, the full (5.71)
+summation and recorded singleton/no-isolated issue, the complete (5.88)
+quotient/sum/integral identity, Proposition 7.2, and Theorem 1 remain open.
+No unconditional qualifying representative existence is asserted. No push.
