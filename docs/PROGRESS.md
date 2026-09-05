@@ -27895,3 +27895,183 @@ General source-class descent, arbitrary-source required kernels, full
 reverse coverage, finite root fibers, complete (5.71)/(5.88), singleton
 summation resolution, Proposition 7.2, and Theorem 1 remain open.
 No unconditional qualifying representative existence is asserted. No push.
+
+
+## 2026-09-05 - CYCLE 230: actual well-formed labeled temporal cut molecules
+
+CYCLE 230 closes the actual temporal LayerData, InitialLinkData, their
+compatibility and FULL cut MoleculeData/LabeledMolecule construction.
+It also constructs the ORIGINAL positive one-layer source domain of
+Definition 5.7. The qualifying F predicate and reverse (5.88) are NOT
+claimed. The result is stronger than a conditional target-WF interface:
+every target molecule field and all six well-formedness fields are proved.
+
+LayerCutLayerData retains the selected original physical index in a
+singleton interval. Actual atoms and starts lie at that index; an actual
+line finishes at the root sentinel exactly when its decoded original
+line CROSSES that layer, otherwise at the sole physical layer.
+Both layer-WF fields and the entire local atom/occurring-line carriers
+are proved. The raw constructor's linkCount remains arbitrary here.
+
+LayerCutLifespanBridges proves explicit numerical bridges: the local
+start is max(original start, selected layer), and the local finish is
+min(original finish endpoint, selected layer + 1). ExactLayerLine supplies
+the actual occurrence premise. Noncrossing forces equality of the
+original endpoint to the selected index by the exact integer bounds.
+No ordered-lifespan law is imposed on arbitrary original empty lines.
+An explicit actual RootLine Equiv identifies local roots with the
+ORIGINAL crossing-line subtype. Both underlying naming laws are explicit;
+the root count equality is derived only AFTER that carrier equivalence.
+
+LayerCutLabeling restricts the original physical label embedding through
+the fixed inverse line naming and original-line projection. It proves
+the same label on every named line and identifies the COMPLETE local
+label image with original occurring labels, and the complete local
+root-label image with original crossing labels. No canonical finite
+coordinate is substituted for a physical label or actual owner.
+
+LayerCutInitialLinkCarrier is the literal subtype of original link
+identities satisfying selected physical layer = 1. At layer one an
+explicit Equiv recovers ALL original links, hence the exact original
+link count. At other layers the literal carrier is empty. A separate
+fixed finite Identity Equiv names that complete carrier with both
+inverse laws. An actual retained link witnesses original ellLo = 1;
+its endpoint lines start at 1 and their finish indices are at least
+the original lowest layer. Thus both lines really occur here, including
+atom-free linked lines, WITHOUT a universal ordered-lifespan assumption.
+Sym2.attachWith only attaches this occurrence evidence to the complete
+original unordered line pair. Forgetting it recovers the whole original
+Sym2 value; injection follows from actual source endpoint injection.
+
+LayerCutInitialLinkEndpoints instantiates the SAME raw incidence at
+the exact retained-link cardinality. A named actual link decodes to its
+literal source link, then transports its full restricted unordered line
+pair through fixed actual line naming and the CYCLE-229 actual bottom-end
+pair equivalence. Actual endpoint injection, exact naming and complete
+source-pair erasure are proved. Diagonal pairs and shared endpoints are
+preserved; no matching, forest or endpoint-distinctness premise is added.
+
+LayerCutMolecule proves ALL THREE InitialLinkData.WellFormed fields.
+Endpoint injection is already proved; every named link decodes to an
+actual physical-layer-one witness, giving both ellLo = 1 and start = 1
+for its actual endpoints. It then constructs actual MoleculeData from
+that same raw incidence, singleton layers and original transported links.
+ALL SIX MoleculeData.WellFormed fields are discharged: full oriented
+line paths, both atom valences, parent acyclicity, layer WF and link WF.
+Exact stored incidence/layer/link identities and singleton bounds are
+explicit. No target data or target certificate is assumed.
+
+LayerCutLabeledMolecule bundles the actual data, its proved WF and the
+restricted ORIGINAL natural-number labels into an actual LabeledMolecule.
+Every named label and both complete label/root-label images have exact
+original counterparts. LayerCutOneLayerMolecule, in the HardSphere layer,
+proves the original Definition57IsSingleLayerAt predicate and constructs
+Definition57OneLayerMolecule at the selected physical index, retaining the
+EXPLICIT positivity input 1 <= selected layer. This is ONLY its original
+one-layer domain, not its F qualification, cluster constraints or forest.
+
+Locked arXiv 2408.07818v3: printed pages 25--27, Definition 3.1(1)--(3),
+(5), Definitions 3.3 and 3.6; pages 31--32, Definition 3.18 equations
+(3.5)--(3.6) and surrounding Definition 3.20; pages 40--42, the COMPLETE
+Definition 5.7 domain and surrounding prose; pages 57--58, Section 5.4.4,
+equations (5.87)--(5.94) and Figure 11. All these complete relevant pages
+were reread; Figure 11 was visually reinspected. The locked PDF SHA256 is
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+This resolves the previous temporal-data/link compatibility frontier.
+It does not globally remove first-piece links or require all ends free.
+The separate arbitrary raw linkCount is specialized only at the actual
+full-molecule constructor to the PROVED literal link-carrier cardinality.
+No analytical measure, BG/input factor, normalization, indicator, error,
+quantifier dependency or displayed paper conclusion changes.
+
+```text
+Boltzmann/Molecule/LayerCutLayerData.lean
+  0164a3935a24f5d3aeb8d7b91c2fa5b1104d9631d9274bd6943df8c459bd051c
+  152 lines / 7435 bytes / imports 1 / public 15 / private 0
+Boltzmann/Molecule/LayerCutLifespanBridges.lean
+  78d3b6e3fd1757ccdc2d6a64a5ec1592490f833b84104b313ef350a721a0e9ae
+  106 lines / 5721 bytes / imports 2 / public 6 / private 0
+Boltzmann/Molecule/LayerCutLabeling.lean
+  108b27b013bca0cbffd1e46c9a9c2f040295eb396a587d9c60ca9b1ad4d3f990
+  83 lines / 4321 bytes / imports 2 / public 4 / private 0
+Boltzmann/Molecule/LayerCutInitialLinkCarrier.lean
+  6a538906436b7c579545f9d8febd126bbf7ad578dc193d460834191e03547012
+  140 lines / 6715 bytes / imports 1 / public 12 / private 0
+Boltzmann/Molecule/LayerCutInitialLinkEndpoints.lean
+  a951de913916ab9df7e57086dc78b1afa8246b89415b30c468cffba076633bd0
+  109 lines / 5258 bytes / imports 2 / public 6 / private 0
+Boltzmann/Molecule/LayerCutMolecule.lean
+  eb6d88db90b05bf9df4d59bd51a9555df7b8eac30da264a4d1d6c481ba73d543
+  86 lines / 4503 bytes / imports 2 / public 7 / private 0
+Boltzmann/Molecule/LayerCutLabeledMolecule.lean
+  99a5c9cf03a8620528dcfb76ac8ef63a0a0c21dd49cc6b3e9307f889782b00ab
+  61 lines / 2757 bytes / imports 2 / public 5 / private 0
+Boltzmann/HardSphere/LayerCutOneLayerMolecule.lean
+  d722e8ae983875b973818cdb60bd28cef081c151f6cc6afe46a89f88a117d4b4
+  38 lines / 1508 bytes / imports 2 / public 2 / private 0
+```
+
+Verified predecessor: `026d686a54e781e29cf7cedf387cbaaf3ff7e0a7`.
+Eight final sources contain 775 lines / 38218 bytes / 14 imports / 57 public /
+0 private declarations.
+All eight ignored prototypes passed strict trust-zero compilation before
+promotion. Minor elaboration/linter repairs retain all theorem statements:
+the root inverse proof explicitly exposes the original decoded subtype;
+two unused label-injection binder names are anonymous; Sym2.map_map uses
+erw after the exact naming law to expose raw.Line/Identity definitional
+equality. No new assumption, kernel rule, trust setting or proof hole.
+
+Every final source, the umbrella and the public audit pass
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+All 57 explicit public declarations occur exactly once in source order
+in both ledgers, including attributed declarations, anonymous sections,
+the literal link-carrier abbreviation and all four namespaces.
+All eight umbrella imports occur once. Strict logs:
+`tmp/c230-umbrella-strict.log` and `tmp/c230-axioms-strict.log`.
+The staged `tmp/c230-verify-preflight.log` passes all ten gates:
+9660 build jobs, 1004 umbrella modules, 1005 trust-scanned Lean files,
+1004-module/2100-edge DAG, 7489 audited public declarations, 9642 blueprint
+declarations, English 16 and documentation links 16 files/11 local links.
+Only [propext, Classical.choice, Quot.sound] are used. Gate 9 skips
+the absent Examples target; it is not reported as compiled.
+Independent complete semantic reviews cover all eight modules and the
+actual full-molecule and positive-domain consumers. Machine full-file
+normalization matches every prototype exactly; source hashes, statistics,
+exact registrations/source order and imports are independently checked.
+Final checkpoint verification uses `tmp/c230-verify.log` after all four
+documentation ledgers are staged. The same full ten gates must pass on
+that stable index, with the final source hashes and four ledgers checked,
+before the local commit. No push is authorized.
+
+NEXT: prove exact actual cut component, cluster and skeleton correspondences
+with the original selected-layer carriers, including empty lines and ordered
+segments. Use these bridges to prove the qualifying single-layer conditions
+and progressing data; then establish arbitrary-target reassembly. A proved
+one-layer DOMAIN is not a proof of Definition 5.7 F membership or regularity.
+
+General source-class descent, arbitrary-source required kernels, full reverse
+coverage, finite root fibers, complete (5.71)/(5.88), singleton summation
+resolution, Proposition 7.2 and Theorem 1 remain open. No unconditional
+qualifying representative existence is asserted. No push.
+
+The strongest next bounded route uses the actual cut's ExactLayerLine
+carrier at its sole layer. Build its Equiv with the original ExactLayerLine,
+then prove BOTH ExactLayerAdjacent and ExactLayerCAdjacent naming iffs
+from the actual atom/line naming, AtomOnLine iff and original atom-kind law.
+Lift both iff statements through EqvGen to complete ExactLayerComponent
+and ExactLayerCluster Equivs, retaining empty-line classes. Prove the
+cluster-to-component owner square and actual owner-fiber Equivs BEFORE
+transporting counts. The existing definition57320ComponentEquiv and
+definition57320ClusterEquiv can then bridge to the original Definition 5.7
+carriers. Candidate-piece lemmas from earlier cycles are proof templates,
+not automatic theorems about this newly constructed actual cut.
+
+Independent later routes are actual O-atom/bottom-port Equivs for the
+auxiliary multigraph, preserving loops/parallel O-atoms, and retained-edge
+layer O-serial connectivity followed by canonical C-anchor skeleton bonds.
+Do not replace ordered skeleton data by edge membership or apply an
+ambient-to-layer converse outside an actually singleton target.
+Qualification still needs component root incidence from Clause B,
+cluster recollision bounds/forest and the arbitrary-root F predicate;
+do not force the local root set to [s]. Clause D, first-link support,
+coherent sequences and arbitrary-target recovery remain separate.
