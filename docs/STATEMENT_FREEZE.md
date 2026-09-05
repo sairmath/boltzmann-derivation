@@ -14305,3 +14305,85 @@ full cut MoleculeData, single-layer regularity, reverse coverage,
 arbitrary-source kernels, general class descent, finite root fibers,
 unconditional qualifying existence, full (5.71)/(5.88), singleton
 summation resolution, Proposition 7.2, or Theorem 1 is claimed.
+
+
+## CYCLE 229 freeze (2026-09-05): actual global raw line-path and acyclicity certificates
+
+Status: PROVED implementation dependencies for the actual temporal raw
+incidence, not a proof of equation (5.88) or the main theorem.
+
+Locked arXiv 2408.07818v3, printed pages 25--27, Definition 3.1(1b--c),
+(2), (5b), Definitions 3.5--3.6; pages 57--58, Section 5.4.4, equation
+(5.88) and Figure 11; pages 67--68, Definition 8.1(3) and the distinct
+asymmetric cutting operation in Definition 8.3. The COMPLETE local
+pages and surrounding prose were reread, and Figure 11 visually checked.
+The locked PDF SHA256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+
+Exact concrete assumptions/quantifier order: original data : MoleculeData,
+h : data.WellFormed, layer : AtomLayer data.layers.bounds, linkCount : Nat.
+There are NO assumed target end/path/acyclicity/complete-fiber certificates.
+The three actual public certificate declarations are:
+Boltzmann.Molecule.MoleculeData.layerCutRawIncidence_parentAcyclic,
+Boltzmann.Molecule.MoleculeData.layerCutRawIncidence_linePathWellFormed,
+Boltzmann.Molecule.MoleculeData.layerCutRawIncidence_lineEndWellFormed.
+
+The exact AtomOnLine naming iff, full retained-parent decoder and lifted
+nonempty parent paths bridge fixed finite names to actual original
+incidences. No labels replace owners. The actual source well-formedness
+supplies acyclicity; the target acyclicity is proved, not assumed.
+Constructor ancestor order and complete raw atom coverage exclude
+boundary bonds. Empty-edge arity excludes empty boundaries using
+real ports. Whole target edge coverage determines exact end singletons.
+The complete LinePathWellFormed construction retains the original
+FormsOrientedLinePath disjunction and reindexes actual walks to the
+internally derived unique ends; no replacement structure is used.
+
+Generic helpers state their complete atom/edge coverage, orientation,
+arity and acyclicity dependencies openly. Their final concrete consumer
+discharges each one. The empty alternative includes the ENTIRE owned-edge
+singleton, not just one empty-edge witness. The nonempty alternative
+retains actual boundary forms, edge/atom nodup and full edge ownership.
+Physical layers, arbitrary linkCount, original free/fixed status, carriers,
+port sides and ordered lists remain unchanged. No analytical normalization,
+BG factor, measure, indicator, error term or conclusion is modified.
+
+```text
+Boltzmann/Molecule/LineTraversalAtomOrder.lean
+  66577da624a59343a9bab8d9172eede309956197332a666f30861c512fbb2b7f
+  85 lines / 3787 bytes / imports 1 / public 6 / private 0
+Boltzmann/Molecule/LineTraversalBoundaryEnds.lean
+  8a321abd843d44505d1e9247af86906247d0587a1b888a823f28aac38aa76274
+  127 lines / 6581 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LineTraversalEndFibers.lean
+  9f056fbfdb06334549f9bb91e138cba9bb22816af30f9bf532e794b27c531381
+  133 lines / 5786 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LinePathFromTraversalAlternatives.lean
+  f6e5f49d4e85daf42140591d19cf1fdd3afbeade00c26bbca25e3270e0e8a148
+  125 lines / 6335 bytes / imports 1 / public 3 / private 0
+Boltzmann/Molecule/LayerCutRawAtomOnLine.lean
+  7d90da0d5a8f10e9cc566a751d1af047adacd4631c21f78de4540cb6812083ef
+  54 lines / 2593 bytes / imports 1 / public 1 / private 0
+Boltzmann/Molecule/LayerCutRawParentAcyclic.lean
+  dc88d31210cd0b5c5237968741e944d00f31a39cb4a7b8f701ca8eff4b401aff
+  94 lines / 5205 bytes / imports 1 / public 5 / private 0
+Boltzmann/Molecule/LayerCutRawLineAlternatives.lean
+  935d826ad07388424ad5e3c8350a8411aa0448140600c87949f52a6ecf5752be
+  80 lines / 4636 bytes / imports 7 / public 1 / private 0
+Boltzmann/Molecule/LayerCutRawLinePath.lean
+  628d6c8f31ca3874270010e766d8b7ce6d70d583536046d0075cf1339a08e769
+  41 lines / 2122 bytes / imports 2 / public 2 / private 0
+```
+
+Eight final sources contain 739 lines / 37045 bytes / 15 imports / 26 public /
+0 private declarations.
+All eight strict source checks pass; 26 exact explicit public registrations,
+including the attributed recursive lastAtom definition and mixed namespaces.
+Predecessor `512d602`; final gates and independent source/ledger audits are
+in CYCLE-229 progress. Closed: actual raw parent acyclicity and global
+line-end/path well-formedness. Still open: actual temporal layers/links,
+their compatibility, full cut MoleculeData, exact single-layer regularity,
+arbitrary-target reassembly, reverse coverage, arbitrary-source kernels,
+general source-class descent, finite root fibers, unconditional qualifying
+existence, complete (5.71)/(5.88), singleton summation resolution,
+Proposition 7.2 and Theorem 1.
