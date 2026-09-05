@@ -892,9 +892,13 @@ import Boltzmann.Molecule.LayerCutEdgeCarriers
 import Boltzmann.Molecule.LayerCutEdgeForms
 import Boltzmann.Molecule.LayerCutNamingExtensions
 import Boltzmann.Molecule.LayerCutRawArity
+import Boltzmann.Molecule.LayerCutRawAtomOnLine
 import Boltzmann.Molecule.LayerCutRawBondOrientation
 import Boltzmann.Molecule.LayerCutRawEmptyLines
 import Boltzmann.Molecule.LayerCutRawIncidence
+import Boltzmann.Molecule.LayerCutRawLineAlternatives
+import Boltzmann.Molecule.LayerCutRawLinePath
+import Boltzmann.Molecule.LayerCutRawParentAcyclic
 import Boltzmann.Molecule.LayerCutRawRelations
 import Boltzmann.Molecule.LayerCutRawTraversal
 import Boltzmann.Molecule.LayerCutRawTraversalCoverage
@@ -909,6 +913,10 @@ import Boltzmann.Molecule.LayerTraversalRestriction
 import Boltzmann.Molecule.Layering
 import Boltzmann.Molecule.LineCollisionGraph
 import Boltzmann.Molecule.LinePath
+import Boltzmann.Molecule.LinePathFromTraversalAlternatives
+import Boltzmann.Molecule.LineTraversalAtomOrder
+import Boltzmann.Molecule.LineTraversalBoundaryEnds
+import Boltzmann.Molecule.LineTraversalEndFibers
 import Boltzmann.Molecule.LineTraversalEndpointPosition
 import Boltzmann.Molecule.LineTraversalIncidenceCoverage
 import Boltzmann.Molecule.LineTraversalRestriction

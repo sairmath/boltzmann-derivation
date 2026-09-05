@@ -10530,3 +10530,93 @@ full temporal MoleculeData, single-layer regularity, reverse coverage,
 general source-class descent, arbitrary-source kernels, finite root
 fibers, full (5.71)/(5.88), singleton summation resolution, Proposition 7.2,
 and Theorem 1 remain open. No unconditional qualifying existence claim.
+
+
+## CYCLE 229 source mapping (2026-09-05): actual temporal raw line paths and acyclicity
+
+Locked arXiv 2408.07818v3, printed pages 25--27, Definition 3.1(1b--c),
+(2), (5b), Definitions 3.5--3.6; pages 57--58, Section 5.4.4, equation
+(5.88) and Figure 11; pages 67--68, Definition 8.1(3) and the distinct
+asymmetric cutting operation in Definition 8.3. The COMPLETE local
+pages and surrounding prose were reread, and Figure 11 visually checked.
+The locked PDF SHA256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+
+Definition 3.5's actual ancestor relation maps to the constructor-level
+LineTraversalAtomOrder helpers; these are derived infrastructure, not
+new paper assumptions. Definition 3.1(1b--c), (2), (5b) supplies the exact
+edge/port, oriented path, end and acyclicity conventions used by the
+boundary and full-end-fiber proofs. Empty ends remain the SAME edge at
+both ends of their owner, as required by Definitions 3.1(1b), (2) and 3.6.
+
+Section 5.4.4/Figure 11's temporal piece is represented by the EXISTING
+actual layerCutRawIncidence: retained source edges plus one actual
+induced-empty slot per occurring atom-free owner. The fixed atom, port,
+edge and line Equivs now carry actual AtomOnLine incidence in BOTH
+directions. Every target parent edge decodes to its original retained
+bond, and every target nonempty parent path lifts back to the source.
+Thus original Definition 3.1(5b) proves actual target ParentAcyclic.
+
+Actual complete source-derived raw walks plus their exact atom and edge
+fibers now produce genuine nonempty boundary ends and exact unique end
+fibers. Every raw line is decoded to either that actual nonempty branch
+or the complementary exact empty slot. The original full path structure
+is assembled by deriving actual unique ends and reindexing the same
+existing walks to them. No target certificate or artificial line/end
+representation is assumed.
+
+Key actual declarations:
+Boltzmann.Molecule.MoleculeData.layerCutRawIncidence_atomOnLine_naming_iff;
+Boltzmann.Molecule.MoleculeData.layerCutRawIncidence_parentAcyclic;
+Boltzmann.Molecule.MoleculeData.layerCutRawIncidence_traversalAlternatives;
+Boltzmann.Molecule.MoleculeData.layerCutRawIncidence_linePathWellFormed;
+Boltzmann.Molecule.MoleculeData.layerCutRawIncidence_lineEndWellFormed.
+All generic infrastructure declarations are registered explicitly as
+implementation lemmas, with exact source hashes below, not as independent
+numbered paper results or as complete reverse equation (5.88).
+
+Ordinary retained-form restriction follows Definition 8.1(3), not
+Definition 8.3 asymmetric cutting. Arbitrary linkCount and physical
+layer remain explicit; no links, endpoint/start-layer laws or full
+target molecule are fabricated. Actual free/fixed end status is retained.
+No aggregate identity is converted into a termwise fact; no normalization,
+factor, indicator, measure, error term or paper conclusion changes.
+
+```text
+Boltzmann/Molecule/LineTraversalAtomOrder.lean
+  66577da624a59343a9bab8d9172eede309956197332a666f30861c512fbb2b7f
+  85 lines / 3787 bytes / imports 1 / public 6 / private 0
+Boltzmann/Molecule/LineTraversalBoundaryEnds.lean
+  8a321abd843d44505d1e9247af86906247d0587a1b888a823f28aac38aa76274
+  127 lines / 6581 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LineTraversalEndFibers.lean
+  9f056fbfdb06334549f9bb91e138cba9bb22816af30f9bf532e794b27c531381
+  133 lines / 5786 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LinePathFromTraversalAlternatives.lean
+  f6e5f49d4e85daf42140591d19cf1fdd3afbeade00c26bbca25e3270e0e8a148
+  125 lines / 6335 bytes / imports 1 / public 3 / private 0
+Boltzmann/Molecule/LayerCutRawAtomOnLine.lean
+  7d90da0d5a8f10e9cc566a751d1af047adacd4631c21f78de4540cb6812083ef
+  54 lines / 2593 bytes / imports 1 / public 1 / private 0
+Boltzmann/Molecule/LayerCutRawParentAcyclic.lean
+  dc88d31210cd0b5c5237968741e944d00f31a39cb4a7b8f701ca8eff4b401aff
+  94 lines / 5205 bytes / imports 1 / public 5 / private 0
+Boltzmann/Molecule/LayerCutRawLineAlternatives.lean
+  935d826ad07388424ad5e3c8350a8411aa0448140600c87949f52a6ecf5752be
+  80 lines / 4636 bytes / imports 7 / public 1 / private 0
+Boltzmann/Molecule/LayerCutRawLinePath.lean
+  628d6c8f31ca3874270010e766d8b7ce6d70d583536046d0075cf1339a08e769
+  41 lines / 2122 bytes / imports 2 / public 2 / private 0
+```
+
+Eight final sources contain 739 lines / 37045 bytes / 15 imports / 26 public /
+0 private declarations.
+All eight final sources pass strict trust-zero compilation; all 26 public
+declarations occur once in source order in both ledgers. Full staged gates
+and independent source/ledger audits are in CYCLE-229 progress.
+The actual raw parent/end/path dependencies are now CLOSED.
+Full temporal layers/links and MoleculeData, single-layer regularity,
+arbitrary-target reassembly, reverse coverage, general class descent,
+arbitrary-source kernels, finite root fibers, complete (5.71)/(5.88),
+singleton summation resolution, Proposition 7.2 and Theorem 1 remain open.
+No unconditional qualifying representative existence is asserted.

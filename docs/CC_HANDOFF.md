@@ -7,14 +7,15 @@ audit trail.
 
 ## Current operational frontier (2026-09-05)
 
-CYCLE 228 proves actual raw arity and bond-orientation certificates,
-exact incidence/serial/parent naming iffs, and genuine target traversals
-with complete target edge fibers and exact atom fibers. Induced-empty
-lines have exact singleton edge and both end fibers; linkCount is supplied.
-See Section 61 and the CYCLE-228 entry in `PROGRESS.md`.
-Nonempty target end forms, global line-path certificates, cut MoleculeData,
-reverse coverage, source-class descent, finite fibers, and (5.88) remain open.
-The previous verified commit is `7261ab3`.
+CYCLE 229 closes ParentAcyclic, LineEndWellFormed and the FULL global
+LinePathWellFormed certificate for the actual temporal layerCutRawIncidence.
+Nonempty boundaries and both complete unique end fibers are proved from
+source-reflected acyclicity and actual complete traversals; empty slots
+retain their exact singleton fibers. The supplied linkCount is arbitrary.
+See Section 62 and the CYCLE-229 entry in `PROGRESS.md`.
+Actual temporal layer/link data, full cut MoleculeData, reverse coverage,
+source-class descent, finite fibers, and complete (5.88) remain open.
+The previous verified commit is `512d602`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
 workflow. The exact forward constructor is proved under the displayed
@@ -5173,3 +5174,95 @@ General source-class descent, arbitrary-source required kernels, reverse
 coverage, finite root fibers, full (5.71)/(5.88), singleton summation
 resolution, Proposition 7.2, and Theorem 1 remain open.
 No unconditional qualifying existence or push.
+
+
+## 62. CYCLE 229: actual global raw line paths and parent acyclicity closed
+
+Verified predecessor: `512d602`. The ACTUAL finite-named temporal
+layerCutRawIncidence now has ParentAcyclic, LineEndWellFormed and
+FULL LinePathWellFormed, for source data, its original WellFormed,
+an actual physical layer and ANY supplied natural linkCount.
+
+1. LineTraversalAtomOrder: actual recursive final atom, both recorded
+   boundary incidences and full constructor ancestor order.
+2. LineTraversalBoundaryEnds: actual same-owner atom coverage and
+   acyclicity exclude both boundary bonds; port incidence and empty
+   arity exclude empty boundaries. Free/fixed status stays unchanged.
+3. LineTraversalEndFibers: exact one-port uniqueness excludes opposite
+   end sides; complete traversal fibers determine both actual end
+   singletons, using constructor-level interior bond classification.
+4. LinePathFromTraversalAlternatives: transparent complete alternatives
+   internally construct actual end uniqueness, reindex the same walks
+   and assemble original FormsOrientedLinePath and full LinePathWellFormed.
+5. LayerCutRawAtomOnLine: exact actual named/original AtomOnLine IFF,
+   including both genuine port witness directions.
+6. LayerCutRawParentAcyclic: every actual target parent bond/path decodes
+   to its original bond/path; source acyclicity excludes target cycles.
+7. LayerCutRawLineAlternatives: all actual target lines handled, actual
+   complete traversals plus proved boundary ends, or exact own empty slot.
+8. LayerCutRawLinePath: actual full global path/end certificates with
+   every generic target premise discharged, not conditional interfaces.
+
+Arity/nodup/full fibers alone would not exclude self-loop boundary
+bonds. The precise informal schema and conservative exact source-derived
+acyclicity route, complete paper-context reads and Figure 11 inspection
+are documented in CYCLE-229 progress. It is not a paper counterexample.
+
+```text
+Boltzmann/Molecule/LineTraversalAtomOrder.lean
+  66577da624a59343a9bab8d9172eede309956197332a666f30861c512fbb2b7f
+  85 lines / 3787 bytes / imports 1 / public 6 / private 0
+Boltzmann/Molecule/LineTraversalBoundaryEnds.lean
+  8a321abd843d44505d1e9247af86906247d0587a1b888a823f28aac38aa76274
+  127 lines / 6581 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LineTraversalEndFibers.lean
+  9f056fbfdb06334549f9bb91e138cba9bb22816af30f9bf532e794b27c531381
+  133 lines / 5786 bytes / imports 1 / public 4 / private 0
+Boltzmann/Molecule/LinePathFromTraversalAlternatives.lean
+  f6e5f49d4e85daf42140591d19cf1fdd3afbeade00c26bbca25e3270e0e8a148
+  125 lines / 6335 bytes / imports 1 / public 3 / private 0
+Boltzmann/Molecule/LayerCutRawAtomOnLine.lean
+  7d90da0d5a8f10e9cc566a751d1af047adacd4631c21f78de4540cb6812083ef
+  54 lines / 2593 bytes / imports 1 / public 1 / private 0
+Boltzmann/Molecule/LayerCutRawParentAcyclic.lean
+  dc88d31210cd0b5c5237968741e944d00f31a39cb4a7b8f701ca8eff4b401aff
+  94 lines / 5205 bytes / imports 1 / public 5 / private 0
+Boltzmann/Molecule/LayerCutRawLineAlternatives.lean
+  935d826ad07388424ad5e3c8350a8411aa0448140600c87949f52a6ecf5752be
+  80 lines / 4636 bytes / imports 7 / public 1 / private 0
+Boltzmann/Molecule/LayerCutRawLinePath.lean
+  628d6c8f31ca3874270010e766d8b7ce6d70d583536046d0075cf1339a08e769
+  41 lines / 2122 bytes / imports 2 / public 2 / private 0
+```
+
+Eight final sources contain 739 lines / 37045 bytes / 15 imports / 26 public /
+0 private declarations.
+All eight final strict checks, exact 26-public registrations and complete
+staged ten-gate evidence are recorded in CYCLE-229 progress. The actual
+parent/path/end dependencies are closed. Neither target layers/links
+nor a full cut MoleculeData is claimed.
+
+NEXT: construct actual temporal LayerData and InitialLinkData, prove
+their compatibility with the now-certified raw incidence, and assemble
+a full well-formed temporal cut MoleculeData. Retain the actual physical
+layer and original link endpoint/start-layer restrictions; do not set
+an arbitrary link count to zero. Exact single-layer regularity and
+arbitrary-target reassembly still require proof.
+
+The next conservative exact route is a singleton physical-layer LayerData:
+all local atoms/start layers are the selected physical layer; a decoded
+line finishes at the root sentinel exactly when the original line crosses
+that layer. Prove the explicit original-lifespan clipping and root/occurrence
+bridges before treating this as the paper piece. InitialLinkData is a
+SEPARATE carrier obligation: retain the full original link carrier only
+at physical layer 1, with a proved finite-naming Equiv; it is empty at
+other layers. Transport the actual unordered endpoint pairs, preserving
+diagonals and shared endpoints, through actual line and bottom-end Equivs.
+The raw constructor's arbitrary linkCount must then be instantiated with
+this proved carrier's cardinality, not universally set to zero.
+These are next proof obligations, not CYCLE-229 completed results.
+
+General source-class descent, arbitrary-source required kernels, full
+reverse coverage, finite root fibers, complete (5.71)/(5.88), singleton
+summation resolution, Proposition 7.2, and Theorem 1 remain open.
+No unconditional qualifying representative existence is asserted. No push.
