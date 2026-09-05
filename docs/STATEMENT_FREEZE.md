@@ -14387,3 +14387,99 @@ arbitrary-target reassembly, reverse coverage, arbitrary-source kernels,
 general source-class descent, finite root fibers, unconditional qualifying
 existence, complete (5.71)/(5.88), singleton summation resolution,
 Proposition 7.2 and Theorem 1.
+
+
+## CYCLE 230 freeze (2026-09-05): actual complete labeled temporal cut molecules
+
+Status: PROVED actual construction and full well-formedness for the
+temporal piece, with exact lifespan, root, physical-label and link bridges.
+The original positive one-layer source DOMAIN is proved. F qualification,
+regularity, forest, progressing and reverse equation (5.88) are not.
+
+Locked arXiv 2408.07818v3: printed pages 25--27, Definition 3.1(1)--(3),
+(5), Definitions 3.3 and 3.6; pages 31--32, Definition 3.18 equations
+(3.5)--(3.6) and surrounding Definition 3.20; pages 40--42, the COMPLETE
+Definition 5.7 domain and surrounding prose; pages 57--58, Section 5.4.4,
+equations (5.87)--(5.94) and Figure 11. All these complete relevant pages
+were reread; Figure 11 was visually reinspected. The locked PDF SHA256 is
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+
+Exact concrete inputs: data : MoleculeData, h : data.WellFormed, then
+layer : AtomLayer data.layers.bounds. Generic raw LayerData/lifespan/label
+helpers also retain the supplied arbitrary natural linkCount; the full
+molecule constructor specializes that count to Fintype.card of the
+literal original-link subtype carrying layer.val = 1. It assumes no
+target layer, link, molecule or WF certificate. The labeled constructor
+starts from the original LabeledMolecule and preserves its physical
+natural labels. The original Definition57OneLayerMolecule wrapper
+additionally and explicitly requires 1 <= layer.val.
+
+Key actual public declarations:
+Boltzmann.Molecule.MoleculeData.layerCutMoleculeData;
+Boltzmann.Molecule.MoleculeData.layerCutMoleculeData_wellFormed;
+Boltzmann.Molecule.MoleculeData.layerCutInitialLinkData_wellFormed;
+Boltzmann.Molecule.MoleculeData.layerCutRootEquivCrossing;
+Boltzmann.Molecule.LabeledMolecule.layerCut;
+Boltzmann.HardSphere.definition57OneLayerCut.
+
+Stored lifespans have exact original numerical max/min clipping laws.
+Actual local roots are equivalent to the original crossing-line subtype;
+root counts follow only after that carrier equivalence. The physical-label
+embedding uses the fixed actual original-line decoder and gives both full
+label and root-label image equalities. Original global roots are NOT
+substituted for layer crossing lines.
+
+The initial-link carrier is ALL original identities at physical layer one
+and empty elsewhere, with explicit source/finite-naming Equivs. The actual
+unordered line pair is restricted only by proven occurrence, and erased
+exactly to the original Sym2 value. Full actual bottom-end pair equivalence
+then constructs endpoints and injection on the SAME raw incidence.
+Diagonals and shared endpoints remain; no forest or matching premise is
+added. Every named retained link yields actual layer one and endpoint
+start one, discharging all three initial-link WF clauses. All six original
+MoleculeData.WellFormed clauses are proved for the full actual target.
+
+```text
+Boltzmann/Molecule/LayerCutLayerData.lean
+  0164a3935a24f5d3aeb8d7b91c2fa5b1104d9631d9274bd6943df8c459bd051c
+  152 lines / 7435 bytes / imports 1 / public 15 / private 0
+Boltzmann/Molecule/LayerCutLifespanBridges.lean
+  78d3b6e3fd1757ccdc2d6a64a5ec1592490f833b84104b313ef350a721a0e9ae
+  106 lines / 5721 bytes / imports 2 / public 6 / private 0
+Boltzmann/Molecule/LayerCutLabeling.lean
+  108b27b013bca0cbffd1e46c9a9c2f040295eb396a587d9c60ca9b1ad4d3f990
+  83 lines / 4321 bytes / imports 2 / public 4 / private 0
+Boltzmann/Molecule/LayerCutInitialLinkCarrier.lean
+  6a538906436b7c579545f9d8febd126bbf7ad578dc193d460834191e03547012
+  140 lines / 6715 bytes / imports 1 / public 12 / private 0
+Boltzmann/Molecule/LayerCutInitialLinkEndpoints.lean
+  a951de913916ab9df7e57086dc78b1afa8246b89415b30c468cffba076633bd0
+  109 lines / 5258 bytes / imports 2 / public 6 / private 0
+Boltzmann/Molecule/LayerCutMolecule.lean
+  eb6d88db90b05bf9df4d59bd51a9555df7b8eac30da264a4d1d6c481ba73d543
+  86 lines / 4503 bytes / imports 2 / public 7 / private 0
+Boltzmann/Molecule/LayerCutLabeledMolecule.lean
+  99a5c9cf03a8620528dcfb76ac8ef63a0a0c21dd49cc6b3e9307f889782b00ab
+  61 lines / 2757 bytes / imports 2 / public 5 / private 0
+Boltzmann/HardSphere/LayerCutOneLayerMolecule.lean
+  d722e8ae983875b973818cdb60bd28cef081c151f6cc6afe46a89f88a117d4b4
+  38 lines / 1508 bytes / imports 2 / public 2 / private 0
+```
+
+Eight final sources contain 775 lines / 38218 bytes / 14 imports / 57 public /
+0 private declarations.
+All eight strict source checks pass; 57 exact explicit public declarations
+are registered once in both ledgers, including attributed declarations and
+the complete literal link-carrier abbreviation. Seven modules belong to
+Molecule; the original one-layer-domain adapter belongs to HardSphere.
+Predecessor `026d686`; final gates and independent normalized-source/hash/
+registration/ledger evidence are recorded in CYCLE-230 progress.
+
+Closed: actual temporal LayerData, InitialLinkData, compatibility, full
+MoleculeData/LabeledMolecule, and the explicitly positive one-layer domain.
+Still open: actual component/cluster/skeleton equivalences, qualifying F
+conditions and recollision/forest transport, progressing, arbitrary-target
+reassembly, full reverse coverage, source-class descent, arbitrary-source
+kernels, finite root fibers, unconditional qualifying existence, complete
+(5.71)/(5.88), singleton summation resolution, Proposition 7.2 and Theorem 1.
+No analytical normalization, factor, measure, indicator or error is changed.

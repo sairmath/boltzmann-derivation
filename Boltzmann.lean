@@ -449,6 +449,7 @@ import Boltzmann.HardSphere.InteractionIndicators
 import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
 import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
 import Boltzmann.HardSphere.InteractionIndicatorsWitnessIndependence
+import Boltzmann.HardSphere.LayerCutOneLayerMolecule
 import Boltzmann.HardSphere.Lemma56PaperStrengthFactorization
 import Boltzmann.HardSphere.MassConservation
 import Boltzmann.HardSphere.ModifiedDynamics
@@ -890,6 +891,13 @@ import Boltzmann.Molecule.LayerCSkeletonBondCAnchors
 import Boltzmann.Molecule.LayerCutEdgeArity
 import Boltzmann.Molecule.LayerCutEdgeCarriers
 import Boltzmann.Molecule.LayerCutEdgeForms
+import Boltzmann.Molecule.LayerCutInitialLinkCarrier
+import Boltzmann.Molecule.LayerCutInitialLinkEndpoints
+import Boltzmann.Molecule.LayerCutLabeledMolecule
+import Boltzmann.Molecule.LayerCutLabeling
+import Boltzmann.Molecule.LayerCutLayerData
+import Boltzmann.Molecule.LayerCutLifespanBridges
+import Boltzmann.Molecule.LayerCutMolecule
 import Boltzmann.Molecule.LayerCutNamingExtensions
 import Boltzmann.Molecule.LayerCutRawArity
 import Boltzmann.Molecule.LayerCutRawAtomOnLine

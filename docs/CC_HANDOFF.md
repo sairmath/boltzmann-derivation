@@ -7,15 +7,15 @@ audit trail.
 
 ## Current operational frontier (2026-09-05)
 
-CYCLE 229 closes ParentAcyclic, LineEndWellFormed and the FULL global
-LinePathWellFormed certificate for the actual temporal layerCutRawIncidence.
-Nonempty boundaries and both complete unique end fibers are proved from
-source-reflected acyclicity and actual complete traversals; empty slots
-retain their exact singleton fibers. The supplied linkCount is arbitrary.
-See Section 62 and the CYCLE-229 entry in `PROGRESS.md`.
-Actual temporal layer/link data, full cut MoleculeData, reverse coverage,
-source-class descent, finite fibers, and complete (5.88) remain open.
-The previous verified commit is `512d602`.
+CYCLE 230 constructs the FULL actual well-formed temporal MoleculeData
+and LabeledMolecule: exact physical-layer/lifespan/root/label bridges,
+the complete original initial links at physical layer one, and all layer
+and link compatibility fields. The explicitly positive original one-layer
+DOMAIN is constructed; qualifying F conditions are not yet proved.
+See Section 63 and the CYCLE-230 entry in `PROGRESS.md`.
+Actual component/cluster/skeleton correspondences, F qualification,
+progressing, reverse coverage, class descent, finite fibers and (5.88) remain open.
+The previous verified commit is `026d686`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
 workflow. The exact forward constructor is proved under the displayed
@@ -5266,3 +5266,100 @@ General source-class descent, arbitrary-source required kernels, full
 reverse coverage, finite root fibers, complete (5.71)/(5.88), singleton
 summation resolution, Proposition 7.2, and Theorem 1 remain open.
 No unconditional qualifying representative existence is asserted. No push.
+
+
+## 63. CYCLE 230: actual temporal layers, links and full labeled molecules closed
+
+Verified predecessor: `026d686`. The actual temporal cut now has its
+FULL well-formed MoleculeData and LabeledMolecule, not merely raw paths.
+The original positive Definition 5.7 one-layer DOMAIN is constructed;
+qualifying F conditions and reverse (5.88) remain separate.
+
+1. LayerCutLayerData: actual singleton physical index, exact root iff
+   original crossing, both layer-WF fields and complete atom/line carriers.
+2. LayerCutLifespanBridges: exact max/min numerical clipping, explicit
+   actual root/crossing Equiv with both naming laws, then root count.
+3. LayerCutLabeling: original physical-label embedding, exact pointwise
+   labels and both complete occurring/crossing label images.
+4. LayerCutInitialLinkCarrier: literal all-original-link carrier only at
+   physical layer one, exact counts/Identity Equiv, actual endpoint-line
+   occurrence and full unordered-pair attachment/erasure/injection.
+5. LayerCutInitialLinkEndpoints: actual full endpoint pair transport
+   through the SAME raw cut's proved line/end equivalence; no diagonals
+   or shared endpoints removed, and exact source-pair erasure.
+6. LayerCutMolecule: actual link-WF all three fields, full molecule-WF
+   all six fields and explicit same-incidence/layer/link identities.
+7. LayerCutLabeledMolecule: actual labeled well-formed temporal piece
+   with original pointwise labels and exact whole label/root-label sets.
+8. HardSphere/LayerCutOneLayerMolecule: original singleton predicate
+   and one-layer source domain, with explicit positive physical index.
+
+```text
+Boltzmann/Molecule/LayerCutLayerData.lean
+  0164a3935a24f5d3aeb8d7b91c2fa5b1104d9631d9274bd6943df8c459bd051c
+  152 lines / 7435 bytes / imports 1 / public 15 / private 0
+Boltzmann/Molecule/LayerCutLifespanBridges.lean
+  78d3b6e3fd1757ccdc2d6a64a5ec1592490f833b84104b313ef350a721a0e9ae
+  106 lines / 5721 bytes / imports 2 / public 6 / private 0
+Boltzmann/Molecule/LayerCutLabeling.lean
+  108b27b013bca0cbffd1e46c9a9c2f040295eb396a587d9c60ca9b1ad4d3f990
+  83 lines / 4321 bytes / imports 2 / public 4 / private 0
+Boltzmann/Molecule/LayerCutInitialLinkCarrier.lean
+  6a538906436b7c579545f9d8febd126bbf7ad578dc193d460834191e03547012
+  140 lines / 6715 bytes / imports 1 / public 12 / private 0
+Boltzmann/Molecule/LayerCutInitialLinkEndpoints.lean
+  a951de913916ab9df7e57086dc78b1afa8246b89415b30c468cffba076633bd0
+  109 lines / 5258 bytes / imports 2 / public 6 / private 0
+Boltzmann/Molecule/LayerCutMolecule.lean
+  eb6d88db90b05bf9df4d59bd51a9555df7b8eac30da264a4d1d6c481ba73d543
+  86 lines / 4503 bytes / imports 2 / public 7 / private 0
+Boltzmann/Molecule/LayerCutLabeledMolecule.lean
+  99a5c9cf03a8620528dcfb76ac8ef63a0a0c21dd49cc6b3e9307f889782b00ab
+  61 lines / 2757 bytes / imports 2 / public 5 / private 0
+Boltzmann/HardSphere/LayerCutOneLayerMolecule.lean
+  d722e8ae983875b973818cdb60bd28cef081c151f6cc6afe46a89f88a117d4b4
+  38 lines / 1508 bytes / imports 2 / public 2 / private 0
+```
+
+Eight final sources contain 775 lines / 38218 bytes / 14 imports / 57 public /
+0 private declarations.
+All eight final strict checks, 57 exact public registrations, full
+staged verification evidence, complete paper reads/Figure 11 and
+independent source/ledger audits are recorded in CYCLE-230 progress.
+Actual temporal layers/links/full molecule construction is now CLOSED.
+The actual arbitrary raw link count is instantiated by the exact retained
+link carrier; the first piece keeps ALL original links. No F membership,
+regularity, forest, progressing or reverse reassembly is thereby proved.
+
+NEXT: prove exact actual cut component, cluster and skeleton correspondences
+with the original selected-layer carriers, including empty lines and ordered
+segments. Use these bridges to prove the qualifying single-layer conditions
+and progressing data; then establish arbitrary-target reassembly. A proved
+one-layer DOMAIN is not a proof of Definition 5.7 F membership or regularity.
+
+General source-class descent, arbitrary-source required kernels, full reverse
+coverage, finite root fibers, complete (5.71)/(5.88), singleton summation
+resolution, Proposition 7.2 and Theorem 1 remain open. No unconditional
+qualifying representative existence is asserted. No push.
+
+The strongest next bounded route uses the actual cut's ExactLayerLine
+carrier at its sole layer. Build its Equiv with the original ExactLayerLine,
+then prove BOTH ExactLayerAdjacent and ExactLayerCAdjacent naming iffs
+from the actual atom/line naming, AtomOnLine iff and original atom-kind law.
+Lift both iff statements through EqvGen to complete ExactLayerComponent
+and ExactLayerCluster Equivs, retaining empty-line classes. Prove the
+cluster-to-component owner square and actual owner-fiber Equivs BEFORE
+transporting counts. The existing definition57320ComponentEquiv and
+definition57320ClusterEquiv can then bridge to the original Definition 5.7
+carriers. Candidate-piece lemmas from earlier cycles are proof templates,
+not automatic theorems about this newly constructed actual cut.
+
+Independent later routes are actual O-atom/bottom-port Equivs for the
+auxiliary multigraph, preserving loops/parallel O-atoms, and retained-edge
+layer O-serial connectivity followed by canonical C-anchor skeleton bonds.
+Do not replace ordered skeleton data by edge membership or apply an
+ambient-to-layer converse outside an actually singleton target.
+Qualification still needs component root incidence from Clause B,
+cluster recollision bounds/forest and the arbitrary-root F predicate;
+do not force the local root set to [s]. Clause D, first-link support,
+coherent sequences and arbitrary-target recovery remain separate.
