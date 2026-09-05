@@ -26264,3 +26264,99 @@ bottom-link-forest or intermediate-root-cap premise; the stronger source
 summation domain must supply those conditions.  The inherited-label kernel
 also remains explicit.  No equation (5.88), Proposition 7.2, or Theorem 1
 is asserted.
+
+## 2026-09-04 - CYCLE 216: exact candidate carriers and representative frontier
+
+CYCLE 216 proves the corrected line-based component and cluster transport,
+the actual source component/particle bounds, the complete candidate clause
+(1d), and the exact remaining conditions for representative membership.
+This is one six-module checkpoint; ignored scratch labels 216--223 are
+prototype labels, not separate production checkpoints.
+
+The complete-component and C-adjacency relations are transported in both
+directions through literal occurring-line and atom equivalences.
+`equation588ExactLayerComponentEquiv` and
+`equation588ExactLayerClusterEquiv` have owner commuting laws. Explicit
+particle-line and cluster-in-component fiber equivalences precede their
+cardinality equalities, including atom-free lines. The existing source
+Definition-5.7 certificates then give the strict component cluster bound and
+the cluster particle bound at every candidate layer.
+
+The bottom initial-link graph is transported by an explicit vertex
+equivalence, a literal link-edge equivalence, and a full finite multigraph
+isomorphism. Loops and parallel links are retained. This transports a
+first-piece forest certificate; it does not produce one. Independently,
+the O-auxiliary graph is transported with the exact O-atom edge carrier,
+all bottom-port branches, endpoint owners, and complete component/cluster
+vertices. The actual source auxiliary forest transfers at every layer.
+Consequently the complete corrected clause (1c) holds if and only if the
+first piece's bottom initial-link graph is a forest.
+
+Nonbottom clause (1d) follows from source root descent and the exact
+adjacent interface. Its distinct-other-root alternative remains distinct.
+The bottom case uses precisely the pregluing equality between `H_0` and
+the first piece's initial-link label support, so
+`equation588Candidate_definition320ClauseDAt` proves all layers from exact
+pregluing data, without a new cluster, forest, or label-kernel assumption.
+
+An explicit crossing-line/literal-root-set equivalence identifies the
+remaining particle caps with `|H_k| <= A_k` for positive physical layers.
+The complete clause-(1a) iff then leaves exactly those root caps and cluster
+recollision caps. Finally, under the still-explicit exact pregluing and
+inherited-label-kernel inputs,
+`equation588Candidate_exactIsFRepresentative_iff` proves that the entire
+corrected representative predicate is equivalent to: the literal positive
+root caps, the first-piece bottom forest, and all candidate cluster
+recollision bounds. None of these three conditions is asserted for
+arbitrary pregluing data.
+
+The locked PDF hash was verified, complete relevant text on printed
+pages 25--32, 39--41, 43--44, and 57--58 was reread, and the key definitions
+and correspondence on pages 28--29, 31--32, 41, and 58 were visually checked.
+
+```text
+Boltzmann/HardSphere/Equation588CandidateExactLayerEquiv.lean
+  50da52276537d3931a3509c53fc613af6f40fa01f05d67167127ebe4963f324b
+  406 lines / 21522 bytes / imports 2 / public 20 / private 2
+Boltzmann/HardSphere/Equation588CandidateInitialLinkGraphEquiv.lean
+  97c6f64d482ec3c5cda1f435640cb9f2ee393ffe2e5852f491678ab663d9f61a
+  214 lines / 12337 bytes / imports 3 / public 10 / private 0
+Boltzmann/HardSphere/Equation588CandidateClauseD.lean
+  b68ae282f620d04e1de202fd5d0be7dc24a278d83fff58e4119c04f204b518ab
+  244 lines / 12323 bytes / imports 3 / public 7 / private 0
+Boltzmann/HardSphere/Equation588CandidateAuxiliaryGraphEquiv.lean
+  c680c8dd4db8aa117230575fa70f0b496b733ed10bf7049be4501efc6e344c9a
+  300 lines / 15334 bytes / imports 3 / public 14 / private 0
+Boltzmann/HardSphere/Equation588CandidateParticleCaps.lean
+  6d04ea15708bae30b3cfd6c3160e416f60472be9e36c87e879caae895bf68e50
+  101 lines / 5010 bytes / imports 1 / public 5 / private 0
+Boltzmann/HardSphere/Equation588CandidateRepresentativeFrontier.lean
+  b9f56a7f35e52032134128cc96b747a9a6622dc1b84543431fb90d8ee7418d02
+  127 lines / 6426 bytes / imports 4 / public 2 / private 0
+```
+
+The verified predecessor is `b1ec067cced425d14a7eb78255a928d5d9825413`.
+All six final source files pass trust-zero compilation with warnings as
+errors and automatic implicit parameters disabled. All 58 public
+declarations are registered exactly once in source order. The strict
+umbrella and public-audit transcripts are `tmp/c216-umbrella-strict.log`
+and `tmp/c216-axioms-strict.log`; the final staged verification transcript
+is `tmp/c216-verify.log`. Full verification passes all ten gates at
+9582 build jobs, 926 umbrella modules, 927 trust-scanned Lean files, a
+926-module/1947-edge DAG, 6867 audited declarations, and 9020 blueprint
+declarations, with English 16 and documentation links 16 files/11 local
+links. Every audited declaration uses only
+`[propext, Classical.choice, Quot.sound]`. Explicit strict umbrella and
+full public-audit compilation pass. Independent read-only semantic and
+exact-registration review passes.
+
+The remaining theorem-facing transport is the literal C-skeleton graph and
+its per-cluster recollision number. An ignored exact route uses
+fixed-layer O reachability, actual edge representations, and C-anchor
+uniqueness to recover ordered segment boundaries; it must not infer
+arbitrary global segment equality from layer-local connectivity. The source
+root caps and first-piece forest still require the faithful source
+summation-domain inputs; the inherited-label kernel is independent.
+Representative membership alone would not establish quotient coherence,
+reverse coverage, or the sum/integral identity (5.88). Equation (5.88),
+Proposition 7.2, and Theorem 1 remain unproved. No push.

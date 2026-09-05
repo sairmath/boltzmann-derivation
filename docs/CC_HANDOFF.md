@@ -7,9 +7,11 @@ audit trail.
 
 ## Current operational frontier (2026-09-04)
 
-CYCLE 215 closes the candidate's complete Definition 3.20(1b); see Section 48
-and the latest CYCLE-215 entry in `PROGRESS.md` for its source hashes and
-checkpoint verification.  The previous verified commit is `6b12670`.
+CYCLE 216 closes exact component/cluster bounds and complete clause (1d),
+and proves a representative iff retaining three explicit conditions under
+the pregluing and inherited-label-kernel inputs; see Section 49 and the
+latest CYCLE-216 entry in `PROGRESS.md` for hashes and verification.
+The previous verified commit is `b1ec067`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
 workflow.  The complete representative and equation (5.88) remain open.
@@ -4291,3 +4293,73 @@ root caps require the exact source root-set bounds.  Above-bottom clause
 (1d) can use root descent plus interface equality; its bottom case also needs
 the pregluing equality identifying `H_0` with initial-link support.  None of
 these obligations is implied by the inherited-label kernel.
+
+## 49. CYCLE 216: exact representative frontier after graph transport
+
+The verified predecessor is `b1ec067`. Six new production modules close
+line-based component/cluster carrier transport and its actual source
+bounds, both literal forest graph comparisons, and complete clause (1d).
+They isolate the precise remaining representative conditions, rather than
+placing an unproved graph transport into a new structure.
+
+Use `equation588ExactLayerComponentEquiv` and
+`equation588ExactLayerClusterEquiv`, their owner laws, and the restricted
+particle/cluster fiber equivalences for exact count transport. These are
+the corrected line-based carriers, not CYCLE 215's atom-bond components.
+The actual source Definition-5.7 certificates give the component cluster
+and cluster particle bounds without new hypotheses.
+
+Use `equation588BottomInitialLinkMultigraphIso` for literal links and
+`equation588ExactLayerAuxiliaryClusterGraphIso` for the O-atom auxiliary
+graph. Do not discard loops, parallel edges, or bottom-port branches.
+All candidate auxiliary forests follow from the source representatives;
+the complete clause-(1c) iff still requires the first-piece bottom forest.
+The full clause-(1d) theorem uses exact pregluing data and its initial-link
+support equality. Positive-layer particle caps are exactly literal
+`|H_k| <= A_k`, through a crossing/root-set equivalence.
+
+Under the explicit pregluing data and inherited-label-kernel certificate,
+`equation588Candidate_exactIsFRepresentative_iff` reduces the complete
+representative to three conditions: positive-layer root caps, first-piece
+bottom initial-link forest, and all candidate cluster recollision bounds.
+
+```text
+Boltzmann/HardSphere/Equation588CandidateExactLayerEquiv.lean
+  50da52276537d3931a3509c53fc613af6f40fa01f05d67167127ebe4963f324b
+  406 lines / 21522 bytes / imports 2 / public 20 / private 2
+Boltzmann/HardSphere/Equation588CandidateInitialLinkGraphEquiv.lean
+  97c6f64d482ec3c5cda1f435640cb9f2ee393ffe2e5852f491678ab663d9f61a
+  214 lines / 12337 bytes / imports 3 / public 10 / private 0
+Boltzmann/HardSphere/Equation588CandidateClauseD.lean
+  b68ae282f620d04e1de202fd5d0be7dc24a278d83fff58e4119c04f204b518ab
+  244 lines / 12323 bytes / imports 3 / public 7 / private 0
+Boltzmann/HardSphere/Equation588CandidateAuxiliaryGraphEquiv.lean
+  c680c8dd4db8aa117230575fa70f0b496b733ed10bf7049be4501efc6e344c9a
+  300 lines / 15334 bytes / imports 3 / public 14 / private 0
+Boltzmann/HardSphere/Equation588CandidateParticleCaps.lean
+  6d04ea15708bae30b3cfd6c3160e416f60472be9e36c87e879caae895bf68e50
+  101 lines / 5010 bytes / imports 1 / public 5 / private 0
+Boltzmann/HardSphere/Equation588CandidateRepresentativeFrontier.lean
+  b9f56a7f35e52032134128cc96b747a9a6622dc1b84543431fb90d8ee7418d02
+  127 lines / 6426 bytes / imports 4 / public 2 / private 0
+```
+
+All six final files pass strict trust-zero compilation, with exactly
+58 source-ordered public registrations in each registry. Full checkpoint
+evidence and strict log paths are in the CYCLE-216 progress entry.
+
+Continue the C-skeleton route using actual raw/local edge representations
+and fixed-layer O reachability. C-anchor uniqueness can recover canonical
+ordered segment boundaries from actual lower/upper C-slots. The ignored
+C220 prototypes separate this generic constructor from the candidate bond
+equivalence; they are not checkpointed production. Restrict the eventual
+literal graph isomorphism to cluster fibers before transferring recollision
+counts and consuming the actual source cap. Never replace this graph by
+the O-auxiliary graph or infer global segment equality from layer-local
+connectivity.
+
+The exact source summation domain must still supply root caps and the
+first-piece forest; the inherited-label kernel remains independent.
+Representative construction alone would not close quotient coherence,
+reverse coverage, or the full equation-(5.88) sum/integral identity.
+Proposition 7.2 and Theorem 1 remain open. No push.
