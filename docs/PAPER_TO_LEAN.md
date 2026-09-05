@@ -9885,3 +9885,42 @@ evidence is recorded in the CYCLE-215 progress entry.  These results do not
 supply the separate corrected line-based cluster carriers, skeleton graphs,
 forest conditions, root caps, clause (1d), complete representative, or
 equation (5.88).
+
+### CYCLE 216: candidate exact graphs, bounds, and representative iff
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Complete components and all-O-deletion clusters, Definitions 3.10--3.11 and 3.18, printed pp. 28--31 | `Boltzmann.HardSphere.equation588ExactLayerComponentEquiv`, `Boltzmann.HardSphere.equation588ExactLayerClusterEquiv`, `Boltzmann.HardSphere.equation588ExactLayerClusterLineEquiv`, `Boltzmann.HardSphere.equation588ExactLayerClustersInComponentEquiv` | Exact line-based carrier and fiber equivalences, with adjacency reflection and owner laws. Counts are transported only afterward. |
+| Definition 5.7(3b), printed p. 41, and Definition 3.20(1a), printed p. 31 | `Boltzmann.HardSphere.equation588Candidate_exactLayerComponentClusterNumber_lt`, `Boltzmann.HardSphere.equation588Candidate_exactLayerClusterParticleNumber_le` | Actual source representative certificates give the strict component cluster cap and the cluster particle cap at every candidate layer. No new bound hypothesis. |
+| Initial-link multigraph and Definition 3.20(1c), printed pp. 25--32 | `Boltzmann.HardSphere.equation588BottomInitialLinkMultigraphIso`, `Boltzmann.HardSphere.equation588BottomInitialLinkGraphIsForest_iff` | Literal vertices and link-edge IDs are transported with all loops and parallel links. This compares forests, but does not supply the source forest. |
+| All-O-deletion auxiliary graph, Definition 3.11, printed p. 29; Definitions 3.20(1c) and 5.7(3b) | `Boltzmann.HardSphere.equation588ExactLayerAuxiliaryClusterGraphIso`, `Boltzmann.HardSphere.equation588CandidateExactLayerClusterGraphIsForest`, `Boltzmann.HardSphere.equation588Candidate_exactDefinition320ClauseC_iff` | The O-atom edge carrier, all bottom-port branches, and endpoint pairs are transported exactly. The source auxiliary forest proves all candidate layer forests; complete clause (1c) is equivalent to the first-piece bottom forest. |
+| Definition 3.20(1d), printed pp. 31--32; Definition 5.14 and Remark 5.15, printed pp. 43--44; gluing boundary, printed p. 58 | `Boltzmann.HardSphere.equation588Candidate_definition320ClauseDAbove_piece`, `Boltzmann.HardSphere.equation588Candidate_definition320ClauseDAt` | Root descent and exact interfaces prove the nonbottom cases. Exact pregluing initial-link support gives the bottom case and hence the whole clause. |
+| Definition 3.20(1a), printed p. 31; literal root sets in (5.87), printed p. 57 | `Boltzmann.HardSphere.equation588CandidateCrossingEquivSourceRootSet`, `Boltzmann.HardSphere.equation588Candidate_allParticleCaps_iff`, `Boltzmann.HardSphere.equation588Candidate_allExactClauseA_iff` | Explicit crossing/root-set equivalence gives the exact positive-layer root caps, leaving precisely those caps and cluster recollision caps in clause (1a). |
+| Full Definition 3.20 and correspondence after (5.88), printed pp. 31--32 and 58 | `Boltzmann.HardSphere.equation588Candidate_exactIsFRepresentative_iff` | Under exact pregluing and the explicit inherited-label kernel, full representative membership is equivalent to root caps, the first-piece bottom forest, and candidate cluster recollision caps. It does not assert those conditions for arbitrary input. |
+
+```text
+Boltzmann/HardSphere/Equation588CandidateExactLayerEquiv.lean
+  50da52276537d3931a3509c53fc613af6f40fa01f05d67167127ebe4963f324b
+  406 lines / 21522 bytes / imports 2 / public 20 / private 2
+Boltzmann/HardSphere/Equation588CandidateInitialLinkGraphEquiv.lean
+  97c6f64d482ec3c5cda1f435640cb9f2ee393ffe2e5852f491678ab663d9f61a
+  214 lines / 12337 bytes / imports 3 / public 10 / private 0
+Boltzmann/HardSphere/Equation588CandidateClauseD.lean
+  b68ae282f620d04e1de202fd5d0be7dc24a278d83fff58e4119c04f204b518ab
+  244 lines / 12323 bytes / imports 3 / public 7 / private 0
+Boltzmann/HardSphere/Equation588CandidateAuxiliaryGraphEquiv.lean
+  c680c8dd4db8aa117230575fa70f0b496b733ed10bf7049be4501efc6e344c9a
+  300 lines / 15334 bytes / imports 3 / public 14 / private 0
+Boltzmann/HardSphere/Equation588CandidateParticleCaps.lean
+  6d04ea15708bae30b3cfd6c3160e416f60472be9e36c87e879caae895bf68e50
+  101 lines / 5010 bytes / imports 1 / public 5 / private 0
+Boltzmann/HardSphere/Equation588CandidateRepresentativeFrontier.lean
+  b9f56a7f35e52032134128cc96b747a9a6622dc1b84543431fb90d8ee7418d02
+  127 lines / 6426 bytes / imports 4 / public 2 / private 0
+```
+
+The 58 public declarations have exact source-order registration and each
+final source passes strict trust-zero compilation. Full checkpoint evidence
+is in the CYCLE-216 progress entry. This conditional representative iff is
+not the equation-(5.88) quotient correspondence or sum/integral identity,
+and it supplies no Proposition 7.2 or Theorem 1.

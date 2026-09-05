@@ -13464,3 +13464,66 @@ The production claim is exactly the full candidate clause (1b) and its
 relation bridges.  Corrected clauses (1a), (1c), (1d), complete representative
 membership, equation (5.88), fixed-root enumeration, Proposition 7.2, and
 Theorem 1 remain outside this claim.
+
+## CYCLE 216 freeze: exact graph carriers and representative obligations
+
+Source: Definitions 3.10--3.13 and 3.18--3.20, printed pages 28--32;
+Definition 5.7(3), printed page 41; and equations (5.87)--(5.88) with the
+gluing correspondence, printed pages 57--58, of the locked v3 paper.
+
+Freeze explicit line-based component and cluster equivalences separately
+from CYCLE 215's atom-bond components. Preserve both generated-relation
+directions, all atom-free lines, owner commuting laws, and the restricted
+fiber equivalences before counts. The source certificates supply exactly
+`clusterNumber < Lambda_k` and `particleNumber <= Lambda_k`.
+
+Freeze the literal bottom-link and O-auxiliary multigraph isomorphisms,
+including edge IDs, loops, parallel edges, complete bottom-port fibers, and
+unordered endpoint pairs. The all-layer auxiliary forest follows from the
+sequence alone; the full clause-(1c) iff retains the first-piece bottom
+forest on its right. No auxiliary forest is a C-skeleton recollision bound.
+
+Freeze the complete clause-(1d) theorem on
+`Equation588ExactRegularPregluingData`, retaining the distinct-other-root
+branch and the exact zero-root/initial-link support equality. Freeze the
+particle-cap iff through the explicit crossing/root-set equivalence. The
+cap index is positive `k in [1 : ell]`, the bound is `A_k`, and it is not
+a bound on the zero-root support.
+
+Freeze `equation588Candidate_exactIsFRepresentative_iff` with its explicit
+pregluing data and `Equation588InheritedLabelKernelExact` inputs. Its right
+side is exactly the conjunction of positive-layer literal root caps, the
+first-piece bottom-link forest, and every candidate cluster's integer
+recollision cap `<= (parameters.Gamma : Int)`. The theorem does not supply
+those inputs or assert that the right side holds universally.
+
+```text
+Boltzmann/HardSphere/Equation588CandidateExactLayerEquiv.lean
+  50da52276537d3931a3509c53fc613af6f40fa01f05d67167127ebe4963f324b
+  406 lines / 21522 bytes / imports 2 / public 20 / private 2
+Boltzmann/HardSphere/Equation588CandidateInitialLinkGraphEquiv.lean
+  97c6f64d482ec3c5cda1f435640cb9f2ee393ffe2e5852f491678ab663d9f61a
+  214 lines / 12337 bytes / imports 3 / public 10 / private 0
+Boltzmann/HardSphere/Equation588CandidateClauseD.lean
+  b68ae282f620d04e1de202fd5d0be7dc24a278d83fff58e4119c04f204b518ab
+  244 lines / 12323 bytes / imports 3 / public 7 / private 0
+Boltzmann/HardSphere/Equation588CandidateAuxiliaryGraphEquiv.lean
+  c680c8dd4db8aa117230575fa70f0b496b733ed10bf7049be4501efc6e344c9a
+  300 lines / 15334 bytes / imports 3 / public 14 / private 0
+Boltzmann/HardSphere/Equation588CandidateParticleCaps.lean
+  6d04ea15708bae30b3cfd6c3160e416f60472be9e36c87e879caae895bf68e50
+  101 lines / 5010 bytes / imports 1 / public 5 / private 0
+Boltzmann/HardSphere/Equation588CandidateRepresentativeFrontier.lean
+  b9f56a7f35e52032134128cc96b747a9a6622dc1b84543431fb90d8ee7418d02
+  127 lines / 6426 bytes / imports 4 / public 2 / private 0
+```
+
+All six final sources pass strict trust-zero compilation. There are exactly
+58 new public declarations, registered once in source order in each
+registry. The predecessor is `b1ec067`; full checkpoint verification and
+strict transcript paths are recorded in the CYCLE-216 progress entry.
+
+No source root-cap or initial-link-forest certificate, inherited-label
+kernel, C-skeleton transport, quotient coherence, reverse coverage,
+equation-(5.88) sum/integral identity, Proposition 7.2, or Theorem 1 is
+claimed by this checkpoint.
