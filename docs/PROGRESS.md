@@ -26360,3 +26360,89 @@ summation-domain inputs; the inherited-label kernel is independent.
 Representative membership alone would not establish quotient coherence,
 reverse coverage, or the sum/integral identity (5.88). Equation (5.88),
 Proposition 7.2, and Theorem 1 remain unproved. No push.
+
+## 2026-09-04 - CYCLE 217: exact C-skeleton recollisions and conditional root-fiber construction
+
+CYCLE 217 removes the remaining candidate recollision assumption by proving
+the literal C-skeleton graph transport and its restriction to every cluster.
+The completed result is an actual conditional constructor into the
+prescribed corrected regular-F root fiber, not just a new assumption record.
+
+The generic C-anchor module retains the existing ordered maximal ov-segment.
+Actual lower/top and upper/bottom incidences at C-atoms identify the
+canonical first and last edges by C-blocking uniqueness. Layer-restricted
+O reachability implies ambient reachability in the valid direction; the
+reverse is never asserted for arbitrary multilayer data. The bond test
+counts two singleton endpoint slots, even when their atom identities agree.
+
+For the candidate, actual raw/local edge representations preserve exact
+side incidence, line owners, and serial adjacency. Representation witnesses
+propagate along candidate layer-local O chains, and both reachability
+directions are proved. The only ambient-to-layer conversion is on the
+proved single-layer source piece. C-anchor constructors on both sides and
+first-edge biuniqueness give explicit C-atom and skeleton-bond equivalences,
+both ordered endpoint laws, and a literal layer multigraph isomorphism.
+
+The C-atom cluster owner is transported using an actual incident line.
+Exact subtype equivalences restrict vertices and bonds to cluster fibers,
+then a literal cluster graph isomorphism proves recollision-number equality.
+This preserves loops, parallel bonds, empty fibers, and the graph component
+term in circuit rank. The actual source Definition-5.7 cluster certificate
+therefore proves the Gamma bound for every candidate layer and cluster
+from the sequence alone.
+
+Complete clause (1a) now holds if and only if the positive-layer literal
+root caps hold. Under exact pregluing and the explicit inherited-label
+kernel, the complete corrected representative predicate holds if and only
+if those caps and the first-piece bottom forest hold. Given these remaining
+certificates, `equation588CandidateSourceExactFRootFiber` constructs a
+literal `Proposition325SourceExactFRootFiber parameters ell H`; its class
+naming law identifies exactly the quotient class of the candidate.
+No old representative frontier statement is weakened or overwritten.
+
+```text
+Boltzmann/Molecule/LayerCSkeletonBondCAnchors.lean
+  7edaac4774567705d310af54100bed7e81bd310154dccfae81ad6f8e6453d2f2
+  224 lines / 11474 bytes / imports 2 / public 10 / private 0
+Boltzmann/HardSphere/Equation588CandidateCSkeletonEquiv.lean
+  2f1ad1ed93dfdb3edd74f59f51a213ea404afd7ed916ac17bd7e742aeed5cf31
+  676 lines / 38657 bytes / imports 4 / public 23 / private 0
+Boltzmann/HardSphere/Equation588CandidateClusterRecollision.lean
+  7ea0aa6126de83f895cbece6cdb9bab07307596a6ee26b19de79dc83d460266f
+  175 lines / 9277 bytes / imports 3 / public 7 / private 0
+Boltzmann/HardSphere/Equation588CandidateExactRootFiber.lean
+  083141c37f85f2fca536aec30615b73487f7a13d2df3c5ed7f008b181fc08414
+  116 lines / 5865 bytes / imports 3 / public 4 / private 0
+```
+
+The verified predecessor is `6dd19e6bf14fcac6f0db9dc4f2d109486306310b`.
+All four final sources pass strict trust-zero compilation with warnings as
+errors and automatic implicit parameters disabled. All 44 public
+declarations are registered exactly once in source order. Strict umbrella
+and full-audit transcripts are `tmp/c217-umbrella-strict.log` and
+`tmp/c217-axioms-strict.log`; the final staged ten-gate transcript is
+`tmp/c217-verify.log`. Full verification passes all ten gates at
+9586 build jobs, 930 umbrella modules, 931 trust-scanned Lean files, a
+930-module/1959-edge DAG, 6911 audited declarations, and 9064 blueprint
+declarations, with English 16 and documentation links 16 files/11 local
+links. Every audited declaration uses only
+`[propext, Classical.choice, Quot.sound]`. Strict umbrella and public-audit
+compilation pass. Independent semantic and final transform/registration
+reviews pass, including exact proof-body correspondence to the verified
+prototypes after namespace, name, import, and header changes.
+
+Source rereading of printed pages 49--51 identifies the terminal root cap
+as part of the actual outer cumulant domain. A conservative ignored route
+is generalizing the existing full-fiber particle count and propagating
+caps backward through the equation-(1.32) recurrence; it is not yet a
+production theorem here. Printed pages 54--55 and 57--58 explicitly retain
+the Proposition-5.18 forest L with no isolated vertex over H0. Bare
+pregluing records only its label support, not the complete endpoint-pair
+summand. A faithful forest-input carrier and endpoint-preserving bridge
+must supply the remaining bottom forest, rather than silently assuming it.
+
+The inherited-label kernel remains separate. This checkpoint does not
+prove unconditional existence for arbitrary sequences, compatibility under
+changing source class representatives, reverse coverage, any finite
+enumeration, equation (5.88) as a sum/integral identity, Proposition 7.2, or
+Theorem 1. No push.

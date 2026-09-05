@@ -9924,3 +9924,33 @@ final source passes strict trust-zero compilation. Full checkpoint evidence
 is in the CYCLE-216 progress entry. This conditional representative iff is
 not the equation-(5.88) quotient correspondence or sum/integral identity,
 and it supplies no Proposition 7.2 or Theorem 1.
+
+### CYCLE 217: C-skeleton recollision equality and exact root-fiber constructor
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Ordered ov-segments and C-skeleton, Definitions 3.5--3.8, printed pp. 26--28; induced layers, Definition 3.18 | `Boltzmann.Molecule.MoleculeData.layerCSkeletonBondOfCAnchors`, its first/last-edge and endpoint laws | Actual C-side incidences and layer O reachability determine the existing canonical ordered bond. Two endpoint slots are retained without assuming distinct atom identities. |
+| The retained source-piece layer in the merge preceding (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588SameLayerOvSegment_iff_of_represents`, `Boltzmann.HardSphere.equation588LayerCSkeletonBondEquiv`, `Boltzmann.HardSphere.equation588LayerCSkeletonMultigraphIso` | Exact raw/local edge witnesses transport side incidence and layer O reachability; C-anchor uniqueness supplies a true bond equivalence and both endpoint laws. |
+| Cluster C-skeleton recollisions, Definitions 3.11--3.13, printed pp. 29--30 | `Boltzmann.HardSphere.equation588ExactLayerClusterCAtomEquiv`, `Boltzmann.HardSphere.equation588ExactLayerClusterBondEquiv`, `Boltzmann.HardSphere.equation588ExactLayerClusterBondMultigraphIso`, `Boltzmann.HardSphere.equation588ExactLayerClusterRecollisionNumber_map` | Owner laws restrict the literal graph to complete cluster fibers. The exact circuit rank, including its component term, is invariant. Loops and parallel bonds are not collapsed. |
+| Definition 5.7(3b), printed p. 41, and Definition 3.20(1a), printed p. 31 | `Boltzmann.HardSphere.equation588Candidate_exactLayerClusterRecollisionNumber_le`, `Boltzmann.HardSphere.equation588Candidate_allExactClauseA_iff_sourceRootCaps` | The actual source representative certificate gives all candidate Gamma bounds. Clause (1a) now reduces exactly to positive-layer literal root caps. |
+| Complete Definition 3.20 and prescribed root fiber in (3.17), printed pp. 31--34; correspondence after (5.88), printed p. 58 | `Boltzmann.HardSphere.equation588Candidate_exactIsFRepresentative_iff_rootCaps_and_firstForest`, `Boltzmann.HardSphere.equation588CandidateSourceExactFRootFiber`, its class law | Under explicit pregluing and inherited-label kernel, supplied root caps and first-piece forest produce the corrected representative and its literal quotient class in root fiber H. No quotient coherence or reverse coverage claim. |
+
+```text
+Boltzmann/Molecule/LayerCSkeletonBondCAnchors.lean
+  7edaac4774567705d310af54100bed7e81bd310154dccfae81ad6f8e6453d2f2
+  224 lines / 11474 bytes / imports 2 / public 10 / private 0
+Boltzmann/HardSphere/Equation588CandidateCSkeletonEquiv.lean
+  2f1ad1ed93dfdb3edd74f59f51a213ea404afd7ed916ac17bd7e742aeed5cf31
+  676 lines / 38657 bytes / imports 4 / public 23 / private 0
+Boltzmann/HardSphere/Equation588CandidateClusterRecollision.lean
+  7ea0aa6126de83f895cbece6cdb9bab07307596a6ee26b19de79dc83d460266f
+  175 lines / 9277 bytes / imports 3 / public 7 / private 0
+Boltzmann/HardSphere/Equation588CandidateExactRootFiber.lean
+  083141c37f85f2fca536aec30615b73487f7a13d2df3c5ed7f008b181fc08414
+  116 lines / 5865 bytes / imports 3 / public 4 / private 0
+```
+
+All 44 public declarations are registered once in source order. The final
+sources pass strict trust-zero compilation; full checkpoint evidence is in
+the CYCLE-217 progress entry. This conditional forward constructor is not
+the full equation-(5.88) sum/integral identity or a downstream analytic result.

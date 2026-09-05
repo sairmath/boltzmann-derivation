@@ -7,11 +7,11 @@ audit trail.
 
 ## Current operational frontier (2026-09-04)
 
-CYCLE 216 closes exact component/cluster bounds and complete clause (1d),
-and proves a representative iff retaining three explicit conditions under
-the pregluing and inherited-label-kernel inputs; see Section 49 and the
-latest CYCLE-216 entry in `PROGRESS.md` for hashes and verification.
-The previous verified commit is `b1ec067`.
+CYCLE 217 closes exact C-skeleton recollision transport and constructs the
+corrected root-fiber member under explicit pregluing, inherited-label kernel,
+root caps, and first-piece forest inputs. See Section 50 and the latest
+CYCLE-217 entry in `PROGRESS.md` for hashes and verification.
+The previous verified commit is `6dd19e6`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
 workflow.  The complete representative and equation (5.88) remain open.
@@ -4363,3 +4363,60 @@ first-piece forest; the inherited-label kernel remains independent.
 Representative construction alone would not close quotient coherence,
 reverse coverage, or the full equation-(5.88) sum/integral identity.
 Proposition 7.2 and Theorem 1 remain open. No push.
+
+## 50. CYCLE 217: C-skeleton recollisions closed and conditional root fiber built
+
+The verified predecessor is `6dd19e6`. C-skeleton recollision is no longer
+an assumed field. Use the generic `MoleculeData.layerCSkeletonBondOfCAnchors`
+with its canonical boundary and endpoint laws, then the literal candidate
+C-atom/bond equivalences in `Equation588CandidateCSkeletonEquiv.lean`.
+The exact layer O-reachability iff has explicit raw/local edge witnesses;
+no arbitrary ambient candidate segment comparison is needed.
+
+Use `equation588ExactLayerClusterOfCAtom_map` and the cluster-restricted
+C-atom/bond equivalences before applying
+`equation588ExactLayerClusterBondMultigraphIso`. Its circuit-rank equality
+retains components, loops, parallel bonds, and empty fibers. The source
+certificate gives `equation588Candidate_exactLayerClusterRecollisionNumber_le`
+for every layer and cluster with only the sequence input.
+
+The complete representative iff now retains just positive-layer root caps
+and the first-piece bottom forest, under exact pregluing and the explicit
+inherited-label kernel. Supplied certificates yield
+`equation588CandidateSourceExactFRootFiber` in the literal corrected root
+fiber H, with a quotient-class naming law. This is a forward constructor,
+not a source quotient equivalence.
+
+```text
+Boltzmann/Molecule/LayerCSkeletonBondCAnchors.lean
+  7edaac4774567705d310af54100bed7e81bd310154dccfae81ad6f8e6453d2f2
+  224 lines / 11474 bytes / imports 2 / public 10 / private 0
+Boltzmann/HardSphere/Equation588CandidateCSkeletonEquiv.lean
+  2f1ad1ed93dfdb3edd74f59f51a213ea404afd7ed916ac17bd7e742aeed5cf31
+  676 lines / 38657 bytes / imports 4 / public 23 / private 0
+Boltzmann/HardSphere/Equation588CandidateClusterRecollision.lean
+  7ea0aa6126de83f895cbece6cdb9bab07307596a6ee26b19de79dc83d460266f
+  175 lines / 9277 bytes / imports 3 / public 7 / private 0
+Boltzmann/HardSphere/Equation588CandidateExactRootFiber.lean
+  083141c37f85f2fca536aec30615b73487f7a13d2df3c5ed7f008b181fc08414
+  116 lines / 5865 bytes / imports 3 / public 4 / private 0
+```
+
+All four final production files pass strict trust-zero compilation, with
+44 public declarations registered exactly once in source order. Final gate
+evidence is in the CYCLE-217 progress entry.
+
+Next, use the complete relevant paper context rather than guessing that
+the remaining conditions follow from bare pregluing. The terminal root cap
+is in the outer cumulant domain (printed pp. 49--51). An ignored prototype
+generalizes the actual full particle-line count and propagates the caps
+backward through equation (1.32), with its dimension-zero edge case kept
+visible until proved. The forest L is explicitly a no-isolated-vertex
+forest over H0 after (5.71), printed p. 54; (5.87) imports that same L.
+The pregluing type stores only its support equality, so the literal
+endpoint-pair forest summand and its bridge to initial links must be
+retained to derive the first-piece forest.
+
+The inherited-label kernel, quotient coherence, reverse coverage, finite
+enumeration, and the full equation-(5.88) sum/integral identity remain
+separate. No Proposition 7.2 or Theorem 1 is claimed. No push.
