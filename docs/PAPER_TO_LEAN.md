@@ -9858,3 +9858,30 @@ This checkpoint proves no component, cluster, skeleton, auxiliary-graph,
 initial-link-forest, or particle-cap field of corrected Definition 3.20.  It
 therefore proves no representative membership, equation (5.88), fixed-root
 enumeration, or downstream analytic result.
+
+### CYCLE 215: candidate layer incidence and complete Definition 3.20(1b)
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Induced layer molecules, Definitions 3.18--3.19, printed p. 31; the merge preceding (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588CandidateRaw_parent_encoded_iff`, `Boltzmann.HardSphere.equation588CandidateRaw_bondAdjacent_encoded_iff`, `Boltzmann.HardSphere.equation588SameBondComponentWithin_iff`, `Boltzmann.HardSphere.equation588LayerComponentEquiv` | Proves fixed-piece adjacency and bond connectivity in both directions, with explicit layer-atom and atom-bond component equivalences. Cross-piece compression cannot create adjacency inside a fixed layer. |
+| Literal intersection and connectivity, Definition 3.19, printed p. 31 | `Boltzmann.HardSphere.equation588CandidateRaw_atomOnLine_encoded_iff`, `Boltzmann.HardSphere.equation588LinesConnectedVia_iff`, `Boltzmann.HardSphere.equation588LineMeetsLayerComponent_iff` | Decodes actual port witnesses and transports both line connectivity and component intersection through explicit carrier equivalences. No aggregate or cardinality inference is used. |
+| Both requirements of Definition 3.20(1b), printed pp. 31--32; correspondence after equation (5.88), printed p. 58 | `Boltzmann.HardSphere.equation588Piece_definition320ClauseBAt`, `Boltzmann.HardSphere.equation588Candidate_definition320ClauseBAt_piece`, `Boltzmann.HardSphere.equation588Candidate_definition320ClauseBAt` | Proves the complete clause for every source piece, its corresponding candidate layer, and all physical candidate layers. The candidate theorem requires only the supplied exact sequence, with no extra label-kernel or cluster premise. |
+
+```text
+Boltzmann/HardSphere/Equation588CandidateLayerComponentEquiv.lean
+  230c573c5418d1fbd8cb8c7f0c388df373a153abd198b6b0dc97ceeb780b9031
+  272 lines / 12488 bytes / imports 2 / public 11 / private 0
+Boltzmann/HardSphere/Equation588CandidateLayerIncidenceEquiv.lean
+  243148b9c2787be5e1ec1ee3997c8fb4846c6c7f9c33050c569b8ae83cd58916
+  166 lines / 8322 bytes / imports 1 / public 3 / private 0
+Boltzmann/HardSphere/Equation588CandidateClauseB.lean
+  a9013315e24442665559e77c6834ba0369c56f93baf2fd066d383dd0fb868bba
+  144 lines / 6793 bytes / imports 3 / public 6 / private 0
+```
+
+The twenty public declarations are registered exactly once in source order
+and all frozen source files pass strict trust-zero compilation.  Full gate
+evidence is recorded in the CYCLE-215 progress entry.  These results do not
+supply the separate corrected line-based cluster carriers, skeleton graphs,
+forest conditions, root caps, clause (1d), complete representative, or
+equation (5.88).

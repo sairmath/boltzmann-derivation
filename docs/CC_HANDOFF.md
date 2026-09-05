@@ -5,12 +5,20 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## 0. Current superseding update (2026-08-19)
+## Current operational frontier (2026-09-04)
 
-This section supersedes every later checkpoint description.  Sections 0A and
-1--9 remain historical records.  Section 2 remains binding, and Section 10
-remains the checkpoint workflow with the actual module path substituted for
-its older example.
+CYCLE 215 closes the candidate's complete Definition 3.20(1b); see Section 48
+and the latest CYCLE-215 entry in `PROGRESS.md` for its source hashes and
+checkpoint verification.  The previous verified commit is `6b12670`.
+This operational frontier supersedes the older checkpoint descriptions
+below.  Section 2 remains binding and Section 10 remains the verification
+workflow.  The complete representative and equation (5.88) remain open.
+
+## 0. Historical superseding update (2026-08-19)
+
+This section records an older reconciliation and is superseded by the
+current operational frontier above.  Sections 0A and 1--9 are historical
+records, apart from the binding project rules in Section 2.
 
 ### Current checkpoint and verification status
 
@@ -4232,3 +4240,54 @@ membership.  In particular, the component/cluster and C-skeleton fields,
 O-auxiliary and bottom initial-link forests, and intermediate particle caps
 remain open.  Consequently it proves no equation (5.88), equation (5.89),
 Proposition 7.2, rate, or Theorem 1.
+
+## 48. CYCLE 215: candidate Definition 3.20(1b) is complete
+
+The verified predecessor is `6b12670`.  The new production endpoint is
+`equation588Candidate_definition320ClauseBAt`: it proves both requirements
+of clause (1b) at every candidate physical layer from the sequence alone.
+
+Use `equation588PieceLayerAtomEquiv` and
+`equation588LayerComponentEquiv` for atom-bond carriers, including their
+value/atom-owner laws.  Parent reflection excludes strict cross-piece
+compression.  Use `equation588CandidateRaw_atomOnLine_encoded_iff` for exact
+incidence, `equation588LinesConnectedVia_iff` for the line-connectivity
+witnesses, and `equation588LineMeetsLayerComponent_iff` for the second clause
+conjunct.  The source piece clause comes from
+`definition57320ComponentsContainRoot_iff_clauseB` and its existing
+representative certificate.  The global layer quantifier uses the explicit
+`equation588PieceIndexEquivCandidateLayer`.
+
+```text
+Boltzmann/HardSphere/Equation588CandidateLayerComponentEquiv.lean
+  230c573c5418d1fbd8cb8c7f0c388df373a153abd198b6b0dc97ceeb780b9031
+  272 lines / 12488 bytes / imports 2 / public 11 / private 0
+Boltzmann/HardSphere/Equation588CandidateLayerIncidenceEquiv.lean
+  243148b9c2787be5e1ec1ee3997c8fb4846c6c7f9c33050c569b8ae83cd58916
+  166 lines / 8322 bytes / imports 1 / public 3 / private 0
+Boltzmann/HardSphere/Equation588CandidateClauseB.lean
+  a9013315e24442665559e77c6834ba0369c56f93baf2fd066d383dd0fb868bba
+  144 lines / 6793 bytes / imports 3 / public 6 / private 0
+```
+
+All three source files pass final-byte trust-zero compilation with strict
+options; twenty public declarations are registered exactly once in source
+order.  Full checkpoint verification evidence is in the CYCLE-215 entry in
+`PROGRESS.md`.
+
+Continue with the corrected line-based `ExactLayerComponent` and
+`ExactLayerCluster` carriers.  Their adjacency is existential incidence at a
+common layer atom (a C-atom for clusters), so the new `AtomOnLine` iff and
+atom-kind preservation give a route independent of ov-segment orientation.
+Transport counts only after establishing the corresponding fiber
+equivalences.  C-skeleton recollision and O-auxiliary endpoint transport
+remain separate.
+
+The candidate bottom initial-link graph should be compared with the first
+piece's literal bottom graph through the link-carrier and line-carrier
+equivalences.  This can transport a forest certificate but cannot supply a
+first-piece forest from a sequence that has none.  Likewise intermediate
+root caps require the exact source root-set bounds.  Above-bottom clause
+(1d) can use root descent plus interface equality; its bottom case also needs
+the pregluing equality identifying `H_0` with initial-link support.  None of
+these obligations is implied by the inherited-label kernel.

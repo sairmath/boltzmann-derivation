@@ -13413,3 +13413,54 @@ and the forbidden scan pass.  Exact public registration and axiom audit:
 eighteen explicit declarations in source order with closure contained in
 `[propext, Classical.choice, Quot.sound]`.  Full staged verification passes at
 9573/917/918/DAG 917-1925/6789/8942/English 16/links 16-11.
+
+## CYCLE 215 freeze: candidate layer incidence and complete clause (1b)
+
+Source: Definitions 3.18--3.20, printed pages 31--32, and equation (5.88)
+with its gluing correspondence, printed pages 57--58, of the locked v3 PDF.
+
+Freeze the parent and bond-adjacency iff statements on two atoms encoded from
+the same literal source piece.  The strict cross-piece compression case is
+excluded pointwise.  Freeze the layer-atom equivalence, both generated-bond
+transports, and `equation588LayerComponentEquiv` with its atom-owner law.
+This is the atom-bond component carrier used by clause (1b), not the separate
+corrected line-based `ExactLayerComponent` or `ExactLayerCluster`.
+
+Freeze `equation588CandidateRaw_atomOnLine_encoded_iff` with literal source
+atom and line arguments.  The proof retains an actual raw port and reflects
+its source piece and line owner.  Freeze `equation588LinesConnectedVia_iff`
+and `equation588LineMeetsLayerComponent_iff` through the explicit atom and
+component equivalences.
+
+Freeze `equation588Candidate_definition320ClauseBAt` for every
+`layer : AtomLayer (equation588CandidateLayerBounds (ell := ell))`.  Its only
+mathematical input is
+`sequence : Equation587ExactRegularRepresentativeSequence parameters ell H`.
+Both the occurring-line alternative and the component-to-crossing-line
+requirement remain complete.  The explicit
+`equation588PieceIndexEquivCandidateLayer` bridges the index representations.
+No label-kernel, cluster, forest, or particle-cap condition may be inserted
+silently or claimed discharged by this theorem.
+
+```text
+Boltzmann/HardSphere/Equation588CandidateLayerComponentEquiv.lean
+  230c573c5418d1fbd8cb8c7f0c388df373a153abd198b6b0dc97ceeb780b9031
+  272 lines / 12488 bytes / imports 2 / public 11 / private 0
+Boltzmann/HardSphere/Equation588CandidateLayerIncidenceEquiv.lean
+  243148b9c2787be5e1ec1ee3997c8fb4846c6c7f9c33050c569b8ae83cd58916
+  166 lines / 8322 bytes / imports 1 / public 3 / private 0
+Boltzmann/HardSphere/Equation588CandidateClauseB.lean
+  a9013315e24442665559e77c6834ba0369c56f93baf2fd066d383dd0fb868bba
+  144 lines / 6793 bytes / imports 3 / public 6 / private 0
+```
+
+All three frozen sources pass trust-zero compilation with warnings as errors
+and automatic implicit parameters disabled.  The twenty public declarations
+are registered exactly once in source order.  The predecessor is
+`6b12670f1442384f307f20f0a7494bc05aeee133`; final checkpoint gate evidence is
+recorded with this cycle in `PROGRESS.md`.
+
+The production claim is exactly the full candidate clause (1b) and its
+relation bridges.  Corrected clauses (1a), (1c), (1d), complete representative
+membership, equation (5.88), fixed-root enumeration, Proposition 7.2, and
+Theorem 1 remain outside this claim.
