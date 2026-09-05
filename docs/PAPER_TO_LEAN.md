@@ -10018,3 +10018,31 @@ is in the CYCLE-219 progress entry. The complete source context on printed
 pages 25--26 and 54--58 was reread. No arbitrary source realization,
 source-quotient coherence, reverse layer coverage, root-fiber enumeration,
 full (5.71)/(5.88), Proposition 7.2, or Theorem 1 is asserted.
+
+### CYCLE 220: source classes and literal forest survive exact freshening
+
+| Direct paper source | Lean declaration | Exact status |
+|---|---|---|
+| Definition 3.3, printed p. 26; individual classes in (5.87), printed p. 57 | `Boltzmann.HardSphere.equation588FreshPieceIsoOriginal`, `Boltzmann.HardSphere.equation588FreshSequence_pieceClass_eq` | Actual identity-data isomorphism with fixed current-root labels preserves each exact source class. Not arbitrary interface-label invariance or merged-class equality. |
+| Adjacent-interface merge before (5.88), printed pp. 57--58 | `Boltzmann.HardSphere.equation588FreshPushoutLineEquiv`, `Boltzmann.HardSphere.equation588FreshCandidateRawLineEquiv`, their bidirectional constructor/projection laws | Explicit full quotient and implemented-line equivalences retain the source piece and cross both Identity bridges. Old labels agree only on prescribed classes. |
+| Definition 3.1(3), printed p. 26; same L from (5.71) into (5.87), printed pp. 54 and 57 | `Boltzmann.HardSphere.equation588FreshFirstPiece_initialLinkLabelPairs_eq_old`, `Boltzmann.HardSphere.equation588FreshFirstPiece_realizes_iff_old` | Actual endpoint support and incoming-label preservation retain every complete unordered pair and the same literal forest realization. |
+| Full Definition 3.20 and forward construction after (5.88), printed pp. 31--32 and 58 | `Boltzmann.HardSphere.equation588FreshCandidate_exactIsFRepresentative_of_literalInitialForest`, `Boltzmann.HardSphere.equation588FreshCandidateSourceExactFRootFiberOfLiteralInitialForest`, its class naming law | Required kernel, terminal cap, original sequence and original forest realization suffice for the full fresh candidate and exact H fiber; fresh inherited kernel is derived. No original merged-class equality or full quotient correspondence. |
+
+```text
+Boltzmann/HardSphere/Equation588FreshPieceClass.lean
+  5867c21afc96fa4c2873b6a24166970d6ff15c7cbd972ba1738d388d72583487
+  84 lines / 4095 bytes / imports 2 / public 4 / private 0
+Boltzmann/HardSphere/Equation588FreshPushoutLineEquiv.lean
+  030525f4fb71104d1d4c87eb94ed554b31eccac0cce9ac6bcf1246eec9b34904
+  166 lines / 8681 bytes / imports 2 / public 10 / private 0
+Boltzmann/HardSphere/Equation588FreshInitialForest.lean
+  25e22324242e24091638d1c83fd9bcd1909a2bcaf2d090e66508d6abc4ad6205
+  160 lines / 8005 bytes / imports 2 / public 6 / private 0
+```
+
+All 20 public declarations are registered once in source order, and every
+final source passes strict trust-zero compilation. Full checkpoint evidence
+is in the CYCLE-220 progress entry. The required-label kernel, general
+source-quotient compatibility, reverse layer coverage, complete (5.71)/(5.88)
+identities, root-fiber enumeration, Proposition 7.2, and Theorem 1 remain
+outside these claims.
