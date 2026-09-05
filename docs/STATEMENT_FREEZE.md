@@ -13927,3 +13927,98 @@ descent, automatic interface law from root-only equivalence, universal
 required kernel, reverse coverage, finite root fiber, unconditional
 qualifying representative existence, complete (5.71)/(5.88), singleton
 summation resolution, Proposition 7.2, or Theorem 1 is claimed.
+
+## 2026-09-05 - CYCLE 224: complete compatible candidate isomorphisms
+
+Source identity: locked arXiv:2408.07818v3,
+SHA256 61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed;
+complete molecule structure, roots, and line/end bijections in Definitions
+3.1, 3.3, and 3.6, printed pages 25--27; regular F in Definition 3.20,
+pages 31--32; literal forest in (5.71), page 54; exact (5.87) source
+pieces and end merge/root fiber of (5.88), pages 57--58 with Figure 11.
+
+Frozen DATA conclusion:
+`Boltzmann.HardSphere.equation588CandidateMoleculeDataIsoOfPieceIso`
+is an ACTUAL full MoleculeDataIso between the two constructed candidates.
+Its premises are source/target exact sequences with the same displayed
+parameters, ell, and H, actual piecewise MoleculeDataIso maps, and ONLY
+the actual forward adjacent-interface square. No target global isomorphism,
+label law, kernel, forest, or root-family equality is assumed.
+
+Representation bridges: four exact dependent tagged carriers and both
+implemented Atom/Port/Link identity bridges; complete quotient occurrence
+fibers with real bottom/top endpoint transport; pointwise emptiness iff;
+complete runs with every interior witness; both maximal-gap/local-run
+equivalences; both boundary roles and proved chosen-port equality; all
+three final edge-slot branches and both raw edge identity bridges; the
+complete surviving/boundary port partition; every Sym2 initial-link
+line pair and the explicit inverse bottom-end-pair bridge.
+All five raw carriers, six incidence maps, exact bounds, atom/start
+layers, full finish exactCode, and literal initial ends are retained.
+No aggregate count is used to recover a pointwise incidence fact.
+
+Frozen LABELED conclusion:
+`Boltzmann.HardSphere.equation588CandidateLabeledMoleculeIsoOfPieceIso`
+stores this actual dataIso and genuine terminal-root label transport.
+Piece maps preserve root labels, while interface compatibility remains a
+separate input. BOTH full inherited-label kernels are explicit so that
+both candidate labelings exist. The physical-input corollary derives the
+interface square, not either kernel, and returns a root-label isomorphism.
+
+Frozen ROOT-FIBER conclusion:
+`equation588CandidateSourceExactFRootFiberOfLiteralInitialForest_eq_of_pieceIso`
+identifies two supplied corrected regular-F constructors over the same
+terminal H. Both kernels and the common terminal cap are displayed;
+each forest remains on its OWN dependent H0 with its OWN realization.
+No same-forest, H0-equality, qualifying-input existence, or class-descent
+premise is silently introduced. Quotient.sound uses the proved full
+labeled isomorphism, not counts, support, or an assumed quotient equality.
+
+No measure, Boltzmann--Grad factor, input factor, integration normalization,
+error term, paper carrier, or quantifier dependency is changed. These are
+exact structural construction/compatibility helpers, not replacements for
+the full summation or integration statements (5.71) and (5.88).
+
+```text
+Boltzmann/HardSphere/Equation588PiecewiseTaggedCarriers.lean
+  2b04e4b866199b169c896b6cf868a36a41b383017c7764b6a35588d39adae4a8
+  190 lines / 10341 bytes / imports 2 / public 18 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRawCarriers.lean
+  9d949fa72acb021036ee9f691fffcd60d98f68e9929232e40488471f2f1d406d
+  192 lines / 9813 bytes / imports 2 / public 13 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseCompression.lean
+  6650245616e7a59162acffcbbe59bdc2a149690ee72f41f0213ef686000f9947
+  250 lines / 12657 bytes / imports 2 / public 14 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseGlobalEdgeSlots.lean
+  c9990a2d6a0f3ff7a1f4fd58c1e7add9711d00f0e6204ffc1e4fd0bdc6b3772d
+  253 lines / 12608 bytes / imports 3 / public 14 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRawIncidenceIso.lean
+  71939dc8de886a85a34eda651706b103c012d96ff7e224f4e24f3623e890d167
+  112 lines / 5794 bytes / imports 2 / public 3 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseInitialLinkLines.lean
+  90070211987e2eff321eb4416145948358b59255f1e7252327b67bfd7cce02d1
+  143 lines / 7669 bytes / imports 4 / public 5 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRootLabels.lean
+  b58799f57cdae30211840933a1ec9f768274c19e2c1b4fe7d038477cec895a81
+  63 lines / 2984 bytes / imports 2 / public 1 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseCandidateMoleculeIso.lean
+  adc3a87906918eef7626f5c4f5f59bfd05d698f12fe1ecf328aed2b9f76e0074
+  79 lines / 3733 bytes / imports 3 / public 2 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseLabeledCandidateIso.lean
+  1b15bb6b9fea3aa23df8020ac7384c087e08f16899044ce4868cae020cf5cbf2
+  79 lines / 3985 bytes / imports 3 / public 3 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRootFiber.lean
+  96b97fb9b111fe3785b88fc537ec36ba52cef8ad1a0f362acec30c849250d83b
+  68 lines / 3226 bytes / imports 2 / public 1 / private 0
+```
+
+All ten sources pass strict trust-zero compilation, with 74 exact
+source-order public registrations. The predecessor is `d116db0`; complete
+verification and independent reviews are in the CYCLE-224 progress entry.
+Complete relevant pages and Figure 11 were inspected.
+
+No automatic interface compatibility from bare root-only source classes,
+general source-class descent, universal required kernel, reverse coverage,
+finite root fiber, unconditional qualifying representative existence,
+complete (5.71)/(5.88), singleton summation resolution, Proposition 7.2,
+or Theorem 1 is claimed.

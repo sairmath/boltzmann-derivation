@@ -27053,3 +27053,150 @@ made universal. Reverse layer coverage, fixed-root enumeration, the full
 (5.71) summation and recorded singleton/no-isolated issue, complete (5.88)
 quotient/sum/integral identity, Proposition 7.2, and Theorem 1 remain open.
 No unconditional qualifying representative existence is asserted. No push.
+
+## 2026-09-05 - CYCLE 224: full compatible piecewise molecule and root-fiber naturality
+
+CYCLE 224 closes the full candidate naturality milestone left open in
+CYCLE 223. Actual compatible piecewise molecule-data maps now construct a
+complete candidate MoleculeDataIso. Root-label piece maps and BOTH explicit
+candidate label kernels give an actual LabeledMoleculeIso. Two supplied
+qualifying forward constructors are consequently equal in the exact
+prescribed root fiber, with each retaining its own literal initial forest.
+
+The structural inputs are source and target exact representative sequences
+at the same displayed parameters, ell, and H; actual piecewise
+MoleculeDataIso maps; and ONLY the existing forward adjacent-interface
+square. No desired global isomorphism is assumed. No extra label law,
+kernel, forest, or equality of a root family is needed for the complete
+DATA isomorphism. These additional input distinctions are essential.
+
+Four dependent tagged Atom/Port/Link/Edge equivalences retain every exact
+piece index and actual entity. Both constructor directions and all local
+kind, port-atom, port-edge, side, edge-form, and line-owner laws commute.
+Implemented Atom/Port/Link equivalences cross BOTH independently chosen
+Identity bridges, with both naming directions. Complete kind, port
+ownership, side, and absolute atom-layer laws hold on the whole carriers.
+These initial carrier helpers do not even require interface compatibility.
+
+The occurrence equivalence restricts CYCLE 223's actual tagged/quotient map
+to the COMPLETE fiber of a global line. Literal top and bottom edges are
+transported using actual endpoint maps, and edgeForm proves emptiness iff.
+Both directions of a full consecutive-nonempty run retain endpoint
+occurrences, strict order, endpoint nonemptiness, and EVERY interior
+emptiness witness. This includes adjacent nonempty endpoints. Both
+registered maximal-gap/local-run bridges then give the complete global
+compression-bond equivalence; no count or chosen gap index substitutes
+for the represented run.
+
+Both boundary-edge roles commute. The existing unique-port-on-an-exact-
+boundary-edge theorem identifies each selected boundary port, so no
+choice-coherence premise is inserted. Consumed-edge iff retains complete
+bond/role witnesses. Surviving-edge iff uses the actual owner's bottom
+end and edge form, not merely the source edge's own form. All-empty iff
+uses every occurrence in the complete fiber. The full surviving-source,
+compression-bond, and all-empty-end slot branches are retained. Actual raw
+edge equivalence crosses both slot/Identity bridges and preserves its
+complete form and global line owner.
+
+The complete surviving-or-boundary port partition proves TOTAL redirected
+port-edge naturality. Its surviving branch uses the actual portEdge law;
+its boundary branch preserves both consumed roles and selected ports.
+All FIVE raw carriers and all SIX stored raw incidence maps now assemble
+RawIncidenceIso. The complete initial-link proof retains the forced first
+piece, actual first-piece link map, both raw link decodings, and every
+unordered line pair including diagonals and shared endpoints. The first
+piece's actual linkEnds_map supplies the candidate pair law; no forest
+support, label equality, or endpoint ordering replaces the full pair.
+
+The new full MoleculeDataIso stores this raw map, exact bounds, exact
+atom and start layers, the complete finish exactCode including the separate
+root sentinel, and every literal initial bottom-end pair. The last field
+is recovered through the proved Sym2 endpoint/line-pair equivalence.
+CYCLE 223's candidate-specific nonempty lifespan scope is unchanged.
+This is a constructed full isomorphism, not a structure with an unproved
+target-isomorphism hypothesis.
+
+For root labels, every actual candidate root is represented by an actual
+terminal-piece root. Exact raw-line projection and both piece-label naming
+laws reduce the claim to that terminal piece's rootLabel_map. BOTH full
+inherited-label kernels are explicit, so both labeled candidates exist.
+The full LabeledMoleculeIso keeps the actual dataIso. A physical-label
+piece-map wrapper proves the required interface square using the existing
+supported-label bridge; it does not prove either full kernel and still
+returns only a ROOT-label molecule isomorphism.
+
+The exact root-fiber consumer compares two supplied
+equation588CandidateSourceExactFRootFiberOfLiteralInitialForest values.
+Both full kernels and the common terminal cap are explicit. Each sequence
+keeps its OWN forest on its OWN H0 and its OWN complete realization.
+Neither forest equality nor H0 equality is assumed. Subtype.ext and
+Quotient.sound use the actual full labeled isomorphism. No qualifying-input
+existence or arbitrary source-class descent is inferred from this equality.
+
+The complete locked-paper printed pages 25--27, 31--32, 54, and 57--58
+were reread, and Figure 11 on page 58 was visually reinspected. The locked
+PDF SHA256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+All original carriers, endpoint identities, quantifier dependencies,
+measures, Boltzmann--Grad factors, input factors, and error normalizations
+are unchanged.
+
+```text
+Boltzmann/HardSphere/Equation588PiecewiseTaggedCarriers.lean
+  2b04e4b866199b169c896b6cf868a36a41b383017c7764b6a35588d39adae4a8
+  190 lines / 10341 bytes / imports 2 / public 18 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRawCarriers.lean
+  9d949fa72acb021036ee9f691fffcd60d98f68e9929232e40488471f2f1d406d
+  192 lines / 9813 bytes / imports 2 / public 13 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseCompression.lean
+  6650245616e7a59162acffcbbe59bdc2a149690ee72f41f0213ef686000f9947
+  250 lines / 12657 bytes / imports 2 / public 14 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseGlobalEdgeSlots.lean
+  c9990a2d6a0f3ff7a1f4fd58c1e7add9711d00f0e6204ffc1e4fd0bdc6b3772d
+  253 lines / 12608 bytes / imports 3 / public 14 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRawIncidenceIso.lean
+  71939dc8de886a85a34eda651706b103c012d96ff7e224f4e24f3623e890d167
+  112 lines / 5794 bytes / imports 2 / public 3 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseInitialLinkLines.lean
+  90070211987e2eff321eb4416145948358b59255f1e7252327b67bfd7cce02d1
+  143 lines / 7669 bytes / imports 4 / public 5 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRootLabels.lean
+  b58799f57cdae30211840933a1ec9f768274c19e2c1b4fe7d038477cec895a81
+  63 lines / 2984 bytes / imports 2 / public 1 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseCandidateMoleculeIso.lean
+  adc3a87906918eef7626f5c4f5f59bfd05d698f12fe1ecf328aed2b9f76e0074
+  79 lines / 3733 bytes / imports 3 / public 2 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseLabeledCandidateIso.lean
+  1b15bb6b9fea3aa23df8020ac7384c087e08f16899044ce4868cae020cf5cbf2
+  79 lines / 3985 bytes / imports 3 / public 3 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRootFiber.lean
+  96b97fb9b111fe3785b88fc537ec36ba52cef8ad1a0f362acec30c849250d83b
+  68 lines / 3226 bytes / imports 2 / public 1 / private 0
+```
+
+The verified predecessor is
+`d116db0073a59161c85b5f57ec991842bf3275b5`. All TEN final sources pass
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`. All 74 public
+declarations are registered exactly once in source order in both ledgers;
+the ten new umbrella imports each occur once. Strict umbrella and full
+public-audit transcripts are `tmp/c224-umbrella-strict.log` and
+`tmp/c224-axioms-strict.log`. The stable staged `tmp/c224-verify.log`
+passes all ten gates: 9621 build jobs, 965 umbrella modules, 966 trust-scanned
+Lean files, 965-module/2037-edge DAG, 7201 audited declarations, 9354
+blueprint declarations, English 16, and documentation links 16 files/11
+local links. Only `[propext, Classical.choice, Quot.sound]` are used.
+The standard gate 9 reports the absent Examples target as skipped, not
+compiled. Independent full semantic, exact proof-transform, frozen-hash,
+source-order registration, import, and documentation-ledger audits pass.
+
+NEXT: use this actual full-map theorem in an exact coherent-source
+quotient/reindexing bridge, retaining the interface data rather than
+inferring it from root-only Definition-3.3 classes. Independently, the
+reverse cut/layer recovery for arbitrary corrected F representatives
+still needs a genuine coverage proof, not an assumed forward preimage.
+
+General source-class descent, universal required-label kernel, reverse
+coverage, fixed-root finite enumeration, the full (5.71) summation and
+recorded singleton/no-isolated issue, the complete (5.88) quotient/sum/
+integral identity, Proposition 7.2, and Theorem 1 remain open. No
+unconditional qualifying representative existence is asserted. No push.

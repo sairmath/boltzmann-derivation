@@ -10191,3 +10191,89 @@ Figure 11 was inspected. No analytic normalization or quantifier changes
 are made. Full arbitrary piecewise molecule naturality, source-class
 descent, reverse coverage, root-fiber enumeration, complete (5.71)/(5.88),
 singleton summation resolution, Proposition 7.2, and Theorem 1 remain open.
+
+## 2026-09-05 - CYCLE 224: full compatible molecule and root-fiber transport
+
+Definitions 3.1 and 3.6's actual atom, edge, port, line, and link carriers
+and end/line bijections (printed pages 25--27) now support full candidate
+data naturality for the adjacent source-piece merge before (5.88),
+pages 57--58 with Figure 11. These are supporting structural helpers,
+not the complete source-sum/target-sum identity.
+
+`Equation588PiecewiseTaggedCarriers` and `PiecewiseRawCarriers`
+preserve actual piece indices, entity maps, local incidence fields,
+independent identity encodings, and complete atom layers.
+`Equation588PiecewiseCompression` preserves complete occurrence fibers,
+literal top/bottom edges, exact empty state, full consecutive-nonempty
+runs, and the two maximal-gap/local-run bridges.
+`Equation588PiecewiseGlobalEdgeSlots` transports both boundary roles,
+their actual selected ports through proved endpoint uniqueness, complete
+consumed/surviving/all-empty iff, all three final slot branches, and raw
+edge form and line owner. `PiecewiseRawIncidenceIso` then proves total
+port redirection through the complete port partition and all five raw
+carrier maps with every stored incidence law.
+
+`Equation588PiecewiseInitialLinkLines` retains Definition 3.1(3)'s
+complete initial pairs, actual first-piece link identities, both link
+decodings, and unordered pair projection. `PiecewiseCandidateMoleculeIso`
+uses the inverse bottom-end/line-pair bridge and CYCLE 223's exact line
+layers to construct a FULL MoleculeDataIso, including the root sentinel.
+The only structural inputs beyond actual piece maps are the displayed
+forward interface square; no global target isomorphism is assumed.
+
+`Equation588PiecewiseRootLabels` implements Definition 3.3's actual
+root-label law via the full terminal-root equivalence.
+`PiecewiseLabeledCandidateIso` constructs the labeled isomorphism, with
+both full inherited-label kernels explicit. Physical-label piece inputs
+derive the interface square, not the kernels, and still produce only a
+root-label candidate isomorphism.
+
+`Equation588PiecewiseRootFiber` reaches the actual prescribed root fiber
+of corrected regular F (Definition 3.20, pages 31--32) used after (5.88).
+Each supplied constructor has its own literal forest from (5.71), page 54,
+reused in (5.87), and its own full realization. The two corrected-class
+values are equal through the proved labeled isomorphism; neither forest
+nor H0 is identified by assumption.
+
+```text
+Boltzmann/HardSphere/Equation588PiecewiseTaggedCarriers.lean
+  2b04e4b866199b169c896b6cf868a36a41b383017c7764b6a35588d39adae4a8
+  190 lines / 10341 bytes / imports 2 / public 18 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRawCarriers.lean
+  9d949fa72acb021036ee9f691fffcd60d98f68e9929232e40488471f2f1d406d
+  192 lines / 9813 bytes / imports 2 / public 13 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseCompression.lean
+  6650245616e7a59162acffcbbe59bdc2a149690ee72f41f0213ef686000f9947
+  250 lines / 12657 bytes / imports 2 / public 14 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseGlobalEdgeSlots.lean
+  c9990a2d6a0f3ff7a1f4fd58c1e7add9711d00f0e6204ffc1e4fd0bdc6b3772d
+  253 lines / 12608 bytes / imports 3 / public 14 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRawIncidenceIso.lean
+  71939dc8de886a85a34eda651706b103c012d96ff7e224f4e24f3623e890d167
+  112 lines / 5794 bytes / imports 2 / public 3 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseInitialLinkLines.lean
+  90070211987e2eff321eb4416145948358b59255f1e7252327b67bfd7cce02d1
+  143 lines / 7669 bytes / imports 4 / public 5 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRootLabels.lean
+  b58799f57cdae30211840933a1ec9f768274c19e2c1b4fe7d038477cec895a81
+  63 lines / 2984 bytes / imports 2 / public 1 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseCandidateMoleculeIso.lean
+  adc3a87906918eef7626f5c4f5f59bfd05d698f12fe1ecf328aed2b9f76e0074
+  79 lines / 3733 bytes / imports 3 / public 2 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseLabeledCandidateIso.lean
+  1b15bb6b9fea3aa23df8020ac7384c087e08f16899044ce4868cae020cf5cbf2
+  79 lines / 3985 bytes / imports 3 / public 3 / private 0
+Boltzmann/HardSphere/Equation588PiecewiseRootFiber.lean
+  96b97fb9b111fe3785b88fc537ec36ba52cef8ad1a0f362acec30c849250d83b
+  68 lines / 3226 bytes / imports 2 / public 1 / private 0
+```
+
+All 74 public declarations have exact source-order registration and all ten
+final sources pass strict trust-zero compilation. Full verification is in
+the CYCLE-224 progress entry. The locked PDF hash is unchanged; complete
+pages 25--27, 31--32, 54, and 57--58 were read and Figure 11 inspected.
+No analytic normalization or quantifier changes are made. General
+source-class descent, universal required kernel, reverse coverage, finite
+root fibers, complete (5.71)/(5.88), singleton summation resolution,
+Proposition 7.2, and Theorem 1 remain open. No unconditional qualifying
+representative existence is asserted.
