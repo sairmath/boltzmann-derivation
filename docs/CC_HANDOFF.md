@@ -7,13 +7,13 @@ audit trail.
 
 ## Current operational frontier (2026-09-05)
 
-CYCLE 220 preserves each actual source piece class and the complete initial
-forest through coherent freshening, with explicit pushout and implemented
-line equivalences. The full fresh candidate and exact H root-fiber member
-now use the original sequence, required-label kernel, terminal cap, and
-original literal forest realization; the fresh inherited kernel is derived.
-See Section 53 and the CYCLE-220 entry in `PROGRESS.md` for verification.
-The previous verified commit is `f65e8f4`.
+CYCLE 221 proves a full fresh/original candidate MoleculeDataIso under the
+required-label kernel, retaining every carrier, incidence, layer, and initial
+endpoint. If the original full inherited kernel is also supplied, the actual
+LabeledMoleculeIso proves equality of the two forward values in the exact H
+root fiber with the same forest realization and terminal cap. See Section 54
+and the CYCLE-221 entry in `PROGRESS.md` for verification and scope.
+The previous verified commit is `20604cc`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
 workflow. The exact forward constructor is proved under the displayed
@@ -4604,3 +4604,72 @@ non-root incoming labels. Retain the required kernel and every interface
 dependency. Full candidate isomorphism, reverse coverage, full (5.71)/(5.88),
 root-fiber enumeration, Proposition 7.2, and Theorem 1 are not proved. The
 singleton/no-isolated summation issue remains. No push.
+
+## 54. CYCLE 221: full fresh/original candidate compatibility
+
+The verified predecessor is `20604cc`. Under the required-label kernel,
+`equation588FreshCandidateMoleculeDataIso` now supplies the COMPLETE
+structural isomorphism of fresh and original candidates: every raw carrier
+and incidence map, exact bounds, atom/start/finish layers including the
+root sentinel, and every unordered initial-link bottom-end pair.
+
+The prerequisite modules expose actual tagged and implemented carrier
+maps, full occurrence/run and three-way edge-slot equivalences, both
+consumed boundary roles, and exact total port redirection. Both Identity
+bridges are crossed on each implemented carrier. Line lifespan recovery
+uses actual occurring/crossing witnesses and the candidate's separately
+proved nonempty lifespan, not an arbitrary-molecule assumption.
+
+Use `RawIncidenceIso.linkEnds_map_iff_linkLines_map` only with the actual
+incidence isomorphism and line-end bijections. The fresh initial-link
+proof decodes all first-piece raw links and complete unordered line pairs;
+it does not replace endpoints by support equality.
+
+If the original candidate is also supplied its full inherited-label kernel,
+`equation588FreshCandidateLabeledMoleculeIsoOriginal` preserves every
+literal root label. With the original forest, its full realization, and
+terminal cap,
+`equation588FreshCandidateSourceExactFRootFiberOfLiteralInitialForest_eq_original`
+proves equality of the two forward root-fiber values. This is a genuine
+Quotient.sound application to the displayed full isomorphism.
+
+```text
+Boltzmann/Molecule/InitialLinkEndpointIsomorphism.lean
+  1bacf8b4cd2ac84ddfda5fa68379bdf551c532cd0a1f7316bf567c4d41b0a9f8
+  53 lines / 2250 bytes / imports 1 / public 2 / private 0
+Boltzmann/HardSphere/Equation588FreshTaggedCarriers.lean
+  e7107ce1af16aeb20278a2944108bc4aee3ebfa1af7362ed28123f1d17f9be62
+  378 lines / 21167 bytes / imports 2 / public 31 / private 0
+Boltzmann/HardSphere/Equation588FreshGlobalEdgeSlots.lean
+  bebbcea0c8480f80238d8ad01b53dd943251102eb757d06d92ffbcb1c0b82ee0
+  345 lines / 18526 bytes / imports 3 / public 22 / private 0
+Boltzmann/HardSphere/Equation588FreshLineLayers.lean
+  8dd29e4025907318391dacb4859087dcc3534ef493674c4ad6e465667531e596
+  238 lines / 12971 bytes / imports 3 / public 7 / private 0
+Boltzmann/HardSphere/Equation588FreshInitialLinkLines.lean
+  c7a4ff8274c38ef3bbf37495dcb37922c2ecd22812206f15f4f22f87acab3299
+  79 lines / 3636 bytes / imports 2 / public 3 / private 0
+Boltzmann/HardSphere/Equation588FreshRawIncidenceIso.lean
+  568242cf095ef6b3386ff26120730352d1a08f1a58cb674f2f9a7f6781412085
+  105 lines / 5112 bytes / imports 1 / public 3 / private 0
+Boltzmann/HardSphere/Equation588FreshCandidateMoleculeIso.lean
+  7a7b1221a673243ade5ed73915d6962192578c34dbb603fa411f27ee8b557e8f
+  117 lines / 5824 bytes / imports 5 / public 5 / private 0
+```
+
+All seven final files pass strict trust-zero compilation; 73 public
+declarations have exact source-order registration. Full staged gate and
+strict transcript evidence is in the CYCLE-221 progress entry.
+
+The specified coherent freshening is now compatible at the candidate
+class level when both labeled candidates are genuinely supplied. Do not
+strengthen this to arbitrary coarse source-class replacement. Such a
+replacement need not preserve non-root incoming-interface labels; a general
+proof must track the actual interface diagram and dependent root sets.
+The required kernel is still explicit, and the original full kernel cannot
+be silently omitted from the labeled comparison.
+
+Reverse coverage, root-fiber enumeration, complete (5.71)/(5.88), the
+singleton/no-isolated summation issue, Proposition 7.2, and Theorem 1 remain
+open. No unconditional qualifying representative existence is claimed.
+No push.

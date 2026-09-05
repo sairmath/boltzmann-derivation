@@ -13740,3 +13740,66 @@ No arbitrary required kernel, actual qualified collision example, general
 source-class gluing independence, full candidate isomorphism, reverse
 coverage, root-fiber enumeration, full (5.71)/(5.88), singleton summation
 resolution, Proposition 7.2, or Theorem 1 is claimed.
+
+## CYCLE 221 freeze: complete freshening structure and candidate-class compatibility
+
+Source: Definition 3.1, printed pages 25--26; Definitions 3.3 and 3.6(1),
+printed pages 26--27; and the merge/Figure 11 before (5.88), printed
+pages 57--58, of the locked v3 paper.
+
+Freeze every explicit tagged and implemented carrier equivalence, including
+both Identity bridges and all local incidence naming laws. Freeze the full
+occurrence-fiber and compression-run transport with both endpoints, order,
+nonemptiness, and every interior witness; the registered gap/run bridges;
+both consumed boundary-edge and port roles; and exact consumed/surviving
+and all-empty iff results. The final three-way edge carrier and total
+port partition retain every raw identity without cardinality substitution.
+
+Freeze pointwise occurrence/crossing/root compatibility, exact start and
+full finish values with the root sentinel separate, and exact atom layers.
+Nonempty lifespan is supplied by the proved candidate-specific coverage,
+not generalized to all molecules. Freeze complete first-piece raw-link and
+line-projection naming, full unordered link-line pairs, and their explicit
+bottom-end-pair equivalence under the actual raw incidence isomorphism.
+
+The full MoleculeDataIso requires only the required-label kernel. The
+LabeledMoleculeIso additionally supplies the ORIGINAL inherited-label
+kernel and uses actual terminal-root witnesses for label equality. The
+final equality in the prescribed root fiber retains the same original
+source sequence, required kernel, original full kernel, terminal cap,
+literal forest, and full original realization. Quotient.sound uses this
+actual full isomorphism; no old hypothesis is dropped or source statement
+weakened.
+
+```text
+Boltzmann/Molecule/InitialLinkEndpointIsomorphism.lean
+  1bacf8b4cd2ac84ddfda5fa68379bdf551c532cd0a1f7316bf567c4d41b0a9f8
+  53 lines / 2250 bytes / imports 1 / public 2 / private 0
+Boltzmann/HardSphere/Equation588FreshTaggedCarriers.lean
+  e7107ce1af16aeb20278a2944108bc4aee3ebfa1af7362ed28123f1d17f9be62
+  378 lines / 21167 bytes / imports 2 / public 31 / private 0
+Boltzmann/HardSphere/Equation588FreshGlobalEdgeSlots.lean
+  bebbcea0c8480f80238d8ad01b53dd943251102eb757d06d92ffbcb1c0b82ee0
+  345 lines / 18526 bytes / imports 3 / public 22 / private 0
+Boltzmann/HardSphere/Equation588FreshLineLayers.lean
+  8dd29e4025907318391dacb4859087dcc3534ef493674c4ad6e465667531e596
+  238 lines / 12971 bytes / imports 3 / public 7 / private 0
+Boltzmann/HardSphere/Equation588FreshInitialLinkLines.lean
+  c7a4ff8274c38ef3bbf37495dcb37922c2ecd22812206f15f4f22f87acab3299
+  79 lines / 3636 bytes / imports 2 / public 3 / private 0
+Boltzmann/HardSphere/Equation588FreshRawIncidenceIso.lean
+  568242cf095ef6b3386ff26120730352d1a08f1a58cb674f2f9a7f6781412085
+  105 lines / 5112 bytes / imports 1 / public 3 / private 0
+Boltzmann/HardSphere/Equation588FreshCandidateMoleculeIso.lean
+  7a7b1221a673243ade5ed73915d6962192578c34dbb603fa411f27ee8b557e8f
+  117 lines / 5824 bytes / imports 5 / public 5 / private 0
+```
+
+All seven final sources pass strict trust-zero compilation; 73 public
+declarations have exact source-order registration. The predecessor is
+`20604cc`; full checkpoint evidence is in the CYCLE-221 progress entry.
+
+No arbitrary source-class representative independence, derived universal
+required kernel, reverse coverage, unconditional qualifying representative
+existence, root-fiber enumeration, complete (5.71)/(5.88), singleton
+summation resolution, Proposition 7.2, or Theorem 1 is claimed.

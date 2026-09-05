@@ -26728,3 +26728,120 @@ remaining actual candidate carriers and incidence/layer data if proving
 fresh/original structural compatibility. Do not infer that isomorphism
 from line counts or piecewise class equality, and do not silently forget
 the interface-label dependencies when descending gluing to coarse classes.
+
+## 2026-09-05 - CYCLE 221: full candidate isomorphism and exact freshening compatibility
+
+CYCLE 221 closes full fresh/original candidate STRUCTURAL compatibility
+under the required-label kernel. If the original candidate additionally
+has its full inherited-label kernel, an actual root-label-preserving
+isomorphism identifies the two labeled candidates. With the same literal
+forest realization and terminal cap, their forward constructors are EQUAL
+in the prescribed exact root fiber. This is compatibility of the specified
+coherent freshening, not arbitrary source-class representative independence.
+
+First, explicit tagged atom, port, link, and edge equivalences retain the
+piece index and actual raw entity. Every relevant local kind, form, owner,
+port atom, port edge, and side commutes. Implemented atom, port, and link
+maps cross BOTH registered tagged-carrier/Identity equivalences. The exact
+atom layer, not merely its count, is preserved.
+
+Second, an actual occurrence-fiber equivalence transports full consecutive-
+nonempty compression runs: both endpoints, strict order, nonemptiness, and
+ALL interior emptiness witnesses. Existing explicit gap/run bridges then
+transport every compression bond, including adjacent nonempty occurrences.
+Both consumed boundary-edge roles and their selected source ports commute.
+Consumed/surviving and all-empty predicates are equivalent in both
+directions. Thus the complete three-way final edge-slot carrier is retained:
+surviving source edges, compression bonds, and the all-empty line ends.
+The implemented edge map crosses both Identity bridges and preserves each
+edge form and line owner.
+
+The COMPLETE surviving-or-boundary port partition now proves total port
+redirection compatibility. This supplies an actual RawIncidenceIso with
+all five carrier equivalences and all six stored incidence-map laws.
+No termwise fact is inferred from an aggregate count, and no finite
+implementation enumeration is silently identified.
+
+Third, exact fixed-piece projection witnesses give occurring/crossing
+compatibility at every physical layer. The separately proved nonempty
+lifespan of each candidate line recovers the start and physical finish by
+antisymmetry; the root sentinel is distinguished explicitly. This does NOT
+assert nonempty lifespan for arbitrary molecule data. Literal root labels
+are decoded from actual terminal source-root witnesses, not from equality
+of root-label sets.
+
+Finally, the raw-link map retains its actual first-piece link, and the
+line map retains the exact first-piece projection. This transports every
+complete unordered initial-link line pair. A generic incidence-isomorphism
+lemma proves that full line-pair transport is equivalent to bottom-end-
+pair transport through the actual bottom-end/line Sym2 equivalence. Diagonal
+pairs, shared endpoints, and each raw link identity are retained. Together
+with exact layers, these produce the full MoleculeDataIso.
+
+The labeled isomorphism additionally retains the ORIGINAL full inherited
+kernel, since otherwise its target labeled candidate is not supplied.
+The final exact root-fiber equality is Quotient.sound applied to this actual
+LabeledMoleculeIso, not an inference from line counts or single-piece class
+equality. All forest, terminal-cap, and label-kernel dependencies remain
+visible in the statement.
+
+The complete locked-paper context on printed pages 25--27 and 57--58 was
+reread, and Figure 11 on page 58 was rendered and visually checked. The
+locked PDF hash remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No analytic measure, Boltzmann--Grad power, integration factor, or error
+normalization is changed by this structural milestone.
+
+```text
+Boltzmann/Molecule/InitialLinkEndpointIsomorphism.lean
+  1bacf8b4cd2ac84ddfda5fa68379bdf551c532cd0a1f7316bf567c4d41b0a9f8
+  53 lines / 2250 bytes / imports 1 / public 2 / private 0
+Boltzmann/HardSphere/Equation588FreshTaggedCarriers.lean
+  e7107ce1af16aeb20278a2944108bc4aee3ebfa1af7362ed28123f1d17f9be62
+  378 lines / 21167 bytes / imports 2 / public 31 / private 0
+Boltzmann/HardSphere/Equation588FreshGlobalEdgeSlots.lean
+  bebbcea0c8480f80238d8ad01b53dd943251102eb757d06d92ffbcb1c0b82ee0
+  345 lines / 18526 bytes / imports 3 / public 22 / private 0
+Boltzmann/HardSphere/Equation588FreshLineLayers.lean
+  8dd29e4025907318391dacb4859087dcc3534ef493674c4ad6e465667531e596
+  238 lines / 12971 bytes / imports 3 / public 7 / private 0
+Boltzmann/HardSphere/Equation588FreshInitialLinkLines.lean
+  c7a4ff8274c38ef3bbf37495dcb37922c2ecd22812206f15f4f22f87acab3299
+  79 lines / 3636 bytes / imports 2 / public 3 / private 0
+Boltzmann/HardSphere/Equation588FreshRawIncidenceIso.lean
+  568242cf095ef6b3386ff26120730352d1a08f1a58cb674f2f9a7f6781412085
+  105 lines / 5112 bytes / imports 1 / public 3 / private 0
+Boltzmann/HardSphere/Equation588FreshCandidateMoleculeIso.lean
+  7a7b1221a673243ade5ed73915d6962192578c34dbb603fa411f27ee8b557e8f
+  117 lines / 5824 bytes / imports 5 / public 5 / private 0
+```
+
+The verified predecessor is `20604ccb3dfa4f68572cb5c95cdf766fe1032ba2`.
+All seven final sources pass strict trust-zero compilation with warnings
+as errors and automatic implicit parameters disabled. All 73 public
+declarations are registered exactly once in source order. The strict
+umbrella and full public-audit logs are `tmp/c221-umbrella-strict.log`
+and `tmp/c221-axioms-strict.log`; the stable staged ten-gate transcript is
+`tmp/c221-verify.log`. Full verification passes all ten gates at
+9604 build jobs, 948 umbrella modules, 949 trust-scanned Lean files, a
+948-module/1996-edge DAG, 7076 audited declarations, and 9229 blueprint
+declarations, with English 16 and documentation links 16 files/11 local
+links. Every audited declaration uses only
+`[propext, Classical.choice, Quot.sound]`. Explicit strict umbrella and
+full public-audit compilation pass. Independent full semantic, final proof-
+transform, source-hash, registration, and ledger reviews pass.
+
+Remaining: the required kernel is explicit, and the original full kernel
+is required ONLY for the labeled comparison and equality of the two
+labeled forward constructors, not for the structural isomorphism. General
+source-class replacement still has an incoming-interface-label dependency:
+Definition 3.3 fixes current-root labels but not every non-root previous-
+interface label. Any general gluing correspondence must transport the
+actual interfaces and dependent root sets explicitly. The present theorem
+does not manufacture such compatibility from bare coarse-class equality.
+
+Reverse layer coverage, fixed-root enumeration, the full (5.71) summation
+and recorded singleton/no-isolated issue, the complete (5.88) quotient/
+sum/integral identity, Proposition 7.2, and Theorem 1 remain open. No
+qualified required-label collision example or unconditional qualifying
+representative existence is asserted. No push.
