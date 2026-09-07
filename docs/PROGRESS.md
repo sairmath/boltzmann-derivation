@@ -28396,3 +28396,122 @@ singleton summation, Proposition 7.2 and Theorem 1. The older and newer
 Definition-3.20 F predicates remain distinct. A source-derived sequence and
 its now-PROVED kernel do not by themselves prove its reassembled candidate
 equals the original molecule or class, nor the weights/operators in (5.88).
+
+
+## CYCLE 234 (2026-09-07): exact all-empty edges, actual compression source blocks and qualified candidate links
+
+The locked arXiv:2408.07818v3 PDF remains unchanged at SHA-256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Complete relevant printed pages 25--35, 40--42, 49--51 and 57--58 were
+reread during this work session, with Figures 7 and 11 visually inspected.
+Definitions 3.1, 3.18--3.20 and the exact root fiber (3.17), together with
+the literal merge preceding (5.88), are the source map. All analytical
+operators, factors, integrals, normalizations, indicators and errors remain
+unchanged.
+
+CLOSED: actual cut atom-bearing and empty-end form are equivalent to genuine
+original atom incidence, pointwise at the exact physical layer. The complete
+tagged-line equivalence restricts to each complete owner-occurrence fiber,
+including every atom-free occurrence. Constructing the actual occurrence
+at every original atom's own layer proves that ALL occurrences are empty
+iff the original raw owner is atom-free. The complete original path/end
+certificate identifies all original atom-free lines with ALL original empty
+edges. Composing these full carrier Equivs recovers precisely the whole
+all-empty global-edge branch, with literal original bottom/top identities,
+raw owner and empty-end form. No original empty line or empty edge is omitted.
+
+For each actual maximal empty-run compression, its interior emptiness
+excludes every original intermediate-layer atom on the same raw owner.
+A single certified original traversal then supplies both complete nonempty
+layer filters. Exact list splitting constructs their actual shared parent
+bond and literal aligned source edge slices, retaining both nodup laws.
+Separately, a specified complete original layer subwalk determines BOTH
+actual cut end selectors via genuine transported incidence, original atom
+coverage, actual parent acyclicity and unique ends. No desired shared edge,
+target selector identity, atom count or reassembly certificate is an input.
+This checkpoint exposes the exact source blocks and cut selectors; the
+consumer identifying both actual compression PORTS with that source bridge
+is deliberately not included in this freeze.
+
+The source representative supplies its own terminal root cap from its top
+crossing clause and injective labels, and supplies the original bottom
+initial-link forest from its full Clause (1c). The complete original-bottom
+graph isomorphism transports that forest to the actual first cut. These
+facts and CYCLE 233's DERIVED actual inherited-label kernel prove the
+candidate reconstructed from these actual cuts satisfies the COMPLETE
+source-exact F predicate. They construct a candidate in the original literal
+root fiber, but do NOT assert equality of its class to the original class,
+or existence of any original qualifying representative.
+
+The complete actual candidate raw-line carrier is explicitly equivalent to
+all original raw lines. Its complete link carrier recovers all original link
+identities through the true original-bottom cut, with no zero-link premise.
+The ENTIRE unordered initial-link LINE endpoint pair commutes with those
+maps, including diagonals and shared endpoint lines. This is not a link-END
+square or a complete raw-incidence isomorphism.
+
+```text
+Boltzmann/Molecule/LayerTraversalGapBoundary.lean
+  50d823f41f2e4619729ee2a501aaee587f82e01a4b5b966484c34a70ced0182e
+  193 lines / 10647 bytes / imports 2 / public 2 / private 1
+Boltzmann/Molecule/LayerCutTraversalBoundary.lean
+  78656b11a65070edbc0b04d7fbc07369a5c76b5c4c435f99011b31a85c49f614
+  162 lines / 9688 bytes / imports 2 / public 3 / private 0
+Boltzmann/HardSphere/LayerCutEmptyOccurrences.lean
+  bdbc50ca7d519a8c1faaa5dc7ef7c5afcf3c17dce01fc31a167b48e29ba5f2fc
+  115 lines / 6202 bytes / imports 3 / public 5 / private 0
+Boltzmann/HardSphere/LayerCutOccurrenceFibers.lean
+  2138b808121c32cd153ebaf1798842e4718763ae505eb7872023f2716115f0f9
+  86 lines / 4382 bytes / imports 2 / public 6 / private 0
+Boltzmann/HardSphere/LayerCutCompressionSourceBlocks.lean
+  e7512108be513d36cf23450dc6a3d4a3472d0017fc0415469095bf490604aff1
+  170 lines / 9316 bytes / imports 3 / public 2 / private 0
+Boltzmann/HardSphere/LayerCutAllEmptyRecovery.lean
+  6c93efb48e98af4739d8f453eac0d506aeb61cb0bca68fbe0fa4d4b4fcc86c05
+  104 lines / 5076 bytes / imports 2 / public 4 / private 0
+Boltzmann/HardSphere/OriginalAtomFreeEdgeEquiv.lean
+  6ea9d6e2663219679286e5a1692cad6cb3e16da9071f2fdee1149838cceaf527
+  89 lines / 4717 bytes / imports 1 / public 7 / private 0
+Boltzmann/HardSphere/LayerCutAllEmptyEdgeRecovery.lean
+  b050fcac52dc0795b0e5eafbdddc1b566a20596154c9cd7b410bdb6ef487e5d0
+  82 lines / 4063 bytes / imports 2 / public 5 / private 0
+Boltzmann/HardSphere/LayerCutCandidateQualification.lean
+  25a161fd328ddaa474baac3ee6d104f0afe9a8fdf45d2948e36afa63e9ef5762
+  92 lines / 4864 bytes / imports 4 / public 4 / private 0
+Boltzmann/HardSphere/LayerCutCandidateLinkRecovery.lean
+  70bc95a256b34757008fbee5fefe283d39b280e6ec5fd885753ded34685c3ecc
+  167 lines / 9207 bytes / imports 4 / public 8 / private 2
+```
+
+Ten sources: 1260 lines / 68162 bytes / 25 imports / 46 explicit public /
+3 private declarations. Verified predecessor: `e3d1fb7b2d11e1ef142393dacc5eff396dc4cdcf`.
+
+All ten normalized production sources, the umbrella and public audit pass
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+All 46 explicit public declarations occur exactly once, in source order,
+in both `scripts/AxiomAudit.lean` and `blueprint/lean_decls`. Every new
+umbrella import occurs once; the three private helpers are excluded.
+Complete independent semantic and normalized-copy audits cover all final
+sources, every full carrier, original atom/edge membership, and proof inputs.
+The final original-to-production transformation only normalizes scratch
+names/imports and removes one trailing blank line.
+
+The staged source preflight `tmp/c234-verify-preflight.log` passes all ten
+gates: 9698 build jobs, 1042 umbrella modules, 1043 trust-scanned Lean files,
+1042-module/2182-edge DAG, 7730 audited declarations, 9883 blueprint
+declarations, English 16 and documentation links 17 files/11 local links.
+Only [propext, Classical.choice, Quot.sound] occur in the public audit.
+Gate 9 skips the absent Examples target; no examples compilation is claimed.
+The required final checkpoint verification is `tmp/c234-verify.log`, run
+on the stable index after all four ledgers are staged. Every gate must pass
+before the local commit. No push is authorized.
+
+OPEN: the full surviving/compressed/global edge equivalence, port-to-edge
+and link-END squares, full lifespan/label/incidence isomorphism and actual
+candidate/original class identity; reverse reassembly and coverage on general
+source classes; class descent, arbitrary-source kernels, finite root fibers,
+unconditional qualifying existence, complete (5.71)/(5.88), singleton
+summation, Proposition 7.2 and Theorem 1. The older and newer Definition-3.20
+F predicates remain distinct. A fully qualified actual reconstructed
+candidate and exact all-empty/link branches do not by themselves prove
+the gluing inverse or any analytical weight/operator identity.
