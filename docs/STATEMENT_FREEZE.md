@@ -14685,3 +14685,122 @@ remain distinct. A local one-layer DOMAIN was already available in CYCLE 230;
 this checkpoint genuinely adds its forward F QUALIFICATION, not the global
 merge inverse or the full equation (5.88). No analytical normalization,
 factor, measure, indicator, quantifier or conclusion has been changed.
+
+
+## CYCLE 233 freeze (2026-09-07): actual sequences and exact recovered line carrier
+
+The locked arXiv:2408.07818v3 PDF remains unchanged at SHA-256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Complete relevant printed pages 25--32, 40--42, 49--51 and 57--58 were
+reread, including visual inspection of Figures 7 and 11. Definitions
+3.1, 3.18--3.20, 5.7, 5.14 and Remark 5.15, together with the literal
+correspondence preceding (5.88), give the source map. No analytical
+operator, factor, integral, normalization, indicator or error is changed.
+
+CLOSED: the full actual Clause-(1b) iff, retaining both line and atom-component
+quantifier blocks; the actual different-crossing-line connection iff; and
+Clause-(1d) equivalence at the ORIGINAL bottom. The exact off-physical-one
+criterion proves that a singleton cut's own Clause D requires another
+crossing line when it has no initial links. Original upper-layer D is NOT
+silently transferred to that singleton-bottom branch.
+
+The correct upper-layer bridge is actual Definition-5.14 root descent
+into the original previous crossing-label image, with its printed support
+subset proved from consecutive-layer occurrence. The original bottom uses
+the complete original initial-link label support. Equality is kept separate
+from real atom connection, including atom-free lines. The full initial-link
+support is retained by the original-bottom cut without an extra global
+lowest-layer-one premise: every original link itself supplies that equality.
+
+A complete physical-index Equiv retains exactly [1,ell]; the literal family
+has H0 = original initialLinkLabelSet and Hk = original crossing-label image.
+Each piece is CYCLE 232's actual qualified cut, with the identical absolute
+cap pair, and the terminal root set is the original source root-label set.
+`layerCutExactRegularSequence` derives every sequence field from the supplied
+genuine source ExactF representative; `layerCutExactRegularPregluingData`
+also derives the full first-piece initial-link boundary. Neither a sequence
+nor its descent, support, terminal cap or pregluing certificate is assumed.
+
+The complete actual tagged-line carrier is equivalent to original physical
+layer occurrences. The GENUINE directed adjacent interface generator is
+proved equivalent in BOTH directions to consecutive occurrences of the SAME
+original raw line. The converse derives intrinsic crossing/root incidence
+from two actual consecutive occurrences, then identifies the actual matching
+using original labels and target label injection. Only after this generator
+iff is proved are the complete equivalence closures and quotient carriers
+identified. The original ExactF all-particle nonempty-lifespan field then
+gives the full pushout-line Equiv to ALL original raw particle lines.
+
+Consequently `layerCutExactRegularSequence_inheritedLabelKernelExact`
+DERIVES the full inherited-label kernel for this actual source-cut sequence;
+it is not an assumption and is not generalized to arbitrary source sequences.
+Full sigma-fiber Equivs separately recover every original atom and port,
+with exact physical layer, atom kind, port side and port-to-atom incidence.
+They preserve all branches and do not assert the still-missing global
+port-to-edge square, full edge/end recovery or raw-incidence isomorphism.
+
+```text
+Boltzmann/Molecule/LayerCutRegularClauses.lean
+  f8374ae8503dda96d0046e57dec4ce903829dfc2bac6138740508e1f989decf7
+  203 lines / 11784 bytes / imports 2 / public 5 / private 0
+Boltzmann/Molecule/LayerCutRootDescent.lean
+  e528355b62e317c1a2687bb6cbbf070c031801f72d07cef6e40092f8ba8c748b
+  146 lines / 8157 bytes / imports 4 / public 3 / private 2
+Boltzmann/HardSphere/LayerCutRootFamily.lean
+  ad039194c2d8b45d4f3d813f792e06271dc6fc096505def6799b8d31be81630a
+  161 lines / 7444 bytes / imports 2 / public 16 / private 0
+Boltzmann/Molecule/LayerCutInitialLinkLabels.lean
+  beca6fad4332d13417b7bae264be9a4c38968de369dfbcce82f9f29054ce0a16
+  90 lines / 4410 bytes / imports 3 / public 4 / private 0
+Boltzmann/HardSphere/LayerCutRegularSequence.lean
+  b4341f4fc525a1822a6126666a1e44f022f1232a2522617d90d1a32e7564c3c2
+  94 lines / 4734 bytes / imports 2 / public 4 / private 0
+Boltzmann/HardSphere/LayerCutPregluingData.lean
+  bf2530f5b546d4dedfddacf1de641c96b7bc2b95acc2f0d0dae706615b056207
+  61 lines / 2745 bytes / imports 2 / public 3 / private 0
+Boltzmann/Molecule/LayerCutAtomPortRecovery.lean
+  56e12bd6e710cb0bc48acc4b432f8fd8952f0f74baec88bce57a48114993304b
+  132 lines / 7012 bytes / imports 1 / public 10 / private 0
+Boltzmann/HardSphere/LayerCutTaggedAtomPorts.lean
+  c462c8f9632482948c2847a3147e381d491afdca84c1970bb45b75d8cb0cfbbc
+  139 lines / 7225 bytes / imports 3 / public 10 / private 0
+Boltzmann/HardSphere/LayerCutTaggedOccurrences.lean
+  0fda1c50cf0adfe075c008dcfd4a834f765e860bd7624a93f38c6224bd599c1f
+  104 lines / 5499 bytes / imports 3 / public 6 / private 0
+Boltzmann/HardSphere/LayerCutPushoutRecovery.lean
+  887f3d1cd387471c283b3e8c50703d0947fb28a2dcac2f9a169887d5278fb92c
+  185 lines / 10184 bytes / imports 1 / public 7 / private 1
+```
+
+Ten sources: 1315 lines / 69194 bytes / 23 imports / 68 explicit public /
+3 private declarations. Verified predecessor: `68aaa4e2baa70547c4a76444503b6a0175b8066b`.
+
+All ten normalized production sources, the umbrella and public audit pass
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+All 68 explicit public declarations occur exactly once, in source order,
+in both `scripts/AxiomAudit.lean` and `blueprint/lean_decls`. All ten umbrella
+imports occur once, and all three private helpers are excluded. Complete
+independent semantic and normalized-copy audits cover all final sources,
+exact source/target predicates, generator reflections, carrier maps and
+proof dependencies. Minor index-bound, explicit-name and Equiv-alias
+elaboration repairs change no mathematical premise or conclusion.
+
+The staged source preflight `tmp/c233-verify-preflight.log` passes all ten
+gates: 9688 build jobs, 1032 umbrella modules, 1033 trust-scanned Lean files,
+1032-module/2157-edge DAG, 7684 audited declarations, 9837 blueprint
+declarations, English 16 and documentation links 17 files/11 local links.
+Only [propext, Classical.choice, Quot.sound] occur in the public audit.
+Gate 9 skips the absent Examples target; no examples compilation is claimed.
+The required final checkpoint verification is `tmp/c233-verify.log`, run
+on the stable index after all four ledgers are staged. Every gate must pass
+before the local commit. No push is authorized.
+
+OPEN: exact compressed global-edge and end recovery, all raw-incidence,
+link-end, lifespan and label squares needed for an actual candidate/original
+isomorphism; full reverse reassembly and coverage; construction on general
+source classes and class descent; arbitrary-source inherited kernels,
+finite root fibers, unconditional qualifying existence, complete (5.71)/(5.88),
+singleton summation, Proposition 7.2 and Theorem 1. The older and newer
+Definition-3.20 F predicates remain distinct. A source-derived sequence and
+its now-PROVED kernel do not by themselves prove its reassembled candidate
+equals the original molecule or class, nor the weights/operators in (5.88).
