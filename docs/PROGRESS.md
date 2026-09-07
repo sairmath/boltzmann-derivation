@@ -28645,3 +28645,119 @@ Proposition 7.2 and Theorem 1. Older and newer Definition-3.20 F predicates
 remain distinct. Exact recovered carrier fields, lifespans and labels do
 not by themselves establish the missing complete isomorphism, nor the
 analytical weights/operators or infinite-sum identities in (5.88).
+
+## CYCLE 236: actual complete reassembly isomorphism
+
+CYCLE 236 (2026-09-07): complete actual cut/reassembly physical isomorphism
+
+This checkpoint closes the ORIGINAL-REPRESENTATIVE round trip. Its sole
+external mathematical input is a supplied corrected source-exact
+Definition-3.20 F representative M at the displayed parameters and terminal
+layer. It does not assume a qualifying representative exists.
+
+Source mapping: locked arXiv:2408.07818v3, complete Definition 3.1 and
+Definition 3.3 on printed pages 25--27; complete layer, segment, cluster
+and F context on pages 28--35; Definition 5.7 on pages 40--42;
+Definition 5.14 and regular descent on pages 49--51; the full (5.87)--(5.88)
+construction on pages 57--58; and ordinary submolecule Definition 8.1(3)
+on pages 67--68. The latter makes cut bond endpoints FREE and is distinct
+from asymmetric submolecule Definition 8.3. Paper SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+
+The reverse port-edge kernel is now source-derived. Original bond endpoint
+ports produce the genuine ordered compression run and exact role-edge
+names; actual source-side port uniqueness identifies its two global roles.
+Same-piece retained edges and compressed cross-piece edges are treated
+separately. Together with the previous forward implication, actual candidate
+ports have equal edges IF AND ONLY IF their decoded original ports do.
+
+The full raw Edge Equiv now instantiates the generic kernel construction
+with those two proved implications and the actual complete empty-edge
+Equiv. It maps every actual port edge and every empty edge to its original
+edge, and preserves the exact raw line owner. A separate complete
+incident-port-fiber Equiv precedes the derived fiber-cardinality equality;
+there is no aggregate-to-termwise inference.
+
+Original nonempty end status is inherited literally through actual cuts
+and surviving edge slots. Compression is excluded by the original-bond
+law. Together with the separate empty branch and pointwise bond incidence,
+this proves ALL edge forms, including fixed versus free ends. Empty lines
+and zero-port edges are retained. Complete initial-link line-pair transport
+is converted to complete BOTTOM-END-pair transport by the proved endpoint
+isomorphism bridge, not by identifying edges solely from their owners.
+
+The five actual raw carrier Equivs now assemble RawIncidenceIso, followed
+by MoleculeDataIso with every stored field: atom kind/layer, edge form,
+port edge/atom/side, edge owner, complete bounds, start and full finish code,
+and every unordered initial-link endpoint pair. Literal labels of ALL
+particle lines give PhysicalLabeledMoleculeIso; forgetting only non-root
+label preservation gives the exact Definition-3.3 LabeledMoleculeIso.
+The actual reconstructed qualified candidate therefore has the SAME
+corrected F class and the SAME original literal-root-fiber class.
+
+This is reconstruction after cutting THIS supplied original molecule,
+not an arbitrary-sequence left inverse or source-class descent. No new
+kernel, edge map, form law, isomorphism, cap, forest or target-qualification
+premise is inserted into the actual round-trip result.
+
+```text
+Boltzmann/HardSphere/LayerCutPortEdgeReflectionBasics.lean
+  349f14473e1ce3e47569dfe00b3fab9aa635b15fa2386bb516259866f03de791
+  112 lines / 5744 bytes / imports 2 / public 5 / private 0
+Boltzmann/HardSphere/LayerCutOriginalBondRoles.lean
+  3dbceed980713e63cfe145dc70170cc8befafa1f14cd2c471ececff54162fea3
+  165 lines / 9889 bytes / imports 3 / public 2 / private 1
+Boltzmann/HardSphere/LayerCutReversePortEdgeKernel.lean
+  64d41d0610a34edca8f4958631fd5193066c4790436d1a7526c8fee22c28b7d3
+  185 lines / 11742 bytes / imports 3 / public 4 / private 1
+Boltzmann/HardSphere/LayerCutPortEdgeForms.lean
+  2aed1bc79db5d08cffbfb0b6b335df6804220c5e3138b57f74ff84a315ccd3b7
+  124 lines / 6797 bytes / imports 4 / public 4 / private 0
+Boltzmann/HardSphere/LayerCutCandidatePortOwner.lean
+  4b3fd311e4aae7cfe9be7aa6fd618f77754e6708a865f8ce1b287ac851a2a42e
+  87 lines / 4465 bytes / imports 2 / public 2 / private 0
+Boltzmann/HardSphere/LayerCutCandidateEdgeRecovery.lean
+  44ca4fcfb0b4638b67f9a4bf38783a4710c3153942aa64520a2188f3995b6be2
+  139 lines / 7828 bytes / imports 4 / public 6 / private 0
+Boltzmann/HardSphere/LayerCutCandidateEdgeForms.lean
+  6bb070b3014b6e6da6ec0bf57d2953fdcf97396f5e2df33f532544df66d2961f
+  86 lines / 4476 bytes / imports 2 / public 1 / private 0
+Boltzmann/HardSphere/LayerCutCandidateIsomorphism.lean
+  dc8e729be476d7cfb0cee62eff35b16013fbb24e5bcc6204a5eb220538784606
+  132 lines / 7461 bytes / imports 7 / public 8 / private 0
+```
+
+Eight sources: 1030 lines / 58402 bytes / 27 imports / 32 explicit public /
+2 private declarations. Verified predecessor:
+3487f75304a61d46eea20a9f57584878d742f8e9.
+
+All eight normalized production sources, the umbrella and the complete
+public audit pass `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+All 32 explicit public declarations occur exactly once, in source order,
+in both registries; every new umbrella import occurs once, and both private
+helpers are excluded. An independent complete normalized-copy audit checks
+all source bodies, hashes, mixed namespaces, registration order and metrics.
+Elaboration repairs expose finite identity carriers, exact physical indices
+and explicit imports only; no mathematical premise or conclusion changes.
+
+The staged source preflight `tmp/c236-verify-preflight.log` passes all ten
+gates: 9715 build jobs, 1059 umbrella modules, 1060 trust-scanned Lean files,
+1059-module/2232-edge DAG, 7805 audited declarations, 9958 blueprint
+declarations, English 16 and documentation links 17 files/11 local links.
+Only [propext, Classical.choice, Quot.sound] occur in the public audit.
+Gate 9 skips the absent Examples target; no examples compilation is claimed.
+The required final checkpoint verification is `tmp/c236-verify.log`, run
+on the stable index after all four ledgers are staged. Every gate must pass
+before the local commit. No push is authorized.
+
+OPEN: cutting a candidate of an ARBITRARY source sequence back to its input
+pieces, coherent representative replacement and the full source quotient
+correspondence; literal initial-forest source-factor recovery; arbitrary
+inherited-label kernels and the fixed/free boundary in that other direction;
+finite root fibers, unconditional source qualifying existence, complete
+(5.71)/(5.88), singleton summation, Proposition 7.2 and Theorem 1. The older
+and newer Definition-3.20 F predicates remain distinct. A coarse original
+class preserves only terminal root labels, so fixed intermediate-root
+piece-class descent cannot be silently inferred from this local inverse.
+No analytical weight, operator, normalization or infinite-sum identity is
+proved merely from the structural isomorphism.
