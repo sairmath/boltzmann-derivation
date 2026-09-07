@@ -14579,3 +14579,109 @@ existence, complete (5.71)/(5.88), singleton summation, Proposition 7.2 and
 Theorem 1. Newer source-exact F and older F remain distinct; this checkpoint
 does not prove a general bridge between them. No analytical factor, measure,
 normalization, indicator, quantifier or conclusion has been changed.
+
+
+## CYCLE 232 freeze (2026-09-07): actual skeleton and qualifying cuts
+
+The locked arXiv:2408.07818v3 PDF remains unchanged at SHA-256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Complete printed pages 25--32, 40--42 and 57--58 were reread, and Figures
+7 and 11 visually checked. Definitions 3.11--3.13 and 3.19--3.20, Definition
+5.7 and the correspondence following (5.88) supply the exact source map.
+
+CLOSED: the actual cut's complete canonical C-skeleton-bond Equiv, with
+its actual oriented first/last edges and lower/upper C-atom endpoint laws.
+The reverse construction decodes BOTH actual C anchors and boundary edges,
+then uses only the established same-layer ov iff. It assumes no segment
+correspondence or orientation bridge. No separate elementwise transport
+of every entry in the ordered edge list is claimed by these boundary laws.
+
+The complete bond Equiv restricts to EACH literal exact cluster by its
+proved C-atom owner square. Together with the full C-atom fiber Equiv it
+gives the entire cluster bond multigraph Iso, including empty vertex
+fibers, loops, parallel bonds and component terms. Only then is integer
+recollision equality deduced, separately for every corresponding cluster.
+The initial-link graph is a forest for every actual selected cut under
+the original bottom forest condition: any actual link forces the selected
+layer to be the original bottom, and off that bottom the edge carrier is
+empty while all isolated vertices are retained.
+
+The actual atom-induced component carrier and its induced bond paths are
+also equivalent in both directions. Real line intersection, connection via
+the selected atom set and intersection with a specified component preserve
+actual atom witnesses. An empty line is not turned into an atom intersection.
+The source Clause-(1b) connection implies exact line-component owner equality
+only in the required direction; no false reflexive-connection iff is used.
+
+The final consumer `layerCut_isDefinition57ExactFAtRoot_of_exactF` proves:
+for every supplied genuine source `ExactIsFRepresentative parameters M`
+and EVERY original physical layer, the actual unchanged labeled cut belongs
+to the original arbitrary-root Definition-5.7 regular F predicate. The local
+Lambda is exactly `parameters.clusterCap layer.val`, Gamma is exactly
+`parameters.recollisionCap`, and H is exactly the image of original crossing
+lines under original labels. Complete component/cluster Equivs precede every
+root/cap/recollision argument; the actual auxiliary graph gives its forest
+condition. Source lowest-layer one proves the required physical positivity.
+No target F premise, initial-segment relabeling, extra zero-link restriction,
+aggregate-to-termwise deduction or unconditional representative existence
+is introduced. The qualified subtype has the actual cut as its literal value.
+
+```text
+Boltzmann/Molecule/LayerCutCSkeletonAnchors.lean
+  5500c8fab5844505ea7fe4958394359ad2e9d7efa217ea26043772abecf0885e
+  169 lines / 9234 bytes / imports 3 / public 10 / private 0
+Boltzmann/Molecule/LayerCutCSkeletonEquiv.lean
+  91e0576285fbb1572ff145088e6f42caf93a8152e5a530a73ddb3d44ce66331f
+  175 lines / 9009 bytes / imports 2 / public 8 / private 0
+Boltzmann/Molecule/LayerCutClusterRecollision.lean
+  2b8cb6ff2e32333c7325986205bd5d56fe57427da44cd0957cb51b2dbaf1c4a1
+  97 lines / 4760 bytes / imports 3 / public 5 / private 0
+Boltzmann/Molecule/LayerCutInitialLinkForest.lean
+  6fd23d3643198cf53aab98ee6710e9e74c0c5dd2db0f6b874395873d92c1bea4
+  92 lines / 4488 bytes / imports 1 / public 5 / private 1
+Boltzmann/HardSphere/LayerCutRootConditions.lean
+  c40d22604db19b4a94eb7ec6eb08cb97784dfa9feb4705c9a31ea28f79574a3d
+  309 lines / 17491 bytes / imports 3 / public 13 / private 5
+Boltzmann/Molecule/LayerCutAtomComponents.lean
+  0570b4845e5aec3e8baaa75a250d3c4bd569741815c2d7d3a62a9008a284e531
+  156 lines / 8768 bytes / imports 2 / public 9 / private 0
+Boltzmann/Molecule/LayerCutConnections.lean
+  d2f8d2d389426bdea6a4fcb3afad69157ce3d72528ac96f8b1746a664633ac0b
+  113 lines / 6509 bytes / imports 1 / public 3 / private 0
+Boltzmann/HardSphere/LayerCutFQualification.lean
+  9239ff29bfdf982b21a2eb441927df186a489ae183d55eccd059829dffc883ce
+  145 lines / 7446 bytes / imports 4 / public 9 / private 0
+```
+
+Eight sources: 1256 lines / 67705 bytes / 19 imports / 62 explicit public /
+6 private declarations. Verified predecessor: `d89804f98e1b445da7987367b545c0ff7559d385`.
+
+All eight normalized final sources, the umbrella and public audit pass
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+All 62 explicit public declarations occur exactly once, in source order,
+in both `scripts/AxiomAudit.lean` and `blueprint/lean_decls`. The six private
+helpers are excluded, and all eight generated umbrella imports occur once.
+Complete independent semantic audits and whole-file normalized-copy checks
+cover all eight sources, their exact target predicates and actual carrier,
+endpoint and fiber dependencies. The F positivity elaboration repair uses
+the existing physical-layer lower-bound theorem, without changing its statement.
+
+The staged source preflight `tmp/c232-verify-preflight.log` passes all ten
+gates: 9678 build jobs, 1022 umbrella modules, 1023 trust-scanned Lean files,
+1022-module/2134-edge DAG, 7616 audited declarations, 9769 blueprint
+declarations, English 16 and documentation links 17 files/11 local links.
+Only [propext, Classical.choice, Quot.sound] occur in the public audit.
+Gate 9 skips the absent Examples target; it is not claimed to compile.
+The required final checkpoint verification is `tmp/c232-verify.log`, run
+on the stable index after all four ledgers are staged. All gates must pass
+before the local commit. No push is authorized.
+
+OPEN: actual coherent-sequence assembly and full root descent, first-piece
+label support boundary, full reverse reassembly/coverage and source-class
+descent, arbitrary-source kernels, finite root fibers, unconditional
+qualifying existence, complete (5.71)/(5.88), singleton summation,
+Proposition 7.2 and Theorem 1. The older and newer Definition-3.20 F predicates
+remain distinct. A local one-layer DOMAIN was already available in CYCLE 230;
+this checkpoint genuinely adds its forward F QUALIFICATION, not the global
+merge inverse or the full equation (5.88). No analytical normalization,
+factor, measure, indicator, quantifier or conclusion has been changed.
