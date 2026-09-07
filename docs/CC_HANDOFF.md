@@ -7,15 +7,16 @@ audit trail.
 
 ## Current operational frontier (2026-09-07)
 
-CYCLE 236 closes the original-representative cut/reassembly round trip:
-the actual two-way port-edge kernel and complete empty-edge map give the
-full raw Edge Equiv; ALL forms, owners, stored layers, endpoint pairs and
-literal labels assemble PhysicalLabeledMoleculeIso. The reconstructed
-qualified candidate has the supplied original corrected F class.
-See Section 69 and CYCLE 236 in `PROGRESS.md`. This is a local inverse for
-the actual cuts of a SUPPLIED original representative, not yet an arbitrary
-sequence inverse, coherent source-class descent or full (5.88).
-The previous verified commit is `3487f75`.
+CYCLE 237 constructs the actual original molecule's literal canonical
+initial forest and proves that the complete forest-source constructor
+recovers its exact fixed-root-fiber element. For ARBITRARY source sequences,
+the actual selected cut now recovers all five raw carriers, port incidence,
+empty edges, every edge owner and complete initial-link LINE pairs.
+See Section 70 and CYCLE 237 in `PROGRESS.md`. CYCLE 236's complete
+original-representative round-trip isomorphism remains proved. Arbitrary
+cut edge forms, the other full isomorphism, source-class descent and (5.88)
+remain open here; consumed fixed ends are an explicit frontier.
+The previous verified commit is `fc6be4b`.
 This operational frontier supersedes the older checkpoint descriptions
 below.  Section 2 remains binding and Section 10 remains the verification
 workflow. The exact forward constructor is proved under the displayed
@@ -6049,3 +6050,122 @@ class preserves only terminal root labels, so fixed intermediate-root
 piece-class descent cannot be silently inferred from this local inverse.
 No analytical weight, operator, normalization or infinite-sum identity is
 proved merely from the structural isomorphism.
+
+## 70. CYCLE 237: literal forest and full arbitrary-cut carriers
+
+CYCLE 237 (2026-09-07): literal initial forest and complete arbitrary-cut carriers
+
+This checkpoint has two distinct theorem-facing conclusions. A supplied
+original corrected F representative determines the complete literal initial
+forest source factor, whose existing forward constructor reconstructs its
+same exact fixed-root-fiber element. Independently, an ARBITRARY exact
+equation-(5.87) representative sequence has all five actual selected-cut raw
+carriers equivalent to those of its selected original piece. Neither result
+assumes a desired carrier equivalence, kernel, forest realization or raw
+isomorphism.
+
+Source mapping: locked arXiv:2408.07818v3, complete Definition 3.1--3.3 on
+printed pages 25--27; Definition 3.19--3.20 on pages 31--32; Definition 5.7
+and its surrounding context on pages 38--43; Definition 5.14 and regular
+descent on pages 49--51; the FULL-SUPPORT initial forest after (5.71) on
+page 54; the exact same L and H0 in (5.87)--(5.88), pages 57--58;
+and ordinary submolecule Definition 8.1(3), pages 67--68. Paper SHA-256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+
+Every actual bottom-cut link preserves its complete original unordered
+natural-label pair. Reindexing ALL link identities gives exact pair-finset
+equality. The original canonical forest on precisely initialLinkLabelSet M
+has its forest and no-isolated-vertex fields derived from the original
+bottom-forest clause and literal support. That SAME forest realizes the
+actual first cut, and is transported to the sequence's exact H0 without
+altering any pair. No loop or parallel-link identity is erased to obtain
+foresthood. The existing literal-initial-forest candidate constructor then
+consumes this derived forest/realization, inherited kernel and terminal cap;
+the full CYCLE-236 isomorphism proves equality to the supplied original
+element in the exact fixed-root fiber, not merely equality of root counts.
+
+For an arbitrary sequence, the actual selected cut's complete Atom Equiv
+comes from the exact physical-layer atom restriction. Restricting the full
+tagged Port Equiv by the actual candidate atom layer gives every source
+port, preserving kind, side and the port-to-atom square. The full Line Equiv
+uses the already proved actual occurring-line carrier and retains atom-free
+lines. Complete atom-on-line incidence is reflected through these two
+actual equivalences. Restricting them to atom-free lines and composing
+both genuine unique empty-edge maps recovers ALL empty edges and owners.
+
+The full actual cut port-edge kernel is the registered fixed-piece
+candidate kernel, composed with the exact finite cut-edge naming map.
+Both directions and the complete empty-edge map instantiate the generic
+Edge Equiv. Port incidence, the exact empty branch, port owners and ALL
+edge owners commute. No fixed/free status is inferred from a cardinality.
+
+Every genuine selected-piece initial link forces its physical layer to be
+one; conversely every retained candidate link decodes to that same actual
+piece. The explicit full Link Equiv thus includes the empty later-layer
+carriers. Complete unordered LINE pairs commute under the SAME Link and
+Line maps, through the actual candidate-pair and ordinary-cut forgetful
+squares. This checkpoint does not yet turn them into bottom-END pairs
+without a full raw isomorphism.
+
+```text
+Boltzmann/HardSphere/LayerCutCanonicalInitialForest.lean
+  bf2366aa457bd91f90acae32897fdd22bee3436051084d609aec566daccba7ed
+  126 lines / 6925 bytes / imports 2 / public 6 / private 0
+Boltzmann/HardSphere/LayerCutLiteralForestSourceInput.lean
+  1ce720d37fde1b766be049e23993546ee6c088204f87ae9ea5d0411558c763a9
+  57 lines / 2731 bytes / imports 2 / public 2 / private 0
+Boltzmann/HardSphere/Equation588CandidateLayerCutAtomPorts.lean
+  49a3196aa27e1e861c9c7ea194257a7bf4c117125430d330cd30845b112143ad
+  220 lines / 11837 bytes / imports 4 / public 12 / private 0
+Boltzmann/HardSphere/Equation588CandidateLayerCutEmptyEdges.lean
+  d087e36754cc0611aae2b617416013de81f4e4621eb5a53340e9fd45e47f77ad
+  147 lines / 8302 bytes / imports 4 / public 6 / private 0
+Boltzmann/HardSphere/Equation588CandidateLayerCutEdgeRecovery.lean
+  660d7b87f72fc37917f3dca818b196a5ec7267e24bb35f2380c8a27f4ed5dd42
+  207 lines / 11972 bytes / imports 3 / public 6 / private 1
+Boltzmann/HardSphere/Equation588CandidateLayerCutInitialLinks.lean
+  da1a6e8029eb45dcff4c424bc9a6efa819e085ee3c97ef1778ca29b52dd3bf31
+  169 lines / 8632 bytes / imports 3 / public 6 / private 0
+```
+
+Six sources: 926 lines / 50399 bytes / 18 imports / 38 explicit public /
+1 private declaration. Verified predecessor:
+fc6be4b69bae3513a248dffeab17ad1f2b20a460.
+
+All six normalized production sources, the umbrella and complete public
+audit pass `--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+All 38 explicit public declarations occur exactly once, in source order,
+in both registries; every new umbrella import occurs once, and the private
+helper is excluded. Full independent semantic and normalized-copy audits
+cover the exact carriers, all naming maps and the literal forest factor.
+Elaboration repairs expose selected finite carriers and forced physical
+indices only; they alter no theorem statement or source condition.
+
+The staged source preflight `tmp/c237-verify-preflight.log` passes all ten
+gates: 9721 build jobs, 1065 umbrella modules, 1066 trust-scanned Lean files,
+1065-module/2250-edge DAG, 7843 audited declarations, 9996 blueprint
+declarations, English 16 and documentation links 17 files/11 local links.
+Only [propext, Classical.choice, Quot.sound] occur in the public audit.
+Gate 9 skips the absent Examples target; no examples compilation is claimed.
+The required final checkpoint verification is `tmp/c237-verify.log`, run
+on the stable index after all four ledgers are staged. Every gate must pass
+before the local commit. No push is authorized.
+
+OPEN: arbitrary source-cut edge-form preservation and the complete
+conditional raw/data/physical isomorphism; full arbitrary-sequence inverse
+and coherent source quotient correspondence; representative-level complete
+root-fiber coverage; arbitrary inherited-label kernels, finite root fibers,
+unconditional qualifying existence, complete (5.71)/(5.88), singleton
+summation, Proposition 7.2 and Theorem 1. The older and newer
+Definition-3.20 F predicates remain distinct.
+
+The fixed/free frontier is genuine and must not be silently assumed away:
+the complete relevant paper contexts and current Definition-5.7 predicates
+supply no blanket Definition-3.2 fullness clause. Ordinary cuts create FREE
+ends from crossing bonds, whereas broad source sequences do not explicitly
+forbid consumed FIXED ends. This checkpoint records the precise issue,
+NOT existence of a qualifying consumed-fixed witness or nonexistence of
+all isomorphisms. No coarse-class cut map into fixed intermediate-root
+piece-class tuples is inferred: whole-molecule equivalence preserves only
+terminal root labels. Structural recovery alone proves no analytical
+weights, operators, normalizations or infinite-sum identity.
