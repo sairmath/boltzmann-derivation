@@ -28515,3 +28515,133 @@ summation, Proposition 7.2 and Theorem 1. The older and newer Definition-3.20
 F predicates remain distinct. A fully qualified actual reconstructed
 candidate and exact all-empty/link branches do not by themselves prove
 the gluing inverse or any analytical weight/operator identity.
+
+
+## CYCLE 235 (2026-09-07): actual compression ports, complete lifespans and exact edge-kernel boundaries
+
+The locked arXiv:2408.07818v3 PDF remains unchanged at SHA-256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Complete relevant printed pages 25--35, 40--42, 49--51 and 57--58 were
+reread during this session; Figures 7 and 11 were visually inspected.
+The complete additional pages 67--68 were reread for Definition 8.1(3)'s
+ordinary sub-molecule rule, explicitly distinguished from Definition 8.3's
+asymmetric fixed/free cutting operation. Definitions 3.1, 3.18--3.20 and
+the merge preceding (5.88) give the remaining source map. No analytical
+formula, normalization, indicator, measure or quantifier has been changed.
+
+CLOSED: the two actual role ports of EVERY actual compression run decode
+to the SAME original raw bond. CYCLE 234's genuine source subwalks and exact
+actual cut end selectors supply the identity; original ParentVia supplies
+bond form. This is equality of original edges, not merely equality of owners.
+The full global compression-slot representation preserves that statement.
+
+In the reverse direction, any given original cross-layer ParentVia locates
+its actual bond step inside a complete certified line traversal. Original
+per-side uniqueness identifies the literal adjacent atoms; monotone atom
+order excludes every original owner atom in the strict layer interior.
+This constructs a UNIQUE actual compression run with those exact endpoint
+indices. Separately, the two original endpoint ports are genuine retained
+and omitted witnesses for the endpoint cuts. Definition 8.1(3) gives their
+actual free forms, and their true side incidence plus unique ends gives the
+literal child-top and parent-bottom boundary names. The further consumer
+identifying that derived run's selected ROLE ports is not in this freeze.
+
+Complete original occurrence fibers contain real occurrences at each
+original stored start and last physical layer, even for atom-free lines.
+These witnesses and all occurrence interval bounds identify the actual
+minimum and maximum indices. Candidate start is exactly original start;
+candidate finish preserves the FULL bounds-independent FinishLayer.exactCode,
+including the physical/root-sentinel constructor and physical index.
+The complete stored bounds and every literal original label are preserved
+through the actual raw-line Equiv and the source-derived inherited kernel.
+
+The actual raw Atom and Port implementation carriers recover all original
+atoms and ports through explicit finite-name and tagged-carrier Equivs.
+Atom kind, physical atom layer, port side and port-to-atom fields commute
+pointwise. Actual candidate port-to-edge equality reflects original edge
+identity: the full target-collision theorem separates equal local retained
+edges from two roles of the same compression bond. This is only the
+FORWARD kernel implication; its reverse is not silently assumed.
+
+For every sequence, only the all-empty branch of the full three-way global
+edge-slot carrier can have empty form; surviving edges and compression
+bonds are excluded by genuine source paths and forms. The complete
+candidate RAW empty-edge carrier is therefore equivalent to all-empty
+pushout owners. For these actual cuts it recovers ALL original empty edges,
+preserving their literal slot names, raw owners and empty form.
+
+The separate GENERAL `edgeEquivOfPortKernelAndEmptyEdges` constructs a
+full edge Equiv from displayed source/target path laws, a complete port
+Equiv with the EXACT TWO-WAY edge kernel, and a separate complete empty-edge
+Equiv. Its nonempty map uses actual incident-port witnesses: kernel
+reflection proves injection and inverse-port coverage proves surjection.
+The exact empty/nonempty sum partition includes every zero-port edge.
+Its port-to-edge and supplied-empty-map laws are proved. Those inputs are
+explicit generic hypotheses, NOT claimed filled by the actual source cuts
+in this checkpoint. In particular no fixed/free status is inferred from
+port counts, and no full edge-form or incidence isomorphism is asserted.
+
+```text
+Boltzmann/HardSphere/LayerCutCompressionBoundary.lean
+  31410fe1e3d4f8870334b0993d12c69af1af0cb9d8ef3c6303096287e1d86072
+  167 lines / 9425 bytes / imports 4 / public 3 / private 1
+Boltzmann/HardSphere/LayerCutOriginalBondCompression.lean
+  24aec2d3a9eac661a56373ca82059253c87a6b48febd185718e69201b6dc759d
+  194 lines / 10461 bytes / imports 4 / public 2 / private 1
+Boltzmann/Molecule/LayerCutOriginalBondBoundaries.lean
+  ee9d0c9980908331422dc025d30405db8a5fd297e34133404f153f27904f23a1
+  142 lines / 8608 bytes / imports 2 / public 4 / private 0
+Boltzmann/HardSphere/LayerCutCandidateLifespan.lean
+  1d5b357a7141c874a70a63365cd272f1429a4f2f4821a242872333bb0172e61a
+  214 lines / 12281 bytes / imports 2 / public 4 / private 3
+Boltzmann/HardSphere/LayerCutCandidateAtomPortRecovery.lean
+  cebe5cbc4d9061b1858c4d114fb28bad626783576790f1940fe998afb53f7e76
+  130 lines / 6896 bytes / imports 2 / public 8 / private 0
+Boltzmann/HardSphere/LayerCutCandidateLabelsBounds.lean
+  7a603cb68dfe571fd1ebab6fa4390030b0ff58d294e35cb754dccbae2bc37e86
+  70 lines / 3102 bytes / imports 2 / public 2 / private 0
+Boltzmann/HardSphere/LayerCutPortEdgeKernel.lean
+  474d6a5a25e4ef272c3ebcdb9ac29825a1f774adec8a5f82f6705acd80adb3bd
+  112 lines / 6528 bytes / imports 3 / public 4 / private 0
+Boltzmann/HardSphere/LayerCutCandidateEmptyEdges.lean
+  8436d71317697ec3a3ad7c13bfac77fc1d5b94167953a72b64d437a25690758d
+  172 lines / 9801 bytes / imports 3 / public 9 / private 1
+Boltzmann/Molecule/EdgeEquivOfPortKernel.lean
+  a56d74901324fa58464d758f253d6f0413d564fe23555aca733d3f4671efbd1e
+  171 lines / 9312 bytes / imports 2 / public 7 / private 2
+```
+
+Nine sources: 1372 lines / 76414 bytes / 24 imports / 43 explicit public /
+8 private declarations. Verified predecessor: `e9af9f124718c35a5350afb183124107a4579a51`.
+
+All nine normalized production sources, the umbrella and public audit pass
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+All 43 explicit public declarations occur exactly once, in source order,
+in both `scripts/AxiomAudit.lean` and `blueprint/lean_decls`. Every new
+umbrella import occurs once; all eight private helpers are excluded.
+Complete independent semantic and normalized-copy audits cover all final
+source bodies, mixed declaration namespaces, carrier maps and dependencies.
+Local elaboration repairs only expose exact physical indices, dependent
+finish matches and explicit predicate arguments; they alter no theorem
+premise, conclusion, field or paper convention.
+
+The staged source preflight `tmp/c235-verify-preflight.log` passes all ten
+gates: 9707 build jobs, 1051 umbrella modules, 1052 trust-scanned Lean files,
+1051-module/2205-edge DAG, 7773 audited declarations, 9926 blueprint
+declarations, English 16 and documentation links 17 files/11 local links.
+Only [propext, Classical.choice, Quot.sound] occur in the public audit.
+Gate 9 skips the absent Examples target; no examples compilation is claimed.
+The required final checkpoint verification is `tmp/c235-verify.log`, run
+on the stable index after all four ledgers are staged. Every gate must pass
+before the local commit. No push is authorized.
+
+OPEN: actual reverse port-edge kernel and full source-derived edge Equiv;
+edge-form preservation including fixed/free status, full port/edge-owner
+and link-END squares and complete candidate/original labeled isomorphism;
+actual class inverse, reverse coverage and class descent for general source
+inputs; arbitrary-source kernels, finite root fibers, unconditional source
+qualifying existence, complete (5.71)/(5.88), singleton summation,
+Proposition 7.2 and Theorem 1. Older and newer Definition-3.20 F predicates
+remain distinct. Exact recovered carrier fields, lifespans and labels do
+not by themselves establish the missing complete isomorphism, nor the
+analytical weights/operators or infinite-sum identities in (5.88).

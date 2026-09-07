@@ -451,13 +451,20 @@ import Boltzmann.HardSphere.InteractionIndicatorsSwapMolecule
 import Boltzmann.HardSphere.InteractionIndicatorsWitnessIndependence
 import Boltzmann.HardSphere.LayerCutAllEmptyEdgeRecovery
 import Boltzmann.HardSphere.LayerCutAllEmptyRecovery
+import Boltzmann.HardSphere.LayerCutCandidateAtomPortRecovery
+import Boltzmann.HardSphere.LayerCutCandidateEmptyEdges
+import Boltzmann.HardSphere.LayerCutCandidateLabelsBounds
+import Boltzmann.HardSphere.LayerCutCandidateLifespan
 import Boltzmann.HardSphere.LayerCutCandidateLinkRecovery
 import Boltzmann.HardSphere.LayerCutCandidateQualification
+import Boltzmann.HardSphere.LayerCutCompressionBoundary
 import Boltzmann.HardSphere.LayerCutCompressionSourceBlocks
 import Boltzmann.HardSphere.LayerCutEmptyOccurrences
 import Boltzmann.HardSphere.LayerCutFQualification
 import Boltzmann.HardSphere.LayerCutOccurrenceFibers
 import Boltzmann.HardSphere.LayerCutOneLayerMolecule
+import Boltzmann.HardSphere.LayerCutOriginalBondCompression
+import Boltzmann.HardSphere.LayerCutPortEdgeKernel
 import Boltzmann.HardSphere.LayerCutPregluingData
 import Boltzmann.HardSphere.LayerCutPushoutRecovery
 import Boltzmann.HardSphere.LayerCutRegularSequence
@@ -880,6 +887,7 @@ import Boltzmann.Molecule.DisjointUnionAtomFreeSummandCSkeleton
 import Boltzmann.Molecule.DisjointUnionAtomFreeSummandLayerClusters
 import Boltzmann.Molecule.DisjointUnionComponents
 import Boltzmann.Molecule.DisjointUnionNaturality
+import Boltzmann.Molecule.EdgeEquivOfPortKernel
 import Boltzmann.Molecule.EdgeOrder
 import Boltzmann.Molecule.EmptyLineMolecule
 import Boltzmann.Molecule.Equation588AdjacentEndNaturality
@@ -931,6 +939,7 @@ import Boltzmann.Molecule.LayerCutLifespanBridges
 import Boltzmann.Molecule.LayerCutMolecule
 import Boltzmann.Molecule.LayerCutNamingExtensions
 import Boltzmann.Molecule.LayerCutOAtomPorts
+import Boltzmann.Molecule.LayerCutOriginalBondBoundaries
 import Boltzmann.Molecule.LayerCutOvAdjacency
 import Boltzmann.Molecule.LayerCutOvConnectivity
 import Boltzmann.Molecule.LayerCutRawArity
