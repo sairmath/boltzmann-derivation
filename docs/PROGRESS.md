@@ -28075,3 +28075,99 @@ Qualification still needs component root incidence from Clause B,
 cluster recollision bounds/forest and the arbitrary-root F predicate;
 do not force the local root set to [s]. Clause D, first-link support,
 coherent sequences and arbitrary-target recovery remain separate.
+
+
+## CYCLE 231 (2026-09-07): actual cut carriers, fibers, graphs and layer ov paths
+
+The locked arXiv:2408.07818v3 PDF remains unchanged at SHA-256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+The complete relevant printed pages 25--32, 40--42 and 57--58 were reread;
+Figures 7 and 11 were visually inspected. Definitions 3.11--3.13 and 3.19--3.20,
+Definition 5.7 and the correspondence following (5.88) supply the source map.
+All bridges concern CYCLE 230's actual temporal cut, not a candidate carrier.
+
+CLOSED: the full occurring-line Equiv and both adjacency iffs; complete
+line-based component and cluster Equivs, including empty lines; the
+cluster-to-component owner square and both complete owner-fiber Equivs;
+C-atom and cluster-C-atom Equivs; O-atom and bottom-port Equivs preserving
+the entire unordered endpoint pair; and the complete auxiliary multigraph
+Iso with forest iff. Counts follow only from the corresponding complete
+fiber equivalences, never from aggregate counts or inhabitedness shortcuts.
+
+The complete original initial-link carrier is preserved exactly at physical
+layer one, with actual endpoint naming and line-incidence iff. The source
+bottom graph has a complete vertex/edge Iso to the actual bottom cut with
+no additional lowest-layer-one assumption: each original link individually
+supplies that equality, and off physical layer one the edge carriers are
+empty. Isolated vertices, loops and parallel link IDs are retained. Forest
+iff and integer circuit-rank equality follow from that complete Iso.
+
+Retained-edge incidence, actual O-serial adjacency and same-layer ov
+connectivity are proved in BOTH directions. The reverse path explicitly
+keeps every intermediate edge layer-supported before pulling it back;
+there is no general ambient-to-layer connectivity converse. Canonical
+ordered skeleton-bond transport itself is not yet part of this checkpoint.
+
+```text
+Boltzmann/Molecule/LayerCutExactLines.lean
+  22c18056c0779477830e6906376ecc35f248ca1d93fd03cffe070354e1cec08d
+  109 lines / 6239 bytes / imports 1 / public 5 / private 0
+Boltzmann/Molecule/LayerCutExactQuotients.lean
+  455e9ac6ddeb27e23de0643d9ed407baccf144974505c45c2d536e21fa64d9d6
+  148 lines / 6806 bytes / imports 1 / public 7 / private 2
+Boltzmann/Molecule/LayerCutExactOwnerFibers.lean
+  1b74cc1bba9f945e68675a89c4ed9b9acac4b3e387864df3d7f4562207c70821
+  120 lines / 6047 bytes / imports 1 / public 8 / private 0
+Boltzmann/Molecule/LayerCutExactCAtoms.lean
+  c0a394b2c8214747145a15a7b005852a22d39eea511fd4b673279aa72e967645
+  147 lines / 7663 bytes / imports 1 / public 8 / private 0
+Boltzmann/Molecule/LayerCutOAtomPorts.lean
+  129fe88d35b8d479e00c46d88ad598d449c6b2aa42b21cd31c7dc627b8baab6d
+  191 lines / 9981 bytes / imports 1 / public 9 / private 0
+Boltzmann/Molecule/LayerCutAuxiliaryGraph.lean
+  c1171d873569640b71f99f9a7c40a1831ee21fd48b1f3431c988a1e0344fb7fd
+  98 lines / 4912 bytes / imports 3 / public 4 / private 0
+Boltzmann/Molecule/LayerCutInitialLinkIncidence.lean
+  3b57e2eefce6565dc631559ed2e5cc17870ec69cd0368c24cf4a80a90c8d856f
+  142 lines / 7671 bytes / imports 2 / public 7 / private 0
+Boltzmann/Molecule/LayerCutInitialLinkGraph.lean
+  7153db899537263bf9d51ab558bb2b5a402eeca503879b7f9fd35bc210b07f7d
+  158 lines / 8752 bytes / imports 3 / public 10 / private 0
+Boltzmann/Molecule/LayerCutOvAdjacency.lean
+  403c2f36a02237fd9287931db3ddfdb4b23db87cc6f899a08b3e5524ed96d03a
+  127 lines / 6958 bytes / imports 1 / public 5 / private 0
+Boltzmann/Molecule/LayerCutOvConnectivity.lean
+  3e35e183b4cc4447d22c1c6264c1c9c765cf919a487182d4996d570d2b4ce03d
+  135 lines / 6933 bytes / imports 1 / public 2 / private 2
+```
+
+Ten sources: 1375 lines / 71962 bytes / 15 imports / 65 explicit public /
+4 private declarations. Verified predecessor: `5ad9155388681814603b4476244237da0b2b843a`.
+
+All ten final sources and the umbrella pass
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`.
+The final public audit is separately checked with those same strict flags.
+All 65 explicit public declarations are registered exactly once, in source
+order, in both `scripts/AxiomAudit.lean` and `blueprint/lean_decls`;
+the four private path helpers are not registered. All ten umbrella imports
+occur once. Complete independent semantic reviews cover the source modules.
+Production files are exact normalized copies of their verified prototypes.
+
+The staged source preflight `tmp/c231-verify-preflight.log` passes all ten
+gates: 9670 build jobs, 1014 umbrella modules, 1015 trust-scanned Lean files,
+1014-module/2115-edge DAG, 7554 audited declarations, 9707 blueprint
+declarations, English 16 and documentation links 17 files/11 local links.
+Only [propext, Classical.choice, Quot.sound] occur in the public audit.
+Gate 9 skips the absent Examples target; no examples compilation is claimed.
+The required final checkpoint verification is `tmp/c231-verify.log`, run
+on the stable index after all four ledgers are staged. Every gate must pass
+before committing locally. No push is authorized.
+
+OPEN: actual ordered C-skeleton bonds and per-cluster recollision transport;
+full Definition-5.7 arbitrary-root F qualification; full regular clauses,
+progressing, arbitrary-target reassembly, reverse coverage and class descent;
+arbitrary-source kernels, finite root fibers, unconditional qualifying
+existence, complete (5.71)/(5.88), singleton summation, Proposition 7.2 and
+Theorem 1. Newer source-exact F and older F remain distinct; this checkpoint
+does not prove a general bridge between them. No analytical factor, measure,
+normalization, indicator, quantifier or conclusion has been changed.
