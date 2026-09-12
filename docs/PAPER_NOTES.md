@@ -228,3 +228,20 @@ of totalMass being finite therefore implies actual mixed Duhamel
 integrability and the conditional mass identities. This scalar condition
 has not been inferred from initial normalization; no spatial integration
 of a velocity-only bound or circular mass argument is used.
+
+## C249: the initial-forest factor and localized mass prerequisites
+
+The existing full-support forest on fixed H0 injects into an actual parent
+function; exact pair recovery gives the bound |H0|^|H0|. Choosing H0 inside
+a supplied finite label set P at fixed size s0 and then its literal forest
+has at most choose(|P|,s0)*s0^s0 choices. This is exactly the initial H0/L
+factor of Proposition 7.2 part 4, not its other molecule factors.
+
+Exact weighted collision exchange followed by faster-speed Gaussian
+absorption controls exponential-velocity-weighted gain by the actual
+spatial density. A polynomial spatial weight with dimension-plus-one
+decay is genuinely integrable, tends to one as its scale vanishes, and
+obeys a proved exponential translation bound. Finite spatially weighted
+mass follows from the essential Gaussian estimate. None of these results
+alone supplies the solution's Volterra inequality or unweighted mass
+propagation. The auxiliary weight is not a replacement for the Bol norm.

@@ -27,6 +27,7 @@ import Boltzmann.Estimates.CollisionGaussianAE
 import Boltzmann.Estimates.CollisionMassBound
 import Boltzmann.Estimates.CollisionVelocityCancellation
 import Boltzmann.Estimates.ExcludedOverlap
+import Boltzmann.Estimates.ExponentialGaussianMoment
 import Boltzmann.Estimates.FinalTimeCommonContextBridge
 import Boltzmann.Estimates.FinalTimeRepresentationBridge
 import Boltzmann.Estimates.GaussianCollisionMajorant
@@ -141,8 +142,11 @@ import Boltzmann.Estimates.Proposition518Equation582FixedCardinalityActivityTail
 import Boltzmann.Estimates.Proposition518InitialCapLog
 import Boltzmann.Estimates.Proposition518InitialCapRange
 import Boltzmann.Estimates.Proposition518InitialCloseUnionSpatialDensity
+import Boltzmann.Estimates.SpatialMassWeight
+import Boltzmann.Estimates.SpatialWeightedMass
 import Boltzmann.Estimates.TensorDifference
 import Boltzmann.Estimates.TwoParticle
+import Boltzmann.Estimates.WeightedGainMass
 import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
 import Boltzmann.HardSphere.ClusterBondGraphComparison
@@ -191,6 +195,8 @@ import Boltzmann.HardSphere.Definition57OrderPreservingLabelPostcomposition
 import Boltzmann.HardSphere.Definition57PostcomposeLabelsCarrierInvariance
 import Boltzmann.HardSphere.Definition57PostcomposeLabelsRetainedClassAction
 import Boltzmann.HardSphere.Equation571CanonicalInitialForest
+import Boltzmann.HardSphere.Equation571InitialForestChoiceCount
+import Boltzmann.HardSphere.Equation571InitialForestCount
 import Boltzmann.HardSphere.Equation571InitialForestNaturality
 import Boltzmann.HardSphere.Equation571InitialForestUniqueness
 import Boltzmann.HardSphere.Equation587ExactRegularRepresentativeSequence
