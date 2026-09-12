@@ -1,0 +1,271 @@
+# Parallel work split: Codex and Fable
+
+Date: 2026-09-12.
+
+This document assigns work; creating it does not start a proof run, create a
+scheduled task, or resume the paused heartbeat. Each worker starts only when
+the user directs that worker to execute its track. There is no active deadline
+or recurring-run authorization inherited from the September 7 session.
+
+Execution update, 2026-09-12: the user subsequently authorized Codex to start
+Track A and run its existing heartbeat every ten minutes. That authorization
+supersedes the earlier pause and expired September 7 deadline. It does not
+start Fable, expand Codex into Track B, or authorize pushing commits. The
+baseline descriptions below record the state when this plan was created;
+consult the latest verified checkpoint and ledgers for subsequent results.
+
+## 1. Baseline and authoritative inputs
+
+Repository: /Users/alan/Documents/lean/Boltzmann/boltzmann
+
+Verified committed baseline:
+af54cfa9785d76217f7cc8901bffca8fff8ca3a5 (CYCLE 237).
+
+The main checkout is NOT clean. CYCLE 238 has nine staged new Lean modules,
+staged umbrella/registry changes, and four modified English ledgers.
+The previous source checks and ten-gate preflight passed, but the ledger
+verification placeholder and final checkpoint/commit were not completed.
+Later C239/C241 files are ignored prototypes with mixed verification status.
+Do not stage, discard, overwrite, or commit another worker's changes.
+
+Read before proof work:
+
+- /Users/alan/Documents/lean/Boltzmann/PLAN.md, especially the fidelity
+  contract and verification policy;
+- docs/CC_HANDOFF.md, current frontier and binding Sections 2 and 10;
+- the latest relevant entries of docs/PROGRESS.md and source files;
+- the COMPLETE relevant context of the locked paper, not isolated equations.
+
+Locked paper: /Users/alan/Documents/lean/Boltzmann/paper/2408.07818v3.pdf
+SHA-256: 61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+
+Historical comments are not sufficient evidence of a current gap. Search
+actual declarations before assigning or repeating a proof.
+
+## 2. Division and common interface
+
+| Track | Owner | Main objective | Initial independent deliverable |
+| --- | --- | --- | --- |
+| A | Codex | Section 5 exact construction, admissible source domain, quotient/summation correspondence toward (5.88) and Proposition 3.25 | Safely checkpoint C238, then finish and audit the fixed-end recovery obstruction |
+| B | Fable | Corrected regular-F size/counting, toward Proposition 7.2 and fixed-root finiteness | A parameter-only bound on ALL raw particle lines from ExactIsFRepresentative |
+
+Both tracks use the existing, unchanged corrected
+MoleculeData.ExactIsFRepresentative and literal-root carrier
+ExactDefinition320FRootFiber parameters H. Never identify these with the
+legacy IsFRepresentative carrier without an explicit valid bridge.
+
+Track B's first deliverable imports only already committed foundations and
+does not wait for C238 or Track A. Track A does not assume that Track B has
+proved finite fibers. The tracks meet when exact source-class correspondence
+and proved finite-carrier/counting results can be used together. Neither
+deliverable alone is the weighted equation (5.88).
+
+## 3. Track A: Codex
+
+### A0. Preserve and checkpoint the inherited C238 result
+
+Reinspect all dirty paths and verification logs. Complete the exact
+registration/freeze/English-ledger reconciliation and final verification
+before a local checkpoint. No unrelated changes enter this commit.
+
+### A1. Finish the concrete fixed-end route
+
+Audit and finish the existing ignored prototypes:
+
+- ScratchC239SingleCollisionFixedEnd.lean
+- ScratchC239FixedEndExactSequence.lean
+- ScratchC239FixedEndLiteralForest.lean
+- ScratchC241AllRootSequenceInheritedKernel.lean
+- ScratchC241CandidateLayerCutFixedEndLoss.lean
+- ScratchC241FixedEndQualifiedCounterexample.lean
+- ScratchC241FixedEndConcreteParameters.lean
+- ScratchC241CandidateLayerCutIsoCriterion.lean
+
+Some already passed strict compilation; the final qualification, explicit
+parameter window, and unrestricted isomorphism criterion did not all pass.
+Read their actual final files/logs rather than assuming completion.
+
+Target: source-derived candidate qualification and an actual consumed-fixed
+witness; then establish the precise obstruction to ordinary-cut recovery.
+Keep the all-map RawIso exclusion separate from the earlier prescribed-map
+result. Construct numerical witnesses if claiming the relevant parameter
+window is inhabited. Fixed-scale witnesses do not establish the paper's
+unspecified qualitative parameter hierarchy.
+
+### A2. Resolve the exact source-class recovery boundary
+
+Transport qualification and literal root sets before forming piece classes.
+Determine what the current construction actually proves on the full source
+domain, and what additional retained data or exact alternative construction
+is required for quotient correspondence.
+
+If ordinary cutting fails as an inverse, do not silently add fullness,
+discard fixed ends, change Definition 5.11, or call this a refutation of the
+weighted paper identity. Reread the full locked-paper context and record the
+precise implementation obstruction.
+
+### A3. Work toward the actual weighted decomposition
+
+After the structural domain is explicit, address representative independence,
+the exact quotient/reindexing, associated operators, signs, normalizations,
+and sums required by (5.88). Integrate only proved corrected-carrier counting
+results from Track B. Keep complete (5.71), Proposition 3.25 and Theorem 1
+open until their actual remaining premises have been discharged.
+
+Codex owns Equation588*, LayerCut*, the existing C239/C241 prototypes, and
+integration into shared registries and progress documents.
+
+## 4. Track B: Fable
+
+### B1. First acceptance gate: corrected-F ALL-line bound
+
+Prove the following target, with its final Lean signature elaborated against
+the existing definitions:
+
+```lean
+(parameters : MoleculeData.Definition320Parameters)
+(M : LabeledMolecule)
+(hF : MoleculeData.ExactIsFRepresentative parameters M)
+:
+M.data.incidence.lineCount <=
+  sum k in Finset.Icc 1 parameters.ell,
+    parameters.particleCap k * parameters.clusterCap k ^ 2
+```
+
+The displayed sum is mathematical pseudocode, not a frozen Lean declaration.
+
+Acceptance requires NO extra covering, uniqueness, every-line-has-a-C-atom,
+cardinality-bound, rank-bound, enumeration, or finiteness hypothesis.
+The bound must depend only on the displayed parameters and the actual
+corrected F predicate, not on a new desired-bound record.
+
+Suggested proof spine:
+
+1. Relate actual bond-based LinesConnectedVia to exact line-component
+   connectivity. Use the FIRST conjunct of Definition320ClauseBAt to show
+   every complete exact component meets a crossing line.
+2. Use distinct component ownership to bound the number of exact components
+   by the number of actual crossing lines.
+3. Use the exact cluster/component partitions, including C-empty clusters
+   and atom-free components, to bound each component's particle lines by
+   clusterCap squared.
+4. Apply the literal Clause-A crossing cap to get the whole-layer bound.
+5. Use the ALREADY PROVED all-line lifespan aggregation and explicitly
+   bridge the dependent physical-layer index to Finset.Icc 1 parameters.ell.
+
+Useful committed sources:
+
+- Boltzmann/Molecule/ExactDefinition320.lean:
+  exactLayerClusterToComponent, biUnion_exactLayerClusterLines_eq,
+  existsUnique_exactLayerComponentOfLine, exactLayerClustersInComponent,
+  ExactDefinition320ClauseAAt, ExactIsFRepresentative;
+- Boltzmann/Molecule/Definition320.lean: Definition320ClauseBAt;
+- Boltzmann/Molecule/Connections.lean: LinesConnectedVia;
+- Boltzmann/Molecule/AllParticleLineLifespanCoverage.lean:
+  lineCount_le_sum_card_linesOccurringAt_of_allParticleLines;
+- Boltzmann/Molecule/Definition320SizeBound.lean: legacy arithmetic helpers,
+  NOT a corrected-carrier size theorem.
+
+This closes a real counting dependency. It is not full Proposition 7.2.
+Review complete paper pages 25--32, 62--64, and the relevant all-line
+occurrence context on pages 96--98 and Table 3 before freezing paper scope.
+
+### B2. Next gates after B1
+
+Continue within new Track-B files, without changing common definitions:
+
+1. Derive corrected per-layer C/O-atom and remaining raw-carrier bounds.
+   Reuse the existing Definition-5.7 collision machinery and, where useful,
+   committed actual-cut qualification/transport rather than repeating it.
+2. Construct a finite encoding up to the correct labeled-molecule
+   equivalence at a FIXED literal root set H. Prove the exact coverage or
+   equivalence needed to derive finiteness of ExactDefinition320FRootFiber.
+3. Build the genuine finite enumeration of the corrected root fibers.
+   Only then supply Proposition325SourceExactFRootFiberEnumerations.
+4. Develop the sharper tree/forest/recollision/layer/logarithmic estimates
+   needed for the LITERAL full Proposition 7.2, with its source-reviewed
+   scope and quantifiers. Do not label a coarse finite-code bound as that
+   proposition.
+
+Avoid duplicate work:
+
+- HardSphere/ClusterBondGraphComparison.lean already proves
+  definition57ExactClusterRecollisionNumber_eq_componentSubgraph_circuitRank,
+  componentSubgraph_circuitRank_le_of_definition57ExactEveryClusterWithinBounds,
+  and card_cAtom_le_of_definition57ExactEveryClusterWithinBounds.
+  The opening comments of LineCollisionGraph.lean are partly historical.
+- AllParticleLineLifespanCoverage already handles complete raw-line coverage.
+- PlaneTreeCounting.card_le_pow bounds a supplied finite family of plane
+  trees; it does not by itself enumerate molecules or prove Proposition 7.2.
+- A single-layer fixed-count Definition-5.11 error theorem is not the
+  corrected multi-layer regular-F fixed-root finiteness theorem.
+
+## 5. Concurrency and ownership
+
+Default: one shared checkout, one integration owner (Codex).
+
+Fable develops in ignored root-level ScratchFableP72*.lean files and writes
+its handoff to tmp/FABLE_P72_HANDOFF.md. Its first production destination is
+Boltzmann/Molecule/ExactDefinition320SizeBound.lean; this is a proposed new
+file, not permission to overwrite a preexisting file found on startup.
+Agree names for subsequent production modules in the handoff before promotion.
+
+Fable may compile its own uniquely named scratch modules directly and write
+their oleans under .lake/build/lib/lean with the SAME unique module names.
+It must not run an umbrella-generating command, a shared full lake build,
+dependency updates, git add/commit, or shared verification gates while
+Codex is integrating. This avoids changing the shared staged checkpoint.
+Codex promotes reviewed, strictly verified files, runs all gates, and
+commits locally. Neither worker pushes.
+
+Do not edit the other track's files or the shared authoritative definitions.
+Report a needed shared change explicitly, with its reason and exact target.
+Do not kill or interrupt the other worker's compiler processes.
+
+A separate worktree is an optional alternative only after confirming its
+location and baseline. Do not create a new worktree or copy dependency caches
+merely because this planning document exists.
+
+## 6. Verification and handoff contract
+
+Every completed source must pass:
+
+```sh
+lake env lean --trust=0 -DwarningAsError=true -DautoImplicit=false FILE.lean
+```
+
+No sorry, admit, project axioms, unsafe, native_decide, partial, or
+implemented_by, including scratch proofs. Preserve loops, parallel edges,
+empty ends, ALL lines, literal labels and parameter dependencies.
+Implementation representations require explicit equivalence bridges.
+Never infer pointwise or termwise identities from aggregate equalities.
+
+Each handoff contains:
+
+- exact file names and SHA-256 values;
+- public declaration names in source order and private-declaration count;
+- full theorem hypotheses/conclusions and the previous premise actually removed;
+- locked-paper mapping and explicit remaining gaps;
+- exact compilation commands, exit status and log paths;
+- direct imports and required promotion/import renamings.
+
+All project files and handoffs are English. User-facing updates may be Chinese.
+Codex handles exact public registration in scripts/AxiomAudit.lean and
+blueprint/lean_decls, generated imports, the four English ledgers, and the
+ten-gate project verification before each integrated local checkpoint.
+A successful B1 handoff is a closed subtask, not authorization to claim
+finite fibers, full Proposition 7.2, the main estimates, or Theorem 1.
+
+## 7. Short prompt to give Fable
+
+Read this entire file and the authoritative project instructions it names.
+Execute only Track B, starting with B1. Do not resume Codex's heartbeat,
+touch the inherited C238 changes, or edit Track A/shared integration files.
+Use the uniquely named ignored ScratchFableP72 modules in the shared checkout.
+Deliver the source-only strict-verified B1 result and the English handoff at
+tmp/FABLE_P72_HANDOFF.md. If B1 closes, continue the independent B2 gates
+with the same ownership rules, reporting which paper obligations are
+actually discharged. Do not replace a missing theorem by a named hypothesis,
+weaken the paper, assume fixed-root finiteness, or reprove already available
+bridges. Stop if the user asks; no scheduled or indefinite background run is
+created by this prompt.
