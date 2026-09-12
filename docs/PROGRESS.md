@@ -30694,3 +30694,97 @@ tmp/codex-c253-umbrella-strict-after-build.log.
 Only the four English ledger verification paragraphs are actualized after
 the full gate; source, registry, generated-import and dependency bytes
 remain unchanged from the verified index.
+
+## CYCLE 254 - Actual dyadic coverage and one-density collision localization
+
+Date: 2026-09-12. Clean verified predecessor:
+404d685bbc16aafa9551a9d609fe690d6a44e870 (C253).
+The former fixed-shell premise is now discharged by an actual dyadic
+cover, and the kernel/displacement/local-cell chain is composed into a
+pointwise one-density estimate. Separate exact gain/loss weight
+factorizations supply the literal algebra of (A.7).
+
+Source audit:
+Complete locked-paper pages 188--189 were reread for (A.7)--(A.10) and the
+actual low dyadic shell; pages 6--7 give the actual collision rule (1.14).
+The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The incoming positive-part kernel, full unit normal, literal spatial
+shift and original Euclidean unit-ball Bol norm are unchanged.
+
+Closed actual dependencies:
+
+1. DyadicDisplacementShell chooses the LEAST n with a <= 2^n. It proves
+   genuine coverage and retains the explicit low branch n = 0; otherwise
+   2^n <= 2*a. This includes zero displacement and a = 1, and the scalar
+   statement even holds for every real a. The positive-gap incoming
+   consumer uses the actual r*max(norm(v),norm(v1)) and derives both
+   characteristic displacement bounds. No shell existence is assumed.
+2. BolCollisionLocalization now selects that actual shell. The full
+   kernel times exp(-c*r*energy), multiplied by bolIntegrand at the
+   actual point (x-r*v,u), is bounded by
+   ofReal((2/sqrt(c*r))*exp(c/(8*T))) times the Gaussian-weighted sum
+   of actual neighboring local suprema, at radius 2^n+2.
+   The outgoing velocity u is arbitrary and stays distinct from v.
+   The low shell uses the K = 0 tail; exp(theta) cancels its n = 0
+   Gaussian exactly. Other shells use the proved fixed-shell estimate.
+   Only the explicit Euclidean cover, positive c, 0 < r <= T and the
+   actual initial-cell membership are required. No density bound A,
+   finite Bol norm, continuity or desired product estimate is assumed.
+3. CollisionWeightFactorization proves the gain and loss identities
+   SEPARATELY. The gain uses actual postCollision_energy; the loss keeps
+   the incoming pair. Both factor into the partner Gaussian
+   exp(-betaTime*norm(v1)^2), the difference Gaussian
+   exp((betaTime-betaEarlier)*incomingEnergy), the SAME incoming positive
+   kernel, and the two original weighted densities at the same position.
+   The ENNReal semiring identities retain infinite density values. They
+   use no division, real totalization, measurability or finite certificate
+   and are not termwise claims inferred from an aggregate identity.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/DyadicDisplacementShell.lean | 70 | 2935 | 2 | 2 | 0 | 8d36dc866e284a5ed07cde2f84e0663445222d526add08cca41c4d4044c66499 |
+| Boltzmann/Estimates/BolCollisionLocalization.lean | 120 | 5905 | 3 | 1 | 1 | 40b337108154a0ff94efdc25a7973ec2dbea81c8d23d71e4dde33d61de90ed00 |
+| Boltzmann/Estimates/CollisionWeightFactorization.lean | 94 | 4310 | 2 | 2 | 1 | 07e1110d6a2df63fba95b2cf25f4c6539c3d21a3b21803bd9c084151dbc7c8e8 |
+
+Three modules: 284 lines / 13150 bytes / 7 imports / 5 explicit public
+theorems / 2 private theorems. Both registries append exactly these five
+FQNs once in source order. Only the localization module's three scratch
+imports change on promotion (27 bytes); the other two sources are
+byte-identical to frozen scratches. Definitions, targets, dependencies
+and verification policy are unchanged.
+
+Remaining exact frontier:
+The full collision-product and time-integrated density majorants are
+not supplied by a one-density estimate. Independent C255 scratch work
+derives both INDIVIDUAL weighted-factor bounds from the essential bound
+at the correct same-position AE level, and separately exposes the actual
+gain/loss localization consumer with its single partner-bound premise.
+No factor is inferred from an aggregate product bound. No AE estimate is
+silently promoted to an ordinary pointwise Bol supremum. Actual Bol-norm
+time measurability, preliminary finite bound, (A.5), its gradient part,
+the general solution-class bridge, physical contexts, full Propositions
+3.25, 7.2 and 6.1--6.3, weighted (5.88) and convergence remain open.
+The exact unit-ball cover holds iff d <= 4; a source-faithful route above
+that dimension remains open. Fable's original files and the existing
+heartbeat are unchanged.
+
+Verification:
+All three production sources and the AFTER-build umbrella passed fresh
+trust=0, warningAsError=true and autoImplicit=false compilation (exit 0,
+empty strict logs). The stable-index ten-gate run passed all ten gates:
+9803 build jobs, 1147 modules, 1148 trust-audited Lean files, 2414 internal
+import edges, 8315 fully audited public declarations using only propext,
+Classical.choice and Quot.sound, and 10468 checked blueprint declarations.
+The English check passed 18 files; documentation links passed 20 files
+and 11 local links. Gate 9 explicitly skipped the absent Examples.lean
+target; it did not claim to compile examples. Gate 5 performed the fresh
+full trust-zero public audit, not a reduced or duplicate audit.
+Evidence: tmp/codex-c254-verify.log and the three production strict logs,
+plus tmp/codex-c254-umbrella-strict-after-build.log.
+Only these four verification-ledger blocks are actualized after the
+stable-index run; no Lean source, registry or dependency input changes.
+Fresh English, documentation-link and whitespace checks and an independent
+final staged-snapshot review precede the local checkpoint. No push.

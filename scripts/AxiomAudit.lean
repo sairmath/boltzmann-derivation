@@ -8712,3 +8712,8 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Main.theoremOneDecreasingWeight_essSup
 #print axioms Boltzmann.Main.theoremOneDecreasingWeight_initial_joint_bound
 #print axioms Boltzmann.Main.theoremOneDecreasingWeight_collisionKernel_bound
+#print axioms Boltzmann.Kinetic.exists_dyadic_upper_shell
+#print axioms Boltzmann.Kinetic.exists_incoming_dyadic_displacement_shell
+#print axioms Boltzmann.Estimates.collisionKernel_mul_bolIntegrand_characteristic_shift_le_dyadic
+#print axioms Boltzmann.Kinetic.maxwellianWeight_mul_collisionGainIntegrand_eq
+#print axioms Boltzmann.Kinetic.maxwellianWeight_mul_collisionLossIntegrand_eq

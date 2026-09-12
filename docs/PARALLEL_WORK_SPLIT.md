@@ -421,3 +421,15 @@ and time-norm regularity seams remain explicit, alongside the proved
 d <= 4 cover boundary. Fable's B2.4 route and original files remain separate.
 Codex alone integrates, verifies and commits; no worker pushes and the
 existing heartbeat is unchanged.
+
+## C254 execution update
+
+Codex integrates actual dyadic coverage, the derived one-density kernel
+localization and separate exact Gaussian gain/loss factorizations. C255
+workers independently prove same-position individual weighted-factor AE
+bounds and the actual collision-product consumer with its explicit single
+partner-bound input. They must not extract factors from a product estimate
+or insert AE bounds under an ordinary pointwise supremum. The actual
+Bol-norm evolution and high-dimensional source-route seams remain open.
+Fable's B2.4 route and original files remain separate; Codex alone
+integrates, verifies and commits, with no push or heartbeat change.
