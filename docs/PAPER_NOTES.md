@@ -152,3 +152,41 @@ map on the velocity PAIR. An independent two-position AE event cannot be
 restricted to the spatial diagonal. No AE result may be promoted to every
 characteristic or a common exceptional set for all times without a separate
 argument. Full (A.6) under the existing hypothesis package remains open.
+
+## C246: AE collision control and the actual signed Duhamel consequence
+
+The source (1.16) bound is first disintegrated into a good-position set and
+velocity-AE estimates. Both factors are evaluated at this SAME position.
+The ordered velocity-pair event is pulled back by the fixed-normal collision
+map, and the exact energy identity preserves the Gaussian product. The
+good-position set precedes the universal normal quantifier. The later
+normal/velocity-pair AE exchange explicitly proves the comparison set
+measurable; reverse Fubini from position/velocity AE to phase AE also supplies
+its measurable set. Neither step restricts two spatial coordinates to a
+diagonal or intersects uncountably many exceptional sets.
+
+The majorant retains the actual positive kernel and unnormalized full-sphere
+integral. Its value is finite for positive b, measurable for arbitrary b,
+and independent of density, position and time. Actual nonnegative gain and
+loss bounded by this same M have absolute difference at most M.toReal, not
+twice M.toReal. The existing global finite-certificate family is retained
+only where the real collision operator must be named; the preceding AE
+finiteness result does not silently supply it at exceptional points.
+
+For the repaired finite interval-classical interpretation of (1.13), those
+global-in-phase certificates are already available at each admitted time.
+The interval operator forms the actual Q only on Icc 0 T and is zero
+otherwise. Joint measurability, fixed-time transport measure preservation
+and Fubini give an AE characteristic bound by a constant velocity majorant.
+On volume.restrict(uIoc 0 t), that real constant is integrable. Thus the
+time-integrability premise of the existing characteristic FTC is genuinely
+discharged for AE phase point. Its signed-integral representation gives
+the literal (A.6) formula at every permitted target time, with no new
+analytical hypothesis beyond the existing finite wrapper and (1.16).
+
+This closes the AE route left open in C243--C245. It does not give every-point
+IntervalMildBoltzmannSolution, a time-uniform exceptional phase set, the
+general solution-class equivalence or the Bol-norm/gradient bound (A.5).
+The paper's b = 2*beta coefficient, backward position x-(t-s)*v, all density
+values, the positive kernel and the nested time/velocity/full-sphere order
+are retained exactly.

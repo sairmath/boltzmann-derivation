@@ -29839,3 +29839,122 @@ Independent source, exact registry, metric, hash and semantic reviews passed.
 Final actualization changes English documentation only. Source, registries,
 generated imports and dependency locks remain unchanged after verification;
 documentation checks are rerun on the final intended index.
+
+## CYCLE 246: essential-bound collision estimates and AE signed Duhamel
+
+Date: 2026-09-12. Clean verified predecessor:
+35e51578a77453489c319f99b918443f355718a6 (C245).
+This work continued directly while the existing ten-minute heartbeat was
+retained unchanged; no new automation or durable goal was created.
+
+Source audit:
+The same run reread complete locked-paper pages 5--7 and 188--189, with
+page 6 visually inspected. SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The exact source context is (1.13)--(1.16) and the full Proposition A.1
+proof, especially (A.6)--(A.10). These implementation lemmas preserve the
+positive collision kernel, full unnormalized sphere and original velocity/
+normal/time integration order. They do not prove the Bol-norm estimate (A.5).
+
+Dependency removal:
+
+1. AEPairedGaussian first disintegrates ONE phase-space Gaussian bound
+   into AE good positions and AE velocities. At each good position it lifts
+   that SAME velocity bound to both coordinates of the ordered velocity pair,
+   then pulls the pair event through the fixed-normal measure-preserving
+   collision map. Energy conservation preserves the full Gaussian product.
+   The final quantifier order is AE position, EVERY normal, AE velocity pair;
+   the good-position set is selected before the normal. No independent
+   position coordinates are identified and no uncountable intersection is
+   taken. These implications need neither density measurability nor sign
+   hypotheses, since only product-AE to iterated-AE is used here.
+2. GaussianCollisionMajorant defines the explicit velocity-only value
+   (ofReal A squared * ofReal(exp(-b*norm(v)^2))) times the actual iterated
+   collision-kernel/partner-Gaussian integral. C245 proves its finiteness
+   for b>0; genuine joint measurability and two parameter integrals prove
+   measurability for arbitrary A,b. No desired finiteness/measurability is
+   assumed. It depends on no spatial position, time, or density.
+3. CollisionGaussianAE uses density measurability to prove the outgoing
+   comparison set measurable, then exchanges normal-AE and velocity-pair-AE
+   and splits the pair. Integrating with the actual kernel in the original
+   partner-velocity then full-sphere order bounds both actual gain and loss.
+   Reverse Fubini to phase-AE ALSO supplies its measurable comparison set,
+   using C245 collision measurability and the new majorant. Positive b then
+   gives CollisionIntegralsFinite for AE phase point, without assuming that
+   desired conclusion. The real-operator API retains the existing EVERY-
+   PHASE-POINT finite-certificate family needed to name that operator; the
+   preceding AE finiteness theorem does not discharge it at exceptional
+   points. Nonnegative gain and loss, both bounded by M, give abs(Q) <= M.toReal
+   with factor ONE. The finite majorant makes toReal monotonicity lossless.
+4. IntervalDuhamelAE applies these estimates to the existing finite interval-
+   classical wrapper. The actual intervalCollisionOperator is extended by
+   zero before it forms any outside-time physical collision value; its joint
+   measurability follows from C245 on the literal closed-time subtype.
+   Measurable characteristic shears, per-time phase-AE estimates and
+   measurable-set Fubini give AE phase point / AE ambient integration time
+   bounds for every FIXED target time. The velocity-only real majorant is
+   constant along that characteristic. Constant integrability on the exact
+   finite restriction volume.restrict(uIoc 0 t) proves IntervalIntegrable.
+   The existing FTC and C242 signed-integral bridge then prove the actual
+   Duhamel and literal signed (A.6) formulas at every permitted target time
+   for AE phase point, with NO separate time-integrability assumption.
+   Inputs are only the existing finite wrapper, b>0 and its per-time essential
+   Maxwellian bound. The paper specializes b at 2*beta. The arbitrary-t
+   integrability theorem concerns the zero extension; physical identities
+   retain t in Icc 0 T, including the singleton endpoint.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/AEPairedGaussian.lean | 128 | 6492 | 2 | 4 | 0 | 7b5827e970c41d0696f2b2a7cd68ace5e9f28a6e3dff8b6002cc92728bd43c76 |
+| Boltzmann/Estimates/GaussianCollisionMajorant.lean | 78 | 3514 | 1 | 3 | 0 | 66da950fd0dc50bb7a801917817f73f18e78e379025892cad27845efcd91d31b |
+| Boltzmann/Estimates/CollisionGaussianAE.lean | 210 | 11117 | 3 | 5 | 0 | 65bba27f7e0255e22fe636983185cc0104fc5c5d8c5605a299e652e2a0703acc |
+| Boltzmann/Estimates/IntervalDuhamelAE.lean | 201 | 10788 | 3 | 6 | 0 | 4874d41a3570a56909d74363a6acec508741e3bb42ed4f43f2f479eac131ee76 |
+
+Four modules: 617 lines / 31911 bytes / 9 imports / 18 explicit public
+declarations / no private declarations. Both registries append every FQN
+once in source order. Scratch dependencies are replaced only by their exact
+production modules. All semantic changes are additive implementation proofs;
+no existing paper definition, carrier, normalization, lock or audit is changed.
+The original Fable deliverables and handoff remain untouched.
+
+Remaining exact frontier:
+The AE collision estimate and AE Duhamel time-integrability obligations for
+the repaired finite interval-classical wrapper are now proved. Do not keep
+listing them as unproved. Their exceptional phase set may depend on target
+time; they do NOT inhabit the every-point IntervalMildBoltzmannSolution and
+do NOT establish equivalence with the paper's unspecified general solution
+notion. Uniform-basepoint upgrades, Bol-norm/gradient propagation (A.5),
+mass/convergence consumers and the general solution-class bridge remain
+separate dependencies. T-1 is still not frozen or proved.
+
+C244's complete local marked-data recovery and explicit inherited-label
+kernel remain unchanged. Global representative-independent admissible
+source/mark transport, summation correspondence, physical support and
+weighted (5.88), Proposition 3.25, Fable's quantitative B2.4/full Proposition
+7.2, error variants, old/corrected F equivalence and the main estimates
+remain open. The new AE formula is not a completion of these paper programs.
+
+Verification (completed before the local checkpoint):
+All four production sources, the generated umbrella and the complete
+scripts/AxiomAudit.lean passed trust=0, warningAsError=true and
+autoImplicit=false compilation. The stable-index scripts/verify.sh run
+passed all ten gates: 9769 build jobs; 1113 umbrella modules; 1114
+trust-scanned Lean files; a 1113-module/2352-edge internal import DAG;
+8181 axiom-audited declarations using only Classical.choice, Quot.sound
+and propext; 10334 blueprint declarations; 18 English documentation files;
+20 link-audited files and 11 local links. Gate 9 performed the expected
+skip for absent Boltzmann/Examples.lean, not an examples compilation.
+Generated/dependency cleanliness passed.
+Logs: tmp/codex-c246-verify.log, tmp/codex-c246-umbrella-strict.log and
+tmp/codex-c246-axiom-strict.log. All four individual production strict
+logs are empty: tmp/codex-c246-paired-production-strict.log,
+tmp/codex-c246-majorant-production-strict.log,
+tmp/codex-c246-collision-gaussian-ae-production-strict.log and
+tmp/codex-c246-duhamel-ae-production-strict.log. The umbrella log is empty;
+the strict axiom log records all declarations and only permitted axioms.
+Independent source, exact registry, metric, hash and semantic reviews passed.
+Final actualization changes English documentation only. Source, registries,
+generated imports and dependency locks remain unchanged after verification;
+documentation checks are rerun on the final intended index.
