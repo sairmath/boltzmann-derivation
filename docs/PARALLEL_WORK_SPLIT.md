@@ -14,6 +14,16 @@ start Fable, expand Codex into Track B, or authorize pushing commits. The
 baseline descriptions below record the state when this plan was created;
 consult the latest verified checkpoint and ledgers for subsequent results.
 
+Post-C240 execution update: the user resumed proof work and requested an
+optimized heartbeat. The SAME automation is now ACTIVE every ten minutes;
+its prompt follows the latest source state and immediately yields to later
+stop/pause instructions. Codex may also prove bounded analytic and
+representation bridges needed by the repaired Theorem 1 interface. This
+does not transfer Fable's Track B files or permit shared-build races.
+C239 completed the fixed-end witness/criterion; C241 proves actual
+same-output/different-source-class noninjectivity. The baseline prototypes
+and unchecked statuses below are historical, not a new work queue.
+
 ## 1. Baseline and authoritative inputs
 
 Repository: /Users/alan/Documents/lean/Boltzmann/boltzmann
