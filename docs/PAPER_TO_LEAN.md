@@ -14847,3 +14847,162 @@ strict umbrella also exited zero with an empty log. Only the four
 identical Verification suffixes were actualized after gates; fresh
 documentation/whitespace checks and independent final saved-blob QA
 follow before the local checkpoint. No source or registry changed.
+
+## CYCLE 267 - Actual pointwise collision-time integrability and characteristic-continuous representatives
+
+Date: 2026-09-12. Clean verified predecessor:
+89b16909e2d539ac67918c23a3ed2b149e36f38a (C266).
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 remain authoritative.
+The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The literal closed-time carrier, normalization, initial JOINT gradient
+bound, source essential weight 2*beta, actual decreasing weight, closed
+Euclidean lattice cells and EVERY-velocity suprema are unchanged.
+All physical collision maps, positive-part kernel, full unnormalized
+sphere and exact coefficients are retained. No velocity regularity,
+candidate equation or desired propagation inequality is introduced.
+
+Closed actual dependencies:
+
+1. SpatialEssentialTimeLSC proves that spatial essSup preserves
+   parameter lower semicontinuity on a sequential parameter space.
+   Only countably many sequence events are intersected; the measure
+   is arbitrary and no joint measurability premise is needed.
+   Genuine Haar nullity of the unit sphere identifies closed/open
+   spatial cells, including dimension zero. The open moving-cell
+   indicator along true characteristics is lower semicontinuous.
+   The actual finite interval solution therefore gives time lower
+   semicontinuity of the EVERY-velocity spatial-essential cell and
+   lattice expressions, with no evolved spatial/velocity regularity
+   premise and with infinite values and both endpoints retained.
+2. TimeJointDuhamelRepresentative extends the C266 actual candidate
+   by zero only outside Icc. Genuine restriction/complement proofs
+   establish global time/phase measurability. Its physical collision
+   domain is constructed from the already-proved Gaussian candidate,
+   then actual source Duhamel congruence derives time integrability
+   and the real integral identity at EACH target time, phase AE.
+   All normalization, pointwise bounds and spatial regularity are
+   retained. Neither candidate equation nor integrability is assumed.
+3. PointwiseCandidateDuhamel derives actual EVERY-phase-point time
+   integrability from a pointwise Gaussian cap and joint density
+   measurability. Actual gain and loss each lie below the SAME finite
+   majorant; their real difference has that absolute bound. Genuine
+   joint Q and zero-extension measurability precede bounded time L1.
+   A uniform positive weight reserve then gives spatial Lipschitz
+   continuity of the actual weighted collision time integral, with
+   exact coefficient C.toNNReal*K*toNNReal(abs(t)). Both time
+   integrals are proved integrable BEFORE integral subtraction.
+   Arbitrary real targets are permitted only because Q is zero
+   outside the physical interval; no outside dynamics is asserted.
+4. WeightedSpatialEssentialCollision composes the actual fixed-v
+   phase-density collision estimate with true spatial essSup,
+   EVERY-velocity iSup and exact weighted lattice convolution.
+   Its coefficient is finite for positive base decay/time inputs
+   and uniform for 0<=lambda<=1; the precise r^(-1/2), one A,
+   factor two and actual full-sphere mass remain. Genuine ENNReal
+   sum interchange retains infinite cell sums. Physical domain
+   certificates are explicit; no evolved regularity, finite norm
+   or desired temporal evolution inequality is presumed.
+5. CommonVelocitySpatialRepresentative retains the synchronized
+   common-velocity event from the actual joint selector construction:
+   outside ONE measurable null hull, EVERY outer parameter has
+   spatial AE equality; on that SAME hull, every time/position
+   value is zero. Joint measurability and each-time phase equality
+   remain. The stronger common quantifier is proved from the
+   construction, not an uncountable intersection of old conclusions.
+6. WeightedBolPreliminary bounds each literal ordinary cell directly
+   from a genuine pointwise Gaussian cap, cancelling positive weights
+   exactly and permitting every weaker norm weight. The actual
+   auxiliary weighted Bol-cell sum has a quantitative cap and is
+   genuinely finite for lambda>0. This does NOT follow from a
+   phase-essential cap alone, and its preliminary constant need
+   not be uniform as lambda tends to zero.
+7. LipschitzRepresentativeTimeContinuity uses full support and a
+   genuine epsilon argument to upgrade AE sequence convergence
+   of uniformly spatial-Lipschitz functions to EVERY position.
+   Countable sequence-time equality events then give every-position
+   parameter continuity of spatial representatives. No parameter
+   measure or joint measurability is assumed; K=0 and d=0 remain.
+8. ActualPointwiseDuhamelRepresentative discharges all candidate-only
+   inputs of item 3 from UNCHANGED original source assumptions.
+   The exact reserve gamma(s)>=beta+beta/(T+1) is proved on all Icc,
+   including T=0. Positive Gaussian cancellation supplies the
+   pointwise weighted cap, and weight order gives uniform beta
+   decay. The constructed ambient candidate retains EACH-target
+   phase-AE Duhamel equality while gaining EVERY-point time L1 and
+   the exact spatial Lipschitz integral constant. This is not an
+   EVERY-velocity integral identity.
+9. TimeContinuousSpatialRepresentative constructs a candidate with
+   all seven C266 properties AND real time continuity along EVERY
+   characteristic on the actual closed-time subtype. The common
+   null hull supports all-time spatial AE equality outside it and
+   literal all-time zeroing on it. Item 7 and actual original
+   characteristic continuity give all-position continuity of R.
+   Inverse shear cancels exactly; nonnegative clipping justifies
+   the real/ENNReal inverse before continuous variable weighting.
+   No original exceptional value or candidate equation is identified.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/SpatialEssentialTimeLSC.lean | 194 | 9561 | 7 | 4 | 4 | e017bc63b1eee23729449eda4ea3c70cedba780b0a134c2b7fd62f389236fe05 |
+| Boltzmann/Main/TimeJointDuhamelRepresentative.lean | 132 | 6145 | 2 | 1 | 0 | b0a4a732826981d84fd08e03dbfb7ff23327d9db6b68f5c091aad326f12d019e |
+| Boltzmann/Estimates/PointwiseCandidateDuhamel.lean | 216 | 12011 | 2 | 3 | 2 | eb52e050e5043950b97a663c7f66acc46a14036492ff301cb335c48c6c7566b7 |
+| Boltzmann/Estimates/WeightedSpatialEssentialCollision.lean | 128 | 6567 | 3 | 3 | 0 | 30cd2f5b0468e9d4aac9dc50445157d61b70093198fea5ae45ca6b051e2cfde8 |
+| Boltzmann/Estimates/CommonVelocitySpatialRepresentative.lean | 135 | 7273 | 1 | 1 | 0 | 496bb66ea32e008222064cba36a25673405d580d110661f336a64969fb5f75e5 |
+| Boltzmann/Estimates/WeightedBolPreliminary.lean | 81 | 3588 | 2 | 3 | 0 | adabb2eb18698d4ef3f2393a006cf6604d3dda6e85ec7a78d8ae70efb84700cd |
+| Boltzmann/Estimates/LipschitzRepresentativeTimeContinuity.lean | 71 | 3261 | 1 | 2 | 0 | 5ad623fa05d1996b2252d9613e8e76917aed609b8ee3810562a3a50df2c5dcd9 |
+| Boltzmann/Main/ActualPointwiseDuhamelRepresentative.lean | 127 | 7173 | 2 | 1 | 0 | c46bb6ebb5bef262c8a4d72de2ae365f7aa5ca08b1437f85a7fbe7060e65622d |
+| Boltzmann/Main/TimeContinuousSpatialRepresentative.lean | 189 | 9941 | 5 | 1 | 0 | 30074d6f38b1b235fbee968c9f870d0b83632301c2a4c17488656e7ed4cbc467 |
+
+Nine modules: 1273 lines / 65520 bytes / 25 imports / 19 explicit public
+declarations (1 definition and 18 theorems) / 6 private theorems.
+Both registries append precisely these 19 FQNs once in source order.
+Five scratch imports change on promotion (35 added bytes); the other
+six modules are byte-identical to their final frozen scratches.
+All frozen sources passed strict compilation and full public axiom
+audits with the permitted trio. Root reviewed all complete final
+sources; complete independent review precedes the stable-index gates.
+All nine production sources also passed fresh strict compilation.
+
+Remaining exact frontier:
+The original-source candidate in item 8 has actual EVERY-point time
+integrability and EACH-target phase-AE dynamics. The independently
+constructed candidate in item 9 has EVERY-characteristic continuity.
+These are separate existential witnesses: their properties must NOT
+be combined by fiat. The next composition reapplies actual AE Duhamel
+transfer and pointwise analytic estimates to the SAME continuous
+candidate, then handles common events with the exact velocity scope.
+Spatial continuity can upgrade AE position equality at AE velocity,
+not automatically at every velocity.
+Actual original all-velocity spatial-essential time measurability and
+finite candidate auxiliary sums are now proved. The actual SAME-candidate
+ordinary-norm time bridge and uniform weighted Volterra evolution
+still require composition, and full ordinary-norm/actual gradient
+propagation and (A.5) remain open.
+General second-outgoing fixed-incoming null transport beyond d=2
+remains open; a conservative rational normal-change route is being
+tested, not asserted. The literal unit-ball cover still holds iff d<=4.
+General source-class equivalence, physical contexts, weighted (5.88),
+full Propositions 3.25, 7.2 and 6.1--6.3, quantitative rates and main
+convergence remain open. Protected Fable files, the ten-minute heartbeat
+and local-only commit policy are unchanged. No target is weakened.
+
+Verification:
+All nine production sources passed fresh strict compilation with trust
+zero, warnings as errors and autoImplicit false BEFORE the full build,
+with empty logs. The stable-index run passed all ten gates: 9868 build
+jobs, 1212 umbrella modules, 1213 trusted Lean files, 2545 internal
+import edges, 8497 public axiom-audit declarations and 10650 blueprint
+declarations. Only propext, Classical.choice and Quot.sound occur
+in the audit. English checks passed for 18 files; documentation links
+passed for 20 files with 11 local links. Gate 9 reported the expected
+absence of Boltzmann/Examples.lean, not an examples compilation.
+The log ends with All local verification checks passed. The AFTER-build
+strict umbrella also exited zero with an empty log. Only the four
+identical Verification suffixes were actualized after gates; fresh
+documentation/whitespace checks and independent final saved-blob QA
+follow before the local checkpoint. No source or registry changed.
