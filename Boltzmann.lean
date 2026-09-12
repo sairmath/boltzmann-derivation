@@ -296,6 +296,8 @@ import Boltzmann.HardSphere.Equation588TaggedLinePushout
 import Boltzmann.HardSphere.Equation589PieceBirthDecomposition
 import Boltzmann.HardSphere.ExactClusterRecollisionIsomorphism
 import Boltzmann.HardSphere.ExactClusterRestrictionRecollisionBridge
+import Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
+import Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds
 import Boltzmann.HardSphere.ExactDefinition320TEnumeration
 import Boltzmann.HardSphere.ExactDefinition57AtRootClasses
 import Boltzmann.HardSphere.ExactDefinition57Definition320Bridge
@@ -803,9 +805,11 @@ import Boltzmann.HardSphere.TruncatedDomain
 import Boltzmann.HardSphere.TruncatedDynamics
 import Boltzmann.Kinetic.BolNorm
 import Boltzmann.Kinetic.CollisionOperator
+import Boltzmann.Kinetic.CollisionRealIntegral
 import Boltzmann.Kinetic.FreeTransport
 import Boltzmann.Kinetic.IntervalClassicalSolution
 import Boltzmann.Kinetic.IntervalDuhamel
+import Boltzmann.Kinetic.IntervalDuhamelSignedIntegral
 import Boltzmann.Kinetic.Mass
 import Boltzmann.Kinetic.MildSolution
 import Boltzmann.Kinetic.PaperSolution
@@ -935,6 +939,7 @@ import Boltzmann.Molecule.Equation588AdjacentInterfaceNaturality
 import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 import Boltzmann.Molecule.ExactClusterIsomorphism
 import Boltzmann.Molecule.ExactDefinition320
+import Boltzmann.Molecule.ExactDefinition320SizeBound
 import Boltzmann.Molecule.ExactDefinition320TError
 import Boltzmann.Molecule.FiniteEnumerationOfFinite
 import Boltzmann.Molecule.Governing

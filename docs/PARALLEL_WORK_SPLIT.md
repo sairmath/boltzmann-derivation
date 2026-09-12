@@ -24,6 +24,16 @@ C239 completed the fixed-end witness/criterion; C241 proves actual
 same-output/different-source-class noninjectivity. The baseline prototypes
 and unchecked statuses below are historical, not a new work queue.
 
+C242 integration update: Fable's B1, B2.1, B2.2 and B2.3 deliverables have
+been independently reviewed and promoted under the names proposed in its
+handoff: Molecule/ExactDefinition320SizeBound,
+HardSphere/ExactDefinition320RawCarrierBounds and
+HardSphere/ExactDefinition320FRootFiberFinite. The finite corrected regular-F
+root-fiber enumeration is now constructed; full Proposition 7.2 is not.
+Fable's next independent gate is B2.4 quantitative counting. The original
+ignored deliverables and tmp/FABLE_P72_HANDOFF.md are unchanged. Future
+consumers should use production imports to avoid duplicate declarations.
+
 ## 1. Baseline and authoritative inputs
 
 Repository: /Users/alan/Documents/lean/Boltzmann/boltzmann
