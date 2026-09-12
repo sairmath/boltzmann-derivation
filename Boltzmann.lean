@@ -35,8 +35,10 @@ import Boltzmann.Estimates.BolLocalizationMultiplicity
 import Boltzmann.Estimates.BolLocalizationShift
 import Boltzmann.Estimates.BolNormParameterMeasurable
 import Boltzmann.Estimates.BolNormTimeSpatialRegularity
+import Boltzmann.Estimates.BolSpatialEssentialLocalization
 import Boltzmann.Estimates.BolToL1
 import Boltzmann.Estimates.BoundedVolterraGronwall
+import Boltzmann.Estimates.CollisionAECongruence
 import Boltzmann.Estimates.CollisionDisplacementTail
 import Boltzmann.Estimates.CollisionGainFirstFactorLocalization
 import Boltzmann.Estimates.CollisionGaussianAE
@@ -49,6 +51,7 @@ import Boltzmann.Estimates.CollisionSpatialIncrementWeightedBound
 import Boltzmann.Estimates.CollisionTimeGaussianKernel
 import Boltzmann.Estimates.CollisionVelocityCancellation
 import Boltzmann.Estimates.CollisionWeightFactorization
+import Boltzmann.Estimates.DuhamelAECongruence
 import Boltzmann.Estimates.DyadicDisplacementShell
 import Boltzmann.Estimates.DyadicGaussianSummability
 import Boltzmann.Estimates.ExcludedOverlap
@@ -59,6 +62,7 @@ import Boltzmann.Estimates.FixedVelocityCollisionOperatorLocalization
 import Boltzmann.Estimates.FixedVelocityGainGaussianTwo
 import Boltzmann.Estimates.FixedVelocityGainLocalization
 import Boltzmann.Estimates.FixedVelocityLossLocalization
+import Boltzmann.Estimates.FixedVelocitySpatialEssentialGain
 import Boltzmann.Estimates.FreeTransportBolNorm
 import Boltzmann.Estimates.FreeTransportGaussianShell
 import Boltzmann.Estimates.GaussianCollisionMajorant
@@ -957,6 +961,7 @@ import Boltzmann.Main.Proposition518InitialCloseUnion
 import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
 import Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
 import Boltzmann.Main.Proposition518RepresentationNeutralZeroTimeBridge
+import Boltzmann.Main.SpatialLipschitzRepresentative
 import Boltzmann.Main.SpatialTranslationEssSup
 import Boltzmann.Main.SpatialTranslationPropagation
 import Boltzmann.Main.SpatialTranslationTimeKernel
