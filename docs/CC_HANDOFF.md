@@ -7,28 +7,28 @@ audit trail.
 
 ## Current operational frontier (2026-09-12)
 
-The current integration is CYCLE 262 below, following clean verified C261
-at 56d9f18. Eight independently reviewed modules now supply the actual
-phase-essential weighted collision-difference estimate, its finite
-inverse-square-root coefficient, actual time measurability and singular
-time-product integrability, and the translated Duhamel identity with
-both original time integrabilities derived before subtraction. C261
-already supplies the genuine initial Lipschitz increment bound and
-uniform preliminary essential bound. All eight production strict
-compilations passed before the full build; final gates are in the ledger.
+The current integration is CYCLE 263 below, following clean verified C262
+at bc197ac. The ACTUAL phase-essential spatial-increment Volterra
+inequality and its explicit exponential Lipschitz modulus are now
+proved from the original solution, source Gaussian bound and joint
+initial gradient bound, retaining the literal cover. No desired scalar
+inequality, evolved regularity or finite ordinary norm is assumed.
+The time diagonal is removed by genuine nullity; actual time
+integrability and finite values precede all exact real conversions.
+All three production strict compilations passed before the full build;
+the final gate evidence is recorded in the ledger.
 
-Workers are composing the ACTUAL source spatial-increment Volterra
-inequality, not assuming it. The s = t exceptional endpoint must be
-removed by genuine time nullity before applying the positive-gap bound.
-The resulting small-in-shift propagated estimate, exact-representative
-upgrade and evolved spatial regularity are not yet claimed. C260's
-ordinary time-norm and collision-supremum regularity bridges retain
-their explicit spatial premises. Ordinary Bol-norm finiteness/evolution,
-gradient propagation and (A.5) remain open. Dimension-TWO second-outgoing
+The new modulus does not establish continuity of the original density
+representative at every spatial point or velocity. Workers now pursue
+a faithful a.e.-equal spatially Lipschitz representative and a density
+ordinary-norm route with exact representation bridges. C260's ordinary
+time-norm and collision-supremum bridges still retain explicit spatial
+premises. Ordinary Bol-norm finiteness/evolution, actual gradient
+propagation and full (A.5) remain open. Dimension-TWO second-outgoing
 null transport and Gaussian gain finiteness are proved; generic partner
-tangent surjectivity is proved but does not supply the missing
-high-dimensional chart/measure bridge. The literal unit-ball cover
-holds iff d <= 4. No full main estimates or convergence is claimed.
+tangent surjectivity does not supply the high-dimensional measure bridge.
+The literal unit-ball cover holds iff d <= 4. Physical contexts and full
+main quantitative estimates and convergence are not claimed.
 
 ### Historical operational snapshots (superseded by the current frontier)
 
@@ -9134,3 +9134,111 @@ The explicit examples target was skipped because Boltzmann/Examples.lean
 does not exist; this is not an examples-compilation claim. The AFTER-build
 strict umbrella compilation also exited successfully with an empty log.
 The verification log ends with All local verification checks passed.
+
+## CYCLE 263 - Actual-source phase-essential spatial Lipschitz propagation
+
+Date: 2026-09-12. Clean verified predecessor:
+bc197acd2588c5c72ed867502843785426128dd6 (C262).
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 supply the collision rule,
+Theorem-1 source bound and Appendix-A spatial propagation context.
+The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The actual phase-essential translation quantity is an intermediate
+analytic object, not a replacement for the ordinary Bol norm or the
+original density representative. Initial probability normalization,
+joint initial spatial-gradient input, actual collision maps and
+positive kernel, full unnormalized sphere and source weight 2*beta
+are unchanged. The literal lattice cover remains explicit.
+
+Closed actual dependencies:
+
+1. IntegralEssSup proves the ONE-SIDED essential-supremum/integral
+   inequality for jointly measurable nonnegative functions on two
+   arbitrary s-finite measure spaces. Actual parameterized essential
+   supremum measurability and measurable Fubini reverse the two AE
+   quantifiers. There is no interchange equality or common exceptional
+   set for all parameters. Its signed-integral companion uses the
+   genuine norm-integral inequality and a finite measurable weight;
+   it does not itself assert Bochner integrability.
+2. SpatialTranslationVolterra uses the actual decreasing schedule and
+   measure-preserving characteristic shear to bound each strictly
+   earlier-time collision difference. Physical certificates come
+   from the original solution. The exact coefficient and actual
+   essential difference are proved finite before real conversion.
+   Joint measurability of the actual zero-extended Duhamel difference
+   permits the integral/essential-supremum comparison on Ioc 0 t.
+   The diagonal s = t is removed by equality of the Ioo/Ioc restricted
+   measures BEFORE invoking the strictly-positive-gap estimate.
+   Source-derived integrability of the actual singular time product
+   justifies its lossless conversion to the real integral.
+   Finally, the actual AE Duhamel formula, genuine initial mean-value
+   translation bound and triangle inequality prove
+     D_h(t).toReal <= max B0 0 * norm(h)
+       + C.toReal * integral_0^t (t-s)^(-1/2) * D_h(s).toReal.
+   Here D_h is the ACTUAL weighted phase essential increment and C is
+   collisionIncrementGaussianCoefficient beta A (beta/(T+1)) d.
+   No desired Volterra inequality, evolved spatial regularity,
+   finite ordinary norm or additional integrability is assumed.
+3. SpatialTranslationPropagation applies the EXISTING explicit
+   half-singular comparison to this actual D_h, using the actual
+   time measurability and source-derived bound 0 <= D_h.toReal <=
+   2*max A 0. It proves the real exponential estimate and then
+   the exact extended-nonnegative Lipschitz modulus
+     D_h(t) <= ofReal(2*max B0 0*exp(rho*t))*ofReal(norm(h)),
+     rho = (1 + 2*C.toReal*sqrt(pi))^2.
+   Actual D_h finiteness is established before the ENNReal inverse.
+   The original hypotheses, arbitrary fixed spatial shift and every
+   admitted target time are preserved, including t = 0 and T = 0.
+   No new scalar comparison or unproved regularity wrapper is added.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/IntegralEssSup.lean | 82 | 4016 | 2 | 2 | 0 | 98eb0aaef2d75b818885a377e09c257a4796b30b8d2624820b8854c9ecf7b59c |
+| Boltzmann/Main/SpatialTranslationVolterra.lean | 271 | 15818 | 5 | 3 | 1 | b6b864386e6c6bb363332df80555e807f4d119ef36b8b706c6e82876bca5bd9b |
+| Boltzmann/Main/SpatialTranslationPropagation.lean | 115 | 5764 | 1 | 2 | 0 | b995d4b48f98c9bd25a114d6817b0214e0cce0200662b7d6437f841d93d91a05 |
+
+Three modules: 468 lines / 25598 bytes / 8 imports / 7 explicit public
+theorems / 1 private theorem. Both registries append precisely these
+seven FQNs once in source order. Two scratch imports change on promotion
+(13 added bytes); IntegralEssSup is byte-identical. Every final scratch
+passed strict compilation and its complete public axiom audit using
+only the permitted standard trio. Root and independent reviewers read
+all complete frozen proofs, including endpoint and finite-value steps.
+
+Remaining exact frontier:
+The actual phase-essential spatial-translation Volterra inequality
+and its small-in-shift exponential modulus are NOW PROVED.
+They do not imply every-point continuity of the original density
+representative, velocity regularity, or ordinary Bol-norm propagation.
+A faithful a.e.-equal spatially regular representative and its exact
+relation to the source solution must still be constructed.
+Evolved actual gradient control, ordinary Bol-norm finiteness/evolution
+and the full density-plus-gradient assertion (A.5) remain open.
+The high-dimensional fixed-incoming partner null-set bridge remains
+open beyond the completed dimension-two result. The literal unit-ball
+lattice cover holds iff d <= 4; it is not silently assumed for all d.
+Physical contexts, weighted (5.88), full Propositions 3.25, 7.2 and
+6.1--6.3, quantitative rates and Theorem-1 convergence remain unproved.
+Fable's protected files, the existing ten-minute heartbeat and local-only
+commit policy are unchanged. No target weakening or project axiom is added.
+
+Verification:
+All three production modules passed fresh strict compilation with
+trust zero, warnings as errors and autoImplicit false BEFORE the full
+build, with empty logs. All ten stable-index verification gates passed:
+9841 build jobs, 1185 umbrella modules, 1186 trusted Lean files,
+2491 internal import edges, 8428 public axiom-audit declarations and
+10581 blueprint declarations. Only Classical.choice, Quot.sound and
+propext occur in the axiom audit. English checking covered 18 files;
+documentation-link checking covered 20 files and 11 local links.
+Gate 9 reported the expected absence of Boltzmann/Examples.lean,
+not successful compilation of an examples target. The log ends with
+All local verification checks passed. The AFTER-build strict umbrella
+compilation also exited zero with an empty log. After these successful
+gates, only the four identical Verification suffixes were actualized;
+fresh documentation/whitespace checks and final saved-blob QA follow
+before the local checkpoint. No source or registry changed after gates.

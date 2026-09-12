@@ -65,6 +65,7 @@ import Boltzmann.Estimates.GaussianCollisionMajorant
 import Boltzmann.Estimates.GaussianCollisionMajorantIntegrable
 import Boltzmann.Estimates.GaussianCollisionMoment
 import Boltzmann.Estimates.InitialSpatialTranslationBound
+import Boltzmann.Estimates.IntegralEssSup
 import Boltzmann.Estimates.IntervalCharacteristicGaussian
 import Boltzmann.Estimates.IntervalCollisionMassBound
 import Boltzmann.Estimates.IntervalDuhamelAE
@@ -957,7 +958,9 @@ import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
 import Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
 import Boltzmann.Main.Proposition518RepresentationNeutralZeroTimeBridge
 import Boltzmann.Main.SpatialTranslationEssSup
+import Boltzmann.Main.SpatialTranslationPropagation
 import Boltzmann.Main.SpatialTranslationTimeKernel
+import Boltzmann.Main.SpatialTranslationVolterra
 import Boltzmann.Main.StatementCandidate
 import Boltzmann.Main.TheoremOneClassicalStatement
 import Boltzmann.Main.TheoremOneCollisionLocalization
