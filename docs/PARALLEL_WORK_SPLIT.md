@@ -482,3 +482,22 @@ regularity is inferred from spatial derivatives.
 Fable's B2.4 work and original files remain untouched. Codex alone
 promotes, registers, runs shared verification and commits locally.
 Continuous work and the existing ten-minute heartbeat are unchanged.
+
+## C258 execution update
+
+Codex integrates the actual pointwise free-transport term, its ordinary
+Bol-norm bound and the genuine source-input closed-time consumer.
+C259 geometry and coordinate workers have proved the fixed-incoming
+first-outgoing null-set pullback and compose the stronger gain/loss/Q
+chain with every incoming velocity retained. The reviewer validates
+stable staged snapshots and the exact first-factor/real-operator algebra.
+
+A further worker investigates time lower semicontinuity using ONLY
+fixed-velocity spatial regularity, moving-cell interior witnesses and
+actual characteristic regularity. No separate-to-joint continuity
+inference or velocity continuity is permitted. Evolved spatial regularity
+still must be proved, not inserted into the target.
+
+Fable's B2.4 work and original files are untouched. Codex alone promotes,
+registers, verifies and commits locally. Continuous work and the existing
+ten-minute heartbeat remain unchanged; no push.

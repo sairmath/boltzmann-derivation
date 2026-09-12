@@ -391,3 +391,21 @@ semicontinuity remains an optional conditional result: that regularity
 is not an initial source assumption and has not been derived.
 The faithful fixed-velocity null-set geometry and evolved spatial
 regularity remain open; genuine free-transport localization is underway.
+
+## C258: the actual ordinary-norm free term is closed
+
+Genuine free-transport dyadic coverage and weight decrease now bound
+EVERY shifted phase point, then the original ordinary local supremum
+and actual lattice sum. No velocity continuity, phase lower
+semicontinuity, essential bound, mass or presumed finite norm is used.
+The coefficient keeps the exact low shell and is uniform in the gap.
+
+For the actual repaired initial datum the bound follows from its
+unchanged joint density/gradient assumption, and the explicit coefficient
+covers the whole closed time interval, including t = 0 and T = 0.
+The nonlinear Duhamel and gradient estimates remain separate obligations.
+
+The first-outgoing fixed-incoming null-set geometry is now genuinely
+proved in C259 scratch via polar coordinates and an orthogonal scalar
+coordinate. Its every-velocity / AE-position collision consumers are
+under integration; no velocity-fiber restriction is used.
