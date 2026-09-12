@@ -717,3 +717,30 @@ The reviewer checks full frozen sources and saved staged blobs; root
 owns production, registries, documents, builds and local Git. Fable's
 protected files, the existing ten-minute heartbeat and no-push policy
 are unchanged.
+
+## C269 integration and genuine original-source evolution
+
+Codex integrates ten frozen modules for actual gain/loss frequency,
+characteristic time L1 before FTC, every-v/spatial-AE original Duhamel,
+gain-only upper bounds, finite Gaussian reserve, actual original
+preliminary Gaussian control, four-term spatial increment estimates,
+finite measurable spatial-essential auxiliary sums, unchanged-source
+initial-bound specialization, and literal closed-cell Duhamel comparison.
+Complete root and independent reviews, fresh strict compiles, exact
+public registration and freeze data precede the stable-index full gates.
+
+The collision worker now derives all-v spatial-essential increment
+time lower semicontinuity, finite preliminary bounds and genuine
+singular-time L1 without assuming the desired modulus inequality.
+It must use the actual Astar preliminary amplitude for the incoming
+fourth term, not silently restore the original phase-essential A.
+The interval worker combines actual closed-cell Duhamel with genuine
+physical dyadic collision localization on Ioo(0,t), removes endpoints
+by their proved nullity and constructs time-measurable ORIGINAL-density
+majorants. No measurability of an uncountable Q supremum is assumed.
+Root handles production integration and the weighted lattice/time
+summation needed for actual uniform-lambda evolution. The reviewer
+checks complete frozen sources and exact staged snapshots. All workers
+remain in disjoint ignored scratch; root alone owns production,
+registries, documents, shared builds and local Git. Protected Fable
+files, the existing ten-minute heartbeat and no-push policy are unchanged.
