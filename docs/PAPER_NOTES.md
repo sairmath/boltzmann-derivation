@@ -500,3 +500,22 @@ transport and Gaussian gain finiteness at each fixed velocity in dimension
 TWO. The general tangent derivative is computed and its surjectivity
 proved away from zero tangential displacement. This rank result is not
 an available manifold chart or high-dimensional measure-null argument.
+
+## C263: the actual essential spatial modulus is propagated
+
+The original source inputs now imply the actual spatial-increment
+Volterra inequality, with no desired inequality or evolved regularity
+as a premise. Joint measurability and genuine Fubini supply a one-sided
+essential-supremum/integral comparison. The diagonal integration time
+is removed using restricted-measure equality before positive-gap
+estimates; actual singular-product integrability and finite essential
+values justify the exact real conversion.
+
+The existing singular comparison then proves D_h(t) bounded by
+ofReal(2*max B0 0*exp(rho*t))*ofReal(norm(h)), with the actual finite
+collision coefficient defining rho. This is phase-essential spatial
+Lipschitz propagation, not continuity of original values or the literal
+all-velocity ordinary Bol norm. The next representation bridge must
+retain arbitrary measurable velocity dependence and explicitly prove
+a.e. equality. Initial joint regularity, the explicit lattice cover
+and all source collision normalizations are unchanged.

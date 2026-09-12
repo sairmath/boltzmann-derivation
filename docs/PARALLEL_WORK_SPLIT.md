@@ -588,3 +588,23 @@ Workers use normalized production imports consistently after promotion
 to avoid duplicate scratch/production declarations. They do not mutate
 the shared build or production files. Fable's protected originals,
 the ten-minute heartbeat and local-only commit policy are unchanged.
+
+## C263 integration and the exact spatial representative frontier
+
+Codex integrates the three fully reviewed integral-comparison, actual
+Volterra and actual essential-Lipschitz propagation modules. Every
+public declaration is registered and audited; all three receive fresh
+strict compilation before the stable-index ten-gate run.
+
+The representative worker pursues an a.e.-equal spatially Lipschitz
+slice representative from the actual all-shift essential modulus,
+using genuine joint measurability, Fubini and spatial translation.
+A slice representative is not automatically a jointly measurable
+selection or continuity of the original pointwise solution.
+The second worker pursues the actual density ordinary-norm dependency,
+preserving the distinction between phase essential and all-velocity
+ordinary suprema. No velocity continuity or unproved spatial
+regularity may be inserted. The reviewer checks frozen sources and
+staged snapshots. Root alone owns production, registries, project
+documents, shared builds and local Git. Protected Fable files,
+the existing ten-minute heartbeat and no-push policy are unchanged.
