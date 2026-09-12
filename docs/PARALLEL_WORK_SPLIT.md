@@ -433,3 +433,17 @@ or insert AE bounds under an ordinary pointwise supremum. The actual
 Bol-norm evolution and high-dimensional source-route seams remain open.
 Fable's B2.4 route and original files remain separate; Codex alone
 integrates, verifies and commits, with no push or heartbeat change.
+
+## C255 execution update
+
+Codex integrates the four independent-factor, phase-shear, conditional
+product and actual AE product modules. C256 workers compose genuine
+partner/full-sphere integration and the actual signed collision operator,
+while root supplies and verifies the exact Gaussian/sphere integral
+coefficient. The independent reviewer audits semantics and the final
+stable staged snapshot. Ordinary pointwise local suprema are not replaced
+by essential suprema, and no new evolved regularity is assumed.
+
+Fable's B2.4 work and original files remain untouched. Codex alone handles
+production sources, registries, shared builds and local commits. The
+existing ten-minute heartbeat is unchanged; work proceeds continuously.
