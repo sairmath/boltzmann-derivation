@@ -447,3 +447,19 @@ by essential suprema, and no new evolved regularity is assumed.
 Fable's B2.4 work and original files remain untouched. Codex alone handles
 production sources, registries, shared builds and local commits. The
 existing ten-minute heartbeat is unchanged; work proceeds continuously.
+
+## C256 execution update
+
+Codex integrates actual Gaussian/sphere integration, AE gain/loss and real
+operator consumers, and the optional exact closed-cell supremum bridge.
+C257 workers directly specialize the actual Theorem-1 inputs, prove
+conditional ordinary time-norm measurability with its regularity premise
+visible, and separately prove unconditional parameterized essential-sup
+measurability. Root verifies the exact lattice-summed coefficient and its
+inverse-half-power kernel identity. The source-route audit explicitly
+checks that no velocity regularity is silently inferred from spatial
+derivatives. The conditional bridge does not replace the universal goal.
+
+Fable's B2.4 work and original files stay separate and untouched. Codex
+alone promotes, registers, runs shared gates and commits locally. Work
+continues without waiting for the unchanged ten-minute heartbeat. No push.

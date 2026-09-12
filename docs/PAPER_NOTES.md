@@ -351,3 +351,22 @@ ordinary local supremum; no AE-to-pointwise upgrade is claimed.
 Actual partner/sphere integration is the next dependency. It does not
 by itself resolve the ordinary-supremum representative/regularity seam,
 actual time-norm measurability, its preliminary finite bound or (A.5).
+
+## C256: actual collision integrals and an optional exact local-sup bridge
+
+The partner Gaussian and full unnormalized sphere have now been integrated
+in their original order. The resulting AE gain/loss estimates keep one A
+and the exact nearby dyadic sum. A local genuine finiteness certificate
+allows the real signed collision operator, whose absolute value is bounded
+by their sum with factor two. Infinite localization sums remain valid.
+
+A separate conditional theorem identifies the ordinary closed-cell local
+supremum with its restricted essential supremum under explicit weighted
+lower semicontinuity on that exact cylinder. Its positive-volume proof
+includes the boundary and dimension zero. This is not an assumption added
+to the solution or an assertion that all source data have full-phase
+regularity: the source controls a spatial gradient, not velocity continuity.
+A faithful universal pointwise/representative route remains necessary.
+
+The actual Theorem-1 solution/weight specialization and the numerical
+summation coefficient are next; time integration and full (A.5) stay open.

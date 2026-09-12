@@ -8299,3 +8299,117 @@ Only these four verification-ledger blocks are actualized after the
 stable-index run; no Lean source, registry or dependency input changes.
 Fresh English, documentation-link and whitespace checks and an independent
 final staged-snapshot review precede the local checkpoint. No push.
+
+## CYCLE 256 - Actual integrated collision localization and an exact optional supremum bridge
+
+Date: 2026-09-12. Clean verified predecessor:
+76a7dd818adc6e450b3558b8ec432ccee7760eaa (C255).
+The actual partner/full-sphere integrals and the weighted absolute real
+collision operator are now bounded at their correct AE-phase scope.
+An independent conditional bridge treats the original closed-cell
+ordinary supremum exactly, without changing any solution or target.
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 supply (1.15), the incoming
+positive-part collision rule, the essential bound and (A.7)--(A.10).
+The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The actual velocity integral, full unnormalized collision sphere,
+closed Euclidean unit cell and all velocities are retained.
+
+Closed actual dependencies:
+
+1. CollisionLocalizationIntegral defines the exact coefficient as
+   gaussianMass beta d TIMES the actual full-sphere mass. It proves
+   finiteness for beta > 0, including dimension zero. The Gaussian
+   integral identity is valid for arbitrary extended localization sums,
+   even infinity, and needs no positive beta. Its measurable Gaussian
+   permits extracting that constant. A finite outer Maxwellian weight
+   and the actual nested AE bound suffice to integrate the majorant,
+   without assuming density or collision integral finiteness.
+2. AECollisionLocalizationIntegral applies this theorem separately to
+   the actual gain and loss integrals. The partner Gaussian disappears
+   by genuine integration, not by a formal constant replacement.
+   Exactly one A, the original low-shell coefficient
+   (2/sqrt(c*r))*exp(c/(8*T)) and the actual nearby dyadic sum remain.
+   Fixed-k cell membership stays inside the AE-phase event. No desired
+   integrability or finite Bol-norm premise is introduced.
+3. AECollisionOperatorLocalization bounds the actual REAL gain-minus-loss
+   expression with the exact factor two. Its finite gain/loss certificate
+   is quantified LOCALLY after the AE-phase event and cell membership.
+   The real-to-ENNReal comparison uses both certificates before invoking
+   ofReal_toReal; nonintegrable values are never silently totalized.
+   Separate gain and loss bounds are added, preserving every Gaussian,
+   sphere, weight and index normalization.
+4. BolLocalSupEssentialBridge is an OPTIONAL CONDITIONAL representation
+   result. With explicit LowerSemicontinuousOn of the weighted density
+   on the ORIGINAL closed cell, a restricted-volume AE bound gives its
+   ordinary supremum bound, and that ordinary supremum equals the
+   restricted essential supremum. The closed cylinder is proved to be
+   the closure of its actual open interior; a nonempty relative-open
+   superlevel set therefore contains a positive-volume ambient-open
+   subset. This proves the boundary argument, including d = 0, instead
+   of deleting a boundary or discarding exceptional points.
+   Its regularity premise is neither added to the target nor asserted
+   to follow from the source, which controls spatial derivatives rather
+   than velocity continuity. This conditional bridge alone is not a
+   universal proof route for the admitted initial data.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/CollisionLocalizationIntegral.lean | 101 | 4485 | 2 | 4 | 0 | 216c4299be281cd7caec0f85e66d652eac74f6a255d60954307f8a840f776fe9 |
+| Boltzmann/Estimates/AECollisionLocalizationIntegral.lean | 124 | 6396 | 2 | 2 | 0 | 71ea9c740996149af8575c8cec02e5bb5423c289bf802f8bb644920e70ad181c |
+| Boltzmann/Estimates/AECollisionOperatorLocalization.lean | 99 | 4907 | 1 | 1 | 1 | 59b228115831f777be4f5cac25217eb3df90655cd057527b2369bf369d55f90c |
+| Boltzmann/Estimates/BolLocalSupEssentialBridge.lean | 118 | 6021 | 5 | 2 | 2 | cf99af361fd74c501295e5dd1f021a36570e00a41643c04dafa6dc54d71a3875 |
+
+Four modules: 442 lines / 21809 bytes / 10 imports / 9 explicit public
+declarations (1 definition and 8 theorems) / 3 private theorems. Both
+registries append exactly these nine FQNs once in source order. Promotion
+changes only three scratch imports (27 added bytes); the integration
+helper and optional supremum bridge are byte-identical to their scratches.
+Every scratch passed strict compilation and its complete public axiom
+audit with only the standard permitted trio. Root and independent workers
+reviewed each source completely. No target, definition convention,
+dependency, trust policy or verification gate was weakened.
+
+Remaining exact frontier:
+The integrated collision bound remains AE in phase, not an ordinary
+pointwise Bol bound. Full-phase lower semicontinuity is an unproved
+OPTIONAL premise and must not be silently inferred from the source's
+spatial-gradient input. A faithful general representative/regularity
+route, actual time-Bol-norm measurability and a preliminary finite bound,
+time-integrated density propagation, (A.5) and its gradient estimate
+remain open. C257 scratch work directly specializes the actual AE
+operator estimate to the repaired Theorem-1 solution and its explicit
+decreasing weight, and identifies the actual summed coefficient with
+the inverse-half-power scalar kernel.
+The literal unit-ball cover is proved equivalent to d <= 4; the
+source-faithful route above that dimension remains open. Physical
+contexts, weighted (5.88), full Propositions 3.25, 7.2 and 6.1--6.3 and
+convergence remain unproved. Fable's B2.4 route and original files and the
+existing ten-minute heartbeat are unchanged.
+
+Verification:
+All four production sources and the AFTER-build umbrella passed fresh
+trust=0, warningAsError=true and autoImplicit=false compilation (exit 0,
+empty final strict logs). The operator's first strict attempt overlapped
+Lake rebuilding its dependency olean and reported that missing object;
+the unchanged source passed on the fresh AFTER-build rerun. Both logs
+are preserved; no proof or verification setting was changed to fix this.
+The stable-index ten-gate run passed all ten gates:
+9811 build jobs, 1155 modules, 1156 trust-audited Lean files, 2427 internal
+import edges, 8334 fully audited public declarations using only propext,
+Classical.choice and Quot.sound, and 10487 checked blueprint declarations.
+The English check passed 18 files; documentation links passed 20 files
+and 11 local links. Gate 9 explicitly skipped the absent Examples.lean
+target; it did not claim to compile examples. Gate 5 performed the fresh
+full trust-zero public audit, not a reduced or duplicate audit.
+Evidence: tmp/codex-c256-verify.log, the integration/bridge/AE-integral
+production strict logs, tmp/codex-c256-operator-production-strict-after-build.log
+and tmp/codex-c256-umbrella-strict-after-build.log.
+Only these four verification-ledger blocks are actualized after the
+stable-index run; no Lean source, registry or dependency input changes.
+Fresh English, documentation-link and whitespace checks and an independent
+final staged-snapshot review precede the local checkpoint. No push.
