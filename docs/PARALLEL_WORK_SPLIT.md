@@ -545,3 +545,24 @@ The independent reviewer audits both sources and staged snapshots.
 All workers own only unique ignored scratches and their own outputs.
 Fable files, the ten-minute heartbeat and local-only commit policy remain
 unchanged. No unproved regularity is inserted into the target.
+
+## C261 integration and weighted essential collision differences
+
+Codex integrates the initial translation bound, actual collision increment
+and uniform essential translation bound. Codex also proves actual
+time-parameter measurability of that essential difference from existing
+joint interval-density measurability, without spatial regularity.
+
+The analytic worker constructs the actual four-term weighted collision
+difference and its phase-AE factor transport, retaining actual base and
+shifted finiteness certificates. The kernel worker separately proves
+the exact partner/full-sphere Gaussian integral with its inverse
+square-root gap and finite comparison coefficient. No cover or ordinary
+norm is required for these essential collision bounds; no dimension-two
+restriction is imposed on this phase-AE route. Generic fixed-incoming
+partner null transport remains a separate open geometry problem.
+The reviewer audits frozen proofs, finite-value steps and staged snapshots.
+
+Only Codex changes production, registries, documents or shared builds.
+Unique ignored scratches keep worker changes disjoint. Fable's original
+files, the ten-minute heartbeat and local-only commits remain unchanged.

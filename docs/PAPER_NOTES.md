@@ -456,3 +456,23 @@ The original collision difference has a genuine four-term integral
 majorant, which may still be infinite. Uniform essential boundedness,
 the dynamical comparison and the exact-representative upgrade are
 separate obligations, not presumed consequences of these identities.
+
+## C261: non-circular initial and preliminary spatial-translation bounds
+
+The actual JOINT gradient assumption now yields the original initial
+weighted spatial increment bound ofReal B0 * ofReal(norm(h)), by the
+genuine derivative and mean value, with only the literal cover explicit.
+The real bound keeps max B0 0 exactly; no sign, C1 or velocity regularity
+is silently imposed. The source essential bound separately proves the
+evolving weighted PHASE ESSENTIAL increment is uniformly at most 2A.
+Both original density values are shown finite before real conversion.
+This provides preliminary comparison boundedness, not a modulus as h
+tends to zero and not an ordinary-Bol-norm bound.
+
+The actual signed collision difference is now a genuine four-term
+integral, with subtraction justified using both original complete
+integrabilities. No mixed term is inferred integrable from the sum.
+The extended four-absolute-term majorant is allowed infinite until
+the separate weighted Gaussian estimate is proved. The planned
+Volterra comparison must still use the actual translated Duhamel
+identity and actual time measurability, with all AE quantifiers checked.
