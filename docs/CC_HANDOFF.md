@@ -7,7 +7,16 @@ audit trail.
 
 ## Current operational frontier (2026-09-12)
 
-The current verified proof checkpoint is CYCLE 249 below, following clean C248 at
+The current integration is CYCLE 250 below, following clean C249 at
+12e1372. For the existing finite interval-classical solution wrapper,
+normalized initial mass and the source essential Gaussian bound now PROVE
+unit mass throughout the interval. The old mixed/scalar time-mass premise
+is discharged by actual localized Volterra comparison, Fatou and the
+existing collision-cancellation chain. No new analytic premise is added.
+The C247--C249 mass-frontier descriptions below are historical and superseded.
+The general source solution-class bridge, (A.5), full main estimates and
+Theorem 1 remain open. The old definitions and conditional APIs are unchanged.
+The previous verified proof checkpoint is CYCLE 249 below, following clean C248 at
 015cd98. The literal initial-set/forest choice has a quantitative bound.
 Exact exponential-weighted gain estimates and genuine spatial localization
 weights are now proved, including their finite weighted phase mass.
@@ -7661,3 +7670,114 @@ documentation, followed by fresh English/link/whitespace checks. Sources,
 both registries, generated imports, scripts and dependency locks remain
 unchanged after the complete run. No duplicate full strict-axiom execution
 or log is claimed.
+
+## CYCLE 250 - Derived unit mass without an extra time-integrability premise
+
+Date: 2026-09-12. Clean verified predecessor:
+12e13725efb7c3ee3596df95f152b9044524dd73 (C249).
+The mass obstruction recorded in C247--C249 is discharged for the EXISTING
+finite interval-classical representative interface. No definition of the
+solution, collision operator, initial law or repaired Theorem-1 target changes.
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 were read for the actual
+collision equation, essential bound and Duhamel consequence; page 62 was
+read for the use of mass conservation in the final theorem reduction.
+The locked PDF SHA-256 is unchanged:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+These are implementation proofs for the current explicitly classical
+representative route, not an equivalence with every source solution notion,
+a proof of (A.5), or a final freeze or proof of Theorem 1.
+
+Closed proof chain:
+
+1. BoundedVolterraGronwall proves comparison for a nonnegative integrable
+   scalar w on [0,T], assuming its actual integral inequality. It does NOT
+   assume w continuous. Two genuine primitives give continuous v and
+   differentiable u with w <= v <= u and u' <= C*u; the existing derivative
+   comparison supplies w(t) <= B*exp(C*t). A bounded AE-measurable wrapper
+   derives integrability. Both include T = 0.
+2. SpatialWeightedGain bounds the actual shifted spatially weighted gain
+   by C_T times spatialWeightedMass, uniformly in 0 < a <= 1 and |r| <= T,
+   where C_T = 4*sphereMass*ofReal A*
+   exponentialGaussianFirstMoment b ((d+1)*T) d.
+   The exact free-transport change of variables moves the shift to the
+   weight with opposite sign. The density and full positive-kernel sphere
+   integral are unchanged, and no conserved weighted mass is assumed.
+3. IntervalWeightedMass derives joint weighted-mass measurability on the
+   literal closed-time subtype, the finite Gaussian/spatial bound, genuine
+   per-time weighted finiteness and real time integrability. These hold
+   without unweighted mass finiteness or an initial normalization premise.
+   Outside-interval density values are not constrained.
+4. SpatialMassLimit uses scales 1/(n+1), pointwise convergence of the actual
+   weights to 1 and Fatou to remove localization from a UNIFORM mass bound.
+   Multiplication convergence remains valid even at infinite density
+   because the limiting weight is nonzero. No prior finite mass is used.
+5. IntervalWeightedVolterra derives the required inequality from the ACTUAL
+   AE Duhamel identity. The positive part of the already-integrable real
+   collision term is integrable and bounded by nonnegative gain; gain time
+   integrability is neither assumed nor inferred from the signed operator.
+   The new gain extension is zero outside the solution interval and jointly
+   measurable. Tonelli and the shifted-gain estimate give the extended
+   weighted inequality. The transported initial term is at most initial
+   totalMass by weight <= 1 and exact transport invariance. The timeline
+   lemmas justify lossless real conversion. The finite-initial and normalized
+   real consumers have no desired-inequality or evolved-mass hypothesis.
+6. IntervalMassPropagation consumes that proved normalized Volterra
+   inequality and derived time integrability, applies scalar comparison
+   for every localization scale, then Fatou. This proves the actual
+   unweighted bound totalMass(f t) <= ofReal(exp(C_T.toReal*t)).
+   A finite uniform time bound then proves the scalar time-mass integral
+   finite. Finally the existing C248 collision-cancellation consumer yields
+   totalMass(f t) = 1, discharging its former explicit time-mass premise.
+
+The final unitMass_of_essSup_of_unitMass theorem has only the supplied
+FiniteIntervalClassicalBoltzmannSolution, b > 0, the per-time essential
+Gaussian bound, totalMass initial = 1 and t in [0,T]. No continuity of mass,
+unweighted evolved finiteness, mixed integrability, scalar time mass,
+desired Volterra inequality, initial Bol-norm or initial-gradient premise
+is added. The old conditional consumers remain valid and unchanged.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/BoundedVolterraGronwall.lean | 106 | 4897 | 2 | 2 | 0 | 95bab4384d56638f2678d47b8f69ff52e1cf9a872d5143b12e2c31dd052558c4 |
+| Boltzmann/Estimates/SpatialWeightedGain.lean | 181 | 9388 | 3 | 4 | 2 | edf1ddde346de06e0858877ad73c485bbc2814b86f22826b7c30154bd3f9ab57 |
+| Boltzmann/Estimates/IntervalWeightedMass.lean | 154 | 7849 | 3 | 8 | 0 | 7c439505eb9409672ecedb3d2af284d062bd921a437786f643d509e9fef7f499 |
+| Boltzmann/Estimates/SpatialMassLimit.lean | 89 | 3566 | 4 | 2 | 0 | d240e8e06b448399767131f16d8c855c9bdf5bf7eea29b6f3b88693572915b19 |
+| Boltzmann/Estimates/IntervalWeightedVolterra.lean | 311 | 16931 | 3 | 6 | 3 | 14703028cad0555e78ef77077c892fed1ea59778b814fe69be803312eb5fe4a1 |
+| Boltzmann/Estimates/IntervalMassPropagation.lean | 115 | 5767 | 5 | 3 | 0 | 35cceb8ea2353f8c4c3212cca5f2495854799590992dd6f6b1ffa6ef8a23000d |
+
+Six modules: 956 lines / 48398 bytes / 20 imports / 25 explicit public
+declarations (24 theorems and 1 definition) / 5 private theorems. Both
+registries append exactly those 25 FQNs once in source order. Promotion
+changes only scratch import names. All old definitions and dependency locks
+remain unchanged; no axiom, unfinished proof or alternate trust device is added.
+
+Remaining exact frontier:
+Unit mass and finite scalar time mass are now proved under the admitted
+finite interval-classical wrapper and essential bound; do not list them
+as residual hypotheses of this normalized route. Bol-norm/gradient
+propagation (A.5), equivalence with the paper's general solution notion,
+physical contexts, full Propositions 3.25, 7.2 and 6.1--6.3, weighted (5.88)
+and the main convergence theorem remain open. C251 scratch consumers of
+this mass result are separate from this checkpoint. Fable's original
+deliverables and the existing heartbeat remain unchanged.
+
+Verification:
+All six production sources passed fresh trust=0, warningAsError=true and
+autoImplicit=false compilation (six empty production strict logs). The
+stable-index ./scripts/verify.sh run exited 0 with all ten checks passed:
+9789 build jobs, 1133 generated modules, 1134 trust-audited Lean files,
+2393 internal import edges, 8269 public axiom-audit declarations and
+10422 blueprint declarations. Gate 5 performed the full fresh strict audit;
+only propext, Classical.choice and Quot.sound occurred. English checks
+covered 18 files; documentation links covered 20 files and 11 local links.
+Gate 9 explicitly skipped the absent Examples.lean target; it did not
+compile a nonexistent example. After the completed build, a fresh strict
+Boltzmann.lean compilation also exited 0 with an empty log. Evidence:
+tmp/codex-c250-verify.log and
+tmp/codex-c250-umbrella-strict-after-build.log. Only these four English
+ledger verification paragraphs are actualized after the full gate; source,
+registry, generated-import and dependency bytes remain the verified bytes.

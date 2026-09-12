@@ -23,6 +23,7 @@ import Boltzmann.Combinatorics.RootedTruncatedPenroseRegime
 import Boltzmann.Combinatorics.RootedTruncatedPenroseReverse
 import Boltzmann.Estimates.AEPairedGaussian
 import Boltzmann.Estimates.BolToL1
+import Boltzmann.Estimates.BoundedVolterraGronwall
 import Boltzmann.Estimates.CollisionGaussianAE
 import Boltzmann.Estimates.CollisionMassBound
 import Boltzmann.Estimates.CollisionVelocityCancellation
@@ -37,6 +38,9 @@ import Boltzmann.Estimates.IntervalCharacteristicGaussian
 import Boltzmann.Estimates.IntervalCollisionMassBound
 import Boltzmann.Estimates.IntervalDuhamelAE
 import Boltzmann.Estimates.IntervalMassConservation
+import Boltzmann.Estimates.IntervalMassPropagation
+import Boltzmann.Estimates.IntervalWeightedMass
+import Boltzmann.Estimates.IntervalWeightedVolterra
 import Boltzmann.Estimates.LatticeBallsCoverDimension
 import Boltzmann.Estimates.LayerErrorIteration
 import Boltzmann.Estimates.Main
@@ -142,7 +146,9 @@ import Boltzmann.Estimates.Proposition518Equation582FixedCardinalityActivityTail
 import Boltzmann.Estimates.Proposition518InitialCapLog
 import Boltzmann.Estimates.Proposition518InitialCapRange
 import Boltzmann.Estimates.Proposition518InitialCloseUnionSpatialDensity
+import Boltzmann.Estimates.SpatialMassLimit
 import Boltzmann.Estimates.SpatialMassWeight
+import Boltzmann.Estimates.SpatialWeightedGain
 import Boltzmann.Estimates.SpatialWeightedMass
 import Boltzmann.Estimates.TensorDifference
 import Boltzmann.Estimates.TwoParticle
