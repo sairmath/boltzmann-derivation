@@ -21,11 +21,14 @@ import Boltzmann.Combinatorics.RootedTruncatedPenroseMetric
 import Boltzmann.Combinatorics.RootedTruncatedPenroseOutputComponents
 import Boltzmann.Combinatorics.RootedTruncatedPenroseRegime
 import Boltzmann.Combinatorics.RootedTruncatedPenroseReverse
+import Boltzmann.Estimates.AECollisionLocalizationIntegral
+import Boltzmann.Estimates.AECollisionOperatorLocalization
 import Boltzmann.Estimates.AECollisionProductLocalization
 import Boltzmann.Estimates.AEPairedGaussian
 import Boltzmann.Estimates.AEWeightedCollisionFactors
 import Boltzmann.Estimates.AEWeightedCollisionTransport
 import Boltzmann.Estimates.BolCollisionLocalization
+import Boltzmann.Estimates.BolLocalSupEssentialBridge
 import Boltzmann.Estimates.BolLocalizationDyadicSum
 import Boltzmann.Estimates.BolLocalizationMultiplicity
 import Boltzmann.Estimates.BolLocalizationShift
@@ -33,6 +36,7 @@ import Boltzmann.Estimates.BolToL1
 import Boltzmann.Estimates.BoundedVolterraGronwall
 import Boltzmann.Estimates.CollisionDisplacementTail
 import Boltzmann.Estimates.CollisionGaussianAE
+import Boltzmann.Estimates.CollisionLocalizationIntegral
 import Boltzmann.Estimates.CollisionMassBound
 import Boltzmann.Estimates.CollisionProductLocalization
 import Boltzmann.Estimates.CollisionTimeGaussianKernel
