@@ -59,6 +59,16 @@ and original deliverables remain untouched. The existing ten-minute
 heartbeat remains ACTIVE; no duplicate is created. The preceding goal-mode
 check found the existing goal usageLimited and did not activate or replace it.
 
+C246 execution update: Codex closes the same-position velocity-pair AE
+collision estimate and its AE Duhamel time-integrability/signed-formula
+consumer under the existing finite interval-classical wrapper and the
+source essential Maxwellian bound. These are no longer missing dependencies.
+Every-point mild equivalence, the general solution convention, Bol-norm
+propagation and main convergence remain open. Track A's global source/mark
+transport and weighted (5.88) are unchanged. Fable's B2.4 quantitative
+counting remains independent and its original deliverables are untouched.
+The same ten-minute heartbeat is retained; no new task is created.
+
 ## 1. Baseline and authoritative inputs
 
 Repository: /Users/alan/Documents/lean/Boltzmann/boltzmann
