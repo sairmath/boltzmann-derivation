@@ -245,3 +245,20 @@ obeys a proved exponential translation bound. Finite spatially weighted
 mass follows from the essential Gaussian estimate. None of these results
 alone supplies the solution's Volterra inequality or unweighted mass
 propagation. The auxiliary weight is not a replacement for the Bol norm.
+
+## C250: normalized mass closure in the existing classical interval route
+
+The former scalar time-mass premise is now derived. Actual Duhamel gives a
+gain lower-integral upper bound using the positive part of integrable Q,
+without assuming gain time integrability. Spatial localization, the exact
+uniform shifted-gain bound and Tonelli produce a genuine Volterra inequality.
+A scalar comparison with two primitives needs no continuity of the mass
+function. Its bound is uniform in localization scale; Fatou then controls
+the actual unweighted mass and proves finite scalar time mass. The existing
+collision-cancellation theorem finally gives totalMass(f t) = 1.
+
+Only the existing finite interval-classical wrapper, positive Gaussian
+parameter, essential Gaussian bound, initial normalization and permitted
+time remain in the final theorem. No general weak/classical solution
+identification or (A.5) follows. The repaired Theorem-1 convergence target
+and physical/external-input boundaries are unchanged and still unproved.

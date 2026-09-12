@@ -366,3 +366,17 @@ propagation is still open. Separate C250 scratch tasks own shifted weighted
 gain and scalar Volterra comparison, while Codex alone integrates C249.
 All original Fable deliverables, shared definitions, verification gates and
 the existing heartbeat policy are unchanged. No worker pushes.
+
+## C250 execution update
+
+Codex closes normalized unit mass for the existing finite interval-classical
+solution and essential Gaussian bound. The entire chain is proved: shifted
+weighted gain, finite/measurable localized mass, the actual Volterra
+inequality, scalar comparison without continuity, Fatou, finite time mass,
+and collision cancellation. No former mass/time-integrability premise is
+retained in the final normalized consumer. C251 separately develops direct
+real-density/collision consumers and the repaired target's exact 2*beta
+normalization bridge. Fable's quantitative molecule route remains separate;
+no full Proposition 7.2 or Theorem 1 is claimed. Shared definitions, all
+verification gates, original Fable deliverables and heartbeat policy are
+unchanged. Only Codex integrates and commits; no worker pushes.
