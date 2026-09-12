@@ -29958,3 +29958,115 @@ Independent source, exact registry, metric, hash and semantic reviews passed.
 Final actualization changes English documentation only. Source, registries,
 generated imports and dependency locks remain unchanged after verification;
 documentation checks are rerun on the final intended index.
+
+## CYCLE 247: velocity collision cancellation and interval mass conservation
+
+Date: 2026-09-12. Clean verified predecessor:
+450a3a4e6e899ce64ea8d54648b088352d97a2d9 (C246).
+This heartbeat executed proof work while the durable goal still reported
+usageLimited; the existing ACTIVE ten-minute heartbeat was not changed.
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 were reread, with page 6
+visually inspected. The PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+These are implementation consequences connecting the actual collision
+formula (1.13), essential bound (1.16), normalization and Duhamel formula
+(A.6). They preserve the positive-part kernel, ordinary unnormalized full
+sphere, Lebesgue phase measure and literal restricted-time carrier.
+
+Proved dependency removal:
+
+1. GaussianCollisionMajorantIntegrable proves genuine product integrability
+   of Gaussian times kernel times Gaussian, using Gaussian mass and first
+   moments and the finite full-sphere measure. Tonelli and the exact existing
+   majorant give its finite velocity lintegral, then real integrability.
+   Neither result assumes the desired integral is finite.
+2. CollisionVelocityCancellation consumes this proved velocity majorant and
+   the C246 phase-AE gain/loss bounds. It proves gain/loss and actual-Q
+   velocity integrability at AE position, then exact velocity cancellation.
+   The existing every-phase-point finite certificates remain explicit solely
+   to name the original real operator. Whole-phase cancellation and its
+   transport form retain the separate whole-phase Integrable premise.
+3. IntervalMassConservation consumes C246's actual AE Duhamel identity and
+   the new collision cancellation. From initial real integrability and
+   Integrable of the ACTUAL intervalDuhamelIntegrand on
+   (volume.restrict(uIoc 0 t)).prod volume, it derives transported initial
+   integrability, phase integrability of the time integral, AE-time whole-
+   phase Q integrability, solution real integrability and real mass equality.
+   The inverse measure-preserving shear removes the characteristic shift.
+   Pointwise finiteness is supplied by the existing finite interval wrapper,
+   including at time zero, so totalMass equality is a lossless conversion.
+   The final unitMass specialization derives initial real integrability
+   from normalization and time-zero measurability. Its only extra analytic
+   premise beyond that wrapper and the essential bound is the actual mixed
+   integrability. No all-time whole-phase L1 premise, every-point mild
+   witness or outside-interval physical collision certificate is introduced.
+   The private cancellation helper is filled by the proved collision result.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/GaussianCollisionMajorantIntegrable.lean | 98 | 4636 | 1 | 2 | 1 | 3e7ac0e388e764a86370add1f4c7093207fd5612b92d7c1a6f3e0eeae6c89b68 |
+| Boltzmann/Estimates/CollisionVelocityCancellation.lean | 125 | 6108 | 3 | 5 | 0 | 766d463fb44035421b8c06345ff4b9ca62713b96ff5382c753c9bf73f392fab2 |
+| Boltzmann/Estimates/IntervalMassConservation.lean | 221 | 11782 | 3 | 7 | 1 | fe0734c0be84cff03939f44b48499a90b627eff668c93ba7838d01753134e08e |
+
+Three modules: 444 lines / 22526 bytes / 7 imports / 14 explicit public
+theorems / 2 private theorems. Both registries append only the 14 public FQNs,
+once in source order. Scratch dependencies are replaced only by their exact
+production imports; existing mathematical definitions and sources are unchanged.
+
+Verification workflow consolidation:
+scripts/check_axioms.py changes only its docstring and Lean invocation,
+adding --trust=0, -DwarningAsError=true and -DautoImplicit=false. Its SHA-256
+is 3287e19dcb5f33123b02b5fef6b43ddb17ab1edbead30de60a1c438729262bd0.
+Gate 5 now performs the fresh full STRICT audit and all existing result
+coverage, allowed-axiom and exit-code checks in ONE execution. No result is
+reused from an old log. The separate duplicate full audit is omitted; strict
+new-source and umbrella compilation and all ten gates are retained.
+Six mocked subprocess cases passed: allowed axioms, axiom-free result,
+nonzero compilation, missing result, forbidden result and extra result.
+Each checks the exact strict argv/cwd and exactly one subprocess call.
+No standalone full strict-axiom log is produced or claimed for C247.
+
+Remaining exact frontier:
+The original mixed space-time integrability has NOT been proved from the
+paper hypotheses. A velocity-only bound cannot supply a finite integral
+over all positions. The new mass consumer therefore does not establish
+unconditional solution unit mass or fill the final analytic package.
+Bol-norm/gradient propagation (A.5), general solution-class equivalence,
+physical contexts and main convergence remain separate obligations.
+Track A global admissible source/mark transport, weighted (5.88), full
+Propositions 3.25, 7.2 and 6.1--6.3 remain open. Corrected regular-F finite
+root fibers and the C246 AE Duhamel chain are already proved, not new gaps.
+Fable's original scratch files and handoff are unchanged.
+
+Verification (completed before the local checkpoint):
+All three production sources and the generated umbrella passed trust=0,
+warningAsError=true and autoImplicit=false compilation. The stable-index
+scripts/verify.sh run passed all ten gates: 9772 build jobs; 1116 umbrella
+modules; 1117 trust-scanned Lean files; a 1116-module/2359-edge internal
+DAG; 8195 axiom-audited declarations using only Classical.choice, Quot.sound
+and propext; 10348 blueprint declarations; 18 English documentation files;
+20 link-audited files and 11 local links. Gate 9 performed the expected
+skip for absent Boltzmann/Examples.lean, not an examples compilation.
+Generated/dependency cleanliness passed. The modified gate 5 compiled the
+complete fresh audit with the three strict flags and checked every result.
+
+Logs: tmp/codex-c247-verify.log and the empty final umbrella log
+tmp/codex-c247-umbrella-strict-after-build.log. The three individual
+production logs are empty: tmp/codex-c247-majorant-production-strict.log,
+tmp/codex-c247-cancellation-production-strict.log and
+tmp/codex-c247-mass-production-strict.log.
+An initial umbrella check concurrent with gate 1 found an in-flight missing
+olean and exited 1; its 252-byte log is retained at
+tmp/codex-c247-umbrella-strict.log. The subsequent strict umbrella check
+ran after the build and exited 0. No proof source changed for this retry.
+Future umbrella checks must wait for the build to finish.
+
+Independent semantic, exact registry, source-hash and staged-ledger reviews
+passed. Final actualization changes only the four English ledgers, followed
+by fresh English/link/whitespace checks. Sources, registries, generated
+imports, the audited script and dependency locks remain unchanged after the
+full run. No separate duplicate full strict-axiom run or log is claimed.

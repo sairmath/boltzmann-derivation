@@ -190,3 +190,23 @@ general solution-class equivalence or the Bol-norm/gradient bound (A.5).
 The paper's b = 2*beta coefficient, backward position x-(t-s)*v, all density
 values, the positive kernel and the nested time/velocity/full-sphere order
 are retained exactly.
+
+## C247: velocity cancellation and the remaining spatial obligation
+
+The exact C246 Gaussian collision majorant is now velocity-integrable by
+a genuine two-velocity Gaussian first-moment argument with the original
+full-sphere positive-part kernel. Disintegrating the phase-AE comparison
+then supplies gain/loss velocity integrability at AE positions. Exact
+collision exchange gives cancellation there; Fubini to whole phase space
+continues to require its separate global integrability.
+
+The new finite-interval mass proof uses the actual AE (A.6) identity, not
+an invented every-point mild representative. Mixed time/phase integrability
+supplies both required integral interchanges and AE-time collision
+integrability after the inverse characteristic shear. Initial normalization
+supplies initial real integrability in the unitMass specialization. Thus
+the old auxiliary summand, per-position gain/loss and all-real-time
+hypotheses are no longer required by this new consumer. The genuine mixed
+integrability input remains explicit: no finite spatial integral follows
+from a position-independent velocity Gaussian. This does not prove (A.5)
+or unconditional mass conservation from the full paper assumptions.
