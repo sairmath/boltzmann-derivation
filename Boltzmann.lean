@@ -211,6 +211,7 @@ import Boltzmann.HardSphere.Equation588CandidateLayerCutInitialLinks
 import Boltzmann.HardSphere.Equation588CandidateLayerCutIsoCriterion
 import Boltzmann.HardSphere.Equation588CandidateLayerCutIsomorphism
 import Boltzmann.HardSphere.Equation588CandidateLayerCutLayersLabels
+import Boltzmann.HardSphere.Equation588CandidateLayerCutMarkedMoleculeRecovery
 import Boltzmann.HardSphere.Equation588CandidateLayerCutMarkedRawRecovery
 import Boltzmann.HardSphere.Equation588CandidateLayerCutPieceClassCriterion
 import Boltzmann.HardSphere.Equation588CandidateLayerCutPrescribedIsoCriterion
@@ -813,6 +814,7 @@ import Boltzmann.Kinetic.IntervalClassicalSolution
 import Boltzmann.Kinetic.IntervalDuhamel
 import Boltzmann.Kinetic.IntervalDuhamelMeasurable
 import Boltzmann.Kinetic.IntervalDuhamelSignedIntegral
+import Boltzmann.Kinetic.IntervalSolutionJointMeasurable
 import Boltzmann.Kinetic.Mass
 import Boltzmann.Kinetic.MildSolution
 import Boltzmann.Kinetic.PaperSolution
@@ -945,6 +947,7 @@ import Boltzmann.Molecule.ExactDefinition320
 import Boltzmann.Molecule.ExactDefinition320SizeBound
 import Boltzmann.Molecule.ExactDefinition320TError
 import Boltzmann.Molecule.FiniteEnumerationOfFinite
+import Boltzmann.Molecule.FixedEndMarkEndpoints
 import Boltzmann.Molecule.Governing
 import Boltzmann.Molecule.GoverningSoundness
 import Boltzmann.Molecule.Incidence

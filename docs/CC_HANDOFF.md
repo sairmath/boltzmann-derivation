@@ -7,12 +7,16 @@ audit trail.
 
 ## Current operational frontier (2026-09-12)
 
-The current proof checkpoint is CYCLE 243 below, following clean C242 at
-8c5da89. It proves exact all-edge form loss, retained consumed-fixed marks,
-and raw-incidence restoration with uniqueness among free-end markings.
-It also derives actual Duhamel time measurability without new hypotheses;
-only finite time norm-integral remains in its interval-integrability input.
-The marked raw decoder is not a full-data or weighted-(5.88) inverse.
+The current proof checkpoint is CYCLE 244 below, following clean C243 at
+fcfc5a5. It completes marked MoleculeData recovery, including actual layer
+fields and initial-link bottom-end pairs, and proves full well-formedness.
+All-label recovery retains only the existing inherited-label kernel.
+The repaired finite interval-classical wrapper now also gives joint
+time/phase measurability without an additional premise. Time-integral
+finiteness and weighted (5.88) remain open. These local marked decoders do
+not invert the unmarked target or establish a global quotient correspondence.
+C243 proves the complete raw recovery and uniqueness of admissible marks,
+and unconditional actual Duhamel time measurability.
 C242 proves finite corrected regular-F literal-root fibers and constructs
 their enumeration by integrating Fable's independently reviewed B1/B2 chain.
 It also closes the exact signed real collision-integral representation and
@@ -42,10 +46,9 @@ class criterion. It is structural, not a refutation of weighted (5.88).
 The CYCLE 238 description below is historical; its claim that no fixed-end
 witness is asserted is superseded by CYCLE 239. Sections 2 and 10 remain
 binding. See CYCLE 240 for the repaired target and CYCLES 241--242 for the
-source hashes, exact scopes and verification evidence; CYCLE 243 extends them.
+source hashes, exact scopes and verification evidence; CYCLES 243--244 extend them.
 Full weighted (5.88) and Theorem 1 remain open; raw forward noninjectivity
-is not a paper
-counterexample.
+is not a paper counterexample.
 
 ### Historical CYCLE 238 frontier
 
@@ -6952,3 +6955,110 @@ tmp/codex-c243-axiom-strict.log. Independent exact-source, registry,
 metric and scope reviews passed. Final actualization changes English
 documentation only; no source, registry, generated import or dependency
 lock changes afterward. Documentation checks are rerun on that final index.
+
+## CYCLE 244: complete marked molecule recovery and joint solution measurability
+
+Date: 2026-09-12. Clean verified predecessor:
+fcfc5a5d5a62a2799092492fa9b44ddf6b07eab0 (C243).
+The existing ten-minute heartbeat remains active.
+
+Source audit:
+The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Complete pages 25--27, 57--59 and 67--68 were reread, and Figure 11 on
+page 58 visually inspected. The decoding follows Definition 3.1 stored
+data, Definition 3.3 label equivalence and the ordinary submolecule rule,
+not the asymmetric Definition 8.3 cut. Complete pages 5--7 and 188--189
+were reread for the interval-classical solution and Duhamel context.
+
+Dependency removal:
+
+1. FixedEndMarkEndpoints proves that replacing marked free nonempty ends
+   by fixed ends preserves membership on each side, including the empty-end
+   convention. Its bottom-end equivalence is the IDENTITY ON ACTUAL EDGES,
+   not an end selected from a particle-line owner. Transporting the original
+   Sym2 initial-link pairs through this equivalence retains all link identities,
+   diagonal/shared endpoints and exact derived line pairs. No raw
+   well-formedness premise is required for endpoint membership equivalence.
+   The generic admissible-mark premise is already proved for C243's marks.
+2. Equation588CandidateLayerCutMarkedMoleculeRecovery constructs complete
+   restored data using the ACTUAL cut's four layer fields and ACTUAL
+   unordered initial-link endpoints, with the new subtype transport.
+   The source piece supplies comparison proofs, not replacement layer,
+   link or label data. The dependency chain is noncircular: committed raw
+   isomorphism -> raw unique-end certificate -> link-pair square -> complete
+   MoleculeDataIso -> full WellFormed. All stored bounds, physical atom/start
+   indices, physical/root finish constructors and bottom-end link pairs
+   are recovered without consumed-free, fullness or label-kernel premises.
+   Only the subsequent labeled decoder and PhysicalLabeledMoleculeIso use
+   the EXISTING Equation588InheritedLabelKernelExact. They rewrap the
+   actual cut's label embedding unchanged, then prove all-label preservation
+   and Definition-3.3 equivalence. No source-pulled artificial labels are used.
+3. IntervalSolutionJointMeasurable proves joint measurability of the actual
+   real characteristic density, real phase density and original ENNReal
+   density on EXACTLY {s : Real // s in [0,T]} x PhasePoint d. Characteristic
+   continuity follows from the existing differential equation; slice
+   measurability comes from the finite wrapper. Caratheodory measurability
+   and the exact inverse free-transport shear give the joint statement.
+   Pointwise finiteness makes the final ofReal/toReal inverse lossless.
+   No joint-measurability, spatial-continuity, Maxwellian, integrability or
+   positive-time assumption is added. The inverse shear changes position,
+   not the time at which the density is queried; no outside-time values enter.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Molecule/FixedEndMarkEndpoints.lean | 138 | 6189 | 1 | 10 | 0 | 412a8ca282c8ebd088065cf66b97c8329e1a4a9dea94063b5621d310df09afac |
+| Boltzmann/HardSphere/Equation588CandidateLayerCutMarkedMoleculeRecovery.lean | 139 | 7447 | 1 | 8 | 0 | e6ff253540c71cf3ed7e0e2ba7bffd6d63c6c96df9cdddcbaf09defa9b408f4e |
+| Boltzmann/Kinetic/IntervalSolutionJointMeasurable.lean | 94 | 4589 | 2 | 3 | 0 | 00bd6f51020e141e6c9fd6c214f9334b3949a3e9ef95785582da271e6fb8360e |
+
+Three modules: 371 lines / 18225 bytes / 4 imports / 21 explicit public
+declarations / no private declarations. Both registries append every FQN
+once in actual source order. Independent reviews checked the noncircular
+data/label bridge and every Caratheodory/subtype/finite-representative premise.
+The original Fable deliverables and handoff hashes remain unchanged.
+No existing paper definition, source carrier, normalization, dependency
+lock or audit script is modified.
+
+Remaining exact frontier:
+The LOCAL marked-data recovery is now complete; all-label recovery retains
+its explicit kernel. The marks remain extra source information and do not
+define an inverse from the unmarked target. Representative-independent
+transport of actual admissible source data and retained marks, the global
+summation/domain correspondence, physical support and weighted (5.88)
+remain separate unproved obligations. The physical-label isomorphism name
+means preservation of all labels, not realization by particle trajectories.
+Joint time/phase measurability is no longer missing for the repaired finite
+interval-classical wrapper. The AE collision estimates, Fubini/transport
+steps and finite time norm-integral remain; no per-time phase-AE bound is
+upgraded to every characteristic. Fable's B2.4 quantitative counting,
+error variants, old/corrected F equivalence, Proposition 3.25, full
+Proposition 7.2 and Theorem 1 remain open. T-1 is still unfrozen.
+
+Verification (completed before the local checkpoint):
+All three production sources, the generated umbrella and the complete
+scripts/AxiomAudit.lean passed trust=0, warningAsError=true and
+autoImplicit=false compilation. The stable-index scripts/verify.sh run
+passed all ten gates: 9762 build jobs; 1106 umbrella modules; 1107
+trust-scanned Lean files; a 1106-module/2337-edge internal import DAG;
+8140 axiom-audited declarations using only Classical.choice, Quot.sound
+and propext; 10293 blueprint declarations; 18 English documentation files;
+20 link-audited files and 11 local links. Gate 9 performed the expected
+skip for absent Boltzmann/Examples.lean, not an examples compilation.
+Generated/dependency cleanliness passed.
+Logs: tmp/codex-c244-verify.log, tmp/codex-c244-umbrella-strict.log and
+tmp/codex-c244-axiom-strict.log. Individual source logs are
+tmp/codex-c244-endpoints-production-strict.log,
+tmp/codex-c244-molecule-production-strict.log and
+tmp/codex-c244-joint-production-strict.log; all three are empty.
+Final actualization changes English documentation only. Source, registry,
+generated imports and dependency locks remain unchanged after verification;
+documentation checks are rerun on the final intended index.
+
+Next bounded analytic dependency:
+Derive joint measurability of actual collision gain/loss/operator on the
+same closed-time subtype using measurable joint density, exact collision
+coordinate maps and parameterized lintegrals. Existing integrand
+measurability fixes x,v and is not already this joint theorem. This is
+separate from Gaussian AE bounds and finite time norm-integral.
