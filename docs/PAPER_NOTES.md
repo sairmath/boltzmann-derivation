@@ -560,3 +560,29 @@ extending a closed inequality to all times. No velocity continuity enters.
 The spatial-essential loss and full Q localization are now proved with
 unchanged all-velocity local carriers, actual certificates and factor two.
 Finite unweighted ordinary norms and full (A.5) remain separate.
+
+## C266: every-time joint candidates and lossless localization
+
+Actual characteristic continuity now upgrades a countable dense-time
+intersection to one velocity full-measure event supporting ALL admitted
+times. The selector takes a null hull only in velocity, not time/velocity,
+and proves joint measurability by real ball averages and Caratheodory.
+Inverse shear and variable-weight clipping construct a time-joint
+physical candidate, phase-AE equal at EACH time, with unit mass,
+finite Gaussian values, uniform spatial Lipschitz bound and actual
+collision finiteness everywhere. Candidate dynamics is not assumed.
+
+Pointwise Gaussian and spatial Lipschitz factors prove actual Q spatial
+regularity with its physical certificates explicit. Finite weighted-real
+spatial regularity proves the exact original Bol-norm representation
+with EVERY velocity outside spatial essSup, but not finite norm values
+or equality of norms of merely phase-AE densities.
+
+Actual auxiliary exponential lattice sums are finite under a uniform
+cell cap. Their exact Euclidean neighborhood convolution has a finite
+dyadic coefficient uniform as lambda tends to zero. Counting-measure
+monotone convergence recovers the original arbitrary unweighted sum,
+including infinity. Temporal measurability and the true uniform
+weighted Volterra estimate must still be proved before using this
+localization to claim ordinary-norm propagation. The source solution
+and candidate are not identified at exceptional velocities.

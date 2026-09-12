@@ -647,3 +647,26 @@ Gaussian integration, not from an AE upgrade. Root and another worker
 review that proof independently. Root owns production, documents,
 registries, builds and Git; worker changes remain in owned ignored scratch.
 Protected Fable files, the ten-minute heartbeat and no-push policy remain.
+
+## C266 batched integration and actual candidate evolution
+
+Codex integrates eight frozen modules covering common-time spatial
+representatives, the each-parameter measurable selector, the actual
+time-joint Gaussian candidate, pointwise Q spatial regularity, the
+literal ordinary-norm representation, auxiliary lattice finiteness,
+uniform dyadic convolution and lossless removal of lattice weights.
+Complete independent reviews and fresh strict compilation precede
+the full stable-index verification gates.
+
+The representative worker composes the actual time-joint candidate with
+Duhamel AE congruence. It must derive time integrability and the actual
+AE formula from original inputs, using a proved ambient extension and
+physical collision domain, not assume candidate dynamics. The second
+worker investigates actual time lower semicontinuity of the all-velocity
+spatial-essential cell expressions via moving open cells, null unit
+spheres and characteristic continuity, without velocity regularity.
+The reviewer audits complete frozen sources and saved staged blobs.
+Root owns all production files, registries, documents, shared builds
+and local Git. Workers remain in disjoint ignored scratch. Fable's
+protected originals, the existing ten-minute heartbeat and no-push
+policy are unchanged.
