@@ -7,7 +7,12 @@ audit trail.
 
 ## Current operational frontier (2026-09-12)
 
-The current proof checkpoint is CYCLE 241 below, following the committed
+The current proof checkpoint is CYCLE 242 below. It proves finite corrected
+regular-F literal-root fibers and constructs their enumeration by integrating
+Fable's independently reviewed B1/B2 chain. It also closes the exact signed
+real collision-integral representation and composes it into finite-interval
+Duhamel. Full Proposition 7.2 and Theorem 1 are still open.
+The committed predecessor is C241 at 88afddf, following the committed
 C240 definition repair at 0bc71b9. C241 proves actual correlation-certificate
 independence and the uniform-target reduction to one supplied witness;
 the interval FTC/Duhamel bridge with explicit integrability/continuity;
@@ -30,8 +35,8 @@ fixed-end witness, all-map recovery obstruction and exact selected-piece
 class criterion. It is structural, not a refutation of weighted (5.88).
 The CYCLE 238 description below is historical; its claim that no fixed-end
 witness is asserted is superseded by CYCLE 239. Sections 2 and 10 remain
-binding. See CYCLE 240 for the repaired target and CYCLE 241 for the new
-source hashes, exact scopes and verification evidence. Full weighted (5.88)
+binding. See CYCLE 240 for the repaired target and CYCLES 241--242 for the
+new source hashes, exact scopes and verification evidence. Full weighted (5.88)
 and Theorem 1 remain open; raw forward noninjectivity is not a paper
 counterexample.
 
@@ -6718,3 +6723,133 @@ no production Lean source, registry or generated import changes in that
 update. Independent read-only audits additionally confirmed the interval
 FTC scope and the actual-root-set, coarse-class and qualified-witness
 steps of the noninjectivity proof.
+
+## CYCLE 242 (2026-09-12): finite corrected root fibers and signed Duhamel
+
+Verified predecessor: 88afddf69fb1b66908b1e9d7fa4a4f28c7c208ae (CYCLE 241),
+initially clean. The existing ten-minute heartbeat remains ACTIVE.
+This checkpoint integrates Fable's reviewed Track B gates B1, B2.1,
+B2.2 and B2.3, and adds the exact real collision/Duhamel bridge. Fable's
+ignored source files, oleans and handoff are preserved unchanged.
+No new Track B proof was assigned to another worker.
+
+Source audit:
+The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Complete relevant contexts on pages 5--7, 25--34, 62--64,
+95--98 and 188--189 were read. Page 63, including the printed cluster-cap
+subscript, was visually inspected. docs/PAPER_NOTES.md records the alternate
+finite-code proof organization, the printed-subscript qualification and
+the exact real-integral representation. No paper statement is amended.
+
+Dependency removal:
+
+1. ExactDefinition320SizeBound (Fable B1) proves the parameter-only bound
+   on ALL raw lines: lineCount <= sum over k in [1,ell] of A_k Lambda_k^2.
+   Corrected (1b) supplies a crossing owner for every exact component,
+   corrected (1a) bounds its clusters and their lines, and the explicit
+   all-line lifespan conjunct covers the whole raw carrier. No covering,
+   uniqueness, every-line-has-an-atom or desired-bound assumption is added.
+2. ExactDefinition320RawCarrierBounds (Fable B2.1) bounds every raw atom,
+   port, edge, line and initial-link count from the SAME corrected predicate.
+   Actual-cut equivalences transport the C-atom estimate; actual forest
+   edge counts control O-atoms and links; portless edges are controlled by
+   unique empty ends. The C-atom bound A_k Lambda_k^2 (1+Gamma) is explicitly
+   coarser than the paper's displayed bound, not falsely identified with it.
+   No logarithmic parameter estimate is proved.
+3. ExactDefinition320FRootFiberFinite (Fable B2.2/B2.3) encodes complete
+   bounded raw/layer/link data of a chosen representative plus its root
+   labels in the LITERAL finite H. Equal codes give exact data equality
+   and Definition-3.3 equivalence, hence equal quotient classes.
+   Therefore EVERY ExactDefinition320FRootFiber parameters H is finite,
+   with no extra hypothesis. The finite-enumeration record
+   Proposition325SourceExactFRootFiberEnumerations is now constructed for
+   every supplied parameter object; it is no longer merely a missing
+   regular-F enumeration input. This does NOT enumerate the legacy
+   Proposition325FRootFiber or establish any old/new carrier equivalence.
+   Enumeration uses choice from Finite, not an executable explicit listing.
+4. CollisionRealIntegral (Codex) proves genuine joint real gain/loss/signed
+   integrability from Measurable f and the EXISTING total gain/loss
+   finiteness certificate. Tonelli, integral_toReal and Bochner Fubini give
+   exact individual real-integral identities and the literal signed
+   equation-(1.13) integral. Inner finiteness/integrability is derived only
+   AE in partner velocity, never strengthened to every slice. The kernel,
+   post velocities, outer velocity measure and inner full-sphere measure
+   are unchanged; there is no one-half or diameter factor.
+5. IntervalDuhamelSignedIntegral (Codex) consumes the finite/measurable
+   interval solution and the exact collision bridge to prove the actual
+   nested signed time/velocity/sphere formula (A.6). It retains C241's
+   explicit time-integrability premise, proves [0,t] is contained in [0,T]
+   before substitution, and adds no outside-time or joint-measurability
+   premise. The representation gap from gain.toReal minus loss.toReal
+   to the signed real collision integral is closed for this finite wrapper.
+
+Exact integration:
+The first three modules are Fable's sources, with only two import renamings
+and the anonymous root-fiber instance named explicitly
+Boltzmann.Molecule.instFiniteExactDefinition320FRootFiber.
+The B1 source is byte-identical to Fable's final version; public registration
+follows ACTUAL source order, with LayerBounds.sum_atomLayer_eq_sum_Icc first,
+not the stale order in the handoff. No mathematical proof body was weakened.
+Two independent reviews checked the count/code chain; a separate review
+checked the real-integral and signed-Duhamel proofs.
+
+Remaining exact frontier:
+Finite corrected regular-F fibers and their enumeration are now proved,
+but full fixed-size/fixed-rho Proposition 7.2 and the error variants remain
+open. Next Track B work is the quantitative counting bound, not another
+assumed finite-code package. The Section-5 actual weighted/domain
+correspondence remains open; C241 raw noninjectivity does not imply weight
+vanishing. A read-only scout found no consumed-fixed-to-empty-physical-support
+bridge. A conservative next Track A route is an exact all-edge form formula
+and recovery from cut data plus the finite set of consumed fixed boundaries,
+on the existing carriers, before any global decorated correspondence.
+Theorem 1 remains unfrozen and unproved: time integrability/analytic estimates,
+solution-class convention, external regularity existence, real-parameter
+hierarchy and the actual convergence bound are not discharged here.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Molecule/ExactDefinition320SizeBound.lean | 250 | 12716 | 2 | 9 | 0 | a31871835f4115f49753b16ec7565cd70a327177f85608edd3bcb702dbaa6c99 |
+| Boltzmann/HardSphere/ExactDefinition320RawCarrierBounds.lean | 461 | 22499 | 3 | 27 | 0 | 819bc519d471b3264907a1b28307185b33ed5bee67ffdf66b5ec5cdbce214f44 |
+| Boltzmann/HardSphere/ExactDefinition320FRootFiberFinite.lean | 247 | 11321 | 6 | 20 | 0 | 1e08912cdf1a77ec8c9b50bab9d09feef85603246b57ee2071a556a7e552ca0c |
+| Boltzmann/Kinetic/CollisionRealIntegral.lean | 263 | 14068 | 2 | 16 | 0 | ed41e03fb56ac6f50fe65475bef7f22518f746fea39c21d558c525541c456fe7 |
+| Boltzmann/Kinetic/IntervalDuhamelSignedIntegral.lean | 105 | 5111 | 2 | 2 | 0 | 5f0a48d1877fb9e0e64f435165b3f404af4757722d2d26c5eed00d1cdfe91ba9 |
+
+Five modules: 1326 lines / 65715 bytes / 15 imports / 74 explicit public
+declarations / no private declarations. Both registries append all 74 FQNs
+once in source order, including the explicitly named instance. No dependency
+lock, shared definition, legacy T1 signature or Fable-owned file is changed.
+
+Audit-tool compatibility fix:
+The first full run stopped at gate 5 because the existing result parser
+treated the apostrophe in the valid public name LayerBounds.ext' as the
+closing output quote. Strict Lean compilation of the complete audit had
+already passed. scripts/check_axioms.py now recognizes the closing quote
+by its following status and confines names to one line. The axiom allowlist,
+expected declarations, missing/extra-result checks and rejection behavior
+are unchanged. Regression cases for ordinary names, one/two apostrophes,
+multiline axiom lists and no-axiom names passed; the corrected audit passed
+all 8107 declarations. The script is frozen at SHA-256
+1b6039b1cd0f219e79a7242a2a428ce94e915547a1541d79330e093ecb6b100b
+(93 lines / 3064 bytes). No public theorem was renamed to evade the audit.
+
+Verification (completed before the local checkpoint):
+All five promoted production sources passed individual strict compilation
+with trust=0, warningAsError=true and autoImplicit=false. The generated
+umbrella and complete scripts/AxiomAudit.lean also passed that same strict
+command after the full build. The final stable-index scripts/verify.sh run
+passed all ten gates: 9756 build jobs; 1100 umbrella modules; 1101
+trust-scanned Lean files; a 1100-module/2330-edge internal import DAG;
+8107 axiom-audited declarations using only Classical.choice, Quot.sound and
+propext; 10260 blueprint declarations; 18 English documentation files;
+20 link-audited files and 11 local links. Gate 9 explicitly skipped absent
+Boltzmann/Examples.lean, not an examples compilation. Generated/dependency
+cleanliness passed. The final run is recorded separately from the earlier
+parser failure in tmp/codex-c242-verify-final.log.
+Independent source/registry/metric and parser reviews passed. Original
+Fable source and handoff hashes were rechecked unchanged. This final ledger
+actualization changes documentation only; no production source, registry,
+generated import, dependency lock or verification script changes afterward.

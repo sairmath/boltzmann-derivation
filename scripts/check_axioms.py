@@ -12,8 +12,10 @@ ROOT = Path(__file__).resolve().parents[1]
 AUDIT = ROOT / "scripts" / "AxiomAudit.lean"
 PRINT_AXIOMS = re.compile(r"^\s*#print\s+axioms\s+(\S+)\s*$", re.MULTILINE)
 RESULT = re.compile(
-    r"'([^']+)'\s+depends on axioms:\s*\[([^\]]*)\]"
-    r"|'([^']+)'\s+does not depend on any axioms",
+    # Lean identifiers may contain apostrophes (for example LayerBounds.ext').
+    # Match the closing quote by its following status, not the first quote.
+    r"'([^\r\n]+)'\s+depends on axioms:\s*\[([^\]]*)\]"
+    r"|'([^\r\n]+)'\s+does not depend on any axioms",
     re.DOTALL,
 )
 ALLOWED_AXIOMS = {"Classical.choice", "Quot.sound", "propext"}
