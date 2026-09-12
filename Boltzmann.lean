@@ -803,6 +803,7 @@ import Boltzmann.HardSphere.TruncatedDynamics
 import Boltzmann.Kinetic.BolNorm
 import Boltzmann.Kinetic.CollisionOperator
 import Boltzmann.Kinetic.FreeTransport
+import Boltzmann.Kinetic.IntervalClassicalSolution
 import Boltzmann.Kinetic.Mass
 import Boltzmann.Kinetic.MildSolution
 import Boltzmann.Kinetic.PaperSolution
@@ -877,6 +878,7 @@ import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
 import Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
 import Boltzmann.Main.Proposition518RepresentationNeutralZeroTimeBridge
 import Boltzmann.Main.StatementCandidate
+import Boltzmann.Main.TheoremOneClassicalStatement
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
 import Boltzmann.Molecule.AllODeletionNormalForm
@@ -1075,11 +1077,15 @@ import Boltzmann.Statistical.ConfigurationAppend
 import Boltzmann.Statistical.ContactBoundary
 import Boltzmann.Statistical.Correlation
 import Boltzmann.Statistical.CorrelationError
+import Boltzmann.Statistical.CorrelationErrorIntegrability
+import Boltzmann.Statistical.FiniteCorrelationError
 import Boltzmann.Statistical.GrandCanonical
 import Boltzmann.Statistical.GrandCanonicalActivitySplit
 import Boltzmann.Statistical.GrandCanonicalFixedCardinality
 import Boltzmann.Statistical.GrandCanonicalFixedCardinalityActivity
 import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
 import Boltzmann.Statistical.HardSphereEvolution
+import Boltzmann.Statistical.OriginalCorrelationFinite
 import Boltzmann.Statistical.SymmetricDensity
+import Boltzmann.Statistical.TheoremOneInitialRegularity
 import Boltzmann.Statistical.ZeroTimeCorrelationRepresentation

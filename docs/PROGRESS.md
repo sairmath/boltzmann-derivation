@@ -29148,3 +29148,142 @@ is not established at noninteger logarithms. The concrete example here
 uses epsilon = exp(-2), so its displayed logarithm is an integer; it still
 does not establish the qualitative paper parameter regime. No generic
 floor/power equivalence is asserted by this checkpoint.
+
+## CYCLE 240 (2026-09-12): concrete Theorem 1 definition repair
+
+Scope and source review:
+The user requested repair of the Theorem 1 definition before further proof
+work. This checkpoint adds the concrete target for an explicitly
+classical-along-characteristics interpretation; it does NOT freeze or prove
+the unrestricted paper theorem. The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Complete pages 5--7 and Appendix A pages 188--189 were reread; the printed
+page-6 formulas were visually checked, with equations (1.7)--(1.18) and
+the dimension-only rate (1.34), page 14, used as the source map.
+
+Repaired concrete target:
+Boltzmann.Main.TheoremOneClassicalConclusionAtRate fixes d >= 2 and theta
+before T, beta, A, B0. Its positive epsilon threshold precedes the initial
+datum, solution, epsilon, original-flow witness, positive particle number
+and time. It can depend only on d, T, beta, A, B0. The particle range is the
+literal real inequality s <= |log epsilon|, without a rounded layer cap.
+The actual evolution is originalGrandCanonicalEvolution R hd hepsilon f0
+for the SAME normalized initial datum and diameter.
+
+Definition and representation results:
+
+1. Statistical/TheoremOneInitialRegularity gives normalized probability
+   data, explicit finite values, actual pointwise spatial differentiation,
+   and ONE bound on the SUM of the density and derivative Bol norms.
+   Derivative-field and Euclidean-gradient-field presentations are proved
+   equivalent using genuine HasFDerivAt/HasGradientAt witnesses. The Riesz
+   bridge is isometric. Real normalization is proved to equal one. No
+   arbitrary gradientBound, C1 condition, velocity derivative or lattice
+   unit-ball coverage premise is introduced.
+2. Kinetic/IntervalClassicalSolution restricts collision finiteness and
+   characteristic derivatives to Icc 0 T. HasDerivWithinAt does not inspect
+   values outside this interval; restriction-extensionality is proved.
+   The finite wrapper explicitly supplies measurable finite time slices.
+   The legacy predicate maps to the core only; obtaining the finite wrapper
+   also needs its visible representation fields. The exact bridge to
+   partial_t plus v dot gradient exposes a joint derivative hypothesis.
+   At T = 0 only the derivative clause is dynamically vacuous; initial
+   equality and collision finiteness at time zero remain.
+3. Statistical/OriginalCorrelationFinite proves the measurability of
+   literal tail marginals and rescaled correlations. Exact head-tail
+   Tonelli transport, INDIVIDUAL sector mass conservation, and the finite
+   exponential activity series give a finite integrated correlation for
+   every s and nonnegative time. The derived correlation is finite almost
+   everywhere and its real representative is integrable. No Maxwellian,
+   main estimate or assumed correlation finiteness is used; no termwise
+   inference is made from total grand-canonical mass.
+4. Statistical/FiniteCorrelationError retains an ENNReal numerical bound
+   and explicitly guards both finite density representatives. It proves
+   exact equality with the extended integral of the real absolute
+   difference; a finite bound forces a finite error BEFORE using toReal.
+5. Statistical/CorrelationErrorIntegrability proves the real difference
+   and its absolute value integrable under the explicit measurable
+   representation conditions. It proves exact equality with the ordinary
+   real L1 integral, its bound, and the TWO-WAY equivalence between the
+   guarded bound and integrability plus the real absolute-value bound.
+6. Main/TheoremOneClassicalStatement instantiates both finite guards and
+   all measurability premises from the ACTUAL ensemble and admitted
+   solution. Its finiteCorrelationErrorBound_original_iff proves that the
+   guards add no analytical hypothesis to this target. Its companion
+   finiteCorrelationErrorBound_original_iff_integrable_integral_abs_le
+   proves exact equivalence with the genuine real L1 conclusion.
+   Explicit-rate and existential-rate formulations are separated, with
+   the implication proved. The separate WithGlobalRegularity package
+   requires Nonempty OriginalHardSphereRegularityInput and hence cannot
+   hold merely because its universal witness type is empty. This is a
+   package including GLOBAL Proposition-1.2 input existence, not just the
+   fixed-dimension printed theorem.
+
+Compatibility and precise nonclaims:
+The old MainStatementModel, concreteMainStatementModel and
+PaperBoltzmannSolution signatures and proof bodies are unchanged. Their
+headers now explicitly mark the incomplete/extended-time legacy status.
+In particular no old arbitrary-W statement is claimed equivalent to the
+new target. Existing conditional theorem consumers still need explicit
+migration; no final correlation estimate or external regularity inhabitant
+has been constructed.
+
+The source does not explicitly specify weak versus classical initial
+gradients or a complete solution class. The new initial predicate uses
+pointwise classical spatial differentiation; the solution predicate uses
+classical differentiation ALONG CHARACTERISTICS. Separate time and spatial
+derivatives are not inferred without the explicit joint-derivative bridge.
+No weak-to-classical or general source-solution equivalence is claimed.
+Therefore T-1 remains UNFROZEN. This is a concrete, audited, scope-explicit
+repair of identified defects, not certification that every semantic issue
+of the original paper interface has been resolved.
+
+No shared Definition-3.20/5.7 carrier or Fable counting source was changed.
+Fable's generic raw-size, encoding and fixed-literal-root counting work
+can continue. The existing natural floor/power parameter correspondence,
+the old/new F bridge, the Section-5 weighted gluing identity, full
+Proposition 7.2 and Theorem 1 proof remain outside this checkpoint.
+The heartbeat remains paused; this scoped repair does not authorize
+resuming autonomous proof work.
+
+Exact source freeze (legacy rows have no new public declarations):
+
+| Source | Lines | Bytes | Imports | New public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Statistical/TheoremOneInitialRegularity.lean | 196 | 10119 | 3 | 15 | 0 | e607e790fc70fb78a12bbc44e3079bafffb065c2d718303cf9e5be4369a1b1d2 |
+| Boltzmann/Kinetic/IntervalClassicalSolution.lean | 289 | 14472 | 2 | 18 | 0 | fb57927ab99832708615838459da9cd40285cf90ff4e83d04912c746aef11445 |
+| Boltzmann/Statistical/FiniteCorrelationError.lean | 115 | 5580 | 1 | 8 | 0 | 5b533fd6733b6f79023cfe0f594c998bc0aa9c031ba63b721515ed926f3eaaf4 |
+| Boltzmann/Statistical/OriginalCorrelationFinite.lean | 236 | 11394 | 2 | 8 | 1 | 6d502fae46404000b2e1a426906ddd78e87fc6ecf8928e703495cfb48dfe820f |
+| Boltzmann/Statistical/CorrelationErrorIntegrability.lean | 184 | 8861 | 1 | 11 | 0 | 3e3c75b69cff2bc64f66c84dbbc2a18199c9d0f39d31544b6818910550b9f7cb |
+| Boltzmann/Main/TheoremOneClassicalStatement.lean | 170 | 8923 | 7 | 9 | 0 | 7fa173e536e4000b9c8b5123bbf11ca69ca69549735fb5a7140192026b75c9c7 |
+| Boltzmann/Main/ConcreteModel.lean | 144 | 6910 | 3 | unchanged | 0 | 3a6d1a2646dd5db4d841b783897ed63b84e85911b23764ef131265625b701056 |
+| Boltzmann/Kinetic/PaperSolution.lean | 132 | 5831 | 1 | unchanged | 0 | 47863298dbfd9ccf91a97a8f69aafacf571a3942a428900df4dca69ae0d6bb61 |
+| Boltzmann/Main/StatementCandidate.lean | 99 | 4201 | 2 | unchanged | 0 | 18a9efc65d0745687e58bbafc9f81348a107e96e542c2a2c0ef6ee0c237a48fa |
+
+Six new modules contain 69 explicit public declarations and one private
+instance. Both registries list all 69 exact fully qualified public names
+once, in source order; private declarations are excluded. The three legacy
+files receive documentation-only changes. The generated umbrella is updated
+without changing dependency locks.
+Verified predecessor: 1c422acba7c07ef5bdf6973211a9f95a73aa5fd7 (CYCLE 239),
+which separately checkpoints the previously uncommitted Track A work.
+
+Verification (completed before the local checkpoint):
+All nine new or documentation-touched production Lean files passed the exact
+strict command with trust=0, warningAsError=true, and autoImplicit=false.
+The generated umbrella and the complete scripts/AxiomAudit.lean also passed
+that strict command after the full build completed. The earlier umbrella
+attempt during concurrent rebuilding encountered a temporarily absent
+downstream object; the fresh post-build strict rerun passed without diagnostics.
+The staged-index scripts/verify.sh passed all ten gates: 9747 build jobs;
+1091 umbrella modules; 1092 trust-scanned Lean files; a 1091-module,
+2308-edge internal import DAG; 7998 audited declarations using only
+Classical.choice, Quot.sound and propext; 10151 blueprint declarations;
+17 English documentation files; 19 link-audited files and 11 local links.
+Gate 9 explicitly skipped absent Boltzmann/Examples.lean; no examples
+compilation is claimed. The generated/dependency cleanliness gate passed.
+An independent read-only QA checked all 69 new registrations exactly once
+in source order, the unregistered private instance, absence of scratch
+imports, exact source metrics/hashes in all four ledgers, and the actual
+generated-W premises of the two-way real-L1 bridge.
+No dependency lock, Fable source or shared molecule definition changed.

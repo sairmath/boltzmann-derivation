@@ -3,7 +3,22 @@ import Boltzmann.Kinetic.PaperSolution
 import Boltzmann.Statistical.CorrelationError
 
 /-!
-# A concrete instance of the Theorem-1 representation model
+# Legacy incomplete instance of the Theorem-1 representation model
+
+AUDIT STATUS (2026-09-12): this compatibility model is NOT the concrete
+statement of paper Theorem 1. The reviewed replacement for the explicitly
+classical-along-characteristics route is
+`Boltzmann.Main.TheoremOneClassicalConclusionAtRate`, in
+`Boltzmann.Main.TheoremOneClassicalStatement`.
+
+This old model leaves `W` arbitrary and unconnected to epsilon and the initial
+datum, omits probability normalization, uses an unconstrained gradient-bound
+parameter instead of the joint bound (1.17), and takes `toReal` of an error
+without a finite-error guard. Its old solution predicate also imposes
+conditions outside the stated interval. Existing declarations are preserved
+only so conditional consumers can be migrated explicitly; no theorem about
+this model is silently promoted to the corrected target. The historical
+implementation notes below do not override this audit status.
 
 `MainStatementModel` was written as an interface with three bare types and five
 abstract fields.  The kinetic pieces now exist, so this file builds an instance
@@ -81,10 +96,12 @@ theorem maxwellianEssSupBound_of_sup {beta A : ℝ}
   intro t ht
   exact essSup_le_of_ae_le _ (Filter.Eventually.of_forall (h t ht))
 
-/-- The concrete Theorem-1 model.
+/-- The legacy incomplete Theorem-1 model, retained only for compatibility.
 
-`gradientBound` stands for the `‖∇ₓ f₀‖` summand of equation (1.17), which the
-library cannot yet express; it is supplied by the caller rather than dropped. -/
+The arbitrary `gradientBound`, sector evolution and unguarded `toReal` field
+are not a faithful instantiation of Theorem 1. Use the explicitly scoped
+`TheoremOneClassicalConclusionAtRate` target for the repaired definition;
+the new initial-regularity module expresses the actual joint gradient bound. -/
 def concreteMainStatementModel
     (gradientBound : ℝ → ℝ → NonnegativePhaseDensity d → Prop) :
     MainStatementModel d where
