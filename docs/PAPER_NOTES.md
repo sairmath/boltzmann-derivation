@@ -541,3 +541,22 @@ one-A spatial-essential localization by substituting postPartner into
 the arbitrary-u localizer BEFORE measurable Fubini. No general second
 outgoing null map is used. These expressions are neither phase ESS nor
 the ordinary Bol norm; their comparison and finite evolution remain open.
+
+## C265: constructed fixed-time physical representatives
+
+Actual normalized small-ball averages now prove joint phase measurability
+of the spatial Lipschitz representative. True one-Lipschitz clipping to
+[0,max A 0] and exact Gaussian cancellation yield a finite nonnegative
+density with a pointwise Gaussian cap, while preserving the source phase
+AE class and weighted spatial Lipschitz constant. Actual unit mass and
+every-point physical collision finiteness are proved for this candidate.
+
+This is fixed-time existence, not time-joint selection or equality of
+original exceptional values. For time selection, product-null equality
+could lose exceptional time slices. The next exact route uses a countable
+dense set of admitted times and actual characteristic continuity before
+extending a closed inequality to all times. No velocity continuity enters.
+
+The spatial-essential loss and full Q localization are now proved with
+unchanged all-velocity local carriers, actual certificates and factor two.
+Finite unweighted ordinary norms and full (A.5) remain separate.
