@@ -31128,3 +31128,106 @@ Only these four verification-ledger blocks are actualized after the
 stable-index run; no Lean source, registry or dependency input changes.
 Fresh English, documentation-link and whitespace checks and an independent
 final staged-snapshot review precede the local checkpoint. No push.
+
+## CYCLE 258 - The genuine ordinary-norm free-transport term on the full time interval
+
+Date: 2026-09-12. Clean verified predecessor:
+079b895f762b1aa0a454a4b4b87dc6442a943daa (C257).
+The actual free term in (A.6) is now bounded in the ORIGINAL ordinary
+Bol norm on every admitted time, including zero time and a zero-length
+interval. No velocity or phase regularity is required for this result.
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 were reread for the
+original joint initial bound, actual shift in (A.6), and the free-term
+summation on page 189. The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The original normalized initial density, sign of transport, ordinary
+closed-cell/all-velocity suprema and lattice carriers are unchanged.
+
+Closed actual dependencies:
+
+1. FreeTransportGaussianShell proves genuine dyadic coverage of
+   r*norm(v), with the bound on abs(r)*norm(v) and the Gaussian tail
+   exp(-c*r*norm(v)^2) <= exp(c/(8*T))*exp(-c/(8*T)*(2^n)^2).
+   The n = 0 branch exactly cancels its low-shell Gaussian, including
+   zero velocity. Higher shells use the proved displacement tail at
+   zero partner velocity after full-Gaussian <= half-Gaussian.
+   No collision kernel, normal, density or regularity is involved.
+2. FreeTransportBolNorm proves the weight-difference factorization at
+   EVERY actual shifted point (x-r*v,v), without division or finite
+   density assumptions. The actual shell and neighboring-cell bound
+   then give a pointwise free-term localizer. Taking the ORIGINAL
+   ordinary supremum and summing with genuine lattice multiplicity
+   yields the ordinary Bol-norm bound by
+   exp(c/(8*T))*dyadicBolLocalizationCoefficient(c/(8*T),d)
+   times the initial Bol norm. That numerical coefficient is finite for
+   c,T > 0 and independent of r. Infinite density/norm values remain
+   admissible in the extended inequality. The explicit Euclidean cover,
+   weight decay and 0 < r <= T remain; there is no A, essential bound,
+   extra regularity, solution or desired-norm premise.
+3. TheoremOneFreeTransport applies this result to the ACTUAL initial
+   density and explicit decreasing weight. The density bound is derived
+   from the unchanged JOINT initial density-plus-gradient bound after
+   the exact real/ENNReal norm identity; it is not a new hypothesis.
+   The coefficient depends only on beta,T,d, equals one for T = 0,
+   and equals one plus the positive-time coefficient for T > 0.
+   Its finiteness is proved independently of the data. The actual bound
+   holds for every t in Icc 0 T: identity transport handles t = 0,
+   and t > 0 supplies T > 0 before using the positive-gap theorem.
+   Both the initial gradient input and all endpoint cases are preserved.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/FreeTransportGaussianShell.lean | 84 | 3682 | 2 | 2 | 0 | e05ea1da47e9fad89f7afe63fdd74968e57da1cdb2aa2da297279673a1a0d975 |
+| Boltzmann/Estimates/FreeTransportBolNorm.lean | 148 | 7310 | 3 | 3 | 1 | 8806bdc813fb814d7cc9cf03967368f50ad0d9b5333a187f0f1487f5583db751 |
+| Boltzmann/Main/TheoremOneFreeTransport.lean | 108 | 5038 | 2 | 3 | 0 | 70fa3ef71a978a4cf6e7826742570120b0c76ce59f0895596ab6418fbf9cc604 |
+
+Three modules: 340 lines / 16030 bytes / 7 imports / 8 explicit public
+declarations (1 definition and 7 theorems) / 1 private theorem. Both
+registries append exactly those eight FQNs once in source order.
+Only two scratch imports change on promotion (18 added bytes); the
+scalar-shell module is byte-identical. All final scratches passed
+strict compilation and their complete public axiom audits with only
+the permitted standard trio. Root and independent workers reviewed
+every source and endpoint. A private exponent proof was made explicit
+to remove a tactic suggestion before the final empty-log strict run;
+no statement or dependency changed.
+
+Remaining exact frontier:
+The genuine free term is closed under the explicit cover; the nonlinear
+Duhamel and gradient propagation estimates are NOT thereby proved.
+C259 scratch geometry has now genuinely proved the fixed-incoming
+FIRST outgoing velocity null-set pullback using exact full-sphere polar
+coordinates, positive radial density, signed radii, and a genuine
+orthogonal scalar-coordinate pullback. This does not restrict pair AE
+statements to a velocity fiber. Stronger every-fixed-velocity / AE-position
+gain/loss consumers are being composed and audited in scratch.
+Evolved spatial regularity, source-faithful general time-norm regularity,
+a preliminary finite bound, nonlinear density/gradient propagation and
+(A.5) remain open. No full-phase regularity is inferred from the source's
+spatial-gradient assumption. The literal unit-ball cover holds iff
+d <= 4; the faithful higher-dimensional route remains open.
+Physical contexts, weighted (5.88), full Propositions 3.25, 7.2 and
+6.1--6.3 and convergence remain unproved. Fable's separate B2.4 work
+and original files are untouched; the ten-minute heartbeat is unchanged.
+
+Verification:
+All three production modules passed fresh strict compilation at trust zero,
+warnings as errors and autoImplicit false BEFORE the full build; every
+strict log is empty. The AFTER-build strict umbrella run also exited zero
+with an empty log. The stable-index ten-gate run exited zero and ended
+"All local verification checks passed": 9819 build jobs; 1163 umbrella
+modules; 1164 trusted Lean files; 2441 internal import edges; 8359 public
+axiom-audit declarations, using only Classical.choice, Quot.sound and
+propext; 10512 blueprint declarations; 18 English-documentation files;
+20 documentation files and 11 local links. Gate 9 reported the expected
+absence of Boltzmann/Examples.lean rather than compiling examples.
+After the gates, only these four identical verification blocks and the
+stale CC_HANDOFF top operational-frontier summary were actualized; fresh
+English, documentation-link and whitespace checks and independent final
+staged-snapshot review are required before the local checkpoint.
+No source, generated import, declaration registry or dependency changed
+after verification. No push or heartbeat change is made.

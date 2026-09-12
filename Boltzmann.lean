@@ -51,6 +51,8 @@ import Boltzmann.Estimates.ExcludedOverlap
 import Boltzmann.Estimates.ExponentialGaussianMoment
 import Boltzmann.Estimates.FinalTimeCommonContextBridge
 import Boltzmann.Estimates.FinalTimeRepresentationBridge
+import Boltzmann.Estimates.FreeTransportBolNorm
+import Boltzmann.Estimates.FreeTransportGaussianShell
 import Boltzmann.Estimates.GaussianCollisionMajorant
 import Boltzmann.Estimates.GaussianCollisionMajorantIntegrable
 import Boltzmann.Estimates.GaussianCollisionMoment
@@ -943,6 +945,7 @@ import Boltzmann.Main.TheoremOneClassicalStatement
 import Boltzmann.Main.TheoremOneCollisionLocalization
 import Boltzmann.Main.TheoremOneDecreasingWeight
 import Boltzmann.Main.TheoremOneErrorIntegrable
+import Boltzmann.Main.TheoremOneFreeTransport
 import Boltzmann.Main.TheoremOneMassNormalization
 import Boltzmann.Main.TheoremOneWitnessIndependence
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
