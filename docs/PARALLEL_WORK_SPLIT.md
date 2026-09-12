@@ -380,3 +380,18 @@ normalization bridge. Fable's quantitative molecule route remains separate;
 no full Proposition 7.2 or Theorem 1 is claimed. Shared definitions, all
 verification gates, original Fable deliverables and heartbeat policy are
 unchanged. Only Codex integrates and commits; no worker pushes.
+
+## C251 execution update
+
+Codex consumes derived mass in the actual collision and repaired Theorem-1
+interfaces, proves exact evolved tensor normalization, and derives genuine
+real equation-(1.18) error integrability before any convergence estimate.
+No desired small-error bound is assumed in these consumers. The ordinary
+integral equivalence removes only the now-proved integrability premise.
+Independent C252 workers address the exact half-singular Volterra kernel,
+the actual collision-kernel time singularity, and literal Euclidean-ball
+spatial localization. These remain separate from actual (A.5) propagation;
+no AE bound is silently upgraded to a pointwise local supremum and no
+all-dimensional cover is assumed. Fable's B2.4 ownership and original
+deliverables remain unchanged. Codex owns integration and verification;
+the ten-minute heartbeat is unchanged and no worker pushes.

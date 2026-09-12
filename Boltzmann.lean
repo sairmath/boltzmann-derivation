@@ -39,6 +39,7 @@ import Boltzmann.Estimates.IntervalCollisionMassBound
 import Boltzmann.Estimates.IntervalDuhamelAE
 import Boltzmann.Estimates.IntervalMassConservation
 import Boltzmann.Estimates.IntervalMassPropagation
+import Boltzmann.Estimates.IntervalUnitMassConsequences
 import Boltzmann.Estimates.IntervalWeightedMass
 import Boltzmann.Estimates.IntervalWeightedVolterra
 import Boltzmann.Estimates.LatticeBallsCoverDimension
@@ -917,6 +918,8 @@ import Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
 import Boltzmann.Main.Proposition518RepresentationNeutralZeroTimeBridge
 import Boltzmann.Main.StatementCandidate
 import Boltzmann.Main.TheoremOneClassicalStatement
+import Boltzmann.Main.TheoremOneErrorIntegrable
+import Boltzmann.Main.TheoremOneMassNormalization
 import Boltzmann.Main.TheoremOneWitnessIndependence
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Main.ZeroTimeInitialSeriesBoundary

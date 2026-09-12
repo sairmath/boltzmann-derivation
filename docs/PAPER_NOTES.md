@@ -262,3 +262,20 @@ parameter, essential Gaussian bound, initial normalization and permitted
 time remain in the final theorem. No general weak/classical solution
 identification or (A.5) follows. The repaired Theorem-1 convergence target
 and physical/external-input boundaries are unchanged and still unproved.
+
+## C251: actual normalization and error integrability before convergence
+
+The normalized interval mass theorem now gives real density integral one
+and whole-phase collision integrability/cancellation without added mass
+premises. The repaired target's exact 2*beta essential bound yields a
+probability wrapper whose function is definitionally the actual f t.
+Every literal labeled tensor product is normalized, including N = 0.
+
+The comparison multiplied by the unchanged non-overlap indicator has
+integral at most one. Combined with the actual original-flow correlation's
+finite integral, this proves genuine real correlation-error integrability
+independently of the desired rate. Its extended counterpart is finite using
+the proved AE finite-density bridge. The target is now equivalent to the
+ordinary absolute-integral inequality alone. That numerical inequality,
+its uniform threshold, (A.5), and the general source solution-class bridge
+remain open; no definition, normalization or external-flow boundary changes.
