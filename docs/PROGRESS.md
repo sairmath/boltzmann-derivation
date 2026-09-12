@@ -31006,3 +31006,125 @@ Only these four verification-ledger blocks are actualized after the
 stable-index run; no Lean source, registry or dependency input changes.
 Fresh English, documentation-link and whitespace checks and an independent
 final staged-snapshot review precede the local checkpoint. No push.
+
+## CYCLE 257 - Actual Theorem-1 collision inputs and source-compatible spatial representation
+
+Date: 2026-09-12. Clean verified predecessor:
+1ec8ea2d09d2e76749f89572b9e6e487015d0599 (C256).
+The actual repaired Theorem-1 solution now supplies every analytic input
+of the positive-gap AE collision estimate. The original initial density's
+spatial regularity is genuinely derived, while velocity regularity is
+neither required nor inferred.
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 were reread, including
+(1.15)--(1.17), the entire Appendix-A proof and its supremum step.
+The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Theorem 1 requires d >= 2 and bounds only the INITIAL SPATIAL gradient;
+it imposes no velocity continuity. The implementation preserves the
+original data, all velocity values and the exact interval/weight inputs.
+
+Closed actual dependencies:
+
+1. TheoremOneCollisionLocalization applies the collision estimate to the
+   ACTUAL finite interval solution and original source essential bound
+   at 2*beta. For 0 <= s < t <= T, the existing explicit weight
+   2*beta-beta/(T+1)*time supplies both comparisons, the positive rate
+   and exact difference. The solution supplies measurable slices and
+   its actual collision-finiteness certificate at the shifted phase
+   point. No extra partner bound, finiteness, regularity or weight
+   hypothesis remains beyond the source inputs, explicit cover and times.
+   The conclusion remains AE in phase, with cell membership inside it.
+2. CollisionLocalizationCoefficient sums the actual lattice-center,
+   dyadic and neighboring-cell majorants in the correct order. The
+   radius 2^n+2 and ordinary local suprema remain literal. Its exact
+   numerical coefficient retains factor two, actual Gaussian/full-sphere
+   mass, one A, low-shell exponential and proved multiplicity series.
+   It is finite for positive beta, c and T, independently of any norm.
+   The square-root time factor is EXACTLY identified with r^(-1/2),
+   matching the proved scalar Volterra kernel. Infinite norms are allowed.
+3. BolLocalSupSpatialBridge keeps EVERY velocity universally quantified
+   BEFORE the AE-position bound. Under explicit SPATIAL lower
+   semicontinuity at each velocity, it upgrades that bound on the
+   original closed spatial ball, including its boundary and d = 0.
+   Its exact representation is iSup_velocity of essSup_position, NOT
+   an essential supremum over phase space.
+   For the ACTUAL repaired initial datum, spatial differentiability
+   gives real-density continuity; the exact finite real/ENNReal inverse
+   gives original-density continuity; finite constant Maxwellian
+   multiplication gives weighted continuity and spatial lower
+   semicontinuity. The initial representation therefore has its needed
+   regularity PROVED, with no velocity or evolved-regularity assumption.
+4. ParameterizedEssSup proves a generic UNCONDITIONAL measurability
+   theorem from joint measurability and an s-finite integrated measure.
+   Its parameter carrier is arbitrary measurable, with no topology,
+   parameter measure, finite value or lower-semicontinuity premise.
+   Exact strict-superlevel section measures characterize the Iic
+   preimages. No new Bol norm or ordinary-supremum equivalence is defined.
+5. BolNormParameterMeasurable is explicitly OPTIONAL and CONDITIONAL.
+   Full-cell weighted lower semicontinuity gives measurability of the
+   actual ordinary closed-cell supremum and its lattice sum by a
+   separable-index theorem. The actual solution supplies time
+   measurability on the literal Icc subtype, but NOT that regularity.
+   No outside-time dynamics or finite norm is assumed. Its full-phase
+   regularity premise need not hold even initially for admitted source
+   data and is not the universal source route.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/CollisionLocalizationCoefficient.lean | 103 | 4689 | 2 | 4 | 0 | e9963bf60ff88af201634d1ffa6af56bb6edf4d64a1a70a08ebdab39bb0edadb |
+| Boltzmann/Main/TheoremOneCollisionLocalization.lean | 82 | 3976 | 2 | 1 | 0 | 6eb30a655cc34def24c122aad923c300413a909d814269cb170a016d5efbc29c |
+| Boltzmann/Estimates/BolNormParameterMeasurable.lean | 123 | 6119 | 4 | 4 | 0 | 30d43c4d090751d6d790980316b371be6e44239bfd268b699a89eb733886e0e6 |
+| Boltzmann/Estimates/ParameterizedEssSup.lean | 64 | 2596 | 3 | 1 | 0 | d7f661728eee385ceab269dcc42fa7a336161f3582e854e8ad13732248415d6e |
+| Boltzmann/Estimates/BolLocalSupSpatialBridge.lean | 176 | 9222 | 5 | 7 | 1 | b709329ab115dad655394f79f76fd958f9a610530fda816db72f3814563bbdb5 |
+
+Five modules: 548 lines / 26602 bytes / 16 imports / 17 explicit public
+declarations (1 definition and 16 theorems) / 1 private theorem. Both
+registries append exactly these seventeen FQNs once in source order,
+including the five actual initial-regularity namespace methods.
+Only two scratch imports change on promotion (18 added bytes); the
+other three sources are byte-identical to their frozen scratches.
+All five scratches passed strict compilation and full public axiom
+audits using only the permitted standard trio. Independent full-source
+reviews and root review passed. No target or solution definition,
+dependency, source convention or verification gate was weakened.
+
+Remaining exact frontier:
+The AE-phase collision bound is not yet a bound for EVERY incoming
+velocity. A source-compatible route requires a genuine fixed-incoming
+outgoing-velocity null-set pullback, then per-fixed-velocity spatial
+and time arguments. Pair-map preservation cannot be restricted to an
+incoming velocity fiber. The exact geometry remains to be proved.
+Evolved spatial regularity, actual general time-Bol-norm measurability,
+a preliminary finite norm bound, time-integrated density propagation,
+the gradient estimate and (A.5) remain open.
+C258 scratch work proves the genuine pointwise free-transport term and
+its ordinary norm bound without extra regularity or essential-bound
+hypotheses, including an actual initial-data endpoint consumer.
+The literal Euclidean cover holds iff d <= 4; the source-faithful
+higher-dimensional route remains open. Physical contexts, weighted
+(5.88), full Propositions 3.25, 7.2 and 6.1--6.3 and convergence remain
+unproved. Fable's original files and B2.4 route stay separate and
+untouched; the existing ten-minute heartbeat is unchanged.
+
+Verification:
+All five production sources passed fresh trust=0, warningAsError=true
+and autoImplicit=false compilation BEFORE the full build. The AFTER-build
+strict umbrella also passed (all exit 0, empty strict logs).
+The stable-index ten-gate run passed all ten gates:
+9816 build jobs, 1160 modules, 1161 trust-audited Lean files, 2434 internal
+import edges, 8351 fully audited public declarations using only propext,
+Classical.choice and Quot.sound, and 10504 checked blueprint declarations.
+The English check passed 18 files; documentation links passed 20 files
+and 11 local links. Gate 9 explicitly skipped the absent Examples.lean
+target; it did not claim to compile examples. Gate 5 performed the fresh
+full trust-zero public audit, not a reduced or duplicate audit.
+Evidence: tmp/codex-c257-verify.log, the five production strict logs
+and tmp/codex-c257-umbrella-strict-after-build.log.
+Only these four verification-ledger blocks are actualized after the
+stable-index run; no Lean source, registry or dependency input changes.
+Fresh English, documentation-link and whitespace checks and an independent
+final staged-snapshot review precede the local checkpoint. No push.
