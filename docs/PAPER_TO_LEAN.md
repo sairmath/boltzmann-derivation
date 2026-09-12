@@ -13142,3 +13142,105 @@ tmp/codex-c251-umbrella-strict-after-build.log.
 Only the four English ledger verification paragraphs are actualized after
 the full gate; source, registry, generated-import and dependency bytes
 remain unchanged from the verified index.
+
+## CYCLE 252 - Exact Appendix-A singular kernel, displacement and localization primitives
+
+Date: 2026-09-12. Clean verified predecessor:
+c4a433b330d4d5164f76d36794cf868a8c86030a (C251).
+These are proved dependencies of Appendix A, not a proof of its actual
+density or gradient Bol-norm propagation theorem.
+
+Source audit:
+The complete locked-paper pages 188--189 were reread for (A.3)--(A.10),
+the decreasing-weight collision estimate, dyadic displacement argument,
+nearby lattice cells and singular Volterra comparison. The locked PDF
+SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The actual Euclidean unit-ball local supremum, positive collision kernel
+and full unit-sphere carrier are unchanged.
+
+Closed exact primitives:
+
+1. SingularVolterra proves interval integrability of the literal real
+   kernel (t-s)^(-1/2) and its product with a bounded nonnegative
+   AE-strongly-measurable input. The assigned endpoint value does not
+   affect the integral, and T = 0 is retained. The discounted half-line
+   integral is sqrt(pi)/sqrt(rho). A bounded actual-value supremum, not
+   assumed continuity or attainment, proves exponential comparison.
+   Choosing rho = (1 + 2*C*sqrt(pi))^2 gives
+   w(t) <= 2*B*exp(rho*t). The preliminary bound M is a visible hypothesis
+   but is absent from the conclusion. No actual Bol-norm inequality,
+   temporal measurability or preliminary norm bound is proved here.
+2. CollisionTimeGaussianKernel absorbs each actual incoming speed into
+   half the time-energy Gaussian. For c > 0 and r > 0, the actual kernel
+   times exp(-(c*r/2)*(norm(v)^2+norm(v1)^2)) is at most
+   2/sqrt(c*r). The literal weight difference delta <= -c*r gives the
+   same bound. The singular time endpoint is excluded, not assigned a
+   false finite collision estimate.
+3. CollisionDisplacementTail takes the explicit actual incoming shell
+   K <= 2*r*max(norm(v),norm(v1)), with K >= 0 and 0 < r <= T.
+   It derives T > 0 and K^2 <= 4*r*T*energy before division, then the
+   half-Gaussian tail exp(-c*K^2/(8*T)). Splitting the full Gaussian
+   combines that tail with the actual kernel's square-root singularity.
+   This does NOT construct shells or prove their coverage or summation.
+4. BolLocalizationShift proves genuine finiteness of each Euclidean
+   lattice neighborhood, using integer-coordinate bounds. Under the
+   EXPLICIT LatticeBallsCover premise, an actual displacement of norm
+   at most R sends a point of one unit cell into a neighboring cell of
+   radius R+2. Its weighted density is bounded by the actual nearby
+   subtype sum of the original pointwise bolLocalSup. The characteristic
+   version retains arbitrary outgoing velocity u independently of the
+   transport velocity v. No density regularity is required for this
+   geometric estimate. No quantitative count or sum multiplicity is
+   claimed. The existing cover iff d <= 4 is unchanged.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/SingularVolterra.lean | 210 | 10594 | 2 | 5 | 2 | d0ad8e31c4c289f5d78f751ea86726016d259a730b553fae93db72532b056e03 |
+| Boltzmann/Estimates/CollisionTimeGaussianKernel.lean | 96 | 4124 | 1 | 2 | 1 | 86d5d6e6f98d16377a915932628b25c0fe3739f1fe85be6eb5f6c95790d50bdc |
+| Boltzmann/Estimates/CollisionDisplacementTail.lean | 85 | 3611 | 1 | 2 | 0 | 7ae2cb0854cb3ba78f0fd51b4e3b47414d5881ad87c0212b599a055dfb019500 |
+| Boltzmann/Estimates/BolLocalizationShift.lean | 102 | 4675 | 1 | 3 | 0 | a37fedae5d02d79fcb0b004c72d53cc733162a7b8adb688dd95e31aeb5a471f8 |
+
+Four modules: 493 lines / 23004 bytes / 5 imports / 12 explicit public
+theorems / 3 private theorems. Both registries append exactly the 12 public
+FQNs once in source order. Promotion changes only the tail module's scratch
+import; the other three source bodies are byte-identical to their frozen
+scratches. Existing definitions, statement quantifiers, dependency locks
+and trust policy are unchanged.
+
+Remaining exact frontier:
+The current solution wrapper provides characteristic-time continuity and
+joint measurability, NOT evolved phase continuity. Existing essential
+Gaussian/collision/Duhamel estimates are AE in phase space; ordinary
+pointwise bolLocalSup cannot be inferred by taking their supremum.
+Temporal measurability and a preliminary finite bound for the actual Bol
+norm also remain to be derived before using the scalar comparison.
+A source-faithful route in dimensions d >= 5 remains open; the unchanged
+unit-ball cover holds exactly for d <= 4. No new
+continuity, bounded-norm or cover field is silently added to Theorem 1.
+C253 scratch work separately addresses exact lattice multiplicity/counting
+and dyadic Gaussian summability. Actual (A.5), its gradient part, the
+general solution-class bridge, full Propositions 3.25, 7.2 and 6.1--6.3,
+weighted (5.88), physical contexts and convergence remain open. Fable's
+original deliverables and the existing heartbeat are unchanged.
+
+Verification:
+All four production sources passed fresh trust=0, warningAsError=true and
+autoImplicit=false compilation, each with an empty log. The stable-index
+./scripts/verify.sh run exited 0 with all ten checks passed: 9796 build jobs,
+1140 generated modules, 1141 trust-audited Lean files, 2402 internal import
+edges, 8294 public axiom-audit declarations and 10447 blueprint declarations.
+The full fresh strict gate-5 audit used only propext, Classical.choice and
+Quot.sound. English checks covered 18 files; documentation-link checks
+covered 20 files and 11 local links. Gate 9 explicitly skipped the absent
+Examples.lean target. A fresh strict umbrella compile after the completed
+build also exited 0 with an empty log. Evidence is in
+tmp/codex-c252-verify.log and
+tmp/codex-c252-umbrella-strict-after-build.log.
+Only the four English ledger blocks are actualized after the full gate:
+their verification paragraphs and the precise wording distinguishing the
+proved cover iff d <= 4 from the open high-dimensional source-faithful
+route. Source, registry, generated-import and dependency bytes remain
+unchanged from the verified index.

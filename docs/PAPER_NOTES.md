@@ -279,3 +279,21 @@ the proved AE finite-density bridge. The target is now equivalent to the
 ordinary absolute-integral inequality alone. That numerical inequality,
 its uniform threshold, (A.5), and the general source solution-class bridge
 remain open; no definition, normalization or external-flow boundary changes.
+
+## C252: exact primitives between (A.7), (A.9), and singular comparison
+
+The actual positive kernel obeys the source's inverse-square-root time
+bound after half-Gaussian absorption. An explicit incoming displacement
+shell gives the exact remaining Gaussian tail. Ordinary Euclidean lattice
+neighborhoods are finite, and the actual shifted weighted density is bounded
+by nearby pointwise local suprema under the existing explicit cover premise.
+The literal singular Volterra kernel and bounded-input product are genuinely
+integrable; a discounted supremum proves exponential comparison without
+continuity of its scalar input.
+
+These dependencies do not supply the actual Bol-norm Volterra inequality.
+In particular an AE-phase bound cannot be put under an ordinary pointwise
+supremum. The current characteristic solution also does not supply evolved
+phase continuity or measurable, preliminarily finite time-dependent Bol
+norm. No such premise or all-dimensional ball cover is silently introduced.
+Thus (A.5) and its gradient part remain open, alongside the main estimates.
