@@ -264,6 +264,7 @@ import Boltzmann.HardSphere.Equation588InitialForestRealizationCharacterization
 import Boltzmann.HardSphere.Equation588InitialForestSummandBridge
 import Boltzmann.HardSphere.Equation588LabeledInterfaceCompatibility
 import Boltzmann.HardSphere.Equation588LiteralForestRepresentativeCoverage
+import Boltzmann.HardSphere.Equation588LiteralSourceNoninjectivity
 import Boltzmann.HardSphere.Equation588MatchedEndReplacementBoundary
 import Boltzmann.HardSphere.Equation588MaximalEmptyGapIndex
 import Boltzmann.HardSphere.Equation588OrderedAdjacentCompressionBond
@@ -804,6 +805,7 @@ import Boltzmann.Kinetic.BolNorm
 import Boltzmann.Kinetic.CollisionOperator
 import Boltzmann.Kinetic.FreeTransport
 import Boltzmann.Kinetic.IntervalClassicalSolution
+import Boltzmann.Kinetic.IntervalDuhamel
 import Boltzmann.Kinetic.Mass
 import Boltzmann.Kinetic.MildSolution
 import Boltzmann.Kinetic.PaperSolution
@@ -879,6 +881,7 @@ import Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
 import Boltzmann.Main.Proposition518RepresentationNeutralZeroTimeBridge
 import Boltzmann.Main.StatementCandidate
 import Boltzmann.Main.TheoremOneClassicalStatement
+import Boltzmann.Main.TheoremOneWitnessIndependence
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
 import Boltzmann.Molecule.AllODeletionNormalForm
@@ -1076,6 +1079,7 @@ import Boltzmann.Spikes.MoleculeRepresentation
 import Boltzmann.Statistical.ConfigurationAppend
 import Boltzmann.Statistical.ContactBoundary
 import Boltzmann.Statistical.Correlation
+import Boltzmann.Statistical.CorrelationCertificateIndependence
 import Boltzmann.Statistical.CorrelationError
 import Boltzmann.Statistical.CorrelationErrorIntegrability
 import Boltzmann.Statistical.FiniteCorrelationError

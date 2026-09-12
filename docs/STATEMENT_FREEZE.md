@@ -15695,3 +15695,114 @@ in source order, the unregistered private instance, absence of scratch
 imports, exact source metrics/hashes in all four ledgers, and the actual
 generated-W premises of the two-way real-L1 bridge.
 No dependency lock, Fable source or shared molecule definition changed.
+
+## CYCLE 241 (2026-09-12): proof bridges and literal-source noninjectivity
+
+The user resumed proof work after C240 and explicitly requested optimization
+and restoration of the existing heartbeat. Its current status is ACTIVE,
+with a ten-minute cadence on the same thread and automation id. Later user
+stop/pause instructions take priority. This supersedes C240's historical
+pause; no new automation, external push, deadline or Fable ownership is
+implied. The optimized prompt prioritizes actual dependency removal, exact
+source semantics, bounded parallel work, one shared build owner, protected
+Fable files, and verified local checkpoints over repeated interface packages.
+
+Verified predecessor: 0bc71b9 (CYCLE 240), initially clean.
+The locked paper SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The complete source contexts on pages 4--7, 25--27, 47--48, 57--59 and
+188--189 were reread. Figure 11 and the surrounding page-58 explanation
+were visually checked. No statement or shared carrier was changed.
+
+Completed proofs:
+
+1. CorrelationCertificateIndependence transports sectorwise AE equality
+   through the exact measure-preserving ordered head/tail split, AE tail
+   sections, and the countable factorial series of equation (1.11).
+   Generated original-flow correlations are AE independent of the supplied
+   regularity certificate. Their extended equation-(1.18) errors are
+   EXACTLY equal, and their finite-error guards/bounds are equivalent.
+   This works for an arbitrary common comparison density, without new
+   analytic, solution, finiteness or existence assumptions. No termwise
+   assertion is inferred from an aggregate identity.
+2. TheoremOneWitnessIndependence proves the full repaired uniform target
+   equivalent to the complete estimate for any ONE SUPPLIED original-flow
+   witness. The reverse implication uses the actual-error equivalence and
+   reuses the same epsilon threshold for every later witness. All data,
+   solution, diameter, particle and time dependencies remain unchanged.
+   This removes redundant certificate uniformity as a proof obligation; it
+   does not produce a witness, a rate, or an estimate.
+3. IntervalDuhamel proves the actual FTC bridge toward equation (A.6).
+   Collision finiteness is restricted to Icc 0 T. Its ambient zero extension
+   is identified with the exact collision operator on that interval.
+   Forward Duhamel uses explicit interval integrability; endpoint continuity
+   is derived from within-interval classical derivatives, and only interior
+   ordinary derivatives are used. The reverse and the genuine iff explicitly
+   require collision continuity along characteristics on Icc 0 T, including
+   one-sided endpoints. The displayed transport is exactly x-(t-s)v, with
+   unchanged gain/loss kernels and normalization. No outside-time continuity
+   or collision finiteness is imposed. The bare cores concern toReal
+   representatives: finite-density interpretation uses C240's existing
+   finite/measurable wrapper. The explicit formula retains gain.toReal minus
+   loss.toReal; a signed real velocity/sphere-integral expansion remains a
+   separate measurable finite-integral representation bridge.
+4. Equation588LiteralSourceNoninjectivity constructs the canonical ordinary
+   cuts of EVERY admitted literal-forest input's qualified candidate as a
+   second input in the SAME terminal root fiber. It proves exact equality
+   of the two forward outputs and equality of each selected literal root
+   finset. A consumed fixed end makes the selected coarse piece classes
+   unequal even after explicit transport to that identical root carrier.
+   Hence the current forward map is not injective when such an input is
+   present. The C239 numerical window supplies a fully inhabited
+   same-output/different-piece-class example, with no extra kernel, forest,
+   qualification or numerical premise in the existential conclusion.
+   This is noninjectivity across source classes, NOT failure of
+   same-source-class representative independence or of weighted (5.88).
+   The witness is fixed-scale only; it asserts no nonzero physical support,
+   qualitative paper parameter regime or alternative-map impossibility.
+
+Current frontier and exclusions:
+T-1 remains unfrozen and unproved. The source's unspecified initial
+gradient/solution convention, global original-flow input existence, real
+collision-integral representation, Maxwellian-to-integrability estimates,
+actual convergence rate, and migration of conditional Main consumers remain
+explicit obligations. The old/new F bridge, floor-before-power parameter
+issue, source quotient/weighted summation correspondence, and complete
+Proposition 7.2 are not solved here. Do not attempt to force the current raw
+forward map into a bijection; investigate the exact weighted domain and
+retained data. Fable's corrected-carrier raw-size/counting route is unchanged.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Statistical/CorrelationCertificateIndependence.lean | 175 | 8610 | 2 | 7 | 1 | 7b7a87367b0a3f2d9dddbf763d82b2a5ce2206f0850d1b7a11c6dfd441aba997 |
+| Boltzmann/Main/TheoremOneWitnessIndependence.lean | 64 | 3134 | 2 | 1 | 0 | f2c4818ebbcb0cc9f18699ce010de6a36c669b8454766e0ca2112b78ad430f42 |
+| Boltzmann/Kinetic/IntervalDuhamel.lean | 299 | 16198 | 1 | 17 | 0 | b60d24fab719203da224231f3abb026273770889a018a6b6714c1fae41e48f86 |
+| Boltzmann/HardSphere/Equation588LiteralSourceNoninjectivity.lean | 231 | 12045 | 3 | 10 | 4 | 73356b10f663d1fe8f6f50cc3e89f1ed756095b9c9905ea2d8511f54188de8f5 |
+
+Four modules: 769 lines / 39987 bytes / 8 imports / 35 explicit public
+declarations / 5 private declarations. Both registries append the exact
+35 public FQNs once in source order; private helpers are excluded.
+The generated umbrella adds only these four modules. No dependency lock,
+shared molecule definition or Fable source is changed. Independent read-only
+review of the Duhamel proof checked endpoints, proof irrelevance, transport,
+normalization and the finite-density/core distinction.
+
+Verification (completed before the local checkpoint):
+All four production sources passed individual strict trust-zero,
+warnings-as-errors, autoImplicit-false compilation. The generated umbrella
+and complete scripts/AxiomAudit.lean also passed the same strict command
+after the full build completed. The staged-index scripts/verify.sh passed
+all ten gates: 9751 build jobs; 1095 umbrella modules; 1096 trust-scanned
+Lean files; a 1095-module/2316-edge import DAG; 8033 axiom-audited explicit
+declarations using only Classical.choice, Quot.sound and propext;
+10186 blueprint declarations; 17 English documentation files; 19
+link-audited files and 11 local links. Gate 9 explicitly skipped absent
+Boltzmann/Examples.lean; no examples compilation is claimed. The generated
+and dependency-file cleanliness gate passed.
+The full verification precedes this documentation-only status update;
+no production Lean source, registry or generated import changes in that
+update. Independent read-only audits additionally confirmed the interval
+FTC scope and the actual-root-set, coarse-class and qualified-witness
+steps of the noninjectivity proof.
