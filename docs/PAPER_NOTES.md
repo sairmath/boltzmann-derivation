@@ -677,3 +677,32 @@ uncountable common-velocity event is taken. Next, genuine measurable
 dyadic density majorants must yield uniform weighted evolution before
 weight removal. Ordinary norm/gradient propagation and full (A.5) remain
 open, as do every-point source/candidate equation bridges.
+
+## C270: genuine uniform spatial-essential density propagation
+
+The reserved schedule eta(t)=(beta+oldWeight(t))/2 starts at 3*beta/2,
+stays above target beta, and admits the exact positive decay
+beta/(2*(T+1)). Thus C269's fixed gamma<2*beta preliminary control is
+valid uniformly from time zero. Original closed-cell Duhamel and the
+true physical dyadic density majorant now yield actual weighted
+lattice/time evolution. Restricted-time measurability is proved BEFORE
+Tonelli; no measurable uncountable Q-supremum premise is inserted.
+
+Actual finite positive-scale norms and singular-time L1 precede the
+real comparison. The derived Gronwall bound loses its preliminary
+scale-dependent constant, giving a bound uniform in lambda. Exact
+reciprocal-scale monotone convergence then proves the UNWEIGHTED
+all-velocity spatial-essential density sum finite at the original beta.
+For a zero horizon the argument uses the original initial equality
+and JOINT norm. It never collapses an infinite norm/coefficient via
+toReal to prove an analytic bound.
+
+The actual all-v spatial-essential increment now has time LSC,
+finite preliminary size, half-singular L1 and genuine original
+Volterra evolution. It keeps the actual all-v Gaussian amplitude C,
+not original phase-essential A, and both true time integrabilities
+before Duhamel subtraction. Propagating this modulus and constructing
+every-v representatives remain separate next steps. Ordinary spatial
+supremum and actual-gradient bounds, complete (A.5) and Theorem 1
+are still unproved. Literal cells, explicit hcover, original input
+dependencies and all normalizations are unchanged.

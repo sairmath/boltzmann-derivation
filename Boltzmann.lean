@@ -60,6 +60,7 @@ import Boltzmann.Estimates.DuhamelAECongruence
 import Boltzmann.Estimates.DuhamelCharacteristicContinuity
 import Boltzmann.Estimates.DyadicDisplacementShell
 import Boltzmann.Estimates.DyadicGaussianSummability
+import Boltzmann.Estimates.ENNHalfSingularConversion
 import Boltzmann.Estimates.ExcludedOverlap
 import Boltzmann.Estimates.ExponentialGaussianMoment
 import Boltzmann.Estimates.FinalTimeCommonContextBridge
@@ -205,6 +206,9 @@ import Boltzmann.Estimates.Proposition518InitialCapRange
 import Boltzmann.Estimates.Proposition518InitialCloseUnionSpatialDensity
 import Boltzmann.Estimates.SingularVolterra
 import Boltzmann.Estimates.SpatialEssentialDuhamelComparison
+import Boltzmann.Estimates.SpatialEssentialDuhamelDyadic
+import Boltzmann.Estimates.SpatialEssentialIncrementTime
+import Boltzmann.Estimates.SpatialEssentialIncrementVolterra
 import Boltzmann.Estimates.SpatialEssentialTimeLSC
 import Boltzmann.Estimates.SpatialMassLimit
 import Boltzmann.Estimates.SpatialMassWeight
@@ -220,6 +224,7 @@ import Boltzmann.Estimates.WeightedGainMass
 import Boltzmann.Estimates.WeightedLatticeDyadic
 import Boltzmann.Estimates.WeightedLatticeLimit
 import Boltzmann.Estimates.WeightedLatticeLocalization
+import Boltzmann.Estimates.WeightedSpatialDuhamelSummation
 import Boltzmann.Estimates.WeightedSpatialEssentialCollision
 import Boltzmann.Estimates.WeightedSpatialEssentialPreliminary
 import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
@@ -993,7 +998,10 @@ import Boltzmann.Main.Proposition518InitialCloseUnion
 import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
 import Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
 import Boltzmann.Main.Proposition518RepresentationNeutralZeroTimeBridge
+import Boltzmann.Main.ReservedSpatialEssentialVolterra
+import Boltzmann.Main.ReservedWeightFreeTransport
 import Boltzmann.Main.SpatialDuhamelRepresentative
+import Boltzmann.Main.SpatialEssentialDensityBound
 import Boltzmann.Main.SpatialLipschitzRepresentative
 import Boltzmann.Main.SpatialTranslationEssSup
 import Boltzmann.Main.SpatialTranslationPropagation
