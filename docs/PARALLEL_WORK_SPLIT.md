@@ -353,3 +353,16 @@ scratch work separately targets literal initial-forest counting and weighted
 Gaussian/gain estimates for spatial localization. Fable B2.4 ownership and
 all original Fable deliverables remain unchanged. Only Codex integrates,
 stages, runs shared gates and commits; no worker pushes.
+
+## C249 execution update
+
+Codex closes quantitative counting of the literal initial H0/forest factor
+in Proposition 7.2 part 4, on its existing Section-5 carrier. This is not
+Fable's B2.4 molecule enumeration or a claim of the full proposition.
+The analytic lane proves exponential Gaussian moments, exact weighted
+collision exchange and AE weighted gain bounds, integrable spatial
+localization weights and finite weighted phase mass. Unweighted mass
+propagation is still open. Separate C250 scratch tasks own shifted weighted
+gain and scalar Volterra comparison, while Codex alone integrates C249.
+All original Fable deliverables, shared definitions, verification gates and
+the existing heartbeat policy are unchanged. No worker pushes.

@@ -7,7 +7,14 @@ audit trail.
 
 ## Current operational frontier (2026-09-12)
 
-The current verified proof checkpoint is CYCLE 248 below, following clean C247 at
+The current verified proof checkpoint is CYCLE 249 below, following clean C248 at
+015cd98. The literal initial-set/forest choice has a quantitative bound.
+Exact exponential-weighted gain estimates and genuine spatial localization
+weights are now proved, including their finite weighted phase mass.
+The solution Volterra inequality and passage to unweighted mass remain
+open; no unconditional unit mass, full Proposition 7.2, (A.5), or Theorem 1
+is asserted. C250 scratch work continues independently of this checkpoint.
+The previous verified proof checkpoint is CYCLE 248 below, following clean C247 at
 d8c8cfa. Actual literal-forest inputs can be transported to chosen isomorphic
 data carriers by pulling all labels, preserving roots, the same forest and
 the resulting corrected root-fiber class. Collision integrability is now
@@ -7541,3 +7548,116 @@ Final actualization changes only English documentation, followed by fresh
 English/link/whitespace checks; sources, both registries, generated
 imports, verification scripts and dependency locks remain unchanged.
 There is no separate duplicate full strict-axiom run or log.
+
+## CYCLE 249 - Literal forest choice bounds and spatial localization prerequisites
+
+Date: 2026-09-12. Clean verified predecessor:
+015cd98adb58f381c4a0d5d6aca9fbef8758c539 (C248).
+Independent scratch development continued during the preceding full gates.
+The existing ten-minute heartbeat and all verification policies are unchanged.
+
+Source audit:
+Complete locked-paper pages 5--7, 54, 57--59, 62--65 and 188--189 were
+read for the exact source contexts; the source pages 6 and 58 were also
+visually inspected in this run. PDF SHA-256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The initial-forest count is the H0/L factor in Proposition 7.2, proof
+part 4, page 63. The analytic modules are implementation prerequisites
+for the actual (1.13), (1.16), (A.6) mass argument; their auxiliary
+spatial weight is NOT identified with the source Bol norm or (A.5).
+
+Proved dependencies:
+
+1. Equation571InitialForestCount injects the EXISTING full-support forest
+   carrier on literal H0 into its canonical parent function H0 -> H0.
+   Surjectivity of the actual multigraph rootedForestMap recovers every
+   original unordered pair from the non-fixed arrows. This proves the
+   parent encoding injective and Nat.card of that carrier <= |H0|^|H0|.
+   Empty H0 is retained; no nonempty-set forest existence is assumed.
+2. Equation571InitialForestChoiceCount uses the actual dependent H0/forest
+   choices with H0 in powersetCard s0 P. An explicit equivalence retains
+   H0 and the forest while replacing membership by H0 subset P and
+   |H0| = s0. Their combined count is at most choose(|P|,s0)*s0^s0,
+   hence (|P|*s0)^s0. This counts the entire initial-set/forest factor,
+   not layer molecules, matching multiplicities or full Proposition 7.2.
+3. ExponentialGaussianMoment bounds the literal norm(v)*exp(2*c*norm(v)
+   - b*norm(v)^2) by exp(2*c^2/b) times the first Gaussian moment at b/2.
+   Its real integrability and actual nonnegative lower-integral finiteness
+   follow for b > 0 and arbitrary real c, in every finite dimension.
+4. SpatialMassWeight defines w_a(x) = (1 + norm(a*x))^(-(d+1)).
+   Its nonnegativity and upper bound by 1 hold at every real scale;
+   genuine spatial integrability holds for a > 0; it tends pointwise to
+   1 as a tends to zero. The exact shift bound
+   w_a(x+y) <= w_a(x)*exp((d+1)*a*norm(y)) is proved for a >= 0,
+   not assumed. No solution or mass conclusion is encoded in this weight.
+5. WeightedGainMass proves exact weighted collision exchange, explicitly
+   using normal reversal and the fixed-normal collision involution. The
+   velocity weight moves to the actual outgoing velocity. At AE position,
+   faster-speed Gaussian absorption and the symmetric incoming pair give
+   the exponential-weighted gain bound by
+   4 * sphereMass * ofReal A * exponentialGaussianFirstMoment b c d
+   times the actual spatial density, for c >= 0. The coefficient is finite.
+   No global mass or velocity-moment finiteness, exceptional-position
+   upgrade, or outgoing-velocity AE shortcut is used.
+6. SpatialWeightedMass defines the literal weighted phase lower integral.
+   The essential Gaussian bound gives at most ofReal A * gaussianMass b d
+   times the spatial weight integral. A measurable spatial weight with
+   finite integral therefore gives finite weighted mass for b > 0, without
+   assuming the density measurable or its unweighted total mass finite.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/HardSphere/Equation571InitialForestCount.lean | 111 | 5487 | 1 | 4 | 1 | 8ff5ce56e9b06234d56bda0ed3f2fdd47a9aebef086c77ed6db2a91247b26e8c |
+| Boltzmann/HardSphere/Equation571InitialForestChoiceCount.lean | 78 | 3379 | 2 | 4 | 0 | 061ce03c464bebe9027bda599f97ffd74ddc7fe55c7fc68f859b7ea4b2165955 |
+| Boltzmann/Estimates/ExponentialGaussianMoment.lean | 89 | 3766 | 1 | 4 | 1 | adc2965719ef5f60bdce36db9eeb0b8a9d3afc2afc1d56abb299fcc7b9eb3717 |
+| Boltzmann/Estimates/SpatialMassWeight.lean | 108 | 4886 | 2 | 6 | 0 | 24d6f1098f53aa6611ea76b94d84dba8535b38d885b88d249de44a91285507d5 |
+| Boltzmann/Estimates/WeightedGainMass.lean | 250 | 13379 | 2 | 3 | 3 | 1f6ee6226e28a163e19ca8d61426ac2a019f6130ced00bdf3e60e508105e58e8 |
+| Boltzmann/Estimates/SpatialWeightedMass.lean | 78 | 3336 | 1 | 3 | 0 | 8b56a9721d521111d5d97ae6dca4f5105b5450fc66333bd6968c34ff47011e11 |
+
+Six modules: 714 lines / 34233 bytes / 9 imports / 24 explicit public
+declarations (18 theorems, 5 definitions and 1 abbreviation) / 5 private
+theorems. Both registries append exactly those 24 FQNs once in source
+order. Promotion changes only scratch import names. Existing definitions,
+verification scripts and dependency locks are unchanged.
+
+Remaining exact frontier:
+The shifted weighted gain consumer, the solution's weighted Volterra
+inequality, scalar comparison and the passage to unweighted mass are NOT
+proved by this batch. C248's scalar time-mass input remains explicit.
+Unconditional unit mass, (A.5), the general solution-class bridge,
+full Propositions 3.25, 7.2 and 6.1--6.3, physical contexts and Theorem 1
+remain open. Full weighted (5.88) and source-quotient/multiplicity
+correspondence remain separate. C250 scratch work on shifted gain and a
+no-added-continuity Volterra comparison is outside this checkpoint.
+Fable's original sources and handoff remain unchanged.
+
+Verification (completed before the local checkpoint):
+All six production sources and the generated umbrella passed fresh
+trust=0, warningAsError=true and autoImplicit=false compilation.
+The stable-index scripts/verify.sh run passed all ten gates: 9783 build
+jobs; 1127 umbrella modules; 1128 trust-scanned Lean files; a
+1127-module/2376-edge internal DAG; 8244 axiom-audited declarations using
+only Classical.choice, Quot.sound and propext; 10397 blueprint declarations;
+18 English documentation files; 20 link-audited files and 11 local links.
+Gate 9 performed the expected skip for absent Boltzmann/Examples.lean,
+not an examples compilation. Generated/dependency cleanliness passed.
+Gate 5 performed the complete fresh strict audit in its single execution.
+
+Logs: tmp/codex-c249-verify.log and the empty
+tmp/codex-c249-umbrella-strict-after-build.log. The umbrella check began
+only after the complete build succeeded. The six individual production
+strict logs are empty: tmp/codex-c249-forest-production-strict.log,
+tmp/codex-c249-choice-production-strict.log,
+tmp/codex-c249-exponential-production-strict.log,
+tmp/codex-c249-spatial-weight-production-strict.log,
+tmp/codex-c249-gain-production-strict.log and
+tmp/codex-c249-spatial-mass-production-strict.log.
+
+Independent semantic, exact staged-source/registry/freeze and Fable
+baseline reviews passed. Final actualization changes only English
+documentation, followed by fresh English/link/whitespace checks. Sources,
+both registries, generated imports, scripts and dependency locks remain
+unchanged after the complete run. No duplicate full strict-axiom execution
+or log is claimed.
