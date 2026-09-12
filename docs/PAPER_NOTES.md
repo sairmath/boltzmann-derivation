@@ -297,3 +297,21 @@ supremum. The current characteristic solution also does not supply evolved
 phase continuity or measurable, preliminarily finite time-dependent Bol
 norm. No such premise or all-dimensional ball cover is silently introduced.
 Thus (A.5) and its gradient part remain open, alongside the main estimates.
+
+## C253: composing lattice and dyadic summation with actual source inputs
+
+The actual incident-pair carrier is explicitly equivalent to displacement
+and target center. Its finite multiplicity is the true Euclidean lattice
+ball cardinality, bounded by an integer coordinate box without replacing
+the ball. This yields an exact Bol-norm double-sum identity and polynomial
+bound. Actual dyadic Gaussian-polynomial summability then controls the
+literal radius-2^n+2 triple sum by a proved finite coefficient times bolNorm.
+The extended inequality does not require or imply a finite Bol norm.
+
+The explicit weight 2*beta-beta/(T+1)*t retains all permitted numerical
+dependencies, starts at the actual 2*beta initial joint bound and inherits
+the source essential bound by monotonicity. Its positive decay rate gives
+the actual kernel's gap estimate. Neither evolved phase continuity nor
+the actual Bol-norm Volterra inequality is assumed or derived here.
+The unchanged unit-ball cover holds exactly for d <= 4; the high-dimensional
+source-faithful route, (A.5), its gradient part and convergence remain open.

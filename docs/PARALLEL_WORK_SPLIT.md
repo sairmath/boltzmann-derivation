@@ -408,3 +408,16 @@ scratch owners prove lattice reindexing/multiplicity and quantitative
 Gaussian-weighted dyadic summability. Fable's B2.4 route and original
 files remain separate. Only Codex integrates, verifies and commits;
 the heartbeat is unchanged and no worker pushes.
+
+## C253 execution update
+
+Codex integrates exact lattice multiplicity/counting, literal dyadic
+Gaussian summability, their actual nearby triple-sum composition and the
+repaired target's explicit decreasing-weight inputs. This batch has no
+assumed finite norm, new regularity field, or claimed convergence rate.
+C254 workers independently supply dyadic shell coverage and the actual
+one-weighted-density kernel/localization composition. The pointwise/AE
+and time-norm regularity seams remain explicit, alongside the proved
+d <= 4 cover boundary. Fable's B2.4 route and original files remain separate.
+Codex alone integrates, verifies and commits; no worker pushes and the
+existing heartbeat is unchanged.
