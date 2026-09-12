@@ -476,3 +476,27 @@ The extended four-absolute-term majorant is allowed infinite until
 the separate weighted Gaussian estimate is proved. The planned
 Volterra comparison must still use the actual translated Duhamel
 identity and actual time measurability, with all AE quantifiers checked.
+
+## C262: actual collision differences and all analytic time inputs
+
+The actual phase-essential collision difference now has the genuine
+linear-in-increment estimate with coefficient 4*A*D and the full-sphere
+Gaussian integral. Its square-root gap is isolated exactly, without
+ordinary norms, covering, dyadic localization or a horizon exponential.
+Both physical collision certificates stay inside the principal AE
+event; the global essential-supremum form names them explicitly.
+
+The actual essential increment is time measurable on the closed interval,
+has a source-derived finite real bound, and its half-singular time product
+is genuinely integrable. The spatial Duhamel difference also follows
+from two derived time integrabilities and the actual translated phase
+event. These pieces still need to be composed into the true Volterra
+inequality; none is a premise asserting that desired inequality.
+The diagonal time endpoint is measure zero, not a pointwise zero bound
+on the collision difference.
+
+Separately, actual full-sphere rotation proves second-outgoing null
+transport and Gaussian gain finiteness at each fixed velocity in dimension
+TWO. The general tangent derivative is computed and its surjectivity
+proved away from zero tangential displacement. This rank result is not
+an available manifold chart or high-dimensional measure-null argument.

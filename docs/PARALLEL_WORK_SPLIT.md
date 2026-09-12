@@ -566,3 +566,25 @@ The reviewer audits frozen proofs, finite-value steps and staged snapshots.
 Only Codex changes production, registries, documents or shared builds.
 Unique ignored scratches keep worker changes disjoint. Fable's original
 files, the ten-minute heartbeat and local-only commits remain unchanged.
+
+## C262 batched integration and the actual Volterra composition
+
+Codex batches eight fully frozen geometry and analytic inputs into one
+stable-index checkpoint to avoid repeating the full build/audit for
+each small dependency. Every source still receives fresh strict trust-zero
+compilation before the full build, exact registration/freezes and all ten
+project gates. Root and independent review cover every complete source.
+
+The analytic worker composes the actual source schedule, weighted
+collision difference and spatial Duhamel identity into the actual
+phase-essential Volterra inequality. Source-derived finite bounds and
+time measurability/integrability must be used, not assumed conclusions.
+The second worker proves the genuine measurable integral/essential-supremum
+inequality needed for this composition, with correct Fubini scope and
+the actual restricted time measure. The reviewer audits frozen sources,
+endpoint exceptions, lossless real conversions and staged snapshots.
+
+Workers use normalized production imports consistently after promotion
+to avoid duplicate scratch/production declarations. They do not mutate
+the shared build or production files. Fable's protected originals,
+the ten-minute heartbeat and local-only commit policy are unchanged.
