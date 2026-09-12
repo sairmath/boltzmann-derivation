@@ -7,7 +7,13 @@ audit trail.
 
 ## Current operational frontier (2026-09-12)
 
-The current integration is CYCLE 250 below, following clean C249 at
+The current integration is CYCLE 251 below, following clean C250 at
+0487206. The repaired classical Theorem-1 inputs now give normalized actual
+comparison tensors and genuine real correlation-error integrability BEFORE
+any desired small-error bound. The ordinary absolute-integral bridge no
+longer carries integrability as an extra premise. The quantitative epsilon
+rate, the general solution-class bridge and (A.5) remain open.
+The previous verified proof checkpoint is CYCLE 250 below, following clean C249 at
 12e1372. For the existing finite interval-classical solution wrapper,
 normalized initial mass and the source essential Gaussian bound now PROVE
 unit mass throughout the interval. The old mixed/scalar time-mass premise
@@ -7781,3 +7787,97 @@ tmp/codex-c250-verify.log and
 tmp/codex-c250-umbrella-strict-after-build.log. Only these four English
 ledger verification paragraphs are actualized after the full gate; source,
 registry, generated-import and dependency bytes remain the verified bytes.
+
+## CYCLE 251 - Actual normalized consumers and genuine Theorem-1 error integrability
+
+Date: 2026-09-12. Clean verified predecessor:
+048720688f222cddc411c0f9903466f079680392 (C250).
+The existing normalized mass theorem is now consumed by the actual
+interval equation and repaired classical Theorem-1 inputs. No target,
+carrier, solution predicate, collision normalization or numerical
+quantifier dependency changes.
+
+Source audit:
+Complete locked-paper pages 5--7, 62 and 188--189 were reread for the
+normalized initial density, exact essential Maxwellian bound, literal
+equation-(1.18) comparison and the use of mass conservation. The locked
+PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+This is the explicitly classical representative route, not a final freeze
+of the unrestricted source solution notion or a proof of convergence.
+
+Closed consequences:
+
+1. IntervalUnitMassConsequences derives actual whole-phase real density
+   integrability and integral one, whole-phase integrability of the actual
+   gain-minus-loss collision operator, and its zero integral. The physical
+   finite certificate is precisely solution.equation.collision_finite.
+   Former evolved-mass or global-collision-integrability inputs are proved,
+   not restated as premises. The unnormalized full sphere is unchanged.
+2. TheoremOneMassNormalization uses the repaired target's actual
+   maxwellianEssSupBound with the exact parameter b = 2*beta. The initial
+   probability structure supplies unit mass. The constructed probability
+   density has toFun DEFINITIONALLY equal to f t, with an explicit rfl
+   carrier bridge. All actual labeled tensor products have integral one,
+   including the empty particle sector.
+3. TheoremOneErrorIntegrable bounds the literal product/non-overlap
+   comparison integral by one. Its real values are genuinely integrable.
+   The actual original-flow correlation already has finite integrated
+   mass, so the REAL CORRELATION DIFFERENCE is integrable BEFORE any
+   desired convergence bound. The proved AE finite-density bridge then
+   establishes finiteness of the original extended equation-(1.18) error.
+   The guarded target is therefore equivalent to the ordinary
+   absolute-integral inequality without a residual integrability premise.
+
+The final equivalence retains the actual originalGrandCanonicalEvolution,
+its supplied OriginalHardSphereRegularityInput, positive diameter, actual
+f t, literal non-overlap indicator, ambient configuration volume and
+permitted closed-interval time. It neither derives a small error nor
+selects a diameter threshold. The original-flow input is still supplied,
+not constructed. No initial-gradient premise is needed for these particular
+normalization/integrability consequences.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/IntervalUnitMassConsequences.lean | 110 | 5371 | 3 | 4 | 0 | 4582c92d093515bb326a2383447152b3c11d2efa979525c84ed196a97793fc72 |
+| Boltzmann/Main/TheoremOneMassNormalization.lean | 83 | 3750 | 2 | 4 | 0 | 8a0298cbe5fa85c923b6852f8203a08da9673ad6938930098577bbfc250e6c40 |
+| Boltzmann/Main/TheoremOneErrorIntegrable.lean | 133 | 6465 | 1 | 5 | 0 | 2cda0989fc733781325f5206b938d4ee1d7b9122716964f2fcf0310adeb0318f |
+
+Three modules: 326 lines / 15586 bytes / 6 imports / 13 explicit public
+declarations (12 theorems and 1 definition) / 0 private declarations.
+
+Both registries append exactly the 13 explicit public FQNs once in source
+order. Promotion changes only scratch imports; no source hypotheses or
+proof bodies are altered. The preexisting repaired statement and all
+dependency locks are unchanged. No project axiom, unfinished proof or
+alternate trust device is added.
+
+Remaining exact frontier:
+The actual normalized interval route has unit mass, real density and
+collision L1, normalized comparison tensors and genuine real correlation
+error integrability. The error's smallness at a dimension-only power of
+epsilon remains open. So do Bol-norm/gradient propagation (A.5), the
+general source solution-class bridge, physical contexts, full
+Propositions 3.25, 7.2 and 6.1--6.3 and weighted (5.88). Independent C252
+scratch work targets the exact singular Volterra comparison and literal
+Euclidean-ball localization. Those are not assumed solved here. Fable's
+original deliverables and the existing heartbeat are unchanged.
+
+Verification:
+All three production sources passed fresh trust=0, warningAsError=true and
+autoImplicit=false compilation, each with an empty log. The stable-index
+./scripts/verify.sh run exited 0 with all ten checks passed: 9792 build jobs,
+1136 generated modules, 1137 trust-audited Lean files, 2399 internal import
+edges, 8282 public axiom-audit declarations and 10435 blueprint declarations.
+The full fresh strict gate-5 audit used only propext, Classical.choice and
+Quot.sound. English checks covered 18 files; documentation-link checks
+covered 20 files and 11 local links. Gate 9 explicitly skipped the absent
+Examples.lean target. A fresh strict umbrella compile after the completed
+build also exited 0 with an empty log. Evidence is in
+tmp/codex-c251-verify.log and
+tmp/codex-c251-umbrella-strict-after-build.log.
+Only the four English ledger verification paragraphs are actualized after
+the full gate; source, registry, generated-import and dependency bytes
+remain unchanged from the verified index.
