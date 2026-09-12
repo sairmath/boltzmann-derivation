@@ -519,3 +519,25 @@ all-velocity ordinary Bol norm. The next representation bridge must
 retain arbitrary measurable velocity dependence and explicitly prove
 a.e. equality. Initial joint regularity, the explicit lattice cover
 and all source collision normalizations are unchanged.
+
+## C264: exact slice representatives and actual evolution congruence
+
+The phase-essential modulus now gives a UNIQUE Lipschitz spatial slice
+representative for AE velocity at each fixed physical time. The genuine
+full-support/McShane construction preserves the exact Lipschitz constant.
+Joint measurable selection, nonnegative density realization and original
+exceptional-value identification are not automatic and remain separate.
+
+Phase-AE replacement preserves the actual nested collision gain/loss
+before any finiteness transfer. With explicit candidate joint closed-time
+measurability and physical collision domain certificates, it also
+transfers actual time integrability and the AE Duhamel formula from the
+source, without assuming candidate dynamics. This is not every-point
+classical/mild solution equivalence.
+
+A.9 and free transport now localize with EVERY velocity outside spatial
+essSup, without evolved regularity. The true fixed-v gain has the same
+one-A spatial-essential localization by substituting postPartner into
+the arbitrary-u localizer BEFORE measurable Fubini. No general second
+outgoing null map is used. These expressions are neither phase ESS nor
+the ordinary Bol norm; their comparison and finite evolution remain open.

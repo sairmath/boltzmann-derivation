@@ -18218,3 +18218,132 @@ compilation also exited zero with an empty log. After these successful
 gates, only the four identical Verification suffixes were actualized;
 fresh documentation/whitespace checks and final saved-blob QA follow
 before the local checkpoint. No source or registry changed after gates.
+
+## CYCLE 264 - Unique spatial slice representatives and exact collision/Duhamel congruence
+
+Date: 2026-09-12. Clean verified predecessor:
+ef3b7da914117616bb831409a7d1df128759b62e (C263).
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 remain the source for
+the original solution, collision formula and Appendix-A propagation.
+The PDF SHA-256 was freshly checked and remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The phase-essential modulus is an intermediate result, not a changed
+ordinary Bol norm. Original closed Euclidean cells, all-velocity
+suprema, source weights, actual collision maps and full sphere remain.
+
+Closed actual dependencies:
+
+1. CollisionAECongruence applies the established WHOLE-PAIR transport
+   to the measurable zero mismatch indicator of two a.e.-equal
+   densities. Separate incoming and outgoing factor equalities follow
+   in the actual phase/partner/full-sphere AE order. Nested gain and
+   loss integrals are then equal even when infinite. Only AFTER these
+   equalities is physical collision finiteness transferred, followed
+   by equality of the real operator with its actual certificates.
+   No fixed-velocity fiber or pointwise spatial equality is inferred.
+2. BolSpatialEssentialLocalization proves genuine A.9 geometry at AE
+   position for each fixed incoming AND chosen outgoing velocity.
+   Only countably many lattice-cell events are intersected, then an
+   actual position translation is applied. The local quantity keeps
+   EVERY velocity outside the spatial essential supremum. The genuine
+   free-transport Gaussian shell gives its dyadic local bound with
+   literal nearby carriers and constants. No density measurability,
+   spatial regularity, finite norm, or phase-essential replacement is
+   assumed. This is not equality with the original ordinary norm.
+3. SpatialLipschitzRepresentative proves that an AE pairwise Lipschitz
+   estimate gives a genuinely Lipschitz restriction on a full-measure
+   set. Common good partners and open-positive measure upgrade a
+   continuous closed inequality to all points, preserving K rather
+   than losing a factor two. The actual McShane extension and
+   continuity/AE uniqueness give the unique spatial representative.
+   Joint translation-event measurability, genuine Fubini, phase-factor
+   swap and the actual h = y-x translation supply the pairwise estimate
+   for AE velocity. C263's actual-source modulus therefore yields,
+   for EACH admitted t and AE velocity v, a UNIQUE spatially Lipschitz
+   real G equal AE position to exp(gamma(t)*norm(v)^2)*(f t(x,v)).toReal.
+   The coefficient is exactly C263's Real.toNNReal exponential bound.
+   No original exceptional value, every-velocity slice selection,
+   joint measurable selection or nonnegative density representative
+   has yet been identified by this theorem.
+4. DuhamelAECongruence uses actual collision AE congruence, the real
+   characteristic shear and measurable reverse Fubini to transport
+   slice equality into AE phase/AE time Duhamel-integrand equality.
+   Its generic joint measurability proof uses precisely the closed
+   time subtype and the unchanged zero integration extension.
+   A candidate g must explicitly be jointly measurable on that subtype
+   and have actual physical collision-finiteness certificates.
+   These domain requirements are NOT inferred from AE equality.
+   The original source solution and Gaussian bound then PROVE
+   candidate AE time integrability and the AE Duhamel identity with
+   the unchanged original initial term. No candidate equation,
+   integrability, finite-density or desired Duhamel premise is added.
+   This is not an every-point classical/mild solution equivalence.
+5. FixedVelocitySpatialEssentialGain substitutes the ACTUAL second
+   outgoing velocity into the arbitrary-velocity spatial AE localizer
+   BEFORE measurable reverse Fubini on the restricted cell times
+   partner/full-sphere product. The genuine first-outgoing fixed-v
+   null pullback supplies exactly one source factor A.
+   Exact kernel Gaussian decay, original collision energy, dyadic
+   shells and full-sphere integration yield the actual gain bound
+   mass(betaBase,d)*ofReal A*ofReal((2/sqrt(c*r))*exp(c/(8*T)))
+   times the dyadic nearby all-velocity spatial-essential sum.
+   Every fixed incoming velocity precedes the position-AE event.
+   No second-outgoing null map, uncountable velocity intersection,
+   ordinary norm, evolved regularity or finite local sum is needed.
+   Density measurability is used genuinely for the Fubini comparison.
+   This is an extended gain inequality, not an assertion of finiteness,
+   actual loss/Q localization, time measurability or norm propagation.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/CollisionAECongruence.lean | 109 | 5052 | 1 | 3 | 0 | 57716fbc346bdef01284bfb63e46ba6803721356eb4d3d82e53401fc36659295 |
+| Boltzmann/Estimates/BolSpatialEssentialLocalization.lean | 168 | 8958 | 4 | 2 | 2 | e1f4a1519794bc4c830801b221c313d7a26fa08bd99bf66fa755c133e4ffdb88 |
+| Boltzmann/Main/SpatialLipschitzRepresentative.lean | 195 | 9753 | 5 | 4 | 0 | 51ee7dc40c3cac6eb8547f96fedc37559f64a33e1fb311be34f45c1ff1713e05 |
+| Boltzmann/Estimates/DuhamelAECongruence.lean | 133 | 6608 | 2 | 2 | 1 | ae7e76f15df32eec6bbaeddf266ff5edde73e8472d1d2bdcccfdb29046e92985 |
+| Boltzmann/Estimates/FixedVelocitySpatialEssentialGain.lean | 242 | 13747 | 2 | 1 | 3 | 193619a28f8aa17052e3fcbbe94cc5bb30115f343aca6f13356838f2a413d7de |
+
+Five modules: 847 lines / 44118 bytes / 14 imports / 12 explicit public
+theorems / 6 private theorems. Both registries append exactly these
+twelve FQNs once in source order. Two scratch imports change on
+promotion (18 added bytes); the other three sources are byte-identical.
+All final scratches passed strict compilation and all public axiom
+audits with only the permitted trio. Root and independent reviewers
+read every complete frozen source. All five promoted modules passed
+fresh strict compilation with empty logs BEFORE the project build.
+
+Remaining exact frontier:
+Unique AE-velocity spatial slice representatives are now constructed;
+their jointly measurable selection, nonnegative finite density
+realization and exact source-class relation remain separate work.
+Phase AE congruence does not establish equality of every-velocity
+spatial essential quantities or the ordinary Bol norm.
+Candidate collision finiteness in the Duhamel bridge is explicit
+and remains to be discharged for the eventual constructed candidate.
+Actual gradient propagation, ordinary Bol-norm finiteness/evolution
+and full (A.5) remain open. The literal lattice cover holds iff d <= 4;
+generic fixed-incoming partner null transport beyond d = 2 is open.
+Physical contexts, weighted (5.88), full Propositions 3.25, 7.2 and
+6.1--6.3, quantitative rates and main convergence remain unproved.
+Protected Fable files, the existing ten-minute heartbeat and local-only
+commit policy are unchanged; no target or trusted assumptions changed.
+
+Verification:
+All five fresh production strict compilations passed with trust zero,
+warnings as errors and autoImplicit false BEFORE the full build;
+all five logs are empty. The stable-index run passed all ten gates:
+9846 build jobs, 1190 umbrella modules, 1191 trusted Lean files,
+2500 internal import edges, 8440 public axiom-audit declarations and
+10593 blueprint declarations. Only propext, Classical.choice and
+Quot.sound occur in the audit. English checks passed for 18 files,
+and documentation-link checks passed for 20 files with 11 local links.
+Gate 9 reported the expected absent Boltzmann/Examples.lean, rather
+than compiling an examples target. The log ends with All local
+verification checks passed. The AFTER-build strict umbrella also
+exited zero with an empty log. Only these four Verification suffixes
+were actualized after the gates; fresh documentation and whitespace
+checks and final independent saved-blob comparison follow before
+the local checkpoint. No source or registration changed after gates.

@@ -608,3 +608,23 @@ regularity may be inserted. The reviewer checks frozen sources and
 staged snapshots. Root alone owns production, registries, project
 documents, shared builds and local Git. Protected Fable files,
 the existing ten-minute heartbeat and no-push policy are unchanged.
+
+## C264 batched integration and measurable representative construction
+
+Codex integrates five frozen modules: collision AE congruence, spatially
+essential localization, unique spatial slice representatives, actual
+Duhamel AE congruence and the actual fixed-v spatial-essential gain bound.
+Every file receives fresh strict compilation, exact freezes/registration
+and full gates; independent review covers complete final sources.
+
+The representative worker constructs a genuinely jointly measurable
+phase representative from normalized small-ball averages and the unique
+Lipschitz slices, with a displayed measurable exceptional velocity set.
+The reviewer temporarily proves a disjoint quantitative ball-average
+convergence helper; root and representative worker independently review
+that proof before promotion. The collision worker proves the matching
+spatial-essential loss bound and full physical Q consumer. Neither
+branch may identify phase AE equality with all-velocity ordinary norms.
+Root owns production, documents, registries, shared builds and local Git.
+All worker files and outputs stay in unique ignored scratch. Fable's
+protected originals, the ten-minute heartbeat and no-push policy remain.
