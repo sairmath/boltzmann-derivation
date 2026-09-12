@@ -81,3 +81,37 @@ characteristic: f(s,x0+s*v,v1) need not follow the v1-characteristic.
 Thus time-integral finiteness is not inferred here. An AE route would need
 joint time/phase measurability, collision-map estimates and transport/Fubini
 arguments; it is not yet proved and no false pointwise bound is inserted.
+
+## C244: complete stored data and actual labels of the marked decoder
+
+The identity-edge bottom-end equivalence preserves Definition 3.1(3)'s
+literal Sym2 endpoint pairs. Layer assignments are rebuilt fieldwise from
+the actual cut, because LayerData has a raw-incidence parameter despite
+unchanged atom/line carriers. Neither source layers nor source endpoints
+are substituted into the decoder. The existing raw isomorphism supplies
+unique raw line ends first; the full endpoint square then uses the exact
+bottom-end-pair/line-pair equivalence in Definitions 3.1 and 3.6. Only after
+the complete MoleculeDataIso is proved is full WellFormed transported.
+
+Actual cut labels are retained as the same embedding on unchanged lines.
+Their recovery uses the existing inherited-label kernel, without imposing
+consumed-free or fullness. No artificial source-pulled labeling is used.
+This completes the local marked-data representation bridge for the
+Figure-11 merge context, not the global weighted identity (5.88).
+
+## C244: joint measurability from actual solution hypotheses
+
+For the repaired finite interval-classical wrapper, continuity along each
+characteristic is already derived from the differential equation (1.13).
+On the literal closed-time subtype, Caratheodory's measurable-parameter
+theorem combines that continuity with the existing measurable phase slices.
+The inverse shear (s,z) -> (s,freeTransport(-s,z)) cancels the characteristic
+transport exactly and leaves the queried time unchanged. Finiteness gives
+the pointwise ENNReal.ofReal/toReal inverse, proving measurability of the
+original density, not merely its clipped real representative.
+
+This resolves the joint-measurability prerequisite identified in C243,
+including empty/singleton intervals. The Gaussian collision estimates and
+Fubini/transport arguments needed for AE characteristic integrability in
+the (A.6) context remain unproved; no time-integrability conclusion follows
+from measurability alone and no exceptional-set strengthening is made.

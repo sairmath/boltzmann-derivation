@@ -42,6 +42,13 @@ time-integral finiteness remains open; phase-AE bounds are not pointwise
 characteristic estimates. Fable's B2.4 quantitative counting remains its
 independent next gate, and its original files/handoff are unchanged.
 
+C244 execution update: Codex completed the local marked full-data decoder,
+including actual cut link endpoints and layers, plus all-label recovery
+under the existing kernel. Global admissible-domain/marked-data transport
+and weighted (5.88) remain open. Joint solution measurability is now proved
+for the repaired finite wrapper; AE collision estimates and finite time
+integral remain. Fable's quantitative B2.4 work and ownership are unchanged.
+
 ## 1. Baseline and authoritative inputs
 
 Repository: /Users/alan/Documents/lean/Boltzmann/boltzmann
