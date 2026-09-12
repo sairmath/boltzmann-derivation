@@ -115,3 +115,40 @@ including empty/singleton intervals. The Gaussian collision estimates and
 Fubini/transport arguments needed for AE characteristic integrability in
 the (A.6) context remain unproved; no time-integrability conclusion follows
 from measurability alone and no exceptional-set strengthening is made.
+
+## C245: exact measurable collision families and Gaussian prerequisites
+
+The (1.13)--(1.14) collision formulas retain the actual positive-part kernel,
+full unnormalized surface measure and original integration order. Jointly
+measurable family densities compose with the literal pre/post-collision
+coordinates; the already proved Tonelli representation gives joint
+measurability of the actual iterated gain and loss. The finite wrapper's
+existing collision certificate then permits the real difference. No integral
+estimate or outside-time regularity is added for these measurability results.
+
+The elementary inequality norm(v) <= 1 + norm(v)^2 and the exponential
+lower bound give an explicit broader-Gaussian majorant for the velocity
+first moment. It supplies a genuine finite collision-kernel Gaussian integral
+with the paper's normalization, without assuming the desired finiteness.
+Energy conservation preserves the product of the two Gaussian factors.
+Pointwise Gaussian control at one fixed position thus proves both collision
+integrals finite. This pointwise hypothesis is explicit and stronger than
+the source's essential bound at exceptional velocity values; it is not
+substituted for (1.16).
+
+For the source's per-time essential bound, zero extension of the restricted
+density is a measurable implementation device, not extended dynamics.
+Each fixed-time free-transport shear preserves phase volume and velocity.
+Joint measurability makes the comparison set measurable, so Fubini exchanges
+the two AE quantifiers. For each fixed terminal time, the result controls
+the original density on AE phase points and AE times in the exact Icc 0 T.
+The finite time integral follows from this bound and volume(Icc 0 T) =
+ofReal T, including empty and singleton intervals. This density result is
+not a bound for the collision term in (A.6).
+
+The next AE collision estimate must first extract good position slices of
+ONE density bound, then use the fixed-normal volume-preserving collision
+map on the velocity PAIR. An independent two-position AE event cannot be
+restricted to the spatial diagonal. No AE result may be promoted to every
+characteristic or a common exceptional set for all times without a separate
+argument. Full (A.6) under the existing hypothesis package remains open.

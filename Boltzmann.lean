@@ -25,6 +25,8 @@ import Boltzmann.Estimates.BolToL1
 import Boltzmann.Estimates.ExcludedOverlap
 import Boltzmann.Estimates.FinalTimeCommonContextBridge
 import Boltzmann.Estimates.FinalTimeRepresentationBridge
+import Boltzmann.Estimates.GaussianCollisionMoment
+import Boltzmann.Estimates.IntervalCharacteristicGaussian
 import Boltzmann.Estimates.LatticeBallsCoverDimension
 import Boltzmann.Estimates.LayerErrorIteration
 import Boltzmann.Estimates.Main
@@ -807,6 +809,7 @@ import Boltzmann.HardSphere.TruncatedCorrelation
 import Boltzmann.HardSphere.TruncatedDomain
 import Boltzmann.HardSphere.TruncatedDynamics
 import Boltzmann.Kinetic.BolNorm
+import Boltzmann.Kinetic.CollisionJointMeasurable
 import Boltzmann.Kinetic.CollisionOperator
 import Boltzmann.Kinetic.CollisionRealIntegral
 import Boltzmann.Kinetic.FreeTransport
