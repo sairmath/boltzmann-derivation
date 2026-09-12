@@ -30596,3 +30596,101 @@ their verification paragraphs and the precise wording distinguishing the
 proved cover iff d <= 4 from the open high-dimensional source-faithful
 route. Source, registry, generated-import and dependency bytes remain
 unchanged from the verified index.
+
+## CYCLE 253 - Exact lattice multiplicity, dyadic summation and source weight inputs
+
+Date: 2026-09-12. Clean verified predecessor:
+9d8cd1a5bdefc929dc4be2e6d8ebb8ca7966d8b9 (C252).
+The nearby-lattice and dyadic primitives are now composed into an actual
+weighted triple-sum bound. The repaired target supplies an explicit
+decreasing weight without any change to its hypotheses or quantifier order.
+
+Source audit:
+Complete locked-paper pages 188--189 were reread for the summation after
+(A.10) and the decreasing-weight assumptions of Proposition A.1; complete
+pages 5--7 supply the actual 2*beta essential bound and joint initial
+spatial-gradient norm. Locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No Euclidean unit-ball, local-supremum, gradient, collision or time carrier
+is replaced.
+
+Closed exact chain:
+
+1. BolLocalizationMultiplicity gives an explicit equivalence from actual
+   incident pairs (center k, nearby j) to (displacement j-k, target j).
+   The inverse is (q,j) -> (j-q,j). ENNReal Sigma/product reindexing gives
+   the EXACT double sum: finite lattice-ball cardinality times bolNorm.
+   This includes arbitrary real radii and infinite norms. For R >= 0,
+   injection of the Euclidean ball into the integer coordinate box proves
+   cardinality <= (2*ceil(R).toNat+1)^d. The box bounds the actual carrier;
+   it does not replace it. No covering or regularity premise is needed.
+2. DyadicGaussianSummability proves actual Gaussian times affine-polynomial
+   summability on the literal dyadic index 2^n. Injectivity selects a
+   summable subsequence of the ordinary polynomial-exponential series,
+   with a proved termwise domination rather than equality of different
+   domains. It proves finite ENNReal sums, including precisely the natural
+   nearby-count polynomial (2*(2^n+2)+1)^d.
+3. BolLocalizationDyadicSum composes those results on the ACTUAL nearby
+   subtype of radius 2^n+2. The literal Gaussian-weighted sum over scale,
+   center and neighboring local supremum is at most an explicit
+   dyadicBolLocalizationCoefficient times the original bolNorm.
+   The coefficient is genuinely finite for positive theta. The extended
+   inequality itself is valid for every theta and infinite Bol norms.
+   It does not assert triple-sum finiteness without a finite norm.
+4. TheoremOneDecreasingWeight constructs
+   beta(t) = 2*beta - beta/(T+1)*t.
+   For beta > 0 and T >= 0 it proves the positive rate beta/(T+1), the
+   exact initial weight, beta <= beta(t) <= 2*beta on [0,T], the ordinary
+   derivative and exact two-time difference. Essential-supremum
+   monotonicity supplies (A.3) from the target's unchanged 2*beta bound.
+   The initial JOINT real-density/actual Euclidean-gradient bound is
+   inherited exactly, with neither summand dropped or independently
+   enlarged. The actual collision kernel consumes the proved weight
+   difference at positive gaps. All new numerical choices depend only
+   on the already allowed beta and T.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/BolLocalizationMultiplicity.lean | 143 | 6287 | 1 | 5 | 2 | d5a9f60e19d0e7230a075b3a77e8a4563554d2089333ac499f9102097f1520a8 |
+| Boltzmann/Estimates/DyadicGaussianSummability.lean | 87 | 4094 | 2 | 3 | 0 | b9c50a792910ee3aad1cdfb6b8202b8ab5e9c59d03d9f7b896240fbc570e1a04 |
+| Boltzmann/Estimates/BolLocalizationDyadicSum.lean | 94 | 3920 | 2 | 3 | 1 | 770dda0b1c02eef39a431caf7fae53696508dfdcc646eb129f99606c1fe62b57 |
+| Boltzmann/Main/TheoremOneDecreasingWeight.lean | 116 | 4958 | 3 | 5 | 0 | b2f7a8eb24e85f33659626b90985433d80444133815651abdff5c7d0f5d7dc45 |
+
+Four modules: 440 lines / 19259 bytes / 8 imports / 16 explicit public
+declarations (13 theorems and 3 definitions) / 3 private theorems. Both
+registries append exactly the 16 public FQNs once in source order.
+Promotion changes only four scratch import lines (36 extra bytes total).
+No source or target hypothesis, definition, dependency lock or trust
+policy changes.
+
+Remaining exact frontier:
+These composed bounds still do not derive the density's pointwise
+collision/Duhamel majorant, actual Bol-norm Volterra inequality, temporal
+norm measurability or a finite preliminary norm bound. In particular the
+essential bound is never silently read as an ordinary pointwise supremum
+bound. The unit-ball cover is proved exactly for d <= 4; a source-faithful
+high-dimensional route remains open. Actual (A.5), its gradient part,
+the general solution-class bridge, physical contexts, full Propositions
+3.25, 7.2 and 6.1--6.3, weighted (5.88) and convergence remain open.
+Independent C254 scratch work constructs the literal dyadic shell coverage
+and composes it with the actual one-density kernel/localization factor.
+Fable's original deliverables and the existing heartbeat remain unchanged.
+
+Verification:
+All four production sources passed fresh trust=0, warningAsError=true and
+autoImplicit=false compilation, each with an empty log. The stable-index
+./scripts/verify.sh run exited 0 with all ten checks passed: 9800 build jobs,
+1144 generated modules, 1145 trust-audited Lean files, 2408 internal import
+edges, 8310 public axiom-audit declarations and 10463 blueprint declarations.
+The full fresh strict gate-5 audit used only propext, Classical.choice and
+Quot.sound. English checks covered 18 files; documentation-link checks
+covered 20 files and 11 local links. Gate 9 explicitly skipped the absent
+Examples.lean target. A fresh strict umbrella compile after the completed
+build also exited 0 with an empty log. Evidence is in
+tmp/codex-c253-verify.log and
+tmp/codex-c253-umbrella-strict-after-build.log.
+Only the four English ledger verification paragraphs are actualized after
+the full gate; source, registry, generated-import and dependency bytes
+remain unchanged from the verified index.
