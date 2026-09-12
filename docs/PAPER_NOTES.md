@@ -46,3 +46,38 @@ finite interval-classical wrapper and retains the explicit time-integrability
 premise. Inner slice finiteness is only almost everywhere in partner velocity.
 No general weak-solution equivalence, joint time-space measurability,
 Maxwellian-to-time-integrability result or unrestricted Theorem 1 is inferred.
+
+## C243: exact retained-boundary raw decoding
+
+The ordinary submolecule convention of Definition 8.1(3), pages 67--68,
+turns crossing bonds into free ends. The Figure-11 merge preceding (5.88),
+pages 57--59, can therefore lose the status of a consumed fixed source end.
+The complete all-edge normal form identifies exactly this loss, including
+the unchanged empty-edge branch required by Definition 3.1, pages 25--27.
+
+A finite set of consumed-fixed source ends is retained on the actual cut
+edge carrier. The decoder changes only their forms back to fixed, and an
+unconditional RawIncidenceIso proves recovery of every raw field. This is
+an implementation lemma, not a new paper molecule definition. Its marks
+are supplied source information, not observable from the glued target alone.
+Uniqueness is proved only among marks on free nonempty cut ends; allowing
+already-fixed ends would make arbitrary mark sets nonunique. Layer data,
+initial-link endpoints, labels, trajectories and weighted identities remain
+outside this raw-level bridge. Definition 8.3's asymmetric cut is not used.
+
+## C243: measurable actual collision traces
+
+For the interval-classical interpretation of (1.13), pages 5--7, the actual
+time integrand in (A.6), pages 188--189, is the derivative of the real
+characteristic curve on (0,T). The measurability theorem for derivatives,
+zero extension and two explicit endpoint updates imply whole-real
+measurability without new density regularity. The resulting integrability
+iff retains the exact unordered half-open integration carrier uIoc 0 t
+and leaves finite norm-integral as the remaining analytical obligation.
+
+The Maxwellian bound in the current target is phase-AE at each time.
+It cannot directly control every partner-velocity trace along one chosen
+characteristic: f(s,x0+s*v,v1) need not follow the v1-characteristic.
+Thus time-integral finiteness is not inferred here. An AE route would need
+joint time/phase measurability, collision-map estimates and transport/Fubini
+arguments; it is not yet proved and no false pointwise bound is inserted.
