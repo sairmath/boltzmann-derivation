@@ -523,3 +523,25 @@ separate and open. The reviewer audits frozen sources and staged snapshots.
 Fable's original protected files remain untouched. Production, docs,
 registries, shared project build and local Git checkpoints remain under
 Codex integration ownership. The ten-minute heartbeat is unchanged.
+
+## C260 integration and actual spatial-translation work
+
+Codex promotes the two frozen spatial-only time-norm/source collision
+modules after complete root and independent review. Codex also proved
+the initial weighted spatial-translation modulus from the actual JOINT
+gradient input and mean value in separate scratch.
+
+The analytic worker has frozen the actual collision-increment integral
+identity and is proving the uniform weighted phase-essential increment
+bound directly from the original essential density bound. This avoids
+assuming the unknown ordinary Bol norm for preliminary boundedness;
+the full dynamical comparison and representative upgrade remain open.
+The geometry worker has frozen the dimension-TWO Gaussian gain consumer
+and investigates the actual tangent differential of the partner map
+in general dimension. Surjective differential alone will NOT be reported
+as a null-set pullback without its genuine chart/measure theorem.
+The independent reviewer audits both sources and staged snapshots.
+
+All workers own only unique ignored scratches and their own outputs.
+Fable files, the ten-minute heartbeat and local-only commit policy remain
+unchanged. No unproved regularity is inserted into the target.
