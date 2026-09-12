@@ -7,34 +7,38 @@ audit trail.
 
 ## Current operational frontier (2026-09-12)
 
-The current integration is CYCLE 265 below, following clean verified C264
-at a38efba. From the unchanged source inputs, each admitted time now has
-a CONSTRUCTED jointly phase-measurable nonnegative representative g
-with every-point finite values, phase-AE equality to f(t), unit mass,
-the original Gaussian amplitude at gamma(t), exact weighted spatial
-Lipschitz constant at every velocity and actual collision finiteness
-everywhere. The candidate domain is proved, not assumed.
+The current integration is CYCLE 266 below, following clean verified C265
+at 5a3e6c4. The original source inputs now CONSTRUCT a time/phase jointly
+measurable finite nonnegative Gaussian representative on the literal
+closed time carrier, phase-AE equal to the original at EACH admitted
+time, with unit mass, uniform weighted spatial Lipschitz continuity
+at every velocity and physical collision finiteness everywhere.
 
-The construction uses actual normalized shrinking-ball averages to prove
-joint phase measurability of the unique spatial slices, then true
-one-Lipschitz clipping and exact positive Gaussian weight cancellation.
-Original density finiteness precedes the AE real/ENNReal inverse.
-This remains a FIXED-TIME existence result. Time-joint selection must
-preserve AE equality at EVERY admitted time, not only almost every time;
-a product time/velocity null hull cannot silently replace that obligation.
-The active route intersects only countably many dense admitted times,
-then uses actual characteristic continuity to retain all times on a
-single velocity full-measure set.
+Countably dense actual times and characteristic continuity give one
+velocity full-measure event supporting ALL times. The joint selector
+uses a measurable null hull ONLY in velocity; no exceptional time slice
+is lost. Genuine inverse shear and measurable variable-gamma clipping
+produce the physical candidate. Its AE Duhamel formula and actual
+time integrability are the next source-derived composition, not premises.
+Neither original pointwise equality nor an every-point candidate
+equation is claimed; zeroed bad velocity slices remain a real issue.
 
-Actual gain, loss and physical Q localization now preserve every velocity
-outside spatial essSup, with one A per term and exact factor two for Q.
-Ordinary Bol-norm finiteness/evolution and actual gradient/(A.5) remain
-open. Workers prove pointwise candidate collision spatial regularity and
-finite auxiliary weighted-lattice comparisons independently. All five
-production strict compilations passed before the full build; final
-evidence is below. The literal cover still holds iff d<=4. No new
-source-class equivalence, full quantitative main estimates or convergence
-is claimed; protected Fable files and the ten-minute heartbeat are unchanged.
+Every-point candidate Q spatial Lipschitz continuity is proved from
+pointwise factors and physical certificates. Finite weighted-real
+spatial Lipschitz regularity also proves the EXACT ordinary Bol-norm
+representation with every velocity outside spatial essSup, including
+infinity; it does not equate ordinary norms of phase-AE densities.
+Auxiliary exponential lattice sums are genuinely finite under a cap,
+their dyadic convolution coefficient is uniform as lambda tends to zero,
+and monotone convergence EXACTLY recovers the original unweighted sum.
+Actual temporal measurability and uniform weighted evolution remain open.
+
+All eight production strict compilations passed before the full build;
+final evidence is below. Actual gradient propagation, (A.5), source-class
+equivalence, full quantitative main estimates and convergence remain open.
+The literal cover still holds iff d<=4 and the general second-outgoing
+fixed-incoming null map remains open beyond d=2. Protected Fable files,
+the existing ten-minute heartbeat and no-push policy are unchanged.
 
 ### Historical operational snapshots (superseded by the current frontier)
 
@@ -9498,4 +9502,142 @@ The run ends with All local verification checks passed. The AFTER-build
 strict umbrella also exited zero with an empty log. Only the four
 identical Verification suffixes were actualized after gates; fresh
 documentation and whitespace checks and independent saved-blob QA
+follow before the local checkpoint. No source or registry changed.
+
+## CYCLE 266 - Every-time joint physical representatives and lossless weighted lattice localization
+
+Date: 2026-09-12. Clean verified predecessor:
+5a3e6c4aac2fd35640f72afbdc53218ffd6aa077 (C265).
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 remain authoritative.
+The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Initial normalization and the joint density/spatial-gradient bound,
+source essential weight 2*beta, actual decreasing weight, literal closed
+Euclidean cells, all-velocity suprema, physical collision maps, incoming
+positive-part kernel and full unnormalized sphere are unchanged.
+Auxiliary lattice weights have a proved exact removal bridge, not a
+replacement norm definition. No velocity regularity is assumed.
+
+Closed actual dependencies:
+
+1. WeightedLatticeLocalization proves genuine summability of the
+   exponential coordinate-l1 lattice weight for lambda>0, a precise
+   nearby-cell weight ratio, finite weighted sums for uniformly capped
+   arbitrary ENNReal cells, and the actual weighted neighborhood
+   convolution bound. The latter preserves the exact Euclidean lattice
+   carrier and multiplicity and allows infinite cell values. Preliminary
+   finiteness is never inferred at lambda=0.
+2. WeightedLatticeDyadic completes the square to absorb the nearby
+   weight ratio into the actual dyadic Gaussian, uniformly for
+   0<=lambda<=1. Its explicit coefficient uses the existing finite
+   dyadic coefficient at theta/2 and exp(2*d+d^2/(2*theta)).
+   Genuine positive theta proves finiteness; no finite unweighted
+   norm, evolved regularity or desired time estimate is assumed.
+3. PointwiseCollisionSpatialLipschitz derives the EVERY-point physical
+   Q difference from individual pointwise Gaussian and increment
+   factors at the actual four collision velocities. Both original
+   collision integrabilities precede subtraction. The actual simple
+   measurable Gaussian majorant is integrated, not an unjustified
+   measurable arbitrary majorant. The finite coefficient then yields
+   weighted spatial Lipschitz continuity and continuity of actual Q
+   at each velocity, with physical collision certificates explicit.
+4. CharacteristicUniformSpatialRepresentative intersects only the
+   countably many actual dense admitted times, then uses genuine
+   characteristic continuity to extend a CLOSED pairwise spatial
+   inequality to ALL admitted times on one velocity/spatial-pair
+   full-measure event. The literal closed-time subtype includes T=0.
+   Unique spatial representatives follow for EVERY time at AE velocity;
+   this is not a product-time-AE statement.
+5. CommonParameterSpatialRepresentative treats the outer parameter
+   as only a measurable space, with NO measure on that parameter.
+   Its measurable null hull lies ONLY in the measured velocity-like
+   variable. Actual masked ball-average limits and Caratheodory prove
+   joint measurability; genuine Fubini is applied separately at EACH
+   outer parameter. Every slice is AE-equal to the original, and all
+   parameter/velocity slices have the same spatial Lipschitz constant.
+   No exceptional whole time slice is silently discarded.
+6. FiniteSpatialLipschitzBolNorm derives actual density spatial
+   continuity from finite weighted-real Lipschitz slices by positive
+   exponential cancellation and the exact real/ENNReal inverse.
+   The original local supremum and full Bol norm then equal the
+   lattice expression with EVERY velocity outside spatial essSup,
+   at any weight. This is exact even at infinity. It does not assert
+   norm finiteness or equality between merely phase-AE representatives.
+7. WeightedLatticeLimit proves the actual reciprocal-scale weights
+   increase to one. Genuine counting-measure monotone convergence
+   gives iSup_n of the weighted lattice sums EXACTLY equal to the
+   original arbitrary ENNReal cell sum, including infinity. The
+   required uniform evolution estimate is not smuggled into this
+   removal-of-localization bridge.
+8. TimeJointSpatialRepresentative constructs the actual candidate
+   on the literal Icc time subtype from UNCHANGED source inputs.
+   Joint characteristic measurability feeds the common-velocity-null
+   selector; genuine inverse free transport returns to physical
+   coordinates; explicit measurable variable-gamma clipping gives
+   time/phase joint measurability and EACH-time phase-AE equality.
+   ALL admitted times have unit mass, every-point finite Gaussian
+   density, weighted spatial Lipschitz constant K(T) and every-point
+   physical collision finiteness. No candidate equation, pointwise
+   equality with original exceptional values or outside-time dynamics
+   is assumed or concluded.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/WeightedLatticeLocalization.lean | 129 | 5923 | 4 | 5 | 1 | 3f55ef125f8855ec2ace402099076bec886b1416e9452ba72e54cc79efbe6476 |
+| Boltzmann/Estimates/WeightedLatticeDyadic.lean | 118 | 5480 | 2 | 3 | 2 | 3bf29dc050a49d8bafa52d3c90ffceb312840b925be355f5c2a65da82b552b7c |
+| Boltzmann/Estimates/PointwiseCollisionSpatialLipschitz.lean | 182 | 10192 | 1 | 4 | 0 | 4c1d13e096ebba80b36abab46d168a67612ab51e987ab7c12b83dd4e3a03ac49 |
+| Boltzmann/Main/CharacteristicUniformSpatialRepresentative.lean | 146 | 7570 | 3 | 2 | 0 | 0aba0845a2dca86aff439bcdf95c3c136f1a6117d3217b1c2401395e12d44600 |
+| Boltzmann/Estimates/CommonParameterSpatialRepresentative.lean | 122 | 6523 | 5 | 1 | 0 | 8a965f10e8071df0a91e610af1d17ad960d44ce4db127bbacd24ac8690f47607 |
+| Boltzmann/Estimates/FiniteSpatialLipschitzBolNorm.lean | 87 | 4467 | 2 | 4 | 0 | d314ea1e064d89fc5671f904f1c936a996123348fce7e7d45ae9a86e4e30d208 |
+| Boltzmann/Estimates/WeightedLatticeLimit.lean | 88 | 3829 | 3 | 3 | 0 | fdce981d99a69204e3b21ca3afb35e128b1f56e86c25ed4a39f875c398619333 |
+| Boltzmann/Main/TimeJointSpatialRepresentative.lean | 152 | 8172 | 4 | 1 | 0 | 49e563b49a8fa9bfdb70b802945c0040584e5ffc10da11c001ff55b6a4a48c7b |
+
+Eight modules: 1024 lines / 52156 bytes / 24 imports / 23 explicit public
+declarations (2 definitions and 21 theorems) / 3 private theorems.
+Both registries append precisely these 23 FQNs once in source order.
+Six scratch imports change on promotion (49 added bytes); the lattice
+core, pointwise Q, common-time and ordinary-norm bridge are byte-identical.
+All frozen sources passed strict compilation and complete public axiom
+audits with the permitted trio. Root and independent reviewers read all
+complete frozen sources. Every production file also passed fresh strict
+compilation before the full build.
+
+Remaining exact frontier:
+The actual TIME-JOINT normalized finite Gaussian representative is now
+constructed, preserving phase-AE equality at EVERY admitted time and
+proving its full physical collision domain. The next actual composition
+uses Duhamel AE congruence to derive candidate time integrability and
+AE dynamics, without a candidate-equation premise.
+This will still not identify original exceptional point values or prove
+an every-point solution-class equivalence. Zeroed bad velocity slices
+need not satisfy the pointwise gain equation.
+Auxiliary finite weighted sums, uniform Gaussian convolution and
+lossless removal are proved, but actual norm time measurability and
+the uniform weighted Volterra evolution estimate remain separate.
+Full ordinary Bol-norm/actual gradient propagation and (A.5) remain open.
+The literal unit-ball cover holds iff d<=4, and general second-outgoing
+fixed-incoming null transport beyond d=2 remains open. General source
+solution equivalence, physical contexts, weighted (5.88), full
+Propositions 3.25, 7.2 and 6.1--6.3, quantitative rates and main
+convergence are not claimed. Fable files, the ten-minute heartbeat
+and local-only commit policy are unchanged. No target is weakened.
+
+Verification:
+All eight production sources passed fresh strict compilation with trust
+zero, warnings as errors and autoImplicit false BEFORE the full build,
+with empty logs. The stable-index run passed all ten gates: 9859 build
+jobs, 1203 umbrella modules, 1204 trusted Lean files, 2524 internal
+import edges, 8478 public axiom-audit declarations and 10631 blueprint
+declarations. Only propext, Classical.choice and Quot.sound occur
+in the audit. English checks passed for 18 files; documentation links
+passed for 20 files with 11 local links. Gate 9 reported the expected
+absence of Boltzmann/Examples.lean, not an examples compilation.
+The log ends with All local verification checks passed. The AFTER-build
+strict umbrella also exited zero with an empty log. Only the four
+identical Verification suffixes were actualized after gates; fresh
+documentation/whitespace checks and independent final saved-blob QA
 follow before the local checkpoint. No source or registry changed.
