@@ -6308,3 +6308,133 @@ only terminal root labels, so fixed intermediate-root piece-class descent
 remains unproved. None of these structural isomorphisms or representative
 coverage theorems supplies the missing analytical weights, operators,
 normalizations, integrability, or infinite-sum identities.
+
+## CYCLE 239 (2026-09-12): qualified fixed-end witnesses and exact selected
+piece-class recovery
+
+Scope and source review:
+This checkpoint completes Track A1 and the selected-piece boundary in A2;
+it leaves the full source-product quotient and weighted equation (5.88)
+open. The locked paper hash remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Complete relevant contexts were reviewed: Definition 1.6, pages 13--15;
+Definitions 3.1--3.3, pages 25--27; layered/regular molecule definitions,
+pages 31--32; Definition 5.7 with surrounding context, pages 38--43;
+Definition 5.11 and Remark 5.13, pages 47--48; root descent and recurrence,
+pages 49--50; the literal forest in (5.71), page 54; (5.87)--(5.94) and
+Figure 11, pages 57--58; and ordinary submolecules, pages 67--68.
+The asymmetric cut of Definition 8.3 is not substituted for Definition 8.1.
+
+Closed in the actual source declarations:
+
+1. SingleCollisionFixedEnd constructs one C atom, four one-port ends, two
+   oriented particle lines, one fixed bottom end and no initial links.
+   Complete well-formedness, literal roots {1,2}, every exact regular-F
+   clause under the displayed Lambda > 1, non-fullness and actual root
+   descent into the empty initial set are proved. The two distinct roots
+   are connected by the actual C atom; descent is not a supplied premise.
+2. Equation588FixedEndExactSequence constructs every positive source piece
+   at its actual absolute layer. Label injectivity gives the adjacent
+   interface match and an actual compression run consumes the next fixed
+   bottom endpoint. The empty H0 is distinct from the positive root sets.
+   Equation588FixedEndLiteralForest constructs the literal empty pair
+   forest, full support on exactly empty H0, complete first-piece pair
+   realization and actual exact pregluing data.
+3. Equation588AllRootSequenceInheritedKernel proves full pushout-label
+   injectivity from actual terminal occurrences when every source line is
+   a root. The all-root premise is explicit in this generic sufficient
+   theorem; it holds definitionally for the concrete source sequence.
+4. Equation588CandidateLayerCutFixedEndLoss first constructs an exact
+   equivalence of the COMPLETE fixed-edge carrier with the surviving
+   original fixed edges, using the canonical full edge map. A genuinely
+   consumed fixed edge then causes strict cardinality loss. Every possible
+   raw isomorphism preserves that whole carrier by its OWN edge map, so
+   all maps are excluded, not only the prescribed port map. No pointwise
+   fact is inferred from an aggregate identity.
+5. Equation588FixedEndQualifiedCounterexample derives the complete label
+   kernel, terminal cap, literal forest realization and corrected
+   candidate-F membership. It constructs a genuine element of the literal
+   corrected root fiber {1,2}. The displayed Lambda > 1 condition remains
+   explicit here; adjacent pieces lose an actual consumed fixed end, and
+   two layers suffice for an explicit all-map failed recovery.
+6. Equation588FixedEndConcreteParameters supplies d = 3, L = 2, tau = 1,
+   epsilon = exp(-2), Gamma = 1 and Cstar = 1 through the existing exact
+   fixed-scale constructor. Its public terminal range specification gives
+   A(2) = 2 and its exact recurrence gives both Lambda values > 1.
+   Equation588FixedEndConcreteObstruction combines that inhabited window
+   with the qualified candidate and failed recovery in ONE existential
+   theorem, with no numerical-window, candidate-F, forest, kernel or
+   fixed-end premise. This is existence only in the fixed-scale Lean shell,
+   NOT the paper's unspecified qualitative hierarchy or analytic regime.
+7. Equation588CandidateLayerCutIsoCriterion proves that ALL consumed ends
+   of a selected source piece are free iff ANY raw incidence isomorphism
+   recovers it. With the explicit inherited-label kernel, the same iff
+   holds for physical and coarse labeled isomorphisms.
+8. Equation588FixedEndPieceClassObstruction derives the cut's exact F
+   qualification from genuine candidate-F membership and transports the
+   complete literal root set before forming classes. The fixed endpoint
+   separates two classes in the SAME literal-root Definition-5.11 carrier.
+   Equation588CandidateLayerCutPieceClassCriterion proves that these two
+   classes are equal IFF every consumed source endpoint is free. Candidate
+   qualification and the inherited kernel remain explicit generic inputs;
+   neither desired class equality nor blanket fullness is assumed.
+
+Interpretation and remaining work:
+The fixed-end example proves a structural failure of ORDINARY cutting as
+an inverse on the displayed representative domain. No physical trajectory,
+nonzero dynamical support or nonzero weighted summand has been constructed.
+The repeated two-line collision topology alone gives none of those facts.
+It is NOT a refutation of equation (5.88). Do not silently discard fixed
+ends, add source fullness, replace the literal H by [s], or identify the
+legacy and corrected F carriers. Source-class independence with intermediate
+root labels, coherent interface/forest data, full inherited kernels on
+arbitrary inputs, exact quotient/reindexing and the actual weighted
+operators, signs, measures, normalizations, integrability and sums remain
+open. So do the paper-regime existence requirements, full (5.71), singleton
+summation, Proposition 7.2, Proposition 3.25 and Theorem 1. Fixed-root
+finiteness is NOT proved. Track B's raw-size/encoding/counting work remains
+assigned to Fable; no Track B source or definition was changed.
+
+Exact source freeze (all paths below are under Boltzmann/HardSphere):
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| SingleCollisionFixedEnd.lean | 396 | 15741 | 4 | 12 | 39 | 6d29f2deaa0fec04e33145c10611faefadb235554960aa089a5adc23d9729cd9 |
+| Equation588FixedEndExactSequence.lean | 197 | 9902 | 2 | 7 | 1 | d36bc77dfc95536b30326958ed944fe2e4ac1739eb7ca978d21b595b43567bee |
+| Equation588FixedEndLiteralForest.lean | 90 | 4052 | 2 | 4 | 1 | 84723694168eee931e0bb7d6a54b3d9416c66eece028426b9d6819df5f9702e5 |
+| Equation588AllRootSequenceInheritedKernel.lean | 93 | 4246 | 1 | 3 | 0 | 357f8ded4bd2ba2c72637d4390ddb35da3ef69c0859862492585a0557e3515f3 |
+| Equation588CandidateLayerCutFixedEndLoss.lean | 170 | 8504 | 2 | 5 | 1 | 99ad3ab3c62e8fb2225d019a167ad28c15c26b2aab86d02cc61b7460b4b87a76 |
+| Equation588FixedEndQualifiedCounterexample.lean | 130 | 6409 | 4 | 7 | 0 | b82643b590fa65329c4e3b53c0f501f4f891c0585f4e523eac0a37148853a104 |
+| Equation588FixedEndConcreteParameters.lean | 102 | 4649 | 1 | 4 | 3 | 93b79eaee120ebb4bb7fdd219f16b3a4b0c0bb0c14c2e7571b6466ca3150fd7f |
+| Equation588CandidateLayerCutIsoCriterion.lean | 125 | 6149 | 2 | 4 | 0 | 33b5ccd4625a7c5e0e9aa1bb96171004bce04c648cb4d343559d8e9ed4d86828 |
+| Equation588FixedEndPieceClassObstruction.lean | 153 | 8474 | 3 | 5 | 0 | 4633d6fa7e1dadf1f60e2423dd4c0e263e7a4fd66427630bf7d5c47cced22c07 |
+| Equation588CandidateLayerCutPieceClassCriterion.lean | 64 | 3212 | 2 | 1 | 0 | 75a1d2bfc0285a1b671adae336656d6dc6d2c85a2731f94cdd7f98dd907ce4be |
+| Equation588FixedEndConcreteObstruction.lean | 56 | 2399 | 2 | 1 | 0 | b172e036d880e1ea35299efa69d6ed165b9237a27d33ebd2163ce5b7d4590d07 |
+
+Eleven sources: 1576 lines / 73737 bytes / 25 imports / 53 explicit
+public declarations / 45 private declarations. Both public registries
+contain the 53 exact fully qualified names once, in source order; private
+declarations are excluded. The SingleCollisionFixedEnd namespace is retained.
+All scratch imports and scratch public prefixes were explicitly normalized;
+the piece-class docstring typo and numerical module's complete page range
+were corrected. No mathematical source statement was weakened.
+Verified predecessor: 97f6bbd0bc6f8b6261bd0bb96de9501298d3157d (CYCLE 238).
+
+Verification: all eleven production files passed individual strict
+trust-zero / warnings-as-errors / autoImplicit-false compilation. The
+staged-index scripts/verify.sh passed all ten gates: 9741 build jobs;
+1085 umbrella modules; 1086 trust-scanned Lean files; 1085 modules and 2294
+internal import edges; 7929 axiom-audited declarations using only
+Classical.choice, Quot.sound and propext; 10082 blueprint declarations;
+17 English documentation files; 19 link-audited files and 11 local links.
+Gate 9 explicitly skipped the absent Boltzmann/Examples.lean; it did not
+compile an examples target. The generated/dependency cleanliness gate
+passed, and no dependency lock was changed.
+
+Subsequent definition-audit qualification: the fixed-scale shell rounds the
+terminal logarithmic cap before iterating its natural-number powers. Its
+source-exact identification with the paper's real-valued (1.32) parameters
+is not established at noninteger logarithms. The concrete example here
+uses epsilon = exp(-2), so its displayed logarithm is an integer; it still
+does not establish the qualitative paper parameter regime. No generic
+floor/power equivalence is asserted by this checkpoint.
