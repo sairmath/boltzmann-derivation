@@ -694,3 +694,26 @@ staged-blob audits and bounded disjoint continuity prerequisites.
 Root owns production, registries, documents, builds and local Git.
 Fable's protected originals, the existing ten-minute heartbeat and
 the no-push policy are unchanged.
+
+## C268 integration and fixed-incoming analytic specialization
+
+Codex integrates seven frozen modules for spatial Duhamel equality,
+actual ordinary-norm time topology, characteristic primitive continuity,
+general d>=2 second-outgoing null transport, common-time velocity events,
+weighted singular-time integrability and the SAME-witness construction.
+Fresh strict compiles, complete independent reviews, exact registrations
+and source freezes precede the stable-index full gates.
+
+The geometry worker has closed the general second-outgoing null map.
+It now derives true gain and loss-frequency bounds at every fixed
+incoming velocity from source AE partner Gaussian control, explicitly
+retaining the incoming density factor in loss. The interval worker
+uses compact original-characteristic continuity to derive actual time
+L1 from AE gain and linear-loss bounds BEFORE applying FTC. The workers
+then specialize via measurable Fubini and actual spatial translation,
+retaining every fixed incoming velocity. No phase-AE-to-pointwise
+shortcut or new incoming pointwise cap is allowed.
+The reviewer checks full frozen sources and saved staged blobs; root
+owns production, registries, documents, builds and local Git. Fable's
+protected files, the existing ten-minute heartbeat and no-push policy
+are unchanged.

@@ -613,3 +613,32 @@ existential construction from the Duhamel candidate: transfer and
 pointwise integral estimates must be reapplied to the SAME witness.
 No equation or ordinary-norm equality of phase-AE representatives follows
 merely from these continuity statements. Full (A.5) remains open.
+
+## C268: genuine general-dimensional null transport and one shared candidate
+
+The actual second-outgoing fixed-incoming map now preserves null
+pullback in EVERY d>=2. A rational homogeneous normal involution has
+an explicit inverse outside a proved null line and hyperplane. Genuine
+differentiable-image nullity gives its ambient measure result; exact
+polar coordinates and positive homogeneity transfer it to the full
+sphere. The complementary-projection identity and first-outgoing
+null transport close the second map without a coarea premise or an
+invalid fixed-fiber restriction. The previous beyond-d=2 obstruction
+is resolved. This does not itself prove a density or ordinary-norm bound.
+
+One actual continuous candidate now carries ALL the stated topology,
+normalization, Gaussian, spatial-Lipschitz and finite auxiliary-sum
+properties together with its rederived AE Duhamel dynamics. Its ambient
+zero extension is pointwise equal on each admitted time slice, not
+merely phase AE. True characteristic primitive continuity synchronizes
+the equation to one AE-velocity event supporting every admitted time
+and every position. Positive-scale weighted-norm singular-time L1 is
+also genuine. Different existential witnesses are no longer combined.
+
+The remaining velocity quantifier is still AE. The next source route
+uses both outgoing null maps for EVERY-fixed-incoming gain and loss
+frequency estimates. The incoming density factor in loss is retained;
+compact characteristic continuity must bound it before actual time
+integrability and FTC. Uniform nonlinear weighted evolution, the
+original every-velocity bridge, finite unweighted norms and full (A.5)
+remain separate obligations. The literal d<=4 cover obstruction remains.
