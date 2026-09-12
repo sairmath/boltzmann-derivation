@@ -210,3 +210,21 @@ hypotheses are no longer required by this new consumer. The genuine mixed
 integrability input remains explicit: no finite spatial integral follows
 from a position-independent velocity Gaussian. This does not prove (A.5)
 or unconditional mass conservation from the full paper assumptions.
+
+## C248: exact transport and the scalar spatial-mass frontier
+
+Physical all-label piece maps transport the full inherited-label kernel.
+Pulling labels onto chosen isomorphic data carriers yields an actually
+qualified, descending regular sequence with the identical roots function.
+The same literal forest then realizes the new first piece, and the actual
+forward constructor returns the same corrected fixed-root quotient class.
+This is not invariance under arbitrary unchanged-label root-only choices.
+
+The actual positive-part collision operator now satisfies an extended
+whole-phase absolute bound linear in totalMass, with coefficient
+4 * sphereMass * ofReal A * gaussianFirstMoment b d. Its coefficient is
+proved finite in every dimension for positive b. The scalar time integral
+of totalMass being finite therefore implies actual mixed Duhamel
+integrability and the conditional mass identities. This scalar condition
+has not been inferred from initial normalization; no spatial integration
+of a velocity-only bound or circular mass argument is used.

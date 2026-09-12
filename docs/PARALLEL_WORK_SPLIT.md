@@ -338,3 +338,18 @@ All source/umbrella strict checks and ten gates remain. The durable goal
 still reported usageLimited when this heartbeat began; proof work proceeded
 in the heartbeat, and no goal or automation state was changed. Fable's B2.4
 ownership and original deliverables remain unchanged.
+
+## C248 execution update
+
+Codex proves actual literal-forest input transport by pulling ALL labels
+onto explicitly isomorphic data carriers. Qualification, root descent,
+inherited kernel and forest realization are derived, with unchanged roots,
+literal forest and output fixed-root class. Arbitrary root-only unchanged-
+label representative choices and weighted (5.88) remain separate.
+The analytic track bounds actual global collision integrals linearly by
+totalMass and reduces mixed Duhamel integrability to finite scalar time
+mass. The latter is still unproved from the paper assumptions. C249 ignored
+scratch work separately targets literal initial-forest counting and weighted
+Gaussian/gain estimates for spatial localization. Fable B2.4 ownership and
+all original Fable deliverables remain unchanged. Only Codex integrates,
+stages, runs shared gates and commits; no worker pushes.

@@ -30070,3 +30070,109 @@ passed. Final actualization changes only the four English ledgers, followed
 by fresh English/link/whitespace checks. Sources, registries, generated
 imports, the audited script and dependency locks remain unchanged after the
 full run. No separate duplicate full strict-axiom run or log is claimed.
+
+## CYCLE 248 - Coherent literal input transport and collision bounds linear in mass
+
+Date: 2026-09-12. Clean verified predecessor:
+d8c8cfad40a8a1b893f455cdded672a56bdc4b23 (C247).
+The existing ten-minute heartbeat is unchanged. The user's request to
+prioritize autonomous completion is implemented with independent proof
+workers and one integration owner, without lowering any verification gate.
+
+Source audit:
+Complete locked-paper pages 5--7, 25--27, 49--51, 54, 57--59 and 188--189
+were read for these dependencies; pages 6 and 58 were visually checked.
+The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The new statements are exact implementation bridges, not newly frozen
+paper theorems or weaker replacements for the original obligations.
+
+Proved dependency removal:
+
+1. Equation588InheritedKernelNaturality transports the full inherited-label
+   kernel in both directions under physical piece isomorphisms. The new
+   candidate-isomorphism consumer derives the target kernel from the source
+   kernel instead of assuming both. Physical maps preserve ALL labels.
+2. Equation587RegularSequenceTransport proves exact Definition-5.14 descent
+   invariance, transporting complete-atom-set connectivity and retaining the
+   separate equality alternative for atom-free lines. The sequence constructor
+   uses supplied well-formed target data carriers and complete data
+   isomorphisms, pulls every source label, and proves qualification and
+   descent. The original roots function, including H0, is definitionally kept.
+3. Equation588LiteralInputTransport constructs an ACTUAL admissible input on
+   those carriers. It derives its kernel and full forest realization, retains
+   the same literal forest and terminal cap, and proves equality of the
+   resulting corrected fixed-root quotient classes. No target qualification,
+   descent, kernel, or forest-realization premise is independently added.
+4. CollisionMassBound proves the Gaussian first moment finite in every
+   dimension, its AE-position control from the essential Maxwellian bound,
+   and exact whole-phase gain/loss lower-integral bounds by
+   2 * sphereMass * ofReal A * gaussianFirstMoment b d * totalMass f.
+   The signed absolute operator has factor 4. The coefficients are finite
+   for b > 0; extended bounds do not assume totalMass finite. Real collision
+   integrability follows when that mass is finite. No lattice cover or
+   separate global velocity moment is required.
+5. IntervalCollisionMassBound uses actual joint measurability, Tonelli and
+   measure-preserving transport to derive mixed Duhamel integrability from
+   the scalar condition (integral over uIoc 0 t of totalMass (f s)) != top.
+   All physical collision values are restricted to the supplied solution
+   interval. The real-mass, totalMass and unitMass consumers follow from
+   C247; unit normalization supplies initial real integrability. The scalar
+   time-mass condition remains explicit and is not deduced circularly from
+   the mass identity being proved.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/HardSphere/Equation588InheritedKernelNaturality.lean | 81 | 3993 | 1 | 2 | 0 | dc8ce257cc83dd0434e0fd1e5bf7a1e8e67e160d58eafc40308f8d49e3ceb50b |
+| Boltzmann/Estimates/CollisionMassBound.lean | 277 | 15089 | 2 | 8 | 3 | 8055dcb57975a624d109c14bd7679607fcc867803c0b5417dde05806c2bf8739 |
+| Boltzmann/HardSphere/Equation587RegularSequenceTransport.lean | 155 | 7821 | 1 | 6 | 2 | bf80c262323a5e25896478c943d02ec9e92c67a15088b1915feb2764c12bce8d |
+| Boltzmann/HardSphere/Equation588LiteralInputTransport.lean | 106 | 5551 | 4 | 5 | 0 | 7daecf20241c86ace0bc41476ef04104304984e93feaa67b7117f5c603a42967 |
+| Boltzmann/Estimates/IntervalCollisionMassBound.lean | 153 | 8148 | 2 | 4 | 0 | 103371b2443f287a792fe3bd87a95d9975623092adbed4a178cda18b7b8de227 |
+
+Five modules: 772 lines / 40602 bytes / 10 imports / 25 explicit public
+declarations (20 theorems and 5 definitions) / 5 private theorems.
+Both registries append exactly those 25 FQNs once in source order. Only
+scratch import names change during promotion. Existing mathematical
+definitions, verification scripts and dependency locks remain unchanged.
+
+Remaining exact frontier:
+Coherent pulled-label representative transport is now proved, but arbitrary
+root-only unchanged-label source choices, global source-quotient descent,
+multiplicity and weighted (5.88) remain open. Scalar time-mass finiteness
+has not been derived from the paper hypotheses. The essential velocity
+bound alone is not integrated over infinite position volume. Unconditional
+mass propagation, (A.5), the general solution-class bridge, full Propositions
+3.25, 7.2 and 6.1--6.3, physical contexts and Theorem 1 remain open.
+C249 scratch work on literal forest counting and spatial localization
+dependencies is separate from this checkpoint. Fable's original sources
+and handoff remain unchanged.
+
+Verification (completed before the local checkpoint):
+All five production sources and the generated umbrella passed fresh
+trust=0, warningAsError=true and autoImplicit=false compilation.
+The stable-index scripts/verify.sh run passed all ten gates: 9777 build
+jobs; 1121 umbrella modules; 1122 trust-scanned Lean files; a
+1121-module/2369-edge internal DAG; 8220 axiom-audited declarations using
+only Classical.choice, Quot.sound and propext; 10373 blueprint declarations;
+18 English documentation files; 20 link-audited files and 11 local links.
+Gate 9 performed the expected skip for absent Boltzmann/Examples.lean,
+not an examples compilation. Generated/dependency cleanliness passed.
+Gate 5 performed the complete fresh strict audit in its single execution.
+
+Logs: tmp/codex-c248-verify.log and the empty
+tmp/codex-c248-umbrella-strict-after-build.log. The umbrella check began
+only AFTER the complete build had succeeded. The five individual strict
+production logs are empty: tmp/codex-c248-kernel-production-strict.log,
+tmp/codex-c248-static-production-strict.log,
+tmp/codex-c248-sequence-production-strict.log,
+tmp/codex-c248-input-production-strict.log and
+tmp/codex-c248-interval-production-strict.log.
+
+Independent semantic and exact staged-source/registry/freeze reviews
+passed. All four original Fable hashes match the pre-run baseline.
+Final actualization changes only English documentation, followed by fresh
+English/link/whitespace checks; sources, both registries, generated
+imports, verification scripts and dependency locks remain unchanged.
+There is no separate duplicate full strict-axiom run or log.
