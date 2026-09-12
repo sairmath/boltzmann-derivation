@@ -29,13 +29,16 @@ import Boltzmann.Estimates.AEWeightedCollisionFactors
 import Boltzmann.Estimates.AEWeightedCollisionTransport
 import Boltzmann.Estimates.BolCollisionLocalization
 import Boltzmann.Estimates.BolLocalSupEssentialBridge
+import Boltzmann.Estimates.BolLocalSupSpatialBridge
 import Boltzmann.Estimates.BolLocalizationDyadicSum
 import Boltzmann.Estimates.BolLocalizationMultiplicity
 import Boltzmann.Estimates.BolLocalizationShift
+import Boltzmann.Estimates.BolNormParameterMeasurable
 import Boltzmann.Estimates.BolToL1
 import Boltzmann.Estimates.BoundedVolterraGronwall
 import Boltzmann.Estimates.CollisionDisplacementTail
 import Boltzmann.Estimates.CollisionGaussianAE
+import Boltzmann.Estimates.CollisionLocalizationCoefficient
 import Boltzmann.Estimates.CollisionLocalizationIntegral
 import Boltzmann.Estimates.CollisionMassBound
 import Boltzmann.Estimates.CollisionProductLocalization
@@ -103,6 +106,7 @@ import Boltzmann.Estimates.PageSixtyTwoStepTwoRateLegacyCommonBridge
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRateLegacyCommonBridge
 import Boltzmann.Estimates.PairFactorization
+import Boltzmann.Estimates.ParameterizedEssSup
 import Boltzmann.Estimates.PositiveTimeCommonContextFamily
 import Boltzmann.Estimates.PositiveTimeCommonContextFamilyConstruction
 import Boltzmann.Estimates.Proposition325CommonLayerErrorIteration
@@ -936,6 +940,7 @@ import Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
 import Boltzmann.Main.Proposition518RepresentationNeutralZeroTimeBridge
 import Boltzmann.Main.StatementCandidate
 import Boltzmann.Main.TheoremOneClassicalStatement
+import Boltzmann.Main.TheoremOneCollisionLocalization
 import Boltzmann.Main.TheoremOneDecreasingWeight
 import Boltzmann.Main.TheoremOneErrorIntegrable
 import Boltzmann.Main.TheoremOneMassNormalization

@@ -370,3 +370,24 @@ A faithful universal pointwise/representative route remains necessary.
 
 The actual Theorem-1 solution/weight specialization and the numerical
 summation coefficient are next; time integration and full (A.5) stay open.
+
+## C257: source-compatible initial spatial regularity and actual collision inputs
+
+The exact repaired initial assumptions yield continuity in position at
+EVERY fixed velocity, first for the real representative and then for the
+original finite ENNReal density. Thus the initial ordinary local supremum
+equals an ordinary velocity supremum of spatial essential suprema.
+This does not discard velocity-null spikes or impose velocity regularity.
+
+The actual solution and source essential bound now discharge the entire
+analytic input list of the AE collision localizer under the explicit
+decreasing schedule. The lattice-summed numerical coefficient is finite
+and its positive-gap factor exactly equals the scalar r^(-1/2) kernel.
+These facts do not yet give an ordinary pointwise collision/Duhamel norm.
+
+Generic parameterized essSup measurability is unconditional. In contrast,
+ordinary time-norm measurability under full-phase local lower
+semicontinuity remains an optional conditional result: that regularity
+is not an initial source assumption and has not been derived.
+The faithful fixed-velocity null-set geometry and evolved spatial
+regularity remain open; genuine free-transport localization is underway.

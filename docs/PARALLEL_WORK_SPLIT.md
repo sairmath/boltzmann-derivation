@@ -463,3 +463,22 @@ derivatives. The conditional bridge does not replace the universal goal.
 Fable's B2.4 work and original files stay separate and untouched. Codex
 alone promotes, registers, runs shared gates and commits locally. Work
 continues without waiting for the unchanged ten-minute heartbeat. No push.
+
+## C257 execution update
+
+Codex integrates actual Theorem-1 collision specialization, the exact
+summed numerical coefficient, source-compatible spatial bridges with
+initial regularity proved, generic parameterized essSup measurability,
+and explicitly conditional ordinary time-norm measurability.
+
+C258 work closes the genuine pointwise free-transport/local-norm term and
+its actual initial-data uniform endpoint consumer. A separate geometric
+worker prototypes the fixed-incoming FIRST outgoing velocity null-set
+pullback via exact polar/linear-coordinate APIs; the companion worker
+prepares the explicitly conditional first-factor gain consumer. No
+pair-map theorem is restricted to a velocity fiber, and no full-phase
+regularity is inferred from spatial derivatives.
+
+Fable's B2.4 work and original files remain untouched. Codex alone
+promotes, registers, runs shared verification and commits locally.
+Continuous work and the existing ten-minute heartbeat are unchanged.
