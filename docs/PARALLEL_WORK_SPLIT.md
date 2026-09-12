@@ -744,3 +744,26 @@ checks complete frozen sources and exact staged snapshots. All workers
 remain in disjoint ignored scratch; root alone owns production,
 registries, documents, shared builds and local Git. Protected Fable
 files, the existing ten-minute heartbeat and no-push policy are unchanged.
+
+## C270 integration and all-velocity regularization frontier
+
+Codex integrates eight frozen modules closing actual uniform weighted
+spatial-essential density evolution and lossless auxiliary-weight
+removal, plus actual all-v spatial-essential increment time estimates
+and Volterra evolution. Exact source-order public registration, full
+source reviews, freeze hashes, fresh strict compiles and stable-index
+verification gates belong to root. No worker edits shared production.
+
+The collision worker proves actual increment Gronwall propagation
+with coefficient independent of the spatial shift, then develops the
+exact ordinary/essential cell bridge for a continuous every-v spatial
+representative. The interval worker discharges the initial increment
+bound from the original JOINT density/gradient input and constructs
+each velocity's Lipschitz representative without a bad-velocity mask.
+Root composes these with the actual fixed-reserve source Gaussian
+bound, keeping the source amplitude and all-v amplitude distinct.
+The reviewer checks complete frozen sources and final saved snapshots.
+Every-v equality/equation and joint representative measurability must
+be proved, never inferred from the older phase-AE construction.
+All workers remain in disjoint ignored scratch. Protected Fable files,
+the existing ten-minute heartbeat and no-push policy are unchanged.

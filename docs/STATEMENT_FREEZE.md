@@ -19110,3 +19110,129 @@ strict umbrella also exited zero with an empty log. Only the four
 identical Verification suffixes were actualized after gates; fresh
 documentation/whitespace checks and independent final saved-blob QA
 follow before the local checkpoint. No source or registry changed.
+
+## CYCLE 270: actual uniform spatial-essential density bound and increment evolution
+
+This cycle follows the clean verified C269 checkpoint e54a790.
+Source: locked arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189, especially the original joint initial bound and Appendix-A
+Duhamel/localization/weighted-summation comparison. The locked PDF was
+rehashed on 2026-09-12 at 23:37 UTC and remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No source definition, carrier, quantifier, normalization or target changes.
+
+The actual ORIGINAL finite interval-classical source now PROVES the
+UNWEIGHTED all-velocity spatial-essential DENSITY sum bounded uniformly
+at the original beta, at every admitted time including T=0. This is
+not the ordinary Bol norm: each spatial ESS is on the literal CLOSED
+unit lattice cell, and EVERY velocity stays outside that ESS.
+
+1. SpatialEssentialIncrementTime proves original actual-increment time
+   lower semicontinuity and measurable real values from characteristic
+   continuity. The genuine finite all-v/spatial-AE Gaussian cap C gives
+   D_h<=2*C, finite D_h and actual half-singular time L1. Neither the
+   desired increment modulus nor any evolved regularity is assumed.
+2. SpatialEssentialDuhamelDyadic uses actual closed-cell original
+   Duhamel and the physical collision localization on Ioo(0,t).
+   Its defined dyadic ORIGINAL-density majorant is genuinely time
+   measurable by cell lower semicontinuity and countable summation.
+   The null endpoint bridge gives exactly Ioc time integration.
+   An uncountable Q supremum is never asserted measurable.
+3. WeightedSpatialDuhamelSummation proves the true weighted lattice
+   convolution and restricts actual time measurability BEFORE Tonelli.
+   It then sums the actual original local inequalities into weighted
+   global Duhamel evolution. Extended sums retain infinity here;
+   desired evolution, finite norms and time L1 are not premises.
+4. ReservedWeightFreeTransport chooses eta(t)=(beta+oldWeight(t))/2.
+   Thus eta(0)=3*beta/2, beta<=eta(t)<=3*beta/2 and eta(t)<=oldWeight(t),
+   with exact positive decay beta/(2*(T+1)) and actual continuity.
+   The original source essential bound and actual free-transport bound
+   transfer by proved weight inequalities. The previous fixed-gamma
+   reserve seam is CLOSED, including the initial time.
+5. SpatialEssentialIncrementVolterra derives the actual ALL-v
+   spatial-essential increment evolution. The genuine all-v amplitude C
+   is distinct from original phase-essential A. Measurable Fubini first
+   yields the weaker phase bound needed by fixed-v Duhamel; both shifted
+   and original actual time integrabilities precede subtraction.
+   The literal initial increment at eta(0), four-term collision factor,
+   full sphere and physical certificates remain exact. Ico decay
+   includes the initial time; the integral uses the true null-endpoint
+   bridge. The real consumer uses item 1's genuine finite/time-L1 facts,
+   never an assumed desired modulus or an infinite-toReal shortcut.
+6. ENNHalfSingularConversion is a lossless generic comparison bridge
+   with explicit finite K and U, genuine interval integrability and
+   nonnegative integrand before reconstructing extended values.
+   It does not itself supply an evolution inequality. Its actual-source
+   caller below discharges EVERY analytic premise from proved results.
+7. ReservedSpatialEssentialVolterra combines items 2--4 and C269's
+   actual-source preliminary result at FIXED gamma=3*beta/2. Actual
+   finite positive-scale sums and genuine half-singular time L1 precede
+   item 6's real conversion. Positive horizons supply genuine finite
+   K and B; the extended inequality separately retains zero horizons.
+   The existing scalar comparison gives a bound independent of lambda:
+   the scale-dependent preliminary M is absent from the conclusion.
+8. SpatialEssentialDensityBound removes auxiliary weights through the
+   EXACT reciprocal-scale monotone-convergence theorem. Each weighted
+   sum is finite BEFORE its real bound is converted back to ENNReal.
+   The original target beta is recovered by literal weight monotonicity.
+   For T=0, actual initial_eq and the ORIGINAL JOINT initial bound prove
+   the result without using a toReal of an infinite collision coefficient.
+   The displayed finite source coefficient bounds the full unweighted
+   all-v spatial-essential density sum, and its finiteness is a theorem.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/SpatialEssentialIncrementTime.lean | 205 | 11750 | 3 | 4 | 1 | 41f69948b4678886e6c6db58e5018779af7aa85bd1b778e4cd8405688cfbbd23 |
+| Boltzmann/Estimates/SpatialEssentialDuhamelDyadic.lean | 181 | 9848 | 3 | 4 | 0 | 78892800407c4690a6e87d1bd2cd4d88fa80e277b5d05f4d95321f90dcb0a0e3 |
+| Boltzmann/Estimates/WeightedSpatialDuhamelSummation.lean | 200 | 11251 | 2 | 3 | 0 | 41928c3ac5ea014519a10cc9f9e60cda6048fc80c4b96f6fb2d838466865baad |
+| Boltzmann/Main/ReservedWeightFreeTransport.lean | 160 | 7293 | 2 | 5 | 0 | fc92c4d2e0ca40a57e1014bd8d1c8b36467791bc9ccce924a7c0305025e0abf7 |
+| Boltzmann/Estimates/SpatialEssentialIncrementVolterra.lean | 310 | 18806 | 6 | 2 | 3 | 9896a8938670f3735ec3ecb937e1488454793ef1c6af2d9ec122bff9635b4d38 |
+| Boltzmann/Estimates/ENNHalfSingularConversion.lean | 92 | 4190 | 1 | 2 | 0 | f8b711c46a4af3e306e874e71ddaed647cc80a126c6030ccd7847313dc045ffd |
+| Boltzmann/Main/ReservedSpatialEssentialVolterra.lean | 194 | 11066 | 4 | 3 | 0 | f16ff98ba880023e1cabe979bd1011c49a882c26cbe2c5542a938b41f9b588e6 |
+| Boltzmann/Main/SpatialEssentialDensityBound.lean | 178 | 9917 | 2 | 5 | 0 | dbc9b4488447d496c9a4cb6b382eb83d5849c1474c4aefe7fda7e27a77f16227 |
+
+Eight modules: 1520 lines / 84121 bytes / 23 imports / 28 explicit public
+declarations (3 definitions and 25 theorems) / 4 private theorems.
+Both registries append precisely these 28 FQNs once in source order.
+Eight scratch imports change on promotion (57 added bytes); the three
+other sources are byte-identical to their frozen scratches.
+Root and independent reviewers read complete frozen sources; promotion
+changes only those resolved import names, never mathematical bodies.
+
+Remaining exact frontier:
+Actual uniform weighted evolution and lossless auxiliary-weight removal
+are NOW CLOSED for ORIGINAL all-v spatial-essential density. Actual
+all-v spatial-essential increment time estimates and Volterra evolution
+are also CLOSED. The earlier C269 descriptions of these as next work
+are historical and superseded by this cycle.
+Increment Gronwall propagation and its unchanged-source initial-data
+discharge are the next integration; every-v spatial representative and
+equation bridges, ordinary unweighted density norm and actual spatial
+gradient propagation still require their own proofs. The C268 SAME
+continuous candidate and its ONE AE-v/all-time/all-x equation are
+unchanged; no original exceptional value is identified with it.
+Complete (A.5), the general source solution-class equivalence, full
+physical contexts, weighted (5.88), full Propositions 3.25, 7.2 and
+6.1--6.3, quantitative rates and Theorem-1 convergence remain open.
+The literal unit-ball lattice cover still holds iff d<=4; the explicit
+hcover remains and no silent dimension restriction changes the target.
+Protected Fable files, existing ten-minute heartbeat and local-only
+commit policy are unchanged. No target is weakened.
+
+Verification:
+All eight production sources passed fresh strict compilation with trust
+zero, warnings as errors and autoImplicit false BEFORE the full build,
+with empty logs. The stable-index run passed all ten gates: 9893 build
+jobs, 1237 umbrella modules, 1238 trusted Lean files, 2604 internal
+import edges, 8572 public axiom-audit declarations and 10725 blueprint
+declarations. Only propext, Classical.choice and Quot.sound occur
+in the audit. English checks passed for 18 files; documentation links
+passed for 20 files with 11 local links. Gate 9 reported the expected
+absence of Boltzmann/Examples.lean, not an examples compilation.
+The log ends with All local verification checks passed. The AFTER-build
+strict umbrella also exited zero with an empty log. Only the four
+identical Verification suffixes were actualized after gates; fresh
+documentation/whitespace checks and independent final saved-blob QA
+follow before the local checkpoint. No source or registry changed.
