@@ -1,7 +1,17 @@
 import Boltzmann.Kinetic.MildSolution
 
 /-!
-# The paper-facing solution predicate of Definition 1.4
+# Legacy extended-time characteristic solution predicate
+
+AUDIT STATUS (2026-09-12): this historical predicate requires collision
+finiteness at ALL real times and two-sided derivatives even at the endpoints.
+These extra extension requirements are not printed in Theorem 1. They are
+removed in `Boltzmann.Kinetic.IntervalClassicalSolution`, whose new predicate
+depends only on `[0,T]` and is explicitly classical along characteristics.
+The old declaration is preserved for compatibility; the new file proves its
+one-way transport and an explicit chain-rule bridge. The source's unspecified
+solution-class convention remains unresolved, not silently identified with
+either interface.
 
 Definition 1.4 prints the Cauchy problem in differential form,
 
@@ -41,13 +51,10 @@ noncomputable section
 
 variable {d : ℕ}
 
-/-- A solution of the Boltzmann Cauchy problem (1.13) in the sense printed by
-Definition 1.4: the derivative along free-transport characteristics equals the
-collision operator.
-
-This is the paper-facing predicate.  The source does not fix a solution notion
-in Theorem 1, so this renders the printed differential equation and claims
-nothing about other notions. -/
+/-- The legacy all-real-time, two-sided characteristic predicate. It imposes
+extension requirements beyond the printed interval and is not a frozen
+paper-facing definition. Its interval-local successor and explicit bridges
+are in `Boltzmann.Kinetic.IntervalClassicalSolution`. -/
 structure PaperBoltzmannSolution (T : ℝ) (initial : NonnegativePhaseDensity d)
     (f : TimeDependentDensity d) : Prop where
   /-- The collision integrals are finite wherever the operator is formed. -/

@@ -7,6 +7,13 @@ import Boltzmann.Basic.Definition16Sequences
 This module freezes only the quantifier skeleton and the explicit rate from
 paper equation (1.34). The model fields remain an M0 representation interface;
 the concrete paper-facing declaration is scheduled to freeze in M3.
+
+The repaired concrete target for the explicitly classical-along-characteristics
+route is `Boltzmann.Main.TheoremOneClassicalConclusionAtRate`, in
+`Boltzmann.Main.TheoremOneClassicalStatement`. This abstract skeleton and the
+old `concreteMainStatementModel` are compatibility interfaces, not that target.
+Neither the general paper solution class nor Theorem 1 itself is frozen or
+proved by introducing the repaired target.
 -/
 
 namespace Boltzmann
