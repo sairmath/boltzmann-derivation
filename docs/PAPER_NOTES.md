@@ -409,3 +409,26 @@ The first-outgoing fixed-incoming null-set geometry is now genuinely
 proved in C259 scratch via polar coordinates and an orthogonal scalar
 coordinate. Its every-velocity / AE-position collision consumers are
 under integration; no velocity-fiber restriction is used.
+
+## C259: actual fixed-incoming geometry and the universal-velocity bound
+
+The polar/orthogonal-coordinate null-set pullback and every-fixed-velocity
+gain/loss/real-Q consumers are now promoted. The proof constructs the
+first outgoing velocity pullback from the actual full-sphere polar
+identity, not from a restriction of velocity-pair preservation to a
+fiber. Positive radial density is removed only away from zero; signed
+radii and measurable-null-set Fubini justify the actual integration order.
+
+Only one outgoing weighted factor is bounded by A; the other remains
+under the ordinary local supremum. Every fixed incoming velocity is
+retained BEFORE the AE-position event. The real operator uses its actual
+local finiteness certificate and exactly factor two. No every-position
+or ordinary finite-norm consequence is inferred without its missing
+spatial representative and evolution argument.
+
+The next source-compatible route uses spatial regularity and actual
+characteristic continuity, never velocity continuity. C260 frozen scratch
+proves conditional time-norm lower semicontinuity by moving an interior
+cell witness along a characteristic. C261 separately proves only the
+TWO-dimensional second-outgoing null pullback; its rotation invariance
+does not supply the still-missing higher-dimensional hyperplane averaging.

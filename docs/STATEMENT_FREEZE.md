@@ -17639,3 +17639,121 @@ English, documentation-link and whitespace checks and independent final
 staged-snapshot review are required before the local checkpoint.
 No source, generated import, declaration registry or dependency changed
 after verification. No push or heartbeat change is made.
+
+## CYCLE 259 - Genuine fixed-incoming null transport and every-velocity collision localization
+
+Date: 2026-09-12. Clean verified predecessor:
+226adec644c5693c9b10c7f611563b8635e971b8 (C258).
+The actual collision gain, loss and real-operator estimates now retain
+EVERY fixed incoming velocity and have only an AE-position exceptional
+set, with no new density measurability or representation regularity input.
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 were reread for (1.14),
+the source essential Gaussian bound, and the actual (A.7)--(A.10)
+collision factors. The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The incoming positive-part kernel, actual collision maps, full
+unnormalized sphere and original ordinary closed-cell suprema are kept.
+
+Closed actual dependencies:
+
+1. UnitNormalCoordinateNullPullback constructs an actual orthogonal
+   reflection sending a coordinate vector to the given unit normal.
+   The normal itself rules out dimension zero before choosing a
+   coordinate. Orthogonal volume preservation, the exact PiLp volume
+   map and coordinate evaluation transfer real null sets. Translation
+   gives the relative coordinate at every fixed incoming velocity.
+2. FixedIncomingOutgoingNullPullback first derives the genuine signed
+   radial AE statement from the exact Haar/full-sphere polar identity.
+   It removes the strictly positive radial density ONLY on r > 0,
+   handles negative radii by translated subtraction and negation, and
+   removes radius zero by its actual one-dimensional volume nullity.
+   The scalar-coordinate result yields actual postVelocity at fixed v.
+   Reverse Fubini is used only for measurable null-set preimages before
+   packaging quasi-measure-preservation for arbitrary AE predicates.
+   Partner-then-full-sphere integration order is restored. This proves
+   a new fixed-incoming theorem, NOT a restriction of pair AE data to
+   a fiber. All dimensions, including the empty zero-dimensional sphere,
+   are covered; no second-outgoing fixed-fiber result is inferred.
+3. CollisionGainFirstFactorLocalization bounds the FIRST outgoing factor
+   by one explicit A and localizes the actual SECOND outgoing factor
+   with the original arbitrary-velocity localizer. The identity keeps
+   the incoming kernel, energy Gaussian and literal dyadic neighborhood.
+   No factor is recovered from a product bound, no density is divided
+   out, and all extended values remain admissible.
+4. FixedVelocityLossLocalization disintegrates the actual phase essential
+   bound into AE position/partner, then translates that position event
+   separately for each fixed incoming velocity. The partner factor is
+   bounded while the incoming factor remains under the ordinary local
+   supremum. Actual nested Gaussian/sphere integration proves the loss
+   bound without a density-measurability or collision-finiteness premise.
+5. FixedVelocityGainLocalization applies the genuine FIRST outgoing
+   null-set pullback at the good translated position. It discharges the
+   first-factor premise and performs the actual nested integrals.
+   There is still exactly one factor A and the identical local sum.
+6. FixedVelocityCollisionOperatorLocalization combines gain and loss
+   with exactly factor two. The actual shifted local finiteness
+   certificate is quantified INSIDE the AE-position event before using
+   the real gain-minus-loss operator or the exact ofReal-toReal inverse.
+   It does not assume a global finite norm or any evolved regularity.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/HardSphere/UnitNormalCoordinateNullPullback.lean | 85 | 3872 | 4 | 2 | 0 | cdfe710ab5c69378bc13ab082e0c6ddce1eed54e59b1331035b610a611a0aa97 |
+| Boltzmann/HardSphere/FixedIncomingOutgoingNullPullback.lean | 134 | 7118 | 2 | 3 | 2 | 0e7416b985d6d7d53477879bf667ca9997ea9afc654f084085c36413dd70739e |
+| Boltzmann/Estimates/CollisionGainFirstFactorLocalization.lean | 96 | 4850 | 2 | 1 | 0 | 4876b2748ac98a68a4b8917d9ac4c252df036819b81303f0c4c98337dace0c14 |
+| Boltzmann/Estimates/FixedVelocityLossLocalization.lean | 112 | 5294 | 3 | 2 | 0 | 32e7670e1b80dc693d0d87aa2c5932d2d695477e2f3d1cd2c9202716c94ff2d6 |
+| Boltzmann/Estimates/FixedVelocityGainLocalization.lean | 86 | 4410 | 3 | 1 | 0 | 75d5715a85c5310ea66ca942970390adabb8f9707f7a91ebee2f507cdc26f1dc |
+| Boltzmann/Estimates/FixedVelocityCollisionOperatorLocalization.lean | 99 | 4999 | 1 | 1 | 1 | 18f867d6ab15a158edf4973331aeee8328c6b874d0fd9446221f275d73c7533f |
+
+Six modules: 612 lines / 30543 bytes / 15 imports / 10 explicit public
+theorems / 3 private theorems. Both registries append exactly those ten
+FQNs once in source order. Only five scratch imports change on promotion
+(47 added bytes); three modules are byte-identical. Coordinate geometry
+is placed in HardSphere to preserve the import-layer boundary, while
+its existing Kinetic namespace is unchanged. All six frozen scratches
+passed strict compilation and complete public axiom audits using only
+the standard permitted trio. Root and independent workers reviewed
+every full source, actual quantifier order, sphere normalization and
+degenerate-dimensional case.
+
+Remaining exact frontier:
+The previous phase-AE-only limitation on incoming velocity is closed:
+the new scope is every fixed velocity / AE position. Every-position
+bounds still require a genuine spatial
+representative bridge; no uncountable intersection is used. Frozen C260
+scratch supplies the actual Theorem-1 source-input consumer and an
+explicitly conditional ordinary local-supremum corollary. It also proves
+time lower semicontinuity of the original norm from spatial regularity
+alone and actual characteristic regularity, without velocity regularity
+or a false separate-to-joint continuity inference. Evolved spatial
+regularity is NOT thereby derived.
+The actual nonlinear time-integrated norm inequality, preliminary finite
+ordinary norm, density/gradient propagation and (A.5) remain open.
+The literal Euclidean unit-ball cover holds iff d <= 4; the faithful
+higher-dimensional route remains open. Physical contexts, weighted
+(5.88), full Propositions 3.25, 7.2 and 6.1--6.3 and convergence remain
+unproved. Fable's B2.4 files and the existing ten-minute heartbeat are
+untouched. No pushes or target-predicate changes are made.
+
+Verification:
+All six production modules passed fresh strict compilation at trust zero,
+warnings as errors and autoImplicit false BEFORE the full build; every
+strict log is empty. The AFTER-build strict umbrella run exited zero with
+an empty log. The stable-index ten-gate run exited zero and ended
+"All local verification checks passed": 9825 build jobs; 1169 umbrella
+modules; 1170 trusted Lean files; 2452 internal import edges; 8369 public
+axiom-audit declarations, using only Classical.choice, Quot.sound and
+propext; 10522 blueprint declarations; 18 English-documentation files;
+20 documentation files and 11 local links. Gate 9 reported the expected
+absence of Boltzmann/Examples.lean rather than compiling examples.
+After the gates, only these four identical verification blocks and their
+frontier sentence clarifying the new every-fixed-velocity / AE-position
+scope were actualized. Fresh English, documentation-link and whitespace
+checks and independent final staged-snapshot review are required before
+the local checkpoint. No source, generated import, declaration registry
+or dependency changed after verification. No push or heartbeat change
+is made.

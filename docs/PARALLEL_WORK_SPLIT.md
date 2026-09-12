@@ -501,3 +501,25 @@ still must be proved, not inserted into the target.
 Fable's B2.4 work and original files are untouched. Codex alone promotes,
 registers, verifies and commits locally. Continuous work and the existing
 ten-minute heartbeat remain unchanged; no push.
+
+## C259 integration and the next non-circular spatial route
+
+Codex integrates the six frozen fixed-incoming geometry and gain/loss/Q
+modules, with independent semantic review, exact declaration registration,
+strict compilation and stable-index verification. C260's actual-source
+consumer and spatial-only time-norm bridge are frozen and independently
+reviewed for the next checkpoint.
+
+The analytic worker investigates spatial translation differences in
+decreasing-weight phase essential supremum: the existing source bound
+can give a finite preliminary difference bound without assuming the
+unknown ordinary Bol norm. Actual collision difference estimates and
+the exact-representative upgrade must still be proved; this is not a
+claim of evolved spatial regularity. The geometry worker proves the
+dimension-TWO second-outgoing null pullback and its actual Gaussian
+gain consumer. Higher-dimensional rotational hyperplane averaging stays
+separate and open. The reviewer audits frozen sources and staged snapshots.
+
+Fable's original protected files remain untouched. Production, docs,
+registries, shared project build and local Git checkpoints remain under
+Codex integration ownership. The ten-minute heartbeat is unchanged.

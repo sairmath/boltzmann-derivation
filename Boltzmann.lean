@@ -37,6 +37,7 @@ import Boltzmann.Estimates.BolNormParameterMeasurable
 import Boltzmann.Estimates.BolToL1
 import Boltzmann.Estimates.BoundedVolterraGronwall
 import Boltzmann.Estimates.CollisionDisplacementTail
+import Boltzmann.Estimates.CollisionGainFirstFactorLocalization
 import Boltzmann.Estimates.CollisionGaussianAE
 import Boltzmann.Estimates.CollisionLocalizationCoefficient
 import Boltzmann.Estimates.CollisionLocalizationIntegral
@@ -51,6 +52,9 @@ import Boltzmann.Estimates.ExcludedOverlap
 import Boltzmann.Estimates.ExponentialGaussianMoment
 import Boltzmann.Estimates.FinalTimeCommonContextBridge
 import Boltzmann.Estimates.FinalTimeRepresentationBridge
+import Boltzmann.Estimates.FixedVelocityCollisionOperatorLocalization
+import Boltzmann.Estimates.FixedVelocityGainLocalization
+import Boltzmann.Estimates.FixedVelocityLossLocalization
 import Boltzmann.Estimates.FreeTransportBolNorm
 import Boltzmann.Estimates.FreeTransportGaussianShell
 import Boltzmann.Estimates.GaussianCollisionMajorant
@@ -523,6 +527,7 @@ import Boltzmann.HardSphere.ExactPenrosePhysicalIsoTransport
 import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
 import Boltzmann.HardSphere.ExtendedDynamics
 import Boltzmann.HardSphere.FixedBoundsLayerDataFinite
+import Boltzmann.HardSphere.FixedIncomingOutgoingNullPullback
 import Boltzmann.HardSphere.FreeFlight
 import Boltzmann.HardSphere.InteractionIndicators
 import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
@@ -857,6 +862,7 @@ import Boltzmann.HardSphere.Trajectory
 import Boltzmann.HardSphere.TruncatedCorrelation
 import Boltzmann.HardSphere.TruncatedDomain
 import Boltzmann.HardSphere.TruncatedDynamics
+import Boltzmann.HardSphere.UnitNormalCoordinateNullPullback
 import Boltzmann.Kinetic.BolNorm
 import Boltzmann.Kinetic.CollisionJointMeasurable
 import Boltzmann.Kinetic.CollisionOperator
