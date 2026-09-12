@@ -22,10 +22,13 @@ import Boltzmann.Combinatorics.RootedTruncatedPenroseOutputComponents
 import Boltzmann.Combinatorics.RootedTruncatedPenroseRegime
 import Boltzmann.Combinatorics.RootedTruncatedPenroseReverse
 import Boltzmann.Estimates.AEPairedGaussian
+import Boltzmann.Estimates.BolLocalizationShift
 import Boltzmann.Estimates.BolToL1
 import Boltzmann.Estimates.BoundedVolterraGronwall
+import Boltzmann.Estimates.CollisionDisplacementTail
 import Boltzmann.Estimates.CollisionGaussianAE
 import Boltzmann.Estimates.CollisionMassBound
+import Boltzmann.Estimates.CollisionTimeGaussianKernel
 import Boltzmann.Estimates.CollisionVelocityCancellation
 import Boltzmann.Estimates.ExcludedOverlap
 import Boltzmann.Estimates.ExponentialGaussianMoment
@@ -147,6 +150,7 @@ import Boltzmann.Estimates.Proposition518Equation582FixedCardinalityActivityTail
 import Boltzmann.Estimates.Proposition518InitialCapLog
 import Boltzmann.Estimates.Proposition518InitialCapRange
 import Boltzmann.Estimates.Proposition518InitialCloseUnionSpatialDensity
+import Boltzmann.Estimates.SingularVolterra
 import Boltzmann.Estimates.SpatialMassLimit
 import Boltzmann.Estimates.SpatialMassWeight
 import Boltzmann.Estimates.SpatialWeightedGain

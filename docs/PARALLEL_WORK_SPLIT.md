@@ -395,3 +395,16 @@ no AE bound is silently upgraded to a pointwise local supremum and no
 all-dimensional cover is assumed. Fable's B2.4 ownership and original
 deliverables remain unchanged. Codex owns integration and verification;
 the ten-minute heartbeat is unchanged and no worker pushes.
+
+## C252 execution update
+
+Codex integrates four independently reviewed Appendix-A dependencies:
+literal half-singular Volterra comparison, actual collision-kernel
+half-Gaussian absorption, explicit-shell displacement decay, and genuine
+Euclidean nearby-lattice localization. These are not actual Bol-norm
+propagation: the pointwise/AE, time-norm measurability/boundedness and
+all-dimensional-cover seams remain visible and unchanged. Separate C253
+scratch owners prove lattice reindexing/multiplicity and quantitative
+Gaussian-weighted dyadic summability. Fable's B2.4 route and original
+files remain separate. Only Codex integrates, verifies and commits;
+the heartbeat is unchanged and no worker pushes.
