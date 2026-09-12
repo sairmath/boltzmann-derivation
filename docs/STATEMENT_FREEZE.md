@@ -18766,3 +18766,160 @@ strict umbrella also exited zero with an empty log. Only the four
 identical Verification suffixes were actualized after gates; fresh
 documentation/whitespace checks and independent final saved-blob QA
 follow before the local checkpoint. No source or registry changed.
+
+## CYCLE 268 - General-dimensional second-outgoing null transport and one continuous Duhamel representative
+
+Date: 2026-09-12. Clean verified predecessor:
+8d070bdfa1a8bf6cef6b139f9dc25a0e78878882 (C267).
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 remain authoritative.
+The locked PDF was freshly rehashed and remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The original dimension restriction d>=2 is explicit in the new collision
+geometry. The full unnormalized sphere, actual incoming and outgoing
+velocities, positive-part kernel and partner-then-normal order remain.
+Normalization, JOINT initial gradient bound, source essential 2*beta
+weight, literal closed-time/lattice carriers and EVERY-velocity suprema
+are unchanged. No source solution or norm definition is replaced.
+
+Closed actual dependencies:
+
+1. SpatialDuhamelRepresentative uses genuine phase-product swap and
+   one-way Fubini to obtain AE velocity/spatial-AE equality. Full
+   spatial support upgrades equality of continuous real functions
+   to EVERY position at those AE velocities. Actual candidate and
+   collision-integral weighted Lipschitz estimates, positive weight
+   inversion and original initial spatial differentiability supply
+   both sides' continuity. The original-source candidate retains all
+   prior properties and EACH-target AE-velocity/EVERY-position
+   Duhamel equality. This alone is not a common-time velocity event.
+2. TimeContinuousWeightedBolRepresentative retains ONE continuous
+   candidate and discharges the exact ordinary closed-cell time
+   lower-semicontinuity hypotheses. Finite values justify the exact
+   real/ENNReal characteristic inverse before continuity. Every-v
+   spatial continuity is derived from finite weighted Lipschitz
+   slices; velocity continuity is never imposed.
+   The literal ordinary Bol norm is lower semicontinuous, possibly
+   infinite. Every auxiliary lattice scale has a lower-semicontinuous
+   sum and measurable real value. Actual pointwise Gaussian caps give
+   the quantitative preliminary bound and finiteness for lambda>0,
+   not a uniform-as-lambda-vanishes evolution estimate.
+3. DuhamelCharacteristicContinuity uses the existing EXACT integrand
+   reparameterization along free transport. Actual pointwise Gaussian
+   time L1 at (t,freeTransport(t,w)) gives 0..t integrability of one
+   fixed characteristic collision function; symmetry/transitivity
+   give every bounded interval. Genuine primitive continuity follows
+   with no collision-time continuity or integrability premise.
+   Arbitrary real targets refer only to the already-defined zero
+   extension, not dynamics outside the physical interval.
+4. FixedIncomingSecondOutgoingNullPullback closes the ACTUAL general
+   second-outgoing fixed-incoming null transport for EVERY d>=2.
+   A homogeneous rational ambient normal change is its own inverse
+   off the orthogonal hyperplane and the line of the nonzero relative
+   velocity. Both exceptional subspaces are PROVED volume-null.
+   Differentiability and the genuine differentiable-image-nullity
+   theorem give ambient null pullback using the explicit inverse;
+   no submersion/coarea theorem is assumed.
+   Actual polar measure preservation moves sphere-AE predicates to
+   normalized ambient vectors. The proved ambient null pullback and
+   positive homogeneity return to the FULL sphere using a genuinely
+   positive-measure radius interval. The exact complementary-projection
+   identity identifies first-outgoing velocity at the transformed
+   normal with second-outgoing velocity at the original normal.
+   The existing first-outgoing theorem and measurable-null Fubini
+   then yield actual partner/sphere QMP with incoming v fixed FIRST.
+   The zero relative velocity is genuinely partner-volume-null.
+   This is not a fixed-fiber restriction of a pair-AE event.
+   Dimension one is explicitly excluded, where the second outgoing
+   value is the fixed incoming velocity.
+5. CommonVelocityDuhamel intersects ONLY the velocity events at a
+   countable dense sequence of admitted times. For each resulting
+   velocity and every spatial base, both characteristic sides are
+   continuous; item 3 supplies the actual collision primitive.
+   The initial term is constant there, so no new initial continuity
+   is assumed. Closed equality extends to ALL admitted times, and
+   exact inverse shear returns to ALL physical positions.
+   ONE AE-velocity event now supports ALL times and positions for
+   the SAME candidate, including T=0. The velocity quantifier is
+   still AE, never silently promoted to every velocity.
+6. WeightedBolTimeKernel derives genuine half-singular product
+   integrability for every fixed positive auxiliary lattice scale.
+   The actual pointwise Gaussian cap gives a finite uniform-in-time
+   extended bound BEFORE real conversion; exact restricted-time
+   measurability and the existing singular-kernel theorem give L1.
+   No finite unweighted norm or desired Volterra inequality is used.
+7. ContinuousDuhamelBolRepresentative resolves the separate-witness
+   seam: it obtains ONE q from item 2 and retains its ENTIRE tuple.
+   An ambient g is constructed by zero extension with explicit
+   equality g(s.val)=q(s) at EVERY admitted time. Its joint
+   measurability, physical domain, Gaussian cap and positive uniform
+   reserve are all derived. Actual AE Duhamel transfer is REAPPLIED
+   to THIS g, then every-point time L1 and integral spatial Lipschitz
+   estimates, spatial equality upgrade and item 5 are composed.
+   The SAME candidate thus has every-characteristic continuity,
+   ordinary-norm time topology, finite measurable auxiliary sums,
+   every-point collision-time integrability, and ONE AE-velocity
+   event supporting all-time/all-position actual Duhamel equality.
+   Its positive-scale half-singular weighted-norm time L1 also
+   follows using literal g=q, not phase-AE norm equality.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Main/SpatialDuhamelRepresentative.lean | 133 | 7306 | 1 | 2 | 0 | 25b5b17c4c3c7ddd0ccc0a939cebf0b60ee85ec6828b506aec8cba78999feadc |
+| Boltzmann/Main/TimeContinuousWeightedBolRepresentative.lean | 135 | 7368 | 4 | 1 | 0 | 68cd5b846a2285143553963cb4d6da7c68cd52d3f6c4cb87c181389424ac719e |
+| Boltzmann/Estimates/DuhamelCharacteristicContinuity.lean | 68 | 3312 | 1 | 2 | 0 | 0d1fc4c5cb995268441ab25bb1abbfde72fa21f6f13e040b18b12e55d9c7916b |
+| Boltzmann/HardSphere/FixedIncomingSecondOutgoingNullPullback.lean | 333 | 17675 | 2 | 5 | 13 | d9b04f444b838978c80d52b47129d4204b7667ee89fd9762d2a67d0c6e05af48 |
+| Boltzmann/Estimates/CommonVelocityDuhamel.lean | 107 | 5471 | 2 | 1 | 0 | 3ee6d6449a030c3156f7eb9ef6af1588b82f86eb00721a6dd1fc3d5cf1f51c82 |
+| Boltzmann/Estimates/WeightedBolTimeKernel.lean | 67 | 3214 | 2 | 1 | 0 | 527851ca7cb49d10c46ff07d7ab4594c2c39c3ee7c601141ada01316c72290c8 |
+| Boltzmann/Main/ContinuousDuhamelBolRepresentative.lean | 293 | 16505 | 5 | 1 | 1 | 7bfa8b60102aceb670af53ccd00029a8c35515fbc5f90d5fa5967891fffabd9c |
+
+Seven modules: 1136 lines / 60851 bytes / 17 imports / 13 explicit public
+declarations (1 definition and 12 theorems) / 14 private theorems.
+Both registries append precisely these 13 FQNs once in source order.
+Five scratch imports change on promotion (35 added bytes); the other
+four sources are byte-identical to their final frozen scratches.
+Every final source received complete root and independent semantic
+review, strict compilation and full public axiom audit. All seven
+production sources passed fresh strict compilation before the full build.
+
+Remaining exact frontier:
+General d>=2 second-outgoing fixed-incoming null transport is NOW PROVED;
+the older beyond-d=2 obstruction entries are historical and superseded.
+It does not by itself upgrade the candidate's AE-velocity equation.
+The next actual analytic route uses BOTH outgoing null pullbacks to
+bound gain at every fixed incoming velocity from an AE partner Gaussian
+cap, while keeping the incoming density factor explicit in the loss.
+Original characteristic continuity on compact time can then supply
+the finite incoming factor needed for fixed-v actual time integrability;
+integrability must precede FTC, not follow from a one-sided derivative
+bound. These new fixed-v source estimates are not yet claimed.
+The SAME continuous candidate now has all stated time-topology,
+preliminary finite weighted-sum, singular-time-integrability and common
+AE-velocity dynamics properties. An EVERY-velocity equation, uniform
+weighted Volterra evolution, finite unweighted ordinary norm, actual
+gradient propagation and full (A.5) remain open.
+The literal unit-ball cover still holds iff d<=4; no silent dimensional
+restriction or alternative ball is inserted into Theorem 1.
+General source-class equivalence, physical contexts, weighted (5.88),
+full Propositions 3.25, 7.2 and 6.1--6.3, quantitative rates and main
+convergence remain open. Fable files, the ten-minute heartbeat and
+local-only commit policy remain unchanged. No target is weakened.
+
+Verification:
+All seven production sources passed fresh strict compilation with trust
+zero, warnings as errors and autoImplicit false BEFORE the full build,
+with empty logs. The stable-index run passed all ten gates: 9875 build
+jobs, 1219 umbrella modules, 1220 trusted Lean files, 2560 internal
+import edges, 8510 public axiom-audit declarations and 10663 blueprint
+declarations. Only propext, Classical.choice and Quot.sound occur
+in the audit. English checks passed for 18 files; documentation links
+passed for 20 files with 11 local links. Gate 9 reported the expected
+absence of Boltzmann/Examples.lean, not an examples compilation.
+The log ends with All local verification checks passed. The AFTER-build
+strict umbrella also exited zero with an empty log. Only the four
+identical Verification suffixes were actualized after gates; fresh
+documentation/whitespace checks and independent final saved-blob QA
+follow before the local checkpoint. No source or registry changed.

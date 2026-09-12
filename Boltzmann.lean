@@ -53,8 +53,10 @@ import Boltzmann.Estimates.CollisionTimeGaussianKernel
 import Boltzmann.Estimates.CollisionVelocityCancellation
 import Boltzmann.Estimates.CollisionWeightFactorization
 import Boltzmann.Estimates.CommonParameterSpatialRepresentative
+import Boltzmann.Estimates.CommonVelocityDuhamel
 import Boltzmann.Estimates.CommonVelocitySpatialRepresentative
 import Boltzmann.Estimates.DuhamelAECongruence
+import Boltzmann.Estimates.DuhamelCharacteristicContinuity
 import Boltzmann.Estimates.DyadicDisplacementShell
 import Boltzmann.Estimates.DyadicGaussianSummability
 import Boltzmann.Estimates.ExcludedOverlap
@@ -205,6 +207,7 @@ import Boltzmann.Estimates.SpatialWeightedMass
 import Boltzmann.Estimates.TensorDifference
 import Boltzmann.Estimates.TwoParticle
 import Boltzmann.Estimates.WeightedBolPreliminary
+import Boltzmann.Estimates.WeightedBolTimeKernel
 import Boltzmann.Estimates.WeightedGainMass
 import Boltzmann.Estimates.WeightedLatticeDyadic
 import Boltzmann.Estimates.WeightedLatticeLimit
@@ -557,6 +560,7 @@ import Boltzmann.HardSphere.ExtendedDynamics
 import Boltzmann.HardSphere.FixedBoundsLayerDataFinite
 import Boltzmann.HardSphere.FixedIncomingOutgoingNullPullback
 import Boltzmann.HardSphere.FixedIncomingPartnerNullPullback
+import Boltzmann.HardSphere.FixedIncomingSecondOutgoingNullPullback
 import Boltzmann.HardSphere.FreeFlight
 import Boltzmann.HardSphere.InteractionIndicators
 import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
@@ -916,6 +920,7 @@ import Boltzmann.Main.CommonClosedTimeTerminalAggregateBoundary
 import Boltzmann.Main.CommonClosedTimeTerminalRawAggregateBoundary
 import Boltzmann.Main.CommonPositiveTimeGlobalMaxwellianAnalyticReduction
 import Boltzmann.Main.ConcreteModel
+import Boltzmann.Main.ContinuousDuhamelBolRepresentative
 import Boltzmann.Main.FinalLayerBridge
 import Boltzmann.Main.FinalLayerPaperRateThresholdBridge
 import Boltzmann.Main.FinalLayerRateBridge
@@ -979,6 +984,7 @@ import Boltzmann.Main.Proposition518InitialCloseUnion
 import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
 import Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
 import Boltzmann.Main.Proposition518RepresentationNeutralZeroTimeBridge
+import Boltzmann.Main.SpatialDuhamelRepresentative
 import Boltzmann.Main.SpatialLipschitzRepresentative
 import Boltzmann.Main.SpatialTranslationEssSup
 import Boltzmann.Main.SpatialTranslationPropagation
@@ -995,6 +1001,7 @@ import Boltzmann.Main.TheoremOneMassNormalization
 import Boltzmann.Main.TheoremOneSpatialRepresentative
 import Boltzmann.Main.TheoremOneWitnessIndependence
 import Boltzmann.Main.TimeContinuousSpatialRepresentative
+import Boltzmann.Main.TimeContinuousWeightedBolRepresentative
 import Boltzmann.Main.TimeJointDuhamelRepresentative
 import Boltzmann.Main.TimeJointSpatialRepresentative
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
