@@ -40,10 +40,12 @@ import Boltzmann.Estimates.BoundedVolterraGronwall
 import Boltzmann.Estimates.CollisionDisplacementTail
 import Boltzmann.Estimates.CollisionGainFirstFactorLocalization
 import Boltzmann.Estimates.CollisionGaussianAE
+import Boltzmann.Estimates.CollisionIncrementGaussianIntegral
 import Boltzmann.Estimates.CollisionLocalizationCoefficient
 import Boltzmann.Estimates.CollisionLocalizationIntegral
 import Boltzmann.Estimates.CollisionMassBound
 import Boltzmann.Estimates.CollisionProductLocalization
+import Boltzmann.Estimates.CollisionSpatialIncrementWeightedBound
 import Boltzmann.Estimates.CollisionTimeGaussianKernel
 import Boltzmann.Estimates.CollisionVelocityCancellation
 import Boltzmann.Estimates.CollisionWeightFactorization
@@ -54,6 +56,7 @@ import Boltzmann.Estimates.ExponentialGaussianMoment
 import Boltzmann.Estimates.FinalTimeCommonContextBridge
 import Boltzmann.Estimates.FinalTimeRepresentationBridge
 import Boltzmann.Estimates.FixedVelocityCollisionOperatorLocalization
+import Boltzmann.Estimates.FixedVelocityGainGaussianTwo
 import Boltzmann.Estimates.FixedVelocityGainLocalization
 import Boltzmann.Estimates.FixedVelocityLossLocalization
 import Boltzmann.Estimates.FreeTransportBolNorm
@@ -179,6 +182,8 @@ import Boltzmann.Estimates.Proposition518InitialCloseUnionSpatialDensity
 import Boltzmann.Estimates.SingularVolterra
 import Boltzmann.Estimates.SpatialMassLimit
 import Boltzmann.Estimates.SpatialMassWeight
+import Boltzmann.Estimates.SpatialTranslationDuhamel
+import Boltzmann.Estimates.SpatialTranslationParameterMeasurable
 import Boltzmann.Estimates.SpatialWeightedGain
 import Boltzmann.Estimates.SpatialWeightedMass
 import Boltzmann.Estimates.TensorDifference
@@ -530,6 +535,7 @@ import Boltzmann.HardSphere.ExactPenrosePhysicalOneLayerCarriers
 import Boltzmann.HardSphere.ExtendedDynamics
 import Boltzmann.HardSphere.FixedBoundsLayerDataFinite
 import Boltzmann.HardSphere.FixedIncomingOutgoingNullPullback
+import Boltzmann.HardSphere.FixedIncomingPartnerNullPullback
 import Boltzmann.HardSphere.FreeFlight
 import Boltzmann.HardSphere.InteractionIndicators
 import Boltzmann.HardSphere.InteractionIndicatorsRelabelMolecule
@@ -585,6 +591,7 @@ import Boltzmann.HardSphere.PartialDynamicsLocalizedOperators
 import Boltzmann.HardSphere.PartialDynamicsPenroseRegrouping
 import Boltzmann.HardSphere.PartialDynamicsRelabelCovariance
 import Boltzmann.HardSphere.PartialToMoleculeOperatorBridge
+import Boltzmann.HardSphere.PartnerCollisionDifferential
 import Boltzmann.HardSphere.PenroseClasses
 import Boltzmann.HardSphere.PenroseMolecules
 import Boltzmann.HardSphere.PenroseOperatorBridge
@@ -950,6 +957,7 @@ import Boltzmann.Main.Proposition518InitialCloseUnionFixedScales
 import Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
 import Boltzmann.Main.Proposition518RepresentationNeutralZeroTimeBridge
 import Boltzmann.Main.SpatialTranslationEssSup
+import Boltzmann.Main.SpatialTranslationTimeKernel
 import Boltzmann.Main.StatementCandidate
 import Boltzmann.Main.TheoremOneClassicalStatement
 import Boltzmann.Main.TheoremOneCollisionLocalization

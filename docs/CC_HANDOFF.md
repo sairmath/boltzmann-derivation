@@ -7,29 +7,28 @@ audit trail.
 
 ## Current operational frontier (2026-09-12)
 
-The current integration is CYCLE 261 below, following clean verified C260
-at 9ac9e1b. The actual initial weighted spatial translation Lipschitz bound
-now follows from the unchanged JOINT gradient bound via mean value.
-The actual collision-increment polarization and its product-integral
-majorant are proved after both original collision integrals are shown
-integrable. The source essential bound directly gives the actual spatial
-increment's uniform phase essential bound 2*ofReal A, without assuming
-an evolved ordinary Bol norm. Verification is recorded in the C261 ledger.
+The current integration is CYCLE 262 below, following clean verified C261
+at 56d9f18. Eight independently reviewed modules now supply the actual
+phase-essential weighted collision-difference estimate, its finite
+inverse-square-root coefficient, actual time measurability and singular
+time-product integrability, and the translated Duhamel identity with
+both original time integrabilities derived before subtraction. C261
+already supplies the genuine initial Lipschitz increment bound and
+uniform preliminary essential bound. All eight production strict
+compilations passed before the full build; final gates are in the ledger.
 
-The time measurability of this actual essential difference has passed
-strict scratch compilation and is being audited. Workers are proving
-the weighted collision-difference estimate with the genuine inverse
-square-root time gap; the translated AE-Duhamel/Volterra comparison and
-exact-representative upgrade remain open. No small-in-shift evolved
-modulus or evolved spatial regularity is claimed. C260's ordinary
-time-norm and collision-supremum regularity bridges remain explicitly
-conditional on their spatial premises. The original ordinary-norm
-evolution/finite preliminary bound, gradient propagation and (A.5)
-remain open. Dimension-TWO second-outgoing null transport and Gaussian
-gain finiteness are frozen, and generic partner tangent surjectivity
-is frozen; a genuine high-dimensional chart/measure bridge is still
-missing. The literal unit-ball cover holds iff d <= 4. No full main
-estimates or Theorem 1 convergence is claimed.
+Workers are composing the ACTUAL source spatial-increment Volterra
+inequality, not assuming it. The s = t exceptional endpoint must be
+removed by genuine time nullity before applying the positive-gap bound.
+The resulting small-in-shift propagated estimate, exact-representative
+upgrade and evolved spatial regularity are not yet claimed. C260's
+ordinary time-norm and collision-supremum regularity bridges retain
+their explicit spatial premises. Ordinary Bol-norm finiteness/evolution,
+gradient propagation and (A.5) remain open. Dimension-TWO second-outgoing
+null transport and Gaussian gain finiteness are proved; generic partner
+tangent surjectivity is proved but does not supply the missing
+high-dimensional chart/measure bridge. The literal unit-ball cover
+holds iff d <= 4. No full main estimates or convergence is claimed.
 
 ### Historical operational snapshots (superseded by the current frontier)
 
@@ -8989,3 +8988,149 @@ independent final staged-snapshot review are required before the local
 checkpoint. No source, generated import, declaration registry, support
 document or dependency changed after verification. No push or heartbeat
 change is made.
+
+## CYCLE 262 - Actual weighted collision differences, time-integrable Duhamel inputs and fixed-incoming geometry
+
+Date: 2026-09-12. Clean verified predecessor:
+56d9f1830fa62946341b0d3a8c9f999666283c2b (C261).
+Eight fully reviewed sources are integrated together to reduce repeated
+project-build overhead; no source, strict-compilation or trust gate is removed.
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 were reread for the original
+collision rule, source essential bound, actual (A.6) and Appendix-A
+spatial propagation. The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The phase-essential translation quantity is not substituted for the
+ordinary Bol norm. Actual velocities, positive incoming kernel,
+full unnormalized sphere, time interval and physical certificates remain.
+
+Closed actual dependencies:
+
+1. FixedIncomingPartnerNullPullback proves orthogonal invariance of the
+   ACTUAL full sphere measure in every dimension using its Haar cone
+   formula. In dimension TWO, the true quarter-turn decomposes the
+   relative velocity into normal/tangent components, identifying the
+   actual second outgoing map with the first map at the rotated normal.
+   Product rotation followed by the existing first-map null pullback
+   proves second-outgoing null transport at every fixed incoming v.
+   The partner result is strictly two-dimensional; d = 1 is excluded,
+   and no higher-dimensional hyperplane averaging is inferred.
+2. FixedVelocityGainGaussianTwo separately bounds BOTH outgoing
+   weighted factors from the actual source essential bound and the two
+   genuine fixed-incoming null pullbacks. Exact collision energy and
+   weight factorization yield the true A-squared Gaussian integrand
+   bound, followed by the actual nested sphere/partner integral.
+   Positive Gaussian weight proves gain finiteness at every fixed v,
+   AE position. The shift is arbitrary. No density measurability,
+   cover, regularity, desired norm, positive time gap or gain-finiteness
+   premise is needed. This is gain only and remains dimension TWO.
+3. PartnerCollisionDifferential computes the ACTUAL ambient derivative
+   and identifies its restriction to orthogonal normal variations.
+   A nonzero tangential relative displacement gives an explicit
+   preimage of every target: only AFTER proving its norm nonzero is
+   division by the squared norm used. This proves tangent-map
+   surjectivity, not a manifold chart, submersion converse, coarea
+   formula or generic-dimensional null-set theorem.
+4. CollisionIncrementGaussianIntegral absorbs the actual positive
+   kernel using the full decreasing-energy Gaussian, then integrates
+   the partner Gaussian and full sphere with arbitrary ENNReal D.
+   It gives mass(betaBase,d)*ofReal(2/sqrt(c*r))*D for c,r > 0 and
+   the literal weight-gap inequality. The exact four-term coefficient
+   is 4*mass*ofReal A*ofReal(2/sqrt(c)), times r^(-1/2).
+   Positive base Gaussian decay proves its finiteness. No spatial
+   cover, dyadic sum, horizon or localization exponential is inserted.
+5. SpatialTranslationParameterMeasurable proves joint measurability
+   of the ACTUAL weighted spatial increment and then measurability
+   of its parameterized phase essential supremum. The actual finite
+   interval solution supplies joint density measurability on the exact
+   closed-time subtype, without spatial or velocity regularity.
+   The final real conversion is asserted measurable only, not finite.
+   Explicit G/f arguments remove an elaboration timeout; no resource
+   budget, mathematical statement or premise was increased.
+6. CollisionSpatialIncrementWeightedBound controls all four actual
+   polarized terms with separate original/shifted density and increment
+   factors. Whole-pair collision transport supplies phase-AE factors;
+   no fixed-velocity fiber restriction or aggregate-to-factor argument
+   is used. An arbitrary increment bound D is allowed, with D = top
+   separated before any exact finite-D real conversion.
+   Measurable product Fubini, the finite outer Maxwellian factor and
+   genuine Gaussian integration give the actual weighted Q difference
+   bound mass*ofReal(2/sqrt(c*r))*(4*ofReal A*D).
+   Both physical base/shift certificates are INSIDE the principal AE
+   event. The separately named essential-supremum theorem explicitly
+   takes a global physical certificate function to name Q everywhere.
+   No ordinary norm, covering or evolved regularity premise is added.
+   Potentially infinite background densities use only the safe
+   one-way ofReal_toReal_le bound, never a false inverse.
+7. SpatialTranslationDuhamel obtains BOTH actual time integrabilities
+   from the source Gaussian essential bound, transporting the shifted
+   phase event by genuine position translation. Only then are the
+   two original Duhamel integrals subtracted. The initial increment is
+   exactly at x-t*v. The collision difference has an explicit physical
+   certificate bridge at admitted integration times; the existing
+   zero extension is unchanged. The target includes t = 0. No common
+   event over all target times/shifts or extra integrability is assumed.
+8. SpatialTranslationTimeKernel derives actual essential-difference
+   finiteness and exact real bounds 0 <= D.toReal <= 2*max A 0 from
+   the source. Actual subtype measurability gives restricted-time AE
+   strong measurability with no outside-interval constraint.
+   These facts PROVE interval integrability of the actual
+   (t-s)^(-1/2)*D(s).toReal product, including t = 0 and T = 0.
+   No desired Volterra inequality, ordinary norm or spatial regularity
+   is supplied. Scratch imports are consistently normalized on promotion
+   to avoid loading duplicate scratch/production declarations.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/HardSphere/FixedIncomingPartnerNullPullback.lean | 149 | 7521 | 2 | 4 | 6 | 48f8c6bd9ca5f98fd7bffd4f43aac80d3a1e111e6a7be70fbd5d16c528d6c3d3 |
+| Boltzmann/Estimates/FixedVelocityGainGaussianTwo.lean | 144 | 7678 | 4 | 4 | 1 | 54b66f065b8a41585a5a0a33bee7030d987bdc7fa59909d9cdbae4f4ef0651d9 |
+| Boltzmann/HardSphere/PartnerCollisionDifferential.lean | 138 | 6991 | 4 | 5 | 0 | 82e7cc904401facc8d288d1e26b5dd215fa5b84078c5b2ca62b1e070940244f3 |
+| Boltzmann/Estimates/CollisionIncrementGaussianIntegral.lean | 118 | 5204 | 2 | 5 | 0 | 8ba18b052fac972864e61acfb3232822beb37fed5347a2d05b18a598b900e996 |
+| Boltzmann/Estimates/SpatialTranslationParameterMeasurable.lean | 116 | 5227 | 3 | 4 | 0 | 675bef4c380fcc1fb8188530cc2bb8ed32c88163d647d6156e61e859bc2b9248 |
+| Boltzmann/Estimates/CollisionSpatialIncrementWeightedBound.lean | 342 | 19555 | 4 | 3 | 6 | 9d5ea48ee15ecc8588fd72240ebf59bca0963c6173d9a84d94e3595aaf9f517c |
+| Boltzmann/Estimates/SpatialTranslationDuhamel.lean | 121 | 5957 | 3 | 3 | 1 | f623778d51e7642727f4dfcc2cb4cffd2a20d15a1b9536c46a5a1221b42fad4a |
+| Boltzmann/Main/SpatialTranslationTimeKernel.lean | 93 | 4555 | 3 | 3 | 0 | 52693a44760b9e0d4af1c5ca936aa279ecab39e080cd6c1da279c8b31192bfc8 |
+
+Eight modules: 1221 lines / 62688 bytes / 25 imports / 31 explicit public
+declarations (3 definitions and 28 theorems) / 14 private declarations
+(12 theorems, one definition and one true dimension-two Fact instance).
+Both registries append exactly those 31 FQNs once in source order.
+Only eight scratch imports change on promotion (57 added bytes);
+the differential, Gaussian-integral and Duhamel modules are byte-identical.
+All eight final scratches passed strict compilation and complete public
+axiom audits using only the standard permitted trio. Root and independent
+reviewers read every complete source; all eight production files then
+passed fresh strict compilation BEFORE the project build, with empty logs.
+
+Remaining exact frontier:
+The actual weighted collision difference, initial increment bound,
+preliminary essential boundedness, actual time measurability, singular
+time-product integrability and translated Duhamel identity are proved.
+Their composition into the ACTUAL spatial-increment Volterra inequality
+is being constructed; it is NOT already an input or a completed theorem.
+Its comparison must still preserve the s = t measure-zero exception.
+The exact-representative upgrade, evolved spatial regularity, ordinary
+Bol-norm finiteness/evolution, gradient propagation and (A.5) remain open.
+Generic fixed-incoming partner null transport still needs a genuine
+high-dimensional chart/measure argument. The literal unit-ball cover
+holds iff d <= 4. Physical contexts, weighted (5.88), full Propositions
+3.25, 7.2 and 6.1--6.3 and convergence remain unproved.
+Fable's protected files, the existing ten-minute heartbeat and local-only
+commit policy are unchanged. No target weakening or project axiom is added.
+
+Verification:
+All eight promoted Lean files passed separate strict compilation with
+trust zero, warnings as errors and autoImplicit false before the full
+build; all eight strict logs are empty. The stable-index verification
+passed all ten gates: 9,838 build jobs, 1,182 umbrella modules, 1,183
+trusted Lean files, 2,484 internal import edges, 8,421 public axiom-audit
+declarations and 10,574 blueprint declarations. Only propext,
+Classical.choice and Quot.sound occur in the axiom audit. English and
+link checks passed for 18 and 20 files respectively, with 11 local links.
+The explicit examples target was skipped because Boltzmann/Examples.lean
+does not exist; this is not an examples-compilation claim. The AFTER-build
+strict umbrella compilation also exited successfully with an empty log.
+The verification log ends with All local verification checks passed.
