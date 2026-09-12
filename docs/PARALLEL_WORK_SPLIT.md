@@ -34,6 +34,14 @@ Fable's next independent gate is B2.4 quantitative counting. The original
 ignored deliverables and tmp/FABLE_P72_HANDOFF.md are unchanged. Future
 consumers should use production imports to avoid duplicate declarations.
 
+C243 execution update: Codex proved exact retained-fixed-boundary raw
+restoration and the time-measurability half of Duhamel integrability.
+The next Track A dependency is full-data transport for the marked decoder;
+weighted (5.88) still requires an actual summation/domain proof. Analytic
+time-integral finiteness remains open; phase-AE bounds are not pointwise
+characteristic estimates. Fable's B2.4 quantitative counting remains its
+independent next gate, and its original files/handoff are unchanged.
+
 ## 1. Baseline and authoritative inputs
 
 Repository: /Users/alan/Documents/lean/Boltzmann/boltzmann

@@ -7,12 +7,18 @@ audit trail.
 
 ## Current operational frontier (2026-09-12)
 
-The current proof checkpoint is CYCLE 242 below. It proves finite corrected
-regular-F literal-root fibers and constructs their enumeration by integrating
-Fable's independently reviewed B1/B2 chain. It also closes the exact signed
-real collision-integral representation and composes it into finite-interval
-Duhamel. Full Proposition 7.2 and Theorem 1 are still open.
-The committed predecessor is C241 at 88afddf, following the committed
+The current proof checkpoint is CYCLE 243 below, following clean C242 at
+8c5da89. It proves exact all-edge form loss, retained consumed-fixed marks,
+and raw-incidence restoration with uniqueness among free-end markings.
+It also derives actual Duhamel time measurability without new hypotheses;
+only finite time norm-integral remains in its interval-integrability input.
+The marked raw decoder is not a full-data or weighted-(5.88) inverse.
+C242 proves finite corrected regular-F literal-root fibers and constructs
+their enumeration by integrating Fable's independently reviewed B1/B2 chain.
+It also closes the exact signed real collision-integral representation and
+composes it into finite-interval Duhamel. Full Proposition 7.2 and Theorem 1
+are still open.
+C242 followed C241 at 88afddf, after the committed
 C240 definition repair at 0bc71b9. C241 proves actual correlation-certificate
 independence and the uniform-target reduction to one supplied witness;
 the interval FTC/Duhamel bridge with explicit integrability/continuity;
@@ -36,8 +42,9 @@ class criterion. It is structural, not a refutation of weighted (5.88).
 The CYCLE 238 description below is historical; its claim that no fixed-end
 witness is asserted is superseded by CYCLE 239. Sections 2 and 10 remain
 binding. See CYCLE 240 for the repaired target and CYCLES 241--242 for the
-new source hashes, exact scopes and verification evidence. Full weighted (5.88)
-and Theorem 1 remain open; raw forward noninjectivity is not a paper
+source hashes, exact scopes and verification evidence; CYCLE 243 extends them.
+Full weighted (5.88) and Theorem 1 remain open; raw forward noninjectivity
+is not a paper
 counterexample.
 
 ### Historical CYCLE 238 frontier
@@ -6853,3 +6860,95 @@ Independent source/registry/metric and parser reviews passed. Original
 Fable source and handoff hashes were rechecked unchanged. This final ledger
 actualization changes documentation only; no production source, registry,
 generated import, dependency lock or verification script changes afterward.
+
+## CYCLE 243: retained-boundary raw recovery and Duhamel time measurability
+
+Date: 2026-09-12. Clean verified predecessor:
+8c5da892cd83677ff638aab6c0b03d2b7b6632de (C242).
+The existing ten-minute heartbeat continues under the user's authorization.
+
+Source audit:
+The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Complete contexts on pages 25--27, 57--59 and 67--68 were reread for
+Definition 3.1 raw incidence, the Figure-11 merge and ordinary submolecules.
+Figure 11 on page 58 was visually inspected. Complete pages 5--7 and
+188--189 were reread for equation (1.13) and the Duhamel formula (A.6).
+PAPER_NOTES.md records the exact local decoding and analytic correspondence.
+
+Dependency removal:
+
+1. Equation588CandidateLayerCutEdgeFormRecovery proves an all-edge formula
+   through the existing COMPLETE cut-to-piece edge equivalence. Consumed
+   source ends become free; all other source forms survive. Empty zero-port
+   edges are handled separately and cannot be consumed. The finite retained
+   marks are exactly consumed-fixed source ends transported to the actual
+   cut carrier. They are proved to be free nonempty cut ends, and restoring
+   their fixed status recovers every source form. No qualification, fullness,
+   inherited-label kernel or consumed-free premise is added.
+2. Equation588CandidateLayerCutMarkedRawRecovery defines a separately named
+   decoded raw object by changing ONLY edgeForm on those marks. Every other
+   field and all five identity counts remain the actual ordinary cut's,
+   including its initial-link count. Existing unconditional carrier maps
+   and field squares now yield RawIncidenceIso to the selected source piece.
+   Among markings restricted to free nonempty cut ends, the retained set is
+   the unique one recovering the source forms through the canonical edge map.
+   This exact decoder does not modify the ordinary cut. The extra marks are
+   retained source information, not derivable from the glued target alone.
+3. IntervalDuhamelMeasurable proves that the actual zero-extended Duhamel
+   integrand is measurable on all real times directly from the existing
+   interval-classical differential equation. On (0,T) it equals the derivative
+   of the actual characteristic curve; outside [0,T] it is zero; two endpoint
+   values are measurable point modifications. No extra regularity or
+   density-slice measurability is assumed. Empty/singleton intervals and
+   arbitrary target t are covered. IntervalIntegrable is consequently
+   equivalent to HasFiniteIntegral on EXACTLY volume.restrict (uIoc 0 t).
+   Only the measurable-representative obligation is removed, not finiteness.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/HardSphere/Equation588CandidateLayerCutEdgeFormRecovery.lean | 163 | 8409 | 1 | 6 | 0 | 4f2430b3fafc893c1429832d02916551cd717ae5daa2db50ad214bff85da177f |
+| Boltzmann/HardSphere/Equation588CandidateLayerCutMarkedRawRecovery.lean | 116 | 5522 | 2 | 4 | 0 | 5fd672c47f2bb253e4c14913deb9941ac104f1759da642c244a2f6747bb4d313 |
+| Boltzmann/Kinetic/IntervalDuhamelMeasurable.lean | 103 | 5101 | 2 | 2 | 0 | e4b25d932dc33b7fe64b8dc4e5e9301a429c2716e58e6ed94d01d3cb18aff070 |
+
+Three modules: 382 lines / 19032 bytes / 5 imports / 12 explicit public
+declarations / no private declarations. Both registries append the 12 FQNs
+once in actual source order. Independent semantic reviews passed for both
+structural sources and the analytic source. No existing paper predicate,
+carrier, normalization, dependency lock, audit script or Fable-owned file
+is changed. Fable's original three deliverables and handoff hashes match C242.
+
+Remaining exact frontier:
+The marked raw bridge does not yet restore layers, initial-link endpoints,
+labels or full physical molecule data; it is not a global decorated quotient
+correspondence, trajectory/support statement, or weighted (5.88).
+The next structural dependency is exact full-data transport for the marked
+decoder, before any global summation correspondence. C241's source-class
+noninjectivity is not converted into termwise weight vanishing.
+The analytic finite-time-integral obligation remains: the current Maxwellian
+bound is phase-AE at each time and cannot simply be sampled on every
+characteristic. Collision partner velocity traces have a different transport
+velocity. A future AE-characteristic route must prove joint measurability,
+valid collision bounds and Fubini/transport steps explicitly; no counterexample
+to the nonlinear solution hypotheses is asserted. Full Proposition 7.2,
+error-variant finite fibers, the legacy/corrected F bridge and Theorem 1
+remain open. T-1 remains unfrozen with its solution-class convention visible.
+
+Verification (completed before the local checkpoint):
+All three production sources, the generated umbrella and the complete
+scripts/AxiomAudit.lean passed trust=0, warningAsError=true and
+autoImplicit=false compilation. The stable-index scripts/verify.sh run
+passed all ten gates: 9759 build jobs; 1103 umbrella modules; 1104
+trust-scanned Lean files; a 1103-module/2334-edge internal import DAG;
+8119 axiom-audited declarations using only Classical.choice, Quot.sound
+and propext; 10272 blueprint declarations; 18 English documentation files;
+20 link-audited files and 11 local links. Gate 9 performed the expected
+skip because Boltzmann/Examples.lean is absent; no examples compilation
+is claimed. Generated/dependency cleanliness passed.
+Logs: tmp/codex-c243-verify.log, tmp/codex-c243-umbrella-strict.log and
+tmp/codex-c243-axiom-strict.log. Independent exact-source, registry,
+metric and scope reviews passed. Final actualization changes English
+documentation only; no source, registry, generated import or dependency
+lock changes afterward. Documentation checks are rerun on that final index.
