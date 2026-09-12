@@ -628,3 +628,22 @@ branch may identify phase AE equality with all-velocity ordinary norms.
 Root owns production, documents, registries, shared builds and local Git.
 All worker files and outputs stay in unique ignored scratch. Fable's
 protected originals, the ten-minute heartbeat and no-push policy remain.
+
+## C265 integration and all-time representative compatibility
+
+Codex integrates five frozen modules for actual ball averages, measurable
+representatives, spatial-essential loss/Q, Gaussian density clipping and
+the actual normalized fixed-time representative. Complete independent
+reviews and fresh strict compiles precede all project gates.
+
+The representative worker proves a COMMON velocity full-measure event
+for every admitted time using dense countable time sampling and genuine
+characteristic continuity; time-null equality alone is insufficient.
+The collision worker develops finite auxiliary exponential lattice sums
+and exact weighted neighborhood comparisons, without assuming a finite
+ordinary norm. The reviewer temporarily proves the every-point candidate
+collision spatial estimate from individual pointwise factors and actual
+Gaussian integration, not from an AE upgrade. Root and another worker
+review that proof independently. Root owns production, documents,
+registries, builds and Git; worker changes remain in owned ignored scratch.
+Protected Fable files, the ten-minute heartbeat and no-push policy remain.

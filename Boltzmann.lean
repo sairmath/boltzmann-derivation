@@ -38,6 +38,7 @@ import Boltzmann.Estimates.BolNormTimeSpatialRegularity
 import Boltzmann.Estimates.BolSpatialEssentialLocalization
 import Boltzmann.Estimates.BolToL1
 import Boltzmann.Estimates.BoundedVolterraGronwall
+import Boltzmann.Estimates.ClippedMaxwellianRepresentative
 import Boltzmann.Estimates.CollisionAECongruence
 import Boltzmann.Estimates.CollisionDisplacementTail
 import Boltzmann.Estimates.CollisionGainFirstFactorLocalization
@@ -63,6 +64,7 @@ import Boltzmann.Estimates.FixedVelocityGainGaussianTwo
 import Boltzmann.Estimates.FixedVelocityGainLocalization
 import Boltzmann.Estimates.FixedVelocityLossLocalization
 import Boltzmann.Estimates.FixedVelocitySpatialEssentialGain
+import Boltzmann.Estimates.FixedVelocitySpatialEssentialLoss
 import Boltzmann.Estimates.FreeTransportBolNorm
 import Boltzmann.Estimates.FreeTransportGaussianShell
 import Boltzmann.Estimates.GaussianCollisionMajorant
@@ -80,8 +82,10 @@ import Boltzmann.Estimates.IntervalWeightedMass
 import Boltzmann.Estimates.IntervalWeightedVolterra
 import Boltzmann.Estimates.LatticeBallsCoverDimension
 import Boltzmann.Estimates.LayerErrorIteration
+import Boltzmann.Estimates.LipschitzBallAverage
 import Boltzmann.Estimates.Main
 import Boltzmann.Estimates.MaxwellianDensity
+import Boltzmann.Estimates.MeasurableSpatialRepresentative
 import Boltzmann.Estimates.PageSixtyTwo
 import Boltzmann.Estimates.PageSixtyTwoCombinedCommonRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
@@ -974,6 +978,7 @@ import Boltzmann.Main.TheoremOneErrorIntegrable
 import Boltzmann.Main.TheoremOneFixedVelocityCollision
 import Boltzmann.Main.TheoremOneFreeTransport
 import Boltzmann.Main.TheoremOneMassNormalization
+import Boltzmann.Main.TheoremOneSpatialRepresentative
 import Boltzmann.Main.TheoremOneWitnessIndependence
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Main.ZeroTimeInitialSeriesBoundary

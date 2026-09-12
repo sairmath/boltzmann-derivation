@@ -14587,3 +14587,125 @@ exited zero with an empty log. Only these four Verification suffixes
 were actualized after the gates; fresh documentation and whitespace
 checks and final independent saved-blob comparison follow before
 the local checkpoint. No source or registration changed after gates.
+
+## CYCLE 265 - Measurable normalized Gaussian representatives and actual spatial-essential collision bounds
+
+Date: 2026-09-12. Clean verified predecessor:
+a38efbae8ee23c1a7093740a67bdc1468cc15926 (C264).
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 remain authoritative.
+The locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Original normalization, initial joint density/spatial-gradient bound,
+source essential weight 2*beta, decreasing weight, literal closed cells,
+collision maps, positive kernel and full unnormalized sphere are retained.
+The new functions have explicit AE equivalence bridges; original
+exceptional values and the source solution class are not redefined.
+
+Closed actual dependencies:
+
+1. LipschitzBallAverage proves the normalized closed-ball average
+   error <= K*r for an arbitrary real function AE-equal to a
+   K-Lipschitz representative. Genuine compact-ball integrability
+   and strictly positive finite Euclidean ball volume precede
+   normalization. The exact radii ((n:real)+1)^(-1) recover every
+   representative center value, including in dimension zero.
+2. MeasurableSpatialRepresentative constructs a JOINTLY measurable
+   real representative for an arbitrary s-finite parameter measure.
+   A measurable null hull of bad parameters is zeroed, and ordinary
+   choice selects the spatial representatives only outside that hull.
+   Measurability is PROVED: measurable masked ball averages converge
+   at each fixed spatial point, and actual Caratheodory gives joint
+   measurability from those sections and spatial continuity.
+   Only then does genuine product Fubini establish joint AE equality.
+   Every parameter has spatial Lipschitz constant K, including the
+   zeroed null hull. There is no measurable-choice premise, parameter
+   continuity or uncountable full-measure intersection.
+3. FixedVelocitySpatialEssentialLoss intersects only countably many
+   dyadic-scale events for each fixed density velocity. The resulting
+   single position-AE event supports ALL partners and sphere normals.
+   The genuine incoming partner source factor then gives the actual
+   one-A loss estimate without density measurability. The signed Q
+   consumer combines this with the proved measurable-density gain,
+   retaining the physical collision certificate INSIDE the AE event.
+   Actual gain/loss finiteness precedes their real/ENNReal inverses.
+   The exact factor two, Gaussian coefficient and every-velocity
+   spatial-essential nearby sum remain. No finite norm is assumed.
+4. ClippedMaxwellianRepresentative explicitly clips a weighted real
+   representative to [0,max A 0] and undoes the positive Maxwellian
+   weight. This gives a measurable, everywhere finite nonnegative
+   density with the original Gaussian amplitude, and preserves its
+   weighted spatial Lipschitz constant at every velocity.
+   AE equality to the original density is proved from the source cap:
+   original density finiteness follows from the positive weight
+   BEFORE the exact real/ENNReal inverse. Positive Gaussian decay
+   then PROVES every physical candidate collision-finiteness field
+   through the actual full-sphere integrals. No equation is assumed.
+5. TheoremOneSpatialRepresentative composes these results from the
+   UNCHANGED original source inputs at each fixed admitted t.
+   It constructs g with seven proved properties: phase measurability,
+   every-point finite values, phase-AE equality to f(t), totalMass g=1,
+   every-point Gaussian bound at gamma(t), every-velocity weighted
+   spatial Lipschitz bound with EXACT C263 exponential constant, and
+   every-point actual collision finiteness. Unit mass comes from
+   genuine AE integral congruence and the already-proved actual
+   source mass normalization, not an extra premise.
+   The theorem includes t=0 and T=0. It does not yet select g jointly
+   over time, assert its classical equation or identify ordinary norms.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/LipschitzBallAverage.lean | 91 | 4237 | 2 | 2 | 0 | 508e986497f3def7e7b7d716d3e2ea9ebd9041b6212cffd8e89d5fc4f4031bde |
+| Boltzmann/Estimates/MeasurableSpatialRepresentative.lean | 115 | 6330 | 5 | 1 | 0 | 7e1fae31ea62ac65d7bd7e56ea53551ab9152e29b7ad916ee03baf7bff1667ae |
+| Boltzmann/Estimates/FixedVelocitySpatialEssentialLoss.lean | 270 | 15606 | 1 | 3 | 2 | 72c58f70f6fdcb204527aece5ad77112d3f2783fbc164f90910a7dc68b8445f8 |
+| Boltzmann/Estimates/ClippedMaxwellianRepresentative.lean | 134 | 6722 | 2 | 8 | 0 | 7494e6bd0b6869ca176addc6017e34180b58e4a9ded005958d5ba5c3e4d72039 |
+| Boltzmann/Main/TheoremOneSpatialRepresentative.lean | 107 | 5707 | 4 | 1 | 0 | f133cb950c26c92d09d8312da09dca9f54f3dd3332b56992a307b74164693781 |
+
+Five modules: 717 lines / 38602 bytes / 14 imports / 15 explicit public
+declarations (1 definition and 14 theorems) / 2 private theorems.
+Both registries append precisely these fifteen FQNs once in source order.
+Three scratch imports change on promotion (27 added bytes); the average,
+loss and clipping sources are byte-identical. All final scratches passed
+strict compilation and complete public axiom audits using the permitted
+trio. Root and independent reviewers read all complete frozen sources.
+Every production source receives fresh strict compilation before build.
+
+Remaining exact frontier:
+The actual fixed-time normalized finite Gaussian spatially Lipschitz
+representative is NOW CONSTRUCTED, with its collision domain proved.
+Time-joint selection preserving AE equality at EVERY admitted time
+remains open: a product time/velocity null hull could lose entire
+exceptional time slices and is NOT silently used to discharge it.
+The next route uses actual characteristic continuity and countably
+many dense admitted times before extending a closed inequality to
+all times on one velocity full-measure set.
+Every-point candidate Q spatial regularity and finite exponentially
+weighted lattice comparisons are independent active dependencies.
+The every-velocity spatial-essential gain/loss/Q bounds are proved,
+but they do not imply ordinary Bol-norm finiteness or evolution.
+Actual gradient propagation, full (A.5), exact source-class/evolution
+bridges, physical contexts, weighted (5.88), full Propositions 3.25,
+7.2 and 6.1--6.3, quantitative rates and main convergence remain open.
+The literal Euclidean unit-ball cover holds iff d<=4, and general
+second-outgoing fixed-incoming null transport beyond d=2 remains open.
+Fable files, the ten-minute heartbeat and local-only commit policy
+are unchanged. No target weakening or new trusted assumption is made.
+
+Verification:
+All five production sources passed fresh strict compilation with trust
+zero, warnings as errors and autoImplicit false BEFORE the full build,
+with empty logs. The stable-index run passed all ten gates: 9851 build
+jobs, 1195 umbrella modules, 1196 trusted Lean files, 2509 internal
+import edges, 8455 public axiom-audit declarations and 10608 blueprint
+declarations. The audit uses only propext, Classical.choice and
+Quot.sound. English checks passed for 18 files; documentation links
+passed for 20 files with 11 local links. Gate 9 reported the expected
+absence of Boltzmann/Examples.lean, not a successful examples compile.
+The run ends with All local verification checks passed. The AFTER-build
+strict umbrella also exited zero with an empty log. Only the four
+identical Verification suffixes were actualized after gates; fresh
+documentation and whitespace checks and independent saved-blob QA
+follow before the local checkpoint. No source or registry changed.
