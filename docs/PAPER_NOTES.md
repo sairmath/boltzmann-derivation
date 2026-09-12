@@ -315,3 +315,20 @@ the actual kernel's gap estimate. Neither evolved phase continuity nor
 the actual Bol-norm Volterra inequality is assumed or derived here.
 The unchanged unit-ball cover holds exactly for d <= 4; the high-dimensional
 source-faithful route, (A.5), its gradient part and convergence remain open.
+
+## C254: actual shell coverage and the one-density kernel chain
+
+A least dyadic upper index supplies genuine displacement coverage, with
+the low shell explicit. The actual incoming displacement therefore yields
+both characteristic bounds needed by the nearby-cell estimate. The
+one-density kernel/localization theorem now consumes that derived index;
+its exact exp(c/(8*T)) factor handles the low shell without deleting it.
+The positive gap, Euclidean cover and arbitrary outgoing velocity remain
+explicit, with no assumed finite norm or pointwise Maxwellian bound.
+
+Separate actual gain/loss identities give the exact partner and difference
+Gaussian factors of (A.7). Collision energy is used only for the outgoing
+pair; the incoming positive kernel is never declared invariant under that
+collision map. ENNReal identities retain infinite values without real
+totalization. Full product/time-integral majorants and (A.5) remain open;
+the next AE-factor bridge must prove each individual bound directly.
