@@ -49,6 +49,16 @@ and weighted (5.88) remain open. Joint solution measurability is now proved
 for the repaired finite wrapper; AE collision estimates and finite time
 integral remain. Fable's quantitative B2.4 work and ownership are unchanged.
 
+C245 execution update: Codex proves joint collision measurability and
+Gaussian moment/kernel finiteness, plus a valid AE-characteristic density
+bound and finite density time integral. The latter is not collision/Duhamel
+time-integrability. The next bounded analytic dependency is same-position,
+velocity-pair AE collision domination; the visible pointwise Gaussian
+finiteness theorem does not supply that AE bridge. Fable's B2.4 ownership
+and original deliverables remain untouched. The existing ten-minute
+heartbeat remains ACTIVE; no duplicate is created. The preceding goal-mode
+check found the existing goal usageLimited and did not activate or replace it.
+
 ## 1. Baseline and authoritative inputs
 
 Repository: /Users/alan/Documents/lean/Boltzmann/boltzmann

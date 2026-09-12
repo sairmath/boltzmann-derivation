@@ -16135,3 +16135,115 @@ same closed-time subtype using measurable joint density, exact collision
 coordinate maps and parameterized lintegrals. Existing integrand
 measurability fixes x,v and is not already this joint theorem. This is
 separate from Gaussian AE bounds and finite time norm-integral.
+
+## CYCLE 245: joint collision measurability and exact Gaussian prerequisites
+
+Date: 2026-09-12. Clean verified predecessor:
+a71d2f5af34c2f515b00bd05e79fbc85058dcb65 (C244).
+The SAME ten-minute heartbeat remains active; no duplicate task is created.
+The existing durable goal was found in usageLimited status in the preceding
+configuration turn, despite available current account quota. Its activation
+has not been claimed. This heartbeat performs actual proof work independently.
+
+Source audit:
+The locked PDF SHA-256 is unchanged:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Complete pages 5--7 and 188--189 were reread, and page 6 was visually checked.
+The source mapping is Definition 1.4, (1.13)--(1.14), the essential Maxwellian
+bound (1.16), and the complete (A.6)--(A.10) context of Proposition A.1.
+The original positive-part kernel and full, unnormalized sphere measure are
+unchanged. No one-half factor, diameter scaling or hemisphere is introduced.
+
+Dependency removal:
+
+1. IntervalCharacteristicGaussian defines only a zero extension of the
+   restricted density, not an extension of the solution equation. C244 joint
+   measurability gives ambient measurability of this extension and its actual
+   free-transport characteristic evaluation. For each fixed terminal time,
+   the per-time phase-space essential bound transfers through the
+   measure-preserving shear and measurable-set Fubini to AE phase point,
+   AE time in the literal Icc 0 T. Velocity and the supplied weight coefficient
+   are unchanged. The coefficient beta is generic; (1.16) instantiates it at
+   twice the paper's beta. The original ENNReal density then has a time
+   integral bounded by (ofReal A * ofReal(exp(-beta*norm(v)^2))) * ofReal T,
+   and this integral is finite for AE phase point. Empty/singleton intervals
+   are allowed. These are DENSITY integrals, not collision/Duhamel integrals.
+   The exceptional phase set may depend on the fixed terminal time.
+2. CollisionJointMeasurable proves joint measurability of the actual gain
+   and loss integrands for an arbitrary measurable parameter carrier, from
+   joint measurability of the density. Exact Tonelli product representations
+   yield joint measurability of the existing iterated gain/loss integrals,
+   without finiteness assumptions. The real operator uses precisely its
+   existing CollisionIntegralsFinite domain certificate. All three finite
+   interval-classical solution specializations discharge their premises
+   from C244 and the existing equation; they add no analytic assumption.
+   Their time carrier remains the exact closed-interval subtype.
+3. GaussianCollisionMoment proves an explicit broader-Gaussian majorant for
+   norm(v)*exp(-b*norm(v)^2) and actual first-moment Bochner integrability
+   for b>0 in every finite dimension. The positive collision kernel is at
+   most the sum of speeds, which proves joint kernel-Gaussian integrability
+   and finiteness of its original velocity-then-sphere ENNReal integral.
+   Collision energy conservation identifies the entire outgoing Gaussian
+   product with the incoming product exactly. A VISIBLE POINTWISE Gaussian
+   bound for all velocities at one fixed position then dominates both
+   actual integrands and constructs their CollisionIntegralsFinite
+   certificate. No desired-integral-finiteness premise is used. This last
+   hypothesis is not derived from the source's essential bound, and absence
+   of density measurability here only concerns nonnegative-integral
+   monotonicity; it does not supply the separate Bochner representation.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/IntervalCharacteristicGaussian.lean | 157 | 7879 | 2 | 6 | 0 | 24125f3b3f537b670a9fa85de810180cd7ff56f85ac193f4556179b637d4e84c |
+| Boltzmann/Kinetic/CollisionJointMeasurable.lean | 177 | 9064 | 2 | 8 | 0 | b173418420752167c5263d32d457f897dabb462e43598438a30fd4c7944146b7 |
+| Boltzmann/Estimates/GaussianCollisionMoment.lean | 239 | 12153 | 2 | 9 | 0 | 61aa5f4c42b79989f777e99323253738f3987267e6f349bdb5a076b88a4409b8 |
+
+Three modules: 573 lines / 29096 bytes / 6 imports / 23 explicit public
+declarations / no private declarations. Both registries append every FQN
+once in source order. The two modules importing MaxwellianDensity live in
+Estimates to preserve the existing import-layer discipline.
+Independent source and semantic reviews passed. The original four Fable
+deliverable/handoff hashes remain unchanged. No existing paper definition,
+source carrier, normalization, dependency lock or audit script is modified.
+
+Remaining exact frontier:
+Derive AE collision Gaussian domination by FIRST taking AE-in-position
+velocity slices of the SAME density bound, and THEN using the fixed-normal
+measure-preserving map on the velocity PAIR. Restricting an independent
+two-position AE event to the spatial diagonal is invalid. Joint collision
+measurability and the Gaussian moment now supply real prerequisites for this
+route, but do not yet prove AE collision bounds or finite Duhamel time norm
+integrals. The density-only time-integral theorem does not close that gap.
+A subsequent characteristic argument can initially conclude AE phase points,
+not every characteristic and not a common exceptional set for all times.
+
+C244 local marked-data recovery and its visible inherited-label kernel are
+unchanged. Representative-independent admissible source/mark transport,
+global summation correspondence, physical support and weighted (5.88)
+remain open. Fable's B2.4 quantitative counting and ownership are unchanged.
+Error variants, old/corrected F equivalence, Proposition 3.25, full
+Proposition 7.2 and Theorem 1 remain open; T-1 is not frozen.
+
+Verification (completed before the local checkpoint):
+All three production sources, the generated umbrella and the complete
+scripts/AxiomAudit.lean passed trust=0, warningAsError=true and
+autoImplicit=false compilation. The stable-index scripts/verify.sh run
+passed all ten gates: 9765 build jobs; 1109 umbrella modules; 1110
+trust-scanned Lean files; a 1109-module/2343-edge internal import DAG;
+8163 axiom-audited declarations using only Classical.choice, Quot.sound
+and propext; 10316 blueprint declarations; 18 English documentation files;
+20 link-audited files and 11 local links. Gate 9 performed the expected
+skip for absent Boltzmann/Examples.lean, not an examples compilation.
+Generated/dependency cleanliness passed.
+Logs: tmp/codex-c245-verify.log, tmp/codex-c245-umbrella-strict.log and
+tmp/codex-c245-axiom-strict.log. All three individual production strict
+logs are empty: tmp/codex-c245-characteristic-production-strict.log,
+tmp/codex-c245-collision-joint-production-strict.log and
+tmp/codex-c245-gaussian-production-strict.log. The umbrella log is empty;
+the strict axiom log records all declarations and only permitted axioms.
+Independent source, exact registry, metric, hash and semantic reviews passed.
+Final actualization changes English documentation only. Source, registries,
+generated imports and dependency locks remain unchanged after verification;
+documentation checks are rerun on the final intended index.
