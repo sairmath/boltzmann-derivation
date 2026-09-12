@@ -8195,3 +8195,107 @@ Only these four verification-ledger blocks are actualized after the
 stable-index run; no Lean source, registry or dependency input changes.
 Fresh English, documentation-link and whitespace checks and an independent
 final staged-snapshot review precede the local checkpoint. No push.
+
+## CYCLE 255 - Actual individual collision bounds and characteristic AE localization
+
+Date: 2026-09-12. Clean verified predecessor:
+76caf001a538194648f58831a973f1218fe7d915 (C254).
+The single partner-bound input is now discharged from the actual essential
+Maxwellian bound, through a genuine measure-preserving phase shear. The
+result is an actual gain/loss product estimate at its correct AE scope.
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 supply the essential
+Maxwellian input, collision rule and (A.7)--(A.10). The locked PDF SHA-256
+remains 61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+All source carriers, same-position factors, incoming positive-part kernel,
+characteristic shift, full unnormalized sphere and Euclidean Bol norm
+remain unchanged. No extra regularity field is added to the repaired target.
+
+Closed actual dependencies:
+
+1. AEWeightedCollisionFactors bounds EACH weighted density directly.
+   The incoming same-position conjunction comes from the actual essSup
+   bound and its velocity slices. The ENTIRE conjunction is pulled back
+   through the exact fixed-normal collision map. The good position is
+   chosen before every normal; the exceptional velocity-pair set may
+   depend on that normal. Joint measurability then gives the actual
+   position/velocity/partner/normal AE order. No factor is extracted from
+   an A-squared product, and no two-position event is restricted to a
+   spatial diagonal.
+2. AEWeightedCollisionTransport reconstructs a measurable full-product
+   AE event by reverse Fubini with its measurable-set premises proved.
+   The exact product associator first groups position and incoming
+   velocity into the original phase carrier. Measure-preserving
+   freeTransport(-r) then acts on the OUTER PHASE event, leaving partner
+   and normal in order. Both outgoing and incoming individual bounds
+   follow along (x-r*v, velocity), for every real r. There is no
+   substitution into an AE-position event or assumed transport bridge.
+3. CollisionProductLocalization retains separate exact gain and loss
+   consumers. The explicit partner-weight premise supplies exactly one A;
+   weight ordering and decay give the partner Gaussian and kernel
+   Gaussian, and C254 supplies the actual dyadic one-density localization.
+   ENNReal monotonicity and semiring identities retain infinite values.
+   The conditional theorem names and statements still expose that premise.
+4. AECollisionProductLocalization now DISCHARGES that partner premise
+   using the actual measurable density and its essential weighted bound.
+   For fixed k, the conclusion has AE phase point, AE partner velocity
+   and AE full-sphere normal, with local cell membership inside the
+   event. The RHS is the actual partner Gaussian times one A times
+   (2/sqrt(c*r))*exp(c/(8*T)) times the Gaussian-weighted nearby local-sup
+   sum with radius 2^n+2. Cover, weight ordering, decay and positive gap
+   remain explicit; no finite Bol norm or extra time regularity is assumed.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/AEWeightedCollisionFactors.lean | 150 | 7767 | 1 | 4 | 1 | f620a2507d79530fe82120ef7eeb0e8b4879e29bdf58775edeb055c1c2a49632 |
+| Boltzmann/Estimates/CollisionProductLocalization.lean | 133 | 7200 | 2 | 2 | 1 | 1250e730554b858f284f3af86d6efc78c14f2f188d868d4b872481b831a96af6 |
+| Boltzmann/Estimates/AEWeightedCollisionTransport.lean | 185 | 10200 | 2 | 2 | 1 | 354fb448edf7bd6892f3f8bba5adba05b470c2d52fd19059d63c4fbb6f290f75 |
+| Boltzmann/Estimates/AECollisionProductLocalization.lean | 103 | 5246 | 2 | 2 | 0 | 4b3e566b9f2cf08c5324a1c363db2e06c34ca3cd0ac077954fe0d8b45c28f256 |
+
+Four modules: 571 lines / 30413 bytes / 7 imports / 10 explicit public
+theorems / 3 private theorems. Both registries append exactly these ten
+FQNs once in source order. Promotion changes only five scratch imports
+(45 added bytes); the individual-factor module is byte-identical.
+All four original scratches passed strict compilation and their public
+axiom audits with only the permitted standard trio. Independent semantic
+reviews checked the individual factors, conditional consumers, actual
+phase regrouping/shear and AE composition. No project axiom or trust
+escape, target weakening, dependency or verification-policy change.
+
+Remaining exact frontier:
+This cycle proves actual AE product localization, not yet its partner,
+sphere and time-integrated collision majorant. C256 scratch work supplies
+the actual partner Gaussian/full-sphere integration and its consumers.
+Even after such integration the bound is only AE in phase. Ordinary
+bolLocalSup takes EVERY point of the closed cell and EVERY velocity;
+exceptional phase points cannot be discarded without an explicit faithful
+regularity/representative bridge. Characteristic-time continuity alone
+does not supply evolved phase continuity. Actual time-Bol-norm
+measurability, a preliminary finite bound, (A.5), its gradient estimate
+and the general solution-class bridge remain open. The literal Euclidean
+cover is proved equivalent to d <= 4; the source-faithful route above that
+dimension remains open. Physical contexts, weighted (5.88), full
+Propositions 3.25, 7.2 and 6.1--6.3 and convergence are not closed.
+Fable's original files, its separate B2.4 route and the existing heartbeat
+are unchanged.
+
+Verification:
+All four production sources and the AFTER-build umbrella passed fresh
+trust=0, warningAsError=true and autoImplicit=false compilation (exit 0,
+empty strict logs). The stable-index ten-gate run passed all ten gates:
+9807 build jobs, 1151 modules, 1152 trust-audited Lean files, 2421 internal
+import edges, 8325 fully audited public declarations using only propext,
+Classical.choice and Quot.sound, and 10478 checked blueprint declarations.
+The English check passed 18 files; documentation links passed 20 files
+and 11 local links. Gate 9 explicitly skipped the absent Examples.lean
+target; it did not claim to compile examples. Gate 5 performed the fresh
+full trust-zero public audit, not a reduced or duplicate audit.
+Evidence: tmp/codex-c255-verify.log, the four production strict logs and
+tmp/codex-c255-umbrella-strict-after-build.log.
+Only these four verification-ledger blocks are actualized after the
+stable-index run; no Lean source, registry or dependency input changes.
+Fresh English, documentation-link and whitespace checks and an independent
+final staged-snapshot review precede the local checkpoint. No push.

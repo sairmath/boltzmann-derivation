@@ -332,3 +332,22 @@ pair; the incoming positive kernel is never declared invariant under that
 collision map. ENNReal identities retain infinite values without real
 totalization. Full product/time-integral majorants and (A.5) remain open;
 the next AE-factor bridge must prove each individual bound directly.
+
+## C255: actual individual-factor bounds and the characteristic AE bridge
+
+Both individual collision weights now follow directly from the source
+essential bound, first at one good position and then for the actual
+collision pair. The normal-dependent exceptional pair sets are retained;
+the proof never extracts individual bounds from an A-squared product.
+
+The reverse-Fubini measurable event and exact product associator permit
+the measure-preserving free-transport shear to act on the full phase
+point. This is the required bridge for the literal x-r*v position. The
+result discharges the one-partner input in both gain and loss localizers,
+at AE phase/partner/full-sphere scope. One A and the exact incoming
+positive kernel are retained. The nearby-cell sums still use the original
+ordinary local supremum; no AE-to-pointwise upgrade is claimed.
+
+Actual partner/sphere integration is the next dependency. It does not
+by itself resolve the ordinary-supremum representative/regularity seam,
+actual time-norm measurability, its preliminary finite bound or (A.5).
