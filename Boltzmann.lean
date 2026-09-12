@@ -24,13 +24,16 @@ import Boltzmann.Combinatorics.RootedTruncatedPenroseReverse
 import Boltzmann.Estimates.AEPairedGaussian
 import Boltzmann.Estimates.BolToL1
 import Boltzmann.Estimates.CollisionGaussianAE
+import Boltzmann.Estimates.CollisionVelocityCancellation
 import Boltzmann.Estimates.ExcludedOverlap
 import Boltzmann.Estimates.FinalTimeCommonContextBridge
 import Boltzmann.Estimates.FinalTimeRepresentationBridge
 import Boltzmann.Estimates.GaussianCollisionMajorant
+import Boltzmann.Estimates.GaussianCollisionMajorantIntegrable
 import Boltzmann.Estimates.GaussianCollisionMoment
 import Boltzmann.Estimates.IntervalCharacteristicGaussian
 import Boltzmann.Estimates.IntervalDuhamelAE
+import Boltzmann.Estimates.IntervalMassConservation
 import Boltzmann.Estimates.LatticeBallsCoverDimension
 import Boltzmann.Estimates.LayerErrorIteration
 import Boltzmann.Estimates.Main

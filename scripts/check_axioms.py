@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile the tracked axiom audit and reject nonstandard theorem axioms."""
+"""Strictly compile the tracked audit and reject nonstandard theorem axioms."""
 
 from pathlib import Path
 import re
@@ -29,7 +29,10 @@ def main() -> int:
         return 1
 
     process = subprocess.run(
-        ["lake", "env", "lean", str(AUDIT.relative_to(ROOT))],
+        [
+            "lake", "env", "lean", "--trust=0", "-DwarningAsError=true",
+            "-DautoImplicit=false", str(AUDIT.relative_to(ROOT)),
+        ],
         cwd=str(ROOT),
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,

@@ -324,3 +324,17 @@ actually discharged. Do not replace a missing theorem by a named hypothesis,
 weaken the paper, assume fixed-root finiteness, or reprove already available
 bridges. Stop if the user asks; no scheduled or indefinite background run is
 created by this prompt.
+
+## C247 execution update
+
+Codex proved velocity integrability of the actual Gaussian collision
+majorant, AE-position collision cancellation and finite-interval mass
+conservation conditional on actual mixed time/phase integrability.
+The unitMass consumer derives initial real integrability from normalization;
+the mixed input remains open. No every-point mild or general solution-class
+equivalence is asserted. Shared verification gate 5 now performs the full
+fresh strict axiom audit itself, eliminating only its duplicate execution.
+All source/umbrella strict checks and ten gates remain. The durable goal
+still reported usageLimited when this heartbeat began; proof work proceeded
+in the heartbeat, and no goal or automation state was changed. Fable's B2.4
+ownership and original deliverables remain unchanged.
