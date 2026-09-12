@@ -642,3 +642,38 @@ compact characteristic continuity must bound it before actual time
 integrability and FTC. Uniform nonlinear weighted evolution, the
 original every-velocity bridge, finite unweighted norms and full (A.5)
 remain separate obligations. The literal d<=4 cover obstruction remains.
+
+## C269: original every-velocity dynamics and non-circular preliminary bounds
+
+The ORIGINAL solution now satisfies actual Duhamel equality at EVERY
+fixed velocity and AE position at each admitted time. Both outgoing null
+maps give Gaussian gain and partner-frequency bounds, while actual
+incoming density remains in loss. Compact characteristic continuity
+bounds that density BEFORE proving real collision time L1 and applying
+FTC. The velocity quantifier is genuinely universal; the spatial
+exception can depend on velocity and target time.
+
+Dropping nonnegative loss after actual L1/FTC yields the original gain
+upper bound. An exact positive Gaussian reserve absorbs the true kernel
+with its full sphere measure and A squared amplitude. The original
+JOINT initial norm, through the explicit literal cover, supplies the
+initial pointwise cap. Thus original-source all-v/spatial-AE Gaussian
+preliminary control is now proved at a FIXED 0<gamma<2*beta.
+Its coefficient need not equal the original essential amplitude A.
+
+These bounds give finite positive-scale spatial-essential lattice sums,
+time measurability and actual half-singular time L1 for continuous
+eta(s)<=gamma. They do not give scale-uniform bounds or cover a schedule
+attaining 2*beta at zero. The original closed-cell Duhamel inequality
+is now proved with every velocity outside spatial ESS; its Q-side
+uncountable supremum is only an upper envelope, not asserted measurable.
+
+For spatial increments the fourth polarized background factor is the
+incoming density, so phase ESS alone cannot supply A at arbitrary v.
+The exact new generic collision estimate instead uses the proved all-v
+spatial-AE amplitude Astar and keeps 4*Astar*D. Actual outgoing velocities
+are substituted before measurable parameter-position Fubini; no
+uncountable common-velocity event is taken. Next, genuine measurable
+dyadic density majorants must yield uniform weighted evolution before
+weight removal. Ordinary norm/gradient propagation and full (A.5) remain
+open, as do every-point source/candidate equation bridges.

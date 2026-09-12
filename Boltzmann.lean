@@ -38,6 +38,7 @@ import Boltzmann.Estimates.BolNormTimeSpatialRegularity
 import Boltzmann.Estimates.BolSpatialEssentialLocalization
 import Boltzmann.Estimates.BolToL1
 import Boltzmann.Estimates.BoundedVolterraGronwall
+import Boltzmann.Estimates.CharacteristicGainUpperBound
 import Boltzmann.Estimates.ClippedMaxwellianRepresentative
 import Boltzmann.Estimates.CollisionAECongruence
 import Boltzmann.Estimates.CollisionDisplacementTail
@@ -65,16 +66,22 @@ import Boltzmann.Estimates.FinalTimeCommonContextBridge
 import Boltzmann.Estimates.FinalTimeRepresentationBridge
 import Boltzmann.Estimates.FiniteSpatialLipschitzBolNorm
 import Boltzmann.Estimates.FixedVelocityCollisionOperatorLocalization
+import Boltzmann.Estimates.FixedVelocityDuhamelIntegrability
+import Boltzmann.Estimates.FixedVelocityDuhamelOfEssSup
 import Boltzmann.Estimates.FixedVelocityGainGaussianTwo
 import Boltzmann.Estimates.FixedVelocityGainLocalization
+import Boltzmann.Estimates.FixedVelocityGaussianCollision
+import Boltzmann.Estimates.FixedVelocityGaussianPreliminary
 import Boltzmann.Estimates.FixedVelocityLossLocalization
 import Boltzmann.Estimates.FixedVelocitySpatialEssentialGain
 import Boltzmann.Estimates.FixedVelocitySpatialEssentialLoss
+import Boltzmann.Estimates.FixedVelocitySpatialIncrementCollision
 import Boltzmann.Estimates.FreeTransportBolNorm
 import Boltzmann.Estimates.FreeTransportGaussianShell
 import Boltzmann.Estimates.GaussianCollisionMajorant
 import Boltzmann.Estimates.GaussianCollisionMajorantIntegrable
 import Boltzmann.Estimates.GaussianCollisionMoment
+import Boltzmann.Estimates.GaussianGainReserve
 import Boltzmann.Estimates.InitialSpatialTranslationBound
 import Boltzmann.Estimates.IntegralEssSup
 import Boltzmann.Estimates.IntervalCharacteristicGaussian
@@ -197,6 +204,7 @@ import Boltzmann.Estimates.Proposition518InitialCapLog
 import Boltzmann.Estimates.Proposition518InitialCapRange
 import Boltzmann.Estimates.Proposition518InitialCloseUnionSpatialDensity
 import Boltzmann.Estimates.SingularVolterra
+import Boltzmann.Estimates.SpatialEssentialDuhamelComparison
 import Boltzmann.Estimates.SpatialEssentialTimeLSC
 import Boltzmann.Estimates.SpatialMassLimit
 import Boltzmann.Estimates.SpatialMassWeight
@@ -213,6 +221,7 @@ import Boltzmann.Estimates.WeightedLatticeDyadic
 import Boltzmann.Estimates.WeightedLatticeLimit
 import Boltzmann.Estimates.WeightedLatticeLocalization
 import Boltzmann.Estimates.WeightedSpatialEssentialCollision
+import Boltzmann.Estimates.WeightedSpatialEssentialPreliminary
 import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
 import Boltzmann.HardSphere.ClusterBondGraphComparison
@@ -996,6 +1005,7 @@ import Boltzmann.Main.TheoremOneCollisionLocalization
 import Boltzmann.Main.TheoremOneDecreasingWeight
 import Boltzmann.Main.TheoremOneErrorIntegrable
 import Boltzmann.Main.TheoremOneFixedVelocityCollision
+import Boltzmann.Main.TheoremOneFixedVelocityPreliminary
 import Boltzmann.Main.TheoremOneFreeTransport
 import Boltzmann.Main.TheoremOneMassNormalization
 import Boltzmann.Main.TheoremOneSpatialRepresentative

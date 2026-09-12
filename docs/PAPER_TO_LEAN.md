@@ -15163,3 +15163,190 @@ strict umbrella also exited zero with an empty log. Only the four
 identical Verification suffixes were actualized after gates; fresh
 documentation/whitespace checks and independent final saved-blob QA
 follow before the local checkpoint. No source or registry changed.
+
+## CYCLE 269 - Original every-velocity Duhamel and finite spatial-essential preliminary bounds
+
+Date: 2026-09-12. Clean verified predecessor:
+059d41b83f57e1e7b7628aeb3393835fe8d12568 (C268).
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 remain authoritative.
+The locked PDF was freshly rehashed and remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The actual d>=2 outgoing null transport, full unnormalized sphere,
+positive-part kernel, partner-then-normal integration order, physical
+closed-time interval and original finite interval-classical solution
+are retained. The initial density remains normalized, and its source
+bound is the JOINT density-plus-actual-spatial-gradient Bol norm at
+2*beta. Every velocity remains outside spatial essential suprema.
+Neither a phase essential supremum nor a new ordinary norm is substituted.
+
+Closed actual dependencies:
+
+1. FixedVelocityGaussianCollision defines the ACTUAL partner loss
+   frequency, omitting only its incoming density factor. For a genuine
+   AE velocity Gaussian slice at a fixed position, BOTH actual outgoing
+   null pullbacks and exact collision energy give a gain bound for
+   EVERY fixed incoming velocity in d>=2. The same slice controls the
+   partner frequency; actual Gaussian moments prove its finiteness.
+   Source phase ESS disintegrates FIRST to ONE spatial event, then all
+   incoming velocities are handled there without uncountable AE
+   intersection. Loss is exactly incoming density times frequency,
+   with the incoming value finite before extracting that constant.
+   No pointwise incoming Gaussian cap is inferred from phase ESS.
+2. FixedVelocityDuhamelIntegrability uses the actual original density's
+   characteristic continuity on compact physical time to bound that
+   incoming real density by a finite constant. AE-time finite gain
+   and incoming-density-times-finite-coefficient loss bounds then
+   dominate the ABSOLUTE real Q. Genuine joint measurability yields
+   interval L1 BEFORE the existing characteristic FTC is invoked.
+   Physical incoming finiteness and finite loss coefficient precede
+   real product order. A one-sided derivative inequality is not used
+   as an integrability shortcut. The unordered half-open integration
+   carrier and admitted t=0/T=0 cases are exact.
+3. FixedVelocityDuhamelOfEssSup specializes those bounds to the
+   ORIGINAL source. Actual admitted-domain gain/loss/density
+   measurability and fixed-v coordinates make the time-position event
+   measurable. Each-time spatial translation precedes reverse Fubini.
+   Thus EVERY fixed v has AE terminal x with AE-time gain/loss bounds,
+   genuine actual collision time L1, then actual Duhamel equality.
+   The position exception may depend on v and target t. This is
+   stronger than AE velocity, but is NOT an all-position equation
+   or a common-all-v/common-all-time spatial event.
+4. CharacteristicGainUpperBound first invokes the proved gain/loss
+   time L1. Only then does integral monotonicity discard actual
+   nonnegative loss and bound the actual density by its free initial
+   value plus t times the finite gain bound. The ENNReal version
+   reconstructs the finite target before real conversion and uses
+   only the valid one-sided initial inverse when needed.
+5. GaussianGainReserve spends an explicit positive weight gap
+   beta<b in the ACTUAL gain majorant. Exact exponential algebra
+   retains the full incoming-plus-partner energy. The existing
+   kernel estimate at r=1 and c=b-beta gives the uniform coefficient
+   collisionLocalizationMass(beta,d)*ofReal(2/sqrt(b-beta))*ofReal(A)^2.
+   The finite outer weight is extracted through the actual iterated
+   integrals; no sphere factor is lost. Positive remaining beta
+   proves coefficient finiteness before the Gaussian inverse.
+6. FixedVelocityGaussianPreliminary combines items 3--5 with an
+   EXPLICIT pointwise initial b-weight cap. The actual original f,
+   for EVERY fixed v and AE x at each admitted time, obeys a Gaussian
+   bound at any FIXED 0<beta<b. Its uniform-time coefficient is
+   ofReal(B0)+ofReal(T)*gaussianGainReserveCoefficient(A,beta,b,d).
+   Finiteness is derived, not assumed. The original phase amplitude
+   A is NOT asserted to bound exceptional incoming velocities.
+7. FixedVelocitySpatialIncrementCollision records the exact earlier
+   obstruction: the fourth polarized term contains incoming f(x,v),
+   which a phase-essential A alone cannot bound at arbitrary v.
+   It instead consumes the genuine all-v spatial-AE amplitude Astar,
+   available from item 6 after a positive weight reserve. For each
+   collision parameter the ACTUAL outgoing velocity is substituted
+   into its spatial-AE bound BEFORE measurable parameter-position
+   Fubini is reversed. The same applies to the literal increment
+   D = iSup_v essSup_x(weight*ofReal(abs(actual spatial increment))).
+   No uncountable velocity intersection or D-bound premise is used.
+   The four actual polarized terms, local physical collision
+   certificates and measurable majorant justify real subtraction
+   and integration, then yield EXACTLY
+   mass(betaBase,d)*ofReal(2/sqrt(c*r))*(4*Astar*D).
+   Arbitrary infinite Astar or D are retained in this generic bound.
+   The generic transfer needs no d restriction because its honest
+   all-v background premise is explicit; d>=2 belongs to item 6's
+   source derivation. No original Astar=A identification is made.
+8. WeightedSpatialEssentialPreliminary retains ALL velocities outside
+   spatial ESS on the ORIGINAL closed Euclidean unit cells. Genuine
+   Gaussian control at AE x for EACH v bounds every cell and gives
+   a quantitative finite auxiliary lattice sum for lambda>0.
+   A phase-essential cap alone would NOT satisfy this premise.
+   Original characteristic continuity gives these weighted sums
+   true time lower semicontinuity, possibly infinite, and measurable
+   real values without evolved spatial regularity. The genuine
+   fixed-scale uniform-time cap and exact restricted measurability
+   give half-singular time L1, with finite coefficient before real
+   monotonicity. No scale-uniform preliminary constant is claimed.
+9. TheoremOneFixedVelocityPreliminary discharges item 6's initial cap
+   from the ORIGINAL JOINT initial bound: literal cover, local iSup,
+   actual Bol tsum, then its nonnegative density summand. The actual
+   source at 2*beta therefore gives every-v/spatial-AE Gaussian
+   preliminary bounds at any FIXED 0<gamma<2*beta. Item 8 then yields
+   actual-source finite weighted sums, time measurability and genuine
+   half-singular time L1 for continuous eta(s)<=gamma.
+   No initial pointwise cap, evolved regularity, integrability or
+   desired norm estimate is added to the source assumptions.
+   A schedule attaining 2*beta at zero does not automatically satisfy
+   this fixed-gamma condition. A later analytic schedule must retain
+   a genuine positive reserve before returning to target beta.
+10. SpatialEssentialDuhamelComparison derives the actual ORIGINAL
+    closed-cell Duhamel inequality from item 3. Finite target values
+    are reconstructed before the extended inequality. The actual
+    jointly measurable interval collision integrand and finite
+    Maxwellian weight feed the genuine ESS/integral inequality for
+    position restricted to the ORIGINAL CLOSED unit ball.
+    It then takes the unrestricted velocity supremum as a one-sided
+    upper envelope, never an interchange identity. Time is exactly
+    Ioc(0,t), with its actual physical Q and certificates. The
+    collision-side integral may be infinite; measurability of the
+    uncountable velocity Q supremum is NOT asserted or assumed.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/FixedVelocityGaussianCollision.lean | 180 | 9917 | 2 | 8 | 0 | dc38669b101820f9cd6944e655999114c562c18c4320d5c9fd4ec028e98f5007 |
+| Boltzmann/Estimates/FixedVelocityDuhamelIntegrability.lean | 122 | 6392 | 1 | 2 | 0 | ac7d16d837c147b43a1520dc9b719c2ffb1c0ec36404b2355359cce13a7514ab |
+| Boltzmann/Estimates/FixedVelocityDuhamelOfEssSup.lean | 185 | 9548 | 2 | 3 | 2 | ae8883a1ca49fd8c905833ff8a51561a7d45d1010ef7aceee47ece38ed69944c |
+| Boltzmann/Estimates/CharacteristicGainUpperBound.lean | 100 | 5186 | 1 | 2 | 0 | 3ab573209829812e1be65d317d3407a4942eb5b0bda5ad77692c04fab5880958 |
+| Boltzmann/Estimates/GaussianGainReserve.lean | 122 | 5712 | 2 | 4 | 0 | ad2494df09d7ffa35d472811ce147e6a10e05b9dbb3075bbc5c1e663686cca78 |
+| Boltzmann/Estimates/FixedVelocityGaussianPreliminary.lean | 130 | 6532 | 3 | 2 | 0 | 11e1a04bcb09f52b00eb1390f90e320cd23ad87c9c85e3839053942625f0b4d7 |
+| Boltzmann/Estimates/FixedVelocitySpatialIncrementCollision.lean | 275 | 15555 | 1 | 2 | 4 | 7f511276217d02ca319def13ad6d0e7fd9131af31a59e289f19b4d241591aabe |
+| Boltzmann/Estimates/WeightedSpatialEssentialPreliminary.lean | 181 | 9589 | 3 | 6 | 0 | e537a89ac0480a7e97809b5a55bf1f7ce0c4d6130607e5b995ab18027729e631 |
+| Boltzmann/Main/TheoremOneFixedVelocityPreliminary.lean | 166 | 8473 | 4 | 3 | 0 | 0f44e5e1868a737c83cd3e07cc632e3bdafab619c3073499b0cae09da6dfefbb |
+| Boltzmann/Estimates/SpatialEssentialDuhamelComparison.lean | 147 | 8019 | 2 | 2 | 0 | a1c10ff0343e97a1380df51a35e33d591d3648a8ae0421ccb228e4eade22f790 |
+
+Ten modules: 1608 lines / 84923 bytes / 21 imports / 34 explicit public
+declarations (3 definitions and 31 theorems) / 6 private theorems.
+Both registries append precisely these 34 FQNs once in source order.
+Nine scratch imports change on promotion (81 added bytes); the other
+five sources are byte-identical to their final frozen scratches.
+Every final source received complete root and independent semantic
+review, strict compilation and full public axiom audit. All ten
+production sources passed fresh strict compilation before the full build.
+
+Remaining exact frontier:
+Original-source Duhamel is NOW PROVED at EVERY fixed velocity and
+AE position at each admitted time, with actual time L1 proved first.
+The earlier fixed-v source gain/loss/integrability frontier is closed.
+This does not change the separate continuous candidate's equation
+from AE velocity to all velocity, nor identify every original point
+value with that representative. The same-candidate C268 properties
+remain valid and unchanged.
+Actual-source every-v spatial-AE preliminary Gaussian bounds and
+positive-scale spatial-essential lattice finiteness/time L1 are now
+proved with a FIXED positive velocity-weight reserve. Astar need not
+equal the original source essential A. The true local Duhamel
+inequality and collision localization must still be integrated and
+summed into uniform-lambda Volterra evolution before weight removal.
+Actual all-v spatial-essential increment time estimates and evolution,
+every-v spatial regularization/equation bridges, finite unweighted
+ordinary density/gradient norms and complete (A.5) remain open.
+The literal unit-ball cover still holds iff d<=4; no silent dimension
+restriction or replacement ball is inserted into Theorem 1.
+General source-class equivalence, full physical contexts, weighted
+(5.88), full Propositions 3.25, 7.2 and 6.1--6.3, quantitative rates
+and main convergence remain open. Fable files, the existing ten-minute
+heartbeat and local-only commit policy are unchanged. No target is weakened.
+
+Verification:
+All ten production sources passed fresh strict compilation with trust
+zero, warnings as errors and autoImplicit false BEFORE the full build,
+with empty logs. The stable-index run passed all ten gates: 9885 build
+jobs, 1229 umbrella modules, 1230 trusted Lean files, 2581 internal
+import edges, 8544 public axiom-audit declarations and 10697 blueprint
+declarations. Only propext, Classical.choice and Quot.sound occur
+in the audit. English checks passed for 18 files; documentation links
+passed for 20 files with 11 local links. Gate 9 reported the expected
+absence of Boltzmann/Examples.lean, not an examples compilation.
+The log ends with All local verification checks passed. The AFTER-build
+strict umbrella also exited zero with an empty log. Only the four
+identical Verification suffixes were actualized after gates; fresh
+documentation/whitespace checks and independent final saved-blob QA
+follow before the local checkpoint. No source or registry changed.
