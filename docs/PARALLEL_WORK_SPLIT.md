@@ -670,3 +670,27 @@ Root owns all production files, registries, documents, shared builds
 and local Git. Workers remain in disjoint ignored scratch. Fable's
 protected originals, the existing ten-minute heartbeat and no-push
 policy are unchanged.
+
+## C267 batched integration and same-candidate dynamics
+
+Codex integrates nine frozen modules: actual spatial-essential time
+lower semicontinuity, actual AE Duhamel representatives, pointwise
+candidate time integrability, uniform weighted collision localization,
+the common-velocity selector, finite auxiliary Bol sums, representative
+parameter continuity, the original-source pointwise-integrable candidate
+and the original-source characteristic-continuous candidate.
+Complete root and independent reviews and fresh strict compiles precede
+all stable-index gates. Different existential candidates are NOT merged.
+
+The representative worker proves spatial upgrades of AE Duhamel equality
+at AE velocity using genuine continuous spatial functions and full support.
+It must retain the precise velocity scope and later reapply dynamics to
+the SAME characteristic-continuous witness. The geometry worker pursues
+the general second-outgoing fixed-incoming null map via a concrete
+rational normal involution, checking all exceptional subspaces and the
+actual sphere-measure bridge. Algebraic rank or a proposed coordinate
+map is not a proved null-transport result. The reviewer handles saved
+staged-blob audits and bounded disjoint continuity prerequisites.
+Root owns production, registries, documents, builds and local Git.
+Fable's protected originals, the existing ten-minute heartbeat and
+the no-push policy are unchanged.

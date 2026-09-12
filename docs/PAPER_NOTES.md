@@ -586,3 +586,30 @@ including infinity. Temporal measurability and the true uniform
 weighted Volterra estimate must still be proved before using this
 localization to claim ordinary-norm propagation. The source solution
 and candidate are not identified at exceptional velocities.
+
+## C267: actual candidate integrability and characteristic continuity
+
+Actual candidate Gaussian bounds now supply collision time integrability
+at EVERY phase point, independently of AE time-integrability transfer.
+The true fixed weight reserve beta/(T+1) gives spatial Lipschitz
+continuity of that time integral after both original integrals are
+proved integrable. An original-source candidate retains its EACH-target
+phase-AE Duhamel identity with these derived pointwise analytic properties.
+
+The actual all-velocity spatial-essential cell expression is now time
+lower semicontinuous without evolved spatial or velocity regularity.
+Closed/open unit cells agree spatial-AE by genuine sphere nullity;
+open moving cells and characteristic continuity supply the topology.
+Actual Q also satisfies a uniformly weighted lattice collision bound,
+and pointwise Gaussian candidates have genuinely finite preliminary
+weighted ordinary-cell sums. No finite unweighted norm is inferred.
+
+A synchronized common velocity event is now retained by the measurable
+selector. Uniform spatial Lipschitz control upgrades AE sequential
+convergence to every position. The original characteristic continuity
+therefore yields a constructed candidate continuous along EVERY
+characteristic, including zeroed velocities. This is a separate
+existential construction from the Duhamel candidate: transfer and
+pointwise integral estimates must be reapplied to the SAME witness.
+No equation or ordinary-norm equality of phase-AE representatives follows
+merely from these continuity statements. Full (A.5) remains open.
