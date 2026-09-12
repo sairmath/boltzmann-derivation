@@ -34,6 +34,7 @@ import Boltzmann.Estimates.BolLocalizationDyadicSum
 import Boltzmann.Estimates.BolLocalizationMultiplicity
 import Boltzmann.Estimates.BolLocalizationShift
 import Boltzmann.Estimates.BolNormParameterMeasurable
+import Boltzmann.Estimates.BolNormTimeSpatialRegularity
 import Boltzmann.Estimates.BolToL1
 import Boltzmann.Estimates.BoundedVolterraGronwall
 import Boltzmann.Estimates.CollisionDisplacementTail
@@ -951,6 +952,7 @@ import Boltzmann.Main.TheoremOneClassicalStatement
 import Boltzmann.Main.TheoremOneCollisionLocalization
 import Boltzmann.Main.TheoremOneDecreasingWeight
 import Boltzmann.Main.TheoremOneErrorIntegrable
+import Boltzmann.Main.TheoremOneFixedVelocityCollision
 import Boltzmann.Main.TheoremOneFreeTransport
 import Boltzmann.Main.TheoremOneMassNormalization
 import Boltzmann.Main.TheoremOneWitnessIndependence

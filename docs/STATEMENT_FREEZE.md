@@ -17757,3 +17757,104 @@ checks and independent final staged-snapshot review are required before
 the local checkpoint. No source, generated import, declaration registry
 or dependency changed after verification. No push or heartbeat change
 is made.
+
+## CYCLE 260 - Actual-source every-velocity collision bounds and spatial-only time-norm regularity
+
+Date: 2026-09-12. Clean verified predecessor:
+e2e3fd2bb328c63f15e8dd75fcfbaca68ddab800 (C259).
+
+Source audit:
+Complete locked-paper pages 5--7 and 188--189 were reread for the
+literal norm (1.15), source bound at 2*beta, actual characteristic
+equation and Appendix-A collision estimate. The locked PDF SHA-256 is
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The initial spatial-gradient hypothesis does NOT supply velocity
+continuity or full-phase lower semicontinuity. This checkpoint never
+adds either to the target or infers joint continuity from separate data.
+
+Closed actual dependencies:
+
+1. BolNormTimeSpatialRegularity proves lower semicontinuity of the
+   ORIGINAL closed-cell/all-velocity supremum for any topological
+   parameter, continuous transport clock, fixed-parameter/fixed-velocity
+   spatial lower semicontinuity and characteristic lower semicontinuity.
+   A strict-threshold witness in the closed cell is approximated by an
+   INTERIOR spatial witness at the SAME parameter and velocity.
+   Following its actual characteristic preserves the value threshold;
+   continuity of the clock keeps it inside the cell nearby. This is
+   not a separate-to-joint continuity inference. The literal lattice sum
+   is lower semicontinuous without any finite-norm hypothesis.
+   For the existing finite interval solution, characteristic continuity
+   is DERIVED from its equation and actual pointwise finiteness before
+   the exact real/ENNReal inverse. On the exact closed-time subtype,
+   only continuous weight and evolved spatial density lower
+   semicontinuity remain explicit. Both local/global lower
+   semicontinuity and norm measurability follow, including empty and
+   singleton time carriers. No velocity regularity, positivity of beta,
+   source amplitude or presumed time-norm finiteness is required.
+2. TheoremOneFixedVelocityCollision supplies the principal actual-source
+   consumer: the original f0 and finite interval solution, source
+   essential bound at 2*beta, explicit decreasing weight and admitted
+   0 <= s < t <= T discharge all rate, weight ordering, positive-gap,
+   essential-bound and actual shifted local-certificate inputs.
+   EVERY fixed incoming velocity precedes the AE-position event.
+   The factor two, one A, full-sphere Gaussian mass, literal dyadic
+   neighborhoods and original local suprema remain exact.
+   A separate OPTIONAL ordinary local-supremum theorem retains an
+   explicit spatial lower-semicontinuity premise for the actual weighted
+   absolute collision operator at every fixed velocity on that closed
+   cell. It is not derived from the solution, replaced by another
+   function, or added as a target field.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/BolNormTimeSpatialRegularity.lean | 170 | 8544 | 6 | 5 | 1 | df82a248fb03a40171fc02b89b30e834e2a30275486891154a9cf162af205336 |
+| Boltzmann/Main/TheoremOneFixedVelocityCollision.lean | 131 | 6907 | 3 | 2 | 0 | dfd0babe3ddf39eb4d15e2edbc8ca09edd92de89ed681b7a229827adb243fc80 |
+
+Two modules: 301 lines / 15451 bytes / 9 imports / 7 explicit public
+theorems / 1 private theorem. Both registries append exactly those seven
+FQNs once in source order. Only two scratch imports change on promotion
+(18 added bytes); the time-regularity module is byte-identical.
+All frozen scratches passed strict compilation and all seven public
+axiom audits with only the permitted trio; root and independent workers
+fully reviewed both sources, actual quantifiers and interval endpoints.
+
+Remaining exact frontier:
+The actual-source every-velocity collision consumer is proved without
+new regularity. Ordinary collision suprema and time-norm regularity are
+still explicitly conditional on their respective spatial premises.
+Evolved spatial regularity, the actual nonlinear time-integrated
+ordinary-norm inequality, a preliminary finite ordinary bound,
+density/gradient propagation and (A.5) remain open.
+The next non-circular route uses phase-essential spatial translation
+differences: their preliminary finite bound can come directly from the
+source essential bound, not the unknown ordinary Bol norm. Frozen
+scratch already proves actual collision-increment polarization and its
+extended integral majorant; this is NOT spatial propagation. Separate
+dimension-TWO fixed-incoming second-outgoing geometry and genuine
+Gaussian gain finiteness are also frozen. Their higher-dimensional
+averaging step remains open, as does the exact-representative upgrade.
+The literal unit-ball cover holds iff d <= 4. Physical contexts, weighted
+(5.88), full Propositions 3.25, 7.2 and 6.1--6.3 and convergence remain
+unproved. Fable's protected files and the ten-minute heartbeat are
+untouched. No push, weakened target or new project axiom is introduced.
+
+Verification:
+Both production modules passed fresh strict compilation at trust zero,
+warnings as errors and autoImplicit false BEFORE the full build; both
+strict logs are empty. The AFTER-build strict umbrella run exited zero
+with an empty log. The stable-index ten-gate run exited zero and ended
+"All local verification checks passed": 9827 build jobs; 1171 umbrella
+modules; 1172 trusted Lean files; 2458 internal import edges; 8376 public
+axiom-audit declarations, using only Classical.choice, Quot.sound and
+propext; 10529 blueprint declarations; 18 English-documentation files;
+20 documentation files and 11 local links. Gate 9 reported the expected
+absence of Boltzmann/Examples.lean rather than compiling examples.
+After the gates, only these four identical verification blocks were
+actualized. Fresh English, documentation-link and whitespace checks and
+independent final staged-snapshot review are required before the local
+checkpoint. No source, generated import, declaration registry, support
+document or dependency changed after verification. No push or heartbeat
+change is made.

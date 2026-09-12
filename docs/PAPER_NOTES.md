@@ -432,3 +432,27 @@ proves conditional time-norm lower semicontinuity by moving an interior
 cell witness along a characteristic. C261 separately proves only the
 TWO-dimensional second-outgoing null pullback; its rotation invariance
 does not supply the still-missing higher-dimensional hyperplane averaging.
+
+## C260: spatial-only time regularity and the actual source consumer
+
+The original norm's time lower semicontinuity is now promoted under
+explicit evolved SPATIAL lower semicontinuity, with characteristic
+continuity derived from the actual finite interval equation. A closed-cell
+threshold witness moves first to the interior at the same velocity,
+then along its fixed characteristic. No joint continuity or velocity
+regularity is inferred. Infinite norm values and the exact time subtype
+are preserved.
+
+The actual repaired Theorem-1 source gives the every-fixed-velocity
+AE-position collision bound without regularity assumptions. Only the
+separate ordinary collision supremum corollary assumes spatial lower
+semicontinuity of the actual weighted absolute Q. Neither evolved
+spatial premise has been proved.
+
+The next non-circular comparison uses weighted phase-essential spatial
+translation differences. The initial modulus is now proved in frozen
+scratch by actual mean value and the unchanged joint gradient bound.
+The original collision difference has a genuine four-term integral
+majorant, which may still be infinite. Uniform essential boundedness,
+the dynamical comparison and the exact-representative upgrade are
+separate obligations, not presumed consequences of these identities.
