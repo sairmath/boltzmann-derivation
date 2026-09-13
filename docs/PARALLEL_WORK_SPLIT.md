@@ -1265,3 +1265,26 @@ Protected Fable sources and current external handoff remain unchanged.
 Workers only own their ignored sources, objects and receipts. Root owns
 production, registries, English ledgers, shared builds and Git.
 Same ten-minute heartbeat; a later stop overrides continuation.
+
+## C286 integration and next exact dependencies
+
+C396--C400 are the frozen five-module integration: actual derivative
+Cauchy, separate collision continuity, actual measurable derivative limit,
+SAME-q genuine differentiability, and the reverse fixed-point equation.
+Seven import-only substitutions; root owns production and shared gates.
+
+Exclusive ignored ownership after this freeze:
+- Velocity worker: ScratchC401MildGaussianBolNormBound.lean. Derive one
+  uniform finite ordinary Bol bound for a specified actual mild density
+  from its initial norm, using genuine vacuum comparison, positive lattice
+  weights, scalar Volterra and exact scale removal. No new Gaussian
+  reserve or evolving unweighted-norm finiteness premise.
+- Interval worker: ScratchC402PhysicalGaussianClassicalSolution.lean.
+  Retain every C399 q/D field and append both actual C400 solution records,
+  deriving base Gaussian and initial finiteness on the SAME selected T.
+- Root: shared integration/builds/registries/English ledgers/Git.
+- Independent reviewer: bounded full-source and stable-index audits.
+
+C401/C402 are outside C286, regardless of independent compilation timing.
+Protected Fable sources and current external handoff remain unchanged.
+A later user pause overrides the existing ten-minute heartbeat.
