@@ -958,3 +958,29 @@ ONE weight reserve. A future limit still needs an actual finite ordinary
 Bol norm and mild identity before C278 uniqueness can identify it with q.
 No C1 strengthening of the original initial predicate is permitted.
 Full (A.5), literal covering scope and Theorem-1 convergence stay open.
+
+## C280: an actual differentiable positive step is not an invariant iteration
+
+The literal scalar derivative and four-term stability comparison are now
+proved with genuine integrability before parameter differentiation or
+subtraction. The exact s-to-t frequency tail is retained, not replaced by
+a different coefficient. Separate physical gain/frequency derivatives and
+measurable parameter integrals instantiate the scalar theorem.
+
+The constructed step uses FINAL physical point z, initial point
+freeTransport(-t)z and all coefficients at freeTransport(s-t)z. Positivity
+precedes ofReal packaging and its exact inverse. Actual mild solutions
+are proved fixed points. Under explicit genuine density derivatives and
+Gaussian bounds at admitted times, both representations have the same
+true spatial derivative. Joint measurability of the output is also proved.
+No derivative continuity or velocity continuity is needed.
+
+These results do not supply current q's missing everywhere derivatives.
+Nor do packaging finiteness or mere integral measurability establish the
+physical coefficient integrability needed by a solution. Next derive
+quantitative value and derivative bounds along ONE decreasing weight
+schedule, retaining the duration of the actual derivative tail. A new
+fixed reserve per iterate and an unsupported L1-times-L1 argument are
+invalid. Finite ordinary-Bol bounds need independent spatial control;
+Gaussian pointwise caps alone are insufficient. Coupled Cauchy estimates,
+the actual limit identity, identification with q and full (A.5) remain open.

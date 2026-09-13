@@ -52,6 +52,7 @@ import Boltzmann.Estimates.CollisionDensityDifferenceWeightedBound
 import Boltzmann.Estimates.CollisionDisplacementTail
 import Boltzmann.Estimates.CollisionGainFirstFactorLocalization
 import Boltzmann.Estimates.CollisionGainLossCharacteristicContinuity
+import Boltzmann.Estimates.CollisionGainLossParameterizedDerivative
 import Boltzmann.Estimates.CollisionGainSpatialDerivative
 import Boltzmann.Estimates.CollisionGaussianAE
 import Boltzmann.Estimates.CollisionIncrementGaussianIntegral
@@ -99,6 +100,8 @@ import Boltzmann.Estimates.FixedVelocitySpatialIncrementCollision
 import Boltzmann.Estimates.FreeTransportBolNorm
 import Boltzmann.Estimates.FreeTransportGaussianShell
 import Boltzmann.Estimates.FrozenGainLossFlow
+import Boltzmann.Estimates.FrozenGainLossSpatialDerivative
+import Boltzmann.Estimates.FrozenGainLossStability
 import Boltzmann.Estimates.GaussianCollisionMajorant
 import Boltzmann.Estimates.GaussianCollisionMajorantIntegrable
 import Boltzmann.Estimates.GaussianCollisionMoment
@@ -167,6 +170,9 @@ import Boltzmann.Estimates.PairFactorization
 import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
 import Boltzmann.Estimates.ParameterizedEssSup
 import Boltzmann.Estimates.ParameterizedSpatialDerivative
+import Boltzmann.Estimates.PhysicalFrozenGainLossMeasurable
+import Boltzmann.Estimates.PhysicalFrozenGainLossSpatialDerivative
+import Boltzmann.Estimates.PhysicalFrozenGainLossStep
 import Boltzmann.Estimates.PointwiseCandidateDuhamel
 import Boltzmann.Estimates.PointwiseCollisionSpatialLipschitz
 import Boltzmann.Estimates.PositiveTimeCommonContextFamily
