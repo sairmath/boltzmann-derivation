@@ -1185,6 +1185,7 @@ import Boltzmann.Molecule.Cutting.Down
 import Boltzmann.Molecule.Cutting.Elementary
 import Boltzmann.Molecule.Cutting.FourCount
 import Boltzmann.Molecule.Cutting.Good
+import Boltzmann.Molecule.Cutting.Identity121
 import Boltzmann.Molecule.Cutting.Mono
 import Boltzmann.Molecule.Cutting.OvNotions
 import Boltzmann.Molecule.Cutting.OvOrder
@@ -1195,6 +1196,7 @@ import Boltzmann.Molecule.Cutting.SegmentCount
 import Boltzmann.Molecule.Cutting.SegmentLinear
 import Boltzmann.Molecule.Cutting.SegmentOrder
 import Boltzmann.Molecule.Cutting.SigmaCount
+import Boltzmann.Molecule.Cutting.SigmaStep
 import Boltzmann.Molecule.Cutting.Splitting
 import Boltzmann.Molecule.Cutting.Up
 import Boltzmann.Molecule.Definition320

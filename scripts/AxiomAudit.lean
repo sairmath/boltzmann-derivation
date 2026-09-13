@@ -9812,3 +9812,12 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.isCuttingSequence_of_noSplitting_of_noDeleting
 #print axioms Boltzmann.Molecule.RawIncidence.isCuttingSequence_nil
 #print axioms Boltzmann.Molecule.RawIncidence.IsCuttingSequence.sublist
+#print axioms Boltzmann.Molecule.RawIncidence.CountedRun
+#print axioms Boltzmann.Molecule.RawIncidence.sigmaCount_of_countedRun
+#print axioms Boltzmann.Molecule.RawIncidence.identity_twelve_one
+#print axioms Boltzmann.Molecule.RawIncidence.degreeThreeAtoms
+#print axioms Boltzmann.Molecule.RawIncidence.degreeSum_of_degree_three_or_four
+#print axioms Boltzmann.Molecule.RawIncidence.identity_twelve_one_initial
+#print axioms Boltzmann.Molecule.RawIncidence.exists_port_facing_of_ovAdjacentIn
+#print axioms Boltzmann.Molecule.RawIncidence.degreeIn_erase_of_ovAdjacentIn
+#print axioms Boltzmann.Molecule.RawIncidence.sigmaCount_upStep
