@@ -27,6 +27,7 @@ import Boltzmann.Estimates.AECollisionProductLocalization
 import Boltzmann.Estimates.AEPairedGaussian
 import Boltzmann.Estimates.AEWeightedCollisionFactors
 import Boltzmann.Estimates.AEWeightedCollisionTransport
+import Boltzmann.Estimates.ActualPositiveGainLossRepresentation
 import Boltzmann.Estimates.AllVelocityCollisionCongruence
 import Boltzmann.Estimates.AllVelocityPointwiseDuhamel
 import Boltzmann.Estimates.AllVelocityRepresentativeDuhamel
@@ -50,10 +51,13 @@ import Boltzmann.Estimates.CollisionCharacteristicContinuity
 import Boltzmann.Estimates.CollisionDensityDifferenceWeightedBound
 import Boltzmann.Estimates.CollisionDisplacementTail
 import Boltzmann.Estimates.CollisionGainFirstFactorLocalization
+import Boltzmann.Estimates.CollisionGainLossCharacteristicContinuity
+import Boltzmann.Estimates.CollisionGainSpatialDerivative
 import Boltzmann.Estimates.CollisionGaussianAE
 import Boltzmann.Estimates.CollisionIncrementGaussianIntegral
 import Boltzmann.Estimates.CollisionLocalizationCoefficient
 import Boltzmann.Estimates.CollisionLocalizationIntegral
+import Boltzmann.Estimates.CollisionLossFrequencySpatialDerivative
 import Boltzmann.Estimates.CollisionMassBound
 import Boltzmann.Estimates.CollisionProductLocalization
 import Boltzmann.Estimates.CollisionSpatialDerivative
@@ -94,6 +98,7 @@ import Boltzmann.Estimates.FixedVelocitySpatialEssentialLoss
 import Boltzmann.Estimates.FixedVelocitySpatialIncrementCollision
 import Boltzmann.Estimates.FreeTransportBolNorm
 import Boltzmann.Estimates.FreeTransportGaussianShell
+import Boltzmann.Estimates.FrozenGainLossFlow
 import Boltzmann.Estimates.GaussianCollisionMajorant
 import Boltzmann.Estimates.GaussianCollisionMajorantIntegrable
 import Boltzmann.Estimates.GaussianCollisionMoment

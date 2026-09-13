@@ -20357,3 +20357,147 @@ explicitly skipped, not reported as compiled. The separate AFTER-build
 strict umbrella compile passed with an empty log. Final verification-only
 documentation actualization, fresh English/link/whitespace checks and
 independent saved-blob review complete the local checkpoint; no push.
+
+## CYCLE 279: separate physical derivatives and exact positive gain-loss representation
+
+Date: 2026-09-12 PDT / 2026-09-13 UTC. Previous verified checkpoint:
+C278 at 649ef6d734fdb6d1b71b36c3e9d790dfc32f7ad4. The same ten-minute
+heartbeat remains ACTIVE under user resumption; no duplicate automation.
+A later stop overrides autonomous work. No push, usage reset or purchase.
+The durable goal record still reports usageLimited; this cycle records
+actual executed proof work, not an assertion of uninterrupted execution.
+
+Locked source: arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189 reread, with page 188 visually checked. PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The source targets are the actual gain/loss equation (1.13), the exact
+characteristic formula (A.6), and the spatial differentiation discussion
+after (A.10). The attenuation expression is an explicitly proved
+re-expression of that physical equation, not a paper definition change.
+
+Five frozen modules, 834 lines / 44718 bytes / 14 imports, add exactly
+20 public declarations: 3 definitions and 17 theorems. Nine private
+helpers are excluded from the public registries. Promotion changes only
+three import lines in C361/C362; C358/C359/C360 are byte-identical.
+
+| Production file | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/CollisionGainSpatialDerivative.lean | 197 | 11190 | 3 | 4 | 2 | 26f04c81598e44beedfbac42cb5d381e24e4dad3a5f3ff4cd25a4a08e02fb81a |
+| Boltzmann/Estimates/CollisionLossFrequencySpatialDerivative.lean | 178 | 9972 | 3 | 5 | 2 | d1ed457dcb8013473e2e848ee904916de44540f9f95011f32fc470345a5bf5d0 |
+| Boltzmann/Estimates/FrozenGainLossFlow.lean | 184 | 8636 | 2 | 8 | 4 | 48bcb23dab958291bfdb2bfc616c236fb1c5eede97b583811bbe80a200fb5a83 |
+| Boltzmann/Estimates/CollisionGainLossCharacteristicContinuity.lean | 161 | 8920 | 3 | 1 | 1 | 1e694f0ee582449bdec4b6ad213c1ee17882035bcdd0fa3f08b5f8bd0c15cc5e |
+| Boltzmann/Estimates/ActualPositiveGainLossRepresentation.lean | 114 | 6000 | 3 | 2 | 0 | 2b1800a48b4f89f24bad555f1f8a41506383b83622a8891921e54beac34a57b6 |
+
+Scratch freezes: C358/C359/C360 have the same hashes as production.
+C361: 9496873da46039349a0676fc01cce3bf2bb75a80dfec56dee1c4a892d9eea9f7.
+C362: c887465fd171746ed8ac5e4b9911fc4fcfd37154874a611e45151fb16669f345.
+
+Public declarations in Boltzmann/Estimates/CollisionGainSpatialDerivative.lean:
+
+- Boltzmann.Estimates.collisionGainSpatialDerivativeIntegrand
+- Boltzmann.Estimates.hasFDerivAt_collisionGainRealIntegrand
+- Boltzmann.Estimates.norm_collisionGainSpatialDerivativeIntegrand_le_gaussian
+- Boltzmann.Estimates.hasFDerivAt_collisionGain_of_gaussian_spatial_derivative
+
+Public declarations in Boltzmann/Estimates/CollisionLossFrequencySpatialDerivative.lean:
+
+- Boltzmann.Estimates.collisionLossFrequencySpatialDerivativeIntegrand
+- Boltzmann.Estimates.norm_collisionLossFrequencySpatialDerivativeIntegrand_le_gaussian
+- Boltzmann.Estimates.integrable_collisionLossFrequencyRealIntegrand
+- Boltzmann.Estimates.collisionLossFrequency_toReal_eq_integral_prod
+- Boltzmann.Estimates.hasFDerivAt_collisionLossFrequency_of_gaussian_spatial_derivative
+
+Public declarations in Boltzmann/Estimates/FrozenGainLossFlow.lean:
+
+- Boltzmann.Kinetic.frozenGainLossFlow
+- Boltzmann.Kinetic.frozenGainLossFlow_intervalIntegrable
+- Boltzmann.Kinetic.frozenGainLossFlow_eq_integratingFactor
+- Boltzmann.Kinetic.frozenGainLossFlow_zero
+- Boltzmann.Kinetic.frozenGainLossFlow_nonneg
+- Boltzmann.Kinetic.frozenGainLossFlow_hasDerivWithinAt
+- Boltzmann.Kinetic.frozenGainLossFlow_continuousOn
+- Boltzmann.Kinetic.eq_frozenGainLossFlow_of_hasDerivWithinAt
+
+Public declarations in Boltzmann/Estimates/CollisionGainLossCharacteristicContinuity.lean:
+
+- Boltzmann.Kinetic.continuousOn_collisionGain_and_lossFrequency_of_pointwise_gaussian
+
+Public declarations in Boltzmann/Estimates/ActualPositiveGainLossRepresentation.lean:
+
+- Boltzmann.Kinetic.IntervalMildBoltzmannSolution.eq_frozenGainLossFlow_of_pointwise_gaussian
+- Boltzmann.Kinetic.IntervalMildBoltzmannSolution.nonneg_and_ofReal_frozenGainLossFlow_eq_of_pointwise_gaussian
+
+Actual proof advance:
+
+- C358 differentiates physical gain independently of signed Q. The true
+  two-term CLM product rule has the exact 2*A*B incoming Gaussian
+  envelope. Actual value and derivative integrabilities precede the
+  physical real-integral identity and differentiation under the integral.
+- C359 treats the loss frequency independently and linearly, with its
+  B-times-kernel-Gaussian derivative envelope. Its generic real product
+  identity and integrability require only measurable density and the
+  frequency's OWN finite extended integral, not derivative/Gaussian
+  premises or division by the incoming density. Genuine derivative-field
+  joint measurability is derived in both static derivative theorems.
+- C360 defines the literal attenuation from each gain time s to target
+  t and proves the exact integrating-factor bridge, time integrability,
+  positivity, initial identity, closed-interval ODE and uniqueness.
+  This is a generic scalar result with explicit coefficient continuity;
+  it is not an added regularity field of the paper solution predicate.
+- C361 DERIVES the actual separate gain/frequency finiteness and
+  characteristic continuity from the same density's existing Gaussian,
+  measurable, spatial-Lipschitz and characteristic-continuity fields.
+  Independent Gaussian domination precedes DCT; all velocities are
+  fixed separately, so no velocity continuity is imposed.
+- C362 proves the exact positive attenuation identity for the SAME
+  specified actual mild solution and initial datum. The genuine
+  characteristic derivative comes from the same-density mild/classical
+  bridge. Actual incoming finiteness precedes loss factorization and
+  real conversion; actual target finiteness precedes the inverse ofReal
+  bridge. Nonnegativity is not silent clipping of a signed iterate.
+
+Every full sphere, partner-velocity measure, physical certificate and
+closed-time endpoint, including T=0, is preserved. No termwise claim
+is inferred from a signed aggregate identity. No derivative continuity
+or velocity continuity is added. The original beta and initial predicate
+are unchanged; the original finite-class uniqueness and explicit literal
+unit-cover boundary from C278 remain unchanged.
+
+Exact remaining obstruction:
+The static gain/frequency derivatives still require EXPLICIT genuine
+everywhere density derivatives and Gaussian derivative bounds. Those
+premises have NOT been proved for the existing q. The positive scalar
+flow and actual-solution identity do not construct differentiable
+iterates, invariant bounds or a derivative limit. A next generic step
+must differentiate the literal parameterized attenuation formula from
+genuine spatial coefficient derivatives and true time-integrable
+value/derivative envelopes, without derivative continuity.
+
+Then prove value/derivative invariants and coupled Cauchy estimates
+along ONE decreasing weight schedule, not a fresh fixed reserve at
+every iteration. A Gaussian cap alone does not supply a finite ordinary
+Bol norm on infinite spatial volume. Derive the actual limit mild identity
+and finite comparison class BEFORE C278 uniqueness identifies the limit
+with q, and supply the genuine time-restart bridge. Totalized-gradient
+norm finiteness and Rademacher still do not imply everywhere HasGradientAt.
+General source solution-class equivalence, full physical contexts,
+weighted (5.88), Propositions 3.25, 7.2 and 6.1--6.3, quantitative rates,
+full classical (A.5) and Theorem-1 convergence remain open. Literal unit
+covering is explicit and holds iff d<=4. Protected Fable work is preserved.
+
+Verification:
+All five frozen scratch modules passed strict compilation at default
+resource limits with trust zero, warnings as errors and autoImplicit
+false. All twenty public scratch declarations passed their axiom audits,
+and complete independent frozen-source semantic reviews passed. All five
+promoted production modules passed fresh strict compilation with empty
+logs. Fresh stable-index scripts/verify.sh passed all ten checks: 9946
+build jobs, 1290 modules, 1291 trust-audited Lean files, 2721 internal
+import edges, 8710 public axiom-audited declarations and 10863 blueprint
+declarations. Only Classical.choice, Quot.sound and propext occurred.
+English documentation passed for 18 files and documentation links passed
+for 40 files and 11 local links. The absent Examples target was explicitly
+skipped, not reported as compiled. The separate AFTER-build strict
+umbrella compile passed with an empty log. Final verification-only
+documentation actualization, fresh English/link/whitespace checks and
+independent saved-blob review complete the local checkpoint; no push.

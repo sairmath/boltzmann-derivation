@@ -1018,3 +1018,30 @@ space without continuity, or direct summable increments, may be suitable;
 a C1 space, phase-continuous function space or AE quotient would add
 unsupported restrictions or lose the required pointwise carrier.
 This audit made no construction, convergence or differentiability claim.
+
+## C279 division and exact next frontier
+
+Root integrated five frozen modules C358--C362: separate physical gain
+and frequency derivatives; literal positive scalar gain-loss flow;
+derived actual characteristic coefficient continuity; and the SAME
+actual mild density's exact positive attenuation/ofReal representation.
+Twenty public declarations are explicitly registered. The static true
+spatial derivative premises remain explicit and unproved for current q.
+No iteration, limit or everywhere-gradient completion is claimed.
+
+The next bounded scratch route is generic spatial differentiation of
+the literal parameterized flow: genuine coefficient derivatives and
+joint measurability, integrable time envelopes, and a proved exact
+integral derivative formula without derivative continuity. Any generic
+coefficient assumptions must remain explicit until actually instantiated.
+Then prove invariant value/derivative bounds and coupled Cauchy estimates
+with ONE decreasing weight schedule, actual limit mild identity and
+finite ordinary density norm, followed by C278 identification and a true
+time-restart argument. A pointwise Gaussian cap alone cannot prove a
+finite ordinary norm on infinite spatial volume. Merely differentiable
+initial data cannot be silently strengthened to C1.
+
+Root owns production, registries, ledgers, shared verification and local
+Git. Workers stay in assigned disjoint ignored scratch and own objects.
+Protected Fable work is preserved. The SAME existing ten-minute heartbeat
+remains ACTIVE; a later stop overrides it, with no duplicate automation.
