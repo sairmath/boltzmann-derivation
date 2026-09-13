@@ -1172,6 +1172,13 @@ import Boltzmann.Molecule.ComponentRestrictionWellFormed
 import Boltzmann.Molecule.Connections
 import Boltzmann.Molecule.Core
 import Boltzmann.Molecule.CumulantFormula
+import Boltzmann.Molecule.Cutting.Cut
+import Boltzmann.Molecule.Cutting.CutEffect
+import Boltzmann.Molecule.Cutting.CutRegular
+import Boltzmann.Molecule.Cutting.Degree
+import Boltzmann.Molecule.Cutting.OvNotions
+import Boltzmann.Molecule.Cutting.Regular
+import Boltzmann.Molecule.Cutting.SegmentOrder
 import Boltzmann.Molecule.Definition320
 import Boltzmann.Molecule.Definition320AtomFreeClusterPremiseFreeObstruction
 import Boltzmann.Molecule.Definition320AtomFreeFixedRootFiberObstruction
