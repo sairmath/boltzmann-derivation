@@ -5,64 +5,55 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier (2026-09-12)
+## Current operational frontier (2026-09-13)
 
-USER RESUMED after the account switch on 2026-09-12. The SAME existing
-ten-minute heartbeat remains ACTIVE; a later stop overrides it.
-Current integration: CYCLE 283, following verified C282 at 1df7e3d.
+USER RESUMED after the account switch. The SAME existing ten-minute
+heartbeat remains ACTIVE; a later stop overrides it. Current integration:
+CYCLE 284, following verified C283 at e5aa48d (2026-09-13 PDT).
 No duplicate automation, push, usage reset or purchase is authorized.
 The durable goal remains usageLimited; report actual executed work only.
 
-C283 integrates C380--C384: one numerical common-time selector; genuine
-ALL-iterate spatial derivative invariance; actual density geometric
-differences and pointwise Cauchy; separate collision derivative-integral
-differences; and an ACTUAL jointly measurable finite Gaussian density limit.
-Six public theorems, no definitions; exact source freeze below.
+C284 integrates C385--C388: the actual limit's uniform weighted geometric
+error; exact scalar/vector retained-tail derivative-formula comparison;
+finite quadratic/cubic time-moment estimates; and the ACTUAL physical
+fixed-point identity for the SAME density and pre-data horizon.
+Seven public theorems, no definitions; exact source freeze below.
 
-Each relevant T is chosen BEFORE all initial data and indices; the same
-linear Gaussian schedule is preserved. The true derivative induction uses
-the previous iterate's proved differentiability before constructing its
-measurable canonical derivative field. It assumes no outside-time
-differentiability, derivative continuity or velocity regularity.
+The common-horizon rate explicitly restricts the separately selected
+C382/C384 horizons and masks the same density outside their minimum.
+Every-point finiteness, joint measurability, exact initial data, the
+same Gaussian cap and actual iterate convergence are preserved.
+C388 passes no limit through any integral: actual C378 stability and
+the proved geometric rate force the literal fixed-point error to zero.
 
-The density limit is ONE actual witness: jointly measurable, everywhere
-finite, zero outside its admitted interval, with exact initial data and
-the same Gaussian cap. Actual real iterates converge at EVERY admitted
-time and phase point. Measurability of the selected limit is proved by
-genuine pointwise convergence, not assumed for arbitrary choice.
-Separate existence theorems may choose different horizons; take a common
-subinterval rather than equating their witnesses by naming convention.
+The fixed point is NOT yet a mild/classical solution theorem. Derivative
+convergence and genuine differentiability of the limit remain OPEN.
+C283 all-iterate derivative bounds are not derivative convergence.
+C386 keeps the exact Q0 and Q3 terms, with genuine individual L1 before
+subtraction, but the physical coefficient instantiation is still separate.
+A Gaussian cap alone gives no spatial integrability on infinite volume.
 
-Derivative convergence and true derivative of this limit remain OPEN.
-The limit is not yet proved a physical fixed point, a mild/classical
-solution, finite in ordinary Bol norm, normalized, or equal to original q.
-Uniform Gaussian derivative bounds are not derivative convergence.
-A Gaussian density cap is not spatial integrability on infinite volume.
+NEXT-cycle ignored ownership, outside the C284 production freeze:
+- Interval worker C389: every-characteristic continuity of the same q.
+- Velocity worker C390: actual physical derivative-step difference,
+  deriving actual coefficient L1 and both derivative representatives.
+- Root: integration and mean-value limit spatial-control bridge.
+- Independent reviewer: read-only full-source and saved-index audits.
+Inspect frozen-source receipts before future promotion.
 
-NEXT-cycle ignored ownership, outside the C283 production freeze:
-- C385 interval worker: exact weighted error to the actual density limit.
-- C386 velocity worker: literal derivative-formula stability with true L1;
-  physical coefficient instantiation remains a separate consumer.
-- C387 root: finite retained quadratic/cubic time-kernel bounds.
-- C388 interval worker after C385: actual physical limit fixed point.
-Inspect receipts and frozen-source reviews before future promotion.
-
-The original q still has mass, ordinary density norm, spatial continuity,
-physical Duhamel/certificates, characteristic classicality, measurable
-AE-gradient field, small-shift control and finite TOTALIZED-gradient norm.
-Those do not prove its everywhere derivative. Before C278 identification,
-the NEW limit needs the actual mild identity and finite comparison class.
-C278 original-input uniqueness remains in the admitted interval-classical
-framework: original solutions EACH-time/EVERY-fixed-velocity spatial-AE;
-specified continuous representatives EVERYWHERE. Original exceptional
-values and general source equivalence are not thereby identified.
+The earlier admitted solution still has mass, ordinary density norm,
+spatial continuity, physical Duhamel/certificates, characteristic
+classicality, measurable AE-gradient field, small-shift control and finite
+TOTALIZED-gradient norm, not everywhere genuine differentiability.
+The new limit needs the actual mild identity and finite comparison class
+BEFORE C278 identification. Separate witnesses are never equated by name.
 
 Full (A.5), source solution/gradient equivalence, external-flow existence,
 physical contexts, weighted (5.88), main estimates, full-horizon restart
-and Theorem 1 remain open. Existing literal covering is explicit, iff d<=4.
-Protected Fable sources and its previously externally changed ignored
-handoff are not modified here. Root owns shared integration and Git.
-The C283 block below records exact verification status; no push.
+and Theorem 1 remain open. Literal unit covering is explicit, iff d<=4.
+Protected Fable sources and its previously externally changed handoff
+are preserved. Root owns shared integration and Git. No push.
+The C284 block below records the exact verification status.
 
 ### Historical operational snapshots (superseded by the current frontier)
 
@@ -12212,6 +12203,163 @@ stable-index scripts/verify.sh passed all ten checks: 9967 build jobs,
 Only Classical.choice, Quot.sound and propext occurred. English
 documentation passed for 18 files and documentation links passed for
 62 files and 11 local links. The absent Examples target was explicitly
+skipped, not reported as compiled. Separate strict umbrella compilation
+started AFTER the successful build and passed with an empty log.
+Only the four Verification suffixes are actualized after these gates;
+fresh English/link/whitespace checks and independent final saved-blob
+review are required before the local checkpoint. No push.
+
+## CYCLE 284: actual Gaussian limit rate and physical fixed point
+
+Date: 2026-09-13 PDT / UTC. Previous verified checkpoint: C283 at
+e5aa48dfca6cba2657190ad6e8876a27ac8d3775. The SAME ten-minute heartbeat
+remains ACTIVE; a later stop overrides it. No duplicate task, push, usage
+reset or purchase. The durable goal reports usageLimited; only actual
+executed work is reported, not uninterrupted work during gaps.
+
+Locked source: arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189 reread, with page 188 visually checked. PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The equation (1.13), full unnormalized collision sphere, single decreasing
+Gaussian schedule after (A.7), and spatial-gradient scope after (A.10)
+are retained. These are implementation dependency-removal theorems,
+not new paper definitions or a proof of the unrestricted main theorem.
+
+Four modules, 666 lines / 34659 bytes / four imports, add exactly SEVEN
+public theorems and no definitions; three private helpers are excluded
+from both registries. Exactly TWO import lines change in promotion:
+C385 imports production C384 and C388 imports production C385. All other
+source bytes are unchanged; C386/C387 are byte-identical.
+
+| Production file | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/PhysicalGaussianLimitRate.lean | 131 | 6267 | 1 | 2 | 0 | 237ce583321825dffb8e79e38574c38cabf7041ed784e42917f0c0bceeadf9b3 |
+| Boltzmann/Estimates/FrozenGainLossDerivativeStability.lean | 268 | 14836 | 1 | 1 | 3 | fe5058678860d9ddbb10b9a3dcd16557196e27ded2f8375b25b92175a7c4300b |
+| Boltzmann/Estimates/GaussianCubicTimeIntegral.lean | 120 | 5290 | 1 | 3 | 0 | 272447f1b59f9e877de5409c8f59379188aeb6089e18aa26b19adbc881f4e983 |
+| Boltzmann/Estimates/PhysicalGaussianLimitFixedPoint.lean | 147 | 8266 | 1 | 1 | 0 | 47fd908fd49b1a4f7fa97726d86197876acb4b8379722c49391b14a032af16b4 |
+
+Scratch C385: a8a762f4d51c43e758d04df1d7b456208f232e8cc1ece754841b3fae9138306b.
+Scratch C388: 945bfc16383648ce6e227249a55c46777ee9b1422631aa01d7166e29c50123f0.
+Other scratch hashes equal their production hashes above.
+
+Public declarations in Boltzmann/Estimates/PhysicalGaussianLimitRate.lean:
+
+- Boltzmann.Kinetic.weighted_abs_sub_le_geometric_tail_of_tendsto
+- Boltzmann.Kinetic.exists_pos_physicalFrozenGainLossIterate_measurable_gaussian_limit_rate
+
+Public declarations in Boltzmann/Estimates/FrozenGainLossDerivativeStability.lean:
+
+- Boltzmann.Kinetic.weighted_frozenGainLossDerivativeFormula_sub_le
+
+Public declarations in Boltzmann/Estimates/GaussianCubicTimeIntegral.lean:
+
+- Boltzmann.Kinetic.intervalIntegrable_cubicGaussian_collisionMoment_time
+- Boltzmann.Kinetic.sq_timeGaussian_sq_collisionMoment_le
+- Boltzmann.Kinetic.integral_sq_timeGaussian_cube_collisionMoment_le
+
+Public declarations in Boltzmann/Estimates/PhysicalGaussianLimitFixedPoint.lean:
+
+- Boltzmann.Kinetic.exists_pos_physicalFrozenGainLossIterate_measurable_gaussian_fixedPoint
+
+Actual proved dependency removal:
+
+- C385 proves the weighted geometric tail error for a specified genuinely
+  convergent real sequence by applying the actual geometric-distance
+  theorem to W*u. The generic criterion keeps W>=0 and rho<1; the
+  physical consumer also keeps 0<rho. The actual physical density limit
+  and consecutive-error horizons are independently chosen. Their minimum
+  is selected BEFORE every initial datum and index, and the same selected
+  density is explicitly zero-masked outside that smaller interval.
+  Joint measurability, every-point finiteness, exact initial density,
+  the SAME Gaussian cap, actual every-point convergence and all iterate
+  value invariants are retained. At every admitted point and every n,
+  exp((beta0-c*t)*|v|^2)*|iterate_n.real-q.real|<=2*A*rho^n/(1-rho).
+  No desired error or equality of existential selectors is assumed.
+- C386 proves the exact scalar/vector difference of the two literal
+  same-initial spatial derivative formulas. All eight coefficient time
+  L1 facts are explicit. Their attenuation and vector-tail primitives
+  are continuous, giving BOTH outer derivative integrabilities before
+  integral subtraction. The exact tail durations survive polarization.
+  For literal I=t*psi(0)*K, F=integral psi*K,
+  P=integral (t-s)*psi*K^2, Q0=t^2*psi(0)*K^2 and
+  Q3=integral (t-s)^2*psi*K^3, the bound is
+  Gamma*(A0*I+2*A*F+A^2*P)
+  +Delta*(B0*I+A0*B*Q0+2*B*F+4*A*B*P+A^2*B*Q3).
+  This is a genuine comparison implication, not the physical coefficient
+  instantiation. That separate consumer must derive actual time L1,
+  derivative representatives and all collision coefficient bounds.
+- C387 proves genuine continuity and time integrability of the literal
+  cubic retained-tail integrand before comparison. Write
+  H=(collisionLocalizationMass(b/2,d)).toReal, m=1+2/b,
+  J=integral positiveCollisionKernel*exp(-b*|partnerVelocity|^2)
+  with partner volume and the FULL sphere. For b,c>0 and t>=0,
+  t^2*exp(-c*t*|v|^2)*J^2<=H^2*(2*t/c+2*m^2*t^2).
+  The literal cubic time integral is bounded by
+  t*(4*H^2/c+2*H^2*m^2*t)*H*(sqrt(t)/sqrt(c/2)+m*t).
+  Splitting only the time Gaussian into two halves yields a product
+  of the retained square and linear moments. Both duration factors
+  and t=0 remain; no inverse-time pole or repeated density reserve
+  is introduced. The b/2 partner mass remains the existing base moment.
+- C388 retains the ENTIRE SAME C385 density and pre-data horizon tuple,
+  including its proved rate, and appends the ACTUAL physical fixed-point
+  identity at EVERY admitted time and phase point:
+  physicalFrozenGainLossStep initial q t z = q t z.
+  Inverting the strictly positive weight gives the input difference bound
+  for actual C378 stability with Delta_n=2*A*rho^n/(1-rho).
+  Actual step(iterate_n)=iterate_(n+1) is literal. The weighted triangle
+  bounds the fixed-point error by Delta_n*Theta(t)+Delta_(n+1).
+  Genuine geometric convergence forces this error to zero; positivity
+  of the weight and finiteness of BOTH ENN values precede exact equality.
+  No limit is interchanged with a collision/time integral and no desired
+  fixed-point identity is assumed.
+
+Current exact boundary:
+The ACTUAL density limit, weighted error and physical fixed point are
+NOW proved. This is not yet a mild/classical Boltzmann solution theorem.
+The C283 genuine all-iterate derivative bounds still do not prove
+derivative convergence or a genuine derivative of the limit. C386 is
+scalar/vector; its actual physical instantiation remains separate.
+
+The newly constructed q and the earlier admitted solution are distinct
+witnesses until an exact comparison bridge is proved. The new limit
+still needs the actual mild identity and finite ordinary-Bol comparison
+class before C278 uniqueness can identify them. A pointwise Gaussian
+cap does NOT provide spatial integrability on infinite volume.
+The original solution retains its mass, ordinary density norm, spatial
+continuity, physical Duhamel/certificates, small-shift control and finite
+TOTALIZED-gradient norm, not an everywhere genuine derivative.
+
+NEXT-cycle ignored work is outside this four-module freeze: C389
+every-characteristic continuity of the SAME physical fixed point; C390
+actual physical derivative-step difference; and a genuine mean-value
+passage from proved iterate derivatives to spatial control of their
+specified limit. Inspect actual frozen receipts before promotion.
+Full-horizon restart, general source solution/gradient equivalence,
+external-flow existence, physical contexts, weighted (5.88),
+Propositions 3.25, 7.2 and 6.1--6.3, quantitative rates, full classical
+(A.5) and Theorem-1 convergence remain open. Existing literal unit
+covering remains explicit, iff d<=4; it is not a new restriction in
+these Gaussian iteration lemmas. No paper target is weakened.
+
+The three protected Fable Lean hashes and locked PDF are unchanged.
+The previously externally changed ignored Fable handoff remains at
+c6341bfed87606de84632d493a27fd615750884464abc02d03dc6ed05e4286d8.
+This integration does not modify it. Root alone owns production,
+registries, English ledgers, shared builds and Git; workers own scratch.
+
+Verification:
+All four frozen scratch modules passed strict compilation at default
+resource limits with trust zero, warnings as errors and autoImplicit
+false. All seven public declarations passed strict axiom audits using only
+Classical.choice, Quot.sound and propext. Root and independent complete
+frozen-source semantic reviews passed. All four promoted production modules
+passed fresh strict compilation with empty logs in dependency order.
+Fresh stable-index scripts/verify.sh passed all ten checks: 9971 build
+jobs, 1315 modules, 1316 trust-audited Lean files, 2768 internal import
+edges, 8767 public axiom-audited declarations and 10920 blueprint
+declarations. Only Classical.choice, Quot.sound and propext occurred.
+English documentation passed for 18 files and documentation links passed
+for 65 files and 11 local links. The absent Examples target was explicitly
 skipped, not reported as compiled. Separate strict umbrella compilation
 started AFTER the successful build and passed with an empty log.
 Only the four Verification suffixes are actualized after these gates;

@@ -99,6 +99,7 @@ import Boltzmann.Estimates.FixedVelocitySpatialEssentialLoss
 import Boltzmann.Estimates.FixedVelocitySpatialIncrementCollision
 import Boltzmann.Estimates.FreeTransportBolNorm
 import Boltzmann.Estimates.FreeTransportGaussianShell
+import Boltzmann.Estimates.FrozenGainLossDerivativeStability
 import Boltzmann.Estimates.FrozenGainLossFlow
 import Boltzmann.Estimates.FrozenGainLossSpatialDerivative
 import Boltzmann.Estimates.FrozenGainLossStability
@@ -107,6 +108,7 @@ import Boltzmann.Estimates.GaussianCollisionMajorant
 import Boltzmann.Estimates.GaussianCollisionMajorantIntegrable
 import Boltzmann.Estimates.GaussianCollisionMoment
 import Boltzmann.Estimates.GaussianCollisionTimeIntegral
+import Boltzmann.Estimates.GaussianCubicTimeIntegral
 import Boltzmann.Estimates.GaussianGainReserve
 import Boltzmann.Estimates.InitialAllVelocityIncrement
 import Boltzmann.Estimates.InitialLocalIncrementNorm
@@ -186,6 +188,8 @@ import Boltzmann.Estimates.PhysicalGaussianDensityLimit
 import Boltzmann.Estimates.PhysicalGaussianDerivativeIterates
 import Boltzmann.Estimates.PhysicalGaussianInvariantTime
 import Boltzmann.Estimates.PhysicalGaussianIterateCauchy
+import Boltzmann.Estimates.PhysicalGaussianLimitFixedPoint
+import Boltzmann.Estimates.PhysicalGaussianLimitRate
 import Boltzmann.Estimates.PhysicalGaussianValueInvariant
 import Boltzmann.Estimates.PointwiseCandidateDuhamel
 import Boltzmann.Estimates.PointwiseCollisionSpatialLipschitz
