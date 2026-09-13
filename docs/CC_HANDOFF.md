@@ -6,49 +6,45 @@ in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
 ## Current operational frontier (2026-09-13)
-Current integration is C297, following verified C296 at 26df357.
-The latest verification suffix below records actual completed gates.
+Current integration is C298, following verified C297 at 5f23c8a.
+The latest Verification suffix below records actual completed gates.
 Existing ten-minute heartbeat unchanged; later pause overrides.
-The durable goal remains usageLimited; no duplicate automation, reset or push.
+The durable goal remains usageLimited; no duplicate automation or reset.
 
-All eight delivered Fable proof modules are now represented in production:
-three from C242 and five in this C297 integration. The latter add the
-original-layer component converse, Definition-7.1 counts and invariance,
-finite size/rho fiber reduction and natural-cap logarithmic bounds.
-The complete new public census is 78, including three helpers omitted
-from Fable's earlier audit. Original scratch deliveries are preserved.
+Literal initial T1 now fixes the SAME actual initial-link factor and
+converts the full unshifted line product to ofBoundary Q at explicit
+lowest layer one. Both forward and inverse-input identities are proved;
+arbitrary admissible boundary records are not identified. T1 need not
+fix all roots. The final T2 fixed-root integral and separate integrability
+iff were already proved in C296 and must not be conflated with T1.
 
-A critical scope boundary remains: floor-then-power natural caps are not
-the paper's real recurrence. The unproved candidate is now explicitly named
-NaturalCapUniformCounting, preserving its stronger quantifiers; it is not
-the literal Proposition 7.2. Genuine graph/forest encoding, layer matching,
-and source-real-scale/constant assembly remain Fable's next tasks.
-Read the latest C297 assignment in PARALLEL_WORK_SPLIT; do not reprove
-already integrated B1--B2.4c infrastructure or infer legacy/corrected F
-equivalence. The newly updated external handoff remains owner-controlled.
+The actual admissible closed-history spaces now have an exact
+finite-coordinate equivalence, literal inverse coherence and a restriction
+bridge for genuine conjugate full trajectories. Target admissibility is
+derived. This is not closed-history reduction locality, outgoing-germ
+independence, selected-oracle equality or an external-flow existence proof.
 
-C296 proved the literal final T2 fixed-root nonroot integral invariance
-and separate integrability iff, plus full positive/zero-layer prescribed
-reduction covariance at the SAME variable terminal under actual all-time
-trajectory conjugacy. These do not establish supported flow composition,
-closed-history locality or equality of a selected oracle.
+C445 owns the next ignored initial-T1 root/nonroot measure and fiber
+covariance proof, including the transformed root and actual Q consumer.
+C446 audits the earliest missing supported-lifespan/flow-composition
+lemma. Neither is part of the two-module C298 freeze.
+Supported (5.92)--(5.94), global input/measure decomposition and weighted
+source-class/multiplicity (5.88) remain open. C295's genuine gate,
+all-input uniqueness, stored-chart and convergence inputs are retained.
 
-C295's governing-to-integral implication still requires actual gate
-compatibility on corresponding admissible histories, all-input
-well-definedness at the SAME target gate, compatible stored charts
-and source convergence. No AE-to-pointwise upgrade is available.
+All eight delivered Fable modules are already integrated at C242/C297.
+Its C297 assignment in PARALLEL_WORK_SPLIT remains current: genuine
+graph/forest encoding, matching multiplicity, and paper-real-scale/
+constant assembly. NaturalCapUniformCounting is an unproved auxiliary
+candidate, not Proposition 7.2; no legacy/corrected F equivalence is assumed.
+Preserve its original sources and owner-controlled current handoff.
 
-Ignored C443 initial T1 and C444 actual admissible-history equivalence
-have their own strict/audit receipts and reviews; they are NOT included
-in C297. Codex retains supported lifespan/composition (5.92)--(5.94),
-global input/measure decomposition and weighted (5.88). Physical
-Proposition 3.25, 7.2, estimates 6.1--6.3, rates and Theorem 1 remain open.
-General solution/gradient/A.5 equivalence, external-flow existence and
-the literal-cover/all-dimensional boundary remain explicit.
-
-Root owns shared integration, verification, registries, documents and Git.
-Workers use unique ignored proofs/objects and production imports only.
-Writing assignments does not start or contact Fable's external session.
+Physical Proposition 3.25, 7.2, estimates 6.1--6.3, rates and Theorem 1
+remain open. The general solution/gradient/A.5, external-flow and
+literal-cover/all-dimensional boundaries remain explicit.
+Root owns production, shared builds, registries, English docs and Git.
+Workers use unique ignored sources/objects and production imports only.
+No push or automatic start of an external Fable session.
 
 ### Historical operational snapshots (superseded by the current frontier)
 
@@ -14262,5 +14258,147 @@ All local verification checks passed.
 Full verification log SHA256:
 7fc2557422dd68a19a174fb67b95a9ffca086be527101f8ec1623028254057cf.
 Independent staged-14-blob preflight passed. Only these four Verification
+suffixes are updated after gates; final saved-blob QA is required before
+the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 298: literal initial-input shear and actual admissible-history equivalence (2026-09-13)
+
+Base: verified C297 at 5f23c8a7739f064cfb2292cfc5ddd7b47076acc0.
+Fresh entry inspection found a clean index/worktree, no active shared build,
+and unchanged C443/C444 sources and direct production dependencies.
+This resumes the reviewed queue rather than reproving a completed result.
+The existing goal remains usageLimited; this entry records actual work,
+not an invented continuous run or a completed formalization objective.
+
+### Source scope and closed dependencies
+
+Locked paper SHA256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Complete printed pages 28--34 and 57--59 were freshly read in text and
+visually inspected, including Figures 5--9 and 11 and Footnotes 6 and 9.
+The source map is Definitions 3.8, 3.15, 3.17, 3.22--3.23, equations
+(3.9), (3.13), (5.92)--(5.94), and the following explanation on page 59.
+
+C443 proves the literal initial T1 with REAL duration (startLayer-1)*tau.
+An exact cast theorem connects this to the existing nonnegative evaluation
+time on the positive-lowest-layer domain. Genuine link-start well-formedness
+fixes both actual unordered endpoints of every initial link. Thus its
+distance, threshold, full product and SAME supplied boundary convention
+are invariant under both forward and inverse T1, including equality cases.
+No separate linked-start premise or replacement link carrier is introduced.
+
+At explicit lowest layer one, the entire shifted density product and
+actual ofBoundary Q obey the exact forward-T1 identity, together with
+its inverse-input form. All labels, raw lines, times, fA, epsilon and
+the selected boundary factor are unchanged. This is the R1-inverse input
+action needed on page 59. No equality of arbitrary admissible boundary
+witness records is claimed. General ellLo is NOT silently identified
+with one, and fixing linked endpoints does NOT fix all root particles.
+No integral or supported-flow composition follows merely from this input
+identity; the final T2 measure effect was separately proved in C296.
+
+C444 restricts the existing finite-coordinate history equivalence to the
+ACTUAL admissible closed-history subtypes. A source full admissible extension
+is reindexed and its target admissibility is derived; the inverse gives
+the reverse implication. The returned data reads only the original closed
+prefix at inverse labels and does not select an extension. Epsilon,
+terminal, zero-time case and arbitrary dimension are retained exactly.
+The inverse coherence and restriction bridge for genuinely conjugate
+full trajectories are proved. No target-admissibility assumption is added.
+
+This removes an admissible-domain representation gap, not the distinct
+closed-history locality/outgoing-germ or selected-reduction-oracle gap.
+The exact all-time conjugacy premise remains in the restriction bridge.
+It neither constructs an external flow nor supplies physical uniqueness
+or the supported lifespan composition needed in (5.94).
+
+### Frozen production, declarations and receipts
+
+Boltzmann/Molecule/Equation593InitialInputShear.lean
+SHA256: 5f9f8b65d93e4d6788efd4e5cbe76dc0d4b15f8adb00eed0f12572fd2b3f5de6.
+203 lines / 10969 bytes / 2 production imports / 9 public declarations:
+2 definitions and 7 theorems; 2 private theorems excluded from registration.
+Promoted byte-identically from ScratchC443Equation593InitialInputShear.lean.
+Original first strict 80510 and audit 19161 were EXIT0 REAPED.
+Reviewed receipt SHA256:
+f5891868ad7ea6b371a9e31bc846cf16b5aa434d25086f18f7bc53a86143d9ed.
+
+Boltzmann/HardSphere/AdmissibleHistoryReindex.lean
+SHA256: 652e2104c04f2fa191c66aaa9605bf9757170e68555468c1ab1d7aab138af574.
+89 lines / 3841 bytes / 1 production import / 4 public declarations:
+1 definition and 3 theorems; 1 private theorem excluded from registration.
+Promoted byte-identically from ScratchC444AdmissibleHistoryReindex.lean.
+Original first strict 97323 and audit 50238 were EXIT0 REAPED.
+Reviewed receipt SHA256:
+b214f7400f0b931875b94e5b8410d4b2338498a43ace0350e8a4740fd3be6249.
+
+Total: 292 lines / 14810 bytes / 3 imports / 13 public declarations:
+3 definitions and 10 theorems; 3 private theorem helpers.
+Each explicit public declaration is registered exactly once, in source
+order, in blueprint/lean_decls and scripts/AxiomAudit.lean:
+
+- Boltzmann.Molecule.equation593InitialShearDuration
+- Boltzmann.Molecule.equation593InitialShearMeasurableEquiv
+- Boltzmann.Molecule.equation593InitialShearDuration_eq_associatedInputStartTime
+- Boltzmann.Molecule.initialLinkDistance_comp_equation593InitialShear
+- Boltzmann.Molecule.initialLinkFactor_comp_equation593InitialShear
+- Boltzmann.Molecule.initialLinkFactor_comp_equation593InitialShear_symm
+- Boltzmann.Molecule.associatedInputLineProduct_eq_equation593InitialShear
+- Boltzmann.Molecule.associatedInputQ_ofBoundary_eq_equation593InitialShear
+- Boltzmann.Molecule.associatedInputQ_ofBoundary_comp_equation593InitialShear_symm
+- Boltzmann.HardSphere.admissibleHistoryEquiv
+- Boltzmann.HardSphere.admissibleHistoryEquiv_apply
+- Boltzmann.HardSphere.admissibleHistoryEquiv_symm
+- Boltzmann.HardSphere.admissibleHistoryEquiv_restrict_of_conjugate
+
+### Remaining frontier and ownership
+
+C445 independently develops exact initial T1 root/nonroot measure and
+fiber-integral covariance, with the root actually transformed, followed by
+the same ofBoundary-Q consumer. It is ignored and outside this freeze.
+C446 independently audits the earliest supported-flow composition gap;
+a route audit is not a new theorem. Root owns integration and shared gates.
+
+Supported lifespan/flow composition (5.92)--(5.94), actual global
+input/measure decomposition (5.89)--(5.91), weighted quotient/multiplicity
+identity (5.88), and C295's actual gate/uniqueness/chart/convergence inputs
+remain separate obligations. No aggregate equality gives termwise facts.
+Propositions 3.25 and 7.2, estimates 6.1--6.3 and Theorem 1 remain open,
+as do the general solution/gradient/A.5 and external-flow interfaces.
+
+All eight original Fable proof sources are protected. Its current handoff
+snapshot remains a3fe141c0d876d1cb1427684f66da58ca49fe125f1a340eac512bc6fd3a30188.
+The C297 Track B assignment remains current: actual quantitative graph
+encoding, matching multiplicity and a faithful real-scale/constant bridge.
+Natural-cap candidates are not literal paper conclusions; no equivalence
+between legacy and corrected F is assumed. Ten-minute heartbeat unchanged,
+with later pause instructions taking precedence. No reset or push.
+
+### Verification
+
+Both production strict sessions 41686 and 76394 exited zero and were
+explicitly reaped, using trust zero, warnings as errors, autoImplicit false
+and default resources. Both logs are empty. The production copies are
+byte-identical to the independently FULL-reviewed C443/C444 freezes.
+Fresh ALL-13-public audit session 14191 exited zero and was explicitly
+reaped with the same strict flags and default resources. All 13 outputs
+match the exact public census and use only propext, Classical.choice and
+Quot.sound. Audit log: 29 lines / 1639 bytes, SHA256:
+843a7b18585fe3e373f6833ae2878216215bc323f5e9ea20c4fbe982237438f4.
+Root and independent complete source/direct-API/paper reviews are CLOSED
+PASS, with a fresh unchanged-source/dependency check against C297.
+All ten shared verification checks passed: 10026 build jobs,
+1370 production modules, 1371 trust-scanned Lean files, 2881 import edges,
+8941 public axiom-audited declarations and 11094 blueprint declarations.
+English checks passed for 18 documentation files, and links for 134 files
+with 11 local links. The absent Examples target was explicitly skipped,
+not claimed compiled. Full verification session 85402 and separate
+AFTER-build strict umbrella session 86069 exited zero and were explicitly
+reaped. The umbrella used the same strict flags and default resources;
+its log is empty. The full verification log ends with
+All local verification checks passed.
+Full verification log SHA256:
+1884948718061bf2564372c5aac312e48f23c75912047104f433a0cc38ad51ef.
+Independent staged-11-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.

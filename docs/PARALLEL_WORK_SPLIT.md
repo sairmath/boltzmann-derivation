@@ -1649,3 +1649,37 @@ source/input and measure decomposition, and weighted identity (5.88),
 plus the analytic/source-solution seams. Reviewed ignored C443/C444 are
 its next integration queue, outside the Fable C297 batch. Existing
 ten-minute heartbeat only; later pause instructions take precedence.
+
+## C298: Codex input/history integration and next bounded work (2026-09-13)
+
+C443 and C444 are promoted byte-identically in this checkpoint. Their
+previous proof assignments are closed; consume production
+Boltzmann.Molecule.Equation593InitialInputShear and
+Boltzmann.HardSphere.AdmissibleHistoryReindex, not duplicate scratch imports.
+The existing C297 Fable Track B assignment remains current and independent.
+
+The interval worker owns only fresh ignored
+ScratchC445Equation593InitialFiberChange.lean, its own object and unique
+audit/log/receipt. Prove actual initial root/nonroot shear assembly,
+product-volume preservation, separate integrability iff and real fiber
+integral covariance, then consume the actual ofBoundary-Q identity.
+The root must be transformed by its genuine initial shear; do not assume
+all roots start at one or copy final-T2 root-fixing. Preserve the same
+boundary, epsilon, fA, labels, times and complete raw carriers. No physical
+flow, associated-integral or weighted-(5.88) equality follows from this alone.
+
+The velocity worker owns a read-only C446 supported-composition frontier
+audit and, if useful, its unique ignored note
+tmp/codex-c446-supported-composition-frontier.md. Identify the earliest
+actual missing lemma in (5.92)--(5.94) from current APIs and the complete
+paper context, retaining closed-history/outgoing-germ, local-clock,
+coordinate/line and selected-flow uniqueness boundaries. No new assumption
+package or proof conclusion is authorized by merely finding an obstruction.
+
+Root owns both shared production compiles, all-public audit, exact
+registration, source freeze, English ledgers, staged-index gates and Git.
+No worker shared build or production edit. Future worker proofs remain
+outside C298 until their own full source/API/paper reviews and strict
+all-public verification close. Default trust-zero verification only;
+no resource change, reset or push. Existing ten-minute heartbeat retained;
+a later user pause overrides this execution assignment.
