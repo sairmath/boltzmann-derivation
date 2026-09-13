@@ -19236,3 +19236,144 @@ strict umbrella also exited zero with an empty log. Only the four
 identical Verification suffixes were actualized after gates; fresh
 documentation/whitespace checks and independent final saved-blob QA
 follow before the local checkpoint. No source or registry changed.
+
+## CYCLE 271: actual all-velocity representative and finite ordinary density norm
+
+This cycle follows the clean verified C270 checkpoint a800208.
+Source: locked arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189, especially the original joint spatial-gradient initial bound,
+actual collision formula and the ordinary norm after (A.10).
+Locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No source definition, quantifier, carrier, normalization or target changes.
+
+The unchanged ORIGINAL source now constructs, at EACH admitted time,
+one jointly measurable nonnegative spatial representative q. It is
+spatially continuous at EVERY velocity, separately spatial-AE equal to
+the original at EVERY velocity, uniformly weighted-spatially Lipschitz,
+everywhere finite and Gaussian bounded. For this SAME constructed q,
+the literal ORDINARY density Bol norm is bounded by C270's finite
+source coefficient. No representative existence, equality, regularity,
+evolved modulus or desired norm is a new source premise.
+
+1. InitialAllVelocityIncrement discharges the literal all-v spatial-
+   essential INITIAL increment modulus from the actual mean-value
+   theorem and ORIGINAL JOINT density/Euclidean-gradient input.
+   Any initial weight at most 2*beta is allowed. Finiteness precedes
+   real conversion, and the positive-part coefficient max B0 0 is exact.
+2. SpatialEssentialIncrementPropagation applies the existing scalar
+   comparison to the ACTUAL C270 increment evolution. Original time
+   measurability, finite preliminary bounds and genuine singular-time
+   L1 are derived before comparison. The generic initial modulus is
+   explicit here and is discharged in item 3. The final coefficient
+   is independent of the spatial shift; every-v then AE-x is retained.
+3. OriginalAllVelocityIncrement discharges ALL generic cap, initial
+   modulus, decay, lower-weight and continuity premises from original
+   inputs. Actual gain-reserve Duhamel at FIXED gamma=3*beta/2 gives
+   the finite every-v background C, not phase-essential A.
+   The reserved schedule and item 1 supply the comparison inputs.
+   Its bound is uniform in admitted time and shift, including T=0,
+   and returns to original beta by proved weight monotonicity.
+4. AllVelocitySpatialRepresentative fixes each velocity BEFORE
+   measurable shift-position Fubini, obtains genuine AE-pair spatial
+   Lipschitz control and applies the unique McShane representative
+   theorem. NO velocity measure, null hull, bad-slice masking or
+   uncountable common event is used. The weighted-real consumer
+   derives its everywhere cap from representative continuity and
+   actual spatial full support, not from original pointwise values.
+5. AllVelocityBolNormBridge proves the exact ordinary/essential
+   CLOSED-cell equality for a spatially continuous every-v
+   representative with each-v spatial-AE equality. The boundary
+   support argument and d=0 case are retained. The extended lattice
+   sum equality needs no norm finiteness or velocity continuity.
+   Its source consumer is conditional on representation fields;
+   their genuine construction is item 8, not presumed here.
+6. MeasurableAllVelocityRepresentative proves joint measurability
+   for the SAME weighted-real function chosen in item 4. Unmasked
+   normalized averages of the actual density over shrinking closed
+   Euclidean balls converge at EVERY center and EVERY velocity.
+   Measurable limits and actual spatial continuity then give
+   Caratheodory measurability. No arbitrary-choice measurability,
+   replacement witness or exceptional velocity set is assumed.
+7. AllVelocityCollisionCongruence substitutes each actual outgoing
+   and partner velocity into universal slice equality BEFORE
+   measurable parameter-position Fubini. Incoming equality remains
+   separate. Exact nested gain/loss equalities allow infinity first;
+   physical finiteness and true operator equality transfer afterward,
+   with both local certificates. Full sphere/kernel and all dimensions
+   remain. No phase-AE theorem is restricted to a velocity fiber.
+8. ActualAllVelocityBolRepresentative composes items 3, 5 and 6 with
+   NO remaining evolved cap, increment or representation premise.
+   Positive Gaussian unweighting defines one actual q; the original
+   finite-density inverse gives its EACH-v spatial-AE equality.
+   Nonnegativity is proved before q.toReal inversion. The SAME q
+   has weighted spatial Lipschitz, full Gaussian, finite-point,
+   spatial-continuity and ordinary Bol-norm bound/finiteness fields.
+   This is a fixed-time construction, not an original-pointwise
+   equality or a time-coherent q-equation assertion.
+9. AllVelocityRepresentativeTimeContinuity proves a generic SAME-q
+   bridge: each-time EACH-v spatial-AE equality and a time-uniform
+   spatial K(v) transfer the ORIGINAL characteristic continuity.
+   Only countably many AE events occur in each sequence argument.
+   Every characteristic and both physical endpoints are retained;
+   no target-continuity or joint-measurability premise is needed.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/InitialAllVelocityIncrement.lean | 80 | 3936 | 2 | 2 | 0 | 34e173ec221cfd108118c627e3e3552a1efaf7af6e071ade4335d44031a51c76 |
+| Boltzmann/Estimates/SpatialEssentialIncrementPropagation.lean | 172 | 10123 | 1 | 3 | 0 | 6a587039b0666015328f7a5f30f12f89b5704d9a33fcac43188127e3132a03bd |
+| Boltzmann/Main/OriginalAllVelocityIncrement.lean | 163 | 8753 | 4 | 5 | 0 | 26f25671f92a48dfcfdf0d4af76ab3533da2e7f1726344ae7f84d2191b10a2b4 |
+| Boltzmann/Main/AllVelocitySpatialRepresentative.lean | 137 | 6977 | 1 | 2 | 0 | 72d92730286d6e3c56709fe53469e5b00e6b679b6613c993d96d110050bb6c4f |
+| Boltzmann/Main/AllVelocityBolNormBridge.lean | 122 | 5859 | 2 | 3 | 0 | 3a1d810c6550bebbdc99737135e27025acf91023c4dd501db68a6943bd8216ff |
+| Boltzmann/Main/MeasurableAllVelocityRepresentative.lean | 90 | 4549 | 2 | 1 | 0 | 1f8e3e017f8c980f11329e50be6f07f41f5ce2bfafff4d12971cac3d07f7521a |
+| Boltzmann/Estimates/AllVelocityCollisionCongruence.lean | 142 | 6920 | 1 | 3 | 1 | 564e59957b8a3c1026cacef4ea19c3be89281e1c22e75f60372aeee546acabc0 |
+| Boltzmann/Main/ActualAllVelocityBolRepresentative.lean | 137 | 7463 | 3 | 1 | 0 | 59d843c8019a61b1a01b8721cf7aac89beaca64acd17ed9af95fdf8625cba93a |
+| Boltzmann/Estimates/AllVelocityRepresentativeTimeContinuity.lean | 90 | 4590 | 3 | 2 | 0 | 15be3a64a5555e334d4adbc3bc404cc9e9d132f3c1cf84c40f5bfd93065f4e08 |
+
+Nine modules: 1133 lines / 59170 bytes / 19 imports / 22 explicit public
+declarations (1 definition and 21 theorems) / 1 private theorem.
+Both registries append precisely these 22 FQNs once in source order.
+Seven scratch imports change on promotion (43 added bytes); the other
+five sources are byte-identical to their final frozen scratches.
+The all-velocity representative and measurable-representative modules
+are in Main because their actual dependency is the existing Main
+McShane construction. Layer boundaries are preserved without exemptions.
+Root and independent reviewers read all complete frozen sources;
+promotion changes only resolved import paths, not mathematical bodies.
+
+Remaining exact frontier:
+Actual source all-v spatial increment propagation, every-v representative
+construction, its spatial/velocity joint measurability and finite
+ORDINARY density Bol norm are NOW CLOSED for EACH admitted time.
+The C270 descriptions of these as next work are historical.
+A single time/phase coherent representative retaining ALL these fields,
+its true every-v/every-x Duhamel equation and actual spatial-gradient
+Bol propagation remain next. The generic collision and time-continuity
+bridges above do not themselves supply these final source consumers.
+Original exceptional point values are never silently replaced.
+A Lipschitz representative alone is not an actual everywhere spatial
+derivative theorem; the precise derivative/gradient bridge remains open.
+Complete (A.5), general source solution-class equivalence, full physical
+contexts, weighted (5.88), full Propositions 3.25, 7.2 and 6.1--6.3,
+quantitative rates and Theorem-1 convergence remain open.
+The literal unit-ball cover still holds iff d<=4; explicit hcover is
+unchanged. Protected Fable files, the existing ten-minute heartbeat and
+local-only commit policy are unchanged. No target is weakened.
+
+Verification:
+All nine production sources passed fresh strict compilation with trust
+zero, warnings as errors and autoImplicit false BEFORE the full build,
+with empty logs. The stable-index run passed all ten gates: 9902 build
+jobs, 1246 umbrella modules, 1247 trusted Lean files, 2622 internal
+import edges, 8594 public axiom-audit declarations and 10747 blueprint
+declarations. Only propext, Classical.choice and Quot.sound occur
+in the audit. English checks passed for 18 files; documentation links
+passed for 20 files with 11 local links. Gate 9 reported the expected
+absence of Boltzmann/Examples.lean, not an examples compilation.
+The log ends with All local verification checks passed. The AFTER-build
+strict umbrella also exited zero with an empty log. Only the four
+identical Verification suffixes were actualized after gates; fresh
+documentation/whitespace checks and independent final saved-blob QA
+follow before the local checkpoint. No source or registry changed.

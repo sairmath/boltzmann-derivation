@@ -767,3 +767,27 @@ Every-v equality/equation and joint representative measurability must
 be proved, never inferred from the older phase-AE construction.
 All workers remain in disjoint ignored scratch. Protected Fable files,
 the existing ten-minute heartbeat and no-push policy are unchanged.
+
+## C271 integration and the same all-velocity equation frontier
+
+Codex integrates nine frozen modules for initial all-v increments,
+actual all-v Gronwall propagation and unchanged-source discharge,
+every-velocity spatial representatives, exact ordinary/essential norm
+transport, same-representative joint spatial/velocity measurability,
+every-v collision congruence, an actual-source same-q finite ordinary
+density norm, and generic every-characteristic time continuity.
+Root owns production, registries, source mapping, full verification and
+local Git. Representative modules follow their existing Main dependency;
+no import-layer exemption or mathematical-body change is introduced.
+
+The collision worker transfers original actual time-L1/Duhamel to a
+specified every-v spatial-AE representative and proves unmasked joint
+parameter measurability for a SAME chosen family. The interval worker
+extends the actual equation to all positions using genuinely proved
+collision-integral spatial regularity, and audits the precise actual-
+gradient frontier rather than identifying Lipschitz with differentiable.
+Root builds the time-coherent actual-source consumer retaining all
+fixed-time density norm fields. The reviewer checks complete frozen
+sources and exact saved integration snapshots. All workers use disjoint
+ignored scratch; protected Fable work, existing ten-minute heartbeat
+and local-only commit policy remain unchanged.
