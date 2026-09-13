@@ -1028,3 +1028,26 @@ selection, true all-index derivative invariance, coupled Cauchy estimates,
 ordinary-Bol control and an actual differentiable mild limit remain the
 next dependencies. C380/C381 prototypes are outside this source freeze.
 Full (A.5), general source-class equivalence and Theorem 1 remain open.
+
+## C283: a genuine density limit is not yet a differentiable solution
+
+The actual positive iterates now have a uniform genuine spatial derivative
+invariant under genuine initial derivative data, without C1 strengthening.
+Separately, actual physical stability gives geometric density differences,
+pointwise Cauchy, and a measurable finite nonnegative density limit with
+exact initial data and the same Gaussian cap. The real limit's joint
+measurability follows from actual all-point convergence of the masked
+measurable iterates; no arbitrary selected function is declared measurable.
+
+Different existential horizons are not identified. Future joint consumers
+must restrict to a common interval and retain the SAME density there.
+The uniform derivative bounds do not alone pass genuine differentiability
+to the limit. Separate derivative-integral comparisons have the exact
+gain coefficient 2*A*Gamma+2*B*Delta and frequency coefficient Gamma,
+after actual individual integrabilities, with the original full sphere.
+
+The weighted limit error, physical fixed point, derivative convergence,
+actual limit mild equation and ordinary-Bol control remain separate.
+C385--C388 are next-cycle ignored work, not this production source freeze.
+The newly constructed limit has not been identified with the old q.
+Full (A.5), general source equivalence and Theorem 1 remain open.

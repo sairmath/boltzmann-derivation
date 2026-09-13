@@ -1170,3 +1170,37 @@ ordinary-Bol finiteness, actual mild identity, C278 identification and
 full-horizon restart. Preserve the source-scope and covering limitations.
 Protected Fable sources and externally changed ignored handoff are not
 modified here. Same ten-minute heartbeat; a later pause overrides it.
+
+## C283 division and next exact dependency
+
+Integrated C380--C384: one numerical common horizon; genuine all-iterate
+derivative invariance; actual density geometric differences and Cauchy;
+separate physical collision derivative-integral differences; actual
+jointly measurable finite Gaussian density limit. Six public theorems
+are exactly registered, with three import-only promotion substitutions.
+Do not repeat these as unproved dependencies.
+
+Exclusive NEXT-cycle ignored ownership:
+- Interval worker C385: ScratchC385PhysicalGaussianLimitRate.lean,
+  geometric tail error to the SAME actual measurable limit after explicit
+  common-horizon restriction. No assumed error or identified selectors.
+- Velocity worker C386: ScratchC386PhysicalFrozenDerivativeStability.lean,
+  exact literal derivative-formula comparison from true coefficient L1,
+  retaining initial quadratic and integrated cubic tail terms.
+- Root C387: ScratchC387GaussianCubicTimeIntegral.lean,
+  actual finite quadratic/cubic time-kernel bounds via half-gap splitting.
+- Interval worker C388 after C385: ScratchC388PhysicalGaussianLimitFixedPoint.lean,
+  actual fixed point from C378 stability and the proved weighted limit rate.
+- Independent reviewer: frozen-source and saved-index read-only audits.
+
+C385--C388 are not included in the C283 freeze. Physical derivative
+stability, derivative convergence and a genuinely differentiable limit
+remain distinct from a raw scalar estimate. A physical fixed point still
+requires its own bridge to the mild/classical framework and ordinary-Bol
+finiteness before C278 identifies the limit with original q. Full-horizon
+restart and the source-scope/covering boundaries remain explicit.
+
+Root owns production, registries, English ledgers, shared builds and Git.
+Workers write only their uniquely owned ignored files and objects.
+Protected Fable work and current external handoff are not modified.
+Same ten-minute heartbeat; a later user pause overrides continuation.
