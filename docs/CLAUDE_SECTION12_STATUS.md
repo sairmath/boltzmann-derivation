@@ -95,6 +95,12 @@ one for complete executions.
 | C3, layer selection and Proposition 12.15 | pending |
 | C4, Proposition 12.17 and the residual interface | pending |
 
+The single entry point for Section 13 is
+`Boltzmann.Molecule.RawIncidence.proposition122` in `Cutting/Proposition122.lean`:
+on a molecule as in Definition 12.1 that is ov-connected, UP has a complete
+execution, every nonempty piece it cuts is elementary, it produces at most one
+`{4}` molecule with equality exactly for a full molecule, and clause (3) holds.
+
 Proposition 12.2 clause by clause:
 
 * (1) complete. `monoProperty_step` carries (MONO) through each of the five

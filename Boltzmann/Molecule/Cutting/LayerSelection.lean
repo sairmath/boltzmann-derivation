@@ -712,7 +712,8 @@ noncomputable def vStar (sel : Definition1212Upper data hbond Rf gamma K)
     (data.linesCrossingAt sel.layerBelow) zeta sel.zetaZero
 
 /-- Definition 12.12(2): `rho'' <= rho'`. -/
-theorem rhoSecond_le_rhoPrime (sel : Definition1212Upper data hbond Rf gamma K) :
+theorem rhoSecond_le_rhoPrime
+    (sel : Definition1212Upper data hbond Rf gamma K) :
     sel.rhoSecond ≤ sel.rhoPrime :=
   definition1212_card_lineSet_le data Rf sel.layerBelow sel.layerOne
     sel.thinIndex
@@ -926,6 +927,52 @@ theorem definition1212_exists_layerBelow (data : LayerData M)
   have hle := hmax layer hmem
   omega
 
+/-- Proposition 12.13, printed page 144, verbatim: "Using also that
+`s_l = |H| <= (C12*)^{-1} rho`, we must have `l' < l`".
+
+A layer meeting (12.23)'s first inequality is not the top layer, so the layer
+`l1` of Definition 12.12(1) exists.  The printed proof compares the two
+constants without naming the relation it needs between them; that relation is
+the named hypothesis `hconst`. -/
+theorem definition1212_layerBelow_lt_top (data : LayerData M)
+    (hbond : M.BondOrientationWellFormed) (K : LayerSelectionConstants)
+    (hred : LayerSelectionReduction data hbond K)
+    (hrho : 0 < layerSelectionRho data hbond)
+    (hconst : K.cTwelve⁻¹ < K.cSeven⁻¹ ^ data.bounds.ellHi)
+    {layerBelow : AtomLayer data.bounds}
+    (hge : K.cSeven⁻¹ ^ layerBelow.1 * (layerSelectionRho data hbond : ℝ) ≤
+      (layerSelectionCrossingCount data layerBelow : ℝ)) :
+    layerBelow.1 < data.bounds.ellHi := by
+  rcases Nat.lt_or_ge layerBelow.1 data.bounds.ellHi with hlt | _
+  · exact hlt
+  · exfalso
+    have hval : layerBelow.1 = data.bounds.ellHi := by
+      have hup := AtomLayer.le_upper layerBelow
+      omega
+    have htop : layerBelow = data.bounds.top := Subtype.ext hval
+    have hcount : layerSelectionCrossingCount data layerBelow
+        = data.rootLines.card := by
+      rw [htop, layerSelectionCrossingCount,
+        data.linesCrossingAt_top_eq_rootLines]
+    have hchain : K.cSeven⁻¹ ^ data.bounds.ellHi *
+        (layerSelectionRho data hbond : ℝ) ≤
+          K.cTwelve⁻¹ * (layerSelectionRho data hbond : ℝ) := by
+      rw [← hval]
+      refine le_trans hge ?_
+      rw [hcount]
+      exact hred.root_card_le
+    have hpos : (0 : ℝ) < (layerSelectionRho data hbond : ℝ) := by
+      exact_mod_cast hrho
+    exact absurd hconst (not_lt.mpr (le_of_mul_le_mul_right hchain hpos))
+
+/-- Definition 12.12(1)'s layer `l1`, produced from the layer `l1 - 1` chosen
+by `definition1212_exists_layerBelow`. -/
+theorem definition1212_exists_layerOne {bounds : LayerBounds}
+    (layerBelow : AtomLayer bounds) (hlt : layerBelow.1 < bounds.ellHi) :
+    ∃ layerOne : AtomLayer bounds, layerBelow.1 + 1 = layerOne.1 := by
+  have hlow := AtomLayer.lower_le layerBelow
+  exact ⟨⟨layerBelow.1 + 1, Finset.mem_Icc.mpr ⟨by omega, by omega⟩⟩, rfl⟩
+
 /-- Proposition 12.13, well-definedness of Definition 12.12(2): a value of `g`
 satisfying (12.24) always exists.
 
@@ -1122,6 +1169,27 @@ theorem proposition1213Y_subset {data : LayerData M} (Rf : data.Refinement)
   rw [proposition1213Y, Finset.mem_biUnion] at ha
   obtain ⟨component, _, hmem⟩ := ha
   exact M.componentOfClass_subset _ component hmem
+
+/-- The set whose components Proposition 12.13 selects consists of atoms that
+survive the deletions of Definition 12.8(1). -/
+theorem layerSelectionMiddle_subset {data : LayerData M}
+    (Rf : data.Refinement) (zetaD : Option (ThinLayer data.bounds))
+    (zetaU : ThinLayer data.bounds) :
+    layerSelectionMiddle Rf zetaD zetaU ⊆ Rf.survivors := by
+  cases zetaD with
+  | none => exact Finset.filter_subset _ _
+  | some z => exact Finset.filter_subset _ _
+
+/-- `Y` consists of surviving atoms. -/
+theorem proposition1213Y_subset_survivors {data : LayerData M}
+    (Rf : data.Refinement) (hbond : M.BondOrientationWellFormed)
+    (crossingSet lineSet : Finset M.Line)
+    (zetaD : Option (ThinLayer data.bounds))
+    (zetaU : ThinLayer data.bounds) :
+    proposition1213Y Rf hbond crossingSet lineSet zetaD zetaU ⊆
+      Rf.survivors :=
+  (proposition1213Y_subset Rf hbond crossingSet lineSet zetaD zetaU).trans
+    (layerSelectionMiddle_subset Rf zetaD zetaU)
 
 /-- The number of connected components of `A` that no bond joins to `B`.
 This is the quantity counted in Proposition 12.13(2). -/

@@ -193,6 +193,13 @@ and `definition1214Option2...`, and `definition1214Option1Remaining` is the set
 `M_UD` surviving Option 1.  `ud_definition1214Option1Remaining_subset` proves
 the printed sentence "it contains parts of `M~_{zetaU}`, `M~_{zetaD}` and `Y`".
 
+*The sets `M_U` and `M_D`.*  `udUpSet` and `udDownSet` are Proposition
+12.15(3)'s definitions of `M_U` and `M_D` from the molecule `M_UD` left by
+Option 1.  That they are disjoint, that they exhaust `M_UD`, and the printed
+parenthesis "which is a subset of `M~_{zetaD}`" are proved
+(`ud_disjoint_udUpSet_udDownSet`, `ud_udUpSet_union_udDownSet`,
+`ud_udDownSet_option1_subset_atomsAtThin`).
+
 *The UD molecule.*  `UDMolecule` is Proposition 12.15(3a) as a structure: the
 two atom sets `M_U` and `M_D`, their disjointness, both forest clauses, the two
 no-deg-2 clauses, the parenthood direction, and the two distinct fixed-end
@@ -510,6 +517,136 @@ noncomputable def definition1214Option2CutAsFixed (M : RawIncidence)
   (M.udBondsBetween hbond
       (M.componentOfClass (M.definition1214LayerV hbond R zetaD zetaU Y) c)
       (R.atomsAtThin zetaU ∪ R.atomsThinIoo zetaD zetaU)).card = 1
+
+/-! ## Proposition 12.15(3): the sets `M_U` and `M_D` -/
+
+/-- The union of the components of `D` that are full in the state `state` and
+have exactly one bond connecting to `W`.
+
+This is the second half of Proposition 12.15(3)'s definition of `M_U`: "all the
+components in `M~_{zetaD}` that are full (after Option 1) and have exactly one
+bond connecting to `M~_{zetaU} u Y`". -/
+noncomputable def udFullOneBondPart (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (D W state : Finset M.Atom) :
+    Finset M.Atom := by
+  classical
+  exact D.filter fun a => ∃ ha : a ∈ D,
+    (∀ b ∈ M.componentOfAtomIn D ⟨a, ha⟩, M.degreeIn state b = 4) ∧
+      (M.udBondsBetween hbond (M.componentOfAtomIn D ⟨a, ha⟩) W).card = 1
+
+/-- The full one-bond components are part of the set they are taken from. -/
+theorem ud_udFullOneBondPart_subset (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (D W state : Finset M.Atom) :
+    M.udFullOneBondPart hbond D W state ⊆ D := by
+  classical
+  exact Finset.filter_subset _ _
+
+/-- **Proposition 12.15(3)**, printed page 147, verbatim:
+
+> "Define `M_U` to be the union of `M~_{zetaU}` and `Y`, and all the components
+> in `M~_{zetaD}` that are full (after Option 1) and have exactly one bond
+> connecting to `M~_{zetaU} u Y`."
+
+`remaining` is the molecule `M_UD` left by Option 1, so the first two summands
+are read inside it, and the full components are components of the surviving
+part of `M~_{zetaD}`, fullness being measured in the state `M_UD`. -/
+noncomputable def udUpSet (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y remaining : Finset M.Atom) : Finset M.Atom :=
+  (remaining ∩ (R.atomsAtThin zetaU ∪ Y)) ∪
+    M.udFullOneBondPart hbond (remaining ∩ R.atomsAtThin zetaD)
+      (R.atomsAtThin zetaU ∪ Y) remaining
+
+/-- **Proposition 12.15(3).**  "Let also `M_D := M_UD\M_U`". -/
+noncomputable def udDownSet (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y remaining : Finset M.Atom) : Finset M.Atom :=
+  remaining \ M.udUpSet hbond R zetaD zetaU Y remaining
+
+/-- `M_U` is part of `M_UD`. -/
+theorem ud_udUpSet_subset (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y remaining : Finset M.Atom) :
+    M.udUpSet hbond R zetaD zetaU Y remaining ⊆ remaining := by
+  intro a ha
+  rw [udUpSet, Finset.mem_union] at ha
+  rcases ha with h | h
+  · exact (Finset.mem_inter.mp h).1
+  · exact (Finset.mem_inter.mp
+      (M.ud_udFullOneBondPart_subset hbond _ _ _ h)).1
+
+/-- `M_U` and `M_D` are disjoint, since `M_D` is defined as a difference. -/
+theorem ud_disjoint_udUpSet_udDownSet (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y remaining : Finset M.Atom) :
+    Disjoint (M.udUpSet hbond R zetaD zetaU Y remaining)
+      (M.udDownSet hbond R zetaD zetaU Y remaining) := by
+  rw [Finset.disjoint_left]
+  intro a ha hb
+  rw [udDownSet, Finset.mem_sdiff] at hb
+  exact hb.2 ha
+
+/-- `M_U` and `M_D` together are exactly `M_UD`. -/
+theorem ud_udUpSet_union_udDownSet (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y remaining : Finset M.Atom) :
+    M.udUpSet hbond R zetaD zetaU Y remaining ∪
+      M.udDownSet hbond R zetaD zetaU Y remaining = remaining := by
+  classical
+  ext a
+  rw [Finset.mem_union, udDownSet, Finset.mem_sdiff]
+  constructor
+  · rintro (h | ⟨h, _⟩)
+    · exact M.ud_udUpSet_subset hbond R zetaD zetaU Y remaining h
+    · exact h
+  · intro h
+    by_cases hup : a ∈ M.udUpSet hbond R zetaD zetaU Y remaining
+    · exact Or.inl hup
+    · exact Or.inr ⟨h, hup⟩
+
+/-- **Proposition 12.15(3).**  "`M_D := M_UD\M_U` (which is a subset of
+`M~_{zetaD}`)."
+
+The parenthesis is proved here from the definitions of `M_U` and `M_D`
+together with the shape of `M_UD` established by
+`ud_definition1214Option1Remaining_subset`. -/
+theorem ud_udDownSet_subset_atomsAtThin (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y remaining : Finset M.Atom)
+    (hsub : remaining ⊆ R.atomsAtThin zetaU ∪ R.atomsAtThin zetaD ∪ Y) :
+    M.udDownSet hbond R zetaD zetaU Y remaining ⊆ R.atomsAtThin zetaD := by
+  classical
+  intro a ha
+  rw [udDownSet, Finset.mem_sdiff] at ha
+  obtain ⟨hrem, hnot⟩ := ha
+  have hnotFirst : a ∉ remaining ∩ (R.atomsAtThin zetaU ∪ Y) := fun h =>
+    hnot (by rw [udUpSet]; exact Finset.mem_union_left _ h)
+  have hnotUY : a ∉ R.atomsAtThin zetaU ∪ Y := fun h =>
+    hnotFirst (Finset.mem_inter.mpr ⟨hrem, h⟩)
+  rcases Finset.mem_union.mp (hsub hrem) with h | h
+  · rcases Finset.mem_union.mp h with h' | h'
+    · exact absurd (Finset.mem_union_left _ h') hnotUY
+    · exact h'
+  · exact absurd (Finset.mem_union_right _ h) hnotUY
+
+/-- `M_D` is a subset of `M~_{zetaD}` for the molecule `M_UD` that Option 1 of
+Definition 12.14 actually leaves behind. -/
+theorem ud_udDownSet_option1_subset_atomsAtThin (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y degTwoCut : Finset M.Atom) :
+    M.udDownSet hbond R zetaD zetaU Y
+        (M.definition1214Option1Remaining hbond R zetaD zetaU Y degTwoCut) ⊆
+      R.atomsAtThin zetaD :=
+  M.ud_udDownSet_subset_atomsAtThin hbond R zetaD zetaU Y _
+    (M.ud_definition1214Option1Remaining_subset hbond R zetaD zetaU Y
+      degTwoCut)
 
 /-! ## Proposition 12.15(3a): the UD molecule -/
 
