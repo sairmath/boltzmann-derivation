@@ -34404,3 +34404,172 @@ skipped, not reported as compiled. The separate AFTER-build strict
 umbrella compile passed with an empty log. Final verification-only
 documentation actualization, fresh English/link/whitespace checks and
 independent saved-blob review complete the local checkpoint; no push.
+
+## CYCLE 282: actual iteration, genuine derivative bounds and physical stability
+
+Date: 2026-09-12 PDT / 2026-09-13 UTC. Previous verified checkpoint:
+C281 at 401ff10de64d3f3f22ac3270ace5306e7b83b42c. The same ten-minute
+heartbeat remains ACTIVE; a later stop overrides it. No duplicate task,
+push, usage reset or purchase. The durable goal reports usageLimited;
+only actual executed work is reported, without a completion percentage.
+The intervening user status question was answered without starting a new
+integration; this resumed heartbeat integrates the already reviewed work.
+
+Locked source: arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189 reread, with page 188 visually checked. PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The exact equation (1.13), characteristic geometry (A.6), spatial-gradient
+scope (1.17) and argument following (A.10) are retained. These are
+implementation bridges, not replacements for a paper definition or an
+unrestricted solution-class equivalence. No measure or normalization changes.
+
+Five frozen modules, 1030 lines / 55801 bytes / 10 imports, add exactly
+12 public declarations: two implementation definitions and ten theorems.
+Twelve private helpers are excluded from both public registries.
+All five promotions are BYTE-IDENTICAL to the reviewed scratch sources.
+
+| Production file | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/PhysicalFrozenGainLossCharacteristicContinuity.lean | 134 | 6759 | 1 | 3 | 1 | 39c114def726289b2ad414a230f06baca97cca79dbecf661c7a185695d818634 |
+| Boltzmann/Estimates/PhysicalFrozenGainLossGaussianDerivativeBound.lean | 389 | 22423 | 3 | 1 | 6 | 901c5b84c2c6237904818d76f577eeab0153a2e17dbe7275b0a80dd769cb12df |
+| Boltzmann/Estimates/PhysicalFrozenGainLossIterates.lean | 98 | 4493 | 1 | 2 | 0 | 99b2bfb7d4841d8e23617afd580ab35174e44de15184c584f7692abe09bcca3b |
+| Boltzmann/Estimates/PhysicalFrozenGainLossGaussianStability.lean | 296 | 16804 | 3 | 1 | 5 | 6539923d20f9c246c004522ee1837fed254bae1cb7d2f6e43ef88599748d39c2 |
+| Boltzmann/Estimates/IntervalSpatialDerivativeMeasurable.lean | 113 | 5322 | 2 | 5 | 0 | 8722acfafeae5183b206f54ea199db10b5b97e68dfbe231a06c0632c2bed1592 |
+
+Public declarations in Boltzmann/Estimates/PhysicalFrozenGainLossCharacteristicContinuity.lean:
+
+- Boltzmann.Kinetic.frozenGainLossFlow_continuousOn_of_intervalIntegrable
+- Boltzmann.Kinetic.physicalFrozenGainLossStepReal_characteristic_continuousOn_of_pointwise_gaussian
+- Boltzmann.Kinetic.physicalFrozenGainLossStep_toReal_characteristic_continuousOn_of_pointwise_gaussian
+
+Public declarations in Boltzmann/Estimates/PhysicalFrozenGainLossGaussianDerivativeBound.lean:
+
+- Boltzmann.Kinetic.exists_hasFDerivAt_physicalFrozenGainLossStep_gaussian_bound_of_schedule
+
+Public declarations in Boltzmann/Estimates/PhysicalFrozenGainLossIterates.lean:
+
+- Boltzmann.Kinetic.physicalFrozenGainLossIterate
+- Boltzmann.Kinetic.exists_pos_physicalFrozenGainLossIterate_gaussian_value_invariant
+
+Public declarations in Boltzmann/Estimates/PhysicalFrozenGainLossGaussianStability.lean:
+
+- Boltzmann.Kinetic.physicalFrozenGainLossStep_weighted_difference_le_of_gaussian_schedule
+
+Public declarations in Boltzmann/Estimates/IntervalSpatialDerivativeMeasurable.lean:
+
+- Boltzmann.Estimates.intervalSpatialFDeriv
+- Boltzmann.Estimates.intervalSpatialFDeriv_eq_fderiv
+- Boltzmann.Estimates.intervalSpatialFDeriv_eq_zero
+- Boltzmann.Estimates.measurable_intervalSpatialFDeriv
+- Boltzmann.Estimates.hasFDerivAt_intervalSpatialFDeriv
+
+Actual proved dependency removal:
+
+- C375 proves continuity of the literal scalar attenuation flow from
+  genuine coefficient L1 alone. The loss primitive is continuous; its
+  bounded continuous exponential multiplier makes the weighted gain
+  genuinely integrable BEFORE taking the gain primitive. Actual physical
+  coefficient L1 follows from joint density measurability and a positive
+  base Gaussian cap. The transport group then proves continuity of both
+  real representations along EVERY fixed characteristic on Icc 0 T.
+  No coefficient continuity is assumed. A totalized initial real value
+  is constant along that characteristic; this does not recover infinite
+  initial ENNReal values or assert differentiability of an L1 primitive.
+- C376 proves a genuine spatial derivative of BOTH representations of
+  one actual physical step, with the SAME derivative R. Inputs retain
+  true every-point spatial HasFDerivAt on admitted times and a globally
+  measurable specified derivative field. Under ONE Gaussian schedule,
+  the output weighted derivative is at most B0+B*Theta(t).
+  Actual physical/value/derivative integrability precedes comparisons.
+  Only the partner Gaussian is weakened to b, and the genuine derivative
+  frequency tail remains B*(t-s)*J_b(v) before multiplication by gain.
+  Bounded continuous attenuation and tail multipliers establish actual
+  outer derivative-integrand L1; no arbitrary L1 product is inferred.
+- C377 defines the ACTUAL natural-number sequence: zero is free transport
+  of the initial density; successor is the physical positive frozen step
+  with that SAME initial density. Both equations hold definitionally.
+  One positive T is chosen BEFORE every initial datum and iteration index.
+  True transport geometry and the proved C374 step invariant yield
+  joint measurability, exact initial value and the SAME linear-schedule
+  Gaussian value cap for EVERY iterate. No abstract closure field or
+  new weight reserve per index is assumed.
+- C378 proves weighted stability for two actual physical outputs with
+  the SAME initial density: an input Gaussian difference cap Delta gives
+  output weighted absolute difference at most Delta*Theta(t).
+  Both physical coefficient/time L1 facts are derived before scalar
+  stability. Actual separate gain/frequency differences and integrable
+  Gaussian moment monotonicity retain the incoming schedule. The shared
+  initial cancels its direct difference but NOT its attenuation-difference
+  contribution. The actual frequency-difference tail retains
+  Delta*(t-s)*J_b(v), and tail-product L1 precedes integration.
+  Exact packaged real inverses and the zero-time endpoint are retained.
+- C379 defines intervalSpatialFDeriv to equal literal spatial fderiv on
+  Icc 0 T and zero outside, with exact equations for both pieces.
+  Global joint density measurability and genuine spatial differentiability
+  ONLY on admitted times imply global joint measurability of this field.
+  The genuine derivative-measurability theorem is first applied with
+  parameter carrier (Icc 0 T) times velocity, then a measurable partition
+  gives the zero extension. Genuine admitted differentiability separately
+  supplies HasFDerivAt for this SAME field. No outside differentiability,
+  derivative continuity, velocity regularity or measurable choice is added.
+  Negative horizons give the empty interval; T=0 retains its endpoint.
+
+The exact already-proved coefficients are unchanged:
+H=(collisionLocalizationMass(b/2,d)).toReal and m=1+2/b,
+I(t)=H*(sqrt(t)/sqrt(c)+m*t),
+F(t)=H*(2*sqrt(t)/sqrt(c)+m*t),
+P(t)=H^2*(2*t/c+m^2*t^2),
+Theta(t)=A0*I(t)+2*A*F(t)+A^2*P(t).
+The derivative and physical-stability bounds involving Theta are NOW
+PROVED outputs, not merely proposed numerical coefficients. Their
+assumptions do not require regularity of the weight schedule.
+
+Exact remaining frontier:
+The sequence and its VALUE invariant are proved, as are the conditional
+genuine one-step derivative bound and actual physical weighted stability.
+This checkpoint does NOT yet prove an ALL-iterate derivative invariant,
+a common contraction horizon, density/derivative Cauchy convergence,
+a differentiable limit, ordinary-Bol finiteness, or the limit equation.
+C380 numerical common-time selection, C381 genuine all-iterate
+derivative induction and C382 actual density-iterate geometric/Cauchy
+estimates are independently owned NEXT-cycle scratch only, not included
+in this freeze or counted as completed here.
+
+The specified original q retains actual mass, density norm, spatial
+continuity, physical Duhamel/certificates, small-shift control and finite
+TOTALIZED-gradient ordinary norm in the admitted framework. None imply
+everywhere HasGradientAt. Derive the actual limit mild identity and finite
+ordinary-Bol comparison class BEFORE C278 identifies a limit with q.
+A pointwise Gaussian cap gives no spatial integrability on infinite volume.
+A true full-horizon time restart remains necessary.
+
+General source solution/gradient equivalence, external-flow existence,
+full physical contexts, weighted (5.88), Propositions 3.25, 7.2 and
+6.1--6.3, quantitative rates, full classical (A.5) and Theorem-1
+convergence remain open. Literal unit covering remains explicit, iff d<=4.
+No paper target is weakened and no signed-Q aggregate yields a termwise fact.
+
+The three protected Fable Lean hashes and locked PDF remain unchanged.
+The ignored Fable handoff changed externally between C281 and this
+integration; its observed SHA-256 is
+c6341bfed87606de84632d493a27fd615750884464abc02d03dc6ed05e4286d8.
+It is preserved, not modified by this integration. Root alone owns
+production, registries, ledgers, shared verification and Git.
+
+Verification:
+All five frozen scratch modules passed strict compilation at default
+resource limits with trust zero, warnings as errors and autoImplicit
+false. All twelve public scratch declarations passed their axiom audits,
+and complete independent and root frozen-source semantic reviews passed.
+All five promoted production modules passed fresh strict compilation with
+empty logs. Fresh stable-index scripts/verify.sh passed all ten checks:
+9962 build jobs, 1306 modules, 1307 trust-audited Lean files, 2754 internal
+import edges, 8754 public axiom-audited declarations and 10907 blueprint
+declarations. Only Classical.choice, Quot.sound and propext occurred.
+English documentation passed for 18 files and documentation links passed
+for 57 files and 11 local links. The absent Examples target was explicitly
+skipped, not reported as compiled. Separate strict umbrella compilation
+started AFTER the successful build and passed with an empty log.
+Only the four Verification suffixes are actualized after these gates;
+fresh English/link/whitespace checks and independent final saved-blob
+review are required before the local checkpoint. No push.

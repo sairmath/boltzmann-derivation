@@ -117,6 +117,7 @@ import Boltzmann.Estimates.IntervalCollisionMassBound
 import Boltzmann.Estimates.IntervalDuhamelAE
 import Boltzmann.Estimates.IntervalMassConservation
 import Boltzmann.Estimates.IntervalMassPropagation
+import Boltzmann.Estimates.IntervalSpatialDerivativeMeasurable
 import Boltzmann.Estimates.IntervalUnitMassConsequences
 import Boltzmann.Estimates.IntervalWeightedMass
 import Boltzmann.Estimates.IntervalWeightedVolterra
@@ -172,7 +173,11 @@ import Boltzmann.Estimates.PairFactorization
 import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
 import Boltzmann.Estimates.ParameterizedEssSup
 import Boltzmann.Estimates.ParameterizedSpatialDerivative
+import Boltzmann.Estimates.PhysicalFrozenGainLossCharacteristicContinuity
+import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianDerivativeBound
+import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianStability
 import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianValue
+import Boltzmann.Estimates.PhysicalFrozenGainLossIterates
 import Boltzmann.Estimates.PhysicalFrozenGainLossMeasurable
 import Boltzmann.Estimates.PhysicalFrozenGainLossSpatialDerivative
 import Boltzmann.Estimates.PhysicalFrozenGainLossStep
