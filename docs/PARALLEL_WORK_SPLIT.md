@@ -1461,3 +1461,28 @@ convergence and weighted quotient/multiplicity inputs remain explicit.
 The repaired target, all-dimensional/solution-class boundary and unproved
 main estimates are unchanged. Preserve Fable sources/current handoff.
 Existing ten-minute heartbeat only; later pause overrides. No push.
+
+## C294 integration and actual-prescription frontier
+
+Fixed scope: C433 full associated-reduction support covariance, C434
+input-specific raw-flow fiber transport, C435 actual supported operators,
+and C436 source-only convergence plus both literal associated integrals.
+C433/C434 are byte-identical promotions; C435 changes two imports and
+C436 one. The ledger records exact strict/audit/review/gate evidence.
+
+Exclusive ownership:
+- Root: C436 ignored source, all shared promotion, registries, English
+  ledgers, builds, final source/index verification and local Git.
+- Interval worker: C433/C435 frozen ignored sources and final receipts.
+- Velocity worker: C434 frozen ignored source and final receipt;
+  complete read-only tmp/codex-c437-actual-prescribed-conjugacy-frontier.md.
+- Independent reviewer: full frozen source/direct API/paper and index QA.
+
+C437 is OUTSIDE the C294 proof freeze, not a proof. Root read its entire
+final 240-line note. Its planned C435/C436 references are superseded by
+the actual cycle result, but its gate/oracle/uniqueness obstruction remains.
+Next proof selection must target genuine modified-certificate transport
+and actual governing-property compatibility, not another convergence
+wrapper. No all-point prescribed uniqueness or selected-target equality
+is supplied by the existing contexts. Preserve all Fable sources/current
+handoff. Existing ten-minute heartbeat only; later pause overrides.
