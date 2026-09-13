@@ -843,3 +843,35 @@ a C275 conclusion. Its eventual gradient passage must retain the paper
 carrier and a genuine derivative bridge; spatial-AE gradients, arbitrary
 nondifferentiable limsups and an unjustified upper Fatou step do not
 establish an ordinary gradient norm or everywhere differentiability.
+
+## C276: genuine norm propagation and the exact gradient boundary
+
+Actual small shifts now have a uniform ordinary Bol estimate linear in
+their norm, using the proved unweighted Volterra equation, finite SAME-q
+reserved-weight norm, genuine half-singular time L1 and scalar Gronwall.
+The source coefficient is independent of shift and time. T=0 uses actual
+initial equality; beta is retained by a proved weight comparison.
+
+Actual coordinate normalization cancels only a finite positive real
+radius. At differentiability points those quotients converge to true
+gradient coordinates; elsewhere the EXISTING mathlib totalized gradient
+is zero. A pointwise LOWER-liminf comparison, original closed-cell sup,
+genuine counting-lattice Fatou and exact finite-coordinate sum therefore
+bound this literal gradient-function norm by d times the increment
+coefficient. No upper-limsup Fatou claim is used.
+
+The full original-source representative theorem now keeps every prior
+field for ONE q and appends actual small-shift and finite totalized-
+gradient norm bounds. This is not a proof of every-point differentiability
+or of a norm bound for the unmasked canonical limsup field at bad points.
+Original initial regularity expressly requires real derivatives at every
+point, so the new numeric theorem must not silently discharge a stronger
+classical (A.5) interpretation or an arbitrary legacy gradientBound.
+
+The next exact prerequisite is genuine physical-Q differentiation under
+explicit true spatial derivatives. Its Gaussian derivative envelope and
+joint measurability can be proved without derivative/velocity continuity.
+Deriving every-point derivatives for the actual q still needs a true
+evolution/limit and representation bridge; Rademacher cannot supply
+a derivative at an arbitrarily fixed position for differentiation
+under a collision integral.

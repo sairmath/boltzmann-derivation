@@ -901,3 +901,30 @@ shared builds or Git; root owns those operations.
 C341 and the derivative audit are OUTSIDE C275. Protected Fable work is
 preserved. Work and the existing ten-minute heartbeat remain active
 until a new stop. Local checkpoints only; no push.
+
+## C276: one representative with propagated increment and totalized norm
+
+Root integrates C341--C347 as seven frozen modules, preserving original
+source inputs and all C273 fields of the SAME q. The actual small-shift
+bound, exact lower-limit gradient bridge and finite totalized-gradient
+norm are proved, but everywhere spatial differentiability and complete
+classical (A.5) are not. No canonical exceptional-point norm is inferred.
+
+C348 collision worker: a bounded genuine static HasFDerivAt formula for
+the physical signed collision operator under EXPLICIT actual all-point
+spatial derivatives and Gaussian density/derivative bounds. Preserve
+full partner-velocity times sphere measure, physical finiteness, exact
+four-term derivative integrand and true Gaussian integration. This does
+not assert the current q has the required all-point derivatives.
+C349 interval worker: derive joint measurability of a genuine parameterized
+derivative field from measurable real density and its actual HasFDerivAt
+witnesses, using the existing canonical gradient and Riesz bridge.
+No parameter topology or derivative/velocity continuity is assumed.
+These two dependencies are OUTSIDE the C276 snapshot.
+
+The independent reviewer checks frozen mathematical bodies, complete
+source fidelity and exact saved-blob verification. Root alone edits
+production, registry/ledger/support files, shared build state and local
+Git. Workers own their named ignored scratch/objects/logs only.
+Protected Fable work is preserved. The existing ten-minute heartbeat
+remains active until a later user stop; no new task or push.
