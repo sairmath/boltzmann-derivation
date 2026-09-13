@@ -8,58 +8,49 @@ audit trail.
 ## Current operational frontier (2026-09-12)
 
 USER RESUMED after the account switch on 2026-09-12. The existing
-ten-minute heartbeat is ACTIVE, using the same automation, interval and
-prompt. This supersedes historical pauses below; any later stop takes
-priority. The current integration is CYCLE 274, following verified C273
-at 49cc7bb. No push, usage reset or purchase is authorized.
+ten-minute heartbeat remains ACTIVE with the same automation and prompt.
+A later stop takes priority. Current integration: CYCLE 275, following
+verified C274 at d343f81. No push, usage reset or purchase is authorized.
 
-The unchanged ORIGINAL source now constructs ONE q retaining all C272
-fields: time/phase joint measurability, EACH-time EACH-v spatial-AE
-equality, finite values, Gaussian and weighted spatial Lipschitz bounds,
-finite uniformly bounded ORDINARY density Bol norm, actual unit mass,
-physical collision finiteness, every-characteristic continuity, exact
-original initial values and every-point genuine time-L1 plus Duhamel.
+The ORIGINAL source constructs ONE q with the full C273 record:
+time/phase joint measurability, EACH-time EACH-v spatial-AE equality,
+finite values, exact original initial values, physical collision
+finiteness, every-point time-L1 and Duhamel, every-characteristic
+continuity, the finite interval-CLASSICAL equation, actual unit mass,
+Gaussian control, weighted spatial Lipschitz bounds and finite ordinary
+density Bol norm. Its jointly measurable spatial vector field is the
+actual gradient on EACH-time EACH-v spatial-AE differentiability events,
+not a proof of everywhere spatial differentiability.
 
-This SAME q now also satisfies the finite interval-CLASSICAL equation.
-Actual collision continuity is proved by moving-curve Lipschitz control
-and true Gaussian dominated convergence, then the existing within-Icc FTC
-supplies the equation including endpoints and T=0. No desired collision
-continuity or new equation premise is added.
-The SAME q has one jointly measurable canonical spatial vector field,
-constructed from real coordinate difference-quotient limits. At EACH time
-and EACH velocity it is the actual Euclidean gradient on a genuine
-spatial-AE differentiability event, with exact weighted norm <= K.
+C274 supplies actual fixed-shift norm finiteness, a SAME-q Gaussian
+reserve above beta, and a LOCAL initial O(norm(h)) increment norm bound.
+C275 now proves the genuine actual increment Duhamel formula, ordinary
+closed-cell comparison, actual cell/norm time lower semicontinuity and
+measurability, and the UNWEIGHTED increment Bol-norm Volterra inequality.
+The countable dyadic majorant is measurable BEFORE Tonelli. Exact
+factor 4*C, full sphere, closed unit cells, nearby radius 2^n+2 and
+off-diagonal/null-endpoint reasoning are retained.
 
-The former failed C326 prototype and C327 design-only route are now
-verified production dependencies. Exact 4*C localized actual collision
-increments retain ordinary neighboring-cell suprema of the actual
-difference density, physical certificates, full sphere and explicit
-cover/time-gap premises. No global K or assumed supremum measurability
-replaces that local information.
+The stronger original reserved-weight density estimate transfers to
+the SAME q by the exact ordinary/essential bridge. It is not inferred
+from a weaker beta norm plus a Gaussian cap. This uniform finite norm
+gives actual increment finiteness BEFORE real conversion and genuine
+half-singular time L1. The actual initial-increment free term is uniformly
+O(norm(h)), from the original JOINT derivative bound and local cell sums.
 
-Three next-step prerequisites are now closed: actual fixed spatial-
-increment Bol finiteness from q's ordinary density norm; SAME-q stronger
-Gaussian control at any 0<gamma<2*beta (choose 3*beta/2 to retain final
-beta); and a LOCAL initial MVT increment-norm estimate proportional to
-norm(h), uniform for bounded shifts. The local gradient-cell sum and its
-true finiteness precede MVT and exact lattice multiplicity. No global K
-is summed over infinitely many cells.
-
-Next: the actual local-cell increment Duhamel comparison (C335 ignored
-scratch) and genuine temporal measurability (C336 ignored scratch),
-then uniform small-shift Volterra/Gronwall propagation and the explicit
-actual-gradient limit bridge. Do not mistake measurable AE gradients,
-uncontrolled nondifferentiable limsups or a global Lipschitz cap for
-ordinary gradient-norm summability.
-Everywhere spatial differentiability, complete (A.5), general solution-
+Next: assemble these proved dependencies with scalar Gronwall (C341
+ignored scratch, outside C275), then prove the exact actual-gradient
+limit/representation bridge. No arbitrary nondifferentiable limsup,
+AE derivative field or global Lipschitz cap supplies ordinary gradient
+summability or everywhere differentiability. Full (A.5), source solution-
 class equivalence, full physical contexts, main estimates and Theorem-1
-convergence remain open. Original exceptional values are not identified.
-The literal unit-ball cover is unchanged, explicit, and holds iff d<=4.
+convergence remain open. The target beta is unchanged; the literal
+unit-ball covering premise stays explicit and holds iff d<=4.
 
-Root owns production, registries, ledgers, full verification and local
-Git. Workers use disjoint ignored scratch and their own objects only.
-Protected Fable work is preserved. Exact three-module freezes, proof scope
-and verification receipts are recorded in C274 below.
+Root owns production, registries, ledgers, shared verification and local
+Git. Workers own disjoint ignored scratch and their own objects only.
+Protected Fable work is preserved. Six-module freezes, exact proof scope
+and verification receipts are recorded in C275 below.
 
 ### Historical operational snapshots (superseded by the current frontier)
 
@@ -10846,3 +10837,147 @@ The AFTER-build strict umbrella compile passed with an empty log.
 Final English checks passed for 18 files and documentation-link checks
 passed for 26 files / 11 links; final whitespace and exact saved-blob
 checks passed.
+
+## CYCLE 275: actual unweighted increment Volterra and genuine preliminaries
+
+This cycle follows clean verified C274 at d343f81.
+Source: locked arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189, especially the exact norm (1.15), joint initial bound (1.17),
+actual Duhamel (A.6), localization (A.9)--(A.10) and lattice summation.
+Locked PDF SHA-256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Original definitions, quantifier dependencies, measures, closed carriers
+and normalizations are unchanged. The same ten-minute heartbeat remains
+ACTIVE under the user's resumption. No duplicate automation or push.
+
+The literal spatial increment now satisfies a genuine UNWEIGHTED
+ordinary Bol-norm Volterra inequality. Its measurability is proved before
+the lattice/time interchange. The SAME representative's original-source
+reserved-weight density bound supplies actual finite increment norms
+and half-singular time integrability BEFORE real conversion. The genuine
+free increment term is uniformly O(norm(h)) from original initial data.
+These are composable proved dependencies, not yet the assembled evolved
+O(norm(h)) estimate or a gradient-norm conclusion.
+
+1. LocalizedSpatialIncrementDuhamel subtracts the SAME mild density's
+   shifted and unshifted Duhamel formulas only after BOTH actual time-L1
+   facts have been obtained. The difference is integrable and retains
+   the exact transported initial increment. The physical collision
+   identity uses the same certificates at admitted times. The ordinary
+   closed-cell comparison keeps factor 4*C, full sphere, radius 2^n+2
+   and actual nearby increment cells. Positive-gap localization is used
+   only on Ioo; genuine restricted-measure equality removes the single
+   diagonal when integrating on Ioc. No assumed local-supremum
+   measurability, integrability or desired inequality is needed here.
+2. SpatialIncrementNormTimeMeasurable proves that this literal increment
+   has spatial and characteristic continuity from q's actual real
+   continuities; its shifted characteristic has base (w.x+h,w.v).
+   The existing closed-cell theorem gives local lower semicontinuity,
+   then the actual ordinary and exponentially weighted countable sums
+   are lower semicontinuous and measurable on the exact closed-time
+   subtype. EVERY velocity and the closed ball boundary are retained.
+   Values may be infinite; measurable toReal does not imply finiteness.
+   No equation for the increment, velocity regularity, joint density
+   measurability or assumed scalar-norm measurability is inserted.
+3. SameRepresentativeReservedNorm retains C270's ORIGINAL unweighted
+   every-velocity spatial-essential bound at the stronger reserved
+   weight, before its previous weakening to beta. Its uniform bound
+   extends to T=0 via actual initial equality and joint initial norm.
+   The exact C314 ordinary/essential equality at THAT reserved weight
+   transfers it to the SPECIFIED spatially continuous q with EACH-v
+   spatial-AE equality. This is NOT higher-weight summability inferred
+   from a lower-weight norm plus a Gaussian cap. Its finite coefficient
+   is uniform in admitted time; no representative is chosen again.
+4. SpatialIncrementDuhamelSummation derives actual dyadic-majorant time
+   measurability from the genuine local increment lower semicontinuity,
+   restricts it from Icc to the actual Ioc, and only THEN uses Tonelli.
+   The unweighted lattice multiplicity and Gaussian dyadic summation
+   give the exact coefficient
+     4*collisionLocalizationMass(betaBase,d)*C
+       *ofReal((2/sqrt(c))*exp(c/(8*T)))
+       *dyadicBolLocalizationCoefficient(c/(8*T),d).
+   It is proved finite for positive betaBase,c,T and finite C separately.
+   Summing the actual local comparisons gives ordinary increment norm
+   <= actual initial-increment free norm + the half-singular Volterra
+   integral with this coefficient. The evolving norms may be infinite;
+   no desired finite norm or evolution estimate is a premise.
+   Zero target time and singleton intervals remain in the extended
+   comparison; numerical finiteness is not claimed at zero horizon.
+5. SpatialIncrementNormPreliminary uses exact C274 multiplicity to bound
+   the actual increment by (card(radius norm(h)+2)+1)*M, where M bounds
+   the SAME q's ordinary density norm. The increment is genuinely finite
+   BEFORE any toReal inverse or real norm inequality. C336 gives the
+   actual restricted scalar measurability, and this finite uniform real
+   bound proves genuine half-singular time-product integrability.
+   Desired increment finiteness, L1 or Volterra is not an extra premise.
+   C337 supplies the required uniform q bound at the unchanged reserved
+   schedule from the original source; no auxiliary lattice-weight limit
+   needs to be repeated for this increment preliminary step.
+6. InitialIncrementFreeTransport extends the existing free-transport
+   comparison to an arbitrary literal nonnegative density, uses the
+   proved reserved/decreasing weight comparison and includes zero time.
+   Applying C274's LOCAL initial increment estimate at source weight
+   2*beta bounds the actual transported increment by
+     ofReal(norm(h))*theoremOneFreeTransportCoefficient
+       *card(radius R+2)*ofReal(B0), for norm(h)<=R.
+   Fix R=1 for a coefficient uniform in small shifts and admitted time.
+   No global gradient constant is summed over cells and no initial
+   derivative continuity or new norm hypothesis is assumed.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/LocalizedSpatialIncrementDuhamel.lean | 177 | 9544 | 2 | 3 | 0 | a54e45376e591eb933a5b057e33e11ac5302a211a78d46d25a729d8d84156e8f |
+| Boltzmann/Estimates/SpatialIncrementNormTimeMeasurable.lean | 157 | 8412 | 3 | 4 | 0 | 8b4a3429d879a890125effbad2c7313e5e65c57e1ff063a2867c886df2374569 |
+| Boltzmann/Main/SameRepresentativeReservedNorm.lean | 115 | 6090 | 1 | 2 | 0 | 7ae95c52b074adc7922761dd690973fc907da189b16bd6c32c7b582a714053ca |
+| Boltzmann/Estimates/SpatialIncrementDuhamelSummation.lean | 208 | 11005 | 3 | 4 | 1 | e0be5a3a5eeae9f65598327341e3fa42410b8d190a99359d7e0cef45f6628392 |
+| Boltzmann/Estimates/SpatialIncrementNormPreliminary.lean | 109 | 5909 | 3 | 3 | 0 | 409e23145ecade3883bb3123b52c4e2da99bba066a98191ced8bb33ff8a0f4b1 |
+| Boltzmann/Main/InitialIncrementFreeTransport.lean | 102 | 4651 | 2 | 2 | 0 | 9516dc4f2f1e1aab98b57fcd24e7a15138f26a02a8e6d754c2a13ad4810b79f0 |
+
+Six modules: 868 lines / 45611 bytes / 14 imports / 18 explicit public
+declarations (2 definitions and 16 theorems) / 1 private theorem.
+Both public registries append exactly those 18 FQNs once in source order,
+excluding the private helper. Three scratch import substitutions add
+27 bytes; four sources are byte-identical to final frozen scratches.
+Promotion changes only resolved imports, never mathematical bodies.
+Complete frozen sources are read by root and independent reviewers.
+
+Remaining exact frontier:
+Actual local and unweighted increment evolution, time measurability,
+reserved SAME-q norm finiteness, genuine half-singular time L1 and the
+uniform local initial free term are NOW CLOSED as stated. The generic
+bridges keep actual representation fields explicit; C273 already
+constructs those fields for one q from unchanged original inputs.
+C341 is disjoint ignored work assembling these exact dependencies with
+the proved scalar Gronwall theorem into uniform small-shift propagation.
+It is outside this checkpoint and is not claimed complete here.
+
+Passing uniform difference quotients to an ordinary actual-gradient norm
+still needs an explicit, correctly quantified derivative/representation
+bridge. Mere spatial-AE differentiability or a canonical limsup at
+nondifferentiable points is not everywhere differentiability or a Fatou
+upper bound. No gradient carrier or paper norm is silently changed.
+Everywhere spatial differentiability, differentiated physical identities,
+full (A.5), general solution-class equivalence, full physical contexts,
+weighted (5.88), Propositions 3.25, 7.2 and 6.1--6.3, quantitative rates
+and Theorem-1 convergence remain open. The original target beta is not
+lowered; the explicit unit-ball cover remains valid iff d<=4.
+Protected Fable work is untouched. Any later user stop takes priority.
+Local checkpoints only; no push.
+
+Verification:
+All six frozen scratch sources and production modules passed strict
+compilation with trust zero, warnings as errors and autoImplicit false,
+with empty successful compile logs; all public axiom audits and complete
+independent semantic reviews passed. Stable-index verification passed
+all ten gates: 9924 build jobs, 1268 modules, 1269 trust-audited Lean files,
+2671 internal edges, 8645 audited public declarations and 10798 blueprint
+declarations. Only propext, Classical.choice and Quot.sound occur.
+English checks passed for 18 files; documentation links passed for
+27 files with 11 local links. Gate 9 explicitly skipped the absent
+Examples target, not an examples compilation. The log ends with
+All local verification checks passed. The AFTER-build strict umbrella
+also exited zero with an empty log. Final documentation, whitespace and
+exact saved-blob checks follow before the local-only checkpoint;
+only these four identical Verification paragraphs change after gates.
