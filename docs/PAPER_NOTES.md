@@ -1347,3 +1347,27 @@ target well-definedness is plainly a residual premise of this pointwise
 route. Variable-terminal reduction transport, real history-local oracle
 compatibility and supported shear composition still need actual proofs.
 No weighted (5.88), Proposition 3.25, 7.2 or Theorem 1 is asserted.
+
+## C296: final shear and exact variable-terminal reduction transport
+
+Printed pages 57--59, especially (5.93) and Footnote 9, prescribe
+REAL positive-part final displacement. C440 retains the sentinel
+ellHi+1 and proves root displacement zero. Actual coordinate assembly
+reduces T2 to the nonroot measurable equivalence, whose phase-wise
+volume preservation lifts to the genuine product measure. A separate
+L1 iff accompanies the real integral identity; no default-zero integral
+argument establishes a convergence hypothesis.
+
+Printed pages 28--34, especially Definition 3.8 and Footnote 6, require
+a different terminal convention from Definition 3.22's fixed duration.
+C442 preserves the whole closed terminal band and actual last endpoint.
+It transports every structural/event/side/ownership field, including
+the zero-layer case, but assumes real all-time trajectory conjugacy.
+Full reduction covariance does not establish closed-history locality,
+independence from outgoing germs, oracle equality or layer selection.
+
+The final-shear measure effect is now proved. Initial T1 still needs
+its literal Q/link bridge; true source well-formedness already says
+linked endpoints start at one. Supported flow composition and the
+weighted source-class/multiplicity identity (5.88) remain separate.
+No Proposition 3.25, 7.2 or Theorem 1 conclusion is asserted.

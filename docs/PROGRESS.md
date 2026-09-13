@@ -36524,3 +36524,138 @@ Full verification log SHA256:
 Independent staged-12-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. No push.
+
+## CYCLE 296: literal final-shear integration and variable-terminal reduction transport
+
+Date: 2026-09-13 PDT / UTC. Previous verified checkpoint: C295 at
+2764db7a897710effdeb91c0061db0696ef2fb6a, committed at 07:07:54 PDT.
+This 14:36 UTC heartbeat resumed from its clean tracked index/worktree.
+The durable goal remains usageLimited; only actual execution is reported.
+Existing ten-minute heartbeat unchanged; any later pause overrides.
+No duplicate automation, purchase, reset, permission expansion or push.
+
+Locked source: complete printed pages 28--34 and 57--59 reread, including
+Definitions 3.8, 3.15, 3.17, Footnote 6 and Definitions 3.22--3.23;
+Figure 11, (5.85)--(5.96), both literal shears and Footnote 9.
+Pages 33 and 58 visually inspected with the read-only PDF workflow.
+PDF SHA256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No paper definition, quantifier, layer convention or normalization changed.
+
+Frozen scope: C440 and C442, TWO byte-identical production promotions,
+298 lines, 15372 bytes, four production imports and eleven public
+declarations (six theorems, five definitions). C442 has two private
+helpers (one definition, one theorem), excluded from both public registries.
+C440 has no private declarations.
+
+Production source hashes:
+Boltzmann/Molecule/Equation593NonrootShear.lean
+a4b09fc6cf2932de314e79fa5fee6832f683de5fde3e29ee62dac82d1b20eda5
+Boltzmann/Molecule/PrescribedReductionIsoTransport.lean
+ede20f97e43f7237c5b3e750c769e769cefb49e6a39545cda4635593c38baf45
+
+Exact new public declarations, in registration order:
+- `Boltzmann.Molecule.equation593FinalShearDuration`
+- `Boltzmann.Molecule.equation593FinalShearDuration_root`
+- `Boltzmann.Molecule.equation593FinalShear`
+- `Boltzmann.Molecule.equation593NonrootShearMeasurableEquiv`
+- `Boltzmann.Molecule.equation593FinalShear_assemble`
+- `Boltzmann.Molecule.measurePreserving_equation593NonrootShear`
+- `Boltzmann.Molecule.integrable_equation593FinalShear_fixedRoot_iff`
+- `Boltzmann.Molecule.integral_equation593FinalShear_fixedRoot`
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.isoTransport`
+- `Boltzmann.Molecule.PrescribedTopologicalReduction.isoTransport_eventTime`
+- `Boltzmann.Molecule.ZeroLayerPrescribedTopologicalReduction.trajectoryTransport`
+
+What is proved:
+- C440 implements the actual final T2 in (5.93), with REAL positive
+  part max ((ellHi : Real) - (finishLayer line).endpointIndex) 0 * tau.
+  The actual root sentinel gives zero displacement, not an extra premise.
+  Through the supplied normalized chart, full T2 assembly equals assembly
+  of the SAME root configuration and the sheared nonroot configuration.
+  Its actual measurable equivalence is coordinatewise free transport
+  on precisely the finite NonrootLine carrier. The established one-phase
+  volume theorem and genuine product measure prove measure preservation.
+  A separate real Integrable iff supplies both L1 directions, and the
+  fixed-root real integral is unchanged. The unconditional totalized
+  integral identity is NOT used to infer particular integrability.
+  No epsilon prefactor, root, label, phase coordinate or carrier changes.
+  Arbitrary real tau and empty nonroot carriers are allowed.
+- C442 transports the ACTUAL positive-layer PrescribedTopologicalReduction
+  along a complete MoleculeDataIso and genuine all-time trajectory
+  conjugacy. SAME tau and variable terminal are retained, with the full
+  closed terminal band, every earlier-layer window and the final window
+  ending at that actual terminal. Target well-formedness and admissibility
+  on [0,terminal] are derived. The actual maximal ov-segment/piece
+  equivalence, bijective C-events, injective O-events, BOTH incidence
+  sides with temporal approach, strict parent order, and complete
+  same-line particle ownership all transport. Each mapped atom keeps
+  its exact event time. The zero-layer alternative also transports:
+  collision absence follows from the inverse actual occurrence
+  equivalence, and line-to-piece ownership follows from inverse
+  coordinate composition. Positive epsilon/tau and dimension at least
+  two are inherited from the source certificate, not new target premises.
+
+Exact boundary:
+C440 closes the final-shear measure/integral effect ONLY. It does not
+prove source convergence or the supported lifespan/flow/operator
+composition (5.92)--(5.94). C442 is FULL-TRAJECTORY certificate transport,
+requiring genuine all-time conjugacy; it does not identify reductions
+from closed histories, remove terminal outgoing-germ dependence, select
+Footnote-6 layer indices or compare independently selected oracles.
+C295's actual integral consumer still requires actual governing
+compatibility on corresponding admissible prefixes, all-input uniqueness
+at the SAME target gate, compatible stored charts and source convergence.
+No AE fact at another gate or domain discharges those pointwise inputs.
+Global input/measure decomposition (5.90)--(5.91), weighted
+source-quotient/multiplicity (5.88), physical Proposition 3.25, 7.2,
+main estimates 6.1--6.3, rates and Theorem 1 remain open.
+General solution/gradient/A.5 equivalence, external-flow existence and
+the literal-cover/all-dimensional boundary remain explicit.
+
+Next owned dependencies, OUTSIDE this two-module freeze:
+C443 targets literal INITIAL T1, genuine initial-link invariance derived
+from source well-formedness, and the Q/input bridge at lowest layer one
+with the SAME explicit boundary choice. C444 targets the actual
+AdmissibleHistory subtype equivalence at the SAME closed prefix, using
+genuine admissible extensions, not merely unconstrained history relabeling.
+Neither assigned target is claimed proved here. No shared worker builds.
+Root owns shared production, registries, English ledgers, builds and Git.
+
+Locked PDF and all three protected Fable source hashes remain unchanged.
+Current ignored external Fable handoff SHA256 remains
+c6341bfed87606de84632d493a27fd615750884464abc02d03dc6ed05e4286d8.
+
+Verification:
+Frozen scratch C440 strict2 session 84128 and all-public audit 77198
+exited zero and were explicitly reaped; its first strict 53391 exited
+one and was reaped, requiring only root-subtype and real-integrand
+elaboration adapters. C442 first strict 78200 and all-public audit 4845
+exited zero and were reaped without a source correction.
+All strict/audit commands used --trust=0 -DwarningAsError=true
+-DautoImplicit=false and default resource limits. All ELEVEN public
+exports use only propext, Classical.choice and Quot.sound.
+C440 and C442 all-public audit log SHA256, respectively:
+8abffd5b038bbfb62f2346fe87ccfe318a2def3b6c233c658807f63024db7463
+9cc4fbd1a4404a449689ca58728e009a26784042997ecfa0005e3303137d4d06.
+Root and independent FULL final-source/direct-API/paper/evidence reviews
+are CLOSED PASS for both frozen sources, separately from compilation.
+Byte-identical production sources passed fresh default strict checks
+with their own production objects: sessions 8579 and 90406 exited zero
+and were explicitly reaped; both logs are empty.
+Full stable-index scripts/verify.sh passed all ten local checks:
+10019 build jobs, 1363 umbrella modules, 1364 trust-scanned Lean files,
+2870 internal import edges, 8850 public axiom-audited declarations and
+11003 blueprint declarations. English checks passed for 18 documentation
+files, and links for 129 files with 11 local links. The absent Examples
+target was explicitly skipped, not claimed compiled.
+Full verification session 19181 and separate AFTER-build strict umbrella
+session 69878 exited zero and were explicitly reaped. The umbrella used
+trust zero, warnings as errors, autoImplicit false and default resources;
+its log is empty. The full verification log ends with
+All local verification checks passed.
+Full verification log SHA256:
+04f06653350038f98539689d5033f5843939b315b57df28f5bd1f9d6289821e5.
+Independent staged-11-blob preflight passed. Only these four Verification
+suffixes are updated after gates; final saved-blob QA is required before
+the local checkpoint. No push.
