@@ -1038,6 +1038,7 @@ import Boltzmann.Main.FullHorizonSpatialDifferentiability
 import Boltzmann.Main.InitialIncrementFreeTransport
 import Boltzmann.Main.InitialMaxwellianSpatialDensityBoundary
 import Boltzmann.Main.LocalClassicalAEComparison
+import Boltzmann.Main.MaxwellianAEInvariance
 import Boltzmann.Main.MeasurableAllVelocityRepresentative
 import Boltzmann.Main.OriginalAllVelocityIncrement
 import Boltzmann.Main.OriginalPointwiseDuhamel
@@ -1123,6 +1124,7 @@ import Boltzmann.Main.TheoremOneFixedVelocityCollision
 import Boltzmann.Main.TheoremOneFixedVelocityPreliminary
 import Boltzmann.Main.TheoremOneFreeTransport
 import Boltzmann.Main.TheoremOneMassNormalization
+import Boltzmann.Main.TheoremOneRegularRepresentativeReduction
 import Boltzmann.Main.TheoremOneSpatialRepresentative
 import Boltzmann.Main.TheoremOneWitnessIndependence
 import Boltzmann.Main.TimeContinuousSpatialRepresentative
@@ -1326,6 +1328,7 @@ import Boltzmann.Spikes.FlowTotalization
 import Boltzmann.Spikes.GrandCanonical
 import Boltzmann.Spikes.MainEstimateContext
 import Boltzmann.Spikes.MoleculeRepresentation
+import Boltzmann.Statistical.ComparisonDensityAEInvariance
 import Boltzmann.Statistical.ConfigurationAppend
 import Boltzmann.Statistical.ContactBoundary
 import Boltzmann.Statistical.Correlation
@@ -1341,6 +1344,7 @@ import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
 import Boltzmann.Statistical.HardSphereEvolution
 import Boltzmann.Statistical.KnownSliceInitialRegularity
 import Boltzmann.Statistical.OriginalCorrelationFinite
+import Boltzmann.Statistical.SpatialAEPhaseEquality
 import Boltzmann.Statistical.SymmetricDensity
 import Boltzmann.Statistical.TheoremOneInitialRegularity
 import Boltzmann.Statistical.ZeroTimeCorrelationRepresentation
