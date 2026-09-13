@@ -36659,3 +36659,156 @@ Full verification log SHA256:
 Independent staged-11-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. No push.
+
+## CYCLE 297: integrate Fable's remaining five deliverables with exact scope (2026-09-13)
+
+Base: verified C296 at 26df35740498ce87ff45706f6b5a3b5fe50b22c0.
+The user explicitly requested merging all completed Fable work and assigning
+its next tasks. The first three Fable modules were already integrated in
+C242 at 8c5da89; they are not duplicated. This batch promotes the remaining
+five delivered proof modules, not a proof of all remaining Fable objectives.
+
+### Source and mathematical scope
+
+Locked paper SHA256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Complete relevant printed-page context was reviewed: 14, 25--34, 62--64
+and 96--98. Definition 3.19 connection, corrected Definition 3.20 carriers,
+Definition 7.1 counts and Proposition 7.2's actual constant convention
+are kept distinct from implementation-only natural-cap hypotheses.
+
+The original-layer exact-component bridge proves equal component owners
+iff the occurring lines are equal or connected through the actual layer
+atom set. The equality case is essential for atom-free singleton owners.
+No arbitrary atom-only component bijection or connective premise is added.
+
+Definition-7.1 crossing, recollision, linked-particle and rho counts,
+bounded fixed-size/rho sub-fibers, their finiteness, and the finite double-sum
+root-fiber reduction are now available in production. The root-fiber map
+retains the class, so its injectivity does not require count invariance.
+The separate full incidence/molecule isomorphism proof gives actual count
+invariance, all-representative membership and disjoint size/rho sub-fibers.
+It retains selected endpoints, loops/parallel edge identities, inside-set
+connectivity and initial links; integer recollision equality precedes toNat.
+
+The logarithmic bounds cover ALL raw lines and ALL atoms for the existing
+natural-cap ExactIsFRepresentative. Their explicit exponent depends only on
+scaleDimension and L; smallness and positive-dimension premises are retained.
+They are valid auxiliary bounds, not closure on the paper's real-scale F.
+
+The submitted unproved counting candidate quantified a single C before d,
+and Cstar before arbitrary parameter records. Definition 1.6 instead allows
+C to depend on (d, tfin, beta, A, B), but not L; Gamma is fixed by d and
+epsilon is sufficiently small after the constant choices. Also, the existing
+natural recurrence raises floor(abs(log epsilon)), whereas (1.32) raises
+the real scale itself. Terminal rounding equivalence does not identify later
+cardinality thresholds. Neither a real-scale class bridge nor the literal
+Proposition 7.2 counting inequality follows from these auxiliary statements.
+
+Integration preserves every mathematical body and quantifier order, modulo
+five explicit public-symbol renames and production import substitutions.
+Only comments and misleading API labels are corrected; no hypothesis is
+weakened and no new mathematical assumption is added. The two candidate
+names are Proposition72NaturalCapUniformCountingStatement and its F variant;
+the family and finite-fiber helper use proposition72NaturalCapFamilyF.
+The conditional sum consumer is now
+nat_card_exactDefinition320FRootFiber_le_of_naturalCapUniformCounting.
+There are no compatibility aliases restoring the misleading old labels.
+
+### Frozen production and original deliveries
+
+Boltzmann/HardSphere/ExactLayerComponentDefinition319Bridge.lean
+Production SHA256: b5ed0ccf1be1ba31ff21820ecbbf924760910866b428e04ee37ba685fb55fce8
+119 lines / 5712 bytes / Boltzmann.HardSphere.LayerCutRootConditions,Boltzmann.Molecule.LayerCutConnections imports / 4 public declarations.
+Original: ScratchFableP72ComponentBridge.lean
+Original SHA256: b5ed0ccf1be1ba31ff21820ecbbf924760910866b428e04ee37ba685fb55fce8
+
+Boltzmann/HardSphere/Proposition72NaturalCapCountingScope.lean
+Production SHA256: e3fc495f0e395a71e14dd489fdd6b26e8a10d47f35eec18547d742e9cba817e0
+250 lines / 12986 bytes / Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite imports / 20 public declarations.
+Original: ScratchFableP72B24Statement.lean
+Original SHA256: dcb3c3f71cf01cacf357556a7f889401139465cddbcbb697c15becda70263610
+
+Boltzmann/Estimates/Proposition72NaturalCapLogarithmicBounds.lean
+Production SHA256: 01e00727cda9e097345ecfb8f02043a28ccbe8ffc3fa7576cfce0ce7afa4ded1
+287 lines / 14267 bytes / Boltzmann.HardSphere.ExactDefinition320RawCarrierBounds,Boltzmann.Estimates.PageSixtyTwoStepTwoFixedScales imports / 14 public declarations.
+Original: ScratchFableP72B24LogBounds.lean
+Original SHA256: fef59bf176ed167841244daa742ad32f2ae8f63ca7abd8d58ac887cbd3596112
+
+Boltzmann/HardSphere/Proposition72FiberReduction.lean
+Production SHA256: 63ff102db411a6010ba4993fdaa4fb6834af10f4e5db36b2a7d2f043125084ef
+127 lines / 6370 bytes / Boltzmann.HardSphere.Proposition72NaturalCapCountingScope imports / 5 public declarations.
+Original: ScratchFableP72B24FiberReduction.lean
+Original SHA256: 5b197ec114c75e3261bc9ea2131fd45aa2864f9b44743eca139fd7c06882ab8b
+
+Boltzmann/Molecule/Definition71IsomorphismInvariance.lean
+Production SHA256: e2be902cb4fbad12347a092d9c9d6623c89a2200ff0f4b32855e37e8602ca11c
+463 lines / 21869 bytes / Boltzmann.HardSphere.Proposition72NaturalCapCountingScope,Boltzmann.Molecule.InitialLinkEndpointIsomorphism imports / 35 public declarations.
+Original: ScratchFableP72B24Invariance.lean
+Original SHA256: d74590f2f92d48a4d70e389fd26891c4c2a78d32797d0499c629f36fe9dbff1c
+
+Total: 1246 lines / 61204 bytes / 8 imports / 78 public declarations:
+57 theorems, 18 definitions, 2 abbreviations and 1 instance; zero private.
+All 78 explicit public declarations are registered exactly once in each
+of blueprint/lean_decls and scripts/AxiomAudit.lean, in source order.
+Fable's old invariance audit covered only 32 of its actual 35 exports.
+The fresh audit includes the previously omitted bondEdgeEquiv_val,
+atomInEquiv_val and AtomLayer.castEquiv_apply; no helper is silently excluded.
+
+All eight original Fable proof sources are preserved. The external handoff
+was updated by its owner during this integration, from SHA256
+c6341bfed87606de84632d493a27fd615750884464abc02d03dc6ed05e4286d8
+to the observed 999-line snapshot SHA256
+a3fe141c0d876d1cb1427684f66da58ca49fe125f1a340eac512bc6fd3a30188.
+Root read the new Section 4D but did not overwrite that file. Its legacy
+versus corrected carrier route audit is not a new quantitative proof or a
+proof that no alternative enumeration exists. No legacy/corrected F
+equivalence is inferred.
+
+### Remaining work and ownership
+
+Fable's completed B1--B2.3 and delivered B2.4a--c infrastructure is integrated.
+Next assignments are in the latest PARALLEL_WORK_SPLIT entry: actual
+per-layer graph/forest quantitative encoding and exact adjacent-layer
+subset/matching counting, then reuse the C249 initial-forest choice bound
+and supply a paper-faithful real-parameter/constant assembly. Finite carriers
+and an unproved counting candidate are not the quantitative conclusion.
+
+Codex retains supported lifespan/flow composition (5.92)--(5.94), actual
+global input/measure decomposition, weighted source-quotient/multiplicity
+(5.88), and the analytic/source-solution seams. C443 initial T1 and C444
+admissible-history equivalence are separate ignored reviewed prototypes,
+outside this Fable integration and not yet production checkpoints.
+C295 governing-to-integral consumers retain their genuine gate,
+all-input uniqueness, stored-chart and source-convergence requirements.
+Propositions 3.25 and 7.2, main estimates 6.1--6.3 and Theorem 1 remain open.
+No AE-to-pointwise, selected-oracle, or physical-flow existence conclusion
+is inferred. Existing ten-minute heartbeat unchanged; later pause overrides.
+The durable goal remains usageLimited; no duplicate automation or reset.
+
+### Verification
+
+All five production strict runs passed with trust zero, warnings as errors,
+autoImplicit false and default resources: sessions 23737, 85029, 90830,
+89374 and 44203 each exited zero and were explicitly reaped; logs are empty.
+Fresh production all-public audit session 65894 likewise exited zero and
+was explicitly reaped. Its 78 outputs match all 78 expected names in order;
+only propext, Classical.choice and Quot.sound occur. The log contains
+150 lines / 9572 bytes, SHA256:
+ddeadd83ad9ef29f0fcb73d223d6914bef188791c308eba11eabd5037b54cb6f.
+Root and independent full source/direct-API/paper and final-delta reviews
+are CLOSED PASS. All ten shared verification checks passed: 10024 build jobs,
+1368 production modules, 1369 trust-scanned Lean files, 2878 import edges,
+8928 public axiom-audited declarations and 11081 blueprint declarations.
+English checks passed for 18 documentation files, and links for 132 files
+with 11 local links. The absent Examples target was explicitly skipped,
+not claimed compiled. Full verification session 64971 and separate
+AFTER-build strict umbrella session 2012 exited zero and were explicitly
+reaped. The umbrella used the same strict flags and default resources;
+its log is empty. The full verification log ends with
+All local verification checks passed.
+Full verification log SHA256:
+7fc2557422dd68a19a174fb67b95a9ffca086be527101f8ec1623028254057cf.
+Independent staged-14-blob preflight passed. Only these four Verification
+suffixes are updated after gates; final saved-blob QA is required before
+the local checkpoint. The production freeze remains unchanged. No push.

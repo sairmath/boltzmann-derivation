@@ -1532,3 +1532,120 @@ equality, physical all-point uniqueness, supported flow composition,
 source convergence or weighted (5.88). Preserve Fable sources/current
 handoff. Existing ten-minute heartbeat only; later pause overrides.
 No resource changes, shared worker builds or push.
+
+## C297: renewed Fable assignments after complete delivery integration (2026-09-13)
+
+This is the current Track B assignment, superseding the historical pending
+B1--B2.4c delivery statuses above. The user explicitly authorized Codex to
+merge all completed Fable work and arrange more work. All eight delivered
+proof modules are represented in production: three at C242 and five at
+C297. This document does not start or send a message to an external Fable
+session. Read the latest CC_HANDOFF and verification ledger before work.
+
+Use the production imports, especially:
+- Boltzmann.HardSphere.ExactDefinition320FRootFiberFinite
+- Boltzmann.HardSphere.ExactLayerComponentDefinition319Bridge
+- Boltzmann.HardSphere.Proposition72NaturalCapCountingScope
+- Boltzmann.HardSphere.Proposition72FiberReduction
+- Boltzmann.Molecule.Definition71IsomorphismInvariance
+- Boltzmann.Estimates.Proposition72NaturalCapLogarithmicBounds
+- Boltzmann.HardSphere.Equation571InitialForestChoiceCount
+- Boltzmann.Combinatorics.PlaneTreeCounting
+
+Do not import duplicate ScratchFable versions of these declarations.
+Do not repeat finiteness, raw-size, rho-invariance or fiber-cover proofs.
+Inspect current declarations before treating an old handoff gap as open.
+
+### Fable B2.4d: actual per-layer quantitative graph/forest encoding
+
+Priority 1. Use a fresh ignored ScratchFableP72B24ForestEncoding.lean,
+after checking that the name is not already owned by an active proof.
+Work parameter-free on exact finite carriers first.
+
+Construct a genuine finite code/cover for the actual full single-layer
+molecule, including C and O atoms and their bond graph. Keep raw line
+identities, serial particle paths, fixed/free/empty ends, top/bottom data,
+lifespans, root labels and all decorations required by the actual
+isomorphism relation. An unlabeled C-skeleton tree alone is insufficient.
+
+Prove coverage and the implication that equal complete codes determine
+isomorphic molecules, or an equivalent exact fiber-control theorem.
+Do not assume injectivity, reconstruction, a desired cardinality bound
+or an unproved source-to-code correspondence. The existing plane-tree
+count may be consumed only after an actual encoding/reconstruction bridge.
+
+Account for the bounded-degree forest and additional bonds quantitatively.
+The paper's extra-edge factor is m^(2R), not m^R. Retain possible loops
+and parallel edge identities and explain all decoration factors. Deliver
+a real per-layer cardinality inequality, not another Finite instance or
+a package whose fields assume the missing encoding/counting facts.
+
+### Fable B2.4e: literal adjacent-layer subset and matching choices
+
+Priority 2, independent of the forest combinatorics where possible.
+Use fresh ignored ScratchFableP72B24LayerMatchingCount.lean after ownership
+check. Start with the actual finite adjacent-layer line carriers and
+specified crossing size s. Prove the exact two-subset choice count.
+
+Bridge those choices to actual matching data. If a bijection between
+chosen subsets remains part of the data, count its multiplicity explicitly
+or prove it redundant under the actual isomorphism relation. Do not
+silently drop an s! factor or assert two subsets determine a bijection.
+Any alternative factor absorption must be proved and source-mapped.
+
+Preserve root labels, retained fixed ends, literal carriers and all
+normalizations. First close the finite combinatorial theorem; only then
+derive logarithmic estimates under the correct source hypotheses.
+
+### Subsequent B2.4f/g: reuse and paper-faithful assembly
+
+Consume the existing C249 Equation571InitialForestChoiceCount instead of
+reproving initial-set/forest selection. Its theorem counts the selected
+initial subset and full-support forest, including the empty case; still
+prove the consumer map from actual molecule initial-link choices. It does
+not itself realize every counted forest as a molecule. Combine only
+genuinely proved per-layer and matching bounds, retaining size/rho data.
+
+Before claiming Proposition 7.2, supply the exact paper real-scale and
+constant/small-epsilon interface. NaturalCapUniformCountingStatementF is
+an UNPROVED auxiliary candidate with stronger quantifiers; it is not
+the paper theorem and must not be treated as a proved assembly input.
+A_terminal = floor(abs(log epsilon)) does not by itself bridge the
+iterated real recurrence. Prototype a conservative real-cap generalization
+or exact all-layer cardinality translation; report any shared definition
+change to root before touching production. Preserve the allowed
+(d, tfin, beta, A, B) dependence of C and independence from L, Gamma(d),
+and the subsequent Cstar/epsilon dependency order.
+
+Do not postulate or seek an unsupported legacy/corrected F equivalence.
+The new external handoff Section 4D is a route audit, not proof of a
+quantitative bound or permission to change a current target silently.
+Check actual current consumers before declaring an enumeration stranded.
+The legacy infinitude contradiction retains its witnessed strict
+multi-layer representative and, for a capped package, root-cap membership.
+Predicate non-equivalence alone does not disprove an arbitrary fiber
+equivalence. Migrating (3.16)--(3.20) also involves fError, t, tError,
+fTruncation and actual integral data, not just a regular-F enumeration.
+
+### Ownership, verification and return contract
+
+Fable owns only its new unique ignored scratch proofs, own object files,
+and unique verification logs/receipts. Root owns production promotion,
+shared definitions, umbrella, registries, English ledgers, shared builds
+and Git. Preserve all original Fable deliveries and the external handoff;
+no destructive operation, resource change or push.
+
+Return exact source hashes, COMPLETE relevant paper context and source
+mapping, full explicit public-declaration census (including simp helpers),
+strict compilation with trust zero, warnings as errors, autoImplicit false
+and default resources, and a fresh audit of every public declaration.
+Record actual exit codes and explicitly reaped sessions. No sorry, admit,
+project axioms, unsafe, native_decide, partial or implemented_by.
+If blocked, record the precise mathematical obstruction and pursue the
+independent finite-count task; do not repackage the obstruction as a premise.
+
+Codex retains Track A: supported lifespan/flow composition, actual global
+source/input and measure decomposition, and weighted identity (5.88),
+plus the analytic/source-solution seams. Reviewed ignored C443/C444 are
+its next integration queue, outside the Fable C297 batch. Existing
+ten-minute heartbeat only; later pause instructions take precedence.
