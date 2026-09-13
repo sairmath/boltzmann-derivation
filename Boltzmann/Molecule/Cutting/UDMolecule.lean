@@ -249,6 +249,7 @@ noncomputable def udBondsBetween (M : RawIncidence)
     (hbond.parentAtom e ∈ X ∧ hbond.childAtom e ∈ W) ∨
       (hbond.parentAtom e ∈ W ∧ hbond.childAtom e ∈ X)
 
+/-- Membership in the set of bonds joining two atom sets. -/
 theorem ud_mem_udBondsBetween (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed) (X W : Finset M.Atom)
     (e : M.BondEdge) :
@@ -301,6 +302,8 @@ noncomputable def definition1214V (M : RawIncidence)
   exact D.filter fun a => ∃ ha : a ∈ D,
     (M.udBondsBetween hbond (M.componentOfAtomIn D ⟨a, ha⟩) W).Nonempty
 
+/-- Membership in the set `V`: the component of the atom inside `M~_{zetaD}`
+is joined to `M~_{zetaU} u Y` by a bond. -/
 theorem ud_mem_definition1214V (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed) (D W : Finset M.Atom)
     (a : M.Atom) :
@@ -555,16 +558,20 @@ It is the cut state in which all degrees and edge forms are read. -/
 def carrier (U : M.UDMolecule hbond) : Finset M.Atom :=
   U.up ∪ U.down
 
+/-- `M_U` is part of `M_UD`. -/
 theorem up_subset_carrier (U : M.UDMolecule hbond) : U.up ⊆ U.carrier :=
   Finset.subset_union_left
 
+/-- `M_D` is part of `M_UD`. -/
 theorem down_subset_carrier (U : M.UDMolecule hbond) : U.down ⊆ U.carrier :=
   Finset.subset_union_right
 
+/-- An atom of `M_U` is not an atom of `M_D`. -/
 theorem not_mem_down_of_mem_up (U : M.UDMolecule hbond) {a : M.Atom}
     (ha : a ∈ U.up) : a ∉ U.down :=
   Finset.disjoint_left.mp U.disjoint ha
 
+/-- An atom of `M_D` is not an atom of `M_U`. -/
 theorem not_mem_up_of_mem_down (U : M.UDMolecule hbond) {a : M.Atom}
     (ha : a ∈ U.down) : a ∉ U.up :=
   Finset.disjoint_right.mp U.disjoint ha
@@ -604,6 +611,7 @@ noncomputable def udConnections (U : M.UDMolecule hbond) :
   classical
   exact Finset.univ.filter U.IsConnection
 
+/-- Membership in the set of UD connections. -/
 theorem ud_mem_udConnections (U : M.UDMolecule hbond) (e : M.BondEdge) :
     e ∈ U.udConnections ↔ U.IsConnection e := by
   classical
@@ -623,15 +631,18 @@ def SameDownComponent (U : M.UDMolecule hbond) (a b : M.Atom) : Prop :=
   ∃ ha : a ∈ U.down, ∃ hb : b ∈ U.down,
     M.SameBondComponentWithin U.down ⟨a, ha⟩ ⟨b, hb⟩
 
+/-- Every atom of `M_D` is in its own component of `M_D`. -/
 theorem ud_sameDownComponent_refl (U : M.UDMolecule hbond) {a : M.Atom}
     (ha : a ∈ U.down) : U.SameDownComponent a a :=
   ⟨ha, ha, Relation.EqvGen.refl _⟩
 
+/-- Being in the same component of `M_D` is symmetric. -/
 theorem ud_sameDownComponent_symm {U : M.UDMolecule hbond} {a b : M.Atom}
     (h : U.SameDownComponent a b) : U.SameDownComponent b a := by
   obtain ⟨ha, hb, hrel⟩ := h
   exact ⟨hb, ha, Relation.EqvGen.symm _ _ hrel⟩
 
+/-- Being in the same component of `M_D` is transitive. -/
 theorem ud_sameDownComponent_trans {U : M.UDMolecule hbond} {a b c : M.Atom}
     (hab : U.SameDownComponent a b) (hbc : U.SameDownComponent b c) :
     U.SameDownComponent a c := by
@@ -770,14 +781,16 @@ theorem ud_isGoodConnection_of_downComponentAlternative
     {e : M.BondEdge} (he : U.IsConnection e) : U.IsGoodConnection e := by
   classical
   have hd : hbond.childAtom e ∈ U.down := ud_downEnd_mem he
-  have hmem : hbond.childAtom e ∈
-      M.componentOfClass U.down (M.atomBondComponent U.down
-        ⟨hbond.childAtom e, hd⟩) := by
+  set c : M.BondComponent U.down :=
+    M.atomBondComponent U.down ⟨hbond.childAtom e, hd⟩
+  have hmem : hbond.childAtom e ∈ M.componentOfClass U.down c := by
     rw [M.mem_componentOfClass]
     exact ⟨hd, rfl⟩
-  rcases halt (M.atomBondComponent U.down ⟨hbond.childAtom e, hd⟩) with
-    hcard | ⟨_, n, hn, hdeg⟩
-  · obtain ⟨e₁, he₁, e₂, he₂, hne⟩ := Finset.one_lt_card.mp (by omega)
+  rcases halt c with hcard | ⟨_, n, hn, hdeg⟩
+  · have hone :
+        1 < (M.udBondsBetween hbond (M.componentOfClass U.down c) U.up).card :=
+      by omega
+    obtain ⟨e₁, he₁, e₂, he₂, hne⟩ := Finset.one_lt_card.mp hone
     obtain ⟨hconn₁, hin₁⟩ := ud_connection_of_mem_udBondsBetween he₁
     obtain ⟨hconn₂, hin₂⟩ := ud_connection_of_mem_udBondsBetween he₂
     by_cases hEq : e₁ = e
@@ -822,6 +835,303 @@ theorem ud_udConnectionBound_of_downComponentAlternative
       ((U.ud_mem_udConnections e).mp he)⟩
 
 end UDMolecule
+
+/-! ## Definition 12.12: the inequalities (12.23), (12.24) and (12.25) -/
+
+/-- **Inequality (12.23)**, printed page 142, verbatim:
+
+> `s_{l1-1} >= (C7*)^{-(l1-1)} rho;   s_{l'} < (C7*)^{-l'} rho <= (C7*)^{-1}
+> s_{l1-1},  for all l1 <= l' <= l.`
+
+Here `s` is the printed `s_{l'} = |r(M_{l'})|`, `c7` is `C7*`, `rho` is `rho`,
+`l` is the top layer index and `l1` the chosen index of Definition 12.12(1).
+Negative exponents are written as inverses of positive powers. -/
+def udInequality1223 (s : ℕ → ℝ) (c7 rho : ℝ) (l l1 : ℕ) : Prop :=
+  (c7 ^ (l1 - 1))⁻¹ * rho ≤ s (l1 - 1) ∧
+    ∀ l' : ℕ, l1 ≤ l' → l' ≤ l →
+      s l' < (c7 ^ l')⁻¹ * rho ∧ (c7 ^ l')⁻¹ * rho ≤ c7⁻¹ * s (l1 - 1)
+
+/-- **Inequality (12.24)**, printed page 143, verbatim:
+
+> `u*_{gamma-1} >= (C6*)^{-gamma} rho',   u*_gamma < (C6*)^{-gamma-1} rho'
+> <= (C6*)^{-1} u*_{gamma-1}.`
+
+The printed index runs from `-1`, so `uPrev` is `u*_{gamma-1}` and `uAt` is
+`u*_gamma`; `c6` is `C6*` and `rhoPrime` is `rho'`. -/
+def udInequality1224 (uPrev uAt rhoPrime c6 : ℝ) (gamma : ℕ) : Prop :=
+  (c6 ^ gamma)⁻¹ * rhoPrime ≤ uPrev ∧
+    uAt < (c6 ^ (gamma + 1))⁻¹ * rhoPrime ∧
+      (c6 ^ (gamma + 1))⁻¹ * rhoPrime ≤ c6⁻¹ * uPrev
+
+/-- **Inequality (12.25)**, printed page 143, verbatim:
+
+> `v*_{zetaD} >= (C5*)^{-n(zetaD)} rho'',   v*_zeta < (C5*)^{-n(zeta)} rho''
+> <= (C5*)^{-1} v*_{zetaD},   for all zetaD < zeta <= zeta0,`
+
+> "where `n(zeta)` is the number of thin layers below or equal to `zeta`."
+
+Here `v` is the printed `v*`, `n` the counting function `n(.)`, `c5` is `C5*`,
+`rhoSecond` is `rho''`, and `zetaZero` is the highest thin layer `zeta0` below
+`zetaU`. -/
+def udInequality1225 {bounds : LayerBounds} (v : ThinLayer bounds → ℝ)
+    (n : ThinLayer bounds → ℕ) (c5 rhoSecond : ℝ)
+    (zetaD zetaZero : ThinLayer bounds) : Prop :=
+  (c5 ^ n zetaD)⁻¹ * rhoSecond ≤ v zetaD ∧
+    ∀ zeta : ThinLayer bounds, zetaD.Lt zeta → zeta.Le zetaZero →
+      v zeta < (c5 ^ n zeta)⁻¹ * rhoSecond ∧
+        (c5 ^ n zeta)⁻¹ * rhoSecond ≤ c5⁻¹ * v zetaD
+
+/-! ## Proposition 12.15(1) and (2) -/
+
+/-- **Proposition 12.15(1), first sentence.**  "The contribution of cuttings in
+Option 1 to `#{4}` is at most `100(C5*)^{-1} . rho'''`."
+
+The count `#{4}` of Definition 8.11 is not available in this development, so it
+enters as the parameter `fourCount`. -/
+def udOption1FourBound (fourCount c5 rhoThird : ℝ) : Prop :=
+  fourCount ≤ 100 * c5⁻¹ * rhoThird
+
+/-- **Proposition 12.15(2), second sentence.**
+"`#{4} <= 100(C5*)^{-1} . rho''' + G`". -/
+def udOption2FourBound (fourCount c5 rhoThird : ℝ) (G : ℕ) : Prop :=
+  fourCount ≤ 100 * c5⁻¹ * rhoThird + (G : ℝ)
+
+/-- **Proposition 12.15(1)(a)-(b)**, printed page 146, verbatim:
+
+> "(a) there exists a subset `T(p)` of `M_U\M~_{zetaU} = Y` which is either
+> empty or a component of `Y`;
+> (b) if `T(p) != empty` then it is a tree and has only one bond connecting to
+> `M~_{zetaU}`, which is along `p`."
+
+`Y` is the set of Proposition 12.13, `upperLayer` is `M~_{zetaU}`, `T` is
+`T(p)` and `p` is the chosen particle line.  "is a tree" is the forest property
+of the connected set `T`. -/
+def udProposition1215OneTree (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (Y upperLayer T : Finset M.Atom)
+    (p : M.Line) : Prop :=
+  T = ∅ ∨
+    ((∃ c : M.BondComponent Y, T = M.componentOfClass Y c) ∧
+      M.IsForestIn hbond T ∧
+      (M.udBondsBetween hbond T upperLayer).card = 1 ∧
+      ∀ e ∈ M.udBondsBetween hbond T upperLayer, M.lineOfEdge e.1 = p)
+
+/-- **Proposition 12.15(1)(c)**, printed page 146, verbatim:
+
+> "(c) consider the set `E0` of all bottom free ends `e` at atoms in `T(p)` (or
+> along `p` if `T(p) = empty`) for all the chosen `p`, then for at least
+> `rho'''/4` chosen particle lines `p`, there exist `e in E0` at an atom in
+> `T(p)` or along `p`, such that an initial link exists between `e` and `e'`,
+> where `e' != e` either belongs to `E0` or has an atom in some component
+> already cut in Option 1."
+
+The initial-link matching of Definition 3.1 is not available in this import
+closure, so the relation between two ends enters as the parameter
+`initialLink`; `alreadyCut` is the set of atoms of components cut in Option 1.
+This predicate is the inner clause "there exist `e in E0` ... such that an
+initial link exists between `e` and `e'`", for one already chosen end `e`. -/
+def udProposition1215OneLink (M : RawIncidence)
+    (initialLink : M.Edge → M.Edge → Prop) (endSet : Finset M.Edge)
+    (alreadyCut : Finset M.Atom) (e : M.Edge) : Prop :=
+  e ∈ endSet ∧ ∃ e' : M.Edge, e' ≠ e ∧ initialLink e e' ∧
+    (e' ∈ endSet ∨
+      ∃ q : M.Port, M.portEdge q = e' ∧ M.portAtom q ∈ alreadyCut)
+
+/-- **Proposition 12.15(2), first sentence.**  "after Option 2, `M` is cut into
+elementary molecules with `#{33B} = #{44} = 0`."
+
+The pieces of the cutting sequence are indexed by `ι`, `state i` being the
+surviving atom set when the piece `piece i` is cut off. -/
+def udOption2NoThirtyThreeBFortyFour (M : RawIncidence) {ι : Type}
+    (state piece : ι → Finset M.Atom) : Prop :=
+  ∀ i : ι, ¬ M.PieceIsThirtyThreeB (state i) (piece i) ∧
+    ¬ M.PieceIsFortyFour (state i) (piece i)
+
+/-- **Proposition 12.15(2), last sentence.**  "Moreover, each atom in `V`
+belongs to a `{3}` or `{4}` molecule." -/
+def udOption2AtomIsThreeOrFour (M : RawIncidence) (V : Finset M.Atom)
+    (state piece : M.Atom → Finset M.Atom) : Prop :=
+  ∀ a ∈ V, a ∈ piece a ∧
+    (M.PieceIsThree (state a) (piece a) ∨ M.PieceIsFour (state a) (piece a))
+
+/-! ## A UD molecule exists
+
+Everything below constructs one inhabitant of `UDMolecule`, so that the ten
+clauses of Proposition 12.15(3a) are proved simultaneously satisfiable rather
+than assumed.  The two general lemmas about the empty atom set are used for the
+empty `M_D` of that inhabitant. -/
+
+/-- The empty atom set has no bond components. -/
+theorem ud_bondComponentNumber_empty (M : RawIncidence) :
+    M.bondComponentNumber (∅ : Finset M.Atom) = 0 := by
+  classical
+  unfold bondComponentNumber
+  rw [Fintype.card_eq_zero_iff]
+  refine ⟨fun q => ?_⟩
+  refine Quotient.inductionOn q ?_
+  intro a
+  exact Finset.notMem_empty _ a.2
+
+/-- The empty atom set contains no bond. -/
+theorem ud_bondNumberWithin_empty (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) :
+    M.bondNumberWithin hbond (∅ : Finset M.Atom) = 0 := by
+  classical
+  unfold bondNumberWithin
+  rw [Finset.card_eq_zero]
+  ext e
+  simp [mem_bondsWithin]
+
+/-- The empty atom set is a forest. -/
+theorem ud_isForestIn_empty (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) :
+    M.IsForestIn hbond (∅ : Finset M.Atom) := by
+  unfold IsForestIn recollisionNumber
+  rw [M.ud_bondNumberWithin_empty hbond, M.ud_bondComponentNumber_empty,
+    Finset.card_empty]
+  norm_num
+
+/-- Finite incidence data with one collision atom carrying four free ends, two
+at the bottom and two at the top as Definition 3.1(5a) prescribes, distributed
+over two particle lines.  There is no bond, so the atom has degree 4. -/
+def udExampleIncidence : RawIncidence where
+  atomCount := 1
+  edgeCount := 4
+  portCount := 4
+  lineCount := 2
+  linkCount := 0
+  atomKind := fun _ => .C
+  edgeForm := fun _ => .nonemptyEnd .free
+  portEdge := fun p => ⟨p.val⟩
+  portAtom := fun _ => ⟨⟨0, by omega⟩⟩
+  portSide := fun p => if p.val.val < 2 then .bottom else .top
+  lineOfEdge := fun e => ⟨⟨e.val.val % 2, by omega⟩⟩
+
+/-- Every edge of the example carries a free nonempty end. -/
+theorem udExample_edgeForm (e : udExampleIncidence.Edge) :
+    udExampleIncidence.edgeForm e = .nonemptyEnd .free := rfl
+
+/-- The example has no bond. -/
+instance udExampleIsEmptyBondEdge : IsEmpty udExampleIncidence.BondEdge :=
+  ⟨fun e => EdgeForm.noConfusion ((udExample_edgeForm e.1).symm.trans e.2)⟩
+
+/-- The bond orientation certificate of the example holds vacuously. -/
+theorem udExample_bondOrientation :
+    udExampleIncidence.BondOrientationWellFormed := by
+  refine ⟨fun edge h => ?_, fun edge h => ?_⟩ <;>
+    exact EdgeForm.noConfusion ((udExample_edgeForm edge).symm.trans h)
+
+/-- The example has exactly one atom. -/
+theorem udExample_atom_eq (a b : udExampleIncidence.Atom) : a = b := by
+  cases a with
+  | mk av =>
+    cases b with
+    | mk bv =>
+      have h₁ : av.val < 1 := av.isLt
+      have h₂ : bv.val < 1 := bv.isLt
+      simp only [Identity.mk.injEq]
+      exact Fin.val_injective (by omega)
+
+/-- The unique atom of the example. -/
+def udExampleAtom : udExampleIncidence.Atom := ⟨⟨0, Nat.zero_lt_one⟩⟩
+
+/-- No bond of the example lies inside any atom set. -/
+theorem udExample_bondNumberWithin (A : Finset udExampleIncidence.Atom) :
+    udExampleIncidence.bondNumberWithin udExample_bondOrientation A = 0 := by
+  classical
+  have hempty :
+      udExampleIncidence.bondsWithin udExample_bondOrientation A = ∅ := by
+    ext e
+    exact isEmptyElim e
+  unfold bondNumberWithin
+  rw [hempty, Finset.card_empty]
+
+/-- The example has exactly one bond component. -/
+theorem udExample_bondComponentNumber_univ :
+    udExampleIncidence.bondComponentNumber Finset.univ = 1 := by
+  classical
+  unfold bondComponentNumber
+  rw [Fintype.card_eq_one_iff]
+  refine ⟨Quotient.mk (udExampleIncidence.bondComponentSetoid Finset.univ)
+    ⟨udExampleAtom, Finset.mem_univ _⟩, ?_⟩
+  intro q
+  refine Quotient.inductionOn q ?_
+  intro a
+  exact congrArg _ (Subtype.ext (udExample_atom_eq _ _))
+
+/-- The example is a forest: one atom, no bond, one component. -/
+theorem udExample_isForestIn_univ :
+    udExampleIncidence.IsForestIn udExample_bondOrientation Finset.univ := by
+  unfold IsForestIn recollisionNumber
+  rw [udExample_bondNumberWithin, udExample_bondComponentNumber_univ,
+    Finset.card_univ]
+  have hcard : Fintype.card udExampleIncidence.Atom = 1 := Identity.card
+  rw [hcard]
+  norm_num
+
+/-- No port of the example ever carries a fixed end. -/
+theorem udExample_portForm_ne_fixed (p : udExampleIncidence.Port) :
+    udExampleIncidence.portForm Finset.univ p ≠ .nonemptyEnd .fixed := by
+  rw [portForm_univ, udExample_edgeForm]
+  exact fun h => EndStatus.noConfusion (EdgeForm.nonemptyEnd.inj h)
+
+/-- The unique atom of the example has degree 4. -/
+theorem udExample_degreeIn (a : udExampleIncidence.Atom) :
+    udExampleIncidence.degreeIn Finset.univ a = 4 := by
+  classical
+  have hports : udExampleIncidence.nonFixedPortsIn Finset.univ a
+      = Finset.univ := by
+    ext p
+    simp only [Finset.mem_univ, iff_true]
+    rw [mem_nonFixedPortsIn]
+    exact ⟨udExample_atom_eq _ _, udExample_portForm_ne_fixed p⟩
+  unfold degreeIn
+  rw [hports, Finset.card_univ]
+  exact Identity.card
+
+/-- **A UD molecule.**  `M_U` is the whole one-atom molecule and `M_D` is
+empty.  Each of the ten clauses of Proposition 12.15(3a) is discharged, so the
+structure `UDMolecule` is consistent. -/
+def udExampleUD :
+    udExampleIncidence.UDMolecule udExample_bondOrientation where
+  up := Finset.univ
+  down := ∅
+  disjoint := Finset.disjoint_empty_right _
+  upForest := udExample_isForestIn_univ
+  downForest := udExampleIncidence.ud_isForestIn_empty _
+  upNoDegreeTwo := by
+    intro a _
+    rw [Finset.union_empty, udExample_degreeIn]
+    omega
+  downNoDegreeTwo := by
+    intro a ha
+    exact absurd ha (Finset.notMem_empty a)
+  downNotParentOfUp := by
+    intro d hd
+    exact absurd hd (Finset.notMem_empty d)
+  upNoCTopFixedEnd := by
+    intro p _ _ _
+    rw [Finset.union_empty]
+    exact udExample_portForm_ne_fixed p
+  downNoCBottomFixedEnd := by
+    intro p hp
+    exact absurd hp (Finset.notMem_empty _)
+
+/-- The cut state of the constructed UD molecule is the whole atom set. -/
+theorem udExample_carrier : udExampleUD.carrier = Finset.univ :=
+  Finset.union_empty _
+
+/-- The constructed UD molecule has a nonempty `M_U`, so the inhabitant is not
+the empty one. -/
+theorem udExample_up_nonempty : (udExampleUD.up).Nonempty :=
+  ⟨udExampleAtom, Finset.mem_univ _⟩
+
+/-- Every component of the constructed `M_U` is full in the sense of
+Proposition 12.15(3b). -/
+theorem udExample_isFullUpComponent
+    (c : udExampleIncidence.BondComponent udExampleUD.up) :
+    udExampleUD.IsFullUpComponent c := by
+  intro a _
+  rw [udExample_carrier, udExample_degreeIn]
 
 end RawIncidence
 

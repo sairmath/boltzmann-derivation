@@ -1187,6 +1187,7 @@ import Boltzmann.Molecule.Cutting.FourCount
 import Boltzmann.Molecule.Cutting.GainBranches
 import Boltzmann.Molecule.Cutting.Good
 import Boltzmann.Molecule.Cutting.Identity121
+import Boltzmann.Molecule.Cutting.LayerSelection
 import Boltzmann.Molecule.Cutting.Mono
 import Boltzmann.Molecule.Cutting.MonoDown
 import Boltzmann.Molecule.Cutting.NoDegTwo
