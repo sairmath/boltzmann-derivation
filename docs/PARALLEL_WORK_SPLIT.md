@@ -1508,3 +1508,27 @@ No selected history/oracle/layer correspondence, all-point physical
 uniqueness, supported composition or weighted (5.88) follows from the
 finite gate alone. Preserve all Fable sources and current handoff.
 Existing ten-minute heartbeat only; later pause overrides. No push.
+
+## C296 integration and independent initial-shear/history dependencies
+
+Fixed scope: reviewed C440 final-shear nonroot measure/integral effect
+and C442 full variable-terminal prescribed-reduction transport.
+Both promotions are byte-identical; all shared production, registries,
+English ledgers, builds and Git are owned by root.
+Independent reviewer owns staged-index and final saved-blob QA.
+
+Interval worker owns only ignored ScratchC443Equation593InitialInputShear.lean,
+its own object and unique logs/receipt: genuine linked-start-at-one
+invariance and the literal initial T1/Q bridge with explicit boundary
+and lowest-layer assumptions. No desired input identity is assumed.
+Velocity worker owns only ignored ScratchC444AdmissibleHistoryReindex.lean,
+its own object and unique logs/receipt: the actual admissible subtype
+equivalence via full admissible extensions at the SAME closed prefix.
+Reuse existing unconstrained finite-label history equivalence; prove
+its admissibility bridge instead of silently changing the predicate.
+
+Both next tasks remain outside C296. Neither implies selected-oracle
+equality, physical all-point uniqueness, supported flow composition,
+source convergence or weighted (5.88). Preserve Fable sources/current
+handoff. Existing ten-minute heartbeat only; later pause overrides.
+No resource changes, shared worker builds or push.

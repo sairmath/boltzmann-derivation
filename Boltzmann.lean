@@ -1192,6 +1192,7 @@ import Boltzmann.Molecule.Equation588AdjacentEndNaturality
 import Boltzmann.Molecule.Equation588AdjacentInterface
 import Boltzmann.Molecule.Equation588AdjacentInterfaceNaturality
 import Boltzmann.Molecule.Equation589NonrootLineDecomposition
+import Boltzmann.Molecule.Equation593NonrootShear
 import Boltzmann.Molecule.ExactClusterIsomorphism
 import Boltzmann.Molecule.ExactDefinition320
 import Boltzmann.Molecule.ExactDefinition320SizeBound
@@ -1314,6 +1315,7 @@ import Boltzmann.Molecule.OvSegment
 import Boltzmann.Molecule.Parent
 import Boltzmann.Molecule.ParticleLine
 import Boltzmann.Molecule.PhysicalLabelIsomorphism
+import Boltzmann.Molecule.PrescribedReductionIsoTransport
 import Boltzmann.Molecule.Proposition325ExactRootFiberEnumerationBoundary
 import Boltzmann.Molecule.Proposition325ExactRootFiberFormula
 import Boltzmann.Molecule.Proposition325GlobalFClassEnumerationObstruction
