@@ -848,3 +848,29 @@ Bol propagation remain distinct missing dependencies. Preserve exact
 closed-cell carriers, original source weights and explicit hcover.
 Protected Fable work is not modified; checkpoints are local only.
 Any later user pause overrides this resumed work.
+
+## C274 prerequisites and local increment evolution
+
+Root integrates three frozen modules: actual translated/increment
+ordinary-norm finiteness (interval worker), SAME-q stronger Gaussian
+reserve (collision worker), and LOCAL initial O(norm(h)) norm control
+(root). All have default-resource strict own-object verification,
+public axiom audits and complete independent frozen-source reviews.
+
+The collision worker now owns only C335 ignored scratch for genuine
+all-point increment Duhamel and the local-cell extended-integral
+comparison using the actual 4*C polarized collision estimate. Strict
+positive gap is used only on the open time interval, with the exact
+null-boundary bridge; no diagonal kernel bound is assumed.
+The interval worker owns only C336 ignored scratch for actual increment
+cell/norm time measurability. The existing generic closed-cell
+semicontinuity theorem applies to the literal difference density;
+that density is not asserted to solve the nonlinear Boltzmann equation.
+Both are OUTSIDE this C274 verification snapshot.
+
+Next remain uniform small-shift comparison and actual gradient limits.
+The SAME-q reserve must keep the final beta target; the initial bound
+must keep local gradient-cell mass. Root alone owns production,
+registries, ledgers, shared builds and local Git. Protected Fable work
+is preserved, the existing ten-minute heartbeat remains ACTIVE, and
+any new user pause overrides continuation. No push.
