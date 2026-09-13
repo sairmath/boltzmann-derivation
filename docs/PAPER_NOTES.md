@@ -1176,3 +1176,23 @@ This is actual dependency removal, not a new evolving-norm assumption.
 The literal coverage/classical-initial convention and pointwise-versus-
 essential solution boundary remain visible. No arbitrary-horizon or
 general (A.5)/Theorem 1 closure is inferred.
+
+## C290: exact local comparison and normalized slices
+
+Actual mass conservation and the same-q joint estimate now produce
+normalized time slices pointwise equal to q t. The new initial predicate
+uses half the current weight, so its doubled weight is exactly unchanged;
+its joint real bound is reconstructed only after extended finiteness.
+
+The existing original-source uniqueness theorem, not a new L1 assumption,
+closes local comparison at auxiliary betaCmp=b/2. Both source initial
+summands descend to weight b. The original phase-essential bound remains
+phase-essential; only q's actual pointwise Gaussian bound supplies its ESS
+bound in the valid direction. Exact same-density interval restriction
+preserves physical characteristic values and endpoints.
+
+The result is each-time/every-velocity spatial-AE equality, not equality
+at exceptional original positions or ordinary-supremum/derivative
+transport. The auxiliary comparison weight changes no actual solution,
+construction schedule or previously proved target norm. Normalized
+slice data alone are not a continuation theorem.

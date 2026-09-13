@@ -296,6 +296,7 @@ import Boltzmann.Estimates.SpatialWeightedGain
 import Boltzmann.Estimates.SpatialWeightedMass
 import Boltzmann.Estimates.TensorDifference
 import Boltzmann.Estimates.TimeJointSpatialGradient
+import Boltzmann.Estimates.TimeSliceInitialRegularity
 import Boltzmann.Estimates.TotalizedSpatialGradientBolBound
 import Boltzmann.Estimates.TwoParticle
 import Boltzmann.Estimates.WeightedBolPreliminary
@@ -998,6 +999,7 @@ import Boltzmann.Kinetic.CollisionOperator
 import Boltzmann.Kinetic.CollisionRealIntegral
 import Boltzmann.Kinetic.CollisionSpatialIncrement
 import Boltzmann.Kinetic.FreeTransport
+import Boltzmann.Kinetic.IntervalClassicalRestriction
 import Boltzmann.Kinetic.IntervalClassicalSolution
 import Boltzmann.Kinetic.IntervalDuhamel
 import Boltzmann.Kinetic.IntervalDuhamelMeasurable
@@ -1030,6 +1032,7 @@ import Boltzmann.Main.FinalLayerRateBridge
 import Boltzmann.Main.FinalLayerRateThresholdBridge
 import Boltzmann.Main.InitialIncrementFreeTransport
 import Boltzmann.Main.InitialMaxwellianSpatialDensityBoundary
+import Boltzmann.Main.LocalClassicalAEComparison
 import Boltzmann.Main.MeasurableAllVelocityRepresentative
 import Boltzmann.Main.OriginalAllVelocityIncrement
 import Boltzmann.Main.OriginalPointwiseDuhamel

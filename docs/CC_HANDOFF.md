@@ -8,39 +8,42 @@ audit trail.
 ## Current operational frontier (2026-09-13)
 
 The existing ten-minute heartbeat remains active; a later pause overrides
-it. Current integration: CYCLE 289, following verified C288 at 8171b74.
-The durable goal is usageLimited; report executed work, not uninterrupted
-activity during gaps. No duplicate task, purchase, reset or push.
+it. Current integration: CYCLE 290, following verified C289 at 282442a.
+The durable goal is usageLimited; report actual execution, not activity
+during idle gaps. No duplicate automation, purchase, reset or push.
 
-C289 integrates C408/C409. Original classical initial regularity now
-constructs a genuine LOCAL classical/mild q and D with ordinary density
-and gradient bounds. Numerical T is chosen before f0; every initial cap
-is derived from the unchanged JOINT initial bound and literal covering.
-The entire prior constructor tuple and SAME T/q/D are preserved.
+C290 integrates C410/C412/C413. Every admitted slice of the SAME actual
+Gaussian classical/mild q is now proved to be normalized initial data,
+pointwise exactly q t, with the original genuine classical joint
+regularity at half the current weight. Mass and norms are derived.
 
-The generic joint estimate now DERIVES the finite density bound, removing
-the previous evolved-norm premise. At every admitted time, the actual
-density-plus-gradient and density-plus-D norms are at most J*ofReal Bsrc.
-J is finite and independent of Bsrc, beta0, initial data, q and D; its
-weighted and unweighted collision coefficients remain distinct. Genuine
-HasGradientAt and exact Riesz/norm identities are retained. No extra
-derivative continuity, evolving norm, witness or Gaussian reserve.
+Same-density classical restriction to R<=T is proved without remasking.
+The original essential-bound solution and a specified actual Gaussian
+classical q now compare on a common local interval: for EACH time and
+EVERY fixed velocity, they agree spatial-AE. Both initial joint summands
+and only the phase-essential source bound descend to explicit comparison
+weight b, and existing uniqueness is applied at parameter b/2.
+No ordinary norm, derivative, desired equality or new witness is assumed.
+
+This does not identify exceptional values or transfer ordinary suprema
+through AE equality. The construction's target weights and q/D remain
+unchanged; the auxiliary comparison weight is not an iterate reserve.
 
 Exclusive next-cycle ignored work:
-- Interval worker C410: actual normalized time slices and their original
-  classical initial regularity from proved mass conservation and C409,
-  preserving each slice pointwise for future restart.
-- Velocity worker C411: read-only audit of exact AE uniqueness dependencies
-  for identifying a supplied essential-bound solution with constructed q.
+- Interval worker C414: exact classical time translation, with the actual
+  shifted characteristic equation, density, initial data and carriers.
+- Velocity worker C415: read-only audit of full-horizon genuine derivative
+  propagation for the existing continuous source representative, using
+  actual local construction/comparison and exact available uniform bounds.
 - Root: shared integration; independent reviewer: full-source/index audits.
 
-These are not full-horizon continuation or old/new solution equality.
-General source solution/gradient equivalence, general time weights,
-external-flow existence, physical contexts, weighted (5.88), main
-estimates, full (A.5) and Theorem 1 remain open. No essential bound becomes
-an every-velocity cap. Literal covering remains explicit, iff d<=4.
-Protected Fable files remain untouched. The C289 block below records
-actual verification status. No push.
+Normalized slice data are not continuation. Full-horizon propagation,
+global source-representative gradient norms, general time weights and
+solution/gradient equivalence, external-flow existence, physical
+contexts, weighted (5.88), main estimates and Theorem 1 remain open.
+Literal lattice covering stays explicit, iff d<=4; no ESS-to-pointwise
+upgrade. Fable files are preserved. The C290 block below records actual
+verification status. No push.
 
 ### Historical operational snapshots (superseded by the current frontier)
 
@@ -13082,4 +13085,141 @@ its log is empty. The full verification log ends with
 All local verification checks passed.
 Full verification log SHA-256:
 5248988d420ceb763864ae6adb47fd117877aaa6e301aa6cceb79160f3f1faa3.
+Final saved-blob review is required before the local checkpoint. No push.
+
+## CYCLE 290: normalized time slices and exact local source comparison
+
+Date: 2026-09-13 PDT / UTC. Previous verified checkpoint: C289 at
+282442a3b56027fd704331ac1d7e3a2f2c5612b6. Existing ten-minute
+heartbeat only; a later pause overrides it. The durable goal remains
+usageLimited. Report actual executed work, not uninterrupted activity.
+No purchase, reset, duplicate automation or push.
+
+Locked source: arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189 reread, with page 188 visually checked. PDF SHA-256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Initial probability normalization, literal JOINT norm (1.17), the original
+phase-essential Maxwellian bound (1.16), closed time carriers and physical
+characteristic equation (1.13) remain unchanged.
+
+Frozen scope: C410, C412 and C413, three modules, 273 lines and
+13475 bytes, six production imports, three public theorems, one private
+theorem and no definitions. C410 changes one import (+9 bytes), C412 is
+byte-identical and C413 changes one import (+7 bytes). No proof or
+statement changes on promotion. C411 is a read-only route audit, not a
+Lean result or an additional module.
+
+Production SHA-256:
+Boltzmann/Estimates/TimeSliceInitialRegularity.lean
+cef133c69d391a61fdb300ca6c7c84bd4732237bd922b6301e46954c6b5b5275
+Boltzmann/Kinetic/IntervalClassicalRestriction.lean
+a743ddeb8671efafff3a154033db89e3c8906d509d87b7ebb0058d5277431eda
+Boltzmann/Main/LocalClassicalAEComparison.lean
+7eb722d62bad23bf68212928bd47b3cec9e8503148f0e9b3b324fe4236770d00
+
+Exact new public declarations:
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.exists_timeSlice_initialRegularity_of_gaussian`
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.restrict_time`
+- `Boltzmann.Main.theoremOneClassical_ae_eq_local_gaussian_solution`
+
+What is proved:
+- C410 retains the SAME finite interval-classical/mild q and genuine D,
+  positive T/b/c, endpoint b<=beta0-c*T, explicit lattice cover, original
+  classical joint initial regularity, beta0<=2*beta and actual pointwise
+  Gaussian cap. The actual classical record supplies slice measurability
+  and characteristic continuity; neither is an extra hypothesis.
+- The decreasing schedule weakens the given cap to positive base b.
+  Exact exponential cancellation gives a weighted pointwise bound, hence
+  its phase-essential bound in the valid direction. The existing actual
+  mass-propagation theorem gives unit mass from original normalization;
+  it internally derives the scalar time-mass and mixed integrability
+  requirements. No evolved mass, norm or time-L1 premise is introduced.
+- C409 supplies its ENTIRE exact finite J coefficient, keeping weighted
+  Kw and unweighted Ku distinct. At EVERY t in Icc 0 T, the wrapper p
+  has toFun literally q t, not an AE replacement. Its probability mass,
+  measurability and pointwise finiteness are proved. Genuine D gives
+  literal fderiv equality by derivative uniqueness.
+- The new initial weight is (beta0-c*t)/2, proved positive. Its double is
+  EXACTLY the old current weight. The product J*ofReal Bsrc is proved
+  finite before using its real value as the joint initial bound.
+  Thus p satisfies the ORIGINAL TheoremOneClassicalInitialRegularity,
+  without an assumed slice package or a newly chosen density.
+- C412 restricts the SAME finite interval-classical density and initial
+  function from [0,T] to [0,R] for R<=T. Literal Icc inclusion transports
+  collision finiteness, measurability and pointwise finite values.
+  HasDerivWithinAt.mono restricts the SAME characteristic function and
+  exact physical collision value. No sign premise, remasking or outside
+  derivative is needed; negative empty and zero singleton carriers retain
+  the exact initial equality.
+- C413 compares a supplied original finite interval-classical f on Told
+  with a specified same-initial Gaussian-bounded classical q on Tq.
+  It retains hd>=2 and literal cover, a common 0<=R<=Told,Tq, positive b,
+  c>=0, b<=beta0-c*R, beta0<=2*beta, the original ESS bound and original
+  JOINT initial regularity, plus q's actual same-schedule pointwise cap.
+  No q derivative, ordinary norm, desired equality, spatial continuity
+  or time-integrability premise is added.
+- At every admitted comparison time, b<=beta0-c*s and b<=2*beta.
+  Only the ORIGINAL phase-essential bound descends for f; its genuine
+  AE event is never upgraded to every-velocity or pointwise control.
+  The actual q cap weakens pointwise to b and then passes one-way to ESS.
+  Both amplitudes increase to max(Aold,Aq).
+- Both nonnegative initial joint summands descend to weight b, preserving
+  the same finite initial values, genuine initial derivative and Bsrc;
+  the source constant is not doubled. The already-proved original-source
+  uniqueness theorem applies at the EXPLICIT comparison parameter b/2,
+  since its ESS weight is twice that parameter, to the two unchanged
+  restricted classical records.
+- The exact conclusion is: for EACH t in Icc 0 R and EVERY fixed v,
+  spatial-AE x satisfy f(t,x,v)=q(t,x,v). Zero R and c=0 are included.
+  The lower weight is an auxiliary comparison parameter; it changes
+  neither q, D, the construction schedule nor any existing target norm.
+
+Current exact boundary:
+The local old/new comparison seam is now proved at this precise spatial-AE
+level for the specified actual classical/Gaussian pair. It does NOT prove
+equality at original exceptional positions, produce a common uncountable
+event, transfer ordinary suprema or derivatives through AE equality, or
+assert that the two original horizons coincide.
+C410 supplies admissible normalized slice data, not a restarted solution.
+
+Next-cycle C414 targets an exact time-translation lemma for the actual
+classical record; C415 audits how the existing continuous representative
+could acquire genuine derivatives on its supplied full horizon. Both are
+ignored worker-owned work OUTSIDE this freeze, not counted proved here.
+Full-horizon continuation, global ordinary-gradient control for an
+original-source representative, general time-weight (A.5), general
+weak/classical equivalence, external-flow existence, physical contexts,
+weighted (5.88), Propositions 3.25, 7.2 and 6.1--6.3, quantitative rates and
+Theorem 1 remain open. Literal unit-ball cover is explicit, iff d<=4;
+C412 itself has no dimension restriction. No percentage is claimed.
+
+Protected PDF and three Fable Lean hashes are unchanged. The current
+externally changed ignored Fable handoff remains at SHA-256
+c6341bfed87606de84632d493a27fd615750884464abc02d03dc6ed05e4286d8.
+Root owns shared integration, registries, English ledgers, builds and Git.
+Workers own unique ignored files, own objects and verification receipts.
+
+Verification:
+All three frozen scratch sources passed strict default compilation with
+trust zero, warnings as errors and autoImplicit false: C410 14178,
+C412 85351 and C413 3284 exited zero and were reaped, with empty logs.
+Fresh same-settings public audits C410 39764, C412 40542 and C413 13420
+exited zero and were reaped; only the standard trio occurs.
+Root and independent FULL frozen-source/consumed-API reviews passed.
+All three production files passed fresh strict default checks with the
+same flags: 41282, 73135 and 7556 exited zero and were reaped; empty logs.
+The only source changes were C410/C413 dependency imports.
+Fresh stable-index scripts/verify.sh passed all ten checks: 9995 build
+jobs, 1339 umbrella modules, 1340 trust-scanned Lean files, 2823 internal
+import edges, 8795 public axiom-audited declarations and 10948 blueprint
+declarations. English and link checks passed for 18 documentation files
+and 95 link-scanned files with 11 local links. The absent Examples target
+was explicitly skipped, not claimed compiled.
+Full verification session 36230 and separate AFTER-build strict umbrella
+session 8855 both exited zero and were reaped. The umbrella used trust
+zero, warnings as errors, autoImplicit false and default resource limits;
+its log is empty. The full verification log ends with
+All local verification checks passed.
+Full verification log SHA-256:
+080abc117c54e3145ff26c359ed875207ac6cdd6e3faaf106d51cddc47a27e40.
 Final saved-blob review is required before the local checkpoint. No push.
