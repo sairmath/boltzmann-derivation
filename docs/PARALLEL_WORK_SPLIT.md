@@ -820,3 +820,31 @@ Everywhere differentiability, differentiated physical identities and
 full gradient Bol propagation cannot be inferred from AE Rademacher
 or a global Lipschitz constant. Protected Fable work and all original
 paper targets are unchanged; no push is authorized.
+
+## C273 resumed parallel work and exact remaining gradient frontier
+
+The user resumed after the C272 account-switch checkpoint. Root restored
+the SAME ten-minute heartbeat to ACTIVE; no duplicate task was created.
+Root proved actual moving-curve/collision continuity and the same-density
+mild-to-finite-classical bridge, and owns all production integration.
+The collision worker completed exact localized physical increment bounds
+and the unchanged-source SAME-q classical/gradient consumer.
+The interval worker completed the actual coordinate-quotient measurable
+gradient and its time-joint SAME-q specification. Complete frozen-source
+independent reviews accompany strict own-object and public-axiom audits.
+
+C273 integrates exactly six modules. Source fields remain on the same
+q; generic collision continuity, equation, representative and gradient-
+measurability inputs are discharged from unchanged original assumptions.
+No worker modifies production, shared builds, ledgers, registries or Git.
+The reviewer checks frozen mathematics and saved integration blobs.
+
+Next bounded route: the actual localized collision increment must enter
+a time-integrated ordinary increment-norm comparison with genuine
+measurability, finite preliminary control and a coefficient uniform in
+small shifts. The global Lipschitz modulus alone is not summable over
+lattice cells. Differentiated collision/time identities and full gradient
+Bol propagation remain distinct missing dependencies. Preserve exact
+closed-cell carriers, original source weights and explicit hcover.
+Protected Fable work is not modified; checkpoints are local only.
+Any later user pause overrides this resumed work.

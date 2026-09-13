@@ -761,3 +761,35 @@ is claimed. The explicit literal cover restriction is unchanged.
 Work and the existing ten-minute heartbeat are paused for the user's
 account switch after the C272 checkpoint. C326 is unverified failed-
 compile scratch; C327 is design only. Neither is production evidence.
+
+## C273: actual collision continuity and a measurable genuine gradient
+
+The source's positive collision kernel and full sphere are unchanged.
+At a fixed outgoing velocity u, characteristic continuity alone follows
+the wrong spatial curve for an incoming velocity v. Uniform spatial
+Lipschitz control corrects this explicitly: compare with the u-
+characteristic through the target point, whose spatial distance tends
+to zero. This proves continuity along the actual incoming curve at EACH
+of the four collision velocities, with no velocity regularity premise.
+Separate finite Gaussian gain/loss caps give a genuine integrable signed
+majorant. Product-measure dominated convergence proves actual collision
+continuity; within-interval FTC then makes C272's SAME q classical.
+
+Coordinate quotients at positive radii 1/(n+1) give a canonical jointly
+measurable vector field. Real limsup measurability needs no parameter
+topology or measure. Genuine differentiability gives its coordinate
+limits before the Riesz identity identifies the actual Euclidean
+gradient. Each-time/every-v Rademacher events suffice; there is no
+common uncountable event or nondifferentiable-value interpretation.
+The original source discharges every construction input for SAME q.
+
+The four polarized actual collision-increment terms also now satisfy
+the exact neighboring-cell dyadic estimate with coefficient 4*C and
+radius 2^n+2. Position-dependent velocity suprema are introduced before
+the existing arbitrary-velocity localizer, never extracted from an
+aggregate identity. A measurable Gaussian envelope, not a measurability
+claim about ordinary local suprema, supports physical integration.
+This local input still needs time evolution and lattice-summable
+gradient comparison. AE gradients and a global K do not prove full
+(A.5), and a characteristic-classical representative does not resolve
+the paper's unspecified general solution convention.
