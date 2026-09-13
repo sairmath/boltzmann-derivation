@@ -133,6 +133,7 @@ import Boltzmann.Estimates.LocalizedSpatialIncrementDuhamel
 import Boltzmann.Estimates.Main
 import Boltzmann.Estimates.MaxwellianDensity
 import Boltzmann.Estimates.MeasurableSpatialRepresentative
+import Boltzmann.Estimates.MildGaussianBolNormBound
 import Boltzmann.Estimates.MildSolutionUniqueness
 import Boltzmann.Estimates.PageSixtyTwo
 import Boltzmann.Estimates.PageSixtyTwoCombinedCommonRateThreshold
@@ -190,6 +191,7 @@ import Boltzmann.Estimates.PhysicalFrozenGainLossIterates
 import Boltzmann.Estimates.PhysicalFrozenGainLossMeasurable
 import Boltzmann.Estimates.PhysicalFrozenGainLossSpatialDerivative
 import Boltzmann.Estimates.PhysicalFrozenGainLossStep
+import Boltzmann.Estimates.PhysicalGaussianClassicalSolution
 import Boltzmann.Estimates.PhysicalGaussianDensityLimit
 import Boltzmann.Estimates.PhysicalGaussianDerivativeCauchy
 import Boltzmann.Estimates.PhysicalGaussianDerivativeIterates
@@ -202,6 +204,7 @@ import Boltzmann.Estimates.PhysicalGaussianLimitFixedPoint
 import Boltzmann.Estimates.PhysicalGaussianLimitJointContinuity
 import Boltzmann.Estimates.PhysicalGaussianLimitRate
 import Boltzmann.Estimates.PhysicalGaussianLimitSpatialControl
+import Boltzmann.Estimates.PhysicalGaussianSolutionBolControl
 import Boltzmann.Estimates.PhysicalGaussianValueInvariant
 import Boltzmann.Estimates.PointwiseCandidateDuhamel
 import Boltzmann.Estimates.PointwiseCollisionSpatialLipschitz

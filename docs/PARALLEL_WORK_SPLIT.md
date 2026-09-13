@@ -1288,3 +1288,27 @@ Exclusive ignored ownership after this freeze:
 C401/C402 are outside C286, regardless of independent compilation timing.
 Protected Fable sources and current external handoff remain unchanged.
 A later user pause overrides the existing ten-minute heartbeat.
+
+## C287 integration and next exact dependencies
+
+C401--C403 are the frozen three-module integration: true vacuum-weighted
+Volterra, exact ordinary norm control, SAME-q classical/mild construction,
+and the constructed solution's uniform norm bound. Only two import
+substitutions and one terminal blank-line removal; root owns production
+and shared gates.
+
+Exclusive ignored ownership after this freeze:
+- Interval worker: ScratchC404PhysicalSpatialDerivativeDuhamel.lean.
+  Define the literal four-term derivative collision integral and prove
+  actual time L1, integral differentiability and the SAME-q/D Duhamel
+  identity. No assumed derivative equation, time L1 or D continuity.
+- Velocity worker: ScratchC405ClosedBallDerivativeSecant.lean. Prove the
+  exact positive-radius closed-ball derivative/secant bridge, including
+  boundary points and dimension zero, with no derivative continuity.
+  Gradient-cell time measurability is a later exact consumer.
+- Root: shared integration/builds/registries/English ledgers/Git.
+- Independent reviewer: bounded full-source and stable-index audits.
+
+C404/C405 are outside C287 regardless of independent compilation timing.
+Protected Fable sources and current external handoff remain unchanged.
+A later user pause overrides the existing ten-minute heartbeat.

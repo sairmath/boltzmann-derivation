@@ -17871,3 +17871,133 @@ zero, warnings as errors, autoImplicit false and default resource limits;
 its log is empty. The full verification log ends with
 All local verification checks passed.
 Final saved-blob review is required before the local checkpoint. No push.
+
+## CYCLE 287: the actual local solution and its uniform ordinary Bol norm
+
+Date: 2026-09-13 PDT / UTC. Previous verified checkpoint: C286 at
+93939efd13c6f238d841ec00967404d25ee28425. The same ten-minute heartbeat
+remains active; a later pause overrides it. The durable goal remains
+usageLimited; only actual executed work is reported. No duplicate task,
+purchase, reset or push.
+
+Locked source: arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189 reread; page 188 visually checked. PDF SHA-256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The literal ordinary norm (1.15), characteristic transport, full
+unnormalized sphere, partner volume and physical collision kernel are
+unchanged. No paper definition, initial-gradient scope or target changed.
+This is progress toward the density part of (A.5), not full (A.5).
+
+Frozen scope: C401--C403, three production modules, 631 lines and 35405
+bytes, ten imports, four public theorems, two private theorems and no
+definitions. C401/C402 are byte-identical promotions; C403 has exactly
+two import-only substitutions and removal of its terminal blank line
+for the whitespace gate, adding 17 bytes net. No proof text is changed.
+
+Production SHA-256:
+Boltzmann/Estimates/MildGaussianBolNormBound.lean
+037f6011f6bd46e46ae107cd2ec9896f0746bfa1d458b464b1c44bc5e2f218d3
+Boltzmann/Estimates/PhysicalGaussianClassicalSolution.lean
+d535cfbc847aaef584e3dfa4d78c490a08350f4070316d31481dbafe2a5f233c
+Boltzmann/Estimates/PhysicalGaussianSolutionBolControl.lean
+9f07fa722125b0e3d2fcf77776917b424aba85a69d3a9ec4c46c496b51c58a60
+
+Exact new public declarations:
+- `Boltzmann.Kinetic.IntervalMildBoltzmannSolution.weighted_bolLocalSup_volterra_of_gaussian`
+- `Boltzmann.Kinetic.IntervalMildBoltzmannSolution.bolNorm_uniformly_bounded_of_initial_finite_gaussian`
+- `Boltzmann.Kinetic.exists_pos_physicalGaussianLimit_classical_solution`
+- `Boltzmann.Kinetic.exists_pos_physicalGaussianLimit_classical_solution_bolNorm_bounded`
+
+What is proved:
+- C401 first constructs a genuine vacuum mild record, with actual zero
+  collision integrals and zero time-integrand L1. Comparing the specified
+  mild q with vacuum gives the local Duhamel inequality. Pointwise
+  finiteness is proved before identifying the real difference with q.
+  Actual spatial and characteristic continuity give local-cell time
+  measurability before Tonelli. Nonnegative sums retain every cell and
+  dyadic shell; positive elapsed-time gaps are handled on Ioo and the
+  null endpoint is removed by equality of restricted measures.
+- For theta=c/(8T), N0=bolNorm beta0 initial and eta(t)=beta0-c*t,
+  F=1+ofReal(exp theta)*dyadicBolLocalizationCoefficient theta d and
+  K=4*collisionLocalizationMass b d*ofReal A*
+    ofReal((2/sqrt c)*exp theta)*weightedLatticeDyadicCoefficient theta d,
+  for 0<=lambda<=1 the actual weighted cell sum S_lambda satisfies
+  S_lambda(t)<=F*N0+lintegral_(0,t] K*ofReal((t-s)^(-1/2))*S_lambda(s).
+  This extended comparison does not assume evolving norm finiteness.
+- If b,c,T are positive, b<=eta(T), the literal lattice cover holds,
+  and ONLY the original initial ordinary norm is finite, each positive
+  lattice scale has a finite preliminary bound from the SAME Gaussian
+  cap. The uniform Volterra bound uses 0<lambda<=1. Actual real
+  half-singular L1 and all coefficient/norm finiteness
+  precede real conversion. Scalar Volterra gives a bound independent
+  of that preliminary bound and of lambda. Exact reciprocal-scale
+  removal recovers the ORIGINAL unweighted norm, uniformly for t in
+  the full closed interval:
+  bolNorm eta(t) (q t)<=ofReal(2*(F*N0).toReal*
+    exp((1+2*K.toReal*sqrt pi)^2*T))<top.
+  The free-transport zero-time case is included by the extra 1 in F.
+  No extra Gaussian reserve or velocity/derivative continuity is used.
+- C402 retains the complete existing constructor tuple: the SAME positive
+  numerical horizon before initial data, SAME global q/D, honest separate
+  larger zero-extension horizons, genuine derivatives, convergence/rates,
+  Gaussian caps and continuity. It derives initial finiteness and the
+  endpoint base Gaussian cap, then appends BOTH the actual finite
+  interval-classical and interval-mild solution records. No new premise,
+  reselection, remasking or stronger initial regularity is introduced.
+- C403 retains all C402 fields. Its only added hypotheses are the explicit
+  lattice cover before horizon selection and the original initial Bol
+  norm finiteness among initial-data inputs. Slice measurability comes
+  from joint measurability and spatial continuity from actual Lipschitz
+  control. C401 applied to the SAME actual mild record proves the above
+  uniform ordinary norm bound for this constructed q on the SAME T.
+
+Current exact boundary:
+The actual local Gaussian classical/mild solution with genuine spatial
+derivatives now has a proved uniform finite ordinary Bol norm. The
+initial pointwise Gaussian and genuine derivative caps remain explicit;
+this does not yet discharge the paper's general solution-class premise.
+The new density is not identified with the earlier admitted solution.
+C278 still needs the actual hypotheses for BOTH solutions; an essential
+phase bound cannot silently become an every-velocity pointwise cap.
+
+The gradient Bol norm does not follow by applying the density continuity
+argument to D: differentiability does not imply derivative continuity.
+Next-cycle C404 develops the literal four-term derivative collision
+integral and its genuine L1/Duhamel identity. C405 separately targets an
+exact closed-ball derivative/secant bridge, including boundary points,
+before deriving time measurability without derivative continuity. These
+ignored worker-owned tasks are OUTSIDE this freeze and not proved here.
+
+Full-horizon restart, general source solution/gradient equivalence,
+external hard-sphere-flow existence, physical contexts, weighted (5.88),
+Propositions 3.25, 7.2 and 6.1--6.3, quantitative rates, full (A.5) and
+Theorem 1 remain open. Literal unit-ball covering stays explicit, iff
+d<=4; the C402 Gaussian/classical constructor itself adds no dimension
+restriction. No claim of full paper closure or percentage is made.
+
+Protected PDF and three Fable Lean hashes are unchanged. The externally
+changed ignored Fable handoff is preserved at its current hash
+c6341bfed87606de84632d493a27fd615750884464abc02d03dc6ed05e4286d8.
+Root owns shared production, registries, English ledgers, builds and Git;
+workers own unique ignored sources, objects and receipts.
+
+Verification:
+All three frozen scratch modules passed strict compilation with trust
+zero, warnings as errors, autoImplicit false and default resource limits.
+All four public declarations passed standard-trio axiom audits. Root and
+independent full frozen-source semantic reviews passed, including the
+actual weighted comparison and SAME-q constructor inputs and outputs.
+All three promoted production files passed fresh strict compilation in
+dependency order with empty logs at the same strict/default settings.
+Fresh stable-index scripts/verify.sh passed all ten checks: 9986 build
+jobs, 1330 umbrella modules, 1331 trust-scanned Lean files, 2802 internal
+import edges, 8783 public axiom-audited declarations and 10936 blueprint
+declarations. English and link checks passed for 18 documentation files
+and 82 link-scanned files with 11 local links. The absent Examples target
+was explicitly skipped, not claimed compiled.
+Full verification session 47828 and separate AFTER-build strict umbrella
+session 44567 both exited zero and were reaped. The umbrella used trust
+zero, warnings as errors, autoImplicit false and default resource limits;
+its log is empty. The full verification log ends with
+All local verification checks passed.
+Final saved-blob review is required before the local checkpoint. No push.
