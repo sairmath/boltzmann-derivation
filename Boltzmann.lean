@@ -1181,6 +1181,7 @@ import Boltzmann.Molecule.Cutting.CutSingle
 import Boltzmann.Molecule.Cutting.DegThree
 import Boltzmann.Molecule.Cutting.Degree
 import Boltzmann.Molecule.Cutting.Elementary
+import Boltzmann.Molecule.Cutting.FourCount
 import Boltzmann.Molecule.Cutting.Mono
 import Boltzmann.Molecule.Cutting.OvNotions
 import Boltzmann.Molecule.Cutting.OvOrder

@@ -50,6 +50,7 @@ unit of degree, on the side that Definition 8.3(2b) prescribes.
 | Proposition 12.2(1), (MONO) | `Cutting/Mono.lean` | `MonoProperty`, `two_le_degreeIn_of_monoProperty`, `monoProperty_step`, `monoProperty_upReaches`, `monoProperty_of_upReaches_initial` |
 | Shape of a cut piece | `Cutting/PieceShape.lean` | `pieceDegree_eq_degreeIn`, `pieceIsTwoAt_of_degreeIn_two`, `pieceShape_singleton`, `pieceShape_pair` |
 | Proposition 12.2(1) | `Cutting/Prop122.lean` | `upStep_pieceShape`, `upStep_pieceIsElementary`, `upStep_not_pieceIsFortyFour`, `upStep_not_pieceIsThirtyThreeB` |
+| Proposition 12.2(2) | `Cutting/FourCount.lean` | `UpTrace`, `remaining_eq_univ_of_pieceIsFour`, `upTrace_count_le_one`, `isFull_of_pieceIsFour`, `upTrace_count_eq_one_of_isFull` |
 
 UP is formalized as a nondeterministic legal-step relation on configurations,
 exactly as Definition 12.1 writes it: "a lowest atom" and "a highest remaining
@@ -63,29 +64,30 @@ through each of the five legal steps, and `upStep_pieceShape` shows every
 nonempty cut set is a `{2}`, `{3}`, `{4}` or `{33A}` molecule, so
 `#{33B} = #{44} = 0`.
 
+Proposition 12.2(2) is proved in full for ov-connected molecules, which is the
+hypothesis the paper states ("We may assume `M` is connected"). `UpTrace`
+records an execution together with the number of `{4}` molecules it produces;
+`upTrace_count_le_one` bounds that number by one, `isFull_of_pieceIsFour` gives
+the forward implication, and `upTrace_count_eq_one_of_isFull` gives the reverse
+one for complete executions.
+
 ## Remaining gaps
 
-1. **Proposition 12.2(2).** The structural input is proved:
-   `degreeIn_le_three_of_broken` and `degreeIn_le_three_of_ne_anchor` in
-   `Cutting/Prop122.lean` show that only the anchor of a phase can be cut with
-   degree 4. The counting statement `#{4} <= 1`, and the equivalence with
-   fullness, still need a run-level multiset of produced pieces and the input
-   from Remark 10.6 that a state cannot return to being everywhere degree 4.
-2. **Proposition 12.2(3).** Needs the counting invariant `#bo/fr - 3|M|` of
+1. **Proposition 12.2(3).** Needs the counting invariant `#bo/fr - 3|M|` of
    identity (12.1) along a run, together with the tree and cycle input.
-3. **Proposition 12.2(4).** Needs Definition 9.4 (good, normal and bad
+2. **Proposition 12.2(4).** Needs Definition 9.4 (good, normal and bad
    molecules) and Definition 8.9 splitting, neither of which is formalized
    here.
-4. **Deliverables C2, C3, C4 of the handoff.** Section 11.6 and Proposition
+3. **Deliverables C2, C3, C4 of the handoff.** Section 11.6 and Proposition
    11.24 support, Lemmas 12.6 and 12.7, Definition 12.8 with Proposition 12.9,
    Propositions 12.10, 12.3, 12.5, 12.11, the layer selection of Definition
    12.12 with Proposition 12.13, Definition 12.14 with Proposition 12.15 and
    inequalities (12.23) to (12.25), and Definition 12.16 with Proposition 12.17
    are all untouched.
-5. **Definitions 8.9, 8.10, 8.12, 8.16.** Splitting, operation sequences,
+4. **Definitions 8.9, 8.10, 8.12, 8.16.** Splitting, operation sequences,
    variable transformation and the ordering of components after cutting are not
    formalized. They are needed for Proposition 12.2(4) and for Section 13.
-6. **Proposition 10.4(2)** is carried as the named hypothesis
+5. **Proposition 10.4(2)** is carried as the named hypothesis
    `NoTwoOvSegments` rather than derived; it belongs to Section 10.
 
 ## Verification recipe
