@@ -1228,3 +1228,28 @@ General time-weight (A.5), weak/classical equivalence, external-flow
 existence, weighted (5.88), main estimates and Theorem 1 remain separate.
 The explicit literal lattice cover is retained; no dimensional extension
 or ESS-to-pointwise norm transfer is inferred.
+
+## C292: source-exact regular-representative reduction
+
+Theorem 1, printed pages 5--7, compares the literal tensor product times
+the same nonoverlap indicator in phase L1. Genuine measurable Fubini and
+the actual position/velocity swap turn the constructed representative's
+every-velocity spatial-AE equality into phase-AE equality. Actual finite-
+Pi null pullbacks then preserve the tensor, its error integrals and both
+finite-density guards, including the zero-particle tensor.
+
+The original ESS assumption transfers at exactly weight 2*beta, not by
+using the weaker pointwise Gaussian cap. Together with the previously
+proved genuine full-horizon regularity, this yields an exact iff for the
+repaired target: one may restrict its quantitative test class to genuine
+spatially differentiable representatives with a finite uniform original-
+beta joint Bol bound. The epsilon threshold remains before f0 and f, and
+ONE q is chosen before epsilon, the flow witness, particle count and time.
+No initial law, flow, factorial, indicator, rate or target is changed.
+
+The literal cover is an explicit hypothesis of the equivalence, not a
+change of the all-dimensional target. The restricted estimate itself is
+unproved. General solution conventions, arbitrary-time-weight A.5,
+physical contexts/weighted expansions, main estimates and convergence
+remain separate. No original exceptional value or ordinary Bol norm is
+identified through AE equality.

@@ -1413,3 +1413,24 @@ it remains outside C291 regardless of its independent compilation timing.
 No further proof scope is selected from stale historical next steps.
 Original Fable files/current handoff remain protected. Existing ten-minute
 heartbeat only; later user pause overrides it. No push/reset/purchase.
+
+## C292 integration and post-representative frontier
+
+The fixed four-module scope is C423 comparison-density AE invariance,
+C424 measurable spatial-slice/phase AE bridge, C425 exact Maxwellian ESS
+invariance, and C426 the actual uniform-target regular-representative iff.
+The first three promotions are byte-identical; C426 changes only two
+dependency imports. Actual verification is recorded in the cycle ledger.
+
+Root exclusively owns shared production, registries, ledgers, builds and
+Git. Interval worker owns C424 scratch/receipt and separate read-only
+tmp/codex-c427-regular-representative-next-dependency.md. Velocity worker
+owns C425 scratch/receipt. Independent reviewer owns full final source/API
+and exact-index audits. C423 was already verified before this heartbeat.
+
+C427 is outside the four-module proof freeze, not a Lean result. The next
+route must construct actual physical/quantitative dependencies, not
+duplicate the now-proved representative reduction. The original target,
+all-dimensional/solution-class boundary and unproved main estimates remain
+unchanged. Preserve all Fable sources and the current external handoff.
+Existing ten-minute heartbeat only; later pause overrides. No push.

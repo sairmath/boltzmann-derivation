@@ -6,42 +6,37 @@ in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
 ## Current operational frontier (2026-09-13)
-
-Current integration is C291, following verified C290 at 056b343. The
-existing ten-minute heartbeat remains active; a later pause overrides it.
+Current integration is C292, following verified C291 at 9021e69. The
+existing ten-minute heartbeat remains unchanged; later pause overrides.
 The durable goal is usageLimited; report actual work only, not idle gaps.
 No duplicate automation, purchase, reset or push.
 
-The SAME original-source representative now has genuine spatial
-differentiability throughout its supplied closed horizon, with a finite
-joint density/true-gradient Bol norm at ORIGINAL beta. Its entire previous
-tuple is retained, including actual classical/Duhamel records, finite
-values, mass one, initial equality and each-time/every-v spatial-AE
-equality to the original f. No new evolving norm or derivative is assumed.
+The repaired classical target is now EXACTLY equivalent, under explicit
+LatticeBallsCover d, to its SAME quantitative estimate restricted to
+genuinely everywhere-spatially-differentiable q with one finite uniform
+joint density/true-gradient Bol bound at ORIGINAL beta. Those extra
+test-class properties are derived from the original assumptions by C421;
+they are not new requirements on the original f.
 
-One fixed positive local step is chosen before solution/restart data.
-Known differentiable slices use the unchanged global joint bound.
-Exact time shift and uniqueness give AE comparison; continuity of BOTH
-spatial functions gives pointwise equality BEFORE derivative transfer.
-Finite-grid induction covers endpoints without a limit-closure assumption.
-The existing canonical time-joint field is genuinely identified everywhere,
-with exact Riesz/norm identities and the weighted Lipschitz bound.
+Actual measurable Fubini gives phase-AE q=f from EVERY-v spatial-AE
+equality. The original ESS Maxwellian cap transfers at weight 2*beta,
+and the actual finite-particle product/error/guarded bound is unchanged.
+The SAME epsilon threshold is selected before f0/f/epsilon/R/s/t; ONE
+q is selected before epsilon/R/s/t. The original initial law, hard-sphere
+evolution, nonoverlap indicator, particle cap, time and rate are retained.
 
-The original f's exceptional values are NOT identified; ordinary norms
-are not transported by AE equality. Explicit literal lattice cover remains
-necessary (iff d<=4), while the repaired target ranges over all d>=2.
-General solution/gradient convention and arbitrary time-weight (A.5),
-external-flow existence, physical contexts, weighted (5.88), main estimates,
-quantitative rates and Theorem 1 remain open.
+No pointwise exceptional equality or ordinary-norm AE transport occurs.
+The literal cover remains explicit (iff d<=4), unlike the all-d>=2 target.
+The restricted quantitative estimate is STILL UNPROVED. Physical matching
+contexts, weighted (5.88), Proposition 3.25 and the main estimates/rates
+remain the next substantive dependencies, not more representative wrappers.
+General solution/gradient equivalence, arbitrary-time-weight (A.5),
+external-flow existence and Theorem 1 also remain open.
 
-Root owns the fixed seven-module C291 integration and shared verification.
-C422 read-only audit selects exact comparison-density AE invariance of the
-actual correlation error as the next reconnection. Interval worker owns
-ScratchC423ComparisonDensityAEInvariance.lean OUTSIDE C291; no quantitative
-bound is inferred. Velocity worker closes C421 receipts then idles.
-Independent reviewer owns full frozen-source and exact-index audits.
-The C291 block records actual verification status; pending gates are not
-claimed complete. Fable files are protected. No push.
+Root owns four-module C292 integration, shared verification and Git.
+C427 is a separate ignored read-only next-dependency audit. The C292
+ledger below records actual verification; pending gates are not complete.
+Fable sources/current external handoff are protected. No push.
 
 ### Historical operational snapshots (superseded by the current frontier)
 
@@ -13376,3 +13371,131 @@ All local verification checks passed.
 Full verification log SHA-256:
 dd1cd9c75a43dd7657a6d79ac9d824d3c497f4f5f58643e347b2dc855529ad71.
 Final saved-blob review is required before the local checkpoint. No push.
+
+## CYCLE 292: exact regular-representative reduction of the repaired target
+
+Date: 2026-09-13 PDT / UTC. Previous verified checkpoint: C291 at
+9021e69ab694393df0023cd69a4f8055b85b7b3f. This heartbeat resumed
+actual work at 11:46 UTC from a clean tracked index/worktree and idle
+bounded workers. The existing ten-minute heartbeat is unchanged; later
+pause overrides. The durable goal remains usageLimited. No activity
+is claimed in idle gaps; no duplicate automation, reset, purchase or push.
+
+Locked source: complete printed pages 5--7 of arXiv:2408.07818v3 reread;
+page 6 visually checked, including (1.16)--(1.18) and surrounding prose.
+PDF SHA-256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No source definition or existing target statement is changed.
+
+Frozen scope: four modules C423/C424/C425/C426, 307 lines, 13935 bytes,
+eight production imports, eight public theorems, no private declarations
+or definitions. C423 was already proved before this heartbeat.
+The first three promotions are byte-identical. C426 changes only two
+dependency imports (+15 bytes); its frozen scratch has SHA-256
+e10ddf734c2935b599d3a6bde4c2415c4b5a2c80bf25d6831747656afcf3e56e.
+
+Production SHA-256:
+Boltzmann/Statistical/ComparisonDensityAEInvariance.lean
+6d88a00f98b901fd6ae1cb9b36b6ccfbd5e5beb6d1819ab2928d4f9e7cd47c78
+Boltzmann/Statistical/SpatialAEPhaseEquality.lean
+e27b8c6fbeeb88b9efb94a293eb66c648518f54d86392a74ba797605d9ee7bb8
+Boltzmann/Main/MaxwellianAEInvariance.lean
+dab505850d365a84a0b7432daf7a74e474f8a8565825953d5479d4f6c41a58d7
+Boltzmann/Main/TheoremOneRegularRepresentativeReduction.lean
+ffd09f8a6904f69cebd96e0fa617341ab8a5c9ffe6e737704d44858209460cfc
+
+Exact new public declarations, in registration order:
+- `Boltzmann.Statistical.boltzmannProductComparison_congr_ae`
+- `Boltzmann.Statistical.correlationErrorL1_congr_comparisonDensity_ae`
+- `Boltzmann.Statistical.realCorrelationErrorL1_congr_comparisonDensity_ae`
+- `Boltzmann.Statistical.finiteCorrelationErrorBound_congr_comparisonDensity_ae`
+- `Boltzmann.Statistical.ae_eq_iff_ae_velocity_ae_position`
+- `Boltzmann.Statistical.ae_eq_of_forall_velocity_ae_position`
+- `Boltzmann.Main.maxwellianEssSupBound_congr_ae`
+- `Boltzmann.Main.theoremOneClassicalConclusionAtRate_iff_genuineSpatiallyRegular`
+
+What is proved:
+- C423 pulls phase-AE equality through each actual finite-configuration
+  coordinate using quasi-measure-preservation, not the false assertion
+  that infinite-volume projections preserve measure. A finite AE
+  intersection gives the literal product with the SAME nonoverlap
+  indicator. Both actual error integrals agree and the guarded bound is
+  equivalent, keeping BOTH finite-density guards. Zero particles are
+  included. No numerical estimate, finiteness or measurability is assumed.
+- C424 proves an exact measurable Fubini iff: phase-AE equality is
+  equivalent to velocity-AE spatial-AE equality. The equality event is
+  measurable and the position/velocity swap uses the exact product
+  volumes. EVERY-v spatial-AE equality supplies its outer AE event, not
+  an uncountable intersection of position exceptions.
+- C425 multiplies each time's phase-AE equality by the literal weight
+  maxwellianWeight(2*beta). Essential-supremum congruence preserves the
+  SAME beta, A and closed time carrier. No pointwise cap, weight loss,
+  common-in-time exceptional set, measurability or finite-value premise.
+- C426 proves a genuine iff for TheoremOneClassicalConclusionAtRate:
+  under explicit LatticeBallsCover d, it suffices to check the SAME
+  uniform estimate on actual finite-classical q that are spatially
+  differentiable EVERYWHERE and have ONE finite uniform joint
+  density/true-gradient Bol bound at ORIGINAL beta.
+  The forward implication restricts the test class. In reverse, C421
+  chooses ONE q from the original inputs and supplies both additional
+  properties; neither is assumed of the original f.
+  C424 uses the actual two measurable solution slices and retained
+  EVERY-v spatial-AE equality. C425 then transfers the ORIGINAL source
+  ESS cap, not the weaker pointwise Gaussian cap. C423 transports the
+  actual guarded error for originalGrandCanonicalEvolution with the
+  SAME f0, diameter, regularity witness, s, time and epsilon power.
+  The SAME epsilon0 is selected before f0/f and all later physical
+  parameters; q is selected before epsilon/R/s/t. The existential
+  uniform joint bound is only a test-class property AFTER epsilon0,
+  not a new allowed dependence of the diameter threshold.
+
+Current exact boundary:
+The final comparison-representative mismatch is closed in the explicit
+classical/literal-cover setting. No original exceptional values, ordinary
+suprema or derivatives are transferred by AE equality. The original
+target is unchanged; the new equivalence visibly assumes the cover,
+which holds iff d<=4, unlike the all-d>=2 target.
+Its right-hand quantitative estimate is STILL UNPROVED. This is an exact
+reduction, not a convergence theorem or an inhabited main-estimate context.
+General solution/gradient equivalence, arbitrary-time-weight (A.5),
+external-flow existence, physical contexts, weighted (5.88), Propositions
+3.25, 7.2 and 6.1--6.3, rates and Theorem 1 remain open.
+The next dependency is actual physical expansion/main-estimate inputs
+for regular q, not another representative or norm-invariance wrapper.
+C427 is a separate ignored read-only dependency audit, not a Lean result.
+
+Locked PDF and all three protected Fable source hashes are unchanged.
+The current externally changed ignored Fable handoff remains at
+c6341bfed87606de84632d493a27fd615750884464abc02d03dc6ed05e4286d8.
+Root owns all shared integration/builds/registries/English ledgers/Git.
+Workers own unique ignored sources, own objects and receipts.
+
+Verification:
+All four frozen scratch sources passed strict default compilation with
+--trust=0 -DwarningAsError=true -DautoImplicit=false: C423 33898,
+C424 94373, C425 92675 and C426 14667 exited zero and were reaped,
+with empty logs. Fresh all-public audits 38107, 3056, 20848 and 53826
+exited zero and were reaped, using only propext, Classical.choice and
+Quot.sound. C423 verification predates this heartbeat; the other three
+sources passed their FIRST strict attempt this heartbeat.
+Root FULL frozen-source/consumed-API reviews passed for all four.
+Independent FULL frozen-source/consumed-API reviews passed for all four.
+All four production sources passed fresh strict default checks:
+79269, 40121, 49649 and 92870 exited zero and were reaped, empty logs.
+The first three also emitted their exact production objects in those runs.
+Only C426's two documented import substitutions occurred on promotion.
+Fresh stable-index scripts/verify.sh passed all ten local checks:
+10006 build jobs, 1350 umbrella modules, 1351 trust-scanned Lean files,
+2844 internal import edges, 8810 public axiom-audited declarations and
+10963 blueprint declarations. English checks passed for 18 documentation
+files, and links for 109 files with 11 local links. The absent Examples
+target was explicitly skipped, not claimed compiled.
+Full verification session 29179 and separate AFTER-build strict umbrella
+session 24479 exited zero and were reaped. The umbrella used trust zero,
+warnings as errors, autoImplicit false and default resource limits; its
+log is empty. The full log ends with All local verification checks passed.
+Full verification log SHA-256:
+e3dde4128524cacf6c0d95b8f704381a982c5676e5898e1d322bd57f5a14fa30.
+Independent staged-13-blob preflight passed. Only these four Verification
+suffixes are updated after gates; final saved-blob QA is required before
+the local checkpoint. No push.
