@@ -1413,3 +1413,30 @@ m^R. Adjacent-layer subset choices require a proved bridge to actual
 matching data; any additional bijection choices must be counted or
 proved redundant under the exact isomorphism relation. Reuse C249 for
 initial-set/forest choices. None of this is yet the full Proposition 7.2.
+
+## C298: initial input action and actual admissible histories
+
+Complete printed pages 28--34 and 57--59, including Figures 5--9 and 11
+and Footnotes 6 and 9, were freshly read and visually checked. The source
+review keeps the R1-inverse action straight: because R1 f is f composed
+with T1-inverse, the page-59 input action is composition with FORWARD T1.
+C443 proves exactly that action and the equivalent inverse-input identity.
+
+The real (startLayer-1)*tau agrees with the nonnegative input time only
+on the stated positive-lowest-layer domain. The Q spatial shift uses
+(startLayer-ellLo)*tau, so its literal T1 simplification retains ellLo=1.
+Actual well-formedness already forces linked endpoints to start at one.
+It preserves the SAME explicit per-link boundary convention, including
+the overlapping distance=epsilon boundary, not arbitrary witness records.
+
+Root finish sentinels make FINAL T2 vanish on roots. They do not force
+root START layers to be one. Initial T1 fiber covariance must therefore
+transform root variables as well; the separate C445 task keeps this data.
+
+C444 is an equivalence of actual admissible histories, not only their
+unconstrained function carriers. Reindexing a genuine full admissible
+extension proves the target property, while the map's returned data is
+independent of which extension witnesses admissibility. This does not
+prove that prescribed reductions or terminal outgoing germs are determined
+by the closed prefix, and does not discharge an arbitrary selected oracle.
+The source flow-composition and weighted (5.88) arguments remain open.

@@ -311,6 +311,7 @@ import Boltzmann.Estimates.WeightedSpatialDuhamelSummation
 import Boltzmann.Estimates.WeightedSpatialEssentialCollision
 import Boltzmann.Estimates.WeightedSpatialEssentialPreliminary
 import Boltzmann.ForMathlib.UniformIntervalPropagation
+import Boltzmann.HardSphere.AdmissibleHistoryReindex
 import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
 import Boltzmann.HardSphere.ClusterBondGraphComparison
@@ -1197,6 +1198,7 @@ import Boltzmann.Molecule.Equation588AdjacentEndNaturality
 import Boltzmann.Molecule.Equation588AdjacentInterface
 import Boltzmann.Molecule.Equation588AdjacentInterfaceNaturality
 import Boltzmann.Molecule.Equation589NonrootLineDecomposition
+import Boltzmann.Molecule.Equation593InitialInputShear
 import Boltzmann.Molecule.Equation593NonrootShear
 import Boltzmann.Molecule.ExactClusterIsomorphism
 import Boltzmann.Molecule.ExactDefinition320
