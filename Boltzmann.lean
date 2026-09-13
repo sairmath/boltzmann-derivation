@@ -91,6 +91,7 @@ import Boltzmann.Estimates.GaussianCollisionMajorantIntegrable
 import Boltzmann.Estimates.GaussianCollisionMoment
 import Boltzmann.Estimates.GaussianGainReserve
 import Boltzmann.Estimates.InitialAllVelocityIncrement
+import Boltzmann.Estimates.InitialLocalIncrementNorm
 import Boltzmann.Estimates.InitialSpatialTranslationBound
 import Boltzmann.Estimates.IntegralEssSup
 import Boltzmann.Estimates.IntervalCharacteristicGaussian
@@ -222,6 +223,7 @@ import Boltzmann.Estimates.SpatialEssentialIncrementTime
 import Boltzmann.Estimates.SpatialEssentialIncrementVolterra
 import Boltzmann.Estimates.SpatialEssentialTimeLSC
 import Boltzmann.Estimates.SpatialGradientAE
+import Boltzmann.Estimates.SpatialIncrementBolFiniteness
 import Boltzmann.Estimates.SpatialMassLimit
 import Boltzmann.Estimates.SpatialMassWeight
 import Boltzmann.Estimates.SpatialTranslationDuhamel
@@ -1022,6 +1024,7 @@ import Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
 import Boltzmann.Main.Proposition518RepresentationNeutralZeroTimeBridge
 import Boltzmann.Main.ReservedSpatialEssentialVolterra
 import Boltzmann.Main.ReservedWeightFreeTransport
+import Boltzmann.Main.SameRepresentativeReservedGaussian
 import Boltzmann.Main.SpatialDuhamelRepresentative
 import Boltzmann.Main.SpatialEssentialDensityBound
 import Boltzmann.Main.SpatialLipschitzRepresentative

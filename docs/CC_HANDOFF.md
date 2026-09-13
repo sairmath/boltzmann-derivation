@@ -10,8 +10,8 @@ audit trail.
 USER RESUMED after the account switch on 2026-09-12. The existing
 ten-minute heartbeat is ACTIVE, using the same automation, interval and
 prompt. This supersedes historical pauses below; any later stop takes
-priority. The current integration is CYCLE 273, following verified C272
-at bf3cf81. No push, usage reset or purchase is authorized.
+priority. The current integration is CYCLE 274, following verified C273
+at 49cc7bb. No push, usage reset or purchase is authorized.
 
 The unchanged ORIGINAL source now constructs ONE q retaining all C272
 fields: time/phase joint measurability, EACH-time EACH-v spatial-AE
@@ -37,10 +37,20 @@ difference density, physical certificates, full sphere and explicit
 cover/time-gap premises. No global K or assumed supremum measurability
 replaces that local information.
 
-Next: prove localized actual increment-norm evolution and its uniform
-small-shift comparison, then the actual lattice-summable gradient bound
-and differentiated physical identities. Do not mistake measurable
-AE gradients or a global Lipschitz cap for these missing theorems.
+Three next-step prerequisites are now closed: actual fixed spatial-
+increment Bol finiteness from q's ordinary density norm; SAME-q stronger
+Gaussian control at any 0<gamma<2*beta (choose 3*beta/2 to retain final
+beta); and a LOCAL initial MVT increment-norm estimate proportional to
+norm(h), uniform for bounded shifts. The local gradient-cell sum and its
+true finiteness precede MVT and exact lattice multiplicity. No global K
+is summed over infinitely many cells.
+
+Next: the actual local-cell increment Duhamel comparison (C335 ignored
+scratch) and genuine temporal measurability (C336 ignored scratch),
+then uniform small-shift Volterra/Gronwall propagation and the explicit
+actual-gradient limit bridge. Do not mistake measurable AE gradients,
+uncontrolled nondifferentiable limsups or a global Lipschitz cap for
+ordinary gradient-norm summability.
 Everywhere spatial differentiability, complete (A.5), general solution-
 class equivalence, full physical contexts, main estimates and Theorem-1
 convergence remain open. Original exceptional values are not identified.
@@ -48,8 +58,8 @@ The literal unit-ball cover is unchanged, explicit, and holds iff d<=4.
 
 Root owns production, registries, ledgers, full verification and local
 Git. Workers use disjoint ignored scratch and their own objects only.
-Protected Fable work is preserved. Exact six-module freezes, proof scope
-and verification receipts are recorded in C273 below.
+Protected Fable work is preserved. Exact three-module freezes, proof scope
+and verification receipts are recorded in C274 below.
 
 ### Historical operational snapshots (superseded by the current frontier)
 
@@ -10725,3 +10735,114 @@ strict umbrella also exited zero with an empty log. Only the four
 identical Verification suffixes were actualized after gates; fresh
 documentation/whitespace checks and independent final saved-blob QA
 follow before the local checkpoint. No source or registry changed.
+
+## CYCLE 274: finite increments, same-q reserve and local initial modulus
+
+This cycle follows clean verified C273 at 49cc7bb.
+Source: locked arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189, especially the source weight 2*beta, joint initial gradient
+bound (1.17), literal localization (A.9) and summation after (A.10).
+Locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No definition, source hypothesis, quantifier, measure, carrier or
+normalization changes. The existing ten-minute heartbeat remains ACTIVE;
+work continues after the user's explicit resumption. No duplicate task.
+
+Three genuine prerequisites of the still-open evolved gradient estimate
+are now proved. Actual fixed spatial increments have finite ORDINARY
+Bol norm from the already proved density norm. The SAME constructed
+representative admits a stronger pointwise Gaussian reserve above beta,
+so a decreasing-weight argument need not weaken the final beta target.
+The initial increment norm has an actual local-cell O(norm(h)) bound
+from the ORIGINAL joint gradient hypothesis, uniform over bounded shifts.
+
+1. SpatialIncrementBolFiniteness proves the exact static translation
+   bound using the literal nearby radius norm(h)+2 and genuinely finite
+   Euclidean-neighborhood multiplicity. Infinite values are allowed
+   in the translation inequality. For actual absolute real increments,
+   both original density values are proved finite BEFORE the exact
+   ofReal/toReal inverses. This gives
+     bolNorm(delta_h q) <= (card(neighborhood)+1)*bolNorm(q),
+   hence finite increment norm for every fixed h whenever q's ordinary
+   density norm is finite. No desired increment finiteness, regularity
+   or measurability is a premise. This alone is NOT an O(norm(h))
+   evolved bound or a uniform difference-quotient estimate.
+2. SameRepresentativeReservedGaussian transfers the genuine original
+   EVERY-v spatial-AE Gaussian cap to a specified spatially continuous
+   q with EVERY-v spatial-AE equality. At each admitted time and fixed
+   velocity the closed sublevel is dense, then equals the whole position
+   space by spatial full support. No phase-AE fiber restriction,
+   velocity mask, common uncountable event or replacement q is used.
+   The actual source coefficient is finite BEFORE real reconstruction.
+   Every 0<gamma<2*beta is allowed. In particular gamma=3*beta/2 gives
+   precisely the existing finite background amplitude and positive
+   reserve ABOVE beta. No target beta/2 substitution occurs.
+   The representative continuity/equality fields are explicit here
+   and have already been constructed for SAME q in C273; the desired
+   stronger cap is not a new premise.
+3. InitialLocalIncrementNorm performs a LOCAL spatial mean-value proof
+   on the displacement ball centered at each actual cell point x.
+   All true derivatives on that ball are bounded by THAT neighboring
+   gradient-cell SUM at source weight 2*beta, not a global constant.
+   This sum is a sub-sum of the actual initial gradient Bol norm and
+   is finite BEFORE conversion to a real bound. The unchanged original
+   differentiability gives genuine within-ball derivatives; convex
+   mean value yields the factor norm(h), also at h=0 and radius R=0.
+   Exact lattice multiplicity then proves, for eta<=2*beta and norm(h)<=R,
+     bolNorm(eta,delta_h f0)
+       <= ofReal(norm(h))*card(radius R+2)*ofReal(B0).
+   Fixing R=1 makes the coefficient uniform for all small shifts.
+   No derivative continuity, velocity regularity, extra initial norm
+   hypothesis or evolved-gradient conclusion is inserted.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/SpatialIncrementBolFiniteness.lean | 115 | 5401 | 2 | 3 | 0 | 64a44c8133557a79af91b7cbe2146a735f8da723e005cc3b27f2336aa210ffc3 |
+| Boltzmann/Main/SameRepresentativeReservedGaussian.lean | 78 | 3929 | 2 | 1 | 0 | 9e23ce1d8b2ea6cf25a7fd9ee26a24198c5d58f64ad6271cf018517a29a4a83d |
+| Boltzmann/Estimates/InitialLocalIncrementNorm.lean | 129 | 6846 | 3 | 2 | 0 | a7861aeb1d1465455f468221a88116b51c6b8dbd697ddc1a6391fb53ddfd289a |
+
+Three modules: 322 lines / 16176 bytes / 7 imports / 6 explicit public
+theorems / no definitions or private declarations.
+All three are byte-identical to their final frozen scratch sources;
+no import substitution or mathematical-body change is needed.
+Both registries append precisely these 6 FQNs once in source order.
+Root and independent reviewers read all complete frozen sources.
+The Main reserve consumer and Estimates helpers preserve import layers.
+
+Remaining exact frontier:
+C273's static increment finiteness, SAME-q stronger Gaussian reserve and
+LOCAL summable initial-modulus prerequisites are NOW CLOSED as above.
+The evolved actual increment still needs its local-cell Duhamel
+comparison, genuine temporal measurability and uniform small-shift
+Volterra/Gronwall propagation before a derivative-limit argument.
+No global Lipschitz K is treated as lattice summability. The target
+weight remains beta using the genuine reserve, not a lower target.
+C335 (local actual increment Duhamel) and C336 (actual increment-norm
+time measurability) are disjoint ignored work outside this checkpoint.
+
+Passing from increment estimates to the actual gradient requires its
+explicit derivative/representation bridge. Mere measurable AE gradients
+or uncontrolled limsup values at nondifferentiable points do not supply
+an ordinary gradient Bol-norm bound. Everywhere spatial differentiability,
+differentiated physical identities, full (A.5), general source solution-
+class equivalence, full physical contexts, weighted (5.88), Propositions
+3.25, 7.2 and 6.1--6.3, quantitative rates and Theorem-1 convergence remain
+open. The literal unit-ball cover remains explicit and holds iff d<=4.
+Protected Fable work is not modified. Local checkpoints only; no push.
+Any later user stop takes priority over this resumed work.
+
+Verification:
+All three frozen scratch sources and production modules passed strict
+compilation with trust zero, warnings as errors and autoImplicit false;
+public axiom audits and complete independent semantic reviews passed.
+Stable-index full verification passed 10/10: 9918 build jobs, 1262 modules,
+1263 trust-audited Lean files, 2657 internal import edges, 8627 audited
+public declarations, and 10780 blueprint declarations. All 18 English
+checks and 25-file/11-link documentation checks passed. Gate 9 explicitly
+skipped the absent Examples target; this is not an examples compilation.
+The AFTER-build strict umbrella compile passed with an empty log.
+Final English checks passed for 18 files and documentation-link checks
+passed for 26 files / 11 links; final whitespace and exact saved-blob
+checks passed.

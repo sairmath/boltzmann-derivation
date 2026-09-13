@@ -793,3 +793,28 @@ This local input still needs time evolution and lattice-summable
 gradient comparison. AE gradients and a global K do not prove full
 (A.5), and a characteristic-classical representative does not resolve
 the paper's unspecified general solution convention.
+
+## C274: preserve the target weight and local initial gradient mass
+
+The representative used by C273 has an explicitly proved stronger
+Gaussian cap: transfer the original EVERY-v spatial-AE estimate at
+gamma to the SAME spatially continuous q using full support. Its finite
+coefficient is reconstructed only afterward. Gamma=3*beta/2 supplies
+reserve ABOVE beta; starting below beta and finishing at beta/2 would
+weaken the target and is not the route taken.
+
+Static translation preserves ordinary density-norm finiteness up to
+the exact finite Euclidean-neighborhood cardinality. Both finite point
+values precede real-increment reconstruction, giving actual fixed-shift
+increment norm finiteness without a desired increment premise.
+The initial O(norm(h)) estimate is separate: LOCAL mean value on each
+displacement ball retains the neighboring sum of actual derivative
+cells. That sum is finite from the ORIGINAL JOINT initial bound before
+real conversion, and exact lattice multiplicity then gives a summable
+bound with coefficient uniform for bounded shifts. No global K is
+mistaken for spatial summability.
+
+These inputs do not yet give evolved increment-norm comparison or the
+actual gradient Bol bound. The ordinary-norm derivative-limit step must
+retain a valid actual-gradient representation bridge; arbitrary limsup
+values at nondifferentiable points cannot silently replace the target.
