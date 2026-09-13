@@ -51,6 +51,20 @@ unit of degree, on the side that Definition 8.3(2b) prescribes.
 | Shape of a cut piece | `Cutting/PieceShape.lean` | `pieceDegree_eq_degreeIn`, `pieceIsTwoAt_of_degreeIn_two`, `pieceShape_singleton`, `pieceShape_pair` |
 | Proposition 12.2(1) | `Cutting/Prop122.lean` | `upStep_pieceShape`, `upStep_pieceIsElementary`, `upStep_not_pieceIsFortyFour`, `upStep_not_pieceIsThirtyThreeB` |
 | Proposition 12.2(2) | `Cutting/FourCount.lean` | `UpTrace`, `remaining_eq_univ_of_pieceIsFour`, `upTrace_count_le_one`, `isFull_of_pieceIsFour`, `upTrace_count_eq_one_of_isFull` |
+| Definition 12.1, DOWN | `Cutting/Down.lean` | `ancestorsIn`, `DownStep`, `DownInvariant`, `exists_terminal_downRun`, `NoCBottomFixedEnd` |
+| Proposition 12.2(1) for DOWN | `Cutting/MonoDown.lean` | `MonoDownProperty`, `monoDownProperty_step`, `monoDownProperty_of_downReaches_initial` |
+| Definition 9.4 | `Cutting/Good.lean` | `upsilon`, `SplittingData`, `GoodThree`, `GoodThirtyThreeA`, `IsGoodPiece`, `IsNormalPiece`, `IsBadPiece` |
+| Definitions 8.9 and 8.10 | `Cutting/Splitting.lean` | splitting of unity with proved coverage, `Operation`, `OperationSequence`, `IsCuttingSequence` |
+| Definitions 8.12 and 8.16, Remark 8.17 | `Cutting/CutOrder.lean` | `CutPrecedes`, the variable correspondence, the free-end partner of a new fixed end |
+| A maximal ov-segment is a path | `Cutting/SegmentCount.lean` | `bondsInSegment`, `card_bondsInSegment_add_one`, `HasSegmentBondBelow` |
+| Ov-adjacency in a cut state | `Cutting/OvAdjacentIn.lean` | `ovParentIn_or_of_common_segment` |
+| The counting functional | `Cutting/SigmaCount.lean` | `bondCount`, `degreeSum`, `boFrCount`, `sigmaCount`, `card_destroyedBonds_eq_newlyFixedCount`, `sigmaCount_erase` |
+| Increments along UP | `Cutting/SigmaStep.lean` | `sigmaCount_upStep` |
+| Identity (12.1) | `Cutting/Identity121.lean` | `CountedRun`, `sigmaCount_of_countedRun`, `identity_twelve_one`, `identity_twelve_one_initial` |
+| Proposition 12.2(3), no `{2}` without `{33}` | `Cutting/NoDegTwo.lean` | `AllDegreeAtLeastThree`, `allDegreeAtLeastThree_of_upStep`, `countTwo_eq_zero_of_countPair_eq_zero`, `exists_countedRun` |
+| Proposition 12.2(3) | `Cutting/Prop123.lean` | `upTrace_of_countedRun`, `countFour_le_one`, `isFull_of_countFour_pos`, `counts_of_tree`, `countPair_pos` |
+| Proposition 12.2(4) | `Cutting/Prop124.lean` | `splitting124` with proved coverage, `isGoodPiece_single_of_part_zero_of_*`, `isGoodPiece_thirtyThreeA_of_fixedEnds_dist_gt` |
+| Section 12.2 refined layers | `Cutting/RefinedLayers.lean` | Definition 12.8 and the layer-interval notations |
 
 UP is formalized as a nondeterministic legal-step relation on configurations,
 exactly as Definition 12.1 writes it: "a lowest atom" and "a highest remaining
