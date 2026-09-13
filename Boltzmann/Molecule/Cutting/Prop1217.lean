@@ -156,17 +156,26 @@ as `proposition1217Prop1218Obligation`, an explicit downstream obligation,
 whose input is the record `proposition1217Prop1218Input`: the canonical UD
 object of Reduction 2, the lower bound `rho''' >= (C8*)^(-1) · rho`, and the
 alternative on `#comp(MD)` and on the number of weakly degenerate atoms and
-pairs in `MD`.  The accumulated cost of Option 1 is recorded alongside it in
-`proposition1217Residual`.
+pairs in `MD`.  Its conclusion is a complete cutting of that same `MUD`, not
+of an unrelated molecule.  The cuttings Option 1 has already performed are
+recorded alongside it in `proposition1217Residual`, as a run from the whole
+molecule that leaves exactly `MUD` behind; the two compose into a complete
+cutting of the whole molecule, which is what
+`proposition1217_residual_equation1211` produces.
 
 ## How a cutting is recorded
 
-A complete cutting is recorded as the list of its steps, one step being the
-pair `(S, A)` of the surviving atom set `S` just before the step and the piece
-`A` that the step cuts off as free; this is the representation in which
-`PieceIsElementary`, `IsGoodPiece` and `PieceIsFour` are already stated.  The
-paper's `#good`, `#{4}`, `#{33B}` and `#{44}` are then the numbers of steps
-whose piece has the corresponding property.
+A cutting is recorded as the molecule it cuts, given by its atom set, together
+with the list of its steps, one step being the pair `(S, A)` of the surviving
+atom set `S` just before the step and the piece `A` that the step cuts off as
+free; this is the representation in which `PieceIsElementary`, `IsGoodPiece`
+and `PieceIsFour` are already stated.  The record is tied to the molecule it
+cuts: the first step is performed on that molecule, and each later step is
+performed on exactly what its predecessor left behind, so no step can be
+repeated.  A `proposition1217Run` may stop early, which is what the cuttings of
+Option 1 do; a `proposition1217Tally` exhausts the molecule.  The paper's
+`#good`, `#{4}`, `#{33B}` and `#{44}` are then the numbers of steps whose piece
+has the corresponding property.
 -/
 
 set_option autoImplicit false
@@ -395,28 +404,119 @@ theorem definition1216_isGoodPiece_of_weaklyDegeneratePair {d : ℕ}
 
 /-! ## Recording a complete cutting and its tally -/
 
-/-- A complete cutting of a molecule into elementary molecules, recorded as the
-list of its steps.  A step is the pair `(S, A)` of the surviving atom set `S`
-just before the step and the piece `A` that the step cuts off as free. -/
-structure proposition1217Tally (M : RawIncidence) where
-  /-- The steps of the cutting, in the order in which they are performed. -/
+/-- The atom set left behind when the steps `steps` are performed starting from
+the atom set `start`: each step removes the piece that it cuts off as free. -/
+def proposition1217Remaining (M : RawIncidence) (start : Finset M.Atom)
+    (steps : List (Finset M.Atom × Finset M.Atom)) : Finset M.Atom :=
+  steps.foldl (fun S sa => S \ sa.2) start
+
+/-- Performing the steps of one list and then those of another leaves behind
+what the second list leaves from what the first list leaves. -/
+theorem proposition1217_remaining_append (start : Finset M.Atom)
+    (steps steps' : List (Finset M.Atom × Finset M.Atom)) :
+    M.proposition1217Remaining start (steps ++ steps') =
+      M.proposition1217Remaining (M.proposition1217Remaining start steps)
+        steps' := by
+  unfold proposition1217Remaining
+  rw [List.foldl_append]
+
+/-- **A run of cuttings of the molecule `start`.**  The steps are recorded in
+the order in which they are performed, a step being the pair `(S, A)` of the
+surviving atom set `S` just before the step and the piece `A` that the step
+cuts off as free.  The record is tied to the molecule it cuts: the first step
+is performed on `start` itself, and each later step is performed on exactly
+what its predecessor left behind.  A run need not exhaust `start`; the runs
+that do are the complete cuttings `proposition1217Tally`. -/
+structure proposition1217Run (M : RawIncidence) where
+  /-- The molecule that the run cuts, given by its atom set. -/
+  start : Finset M.Atom
+  /-- The steps of the run, in the order in which they are performed. -/
   steps : List (Finset M.Atom × Finset M.Atom)
+  /-- A step cuts off part of the atom set that survives just before it. -/
+  piece_subset : ∀ sa ∈ steps, sa.2 ⊆ sa.1
   /-- "we can cut `M` into elementary molecules": every step cuts off a piece
   that is elementary in the sense of Definition 8.11. -/
   elementary : ∀ sa ∈ steps, M.PieceIsElementary sa.1 sa.2
+  /-- Consecutive steps are linked: the atom set surviving before a step is the
+  atom set surviving before its predecessor with the predecessor's piece
+  removed.  An elementary piece is nonempty, so no step can be repeated. -/
+  chain : steps.IsChain fun s t => t.1 = s.1 \ s.2
+  /-- The first step is performed on the molecule `start` itself. -/
+  head : ∀ sa ∈ steps.head?, sa.1 = start
+
+/-- The atom set that a run leaves behind. -/
+def proposition1217Run.remaining (R : M.proposition1217Run) : Finset M.Atom :=
+  M.proposition1217Remaining R.start R.steps
+
+/-- What a run leaves behind, unfolded. -/
+theorem proposition1217Run.remaining_eq (R : M.proposition1217Run) :
+    R.remaining = M.proposition1217Remaining R.start R.steps := rfl
+
+/-- **What a chain of steps leaves behind.**  Along a list of steps whose first
+state is `start` and whose consecutive states are linked by the cut, the atom
+set left behind is the state of the last step with its piece removed. -/
+theorem proposition1217_remaining_eq_of_getLast
+    {steps : List (Finset M.Atom × Finset M.Atom)} {start : Finset M.Atom}
+    (hchain : steps.IsChain fun s t => t.1 = s.1 \ s.2)
+    (hhead : ∀ sa ∈ steps.head?, sa.1 = start)
+    {last : Finset M.Atom × Finset M.Atom} (hlast : last ∈ steps.getLast?) :
+    M.proposition1217Remaining start steps = last.1 \ last.2 := by
+  induction steps generalizing start with
+  | nil => simp at hlast
+  | cons sa rest ih =>
+    have hstart : sa.1 = start := hhead sa (by simp)
+    cases rest with
+    | nil =>
+        have hsa : sa = last := Option.mem_some_iff.mp (by simpa using hlast)
+        rw [← hsa, ← hstart]
+        rfl
+    | cons sb rest' =>
+        have hsplit := List.isChain_cons_cons.mp hchain
+        have hhead' : ∀ x ∈ (sb :: rest').head?, x.1 = start \ sa.2 := by
+          intro x hx
+          have hxb : sb = x := Option.mem_some_iff.mp (by simpa using hx)
+          rw [← hxb, hsplit.1, hstart]
+        exact ih hsplit.2 (start := start \ sa.2) hhead'
+          (by simpa using hlast)
+
+/-- The atom set a nonempty run leaves behind is the state of its last step
+with the piece of that step removed. -/
+theorem proposition1217Run.remaining_of_getLast (R : M.proposition1217Run)
+    {last : Finset M.Atom × Finset M.Atom} (hlast : last ∈ R.steps.getLast?) :
+    R.remaining = last.1 \ last.2 :=
+  proposition1217_remaining_eq_of_getLast R.chain R.head hlast
+
+/-- The paper's `#good` for a run: the number of its steps whose piece is a
+good molecule in the sense of Definition 9.4(3). -/
+noncomputable def proposition1217Run.goodCount (R : M.proposition1217Run)
+    {d : ℕ} (D : M.SplittingData d) : ℕ := by
+  classical
+  exact R.steps.countP fun sa => decide (M.IsGoodPiece sa.1 sa.2 D)
+
+/-- The paper's `#{4}` for a run. -/
+noncomputable def proposition1217Run.fourCount (R : M.proposition1217Run) :
+    ℕ := by
+  classical
+  exact R.steps.countP fun sa => decide (M.PieceIsFour sa.1 sa.2)
+
+/-- **A complete cutting of a molecule into elementary molecules**, recorded as
+a run that exhausts the molecule it cuts. -/
+structure proposition1217Tally (M : RawIncidence) extends
+    M.proposition1217Run where
+  /-- "we can cut `MUD` into elementary molecules": the steps exhaust the
+  molecule, so no atom of `start` survives them all. -/
+  complete : M.proposition1217Remaining start steps = ∅
 
 /-- The paper's `#good` for a recorded cutting: the number of its steps whose
 piece is a good molecule in the sense of Definition 9.4(3). -/
 noncomputable def proposition1217Tally.goodCount (T : M.proposition1217Tally)
-    {d : ℕ} (D : M.SplittingData d) : ℕ := by
-  classical
-  exact T.steps.countP fun sa => decide (M.IsGoodPiece sa.1 sa.2 D)
+    {d : ℕ} (D : M.SplittingData d) : ℕ :=
+  T.toproposition1217Run.goodCount D
 
 /-- The paper's `#{4}` for a recorded cutting. -/
 noncomputable def proposition1217Tally.fourCount (T : M.proposition1217Tally) :
-    ℕ := by
-  classical
-  exact T.steps.countP fun sa => decide (M.PieceIsFour sa.1 sa.2)
+    ℕ :=
+  T.toproposition1217Run.fourCount
 
 /-- The paper's `#{33B}` for a recorded cutting. -/
 noncomputable def proposition1217Tally.thirtyThreeBCount
@@ -429,6 +529,135 @@ noncomputable def proposition1217Tally.fortyFourCount
     (T : M.proposition1217Tally) : ℕ := by
   classical
   exact T.steps.countP fun sa => decide (M.PieceIsFortyFour sa.1 sa.2)
+
+/-! ## No step of a run can be repeated -/
+
+/-- An elementary molecule of Definition 8.11 has at least one atom: each of
+its five cases names the atoms of the piece. -/
+theorem proposition1217_pieceIsElementary_nonempty {S A : Finset M.Atom}
+    (h : M.PieceIsElementary S A) : A.Nonempty := by
+  rcases h with ⟨n, hA, -⟩ | ⟨n, hA, -⟩ | ⟨n, hA, -⟩ | ⟨m, n, -, hA, -⟩ |
+    ⟨m, n, -, hA, -⟩
+  · exact hA ▸ Finset.singleton_nonempty n
+  · exact hA ▸ Finset.singleton_nonempty n
+  · exact hA ▸ Finset.singleton_nonempty n
+  · exact hA ▸ Finset.insert_nonempty m {n}
+  · exact hA ▸ Finset.insert_nonempty m {n}
+
+/-- **Every state of a chain of steps sits inside the state it starts from.**
+Each step passes on what it did not cut, so the atom sets only shrink. -/
+theorem proposition1217_state_subset_of_mem
+    {steps : List (Finset M.Atom × Finset M.Atom)} {start : Finset M.Atom}
+    (hchain : steps.IsChain fun s t => t.1 = s.1 \ s.2)
+    (hsub : ∀ sa ∈ steps, sa.2 ⊆ sa.1)
+    (hhead : ∀ sa ∈ steps.head?, sa.1 = start)
+    {sa : Finset M.Atom × Finset M.Atom} (hmem : sa ∈ steps) :
+    sa.1 ⊆ start := by
+  induction steps generalizing start with
+  | nil => simp at hmem
+  | cons s rest ih =>
+      obtain ⟨hlink, htail⟩ := List.isChain_cons.mp hchain
+      have hs : s.1 = start := hhead s (by simp)
+      rcases List.mem_cons.mp hmem with h | h
+      · rw [h, hs]
+      · have hrest : sa.1 ⊆ s.1 \ s.2 :=
+          ih (hchain := htail) (start := s.1 \ s.2)
+            (hsub := fun y hy => hsub y (List.mem_cons_of_mem _ hy))
+            (hhead := hlink) (hmem := h)
+        rw [← hs]
+        exact hrest.trans Finset.sdiff_subset
+
+/-- **No step of a run of cuttings can be repeated.**  A step cuts a nonempty
+piece out of the atom set that survives before it, and the next step is
+performed on exactly what is left, so the states of the steps shrink strictly
+and the steps are pairwise distinct.  This is what rules out a record that
+performs one profitable cut over and over. -/
+theorem proposition1217_steps_nodup
+    {steps : List (Finset M.Atom × Finset M.Atom)}
+    (hchain : steps.IsChain fun s t => t.1 = s.1 \ s.2)
+    (hsub : ∀ sa ∈ steps, sa.2 ⊆ sa.1)
+    (hne : ∀ sa ∈ steps, sa.2.Nonempty) : steps.Nodup := by
+  induction steps with
+  | nil => exact List.nodup_nil
+  | cons sa rest ih =>
+      obtain ⟨hlink, htail⟩ := List.isChain_cons.mp hchain
+      have hsub' : ∀ x ∈ rest, x.2 ⊆ x.1 :=
+        fun x hx => hsub x (List.mem_cons_of_mem _ hx)
+      refine List.nodup_cons.mpr
+        ⟨?_, ih htail hsub' fun x hx => hne x (List.mem_cons_of_mem _ hx)⟩
+      intro hmem
+      obtain ⟨x, hx⟩ := hne sa List.mem_cons_self
+      have hshrink : sa.1 ⊆ sa.1 \ sa.2 :=
+        proposition1217_state_subset_of_mem htail hsub' hlink hmem
+      have hx1 : x ∈ sa.1 := hsub sa List.mem_cons_self hx
+      exact (Finset.mem_sdiff.mp (hshrink hx1)).2 hx
+
+/-- **The steps of a run are pairwise distinct.**  The pieces it cuts are
+elementary, hence nonempty, so no step of a run is ever repeated. -/
+theorem proposition1217Run.steps_nodup (R : M.proposition1217Run) :
+    R.steps.Nodup :=
+  proposition1217_steps_nodup R.chain R.piece_subset fun sa hsa =>
+    proposition1217_pieceIsElementary_nonempty (R.elementary sa hsa)
+
+/-! ## Performing one cutting after another -/
+
+/-- **Two cuttings performed one after the other.**  A complete cutting of what
+a run leaves behind, performed after that run, is a complete cutting of the
+molecule the run starts from. -/
+def proposition1217Run.appendTally (R : M.proposition1217Run)
+    (T : M.proposition1217Tally) (hmid : T.start = R.remaining) :
+    M.proposition1217Tally where
+  start := R.start
+  steps := R.steps ++ T.steps
+  piece_subset := fun sa hsa => by
+    rcases List.mem_append.mp hsa with h | h
+    · exact R.piece_subset sa h
+    · exact T.piece_subset sa h
+  elementary := fun sa hsa => by
+    rcases List.mem_append.mp hsa with h | h
+    · exact R.elementary sa h
+    · exact T.elementary sa h
+  chain := by
+    refine R.chain.append T.chain ?_
+    intro x hx y hy
+    rw [T.head y hy, hmid, R.remaining_of_getLast hx]
+  head := fun sa hsa => by
+    cases hR : R.steps with
+    | nil =>
+        rw [hR, List.nil_append] at hsa
+        rw [T.head sa hsa, hmid, R.remaining_eq, hR]
+        rfl
+    | cons s rest =>
+        rw [hR, List.cons_append] at hsa
+        have hs : s = sa := Option.mem_some_iff.mp (by simpa using hsa)
+        rw [← hs]
+        exact R.head s (by rw [hR]; rfl)
+  complete := by
+    rw [proposition1217_remaining_append, ← R.remaining_eq, ← hmid]
+    exact T.complete
+
+/-- The good molecules of two cuttings performed one after the other are those
+of the first together with those of the second. -/
+theorem proposition1217_appendTally_goodCount (R : M.proposition1217Run)
+    (T : M.proposition1217Tally) (hmid : T.start = R.remaining) {d : ℕ}
+    (D : M.SplittingData d) :
+    (R.appendTally T hmid).goodCount D = R.goodCount D + T.goodCount D := by
+  show List.countP _ (R.steps ++ T.steps) = _
+  exact List.countP_append
+
+/-- The `{4}` molecules of two cuttings performed one after the other are those
+of the first together with those of the second. -/
+theorem proposition1217_appendTally_fourCount (R : M.proposition1217Run)
+    (T : M.proposition1217Tally) (hmid : T.start = R.remaining) :
+    (R.appendTally T hmid).fourCount = R.fourCount + T.fourCount := by
+  show List.countP _ (R.steps ++ T.steps) = _
+  exact List.countP_append
+
+/-- The molecule cut by two cuttings performed one after the other is the
+molecule the first one starts from. -/
+theorem proposition1217_appendTally_start (R : M.proposition1217Run)
+    (T : M.proposition1217Tally) (hmid : T.start = R.remaining) :
+    (R.appendTally T hmid).start = R.start := rfl
 
 /-! ## The gain functional and the target inequality (12.11) -/
 
@@ -526,12 +755,12 @@ This is a *statement*, not a theorem: nothing in this file proves it.  The
 three hypotheses that name machinery this project does not carry appear as
 explicit propositional parameters `reductionOne`, `layerSelection` and
 `zetaDAbsent`; the conclusion "Proposition 9.7 is true" is (12.11) for some
-complete cutting of `M` into elementary molecules, by Reduction 1. -/
+complete cutting of `M` itself into elementary molecules, by Reduction 1. -/
 def proposition1217StatementInitialLink (M : RawIncidence) {d : ℕ}
     (D : M.SplittingData d) (reductionOne layerSelection zetaDAbsent : Prop)
     (cEleven rho : ℝ) : Prop :=
   reductionOne → layerSelection → zetaDAbsent →
-    ∃ T : M.proposition1217Tally,
+    ∃ T : M.proposition1217Tally, T.start = M.atomFinset ∧
       proposition1217Equation1211 d (T.goodCount D) T.fourCount cEleven rho
 
 /-- **Proposition 12.17, second sentence.**
@@ -545,14 +774,15 @@ def proposition1217StatementInitialLink (M : RawIncidence) {d : ℕ}
 This is a *statement*, not a theorem: nothing in this file proves it.  `G` and
 `V` are the quantities of Definition 12.14, supplied here as parameters; the
 number of weakly degenerate atoms and pairs in `V` is the count of Definition
-12.16 formalised above. -/
+12.16 formalised above, and the cutting produced is again a cutting of `M`
+itself. -/
 def proposition1217StatementWeaklyDegenerate (M : RawIncidence) {d : ℕ}
     (D : M.SplittingData d) (reductionOne layerSelection zetaDExists : Prop)
     (V : Finset M.Atom) (G : ℕ) (cTwo cThree cEleven rho rho3 : ℝ) : Prop :=
   reductionOne → layerSelection → zetaDExists →
     (G : ℝ) ≤ cThree⁻¹ * rho3 →
     cTwo⁻¹ * rho3 ≤ (M.definition1216WeakDegeneracyCount D V : ℝ) →
-      ∃ T : M.proposition1217Tally,
+      ∃ T : M.proposition1217Tally, T.start = M.atomFinset ∧
         proposition1217Equation1211 d (T.goodCount D) T.fourCount cEleven rho
 
 /-- **Proposition 12.17.**  The conjunction of its two sentences.
@@ -806,10 +1036,15 @@ structure proposition1217Prop1218Input (M : RawIncidence) (d : ℕ)
 
 > "we can cut `MUD` into elementary molecules such that `#{44} = 0` and each
 > `{33B}` molecule is good, and moreover
-> `(v/2) · (#good) - d · (#{4}) >= (C4*)^(-1) · rho'''`." -/
+> `(v/2) · (#good) - d · (#{4}) >= (C4*)^(-1) · rho'''`."
+
+"we can cut `MUD`" is the first conjunct: the complete cutting produced is a
+cutting of the two-layer molecule `U` itself, not of some unrelated
+molecule. -/
 def proposition1217Prop1218Conclusion (M : RawIncidence) {d : ℕ}
-    (D : M.SplittingData d) (cFour rho3 : ℝ) : Prop :=
-  ∃ T : M.proposition1217Tally, T.fortyFourCount = 0 ∧
+    (D : M.SplittingData d) (U : M.proposition1217UD) (cFour rho3 : ℝ) :
+    Prop :=
+  ∃ T : M.proposition1217Tally, T.start = U.state ∧ T.fortyFourCount = 0 ∧
     (∀ sa ∈ T.steps, M.PieceIsThirtyThreeB sa.1 sa.2 →
       M.IsGoodPiece sa.1 sa.2 D) ∧
     proposition1217Equation1226 d (T.goodCount D) T.fourCount cFour rho3
@@ -823,20 +1058,30 @@ implication from `proposition1217Prop1218Input` to
 def proposition1217Prop1218Obligation (M : RawIncidence) (d : ℕ)
     (hbond : M.BondOrientationWellFormed) (cFour : ℝ) : Prop :=
   ∀ I : M.proposition1217Prop1218Input d hbond,
-    M.proposition1217Prop1218Conclusion I.data cFour I.rhoTriplePrime
+    M.proposition1217Prop1218Conclusion I.data I.ud cFour I.rhoTriplePrime
 
-/-- The residue that Option 1 of Definition 12.14 leaves behind: the input of
-Proposition 12.18 together with the cost already paid, namely the number of
-`{4}` molecules Option 1 has created, bounded by Proposition 12.15(1). -/
+/-- The residue that Option 1 of Definition 12.14 leaves behind: the cuttings
+Option 1 has already performed, recorded as a run that starts from the whole
+molecule `M` and leaves exactly `MUD` behind, together with the input of
+Proposition 12.18 that `MUD` provides and the cost already paid, namely the
+number of `{4}` molecules Option 1 has created, bounded by Proposition
+12.15(1). -/
 structure proposition1217Residual (M : RawIncidence) (d : ℕ)
     (hbond : M.BondOrientationWellFormed) where
   /-- The input of Proposition 12.18 produced by Option 1. -/
   input : M.proposition1217Prop1218Input d hbond
-  /-- The number of `{4}` molecules created by the cuttings of Option 1. -/
-  optionOneFour : ℕ
+  /-- The cuttings performed by Option 1, in the order in which they are
+  performed. -/
+  optionOne : M.proposition1217Run
+  /-- Option 1 cuts the molecule `M` of Proposition 9.7. -/
+  optionOne_start : optionOne.start = M.atomFinset
+  /-- "We then apply Option 1 in Definition 12.14 and reduce to the molecule
+  `MUD`": what Option 1 leaves behind is exactly the two-layer molecule that
+  Proposition 12.18 receives. -/
+  optionOne_remaining : optionOne.remaining = input.ud.state
   /-- Proposition 12.15(1): "The contribution of cuttings in Option 1 to
   `#{4}` is at most `100(C5*)^(-1) · rho'''`." -/
-  optionOneFour_le : (optionOneFour : ℝ) ≤
+  optionOneFour_le : (optionOne.fourCount : ℝ) ≤
     100 * input.cFive⁻¹ * input.rhoTriplePrime
 
 /-! ## "(12.11) now follows from the following" -/
@@ -896,10 +1141,10 @@ theorem proposition1217_equation1211_of_equation1226
 > Definition 12.14 (proved in Proposition 12.15), we see that Proposition 9.7
 > (i.e. (12.11)) now follows from the following"
 
-Granted the obligation of Proposition 12.18, the residue left by Option 1
-supplies numbers `goodUD` and `fourUD` such that every complete cutting whose
-own tallies dominate them satisfies (12.11).  The two hypotheses on the
-constants are the choice of `C11*`. -/
+Granted the obligation of Proposition 12.18, the cuttings of Option 1 followed
+by the cutting of `MUD` that the obligation supplies form a complete cutting of
+the whole molecule `M` into elementary molecules, and that cutting satisfies
+(12.11).  The two hypotheses on the constants are the choice of `C11*`. -/
 theorem proposition1217_residual_equation1211 {d : ℕ}
     {hbond : M.BondOrientationWellFormed}
     (R : M.proposition1217Residual d hbond) {cFour cEleven : ℝ}
@@ -908,15 +1153,24 @@ theorem proposition1217_residual_equation1211 {d : ℕ}
     (hconst : cEleven⁻¹ * R.input.rho ≤
       (cFour⁻¹ - (d : ℝ) * (100 * R.input.cFive⁻¹)) *
         (R.input.cEight⁻¹ * R.input.rho)) :
-    ∃ goodUD fourUD : ℕ, ∀ goodTotal fourTotal : ℕ, goodUD ≤ goodTotal →
-      (fourTotal : ℝ) ≤ (R.optionOneFour : ℝ) + (fourUD : ℝ) →
-      proposition1217Equation1211 d goodTotal fourTotal cEleven
-        R.input.rho := by
-  obtain ⟨T, -, -, h1226⟩ := hobl R.input
-  refine ⟨T.goodCount R.input.data, T.fourCount, ?_⟩
-  intro goodTotal fourTotal hgood hfour
-  exact proposition1217_equation1211_of_equation1226 hgood hfour
-    R.optionOneFour_le h1226 R.input.rhoTriplePrime_lower hnet hconst
+    ∃ T : M.proposition1217Tally, T.start = M.atomFinset ∧
+      proposition1217Equation1211 d (T.goodCount R.input.data) T.fourCount
+        cEleven R.input.rho := by
+  obtain ⟨TUD, hstart, -, -, h1226⟩ := hobl R.input
+  have hmid : TUD.start = R.optionOne.remaining := by
+    rw [hstart, R.optionOne_remaining]
+  have hgood : TUD.goodCount R.input.data ≤
+      (R.optionOne.appendTally TUD hmid).goodCount R.input.data := by
+    rw [proposition1217_appendTally_goodCount]
+    exact Nat.le_add_left _ _
+  have hfour : ((R.optionOne.appendTally TUD hmid).fourCount : ℝ) ≤
+      (R.optionOne.fourCount : ℝ) + (TUD.fourCount : ℝ) := by
+    rw [proposition1217_appendTally_fourCount, Nat.cast_add]
+  refine ⟨R.optionOne.appendTally TUD hmid, ?_, ?_⟩
+  · rw [proposition1217_appendTally_start]
+    exact R.optionOne_start
+  · exact proposition1217_equation1211_of_equation1226 hgood hfour
+      R.optionOneFour_le h1226 R.input.rhoTriplePrime_lower hnet hconst
 
 end RawIncidence
 

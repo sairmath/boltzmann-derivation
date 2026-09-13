@@ -92,6 +92,28 @@ literal sense of Definition 9.4 as transcribed in
 * sub-case two: `goodThirtyThreeA_of_fixedEnds_dist_gt` produces clause (3b)
   through the alternative `|x_e1 - x_e7| >= eps^(1-upsilon)`.
 
+*The cut order.*  Clause (3a) names the end `e'` in a component `Y` with
+`Y ≺cut X`, and `SplittingData` records `≺cut` as a bare relation
+`precedesCut`.  A splitting datum is free to declare anything there, so the
+lemmas below never take `PriorFreeEndOrBond` as given: they take a cutting
+sequence `t` (a `CutTree`), the hypothesis `D.OrdersBy t` that the datum's
+`precedesCut` extends the order `CutPrecedes` that `t` determines
+(Definition 8.16), and the hypothesis `M.CutPrecedes t {p1} {p2}` that `t`
+really does cut `{p1}` before `{p2}`, and build `PriorFreeEndOrBond` from
+those with `priorFreeEndOrBond_of_cutPrecedes`.
+
+*The O-atom side condition of clause (3a)(iii).*  For the alternative
+`|x_e - x_e'| <= eps^(1-upsilon)` the condition with content, as Proposition
+9.2(1) states it on printed page 77, is that the free end `e` at `n` be
+non-serial with the fixed end `e1` when `n` is an O-atom; see the header of
+`Boltzmann.Molecule.Cutting.Good`.  The printed proof of Proposition 12.2(4)
+does not verify it in the case `p1 != p2` -- it verifies the other half,
+which is automatic -- so it is carried as an explicit hypothesis `hO` of
+every lemma below that uses this alternative, and is discharged nowhere.  In
+the case `p1 = p2` no such hypothesis is needed: the alternative used there
+is `|x_ei - x_ej| <= eps^(1-upsilon)`, whose side condition is the printed
+Proposition 10.4(2) argument.
+
 *The identification of variables.*  The printed equalities
 `z_{e1'} = z_{e1}` come from the Dirac factors of Definition 7.3(1), which
 force the associated variable to be constant along a maximal ov-segment; this
@@ -123,9 +145,11 @@ variable {M : RawIncidence}
 /-! ## Seriality is local to one atom -/
 
 /-- Seriality of Definition 3.1 relates two ports of one atom, so ports at
-different atoms are never serial.  This is why clause (3a)(iii) of Definition
-9.4 holds of its own accord when the end `e'` lies at an atom of an earlier
-component. -/
+different atoms are never serial.  This is why the printed half of clause
+(3a)(iii) of Definition 9.4, "`e'` is not serial with `e1`", holds of its own
+accord when the end `e'` lies at an atom of an earlier component.  The half
+with content, "`e` is not serial with `e1`", is about two ports of the very
+same atom `n` and is not touched by this. -/
 theorem not_serialPortsAt_of_portAtom_ne {p q : M.Port}
     (h : M.portAtom p ≠ M.portAtom q) : ¬ M.SerialPortsAt p q :=
   fun hs => h hs.1
@@ -463,39 +487,60 @@ theorem isGoodPiece_single_of_pieceEnds_dist_le
 > due to Definition 9.4 (note that `p1` is cut before `p2`)."
 
 Here `e = e2'` is a free end of the piece `{p2}` and `e' = e1'` is a free end
-of the earlier component `{p1}`, so the alternative
-`|x_e - x_e'| <= eps^(1-upsilon)` of (9.46) applies; clause (3a)(iii) holds of
-its own accord because `e'` sits at an atom other than `p2`. -/
+or bond of the earlier component `{p1}`, so the alternative
+`|x_e - x_e'| <= eps^(1-upsilon)` of (9.46) applies.  The order `{p1} ≺cut
+{p2}` is not read off the splitting datum but off the cutting sequence `t`,
+through `D.OrdersBy t`.  Of clause (3a)(iii), the printed half "`e'` is not
+serial with `e1`" holds of its own accord because `e'` sits at the atom `p1`
+and `e1` at `p2`; the half with content, "`e` is not serial with `e1`" of
+Proposition 9.2(1), is the hypothesis `hO`, which the printed proof does not
+supply. -/
 theorem goodThree_of_priorFreeEndOrBond_dist_le {S : Finset M.Atom}
-    {p₁ p₂ : M.Atom} {d : ℕ} {D : M.SplittingData d} {q₁ q₂ r : M.Port}
+    {p₁ p₂ : M.Atom} {d : ℕ} {D : M.SplittingData d} {t : CutTree M}
+    {q₁ q₂ r : M.Port}
     (hdeg : M.pieceDegree S {p₂} p₂ = 3) (hr : M.PieceFixedEndAt S {p₂} p₂ r)
-    (h₂ : M.PieceFreeEndAt S {p₂} p₂ q₂)
-    (hprior : M.PriorFreeEndOrBond D {p₂} p₁ q₁) (hp : p₁ ≠ p₂)
+    (h₂ : M.PieceFreeEndAt S {p₂} p₂ q₂) (hord : D.OrdersBy t)
+    (hprec : M.CutPrecedes t {p₁} {p₂}) (hatom : M.portAtom q₁ = p₁)
+    (hfree : D.freeEndOrBondIn {p₁} q₁) (hp : p₁ ≠ p₂)
+    (hO : M.atomKind p₂ = .O → ¬ M.SerialPortsAt q₂ r)
     (hdist : dist (D.x (M.portEdge q₂)) (D.x (M.portEdge q₁)) ≤
       D.epsOneMinusUpsilon) :
     M.GoodThree S {p₂} D := by
-  refine ⟨p₂, rfl, hdeg, r, hr, Or.inr (Or.inr (Or.inl
-    ⟨q₂, h₂, p₁, q₁, hprior, fun _ => ?_, hdist⟩))⟩
-  obtain ⟨-, -, -, hq₁, -⟩ := hprior
-  refine not_serialPortsAt_of_portAtom_ne ?_
-  rw [hq₁, hr.1]
-  exact hp
+  have hprior : M.PriorFreeEndOrBond D {p₂} p₁ q₁ :=
+    priorFreeEndOrBond_of_cutPrecedes hord hprec hatom hfree
+  have hns : ¬ M.SerialPortsAt q₁ r := by
+    refine not_serialPortsAt_of_portAtom_ne ?_
+    rw [hatom, hr.1]
+    exact hp
+  have hiii : M.atomKind p₂ = .O →
+      ¬ M.SerialPortsAt q₂ r ∧ ¬ M.SerialPortsAt q₁ r :=
+    fun hkind => ⟨hO hkind, hns⟩
+  exact ⟨p₂, rfl, hdeg, r, hr, Or.inr (Or.inr (Or.inl
+    ⟨q₂, h₂, p₁, q₁, hprior, hiii, hdist⟩))⟩
 
 /-- **Sub-case one of Proposition 12.2(4) when `p1 != p2`.**  The piece `{p2}`
-is a good molecule in the sense of Definition 9.4. -/
+is a good molecule in the sense of Definition 9.4.
+
+The fixed end `e1` of the piece is produced here rather than named, so the
+O-atom hypothesis `hO` of clause (3a)(iii) is stated for every fixed end of
+the piece; a `{3}` molecule has exactly one. -/
 theorem isGoodPiece_single_of_priorFreeEndOrBond_dist_le
     (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
     {S : Finset M.Atom} {p₁ p₂ : M.Atom} {d : ℕ} {D : M.SplittingData d}
-    {q₁ q₂ : M.Port} (hdeg : M.pieceDegree S {p₂} p₂ = 3)
-    (h₂ : M.PieceFreeEndAt S {p₂} p₂ q₂)
-    (hprior : M.PriorFreeEndOrBond D {p₂} p₁ q₁) (hp : p₁ ≠ p₂)
+    {t : CutTree M} {q₁ q₂ : M.Port} (hdeg : M.pieceDegree S {p₂} p₂ = 3)
+    (h₂ : M.PieceFreeEndAt S {p₂} p₂ q₂) (hord : D.OrdersBy t)
+    (hprec : M.CutPrecedes t {p₁} {p₂}) (hatom : M.portAtom q₁ = p₁)
+    (hfree : D.freeEndOrBondIn {p₁} q₁) (hp : p₁ ≠ p₂)
+    (hO : M.atomKind p₂ = .O → ∀ r : M.Port,
+      M.PieceFixedEndAt S {p₂} p₂ r → ¬ M.SerialPortsAt q₂ r)
     (hdist : dist (D.x (M.portEdge q₂)) (D.x (M.portEdge q₁)) ≤
       D.epsOneMinusUpsilon) :
     M.IsGoodPiece S {p₂} D := by
   obtain ⟨r, hr⟩ :=
     M.exists_pieceFixedEndAt_of_pieceDegree_eq_three htop hbottom hdeg
   exact Or.inl
-    (goodThree_of_priorFreeEndOrBond_dist_le hdeg hr h₂ hprior hp hdist)
+    (goodThree_of_priorFreeEndOrBond_dist_le hdeg hr h₂ hord hprec hatom hfree
+      hp (fun hkind => hO hkind r hr) hdist)
 
 /-! ## Sub-case two: a good `{33A}` molecule -/
 
@@ -563,14 +608,17 @@ splitting.**  In the first sub-case of `splitting124`, the single-atom piece
 theorem isGoodPiece_single_of_part_zero_of_distinct_cut_atoms
     (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
     {S : Finset M.Atom} {p₁ p₂ : M.Atom} {d : ℕ} {D : M.SplittingData d}
-    {q₁ q₂ : M.Port} (hdeg : M.pieceDegree S {p₂} p₂ = 3)
-    (h₂ : M.PieceFreeEndAt S {p₂} p₂ q₂)
-    (hprior : M.PriorFreeEndOrBond D {p₂} p₁ q₁) (hp : p₁ ≠ p₂)
+    {t : CutTree M} {q₁ q₂ : M.Port} (hdeg : M.pieceDegree S {p₂} p₂ = 3)
+    (h₂ : M.PieceFreeEndAt S {p₂} p₂ q₂) (hord : D.OrdersBy t)
+    (hprec : M.CutPrecedes t {p₁} {p₂}) (hatom : M.portAtom q₁ = p₁)
+    (hfree : D.freeEndOrBondIn {p₁} q₁) (hp : p₁ ≠ p₂)
+    (hO : M.atomKind p₂ = .O → ∀ r : M.Port,
+      M.PieceFixedEndAt S {p₂} p₂ r → ¬ M.SerialPortsAt q₂ r)
     (hpart : (M.splitting124 d (M.portEdge q₁) (M.portEdge q₂)).Part
       (0 : Fin 2) D) :
     M.IsGoodPiece S {p₂} D := by
   refine isGoodPiece_single_of_priorFreeEndOrBond_dist_le htop hbottom hdeg h₂
-    hprior hp ?_
+    hord hprec hatom hfree hp hO ?_
   rw [dist_comm]
   exact (part_zero_splitting124_iff _ _ D).mp hpart
 
@@ -639,19 +687,25 @@ Given what the printed proof has in hand before the dichotomy -- a `{33A}`
 molecule `{n1, n2}` cut out of the state `S33` with its two fixed ends `e1`
 and `e2`, the earlier single-atom piece `{p2}` of degree 3 carrying a free end
 `e2'` on the maximal ov-segment of `e2`, and the still earlier component
-`{p1}`, with `{p1} ≺cut {p2}` as in Definition 8.16, carrying a free end or
-bond `e1'` on the maximal ov-segment of `e1` -- at least one of the two pieces
-is a good molecule in the sense of Definition 9.4, in every configuration.
+`{p1}`, with `{p1} ≺cut {p2}` because the cutting sequence `t` cuts it first,
+carrying a free end or bond `e1'` on the maximal ov-segment of `e1` -- at
+least one of the two pieces is a good molecule in the sense of Definition 9.4,
+in every configuration.
 
-The caveat of the `p1 = p2` statement applies verbatim: this is not the
-run-level statement `#good >= 1`. -/
+Two caveats.  The one of the `p1 = p2` statement applies verbatim: this is not
+the run-level statement `#good >= 1`.  And `hO` is the side condition of
+clause (3a)(iii) that the printed proof leaves unchecked here; see the module
+header. -/
 theorem isGoodPiece_single_or_thirtyThreeA_of_distinct_cut_atoms
     (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
     {S S₃₃ A : Finset M.Atom} {p₁ p₂ n₁ n₂ : M.Atom} {d : ℕ}
-    {D : M.SplittingData d} {q₁ q₂ f₁ f₂ : M.Port}
+    {D : M.SplittingData d} {t : CutTree M} {q₁ q₂ f₁ f₂ : M.Port}
     (hdeg : M.pieceDegree S {p₂} p₂ = 3)
-    (h₂ : M.PieceFreeEndAt S {p₂} p₂ q₂)
-    (hprior : M.PriorFreeEndOrBond D {p₂} p₁ q₁) (hp : p₁ ≠ p₂)
+    (h₂ : M.PieceFreeEndAt S {p₂} p₂ q₂) (hord : D.OrdersBy t)
+    (hprec : M.CutPrecedes t {p₁} {p₂}) (hatom : M.portAtom q₁ = p₁)
+    (hfree : D.freeEndOrBondIn {p₁} q₁) (hp : p₁ ≠ p₂)
+    (hO : M.atomKind p₂ = .O → ∀ r : M.Port,
+      M.PieceFixedEndAt S {p₂} p₂ r → ¬ M.SerialPortsAt q₂ r)
     (h33A : M.PieceIsThirtyThreeA S₃₃ A) (hne : n₁ ≠ n₂) (hA : A = {n₁, n₂})
     (hf₁ : M.PieceFixedEndAt S₃₃ A n₁ f₁) (hf₂ : M.PieceFixedEndAt S₃₃ A n₂ f₂)
     (hagree : D.AgreesOnSegments)
@@ -660,7 +714,7 @@ theorem isGoodPiece_single_or_thirtyThreeA_of_distinct_cut_atoms
     M.IsGoodPiece S {p₂} D ∨ M.IsGoodPiece S₃₃ A D := by
   rcases splitting124_cover (M.portEdge q₁) (M.portEdge q₂) D with hpart | hpart
   · exact Or.inl (isGoodPiece_single_of_part_zero_of_distinct_cut_atoms htop
-      hbottom hdeg h₂ hprior hp hpart)
+      hbottom hdeg h₂ hord hprec hatom hfree hp hO hpart)
   · exact Or.inr (isGoodPiece_thirtyThreeA_of_part_one h33A hne hA hf₁ hf₂
       hagree hseg₁ hseg₂ hpart)
 

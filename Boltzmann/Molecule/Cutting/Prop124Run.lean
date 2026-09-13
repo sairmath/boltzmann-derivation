@@ -91,6 +91,23 @@ Proposition 12.2(3), for an execution none of whose earlier steps cuts a pair
 `SplittingData.AgreesOnSegments`, the statement that the variables of
 Definition 7.3(1) are constant along a maximal ov-segment.
 
+*"Note that `p1` is cut before `p2`".*  Also as in `Prop124`, this is not read
+off the splitting datum's own `precedesCut` field, which is unconstrained
+data.  It is read off a cutting sequence `t`: the datum must order by `t`
+(`SplittingData.OrdersBy`) and `t` must cut `{p1}` before `{p2}`
+(`CutPrecedes`), which is Definition 8.16.
+
+*The O-atom side condition of Definition 9.4(3a)(iii).*  In the case
+`p1 != p2` the good `{3}` molecule `{p2}` is produced through the alternative
+`|x_e - x_e'| <= eps^(1-upsilon)`, whose side condition at an O-atom -- as
+Proposition 9.2(1) states it, see the header of
+`Boltzmann.Molecule.Cutting.Good` -- asks that the free end `e2'` of `{p2}`
+not be serial with the fixed end of `{p2}`.  The printed proof does not verify
+this, and nothing in the execution supplies it, so it is the hypothesis `hO₂`
+of the theorems below: at an O-atom, no free end of the piece `{p2}` is serial
+with a fixed end of it.  It is what is still missing from a run-level proof of
+this case.
+
 *`#good >= 1`.*  The printed conclusion of Proposition 12.2(4) counts good
 molecules over a whole execution.  No count is formed here: the theorems below
 exhibit, in each sub-case, one named piece that is good, which is what the
@@ -314,36 +331,46 @@ theorem prop124Run_pieceDegree_three_or_four (hpath : M.LinePathWellFormed)
 /-- **Definition 9.4(3e) through the alternative `|x_e - x_e'| <= e^(1-v)`.**
 The printed proof names the `{3}` case for the piece `{p2}`; clause (3e)
 offers the same alternative for a `{4}` molecule, with no side condition at an
-O-atom, so the degree-4 case is covered as well. -/
+O-atom -- a `{4}` molecule has no fixed end, so Proposition 9.2(2) imposes
+none -- so the degree-4 case is covered as well.  As in `Prop124`, the order
+`{p1} ≺cut {p2}` is taken from the cutting sequence `t`, not from the
+splitting datum's own `precedesCut` field. -/
 theorem prop124Run_goodFour_of_priorFreeEndOrBond_dist_le
     {S : Finset M.Atom} {p₁ p₂ : M.Atom} {d : ℕ} {D : M.SplittingData d}
-    {q₁ q₂ : M.Port} (hdeg : M.pieceDegree S {p₂} p₂ = 4)
-    (h₂ : M.PieceFreeEndAt S {p₂} p₂ q₂)
-    (hprior : M.PriorFreeEndOrBond D {p₂} p₁ q₁)
+    {t : CutTree M} {q₁ q₂ : M.Port} (hdeg : M.pieceDegree S {p₂} p₂ = 4)
+    (h₂ : M.PieceFreeEndAt S {p₂} p₂ q₂) (hord : D.OrdersBy t)
+    (hprec : M.CutPrecedes t {p₁} {p₂}) (hatom : M.portAtom q₁ = p₁)
+    (hfree : D.freeEndOrBondIn {p₁} q₁)
     (hdist : dist (D.x (M.portEdge q₂)) (D.x (M.portEdge q₁)) ≤
       D.epsOneMinusUpsilon) :
     M.GoodFour S {p₂} D :=
-  ⟨p₂, rfl, hdeg, Or.inr (Or.inl ⟨q₂, h₂, p₁, q₁, hprior, hdist⟩)⟩
+  ⟨p₂, rfl, hdeg, Or.inr (Or.inl ⟨q₂, h₂, p₁, q₁,
+    priorFreeEndOrBond_of_cutPrecedes hord hprec hatom hfree, hdist⟩)⟩
 
 /-- **Sub-case one of Proposition 12.2(4) when `p1 != p2`.**  The piece `{p2}`,
-of degree 3 or of degree 4, is a good molecule in the sense of Definition
-9.4. -/
+of degree 3 or of degree 4, is a good molecule in the sense of Definition 9.4.
+
+The hypothesis `hO` is the O-atom side condition of clause (3a)(iii) for the
+degree-3 case; the degree-4 case does not need it. -/
 theorem prop124Run_isGoodPiece_single_of_priorFreeEndOrBond
     (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
     {S : Finset M.Atom} {p₁ p₂ : M.Atom} {d : ℕ} {D : M.SplittingData d}
-    {q₁ q₂ : M.Port}
+    {t : CutTree M} {q₁ q₂ : M.Port}
     (hdeg : M.pieceDegree S {p₂} p₂ = 3 ∨ M.pieceDegree S {p₂} p₂ = 4)
-    (h₂ : M.PieceFreeEndAt S {p₂} p₂ q₂)
-    (hprior : M.PriorFreeEndOrBond D {p₂} p₁ q₁) (hp : p₁ ≠ p₂)
+    (h₂ : M.PieceFreeEndAt S {p₂} p₂ q₂) (hord : D.OrdersBy t)
+    (hprec : M.CutPrecedes t {p₁} {p₂}) (hatom : M.portAtom q₁ = p₁)
+    (hfree : D.freeEndOrBondIn {p₁} q₁) (hp : p₁ ≠ p₂)
+    (hO : M.atomKind p₂ = .O → ∀ r : M.Port,
+      M.PieceFixedEndAt S {p₂} p₂ r → ¬ M.SerialPortsAt q₂ r)
     (hdist : dist (D.x (M.portEdge q₂)) (D.x (M.portEdge q₁)) ≤
       D.epsOneMinusUpsilon) :
     M.IsGoodPiece S {p₂} D := by
   rcases hdeg with hdeg | hdeg
   · exact isGoodPiece_single_of_priorFreeEndOrBond_dist_le htop hbottom hdeg h₂
-      hprior hp hdist
+      hord hprec hatom hfree hp hO hdist
   · exact Or.inr (Or.inr (Or.inr (Or.inr
-      (prop124Run_goodFour_of_priorFreeEndOrBond_dist_le hdeg h₂ hprior
-        hdist))))
+      (prop124Run_goodFour_of_priorFreeEndOrBond_dist_le hdeg h₂ hord hprec
+        hatom hfree hdist))))
 
 /-! ## The record of an already cut component -/
 
@@ -465,9 +492,13 @@ sub-cases of `splitting124` cover every splitting datum: in the first the
 piece `{p2}` is a good molecule, and in the second the `{33A}` molecule is,
 both in the literal sense of Definition 9.4.
 
-The two conditions on the splitting datum are the printed "note that `p1` is
-cut before `p2`", which is `{p1} <cut {p2}` of Definition 8.16, and the
-faithfulness of the datum's record of the already cut component `{p1}`. -/
+The conditions on the splitting datum are the printed "note that `p1` is cut
+before `p2`" -- which is `{p1} ≺cut {p2}` of Definition 8.16, taken from a
+cutting sequence `t` that the datum orders by, not from the datum's own
+unconstrained `precedesCut` field -- and the faithfulness of the datum's
+record of the already cut component `{p1}`.  The hypothesis `hO₂` is the
+O-atom side condition of Definition 9.4(3a)(iii) described in the module
+header; it is assumed, not proved. -/
 theorem prop124Run_cover_and_good_of_distinct_cut_atoms
     (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
     (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
@@ -484,6 +515,9 @@ theorem prop124Run_cover_and_good_of_distinct_cut_atoms
     (hcut₂ : M.Prop124RunStepIn st s₃₃ u₂ {p₂} u₂') (hp : p₁ ≠ p₂)
     (hdeg : M.pieceDegree u₂.remaining {p₂} p₂ = 3 ∨
       M.pieceDegree u₂.remaining {p₂} p₂ = 4)
+    (hO₂ : M.atomKind p₂ = .O → ∀ g r : M.Port,
+      M.PieceFreeEndAt u₂.remaining {p₂} p₂ g →
+        M.PieceFixedEndAt u₂.remaining {p₂} p₂ r → ¬ M.SerialPortsAt g r)
     (hb₁ : M.portForm u₁.remaining f₁ ≠ .nonemptyEnd .fixed)
     (ha₁ : M.portForm u₁'.remaining f₁ = .nonemptyEnd .fixed)
     (hb₂ : M.portForm u₂.remaining f₂ ≠ .nonemptyEnd .fixed)
@@ -493,7 +527,7 @@ theorem prop124Run_cover_and_good_of_distinct_cut_atoms
       M.SameMaximalOvSegment (M.portEdge f₁) (M.portEdge g₁) ∧
       M.SameMaximalOvSegment (M.portEdge f₂) (M.portEdge g₂) ∧
       ∀ D : M.SplittingData d, D.AgreesOnSegments →
-        D.precedesCut {p₁} {p₂} →
+        ∀ t : CutTree M, D.OrdersBy t → M.CutPrecedes t {p₁} {p₂} →
         M.Prop124RunRecordsFreeEnds D u₁.remaining p₁ →
         ((M.splitting124 d (M.portEdge g₁) (M.portEdge g₂)).Part (0 : Fin 2) D ∨
             (M.splitting124 d (M.portEdge g₁)
@@ -533,12 +567,11 @@ theorem prop124Run_cover_and_good_of_distinct_cut_atoms
     prop124Run_exists_pieceFreeEndAt hstep₁ rfl hp₁ hb₁ ha₁
   obtain ⟨g₂, hg₂, hseg₂⟩ :=
     prop124Run_exists_pieceFreeEndAt hstep₂ rfl hp₂ hb₂ ha₂
-  refine ⟨g₁, g₂, hg₁, hg₂, hseg₁, hseg₂, fun D hagree hprec hrec =>
+  refine ⟨g₁, g₂, hg₁, hg₂, hseg₁, hseg₂, fun D hagree t hord hprec hrec =>
     ⟨splitting124_cover _ _ D, fun hpart => ?_, fun hpart => ?_⟩⟩
-  · have hprior : M.PriorFreeEndOrBond D {p₂} p₁ g₁ :=
-      ⟨{p₁}, hprec, Finset.mem_singleton_self p₁, hg₁.1, hrec g₁ hg₁⟩
-    refine prop124Run_isGoodPiece_single_of_priorFreeEndOrBond htop hbottom
-      hdeg hg₂ hprior hp ?_
+  · refine prop124Run_isGoodPiece_single_of_priorFreeEndOrBond htop hbottom
+      hdeg hg₂ hord hprec hg₁.1 (hrec g₁ hg₁) hp
+      (fun hkind r hr => hO₂ hkind g₂ r hg₂ hr) ?_
     rw [dist_comm]
     exact (part_zero_splitting124_iff _ _ D).mp hpart
   · exact isGoodPiece_thirtyThreeA_of_part_one h33A hne hA hf₁ hf₂ hagree hseg₁
@@ -563,9 +596,13 @@ molecule in the literal sense of Definition 9.4.
 The hypothesis `hcase` is the dichotomy of the printed proof: either the two
 fixed ends come from one and the same cutting operation (the printed
 `p1 = p2`, an atom being cut only once), or from cuts of two distinct atoms
-(the printed `p1 != p2`).  The two conditions on the splitting datum are
-required only in the second case, where clause (3a) of Definition 9.4 reads
-the end `e1'` off the record of the already cut component `{p1}`. -/
+(the printed `p1 != p2`).  The conditions on the splitting datum are required
+only in the second case, where clause (3a) of Definition 9.4 reads the end
+`e1'` off the record of the already cut component `{p1}`: there the datum must
+order by a cutting sequence `t` that cuts `{p1}` before `{p2}`, and its record
+of `{p1}` must be faithful.  The hypothesis `hO₂` is likewise needed only in
+that case; it is the O-atom side condition of clause (3a)(iii) described in
+the module header, and it is assumed, not proved. -/
 theorem prop124Run_cover_and_good (hpath : M.LinePathWellFormed)
     (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
     (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
@@ -583,6 +620,9 @@ theorem prop124Run_cover_and_good (hpath : M.LinePathWellFormed)
     (hcase : (u₁ = u₂ ∧ p₁ = p₂) ∨ p₁ ≠ p₂)
     (hdeg : M.pieceDegree u₂.remaining {p₂} p₂ = 3 ∨
       M.pieceDegree u₂.remaining {p₂} p₂ = 4)
+    (hO₂ : M.atomKind p₂ = .O → ∀ g r : M.Port,
+      M.PieceFreeEndAt u₂.remaining {p₂} p₂ g →
+        M.PieceFixedEndAt u₂.remaining {p₂} p₂ r → ¬ M.SerialPortsAt g r)
     (hb₁ : M.portForm u₁.remaining f₁ ≠ .nonemptyEnd .fixed)
     (ha₁ : M.portForm u₁'.remaining f₁ = .nonemptyEnd .fixed)
     (hb₂ : M.portForm u₂.remaining f₂ ≠ .nonemptyEnd .fixed)
@@ -592,8 +632,9 @@ theorem prop124Run_cover_and_good (hpath : M.LinePathWellFormed)
       M.SameMaximalOvSegment (M.portEdge f₁) (M.portEdge g₁) ∧
       M.SameMaximalOvSegment (M.portEdge f₂) (M.portEdge g₂) ∧
       ∀ D : M.SplittingData d, D.AgreesOnSegments →
-        (p₁ ≠ p₂ → D.precedesCut {p₁} {p₂} ∧
-          M.Prop124RunRecordsFreeEnds D u₁.remaining p₁) →
+        (p₁ ≠ p₂ →
+          (∃ t : CutTree M, D.OrdersBy t ∧ M.CutPrecedes t {p₁} {p₂}) ∧
+            M.Prop124RunRecordsFreeEnds D u₁.remaining p₁) →
         ((M.splitting124 d (M.portEdge g₁) (M.portEdge g₂)).Part (0 : Fin 2) D ∨
             (M.splitting124 d (M.portEdge g₁)
               (M.portEdge g₂)).Part (1 : Fin 2) D) ∧
@@ -618,11 +659,11 @@ theorem prop124Run_cover_and_good (hpath : M.LinePathWellFormed)
     exact ⟨g₁, g₂, hg₁, hg₂, hs₁, hs₂, fun D hagree _ => hmain D hagree⟩
   · obtain ⟨g₁, g₂, hg₁, hg₂, hs₁, hs₂, hmain⟩ :=
       prop124Run_cover_and_good_of_distinct_cut_atoms hpath hacyclic hreg htop
-        hbottom d hinv hmono hocc h33A hne hA hf₁ hf₂ hcut₁ hcut₂ hp hdeg hb₁
-        ha₁ hb₂ ha₂
-    exact ⟨g₁, g₂, hg₁, hg₂, hs₁, hs₂,
-      fun D hagree hextra =>
-        hmain D hagree (hextra hp).1 (hextra hp).2⟩
+        hbottom d hinv hmono hocc h33A hne hA hf₁ hf₂ hcut₁ hcut₂ hp hdeg hO₂
+        hb₁ ha₁ hb₂ ha₂
+    refine ⟨g₁, g₂, hg₁, hg₂, hs₁, hs₂, fun D hagree hextra => ?_⟩
+    obtain ⟨⟨t, hord, hprec⟩, hrec⟩ := hextra hp
+    exact hmain D hagree t hord hprec hrec
 
 end RawIncidence
 

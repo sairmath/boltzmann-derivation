@@ -7,8 +7,9 @@ import Boltzmann.Molecule.Cutting.RefinedLayers
 Locked source: arXiv:2408.07818v3, printed pages 129-136.
 
 This file formalizes the `(PL)` argument of the proof of Proposition 12.3
-(printed page 130), Definition 12.4 (printed page 132), and the statements of
-Propositions 12.3, 12.5 and 12.11 (printed pages 129, 132 and 140).
+(printed page 130), Definition 12.4 (printed page 132), and the ESTIMATE
+CLAUSES of Propositions 12.3, 12.5 and 12.11 (printed pages 129, 132 and
+140).
 
 ## Proposition 12.3, printed page 129, verbatim
 
@@ -102,12 +103,26 @@ inputs enter as the named fields of `plHypotheses`, and the iteration up the
 layers, the two counting halves, and the resulting bound
 `#comp + #ee <= |H|` are theorems.
 
-Definition 12.4 is a definition.  Propositions 12.3, 12.5 and 12.11 are only
-stated, as the predicates `proposition123`, `proposition125` and
-`proposition1211` on a ledger of the printed numerical quantities; their proofs
-need the whole integral apparatus of Sections 7-9, which is not available in
-this combinatorial development.  The two printed reductions between the
-estimates (9.51), (12.2) and (12.7) are proved.
+Definition 12.4 is a definition.  Of Propositions 12.3, 12.5 and 12.11 only
+the estimate clause is stated, as the predicates `proposition123Estimate`,
+`proposition125Estimate` and `proposition1211Estimate` on a ledger of the
+printed numerical quantities.  Each of the three printed propositions says
+"Proposition 9.7 is true" in some case, and Proposition 9.7 asserts four
+things at once:
+
+  * there exists an operation sequence (Definition 8.10);
+  * it produces at most `C^|M| . |log e|^(C* . rho)` total sub-cases;
+  * in each sub-case `M'` contains only good, normal and bad elementary
+    molecules (Definition 9.4);
+  * the estimate (9.51) holds, with an extra term `-C* . |H|` on the right
+    hand side when `M` lies in the error class `F^err_(Lambda l)`.
+
+Only the last of these, and only in its main-class form, is formalized here;
+the first three clauses and the error-class variant are NOT.  Neither are the
+proofs of the estimate clauses, which need the whole integral apparatus of
+Sections 7-9, not available in this combinatorial development.  The two
+printed reductions between the estimates (9.51), (12.2) and (12.7) are
+proved.
 -/
 
 set_option autoImplicit false
@@ -594,7 +609,16 @@ extra restriction.
 
 The primitivity half of Definition 12.4 is `RawIncidence.IsPrimitivePair`,
 already formalized in `RefinedLayers.lean`; it is combined with strong
-degeneracy in `definition124IsStronglyDegeneratePrimitivePair` below. -/
+degeneracy in `definition124IsStronglyDegeneratePrimitivePair` below.
+
+Both of this development's stand-ins for the paper's single layer index `l[n]`
+are in play here: clause (i) is read with `LayerData.atomLayer`, taken from
+`data`, while the `D` that carries the geometry of clauses (ii)-(iii) also
+carries `SplittingData.layer`, the copy of `l[n]` that Definition 9.4(3b)
+compares.  Nothing ties the two together, so any statement that uses both must
+carry `LayerData.SplittingLayerCompatible`; see
+`definition124_splittingLayer_eq` below.  That hypothesis is not discharged
+anywhere in this repository. -/
 def definition124IsStronglyDegenerate (M : RawIncidence) (data : LayerData M)
     {d : ℕ} (D : M.SplittingData d) (n n' : M.Atom) : Prop :=
   (M.OvAdjacent n n' ∧ data.atomLayer n = data.atomLayer n') ∧
@@ -660,7 +684,121 @@ theorem definition124_isPrimitivePair_of_primitivePair (M : RawIncidence)
     M.IsPrimitivePair data n n' :=
   h.2
 
-/-- **Choice 1 in the proof of Proposition 12.5**, printed page 133, verbatim:
+/-! ## Definition 12.4(ii)-(iii) read as Definition 9.4(3d) -/
+
+/-- Every maximal ov-segment is intact in the whole molecule, because every
+atom of the molecule survives there. -/
+theorem definition124_segmentIntact_atomFinset (M : RawIncidence)
+    (e : M.Edge) : M.SegmentIntact M.atomFinset e :=
+  M.plSubset_atomFinset (M.segmentAtoms e)
+
+/-- The piece cut off as free depends on the surrounding state only through
+which maximal ov-segments are still intact there: two states that give the
+segment at a port the same intactness give that port the same edge form.
+
+This is what lets Definition 12.4(ii), which cuts the pair out of the whole
+molecule `M`, be read at a later state of the cutting sequence. -/
+theorem definition124_piecePortForm_congr (M : RawIncidence)
+    {S T A : Finset M.Atom} {p : M.Port}
+    (hiff : M.SegmentIntact S (M.portEdge p) ↔
+      M.SegmentIntact T (M.portEdge p)) :
+    M.piecePortForm S A p = M.piecePortForm T A p := by
+  by_cases hS : M.SegmentIntact S (M.portEdge p)
+  · have hT : M.SegmentIntact T (M.portEdge p) := hiff.mp hS
+    by_cases hA : M.SegmentIntact A (M.portEdge p)
+    · rw [M.piecePortForm_of_inside hS hA, M.piecePortForm_of_inside hT hA]
+    · by_cases hnext :
+        ∃ target ∈ A, target ≠ M.portAtom p ∧ M.SeesAtom p target
+      · rw [M.piecePortForm_eq_bond hS hA hnext,
+          M.piecePortForm_eq_bond hT hA hnext]
+      · rw [M.piecePortForm_eq_free hS hA hnext,
+          M.piecePortForm_eq_free hT hA hnext]
+  · have hT : ¬ M.SegmentIntact T (M.portEdge p) :=
+      fun hT => hS (hiff.mpr hT)
+    rw [M.piecePortForm_of_broken hS, M.piecePortForm_of_broken hT]
+    exact M.portForm_eq_of_both_broken hS hT
+
+/-- On a state in which a maximal ov-segment is intact, erasing one atom
+breaks that segment exactly when the erased atom lies on it.  That is a
+property of the molecule, not of the state, so the whole molecule sees the
+same break. -/
+theorem definition124_segmentIntact_erase_iff (M : RawIncidence)
+    {S : Finset M.Atom} {e : M.Edge} (hS : M.SegmentIntact S e)
+    (m : M.Atom) :
+    M.SegmentIntact (S.erase m) e ↔
+      M.SegmentIntact (M.atomFinset.erase m) e :=
+  ⟨fun h a ha =>
+      Finset.mem_erase.mpr
+        ⟨(Finset.mem_erase.mp (h ha)).1, M.mem_atomFinset a⟩,
+    fun h _ ha =>
+      Finset.mem_erase.mpr ⟨(Finset.mem_erase.mp (h ha)).1, hS ha⟩⟩
+
+/-- Definition 12.4(ii)'s `{33A}` conclusion, transported from the whole
+molecule to any state in which the ov-segments at `n2` are still intact. -/
+theorem definition124_isThirtyThreeAAfterFixing_of_intact (M : RawIncidence)
+    {S : Finset M.Atom} {n₁ n₂ : M.Atom} {p₇ : M.Port}
+    (hintact : ∀ p : M.Port, M.portAtom p = n₂ →
+      M.SegmentIntact S (M.portEdge p))
+    (hp₇ : M.portAtom p₇ = n₂)
+    (h : M.IsThirtyThreeAAfterFixing M.atomFinset n₁ n₂ p₇) :
+    M.IsThirtyThreeAAfterFixing S n₁ n₂ p₇ := by
+  have hports : ∀ p : M.Port, M.portAtom p = n₂ →
+      M.piecePortForm (S.erase n₁) {n₂} p =
+        M.piecePortForm (M.atomFinset.erase n₁) {n₂} p := by
+    intro p hp
+    exact M.definition124_piecePortForm_congr
+      (M.definition124_segmentIntact_erase_iff (hintact p hp) n₁)
+  have hfixed : M.fixedPiecePortsAt (S.erase n₁) {n₂} n₂ =
+      M.fixedPiecePortsAt (M.atomFinset.erase n₁) {n₂} n₂ := by
+    ext q
+    rw [M.mem_fixedPiecePortsAt, M.mem_fixedPiecePortsAt]
+    constructor
+    · rintro ⟨hq, hform⟩
+      rw [hports q hq] at hform
+      exact ⟨hq, hform⟩
+    · rintro ⟨hq, hform⟩
+      rw [← hports q hq] at hform
+      exact ⟨hq, hform⟩
+  have hnonfixed : M.nonFixedPiecePortsIn (S.erase n₁) {n₂} n₂ =
+      M.nonFixedPiecePortsIn (M.atomFinset.erase n₁) {n₂} n₂ := by
+    ext q
+    rw [M.mem_nonFixedPiecePortsIn, M.mem_nonFixedPiecePortsIn]
+    constructor
+    · rintro ⟨hq, hform⟩
+      rw [hports q hq] at hform
+      exact ⟨hq, hform⟩
+    · rintro ⟨hq, hform⟩
+      rw [← hports q hq] at hform
+      exact ⟨hq, hform⟩
+  obtain ⟨hdeg, hfree, hC, hO⟩ := h
+  have hdegree : M.pieceDegree (S.erase n₁) {n₂} n₂ =
+      M.pieceDegree (M.atomFinset.erase n₁) {n₂} n₂ := by
+    unfold pieceDegree
+    rw [hnonfixed]
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · rw [hdegree]
+    exact hdeg
+  · rw [hports p₇ hp₇]
+    exact hfree
+  · rw [hfixed]
+    exact hC
+  · rw [hfixed]
+    exact hO
+
+/-- **Definition 12.4(ii)-(iii) implies Definition 9.4(3d)**, for the pair cut
+as free out of a state in which nothing around the pair has been cut yet.
+
+Definition 12.4(ii) cuts `{n, n'}` as free out of the whole molecule `M`,
+while Choice 1 in the proof of Proposition 12.5 cuts it out of `Q`, the union
+of the components of `M_l'` that contain a strongly degenerate primitive pair.
+The hypothesis `hintact` is what makes the two cuts agree: it says the maximal
+ov-segments at `n` and at `n'` are still intact in the state `S`, which is the
+case for `Q` because `Q` is a union of whole components of `M_l'`.
+
+This does NOT formalize Choice 1.  Choice 1 also asserts that the rest of `Q'`
+can be cut by UP without violating `(MONO)`, and that the resulting counts are
+`#good >= X` and `#{4} = 0`; those quantify over cutting sequences and are not
+available here.  Printed page 133, verbatim:
 
 > "Choice 1: in this choice we will gain from `X`.  For each component `Q'` of
 > `Q`, choose one pair `{nj, n'j}` in it, then cut `{nj, n'j}` as free (Figure
@@ -675,49 +813,114 @@ Figure 45, printed page 133, verbatim:
 > (i.e. creates no C-bottom fixed end in `Sn`) if and only if this pair is
 > primitive."
 
-The `(MONO)` half of the figure is not formalized; the printed sentence proved
-here is that the cut piece is good in the sense of Definition 9.4(3d). -/
-theorem definition124_goodFortyFour_of_stronglyDegenerate (M : RawIncidence)
-    {data : LayerData M} {d : ℕ} {D : M.SplittingData d} {n n' : M.Atom}
-    (hne : n ≠ n')
-    (hpiece : M.PieceIsFortyFour M.atomFinset {n, n'})
+The `(MONO)` half of the figure is not formalized either. -/
+theorem definition124_goodFortyFour_of_segmentsIntact (M : RawIncidence)
+    {data : LayerData M} {d : ℕ} {D : M.SplittingData d} {S : Finset M.Atom}
+    {n n' : M.Atom} (hne : n ≠ n')
+    (hintact : ∀ p : M.Port, M.portAtom p = n ∨ M.portAtom p = n' →
+      M.SegmentIntact S (M.portEdge p))
+    (hpiece : M.PieceIsFortyFour S {n, n'})
     (h : M.definition124IsStronglyDegenerate data D n n') :
-    M.GoodFortyFour M.atomFinset {n, n'} D := by
+    M.GoodFortyFour S {n, n'} D := by
   obtain ⟨_, e, e', hfree, hfree', h33A, hx, hv⟩ := h
+  have hform : ∀ p : M.Port, M.portAtom p = n ∨ M.portAtom p = n' →
+      M.piecePortForm S {n, n'} p =
+        M.piecePortForm M.atomFinset {n, n'} p := by
+    intro p hp
+    exact M.definition124_piecePortForm_congr
+      (iff_of_true (hintact p hp)
+        (M.definition124_segmentIntact_atomFinset (M.portEdge p)))
+  have hfreeS : M.PieceFreeEndAt S {n, n'} n e := by
+    refine ⟨hfree.1, ?_⟩
+    rw [hform e (Or.inl hfree.1)]
+    exact hfree.2
+  have hfreeS' : M.PieceFreeEndAt S {n, n'} n' e' := by
+    refine ⟨hfree'.1, ?_⟩
+    rw [hform e' (Or.inr hfree'.1)]
+    exact hfree'.2
   refine ⟨hpiece, ?_⟩
   rcases h33A with h33A | h33A
-  · exact ⟨n, n', hne, rfl, e, e', hfree, hfree', h33A, hx, hv⟩
-  · refine ⟨n', n, hne.symm, Finset.pair_comm n n', e', e, hfree', hfree,
-      h33A, ?_, ?_⟩
+  · exact ⟨n, n', hne, rfl, e, e', hfreeS, hfreeS',
+      M.definition124_isThirtyThreeAAfterFixing_of_intact
+        (fun p hp => hintact p (Or.inr hp)) hfree'.1 h33A, hx, hv⟩
+  · refine ⟨n', n, hne.symm, Finset.pair_comm n n', e', e, hfreeS', hfreeS,
+      M.definition124_isThirtyThreeAAfterFixing_of_intact
+        (fun p hp => hintact p (Or.inl hp)) hfree.1 h33A, ?_, ?_⟩
     · rw [dist_comm]
       exact hx
     · rw [dist_comm]
       exact hv
 
-/-! ## The statements of Propositions 12.3, 12.5 and 12.11 -/
+/-- **Definition 12.4(ii)-(iii) implies Definition 9.4(3d)**, for the pair cut
+as free out of the whole molecule.
+
+This is the special case `S = M` of
+`definition124_goodFortyFour_of_segmentsIntact`, where the intactness
+hypothesis is automatic.  It is the state at which Definition 12.4(ii) itself
+is written, and it is NOT the state of Choice 1 in the proof of Proposition
+12.5, which cuts the pair out of `Q`. -/
+theorem definition124_goodFortyFour_wholeMolecule (M : RawIncidence)
+    {data : LayerData M} {d : ℕ} {D : M.SplittingData d} {n n' : M.Atom}
+    (hne : n ≠ n')
+    (hpiece : M.PieceIsFortyFour M.atomFinset {n, n'})
+    (h : M.definition124IsStronglyDegenerate data D n n') :
+    M.GoodFortyFour M.atomFinset {n, n'} D :=
+  M.definition124_goodFortyFour_of_segmentsIntact hne
+    (fun p _ => M.definition124_segmentIntact_atomFinset (M.portEdge p))
+    hpiece h
+
+/-- Definition 12.4(i)'s clause `l[n] = l[n']`, transported to the layer index
+that Definition 9.4(3b) reads.
+
+`definition124IsStronglyDegenerate` has both layer functions in play at once:
+its clause (i) is stated with `LayerData.atomLayer`, while the `D` it also
+takes carries `SplittingData.layer`, the copy of `l[n]` that Definition
+9.4(3b) compares.  Nothing relates the two, so the hypothesis
+`data.SplittingLayerCompatible D` must be carried whenever a statement uses
+both; it is not discharged anywhere in this repository. -/
+theorem definition124_splittingLayer_eq (M : RawIncidence)
+    {data : LayerData M} {d : ℕ} {D : M.SplittingData d}
+    (hcompat : data.SplittingLayerCompatible D) {n n' : M.Atom}
+    (h : M.definition124IsStronglyDegenerate data D n n') :
+    D.layer n = D.layer n' :=
+  hcompat.layer_eq h.1.2
+
+/-! ## The estimate clauses of Propositions 12.3, 12.5 and 12.11 -/
 
 /-- The printed numerical quantities that Proposition 9.7's estimate (9.51)
 and its refinements (12.2), (12.7) and (12.14) are stated in terms of.
 
 All of them are real numbers, as the printed estimates compare them with
-products of the constants; the counts among them are nonnegative integers, and
-that is imposed by the hypotheses of the reduction theorems below rather than
-by the type. -/
+products of the constants.  The sign conditions that the printed objects
+satisfy are fields of this structure rather than hypotheses of the individual
+statements: `rho` is a positive parameter (7.1), the four constants `Ck*` are
+positive constants whose inverses appear on the right hand sides, and `#good`,
+`#{4}` and `#ee` are cardinalities.  Without them a ledger with, say,
+`C13* = 0` would make `(C13*)^(-1) . rho = 0` and satisfy every estimate
+below for trivial reasons. -/
 structure proposition123Ledger where
   /-- The dimension `d` of Definition 3.1. -/
   dim : ℕ
   /-- The parameter `rho` on the right hand side of (9.51). -/
   rho : ℝ
+  /-- `rho` of (7.1) is a positive parameter. -/
+  rho_pos : 0 < rho
   /-- The number `|H|` of root particle lines. -/
   cardH : ℝ
   /-- The number `#good` of good molecules of Definition 9.4(3). -/
   good : ℝ
+  /-- `#good` counts molecules, so it is nonnegative. -/
+  good_nonneg : 0 ≤ good
   /-- The number `#bad` of bad molecules of Definition 9.4(2). -/
   bad : ℝ
   /-- The number `#{4}` of `{4}` molecules. -/
   four : ℝ
+  /-- `#{4}` counts molecules, so it is nonnegative. -/
+  four_nonneg : 0 ≤ four
   /-- The number `#ee` of empty ends. -/
   emptyEnds : ℝ
+  /-- `#ee` counts empty ends, so it is nonnegative. -/
+  emptyEnds_nonneg : 0 ≤ emptyEnds
   /-- The total number `R` of cyclic clusters. -/
   cyclicClusters : ℝ
   /-- The number of disjoint strongly degenerate primitive pairs contained in
@@ -725,18 +928,41 @@ structure proposition123Ledger where
   degeneratePairs : ℝ
   /-- The constant `C10*`. -/
   cStarTen : ℝ
+  /-- The constant `C10*` is positive. -/
+  cStarTen_pos : 0 < cStarTen
   /-- The constant `C11*`. -/
   cStarEleven : ℝ
+  /-- The constant `C11*` is positive. -/
+  cStarEleven_pos : 0 < cStarEleven
   /-- The constant `C12*`. -/
   cStarTwelve : ℝ
+  /-- The constant `C12*` is positive. -/
+  cStarTwelve_pos : 0 < cStarTwelve
   /-- The constant `C13*`. -/
   cStarThirteen : ℝ
+  /-- The constant `C13*` is positive. -/
+  cStarThirteen_pos : 0 < cStarThirteen
 
 /-- **Estimate (9.51) of Proposition 9.7**, printed page 85, verbatim:
 
 > "`(v/2) . #good + (d - 1)(|H| - #bad) >= (C13*)^(-1) . rho`"
 
-"Proposition 9.7 is true" means exactly that this estimate holds. -/
+This is ONE clause of Proposition 9.7, not the whole of it.  Proposition 9.7,
+printed pages 84-85, verbatim:
+
+> "Then, there exist an operation sequence (Definition 8.10) which produces at
+> most `C^|M| . |log e|^(C* rho)` total sub-cases, such that in each sub-case
+> the `M'` contains only good, normal and bad elementary molecules (Definition
+> 9.4).  Moreover, if `M in F_(Lambda l)`, we have the following estimate
+> (recall `v = 3^(-d-1)`): [(9.51)] where `#good` and `#bad` are the number of
+> good and bad molecules respectively.  If `M in F^err_(Lambda l)`, then
+> (9.51) holds with an extra term `-C*|H|` on the right hand side."
+
+So "Proposition 9.7 is true" asserts, besides this estimate, the existence of
+the operation sequence, the bound on the number of sub-cases it produces, the
+classification of every elementary molecule it produces as good, normal or
+bad, and the variant of the estimate for the error class `F^err_(Lambda l)`.
+None of those four is formalized in this development. -/
 def proposition123EstimateNineFiftyOne (L : proposition123Ledger) : Prop :=
   L.cStarThirteen⁻¹ * L.rho ≤
     (upsilon L.dim / 2) * L.good + ((L.dim : ℝ) - 1) * (L.cardH - L.bad)
@@ -766,18 +992,22 @@ def proposition123EstimateTwelveFourteen (L : proposition123Ledger) : Prop :=
   L.cStarEleven⁻¹ * L.rho ≤
     (upsilon L.dim / 2) * L.good - (L.dim : ℝ) * L.four
 
-/-- **Proposition 12.3**, printed page 129, verbatim:
+/-- **The estimate clause of Proposition 12.3**, printed page 129, verbatim:
 
 > "Proposition 12.3.  Proposition 9.7 is true in the case when
 > `|H| >= (C12*)^(-1) . rho`."
 
-This is a statement, not a theorem: its proof needs the whole integral
-apparatus of Sections 7-9.  What the proof's Part 1 establishes combinatorially
-is `plComponentNumber_add_emptyEnds_le_card_rootLines` above. -/
-def proposition123 (L : proposition123Ledger) : Prop :=
+This is a statement, not a theorem, and it is only the estimate clause of
+"Proposition 9.7 is true": the other three clauses of Proposition 9.7 are
+listed in the docstring of `proposition123EstimateNineFiftyOne` and are not
+formalized.  Even the estimate clause is not proved here; its proof needs the
+whole integral apparatus of Sections 7-9.  What the printed proof's Part 1
+establishes combinatorially is
+`plComponentNumber_add_emptyEnds_le_card_rootLines` above. -/
+def proposition123Estimate (L : proposition123Ledger) : Prop :=
   L.cStarTwelve⁻¹ * L.rho ≤ L.cardH → proposition123EstimateNineFiftyOne L
 
-/-- **Proposition 12.5**, printed page 132, verbatim:
+/-- **The estimate clause of Proposition 12.5**, printed page 132, verbatim:
 
 > "Proposition 12.5.  Recall Definition 12.4.  Suppose we make the further
 > restriction that `M` contains at least `(C12*)^(-1) rho` disjoint strongly
@@ -790,14 +1020,17 @@ first hypothesis:
 > "From now on we only need to consider the case `|H| < (C12*)^(-1) . rho` in
 > Proposition 9.7 (we will make this assumption until the end of Section 13)."
 
-This is a statement, not a theorem.  The pairs it counts are exactly the ones
-defined by `definition124IsStronglyDegeneratePrimitivePair` above. -/
-def proposition125 (L : proposition123Ledger) : Prop :=
+This is a statement, not a theorem, and it is only the estimate clause of
+"Proposition 9.7 is true"; the other three clauses of Proposition 9.7 are
+listed in the docstring of `proposition123EstimateNineFiftyOne` and are not
+formalized.  The pairs it counts are exactly the ones defined by
+`definition124IsStronglyDegeneratePrimitivePair` above. -/
+def proposition125Estimate (L : proposition123Ledger) : Prop :=
   L.cardH < L.cStarTwelve⁻¹ * L.rho →
     L.cStarTwelve⁻¹ * L.rho ≤ L.degeneratePairs →
       proposition123EstimateNineFiftyOne L
 
-/-- **Proposition 12.11**, printed page 140, verbatim:
+/-- **The estimate clause of Proposition 12.11**, printed page 140, verbatim:
 
 > "Proposition 12.11.  Proposition 9.7 is true, if the total number of cyclic
 > clusters `R >= (C10*)^(-1) rho`."
@@ -810,12 +1043,62 @@ hypotheses:
 > pairs (by inserting the indicator function `1 - 1_str.deg.prm` opposite to
 > the one in Proposition 12.5)."
 
-This is a statement, not a theorem. -/
-def proposition1211 (L : proposition123Ledger) : Prop :=
+This is a statement, not a theorem, and it is only the estimate clause of
+"Proposition 9.7 is true"; the other three clauses of Proposition 9.7 are
+listed in the docstring of `proposition123EstimateNineFiftyOne` and are not
+formalized. -/
+def proposition1211Estimate (L : proposition123Ledger) : Prop :=
   L.cStarTen⁻¹ * L.rho ≤ L.cyclicClusters →
     L.cardH ≤ L.cStarTwelve⁻¹ * L.rho →
       L.degeneratePairs ≤ L.cStarTwelve⁻¹ * L.rho →
         proposition123EstimateNineFiftyOne L
+
+/-! ## What the ledger's sign conditions buy -/
+
+/-- The right hand side of every printed estimate is positive.
+
+This is the content that the ledger's positivity fields supply: each estimate
+compares a gain with `(Ck*)^(-1) . rho`, and for a ledger with `Ck* = 0` that
+right hand side would be `0` and every estimate below would hold for trivial
+reasons, whatever the counts. -/
+theorem proposition123_inv_mul_rho_pos (L : proposition123Ledger) {c : ℝ}
+    (hc : 0 < c) : 0 < c⁻¹ * L.rho :=
+  mul_pos (inv_pos.mpr hc) L.rho_pos
+
+/-- Estimate (9.51) compares its gain with a positive quantity. -/
+theorem proposition123_nineFiftyOne_rhs_pos (L : proposition123Ledger) :
+    0 < L.cStarThirteen⁻¹ * L.rho :=
+  proposition123_inv_mul_rho_pos L L.cStarThirteen_pos
+
+/-- "`|H| >= #ee`", printed page 132.  Given `#{4} >= 0`, which is a field of
+the ledger, the nonnegativity of `nu` proved in Part 1 of the proof of
+Proposition 12.3 already supplies the second printed input of the reduction to
+(12.7). -/
+theorem proposition123_emptyEnds_le_cardH_of_nu_nonneg
+    (L : proposition123Ledger) (hnu : 0 ≤ proposition123Nu L) :
+    L.emptyEnds ≤ L.cardH := by
+  rw [proposition123Nu] at hnu
+  exact le_trans (sub_nonneg.mp hnu) (sub_le_self _ L.four_nonneg)
+
+/-- A ledger satisfying (12.7) has a positive number of good molecules: with
+`#{4} >= 0` and `d >= 0` the left hand side of (12.7) is at most
+`(v/2) . #good`, while its right hand side is positive.  This is the sense in
+which the estimate has content. -/
+theorem proposition123_good_pos_of_twelveSeven (L : proposition123Ledger)
+    (h : proposition123EstimateTwelveSeven L) : 0 < L.good := by
+  rw [proposition123EstimateTwelveSeven] at h
+  have hdrop : (upsilon L.dim / 2) * L.good - (L.dim : ℝ) * L.four ≤
+      (upsilon L.dim / 2) * L.good :=
+    sub_le_self _ (mul_nonneg (Nat.cast_nonneg L.dim) L.four_nonneg)
+  have hpos : 0 < (upsilon L.dim / 2) * L.good :=
+    lt_of_lt_of_le (proposition123_nineFiftyOne_rhs_pos L) (le_trans h hdrop)
+  have hhalf : 0 < upsilon L.dim / 2 := div_pos (upsilon_pos L.dim) two_pos
+  by_contra hgood
+  rw [not_lt] at hgood
+  have hle : (upsilon L.dim / 2) * L.good ≤ (upsilon L.dim / 2) * 0 :=
+    mul_le_mul_of_nonneg_left hgood hhalf.le
+  rw [mul_zero] at hle
+  exact absurd hpos (not_lt.mpr hle)
 
 /-! ## The printed reductions between the estimates -/
 
@@ -828,7 +1111,7 @@ Both printed inputs are hypotheses here: `#bad = #{4} + #ee` is Definition
 9.4(2), and `|H| >= #ee` is the second half of the `(PL)` argument, proved
 combinatorially in `plEmptyEndLines_eq_filter_rootLines` above. -/
 theorem proposition123_nineFiftyOne_of_twelveSeven (L : proposition123Ledger)
-    (hdim : (1 : ℝ) ≤ (L.dim : ℝ)) (hfour : 0 ≤ L.four)
+    (hdim : (1 : ℝ) ≤ (L.dim : ℝ))
     (hbad : L.bad = L.four + L.emptyEnds) (hee : L.emptyEnds ≤ L.cardH)
     (h : proposition123EstimateTwelveSeven L) :
     proposition123EstimateNineFiftyOne L := by
@@ -845,7 +1128,7 @@ theorem proposition123_nineFiftyOne_of_twelveSeven (L : proposition123Ledger)
     mul_le_mul_of_nonneg_left hstep hnonneg
   have hshift : -((L.dim : ℝ) * L.four) ≤ ((L.dim : ℝ) - 1) * (-L.four) := by
     rw [mul_neg, neg_le_neg_iff]
-    exact mul_le_mul_of_nonneg_right (sub_le_self _ zero_le_one) hfour
+    exact mul_le_mul_of_nonneg_right (sub_le_self _ zero_le_one) L.four_nonneg
   refine le_trans h ?_
   rw [sub_eq_add_neg]
   exact add_le_add (le_refl _) (le_trans hshift hmul)

@@ -134,14 +134,33 @@ Clauses (2b) and (3f) speak about an empty end rather than about a molecule;
 they are stated separately as `IsBadEmptyEnd` and `IsGoodEmptyEnd`, and the
 piece-level `IsBadPiece` carries only clause (2a).
 
-Two readings are recorded here explicitly.  First, `L` is a collection of
-unordered pairs of bottom ends, so "`(e, e') in L` for some `e'`, i.e. `e` is
-involved in some initial link" is taken in both orders.  Second, seriality is
-the local notion of Definition 3.1: two edges of one particle line meeting at
-one atom, which is `SerialPortsAt` here.  Clause (3a)(iii) asks that `e'` be
-non-serial with `e1`; it is transcribed with that same local notion, under
-which it holds of its own accord whenever `e'` lies at an atom of an earlier
-component, since `e1` lies at `n`.
+Two readings are recorded here explicitly.
+
+First, `L` is a collection of unordered pairs of bottom ends, so
+`SplittingData` carries the field `initialLink_symm`, which says exactly
+that.  Every clause may then name an initial link in one order only, and
+clauses (3a), (3e) and (3f) all do.
+
+Second, seriality is the local notion of Definition 3.1: two edges of one
+particle line meeting at one atom, which is `SerialPortsAt` here.  Clause
+(3a)(iii) prints "if `n` is O-atom, then `e'` is not serial with `e1`, and
+`ei` not serial with `ej`".  Under the local notion the first half holds of
+its own accord whenever `e'` lies at an atom other than `n`, since `e1` lies
+at `n`; the condition that carries content for the alternatives naming `e'`
+is the one Proposition 9.2(1) states for the very same alternatives, printed
+page 77:
+
+> "In the second and fourth cases in (9.14), we require `i != j`, and also
+> `{i, j} != {1, 3}, {2, 4}` when `M` is an O-atom.  In the third case we
+> require `j != 1`, and also `j != 3` when `M` is an O-atom."
+
+The third case of (9.14) is `|x_j - x*| <= e^(1-v)`, the counterpart of
+`|x_e - x_e'| <= e^(1-v)` in (9.46), and `e3` is the edge serial with `e1`.
+So the end of `X` paired with the fixed variable `x_e'` must differ from the
+fixed end `e1` -- which `PieceFreeEndAt` already gives -- and, at an O-atom,
+must not be serial with `e1`.  That end is the free end `e` at `n`.  Both
+halves are required here: the printed `e'` non-serial with `e1`, and the
+`e` non-serial with `e1` of Proposition 9.2(1).
 -/
 
 set_option autoImplicit false
@@ -215,6 +234,10 @@ structure SplittingData (M : RawIncidence) (d : ℕ) where
   /-- The initial link structure `L` of Definition 3.1(3): a collection of
   pairs of bottom ends. -/
   initialLink : M.Edge → M.Edge → Prop
+  /-- **Definition 3.1(3).**  The links of `L` are *unordered* pairs of
+  bottom ends, so being initially linked does not depend on the order in
+  which the two ends are named. -/
+  initialLink_symm : ∀ e f : M.Edge, initialLink e f → initialLink f e
   /-- The ordering `<cut` of Definition 8.16 between final components;
   `precedesCut Y X` is the paper's `Y <cut X`. -/
   precedesCut : Finset M.Atom → Finset M.Atom → Prop
@@ -243,6 +266,13 @@ theorem SplittingData.epsUpsilon_pos {d : ℕ} (D : M.SplittingData d) :
 theorem SplittingData.epsOneMinusUpsilon_pos {d : ℕ}
     (D : M.SplittingData d) : 0 < D.epsOneMinusUpsilon :=
   Real.rpow_pos_of_pos D.eps_pos _
+
+/-- **Definition 3.1(3).**  The two orders of an initial link say the same
+thing, because `L` is a collection of unordered pairs.  This is what lets
+clauses (3a), (3e) and (3f) each name an initial link in one order only. -/
+theorem SplittingData.initialLink_comm {d : ℕ} (D : M.SplittingData d)
+    (e f : M.Edge) : D.initialLink e f ↔ D.initialLink f e :=
+  ⟨D.initialLink_symm e f, D.initialLink_symm f e⟩
 
 /-! ## Ends of a piece, and the atoms of earlier components -/
 
@@ -291,7 +321,17 @@ def PriorFreeEndOrBond (M : RawIncidence) {d : ℕ} (D : M.SplittingData d)
 > `ej`."
 
 The six alternatives are listed in the printed order: the time condition, the
-velocity condition, the two position conditions, and the two initial links. -/
+velocity condition, the two position conditions, and the two initial links.
+
+Clause (iii) is attached to the ends it constrains.  For the two alternatives
+that pair two ends `ei != ej` of `X`, it is "`ei` not serial with `ej`".  For
+the two alternatives that pair the free end `e` at `n` with the fixed
+variable `x_e'` of an earlier component, it is both halves described in the
+module header: the printed "`e'` not serial with `e1`", and the "`j != 3`
+when `M` is an O-atom" of Proposition 9.2(1), which constrains the end of `X`
+that is being paired, namely the free end `e` at `n`.  Only the second half
+has content, because `e'` sits at an atom of an earlier component while `e1`
+sits at `n`. -/
 def GoodThree (M : RawIncidence) (S A : Finset M.Atom) {d : ℕ}
     (D : M.SplittingData d) : Prop :=
   ∃ n : M.Atom, A = {n} ∧ M.pieceDegree S A n = 3 ∧
@@ -305,7 +345,8 @@ def GoodThree (M : RawIncidence) (S A : Finset M.Atom) {d : ℕ}
             D.epsUpsilon) ∨
         (∃ p : M.Port, M.PieceFreeEndAt S A n p ∧
           ∃ n' : M.Atom, ∃ p' : M.Port, M.PriorFreeEndOrBond D A n' p' ∧
-            (M.atomKind n = .O → ¬ M.SerialPortsAt p' p₁) ∧
+            (M.atomKind n = .O →
+              ¬ M.SerialPortsAt p p₁ ∧ ¬ M.SerialPortsAt p' p₁) ∧
             dist (D.x (M.portEdge p)) (D.x (M.portEdge p')) ≤
               D.epsOneMinusUpsilon) ∨
         (∃ pI pJ : M.Port, M.PieceEndAt S A n pI ∧ M.PieceEndAt S A n pJ ∧
@@ -319,7 +360,8 @@ def GoodThree (M : RawIncidence) (S A : Finset M.Atom) {d : ℕ}
           D.initialLink (M.portEdge pI) (M.portEdge pJ)) ∨
         (∃ p : M.Port, M.PieceFreeEndAt S A n p ∧
           ∃ n' : M.Atom, ∃ p' : M.Port, M.PriorFreeEndOrBond D A n' p' ∧
-            (M.atomKind n = .O → ¬ M.SerialPortsAt p' p₁) ∧
+            (M.atomKind n = .O →
+              ¬ M.SerialPortsAt p p₁ ∧ ¬ M.SerialPortsAt p' p₁) ∧
             D.initialLink (M.portEdge p) (M.portEdge p')))
 
 /-- **Definition 9.4(3b).**
@@ -420,7 +462,14 @@ def GoodFortyFour (M : RawIncidence) (S A : Finset M.Atom) {d : ℕ}
 >     Here in (9.50) we assume that (i) `n'` is an atom in a molecule `Y` with
 > `Y <cut X` (Definition 8.16), and `e'` is a free end or bond at `n'`;
 > (ii) `e` is a free end at `n`; (iii) `(ei, ej)` are two different ends at
-> `n`, and are non-serial when `n` is O-atom." -/
+> `n`, and are non-serial when `n` is O-atom."
+
+Clause (iii) here constrains only the pairs `(ei, ej)` of ends of `X`, and
+says nothing about the free end `e` of the alternatives that pair `e` with
+`x_e'`.  That is Proposition 9.2(2), printed page 77, which for the same
+alternatives requires `i != j` and `{i, j} != {1, 3}, {2, 4}` at an O-atom
+and imposes no condition in the case `|x_i - x*| <= e^(1-v)`: a `{4}`
+molecule has no fixed end, so there is no `e1` for `e` to avoid. -/
 def GoodFour (M : RawIncidence) (S A : Finset M.Atom) {d : ℕ}
     (D : M.SplittingData d) : Prop :=
   ∃ n : M.Atom, A = {n} ∧ M.pieceDegree S A n = 4 ∧
@@ -453,12 +502,27 @@ def GoodFour (M : RawIncidence) (S A : Finset M.Atom) {d : ℕ}
 > this case the initial link condition (see the `1_eL` factor in Definition
 > 7.3) will ensure the gain and thus we view `e` as good."
 
-The links of Definition 3.1(3) are unordered pairs, so "`e` is involved in
-some initial link" is read in both orders. -/
+The links of Definition 3.1(3) are unordered pairs, which is the field
+`SplittingData.initialLink_symm`, so "`e` is involved in some initial link"
+may be read in one order; `isGoodEmptyEnd_iff_initialLink_either` says that
+reading it in both orders gives the same notion. -/
 def IsGoodEmptyEnd (M : RawIncidence) {d : ℕ} (D : M.SplittingData d)
     (e : M.Edge) : Prop :=
-  M.edgeForm e = .emptyEnd ∧
-    ∃ e' : M.Edge, D.initialLink e e' ∨ D.initialLink e' e
+  M.edgeForm e = .emptyEnd ∧ ∃ e' : M.Edge, D.initialLink e e'
+
+/-- Clause (3f) read in both orders is clause (3f): an empty end involved in
+some initial link, named in either order, is good. -/
+theorem isGoodEmptyEnd_iff_initialLink_either {d : ℕ}
+    (D : M.SplittingData d) (e : M.Edge) :
+    M.IsGoodEmptyEnd D e ↔
+      M.edgeForm e = .emptyEnd ∧
+        ∃ e' : M.Edge, D.initialLink e e' ∨ D.initialLink e' e := by
+  refine and_congr_right fun _ => ⟨fun h => ?_, fun h => ?_⟩
+  · obtain ⟨e', he'⟩ := h
+    exact ⟨e', Or.inl he'⟩
+  · obtain ⟨e', he' | he'⟩ := h
+    · exact ⟨e', he'⟩
+    · exact ⟨e', D.initialLink_symm e' e he'⟩
 
 /-- **Definition 9.4(3).**  A piece cut off as free is a good molecule when it
 is covered by one of clauses (3a)--(3e).  Clause (3f) is about an empty end

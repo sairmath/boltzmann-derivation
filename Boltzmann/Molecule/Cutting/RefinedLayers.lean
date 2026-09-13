@@ -13,9 +13,15 @@ page 96), the refined layers of Definition 12.8 (printed page 137), the
 combinatorial content of Lemma 12.7 (printed page 136) that is available
 without a cycle-extraction theory, the primitivity notion of Definition 12.4
 (printed page 132) used by Lemma 12.6 (printed page 135), the two immediate
-cases of Lemma 12.6, the parent clause Proposition 12.9(5) (printed page 137),
-and the hypotheses of Proposition 12.10 (printed page 139) together with the
-closure properties they force.
+cases of Lemma 12.6, the lexicographic reduction of Proposition 12.9(5)
+(printed page 137) to its assumed single-layer case, and the hypotheses of
+Proposition 12.10 (printed page 139) together with the closure properties they
+force.
+
+`Refinement.WellFormed` below is a bundle of ASSUMPTIONS about a refinement,
+not a theorem about one, and nothing in this repository constructs an instance
+of it; the declarations in its namespace are therefore restatements of its
+fields, or reductions to them, and never independent proofs.
 
 Definition 10.3, printed page 96, verbatim:
 
@@ -42,6 +48,43 @@ namespace Boltzmann.Molecule
 namespace LayerData
 
 variable {M : RawIncidence}
+
+/-! ## The paper's single layer index `l[n]`, read by two functions -/
+
+/-- The paper writes one layer index `l[n]` (Definition 3.1(5c)), but this
+development carries two functions for it: `LayerData.atomLayer`, which is the
+layering used by Definition 10.3, Definition 12.4 and Definition 12.8, and
+`SplittingData.layer`, which is the copy that Definition 9.4(3b) reads when it
+compares `l[n1]` with `l[n2]`.  Nothing in the two records ties them together,
+so every statement that mentions both must carry this compatibility
+requirement, which says that they are the same printed function `l[n]`.
+
+Without it, the layer clause of Definition 12.4(i) and the layer alternative
+of Definition 9.4(3b) speak about unrelated data, and the opening move of the
+proof of Lemma 12.6 ("`n` and `n'` must belong to the same original layer
+`M_l'`, otherwise `{n, n'}` is good by Definition 9.4") cannot be assembled.
+`goodThirtyThreeA_of_atomLayer_ne` below is that move, stated with this
+hypothesis supplied. -/
+def SplittingLayerCompatible (data : LayerData M) {d : ℕ}
+    (D : M.SplittingData d) : Prop :=
+  ∀ a : M.Atom, D.layer a = (data.atomLayer a).1
+
+/-- Compatible layer functions give equal layer indices from equal layers. -/
+theorem SplittingLayerCompatible.layer_eq {data : LayerData M} {d : ℕ}
+    {D : M.SplittingData d} (hcompat : data.SplittingLayerCompatible D)
+    {a b : M.Atom} (h : data.atomLayer a = data.atomLayer b) :
+    D.layer a = D.layer b := by
+  rw [hcompat a, hcompat b, h]
+
+/-- Compatible layer functions give distinct layer indices from distinct
+layers.  This is the direction used by Definition 9.4(3b). -/
+theorem SplittingLayerCompatible.layer_ne {data : LayerData M} {d : ℕ}
+    {D : M.SplittingData d} (hcompat : data.SplittingLayerCompatible D)
+    {a b : M.Atom} (h : data.atomLayer a ≠ data.atomLayer b) :
+    D.layer a ≠ D.layer b := by
+  rw [hcompat a, hcompat b]
+  intro hval
+  exact h (Subtype.ext hval)
 
 /-! ## Definition 10.3: the layer intervals of the original layering -/
 
@@ -604,6 +647,19 @@ theorem not_hasCOvChain_of_isPrimitivePair {M : RawIncidence}
     ¬ M.HasCOvChain n n' :=
   h.2.2
 
+/-- Definition 12.4's clause "they are in the same layer (`l[n] = l[n']`)",
+transported to the layer index that Definition 9.4(3b) reads.
+
+`IsPrimitivePair` states the clause with `LayerData.atomLayer`, while
+Definition 9.4(3b) states its layer alternative with `SplittingData.layer`;
+`LayerData.SplittingLayerCompatible` is what says these are the same printed
+`l[n]`, and without it the two clauses are about unrelated functions. -/
+theorem splittingLayer_eq_of_isPrimitivePair {M : RawIncidence}
+    {data : LayerData M} {d : ℕ} {D : M.SplittingData d}
+    (hcompat : data.SplittingLayerCompatible D) {n n' : M.Atom}
+    (h : M.IsPrimitivePair data n n') : D.layer n = D.layer n' :=
+  hcompat.layer_eq h.1
+
 /-- The first step of the proof of Lemma 12.6: a non-primitive pair supplies a
 C-atom `q1` that is an ov-child of `n`. -/
 theorem exists_cOvChild_of_hasCOvChain {M : RawIncidence} {n n' : M.Atom}
@@ -689,7 +745,11 @@ theorem goodThirtyThreeA_of_time_gap (M : RawIncidence)
 > "Note that `n` and `n'` must belong to the same (original) layer `M_l'`
 > (otherwise `{n, n'}` is good by Definition 9.4)".
 
-This is Definition 9.4(3b)'s fourth alternative `l[n1] != l[n2]`. -/
+This is Definition 9.4(3b)'s fourth alternative `l[n1] != l[n2]`, read with
+the layer index `SplittingData.layer` that Definition 9.4 carries.  The version
+stated with the layering `LayerData.atomLayer` of Definition 12.4 and
+Definition 12.8 is `goodThirtyThreeA_of_atomLayer_ne` below, which needs the
+compatibility of the two layer functions. -/
 theorem goodThirtyThreeA_of_layer_ne (M : RawIncidence)
     (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
     {S A : Finset M.Atom} {n n' : M.Atom} {d : ℕ} (D : M.SplittingData d)
@@ -703,6 +763,33 @@ theorem goodThirtyThreeA_of_layer_ne (M : RawIncidence)
     M.exists_pieceFixedEndAt_of_degree_three_refined htop hbottom S A n' hdeg'
   exact ⟨h33A, n, n', hne, hA, p₁, p₇, hp₁, hp₇,
     Or.inr (Or.inr (Or.inr hlayer))⟩
+
+/-- **Lemma 12.6**, the opening move, printed page 135, verbatim:
+
+> "Note that `n` and `n'` must belong to the same (original) layer `M_l'`
+> (otherwise `{n, n'}` is good by Definition 9.4)".
+
+Here "the same (original) layer" is the layering `LayerData.atomLayer` that
+Definition 12.4 and Definition 12.8 use, while Definition 9.4(3b) states its
+layer alternative with `SplittingData.layer`.  The two are the paper's single
+`l[n]`, but in this development they are separate functions, so the printed
+step needs the compatibility hypothesis `data.SplittingLayerCompatible D`.
+That hypothesis is not derivable here and is not discharged anywhere in this
+repository; it is exactly the statement that both records read one `l[n]`.
+
+Only this opening move is proved.  The rest of Lemma 12.6 -- the splitting
+into two sub-cases and the cut of `{n, n'}` into a good `{3}` and a normal
+`{2}` molecule -- quantifies over cutting sequences and is not formalized. -/
+theorem goodThirtyThreeA_of_atomLayer_ne (M : RawIncidence)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {S A : Finset M.Atom} {n n' : M.Atom} {d : ℕ} {data : LayerData M}
+    (D : M.SplittingData d) (hcompat : data.SplittingLayerCompatible D)
+    (h33A : M.PieceIsThirtyThreeA S A) (hne : n ≠ n') (hA : A = {n, n'})
+    (hdeg : M.pieceDegree S A n = 3) (hdeg' : M.pieceDegree S A n' = 3)
+    (hlayer : data.atomLayer n ≠ data.atomLayer n') :
+    M.GoodThirtyThreeA S A D :=
+  M.goodThirtyThreeA_of_layer_ne htop hbottom D h33A hne hA hdeg hdeg'
+    (hcompat.layer_ne hlayer)
 
 /-! ## Proposition 12.10: the splitting hypotheses and their closure -/
 
@@ -1072,7 +1159,12 @@ links, and rest on Proposition 10.4(5)-(7) and (9), which are not available
 here.  The forest halves of (3) and (4) are requirements of the refining
 process, recorded in `WellFormed.forest` below; clause (5) is proved. -/
 
-/-- The requirements that the refining process of Definition 12.8 guarantees.
+/-- The requirements that the refining process of Definition 12.8 is claimed
+to guarantee, ASSUMED here rather than proved.
+
+The refining process is not run in this development (see `Refinement`), so no
+instance of this structure is constructed anywhere in this repository; every
+declaration below takes one as a hypothesis.
 
 `deleted_isOverlap` is "some O-atoms being deleted"; `index_le` is "divided
 into at most `Gamma + 2` disjoint subsets"; `index_eq_zero_iff` is clause (1)'s
@@ -1093,10 +1185,10 @@ structure WellFormed (R : data.Refinement)
     (ha : a ∈ R.survivingLayer layer), R.index a = 0 ↔
       ¬ M.IsCyclic hbond
         (M.componentOfAtomIn (R.survivingLayer layer) ⟨a, ha⟩)
-  /-- The forest half of Proposition 12.9(3)-(4). -/
+  /-- The forest half of Proposition 12.9(3)-(4), assumed outright. -/
   forest : ∀ zeta : ThinLayer data.bounds,
     M.IsForestIn hbond (R.atomsAtThin zeta)
-  /-- Lemma 12.7(ii) inside one original layer. -/
+  /-- Lemma 12.7(ii) inside one original layer, assumed outright. -/
   parent_index_le : ∀ a ∈ R.survivors, ∀ b ∈ R.survivors, M.Parent a b →
     data.atomLayer a = data.atomLayer b → R.index b ≤ R.index a
 
@@ -1105,8 +1197,16 @@ namespace WellFormed
 variable {R : data.Refinement} {hbond : M.BondOrientationWellFormed}
 variable {gamma : ℕ}
 
-/-- The forest half of **Proposition 12.9(3)-(4)**: each thin layer is a
-forest. -/
+/-- The **assumed** forest requirement, restated: a refinement that satisfies
+`WellFormed` has every thin layer a forest.
+
+This is NOT a proof of the forest half of Proposition 12.9(3)-(4).  It is the
+projection of the hypothesis field `WellFormed.forest`, which literally asserts
+that conclusion; the printed proof derives it from the deletion process of
+Definition 12.8(1) and from Lemma 12.7(i), neither of which is available here.
+Nothing in this repository constructs a `Refinement.WellFormed`, so no thin
+layer of any refinement is known to be a forest; the structure is only ever
+consumed as a hypothesis. -/
 theorem isForestIn_atomsAtThin (hwf : R.WellFormed hbond gamma)
     (zeta : ThinLayer data.bounds) :
     M.IsForestIn hbond (R.atomsAtThin zeta) :=
@@ -1169,16 +1269,23 @@ theorem thinLayer_le_of_parent (hwf : R.WellFormed hbond gamma)
     show (data.atomLayer b).1 < (data.atomLayer a).1
     omega
 
-/-- **Proposition 12.9(5)**, printed page 137, verbatim:
+/-- The lexicographic reduction of **Proposition 12.9(5)** to its assumed
+single-layer case.  Printed page 137, verbatim:
 
 > "For `z < x`, no atom in `M~_z` can be parent of any atom in `M~_x`."
 
-The printed proof is: "due to the lexicographic ordering of thin layers, we
-only need to prove it for a single layer `l'` ... But by definition, this
-follows from Lemma 12.7".  Accordingly the single original layer case is the
-requirement `WellFormed.parent_index_le` that the refining process inherits
-from Lemma 12.7(ii), and what is proved here is the lexicographic reduction,
-which uses Definition 3.1(5c) through `data.ParentLayersMonotone`. -/
+Only the reduction is proved here.  The printed proof is: "due to the
+lexicographic ordering of thin layers, we only need to prove it for a single
+layer `l'` ... But by definition, this follows from Lemma 12.7".  The single
+original layer case is NOT proved: it is the hypothesis field
+`WellFormed.parent_index_le`, which is Lemma 12.7(ii) assumed outright, and
+Lemma 12.7 itself (the induction on the circuit rank) is not formalized in
+this development.  What this theorem adds to that hypothesis is the passage
+from one original layer to the lexicographic order on thin layers, using
+Definition 3.1(5c) through `data.ParentLayersMonotone`.
+
+Nothing in this repository constructs a `Refinement.WellFormed`, so this
+statement is never available for a concrete refinement. -/
 theorem not_parent_of_thinLayer_lt (hwf : R.WellFormed hbond gamma)
     (hmono : data.ParentLayersMonotone)
     {zeta xi : ThinLayer data.bounds} (hlt : zeta.Lt xi) {a b : M.Atom}

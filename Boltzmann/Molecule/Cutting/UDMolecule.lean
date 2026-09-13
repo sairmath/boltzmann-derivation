@@ -184,6 +184,14 @@ verbatim:
 
 ## What this file contains
 
+*Bonds of the uncut molecule and bonds of a cut molecule.*  `udBondsBetween`
+is the set of bonds of `M` joining two atom sets; `udIntactBondsBetween` cuts
+that set down to the bonds whose maximal ov-segment is still intact in a given
+cut state (Definition 8.3(2)), which is this project's criterion for a bond
+surviving a cutting sequence.  Definition 12.14 speaks of the uncut molecule
+and uses the first; every clause of Proposition 12.15 that counts bonds of the
+molecule left by a cutting sequence uses the second.
+
 *Definition 12.14.*  `definition1214V` and `definition1214G` are the printed
 set `V` and number `G`, for abstract atom sets; `definition1214LayerV` and
 `definition1214LayerG` specialise them to the thin layers `M~_{zetaD}`,
@@ -211,24 +219,43 @@ so the conjunction of the clauses is proved consistent rather than assumed.
 *The quantitative clauses.*  `UDMolecule.FullUpComponentBound`,
 `UDMolecule.DownComponentCountBound`, `UDMolecule.DownComponentAlternative` and
 `UDMolecule.UDConnectionBound` are the four clauses of Proposition 12.15(3b)
-and (3c); `UDMolecule.Proposition1215Three` is their conjunction.  The two
-implications between them that follow from the definitions alone are proved:
-`ud_isGoodConnection_of_downComponentAlternative` (the alternative of (3b)
-makes every UD connection good in the sense of (3c)) and
-`ud_bondComponentNumber_down_le_card_udConnections` (each component of `M_D`
+and (3c); `UDMolecule.Proposition1215Three` is their conjunction.  A UD
+connection (`UDMolecule.IsConnection`) is a bond of `M_UD`, so it carries the
+intactness requirement, and `ud_udConnections_eq_udIntactBondsBetween`
+identifies the set of UD connections with the surviving bonds joining `M_U` to
+`M_D`.  The two implications between the clauses that follow from the
+definitions alone are proved: `ud_isGoodConnection_of_downComponentAlternative`
+(the alternative of (3b) makes every UD connection good in the sense of (3c))
+and `ud_downComponentNumber_le_card_udConnections` (each component of `M_D`
 contributes its own UD connection).
+
+*Proposition 12.15(1) and (2).*  `udOption1FourBound` and `udOption2FourBound`
+are the two `#{4}` bounds, `udOption2NoThirtyThreeBFortyFour` and
+`udOption2AtomIsThreeOrFour` the remaining sentences of (2).  For (1),
+`udProposition1215OneTree` is clauses (a) and (b) for a single chosen particle
+line, `udProposition1215ZeroEnds` is the set `E0`, `udProposition1215EndAt` is
+the phrase "at an atom in `T(p)` or along `p`", `udProposition1215OneLink` is
+the initial-link clause of (c) for one end, and `udProposition1215OneCount`
+assembles them into the two printed counting clauses: at least `rho'''/2`
+chosen particle lines satisfying (a) and (b), and at least `rho'''/4` of the
+chosen lines carrying the initial link of (c).
 
 *What is NOT formalized.*  The cutting sequences of Definition 12.14 are
 recorded by the atom sets each step removes, not run as executions of UP and
 DOWN; the deg-2 sweep of Option 1(ii) enters
-`definition1214Option1Remaining` as an abstract parameter.  Proposition
-12.15(1)(a)-(c) and (2) involve particle-line selection, initial links and the
-counts `#{4}`, `#{33B}`, `#{44}`, which are stated here only as predicates over
-abstract data (`udProposition1215OneTree`, `udProposition1215OneLink`,
-`udOption1FourBound`, `udOption2FourBound`, `udOption2NoThirtyThreeBFortyFour`,
-`udOption2AtomIsThreeOrFour`).  No proof of any clause of Proposition 12.15 is
-claimed: the printed proofs rest on Definition 12.12, Propositions 12.9, 12.13,
-10.4 and Remark 10.6, which are not available here.
+`definition1214Option1Remaining` as an abstract parameter.  The count `#{4}`
+of Definition 8.11 and the initial-link matching of Definition 3.1 are outside
+this import closure, so they enter Proposition 12.15(1) and (2) as the
+parameters `fourCount` and `initialLink`, and the pieces of the Option 2
+cutting sequence enter `udOption2NoThirtyThreeBFortyFour` and
+`udOption2AtomIsThreeOrFour` as indexed families of atom sets.  Connected
+components of `M_U` and `M_D` (`bondComponentNumber`, `componentOfClass`,
+`SameDownComponent`) and the forest clauses (`IsForestIn`) are read with the
+bonds of `M` lying inside the set, not with the bonds surviving in `M_UD`; a
+state-relative component theory does not exist in this development, and
+Proposition 12.17 reads components the same way.  No proof of any clause of
+Proposition 12.15 is claimed: the printed proofs rest on Definition 12.12,
+Propositions 12.9, 12.13, 10.4 and Remark 10.6, which are not available here.
 -/
 
 set_option autoImplicit false
@@ -242,12 +269,14 @@ variable {M : RawIncidence}
 
 /-! ## Bonds joining two atom sets -/
 
-/-- The bond identities with one endpoint in `X` and the other in `W`.
+/-- The bond identities of the UNCUT molecule with one endpoint in `X` and the
+other in `W`.
 
-Definition 12.14 and Proposition 12.15(3b) count "bonds connecting" one atom
-set to another; the endpoints of a bond are the two atoms selected by the
-orientation certificate, so this is a set of bond identities and parallel bonds
-are counted separately. -/
+Definition 12.14 counts "bonds connecting" one atom set to another before any
+cutting has taken place; the endpoints of a bond are the two atoms selected by
+the orientation certificate, so this is a set of bond identities and parallel
+bonds are counted separately.  Every clause of Proposition 12.15 that speaks of
+the bonds of a CUT molecule uses `udIntactBondsBetween` instead. -/
 noncomputable def udBondsBetween (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed) (X W : Finset M.Atom) :
     Finset M.BondEdge := by
@@ -295,6 +324,58 @@ theorem ud_bondBetween_of_mem_udBondsBetween (M : RawIncidence)
   rcases he with ⟨hp, hc⟩ | ⟨hp, hc⟩
   · exact ⟨_, hp, _, hc, Or.inl hvia⟩
   · exact ⟨_, hc, _, hp, Or.inr hvia⟩
+
+/-! ## Bonds that survive a cut -/
+
+/-- The bonds joining `X` to `W` that are still bonds in the cut state
+`state`.
+
+Definition 8.3(2) destroys a bond exactly when some atom of its maximal
+ov-segment is cut away, so a bond of `M` is still a bond of the cut state
+`state` precisely when `M.SegmentIntact state` holds of it.  Every conclusion
+of Proposition 12.15 that counts "bonds connecting" two atom sets OF THE CUT
+MOLECULE is read with this set rather than with `udBondsBetween`, which reads
+the bonds of the uncut `M`. -/
+noncomputable def udIntactBondsBetween (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (state X W : Finset M.Atom) :
+    Finset M.BondEdge := by
+  classical
+  exact (M.udBondsBetween hbond X W).filter fun e => M.SegmentIntact state e.1
+
+/-- Membership in the set of surviving bonds joining two atom sets. -/
+theorem ud_mem_udIntactBondsBetween (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (state X W : Finset M.Atom)
+    (e : M.BondEdge) :
+    e ∈ M.udIntactBondsBetween hbond state X W ↔
+      ((hbond.parentAtom e ∈ X ∧ hbond.childAtom e ∈ W) ∨
+          (hbond.parentAtom e ∈ W ∧ hbond.childAtom e ∈ X)) ∧
+        M.SegmentIntact state e.1 := by
+  classical
+  rw [udIntactBondsBetween, Finset.mem_filter, M.ud_mem_udBondsBetween]
+
+/-- A surviving joining bond is in particular a joining bond. -/
+theorem ud_udIntactBondsBetween_subset (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (state X W : Finset M.Atom) :
+    M.udIntactBondsBetween hbond state X W ⊆ M.udBondsBetween hbond X W := by
+  classical
+  exact Finset.filter_subset _ _
+
+/-- "Connected by a surviving bond" is symmetric in the two atom sets. -/
+theorem ud_udIntactBondsBetween_comm (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (state X W : Finset M.Atom) :
+    M.udIntactBondsBetween hbond state X W =
+      M.udIntactBondsBetween hbond state W X := by
+  classical
+  rw [udIntactBondsBetween, udIntactBondsBetween, M.ud_udBondsBetween_comm]
+
+/-- A surviving joining bond really joins an atom of one set to an atom of the
+other. -/
+theorem ud_bondBetween_of_mem_udIntactBondsBetween (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {state X W : Finset M.Atom}
+    {e : M.BondEdge} (he : e ∈ M.udIntactBondsBetween hbond state X W) :
+    ∃ a ∈ X, ∃ b ∈ W, M.BondBetween e.1 a b :=
+  M.ud_bondBetween_of_mem_udBondsBetween hbond
+    (M.ud_udIntactBondsBetween_subset hbond state X W he)
 
 /-! ## Definition 12.14: the set `V` and the number `G` -/
 
@@ -507,7 +588,11 @@ noncomputable def definition1214Option2CutBelow (M : RawIncidence)
 bond connecting to `M~_{zetaU} u M~_{(zetaD:zetaU)}`, then cut it as fixed,
 otherwise cut it as free."
 
-This predicate selects the components cut as FIXED. -/
+This predicate selects the components cut as FIXED.  The bonds are those of
+the uncut molecule, which is correct here: Option 2(i) first cuts the whole of
+`M~_{zetaU} u M~_{(zetaD:zetaU)} u V` as free, so at the moment Option 2(ii)
+applies, every bond between a component of `V` and
+`M~_{zetaU} u M~_{(zetaD:zetaU)}` still lies inside one uncut piece. -/
 noncomputable def definition1214Option2CutAsFixed (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed) {data : LayerData M}
     (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
@@ -521,18 +606,22 @@ noncomputable def definition1214Option2CutAsFixed (M : RawIncidence)
 /-! ## Proposition 12.15(3): the sets `M_U` and `M_D` -/
 
 /-- The union of the components of `D` that are full in the state `state` and
-have exactly one bond connecting to `W`.
+have exactly one surviving bond connecting to `W`.
 
 This is the second half of Proposition 12.15(3)'s definition of `M_U`: "all the
 components in `M~_{zetaD}` that are full (after Option 1) and have exactly one
-bond connecting to `M~_{zetaU} u Y`". -/
+bond connecting to `M~_{zetaU} u Y`".  The parenthesis "(after Option 1)"
+governs the whole clause, so both the degrees and the bond count are read in
+the cut state `state`: the bonds counted are those of `state`, i.e. the ones
+whose maximal ov-segment is still intact there. -/
 noncomputable def udFullOneBondPart (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed) (D W state : Finset M.Atom) :
     Finset M.Atom := by
   classical
   exact D.filter fun a => ∃ ha : a ∈ D,
     (∀ b ∈ M.componentOfAtomIn D ⟨a, ha⟩, M.degreeIn state b = 4) ∧
-      (M.udBondsBetween hbond (M.componentOfAtomIn D ⟨a, ha⟩) W).card = 1
+      (M.udIntactBondsBetween hbond state
+        (M.componentOfAtomIn D ⟨a, ha⟩) W).card = 1
 
 /-- The full one-bond components are part of the set they are taken from. -/
 theorem ud_udFullOneBondPart_subset (M : RawIncidence)
@@ -549,7 +638,9 @@ theorem ud_udFullOneBondPart_subset (M : RawIncidence)
 
 `remaining` is the molecule `M_UD` left by Option 1, so the first two summands
 are read inside it, and the full components are components of the surviving
-part of `M~_{zetaD}`, fullness being measured in the state `M_UD`. -/
+part of `M~_{zetaD}`.  Both halves of "(after Option 1)" are measured in the
+state `M_UD`: fullness is degree 4 there, and the single bond connecting the
+component to `M~_{zetaU} u Y` is counted among the bonds surviving there. -/
 noncomputable def udUpSet (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed) {data : LayerData M}
     (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
@@ -716,10 +807,23 @@ theorem not_mem_up_of_mem_down (U : M.UDMolecule hbond) {a : M.Atom}
 /-! ### Proposition 12.15(3c): UD connections -/
 
 /-- **Proposition 12.15(3c).**  "the set of UD connections ... the set of bonds
-connecting an atom in `M_U` and an atom in `M_D`." -/
+connecting an atom in `M_U` and an atom in `M_D`."
+
+The bonds meant are the bonds of `M_UD`, not of the uncut `M`: a bond of `M`
+survives the cutting sequence of Definition 12.14, Option 1 exactly when its
+maximal ov-segment is intact in the surviving atom set `M_UD = M_U u M_D`
+(Definition 8.3(2)), so `M.SegmentIntact U.carrier` is part of the
+definition. -/
 def IsConnection (U : M.UDMolecule hbond) (e : M.BondEdge) : Prop :=
-  (hbond.parentAtom e ∈ U.up ∧ hbond.childAtom e ∈ U.down) ∨
-    (hbond.parentAtom e ∈ U.down ∧ hbond.childAtom e ∈ U.up)
+  M.SegmentIntact U.carrier e.1 ∧
+    ((hbond.parentAtom e ∈ U.up ∧ hbond.childAtom e ∈ U.down) ∨
+      (hbond.parentAtom e ∈ U.down ∧ hbond.childAtom e ∈ U.up))
+
+/-- A UD connection is a bond of the cut state `M_UD`. -/
+theorem ud_isConnection_segmentIntact {U : M.UDMolecule hbond}
+    {e : M.BondEdge} (he : U.IsConnection e) :
+    M.SegmentIntact U.carrier e.1 :=
+  he.1
 
 /-- A UD connection is oriented downwards: its parent endpoint lies in `M_U`
 and its child endpoint lies in `M_D`.  This is the clause "No atom in `M_D` is
@@ -727,7 +831,7 @@ a parent of any atom in `M_U`" of Proposition 12.15(3a) in force. -/
 theorem ud_isConnection_orientation {U : M.UDMolecule hbond} {e : M.BondEdge}
     (he : U.IsConnection e) :
     hbond.parentAtom e ∈ U.up ∧ hbond.childAtom e ∈ U.down := by
-  rcases he with h | h
+  rcases he.2 with h | h
   · exact h
   · exact absurd ⟨e.1, hbond.parentVia_endpoints e⟩
       (U.downNotParentOfUp _ h.1 _ h.2)
@@ -754,13 +858,42 @@ theorem ud_mem_udConnections (U : M.UDMolecule hbond) (e : M.BondEdge) :
   classical
   simp [udConnections]
 
-/-- The bonds joining `M_U` to `M_D` are exactly the UD connections. -/
-theorem ud_udConnections_eq_udBondsBetween (U : M.UDMolecule hbond) :
+/-- The surviving bonds joining `M_U` to `M_D` are exactly the UD
+connections. -/
+theorem ud_udConnections_eq_udIntactBondsBetween (U : M.UDMolecule hbond) :
+    U.udConnections = M.udIntactBondsBetween hbond U.carrier U.up U.down := by
+  classical
+  ext e
+  rw [U.ud_mem_udConnections, M.ud_mem_udIntactBondsBetween]
+  exact ⟨fun h => ⟨h.2, h.1⟩, fun h => ⟨h.2, h.1⟩⟩
+
+/-- Every UD connection is a bond of the uncut molecule joining `M_U` to
+`M_D`; the converse fails, because a bond of `M` between the two sets may have
+been broken by the cutting. -/
+theorem ud_udConnections_subset_udBondsBetween (U : M.UDMolecule hbond) :
+    U.udConnections ⊆ M.udBondsBetween hbond U.up U.down := by
+  classical
+  rw [U.ud_udConnections_eq_udIntactBondsBetween]
+  exact M.ud_udIntactBondsBetween_subset hbond U.carrier U.up U.down
+
+/-- If the cutting of Definition 12.14, Option 1 broke no bond of `M` joining
+`M_U` to `M_D`, then the UD connections are exactly those bonds.
+
+The hypothesis is not automatic: a bond between two surviving atoms is lost
+when some other atom of its maximal ov-segment is cut away, so in general only
+the inclusion `ud_udConnections_subset_udBondsBetween` holds. -/
+theorem ud_udConnections_eq_udBondsBetween (U : M.UDMolecule hbond)
+    (hint : ∀ e ∈ M.udBondsBetween hbond U.up U.down,
+      M.SegmentIntact U.carrier e.1) :
     U.udConnections = M.udBondsBetween hbond U.up U.down := by
   classical
   ext e
   rw [U.ud_mem_udConnections, M.ud_mem_udBondsBetween]
-  rfl
+  constructor
+  · intro h
+    exact h.2
+  · intro h
+    exact ⟨hint e ((M.ud_mem_udBondsBetween hbond U.up U.down e).mpr h), h⟩
 
 /-- **Proposition 12.15(3c).**  "the `M_D` endpoints of them belong to the same
 connected component of `M_D`", stated for two atoms of `M_D`. -/
@@ -852,8 +985,10 @@ has at `>= 2` bonds connecting to `M_U`, or has one bond connecting to `M_U`
 and one deg 3 atom." -/
 def DownComponentAlternative (U : M.UDMolecule hbond) : Prop :=
   ∀ c : M.BondComponent U.down,
-    2 ≤ (M.udBondsBetween hbond (M.componentOfClass U.down c) U.up).card ∨
-      ((M.udBondsBetween hbond (M.componentOfClass U.down c) U.up).card = 1 ∧
+    2 ≤ (M.udIntactBondsBetween hbond U.carrier
+        (M.componentOfClass U.down c) U.up).card ∨
+      ((M.udIntactBondsBetween hbond U.carrier
+          (M.componentOfClass U.down c) U.up).card = 1 ∧
         ∃ n ∈ M.componentOfClass U.down c, M.degreeIn U.carrier n = 3)
 
 /-- **Proposition 12.15(3c).**  "there exist at least `(rho'''/4)` many UD
@@ -873,19 +1008,31 @@ def Proposition1215Three (U : M.UDMolecule hbond) (G : ℕ) (c5 rhoThird : ℝ) 
 
 /-! ### What the definitions alone prove -/
 
-/-- A bond joining a component of `M_D` to `M_U` is a UD connection whose `M_D`
-endpoint lies in that component. -/
+/-- A bond joining a component of `M_D` to `M_U` that survives the cutting is a
+UD connection whose `M_D` endpoint lies in that component. -/
 theorem ud_connection_of_mem_udBondsBetween {U : M.UDMolecule hbond}
     {c : M.BondComponent U.down} {e : M.BondEdge}
-    (he : e ∈ M.udBondsBetween hbond (M.componentOfClass U.down c) U.up) :
+    (he : e ∈ M.udBondsBetween hbond (M.componentOfClass U.down c) U.up)
+    (hintact : M.SegmentIntact U.carrier e.1) :
     U.IsConnection e ∧
       hbond.childAtom e ∈ M.componentOfClass U.down c := by
   rw [M.ud_mem_udBondsBetween] at he
   have hsub := M.componentOfClass_subset U.down c
   rcases he with ⟨hp, hc⟩ | ⟨hp, hc⟩
-  · have hconn : U.IsConnection e := Or.inr ⟨hsub hp, hc⟩
+  · have hconn : U.IsConnection e := ⟨hintact, Or.inr ⟨hsub hp, hc⟩⟩
     exact absurd (hsub hp) (U.not_mem_down_of_mem_up (ud_upEnd_mem hconn))
-  · exact ⟨Or.inl ⟨hp, hsub hc⟩, hc⟩
+  · exact ⟨⟨hintact, Or.inl ⟨hp, hsub hc⟩⟩, hc⟩
+
+/-- The same, read off membership in the set of surviving joining bonds. -/
+theorem ud_connection_of_mem_udIntactBondsBetween {U : M.UDMolecule hbond}
+    {c : M.BondComponent U.down} {e : M.BondEdge}
+    (he : e ∈ M.udIntactBondsBetween hbond U.carrier
+      (M.componentOfClass U.down c) U.up) :
+    U.IsConnection e ∧
+      hbond.childAtom e ∈ M.componentOfClass U.down c := by
+  rw [M.ud_mem_udIntactBondsBetween] at he
+  exact ud_connection_of_mem_udBondsBetween
+    ((M.ud_mem_udBondsBetween hbond _ _ e).mpr he.1) he.2
 
 /-- Under the alternative of Proposition 12.15(3b), every component of `M_D`
 carries at least one UD connection. -/
@@ -895,13 +1042,13 @@ theorem ud_exists_connection_of_downComponentAlternative
     ∃ e : M.BondEdge, U.IsConnection e ∧
       hbond.childAtom e ∈ M.componentOfClass U.down c := by
   classical
-  have hpos :
-      0 < (M.udBondsBetween hbond (M.componentOfClass U.down c) U.up).card := by
+  have hpos : 0 < (M.udIntactBondsBetween hbond U.carrier
+      (M.componentOfClass U.down c) U.up).card := by
     rcases halt c with h | h
     · omega
     · omega
   obtain ⟨e, he⟩ := Finset.card_pos.mp hpos
-  exact ⟨e, ud_connection_of_mem_udBondsBetween he⟩
+  exact ⟨e, ud_connection_of_mem_udIntactBondsBetween he⟩
 
 /-- **The alternative of Proposition 12.15(3b) implies the goodness property of
 Proposition 12.15(3c).**
@@ -924,12 +1071,11 @@ theorem ud_isGoodConnection_of_downComponentAlternative
     rw [M.mem_componentOfClass]
     exact ⟨hd, rfl⟩
   rcases halt c with hcard | ⟨_, n, hn, hdeg⟩
-  · have hone :
-        1 < (M.udBondsBetween hbond (M.componentOfClass U.down c) U.up).card :=
-      by omega
+  · have hone : 1 < (M.udIntactBondsBetween hbond U.carrier
+        (M.componentOfClass U.down c) U.up).card := by omega
     obtain ⟨e₁, he₁, e₂, he₂, hne⟩ := Finset.one_lt_card.mp hone
-    obtain ⟨hconn₁, hin₁⟩ := ud_connection_of_mem_udBondsBetween he₁
-    obtain ⟨hconn₂, hin₂⟩ := ud_connection_of_mem_udBondsBetween he₂
+    obtain ⟨hconn₁, hin₁⟩ := ud_connection_of_mem_udIntactBondsBetween he₁
+    obtain ⟨hconn₂, hin₂⟩ := ud_connection_of_mem_udIntactBondsBetween he₂
     by_cases hEq : e₁ = e
     · exact Or.inl ⟨e₂, fun h => hne (hEq.trans h.symm), hconn₂,
         U.ud_sameDownComponent_of_mem_componentOfClass hmem hin₂⟩
@@ -1042,15 +1188,18 @@ def udOption2FourBound (fourCount c5 rhoThird : ℝ) (G : ℕ) : Prop :=
 
 `Y` is the set of Proposition 12.13, `upperLayer` is `M~_{zetaU}`, `T` is
 `T(p)` and `p` is the chosen particle line.  "is a tree" is the forest property
-of the connected set `T`. -/
+of the connected set `T`.  The clause holds "after Option 1", so the one bond
+connecting `T(p)` to `M~_{zetaU}` is counted among the bonds that survive in
+the cut state `state`. -/
 def udProposition1215OneTree (M : RawIncidence)
-    (hbond : M.BondOrientationWellFormed) (Y upperLayer T : Finset M.Atom)
-    (p : M.Line) : Prop :=
+    (hbond : M.BondOrientationWellFormed)
+    (state Y upperLayer T : Finset M.Atom) (p : M.Line) : Prop :=
   T = ∅ ∨
     ((∃ c : M.BondComponent Y, T = M.componentOfClass Y c) ∧
       M.IsForestIn hbond T ∧
-      (M.udBondsBetween hbond T upperLayer).card = 1 ∧
-      ∀ e ∈ M.udBondsBetween hbond T upperLayer, M.lineOfEdge e.1 = p)
+      (M.udIntactBondsBetween hbond state T upperLayer).card = 1 ∧
+      ∀ e ∈ M.udIntactBondsBetween hbond state T upperLayer,
+        M.lineOfEdge e.1 = p)
 
 /-- **Proposition 12.15(1)(c)**, printed page 146, verbatim:
 
@@ -1073,11 +1222,103 @@ def udProposition1215OneLink (M : RawIncidence)
     (e' ∈ endSet ∨
       ∃ q : M.Port, M.portEdge q = e' ∧ M.portAtom q ∈ alreadyCut)
 
+/-- **Proposition 12.15(1)(c)**, the location of an end, printed page 146:
+
+> "there exist `e in E0` at an atom in `T(p)` or along `p`".
+
+`Tp` is `T(p)` and `p` the chosen particle line; "at an atom in `T(p)`" means
+that `e` has a port whose atom lies in `T(p)`, and "along `p`" means that `e`
+is an edge of the particle line `p`. -/
+def udProposition1215EndAt (M : RawIncidence) (Tp : Finset M.Atom)
+    (p : M.Line) (e : M.Edge) : Prop :=
+  (∃ q : M.Port, M.portEdge q = e ∧ M.portAtom q ∈ Tp) ∨ M.lineOfEdge e = p
+
+/-- **Proposition 12.15(1)(c)**, the set `E0`, printed page 146, verbatim:
+
+> "consider the set `E0` of all bottom free ends `e` at atoms in `T(p)` (or
+> along `p` if `T(p) = empty`) for all the chosen `p`".
+
+`state` is the molecule left by Option 1, in which the form carried by a port
+is read (Definition 8.3(2b)); `chosen` is the set of chosen particle lines and
+`T` the assignment `p |-> T(p)`.  A bottom free end is an edge carrying a free
+nonempty end on a bottom port in the state `state`. -/
+noncomputable def udProposition1215ZeroEnds (M : RawIncidence)
+    (state : Finset M.Atom) (chosen : Finset M.Line)
+    (T : M.Line → Finset M.Atom) : Finset M.Edge := by
+  classical
+  exact Finset.univ.filter fun e => ∃ p ∈ chosen, ∃ q : M.Port,
+    M.portEdge q = e ∧ M.portSide q = .bottom ∧
+      M.portForm state q = .nonemptyEnd .free ∧
+      (M.portAtom q ∈ T p ∨ (T p = ∅ ∧ M.lineOfEdge e = p))
+
+/-- Membership in the set `E0` of Proposition 12.15(1)(c). -/
+theorem ud_mem_udProposition1215ZeroEnds (M : RawIncidence)
+    (state : Finset M.Atom) (chosen : Finset M.Line)
+    (T : M.Line → Finset M.Atom) (e : M.Edge) :
+    e ∈ M.udProposition1215ZeroEnds state chosen T ↔
+      ∃ p ∈ chosen, ∃ q : M.Port,
+        M.portEdge q = e ∧ M.portSide q = .bottom ∧
+          M.portForm state q = .nonemptyEnd .free ∧
+          (M.portAtom q ∈ T p ∨ (T p = ∅ ∧ M.lineOfEdge e = p)) := by
+  classical
+  simp [udProposition1215ZeroEnds]
+
+/-- **Proposition 12.15(1), the two counting clauses**, printed page 146,
+verbatim:
+
+> "after Option 1, we can choose at least `(rho'''/2)` particle lines `p in S`
+> such that (a) ... (b) ... (c) consider the set `E0` ... then for at least
+> `rho'''/4` chosen particle lines `p`, there exist `e in E0` at an atom in
+> `T(p)` or along `p`, such that an initial link exists between `e` and `e'`,
+> where `e' != e` either belongs to `E0` or has an atom in some component
+> already cut in Option 1."
+
+`S` is the set of particle lines of Definition 12.12(3), `state` the molecule
+left by Option 1 when `zetaD` is absent, `Y` the set of Proposition 12.13,
+`upperLayer` the thin layer `M~_{zetaU}`, and `alreadyCut` the atoms of the
+components already cut in Option 1.  The assignment `p |-> T(p)`, whose
+existence is clause (1)(a), is quantified existentially.  Both printed
+fractions are recorded: `rho'''/2` bounds the chosen particle lines, and
+`rho'''/4` the sub-collection of chosen lines that carry the initial link of
+(1)(c).  The initial-link matching of Definition 3.1 is not available in this
+import closure, so it enters as the parameter `initialLink`. -/
+def udProposition1215OneCount (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed)
+    (initialLink : M.Edge → M.Edge → Prop) (S : Finset M.Line)
+    (state Y upperLayer alreadyCut : Finset M.Atom) (rhoThird : ℝ) : Prop :=
+  ∃ chosen : Finset M.Line, chosen ⊆ S ∧
+    rhoThird / 2 ≤ (chosen.card : ℝ) ∧
+    ∃ T : M.Line → Finset M.Atom,
+      (∀ p ∈ chosen,
+        M.udProposition1215OneTree hbond state Y upperLayer (T p) p) ∧
+      ∃ linked : Finset M.Line, linked ⊆ chosen ∧
+        rhoThird / 4 ≤ (linked.card : ℝ) ∧
+        ∀ p ∈ linked, ∃ e : M.Edge, M.udProposition1215EndAt (T p) p e ∧
+          M.udProposition1215OneLink initialLink
+            (M.udProposition1215ZeroEnds state chosen T) alreadyCut e
+
+/-- The chosen particle lines of Proposition 12.15(1) that carry the initial
+link of (1)(c) are among the chosen particle lines themselves, so the two
+printed counts are counts of nested sets of particle lines. -/
+theorem ud_udProposition1215OneCount_linked_subset (M : RawIncidence)
+    {hbond : M.BondOrientationWellFormed}
+    {initialLink : M.Edge → M.Edge → Prop} {S : Finset M.Line}
+    {state Y upperLayer alreadyCut : Finset M.Atom} {rhoThird : ℝ}
+    (h : M.udProposition1215OneCount hbond initialLink S state Y upperLayer
+      alreadyCut rhoThird) :
+    ∃ chosen linked : Finset M.Line, linked ⊆ chosen ∧ chosen ⊆ S ∧
+      rhoThird / 2 ≤ (chosen.card : ℝ) ∧
+      rhoThird / 4 ≤ (linked.card : ℝ) := by
+  obtain ⟨chosen, hS, hhalf, _, _, linked, hsub, hquarter, _⟩ := h
+  exact ⟨chosen, linked, hsub, hS, hhalf, hquarter⟩
+
 /-- **Proposition 12.15(2), first sentence.**  "after Option 2, `M` is cut into
 elementary molecules with `#{33B} = #{44} = 0`."
 
 The pieces of the cutting sequence are indexed by `ι`, `state i` being the
-surviving atom set when the piece `piece i` is cut off. -/
+surviving atom set when the piece `piece i` is cut off.  Only the two vanishing
+counts are asserted; that the sequence exhausts `M` into elementary molecules
+is a property of the indexed family, not stated here. -/
 def udOption2NoThirtyThreeBFortyFour (M : RawIncidence) {ι : Type}
     (state piece : ι → Finset M.Atom) : Prop :=
   ∀ i : ι, ¬ M.PieceIsThirtyThreeB (state i) (piece i) ∧
