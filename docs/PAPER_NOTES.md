@@ -1284,3 +1284,36 @@ Supported prescribed-flow composition, both convergence certificates,
 global input/measure decomposition and weighted source-class multiplicity
 remain separate obligations. No termwise claim is inferred from (5.88).
 This cycle changes no paper definition, rate, normalization or target.
+
+## C294: source-only convergence under actual trajectory conjugacy
+
+Definitions 3.8 and 3.22--3.23, printed pages 28--34, distinguish actual
+reduction support, noninjective preimage sums and nonroot integrals.
+The new bridge preserves these layers. Full reduction certificates
+transport both ways, deriving the indicator identity, not assuming it.
+Actual layer bounds retain the same associated duration and every raw
+preimage; source INPUT-SPECIFIC convergence transfers by its genuine
+fiber equivalence. No universal raw summability is manufactured.
+
+For two specified all-point/all-time conjugate flows, literal supported
+unsigned operators agree before the actual overlap parity gives signed
+agreement. A single target convergence record is then constructed from
+the source's two summabilities and two separate nonroot L1 certificates.
+Actual stored flow charts, root/nonroot assembly and product Lebesgue
+measure preservation identify each slice. The exact epsilon factor and
+change of variables give signed and unsigned integrals independently.
+
+The literal-Q consumer uses the previously proved function equality
+with identical fA, tau, epsilon and inverse-link boundary transport.
+It carries target convergence and both actual integral statements to
+the printed inputs. Unsigned remains unsignedTransport(|Q|), not an
+absolute value applied to the signed answer. No fallback signed sum or
+Bochner integral is justified solely by an aggregate identity.
+
+The explicit trajectory conjugacy and source convergence remain real
+inputs. Constructing modified-dynamics certificates under compatible
+gates and identifying independently selected flows requires further
+prescription/uniqueness work. AE uniqueness at some other gate/domain
+is not all-point prescribed-flow uniqueness. Relabeling does not prove
+the separate supported shear/lifespan composition (5.92)--(5.94).
+No weighted (5.88), quotient descent, rate or paper target is changed.

@@ -36200,3 +36200,171 @@ c6ccc4dc88b3ab1d8e18908a6fb150fc126e3e79b765a8c001a12294683696dc.
 Independent staged-13-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. No push.
+
+## CYCLE 294: source-only convergence and actual associated-integral covariance
+
+Date: 2026-09-13 PDT / UTC. Previous verified checkpoint: C293 at
+63d0eaef866fb48318010ee90daa49a93d36f3de. This 13:11 UTC heartbeat
+resumed from a clean tracked index/worktree. C433/C434 had been assigned
+after C293 and were already frozen in ignored scratch; no shared build
+was active. C435/C436 were proved during that run, not during idle gaps.
+The 13:40 UTC heartbeat resumed the same frozen production scope after
+a user-requested status check; all four production strict sessions had
+already exited zero and been reaped. Shared gates/checkpoint follow here.
+The existing ten-minute heartbeat is unchanged; a later pause overrides.
+The durable goal remains usageLimited; no duplicate/reset/purchase/push.
+
+Locked source: complete printed pages 28--34 of arXiv:2408.07818v3
+reread; page 33 visually checked. These cover Definition 3.8, modified
+and prescribed dynamics, (3.4), and Definitions 3.22--3.23/(3.8)--(3.13).
+The same source definitions, local time convention, real fiber sums,
+root/nonroot carriers, product Lebesgue volume, epsilon scaling and
+signed-versus-unsigned distinction are retained.
+PDF SHA-256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No paper definition or existing target statement is changed.
+
+Frozen scope: four modules C433/C434/C435/C436, 516 lines, 27381 bytes,
+ten production imports, ten public declarations (nine theorems and one
+equivalence definition), three private theorems. Private helpers are
+excluded from both public registries. C433/C434 are byte-identical
+promotions. C435 changes only two imports (+16 bytes); C436 one (+8).
+C435 scratch SHA-256:
+1cfcaef739fd31278f4dc71a77db013b9df39c86d9c0d5fe7ae41950da2e866c.
+C436 scratch SHA-256:
+eb123a7d2f6a879a246ca7fd88d928fce3dfc805fc0823478ded9f765e32523e.
+
+Production SHA-256:
+Boltzmann/Molecule/AssociatedSupportNaturality.lean
+581f103aadc3f328bb6e1efc11d7e76980318c5f2321b1010f209b02d5d3b5c4
+Boltzmann/Molecule/AssociatedFlowFiberNaturality.lean
+150d30ff5a8b0c3a7b5d59e3fe9d449fe8dee8b46530b29ebd021130f7486ba3
+Boltzmann/Molecule/AssociatedOperatorNaturality.lean
+20f0787dd42e3e98450b747113442b925b4721d047a675bfa317b45923dc9f18
+Boltzmann/Molecule/AssociatedIntegralConvergenceNaturality.lean
+3e385de2c7f458589b003d9b8c1038c1a33a057b0f92d8b6812c3db01bd4dd0e
+
+Exact new public declarations, in registration order:
+- `Boltzmann.Molecule.MoleculeDataIso.nonempty_associatedTopologicalReduction_iff`
+- `Boltzmann.Molecule.MoleculeDataIso.moleculeReductionIndicator_comp_configurationEquiv`
+- `Boltzmann.Molecule.MoleculeDataIso.associatedFlowPreimageEquiv`
+- `Boltzmann.Molecule.MoleculeDataIso.modifiedFlowFiberSummable_comp_configurationEquiv`
+- `Boltzmann.Molecule.MoleculeDataIso.modifiedFlowOperator_comp_configurationEquiv`
+- `Boltzmann.Molecule.MoleculeDataIso.associatedTransportSummable_comp_configurationEquiv`
+- `Boltzmann.Molecule.MoleculeDataIso.absoluteAssociatedTransportOperator_comp_configurationEquiv`
+- `Boltzmann.Molecule.MoleculeDataIso.associatedTransportOperator_comp_configurationEquiv`
+- `Boltzmann.Molecule.MoleculeDataIso.exists_associatedIntegralConvergence_and_integrals_eq`
+- `Boltzmann.Molecule.MoleculeDataIso.exists_associatedMoleculeIntegralConvergence_and_integrals_eq`
+
+What is proved:
+- C433 derives the Nonempty iff for FULL associated topological-reduction
+  certificates through actual isoTransport in both directions. Each
+  witness supplies well-formedness; the actual iso transports it, so
+  no separate well-formedness premise remains. Maximal pieces, all
+  collision/overlap/event/incidence/order/particle and layer-window
+  clauses are retained. Genuine all-input/all-time trajectory conjugacy
+  for TWO specified flows then gives their actual reduction-indicator
+  equality, not an assumed support identity.
+- C434 preserves the genuine associated duration using actual equal
+  layer bounds. It reuses the existing generic point-map fiber
+  equivalence to identify each target ModifiedFlowPreimage with the
+  actual source fiber at the transported output. ONLY the source input's
+  summability is needed; target summability is derived before comparing
+  real raw-flow operators. No universal rawSummable, finite-fiber or
+  one-layer realization is manufactured.
+- C435 evaluates the actual trajectory conjugacy to derive terminal
+  flow-map covariance. C433 gives the literal target indicator-times-
+  input as the source supported input composed with the configuration
+  equivalence. C434 therefore transfers its input-specific summability.
+  Actual unsigned associated operators agree; signed agreement then
+  uses the already-proved overlap-atom parity identity. The unsigned
+  operator is not identified with abs of the signed output.
+- C436 derives BOTH target flow summabilities and BOTH individual
+  nonroot Bochner L1 fields from source AssociatedIntegralConvergence.
+  Actual compatible STORED FLOW charts give exact assembled root slices.
+  The genuine nonroot product-volume equivalence transfers strong
+  measurability and finite integral norm, separately for signed and
+  unsigned slices. ONE targetConvergence is constructed before EVERY
+  target root configuration. Exact nonroot change of variables and
+  preserved epsilon prefactor then give both actual integral equalities.
+  Its literal consumer derives the entire Q function equality using
+  C430, with the SAME tau, epsilon and fA and boundary transported by
+  the inverse link equivalence. This transports the full convergence
+  package and both literal associatedMoleculeIntegral conclusions;
+  target lowest-layer positivity is derived from the source proof.
+
+Current exact boundary:
+This is a genuine conditional implication removing target convergence
+and desired support/operator/integral-equality premises. The inputs that
+remain are the TWO specified flows, actual all-point/all-time trajectory
+conjugacy, compatible stored charts and source-only convergence.
+Neither source convergence nor trajectory conjugacy/existence/uniqueness
+is constructed here. The bare generic input result is not a statement
+that arbitrary unrelated inputs have equal weights.
+
+C437 is a separate complete read-only route audit, not a Lean result.
+Its planned C435/C436 descriptions are superseded by this proved cycle.
+The next exact dependency is actual modified-dynamics certificate
+transport through compatible governing properties, including its
+POINTWISE free-flight field, and selected-flow identification using
+the existing uniqueness predicate at the SAME target gate/input.
+Current prescribed-flow contexts do not supply all-point uniqueness;
+original-flow regular-domain or Alexander E/T AE uniqueness cannot
+silently replace it. Chosen transported oracles/gates are not the
+independently selected target. Layer choices and all-O-deletion chain
+coherence remain separate prescription dependencies.
+
+All-point reindexing is not supported lifespan/shear composition
+(5.92)--(5.94), global (5.90)--(5.91), or weighted (5.88). An AE trajectory
+statement alone does not identify every raw pointwise flow fiber.
+Fixed marks, real source carriers and weighted quotient/multiplicity
+bookkeeping remain intact. No termwise fact is inferred from an aggregate
+identity. Physical Proposition-3.25 data, Propositions 7.2 and 6.1--6.3,
+rates and Theorem 1 remain open. General solution/gradient equivalence,
+arbitrary-time-weight (A.5), external-flow existence and C292's explicit
+literal-cover/all-dimensional boundary are unchanged.
+
+Locked PDF and all three protected Fable source hashes are unchanged.
+The current ignored external Fable handoff remains at
+c6341bfed87606de84632d493a27fd615750884464abc02d03dc6ed05e4286d8.
+Root owns shared integration/builds/registries/English ledgers/Git.
+Workers own only their unique ignored sources, objects and receipts.
+
+Verification:
+All four frozen scratch sources passed strict default compilation with
+--trust=0 -DwarningAsError=true -DautoImplicit=false: C433 58553,
+C434 18363, C435 19777 and C436 21129 exited zero and were reaped,
+with empty logs. C433/C434 proof runs began before this heartbeat.
+C433's first attempt 11494 failed on a dependent indicator rewrite;
+a predicate-level iff fixed it, and unnecessary external well-formedness
+premises were removed using actual witness fields. C434's first attempt
+25077 omitted the intended section conjugacy binder; include hflow
+made it explicit. C436's first attempt 90930 could not infer the source
+integrand in two final rewrites; an explicit lambda and congrArg of the
+same epsilon factor fixed them. All three failures were reaped; no
+statement was weakened or resource/trust setting changed. C435 passed
+its FIRST strict attempt.
+Fresh all-public audits 32744, 18093, 4421 and 54360 exited zero and
+were reaped; all ten public exports use only propext, Classical.choice
+and Quot.sound. Root and independent FULL final-source/consumed-API/
+paper/verification reviews passed for all four frozen modules.
+All four production sources passed fresh strict default checks emitting
+their own exact production objects: 97312, 63026, 17987 and 95981
+exited zero and were reaped, with empty logs. Only the three documented
+dependency-import substitutions occurred during promotion.
+Full stable-index scripts/verify.sh passed all ten local checks:
+10014 build jobs, 1358 umbrella modules, 1359 trust-scanned Lean files,
+2860 internal import edges, 8829 public axiom-audited declarations and
+10982 blueprint declarations. English checks passed for 18 documentation
+files, and links for 122 files with 11 local links. The absent Examples
+target was explicitly skipped, not claimed compiled.
+Full verification session 60542 and separate AFTER-build strict umbrella
+session 7534 exited zero and were reaped. The umbrella used trust zero,
+warnings as errors, autoImplicit false and default resource limits;
+its log is empty. The full verification log ends with
+All local verification checks passed.
+Full verification log SHA-256:
+a16ea79fd83fdb8d9644ca144711a89ad3bf37327dbb06799d608f69069746fc.
+Independent staged-13-blob preflight passed. Only these four Verification
+suffixes are updated after gates; final saved-blob QA is required before
+the local checkpoint. No push.
