@@ -6,37 +6,43 @@ in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
 ## Current operational frontier (2026-09-13)
-Current integration is C292, following verified C291 at 9021e69. The
+Current integration is C293, following verified C292 at bad4d3b. The
 existing ten-minute heartbeat remains unchanged; later pause overrides.
 The durable goal is usageLimited; report actual work only, not idle gaps.
 No duplicate automation, purchase, reset or push.
 
-The repaired classical target is now EXACTLY equivalent, under explicit
-LatticeBallsCover d, to its SAME quantitative estimate restricted to
-genuinely everywhere-spatially-differentiable q with one finite uniform
-joint density/true-gradient Bol bound at ORIGINAL beta. Those extra
-test-class properties are derived from the original assumptions by C421;
-they are not new requirements on the original f.
+The actual complete equation-(3.13) input Q and literal |Q| now have
+proved covariance under complete molecule-data isomorphisms and explicit
+compatible normalized charts. The proof uses genuine linked-end distance
+transport, full link/line carrier bijections and both exact line times.
+The SAME tau, epsilon and fA are retained. Boundary choices at distance
+epsilon are transported by the actual inverse link equivalence, not
+identified for arbitrary admissible witnesses.
 
-Actual measurable Fubini gives phase-AE q=f from EVERY-v spatial-AE
-equality. The original ESS Maxwellian cap transfers at weight 2*beta,
-and the actual finite-particle product/error/guarded bound is unchanged.
-The SAME epsilon threshold is selected before f0/f/epsilon/R/s/t; ONE
-q is selected before epsilon/R/s/t. The original initial law, hard-sphere
-evolution, nonoverlap indicator, particle cap, time and rate are retained.
+A concrete consumer applies this to the existing ACTUAL marked-cut
+restored-data iso. It derives positive lowest layer, well-formedness
+and canonical-chart compatibility without new structural, weight or
+physical-label-kernel assumptions. Fixed-end marks remain present.
+This proves finite-input recovery, not ordinary unmarked-cut recovery,
+flow/support/integral covariance, (5.91), quotient descent or (5.88).
 
-No pointwise exceptional equality or ordinary-norm AE transport occurs.
-The literal cover remains explicit (iff d<=4), unlike the all-d>=2 target.
-The restricted quantitative estimate is STILL UNPROVED. Physical matching
-contexts, weighted (5.88), Proposition 3.25 and the main estimates/rates
-remain the next substantive dependencies, not more representative wrappers.
-General solution/gradient equivalence, arbitrary-time-weight (A.5),
-external-flow existence and Theorem 1 also remain open.
+The next exact dependency is real flow/support/fiber covariance and
+analytic convergence, then weighted source-class/multiplicity transport.
+Existing nonroot measure/epsilon reindexing is already proved. C427's
+Q recommendation is implemented; separate C432 audits the next route.
+No further Q or regular-representative wrapper should replace these
+remaining physical dependencies.
 
-Root owns four-module C292 integration, shared verification and Git.
-C427 is a separate ignored read-only next-dependency audit. The C292
-ledger below records actual verification; pending gates are not complete.
-Fable sources/current external handoff are protected. No push.
+C292's exact regular-representative target reduction remains available,
+with explicit literal cover (iff d<=4), unchanged original inputs and
+the SAME uniform epsilon threshold. Its quantitative estimate, physical
+contexts, Propositions 3.25, 7.2, 6.1--6.3 and Theorem 1 remain open.
+General solution/gradient equivalence, arbitrary-time-weight (A.5)
+and external-flow existence remain visible obligations.
+
+Root owns four-module C293 integration, shared verification and Git.
+The cycle ledger below records actual evidence; pending gates are not
+complete. Fable sources/current external handoff are protected. No push.
 
 ### Historical operational snapshots (superseded by the current frontier)
 
@@ -13496,6 +13502,147 @@ warnings as errors, autoImplicit false and default resource limits; its
 log is empty. The full log ends with All local verification checks passed.
 Full verification log SHA-256:
 e3dde4128524cacf6c0d95b8f704381a982c5676e5898e1d322bd57f5a14fa30.
+Independent staged-13-blob preflight passed. Only these four Verification
+suffixes are updated after gates; final saved-blob QA is required before
+the local checkpoint. No push.
+
+## CYCLE 293: exact input covariance and actual marked-cut recovery
+
+Date: 2026-09-13 PDT / UTC. Previous verified checkpoint: C292 at
+bad4d3b2518985fb81157aff354f7fcef6710210. Proof work began in the
+12:12 UTC heartbeat; this 12:37 UTC run resumed the same four-module
+integration, with two known untracked production files and no other
+tracked edits. The existing ten-minute heartbeat is unchanged; a later
+pause overrides. The durable goal remains usageLimited. Only executed
+work is reported, not idle gaps; no duplicate automation/reset/purchase.
+
+Locked source: complete printed pages 25--27, 32--34, 57--59 and 67--68
+of arXiv:2408.07818v3 reread; pages 33 and 58 visually checked.
+These cover Definitions 3.1--3.3, 3.22--3.23, equations (3.9)--(3.13),
+the merge (5.87)--(5.94), Figure 11 and Definition 8.1(3).
+PDF SHA-256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No source definition or existing paper-facing target is changed.
+
+Frozen scope: four modules C428/C429/C430/C431, 347 lines, 17689 bytes,
+six production imports, nine public theorems, no private declarations
+or definitions. C428/C429 promotions are byte-identical. C430 changes
+only two dependency imports (+16 bytes); C431 only one (+8 bytes).
+C430 scratch SHA-256:
+f31bdce8427d654a55fcf49bb990bd26ac4c8c13931bd01c6f724506d808b5c8.
+C431 scratch SHA-256:
+6664d31da6b487fd35f8acad79186c65a8d573e187d0a3142bcc7246d8959cab.
+
+Production SHA-256:
+Boltzmann/Molecule/InitialLinkFactorNaturality.lean
+4b9286be297249e780609922dce62c5a9b0ce641a3cb10b672384f0b604dbf7d
+Boltzmann/Molecule/AssociatedInputLineNaturality.lean
+da9e2ed7868e5ae563256f2057161b1927c77e211f4ea227c66872a77ef837b2
+Boltzmann/Molecule/AssociatedInputQNaturality.lean
+e07398d355a5734d2e230e69bd6d6ce2091c575426c7f3844c2922b3143b862b
+Boltzmann/HardSphere/Equation588MarkedInputQ.lean
+03dce0d8a5271ff07423a948cc0ff55ce329085a65ea754621b5f66d9a6dff5a
+
+Exact new public declarations, in registration order:
+- `Boltzmann.Molecule.MoleculeDataIso.initialLinkDistance_comp_configurationEquiv`
+- `Boltzmann.Molecule.MoleculeDataIso.initialLinkFactor_comp_configurationEquiv`
+- `Boltzmann.Molecule.MoleculeDataIso.associatedInputStartTime_map`
+- `Boltzmann.Molecule.MoleculeDataIso.associatedInputSpatialShiftDuration_map`
+- `Boltzmann.Molecule.MoleculeDataIso.associatedInputShiftedPhase_eq_of_compatible`
+- `Boltzmann.Molecule.MoleculeDataIso.associatedInputLineProduct_eq_of_compatible`
+- `Boltzmann.Molecule.MoleculeDataIso.associatedInputQ_ofBoundary_comp_configurationEquiv`
+- `Boltzmann.Molecule.MoleculeDataIso.absoluteAssociatedInputQ_ofBoundary_comp_configurationEquiv`
+- `Boltzmann.HardSphere.equation588CandidateLayerCutRestored_associatedInputQ_and_absolute_eq`
+
+What is proved:
+- C428 exposes the ACTUAL unordered linked bottom ends, transports
+  them through the complete molecule-data isomorphism, and derives
+  equality of physical distances in explicitly compatible charts.
+  Reindexing the FULL raw-link product proves its factor covariance.
+  Each target boundary convention is the source convention composed
+  with the actual inverse link equivalence. This preserves the chosen
+  branch at separation=epsilon, where the printed inequalities overlap;
+  unrelated admissible factors are NOT asserted pointwise equal.
+- C429 preserves the literal sampled time (ell1[p]-1)*tau and flight
+  duration (ell1[p]-ellLo)*tau, then the full shifted phase point.
+  Genuine finite reindexing over ALL particle-line identities proves
+  the same fA product, including atom-free lines. Both original
+  subtractions, tau and fA are unchanged. The target lowest-layer
+  certificate is transported from the source, not independently assumed.
+- C430 multiplies those two independently proved finite identities,
+  giving the COMPLETE Q covariance with no desired weight-equality
+  hypothesis. Congruence by abs gives exactly the |Q| input in (3.12),
+  not the absolute value of a signed transport output or integral.
+  General compatible charts are allowed; canonical compatibility was
+  already proved. No flow, sign, Gaussian, integrability or norm premise
+  is introduced beyond the existing literal-input source domain.
+- C431 applies the result to the ACTUAL marked-cut restored-data iso,
+  from restored cut data to the selected equation-(5.87) source piece.
+  It derives the positive lowest layer from the actual single-layer
+  certificate and positive piece index. Both well-formedness proofs and
+  canonical-chart compatibility are already genuine constructions.
+  No supplied structural map, inherited physical-label kernel, weight
+  identity, consumed-free premise or extra lowest-layer input is added.
+  The SAME tau, epsilon, fA and transported boundary give joint signed
+  Q/absolute-Q recovery. Actual fixed-end marks are retained, not erased.
+
+Current exact boundary:
+The finite input-factor provenance gap under actual data isomorphisms is
+closed. This does not identify ordinary unmarked cuts, unrelated physical
+labels or independent boundary choices. No summandwise statement is
+inferred from an aggregate identity. This is not the global input
+decomposition (5.91), supported-flow composition (5.92)--(5.94), full
+associated-integral covariance, convergence or weighted (5.88).
+
+The next dependency is genuine flow/support/fiber transport and actual
+analytic convergence, followed by source-quotient/weighted multiplicity
+correspondence. Existing nonroot measure reindexing and epsilon-factor
+naturality must not be duplicated. C427's read-only audit is complete;
+its Q recommendation is now implemented. C432 is a separate owned
+next-dependency audit outside this four-module proof freeze.
+Physical Proposition-3.25 data, main estimates 6.1--6.3, Proposition 7.2,
+rates and Theorem 1 remain open. C292's explicit literal-cover restriction
+(iff d<=4) is not the all-d>=2 target. General solution/gradient
+equivalence, arbitrary-time-weight (A.5) and external-flow existence
+remain visible obligations. A context constructor still needs its
+actual dependencies; its existence does not supply the physical proofs.
+
+Locked PDF and all three protected Fable source hashes are unchanged.
+The current ignored external Fable handoff remains at
+c6341bfed87606de84632d493a27fd615750884464abc02d03dc6ed05e4286d8.
+Root owns all shared integration/builds/registries/English ledgers/Git.
+Workers own only their unique ignored sources, own objects and receipts.
+
+Verification:
+All four frozen scratch sources passed strict default compilation with
+--trust=0 -DwarningAsError=true -DautoImplicit=false: C428 45613,
+C429 70265, C430 50991 and C431 51043 exited zero and were reaped,
+with empty logs. C428's first attempt 6032 exited one and was reaped:
+a local simp did not expose chart compatibility and had an unused
+argument. Explicit compatibility rewrites fixed the proof without
+changing its statement. The other three passed their FIRST attempts.
+Fresh all-public audits 76731, 23199, 21805 and 74958 exited zero and
+were reaped, using only propext, Classical.choice and Quot.sound.
+Root and independent FULL frozen-source/consumed-API reviews passed
+for all four. These proof runs began in the preceding heartbeat; the
+final reviews and integration completed during this resumed run.
+All four production sources passed fresh strict default checks with
+their own exact production objects: 78163, 74092, 68136 and 35274
+exited zero and were reaped, with empty logs. Only the three documented
+dependency-import substitutions occurred during promotion.
+Fresh stable-index scripts/verify.sh passed all ten local checks:
+10010 build jobs, 1354 umbrella modules, 1355 trust-scanned Lean files,
+2850 internal import edges, 8819 public axiom-audited declarations and
+10972 blueprint declarations. English checks passed for 18 documentation
+files, and links for 115 files with 11 local links. The absent Examples
+target was explicitly skipped, not claimed compiled.
+Full verification session 34134 and separate AFTER-build strict umbrella
+session 62434 exited zero and were reaped. The umbrella used trust zero,
+warnings as errors, autoImplicit false and default resource limits;
+its log is empty. The full verification log ends with
+All local verification checks passed.
+Full verification log SHA-256:
+c6ccc4dc88b3ab1d8e18908a6fb150fc126e3e79b765a8c001a12294683696dc.
 Independent staged-13-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. No push.

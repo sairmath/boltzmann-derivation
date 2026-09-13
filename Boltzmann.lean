@@ -451,6 +451,7 @@ import Boltzmann.HardSphere.Equation588LabeledInterfaceCompatibility
 import Boltzmann.HardSphere.Equation588LiteralForestRepresentativeCoverage
 import Boltzmann.HardSphere.Equation588LiteralInputTransport
 import Boltzmann.HardSphere.Equation588LiteralSourceNoninjectivity
+import Boltzmann.HardSphere.Equation588MarkedInputQ
 import Boltzmann.HardSphere.Equation588MatchedEndReplacementBoundary
 import Boltzmann.HardSphere.Equation588MaximalEmptyGapIndex
 import Boltzmann.HardSphere.Equation588OrderedAdjacentCompressionBond
@@ -1137,6 +1138,8 @@ import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
 import Boltzmann.Molecule.AllODeletionNormalForm
 import Boltzmann.Molecule.AllParticleLineLifespanCoverage
 import Boltzmann.Molecule.AllParticleLineLifespanCoverageIsomorphism
+import Boltzmann.Molecule.AssociatedInputLineNaturality
+import Boltzmann.Molecule.AssociatedInputQNaturality
 import Boltzmann.Molecule.AssociatedIntegral
 import Boltzmann.Molecule.AssociatedIntegralNaturality
 import Boltzmann.Molecule.AssociatedReductionAdjacency
@@ -1197,6 +1200,7 @@ import Boltzmann.Molecule.InitialLinkBoundaryConvention
 import Boltzmann.Molecule.InitialLinkEndpointIsomorphism
 import Boltzmann.Molecule.InitialLinkFactor
 import Boltzmann.Molecule.InitialLinkFactorBounds
+import Boltzmann.Molecule.InitialLinkFactorNaturality
 import Boltzmann.Molecule.InitialLinkSimpleEdgeCarrier
 import Boltzmann.Molecule.Isomorphism
 import Boltzmann.Molecule.Labeling
