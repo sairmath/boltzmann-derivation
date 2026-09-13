@@ -19531,3 +19531,152 @@ strict umbrella also exited zero with an empty log. Only the four
 identical Verification suffixes were actualized after gates; fresh
 documentation/whitespace checks and independent final saved-blob QA
 follow before the local checkpoint. No source or registry changed.
+
+## CYCLE 273: actual classical representative and measurable spatial gradient
+
+This cycle follows clean verified C272 at bf3cf81 after the user explicitly
+resumed work following the account switch. The existing ten-minute
+heartbeat was restored to ACTIVE using the automation tool, preserving
+its identity, prompt and interval. A fresh saved-status read confirmed it.
+No duplicate automation, usage reset, purchase or push is performed.
+
+Source: locked arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189, including equations (1.13), (1.16)--(1.17), (A.6)--(A.10) and
+the final gradient paragraph. The Appendix formula layout was inspected.
+Locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No source statement, quantifier, carrier, measure or normalization changes.
+
+ONE actual-source representative q now retains EVERY property proved
+in C272 and additionally satisfies the finite interval-CLASSICAL
+equation. Actual collision continuity is DERIVED, not assumed, before
+within-interval FTC. This SAME q has a canonical jointly measurable
+spatial vector field which equals its genuine Euclidean gradient on
+EACH-time EACH-velocity spatial-AE differentiability events, with the
+exact weighted Lipschitz cap. No extra actual-source premise is added.
+An independent exact localized physical collision-increment estimate
+removes another prerequisite of the still-open gradient Bol propagation.
+
+1. DyadicSpatialIncrementCollision closes the former failed C326 scratch.
+   The genuine four-term polarization is retained. Each background
+   factor uses its own pointwise weighted cap, including shifted x;
+   each increment factor is bounded by the velocity supremum at THAT
+   position. Exact ENN multiplication through that supremum lets the
+   already proved arbitrary-velocity localizer act on the ACTUAL
+   difference density. No global K replaces its neighboring local
+   suprema, and no factorwise claim is inferred from an aggregate bound.
+   The result retains exactly 4*C, the literal closed unit lattice
+   cells and radius 2^n+2, genuine positive kernel and full sphere.
+   Both physical collision certificates precede signed subtraction.
+   A measurable partner-Gaussian envelope justifies Fubini without
+   assuming ordinary local-sup measurability or finiteness. Cover and
+   positive time-gap premises remain explicit. No evolution or final
+   norm bound is claimed by this local estimate.
+2. ParameterizedSpatialDerivative closes the former C327 design-only
+   route. Actual coordinate difference quotients at r_n=1/(n+1)
+   define one vector via real coordinate limsups. Their joint
+   measurability requires no topology or measure on the parameter.
+   Genuine HasFDerivAt first gives the coordinate limits; the exact
+   Euclidean/Riesz identity then identifies the SAME vector with the
+   actual gradient. Rademacher gives the needed event separately for
+   EVERY parameter. No arbitrary derivative selection, velocity mask,
+   common uncountable event or nondifferentiable-value assertion occurs.
+   The empty coordinate carrier at d=0 is retained.
+3. CollisionCharacteristicContinuity proves continuity along arbitrary
+   continuous spatial curves at each fixed velocity. A reference
+   characteristic through the target point and a uniform spatial
+   Lipschitz distance squeeze handle actual outgoing velocities too;
+   no velocity continuity is assumed. Separate Gaussian gain/loss
+   bounds are finite BEFORE real monotonicity. Their true signed
+   integrand has an integrable Gaussian-moment bound on the exact
+   partner-times-full-sphere product measure. Dominated convergence
+   and the established physical integral identity then give actual
+   collision continuity on the literal closed interval. No everywhere
+   inner-integral finiteness or outside-time continuity is asserted.
+4. SameRepresentativeClassical uses item 3 to discharge collision
+   continuity in the EXISTING mild-to-classical within-interval FTC
+   adapter. The specified density and exact initial values are
+   unchanged. Pointwise Gaussian control gives finite density values.
+   A separate exact inverse-exponential Lipschitz bridge uses coefficient
+   norm(exp(b*norm(v)^2)^(-1))*K, without a hidden sign premise on b.
+   Both endpoints and T=0 retain the existing interval interpretation.
+5. TimeJointSpatialGradient applies item 2 after the explicit coordinate
+   permutation (x,(s,v)) <-> (s,(x,v)), where s is the actual closed-time
+   subtype. Joint density measurability gives joint measurability of
+   this canonical field for the SAME specified q. Genuine spatial-AE
+   derivative witnesses precede field/actual-gradient identification
+   and the exact exp(b*norm(v)^2)*norm(gradient)<=K bound.
+6. ActualClassicalGradientRepresentative retains C272's ENTIRE same-q
+   output and unchanged ORIGINAL inputs. Finite amplitude C precedes
+   ofReal/toReal reconstruction. The retained pointwise initial,
+   Duhamel and genuine time-L1 fields build the actual mild record;
+   items 3--4 yield a finite interval-classical solution for SAME q.
+   Item 5 supplies its jointly measurable actual-gradient representative.
+   No new q, desired equation, collision-continuity, derivative-field
+   or evolved-norm premise is used. All previous ordinary density
+   norm, mass, Gaussian, Lipschitz and all-velocity AE equality fields
+   remain in the theorem, not in separate existential witnesses.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/DyadicSpatialIncrementCollision.lean | 199 | 11470 | 2 | 2 | 0 | 05c77cd72044b8763b679b2efc763505074a3ccf22f637fcf9f56f82f5697578 |
+| Boltzmann/Estimates/ParameterizedSpatialDerivative.lean | 128 | 6652 | 5 | 7 | 0 | afc202a87209df855b52f1391a7bf6ca7622e8ac50474370f6142be5cc532cae |
+| Boltzmann/Estimates/CollisionCharacteristicContinuity.lean | 174 | 9179 | 3 | 3 | 0 | 3758abbb96f4179cae2942a775abf3675c6b652d9028ba66f62c9dfb1576455c |
+| Boltzmann/Estimates/SameRepresentativeClassical.lean | 66 | 3217 | 1 | 2 | 0 | 4da9fd7f770d231575048879a1a33887028d70d0f6b24da010531a346a6407b3 |
+| Boltzmann/Estimates/TimeJointSpatialGradient.lean | 92 | 4511 | 3 | 3 | 0 | 056d4166360122c9e8f9f921cdf56112b718932df5451310c68934b08ce0a55a |
+| Boltzmann/Main/ActualClassicalGradientRepresentative.lean | 131 | 8104 | 3 | 1 | 0 | 87f5019cfab3168b315f1614384f66658d21b5994521edadf8b032767ddcc336 |
+
+Six modules: 790 lines / 43133 bytes / 17 imports / 18 explicit public
+declarations (3 definitions and 15 theorems) / no private declarations.
+Both registries append precisely these 18 FQNs once in source order.
+Four scratch imports change on promotion (36 added bytes); three sources
+are byte-identical to their final frozen scratches. Root and independent
+reviewers read complete frozen sources. Promotion changes only resolved
+import paths, not mathematical bodies, and preserves import layers.
+
+Remaining exact frontier:
+The actual SAME-q interval-classical equation and joint measurable
+spatial-gradient representative are NOW CLOSED. Historical C272 entries
+listing collision continuity or derivative-field measurability as open
+are superseded by the precise results above. The canonical vector is
+identified with the actual gradient only on genuine spatial-AE events.
+This is NOT everywhere spatial differentiability, a summable gradient
+Bol-norm estimate, a differentiated collision/Duhamel identity or the
+separate partial_t+v dot gradient expression without its joint derivative
+bridge. A global spatial Lipschitz K is not a lattice-summable gradient
+bound. Localized actual increment-norm evolution and gradient propagation
+remain the next analytic dependencies; C326 closes only their physical
+pointwise/localized collision input. C272 exports q's Gaussian cap at beta;
+a decreasing schedule ending at beta therefore still needs an EXPLICIT
+same-q transfer of the original stronger all-v spatial-AE cap at 3*beta/2,
+using each-velocity equality and spatial full support. Finishing at beta/2
+instead would weaken the target and is not an acceptable substitute.
+Static ordinary translated/increment norm finiteness and a LOCAL summable
+initial mean-value estimate also remain to be proved.
+
+Complete (A.5), general source solution-class equivalence, full physical
+contexts, weighted (5.88), full Propositions 3.25, 7.2 and 6.1--6.3,
+quantitative rates and Theorem-1 convergence remain open. Original
+exceptional point values are not silently replaced. The literal closed
+unit-ball cover still holds iff d<=4, and hcover remains explicit.
+Protected Fable work is not modified by this integration. Work may
+continue under the user's resumed instruction; a later stop overrides it.
+Local checkpoints only; no push.
+
+Verification:
+All six production sources passed fresh strict compilation with trust
+zero, warnings as errors and autoImplicit false BEFORE the full build,
+with empty logs. The stable-index run passed all ten gates: 9915 build
+jobs, 1259 umbrella modules, 1260 trusted Lean files, 2651 internal
+import edges, 8621 public axiom-audit declarations and 10774 blueprint
+declarations. Only propext, Classical.choice and Quot.sound occur
+in the audit. English checks passed for 18 files; documentation links
+passed for 24 files with 11 local links. Gate 9 reported the expected
+absence of Boltzmann/Examples.lean, not an examples compilation.
+The log ends with All local verification checks passed. The AFTER-build
+strict umbrella also exited zero with an empty log. Only the four
+identical Verification suffixes were actualized after gates; fresh
+documentation/whitespace checks and independent final saved-blob QA
+follow before the local checkpoint. No source or registry changed.

@@ -45,6 +45,7 @@ import Boltzmann.Estimates.BoundedVolterraGronwall
 import Boltzmann.Estimates.CharacteristicGainUpperBound
 import Boltzmann.Estimates.ClippedMaxwellianRepresentative
 import Boltzmann.Estimates.CollisionAECongruence
+import Boltzmann.Estimates.CollisionCharacteristicContinuity
 import Boltzmann.Estimates.CollisionDisplacementTail
 import Boltzmann.Estimates.CollisionGainFirstFactorLocalization
 import Boltzmann.Estimates.CollisionGaussianAE
@@ -65,6 +66,7 @@ import Boltzmann.Estimates.DuhamelAECongruence
 import Boltzmann.Estimates.DuhamelCharacteristicContinuity
 import Boltzmann.Estimates.DyadicDisplacementShell
 import Boltzmann.Estimates.DyadicGaussianSummability
+import Boltzmann.Estimates.DyadicSpatialIncrementCollision
 import Boltzmann.Estimates.ENNHalfSingularConversion
 import Boltzmann.Estimates.ExcludedOverlap
 import Boltzmann.Estimates.ExponentialGaussianMoment
@@ -147,6 +149,7 @@ import Boltzmann.Estimates.PageSixtyTwoTerminalRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRateLegacyCommonBridge
 import Boltzmann.Estimates.PairFactorization
 import Boltzmann.Estimates.ParameterizedEssSup
+import Boltzmann.Estimates.ParameterizedSpatialDerivative
 import Boltzmann.Estimates.PointwiseCandidateDuhamel
 import Boltzmann.Estimates.PointwiseCollisionSpatialLipschitz
 import Boltzmann.Estimates.PositiveTimeCommonContextFamily
@@ -210,6 +213,7 @@ import Boltzmann.Estimates.Proposition518Equation582FixedCardinalityActivityTail
 import Boltzmann.Estimates.Proposition518InitialCapLog
 import Boltzmann.Estimates.Proposition518InitialCapRange
 import Boltzmann.Estimates.Proposition518InitialCloseUnionSpatialDensity
+import Boltzmann.Estimates.SameRepresentativeClassical
 import Boltzmann.Estimates.SingularVolterra
 import Boltzmann.Estimates.SpatialEssentialDuhamelComparison
 import Boltzmann.Estimates.SpatialEssentialDuhamelDyadic
@@ -225,6 +229,7 @@ import Boltzmann.Estimates.SpatialTranslationParameterMeasurable
 import Boltzmann.Estimates.SpatialWeightedGain
 import Boltzmann.Estimates.SpatialWeightedMass
 import Boltzmann.Estimates.TensorDifference
+import Boltzmann.Estimates.TimeJointSpatialGradient
 import Boltzmann.Estimates.TwoParticle
 import Boltzmann.Estimates.WeightedBolPreliminary
 import Boltzmann.Estimates.WeightedBolTimeKernel
@@ -935,6 +940,7 @@ import Boltzmann.Kinetic.MildSolution
 import Boltzmann.Kinetic.PaperSolution
 import Boltzmann.Kinetic.StandingBound
 import Boltzmann.Main.ActualAllVelocityBolRepresentative
+import Boltzmann.Main.ActualClassicalGradientRepresentative
 import Boltzmann.Main.ActualPointwiseAllVelocityBolRepresentative
 import Boltzmann.Main.ActualPointwiseDuhamelRepresentative
 import Boltzmann.Main.ActualTimeJointAllVelocityRepresentative
