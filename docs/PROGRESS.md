@@ -35353,3 +35353,155 @@ zero, warnings as errors, autoImplicit false and default resource limits;
 its log is empty. The full verification log ends with
 All local verification checks passed.
 Final saved-blob review is required before the local checkpoint. No push.
+
+## CYCLE 288: actual derivative Duhamel and ordinary gradient Bol control
+
+Date: 2026-09-13 PDT / UTC. Previous verified checkpoint: C287 at
+dd739e1de474ed217ec7ccb9a15d829d54acba07. The existing ten-minute
+heartbeat remains active; a later pause overrides it. The durable goal
+is usageLimited; only actual executed work is reported. No duplicate
+automation, purchase, reset or push.
+
+Locked source: arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189 reread, with page 188 visually checked. PDF SHA-256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The original norm (1.15), classical initial joint bound (1.17), full
+unnormalized sphere, partner volume, physical collision signs and
+characteristic transport in (1.13)/(A.6) are unchanged. No paper
+definition, solution-class scope or initial-gradient scope is changed.
+
+Frozen scope: C404--C407, four modules, 732 lines and 39502 bytes,
+13 imports, seven public declarations (one definition and six theorems),
+five private helpers. C404/C405/C406 are byte-identical promotions.
+C407 changes exactly one scratch import to its production dependency,
+adding nine bytes. No proof text is changed.
+
+Production SHA-256:
+Boltzmann/Estimates/PhysicalSpatialDerivativeDuhamel.lean
+e04c18ef1d756d6eee17d8c64f1bc829ae7fb753209fd489bc299cd70c51acfc
+Boltzmann/Estimates/ClosedBallDerivativeSecant.lean
+7e1498a3f8f332aa7b0cd9d07b135d45ffc4d5860427b92cce331a60bfe71266
+Boltzmann/Estimates/MildSpatialIncrementPropagation.lean
+c87f365dc5b720d36b95505dfd758500624e8b1c234b040c71544bb418bdae03
+Boltzmann/Estimates/MildSpatialGradientBolControl.lean
+e7154d628cdd54600e01cc8420ad494200f61b62756fa15bad3a4fa04ac00269
+
+Exact new public declarations:
+- `Boltzmann.Estimates.collisionSpatialDerivativeIntegral`
+- `Boltzmann.Kinetic.IntervalMildBoltzmannSolution.spatialDerivative_duhamel_of_pointwise_gaussian`
+- `Boltzmann.Estimates.norm_le_of_hasFDerivAt_of_lipschitzOn_convex`
+- `Boltzmann.Estimates.iSup_ofReal_norm_derivative_closedBall_eq_iSup_secant`
+- `Boltzmann.Kinetic.IntervalMildBoltzmannSolution.bolNorm_spatialDensityIncrement_le_of_initial_modulus`
+- `Boltzmann.Kinetic.IntervalMildBoltzmannSolution.bolNorm_totalized_spatialGradient_le_of_initial_modulus`
+- `Boltzmann.Kinetic.IntervalMildBoltzmannSolution.bolNorm_genuine_spatialGradient_le_of_initial_regularity`
+
+What is proved:
+- C404 defines the literal CLM-valued collision spatial derivative integral:
+  the existing four signed product-rule terms against full partner volume
+  times collision-sphere measure. Actual joint q/D measurability precedes
+  parameter integration. Positive-base Gaussian domination proves a real
+  fixed-velocity envelope independent of time and spatial position.
+  Genuine static collision derivatives and actual product integrability
+  are established before identifying the derivative of physical Q.
+- For the SAME mild q and genuine derivative D, separate actual scalar
+  collision time L1 and CLM derivative time L1 precede dominated
+  differentiation of the elapsed-time integral. The full spatial
+  neighborhood has the same bound. The original mild initial equality
+  and uniqueness of genuine derivatives give
+  D(t,x,v)=D(0,x-tv,v)+integral_0^t R(s,x-(t-s)v,v).
+  Actual admitted endpoints include t=0 and T=0; no outside-time dynamics,
+  derivative continuity, desired derivative equation or L1 premise.
+- C405 proves an actual derivative norm bound at ANY point of a convex
+  set containing a neighborhood somewhere. Convex dilation toward the
+  boundary point stays in the SAME set. Genuine derivative limits give
+  a Lipschitz bound for the affine linear derivative map, to which the
+  interior derivative norm theorem applies. No continuity of D is used.
+  On a positive-radius closed ball, the extended supremum of actual
+  derivative norms equals the SAME-ball secant supremum. The reverse
+  direction uses genuine convex mean value. Both infinities, real
+  diagonal quotient zero and dimension zero remain explicit; radius
+  zero is not claimed. This is not yet a gradient-time-measurability
+  theorem and is independent of the subsequent difference-quotient route.
+- C406 retains the SAME supplied mild q and eta(t)=beta0-c*t. A finite
+  uniform ordinary DENSITY bound M plus the actual pointwise Gaussian
+  cap proves increment finiteness and a shift-dependent preliminary real
+  bound. Actual spatial/characteristic continuity gives restricted time
+  measurability and genuine half-singular time L1 BEFORE real conversion.
+  The true unweighted increment Volterra inequality keeps the ORIGINAL
+  initial increment. Its only modulus premise is at the INITIAL time.
+- Write theta=c/(8T), F=1+ofReal(exp theta)*dyadicBolLocalizationCoefficient
+  theta d, K=spatialIncrementBolCollisionCoefficient b c T C d and
+  L=ofReal(2*(F*G).toReal*exp((1+2*K.toReal*sqrt pi)^2*T)).
+  For T,b,c>0, b<=eta(T), finite C/M/G, explicit lattice cover and initial
+  modulus U_h(0)<=ofReal(norm h)*G for norm h<=1, the actual conclusion is
+  U_h(t)<=ofReal(norm h)*L and U_h(t)!=top for every t in Icc 0 T.
+  Free transport uses 1<=F at zero time. All finite coefficient products
+  precede real inverses; scalar comparison removes M from L. Zero shift
+  is retained without division by its norm. No weight reserve is added.
+- C407 normalizes actual increments at the existing positive coordinate
+  radii and applies the actual closed-cell/all-velocity liminf Fatou
+  theorem. Its first result honestly bounds the literal TOTALIZED
+  gradient norm by d*L and proves finiteness; it does not infer genuine
+  differentiability from mathlib's gradient value.
+- The second C407 result derives INITIAL G from the original classical
+  joint initial regularity, using radius-one local mean value and exact
+  lattice multiplicity: G=card{j:norm(latticePosition j)<=3}*ofReal Bsrc.
+  The initial increment weight satisfies beta0<=2*beta. A SPECIFIED
+  genuine every-point derivative D for the SAME q supplies q's spatial
+  continuity, genuine HasGradientAt at every admitted point, exact
+  toDual(gradient)=D, and exact pointwise norm equality. Thus BOTH the
+  literal gradient and D have the same explicit d*L ordinary Bol bound
+  and are finite. No D continuity or measurability assumption is added.
+
+Current exact boundary:
+The gradient bound is now proved for the specified actual mild/derivative
+class. The finite DENSITY bound M remains an explicit generic input to
+C406/C407; C403 already proves such a bound for the constructed solution.
+C407 is not by itself a constructor or an identification of another q.
+
+Next-cycle C408 specializes the complete C403 constructor to the actual
+source initial regularity and appends C407 to the SAME q/D. Its numerical
+choices precede f0: m=max Bsrc 0, b=c=beta, beta0=2*beta,
+A0=B0_constructor=m, A=B=m+1, r=1/4, sigma=1/2. All initial caps must be
+derived, not assumed. Independent next-cycle C409 removes the generic
+density-bound premise using C401, then targets an explicit joint bound
+linear in ofReal Bsrc. Both are ignored worker-owned work OUTSIDE this
+freeze and are not counted proved here.
+
+The prior admitted solution is not yet identified with the constructed q.
+An essential phase bound cannot silently become an every-velocity bound.
+General source solution/gradient equivalence, the general time-weight
+version of (A.5), full-horizon restart, external hard-sphere-flow existence,
+physical contexts, weighted (5.88), Propositions 3.25, 7.2 and 6.1--6.3,
+quantitative rates and Theorem 1 remain open. Literal unit-ball covering
+is explicit, iff d<=4; generic C404/C405 add no dimension restriction.
+No full (A.5), unrestricted Theorem 1 or percentage is claimed.
+
+Protected PDF and three Fable Lean hashes are unchanged. The externally
+changed ignored Fable handoff remains at its current hash
+c6341bfed87606de84632d493a27fd615750884464abc02d03dc6ed05e4286d8.
+Root owns shared integration, registries, English ledgers, builds and Git.
+Workers own unique ignored sources, own objects and receipts.
+
+Verification:
+All four frozen scratch modules passed strict compilation at default
+resource limits with trust zero, warnings as errors and autoImplicit
+false. All seven public declarations passed standard-trio axiom audits.
+Root and independent complete frozen-source/consumed-API reviews passed.
+All four promoted production files passed fresh strict compilation with
+the same settings and empty logs. The first three were byte-identical;
+C407's only source change was its dependency import.
+Fresh stable-index scripts/verify.sh passed all ten checks: 9990 build
+jobs, 1334 umbrella modules, 1335 trust-scanned Lean files, 2812 internal
+import edges, 8790 public axiom-audited declarations and 10943 blueprint
+declarations. English and link checks passed for 18 documentation files
+and 88 link-scanned files with 11 local links. The absent Examples target
+was explicitly skipped, not claimed compiled.
+Full verification session 10218 and separate AFTER-build strict umbrella
+session 58931 both exited zero and were reaped. The umbrella used trust
+zero, warnings as errors, autoImplicit false and default resource limits;
+its log is empty. The full verification log ends with
+All local verification checks passed.
+Full verification log SHA-256:
+db78ba473fa25df3841f02620ffae947037a90e3909c8445bc47c8d215df9a56.
+Final saved-blob review is required before the local checkpoint. No push.

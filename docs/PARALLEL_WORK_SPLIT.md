@@ -1312,3 +1312,29 @@ Exclusive ignored ownership after this freeze:
 C404/C405 are outside C287 regardless of independent compilation timing.
 Protected Fable sources and current external handoff remain unchanged.
 A later user pause overrides the existing ten-minute heartbeat.
+
+## C288 integration and next exact dependencies
+
+C404--C407 are the fixed four-module freeze: actual derivative Duhamel,
+closed-ball derivative/secant equality, actual small-shift propagation,
+and totalized/genuine ordinary gradient bounds. The first three are
+byte-identical promotions; only C407's one dependency import changes.
+
+Exclusive ignored ownership after this freeze:
+- Interval worker: ScratchC408TheoremOneClassicalLocalConstruction.lean.
+  Choose m=max Bsrc 0 and all numerical margins before f0, specialize
+  the COMPLETE C403 constructor to source classical initial regularity,
+  derive its initial caps/finiteness, and append C407's actual gradient
+  and D norm bounds plus every-point representation fields to SAME q/D.
+  No extra horizon, witness, reserve or existing-solution premise.
+- Velocity worker: ScratchC409MildJointBolControl.lean. Use C401 to derive
+  the generic finite density bound from the source initial norm, then
+  C407 to prove an explicit finite joint coefficient times ofReal Bsrc.
+  Keep the distinct weighted/unweighted collision coefficients, actual
+  finite inverses and unchanged linear schedule. No evolving norm input.
+- Root: shared integration/builds/registries/English ledgers/Git.
+- Independent reviewer: bounded full-source and stable-index audits.
+
+C408/C409 remain outside C288 regardless of independent compilation timing.
+Protected Fable sources and current external handoff remain unchanged.
+A later user pause overrides the existing ten-minute heartbeat.

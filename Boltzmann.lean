@@ -47,6 +47,7 @@ import Boltzmann.Estimates.BoundedVolterraGronwall
 import Boltzmann.Estimates.CharacteristicGainUpperBound
 import Boltzmann.Estimates.CharacteristicSpatialContinuity
 import Boltzmann.Estimates.ClippedMaxwellianRepresentative
+import Boltzmann.Estimates.ClosedBallDerivativeSecant
 import Boltzmann.Estimates.CollisionAECongruence
 import Boltzmann.Estimates.CollisionCharacteristicContinuity
 import Boltzmann.Estimates.CollisionDensityDifferenceWeightedBound
@@ -135,6 +136,8 @@ import Boltzmann.Estimates.MaxwellianDensity
 import Boltzmann.Estimates.MeasurableSpatialRepresentative
 import Boltzmann.Estimates.MildGaussianBolNormBound
 import Boltzmann.Estimates.MildSolutionUniqueness
+import Boltzmann.Estimates.MildSpatialGradientBolControl
+import Boltzmann.Estimates.MildSpatialIncrementPropagation
 import Boltzmann.Estimates.PageSixtyTwo
 import Boltzmann.Estimates.PageSixtyTwoCombinedCommonRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
@@ -206,6 +209,7 @@ import Boltzmann.Estimates.PhysicalGaussianLimitRate
 import Boltzmann.Estimates.PhysicalGaussianLimitSpatialControl
 import Boltzmann.Estimates.PhysicalGaussianSolutionBolControl
 import Boltzmann.Estimates.PhysicalGaussianValueInvariant
+import Boltzmann.Estimates.PhysicalSpatialDerivativeDuhamel
 import Boltzmann.Estimates.PointwiseCandidateDuhamel
 import Boltzmann.Estimates.PointwiseCollisionSpatialLipschitz
 import Boltzmann.Estimates.PositiveTimeCommonContextFamily
