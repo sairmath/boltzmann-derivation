@@ -1317,3 +1317,33 @@ prescription/uniqueness work. AE uniqueness at some other gate/domain
 is not all-point prescribed-flow uniqueness. Relabeling does not prove
 the separate supported shear/lifespan composition (5.92)--(5.94).
 No weighted (5.88), quotient descent, rate or paper target is changed.
+
+## C295: from actual modified certificates to associated integrals
+
+Definition 3.15(2) and Remark 3.16 require the exact collision iff and
+POINTWISE free-flight derivative, not merely an interval-affine surrogate.
+Inverse particle reindexing now constructs the complete target certificate:
+target full-axis admissibility, initial value and both dynamical conditions
+follow from source data and actual admissible-prefix gate compatibility.
+Existing uniqueness at the SAME target gate/input is then sufficient
+to compare the constructed and separately selected target trajectories.
+It remains an explicit premise, not a consequence of certificate extensionality.
+
+Definition 3.17's finite gate has a separate exact transport proof:
+actual Parent paths preserve the proper-descendant set with self erased;
+remaining C-atoms, all completed descendants and unordered pair incidence
+are preserved through the actual atom/line maps and compatible labels.
+OutsideAmbient stays false. Mapping an explicit completed view is not
+identifying two independently selected oracle reductions or layer indices.
+
+For two actual specified flows, the derived trajectory conjugacy now
+feeds the literal associated-integral consumer. Its same source convergence,
+stored charts, tau/epsilon/fA, inverse-link boundary and nonroot measure
+yield target convergence BEFORE both integral equalities at every root.
+No desired trajectory, support, operator or integral equality is assumed.
+
+The paper's AE qualifications are not silently strengthened: all-input
+target well-definedness is plainly a residual premise of this pointwise
+route. Variable-terminal reduction transport, real history-local oracle
+compatibility and supported shear composition still need actual proofs.
+No weighted (5.88), Proposition 3.25, 7.2 or Theorem 1 is asserted.

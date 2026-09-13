@@ -22776,3 +22776,159 @@ a16ea79fd83fdb8d9644ca144711a89ad3bf37327dbb06799d608f69069746fc.
 Independent staged-13-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. No push.
+
+## CYCLE 295: actual certificate transport and governing-to-integral implication
+
+Date: 2026-09-13 PDT / UTC. Previous verified checkpoint: C294 at
+e5853d929c7b4d56ed47de19cb68d51b3ad84fba, committed during this same
+13:40 UTC heartbeat at 06:49:21 PDT. Work continued from its clean tracked
+index/worktree into these THREE new proof modules. The durable goal
+remains usageLimited; only actual execution is reported, not idle gaps.
+Existing ten-minute heartbeat unchanged; a later pause overrides.
+No duplicate automation, purchase, reset or push.
+
+Locked source: complete printed pages 28--34 reread, including Definition
+3.15, Remark 3.16, Definition 3.17 and Footnote 6, and Definitions
+3.22--3.23/(3.8)--(3.13). Page 33 visually inspected. Complete printed
+57--59 were also reread and Figure 11/page 58 visually checked for the
+separate next shear dependency, not included in this proof freeze.
+PDF SHA256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No paper definition, quantifier, normalization or existing target changed.
+
+Frozen scope: C438/C439/C441, three modules, 420 lines, 20870 production
+bytes, six imports, ten public declarations (eight theorems and two
+definitions), three private theorems. Private helpers are excluded from
+both public registries. C438/C439 are byte-identical promotions.
+C441 changes only its C438 dependency import (+10 bytes).
+C441 scratch SHA256:
+3d8ba3c910b93f33d800f16bbba8d64361b8bfd42b4ecb23af7059d63d548f9f.
+
+Production SHA256:
+Boltzmann/HardSphere/ModifiedDynamicsCertificateTransport.lean
+7fd0be4d4fa6827b56d109e887e8b8f19d1e75b3e4ee1f21e8e29d62619d9e7a
+Boltzmann/Molecule/GoverningGateNaturality.lean
+7f89c65d148f31afff0dfe18268efbbca54d0dd864915f27d147ba3478f27f40
+Boltzmann/Molecule/AssociatedIntegralFromGoverningCompatibility.lean
+ed7a6a37853a0e3bd4bdae9ed295ecd66e697de9fa00b90eb3e5cdc90361475e
+
+Exact new public declarations, in registration order:
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.reindex_of_governing_compatibility`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.reindex_of_governing_compatibility_trajectory`
+- `Boltzmann.HardSphere.ModifiedDynamicsCertificate.trajectoryConjugate_of_reindex_wellDefinedAt`
+- `Boltzmann.Molecule.MoleculeDataIso.properDescendantsOf_map`
+- `Boltzmann.Molecule.MoleculeDataIso.isEnabledNextCollisionAtom_map_iff`
+- `Boltzmann.Molecule.MoleculeDataIso.moleculePrescribedGate_map_iff`
+- `Boltzmann.Molecule.MoleculeDataIso.mapPrefixReductionView`
+- `Boltzmann.Molecule.MoleculeDataIso.decide_moleculePrescribedGateForReductionView_map`
+- `Boltzmann.Molecule.MoleculeDataIso.trajectoryConjugate_of_governing_compatibility_and_wellDefinedAt`
+- `Boltzmann.Molecule.MoleculeDataIso.exists_associatedMoleculeIntegralConvergence_and_integrals_eq_of_governing_compatibility_and_wellDefinedAt`
+
+What is proved:
+- C438 constructs an ACTUAL ModifiedDynamicsCertificate by inverse
+  finite-coordinate reindexing of a supplied source certificate.
+  Full-axis target admissibility is derived first. Governing compatibility
+  on corresponding admissible CLOSED histories transfers pre-collision
+  enabledness. The unordered-pair equivalence treats every target pair
+  and proves the exact collision iff. Target non-enabledness pulls back
+  with distinctness intact, so the source POINTWISE free-flight equation
+  supplies the identical real-time path, including toNNReal at zero.
+  The actual initial configuration, dimension and positive diameter are
+  all inherited, not additional target assumptions. The trajectory
+  projection is literal. Existing ModifiedDynamicsWellDefinedAt at the
+  SAME target gate and initial point then identifies the transported
+  certificate with ANY separately selected target certificate for all
+  times. Neither compatibility nor that uniqueness premise is proved.
+- C439 transports actual directed Parent paths and hence the full proper
+  descendant finite set, including erasure of the atom itself.
+  The remaining-C-atom readiness test retains its C-kind requirement,
+  absence from completed, and ALL proper descendants in completed.
+  The completed subset is mapped by the genuine atom equivalence.
+  Compatible actual normalized charts and genuine line-incidence/pair
+  transport give the full finite gate iff without choosing pair order.
+  Its two-branch view map preserves outsideAmbient and maps only the
+  completed subset; the actual Boolean decide expression agrees.
+  No global C-molecule or well-formedness premise is needed for this
+  finite implication. No selected history/oracle/layer view is compared.
+- C441 applies C438 to the actual source certificate at configurationEquiv
+  of the target initial point and the actual selected target certificate.
+  Thus the all-time trajectory equality needed by C294 is DERIVED from
+  ordinary actual governing compatibility and exact target uniqueness.
+  With target well-definedness at EVERY ambient initial point, it feeds
+  the resulting conjugacy family into C436's literal Q consumer.
+  ONE target convergence record is obtained before EVERY root, and both
+  actual signed and unsigned integrals agree. The same epsilon, tau, fA,
+  actual compatible STORED flow charts, nonroot measure/carrier and
+  inverse-link boundary choice are retained. Unsigned means unsigned
+  transport of |Q|, never absolute value of the signed answer.
+
+Current exact boundary:
+C441 removes the desired trajectory-conjugacy family as an assumed
+input. The TWO specified certified flows, compatibility of their actual
+governing properties on corresponding admissible histories, all-input
+well-definedness at the SAME target gate, compatible stored charts and
+SOURCE convergence remain explicit inputs. C439 does not silently
+discharge actual selected oracle/history/layer compatibility: it compares
+only a deliberately transported finite completed subset/view.
+No all-point fact is inferred from AE uniqueness. Original-flow regular
+domain or Alexander E/T uniqueness at other gates does not substitute.
+No arbitrary physical prescribed context or target uniqueness is built.
+
+Next independent proofs: C440 targets only the actual final T2 shear's
+nonroot measure/integral effect; C442 targets full variable-terminal
+PrescribedTopologicalReduction transport with Footnote 6 windows intact.
+Both are OUTSIDE this three-module freeze and require their own reviews
+and gates before integration. Even those results do not identify
+independently selected history-local oracles or prove supported
+lifespan/composition (5.92)--(5.94), global (5.90)--(5.91), weighted
+source-quotient/multiplicity correspondence (5.88), or source convergence.
+Physical Proposition 3.25, Proposition 7.2, main estimates 6.1--6.3,
+rates and Theorem 1 remain open. General solution/gradient equivalence,
+arbitrary-time-weight (A.5), external-flow existence and C292's literal
+cover (iff d<=4) versus the all-dimensional target remain visible.
+
+Locked PDF and all three protected Fable source hashes are unchanged.
+Current ignored external Fable handoff remains at
+c6341bfed87606de84632d493a27fd615750884464abc02d03dc6ed05e4286d8.
+Root owns shared production, registries, English ledgers, builds and Git;
+workers own only unique ignored sources, objects and receipts.
+
+Verification:
+All three scratch sources passed strict default compilation with
+--trust=0 -DwarningAsError=true -DautoImplicit=false: C438 32190,
+C439 80877 and C441 50543 exited zero and were explicitly reaped,
+with empty final logs and their own exact objects.
+First attempts 11771, 96940 and 37693 exited one and were reaped.
+C438 needed explicit target admissible histories and an initial-value
+congruence; C439 needed relation-lift/Sym2 coercion and final Boolean
+reflexivity adapters; C441 lacked the two local names for its actual
+associated-reduction predicates. Exact existing definitions filled those
+notations. No statement, mathematical premise or resource limit changed.
+Fresh all-public audits 93934, 90124 and 40802 exited zero and were
+reaped; all ten exports use only propext, Classical.choice and Quot.sound.
+Audit log SHA256, respectively:
+84435456974f002705ea11ebb961fd89853fd3b6a4624bbb8db71ff2e615c2f6
+40ccba58a127fef8c7abbed702c85942451dbbc8ecb5775f773993f016260f50
+2aae1ec16c672d5fb3d8298a073268fd8146831f267a4b2ff8d377cfbb231bb0
+Root and independent FULL final-source/direct-API/paper/evidence reviews
+passed for all three frozen sources, separately from compilation.
+All three production sources passed fresh strict default compilation
+with their own exact production objects: 60770, 57436 and 35625 exited
+zero and were reaped, with empty logs. Only C441's documented dependency
+import substitution occurred during promotion.
+Full stable-index scripts/verify.sh passed all ten local checks:
+10017 build jobs, 1361 umbrella modules, 1362 trust-scanned Lean files,
+2866 internal import edges, 8839 public axiom-audited declarations and
+10992 blueprint declarations. English checks passed for 18 documentation
+files, and links for 126 files with 11 local links. The absent Examples
+target was explicitly skipped, not claimed compiled.
+Full verification session 3671 and separate AFTER-build strict umbrella
+session 58169 exited zero and were reaped. The umbrella used trust zero,
+warnings as errors, autoImplicit false and default resource limits;
+its log is empty. The full verification log ends with
+All local verification checks passed.
+Full verification log SHA256:
+578d5263707e609e9d42d6c45193ac9a16f77d14a8fad98a00eaf41b8662a087.
+Independent staged-12-blob preflight passed. Only these four Verification
+suffixes are updated after gates; final saved-blob QA is required before
+the local checkpoint. No push.
