@@ -7,56 +7,47 @@ audit trail.
 
 ## Current operational frontier (2026-09-13)
 
-The SAME existing ten-minute heartbeat remains ACTIVE after the user's
-resumption; a later pause overrides it. Current integration: CYCLE 285,
-following verified C284 at 1dab614 (2026-09-13 PDT). No duplicate task,
-push, purchase or usage reset. The durable goal remains usageLimited;
-report actual executed work only, not uninterrupted work during gaps.
+The existing ten-minute heartbeat remains active after the user's
+resumption; a later pause overrides it. Current integration: CYCLE 286,
+following verified C285 at 246fec4. The durable goal is usageLimited;
+report executed work, not uninterrupted activity during gaps. No duplicate
+task, push, purchase or usage reset.
 
-C285 integrates C389--C395: EVERY-characteristic continuity of the actual
-fixed point; ACTUAL fully numerical derivative-step stability with all
-retained tails; specified-limit spatial control from proved iterate
-derivatives; the exact characteristic/spatial topology bridge; SAME-q
-joint time-position continuity at EVERY fixed velocity; one numerical
-contraction/forcing horizon; and a scalar forced-geometric envelope.
-Seven public theorems, no definitions; exact frozen sources below.
+C286 integrates C396--C400: the ACTUAL coupled derivative Cauchy proof;
+separate physical gain/frequency time-position continuity; a measurable
+actual derivative limit with uniform spatial convergence; genuine
+every-point derivatives of the SAME constructed fixed point; and the
+reverse physical-fixed-point bridge to finite interval-classical and
+mild solution records. Five public theorems, no definitions.
 
-C393 takes the minimum of separately proved horizons BEFORE initial data
-and keeps the SAME global q unchanged. Its zero-outside field retains a
-separate larger horizon, rather than falsely asserting a new zero mask.
-All working-interval cap, iterate, rate, convergence, fixed-point and
-characteristic fields remain. Initial genuine differentiability and its
-actual Gaussian derivative cap are explicit, without C1 strengthening.
-The preliminary mixed scratch/production C380 import ancestry was
-normalized before final strict/audit readiness; proof and data unchanged.
+The exact forcing u(n+1)=r*u(n)+2A*r^n is kept. With 0<r<sigma<1,
+the actual weighted derivative tail is
+(2B+2A/(sigma-r))*sigma^n/(1-sigma). Genuine uniform convergence, not
+boundedness alone, supplies the derivative of the actual density limit.
+All horizons precede initial data; SAME global q/D keep separate honest
+larger zero-extension horizons without remasking or extra weight reserve.
 
-C390 derives all eight actual coefficient time L1 facts and both physical
-output derivatives before its comparison. Its fully numerical bound is
-Gamma*Theta+Delta*Psi, including Q0 and Q3. C394 controls these exact
-coefficients on one pre-data horizon; C395 keeps geometric density forcing.
-These do NOT by themselves prove the physical derivative recurrence.
+C400 derives separate coefficient finiteness/real L1 and continuity,
+the actual characteristic equation and its genuine time-integrable
+mild consequence. Its explicit initialFinite premise follows from the
+existing initial Gaussian cap, not from an unrestricted real projection.
+Both endpoints and zero time are retained; no outside-time equation.
 
-NEXT-cycle ignored ownership, outside this C285 freeze:
-- Velocity worker C396: actual coupled derivative induction, geometric
-  derivative differences and every-point actual derivative Cauchy.
-- Interval worker C397: separate actual collision gain/frequency
-  time-position continuity from the specified density's new regularity.
-- Root: shared integration and the exact uniform-derivative-limit route.
-- Independent reviewer: bounded full-source and final saved-blob audits.
-Inspect actual source/receipts rather than repeating historical frontiers.
+Exclusive next-cycle ignored work:
+- Interval worker C402: retain the complete C399 q/D tuple and append
+  both C400 solution records, deriving all bridge premises.
+- Velocity worker C401: uniform finite ordinary Bol control for the SAME
+  specified mild q, via actual comparison with vacuum, localized
+  Volterra and exact scale removal. No assumed evolving unweighted norm.
+- Root: shared integration; independent reviewer: full-source/index audits.
 
-Joint fixed-v time-position continuity is not velocity regularity or
-everywhere differentiability. The new limit still needs actual mild
-identity and finite ordinary-Bol comparison class before C278 can
-identify it with the earlier solution. Pointwise Gaussian caps provide
-no spatial integrability on infinite volume. The earlier solution's
-TOTALIZED-gradient norm is not an everywhere genuine derivative.
-
-Full (A.5), source solution/gradient equivalence, external-flow existence,
-physical contexts, weighted (5.88), main estimates, full-horizon restart
-and Theorem 1 remain open. Literal covering is explicit, iff d<=4.
-Protected Fable files and its previously externally changed handoff
-remain untouched. The C285 block records verification status. No push.
+The new density and the earlier admitted solution remain distinct until
+the actual comparison hypotheses permit C278. Gaussian caps alone give
+no spatial integrability. Full-horizon restart, source solution/gradient
+equivalence, external-flow existence, physical contexts, weighted (5.88),
+main estimates, full (A.5) and Theorem 1 remain open. Literal covering
+is explicit, iff d<=4. Protected Fable files remain untouched.
+The C286 block below records actual verification status. No push.
 
 ### Historical operational snapshots (superseded by the current frontier)
 
@@ -12549,5 +12540,137 @@ Full verification session 96931 and the separate AFTER-build strict
 umbrella session 99421 both exited zero and were reaped. The umbrella
 used trust zero, warnings as errors, autoImplicit false and default
 resource limits; its log is empty. The full verification log ends with
+All local verification checks passed.
+Final saved-blob review is required before the local checkpoint. No push.
+
+## CYCLE 286: genuine derivative limit and the actual fixed-point equation
+
+Date: 2026-09-13 PDT / UTC. Previous verified checkpoint: C285 at
+246fec4c7246164896f1e9534b9c3b5bf2e9c645. The same ten-minute heartbeat
+remains active; a later pause overrides it. The durable goal remains
+usageLimited; only actual executed work is reported, not continuous
+execution during gaps. No duplicate automation, purchase, reset or push.
+
+Locked source: arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189 reread; page 188 visually checked. PDF SHA-256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Equation (1.13), transport in (A.6), the single decreasing Gaussian
+schedule and spatial differentiation following (A.10) remain literal.
+Full unnormalized sphere, partner volume and the positive kernel are kept.
+No paper definition, initial-gradient scope or target is changed.
+
+Five modules, 841 lines / 46074 bytes / 13 imports, add exactly FIVE
+public theorems, no definitions and three private helpers excluded from
+both registries. Promotion changes SEVEN import lines only (+63 bytes):
+C396 uses production C390/C394/C395; C398 uses production C396; C399 uses
+production C393/C398; C400 uses production C397. C397 is byte-identical.
+
+| Production file | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/PhysicalGaussianDerivativeCauchy.lean | 235 | 13125 | 5 | 1 | 1 | 549916de4bfa6e17b7d58272bb1f411f1a3626db842a40d5476ee765a9471468 |
+| Boltzmann/Estimates/PhysicalCollisionTimePositionContinuity.lean | 147 | 7886 | 1 | 1 | 1 | 44d700a755fbe71a15f3d73664a068c292754ccecf049c0360ab54be9d74315e |
+| Boltzmann/Estimates/PhysicalGaussianDerivativeLimit.lean | 176 | 9622 | 3 | 1 | 1 | 44737f72d838f01cd1866ec56f44183d6acd5e236f0864900d80207bf8e7ea76 |
+| Boltzmann/Estimates/PhysicalGaussianDifferentiableFixedPoint.lean | 146 | 8330 | 2 | 1 | 0 | 9559eff6f22ed1515f1f808225371b47131ec58a1538eed5bb89cba162376c94 |
+| Boltzmann/Estimates/PhysicalFixedPointCharacteristicEquation.lean | 137 | 7111 | 2 | 1 | 0 | e624c458754d50911f17001f5a4e48c6603bf2cd80fd0510498bb790349ca3e0 |
+
+Frozen scratch hashes, in C396--C400 order:
+ScratchC396PhysicalGaussianDerivativeCauchy.lean: a7744b7dd0651d2845ff75609ae2fef0aea0501eaa266014042346687d319f9b.
+ScratchC397PhysicalCollisionTimePositionContinuity.lean: 44d700a755fbe71a15f3d73664a068c292754ccecf049c0360ab54be9d74315e.
+ScratchC398PhysicalGaussianDerivativeLimit.lean: cbddefba47091f94a64da790cd4f22738f9cbeaffc60cef8e6f410fb9a7518e1.
+ScratchC399PhysicalGaussianDifferentiableFixedPoint.lean: 17b8856cf7c60a0d77a839c00c9eb8fa50f875535b8c2007846ada4fdfa85e52.
+ScratchC400PhysicalFixedPointCharacteristicEquation.lean: 674a5b1b56d082dfbaf840313ca72154e7d555bdfadce8cefed7ce7dd94b9c38.
+
+Exact public declarations, in the same source order:
+
+- Boltzmann.Kinetic.exists_pos_physicalFrozenGainLossIterate_gaussian_derivative_cauchy
+- Boltzmann.Kinetic.continuousOn_time_position_collisionGain_and_lossFrequency_of_pointwise_gaussian
+- Boltzmann.Kinetic.exists_pos_physicalFrozenGainLossIterate_measurable_gaussian_derivative_limit
+- Boltzmann.Kinetic.exists_pos_physicalGaussianLimit_differentiable_fixedPoint
+- Boltzmann.Kinetic.finiteIntervalClassical_and_intervalMild_of_physicalFixedPoint
+
+Proved dependency removal:
+
+- C396 proves the ACTUAL coupled derivative induction. Three genuine
+  horizons are intersected BEFORE initial data or indices. Every iterate
+  is genuinely differentiable before its canonical masked derivative is
+  used as a jointly measurable field. The actual recurrence is
+  u(0)=2B, u(n+1)=r*u(n)+2A*r^n. The density-error forcing is retained.
+  For 0<r<sigma<1, actual consecutive weighted derivative differences
+  are at most (2B+2A/(sigma-r))*sigma^n; actual CLM derivatives are Cauchy
+  at EVERY admitted time and phase point. No output derivative or
+  recurrence is assumed, and no Gaussian reserve is spent per index.
+- C397 proves separate finite gain and loss frequency, followed by joint
+  real time-position continuity at every fixed output velocity.
+  Actual individual full-product real L1 comes BEFORE each integral
+  identity and dominated continuity. Outgoing velocities are fixed after
+  partner/normal selection, so no velocity regularity is assumed.
+- C398 constructs ONE joint-measurable CLM limit of those actual masked
+  derivative fields. Its same-field initial value, outside-zero property
+  and Gaussian cap follow from actual limits. The weighted error to the
+  limit is at most (2B+2A/(sigma-r))*sigma^n/(1-sigma).
+  The weight is at least one; this tail PROVES uniform convergence in
+  ALL positions for each admitted t,v. The exact Mathlib derivative-limit
+  theorem yields genuine HasFDerivAt for any specified actual pointwise
+  value limit, without assuming continuous derivatives or choosing a
+  different density.
+- C399 attaches that consumer to the SAME C393 fixed point q, using its
+  actual iterate value convergence. One minimum is chosen before data.
+  Every C393 field survives, and q and D are retained globally unchanged.
+  Each has its own honest larger zero-extension horizon; neither is
+  remasked on the smaller working interval. The result is genuine
+  every-point spatial differentiability, including time zero, with
+  joint derivative measurability, its Gaussian cap and actual rates.
+- C400 proves the reverse physical-fixed-point implication to BOTH
+  FiniteIntervalClassicalBoltzmannSolution and IntervalMildBoltzmannSolution
+  for the SAME specified q. Its initial-finiteness premise is explicit
+  and recoverable from the existing initial Gaussian cap. Actual density
+  finiteness precedes loss=q*frequency; exact characteristic transport
+  identifies the physical step with the scalar flow. Separate continuous
+  coefficients give its genuine within-interval derivative. Actual
+  collision continuity supplies elapsed time L1 BEFORE the classical-to-
+  mild FTC. No desired equation, coefficient L1 or mild premise is added.
+  T=0 and both endpoints remain; no outside-time equation is asserted.
+
+Current exact boundary:
+The same constructed fixed point has a genuine spatial derivative, and
+the actual fixed-point-to-classical/mild bridge is proved. The next
+constructor C402 appends both solution records while retaining the whole
+C399 tuple; it is outside this freeze, not an additional existence premise.
+C401 independently constructs the ordinary-Bol bound for a specified
+actual mild density via comparison with vacuum, positive lattice weights
+and exact scale removal. Those next files are ignored worker-owned work.
+
+No ordinary Bol bound or old/new solution identification follows merely
+from the pointwise Gaussian cap. C278 needs finite uniform-in-time
+ordinary norms. Full-horizon restart, the general source solution/gradient
+equivalence, external hard-sphere-flow existence, physical contexts,
+weighted (5.88), Propositions 3.25, 7.2 and 6.1--6.3, quantitative rates,
+full classical (A.5) and Theorem 1 remain open. The existing literal
+unit-ball covering premise is explicit, iff d<=4; these Gaussian/flow
+lemmas introduce no new dimension restriction.
+
+Protected PDF and three Fable Lean hashes are unchanged. The externally
+changed ignored Fable handoff is preserved at its current hash
+c6341bfed87606de84632d493a27fd615750884464abc02d03dc6ed05e4286d8.
+Root alone owns production, registries, ledgers, shared builds and Git.
+Workers own uniquely named ignored sources, objects and receipts.
+
+Verification:
+All five frozen scratch modules passed strict compilation at default
+resource limits with trust zero, warnings as errors and autoImplicit
+false, and all five public declarations passed standard-trio axiom audits.
+Root and independent complete frozen-source semantic reviews passed.
+All five promoted production files passed fresh strict compilation with
+empty logs, in dependency order and at default resource limits.
+Fresh stable-index scripts/verify.sh passed all ten checks: 9983 build
+jobs, 1327 umbrella modules, 1328 trust-scanned Lean files, 2792 internal
+import edges, 8779 public axiom-audited declarations and 10932 blueprint
+declarations. English and link checks passed for 18 documentation files
+and 79 link-scanned files with 11 local links. The absent Examples target
+was explicitly skipped, not claimed compiled.
+Full verification session 59696 and separate AFTER-build strict umbrella
+session 84598 both exited zero and were reaped. The umbrella used trust
+zero, warnings as errors, autoImplicit false and default resource limits;
+its log is empty. The full verification log ends with
 All local verification checks passed.
 Final saved-blob review is required before the local checkpoint. No push.

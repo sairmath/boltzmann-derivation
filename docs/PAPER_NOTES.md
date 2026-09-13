@@ -1094,3 +1094,23 @@ continuous derivatives. Those hypotheses must be proved before using it.
 Actual collision coefficient continuity, limit mild identity, ordinary
 Bol control, C278 identification and full-horizon restart remain distinct.
 No full (A.5), general source equivalence or Theorem 1 is claimed.
+
+## C286: actual derivative convergence and the reverse physical equation
+
+The density-error forcing survives the actual derivative induction.
+A jointly measurable actual CLM limit has a proved uniform spatial tail;
+the exact uniform-derivative theorem gives genuine every-point derivatives
+of the SAME constructed density, without derivative continuity. Common
+horizons precede data, and the two global fields retain their distinct
+larger zero-extension horizons.
+
+The reverse physical fixed-point bridge now derives the characteristic
+equation and its real-L1 mild consequence. Individual collision integrals
+are finite before real identities, and actual time integrability precedes
+FTC. Initial finiteness remains explicit and follows from the initial cap.
+No arbitrary weak-solution convention is equated with this classical one.
+
+Uniform finite ordinary Bol control, old/new solution identification,
+full-horizon restart and full (A.5) remain separate. C401's weighted-vacuum
+route and C402's same-witness constructor are outside this freeze.
+No Proposition 7.2, Proposition 3.25 or Theorem 1 is claimed.
