@@ -7,63 +7,64 @@ audit trail.
 
 ## Current operational frontier (2026-09-12)
 
-USER RESUMED after the account switch on 2026-09-12. The existing
-ten-minute heartbeat remains ACTIVE, with no duplicate automation.
-A later stop takes priority. Current integration: CYCLE 279, following
-verified C278 at 649ef6d. No push, usage reset or purchase is authorized.
-The durable continuous-goal record remains usageLimited; only actually
-executed proof work is reported as progress.
+USER RESUMED after the account switch on 2026-09-12. The SAME existing
+ten-minute heartbeat remains ACTIVE; a later stop overrides it.
+Current integration: CYCLE 280, following verified C279 at fbf458a.
+No duplicate automation, push, usage reset or purchase is authorized.
+The durable goal record remains usageLimited; report actual work only.
 
-C279 proves separate STATIC spatial differentiation of actual physical
-gain and loss frequency under EXPLICIT genuine everywhere derivatives
-and Gaussian derivative bounds. Joint derivative measurability and
-value/derivative integrabilities are derived first. The generic frequency
-real-product bridge needs only its own finiteness and density measurability.
-These derivative premises are still NOT established for the existing q.
+C280 constructs one genuine physical positive step at the FINAL point,
+with backward initial point freeTransport(-t)z and actual coefficients
+at freeTransport(s-t)z. Nonnegativity precedes its exact ofReal bridge.
+An existing specified actual mild solution is a proved fixed point.
+The initial ENNReal value is recovered only where it is finite.
 
-The literal positive scalar attenuation flow now has exact integrating-
-factor, time-L1, positivity, initial-value, closed-interval ODE and
-uniqueness proofs. For the SAME specified actual mild density, actual
-gain/frequency continuity is DERIVED from its existing fields, and the
-literal positive gain-loss representation plus exact ofReal inverse
-are proved. No desired attenuation identity, new coefficient continuity,
-signed clipping, derivative continuity or velocity continuity is assumed.
-This constructs a representation of the existing solution, NOT a new
-iteration or differentiable limit. Full sphere and T=0 are retained.
+Under EXPLICIT joint density/derivative measurability and genuine
+everywhere spatial derivatives with Gaussian bounds at admitted times,
+the SAME physical step has the displayed true derivative. Actual
+gain/frequency derivative identities and integrable time envelopes are
+derived from the physical collision formulas. No desired replacement
+coefficient property, derivative continuity or C1 initial predicate is
+assumed. The genuine input derivative premises remain UNPROVED for q.
 
-C278's ORIGINAL-input-only uniqueness remains closed WITHIN the finite
+The exact scalar four-term stability bound is proved, retaining the
+gain-time-to-target frequency-difference tail and genuine integrability.
+The real and packaged physical steps are jointly time/phase measurable.
+Measurability of totalized integrals alone does NOT imply physical
+finiteness or time L1. No iteration invariant or limit is yet constructed.
+
+C278's original-input-only uniqueness remains closed WITHIN the finite
 interval-classical framework and explicit literal-cover boundary:
-two original solutions with the same initial probability density and
-common beta/T/A/B0, both essential bounds and original initial regularity,
-agree at EACH time and EVERY fixed velocity for spatial-AE positions.
-Their specified continuous representatives are equal EVERYWHERE.
-No equality at original exceptional positions or general solution-class
-bridge is claimed. Actual finite ordinary norms precede comparison.
+same initial probability data, common beta/T/A/B0, essential Gaussian
+bounds and original initial regularity imply EACH-time/EVERY-fixed-
+velocity spatial-AE equality of the original solutions. Their specified
+continuous representatives agree EVERYWHERE. Original exceptional values
+and general source solution-class equivalence are not identified.
 
-The ORIGINAL source still constructs ONE q preserving C273/C276:
+The original source still constructs ONE q preserving C273/C276:
 all-velocity spatial continuity and AE equality, actual mass, density
-norm, Gaussian/Lipschitz fields, same physical certificate and real
-Duhamel, characteristic classicality, joint measurable AE-gradient
-field, uniform small-shift norm and finite literal TOTALIZED-gradient
-ordinary norm. Totalized values are NOT everywhere HasGradientAt.
+norm, Gaussian/Lipschitz fields, same physical certificate and Duhamel,
+characteristic classicality, joint measurable AE-gradient field, small-
+shift norm control and finite TOTALIZED-gradient ordinary norm.
+Totalized values and Rademacher do NOT prove everywhere HasGradientAt.
 
-Next: differentiate the literal parameterized attenuation formula using
-true coefficient spatial derivatives and integrable time envelopes;
-then construct positive differentiable iterates and derivative convergence.
-Use ONE decreasing Gaussian weight schedule and derive finite ordinary
-Bol invariants; Gaussian caps alone do not supply spatial integrability.
-Do not require initial derivative continuity, use a C1 space, clip signed
-iterates or identify an unverified limit with q. C278 applies only after
-the limit's actual finite comparison class and mild identity are proved.
-A true time-restart bridge is still needed for the full horizon.
+Next: quantitative Gaussian VALUE and true DERIVATIVE invariants for
+the physical positive step along ONE decreasing weight schedule, plus
+the independent finite ordinary-Bol invariant. Preserve the exact s-to-t
+derivative tail and its duration when estimating the outer derivative.
+A Gaussian cap alone gives no spatial integrability on infinite volume.
+Then prove coupled density/derivative Cauchy convergence, true derivative
+limit, actual mild identity and finite comparison class BEFORE C278
+identification with q. A genuine time-restart bridge remains necessary.
+Do not spend a fresh fixed Gaussian reserve at each iterate.
 
 Full classical (A.5), general source solution-class equivalence, full
 physical contexts, weighted (5.88), main estimates and Theorem-1
-convergence remain open. Literal unit-cell covering remains explicit
-and holds iff d<=4. Protected Fable work is preserved. Root owns
-production, registries, ledgers, shared verification and local Git;
-workers use disjoint ignored scratch and own objects only.
-Five-module freezes and verification evidence are recorded below.
+convergence remain open. Literal unit-cell covering is explicit and
+holds iff d<=4. Protected Fable work is preserved. Root owns production,
+registries, ledgers, shared verification and local Git; workers use
+disjoint ignored scratch and their own objects. Six-module freeze and
+verification evidence are recorded below.
 
 ### Historical operational snapshots (superseded by the current frontier)
 
@@ -11556,6 +11557,166 @@ import edges, 8710 public axiom-audited declarations and 10863 blueprint
 declarations. Only Classical.choice, Quot.sound and propext occurred.
 English documentation passed for 18 files and documentation links passed
 for 40 files and 11 local links. The absent Examples target was explicitly
+skipped, not reported as compiled. The separate AFTER-build strict
+umbrella compile passed with an empty log. Final verification-only
+documentation actualization, fresh English/link/whitespace checks and
+independent saved-blob review complete the local checkpoint; no push.
+
+## CYCLE 280: differentiable physical positive step, stability and joint measurability
+
+Date: 2026-09-12 PDT / 2026-09-13 UTC. Previous verified checkpoint:
+C279 at fbf458a833fe6e4c53d0d5b54e79d7c750504fc3. The same ten-minute
+heartbeat remains ACTIVE; a later stop overrides it. No duplicate task,
+push, usage reset or purchase. The durable goal still reports usageLimited;
+only actual executed work is reported, with no completion percentage.
+
+Locked source: arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189 reread, with page 188 visually checked. PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+These exact implementation bridges support equation (1.13), characteristic
+formula (A.6), and spatial differentiation after (A.10). Neither the paper
+collision definition nor the original initial-gradient predicate changes.
+
+Six frozen modules, 973 lines / 51605 bytes / 14 imports, add exactly
+19 public declarations: 2 definitions and 17 theorems. Nine private
+helpers are excluded from public registries. Promotion changes only three
+import lines in C363/C367; the other four modules are byte-identical.
+C363 was previously proved in ignored scratch and is integrated here;
+C364--C368 supply the newly completed physical and stability dependencies.
+
+| Production file | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/FrozenGainLossSpatialDerivative.lean | 237 | 12355 | 3 | 1 | 3 | eb7c09a3b04eb12ff7db4042a8b07565a3ea76a025d537f1b9c553d2c7ae8ea5 |
+| Boltzmann/Estimates/CollisionGainLossParameterizedDerivative.lean | 191 | 10042 | 3 | 5 | 0 | c54145acb657bb46ee3f0ad70f03ca8c9a85c49f1c0236205b518f4585bfcfab |
+| Boltzmann/Estimates/FrozenGainLossStability.lean | 166 | 8862 | 2 | 4 | 3 | d820cf3440029bc66b0c6805be2aba112119df3b974c31ee8e0c6c057a979578 |
+| Boltzmann/Estimates/PhysicalFrozenGainLossStep.lean | 104 | 5190 | 1 | 6 | 0 | 72676db3ad3efc12576730513099132b8a1a6d1fc13fab2696f05a74105d491e |
+| Boltzmann/Estimates/PhysicalFrozenGainLossSpatialDerivative.lean | 171 | 9954 | 3 | 1 | 1 | d2885b246d7f2366ddf17334020f58df8e0e67372a6de7f479015af81b4dbbde |
+| Boltzmann/Estimates/PhysicalFrozenGainLossMeasurable.lean | 104 | 5202 | 2 | 2 | 2 | 8f4bb7d10039fd5de28a36ce2018f19fea0ce7412ebe389d00150978634202c4 |
+
+Scratch C363: c41fe4877abd4decc7cfa03dc8462a4ab49ef7761485f8e441521b47f9032e2b.
+Scratch C367: a202972c143e11b1a59593a8d4ce31533aba1102242fa61ae0000dd77be88ab7.
+Other scratch hashes equal their production hashes above. The C369
+elaboration diagnostic probe is NOT a production module or public advance.
+
+Public declarations in Boltzmann/Estimates/FrozenGainLossSpatialDerivative.lean:
+
+- Boltzmann.Kinetic.hasFDerivAt_frozenGainLossFlow_of_integrable_spatial_derivatives
+
+Public declarations in Boltzmann/Estimates/CollisionGainLossParameterizedDerivative.lean:
+
+- Boltzmann.Kinetic.measurable_collisionLossFrequency_with_parameter
+- Boltzmann.Estimates.measurable_collisionGainSpatialDerivativeIntegral_with_parameter
+- Boltzmann.Estimates.measurable_collisionLossFrequencySpatialDerivativeIntegral_with_parameter
+- Boltzmann.Estimates.hasFDerivAt_collisionGain_and_norm_le_of_gaussian_spatial_derivative
+- Boltzmann.Estimates.hasFDerivAt_collisionLossFrequency_and_norm_le_of_gaussian_spatial_derivative
+
+Public declarations in Boltzmann/Estimates/FrozenGainLossStability.lean:
+
+- Boltzmann.Kinetic.abs_exp_neg_sub_exp_neg_le
+- Boltzmann.Kinetic.abs_attenuation_sub_le_integral_abs_sub
+- Boltzmann.Kinetic.frozenGainLossFlow_stability_intervalIntegrable
+- Boltzmann.Kinetic.abs_frozenGainLossFlow_sub_le
+
+Public declarations in Boltzmann/Estimates/PhysicalFrozenGainLossStep.lean:
+
+- Boltzmann.Kinetic.physicalFrozenGainLossStepReal
+- Boltzmann.Kinetic.physicalFrozenGainLossStep
+- Boltzmann.Kinetic.physicalFrozenGainLossStepReal_nonneg
+- Boltzmann.Kinetic.physicalFrozenGainLossStep_finite_and_toReal
+- Boltzmann.Kinetic.physicalFrozenGainLossStep_zero
+- Boltzmann.Kinetic.IntervalMildBoltzmannSolution.physicalFrozenGainLossStep_eq
+
+Public declarations in Boltzmann/Estimates/PhysicalFrozenGainLossSpatialDerivative.lean:
+
+- Boltzmann.Kinetic.hasFDerivAt_physicalFrozenGainLossStep_of_gaussian_spatial_derivative
+
+Public declarations in Boltzmann/Estimates/PhysicalFrozenGainLossMeasurable.lean:
+
+- Boltzmann.Kinetic.measurable_physicalFrozenGainLossStepReal
+- Boltzmann.Kinetic.measurable_physicalFrozenGainLossStep
+
+Actual proved dependency removal:
+
+- C363 proves the exact spatial derivative of literal scalar attenuation
+  from genuine neighborhood coefficient derivatives and four true time-L1
+  envelopes. The derivative tail is uniformly bounded before multiplication
+  by merely integrable gain; no arbitrary L1-times-L1 inference occurs.
+- C364 proves arbitrary-parameter joint measurability of actual loss
+  frequency and the literal physical derivative integrals. Its final
+  consumers derive genuine physical gain/frequency derivatives and their
+  integrated exact 2*A*B and B Gaussian envelopes. Bare measurability of
+  a totalized integral remains explicitly separate from its integrability.
+- C365 proves the exact four-term comparison of two scalar flows, with
+  nonnegative frequencies but possibly signed initial values and gains.
+  It preserves the asymmetric absolute initial factor and actual gain
+  times the s-to-t frequency-difference tail. All weighted/difference/tail
+  integrals are genuinely integrable BEFORE subtraction and estimates.
+- C366 constructs the real physical step at FINAL point z, using initial
+  freeTransport(-t)z and actual coefficients at freeTransport(s-t)z.
+  Nonnegativity for t>=0 precedes its ofReal packaging, with an exact real
+  inverse. Initial ENNReal recovery explicitly needs finite initial value.
+  An existing specified mild solution is a proved fixed point of this SAME
+  step; this is not a construction of a fixed point or solution.
+- C367 instantiates scalar differentiation with ACTUAL physical gain,
+  frequency and derivative integrals. Density/derivative joint measurability
+  is explicit generic data; genuine everywhere derivatives and Gaussian
+  caps are required only at admitted times. Actual finite value majorants,
+  measurable coefficient fields, derivative identities and four constant
+  integrable time envelopes are DERIVED, not supplied as replacement
+  coefficients. Translated initial differentiation is at the exact backward
+  point. Both real and packaged steps have the SAME displayed derivative.
+- C368 proves joint time/phase measurability of those SAME actual steps
+  from measurable initial density and jointly measurable input density.
+  Moving-endpoint signed interval integrals are handled through exact
+  measurable Ioc indicators. No finite integral or physical coefficient
+  finiteness is inferred merely from measurability.
+
+The initial datum, every transport direction, full unnormalized sphere,
+partner-velocity measure and zero-time endpoint are retained. Initial or
+physical ENNReal finiteness is never inferred from mere packaging finiteness.
+No derivative continuity, velocity continuity, C1 initial space, extra
+source equation or signed clipping is added. C367's genuine input derivative
+hypotheses have still NOT been established for the current q.
+
+Engineering obstruction resolved without weakening:
+A default-limit C367 elaboration timeout was isolated to expected-type-driven
+unfolding while composing measurable coefficient families. Inferred
+intermediate theorem applications and compositions, followed by assigning
+the local coefficient types, resolve it. Explicit measurable maps and the
+identity translation simplification complete the same proof at DEFAULT
+limits. Diagnostic traces were removed before freezing; no heartbeat,
+recursion, linter or trust override was added.
+
+Exact next frontier:
+One physical positive differentiable step, its measurable output and the
+scalar stability prerequisite are NOW PROVED in their stated classes.
+This is not a Gaussian/ordinary-Bol invariant, a coupled density/derivative
+Cauchy theorem, a differentiable limit or current-q differentiability.
+Preserve ONE decreasing weight schedule above the unchanged original beta;
+a fresh fixed reserve per iteration is invalid. Quantitative derivative
+bounds must retain the actual s-to-t frequency-derivative tail rather than
+replace it by a full-horizon bound that can destroy useful time factors.
+A Gaussian cap alone does not give finite ordinary Bol norm on infinite
+spatial volume. Derive the actual limit mild identity and finite comparison
+class BEFORE C278 uniqueness identifies a limit with q, then prove the true
+time-restart bridge. General source solution-class equivalence, full
+physical contexts, weighted (5.88), Propositions 3.25, 7.2 and 6.1--6.3,
+quantitative rates, full classical (A.5) and Theorem-1 convergence remain
+open. Literal unit covering remains explicit and holds iff d<=4.
+Protected Fable work is preserved. Local verified checkpoints only.
+
+Verification:
+All six frozen scratch modules passed strict compilation at default
+resource limits with trust zero, warnings as errors and autoImplicit
+false. All nineteen public scratch declarations passed their axiom audits,
+and complete independent frozen-source semantic reviews passed. All six
+promoted production modules passed fresh strict compilation with empty
+logs. Fresh stable-index scripts/verify.sh passed all ten checks: 9952
+build jobs, 1296 modules, 1297 trust-audited Lean files, 2733 internal
+import edges, 8729 public axiom-audited declarations and 10882 blueprint
+declarations. Only Classical.choice, Quot.sound and propext occurred.
+English documentation passed for 18 files and documentation links passed
+for 45 files and 11 local links. The absent Examples target was explicitly
 skipped, not reported as compiled. The separate AFTER-build strict
 umbrella compile passed with an empty log. Final verification-only
 documentation actualization, fresh English/link/whitespace checks and

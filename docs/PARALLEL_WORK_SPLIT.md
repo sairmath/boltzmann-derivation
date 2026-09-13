@@ -1045,3 +1045,65 @@ Root owns production, registries, ledgers, shared verification and local
 Git. Workers stay in assigned disjoint ignored scratch and own objects.
 Protected Fable work is preserved. The SAME existing ten-minute heartbeat
 remains ACTIVE; a later stop overrides it, with no duplicate automation.
+
+## C280 division and next exact dependency
+
+Integrated C363--C368: generic literal attenuation derivative; actual
+parameterized physical coefficient derivatives; quantitative scalar
+stability; positive physical step and exact actual-mild fixed-point bridge;
+genuine spatial differentiation of that SAME step; and joint time/phase
+measurability of both real and packaged outputs. Nineteen public
+declarations are exactly registered. C369 was an ignored elaboration
+diagnostic only, not a production theorem or a separate mathematical step.
+
+The next theorem-facing route is a genuine Gaussian value/derivative
+invariant for the actual physical step on ONE decreasing weight schedule.
+Use the exact s-to-t derivative-frequency tail, including its duration,
+when controlling its product with gain. A full-horizon replacement can
+destroy the time factor needed by the estimate. Keep fixed kernel moment
+bounds separate from the iteration's unchanged weight reserve.
+
+Then derive ordinary-Bol invariants, coupled density/derivative Cauchy
+estimates, genuine derivative limit, actual physical mild identity and
+finite comparison class, followed by C278 identification and a true
+time-restart bridge. Do not strengthen merely differentiable initial
+data to C1, identify totalized gradients with true derivatives, silently
+clip signed iterates, or infer spatial integrability from a Gaussian cap.
+Current q's everywhere differentiability and full (A.5) remain open.
+
+Root owns production, registries, ledgers, shared verification and Git.
+Workers use assigned disjoint ignored scratch and own objects only.
+Protected Fable work and the SAME active ten-minute heartbeat remain;
+a later user pause immediately overrides continuation. No duplicate task.
+
+### C280 read-only proposed quantitative next step
+
+The next targets below are mathematical coefficient calculations, NOT
+registered or proved Lean declarations. Let J_b(v) be the literal physical
+kernel-times-partner-Gaussian product integral, let
+H=(collisionLocalizationMass (b/2) d).toReal and m=1+2/b. Existing moment
+bounds suggest J_b(v)<=H*(norm(v)+m). For ONE schedule beta(s)>=b>0 and
+beta(s)-beta(t)>=c*(t-s), with c>0, retain the exact derivative tail bound
+norm(J(s,t))<=B*(t-s)*J_b(v), not B*T*J_b(v).
+
+Proposed explicit coefficients are
+F(t)=H*(2*sqrt(t)/sqrt(c)+m*t),
+I(t)=H*(sqrt(t)/sqrt(c)+m*t),
+P(t)=H^2*(2*t/c+m^2*t^2), and
+Theta(t)=A0*I(t)+2*A*F(t)+A^2*P(t).
+The targeted one-step weighted bounds are
+value<=A0+A^2*F(t) and true derivative<=B0+B*Theta(t).
+The same-initial scalar comparison should yield
+weighted output difference<=delta*Theta(t) from a genuine weighted
+input difference cap delta. Each estimate needs its own exact physical
+real-integral and time-L1 proof; these displayed targets are not assumptions
+that may be inserted into a source theorem.
+
+The duration in the true tail is essential:
+r*exp(-c*r*norm(v)^2)*J_b(v)^2
+<=2*H^2/c+2*H^2*m^2*r.
+This avoids an artificial nonintegrable inverse-time bound. Small positive
+T can then be chosen to satisfy the actual value/derivative invariants and
+Theta(T)<1 once the estimates are proved. Derivative-Cauchy comparison,
+ordinary-Bol finiteness and full-horizon restarts remain separate obligations.
+No new fixed reserve per iterate or derivative continuity is permitted.
