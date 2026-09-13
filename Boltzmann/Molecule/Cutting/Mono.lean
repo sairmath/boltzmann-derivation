@@ -591,7 +591,8 @@ theorem monoProperty_of_upReaches_initial (M : RawIncidence)
     {fin : UpState M} (hreach : M.UpReaches (M.initialUpState) fin) :
     M.MonoProperty fin :=
   (M.monoProperty_upReaches hpath hacyclic hreg htop hbottom hreach
-    ⟨fun x hx => absurd hx (Finset.notMem_empty x), Or.inl ⟨rfl, rfl⟩⟩
+    ⟨fun x hx => absurd hx (Finset.notMem_empty x), Or.inl ⟨rfl, rfl⟩,
+      fun n hn => absurd hn.symm (Finset.singleton_ne_empty n)⟩
     (M.monoProperty_initialUpState h)).2
 
 

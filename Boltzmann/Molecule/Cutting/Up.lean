@@ -206,6 +206,14 @@ structure UpInvariant (M : RawIncidence) (st : UpState M) : Prop where
   anchor_spec : (st.anchor = ∅ ∧ st.focus = ∅) ∨
     ∃ n : M.Atom, st.anchor = {n} ∧
       st.focus = M.descendantsIn st.remaining n
+  /-- Definition 12.1(2) chooses a lowest degree-3 atom when there is one, and
+  otherwise a lowest atom of a molecule with no degree-2 and no degree-3 atom.
+  The anchor is cut first in phase (3), so this is recorded only while it
+  survives. -/
+  anchor_degree : ∀ n : M.Atom, st.anchor = {n} → n ∈ st.remaining →
+    M.degreeIn st.remaining n = 3 ∨
+      ∀ a ∈ st.remaining, M.degreeIn st.remaining a ≠ 2 ∧
+        M.degreeIn st.remaining a ≠ 3
 
 theorem descendantsIn_erase (M : RawIncidence) (S : Finset M.Atom)
     (n m : M.Atom) :
@@ -223,20 +231,58 @@ theorem descendantsIn_sdiff (M : RawIncidence) (S T : Finset M.Atom)
   simp only [mem_descendantsIn, Finset.mem_sdiff]
   tauto
 
+/-- While the anchor survives it is the highest atom of the focus, so it is the
+first atom of its phase to be cut. -/
+theorem eq_anchor_of_isHighestIn (M : RawIncidence) {st : UpState M}
+    (hinv : M.UpInvariant st) {n m : M.Atom} (hanchor : st.anchor = {n})
+    (hn : n ∈ st.remaining) (hhigh : M.IsHighestIn st.focus m) : m = n := by
+  classical
+  obtain ⟨n', hanchor', hfocus⟩ : ∃ n' : M.Atom, st.anchor = {n'} ∧
+      st.focus = M.descendantsIn st.remaining n' := by
+    rcases hinv.anchor_spec with ⟨_, hfe⟩ | h
+    · exact absurd (hfe ▸ hhigh.1) (Finset.notMem_empty m)
+    · exact h
+  have hnn : n' = n := by
+    have := hanchor'.symm.trans hanchor
+    exact Finset.singleton_injective this
+  subst hnn
+  have hnfocus : n' ∈ st.focus := by
+    rw [hfocus]; exact M.mem_descendantsIn_self hn
+  have hmfocus : m ∈ M.descendantsIn st.remaining n' := by
+    rw [← hfocus]; exact hhigh.1
+  rcases ((M.mem_descendantsIn st.remaining n' m).mp hmfocus).2 with hEq | hprec
+  · exact hEq
+  · exact absurd hprec (hhigh.2 n' hnfocus)
+
 /-- Legal steps preserve the structural invariant. -/
 theorem UpStep.upInvariant {st : UpState M} {A : Finset M.Atom}
     {st' : UpState M} (hstep : M.UpStep st A st') (hinv : M.UpInvariant st) :
     M.UpInvariant st' := by
   classical
+  have hanchorCut : ∀ {m : M.Atom} {R : Finset M.Atom},
+      M.IsHighestIn st.focus m → R ⊆ st.remaining → m ∉ R →
+      ∀ n : M.Atom, st.anchor = {n} → n ∈ R →
+        M.degreeIn R n = 3 ∨
+          ∀ a ∈ R, M.degreeIn R a ≠ 2 ∧ M.degreeIn R a ≠ 3 := by
+    intro m R hhigh hsub hm n hanchor hn
+    exact absurd (M.eq_anchor_of_isHighestIn hinv hanchor (hsub hn) hhigh ▸ hn)
+      hm
   cases hstep with
   | degTwo _ _ _ =>
-      exact ⟨fun x hx => absurd hx (Finset.notMem_empty x), Or.inl ⟨rfl, rfl⟩⟩
+      exact ⟨fun x hx => absurd hx (Finset.notMem_empty x), Or.inl ⟨rfl, rfl⟩,
+        fun n hn => absurd hn.symm (Finset.singleton_ne_empty n)⟩
   | @chooseDegThree n _ _ hlow =>
-      exact ⟨M.descendantsIn_subset _ _, Or.inr ⟨n, rfl, rfl⟩⟩
-  | @chooseAny n _ _ _ hlow =>
-      exact ⟨M.descendantsIn_subset _ _, Or.inr ⟨n, rfl, rfl⟩⟩
-  | @cutSingle m _ _ =>
-      refine ⟨?_, ?_⟩
+      refine ⟨M.descendantsIn_subset _ _, Or.inr ⟨n, rfl, rfl⟩, ?_⟩
+      intro n' hanchor _
+      have : n' = n := (Finset.singleton_injective hanchor.symm)
+      subst this
+      exact Or.inl (Finset.mem_filter.mp hlow.1).2
+  | @chooseAny n _ hdeg2 hdeg3 hlow =>
+      refine ⟨M.descendantsIn_subset _ _, Or.inr ⟨n, rfl, rfl⟩, ?_⟩
+      intro n' _ _
+      exact Or.inr fun a ha => ⟨hdeg2 a ha, hdeg3 a ha⟩
+  | @cutSingle m hhigh _ =>
+      refine ⟨?_, ?_, ?_⟩
       · intro x hx
         exact Finset.mem_erase.mpr
           ⟨(Finset.mem_erase.mp hx).1,
@@ -246,8 +292,10 @@ theorem UpStep.upInvariant {st : UpState M} {A : Finset M.Atom}
         · exact Or.inr ⟨n, hanchor, by
             simp only [hfocus]
             exact (M.descendantsIn_erase st.remaining n m).symm ▸ rfl⟩
-  | @cutPair m k _ _ _ _ _ _ =>
-      refine ⟨?_, ?_⟩
+      · exact hanchorCut hhigh (Finset.erase_subset m st.remaining)
+          (fun hm => (Finset.mem_erase.mp hm).1 rfl)
+  | @cutPair m k hhigh _ _ _ _ _ =>
+      refine ⟨?_, ?_, ?_⟩
       · intro x hx
         rw [Finset.mem_sdiff] at hx ⊢
         exact ⟨hinv.focus_subset hx.1, hx.2⟩
@@ -256,6 +304,8 @@ theorem UpStep.upInvariant {st : UpState M} {A : Finset M.Atom}
         · exact Or.inr ⟨n, hanchor, by
             simp only [hfocus]
             exact (M.descendantsIn_sdiff st.remaining {m, k} n).symm ▸ rfl⟩
+      · exact hanchorCut hhigh Finset.sdiff_subset
+          (fun hm => (Finset.mem_sdiff.mp hm).2 (by simp))
 
 /-- Every legal step of UP strictly decreases the measure. -/
 theorem UpStep.upMeasure_lt {st : UpState M} {A : Finset M.Atom}
@@ -379,7 +429,8 @@ theorem exists_terminal_upRun_initial (M : RawIncidence)
     ∃ fin : UpState M, M.UpReaches (M.initialUpState) fin ∧
       fin.remaining = ∅ :=
   M.exists_terminal_upRun hacyclic _
-    ⟨fun x hx => absurd hx (Finset.notMem_empty x), Or.inl ⟨rfl, rfl⟩⟩
+    ⟨fun x hx => absurd hx (Finset.notMem_empty x), Or.inl ⟨rfl, rfl⟩,
+      fun n hn => absurd hn.symm (Finset.singleton_ne_empty n)⟩
 
 end RawIncidence
 
