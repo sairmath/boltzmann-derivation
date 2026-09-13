@@ -172,6 +172,100 @@ theorem ovParent_of_seesAtom_top (M : RawIncidence) {p : M.Port}
   · exact ⟨high, M.portEdge p, hhigh,
       (M.edgeAtAtomOnSide_iff _ _ _).mpr ⟨p, rfl, hside, rfl⟩, hchain⟩
 
+
+/-! ## Ov-adjacency inside a cut state -/
+
+/-- **Definition 8.4(1) in a cut state.**  Definition 12.1(3) reads ov-parents
+and ov-children in the molecule as it stands after the previous cuts, so only
+maximal ov-segments that are still intact count: by Definition 8.3(2b) a
+destroyed segment carries only ends, and its surviving atoms are no longer
+ov-adjacent to anything. -/
+def OvParentIn (M : RawIncidence) (S : Finset M.Atom)
+    (parent child : M.Atom) : Prop :=
+  ∃ p : M.Port, M.portAtom p = parent ∧ M.portSide p = .bottom ∧
+    M.SegmentIntact S (M.portEdge p) ∧ child ≠ parent ∧ M.SeesAtom p child
+
+/-- Ov-adjacency in a cut state refines ov-adjacency in the molecule. -/
+theorem ovParent_of_ovParentIn (M : RawIncidence) {S : Finset M.Atom}
+    {parent child : M.Atom} (h : M.OvParentIn S parent child) :
+    M.OvParent parent child := by
+  obtain ⟨p, hatom, hside, _, _, hsees⟩ := h
+  exact hatom ▸ M.ovParent_of_seesAtom_bottom hside hsees
+
+/-- Both atoms of a state ov-adjacency survive in that state. -/
+theorem mem_of_ovParentIn (M : RawIncidence) {S : Finset M.Atom}
+    {parent child : M.Atom} (h : M.OvParentIn S parent child) :
+    parent ∈ S ∧ child ∈ S := by
+  obtain ⟨p, hatom, _, hintact, _, hsees⟩ := h
+  exact ⟨hatom ▸ hintact (M.portAtom_mem_segmentAtoms p),
+    hintact (M.mem_segmentAtoms_of_seesAtom hsees)⟩
+
+
+
+/-! ## Turning a sight line around -/
+
+/-- An atom seen from a bottom port carries a top port on the same maximal
+ov-segment, from which the original atom is seen. -/
+theorem exists_top_port_of_seesAtom_bottom (M : RawIncidence) {p : M.Port}
+    (hside : M.portSide p = .bottom) {b : M.Atom} (h : M.SeesAtom p b) :
+    ∃ q : M.Port, M.portAtom q = b ∧ M.portSide q = .top ∧
+      M.SameMaximalOvSegment (M.portEdge p) (M.portEdge q) ∧
+      M.SeesAtom q (M.portAtom p) := by
+  rcases h with ⟨_, low, hlow, hchain⟩ | ⟨htop, _⟩
+  · obtain ⟨q, hqatom, hqside, hqedge⟩ := M.exists_port_of_edgeAtAtomOnSide hlow
+    refine ⟨q, hqatom, hqside, ?_, ?_⟩
+    · refine M.sameMaximalOvSegment_symm ?_
+      rw [hqedge]
+      exact Relation.ReflTransGen.mono (fun _ _ hstep => Or.inl hstep) _ _ hchain
+    · refine Or.inr ⟨hqside, M.portEdge p, ?_, ?_⟩
+      · exact (M.edgeAtAtomOnSide_iff _ _ _).mpr ⟨p, rfl, hside, rfl⟩
+      · rw [hqedge]; exact hchain
+  · rw [hside] at htop
+    exact absurd htop (fun hEq => Side.noConfusion hEq)
+
+/-- An atom seen from a top port carries a bottom port on the same maximal
+ov-segment, from which the original atom is seen. -/
+theorem exists_bottom_port_of_seesAtom_top (M : RawIncidence) {p : M.Port}
+    (hside : M.portSide p = .top) {b : M.Atom} (h : M.SeesAtom p b) :
+    ∃ q : M.Port, M.portAtom q = b ∧ M.portSide q = .bottom ∧
+      M.SameMaximalOvSegment (M.portEdge p) (M.portEdge q) ∧
+      M.SeesAtom q (M.portAtom p) := by
+  rcases h with ⟨hbot, _⟩ | ⟨_, high, hhigh, hchain⟩
+  · rw [hside] at hbot
+    exact absurd hbot (fun hEq => Side.noConfusion hEq)
+  · obtain ⟨q, hqatom, hqside, hqedge⟩ := M.exists_port_of_edgeAtAtomOnSide hhigh
+    refine ⟨q, hqatom, hqside, ?_, ?_⟩
+    · rw [hqedge]
+      exact Relation.ReflTransGen.mono (fun _ _ hstep => Or.inl hstep) _ _ hchain
+    · refine Or.inl ⟨hqside, M.portEdge p, ?_, ?_⟩
+      · exact (M.edgeAtAtomOnSide_iff _ _ _).mpr ⟨p, rfl, hside, rfl⟩
+      · rw [hqedge]; exact hchain
+
+/-- The witness port of a state ov-adjacency, seen from the child. -/
+theorem exists_top_port_of_ovParentIn (M : RawIncidence) {S : Finset M.Atom}
+    {parent child : M.Atom} (h : M.OvParentIn S parent child) :
+    ∃ q : M.Port, M.portAtom q = child ∧ M.portSide q = .top ∧
+      M.SegmentIntact S (M.portEdge q) ∧
+      parent ∈ M.segmentAtoms (M.portEdge q) ∧ parent ≠ child := by
+  obtain ⟨p, hatom, hside, hintact, hne, hsees⟩ := h
+  obtain ⟨q, hqatom, hqside, hqsame, hqsees⟩ :=
+    M.exists_top_port_of_seesAtom_bottom hside hsees
+  refine ⟨q, hqatom, hqside, (M.segmentIntact_congr S hqsame).mp hintact, ?_,
+    Ne.symm hne⟩
+  rw [← hatom]
+  exact M.mem_segmentAtoms_of_seesAtom hqsees
+
+/-- The witness port of a state ov-adjacency, seen from the parent. -/
+theorem exists_bottom_port_of_ovParentIn (M : RawIncidence)
+    {S : Finset M.Atom} {parent child : M.Atom}
+    (h : M.OvParentIn S parent child) :
+    ∃ q : M.Port, M.portAtom q = parent ∧ M.portSide q = .bottom ∧
+      M.SegmentIntact S (M.portEdge q) ∧
+      child ∈ M.segmentAtoms (M.portEdge q) ∧ child ≠ parent := by
+  obtain ⟨p, hatom, hside, hintact, hne, hsees⟩ := h
+  exact ⟨p, hatom, hside, hintact, M.mem_segmentAtoms_of_seesAtom hsees, hne⟩
+
+
 end RawIncidence
 
 end Boltzmann.Molecule

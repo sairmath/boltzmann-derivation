@@ -129,7 +129,8 @@ theorem mem_descendantsIn_self (M : RawIncidence) {S : Finset M.Atom}
 has degree 3 in the current state. -/
 def HasDegThreeOvNeighbour (M : RawIncidence) (S : Finset M.Atom)
     (m : M.Atom) : Prop :=
-  ∃ k ∈ S, k ≠ m ∧ M.degreeIn S k = 3 ∧ (M.OvParent k m ∨ M.OvParent m k)
+  ∃ k ∈ S, k ≠ m ∧ M.degreeIn S k = 3 ∧
+    (M.OvParentIn S k m ∨ M.OvParentIn S m k)
 
 /-! ## Configurations and legal steps -/
 
@@ -141,6 +142,10 @@ structure UpState (M : RawIncidence) where
   /-- The surviving part of the set `Sn` fixed in Definition 12.1(2); empty
   exactly when the algorithm is between phases. -/
   focus : Finset M.Atom
+  /-- The atom `n` chosen in Definition 12.1(2), as a singleton, or the empty
+  set between phases.  Proposition 12.2(1) states its monotonicity property in
+  terms of `Sn \ {n}`, which is `focus \ anchor`. -/
+  anchor : Finset M.Atom
 
 /-- One legal step of Definition 12.1, recording the subset cut as free.  The
 two `choose` constructors are the bookkeeping of Definition 12.1(2), which cuts
@@ -149,31 +154,31 @@ inductive UpStep (M : RawIncidence) :
     UpState M → Finset M.Atom → UpState M → Prop
   | degTwo {st : UpState M} {n : M.Atom} :
       st.focus = ∅ → n ∈ st.remaining → M.degreeIn st.remaining n = 2 →
-      UpStep M st {n} ⟨st.remaining.erase n, ∅⟩
+      UpStep M st {n} ⟨st.remaining.erase n, ∅, ∅⟩
   | chooseDegThree {st : UpState M} {n : M.Atom} :
       st.focus = ∅ →
       (∀ m ∈ st.remaining, M.degreeIn st.remaining m ≠ 2) →
       M.IsLowestIn
         (st.remaining.filter fun m => M.degreeIn st.remaining m = 3) n →
-      UpStep M st ∅ ⟨st.remaining, M.descendantsIn st.remaining n⟩
+      UpStep M st ∅ ⟨st.remaining, M.descendantsIn st.remaining n, {n}⟩
   | chooseAny {st : UpState M} {n : M.Atom} :
       st.focus = ∅ →
       (∀ m ∈ st.remaining, M.degreeIn st.remaining m ≠ 2) →
       (∀ m ∈ st.remaining, M.degreeIn st.remaining m ≠ 3) →
       M.IsLowestIn st.remaining n →
-      UpStep M st ∅ ⟨st.remaining, M.descendantsIn st.remaining n⟩
+      UpStep M st ∅ ⟨st.remaining, M.descendantsIn st.remaining n, {n}⟩
   | cutSingle {st : UpState M} {m : M.Atom} :
       M.IsHighestIn st.focus m →
       ¬ (M.degreeIn st.remaining m = 3 ∧
           M.HasDegThreeOvNeighbour st.remaining m) →
-      UpStep M st {m} ⟨st.remaining.erase m, st.focus.erase m⟩
+      UpStep M st {m} ⟨st.remaining.erase m, st.focus.erase m, st.anchor⟩
   | cutPair {st : UpState M} {m k : M.Atom} :
       M.IsHighestIn st.focus m →
       M.degreeIn st.remaining m = 3 →
       k ∈ st.remaining → k ≠ m → M.degreeIn st.remaining k = 3 →
-      (M.OvParent k m ∨ M.OvParent m k) →
+      (M.OvParentIn st.remaining k m ∨ M.OvParentIn st.remaining m k) →
       UpStep M st {m, k}
-        ⟨st.remaining \ {m, k}, st.focus \ {m, k}⟩
+        ⟨st.remaining \ {m, k}, st.focus \ {m, k}, st.anchor⟩
 
 /-- The one-step reachability relation of the algorithm UP. -/
 def UpNext (M : RawIncidence) (st st' : UpState M) : Prop :=
@@ -190,35 +195,67 @@ noncomputable def upMeasure (M : RawIncidence) (st : UpState M) : ℕ := by
   classical
   exact 2 * st.remaining.card + (if st.focus = ∅ then 1 else 0)
 
-/-- The focus set stays inside the remaining set. -/
-theorem UpStep.focus_subset {st : UpState M} {A : Finset M.Atom}
-    {st' : UpState M} (hstep : M.UpStep st A st')
-    (hsub : st.focus ⊆ st.remaining) : st'.focus ⊆ st.remaining := by
-  classical
-  cases hstep with
-  | degTwo _ _ _ => exact fun x hx => absurd hx (Finset.notMem_empty x)
-  | chooseDegThree _ _ _ => exact M.descendantsIn_subset _ _
-  | chooseAny _ _ _ _ => exact M.descendantsIn_subset _ _
-  | cutSingle _ _ => exact fun x hx => hsub (Finset.mem_of_mem_erase hx)
-  | cutPair _ _ _ _ _ => exact fun x hx => hsub (Finset.mem_sdiff.mp hx).1
+/-- The structural invariant of a configuration of UP: the focus is a set of
+surviving atoms, and it is exactly the set of surviving descendants of the atom
+chosen in Definition 12.1(2), which the anchor records. -/
+structure UpInvariant (M : RawIncidence) (st : UpState M) : Prop where
+  /-- Only surviving atoms are still to be processed. -/
+  focus_subset : st.focus ⊆ st.remaining
+  /-- Either the algorithm is between phases, or the focus is the surviving
+  part of the descendant set `Sn` of Definition 12.1(2). -/
+  anchor_spec : (st.anchor = ∅ ∧ st.focus = ∅) ∨
+    ∃ n : M.Atom, st.anchor = {n} ∧
+      st.focus = M.descendantsIn st.remaining n
 
-/-- Legal steps preserve the invariant that the focus is a surviving set. -/
-theorem UpStep.focus_subset_remaining {st : UpState M} {A : Finset M.Atom}
-    {st' : UpState M} (hstep : M.UpStep st A st')
-    (hsub : st.focus ⊆ st.remaining) : st'.focus ⊆ st'.remaining := by
+theorem descendantsIn_erase (M : RawIncidence) (S : Finset M.Atom)
+    (n m : M.Atom) :
+    M.descendantsIn (S.erase m) n = (M.descendantsIn S n).erase m := by
+  classical
+  ext x
+  simp only [mem_descendantsIn, Finset.mem_erase]
+  tauto
+
+theorem descendantsIn_sdiff (M : RawIncidence) (S T : Finset M.Atom)
+    (n : M.Atom) :
+    M.descendantsIn (S \ T) n = M.descendantsIn S n \ T := by
+  classical
+  ext x
+  simp only [mem_descendantsIn, Finset.mem_sdiff]
+  tauto
+
+/-- Legal steps preserve the structural invariant. -/
+theorem UpStep.upInvariant {st : UpState M} {A : Finset M.Atom}
+    {st' : UpState M} (hstep : M.UpStep st A st') (hinv : M.UpInvariant st) :
+    M.UpInvariant st' := by
   classical
   cases hstep with
-  | degTwo _ _ _ => exact fun x hx => absurd hx (Finset.notMem_empty x)
-  | chooseDegThree _ _ _ => exact M.descendantsIn_subset _ _
-  | chooseAny _ _ _ _ => exact M.descendantsIn_subset _ _
-  | cutSingle _ _ =>
-      intro x hx
-      exact Finset.mem_erase.mpr
-        ⟨(Finset.mem_erase.mp hx).1, hsub (Finset.mem_of_mem_erase hx)⟩
-  | cutPair _ _ _ _ _ =>
-      intro x hx
-      rw [Finset.mem_sdiff] at hx ⊢
-      exact ⟨hsub hx.1, hx.2⟩
+  | degTwo _ _ _ =>
+      exact ⟨fun x hx => absurd hx (Finset.notMem_empty x), Or.inl ⟨rfl, rfl⟩⟩
+  | @chooseDegThree n _ _ hlow =>
+      exact ⟨M.descendantsIn_subset _ _, Or.inr ⟨n, rfl, rfl⟩⟩
+  | @chooseAny n _ _ _ hlow =>
+      exact ⟨M.descendantsIn_subset _ _, Or.inr ⟨n, rfl, rfl⟩⟩
+  | @cutSingle m _ _ =>
+      refine ⟨?_, ?_⟩
+      · intro x hx
+        exact Finset.mem_erase.mpr
+          ⟨(Finset.mem_erase.mp hx).1,
+            hinv.focus_subset (Finset.mem_of_mem_erase hx)⟩
+      · rcases hinv.anchor_spec with ⟨hanchor, hfocus⟩ | ⟨n, hanchor, hfocus⟩
+        · exact Or.inl ⟨hanchor, by simp [hfocus]⟩
+        · exact Or.inr ⟨n, hanchor, by
+            simp only [hfocus]
+            exact (M.descendantsIn_erase st.remaining n m).symm ▸ rfl⟩
+  | @cutPair m k _ _ _ _ _ _ =>
+      refine ⟨?_, ?_⟩
+      · intro x hx
+        rw [Finset.mem_sdiff] at hx ⊢
+        exact ⟨hinv.focus_subset hx.1, hx.2⟩
+      · rcases hinv.anchor_spec with ⟨hanchor, hfocus⟩ | ⟨n, hanchor, hfocus⟩
+        · exact Or.inl ⟨hanchor, by simp [hfocus]⟩
+        · exact Or.inr ⟨n, hanchor, by
+            simp only [hfocus]
+            exact (M.descendantsIn_sdiff st.remaining {m, k} n).symm ▸ rfl⟩
 
 /-- Every legal step of UP strictly decreases the measure. -/
 theorem UpStep.upMeasure_lt {st : UpState M} {A : Finset M.Atom}
@@ -313,7 +350,7 @@ theorem exists_upStep (M : RawIncidence) (hacyclic : M.ParentAcyclic)
 surviving set, a legal execution of UP reaches a configuration with no atom
 left, that is, the whole molecule has been cut. -/
 theorem exists_terminal_upRun (M : RawIncidence) (hacyclic : M.ParentAcyclic)
-    (st : UpState M) (hsub : st.focus ⊆ st.remaining) :
+    (st : UpState M) (hinv : M.UpInvariant st) :
     ∃ fin : UpState M, M.UpReaches st fin ∧ fin.remaining = ∅ := by
   classical
   generalize hmeasure : M.upMeasure st = fuel
@@ -326,14 +363,14 @@ theorem exists_terminal_upRun (M : RawIncidence) (hacyclic : M.ParentAcyclic)
         obtain ⟨A, st', hstep⟩ := M.exists_upStep hacyclic st hne
         have hlt : M.upMeasure st' < fuel := by
           rw [← hmeasure]
-          exact hstep.upMeasure_lt hsub
+          exact hstep.upMeasure_lt hinv.focus_subset
         obtain ⟨fin, hreach, hfin⟩ :=
-          ih (M.upMeasure st') hlt st' (hstep.focus_subset_remaining hsub) rfl
+          ih (M.upMeasure st') hlt st' (hstep.upInvariant hinv) rfl
         exact ⟨fin, Relation.ReflTransGen.head ⟨A, hstep⟩ hreach, hfin⟩
 
 /-- The initial configuration of UP on a whole molecule. -/
 def initialUpState (M : RawIncidence) : UpState M :=
-  ⟨Finset.univ, ∅⟩
+  ⟨Finset.univ, ∅, ∅⟩
 
 /-- **Definition 12.1 applied to the whole molecule.**  UP has a legal
 execution that cuts every atom. -/
@@ -341,9 +378,8 @@ theorem exists_terminal_upRun_initial (M : RawIncidence)
     (hacyclic : M.ParentAcyclic) :
     ∃ fin : UpState M, M.UpReaches (M.initialUpState) fin ∧
       fin.remaining = ∅ :=
-  M.exists_terminal_upRun hacyclic _ (by
-    intro x hx
-    exact absurd hx (Finset.notMem_empty x))
+  M.exists_terminal_upRun hacyclic _
+    ⟨fun x hx => absurd hx (Finset.notMem_empty x), Or.inl ⟨rfl, rfl⟩⟩
 
 end RawIncidence
 
