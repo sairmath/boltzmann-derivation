@@ -65,6 +65,17 @@ unit of degree, on the side that Definition 8.3(2b) prescribes.
 | Proposition 12.2(3) | `Cutting/Prop123.lean` | `upTrace_of_countedRun`, `countFour_le_one`, `isFull_of_countFour_pos`, `counts_of_tree`, `countPair_pos` |
 | Proposition 12.2(4) | `Cutting/Prop124.lean` | `splitting124` with proved coverage, `isGoodPiece_single_of_part_zero_of_*`, `isGoodPiece_thirtyThreeA_of_fixedEnds_dist_gt` |
 | Section 12.2 refined layers | `Cutting/RefinedLayers.lean` | Definition 12.8 and the layer-interval notations |
+| Lemmas 12.6 and 12.7, Propositions 12.9 and 12.10 | `Cutting/Section122.lean` | `lemma126*`, `lemma127*`, `proposition129*`, `proposition1210*` |
+| Definition 11.1, Lemma 11.6, Proposition 11.24 | `Cutting/Section11Support.lean` | `Definition111TwoLayerModel`, `lemma116*`, `toy*` |
+| Definition 12.12, Proposition 12.13 | `Cutting/LayerSelection.lean` | `Definition1212Upper`, `Definition1212`, `Proposition1213Bounds`, `definition1212_exists_*` |
+| Definition 12.14, Proposition 12.15 | `Cutting/UDMolecule.lean` | `UDMolecule`, `definition1214*`, the clauses of Proposition 12.15 with (12.23) to (12.25) |
+| Definition 12.16, Proposition 12.17 | `Cutting/Prop1217.lean` | `definition1216*`, `proposition1217*`, the residual interface for Proposition 12.18 |
+| Propositions 12.3, 12.5, 12.11 | `Cutting/GainBranches.lean` | the (PL) argument, Definition 12.4, and the branch statements |
+| Run history and Remark 8.17 | `Cutting/RunHistory.lean` | `UpRun`, `exists_creating_step`, `exists_prior_free_end`, `upRun_pieceIsElementary`, `exists_complete_countedRun` |
+| Proposition 12.2, bundled | `Cutting/Proposition122.lean` | `proposition122_of_countedRun`, `proposition122` |
+| Proposition 12.2(2) and (3) for DOWN | `Cutting/Prop122Down.lean` | `downCountFour_le_one`, `downIdentity_twelve_one`, `downProposition1223_first`, `downProposition1223_second` |
+| Proposition 12.2 for DOWN, bundled | `Cutting/Proposition122Down.lean` | `proposition122Down_of_countedRun`, `proposition122Down` |
+| Proposition 12.2(4) over an execution | `Cutting/Prop124Run.lean` | `prop124Run*` |
 
 UP is formalized as a nondeterministic legal-step relation on configurations,
 exactly as Definition 12.1 writes it: "a lowest atom" and "a highest remaining
@@ -90,7 +101,7 @@ one for complete executions.
 | Gate | State |
 | --- | --- |
 | C0, real free/fixed cutting | complete |
-| C1, UP/DOWN and Proposition 12.2 | clauses (1), (2), (3) complete; (4) complete per sub-case, global assembly pending |
+| C1, UP/DOWN and Proposition 12.2 | complete for UP and for DOWN; clause (4) per sub-case and over an execution |
 | C2, refined layers and preliminary branches | Definition 12.8 done, the propositions of Section 12.2 pending |
 | C3, layer selection and Proposition 12.15 | pending |
 | C4, Proposition 12.17 and the residual interface | pending |
@@ -124,22 +135,19 @@ Proposition 12.2 clause by clause:
 
 ## Remaining gaps
 
-1. **Proposition 12.2(4), global form.** The per-case implications and the
-   run-history machinery are proved; the statement quantified over an execution
-   is not yet assembled.
-2. **Section 12.2 propositions.** `RefinedLayers.lean` has Definition 12.8 and
+1. **Section 12.2 propositions.** `RefinedLayers.lean` has Definition 12.8 and
    the layer-interval notations; Lemmas 12.6 and 12.7 and Propositions 12.9 and
    12.10 are not proved.
-3. **C3 and C4.** Definition 12.12 with Proposition 12.13, Definition 12.14 with
+2. **C3 and C4.** Definition 12.12 with Proposition 12.13, Definition 12.14 with
    Proposition 12.15 and inequalities (12.23) to (12.25), and Definition 12.16
    with Proposition 12.17 are untouched.
-4. **Section 11 support.** Lemma 11.6 and the layer-selection support for
+3. **Section 11 support.** Lemma 11.6 and the layer-selection support for
    Proposition 11.24 are not formalized.
-5. **Propositions 12.3, 12.5, 12.11.** The preliminary gain branches of Section
+4. **Propositions 12.3, 12.5, 12.11.** The preliminary gain branches of Section
    12.1 are not formalized.
-6. **Proposition 10.4(2)** is carried as the named hypothesis `NoTwoOvSegments`
+5. **Proposition 10.4(2)** is carried as the named hypothesis `NoTwoOvSegments`
    rather than derived; it belongs to Section 10 and is Codex's.
-7. **Multigraph cycles.** `TreeCount.lean` defines a cycle as a cycle of the
+6. **Multigraph cycles.** `TreeCount.lean` defines a cycle as a cycle of the
    simple bond graph together with the absence of loop bonds and of parallel
    bonds. The equivalence with the closed-walk definition on the bond multigraph
    is recorded in that module's docstring and is not proved.

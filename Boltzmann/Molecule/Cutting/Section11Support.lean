@@ -322,6 +322,236 @@ theorem rho_le_crossing_symm
 
 end Definition111TwoLayerModel
 
+
+/-! ## The induced bond multigraph of a selected atom set -/
+
+open Boltzmann.Combinatorics
+
+/-- The bond multigraph induced by a selected atom set: the vertices are the
+selected atoms and the edges are the literal bond identities with both
+endpoints selected, so parallel bonds are not collapsed. -/
+noncomputable def toyBondGraph (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (A : Finset M.Atom) :
+    FiniteUndirectedMultigraph (M.AtomIn A) (M.BondIn hbond A) where
+  endpoints bond :=
+    Sym2.mk
+      ⟨hbond.parentAtom bond.1,
+        ((M.mem_bondsWithin hbond A bond.1).mp bond.2).1⟩
+      ⟨hbond.childAtom bond.1,
+        ((M.mem_bondsWithin hbond A bond.1).mp bond.2).2⟩
+
+/-- An edge of the induced bond multigraph connects exactly the endpoint pair
+recorded by Definition 3.13. -/
+theorem toy_toyBondGraph_connects_iff (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (A : Finset M.Atom)
+    (bond : M.BondIn hbond A) (a b : M.AtomIn A) :
+    (M.toyBondGraph hbond A).Connects bond a b ↔
+      M.BondConnectsWithin hbond A bond a b := by
+  obtain ⟨hp, hc⟩ := (M.mem_bondsWithin hbond A bond.1).mp bond.2
+  constructor
+  · intro h
+    have h' : (Sym2.mk (⟨hbond.parentAtom bond.1, hp⟩ : M.AtomIn A)
+        ⟨hbond.childAtom bond.1, hc⟩) = Sym2.mk a b := h
+    rcases Sym2.eq_iff.mp h' with ⟨h₁, h₂⟩ | ⟨h₁, h₂⟩
+    · exact Or.inl ⟨congrArg Subtype.val h₁, congrArg Subtype.val h₂⟩
+    · exact Or.inr ⟨congrArg Subtype.val h₁, congrArg Subtype.val h₂⟩
+  · intro h
+    show (Sym2.mk (⟨hbond.parentAtom bond.1, hp⟩ : M.AtomIn A)
+        ⟨hbond.childAtom bond.1, hc⟩) = Sym2.mk a b
+    rcases h with ⟨h₁, h₂⟩ | ⟨h₁, h₂⟩
+    · exact Sym2.eq_iff.mpr (Or.inl ⟨Subtype.ext h₁, Subtype.ext h₂⟩)
+    · exact Sym2.eq_iff.mpr (Or.inr ⟨Subtype.ext h₁, Subtype.ext h₂⟩)
+
+/-- Adjacency in the induced bond multigraph is Definition 3.13's induced
+bond adjacency. -/
+theorem toy_toyBondGraph_adjacent_iff (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (A : Finset M.Atom)
+    (a b : M.AtomIn A) :
+    (M.toyBondGraph hbond A).Adjacent a b ↔ M.BondAdjacent a.1 b.1 := by
+  rw [M.bondAdjacent_iff_exists_bondIn_connects hbond A a b]
+  constructor
+  · rintro ⟨bond, h⟩
+    exact ⟨bond, (M.toy_toyBondGraph_connects_iff hbond A bond a b).mp h⟩
+  · rintro ⟨bond, h⟩
+    exact ⟨bond, (M.toy_toyBondGraph_connects_iff hbond A bond a b).mpr h⟩
+
+/-- Connectivity in the induced bond multigraph is Definition 3.13's induced
+bond connectivity. -/
+theorem toy_toyBondGraph_sameComponent_iff (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (A : Finset M.Atom)
+    (a b : M.AtomIn A) :
+    (M.toyBondGraph hbond A).SameComponent a b ↔
+      M.SameBondComponentWithin A a b := by
+  constructor
+  · intro h
+    induction h with
+    | rel x y hxy =>
+        exact Relation.EqvGen.rel _ _
+          ((M.toy_toyBondGraph_adjacent_iff hbond A x y).mp hxy)
+    | refl x => exact Relation.EqvGen.refl _
+    | symm _ _ _ ih => exact Relation.EqvGen.symm _ _ ih
+    | trans _ _ _ _ _ ih₁ ih₂ => exact Relation.EqvGen.trans _ _ _ ih₁ ih₂
+  · intro h
+    induction h with
+    | rel x y hxy =>
+        exact Relation.EqvGen.rel _ _
+          ((M.toy_toyBondGraph_adjacent_iff hbond A x y).mpr hxy)
+    | refl x => exact Relation.EqvGen.refl _
+    | symm _ _ _ ih => exact Relation.EqvGen.symm _ _ ih
+    | trans _ _ _ _ _ ih₁ ih₂ => exact Relation.EqvGen.trans _ _ _ ih₁ ih₂
+
+/-- The induced bond multigraph has Definition 3.13's component count. -/
+theorem toy_toyBondGraph_card_component (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (A : Finset M.Atom) :
+    Fintype.card (M.toyBondGraph hbond A).Component =
+      M.bondComponentNumber A := by
+  classical
+  have hequiv : (M.toyBondGraph hbond A).Component ≃ M.BondComponent A :=
+    Quotient.congrRight fun x y =>
+      M.toy_toyBondGraph_sameComponent_iff hbond A x y
+  have hcard := Fintype.card_congr hequiv
+  unfold bondComponentNumber
+  exact hcard
+
+/-- The circuit rank of the induced bond multigraph is Definition 3.13's
+recollision number. -/
+theorem toy_toyBondGraph_circuitRank_eq (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (A : Finset M.Atom) :
+    (M.toyBondGraph hbond A).circuitRank = M.recollisionNumber hbond A := by
+  classical
+  unfold FiniteUndirectedMultigraph.circuitRank recollisionNumber
+  rw [M.card_bondIn hbond A, M.card_atomIn A,
+    M.toy_toyBondGraph_card_component hbond A]
+
+/-! ## Connectivity that avoids one bond identity -/
+
+/-- Induced bond adjacency realized by some bond identity other than the
+excluded one. -/
+def ToyAdjacentAvoiding (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (A : Finset M.Atom)
+    (excluded : M.BondEdge) (a b : M.AtomIn A) : Prop :=
+  ∃ bond : M.BondIn hbond A, bond.1 ≠ excluded ∧
+    M.BondConnectsWithin hbond A bond a b
+
+/-- Induced bond connectivity that never uses the excluded bond identity. -/
+def ToyConnectedAvoiding (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (A : Finset M.Atom)
+    (excluded : M.BondEdge) (a b : M.AtomIn A) : Prop :=
+  Relation.EqvGen (M.ToyAdjacentAvoiding hbond A excluded) a b
+
+/-- Connectivity inside a subset that misses an endpoint of the excluded bond
+is connectivity of the ambient set avoiding that bond. -/
+theorem toy_connectedAvoiding_of_sameBondComponentWithin (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {A C : Finset M.Atom}
+    (hsub : C ⊆ A) {excluded : M.BondEdge}
+    (hexcl : hbond.parentAtom excluded ∉ C ∨ hbond.childAtom excluded ∉ C)
+    {x y : M.AtomIn C} (h : M.SameBondComponentWithin C x y) :
+    M.ToyConnectedAvoiding hbond A excluded
+      ⟨x.1, hsub x.2⟩ ⟨y.1, hsub y.2⟩ := by
+  induction h with
+  | rel u v huv =>
+      obtain ⟨bond, hconn⟩ :=
+        (M.bondAdjacent_iff_exists_bondIn_connects hbond C u v).mp huv
+      obtain ⟨hp, hc⟩ := (M.mem_bondsWithin hbond C bond.1).mp bond.2
+      have hmemA : bond.1 ∈ M.bondsWithin hbond A :=
+        (M.mem_bondsWithin hbond A bond.1).mpr ⟨hsub hp, hsub hc⟩
+      refine Relation.EqvGen.rel _ _ ⟨⟨bond.1, hmemA⟩, ?_, ?_⟩
+      · intro hEq
+        rcases hexcl with hexcl | hexcl
+        · exact hexcl (hEq ▸ hp)
+        · exact hexcl (hEq ▸ hc)
+      · rcases hconn with ⟨h₁, h₂⟩ | ⟨h₁, h₂⟩
+        · exact Or.inl ⟨h₁, h₂⟩
+        · exact Or.inr ⟨h₁, h₂⟩
+  | refl u => exact Relation.EqvGen.refl _
+  | symm _ _ _ ih => exact Relation.EqvGen.symm _ _ ih
+  | trans _ _ _ _ _ ih₁ ih₂ => exact Relation.EqvGen.trans _ _ _ ih₁ ih₂
+
+/-- **Deleting one connectivity-redundant edge.**  If every connection of a
+finite multigraph survives the deletion of one edge identity, then the graph
+has positive circuit rank.  The hypothesis `hcard` says that exactly one edge
+identity has been dropped. -/
+theorem toy_one_le_circuitRank_of_redundant_edge {V : Type*} {E : Type*}
+    [Fintype V] [Fintype E] (G : FiniteUndirectedMultigraph V E)
+    (kept : Finset E) (hcard : kept.card + 1 = Fintype.card E)
+    (hsame : ∀ x y : V, G.SameComponent x y →
+      (G.edgeSubgraph kept).SameComponent x y) :
+    1 ≤ G.circuitRank := by
+  have hcomponent : Fintype.card (G.edgeSubgraph kept).Component =
+      Fintype.card G.Component :=
+    Fintype.card_congr (Quotient.congrRight fun x y =>
+      ⟨fun h => G.sameComponent_of_edgeSubgraph kept h, hsame x y⟩)
+  have hedge : Fintype.card {edge : E // edge ∈ kept} = kept.card :=
+    Fintype.card_coe kept
+  have hnonneg := (G.edgeSubgraph kept).circuitRank_nonneg
+  unfold FiniteUndirectedMultigraph.circuitRank at hnonneg ⊢
+  rw [hedge, hcomponent] at hnonneg
+  have hcardInt : (kept.card : ℤ) + 1 = (Fintype.card E : ℤ) := by
+    exact_mod_cast hcard
+  omega
+
+/-- **The cycle criterion behind Lemma 11.6.**  If a bond of `A` still joins
+its two endpoints after that bond identity itself is forbidden, then `A` has
+positive recollision number, that is, `A` is not a forest. -/
+theorem toy_one_le_recollisionNumber_of_redundant_bond (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (A : Finset M.Atom)
+    (bond : M.BondIn hbond A) {a b : M.AtomIn A}
+    (hconnects : M.BondConnectsWithin hbond A bond a b)
+    (havoid : M.ToyConnectedAvoiding hbond A bond.1 a b) :
+    1 ≤ M.recollisionNumber hbond A := by
+  classical
+  have hkeptMem : ∀ e : M.BondIn hbond A, e.1 ≠ bond.1 →
+      e ∈ Finset.univ.erase bond := by
+    intro e hne
+    refine Finset.mem_erase.mpr ⟨?_, Finset.mem_univ e⟩
+    intro hEq
+    exact hne (congrArg Subtype.val hEq)
+  have hsurvive : ∀ x y : M.AtomIn A,
+      M.ToyConnectedAvoiding hbond A bond.1 x y →
+      ((M.toyBondGraph hbond A).edgeSubgraph
+        (Finset.univ.erase bond)).SameComponent x y := by
+    intro x y h
+    induction h with
+    | rel u v huv =>
+        obtain ⟨e, hne, hconn⟩ := huv
+        refine Relation.EqvGen.rel _ _ ⟨⟨e, hkeptMem e hne⟩, ?_⟩
+        exact (M.toy_toyBondGraph_connects_iff hbond A e u v).mpr hconn
+    | refl u => exact Relation.EqvGen.refl _
+    | symm _ _ _ ih => exact Relation.EqvGen.symm _ _ ih
+    | trans _ _ _ _ _ ih₁ ih₂ => exact Relation.EqvGen.trans _ _ _ ih₁ ih₂
+  have hkey : ∀ x y : M.AtomIn A,
+      (M.toyBondGraph hbond A).SameComponent x y →
+      ((M.toyBondGraph hbond A).edgeSubgraph
+        (Finset.univ.erase bond)).SameComponent x y := by
+    intro x y h
+    induction h with
+    | rel u v huv =>
+        obtain ⟨e, hconn⟩ := huv
+        by_cases hne : e.1 = bond.1
+        · have hEq : e = bond := Subtype.ext hne
+          have huv' : M.BondConnectsWithin hbond A bond u v := by
+            rw [hEq] at hconn
+            exact (M.toy_toyBondGraph_connects_iff hbond A bond u v).mp hconn
+          rcases huv'.order_eq_or_swap hconnects with ⟨h₁, h₂⟩ | ⟨h₁, h₂⟩
+          · rw [h₁, h₂]
+            exact hsurvive a b havoid
+          · rw [h₁, h₂]
+            exact Relation.EqvGen.symm _ _ (hsurvive a b havoid)
+        · exact Relation.EqvGen.rel _ _ ⟨⟨e, hkeptMem e hne⟩, hconn⟩
+    | refl u => exact Relation.EqvGen.refl _
+    | symm _ _ _ ih => exact Relation.EqvGen.symm _ _ ih
+    | trans _ _ _ _ _ ih₁ ih₂ => exact Relation.EqvGen.trans _ _ _ ih₁ ih₂
+  have hkeptCard : (Finset.univ.erase bond).card + 1 =
+      Fintype.card (M.BondIn hbond A) := by
+    rw [Finset.card_erase_of_mem (Finset.mem_univ bond), Finset.card_univ]
+    have hpos : 0 < Fintype.card (M.BondIn hbond A) :=
+      Fintype.card_pos_iff.mpr ⟨bond⟩
+    omega
+  have hrank := toy_one_le_circuitRank_of_redundant_edge
+    (M.toyBondGraph hbond A) (Finset.univ.erase bond) hkeptCard hkey
+  rw [M.toy_toyBondGraph_circuitRank_eq hbond A] at hrank
+  exact hrank
+
 end RawIncidence
 
 end Boltzmann.Molecule

@@ -1197,9 +1197,12 @@ import Boltzmann.Molecule.Cutting.OvOrder
 import Boltzmann.Molecule.Cutting.PieceShape
 import Boltzmann.Molecule.Cutting.Prop1217
 import Boltzmann.Molecule.Cutting.Prop122
+import Boltzmann.Molecule.Cutting.Prop122Down
 import Boltzmann.Molecule.Cutting.Prop123
 import Boltzmann.Molecule.Cutting.Prop124
+import Boltzmann.Molecule.Cutting.Prop124Run
 import Boltzmann.Molecule.Cutting.Proposition122
+import Boltzmann.Molecule.Cutting.Proposition122Down
 import Boltzmann.Molecule.Cutting.RefinedLayers
 import Boltzmann.Molecule.Cutting.Regular
 import Boltzmann.Molecule.Cutting.RunHistory
