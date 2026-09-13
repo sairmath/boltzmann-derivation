@@ -45,6 +45,7 @@ import Boltzmann.Estimates.BolSpatialEssentialLocalization
 import Boltzmann.Estimates.BolToL1
 import Boltzmann.Estimates.BoundedVolterraGronwall
 import Boltzmann.Estimates.CharacteristicGainUpperBound
+import Boltzmann.Estimates.CharacteristicSpatialContinuity
 import Boltzmann.Estimates.ClippedMaxwellianRepresentative
 import Boltzmann.Estimates.CollisionAECongruence
 import Boltzmann.Estimates.CollisionCharacteristicContinuity
@@ -97,6 +98,7 @@ import Boltzmann.Estimates.FixedVelocityLossLocalization
 import Boltzmann.Estimates.FixedVelocitySpatialEssentialGain
 import Boltzmann.Estimates.FixedVelocitySpatialEssentialLoss
 import Boltzmann.Estimates.FixedVelocitySpatialIncrementCollision
+import Boltzmann.Estimates.ForcedGeometricEnvelope
 import Boltzmann.Estimates.FreeTransportBolNorm
 import Boltzmann.Estimates.FreeTransportGaussianShell
 import Boltzmann.Estimates.FrozenGainLossDerivativeStability
@@ -176,6 +178,8 @@ import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
 import Boltzmann.Estimates.ParameterizedEssSup
 import Boltzmann.Estimates.ParameterizedSpatialDerivative
 import Boltzmann.Estimates.PhysicalCollisionDerivativeDifference
+import Boltzmann.Estimates.PhysicalDerivativeContractionTime
+import Boltzmann.Estimates.PhysicalDerivativeStepDifference
 import Boltzmann.Estimates.PhysicalFrozenGainLossCharacteristicContinuity
 import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianDerivativeBound
 import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianStability
@@ -188,8 +192,11 @@ import Boltzmann.Estimates.PhysicalGaussianDensityLimit
 import Boltzmann.Estimates.PhysicalGaussianDerivativeIterates
 import Boltzmann.Estimates.PhysicalGaussianInvariantTime
 import Boltzmann.Estimates.PhysicalGaussianIterateCauchy
+import Boltzmann.Estimates.PhysicalGaussianLimitCharacteristic
 import Boltzmann.Estimates.PhysicalGaussianLimitFixedPoint
+import Boltzmann.Estimates.PhysicalGaussianLimitJointContinuity
 import Boltzmann.Estimates.PhysicalGaussianLimitRate
+import Boltzmann.Estimates.PhysicalGaussianLimitSpatialControl
 import Boltzmann.Estimates.PhysicalGaussianValueInvariant
 import Boltzmann.Estimates.PointwiseCandidateDuhamel
 import Boltzmann.Estimates.PointwiseCollisionSpatialLipschitz

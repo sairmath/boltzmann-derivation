@@ -1071,3 +1071,26 @@ True derivative convergence, actual limit mild equation, finite ordinary
 Bol norm and identification with the earlier solution remain separate.
 Every-characteristic continuity and physical derivative-step stability
 are next-cycle ignored work. Full (A.5) and Theorem 1 are not claimed.
+
+## C285: actual regularity and derivative stability still precede a derivative limit
+
+The SAME actual Gaussian fixed point now has every-characteristic
+continuity and spatial Lipschitz bounds, and hence joint time-position
+continuity at every fixed velocity. The common horizon is a genuine
+minimum chosen before initial data; the global density is not remasked
+and its old zero-outside horizon is recorded separately. No velocity
+regularity or derivative of the limit is inferred from Lipschitz control.
+
+Actual same-initial physical steps have genuine output derivatives with
+weighted difference Gamma*Theta+Delta*Psi. All actual individual time L1
+and derivative representatives precede comparison; Q0/Q3 and 4*A*B*P
+remain. A pre-data numerical horizon controls Psi, and the scalar forced
+envelope retains density-error forcing. The actual coupled derivative
+induction is a separate C396 task, not part of this production freeze.
+
+The exact Mathlib uniform-derivative-limit API requires actual uniform
+derivative convergence and actual value convergence; it does not require
+continuous derivatives. Those hypotheses must be proved before using it.
+Actual collision coefficient continuity, limit mild identity, ordinary
+Bol control, C278 identification and full-horizon restart remain distinct.
+No full (A.5), general source equivalence or Theorem 1 is claimed.
