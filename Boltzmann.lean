@@ -37,6 +37,7 @@ import Boltzmann.Estimates.BolLocalSupSpatialBridge
 import Boltzmann.Estimates.BolLocalizationDyadicSum
 import Boltzmann.Estimates.BolLocalizationMultiplicity
 import Boltzmann.Estimates.BolLocalizationShift
+import Boltzmann.Estimates.BolNormFatou
 import Boltzmann.Estimates.BolNormParameterMeasurable
 import Boltzmann.Estimates.BolNormTimeSpatialRegularity
 import Boltzmann.Estimates.BolSpatialEssentialLocalization
@@ -62,6 +63,7 @@ import Boltzmann.Estimates.CommonParameterRepresentativeMeasurable
 import Boltzmann.Estimates.CommonParameterSpatialRepresentative
 import Boltzmann.Estimates.CommonVelocityDuhamel
 import Boltzmann.Estimates.CommonVelocitySpatialRepresentative
+import Boltzmann.Estimates.CoordinateQuotientBolControl
 import Boltzmann.Estimates.DuhamelAECongruence
 import Boltzmann.Estimates.DuhamelCharacteristicContinuity
 import Boltzmann.Estimates.DyadicDisplacementShell
@@ -236,6 +238,7 @@ import Boltzmann.Estimates.SpatialWeightedGain
 import Boltzmann.Estimates.SpatialWeightedMass
 import Boltzmann.Estimates.TensorDifference
 import Boltzmann.Estimates.TimeJointSpatialGradient
+import Boltzmann.Estimates.TotalizedSpatialGradientBolBound
 import Boltzmann.Estimates.TwoParticle
 import Boltzmann.Estimates.WeightedBolPreliminary
 import Boltzmann.Estimates.WeightedBolTimeKernel
@@ -947,12 +950,14 @@ import Boltzmann.Kinetic.PaperSolution
 import Boltzmann.Kinetic.StandingBound
 import Boltzmann.Main.ActualAllVelocityBolRepresentative
 import Boltzmann.Main.ActualClassicalGradientRepresentative
+import Boltzmann.Main.ActualIncrementGradientBolRepresentative
 import Boltzmann.Main.ActualPointwiseAllVelocityBolRepresentative
 import Boltzmann.Main.ActualPointwiseDuhamelRepresentative
 import Boltzmann.Main.ActualTimeJointAllVelocityRepresentative
 import Boltzmann.Main.AllVelocityBolNormBridge
 import Boltzmann.Main.AllVelocitySpatialRepresentative
 import Boltzmann.Main.CharacteristicUniformSpatialRepresentative
+import Boltzmann.Main.ClosedHorizonIncrementPropagation
 import Boltzmann.Main.ClosedTimeContextFamily
 import Boltzmann.Main.CommonClosedTimeContextFamily
 import Boltzmann.Main.CommonClosedTimeTerminalAggregateBoundary
@@ -1029,8 +1034,10 @@ import Boltzmann.Main.Proposition518RepresentationNeutralRawAggregateBoundary
 import Boltzmann.Main.Proposition518RepresentationNeutralZeroTimeBridge
 import Boltzmann.Main.ReservedSpatialEssentialVolterra
 import Boltzmann.Main.ReservedWeightFreeTransport
+import Boltzmann.Main.SameRepresentativeIncrementPropagation
 import Boltzmann.Main.SameRepresentativeReservedGaussian
 import Boltzmann.Main.SameRepresentativeReservedNorm
+import Boltzmann.Main.SameRepresentativeTotalizedGradientNorm
 import Boltzmann.Main.SpatialDuhamelRepresentative
 import Boltzmann.Main.SpatialEssentialDensityBound
 import Boltzmann.Main.SpatialLipschitzRepresentative

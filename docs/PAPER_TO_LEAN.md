@@ -16175,3 +16175,155 @@ All local verification checks passed. The AFTER-build strict umbrella
 also exited zero with an empty log. Final documentation, whitespace and
 exact saved-blob checks follow before the local-only checkpoint;
 only these four identical Verification paragraphs change after gates.
+
+## CYCLE 276: uniform increments and a same-q totalized-gradient norm
+
+This cycle follows clean verified C275 at 682ee30.
+Source: locked arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189, exact norm (1.15), JOINT initial bound (1.17), and the actual
+increment and gradient discussion after (A.10). Locked PDF SHA-256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Definitions, quantifier dependencies, closed carriers, measures and
+normalizations are unchanged. The existing ten-minute heartbeat remains
+ACTIVE after the user's resumption; no duplicate task or push.
+
+The original source now produces ONE representative retaining ALL C273
+properties and additionally satisfying uniform small-shift ordinary Bol
+bounds at the ORIGINAL beta and a finite ordinary norm for its literal
+TOTALIZED spatial gradient. The gradient-function convention is explicit:
+mathlib's gradient equals the genuine derivative where differentiable
+and is zero otherwise. This is NOT everywhere spatial differentiability,
+not a bound for the canonical limsup field at its exceptional points,
+and not a claim that the paper's full classical (A.5) is complete.
+
+1. SameRepresentativeIncrementPropagation assembles genuine C275
+   increment Volterra evolution, original-source SAME-q Gaussian reserve,
+   reserved density norm, actual scalar measurability and half-singular
+   time L1. Finite background, free coefficient, collision coefficient
+   and evolving increment norm precede EVERY real conversion. The actual
+   initial free term is linear in norm(h); proved scalar Gronwall gives
+     Bol_reserved(t)(delta_h q(t))
+       <= ofReal(norm(h))*theoremOneSpatialIncrementBolCoefficient,
+   uniformly in norm(h)<=1 and all admitted t, for T>0. The coefficient
+   depends only on beta,T,A,B0,d, not h,t,q. No desired norm, evolution
+   or integrability premise is inserted. Even q's point finiteness is
+   derived from its genuine reserved Gaussian cap.
+2. BolNormFatou proves the exact lower-limit chain at arbitrary extended
+   values: every weighted phase-point inequality implies the ORIGINAL
+   closed-cell supremum inequality, then genuine counting-measure Fatou
+   gives sum(liminf)<=liminf(sum). The lattice is actually countable.
+   No measurability or spatial/velocity regularity of phase functions is
+   needed. Its uniform-bound consumer uses liminf, NOT an upper bound
+   on an arbitrary limsup, and assumes no derivative interpretation.
+3. TotalizedSpatialGradientBolBound supplies the genuine interpretation
+   needed by that bridge: at differentiability points actual positive
+   coordinate quotients converge to actual Riesz-gradient coordinates;
+   otherwise the EXISTING literal mathlib gradient is zero. The resulting
+   weighted lower-liminf bound and exact finite-coordinate/lattice sum
+   yield ordinary gradient-function norm <= d*B from actual quotient
+   norms <= B. Finite B gives genuine finite gradient norm. No new mask,
+   gradient definition, AE invariance of ordinary norms or identification
+   with canonical exceptional-point limsups is used.
+4. ClosedHorizonIncrementPropagation handles T=0 by SAME mild.initial_eq
+   and the true LOCAL initial increment bound at the reserved weight.
+   The final numerical coefficient directly dominates the finite initial
+   radius-three lattice coefficient. The zero-horizon collision
+   coefficient is not assumed finite or used in a Volterra argument.
+   Together with the positive branch this gives all T>=0, then the
+   proved beta<=reserved(t) comparison returns the unchanged target beta.
+5. CoordinateQuotientBolControl proves exact extended homogeneity through
+   the original local supremum and lattice sum, including 0 and infinity.
+   For r=1/(n+1), the real radius is positive and at most one, and the
+   actual shift r*e_i has exactly norm r. Only this finite positive
+   scale is canceled before multiplication by the possibly infinite
+   bound. Actual small-shift control therefore bounds EVERY normalized
+   coordinate quotient, without differentiability, finiteness, covering
+   or measurability hypotheses on the real phase function.
+6. SameRepresentativeTotalizedGradientNorm composes the unchanged
+   original-source small-shift bound, exact coordinate normalization and
+   true lower-limit gradient bridge for the SPECIFIED q. It proves
+     Bol_beta(norm(totalized actual spatial gradient q(t)))
+       <= d*theoremOneSpatialIncrementBolCoefficient,
+   with actual finiteness, uniformly in admitted time including T=0.
+   A second theorem adds the separately proved SAME-q density norm to
+   give a genuine finite JOINT numerical bound. It does not discharge
+   an arbitrary legacy gradientBound predicate or infer every-point
+   HasGradientAt. Explicit beta/F/B arguments avoid the first prototype's
+   elaboration timeout without increasing the default resource limits.
+7. ActualIncrementGradientBolRepresentative invokes the complete C273
+   representative theorem ONCE and preserves its entire conclusion
+   for the SAME q and SAME physical finiteQ certificates. Joint
+   measurability supplies slice measurability. The actual mild record
+   is rebuilt from the retained initial equality and every-point L1/
+   Duhamel fields. The new uniform small-shift and finite TOTALIZED
+   gradient norm are then appended. Every prior property remains:
+   actual mass, source equality EACH time/EACH velocity spatial-AE,
+   ordinary density norm, Gaussian/Lipschitz bounds, full Duhamel,
+   characteristic-classical equation, jointly measurable canonical
+   gradient field and EACH-time/EACH-velocity genuine spatial-AE
+   derivative witnesses. No witness is merged, replaced or selected again.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Main/SameRepresentativeIncrementPropagation.lean | 185 | 10294 | 6 | 3 | 0 | 9a3f8450a32e59926f2bbe12a3f5e111a2ee164312c1c800e359c58ebb7951f7 |
+| Boltzmann/Estimates/BolNormFatou.lean | 76 | 3530 | 3 | 2 | 0 | cb04b2d9c9403250e3780e30045e2104ce6a710824920e373c15dec1ed17ab4c |
+| Boltzmann/Estimates/TotalizedSpatialGradientBolBound.lean | 149 | 7789 | 3 | 4 | 1 | e8156be829b14d82ac729ac2b92e994a2847b641c3020f0dade457519ae96440 |
+| Boltzmann/Main/ClosedHorizonIncrementPropagation.lean | 131 | 6651 | 1 | 3 | 0 | 6b883300e30a9a7cf5acc74d63f7e9a3182109778aead4e1a5c418ec63796617 |
+| Boltzmann/Estimates/CoordinateQuotientBolControl.lean | 82 | 3523 | 2 | 2 | 0 | 2f59c6c8208b994e040d6075e8c40fb45c43b1d3f050a13fdb7ab25f01f51a77 |
+| Boltzmann/Main/SameRepresentativeTotalizedGradientNorm.lean | 121 | 6670 | 3 | 2 | 0 | 9b0462b29732f0d20ed70e793f2fc94d37f6f064dd69633d10f8906e43eb592a |
+| Boltzmann/Main/ActualIncrementGradientBolRepresentative.lean | 133 | 8156 | 2 | 1 | 0 | 0cfa1527d429b9e3981bbbdb09023557958d7fe6141eb9a7c5bfd4de33f3000e |
+
+Seven modules: 877 lines / 46613 bytes / 20 imports / 17 explicit public
+declarations (1 definition and 16 theorems) / 1 private theorem.
+Both registries append exactly these 17 FQNs once in source order;
+the private helper is excluded. Six scratch-import substitutions add
+39 bytes; three sources are byte-identical to their frozen scratches.
+Promotion changes only resolved imports, not mathematical bodies.
+Root and independent reviewers read all complete frozen sources.
+
+Remaining exact frontier:
+The SAME-q uniform actual increment estimate and numerical ordinary
+TOTALIZED-gradient norm bound are NOW CLOSED, including zero horizon
+and original beta. Historical entries listing these numeric dependencies
+as open are superseded by the precise statements above.
+The genuine every-point spatial derivative remains UNPROVED. Original
+initial regularity explicitly requires actual derivatives everywhere;
+Rademacher does not upgrade evolved spatial-AE witnesses to every point.
+Ordinary Bol norms are not AE-invariant, so the bound is not transferred
+to the unmasked canonical limsup field at nondifferentiability points.
+
+A conservative next route is an actual differentiated physical-collision
+formula under explicitly genuine spatial derivatives and Gaussian
+derivative bounds, deriving measurability and integration prerequisites.
+It is a generic helper, not proof that the current q has those derivatives.
+Actual Picard/derivative convergence and uniqueness identification with
+SAME q, or an equally exact route, are still required for everywhere
+classical regularity. No initial derivative continuity or velocity
+continuity may silently become an original-source hypothesis.
+C348 (static physical-Q differentiation) and C349 (parameterized genuine
+derivative measurability) are disjoint ignored work OUTSIDE this checkpoint.
+
+Full classical (A.5), general source solution-class equivalence, full
+physical contexts, weighted (5.88), Propositions 3.25, 7.2 and 6.1--6.3,
+quantitative rates and Theorem-1 convergence remain open. The unchanged
+literal unit-ball cover stays explicit and holds iff d<=4.
+Protected Fable work is preserved. Any later stop takes priority.
+Local checkpoints only; no push.
+
+Verification:
+All seven frozen scratch and production modules passed strict compilation
+at default resource limits with trust zero, warnings as errors and
+autoImplicit false; successful compile logs are empty. All-public axiom
+audits and complete independent semantic reviews passed. Stable-index
+verification passed all ten gates: 9931 build jobs, 1275 modules, 1276
+trust-audited Lean files, 2689 internal edges, 8662 audited declarations
+and 10815 blueprint declarations. Only propext, Classical.choice and
+Quot.sound occur. English checks passed for 18 files; documentation links
+passed for 32 files and 11 links. Gate 9 explicitly skipped the absent
+Examples target; this is not an examples compilation. The log ends with
+All local verification checks passed. The AFTER-build strict umbrella
+exited zero with an empty log. Final documentation, whitespace and exact
+saved-blob QA follow before the local-only checkpoint. Only these four
+identical Verification suffixes change after the stable-index gates.
