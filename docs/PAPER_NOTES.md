@@ -1135,3 +1135,26 @@ does not make D continuous. The next exact routes are a true derivative
 Duhamel identity and a closed-ball derivative/secant equality including
 boundary points. Neither is included in this freeze. No full (A.5),
 full-horizon restart or Theorem 1 is claimed.
+
+## C288: genuine derivative identity and the ordinary gradient bound
+
+The literal four-term physical derivative integral now has genuine time
+L1 and a SAME-q/D Duhamel identity. Product/scalar/CLM integrability precedes
+every analytic identity; derivative continuity is not assumed.
+
+The faster ordinary gradient-norm route uses actual spatial increments:
+the finite ordinary DENSITY norm gives finite preliminary increment
+bounds, true time measurability and half-kernel L1. Actual Volterra then
+propagates the ORIGINAL initial modulus with a coefficient independent
+of the preliminary density bound and the shift. Exact coordinate
+normalization and closed-cell Fatou give the gradient bound with an
+explicit dimension factor. With genuine every-point D, the Riesz and
+pointwise norm identities give actual gradient interpretation everywhere.
+
+The separate closed-ball derivative/secant equality genuinely includes
+boundary points without C1; it is not needed for this increment route.
+The next source constructor must apply the new gradient theorem to its
+same q/D, and the generic density premise must be discharged by C401
+before a joint estimate is claimed without it. C408/C409 are outside
+this freeze. General source/weight equivalence, full-horizon restart,
+full (A.5) and Theorem 1 remain open.
