@@ -984,3 +984,26 @@ fixed reserve per iterate and an unsupported L1-times-L1 argument are
 invalid. Finite ordinary-Bol bounds need independent spatial control;
 Gaussian pointwise caps alone are insufficient. Coupled Cauchy estimates,
 the actual limit identity, identification with q and full (A.5) remain open.
+
+## C281: same-schedule value closure is proved, not derivative closure
+
+The physical positive step now has the explicit weighted bound
+A0+A^2*F(t). Genuine physical coefficient finiteness and time L1 precede
+the comparison; the schedule needs no measurability or continuity premise.
+Exact full-sphere kernel moments and their time integrals retain all
+coefficients and the zero-time endpoint. The fixed b/2 moment coefficient
+is not an iteration weight or a reserve spent again.
+
+From a strict amplitude margin A0<A and beta0>b>0, one positive time
+is selected uniformly BEFORE every input family. The linear schedule
+beta0-c*s stays above b, and the actual step preserves its pointwise cap,
+joint measurability and exact initial value. This is a genuine proved
+implication, not an inserted assumption of value-invariance.
+
+No sequence, derivative invariant, contraction or differentiable limit
+is constructed by this checkpoint. Ordinary-Bol finiteness requires
+independent spatial control. The derivative and contraction coefficient
+Theta=A0*I+2*A*F+A^2*P remains a proposed target, despite the proved
+I/F/P kernel estimates. The actual s-to-t duration must survive before
+bounding its product with gain. Current q's everywhere derivative,
+the general source-class bridge, full (A.5) and Theorem 1 remain open.

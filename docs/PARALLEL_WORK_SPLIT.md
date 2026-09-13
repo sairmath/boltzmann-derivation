@@ -1107,3 +1107,33 @@ T can then be chosen to satisfy the actual value/derivative invariants and
 Theta(T)<1 once the estimates are proved. Derivative-Cauchy comparison,
 ordinary-Bol finiteness and full-horizon restarts remain separate obligations.
 No new fixed reserve per iterate or derivative continuity is permitted.
+
+## C281 division and next exact dependency
+
+Integrated C370--C374: literal linear Gaussian moment and retained-tail
+square bound; separate actual gain/frequency differences; exact I/F/P
+time integrals with genuine L1; actual physical coefficient/time L1 and
+raw one-schedule value estimate; and a uniform positive-time SAME linear
+weight value invariant, including output measurability and exact initial
+value. Thirteen public theorems are explicitly registered; no new
+definition or desired output hypothesis is introduced.
+
+The VALUE invariant is closed. Do not repeat it as a missing premise.
+Derivative invariance, actual physical weighted stability, derivative
+Cauchy convergence, true derivative limit, ordinary-Bol finiteness,
+limit mild identity and full-horizon restart remain distinct dependencies.
+The proposed Theta=A0*I+2*A*F+A^2*P estimate is not yet proved merely
+because its kernel coefficients are now bounded.
+
+Next-cycle owned scratch only:
+- C375, velocity worker: characteristic continuity of the actual step
+  from derived coefficient L1, without input coefficient continuity.
+- C376, interval worker: actual genuine spatial derivative bound under
+  one schedule, retaining B*(t-s)*J_b(v) before the outer gain estimate.
+These prototypes are NOT part of the C281 source freeze. Check actual
+strict/audit/review receipts before considering future integration.
+
+Root owns production, registries, ledgers, shared verification and Git.
+Workers use their assigned ignored source and own objects only.
+Protected Fable work and the SAME active ten-minute heartbeat remain;
+a later user pause immediately overrides continuation. No duplicate task.

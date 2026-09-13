@@ -102,9 +102,11 @@ import Boltzmann.Estimates.FreeTransportGaussianShell
 import Boltzmann.Estimates.FrozenGainLossFlow
 import Boltzmann.Estimates.FrozenGainLossSpatialDerivative
 import Boltzmann.Estimates.FrozenGainLossStability
+import Boltzmann.Estimates.GaussianCollisionFrequencyTailBound
 import Boltzmann.Estimates.GaussianCollisionMajorant
 import Boltzmann.Estimates.GaussianCollisionMajorantIntegrable
 import Boltzmann.Estimates.GaussianCollisionMoment
+import Boltzmann.Estimates.GaussianCollisionTimeIntegral
 import Boltzmann.Estimates.GaussianGainReserve
 import Boltzmann.Estimates.InitialAllVelocityIncrement
 import Boltzmann.Estimates.InitialLocalIncrementNorm
@@ -170,9 +172,11 @@ import Boltzmann.Estimates.PairFactorization
 import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
 import Boltzmann.Estimates.ParameterizedEssSup
 import Boltzmann.Estimates.ParameterizedSpatialDerivative
+import Boltzmann.Estimates.PhysicalFrozenGainLossGaussianValue
 import Boltzmann.Estimates.PhysicalFrozenGainLossMeasurable
 import Boltzmann.Estimates.PhysicalFrozenGainLossSpatialDerivative
 import Boltzmann.Estimates.PhysicalFrozenGainLossStep
+import Boltzmann.Estimates.PhysicalGaussianValueInvariant
 import Boltzmann.Estimates.PointwiseCandidateDuhamel
 import Boltzmann.Estimates.PointwiseCollisionSpatialLipschitz
 import Boltzmann.Estimates.PositiveTimeCommonContextFamily
@@ -237,6 +241,7 @@ import Boltzmann.Estimates.Proposition518InitialCapLog
 import Boltzmann.Estimates.Proposition518InitialCapRange
 import Boltzmann.Estimates.Proposition518InitialCloseUnionSpatialDensity
 import Boltzmann.Estimates.SameRepresentativeClassical
+import Boltzmann.Estimates.SeparateGainFrequencyDifference
 import Boltzmann.Estimates.SingularVolterra
 import Boltzmann.Estimates.SpatialEssentialDuhamelComparison
 import Boltzmann.Estimates.SpatialEssentialDuhamelDyadic
