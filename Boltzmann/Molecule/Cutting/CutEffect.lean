@@ -338,6 +338,20 @@ theorem portForm_eq_fixed_of_broken_of_cAtom (M : RawIncidence)
     M.portForm T p = .nonemptyEnd .fixed :=
   M.portForm_of_broken_cAtom hT hC
 
+/-! ## Intact segments with two atoms carry no fixed end -/
+
+/-- On an intact maximal ov-segment carrying two distinct atoms, no port carries
+a fixed end. -/
+theorem portForm_ne_fixed_on_segment (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hreg : M.IsRegular) {S : Finset M.Atom}
+    {e : M.Edge} (hintact : M.SegmentIntact S e) {x y : M.Atom}
+    (hx : x ∈ M.segmentAtoms e) (hy : y ∈ M.segmentAtoms e) (hxy : x ≠ y)
+    {r : M.Port} (hr : M.SameMaximalOvSegment e (M.portEdge r)) :
+    M.portForm S r ≠ .nonemptyEnd .fixed := by
+  rw [M.portForm_of_intact ((M.segmentIntact_congr S hr).mp hintact)]
+  exact M.edgeForm_ne_fixed_of_two_atoms hpath hreg hx hy hxy hr
+
+
 end RawIncidence
 
 end Boltzmann.Molecule
