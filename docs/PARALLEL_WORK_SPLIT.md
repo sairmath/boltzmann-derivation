@@ -1388,3 +1388,28 @@ Exclusive ignored ownership after this freeze:
 C414/C415 remain outside C290 regardless of independent completion.
 Protected Fable sources and current external handoff remain unchanged.
 A later user pause overrides the existing ten-minute heartbeat.
+
+## C291 integration and remaining dependency audit
+
+The fixed candidate chain consists of C414 time shift, C416 exact known-
+slice packaging, C417 uniform restart, C418 finite-grid propagation,
+C419 existing-field genuine identification, C420 full-horizon consumer
+and C421 original-source same-witness existence. No result is accepted
+solely because it is in ignored scratch; the cycle ledger records actual
+strict compilation, all-public audits and full independent reviews.
+
+Ownership:
+- Root: all shared promotion, registries, English ledgers, builds and Git;
+  root-owned C418/C420 scratch and verification receipts.
+- Interval worker: C416/C419 owned scratch and receipts; read-only
+  tmp/codex-c422-post-genuine-frontier.md, then uniquely owned
+  ScratchC423ComparisonDensityAEInvariance.lean OUTSIDE C291.
+- Velocity worker: C417/C421 owned scratch and receipts.
+- Independent reviewer: complete frozen-source/API and exact-index audits.
+
+C422 is read-only and outside this proof freeze, not a Lean result.
+C423 proves exact comparison-density AE product/error/guarded invariance;
+it remains outside C291 regardless of its independent compilation timing.
+No further proof scope is selected from stale historical next steps.
+Original Fable files/current handoff remain protected. Existing ten-minute
+heartbeat only; later user pause overrides it. No push/reset/purchase.

@@ -22184,3 +22184,158 @@ All local verification checks passed.
 Full verification log SHA-256:
 080abc117c54e3145ff26c359ed875207ac6cdd6e3faaf106d51cddc47a27e40.
 Final saved-blob review is required before the local checkpoint. No push.
+
+## CYCLE 291: full-horizon genuine spatial regularity of the source representative
+
+Date: 2026-09-13 PDT / UTC. Previous verified checkpoint: C290 at
+056b343e59e7fea4a76180b8430d9da9525a0ba2. C290 was committed after
+freshly reconfirmed final saved-12-blob QA; its verification and AFTER-
+build umbrella had already passed. This heartbeat resumed actual work
+at 10:50 UTC. Existing ten-minute heartbeat only; later pause overrides.
+The durable goal remains usageLimited; do not claim activity in idle gaps.
+No duplicate automation, purchase, reset, permission expansion or push.
+
+Locked source: arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189 reread, page 188 visually checked. PDF SHA-256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+Definitions (1.13), (1.15)--(1.17), initial probability normalization and
+the exact closed time carriers remain unchanged. No paper definition
+or target statement is modified in this cycle.
+
+Frozen scope: C414/C416/C418/C417/C420/C419/C421, seven modules,
+632 lines, 32697 bytes, sixteen imports (thirteen project and three
+Mathlib), seven public theorems, no private declarations or definitions.
+C417 changes two imports (+18 bytes); C420 changes two (+14 bytes).
+The other five promotions are byte-identical. C414 was already proved
+before this heartbeat; C415/C422 are read-only audits, not Lean modules.
+
+Production SHA-256:
+Boltzmann/Kinetic/IntervalClassicalTimeShift.lean
+03e3644585c995eff48257f8a1564a3f4f1351480f7e71c7b0895af4e77dcfb8
+Boltzmann/Statistical/KnownSliceInitialRegularity.lean
+31ffe681c68a6d29dc76bf63c301f67ec51116cbc933231294e39c2a3265e834
+Boltzmann/ForMathlib/UniformIntervalPropagation.lean
+f380b97ab3084950b01e00b172fc695f73b50d65bd530e9c6fe10aeaba761300
+Boltzmann/Main/UniformClassicalRestart.lean
+0f02ef54b1ae1c84b6a2fc9b843952873011eeb907376f39ff8aa427f935fcd2
+Boltzmann/Main/FullHorizonSpatialDifferentiability.lean
+901940e9aca0b49b961bfdf54570f024c8e572da4a8fd4ba5ac87b82e77c50b4
+Boltzmann/Estimates/GenuineTimeJointSpatialGradient.lean
+9a086ee94a46f20cf877f1e69b9b735a59f3f9ce83900d7ab01dff65a560dda3
+Boltzmann/Main/FullHorizonGenuineRepresentative.lean
+f9013efa17bfae5636f1a370a11087393c1dad1bebcce4d8a4eac9b3de8f92e0
+
+Exact new public declarations, in registration order:
+- `Boltzmann.Kinetic.FiniteIntervalClassicalBoltzmannSolution.shift_time`
+- `Boltzmann.Statistical.exists_probabilityDensity_initialRegularity_of_joint_gradient_bound`
+- `Boltzmann.forall_mem_Icc_of_uniform_forward_step`
+- `Boltzmann.Main.exists_pos_uniform_classical_spatial_differentiability_restart`
+- `Boltzmann.Main.classical_spatial_differentiable_on_of_uniform_joint_bound`
+- `Boltzmann.Estimates.timeJointSpatialGradient_genuine_spec_of_differentiable`
+- `Boltzmann.Main.theoremOneClassical_exists_fullHorizon_genuine_gradient_bolRepresentative`
+
+What is proved:
+- C414 translates the SAME finite classical density to q(S+r), with
+  literal initial q S. The old characteristic through freeTransport(-S)w
+  and exact transport group law give the new characteristic equation by
+  the genuine within-interval chain rule. Carriers and certificates match.
+- C416 packages an already genuinely differentiable normalized slice as
+  a probability density with the SAME pointwise function. The actual
+  Riesz isometry identifies derivative and gradient norms. The original
+  joint predicate at beta/2 has doubled weight exactly beta; M is finite
+  BEFORE reconstructing it from M.toReal. No differentiability is inferred
+  from a totalized-gradient numerical bound.
+- C417 chooses one delta>0 using C408 at beta/2 and M.toReal, BEFORE all
+  T, A, initial, q and restart times. Every known differentiable slice of
+  the specified actual q satisfies C416 using its fixed joint bound.
+  C414 shifts q literally; C413 compares it with the constructed solution
+  on R=min(delta,T-a), with the correct base weight and closed endpoints.
+- C413's internal beta/4 comparison is auxiliary. Each restart's doubled
+  INITIAL weight remains the ORIGINAL beta, not the previous local
+  endpoint weight. No reserve is spent repeatedly.
+- The comparison is initially each-time/every-velocity spatial-AE. BOTH
+  spatial functions are continuous, and full function equality is proved
+  BEFORE transferring the actual constructed derivative. This does not
+  identify exceptional values of the original noncontinuous source f.
+- C418 proves finite-grid propagation for arbitrary P and one fixed
+  positive closed step. Its strong induction covers every admitted
+  t<=n*delta; n*delta is used as a restart only when n*delta<t<=T.
+  A finite Archimedean n>T/delta covers the full horizon. No closure
+  of differentiability under arbitrary time limits is assumed.
+- C420 applies that induction to genuine every-point spatial
+  differentiability of SAME q. Exact initial equality supplies P(0);
+  there is no evolving differentiability premise. Normalization,
+  continuity, actual Gaussian control and finite joint bound remain
+  explicit generic hypotheses, all derived in C421 below.
+- C419 identifies the EXISTING timeJointSpatialGradient, not a newly
+  selected field. Genuine derivatives at each point give literal gradient
+  equality, HasGradientAt and exact Riesz CLM/norm identities.
+  Joint measurability remains on the exact closed-time-subtype product,
+  not on all real times. No velocity continuity is added.
+- C421 selects the existing original-source representative ONCE and
+  retains its ENTIRE previous tuple. From unchanged original assumptions,
+  the existing SAME-q totalized joint estimate supplies the fixed bound
+  M=theoremOneSpatialEssentialDensityCoefficient + d *
+  theoremOneSpatialIncrementBolCoefficient at ORIGINAL beta. Both
+  coefficients and M are proved finite before the restart uses M.toReal.
+  The retained actual mass, continuity, Gaussian cap, classical record,
+  Duhamel/mild record and exact initial data supply C420, so no new
+  evolved norm, differentiability, desired equality or witness is assumed.
+  The entire given closed horizon, including T=0, now has genuine spatial
+  derivatives. The same original-beta joint norm is therefore genuine,
+  and C419 identifies the old canonical field everywhere.
+
+Current exact boundary:
+The original-source canonical representative's full-horizon genuine
+spatial-differentiability gap is closed in the explicit classical and
+literal-cover setting. This is propagation on a SUPPLIED finite horizon,
+not existence past that horizon or at a singularity. Original f and q
+still agree only in the established each-time/every-velocity spatial-AE
+sense; no ordinary supremum or derivative is transferred to exceptional
+original values. The literal unit-ball cover remains explicit, iff d<=4.
+No output density, derivative convention, measure, factorial, scaling,
+time carrier or original target beta is changed.
+
+General time-weight (A.5), unrestricted solution/gradient equivalence,
+external-flow existence, physical contexts, weighted (5.88), Propositions
+3.25, 7.2 and 6.1--6.3, quantitative rates and Theorem 1 remain open.
+C422 is an ignored read-only remaining-dependency audit, not a new theorem
+or an automatically authorized next implementation. No percentage.
+
+Protected locked PDF and three Fable source hashes remain unchanged.
+The current externally changed ignored Fable handoff remains at
+c6341bfed87606de84632d493a27fd615750884464abc02d03dc6ed05e4286d8.
+Root alone owns shared integration/builds/registries/English ledgers/Git.
+Workers own uniquely named ignored sources, own objects and receipts.
+
+Verification:
+All seven frozen scratch sources passed strict default compilation with
+trust zero, warnings as errors and autoImplicit false. Final sessions:
+C414 13867, C416 71652, C418 65574, C417 62550, C420 45491,
+C419 12783 and C421 95949; all exited zero and were reaped, empty logs.
+Fresh same-settings public audits 89069, 40905, 47853, 97332, 29777,
+9402 and 82150 exited zero and were reaped, using only the standard trio.
+Root FULL frozen-source/consumed-API reviews passed for all seven.
+Independent FULL frozen-source/consumed-API reviews passed for all seven.
+C421's entire original input/output signature was independently compared;
+only its new M let and appended fields/conjunction grouping differ.
+All seven production sources passed fresh strict default checks:
+73464, 50016, 23522, 81770, 48067, 97133 and 42626 exited zero and
+were reaped, empty logs. The first three also emitted their exact
+production objects under fresh strict runs 67467/48338/65095, all
+exited zero and reaped with empty logs. Only the documented import
+substitutions occurred; no proof or statement changed on promotion.
+Fresh stable-index scripts/verify.sh passed all ten checks: 10002 build
+jobs, 1346 umbrella modules, 1347 trust-scanned Lean files, 2836 internal
+import edges, 8802 public axiom-audited declarations and 10955 blueprint
+declarations. English and link checks passed for 18 documentation files
+and 105 link-scanned files with 11 local links. The absent Examples target
+was explicitly skipped, not claimed compiled.
+Full verification session 95679 and separate AFTER-build strict umbrella
+session 92498 both exited zero and were reaped. The umbrella used trust
+zero, warnings as errors, autoImplicit false and default resource limits;
+its log is empty. The full verification log ends with
+All local verification checks passed.
+Full verification log SHA-256:
+dd1cd9c75a43dd7657a6d79ac9d824d3c497f4f5f58643e347b2dc855529ad71.
+Final saved-blob review is required before the local checkpoint. No push.

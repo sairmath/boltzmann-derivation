@@ -1196,3 +1196,35 @@ at exceptional original positions or ordinary-supremum/derivative
 transport. The auxiliary comparison weight changes no actual solution,
 construction schedule or previously proved target norm. Normalized
 slice data alone are not a continuation theorem.
+
+## C291: genuine regularity without spending the target weight
+
+This closes a previously explicit classical-representative gap in the
+Theorem-1/Appendix-A chain (printed pages 5--7 and 188--189), not a new
+interpretation of the unrestricted source solution convention.
+
+The already proved SAME-q numeric joint bound at ORIGINAL beta is used
+only to package slices whose genuine differentiability is KNOWN. A fixed
+local horizon is selected before the slice or solution data, at initial
+parameter beta/2. The comparison solutions have a decreasing schedule,
+but no endpoint estimate is recycled to set the next weight: every restart
+uses the unchanged original-beta global bound of the SAME density.
+
+Exact classical time translation and local uniqueness give spatial-AE
+equality for each time and velocity. Both compared spatial functions are
+continuous, so their full pointwise equality is proved BEFORE derivative
+transfer. Finite-grid induction, not an unproved limit-closure principle,
+covers the entire supplied closed interval. The original noncontinuous
+density's exceptional values remain untouched.
+
+The existing canonical time-joint field, not a newly chosen gradient,
+is identified pointwise from those genuine derivatives on the exact
+closed-time subtype. Riesz and norm bridges are exact. A source-facing
+consumer retains the entire previously constructed witness tuple and
+derives the fixed finite bound from original assumptions, so evolving
+gradient regularity or norms are not introduced as source hypotheses.
+
+General time-weight (A.5), weak/classical equivalence, external-flow
+existence, weighted (5.88), main estimates and Theorem 1 remain separate.
+The explicit literal lattice cover is retained; no dimensional extension
+or ESS-to-pointwise norm transfer is inferred.

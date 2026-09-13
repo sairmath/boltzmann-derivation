@@ -113,6 +113,7 @@ import Boltzmann.Estimates.GaussianCollisionMoment
 import Boltzmann.Estimates.GaussianCollisionTimeIntegral
 import Boltzmann.Estimates.GaussianCubicTimeIntegral
 import Boltzmann.Estimates.GaussianGainReserve
+import Boltzmann.Estimates.GenuineTimeJointSpatialGradient
 import Boltzmann.Estimates.InitialAllVelocityIncrement
 import Boltzmann.Estimates.InitialLocalIncrementNorm
 import Boltzmann.Estimates.InitialSpatialTranslationBound
@@ -308,6 +309,7 @@ import Boltzmann.Estimates.WeightedLatticeLocalization
 import Boltzmann.Estimates.WeightedSpatialDuhamelSummation
 import Boltzmann.Estimates.WeightedSpatialEssentialCollision
 import Boltzmann.Estimates.WeightedSpatialEssentialPreliminary
+import Boltzmann.ForMathlib.UniformIntervalPropagation
 import Boltzmann.HardSphere.AssociatedReductionIsoAssembly
 import Boltzmann.HardSphere.CMoleculeExactClusterRecollision
 import Boltzmann.HardSphere.ClusterBondGraphComparison
@@ -1001,6 +1003,7 @@ import Boltzmann.Kinetic.CollisionSpatialIncrement
 import Boltzmann.Kinetic.FreeTransport
 import Boltzmann.Kinetic.IntervalClassicalRestriction
 import Boltzmann.Kinetic.IntervalClassicalSolution
+import Boltzmann.Kinetic.IntervalClassicalTimeShift
 import Boltzmann.Kinetic.IntervalDuhamel
 import Boltzmann.Kinetic.IntervalDuhamelMeasurable
 import Boltzmann.Kinetic.IntervalDuhamelSignedIntegral
@@ -1030,6 +1033,8 @@ import Boltzmann.Main.FinalLayerBridge
 import Boltzmann.Main.FinalLayerPaperRateThresholdBridge
 import Boltzmann.Main.FinalLayerRateBridge
 import Boltzmann.Main.FinalLayerRateThresholdBridge
+import Boltzmann.Main.FullHorizonGenuineRepresentative
+import Boltzmann.Main.FullHorizonSpatialDifferentiability
 import Boltzmann.Main.InitialIncrementFreeTransport
 import Boltzmann.Main.InitialMaxwellianSpatialDensityBoundary
 import Boltzmann.Main.LocalClassicalAEComparison
@@ -1124,6 +1129,7 @@ import Boltzmann.Main.TimeContinuousSpatialRepresentative
 import Boltzmann.Main.TimeContinuousWeightedBolRepresentative
 import Boltzmann.Main.TimeJointDuhamelRepresentative
 import Boltzmann.Main.TimeJointSpatialRepresentative
+import Boltzmann.Main.UniformClassicalRestart
 import Boltzmann.Main.ZeroTimeCorrelationBoundary
 import Boltzmann.Main.ZeroTimeInitialSeriesBoundary
 import Boltzmann.Molecule.AllODeletionNormalForm
@@ -1333,6 +1339,7 @@ import Boltzmann.Statistical.GrandCanonicalFixedCardinality
 import Boltzmann.Statistical.GrandCanonicalFixedCardinalityActivity
 import Boltzmann.Statistical.GrandCanonicalNonoverlapRepresentation
 import Boltzmann.Statistical.HardSphereEvolution
+import Boltzmann.Statistical.KnownSliceInitialRegularity
 import Boltzmann.Statistical.OriginalCorrelationFinite
 import Boltzmann.Statistical.SymmetricDensity
 import Boltzmann.Statistical.TheoremOneInitialRegularity
