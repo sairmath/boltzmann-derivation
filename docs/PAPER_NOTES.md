@@ -1051,3 +1051,23 @@ actual limit mild equation and ordinary-Bol control remain separate.
 C385--C388 are next-cycle ignored work, not this production source freeze.
 The newly constructed limit has not been identified with the old q.
 Full (A.5), general source equivalence and Theorem 1 remain open.
+
+## C284: the actual limit is a physical fixed point, not yet a classical solution
+
+The real geometric tail theorem and actual iterate convergence now give
+the SAME density's weighted uniform rate on an explicitly common horizon.
+Actual physical stability, the literal successor formula and this rate
+force the fixed-point error to vanish at every admitted point. Both ENN
+values are finite before equality. No collision/time integral is commuted
+with a limit, and no desired contraction or fixed point is assumed.
+
+The derivative-formula comparison retains Q0=t^2*psi(0)*K^2 and
+Q3=integral (t-s)^2*psi*K^3. Genuine individual and outer time L1 precede
+subtraction. Separate physical moment bounds control these retained
+durations with one half-split time Gaussian, not repeated weight loss.
+The scalar comparison still needs its actual physical instantiation.
+
+True derivative convergence, actual limit mild equation, finite ordinary
+Bol norm and identification with the earlier solution remain separate.
+Every-characteristic continuity and physical derivative-step stability
+are next-cycle ignored work. Full (A.5) and Theorem 1 are not claimed.

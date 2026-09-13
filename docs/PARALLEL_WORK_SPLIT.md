@@ -1204,3 +1204,33 @@ Root owns production, registries, English ledgers, shared builds and Git.
 Workers write only their uniquely owned ignored files and objects.
 Protected Fable work and current external handoff are not modified.
 Same ten-minute heartbeat; a later user pause overrides continuation.
+
+## C284 division and next exact dependency
+
+C385--C388 are integrated: weighted error to the same actual density
+limit; scalar/vector derivative-formula comparison retaining all tails;
+finite quadratic/cubic time moments; actual same-limit physical fixed
+point. Seven public theorems, two import-only promotion substitutions.
+Do not repeat these dependencies as unproved.
+
+Exclusive NEXT-cycle ignored ownership:
+- Interval worker C389: ScratchC389PhysicalGaussianLimitCharacteristic.lean,
+  C375-derived every-characteristic continuity of the complete SAME
+  fixed-point witness, without stronger initial regularity.
+- Velocity worker C390: ScratchC390PhysicalDerivativeStepDifference.lean,
+  actual physical derivative representatives and their difference,
+  deriving coefficient L1 before C386 and retaining Q0/Q3.
+- Root: shared integration and ScratchC391PhysicalGaussianLimitSpatialControl.lean,
+  mean-value control of the specified limit from the PROVED all-iterate
+  derivatives, preserving separately selected horizons.
+- Independent reviewer: full frozen-source and final saved-index audits.
+
+These NEXT-cycle sources are not C284 production or completion claims.
+Spatial Lipschitz control is not everywhere differentiability. Physical
+fixed point, actual mild equation, ordinary-Bol comparison finiteness,
+C278 identification and full-horizon restart are separate steps.
+Preserve the general source/gradient and literal covering boundaries.
+Root alone owns production, registries, English ledgers, shared builds
+and Git; workers own uniquely named ignored sources and own objects.
+Protected Fable files and current external handoff are preserved.
+Same ten-minute heartbeat; a later user pause overrides continuation.
