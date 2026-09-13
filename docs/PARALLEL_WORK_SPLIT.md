@@ -1234,3 +1234,34 @@ Root alone owns production, registries, English ledgers, shared builds
 and Git; workers own uniquely named ignored sources and own objects.
 Protected Fable files and current external handoff are preserved.
 Same ten-minute heartbeat; a later user pause overrides continuation.
+
+## C285 division and next exact dependency
+
+C389--C395 are integrated: same fixed-point characteristic continuity;
+actual fully numerical physical derivative stability; specified-limit
+spatial control; exact topology bridge; same-q every-fixed-v joint
+time-position continuity; numerical contraction/forcing horizon; scalar
+forced-geometric envelope. Seven public theorems, five import-only
+promotion substitutions. No derivative-limit or equation claim.
+
+Exclusive NEXT-cycle ignored ownership:
+- Velocity worker C396: ScratchC396PhysicalGaussianDerivativeCauchy.lean,
+  actual induction from C381/C382/C390/C394 and canonical measurable
+  derivatives. Keep u0=2B, u(n+1)=r*u(n)+2A*r^n, use C395 with
+  0<r<sigma<1, and derive actual derivative Cauchy from weight>=1.
+  All horizons precede data/index; no new reserve or assumed recurrence.
+- Interval worker C397: ScratchC397PhysicalCollisionTimePositionContinuity.lean,
+  actual separate gain/frequency continuity from genuine same-density
+  time-position continuity and positive-base Gaussian domination.
+  Derive finite actual product integrals first; no velocity regularity
+  premise and no aggregate-Q-to-termwise inference.
+- Root: shared integration and the exact actual uniform-derivative-limit
+  continuation. No new derivative convergence is assumed for the limit.
+- Independent reviewer: bounded frozen-source and saved-index audits.
+
+The preliminary C393 mixed C380 import ancestry was normalized before
+freeze/audit. All production imports now name one consistent ancestry.
+Protected Fable sources and current external handoff remain unchanged.
+Workers only own their ignored sources, objects and receipts. Root owns
+production, registries, English ledgers, shared builds and Git.
+Same ten-minute heartbeat; a later stop overrides continuation.
