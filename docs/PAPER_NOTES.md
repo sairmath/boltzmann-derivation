@@ -734,3 +734,30 @@ exceptional point values or yet provide a time-coherent equation.
 Generic each-v collision congruence and same-q characteristic continuity
 are now proved, while actual spatial-gradient propagation and the full
 (A.5)/Theorem-1 conclusion remain separate open frontiers.
+
+## C272: one exact-initial, pointwise-Duhamel density representative
+
+The unchanged source now produces one time-coherent all-velocity q
+retaining C271's finite ordinary density Bol norm. Unmasked common-
+parameter ball averages give restricted time/phase joint measurability.
+Actual per-velocity collision congruence and measurable time-position
+Fubini transfer genuine original collision time-L1 BEFORE Duhamel.
+Positive Gaussian reserve gives actual collision-integral spatial
+continuity; full spatial support extends the identity to EVERY x for
+EVERY v and admitted time. The reserve beta/2 is internal; the final
+density norm remains at beta. The actual zero-time formula and finite
+real inverses give the ORIGINAL initial density pointwise exactly.
+
+The SAME q also has actual mass one, physical collision finiteness and
+every-characteristic continuity. Rademacher supplies actual spatial
+Frechet and Euclidean gradient derivatives spatially AE at EACH time
+and EACH velocity with weighted norm bounded by K. This is not an
+everywhere derivative theorem or a summable gradient Bol-norm bound.
+Actual derivative-field measurability, differentiated physical
+identities, full (A.5) and general solution-class equivalence remain
+open. No original exceptional-value identity or Theorem-1 convergence
+is claimed. The explicit literal cover restriction is unchanged.
+
+Work and the existing ten-minute heartbeat are paused for the user's
+account switch after the C272 checkpoint. C326 is unverified failed-
+compile scratch; C327 is design only. Neither is production evidence.
