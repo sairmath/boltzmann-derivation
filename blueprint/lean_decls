@@ -11768,3 +11768,16 @@ Boltzmann.Molecule.RawIncidence.ovConnected_of_bondGraph_reachable
 Boltzmann.Molecule.RawIncidence.treeCountCardBondEdge
 Boltzmann.Molecule.RawIncidence.card_sub_bondCount_le_one
 Boltzmann.Molecule.RawIncidence.card_sub_bondCount_eq_one_iff_isTree
+Boltzmann.Molecule.RawIncidence.UpDownSplit
+Boltzmann.Molecule.RawIncidence.UpDownSplit.mem_up_or_mem_down
+Boltzmann.Molecule.RawIncidence.UpDownSplit.not_mem_up_of_mem_down
+Boltzmann.Molecule.RawIncidence.UpDownSplit.parent_mem_up
+Boltzmann.Molecule.RawIncidence.UpDownSplit.mem_up_of_precedes
+Boltzmann.Molecule.RawIncidence.UpDownSplit.mem_down_of_precedes
+Boltzmann.Molecule.RawIncidence.UpDownSplit.not_isCyclic_up
+Boltzmann.Molecule.RawIncidence.UpRun
+Boltzmann.Molecule.RawIncidence.mem_cut_of_mem_sdiff
+Boltzmann.Molecule.RawIncidence.upRun_invariants
+Boltzmann.Molecule.RawIncidence.upRun_remaining_subset
+Boltzmann.Molecule.RawIncidence.exists_creating_step
+Boltzmann.Molecule.RawIncidence.exists_prior_free_end

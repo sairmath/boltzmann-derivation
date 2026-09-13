@@ -10018,3 +10018,16 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.treeCountCardBondEdge
 #print axioms Boltzmann.Molecule.RawIncidence.card_sub_bondCount_le_one
 #print axioms Boltzmann.Molecule.RawIncidence.card_sub_bondCount_eq_one_iff_isTree
+#print axioms Boltzmann.Molecule.RawIncidence.UpDownSplit
+#print axioms Boltzmann.Molecule.RawIncidence.UpDownSplit.mem_up_or_mem_down
+#print axioms Boltzmann.Molecule.RawIncidence.UpDownSplit.not_mem_up_of_mem_down
+#print axioms Boltzmann.Molecule.RawIncidence.UpDownSplit.parent_mem_up
+#print axioms Boltzmann.Molecule.RawIncidence.UpDownSplit.mem_up_of_precedes
+#print axioms Boltzmann.Molecule.RawIncidence.UpDownSplit.mem_down_of_precedes
+#print axioms Boltzmann.Molecule.RawIncidence.UpDownSplit.not_isCyclic_up
+#print axioms Boltzmann.Molecule.RawIncidence.UpRun
+#print axioms Boltzmann.Molecule.RawIncidence.mem_cut_of_mem_sdiff
+#print axioms Boltzmann.Molecule.RawIncidence.upRun_invariants
+#print axioms Boltzmann.Molecule.RawIncidence.upRun_remaining_subset
+#print axioms Boltzmann.Molecule.RawIncidence.exists_creating_step
+#print axioms Boltzmann.Molecule.RawIncidence.exists_prior_free_end
