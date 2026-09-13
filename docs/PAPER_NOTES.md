@@ -706,3 +706,31 @@ every-v representatives remain separate next steps. Ordinary spatial
 supremum and actual-gradient bounds, complete (A.5) and Theorem 1
 are still unproved. Literal cells, explicit hcover, original input
 dependencies and all normalizations are unchanged.
+
+## C271: a genuine all-velocity representative with ordinary density norm
+
+The initial JOINT density/Euclidean-gradient bound now supplies the
+literal all-v spatial-essential initial increment. Genuine original
+Volterra evolution and finite/time-measurable preliminary control give
+the propagated modulus; every generic premise is discharged by the
+actual source. The final coefficient is uniform in time and shift and
+uses the genuine all-v reserve amplitude C, not original phase A.
+
+Spatial shift-position Fubini is carried out at each fixed velocity.
+Unique Lipschitz slice representatives therefore exist at EVERY v.
+Unmasked normalized spatial ball averages converge to the SAME chosen
+weighted-real representative at every v and x and prove joint
+measurability; no bad-velocity mask or new regularity is inserted.
+Actual finite original values justify every-v AE reconstruction after
+Gaussian unweighting. The resulting single nonnegative q has all
+representation, finite-point, Gaussian and weighted-Lipschitz fields.
+
+The exact closed-unit-cell support bridge then identifies q's ORDINARY
+Bol density norm with the ORIGINAL all-v spatial-essential lattice sum.
+C270 bounds that sum, so this q's ordinary density norm is genuinely
+finite. Neither q existence nor its norm is an assumption.
+This fixed-time source construction does not identify original
+exceptional point values or yet provide a time-coherent equation.
+Generic each-v collision congruence and same-q characteristic continuity
+are now proved, while actual spatial-gradient propagation and the full
+(A.5)/Theorem-1 conclusion remain separate open frontiers.
