@@ -791,3 +791,32 @@ fixed-time density norm fields. The reviewer checks complete frozen
 sources and exact saved integration snapshots. All workers use disjoint
 ignored scratch; protected Fable work, existing ten-minute heartbeat
 and local-only commit policy remain unchanged.
+
+## C272 checkpoint and user-requested account-switch pause
+
+Root integrates seven frozen sources covering SAME-representative
+common-parameter measurability, actual all-v collision time-L1/Duhamel
+transfer, all-position extension, an actual-source time-coherent
+density representative, genuine spatial-AE Frechet/gradient witnesses,
+original pointwise Duhamel/initial values, and the final SAME-q consumer.
+All complete frozen sources have independent semantic review.
+Root alone owns production, exact registries, full gates and local Git.
+
+At the user's request all proof work is stopped. The existing ten-
+minute heartbeat is PAUSED, not replaced or deleted. Finish only this
+verification/checkpoint, then wait for explicit user permission.
+The reviewer may finish saved-checkpoint QA but starts no new proof.
+The collision worker stopped C326 after a failed first strict compile:
+no fixes after stop, no olean, no audit, no promotion. Its exact ignored
+source/hash/errors are recorded in tmp/codex-c326-pause-handoff.md.
+The interval worker stopped C327 at DESIGN ONLY, with no Lean source or
+compiler; tmp/codex-c327-parameterized-spatial-derivative-handoff.md
+records the proposed measurable difference-quotient route.
+Both workers have no active compiler sessions.
+
+After explicit resumption, localized actual increment-norm control and
+joint actual-gradient measurability are separate bounded routes.
+Everywhere differentiability, differentiated physical identities and
+full gradient Bol propagation cannot be inferred from AE Rademacher
+or a global Lipschitz constant. Protected Fable work and all original
+paper targets are unchanged; no push is authorized.

@@ -28,6 +28,8 @@ import Boltzmann.Estimates.AEPairedGaussian
 import Boltzmann.Estimates.AEWeightedCollisionFactors
 import Boltzmann.Estimates.AEWeightedCollisionTransport
 import Boltzmann.Estimates.AllVelocityCollisionCongruence
+import Boltzmann.Estimates.AllVelocityPointwiseDuhamel
+import Boltzmann.Estimates.AllVelocityRepresentativeDuhamel
 import Boltzmann.Estimates.AllVelocityRepresentativeTimeContinuity
 import Boltzmann.Estimates.BolCollisionLocalization
 import Boltzmann.Estimates.BolLocalSupEssentialBridge
@@ -55,6 +57,7 @@ import Boltzmann.Estimates.CollisionSpatialIncrementWeightedBound
 import Boltzmann.Estimates.CollisionTimeGaussianKernel
 import Boltzmann.Estimates.CollisionVelocityCancellation
 import Boltzmann.Estimates.CollisionWeightFactorization
+import Boltzmann.Estimates.CommonParameterRepresentativeMeasurable
 import Boltzmann.Estimates.CommonParameterSpatialRepresentative
 import Boltzmann.Estimates.CommonVelocityDuhamel
 import Boltzmann.Estimates.CommonVelocitySpatialRepresentative
@@ -214,6 +217,7 @@ import Boltzmann.Estimates.SpatialEssentialIncrementPropagation
 import Boltzmann.Estimates.SpatialEssentialIncrementTime
 import Boltzmann.Estimates.SpatialEssentialIncrementVolterra
 import Boltzmann.Estimates.SpatialEssentialTimeLSC
+import Boltzmann.Estimates.SpatialGradientAE
 import Boltzmann.Estimates.SpatialMassLimit
 import Boltzmann.Estimates.SpatialMassWeight
 import Boltzmann.Estimates.SpatialTranslationDuhamel
@@ -931,7 +935,9 @@ import Boltzmann.Kinetic.MildSolution
 import Boltzmann.Kinetic.PaperSolution
 import Boltzmann.Kinetic.StandingBound
 import Boltzmann.Main.ActualAllVelocityBolRepresentative
+import Boltzmann.Main.ActualPointwiseAllVelocityBolRepresentative
 import Boltzmann.Main.ActualPointwiseDuhamelRepresentative
+import Boltzmann.Main.ActualTimeJointAllVelocityRepresentative
 import Boltzmann.Main.AllVelocityBolNormBridge
 import Boltzmann.Main.AllVelocitySpatialRepresentative
 import Boltzmann.Main.CharacteristicUniformSpatialRepresentative
@@ -949,6 +955,7 @@ import Boltzmann.Main.FinalLayerRateThresholdBridge
 import Boltzmann.Main.InitialMaxwellianSpatialDensityBoundary
 import Boltzmann.Main.MeasurableAllVelocityRepresentative
 import Boltzmann.Main.OriginalAllVelocityIncrement
+import Boltzmann.Main.OriginalPointwiseDuhamel
 import Boltzmann.Main.PositiveTimeContextFamily
 import Boltzmann.Main.PositiveTimeLegacyCommonBridge
 import Boltzmann.Main.Proposition325LayerZeroCumulantExpansionBoundary

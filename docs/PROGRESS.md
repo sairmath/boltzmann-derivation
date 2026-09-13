@@ -32969,3 +32969,157 @@ strict umbrella also exited zero with an empty log. Only the four
 identical Verification suffixes were actualized after gates; fresh
 documentation/whitespace checks and independent final saved-blob QA
 follow before the local checkpoint. No source or registry changed.
+
+## CYCLE 272: one all-velocity representative with exact pointwise Duhamel
+
+This cycle follows the clean verified C271 checkpoint 4b7a911.
+Source: locked arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189, especially the original initial regularity, physical collision
+equation, density/gradient distinction and ordinary norm after (A.10).
+Locked PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No paper definition, carrier, quantifier, normalization or target changes.
+
+The unchanged ORIGINAL source now constructs ONE time-coherent q with
+joint measurability on the physical closed interval and phase space,
+EVERY-time EVERY-velocity spatial-AE equality to the original, finite
+point values, a uniform Gaussian bound, weighted spatial Lipschitz
+control, finite uniformly bounded ORDINARY density Bol norm, exact unit
+mass and physical collision finiteness. The SAME q is continuous on
+every characteristic, equals the ORIGINAL initial density POINTWISE
+at time zero, and satisfies the actual Duhamel identity at EVERY
+admitted time, EVERY velocity and EVERY position. Genuine actual
+collision time-L1 is proved before the identity is asserted.
+At each admitted time and each velocity, actual spatial Frechet and
+Euclidean gradient derivatives also exist spatially AE, with the true
+weighted gradient norm bounded by the propagated Lipschitz coefficient.
+No q existence, desired equation, integrability, evolved cap or norm
+field remains as a new premise of the final actual-source consumer.
+
+1. CommonParameterRepresentativeMeasurable proves joint measurability
+   for the SAME specified spatial representative over an arbitrary
+   measurable parameter type. Unmasked normalized shrinking-ball
+   averages converge at every parameter and every spatial center.
+   No measure/topology on the parameter, null-slice masking, measurable
+   Lipschitz coefficient or replacement witness is assumed.
+2. AllVelocityRepresentativeDuhamel transfers the actual collision
+   integrand at each fixed velocity using universal slice equality
+   before measurable time-position Fubini and characteristic shifts.
+   Only the time integrand is zero-extended outside the physical
+   interval. Actual original collision time-L1 is transferred BEFORE
+   the source Duhamel identity and its integral are rewritten.
+   Generic q representation fields here are discharged in item 7.
+3. AllVelocityPointwiseDuhamel obtains actual all-point collision
+   time-L1 and spatial continuity of the collision time integral from
+   the existing Gaussian and weighted Lipschitz bounds with positive
+   reserve. Spatial full support extends the actual spatial-AE identity
+   to EVERY position, retaining EVERY velocity and both endpoints.
+   Desired integral continuity or integrability is not a premise.
+4. ActualTimeJointAllVelocityRepresentative chooses C271's q once at
+   each time, applies item 1 with the actual time/velocity parameter,
+   and retains ALL density, representative, Gaussian and Lipschitz
+   fields for this SAME family. Actual source mass and exact measurable
+   fiberwise reconstruction give unit mass. Genuine finite amplitude
+   precedes physical collision finiteness. The existing same-q bridge
+   gives every-characteristic continuity. Extending q by zero outside
+   the physical interval is syntax, not an outside-time equation claim.
+5. SpatialGradientAE uses genuine Rademacher differentiability of each
+   spatial Lipschitz slice. Positive Gaussian unweighting gives actual
+   HasFDerivAt and HasGradientAt witnesses BEFORE bounding the norm;
+   the exact Euclidean Riesz norm identity gives the weighted bound.
+   A totalized derivative equal to zero is not used as evidence of
+   differentiability. This is EACH-v spatial-AE, not everywhere.
+6. OriginalPointwiseDuhamel discharges items 2 and 3 from the actual
+   original source for a specified q satisfying the stated generic
+   representation fields. Actual initial differentiability supplies
+   initial spatial continuity. Internal collision-integral continuity
+   uses b=delta=beta/2, while the final density norm remains at beta.
+   The true zero-time formula and finite real/extended-real inverses
+   then prove q(0)=f0 at EVERY point, including T=0.
+7. ActualPointwiseAllVelocityBolRepresentative composes items 4--6
+   without additional q fields or desired conclusion premises.
+   Finite amplitude precedes real cap reconstruction. The SAME chosen
+   q simultaneously has all item-4 fields, exact pointwise initial
+   equality, every-time/every-v/every-x actual L1 plus Duhamel, and
+   each-time/every-v spatial-AE genuine derivatives and weighted bound.
+   Properties of different existential witnesses are never merged.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/CommonParameterRepresentativeMeasurable.lean | 70 | 3383 | 1 | 1 | 0 | 264f6a3ad1422d64038e57ed86fecb0101485acdad232709e187d2fd3a4444e9 |
+| Boltzmann/Estimates/AllVelocityRepresentativeDuhamel.lean | 132 | 7048 | 3 | 2 | 0 | 5984c8449914d5012d7e9534b6a090574427e615f9b9c3002815c2028c7be44f |
+| Boltzmann/Estimates/AllVelocityPointwiseDuhamel.lean | 96 | 5275 | 2 | 1 | 0 | f4b73b7311ddaae0f7e7f293d331552583d728cfb90d46a7473c25a32d8f1938 |
+| Boltzmann/Main/ActualTimeJointAllVelocityRepresentative.lean | 183 | 10150 | 4 | 1 | 1 | 12fa90bf4a8681e995d0bc699106b74511f6422369677ef1357df6b4d4d1fdeb |
+| Boltzmann/Estimates/SpatialGradientAE.lean | 77 | 3821 | 3 | 1 | 0 | a7b3cb38b5384d82813a05e309f2d6352bf3386a4ad02ffe9514c3b3cc46fe74 |
+| Boltzmann/Main/OriginalPointwiseDuhamel.lean | 110 | 6155 | 4 | 2 | 0 | c0dc9f2c36caabea94ecca42b09b946968df4056758cd9d75fee21a1400f2fe5 |
+| Boltzmann/Main/ActualPointwiseAllVelocityBolRepresentative.lean | 123 | 7274 | 3 | 1 | 0 | dd61a88905b9443674d1c570c1e269b98314ba902629303b27a45b9ffe804227 |
+
+Seven modules: 791 lines / 43106 bytes / 20 imports / 9 explicit public
+theorems / 1 private theorem / no definitions.
+Both registries append precisely these 9 FQNs once in source order.
+Nine scratch imports change on promotion (66 added bytes); three
+sources are byte-identical to their final frozen scratches.
+Root and independent reviewers read all complete frozen sources.
+Promotion changes only resolved imports, not mathematical bodies;
+Main consumers preserve existing import-layer boundaries.
+
+Remaining exact frontier:
+C271's time-coherent family, true all-velocity/all-position Duhamel
+and exact initial-value frontiers are NOW CLOSED for the constructed q.
+The ordinary DENSITY Bol norm is also closed for this SAME q, not for
+uncontrolled original exceptional point values. AE spatial derivatives
+do not imply everywhere differentiability or a summable GRADIENT Bol
+norm. Joint measurability of an actual derivative field, differentiated
+physical collision/time identities, localized increment-norm propagation
+and complete (A.5) remain open. No full differential solution-class
+equivalence follows merely from the proved Duhamel identity.
+General source solution-class equivalence, full physical contexts,
+weighted (5.88), full Propositions 3.25, 7.2 and 6.1--6.3, quantitative
+rates and Theorem-1 convergence remain open. The literal closed-unit-
+ball cover still holds iff d<=4 and hcover remains explicit.
+
+USER-REQUESTED PAUSE:
+After this verification/checkpoint ONLY, all proof work stops for the
+user's account switch. The existing ten-minute heartbeat
+boltzmann-formalization-heartbeat was PAUSED using the automation tool;
+its saved status was reread, with interval and prompt preserved.
+Do not automatically resume; wait for an explicit new user instruction.
+C326 is UNVERIFIED ignored scratch, outside this checkpoint:
+ScratchC326DyadicSpatialIncrementCollision.lean, SHA-256
+497e3b2194709d352125bda7ed039303c094e7179431a738bc711caa43016355,
+190 lines / 11021 bytes. Its first strict compile exited 1 (unmatched
+parenthesis at line 68; reflexive cap inequality at line 139); further
+elaboration is untested, and no olean or audit exists. Exact stop notes
+are in tmp/codex-c326-pause-handoff.md. No fix is attempted during pause.
+C327 is DESIGN ONLY: no Lean source, olean or compile exists.
+Its 118-line / 6685-byte ignored design handoff is
+tmp/codex-c327-parameterized-spatial-derivative-handoff.md, SHA-256
+8b5dced29ae0995292ab5830772104034296cb8b6a33ac0ffa03d0c2bd6fbfdc.
+It records a measurable coordinate difference-quotient route to an
+actual parameterized AE gradient, not a proved derivative bridge.
+All proof workers have stopped with no active compile sessions.
+This integration does not modify protected Fable files. The three
+protected Lean source hashes still match their prior freeze. The
+ignored external Fable handoff was observed at SHA-256
+d566e28e602513ff4afbd6648e61bac4b12a9a3a87a79e20bafdf2a5d335535b
+with modification time 2026-09-12 17:15:14 PDT, different from the older
+inherited handoff hash; it is preserved, not overwritten or reaudited
+during this stop. Local-only checkpoints and the no-push policy remain.
+
+Verification:
+All seven production sources passed fresh strict compilation with trust
+zero, warnings as errors and autoImplicit false BEFORE the full build,
+with empty logs. The stable-index run passed all ten gates: 9909 build
+jobs, 1253 umbrella modules, 1254 trusted Lean files, 2639 internal
+import edges, 8603 public axiom-audit declarations and 10756 blueprint
+declarations. Only propext, Classical.choice and Quot.sound occur
+in the audit. English checks passed for 18 files; documentation links
+passed for 22 files with 11 local links. Gate 9 reported the expected
+absence of Boltzmann/Examples.lean, not an examples compilation.
+The log ends with All local verification checks passed. The AFTER-build
+strict umbrella also exited zero with an empty log. Only the four
+identical Verification suffixes were actualized after gates; fresh
+documentation/whitespace checks and independent final saved-blob QA
+follow before the local checkpoint. No source or registry changed.
