@@ -1007,3 +1007,24 @@ Theta=A0*I+2*A*F+A^2*P remains a proposed target, despite the proved
 I/F/P kernel estimates. The actual s-to-t duration must survive before
 bounding its product with gain. Current q's everywhere derivative,
 the general source-class bridge, full (A.5) and Theorem 1 remain open.
+
+## C282: actual derivative and stability estimates, without false regularity
+
+The exact one-schedule coefficient Theta=A0*I+2*A*F+A^2*P now bounds
+both the genuine physical output derivative (B0+B*Theta) and the
+same-initial output weighted difference (Delta*Theta). Actual collision
+and time integrability precede these estimates, and the s-to-t tail
+length is retained. No regularity of beta or velocity is assumed.
+
+Characteristic continuity follows from genuine coefficient L1 through
+the bounded continuous integrating factor, not coefficient continuity.
+Actual natural iterates now have one uniform Gaussian VALUE cap and
+exact initial data at every index. The canonical derivative extension
+is literally fderiv only on the admitted interval and zero outside;
+measurability uses true differentiability on the interval subtype first.
+
+None of this proves the current q everywhere differentiable. Common-time
+selection, true all-index derivative invariance, coupled Cauchy estimates,
+ordinary-Bol control and an actual differentiable mild limit remain the
+next dependencies. C380/C381 prototypes are outside this source freeze.
+Full (A.5), general source-class equivalence and Theorem 1 remain open.

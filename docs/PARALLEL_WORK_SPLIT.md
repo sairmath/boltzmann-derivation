@@ -1137,3 +1137,36 @@ Root owns production, registries, ledgers, shared verification and Git.
 Workers use their assigned ignored source and own objects only.
 Protected Fable work and the SAME active ten-minute heartbeat remain;
 a later user pause immediately overrides continuation. No duplicate task.
+
+## C282 division and next exact dependency
+
+Integrated C375--C379, exactly twelve public declarations: actual
+characteristic continuity from L1, genuine one-step derivative bound,
+actual iterates with one VALUE invariant, exact physical weighted
+stability, and the interval canonical derivative measurable extension.
+Root has read every frozen source; independent reviews and scratch
+strict/axiom checks passed. Shared integration and gates remain root-owned.
+
+Do not repeat sequence construction, value invariance, the one-step
+derivative Theta estimate or the physical Delta*Theta estimate as open.
+All-iterate DERIVATIVE invariance and coupled convergence are different.
+
+Next-cycle exclusive ignored ownership:
+- Interval worker: ScratchC380PhysicalGaussianInvariantTime.lean,
+  one numerical T before all data/indices, with strict amplitude margins
+  and Theta<rho, keeping the same linear schedule above the base.
+- Velocity worker: ScratchC381PhysicalGaussianDerivativeIterates.lean,
+  actual derivative induction using the C376 bound and C379 canonical
+  field. No assumed output invariance or derivative continuity.
+- Independent reviewer: read-only frozen-source and saved-index audits.
+- Interval worker after freezing C380: ScratchC382PhysicalGaussianIterateCauchy.lean,
+  actual geometric consecutive density differences and pointwise Cauchy,
+  derived from C378 rather than assumed contraction.
+Root owns production, registries, documentation, shared builds and Git.
+These three new prototypes are not C282 production or completed claims.
+
+Remaining after that: density/derivative Cauchy, genuine derivative limit,
+ordinary-Bol finiteness, actual mild identity, C278 identification and
+full-horizon restart. Preserve the source-scope and covering limitations.
+Protected Fable sources and externally changed ignored handoff are not
+modified here. Same ten-minute heartbeat; a later pause overrides it.
