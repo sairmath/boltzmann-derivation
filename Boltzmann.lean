@@ -47,6 +47,7 @@ import Boltzmann.Estimates.CharacteristicGainUpperBound
 import Boltzmann.Estimates.ClippedMaxwellianRepresentative
 import Boltzmann.Estimates.CollisionAECongruence
 import Boltzmann.Estimates.CollisionCharacteristicContinuity
+import Boltzmann.Estimates.CollisionDensityDifferenceWeightedBound
 import Boltzmann.Estimates.CollisionDisplacementTail
 import Boltzmann.Estimates.CollisionGainFirstFactorLocalization
 import Boltzmann.Estimates.CollisionGaussianAE
@@ -65,8 +66,12 @@ import Boltzmann.Estimates.CommonParameterSpatialRepresentative
 import Boltzmann.Estimates.CommonVelocityDuhamel
 import Boltzmann.Estimates.CommonVelocitySpatialRepresentative
 import Boltzmann.Estimates.CoordinateQuotientBolControl
+import Boltzmann.Estimates.DensityDifferenceDuhamel
+import Boltzmann.Estimates.DensityDifferenceDuhamelSummation
+import Boltzmann.Estimates.DensityDifferenceNormPreliminary
 import Boltzmann.Estimates.DuhamelAECongruence
 import Boltzmann.Estimates.DuhamelCharacteristicContinuity
+import Boltzmann.Estimates.DyadicCollisionDensityDifference
 import Boltzmann.Estimates.DyadicDisplacementShell
 import Boltzmann.Estimates.DyadicGaussianSummability
 import Boltzmann.Estimates.DyadicSpatialIncrementCollision
@@ -113,6 +118,7 @@ import Boltzmann.Estimates.LocalizedSpatialIncrementDuhamel
 import Boltzmann.Estimates.Main
 import Boltzmann.Estimates.MaxwellianDensity
 import Boltzmann.Estimates.MeasurableSpatialRepresentative
+import Boltzmann.Estimates.MildSolutionUniqueness
 import Boltzmann.Estimates.PageSixtyTwo
 import Boltzmann.Estimates.PageSixtyTwoCombinedCommonRateThreshold
 import Boltzmann.Estimates.PageSixtyTwoCommonFinalAssembly
@@ -1050,6 +1056,7 @@ import Boltzmann.Main.SpatialTranslationTimeKernel
 import Boltzmann.Main.SpatialTranslationVolterra
 import Boltzmann.Main.StatementCandidate
 import Boltzmann.Main.TheoremOneClassicalStatement
+import Boltzmann.Main.TheoremOneClassicalUniqueness
 import Boltzmann.Main.TheoremOneCollisionLocalization
 import Boltzmann.Main.TheoremOneDecreasingWeight
 import Boltzmann.Main.TheoremOneErrorIntegrable

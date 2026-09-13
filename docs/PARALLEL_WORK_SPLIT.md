@@ -953,3 +953,68 @@ and local Git. Workers must receive a bounded disjoint scratch scope
 before further implementation. Protected Fable work is preserved.
 The existing ten-minute heartbeat remains active under resumption;
 a later user stop overrides it. Local checkpoints only, no push.
+
+## C278 frozen two-density comparison and original-source uniqueness
+
+Completed disjoint proof lanes:
+- Collision worker: C351 weighted four-term comparison and C352 actual
+  physical-Q dyadic localization.
+- Interval worker: C353 actual difference time measurability and finite
+  preliminaries; C357 source-facing specified-representative uniqueness
+  and original-input-only EACH-time/EVERY-velocity spatial-AE uniqueness.
+- Root: C354 exact two-mild Duhamel difference, C355 genuine unweighted
+  sum/integral comparison and C356 finite-class pointwise uniqueness.
+- Independent reviewer: complete frozen-source semantic checks and
+  exact staged source/registry/document/saved-blob verification.
+
+All seven scratch sources passed first strict default-resource
+own-object compilation and all-public audits with the permitted
+standard axioms only. Root promotes import-only substitutions and
+runs strict production compiles, all ten gates and an AFTER-build
+strict umbrella before each local checkpoint. No push.
+
+Next theorem-facing route: actual differentiable iteration and genuine
+derivative convergence. The initial gradient need not be continuous;
+do not strengthen the source predicate to a C1 space. Positivity and
+the exact real/ENNReal collision bridge must precede using signed
+iterates as physical densities. A future limit must have a genuinely
+finite ordinary density norm before C356 uniqueness can identify it
+with the existing q. No everywhere gradient or full (A.5) is claimed.
+
+Root alone owns production, registries, ledgers, shared verification
+and local Git. Workers need a bounded disjoint scratch assignment
+before further implementation. Protected Fable work is preserved.
+The SAME existing ten-minute heartbeat remains ACTIVE under user
+resumption; a later stop overrides it. No duplicate automation.
+
+### C278 read-only next-route audit: positive gain-loss iteration
+
+The concrete next static module should differentiate actual collisionGain
+and collisionLossFrequency separately under C277's existing genuine
+density/derivative Gaussian hypotheses. The actual full-sphere partner
+kernel moment J_b gives derivative envelopes 2*A*B*exp(-b*norm(v)^2)*J_b(v)
+for gain and B*J_b(v) for loss frequency. These are proposed targets,
+not proved declarations at C278.
+
+A subsequent positive frozen-coefficient step should use genuine
+characteristic attenuation exp(-integral lossFrequency), transported
+initial data and attenuated gain. Actual time L1, nonnegativity, initial
+identity and derivative witnesses must be proved before packaging
+the real expression with ofReal. This avoids silently clipping signed
+Picard iterates, but no such step is constructed yet.
+
+The substantive remaining iteration obligations are invariant Gaussian
+and ordinary Bol bounds along ONE decreasing weight schedule, coupled
+density/derivative Cauchy estimates, actual limit mild identity and finite
+ordinary norm before uniqueness, then a genuine time-restart bridge.
+Spending a fixed fresh Gaussian reserve at every iteration is not a
+proof of an invariant space. A pointwise Gaussian cap alone supplies no
+finite ordinary norm on infinite spatial volume.
+
+Mathlib hasFDerivAt_of_tendstoUniformly in UniformLimitsDeriv uses
+actual derivatives, uniform derivative convergence and pointwise
+function convergence, without derivative continuity. A bounded-function
+space without continuity, or direct summable increments, may be suitable;
+a C1 space, phase-continuous function space or AE quotient would add
+unsupported restrictions or lose the required pointwise carrier.
+This audit made no construction, convergence or differentiability claim.

@@ -903,3 +903,31 @@ Rademacher do not discharge them. Genuine iterates plus locally uniform
 derivative convergence would admit the available derivative-limit
 theorem without initial derivative continuity, but those analytic
 premises and SAME-q identification still need proofs.
+
+## C278: same-class uniqueness without exceptional-point overclaim
+
+The true two-density collision difference now has a weighted and dyadic
+physical comparison with exact four-term coefficient and full sphere.
+Both actual mild time integrabilities precede Duhamel subtraction.
+Actual local time lower semicontinuity precedes the sum/integral
+interchange; finite individual ordinary density norms imply finite
+difference norm before its real conversion and true half-kernel L1.
+
+The zero-initial actual Volterra comparison proves EVERY-point equality
+of two mild solutions in the explicitly specified finite Bol/Gaussian
+class. C357 derives that class from the original source for each
+specified representative, then gives an original-input-only theorem:
+EACH admitted time and EVERY fixed velocity have spatial-AE equality
+of the two original interval-classical solutions. The original
+exceptional values are not asserted equal. Literal covering is still
+explicit. This is not a general weak/classical solution-class bridge.
+
+This closes the available comparison/uniqueness dependency, not the
+existence of a differentiable iteration or limit. Current q still lacks
+everywhere spatial derivative witnesses. Future iterates must retain
+positivity or prove an exact signed-to-physical collision bridge;
+arbitrary signed Picard values cannot be clipped to ENNReal silently.
+Derivative convergence cannot assume continuous initial derivatives.
+A future limit must derive the finite ordinary norm and other actual
+comparison-class hypotheses before this uniqueness theorem applies.
+The original beta, initial predicate and full (A.5) target are unchanged.

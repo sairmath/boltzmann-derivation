@@ -16446,3 +16446,154 @@ reported as compiled. The separate AFTER-build strict umbrella compile
 passed with an empty log. Final verification-only documentation
 actualization, fresh English/link/whitespace checks and independent
 saved-blob review complete the local checkpoint; no push.
+
+## CYCLE 278: actual two-solution comparison and source-facing uniqueness
+
+This cycle follows clean verified C277 at 60646df.
+Source: locked arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189, equation (1.13), original inputs (1.16)--(1.17), formula
+(A.6), localization (A.7)--(A.10), and the ensuing half-singular
+Volterra argument. A fresh PDF SHA-256 remains exact:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No source definition, carrier, quantifier dependency, physical measure,
+normalization or final beta is changed. The existing ten-minute
+heartbeat remains ACTIVE, with no duplicate automation or push.
+A later user stop takes priority.
+
+The new source-facing conclusion is genuine uniqueness WITHIN the
+existing finite interval-classical framework and explicit literal-cover
+boundary. For two original solutions with the SAME initial probability
+density, same numerical beta/T/A/B0, both original essential Gaussian
+bounds and the original initial regularity, the original functions agree
+at EACH admitted time and EVERY fixed velocity, for spatial-AE positions.
+There is no representative, finite ordinary norm, difference comparison,
+time measurability or difference-integrability hypothesis in that final
+source theorem. Their specified continuous actual mild representatives
+are equal at EVERY phase point. These two scopes are not conflated.
+
+1. CollisionDensityDifferenceWeightedBound preserves the literal
+   four-term polarization of two specified densities at the same
+   position. Separate weighted background and actual-difference bounds
+   are used at EACH of the four actual velocities. Individual pair
+   estimates and exact collision energy give the incoming partner
+   Gaussian and coefficient 4*C*D; arbitrary extended bounds remain
+   allowed. No termwise fact is inferred from an aggregate.
+2. DyadicCollisionDensityDifference localizes the actual difference,
+   keeping a temporary SAME-position velocity supremum only until
+   exact multiplication through it permits the genuine localizer.
+   The actual signed physical-Q difference is bounded using BOTH
+   original physical finiteness certificates before subtraction.
+   Product Fubini acts only on the measurable Gaussian envelope.
+   Full unnormalized sphere, positive kernel, original closed unit
+   cells, radius 2^n+2 and exact four-term coefficient are retained.
+   No uncountable local-supremum measurability or finiteness is assumed.
+3. DensityDifferenceNormPreliminary derives actual difference-norm
+   finiteness BEFORE any norm-toReal conversion. Both finite density
+   values precede the pointwise triangle inequality; the SAME-cell
+   triangle and exact lattice addition give D<=Mf+Mg, without a cover.
+   Genuine real spatial and characteristic continuities of both
+   densities yield local/total lower semicontinuity, including infinite
+   norms. Countable norm measurability, restricted scalar measurability
+   and the actual finite bound then give true half-kernel time L1.
+   No desired difference bound, equation or measurability is a premise.
+4. DensityDifferenceDuhamel subtracts TWO actual mild formulas only
+   after obtaining BOTH true time integrabilities. Separate initial
+   densities remain in the exact transported initial difference.
+   Physical localization is applied only on Ioo 0 t; the diagonal is
+   removed by actual equality with the restricted Ioc measure, never
+   by asserting a zero-gap bound. The resulting ordinary local
+   Duhamel comparison permits infinite norms and retains zero time.
+5. DensityDifferenceDuhamelSummation derives actual dyadic time
+   measurability on the closed-time subtype and restricted Ioc BEFORE
+   Tonelli. Genuine lattice multiplicity and dyadic Gaussian counting
+   give the actual unweighted difference-norm Volterra inequality.
+   The existing numerical spatialIncrementBolCollisionCoefficient is
+   reused exactly: it is the SAME four-term physical coefficient, not
+   a changed kernel, measure or assumed summation law. The original
+   transported initial difference is not replaced by a desired bound.
+6. MildSolutionUniqueness proves pointwise uniqueness in an EXPLICIT
+   finite ordinary Bol/Gaussian comparison class. Genuine difference
+   finiteness, restricted scalar measurability and singular-product L1
+   precede extended-to-real conversion. The actual Duhamel comparison
+   has zero initial difference; finite coefficient and bounded scalar
+   Gronwall force the true norm to zero. Literal coverage then gives
+   pointwise zero difference, and both finite density values justify
+   real-value injectivity. The zero horizon uses exact initial
+   equalities directly. The generic class is not an existence claim.
+7. TheoremOneClassicalUniqueness DISCHARGES that comparison class for
+   two specified representatives from their original source hypotheses
+   and exact representation fields. Both original reserved Gaussian
+   and reserved ordinary-norm estimates use the same schedule still
+   above beta; no higher-weight norm comes from a lower-weight norm
+   plus a cap. Each representative's real continuity follows only
+   after actual pointwise finiteness. The original-source-only theorem
+   constructs each C331 representative exactly once and rebuilds THAT
+   witness's mild record with its own initial, true L1, Duhamel and
+   physical certificate fields. Pointwise representative equality
+   transfers back separately for EACH time and EVERY velocity through
+   two spatial-AE events. No uncountable AE intersection, original
+   exceptional-point equality or ordinary-norm AE invariance is used.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/CollisionDensityDifferenceWeightedBound.lean | 141 | 7558 | 2 | 1 | 1 | 9fc8ad9cf95c4b60d0c22160d34de82ba6d33ddeec02840674578bbdada657f5 |
+| Boltzmann/Estimates/DyadicCollisionDensityDifference.lean | 203 | 11535 | 3 | 2 | 0 | a2028e9048c5204f871abe70fa789fd66c5bb535511eb8520aeb6e79f3899c82 |
+| Boltzmann/Estimates/DensityDifferenceNormPreliminary.lean | 209 | 11865 | 2 | 5 | 0 | 47e471a0a10aaebb290dce958751d5c15ae72def48427a38b8a3d2237e049aec |
+| Boltzmann/Estimates/DensityDifferenceDuhamel.lean | 177 | 9210 | 2 | 3 | 0 | bd5e8116975e898255d9bd57fcb3fbb4ce70dc0704fb8010e11d97272ff77847 |
+| Boltzmann/Estimates/DensityDifferenceDuhamelSummation.lean | 187 | 9977 | 3 | 2 | 1 | 9e2ffdd4aac8d1f09801349ebd88e7fc9d72aa11e1bce65ee83df418d936c093 |
+| Boltzmann/Estimates/MildSolutionUniqueness.lean | 144 | 7954 | 2 | 1 | 0 | 64ebd34de4d6120ce1fb21898327ea9f3ff0ecd345d3aa28d8b3e35d44ddade4 |
+| Boltzmann/Main/TheoremOneClassicalUniqueness.lean | 187 | 10789 | 4 | 2 | 0 | 9fa28c814a09ae2b9db418523f622e994fa689ed7ee8bb8d2065731933ef135d |
+
+Seven modules: 1248 lines / 68888 bytes / 18 imports / 16 explicit public
+declarations (1 definition and 15 theorems) / 2 private theorems.
+Both registries append exactly the 16 actual mixed-namespace FQNs once
+in source order, excluding private helpers. Six scratch imports change
+on promotion (+54 bytes); two sources are byte-identical to frozen
+scratches. Mathematical bodies are unchanged. Root read all complete
+frozen sources and the relevant invoked analytic and source context.
+
+Remaining exact frontier:
+The genuine two-density physical comparison, actual difference Volterra
+inequality, finite-class pointwise uniqueness and ORIGINAL-input-only
+each-time/every-velocity spatial-AE uniqueness are NOW CLOSED as stated.
+They do not construct differentiable iterates or a differentiable limit.
+Any future limit must actually satisfy the generic uniqueness class,
+including finite ordinary density norms, BEFORE identification with q.
+A signed Picard iteration cannot silently become a nonnegative ENNReal
+density; positivity and the exact physical collision bridge require proof.
+
+Everywhere spatial differentiability of the SAME existing q remains
+open. C277 supplies true static physical-Q differentiation ONLY under
+actual everywhere density derivatives and a genuine Gaussian derivative
+bound. C276's finite TOTALIZED-gradient norm and Rademacher do not
+discharge that premise. Actual derivative iteration and uniform/local
+derivative convergence remain to be built. The available Mathlib
+derivative-limit theorem does not require continuous initial derivatives;
+using a C1 space or adding initial derivative continuity would strengthen
+the unchanged original initial predicate and is not authorized.
+
+General source solution-class equivalence, full physical contexts,
+weighted (5.88), Propositions 3.25, 7.2 and 6.1--6.3, quantitative rates,
+full classical (A.5) and Theorem-1 convergence remain open. The literal
+unit-cell covering condition remains explicit and holds iff d<=4; no
+unconditional all-dimension upgrade or beta/2 weakening is claimed.
+Protected Fable work is preserved. Local checkpoints only.
+
+Verification:
+All seven frozen scratch modules passed FIRST strict compilation at
+default resource limits with trust zero, warnings as errors and
+autoImplicit false. Every all-public scratch audit and complete
+independent frozen-source semantic review passed. All seven promoted
+production modules passed fresh strict compilation with empty logs.
+Fresh stable-index scripts/verify.sh passed all ten checks: 9941 build
+jobs, 1285 modules, 1286 trust-audited Lean files, 2711 internal import
+edges, 8690 public axiom-audited declarations and 10843 blueprint
+declarations. Only Classical.choice, Quot.sound and propext occurred.
+English documentation passed for 18 files and documentation links
+passed for 37 files and 11 local links. The absent Examples target was
+explicitly skipped, not reported as compiled. The separate AFTER-build
+strict umbrella compile passed with an empty log. Final verification-only
+documentation actualization, fresh English/link/whitespace checks and
+independent saved-blob review complete the local checkpoint; no push.
