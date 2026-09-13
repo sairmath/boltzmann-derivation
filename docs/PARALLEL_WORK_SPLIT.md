@@ -928,3 +928,28 @@ production, registry/ledger/support files, shared build state and local
 Git. Workers own their named ignored scratch/objects/logs only.
 Protected Fable work is preserved. The existing ten-minute heartbeat
 remains active until a later user stop; no new task or push.
+
+## C277 frozen static derivatives and two-density comparison
+
+Root integrates three frozen modules: genuine static physical-Q
+differentiation (C348 collision worker), joint measurability of a
+specified true derivative field (C349 interval worker), and exact
+two-density physical-Q polarization/majorant (C350 root). Every source
+has strict default-budget own-object compilation, all-public axiom
+audits and complete independent frozen-source reviews.
+
+The next independent proof lanes are actual finite weighted two-density
+comparison for uniqueness/iteration, and genuine spatial derivative
+evolution plus its convergence. The new static derivative helper
+requires actual everywhere derivatives explicitly; current q's
+Rademacher or totalized-gradient facts do not satisfy that premise.
+Do not add initial derivative continuity, velocity continuity or
+desired derivative convergence to the original source predicate.
+The source definition, full sphere, closed cells and final beta remain
+unchanged; no full classical (A.5) or Theorem-1 claim is authorized.
+
+Root alone owns production, registries, ledgers, shared verification
+and local Git. Workers must receive a bounded disjoint scratch scope
+before further implementation. Protected Fable work is preserved.
+The existing ten-minute heartbeat remains active under resumption;
+a later user stop overrides it. Local checkpoints only, no push.

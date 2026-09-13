@@ -55,6 +55,7 @@ import Boltzmann.Estimates.CollisionLocalizationCoefficient
 import Boltzmann.Estimates.CollisionLocalizationIntegral
 import Boltzmann.Estimates.CollisionMassBound
 import Boltzmann.Estimates.CollisionProductLocalization
+import Boltzmann.Estimates.CollisionSpatialDerivative
 import Boltzmann.Estimates.CollisionSpatialIncrementWeightedBound
 import Boltzmann.Estimates.CollisionTimeGaussianKernel
 import Boltzmann.Estimates.CollisionVelocityCancellation
@@ -152,6 +153,7 @@ import Boltzmann.Estimates.PageSixtyTwoStepTwoRateLegacyCommonBridge
 import Boltzmann.Estimates.PageSixtyTwoTerminalRate
 import Boltzmann.Estimates.PageSixtyTwoTerminalRateLegacyCommonBridge
 import Boltzmann.Estimates.PairFactorization
+import Boltzmann.Estimates.ParameterizedDerivativeMeasurable
 import Boltzmann.Estimates.ParameterizedEssSup
 import Boltzmann.Estimates.ParameterizedSpatialDerivative
 import Boltzmann.Estimates.PointwiseCandidateDuhamel
@@ -934,6 +936,7 @@ import Boltzmann.HardSphere.TruncatedDomain
 import Boltzmann.HardSphere.TruncatedDynamics
 import Boltzmann.HardSphere.UnitNormalCoordinateNullPullback
 import Boltzmann.Kinetic.BolNorm
+import Boltzmann.Kinetic.CollisionDensityDifference
 import Boltzmann.Kinetic.CollisionJointMeasurable
 import Boltzmann.Kinetic.CollisionOperator
 import Boltzmann.Kinetic.CollisionRealIntegral
