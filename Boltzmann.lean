@@ -135,6 +135,7 @@ import Boltzmann.Estimates.Main
 import Boltzmann.Estimates.MaxwellianDensity
 import Boltzmann.Estimates.MeasurableSpatialRepresentative
 import Boltzmann.Estimates.MildGaussianBolNormBound
+import Boltzmann.Estimates.MildJointBolControl
 import Boltzmann.Estimates.MildSolutionUniqueness
 import Boltzmann.Estimates.MildSpatialGradientBolControl
 import Boltzmann.Estimates.MildSpatialIncrementPropagation
@@ -1104,6 +1105,7 @@ import Boltzmann.Main.SpatialTranslationPropagation
 import Boltzmann.Main.SpatialTranslationTimeKernel
 import Boltzmann.Main.SpatialTranslationVolterra
 import Boltzmann.Main.StatementCandidate
+import Boltzmann.Main.TheoremOneClassicalLocalConstruction
 import Boltzmann.Main.TheoremOneClassicalStatement
 import Boltzmann.Main.TheoremOneClassicalUniqueness
 import Boltzmann.Main.TheoremOneCollisionLocalization

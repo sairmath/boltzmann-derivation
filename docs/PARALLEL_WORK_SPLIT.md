@@ -1338,3 +1338,28 @@ Exclusive ignored ownership after this freeze:
 C408/C409 remain outside C288 regardless of independent compilation timing.
 Protected Fable sources and current external handoff remain unchanged.
 A later user pause overrides the existing ten-minute heartbeat.
+
+
+## C289 integration and next exact dependencies
+
+C408/C409 are the fixed two-module freeze: actual local construction from
+original classical initial regularity, and the same-mild-q joint density
+and genuine-gradient estimate without an evolved density-norm premise.
+Only C408's dependency import changes; C409 is byte-identical.
+
+Exclusive ignored ownership after this freeze:
+- Interval worker: ScratchC410TimeSliceInitialRegularity.lean. Use actual
+  mass conservation and C409 to construct normalized time slices equal
+  pointwise to q t, with original classical initial regularity at half
+  the current weight and a proved finite joint bound. Do not assume mass,
+  evolving norms, desired slice regularity or continuation.
+- Velocity worker: tmp/codex-c411-ae-uniqueness-frontier.md. Read-only audit
+  of exact existing AE uniqueness dependencies toward identification with
+  a supplied essential-bound solution; no implicit every-velocity upgrade,
+  no new assumption package and no overlapping C410 implementation.
+- Root: shared integration/builds/registries/English ledgers/Git.
+- Independent reviewer: bounded full-source and stable-index audits.
+
+C410/C411 remain outside C289 regardless of independent completion.
+Protected Fable sources and current external handoff remain unchanged.
+A later user pause overrides the existing ten-minute heartbeat.

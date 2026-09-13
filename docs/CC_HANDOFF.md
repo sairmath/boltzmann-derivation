@@ -8,42 +8,39 @@ audit trail.
 ## Current operational frontier (2026-09-13)
 
 The existing ten-minute heartbeat remains active; a later pause overrides
-it. Current integration: CYCLE 288, following verified C287 at dd739e1.
+it. Current integration: CYCLE 289, following verified C288 at 8171b74.
 The durable goal is usageLimited; report executed work, not uninterrupted
 activity during gaps. No duplicate task, purchase, reset or push.
 
-C288 integrates C404--C407: the literal four-term derivative collision
-integral and genuine SAME-q/D Duhamel identity; exact closed-ball
-derivative/secant supremum equality including boundary points; actual
-ordinary small-shift propagation; and finite ordinary gradient control.
-Four modules, one definition and six public theorems; no paper definitions
-or initial/solution-class scope are changed.
+C289 integrates C408/C409. Original classical initial regularity now
+constructs a genuine LOCAL classical/mild q and D with ordinary density
+and gradient bounds. Numerical T is chosen before f0; every initial cap
+is derived from the unchanged JOINT initial bound and literal covering.
+The entire prior constructor tuple and SAME T/q/D are preserved.
 
-The gradient route uses actual increment finiteness/time L1 before
-Volterra conversion, exact coordinate normalization and closed-cell Fatou.
-First the literal totalized gradient is bounded; supplied genuine
-every-point D then gives HasGradientAt, exact Riesz/CLM and norm identities.
-The original classical initial joint bound supplies the initial modulus.
-No derivative continuity or desired evolving gradient bound is assumed.
-The generic finite DENSITY norm input remains explicit, already available
-for the actual C403 construction.
+The generic joint estimate now DERIVES the finite density bound, removing
+the previous evolved-norm premise. At every admitted time, the actual
+density-plus-gradient and density-plus-D norms are at most J*ofReal Bsrc.
+J is finite and independent of Bsrc, beta0, initial data, q and D; its
+weighted and unweighted collision coefficients remain distinct. Genuine
+HasGradientAt and exact Riesz/norm identities are retained. No extra
+derivative continuity, evolving norm, witness or Gaussian reserve.
 
 Exclusive next-cycle ignored work:
-- Interval worker C408: specialize the ENTIRE C403 q/D tuple to original
-  classical initial regularity with constants chosen before f0; derive
-  every initial cap and append C407 for that SAME q/D and T.
-- Velocity worker C409: use C401 to remove the generic density-bound
-  premise and derive an explicit joint density/gradient bound linear in
-  the original initial constant, with no extra Gaussian reserve.
+- Interval worker C410: actual normalized time slices and their original
+  classical initial regularity from proved mass conservation and C409,
+  preserving each slice pointwise for future restart.
+- Velocity worker C411: read-only audit of exact AE uniqueness dependencies
+  for identifying a supplied essential-bound solution with constructed q.
 - Root: shared integration; independent reviewer: full-source/index audits.
 
-Full source solution/gradient equivalence, general time weights,
-old/new solution identification, full-horizon restart, external-flow
-existence, physical contexts, weighted (5.88), main estimates, full (A.5)
-and Theorem 1 remain open. No essential bound is promoted to an
-every-velocity pointwise bound. Literal covering remains explicit, iff
-d<=4. Protected Fable files remain untouched. The C288 block below
-records actual verification status. No push.
+These are not full-horizon continuation or old/new solution equality.
+General source solution/gradient equivalence, general time weights,
+external-flow existence, physical contexts, weighted (5.88), main
+estimates, full (A.5) and Theorem 1 remain open. No essential bound becomes
+an every-velocity cap. Literal covering remains explicit, iff d<=4.
+Protected Fable files remain untouched. The C289 block below records
+actual verification status. No push.
 
 ### Historical operational snapshots (superseded by the current frontier)
 
@@ -12951,4 +12948,138 @@ its log is empty. The full verification log ends with
 All local verification checks passed.
 Full verification log SHA-256:
 db78ba473fa25df3841f02620ffae947037a90e3909c8445bc47c8d215df9a56.
+Final saved-blob review is required before the local checkpoint. No push.
+
+## CYCLE 289: source-initial local construction and joint ordinary Bol control
+
+Date: 2026-09-13 PDT / UTC. Previous verified checkpoint: C288 at
+8171b74c46975ffc04f217bc1f28ec1dae5d1403. The existing ten-minute
+heartbeat remains active; a later pause overrides it. The durable goal
+is usageLimited; actual executed work is distinguished from idle gaps.
+No duplicate automation, purchase, usage reset or push.
+
+Locked source: arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189 reread; page 188 visually checked. PDF SHA-256:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The literal norm (1.15), original JOINT bound (1.17), physical collision
+measure and the density/gradient conclusions of (A.5) are preserved.
+The explicit classical initial-gradient convention is unchanged; no
+equivalence with an arbitrary weak representative is inferred.
+
+Frozen scope: C408 and C409, two modules, 367 lines and 21356 bytes,
+five production imports, two public theorems, two private theorems and
+no definitions. C408 has exactly one import substitution, adding nine
+bytes; C409 is byte-identical. No proof or statement changes on promotion.
+
+Production SHA-256:
+Boltzmann/Main/TheoremOneClassicalLocalConstruction.lean
+9d45e27d39477c506398fecd41f0d5671d8a5dd5ab083baf8d3627dde621092b
+Boltzmann/Estimates/MildJointBolControl.lean
+2df2ee73b09a5677c8b0be7d340930c72e2bf480385ab408e4ecf4bce07a4494
+
+Exact new public declarations:
+- `Boltzmann.Main.theoremOneClassical_exists_pos_local_solution_density_gradient_bolNorm`
+- `Boltzmann.Kinetic.IntervalMildBoltzmannSolution.joint_bolNorm_le_of_initial_regularity`
+
+What is proved:
+- C408 chooses a positive local horizon BEFORE the normalized initial
+  density. Set m=max Bsrc 0, A=B=m+1, A0=B0_constructor=m,
+  b=c=beta, beta0=2*beta, r=1/4 and sigma=1/2. The only numerical inputs
+  are positive beta, Bsrc, dimension and the explicit literal lattice
+  cover. The original classical JOINT initial regularity supplies every
+  data-dependent constructor input.
+- The literal Gaussian cell bound and an actual covering cell turn each
+  nonnegative summand of the original joint norm inequality into the
+  required initial Gaussian cap. The derivative comparison has a proved
+  finite RHS BEFORE conversion to real. Initial differentiability and
+  initial density-norm finiteness come from the unchanged predicate.
+  No sign assumption on Bsrc or admissible datum for negative Bsrc is
+  fabricated; its ofReal/max convention remains exact.
+- C403 is applied ONCE. Its ENTIRE output tuple is retained: SAME T/q/D,
+  joint measurability and finiteness, both honest larger zero-extension
+  horizons, initial identities, pointwise Gaussian bounds, actual
+  physical-iterate value and derivative limits and rates, uniform spatial
+  derivative convergence, genuine every-point derivative, actual
+  characteristic/spatial continuity, physical fixed point, both finite
+  interval-classical and interval-mild records, and uniform density norm.
+- That proved finite density coefficient discharges C407 for the SAME
+  q/D. The actual gradient and derivative-field norms are bounded and
+  finite, with every-point HasGradientAt, exact toDual(gradient)=D and
+  exact equality of their norms. No extra evolving norm, Gaussian cap,
+  derivative continuity, velocity regularity, horizon or witness input.
+- C409 is the independent generic same-mild-density joint estimate.
+  Its inputs retain the actual same-schedule pointwise Gaussian cap,
+  admitted slice measurability, characteristic continuity, genuine
+  every-point D, original classical initial regularity, beta0<=2*beta,
+  positive T/b/c, b<=beta0-c*T and explicit lattice cover.
+  Genuine D implies spatial continuity, so that is not an extra input.
+- Initial weight monotonicity and the density summand of the JOINT bound
+  give the actual initial ordinary norm bound and finiteness. C401 then
+  DERIVES the finite uniform density bound M required by C407. Neither
+  an evolving density norm nor a gradient bound is assumed.
+- Write theta=c/(8*T), F=1+ofReal(exp theta)*dyadicBolLocalizationCoefficient
+  theta d, Kw=4*collisionLocalizationMass b d*ofReal A*
+  ofReal((2/sqrt c)*exp theta)*weightedLatticeDyadicCoefficient theta d,
+  Ku=spatialIncrementBolCollisionCoefficient b c T (ofReal A) d,
+  and N=Nat.card {j:Fin d -> Z | norm(latticePosition j)<=3}.
+  With N and d embedded into ENNReal, set
+  Pw=2*F*ofReal(exp((1+2*Kw.toReal*sqrt pi)^2*T)),
+  Pu=d*2*F*N*ofReal(exp((1+2*Ku.toReal*sqrt pi)^2*T)), J=Pw+Pu.
+  The weighted Kw and unweighted Ku remain DISTINCT.
+- All coefficients and relevant initial products are proved finite
+  before real inverses. Exact finite-product normalization factors out
+  the original ofReal Bsrc. J is finite and depends only on d,A,b,c,T,
+  not Bsrc, beta0, initial data, q, D or a preliminary density bound.
+  For EVERY t in Icc 0 T, both literal density-plus-gradient and
+  density-plus-D Bol norms at beta0-c*t are at most J*ofReal Bsrc.
+  All three norms are finite; the SAME D retains the genuine every-point
+  gradient/Riesz/norm identities. No new Gaussian reserve is spent.
+
+Current exact boundary:
+C408 is an actual LOCAL constructor from the classical initial predicate,
+not a constructor for an arbitrary weak-gradient convention. C409
+removes the generic evolved-density-norm premise but retains the actual
+pointwise Gaussian mild/derivative class. The two results do not identify
+a separately supplied essential-bound solution with the constructed q.
+
+Next-cycle C410 targets actual normalized time slices and their proved
+classical initial joint regularity, from existing mass conservation and
+C409, for future restart. C411 is a read-only audit of exact AE uniqueness
+dependencies toward old/new solution identification. Neither is in this
+freeze or counted proved here. Full-horizon restart, general time-weight
+(A.5), general source solution/gradient equivalence, external-flow
+existence, physical contexts, weighted (5.88), Propositions 3.25, 7.2 and
+6.1--6.3, quantitative rates and Theorem 1 remain open. Literal Euclidean
+unit-ball lattice covering remains explicit, iff d<=4. No percentage or
+unrestricted theorem closure is claimed.
+
+Protected PDF and three Fable Lean hashes are unchanged. The externally
+changed ignored Fable handoff remains at current SHA-256
+c6341bfed87606de84632d493a27fd615750884464abc02d03dc6ed05e4286d8.
+Root alone owns shared integration, registries, English ledgers, builds
+and Git. Workers own unique ignored sources, own objects and receipts.
+
+Verification:
+Both frozen scratch sources passed default strict compilation with trust
+zero, warnings as errors and autoImplicit false: C408 session 1043 and
+C409 session 45803 exited zero and were reaped, with empty logs.
+Both public exports passed fresh same-settings axiom audits: C408 69979
+and C409 42505 exited zero and were reaped, using only the standard trio.
+Root and independent complete frozen-source/consumed-API reviews passed.
+Both promoted production modules passed fresh strict checks at the same
+default settings: sessions 71257 and 98267 exited zero and were reaped;
+both logs are empty. Only C408's dependency import changed.
+Fresh stable-index scripts/verify.sh passed all ten checks: 9992 build
+jobs, 1336 umbrella modules, 1337 trust-scanned Lean files, 2817 internal
+import edges, 8792 public axiom-audited declarations and 10945 blueprint
+declarations. English and link checks passed for 18 documentation files
+and 90 link-scanned files with 11 local links. The absent Examples target
+was explicitly skipped, not claimed compiled.
+Full verification session 81084 and separate AFTER-build strict umbrella
+session 58728 both exited zero and were reaped. The umbrella used trust
+zero, warnings as errors, autoImplicit false and default resource limits;
+its log is empty. The full verification log ends with
+All local verification checks passed.
+Full verification log SHA-256:
+5248988d420ceb763864ae6adb47fd117877aaa6e301aa6cceb79160f3f1faa3.
 Final saved-blob review is required before the local checkpoint. No push.

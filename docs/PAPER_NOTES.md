@@ -1158,3 +1158,21 @@ same q/D, and the generic density premise must be discharged by C401
 before a joint estimate is claimed without it. C408/C409 are outside
 this freeze. General source/weight equivalence, full-horizon restart,
 full (A.5) and Theorem 1 remain open.
+
+
+## C289: source-initial construction and finite joint norm
+
+The original classical JOINT initial inequality gives both initial
+Gaussian caps through the literal covering cell, with finiteness before
+real derivative conversion. Numerical margins and T precede f0.
+The complete actual constructor witness is preserved, and its proved
+density norm supplies the same-witness gradient theorem.
+
+For a supplied actual pointwise Gaussian mild density with genuine D,
+initial norm monotonicity and C401 now derive the evolved density bound.
+C407 and exact finite-product normalization give a joint coefficient
+linear in ofReal Bsrc, keeping weighted Kw and unweighted Ku distinct.
+This is actual dependency removal, not a new evolving-norm assumption.
+The literal coverage/classical-initial convention and pointwise-versus-
+essential solution boundary remain visible. No arbitrary-horizon or
+general (A.5)/Theorem 1 closure is inferred.
