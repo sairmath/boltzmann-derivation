@@ -204,6 +204,7 @@ theorem exists_mem_newlyFixedPortsAt_of_live (M : RawIncidence)
     (hintact : M.SegmentIntact S (M.portEdge r)) {b : M.Atom}
     (hb : b ∈ M.segmentAtoms (M.portEdge r)) (hbk : b ≠ k) (hbT : b ∉ T) :
     ∃ r' : M.Port, M.portAtom r' = k ∧ r' ∈ M.newlyFixedPortsAt S T k ∧
+      M.SameMaximalOvSegment (M.portEdge r) (M.portEdge r') ∧
       (M.atomKind k = .C → r' = r) := by
   classical
   have hbroken : ¬ M.SegmentIntact T (M.portEdge r) := fun hint => hbT (hint hb)
@@ -213,13 +214,14 @@ theorem exists_mem_newlyFixedPortsAt_of_live (M : RawIncidence)
       (M.sameMaximalOvSegment_refl _)
   cases hkind : M.atomKind k with
   | C =>
-      refine ⟨r, hratom, ?_, fun _ => rfl⟩
+      refine ⟨r, hratom, ?_, M.sameMaximalOvSegment_refl _, fun _ => rfl⟩
       exact (M.mem_newlyFixedPortsAt S T k r).mpr ⟨hratom, hrlive,
         M.portForm_of_broken_cAtom hbroken (hratom ▸ hkind)⟩
   | O =>
       cases hside : M.portSide r with
       | bottom =>
-          refine ⟨r, hratom, ?_, fun hC => AtomKind.noConfusion hC⟩
+          refine ⟨r, hratom, ?_, M.sameMaximalOvSegment_refl _,
+            fun hC => AtomKind.noConfusion hC⟩
           exact (M.mem_newlyFixedPortsAt S T k r).mpr ⟨hratom, hrlive,
             M.portForm_of_broken_oAtom_bottom hbroken (hratom ▸ hkind) hside⟩
       | top =>
@@ -238,7 +240,7 @@ theorem exists_mem_newlyFixedPortsAt_of_live (M : RawIncidence)
             M.portForm_ne_fixed_on_segment hpath hreg hintact
               (M.portAtom_mem_segmentAtoms r) hb
               (by rw [hratom]; exact Ne.symm hbk) hwsame
-          refine ⟨w, hwatom, ?_, fun hC => AtomKind.noConfusion hC⟩
+          refine ⟨w, hwatom, ?_, hwsame, fun hC => AtomKind.noConfusion hC⟩
           exact (M.mem_newlyFixedPortsAt S T k w).mpr ⟨hwatom, hwlive,
             M.portForm_of_broken_oAtom_bottom hwbroken (hwatom ▸ hkind) hwside⟩
 
@@ -337,7 +339,7 @@ theorem pieceShape_pair (M : RawIncidence) (hpath : M.LinePathWellFormed)
   -- cutting `m` as free leaves a `{2}` molecule at the other atom
   refine ⟨hthirty, m, k, Ne.symm hkm, rfl, ?_⟩
   have hkerase : k ∈ st.remaining.erase m := Finset.mem_erase.mpr ⟨hkm, hk⟩
-  obtain ⟨r, hratom, hrmem, hrC⟩ :=
+  obtain ⟨r, hratom, hrmem, _, hrC⟩ :=
     M.exists_mem_newlyFixedPortsAt_of_live hpath hreg (T := st.remaining.erase m)
       hqatom hqintact (M.mem_segmentAtoms_of_seesAtom hqsees)
       (by exact hqne) (by simp)
