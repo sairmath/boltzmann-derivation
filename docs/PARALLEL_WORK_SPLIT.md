@@ -1434,3 +1434,30 @@ duplicate the now-proved representative reduction. The original target,
 all-dimensional/solution-class boundary and unproved main estimates remain
 unchanged. Preserve all Fable sources and the current external handoff.
 Existing ten-minute heartbeat only; later pause overrides. No push.
+
+## C293 integration and post-input-covariance frontier
+
+Fixed scope: C428 actual initial-link factor naturality, C429 exact line
+time/phase/product naturality, C430 complete Q/absolute-Q covariance,
+and C431 its ACTUAL marked-cut restoration consumer. C428/C429 are
+byte-identical promotions; C430 changes two imports, C431 one import.
+The four-module ledger records strict/audit/review and project evidence.
+
+Exclusive ownership:
+- Root: all production promotion, shared registries, English ledgers,
+  builds, final source/index verification and local Git checkpoint.
+- Interval worker: C428 owned scratch/receipt; separate read-only
+  tmp/codex-c432-flow-naturality-frontier.md. An optional conservative
+  ScratchC432FlowNaturality.lean prototype, if justified by the audit,
+  may touch only its own ignored source/object/verification receipt.
+- Velocity worker: C429/C431 owned frozen scratch and final receipts;
+  no additional proof scope currently assigned.
+- Independent reviewer: full final source/API/paper and exact-index QA.
+
+C432 is OUTSIDE the C293 proof freeze regardless of completion. It must
+search actual flow/support/fiber APIs, not duplicate Q covariance or the
+existing nonroot measure/epsilon reindexing. Prescribed dynamics,
+convergence and weighted quotient/multiplicity inputs remain explicit.
+The repaired target, all-dimensional/solution-class boundary and unproved
+main estimates are unchanged. Preserve Fable sources/current handoff.
+Existing ten-minute heartbeat only; later pause overrides. No push.

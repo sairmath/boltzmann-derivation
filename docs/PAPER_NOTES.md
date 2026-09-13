@@ -1253,3 +1253,34 @@ unproved. General solution conventions, arbitrary-time-weight A.5,
 physical contexts/weighted expansions, main estimates and convergence
 remain separate. No original exceptional value or ordinary Bol norm is
 identified through AE equality.
+
+## C293: actual finite input covariance, with retained boundary choices
+
+Definitions 3.22--3.23, printed pages 32--34, distinguish the finite Q
+factor from the signed/unsigned transport and the nonroot integral.
+The new proofs act on the literal factor in (3.13), using an actual
+MoleculeDataIso rather than assuming weight compatibility.
+
+Unordered linked bottom ends determine exactly the same distances under
+compatible charts. The full link product uses the actual link bijection.
+The overlap of the printed nonstrict branches at distance epsilon is
+handled by transporting each selected convention along the inverse
+bijection, not by identifying arbitrary admissible factors.
+
+Both literal line times and full free-flight phase points are preserved,
+then the product over ALL lines is genuinely reindexed, including empty
+or atom-free lines. Multiplication proves Q covariance; abs congruence
+proves the input |Q|, not a signed/unsigned operator identity.
+
+The actual marked decoder constructed from cut data supplies the concrete
+isomorphism. Positive lowest layer follows from the selected piece, and
+canonical charts satisfy the existing compatibility theorem. No physical
+label kernel or supplied weight equality is needed for this finite input.
+Definitions 3.1--3.3 and 8.1(3), printed pages 25--27 and 67--68, require
+retaining fixed marks here; an ordinary cut is not silently identified
+with the source. Figure 11 and (5.87)--(5.94), pages 57--59, are unchanged.
+
+Supported prescribed-flow composition, both convergence certificates,
+global input/measure decomposition and weighted source-class multiplicity
+remain separate obligations. No termwise claim is inferred from (5.88).
+This cycle changes no paper definition, rate, normalization or target.
