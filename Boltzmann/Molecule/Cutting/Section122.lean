@@ -23,10 +23,23 @@ What is added here is, in the order of the printed pages:
 * the two sub-cases of Lemma 12.6 (printed page 135) with the time estimate
   that makes the `{3}` molecule of the second sub-case good, and the split of a
   `{33A}` molecule into a `{3}` and a `{2}` molecule;
-* the counts of Proposition 12.9 (printed pages 137-138) and of Proposition
-  12.10 (printed page 139) as named quantities, the bound
-  `#cyc.comp(A) <= rho(A)` behind Proposition 12.9(1)-(2), and the two clauses
-  `#{33B} = #{44} = 0` of Proposition 12.10 along an execution of UP.
+* the statement of Proposition 12.9(1)-(4) (printed page 137) as the structure
+  `LayerData.Refinement.proposition129Counts`, together with the printed
+  corollary of its clause (2), "in particular Lemma 12.7 is applicable in
+  Definition 12.8", which is proved from Lemma 12.7 above, and the bound
+  `#cyc.comp(A) <= rho(A)` that is the counting input to Proposition
+  12.9(1)-(2);
+* the statement of Proposition 12.10 (printed page 139) as the structure
+  `proposition1210Conclusion`, its two clauses `#{33B} = #{44} = 0` proved
+  along any execution of UP, and `#cyc.comp(MU) = 0` from its hypothesis (i);
+* every exceptional count, operation cost and sub-case count these results
+  introduce, as named quantities: `lemma126SubCaseCount`,
+  `lemma126ExceptionBound`, `lemma127ThinLayerCount`,
+  `proposition129ThinLayerCount`, `proposition129DeletedBound`,
+  `proposition129ComponentRankBound`, `proposition129ThinComponentBound`,
+  `proposition129LinesPerDeletedAtom`, `proposition129ExceptionBoundSeven`,
+  `proposition129SingleLineDrop`, `proposition129ExceptionBoundEight` and
+  `proposition1210ComponentsPerThirtyThreeA`.
 
 Everything that is not proved is a definition or a predicate and is listed in
 the module gap list at the end of this docstring.
@@ -40,7 +53,8 @@ NOT FORMALIZED HERE:
   (4): these need the cluster decomposition of Definition 3.11, the particle
   lines `p(M_l')` and `r(M_l')`, and Proposition 10.4(5)-(7), (9);
 * the `#{4} <= #comp(M)` and `#{33A} >= #cyc.comp(MD)/4` halves of
-  Proposition 12.10, and the cutting-sequence case analysis of Lemma 12.6.
+  Proposition 12.10, and the cutting-sequence case analysis of Lemma 12.6
+  (which atom of `{n, n'}` is cut first, and the final `{33B}` contradiction).
 -/
 
 set_option autoImplicit false
@@ -690,6 +704,551 @@ theorem lemma127_index_mem_range (M : RawIncidence)
     1 ≤ s.index a ∧ s.index a ≤ lemma127ThinLayerCount gamma :=
   ⟨s.index_pos a ha, s.index_le a ha⟩
 
+/-! ## Lemma 12.6: the two sub-cases -/
+
+/-- **Lemma 12.6**, printed page 135, verbatim:
+
+> "For each `{33A}` molecule `{n, n'}` obtained in any cutting sequence after
+> any deletion of O-atoms, if the atom pair `{n, n'}` is not primitive in `M`
+> before any operation, then by splitting into 2 sub-cases, we can either make
+> this `{33A}` molecule good, or cut it into a good `{3}` and a normal `{2}`
+> molecule."
+
+This is the conclusion as a predicate on the piece.  The first disjunct is
+"make this `{33A}` molecule good", Definition 9.4(3b).  The second is "cut it
+into a good `{3}` and a normal `{2}` molecule": one atom `m` of the pair is cut
+as free, giving a `{3}` molecule that is good by Definition 9.4(3a), and the
+other atom `n` is then a `{2}` molecule, which is normal by Definition
+9.4(1a). -/
+def lemma126Outcome (M : RawIncidence) (S A : Finset M.Atom) {d : ℕ}
+    (D : M.SplittingData d) : Prop :=
+  M.GoodThirtyThreeA S A D ∨
+    ∃ m n : M.Atom, m ≠ n ∧ A = {m, n} ∧
+      M.GoodThree S {m} D ∧ M.PieceIsTwoAt (S.erase m) {n} n
+
+/-- Lemma 12.6: the number of sub-cases, "by splitting into 2 sub-cases". -/
+def lemma126SubCaseCount : ℕ := 2
+
+/-- The first sub-case of the proof of Lemma 12.6, printed page 135:
+"(i) `|t_n - t_n'| >= e^v`". -/
+def lemma126CaseOne (M : RawIncidence) {d : ℕ} (D : M.SplittingData d)
+    (n n' : M.Atom) : Prop :=
+  D.epsUpsilon ≤ |D.t n - D.t n'|
+
+/-- The second sub-case of the proof of Lemma 12.6, printed page 135:
+"(ii) `|t_n - t_n'| <= e^v`". -/
+def lemma126CaseTwo (M : RawIncidence) {d : ℕ} (D : M.SplittingData d)
+    (n n' : M.Atom) : Prop :=
+  |D.t n - D.t n'| ≤ D.epsUpsilon
+
+/-- The splitting of Lemma 12.6 really has only the two printed sub-cases:
+they are exhaustive, so `lemma126SubCaseCount` sub-cases suffice. -/
+theorem lemma126_cases_exhaustive (M : RawIncidence) {d : ℕ}
+    (D : M.SplittingData d) (n n' : M.Atom) :
+    M.lemma126CaseOne D n n' ∨ M.lemma126CaseTwo D n n' :=
+  (le_total D.epsUpsilon |D.t n - D.t n'|).imp id id
+
+/-- **Lemma 12.6, sub-case (i)**, printed page 135, verbatim:
+
+> "In case (i) the `{n, n'}` is already good by Definition 9.4"
+
+This is Definition 9.4(3b)'s third alternative.  The `{33A}` half of the
+conclusion holds, so the lemma's conclusion holds. -/
+theorem lemma126_outcome_of_caseOne (M : RawIncidence)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {S A : Finset M.Atom} {n n' : M.Atom} {d : ℕ} (D : M.SplittingData d)
+    (h33A : M.PieceIsThirtyThreeA S A) (hne : n ≠ n') (hA : A = {n, n'})
+    (hdeg : M.pieceDegree S A n = 3) (hdeg' : M.pieceDegree S A n' = 3)
+    (hcase : M.lemma126CaseOne D n n') : M.lemma126Outcome S A D :=
+  Or.inl (M.goodThirtyThreeA_of_time_gap htop hbottom D h33A hne hA hdeg hdeg'
+    hcase)
+
+/-- **Lemma 12.6, sub-case (ii)**, printed page 135, verbatim:
+
+> "Now we may cut either `n` or `n'` from `{n, n'}` as a `{3}` molecule such
+> that the remaining atom becomes a `{2}` molecule (one of the two choices must
+> be possible due to the definition of `{33A}` molecules)"
+
+The existence of such a choice is exactly Definition 8.11's `{33A}` clause. -/
+theorem lemma126_exists_two_after_cut (M : RawIncidence) {S A : Finset M.Atom}
+    (h : M.PieceIsThirtyThreeA S A) :
+    ∃ m n : M.Atom, m ≠ n ∧ A = {m, n} ∧ M.PieceIsTwo (S.erase m) {n} := by
+  obtain ⟨_, m, n, hne, hA, htwo⟩ := h
+  exact ⟨m, n, hne, hA, ⟨n, rfl, htwo⟩⟩
+
+/-- **Lemma 12.6, sub-case (ii)**, the time estimate, printed page 135,
+verbatim:
+
+> "due to the ov-child relations we have
+>   `t_n >= t_r >= t_q1 >= ... >= t_qr+1 = t_n'`,
+> in particular `|t_n - t_n'| <= e^v` implies that
+>   `|t_n - t_r| <= e^v`,   `|t_n' - t_r| <= e^v`."
+
+The chain of ov-child relations is `RawIncidence.precedes_of_hasCOvChain` of
+`Boltzmann.Molecule.Cutting.RefinedLayers`; here `hmono` is the statement that
+the time variable of Definition 7.3(1) decreases along the order of Definition
+3.5(2), and `r` is the intermediate atom of the printed chain. -/
+theorem lemma126_time_gaps (M : RawIncidence) {d : ℕ} (D : M.SplittingData d)
+    (hmono : ∀ a b : M.Atom, M.Precedes a b → D.t a ≤ D.t b)
+    {n n' r : M.Atom} (hrn : M.Precedes r n) (hn'r : M.Precedes n' r)
+    (hcase : M.lemma126CaseTwo D n n') :
+    |D.t n - D.t r| ≤ D.epsUpsilon ∧ |D.t n' - D.t r| ≤ D.epsUpsilon := by
+  have hlow : D.t n' ≤ D.t r := hmono n' r hn'r
+  have hhigh : D.t r ≤ D.t n := hmono r n hrn
+  have hpos : (0 : ℝ) ≤ D.epsUpsilon := le_of_lt D.epsUpsilon_pos
+  have hgap : |D.t n - D.t n'| ≤ D.epsUpsilon := hcase
+  constructor
+  · refine abs_le.mpr ⟨?_, ?_⟩
+    · exact le_trans (neg_nonpos_of_nonneg hpos) (sub_nonneg.mpr hhigh)
+    · exact le_trans (le_trans (sub_le_sub_left hlow (D.t n))
+        (le_abs_self _)) hgap
+  · refine abs_le.mpr ⟨?_, ?_⟩
+    · refine neg_le.mpr ?_
+      rw [neg_sub]
+      exact le_trans (le_trans (sub_le_sub_right hhigh (D.t n'))
+        (le_abs_self _)) hgap
+    · exact le_trans (sub_nonpos.mpr hlow) hpos
+
+/-- **Lemma 12.6, sub-case (ii)**, printed page 135, verbatim:
+
+> "then this `{3}` molecule will be good by Definition 9.4"
+
+This is Definition 9.4(3a)'s first alternative `|t_n - t_n'| <= e^v`, with the
+prior atom of the printed proof being the already cut atom `r`. -/
+theorem lemma126_goodThree_of_prior_time_gap (M : RawIncidence)
+    {S : Finset M.Atom} {m r : M.Atom} {d : ℕ} (D : M.SplittingData d)
+    (hdeg : M.pieceDegree S {m} m = 3) {p₁ : M.Port}
+    (hp₁ : M.PieceFixedEndAt S {m} m p₁) (hprior : M.PriorAtom D {m} r)
+    (htime : |D.t m - D.t r| ≤ D.epsUpsilon) : M.GoodThree S {m} D :=
+  ⟨m, rfl, hdeg, p₁, hp₁, Or.inl ⟨r, hprior, htime⟩⟩
+
+/-- **Lemma 12.6, sub-case (ii)**: assembling the good `{3}` molecule and the
+normal `{2}` molecule into the conclusion of the lemma. -/
+theorem lemma126_outcome_of_caseTwo (M : RawIncidence) {S A : Finset M.Atom}
+    {d : ℕ} (D : M.SplittingData d) {m n : M.Atom} (hne : m ≠ n)
+    (hA : A = {m, n}) (hgood : M.GoodThree S {m} D)
+    (htwo : M.PieceIsTwoAt (S.erase m) {n} n) : M.lemma126Outcome S A D :=
+  Or.inr ⟨m, n, hne, hA, hgood, htwo⟩
+
+/-- **Reduction 1**, printed page 135, verbatim:
+
+> "With Propositions 12.3 and 12.5 and Lemma 12.6 proved, from now on, we may
+> always assume in Proposition 9.7 that `|H| <= (C12*)^(-1) rho` and the number
+> of disjoint strongly degenerate primitive pairs is at most
+> `(C12*)^(-1) rho`.
+>   Using also Lemma 12.6, we see that each `{33A}` molecule must be good with
+> at most `(C12*)^(-1) rho` exceptions (these exceptions are when the
+> corresponding atom pair is both strongly degenerate and primitive; if it is
+> not strongly degenerate then we get a good molecule by Definition 9.4, if it
+> is not primitive we get a good molecule by Lemma 12.6)."
+
+The exceptional count Lemma 12.6 leaves is the number of disjoint strongly
+degenerate primitive pairs, bounded by `(C12*)^(-1) rho`.  The constant `C12*`
+and the parameter `rho` are the analytic parameters of Proposition 9.7, so the
+bound is recorded here as a quantity depending on them. -/
+noncomputable def lemma126ExceptionBound (cTwelve rho : ℝ) : ℝ :=
+  cTwelve⁻¹ * rho
+
+/-- Reduction 1 is an assumption on the molecule, not a theorem: it says that
+the number of disjoint strongly degenerate primitive pairs is at most
+`lemma126ExceptionBound C12* rho`, which is exactly the number of `{33A}`
+molecules Lemma 12.6 may fail to make good. -/
+def lemma126ReductionOne (cTwelve rho : ℝ) (pairs absH : ℝ) : Prop :=
+  absH ≤ lemma126ExceptionBound cTwelve rho ∧
+    pairs ≤ lemma126ExceptionBound cTwelve rho
+
+/-! ## Proposition 12.9(1)-(2): cyclic components and the circuit rank -/
+
+/-- Every bond component of a selected atom set is itself connected, hence has
+exactly one component. -/
+theorem proposition129_bondComponentNumber_componentOfClass (M : RawIncidence)
+    (A : Finset M.Atom) (c : M.BondComponent A) :
+    M.bondComponentNumber (M.componentOfClass A c) = 1 := by
+  classical
+  refine M.lemma127_bondComponentNumber_eq_one
+    (M.lemma127_isConnectedIn_componentOfClass A c)
+    (a := (Quotient.out c : M.AtomIn A).1) ?_
+  refine (M.mem_componentOfClass A c _).mpr ⟨(Quotient.out c).2, ?_⟩
+  exact Quotient.out_eq c
+
+/-- **The counting input to Proposition 12.9(1)-(2)**, printed page 138,
+verbatim:
+
+> "Note first that the number of cyclic clusters in `M_l'` does not exceed
+> `R_l'` (because each cyclic cluster contributes one to the value of
+> `rho(M_l')`)."
+
+and, printed page 138, for clause (2):
+
+> "(2) follows from the fact that each component contains only one cyclic
+> cluster (the other clusters are trees and do not add to the `rho` value, and
+> joining the clusters by O-atoms also does not increase the `rho` value)."
+
+Stated for bond components rather than for the clusters of Definition 3.11,
+which this development does not have: the atoms and the bonds of a selected
+set are partitioned by its components, each component has exactly one
+component, so the circuit rank of the set is the sum of the circuit ranks of
+its components; a cyclic component contributes at least one and no component
+contributes a negative amount. -/
+theorem proposition129_cyclicComponentNumber_le_recollisionNumber
+    (M : RawIncidence) (hbond : M.BondOrientationWellFormed)
+    (A : Finset M.Atom) :
+    (M.cyclicComponentNumber hbond A : ℤ) ≤ M.recollisionNumber hbond A := by
+  classical
+  have hone := M.proposition129_bondComponentNumber_componentOfClass A
+  have hdisjA : ∀ c c' : M.BondComponent A, c ≠ c' →
+      Disjoint (M.componentOfClass A c) (M.componentOfClass A c') := by
+    intro c c' hne
+    refine Finset.disjoint_left.mpr ?_
+    intro a hac hac'
+    obtain ⟨_, hc⟩ := (M.mem_componentOfClass A c a).mp hac
+    obtain ⟨_, hc'⟩ := (M.mem_componentOfClass A c' a).mp hac'
+    exact hne (hc.symm.trans hc')
+  have hcardA : A.card =
+      ∑ c : M.BondComponent A, (M.componentOfClass A c).card := by
+    have hunion : A = Finset.univ.biUnion
+        (fun c : M.BondComponent A => M.componentOfClass A c) := by
+      ext a
+      simp only [Finset.mem_biUnion, Finset.mem_univ, true_and]
+      constructor
+      · intro ha
+        exact ⟨M.atomBondComponent A ⟨a, ha⟩,
+          (M.mem_componentOfClass A _ a).mpr ⟨ha, rfl⟩⟩
+      · rintro ⟨c, hc⟩
+        exact M.componentOfClass_subset A c hc
+    conv_lhs => rw [hunion]
+    exact Finset.card_biUnion fun c _ c' _ hne => hdisjA c c' hne
+  have hcardB : (M.bondsWithin hbond A).card =
+      ∑ c : M.BondComponent A,
+        (M.bondsWithin hbond (M.componentOfClass A c)).card := by
+    have hunion : M.bondsWithin hbond A = Finset.univ.biUnion
+        (fun c : M.BondComponent A =>
+          M.bondsWithin hbond (M.componentOfClass A c)) := by
+      ext b
+      simp only [Finset.mem_biUnion, Finset.mem_univ, true_and]
+      constructor
+      · intro hb
+        rw [M.mem_bondsWithin] at hb
+        have hadj : M.BondAdjacent (hbond.parentAtom b) (hbond.childAtom b) :=
+          Or.inl ((hbond.parent_iff_exists_bondEdge _ _).mpr ⟨b, rfl, rfl⟩)
+        refine ⟨M.atomBondComponent A ⟨hbond.parentAtom b, hb.1⟩, ?_⟩
+        rw [M.mem_bondsWithin]
+        refine ⟨(M.mem_componentOfClass A _ _).mpr ⟨hb.1, rfl⟩, ?_⟩
+        refine (M.mem_componentOfClass A _ _).mpr ⟨hb.2, ?_⟩
+        exact (M.bondComponentMk_eq_iff A ⟨hbond.childAtom b, hb.2⟩
+          ⟨hbond.parentAtom b, hb.1⟩).mpr
+          (Relation.EqvGen.symm _ _ (Relation.EqvGen.rel _ _ hadj))
+      · rintro ⟨c, hc⟩
+        rw [M.mem_bondsWithin] at hc ⊢
+        exact ⟨M.componentOfClass_subset A c hc.1,
+          M.componentOfClass_subset A c hc.2⟩
+    conv_lhs => rw [hunion]
+    refine Finset.card_biUnion fun c _ c' _ hne => ?_
+    refine Finset.disjoint_left.mpr ?_
+    intro b hb hb'
+    rw [M.mem_bondsWithin] at hb hb'
+    exact (Finset.disjoint_left.mp (hdisjA c c' hne) hb.1) hb'.1
+  have hpoint : ∀ c : M.BondComponent A,
+      (M.componentOfClass A c).card +
+          (if M.IsCyclic hbond (M.componentOfClass A c) then 1 else 0) ≤
+        (M.bondsWithin hbond (M.componentOfClass A c)).card + 1 := by
+    intro c
+    have hnn := M.recollisionNumber_nonneg hbond (M.componentOfClass A c)
+    rw [M.recollisionNumber_eq_card_excess hbond _] at hnn
+    unfold bondNumberWithin at hnn
+    rw [hone c] at hnn
+    by_cases hcyc : M.IsCyclic hbond (M.componentOfClass A c)
+    · have hpos : 0 < M.recollisionNumber hbond (M.componentOfClass A c) := hcyc
+      rw [M.recollisionNumber_eq_card_excess hbond _] at hpos
+      unfold bondNumberWithin at hpos
+      rw [hone c] at hpos
+      rw [if_pos hcyc]
+      omega
+    · rw [if_neg hcyc]
+      omega
+  have hsum := Finset.sum_le_sum (fun c (_ : c ∈ Finset.univ) => hpoint c)
+  rw [Finset.sum_add_distrib, Finset.sum_add_distrib, ← hcardA, ← hcardB,
+    ← Finset.card_filter] at hsum
+  have hconst : ∑ _c : M.BondComponent A, 1 = M.bondComponentNumber A := by
+    unfold bondComponentNumber
+    simp
+  rw [hconst] at hsum
+  have hcyccard : M.cyclicComponentNumber hbond A =
+      (Finset.univ.filter fun c : M.BondComponent A =>
+        M.IsCyclic hbond (M.componentOfClass A c)).card := by
+    unfold cyclicComponentNumber
+    congr 1
+  rw [M.recollisionNumber_eq_card_excess hbond A, hcyccard]
+  unfold bondNumberWithin
+  omega
+
+/-! ## Proposition 12.10 -/
+
+/-- **Proposition 12.10**, printed page 139, verbatim:
+
+> "Clearly each `{33A}` molecule can be so obtained by at most 4 components (as
+> each particle line can intersect at most one component of `MD`, see Remark
+> 10.5), so we get `#{33A} >= #cyc.comp(MD)/4`."
+
+The number of components of `MD` that one `{33A}` molecule can account for. -/
+def proposition1210ComponentsPerThirtyThreeA : ℕ := 4
+
+/-- **Proposition 12.10**, printed page 139, verbatim:
+
+> "Suppose `M` is a full molecule divided into two subsets `MU` and `MD`, such
+> that (i) `MU` is a forest, and (ii) no atom in `MD` is parent of atom in
+> `MU`.  Define `#comp(M)` to be the number of components of `M`, and define
+> `#cyc.comp(MD)` to be the number of components of `MD` that contains a cycle
+> within this component.  Then, see Figure 48, after applying the algorithm UP,
+> we have that `#{33B} = #{44} = 0`, and
+>   `#{4} <= #comp(M)`,    and    `#{33A} >= #cyc.comp(MD)/4`."      (12.13)
+
+The hypotheses are the structure `RawIncidence.UpDownSplit` of
+`Boltzmann.Molecule.Cutting.RefinedLayers`.  This structure is the conclusion
+(12.13), as a statement about the four counts produced by an execution of UP.
+The division by `4` is cleared: `#{33A} >= #cyc.comp(MD)/4` is recorded as
+`#cyc.comp(MD) <= 4 * #{33A}`, which is what the printed proof establishes
+("each `{33A}` molecule can be so obtained by at most 4 components").
+
+The first two clauses are proved below along any execution of UP; the last two
+are NOT proved: `#{4} <= #comp(M)` is the counting half of Proposition 12.2(2),
+and `#cyc.comp(MD) <= 4 * #{33A}` rests on a cycle-extraction argument ("choose
+a cycle `theta` within `A` ... let `n` be the one among these endpoints that is
+cut after all the other endpoints") and on Remark 10.5, neither of which is
+available here. -/
+structure proposition1210Conclusion (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (down : Finset M.Atom)
+    (countThirtyThreeB countFortyFour countFour countThirtyThreeA : ℕ) :
+    Prop where
+  /-- "`#{33B} = 0`". -/
+  thirtyThreeB_eq_zero : countThirtyThreeB = 0
+  /-- "`#{44} = 0`". -/
+  fortyFour_eq_zero : countFortyFour = 0
+  /-- "`#{4} <= #comp(M)`". -/
+  four_le_componentNumber : countFour ≤ M.bondComponentNumber M.atomFinset
+  /-- "`#{33A} >= #cyc.comp(MD)/4`", cleared of the division. -/
+  cyclicComponentNumber_le : M.cyclicComponentNumber hbond down ≤
+    proposition1210ComponentsPerThirtyThreeA * countThirtyThreeA
+
+/-- **Proposition 12.10, `#{44} = 0`**, printed page 139:
+
+> "The statements about `#{33B}`, `#{44}` and `#{4}` already follow from
+> Proposition 12.2."
+
+No piece cut at any step reachable from a state carrying the invariants is a
+`{44}` molecule. -/
+theorem proposition1210_not_pieceIsFortyFour (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (h104 : M.NoTwoOvSegments)
+    {st st₀ : UpState M} {A : Finset M.Atom} {st₀' : UpState M}
+    (hrun : M.UpRun st st₀) (hinv : M.UpInvariant st)
+    (hmono : M.MonoProperty st) (hstep : M.UpStep st₀ A st₀')
+    (hA : A.Nonempty) : ¬ M.PieceIsFortyFour st₀.remaining A := by
+  obtain ⟨hinv₀, hmono₀⟩ :=
+    M.upRun_invariants hpath hacyclic hreg htop hbottom hrun hinv hmono
+  exact M.upStep_not_pieceIsFortyFour hpath hacyclic hreg htop hbottom h104
+    hstep hinv₀ hmono₀ hA
+
+/-- **Proposition 12.10, `#{33B} = 0`**, printed page 139.  No piece cut at any
+step reachable from a state carrying the invariants is a `{33B}` molecule. -/
+theorem proposition1210_not_pieceIsThirtyThreeB (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (h104 : M.NoTwoOvSegments)
+    {st st₀ : UpState M} {A : Finset M.Atom} {st₀' : UpState M}
+    (hrun : M.UpRun st st₀) (hinv : M.UpInvariant st)
+    (hmono : M.MonoProperty st) (hstep : M.UpStep st₀ A st₀')
+    (hA : A.Nonempty) : ¬ M.PieceIsThirtyThreeB st₀.remaining A := by
+  obtain ⟨hinv₀, hmono₀⟩ :=
+    M.upRun_invariants hpath hacyclic hreg htop hbottom hrun hinv hmono
+  exact M.upStep_not_pieceIsThirtyThreeB hpath hacyclic hreg htop hbottom h104
+    hstep hinv₀ hmono₀ hA
+
+/-- A forest has no cyclic component.  This is Proposition 12.10's hypothesis
+(i) "`MU` is a forest" in the form the count `#cyc.comp` uses: all the cyclic
+components of `M` that the proof has to account for lie in `MD`. -/
+theorem proposition1210_cyclicComponentNumber_eq_zero_of_isForestIn
+    (M : RawIncidence) (hbond : M.BondOrientationWellFormed)
+    {A : Finset M.Atom} (h : M.IsForestIn hbond A) :
+    M.cyclicComponentNumber hbond A = 0 := by
+  have hle :=
+    M.proposition129_cyclicComponentNumber_le_recollisionNumber hbond A
+  unfold IsForestIn at h
+  rw [h] at hle
+  omega
+
+/-- Proposition 12.10 for the upper half of an `UpDownSplit`: hypothesis (i)
+forces `#cyc.comp(MU) = 0`. -/
+theorem proposition1210_cyclicComponentNumber_up_eq_zero (M : RawIncidence)
+    {hbond : M.BondOrientationWellFormed} {up down : Finset M.Atom}
+    (h : M.UpDownSplit hbond up down) :
+    M.cyclicComponentNumber hbond up = 0 :=
+  M.proposition1210_cyclicComponentNumber_eq_zero_of_isForestIn hbond
+    h.upIsForest
+
+/-- Proposition 12.10's count `#cyc.comp(MD)` is bounded by the circuit rank of
+`MD`.  This is the quantitative form in which the lower bound on `#{33A}` is
+used in the proof of Proposition 12.11. -/
+theorem proposition1210_cyclicComponentNumber_down_le (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (down : Finset M.Atom) :
+    (M.cyclicComponentNumber hbond down : ℤ) ≤
+      M.recollisionNumber hbond down :=
+  M.proposition129_cyclicComponentNumber_le_recollisionNumber hbond down
+
+/-! ## The counts of Proposition 12.9 and Definition 12.8 -/
+
+/-- **Definition 12.8**, printed page 137: "the atoms in `M~_l'` are divided
+into at most `Gamma + 2` disjoint subsets, each of them indicated by a refined
+layer number".  The thin layers of one original layer are indexed by
+`0, 1, ..., Gamma + 1`. -/
+def proposition129ThinLayerCount (gamma : ℕ) : ℕ := gamma + 2
+
+/-- Definition 12.8 uses one more thin layer than Lemma 12.7 produces, namely
+the special thin layer `(l', 0)` of Definition 12.8(1). -/
+theorem proposition129_thinLayerCount_eq (gamma : ℕ) :
+    proposition129ThinLayerCount gamma = lemma127ThinLayerCount gamma + 1 :=
+  rfl
+
+/-- **Proposition 12.9(1)**, printed page 137: "The number of O-atoms deleted
+in the process is at most `R_l' := rho(M_l')`." -/
+def proposition129DeletedBound (rhoLayer : ℕ) : ℕ := rhoLayer
+
+/-- **Proposition 12.9(2)**, printed page 137: "each component `Q` of `M_l'`
+that contains a cyclic cluster satisfies `rho(Q) <= Gamma`". -/
+def proposition129ComponentRankBound (gamma : ℕ) : ℕ := gamma
+
+/-- **Proposition 12.9(3)**, printed page 137: each `M~_(l',k)` with
+`1 <= k <= Gamma + 1` "has at most `R_l'` connected components". -/
+def proposition129ThinComponentBound (rhoLayer : ℕ) : ℕ := rhoLayer
+
+/-- **Proposition 12.9(7)**, printed page 138, verbatim: "The only exceptions
+are those containing one of the deleted O-atoms, but the number of these
+particle lines is at most `2 R_l'` as each O-atom belongs to at most two
+particle lines." -/
+def proposition129LinesPerDeletedAtom : ℕ := 2
+
+/-- **Proposition 12.9(7)**, printed page 137: "With at most `2 R_l'`
+exceptions, for each particle line `p` in `p(M_l')` ..." -/
+def proposition129ExceptionBoundSeven (rhoLayer : ℕ) : ℕ := 2 * rhoLayer
+
+/-- The bound of Proposition 12.9(7) is exactly "two particle lines per deleted
+O-atom" times the bound of Proposition 12.9(1). -/
+theorem proposition129_exceptionBoundSeven_eq (rhoLayer : ℕ) :
+    proposition129ExceptionBoundSeven rhoLayer =
+      proposition129LinesPerDeletedAtom *
+        proposition129DeletedBound rhoLayer :=
+  rfl
+
+/-- **Proposition 12.9(8)**, printed page 138, verbatim: "adding back one
+O-atom at most reduces the number of single particle lines by 2". -/
+def proposition129SingleLineDrop : ℕ := 2
+
+/-- **Proposition 12.9(8)**, printed page 138: "Recall `R = sum over l' of
+R_l'`.  For each `l' < l`, with at most `2R` exceptions ..." -/
+def proposition129ExceptionBoundEight (bigR : ℕ) : ℕ := 2 * bigR
+
+/-- The bound of Proposition 12.9(8) is "two single particle lines per O-atom
+added back" times the total number `R` of deleted O-atoms. -/
+theorem proposition129_exceptionBoundEight_eq (bigR : ℕ) :
+    proposition129ExceptionBoundEight bigR =
+      proposition129SingleLineDrop * bigR :=
+  rfl
+
 end RawIncidence
+
+namespace LayerData
+
+variable {M : RawIncidence}
+
+namespace Refinement
+
+variable {data : LayerData M}
+
+/-! ## Proposition 12.9(1)-(4) -/
+
+/-- **Proposition 12.9(1)-(4)**, printed page 137, verbatim:
+
+> "If we perform the layer refining for `l'` as in Definition 12.8, then
+>   (1) The number of O-atoms deleted in the process is at most
+>       `R_l' := rho(M_l')`.
+>   (2) After deleting the O-atoms, each component `Q` of `M_l'` that contains
+>       a cyclic cluster satisfies `rho(Q) <= Gamma`, in particular Lemma 12.7
+>       is applicable in Definition 12.8.
+>   (3) Each `M~_(l',k)` (where `1 <= k <= Gamma + 1`) is a forest, and has at
+>       most `R_l'` connected components.
+>   (4) `M~_(l',0)` is a forest, and the number of components of `M~_(l',0)` is
+>       not more than the number of components of `M_l'` before refining."
+
+This structure is the conjunction of clauses (1)-(4), with `rhoLayer` standing
+for `R_l'` and `gamma` for `Gamma`.  "Component containing a cyclic cluster" is
+read as "cyclic component", exactly as in `Refinement` of
+`Boltzmann.Molecule.Cutting.RefinedLayers`, because this development does not
+carry the cluster decomposition of Definition 3.11; under Proposition 10.4(3)
+the two notions agree.
+
+None of the four clauses is proved here: all four are statements about the
+deletion process of Definition 12.8(1), which cannot be run without the cluster
+decomposition.  What *is* proved, from clause (2), is the printed corollary "in
+particular Lemma 12.7 is applicable in Definition 12.8", see
+`proposition129_lemma127_applicable` below. -/
+structure proposition129Counts (R : data.Refinement)
+    (hbond : M.BondOrientationWellFormed) (gamma : ℕ)
+    (layer : AtomLayer data.bounds) (rhoLayer : ℕ) : Prop where
+  /-- Clause (1). -/
+  deleted_card_le :
+    R.deleted.card ≤ RawIncidence.proposition129DeletedBound rhoLayer
+  /-- Clause (2). -/
+  component_rank_le : ∀ (a : M.Atom) (ha : a ∈ R.survivingLayer layer),
+    M.IsCyclic hbond (M.componentOfAtomIn (R.survivingLayer layer) ⟨a, ha⟩) →
+      M.recollisionNumber hbond
+          (M.componentOfAtomIn (R.survivingLayer layer) ⟨a, ha⟩) ≤
+        (RawIncidence.proposition129ComponentRankBound gamma : ℤ)
+  /-- Clause (3), the forest half, and clause (4), the forest half. -/
+  thin_isForest : ∀ k : ℕ, k ≤ gamma + 1 →
+    M.IsForestIn hbond (R.atomsAtThin ⟨layer, k⟩)
+  /-- Clause (3), the component count. -/
+  thin_componentNumber_le : ∀ k : ℕ, 1 ≤ k → k ≤ gamma + 1 →
+    M.bondComponentNumber (R.atomsAtThin ⟨layer, k⟩) ≤
+      RawIncidence.proposition129ThinComponentBound rhoLayer
+  /-- Clause (4), the component count. -/
+  zero_componentNumber_le :
+    M.bondComponentNumber (R.atomsAtThin ⟨layer, 0⟩) ≤
+      M.bondComponentNumber (data.atomsAt layer)
+
+/-- **Proposition 12.9(2)**, printed page 137: "in particular Lemma 12.7 is
+applicable in Definition 12.8".
+
+Given clause (2) and the cycle-extraction input of Lemma 12.7, every cyclic
+component of a refined layer really does split into at most `Gamma + 1` thin
+layers, which is what Definition 12.8(2) asks for. -/
+theorem proposition129_lemma127_applicable (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed)
+    (hcycle : M.lemma127HasLowestCycleAtom hbond) {data : LayerData M}
+    {R : data.Refinement} {gamma : ℕ} {layer : AtomLayer data.bounds}
+    {rhoLayer : ℕ} (hc : R.proposition129Counts hbond gamma layer rhoLayer)
+    {a : M.Atom} (ha : a ∈ R.survivingLayer layer)
+    (hcyclic : M.IsCyclic hbond
+      (M.componentOfAtomIn (R.survivingLayer layer) ⟨a, ha⟩)) :
+    Nonempty (M.TreeSplitting hbond
+      (M.componentOfAtomIn (R.survivingLayer layer) ⟨a, ha⟩) gamma) :=
+  M.lemma127 hbond hcycle gamma
+    (M.lemma127_isConnectedIn_componentOfAtomIn _ _)
+    (hc.component_rank_le a ha hcyclic)
+
+/-- **Proposition 12.9(3)-(4)**: a thin layer has no cyclic component, since it
+is a forest. -/
+theorem proposition129_cyclicComponentNumber_thin_eq_zero (M : RawIncidence)
+    {hbond : M.BondOrientationWellFormed} {data : LayerData M}
+    {R : data.Refinement} {gamma : ℕ} {layer : AtomLayer data.bounds}
+    {rhoLayer : ℕ} (hc : R.proposition129Counts hbond gamma layer rhoLayer)
+    {k : ℕ} (hk : k ≤ gamma + 1) :
+    M.cyclicComponentNumber hbond (R.atomsAtThin ⟨layer, k⟩) = 0 :=
+  M.proposition1210_cyclicComponentNumber_eq_zero_of_isForestIn hbond
+    (hc.thin_isForest k hk)
+
+end Refinement
+
+end LayerData
 
 end Boltzmann.Molecule

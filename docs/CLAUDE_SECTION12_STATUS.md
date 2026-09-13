@@ -152,6 +152,71 @@ Proposition 12.2 clause by clause:
    bonds. The equivalence with the closed-walk definition on the bond multigraph
    is recorded in that module's docstring and is not proved.
 
+## Interface for the Section 13 consumer
+
+Everything below is in namespace `Boltzmann.Molecule.RawIncidence`.
+
+*The cut state.* `SegmentIntact M S e`, `portForm M S p`, `degreeIn M S a`,
+`piecePortForm M S A p`, `pieceDegree M S A a`. A state is the surviving atom
+set; cutting `A` as free out of `S` yields the state `S \ A` and the piece
+described by `piecePortForm M S A`. Regularity of both sides is `isRegularIn`
+and `isRegularInPiece`; the degree law is
+`degreeIn_add_card_newlyFixedPortsAt` together with
+`card_newlyFixedPortsAt_erase_le_one`.
+
+*The elementary types.* `PieceIsTwo`, `PieceIsThree`, `PieceIsFour`,
+`PieceIsThirtyThree`, `PieceIsThirtyThreeA`, `PieceIsThirtyThreeB`,
+`PieceIsFortyFour`, `PieceIsElementary`.
+
+*The algorithms.* `UpState`, `UpStep`, `UpInvariant`, `exists_terminal_upRun`,
+and the same for DOWN as `DownStep`, `DownInvariant`,
+`exists_terminal_downRun`. An execution recorded with its states is `UpRun`,
+and `StepOccursIn` says that a step belongs to it.
+
+*Proposition 12.2.* `proposition122` for UP and `proposition122Down` for DOWN;
+per clause, `monoProperty_of_upReaches_initial`, `upStep_pieceIsElementary`,
+`upStep_not_pieceIsFortyFour`, `upStep_not_pieceIsThirtyThreeB`,
+`upTrace_count_le_one`, `upTrace_count_eq_one_of_isFull`,
+`proposition1223_first`, `proposition1223_second`, and
+`prop124Run_cover_and_good`.
+
+*The counting.* `sigmaCount`, `sigmaCount_upStep`, `CountedRun`,
+`identity_twelve_one`, `identity_twelve_one_initial`.
+
+*Structural inputs still owed by Section 10.* `NoTwoOvSegments` is Proposition
+10.4(2); `IsOvConnected Finset.univ` is the connectedness the paper assumes;
+`NoCTopFixedEnd` and `NoCBottomFixedEnd` are the input conditions of Definition
+12.1 for UP and DOWN.
+
+## Review pass
+
+An independent source-fidelity review of the modules covering Definition 9.4,
+Proposition 12.2(4), Definitions 12.14 and 12.16, the splitting and cut-order
+syntax, the refined layers and the Section 12.1 branches produced the following
+findings, all acted on:
+
+1. `Good.lean`, `GoodThree`: the O-atom side condition of Definition 9.4(3a)(iii)
+   was attached to a port at a different atom, so it was vacuous. The port that
+   must not be serial with the fixed end is the free end at the atom itself, as
+   Proposition 9.2(1) makes explicit.
+2. `Good.lean`, `SplittingData.initialLink`: Definition 3.1(3) makes the initial
+   links unordered pairs; two of the three readings in the file were asymmetric.
+3. `Prop124.lean`: the cut order of Definition 8.16 was carried by unconstrained
+   data and never connected to `CutPrecedes` in any stated theorem.
+4. `Prop1217.lean`, `proposition1217Tally`: a bare list of pairs is not a cutting
+   of a molecule, so the conclusion of Proposition 12.18 could be discharged by
+   repeating one good piece.
+5. `Prop1217.lean`, `proposition1217_residual_equation1211`: its conclusion was
+   provable without any of its hypotheses.
+6. `UDMolecule.lean`: the UD connections of Proposition 12.15(3b) and (3c) were
+   read off the uncut molecule rather than the cut state, and the two counting
+   clauses of Proposition 12.15(1) were not stated.
+7. `GainBranches.lean`: the docstring equated estimate (9.51) with the whole of
+   Proposition 9.7, and the ledger lacked the positivity fields without which an
+   inverse of zero makes the estimates satisfiable by junk.
+8. `RefinedLayers.lean`: two theorems headed with Proposition 12.9 clause numbers
+   were projections of hypothesis fields that assert those very conclusions.
+
 ## Verification recipe
 
 ```
