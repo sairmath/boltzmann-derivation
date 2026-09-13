@@ -701,6 +701,7 @@ import Boltzmann.HardSphere.LayerCutTaggedOccurrences
 import Boltzmann.HardSphere.Lemma56PaperStrengthFactorization
 import Boltzmann.HardSphere.MassConservation
 import Boltzmann.HardSphere.ModifiedDynamics
+import Boltzmann.HardSphere.ModifiedDynamicsCertificateTransport
 import Boltzmann.HardSphere.ODeletionExactClusterRecollision
 import Boltzmann.HardSphere.OrdinaryLocus
 import Boltzmann.HardSphere.OriginalAtomFreeEdgeEquiv
@@ -1143,6 +1144,7 @@ import Boltzmann.Molecule.AssociatedInputLineNaturality
 import Boltzmann.Molecule.AssociatedInputQNaturality
 import Boltzmann.Molecule.AssociatedIntegral
 import Boltzmann.Molecule.AssociatedIntegralConvergenceNaturality
+import Boltzmann.Molecule.AssociatedIntegralFromGoverningCompatibility
 import Boltzmann.Molecule.AssociatedIntegralNaturality
 import Boltzmann.Molecule.AssociatedOperatorNaturality
 import Boltzmann.Molecule.AssociatedReductionAdjacency
@@ -1197,6 +1199,7 @@ import Boltzmann.Molecule.ExactDefinition320TError
 import Boltzmann.Molecule.FiniteEnumerationOfFinite
 import Boltzmann.Molecule.FixedEndMarkEndpoints
 import Boltzmann.Molecule.Governing
+import Boltzmann.Molecule.GoverningGateNaturality
 import Boltzmann.Molecule.GoverningSoundness
 import Boltzmann.Molecule.Incidence
 import Boltzmann.Molecule.InitialLink

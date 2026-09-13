@@ -1486,3 +1486,25 @@ and actual governing-property compatibility, not another convergence
 wrapper. No all-point prescribed uniqueness or selected-target equality
 is supplied by the existing contexts. Preserve all Fable sources/current
 handoff. Existing ten-minute heartbeat only; later pause overrides.
+
+## C295 integration and remaining history/shear proofs
+
+Fixed scope: C438 actual modified-dynamics certificate transport,
+C439 finite Definition-3.17 gate covariance and C441 actual
+governing-compatibility/target-uniqueness consumer for literal integrals.
+C438/C439 promotions are byte-identical; C441 changes one import.
+
+Root owns C441, all shared promotion/registries/English ledgers/builds
+and Git. Velocity worker owns frozen C438 and separate ignored C442
+variable-terminal full prescribed-reduction transport. Interval worker
+owns frozen C439 and separate ignored C440 literal final-shear
+nonroot measure/integral proof. Independent reviewer owns full
+source/direct-API/paper/evidence and saved-index QA; no shared builds.
+
+C440 and C442 remain outside this three-module freeze irrespective of
+their current scratch verification. Each requires full review and its
+own later checkpoint gates. Do not duplicate active proof/build work.
+No selected history/oracle/layer correspondence, all-point physical
+uniqueness, supported composition or weighted (5.88) follows from the
+finite gate alone. Preserve all Fable sources and current handoff.
+Existing ten-minute heartbeat only; later pause overrides. No push.
