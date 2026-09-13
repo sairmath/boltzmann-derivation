@@ -1,0 +1,828 @@
+import Boltzmann.Molecule.Cutting.RefinedLayers
+import Boltzmann.Molecule.Cutting.TreeCount
+
+/-!
+# Definition 12.14 and Proposition 12.15: the UD molecule
+
+Locked source: arXiv:2408.07818v3 (Deng-Hani-Ma), printed pages 146-149.
+
+## Definition 12.12, the inequalities that select the thin layers
+
+Printed pages 142-143, the three displayed formulas, verbatim:
+
+> `s_{l1-1} >= (C7*)^{-(l1-1)} rho;   s_{l'} < (C7*)^{-l'} rho <= (C7*)^{-1}
+> s_{l1-1},  for all l1 <= l' <= l,`                              `(12.23)`
+
+> `u*_{gamma-1} >= (C6*)^{-gamma} rho',   u*_gamma < (C6*)^{-gamma-1} rho'
+> <= (C6*)^{-1} u*_{gamma-1}.`                                    `(12.24)`
+
+> `v*_{zetaD} >= (C5*)^{-n(zetaD)} rho'',   v*_zeta < (C5*)^{-n(zeta)} rho''
+> <= (C5*)^{-1} v*_{zetaD},   for all zetaD < zeta <= zeta0,`      `(12.25)`
+
+> "where `n(zeta)` is the number of thin layers below or equal to `zeta`.
+> Define also `v*_{zetaD} := rho'''`.  In the case when `zetaD` is absent, we
+> also define `rho''' := rho''`."
+
+## Definition 12.14
+
+Printed page 145, verbatim:
+
+> "Definition 12.14.  Recall the layer selection process in Definition 12.12
+> and the definition of `Y` in Proposition 12.13.  Define also the set `V` to
+> be the union of all components of `M~_{zetaD}` that are connected to
+> `M~_{zetaU} u Y` by a bond, and let `G` be the number of those components of
+> `V` that are connected to `M~_{zetaU} u M~_{(zetaD:zetaU)}` by at least two
+> bonds.  Below we define two options of cutting sequences to be applied to
+> `M`.
+>   * Option 1.  We perform the following cutting operations (note that if
+>     `zetaD` is absent, then the steps here involving `M~_{zetaD}` and
+>     `M~_{<zetaD}` will be skipped); see Figure 52.
+>      (i) We cut `M~_{[zetaD:zetaU]}` as free, then cut `M~_{>zetaU}` as free
+>          from `M~_{>zetaU} u M~_{<zetaD}` and cut it into elementary
+>          molecules using UP, then cut `M~_{<zetaD}` into elementary molecules
+>          using DOWN.
+>     (ii) We cut as free all the components of `M~_{(zetaD:zetaU)}` (or
+>          `M~_{<zetaU}` if `zetaD` is absent) not in `Y`, and cut each of them
+>          into elementary molecules using UP.  If any atom in `M~_{zetaU}` or
+>          `M~_{zetaD}` becomes deg 2 then we cut it as free, and repeat until
+>          there is no deg 2 atom in `M~_{zetaU}` and `M~_{zetaD}`.
+>    (iii) We cut as free all components of `M~_{zetaD}` that are not connected
+>          to `M~_{zetaU} u Y` by a bond, and cut each of them into elementary
+>          molecules using DOWN.
+>     After the cutting sequence in Option 1, define the remaining molecule to
+>     be `M_UD` (or `M_U` if `zetaD` is absent); it contains parts of
+>     `M~_{zetaU}`, `M~_{zetaD}` and `Y` and will be studied in Section 13.
+>   * Option 2.  This cutting sequence applies only to the case where `zetaD`
+>     exists, and cuts `M` completely into elementary molecules.  We perform
+>     the following cutting operations, see Figure 53.
+>      (i) With `V` defined as above, we cut
+>          `M~_{zetaU} u M~_{(zetaD:zetaU)} u V` as free, then cut
+>          `M~_{>zetaU}` as free from
+>          `M~_{<zetaD} u M~_{>zetaU} u (M~_{zetaD}\V)` and cut it into
+>          elementary molecules using UP, then cut
+>          `M~_{<zetaD} u (M~_{zetaD}\V)` into elementary molecules using DOWN.
+>     (ii) If a component of `V` has only one bond connecting to
+>          `M~_{zetaU} u M~_{(zetaD:zetaU)}`, then cut it as fixed, otherwise
+>          cut it as free.  Then cut each component into elementary molecules
+>          using DOWN, and then cut `M~_{zetaU} u M~_{(zetaD:zetaU)}` into
+>          elementary molecules using UP."
+
+Figure 51, printed page 143, verbatim:
+
+> "Figure 51.  The full layer selection algorithm (Definition 12.12).
+> Compared to the toy case (Definition 11.23, Figure 40), we have an extra step
+> of layer refining and selecting `zetaU`.  Here the blue particle lines are in
+> `r(M_{l1-1})`, but we only care for those in `S` (i.e. those that have atoms
+> in the thin layer `M~_{zetaU}` but not in lower thin layers within `M_{l1}`).
+> Another difference is that there are exceptional components in
+> `M~_{(zetaD:zetaU)}` (the red ones, compared to the green ones in `Y`) that
+> contain cycles, or intersect a particle line not in `S`, or intersect two
+> particle lines in `S`.  These will be cut in Definition 12.14, Option 1
+> below."
+
+Figure 52, printed page 145, verbatim:
+
+> "Figure 52.  The result of Option 1 in Definition 12.14, starting from Figure
+> 51.  We cut as free all exceptional components in `M~_{(zetaD:zetaU)}\Y` (red
+> components in Figure 51), so we are only left with `Y` (green components).
+> We also subsequently cut any atom that becomes deg 2 in `M~_{zetaU}` or
+> `M~_{zetaD}` (the ones marked by green star in Figure 51).
+>   In the end `M_U` becomes a forest, while `M_D` is still a forest.  The
+> number of `{4}` molecules created is bounded using Proposition 12.13; in
+> addition, this will create fixed ends in both `M_U` and `M_D`, but only
+> bottom fixed ends in the former and only top fixed ends in the latter, which
+> is all we need."
+
+Figure 53, printed page 146, verbatim:
+
+> "Figure 53.  Illustration of Option 2 (and Option 1) in Definition 12.14.
+> Among the connected components of `M~_{zetaD}`, components 4 ~ 5 do not
+> belong to `V` and will be ignored in either option; components 1 ~ 3 belong
+> to `V`, but only 1 ~ 2 count in the `G` components (i.e. `G = 2`).  By
+> Definition 12.14, in Option 2, components 1 ~ 2 are cut as free, and 3 is cut
+> as fixed.  In Option 1, component 3 will be included in `M_U`, and 1 ~ 2
+> remain in `M_D`."
+
+## Proposition 12.15
+
+Printed pages 146-147, verbatim:
+
+> "Proposition 12.15.  Recall `G` defined in Definition 12.14.  For Options 1
+> and 2 in Definition 12.14, we have the followings.
+>   (1) The contribution of cuttings in Option 1 to `#{4}` is at most
+>       `100(C5*)^{-1} . rho'''`.  If `zetaD` is absent, then see Figure 54,
+>       after Option 1, we can choose at least `(rho'''/2)` particle lines
+>       `p in S` such that
+>        (a) there exists a subset `T(p)` of `M_U\M~_{zetaU} = Y` which is
+>            either empty or a component of `Y`;
+>        (b) if `T(p) != empty` then it is a tree and has only one bond
+>            connecting to `M~_{zetaU}`, which is along `p`;
+>        (c) consider the set `E0` of all bottom free ends `e` at atoms in
+>            `T(p)` (or along `p` if `T(p) = empty`) for all the chosen `p`,
+>            then for at least `rho'''/4` chosen particle lines `p`, there
+>            exist `e in E0` at an atom in `T(p)` or along `p`, such that an
+>            initial link exists between `e` and `e'`, where `e' != e` either
+>            belongs to `E0` or has an atom in some component already cut in
+>            Option 1.
+>   (2) If `zetaD` exists, then after Option 2, `M` is cut into elementary
+>       molecules with `#{33B} = #{44} = 0`.  We also have
+>       `#{4} <= 100(C5*)^{-1} . rho''' + G` (note here `G` equals the number of
+>       components of `V` that are cut as free in Option 2 (ii)).  Moreover,
+>       each atom in `V` belongs to a `{3}` or `{4}` molecule.
+>   (3) If `zetaD` exists, then after Option 1, the molecule `M_UD` consists of
+>       parts of `M~_{zetaU}`, parts of `M~_{zetaD}`, and `Y`.  Define `M_U` to
+>       be the union of `M~_{zetaU}` and `Y`, and all the components in
+>       `M~_{zetaD}` that are full (after Option 1) and have exactly one bond
+>       connecting to `M~_{zetaU} u Y`.  Let also `M_D := M_UD\M_U` (which is a
+>       subset of `M~_{zetaD}`).  Then we have the following properties for
+>       `M_U` and `M_D`:
+>        (a) Each of `M_U` and `M_D` is a forest and has no deg 2 atoms.  No
+>            atom in `M_D` is a parent of any atom in `M_U`, and `M_U` (resp.
+>            `M_D`) has no C-top (resp. C-bottom) fixed end.
+>        (b) The number of full (i.e. all deg 4) components of `M_U` is at most
+>            `10(C5*)^{-1} . rho'''`.  The number of components of `M_D` is
+>            `>= G`.  Each component in `M_D` either has at `>= 2` bonds
+>            connecting to `M_U`, or has one bond connecting to `M_U` and one
+>            deg 3 atom.
+>        (c) Define the set of UD connections to be the set of bonds connecting
+>            an atom in `M_U` and an atom in `M_D`.  We say two UD connections
+>            are connected via `M_D`, if the `M_D` endpoints of them belong to
+>            the same connected component of `M_D`.  Then, there exist at least
+>            `(rho'''/4)` many UD connections, such that each UD connection is
+>            either connected to another UD connection via `M_D`, or has its
+>            `M_D` endpoint belonging to component of `M_D` that contains a
+>            deg 3 atom."
+
+Figure 54, printed page 146, verbatim:
+
+> "Figure 54.  Proposition 12.15 (1).  Here `pj in S` are the particle lines in
+> Proposition 12.15 (1) colored in red, with the corresponding set `T(pj)` and
+> initial links."
+
+Figure 55, printed page 149, verbatim:
+
+> "Figure 55.  Proof of Proposition 12.15 (3c).  Here the two particle lines
+> `p` and `p'` are connected via `M~_{zetaD} u Y` but are not connected if
+> without `M~_{zetaD}`.  Therefore, the path connecting them must first enter
+> `M~_{zetaD}` and then exit `M~_{zetaD}`, which leads to two UD connections
+> `e` and `e'` that are connected via `M_D` (so by definition both of them will
+> be good).  If `e` is not broken in any subsequent cutting, it is easy to see
+> that `e` will remain good (either with connection to `e'`, or with a deg 3
+> atom)."
+
+Footnote 15, printed page 148, attached to the proof of Proposition 12.15(3a),
+verbatim:
+
+> "This is because, each component of `Y` contains an atom in a particle line
+> in `S` (this atom must belong to some layer `M_{l'}` (`l' <= l1 - 1`) by
+> definition of `S`).  If it is connected to `M~_{zetaU} subset M_{l1}` by a
+> bond, then there must exist such a bond connecting an atom in `M_{l'}`
+> (`l' <= l1 - 1`) to an atom in `M_{l1}`; by Proposition 10.4 (5) this
+> particle line must belong to `p(M_{l1}) n p(M_{l1-1}) = r(M_{l1-1})`, so by
+> definition of `Y` in Proposition 12.13, this particle line (and this bond)
+> must be unique."
+
+## What this file contains
+
+*Definition 12.14.*  `definition1214V` and `definition1214G` are the printed
+set `V` and number `G`, for abstract atom sets; `definition1214LayerV` and
+`definition1214LayerG` specialise them to the thin layers `M~_{zetaD}`,
+`M~_{zetaU}` and `M~_{(zetaD:zetaU)}` of Definition 12.8.  The atom sets
+removed by each numbered step of the two options are `definition1214Option1...`
+and `definition1214Option2...`, and `definition1214Option1Remaining` is the set
+`M_UD` surviving Option 1.  `ud_definition1214Option1Remaining_subset` proves
+the printed sentence "it contains parts of `M~_{zetaU}`, `M~_{zetaD}` and `Y`".
+
+*The UD molecule.*  `UDMolecule` is Proposition 12.15(3a) as a structure: the
+two atom sets `M_U` and `M_D`, their disjointness, both forest clauses, the two
+no-deg-2 clauses, the parenthood direction, and the two distinct fixed-end
+clauses, one for C-top ends in `M_U` and one for C-bottom ends in `M_D`.
+Nothing in it asserts any conclusion of Proposition 12.15(3b) or (3c).
+`udExampleUD` is a UD molecule constructed on explicit finite incidence data,
+so the conjunction of the clauses is proved consistent rather than assumed.
+
+*The quantitative clauses.*  `UDMolecule.FullUpComponentBound`,
+`UDMolecule.DownComponentCountBound`, `UDMolecule.DownComponentAlternative` and
+`UDMolecule.UDConnectionBound` are the four clauses of Proposition 12.15(3b)
+and (3c); `UDMolecule.Proposition1215Three` is their conjunction.  The two
+implications between them that follow from the definitions alone are proved:
+`ud_isGoodConnection_of_downComponentAlternative` (the alternative of (3b)
+makes every UD connection good in the sense of (3c)) and
+`ud_bondComponentNumber_down_le_card_udConnections` (each component of `M_D`
+contributes its own UD connection).
+
+*What is NOT formalized.*  The cutting sequences of Definition 12.14 are
+recorded by the atom sets each step removes, not run as executions of UP and
+DOWN; the deg-2 sweep of Option 1(ii) enters
+`definition1214Option1Remaining` as an abstract parameter.  Proposition
+12.15(1)(a)-(c) and (2) involve particle-line selection, initial links and the
+counts `#{4}`, `#{33B}`, `#{44}`, which are stated here only as predicates over
+abstract data (`udProposition1215OneTree`, `udProposition1215OneLink`,
+`udOption1FourBound`, `udOption2FourBound`, `udOption2NoThirtyThreeBFortyFour`,
+`udOption2AtomIsThreeOrFour`).  No proof of any clause of Proposition 12.15 is
+claimed: the printed proofs rest on Definition 12.12, Propositions 12.9, 12.13,
+10.4 and Remark 10.6, which are not available here.
+-/
+
+set_option autoImplicit false
+set_option warningAsError true
+
+namespace Boltzmann.Molecule
+
+namespace RawIncidence
+
+variable {M : RawIncidence}
+
+/-! ## Bonds joining two atom sets -/
+
+/-- The bond identities with one endpoint in `X` and the other in `W`.
+
+Definition 12.14 and Proposition 12.15(3b) count "bonds connecting" one atom
+set to another; the endpoints of a bond are the two atoms selected by the
+orientation certificate, so this is a set of bond identities and parallel bonds
+are counted separately. -/
+noncomputable def udBondsBetween (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (X W : Finset M.Atom) :
+    Finset M.BondEdge := by
+  classical
+  exact Finset.univ.filter fun e =>
+    (hbond.parentAtom e ∈ X ∧ hbond.childAtom e ∈ W) ∨
+      (hbond.parentAtom e ∈ W ∧ hbond.childAtom e ∈ X)
+
+theorem ud_mem_udBondsBetween (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (X W : Finset M.Atom)
+    (e : M.BondEdge) :
+    e ∈ M.udBondsBetween hbond X W ↔
+      (hbond.parentAtom e ∈ X ∧ hbond.childAtom e ∈ W) ∨
+        (hbond.parentAtom e ∈ W ∧ hbond.childAtom e ∈ X) := by
+  classical
+  simp [udBondsBetween]
+
+/-- "Connected by a bond" is symmetric in the two atom sets. -/
+theorem ud_udBondsBetween_comm (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (X W : Finset M.Atom) :
+    M.udBondsBetween hbond X W = M.udBondsBetween hbond W X := by
+  ext e
+  rw [M.ud_mem_udBondsBetween, M.ud_mem_udBondsBetween]
+  tauto
+
+/-- Enlarging either atom set can only add joining bonds. -/
+theorem ud_udBondsBetween_subset (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {X W X' W' : Finset M.Atom}
+    (hX : X ⊆ X') (hW : W ⊆ W') :
+    M.udBondsBetween hbond X W ⊆ M.udBondsBetween hbond X' W' := by
+  intro e he
+  rw [M.ud_mem_udBondsBetween] at he ⊢
+  rcases he with ⟨hp, hc⟩ | ⟨hp, hc⟩
+  · exact Or.inl ⟨hX hp, hW hc⟩
+  · exact Or.inr ⟨hW hp, hX hc⟩
+
+/-- A joining bond really joins an atom of one set to an atom of the other. -/
+theorem ud_bondBetween_of_mem_udBondsBetween (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {X W : Finset M.Atom}
+    {e : M.BondEdge} (he : e ∈ M.udBondsBetween hbond X W) :
+    ∃ a ∈ X, ∃ b ∈ W, M.BondBetween e.1 a b := by
+  have hvia := hbond.parentVia_endpoints e
+  rw [M.ud_mem_udBondsBetween] at he
+  rcases he with ⟨hp, hc⟩ | ⟨hp, hc⟩
+  · exact ⟨_, hp, _, hc, Or.inl hvia⟩
+  · exact ⟨_, hc, _, hp, Or.inr hvia⟩
+
+/-! ## Definition 12.14: the set `V` and the number `G` -/
+
+/-- **Definition 12.14.**  "the set `V` ... the union of all components of
+`M~_{zetaD}` that are connected to `M~_{zetaU} u Y` by a bond".
+
+`D` is the printed `M~_{zetaD}` and `W` the printed `M~_{zetaU} u Y`. -/
+noncomputable def definition1214V (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (D W : Finset M.Atom) :
+    Finset M.Atom := by
+  classical
+  exact D.filter fun a => ∃ ha : a ∈ D,
+    (M.udBondsBetween hbond (M.componentOfAtomIn D ⟨a, ha⟩) W).Nonempty
+
+theorem ud_mem_definition1214V (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (D W : Finset M.Atom)
+    (a : M.Atom) :
+    a ∈ M.definition1214V hbond D W ↔ ∃ ha : a ∈ D,
+      (M.udBondsBetween hbond (M.componentOfAtomIn D ⟨a, ha⟩) W).Nonempty := by
+  classical
+  simp [definition1214V]
+
+/-- The set `V` of Definition 12.14 is part of `M~_{zetaD}`. -/
+theorem ud_definition1214V_subset (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (D W : Finset M.Atom) :
+    M.definition1214V hbond D W ⊆ D := by
+  classical
+  exact Finset.filter_subset _ _
+
+/-- **Definition 12.14.**  "`G` ... the number of those components of `V` that
+are connected to `M~_{zetaU} u M~_{(zetaD:zetaU)}` by at least two bonds".
+
+`D` is `M~_{zetaD}`, `W` is `M~_{zetaU} u Y` (so that the first conjunct says
+the component belongs to `V`), and `W'` is
+`M~_{zetaU} u M~_{(zetaD:zetaU)}`. -/
+noncomputable def definition1214G (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (D W W' : Finset M.Atom) : ℕ := by
+  classical
+  exact (Finset.univ.filter fun c : M.BondComponent D =>
+    (M.udBondsBetween hbond (M.componentOfClass D c) W).Nonempty ∧
+      2 ≤ (M.udBondsBetween hbond (M.componentOfClass D c) W').card).card
+
+/-- `G` never exceeds the number of components of `M~_{zetaD}`. -/
+theorem ud_definition1214G_le (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) (D W W' : Finset M.Atom) :
+    M.definition1214G hbond D W W' ≤ M.bondComponentNumber D := by
+  classical
+  unfold definition1214G bondComponentNumber
+  refine le_trans (Finset.card_filter_le _ _) ?_
+  rw [Finset.card_univ]
+
+/-! ## Definition 12.14 for the thin layers of Definition 12.8 -/
+
+/-- Definition 12.14's set `V`, read off the thin layers `M~_{zetaD}`,
+`M~_{zetaU}` and the set `Y` of Proposition 12.13. -/
+noncomputable def definition1214LayerV (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y : Finset M.Atom) : Finset M.Atom :=
+  M.definition1214V hbond (R.atomsAtThin zetaD) (R.atomsAtThin zetaU ∪ Y)
+
+/-- Definition 12.14's number `G`, read off the thin layers. -/
+noncomputable def definition1214LayerG (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y : Finset M.Atom) : ℕ :=
+  M.definition1214G hbond (R.atomsAtThin zetaD) (R.atomsAtThin zetaU ∪ Y)
+    (R.atomsAtThin zetaU ∪ R.atomsThinIoo zetaD zetaU)
+
+/-- `V` is part of the thin layer `M~_{zetaD}`. -/
+theorem ud_definition1214LayerV_subset (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y : Finset M.Atom) :
+    M.definition1214LayerV hbond R zetaD zetaU Y ⊆ R.atomsAtThin zetaD :=
+  M.ud_definition1214V_subset hbond _ _
+
+/-! ## Definition 12.14, Option 1: the atoms removed by each step -/
+
+/-- Option 1(i): the atoms of `M~_{>zetaU}`, cut as free and then cut into
+elementary molecules using UP. -/
+def definition1214Option1CutAbove {data : LayerData M} (R : data.Refinement)
+    (zetaU : ThinLayer data.bounds) : Finset M.Atom :=
+  R.atomsThinIoi zetaU
+
+/-- Option 1(i): the atoms of `M~_{<zetaD}`, cut into elementary molecules
+using DOWN. -/
+def definition1214Option1CutBelow {data : LayerData M} (R : data.Refinement)
+    (zetaD : ThinLayer data.bounds) : Finset M.Atom :=
+  R.atomsThinIio zetaD
+
+/-- Option 1(ii): the atoms of the components of `M~_{(zetaD:zetaU)}` that are
+not in `Y`, cut as free and then cut into elementary molecules using UP. -/
+def definition1214Option1CutMiddle {data : LayerData M} (R : data.Refinement)
+    (zetaD zetaU : ThinLayer data.bounds) (Y : Finset M.Atom) :
+    Finset M.Atom :=
+  R.atomsThinIoo zetaD zetaU \ Y
+
+/-- Option 1(iii): the atoms of the components of `M~_{zetaD}` that are not
+connected to `M~_{zetaU} u Y` by a bond, cut as free and then cut into
+elementary molecules using DOWN.  These are exactly the atoms of `M~_{zetaD}`
+outside the set `V` of Definition 12.14. -/
+noncomputable def definition1214Option1CutIsolated (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y : Finset M.Atom) : Finset M.Atom :=
+  R.atomsAtThin zetaD \ M.definition1214LayerV hbond R zetaD zetaU Y
+
+/-- **Definition 12.14, Option 1.**  The molecule `M_UD` remaining after the
+whole cutting sequence.
+
+The sweep "if any atom in `M~_{zetaU}` or `M~_{zetaD}` becomes deg 2 then we
+cut it as free, and repeat until there is no deg 2 atom" is a nondeterministic
+iteration whose execution is not modelled here; the set of atoms it removes
+enters as the parameter `degTwoCut`. -/
+noncomputable def definition1214Option1Remaining (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y degTwoCut : Finset M.Atom) : Finset M.Atom :=
+  R.survivors \ (definition1214Option1CutAbove R zetaU ∪
+    definition1214Option1CutBelow R zetaD ∪
+    definition1214Option1CutMiddle R zetaD zetaU Y ∪
+    M.definition1214Option1CutIsolated hbond R zetaD zetaU Y ∪ degTwoCut)
+
+/-- **Definition 12.14, Option 1**: "it contains parts of `M~_{zetaU}`,
+`M~_{zetaD}` and `Y`".
+
+This is Proposition 12.15(3)'s opening sentence "the molecule `M_UD` consists
+of parts of `M~_{zetaU}`, parts of `M~_{zetaD}`, and `Y`", and it is proved
+from the definition of the cut sets, not assumed. -/
+theorem ud_definition1214Option1Remaining_subset (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y degTwoCut : Finset M.Atom) :
+    M.definition1214Option1Remaining hbond R zetaD zetaU Y degTwoCut ⊆
+      R.atomsAtThin zetaU ∪ R.atomsAtThin zetaD ∪ Y := by
+  classical
+  intro a ha
+  rw [definition1214Option1Remaining, Finset.mem_sdiff] at ha
+  obtain ⟨hsurv, hcut⟩ := ha
+  rw [R.mem_survivors] at hsurv
+  simp only [Finset.mem_union, not_or] at hcut
+  obtain ⟨⟨⟨⟨hAbove, hBelow⟩, hMiddle⟩, _⟩, _⟩ := hcut
+  rw [definition1214Option1CutAbove, R.mem_atomsThinIoi, not_and] at hAbove
+  rw [definition1214Option1CutBelow, R.mem_atomsThinIio, not_and] at hBelow
+  have hupper : (R.thinLayer a).Le zetaU :=
+    (ThinLayer.not_lt_iff_le zetaU (R.thinLayer a)).mp (hAbove hsurv)
+  have hlower : zetaD.Le (R.thinLayer a) :=
+    (ThinLayer.not_lt_iff_le (R.thinLayer a) zetaD).mp (hBelow hsurv)
+  have hupper' : (R.thinLayer a).Lt zetaU ∨ R.thinLayer a = zetaU := by
+    rcases ThinLayer.lt_trichotomy (R.thinLayer a) zetaU with h | h | h
+    · exact Or.inl h
+    · exact Or.inr h
+    · exact absurd h
+        ((ThinLayer.not_lt_iff_le zetaU (R.thinLayer a)).mpr hupper)
+  have hlower' : zetaD.Lt (R.thinLayer a) ∨ R.thinLayer a = zetaD := by
+    rcases ThinLayer.lt_trichotomy zetaD (R.thinLayer a) with h | h | h
+    · exact Or.inl h
+    · exact Or.inr h.symm
+    · exact absurd h
+        ((ThinLayer.not_lt_iff_le (R.thinLayer a) zetaD).mpr hlower)
+  rcases hupper' with hup | hup
+  · rcases hlower' with hlow | hlow
+    · have hIoo : a ∈ R.atomsThinIoo zetaD zetaU := by
+        rw [R.mem_atomsThinIoo]
+        exact ⟨hsurv, hlow, hup⟩
+      have hY : a ∈ Y := by
+        by_contra hnot
+        exact hMiddle (by
+          rw [definition1214Option1CutMiddle, Finset.mem_sdiff]
+          exact ⟨hIoo, hnot⟩)
+      exact Finset.mem_union_right _ hY
+    · refine Finset.mem_union_left _ (Finset.mem_union_right _ ?_)
+      rw [R.mem_atomsAtThin]
+      exact ⟨hsurv, hlow⟩
+  · refine Finset.mem_union_left _ (Finset.mem_union_left _ ?_)
+    rw [R.mem_atomsAtThin]
+    exact ⟨hsurv, hup⟩
+
+/-! ## Definition 12.14, Option 2: the atoms removed by each step -/
+
+/-- Option 2(i): the atoms of `M~_{zetaU} u M~_{(zetaD:zetaU)} u V`, cut as
+free before anything else. -/
+noncomputable def definition1214Option2CutFirst (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y : Finset M.Atom) : Finset M.Atom :=
+  R.atomsAtThin zetaU ∪ R.atomsThinIoo zetaD zetaU ∪
+    M.definition1214LayerV hbond R zetaD zetaU Y
+
+/-- Option 2(i): the atoms of `M~_{>zetaU}`, cut as free from
+`M~_{<zetaD} u M~_{>zetaU} u (M~_{zetaD}\V)` and cut into elementary molecules
+using UP. -/
+def definition1214Option2CutAbove {data : LayerData M} (R : data.Refinement)
+    (zetaU : ThinLayer data.bounds) : Finset M.Atom :=
+  R.atomsThinIoi zetaU
+
+/-- Option 2(i): the atoms of `M~_{<zetaD} u (M~_{zetaD}\V)`, cut into
+elementary molecules using DOWN. -/
+noncomputable def definition1214Option2CutBelow (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y : Finset M.Atom) : Finset M.Atom :=
+  R.atomsThinIio zetaD ∪
+    (R.atomsAtThin zetaD \ M.definition1214LayerV hbond R zetaD zetaU Y)
+
+/-- **Definition 12.14, Option 2(ii).**  "If a component of `V` has only one
+bond connecting to `M~_{zetaU} u M~_{(zetaD:zetaU)}`, then cut it as fixed,
+otherwise cut it as free."
+
+This predicate selects the components cut as FIXED. -/
+noncomputable def definition1214Option2CutAsFixed (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (R : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y : Finset M.Atom)
+    (c : M.BondComponent (M.definition1214LayerV hbond R zetaD zetaU Y)) :
+    Prop :=
+  (M.udBondsBetween hbond
+      (M.componentOfClass (M.definition1214LayerV hbond R zetaD zetaU Y) c)
+      (R.atomsAtThin zetaU ∪ R.atomsThinIoo zetaD zetaU)).card = 1
+
+/-! ## Proposition 12.15(3a): the UD molecule -/
+
+/-- **Proposition 12.15(3a)**, printed page 147, verbatim:
+
+> "(a) Each of `M_U` and `M_D` is a forest and has no deg 2 atoms.  No atom in
+> `M_D` is a parent of any atom in `M_U`, and `M_U` (resp. `M_D`) has no C-top
+> (resp. C-bottom) fixed end."
+
+This is the structure of a UD molecule.  The cut state in which degrees and
+edge forms are read is the surviving atom set `M_UD = M_U u M_D`, as it is the
+state reached by Option 1 of Definition 12.14.  Every clause of the printed
+sentence is a field; nothing here records any conclusion of Proposition
+12.15(3b) or (3c), which are separate predicates below.  `udExampleUD`
+constructs an inhabitant, so the fields are proved consistent. -/
+structure UDMolecule (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) where
+  /-- The atom set `M_U`. -/
+  up : Finset M.Atom
+  /-- The atom set `M_D := M_UD \ M_U`. -/
+  down : Finset M.Atom
+  /-- `M_D` is the complement of `M_U` inside `M_UD`, so the two are
+  disjoint. -/
+  disjoint : Disjoint up down
+  /-- "Each of `M_U` and `M_D` is a forest": `M_U` has circuit rank zero. -/
+  upForest : M.IsForestIn hbond up
+  /-- "Each of `M_U` and `M_D` is a forest": `M_D` has circuit rank zero. -/
+  downForest : M.IsForestIn hbond down
+  /-- "and has no deg 2 atoms", for `M_U`, in the state `M_UD`. -/
+  upNoDegreeTwo : ∀ a ∈ up, M.degreeIn (up ∪ down) a ≠ 2
+  /-- "and has no deg 2 atoms", for `M_D`, in the state `M_UD`. -/
+  downNoDegreeTwo : ∀ a ∈ down, M.degreeIn (up ∪ down) a ≠ 2
+  /-- "No atom in `M_D` is a parent of any atom in `M_U`." -/
+  downNotParentOfUp : ∀ d ∈ down, ∀ u ∈ up, ¬ M.Parent d u
+  /-- "`M_U` ... has no C-top ... fixed end", in the state `M_UD`. -/
+  upNoCTopFixedEnd : M.NoCTopFixedEndIn (up ∪ down) up
+  /-- "`M_D` ... has no ... C-bottom fixed end", in the state `M_UD`. -/
+  downNoCBottomFixedEnd : M.NoCBottomFixedEndIn (up ∪ down) down
+
+namespace UDMolecule
+
+variable {hbond : M.BondOrientationWellFormed}
+
+/-- The atom set `M_UD = M_U u M_D` surviving Option 1 of Definition 12.14.
+It is the cut state in which all degrees and edge forms are read. -/
+def carrier (U : M.UDMolecule hbond) : Finset M.Atom :=
+  U.up ∪ U.down
+
+theorem up_subset_carrier (U : M.UDMolecule hbond) : U.up ⊆ U.carrier :=
+  Finset.subset_union_left
+
+theorem down_subset_carrier (U : M.UDMolecule hbond) : U.down ⊆ U.carrier :=
+  Finset.subset_union_right
+
+theorem not_mem_down_of_mem_up (U : M.UDMolecule hbond) {a : M.Atom}
+    (ha : a ∈ U.up) : a ∉ U.down :=
+  Finset.disjoint_left.mp U.disjoint ha
+
+theorem not_mem_up_of_mem_down (U : M.UDMolecule hbond) {a : M.Atom}
+    (ha : a ∈ U.down) : a ∉ U.up :=
+  Finset.disjoint_right.mp U.disjoint ha
+
+/-! ### Proposition 12.15(3c): UD connections -/
+
+/-- **Proposition 12.15(3c).**  "the set of UD connections ... the set of bonds
+connecting an atom in `M_U` and an atom in `M_D`." -/
+def IsConnection (U : M.UDMolecule hbond) (e : M.BondEdge) : Prop :=
+  (hbond.parentAtom e ∈ U.up ∧ hbond.childAtom e ∈ U.down) ∨
+    (hbond.parentAtom e ∈ U.down ∧ hbond.childAtom e ∈ U.up)
+
+/-- A UD connection is oriented downwards: its parent endpoint lies in `M_U`
+and its child endpoint lies in `M_D`.  This is the clause "No atom in `M_D` is
+a parent of any atom in `M_U`" of Proposition 12.15(3a) in force. -/
+theorem ud_isConnection_orientation {U : M.UDMolecule hbond} {e : M.BondEdge}
+    (he : U.IsConnection e) :
+    hbond.parentAtom e ∈ U.up ∧ hbond.childAtom e ∈ U.down := by
+  rcases he with h | h
+  · exact h
+  · exact absurd ⟨e.1, hbond.parentVia_endpoints e⟩
+      (U.downNotParentOfUp _ h.1 _ h.2)
+
+/-- The `M_D` endpoint of a UD connection. -/
+theorem ud_downEnd_mem {U : M.UDMolecule hbond} {e : M.BondEdge}
+    (he : U.IsConnection e) : hbond.childAtom e ∈ U.down :=
+  (ud_isConnection_orientation he).2
+
+/-- The `M_U` endpoint of a UD connection. -/
+theorem ud_upEnd_mem {U : M.UDMolecule hbond} {e : M.BondEdge}
+    (he : U.IsConnection e) : hbond.parentAtom e ∈ U.up :=
+  (ud_isConnection_orientation he).1
+
+/-- The set of UD connections of Proposition 12.15(3c). -/
+noncomputable def udConnections (U : M.UDMolecule hbond) :
+    Finset M.BondEdge := by
+  classical
+  exact Finset.univ.filter U.IsConnection
+
+theorem ud_mem_udConnections (U : M.UDMolecule hbond) (e : M.BondEdge) :
+    e ∈ U.udConnections ↔ U.IsConnection e := by
+  classical
+  simp [udConnections]
+
+/-- The bonds joining `M_U` to `M_D` are exactly the UD connections. -/
+theorem ud_udConnections_eq_udBondsBetween (U : M.UDMolecule hbond) :
+    U.udConnections = M.udBondsBetween hbond U.up U.down := by
+  classical
+  ext e
+  rw [U.ud_mem_udConnections, M.ud_mem_udBondsBetween]
+  rfl
+
+/-- **Proposition 12.15(3c).**  "the `M_D` endpoints of them belong to the same
+connected component of `M_D`", stated for two atoms of `M_D`. -/
+def SameDownComponent (U : M.UDMolecule hbond) (a b : M.Atom) : Prop :=
+  ∃ ha : a ∈ U.down, ∃ hb : b ∈ U.down,
+    M.SameBondComponentWithin U.down ⟨a, ha⟩ ⟨b, hb⟩
+
+theorem ud_sameDownComponent_refl (U : M.UDMolecule hbond) {a : M.Atom}
+    (ha : a ∈ U.down) : U.SameDownComponent a a :=
+  ⟨ha, ha, Relation.EqvGen.refl _⟩
+
+theorem ud_sameDownComponent_symm {U : M.UDMolecule hbond} {a b : M.Atom}
+    (h : U.SameDownComponent a b) : U.SameDownComponent b a := by
+  obtain ⟨ha, hb, hrel⟩ := h
+  exact ⟨hb, ha, Relation.EqvGen.symm _ _ hrel⟩
+
+theorem ud_sameDownComponent_trans {U : M.UDMolecule hbond} {a b c : M.Atom}
+    (hab : U.SameDownComponent a b) (hbc : U.SameDownComponent b c) :
+    U.SameDownComponent a c := by
+  obtain ⟨ha, _, hrel⟩ := hab
+  obtain ⟨_, hc, hrel'⟩ := hbc
+  exact ⟨ha, hc, Relation.EqvGen.trans _ _ _ hrel hrel'⟩
+
+/-- Two atoms in one and the same component class of `M_D` are in the same
+component of `M_D`. -/
+theorem ud_sameDownComponent_of_mem_componentOfClass (U : M.UDMolecule hbond)
+    {c : M.BondComponent U.down} {a b : M.Atom}
+    (ha : a ∈ M.componentOfClass U.down c)
+    (hb : b ∈ M.componentOfClass U.down c) : U.SameDownComponent a b := by
+  rw [M.mem_componentOfClass] at ha hb
+  obtain ⟨ha', hac⟩ := ha
+  obtain ⟨hb', hbc⟩ := hb
+  refine ⟨ha', hb', ?_⟩
+  exact (M.bondComponentMk_eq_iff U.down ⟨a, ha'⟩ ⟨b, hb'⟩).mp
+    (hac.trans hbc.symm)
+
+/-- **Proposition 12.15(3c).**  "two UD connections are connected via `M_D`". -/
+def ConnectedViaDown (U : M.UDMolecule hbond) (e e' : M.BondEdge) : Prop :=
+  U.SameDownComponent (hbond.childAtom e) (hbond.childAtom e')
+
+/-- **Proposition 12.15(3c).**  A UD connection is good when it "is either
+connected to another UD connection via `M_D`, or has its `M_D` endpoint
+belonging to component of `M_D` that contains a deg 3 atom". -/
+def IsGoodConnection (U : M.UDMolecule hbond) (e : M.BondEdge) : Prop :=
+  (∃ e' : M.BondEdge, e' ≠ e ∧ U.IsConnection e' ∧ U.ConnectedViaDown e e') ∨
+    (∃ n : M.Atom, M.degreeIn U.carrier n = 3 ∧
+      U.SameDownComponent (hbond.childAtom e) n)
+
+/-! ### Proposition 12.15(3b): the quantitative clauses -/
+
+/-- A component of `M_U` is full when all of its atoms have degree 4 in the
+state `M_UD`; this is Proposition 12.15(3b)'s "full (i.e. all deg 4)". -/
+def IsFullUpComponent (U : M.UDMolecule hbond) (c : M.BondComponent U.up) :
+    Prop :=
+  ∀ a ∈ M.componentOfClass U.up c, M.degreeIn U.carrier a = 4
+
+/-- The number of full components of `M_U`. -/
+noncomputable def fullUpComponentNumber (U : M.UDMolecule hbond) : ℕ := by
+  classical
+  exact (Finset.univ.filter U.IsFullUpComponent).card
+
+/-- The number of components of `M_D`. -/
+noncomputable def downComponentNumber (U : M.UDMolecule hbond) : ℕ :=
+  M.bondComponentNumber U.down
+
+/-- There are no more full components of `M_U` than components of `M_U`. -/
+theorem ud_fullUpComponentNumber_le (U : M.UDMolecule hbond) :
+    U.fullUpComponentNumber ≤ M.bondComponentNumber U.up := by
+  classical
+  unfold fullUpComponentNumber bondComponentNumber
+  refine le_trans (Finset.card_filter_le _ _) ?_
+  rw [Finset.card_univ]
+
+/-- **Proposition 12.15(3b), first sentence.**  "The number of full (i.e. all
+deg 4) components of `M_U` is at most `10(C5*)^{-1} . rho'''`." -/
+def FullUpComponentBound (U : M.UDMolecule hbond) (c5 rhoThird : ℝ) : Prop :=
+  (U.fullUpComponentNumber : ℝ) ≤ 10 * c5⁻¹ * rhoThird
+
+/-- **Proposition 12.15(3b), second sentence.**  "The number of components of
+`M_D` is `>= G`." -/
+def DownComponentCountBound (U : M.UDMolecule hbond) (G : ℕ) : Prop :=
+  G ≤ U.downComponentNumber
+
+/-- **Proposition 12.15(3b), third sentence.**  "Each component in `M_D` either
+has at `>= 2` bonds connecting to `M_U`, or has one bond connecting to `M_U`
+and one deg 3 atom." -/
+def DownComponentAlternative (U : M.UDMolecule hbond) : Prop :=
+  ∀ c : M.BondComponent U.down,
+    2 ≤ (M.udBondsBetween hbond (M.componentOfClass U.down c) U.up).card ∨
+      ((M.udBondsBetween hbond (M.componentOfClass U.down c) U.up).card = 1 ∧
+        ∃ n ∈ M.componentOfClass U.down c, M.degreeIn U.carrier n = 3)
+
+/-- **Proposition 12.15(3c).**  "there exist at least `(rho'''/4)` many UD
+connections, such that each UD connection is either connected to another UD
+connection via `M_D`, or has its `M_D` endpoint belonging to component of `M_D`
+that contains a deg 3 atom." -/
+def UDConnectionBound (U : M.UDMolecule hbond) (rhoThird : ℝ) : Prop :=
+  ∃ T : Finset M.BondEdge, T ⊆ U.udConnections ∧
+    rhoThird / 4 ≤ (T.card : ℝ) ∧ ∀ e ∈ T, U.IsGoodConnection e
+
+/-- **Proposition 12.15(3b) and (3c)** together, for a UD molecule: clause (3a)
+is the `UDMolecule` structure itself. -/
+def Proposition1215Three (U : M.UDMolecule hbond) (G : ℕ) (c5 rhoThird : ℝ) :
+    Prop :=
+  U.FullUpComponentBound c5 rhoThird ∧ U.DownComponentCountBound G ∧
+    U.DownComponentAlternative ∧ U.UDConnectionBound rhoThird
+
+/-! ### What the definitions alone prove -/
+
+/-- A bond joining a component of `M_D` to `M_U` is a UD connection whose `M_D`
+endpoint lies in that component. -/
+theorem ud_connection_of_mem_udBondsBetween {U : M.UDMolecule hbond}
+    {c : M.BondComponent U.down} {e : M.BondEdge}
+    (he : e ∈ M.udBondsBetween hbond (M.componentOfClass U.down c) U.up) :
+    U.IsConnection e ∧
+      hbond.childAtom e ∈ M.componentOfClass U.down c := by
+  rw [M.ud_mem_udBondsBetween] at he
+  have hsub := M.componentOfClass_subset U.down c
+  rcases he with ⟨hp, hc⟩ | ⟨hp, hc⟩
+  · have hconn : U.IsConnection e := Or.inr ⟨hsub hp, hc⟩
+    exact absurd (hsub hp) (U.not_mem_down_of_mem_up (ud_upEnd_mem hconn))
+  · exact ⟨Or.inl ⟨hp, hsub hc⟩, hc⟩
+
+/-- Under the alternative of Proposition 12.15(3b), every component of `M_D`
+carries at least one UD connection. -/
+theorem ud_exists_connection_of_downComponentAlternative
+    {U : M.UDMolecule hbond} (halt : U.DownComponentAlternative)
+    (c : M.BondComponent U.down) :
+    ∃ e : M.BondEdge, U.IsConnection e ∧
+      hbond.childAtom e ∈ M.componentOfClass U.down c := by
+  classical
+  have hpos :
+      0 < (M.udBondsBetween hbond (M.componentOfClass U.down c) U.up).card := by
+    rcases halt c with h | h
+    · omega
+    · omega
+  obtain ⟨e, he⟩ := Finset.card_pos.mp hpos
+  exact ⟨e, ud_connection_of_mem_udBondsBetween he⟩
+
+/-- **The alternative of Proposition 12.15(3b) implies the goodness property of
+Proposition 12.15(3c).**
+
+If each component of `M_D` either has at least two bonds connecting to `M_U`,
+or has one such bond and a deg 3 atom, then EVERY UD connection is either
+connected to another UD connection via `M_D` or has its `M_D` endpoint in a
+component of `M_D` containing a deg 3 atom.  This is the step the printed proof
+of (3b) makes on page 148 ("we conclude that the new component of `W`
+containing the `M_D` atom of `e` must either contain another UD connection or a
+deg 3 atom"). -/
+theorem ud_isGoodConnection_of_downComponentAlternative
+    {U : M.UDMolecule hbond} (halt : U.DownComponentAlternative)
+    {e : M.BondEdge} (he : U.IsConnection e) : U.IsGoodConnection e := by
+  classical
+  have hd : hbond.childAtom e ∈ U.down := ud_downEnd_mem he
+  have hmem : hbond.childAtom e ∈
+      M.componentOfClass U.down (M.atomBondComponent U.down
+        ⟨hbond.childAtom e, hd⟩) := by
+    rw [M.mem_componentOfClass]
+    exact ⟨hd, rfl⟩
+  rcases halt (M.atomBondComponent U.down ⟨hbond.childAtom e, hd⟩) with
+    hcard | ⟨_, n, hn, hdeg⟩
+  · obtain ⟨e₁, he₁, e₂, he₂, hne⟩ := Finset.one_lt_card.mp (by omega)
+    obtain ⟨hconn₁, hin₁⟩ := ud_connection_of_mem_udBondsBetween he₁
+    obtain ⟨hconn₂, hin₂⟩ := ud_connection_of_mem_udBondsBetween he₂
+    by_cases hEq : e₁ = e
+    · exact Or.inl ⟨e₂, fun h => hne (hEq.trans h.symm), hconn₂,
+        U.ud_sameDownComponent_of_mem_componentOfClass hmem hin₂⟩
+    · exact Or.inl ⟨e₁, hEq, hconn₁,
+        U.ud_sameDownComponent_of_mem_componentOfClass hmem hin₁⟩
+  · exact Or.inr ⟨n, hdeg,
+      U.ud_sameDownComponent_of_mem_componentOfClass hmem hn⟩
+
+/-- Under the alternative of Proposition 12.15(3b), there are at least as many
+UD connections as there are components of `M_D`: distinct components have
+distinct `M_D` endpoints, so the connections they carry are distinct. -/
+theorem ud_downComponentNumber_le_card_udConnections
+    {U : M.UDMolecule hbond} (halt : U.DownComponentAlternative) :
+    U.downComponentNumber ≤ U.udConnections.card := by
+  classical
+  choose f hf hf' using
+    fun c => ud_exists_connection_of_downComponentAlternative halt c
+  unfold downComponentNumber bondComponentNumber
+  rw [← Finset.card_univ]
+  refine Finset.card_le_card_of_injOn f (fun c _ => ?_) ?_
+  · exact (U.ud_mem_udConnections (f c)).mpr (hf c)
+  · intro c _ c' _ hEq
+    have h₁ := hf' c
+    have h₂ := hf' c'
+    rw [hEq] at h₁
+    rw [M.mem_componentOfClass] at h₁ h₂
+    obtain ⟨_, h₁'⟩ := h₁
+    obtain ⟨_, h₂'⟩ := h₂
+    exact h₁'.symm.trans h₂'
+
+/-- **Proposition 12.15(3c) from Proposition 12.15(3b).**  Once the alternative
+of (3b) holds, the set of ALL UD connections witnesses (3c), so only the
+counting `rho'''/4 <= #{UD connections}` remains. -/
+theorem ud_udConnectionBound_of_downComponentAlternative
+    {U : M.UDMolecule hbond} (halt : U.DownComponentAlternative)
+    {rhoThird : ℝ} (hcard : rhoThird / 4 ≤ (U.udConnections.card : ℝ)) :
+    U.UDConnectionBound rhoThird :=
+  ⟨U.udConnections, Finset.Subset.refl _, hcard, fun e he =>
+    ud_isGoodConnection_of_downComponentAlternative halt
+      ((U.ud_mem_udConnections e).mp he)⟩
+
+end UDMolecule
+
+end RawIncidence
+
+end Boltzmann.Molecule

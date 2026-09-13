@@ -1184,6 +1184,7 @@ import Boltzmann.Molecule.Cutting.Degree
 import Boltzmann.Molecule.Cutting.Down
 import Boltzmann.Molecule.Cutting.Elementary
 import Boltzmann.Molecule.Cutting.FourCount
+import Boltzmann.Molecule.Cutting.GainBranches
 import Boltzmann.Molecule.Cutting.Good
 import Boltzmann.Molecule.Cutting.Identity121
 import Boltzmann.Molecule.Cutting.Mono
@@ -1193,6 +1194,7 @@ import Boltzmann.Molecule.Cutting.OvAdjacentIn
 import Boltzmann.Molecule.Cutting.OvNotions
 import Boltzmann.Molecule.Cutting.OvOrder
 import Boltzmann.Molecule.Cutting.PieceShape
+import Boltzmann.Molecule.Cutting.Prop1217
 import Boltzmann.Molecule.Cutting.Prop122
 import Boltzmann.Molecule.Cutting.Prop123
 import Boltzmann.Molecule.Cutting.Prop124
@@ -1206,6 +1208,7 @@ import Boltzmann.Molecule.Cutting.SigmaCount
 import Boltzmann.Molecule.Cutting.SigmaStep
 import Boltzmann.Molecule.Cutting.Splitting
 import Boltzmann.Molecule.Cutting.TreeCount
+import Boltzmann.Molecule.Cutting.UDMolecule
 import Boltzmann.Molecule.Cutting.Up
 import Boltzmann.Molecule.Definition320
 import Boltzmann.Molecule.Definition320AtomFreeClusterPremiseFreeObstruction

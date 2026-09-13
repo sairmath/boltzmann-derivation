@@ -85,24 +85,58 @@ records an execution together with the number of `{4}` molecules it produces;
 the forward implication, and `upTrace_count_eq_one_of_isFull` gives the reverse
 one for complete executions.
 
+## Acceptance gates
+
+| Gate | State |
+| --- | --- |
+| C0, real free/fixed cutting | complete |
+| C1, UP/DOWN and Proposition 12.2 | clauses (1), (2), (3) complete; (4) complete per sub-case, global assembly pending |
+| C2, refined layers and preliminary branches | Definition 12.8 done, the propositions of Section 12.2 pending |
+| C3, layer selection and Proposition 12.15 | pending |
+| C4, Proposition 12.17 and the residual interface | pending |
+
+Proposition 12.2 clause by clause:
+
+* (1) complete. `monoProperty_step` carries (MONO) through each of the five
+  legal steps of Definition 12.1; `upStep_pieceShape` shows every nonempty cut
+  set is a `{2}`, `{3}`, `{4}` or `{33A}` molecule, hence elementary, hence
+  never `{33B}` or `{44}`. The same holds for DOWN through `MonoDown.lean`.
+* (2) complete for an ov-connected input, which is the hypothesis the paper
+  states. `upTrace_count_le_one` bounds the number of `{4}` molecules by one and
+  `upTrace_count_eq_one_of_isFull` gives the equality case.
+* (3) complete. `proposition1223_first` derives a `{33}` molecule from a cycle or
+  from two degree-3 atoms; `proposition1223_second` shows a tree with at most one
+  degree-3 atom yields only `{3}` molecules with at most one `{4}` exception.
+  The counting identity (12.1) is `identity_twelve_one_initial`, the graph input
+  `|M| <= #bond + 1` is `card_le_bondCount_add_one`, and the step that rules out
+  `{2}` molecules is `allDegreeAtLeastThree_of_upStep`.
+* (4) the two indicator sub-cases, their coverage and the per-case conclusion
+  that one of the two named pieces is good in the literal sense of Definition
+  9.4 are proved in `Prop124.lean`; the atoms `p1`, `p2` and the free ends
+  `e1'`, `e2'` of the proof are produced by `RunHistory.lean`. What is still
+  missing is the single theorem quantifying over a whole execution.
+
 ## Remaining gaps
 
-1. **Proposition 12.2(3).** Needs the counting invariant `#bo/fr - 3|M|` of
-   identity (12.1) along a run, together with the tree and cycle input.
-2. **Proposition 12.2(4).** Needs Definition 9.4 (good, normal and bad
-   molecules) and Definition 8.9 splitting, neither of which is formalized
-   here.
-3. **Deliverables C2, C3, C4 of the handoff.** Section 11.6 and Proposition
-   11.24 support, Lemmas 12.6 and 12.7, Definition 12.8 with Proposition 12.9,
-   Propositions 12.10, 12.3, 12.5, 12.11, the layer selection of Definition
-   12.12 with Proposition 12.13, Definition 12.14 with Proposition 12.15 and
-   inequalities (12.23) to (12.25), and Definition 12.16 with Proposition 12.17
-   are all untouched.
-4. **Definitions 8.9, 8.10, 8.12, 8.16.** Splitting, operation sequences,
-   variable transformation and the ordering of components after cutting are not
-   formalized. They are needed for Proposition 12.2(4) and for Section 13.
-5. **Proposition 10.4(2)** is carried as the named hypothesis
-   `NoTwoOvSegments` rather than derived; it belongs to Section 10.
+1. **Proposition 12.2(4), global form.** The per-case implications and the
+   run-history machinery are proved; the statement quantified over an execution
+   is not yet assembled.
+2. **Section 12.2 propositions.** `RefinedLayers.lean` has Definition 12.8 and
+   the layer-interval notations; Lemmas 12.6 and 12.7 and Propositions 12.9 and
+   12.10 are not proved.
+3. **C3 and C4.** Definition 12.12 with Proposition 12.13, Definition 12.14 with
+   Proposition 12.15 and inequalities (12.23) to (12.25), and Definition 12.16
+   with Proposition 12.17 are untouched.
+4. **Section 11 support.** Lemma 11.6 and the layer-selection support for
+   Proposition 11.24 are not formalized.
+5. **Propositions 12.3, 12.5, 12.11.** The preliminary gain branches of Section
+   12.1 are not formalized.
+6. **Proposition 10.4(2)** is carried as the named hypothesis `NoTwoOvSegments`
+   rather than derived; it belongs to Section 10 and is Codex's.
+7. **Multigraph cycles.** `TreeCount.lean` defines a cycle as a cycle of the
+   simple bond graph together with the absence of loop bonds and of parallel
+   bonds. The equivalence with the closed-walk definition on the bond multigraph
+   is recorded in that module's docstring and is not proved.
 
 ## Verification recipe
 

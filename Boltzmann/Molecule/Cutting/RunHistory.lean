@@ -164,6 +164,55 @@ theorem exists_prior_free_end (M : RawIncidence) {st fin : UpState M}
   exact ⟨st₀.remaining, b, g, hbefore, hafter, hne, hgatom, hgseg, hgfree⟩
 
 
+/-! ## Headline statements for a whole execution -/
+
+/-- A step occurs in an execution when the execution factors through it. -/
+def StepOccursIn (M : RawIncidence) (st fin : UpState M) (st₀ : UpState M)
+    (A : Finset M.Atom) (st₀' : UpState M) : Prop :=
+  M.UpRun st st₀ ∧ M.UpStep st₀ A st₀' ∧ M.UpRun st₀' fin
+
+/-- **Proposition 12.2(1) for a whole execution.**  Every nonempty piece that an
+execution of UP cuts is an elementary molecule of Definition 8.11. -/
+theorem upRun_pieceIsElementary (M : RawIncidence) (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    (h104 : M.NoTwoOvSegments) {st fin st₀ st₀' : UpState M}
+    {A : Finset M.Atom} (hocc : M.StepOccursIn st fin st₀ A st₀')
+    (hinv : M.UpInvariant st) (hmono : M.MonoProperty st) (hA : A.Nonempty) :
+    M.PieceIsElementary st₀.remaining A := by
+  obtain ⟨hbefore, hstep, _⟩ := hocc
+  obtain ⟨hinv₀, hmono₀⟩ := M.upRun_invariants hpath hacyclic hreg htop hbottom
+    hbefore hinv hmono
+  exact M.upStep_pieceIsElementary hpath hacyclic hreg htop hbottom h104 hstep
+    hinv₀ hmono₀ hA
+
+/-- The initial configuration starts from every atom. -/
+theorem initialUpState_remaining (M : RawIncidence) :
+    (M.initialUpState).remaining = (Finset.univ : Finset M.Atom) := rfl
+
+/-- **A complete counted execution of UP.**  From a regular molecule with no
+C-top fixed end, UP has a legal execution that cuts every atom, and its counts
+of `{2}`, `{4}` and `{33}` molecules satisfy identity (12.1). -/
+theorem exists_complete_countedRun (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (h104 : M.NoTwoOvSegments)
+    (hcTop : M.NoCTopFixedEnd) :
+    ∃ (fin : UpState M) (t f p : ℕ),
+      M.CountedRun (M.initialUpState) fin t f p ∧ fin.remaining = ∅ ∧
+        (f : ℤ) - ((t : ℤ) + (p : ℤ)) =
+          M.sigmaCount (Finset.univ : Finset M.Atom) := by
+  classical
+  have hinv : M.UpInvariant (M.initialUpState) :=
+    ⟨fun x hx => absurd hx (Finset.notMem_empty x), Or.inl ⟨rfl, rfl⟩,
+      fun n hn => absurd hn.symm (Finset.singleton_ne_empty n)⟩
+  obtain ⟨fin, t, f, p, hrun, hfin⟩ := M.exists_countedRun hpath hacyclic hreg
+    htop hbottom (M.initialUpState) hinv (M.monoProperty_initialUpState hcTop)
+  refine ⟨fin, t, f, p, hrun, hfin, ?_⟩
+  rw [← M.initialUpState_remaining]
+  exact M.identity_twelve_one hpath hacyclic hreg h104 hrun hinv hfin
+
+
 end RawIncidence
 
 end Boltzmann.Molecule
