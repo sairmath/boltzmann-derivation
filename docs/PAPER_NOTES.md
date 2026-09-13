@@ -931,3 +931,30 @@ Derivative convergence cannot assume continuous initial derivatives.
 A future limit must derive the finite ordinary norm and other actual
 comparison-class hypotheses before this uniqueness theorem applies.
 The original beta, initial predicate and full (A.5) target are unchanged.
+
+## C279: actual positive representation, not yet a differentiable iteration
+
+The independent gain and frequency derivative theorems retain the exact
+2*A*B and B Gaussian envelopes under EXPLICIT genuine spatial derivative
+hypotheses. They derive joint derivative measurability without derivative
+continuity. Actual value and derivative L1 precede physical real conversion
+and parameterized differentiation; the full unnormalized sphere is unchanged.
+
+The scalar formula now uses literal attenuation from s to t. Its exact
+integrating-factor bridge, positivity, initial value, time integrability,
+closed-interval ODE and uniqueness are proved, including T=0. Actual gain
+and frequency continuity is then derived separately for the existing
+specified mild density, and its exact attenuation/ofReal identity is
+proved with the SAME initial datum and physical certificates. No signed
+iterate is clipped and no coefficient continuity is added as a premise.
+
+This closes the separate static derivatives and existing-solution
+representation dependencies proposed after C278. It does NOT give the
+current q everywhere spatial derivatives or construct any iteration.
+Next differentiate the parameterized scalar expression from true
+coefficient derivatives and genuine time-L1 envelopes; then prove a
+positive iteration invariant and coupled derivative convergence using
+ONE weight reserve. A future limit still needs an actual finite ordinary
+Bol norm and mild identity before C278 uniqueness can identify it with q.
+No C1 strengthening of the original initial predicate is permitted.
+Full (A.5), literal covering scope and Theorem-1 convergence stay open.
