@@ -875,3 +875,31 @@ Deriving every-point derivatives for the actual q still needs a true
 evolution/limit and representation bridge; Rademacher cannot supply
 a derivative at an arbitrarily fixed position for differentiation
 under a collision integral.
+
+## C277: true physical-Q derivatives are conditional, not inferred
+
+The signed physical collision operator now has an ACTUAL spatial
+HasFDerivAt theorem under explicitly genuine derivatives and Gaussian
+density/derivative bounds. The derivative is the full four-term CLM
+integral; collision energy gives the exact 4*A*B incoming Gaussian
+envelope. Actual physical finiteness, joint derivative measurability
+and integrability precede differentiation. No derivative continuity,
+velocity continuity or desired integral identity is a premise.
+
+The derivative-field measurability bridge uses the existing canonical
+gradient only at genuine derivative points, then the exact continuous
+Riesz map identifies the SPECIFIED field. It works with arbitrary
+measurable parameters and no parameter topology.
+
+Two actual densities have a separate exact polarized collision
+difference, with both physical integrabilities established before
+subtracting. Its extended majorant alone is not a finite comparison,
+contraction, iteration, convergence or uniqueness theorem.
+
+The source-faithful frontier remains actual everywhere spatial
+differentiability of the SAME q. The static derivative helper exposes
+its hypotheses honestly; C276's totalized numeric gradient bound and
+Rademacher do not discharge them. Genuine iterates plus locally uniform
+derivative convergence would admit the available derivative-limit
+theorem without initial derivative continuity, but those analytic
+premises and SAME-q identification still need proofs.

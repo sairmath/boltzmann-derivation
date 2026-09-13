@@ -33679,3 +33679,122 @@ All local verification checks passed. The AFTER-build strict umbrella
 exited zero with an empty log. Final documentation, whitespace and exact
 saved-blob QA follow before the local-only checkpoint. Only these four
 identical Verification suffixes change after the stable-index gates.
+
+## CYCLE 277: genuine static collision derivatives and two-density comparison
+
+This cycle follows clean verified C276 at d3c1100.
+Source: locked arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189, actual quadratic collision dynamics and the differentiated
+equation following (A.10). A fresh PDF SHA-256 check remains exact:
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+No source definition, carrier, quantifier, normalization or measure is
+changed. The existing ten-minute heartbeat remains ACTIVE; no duplicate
+task or push. Any later user stop overrides ongoing work.
+
+Three exact prerequisites for a future everywhere-derivative evolution
+and same-solution identification are proved. The physical collision
+operator has a genuine spatial derivative under EXPLICIT true density
+derivatives and Gaussian envelopes. Those derivative hypotheses are NOT
+inferred for current q from the C276 totalized numerical norm. Two
+distinct actual densities also have an exact signed collision difference
+and an extended four-term majorant for a future iterative comparison.
+
+1. CollisionSpatialDerivative defines the literal continuous-linear-map
+   product-rule integrand with the exact physical kernel and signs:
+     kernel * [q(v') D(v1') + q(v1') D(v') - q(v) D(v1) - q(v1) D(v)].
+   Actual HasFDerivAt witnesses at the fixed position give its genuine
+   integrand derivative. Individual scalar/derivative Gaussian bounds
+   control each term; exact collision energy converts both outgoing
+   products to the same incoming Gaussian. The CLM norm envelope is
+     4*A*B*exp(-b*norm(v)^2)
+       *kernel(v,v1,omega)*exp(-b*norm(v1)^2).
+   The real density bound uses actual finite values before toReal.
+   For b>0, GaussianCollisionMoment supplies genuine physical gain/loss
+   finiteness and true integrability of this full partner-velocity/
+   full-sphere Gaussian. Joint derivative measurability is DERIVED
+   through C349, not assumed. The actual derivative-integrand L1 and
+   all parameterized-integral hypotheses are proved before obtaining
+   HasFDerivAt of the PHYSICAL collision operator with its exact CLM
+   product integral. No mixed term is inferred from an aggregate
+   identity; no derivative continuity or velocity continuity is added.
+   Genuine EVERY-point density derivatives and their Gaussian bound
+   remain explicit generic hypotheses, not conclusions about q.
+2. ParameterizedDerivativeMeasurable keeps an arbitrary parameter
+   space with ONLY a measurable structure. A given genuine derivative
+   field is identified pointwise with the continuous Riesz image of
+   the already proved measurable coordinate-quotient gradient field.
+   Exact genuine-gradient equality and toDual_gradient identify the
+   SPECIFIED CLM derivative; no new derivative is selected.
+   Thus joint real-function measurability and actual HasFDerivAt
+   witnesses imply joint derivative measurability. The literal fderiv
+   corollary assumes true everywhere differentiability, not merely
+   values of a totalized derivative. No parameter topology is needed.
+3. CollisionDensityDifference polarizes the two specified physical
+   signed integrands at the SAME position into four terms, each with
+   one actual f-g difference. Both original full-product integrability
+   facts follow from their separate physical certificates BEFORE
+   subtracting the two integrals. Exact Fubini/signed-Q identities and
+   pointwise algebra yield the actual collision-difference integral.
+   A true four-term triangle/nonnegativity bound gives the extended
+   majorant, allowing infinity. No separate mixed-product integrability,
+   desired norm bound, equality of representatives, derivative, time
+   evolution, iteration or uniqueness hypothesis is inserted.
+   Full unnormalized sphere, incoming kernel and actual outgoing
+   velocities remain unchanged.
+
+Exact source freeze:
+
+| Source | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/CollisionSpatialDerivative.lean | 215 | 12532 | 3 | 4 | 2 | 93194b2eee611da31103fdca23570d494376e3d573b5a16fd1110bf1fc6c3e97 |
+| Boltzmann/Estimates/ParameterizedDerivativeMeasurable.lean | 66 | 2769 | 1 | 2 | 0 | 5c3255977df05444611571523918eab46d0f74714f078a5e9b9c405af37c3345 |
+| Boltzmann/Kinetic/CollisionDensityDifference.lean | 157 | 8430 | 1 | 6 | 1 | af00d120ddf052679bd52c8a3434d29bb368f378bd72bfb5c977f391a0a8f9d9 |
+
+Three modules: 438 lines / 23731 bytes / 5 imports / 12 explicit public
+declarations (3 definitions and 9 theorems) / 3 private theorems.
+Both registries append exactly the 12 actual mixed-namespace FQNs once
+in source order, excluding private helpers. One scratch import changes
+on promotion (+9 bytes); two sources are byte-identical to final frozen
+scratches. No mathematical body changes. Root and independent reviewers
+read all complete frozen sources and the invoked analytic context.
+
+Remaining exact frontier:
+The genuine STATIC physical-Q derivative, derivative-field measurability
+and exact TWO-density physical collision comparison are NOW CLOSED as
+stated. These do not construct Picard iterates, give derivative-Cauchy
+or convergence estimates, or identify a new limit with the existing q.
+The same q's every-point spatial differentiability remains open.
+A faithful route must propagate actual derivative witnesses from the
+original everywhere-differentiable initial datum and prove the required
+local/uniform derivative convergence or an equally exact argument.
+The available Mathlib uniform-derivative-limit theorem does not require
+continuous initial derivatives, but its true convergence and derivative
+premises have not been established for such iterates in this project.
+Rademacher cannot supply a derivative at an arbitrary fixed position
+inside differentiation under a collision integral.
+
+C276's SAME-q finite ordinary TOTALIZED-gradient norm, every-time/
+every-velocity spatial-AE actual gradient and full retained representative
+fields remain valid. They are not changed into an everywhere derivative,
+a canonical exceptional-point norm bound, or full classical (A.5).
+General source solution-class equivalence, full physical contexts,
+weighted (5.88), Propositions 3.25, 7.2 and 6.1--6.3, quantitative rates
+and Theorem-1 convergence remain open. The original target beta and
+literal closed unit-ball norm are unchanged; explicit covering remains
+valid iff d<=4. Protected Fable work is preserved. Local checkpoints only.
+
+Verification:
+All three frozen scratch modules and all three promoted production modules
+passed strict compilation at default resource limits with trust zero,
+warnings as errors and autoImplicit false. All-public scratch audits and
+complete independent semantic reviews passed. Fresh stable-index
+scripts/verify.sh passed all ten checks: 9934 build jobs, 1278 modules,
+1279 trust-audited Lean files, 2693 internal import edges, 8674 public
+axiom-audited declarations and 10827 blueprint declarations. Only
+Classical.choice, Quot.sound and propext occurred. English documentation
+passed for 18 files and documentation links passed for 33 files and
+11 local links. The absent Examples target was explicitly skipped, not
+reported as compiled. The separate AFTER-build strict umbrella compile
+passed with an empty log. Final verification-only documentation
+actualization, fresh English/link/whitespace checks and independent
+saved-blob review complete the local checkpoint; no push.
