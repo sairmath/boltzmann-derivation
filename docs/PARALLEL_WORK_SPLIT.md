@@ -1363,3 +1363,28 @@ Exclusive ignored ownership after this freeze:
 C410/C411 remain outside C289 regardless of independent completion.
 Protected Fable sources and current external handoff remain unchanged.
 A later user pause overrides the existing ten-minute heartbeat.
+
+## C290 integration and next exact dependencies
+
+C410/C412/C413 are the fixed three-module freeze: actual normalized
+time-slice initial regularity, same-density finite-classical restriction,
+and precise local original-source/Gaussian-solution spatial-AE comparison.
+C410/C413 have one import substitution each; C412 is byte-identical.
+C411 was a read-only dependency audit, not an extra Lean module.
+
+Exclusive ignored ownership after this freeze:
+- Interval worker: ScratchC414IntervalClassicalTimeShift.lean. Derive
+  genuine time translation of the finite-classical record on the exact
+  shifted carrier from the actual characteristic equation and transport
+  group law; no assumed translation or restart/continuation conclusion.
+- Velocity worker: tmp/codex-c415-classical-representative-frontier.md.
+  Read-only audit of full-horizon genuine derivatives of the existing
+  continuous representative, distinguishing proved uniform bounds and
+  actual local comparison from remaining time-shift/induction seams.
+  Do not change target weights or spend an implicit reserve per step.
+- Root: shared integration/builds/registries/English ledgers/Git.
+- Independent reviewer: bounded full-source and stable-index audits.
+
+C414/C415 remain outside C290 regardless of independent completion.
+Protected Fable sources and current external handoff remain unchanged.
+A later user pause overrides the existing ten-minute heartbeat.
