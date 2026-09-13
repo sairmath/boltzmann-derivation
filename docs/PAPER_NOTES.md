@@ -1114,3 +1114,24 @@ Uniform finite ordinary Bol control, old/new solution identification,
 full-horizon restart and full (A.5) remain separate. C401's weighted-vacuum
 route and C402's same-witness constructor are outside this freeze.
 No Proposition 7.2, Proposition 3.25 or Theorem 1 is claimed.
+
+## C287: an actual local solution with uniform ordinary Bol control
+
+The SAME constructed q now has actual classical and mild records, genuine
+spatial derivatives, and a proved uniform finite ordinary Bol norm.
+Comparison with an actual vacuum solution gives the weighted Volterra
+inequality. Finite positive-scale preliminary sums follow from the
+pointwise Gaussian cap; the final scalar bound is independent of that
+scale and its preliminary bound. Exact scale removal recovers norm (1.15)
+without an extra Gaussian reserve or assumed evolving norm finiteness.
+
+The constructor keeps its full q/D tuple and pre-data horizon. The norm
+consumer adds explicit literal lattice covering and initial ordinary norm
+finiteness, not an extra initial derivative assumption. It does not yet
+identify this solution with a previously admitted solution.
+
+Gradient-cell time measurability needs a new argument: q differentiable
+does not make D continuous. The next exact routes are a true derivative
+Duhamel identity and a closed-ball derivative/secant equality including
+boundary points. Neither is included in this freeze. No full (A.5),
+full-horizon restart or Theorem 1 is claimed.
