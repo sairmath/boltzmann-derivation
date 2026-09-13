@@ -20661,3 +20661,154 @@ skipped, not reported as compiled. The separate AFTER-build strict
 umbrella compile passed with an empty log. Final verification-only
 documentation actualization, fresh English/link/whitespace checks and
 independent saved-blob review complete the local checkpoint; no push.
+
+## CYCLE 281: a genuine same-schedule Gaussian value invariant
+
+Date: 2026-09-12 PDT / 2026-09-13 UTC. Previous verified checkpoint:
+C280 at eac99f814b401a82a4844ef2ab8f11996939f2fc. The same ten-minute
+heartbeat remains ACTIVE; a later stop overrides it. No duplicate task,
+push, usage reset or purchase. The durable goal still reports usageLimited;
+only actual executed work is reported, without a completion percentage.
+
+Locked source: arXiv:2408.07818v3, complete printed pages 5--7 and
+188--189 reread, with page 188 visually checked. PDF SHA-256 remains
+61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed.
+The implementation estimates preserve equation (1.13), the characteristic
+geometry (A.6), and the single decreasing-weight argument after (A.7).
+No paper definition, measure, initial-gradient predicate or target changes.
+
+Five frozen modules, 951 lines / 49659 bytes / 12 imports, add exactly
+13 public theorems and no definitions. Fourteen private helpers are
+excluded from the public registries. Promotion changes only three import
+lines in C372/C374; the other three modules are byte-identical.
+C370/C371 were previously verified in ignored scratch; C372--C374 prove
+the newly completed time bounds and actual value invariant this cycle.
+
+| Production file | Lines | Bytes | Imports | Public | Private | SHA-256 |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Boltzmann/Estimates/GaussianCollisionFrequencyTailBound.lean | 159 | 8054 | 3 | 3 | 2 | 4e8a6fd5c6a17d58545012becf25f7b3033e851f3bf637084946a76f1a00aedf |
+| Boltzmann/Estimates/SeparateGainFrequencyDifference.lean | 178 | 9909 | 1 | 2 | 2 | 726866d728f2c9ee63809b18ab98bfec11deab8b5e95c0d87a439a3ad9e83727 |
+| Boltzmann/Estimates/GaussianCollisionTimeIntegral.lean | 197 | 9763 | 2 | 4 | 3 | 47cafc7abaa476a0ef6c85d813d707aa5869b6bf649f48cae45c312babce5430 |
+| Boltzmann/Estimates/PhysicalFrozenGainLossGaussianValue.lean | 260 | 14100 | 3 | 2 | 4 | 2ae043e8003181845d9a2be09a6ddb2896f37a1afc16fc4aeaebec166e66c7f1 |
+| Boltzmann/Estimates/PhysicalGaussianValueInvariant.lean | 157 | 7833 | 3 | 2 | 3 | e74c3a8198fe0ad32f77a6125d6e1fdc75105b032a93f4465bf3df66b6ecbf78 |
+
+Scratch C372: b0e78abfebbb331e62ced5edf5f58051c5d4de54c340bda6ae0de0aed330d306.
+Scratch C374: 446b24b8b2be4e6527a0bfcbcaf2fe8c830a2324903d550441193b7cdf1a3b6c.
+Other scratch hashes equal their production hashes above.
+
+Public declarations in Boltzmann/Estimates/GaussianCollisionFrequencyTailBound.lean:
+
+- Boltzmann.Kinetic.integral_collisionKernel_mul_gaussian_nonneg
+- Boltzmann.Kinetic.integral_collisionKernel_mul_gaussian_le_linear
+- Boltzmann.Kinetic.mul_timeGaussian_sq_integral_collisionKernel_mul_gaussian_le
+
+Public declarations in Boltzmann/Estimates/SeparateGainFrequencyDifference.lean:
+
+- Boltzmann.Estimates.abs_collisionGain_toReal_sub_le_of_pointwise_gaussian_difference
+- Boltzmann.Estimates.abs_collisionLossFrequency_toReal_sub_le_of_pointwise_gaussian_difference
+
+Public declarations in Boltzmann/Estimates/GaussianCollisionTimeIntegral.lean:
+
+- Boltzmann.Kinetic.intervalIntegrable_gaussian_collisionMoment_time
+- Boltzmann.Kinetic.mul_timeGaussian_integral_collisionKernel_mul_gaussian_le_sqrt
+- Boltzmann.Kinetic.integral_timeGaussian_integral_collisionKernel_mul_gaussian_le_sqrt
+- Boltzmann.Kinetic.integral_mul_timeGaussian_sq_integral_collisionKernel_mul_gaussian_le
+
+Public declarations in Boltzmann/Estimates/PhysicalFrozenGainLossGaussianValue.lean:
+
+- Boltzmann.Kinetic.physicalFrozenGainLossCoefficients_intervalIntegrable_of_pointwise_gaussian
+- Boltzmann.Kinetic.physicalFrozenGainLossStep_weighted_toReal_le_of_gaussian_schedule
+
+Public declarations in Boltzmann/Estimates/PhysicalGaussianValueInvariant.lean:
+
+- Boltzmann.Kinetic.physicalFrozenGainLossStep_weighted_toReal_le_sqrt_of_gaussian_schedule
+- Boltzmann.Kinetic.exists_pos_physicalFrozenGainLossStep_gaussian_value_invariant
+
+Actual proved dependency removal:
+
+- C370 proves linear growth of the literal real collision moment J_b(v),
+  bounded by H*(norm(v)+m), where H is the actual full-sphere Gaussian
+  mass at b/2 and m=1+2/b. Genuine Gaussian product integrability precedes
+  the real/extended mass identity. Retaining the nonnegative duration r
+  gives r*exp(-c*r*norm(v)^2)*J_b(v)^2 <= 2*H^2/c+2*H^2*m^2*r,
+  including r=0 without an inverse-time pole. The fixed b/2 coefficient
+  is not a change to any iterate's weight.
+- C371 bounds the absolute difference of two actual gain values by
+  2*A*Delta*exp(-b*norm(v)^2)*J_b(v), and the absolute difference of
+  two actual frequency values by Delta*J_b(v). Each density's physical finiteness and real
+  product L1 precede subtraction. The gain uses two-product polarization
+  and exact collision energy; no termwise bound is extracted from signed Q.
+- C372 proves genuine time-integrand L1 and all three exact estimates:
+  I(t)=H*(sqrt(t)/sqrt(c)+m*t),
+  F(t)=H*(2*sqrt(t)/sqrt(c)+m*t), and
+  P(t)=H^2*(2*t/c+m^2*t^2).
+  They bound respectively t*exp(-c*t*norm(v)^2)*J_b(v), the time integral
+  of exp(-c*(t-s)*norm(v)^2)*J_b(v), and the time integral of
+  (t-s)*exp(-c*(t-s)*norm(v)^2)*J_b(v)^2. Continuous-integrand L1 is
+  proved independently of the half-singular comparison, which is applied
+  only off the diagonal. All exact coefficients and zero time are retained.
+- C373 derives actual finite collision/frequency certificates and true
+  coefficient and attenuated-gain time L1 from joint measurability and
+  a positive base Gaussian cap. For ONE schedule beta(s)>=b>0 with
+  beta(s)-beta(t)>=c*(t-s), the actual step at the target weight is bounded
+  by A0 + A^2*integral(exp(-c*(t-s)*norm(v)^2)*J_b).
+  Only the partner Gaussian is weakened to b. No schedule measurability,
+  coefficient continuity or desired integrability is assumed.
+- C374 combines the actual raw bound with F(t), proving the explicit
+  weighted value estimate A0+A^2*F(t). From 0<=A0<A, 0<b<beta0 and c>0,
+  it chooses ONE positive T BEFORE every initial datum and input family.
+  The same beta0-c*s stays >=b on the whole interval. Every jointly
+  measurable admitted input with amplitude A maps to a jointly measurable
+  output with the SAME pointwise Gaussian cap and exact initial value.
+  Initial finiteness follows from its cap, and actual output finiteness
+  precedes the real-order inverse. T is uniform over all inputs, not
+  reselected for each step. No desired value-invariance premise is added.
+
+Current exact boundary:
+The Gaussian VALUE invariant is now proved, not merely a proposed
+coefficient calculation. This checkpoint does not yet construct a sequence
+of iterates, a DERIVATIVE invariant, contraction, Cauchy convergence, a
+differentiable limit, ordinary-Bol finiteness or a physical solution.
+A Gaussian cap alone gives no spatial integrability on infinite volume.
+
+The next actual analytic dependencies are characteristic time continuity
+from genuine coefficient L1, the true derivative bound retaining the
+s-to-t tail, and separate physical stability. Proposed derivative and
+same-initial contraction coefficient
+Theta(t)=A0*I(t)+2*A*F(t)+A^2*P(t) is NOT yet a proved output estimate.
+The existing C367 genuine input derivative hypotheses remain unproved for q.
+C375/C376 are independently owned NEXT-cycle ignored prototypes, not
+production declarations or completed assertions in this checkpoint.
+
+The specified original q still has actual mass, density norm, spatial
+continuity, same physical Duhamel/certificate, small-shift control and a
+finite TOTALIZED-gradient ordinary norm in the current admitted framework.
+None of these imply everywhere HasGradientAt. A future limit must have the
+actual mild identity and finite comparison class BEFORE C278 uniqueness
+can identify it with q. A true time-restart bridge remains necessary.
+
+General source solution/gradient equivalence, external-flow existence,
+full physical contexts, weighted (5.88), Propositions 3.25, 7.2 and 6.1--6.3,
+quantitative rates, full classical (A.5) and Theorem-1 convergence remain
+open. Literal unit covering remains explicit and holds iff d<=4.
+No C1 strengthening, new fixed reserve per iterate, source-carrier change
+or signed clipping is used. Protected Fable files and handoff are unchanged.
+Root owns shared integration and local verified checkpoints; no push.
+
+Verification:
+All five frozen scratch modules passed strict compilation at default
+resource limits with trust zero, warnings as errors and autoImplicit
+false. All thirteen public scratch declarations passed their axiom audits,
+and complete independent frozen-source semantic reviews passed. All five
+promoted production modules passed fresh strict compilation with empty
+logs. After correcting a ledger-only description to say absolute
+differences, fresh stable-index scripts/verify.sh passed all ten checks:
+9957 build jobs, 1301 modules, 1302 trust-audited Lean files, 2744 internal
+import edges, 8742 public axiom-audited declarations and 10895 blueprint
+declarations. Only Classical.choice, Quot.sound and propext occurred.
+English documentation passed for 18 files and documentation links passed
+for 51 files and 11 local links. The absent Examples target was explicitly
+skipped, not reported as compiled. The separate AFTER-build strict
+umbrella compile passed with an empty log. Final verification-only
+documentation actualization, fresh English/link/whitespace checks and
+independent saved-blob review complete the local checkpoint; no push.
