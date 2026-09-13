@@ -874,3 +874,30 @@ must keep local gradient-cell mass. Root alone owns production,
 registries, ledgers, shared builds and local Git. Protected Fable work
 is preserved, the existing ten-minute heartbeat remains ACTIVE, and
 any new user pause overrides continuation. No push.
+
+## C275 frozen increment chain and next source-facing assembly
+
+Root integrates six reviewed frozen modules: actual local increment
+Duhamel (C335), genuine time topology/measurability (C336), SAME-q
+reserved ordinary density norm (C337), actual unweighted increment
+Volterra summation (C338), finite increment preliminaries and true
+half-singular time L1 (C339), and the actual initial-increment free
+term (C340). Only resolved scratch imports change on promotion.
+
+The collision worker owns C341 ignored scratch for source-facing
+uniform small-shift propagation: use the SAME-q Gaussian reserve and
+ordinary reserved norm, true preliminary finiteness/L1 and the actual
+Volterra bound before the proved scalar comparison. Desired norm
+finiteness, integrability and evolution are not new source hypotheses.
+Positive horizons may be handled first with target time zero retained;
+the exact zero-horizon branch must be explicit before an all-time claim.
+The interval worker performs a read-only derivative-carrier audit of the
+final gradient step, without changing target definitions or inferring
+everywhere differentiability from Rademacher.
+The independent reviewer audits complete frozen sources and the saved
+production snapshot. No worker writes production, registries, ledgers,
+shared builds or Git; root owns those operations.
+
+C341 and the derivative audit are OUTSIDE C275. Protected Fable work is
+preserved. Work and the existing ten-minute heartbeat remain active
+until a new stop. Local checkpoints only; no push.

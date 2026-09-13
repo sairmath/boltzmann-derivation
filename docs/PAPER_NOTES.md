@@ -818,3 +818,28 @@ These inputs do not yet give evolved increment-norm comparison or the
 actual gradient Bol bound. The ordinary-norm derivative-limit step must
 retain a valid actual-gradient representation bridge; arbitrary limsup
 values at nondifferentiable points cannot silently replace the target.
+
+## C275: actual increment evolution without an inferred finite norm
+
+The ordinary closed-cell increment Duhamel bound is now summed on the
+UNWEIGHTED integer lattice. Each actual increment cell is time lower
+semicontinuous using its genuine shifted characteristic. This proves the
+countable dyadic majorant measurable before Tonelli; no uncountable
+supremum measurability is supplied as a desired scalar hypothesis.
+Exact multiplicity, full sphere and factor 4*C survive the summation.
+
+A useful stronger existing fact is retained explicitly: C270 bounded the
+ORIGINAL reserved-weight spatial-essential density sum BEFORE lowering
+the target to beta. Its exact ordinary/essential bridge therefore gives
+the SAME q a uniform ordinary norm at the actual reserved schedule.
+Higher-weight summability is not inferred from a lower-weight norm and
+a Gaussian cap. Static true increment bounds give finite ordinary norms
+before real conversion, and actual time measurability supplies genuine
+half-singular product L1. The initial LOCAL O(norm(h)) norm is propagated
+through only the true free-transport term.
+
+Uniform small-shift nonlinear propagation is the next assembly, not yet
+a C275 conclusion. Its eventual gradient passage must retain the paper
+carrier and a genuine derivative bridge; spatial-AE gradients, arbitrary
+nondifferentiable limsups and an unjustified upper Fatou step do not
+establish an ordinary gradient norm or everywhere differentiability.

@@ -106,6 +106,7 @@ import Boltzmann.Estimates.LatticeBallsCoverDimension
 import Boltzmann.Estimates.LayerErrorIteration
 import Boltzmann.Estimates.LipschitzBallAverage
 import Boltzmann.Estimates.LipschitzRepresentativeTimeContinuity
+import Boltzmann.Estimates.LocalizedSpatialIncrementDuhamel
 import Boltzmann.Estimates.Main
 import Boltzmann.Estimates.MaxwellianDensity
 import Boltzmann.Estimates.MeasurableSpatialRepresentative
@@ -224,6 +225,9 @@ import Boltzmann.Estimates.SpatialEssentialIncrementVolterra
 import Boltzmann.Estimates.SpatialEssentialTimeLSC
 import Boltzmann.Estimates.SpatialGradientAE
 import Boltzmann.Estimates.SpatialIncrementBolFiniteness
+import Boltzmann.Estimates.SpatialIncrementDuhamelSummation
+import Boltzmann.Estimates.SpatialIncrementNormPreliminary
+import Boltzmann.Estimates.SpatialIncrementNormTimeMeasurable
 import Boltzmann.Estimates.SpatialMassLimit
 import Boltzmann.Estimates.SpatialMassWeight
 import Boltzmann.Estimates.SpatialTranslationDuhamel
@@ -960,6 +964,7 @@ import Boltzmann.Main.FinalLayerBridge
 import Boltzmann.Main.FinalLayerPaperRateThresholdBridge
 import Boltzmann.Main.FinalLayerRateBridge
 import Boltzmann.Main.FinalLayerRateThresholdBridge
+import Boltzmann.Main.InitialIncrementFreeTransport
 import Boltzmann.Main.InitialMaxwellianSpatialDensityBoundary
 import Boltzmann.Main.MeasurableAllVelocityRepresentative
 import Boltzmann.Main.OriginalAllVelocityIncrement
@@ -1025,6 +1030,7 @@ import Boltzmann.Main.Proposition518RepresentationNeutralZeroTimeBridge
 import Boltzmann.Main.ReservedSpatialEssentialVolterra
 import Boltzmann.Main.ReservedWeightFreeTransport
 import Boltzmann.Main.SameRepresentativeReservedGaussian
+import Boltzmann.Main.SameRepresentativeReservedNorm
 import Boltzmann.Main.SpatialDuhamelRepresentative
 import Boltzmann.Main.SpatialEssentialDensityBound
 import Boltzmann.Main.SpatialLipschitzRepresentative
