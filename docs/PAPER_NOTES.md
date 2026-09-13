@@ -1371,3 +1371,45 @@ its literal Q/link bridge; true source well-formedness already says
 linked endpoints start at one. Supported flow composition and the
 weighted source-class/multiplicity identity (5.88) remain separate.
 No Proposition 3.25, 7.2 or Theorem 1 conclusion is asserted.
+
+## C297: Fable integration, source scope and quantitative frontier
+
+The PDF review of printed pages 14, 25--34, 62--64 and 96--98 affected
+integration in two substantive ways. First, preserve the reflexive equality
+case in the original-layer Definition-3.19 connection characterization:
+an occurring atom-free line still has a singleton exact owner. Second, do
+not describe the natural-cap candidate as the literal Proposition 7.2.
+
+Definition 1.6 fixes the permitted dependencies of ordinary C, fixes Gamma(d),
+and requires sufficiently small epsilon after the relevant Cstar choices.
+The submitted candidate instead asks for C uniform even in dimension and
+places Cstar before arbitrary parameter records. Its unchanged proposition
+is now labelled NaturalCapUniformCounting and remains unproved.
+
+Equation (1.32) is a real recurrence. The implemented terminal natural cap
+is floor(abs(log epsilon)); raising that floor need not give the same
+integer thresholds as raising the real scale. The logarithmic proof's
+upper comparisons are valid, but a bound on its natural-cap F class is
+not automatically a bound on every paper F molecule. A complete exact
+carrier/scale bridge or a real-cap generalization is still necessary;
+terminal floor equivalence alone is insufficient.
+
+The production invariance proof retains the full raw incidence, actual
+bond identities, inside-set component quotients, all layer crossings and
+initial-linked particles. Its source has 35 public exports, not the
+32 printed by Fable's old audit. All 35, including three public simp
+helpers, are now covered by the fresh 78-declaration integration audit.
+
+Five proof bodies and their mathematical quantifiers are preserved modulo
+the approved public-symbol/import renames. Corrections are to scope and
+audit coverage, not an unannounced weakening of mathematical statements.
+The external handoff gained Section 4D during integration; that route note
+is not a new code delivery. Keep legacy and corrected F carriers distinct.
+
+For quantitative counting, full molecule information must survive the
+encoding. Counting supplied plane trees alone does not count molecules.
+The extra-bond choice on printed page 63 carries the m^(2R) scale, not
+m^R. Adjacent-layer subset choices require a proved bridge to actual
+matching data; any additional bijection choices must be counted or
+proved redundant under the exact isomorphism relation. Reuse C249 for
+initial-set/forest choices. None of this is yet the full Proposition 7.2.
