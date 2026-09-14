@@ -23221,6 +23221,44 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 317: ambient allocation and input-measurability statement freeze (2026-09-14)
+
+Base: verified C316 at `e50a773`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen sources:
+
+- `Boltzmann/HardSphere/Definition514AmbientAllocationPermutationEquiv.lean`,
+  1,449 lines, 69,651 bytes, SHA256
+  `99eba2587368fbd8d89ce73c2e7d3a9fcfafaf27e4786f86fd394d94d53dccc8`;
+- `Boltzmann/Molecule/Definition73InputMeasurability.lean`, 611 lines,
+  29,572 bytes, SHA256
+  `09c8b1cc664c78cccd3ba3d88048f8ff65a4be32cf880df059fda1030d0c959b`.
+
+The first source freezes a constructive equivalence between the ambient
+root-fixing permutation carrier and the dependent carrier of a literal
+ordered label allocation plus actual realized-component permutations. It
+also freezes the stored identity anchors and exact marked-relabeling block
+law required by
+`Definition514Equation561AmbientAllocatedPermutationCertificate`. It freezes
+no Penrose-term compatibility or equality of orbit sums.
+
+The second source freezes the four distinct all-edge Definition-7.3 inputs,
+their Borel measurability, the full-molecule `E_* x AtomTimes` to
+`E x AtomTimes` measurable equivalence, and transport under an arbitrary
+explicit `[SFinite mu_t]`. It freezes no canonical time measure, `dt_M`,
+`Delta_n`, `I_M` or distributional identity.
+
+Exactly 27 public declarations are frozen and registered once in each public
+registry. Both sources pass strict trust-zero compilation; the exact public
+audit uses only `propext`, `Classical.choice` and `Quot.sound`.
+All ten shared gates pass with 10,161 jobs, 1,506 trust files, 11,142 public
+axiom checks and 13,295 blueprint declarations; the first staged verification
+log has SHA256
+`ca3ae25c80bf6bda1a04fcc7a56f3d2c1a1d495eb57491636c0765da87d7796e`.
+No statement freezes complete equation (5.61),
+Proposition 5.16, Proposition 7.5 or Theorem 1.
+
 ## CYCLE 316: Definition 7.3 input-sign statement freeze (2026-09-14)
 
 Base: verified C315 at `64c70d0`. Locked-paper SHA256:

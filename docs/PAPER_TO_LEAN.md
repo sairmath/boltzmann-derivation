@@ -19461,6 +19461,34 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 317: ambient allocation and input-measurability source map (2026-09-14)
+
+Locked source: Definition 5.14 and equations (5.61)--(5.67), printed pages
+49--53; Definition 7.3, equation (7.8), Remark 7.4 and the opening of
+Proposition 7.5, printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Ambient allocation carrier in (5.61) | `definition514Equation561ConstructedAmbientAllocatedPermutationEquiv` | Actual equivalence built from disjoint exhaustive label blocks, canonical increasing block charts and genuine realized-component line labels; no card-to-equivalence step. |
+| Identity and relabeled blocks | `definition514Equation561ConstructedAmbientAllocatedPermutationEquiv_one`, `definition514Equation561ConstructedAllocation_componentBlock_eq` | Recovers the stored allocation at identity and the literal component block after actual marked relabeling. |
+| C313 certificate | `definition514Equation561ConstructedAmbientAllocatedPermutationCertificate` | Discharges only the ambient carrier certificate; pointwise Penrose product compatibility remains open. |
+| Four equation-(7.8) readings on `E x AtomTimes` | `definition73AllEdgeLiteralMinusRawInput`, `definition73AllEdgeProofPlusRawInput`, `definition73AllEdgeLiteralMinusMagnitudeInput`, `definition73AllEdgeProofPlusMagnitudeInput` | Keeps both spatial signs and raw/magnitude values separate and proves Borel measurability on the strict time domain. |
+| Full `E_*` carrier pullback | `definition73FullAssociatedVariablesAllEdgeMeasurableEquiv` and the four `definition73Full*Input` declarations | Uses literal fullness and a genuine measurable carrier equivalence; fixed ends are not silently erased. |
+| Measure transport | `measurePreserving_definition73FullAssociatedVariablesAllEdgeMeasurableEquiv`, `integrable_comp_definition73FullAssociatedVariablesAllEdgeMeasurableEquiv_iff`, `integral_comp_definition73FullAssociatedVariablesAllEdgeMeasurableEquiv`, `lintegral_comp_definition73FullAssociatedVariablesAllEdgeMeasurableEquiv` | Holds for the same explicitly supplied `[SFinite mu_t]`; it does not define or characterize paper `dt_M`. |
+
+The sources contain 2,060 lines, 99,223 bytes and 27 registered public
+declarations, with SHA256 values
+`99eba2587368fbd8d89ce73c2e7d3a9fcfafaf27e4786f86fd394d94d53dccc8`
+and
+`09c8b1cc664c78cccd3ba3d88048f8ff65a4be32cf880df059fda1030d0c959b`.
+Strict compilation and the exact public audit pass. All ten shared gates pass
+with 10,161 jobs, 1,506 trust files, 11,142 public axiom checks and 13,295
+blueprint declarations; the first staged verification log has SHA256
+`ca3ae25c80bf6bda1a04fcc7a56f3d2c1a1d495eb57491636c0765da87d7796e`.
+No complete (5.61), `dt_M`, `Delta_n`, `I_M`, Proposition 5.16,
+Proposition 7.5 or Theorem 1 is mapped as complete.
+
 ## CYCLE 316: equation (7.8) input-sign source map (2026-09-14)
 
 Locked source: v3 printed pages 64--67, especially Definition 7.3, Remark 7.4
