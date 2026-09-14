@@ -37122,6 +37122,50 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 323: jointly measurable Definition-7.3 radial-time kernel (2026-09-14)
+
+Base: verified C322 at `ce3ea8a`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Definition73RadialTimeKernel.lean` upgrades C322's pointwise singular time
+measure to an actual parameterized measure kernel. The joint
+strict-incoming radius map preserves the relative position/velocity pair and
+replaces real time by its separation radius; it is proved to be a measurable
+embedding. A measurable extension of the inverse-flux event-time Dirac then
+proves joint measurability of the already defined radial-time measure without
+selecting a collision time as additional data.
+
+Every fiber has finite mass, including the zero/no-contact branch. The mass
+may be unbounded near grazing, so the production result proves the exact
+s-finite kernel interface and does not assert a finite or Markov kernel. This
+is the prerequisite needed for genuine kernel composition with C321's vector
+factors.
+
+The production source has 173 lines / 8,151 bytes / SHA256
+`dcb49cdfd5678dd944633cc70d9e69be63c0caf32ae3108b3cdc96b7eb38ca22`.
+All five public declarations are registered in source order in both
+registries. Strict trust-zero compilation is silent. The 10-line, 491-byte
+exact audit source has SHA256
+`0c496c0ee5b15d623e43871fd25a23a6dbede454d357ccacd2daa17937e09c32`;
+its 9-line, 612-byte output has SHA256
+`56d4750084e7998d7ff2abdf559327b67ee47eb593b28de1cf03e205c679d58c`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. Independent
+joint-kernel review is PASS.
+
+Final staged verification passes all ten gates: 10,167 build jobs, 1,512
+trust-scanned Lean files, 1,511 production modules with 3,116 internal edges,
+11,312 public axiom checks and 13,465 blueprint declarations. The 646-line,
+57,322-byte verification log has SHA256
+`6fceb98583cd5ab69c7c04b1eebf86e8da4d21a9ae1bd85c4f15812ec52b1d71`
+and ends with `All local verification checks passed.`
+
+This module does not prove a uniform inverse-flux bound, endpoint/grazing/tie
+null sets, a physical collision indicator, a regular-contact composition,
+atom-port choice independence, global `Delta_n`, equation (7.15), `I_M`,
+Proposition 7.5 or Theorem 1. The pre-existing edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 322: Definition-7.3 radial contact measure and time Jacobian (2026-09-14)
 
 Base: verified C321 at `e75080d`. The locked v3 paper remains SHA256

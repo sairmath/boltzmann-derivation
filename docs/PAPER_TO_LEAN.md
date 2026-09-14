@@ -19461,6 +19461,37 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 323: Definition-7.3 radial-time kernel source map (2026-09-14)
+
+Locked source: the scalar radial Dirac and strict-incoming event-time
+calculation in Definition 7.3(2), equations (7.3)--(7.4), printed page 64,
+and the calculation toward (7.15), printed page 66. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Joint incoming radius coordinates | `measurableEmbedding_definition73JointIncomingRadius` | Proves that retaining `(x,u)` and replacing strict-incoming real time by `norm (x+t*u)` is a measurable embedding, including empty parameter fibers. |
+| Joint radial-time measurability | `measurable_definition73RadialTimeMeasure`, `definition73RadialTimeKernel` | Packages C322's existing singular time measure as a genuine kernel in `(x,u,epsilon)` without choosing a contact time. |
+| Fiber finiteness and s-finiteness | `definition73RadialTimeKernel_mass_ne_top`, `isSFiniteKernel_definition73RadialTimeKernel` | Every fiber is finite, while only s-finiteness is asserted globally because no uniform bound is available near grazing. |
+
+The production source has 173 lines / 8,151 bytes / five registered public
+declarations, SHA256
+`dcb49cdfd5678dd944633cc70d9e69be63c0caf32ae3108b3cdc96b7eb38ca22`.
+Strict trust-zero compilation is silent. The 10-line, 491-byte exact audit
+source has SHA256
+`0c496c0ee5b15d623e43871fd25a23a6dbede454d357ccacd2daa17937e09c32`;
+its 9-line, 612-byte output has SHA256
+`56d4750084e7998d7ff2abdf559327b67ee47eb593b28de1cf03e205c679d58c`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+joint-kernel review is PASS. Final staged verification passes all ten gates:
+10,167 build jobs, 1,512 trust-scanned Lean files, 1,511 production modules
+with 3,116 internal edges, 11,312 public axiom checks and 13,465 blueprint
+declarations. The 646-line, 57,322-byte verification log has SHA256
+`6fceb98583cd5ab69c7c04b1eebf86e8da4d21a9ae1bd85c4f15812ec52b1d71`
+and ends with `All local verification checks passed.` This is not the composed
+local `Delta_n`, a grazing-null theorem, equation (7.15), the global product,
+Proposition 7.5 or Theorem 1.
+
 ## CYCLE 322: Definition-7.3 radial contact source map (2026-09-14)
 
 Locked source: the scalar radial Dirac and incoming flux in Definition
