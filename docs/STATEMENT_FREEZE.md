@@ -23221,6 +23221,46 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 323: Definition-7.3 radial-time kernel statement freeze (2026-09-14)
+
+Base: verified C322 at `ce3ea8a`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73RadialTimeKernel.lean`, 173 lines,
+8,151 bytes, SHA256
+`dcb49cdfd5678dd944633cc70d9e69be63c0caf32ae3108b3cdc96b7eb38ca22`.
+
+The freeze contains the joint measurable embedding that keeps `(x,u)` and
+replaces strict-incoming real time by separation radius. It freezes joint
+measurability of C322's exact singular radial-time measure and packages those
+same fibers as `definition73RadialTimeKernel`, without a collision-time
+choice.
+
+Every fiber is frozen as finite. The kernel-level conclusion is exactly
+s-finiteness; no uniform mass bound, finite-kernel instance or Markov
+normalization is included.
+
+Exactly five public declarations are frozen and registered. Strict trust-zero
+compilation is silent. The 10-line, 491-byte exact audit source has SHA256
+`0c496c0ee5b15d623e43871fd25a23a6dbede454d357ccacd2daa17937e09c32`;
+its 9-line, 612-byte output has SHA256
+`56d4750084e7998d7ff2abdf559327b67ee47eb593b28de1cf03e205c679d58c`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+joint-kernel review is PASS.
+
+Final staged verification passes all ten gates: 10,167 build jobs, 1,512
+trust-scanned Lean files, 1,511 production modules with 3,116 internal edges,
+11,312 public axiom checks and 13,465 blueprint declarations. The 646-line,
+57,322-byte verification log has SHA256
+`6fceb98583cd5ab69c7c04b1eebf86e8da4d21a9ae1bd85c4f15812ec52b1d71`
+and ends with `All local verification checks passed.`
+
+This freeze contains no regular-contact composition, endpoint/grazing/tie
+null-set theorem, physical collision indicator, atom-port presentation,
+branch independence, global `Delta_n`, equation (7.15), `I_M`, Proposition
+7.5 or Theorem 1.
+
 ## CYCLE 322: Definition-7.3 radial contact statement freeze (2026-09-14)
 
 Base: verified C321 at `e75080d`. Locked-paper SHA256:

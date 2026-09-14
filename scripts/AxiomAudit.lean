@@ -11709,3 +11709,8 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.definition73RadialTimeMeasure_eq_invFlux_dirac
 #print axioms Boltzmann.Molecule.definition73RadialTimeMeasure_eq_zero
 #print axioms Boltzmann.Molecule.definition73RadialTimeMeasure_withFlux
+#print axioms Boltzmann.Molecule.measurableEmbedding_definition73JointIncomingRadius
+#print axioms Boltzmann.Molecule.measurable_definition73RadialTimeMeasure
+#print axioms Boltzmann.Molecule.definition73RadialTimeKernel
+#print axioms Boltzmann.Molecule.definition73RadialTimeKernel_mass_ne_top
+#print axioms Boltzmann.Molecule.isSFiniteKernel_definition73RadialTimeKernel

@@ -14325,6 +14325,46 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 323: Definition-7.3 radial-time kernel handoff (2026-09-14)
+
+Start from verified C322 commit `ce3ea8a`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition73RadialTimeKernel` when the C322 singular event-time measure
+must vary measurably with relative incoming position, relative velocity and
+requested radius. Its fibers are definitionally the existing
+`definition73RadialTimeMeasure`; no new selected collision time is hidden in
+the construction.
+
+Install `isSFiniteKernel_definition73RadialTimeKernel` locally before using
+s-finite composition APIs. Do not strengthen it to a uniformly finite or
+Markov claim: individual fibers are finite, but inverse flux has no uniform
+bound near grazing.
+
+The source has 173 lines / 8,151 bytes / five registered declarations,
+SHA256
+`dcb49cdfd5678dd944633cc70d9e69be63c0caf32ae3108b3cdc96b7eb38ca22`.
+Strict trust-zero compilation is silent. The 10-line, 491-byte exact audit
+source has SHA256
+`0c496c0ee5b15d623e43871fd25a23a6dbede454d357ccacd2daa17937e09c32`;
+its 9-line, 612-byte output has SHA256
+`56d4750084e7998d7ff2abdf559327b67ee47eb593b28de1cf03e205c679d58c`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+joint-kernel review passes.
+
+Final staged verification passes all ten gates: 10,167 build jobs, 1,512
+trust-scanned Lean files, 1,511 production modules with 3,116 internal edges,
+11,312 public axiom checks and 13,465 blueprint declarations. The 646-line,
+57,322-byte verification log has SHA256
+`6fceb98583cd5ab69c7c04b1eebf86e8da4d21a9ae1bd85c4f15812ec52b1d71`
+and ends with `All local verification checks passed.`
+
+The next step composes this time kernel with the flux-weighted vector kernel.
+That result must remain a strict-incoming regular-contact local kernel; it is
+not yet full `Delta_n` or (7.15), and its time-times-phase output still needs
+an explicit swap bridge before global phase-times-time use. Preserve and
+exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 322: Definition-7.3 radial contact handoff (2026-09-14)
 
 Start from verified C321 commit `e75080d`; locked-paper SHA256 remains
