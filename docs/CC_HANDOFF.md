@@ -6,10 +6,38 @@ in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
 ## Current operational frontier (2026-09-13)
-Current integration is C298, following verified C297 at 5f23c8a.
-The latest Verification suffix below records actual completed gates.
-Existing ten-minute heartbeat unchanged; later pause overrides.
-The durable goal remains usageLimited; no duplicate automation or reset.
+Current integration is C299. Its production code and semantic-calibration
+checkpoint is `b893ff528e3af0c51f8d080b8e5a53fe697fa020`, following verified C298 at
+`2991cabc5b47d9772e2ffdc7686fb3ba9eff8d14`; the current ledger commit changes
+no Lean source. Proof development is paused at the requested integration node
+while the user-authorized private GitHub synchronization is completed.
+
+C299 accepts exactly the independently reviewed first five commits of
+`claude/section12-ud-reduction`, through `75af9a0`, and no later commit. This
+adds nineteen `Boltzmann/Molecule/Cutting/` modules: source-facing Section 8.1
+foundations, the nondeterministic terminating UP implementation, and the
+conditional Proposition 12.2(1)--(2) layer. The complete source and declaration
+map is `docs/CLAUDE_SECTION12_STATUS.md`. Lemma 8.5 is claimed only for the
+cutting-as-fixed/free halves; its separate O-deletion half is open. Proposition
+10.4(2) remains a named structural input.
+
+The remaining twelve Claude commits through `4860b9a` are deliberately not
+integrated. Their Definition 12.8 model omits the two replacement bonds, their
+constructed Proposition 12.9(8) bound is `6R` rather than the printed `2R`, and
+the Proposition 12.10, 12.15 and 12.17 headlines retain essential conclusions
+as assumptions or use mismatched carriers. Mechanical build and trust success
+does not repair those source-fidelity defects. Generic results from those
+commits may later be ported one module at a time with honest conditional names
+and fresh source review.
+
+The C299 full ten-gate verification passes: 10,045 build jobs, 1,389 umbrella
+modules, 1,390 trust-scanned Lean files, 2,904 internal import edges, 9,225
+public declarations using only `Classical.choice`, `Quot.sound` and `propext`,
+and 11,378 blueprint declarations. English documentation and link checks pass;
+the absent `Boltzmann/Examples.lean` target is explicitly skipped. Scratch
+sources, temporary logs, generated objects and state artifacts remain ignored
+and outside the checkpoint. The unrelated local modification to
+`docs/PARALLEL_WORK_SPLIT.md` is preserved unstaged.
 
 Literal initial T1 now fixes the SAME actual initial-link factor and
 converts the full unshifted line product to ofBoundary Q at explicit

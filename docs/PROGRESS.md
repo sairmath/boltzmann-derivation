@@ -36954,3 +36954,63 @@ Full verification log SHA256:
 Independent staged-11-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 299: reviewed Claude cutting prefix integration (2026-09-13)
+
+Base: verified C298 at
+`2991cabc5b47d9772e2ffdc7686fb3ba9eff8d14`. The user requested that the
+useful completed Claude work be merged, that scratch/test/state artifacts stay
+ignored, and that the resulting formal repository be synchronized to the
+private `sairmath/boltzmann-derivation` repository through the configured
+`github-sairmath` SSH identity.
+
+Three independent audits separated mechanical validity from paper fidelity.
+The Claude branch is a linear seventeen-commit descendant of C298 and its full
+head `4860b9ae812cf648e5bb55ba644fc0e3a9e867eb` builds with trust zero, but it
+is not source-faithful as a whole. The maximal acceptable linear prefix is the
+first five commits, ending at
+`75af9a0046b7bc17469873efcbc8313657c1b5f7`. Main was fast-forwarded to that
+commit and the semantic calibration was committed at
+`b893ff528e3af0c51f8d080b8e5a53fe697fa020`, tree
+`fbd3fae1391a106e86e6326394215c9df59f778c`.
+
+The accepted prefix adds nineteen production modules under
+`Boltzmann/Molecule/Cutting/`, 5,320 Lean lines in total, plus umbrella imports
+and exactly 284 appended entries in each public-declaration registry. It covers
+Definition 8.1(2), Definition 8.2, the ambient interpretation of Definition
+8.4, ordered maximal ov-segments, the survivor/port-decoration implementation
+of Definition 8.3, the two cutting halves of Lemma 8.5, Definition 8.11, a
+nondeterministic terminating UP relation for Definition 12.1, and Proposition
+12.2(1)--(2) under their explicit structural inputs. The exact
+source/declaration map and remaining conditions are in
+`docs/CLAUDE_SECTION12_STATUS.md`. The manifest digest obtained by hashing the
+sorted nineteen module checksums together with that status file is
+`87b4b44bc1f01f7215c07b87c0ca36560605eb2a2842cee306701e4a2d953efb`.
+
+The calibration removes one trailing-whitespace defect and corrects the status
+ledger: `CutRegular.lean` proves preservation under cutting as fixed and as
+free, not the distinct O-deletion half of printed Lemma 8.5. It also records
+that no declaration from the later twelve commits is in production. Those
+commits are rejected as an aggregate because Definition 12.8 deletes an O-atom
+without constructing the two replacement bonds, the available Proposition
+12.9(8) construction yields `6R` instead of `2R`, Proposition 12.10 omits the
+`#{33A}` clause, and the core geometric content of Propositions 12.15 and 12.17
+remains assumed or carrier-misaligned. Generic conditional infrastructure may
+be ported later only after independent per-module review and honest renaming;
+no numbered paper result is inferred from the rejected branch tail.
+
+Strict compilation of the touched Lean source passes with trust zero, warnings
+as errors and autoImplicit false. The complete ten-gate verification passes
+with 10,045 build jobs, 1,389 umbrella modules, 1,390 trust-scanned Lean files,
+2,904 internal import edges, 9,225 public axiom-audited declarations and 11,378
+blueprint declarations. The only permitted axioms observed are
+`Classical.choice`, `Quot.sound` and `propext`. English-documentation checks
+pass for nineteen files and documentation links pass for 379 files with eleven
+local links. The absent `Boltzmann/Examples.lean` target is explicitly skipped.
+The verification ends with `All local verification checks passed.`
+
+All ignored `Scratch*.lean`, `tmp/`, `.lake/`, generated objects, logs and other
+test/state artifacts remain outside Git. The pre-existing local edit to
+`docs/PARALLEL_WORK_SPLIT.md` is preserved unstaged and is not part of C299.
+The authorized remote synchronization is a transport of this verified Git
+state and does not broaden the mathematical claims above.
