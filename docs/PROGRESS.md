@@ -37122,6 +37122,62 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 317: constructive ambient allocation and measurable Definition 7.3 inputs (2026-09-14)
+
+Base: verified C316 at `e50a773`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+This cycle removes two independent representation gaps without changing any
+paper carrier or sign convention.
+
+`Definition514AmbientAllocationPermutationEquiv.lean` constructs the ambient
+root-fixing permutation/allocation-and-component-permutation equivalence
+required by the C313 equation-(5.61) interface. Every allocation is treated as
+an actual disjoint exhaustive partition of the ambient nonroot label subtype.
+The inverse uses the unique increasing equivalence between finite Nat blocks
+and the genuine realized-component line labeling. Identity maps to the stored
+allocation and identity component permutations, and every selected block is
+proved equal to the block of the actual marked relabeling. No factorial or
+cardinality equality is converted into an equivalence.
+
+`Definition73InputMeasurability.lean` proves Borel measurability for all four
+separate Definition-7.3 input readings: printed-minus/proof-compatible-plus
+and raw/magnitude. For a full molecule it pulls these functions from the
+literal all-edge carrier back to the actual `E_*` carrier through the genuine
+measurable equivalence. Generic measure-preserving, integrability and integral
+transport use an explicit arbitrary measure `mu_t` on the exact atom-time
+carrier on both sides. No default volume on `Atom -> NNReal` is used, and
+`mu_t` is not identified with the paper's `dt_M`.
+
+The two production sources contain 2,060 lines and 99,223 bytes. Their SHA256
+values are respectively
+`99eba2587368fbd8d89ce73c2e7d3a9fcfafaf27e4786f86fd394d94d53dccc8`
+and
+`09c8b1cc664c78cccd3ba3d88048f8ff65a4be32cf880df059fda1030d0c959b`.
+Exactly 27 public declarations are registered once in both registries.
+Both production files pass strict trust-zero compilation with warnings as
+errors and autoImplicit false. The exact 27-declaration audit uses only
+`propext`, `Classical.choice` and `Quot.sound`; its 87-line log has SHA256
+`808d83553e5e9742e97ad45c991d5e5142c4b8808fcd711844749163b8feee1f`.
+
+The attempted terminal source-deletion coherence C637 is not promoted. Its
+post-hoc dependent-rewrite and HEq routes both fail because the separately
+defined recursive result and target isomorphism elaborate with incompatible
+indexed `Eq.ndrec` motives. The next conservative route is one recursive
+bundle that constructs the deletion result, target isomorphism and pointwise
+edge/line laws in lockstep. C315's two-stage primitive factorizations remain
+valid and usable independently.
+
+This cycle does not prove pointwise Penrose product compatibility, complete
+equation (5.61), `dt_M`, any associated distribution `Delta_n`, `I_M`,
+Proposition 5.16, Proposition 7.5 or Theorem 1. All ten shared gates pass:
+10,161 build jobs, 1,505 production modules, 1,506 trust-scanned Lean files,
+3,109 internal import edges, 11,142 public axiom checks and 13,295 blueprint
+declarations. The first staged 646-line verification log ends with
+`All local verification checks passed.` and has SHA256
+`ca3ae25c80bf6bda1a04fcc7a56f3d2c1a1d495eb57491636c0765da87d7796e`. The
+pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains preserved and
+unstaged. No push is authorized.
+
 ## CYCLE 316: Definition 7.3 input-sign isolation (2026-09-14)
 
 Base: verified C315 at `64c70d0`. The locked v3 paper remains SHA256

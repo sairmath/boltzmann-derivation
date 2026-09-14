@@ -14325,6 +14325,47 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 317: ambient allocation and Definition 7.3 measurability handoff (2026-09-14)
+
+Start from verified C316 commit `e50a773`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Consume
+`definition514Equation561ConstructedAmbientAllocatedPermutationCertificate`
+whenever the C313 ambient-orbit theorem asks for its carrier certificate. It
+is constructed from the actual permutation-robust reconstruction, not from a
+cardinality equality. The pointwise
+`Definition514Equation561ReconstructedAmbientPenroseCompatibility` remains a
+separate semantic obligation; do not infer it from this carrier result or
+from equality of orbit sums.
+
+For Definition 7.3 consume the four `definition73Full*Input` functions and
+their measurability theorems on the actual `E_* x AtomTimes` carrier. Raw and
+magnitude values and the two spatial signs remain distinct. The generic
+measure-level transport accepts the same explicit `[SFinite mu_t]` on both
+sides; it supplies no canonical `dt_M`. Do not call the totalized generic
+integral `I_M`: the product of associated distributions is not defined here.
+
+The production sources have hashes
+`99eba2587368fbd8d89ce73c2e7d3a9fcfafaf27e4786f86fd394d94d53dccc8`
+and
+`09c8b1cc664c78cccd3ba3d88048f8ff65a4be32cf880df059fda1030d0c959b`;
+their 27 public declarations pass strict compilation and an exact audit using
+only `propext`, `Classical.choice` and `Quot.sound`. All ten shared gates
+pass: 10,161 jobs, 1,506 trust files, 3,109 import edges, 11,142 axiom checks
+and 13,295 blueprint declarations. The first staged verification log has
+SHA256
+`ca3ae25c80bf6bda1a04fcc7a56f3d2c1a1d495eb57491636c0765da87d7796e`.
+
+C637 remains ignored after two nonconvergent cast-normalization designs. Its
+exact obstruction is the independently elaborated dependent result/target-iso
+transport in `disjointUnionToCMolecule`. A future attempt must build a single
+recursive certified bundle containing the result, target iso and source-map
+laws together. The existing left/right `.summandStage` and `.ambientStage`
+factorizations remain usable without this missing direct coherence.
+
+Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 316: Definition 7.3 input-sign handoff (2026-09-14)
 
 Start from verified C315 commit `64c70d0`. Production adds
