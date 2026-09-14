@@ -19461,6 +19461,35 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 315: terminal summand primitive structure source map (2026-09-14)
+
+Locked source: Definition 5.7(2b), especially the disconnected decomposition
+underlying equation (5.14), printed page 41 of the v3 paper. Implementation
+base: verified C314 at `b593a7f`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Strict order in a disjoint union | `definition57DisjointUnion_precedes_inl_iff`, `definition57DisjointUnion_precedes_inr_iff` | Preserves and reflects the actual transitive parent relation in each summand; no cross-summand path is introduced. |
+| Complete primitive cluster interface | `Definition57DeletedClusterPrimitiveStructureEquiv` and its four nested certificates | Retains seven selected-cluster carriers and raw maps, all primitive incidence, layer/lifespan/end, link/order/root laws. |
+| Ambient adapter | `Definition57DeletedClusterPrimitiveStructureEquiv.ofCarrierIso` | Constructs every nested law from an actual deleted-cluster carrier isomorphism. |
+| Literal summand realization | `definition57TerminalDisjointUnionClusterPrimitiveStructureEquiv_inl`, `definition57TerminalDisjointUnionClusterPrimitiveStructureEquiv_inr` | Uses the genuine left/right coproduct injections and exact selected deleted clusters. |
+| Recursive target factorization | `definition57LeftTerminalClusterToRecursiveTargetPrimitiveStructureFactorization`, `definition57RightTerminalClusterToRecursiveTargetPrimitiveStructureFactorization` | Stores the exact summand stage and ambient target-isomorphism stage separately. |
+| Remaining direct coherence | `Definition57LeftTerminalSummandSourceDeletionCoherence`, `Definition57RightTerminalSummandSourceDeletionCoherence` | Explicit unproved boundary: target cluster equality and selected-cluster edge/line naturality. |
+
+The five sources contain 1,031 lines, 49,785 bytes and 77 registered public
+declarations. Their ordered SHA256 list is `52053addeb32c9457b8554a527b092b1386f6e28f27fcb750e5ebe3d39370622`,
+`a64cdd31c47e7a9db3ac56498e57604c129da11fb38ee270f1b3d9defe537f04`,
+`f4364fea747eba470d7b69a4127f7f538422d276783a406c55f36feb4dae6157`,
+`39e5530fe268927f7c6e356176fcb2acd4460553b3b62d20d2750dbf61a4d13f`
+and `21033dc905e035dd5e9379d721f46a39db6f3a699ad02bc16c15ae5e66cb1b0f`.
+All shared gates pass with 10,158 jobs, 1,503 trust files,
+11,072 axiom-audited declarations and 13,225
+blueprint declarations; final log SHA256
+`1279e7e73f9dc851c242f1eac3cb5d5149be8c16a7dedf3b7f5bf444805d37d8`.
+
+No direct composite, operator equality (5.14), exact-`F` closure, Proposition
+5.16 or Theorem 1 is mapped as complete.
+
 ## CYCLE 314: Definition 7.3 carrier and normalization source map (2026-09-14)
 
 Locked source: Definition 7.3, Remark 7.4 and proof part 1 of Proposition 7.5,

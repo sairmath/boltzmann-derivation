@@ -23221,6 +23221,41 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 315: terminal summand primitive structure statement freeze (2026-09-14)
+
+Base: verified C314 at `b593a7f`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen sources are the five production modules
+`Boltzmann/HardSphere/Definition57TerminalPrecedes.lean` through
+`Boltzmann/HardSphere/Definition57TerminalTargetStructureFactorization.lean`.
+They contain 1,031 lines and 49,785 bytes. Their dependency-ordered SHA256
+values are:
+
+- `52053addeb32c9457b8554a527b092b1386f6e28f27fcb750e5ebe3d39370622`;
+- `a64cdd31c47e7a9db3ac56498e57604c129da11fb38ee270f1b3d9defe537f04`;
+- `f4364fea747eba470d7b69a4127f7f538422d276783a406c55f36feb4dae6157`;
+- `39e5530fe268927f7c6e356176fcb2acd4460553b3b62d20d2750dbf61a4d13f`;
+- `21033dc905e035dd5e9379d721f46a39db6f3a699ad02bc16c15ae5e66cb1b0f`.
+
+The freeze retains literal left/right disjoint-union injections, exact
+selected deleted-cluster carriers, all primitive raw maps and laws, an
+ambient-isomorphism adapter and the actual two-stage recursive-target
+factorization. The former monolithic dependent record is frozen as four
+smaller certificates with identical fields and quantifier domains.
+
+Exactly 77 public declarations are frozen and registered once in each public
+registry. Production strict compilation and the exact 77-name audit pass
+using only `Classical.choice`, `Quot.sound` and `propext`. All ten shared
+gates pass: 10,158 jobs, 1,503 trust-scanned files,
+11,072 public axiom checks and 13,225 blueprint
+declarations. Final log SHA256:
+`1279e7e73f9dc851c242f1eac3cb5d5149be8c16a7dedf3b7f5bf444805d37d8`.
+
+No statement freezes a direct composite primitive equivalence, either
+three-field source-deletion coherence proposition, equation (5.14), exact-`F`
+closure, Proposition 5.16 or Theorem 1.
+
 ## CYCLE 314: Definition 7.3 domain-normalization statement freeze (2026-09-14)
 
 Base: verified C313 at `964b8ad`. Locked-paper SHA256:
