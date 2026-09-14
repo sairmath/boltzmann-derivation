@@ -23221,6 +23221,45 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 321: Definition-7.3 local vector-Dirac statement freeze (2026-09-14)
+
+Base: verified C320 at `0882f2e`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73LocalVectorDelta.lean`, 317 lines,
+15,410 bytes, SHA256
+`14bacfb460f3f11fbf26ff358f24810123ec08a19ac3f20873b5db1e572aa4c3`.
+
+The freeze contains the literal real-time contact normal and the two chosen
+serial outgoing phases for both atom kinds. The C and O constraint iff
+theorems preserve every sign in (7.3)--(7.4). The unit-normal conclusion
+requires positive diameter and actual contact.
+
+Both vector-residual coordinate changes are frozen as Lebesgue
+measure-preserving. The deterministic vector kernel is exactly the product
+of four coordinate Dirac measures, has mass one and evaluates nonnegative
+test functions at the serial output. The separately named incoming flux is
+the printed negative part, and the flux-weighted kernel has exactly that
+finite mass.
+
+Exactly 18 public declarations are frozen and registered. Strict trust-zero
+compilation is silent. The 22-line, 979-byte exact audit source has SHA256
+`eb44bc5f34720ffb1d1efcd46ba7efe305b9b8d7b6448d4978f76557a0fa5930`;
+its 26-line, 2,094-byte output has SHA256
+`006dae36f1a53a88b00bfc38bde4c8ad1bbb9a6909d162fb0cf88ca56f90a4a3`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+paper/sign/normalization review is PASS. Final staged verification passes all
+ten gates: 10,165 build jobs, 1,510 trust-scanned Lean files, 1,509 production
+modules with 3,114 internal edges, 11,289 public axiom checks and 13,442
+blueprint declarations. The 646-line, 57,320-byte verification log has SHA256
+`9ca2126bc99b2a278a8a221fa63bbc583efd829f4d172bed282838dc6ffb460b`
+and ends with `All local verification checks passed.`
+
+This freeze contains no radial contact Dirac, time change, atom-port
+presentation, branch-choice independence, shared-bond product, global
+`Delta_n`, `I_M`, equation (7.15), Proposition 7.5 or Theorem 1.
+
 ## CYCLE 320: Definition-7.3 full-real time carrier statement freeze (2026-09-14)
 
 Base: verified C319 at `f42a76b`. Locked-paper SHA256:

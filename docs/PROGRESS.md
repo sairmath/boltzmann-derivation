@@ -37122,6 +37122,54 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 321: Definition-7.3 local vector-Dirac factors (2026-09-14)
+
+Base: verified C320 at `0882f2e`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3(2), equations (7.3)--(7.4) on printed page 64, was checked
+directly against the rendered locked source.
+
+`Definition73LocalVectorDelta.lean` isolates the four vector-Dirac factors at
+one atom on the literal real event-time carrier. The contact normal is the
+printed `epsilon⁻¹ (x₁-x₂+t(v₁-v₂))`. The C branch constructs the two
+hard-sphere post-collisional virtual phases; the O branch preserves both
+chosen serial phases. Exact iff theorems show that these outputs solve the
+four printed vector residual equations, without importing the radial contact
+condition.
+
+Both the C residual map and the O residual map are proved to preserve the
+full outgoing phase-pair Lebesgue measure. The resulting deterministic
+`definition73VectorDiracKernel` is identified with the product of the four
+coordinate Dirac measures, has mass one, and has an exact nonnegative
+test-function evaluation. `definition73IncomingFlux` retains the printed
+negative part, and `definition73FluxVectorKernel` weights the vector kernel
+without silently changing its sign or normalization.
+
+The production source has 317 lines / 15,410 bytes / SHA256
+`14bacfb460f3f11fbf26ff358f24810123ec08a19ac3f20873b5db1e572aa4c3`.
+All 18 public declarations are registered in source order in both registries.
+Strict trust-zero compilation is silent. The 22-line, 979-byte exact audit
+source has SHA256
+`eb44bc5f34720ffb1d1efcd46ba7efe305b9b8d7b6448d4978f76557a0fa5930`;
+its 26-line, 2,094-byte output has SHA256
+`006dae36f1a53a88b00bfc38bde4c8ad1bbb9a6909d162fb0cf88ca56f90a4a3`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. Independent
+paper/sign/normalization review is PASS.
+
+Final staged verification passes all ten gates: 10,165 build jobs, 1,510
+trust-scanned Lean files, 1,509 production modules with 3,114 internal edges,
+11,289 public axiom checks and 13,442 blueprint declarations. The 646-line,
+57,320-byte verification log has SHA256
+`9ca2126bc99b2a278a8a221fa63bbc583efd829f4d172bed282838dc6ffb460b`
+and ends with `All local verification checks passed.`
+
+This is only the vector part of one chosen serial presentation. It contains
+no scalar radial contact Dirac, time change of variables, atom-port choice or
+choice-independence theorem, shared-bond gluing, product over atoms, global
+`Delta_n`, `I_M`, equation (7.15), Proposition 7.5 or Theorem 1. The
+pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains preserved and
+unstaged. No push is authorized.
+
 ## CYCLE 320: faithful full-real Definition-7.3 time carrier (2026-09-14)
 
 Base: verified C319 at `f42a76b`. The locked v3 paper remains SHA256
