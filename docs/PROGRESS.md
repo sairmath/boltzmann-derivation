@@ -37122,6 +37122,63 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 327: local simultaneous branch-swap covariance (2026-09-14)
+
+Base: verified C326 at `09c2d5a`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3(2), equations (7.3)--(7.4) on printed page 64, was checked
+under simultaneous exchange of its two matched serial branches.
+
+`Definition73LocalSwapCovariance.lean` separates three typed measurable
+involutions: the input `(time,incoming phase pair)` branch swap, the serial
+output `(time,outgoing phase pair)` branch swap, and the paper-facing
+`(outgoing phase pair,time)` branch swap. Each preserves the event time and
+only exchanges the two phase branches. The last commuting-square theorem
+proves that simultaneous branch relabeling commutes with C325's independent
+time/phase carrier reorder.
+
+Pointwise collision geometry is exact. Swapping both incoming branches
+negates the relative position, relative velocity and oriented contact normal;
+the collision coefficient and its printed negative-part flux remain
+unchanged. The C-atom collision outputs and the O-atom unchanged outputs both
+exchange their two slots. These identities lift to the vector-Dirac and
+flux-vector kernels by explicit pushforward.
+
+The strict incoming time set, radial flux, radial-time measure and radial-time
+kernel are invariant under simultaneous negation of both relative vectors.
+Consequently the assembled regular-contact fiber in `time × phase` order is
+pushed forward by the output branch swap, and the C325 phase-before-time fiber
+is pushed forward by the corresponding phase-only swap. Both the strict
+contact and totalized no-contact cases are retained; no selected collision
+time or density replacement is introduced.
+
+The production source has 342 lines / 16,351 bytes / SHA256
+`dae9c161093f0733c8170a137f576a1657cd1a4d6a75913e2a680441373e59f8`.
+All 20 public declarations are registered in source order in both registries.
+Strict production compilation is silent. The 29-line, 1,263-byte exact audit
+source has SHA256
+`976f9960a9190fe3523bec8ea705fb53df2ece8f39e141970d7e69b2933ac381`;
+its 36-line, 2,424-byte output has SHA256
+`17f8bca73d14e887e0a527387728bdf7b0816bce11c48f5d28b010f047386a14`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. Independent
+paper-semantic and API/dependency reviews are both PASS. The 14-module
+transitive Boltzmann import closure contains no `Molecule.Cutting.*`.
+
+Final staged verification passes all ten gates: 10,171 build jobs, 1,516
+trust-scanned Lean files, 1,515 production modules with 3,120 internal edges,
+11,386 public axiom checks and 13,539 blueprint declarations. The 646-line,
+57,326-byte verification log has SHA256
+`db7aa1cad3b6ecc11a575c6640f15a089f77cd43d0d7cb8b007050c51852e948`
+and ends with `All local verification checks passed.`
+
+This is covariance for one already ordered local phase pair. It does not yet
+compose with C326 to prove presentation-independent extraction on actual
+ports, and it supplies no global atom choice, fixed-parameter insertion,
+shared-bond composition, atom-wise product, physical exceptional-set result,
+complete `Delta_n`, equation (7.15), `I_M`, Proposition 7.5 or Theorem 1. The
+pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains preserved and
+unstaged. No push is authorized.
+
 ## CYCLE 326: literal atom-branch coordinates for Definition 7.3 (2026-09-14)
 
 Base: verified C325 at `bcb7003`. The locked v3 paper remains SHA256

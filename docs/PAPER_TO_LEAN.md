@@ -19461,6 +19461,42 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 327: Definition-7.3 simultaneous branch-swap source map (2026-09-14)
+
+Locked source: the C- and O-atom local distributions in Definition 7.3(2),
+equations (7.3)--(7.4), printed page 64. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Typed simultaneous branch swaps | `definition73LocalIncomingBranchSwap`, `definition73LocalTimePhaseBranchSwap`, `definition73LocalPhaseTimeBranchSwap` and their application laws | Each keeps real event time fixed and exchanges only the two phase branches in its stated carrier order. None is a bottom--top reversal. |
+| Collision geometry | `definition73ContactNormal_branchSwap`, `definition73CollisionCoefficient_branchSwap`, `definition73IncomingFlux_branchSwap`, `definition73SerialOutput_branchSwap` | The oriented normal changes sign, while simultaneous velocity reversal preserves the coefficient and negative flux; C/O outputs exchange slots exactly. |
+| Vector factors | `definition73VectorDiracKernel_branchSwap`, `definition73FluxVectorKernel_branchSwap` | Expresses covariance as the literal outgoing-pair pushforward of the existing Dirac and flux-weighted kernels. |
+| Radial-time factor | `definition73IncomingTimes_neg_neg`, `definition73RadialFlux_neg_neg`, `definition73RadialTimeMeasure_neg_neg`, `definition73RadialTimeKernel_branchSwap`, `definition73StrictIncomingContact_branchSwap_iff` | Preserves the genuine strict-contact set and singular radial-time fibers under simultaneous negation; no selected-time density formula is substituted. |
+| Assembled local fibers | `definition73RegularContactKernel_branchSwap`, `definition73PhaseTimeRegularContactKernel_branchSwap` | Gives the correct output-branch pushforward in both `time × phase` and `phase × time` order, retaining strict-contact and zero branches. |
+| Representation square | `definition73LocalBranchSwap_timePhase_commutes` | Separates within-phase branch exchange from the independent time/phase carrier reorder and proves the two maps commute pointwise. |
+
+The production source has 342 lines / 16,351 bytes / 20 registered public
+declarations, SHA256
+`dae9c161093f0733c8170a137f576a1657cd1a4d6a75913e2a680441373e59f8`.
+Strict production compilation is silent. The 29-line, 1,263-byte exact audit
+source has SHA256
+`976f9960a9190fe3523bec8ea705fb53df2ece8f39e141970d7e69b2933ac381`;
+its 36-line, 2,424-byte output has SHA256
+`17f8bca73d14e887e0a527387728bdf7b0816bce11c48f5d28b010f047386a14`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Two independent
+reviews are PASS; the 14-module transitive project import closure contains no
+`Molecule.Cutting.*`. Final staged verification passes all ten gates: 10,171
+build jobs, 1,516 trust-scanned Lean files, 1,515 production modules with
+3,120 internal edges, 11,386 public axiom checks and 13,539 blueprint
+declarations. The 646-line, 57,326-byte verification log has SHA256
+`db7aa1cad3b6ecc11a575c6640f15a089f77cd43d0d7cb8b007050c51852e948`
+and ends with `All local verification checks passed.`
+
+This map is not yet C326 presentation independence, an atom-indexed global
+swap, fixed-end-compatible phase insertion, shared-bond gluing, a complete
+`Delta_n`, equation (7.15), Proposition 7.5 or Theorem 1.
+
 ## CYCLE 326: Definition-7.3 atom-branch coordinate source map (2026-09-14)
 
 Locked source: Definition 7.3(2), especially the choice of bottom edges
