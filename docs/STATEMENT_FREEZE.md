@@ -23221,6 +23221,44 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 350: windowed-scheduled-state-support statement freeze (2026-09-14)
+
+Base: verified C349 at `df25412`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition75WindowedScheduledStateSupport.lean`, 424 lines,
+20,564 bytes, SHA256
+`76ee64de4d548df9503b84674de491df36b510cd0ce4b61751db282170e48fd9`.
+
+The freeze contains current-atom, old-prefix and successor one-step support;
+complement-zero and mass-equals-total laws for every scheduled prefix; the
+measurable maximal all-atom closed-window set with schedule-index and actual-
+atom membership formulas; its maximal-prefix equality; and full-kernel
+complement-zero and mass-equals-total laws. Empty molecules and arbitrary
+initial states are included.
+
+No total mass is frozen equal to one. The lower endpoint and molecule carrier
+remain fixed. No physical event selector, dynamic endpoint, deletion,
+reindexing, schedule independence, full (7.15), Proposition 7.5 or Theorem 1
+is frozen.
+
+Exactly 12 public declarations are frozen and registered once in source
+order. Worker and root strict trust-zero compilation, named build, exact
+audit and independent semantic review pass. The audit source has 14 lines /
+1,437 bytes / SHA256
+`e063d30cbb74de682788272d2f20ab4dcb9d6fa1ad664963d53b946ae31abb74`;
+its 36-line, 1,956-byte output has SHA256
+`d8e09a7e922b76bd5906d4e1d843a755f84960046a14a91e0d6fa1c87c597f22`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Final staged
+ten-gate verification passes with 10,194 build jobs, 1,539 trust-scanned Lean
+files, 1,538 production modules, 3,156 internal import edges, 11,903 public
+axiom-audited declarations and 14,056 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,330-byte log has SHA256
+`6964554049b9f40bbc4b2c7fa8729231fe6e41cc18fbbf191a3ce8fae0a41c5a`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 349: windowed-prefix-state-invariant statement freeze (2026-09-14)
 
 Base: verified C348 at `bc72aa1`. Locked-paper SHA256:

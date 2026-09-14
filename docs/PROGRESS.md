@@ -37122,6 +37122,60 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 350: exact closed-window support of the full scheduled state kernel (2026-09-14)
+
+Base: verified C349 at `df25412`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3, equations (7.13)--(7.15), Remark 7.4(3) and Proposition 7.5
+proof parts 2--3, printed pages 64--67, remain the source boundary.
+
+`Definition75WindowedScheduledStateSupport.lean` proves the measure-level
+support statement prepared by C348--C349. A scheduled one-atom transition is
+concentrated on the current atom's stored-time window. If its input satisfies
+the old prefix invariant, a separate pullback proof shows concentration on
+that old invariant as well; the exact successor intersection then combines
+the two complement-zero results.
+
+`Fin.induction` propagates this fact through every C347 prefix. The induction
+uses C347's exact bind fiber and turns the preceding prefix's complement-zero
+identity into an almost-everywhere old-prefix hypothesis before applying the
+one-step result. Hence every prefix fiber is concentrated on its C349 set and
+its mass on that set equals its own `univ` mass.
+
+The maximal set is defined as the intersection over every schedule index and
+is proved equivalent, through `schedule.indexOf`, to the statement that every
+actual atom's stored time lies in that atom's literal closed induction window.
+It equals the maximal prefix set. The full fixed-parameter scheduled kernel is
+therefore concentrated on this exact all-atom set, including for an empty
+molecule and without any initial-state support premise.
+
+The total mass can still be below one or infinite; no normalization follows.
+The same `tMin` and original molecule carrier remain fixed across the schedule.
+There is no physical event selector, dynamic lower endpoint, deletion or
+reindexing, schedule independence, full equation (7.15), Proposition 7.5 or
+Theorem 1 claim.
+
+The frozen production source has 424 lines / 20,564 bytes / SHA256
+`76ee64de4d548df9503b84674de491df36b510cd0ce4b61751db282170e48fd9`.
+All 12 public declarations are registered once in source order. Worker and
+root strict trust-zero compilation are silent, the named build succeeds with
+8,735 jobs, and independent semantic review is CLOSED PASS. The 14-line,
+1,437-byte audit source has SHA256
+`e063d30cbb74de682788272d2f20ab4dcb9d6fa1ad664963d53b946ae31abb74`;
+its 36-line, 1,956-byte output has SHA256
+`d8e09a7e922b76bd5906d4e1d843a755f84960046a14a91e0d6fa1c87c597f22`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes with 10,194 build jobs, 1,539 trust-scanned
+Lean files, 1,538 production modules, 3,156 internal import edges, 11,903
+public axiom-audited declarations and 14,056 blueprint declarations. English
+checks pass for nineteen documentation files and link checks for 379 files
+with eleven local links. The 646-line, 57,330-byte log has SHA256
+`6964554049b9f40bbc4b2c7fa8729231fe6e41cc18fbbf191a3ce8fae0a41c5a`
+and ends with `All local verification checks passed.` The unrelated edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 349: exact stored-time invariant for schedule prefixes (2026-09-14)
 
 Base: verified C348 at `bc72aa1`. The locked v3 paper remains SHA256
