@@ -19461,6 +19461,36 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 308: independent marked-component source map (2026-09-14)
+
+Locked source: Definition 5.14 and the fourth part of Proposition 5.16's
+proof, including equations (5.61) and (5.64)--(5.69), on printed pages 49--54
+of the v3 paper. The implementation base is verified C307 at
+`f8bbcb96ee45de62d47da3738abbd7ad7da94f43`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Independent component-class choices in (5.61) | `Definition514Equation561IndependentClassChoice`, `Definition514Equation561IndependentRHS`, `Definition514Equation561NormalizedIndependentRHS` | Retained roots/class and discarded-root `T` classes are chosen independently. Component order, exact count vector and literal recursive allocation are stored. The normalized nonroot carrier is the canonical interval after `Q`; no forward-image coherence is imposed. |
+| Actual realization of every independent RHS | `Definition514Equation561IndependentRHSRealization`, `definition514Equation561IndependentRHSRealizationOf`, `definition514Equation561IndependentRHSRealization_nonempty` | Quotient representatives are chosen unconditionally, with genuine equivalences from each component's actual nonroot-label subtype to its assigned block. This is not yet their disjoint-union assembly into one ambient exact-F representative. |
+| Arbitrary-root retained normalization | `Definition514Equation561AnyRootRetainedClassNormalizationBridge`, `definition514Equation561NormalizeEligibleAnyRootRetainedClass`, `definition514Equation561AnyRootNormalizedEligibleRetainedClass` | One permutation transports the roots and previous-label set simultaneously. Exact-F and actual root descent are preserved, producing the normalized eligible Definition-5.11 `F` class. |
+| Canonical-forward compatibility | `definition514Equation561CanonicalForward_retainedNormalization_compatible`, `definition514Equation561ForwardNormalizedIndependentRHS` | The existing canonical decoder inhabits the independent carrier and its retained normalization agrees with the existing normalized retained class. This proves the forward endpoint, not surjectivity or inverse assembly. |
+| Conditional inverse boundary | `Definition514Equation561ExactFComponentReconstruction`, `Definition514Equation561ExactFComponentReconstruction.definition514Equation561_forward_componentData_recovered_of_exactFComponentReconstruction` | An explicitly supplied ambient reconstruction recovers the retained class, all single classes, nonroot carrier and actual ordered blocks. Existence of that reconstruction for every RHS remains the finite-family Definition-5.7 closure obligation. |
+
+The production source contains 1,542 lines, 74,673 bytes and 143 exact new
+public declarations. No declaration is mapped as completed equation (5.61),
+the full (5.69), Proposition 5.16 or Theorem 1. The remaining arrows are
+finite-family exact-F assembly with all incidence and regularity laws,
+raw-term provenance for the Penrose class average, and the resulting global
+series reindexing.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,146 jobs, checked 1,490
+umbrella modules and 3,089 internal edges, trust-scanned 1,491 Lean files,
+audited 10,640 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,793 blueprint
+declarations. The log has 646 lines and 57,330 bytes; SHA256:
+`d0398587b3a31edb5f4ecf2ce3f57f01843859aad001e4f5b688e7c927624158`.
+
 ## CYCLE 307: terminal union and marked Penrose source map (2026-09-14)
 
 Locked source: Definition 5.7(2b), Proposition 5.16's input convention,
