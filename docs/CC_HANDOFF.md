@@ -14325,6 +14325,22 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 346: scheduled-kernel s-finiteness handoff (2026-09-14)
+
+Start from verified C345 commit `73eac16`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `isSFiniteKernel_definition73ForwardKernelComposition` whenever a finite
+list of state kernels has a per-member s-finite proof. For the existing C343
+schedule, use the dedicated member, prefix and full theorems; they preserve
+the child-before-parent append direction and cover the empty carrier.
+
+S-finiteness is not finite mass, normalization or Markov structure. Do not
+derive support or schedule independence from these theorems. The next local
+route is to compose C345's windowed atom transitions with the same exact
+`Fin`/list representation; dynamic lower endpoints, physical events and the
+paper's deletion induction remain separate.
+
 ## CYCLE 345: windowed fixed-state atom-transition handoff (2026-09-14)
 
 Start from verified C344 commit `ecbad19`; locked-paper SHA256 remains
