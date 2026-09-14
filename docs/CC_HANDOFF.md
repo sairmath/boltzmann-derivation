@@ -14289,6 +14289,47 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 302: canonical residual root-descent handoff (2026-09-14)
+
+Start from verified C301 commit
+`36dffebb75adbf9f6aaa822b45e41113e99de937`. Production adds the byte-identical
+C613 file `Definition514CanonicalResidualRootDescent.lean` (443 lines, 22,721
+bytes, SHA256
+`377e4c6561a882dcc76b18fa4a1207936bbd866dbc161fbaf80cc8ea7c3dc9cb`).
+
+The module closes the canonical residual's literal Definition-5.14
+qualification. It provides the label-preserving previous-line equivalence,
+source/residual containment iff, unconditional raw descent, retained-root
+image, discarded-single classification and the final paper-qualification iff.
+The ctor-inclusive API has thirteen declarations, all registered and audited.
+
+Do not infer (5.59) or (5.60). The next analytic seam is the complete residual
+`(f^A) \otimes E_Hprev` factor and arbitrary-input Penrose operator
+factorization. In parallel, ignored C611 has already closed the arbitrary-Q,
+marked-H normalized orbit average (999 lines, 50 public declarations, SHA256
+`f3e3793f420b5866af8e7d07739eb4e7b91547ef45169ec6a9c61df32551e206`).
+The next combinatorial seam is the genuine ambient-marked-class equivalence
+with the retained marked class, single-root T classes and ordered allocation.
+
+On the disjoint-union route, C612 has a strict-clean prefix through O-strand
+and deletion-site injections, side-fiber exclusivity, maximal-segment
+reflection/cross impossibility and the first retained-atom/edge/line/link maps.
+It has not yet built a complete single-step `ODeletion`: surviving-edge,
+port/end and layer/link transports remain, followed by recursive left-then-right
+sequence lifting. A potential representation seam is the proof-dependent
+bounds equality in the changing intermediate `disjointUnionData`; require an
+explicit equality or iso bridge if it materializes.
+
+Fresh prechecks: 10,130 build jobs, 1,474 imports, 11,916 blueprint
+declarations and 9,763 audited declarations; strict flags and the allowed
+axiom set pass. The staged ten-gate suite ends with
+`All local verification checks passed.` Its 645-line, 57,283-byte log has
+SHA256
+`58a071f597396abcb6bd748c660d41323df7546976aa41fe7fe9c06cb7bb4f31`.
+Stage only
+the one new module, `Boltzmann.lean`, both registries and these four C302
+entries. Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`. Do not push.
+
 ## CYCLE 301: Definition 5.14 integral and equations (5.65)--(5.69) handoff (2026-09-14)
 
 Start from verified C300 commit

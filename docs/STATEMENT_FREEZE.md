@@ -23221,6 +23221,40 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 302: canonical residual qualification statement freeze (2026-09-14)
+
+Base commit:
+`36dffebb75adbf9f6aaa822b45e41113e99de937`. Locked paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/HardSphere/Definition514CanonicalResidualRootDescent.lean`, 443
+lines, 22,721 bytes, SHA256
+`377e4c6561a882dcc76b18fa4a1207936bbd866dbc161fbaf80cc8ea7c3dc9cb`.
+It is byte-identical to the independently reviewed C613 prototype.
+
+The frozen direction is exact: the raw root-descent conclusion is
+unconditional for the selected residual, while the label-level qualification
+is an iff with source-label containment. The previous-line carrier is exposed
+by an explicit label-preserving `Equiv`; retained root labels are an exact
+image, and discarded components retain the unique-single-root iff. No
+cardinality equality substitutes for a representation bridge.
+
+The ctor-inclusive public freeze contains thirteen names: the six declarations
+before the structure, the structure, its constructor and four projections,
+and the final qualification iff. They are registered exactly once in both
+registries. The umbrella has 1,474 imports. This freeze does not include the
+full residual cumulant factor, (5.59), (5.60), Proposition 5.16 or Theorem 1.
+
+The production file and all thirteen declarations pass strict trust-zero
+compilation and use only `propext`, `Classical.choice` and `Quot.sound`.
+Build/declaration/axiom prechecks report 10,130 jobs, 11,916 blueprint names
+and 9,763 audited names. The final staged ten-gate run ends with
+`All local verification checks passed.` Its 645-line, 57,283-byte log has
+SHA256
+`58a071f597396abcb6bd748c660d41323df7546976aa41fe7fe9c06cb7bb4f31`.
+The unrelated `docs/PARALLEL_WORK_SPLIT.md` edit is excluded.
+
 ## CYCLE 301: Definition 5.14 integral and class-sum statement freeze (2026-09-14)
 
 Base commit before this freeze:
