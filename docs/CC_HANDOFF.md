@@ -5,12 +5,23 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier (2026-09-13)
-Current integration is C299. Its production code and semantic-calibration
-checkpoint is `b893ff528e3af0c51f8d080b8e5a53fe697fa020`, following verified C298 at
-`2991cabc5b47d9772e2ffdc7686fb3ba9eff8d14`; the current ledger commit changes
-no Lean source. Proof development is paused at the requested integration node
-while the user-authorized private GitHub synchronization is completed.
+## Current operational frontier (2026-09-14)
+
+The active milestone branch is
+`milestone/proposition-10-4-2-no-two-segments`.  Its available parent is the
+verified SegmentCount worker commit
+`946bc683a2890463f10775bbc8670b74bc67f741`, whose parent is the currently
+published `main` commit `35e1d17d1ff34a1fbec008ca26fa65dc4ad6ed8e`.
+The requested checkpoints `b18960e` and `e50a773` are not present in the local
+object database or published remote refs, so this provisional branch does not
+claim their ancestry.  It is intended to be rebased or merged onto the exact
+checkpoint when that history becomes available.
+
+The previous recorded production integration was C299. Its production code
+and semantic-calibration checkpoint was
+`b893ff528e3af0c51f8d080b8e5a53fe697fa020`, following verified C298 at
+`2991cabc5b47d9772e2ffdc7686fb3ba9eff8d14`; that ledger commit changed no Lean
+source.
 
 C299 accepts exactly the independently reviewed first five commits of
 `claude/section12-ud-reduction`, through `75af9a0`, and no later commit. This
@@ -20,6 +31,33 @@ conditional Proposition 12.2(1)--(2) layer. The complete source and declaration
 map is `docs/CLAUDE_SECTION12_STATUS.md`. Lemma 8.5 is claimed only for the
 cutting-as-fixed/free halves; its separate O-deletion half is open. Proposition
 10.4(2) remains a named structural input.
+
+The `Proposition104NoTwoOvSegments` module now proves the strongest
+unconditional Euclidean two-contact kernel at the actual maximal-piece level
+and pulls it through the genuine Definition-3.8 segment-piece equivalences:
+a second non-strictly pre-collisional contact on the same pair of `.top`-to-
+`.bottom` free-flight carriers forces equal velocities, zero radial
+coefficient and persistent contact. It also compiles an admissible/free-flight
+`R^2` dependency countermodel with two distinct O-occurrences of one unordered
+pair. This witness is deliberately only a trajectory-level dependency
+countermodel, not a constructed `TopologicalReduction` countermodel.  The
+full bridge to `NoTwoOvSegments` is therefore still unproved rather than
+logically refuted. Closing the exposed O/O proof gap requires a genuine
+non-persistence/isolation result for represented O-events (or an equally
+strong consequence of the existing reduction data); neither hard-core
+distance nor the time-tagged occurrence carrier supplies that result by
+itself. Proposition 10.4(2) remains open.
+
+The extensional and genuinely oriented pullbacks cover all four C/O endpoint
+kind combinations under explicit common `.top`/`.bottom` incidence and strict
+event-time order.  The remaining structural adapter is the conversion from
+the raw `segmentAtoms` statement to those oriented incidences and order.
+
+This module's six public declarations are registered exactly once. Strict
+module, umbrella and axiom-audit compilations pass, and the complete ten-gate
+verification passes with 10,047 build jobs, 1,391 umbrella modules, 1,392
+trust-scanned Lean files, 9,240 axiom-audited declarations and 11,393 blueprint
+declarations.
 
 The remaining twelve Claude commits through `4860b9a` are deliberately not
 integrated. Their Definition 12.8 model omits the two replacement bonds, their

@@ -37014,3 +37014,63 @@ test/state artifacts remain outside Git. The pre-existing local edit to
 `docs/PARALLEL_WORK_SPLIT.md` is preserved unstaged and is not part of C299.
 The authorized remote synchronization is a transport of this verified Git
 state and does not broaden the mathematical claims above.
+
+## Milestone: Proposition 10.4(2) Euclidean kernel and persistent-contact obstruction (2026-09-14)
+
+The complete locked-paper context was reread from arXiv:2408.07818v3:
+Definition 3.7 (printed pp. 27--28), Definition 3.8 (p. 28), Proposition
+10.4(2), its proof and footnote 11 (pp. 96--97), Remark 10.5 (p. 98), and the
+downstream use in Proposition 12.2 (pp. 128--129). The 192-page source PDF has
+SHA-256 `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+The source uses maximal ov-segment/maximal trajectory-piece equivalence,
+top/outgoing and bottom/incoming sides, strict event-time order, and the fact
+that two physical particles in `R^d` cannot immediately meet again. Footnote
+11 restricts that assertion to Euclidean space; Remark 10.5 is instead a
+layer-interval connectedness statement used by Proposition 10.4(9).
+
+`Boltzmann/Molecule/Proposition104NoTwoOvSegments.lean` proves the unconditional
+Euclidean affine kernel and its actual maximal-piece trajectory form. The
+carrier lemma obtains `Set.Ioo s t` from explicit `.top`/`.bottom` approaches.
+The trajectory theorem retains `d >= 2`, `epsilon > 0`, local admissibility,
+both maximal carriers, oriented endpoint data and path-level distinct particle
+labels. It uses position continuity and incoming left velocity continuity to
+show that a repeated pre-collisional contact forces equal free-flight
+velocities, zero later collision coefficient, and persistent contact throughout
+`Set.Icc s t`.
+
+The same module now pulls that result through a genuine
+`TopologicalReduction`.  The extensional and oriented-path theorems consume
+the segment-piece equivalences, C/O event correspondences, unordered overlap
+pairs, four explicit side incidences, and strict event-time order.  They cover
+all four endpoint-kind combinations and conclude exact pre-collisional
+witnesses, common affine velocity, zero later radial coefficient, and
+persistent contact.  They deliberately do not infer equality of the two
+segments.  The remaining structural adapter is to orient the raw
+`segmentAtoms` formulation into those side incidences and the `Precedes`/event
+order; the physical O/O branch then still needs the isolation result below.
+
+The same module compiles a physical dependency countermodel: two particles in
+`R^2` remain stationary at unit separation. The trajectory is globally
+admissible and satisfies the exact free-flight law, every time is a legal
+non-strict O-overlap of the same unordered pair, and two distinct overlap
+occurrences exist in one horizon. Consequently the current Definition-3.8
+trajectory/free-flight dependencies do not by themselves eliminate the O/O
+persistent-contact branch. This witness is not a constructed
+`TopologicalReduction` countermodel, so it does not establish logical
+independence from every field of that certificate. Proposition 10.4(2)
+remains open, and `NoTwoOvSegments` remains a named premise. Closing the
+exposed proof gap requires a genuine isolation/non-persistence result for
+represented O-events, or an equally strong consequence derived from the
+existing reduction data; this milestone adds no replacement premise and makes
+no claim about equation (12.1), Proposition 12.2(3), or the torus.
+
+The six public declarations are registered exactly once and in source order
+in `blueprint/lean_decls` and `scripts/AxiomAudit.lean`; the umbrella import is
+registered in `Boltzmann.lean`. Strict module, umbrella, and axiom-audit
+compilations pass with trust zero, warnings as errors and `autoImplicit false`.
+The complete ten-gate verification passes with 10,047 build jobs, 1,391
+umbrella modules, 1,392 trust-scanned Lean files, 2,908 internal import edges,
+9,240 public axiom-audited declarations and 11,393 blueprint declarations.
+English and documentation-link checks pass for 19 files and 11 local links;
+the absent examples target is explicitly skipped. Verification ends with
+`All local verification checks passed.`
