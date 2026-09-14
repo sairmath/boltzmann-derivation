@@ -19461,6 +19461,25 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 346: Definition-7.3 scheduled-s-finiteness source map (2026-09-14)
+
+Locked source: Definition 7.3, Remark 7.4(3) and Proposition 7.5 proof parts
+2--3, printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Generic finite closure | `isSFiniteKernel_definition73ForwardKernelComposition` | A literal finite list of pointwise s-finite kernels has an s-finite forward composition; append direction is unchanged. |
+| Schedule-list bridge | `isSFiniteKernel_of_mem_definition73ScheduledFixedStateKernelList` | Every `List.ofFn` member is exactly one C343 scheduled atom transition. |
+| Prefix closure | `isSFiniteKernel_definition73ScheduledFixedStatePrefixKernel` | Covers all bounded prefixes, including zero and the empty molecule. |
+| Full closure | `isSFiniteKernel_definition73ScheduledFixedStateKernel` | Closes s-finiteness for the full child-before-parent schedule only. |
+
+The production source has 133 lines / 5,717 bytes / four registered public
+declarations, SHA256
+`80c6b57d1fa910886d376021b21b049b8a6603366c6c112b0ca8e12769f2a429`.
+No normalization, support, window, deletion, schedule-independence,
+Proposition-7.5 or Theorem-1 conclusion is supplied.
+
 ## CYCLE 345: Proposition-7.5 windowed-atom-transition source map (2026-09-14)
 
 Locked source: Definition 7.3 and Proposition 7.5, especially equation (7.15),

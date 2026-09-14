@@ -37122,6 +37122,52 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 346: s-finiteness of scheduled fixed-state compositions (2026-09-14)
+
+Base: verified C345 at `73eac16`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3, Remark 7.4(3) and Proposition 7.5 proof parts 2--3, printed
+pages 64--67, remain the source boundary.
+
+`Definition73ScheduledKernelSFinite.lean` closes the explicit
+measure-theoretic gap left by C343. A reverse list induction proves that the
+finite forward composition of a literal list of s-finite state kernels is
+s-finite. The induction uses the exact append-singleton equation, so the new
+kernel remains the last transition executed and no composition direction is
+changed.
+
+The `List.ofFn` membership bridge then identifies every scheduled-list member
+with one of C343's atom transitions. Consequently every bounded prefix in
+`Fin (atomCount + 1)` and the full child-before-parent scheduled fixed-state
+kernel are s-finite. The proof includes the zero prefix and the empty-molecule
+case without adding nonemptiness assumptions.
+
+This is only composite s-finiteness. It proves no finite/unit mass,
+normalization, Markov property, compatibility support, window restriction,
+schedule independence, deletion/reindexing, equation (7.15), Proposition 7.5
+or Theorem 1.
+
+The frozen production source has 133 lines / 5,717 bytes / SHA256
+`80c6b57d1fa910886d376021b21b049b8a6603366c6c112b0ca8e12769f2a429`.
+All four public declarations are registered once in source order. Worker and
+root strict trust-zero compilation are silent, the named build succeeds with
+8,727 jobs, and independent semantic review is CLOSED PASS. The 6-line,
+465-byte audit source has SHA256
+`ada990b80682bdd58071de216a6594fec54030f5c356853ddf41adc9fbda8ff9`;
+its 12-line, 599-byte output has SHA256
+`88c26a06ac84ce33b826645db52fd01aee7240945eba3642b7589e1897bd4e86`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes all ten gates: 10,190 build jobs, 1,535
+trust-scanned Lean files, 1,534 production modules with 3,148 internal edges,
+11,855 public axiom checks and 14,008 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,320-byte log has SHA256
+`a6020118e45e0fc0b022b763edd91ce90a4ebd4cb5e368cdaccf27fd2ead8d82`
+and ends with `All local verification checks passed.` The unrelated edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 345: one closed-window fixed-state atom transition (2026-09-14)
 
 Base: verified C344 at `ecbad19`. The locked v3 paper remains SHA256

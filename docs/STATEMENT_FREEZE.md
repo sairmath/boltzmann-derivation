@@ -23221,6 +23221,39 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 346: scheduled-kernel-s-finiteness statement freeze (2026-09-14)
+
+Base: verified C345 at `73eac16`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source: `Boltzmann/Molecule/Definition73ScheduledKernelSFinite.lean`,
+133 lines, 5,717 bytes, SHA256
+`80c6b57d1fa910886d376021b21b049b8a6603366c6c112b0ca8e12769f2a429`.
+
+The freeze contains generic s-finiteness of the exact finite forward kernel
+composition, the scheduled-list membership bridge, and s-finiteness of every
+bounded C343 prefix and the full scheduled kernel. Append-last execution,
+zero prefixes and the empty molecule are retained exactly.
+
+No finite/unit mass, normalization, Markov, compatibility-support, window,
+schedule-independence, deletion/reindexing, equation-(7.15), Proposition-7.5
+or Theorem-1 claim is frozen.
+
+Exactly four public declarations are frozen and registered once in source
+order. Worker and root strict trust-zero compilation, named build, exact
+audit and independent semantic review pass. The audit source has 6 lines /
+465 bytes / SHA256
+`ada990b80682bdd58071de216a6594fec54030f5c356853ddf41adc9fbda8ff9`;
+its 12-line, 599-byte output has SHA256
+`88c26a06ac84ce33b826645db52fd01aee7240945eba3642b7589e1897bd4e86`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Final staged
+ten-gate verification passes with 10,190 build jobs, 1,535 trust-scanned
+files, 1,534 production modules, 3,148 import edges, 11,855 public axiom
+checks and 14,008 blueprint declarations. The 646-line, 57,320-byte log has
+SHA256
+`a6020118e45e0fc0b022b763edd91ce90a4ebd4cb5e368cdaccf27fd2ead8d82`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 345: windowed-atom-state-kernel statement freeze (2026-09-14)
 
 Base: verified C344 at `ecbad19`. Locked-paper SHA256:
