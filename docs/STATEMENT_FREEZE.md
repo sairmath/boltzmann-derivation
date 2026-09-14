@@ -23221,6 +23221,44 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 351: dynamic-lower-window-kernel statement freeze (2026-09-14)
+
+Base: verified C350 at `49993ff`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition75DynamicLowerWindowKernel.lean`, 328 lines,
+15,395 bytes, SHA256
+`e68e36f129d601d852121cddc5bc9bb5bad8433e8db533faabfcd9980783d6f7`.
+
+The freeze contains the exact jointly measurable state--compatible-output
+closed-window set, its zero--one weight and joint measurability proof, the
+state-dependent `withDensity` atom-output kernel, exact fiber restriction and
+lintegral laws, s-finiteness, complement-zero support, and the exact constant-
+lower kernel bridge to C345. The atom, presentation, layers, width, hard-
+sphere scale, fixed configuration and closed endpoints remain explicit.
+
+No state mutation wrapper, immediate-predecessor schedule, dynamic `ellMin`,
+deletion/reindexing, strict-window transport, physical selector,
+normalization, Markov property, equation (7.15), Proposition 7.5 or Theorem 1
+is frozen.
+
+Exactly 13 public declarations are frozen and registered once in source
+order. Worker and root strict trust-zero compilation are silent, the named
+build succeeds with 8,730 jobs, and independent full paper/API review is
+CLOSED PASS. The 15-line, 1,444-byte audit source has SHA256
+`701322c50ef7312d5cf74c84d267a65696df8732d3eefacb2242b0ceb3426655`;
+its 39-line, 2,017-byte output has SHA256
+`5790af91cbb29a677112e09f98ad58569073b3ce068ebcf376e937469227f742`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Final staged
+ten-gate verification passes with 10,195 build jobs, 1,540 trust-scanned Lean
+files, 1,539 production modules, 3,157 internal import edges, 11,916 public
+axiom-audited declarations and 14,069 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,325-byte log has SHA256
+`f227a5f20dc7b5270bf6c7f3b2c090a8d0c0936529e485dce70a0bd856f8eeea`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 350: windowed-scheduled-state-support statement freeze (2026-09-14)
 
 Base: verified C349 at `df25412`. Locked-paper SHA256:

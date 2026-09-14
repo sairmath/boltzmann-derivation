@@ -14325,6 +14325,31 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 351: dynamic-lower atom-output-kernel handoff (2026-09-14)
+
+Start from verified C350 commit `49993ff`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition75DynamicLowerWindowedCompatibleAtomPhaseTimeKernel` when the
+lower endpoint is a measurable function of the current exact fixed state.
+Its `..._apply` theorem is the authoritative representation bridge: each
+fiber is the original compatible atom fiber restricted by the literal
+closed layer window with endpoint `lower state`. The uncurry theorem, rather
+than sectionwise measurability, discharges `withDensity`'s joint obligation.
+
+The next local step is to map this output through C340's exact fixed-state
+mutation and retain complement-zero support with the source-dependent lower
+endpoint. A scheduled version must use the original `tMin` at index zero and
+the stored time of the immediately preceding schedule atom afterwards; the
+pointwise `time_self` theorem must establish that update. For the genuine
+paper induction, `ellMin` must also become the previous atom's layer on the
+unprocessed suffix, and deletion/reindexing still needs an explicit carrier
+and measure equivalence.
+
+Do not turn the printed closed interval into the strict chronological sector
+inside a contact Dirac fiber. No normalization, selector, deletion, complete
+(7.15) or Proposition-7.5 result is available here.
+
 ## CYCLE 350: full scheduled-state support handoff (2026-09-14)
 
 Start from verified C349 commit `df25412`; locked-paper SHA256 remains
