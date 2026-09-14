@@ -23221,6 +23221,51 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 333: edge-output decomposition statement freeze (2026-09-14)
+
+Base: verified C332 at `ba8a731`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73EdgeOutputDecomposition.lean`, 432 lines,
+17,911 bytes, SHA256
+`e0aa24db51e66c4afaca2ce2a4061d7bbf4ea284c6725acf56dd95bb9e5dd5ca`.
+
+The freeze contains the traversal and global edge classifications, including
+the singleton empty-line case. It freezes each presentation's two top ports
+and raw top edges as a `Fin 2` family, together with all membership, incidence
+and injectivity laws. Top slots are frozen disjoint from bottom ends and
+globally unique across atoms.
+
+The exact equivalence `BottomEnd ⊕ (Atom × Fin 2) ≃ Edge` is frozen with
+both summand formulas and both inverse formulas. Its cardinal consequence is
+frozen as `edgeCount = lineCount + 2 * atomCount`, avoiding truncated natural
+subtraction while exactly representing Proposition 7.5 proof part 1.
+
+A bond's unique generating atom/top slot and the exact `ParentVia` orientation
+when that edge is reused by a bottom input are frozen. Unique generation is
+not ownership or independence; the same raw bond coordinate remains shared.
+
+Exactly 27 public declarations are frozen and registered. Strict production
+compilation is silent and the named module build succeeds. The 32-line,
+2,725-byte exact audit source has SHA256
+`3b895b49b4ed60b707460cd813d76e96eaaa0a91a01e00a60d648f17f4037e10`;
+its 81-line, 3,923-byte output has SHA256
+`1b79a32ee99965e4eaf38cde4fe3cd5fecab92f8ee0315c17b7e256142a4a691`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+source/carrier review is PASS. Final staged verification passes all ten
+gates: 10,177 build jobs, 1,522 trust-scanned Lean files, 1,521 production
+modules with 3,129 internal edges, 11,556 public axiom checks and 13,709
+blueprint declarations. English checks pass for nineteen documentation files
+and link checks for 379 files with eleven local links. The 646-line,
+57,332-byte log has SHA256
+`ab5948728e68796453646808095ad752f1670d141e225475393e017af8c82dfa`
+and ends with `All local verification checks passed.`
+
+This freeze contains no measure factorization, atom-wise local-kernel product,
+linear extension, chronological sector, state-dependent bind, complete
+`Delta_n`, equation (7.15), `I_M`, Proposition 7.5 conclusion or Theorem 1.
+
 ## CYCLE 332: shared-bond state-update statement freeze (2026-09-14)
 
 Base: verified C331 at `2edfbdf`. Locked-paper SHA256:

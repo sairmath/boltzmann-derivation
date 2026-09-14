@@ -37122,6 +37122,69 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 333: edge decomposition into bottom ends and atom outputs (2026-09-14)
+
+Base: verified C332 at `ba8a731`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 3.6, Definition 7.3(2) and proof part 1 of Proposition 7.5 were
+reread at the particle-line bottom ends, the two top outputs of every atom and
+the identity `|p(M)| = |E| - 2|M|`.
+
+`Definition73EdgeOutputDecomposition.lean` proves the exact carrier theorem
+behind that count. A traversal-edge induction shows that every edge of a
+nonempty particle line is either its incoming bottom edge or has a top
+incidence at a traversal atom. Empty particle lines are handled separately:
+their sole empty edge is their bottom end. This yields a global classification
+of every literal raw edge as a bottom end or an atom top output.
+
+Each C326 presentation numbers its two top ports by `Fin 2`. The port map and,
+under `LinePathWellFormed`, the resulting raw-edge map are injective. A top
+slot cannot also be a bottom end: empty ends have no ports, while a nonempty
+bottom end has its unique port on the bottom side. Top slots at distinct atoms
+are also disjoint by same-side incidence uniqueness.
+
+The resulting map from `BottomEnd ⊕ (Atom × Fin 2)` to `Edge` is proved
+bijective and packaged as an explicit equivalence. Its forward laws on both
+summands and inverse laws for every bottom end and top slot are frozen. Taking
+finite cardinalities and using the existing line/bottom-end equivalence gives
+the addition-form identity
+`edgeCount = lineCount + 2 * atomCount`, which is exactly the paper's
+subtraction formula without truncated-natural ambiguity. The structural
+identity does not require fullness, although Proposition 7.5 consumes it for
+a full molecule.
+
+Every bond has a unique generating atom/top slot. If that same edge is read
+through another atom's bottom port, C332's orientation theorem recovers
+`ParentVia sharedEdge parent child`; the literal edge is retained rather than
+duplicated into independent coordinates.
+
+The production source has 432 lines / 17,911 bytes / SHA256
+`e0aa24db51e66c4afaca2ce2a4061d7bbf4ea284c6725acf56dd95bb9e5dd5ca`.
+All 27 public declarations are registered in source order in both registries.
+Strict production compilation is silent and the named module build succeeds.
+The 32-line, 2,725-byte exact audit source has SHA256
+`3b895b49b4ed60b707460cd813d76e96eaaa0a91a01e00a60d648f17f4037e10`;
+its 81-line, 3,923-byte output has SHA256
+`1b79a32ee99965e4eaf38cde4fe3cd5fecab92f8ee0315c17b7e256142a4a691`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. Independent
+source/carrier review is PASS.
+
+Final staged verification passes all ten gates: 10,177 build jobs, 1,522
+trust-scanned Lean files, 1,521 production modules with 3,129 internal edges,
+11,556 public axiom checks and 13,709 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,332-byte verification log has SHA256
+`ab5948728e68796453646808095ad752f1670d141e225475393e017af8c82dfa`
+and ends with `All local verification checks passed.`
+
+This equivalence is an identity of finite coordinate carriers, not a
+product-measure factorization or atom-wise
+kernel independence statement. It constructs no atom linear extension,
+chronological sector, state-dependent bind, complete `Delta_n`, equation
+(7.15), `I_M`, Proposition 7.5 conclusion or Theorem 1. The pre-existing edit
+to `docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 332: shared-bond supports and phase-time state update (2026-09-14)
 
 Base: verified C331 at `2edfbdf`. The locked v3 paper remains SHA256

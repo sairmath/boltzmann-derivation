@@ -14325,6 +14325,47 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 333: edge-output decomposition handoff (2026-09-14)
+
+Start from verified C332 commit `ba8a731`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition73EdgeEquivBottomEndSumTopSlots` for the exact finite carrier
+`BottomEnd ⊕ (Atom × Fin 2) ≃ Edge`; use its `.symm` when an edge must be
+classified. The four application/inverse laws retain literal raw identities.
+The theorem `edgeCount_eq_lineCount_add_two_mul_atomCount` is the exact
+addition form of Proposition 7.5 proof part 1's
+`|p(M)| = |E| - 2|M|`. Do not reintroduce natural-number subtraction.
+
+Empty lines are already included through their empty bottom ends. Every bond
+has exactly one generating top slot, but it may simultaneously be a parent's
+bottom input. Use `definition73ParentVia_of_topSlot_eq_bottomPort` for that
+orientation; never treat the slot decomposition as atom-wise probabilistic
+independence.
+
+The source has 432 lines / 17,911 bytes / 27 registered declarations, SHA256
+`e0aa24db51e66c4afaca2ce2a4061d7bbf4ea284c6725acf56dd95bb9e5dd5ca`.
+Strict production compilation is silent and the module build succeeds. The
+32-line, 2,725-byte exact audit source has SHA256
+`3b895b49b4ed60b707460cd813d76e96eaaa0a91a01e00a60d648f17f4037e10`;
+its 81-line, 3,923-byte output has SHA256
+`1b79a32ee99965e4eaf38cde4fe3cd5fecab92f8ee0315c17b7e256142a4a691`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+source/carrier review is PASS. Final staged verification passes all ten
+gates: 10,177 build jobs, 1,522 trust-scanned Lean files, 1,521 production
+modules with 3,129 internal edges, 11,556 public axiom checks and 13,709
+blueprint declarations. English checks pass for nineteen documentation files
+and link checks for 379 files with eleven local links. The 646-line,
+57,332-byte log has SHA256
+`ab5948728e68796453646808095ad752f1670d141e225475393e017af8c82dfa`
+and ends with `All local verification checks passed.`
+
+Next prove read-after-write for a shared parent bond, then construct a
+`ParentAcyclic` descendant-first atom linear extension and strict chronological
+sectors. The paper later sums over total orders; it does not identify their
+kernels. No complete `Delta_n`, (7.15), Proposition 7.5 or Theorem 1 is
+supplied. Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 332: shared-bond state-update handoff (2026-09-14)
 
 Start from verified C331 commit `2edfbdf`; locked-paper SHA256 remains
