@@ -7,33 +7,32 @@ audit trail.
 
 ## Current operational frontier (2026-09-14)
 
-C303 is the current production candidate, based on verified C302 commit
-`3f666c66959a22157171246b97a3acd4a12f2a55`. It promotes the complete
-C599--C611 marked-normalized-orbit chain as four production modules. The
-literal `Hprev` marking now survives Definition-3.3 relabeling, the raw
-equation-(5.42) weight is covariant only under the correct finer
-Definition-5.7(2c) order-preserving isomorphism, and the normalized finite
-orbit average genuinely descends to the coarser marked quotient. The exact
-denominator is `(|M|_p - |Q|)!` for arbitrary `Q`.
+C304 is the current production candidate, based on verified C303 commit
+`b661b712982051d77f1be1b3e3e521ee8b233556`. Three reviewed modules now
+connect one actual marked exact-F representative to the concrete component
+carriers used by the conditional equation-(5.69) algebra. The ambient
+nonroot labels are equivalent to the dependent sum of the literal component
+nonroot labels, the induced blocks are disjoint and exhaustive, and their
+actual counts instantiate the finite equation-(5.67) factorial cancellation.
 
-Do not report Proposition 5.16 or equation (5.61) as closed. The cumulant
-naturality interface is an explicit stronger sufficient premise combining
-carrierwise symmetry with the cross-carrier consistency described in Remark
-5.17; it is not derived from Proposition 5.16 alone and does not encode
-`E_∅ = 1`. The four-module ctor-inclusive API is 126 declarations
-(`31 + 11 + 31 + 53`), with no Scratch import in its production closure.
+The retained root set is normalized by an explicit permutation to `[1,s]`;
+the same permutation transports `Hprev`, and the old and new pulled-back
+line finsets are proved equal. The normalized residual is an exact
+Definition-5.11 F class satisfying a quotient-stable existential
+Definition-5.14 eligibility predicate. Every discarded single-root component
+is a normalized Definition-5.11 T class. These objects form a genuine point
+of C301's dependent component-class `ActualClassFiber`, with every slot count
+identified with its literal allocation block.
 
-Ignored C614 now supplies the genuine representative-level forward map to a
-retained marked class, discarded singleton-root Definition-5.11 T classes
-and the actual ordered nonroot-label allocation. It is under independent
-production review and is not a quotient-family equivalence: its inverse still
-needs exact-F disjoint-union reconstruction and arbitrary-root retained-class
-normalization. C616 independently owns retained eligibility and singleton-root
-qualification. C612 continues the disjoint-union ODeletion transport needed
-by the separate exact reconstruction route. Preserve the
-external `docs/PARALLEL_WORK_SPLIT.md` edit and the owner-controlled
-`Boltzmann/Molecule/Cutting/SegmentCount.lean`; do not push without explicit
-authorization.
+This is only the canonical representative-level forward direction. Do not
+report equation (5.61), Proposition 5.16 or equation (5.69) as closed. There
+is no independent quotient-family codomain, covariance/descent of this full
+forward package, inverse disjoint-union assembly, raw-weight component-product
+factorization, or infinite class-sum interchange. C612 continues the exact
+disjoint-union `AllODeletion` route; C618 owns marked-family covariance and
+quotient descent. Preserve the external `docs/PARALLEL_WORK_SPLIT.md` edit
+and the owner-controlled `Boltzmann/Molecule/Cutting/SegmentCount.lean`; do
+not push without explicit authorization.
 
 ## Historical operational frontier (2026-09-13)
 Current integration is C299. Its production code and semantic-calibration
@@ -14318,6 +14317,50 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 304: canonical component-class forward handoff (2026-09-14)
+
+Start from verified C303 commit
+`b661b712982051d77f1be1b3e3e521ee8b233556`; locked-paper SHA256 is
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Production adds, in dependency order,
+`Definition514MarkedClassComponentRepresentation`,
+`Definition514CanonicalAllocationCancellation` and
+`Definition514RetainedClassEligibility`.
+
+Use C614's actual carrier equivalence and blocks when reasoning about the
+ambient nonroot labels. Its `Finset.toList` allocation has a concrete
+implementation order only; no residual-first paper order is claimed. The
+retained and single component objects, root partition, configuration
+cumulant bridge and epsilon factor are exact, but the final storage structure
+is only a canonical forward record for one representative.
+
+C617 supplies only the actual nonroot-count insertion into finite factorial
+cancellation. C616 supplies the separate arbitrary-root normalization and
+same-permutation transport of `Hprev`, the quotient-stable existential
+retained eligibility predicate, the actual dependent C301 component classes,
+and an inhabited `ActualClassFiber`. Do not reinterpret any count theorem as
+a carrier equivalence or any finite product theorem as an infinite class-sum
+reindexing.
+
+The batch has 1,862 lines, 92,767 bytes and exactly 112 registered public
+declarations (`49 + 3 + 60`). Independent paper/API review and strict
+compilation pass. Prechecks report 1,481 umbrella imports, 3,067 internal
+edges, 1,482 trust-scanned Lean files, 12,154 blueprint declarations and
+10,001 audited declarations using only `propext`, `Classical.choice` and
+`Quot.sound`.
+
+Next: construct an independent RHS marked component-family carrier and prove
+C614 forward covariance/descent; separately finish exact-F converse assembly
+using C612's disjoint-union `AllODeletion`. Only after those bridges may the
+class-level bijection, raw component-product weight identity, summability and
+equation-(5.61) reindexing be attempted. No (5.61), (5.69), Proposition 5.16
+or Theorem 1 is closed. Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`. Do not push.
+
+The staged ten-gate verification ends with
+`All local verification checks passed.` Full-log SHA256:
+`2e5dfa4d36f64e5d397bf10030290e269c51bf339abf8a734a36f6a7ad085afc`.
 
 ## CYCLE 303: marked normalized-orbit quotient handoff (2026-09-14)
 

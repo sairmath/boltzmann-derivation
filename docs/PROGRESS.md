@@ -37122,6 +37122,68 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 304: canonical component-class forward bridge (2026-09-14)
+
+Base: verified C303 at
+`b661b712982051d77f1be1b3e3e521ee8b233556`. The locked v3 paper remains
+SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 5.14, Proposition 5.16 and equations (5.61), (5.67) and (5.69)
+on printed pages 49--54 were reread for this promotion.
+
+`Definition514MarkedClassComponentRepresentation.lean` constructs the exact
+representative-level forward data. The ambient nonroot-label carrier is
+explicitly equivalent to the dependent sum of the retained and discarded
+component nonroot-label carriers. Its literal component subsets are pairwise
+disjoint and exhaustive, and a concrete `Finset.toList` allocation exposes
+those same blocks without claiming the paper's residual-first order. The
+canonical residual supplies a marked exact-F class with full C302
+qualification; every discarded unique-single-root component supplies a
+normalized Definition-5.11 T class. Explicit configuration, label and root
+equivalences preserve the cumulant carrier and the epsilon prefactor.
+
+`Definition514CanonicalAllocationCancellation.lean` specializes the existing
+finite equation-(5.67) algebra to the actual component nonroot counts. It
+proves their sum is the ambient nonroot count and therefore cancels the
+ambient inverse factorial against the genuine ordered-allocation cardinality
+and the component count factorials, also after multiplication by an arbitrary
+finite component product. These are fixed-size identities, not orbit
+cardinality theorems, class enumerations or infinite-sum exchanges.
+
+`Definition514RetainedClassEligibility.lean` normalizes an arbitrary literal
+retained-root finset to `[1,s]` by extending an explicit finite-set
+equivalence to a permutation of `Nat`. It transports `Hprev` by that same
+permutation and proves equality of the old and new `linesLabeledBy` finsets.
+The normalized residual remains exact-F and witnesses a quotient-stable
+existential retained-class eligibility predicate. The module then places the
+eligible retained class and every actual discarded T class into C301's
+dependent component-class carrier, proves every class-derived count equals
+the corresponding literal C614 block size, and constructs a genuine
+`Proposition516Equation569ActualClassFiber` point.
+
+Independent review passed C614 and C617 after three documentation-only
+strength corrections; C616 passed its mathematical and representation audit
+with one analogous final wording correction. The three production sources
+contain 1,862 lines and 92,767 bytes. Their ctor/projection-inclusive APIs
+contain 49, 3 and 60 declarations, for exactly 112 new registered names. The
+umbrella has 1,481 imports and 3,067 internal edges; trust scans 1,482 Lean
+files. The blueprint contains 12,154 names and the axiom audit contains
+10,001 names using only `propext`, `Classical.choice` and `Quot.sound`.
+
+This closes neither equation (5.61), equation (5.69) nor Proposition 5.16.
+The forward data still depends on a displayed marked representative. Missing
+are an independent RHS quotient-family carrier, covariance and descent of the
+whole forward package, converse disjoint-union exact-F assembly, raw-weight
+component-product factorization, and the justified infinite class-sum
+reindexing. C612 continues the disjoint-union `AllODeletion` construction;
+C618 independently develops marked-family covariance. The pre-existing
+`docs/PARALLEL_WORK_SPLIT.md` edit remains excluded. No push is authorized.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` Its 647-line, 57,409-byte log has
+SHA256
+`2e5dfa4d36f64e5d397bf10030290e269c51bf339abf8a734a36f6a7ad085afc`.
+
 ## CYCLE 303: marked normalized orbit average and quotient descent (2026-09-14)
 
 Base: verified C302 at
