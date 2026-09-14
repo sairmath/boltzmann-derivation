@@ -37122,6 +37122,79 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 307: terminal union carriers and actual marked Penrose factorization (2026-09-14)
+
+Base: verified C306 at
+`517938ded4a2d3b5223ca876acf7d95eb96bec7d`. The locked v3 paper remains
+SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 5.7(2b), the hypothesis of Proposition 5.16, Remark 5.17 and
+equations (5.58)--(5.60) on printed pages 40 and 49--53 were reread for this
+promotion.
+
+`Definition57DisjointUnionTerminalReconstruction.lean` proves that the
+canonical disjoint union of the two selected terminal C-molecules is exactly
+isomorphic, as `MoleculeData`, to the target selected by the existing
+left-then-right recursive complete deletion. The proof records the possible
+right/left presentation exchange explicitly and uses no local-diamond or
+arbitrary-deletion confluence claim. Every deleted cluster is transported on
+all seven raw carriers (atoms, edges, ports, lines, bottom ends, top ends and
+links), with the primitive incidence, layer, lifespan, link, precedence and
+root laws required by the target half of exact cluster reconstruction. An
+explicit target-cluster equality and seven value laws pin every restricted
+map to the ambient isomorphism. The separate summand-to-canonical-union
+interface currently supplies only edge and port fibers; the other five
+summand injections and final deletion-map coherence remain open.
+
+`Definition514CoherentCumulantNormalization.lean` separates the literal
+Proposition-5.16 convention from a stronger implementation assumption. The
+paper package stores a function on each literal finite label carrier,
+carrierwise permutation symmetry and `E_empty = 1`. Cross-carrier naturality
+is a distinct named predicate, never inferred from symmetry. A normalized
+coherent family is explicitly equivalent to the paper package together with
+that extra predicate. A positive-singleton counterexample proves the extra
+predicate is genuinely independent. The canonical empty-normalization
+constructor is documented and proved to create a new coherent family; it
+does not preserve an input cumulant expansion without a separate theorem.
+
+`Definition514MarkedPenroseWeightFactorization.lean` uses genuine component
+root and nonroot carriers to factor the actual equation-(5.42) input into the
+retained `(f^A)^tensor E_H` factor and normalized empty-marked single factors.
+The remaining Penrose-operator product law (5.59) is an explicit pointwise
+certificate. Componentwise `L1` plus that certificate proves ambient
+integrability and the fixed-root integral product (5.60); the exact nonroot
+count identity then combines the epsilon powers and proves the production
+Penrose-summand product. A final abstract scalar-average matching premise
+connects this value to the existing canonical class-fiber term. That premise
+has no pointwise raw-term provenance, so the global orbit/descent reindexing
+(5.61) remains open and no aggregate identity is used termwise.
+
+The three sources contain 2,280 lines and 113,086 bytes. Their SHA256 values
+are frozen in `STATEMENT_FREEZE.md`; the sorted three-source checksum-manifest
+SHA256 is
+`b29db63c9a120fc80996f36cc8e437ac73da17f462e1c1032320d17f5e734e65`.
+Their ctor/projection-inclusive APIs contain 65, 33 and 45 declarations,
+respectively, for exactly 143 new registrations. Independent semantic review,
+targeted trust-zero compilation and 143/143 public trust checks pass using
+only `propext`, `Classical.choice` and `Quot.sound`.
+
+This cycle closes neither the finite-family inverse assembly nor equation
+(5.61), full Proposition 5.16, Proposition 3.25 or Theorem 1. The independently
+reviewed C622 candidate now constructs every independent RHS realization and
+the arbitrary-root-to-normalized eligible retained-class bridge; its final
+review passes and it remains outside this freeze for the next promotion.
+C625 separately owns the five
+missing summand cluster carriers. The pre-existing edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains excluded. No push is authorized.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,145 jobs, checked 1,489
+umbrella modules and 3,086 internal edges, trust-scanned 1,490 Lean files,
+audited 10,497 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,650 blueprint
+declarations. The log has 646 lines and 57,327 bytes; SHA256:
+`a4595dbc91a45c42a4cbb5a86841745566892c0654ca17611270d2a109eccb6f`.
+
 ## CYCLE 306: marked-family descent and disjoint-union deleted edges (2026-09-14)
 
 Base: verified C305 at

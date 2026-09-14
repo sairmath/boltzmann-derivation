@@ -19461,6 +19461,35 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 307: terminal union and marked Penrose source map (2026-09-14)
+
+Locked source: Definition 5.7(2b), Proposition 5.16's input convention,
+Remark 5.17 and equations (5.58)--(5.60) on printed pages 40 and 49--53 of
+the v3 paper. The implementation base is verified C306 at
+`517938ded4a2d3b5223ca876acf7d95eb96bec7d`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Concrete combined-deletion terminal presentation | `AllODeletion.disjointUnionToCMoleculeTargetIso`, `definition57DisjointUnionTerminalClusterCarrierIso` | The canonical union of the two selected terminal targets is fully isomorphic to this recursive combined deletion target. It does not compare arbitrary deletion sequences. |
+| Seven deleted-cluster carrier restrictions | `Definition57TerminalReconstruction.DeletedClusterCarrierIso`, `Definition57TerminalReconstruction.deletedClusterCarrierIsoOfDataIso` | Atom, edge, port, line, both end and link fibers plus primitive laws are restricted from one ambient isomorphism. Individual summand-to-union injection is presently proved only for edge and port. |
+| Proposition-5.16 input convention | `Definition514Proposition516CumulantConvention`, `Definition514Proposition516CumulantConvention.CrossCarrierNatural`, `definition514NormalizedRelabelingCoherentCumulantEquivConventionWithCrossCarrier` | Carrierwise symmetry and `E_empty = 1` are exact paper data. Cross-carrier naturality is an additional implementation premise; a counterexample proves it is not implied. |
+| Actual bracketed input in (5.60) | `definition514CanonicalMarkedEquation542Input_factorization`, `definition514CanonicalMarkedAssembleAmbient_markedConfiguration` | Genuine component carriers split the retained joint cumulant input from empty-marked single tensor factors. No Penrose product is inferred at this step. |
+| Conditional actual fixed-root (5.60) | `Definition514CanonicalMarkedEquation559Certificate`, `definition514CanonicalMarkedEquation560_fixedRoot_integral_factorization`, `definition514CanonicalMarkedPenroseSummand_fixedRoot_factorization` | The missing pointwise Penrose operator identity (5.59) is explicit. Component `L1` derives ambient `L1`; the exact nonroot-count law combines epsilon powers. |
+| Canonical class-fiber endpoint | `Definition514CanonicalMarkedPenroseClassAverageBridge`, `definition514CanonicalMarkedPenroseSummand_eq_canonicalClassFiberTerm` | An abstract scalar-average matching premise reaches the existing canonical fiber. It supplies no pointwise raw-term provenance and is not the global independent-carrier reindexing (5.61). |
+
+The three sources contain 2,280 lines, 113,086 bytes and exactly 143 new
+public declarations. Remaining arrows are the five non-edge/port summand
+carrier injections, full finite-family exact-F assembly, raw-term provenance,
+global (5.61), Proposition 5.16 and its later consumers.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,145 jobs, checked 1,489
+umbrella modules and 3,086 internal edges, trust-scanned 1,490 Lean files,
+audited 10,497 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,650 blueprint
+declarations. The log has 646 lines and 57,327 bytes; SHA256:
+`a4595dbc91a45c42a4cbb5a86841745566892c0654ca17611270d2a109eccb6f`.
+
 ## CYCLE 306: marked-family descent and union deleted-edge source map (2026-09-14)
 
 Locked source: Definition 3.3, Definition 5.7(2b)--(2c), Definition 5.14,

@@ -14325,6 +14325,53 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 307: terminal union and marked Penrose-factorization handoff (2026-09-14)
+
+Start from verified C306 commit
+`517938ded4a2d3b5223ca876acf7d95eb96bec7d`; locked-paper SHA256 is
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Production adds `Definition57DisjointUnionTerminalReconstruction`,
+`Definition514CoherentCumulantNormalization` and
+`Definition514MarkedPenroseWeightFactorization`.
+
+The terminal-union module gives a full `MoleculeDataIso` from the canonical
+union of the selected terminal summands to the actual target of the explicit
+recursive combined deletion. It transports every deleted-cluster raw carrier
+and primitive target law, and every restricted equivalence is tied to the
+ambient isomorphism by a value field. This is not confluence between arbitrary
+deletion paths. It also is not yet a standalone summand-cluster assembly:
+only the summand edge and port fibers have been injected into the canonical
+union; atom, line, end and link fibers plus deletion-map coherence remain.
+
+The cumulant module records the exact fixed-carrier symmetry and empty-value
+convention from Proposition 5.16. The cross-carrier law used by the marked
+implementation is separate, and its equivalence bridge is explicit. Do not
+erase this distinction or claim Remark 5.17 follows from symmetry.
+
+The marked-factorization module proves actual equation-(5.42) input locality,
+derives ambient `L1` and the fixed-root (5.60) integral product from a named
+pointwise (5.59) certificate, and combines the exact epsilon powers. Its last
+class-fiber endpoint additionally assumes only abstract scalar-average
+matching. It carries no raw-term provenance. The next analytic task is to tie
+those raw terms pointwise to the Penrose summands and then prove the global
+independent-carrier reindexing (5.61); neither is closed here.
+
+The batch is 2,280 lines / 113,086 bytes / 143 exact public declarations
+(`65 + 33 + 45`), with sorted manifest SHA256
+`b29db63c9a120fc80996f36cc8e437ac73da17f462e1c1032320d17f5e734e65`.
+All targeted strict builds, full public audits and independent reviews pass.
+C622's independent RHS realization/normalization bridge is the next reviewed
+promotion candidate; C625 owns the remaining summand carriers. Preserve and
+exclude `docs/PARALLEL_WORK_SPLIT.md`. Do not push.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,145 jobs, checked 1,489
+umbrella modules and 3,086 internal edges, trust-scanned 1,490 Lean files,
+audited 10,497 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,650 blueprint
+declarations. The log has 646 lines and 57,327 bytes; SHA256:
+`a4595dbc91a45c42a4cbb5a86841745566892c0654ca17611270d2a109eccb6f`.
+
 ## CYCLE 306: marked-family descent and union deleted-edge handoff (2026-09-14)
 
 Start from verified C305 commit

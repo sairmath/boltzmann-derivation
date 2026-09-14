@@ -23221,6 +23221,55 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 307: terminal union and marked Penrose statement freeze (2026-09-14)
+
+Base commit:
+`517938ded4a2d3b5223ca876acf7d95eb96bec7d`. Locked paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen sources:
+
+- `Definition57DisjointUnionTerminalReconstruction.lean`: 911 lines,
+  42,867 bytes, SHA256
+  `e99b180d0b46bb4f9c1b6cf26ef5a85637b97f8e9d9d4fee323ddb7ce868a693`;
+- `Definition514CoherentCumulantNormalization.lean`: 357 lines,
+  16,737 bytes, SHA256
+  `224fe438fea9a2c41114d935eef72ad47e9fd34754d6dd298ecf5dc84674ffa6`;
+- `Definition514MarkedPenroseWeightFactorization.lean`: 1,012 lines,
+  53,482 bytes, SHA256
+  `12228437cf23367d5be563897272ca703b255309260f5a9511ffa14538a2b23d`.
+
+The sorted three-source checksum-manifest SHA256 is
+`b29db63c9a120fc80996f36cc8e437ac73da17f462e1c1032320d17f5e734e65`.
+The exact ctor/projection-inclusive public census is 65, 33 and 45 names,
+respectively, for 143 registrations in each public registry.
+
+The terminal target is frozen only for the concrete recursive combined
+deletion. The seven deleted-cluster fibers are exact restrictions of its
+ambient data isomorphism. Only edge and port are currently transported from
+an individual summand cluster into the canonical terminal union.
+
+The Proposition-5.16 convention is frozen as fixed-carrier symmetry plus
+`E_empty = 1`; cross-carrier naturality remains a separate extra premise.
+The marked Penrose endpoint is conditional on the explicit pointwise (5.59)
+certificate and component integrability. Its class-fiber endpoint also uses
+an abstract scalar-average equality package without raw-term provenance.
+
+This freeze contains no global (5.61) inverse, complete standalone cluster
+reconstruction family, full Proposition 5.16, Proposition 3.25 or Theorem 1.
+It has no Scratch import. Strict trust-zero compilation, independent paper/API
+review and all 143 public axiom checks pass with only `propext`,
+`Classical.choice` and `Quot.sound`. The unrelated
+`docs/PARALLEL_WORK_SPLIT.md` edit is excluded.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,145 jobs, checked 1,489
+umbrella modules and 3,086 internal edges, trust-scanned 1,490 Lean files,
+audited 10,497 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,650 blueprint
+declarations. The log has 646 lines and 57,327 bytes; SHA256:
+`a4595dbc91a45c42a4cbb5a86841745566892c0654ca17611270d2a109eccb6f`.
+
 ## CYCLE 306: marked-family descent and union deleted-edge statement freeze (2026-09-14)
 
 Base commit:
