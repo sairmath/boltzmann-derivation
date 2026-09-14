@@ -251,7 +251,7 @@ theorem portForm_fixed_mono (M : RawIncidence) (hpath : M.LinePathWellFormed)
     · -- both broken: the decoration only depends on the atom kind and side
       rw [← M.portForm_eq_of_both_broken hS hT]
       exact hfix
-  
+
 /-! ## The degree law -/
 
 /-- The ports of an atom at which a cut creates a new fixed end. -/
