@@ -14325,6 +14325,47 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 328: Definition-7.3 actual phase-attachment handoff (2026-09-14)
+
+Start from verified C327 commit `5d5eace`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `incomingPhasePair` and `outgoingPhasePair` in the
+`RawIncidence.Definition73AtomBranchPresentation` namespace to read the
+actual all-edge phase tuple at the four literal `portEdge` coordinates. Use
+`kernelInputCoordinates` and `kernelOutputCoordinates` for the exact local
+kernel carrier orders; the latter reads the real time at the selected atom.
+
+`Definition73AllEdgeRealAssociatedVariables` is only a reader carrier. Never
+replace the `E_*` phase block in equation (7.6) by this all-edge block.
+`phaseTimeRegularContactFiber_eq_or_eq_map` compares two presentations under
+`LinePathWellFormed`: it returns literal equality or a literal outgoing
+branch-swap pushforward, not unconditional measure equality.
+
+The source has 404 lines / 17,145 bytes / 39 registered declarations, SHA256
+`3dbeee19e1c84bacb4c76b035776440c51d65a3ea3249d73ac685e1939d99b96`.
+Strict production compilation is silent. The 49-line, 2,085-byte exact audit
+source has SHA256
+`22b977e66344061175d185b68b21904c67898a6bb5025f41a1b6764387f58b7b`;
+its 117-line, 6,267-byte output has SHA256
+`b4fe902f2e017096a88bd81c00c91225b0d6a594ce7620ce0bb476a84b4f091c`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Two independent
+reviews are PASS, with no Cutting dependency. Final staged verification
+passes all ten gates: 10,172 build jobs, 1,517 trust-scanned Lean files,
+1,516 production modules with 3,123 internal edges, 11,425 public axiom checks
+and 13,578 blueprint declarations. The 646-line, 57,320-byte verification log
+has SHA256
+`edcdfed7a02502a6f0cf82e52a4ec4d988710e54628aa9059bb9e3461de3d844`
+and ends with `All local verification checks passed.`
+
+Next add the explicit fixed-parameter fiber bridge from a star-edge phase
+tuple to the all-edge tuples agreeing with supplied fixed-edge values. Only
+after that bridge may top-output insertion be specialized to the case where
+both selected top edges belong to `E_*` (automatic for a full molecule).
+Shared bonds still rule out a naive atom product. No complete `Delta_n`,
+(7.15), Proposition 7.5 or Theorem 1 is supplied. Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 327: Definition-7.3 simultaneous branch-swap handoff (2026-09-14)
 
 Start from verified C326 commit `09c2d5a`; locked-paper SHA256 remains

@@ -37122,6 +37122,65 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 328: actual all-edge phase attachment and local-fiber covariance (2026-09-14)
+
+Base: verified C327 at `5d5eace`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3(1)--(2), printed page 64, was reread at its literal edge phase
+variables and the matched bottom/top serial edge pairs of each atom.
+
+`Definition73AllEdgePhaseAttachment.lean` attaches C326's raw-port branch
+presentation to actual molecule edge coordinates. `incomingEdgePair` and
+`outgoingEdgePair` apply `portEdge` to the two displayed bottom and top ports.
+The corresponding phase readers evaluate a genuine
+`Definition73AllEdgePhaseConfiguration` at exactly those four raw edges, with
+coordinate simp laws and Borel measurability proved explicitly.
+
+`Definition73AllEdgeRealAssociatedVariables` is intentionally only a reader
+carrier: all literal edge phases paired with a real time at every actual
+atom. It is not identified with equation (7.6)'s integration carrier, whose
+phase coordinates are restricted to `E_*`. The kernel input reader retains
+the supplied diameter and extracts the two incoming phases; the output reader
+extracts the two outgoing phases and the literal real time of the selected
+atom. Both maps are measurable and all component formulas are frozen.
+
+Direct presentations give identical incoming and outgoing readers.
+Simultaneously swapped presentations give exactly `Prod.swap` of both phase
+pairs while retaining diameter and time. These coordinate identities combine
+with C327 to prove equality of the local phase-before-time regular-contact
+fiber in the direct case and the correctly oriented output-swap pushforward
+in the swapped case. Under only `LinePathWellFormed`, any two supplied
+presentations therefore satisfy the explicit equality-or-pushforward
+dichotomy. This is covariance, not equality after erasing the output labels.
+
+The production source has 404 lines / 17,145 bytes / SHA256
+`3dbeee19e1c84bacb4c76b035776440c51d65a3ea3249d73ac685e1939d99b96`.
+All 39 public declarations are registered in source order in both registries.
+Strict production compilation is silent. The 49-line, 2,085-byte exact audit
+source has SHA256
+`22b977e66344061175d185b68b21904c67898a6bb5025f41a1b6764387f58b7b`;
+its 117-line, 6,267-byte output has SHA256
+`b4fe902f2e017096a88bd81c00c91225b0d6a594ce7620ce0bb476a84b4f091c`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. Two fresh
+independent semantic/API reviews are PASS. The import closure contains no
+`Molecule.Cutting.*`.
+
+Final staged verification passes all ten gates: 10,172 build jobs, 1,517
+trust-scanned Lean files, 1,516 production modules with 3,123 internal edges,
+11,425 public axiom checks and 13,578 blueprint declarations. The 646-line,
+57,320-byte verification log has SHA256
+`edcdfed7a02502a6f0cf82e52a4ec4d988710e54628aa9059bb9e3461de3d844`
+and ends with `All local verification checks passed.`
+
+This cycle performs no write or insertion into the all-edge or `E_*` phase
+carrier. In a non-full molecule a selected top edge may be fixed, so arbitrary
+outgoing-pair insertion remains invalid without an explicit fixed-fiber
+compatibility condition. Shared bonds still prevent a naive atom-wise
+product. There is no global presentation choice, full `Delta_n`, equation
+(7.15), physical exceptional-set theorem, `I_M`, Proposition 7.5 or Theorem 1.
+The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains preserved and
+unstaged. No push is authorized.
+
 ## CYCLE 327: local simultaneous branch-swap covariance (2026-09-14)
 
 Base: verified C326 at `09c2d5a`. The locked v3 paper remains SHA256

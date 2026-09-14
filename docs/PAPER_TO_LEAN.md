@@ -19461,6 +19461,43 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 328: Definition-7.3 actual phase-attachment source map (2026-09-14)
+
+Locked source: Definition 7.3(1)--(2), especially the edge-indexed phase
+variables and the matched bottom/top serial edge pairs at an atom, printed
+page 64. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Complete reader carrier | `Definition73AllEdgeRealAssociatedVariables` | Pairs phases on every literal raw edge with real times on every literal atom. This is a reader carrier only, not the `E_*` integration carrier in (7.6). |
+| Literal branch edges | `incomingEdgePair`, `outgoingEdgePair` and their component laws | Applies `portEdge` to the actual bottom/top ports selected by a C326 presentation; no edge or line renaming occurs. |
+| Literal phase extraction | `incomingPhasePair`, `outgoingPhasePair`, their component laws and measurability theorems | Evaluates one all-edge phase tuple at the four selected raw edges. It is projection only, with no output insertion. |
+| Local kernel readers | `kernelInputCoordinates`, `kernelOutputCoordinates`, their component laws and measurability theorems | Reads `(epsilon,incoming phases)` and `(outgoing phases,atom time)` in the exact carrier orders used by the existing local kernel chain. |
+| Presentation coordinate covariance | the six `*_eq_of_direct` and `*_eq_branchSwap_of_simultaneouslySwapped` phase/input/output theorems | Direct presentations agree; simultaneous branch exchange swaps both phase pairs while preserving diameter and atom time. |
+| Actual-input local fiber | `phaseTimeRegularContactFiber`, `phaseTimeRegularContactFiber_eq_of_direct`, `phaseTimeRegularContactFiber_eq_map_of_simultaneouslySwapped`, `phaseTimeRegularContactFiber_eq_or_eq_map` | Evaluates the existing phase-before-time kernel at actual incoming edge phases. For any two presentations, `LinePathWellFormed` yields equality or the explicit output-swap pushforward. |
+
+The production source has 404 lines / 17,145 bytes / 39 registered public
+declarations, SHA256
+`3dbeee19e1c84bacb4c76b035776440c51d65a3ea3249d73ac685e1939d99b96`.
+Strict production compilation is silent. The 49-line, 2,085-byte exact audit
+source has SHA256
+`22b977e66344061175d185b68b21904c67898a6bb5025f41a1b6764387f58b7b`;
+its 117-line, 6,267-byte output has SHA256
+`b4fe902f2e017096a88bd81c00c91225b0d6a594ce7620ce0bb476a84b4f091c`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Two independent
+reviews are PASS; no `Molecule.Cutting.*` occurs in the import closure. Final
+staged verification passes all ten gates: 10,172 build jobs, 1,517
+trust-scanned Lean files, 1,516 production modules with 3,123 internal edges,
+11,425 public axiom checks and 13,578 blueprint declarations. The 646-line,
+57,320-byte verification log has SHA256
+`edcdfed7a02502a6f0cf82e52a4ec4d988710e54628aa9059bb9e3461de3d844`
+and ends with `All local verification checks passed.`
+
+This map contains no arbitrary phase insertion, fixed-end compatibility
+bridge, atom-wise independent product, shared-bond gluing, complete
+`Delta_n`, equation (7.15), Proposition 7.5 or Theorem 1.
+
 ## CYCLE 327: Definition-7.3 simultaneous branch-swap source map (2026-09-14)
 
 Locked source: the C- and O-atom local distributions in Definition 7.3(2),
