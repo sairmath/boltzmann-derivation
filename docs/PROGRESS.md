@@ -37122,6 +37122,62 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 343: descendant-first scheduled fixed-state kernel composition (2026-09-14)
+
+Base: verified C342 at `583efdc`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3, Remark 7.4(3) and Proposition 7.5 proof parts 2--3, printed
+pages 64--67, were reread at the temporary total atom order and successive
+removal of its smallest atom.
+
+`Definition73ScheduledFixedStateKernel.lean` constructs the first concrete
+finite state recursion from C338 and C340. Its inputs retain a complete atom
+branch-presentation family, global line-path well-formedness, an explicit
+precedence-respecting atom linearization, `epsilon`, and the literal fixed
+phase block. The transition at one schedule index is exactly that atom's
+compatible state-only update kernel; selecting `schedule.indexOf atom`
+recovers the atom transition definitionally, and each one-step kernel is
+s-finite.
+
+`List.ofFn` supplies an explicit representation bridge from the schedule's
+`Fin atomCount` enumeration to C338's kernel list. Exact length and `get` laws
+exclude a hidden permutation. Prefixes are indexed by
+`Fin (atomCount + 1)`, so zero and the full length are both represented.
+The zero prefix is `Kernel.id`; advancing from `i` to `i+1` appends exactly
+the transition at `schedule.atomAt i`, which C338's convention executes last.
+Exact fiber-bind and nonnegative-integral successor laws record this direction,
+and the full kernel equals the maximal prefix, including the empty molecule.
+
+Because the schedule extends the transitive `Precedes child parent` relation,
+all descendants execute before their parents. This is nevertheless a recursion
+on one unchanged original-molecule state carrier. It does not implement the
+paper's deletion/reindexing induction, impose a layer window or chronological
+sector on generated times, or remove possible compatibility mass loss.
+Prefix/full s-finite closure is also left as a separate next lemma. No Markov,
+schedule-independence, complete `Delta_n`, equation (7.15), Proposition 7.5 or
+Theorem 1 is claimed.
+
+The frozen production source has 283 lines / 13,242 bytes / SHA256
+`6ed6471093a035349a336e7397c77c715415825f6a867d93144b67ba7ee46fec`.
+All 13 public declarations are registered exactly once in source order.
+Worker and root strict trust-zero compilation are silent and the named build
+succeeds with 8,726 jobs. Independent semantic review is CLOSED PASS. The
+15-line, 1,296-byte audit source has SHA256
+`f932ad808d47edf8072b5ac9526fdf84c72c1752f4f4a6f90acd6e1cd1470184`;
+its 39-line, 1,868-byte output has SHA256
+`754dfee47e15c6e6c0291305b784b6f7405042e3d541fdf091f31ca2c5c621f3`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes all ten gates: 10,187 build jobs, 1,532
+trust-scanned Lean files, 1,531 production modules with 3,142 internal edges,
+11,800 public axiom checks and 13,953 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,328-byte log has SHA256
+`2194265ecc84450bf3ac8318750ba308eba49740de18a2726c5dcb5a4f6979df`
+and ends with `All local verification checks passed.` The unrelated edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 342: exact local closed-window contact identity boundary for equation (7.15) (2026-09-14)
 
 Base: verified C341 at `d2c8fe0`. The locked v3 paper remains SHA256

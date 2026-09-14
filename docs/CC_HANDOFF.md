@@ -14325,6 +14325,36 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 343: scheduled fixed-state kernel handoff (2026-09-14)
+
+Start from verified C342 commit `583efdc`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition73ScheduledFixedStateKernelList` as the exact bridge from an
+explicit C336 atom schedule to C338's forward kernel composition. Its `get`
+law identifies list index `i` with the compatible C340 state transition at
+`schedule.atomAt i`. The prefix successor theorem, its fiber-bind law and its
+`lintegral` law are the authoritative execution-direction statements. The
+full kernel is the prefix at `Fin.last atomCount`.
+
+The input presentation family is deliberate; deriving one requires a separate
+two-bottom-ports existence premise. Every transition acts on the unchanged
+original molecule carrier and the compatibility restriction may lose mass.
+Do not identify this recursion with the paper's deletion/reindexing induction,
+and do not infer chronological time support, composite s-finiteness, Markov
+normalization or schedule independence.
+
+The frozen source has 283 lines / 13,242 bytes / 13 declarations, SHA256
+`6ed6471093a035349a336e7397c77c715415825f6a867d93144b67ba7ee46fec`.
+Strict compilation, named build, exact audit and independent review pass.
+Final staged ten-gate verification passes with 10,187 build jobs, 1,532 trust
+files, 1,531 production modules, 3,142 import edges, 11,800 public axiom checks
+and 13,953 blueprint declarations. The 646-line, 57,328-byte log has SHA256
+`2194265ecc84450bf3ac8318750ba308eba49740de18a2726c5dcb5a4f6979df`
+and ends with `All local verification checks passed.` The next safe local
+extensions are composite s-finite closure and exact window-restricted atom
+transitions. Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 342: local equation-(7.15) contact-boundary handoff (2026-09-14)
 
 Start from verified C341 commit `d2c8fe0`; locked-paper SHA256 remains
