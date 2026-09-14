@@ -3,8 +3,12 @@
 Locked source: arXiv:2408.07818v3 (Deng-Hani-Ma), SHA256
 `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
 
-Branch `claude/section12-ud-reduction`. Every batch below passed, before its
-commit, a strict `--trust=0 -DwarningAsError=true -DautoImplicit=false`
+Main integrates only the independently reviewed five-commit prefix of branch
+`claude/section12-ud-reduction`, through commit `75af9a0`. Later commits on that
+branch are not part of this status or the production tree because their
+Section 12 models retain unresolved source-fidelity defects. Every integrated
+batch passed, before its commit, a strict
+`--trust=0 -DwarningAsError=true -DautoImplicit=false`
 compilation of each new module, registration of every new public declaration in
 `scripts/AxiomAudit.lean` and `blueprint/lean_decls`, and the full ten-gate
 `scripts/verify.sh`. No `sorry`, no project axiom: the axiom audit reports only
@@ -25,7 +29,7 @@ All new code lives under `Boltzmann/Molecule/Cutting/` in namespace
 | Ordered ov-segment atoms | `Cutting/SegmentOrder.lean` | `OvSegment.atomsLowToHigh`, `OvSegment.cutAtomsHighToLow` |
 | Definition 8.3, cutting | `Cutting/Cut.lean` | `segmentAtoms`, `SegmentIntact`, `portForm`, `degreeIn`, `SeesAtom`, `piecePortForm`, `pieceDegree` |
 | Remark 8.7, Remark 8.6(2), degree law | `Cutting/CutEffect.lean` | `segmentAtoms_subset_singleton_of_fixed`, `portForm_fixed_mono`, `degreeIn_add_card_newlyFixedPortsAt`, `exists_cut_atom_of_mem_newlyFixedPortsAt` |
-| Lemma 8.5 | `Cutting/CutRegular.lean` | `isRegularIn`, `isRegularInPiece` |
+| Lemma 8.5, cutting-as-fixed/free halves; O-deletion remains open | `Cutting/CutRegular.lean` | `isRegularIn`, `isRegularInPiece` |
 | Linearity of a maximal ov-segment | `Cutting/SegmentLinear.lean` | `serialAt_unique_of_same_line`, `reflTransGen_oSerialNext_total`, `not_both_sides_on_segment_of_cAtom` |
 | Remark 8.6(2), directed | `Cutting/CutDirection.lean` | `seesAtom_of_cAtom_bottom`, `seesAtom_of_cAtom_top`, `OvParentIn` |
 | Proposition 10.4(2) consequences | `Cutting/CutSingle.lean` | `NoTwoOvSegments`, `card_newlyFixedPortsAt_erase_le_one`, `degreeIn_erase_bounds` |
@@ -73,21 +77,23 @@ one for complete executions.
 
 ## Remaining gaps
 
-1. **Proposition 12.2(3).** Needs the counting invariant `#bo/fr - 3|M|` of
+1. **Lemma 8.5, O-deletion half.** The two cutting halves are proved, but the
+   separate claim that regularity is preserved after deleting an O-atom is not.
+2. **Proposition 12.2(3).** Needs the counting invariant `#bo/fr - 3|M|` of
    identity (12.1) along a run, together with the tree and cycle input.
-2. **Proposition 12.2(4).** Needs Definition 9.4 (good, normal and bad
+3. **Proposition 12.2(4).** Needs Definition 9.4 (good, normal and bad
    molecules) and Definition 8.9 splitting, neither of which is formalized
    here.
-3. **Deliverables C2, C3, C4 of the handoff.** Section 11.6 and Proposition
+4. **Deliverables C2, C3, C4 of the handoff.** Section 11.6 and Proposition
    11.24 support, Lemmas 12.6 and 12.7, Definition 12.8 with Proposition 12.9,
    Propositions 12.10, 12.3, 12.5, 12.11, the layer selection of Definition
    12.12 with Proposition 12.13, Definition 12.14 with Proposition 12.15 and
    inequalities (12.23) to (12.25), and Definition 12.16 with Proposition 12.17
    are all untouched.
-4. **Definitions 8.9, 8.10, 8.12, 8.16.** Splitting, operation sequences,
+5. **Definitions 8.9, 8.10, 8.12, 8.16.** Splitting, operation sequences,
    variable transformation and the ordering of components after cutting are not
    formalized. They are needed for Proposition 12.2(4) and for Section 13.
-5. **Proposition 10.4(2)** is carried as the named hypothesis
+6. **Proposition 10.4(2)** is carried as the named hypothesis
    `NoTwoOvSegments` rather than derived; it belongs to Section 10.
 
 ## Verification recipe
