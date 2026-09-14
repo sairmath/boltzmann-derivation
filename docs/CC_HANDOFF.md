@@ -14325,6 +14325,44 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 309: terminal summand carrier handoff (2026-09-14)
+
+Start from verified C308 commit
+`59e3fce12a57f226029efebd5d45496fc400b7e2`; locked-paper SHA256 is
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Production adds `Definition57TerminalSummandCarrierGluing`.
+
+Use its left/right atom, line, bottom-end, top-end and link equivalences
+together with the edge/port value laws to obtain exact maps on all seven
+deleted-cluster carriers from either terminal summand into the canonical
+terminal union. Bottom and top ends are mapped through their actual endpoint
+predicates, not a finite-cardinality argument.
+
+`Definition57DeletedClusterSevenCarrierEquiv` is deliberately only a carrier
+package. The two terminal constructors compose it with C307's ambient
+`AllODeletion.disjointUnionToCMoleculeTargetIso` and therefore reach the
+actual recursively selected target. They do not supply primitive incidence,
+layer, link, order or root commuting laws; do not use them as a full exact
+cluster reconstruction family. Target-cluster image equality and combined
+source deletion edge/line-map coherence are also still open.
+
+The production file is 1,479 lines / 72,574 bytes / 56 exact public
+declarations, SHA256
+`7b6e06ad4d1827eb29524ff04f78be1b1ce99fe33e5acb51285e8b0130eaf56b`;
+the one-source manifest SHA256 is
+`c3320cb2ef724f194795418dbed61fe3cd6ec4cafd85aea17ef82613765a3a87`.
+Independent final review and production trust-zero audit pass. C626 and C627
+own the independent raw-provenance and finite-assembly routes. Preserve and
+exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,147 jobs, checked 1,491
+umbrella modules and 3,090 internal edges, trust-scanned 1,492 Lean files,
+audited 10,696 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,849 blueprint
+declarations. The log has 646 lines and 57,387 bytes; SHA256:
+`961c889a7acf516f40796c1b5aecc4941e75bff649aa7be97c1307aeb2725708`.
+
 ## CYCLE 308: independent equation-(5.61) carrier handoff (2026-09-14)
 
 Start from verified C307 commit

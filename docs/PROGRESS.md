@@ -37122,6 +37122,64 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 309: seven terminal summand carrier equivalences (2026-09-14)
+
+Base: verified C308 at
+`59e3fce12a57f226029efebd5d45496fc400b7e2`. The locked v3 paper remains
+SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 5.7(2b) and the component reconstruction used in the proof of
+Proposition 5.16 on printed pages 40 and 52--53 were reviewed for this
+promotion.
+
+`Definition57TerminalSummandCarrierGluing.lean` completes the raw-carrier
+part of the terminal disjoint-union seam left by C307. For each left or right
+terminal deleted cluster it constructs exact equivalences onto the
+corresponding fiber in the canonical terminal union for atoms, lines, bottom
+ends, top ends and links. Every new equivalence computes to the literal raw
+disjoint-union injection. Value laws are also supplied for the existing edge
+and port equivalences, so all seven carrier maps are pinned to their ambient
+maps rather than identified through cardinality.
+
+The bottom- and top-end coproduct equivalences are proved by endpoint
+predicates and injectivity/surjectivity of the raw edge coproduct map. They use
+no finiteness, cardinality or nonemptiness shortcut. The structure
+`Definition57DeletedClusterSevenCarrierEquiv` packages the seven independent
+carrier equivalences, supports composition, and embeds any full C307 carrier
+isomorphism. Left and right packages are then composed through
+`AllODeletion.disjointUnionToCMoleculeTargetIso` to reach the actual terminal
+target selected by the recursive combined deletion.
+
+This package intentionally contains no primitive incidence, layer, lifespan,
+link, precedence or root commuting laws. It also does not identify the
+selected target cluster with the combined source-deletion cluster image or
+prove source deletion edge/line-map coherence. Those are the remaining
+structure-level reconstruction obligations; no complete Definition-5.7
+cluster reconstruction family, Penrose multiplicativity, Proposition 5.16 or
+Theorem 1 is claimed.
+
+The production source has 1,479 lines and 72,574 bytes, SHA256
+`7b6e06ad4d1827eb29524ff04f78be1b1ce99fe33e5acb51285e8b0130eaf56b`.
+Its API contains 48 authored declarations and eight explicitly audited
+constructor/projection declarations, for exactly 56 public registrations.
+The single-source checksum-manifest SHA256 is
+`c3320cb2ef724f194795418dbed61fe3cd6ec4cafd85aea17ef82613765a3a87`.
+Independent semantic/API review, production strict compilation and all 56
+public trust checks pass using only `propext`, `Classical.choice` and
+`Quot.sound`.
+
+C626 continues the raw Penrose-term provenance route and C627 continues the
+finite-family exact-F assembly route. The pre-existing edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains excluded. No push is authorized.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,147 jobs, checked 1,491
+umbrella modules and 3,090 internal edges, trust-scanned 1,492 Lean files,
+audited 10,696 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,849 blueprint
+declarations. The log has 646 lines and 57,387 bytes; SHA256:
+`961c889a7acf516f40796c1b5aecc4941e75bff649aa7be97c1307aeb2725708`.
+
 ## CYCLE 308: independent marked component carrier and realization (2026-09-14)
 
 Base: verified C307 at
