@@ -37122,6 +37122,55 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 340: exact fixed-fiber state mutation for Definition 7.3 (2026-09-14)
+
+Base: verified C339 at `a22cb05`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3 and Proposition 7.5 proof part 3, printed pages 64--67,
+were reread at the sequential update of phases and the actual atom time.
+
+`Definition73FixedStateMutation.lean` now performs the literal mutation on
+the fixed-phase/time state. It reads the current restricted star phase,
+combines it with a compatible phase-before-time local output, inserts the two
+outgoing phases, and overwrites only the actual atom's time. Exact readback
+laws prove the outgoing pair and own time, while all other times and every
+phase edge outside the two-edge output support remain unchanged.
+
+The key representation theorem is an exact commuting square: after the fixed
+fiber proof is forgotten, this mutation is proved exactly equal to the existing
+raw all-edge phase/time update. Its phase proof handles star and fixed-end edges
+separately; compatibility supplies the two possible fixed top-edge cases and
+the old fiber agreement supplies every other fixed edge. Thus no equality of
+the fixed and unrestricted carriers is assumed.
+
+The compatible local-output kernel is then coupled to this measurable update
+through C338's state-dependent kernel construction. Both retained-output and
+state-only fibers have exact pushforward and nonnegative-integral laws and are
+s-finite. The compatible restriction can still lose mass: this cycle proves
+no support, normalization, Markov property, scheduled fold, equation (7.15),
+Proposition 7.5 or Theorem 1.
+
+The frozen production source has 470 lines / 22,540 bytes / SHA256
+`fa1a8eb5174a85a2bac9752107177740a1bde2d5b502633ed47ca2dd02cca5a0`.
+All 21 explicit public declarations are registered exactly once in source
+order in both registries. Root strict trust-zero compilation is silent and
+the named module build succeeds with 8,725 jobs. Independent semantic review
+is CLOSED PASS. The exact 23-line audit source has SHA256
+`a38fc7392fa7c1fc231cc7ccd13e7a644a96a830dffbb1ec2c6f715f1f9adf5a`;
+its 63-line, 3,909-byte output has SHA256
+`f30b9e1112cc04df42697394403f4e1eb463c12a466b205f8f4845ad28cb68e6`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes all ten gates: 10,184 build jobs, 1,529
+trust-scanned Lean files, 1,528 production modules with 3,138 internal edges,
+11,767 public axiom checks and 13,920 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,333-byte log has SHA256
+`8cdec6bfd85cac72a79e08f3035284e817dd77dbb1ce0b0ee0f17525189acc2b`
+and ends with `All local verification checks passed.` The unrelated edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 339: all-schedule no-tie partition of the real time domain (2026-09-14)
 
 Base: verified C338 at `0cc6f51`. The locked v3 paper remains SHA256

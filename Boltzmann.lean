@@ -1321,6 +1321,7 @@ import Boltzmann.Molecule.Definition73CompatibleOutputInsertion
 import Boltzmann.Molecule.Definition73DescendantKernelRecursion
 import Boltzmann.Molecule.Definition73EdgeOutputDecomposition
 import Boltzmann.Molecule.Definition73FixedPhaseFiber
+import Boltzmann.Molecule.Definition73FixedStateMutation
 import Boltzmann.Molecule.Definition73InputMeasurability
 import Boltzmann.Molecule.Definition73InputSignIsolation
 import Boltzmann.Molecule.Definition73LebesgueTimeCarrier

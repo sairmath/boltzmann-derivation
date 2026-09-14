@@ -23221,6 +23221,41 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 340: fixed-state-mutation statement freeze (2026-09-14)
+
+Base: verified C339 at `a22cb05`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source: `Boltzmann/Molecule/Definition73FixedStateMutation.lean`,
+470 lines, 22,540 bytes, SHA256
+`fa1a8eb5174a85a2bac9752107177740a1bde2d5b502633ed47ca2dd02cca5a0`.
+
+The freeze contains the exact compatible insertion source read from the
+current fixed state, the literal phase/time mutation and all phase/time
+readback and noninterference laws. The exact forgetful commuting square with
+the existing raw all-edge update is frozen; no carrier identification replaces
+that theorem.
+
+The retained-output and state-only compatible update kernels, their exact
+fibers, nonnegative-integral formulas and s-finite closure are frozen. The
+compatibility restriction remains explicit and may lose mass. No support,
+normalization, Markov, schedule-fold, equation-(7.15), Proposition-7.5 or
+Theorem-1 assertion is present.
+
+Exactly 21 explicit public declarations are frozen and registered once in
+source order. Root strict trust-zero compilation and the named build pass;
+independent semantic review is CLOSED PASS. The exact audit source has 23
+lines / 2,938 bytes / SHA256
+`a38fc7392fa7c1fc231cc7ccd13e7a644a96a830dffbb1ec2c6f715f1f9adf5a`;
+its 63-line, 3,909-byte output has SHA256
+`f30b9e1112cc04df42697394403f4e1eb463c12a466b205f8f4845ad28cb68e6`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Final staged
+ten-gate verification passes with 10,184 build jobs, 1,529 trust-scanned files,
+1,528 production modules, 3,138 import edges, 11,767 public axiom checks and
+13,920 blueprint declarations. The 646-line, 57,333-byte log has SHA256
+`8cdec6bfd85cac72a79e08f3035284e817dd77dbb1ce0b0ee0f17525189acc2b`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 339: all-schedule time-partition statement freeze (2026-09-14)
 
 Base: verified C338 at `0cc6f51`. Locked-paper SHA256:
