@@ -14325,6 +14325,43 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 357: smallest-O-atom deletion handoff (2026-09-14)
+
+Start from verified C356 commit `958bb6d`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Definition75SmallestOAtomRemovalInput` is the authoritative exact input for
+the O branch. Its zero-index atom has no child, both bottom branches are
+literal source free ends, and `deletionResult` is the canonical certified
+Definition-3.10 surgery. Use the two `bottomEndEquiv_*` theorems for exact
+source-to-replacement identities, followed by the separate bonded-upper and
+free-upper classification theorems.
+
+The target is full and has exactly one fewer atom. The auxiliary constructor
+sets `ellMin` and `tMin` definitionally to the removed atom's source layer and
+time. It intentionally requires lowest-layer positivity, schedule layer
+compatibility and strict source associated-domain membership; do not erase or
+derive these from a bare linearization.
+
+Next construct the target schedule as the source order restricted to retained
+atoms, with an explicit equivalence between target indices and positive source
+indices. Separately, the C branch may retag only the soon-to-be-deleted atom
+to O and project the kind-neutral fields. Do not project the resulting
+`sameMaximalOvSegment_iff` back to the original C-source: that assertion is
+false in general.
+
+No C deletion, inherited order, suffix time/phase reindexing, physical
+indicator identity, equations (7.13)/(7.15), Proposition 7.5 or Theorem 1 is
+closed. Preserve `docs/PARALLEL_WORK_SPLIT.md` and do not push without
+authorization.
+
+The staged ten-gate verification passes with 10,201 build jobs, 1,546
+trust-scanned Lean files, 1,545 production modules, 3,169 internal import
+edges, 12,046 public axiom-audited declarations and 14,199 blueprint
+declarations. Its 646-line, 57,335-byte log has SHA256
+`cde8adcbf992dbdd370fac5cf3f3127a1cc26ee1f59809b385ced7aa778f785c`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 356: literal closed schedule-time-domain handoff (2026-09-14)
 
 Start from verified C355 commit `06b048b`; locked-paper SHA256 remains

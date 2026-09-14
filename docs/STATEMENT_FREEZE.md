@@ -23221,6 +23221,48 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 357: smallest-O-atom-removal statement freeze (2026-09-14)
+
+Base: verified C356 at `958bb6d`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition75SmallestOAtomRemovalBoundary.lean`, 455
+lines, 19,584 bytes, SHA256
+`8e625abf1cf44aa7b3c9043044682aeaf00fe3afc0645209043227d7e3c93a8d`.
+
+The freeze contains the exact smallest-O input structure and accessors;
+zero-index no-child and bottom-free/bottom-end theorems; both presentation
+and canonical-site specializations; splice admissibility and the canonical
+deletion result; exact source-bottom-end images; separate replacement
+free/empty classifications; target fullness; exact and strict atom-count
+descent; and target auxiliary parameters with exact layer/time projection
+laws.
+
+The input structure contributes its declaration, constructor and six field
+projections. Together with the 35 following written declarations, exactly 43
+public declarations are frozen and registered in source order. Root and
+worker strict trust-zero compilation are silent, the named build succeeds
+with 8,747 jobs, and independent review is CLOSED PASS. The 48-line,
+4,206-byte audit source has SHA256
+`1e46e40d0e434c970c2b6a5273ac4a1e30271aa4703d270b44847c46fe848d32`;
+its 125-line, 6,179-byte output has SHA256
+`541abf8530ab829e5acdb82d9114290402a2947b7416904d2db1a40408de9410`
+and uses only `propext`, `Classical.choice` and `Quot.sound`.
+
+No C-atom removal, target schedule, remaining-coordinate equivalence,
+phase-space measure transport, indicator identity, equation (7.13), equation
+(7.15), Proposition 7.5 or Theorem 1 is frozen.
+
+Final staged ten-gate verification passes with 10,201 build jobs, 1,546
+trust-scanned Lean files, 1,545 production modules, 3,169 internal import
+edges, 12,046 public axiom-audited declarations and 14,199 blueprint
+declarations. English checks pass for nineteen documentation files and link
+checks for 379 files with eleven local links. The 646-line, 57,335-byte log
+has SHA256
+`cde8adcbf992dbdd370fac5cf3f3127a1cc26ee1f59809b385ced7aa778f785c`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 356: closed-schedule-time-domain statement freeze (2026-09-14)
 
 Base: verified C355 at `06b048b`. Locked-paper SHA256:
