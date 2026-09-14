@@ -37122,6 +37122,58 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 342: exact local closed-window contact identity boundary for equation (7.15) (2026-09-14)
+
+Base: verified C341 at `d2c8fe0`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3, Proposition 7.5 proof part 3 and equation (7.15), printed
+pages 64--67, were reread in full.
+
+`Definition715LocalContactIdentity.lean` isolates the exact local statement
+already justified by the regular-contact kernel. The local event explicitly
+requires a time in the printed closed window
+`[(ell[n]-1) tau, ell[n] tau] ∩ [tMin,+infinity)`, strict incoming affine
+motion, and separation norm exactly `epsilon`. Strict antitonicity of the
+separation norm proves that such an affine contact time is unique.
+
+For an arbitrary time set, the phase-before-time contact kernel's restricted
+nonnegative integral is proved exactly equal to the corresponding indicator
+evaluated at the supplied contact time. Specializing to the printed closed
+window gives the equation-(7.15)-shaped identity; if the supplied contact is
+in that window, the integral evaluates the test at the exact serial C/O output
+and the same time. The complementary no-contact theorem splits between a
+global affine contact outside the window and absence of any global affine
+contact, proving zero in both cases.
+
+This is deliberately a boundary, not full equation (7.15). In the C case the
+paper's `1_col` is a physical collision indicator, and the O case has an
+analogous overlap event. Still missing are the edge-phase, particle-label and
+trajectory alignments, grazing/strictness handling, reverse realizability and
+a measurable physical event-time selector. No ambient endpoint AE theorem is
+transported through the singular Dirac fiber.
+
+The frozen production source has 214 lines / 10,117 bytes / SHA256
+`3e549e8b8fcd149c7c7df492664145e2ae0a97e040c1ea4e502009cb56192dcf`.
+All eight public declarations are registered exactly once in source order.
+Worker and root strict trust-zero compilation are silent and the named build
+succeeds with 8,724 jobs. Independent semantic review is CLOSED PASS. The
+10-line, 749-byte audit source has SHA256
+`3a6d219e2ee0178f0c23c745f8d0647b50c6d9ec13fcb19fdc8d236ad0d9a9af`;
+its 22-line, 1,078-byte output has SHA256
+`b1a83c58f16d28da3e809ae4c815129949909aee0a20418bdc82fc719e5da8f1`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes all ten gates: 10,186 build jobs, 1,531
+trust-scanned Lean files, 1,530 production modules with 3,141 internal edges,
+11,787 public axiom checks and 13,940 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,334-byte log has SHA256
+`63c3370aeae8804e8d4f54c83cbf8ae25ff8b94a214baeb5ab8c181cc2e8d8a3`
+and ends with `All local verification checks passed.` No full equation (7.15),
+complete `Delta_n`, Proposition 7.5 or Theorem 1 is claimed. The unrelated
+edit to `docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push
+is authorized.
+
 ## CYCLE 341: exact removal of the compatible restriction for integrated top edges (2026-09-14)
 
 Base: verified C340 at `4768235`. The locked v3 paper remains SHA256

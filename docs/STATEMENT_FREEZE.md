@@ -23221,6 +23221,41 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 342: local equation-(7.15) contact-boundary statement freeze (2026-09-14)
+
+Base: verified C341 at `d2c8fe0`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source: `Boltzmann/Molecule/Definition715LocalContactIdentity.lean`,
+214 lines, 10,117 bytes, SHA256
+`3e549e8b8fcd149c7c7df492664145e2ae0a97e040c1ea4e502009cb56192dcf`.
+
+The freeze contains the literal closed-window strict affine-contact event,
+its intrinsic unique-time theorem, the arbitrary-set restricted Dirac
+identity and its closed-window specialization. Evaluation at a supplied
+in-window contact and zero evaluation when no local contact lies in the
+window are frozen exactly on the phase-before-time carrier.
+
+The event is not frozen as the paper's physical C-case `1_col` indicator or
+its O-case analogue. Physical phase/label/trajectory alignment, grazing
+handling, reverse realizability and measurable event-time selection remain
+missing. No endpoint-null transport under a singular fiber, full equation
+(7.15), complete `Delta_n`, Proposition 7.5 or Theorem 1 is frozen.
+
+Exactly eight public declarations are frozen and registered once in source
+order. Worker and root strict trust-zero compilation, the named build, exact
+public audit and independent semantic review pass. The audit source has 10
+lines / 749 bytes / SHA256
+`3a6d219e2ee0178f0c23c745f8d0647b50c6d9ec13fcb19fdc8d236ad0d9a9af`;
+its 22-line, 1,078-byte output has SHA256
+`b1a83c58f16d28da3e809ae4c815129949909aee0a20418bdc82fc719e5da8f1`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Final staged
+ten-gate verification passes with 10,186 build jobs, 1,531 trust-scanned files,
+1,530 production modules, 3,141 import edges, 11,787 public axiom checks and
+13,940 blueprint declarations. The 646-line, 57,334-byte log has SHA256
+`63c3370aeae8804e8d4f54c83cbf8ae25ff8b94a214baeb5ab8c181cc2e8d8a3`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 341: compatible-kernel-fullness statement freeze (2026-09-14)
 
 Base: verified C340 at `4768235`. Locked-paper SHA256:
