@@ -1333,6 +1333,7 @@ import Boltzmann.Molecule.Definition73LocalVectorDelta
 import Boltzmann.Molecule.Definition73RadialContactMeasure
 import Boltzmann.Molecule.Definition73RadialTimeKernel
 import Boltzmann.Molecule.Definition73RegularContactKernel
+import Boltzmann.Molecule.Definition73ScheduledFixedStateKernel
 import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 import Boltzmann.Molecule.Definition73SharedBondStateUpdate
 import Boltzmann.Molecule.Definition73TopOutputInsertion

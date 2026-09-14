@@ -19461,6 +19461,35 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 343: Definition-7.3 scheduled-state-kernel source map (2026-09-14)
+
+Locked source: Definition 7.3, Remark 7.4(3) and Proposition 7.5 proof parts
+2--3, printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Scheduled atom transition | `definition73ScheduledFixedStateAtomKernel`, its `indexOf` law and s-finite theorem | Selects C340's compatible fixed-state update at `schedule.atomAt index`; the presentation family and path well-formedness remain explicit inputs. |
+| Enumeration bridge | `definition73ScheduledFixedStateKernelList` and its length/get laws | Converts the literal `Fin atomCount` atom order to a list without permutation or duplication. |
+| Bounded prefixes | `definition73ScheduledFixedStatePrefixKernel`, its zero and successor laws | Represents every cut from zero through full length and appends exactly the next atom kernel. |
+| Sequential integration | the successor apply and `lintegral` theorems | Proves the earlier prefix executes first and the new atom transition is then bound inside it. |
+| Full scheduled composition | `definition73ScheduledFixedStateKernel` and its maximal-prefix theorem | Executes all atom transitions in child-before-parent schedule order, including the empty-carrier case. |
+
+The production source has 283 lines / 13,242 bytes / 13 registered public
+declarations, SHA256
+`6ed6471093a035349a336e7397c77c715415825f6a867d93144b67ba7ee46fec`.
+Strict compilation, named build, exact public audit and independent review
+pass; the audit exposes only `propext`, `Classical.choice` and `Quot.sound`.
+Final staged ten-gate verification passes with 10,187 build jobs, 1,532 trust
+files, 1,531 production modules, 3,142 import edges, 11,800 public axiom checks
+and 13,953 blueprint declarations. The 646-line, 57,328-byte log has SHA256
+`2194265ecc84450bf3ac8318750ba308eba49740de18a2726c5dcb5a4f6979df`
+and ends with `All local verification checks passed.` This source retains the
+original molecule carrier and possible compatibility mass loss; it has no
+deletion/reindexing induction, time-domain restriction, composite s-finite or
+Markov theorem, complete `Delta_n`, equation (7.15), Proposition 7.5 or
+Theorem 1.
+
 ## CYCLE 342: equation-(7.15) local contact-boundary source map (2026-09-14)
 
 Locked source: Definition 7.3 and Proposition 7.5 proof part 3, especially

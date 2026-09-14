@@ -23221,6 +23221,44 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 343: scheduled-fixed-state-kernel statement freeze (2026-09-14)
+
+Base: verified C342 at `583efdc`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73ScheduledFixedStateKernel.lean`, 283 lines,
+13,242 bytes, SHA256
+`6ed6471093a035349a336e7397c77c715415825f6a867d93144b67ba7ee46fec`.
+
+The freeze contains the explicit scheduled atom kernel, the `Fin`-to-list
+representation bridge and exact length/get laws. Every bounded prefix from
+zero through the full atom count is frozen, with exact zero, successor
+composition, successor fiber-bind and nonnegative-integral formulas. The full
+scheduled kernel and its equality with the maximal prefix are frozen,
+including the empty molecule.
+
+The presentation family, path well-formedness, atom linearization, `epsilon`
+and fixed phase block remain explicit dependencies. The recursion uses one
+unchanged original-molecule state carrier and retains the compatibility
+restriction. No deletion/reindexing, layer/chronological support, composite
+s-finiteness, Markov normalization, schedule independence, complete
+`Delta_n`, equation-(7.15), Proposition-7.5 or Theorem-1 assertion is frozen.
+
+Exactly 13 public declarations are frozen and registered once in source
+order. Worker and root strict trust-zero compilation, the named build, exact
+public audit and independent semantic review pass. The audit source has 15
+lines / 1,296 bytes / SHA256
+`f932ad808d47edf8072b5ac9526fdf84c72c1752f4f4a6f90acd6e1cd1470184`;
+its 39-line, 1,868-byte output has SHA256
+`754dfee47e15c6e6c0291305b784b6f7405042e3d541fdf091f31ca2c5c621f3`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Final staged
+ten-gate verification passes with 10,187 build jobs, 1,532 trust-scanned files,
+1,531 production modules, 3,142 import edges, 11,800 public axiom checks and
+13,953 blueprint declarations. The 646-line, 57,328-byte log has SHA256
+`2194265ecc84450bf3ac8318750ba308eba49740de18a2726c5dcb5a4f6979df`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 342: local equation-(7.15) contact-boundary statement freeze (2026-09-14)
 
 Base: verified C341 at `d2c8fe0`. Locked-paper SHA256:
