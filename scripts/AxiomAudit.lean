@@ -9627,3 +9627,12 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.RawIncidence.one_le_upTrace_count_of_allDegreeFour
 #print axioms Boltzmann.Molecule.RawIncidence.upTrace_count_eq_one_of_isFull
 #print axioms Boltzmann.Molecule.RawIncidence.eq_anchor_of_isHighestIn
+#print axioms Boltzmann.Molecule.RawIncidence.BondOrientationWellFormed.eq_portOnSide
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.bondsInSegment
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.mem_bondsInSegment
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.lowestAtoms_eq_singleton_of_top_incidence
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.highestAtoms_eq_singleton_of_bottom_incidence
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.atomsLowToHigh_nodup
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.atomsLowToHigh_toFinset
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.atomsFinset_eq_segmentAtoms
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.card_bondsInSegment_add_one

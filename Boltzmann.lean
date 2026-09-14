@@ -1188,6 +1188,7 @@ import Boltzmann.Molecule.Cutting.OvOrder
 import Boltzmann.Molecule.Cutting.PieceShape
 import Boltzmann.Molecule.Cutting.Prop122
 import Boltzmann.Molecule.Cutting.Regular
+import Boltzmann.Molecule.Cutting.SegmentCount
 import Boltzmann.Molecule.Cutting.SegmentLinear
 import Boltzmann.Molecule.Cutting.SegmentOrder
 import Boltzmann.Molecule.Cutting.Up
