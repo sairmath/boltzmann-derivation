@@ -19461,6 +19461,39 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 337: Proposition-7.5 chronological-sector source map (2026-09-14)
+
+Locked source: Proposition 7.5 proof parts 2--3, equations (7.11)--(7.15),
+printed pages 65--66. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Auxiliary total order | `Definition73AtomLinearization.Before` and its six laws | Uses schedule indices, preserves the exact `Precedes child parent` orientation, and installs no global order on nominal atoms. |
+| Real schedule coordinates | `definition75ScheduleRealTimesMeasurableEquiv` and its apply, inverse and measure-preserving laws | Gives an explicit representation bridge from real atom tuples to `Fin atomCount → ℝ`; the finite-coordinate permutation preserves literal Lebesgue product volume. |
+| Real (7.5) | `definition73RealAssociatedTimeDomain` and its seven bridges/topological/order laws | Retains strict real layer bounds and parent inequalities; coordinatewise NNReal inclusion has an exact preimage law. |
+| Equation (7.12) | `definition75ChronologicalTimeSector` and its seven laws | Retains every-event-after-`tMin` from the prose and every strict total-order inequality from the display; it is open and measurable. |
+| Proof-use intersection | `definition75LayeredChronologicalTimeDomain` and its six laws | Names real (7.5) intersected with (7.12), without identifying the two domains; parent inequalities are proved redundant only inside the sector. |
+| Layer compatibility | `LayerCompatible` and the nonempty/empty-sector theorems | A schedule reversing two distinct numerical layers has empty layered sector. No claim says every linear extension is layer-compatible. |
+| Induction parameters | `Definition75AuxiliaryTimeParameters`, constructor and five projections | Stores `ellMin >= 1`, `tMin` in its closed layer window and the lower layer bound for every atom. |
+| Equation (7.15) window | lower/upper endpoint definitions, closed and strict induction windows, and their nine laws | The printed `Icc ∩ Ici` and strict `Ioo ∩ Ioi` are distinct. Ambient-volume AE equality is not pushed through a Dirac contact fiber; pointwise rewriting requires three explicit endpoint exclusions. |
+
+The production source has 593 lines / 26,482 bytes / 56 registered public
+declarations, SHA256
+`fa0b9e84016b33466ef19fdad16639fe7430f64eb756c12ab8de434e349b020b`.
+Strict compilation, named build and all-public audit pass; the audit uses only
+`propext`, `Classical.choice` and `Quot.sound`. Independent semantic
+review is CLOSED PASS. Final staged ten-gate verification passes with 10,181
+build jobs, 1,526 trust-scanned files, 1,525 production modules, 3,134 import
+edges, 11,680 public axiom checks and 13,833 blueprint declarations. The
+646-line, 57,337-byte log has SHA256
+`aa71e09bea2e174feb30fd51a86d5e79292ae57cf139b63ee6c5cc35bfa2771b`
+and ends with `All local verification checks passed.`
+
+This map supplies no tie-null partition, state-dependent kernel recursion,
+compatible-kernel support theorem, contact identity (7.15), equation (7.13),
+Proposition 7.5 or Theorem 1.
+
 ## CYCLE 336: Proposition-7.5 atom-linearization source map (2026-09-14)
 
 Locked source: Definition 7.3(3), Remark 7.4(3), and Proposition 7.5 proof
