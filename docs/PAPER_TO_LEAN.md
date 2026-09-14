@@ -19461,6 +19461,32 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 314: Definition 7.3 carrier and normalization source map (2026-09-14)
+
+Locked source: Definition 7.3, Remark 7.4 and proof part 1 of Proposition 7.5,
+printed pages 64--65 of the v3 paper. Implementation base: verified C313 at
+`964b8ad`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Integrated/fixed edge variables | `Definition73StarEdge`, `definition73EdgeEquivStarSumFixed`, `definition73StarFixedPhaseMeasurableEquiv` | `E_*` is the actual bond/free-end subtype, including empty ends. Fixed ends remain parameters; the partition is an explicit carrier and volume bridge. |
+| Full-molecule specialization | `RawIncidence.IsFull.starEdges_eq_univ`, `definition73FullStarEdgeEquiv`, `measurePreserving_definition73FullStarPhaseMeasurableEquiv` | Proves literal `E_* = E` and the induced product-volume equivalence, not merely equal cardinalities. |
+| Strict associated domain (7.5) | `definition73AssociatedTimeDomain`, `isOpen_definition73AssociatedTimeDomain`, `definition73AssociatedTimeDomain_time_lt_of_precedes` | Uses `Atom -> NNReal`, strict real layer bounds and actual child-before-parent order; proves open/Borel and transitive order consequences. |
+| Integer epsilon exponent | `definition73AssociatedEpsilonExponent`, `definition73_full_starEdges_sub_two_atoms_eq_particleLines` | Forms the edge/atom difference in `Int` and derives the full-molecule particle-line identity from well-formed incidence. |
+| Proposition 7.5 prefactor | `proposition75_full_epsilon_prefactor_algebra` | Uses an explicit `H ≃ RootLine` and the actual `NonrootLine` subtype to prove only the elementary epsilon cancellation in proof part 1. |
+| Bottom-end/root coordinates | `definition73BottomEndRootNonrootPhaseMeasurableEquiv`, `measurePreserving_definition73BottomEndRootNonrootPhaseMeasurableEquiv` | Implements both carrier identifications used around (7.8)--(7.10) as genuine volume-preserving equivalences. |
+
+The source contains 527 lines, 23,593 bytes and 50 registered public
+declarations, SHA256
+`d17dc6944c726fb17f319bfa9098ad67b1f71d53d7a56e849a5f31d9143068ad`.
+All ten shared gates pass with 10,153 jobs, 1,498 trust-scanned files, 10,995
+axiom-audited declarations and 13,148 blueprint declarations; final log
+SHA256 `57c8e3003e3fba9a90957f160ef252065e035b983776430db4d197397ac6c3fb`.
+
+Literal (7.8)'s minus sign is not identified with the plus sign in (3.13),
+Remark 7.4 and the proof. No `Delta_n`, `I_M`, complete `Q_M`, (7.7),
+(7.10)--(7.15), Proposition 7.5 or Theorem 1 is mapped as complete here.
+
 ## CYCLE 313: nonconstant marked-orbit reindexing source map (2026-09-14)
 
 Locked source: the finite allocation, factorial and component-average passage

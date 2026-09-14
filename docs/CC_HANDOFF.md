@@ -14325,6 +14325,36 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 314: Definition 7.3 domain and normalization handoff (2026-09-14)
+
+Start from verified C313 commit `964b8ad`. Production adds
+`Boltzmann/Molecule/Definition73AssociatedDomainNormalization.lean`.
+
+Use this module for the exact `E_*`/fixed-edge partition, all phase-coordinate
+and bottom-end/line/root/non-root measurable volume equivalences, the strict
+open and Borel time domain (7.5), and the full-molecule epsilon-prefactor
+algebra in proof part 1 of Proposition 7.5. The paper root carrier `H` is
+connected to actual root lines only through an explicit `H ≃ RootLine`
+argument. The time carrier is `Atom -> NNReal`; there is deliberately no
+fabricated canonical `dt_M` volume.
+
+Do not use this module as a definition of `Delta_n`, `I_M`, `Q_M` or (7.7).
+In particular, preserve the v3 source conflict: printed (7.8) has a minus
+spatial shift, while (3.13), Remark 7.4 and the Proposition 7.5 proof require
+the plus transported-to-time-zero convention. Any next module must name the
+two objects separately and may bridge them only under an explicit semantic
+compatibility hypothesis.
+
+The source is 527 lines / 23,593 bytes / 50 registered public declarations,
+SHA256
+`d17dc6944c726fb17f319bfa9098ad67b1f71d53d7a56e849a5f31d9143068ad`.
+Strict compilation and all ten shared gates pass: 10,153 build jobs, 1,497
+modules, 1,498 trust-scanned files, 3,099 import edges, 10,995 axiom-audited
+declarations and 13,148 blueprint declarations. The final verification log
+has SHA256 `57c8e3003e3fba9a90957f160ef252065e035b983776430db4d197397ac6c3fb`.
+Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 313: nonconstant marked-orbit reindexing handoff (2026-09-14)
 
 Start from verified C312 commit `3d922bc`. Production adds

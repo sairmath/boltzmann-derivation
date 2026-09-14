@@ -37122,6 +37122,57 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 314: Definition 7.3 carriers, strict domain and normalization (2026-09-14)
+
+Base: verified C313 at `964b8ad`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+This cycle begins the previously absent Definition 7.3 / Proposition 7.5
+analytic interface on printed pages 64--65 without pretending that the Dirac
+integral has already been constructed.
+
+`Definition73AssociatedDomainNormalization.lean` defines the literal
+integrated edge carrier `E_*` as bonds plus free ends, including empty ends
+and excluding fixed ends. Actual subtype equivalences split all edge phase
+variables into star and fixed blocks and preserve product Lebesgue volume.
+For full molecules, a separate carrier equivalence proves `E_* = E`; no
+cardinality equality is used as a representation bridge. Explicit measurable
+equivalences also identify phase points with their Euclidean coordinates and
+bottom ends with lines, then split line variables into actual root and
+non-root subtypes.
+
+The time carrier is exactly `Atom -> NNReal`, and the associated domain keeps
+both strict layer inequalities and the strict child-before-parent relation
+printed in (7.5). It is proved open and Borel measurable, and the immediate
+parent inequality is propagated along the actual `Precedes` relation. No
+canonical volume on `NNReal` is invented.
+
+The epsilon exponent forms `|E_*| - 2|M|` in the integers. For a full
+well-formed molecule, the proved incidence identity reduces it to the actual
+particle-line count. Given an explicit equivalence from the paper carrier
+`H` to `RootLine`, the complete elementary prefactor cancellation leaves the
+actual `NonrootLine` exponent used in proof part 1 of Proposition 7.5.
+
+The production source has 527 lines and 23,593 bytes, SHA256
+`d17dc6944c726fb17f319bfa9098ad67b1f71d53d7a56e849a5f31d9143068ad`.
+Exactly 50 public declarations are registered once in both registries.
+Strict compilation passes with trust zero, warnings as errors and
+autoImplicit false; the exact declaration audit uses only
+`Classical.choice`, `Quot.sound` and `propext`. All ten shared gates pass:
+10,153 build jobs, 1,497 production modules, 1,498 trust-scanned Lean files,
+3,099 internal import edges, 10,995 public axiom checks and 13,148 blueprint
+declarations. The final verification log ends with
+`All local verification checks passed.` and has SHA256
+`57c8e3003e3fba9a90957f160ef252065e035b983776430db4d197397ac6c3fb`.
+
+The locked source has a genuine unresolved sign conflict: literal printed
+(7.8) uses `x_e - (ell_1[e]-1) tau v_e`, whereas (3.13), Remark 7.4 and the
+change-of-variables proof use the transported-to-time-zero plus convention.
+This cycle asserts neither spelling of `Q_M` and does not equate them. It also
+does not define `Delta_n` or `I_M`, and claims none of (7.7), (7.10)--(7.15),
+Proposition 7.5 or Theorem 1. The pre-existing edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 313: nonconstant marked-orbit product reindexing (2026-09-14)
 
 Base: verified C312 at
