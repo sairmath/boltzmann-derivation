@@ -19461,6 +19461,41 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 322: Definition-7.3 radial contact source map (2026-09-14)
+
+Locked source: the scalar radial Dirac and incoming flux in Definition
+7.3(2), equations (7.3)--(7.4), printed page 64, and the strict-incoming
+one-event calculation toward (7.15), printed page 66. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Spatial radial Dirac normalization | `definition73RadialContactMeasure`, `lintegral_definition73RadialContactMeasure`, `definition73RadialContactMeasure_compl_sphere`, `definition73RadialContactMeasure_mass` | Pushes the unnormalized unit-sphere measure to radius `epsilon` and applies exactly one `epsilon^(d-1)` factor; physical sphere support requires `0 < epsilon`. |
+| Polar/coarea bridge | `measurePreserving_definition73Polar`, `lintegral_eq_lintegral_radialContact` | Identifies the spatial contact measures with ambient Lebesgue volume through the genuine polar pushforward in positive dimension. |
+| Strict incoming radial coordinate | `definition73IncomingTimes`, `hasDerivAt_definition73SeparationNorm`, `strictAntiOn_definition73SeparationNorm`, `definition73RadialFlux`, `map_definition73RadialFlux_timeVolume`, `lintegral_definition73RadialFlux_timeChange` | Proves the exact derivative, strict injectivity and change of variables for real event time on the negative-flux branch. |
+| Printed flux compatibility | `definition73RadialFlux_eq_incomingFlux_at_contact` | At actual contact, identifies radial speed with C321's printed negative-part incoming flux; it introduces no sphere factor. |
+| Singular time pullback | `measurableEmbedding_definition73IncomingRadius`, `definition73RadialTimeMeasure`, `definition73RadialTimeMeasure_eq_invFlux_dirac`, `definition73RadialTimeMeasure_eq_zero`, `definition73RadialTimeMeasure_withFlux` | Pulls the radius Dirac back through the strict incoming measurable embedding, gives the zero/no-contact branch, and proves exact inverse-Jacobian cancellation with the incoming flux. |
+
+The spatial coarea and strict-incoming time pullback are alternative
+representations of the same radial Dirac and must not be multiplied together.
+The production source has 319 lines / 16,784 bytes / 18 registered public
+declarations, SHA256
+`90a55862d466f54159be0daa27dd598ce3d49ed9c5a46533f20e988d23101af1`.
+Strict trust-zero compilation is silent. The 23-line, 1,409-byte exact audit
+source has SHA256
+`82210129463314cab6b65f16e2a1ac0810767403fa2c24950cf6e3904919a1ce`;
+its 30-line, 2,145-byte output has SHA256
+`c3825af9c63158aa73b1436bd64b9e5901a52986870a5204d3565ea41da7784d`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+radial-normalization review is PASS. Final staged verification passes all ten
+gates: 10,166 build jobs, 1,511 trust-scanned Lean files, 1,510 production
+modules with 3,115 internal edges, 11,307 public axiom checks and 13,460
+blueprint declarations. The 646-line, 57,321-byte verification log has SHA256
+`a13375f38882fde18cf221fc7785ef9a873d2d74908121cc3cbdcebedb801562`
+and ends with `All local verification checks passed.` This slice is not joint
+kernel measurability, the full local `Delta_n`, equation (7.15), the global
+product, Proposition 7.5 or Theorem 1.
+
 ## CYCLE 321: Definition-7.3 local vector-Dirac source map (2026-09-14)
 
 Locked source: Definition 7.3(2), equations (7.3)--(7.4), printed page 64.

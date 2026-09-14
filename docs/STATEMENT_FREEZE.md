@@ -23221,6 +23221,51 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 322: Definition-7.3 radial contact statement freeze (2026-09-14)
+
+Base: verified C321 at `e75080d`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73RadialContactMeasure.lean`, 319 lines,
+16,784 bytes, SHA256
+`90a55862d466f54159be0daa27dd598ce3d49ed9c5a46533f20e988d23101af1`.
+
+The spatial freeze realizes the radial contact Dirac as unnormalized unit
+sphere measure pushed to radius `epsilon`, with exactly one
+`epsilon^(d-1)` coarea factor. Its physical contact-sphere interpretation is
+restricted to positive radius. The polar and coarea theorems fix the
+normalization against ambient Lebesgue volume in positive dimension.
+
+The alternative time-coordinate freeze uses the literal real event-time
+carrier. It proves the separation derivative, strict decrease on the incoming
+branch and measurable embedding of the radius map. The singular time measure
+is the genuine pullback radius Dirac with reciprocal radial Jacobian. At an
+actual strict incoming contact it is an inverse-flux Dirac; without one it is
+zero; weighting by the incoming flux gives exactly the event-time Dirac.
+
+The spatial and time representations are not independent factors and are not
+multiplied. Exactly 18 public declarations are frozen and registered. Strict
+trust-zero compilation is silent. The 23-line, 1,409-byte exact audit source
+has SHA256
+`82210129463314cab6b65f16e2a1ac0810767403fa2c24950cf6e3904919a1ce`;
+its 30-line, 2,145-byte output has SHA256
+`c3825af9c63158aa73b1436bd64b9e5901a52986870a5204d3565ea41da7784d`
+and uses only `propext`, `Classical.choice` and `Quot.sound`.
+
+Independent radial-normalization review is PASS. Final staged verification
+passes all ten gates: 10,166 build jobs, 1,511 trust-scanned Lean files,
+1,510 production modules with 3,115 internal edges, 11,307 public axiom
+checks and 13,460 blueprint declarations. The 646-line, 57,321-byte
+verification log has SHA256
+`a13375f38882fde18cf221fc7785ef9a873d2d74908121cc3cbdcebedb801562`
+and ends with `All local verification checks passed.`
+
+This freeze contains no jointly measurable radial-time kernel, regular-contact
+composition, grazing/endpoint/tie null-set theorem, atom-port presentation,
+branch independence, global `Delta_n`, `I_M`, equation (7.15), Proposition
+7.5 or Theorem 1.
+
 ## CYCLE 321: Definition-7.3 local vector-Dirac statement freeze (2026-09-14)
 
 Base: verified C320 at `0882f2e`. Locked-paper SHA256:

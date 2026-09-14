@@ -14325,6 +14325,50 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 322: Definition-7.3 radial contact handoff (2026-09-14)
+
+Start from verified C321 commit `e75080d`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition73RadialContactMeasure` only for the spatial coarea
+representation of the scalar radial Dirac. Its single `epsilon^(d-1)` factor
+converts the unnormalized unit-sphere pushforward to surface measure at
+positive radius. Use `definition73RadialTimeMeasure` instead when integrating
+real event time at fixed incoming phases. It carries the reciprocal radial
+Jacobian and no `epsilon^(d-1)` factor. These are alternative coordinate
+representations and must not be multiplied.
+
+The time measure is defined through the actual strict-incoming measurable
+embedding, never through a total noninjective radius comap. Under an actual
+strict incoming contact, use
+`definition73RadialTimeMeasure_eq_invFlux_dirac`; under absence of such a
+contact, use `definition73RadialTimeMeasure_eq_zero`. The theorem
+`definition73RadialTimeMeasure_withFlux` is the exact local Jacobian
+cancellation. It does not establish a physical grazing-null statement.
+
+The source has 319 lines / 16,784 bytes / 18 registered declarations, SHA256
+`90a55862d466f54159be0daa27dd598ce3d49ed9c5a46533f20e988d23101af1`.
+Strict trust-zero compilation is silent. The 23-line, 1,409-byte exact audit
+source has SHA256
+`82210129463314cab6b65f16e2a1ac0810767403fa2c24950cf6e3904919a1ce`;
+its 30-line, 2,145-byte output has SHA256
+`c3825af9c63158aa73b1436bd64b9e5901a52986870a5204d3565ea41da7784d`
+and uses only `propext`, `Classical.choice` and `Quot.sound`.
+
+Independent radial-normalization review passes. Final staged verification
+passes all ten gates: 10,166 build jobs, 1,511 trust-scanned Lean files,
+1,510 production modules with 3,115 internal edges, 11,307 public axiom
+checks and 13,460 blueprint declarations. The 646-line, 57,321-byte
+verification log has SHA256
+`a13375f38882fde18cf221fc7785ef9a873d2d74908121cc3cbdcebedb801562`
+and ends with `All local verification checks passed.`
+
+The next step is the jointly measurable s-finite radial-time kernel, followed
+by its composition with C321's vector factors. Do not claim equation (7.15)
+until `1_col`, grazing/endpoints/ties and the prescribed-dynamics bridge are
+proved. Atom ports, branch independence and shared bonds are also still
+missing. Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 321: Definition-7.3 local vector-Dirac handoff (2026-09-14)
 
 Start from verified C320 commit `0882f2e`; locked-paper SHA256 remains
