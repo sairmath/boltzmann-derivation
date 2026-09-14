@@ -14325,6 +14325,30 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 318: constructed ambient-orbit endpoint handoff (2026-09-14)
+
+Start from verified C317 commit `e5a2d60`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `Definition514Equation561ConstructedAmbientPenroseCompatibility` and
+`definition514Equation561ConstructedAmbientMarkedOrbitAverage_eq` after a
+permutation-robust reconstruction is available. The C317 allocation carrier
+certificate is now supplied internally. The sole remaining semantic input is
+the pointwise ambient/component Penrose equality at every actual root-fixing
+permutation. Its `.identity` theorem records only a necessary identity-orbit
+consequence and must not be used as a replacement for the full pointwise law.
+
+The source is 151 lines / 7,188 bytes / four registered declarations, SHA256
+`939bbf28b177acb13704682c4974e821659ab8ec030cb8795e5426423b45beda`.
+Strict compilation and the exact public audit pass with only `propext`,
+`Classical.choice` and `Quot.sound`; audit log SHA256 is
+`dbd9ab5514f49d23411a7c6bc8d67cc869468283c109174fe92e12b36c3f80a5`.
+All ten shared gates pass before checkpointing.
+
+The pointwise product law itself, outer quotient/class-size sums, complete
+(5.61), Proposition 5.16 and Theorem 1 remain open. Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 317: ambient allocation and Definition 7.3 measurability handoff (2026-09-14)
 
 Start from verified C316 commit `e50a773`; locked-paper SHA256 remains

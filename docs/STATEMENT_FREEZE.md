@@ -23221,6 +23221,35 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 318: constructed ambient-orbit endpoint statement freeze (2026-09-14)
+
+Base: verified C317 at `e5a2d60`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/HardSphere/Definition514ConstructedAmbientOrbitEndpoint.lean`,
+151 lines, 7,188 bytes, SHA256
+`939bbf28b177acb13704682c4974e821659ab8ec030cb8795e5426423b45beda`.
+
+The exact four-name public surface is:
+
+- `Boltzmann.HardSphere.Definition514Equation561ConstructedAmbientPenroseCompatibility`;
+- `Boltzmann.HardSphere.Definition514Equation561ConstructedAmbientPenroseCompatibility.identity`;
+- `Boltzmann.HardSphere.definition514Equation561ConstructedAmbientOrbitSum_eq_sum_allocation_prod_sums`;
+- `Boltzmann.HardSphere.definition514Equation561ConstructedAmbientMarkedOrbitAverage_eq`.
+
+The compatibility predicate is pointwise over every genuine ambient
+root-fixing permutation after substituting C317's constructive carrier
+equivalence. The identity theorem is only a necessary instance. The two
+endpoint theorems reindex the literal finite orbit and identify its normalized
+average with the product of genuine component orbit averages under that full
+pointwise premise. No pointwise fact is derived from an aggregate equality.
+
+Strict production compilation and the four-name audit pass; the audit exposes
+only `propext`, `Classical.choice` and `Quot.sound`. All ten shared gates pass
+before checkpointing. Nothing here proves the pointwise law, complete (5.61),
+Proposition 5.16 or Theorem 1.
+
 ## CYCLE 317: ambient allocation and input-measurability statement freeze (2026-09-14)
 
 Base: verified C316 at `e50a773`. Locked-paper SHA256:

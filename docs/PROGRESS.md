@@ -37122,6 +37122,40 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 318: constructed ambient-orbit endpoint (2026-09-14)
+
+Base: verified C317 at `e5a2d60`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Definition514ConstructedAmbientOrbitEndpoint.lean` substitutes C317's
+constructive ambient root-fixing-permutation/allocation equivalence into the
+conditional C313 finite-orbit endpoints. Consequently, callers no longer
+supply an ambient carrier certificate. The remaining premise is exactly the
+pointwise equality between every genuine reconstructed ambient equation-(5.42)
+term and the product of the genuine component terms at the allocation and
+component permutations selected by that constructed equivalence.
+
+The module also records the identity-permutation consequence, which exposes
+the necessary scalar factorization at the stored allocation and identity
+component permutations, and specializes both the finite sum reindexing and
+the normalized genuine marked-orbit average. No equality of aggregate sums is
+used to manufacture the pointwise law, and no cardinality equality produces
+an equivalence.
+
+The source has 151 lines and 7,188 bytes, SHA256
+`939bbf28b177acb13704682c4974e821659ab8ec030cb8795e5426423b45beda`.
+Exactly four public declarations are registered once in both registries.
+Strict trust-zero compilation succeeds with warnings as errors and
+autoImplicit false. The exact public audit uses only `propext`,
+`Classical.choice` and `Quot.sound`; its 12-line, 614-byte log has SHA256
+`dbd9ab5514f49d23411a7c6bc8d67cc869468283c109174fe92e12b36c3f80a5`.
+All ten shared verification gates pass before the checkpoint.
+
+This cycle does not prove the pointwise Penrose product law, the outer
+quotient/class-size sums, complete equation (5.61), Proposition 5.16 or
+Theorem 1. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
+preserved and unstaged. No push is authorized.
+
 ## CYCLE 317: constructive ambient allocation and measurable Definition 7.3 inputs (2026-09-14)
 
 Base: verified C316 at `e50a773`. The locked v3 paper remains SHA256

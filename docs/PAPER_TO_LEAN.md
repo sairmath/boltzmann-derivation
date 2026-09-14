@@ -19461,6 +19461,25 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 318: constructed ambient-orbit endpoint source map (2026-09-14)
+
+Locked source: equations (5.61)--(5.67), printed pages 49--53 of the v3 paper.
+Base: verified C317 at `e5a2d60`; PDF SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Remaining pointwise product law | `Definition514Equation561ConstructedAmbientPenroseCompatibility` | Quantifies over every actual ambient root-fixing permutation after C317's carrier equivalence is substituted; it retains the selected allocation and every component permutation. |
+| Identity-orbit diagnostic | `Definition514Equation561ConstructedAmbientPenroseCompatibility.identity` | Necessary scalar factorization at the stored allocation and identity component permutations; not sufficient for the nonconstant orbit. |
+| Finite Fubini endpoint | `definition514Equation561ConstructedAmbientOrbitSum_eq_sum_allocation_prod_sums` | Reindexes the actual ambient finite sum into the allocation sum of component-orbit products under the full pointwise law. |
+| Normalized marked-orbit endpoint | `definition514Equation561ConstructedAmbientMarkedOrbitAverage_eq` | Eliminates the former supplied carrier certificate and identifies the genuine ambient average with the genuine component-average product, still conditional on pointwise Penrose compatibility. |
+
+The source is 151 lines / 7,188 bytes / four registered public declarations,
+SHA256 `939bbf28b177acb13704682c4974e821659ab8ec030cb8795e5426423b45beda`.
+Strict compilation, exact public audit and all ten project gates pass before
+checkpointing. Complete equation (5.61), the outer quotient and class-size
+sums, Proposition 5.16 and Theorem 1 are not mapped as completed.
+
 ## CYCLE 317: ambient allocation and input-measurability source map (2026-09-14)
 
 Locked source: Definition 5.14 and equations (5.61)--(5.67), printed pages
