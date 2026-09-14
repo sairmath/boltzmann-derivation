@@ -145,6 +145,69 @@ page 96 and printed page 98:
   `p1210_card_eq_zero_of_pieceIsFortyFour`,
   `p1210_four_le_bondComponentNumber` and `p1210_conclusion` assemble the
   first three clauses of (12.13), and only those three.
+* `p1210Run` bundles that indexed execution into one object: its fields are
+  exactly the EXECUTION data `p1210_conclusion` quantifies over, and not its
+  other binders `h`, `hfin` and `hfours`, which stay separate -- a step count, the
+  configurations `state 0, ..., state length`, the pieces, the printed "after
+  applying the algorithm UP" as `state 0 = initialUpState`, and the legal step
+  at each index below `length` -- so `⟨N, state, piece, hstart, hsteps⟩` is a
+  `p1210Run` and conversely.  `p1210_upInvariant_initialUpState`,
+  `p1210Run.upRunBetween`, `p1210Run.invariants`,
+  `p1210Run.stepOccursInPrefix` and `p1210Run.stepOccursIn` are its elementary
+  lemmas.  It is deliberately not `RawIncidence.seq124Execution` of
+  `Prop124Sequence.lean`, which this module does not import; the three reasons
+  are in its docstring.
+* `p1210Run.NoThirtyThreeA` and `p1210Run.FirstDegTwoCut` are the printed "no
+  atom in `A` belongs to a `{33A}` molecule" and "`n` is the first atom in `A`
+  that has deg 2 when it is cut" ALONG ONE RUN.  They quantify over the steps
+  of a given `p1210Run` and over nothing else: over all of them for the first,
+  over those strictly before a given index for the second.
+  `p1210Run.noThirtyThreeA_of_stateQuantified` and
+  `p1210Run.firstDegTwoCut_of_stateQuantified` derive them from
+  `p1210NoThirtyThreeAIn` and `p1210FirstDegTwoCutIn`; that direction is the
+  check that the indexed predicates are weaker and not merely different.  The
+  converses are not stated and should not be expected: an indexed predicate
+  constrains no step outside the run it is indexed by, so it cannot recover a
+  statement about every execution running between two configurations.
+* `p1210_exists_last_endpoint_index`,
+  `p1210_exists_degreeIn_eq_two_of_ovCycle_on`, `p1210_exists_turning_step_on`,
+  `p1210_exists_turning_step_on_of_isFull`,
+  `p1210_ovNeighbour_notMem_component_on`,
+  `p1210_exists_thirtyThreeA_of_turning_step_on` and
+  `p1210_exists_thirtyThreeA_of_degreeIn_eq_two_on` restate the printed proof
+  over `p1210Run`, taking the indexed predicates in place of the
+  state-quantified ones.  They are new declarations added alongside the
+  originals; nothing was deleted, the originals keep their own proofs and their
+  own consumers, and no new declaration is proved from one of them.
+  The two wrappers `p1210_exists_degreeIn_eq_two_of_hypotheses` and
+  `p1210_exists_thirtyThreeA_of_hypotheses` have no indexed counterpart of
+  their own.  The joined theorem below covers the second; it consumes the
+  first internally but never exposes a deg-2 conclusion of its own.
+* `p1210_exists_first_degTwoCut` is the printed "suppose `n in A` is the first
+  atom in `A` that has deg 2 when it is cut" AS A THEOREM.  Along a run the
+  steps are numbered, so the indices at which a step cuts an atom of the
+  component at degree 2 form a set of natural numbers, and `Nat.find` picks the
+  least one; being least is exactly `p1210Run.FirstDegTwoCut` at that index.
+* `p1210_exists_thirtyThreeA_of_ovCycle_on` JOINS THE TWO HALVES of the printed
+  proof.  From the hypothesis record, a bond component of `MD`, a cycle `theta`
+  in it, a `p1210Run` that ends with nothing left, and `p1210Run.NoThirtyThreeA`
+  for that component, it produces an index `j` of that run such that, granted
+  the printed forest sentence at `state j`, the step of index `j` cuts a `{33A}`
+  molecule containing an atom of `MU`.  It takes NO first-cut hypothesis:
+  `p1210_exists_degreeIn_eq_two_of_ovCycle_on` supplies a deg-2 cut,
+  `p1210_exists_first_degTwoCut` replaces it by the earliest one, and
+  `p1210_exists_thirtyThreeA_of_degreeIn_eq_two_on` consumes that.
+  `p1210_componentOfAtomIn_eq_componentOfClass` is the bookkeeping that lets the
+  first half, stated for `componentOfClass down c`, feed the second, stated for
+  `componentOfAtomIn down ⟨n, hn⟩`.
+  One thing about the SHAPE of that conclusion should be on the record.  It is
+  `∃ j < R.length, (p1210ForestTopIn up (R.state j) → ...)`, and an index at
+  which the forest antecedent merely FAILS would satisfy it for free, so the
+  statement is weaker than naming the turning index.  The proof does return the
+  turning index -- it hands back the `i` produced by
+  `p1210_exists_turning_step_on_of_isFull` -- so the content is there; the
+  statement does not expose it.  This shape is inherited from the
+  state-quantified original and was not introduced by the indexing.
 
 ## What is not proved here
 
@@ -201,21 +264,36 @@ page 96 and printed page 98:
   line.  What
   `p1210_exists_thirtyThreeA_of_turning_step` delivers is the ingredient of the
   *second* printed alternative, minus the particle line: the atom `p` is in
-  `MU`, hence outside `A`, and belongs to a `{33A}` molecule.  The first
-  printed alternative is the negation of the standing hypothesis
-  `p1210NoThirtyThreeAIn`, not something this file records.  Accordingly
+  `MU`, hence outside `A`, and belongs to a `{33A}` molecule.  So does
+  `p1210_exists_thirtyThreeA_of_ovCycle_on`, for one indexed execution and for
+  a cyclic component of `MD` rather than for a single deg-2 cut; it too stops
+  at that atom and supplies no particle line.  The first printed alternative is
+  the negation of the standing hypothesis -- `p1210NoThirtyThreeAIn`, or
+  `p1210Run.NoThirtyThreeA` in the indexed statements -- not something this file
+  records.  Accordingly
   PROPOSITION 12.10 IS DELIVERED HERE WITHOUT ITS `#{33A}` BOUND:
   `p1210_conclusion` states the first three clauses of (12.13) and nothing
   else, and does not build the record
   `RawIncidence.proposition1210Conclusion` of `Section122.lean`, whose fourth
   field is that bound.  Building that record here would mean assuming the
   bound, and a clause assumed is a clause not proved.
-* `p1210NoThirtyThreeAIn` and `p1210FirstDegTwoCutIn` are both quantified over
+* `p1210NoThirtyThreeAIn` and `p1210FirstDegTwoCutIn` are still quantified over
   every execution running between the two states they name, rather than over
-  the prefix of the one execution at hand.  That makes them stronger than the
+  the prefix of the one execution at hand, and they are still stronger than the
   printed "no atom in `A` belongs to a `{33A}` molecule" and "`n` is the first
-  atom in `A` that has deg 2 when it is cut" along the execution at hand, so
-  the theorems taking them are correspondingly weaker.
+  atom in `A` that has deg 2 when it is cut" along the execution at hand.  They
+  are kept, and so is every theorem that takes them; those theorems remain
+  correspondingly weaker than the printed statement.  What closes the gap is not
+  their removal but the indexed pair `p1210Run.NoThirtyThreeA` and
+  `p1210Run.FirstDegTwoCut` above, together with the `..._on` restatements: read
+  the printed proof through those.  Six declarations still take a
+  state-quantified predicate in their own statements and are therefore still
+  the weaker readings: `p1210_exists_degreeIn_eq_two_of_ovCycle` and
+  `p1210_exists_degreeIn_eq_two_of_hypotheses` take `p1210NoThirtyThreeAIn`,
+  and `p1210_ovNeighbour_notMem_component`,
+  `p1210_exists_thirtyThreeA_of_turning_step`,
+  `p1210_exists_thirtyThreeA_of_hypotheses` and
+  `p1210_exists_thirtyThreeA_of_degreeIn_eq_two` take both.
 * `p1210_fibre_card_le_four` is an honest pigeonhole over abstract finite sets,
   but `p1210_cyclicComponentNumber_le_four_mul_of_assignment` and
   `p1210_cyclicComponentNumber_div_four_le_of_assignment` prove nothing about
@@ -226,26 +304,32 @@ page 96 and printed page 98:
   at most 4.  Data satisfying those hypotheses exists exactly when their
   conclusion holds, so they are recorded under names that say so and
   `p1210_conclusion` does not use them.
-* The two halves of the printed proof are joined only as far as the printed
-  "suppose `n in A` is the first atom in `A` that has deg 2 when it is cut".
-  `p1210_exists_degreeIn_eq_two_of_ovCycle` produces a step of the execution
-  that cuts an atom `n` of `A` at degree 2, and
-  `p1210_exists_thirtyThreeA_of_degreeIn_eq_two` consumes exactly such an `n`;
-  but the latter still takes `p1210FirstDegTwoCutIn` as a hypothesis, and that
-  predicate quantifies over every execution from the initial configuration to
-  the given state, not over the prefix of one execution, so choosing the
-  earliest such step along the indexed execution of `p1210_conclusion` would
-  not produce it.  Closing this gap needs `p1210FirstDegTwoCutIn`,
-  `p1210_exists_turning_step` and `p1210_exists_degreeIn_eq_two_of_ovCycle`
-  restated over an indexed execution.
-* The two headline theorems are not used by `p1210_conclusion`: its three
-  counts are the two zeros and `hfours`, so the deg-2 / `{33A}` machinery is
-  not what proves the clauses stated there.  `p1210_down_eq_sdiff`,
+* The two halves of the printed proof ARE now joined, along one indexed
+  execution and with no first-cut hypothesis, by
+  `p1210_exists_thirtyThreeA_of_ovCycle_on`; see the bullet above.  Three things
+  the join does not do.  It does not produce the cycle `theta`: that is still
+  the datum `p1210OvCycle`, still not derived from `IsCyclic`.  It does not
+  discharge the printed forest sentence: `p1210ForestTopIn` is still the
+  antecedent of the implication in its conclusion.  And it counts nothing:
+  `#{33A} >= #cyc.comp(MD)/4` is still not stated anywhere in this file, for the
+  reasons in the `#{33A}` bullet above.  The state-quantified
+  `p1210_exists_thirtyThreeA_of_degreeIn_eq_two` is unchanged and still takes
+  `p1210FirstDegTwoCutIn`; the join does not go through it.
+* The two headline theorems are not used by `p1210_conclusion`, and neither are
+  their indexed counterparts or the join: `p1210_conclusion`'s three counts are
+  the two zeros and `hfours`, so the deg-2 / `{33A}` machinery is not what
+  proves the clauses stated there.  `p1210_conclusion` itself is also not
+  restated over `p1210Run`, although its hypotheses are exactly that structure's
+  fields.  `p1210Run.noThirtyThreeA_of_stateQuantified` and
+  `p1210Run.firstDegTwoCut_of_stateQuantified` are used by nothing either: they
+  exist only to record that the indexed predicates are the weaker ones.
+  `p1210_down_eq_sdiff`,
   `p1210_cyclicComponentNumber_up_eq_zero`, `p1210_one_le_bondComponentNumber`,
   `p1210_four_le_one_of_connected`, `p1210_piece_eq_singleton_of_pieceIsFour`
   and `p1210_breakFixes_of_cAtom` record parts of the statement but are used by
   nothing here.
-* Nothing in the repository imports this module, and
+* `Boltzmann.lean` imports this module, as it imports every module of the
+  tree, but nothing else does, and
   `RawIncidence.proposition1210Conclusion` of `Section122.lean` now has no
   consumer at all.
 -/
@@ -1913,6 +1997,505 @@ theorem p1210_exists_thirtyThreeA_of_degreeIn_eq_two (M : RawIncidence)
   exact ⟨st₀, A, st₀', hocc, fun hforest =>
     M.p1210_exists_thirtyThreeA_of_hypotheses h hocc hafter hn hno33A hfirst
       hforest hnrem' hbefore hafterDeg⟩
+
+/-! ## The printed predicates ALONG ONE RUN -/
+
+/-- **One execution of UP, bundled with its index.**
+
+The fields are literally the data that `p1210_conclusion` quantifies over: a
+number of steps `length`, the configurations `state 0, ..., state length`, the
+pieces `piece 0, ..., piece (length - 1)`, the printed "after applying the
+algorithm UP" (printed page 139) as `state 0 = initialUpState`, and the proof
+that `state (i+1)` is reached from `state i` by the legal step that cuts
+`piece i`.  Any `N`, `state`, `piece`, `hstart`, `hsteps` satisfying the
+hypotheses of `p1210_conclusion` is such a run, by the anonymous constructor
+`⟨N, state, piece, hstart, hsteps⟩`, and conversely.
+
+This is the object the predicates below are indexed by.  It is *not*
+`RawIncidence.seq124Execution` of `Boltzmann.Molecule.Cutting.Prop124Sequence`,
+for three reasons.  (a) `p1210_conclusion` already presents its execution in
+this `ℕ`-indexed shape, and `p1210_upRun_of_indexed`,
+`p1210_stepOccursIn_of_indexed` and `p1210_exists_piece_mem_of_indexed` above
+are its lemmas; a list-shaped execution would not be the execution that
+`p1210_conclusion` speaks about.  (b) `seq124Execution.start` is an arbitrary
+configuration carrying `UpInvariant` as a field, whereas Proposition 12.10
+runs UP on the whole molecule, where that invariant is a theorem
+(`p1210_upInvariant_initialUpState`) -- and making the starting configuration
+free is exactly the kind of over-quantification this section removes.  (c) the
+minimisation below is a well-ordering on the step index, which `ℕ` supplies
+directly.  `seq124Execution` does carry a natural-number index of its own,
+`seq124Execution.stateAt` of `Prop124Sequence.lean`, but it orders its steps
+by the bespoke relation `seq124PrecedesIn` on a list and has no well-ordering
+lemma for it. -/
+structure p1210Run (M : RawIncidence) where
+  /-- The number of steps of the execution. -/
+  length : ℕ
+  /-- `state i` is the configuration on which the `i`-th step is performed;
+  `state length` is the configuration the execution leaves behind.  Values at
+  indices above `length` are not steps of the execution and are constrained by
+  nothing. -/
+  state : ℕ → UpState M
+  /-- `piece i` is the piece that the `i`-th step cuts off as free. -/
+  piece : ℕ → Finset M.Atom
+  /-- "after applying the algorithm UP", printed page 139: the execution starts
+  from the whole molecule. -/
+  start : state 0 = M.initialUpState
+  /-- Each of the `length` steps is a legal step of Definition 12.1, performed
+  on exactly the configuration its predecessor left behind. -/
+  isStep : ∀ i, i < length → M.UpStep (state i) (piece i) (state (i + 1))
+
+/-- The configuration that a run leaves behind. -/
+def p1210Run.finalState (R : M.p1210Run) : UpState M := R.state R.length
+
+/-- **The initial configuration of UP carries the structural invariant.**  The
+whole molecule survives, nothing is in focus and there is no anchor, so the
+three fields of `UpInvariant` are immediate.  This is the proof that several
+theorems above perform inline. -/
+theorem p1210_upInvariant_initialUpState (M : RawIncidence) :
+    M.UpInvariant (M.initialUpState) :=
+  ⟨fun x hx => absurd hx (Finset.notMem_empty x), Or.inl ⟨rfl, rfl⟩,
+    fun n hn => absurd hn.symm (Finset.singleton_ne_empty n)⟩
+
+/-- **A run runs between any two of its indices.** -/
+theorem p1210Run.upRunBetween (R : M.p1210Run) {a b : ℕ} (hab : a ≤ b)
+    (hb : b ≤ R.length) : M.UpRun (R.state a) (R.state b) := by
+  have h := M.p1210_upRun_of_indexed R.state R.piece R.isStep (b - a) a
+    (by omega)
+  have heq : a + (b - a) = b := by omega
+  rwa [heq] at h
+
+/-- Every configuration a run reaches carries the two invariants of
+Definition 12.1. -/
+theorem p1210Run.invariants (R : M.p1210Run) (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    (hcTop : M.NoCTopFixedEnd) {i : ℕ} (hi : i ≤ R.length) :
+    M.UpInvariant (R.state i) ∧ M.MonoProperty (R.state i) := by
+  have hrun : M.UpRun (M.initialUpState) (R.state i) := by
+    have h := R.upRunBetween (Nat.zero_le i) hi
+    rwa [R.start] at h
+  exact M.upRun_invariants hpath hacyclic hreg htop hbottom hrun
+    (M.p1210_upInvariant_initialUpState) (M.monoProperty_initialUpState hcTop)
+
+/-- **A step of a run, as a step of the prefix ending at a chosen index.** -/
+theorem p1210Run.stepOccursInPrefix (R : M.p1210Run) {i k : ℕ} (hik : i < k)
+    (hk : k ≤ R.length) :
+    M.StepOccursIn (M.initialUpState) (R.state k) (R.state i) (R.piece i)
+      (R.state (i + 1)) := by
+  refine ⟨?_, R.isStep i (by omega), R.upRunBetween (by omega) hk⟩
+  have h := R.upRunBetween (Nat.zero_le i) (by omega)
+  rwa [R.start] at h
+
+/-- **A step of a run occurs in that run.** -/
+theorem p1210Run.stepOccursIn (R : M.p1210Run) {i : ℕ} (hi : i < R.length) :
+    M.StepOccursIn (M.initialUpState) R.finalState (R.state i) (R.piece i)
+      (R.state (i + 1)) :=
+  R.stepOccursInPrefix hi (le_refl R.length)
+
+/-- **"no atom in `A` belongs to a `{33A}` molecule" ALONG THIS RUN**, printed
+page 139: no step *of this run* cuts a `{33A}` molecule containing an atom of
+the component.
+
+This is the indexed form of `p1210NoThirtyThreeAIn`, which quantifies instead
+over every execution running between two named configurations.  The indexed
+form is implied by it (`p1210Run.noThirtyThreeA_of_stateQuantified`) and is
+weaker, since it says nothing about steps outside this run; the converse is
+not available, and no molecule separating the two is exhibited here. -/
+def p1210Run.NoThirtyThreeA (R : M.p1210Run) (comp : Finset M.Atom) : Prop :=
+  ∀ i, i < R.length →
+    M.PieceIsThirtyThreeA (R.state i).remaining (R.piece i) →
+      ∀ a ∈ R.piece i, a ∉ comp
+
+/-- **"`n` is the first atom in `A` that has deg 2 when it is cut" ALONG THIS
+RUN**, printed page 139: no step *of this run* strictly before the step of
+index `k` cuts an atom of the component at degree 2.
+
+This is the indexed form of `p1210FirstDegTwoCutIn`, which quantifies instead
+over every execution running between two named configurations.  The indexed
+form is implied by it (`p1210Run.firstDegTwoCut_of_stateQuantified`) and is
+weaker; the converse is not available, and no molecule separating the two is
+exhibited here.  Being a condition on a `ℕ`-indexed family it can be *chosen*
+rather than assumed, which is `p1210_exists_first_degTwoCut` below. -/
+def p1210Run.FirstDegTwoCut (R : M.p1210Run) (k : ℕ) (comp : Finset M.Atom) :
+    Prop :=
+  ∀ i, i < k → i < R.length → ∀ a ∈ R.piece i, a ∈ comp →
+    M.degreeIn (R.state i).remaining a ≠ 2
+
+/-- **The state-quantified predicate implies the indexed one.**  Every step of
+the run occurs in the execution that runs from the initial configuration to
+`fin`, so a hypothesis about all such steps is in particular a hypothesis about
+the steps of this run.  The converse fails: the indexed predicate says nothing
+about a step of some other execution between the same two configurations. -/
+theorem p1210Run.noThirtyThreeA_of_stateQuantified (R : M.p1210Run)
+    {fin : UpState M} (hafter : M.UpRun R.finalState fin)
+    {comp : Finset M.Atom}
+    (h : M.p1210NoThirtyThreeAIn (M.initialUpState) fin comp) :
+    R.NoThirtyThreeA comp := fun _ hi h33A a ha =>
+  h _ _ _ (p1210_stepOccursIn_of_prefix (R.stepOccursIn hi) hafter) h33A a ha
+
+/-- **The state-quantified predicate implies the indexed one.**  Every step of
+the run before index `k` occurs in the execution that runs from the initial
+configuration to `state k`.  The converse fails, for the same reason. -/
+theorem p1210Run.firstDegTwoCut_of_stateQuantified (R : M.p1210Run) {k : ℕ}
+    (hk : k ≤ R.length) {comp : Finset M.Atom}
+    (h : M.p1210FirstDegTwoCutIn (M.initialUpState) (R.state k) comp) :
+    R.FirstDegTwoCut k comp := fun _ hik _ a ha hcomp =>
+  h _ _ _ (R.stepOccursInPrefix hik hk) a ha hcomp
+
+/-! ## The printed proof along the indexed execution -/
+
+/-- **"Let `n` be the one among these endpoints that is cut after all the other
+endpoints"**, printed page 139, at an index of the run.  The first index at
+which no endpoint survives is not `0`, and the step just before it cuts every
+endpoint that is still alive. -/
+theorem p1210_exists_last_endpoint_index (R : M.p1210Run) (E : Finset M.Atom)
+    (hfin : R.finalState.remaining = ∅)
+    (hne : (E ∩ (R.state 0).remaining).Nonempty) :
+    ∃ i, i < R.length ∧ (E ∩ (R.state i).remaining).Nonempty ∧
+      E ∩ (R.state i).remaining ⊆ R.piece i := by
+  classical
+  have hempty : E ∩ (R.state R.length).remaining = ∅ := by
+    have hrem : (R.state R.length).remaining = ∅ := hfin
+    rw [hrem, Finset.inter_empty]
+  have hex : ∃ j, E ∩ (R.state j).remaining = ∅ := ⟨R.length, hempty⟩
+  obtain ⟨j, hjle, hjspec, hjmin⟩ : ∃ j, j ≤ R.length ∧
+      E ∩ (R.state j).remaining = ∅ ∧
+        ∀ j', j' < j → (E ∩ (R.state j').remaining).Nonempty :=
+    ⟨Nat.find hex, Nat.find_min' hex hempty, Nat.find_spec hex,
+      fun _ hj' => Finset.nonempty_iff_ne_empty.mpr (Nat.find_min hex hj')⟩
+  have hj0 : j ≠ 0 := by
+    intro h0
+    rw [h0] at hjspec
+    exact (Finset.nonempty_iff_ne_empty.mp hne) hjspec
+  obtain ⟨i, hi⟩ : ∃ i, j = i + 1 := ⟨j - 1, by omega⟩
+  refine ⟨i, by omega, hjmin i (by omega), ?_⟩
+  intro x hx
+  rw [Finset.mem_inter] at hx
+  by_contra hxA
+  have hnext : x ∈ (R.state (i + 1)).remaining := by
+    rw [p1210_remaining_eq_sdiff (R.isStep i (by omega)), Finset.mem_sdiff]
+    exact ⟨hx.2, hxA⟩
+  rw [hi] at hjspec
+  rw [Finset.eq_empty_iff_forall_notMem] at hjspec
+  exact hjspec x (Finset.mem_inter.mpr ⟨hx.1, hnext⟩)
+
+/-- **The printed claim of Proposition 12.10, along the indexed execution**,
+printed page 139:
+
+> "if `A` is a component of `MD` that contains a cycle, and no atom in `A`
+> belongs to a `{33A}` molecule, then at least one atom in `A` must be deg 2
+> when it is cut."
+
+This is `p1210_exists_degreeIn_eq_two_of_ovCycle` with both its execution
+hypothesis and its `{33A}` hypothesis indexed: the run is one `p1210Run`, the
+`{33A}` hypothesis is only about the steps of that run, and the deg-2 cut it
+produces is a numbered step of it.  Being numbered is what lets
+`p1210_exists_first_degTwoCut` pick the earliest one. -/
+theorem p1210_exists_degreeIn_eq_two_of_ovCycle_on {M : RawIncidence}
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (h104 : M.NoTwoOvSegments)
+    (hcTop : M.NoCTopFixedEnd) {down : Finset M.Atom}
+    (c : M.BondComponent down)
+    (theta : M.p1210OvCycle (M.componentOfClass down c)) (R : M.p1210Run)
+    (hfin : R.finalState.remaining = ∅)
+    (hno33A : R.NoThirtyThreeA (M.componentOfClass down c)) :
+    ∃ i, i < R.length ∧ ∃ n, n ∈ M.componentOfClass down c ∧
+      n ∈ R.piece i ∧ n ∈ (R.state i).remaining ∧
+        M.degreeIn (R.state i).remaining n = 2 := by
+  classical
+  have hstart : (theta.endpoints ∩ (R.state 0).remaining).Nonempty := by
+    obtain ⟨x, hx⟩ := theta.endpoints_nonempty
+    refine ⟨x, Finset.mem_inter.mpr ⟨hx, ?_⟩⟩
+    rw [R.start, M.initialUpState_remaining]
+    exact Finset.mem_univ x
+  obtain ⟨i, hi, hne₀, hsub₀⟩ :=
+    p1210_exists_last_endpoint_index R theta.endpoints hfin hstart
+  obtain ⟨hinv₀, hmono₀⟩ := R.invariants hpath hacyclic hreg htop hbottom
+    hcTop (by omega : i ≤ R.length)
+  have hstep := R.isStep i hi
+  have hAne : (R.piece i).Nonempty := hne₀.mono hsub₀
+  have hcard1 : (theta.endpoints ∩ (R.state i).remaining).card = 1 := by
+    have hle : (theta.endpoints ∩ (R.state i).remaining).card ≤
+        (R.piece i).card := Finset.card_le_card hsub₀
+    have hle2 : (R.piece i).card ≤ 2 := p1210_card_cut_le_two hstep
+    have hpos : 1 ≤ (theta.endpoints ∩ (R.state i).remaining).card :=
+      Finset.card_pos.mpr hne₀
+    by_contra hne2
+    have hcardA : (R.piece i).card = 2 := by omega
+    have heq : theta.endpoints ∩ (R.state i).remaining = R.piece i :=
+      Finset.eq_of_subset_of_card_le hsub₀ (by omega)
+    have hshape := M.upStep_pieceShape hpath hacyclic hreg htop hbottom h104
+      hstep hinv₀ hmono₀ hAne
+    have h33A : M.PieceIsThirtyThreeA (R.state i).remaining (R.piece i) := by
+      rcases hshape with h | h | h | h
+      · rw [M.card_eq_one_of_pieceIsTwo h] at hcardA; omega
+      · rw [M.card_eq_one_of_pieceIsThree h] at hcardA; omega
+      · rw [M.card_eq_one_of_pieceIsFour h] at hcardA; omega
+      · exact h
+    obtain ⟨x, hx⟩ := hAne
+    refine hno33A i hi h33A x hx ?_
+    have hxmem : x ∈ theta.endpoints ∩ (R.state i).remaining := by
+      rw [heq]; exact hx
+    exact theta.endpoints_subset (Finset.mem_inter.mp hxmem).1
+  obtain ⟨n, hn⟩ := Finset.card_eq_one.mp hcard1
+  have hnmem : n ∈ theta.endpoints ∩ (R.state i).remaining := by
+    rw [hn]; exact Finset.mem_singleton_self n
+  rw [Finset.mem_inter] at hnmem
+  refine ⟨i, hi, n, theta.endpoints_subset hnmem.1,
+    hsub₀ (by rw [hn]; exact Finset.mem_singleton_self n), hnmem.2, ?_⟩
+  refine M.p1210_degreeIn_eq_two_of_last_endpoint hpath hacyclic hreg htop
+    hbottom theta hmono₀ hnmem.1 hnmem.2 ?_
+  intro m hm hmn hmrem
+  have hmmem : m ∈ theta.endpoints ∩ (R.state i).remaining :=
+    Finset.mem_inter.mpr ⟨hm, hmrem⟩
+  rw [hn, Finset.mem_singleton] at hmmem
+  exact hmn hmmem
+
+/-- **"consider the cutting operation that turns `n` into deg 2"**, printed
+page 139, as a numbered step of the run.  This is `p1210_exists_turning_step`
+with the execution indexed: the step it produces is a step of *this* run, and
+it carries its index, which is strictly below the index at which `n` is found
+at degree 2. -/
+theorem p1210_exists_turning_step_on {M : RawIncidence} (R : M.p1210Run)
+    {n : M.Atom} (hbefore : M.degreeIn (R.state 0).remaining n ≠ 2) :
+    ∀ k, k ≤ R.length → n ∈ (R.state k).remaining →
+      M.degreeIn (R.state k).remaining n = 2 →
+        ∃ i, i < k ∧ n ∈ (R.state (i + 1)).remaining ∧
+          M.degreeIn (R.state i).remaining n ≠ 2 ∧
+            M.degreeIn (R.state (i + 1)).remaining n = 2 := by
+  intro k
+  induction k with
+  | zero => intro _ _ h2; exact absurd h2 hbefore
+  | succ j ih =>
+      intro hk hn h2
+      by_cases hj : M.degreeIn (R.state j).remaining n = 2
+      · have hmem : n ∈ (R.state j).remaining :=
+          (R.isStep j (by omega)).remaining_subset hn
+        obtain ⟨i, hi, hrest⟩ := ih (by omega) hmem hj
+        exact ⟨i, by omega, hrest⟩
+      · exact ⟨j, by omega, hn, hj, h2⟩
+
+/-- **"consider the cutting operation that turns `n` into deg 2"** for a full
+molecule, printed page 139, as a numbered step of the run.  The printed "`M` is
+a full molecule" gives every atom degree 4 before the first cut, which
+discharges the side condition of `p1210_exists_turning_step_on`. -/
+theorem p1210_exists_turning_step_on_of_isFull {M : RawIncidence}
+    (hfull : M.IsFull) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (R : M.p1210Run) {k : ℕ}
+    (hk : k ≤ R.length) {n : M.Atom} (hn : n ∈ (R.state k).remaining)
+    (hdeg : M.degreeIn (R.state k).remaining n = 2) :
+    ∃ i, i < k ∧ n ∈ (R.state (i + 1)).remaining ∧
+      M.degreeIn (R.state i).remaining n ≠ 2 ∧
+        M.degreeIn (R.state (i + 1)).remaining n = 2 := by
+  have h4 : M.degreeIn (R.state 0).remaining n = 4 := by
+    rw [R.start, M.initialUpState_remaining]
+    exact M.p1210_degreeIn_univ_eq_four hfull htop hbottom n
+  exact p1210_exists_turning_step_on R (by omega) k hk hn hdeg
+
+/-- **"If `p in A` ... which violates Definition 12.1 (3)"**, printed page 139,
+along the indexed execution.  This is `p1210_ovNeighbour_notMem_component` with
+both standing hypotheses indexed: the `{33A}` hypothesis is used at the step of
+index `i` of this run, and the first-cut hypothesis at that same step, which
+lies strictly before the step of index `k`. -/
+theorem p1210_ovNeighbour_notMem_component_on {M : RawIncidence}
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (h104 : M.NoTwoOvSegments)
+    (hcTop : M.NoCTopFixedEnd) (R : M.p1210Run) {comp : Finset M.Atom}
+    {i k : ℕ} (hik : i < k) (hk : k ≤ R.length)
+    (hno33A : R.NoThirtyThreeA comp) (hfirst : R.FirstDegTwoCut k comp)
+    {p n : M.Atom} (hp : p ∈ R.piece i) (hnp : n ≠ p)
+    (hn : n ∈ (R.state i).remaining)
+    (hdeg3 : M.degreeIn (R.state i).remaining n = 3)
+    (hov : M.OvParentIn (R.state i).remaining n p ∨
+      M.OvParentIn (R.state i).remaining p n) : p ∉ comp := by
+  intro hpcomp
+  have hi : i < R.length := by omega
+  obtain ⟨hinv₀, hmono₀⟩ := R.invariants hpath hacyclic hreg htop hbottom
+    hcTop (by omega : i ≤ R.length)
+  rcases M.p1210_pieceIsThirtyThreeA_or_degreeIn_eq_two hpath hacyclic hreg
+    htop hbottom h104 (R.isStep i hi) hinv₀ hmono₀ hp hnp hn hdeg3 hov with
+    h33A | hdeg2
+  · exact hno33A i hi h33A p hp hpcomp
+  · exact hfirst i hik hi p hp hpcomp hdeg2
+
+/-- **"By Definition 12.1 (3), we then know that `p` belongs to a `{33A}`
+molecule"**, printed page 139, along the indexed execution.  This is
+`p1210_exists_thirtyThreeA_of_turning_step` with its two standing hypotheses
+indexed: `hno33A` is now only about the steps of this run, and `hfirst` only
+about the steps of this run strictly before the step of index `k`.  Every other
+hypothesis, and the proof, are the printed ones. -/
+theorem p1210_exists_thirtyThreeA_of_turning_step_on {M : RawIncidence}
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (h104 : M.NoTwoOvSegments)
+    (hcTop : M.NoCTopFixedEnd) {hbond : M.BondOrientationWellFormed}
+    {up down : Finset M.Atom} (hsplit : M.UpDownSplit hbond up down)
+    (R : M.p1210Run) {i k : ℕ} (hik : i < k) (hk : k ≤ R.length)
+    {n : M.Atom} (hn : n ∈ down)
+    (hno33A : R.NoThirtyThreeA (M.componentOfAtomIn down ⟨n, hn⟩))
+    (hfirst : R.FirstDegTwoCut k (M.componentOfAtomIn down ⟨n, hn⟩))
+    (hforest : M.p1210ForestTopIn up (R.state i))
+    (hnrem : n ∈ (R.state (i + 1)).remaining)
+    (hbefore : M.degreeIn (R.state i).remaining n ≠ 2)
+    (hafterDeg : M.degreeIn (R.state (i + 1)).remaining n = 2) :
+    ∃ p ∈ R.piece i, p ∈ up ∧
+      M.PieceIsThirtyThreeA (R.state i).remaining (R.piece i) := by
+  classical
+  have hi : i < R.length := by omega
+  obtain ⟨hinv₀, hmono₀⟩ := R.invariants hpath hacyclic hreg htop hbottom
+    hcTop (by omega : i ≤ R.length)
+  have hreach : M.UpReaches (M.initialUpState) (R.state i) := by
+    have h := R.upRunBetween (Nat.zero_le i) (by omega)
+    rw [R.start] at h
+    exact M.p1210_upReaches_of_upRun h
+  have hnrem₀ : n ∈ (R.state i).remaining :=
+    (R.isStep i hi).remaining_subset hnrem
+  have hge : 2 ≤ M.degreeIn (R.state i).remaining n :=
+    M.two_le_degreeIn_of_monoProperty hpath hacyclic hreg htop hbottom hmono₀
+      hnrem₀
+  obtain ⟨p, hp, hnp, hov⟩ := M.p1210_exists_ovAdjacent_cut_atom hpath hreg
+    (R.isStep i hi) hnrem (by omega)
+  have hadj : M.OvAdjacent n p := by
+    rcases hov with h | h
+    · exact Or.inl (M.ovParent_of_ovParentIn h)
+    · exact Or.inr (M.ovParent_of_ovParentIn h)
+  rcases M.p1210_pieceIsThirtyThreeA_or_degreeIn_eq_three hpath hacyclic hreg
+    htop hbottom h104 (R.isStep i hi) hinv₀ hmono₀ hnrem hbefore hafterDeg with
+    h33A | hdeg3
+  · exact ⟨p, hp, M.p1210_mem_up_of_ovAdjacent hpath hsplit hn hadj
+      (hno33A i hi h33A p hp), h33A⟩
+  · have hnotcomp : p ∉ M.componentOfAtomIn down ⟨n, hn⟩ :=
+      p1210_ovNeighbour_notMem_component_on hpath hacyclic hreg htop hbottom
+        h104 hcTop R hik hk hno33A hfirst hp hnp hnrem₀ hdeg3 hov
+    have hpup : p ∈ up :=
+      M.p1210_mem_up_of_ovAdjacent hpath hsplit hn hadj hnotcomp
+    refine ⟨p, hp, hpup, ?_⟩
+    rcases M.p1210_pieceIsThirtyThreeA_or_degreeIn_eq_two hpath hacyclic hreg
+      htop hbottom h104 (R.isStep i hi) hinv₀ hmono₀ hp hnp hnrem₀ hdeg3
+      hov with h33A | hdeg2
+    · exact h33A
+    · exact absurd hdeg2 (M.p1210_degreeIn_ne_two_of_mem_up hpath hacyclic
+        hreg htop hbottom hsplit hreach hinv₀ hforest hmono₀ hn hpup hnp hov)
+
+/-- **The second half of the printed proof, along the indexed execution**,
+printed page 139.  This is `p1210_exists_thirtyThreeA_of_degreeIn_eq_two` with
+the execution and both standing hypotheses indexed.  The turning step is
+located inside the run and returned with its index, and the printed forest
+sentence is carried in the conclusion, at the configuration just produced,
+exactly as in the unindexed version. -/
+theorem p1210_exists_thirtyThreeA_of_degreeIn_eq_two_on {M : RawIncidence}
+    {hbond : M.BondOrientationWellFormed} {up down : Finset M.Atom}
+    (h : M.p1210Hypotheses hbond up down) (R : M.p1210Run) {k : ℕ}
+    (hk : k ≤ R.length) {n : M.Atom} (hn : n ∈ down)
+    (hnrem : n ∈ (R.state k).remaining)
+    (hdeg : M.degreeIn (R.state k).remaining n = 2)
+    (hno33A : R.NoThirtyThreeA (M.componentOfAtomIn down ⟨n, hn⟩))
+    (hfirst : R.FirstDegTwoCut k (M.componentOfAtomIn down ⟨n, hn⟩)) :
+    ∃ i, i < k ∧ (M.p1210ForestTopIn up (R.state i) →
+      ∃ p ∈ R.piece i, p ∈ up ∧
+        M.PieceIsThirtyThreeA (R.state i).remaining (R.piece i)) := by
+  obtain ⟨i, hik, hnrem', hbefore, hafterDeg⟩ :=
+    p1210_exists_turning_step_on_of_isFull h.split.full h.topPorts h.bottomPorts
+      R hk hnrem hdeg
+  exact ⟨i, hik, fun hforest =>
+    p1210_exists_thirtyThreeA_of_turning_step_on h.linePath h.acyclic h.regular
+      h.topPorts h.bottomPorts h.prop104Two
+      (M.p1210_noCTopFixedEnd_of_isFull h.split.full) h.split R hik hk hn
+      hno33A hfirst hforest hnrem' hbefore hafterDeg⟩
+
+/-! ## The earliest deg-2 cut of a run, chosen rather than assumed -/
+
+/-- **"suppose `n in A` is the first atom in `A` that has deg 2 when it is
+cut"**, printed page 139, as a THEOREM.
+
+Along a run, the steps are numbered, so the set of indices at which a step cuts
+an atom of the component at degree 2 is a set of natural numbers; if it is
+nonempty it has a least element, and that least element is by construction a
+step satisfying `p1210Run.FirstDegTwoCut`.  This is what the state-quantified
+`p1210FirstDegTwoCutIn` cannot deliver: it constrains every execution between
+two configurations, and an earliest step of one execution says nothing about
+the others. -/
+theorem p1210_exists_first_degTwoCut {M : RawIncidence} (R : M.p1210Run)
+    (comp : Finset M.Atom) {i : ℕ} (hi : i < R.length) {a : M.Atom}
+    (ha : a ∈ R.piece i) (hacomp : a ∈ comp)
+    (hdeg : M.degreeIn (R.state i).remaining a = 2) :
+    ∃ j, j < R.length ∧ (∃ b ∈ R.piece j, b ∈ comp ∧
+      M.degreeIn (R.state j).remaining b = 2) ∧ R.FirstDegTwoCut j comp := by
+  classical
+  have hex : ∃ j, j < R.length ∧ ∃ b ∈ R.piece j, b ∈ comp ∧
+      M.degreeIn (R.state j).remaining b = 2 := ⟨i, hi, a, ha, hacomp, hdeg⟩
+  refine ⟨Nat.find hex, (Nat.find_spec hex).1, (Nat.find_spec hex).2, ?_⟩
+  intro j hj hjlen b hb hbcomp hbdeg
+  exact Nat.find_min hex hj ⟨hjlen, b, hb, hbcomp, hbdeg⟩
+
+/-- The component of a chosen atom is the component of the class it belongs
+to. -/
+theorem p1210_componentOfAtomIn_eq_componentOfClass (M : RawIncidence)
+    {A : Finset M.Atom} (c : M.BondComponent A) {b : M.Atom} (hbA : b ∈ A)
+    (hb : b ∈ M.componentOfClass A c) :
+    M.componentOfAtomIn A ⟨b, hbA⟩ = M.componentOfClass A c := by
+  obtain ⟨hb', hEq⟩ := (M.mem_componentOfClass A c b).mp hb
+  exact congrArg (M.componentOfClass A) hEq
+
+/-- **The two halves of the printed proof of Proposition 12.10, joined**,
+printed page 139.
+
+> "Now, if `A` is as above, and suppose `n in A` is the first atom in `A` that
+> has deg 2 when it is cut, and consider the cutting operation that turns `n`
+> into deg 2. ... By Definition 12.1 (3), we then know that `p` belongs to a
+> `{33A}` molecule."
+
+Let `A` be a bond component of `MD` carrying a cycle `theta`, and let a
+complete run of UP cut no `{33A}` molecule meeting `A`.  Then some step of that
+run cuts an atom of `A` at degree 2 -- that is the printed claim of page
+139, `p1210_exists_degreeIn_eq_two_of_ovCycle_on` -- and among the
+steps of the run that cut an atom of `A` at degree 2 there is an EARLIEST one,
+`p1210_exists_first_degTwoCut`.  Feeding that earliest step to
+`p1210_exists_thirtyThreeA_of_degreeIn_eq_two_on` discharges the printed
+"suppose `n in A` is the first atom in `A` that has deg 2 when it is cut"
+outright: there is no `hfirst` hypothesis here.
+
+What remains a hypothesis is the printed forest sentence, and only at the
+configuration that the proof itself produces: it is the antecedent of the
+implication in the conclusion, not an assumption about a configuration not yet
+named.  The conclusion is therefore the printed second alternative of the
+concluding paragraph minus its particle line: an atom `p` of `MU`, outside `A`,
+cut inside a `{33A}` molecule at a numbered step of this very run. -/
+theorem p1210_exists_thirtyThreeA_of_ovCycle_on {M : RawIncidence}
+    {hbond : M.BondOrientationWellFormed} {up down : Finset M.Atom}
+    (h : M.p1210Hypotheses hbond up down) (c : M.BondComponent down)
+    (theta : M.p1210OvCycle (M.componentOfClass down c)) (R : M.p1210Run)
+    (hfin : R.finalState.remaining = ∅)
+    (hno33A : R.NoThirtyThreeA (M.componentOfClass down c)) :
+    ∃ j, j < R.length ∧ (M.p1210ForestTopIn up (R.state j) →
+      ∃ p ∈ R.piece j, p ∈ up ∧
+        M.PieceIsThirtyThreeA (R.state j).remaining (R.piece j)) := by
+  classical
+  have hcTop : M.NoCTopFixedEnd := M.p1210_noCTopFixedEnd_of_isFull h.split.full
+  obtain ⟨i, hi, n, hncomp, hnpiece, -, hndeg⟩ :=
+    p1210_exists_degreeIn_eq_two_of_ovCycle_on h.linePath h.acyclic h.regular
+      h.topPorts h.bottomPorts h.prop104Two hcTop c theta R hfin hno33A
+  obtain ⟨k, hk, ⟨b, hb, hbcomp, hbdeg⟩, hfirst⟩ :=
+    p1210_exists_first_degTwoCut R (M.componentOfClass down c) hi hnpiece
+      hncomp hndeg
+  have hbdown : b ∈ down := M.componentOfClass_subset down c hbcomp
+  have hcompEq : M.componentOfAtomIn down ⟨b, hbdown⟩ =
+      M.componentOfClass down c :=
+    M.p1210_componentOfAtomIn_eq_componentOfClass c hbdown hbcomp
+  have hno33A' : R.NoThirtyThreeA (M.componentOfAtomIn down ⟨b, hbdown⟩) := by
+    rw [hcompEq]; exact hno33A
+  have hfirst' : R.FirstDegTwoCut k (M.componentOfAtomIn down ⟨b, hbdown⟩) := by
+    rw [hcompEq]; exact hfirst
+  have hbrem : b ∈ (R.state k).remaining :=
+    M.mem_remaining_of_mem_cut (R.isStep k hk)
+      (R.invariants h.linePath h.acyclic h.regular h.topPorts h.bottomPorts
+        hcTop (by omega : k ≤ R.length)).1 hb
+  obtain ⟨j, hjk, himp⟩ :=
+    p1210_exists_thirtyThreeA_of_degreeIn_eq_two_on h R
+      (by omega : k ≤ R.length) hbdown hbrem hbdeg hno33A' hfirst'
+  exact ⟨j, by omega, himp⟩
 
 end RawIncidence
 

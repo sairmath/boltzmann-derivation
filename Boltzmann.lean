@@ -1206,6 +1206,7 @@ import Boltzmann.Molecule.Cutting.PLAscentBase
 import Boltzmann.Molecule.Cutting.PLAscentRecursion
 import Boltzmann.Molecule.Cutting.PLExceptions
 import Boltzmann.Molecule.Cutting.PieceShape
+import Boltzmann.Molecule.Cutting.PostCutAdjacency
 import Boltzmann.Molecule.Cutting.Prop1213Bounds
 import Boltzmann.Molecule.Cutting.Prop1215Counting
 import Boltzmann.Molecule.Cutting.Prop1215Options
@@ -1221,6 +1222,7 @@ import Boltzmann.Molecule.Cutting.Prop124
 import Boltzmann.Molecule.Cutting.Prop124Run
 import Boltzmann.Molecule.Cutting.Prop124Sequence
 import Boltzmann.Molecule.Cutting.Prop129Transfer
+import Boltzmann.Molecule.Cutting.Proposition104
 import Boltzmann.Molecule.Cutting.Proposition1124
 import Boltzmann.Molecule.Cutting.Proposition1210
 import Boltzmann.Molecule.Cutting.Proposition1211

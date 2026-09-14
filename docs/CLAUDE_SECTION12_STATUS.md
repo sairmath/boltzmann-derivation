@@ -129,11 +129,13 @@ every headline declaration passes an independent `#print axioms` reporting only
 | --- | --- |
 | C0, real free/fixed cutting | complete |
 | C1, UP/DOWN and Proposition 12.2 | complete for UP and for DOWN; clause (4) per sub-case and over an execution |
-| C2, refined layers and preliminary branches | Lemma 12.6 and Lemma 12.7 proved, Lemma 12.7 with no unproved input; Definition 12.8 run as a terminating process; Proposition 12.9(1), (2), (5), (6), (7), (8) and the forest halves of (3), (4) proved; Proposition 12.10 proved. Open: the component counts of 12.9(3) and (4) |
+| C2, refined layers and preliminary branches | Lemma 12.6 and Lemma 12.7 proved, Lemma 12.7 with no unproved input; Definition 12.8 run as a terminating process; Proposition 12.9(1), (2), (5), (6), (7), (8) and the forest halves of (3), (4) proved; Proposition 12.10 proved, and its printed "first atom of `A` that has deg 2 when it is cut" is now a THEOREM over an indexed run rather than a hypothesis, with the two halves of the printed proof joined. Open: the component counts of 12.9(3) and (4), and Proposition 12.10's `#{33A}` fibre bound |
 | C3, layer selection and Proposition 12.15 | Proposition 12.13's component bounds proved; Definition 12.14 Option 1 and Option 2 run as terminating executions; a `UDMolecule` CONSTRUCTED from the Option 1 execution; Proposition 12.15(1), (2), (3a), the second sentence of (3b) and the S1/S2/S3 core of (3c) proved. Open: the first and third sentences of (3b), and the bond construction of (3c) |
 | C4, Proposition 12.17 and the residual interface | both branches proved, with the printed eighth-density of Proof part 1 corrected to a sixteenth-density because the printed argument loses particle lines it does not bound; the Proposition 12.18 obligation is unchanged and unproved, as reserved |
 | Section 11.6 support | Proposition 11.24's four previously missing clauses proved |
 | Section 12.1 branches | Proposition 12.5's three Choices and Proposition 12.11's (12.15) to (12.22) proved |
+| Section 10 inputs used by Section 12 | Remark 10.6 PROVED (`Remark106.lean`), with a kernel-checked non-vacuity witness, and its hypothesis form removed from the development. Proposition 10.4(2) proved for two ov-segments of ONE particle line (`Proposition104.lean`); the cross-line case is not combinatorial -- the printed proof is geometric and footnote 11 says the property is specific to `R^d` -- so `NoTwoOvSegments` stays a genuine physical input. Remark 10.5 reduced to one assumption, but see finding 47: that assumption is under investigation and may be unsatisfiable once Definition 12.8(1) deletes O-atoms, because this model never adds Definition 8.1(1)'s replacement bonds |
+| Post-cut adjacency | `PostCutAdjacency.lean` supplies the relation this development previously lacked; ambient and post-cut components are proved EQUAL on a full component, so the prose identification `UDMolecule.lean` and `Prop1215ThreeC.lean` relied on is now a theorem |
 
 The single entry point for Section 13 is
 `Boltzmann.Molecule.RawIncidence.proposition122` in `Cutting/Proposition122.lean`:
@@ -164,8 +166,7 @@ Proposition 12.2 clause by clause:
 
 ## Remaining gaps
 
-Updated after the third delivery batch (commit `4860b9a`) and four adversarial
-review passes.
+Updated after commit `b23ac63` and seven adversarial review passes.
 
 *Closed in the third batch.*  Six things that were assumptions are now
 theorems.  The post-refining (PL) ascent, which both Proposition 12.13 and
@@ -200,35 +201,55 @@ modules that carry them.*
    paper states no bound at all.  `rho'''/8` is therefore not derivable from
    the printed inputs; the exceptional term is carried explicitly instead.
 
-*Structural inputs owed by Section 10.*  Proposition 10.4 is not formalized
-anywhere in this repository, and neither are Remarks 10.5 and 10.6.  Their
-clauses enter as named hypotheses throughout Section 12 -- `NoTwoOvSegments`
-for 10.4(2); `p125Prop104Three`, `p125NoCycleThrough`, `l126BothCAtoms`,
+*Structural inputs owed by Section 10.*  **Remark 10.6 is now proved**, in
+`Remark106.lean`, and its hypothesis form `o1215Remark106` has left this
+development entirely.  Proposition 10.4 and Remark 10.5 are still not
+formalized, and their clauses enter as named hypotheses throughout Section
+12 -- `NoTwoOvSegments` for 10.4(2), which has 77 occurrences;
+`p125Prop104Three`, `p125NoCycleThrough`, `l126BothCAtoms`,
 `def128Proposition104Four` for 10.4(3); `tr129Prop104SevenComponents`,
 `tr129Prop104SevenLines`, `tr129Prop104Nine`, `P1124Ascent` and
-`pabAscentInputs` for 10.4(5), (7), (9); `b1213Remark105`, `c1215Remark105`
-for Remark 10.5(i); `o1215Remark106` for Remark 10.6.  Definition 3.11's
-cluster decomposition is likewise carried, as `P125Joining` and
-`def128ComponentRankFromCluster`.  All of this is Section 10's work, not this
-task's.
+`pabAscentInputs` for 10.4(5), (7), (9); `b1213Remark105` and
+`c1215Remark105` for Remark 10.5(i), the former in the seven surviving
+`remark105...` fields of `b1213Hypotheses`.  Definition 3.11's cluster
+decomposition is likewise carried, as `P125Joining` and
+`def128ComponentRankFromCluster`.  This is Section 10's work rather than
+this task's, but two of it are under attack in the round in progress:
+Proposition 10.4(2) and Remark 10.5.
 
 *Open inside Section 12.*
 
-1. Proposition 12.15(3c), the survival of the UD connection.  The printed
-   sentence "we know that `e` remains a UD connection after Option 1" is
-   carried as `tc15SegmentSurvives` and `tc15DownComponentStays`.  Closing it
-   needs every cut of the Option 1 execution checked against the maximal
-   ov-segment containing `e`; `Option1Run.lean` has the zone lemmas this
-   argument uses.
-2. `Option1Run.lean`: "Y has no fixed end" is proved only in the C-top and
-   C-bottom halves that Proposition 12.15(3a) needs.  The bottom ports at
-   O-atoms of `Y` are not covered, because in Definition 8.3(2b) a broken
-   segment always fixes the bottom port of an interior O-atom.  Whether the
-   full printed claim is true in this model is not yet settled.
-3. `Prop1213Bounds.lean`: Remark 10.5(i) for the three trimmed intervals
-   (`remark105ClosedBelowOne`, `remark105HalfOpenBelowOne`,
-   `remark105MiddleOne`).  Remark 10.5(i) for a set is not inherited by a
-   subset, so these cannot be derived from the untrimmed versions.
+1. Proposition 12.15(3c), the survival of the UD connection.  Substantially
+   closed.  `tc15SegmentSurvives` is now PROVED over a real execution, for
+   the `Y` bonds by `ord_segmentSurvives_of_reaches` and for the `M~_zU`
+   bonds by `usv_segmentIntact_of_reaches`, with no residual hypothesis.
+   What is left of `tc15DownComponentStays` is the printed case split of
+   page 149 on whether the component is affected -- not its conclusion,
+   which `srv_downComponentDichotomy_of_affected` now derives from Remark
+   10.6.  The case split needs the exit bond `e'`, which this development
+   does not track; that is gap 3 of `Prop1215ThreeC.lean`'s own header.
+2. `Option1Run.lean`: "Y has no fixed end" is CLOSED, and the entry that
+   stood here calling it unsettled was stale.  `yfeNoFixedEndIn S X`
+   quantifies over EVERY port at an atom of `X`, not just the C-top and
+   C-bottom halves of Proposition 12.15(3a), so it is the full printed claim
+   of page 148 including the bottom ports of O-atoms.  It is preserved by
+   every legal step (`yfe_step_noFixedEndIn`) and so over a whole execution
+   (`yfe_noFixedEndIn_of_reaches`).  The reason the O-atom half works is
+   `yfe_segment_subset_ycomp`: at an O-atom a bottom port and its serial
+   partner carry edges of ONE maximal ov-segment, so the two segment clauses
+   of `Opt1Geometry` -- the ones the C-clauses already use, with no new
+   hypothesis -- trap that segment in the intersection of the two zones,
+   which is `Y`.  On a full molecule the printed proviso "if there is none
+   initially" is itself a theorem, so
+   `yfe_exists_terminal_state_of_isFull` takes no fixed-end input at all.
+3. `Prop1213Bounds.lean`: Remark 10.5(i) itself, in the seven surviving
+   `remark105...` fields of `b1213Hypotheses` -- for `M_l1`, the refined
+   `M`, `M~_>zU`, `M~_>zD`, `M~_(zD:zU)`, and the two FAMILIES of thin-layer
+   intervals.  (The three trimmed-interval fields that stood here are gone;
+   see finding 30.)  The printed remark deduces (i) from a convexity
+   property along particle lines, which should follow from Definition
+   3.1(5c)'s layer monotonicity; that is the route under attack in the round
+   in progress.
 4. Proposition 12.10's `#{33A} >= #cyc.comp(MD)/4`.  The printed fibre
    argument needs particle lines attached to `RawIncidence` atoms, which this
    layer does not have (`particleLineNumber` lives on `LabeledMolecule`).  The
@@ -705,6 +726,253 @@ Two notes from review pass 7 are NOT fixed and stay on the gap list:
     claim that no existing declaration was altered. The `srv` block was
     genuinely untouched (uniform +296 shift at all nine anchors). The claim
     was wrong; the change itself was the intended narrowing.
+
+## Review pass 8 (round 10, in progress)
+
+Round 10 ran five build tracks with an adversarial review pipelined behind
+each.  Findings 41 onwards.  This section is written as the reviews land and
+is not yet complete.
+
+41. `Prop1215ThreeC.lean`: the end-to-end composition this round added was
+    returned DEFECTIVE, and the verdict is correct.  The reviewer PROVED,
+    with five compiled probes, that four of the five new declarations assume
+    their own conclusion.  Under exactly the hypotheses those theorems
+    already carry, `usvUpCrossingDichotomy` is equivalent to "every crossing
+    bond of the run is a UD connection", and `srvDownComponentDichotomy` is
+    equivalent to `tc15DownComponentStays`.  Composing the route is what
+    made this visible: adding the execution supplies the two facts that had
+    looked like slack between the dichotomy and the conclusion -- `card != 0`
+    from `usv_segmentIntact_of_reaches`, and `degreeIn != 4 -> degreeIn <= 3`
+    from `degreeIn_add_card_fixedPortsIn` -- so at an execution the dichotomy
+    is exactly the negation of membership in `udFullOneBondPart`.  Only the
+    FIRST printed survival sentence, segment intactness, is genuinely
+    discharged.  A repair round is running; nothing from this track will be
+    committed until the smuggle is gone.
+
+42. `Prop1215ThreeC.lean`: four of the new theorems said "terminating
+    execution" and "the state Option 1 leaves behind" without carrying
+    `fin.stage = .finished`.  `Opt1Reaches` is a reflexive-transitive
+    closure, so the ZERO-STEP run satisfies them, with nothing cut at all --
+    the reviewer compiled that instantiation.  Being repaired.
+
+43. **Proposition 10.4(2) cannot be proved here, and this is now established
+    from the source rather than suspected.**  Its printed proof, page 97, is
+    one sentence: "this follows from the correspondence between molecules and
+    physical trajectories in Definition 3.8, and the fact that two (physical)
+    particles in `R^d` cannot collide/overlap and immediately collide/overlap
+    again without other any other collision in between", and footnote 11 on
+    page 96 adds "This property is specific to `R^d`, and needs to be
+    appropriately modified for `T^d`".  The argument is geometric, not
+    combinatorial: it runs through the trajectory correspondence and a fact
+    about straight lines in `R^d`, and Definition 3.1 is identical in both
+    geometries, so the property is NOT a consequence of the molecule axioms.
+    `NoTwoOvSegments` is therefore a legitimate physical input at the
+    `RawIncidence` level, not an unpaid combinatorial debt, and its 77
+    occurrences are honest.  One correction to the first draft of this
+    finding, which the review caught in the module and which was repeated
+    here: the trajectory correspondence of Definition 3.8 IS formalized in
+    this repository, in `Boltzmann/Molecule/TopologicalReduction.lean`, whose
+    `segmentPieceEquiv` is exactly the bijection printed page 97 appeals to.
+    What is missing is the `R^d` geometric fact itself, and a bridge -- every
+    consumer of `NoTwoOvSegments` takes a bare `RawIncidence` with no
+    reduction certificate attached, and no file imports both.  What IS combinatorial is proved in the new
+    `Proposition104.lean`: two maximal ov-segments OF ONE PARTICLE LINE
+    sharing two atoms are the same segment, unconditionally
+    (`sameMaximalOvSegment_of_two_common_atoms_of_same_line`).
+
+44. `PostCutAdjacency.lean` (new) closes systemic gap G1 and was returned
+    SOUND WITH NOTES with no smuggled conclusion.  `PostCutBondAdjacent S`
+    is `BondAdjacent` with the bond's edge exposed and `SegmentIntact S`
+    attached -- the same surviving-bond test `udIntactBondsBetween` already
+    uses.  The containment
+    `postCutComponentOfAtomIn_subset_componentOfAtomIn` states the gap, and
+    `postCutComponentOfAtomIn_eq_componentOfAtomIn_of_isFullIn` closes it on
+    a full component, so the claim `Remark106.lean` made only in prose is
+    now a theorem.  Five documentation notes were applied: Definition
+    8.3(2)'s printed restriction to segments meeting BOTH `A` and `M\A` is
+    restored, with a note that this model's `SegmentIntact` test is coarser
+    in the harmless direction; "cutting never glues" is qualified to the
+    surviving side `M2`, since Definition 8.3(2a) draws new bonds in `M1`;
+    the claim that `IsGoodConnection` uses `componentOfAtomIn` is corrected
+    to `SameDownComponent`; and the caveat that the carrier `A` and the cut
+    state `S` are unrelated is carried over from `Remark106.lean`.
+
+45. **Proposition 12.10's first-cut hypothesis is now a theorem.**  The two
+    predicates `p1210NoThirtyThreeAIn` and `p1210FirstDegTwoCutIn` quantified
+    over EVERY execution running between two named configurations rather than
+    over the run at hand, which is why the earliest deg-2 cut could not be
+    chosen.  `p1210Run` bundles the indexed execution `p1210_conclusion`
+    already quantifies over, the two predicates are restated along one run,
+    and the implications state-quantified implies indexed are proved, so the
+    new forms are genuinely weaker.  Then `p1210_exists_first_degTwoCut`
+    picks the least index by `Nat.find`: being least IS the indexed
+    first-cut predicate, so the printed "suppose `n in A` is the first atom
+    in `A` that has deg 2 when it is cut" is a THEOREM rather than a
+    hypothesis.  `p1210_exists_thirtyThreeA_of_ovCycle_on` then JOINS the two
+    halves of the printed proof taking no first-cut hypothesis at all.  The
+    old predicates and every theorem over them are kept unchanged.  The
+    review returned SOUND WITH NOTES with no smuggled conclusion, but found
+    the rewritten header inaccurate in two places and both were fixed: a
+    docstring said the cited theorem concludes "a top ov-segment already
+    broken" when it concludes degree 2 (and page 139 says degree 2), and the
+    justification for not reusing `seq124Execution` said it has "no index"
+    when `seq124Execution.stateAt : ℕ → UpState M` exists.  Four looser
+    claims were tightened, including a pre-existing false sentence that
+    nothing in the repository imports the module, and one honest note added:
+    the join's conclusion has the shape `∃ j, j < length ∧ (forest → ...)`,
+    which an index where the antecedent fails would satisfy for free, so the
+    statement is weaker than naming the turning index even though the proof
+    returns it.  That shape is inherited, not introduced.
+
+46. `Prop1215ThreeC.lean`, vacuity.  The reviewer could find no contradiction
+    among the hypotheses of the five new declarations, but also no witness:
+    no `Definition1212` value is constructed anywhere in this repository, so
+    `sel` has no instance, and the only example molecule
+    (`udExampleIncidence`) has no bond edges, where `c1215S3` is empty and
+    `c1215card_S3_ge` forces `sel.rhoThird = 0`.  Since `rhoThird` is a `ℕ`,
+    `U.UDConnectionBound 0` holds of EVERY UD molecule with the empty witness
+    set -- compiled as `R10Probe5.lean`.  So at `rhoThird = 0` these theorems
+    conclude nothing, and nothing in this development forces `rhoThird > 0`.
+    These are unwitnessed theorems, not proved-vacuous ones; the distinction
+    is recorded because it is the honest one.
+
+47. **Remark 10.5(i) and the missing replacement bonds -- a root cause that
+    now spans two propositions.**  Remark 10.5 was proved this round from a
+    convexity property along particle lines, and the crux was genuinely
+    discharged: layer intervals are line-convex from Definition 3.1(5c)'s
+    `ParentLayersMonotone` alone, unconditionally, and thin-layer intervals
+    from the thin analogue.  Seven assumed fields were reduced to one.  But
+    the one that remains, `M.r105LineConvex Rf.survivors`, is not a small
+    residue, and inspecting it surfaced something larger.
+
+    Definition 8.1(1), printed page 67, verbatim: deleting an O-atom `o`
+    "remove[s] `o` and the 4 edges `e_j` from `M`, and add[s] two bonds `e'_1`
+    between `n_1` and `n_3`, and `e'_2` between `n_2` and `n_4`".  Definition
+    12.8(1) refines layers by deleting O-atoms exactly this way, and Remark
+    10.5 is stated for the REFINED sets.  This development never adds those
+    replacement bonds -- the surviving-atom model only shrinks the atom set --
+    which is already on record as the reason Proposition 12.9(8) is delivered
+    with `6R` instead of the printed `2R`.
+
+    The consequence for Remark 10.5(i) is direct.  `b1213Remark105 A` is about
+    `SameBondComponentWithin A`, generated by `M.BondAdjacent`, which needs ONE
+    edge with one atom at its bottom and the other at its top.  If an O-atom
+    `m` is deleted between two survivors `n` and `n'` of one particle line, the
+    print joins `n` and `n'` by a replacement bond and the remark holds; here
+    the only edges are `n-m` and `m-n'`, so `n` and `n'` are not
+    `BondAdjacent`, and absent a route through other lines they lie in
+    DIFFERENT components of the surviving set.
+
+    Which fields this touches was checked against the definitions, not
+    guessed.  `remark105AtomsAt` is about `data.atomsAt`, which is
+    `M.atomFinset.filter (atomLayer = layer)` with NO reference to deletion,
+    so it is unaffected and is genuinely discharged.  The other six --
+    `remark105Survivors`, `remark105AboveU`, `remark105AboveD`,
+    `remark105Closed`, `remark105HalfOpen`, `remark105Middle` -- are all
+    filters of `Rf.survivors` and are exposed.
+
+    **RESOLVED, by a compiled witness.**  The assumption is SATISFIABLE
+    non-trivially, so the discharges are NOT vacuous -- but it is a real and
+    unproved restriction, and the reduction is one-way.  A concrete molecule
+    was built and compiled: three atoms on three particle lines carrying a
+    genuine cycle, so that Definition 12.8(1) must delete an O-atom from it.
+    Deleting the TOP O-atom gives a well-formed refinement on which all seven
+    discharge theorems were instantiated.  Deleting the INTERIOR O-atom of a
+    line gives an equally well-formed refinement -- it breaks the same cycle,
+    leaves every thin layer a forest, satisfies every `WellFormed` field, and
+    satisfies the replaced field `b1213Remark105 Rf.survivors` -- on which
+    `r105LineConvex Rf.survivors` is FALSE.  Nothing in `Refinement.WellFormed`
+    distinguishes the two choices, and Definition 12.8(1) does not say which
+    O-atom to delete.
+
+    The exact price was pinned down as an iff: `r105LineConvex Rf.survivors`
+    holds precisely when, on every particle line of the AMBIENT molecule, the
+    surviving atoms form an order-convex block -- deletions may strip a bottom
+    segment and a top segment of a line, never an atom with survivors on both
+    sides.  For the witness molecule all four admissible deletion sets were
+    enumerated by `decide`: three satisfy it, one does not.
+
+    CONSEQUENCE, and the decision taken.  Replacing six honest assumptions by
+    one STRICTLY STRONGER assumption that silently excludes legitimate
+    Definition 12.8(1) refinements is not an improvement in faithfulness, and
+    it is not being presented as one.  The six survivor-based fields
+    (`remark105Survivors`, `remark105AboveU`, `remark105AboveD`,
+    `remark105Closed`, `remark105HalfOpen`, `remark105Middle`) therefore STAY
+    assumed in `Prop1213Bounds.lean`; `Remark105.lean` is kept for what it
+    genuinely establishes -- Remark 10.5(i) and (ii) from convexity, the crux
+    that layer and thin-layer intervals are convex from Definition 3.1(5c)
+    alone, and the outright discharge of `remark105AtomsAt`, which is about
+    `data.atomsAt` and needs no convexity certificate at all.  Seven assumed
+    fields become six, not one.
+
+    The independent review of the module found the same thing from the other
+    side, and worse: the thin-layer half of the crux is an assumption RENAMED,
+    not discharged.  It compiled the equivalence
+    `M.r105LineConvex Rf.survivors ↔ ∀ zeta xi, M.r105LineConvex (Rf.atomsThinIcc zeta xi)`
+    given only the module's own certificates, and its right-to-left half needs
+    NO certificate at all -- instantiate the interval at the minimum and
+    maximum of the two endpoints' thin layers.  By this project's own
+    criterion that is a smuggled conclusion, openly declared in the header but
+    a smuggle nonetheless.  One instance is worse still:
+    `r105LineConvex_layerSelectionAboveZetaD` in the `zetaD = none` branch has
+    conclusion identical to hypothesis by `rfl`, and its proof is `exact
+    hsurv`.  The review also caught the header's claim that the replacement
+    certificate "is strictly weaker than what it replaces", which is backwards
+    -- it is strictly stronger, refuted by a compiled three-atom molecule.
+
+    **`Remark105.lean` IS THEREFORE NOT COMMITTED.**  It is held out of the
+    tree pending repair rather than committed with a known cardinal-rule
+    violation, even though it compiles and the gate would not detect the
+    smuggle.  What is sound in it and worth keeping -- Remark 10.5(i) and (ii)
+    from convexity, the LAYER-interval half of the crux which really is
+    unconditional from Definition 3.1(5c), the equivalence of
+    `b1213Remark105` and `c1215Remark105`, and the outright discharge of
+    `remark105AtomsAt` -- survives the repair; the thin-interval section must
+    be restated as the single honest equivalence it actually is, rather than
+    as a family of discharges.
+
+    The root cause is the missing replacement bonds, and the structural fix is
+    the same one that worked for post-cut adjacency: a derived adjacency for
+    the refined molecule, in which two survivors separated only by deleted
+    atoms are adjacent, which is exactly what Definition 8.1(1)'s `e'_1` and
+    `e'_2` provide in the print.  That is the next piece of work on this
+    track, not a re-weakening of the hypothesis.
+
+48. `Prop1215ThreeC.lean`: the smuggle of finding 41 is GONE, and the repair
+    went further than the defect report.  Eight theorems were restated over
+    `srvDownComponentAffected` / `usvUpCrossingAffected` -- the four named in
+    the report plus three more carrying the same defect that the report had
+    missed (`usv_upCrossingSurvives_of_reaches`, `srv_survives_and_stays`,
+    `ord_survives_and_stays`) and `vac_udConnectionBound_of_opt1Run`.  The
+    dichotomy-based versions were replaced, not kept.  A scripted check over
+    every declaration signature, run independently here as well, confirms that
+    no declaration now carries both a `*Dichotomy` and an `Opt1Reaches`
+    hypothesis; without the execution nothing supplies `card != 0`, so the
+    equivalence cannot reach the four remaining mentions.  The declaration set
+    is identical before and after, 110 names each, so nothing dangles.
+
+    The re-review went further than the repair agent.  Where the repair only
+    exhibited an obstruction to `conclusion implies affected`, the re-review
+    PROVED the residual step false: a compiled one-atom countermodel with a
+    fixed end shows that `degreeIn S b <= 3` does not yield an atom bonded
+    outside `S`, because `IsRegular` is Definition 8.2 and does not forbid
+    ORIGINAL fixed ends, and `Opt1MonoInvariant` forbids only C-top fixed ends
+    in the up zone and C-bottom in the down zone.  So the affected predicates
+    are STRICTLY STRONGER than the conclusion, not equivalent to it.  The
+    honest caveat is stated in the file: a full `Opt1Setup` countermodel was
+    not built, so `conclusion does not imply affected` is refuted only along
+    its unique route, not at theorem level.
+
+    The false "terminating execution" wording is gone from twelve sites,
+    replaced by "any state an execution reaches from `opt1Start`" with the
+    explicit note that `Opt1Reaches` is a reflexive-transitive closure, so the
+    zero-step run qualifies.  No vacuous `hs` binders were added, since unused
+    binders are build errors here.  The page-148 attribution is corrected
+    everywhere, each site recording that the printed implication runs the
+    OPPOSITE way: the print derives "stays in `M_D`" from goodness, while this
+    file assumes it and takes goodness from `halt`.  Two further sites that
+    still said "discharged" where the second printed sentence is assumed were
+    caught by the re-review and fixed.
 
 ## Verification recipe
 

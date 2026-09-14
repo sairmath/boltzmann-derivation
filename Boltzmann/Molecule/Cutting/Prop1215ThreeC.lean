@@ -75,17 +75,37 @@ Locked source: arXiv:2408.07818v3 (Deng-Hani-Ma), printed pages 147-149.
 > this does not affect the proof, and the same arguments as above then proves
 > (3c)."
 
-## Page 148, inside the proof of (3b), the same survival step, verbatim
+## Page 148, inside the proof of (3b), verbatim
 
 > "This claim then implies that this component within `W` must stay in `M_D`
 > instead of being included in `M_U` (see Figure 53)."
+
+This sentence occurs exactly ONCE in the source, here, on printed page 148,
+inside the proof of (3b) ("the number of components of `M_D` is at least
+`G`"), and it is a CONSEQUENCE of that proof's claim - "it must still contain
+a component that has at least one UD connection and either another UD
+connection or a deg 3 atom" - not a step of (3c).  IT IS NOT ON PRINTED PAGE
+149, and page 149 justifies the survival of `e` by a different sentence:
+"Since the component `X` has at least one bond connecting to `M~_zU u Y` and
+is thus not cut as free in Option 1 (iii), we know that `e` remains a UD
+connection after Option 1."
+
+This file uses the page 148 wording as the name of its second survival step,
+and the DIRECTION OF IMPLICATION IS INVERTED when it does: page 148 derives
+"stays in `M_D`" from goodness, while this file assumes "stays in `M_D`" (as
+the printed case split of page 149) and derives `IsConnection`, taking
+goodness separately from `halt`.
 
 ## What this file proves
 
 Everything is read off the pieces already in the repository: `EntryExit` for
 the first entry and the first exit, `Prop1215Counting` for `|S3| >= 0.8
 rho'''`, `UDMolecule` for `M_U`, `M_D`, UD connections and goodness, and
-`Option1Run` for the molecule Option 1 leaves behind.
+`Option1Run` for the molecule that an execution of Option 1 leaves.  Nothing
+in this file asks for a TERMINATING execution except
+`vac_udConnectionBound_of_opt1Run`: `M.Opt1Reaches` is
+`Relation.ReflTransGen`, so everywhere else the zero-step run, in which
+nothing has been cut at all, satisfies the execution hypothesis.
 
 * `tc15_sameComponent_of_avoids` and `tc15_meets_of_not_sameComponent` are
   the printed "This path must enter `zD` because `p /~_z p'` for the layer
@@ -148,13 +168,35 @@ rho'''`, `UDMolecule` for `M_U`, `M_D`, UD connections and goodness, and
   `Opt1Setup` carries `zD`, `zU` and `Y` as free fields, so identifying them
   with the layers of Definition 12.12 and the set of Proposition 12.13 is
   not done here, and neither is any other hypothesis of the theorem.
+* `tc15_udConnectionBound_of_opt1Reaches` and
+  `vac_udConnectionBound_of_opt1Reaches` are those two theorems instantiated
+  at a state that an execution of Option 1 reaches: `state` is
+  `fin.remaining` for `M.Opt1Reaches C (opt1Start C) fin`, which neither of
+  them constrains to be terminating.  Their survival input is
+  `vac_attachedSurvives_of_reaches` and `usv_lineCrossesToUpStays_of_reaches`
+  respectively, and OF THE TWO PRINTED SURVIVAL SENTENCES OF PAGE 149 ONLY
+  THE FIRST IS DISCHARGED THERE.  The second still comes from a hypothesis,
+  the printed case split in its affected form; gap 2(d) below states what
+  that hypothesis is worth, and why the two dichotomy forms are not the ones
+  carried.  The line-up with
+  `C : M.Opt1Setup` needs no equation at all: `hbond`, `Rf`, `zD`, `zU` and
+  `Y` are the fields `C.hbond`, `C.refinement`, `C.zetaD`, `C.zetaU` and
+  `C.Ycomp`, and the hypotheses `hYsub` and `hparent` are the `Opt1Geometry`
+  fields `ycomp_subset` and `parentThin`.
+  `vac_udConnectionBound_of_opt1Run` goes one step further and instantiates
+  `U` itself at the `M_UD` that `Option1Run` builds, discharging `hup` and
+  `hdown` by the two `rfl` lemmas above.  What none of the three lines up is
+  `zU`, and `zD` only through an identification hypothesis: see gaps 10 and
+  8.
 
 ## The survival sentences against the execution of Option 1
 
 The section of this file whose declarations carry the prefix `srv` reads the
-two printed survival sentences of page 149 off the terminating execution of
-Definition 12.14, Option 1, that `Option1Run` builds, for the bonds running
-from `Y` down into `M~_zD`.
+FIRST of the two printed survival sentences of page 149 off an execution of
+Definition 12.14, Option 1, as `Option1Run` models it, for the bonds running
+from `Y` down into `M~_zD`.  The second sentence is not read off the
+execution anywhere in this file: it comes from the printed case split, and
+gap 2(d) below says what form that is carried in and why.
 
 * `srv_remaining_eq_sdiff` and `srv_cut_mem` say what a legal step of Option
   1 does: it removes exactly the atoms it records, and every recorded atom
@@ -171,8 +213,8 @@ from `Y` down into `M~_zD`.
   Definition 12.14.
 * `srv_segmentIntact_step` and `srv_segmentIntact_of_reaches` run that along
   a whole execution, and `srv_segmentSurvives_of_reaches` is
-  `tc15SegmentSurvives` for the state Option 1 leaves behind, modulo the
-  deg-2 remainder `srvSegmentNoDegTwo`.
+  `tc15SegmentSurvives` for any state Option 1 reaches from `opt1Start`,
+  modulo the deg-2 remainder `srvSegmentNoDegTwo`.
   `srv_segmentNoDegTwo_of_residual` discharges that remainder everywhere the
   execution can: `srv_degreeIn_eq_four_of_cAtom_Ycomp` at the C-atoms of `Y`,
   which carry no fixed end at all and hence have degree four, and
@@ -225,16 +267,24 @@ printed survival sentence comes out with no remainder at all.
   `e`" for these bonds, along a whole execution, with NO deg-2 remainder.
   The `Y` bonds reach the same conclusion, but only by the longer route of
   the `ord` section below.
-* `usv_upCrossingStays_of_dichotomy` and `usv_upCrossingSurvives_of_reaches`
-  add the second printed survival sentence from the printed case split
-  `usvUpCrossingDichotomy`, the exact analogue of `srvDownComponentDichotomy`
-  for these bonds, and so discharge `vacUpCrossingSurvives` for the state
-  Option 1 leaves behind.
+* `usv_upCrossingStays_of_dichotomy` adds the second printed survival
+  sentence from the printed case split `usvUpCrossingDichotomy`, the exact
+  analogue of `srvDownComponentDichotomy` for these bonds.  It is a step, not
+  an end point: `usv_upCrossingSurvives_of_reaches` reaches
+  `vacUpCrossingSurvives` for a reachable state through
+  `usv_upCrossingDichotomy_of_affected` instead, so that what is assumed
+  there is `usvUpCrossingAffected` and not the dichotomy.  Gap 2(d) says why
+  that distinction is the whole of the matter.
+* `usv_lineCrossesToUpStays_of_reaches` is the same two sentences for the
+  ONE bond that the printed first case of page 149 produces, that is
+  `usvLineCrossesToUpStays`, again for any reachable state.  This is the
+  narrow form of the survival step, and the only form that the entry point of
+  the case `zD = z0` asks for.
 * `usv_attachedSurvives_iff_isConnection` and
   `usv_fullOneBondPart_empty_of_parts` are not steps of the printed proof at
-  all: they are the two disclosures of gap 2 below, stated as theorems so
-  that what the survival hypotheses of this file actually amount to is on the
-  record rather than left to the reader.
+  all: they are the first two disclosures of gap 2 below, stated as theorems
+  so that what the survival hypotheses of this file actually amount to is on
+  the record rather than left to the reader.
 
 ## The deg-2 clause for the `Y` bonds, closed
 
@@ -273,9 +323,11 @@ Exactly HALF of the `usv` geometry transfers, and which half matters.
   parent endpoint of `e`, which lies in `Y`.  Otherwise the atom hangs below
   a bond of the segment, and the C-bottom fixed-end clause of Proposition
   12.15(3a) leaves it at most one fixed end, hence degree at least three
-  (`srv_three_le_degreeIn_of_topPort`).  This subsumes
-  `srv_three_le_degreeIn_childAtom`: the `M~_zD` endpoint of `e` needs no
-  separate case.
+  (`srv_three_le_degreeIn_of_topPort`).  The `M~_zD` endpoint of `e` is one
+  of these C-atoms, so the `ord` route needs no separate appeal to
+  `srv_three_le_degreeIn_childAtom` for it.  That lemma is not thereby dead:
+  `usv_degreeIn_ne_two` still uses it, for the `M~_zD` endpoint of a bond
+  coming down from `M~_zU`, where no `ord` argument applies.
 * `ord_three_le_degreeIn_oAtom` settles the O-atoms, and what closes them is
   Definition 8.2, printed page 68 - the regularity certificate
   `M.IsRegular`, which the execution already carries through
@@ -344,6 +396,11 @@ Exactly HALF of the `usv` geometry transfers, and which half matters.
        `usvLineCrossesToUpStays` is this alternative together with the two
        printed survival sentences of page 149 for THAT one bond, which is
        the form `vac_udConnectionBound_of_lineCrossing` takes; see item 2.
+       Of those two sentences `usv_lineCrossesToUpStays_of_reaches`
+       discharges only the FIRST for a real execution of Option 1; the
+       second it assumes, as `usvUpCrossingAffected`.  What is not derived
+       at all is the alternative itself, which stays the hypothesis
+       `hcross`.
    Nothing here derives either alternative for a given `p`.  What is proved
    is that each of them, with the survival hypotheses of item 2, yields the
    printed clause (ii) for `p`: `tc15_exists_connection_of_entryExitPath`.
@@ -354,10 +411,12 @@ Exactly HALF of the `usv` geometry transfers, and which half matters.
    `vac_udConnectionBound_of_lineCrossing`, which never mentions a path.
 2. The printed survival step enters the main theorem as
    `vacAttachedSurvives`: the two printed sentences "each cutting in Option
-   1 (ii) cannot break the maximal ov-segment containing `e`" and "this
-   component within `W` must stay in `M_D` instead of being included in
-   `M_U`", asked of the bonds that the printed construction attaches to the
-   line `p` in hand.  It runs over both printed cases of page 149, so the
+   1 (ii) cannot break the maximal ov-segment containing `e`" (printed page
+   149) and "this component within `W` must stay in `M_D` instead of being
+   included in `M_U`" (printed page 148 ONLY, and there a consequence of
+   goodness inside the proof of (3b) - see the verbatim block above), asked
+   of the bonds that the printed construction attaches to the line `p` in
+   hand.  It runs over both printed cases of page 149, so the
    `M_U` endpoint of such a bond is allowed to lie anywhere in `M~_zU u Y`,
    which is the set the printed sentence "the component `X` has at least one
    bond connecting to `M~_zU u Y`" names.
@@ -421,10 +480,12 @@ Exactly HALF of the `usv` geometry transfers, and which half matters.
    the bond of `vacLineCrossesToUp` come out as a UD connection.  Anyone
    reading this file for the printed content of Proposition 12.15(3c) should
    read that theorem first.
-   These two halves are how the `srv` and `usv` sections discharge the
-   survival step from a real execution of Option 1; the route is honest about
-   what it assumes, but it is a route through a configuration the printed
-   definition of `M_U` does not single out.  What is still not proved:
+   These two halves are how the `srv` and `usv` sections reach the survival
+   step at a state an execution of Option 1 reaches - the FIRST printed
+   sentence outright from the execution, the SECOND only from the printed
+   case split, see (d) - and it is a route through a configuration the
+   printed definition of `M_U` does not single out.  What is still not
+   proved:
 
    (a) NOTHING IS LEFT of the deg-2 clause for the `Y` bonds.  Earlier
        rounds carried it as `srvSegmentResidualDegTwo`;
@@ -450,30 +511,95 @@ Exactly HALF of the `usv` geometry transfers, and which half matters.
        not two.  So this is a compression in the printed argument, which
        cites the remark it needs elsewhere but not here, and not a gap in
        it.
-   (b) `srvDownComponentDichotomy`, which is the printed sentence "if the
-       component `X` is not affected by the cuttings in Option 1 ... then we
-       must have `Z1 subset Y` so `e'` is also a UD connection ...; if `X`
-       is affected, then the (possibly new) component of `X` containing `n`
-       will contain at least one deg 3 atom after Option 1 (cf. Remark
-       10.6)" carried verbatim as a hypothesis.  Both of its branches are
-       about the EXIT bond `e'`, which gap 3 below explains is not tracked
-       here.  Its second branch is Remark 10.6, which IS formalized, in
-       `Boltzmann/Molecule/Cutting/Remark106.lean`, and
-       `srv_downComponentDichotomy_of_affected` discharges that branch from
-       it; what stays assumed is the case split itself, and the printed
-       "deg 3" is weakened there to "deg at most 3", which is all Remark
-       10.6 gives and all the two uses need.
-       `srv_downComponentStays_of_dichotomy` turns it into
+   (b) The printed sentence "if the component `X` is not affected by the
+       cuttings in Option 1 ... then we must have `Z1 subset Y` so `e'` is
+       also a UD connection ...; if `X` is affected, then the (possibly new)
+       component of `X` containing `n` will contain at least one deg 3 atom
+       after Option 1 (cf. Remark 10.6)", for the bonds from `Y`, is carried
+       as a hypothesis.  Both of its branches are about the EXIT bond `e'`,
+       which gap 3 below explains is not tracked here.  The form carried by
+       everything that chains into the file's end points is
+       `srvDownComponentAffected`, which says only what the printed
+       "affected" MEANS - some atom of the component carries a bond to an
+       atom the state no longer holds, the printed "a fixed end is created at
+       atoms in `X`" through Remark 8.6(2) - together with the unaffected
+       branch's "two bonds to `M~_zU u Y`".
+       `srv_downComponentDichotomy_of_affected` derives the printed deg 3
+       atom from Remark 10.6, which IS formalized, in
+       `Boltzmann/Molecule/Cutting/Remark106.lean`, at the strength that
+       remark actually carries: "deg at most 3", not the printed equality.
+       `srvDownComponentDichotomy` is that derived form.  What stays assumed
+       is the case split itself, in either form.
+       `srv_downComponentStays_of_dichotomy` turns the derived form into
        `tc15DownComponentStays`, and `srv_mem_intactBonds` proves the one
        half that needs no `e'`: the printed "the component `X` has at least
        one bond connecting to `M~_zU u Y`", which is `e` itself.
-   (c) `usvUpCrossingDichotomy`, the same printed sentence for the bonds
-       running from `M~_zU` down into `M~_zD`, carried as a hypothesis for
-       the same reasons.  `usv_upCrossingStays_of_dichotomy` turns it into
-       the second half of `vacUpCrossingSurvives`.  The FIRST half of
-       `vacUpCrossingSurvives` is no longer assumed: it is proved outright
-       for a real execution, with no deg-2 remainder, by
+   (c) `usvUpCrossingAffected` and `usvUpCrossingDichotomy` are the same two
+       forms of the same printed sentence for the bonds running from `M~_zU`
+       down into `M~_zD`, carried for the same reasons, with
+       `usv_upCrossingDichotomy_of_affected` between them and
+       `usv_upCrossingStays_of_dichotomy` turning the derived form into the
+       second half of `vacUpCrossingSurvives`.  The FIRST half of
+       `vacUpCrossingSurvives` is not assumed: it is proved outright for any
+       state an execution reaches, with no deg-2 remainder, by
        `usv_segmentIntact_of_reaches`; see the `usv` summary above.
+   (d) THE THIRD DISCLOSURE, and it is why (b) and (c) name two forms.  At
+       an execution, and under nothing but the remaining hypotheses that the
+       theorems of the final section already carry, EACH OF THE TWO
+       DICHOTOMIES IS EQUIVALENT TO THE CONCLUSION IT PRODUCES.  This is not
+       a suspicion; it is compiled, in the scratch probes
+       `round10/R10Probe.lean` (`probe_dichotomy_iff`,
+       `probe_dichU_iff_isConnection`: `usvUpCrossingDichotomy M C
+       fin.remaining` if and only if every bond from `M~_zU` down into
+       `M~_zD` is a UD connection of `U`), `round10/R10Probe3.lean`
+       (`probe_dichY_iff`: `srvDownComponentDichotomy M C fin.remaining` if
+       and only if `tc15DownComponentStays ... fin.remaining`), and
+       `round10/R10Probe6.lean` (`probe_run_dichU_iff_isConnection`: the
+       same equivalence for the actual `opt1UDMolecule ...` that
+       `vac_udConnectionBound_of_opt1Run` concludes about, under that
+       theorem's own hypotheses).  The two directions that close the
+       apparent slack are `degreeIn b /= 4 -> degreeIn b <= 3`, from
+       `degreeIn_add_card_fixedPortsIn`, and `card /= 0`, from
+       `srv_mem_intactBonds` / the intactness that
+       `usv_segmentIntact_of_reaches` and `ord_segmentSurvives_of_reaches`
+       prove of the execution.  A theorem of this file that carried a
+       dichotomy ALONGSIDE an execution hypothesis would therefore assume
+       exactly its own conclusion, and none does: every such theorem carries
+       the affected form instead.  The two predicates stay in the file, and
+       exactly four declarations still mention them -
+       `srv_downComponentStays_of_dichotomy`,
+       `srv_downComponentDichotomy_of_affected`,
+       `usv_upCrossingStays_of_dichotomy` and
+       `usv_upCrossingDichotomy_of_affected` - none of which carries an
+       execution, so for none of them is the equivalence available: without
+       the execution the converse direction has no source for `card /= 0`.
+       What the affected form buys, precisely.  It IMPLIES the conclusion -
+       that is the route taken, and `repair/RepA.lean` compiles it on both
+       sides - so the second printed survival sentence still rests here on an
+       assumption at least as strong as itself, and this file does NOT derive
+       it from the execution.  What the conclusion does not do is imply the
+       affected form back.  The obstruction is compiled in
+       `repair/RepB.lean`: `degreeIn state b <= 3` is exactly "`b` carries a
+       fixed end in `state`", and a fixed end that the molecule ALREADY
+       carries survives into every state whose relevant segment is intact,
+       so at `state = Finset.univ` - nothing cut anywhere -
+       `usvUpCrossingAffected` collapses OUTRIGHT to its counting branch
+       (`probe_affectedU_at_univ`), while `usvUpCrossingDichotomy` holds
+       there with no constraint on the bond count whenever the `M~_zD`
+       endpoints in question carry a fixed end of the molecule itself
+       (`probe_dichU_at_univ_of_originalFixedEnd`); the same pair for the `Y`
+       side.  Separating the two predicates outright would need a concrete
+       molecule of that shape, and gap 11 below records that this
+       development builds no concrete instance at all, so the non-implication
+       is not proved here either - only its obstruction is exhibited.  The
+       residual goal of the converse attempt is recorded in
+       `repair/RepBattempt.lean`, which does NOT compile and is not claimed
+       to: from `degreeIn fin.remaining b <= 3` one must produce a bond
+       neighbour of `b` outside `fin.remaining`, and nothing here does.
+       So: the affected form is strictly a hypothesis and not a restatement
+       of the conclusion, and it is the printed predicate; but it is an
+       assumption that hands the conclusion over, and that is the honest
+       description of the second printed survival sentence in this file.
 3. Printed clause (iii) - "either `e'` belongs to `p'` or the other endpoint
    of `e'` belongs to a component `Z1` of `M~_(zD:zU)` other than `Z`" - is
    not proved, and neither is the case split "if the component `X` is not
@@ -506,10 +632,15 @@ Exactly HALF of the `usv` geometry transfers, and which half matters.
    cut in Option 1 (iii)", and `opt1_downSet_bond_to_upTarget` proves it
    only for a bond of the uncut molecule; that such a bond survives Option 1
    is not proved anywhere in this development.
-7. Nothing above derives the hypotheses `hup` and `hdown` for a particular
-   run of Option 1 beyond the two `rfl` lemmas named in the summary, and no
-   module imports this one, so nothing printed is discharged downstream by
-   it.
+7. No module imports this one, so nothing printed is discharged downstream
+   by it.  Inside it, `vac_udConnectionBound_of_opt1Run` does now instantiate
+   the conclusion at the `M_UD` that `Option1Run` builds, so `hup` and
+   `hdown` are discharged there by the two `rfl` lemmas named in the summary.
+   What that theorem cannot discharge is `halt`, for the reason gap 6 gives,
+   and the inputs of `opt1UDMolecule` itself - the terminating state, the
+   three forest facts, and the two one-bond clauses of page 148 in the form
+   `ForestUnionUniqueAttachment` - which `Option1Run` assumes and does not
+   prove.
 8. Two further hypotheses of the main theorem are printed propositions
    carried as assumptions.  `hparent`, that a child never lies in a higher
    thin layer than its parent, is Definition 12.8's refinement of Definition
@@ -526,41 +657,133 @@ Exactly HALF of the `usv` geometry transfers, and which half matters.
    `Prop1215Counting`: two atoms of `M~_[zD:z0]` on one particle line lie in
    one component of `M~_[zD:z0]`.  Neither is proved anywhere in this
    development.
-9. Declarations of this file that no chain into the two main theorems uses.
-   They are kept because each records a printed sentence that the printed
-   proof needs and that a later module would have to supply, and none of them
-   is used to justify anything claimed above.
+9. Declarations of this file that no chain into
+   `tc15_udConnectionBound_of_opt1Reaches` or into
+   `vac_udConnectionBound_of_opt1Run` uses.  Those two are the file's end
+   points: each concludes `U.UDConnectionBound` from an EXECUTION of Option
+   1, and between them they reach the two main theorems and every route this
+   file has to their hypotheses that is actually taken.
+
+   An earlier version of this list used "the two main theorems" as its
+   criterion and named eleven declarations.  That was not an accurate
+   criterion while the two main theorems took survival as a hypothesis: by
+   it, the whole of the `srv`, `usv` and `ord` apparatus qualified, some
+   eleven hundred lines, because nothing in the file fed that hypothesis.
+   The final section is what makes the criterion bite - the survival input
+   of both end points is now `vac_attachedSurvives_of_reaches` and
+   `usv_lineCrossesToUpStays_of_reaches`, so
+   `vac_attachedSurvives_of_parts`, `ord_survives_and_stays`,
+   `ord_segmentSurvives_of_reaches`, `ord_segmentNoDegTwo`,
+   `usv_upCrossingSurvives_of_reaches`, `usv_segmentIntact_of_reaches`,
+   `srv_segmentSurvives_of_reaches`, `srv_downComponentStays_of_dichotomy`,
+   `usv_upCrossingStays_of_dichotomy`, `srvDownComponentAffected`,
+   `srv_downComponentDichotomy_of_affected`, `usvUpCrossingAffected`,
+   `usv_upCrossingDichotomy_of_affected`, `tc15_opt1UDMolecule_up` and
+   `tc15_opt1UDMolecule_down`, and everything those rest on, do chain and are
+   NOT on the list below.
+
+   The file has 110 declarations; 87 chain into one of the two end points and
+   23 do not.  The four `*Affected` declarations moved onto the chain when
+   the final section was restated over them, gap 2(d).
+
+   What remains unused is the twenty-three declarations named here.  They are
+   kept because each records a printed sentence that the printed proof needs,
+   or an alternative route to a hypothesis that is carried instead; none of
+   them is used to justify anything claimed above.
+   * The printed path alternative and its inputs, which gap 1(a) says are not
+     derived: `tc15_exists_partner_of_mem_S3`,
+     `tc15_entryExitPath_of_linesConnectedVia`,
+     `tc15_entryExitPath_of_sameComponent`, and under it
+     `tc15_meets_of_not_sameComponent` and `tc15_sameComponent_of_avoids`.
+     The path enters the chain only as the hypothesis
+     `vacEntryPathOrLineCrossing`, so nothing calls these.
    * `tc15_exists_distinct_crossing_of_walk` and
      `tc15_entryExitPath_of_closed_walk` serve the printed cycle case, which
      gap 5 says is not built.
-   * `tc15_exists_partner_of_mem_S3` and
-     `tc15_entryExitPath_of_linesConnectedVia` serve the printed `p'` and the
-     printed path, which gap 1(a) says are not derived.
+   * `vac_not_entryExitPath_of_eq`, `vac_pathOrCrossing_iff_of_eq` and
+     `usv_lineCrossesToUp_of_stays` record how the printed case split
+     collapses at `zD = z0` and what `usvLineCrossesToUpStays` adds to the
+     printed first case.  They relate the two end points to each other; the
+     end points do not go through them.
    * `tc15_isConnection_of_crossesAt` is the case `Y` of
-     `vac_isConnection_of_upEnd`; the main chain goes through the general
+     `vac_isConnection_of_upEnd`; the chain goes through the general
      statement instead.
+   * `srv_survives_and_stays` is `ord_survives_and_stays` with the deg-2
+     clause `srvSegmentNoDegTwo` assumed instead of proved, so the chain
+     takes the `ord` version.  Both carry the case split in its affected
+     form, for the reason gap 2(d) gives.  For the same reason nothing uses
+     `srvSegmentResidualDegTwo`, `srv_segmentNoDegTwo_of_residual`,
+     `ord_segmentResidualDegTwo` or, under them,
+     `srv_childAtom_mem_bandV`: they are the earlier route through the
+     residual, which `ord_segmentNoDegTwo` bypasses and
+     `ord_segmentResidualDegTwo` discharges.  The pair therefore records a
+     gap that is closed rather than one that is open.
+   * `srv_mem_intactBonds`, `srv_two_le_intactBonds` and, under them,
+     `srv_two_le_card_of_two_mem` count the surviving bonds from the
+     component of the `M~_zD` endpoint to `M~_zU u Y`.  They are the printed
+     "the component `X` has at least one bond connecting to `M~_zU u Y`",
+     page 149, and they would feed the unaffected branch of the printed case
+     split; that branch is assumed here, as the second disjunct of
+     `srvDownComponentAffected`, so nothing calls them.
    * `srv_downComponentStays_of_fixedPort` settles a component of `M~_zD`
      off a single fixed end inside it.  It is the printed parenthesis of
      page 148 rather than a step of (3c), and
-     `srv_downComponentStays_of_dichotomy` is what the `srv` section uses.
-   * `usv_lineCrossesToUp_of_stays` records that
-     `usvLineCrossesToUpStays` really is the printed first case of page 149
-     with an extra clause, so that the collapse of the case split at
-     `zD = z0` can be read against it.
+     `srv_downComponentStays_of_dichotomy` is what the chain uses.
    * `usv_attachedSurvives_iff_isConnection` and
-     `usv_fullOneBondPart_empty_of_parts` are the two disclosures of gap 2.
+     `usv_fullOneBondPart_empty_of_parts` are the first two disclosures of
+     gap 2; the third, gap 2(d), is stated in the header alone, because its
+     content is an equivalence that no theorem of this file may carry.
      They are deliberately not used anywhere: their point is to state what
      the survival hypotheses of this file amount to.
-   * `ord_parentAtom_kind_c` is Definition 8.3(1) read at the `Y` endpoint
-     of a bond running down into `M~_zD`.  It is kept because it is the
-     exact analogue of `usv_parentAtom_kind_c`, and because the fact that
-     its companion `usv_childAtom_kind_c` has NO analogue here is what makes
-     the `Y` case harder than the `M~_zU` case.
-   * `srv_segmentNoDegTwo_of_residual` is the route through
-     `srvSegmentResidualDegTwo`, whose hypothesis `ord_segmentResidualDegTwo`
-     now discharges; `ord_segmentNoDegTwo` reaches the same conclusion
-     directly, so the pair records a gap that is closed rather than one that
-     is open.
+   * `ord_parentAtom_kind_c` is the `Y` endpoint of a bond running down into
+     `M~_zD` shown to be a C-atom.  It is kept because it is the exact
+     analogue of `usv_parentAtom_kind_c`, and because the fact that its
+     companion `usv_childAtom_kind_c` has NO analogue here is what makes the
+     `Y` case harder than the `M~_zU` case.
+10. `zetaU` is free in every theorem of this file, and nothing pins it to
+    Definition 12.12(2)'s `zU`.  The two main theorems take `zetaU` as a
+    parameter and tie it to the selection data `sel` by the single hypothesis
+    `hZU : sel.upper.zetaZero.Lt zetaU`, which places it strictly above the
+    printed `z0` and says nothing else; at an execution of Option 1 it is the
+    free field `Opt1Setup.zetaU`, and `Opt1Geometry` adds only
+    `zetaD.Lt zetaU`.  Definition 12.12(2)'s `zU` IS available - it is
+    `Definition1212Upper.zetaU`, and `Definition1212Upper.zetaZero_lt` says
+    it satisfies `hZU` - but no hypothesis anywhere in this file asserts
+    `zetaU = sel.upper.zetaU`, so any thin layer above `z0` may be used
+    instead, and the sets `M_U`, `M_D`, `Y` and `V` that the conclusion
+    counts over are all built from that free layer.  The companion `zetaD` is
+    tied down, by `hzD : sel.zetaD = some zetaD`; there is no counterpart for
+    `zetaU`.  Closing this would need the same kind of identification
+    hypothesis as `hzD`, which is not stated here because no printed sentence
+    of the passage being formalized supplies it: the print simply writes `zU`
+    for the layer Definition 12.12(2) chose.
+11. THE CONCLUSION MAY BE EMPTY, AND NOTHING HERE RULES THAT OUT.
+    `Definition1212.rhoThird` is a NATURAL NUMBER (`LayerSelection.lean`),
+    and `U.UDConnectionBound r` is "some `T ⊆ U.udConnections` with
+    `r / 4 <= #T` and every bond of `T` good".  At `r = 0` the empty `T`
+    satisfies it, so `U.UDConnectionBound 0` holds of EVERY UD molecule
+    whatsoever; the scratch probe `round10/R10Probe5.lean`
+    (`probe_udConnectionBound_zero`) compiles that in one line.  Every
+    theorem of this file that concludes `U.UDConnectionBound (sel.rhoThird :
+    R)` - `tc15_udConnectionBound_of_entryExitPath`,
+    `vac_udConnectionBound_of_lineCrossing`,
+    `tc15_udConnectionBound_of_opt1Reaches`,
+    `vac_udConnectionBound_of_opt1Reaches`,
+    `vac_udConnectionBound_of_opt1Run` - therefore says nothing at all at any
+    `sel` with `sel.rhoThird = 0`, and no hypothesis of any of them forces
+    `0 < sel.rhoThird`.
+    Worse, no witness is available either way: NO TERM OF TYPE
+    `Definition1212` IS CONSTRUCTED ANYWHERE IN THIS REPOSITORY - the type
+    occurs only in binder positions - so no instance of these theorems, with
+    a nonzero `rhoThird` or otherwise, exists in this development.  The only
+    example incidence structure here, `udExampleIncidence` of
+    `UDMolecule.lean`, has one atom and an empty `BondEdge`, which forces
+    `c1215S3 = emptyset` through `hcross` and then `sel.rhoThird = 0` through
+    `c1215card_S3_ge` of `Prop1215Counting`.  This is NOT a claim that the
+    hypotheses are contradictory - no contradiction is known - it is the
+    statement that their non-vacuity is unestablished, and that a reader must
+    supply both a `Definition1212` and a reason for `rhoThird > 0` before any
+    of these conclusions carries content.
 -/
 
 set_option autoImplicit false
@@ -1196,14 +1419,17 @@ def vacAttachedSurvives (M : RawIncidence)
 from `M~_zU` down into `M~_zD`, which are the ones the printed first case
 produces.
 
-Both halves are discharged for a real execution of Option 1 by
-`usv_upCrossingSurvives_of_reaches`.  The first half needs nothing beyond the
-execution: `usv_segmentAtoms_subset_pair` shows that the maximal ov-segment
-of such a bond is the bond itself, because a serial passage at either
-endpoint would hand the whole segment to one of the two ov-segment clauses of
-`Opt1Geometry` and confine it to a set that the other endpoint misses.  The
-second half is the printed case split, carried as `usvUpCrossingDichotomy`
-exactly as `srvDownComponentDichotomy` is carried for the `Y` bonds.
+Of the two halves, `usv_upCrossingSurvives_of_reaches` discharges the FIRST
+from a real execution of Option 1 and ASSUMES the second.  The first needs
+nothing beyond the execution: `usv_segmentAtoms_subset_pair` shows that the
+maximal ov-segment of such a bond is the bond itself, because a serial
+passage at either endpoint would hand the whole segment to one of the two
+ov-segment clauses of `Opt1Geometry` and confine it to a set that the other
+endpoint misses.  The second half is the printed case split, and what that
+theorem carries for it is `usvUpCrossingAffected`, not the dichotomy: no
+declaration of this file carries a dichotomy alongside an execution, because
+at an execution the dichotomy is equivalent to the conclusion it produces.
+See gap 2(d).
 
 DISCLOSURE.  Quantified over all bonds of this shape and taken together with
 `tc15DownComponentStays`, this predicate makes the set
@@ -1810,7 +2036,9 @@ def srvSegmentNoDegTwo (M : RawIncidence) (C : M.Opt1Setup) : Prop :=
 
 /-- **The first printed survival sentence of page 149 for a real execution of
 Option 1**: every bond running from `Y` down into `M~_zD` still has its whole
-maximal ov-segment inside the molecule that Option 1 leaves behind.
+maximal ov-segment inside the surviving molecule, in every state that Option
+1 reaches from `opt1Start` - the zero-step run included, since
+`M.Opt1Reaches` is `Relation.ReflTransGen`.
 
 This is `tc15SegmentSurvives`, discharged from the execution modelled in
 `Option1Run` and the printed deg-2 clause carried as `srvSegmentNoDegTwo`. -/
@@ -2135,18 +2363,23 @@ theorem srv_downComponentStays_of_fixedPort (M : RawIncidence)
 
 /-- **Both printed survival sentences of page 149, for one execution of
 Option 1.**  What is left of them after this is the deg-2 clause
-`srvSegmentNoDegTwo` and the printed case split `srvDownComponentDichotomy`,
-each carried as a hypothesis; everything else is read off the execution. -/
-theorem srv_survives_and_stays {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C)
+`srvSegmentNoDegTwo` and the printed case split in its affected form
+`srvDownComponentAffected`, each carried as a hypothesis; everything else is
+read off the execution.  Gap 2(d) of the header says why the case split is
+carried in that form and not as `srvDownComponentDichotomy`. -/
+theorem srv_survives_and_stays (hpath : M.LinePathWellFormed)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C)
     (hdeg : srvSegmentNoDegTwo M C) {fin : Opt1State M}
     (hreach : M.Opt1Reaches C (opt1Start C) fin)
-    (hdich : srvDownComponentDichotomy M C fin.remaining) :
+    (haffY : srvDownComponentAffected M C fin.remaining) :
     tc15SegmentSurvives M C.hbond C.refinement C.zetaD C.Ycomp
         fin.remaining ∧
       tc15DownComponentStays M C.hbond C.refinement C.zetaD C.zetaU C.Ycomp
         fin.remaining :=
   ⟨srv_segmentSurvives_of_reaches hgeom hdeg hreach,
-    srv_downComponentStays_of_dichotomy M hdich⟩
+    srv_downComponentStays_of_dichotomy M
+      (srv_downComponentDichotomy_of_affected M hpath htop hbottom haffY)⟩
 
 /-! ## The bond from `M~_zU` down into `M~_zD` under Option 1 -/
 
@@ -2255,9 +2488,29 @@ theorem usv_eq_portOnSide (hbond : M.BondOrientationWellFormed)
     (hbond.portOnSide_mem bond side)
   exact (M.mem_portsOfEdgeOnSide bond.1 side p).mpr ⟨hedge, hside⟩
 
-/-- **Definition 8.3(1) for this bond**: "each maximal ov-segment is just a
-bond".  The maximal ov-segment of a bond from `M~_zU` down into `M~_zD`
-carries no atom beyond the bond's own two endpoints. -/
+/-- **The maximal ov-segment of this bond is the bond itself.**  A bond
+running from `M~_zU` down into `M~_zD` carries no atom on its maximal
+ov-segment beyond its own two endpoints.
+
+This is `usv_eq_of_sameSegment` read at every port of the segment: a serial
+passage at either endpoint would hand the whole segment to one of the two
+ov-segment clauses of `Opt1Geometry` and confine it to a set that the other
+endpoint misses.
+
+It is NOT the printed parenthetical of Definition 8.3(1), printed page 68:
+
+> "If `M` contains only C-atoms (so each maximal ov-segment is just a bond),
+> then we simply break each bond `e` between an atom in `A` and an atom in
+> `M\A`"
+
+There the conclusion is drawn for EVERY maximal ov-segment of a molecule, as
+a consequence of that molecule having no O-atoms at all; it is a remark about
+the molecule, not about one bond.  Here nothing is assumed about the O-atoms
+of `M`, and the conclusion is reached for this one bond out of the geometry
+of Option 1.  That both of its endpoints are C-atoms is a separate
+consequence of the same geometry - `usv_parentAtom_kind_c` and
+`usv_childAtom_kind_c` - proved from `usv_eq_of_sameSegment` directly and not
+from this lemma. -/
 theorem usv_segmentAtoms_subset_pair {C : M.Opt1Setup}
     (hpath : M.LinePathWellFormed) (hgeom : M.Opt1Geometry C)
     {e : M.BondEdge}
@@ -2626,10 +2879,21 @@ theorem usv_upCrossingDichotomy_of_affected (M : RawIncidence)
 /-- **`vacUpCrossingSurvives` for a real execution of Option 1.**
 
 The first printed survival sentence is proved outright from the execution;
-the second is the printed case split `usvUpCrossingDichotomy`, carried as a
-hypothesis exactly as `srvDownComponentDichotomy` is for the `Y` bonds.  This
-is the half of `vac_attachedSurvives_of_parts` that the previous version of
-this file carried as an assumption in full. -/
+the second comes from the printed case split, carried as the hypothesis
+`usvUpCrossingAffected` - the printed "if the component `X` is not affected
+by the cuttings in Option 1 ... if `X` is affected" of page 149, in the
+printed MEANING of "affected" (some atom of the component carries a bond to
+an atom the state no longer holds), with the degree branch derived from
+Remark 10.6 by `usv_upCrossingDichotomy_of_affected`.
+
+It is NOT stated over `usvUpCrossingDichotomy`, and gap 2(d) of the header
+says why: at an execution that predicate is EQUIVALENT to this conclusion,
+so a version of this theorem over it assumes what it proves.  What the
+affected predicate is instead is STRONGER than the conclusion: it implies it
+(that is the route taken here) and is not implied by it, since an atom can
+have degree at most three in the surviving state because of a fixed end the
+molecule already carried, with nothing cut anywhere near it.  Gap 2(d) names
+the compiled probes for both halves of that statement. -/
 theorem usv_upCrossingSurvives_of_reaches (M : RawIncidence)
     (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
     (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
@@ -2637,13 +2901,72 @@ theorem usv_upCrossingSurvives_of_reaches (M : RawIncidence)
     (hgeom : M.Opt1Geometry C)
     (hinit : M.Opt1MonoInvariant C (opt1Start C)) {fin : Opt1State M}
     (hreach : M.Opt1Reaches C (opt1Start C) fin)
-    (hdich : usvUpCrossingDichotomy M C fin.remaining) :
+    (haffU : usvUpCrossingAffected M C fin.remaining) :
     vacUpCrossingSurvives M C.hbond C.refinement C.zetaD C.zetaU C.Ycomp
       fin.remaining := by
   intro e hpar hchild
   exact ⟨usv_segmentIntact_of_reaches M hpath hacyclic hreg htop hbottom
       hgeom hinit hpar hchild hreach,
-    usv_upCrossingStays_of_dichotomy M hdich e hpar⟩
+    usv_upCrossingStays_of_dichotomy M
+      (usv_upCrossingDichotomy_of_affected M hpath htop hbottom haffU)
+      e hpar⟩
+
+/-- **The printed first case of page 149 with its two printed survival
+sentences, for a state that an execution of Option 1 reaches.**
+
+The printed first case is only "either does not intersect `M~_(zD:zU)`",
+printed page 149; it names NO bond.  The bond of `p` running from `M~_zD` up
+into `M~_zU` - `vacLineCrossesToUp` - is what that case is read as here, and
+gap 1(b) of the header concedes that its existence is not derived in this
+file: the print reads it off `p in S3 subset S2 subset S` and the particle
+line structure of `p`, neither of which is formalized here.
+
+Of that bond the print argues two things.  The first is "each cutting in
+Option 1 (ii) cannot break the maximal ov-segment containing `e`", printed
+page 149.  The second is that `e` "remains a UD connection after Option 1",
+which page 149 justifies by "Since the component `X` has at least one bond
+connecting to `M~_zU u Y` and is thus not cut as free in Option 1 (iii)".
+The wording "this component within `W` must stay in `M_D` instead of being
+included in `M_U` (see Figure 53)" is NOT on page 149: it occurs exactly
+once in the source, on printed page 148, inside the proof of (3b) - "the
+number of components of `M_D` is at least `G`" - and there it is a
+CONSEQUENCE of the goodness claim of that proof ("This claim then implies
+that ..."), not a step of (3c).  The direction of implication in this file
+is the opposite one: the component staying out of `M_U` is what is assumed
+here (through the case split), and goodness is taken separately, from
+`halt`.
+
+This lemma supplies both sentences for any state that an execution of Option
+1 reaches from `opt1Start`: the first from `usv_segmentIntact_of_reaches`,
+which needs nothing but the execution, and the second from
+`usv_upCrossingStays_of_dichotomy`, fed by the printed case split in its
+affected form `usvUpCrossingAffected` - gap 2(c) of the header says why the
+case split stays a hypothesis, and gap 2(d) says why it is the affected form
+and not `usvUpCrossingDichotomy` that is carried.
+
+`M.Opt1Reaches` is `Relation.ReflTransGen`, so `hreach` is satisfied by the
+zero-step run as well, in which nothing has been cut; this theorem is not
+about a terminating execution, and does not ask for `fin.stage = .finished`.
+
+This is what `vac_udConnectionBound_of_opt1Reaches` feeds to
+`vac_udConnectionBound_of_lineCrossing`. -/
+theorem usv_lineCrossesToUpStays_of_reaches (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C)
+    (hinit : M.Opt1MonoInvariant C (opt1Start C)) {fin : Opt1State M}
+    (hreach : M.Opt1Reaches C (opt1Start C) fin)
+    (haffU : usvUpCrossingAffected M C fin.remaining) {p : M.Line}
+    (hcross : vacLineCrossesToUp M C.hbond C.refinement C.zetaD C.zetaU p) :
+    usvLineCrossesToUpStays M C.hbond C.refinement C.zetaD C.zetaU C.Ycomp
+      fin.remaining p := by
+  obtain ⟨e, hline, hchild, hpar⟩ := hcross
+  exact ⟨e, hline, hchild, hpar,
+    usv_segmentIntact_of_reaches M hpath hacyclic hreg htop hbottom hgeom
+      hinit hpar hchild hreach,
+    usv_upCrossingStays_of_dichotomy M
+      (usv_upCrossingDichotomy_of_affected M hpath htop hbottom haffU)
+      e hpar⟩
 
 /-! ## What the survival hypotheses of this file amount to -/
 
@@ -3212,9 +3535,11 @@ theorem ord_segmentNoDegTwo (hpath : M.LinePathWellFormed)
       omega
 
 /-- **The first printed survival sentence of page 149 for the bonds running
-from `Y` down into `M~_zD`, with no remainder**: after a terminating execution
-of Definition 12.14, Option 1, every such bond still has its whole maximal
-ov-segment inside the molecule that Option 1 leaves behind.
+from `Y` down into `M~_zD`, with no remainder**: in every state that an
+execution of Definition 12.14, Option 1, reaches from `opt1Start`, every such
+bond still has its whole maximal ov-segment inside the surviving molecule.
+`M.Opt1Reaches` is `Relation.ReflTransGen`, so this covers the zero-step run
+too; no terminating state is asked for.
 
 This is `srv_segmentSurvives_of_reaches` with its deg-2 hypothesis proved
 rather than assumed. -/
@@ -3257,23 +3582,292 @@ theorem ord_segmentResidualDegTwo (hpath : M.LinePathWellFormed)
 /-- **Both printed survival sentences of page 149 for one execution of Option
 1**, for the bonds running from `Y` down into `M~_zD`.
 
-What is left of them after this is the printed case split
-`srvDownComponentDichotomy` alone: the deg-2 clause that
-`srv_survives_and_stays` still carries is now proved. -/
+What is left of them after this is the printed case split in its affected
+form `srvDownComponentAffected` alone: the deg-2 clause that
+`srv_survives_and_stays` still carries is now proved.  Gap 2(d) of the header
+says why the case split is carried in that form and not as
+`srvDownComponentDichotomy`, which at an execution is equivalent to the
+second conjunct of this conclusion. -/
 theorem ord_survives_and_stays (hpath : M.LinePathWellFormed)
     (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
     (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
     {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C)
     (hinit : M.Opt1MonoInvariant C (opt1Start C)) {fin : Opt1State M}
     (hreach : M.Opt1Reaches C (opt1Start C) fin)
-    (hdich : srvDownComponentDichotomy M C fin.remaining) :
+    (haffY : srvDownComponentAffected M C fin.remaining) :
     tc15SegmentSurvives M C.hbond C.refinement C.zetaD C.Ycomp
         fin.remaining ∧
       tc15DownComponentStays M C.hbond C.refinement C.zetaD C.zetaU C.Ycomp
         fin.remaining :=
   ⟨ord_segmentSurvives_of_reaches hpath hacyclic hreg htop hbottom hgeom hinit
       hreach,
-    srv_downComponentStays_of_dichotomy M hdich⟩
+    srv_downComponentStays_of_dichotomy M
+      (srv_downComponentDichotomy_of_affected M hpath htop hbottom haffY)⟩
+
+/-! ## The two main theorems at a real execution of Option 1
+
+The declarations of this section compose the route that the sections above
+build piece by piece: they instantiate the two main theorems at a state that
+an execution of Definition 12.14, Option 1, reaches from `opt1Start`.  Of the
+two printed survival sentences of page 149, the FIRST - "each cutting in
+Option 1 (ii) cannot break the maximal ov-segment containing `e`" - is read
+off that execution and not assumed.  The SECOND is not: it comes from the
+printed case split, carried as `srvDownComponentAffected` and
+`usvUpCrossingAffected`, whose affected branch implies it through Remark
+10.6.  Gap 2(d) of the header states what that costs, and states it in the
+sharpest available form: over `srvDownComponentDichotomy` and
+`usvUpCrossingDichotomy` these theorems would assume exactly their own
+conclusions, which is why they are not stated over those.
+
+`M.Opt1Reaches` is `Relation.ReflTransGen`, so unless a theorem here carries
+`fin.stage = .finished` it speaks of the zero-step run too, in which nothing
+has been cut; only `vac_udConnectionBound_of_opt1Run` carries that
+hypothesis, and it carries it because `opt1UDMolecule` needs it.
+
+They stand here, at the end of the file, because
+`vac_attachedSurvives_of_reaches` needs `ord_survives_and_stays`, which is
+the last declaration of the `ord` section above. -/
+
+/-- **`vacAttachedSurvives` for a state that an execution of Option 1
+reaches.**
+
+`vac_attachedSurvives_of_parts` splits the predicate along the two printed
+cases of page 149, and both halves are available here:
+`ord_survives_and_stays` for the bonds whose `M_U` endpoint lies in `Y`, and
+`usv_upCrossingSurvives_of_reaches` for the bonds whose `M_U` endpoint lies
+in `M~_zU`.
+
+WHAT IS AND IS NOT DISCHARGED.  The FIRST printed sentence, "each cutting in
+Option 1 (ii) cannot break the maximal ov-segment containing `e`" (printed
+page 149), holds here of the execution and is not assumed; that is the whole
+of the `srv`, `usv` and `ord` work.  The SECOND does not.  It enters through
+the printed case split of page 149, carried as `srvDownComponentAffected` and
+`usvUpCrossingAffected` - the printed "if the component `X` is not affected
+by the cuttings in Option 1 (i.e. no atom in `X` is cut, and no fixed end is
+created at atoms in `X`) ... if `X` is affected", in the printed MEANING of
+"affected", with the degree branch derived from Remark 10.6.  Those
+hypotheses IMPLY this conclusion, so the second sentence still rests on an
+assumption at least as strong as itself; gaps 2(b), 2(c) and 2(d) of the
+header say exactly how strong, and why the two `*Dichotomy` forms - which at
+an execution are EQUIVALENT to this conclusion - are not the ones carried.
+
+The wording "this component within `W` must stay in `M_D` instead of being
+included in `M_U`" is printed page 148 ONLY, inside the proof of (3b), where
+it is a consequence of that proof's goodness claim; page 149 justifies the
+survival of `e` by the different sentence "Since the component `X` has at
+least one bond connecting to `M~_zU u Y` and is thus not cut as free in
+Option 1 (iii)".  The printed direction of implication is the opposite of
+this file's: page 148 derives "stays in `M_D`" from goodness, while here
+"stays in `M_D`" is assumed and goodness is taken separately from `halt`.
+
+The DISCLOSURE of gap 2 applies unchanged: what this predicate amounts to,
+under the hypotheses the main theorem carries beside it, is
+`usv_attachedSurvives_iff_isConnection`.
+
+`M.Opt1Reaches` is `Relation.ReflTransGen`, so `hreach` is satisfied by the
+zero-step run; this theorem asks for no terminating state. -/
+theorem vac_attachedSurvives_of_reaches (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C)
+    (hinit : M.Opt1MonoInvariant C (opt1Start C)) {fin : Opt1State M}
+    (hreach : M.Opt1Reaches C (opt1Start C) fin)
+    (haffY : srvDownComponentAffected M C fin.remaining)
+    (haffU : usvUpCrossingAffected M C fin.remaining) (p : M.Line) :
+    vacAttachedSurvives M C.hbond C.refinement C.zetaD C.zetaU C.Ycomp
+      fin.remaining p := by
+  obtain ⟨hseg, hstay⟩ := ord_survives_and_stays hpath hacyclic hreg htop
+    hbottom hgeom hinit hreach haffY
+  exact vac_attachedSurvives_of_parts hseg hstay
+    (usv_upCrossingSurvives_of_reaches M hpath hacyclic hreg htop hbottom
+      hgeom hinit hreach haffU) p
+
+/-- **Proposition 12.15(3c) at a state that an execution of Option 1
+reaches**, through the printed case split of page 149.
+
+This is `tc15_udConnectionBound_of_entryExitPath` instantiated at
+`state := fin.remaining` for `M.Opt1Reaches C (opt1Start C) fin`.  The
+line-up with `C : M.Opt1Setup` is field by field and needs no equation:
+`hbond := C.hbond`, `data := C.layers`, `Rf := C.refinement`,
+`zetaD := C.zetaD`, `zetaU := C.zetaU` and `Y := C.Ycomp`.  Two of the
+theorem's hypotheses are then fields of `Opt1Geometry` outright - `hYsub` is
+`ycomp_subset` and `hparent` is `parentThin` - and the survival hypothesis
+`hsurv` is `vac_attachedSurvives_of_reaches`.
+
+`M.Opt1Reaches` is `Relation.ReflTransGen` and no `fin.stage = .finished` is
+asked for here, so `hreach` holds of the zero-step run as well: this is a
+statement about any reachable state, not about a terminating execution.
+
+Of the two printed survival sentences of page 149, `hsurv` discharges the
+first from the execution; the second is not discharged, it comes from
+`haffY` and `haffU` - see `vac_attachedSurvives_of_reaches` and gap 2(d).
+
+What stays assumed is what the header's gap list already enumerates: the
+printed case split `hsplit`, the printed case split inside the survival step
+(`haffY`, `haffU`), Proposition 12.15(3b) as `halt`, the three clauses
+about `Y`, `hRemark`, and the selection data `sel` together with the two
+hypotheses that tie it to `C`.  Those two deserve naming: `hzD` identifies
+`C.zetaD` with Definition 12.12(3)'s `zD`, and `hZU` only places `C.zetaU`
+strictly above `sel.upper.zetaZero` - nothing here identifies `C.zetaU` with
+Definition 12.12(2)'s `zU`; see gap 10 of the header.  The conclusion is
+`U.UDConnectionBound (sel.rhoThird : ℝ)` with `sel.rhoThird : ℕ`, which may
+be `0`; gap 11 says what that costs. -/
+theorem tc15_udConnectionBound_of_opt1Reaches (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C)
+    (hinit : M.Opt1MonoInvariant C (opt1Start C)) {fin : Opt1State M}
+    (hreach : M.Opt1Reaches C (opt1Start C) fin)
+    (haffY : srvDownComponentAffected M C fin.remaining)
+    (haffU : usvUpCrossingAffected M C fin.remaining)
+    {gamma : ℕ} {K : LayerSelectionConstants} {U : M.UDMolecule C.hbond}
+    (halt : U.DownComponentAlternative)
+    (hup : U.up = M.udUpSet C.hbond C.refinement C.zetaD C.zetaU C.Ycomp
+      fin.remaining)
+    (hdown : U.down = M.udDownSet C.hbond C.refinement C.zetaD C.zetaU
+      C.Ycomp fin.remaining)
+    (sel : Definition1212 C.layers C.hbond C.refinement gamma K)
+    (hK : C1215Constants C.layers.bounds gamma K)
+    (hzD : sel.zetaD = some C.zetaD)
+    (hRemark : c1215Remark105 M
+      (C.refinement.atomsThinIcc C.zetaD sel.upper.zetaZero))
+    (hZU : sel.upper.zetaZero.Lt C.zetaU)
+    (hcapture : tc15YCapturesLine M C.refinement C.zetaD C.zetaU C.Ycomp
+      sel.upper.lineSet)
+    (hYclosed : tc15YComponentClosed M C.refinement C.zetaD C.zetaU C.Ycomp)
+    (hYuniq : tc15YMeetsUniqueLine M C.Ycomp sel.upper.lineSet)
+    (hsplit : ∀ p ∈ c1215S3 sel.upper C.zetaD,
+      vacEntryPathOrLineCrossing M C.hbond C.refinement C.zetaD
+        sel.upper.zetaZero C.zetaU p) :
+    U.UDConnectionBound (sel.rhoThird : ℝ) :=
+  tc15_udConnectionBound_of_entryExitPath halt hup hdown sel hK hzD hRemark
+    hZU hgeom.ycomp_subset hcapture hYclosed hYuniq hgeom.parentThin
+    (fun p _ => vac_attachedSurvives_of_reaches hpath hacyclic hreg htop
+      hbottom hgeom hinit hreach haffY haffU p) hsplit
+
+/-- **Proposition 12.15(3c) at a state that an execution of Option 1
+reaches**, through the printed first case of page 149 alone.
+
+This is `vac_udConnectionBound_of_lineCrossing` instantiated at
+`state := fin.remaining` for `M.Opt1Reaches C (opt1Start C) fin`, with the
+same field by field line-up as `tc15_udConnectionBound_of_opt1Reaches`.  Here
+the survival input is `usv_lineCrossesToUpStays_of_reaches`, so the two
+printed sentences of page 149 are asked of the ONE bond that the printed
+first case produces for each line of `S3`; the hypotheses that only the path
+alternative needs - `hparent`, `hcapture`, `hYclosed` - and the case split
+for the `Y` bonds are all gone with it.
+
+Of those two sentences the first is read off the execution; the second is
+not, it comes from `haffU`.  No `fin.stage = .finished` is asked for, and
+`M.Opt1Reaches` is `Relation.ReflTransGen`, so the zero-step run satisfies
+`hreach`: this is not a statement about a terminating execution.
+
+The remaining hypothesis `hcross` is the printed first case itself, which
+gap 1(b) of the header says is not derived here; when `zD` is the highest
+thin layer below `zU` it is the whole of the printed case split, by
+`vac_pathOrCrossing_iff_of_eq`.  `sel.rhoThird : ℕ` may be `0`, at which
+value the conclusion holds of every UD molecule; see gap 11. -/
+theorem vac_udConnectionBound_of_opt1Reaches (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C)
+    (hinit : M.Opt1MonoInvariant C (opt1Start C)) {fin : Opt1State M}
+    (hreach : M.Opt1Reaches C (opt1Start C) fin)
+    (haffU : usvUpCrossingAffected M C fin.remaining)
+    {gamma : ℕ} {K : LayerSelectionConstants} {U : M.UDMolecule C.hbond}
+    (halt : U.DownComponentAlternative)
+    (hup : U.up = M.udUpSet C.hbond C.refinement C.zetaD C.zetaU C.Ycomp
+      fin.remaining)
+    (hdown : U.down = M.udDownSet C.hbond C.refinement C.zetaD C.zetaU
+      C.Ycomp fin.remaining)
+    (sel : Definition1212 C.layers C.hbond C.refinement gamma K)
+    (hK : C1215Constants C.layers.bounds gamma K)
+    (hzD : sel.zetaD = some C.zetaD)
+    (hRemark : c1215Remark105 M
+      (C.refinement.atomsThinIcc C.zetaD sel.upper.zetaZero))
+    (hZU : sel.upper.zetaZero.Lt C.zetaU)
+    (hYuniq : tc15YMeetsUniqueLine M C.Ycomp sel.upper.lineSet)
+    (hcross : ∀ p ∈ c1215S3 sel.upper C.zetaD,
+      vacLineCrossesToUp M C.hbond C.refinement C.zetaD C.zetaU p) :
+    U.UDConnectionBound (sel.rhoThird : ℝ) :=
+  vac_udConnectionBound_of_lineCrossing halt hup hdown sel hK hzD hRemark hZU
+    hgeom.ycomp_subset hYuniq
+    (fun p hp => usv_lineCrossesToUpStays_of_reaches hpath hacyclic hreg htop
+      hbottom hgeom hinit hreach haffU (hcross p hp))
+
+/-- **Proposition 12.15(3c) for the UD molecule that the execution of Option
+1 builds**, through the printed first case of page 149.
+
+This is `vac_udConnectionBound_of_opt1Reaches` at
+`U := opt1UDMolecule ...`, the `M_UD` of `Option1Run`: its hypotheses `hup`
+and `hdown` are then discharged by `tc15_opt1UDMolecule_up` and
+`tc15_opt1UDMolecule_down`, which hold by `rfl`.  So nothing is left free
+here about the molecule the conclusion speaks of - the printed "after Option
+1, the molecule `M_UD` consists of parts of `M~_zU`, parts of `M~_zD`, and
+`Y`", printed page 147 - and the first printed survival sentence of page 149
+is still read off the execution.  The SECOND is not: it comes from `haffU`,
+and gap 2(d) of the header says what that hypothesis is worth.  Over
+`usvUpCrossingDichotomy` this theorem would assume its own conclusion, and
+that is proved, for this very `opt1UDMolecule`, by the probe named in gap
+2(d).
+
+This is the one declaration of the final section that does carry
+`hs : fin.stage = .finished`, so of the file's end points it alone speaks of
+a terminating execution - and it carries `hs` because `opt1UDMolecule` needs
+it, not because the survival argument does.
+
+The price is the rest of the hypothesis list of `opt1UDMolecule`: `hinv`,
+the printed forest facts about `M~_zU`, `Y` and `M~_zD` before Option 1, and
+the two one-bond clauses of printed page 148 in the structural form
+`ForestUnionUniqueAttachment`.  Those are inputs of `Option1Run`, assumed
+there and not proved.  Proposition 12.15(3b) still enters as `halt`; gap 6 of
+the header says why `opt1_downComponent_alternative` does not discharge it.
+The conclusion's bound is `(sel.rhoThird : ℝ)` with `sel.rhoThird : ℕ`, which
+may be `0`; gap 11 says what that costs, and no instance with a nonzero
+`rhoThird` is built anywhere in this development. -/
+theorem vac_udConnectionBound_of_opt1Run (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C)
+    (hinit : M.Opt1MonoInvariant C (opt1Start C)) {fin : Opt1State M}
+    (hreach : M.Opt1Reaches C (opt1Start C) fin)
+    (hinv : M.Opt1Invariant C fin) (hs : fin.stage = .finished)
+    (hforestU : M.IsForestIn C.hbond (C.refinement.atomsAtThin C.zetaU))
+    (hforestY : M.IsForestIn C.hbond C.Ycomp)
+    (hforestD : M.IsForestIn C.hbond (C.refinement.atomsAtThin C.zetaD))
+    (huniqY : M.ForestUnionUniqueAttachment C.hbond
+      (fin.remaining ∩ C.Ycomp)
+      (fin.remaining ∩ C.refinement.atomsAtThin C.zetaU))
+    (huniqA : M.ForestUnionUniqueAttachment C.hbond
+      (C.addedPart fin.remaining)
+      (fin.remaining ∩ C.refinement.atomsAtThin C.zetaU ∪
+        fin.remaining ∩ C.Ycomp))
+    (haffU : usvUpCrossingAffected M C fin.remaining)
+    {gamma : ℕ} {K : LayerSelectionConstants}
+    (halt : (opt1UDMolecule M htop hbottom hgeom hinv
+      (opt1_monoInvariant_of_reaches M hpath hacyclic hreg htop hbottom hgeom
+        hreach hinit) hs hforestU hforestY hforestD huniqY
+      huniqA).DownComponentAlternative)
+    (sel : Definition1212 C.layers C.hbond C.refinement gamma K)
+    (hK : C1215Constants C.layers.bounds gamma K)
+    (hzD : sel.zetaD = some C.zetaD)
+    (hRemark : c1215Remark105 M
+      (C.refinement.atomsThinIcc C.zetaD sel.upper.zetaZero))
+    (hZU : sel.upper.zetaZero.Lt C.zetaU)
+    (hYuniq : tc15YMeetsUniqueLine M C.Ycomp sel.upper.lineSet)
+    (hcross : ∀ p ∈ c1215S3 sel.upper C.zetaD,
+      vacLineCrossesToUp M C.hbond C.refinement C.zetaD C.zetaU p) :
+    (opt1UDMolecule M htop hbottom hgeom hinv
+      (opt1_monoInvariant_of_reaches M hpath hacyclic hreg htop hbottom hgeom
+        hreach hinit) hs hforestU hforestY hforestD huniqY
+      huniqA).UDConnectionBound (sel.rhoThird : ℝ) :=
+  vac_udConnectionBound_of_opt1Reaches hpath hacyclic hreg htop hbottom hgeom
+    hinit hreach haffU halt
+    (tc15_opt1UDMolecule_up M htop hbottom hgeom hinv _ hs hforestU hforestY
+      hforestD huniqY huniqA)
+    (tc15_opt1UDMolecule_down M htop hbottom hgeom hinv _ hs hforestU
+      hforestY hforestD huniqY huniqA)
+    sel hK hzD hRemark hZU hYuniq hcross
 
 end RawIncidence
 
