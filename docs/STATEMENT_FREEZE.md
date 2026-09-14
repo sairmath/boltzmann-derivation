@@ -23221,6 +23221,40 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 314: Definition 7.3 domain-normalization statement freeze (2026-09-14)
+
+Base: verified C313 at `964b8ad`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73AssociatedDomainNormalization.lean`, 527
+lines, 23,593 bytes, SHA256
+`d17dc6944c726fb17f319bfa9098ad67b1f71d53d7a56e849a5f31d9143068ad`.
+
+The frozen carriers are the actual star-edge, fixed-edge and atom-time
+subtypes from Definition 7.3. Their edge and phase-coordinate changes are
+explicit measurable equivalences with proved product-volume preservation.
+Fullness supplies a literal star-to-all-edge equivalence. The frozen (7.5)
+domain retains strict inequalities and is open and Borel.
+
+The frozen exponent uses the integer edge/atom difference. Well-formed full
+incidence reduces it to the actual particle-line count, and an explicit
+`H ≃ RootLine` bridge gives the root/non-root prefactor cancellation from
+proof part 1 of Proposition 7.5.
+
+Exactly 50 public declarations are frozen and registered once in each public
+registry. Production strict compilation passes with trust zero, warnings as
+errors and autoImplicit false. All ten shared gates pass: 10,153 build jobs,
+1,498 trust-scanned Lean files, 10,995 public axiom checks using only
+`Classical.choice`, `Quot.sound` and `propext`, and 13,148 blueprint
+declarations. The final log SHA256 is
+`57c8e3003e3fba9a90957f160ef252065e035b983776430db4d197397ac6c3fb`.
+
+No statement freezes a time-volume convention on `NNReal`, `Delta_n`,
+`I_M`, `Q_M`, (7.7), (7.10)--(7.15), Proposition 7.5 or Theorem 1. The
+literal-minus (7.8) input and proof-compatible plus input remain deliberately
+separate because the locked v3 source does not justify their equality.
+
 ## CYCLE 313: nonconstant marked-orbit reindexing statement freeze (2026-09-14)
 
 Base: verified C312 at `3d922bc`. Locked-paper SHA256:
