@@ -19461,6 +19461,36 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 304: canonical component-class forward source map (2026-09-14)
+
+Locked source: Definition 5.14, Proposition 5.16 and equations (5.61),
+(5.67) and (5.69) on printed pages 49--54 of the v3 paper. The implementation
+base is verified C303 at
+`b661b712982051d77f1be1b3e3e521ee8b233556`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Actual representative-level component label partition | `definition514AmbientNonrootLabelEquivComponentLabels`, `definition514ActualComponentNonrootLabelSet`, `definition514ActualComponentNonrootBlocks_pairwise_disjoint`, `definition514ActualComponentNonrootBlocks_union_eq`, `definition514CanonicalOrderedNonrootLabelAllocation_blocks` | An explicit value-preserving equivalence splits the ambient nonroot labels into the retained and unique-single-root component carriers. The literal blocks are disjoint and exhaustive. The allocation uses the implementation order of `Finset.toList`; it is not the paper's residual-first ordering. |
+| Canonical retained and discarded classes | `definition514CanonicalRetainedMarkedExactFAtRoot_qualified`, `definition514CanonicalRetainedMarkedClass`, `definition514CanonicalSingleDefinition511TClass`, `definition514CanonicalRetainedMarkedConfigurationEquiv_cumulant`, `definition514CanonicalMarkedRepresentative_epsilonFactor_eq` | The displayed marked exact-F representative determines one qualified retained marked class and one normalized T class per discarded root. Explicit carrier maps preserve the marked cumulant input and the full epsilon exponent. This is a forward representative construction, not a quotient-family equivalence. |
+| Actual finite equation-(5.67) coefficient | `definition514CanonicalComponentNonrootCount_sum`, `definition514CanonicalComponentAllocation_factorial_cancel`, `definition514CanonicalComponentAllocation_factorial_cancel_mul` | Actual component nonroot counts sum to the ambient count and instantiate the genuine finite ordered-allocation factorial cancellation. No class enumeration, orbit-cardinality identification, `tsum` interchange or termwise consequence is asserted. |
+| Arbitrary-root normalization and retained eligibility | `definition514RootSetNormalizationPermutation_image`, `definition514Equation569NormalizedRetained_linesLabeledBy`, `definition514Equation569NormalizedRetained_exactIsFRepresentative`, `Definition514Equation569RetainedClassEligible`, `definition514Equation569NormalizedRetainedClass_eligible` | An explicit permutation maps the literal retained roots to `[1,s]` and transports `Hprev` simultaneously. The old and new pulled-back line finsets are equal. Eligibility is existential on the coarse Definition-5.11 class because nonroot labels may be renamed. |
+| Concrete C301 equation-(5.69) carrier | `definition514CanonicalMarkedEquation569ComponentClasses_nonrootCount`, `definition514CanonicalMarkedEquation569ComponentClasses_count_sum`, `definition514CanonicalMarkedEquation569ActualClassFiber` | The normalized retained class and actual discarded T classes inhabit C301's dependent component carrier; each class-derived grading equals its literal allocation block and the family inhabits the exact total-size fiber. This does not prove the surrounding series identity. |
+
+The production modules contain 1,862 lines, 92,767 bytes and 112
+ctor/projection-inclusive declarations. All names are registered exactly once.
+Strict compilation, independent semantic review and the complete public axiom
+precheck pass with only `propext`, `Classical.choice` and `Quot.sound`.
+
+No declaration is mapped as completed equation (5.61), equation (5.69),
+Proposition 5.16 or Theorem 1. The missing source arrows are covariance and
+quotient descent of the complete forward family, converse exact-F assembly,
+the raw marked component-product weight identity, absolute summability and
+the resulting infinite class-series reindexing.
+
+The staged ten-gate verification ends with
+`All local verification checks passed.` Full-log SHA256:
+`2e5dfa4d36f64e5d397bf10030290e269c51bf339abf8a734a36f6a7ad085afc`.
+
 ## CYCLE 303: marked orbit average source map (2026-09-14)
 
 Locked source: Definition 3.3, Definition 5.7(2c), equation (5.42),

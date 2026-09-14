@@ -23221,6 +23221,57 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 304: canonical component-class forward statement freeze (2026-09-14)
+
+Base commit:
+`b661b712982051d77f1be1b3e3e521ee8b233556`. Locked paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen sources:
+
+- `Definition514MarkedClassComponentRepresentation.lean`: 897 lines,
+  44,379 bytes, SHA256
+  `c001d6dcba3d05c5fe8852ec30a8302641ee2d889c5c64581e84f5a53a377e42`;
+- `Definition514CanonicalAllocationCancellation.lean`: 125 lines, 5,414
+  bytes, SHA256
+  `9df44a3cc1ce13a0e392892a4982376f87bb868dda00672d69ef51867fc47035`;
+- `Definition514RetainedClassEligibility.lean`: 840 lines, 42,974 bytes,
+  SHA256
+  `136c92fd146ea033b8592785772ca38ee2f98fc64bbd9e2a454e406c2abe95f4`.
+
+The sorted three-source checksum-manifest SHA256 is
+`bd31157ed92bf1e6003e84a24ecbee846c9c371695b82486e0bcc356b1667344`.
+The ctor/projection-inclusive public census is exactly 49, 3 and 60 names,
+respectively, for 112 registrations in each public registry.
+
+The freeze retains literal carriers. The ambient nonroot labels are related
+to the dependent component labels by an explicit value-preserving `Equiv`;
+the allocation blocks themselves are disjoint and exhaustive. Arbitrary
+retained roots are sent to `[1,s]` by an explicit permutation that also maps
+the literal previous-label marking, with equality of the induced line
+finsets. No cardinality equality substitutes for either representation
+bridge.
+
+The frozen conclusion is a canonical representative-level forward package:
+one qualified retained marked class, actual normalized single-root T classes,
+their actual allocation, the finite factorial cancellation and an inhabited
+C301 dependent `ActualClassFiber`. The retained eligibility predicate is
+existential on the coarse quotient, not a universal statement about every
+representative.
+
+This freeze does not contain an independent RHS quotient-family carrier,
+covariance/descent of the full package, converse assembly, a raw-weight
+component-product identity, class-series summability, equation (5.61),
+equation (5.69), Proposition 5.16 or Theorem 1. The production closure has no
+Scratch import. Strict trust-zero compilation, source review and all 112
+public axiom checks pass with only `propext`, `Classical.choice` and
+`Quot.sound`. The unrelated `docs/PARALLEL_WORK_SPLIT.md` edit is excluded.
+
+The staged ten-gate verification ends with
+`All local verification checks passed.` Its 647-line, 57,409-byte log has
+SHA256
+`2e5dfa4d36f64e5d397bf10030290e269c51bf339abf8a734a36f6a7ad085afc`.
+
 ## CYCLE 303: marked normalized-orbit statement freeze (2026-09-14)
 
 Base commit:
