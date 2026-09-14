@@ -23221,6 +23221,45 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 312: finite inverse assembly statement freeze (2026-09-14)
+
+Base: verified C311 merge checkpoint
+`b18960ec48e5161d0b6a254230e340c346707122`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen sources:
+
+- `Boltzmann/HardSphere/Definition514FiniteComponentAssembly.lean`, 2,089
+  lines, 108,378 bytes, SHA256
+  `9ae2397c9afe380a9566e14d5a269e7d50994a7615fce1939b8f85533b11aeda`;
+- `Boltzmann/HardSphere/Definition514PermutationRobustReconstruction.lean`,
+  486 lines, 22,329 bytes, SHA256
+  `68b72a0ffeb0730338db28db504d0209e2b8078dd45250386509ef9dbd06478d`.
+
+The first source freezes the concrete finite disjoint-union carrier, exact
+allocated root/nonroot/full label sets, five raw embeddings, line-label
+commutation, all five raw counts and assembled previous labels. Its exact-`F`
+conclusion is available only from the explicit four-field
+`Definition514Equation561FiniteAssemblyStructuralClosure`; canonical decoder
+recognition is separately conditional.
+
+The second source freezes the production reconstruction interface with no
+literal equality between independently generated finite orders. Its terminal
+invariant is `List.Perm`, strengthened by exact per-component position and
+block recovery and full block-list permutation. Multiplicity, including
+repeated empty allocation blocks, is retained.
+
+Exactly 147 public declarations are frozen and registered once in each
+public registry. Sequential production strict compilation passes with trust
+zero, warnings as errors and autoImplicit false; the blueprint census passes
+for 13,039 declarations. All ten shared verification gates pass, including
+10,151 build jobs, 1,496 trust-scanned Lean files and 10,886 public axiom
+checks using only `Classical.choice`, `Quot.sound` and `propext`. The 648-line
+log ends with `All local verification checks passed.` and has SHA256
+`6cce6cb0b1821a3396459b8bec4b683893fd7958bc192c090d70a980038b8fab`.
+No statement freezes the four cluster-gluing facts, decoder isomorphisms,
+orbit-product reindexing, equation (5.61), Proposition 5.16 or Theorem 1.
+
 ## CYCLE 311: maximal ov-segment bond-count statement freeze (2026-09-14)
 
 Base: verified C310 at `4d9fc5c`. Integrated worker commit: `946bc68` from

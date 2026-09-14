@@ -37122,6 +37122,61 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 312: finite inverse assembly and permutation-robust decoding (2026-09-14)
+
+Base: verified C311 merge checkpoint
+`b18960ec48e5161d0b6a254230e340c346707122`. The locked v3 paper remains
+SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+This cycle promotes the reviewed C627/C631 finite-family work for the inverse
+side of Definition 5.14 and the component reconstruction used in equations
+(5.61)--(5.69), printed pages 49--54.
+
+`Definition514FiniteComponentAssembly.lean` relabels the retained component
+and every normalized one-root component onto the literal independently
+allocated blocks, then constructs their finite iterated Definition-5.7
+disjoint union. It preserves explicit embeddings of atoms, edges, ports,
+lines and links, proves the line-label commuting law, and derives all five
+raw-count identities from the actual coproduct construction. The final root,
+nonroot and full label carriers and the assembled previous-label subset are
+proved exactly; no count equality substitutes for a carrier map.
+
+The assembly does not hide the remaining molecule mathematics. Exact-`F`
+closure is a four-field certificate containing precisely the component-root,
+cluster-bounds, cluster-forest and component-cluster-cap obligations. The
+canonical restriction decoder remains a separate certificate of retained and
+single-component isomorphisms. Thus the construction is unconditional at the
+finite carrier level but conditional at the exact-`F` and decoder levels.
+
+`Definition514PermutationRobustReconstruction.lean` removes an invalid
+implementation equality from that decoder boundary. An independently stored
+nodup component order and the decoder's `Finset.univ.toList` order enumerate
+the same finite family but need not be literally equal. The new interface
+proves `List.Perm`, recovers the unique allocation position and literal block
+for every decoded component, and proves permutation of the complete block
+lists with multiplicity. Repeated empty blocks are therefore preserved; a
+mere union or cardinality identity is not used.
+
+The two production files contain 2,575 lines and 130,707 bytes. Their SHA256
+values are respectively
+`9ae2397c9afe380a9566e14d5a269e7d50994a7615fce1939b8f85533b11aeda`
+and
+`68b72a0ffeb0730338db28db504d0209e2b8078dd45250386509ef9dbd06478d`.
+All 147 public declarations are registered exactly once. Sequential
+trust-zero strict compilation and the 13,039-declaration blueprint check
+pass. The staged ten-gate verification also passes: 10,151 build jobs, 1,495
+production modules, 1,496 trust-scanned Lean files, 3,095 internal import
+edges and 10,886 axiom-audited public declarations using only
+`Classical.choice`, `Quot.sound` and `propext`. Its 648-line, 57,506-byte log
+ends with `All local verification checks passed.` and has SHA256
+`6cce6cb0b1821a3396459b8bec4b683893fd7958bc192c090d70a980038b8fab`.
+
+This does not prove exact-`F` structural gluing, the canonical restriction
+isomorphisms, the nonconstant marked-orbit product reindexing, equation
+(5.61), Proposition 5.16 or Theorem 1. The pre-existing edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 311: maximal ov-segment bond-count kernel (2026-09-14)
 
 Base: verified C310 at

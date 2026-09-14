@@ -14325,6 +14325,43 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 312: finite inverse assembly handoff (2026-09-14)
+
+Start from verified C311 merge checkpoint
+`b18960ec48e5161d0b6a254230e340c346707122`. Production now contains
+`Definition514FiniteComponentAssembly` and
+`Definition514PermutationRobustReconstruction`.
+
+Use the first module for the literal finite coproduct assembly of an
+independently selected retained component and all normalized one-root
+components. It supplies exact allocated label carriers, embeddings of all
+five raw carriers, the line-label square, count identities, assembled root
+and nonroot labels and previous labels. It does not prove the four exact-`F`
+cluster obligations; those are exactly the fields of
+`Definition514Equation561FiniteAssemblyStructuralClosure`. Canonical retained
+and single restriction isomorphisms likewise remain decoder-certificate
+fields.
+
+Use `Definition514Equation561PermutationRobustExactFComponentReconstruction`
+instead of the legacy equality-based reconstruction whenever component order
+matters. Its `componentOrder_perm` and allocation-block theorems compare the
+arbitrary independent order with the canonical decoder order by `List.Perm`,
+including multiplicities of empty blocks. Never replace this by literal list
+equality or by an equality of unions.
+
+The files total 2,575 lines / 130,707 bytes / 147 registered public
+declarations. Their SHA256 values are
+`9ae2397c9afe380a9566e14d5a269e7d50994a7615fce1939b8f85533b11aeda`
+and
+`68b72a0ffeb0730338db28db504d0209e2b8078dd45250386509ef9dbd06478d`.
+Sequential strict compilation and all ten shared gates pass: 10,151 build
+jobs, 1,495 modules, 1,496 trust-scanned files, 3,095 import edges, 10,886
+axiom-audited declarations and 13,039 blueprint declarations. The 648-line
+full log has SHA256
+`6cce6cb0b1821a3396459b8bec4b683893fd7958bc192c090d70a980038b8fab`.
+C629 owns the next nonconstant-orbit/allocation product reindexing step.
+Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 311: maximal ov-segment count handoff (2026-09-14)
 
 Start from verified C310 commit `4d9fc5c`. Worker commit `946bc68` from
