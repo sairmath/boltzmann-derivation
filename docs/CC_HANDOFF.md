@@ -14325,6 +14325,37 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 342: local equation-(7.15) contact-boundary handoff (2026-09-14)
+
+Start from verified C341 commit `d2c8fe0`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `setLIntegral_definition73PhaseTimeRegularContactKernel` for the exact
+restricted Dirac identity on any time set and
+`setLIntegral_definition75ClosedInductionTimeWindow_phaseTimeKernel` for the
+literal printed closed window. At a supplied contact in that window,
+`definition715ClosedWindowLocalContactIdentity` evaluates the test at the
+serial C/O output and the same time. The local witness is unique, and the
+no-contact theorem closes the zero branch.
+
+Do not rename `definition715ClosedStrictIncomingContact` to `1_col`. The
+paper's C-case predicate is a physical collision event, while its O case uses
+an analogous overlap event. Before full (7.15), prove exact edge-phase,
+particle-label and trajectory bridges, handle grazing versus strict incoming,
+prove reverse realizability, and construct the measurable physical event-time
+selector. Ambient Lebesgue endpoint-nullity cannot be transported through this
+Dirac kernel.
+
+The frozen source has 214 lines / 10,117 bytes / eight declarations, SHA256
+`3e549e8b8fcd149c7c7df492664145e2ae0a97e040c1ea4e502009cb56192dcf`.
+Strict compilation, named build, exact audit and independent review pass.
+Final staged ten-gate verification passes with 10,186 build jobs, 1,531 trust
+files, 1,530 production modules, 3,141 import edges, 11,787 public axiom checks
+and 13,940 blueprint declarations. The 646-line, 57,334-byte log has SHA256
+`63c3370aeae8804e8d4f54c83cbf8ae25ff8b94a214baeb5ab8c181cc2e8d8a3`
+and ends with `All local verification checks passed.` Preserve and exclude the
+unrelated `docs/PARALLEL_WORK_SPLIT.md` edit; do not push.
+
 ## CYCLE 341: compatible-kernel fullness handoff (2026-09-14)
 
 Start from verified C340 commit `4768235`; locked-paper SHA256 remains

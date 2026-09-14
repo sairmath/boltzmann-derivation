@@ -19461,6 +19461,35 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 342: equation-(7.15) local contact-boundary source map (2026-09-14)
+
+Locked source: Definition 7.3 and Proposition 7.5 proof part 3, especially
+equation (7.15) on printed pages 65--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Local affine event | `definition715ClosedStrictIncomingContact` and its iff law | Uses the literal printed closed window, strict incoming affine separation and radius `epsilon`; it is not the physical `1_col` predicate. |
+| Contact-time uniqueness | `definition715_strictIncomingContact_time_unique` and `definition715ClosedStrictIncomingContact_existsUnique` | Derives uniqueness from strict antitonicity on the incoming branch; no physical selector is defined. |
+| Arbitrary-set Dirac restriction | `setLIntegral_definition73PhaseTimeRegularContactKernel` | Gives the exact carrier-swapped indicator identity for any time set at a supplied affine contact. |
+| Closed-window local identity | `setLIntegral_definition75ClosedInductionTimeWindow_phaseTimeKernel` and `definition715ClosedWindowLocalContactIdentity` | Specializes to the literal closed (7.15) window and evaluates the test at the serial C/O output when the supplied contact lies there. |
+| Complementary branch | `definition715ClosedWindowLocalContactIntegral_eq_zero_of_no_contact` | Proves the restricted integral is zero when no strict affine contact lies in the closed window. |
+
+The production source has 214 lines / 10,117 bytes / eight registered public
+declarations, SHA256
+`3e549e8b8fcd149c7c7df492664145e2ae0a97e040c1ea4e502009cb56192dcf`.
+Strict compilation, named build, complete public audit and independent review
+pass; only `propext`, `Classical.choice` and `Quot.sound` occur in the audit.
+Final staged ten-gate verification passes with 10,186 build jobs, 1,531 trust
+files, 1,530 production modules, 3,141 import edges, 11,787 public axiom checks
+and 13,940 blueprint declarations. The 646-line, 57,334-byte log has SHA256
+`63c3370aeae8804e8d4f54c83cbf8ae25ff8b94a214baeb5ab8c181cc2e8d8a3`
+and ends with `All local verification checks passed.` A physical C-case
+`1_col` bridge and analogous O-event bridge, including phase/label/trajectory
+alignment, grazing treatment and a measurable selector, remain explicit.
+Therefore this is not registered as full equation (7.15), Proposition 7.5 or
+Theorem 1.
+
 ## CYCLE 341: Definition-7.3 compatible-fullness source map (2026-09-14)
 
 Locked source: Definition 7.3 and Remark 7.4, printed page 64, specifically

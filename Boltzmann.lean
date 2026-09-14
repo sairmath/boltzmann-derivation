@@ -1311,6 +1311,7 @@ import Boltzmann.Molecule.Definition320LayerLineBounds
 import Boltzmann.Molecule.Definition320LifespanCoverageGap
 import Boltzmann.Molecule.Definition320SizeBound
 import Boltzmann.Molecule.Definition320TError
+import Boltzmann.Molecule.Definition715LocalContactIdentity
 import Boltzmann.Molecule.Definition71IsomorphismInvariance
 import Boltzmann.Molecule.Definition73AllEdgePhaseAttachment
 import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
