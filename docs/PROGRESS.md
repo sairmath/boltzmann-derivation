@@ -37122,6 +37122,63 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 329: exact fixed-parameter phase fiber for Definition 7.3 (2026-09-14)
+
+Base: verified C328 at `4840c85`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3(4), printed page 64, was reread at the distinction between the
+edge variables in `E_*`, which are integrated, and the nonempty-end variables,
+which remain fixed parameters.
+
+`Definition73FixedPhaseFiber.lean` now gives that distinction an exact carrier
+bridge. `definition73GlueFixedPhase` uses the already proved measurable
+star/fixed partition to combine one phase tuple on the literal `E_*` subtype
+with a supplied tuple on the complementary fixed-end subtype. Separate
+star-coordinate and fixed-coordinate evaluation theorems show that no edge
+renaming or hidden coordinate is introduced. Literal restriction maps back to
+both subtypes are measurable.
+
+`Definition73AgreesWithFixed` says pointwise that an all-edge phase tuple has
+the supplied value at every fixed end, and is proved equivalent to equality of
+its fixed-coordinate restriction. `Definition73FixedPhaseFiber` is the exact
+subtype cut out by this predicate. The measurable equivalence
+`definition73StarPhaseFixedFiberMeasurableEquiv` identifies the integrated
+star variables with that subtype, with both inverse formulas and every star
+and fixed coordinate frozen explicitly.
+
+For a full molecule, the fixed-end carrier is empty. Agreement is therefore
+proved vacuous, the fixed fiber is measurably equivalent to unrestricted
+all-edge configurations, and the composite bridge is proved equal to the
+pre-existing full-molecule star/all-edge equivalence. This specialization
+does not identify the two carriers for a non-full molecule.
+
+The production source has 335 lines / 14,597 bytes / SHA256
+`d7c2f5e1aca0e4a3b1e432167eca74a48407ca3e852f8a3071547872b3cbbdc6`.
+All 25 public declarations are registered in source order in both registries.
+Strict production compilation is silent and the named module build succeeds.
+The 34-line, 1,566-byte exact audit source has SHA256
+`ad38238dcf0ee1a495a9d268132e6c3a7dd96f91f600e54f34aecaa9bc6e14eb`;
+its 49-line, 3,069-byte output has SHA256
+`693c44f2cf6a77b7376c81df2dec8e9431cefd3cdb94cab00014d785ad917a3d`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. Independent
+consumer and registration reviews are PASS.
+
+Final staged verification passes all ten gates: 10,173 build jobs, 1,518
+trust-scanned Lean files, 1,517 production modules with 3,124 internal edges,
+11,450 public axiom checks and 13,603 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,327-byte verification log has SHA256
+`28ed861a3ef68e5f78eae1cbab04ce67e109a1a76d2ba04a9aac95ddc83bdd4c`
+and ends with `All local verification checks passed.`
+
+This cycle proves a measurable carrier equivalence, not preservation of an
+ambient product volume or a measure on the fixed-fiber subtype. It performs no
+outgoing-phase insertion and supplies no
+atom-wise product, shared-bond gluing, complete `Delta_n`, equation (7.15),
+physical exceptional-set theorem, `I_M`, Proposition 7.5 or Theorem 1. The
+pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains preserved and
+unstaged. No push is authorized.
+
 ## CYCLE 328: actual all-edge phase attachment and local-fiber covariance (2026-09-14)
 
 Base: verified C327 at `5d5eace`. The locked v3 paper remains SHA256
