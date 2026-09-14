@@ -23221,6 +23221,47 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 325: Definition-7.3 local phase--time bridge statement freeze (2026-09-14)
+
+Base: verified C324 at `b7606fd`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73LocalPhaseTimeBridge.lean`, 148 lines,
+7,191 bytes, SHA256
+`79c32d875fd1a28d05eb148f8d78ba218bc5a44785c79e3f9d076a26e5fbcb6d`.
+
+The freeze contains a named measurable equivalence from local
+`time × phase pair` to `phase pair × time`, its forward and inverse coordinate
+laws, the pushed regular-contact kernel, and both forward and inverse exact
+fiber identities. The kernel input is unchanged.
+
+Nonnegative integration, the measurable iterated radial-time/vector formula,
+s-finiteness, the strict-contact Dirac fiber and totalized no-strict-contact
+zero fiber are frozen across this representation change with every original
+premise retained.
+
+Exactly eleven public declarations are frozen and registered. Strict
+trust-zero compilation is silent. The 20-line, 864-byte exact audit source has
+SHA256
+`82bb772d40b8db7ff99a20d114e6140773cfb25a211f5afafd3da0e711dd5a5c`;
+its 29-line, 1,432-byte output has SHA256
+`245f983011946d7f4411ea64407200e9c39c834dfdad41b806fbf095f65044fb`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+forward/inverse carrier-transport review is PASS.
+
+Final staged verification passes all ten gates: 10,169 build jobs, 1,514
+trust-scanned Lean files, 1,513 production modules with 3,118 internal edges,
+11,329 public axiom checks and 13,482 blueprint declarations. The 646-line,
+57,336-byte verification log has SHA256
+`fc96fa235f9236bc570ad1606d07b1ec1cd3db4d5db3869daa0958ae1cda73b2`
+and ends with `All local verification checks passed.`
+
+This freeze contains no global `E_*`/atom-time carrier insertion, atom-port
+presentation, branch-choice independence, shared-bond gluing,
+grazing/endpoint/tie null sets, full `Delta_n`, equation (7.15), `I_M`,
+Proposition 7.5 or Theorem 1.
+
 ## CYCLE 324: Definition-7.3 regular-contact kernel statement freeze (2026-09-14)
 
 Base: verified C323 at `0bbec83`. Locked-paper SHA256:

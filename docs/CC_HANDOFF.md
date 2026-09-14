@@ -14325,6 +14325,48 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 325: Definition-7.3 local phase--time bridge handoff (2026-09-14)
+
+Start from verified C324 commit `b7606fd`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition73LocalTimePhaseSwap` for the exact measurable equivalence
+between C324's `(time,outgoing phase pair)` and the paper-facing local
+`(outgoing phase pair,time)` order. Use
+`definition73PhaseTimeRegularContactKernel` for the pushed kernel. The theorem
+`definition73RegularContactKernel_eq_inverse_phaseTimeFiber` is the required
+inverse fiber bridge and prevents treating the two representations as
+definitionally identical.
+
+The `lintegral_*`, s-finite, Dirac and zero theorems transport the existing
+local semantics without changing any contact premise. The kernel input stays
+`(epsilon,incoming phase pair)`.
+
+The source has 148 lines / 7,191 bytes / eleven registered declarations,
+SHA256
+`79c32d875fd1a28d05eb148f8d78ba218bc5a44785c79e3f9d076a26e5fbcb6d`.
+Strict trust-zero compilation is silent. The 20-line, 864-byte exact audit
+source has SHA256
+`82bb772d40b8db7ff99a20d114e6140773cfb25a211f5afafd3da0e711dd5a5c`;
+its 29-line, 1,432-byte output has SHA256
+`245f983011946d7f4411ea64407200e9c39c834dfdad41b806fbf095f65044fb`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+forward/inverse carrier-transport review passes.
+
+Final staged verification passes all ten gates: 10,169 build jobs, 1,514
+trust-scanned Lean files, 1,513 production modules with 3,118 internal edges,
+11,329 public axiom checks and 13,482 blueprint declarations. The 646-line,
+57,336-byte verification log has SHA256
+`fc96fa235f9236bc570ad1606d07b1ec1cd3db4d5db3869daa0958ae1cda73b2`
+and ends with `All local verification checks passed.`
+
+Do not use this local swap as a global associated-variable equivalence. The
+next layer must construct actual atom bottom/top serial port coordinates,
+then insert the local phases and time into the real global edge/atom carriers
+and prove presentation covariance. Shared bond coordinates still prohibit a
+naive atom-wise product. Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 324: Definition-7.3 regular-contact kernel handoff (2026-09-14)
 
 Start from verified C323 commit `0bbec83`; locked-paper SHA256 remains

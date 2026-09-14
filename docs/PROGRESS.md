@@ -37122,6 +37122,51 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 325: explicit local phase--time representation bridge (2026-09-14)
+
+Base: verified C324 at `b7606fd`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+`Definition73LocalPhaseTimeBridge.lean` closes the explicit representation
+gap between C324's natural kernel output order `(time,outgoing phases)` and
+the paper-facing associated-variable convention `(phases,time)`. The
+coordinate swap is a named measurable equivalence. The new
+`definition73PhaseTimeRegularContactKernel` is exactly the pushforward of the
+existing regular-contact kernel, and mapping a fiber back through the inverse
+equivalence recovers the original measure exactly.
+
+The bridge transports nonnegative integration for an arbitrary test function,
+the measurable iterated radial-time/vector formula, s-finiteness, the strict
+contact Dirac fiber and the no-strict-contact zero fiber. The input
+`(epsilon,incoming phases)` is unchanged; only the output representation is
+altered.
+
+The production source has 148 lines / 7,191 bytes / SHA256
+`79c32d875fd1a28d05eb148f8d78ba218bc5a44785c79e3f9d076a26e5fbcb6d`.
+All eleven public declarations are registered in source order in both
+registries. Strict trust-zero compilation is silent. The 20-line, 864-byte
+exact audit source has SHA256
+`82bb772d40b8db7ff99a20d114e6140773cfb25a211f5afafd3da0e711dd5a5c`;
+its 29-line, 1,432-byte output has SHA256
+`245f983011946d7f4411ea64407200e9c39c834dfdad41b806fbf095f65044fb`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. Independent
+forward/inverse carrier-transport review is PASS.
+
+Final staged verification passes all ten gates: 10,169 build jobs, 1,514
+trust-scanned Lean files, 1,513 production modules with 3,118 internal edges,
+11,329 public axiom checks and 13,482 blueprint declarations. The 646-line,
+57,336-byte verification log has SHA256
+`fc96fa235f9236bc570ad1606d07b1ec1cd3db4d5db3869daa0958ae1cda73b2`
+and ends with `All local verification checks passed.`
+
+This is a local two-phase/one-time carrier bridge, not an equivalence with
+the global `E_*` phase tuple and atom-indexed time tuple. It inserts no atom
+port or time slot and proves no branch-choice independence, shared-bond
+gluing, grazing/endpoint/tie null set, complete `Delta_n`, equation (7.15),
+`I_M`, Proposition 7.5 or Theorem 1. The pre-existing edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 324: Definition-7.3 strict-incoming regular-contact kernel (2026-09-14)
 
 Base: verified C323 at `0bbec83`. The locked v3 paper remains SHA256

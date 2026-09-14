@@ -19461,6 +19461,40 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 325: Definition-7.3 local phase--time bridge source map (2026-09-14)
+
+Locked source: Definition 7.3(1)--(4), especially the phase-before-time
+associated-variable convention and the integral carrier in (7.6), printed
+page 64. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Explicit local carrier equivalence | `definition73LocalTimePhaseSwap`, `definition73LocalTimePhaseSwap_apply`, `definition73LocalTimePhaseSwap_symm_apply` | Swaps only the local output from `time × phase pair` to `phase pair × time` through a measurable equivalence, with both coordinate formulas frozen. |
+| Phase-before-time kernel | `definition73PhaseTimeRegularContactKernel`, `definition73PhaseTimeRegularContactKernel_apply` | Pushes each C324 regular-contact fiber through the swap while leaving the input unchanged. |
+| Inverse representation bridge | `definition73RegularContactKernel_eq_inverse_phaseTimeFiber` | Mapping the pushed fiber back through the inverse measurable equivalence recovers the original fiber exactly. |
+| Integral and s-finite transport | `lintegral_definition73PhaseTimeRegularContactKernel`, `lintegral_definition73PhaseTimeRegularContactKernel_eq_iterated`, `isSFiniteKernel_definition73PhaseTimeRegularContactKernel` | Transports arbitrary nonnegative tests, the measurable iterated formula and s-finiteness without adding a mass bound. |
+| Fiber transport | `definition73PhaseTimeRegularContactKernel_eq_dirac`, `definition73PhaseTimeRegularContactKernel_eq_zero` | Carries the strict-contact Dirac and totalized no-strict-contact zero fibers into phase-before-time order with all original premises retained. |
+
+The production source has 148 lines / 7,191 bytes / eleven registered public
+declarations, SHA256
+`79c32d875fd1a28d05eb148f8d78ba218bc5a44785c79e3f9d076a26e5fbcb6d`.
+Strict trust-zero compilation is silent. The 20-line, 864-byte exact audit
+source has SHA256
+`82bb772d40b8db7ff99a20d114e6140773cfb25a211f5afafd3da0e711dd5a5c`;
+its 29-line, 1,432-byte output has SHA256
+`245f983011946d7f4411ea64407200e9c39c834dfdad41b806fbf095f65044fb`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+forward/inverse carrier-transport review is PASS. Final staged verification
+passes all ten gates: 10,169 build jobs, 1,514 trust-scanned Lean files,
+1,513 production modules with 3,118 internal edges, 11,329 public axiom checks
+and 13,482 blueprint declarations. The 646-line, 57,336-byte verification log
+has SHA256
+`fc96fa235f9236bc570ad1606d07b1ec1cd3db4d5db3869daa0958ae1cda73b2`
+and ends with `All local verification checks passed.` This remains a local
+representation bridge, not global edge/atom slot insertion, the full
+`Delta_n`, equation (7.15), Proposition 7.5 or Theorem 1.
+
 ## CYCLE 324: Definition-7.3 regular-contact kernel source map (2026-09-14)
 
 Locked source: the C/O factors in Definition 7.3(2), equations (7.3)--(7.4),
