@@ -14325,6 +14325,52 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 308: independent equation-(5.61) carrier handoff (2026-09-14)
+
+Start from verified C307 commit
+`f8bbcb96ee45de62d47da3738abbd7ad7da94f43`; locked-paper SHA256 is
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Production adds `Definition514MarkedComponentInverseAssembly`.
+
+Use `Definition514Equation561NormalizedIndependentRHS` for the genuinely
+independent right-hand side of (5.61). It stores the retained subset and
+eligible arbitrary-root marked exact-F class, every discarded-root normalized
+`T` class, the literal component order and exact size vector, and the actual
+recursive label allocation. It is intentionally not defined as the image of
+the canonical forward map and has no ambient-class coherence requirement.
+
+`definition514Equation561IndependentRHSRealizationOf` unconditionally chooses
+actual component representatives and exact nonroot-label equivalences onto
+the allocated blocks for every such RHS. The arbitrary-root retained class is
+normalized by one explicit permutation carrying both roots and previous
+labels; exact-F and actual root descent are transported, so the endpoint is an
+existing eligible Definition-5.11 `F` class. The canonical forward endpoint
+has a proved compatibility theorem.
+
+Do not treat `Definition514Equation561ExactFComponentReconstruction` as a
+constructed inverse. It is the named residual certificate requiring one
+ambient exact-F representative and all component isomorphisms, block and
+order laws. Its terminal theorem recovers all component quotient data and
+the ordered allocation only under that certificate. C627 owns the missing
+finite-family union/regular-F construction. C626 independently audits the
+raw Penrose-term provenance needed before the global class reindexing.
+
+The production file is 1,542 lines / 74,673 bytes / 143 exact public
+declarations, SHA256
+`49d1e0fbfad581ff91295eb2a009ee97cf93543b989bbe5661fd3bb465ae9ea1`;
+the one-source manifest SHA256 is
+`9f09c031289151776051124b28d79471e4426e0154c6ddcf99eb48072e34950d`.
+Independent final review and targeted trust-zero public audit pass. Preserve
+and exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,146 jobs, checked 1,490
+umbrella modules and 3,089 internal edges, trust-scanned 1,491 Lean files,
+audited 10,640 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,793 blueprint
+declarations. The log has 646 lines and 57,330 bytes; SHA256:
+`d0398587b3a31edb5f4ecf2ce3f57f01843859aad001e4f5b688e7c927624158`.
+
 ## CYCLE 307: terminal union and marked Penrose-factorization handoff (2026-09-14)
 
 Start from verified C306 commit

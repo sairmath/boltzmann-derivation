@@ -23221,6 +23221,52 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 308: independent marked-component statement freeze (2026-09-14)
+
+Base commit:
+`f8bbcb96ee45de62d47da3738abbd7ad7da94f43`. Locked paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+
+- `Definition514MarkedComponentInverseAssembly.lean`: 1,542 lines,
+  74,673 bytes, SHA256
+  `49d1e0fbfad581ff91295eb2a009ee97cf93543b989bbe5661fd3bb465ae9ea1`.
+
+The single-source checksum-manifest SHA256 is
+`9f09c031289151776051124b28d79471e4426e0154c6ddcf99eb48072e34950d`.
+The exact ctor/projection-inclusive public census is 143 names, each
+registered once in both public registries.
+
+The frozen independent RHS is a product/sigma-style carrier rather than a
+forward-image quotient. Its retained-class eligibility includes an explicit
+representative satisfying actual root descent. Its literal allocation,
+component order and exact size vector are data; no multinomial count replaces
+them. Every RHS admits actual retained and single representatives together
+with genuine label-subtype equivalences onto every allocated block.
+
+The arbitrary-root normalization freezes one simultaneous transport of the
+retained roots and previous-label marking. It proves exact-F and root descent
+for the normalized representative and reaches the existing eligible
+Definition-5.11 `F` carrier. The canonical forward compatibility theorem uses
+the same explicit representation bridge.
+
+The final exact-F reconstruction record is frozen only as a conditional
+interface. No inhabitant is constructed for an arbitrary independent RHS.
+Thus no ambient marked-class inverse, global (5.61), full Proposition 5.16 or
+Theorem 1 is frozen. The production closure has no Scratch import. Independent
+semantic/API review, strict trust-zero compilation and all 143 public axiom
+checks pass using only `propext`, `Classical.choice` and `Quot.sound`. The
+unrelated `docs/PARALLEL_WORK_SPLIT.md` edit is excluded.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,146 jobs, checked 1,490
+umbrella modules and 3,089 internal edges, trust-scanned 1,491 Lean files,
+audited 10,640 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,793 blueprint
+declarations. The log has 646 lines and 57,330 bytes; SHA256:
+`d0398587b3a31edb5f4ecf2ce3f57f01843859aad001e4f5b688e7c927624158`.
+
 ## CYCLE 307: terminal union and marked Penrose statement freeze (2026-09-14)
 
 Base commit:

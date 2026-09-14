@@ -37122,6 +37122,78 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 308: independent marked component carrier and realization (2026-09-14)
+
+Base: verified C307 at
+`f8bbcb96ee45de62d47da3738abbd7ad7da94f43`. The locked v3 paper remains
+SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 5.14, the fourth part of the proof of Proposition 5.16, and
+equations (5.61) and (5.64)--(5.69) on printed pages 49--54 were reviewed for
+this promotion.
+
+`Definition514MarkedComponentInverseAssembly.lean` defines the independent
+right-hand-side carrier needed by equation (5.61). It chooses a literal
+retained root subset of `Q`, an eligible arbitrary-root marked exact-F
+quotient class, one normalized single-root Definition-5.11 `T` class for each
+discarded root, an explicit component order, the quotient-intrinsic size
+vector and a recursive allocation of the actual ambient nonroot labels. The
+normalized subtype fixes that ambient nonroot carrier to the canonical
+interval following `Q`. It deliberately contains no ambient marked class and
+no forward-image coherence field.
+
+Every independent carrier value is realized unconditionally by actual
+representatives. The realization includes genuine equivalences from the
+retained and single component nonroot-label subtypes to their allocated
+blocks, not merely cardinality equalities. Position equivalences identify the
+displayed component order with every actual block, and the blocks are proved
+to have the required cardinalities, lie in the ambient carrier and be
+pairwise disjoint.
+
+The retained eligibility predicate existentially records the actual
+`Definition514RootDescendsIntoLabels` condition. One explicit permutation
+normalizes an arbitrary retained root set and simultaneously maps the
+previous-label marking. Exact-F and root descent are transported through the
+same molecule isomorphism, yielding an eligible Definition-5.11 `F` class.
+For a canonical forward value, this normalization is proved compatible with
+the already existing normalized retained class.
+
+The remaining inverse is isolated as
+`Definition514Equation561ExactFComponentReconstruction`. It requires an
+actual ambient exact-F representative whose canonical decoder is connected
+to all independently chosen component representatives, label blocks and
+component order by explicit isomorphisms and equalities. From this named
+certificate the terminal theorem recovers the retained roots and marked
+class, every discarded `T` class, the ambient nonroot-label set and the
+literal ordered allocation blocks. The certificate itself is not constructed
+in this cycle: finite-family Definition-5.7 disjoint-union closure and its
+regular-F laws remain the next assembly frontier. Consequently this is not a
+global inverse, equation (5.61), Proposition 5.16 or Theorem 1.
+
+The source has 1,542 lines and 74,673 bytes, SHA256
+`49d1e0fbfad581ff91295eb2a009ee97cf93543b989bbe5661fd3bb465ae9ea1`.
+Its ctor/projection-inclusive API contains exactly 143 public declarations,
+registered once in source order in both public registries. The single-source
+checksum-manifest SHA256 is
+`9f09c031289151776051124b28d79471e4426e0154c6ddcf99eb48072e34950d`.
+Independent semantic and API review, targeted trust-zero compilation and all
+143 public trust checks pass with only `propext`, `Classical.choice` and
+`Quot.sound`.
+
+C625 has separately completed the five missing terminal summand carrier
+equivalences and is under independent review. C626 owns raw Penrose-term
+provenance, and C627 owns the finite-family component assembly frontier. The
+pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains excluded. No push
+is authorized.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,146 jobs, checked 1,490
+umbrella modules and 3,089 internal edges, trust-scanned 1,491 Lean files,
+audited 10,640 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,793 blueprint
+declarations. The log has 646 lines and 57,330 bytes; SHA256:
+`d0398587b3a31edb5f4ecf2ce3f57f01843859aad001e4f5b688e7c927624158`.
+
 ## CYCLE 307: terminal union carriers and actual marked Penrose factorization (2026-09-14)
 
 Base: verified C306 at
