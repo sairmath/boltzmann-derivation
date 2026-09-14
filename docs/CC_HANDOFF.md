@@ -14325,6 +14325,29 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 352: dynamic-lower state-mutation-kernel handoff (2026-09-14)
+
+Start from verified C351 commit `2b91428`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use the two `definition75DynamicLowerWindowedCompatibleAtomStateUpdate*Kernel`
+definitions to connect C351's output restriction to C340's exact mutation.
+Their fiber and lintegral formulas expose the complete map. For support, use
+the dedicated complement-zero laws: their proofs already establish the exact
+own-time preimages at endpoint `lower source`, so no aggregate-to-coordinate
+inference is needed.
+
+The next schedule primitive must take the original `tMin` at index zero and
+the stored time of the immediately preceding schedule atom at every later
+index. Its successor identity must be proved pointwise with C340's
+`time_self`; do not use a fixed lower endpoint, the current atom's stale time
+or an unconditional maximum. State-kernel composition and prefix support can
+then reuse this cycle. The genuine paper induction still additionally needs
+suffix-local `ellMin` data plus deletion/reindexing equivalences.
+
+No total mass equals one, strict endpoint removal, physical selector,
+complete equation (7.15) or Proposition-7.5 conclusion is available here.
+
 ## CYCLE 351: dynamic-lower atom-output-kernel handoff (2026-09-14)
 
 Start from verified C350 commit `49993ff`; locked-paper SHA256 remains

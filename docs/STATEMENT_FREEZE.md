@@ -23221,6 +23221,42 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 352: dynamic-lower-state-kernel statement freeze (2026-09-14)
+
+Base: verified C351 at `2b91428`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition75DynamicLowerStateKernel.lean`, 431 lines,
+21,415 bytes, SHA256
+`ead360f5b9634b10b8dec6394b6fa548bbe9b2a8dc2290c60deb5184ea99b716`.
+
+The freeze contains retained-output and state-only dynamic-lower mutation
+kernels; their exact fiber pushforward and lintegral formulas; s-finiteness;
+source-dependent stored-own-time and graph complement-zero support; and exact
+constant-lower equalities with the corresponding C345 kernels. The support
+proofs use C348's pointwise mutation preimages before any measure identity.
+
+No schedule-selected lower function, dynamic `ellMin`, suffix or deleted
+carrier, strict-boundary transport, physical selector, normalization, Markov
+property, equation (7.15), Proposition 7.5 or Theorem 1 is frozen.
+
+Exactly 12 public declarations are frozen and registered once in source
+order. Worker and root strict trust-zero compilation are silent, the named
+build succeeds with 8,732 jobs, and independent semantic review is CLOSED
+PASS. The 14-line, 1,563-byte audit source has SHA256
+`340931260a16d58f36d192853af5478e757c3ddaad516e6f7e161cb950b4c278`;
+its 36-line, 2,088-byte output has SHA256
+`7ccf768fdcda76b10fecb8306ffb465f871a74922f6b86242bb8c73d390db73f`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Final staged
+ten-gate verification passes with 10,196 build jobs, 1,541 trust-scanned Lean
+files, 1,540 production modules, 3,159 internal import edges, 11,928 public
+axiom-audited declarations and 14,081 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,323-byte log has SHA256
+`00837b6ae7e0fc98055d28c5261195215c779d8d007e368d7b754fff4767d3df`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 351: dynamic-lower-window-kernel statement freeze (2026-09-14)
 
 Base: verified C350 at `49993ff`. Locked-paper SHA256:

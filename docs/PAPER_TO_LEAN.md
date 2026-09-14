@@ -19461,6 +19461,27 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 352: Proposition-7.5 dynamic-lower state-kernel source map (2026-09-14)
+
+Locked source: Definition 7.3, equations (7.13)--(7.15), Remark 7.4(3) and
+Proposition 7.5 proof parts 2--3, printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Retained/state transitions | the two `definition75DynamicLowerWindowedCompatibleAtomStateUpdate*Kernel` definitions | Push C351's dynamic-window output through C340's exact fixed-state mutation, either retaining or discarding the output. |
+| Fiber and integral bridge | the two `..._apply` and two `lintegral_*` theorems | Exact pushforward formulas with the source-dependent output fiber and literal mutation map. |
+| S-finiteness | the two `isSFiniteKernel_*` theorems | Preserves s-finiteness only; no finite or unit mass follows. |
+| Stored-time support | the state and retained-output complement-zero theorems | Uses exact own-time/graph preimages with endpoint `lower source` before transporting zero mass. |
+| Constant representation bridge | the two terminal `..._const` equalities | Exact kernel equality with C345's two fixed-window state transitions. |
+
+The production source has 431 lines / 21,415 bytes / 12 registered public
+declarations, SHA256
+`ead360f5b9634b10b8dec6394b6fa548bbe9b2a8dc2290c60deb5184ea99b716`.
+The immediate-predecessor schedule lower function, dynamic `ellMin`, suffix
+carrier, deletion/reindexing, strict-boundary bridge, physical `1_col`, full
+(7.15), Proposition 7.5 and Theorem 1 remain outside this source.
+
 ## CYCLE 351: Proposition-7.5 dynamic-lower atom-kernel source map (2026-09-14)
 
 Locked source: Definition 7.3, equations (7.13)--(7.15), Remark 7.4(3) and
