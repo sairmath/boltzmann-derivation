@@ -126,7 +126,11 @@ inputs, collected as the fields of `b1213Hypotheses`, are:
   `b1213Remark105`: for the five single atom sets `M_l1`, the refined `M`,
   `M~_>zU`, `M~_>zD` and `M~_(zD:zU)`, and for the two FAMILIES of thin layer
   intervals `M~_[zD:x]` and `M~_(zD:x]`, at the generality Remark 10.5 is
-  printed at.  The three fields this record used to carry for the trimmed
+  printed at.  SIX of these seven are strictly stronger here than the printed
+  remark and fail for legitimate Definition 12.8(1) refinements, because this
+  model never adds the replacement bonds of Definition 8.1(1); the docstring
+  of `b1213Hypotheses` states the restriction and names the compiled
+  counterexample.  The three fields this record used to carry for the trimmed
   intervals are gone, proved in `trmRemark105ClosedBelowOne`,
   `trmRemark105HalfOpenBelowOne` and `trmRemark105MiddleOne` below;
 * `ascent`, the remaining printed inputs of the (PL) ascent, bundled as
@@ -3298,7 +3302,64 @@ Everything here is either a printed input the paper cites (Proposition 10.4(7)
 first sentence, Proposition 12.9(3) and (4), Remark 10.5(i)), the constant
 relations the paper hides behind `<<`, the printed thin layer `eta`, or the
 (PL) ascent, which is the one step of the printed proof this file does not
-carry out. -/
+carry out.
+
+A RESTRICTION THIS RECORD IMPOSES, WHICH IS NOT VISIBLE IN ITS FIELDS AND IS
+NOT IN THE PRINT.  The six `remark105...` fields below that are about sets
+carved out of `Rf.survivors` are, in this model, strictly stronger than the
+printed Remark 10.5(i) they are named for, and they fail for legitimate
+refinements.
+
+The reason is that this development models deleting by SHRINKING an atom set
+inside the ambient molecule.  Definition 8.1(1), printed page 67, says that
+deleting an O-atom `o` removes it and its four edges "and add[s] two bonds
+`e'_1` between `n_1` and `n_3`, and `e'_2` between `n_2` and `n_4`".  Those
+replacement bonds are never added here.  Definition 12.8(1) refines layers by
+deleting O-atoms exactly this way, so after refining, two survivors of one
+particle line separated only by deleted O-atoms are joined in the print and
+are NOT joined here: `M.BondAdjacent` needs ONE edge with one atom at its
+bottom and the other at its top, and no such edge exists across a deleted
+atom.  That last fact is a theorem of this model, provable from
+`M.LinePathWellFormed` alone.
+
+The consequence, established by a compiled counterexample rather than
+suspected: there is a three-atom molecule whose single line runs C-atom,
+O-atom, C-atom, carrying `LinePathWellFormed`, both valence certificates and
+`LayerData.WellFormed`, and a refinement deleting exactly the interior
+O-atom which satisfies EVERY field of `Rf.WellFormed hbond gamma` for every
+`gamma` -- and on which `M.b1213Remark105 Rf.survivors` is FALSE, because the
+two surviving C-atoms lie in different bond components of the survivor set
+while the one line meets both.  So this record is UNINHABITABLE over that
+molecule, for every `gamma`, every `LayerSelectionConstants` and every
+`Definition1212`, since the refuted field mentions none of them.
+
+This is a narrowing and NOT a vacuity: the same molecule with the empty
+deletion set carries a well-formed refinement whose survivors do satisfy
+Remark 10.5(i), so the theorems taking this record are sound and are not
+proved over an empty hypothesis.
+
+WHERE THE GAP ACTUALLY IS.  Printed Definition 12.8(1), page 137, does NOT
+delete arbitrary O-atoms: "We repeatedly delete O-atoms in `M_l'`, as long as
+each deletion disconnects two cyclic clusters `Q_j` (i.e. these two clusters
+belong to different components after deletion), until no more O-atoms can be
+deleted."  `Refinement.WellFormed` of `RefinedLayers.lean` does not carry
+that criterion -- `deleted_isOverlap` says only that deleted atoms are
+O-atoms -- so it admits refinements the paper does not, and the
+counterexample above is one of them.  The reason there is even simpler than a
+failed disconnection: that molecule's layer is a FOREST, so it carries no
+cyclic cluster at all, and Definition 12.8(1) -- which deletes only to
+disconnect two cyclic clusters -- would delete NOTHING in it.  The
+counterexample refinement is therefore outside the printed process entirely,
+not merely an illegal step within it.
+
+So the fields below fail exactly on the difference between this rendering of
+Definition 12.8(1) and the printed one.  Whether they are satisfiable for
+every refinement the PRINT permits is open.  The clean repair is to add the
+printed disconnection criterion to `Refinement.WellFormed`.
+
+`remark105AtomsAt` is NOT affected: `data.atomsAt` filters `M.atomFinset` and
+makes no reference to deletion.  See `docs/CLAUDE_SECTION12_STATUS.md`,
+finding 49, for the witnesses and for the two routes to closing this. -/
 structure b1213Hypotheses (sel : Definition1212 data hbond Rf gamma K) :
     Prop where
   /-- Definition 12.8's requirements on the refinement. -/

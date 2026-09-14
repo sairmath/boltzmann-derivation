@@ -212,7 +212,32 @@ that any two atoms of `A` on one particle line lie in one bond component.
 
 The printed remark is available for `A` a layer interval, a union of
 connected components of a layer interval, or a thin layer interval, which is
-the case used below. -/
+the case used below.
+
+A RESTRICTION, NOT IN THE PRINT, THAT EVERY USE BELOW INHERITS.  Every place
+this predicate is assumed takes `A` to be `Rf.atomsThinIcc ...`, and that set
+excludes the atoms Definition 12.8(1) deletes.  Definition 8.1(1), printed
+page 67, says deleting an O-atom draws two replacement bonds `e'_1` and
+`e'_2` joining its neighbours; this development never adds them, and
+`M.BondAdjacent` needs ONE edge with one atom at its bottom and the other at
+its top, so no bond of `M` joins two survivors across a deleted atom.  That
+last fact is provable from `M.LinePathWellFormed` alone.  Hence for a
+refinement that deletes an O-atom having survivors both below and above it
+on one particle line, this predicate is FALSE of the thin intervals
+containing them, and every theorem below that assumes it holds vacuously for
+that refinement.
+
+It is a narrowing and not a vacuity: refinements whose deletions never
+separate two survivors of a line do satisfy it, and a molecule realizing both
+cases has been compiled.  The gap is in the RENDERING of Definition 12.8(1),
+not in the paper: printed Definition 12.8(1), page 137, deletes an O-atom
+only "as long as each deletion disconnects two cyclic clusters", and
+`Refinement.WellFormed` does not carry that criterion, so it admits
+refinements the print forbids.  The failure happens exactly there.  The identical restriction
+applies to `b1213Remark105` of `PLAscentBase.lean`, whose docstring in
+`b1213Hypotheses` (`Prop1213Bounds.lean`) states it at length, and to
+Proposition 12.9(6) to (8) through the same missing bonds.  See finding 49 of
+`docs/CLAUDE_SECTION12_STATUS.md`. -/
 def c1215Remark105 (M : RawIncidence) (A : Finset M.Atom) : Prop :=
   ∀ (line : M.Line) (a b : M.AtomIn A),
     M.AtomOnLine a.1 line → M.AtomOnLine b.1 line →

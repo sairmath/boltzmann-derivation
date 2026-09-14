@@ -1192,6 +1192,7 @@ import Boltzmann.Molecule.Cutting.GainBranches
 import Boltzmann.Molecule.Cutting.Good
 import Boltzmann.Molecule.Cutting.Identity121
 import Boltzmann.Molecule.Cutting.LayerSelection
+import Boltzmann.Molecule.Cutting.LegalRefinement
 import Boltzmann.Molecule.Cutting.Lemma126
 import Boltzmann.Molecule.Cutting.Lemma127Cycle
 import Boltzmann.Molecule.Cutting.Mono
@@ -1229,8 +1230,11 @@ import Boltzmann.Molecule.Cutting.Proposition1211
 import Boltzmann.Molecule.Cutting.Proposition122
 import Boltzmann.Molecule.Cutting.Proposition122Down
 import Boltzmann.Molecule.Cutting.Proposition125
+import Boltzmann.Molecule.Cutting.RefinedAdjacency
 import Boltzmann.Molecule.Cutting.RefinedLayers
+import Boltzmann.Molecule.Cutting.RefinementLimitation
 import Boltzmann.Molecule.Cutting.Regular
+import Boltzmann.Molecule.Cutting.Remark105
 import Boltzmann.Molecule.Cutting.Remark106
 import Boltzmann.Molecule.Cutting.RunHistory
 import Boltzmann.Molecule.Cutting.Section11Support

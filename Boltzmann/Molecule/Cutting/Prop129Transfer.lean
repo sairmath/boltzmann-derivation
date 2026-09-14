@@ -265,7 +265,19 @@ and `tr129ClauseEightRho`, the latter with its constant as a parameter.
    an index, so no particle line is ever re-spliced.  Neither is any BOND:
    the two replacement bonds `e'_1`, `e'_2` of Definition 8.1(1), quoted
    above, are never added.  That second half is what Gap 4 turns on.  This
-   modelling assumption underlies clauses (6)-(8) alike.
+   modelling assumption underlies clauses (6)-(8) alike, and its reach is
+   now known to be wider than this file.  It also narrows Proposition
+   12.13: since no bond of `M` joins two survivors across a deleted atom --
+   a fact provable from `M.LinePathWellFormed` alone -- the six
+   survivors-based `remark105...` fields of `b1213Hypotheses` in
+   `Prop1213Bounds.lean` fail for refinements that delete an O-atom with
+   survivors on both sides of it along one particle line, and a
+   counterexample of that shape has been compiled.  Such refinements are
+   admitted by `Refinement.WellFormed` but NOT by printed Definition
+   12.8(1), which deletes an O-atom only when the deletion disconnects two
+   cyclic clusters -- a criterion that structure omits.  See the docstring of
+   `b1213Hypotheses` and finding 49 of
+   `docs/CLAUDE_SECTION12_STATUS.md`.
 4. The printed constant `2` of "adding back one O-atom at most reduces the
    number of single particle lines by 2" is not available in this
    development, and the reason is structural.  In the paper the four

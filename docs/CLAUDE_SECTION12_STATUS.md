@@ -10,6 +10,22 @@ compilation of each new module, registration of every new public declaration in
 `scripts/verify.sh`. No `sorry`, no project axiom: the axiom audit reports only
 `propext`, `Classical.choice` and `Quot.sound`.
 
+READ THIS FIRST.  Two things a reader should know before trusting any bound
+below.
+
+* The gates cannot detect a hypothesis that is equivalent to its own
+  conclusion, and this round caught two such smuggles by adversarial review
+  rather than by the gate -- one repaired before commit, one in a module that
+  was HELD BACK rather than committed.  Findings 41 and 47.
+* This model never adds the replacement bonds that Definition 8.1(1) draws
+  when an O-atom is deleted, and that omission costs Proposition 12.9(8) its
+  printed constant and makes the assumed Remark 10.5(i) fail for some
+  refinements that `Refinement.WellFormed` admits.  Those refinements are
+  ones printed Definition 12.8(1) would NOT admit, because this development's
+  `Refinement.WellFormed` drops the printed criterion that each deletion must
+  disconnect two cyclic clusters.  The theorems are SOUND and NOT vacuous.
+  Finding 49, and the docstrings of `b1213Hypotheses` and `c1215Remark105`.
+
 ## What is proved
 
 All new code lives under `Boltzmann/Molecule/Cutting/` in namespace
@@ -136,6 +152,7 @@ every headline declaration passes an independent `#print axioms` reporting only
 | Section 12.1 branches | Proposition 12.5's three Choices and Proposition 12.11's (12.15) to (12.22) proved |
 | Section 10 inputs used by Section 12 | Remark 10.6 PROVED (`Remark106.lean`), with a kernel-checked non-vacuity witness, and its hypothesis form removed from the development. Proposition 10.4(2) proved for two ov-segments of ONE particle line (`Proposition104.lean`); the cross-line case is not combinatorial -- the printed proof is geometric and footnote 11 says the property is specific to `R^d` -- so `NoTwoOvSegments` stays a genuine physical input. Remark 10.5 reduced to one assumption, but see finding 47: that assumption is under investigation and may be unsatisfiable once Definition 12.8(1) deletes O-atoms, because this model never adds Definition 8.1(1)'s replacement bonds |
 | Post-cut adjacency | `PostCutAdjacency.lean` supplies the relation this development previously lacked; ambient and post-cut components are proved EQUAL on a full component, so the prose identification `UDMolecule.lean` and `Prop1215ThreeC.lean` relied on is now a theorem |
+| Refined adjacency and Remark 10.5 | `Remark105.lean` proves Remark 10.5(i) and (ii) from line convexity, proves layer-interval convexity UNCONDITIONALLY from Definition 3.1(5c), and discharges one of the seven assumed fields (`remark105AtomsAt`); the other six are NOT reduced, and the equivalence showing why is stated rather than dressed as a discharge. `RefinedAdjacency.lean` then proves Remark 10.5(i) outright over the refined molecule's own adjacency, with no convexity certificate and not even `Refinement.WellFormed` -- but its `bridge` does not yet record Definition 8.1(1)'s seriality, so the relation is a coarsening and no downstream module may COUNT its components until that is fixed. `RefinementLimitation.lean` carries the compiled counterexample that motivates all of this |
 
 The single entry point for Section 13 is
 `Boltzmann.Molecule.RawIncidence.proposition122` in `Cutting/Proposition122.lean`:
@@ -201,6 +218,38 @@ modules that carry them.*
    paper states no bound at all.  `rho'''/8` is therefore not derivable from
    the printed inputs; the exceptional term is carried explicitly instead.
 
+*A DISCOVERED LIMITATION OF THE MODEL, affecting committed work.*  This
+development models deleting and cutting by shrinking an atom set inside an
+ambient molecule, and never adds the replacement bonds that Definition 8.1(1),
+printed page 67, draws when an O-atom is deleted: "add two bonds `e'_1`
+between `n_1` and `n_3`, and `e'_2` between `n_2` and `n_4`".  Two printed
+results are now known to be affected, and the second was found only this
+round.
+
+1. Proposition 12.9(8) is proved with `6R` in place of the printed `2R`, as
+   recorded below.
+2. Proposition 12.13, and everything built over `b1213Hypotheses`, is
+   uninhabitable for some refinements that this development's
+   `Refinement.WellFormed` admits -- namely those that separate two surviving
+   atoms of one particle line by a deleted O-atom.  The SAME restriction reaches Proposition
+   12.15(3c): every use of `c1215Remark105` takes its set to be
+   `Rf.atomsThinIcc ...`, which likewise excludes deleted atoms, so the
+   `hRemark` hypothesis of the main theorems of `Prop1215ThreeC.lean` carries
+   it too.  Both definition sites now state the restriction in their own
+   docstrings, and `Prop129Transfer.lean` -- which already documented the
+   missing replacement bonds for Proposition 12.9(6) to (8) -- now points at
+   the Proposition 12.13 consequence, so the three instances of the one root
+   cause reference each other.  It was proved in compiled Lean, from
+   `LinePathWellFormed` alone, that `BondAdjacent` cannot bridge a deleted
+   atom, and a three-atom molecule was compiled on which a refinement
+   satisfying EVERY `Refinement.WellFormed` field for every `gamma` makes
+   `b1213Remark105 Rf.survivors` FALSE, hence `b1213Hypotheses` uninhabitable
+   for every layer selection.  The same molecule with no deletions satisfies
+   everything, so the theorems are SOUND and NOT vacuous -- but their
+   hypothesis set is strictly narrower than Definition 12.8, and nothing in
+   their statements shows it.  See finding 49 for the witnesses and for the
+   two available routes to closing it.
+
 *Structural inputs owed by Section 10.*  **Remark 10.6 is now proved**, in
 `Remark106.lean`, and its hypothesis form `o1215Remark106` has left this
 development entirely.  Proposition 10.4 and Remark 10.5 are still not
@@ -225,9 +274,21 @@ Proposition 10.4(2) and Remark 10.5.
    bonds by `usv_segmentIntact_of_reaches`, with no residual hypothesis.
    What is left of `tc15DownComponentStays` is the printed case split of
    page 149 on whether the component is affected -- not its conclusion,
-   which `srv_downComponentDichotomy_of_affected` now derives from Remark
-   10.6.  The case split needs the exit bond `e'`, which this development
-   does not track; that is gap 3 of `Prop1215ThreeC.lean`'s own header.
+   which `srv_downComponentDichotomy_of_affected` derives from Remark 10.6.
+   The case split needs the exit bond `e'`, which this development does not
+   track; that is gap 3 of `Prop1215ThreeC.lean`'s own header.
+
+   The round that composed this route also settled HOW MUCH is left, and the
+   answer was not the flattering one.  Of the two printed survival sentences
+   of page 149 only the FIRST is discharged from an execution.  The second is
+   assumed, and it must be: with an execution in hand the two dichotomy
+   predicates are provably EQUIVALENT to the conclusions they produce
+   (finding 41), so the eight theorems that took them were assuming their own
+   conclusions and were restated over `srvDownComponentAffected` /
+   `usvUpCrossingAffected` (finding 48).  Those are genuine hypotheses -- a
+   compiled countermodel shows they are STRICTLY STRONGER than the
+   conclusion, not equivalent to it -- but they are hypotheses, and the file
+   now says so where it used to say "discharged".
 2. `Option1Run.lean`: "Y has no fixed end" is CLOSED, and the entry that
    stood here calling it unsettled was stale.  `yfeNoFixedEndIn S X`
    quantifies over EVERY port at an atom of `X`, not just the C-top and
@@ -242,22 +303,54 @@ Proposition 10.4(2) and Remark 10.5.
    which is `Y`.  On a full molecule the printed proviso "if there is none
    initially" is itself a theorem, so
    `yfe_exists_terminal_state_of_isFull` takes no fixed-end input at all.
-3. `Prop1213Bounds.lean`: Remark 10.5(i) itself, in the seven surviving
-   `remark105...` fields of `b1213Hypotheses` -- for `M_l1`, the refined
-   `M`, `M~_>zU`, `M~_>zD`, `M~_(zD:zU)`, and the two FAMILIES of thin-layer
-   intervals.  (The three trimmed-interval fields that stood here are gone;
-   see finding 30.)  The printed remark deduces (i) from a convexity
-   property along particle lines, which should follow from Definition
-   3.1(5c)'s layer monotonicity; that is the route under attack in the round
-   in progress.
+3. `Prop1213Bounds.lean`: Remark 10.5(i), still SEVEN `remark105...` fields
+   of `b1213Hypotheses`.  `Remark105.lean` proves that ONE of them,
+   `remark105AtomsAt`, is DISCHARGEABLE from `LinePathWellFormed` and
+   Definition 3.1(5c) alone, since `data.atomsAt` makes no reference to
+   deletion -- but the field has not been removed from the record and every
+   consumer still supplies it, so the count is unchanged at seven.  Removing
+   it means editing the structure and its use sites, and is not done.
+   (The three trimmed-interval fields that once stood here did go; see
+   finding 30.)
+
+   The remaining six are now understood rather than merely open, and the
+   understanding is the round's main result.  The printed remark deduces (i)
+   from convexity along particle lines; that route is proved for LAYER
+   intervals unconditionally, and for the survivor-based sets it cannot work,
+   because the certificate it would need is equivalent to the conclusions it
+   would buy (finding 50).  The reason is structural: `M.BondAdjacent` cannot
+   bridge a deleted atom, so over AMBIENT adjacency the six fields are simply
+   false for some refinements `Refinement.WellFormed` admits (findings 49 and
+   51).  Over the REFINED molecule's own adjacency -- the one Definition
+   8.1(1)'s replacement bonds create, built in `RefinedAdjacency.lean` --
+   Remark 10.5(i) is a theorem with no certificate at all (finding 52).
+
+   What stands between that and discharging the six fields is that
+   `b1213Remark105` is phrased over ambient adjacency, so restating it over
+   refined adjacency would change the meaning of every component COUNT
+   downstream, in the direction that weakens counting lemmas.  That is the
+   next decision on this track, and it is a design decision, not a proof
+   obligation.
 4. Proposition 12.10's `#{33A} >= #cyc.comp(MD)/4`.  The printed fibre
    argument needs particle lines attached to `RawIncidence` atoms, which this
    layer does not have (`particleLineNumber` lives on `LabeledMolecule`).  The
    clause has been REMOVED from `p1210_conclusion` rather than assumed, so
    Proposition 12.10 is delivered without it.
-5. Proposition 12.10: `p1210NoThirtyThreeAIn` and `p1210FirstDegTwoCutIn` are
-   over-quantified across executions, and `p1210OvCycle` records the printed
-   cycle as data rather than extracting it from `IsCyclic`.
+5. Proposition 12.10: the over-quantification of `p1210NoThirtyThreeAIn` and
+   `p1210FirstDegTwoCutIn` is CLOSED -- see finding 45.  Both are restated
+   along one indexed run as `p1210Run.NoThirtyThreeA` and
+   `p1210Run.FirstDegTwoCut`, the implications from the state-quantified
+   forms are proved, and `p1210_exists_first_degTwoCut` now CHOOSES the
+   earliest deg-2 cut by `Nat.find` instead of assuming it, so the printed
+   "suppose `n in A` is the first atom in `A` that has deg 2 when it is cut"
+   is a theorem.  The old predicates and their theorems are kept unchanged.
+   What remains here is narrower: `p1210OvCycle` still records the printed
+   cycle as data rather than extracting it from `IsCyclic`, and the joined
+   theorem's conclusion has the shape `exists j, j < length and (forest ->
+   ...)`, which an index where the forest antecedent merely FAILS would
+   satisfy for free -- the proof does return the real turning index, but the
+   statement does not expose it.  That shape is inherited from the
+   state-quantified original.
 6. Proposition 12.18 and Section 13 are reserved for another worker and are not
    touched.  Proposition 12.18 appears only as the unchanged obligation
    `proposition1217Prop1218Obligation`.
@@ -293,10 +386,43 @@ per clause, `monoProperty_of_upReaches_initial`, `upStep_pieceIsElementary`,
 *The counting.* `sigmaCount`, `sigmaCount_upStep`, `CountedRun`,
 `identity_twelve_one`, `identity_twelve_one_initial`.
 
-*Structural inputs still owed by Section 10.* `NoTwoOvSegments` is Proposition
-10.4(2); `IsOvConnected Finset.univ` is the connectedness the paper assumes;
-`NoCTopFixedEnd` and `NoCBottomFixedEnd` are the input conditions of Definition
-12.1 for UP and DOWN.
+*The cut and refined adjacencies.*  `componentOfAtomIn` reads the AMBIENT bond
+adjacency of `M`, not the adjacency of the molecule after a cut or a
+refinement.  `PostCutAdjacency.lean` supplies the post-cut relation
+`PostCutBondAdjacent` with its components, proves the post-cut component is
+contained in the ambient one, and proves the two EQUAL on a full component
+(`postCutComponentOfAtomIn_eq_componentOfAtomIn_of_isFullIn`).  A consumer
+that reasons about "the component of `X` after cutting" should use these
+rather than assume the two agree.
+
+*Section 10 inputs, and what is now proved of them.*  Remark 10.6 is PROVED,
+in `Remark106.lean`; it is no longer an input.  Proposition 10.4(2) is
+`NoTwoOvSegments`, and it is a GENUINE PHYSICAL input rather than an unpaid
+combinatorial debt: its printed proof runs through the trajectory
+correspondence of Definition 3.8 and the fact that two particles in `R^d`
+cannot collide twice in a row, and footnote 11 on printed page 96 says the
+property is specific to `R^d`.  `Proposition104.lean` proves the
+same-particle-line case unconditionally; the cross-line case needs either the
+geometric fact or a bridge from `TopologicalReduction.lean`, which formalizes
+Definition 3.8 but is not connected to any consumer.  `IsOvConnected
+Finset.univ` is the connectedness the paper assumes; `NoCTopFixedEnd` and
+`NoCBottomFixedEnd` are the input conditions of Definition 12.1 for UP and
+DOWN.
+
+*A RESTRICTION THE CONSUMER MUST KNOW ABOUT.*  Any result reached through
+`b1213Hypotheses` (Proposition 12.13 and the layer-selection chain) or
+through the `hRemark : c1215Remark105 ...` hypothesis (Proposition 12.15(3c))
+is uninhabitable for some refinements that `Refinement.WellFormed` admits --
+those separating two surviving atoms of one particle line by a deleted
+O-atom -- and nothing in the statements shows this.  Those refinements are
+ones the PRINT would not admit: printed Definition 12.8(1) deletes an O-atom
+only when the deletion disconnects two cyclic clusters, and
+`Refinement.WellFormed` omits that criterion.  So the gap is in this
+development's rendering of Definition 12.8(1).  It is a
+narrowing and not a vacuity -- both cases are realized by compiled molecules.
+The cause is that this model never adds Definition 8.1(1)'s replacement
+bonds; the same omission costs Proposition 12.9(8) its printed constant.  See
+finding 49, and the docstrings of `b1213Hypotheses` and `c1215Remark105`.
 
 ## Review pass
 
@@ -727,11 +853,34 @@ Two notes from review pass 7 are NOT fixed and stay on the gap list:
     genuinely untouched (uniform +296 shift at all nine anchors). The claim
     was wrong; the change itself was the intended narrowing.
 
-## Review pass 8 (round 10, in progress)
+## Review pass 8 (round 10)
 
-Round 10 ran five build tracks with an adversarial review pipelined behind
-each.  Findings 41 onwards.  This section is written as the reviews land and
-is not yet complete.
+Round 10 ran eight build tracks with an adversarial review pipelined behind
+each, plus two decision probes that answered questions the reviews raised.
+Findings 41 onwards.
+
+Two things are worth saying about the round as a whole, because they are the
+reason it took the shape it did.
+
+FIRST, both of the round's smuggled conclusions were found by COMPOSING work
+that already existed, not by writing new proofs.  Adding a real execution to
+`Prop1215ThreeC.lean`'s hypothesis list turned a long-standing assumption
+into a visible equivalence, because the execution supplied the two facts that
+had looked like slack between the dichotomy and its conclusion.  Reducing
+seven Remark 10.5 fields to one exposed that the reduction was a rename.
+Both modules PASSED the ten-gate `scripts/verify.sh` in their defective
+state: the gate cannot see a hypothesis equivalent to its own conclusion.
+Composition is what made them visible, and the adversarial review before
+commit is what caught them.
+
+SECOND, this round produced four corrections to this document and to module
+prose, every one in the direction of claiming LESS, and every one traceable
+to the same pattern: a compiled artifact that was correct, with prose around
+it that drifted toward the stronger, tidier statement.  The corrections are
+recorded in place rather than silently applied -- see 43, 49(c'), and the
+dischargeable-versus-discharged correction in gap 3 of the open list.  A
+reader should treat unverified prose in this development with more suspicion
+than the theorems it describes.
 
 41. `Prop1215ThreeC.lean`: the end-to-end composition this round added was
     returned DEFECTIVE, and the verdict is correct.  The reviewer PROVED,
@@ -866,7 +1015,8 @@ is not yet complete.
     Which fields this touches was checked against the definitions, not
     guessed.  `remark105AtomsAt` is about `data.atomsAt`, which is
     `M.atomFinset.filter (atomLayer = layer)` with NO reference to deletion,
-    so it is unaffected and is genuinely discharged.  The other six --
+    so it is unaffected and is DISCHARGEABLE (the field itself is still in
+    the record).  The other six --
     `remark105Survivors`, `remark105AboveU`, `remark105AboveD`,
     `remark105Closed`, `remark105HalfOpen`, `remark105Middle` -- are all
     filters of `Rf.survivors` and are exposed.
@@ -901,7 +1051,7 @@ is not yet complete.
     assumed in `Prop1213Bounds.lean`; `Remark105.lean` is kept for what it
     genuinely establishes -- Remark 10.5(i) and (ii) from convexity, the crux
     that layer and thin-layer intervals are convex from Definition 3.1(5c)
-    alone, and the outright discharge of `remark105AtomsAt`, which is about
+    alone, and the dischargeability of `remark105AtomsAt`, which is about
     `data.atomsAt` and needs no convexity certificate at all.  Seven assumed
     fields become six, not one.
 
@@ -926,7 +1076,7 @@ is not yet complete.
     smuggle.  What is sound in it and worth keeping -- Remark 10.5(i) and (ii)
     from convexity, the LAYER-interval half of the crux which really is
     unconditional from Definition 3.1(5c), the equivalence of
-    `b1213Remark105` and `c1215Remark105`, and the outright discharge of
+    `b1213Remark105` and `c1215Remark105`, and the dischargeability of
     `remark105AtomsAt` -- survives the repair; the thin-interval section must
     be restated as the single honest equivalence it actually is, rather than
     as a family of discharges.
@@ -973,6 +1123,286 @@ is not yet complete.
     file assumes it and takes goodness from `halt`.  Two further sites that
     still said "discharged" where the second printed sentence is assumed were
     caught by the re-review and fixed.
+
+49. **The missing replacement bonds narrow Proposition 12.13's hypothesis set,
+    and the narrowing is invisible in the statement.**  This was settled in
+    compiled Lean, in general and by counterexample, and it is a fact about
+    the development as COMMITTED, not only about the held-back module.
+
+    (a) The general local claim, proved from `LinePathWellFormed` ALONE:
+    `BondAdjacent` cannot bridge a deleted atom along a line's own edges.
+    The certificate enters through two consequences of the nodup traversal
+    that this repository already had -- `serialAt_edges_eq_of_same_atom_line`
+    for the uniqueness of the serial pair at one atom of one line, and
+    `LinePathWellFormed.edgePrecedes_irrefl` for the other case.  No valence
+    or layer certificate is used, so this is a theorem of the model and not
+    an artefact of any one example.
+
+    (b) The counterexample, compiled: a three-atom molecule whose line `l0`
+    runs C-atom, O-atom, C-atom, with a refinement deleting exactly the
+    interior O-atom.  That refinement satisfies EVERY field of
+    `Refinement.WellFormed`, for every `gamma`, and the molecule carries
+    `LinePathWellFormed`, both valence certificates and `LayerData.WellFormed`.
+    Yet `b1213Remark105 Rf.survivors` is FALSE there: the two surviving
+    C-atoms lie in different bond components of the survivor set while the
+    single line `l0` meets both.  Consequently `b1213Hypotheses` is
+    UNINHABITABLE over that molecule for every `gamma`, every
+    `LayerSelectionConstants` and every `Definition1212` -- the refuted field
+    does not mention `sel`, so no layer selection can rescue it.
+
+    (c) It is a narrowing and NOT a vacuity.  The same molecule with the empty
+    deletion set carries a well-formed refinement whose survivors do satisfy
+    Remark 10.5(i).  So Proposition 12.13 and everything over
+    `b1213Hypotheses` are SOUND.
+
+    (c') **A CORRECTION to the first statement of this finding, which
+    over-claimed.**  It said Definition 12.8 imposes no condition on which
+    O-atoms are deleted.  It does.  Printed Definition 12.8(1), page 137,
+    verbatim: "We repeatedly delete O-atoms in `M_l'`, as long as EACH
+    DELETION DISCONNECTS TWO CYCLIC CLUSTERS `Q_j` (i.e. these two clusters
+    belong to different components after deletion), until no more O-atoms can
+    be deleted."  This development's `Refinement.WellFormed`
+    (`RefinedLayers.lean`) has five fields -- `deleted_isOverlap`,
+    `index_le`, `index_eq_zero_iff`, `forest`, `parent_index_le` -- and NONE
+    of them is that criterion; `deleted_isOverlap` says only that deleted
+    atoms are O-atoms.  So `Refinement.WellFormed` is BROADER than printed
+    Definition 12.8(1), and the counterexample refinement is one the PRINT
+    WOULD NOT PERMIT.  There are two witnesses and they fail printed legality
+    for DIFFERENT reasons, which is worth keeping straight.  In the
+    satisfiability witness the layer carries a genuine cycle, and deleting
+    the interior O-atom leaves its two neighbours joined by a bond of a
+    second particle line, so that deletion disconnects nothing and the step
+    is illegal.  In the witness adopted into the repository the layer is a
+    FOREST -- the module proves it -- so it carries no cyclic cluster at all
+    and Definition 12.8(1) would delete NOTHING there: that refinement is
+    outside the printed process entirely, not an illegal step within it.
+
+    A REACH LIMITATION, stated because it bounds what these witnesses show:
+    neither is a refinement the print permits, so NEITHER establishes that
+    any print-legal refinement violates Remark 10.5(i).  Building one would
+    need an O-atom genuinely joining two cyclic clusters, which has not been
+    attempted.
+
+    The accurate statement of this finding is therefore: the assumed Remark
+    10.5(i) fields fail exactly on refinements that this development admits
+    and the paper does not, and the gap is in the RENDERING of Definition
+    12.8(1), not in the paper.  Whether the six fields are satisfiable for
+    every refinement the PRINT permits is OPEN and is not settled by the
+    counterexample.  The cleanest repair is therefore to add the printed
+    disconnection criterion to `Refinement.WellFormed` -- which is printed
+    content this development simply omitted -- and then revisit the six
+    fields.  That is a better repair than the refined-adjacency route,
+    because it closes a fidelity gap rather than working around one.
+
+    (d) The cause is Definition 8.1(1), printed page 67: deleting an O-atom
+    "add[s] two bonds `e'_1` between `n_1` and `n_3`, and `e'_2` between
+    `n_2` and `n_4`".  In the print those replacement bonds join exactly the
+    two survivors that this model leaves unjoined.  The same omission already
+    costs Proposition 12.9(8) its printed constant `2R`.  It is now known to
+    cost two printed results, not one.
+
+    (e) Two ways out, neither taken yet.  Either add the replacement bonds to
+    the model -- the honest structural fix, and the same shape as
+    `PostCutAdjacency.lean`, which solved the analogous problem for cutting --
+    or record Definition 12.8(1)'s own criterion for which O-atoms may be
+    deleted in `Refinement.WellFormed` and prove Remark 10.5(i) from it
+    afresh.  The second is not a shortcut: the printed justification for the
+    remark is line convexity of the refined set, and line convexity is
+    refuted for this refinement by the same compiled witness.
+
+50. `Remark105.lean`: the smuggle of finding 47 is GONE, confirmed by a
+    reviewer who independently re-typed all seven equivalence signatures and
+    closed them with the module's own theorems.  The repair replaced the
+    family of one-directional "discharges" by the equivalence they actually
+    are, `r105LineConvex_survivors_iff_atomsThinIcc`, whose reverse direction
+    takes NO certificate at all -- which is the proof that the thin-layer
+    half was a rename.  It went further than asked and derived the general
+    criterion `r105LineConvex_of_covering`: a family of subsets recovers the
+    certificate exactly when every two survivors lie in a common member.
+    With it the module states precisely which seven families are covered and
+    which FOUR are not (`atomsAtThin`, and `atomsThinIoo`, `atomsThinIoi`,
+    `layerSelectionAtomsThinIoc`, each of which would need a thin layer
+    strictly below both endpoints where none exists), claiming no converse
+    for those.
+
+    What is genuinely proved survives untouched, verified by a declaration
+    diff against the rejected version: 0 removals, 0 renames, 20 additions,
+    and the only altered proof line in the file is a comment.  The
+    layer-interval half is unconditional from Definition 3.1(5c), Remark
+    10.5(i) and (ii) follow from convexity with only `LinePathWellFormed`,
+    and `remark105AtomsAt` is still discharged outright -- the reviewer built
+    it in the record's exact shape and again on a kernel-checked molecule.
+
+    Six further items were fixed after the re-review.  The engine
+    `r105LineConvex_of_thinLayer` kept a docstring calling itself "the
+    thin-layer half of Remark 10.5's first sentence", contradicting the new
+    header; at `A := Rf.survivors` and `P := fun _ => True` it returns the
+    hypothesis verbatim, and it now says so.  `r105_thinLayer_le_of_between`
+    likewise recovers the hypothesis through the first conjunct of its
+    conclusion, now disclosed.  The two load-bearing witness citations in the
+    header pointed only at reviewer scratch and now point at finding 49.  And
+    the converse for `atomsThinIio` leans on `ThinLayer.index : Nat` being
+    unbounded in the TYPE while Definition 12.8 bounds the printed index at
+    `Gamma + 1`, so it instantiates at a thin layer no well-formed refinement
+    inhabits; harmless, and now recorded.
+
+    The sixth is the correction in finding 49(c'), which this review
+    surfaced: the module had said the interior deletion is one "Definition
+    12.8(1) permits".  It is not.  That sentence, and the same claim in four
+    other places, now says `Refinement.WellFormed` permits it and the PRINT
+    does not.
+
+51. `RefinementLimitation.lean` (new): the counterexample of finding 49 is
+    adopted into the repository, so the limitation is kernel-checked by every
+    gate run instead of asserted in this document.  120 declarations, all
+    `refLimit`-prefixed so they cannot be mistaken for general results about
+    molecules, all within the three permitted axioms.  It carries the general
+    claim `refLimitNoLineBridge` -- `BondAdjacent` cannot bridge a deleted
+    atom, from `LinePathWellFormed` alone -- the concrete molecule with every
+    certificate including `refLimitRfWF` for every `gamma`, the refutation
+    `refLimitRemark105Survivors_false`, the ten field-level refutations, the
+    uninhabitability `refLimitHypotheses_false`, and a new refutation for the
+    other spelling, `refLimitC1215Remark105Icc_false`.
+
+    Crucially it carries BOTH halves: `refLimitRf0WF` with
+    `refLimitRemark105Rf0_true` show the same molecule with the empty
+    deletion set satisfies the predicate, so the module cannot be read as
+    proving the record globally unsatisfiable.  `refLimitRemark105AtomsAt_true`
+    confirms the one unaffected field.
+
+    The review found the header stating the superseded claim -- that
+    Definition 12.8 imposes no condition on deletions -- while three other
+    files in the same worktree already carried the correction.  That
+    inconsistency is what flagged it.  Fixed, together with a docstring
+    saying "Definition 12.8(1) deletes exactly the interior O-atom", which is
+    false: in THIS molecule Definition 12.8(1) deletes nothing at all.
+
+    The reason is now a theorem rather than prose.  `refLimitRecollisionZero`
+    proves the original layer has recollision number zero -- it is the whole
+    atom set, which the module proves is a forest -- so the molecule carries
+    no cyclic cluster, and the printed process, which deletes only to
+    disconnect two cyclic clusters, would delete none of it.  The
+    counterexample refinement is outside the printed process entirely.
+
+    RECORDED REACH LIMITATION: the module does NOT exhibit a refinement the
+    PRINT permits that falsifies the six fields, and whether one exists is
+    open.  That would need an O-atom genuinely joining two cyclic clusters.
+
+52. `RefinedAdjacency.lean` (new): the structural fix for finding 49 works,
+    and Remark 10.5(i) becomes a THEOREM over the refined molecule's own
+    adjacency.  `DeletedBondChain` bridges a deleted atom -- one `bridge` is
+    one application of Definition 8.1(1)'s replacement bonds, the chain is
+    their iterated form -- and
+
+        refinedRemark105_survivors : M.LinePathWellFormed →
+          ∀ (R : data.Refinement), M.RefinedRemark105 R R.survivors
+
+    is proved with NO convexity certificate, NO layer data and NOT EVEN
+    `Refinement.WellFormed`.  The reviewer audited the elaborated signature
+    field by field to confirm that, and then showed the one hypothesis is
+    load-bearing rather than decorative: it built a two-atom molecule where
+    the conclusion is FALSE and derived `¬ LinePathWellFormed` by applying
+    the theorem to it.  It also checked the theorem against the finding-49
+    counterexample, where ambient Remark 10.5(i) fails and the refined one
+    holds -- so the diagnosis and the fix match.
+
+    The containment `componentOfAtomIn ⊆ refinedComponentOfAtomIn` runs
+    OPPOSITE to `PostCutAdjacency`'s, for the right reason: cutting removes
+    bonds, refining removes atoms and adds bonds in their place.
+
+    ONE REAL DEFECT, disclosed by the build agent before the review and
+    confirmed by it with a compiled probe.  Definition 8.1(1) joins `n_1` to
+    `n_3` and `n_2` to `n_4`, i.e. across the SERIAL pairs at the deleted
+    atom; `DeletedBondChain.bridge` records no seriality, so at an O-atom on
+    two particle lines it also joins atoms sharing NO line, which the print
+    never joins.  The relation is a SUPERSET of the printed one.  The proved
+    results are therefore WEAKER than their printed counterparts, not false,
+    and every chain the proofs build does come from a real `LineTraversal`
+    whose `step` carries `SerialAt` -- the coarseness is in the type, not in
+    the arguments.  But component COUNTS move the wrong way under a coarser
+    adjacency, which is the direction that would silently weaken a counting
+    lemma.  The module header now states this where it cannot be missed, and
+    records that NO DOWNSTREAM MODULE MAY COUNT `RefinedBondComponent` until
+    `bridge` records seriality.  Nothing does.  Recording seriality in the
+    constructor is the next piece of work on this track.
+
+53. **The printed deletion criterion does NOT yield Remark 10.5(i).**  This
+    closes the question opened in finding 49(e), and the answer is a theorem
+    rather than a judgement: `LegalRefinement.lean` states it as
+
+        Summary.legal_does_not_imply_remark105 :
+          ∃ M data (R : data.Refinement) hbond gamma,
+            M.LinePathWellFormed ∧ M.IsRegular ∧ data.WellFormed ∧
+              R.deleted.Nonempty ∧ R.WellFormed hbond gamma ∧
+              R.EachDeletionDisconnectsTwoCyclicClusters hbond ∧
+              ¬ M.b1213Remark105 R.survivors
+
+    with every conjunct discharged by a named compiled theorem.
+
+    The predicate is the printed clause: `def128Reaches` from the layer's
+    atoms to its surviving atoms, layerwise because printed Definition
+    12.8(1) works inside `M_l'` and asks its two cyclic clusters to lie in
+    different components OF THAT LAYER.  It is a REAL restriction --
+    `Summary.wellFormed_does_not_imply_legal` -- and it does exclude the
+    finding-49 counterexample, which is acyclic and so admits no legal
+    deletion at all.  It is satisfiable with a nonempty deletion, and the run
+    is terminal in the printed sense, so the "until no more O-atoms can be
+    deleted" clause changes nothing.
+
+    The witness is ten atoms: three cyclic clusters, each a TRIANGLE of
+    C-atoms, joined by one O-atom `ov`, with the lower and upper triangles on
+    the SAME particle line `lP` and the third on the other line.  Deleting
+    `ov` turns one cyclic component into three, so the printed `splits` holds,
+    and `lP` then meets two different surviving components.  The cycles are
+    triangles and not double bonds because a double bond is two ov-segments
+    joining one pair of atoms, which printed Proposition 10.4(2) forbids; an
+    earlier five-atom witness that used double bonds was DISCARDED rather
+    than shipped with caveats.
+
+    What makes the result decisive is that it survives the replacement bonds.
+    At `ov` the serial pairs are `(f3,f4)` on `lP` and `(f5,f15)` on `lQ` with
+    `f15` a free end, so printed Definition 8.1(1) adds exactly ONE
+    replacement bond, between `c1` and `a2`.
+    `Ten.splits_even_with_replacement_bonds` proves the survivors still split
+    into two parts with no bond between them, both endpoints of that
+    replacement bond inside one part, and both parts cyclic -- so two cyclic
+    clusters really do end in different components in the paper's own sense,
+    and Remark 10.5(i) still fails for `Refinement.survivors`.
+
+    NOTHING HERE CONTRADICTS THE PAPER, and the module says so: in the printed
+    molecule `c1` and `a2` ARE joined by the replacement bond, so the remark
+    holds there.  The failure is the survivor model's, because
+    `Refinement.survivors = M.atomFinset \ deleted` leaves ports, edges and
+    lines untouched while dropping the re-bonding, destroying exactly the
+    convexity along particle lines that is Remark 10.5's printed
+    justification.
+
+    The review strengthened the result rather than merely checking it.  It
+    proved the witness satisfies legality CONJOINED WITH the stopping clause
+    imposed layerwise; that both witness molecules satisfy printed
+    Proposition 10.4(2); and that the witness satisfies the sibling assumed
+    field `remark105AtomsAt`, so it does not evade by breaking a neighbouring
+    hypothesis.  The two `NoTwoOvSegments` proofs are lifted into the module.
+
+    Three defects were fixed.  The header claimed Proposition 10.4(2) is "not
+    formalized anywhere" -- false, it is `NoTwoOvSegments` in `CutSingle.lean`,
+    already in the import closure.  A docstring said the witness satisfies
+    `WellFormed` with `Gamma = 1` while the term supplies `2`.  And the
+    predicate was called "exactly the printed clause" when `def128DeletionStep`
+    carries a fifth field, `cyclicStays`, that printed Definition 12.8(1) does
+    not: the predicate is AT LEAST AS STRONG as the print.  Both claims
+    survive that correction, and the module now says why -- the satisfiability
+    witness proves the stronger predicate a fortiori, and the real-restriction
+    witness runs through an induction that never touches `cyclicStays`.
+
+    CONSEQUENCE FOR THE TRACK.  Both routes of finding 49(e) are now
+    evaluated.  Adding the printed legality criterion does NOT rescue
+    Remark 10.5(i) over ambient adjacency -- layerwise or globally, with or
+    without the stopping clause, and even required to survive the replacement
+    bonds.  Only the refined adjacency of finding 52 works.  Restating
+    `b1213Remark105` over refined adjacency is therefore the sole remaining
+    path, and its cost -- every downstream component count changes meaning,
+    in the direction that weakens counting lemmas -- is the next decision.
 
 ## Verification recipe
 
