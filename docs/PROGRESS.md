@@ -37122,6 +37122,61 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 354: child-before-parent dynamic-lower scheduled kernels (2026-09-14)
+
+Base: verified C353 at `9b1e50b`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3, equations (7.13)--(7.15), Remark 7.4(3) and Proposition 7.5
+proof parts 2--3, printed pages 64--67, remain the source boundary.
+
+`Definition75DynamicLowerScheduledStateKernel.lean` instantiates C351's
+compatible output kernel and C352's exact state mutation at every index of
+C353's child-before-parent schedule. The lower endpoint is evaluated on the
+state supplied to that particular transition: index zero reads the original
+`tMin`, while a positive index reads its immediate predecessor's already
+stored event time.
+
+The output carrier depends on the scheduled atom. Its `indexOf` bridge is
+therefore stated as an explicit heterogeneous equality and transported by
+`atomAt_indexOf`; no dependent carrier identification is hidden. At every
+first index, separate exact kernel equalities recover C345's fixed-window
+output and state-only kernels. Fiber, lintegral and s-finiteness laws retain
+all branch, geometry and fixed-state parameters.
+
+The common state carrier is enumerated by an exact `List.ofFn` bridge and
+composed into every bounded prefix. The successor theorem is literally
+`currentKernel ∘ₖ priorPrefix`, so the prior child-before-parent prefix acts
+first and the current atom acts last. Exact successor fiber and lintegral
+formulas record the same direction. Every prefix and the full maximal prefix
+are s-finite, including the empty molecule.
+
+No support propagation or total-mass statement is made here. The schedule
+still runs on the original molecule carrier and does not update auxiliary
+`ellMin`, delete an atom or reindex a suffix. There is no normalization,
+Markov property, physical selector, strict/closed endpoint transport, full
+equation (7.15), Proposition 7.5 or Theorem 1 claim.
+
+The frozen production source has 626 lines / 30,968 bytes / SHA256
+`0f84e15706d1a96c15ed40772a417a454bee489e397040bd9803193ce1ffb5d5`.
+All 25 public declarations are registered once in source order. Worker and
+root strict trust-zero compilation are silent, the named build succeeds with
+8,736 jobs, and independent full semantic review is CLOSED PASS. The 27-line,
+2,870-byte audit source has SHA256
+`fb188b31427c704ad11e936514c475d575fa570238051d695a4a881261861817`;
+its 75-line, 4,023-byte output has SHA256
+`39042bb524e8ed3458291e0af93e189d9821aa95944f4cb01d16443dcc6ee080`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes with 10,198 build jobs, 1,543 trust-scanned
+Lean files, 1,542 production modules, 3,163 internal import edges, 11,967
+public axiom-audited declarations and 14,120 blueprint declarations. English
+checks pass for nineteen documentation files and link checks for 379 files
+with eleven local links. The 646-line, 57,326-byte log has SHA256
+`1200ee6d46b78b87bf5aab010cb8a97c7ef327c06b41b7b46c343a1453ac92c8`
+and ends with `All local verification checks passed.` The unrelated edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 353: exact scheduled predecessor lower-time recursion (2026-09-14)
 
 Base: verified C352 at `e1d4915`. The locked v3 paper remains SHA256

@@ -23221,6 +23221,43 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 354: dynamic-lower-scheduled-kernel statement freeze (2026-09-14)
+
+Base: verified C353 at `9b1e50b`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition75DynamicLowerScheduledStateKernel.lean`, 626
+lines, 30,968 bytes, SHA256
+`0f84e15706d1a96c15ed40772a417a454bee489e397040bd9803193ce1ffb5d5`.
+
+The freeze contains the schedule-indexed dynamic compatible output and
+state-only kernels; dependent `indexOf` and first-index fixed-window bridges;
+exact fiber, lintegral and s-finiteness laws; the `List.ofFn` representation;
+bounded prefix zero/successor/fiber/lintegral/s-finiteness laws; and the full
+maximal-prefix equality plus s-finiteness. Successor composition executes the
+prior prefix before the current transition.
+
+No support or mass identity, dynamic `ellMin`, suffix/deleted carrier,
+reindexing, normalization, physical selector, strict-window bridge, equation
+(7.15), Proposition 7.5 or Theorem 1 is frozen.
+
+Exactly 25 public declarations are frozen and registered once in source
+order. Worker and root strict trust-zero compilation are silent, the named
+build succeeds with 8,736 jobs, and independent semantic review is CLOSED
+PASS. The 27-line, 2,870-byte audit source has SHA256
+`fb188b31427c704ad11e936514c475d575fa570238051d695a4a881261861817`;
+its 75-line, 4,023-byte output has SHA256
+`39042bb524e8ed3458291e0af93e189d9821aa95944f4cb01d16443dcc6ee080`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Final staged
+ten-gate verification passes with 10,198 build jobs, 1,543 trust-scanned Lean
+files, 1,542 production modules, 3,163 internal import edges, 11,967 public
+axiom-audited declarations and 14,120 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,326-byte log has SHA256
+`1200ee6d46b78b87bf5aab010cb8a97c7ef327c06b41b7b46c343a1453ac92c8`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 353: scheduled-dynamic-lower-time statement freeze (2026-09-14)
 
 Base: verified C352 at `e1d4915`. Locked-paper SHA256:
