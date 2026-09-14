@@ -14325,6 +14325,22 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 348: one-atom state-support handoff (2026-09-14)
+
+Start from verified C347 commit `3b7ad6e`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition75StoredAtomTimeWindowSet` for the exact stored-time condition
+after one windowed mutation. The mutation-membership iff is the required
+representation bridge from compatible output time to state time. State-only
+and joint kernels are concentrated on their displayed measurable sets.
+
+Their support-set mass equals their own `univ` mass; it is not proved equal to
+one. Do not infer normalization from support. The set constrains only the
+updated atom, so scheduled support requires a separate prefix invariant plus
+C340's time noninterference for earlier atoms. No aggregate identity may
+replace those per-atom proofs.
+
 ## CYCLE 347: windowed scheduled-state-kernel handoff (2026-09-14)
 
 Start from verified C346 commit `f9e5a0c`; locked-paper SHA256 remains

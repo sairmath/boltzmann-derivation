@@ -23221,6 +23221,42 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 348: windowed-atom-state-support statement freeze (2026-09-14)
+
+Base: verified C347 at `3b7ad6e`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition75WindowedAtomStateSupport.lean`, 353 lines,
+17,007 bytes, SHA256
+`79d63d88df3f3875c2634e190da0a46dc350efa3a23aa5a42f6e9d960cb1cc5a`.
+
+The freeze contains the measurable one-atom stored-time window set, exact
+mutation/output membership iff, and complement-zero plus support-mass-equals-
+total-mass theorems for the state-only and retained-output joint kernels. The
+joint set constrains only its updated-state component, and all carrier maps
+are explicit.
+
+No total mass is frozen equal to one. Other atom times, scheduled propagation,
+physical events, selectors, strict/closed AE transfer, normalization, Markov
+structure, full (7.15), Proposition 7.5 and Theorem 1 remain outside the
+freeze.
+
+Exactly 12 public declarations are frozen and registered once in source
+order. Worker and root strict trust-zero compilation, named build, exact
+audit and independent semantic review pass. The audit source has 14 lines /
+1,856 bytes / SHA256
+`af5c01a8f5f33f9727423088d25966d0a2dcc9d633d4410881c3f4b2e8a16d10`;
+its 36-line, 2,380-byte output has SHA256
+`63c49434960513121fa5bd4f7069d28da7a9a291861a363a4678f48898b9f7a6`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Final staged
+ten-gate verification passes with 10,192 build jobs, 1,537 trust-scanned
+files, 1,536 production modules, 3,151 import edges, 11,883 public axiom
+checks and 14,036 blueprint declarations. The 646-line, 57,334-byte log has
+SHA256
+`be4416a3944dc73d650e0eb12342f3ff133fcb233be16f3abf1592ee12f1b69a`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 347: windowed-scheduled-state-kernel statement freeze (2026-09-14)
 
 Base: verified C346 at `f9e5a0c`. Locked-paper SHA256:

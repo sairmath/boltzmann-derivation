@@ -19461,6 +19461,25 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 348: Proposition-7.5 one-atom-state-support source map (2026-09-14)
+
+Locked source: Definition 7.3 and equation (7.15) in the proof of Proposition
+7.5, printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Stored atom-time locus | `definition75StoredAtomTimeWindowSet`, membership iff and measurability | Constrains exactly one actual atom's stored time to its literal closed window. |
+| Mutation bridge | `definition73UpdateFixedPhaseTimeState_mem_storedAtomTimeWindowSet_iff` | Own-time readback identifies state support with the compatible output's time-window condition. |
+| State-only support | the two `definition75WindowedCompatibleAtomStateUpdateKernel_apply_*storedAtomTimeWindowSet*` theorems | Complement has zero mass and support-set mass equals total fiber mass; total mass is not asserted to be one. |
+| Joint support | `definition75WindowedAtomJointStoredTimeSupportSet` and its five membership/measurability/graph/mass laws | Constrains only the updated-state component of `(output, updatedState)` and proves the analogous exact concentration. |
+
+The production source has 353 lines / 17,007 bytes / 12 registered public
+declarations, SHA256
+`79d63d88df3f3875c2634e190da0a46dc350efa3a23aa5a42f6e9d960cb1cc5a`.
+No normalization, other-atom support, schedule propagation, physical event,
+Proposition-7.5 or Theorem-1 conclusion is supplied.
+
 ## CYCLE 347: Proposition-7.5 windowed-schedule source map (2026-09-14)
 
 Locked source: Definition 7.3, equations (7.13)--(7.15), Remark 7.4(3) and
