@@ -37122,6 +37122,54 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 348: exact one-atom closed-window state support (2026-09-14)
+
+Base: verified C347 at `3b7ad6e`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3 and Proposition 7.5's equation-(7.15) calculation, printed
+pages 64--67, remain the source boundary.
+
+`Definition75WindowedAtomStateSupport.lean` transports C345's literal output
+time restriction through C340's exact fixed-state mutation. It defines the
+measurable state set on which the stored time of the actual atom lies in its
+closed induction window. The own-time readback theorem gives an exact iff
+between membership of the updated state in this set and membership of the
+compatible local output in the corresponding output-time window.
+
+The state-only windowed transition gives zero mass to the complement of this
+stored-time set, and its mass on the set equals its mass on `univ`. The same
+result is proved for the retained-output joint kernel using the measurable set
+that constrains its updated-state component. Both proofs explicitly pull the
+support set back through the measurable update graph and reduce to
+`outputSetᶜ ∩ outputSet = ∅` under the restricted local kernel.
+
+These are concentration identities, not probability normalization: the
+common `univ` mass may be below one because compatibility and window
+restriction can lose mass. No other atom time is constrained. There is no
+physical event or selector, schedule propagation, strict/closed AE transport,
+Markov property, full equation (7.15), Proposition 7.5 or Theorem 1 claim.
+
+The frozen production source has 353 lines / 17,007 bytes / SHA256
+`79d63d88df3f3875c2634e190da0a46dc350efa3a23aa5a42f6e9d960cb1cc5a`.
+All 12 public declarations are registered once in source order. Worker and
+root strict trust-zero compilation are silent, the named build succeeds with
+8,730 jobs, and independent semantic review is CLOSED PASS. The 14-line,
+1,856-byte audit source has SHA256
+`af5c01a8f5f33f9727423088d25966d0a2dcc9d633d4410881c3f4b2e8a16d10`;
+its 36-line, 2,380-byte output has SHA256
+`63c49434960513121fa5bd4f7069d28da7a9a291861a363a4678f48898b9f7a6`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes all ten gates: 10,192 build jobs, 1,537
+trust-scanned Lean files, 1,536 production modules with 3,151 internal edges,
+11,883 public axiom checks and 14,036 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,334-byte log has SHA256
+`be4416a3944dc73d650e0eb12342f3ff133fcb233be16f3abf1592ee12f1b69a`
+and ends with `All local verification checks passed.` The unrelated edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 347: fixed-parameter scheduled closed-window state kernel (2026-09-14)
 
 Base: verified C346 at `f9e5a0c`. The locked v3 paper remains SHA256
