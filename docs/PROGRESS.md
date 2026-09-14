@@ -37122,6 +37122,64 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 330: fixed-compatible top-output insertion for Definition 7.3 (2026-09-14)
+
+Base: verified C329 at `d232178`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3(1)--(4), printed page 64, was reread together with Remark 7.4.
+The associated integral varies exactly the bond and free-end phase variables
+in `E_*`; nonempty-end phases remain fixed parameters.
+
+`Definition73TopOutputInsertion.lean` isolates when one atom's ordered local
+output can be inserted into that exact global phase block. The two literal top
+`portEdge` coordinates are named as integrated coordinates only under explicit
+membership in `starEdges`. Fullness proves both memberships. Under
+`LinePathWellFormed`, same-side incidence uniqueness proves the two raw top
+edges distinct, so sequential coordinate updates cannot overwrite each other.
+
+`Definition73OutgoingPairCompatibleWithFixed` imposes no condition on an
+integrated top edge and requires the requested phase to equal the supplied
+fixed parameter on a fixed top edge. This condition is automatic when both top
+edges are integrated, hence for every full molecule. The star-only updater
+changes exactly the two displayed coordinates, reads back either updated
+coordinate when it is integrated, and leaves every unrelated star edge
+literally unchanged.
+
+After C329 gluing, every compatible insertion reads back the requested ordered
+pair through C328's actual all-edge output reader. Conversely, any all-edge
+tuple in the fixed fiber with that output pair proves compatibility. Thus the
+compatibility predicate is equivalent to existence of a star tuple realizing
+the output. Separate negative theorems show that a requested change at either
+fixed top edge is impossible. These are exact carrier results, not null-set or
+density assertions.
+
+The production source has 470 lines / 21,497 bytes / SHA256
+`84e06de28ec6e957f7657c2370a1b1394231866ba3da2bf5a19305b1689135ce`.
+All 24 public declarations are registered in source order in both registries.
+Strict production compilation is silent and the named module build succeeds.
+The 33-line, 1,504-byte exact audit source has SHA256
+`e1dde956b3515e54cea617d2c5fdb9b84767e5032e6fc53803c376467ff9cd57`;
+its 72-line, 4,018-byte output has SHA256
+`6b9261e72b88a891dcd21bcc9d075d196f1f94846fde1da0758ff615c5d386b1`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. Two independent
+semantic/API reviews are PASS.
+
+Final staged verification passes all ten gates: 10,174 build jobs, 1,519
+trust-scanned Lean files, 1,518 production modules with 3,126 internal edges,
+11,474 public axiom checks and 13,627 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,333-byte verification log has SHA256
+`b130dc4a0e09c1b3917ace70acaf22772c4f7ae6eacc923853212ca972b5b106`
+and ends with `All local verification checks passed.`
+
+This cycle is local to one atom and one presentation. It supplies no
+measurable insertion map, presentation-swap
+covariance, sequential atom schedule, atom-wise independence, shared-bond
+composition, measure preservation, complete `Delta_n`, equation (7.15),
+`I_M`, Proposition 7.5 or Theorem 1. The pre-existing edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 329: exact fixed-parameter phase fiber for Definition 7.3 (2026-09-14)
 
 Base: verified C328 at `4840c85`. The locked v3 paper remains SHA256
