@@ -37122,6 +37122,57 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 352: dynamic-lower exact fixed-state mutation kernels (2026-09-14)
+
+Base: verified C351 at `2b91428`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3, equations (7.13)--(7.15), Remark 7.4(3) and Proposition 7.5
+proof parts 2--3, printed pages 64--67, remain the source boundary.
+
+`Definition75DynamicLowerStateKernel.lean` couples C351's measurable
+state-dependent compatible atom-output kernel to C340's exact fixed phase--
+time mutation. It supplies both the retained-output graph kernel and the
+state-only kernel. Exact fiber pushforward and nonnegative-integral formulas
+retain the compatible output, current input state and literal mutation map;
+both kernels are proved s-finite.
+
+For every input `source`, the state-only fiber is concentrated on states
+whose stored time at the actual atom lies in the closed layer window with
+endpoint exactly `lower source`. The retained-output fiber has the analogous
+graph support. Each proof first establishes the exact preimage identity by
+C348's pointwise own-time mutation theorem and only then transports C351's
+output complement-zero law. No aggregate mass identity is used to infer a
+termwise coordinate fact.
+
+Two constant-lower theorems identify these implementations as exact kernels
+with C345's retained-output and state-only fixed-window transitions. The
+dynamic lower function is not yet selected from a schedule; the original
+molecule and fixed-state carrier remain unchanged. No normalization, Markov
+property, physical selector, dynamic `ellMin`, atom deletion/reindexing,
+strict-boundary transport, full equation (7.15), Proposition 7.5 or Theorem 1
+is claimed.
+
+The frozen production source has 431 lines / 21,415 bytes / SHA256
+`ead360f5b9634b10b8dec6394b6fa548bbe9b2a8dc2290c60deb5184ea99b716`.
+All 12 public declarations are registered once in source order. Worker and
+root strict trust-zero compilation are silent, the named build succeeds with
+8,732 jobs, and independent semantic review is CLOSED PASS. The 14-line,
+1,563-byte audit source has SHA256
+`340931260a16d58f36d192853af5478e757c3ddaad516e6f7e161cb950b4c278`;
+its 36-line, 2,088-byte output has SHA256
+`7ccf768fdcda76b10fecb8306ffb465f871a74922f6b86242bb8c73d390db73f`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes with 10,196 build jobs, 1,541 trust-scanned
+Lean files, 1,540 production modules, 3,159 internal import edges, 11,928
+public axiom-audited declarations and 14,081 blueprint declarations. English
+checks pass for nineteen documentation files and link checks for 379 files
+with eleven local links. The 646-line, 57,323-byte log has SHA256
+`00837b6ae7e0fc98055d28c5261195215c779d8d007e368d7b754fff4767d3df`
+and ends with `All local verification checks passed.` The unrelated edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 351: measurable state-dependent lower-window atom kernel (2026-09-14)
 
 Base: verified C350 at `49993ff`. The locked v3 paper remains SHA256
