@@ -19461,6 +19461,27 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 351: Proposition-7.5 dynamic-lower atom-kernel source map (2026-09-14)
+
+Locked source: Definition 7.3, equations (7.13)--(7.15), Remark 7.4(3) and
+Proposition 7.5 proof parts 2--3, printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Dynamic closed window | `definition75DynamicLowerClosedWindowJointSet`, its membership iff and measurability theorem | Retains the exact state-times-compatible-output carrier and the three jointly measurable closed inequalities with endpoint `lower state`. |
+| Measurable density | `definition75DynamicLowerClosedWindowWeight`, its point/fiber laws and `measurable_uncurry_*` | A jointly measurable zero--one indicator; no normalization is performed. |
+| Dynamic atom-output kernel | `definition75DynamicLowerWindowedCompatibleAtomPhaseTimeKernel`, its exact fiber restriction and lintegral laws | Implements the printed closed interval `I` from (7.15) with a measurable state-dependent lower endpoint. |
+| Trust and support | the s-finiteness and complement-zero theorems | Gives s-finiteness and exact closed-window concentration, not finite or unit total mass. |
+| Representation bridge | `definition75DynamicLowerWindowedCompatibleAtomPhaseTimeKernel_const` | Kernel equality with C345 when the lower function is constant. |
+
+The production source has 328 lines / 15,395 bytes / 13 registered public
+declarations, SHA256
+`e68e36f129d601d852121cddc5bc9bb5bad8433e8db533faabfcd9980783d6f7`.
+State mutation, the immediate-predecessor schedule lower endpoint, dynamic
+`ellMin`, deletion/reindexing, strict-boundary transport, physical `1_col`,
+equation (7.15), Proposition 7.5 and Theorem 1 remain outside this source.
+
 ## CYCLE 350: Proposition-7.5 scheduled-support source map (2026-09-14)
 
 Locked source: Definition 7.3 and equations (7.13)--(7.15) in Proposition

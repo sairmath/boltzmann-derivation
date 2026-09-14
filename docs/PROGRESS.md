@@ -37122,6 +37122,59 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 351: measurable state-dependent lower-window atom kernel (2026-09-14)
+
+Base: verified C350 at `49993ff`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3, equations (7.13)--(7.15), Remark 7.4(3) and Proposition 7.5
+proof parts 2--3, printed pages 64--67, remain the source boundary.
+
+`Definition75DynamicLowerWindowKernel.lean` replaces C345's constant lower
+endpoint by an arbitrary measurable real-valued function of the current
+fixed phase--time state. The exact state-times-compatible-output joint set is
+measurable because its three literal closed inequalities are jointly
+measurable on the product carrier. Its zero--one indicator is therefore a
+valid jointly measurable density for `Kernel.withDensity`; separate
+measurability of state sections is never substituted for this obligation.
+
+Every fiber of the resulting kernel is proved equal to the original
+compatible atom-output fiber restricted to the literal closed layer window
+intersected with `[lower state, +infinity)`. The corresponding nonnegative
+integral identity, s-finiteness theorem and exact complement-zero support law
+are proved. Specializing `lower` to a constant gives kernel equality, not
+merely fiberwise almost-everywhere equality, with C345's fixed-window
+implementation.
+
+This is the measurable primitive needed for the paper's update `tMin := t_n`
+after deleting the least atom. It does not yet wrap the output in C340's state
+mutation or compose schedule entries. The original molecule carrier remains
+fixed. The printed closed interval is retained and is not identified with
+the strict domain: the ambient Lebesgue endpoint-null theorem does not pass
+through a contact-time Dirac fiber without an additional bridge. There is no
+physical event selector, deletion/reindexing, normalization, Markov property,
+full equation (7.15), Proposition 7.5 or Theorem 1 claim.
+
+The frozen production source has 328 lines / 15,395 bytes / SHA256
+`e68e36f129d601d852121cddc5bc9bb5bad8433e8db533faabfcd9980783d6f7`.
+All 13 public declarations are registered once in source order. Worker and
+root strict trust-zero compilation are silent, the named build succeeds with
+8,730 jobs, and independent full paper/API semantic review is CLOSED PASS.
+The 15-line, 1,444-byte audit source has SHA256
+`701322c50ef7312d5cf74c84d267a65696df8732d3eefacb2242b0ceb3426655`;
+its 39-line, 2,017-byte output has SHA256
+`5790af91cbb29a677112e09f98ad58569073b3ce068ebcf376e937469227f742`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes with 10,195 build jobs, 1,540 trust-scanned
+Lean files, 1,539 production modules, 3,157 internal import edges, 11,916
+public axiom-audited declarations and 14,069 blueprint declarations. English
+checks pass for nineteen documentation files and link checks for 379 files
+with eleven local links. The 646-line, 57,325-byte log has SHA256
+`f227a5f20dc7b5270bf6c7f3b2c090a8d0c0936529e485dce70a0bd856f8eeea`
+and ends with `All local verification checks passed.` The unrelated edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 350: exact closed-window support of the full scheduled state kernel (2026-09-14)
 
 Base: verified C349 at `df25412`. The locked v3 paper remains SHA256
