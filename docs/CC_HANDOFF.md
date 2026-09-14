@@ -14325,6 +14325,48 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 334: compatible-insertion swap-covariance handoff (2026-09-14)
+
+Start from verified C333 commit `9bb6dff`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+When two atom presentations are `SimultaneouslySwapped`, transport C331's
+compatible source with
+`compatibleOutgoingStarSourceMeasurableEquivOfSimultaneouslySwapped`. This
+map applies `Prod.swap` to the proposed ordered output and leaves the original
+star tuple unchanged. Use its named coordinate laws; never identify the two
+ordered compatible carriers without this bridge.
+
+`insertCompatibleOutgoingIntoFixedFiber_commuting_square` proves the insertion
+maps agree after that source transport and with the identity on the literal
+fixed fiber. `outgoingPhasePair_insertCompatible_covariant` retains the exact
+swapped output-reader order. Under fullness, the compatible-subtype bridge
+commutes with both unrestricted ambient carriers.
+
+The source has 398 lines / 17,581 bytes / 21 registered declarations, SHA256
+`e9777e46edfbd642e37e9472064c624448cd8be83642cf4684b0272f81473f32`.
+Strict production compilation is silent and the module build succeeds. The
+30-line, 1,646-byte exact audit source has SHA256
+`23513e8beedb31919a04e943771f1d0ca6c0efba0b05747d9d68400c13349906`;
+its 63-line, 3,797-byte output has SHA256
+`dcd7f360ad06da0c7ca70743b02b7f506dbea2450664892f9adc03237e7c432a`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+semantic/API review is PASS. Final staged verification passes all ten gates:
+10,178 build jobs, 1,523 trust-scanned Lean files, 1,522 production modules
+with 3,130 internal edges, 11,577 public axiom checks and 13,730 blueprint
+declarations. English checks pass for nineteen documentation files and link
+checks for 379 files with eleven local links. The 646-line, 57,328-byte log
+has SHA256
+`5b0e8970da2e32d13e2abc16ecb32553101b800e7deb3470bbf5a74e15b45e83`
+and ends with `All local verification checks passed.`
+
+Next combine the full compatible carrier with the local phase-time kernel,
+or continue the independent shared-bond read-after-write and atom-schedule
+route. A kernel pushforward must use the explicit source equivalence and the
+C327 output swap; no unswapped measure equality is available. No complete
+`Delta_n`, (7.15), Proposition 7.5 or Theorem 1 is supplied. Preserve and
+exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 333: edge-output decomposition handoff (2026-09-14)
 
 Start from verified C332 commit `ba8a731`; locked-paper SHA256 remains

@@ -19461,6 +19461,44 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 334: Definition-7.3 compatible-insertion covariance source map (2026-09-14)
+
+Locked source: Definition 7.3(2), especially simultaneous exchange of the two
+matched serial branches and the resulting ordered outgoing phase pair,
+printed page 64. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Presentation symmetry | `simultaneouslySwapped_symm`, `topEdgesIntegrated_iff_of_simultaneouslySwapped`, the two `*TopStarEdge_eq_*_of_simultaneouslySwapped` laws | Reverses the branch relation, preserves two-top-edge `E_*` membership and swaps the actual subtype coordinates. |
+| Fixed compatibility | `outgoingPairCompatibleWithFixed_iff_of_simultaneouslySwapped` | Transports compatibility only after the mandatory `Prod.swap` of the ordered output. |
+| Ambient involution | `outgoingStarAmbientBranchSwap` and its application/involution laws, `compatibleOutgoingStarSet_preimage_ambientBranchSwap` | Swaps the output pair, leaves the literal star tuple fixed and carries the compatibility loci by exact preimage. |
+| Compatible-subtype equivalence | `compatibleOutgoingStarSourceMeasurableEquivOfSimultaneouslySwapped` and its value, output, original-star, inverse and full-bridge laws | Gives the explicit measurable representation bridge between compatible carriers; it is not claimed measure preserving. |
+| Raw update commutation | `definition73UpdateStarPhaseAtRawEdge_comm`, `insertOutgoingStarPhase_eq_of_simultaneouslySwapped` | Commutes two distinct edge updates and proves equality only after simultaneous presentation/output exchange. |
+| Fixed-fiber covariance | `insertedCompatibleStarPhase_eq_of_simultaneouslySwapped`, `insertCompatibleOutgoingIntoFixedFiber_eq_of_simultaneouslySwapped`, `outgoingPhasePair_insertCompatible_covariant`, `insertCompatibleOutgoingIntoFixedFiber_commuting_square` | Freezes the star and fixed-fiber insertion squares and exact swapped readback. |
+
+The production source has 398 lines / 17,581 bytes / 21 registered public
+declarations, SHA256
+`e9777e46edfbd642e37e9472064c624448cd8be83642cf4684b0272f81473f32`.
+Strict production compilation is silent and the named module build succeeds.
+The 30-line, 1,646-byte exact audit source has SHA256
+`23513e8beedb31919a04e943771f1d0ca6c0efba0b05747d9d68400c13349906`;
+its 63-line, 3,797-byte output has SHA256
+`dcd7f360ad06da0c7ca70743b02b7f506dbea2450664892f9adc03237e7c432a`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+semantic/API review is PASS. Final staged verification passes all ten gates:
+10,178 build jobs, 1,523 trust-scanned Lean files, 1,522 production modules
+with 3,130 internal edges, 11,577 public axiom checks and 13,730 blueprint
+declarations. English checks pass for nineteen documentation files and link
+checks for 379 files with eleven local links. The 646-line, 57,328-byte log
+has SHA256
+`5b0e8970da2e32d13e2abc16ecb32553101b800e7deb3470bbf5a74e15b45e83`
+and ends with `All local verification checks passed.`
+
+This map supplies no unswapped equality, measure pushforward, local-kernel
+support theorem, shared-bond schedule, complete `Delta_n`, equation (7.15),
+Proposition 7.5 or Theorem 1.
+
 ## CYCLE 333: Definition-7.3 edge-output decomposition source map (2026-09-14)
 
 Locked source: Definition 3.6, Definition 7.3(2) and Proposition 7.5 proof
