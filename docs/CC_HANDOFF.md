@@ -14325,6 +14325,25 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 347: windowed scheduled-state-kernel handoff (2026-09-14)
+
+Start from verified C346 commit `f9e5a0c`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition75WindowedScheduledFixedStateKernelList` as the exact bridge
+from the atom linearization to the fixed-parameter closed-window state
+transitions. The successor and `lintegral` laws are authoritative for
+execution direction: the earlier child-before-parent prefix runs first, then
+the transition at the new index. Prefix/full s-finiteness is available
+without nonemptiness.
+
+Every step uses the same explicit `tMin` and the same original-molecule state
+carrier. Do not identify this with the paper's deletion/reindexing induction
+or its dynamic lower endpoint. No physical event is selected, and s-finiteness
+does not imply normalization or Markov structure. The next safe seam is exact
+support of one windowed mutation, followed by support propagation through the
+scheduled prefixes.
+
 ## CYCLE 346: scheduled-kernel s-finiteness handoff (2026-09-14)
 
 Start from verified C345 commit `73eac16`; locked-paper SHA256 remains

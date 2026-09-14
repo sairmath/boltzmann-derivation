@@ -19461,6 +19461,26 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 347: Proposition-7.5 windowed-schedule source map (2026-09-14)
+
+Locked source: Definition 7.3, equations (7.13)--(7.15), Remark 7.4(3) and
+Proposition 7.5 proof parts 2--3, printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Scheduled windowed atom | `definition75WindowedScheduledFixedStateAtomKernel`, its `indexOf` law and s-finite theorem | Uses C345 at exactly `schedule.atomAt i`, retaining that atom's layer window and kind. |
+| Enumeration bridge | `definition75WindowedScheduledFixedStateKernelList`, length/get and member-s-finite laws | Exact `Fin atomCount` to `List.ofFn` bridge with no hidden permutation. |
+| Bounded prefixes | `definition75WindowedScheduledFixedStatePrefixKernel` and zero/successor/fiber/`lintegral` laws | Appends the next transition last, preserving child-before-parent execution. |
+| Prefix closure | `isSFiniteKernel_definition75WindowedScheduledFixedStatePrefixKernel` | Covers zero, every intermediate cut and the empty molecule. |
+| Full composition | `definition75WindowedScheduledFixedStateKernel`, maximal-prefix equality and s-finite theorem | Executes all fixed-parameter closed-window transitions on one unchanged state carrier. |
+
+The production source has 387 lines / 18,459 bytes / 16 registered public
+declarations, SHA256
+`123407b65e3f5127ed4d78fc46b5dc46b6f7af64cf501391b0b17cc59dbd584c`.
+The lower endpoint is fixed; no deletion, event selection, normalization,
+schedule independence, full Proposition 7.5 or Theorem 1 is supplied.
+
 ## CYCLE 346: Definition-7.3 scheduled-s-finiteness source map (2026-09-14)
 
 Locked source: Definition 7.3, Remark 7.4(3) and Proposition 7.5 proof parts
