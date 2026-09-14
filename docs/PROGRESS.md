@@ -37122,6 +37122,69 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 310: pointwise marked Penrose raw-term provenance (2026-09-14)
+
+Base: verified C309 at
+`92a16be0c84333cc3f88ca4893bc614bc783d0f8`. The locked v3 paper remains
+SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 5.7(2c), equation (5.15), equation (5.42), Remark 5.13 and the
+component-average step of equations (5.61)--(5.69) on printed pages 40 and
+44--54 were reviewed for this promotion.
+
+`Definition514MarkedPenroseRawTermProvenance.lean` replaces C307's bare
+scalar-average seam by a pointwise provenance interface on the genuine
+finite nonroot-permutation orbit. Every permutation term retains its actual
+marked previous-label set, exact epsilon factor, cumulant carrier, root
+coordinates and an integrability proof. Under this interface the unmarked
+Remark-5.13 fixed-carrier average is proved equal to the actual normalized
+marked equation-(5.42) orbit average. An unrelated constant raw function
+cannot satisfy this provenance merely by matching one aggregate scalar.
+
+The unchecked equation-(5.42) weight is proved natural under the exact
+order-preserving marked isomorphisms allowed by Definition 5.7(2c), using the
+equation-(5.15) covariance and deriving target integrability from the source.
+The normalized paper-root carrier is connected explicitly to
+Definition-5.11 `F`, and the retained and each normalized-single canonical
+class average are identified with their corresponding actual marked orbit
+averages. A separate equivalence converts intrinsic root-line configurations
+to the literal root-label configuration using the supplied exact root-label
+set; root coordinates are not silently reused across different carriers.
+
+The module also states and analyzes the stronger orbit-collapse condition
+that every root-fixing permutation term equals one selected scalar. Exact
+factorial normalization proves that this condition collapses an orbit
+average, and a diagnostic adapter recovers C307's older class-average bridge
+from pointwise provenance plus that condition. This is not the final route:
+arbitrary root-fixing permutations need not preserve within-component order,
+and Remark 5.13 explicitly permits the Penrose function to vary across this
+orbit. The collapse condition is therefore neither equation (5.15) nor a
+paper hypothesis. A correct proof of (5.61) must retain and reindex the
+nonconstant component orbits.
+
+The production source has 775 lines and 40,185 bytes, SHA256
+`b08d6ff79bdb2117f7f86505baa7f4c94fcb8eb1242e6e7b5e4ff481c5c973dc`.
+Its API contains 24 authored declarations and ten explicitly audited
+constructor/projection declarations, for exactly 34 public registrations.
+The single-source checksum-manifest SHA256 is
+`0956513fe740a37a995cad6a9bc0933f23435c38cbadc67da38aafe5c9fbd3aa`.
+Independent strengthened-form semantic review, production strict compilation
+and all 34 public trust checks pass using only `propext`,
+`Classical.choice` and `Quot.sound`.
+
+C627 continues the finite-family exact-F assembly route. C628 separately
+prototypes terminal-summand primitive structure coherence in ignored scratch.
+The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains excluded. No
+push is authorized.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,148 jobs, checked 1,492
+umbrella modules and 3,091 internal edges, trust-scanned 1,493 Lean files,
+audited 10,730 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,883 blueprint
+declarations. The log has 646 lines and 57,327 bytes; SHA256:
+`5340c4ea9f061f1f514dc341bed9ba716f2a253ce2c25cb28e7ddce4cc17154d`.
+
 ## CYCLE 309: seven terminal summand carrier equivalences (2026-09-14)
 
 Base: verified C308 at

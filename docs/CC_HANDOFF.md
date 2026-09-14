@@ -14325,6 +14325,47 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 310: marked raw-term provenance handoff (2026-09-14)
+
+Start from verified C309 commit
+`92a16be0c84333cc3f88ca4893bc614bc783d0f8`; locked-paper SHA256 is
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Production adds `Definition514MarkedPenroseRawTermProvenance`.
+
+Use `Definition514MarkedPenroseRawTermProvenance` when connecting a
+Definition-5.11 raw function to the genuine marked equation-(5.42) term. It
+requires equality at every nonroot permutation and carries per-orbit
+integrability, the marked cumulant carrier, epsilon factor and literal root
+configuration. It proves the class average equals the actual marked orbit
+average. The retained and normalized-single canonical component endpoints,
+including explicit root-line-to-root-label configuration equivalences, are
+now available.
+
+Do not use `Definition514MarkedPenroseOrbitCollapsesToScalar` as a paper
+premise. It is a deliberately strong diagnostic condition saying every
+root-fixing permutation term equals one selected summand. Arbitrary such
+permutations need not be order preserving, so equation (5.15) cannot prove
+it and Remark 5.13 warns against it. The old C307 scalar-average bridge is
+recoverable only under this extra condition. The genuine next step for
+(5.61) is an orbit-retaining reindexing, not orbit collapse.
+
+The production file is 775 lines / 40,185 bytes / 34 exact public
+declarations, SHA256
+`b08d6ff79bdb2117f7f86505baa7f4c94fcb8eb1242e6e7b5e4ff481c5c973dc`;
+the one-source manifest SHA256 is
+`0956513fe740a37a995cad6a9bc0933f23435c38cbadc67da38aafe5c9fbd3aa`.
+Independent final review and production trust-zero audit pass. C627 owns the
+finite-family assembly route; C628 is ignored structure-coherence work.
+Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,148 jobs, checked 1,492
+umbrella modules and 3,091 internal edges, trust-scanned 1,493 Lean files,
+audited 10,730 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,883 blueprint
+declarations. The log has 646 lines and 57,327 bytes; SHA256:
+`5340c4ea9f061f1f514dc341bed9ba716f2a253ce2c25cb28e7ddce4cc17154d`.
+
 ## CYCLE 309: terminal summand carrier handoff (2026-09-14)
 
 Start from verified C308 commit
