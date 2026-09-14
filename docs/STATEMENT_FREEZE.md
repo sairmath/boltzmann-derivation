@@ -23221,6 +23221,61 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 320: Definition-7.3 full-real time carrier statement freeze (2026-09-14)
+
+Base: verified C319 at `f42a76b`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73LebesgueTimeCarrier.lean`, 1,292 lines,
+62,494 bytes, SHA256
+`bdd7c35bca9eb4955a3e6738b01c2f6772be067e7b41f5f5afbfc0273732193c`.
+
+The freeze records that equation (7.6) integrates time over the full real
+carrier `R^{|M|}`. It contains the exact real atom-time carrier, ordinary
+finite-product real Lebesgue volume, and its product with the exact star-edge
+phase volume. Separately, it retains the `NNReal` carrier as an implementation
+of the nonnegative orthant and strict domain `D`, with the explicit
+one-coordinate normalization theorem.
+
+The representation bridge is frozen rather than inferred: coordinatewise
+coercion and `Real.toNNReal` form measurable equivalences with the real
+nonnegative orthants, and exact finite-product and phase-time pushforward
+theorems identify the implementation measures with restrictions of the real
+measures. A measurable zero extension from the orthant to the full real
+carrier preserves the real integral, lower integral and integrability
+predicate exactly.
+
+The freeze also contains the implementation strict-domain time restriction
+and full-product restriction equality, supported-function
+indicator/restriction identities, both real Fubini orders under `Integrable`,
+both nonnegative Tonelli orders under measurability, and four source-distinct
+full-molecule input bridges together with their full-real zero-extension
+methods.
+
+The same supported input may still syntactically carry its redundant `1_D`
+when integrated against the strict measure; the freeze asserts only that the
+factor is pointwise one on the restricted domain. No unindicated core is
+silently substituted. No raw/magnitude or minus/plus representation is
+identified.
+
+Exactly 97 public declarations are frozen and registered, including generated
+constructors and projections. Strict trust-zero compilation is silent. The
+102-line, 8,173-byte exact public-audit source has SHA256
+`705a18cea6c2ec42151bb941b190ea09545c029949490bc625cc7f72ba3f0ba5`;
+its 237-line, 12,751-byte output has SHA256
+`ebdf96e03092698095e1d9ba075cfcfe8278886b30126f59e1dccf2e88f69431`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+semantic review of the final full-real bridge is PASS. Final staged
+verification passes all ten gates: 10,164 build jobs, 1,509 trust-scanned
+Lean files, 1,508 production modules with 3,112 internal edges, 11,271 public
+axiom checks and 13,424 blueprint declarations. The 647-line, 57,408-byte
+verification log has SHA256
+`92ec65d314048886a29be2de5c052fc398dd418f389198022a322e12121daa82`
+and ends with `All local verification checks passed.` This freeze contains no
+`Delta_n`, distribution product, `I_M`, equation (7.10), Proposition 7.5 or
+Theorem 1.
+
 ## CYCLE 319: source correction and terminal lockstep statement freeze (2026-09-14)
 
 Base: verified C318 at `e207513`. Locked-paper SHA256:

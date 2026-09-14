@@ -14325,6 +14325,67 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 320: Definition-7.3 full-real time carrier handoff (2026-09-14)
+
+Start from verified C319 commit `f42a76b`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Equation (7.6) uses full real time. Use `Definition73RealAtomTimes` and
+`definition73RealAtomTimeLebesgueVolume` for the literal `R^{|M|}` carrier
+and `dt_M`; use `Definition73RealAssociatedVariables` and
+`definition73RealAssociatedLebesgueVolume` for the exact full-real
+`dz_{E_*} dt_M` product. Do not call the older `NNReal` product the ambient
+measure in (7.6).
+
+The `NNReal` tuple is retained as the implementation representation of the
+nonnegative orthant and the strict domain `D`. The measurable equivalences
+`definition73AtomTimesOrthantMeasurableEquiv` and
+`definition73AssociatedVariablesOrthantMeasurableEquiv` expose the exact
+coordinate maps. Theorems `definition73AtomTimeLebesgueVolume_map_coe` and
+`definition73AssociatedLebesgueVolume_map_timeCoe` prove the exact measure
+pushforwards to restrictions of the real measures. The one-coordinate
+normalization remains frozen by
+`definition73NonnegativeLebesgueMeasure_map_coe` as real volume restricted
+to `Ici 0`.
+
+Use `definition73StrictAssociatedLebesgueVolume_eq_restrict` when moving
+between restriction of the implementation time factor and restriction of
+the implementation full product. The
+`Definition73SupportedOnStrictTimeDomain` methods then transport
+integrability and integrals and expose both Fubini orders. Do not erase the
+`Integrable` premise from real Fubini. The restricted-side integrand remains
+the same supported function and may still syntactically contain redundant
+`1_D`; it is harmless only because it is pointwise one on `D`.
+
+The four `definition73Full*LebesgueTimeBridge` theorems deliberately preserve
+the literal-minus/raw/proof-compatible/magnitude distinctions corrected in
+C319. Their `realTimeZeroExtension_*` methods transport measurable inputs,
+real integrals, lower integrals and integrability to the literal full-real
+carrier through an explicit zero extension. The source is 1,292 lines /
+62,494 bytes / 97 registered declarations, SHA256
+`bdd7c35bca9eb4955a3e6738b01c2f6772be067e7b41f5f5afbfc0273732193c`.
+Strict trust-zero compilation is silent. The 102-line, 8,173-byte exact audit
+source has SHA256
+`705a18cea6c2ec42151bb941b190ea09545c029949490bc625cc7f72ba3f0ba5`;
+its 237-line, 12,751-byte output has SHA256
+`ebdf96e03092698095e1d9ba075cfcfe8278886b30126f59e1dccf2e88f69431`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+semantic review of the final full-real bridge passes.
+
+Final staged verification passes all ten gates: 10,164 build jobs, 1,509
+trust-scanned Lean files, 1,508 production modules with 3,112 internal edges,
+11,271 public axiom checks and 13,424 blueprint declarations. The 647-line,
+57,408-byte verification log has SHA256
+`92ec65d314048886a29be2de5c052fc398dd418f389198022a322e12121daa82`
+and ends with `All local verification checks passed.`
+
+No associated distribution `Delta_n`, distribution product, `I_M`, equation
+(7.10), Proposition 7.5 or Theorem 1 is supplied. The next source-facing
+step is the conservative real-time local vector-Dirac/contact-kernel chain.
+It must not be called the full product of `Delta_n`: shared bond coordinates,
+branch-choice independence and global kernel composition remain separate
+obligations. Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 319: source-correct equation (7.8) and lockstep deletion handoff (2026-09-14)
 
 Start from verified C318 commit `e207513`; locked-paper SHA256 remains
