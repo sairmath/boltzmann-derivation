@@ -37122,6 +37122,57 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 336: atom linearization respecting the parent order (2026-09-14)
+
+Base: verified C335 at `2c0f5a9`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3(3), Remark 7.4(3), and proof parts 2--3 of Proposition 7.5,
+printed pages 64--66, were reread at the auxiliary total order extending the
+paper's strict child-before-parent relation.
+
+`Definition73AtomLinearization.lean` introduces an explicit schedule record
+whose principal datum is an equivalence `Fin M.atomCount ≃ M.Atom`. Its
+stored law says that every `Precedes child parent` inequality becomes the
+literal index inequality `child < parent`. The API supplies both inverse
+coordinate laws, uniqueness of the index of every actual atom, and direct
+specializations to `Parent`, `ParentVia`, shared input/output support, and
+the exact top-slot/bottom-port equality from C333.
+
+`ParentAcyclic` is proved sufficient for existence. The construction installs
+the strict transitive `Precedes` relation only locally, applies a proved
+Szpilrajn linear extension, and enumerates that finite linear order by an
+order isomorphism from `Fin M.atomCount`. It fixes one noncomputably chosen
+extension. No uniqueness, naturality, isomorphism invariance, or equality
+between schedules is asserted. `LinePathWellFormed` is used only when an
+actual shared edge must be decoded as `ParentVia`; it is not smuggled into
+the pure existence theorem.
+
+The production source has 247 lines / 10,351 bytes / SHA256
+`de186e4cf3a412c45e47d463036b340f95a1a0a0322bedbe9325b5a3154d9124`.
+All 22 public declarations, including the structure constructor and
+projections, are registered in source order in both registries. Strict
+production compilation is silent and the named module build succeeds. The
+27-line, 2,194-byte exact audit source has SHA256
+`5d92d47bbc65f1c7032699c4e7bb37f77caf8414301f6e903277700e09535041`;
+its 66-line, 3,153-byte output has SHA256
+`0637229556c0bf81fa960c595971f28df0f0c80e325567b7cdd156b320272d35`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. Independent
+order-orientation review is PASS after the noncanonical-choice caveat was
+made explicit.
+
+Final staged verification passes all ten gates: 10,180 build jobs, 1,525
+trust-scanned Lean files, 1,524 production modules with 3,132 internal edges,
+11,624 public axiom checks and 13,777 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,338-byte log has SHA256
+`9c2ca02dd2edc39fb0073a18bcdffcd8d547ff9917689d94b52bde72ba287d00`
+and ends with `All local verification checks passed.` This is an order
+carrier, not a chronological time sector: it supplies no event times, layer interval,
+tie-null theorem, state-dependent kernel bind, schedule-independence theorem,
+complete `Delta_n`, equation (7.15), `I_M`, Proposition 7.5 or Theorem 1.
+The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains preserved and
+unstaged. No push is authorized.
+
 ## CYCLE 335: exact shared-bond read-after-write (2026-09-14)
 
 Base: verified C334 at `8e64954`. The locked v3 paper remains SHA256
