@@ -37122,6 +37122,74 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 305: disjoint-union deletion and canonical class factorization (2026-09-14)
+
+Base: verified C304 at
+`1a18b0837c2ffc027efd1c4acaf07ddd4e2e1793`. The locked v3 paper remains
+SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 5.7 and Definition 5.14 together with equations (5.64)--(5.69)
+on printed pages 40--54 were independently reviewed for this promotion.
+
+`Definition57DisjointUnionExactCluster.lean` proves, on the genuine C594
+one-layer disjoint-union carrier, that seriality, deleted-cluster adjacency
+and the generated deleted-cluster relation stay within one summand. It builds
+the actual coproduct equivalence of exact deleted clusters, transports
+C-atoms and cluster line fibers, and proves the label and atom-on-line laws
+used by reconstruction selectors. The selectors are not asserted to form a
+complete reconstruction family.
+
+`Definition57DisjointUnionODeletion.lean` transports every literal witness of
+a left-summand O-deletion through the union: its site, removed edges, edge
+quotient, surviving carriers, line/link/end equivalences, layers and maximal
+ov-segment law. The right-summand construction is obtained through an
+explicit raw- and molecule-data summand-swap isomorphism. Recursive lifts then
+concatenate both source `AllODeletion` sequences and construct the genuine
+union `globalDeletion`. Production deliberately reuses the previously
+registered `AllODeletion.bounds_eq`; the scratch duplicate was removed, so
+this module contributes 84 rather than 85 new declarations. The remaining
+structural seam is the cluster-owned deleted-edge and ordered
+maximal-ov-segment alignment required by the full reconstruction family.
+
+`Definition514CanonicalEquation569Factorization.lean` instantiates C301's
+dependent class-fiber algebra on C304's actual retained and discarded
+Definition-5.11 classes. Independent review caught a semantically important
+draft error: the label interval `(s,s+n]` must start after all ambient roots,
+not after only the retained roots. The frozen implementation therefore uses
+`Q.card` for the canonical nonroot label pool and separately retains
+`|H_ell|` as C301's residual-root parameter. The ambient allocation term and
+C301 fiber term are each cancelled pointwise to the same component product;
+no carrier equality and no aggregate-to-termwise inference is used.
+
+Exact finiteness of `Definition511F` and its one-root specialization proves
+the two component norm series summable, so the final theorem removes those
+purely discrete hypotheses. Its conclusion is the abstract raw-term
+factorization pattern of (5.67)--(5.69), not the paper's completed equation:
+there is still no ambient marked-class inverse, Penrose raw-term
+identification, equation (5.61), or Proposition 5.16.
+
+The three production sources contain 5,504 lines and 251,975 bytes, with
+SHA256 values recorded in `STATEMENT_FREEZE.md`. Their exact new public APIs
+contain 83, 84 and 16 declarations, respectively, for 183 registrations in
+each public registry. The sorted three-source checksum-manifest SHA256 is
+`0bc3ae4a1d26f438b181283865c1817f651ed2f26560f1c402415e097c692d01`.
+The umbrella has 1,484 imports and the blueprint contains 12,337 names.
+Targeted strict compilation, the complete umbrella build, declaration checks
+and independent semantic review pass.
+
+C618 continues the independent marked-family quotient descent. C619
+continues the exact union deleted-edge/oriented-segment alignment. The
+pre-existing `docs/PARALLEL_WORK_SPLIT.md` edit remains excluded. No push is
+authorized.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,140 jobs, checked 1,484
+umbrella modules and 3,075 internal edges, trust-scanned 1,485 Lean files,
+audited 10,184 public declarations using only `propext`, `Classical.choice`
+and `Quot.sound`, and checked 12,337 blueprint declarations. Its 649-line,
+57,599-byte log has SHA256
+`b63069d98e70495433c9c269fa4c13dc28e6fdce1e4f0e20cd0fb0eecd63f29b`.
+
 ## CYCLE 304: canonical component-class forward bridge (2026-09-14)
 
 Base: verified C303 at

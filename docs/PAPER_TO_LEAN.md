@@ -19461,6 +19461,35 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 305: disjoint-union deletion and canonical factorization source map (2026-09-14)
+
+Locked source: Definition 5.7, Definition 5.14 and equations (5.64)--(5.69)
+on printed pages 40--54 of the v3 paper. The implementation base is verified
+C304 at `1a18b0837c2ffc027efd1c4acaf07ddd4e2e1793`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Deleted-cluster coproduct for a genuine disjoint union | `RawIncidence.disjointUnionDeletedClusterEquiv`, `definition57OneLayerDisjointUnionExactClusterEquiv`, `definition57OneLayerDisjointUnionExactClusterCAtomEquiv_inl`, `definition57OneLayerDisjointUnionExactClusterLineEquiv_inr` | Deleted-cluster paths cannot cross summands. Explicit quotient, C-atom and line-fiber equivalences preserve edge ownership, labels and atom-on-line incidence. This is not yet a reconstruction family. |
+| O-deletion and complete deletion through disjoint union | `ODeletion.disjointUnionInl`, `RawIncidenceIso.disjointUnionComm`, `AllODeletion.disjointUnionInlWithCMolecule`, `AllODeletion.disjointUnionToCMolecule`, `definition57OneLayerDisjointUnionGlobalDeletion` | Every one-step witness is transported on the literal union carrier; an explicit swap handles the right summand, and both deletion sequences are concatenated. Deleted-edge/oriented-segment reconstruction coherence remains separate. |
+| Paper label interval in (5.64)--(5.67) | `definition514Equation569CanonicalLabelsAtTotal_eq_Icc`, `definition514Equation569CanonicalRoot_union_nonroot` | The nonroot pool is exactly `(Q.card,Q.card+n]` and joins `[1,Q.card]` to form `[1,Q.card+n]`. It is intentionally distinct from the retained-root count used by the residual class. |
+| Actual C304/C301 pointwise coefficient bridge | `definition514CanonicalMarkedEquation569ActualAmbientAllocationTerm_eq_product`, `definition514CanonicalMarkedEquation569ActualClassFiberTerm_eq_product`, `definition514CanonicalMarkedEquation569ActualAmbientTerm_eq_canonicalFiberTerm` | The two implementation terms are independently reduced to one component product. No ambient and canonical allocation carriers are identified, and no termwise result is inferred from an aggregate equality. |
+| Finite abstract class-series factorization | `definition514CanonicalMarkedEquation569ActualClassAverageFactorization` | Exact finiteness of the retained eligible subtype and each single-root T quotient discharges the norm-series summability inputs. The result matches the abstract raw-term algebraic pattern of (5.67)--(5.69), not the paper's Penrose integral identity. |
+
+The production sources contain 5,504 lines, 251,975 bytes and 183 exact new
+public declarations. No declaration is mapped as completed equation (5.61),
+the full paper equation (5.69), Proposition 5.16 or Theorem 1. Missing arrows
+are marked-family quotient descent, inverse ambient-class assembly,
+deleted-edge/oriented-segment reconstruction coherence, and identification
+and factorization of the actual Penrose raw terms.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,140 jobs, checked 1,484
+umbrella modules and 3,075 internal edges, trust-scanned 1,485 Lean files,
+audited 10,184 public declarations using only `propext`, `Classical.choice`
+and `Quot.sound`, and checked 12,337 blueprint declarations. Its 649-line,
+57,599-byte log has SHA256
+`b63069d98e70495433c9c269fa4c13dc28e6fdce1e4f0e20cd0fb0eecd63f29b`.
+
 ## CYCLE 304: canonical component-class forward source map (2026-09-14)
 
 Locked source: Definition 5.14, Proposition 5.16 and equations (5.61),
