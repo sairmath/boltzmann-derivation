@@ -23221,6 +23221,114 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 300: exact Definition 5.14 labeled-support factorization (2026-09-14)
+
+Base: verified and synchronized C299 at
+`35e1d17d1ff34a1fbec008ca26fa65dc4ad6ed8e`. The locked paper remains
+`paper/2408.07818v3.pdf`, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+The complete printed pages 49--54 were reread and rendered for visual
+inspection. The source boundary is Definition 5.14, Remark 5.15, and the
+component decomposition used in equations (5.58)--(5.60).
+
+### Production result and exact scope
+
+Twenty-four modules, 5,998 lines and 295,790 bytes, now replace the active
+C575--C586 scratch closure with a production-only import DAG. The seven base
+modules establish the explicit normalized-label refinement of associated
+reduction, the actual residual/single component partition, restriction
+transport, trajectory-piece embeddings, projected trajectories and exact
+ambient carrier alignment. Four carrier modules glue lines, atoms, maximal
+segments and projected collision/overlap occurrences. Six reverse modules
+glue the structural laws, event carriers, order and both side-incidence
+relations into an ambient labeled associated reduction. Seven forward modules
+restrict an ambient reduction to every literal component and assemble all
+event data.
+
+The terminal theorem is
+`Boltzmann.HardSphere.definition514LabeledAssociatedSupport_iff_ambientAdmissible_and_componentSupports`.
+For every exact Definition-5.7 F representative, previous-label set, positive
+layer width, ambient and component normalized charts and ambient trajectory,
+it proves an iff between the coordinate-compatible ambient associated support
+and: (i) ambient admissibility on the exact shifted associated-reduction
+window, and (ii) the same coordinate-compatible associated support for every
+literal residual/single-root projected component. The ambient-admissibility
+conjunct is retained and essential. All carriers, times, labels, atom kinds,
+layers, parent order, collision/overlap pairs and both incidence sides are
+transported explicitly. No bare-support equivalence and no identification of
+non-equivalent implementation predicates is asserted.
+
+The production freeze contains exactly 182 explicit public declarations:
+50 in the seven base modules, 53 in the four carrier/occurrence modules,
+37 in the six reverse modules, and 42 in the seven forward modules. Every
+declaration is registered once in `blueprint/lean_decls` and
+`scripts/AxiomAudit.lean`. The deterministic umbrella now contains 1,413
+production imports. There are no Scratch imports in the new production
+closure, no normalized-name clones, and the obsolete exploratory incidence
+carrier was not promoted. The SHA256 of the sorted twenty-four source
+checksum lines is
+`9ffe558c3835b6065b6ce38ca89dadf92b8d1cd8b2ba60dae185c8ea960df992`;
+the terminal module SHA256 is
+`bc08b0c9f170756e8d2c2485b07273f3e2c153ef7c7f87828d46a0476ff93b4b`.
+
+### Verified analytic continuation outside this freeze
+
+Ignored C587--C592 continue the same exact route without changing production.
+C587 removes the semantic indicator-factorization premise by combining the
+new support iff with the proved actual projected-flow equality. C588 lifts
+this to the genuine unsigned flow sum. C589 proves pointwise signed associated
+transport factorization, including the exact product of overlap parities and
+the component/ambient duration equality. C590 transports that identity across
+the genuine measure-preserving nonroot component equivalence. C591 proves the
+missing representation bridge: reading a component from the ambient
+root/nonroot assembly equals that component's own root/nonroot assembly.
+C592 then uses individual component L1 hypotheses and finite-product Fubini to
+prove ambient integrability and the exact residual-integral times
+single-integral product.
+
+Their source SHA256 values are, respectively,
+`b8ad97349b6deb6448891989200f063e3b260134731f63b7997f9e8cff63e5f0`,
+`c87eecb172dc13be0d4e2ea7944c1b4b0c11175a706821f1de4f3c2ef4034d4b`,
+`42ee265839ea64a78422469bb5c1f8a5f01a895cf80335e7e8562824eebd8dbc`,
+`813585f35e9047e8b3cafaef25bfc4ac9b8cc3f9a5de63da06592b350b9476b3`,
+`b8a273cbf4db69072afbbfb30fd303bb6dbd596138f3e0860cfb4f1ea74897d2`
+and
+`73e9540ff53f90f9ffe38577c1a6d6b2df01be29b228ef44256e255a25ed5b93`.
+All twenty public declarations in these six prototypes compile with trust
+zero, warnings as errors and autoImplicit false and depend only on
+`propext`, `Classical.choice` and `Quot.sound`. They remain outside this
+production freeze pending promotion of their much larger analytic dependency
+closure.
+
+This continuation is not equation (5.59): it treats one fixed compatible
+family of genuine prescribed flows and the inherited outside-`Hprev` tensor,
+whereas (5.59) is an arbitrary-input equality of Penrose operator
+compositions. It is therefore not claimed as full (5.60), (5.58) or
+Proposition 5.16. The earliest remaining Section-5 seam is the carrier-exact
+Penrose/disconnected-union realization and its artificial-indicator/flow
+coherence; the epsilon-prefactor and labeled-class regrouping in (5.61) remain
+separate. No numbered paper proposition or Theorem 1 is closed by this cycle.
+
+### Verification and ownership
+
+A fresh default-resource build completed successfully with 10,069 jobs.
+The strict umbrella compilation passed with trust zero, warnings as errors
+and autoImplicit false. Independent pre-checks report 1,414 trust-scanned
+Lean files, 1,413 production modules and 2,951 internal import edges.
+The public audit passes for 9,407 declarations and uses only
+`Classical.choice`, `Quot.sound` and `propext`; the blueprint check
+passes for 11,560 declarations. English checks pass for nineteen
+documentation files and link checks for 379 files with eleven local links.
+The staged ten-gate run completed successfully and ended with
+`All local verification checks passed.` Full verification log SHA256:
+`e8a4e0f5495d14711b1491382b54f69230511b6b75b29919684993e157a629c7`.
+
+Claude's reserved Section-12 worktree and Fable's Proposition-7.2 counting
+assignment remain disjoint from this Section-5 work. No Claude/Fable file was
+modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
+preserved and unstaged. No push is authorized in this cycle.
+
+
 ## CYCLE 298: literal initial-input shear and actual admissible-history equivalence (2026-09-13)
 
 Base: verified C297 at 5f23c8a7739f064cfb2292cfc5ddd7b47076acc0.
