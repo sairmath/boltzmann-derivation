@@ -14,8 +14,10 @@ For a full molecule, Definition 7.3 integrates the same phase carrier because
   `star edge phases x atom times` through the existing full-molecule carrier
   equivalence.
 
-The four readings are the printed-minus and proof-compatible-plus formulas,
-both with raw `f^A` values and with separately named absolute-value factors.
+The four readings separate the literal printed-minus equation-(7.8) formula,
+which has pointwise absolute-value factors, from its signed raw auxiliary
+variant, and likewise separate the proof-compatible-plus raw and magnitude
+formulas.
 Fullness remains an explicit input to every paper-facing bundled function.
 The proofs use only fixed-time phase measurability of `f^A`, measurability of
 the exact initial-link factor, the genuine bottom-end/line/label reindexing,
@@ -49,8 +51,9 @@ abbrev Definition73AllEdgeAssociatedVariables (d : ℕ) (M : RawIncidence) :=
 
 /-! ## Four measurable phase-product cores -/
 
-/-- The printed-minus core with raw `f^A` values, before multiplication by
-the strict-domain indicator.  Fullness is retained to record its paper scope. -/
+/-- The printed-minus signed auxiliary core, before multiplication by the
+strict-domain indicator.  It is not the literal equation-(7.8) core because
+its `f^A` values are not inside pointwise absolute values. -/
 private def definition73AllEdgeLiteralMinusRawPhaseProduct
     {d : ℕ} {data : MoleculeData}
     {wellFormed : data.WellFormed} {epsilon : ℝ}
@@ -69,8 +72,9 @@ private def definition73AllEdgeLiteralMinusRawPhaseProduct
         (associatedInputQMLiteralEquation78Phase
           lowestLayerPositive tau zEdges endEdge)
 
-/-- The raw printed-minus core is measurable in the complete edge-phase
-configuration, with no joint time measurability assumption on `f^A`. -/
+/-- The signed printed-minus auxiliary core is measurable in the complete
+edge-phase configuration, with no joint time measurability assumption on
+`f^A`. -/
 private theorem measurable_definition73AllEdgeLiteralMinusRawPhaseProduct
     {d : ℕ} {data : MoleculeData}
     {wellFormed : data.WellFormed} {epsilon : ℝ}
@@ -131,8 +135,9 @@ private theorem measurable_definition73AllEdgeProofPlusRawPhaseProduct
     (measurable_associatedInputQMProofCompatiblePlusPhase
       lowestLayerPositive tau endEdge)
 
-/-- The printed-minus core with separately named absolute density values. -/
-private def definition73AllEdgeLiteralMinusMagnitudePhaseProduct
+/-- The literal equation-(7.8) core with its printed-minus spatial argument
+and pointwise absolute density values. -/
+private def definition73AllEdgeLiteralEquation78PhaseProduct
     {d : ℕ} {data : MoleculeData}
     {wellFormed : data.WellFormed} {epsilon : ℝ}
     (_hfull : data.IsFull)
@@ -150,8 +155,8 @@ private def definition73AllEdgeLiteralMinusMagnitudePhaseProduct
         (associatedInputQMLiteralEquation78Phase
           lowestLayerPositive tau zEdges endEdge)|
 
-/-- The printed-minus magnitude core is measurable in all edge phases. -/
-private theorem measurable_definition73AllEdgeLiteralMinusMagnitudePhaseProduct
+/-- The literal equation-(7.8) core is measurable in all edge phases. -/
+private theorem measurable_definition73AllEdgeLiteralEquation78PhaseProduct
     {d : ℕ} {data : MoleculeData}
     {wellFormed : data.WellFormed} {epsilon : ℝ}
     (hfull : data.IsFull)
@@ -160,7 +165,7 @@ private theorem measurable_definition73AllEdgeLiteralMinusMagnitudePhaseProduct
     (tau : PositiveLayerWidth) (fA : ApproximateOneParticleDensity d)
     (initialLinks :
       AdmissibleInitialLinkFactor (d := d) wellFormed labels epsilon) :
-    Measurable (definition73AllEdgeLiteralMinusMagnitudePhaseProduct hfull
+    Measurable (definition73AllEdgeLiteralEquation78PhaseProduct hfull
       lowestLayerPositive labels tau fA initialLinks) := by
   apply (initialLinks.measurable_value.comp
     (measurable_definition73NormalizedBottomEndConfiguration
@@ -227,7 +232,7 @@ def definition73AllEdgeLiteralMinusRawInput
       AdmissibleInitialLinkFactor (d := d) wellFormed labels epsilon) :
     Definition73AllEdgeAssociatedVariables d data.incidence → ℝ :=
   fun input ↦
-    associatedInputQMLiteralEquation78 hfull lowestLayerPositive labels tau fA
+    associatedInputQMLiteralMinusRaw hfull lowestLayerPositive labels tau fA
       initialLinks input.1 input.2
 
 /-- The literal-minus raw bundled input is Borel measurable on the exact
@@ -244,7 +249,7 @@ theorem measurable_definition73AllEdgeLiteralMinusRawInput
     Measurable (definition73AllEdgeLiteralMinusRawInput hfull
       lowestLayerPositive labels tau fA initialLinks) := by
   unfold definition73AllEdgeLiteralMinusRawInput
-    associatedInputQMLiteralEquation78
+    associatedInputQMLiteralMinusRaw
   apply Measurable.ite
   · exact (measurableSet_definition73AssociatedTimeDomain data.layers tau).preimage
       measurable_snd
@@ -289,8 +294,8 @@ theorem measurable_definition73AllEdgeProofPlusRawInput
       lowestLayerPositive labels tau fA initialLinks).comp measurable_fst
   · exact measurable_const
 
-/-- The literal-minus magnitude input bundled on the direct product carrier. -/
-def definition73AllEdgeLiteralMinusMagnitudeInput
+/-- The literal equation-(7.8) input bundled on the direct product carrier. -/
+def definition73AllEdgeLiteralEquation78Input
     {d : ℕ} {data : MoleculeData}
     {wellFormed : data.WellFormed} {epsilon : ℝ}
     (hfull : data.IsFull)
@@ -301,11 +306,11 @@ def definition73AllEdgeLiteralMinusMagnitudeInput
       AdmissibleInitialLinkFactor (d := d) wellFormed labels epsilon) :
     Definition73AllEdgeAssociatedVariables d data.incidence → ℝ :=
   fun input ↦
-    associatedInputQMLiteralEquation78Magnitude hfull lowestLayerPositive labels
+    associatedInputQMLiteralEquation78 hfull lowestLayerPositive labels
       tau fA initialLinks input.1 input.2
 
-/-- The literal-minus magnitude bundled input is Borel measurable. -/
-theorem measurable_definition73AllEdgeLiteralMinusMagnitudeInput
+/-- The literal equation-(7.8) bundled input is Borel measurable. -/
+theorem measurable_definition73AllEdgeLiteralEquation78Input
     {d : ℕ} {data : MoleculeData}
     {wellFormed : data.WellFormed} {epsilon : ℝ}
     (hfull : data.IsFull)
@@ -314,15 +319,15 @@ theorem measurable_definition73AllEdgeLiteralMinusMagnitudeInput
     (tau : PositiveLayerWidth) (fA : ApproximateOneParticleDensity d)
     (initialLinks :
       AdmissibleInitialLinkFactor (d := d) wellFormed labels epsilon) :
-    Measurable (definition73AllEdgeLiteralMinusMagnitudeInput hfull
+    Measurable (definition73AllEdgeLiteralEquation78Input hfull
       lowestLayerPositive labels tau fA initialLinks) := by
-  unfold definition73AllEdgeLiteralMinusMagnitudeInput
-    associatedInputQMLiteralEquation78Magnitude
+  unfold definition73AllEdgeLiteralEquation78Input
+    associatedInputQMLiteralEquation78
   apply Measurable.ite
   · exact (measurableSet_definition73AssociatedTimeDomain data.layers tau).preimage
       measurable_snd
   · exact
-      (measurable_definition73AllEdgeLiteralMinusMagnitudePhaseProduct hfull
+      (measurable_definition73AllEdgeLiteralEquation78PhaseProduct hfull
         lowestLayerPositive labels tau fA initialLinks).comp measurable_fst
   · exact measurable_const
 
@@ -539,8 +544,8 @@ theorem measurable_definition73FullProofPlusRawInput
     hfull (measurable_definition73AllEdgeProofPlusRawInput hfull
       lowestLayerPositive labels tau fA initialLinks)
 
-/-- Pull the literal-minus magnitude input back to the actual variables. -/
-def definition73FullLiteralMinusMagnitudeInput
+/-- Pull the literal equation-(7.8) input back to the actual variables. -/
+def definition73FullLiteralEquation78Input
     {d : ℕ} {data : MoleculeData}
     {wellFormed : data.WellFormed} {epsilon : ℝ}
     (hfull : data.IsFull)
@@ -551,13 +556,13 @@ def definition73FullLiteralMinusMagnitudeInput
       AdmissibleInitialLinkFactor (d := d) wellFormed labels epsilon) :
     Definition73AssociatedVariables d data.incidence → ℝ :=
   fun input ↦
-    definition73AllEdgeLiteralMinusMagnitudeInput hfull lowestLayerPositive
+    definition73AllEdgeLiteralEquation78Input hfull lowestLayerPositive
       labels tau fA initialLinks
       (definition73FullAssociatedVariablesAllEdgeMeasurableEquiv hfull
         input)
 
-/-- The literal-minus magnitude input is measurable on `E_* x M`. -/
-theorem measurable_definition73FullLiteralMinusMagnitudeInput
+/-- The literal equation-(7.8) input is measurable on `E_* x M`. -/
+theorem measurable_definition73FullLiteralEquation78Input
     {d : ℕ} {data : MoleculeData}
     {wellFormed : data.WellFormed} {epsilon : ℝ}
     (hfull : data.IsFull)
@@ -566,10 +571,10 @@ theorem measurable_definition73FullLiteralMinusMagnitudeInput
     (tau : PositiveLayerWidth) (fA : ApproximateOneParticleDensity d)
     (initialLinks :
       AdmissibleInitialLinkFactor (d := d) wellFormed labels epsilon) :
-    Measurable (definition73FullLiteralMinusMagnitudeInput hfull
+    Measurable (definition73FullLiteralEquation78Input hfull
       lowestLayerPositive labels tau fA initialLinks) :=
   measurable_comp_definition73FullAssociatedVariablesAllEdgeMeasurableEquiv
-    hfull (measurable_definition73AllEdgeLiteralMinusMagnitudeInput hfull
+    hfull (measurable_definition73AllEdgeLiteralEquation78Input hfull
       lowestLayerPositive labels tau fA initialLinks)
 
 /-- Pull the proof-compatible-plus magnitude input back to the actual

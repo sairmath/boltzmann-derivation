@@ -17,11 +17,12 @@ definition retains the plus sign required by (3.13) and Remark 7.4.  There is
 no unconditional theorem equating them.  Their only comparison assumes an
 explicit pointwise shift/reflection compatibility condition on `f^A`.
 
-Equation (7.8) itself contains raw `f^A` values, not pointwise absolute
-values.  Accordingly the two paper-facing definitions below retain raw
-values.  Separately named `Magnitude` versions encode the expression arising
-from `|Q|`; they coincide with the raw versions only under an explicit
-nonnegativity certificate for `f^A`.
+Equation (7.8) itself contains pointwise absolute values `|f^A|`, consistently
+with the proof's identification `Q_M = |Q| * 1_D`.  Accordingly the literal
+equation-(7.8) definition below is the magnitude version.  Separately named
+`Raw` variants retain signed `f^A` values for algebraic comparison; they
+coincide with the paper-facing versions only under an explicit nonnegativity
+certificate for `f^A`.
 
 Proposition 7.5 states (7.8) only for a full molecule.  Both paper-facing
 wrappers therefore carry an explicit fullness proof, even though the finite
@@ -271,10 +272,9 @@ theorem associatedInputQMProofCompatiblePlusPhase_bottomEndOf_eq_shiftedPhase
 
 /-! ## Raw and magnitude readings of `Q_M` -/
 
-/-- Literal v3 equation (7.8), in the full-molecule scope of Proposition 7.5.
-The strict indicator is (7.5), the link factor uses the exact equation-(3.9)
-semantics, and each raw `f^A` factor retains the printed minus sign. -/
-def associatedInputQMLiteralEquation78
+/-- Signed auxiliary variant of the printed-minus expression.  It retains raw
+`f^A` values instead of the pointwise absolute values printed in (7.8). -/
+def associatedInputQMLiteralMinusRaw
     {d : ℕ} {data : MoleculeData}
     {wellFormed : data.WellFormed} {epsilon : ℝ}
     (_hfull : data.IsFull)
@@ -322,9 +322,11 @@ def associatedInputQMProofCompatiblePlus
   else
     0
 
-/-- Separately named magnitude reading of the literal-minus formula.  This is
-not equation (7.8) without a nonnegativity hypothesis on `f^A`. -/
-def associatedInputQMLiteralEquation78Magnitude
+/-- Literal v3 equation (7.8), in the full-molecule scope of Proposition 7.5.
+The strict indicator is (7.5), the link factor uses the exact equation-(3.9)
+semantics, the spatial argument retains the printed minus sign, and every
+`f^A` factor has the pointwise absolute value printed in the source. -/
+def associatedInputQMLiteralEquation78
     {d : ℕ} {data : MoleculeData}
     {wellFormed : data.WellFormed} {epsilon : ℝ}
     (_hfull : data.IsFull)
@@ -373,6 +375,50 @@ def associatedInputQMProofCompatiblePlusMagnitude
     0
 
 @[simp]
+theorem associatedInputQMLiteralMinusRaw_of_mem
+    {d : ℕ} {data : MoleculeData}
+    {wellFormed : data.WellFormed} {epsilon : ℝ}
+    (hfull : data.IsFull)
+    (lowestLayerPositive : 1 ≤ data.layers.bounds.ellLo)
+    (labels : NormalizedLineLabeling data.incidence)
+    (tau : PositiveLayerWidth) (fA : ApproximateOneParticleDensity d)
+    (initialLinks :
+      AdmissibleInitialLinkFactor (d := d) wellFormed labels epsilon)
+    (zEdges : Definition73AllEdgePhaseConfiguration d data.incidence)
+    {times : Definition73AtomTimes data.incidence}
+    (htimes : times ∈ definition73AssociatedTimeDomain data.layers tau) :
+    associatedInputQMLiteralMinusRaw hfull lowestLayerPositive labels tau fA
+        initialLinks zEdges times =
+      initialLinks.value
+          (definition73NormalizedBottomEndConfiguration
+            wellFormed.lineEndWellFormed labels zEdges) *
+        ∏ endEdge : data.incidence.BottomEnd,
+          fA (definition73BottomEndStartTime
+                lowestLayerPositive tau endEdge)
+            (associatedInputQMLiteralEquation78Phase
+              lowestLayerPositive tau zEdges endEdge) := by
+  simp [associatedInputQMLiteralMinusRaw, htimes]
+
+@[simp]
+theorem associatedInputQMLiteralMinusRaw_of_not_mem
+    {d : ℕ} {data : MoleculeData}
+    {wellFormed : data.WellFormed} {epsilon : ℝ}
+    (hfull : data.IsFull)
+    (lowestLayerPositive : 1 ≤ data.layers.bounds.ellLo)
+    (labels : NormalizedLineLabeling data.incidence)
+    (tau : PositiveLayerWidth) (fA : ApproximateOneParticleDensity d)
+    (initialLinks :
+      AdmissibleInitialLinkFactor (d := d) wellFormed labels epsilon)
+    (zEdges : Definition73AllEdgePhaseConfiguration d data.incidence)
+    {times : Definition73AtomTimes data.incidence}
+    (htimes : times ∉ definition73AssociatedTimeDomain data.layers tau) :
+    associatedInputQMLiteralMinusRaw hfull lowestLayerPositive labels tau fA
+        initialLinks zEdges times = 0 := by
+  simp [associatedInputQMLiteralMinusRaw, htimes]
+
+/-- On the strict time domain, the literal equation-(7.8) input exposes its
+printed-minus phases and pointwise absolute density factors. -/
+@[simp]
 theorem associatedInputQMLiteralEquation78_of_mem
     {d : ℕ} {data : MoleculeData}
     {wellFormed : data.WellFormed} {epsilon : ℝ}
@@ -391,12 +437,14 @@ theorem associatedInputQMLiteralEquation78_of_mem
           (definition73NormalizedBottomEndConfiguration
             wellFormed.lineEndWellFormed labels zEdges) *
         ∏ endEdge : data.incidence.BottomEnd,
-          fA (definition73BottomEndStartTime
+          |fA (definition73BottomEndStartTime
                 lowestLayerPositive tau endEdge)
             (associatedInputQMLiteralEquation78Phase
-              lowestLayerPositive tau zEdges endEdge) := by
+              lowestLayerPositive tau zEdges endEdge)| := by
   simp [associatedInputQMLiteralEquation78, htimes]
 
+/-- Outside the strict time domain, the literal equation-(7.8) input
+vanishes. -/
 @[simp]
 theorem associatedInputQMLiteralEquation78_of_not_mem
     {d : ℕ} {data : MoleculeData}
@@ -609,9 +657,9 @@ structure Definition73ApproximateDensityNonnegative
     {d : ℕ} (fA : ApproximateOneParticleDensity d) : Prop where
   nonnegative : ∀ time phase, 0 ≤ fA time phase
 
-/-- With pointwise nonnegativity supplied explicitly, the raw literal (7.8)
-formula agrees with its separately named magnitude version. -/
-theorem associatedInputQMLiteralEquation78_eq_magnitude_of_nonnegative
+/-- With pointwise nonnegativity supplied explicitly, the signed auxiliary
+variant agrees with the literal equation-(7.8) input. -/
+theorem associatedInputQMLiteralMinusRaw_eq_literalEquation78_of_nonnegative
     {d : ℕ} {data : MoleculeData}
     {wellFormed : data.WellFormed} {epsilon : ℝ}
     (hfull : data.IsFull)
@@ -623,21 +671,21 @@ theorem associatedInputQMLiteralEquation78_eq_magnitude_of_nonnegative
     (zEdges : Definition73AllEdgePhaseConfiguration d data.incidence)
     (times : Definition73AtomTimes data.incidence)
     (densityNonnegative : Definition73ApproximateDensityNonnegative fA) :
-    associatedInputQMLiteralEquation78 hfull lowestLayerPositive labels tau fA
+    associatedInputQMLiteralMinusRaw hfull lowestLayerPositive labels tau fA
         initialLinks zEdges times =
-      associatedInputQMLiteralEquation78Magnitude hfull lowestLayerPositive
+      associatedInputQMLiteralEquation78 hfull lowestLayerPositive
         labels tau fA initialLinks zEdges times := by
   classical
   by_cases htimes :
       times ∈ definition73AssociatedTimeDomain data.layers tau
-  · simp only [associatedInputQMLiteralEquation78,
-      associatedInputQMLiteralEquation78Magnitude, if_pos htimes]
+  · simp only [associatedInputQMLiteralMinusRaw,
+      associatedInputQMLiteralEquation78, if_pos htimes]
     congr 1
     apply Fintype.prod_congr
     intro endEdge
     rw [abs_of_nonneg (densityNonnegative.nonnegative _ _)]
-  · simp [associatedInputQMLiteralEquation78,
-      associatedInputQMLiteralEquation78Magnitude, htimes]
+  · simp [associatedInputQMLiteralMinusRaw,
+      associatedInputQMLiteralEquation78, htimes]
 
 /-- The same nonnegativity certificate identifies the raw plus formula with
 its plus-magnitude counterpart. -/
@@ -717,7 +765,7 @@ theorem Definition73Equation78ShiftReflectionCompatible.magnitude
 
 /-- Only raw pointwise shift/reflection compatibility equates the two raw
 `Q_M` readings. -/
-theorem associatedInputQMLiteralEquation78_eq_proofCompatiblePlus_of_compatible
+theorem associatedInputQMLiteralMinusRaw_eq_proofCompatiblePlus_of_compatible
     {d : ℕ} {data : MoleculeData}
     {wellFormed : data.WellFormed} {epsilon : ℝ}
     (hfull : data.IsFull)
@@ -730,26 +778,26 @@ theorem associatedInputQMLiteralEquation78_eq_proofCompatiblePlus_of_compatible
     (times : Definition73AtomTimes data.incidence)
     (compatible : Definition73Equation78ShiftReflectionCompatible
       lowestLayerPositive tau fA zEdges) :
-    associatedInputQMLiteralEquation78 hfull lowestLayerPositive labels tau fA
+    associatedInputQMLiteralMinusRaw hfull lowestLayerPositive labels tau fA
         initialLinks zEdges times =
       associatedInputQMProofCompatiblePlus hfull lowestLayerPositive labels tau
         fA initialLinks zEdges times := by
   classical
   by_cases htimes :
       times ∈ definition73AssociatedTimeDomain data.layers tau
-  · rw [associatedInputQMLiteralEquation78_of_mem
+  · rw [associatedInputQMLiteralMinusRaw_of_mem
         hfull _ _ _ _ _ _ htimes,
       associatedInputQMProofCompatiblePlus_of_mem
         hfull _ _ _ _ _ _ htimes]
     congr 1
     apply Fintype.prod_congr
     exact compatible
-  · simp [associatedInputQMLiteralEquation78,
+  · simp [associatedInputQMLiteralMinusRaw,
       associatedInputQMProofCompatiblePlus, htimes]
 
 /-- The magnitude readings are equated only by their separately named
 absolute-value compatibility condition. -/
-theorem associatedInputQMLiteralEquation78Magnitude_eq_proofCompatiblePlusMagnitude_of_compatible
+theorem associatedInputQMLiteralEquation78_eq_proofCompatiblePlusMagnitude_of_compatible
     {d : ℕ} {data : MoleculeData}
     {wellFormed : data.WellFormed} {epsilon : ℝ}
     (hfull : data.IsFull)
@@ -762,19 +810,19 @@ theorem associatedInputQMLiteralEquation78Magnitude_eq_proofCompatiblePlusMagnit
     (times : Definition73AtomTimes data.incidence)
     (compatible : Definition73Equation78MagnitudeShiftReflectionCompatible
       lowestLayerPositive tau fA zEdges) :
-    associatedInputQMLiteralEquation78Magnitude hfull lowestLayerPositive
+    associatedInputQMLiteralEquation78 hfull lowestLayerPositive
         labels tau fA initialLinks zEdges times =
       associatedInputQMProofCompatiblePlusMagnitude hfull lowestLayerPositive
         labels tau fA initialLinks zEdges times := by
   classical
   by_cases htimes :
       times ∈ definition73AssociatedTimeDomain data.layers tau
-  · simp only [associatedInputQMLiteralEquation78Magnitude,
+  · simp only [associatedInputQMLiteralEquation78,
       associatedInputQMProofCompatiblePlusMagnitude, if_pos htimes]
     congr 1
     apply Fintype.prod_congr
     exact compatible
-  · simp [associatedInputQMLiteralEquation78Magnitude,
+  · simp [associatedInputQMLiteralEquation78,
       associatedInputQMProofCompatiblePlusMagnitude, htimes]
 
 end

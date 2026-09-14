@@ -23221,6 +23221,61 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 319: source correction and terminal lockstep statement freeze (2026-09-14)
+
+Base: verified C318 at `e207513`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+The corrected Definition-7.3 public surface freezes
+`associatedInputQMLiteralEquation78` as the literal printed-minus input with
+the pointwise absolute values `|f^A|` printed in (7.8). The signed auxiliary
+is `associatedInputQMLiteralMinusRaw`; its equality with the literal formula
+requires pointwise nonnegativity. The corresponding all-edge and actual
+`E_*` wrappers are named `definition73AllEdgeLiteralEquation78Input` and
+`definition73FullLiteralEquation78Input`. Exact strict-domain membership and
+nonmembership evaluation theorems are included. No raw/magnitude or
+minus/plus identification is frozen unconditionally.
+
+The current Definition-7.3 sources are:
+
+- `Boltzmann/Molecule/Definition73InputSignIsolation.lean`: 830 lines,
+  39,715 bytes, SHA256
+  `363929a6b375e3443369d3a71672cbd47b4ed9e9df48e163bbfc575bdd0143fd`;
+- `Boltzmann/Molecule/Definition73InputMeasurability.lean`: 616 lines,
+  29,686 bytes, SHA256
+  `fad2a57133b2557e8dd52c41abab684a206cc62dce506d015bc1c19c10f49045`.
+
+The new
+`Boltzmann/HardSphere/Definition57TerminalSourceDeletionLockstepCoherence.lean`
+is frozen at 717 lines, 34,491 bytes and SHA256
+`2155e78403d6327fa28e857940c32e159051cf0d50d41b72dd707cc022c2dc59`.
+Its single public `AllODeletion.DisjointUnionToCMoleculeLockstep` bundle owns
+the exact combined deletion result, canonical-terminal target isomorphism and
+four pointwise source edge/line laws. Exact left/right source-cluster images
+and selected-cluster coherence structures are frozen over that same result.
+The fixed-right recursive helper is private.
+
+`DisjointUnionToCMoleculeLockstep.legacyTargetIso` is frozen only as an
+ambient isomorphism between the lockstep and legacy terminal molecules through
+their common canonical terminal union. This freeze contains no equality of
+dependent results or deletion sequences, no deletion-map naturality across
+the bridge and no inhabitant of the two legacy coherence structures.
+
+The lockstep module has exactly 26 registered public declarations including
+constructors and projections. Its strict trust-zero compile and exact audit
+pass with only `propext`, `Classical.choice` and `Quot.sound`; independent
+semantic review is PASS. C640 is explicitly excluded from production because
+its fixed-time Dirac measure is not `dt_M` and its specialized totalized
+phase integrals establish no integrability. No statement freezes equation
+(5.14), `Delta_n`, `I_M`, Proposition 5.16, Proposition 7.5 or Theorem 1.
+
+Final staged verification passes all ten gates: 10,163 build jobs, 1,508
+trust-scanned Lean files, 1,507 production modules with 3,111 internal edges,
+11,174 public axiom checks and 13,327 blueprint declarations. The 646-line,
+57,334-byte verification log has SHA256
+`143b487487d677ebc8a38cf7b9265df5e143b363fc3f3f78b7b6315a3ec08157`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 318: constructed ambient-orbit endpoint statement freeze (2026-09-14)
 
 Base: verified C317 at `e5a2d60`. Locked-paper SHA256:
@@ -23260,9 +23315,10 @@ Frozen sources:
 - `Boltzmann/HardSphere/Definition514AmbientAllocationPermutationEquiv.lean`,
   1,449 lines, 69,651 bytes, SHA256
   `99eba2587368fbd8d89ce73c2e7d3a9fcfafaf27e4786f86fd394d94d53dccc8`;
-- `Boltzmann/Molecule/Definition73InputMeasurability.lean`, 611 lines,
-  29,572 bytes, SHA256
-  `09c8b1cc664c78cccd3ba3d88048f8ff65a4be32cf880df059fda1030d0c959b`.
+- `Boltzmann/Molecule/Definition73InputMeasurability.lean`, now 616 lines,
+  29,686 bytes, SHA256
+  `fad2a57133b2557e8dd52c41abab684a206cc62dce506d015bc1c19c10f49045`
+  after C319's source-accurate naming correction.
 
 The first source freezes a constructive equivalence between the ambient
 root-fixing permutation carrier and the dependent carrier of a literal
@@ -23293,20 +23349,22 @@ Proposition 5.16, Proposition 7.5 or Theorem 1.
 Base: verified C315 at `64c70d0`. Locked-paper SHA256:
 `61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
 
-The frozen source is
-`Boltzmann/Molecule/Definition73InputSignIsolation.lean`, 782 lines and
-37,412 bytes, SHA256
-`403e2ff93fa1673c4e8d029ec2fcca53272cd6af0ac1b68a15598e51fce48d7f`.
-Its 43 registered declarations preserve the exact bottom-end carrier,
+The original C316 freeze is superseded by the C319 source correction. The
+current source is
+`Boltzmann/Molecule/Definition73InputSignIsolation.lean`, 830 lines and
+39,715 bytes, SHA256
+`363929a6b375e3443369d3a71672cbd47b4ed9e9df48e163bbfc575bdd0143fd`.
+Its 45 registered declarations preserve the exact bottom-end carrier,
 including empty ends, and transport it through actual carrier equivalences.
 
-Four input functions are frozen distinctly. The two raw functions use the
-literal-minus and proof-compatible-plus spatial phases, respectively. The two
-`Magnitude` functions insert pointwise absolute values and are not presented
-as equation (7.8) without an explicit nonnegativity certificate. The raw sign
-bridge requires raw pointwise shift/reflection compatibility; the magnitude
-bridge has its own weaker absolute-value predicate. No unconditional sign
-bridge is frozen.
+Four input functions are frozen distinctly. The literal equation-(7.8)
+function uses the printed-minus phase and the printed pointwise absolute
+values `|f^A|`. The signed printed-minus auxiliary uses raw values. The two
+proof-compatible-plus functions retain raw and absolute values respectively.
+The raw sign bridge requires raw pointwise shift/reflection compatibility;
+the magnitude bridge has its own weaker absolute-value predicate. No
+unconditional sign bridge is frozen, and raw-to-literal equality requires
+pointwise nonnegativity.
 
 The plus-side comparison with equation (3.13) requires
 `Definition73ProofCompatiblePlusCertificate`, whose field states exactly
@@ -23315,13 +23373,9 @@ the positive-epsilon premise needed to remove the absolute value from the
 admissible initial-link factor. Fullness is explicit even where finite
 evaluation does not consume its proof.
 
-Strict production compilation and the exact all-public audit pass at trust
-zero with warnings as errors and autoImplicit false. Every declaration uses
-only `propext`, `Classical.choice` and `Quot.sound`. All ten shared gates pass
-with 10,159 build jobs, 1,503 modules, 1,504 trust files, 3,107 import edges,
-11,115 audited declarations and 13,268 blueprint declarations. The final
-verification log has SHA256
-`08a821de8bf5c85b606ea3c1e4fc1a8262a5c43b8ce9a72d3288f8fecb2351be`.
+The C319 trust-zero audit and project-gate receipt is authoritative for this
+corrected freeze; the earlier C316 receipt applies only to the superseded
+names.
 No statement about
 `Delta_n`, `I_M`, `dt_M`, (7.7), (7.10)--(7.15), Proposition 7.5 or Theorem 1
 is frozen here. No push is authorized.
