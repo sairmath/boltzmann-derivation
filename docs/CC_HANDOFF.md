@@ -14325,6 +14325,23 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 350: full scheduled-state support handoff (2026-09-14)
+
+Start from verified C349 commit `df25412`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition75WindowedScheduledFixedStatePrefixKernel_apply_compl_prefixSet`
+for every prefix and
+`definition75WindowedScheduledFixedStateKernel_apply_compl_fixedStateSet` for
+the full schedule. The full set's `iff_forall_atom` theorem is the exact
+representation bridge from schedule indices to actual atoms.
+
+Support-set mass equals the kernel's `univ` mass, not one. The proof needs no
+initial-state support because each atom is updated once, but it still uses a
+single fixed `tMin` and unchanged molecule carrier. The next substantive seam
+is a jointly measurable state-dependent lower-window kernel; only after that
+can a chronological/dynamic schedule be built honestly.
+
 ## CYCLE 349: windowed-prefix state-invariant handoff (2026-09-14)
 
 Start from verified C348 commit `bc72aa1`; locked-paper SHA256 remains

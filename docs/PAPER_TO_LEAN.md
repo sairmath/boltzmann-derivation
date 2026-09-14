@@ -19461,6 +19461,25 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 350: Proposition-7.5 scheduled-support source map (2026-09-14)
+
+Locked source: Definition 7.3 and equations (7.13)--(7.15) in Proposition
+7.5, printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| One-step support | the three `definition75WindowedScheduledFixedStateAtomKernel_apply_compl_*` theorems | Current-coordinate, old-prefix and exact successor complement-zero laws; old coordinates are proved pointwise before combination. |
+| Prefix support | `definition75WindowedScheduledFixedStatePrefixKernel_apply_compl_prefixSet` and `...apply_prefixSet_eq_univ` | `Fin.induction` propagates concentration through every prefix, including zero/empty. |
+| Full state locus | `definition75WindowedScheduledFixedStateSet`, its two membership iff laws, measurability and maximal-prefix equality | Exact equivalence between schedule-index and every-actual-atom closed-window conditions. |
+| Full kernel support | the two terminal `definition75WindowedScheduledFixedStateKernel_apply_*fixedStateSet*` theorems | Complement mass is zero and support mass equals total fiber mass, not necessarily one. |
+
+The production source has 424 lines / 20,564 bytes / 12 registered public
+declarations, SHA256
+`76ee64de4d548df9503b84674de491df36b510cd0ce4b61751db282170e48fd9`.
+This remains a fixed-lower-endpoint support theorem, not the dynamic deletion
+recursion, physical event identity, Proposition 7.5 or Theorem 1.
+
 ## CYCLE 349: Proposition-7.5 prefix-invariant source map (2026-09-14)
 
 Locked source: Definition 7.3 and equations (7.13)--(7.15) in Proposition
