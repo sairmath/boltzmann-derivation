@@ -23221,6 +23221,45 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 339: all-schedule time-partition statement freeze (2026-09-14)
+
+Base: verified C338 at `0cc6f51`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition75AllScheduleTimePartition.lean`, 582 lines,
+25,279 bytes, SHA256
+`f875f59fb1a17076a76a28f3f1fd6446d1b569dabc8acead611f11c711f46403`.
+
+The freeze contains the finite carrier of all precedence-respecting
+linearizations, an explicit representation equivalence, and the unique
+schedule induced by each injective parent-ordered real time tuple. The exact
+no-tie sector union and pairwise disjointness are frozen for arbitrary
+`tMin`.
+
+The explicit two-coordinate measurable equivalence, Fubini diagonal-null
+proof, finite tie union and almost-everywhere injectivity are frozen on the
+literal real `dt_M` carrier. The exact no-tie intersection and ambient
+Lebesgue AE partition of real (7.5) are frozen with the positive-lowest-layer
+premise. No pointwise full-domain equality or singular-kernel transport is
+present.
+
+Exactly 34 public declarations are frozen and registered once in source
+order; the private decidability instance is excluded. Strict trust-zero
+compilation and named build pass. The exact public audit has 96 lines /
+4,665 bytes, SHA256
+`c89f45838c23e5dc9cd1b10154ea98c5cd10e39b227a2d06df1b05cbb15883e7`,
+and uses only `propext`, `Classical.choice` and `Quot.sound`.
+Independent semantic review is CLOSED PASS. Final staged ten-gate
+verification passes with 10,183 build jobs, 1,528 trust-scanned files, 1,527
+production modules, 3,137 import edges, 11,746 public axiom checks and 13,899
+blueprint declarations. The 646-line, 57,328-byte log has SHA256
+`a9dac346c04c8032c88c2aa2927c458a7df6ee762a7088494d58a110dafabb02`
+and ends with `All local verification checks passed.`
+
+This freeze contains no state-dependent scheduled fold, compatibility
+support, Markov normalization, contact identity (7.15), equation (7.13),
+Proposition 7.5 or Theorem 1.
 ## CYCLE 338: descendant-kernel-recursion statement freeze (2026-09-14)
 
 Base: verified C337 at `e1fb7f5`. Locked-paper SHA256:

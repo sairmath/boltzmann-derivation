@@ -14325,6 +14325,50 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 339: all-schedule time-partition handoff (2026-09-14)
+
+Start from verified C338 commit `0cc6f51`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use the installed `definition75AllAtomSchedulesFintype` to range over every
+literal `Definition73AtomLinearization`. The explicit representation
+equivalence certifies that this is exactly the finite subtype of all
+precedence-respecting atom equivalences. Do not replace the family by C336's
+single noncomputably selected schedule.
+
+For an injective parent-ordered tuple,
+`definition75TimeInducedAtomLinearization` is its unique chronological
+schedule. `definition75ParentOrderedNoTieTimeDomain_eq_iUnion_sectors` and
+the pairwise-disjointness theorem are pointwise exact. For the full real
+(7.5) domain, only
+`definition73RealAssociatedTimeDomain_ae_eq_iUnion_layered` is available,
+and it requires a positive lowest layer to obtain `tMin=0`.
+
+The tie-null proof is tied to ambient literal real `dt_M`: it uses an
+explicit selected-coordinate bridge and Fubini. Never transport it to the
+singular contact-time Dirac measure or combine it with C337's layer-endpoint
+AE law under a contact kernel.
+
+The frozen source has 582 lines / 25,279 bytes / 34 registered declarations,
+SHA256
+`f875f59fb1a17076a76a28f3f1fd6446d1b569dabc8acead611f11c711f46403`.
+Strict compilation and named build pass. The exact public audit has 96 lines
+/ 4,665 bytes, SHA256
+`c89f45838c23e5dc9cd1b10154ea98c5cd10e39b227a2d06df1b05cbb15883e7`,
+and uses only `propext`, `Classical.choice` and `Quot.sound`.
+Independent review is CLOSED PASS. Final staged ten-gate verification passes:
+10,183 build jobs, 1,528 trust-scanned files, 1,527 production modules, 3,137
+import edges, 11,746 public axiom checks and 13,899 blueprint declarations.
+The 646-line, 57,328-byte log has SHA256
+`a9dac346c04c8032c88c2aa2927c458a7df6ee762a7088494d58a110dafabb02`
+and ends with `All local verification checks passed.`
+
+The next joint frontier is to combine C338's fixed-compatible state kernel
+with the schedule order: first define the measurable fixed-state mutation
+and its raw-state commuting square, then construct prefix/full scheduled
+kernels and prove shared-bond persistence. A separate support theorem is
+required before calling any restricted kernel Markov or replacing it by the
+raw kernel. Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
 ## CYCLE 338: descendant-kernel-recursion handoff (2026-09-14)
 
 Start from verified C337 commit `e1fb7f5`; locked-paper SHA256 remains
