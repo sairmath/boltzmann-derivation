@@ -37122,6 +37122,63 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 331: measurable compatible-output insertion carrier (2026-09-14)
+
+Base: verified C330 at `4dc7160`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3(1)--(4), printed page 64, was reread at the local outgoing
+phase variables and the global `E_*` integration carrier, with fixed
+nonempty-end phases retained as parameters.
+
+`Definition73CompatibleOutputInsertion.lean` turns C330's exact compatibility
+condition into a measurable source carrier. The ambient representation is the
+ordered outgoing pair times the original star-edge phase tuple. Its compatible
+subtype is cut out only by the outgoing pair. A four-case proof over the two
+literal top-edge forms identifies the locus with the intersection of zero,
+one or two measurable equality fibers, and hence proves it measurable. The
+subtype coercion is recorded as a measurable embedding.
+
+For a full molecule the compatibility locus is exactly the entire ambient
+carrier. A canonical measurable equivalence witnesses this representation
+fact; it is explicitly not a measure-preserving statement. Measurable
+projections recover both the proposed outgoing pair and the original star
+tuple from a compatible source.
+
+The C330 updater is proved measurable on the exact compatible subtype. The
+coordinate proof respects update order: the second top edge is tested first,
+and `LinePathWellFormed` supplies the inequality excluding overwrite in the
+first-edge branch. Gluing the updated star tuple with the fixed block gives a
+measurable map into C329's exact fixed fiber. The target agreement proof,
+C328 outgoing-pair readback, restriction back to the updated star tuple and
+unrelated-edge noninterference are all proved pointwise.
+
+The production source has 382 lines / 17,249 bytes / SHA256
+`bbc6c63fff9752aef45be5b76c399c4b7adf0242a9b53c03f64ac5f1ef0ebb3d`.
+All 25 public declarations are registered in source order in both registries.
+Strict production compilation is silent and the named module build succeeds.
+The 34-line, 1,635-byte exact audit source has SHA256
+`58b7d459046e28b06c309deef732ce38e8c0c360e89f9466a77b511c500aef3d`;
+its 75-line, 4,258-byte output has SHA256
+`b6146a39492b6c4464928a36585daaf572d7dbf6792f1b7bd62dd6e0a15d22be`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. Independent
+semantic/API review is PASS.
+
+Final staged verification passes all ten gates: 10,175 build jobs, 1,520
+trust-scanned Lean files, 1,519 production modules with 3,127 internal edges,
+11,499 public axiom checks and 13,652 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,328-byte verification log has SHA256
+`a0a1a6de07cb2b1c7bdc341404b55cc8645db87a22f03434175a7e4f0b947400`
+and ends with `All local verification checks passed.`
+
+No measure is assigned to the compatibility subtype, and a general non-full
+local kernel is not asserted to
+be supported there. There is no time pairing, local-kernel restriction or
+pushforward, presentation-swap covariance, multi-atom schedule, shared-bond
+composition, complete `Delta_n`, equation (7.15), `I_M`, Proposition 7.5 or
+Theorem 1. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
+preserved and unstaged. No push is authorized.
+
 ## CYCLE 330: fixed-compatible top-output insertion for Definition 7.3 (2026-09-14)
 
 Base: verified C329 at `d232178`. The locked v3 paper remains SHA256
