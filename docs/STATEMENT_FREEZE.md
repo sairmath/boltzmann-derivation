@@ -23221,6 +23221,46 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 337: chronological-sector statement freeze (2026-09-14)
+
+Base: verified C336 at `157e1c0`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition75ChronologicalTimeSector.lean`, 593 lines,
+26,482 bytes, SHA256
+`fa0b9e84016b33466ef19fdad16639fe7430f64eb756c12ab8de434e349b020b`.
+
+The freeze contains the exact schedule relation, an explicit
+measure-preserving reindexing of real atom times, the literal-real (7.5) with
+its exact NNReal preimage bridge, the ordering-only domain (7.12), and its
+separately named intersection with the layer domain. Openness,
+measurability, parent-order and layer-compatibility consequences are frozen.
+
+The Proposition-7.5 auxiliary parameters are frozen with all dependencies.
+The exact closed (7.15) window and its strict counterpart are separate.
+Only ambient one-dimensional Lebesgue AE equality is frozen; no transport
+through a contact Dirac fiber is present. The pointwise membership bridge
+requires explicit exclusion of all three possible endpoints.
+
+Exactly 56 public declarations, including the generated constructor and five
+projections, are frozen and registered once in source order. Strict production
+compilation and the named module build pass. The exact public audit has
+150 lines / 7,448 bytes, SHA256
+`78d8cb8ab077c3144f9c4425c352500f1e71760f3aab8aadcb14a918a5802f04`,
+and uses only `propext`, `Classical.choice` and `Quot.sound`.
+Independent carrier/orientation/endpoint review is CLOSED PASS. Final staged
+ten-gate verification passes with 10,181 build jobs, 1,526 trust-scanned
+files, 1,525 production modules, 3,134 import edges, 11,680 public axiom
+checks and 13,833 blueprint declarations. The 646-line, 57,337-byte log has
+SHA256
+`aa71e09bea2e174feb30fd51a86d5e79292ae57cf139b63ee6c5cc35bfa2771b`
+and ends with `All local verification checks passed.`
+
+This freeze contains no all-schedule tie-null partition, state-dependent
+kernel recursion, compatible-kernel support theorem, complete `Delta_n`,
+contact identity (7.15), equation (7.13), Proposition 7.5 or Theorem 1.
+
 ## CYCLE 336: atom-linearization statement freeze (2026-09-14)
 
 Base: verified C335 at `2c0f5a9`. Locked-paper SHA256:

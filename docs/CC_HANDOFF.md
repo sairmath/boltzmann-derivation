@@ -14325,6 +14325,53 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 337: chronological-sector handoff (2026-09-14)
+
+Start from verified C336 commit `157e1c0`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition75ChronologicalTimeSector schedule tMin` for the bare
+ordering domain (7.12). It explicitly includes the prose requirement
+`tMin < times atom` for every atom as well as the pairwise schedule order.
+Use `definition75LayeredChronologicalTimeDomain` only when the strict layer
+windows from real (7.5) are also required. Do not identify these two sets.
+The schedule coordinate map is an explicit measure-preserving measurable
+equivalence; do not replace it by a cardinality-only identification.
+
+An inhabited layered sector forces `schedule.LayerCompatible layers`;
+incompatible schedules have empty sectors. This does not prove that every
+C336 linear extension is compatible. The Proposition-7.5 auxiliary record
+retains all dependencies on `ellMin`, `tMin`, layers and `tau`.
+
+For (7.15), the printed integration window is
+`definition75ClosedInductionTimeWindow = Icc lower upper ∩ Ici tMin`.
+The strict domain is a separate `Ioo ∩ Ioi`. Their equality is only
+ambient-real-Lebesgue AE. Never use that theorem under the singular contact
+Dirac kernel. A pointwise rewrite is available only with explicit
+non-equality to the lower endpoint, upper endpoint and `tMin`.
+
+The frozen source has 593 lines / 26,482 bytes / 56 registered declarations,
+SHA256
+`fa0b9e84016b33466ef19fdad16639fe7430f64eb756c12ab8de434e349b020b`.
+Strict compilation and named build pass. The exact public audit has 150 lines
+/ 7,448 bytes, SHA256
+`78d8cb8ab077c3144f9c4425c352500f1e71760f3aab8aadcb14a918a5802f04`,
+and uses only `propext`, `Classical.choice` and `Quot.sound`.
+Independent review is CLOSED PASS. Final staged ten-gate verification passes:
+10,181 build jobs, 1,526 trust-scanned files, 1,525 production modules, 3,134
+import edges, 11,680 public axiom checks and 13,833 blueprint declarations.
+The 646-line, 57,337-byte log has SHA256
+`aa71e09bea2e174feb30fd51a86d5e79292ae57cf139b63ee6c5cc35bfa2771b`
+and ends with `All local verification checks passed.`
+
+The next safe theorem-facing milestone is either the all-schedule/no-tie
+ambient Lebesgue partition or the descendant-first state-dependent kernel
+recursion. For the latter, preserve the fixed/raw state representation bridge
+and expose the compatible-kernel restriction; without a support theorem it
+may lose mass and is not Markov. Do not claim the full `Delta_n` product,
+(7.15), (7.13), Proposition 7.5 or Theorem 1. Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 336: atom-linearization handoff (2026-09-14)
 
 Start from verified C335 commit `2c0f5a9`; locked-paper SHA256 remains

@@ -37122,6 +37122,68 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 337: chronological sectors and exact induction windows (2026-09-14)
+
+Base: verified C336 at `157e1c0`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Proof parts 2--3 of Proposition 7.5, equations (7.11)--(7.15), printed
+pages 65--66, were reread in full.
+
+`Definition75ChronologicalTimeSector.lean` now separates the three exact
+objects used there. `Before` is the strict total order represented by an
+explicit C336 schedule. The measurable equivalence
+`definition75ScheduleRealTimesMeasurableEquiv` reindexes the literal real
+atom-time carrier by `Fin M.atomCount` and is proved measure preserving for
+the exact finite Lebesgue product. `definition73RealAssociatedTimeDomain`
+is the literal-real version of (7.5), with an exact coordinatewise inclusion
+bridge to the existing nonnegative implementation representation.
+
+The ordering-only `definition75ChronologicalTimeSector` retains both the
+printed pairwise schedule inequalities and the surrounding prose condition
+that every event occurs strictly after `tMin`; the latter is not dropped in
+the singleton case. Its intersection with real (7.5) is separately named
+`definition75LayeredChronologicalTimeDomain`. Openness, measurability,
+child-before-parent consequences, and the exact redundancy of the parent
+clause inside a chronological sector are proved. A nonempty layered sector
+forces schedule-indexed numerical layers to be monotone, so an incompatible
+auxiliary schedule contributes exactly the empty sector.
+
+The Proposition-7.5 auxiliary package stores `ellMin >= 1`, the literal
+closed-layer membership of `tMin`, and `ellMin <= ell[atom]` for every
+atom. The exact printed (7.15) time set is frozen as the closed window
+`Icc lower upper ∩ Ici tMin`; its strict (7.5)/chronological counterpart is
+kept separately as `Ioo lower upper ∩ Ioi tMin`. They are proved measurable,
+with strict contained in closed and ambient one-dimensional Lebesgue
+almost-everywhere equality. Pointwise equivalence is supplied only away from
+all three endpoints. No such AE equality is transported through the singular
+contact-time Dirac fiber.
+
+The production source has 593 lines / 26,482 bytes / SHA256
+`fa0b9e84016b33466ef19fdad16639fe7430f64eb756c12ab8de434e349b020b`.
+All 56 public declarations, including the auxiliary structure constructor and
+projections, are registered exactly once in source order in both registries.
+Strict production compilation is silent and the named module build succeeds
+with 8,723 jobs. The 61-line, 4,847-byte exact audit source has SHA256
+`260d0cfd426c6291e1a8d28218d36d04bb08a16c59e5d7e99ad25fe4d4c95ad7`;
+its 150-line, 7,448-byte output has SHA256
+`78d8cb8ab077c3144f9c4425c352500f1e71760f3aab8aadcb14a918a5802f04`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+Independent carrier, orientation and endpoint review is CLOSED PASS.
+
+Final staged verification passes all ten gates: 10,181 build jobs, 1,526
+trust-scanned Lean files, 1,525 production modules with 3,134 internal edges,
+11,680 public axiom checks and 13,833 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,337-byte log has SHA256
+`aa71e09bea2e174feb30fd51a86d5e79292ae57cf139b63ee6c5cc35bfa2771b`
+and ends with `All local verification checks passed.` This cycle does not
+prove the time-tie set null, a union over every schedule, a state-dependent
+kernel bind,
+support of the compatible local kernel, the collision identity (7.15), the
+global product of the `Delta_n` factors, equation (7.13), Proposition 7.5 or
+Theorem 1. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
+preserved and unstaged. No push is authorized.
+
 ## CYCLE 336: atom linearization respecting the parent order (2026-09-14)
 
 Base: verified C335 at `2c0f5a9`. The locked v3 paper remains SHA256
