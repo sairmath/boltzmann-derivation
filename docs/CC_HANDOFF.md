@@ -14289,6 +14289,79 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 301: Definition 5.14 integral and equations (5.65)--(5.69) handoff (2026-09-14)
+
+Start from verified C300 commit
+`a1275c3fd8c40081ae9628ee32df4f16c8764aea`; locked-paper SHA256 is
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+The current production batch is sixty HardSphere modules, 12,467 lines,
+627,061 bytes and 343 registered public declarations. Its sorted source
+manifest SHA256 is
+`eeccb60b3863085ef724e641a2c4d2ca98f3d5791c2740b03a44cb08efd9dba1`.
+
+Fifty-one modules complete the fixed-compatible-family Definition-5.14 chain
+through actual labeled flow, signed transport, normalized product measure,
+finite-product Fubini and the epsilon-weighted integral product. One module
+constructs the actual one-layer disjoint union with line/configuration
+equivalences. Eight modules close the exact per-class orbit factor, ordered
+allocation count, multinomial cancellation, total-size-fiber reindexing,
+conditional infinite-product factorization and Definition-5.11 size-class
+recombination used algebraically in (5.65)--(5.69).
+
+Do not report Proposition 5.16 as closed. The earliest honest joint frontier
+is:
+
+1. review and promote ignored C613, which proves the canonical residual's
+   literal `r(M') \searrow Hprev` qualification exactly iff the paper's
+   source-label containment, then construct the still-missing complete
+   `(f^A) \otimes E_Hprev` residual integrand;
+2. define the Definition-5.7(2c)-exact arbitrary-Q, marked-H finite orbit
+   average and prove representative independence without descending the raw
+   Remark-5.13 function to C599's coarser quotient;
+3. construct the reversible equivalence between an ambient exact-F molecule
+   and an ordered label allocation plus the dependent tuple of retained and
+   single-root component classes;
+4. prove the concrete class-series absolute summability and retained-class
+   eligibility/root-normalization descent; and
+5. instantiate the conditional (5.67)--(5.69) algebra with those bridges.
+
+The parallel disjoint-union frontier is also exact. C605 (2,114 lines, 83
+public declarations, SHA256
+`812518cdadcb18ff59711d93d65b5af9c27c1e0c51da39c27605f7f9269b450a`)
+transports actual deleted-cluster incidence and reconstruction selectors
+across the one-layer union, but a complete Definition-5.7 reconstruction
+family still lacks
+`CSkeletonEdge`/oriented-segment transport and an ambient
+`AllODeletedCMolecule` built by lifting and gluing both deletion sequences.
+Do not fill those record fields from cluster-level aggregate identities.
+
+C599/C603/C607 are ignored, strict-reviewed prototypes. C607 has 794 lines,
+28 public declarations and SHA256
+`180f53561de7c179b5a442c077534feb96ffaac6d929c3a34a160f620717fae6`;
+it proves actual marked order-preserving covariance through the factorized
+(5.29) integrand and integral. The raw term is not constant on C599's broader
+setoid, exactly as Remark 5.13 warns.
+
+C613 is also ignored and strict-reviewed: 443 lines, eight source-level public
+declarations, SHA256
+`377e4c6561a882dcc76b18fa4a1207936bbd866dbc161fbaf80cc8ea7c3dc9cb`.
+It closes raw and label-level canonical-residual root descent with an explicit
+source/residual line-and-label bridge. It is the next production promotion;
+it does not itself connect the residual to the T/class-sum carrier.
+
+Fresh integration evidence: `lake build` completed 10,129 jobs; strict
+umbrella compilation passed with trust zero, warnings as errors and
+autoImplicit false; `check_decls.py` passed for 11,903 declarations; and
+`check_axioms.py` passed for 9,750 declarations with only `propext`,
+`Classical.choice` and `Quot.sound`. The staged ten-gate run ended with
+`All local verification checks passed.` Its 657-line, 58,399-byte log has
+SHA256
+`a8ac8e9839a02392cdadba66d80ec82880beab2d3658d22e3f6146e09c0ed6d4`.
+Stage only the sixty new modules, `Boltzmann.lean`,
+`blueprint/lean_decls`, `scripts/AxiomAudit.lean` and these four C301 document
+entries. Preserve and exclude the pre-existing
+`docs/PARALLEL_WORK_SPLIT.md` edit. Do not push without explicit authorization.
+
 ## CYCLE 300: exact Definition 5.14 labeled-support factorization (2026-09-14)
 
 Base: verified and synchronized C299 at

@@ -37121,3 +37121,114 @@ Claude's reserved Section-12 worktree and Fable's Proposition-7.2 counting
 assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
+
+## CYCLE 301: Definition 5.14 integral factorization and conditional equations (5.65)--(5.69) (2026-09-14)
+
+Base: verified C300 at
+`a1275c3fd8c40081ae9628ee32df4f16c8764aea`. The locked source remains
+`paper/2408.07818v3.pdf`, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+This cycle extends the exact Definition-5.14 support split through the
+fixed-compatible-family flow, signed transport, product-measure and integral
+interfaces, and separately closes the finite and summable algebra that the
+paper uses in (5.65)--(5.69).
+
+### Production result and exact scope
+
+Sixty production modules add 12,467 lines and 627,061 bytes. Fifty-one
+Definition-5.14 modules carry the literal residual/single-root decomposition
+through root/nonroot coordinates, normalized product measures, projected
+flows, actual labeled associated indicators, signed transports and finite
+product Fubini. Their terminal theorem is
+`Boltzmann.HardSphere.definition514LabeledAssociatedTransport_fixedRoot_epsilonIntegral_factorization`.
+It proves the exact epsilon-weighted integral product for one fixed compatible
+family of genuine component flows. It is not the arbitrary-input Penrose
+operator identity (5.59), and therefore is not claimed as full (5.60), (5.61)
+or Proposition 5.16. In particular, the canonical residual has not yet been
+packaged with the paper's `r(M') \searrow Hprev` qualification, and the full
+`(f^A) \otimes E_Hprev` residual integrand is not constructed. Positivity of
+epsilon is read from the prescription context rather than repeated as an
+independent hypothesis.
+
+`Definition57OneLayerDisjointUnionRealization.lean` supplies the actual
+one-layer disjoint-union molecule together with explicit line and
+configuration equivalences. The remaining eight modules prove: the exact
+per-class factorial orbit identity used in (5.65)--(5.66); an ordered,
+disjoint and exhaustive label-allocation carrier and its cardinality; the
+actual allocation-cardinality/factorial cancellation in (5.67); an explicit
+total-size sigma-fiber equivalence; finite-component infinite-sum Fubini from
+per-component absolute summability; and the Definition-5.11 T/F size-fiber
+recombination pattern in (5.69). The terminal theorem
+`Boltzmann.HardSphere.proposition516Equations567To569_actualClassAverageFactorization`
+uses a dependent `Option` component-class carrier and an explicit
+residual/single-family equivalence.
+
+The latter theorem is deliberately conditional. It does not construct an
+equivalence between ambient Definition-5.7 molecules and an ordered label
+allocation plus a tuple of component classes, prove the concrete marked
+Penrose summand covariance needed for that quotient, derive the required
+class-series absolute summability, or instantiate the retained-class
+eligibility/root-normalization predicate. Consequently no equality in
+(5.64)--(5.69), equation (5.61), numbered paper proposition or Theorem 1 is
+claimed closed.
+
+There are exactly 343 new public declarations: 280 in the fifty-one
+Definition-5.14 modules, ten in the one-layer disjoint-union module and 53 in
+the eight class-sum modules. Each is registered exactly once in source order
+in both `blueprint/lean_decls` and `scripts/AxiomAudit.lean`. The umbrella now
+contains 1,473 production imports. The SHA256 of the sorted sixty-source
+checksum manifest is
+`eeccb60b3863085ef724e641a2c4d2ca98f3d5791c2740b03a44cb08efd9dba1`.
+
+### Independently verified continuation and exact blockers
+
+Ignored C599 and C603 construct marked exact-F relabelings and their component
+decoder naturality. Ignored C607 then proves genuine order-preserving
+covariance of the paper-exact (5.42) marked input, fixed-Q weight, integral and
+the actual factorized (5.29) flow/operator/indicator factors. Its 794 lines
+and 28 public declarations have source SHA256
+`180f53561de7c179b5a442c077534feb96ffaac6d929c3a34a160f620717fae6`.
+The earliest quotient blocker is now exact: C599's setoid permits more
+relabelings than Definition 5.7(2c), while Remark 5.13 explicitly says the raw
+Penrose function need not be constant on that coarser class. The next safe
+milestone is an arbitrary-Q, marked-H normalized finite orbit average for the
+finer order-preserving action, followed by the allocation/decomposition
+bijection.
+
+Ignored C601 gives the actual one-layer union carrier and a conditional
+truncated-indicator product. Ignored C605 (2,114 lines, 83 public
+declarations, SHA256
+`812518cdadcb18ff59711d93d65b5af9c27c1e0c51da39c27605f7f9269b450a`)
+removes the exact-cluster part of that condition by transporting
+deleted-cluster incidence and reconstruction data without cross-summand
+paths. A full
+`Definition57ExactClusterReconstructionFamily` still requires disjoint-union
+transport of `CSkeletonEdge` and oriented segments, and a construction that
+lifts and glues both `AllODeletion` sequences into an ambient
+`AllODeletedCMolecule`. These fields are not inferred from the aggregate
+cluster identities.
+
+Ignored C613 closes the canonical-residual paper qualification itself. It
+constructs the label-preserving source/residual `Hprev`-line equivalence,
+proves raw root descent unconditionally, and proves that the full label-level
+qualification is equivalent exactly to the paper's source-label containment.
+Its 443 lines and eight source-level public declarations have SHA256
+`377e4c6561a882dcc76b18fa4a1207936bbd866dbc161fbaf80cc8ea7c3dc9cb`.
+It remains outside this production freeze; the next step is production review
+and connection of the qualified residual and normalized singles to the
+Definition-5.11 T/class-sum carriers.
+
+### Verification and ownership
+
+A fresh default-resource build completed successfully with 10,129 jobs. The
+strict umbrella compilation passed with trust zero, warnings as errors and
+autoImplicit false. The blueprint check passes for 11,903 declarations, and
+the public axiom audit passes for 9,750 declarations using only
+`Classical.choice`, `Quot.sound` and `propext`. The complete staged ten-gate
+run ended with `All local verification checks passed.` The 657-line,
+58,399-byte full log has SHA256
+`a8ac8e9839a02392cdadba66d80ec82880beab2d3658d22e3f6146e09c0ed6d4`.
+
+Claude's reserved Section-12 worktree and Fable's Proposition-7.2 assignment
+remain disjoint. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` is
+preserved and unstaged. No push is authorized in this cycle.

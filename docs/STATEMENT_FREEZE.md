@@ -23221,6 +23221,78 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 301: Definition 5.14 integral and class-sum statement freeze (2026-09-14)
+
+Base commit before this freeze:
+`a1275c3fd8c40081ae9628ee32df4f16c8764aea`. Locked paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen production consists of sixty new `Boltzmann/HardSphere/*.lean`
+modules, 12,467 lines and 627,061 bytes. The sorted source checksum-manifest
+SHA256 is
+`eeccb60b3863085ef724e641a2c4d2ca98f3d5791c2740b03a44cb08efd9dba1`.
+The production umbrella has 1,473 imports. All 343 new public declarations
+are present exactly once in `blueprint/lean_decls` and exactly once as
+`#print axioms` commands in `scripts/AxiomAudit.lean`; there are no Scratch
+imports in the frozen DAG.
+
+The principal frozen conclusions are:
+
+- `definition514LabeledAssociatedTransport_fixedRoot_epsilonIntegral_factorization`,
+  an exact fixed-compatible-family epsilon-weighted integral product;
+- `proposition516Equation565_normalizedLabelingFamily_sum_eq_factorial_mul_classAverage`,
+  the exact per-class physical-orbit factorial identity;
+- `proposition516Equation567_actualLabelAllocation_factorial_cancel`, the
+  cancellation using the cardinality of the actual ordered allocation
+  carrier;
+- `proposition516Equations567To568_actualInfiniteFactorization`, the
+  total-size-fiber and allocation-count factorization under explicit
+  summability hypotheses; and
+- `proposition516Equations567To569_actualClassAverageFactorization`, the
+  dependent residual/single class-family factorization with an explicit
+  retained eligibility predicate.
+
+Names containing `Equation568`, `Equation569` or
+`Equations567To569` freeze exact interfaces and directions, not a claim that
+the corresponding paper equality has been instantiated. In particular, the
+ambient-molecule decomposition equivalence, concrete marked quotient/orbit
+descent, class-series absolute summability, retained eligibility descent and
+root normalization remain outside their hypotheses. The fixed-family
+Definition-5.14 integral theorem is not an arbitrary-input Penrose operator
+identity; it also does not establish the canonical residual's
+`r(M') \searrow Hprev` qualification or the complete
+`(f^A) \otimes E_Hprev` residual integrand. No numbered proposition or
+Theorem 1 is frozen as proved here.
+
+Ignored C607 is separately frozen only as a reviewed prototype: 794 lines,
+28 public declarations, SHA256
+`180f53561de7c179b5a442c077534feb96ffaac6d929c3a34a160f620717fae6`.
+It establishes order-preserving covariance of the actual marked (5.42)
+summand and fixed-Q weight, but cannot descend that raw function through the
+strictly coarser C599 quotient. Ignored C605 (2,114 lines, 83 public
+declarations, SHA256
+`812518cdadcb18ff59711d93d65b5af9c27c1e0c51da39c27605f7f9269b450a`)
+freezes actual exact-cluster disjoint-union transport, but not the missing
+oriented-segment and global O-deletion fields of a complete reconstruction
+family.
+
+Ignored C613 is separately reviewed but not included in the production
+declaration count. Its 443 lines and eight source-level public declarations
+(SHA256
+`377e4c6561a882dcc76b18fa4a1207936bbd866dbc161fbaf80cc8ea7c3dc9cb`)
+freeze the exact label-preserving canonical-residual qualification and its iff
+with source-label containment. Promotion is a later checkpoint operation.
+
+Fresh build, strict umbrella, declaration and axiom checks pass: 10,129 build
+jobs, 11,903 blueprint declarations and 9,750 audited public declarations.
+The axiom surface is exactly the allowed subset of `propext`,
+`Classical.choice` and `Quot.sound`. The final staged ten-gate run ended with
+`All local verification checks passed.` Its 657-line, 58,399-byte log has
+SHA256
+`a8ac8e9839a02392cdadba66d80ec82880beab2d3658d22e3f6146e09c0ed6d4`.
+The unrelated pre-existing
+`docs/PARALLEL_WORK_SPLIT.md` edit remains outside this freeze.
+
 ## CYCLE 300: exact Definition 5.14 labeled-support factorization (2026-09-14)
 
 Base: verified and synchronized C299 at
