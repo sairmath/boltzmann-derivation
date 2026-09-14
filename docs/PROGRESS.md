@@ -37122,6 +37122,60 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 313: nonconstant marked-orbit product reindexing (2026-09-14)
+
+Base: verified C312 at
+`3d922bc`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+This cycle promotes the reviewed C629 finite carrier and coefficient algebra
+for the inverse component-family step in equations (5.61)--(5.67), printed
+pages 49--53.
+
+`Definition514MarkedOrbitProductReindexing.lean` keeps every genuine
+root-fixing permutation term of the marked equation-(5.42) Penrose family.
+The simultaneous carrier is an ordered allocation of the ambient nonroot
+label set together with a dependent product of the actual permutation types
+of the retained and every normalized one-root component. Finite Fubini turns
+the sum over this sigma carrier into the allocation sum of products of
+separate, generally nonconstant component-orbit sums.
+
+The ordered-allocation cardinality is proved to be the exact multinomial on
+the quotient-intrinsic component sizes. Multiplying by every component
+factorial gives the ambient nonroot factorial, so the normalized
+allocation-independent family is exactly the product of the separately
+normalized component orbit averages. This is a natural-number identity
+before it is cast to the real coefficient calculation. No semantic
+equivalence is manufactured from the cardinality equality.
+
+The C312 `List.Perm` reconstruction is consumed directly to prove that the
+independent and canonical component orders give the same commutative product
+and that complete allocation-block products agree with multiplicity,
+including repeated empty blocks. The ambient endpoint remains conditional on
+an explicit equivalence from the ambient nonroot-permutation carrier to the
+allocation sigma/component-product carrier and a pointwise Penrose product
+compatibility. The proof reindexes each term through that equivalence; it
+does not infer termwise facts from an equality of sums.
+
+The production source has 1,176 lines and 61,991 bytes, SHA256
+`5ebecd4e6adbbaf196a607556d6cefbe9c9e9132b8f9ffd163d2a1a22e0e600e`.
+Its 54 authored declarations plus the constructor and four projections of
+the ambient allocation certificate give exactly 59 registered public
+declarations. Trust-zero strict compilation passes with warnings as errors
+and autoImplicit false. The staged ten-gate verification also passes: 10,152
+build jobs, 1,496 production modules, 1,497 trust-scanned Lean files, 3,097
+internal import edges, 10,945 axiom-audited public declarations using only
+`Classical.choice`, `Quot.sound` and `propext`, and 13,098 blueprint
+declarations. Its 647-line, 57,420-byte log ends with
+`All local verification checks passed.` and has SHA256
+`3ec716819c639dff585872a80d5e78e734481bc5355a67edf34456d3b6fd3485`.
+
+This cycle does not construct the permutation-robust ambient reconstruction,
+the ambient carrier equivalence or the pointwise Penrose compatibility. It
+does not sum over quotient classes or component-size families, exchange an
+infinite series, prove complete equation (5.61), Proposition 5.16 or Theorem
+1. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains preserved
+and unstaged. No push is authorized.
+
 ## CYCLE 312: finite inverse assembly and permutation-robust decoding (2026-09-14)
 
 Base: verified C311 merge checkpoint

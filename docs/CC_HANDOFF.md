@@ -14325,6 +14325,39 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 313: nonconstant marked-orbit reindexing handoff (2026-09-14)
+
+Start from verified C312 commit `3d922bc`. Production adds
+`Boltzmann/HardSphere/Definition514MarkedOrbitProductReindexing.lean`.
+
+Use this module for the finite allocation and component-permutation algebra
+in equations (5.61)--(5.67). It retains the actual nonconstant marked
+equation-(5.42) orbit term on every component, exposes the ordered-allocation
+sigma carrier, proves finite Fubini, and cancels the allocation multinomial
+and component factorials against the ambient factorial. The C312
+`List.Perm` bridge, rather than literal list equality, controls component and
+allocation-block products.
+
+The final ambient theorem requires
+`Definition514Equation561AmbientAllocatedPermutationCertificate` and
+pointwise `Definition514Equation561ReconstructedAmbientPenroseCompatibility`.
+The certificate contains an actual carrier equivalence and block recovery;
+it is not derived from equal finite cardinalities. Pointwise compatibility is
+not replaced by aggregate orbit-sum equality.
+
+The source is 1,176 lines / 61,991 bytes / 59 registered public declarations,
+SHA256
+`5ebecd4e6adbbaf196a607556d6cefbe9c9e9132b8f9ffd163d2a1a22e0e600e`.
+Production strict compilation and all ten shared gates pass: 10,152 build
+jobs, 1,496 modules, 1,497 trust-scanned files, 3,097 import edges, 10,945
+axiom-audited declarations and 13,098 blueprint declarations. The 647-line
+full log has SHA256
+`3ec716819c639dff585872a80d5e78e734481bc5355a67edf34456d3b6fd3485`.
+Remaining Section-5 work is construction of the three semantic certificates
+above, followed by the outer quotient/class-size sums and infinite-series
+exchange. Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 312: finite inverse assembly handoff (2026-09-14)
 
 Start from verified C311 merge checkpoint
