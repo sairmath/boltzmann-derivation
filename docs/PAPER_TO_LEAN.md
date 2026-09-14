@@ -19461,6 +19461,33 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 357: Proposition-7.5 smallest-O-deletion source map (2026-09-14)
+
+Locked source: Proposition 7.5 proof part 3, printed pages 65--67. Locked v3
+SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Smallest O input | `Definition75SmallestOAtomRemovalInput` and its generated/public accessors | Retains source well-formedness/fullness, exact schedule index zero and the O-kind certificate. |
+| No child and free lower ends | `currentAtom_has_no_child`, the bottom-incidence results and five presentation/site specializations | Uses child-before-parent minimality, fullness and line-path well-formedness to obtain literal free source bottom ends. |
+| Certified deletion and end transport | `site`, `deletionResult`, the two source bottom ends and eight equivalence/replacement laws | Instantiates canonical Definition-3.10 O-surgery and distinguishes bonded-upper/free-upper outcomes exactly. |
+| Induction descent | `deletionTarget_isFull`, the two atom-count theorems and target auxiliary parameters | Proves fullness, one-atom strict decrease and exact `ellMin := layer n`, `tMin := t_n` under explicit source hypotheses. |
+
+The production source has 455 lines / 19,584 bytes / 43 registered public
+declarations, SHA256
+`8e625abf1cf44aa7b3c9043044682aeaf00fe3afc0645209043227d7e3c93a8d`.
+This is the genuine structural O branch only. Collision-atom removal,
+inherited target order, suffix time/phase reindexing, indicator comparison,
+equations (7.13)/(7.15), Proposition 7.5 and Theorem 1 remain open.
+
+The staged ten-gate verification passes with 10,201 build jobs, 1,546
+trust-scanned Lean files, 1,545 production modules, 3,169 internal import
+edges, 12,046 public axiom-audited declarations and 14,199 blueprint
+declarations. The 646-line, 57,335-byte log has SHA256
+`cde8adcbf992dbdd370fac5cf3f3127a1cc26ee1f59809b385ced7aa778f785c`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 356: Proposition-7.5 closed time-domain source map (2026-09-14)
 
 Locked source: Definition 7.3, equations (7.12)--(7.15), Remark 7.4(3) and
