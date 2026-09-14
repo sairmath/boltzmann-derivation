@@ -19461,6 +19461,27 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 354: Proposition-7.5 dynamic scheduled-kernel source map (2026-09-14)
+
+Locked source: Definition 7.3, equations (7.13)--(7.15), Remark 7.4(3) and
+Proposition 7.5 proof parts 2--3, printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Scheduled output kernel | `definition75DynamicLowerScheduledCompatibleAtomPhaseTimeKernel` and its five laws | Uses C353's measurable current-state lower; the atom-dependent `indexOf` bridge is an explicit `HEq`, and the first-index bridge is exact. |
+| Scheduled state transition | `definition75DynamicLowerScheduledFixedStateAtomKernel` and its five laws | Applies C340 mutation before discarding output; exposes exact fiber, lintegral and s-finiteness. |
+| Enumeration bridge | the kernel-list definition, length/get and member-s-finiteness laws | Exact `Fin atomCount` to `List.ofFn` representation on the common fixed-state carrier. |
+| Bounded recursion | the prefix definition and its zero/successor/fiber/lintegral/s-finiteness laws | Appends the current kernel after the earlier prefix in child-before-parent execution order. |
+| Full composition | the full kernel, maximal-prefix equality and s-finiteness | Executes the complete dynamic-lower list, including the empty-carrier case. |
+
+The production source has 626 lines / 30,968 bytes / 25 registered public
+declarations, SHA256
+`0f84e15706d1a96c15ed40772a417a454bee489e397040bd9803193ce1ffb5d5`.
+Support, dynamic `ellMin`, deletion/reindexing, strict-boundary transport,
+physical `1_col`, equation (7.15), Proposition 7.5 and Theorem 1 remain
+outside this source.
+
 ## CYCLE 353: Proposition-7.5 scheduled-lower recursion source map (2026-09-14)
 
 Locked source: Proposition 7.5 proof parts 2--3, equations (7.13)--(7.15),

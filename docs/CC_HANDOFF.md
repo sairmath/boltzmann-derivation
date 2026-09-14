@@ -14325,6 +14325,32 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 354: dynamic-lower scheduled-kernel handoff (2026-09-14)
+
+Start from verified C353 commit `9b1e50b`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition75DynamicLowerScheduledFixedStateAtomKernel` for one dynamic
+schedule transition and `definition75DynamicLowerScheduledFixedStatePrefixKernel`
+for bounded execution. The successor and lintegral laws are authoritative:
+the older prefix runs first and the current atom kernel runs last. The full
+kernel is the maximal prefix and is s-finite.
+
+The atom-dependent output `indexOf` theorem is intentionally `HEq`; use it
+only with its explicit carrier transport. The state-only theorem is an
+ordinary equality because all entries share the exact fixed-state carrier.
+At index zero, the two fixed-window bridge theorems recover C345 exactly.
+
+The next milestone is dynamic prefix support. Its final-state condition must
+recompute the lower endpoint from that final state. Preserving an earlier
+condition across a later mutation requires two pointwise noninterference
+facts: the earlier atom's own time and its predecessor time. No aggregate
+mass identity may replace them. Closed support requires no layer-compatible
+schedule premise and must not be promoted to the strict chronological sector.
+
+Dynamic `ellMin`, deletion/reindexing, normalization, physical selection,
+full (7.15) and Proposition 7.5 remain open.
+
 ## CYCLE 353: scheduled predecessor lower-time handoff (2026-09-14)
 
 Start from verified C352 commit `e1d4915`; locked-paper SHA256 remains
