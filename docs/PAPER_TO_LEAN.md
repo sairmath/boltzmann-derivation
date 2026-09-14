@@ -19461,6 +19461,45 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 329: Definition-7.3 fixed-parameter fiber source map (2026-09-14)
+
+Locked source: Definition 7.3(4), especially the instruction to integrate the
+phase variables indexed by `E_*` while retaining the nonempty-end variables
+as fixed parameters, printed page 64. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Fixed-parameter gluing | `definition73GlueFixedPhase`, `definition73GlueFixedPhase_apply_star`, `definition73GlueFixedPhase_apply_fixed` | Combines the literal `E_*` and fixed-end coordinate blocks through the proved carrier partition and recovers both blocks coordinatewise. |
+| Literal restrictions | `definition73RestrictStarPhase`, `definition73RestrictFixedPhase` and their application and measurability laws | Projects an all-edge phase tuple to the exact integrated or fixed subtype; no quotient or edge relabeling is used. |
+| Exact fiber predicate | `Definition73AgreesWithFixed`, `definition73AgreesWithFixed_iff_restrictFixedPhase_eq`, `Definition73FixedPhaseFiber` | Cuts out precisely the all-edge tuples whose fixed coordinates equal the supplied parameter block. |
+| Measurable representation bridge | `definition73StarPhaseFixedFiberMeasurableEquiv` and its forward, inverse, star-coordinate and fixed-coordinate laws | Gives an explicit measurable equivalence from the `E_*` variable block to the fixed-parameter all-edge fiber. It is not asserted measure preserving. |
+| Full-molecule specialization | `Definition73AgreesWithFixed.of_full`, `definition73FullFixedPhaseFiberMeasurableEquiv`, `definition73FullStarPhaseMeasurableEquiv_apply`, `definition73StarPhaseFixedFiber_full_coherence` | With no fixed ends the fiber is unrestricted and the new bridge agrees exactly with the existing full-molecule equivalence. |
+
+The production source has 335 lines / 14,597 bytes / 25 registered public
+declarations, SHA256
+`d7c2f5e1aca0e4a3b1e432167eca74a48407ca3e852f8a3071547872b3cbbdc6`.
+Strict production compilation is silent and the named module build succeeds.
+The 34-line, 1,566-byte exact audit source has SHA256
+`ad38238dcf0ee1a495a9d268132e6c3a7dd96f91f600e54f34aecaa9bc6e14eb`;
+its 49-line, 3,069-byte output has SHA256
+`693c44f2cf6a77b7376c81df2dec8e9431cefd3cdb94cab00014d785ad917a3d`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+consumer and registration reviews are PASS. Final staged verification passes
+all ten gates:
+10,173 build jobs, 1,518 trust-scanned Lean files, 1,517 production modules
+with 3,124 internal edges, 11,450 public axiom checks and 13,603 blueprint
+declarations. English checks pass for nineteen documentation files and link
+checks for 379 files with eleven local links. The 646-line, 57,327-byte log
+has SHA256
+`28ed861a3ef68e5f78eae1cbab04ce67e109a1a76d2ba04a9aac95ddc83bdd4c`
+and ends with `All local verification checks passed.`
+
+This map supplies neither a subtype-volume formula nor measure preservation.
+It contains no arbitrary top-output insertion, atom-wise independent product,
+shared-bond gluing, complete `Delta_n`, equation (7.15), Proposition 7.5 or
+Theorem 1.
+
 ## CYCLE 328: Definition-7.3 actual phase-attachment source map (2026-09-14)
 
 Locked source: Definition 7.3(1)--(2), especially the edge-indexed phase

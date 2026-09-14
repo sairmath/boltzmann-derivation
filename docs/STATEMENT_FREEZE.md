@@ -23221,6 +23221,53 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 329: Definition-7.3 fixed-parameter fiber statement freeze (2026-09-14)
+
+Base: verified C328 at `4840c85`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73FixedPhaseFiber.lean`, 335 lines,
+14,597 bytes, SHA256
+`d7c2f5e1aca0e4a3b1e432167eca74a48407ca3e852f8a3071547872b3cbbdc6`.
+
+The freeze contains exact gluing and restriction maps for the star-edge and
+fixed-end phase blocks, coordinatewise recovery laws for both blocks, and
+measurability of every carrier map. It freezes fixed-parameter agreement both
+pointwise and as equality of the fixed-coordinate restriction.
+
+The central frozen bridge is the measurable equivalence between the literal
+`E_*` phase carrier and the all-edge subtype agreeing with the supplied
+fixed-end values. Its forward and inverse formulas and its value at every
+star and fixed edge are frozen separately. No unrestricted star/all-edge
+equivalence is frozen for a non-full molecule.
+
+Under fullness, agreement is frozen as vacuous, the fixed fiber is frozen as
+measurably equivalent to the unrestricted all-edge carrier, and the composite
+is frozen equal to the pre-existing full star/all-edge equivalence.
+
+Exactly 25 public declarations are frozen and registered. Strict production
+compilation is silent and the named module build succeeds. The 34-line,
+1,566-byte exact audit source has SHA256
+`ad38238dcf0ee1a495a9d268132e6c3a7dd96f91f600e54f34aecaa9bc6e14eb`;
+its 49-line, 3,069-byte output has SHA256
+`693c44f2cf6a77b7376c81df2dec8e9431cefd3cdb94cab00014d785ad917a3d`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+consumer and registration reviews are PASS. Final staged verification passes
+all ten gates:
+10,173 build jobs, 1,518 trust-scanned Lean files, 1,517 production modules
+with 3,124 internal edges, 11,450 public axiom checks and 13,603 blueprint
+declarations. English checks pass for nineteen documentation files and link
+checks for 379 files with eleven local links. The 646-line, 57,327-byte log
+has SHA256
+`28ed861a3ef68e5f78eae1cbab04ce67e109a1a76d2ba04a9aac95ddc83bdd4c`
+and ends with `All local verification checks passed.`
+
+This freeze is a measurable representation theorem only. It freezes no
+measure-preserving or subtype-volume identity, arbitrary output insertion,
+global atom product, shared-bond gluing, complete `Delta_n`, equation (7.15),
+`I_M`, Proposition 7.5 or Theorem 1.
+
 ## CYCLE 328: Definition-7.3 actual phase-attachment statement freeze (2026-09-14)
 
 Base: verified C327 at `5d5eace`. Locked-paper SHA256:

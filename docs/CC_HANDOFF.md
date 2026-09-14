@@ -14325,6 +14325,49 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 329: Definition-7.3 fixed-parameter fiber handoff (2026-09-14)
+
+Start from verified C328 commit `4840c85`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition73StarPhaseFixedFiberMeasurableEquiv` whenever Definition 7.3
+integrates the star-edge phase variables while nonempty-end phases are held
+fixed. Its codomain is the exact subtype `Definition73FixedPhaseFiber`, cut
+out by `Definition73AgreesWithFixed`; never replace it by the unrestricted
+all-edge carrier for a non-full molecule. The forward map is literal
+`definition73GlueFixedPhase`, and the inverse is literal star restriction.
+
+The star and fixed coordinate laws are theorem-level interfaces. Under
+`M.IsFull`, use `definition73FullFixedPhaseFiberMeasurableEquiv` and
+`definition73StarPhaseFixedFiber_full_coherence` to recover the existing
+unrestricted full-molecule bridge. Do not infer a measure-preserving theorem
+or a fixed-slice volume formula from the measurable equivalence.
+
+The source has 335 lines / 14,597 bytes / 25 registered declarations, SHA256
+`d7c2f5e1aca0e4a3b1e432167eca74a48407ca3e852f8a3071547872b3cbbdc6`.
+Strict production compilation is silent and the module build succeeds. The
+34-line, 1,566-byte exact audit source has SHA256
+`ad38238dcf0ee1a495a9d268132e6c3a7dd96f91f600e54f34aecaa9bc6e14eb`;
+its 49-line, 3,069-byte output has SHA256
+`693c44f2cf6a77b7376c81df2dec8e9431cefd3cdb94cab00014d785ad917a3d`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+consumer and registration reviews are PASS. Final staged verification passes
+all ten gates:
+10,173 build jobs, 1,518 trust-scanned Lean files, 1,517 production modules
+with 3,124 internal edges, 11,450 public axiom checks and 13,603 blueprint
+declarations. English checks pass for nineteen documentation files and link
+checks for 379 files with eleven local links. The 646-line, 57,327-byte log
+has SHA256
+`28ed861a3ef68e5f78eae1cbab04ce67e109a1a76d2ba04a9aac95ddc83bdd4c`
+and ends with `All local verification checks passed.`
+
+Next specialize top-output insertion to the case where both selected top
+edges lie in `E_*`, or require exact compatibility with the supplied fixed
+block. A full molecule discharges the membership condition automatically.
+Shared bonds still forbid a naive atom-wise product. No complete `Delta_n`,
+(7.15), Proposition 7.5 or Theorem 1 is supplied. Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 328: Definition-7.3 actual phase-attachment handoff (2026-09-14)
 
 Start from verified C327 commit `5d5eace`; locked-paper SHA256 remains
