@@ -19461,6 +19461,25 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 349: Proposition-7.5 prefix-invariant source map (2026-09-14)
+
+Locked source: Definition 7.3 and equations (7.13)--(7.15) in Proposition
+7.5, printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Prefix state locus | `definition75WindowedScheduledFixedStatePrefixSet` and membership iff | Requires each already processed schedule atom's stored time to lie in its own literal closed window. |
+| Boundary cases | zero, successor-membership and successor-set theorems | Zero is `univ`; successor is exactly old prefix intersect current one-atom set. |
+| Measurability | `measurableSet_definition75WindowedScheduledFixedStatePrefixSet` | Keeps the finite intersection and each atom-dependent closed window explicit. |
+| Mutation preimage | `definition73UpdateFixedPhaseTimeState_mem_windowedScheduledPrefix_succ_iff` and forward consequence | Exact old-prefix/current-output iff, using per-atom noninterference and own-time readback. |
+
+The production source has 255 lines / 11,719 bytes / eight registered public
+declarations, SHA256
+`6b67795cce774ec407087955b97801d0a24b2da116abd2cd432d418c238f2537`.
+No kernel support, dynamic endpoint/deletion, physical selector,
+Proposition-7.5 or Theorem-1 conclusion is supplied.
+
 ## CYCLE 348: Proposition-7.5 one-atom-state-support source map (2026-09-14)
 
 Locked source: Definition 7.3 and equation (7.15) in the proof of Proposition

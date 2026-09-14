@@ -23221,6 +23221,41 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 349: windowed-prefix-state-invariant statement freeze (2026-09-14)
+
+Base: verified C348 at `bc72aa1`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition75WindowedPrefixStateInvariant.lean`, 255 lines,
+11,719 bytes, SHA256
+`6b67795cce774ec407087955b97801d0a24b2da116abd2cd432d418c238f2537`.
+
+The freeze contains the exact measurable processed-prefix stored-time set,
+its pointwise membership formula, zero and successor decomposition, and the
+exact deterministic mutation preimage iff plus forward preservation theorem.
+Schedule indices, atom-dependent windows, atom injectivity, unequal-atom time
+readback and current-atom own-time readback are retained explicitly.
+
+No measure-level prefix support, dynamic lower endpoint, deletion/reindexing,
+physical event, normalization, Markov structure, schedule independence, full
+(7.15), Proposition 7.5 or Theorem 1 is frozen.
+
+Exactly eight public declarations are frozen and registered once in source
+order. Worker and root strict trust-zero compilation, named build, exact
+audit and independent semantic review pass. The audit source has 10 lines /
+921 bytes / SHA256
+`95d63ee9586ae9d8894db303c08ff5f874fefc0dc56cb0a208326a8f9199fdce`;
+its 24-line, 1,245-byte output has SHA256
+`91c3b7d0489935aacee5e66e060d23fb620a121439335753428af4e76d0e0e52`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Final staged
+ten-gate verification passes with 10,193 build jobs, 1,538 trust-scanned
+files, 1,537 production modules, 3,153 import edges, 11,891 public axiom
+checks and 14,044 blueprint declarations. The 646-line, 57,332-byte log has
+SHA256
+`9e15f6b6763245f8c0f7a54198badb9e0f420d1a010267c963dff42d9d1bfeec`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 348: windowed-atom-state-support statement freeze (2026-09-14)
 
 Base: verified C347 at `3b7ad6e`. Locked-paper SHA256:
