@@ -1313,6 +1313,7 @@ import Boltzmann.Molecule.Definition320SizeBound
 import Boltzmann.Molecule.Definition320TError
 import Boltzmann.Molecule.Definition71IsomorphismInvariance
 import Boltzmann.Molecule.Definition73AssociatedDomainNormalization
+import Boltzmann.Molecule.Definition73AtomBranchCoordinates
 import Boltzmann.Molecule.Definition73InputMeasurability
 import Boltzmann.Molecule.Definition73InputSignIsolation
 import Boltzmann.Molecule.Definition73LebesgueTimeCarrier
