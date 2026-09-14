@@ -19461,6 +19461,36 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 339: Proposition-7.5 all-schedule partition source map (2026-09-14)
+
+Locked source: Proposition 7.5 proof part 2, equations (7.10)--(7.13), and the
+finite sum over total atom orders on printed pages 65--66. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| All admissible schedules | `Definition75PrecedenceRespectingAtomEquiv`, `definition75AllAtomSchedulesEquiv`, the Fintype instance and schedule-extensionality theorem | Enumerates exactly all atom equivalences extending `Precedes`; no single chosen schedule replaces the finite family. |
+| Time-induced schedule | `definition75TimeInducedAtomLinearization` and its four monotonicity/membership/uniqueness laws | Uses a local lifted order for an injective, parent-ordered tuple; no global order on atoms escapes. |
+| Exact sector partition | parent-ordered no-tie domain and its five membership/union/disjointness laws | Gives an exact pairwise-disjoint union on the no-tie domain for arbitrary `tMin`. |
+| Two-coordinate representation | real diagonal, selected-coordinate predicate/equivalence and their eight measurable/measure-preserving/null laws | Isolates two literal distinct atom coordinates and proves their equality fiber null by Fubini. |
+| Total tie set | tie set and its five membership/measurability/null/AE laws | The finite union contains exactly noninjective real time tuples and has zero ambient `dt_M` volume. |
+| Real (7.5) partition | exact no-tie intersection theorem, layered disjointness and AE union theorem | Requires the lowest layer to be positive for `tMin=0`; full-domain equality is only ambient-volume AE. |
+
+The production source has 582 lines / 25,279 bytes / 34 registered public
+declarations, SHA256
+`f875f59fb1a17076a76a28f3f1fd6446d1b569dabc8acead611f11c711f46403`.
+Strict compilation, named build and all-public audit pass; the audit uses only
+`propext`, `Classical.choice` and `Quot.sound`. Independent semantic
+review is CLOSED PASS. Final staged ten-gate verification passes with 10,183
+build jobs, 1,528 trust-scanned files, 1,527 production modules, 3,137 import
+edges, 11,746 public axiom checks and 13,899 blueprint declarations. The
+646-line, 57,328-byte log has SHA256
+`a9dac346c04c8032c88c2aa2927c458a7df6ee762a7088494d58a110dafabb02`
+and ends with `All local verification checks passed.`
+
+This map supplies no singular-kernel null transport, state-dependent schedule
+fold, compatibility support, Markov claim, equation (7.15), equation (7.13),
+Proposition 7.5 or Theorem 1.
 ## CYCLE 338: Definition-7.3 state-kernel recursion source map (2026-09-14)
 
 Locked source: Definition 7.3, Remark 7.4 and Proposition 7.5 proof part 3,

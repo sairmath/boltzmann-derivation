@@ -1333,6 +1333,7 @@ import Boltzmann.Molecule.Definition73RegularContactKernel
 import Boltzmann.Molecule.Definition73SharedBondReadAfterWrite
 import Boltzmann.Molecule.Definition73SharedBondStateUpdate
 import Boltzmann.Molecule.Definition73TopOutputInsertion
+import Boltzmann.Molecule.Definition75AllScheduleTimePartition
 import Boltzmann.Molecule.Definition75ChronologicalTimeSector
 import Boltzmann.Molecule.DeletedClusterGraph
 import Boltzmann.Molecule.DeletedClusterGraphComponents

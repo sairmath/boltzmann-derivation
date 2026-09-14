@@ -37122,6 +37122,65 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 339: all-schedule no-tie partition of the real time domain (2026-09-14)
+
+Base: verified C338 at `0cc6f51`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Proposition 7.5 proof part 2, especially equations (7.10)--(7.13) and the
+sum over all total orders on printed pages 65--66, was reread in full.
+
+`Definition75AllScheduleTimePartition.lean` gives an explicit finite carrier
+for every C336 atom linearization. A representation equivalence identifies
+the schedule structure with exactly the subtype of all
+`Fin atomCount ≃ Atom` equivalences that extend `Precedes child parent`.
+No quotient carrier or single chosen linear extension replaces this family.
+
+For an injective real time tuple that is strictly ordered along `Precedes`,
+a local order lifted through the tuple constructs an increasing atom
+enumeration. It is proved to be the unique schedule whose chronological
+sector contains that tuple. The resulting ordering sectors have an exact
+pairwise-disjoint union equal to the every-event-after-`tMin`,
+parent-ordered, no-tie domain. The construction also covers empty and
+singleton atom carriers without an extra acyclicity premise; inconsistent
+premises remain uninhabited rather than becoming axioms.
+
+The time-tie boundary is handled on the literal real `dt_M` carrier. An
+explicit `Fin 2` equivalence isolates any two distinct atom coordinates,
+a measurable equivalence identifies them with `ℝ × ℝ`, and Fubini proves
+the diagonal null. The exact finite union of pairwise equality sets is
+measurable and null, hence real atom times are injective almost everywhere.
+With the explicit positive-lowest-layer premise, real (7.5) intersected with
+the no-tie set is exactly the union of layered chronological sectors at
+`tMin = 0`; the unrestricted real domain is equal to that union only
+almost everywhere for ambient `definition73RealAtomTimeLebesgueVolume`.
+No null-set statement is transported through a contact Dirac fiber.
+
+The production source has 582 lines / 25,279 bytes / SHA256
+`f875f59fb1a17076a76a28f3f1fd6446d1b569dabc8acead611f11c711f46403`.
+All 34 public declarations are registered exactly once in source order in
+both registries; the private decidable-predicate instance is excluded.
+Strict trust-zero production compilation is silent and the named module build
+succeeds with 8,724 jobs. The 39-line, 3,218-byte exact audit source has SHA256
+`685e06a907aa1ec23978f8d56fe9276884fe65d7a2b9b61c8241c4b257aaa8e4`;
+its 96-line, 4,665-byte output has SHA256
+`c89f45838c23e5dc9cd1b10154ea98c5cd10e39b227a2d06df1b05cbb15883e7`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+Independent review of all carrier, orientation, empty-carrier and measure
+arguments is CLOSED PASS.
+
+Final staged verification passes all ten gates: 10,183 build jobs, 1,528
+trust-scanned Lean files, 1,527 production modules with 3,137 internal edges,
+11,746 public axiom checks and 13,899 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,328-byte log has SHA256
+`a9dac346c04c8032c88c2aa2927c458a7df6ee762a7088494d58a110dafabb02`
+and ends with `All local verification checks passed.` This cycle does not
+identify the pointwise tie boundary with any sector, transport ambient nullity
+under a singular kernel, construct the chronological state transition, prove
+compatibility support or Markov normalization, establish (7.15), equation
+(7.13), Proposition 7.5 or Theorem 1. The pre-existing edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
 ## CYCLE 338: descendant-first state kernels with exact compatibility restriction (2026-09-14)
 
 Base: verified C337 at `e1fb7f5`. The locked v3 paper remains SHA256
