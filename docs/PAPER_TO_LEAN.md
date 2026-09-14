@@ -19461,6 +19461,59 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 303: marked orbit average source map (2026-09-14)
+
+Locked source: Definition 3.3, Definition 5.7(2c), equation (5.42),
+Remark 5.13, Proposition 5.16, Remark 5.17 and equations (5.65)--(5.66)
+on printed pages 27 and 44--54 of the v3 paper. The implementation base is
+verified C302 at
+`3f666c66959a22157171246b97a3acd4a12f2a55`.
+
+`Definition514MarkedExactFRelabeling.lean` maps the dependent pair consisting
+of an exact Definition-5.7 representative and the literal previous-label set
+used in (5.61). `Definition514MarkedExactFAtRootIso.previous_mem_map` is the
+representation bridge for the marking; the quotient is therefore a marked
+Definition-3.3 class rather than the unmarked molecule class.
+`Definition514MarkedComponentDecoderNaturality.lean` carries that bridge
+through the canonical residual and discarded-single restrictions.
+
+`Definition514MarkedPenroseSummandNaturality.lean` maps equation (5.42) on the
+literal marked carrier. `Definition514MarkedOrderPreservingIso` adds exactly
+the within-component order implication from Definition 5.7(2c). Its
+naturality theorems consume the explicit equation-(5.15) carrier theorem and
+integrability proofs; they do not assert that a raw term is constant on the
+coarser marked Definition-3.3 class. This preserves Remark 5.13's warning.
+
+`Definition514MarkedNormalizedOrbitAverage.lean` maps the averaging convention
+of Remark 5.13 for arbitrary root set `Q`. It builds the normalized nonroot
+label carrier, transports `Hprev` by intrinsic marked lines, sums over every
+nonroot-line permutation, divides by the exact nonroot factorial, and proves
+the resulting normalized average descends through the marked quotient. The
+two terminal denominator theorems identify the divisor with the permutation
+cardinality and with `(|M|_p - |Q|)!`.
+
+`Definition514RelabelingCoherentCumulant.natural` is an explicit stronger
+sufficient premise. Proposition 5.16 states carrierwise symmetry and
+`E_∅ = 1`; cross-carrier dependence only on `|H|` is described in Remark
+5.17. The production documentation therefore does not attribute this full
+coherence to Proposition 5.16 alone, does not derive it from carrierwise
+symmetry, and does not encode `E_∅ = 1`.
+
+No declaration in this cycle is mapped as the completed equation (5.61),
+Proposition 5.16, (5.65), (5.66), or another numbered result. The missing
+source arrow is the reversible ambient marked-class decomposition into the
+retained marked class, single-root T classes and ordered label allocation,
+followed by summability and eligibility instantiation.
+
+The production set is four modules, 2,534 lines, 124,576 bytes and 126
+ctor/projection-inclusive registered declarations. Strict compilation,
+independent source review, public-declaration existence and axiom checks
+pass.
+
+The staged ten-gate verification ends with
+`All local verification checks passed.` Full-log SHA256:
+`2dd58bc4f0740d32e7a4dec8ed31d3246df092611c908390d9b6e475ad130180`.
+
 ## CYCLE 302: canonical residual root-descent source map (2026-09-14)
 
 Locked source: Definition 5.14 and Remark 5.15 on printed page 49, together

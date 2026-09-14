@@ -37122,6 +37122,83 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 303: marked normalized orbit average and quotient descent (2026-09-14)
+
+Base: verified C302 at
+`3f666c66959a22157171246b97a3acd4a12f2a55`. The locked v3 paper remains
+SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 3.3, Definition 5.7(2c), equation (5.42), Remark 5.13,
+Proposition 5.16, Remark 5.17 and equations (5.65)--(5.66) were independently
+reviewed before the four-module promotion.
+
+`Definition514MarkedExactFRelabeling.lean` retains an exact-F representative
+and the literal finite set `Hprev ⊆ p(M)` as dependent data. Its equivalence
+relation transports both the molecule and marked-line membership, and its
+quotient therefore does not erase the marking needed by (5.61). The module
+also derives covariance of the canonical residual/single component carriers
+through explicit component and restriction equivalences.
+`Definition514MarkedComponentDecoderNaturality.lean` proves the corresponding
+ambient-line decoder formulas, including composition and inverse coherence.
+
+`Definition514MarkedPenroseSummandNaturality.lean` introduces the finer marked
+isomorphism satisfying exactly Definition 5.7(2c)'s within-component order
+condition. Under an explicit `Definition57Equation515CarrierExact` proof and
+the required integrability certificate, it proves covariance of the actual
+marked (5.42) input, Penrose summand, fixed-`Q` weight and the factorized
+equation-(5.29) versions. It does not claim that the raw weight descends
+through the coarser Definition-3.3 marked quotient.
+
+`Definition514MarkedNormalizedOrbitAverage.lean` normalizes nonroot labels for
+an arbitrary literal root set `Q` to the consecutive interval strictly above
+`Q.sup id`, while fixing roots and transporting `Hprev` through intrinsic
+lines. It averages over the complete finite root-fixing nonroot-permutation
+orbit, reindexes corresponding terms by physical-label-preserving
+isomorphisms, proves representative independence after normalization, and
+uses `Quotient.lift` to define the marked class average. The denominator is
+proved both to be the orbit cardinality and exactly
+`(|M|_p - |Q|)!`, hence `(|M|_p - s)!` at `Q = [s]`.
+
+The cumulant interface is intentionally explicit and stronger than
+Proposition 5.16's carrierwise symmetry alone: its naturality also records
+the cross-carrier consistency described in Remark 5.17 as dependence only on
+`|H|`. This coherence is a sufficient premise, not a derived theorem here,
+and the separate condition `E_∅ = 1` is not encoded. Independent review
+caught and corrected the original over-attribution before this freeze.
+
+The four production sources contain 2,534 lines and 124,576 bytes. Their
+individual SHA256 values are recorded in `STATEMENT_FREEZE.md`; the sorted
+four-source checksum-manifest SHA256 is
+`874a29ac582b537eee6a0499422a83e751e53ca66cbc909b76988dab75486329`.
+Their ctor/projection-inclusive APIs contain respectively 31, 11, 31 and 53
+names, for exactly 126 new registered declarations. The umbrella has 1,478
+imports. Fresh build, per-file trust-zero compilation, trust and import
+checks pass; the blueprint contains 12,042 names and the axiom audit contains
+9,889 names using only `propext`, `Classical.choice` and `Quot.sound`.
+
+This closes the marked normalized-orbit quotient seam, not equation (5.61),
+Proposition 5.16 or any numbered result. Still missing are the actual ambient
+marked-class equivalence to a retained marked class, single-root
+Definition-5.11 T classes and an ordered nonroot-label allocation; concrete
+class-series absolute summability; quotient-stable retained eligibility;
+the complete residual `(f^A) \otimes E_Hprev` factor; and instantiation of
+the conditional (5.65)--(5.69) algebra. C612 continues the independent
+O-deletion/disjoint-union route. Ignored C614 now closes the genuine
+representative-level forward component data, including the actual allocation,
+retained marked residual and normalized single-root T classes; its 933 lines
+and 39 public declarations are under independent production review. It does
+not construct the inverse quotient-family equivalence, which still needs the
+exact-F disjoint-union reconstruction and an arbitrary-root retained-class
+normalization bridge. C616 separately works on retained eligibility and
+singleton-root qualification. The pre-existing edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` Its 645-line, 57,292-byte log has
+SHA256
+`2dd58bc4f0740d32e7a4dec8ed31d3246df092611c908390d9b6e475ad130180`.
+
 ## CYCLE 302: canonical residual Definition 5.14 qualification (2026-09-14)
 
 Base: verified C301 at
