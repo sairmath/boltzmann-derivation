@@ -19461,6 +19461,44 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 333: Definition-7.3 edge-output decomposition source map (2026-09-14)
+
+Locked source: Definition 3.6, Definition 7.3(2) and Proposition 7.5 proof
+part 1, especially the two atom top outputs and
+`|p(M)| = |E| - 2|M|`. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Traversal classification | `LineTraversal.eq_incoming_or_exists_top_incidence_of_mem_edges`, `LinePathWellFormed.isBottomEnd_or_exists_top_incidence` | Separates the initial bottom edge from later top-incidence edges and treats an empty line as its singleton empty bottom end. |
+| Two top slots | `topPortAtSlot`, `topEdgeAtSlot` and their zero, one, membership, incidence and injectivity laws | Numbers the two displayed top ports by `Fin 2` and retains their literal raw-edge identities. |
+| Cross-summand separation | `not_isBottomEnd_topEdgeAtSlot`, `definition73TopEdgeAtSlot_injective` | Proves top outputs are not bottom ends and that atom/slot output coordinates are globally unique. |
+| Exact carrier equivalence | `definition73EdgeFromBottomOrTopSlot`, its summand laws, injectivity and surjectivity, `definition73EdgeEquivBottomEndSumTopSlots` and its four coordinate laws | Packages `BottomEnd ⊕ (Atom × Fin 2) ≃ Edge` with explicit inverse behavior; `.symm` gives the paper-facing decomposition direction. |
+| Exact count | `edgeCount_eq_lineCount_add_two_mul_atomCount` | Proves `|E| = |p(M)| + 2|M|`, the addition form of Proposition 7.5's displayed subtraction identity. |
+| Shared-bond retention | `definition73ParentVia_of_topSlot_eq_bottomPort`, `existsUnique_definition73TopSlot_of_bond` | Every bond has one generating top slot, and reuse at a bottom input recovers the exact parent/child orientation without a second coordinate. |
+
+The production source has 432 lines / 17,911 bytes / 27 registered public
+declarations, SHA256
+`e0aa24db51e66c4afaca2ce2a4061d7bbf4ea284c6725acf56dd95bb9e5dd5ca`.
+Strict production compilation is silent and the named module build succeeds.
+The 32-line, 2,725-byte exact audit source has SHA256
+`3b895b49b4ed60b707460cd813d76e96eaaa0a91a01e00a60d648f17f4037e10`;
+its 81-line, 3,923-byte output has SHA256
+`1b79a32ee99965e4eaf38cde4fe3cd5fecab92f8ee0315c17b7e256142a4a691`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+source/carrier review is PASS. Final staged verification passes all ten
+gates: 10,177 build jobs, 1,522 trust-scanned Lean files, 1,521 production
+modules with 3,129 internal edges, 11,556 public axiom checks and 13,709
+blueprint declarations. English checks pass for nineteen documentation files
+and link checks for 379 files with eleven local links. The 646-line,
+57,332-byte log has SHA256
+`ab5948728e68796453646808095ad752f1670d141e225475393e017af8c82dfa`
+and ends with `All local verification checks passed.`
+
+This map is not a measure factorization or atom-wise kernel product. It
+contains no chronological total order, state-dependent kernel composition,
+complete `Delta_n`, equation (7.15), Proposition 7.5 conclusion or Theorem 1.
+
 ## CYCLE 332: Definition-7.3 shared-bond state source map (2026-09-14)
 
 Locked source: Definition 7.3(1)--(4), Remark 7.4 and proof part 3 of
