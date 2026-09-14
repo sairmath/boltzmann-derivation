@@ -19461,6 +19461,44 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 336: Proposition-7.5 atom-linearization source map (2026-09-14)
+
+Locked source: Definition 7.3(3), Remark 7.4(3), and Proposition 7.5 proof
+parts 2--3, especially the auxiliary total order extending the atom partial
+order and the selection of its smallest atom, printed pages 64--66. Locked
+v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Explicit total extension carrier | `Definition73AtomLinearization`, its constructor and projections | Retains an actual equivalence `Fin atomCount ≃ Atom` together with `Precedes child parent → childIndex < parentIndex`. |
+| Coordinate laws | `indexOf`, `atomAt_indexOf`, `indexOf_atomAt`, `indexOf_injective`, `existsUnique_atomAt` | Gives inverse and unique-index facts on the literal atom carrier. |
+| Parent-order consequences | `indexOf_lt_of_precedes`, `indexOf_lt_of_parent`, `indexOf_lt_of_parentVia` | Preserves the exact child-before-parent orientation used in Definition 3.5 and Proposition 7.5. |
+| Shared-edge consequences | `indexOf_lt_of_mem_definition73Incoming_outgoing`, `indexOf_lt_of_topSlot_eq_bottomPort` | Routes C332--C335's literal shared raw-edge coordinates through `ParentVia`; no support cardinality substitutes for the edge witness. |
+| Existence from no return | `ParentAcyclic.definition73AtomLinearization`, `definition73AtomSchedule`, `definition73AtomIndex` and their five inverse/order laws | Uses a proved finite linear extension to choose one schedule. The choice is neither unique nor claimed natural. |
+
+The production source has 247 lines / 10,351 bytes / 22 registered public
+declarations, SHA256
+`de186e4cf3a412c45e47d463036b340f95a1a0a0322bedbe9325b5a3154d9124`.
+Strict production compilation is silent and the named module build succeeds.
+The 27-line, 2,194-byte exact audit source has SHA256
+`5d92d47bbc65f1c7032699c4e7bb37f77caf8414301f6e903277700e09535041`;
+its 66-line, 3,153-byte output has SHA256
+`0637229556c0bf81fa960c595971f28df0f0c80e325567b7cdd156b320272d35`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+order-orientation review is PASS after the choice caveat was made explicit.
+Final staged verification passes all ten gates: 10,180 build jobs, 1,525
+trust-scanned Lean files, 1,524 production modules with 3,132 internal edges,
+11,624 public axiom checks and 13,777 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,338-byte log has SHA256
+`9c2ca02dd2edc39fb0073a18bcdffcd8d547ff9917689d94b52bde72ba287d00`
+and ends with `All local verification checks passed.`
+
+This map supplies no chronological time-domain membership, layer bounds,
+tie-null partition, kernel composition, complete `Delta_n`, equation (7.15),
+Proposition 7.5 or Theorem 1.
+
 ## CYCLE 335: Definition-7.3 shared-bond read-after-write source map (2026-09-14)
 
 Locked source: Definition 7.3(1)--(4), Remark 7.4 and Proposition 7.5 proof

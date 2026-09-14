@@ -14325,6 +14325,50 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 336: atom-linearization handoff (2026-09-14)
+
+Start from verified C335 commit `2c0f5a9`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `Definition73AtomLinearization` whenever Proposition 7.5 needs an
+explicit total order. Its `atomAt : Fin atomCount ≃ Atom` is the carrier
+bridge, and `indexOf_lt_of_precedes` is the only stored ordering promise.
+The `ParentVia`, support-overlap and top-slot/bottom-port variants preserve
+the exact orientation: the child is earlier and the parent is later.
+
+`ParentAcyclic.definition73AtomLinearization` fixes one noncomputably chosen
+linear extension. Do not call it unique or natural, identify it across an
+isomorphism without a proved transport, or infer equality of results obtained
+from different schedules. The paper's proof sums over possible total orders;
+this cycle neither replaces that sum by the chosen schedule nor proves
+schedule independence.
+
+The source has 247 lines / 10,351 bytes / 22 registered declarations, SHA256
+`de186e4cf3a412c45e47d463036b340f95a1a0a0322bedbe9325b5a3154d9124`.
+Strict production compilation is silent and the module build succeeds. The
+27-line, 2,194-byte exact audit source has SHA256
+`5d92d47bbc65f1c7032699c4e7bb37f77caf8414301f6e903277700e09535041`;
+its 66-line, 3,153-byte output has SHA256
+`0637229556c0bf81fa960c595971f28df0f0c80e325567b7cdd156b320272d35`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+order-orientation review is PASS after the choice caveat was made explicit.
+Final staged verification passes all ten gates: 10,180 build jobs, 1,525
+trust-scanned Lean files, 1,524 production modules with 3,132 internal edges,
+11,624 public axiom checks and 13,777 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,338-byte log has SHA256
+`9c2ca02dd2edc39fb0073a18bcdffcd8d547ff9917689d94b52bde72ba287d00`
+and ends with `All local verification checks passed.`
+
+The next safe milestone is the exact `D_tot` chronological time sector from
+paper (7.12), parameterized by an arbitrary schedule and lower time. Prove
+its coordinate laws, openness/measurability, and child-before-parent
+consequence before any state-dependent kernel recursion. Keep the original
+strict associated domain (7.5) and its layer constraints separate: (7.12)
+does not silently contain those bounds. No complete `Delta_n`, (7.15),
+Proposition 7.5 or Theorem 1 is supplied. Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 335: shared-bond read-after-write handoff (2026-09-14)
 
 Start from verified C334 commit `8e64954`; locked-paper SHA256 remains
