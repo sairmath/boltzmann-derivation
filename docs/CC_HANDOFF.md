@@ -14325,6 +14325,30 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 353: scheduled predecessor lower-time handoff (2026-09-14)
+
+Start from verified C352 commit `e1d4915`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition75ScheduledDynamicLowerTime` as the exact fixed-carrier model
+of the paper's recursive lower endpoint. It reads original `tMin` at the first
+schedule position and the immediately preceding atom time later. Use the
+`...next_update_eq_outputTime*` theorems to connect consecutive steps: they
+are the pointwise representation bridge proving `tMin := t_n` after C340's
+mutation.
+
+The next local milestone can instantiate C352 at each schedule index and
+compose the resulting s-finite state kernels in child-before-parent order.
+Its successor must append the current kernel after the earlier prefix. A
+later prefix-support proof must retain the source-dependent lower endpoint
+and use the current-lower stability theorem before transporting complement-
+zero mass.
+
+Do not reset lower at cross-layer transitions or replace it by a maximum.
+Dynamic `ellMin` and its suffix quantifier, deletion/reindexing, strict
+endpoint removal, physical selection, full (7.15) and Proposition 7.5 remain
+separate obligations.
+
 ## CYCLE 352: dynamic-lower state-mutation-kernel handoff (2026-09-14)
 
 Start from verified C351 commit `2b91428`; locked-paper SHA256 remains

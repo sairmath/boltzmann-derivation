@@ -19461,6 +19461,27 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 353: Proposition-7.5 scheduled-lower recursion source map (2026-09-14)
+
+Locked source: Proposition 7.5 proof parts 2--3, equations (7.13)--(7.15),
+printed pages 65--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Immediate predecessor | `definition75ScheduledPreviousIndex` and its five representation laws | Index zero maps to `none`; every positive position maps to the same-carrier index one smaller. |
+| Recursive lower endpoint | `definition75ScheduledDynamicLowerTime` and its zero/previous/consecutive laws | Uses original `tMin` first and the immediate predecessor's stored event time afterwards. |
+| Measurability | `measurable_definition75ScheduledDynamicLowerTime` | Measurable evaluation on the exact fixed phase--time state. |
+| Current-step stability | `definition75ScheduledDynamicLowerTime_update_current` | Reads a distinct predecessor coordinate and uses exact `time_of_ne`. |
+| Successor recursion | the two `...next_update_eq_outputTime*` theorems | The next lower after current mutation is pointwise the current compatible output time by exact `time_self`. |
+
+The production source has 297 lines / 12,754 bytes / 14 registered public
+declarations, SHA256
+`2ee029ef4ff43cb0e0fadab5e06960a27519caaed7e26ea05a0ddde8a275ea93`.
+Dynamic state-kernel scheduling, suffix-local `ellMin`, deletion/reindexing,
+strict-boundary transport, equations (7.13)/(7.15), Proposition 7.5 and
+Theorem 1 remain outside this source.
+
 ## CYCLE 352: Proposition-7.5 dynamic-lower state-kernel source map (2026-09-14)
 
 Locked source: Definition 7.3, equations (7.13)--(7.15), Remark 7.4(3) and

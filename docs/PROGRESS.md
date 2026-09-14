@@ -37122,6 +37122,61 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 353: exact scheduled predecessor lower-time recursion (2026-09-14)
+
+Base: verified C352 at `e1d4915`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Proposition 7.5 proof parts 2--3, especially equations (7.13)--(7.15),
+printed pages 65--67, remain the source boundary.
+
+`Definition75ScheduledDynamicLowerTime.lean` defines the immediate
+predecessor of a position in the retained child-before-parent schedule as an
+`Option` on the same ambient finite carrier. Index zero has no predecessor;
+every positive index has the unique position with natural value one smaller.
+Exact none, some, value, consecutive and strict-order laws keep this
+implementation representation explicit.
+
+The scheduled lower endpoint is the original auxiliary `tMin` at index zero
+and the stored time of the immediate predecessor atom afterwards. It is
+measurable on the exact fixed phase--time state. Processing the current atom
+preserves its own lower endpoint: the positive branch reads a distinct
+earlier coordinate and uses C340's pointwise unequal-atom readback.
+
+The central recursive theorem proves that after mutating the current atom,
+the lower endpoint read by its immediate successor is exactly the current
+compatible output time. This is C340's pointwise own-time readback and not a
+consequence extracted from any aggregate measure identity. The rule is not
+reset at a layer boundary: the next atom's layer window is a separate
+restriction, exactly as in the paper's update `tMin := t_n`.
+
+The paper's auxiliary `ellMin` is not yet updated. A faithful induction must
+make it the removed atom's layer and quantify its lower-layer condition only
+over the retained suffix; that awaits an explicit deleted-carrier
+equivalence. No window kernel, composition, support, strict/closed endpoint
+bridge, deletion/reindexing, equation (7.13), equation (7.15), Proposition
+7.5 or Theorem 1 is claimed.
+
+The frozen production source has 297 lines / 12,754 bytes / SHA256
+`2ee029ef4ff43cb0e0fadab5e06960a27519caaed7e26ea05a0ddde8a275ea93`.
+All 14 public declarations are registered once in source order. Worker and
+root strict trust-zero compilation are silent, the named build succeeds with
+8,726 jobs, and independent full paper/API semantic review is CLOSED PASS.
+The 19-line, 1,502-byte production-import audit source has SHA256
+`f32f257adcdfe56002b7d43e504c1cfc4c3d0f796cf10ad77a80df50c7b74ba4`;
+its 33-line, 1,944-byte output has SHA256
+`82fbccef10f1f9d1ce93fcc918453a01be67cf430483d21ca0cd47e225f408f2`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes with 10,197 build jobs, 1,542 trust-scanned
+Lean files, 1,541 production modules, 3,160 internal import edges, 11,942
+public axiom-audited declarations and 14,095 blueprint declarations. English
+checks pass for nineteen documentation files and link checks for 379 files
+with eleven local links. The 646-line, 57,336-byte log has SHA256
+`a8d4266d403d7be29d409821384f3e80dd38eb9cebfb032fc06f16ff1fe4aded`
+and ends with `All local verification checks passed.` The unrelated edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 352: dynamic-lower exact fixed-state mutation kernels (2026-09-14)
 
 Base: verified C351 at `2b91428`. The locked v3 paper remains SHA256
