@@ -37122,6 +37122,56 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 349: exact stored-time invariant for schedule prefixes (2026-09-14)
+
+Base: verified C348 at `bc72aa1`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3, equations (7.13)--(7.15), Remark 7.4(3) and Proposition 7.5
+proof parts 2--3, printed pages 64--67, remain the source boundary.
+
+`Definition75WindowedPrefixStateInvariant.lean` defines the exact measurable
+state set for a bounded C347 schedule prefix: at every schedule index strictly
+below the bound, the stored time belongs to that atom's own literal closed
+window. The `Fin (atomCount + 1)` bound includes zero and the full atom count;
+the zero set is `univ`, and a successor set is exactly the old prefix set
+intersected with the current atom's C348 stored-time set.
+
+For C340's deterministic fixed-state mutation at index `i`, an exact iff
+proves that the updated state satisfies the successor invariant precisely
+when the input state satisfies the old prefix invariant and the compatible
+output time belongs to the current atom's window. For every earlier index,
+injectivity of `schedule.atomAt` and the strict index inequality establish a
+different atom before the proof uses the explicit `time_of_ne` readback. The
+current coordinate uses the own-time readback. Thus no aggregate support
+identity is used to infer a termwise fact.
+
+This checkpoint is the pointwise invariant needed for scheduled-kernel
+support, not that measure-level result itself. It fixes one `tMin` and one
+original-molecule carrier and proves no physical selector, dynamic endpoint,
+deletion/reindexing, normalization, Markov property, schedule independence,
+full (7.15), Proposition 7.5 or Theorem 1.
+
+The frozen production source has 255 lines / 11,719 bytes / SHA256
+`6b67795cce774ec407087955b97801d0a24b2da116abd2cd432d418c238f2537`.
+All eight public declarations are registered once in source order. Worker and
+root strict trust-zero compilation are silent, the named build succeeds with
+8,734 jobs, and independent semantic review is CLOSED PASS. The 10-line,
+921-byte audit source has SHA256
+`95d63ee9586ae9d8894db303c08ff5f874fefc0dc56cb0a208326a8f9199fdce`;
+its 24-line, 1,245-byte output has SHA256
+`91c3b7d0489935aacee5e66e060d23fb620a121439335753428af4e76d0e0e52`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes all ten gates: 10,193 build jobs, 1,538
+trust-scanned Lean files, 1,537 production modules with 3,153 internal edges,
+11,891 public axiom checks and 14,044 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,332-byte log has SHA256
+`9e15f6b6763245f8c0f7a54198badb9e0f420d1a010267c963dff42d9d1bfeec`
+and ends with `All local verification checks passed.` The unrelated edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 348: exact one-atom closed-window state support (2026-09-14)
 
 Base: verified C347 at `3b7ad6e`. The locked v3 paper remains SHA256

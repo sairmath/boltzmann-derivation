@@ -14325,6 +14325,23 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 349: windowed-prefix state-invariant handoff (2026-09-14)
+
+Start from verified C348 commit `bc72aa1`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition75WindowedScheduledFixedStatePrefixSet` as the exact
+processed-atom invariant. Its successor theorem is a literal intersection,
+and the mutation iff is the authoritative representation step: old processed
+times are preserved one by one through `time_of_ne`, while the current time
+is read from the compatible output.
+
+Do not infer this invariant from an aggregate measure statement. The next
+step must prove concentration of each C347 prefix kernel on this set and may
+then specialize the maximal prefix to all atoms. Total mass may remain below
+one. Dynamic lower endpoints, deletion/reindexing and physical events are
+still separate.
+
 ## CYCLE 348: one-atom state-support handoff (2026-09-14)
 
 Start from verified C347 commit `3b7ad6e`; locked-paper SHA256 remains
