@@ -14325,6 +14325,48 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 324: Definition-7.3 regular-contact kernel handoff (2026-09-14)
+
+Start from verified C323 commit `0bbec83`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition73RegularContactKernel` for the strict-incoming local
+composition of the radial-time and flux-vector factors. It accepts
+`(epsilon,z)` and returns a measure on `(time,outgoing phase pair)`. Install
+`isSFiniteKernel_definition73RegularContactKernel` when consuming general
+kernel composition APIs.
+
+The theorem `lintegral_definition73RegularContactKernel` is the exact
+iterated-fiber interface. Under explicit strict incoming contact and radius
+equalities, `definition73RegularContactKernel_eq_dirac` collapses the fiber to
+the actual event-time/serial-output Dirac. Use the separately named zero
+theorem only for the totalized no-strict-contact branch. Neither conclusion
+proves a physical grazing-null statement.
+
+The source has 184 lines / 9,541 bytes / six registered declarations, SHA256
+`4a4ca9c608fb0d6e2c392ad9acd0e030111f3cfa446528b19af599ff4f7ee34e`.
+Strict trust-zero compilation is silent. The 15-line, 514-byte exact audit
+source has SHA256
+`2630c8b90afb7281ee81c6ad026aef1f7cae2aa874c9a5bd26038e8d01440413`;
+its 14-line, 742-byte output has SHA256
+`697d5a7c15e06ff993a3b01a1c9369506b5ed049cc23045299cc4f7dd3b3bfd7`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+composition/order/Jacobian review passes.
+
+Final staged verification passes all ten gates: 10,168 build jobs, 1,513
+trust-scanned Lean files, 1,512 production modules with 3,117 internal edges,
+11,318 public axiom checks and 13,471 blueprint declarations. The 646-line,
+57,336-byte verification log has SHA256
+`d8fa60c8bb9c794ba9a67ea81cbdece67571473d7d21ba48369b7965571da015`
+and ends with `All local verification checks passed.`
+
+Before global use, add an explicit measurable swap from this module's
+`time × phase` output to the paper-facing `phase × time` order. That bridge is
+still only local; actual atom port/time slots, branch-choice independence and
+shared bond coordinates remain separate obligations. Do not call this
+kernel full `Delta_n` or equation (7.15). Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 323: Definition-7.3 radial-time kernel handoff (2026-09-14)
 
 Start from verified C322 commit `ce3ea8a`; locked-paper SHA256 remains

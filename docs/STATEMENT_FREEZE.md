@@ -23221,6 +23221,46 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 324: Definition-7.3 regular-contact kernel statement freeze (2026-09-14)
+
+Base: verified C323 at `0bbec83`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73RegularContactKernel.lean`, 184 lines,
+9,541 bytes, SHA256
+`4a4ca9c608fb0d6e2c392ad9acd0e030111f3cfa446528b19af599ff4f7ee34e`.
+
+The freeze contains the strict-incoming s-finite composition of the genuine
+radial-time and flux-vector kernels for one chosen serial C/O presentation.
+It freezes output order as `time × phase`, the exact iterated lintegral, the
+strict-contact Dirac fiber, the no-strict-contact totalized zero fiber and the
+arbitrary literal time-window evaluation.
+
+The Dirac conclusion retains both the strict incoming premise and actual
+radius equality. The zero conclusion is not frozen as a physical grazing or
+exceptional-set theorem. No endpoint convention is silently changed.
+
+Exactly six public declarations are frozen and registered. Strict trust-zero
+compilation is silent. The 15-line, 514-byte exact audit source has SHA256
+`2630c8b90afb7281ee81c6ad026aef1f7cae2aa874c9a5bd26038e8d01440413`;
+its 14-line, 742-byte output has SHA256
+`697d5a7c15e06ff993a3b01a1c9369506b5ed049cc23045299cc4f7dd3b3bfd7`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+composition/order/Jacobian review is PASS.
+
+Final staged verification passes all ten gates: 10,168 build jobs, 1,513
+trust-scanned Lean files, 1,512 production modules with 3,117 internal edges,
+11,318 public axiom checks and 13,471 blueprint declarations. The 646-line,
+57,336-byte verification log has SHA256
+`d8fa60c8bb9c794ba9a67ea81cbdece67571473d7d21ba48369b7965571da015`
+and ends with `All local verification checks passed.`
+
+This freeze contains no phase-times-time representation bridge, atom-port
+presentation, branch-choice independence, shared-bond gluing, physical
+collision-indicator equivalence, full `Delta_n`, equation (7.15), `I_M`,
+Proposition 7.5 or Theorem 1.
+
 ## CYCLE 323: Definition-7.3 radial-time kernel statement freeze (2026-09-14)
 
 Base: verified C322 at `ce3ea8a`. Locked-paper SHA256:

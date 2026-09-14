@@ -11714,3 +11714,9 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.Molecule.definition73RadialTimeKernel
 #print axioms Boltzmann.Molecule.definition73RadialTimeKernel_mass_ne_top
 #print axioms Boltzmann.Molecule.isSFiniteKernel_definition73RadialTimeKernel
+#print axioms Boltzmann.Molecule.definition73RegularContactKernel
+#print axioms Boltzmann.Molecule.isSFiniteKernel_definition73RegularContactKernel
+#print axioms Boltzmann.Molecule.lintegral_definition73RegularContactKernel
+#print axioms Boltzmann.Molecule.definition73RegularContactKernel_eq_dirac
+#print axioms Boltzmann.Molecule.definition73RegularContactKernel_eq_zero
+#print axioms Boltzmann.Molecule.setLIntegral_definition73RegularContactKernel
