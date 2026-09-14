@@ -23221,6 +23221,44 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 347: windowed-scheduled-state-kernel statement freeze (2026-09-14)
+
+Base: verified C346 at `f9e5a0c`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition75WindowedScheduledStateKernel.lean`, 387 lines,
+18,459 bytes, SHA256
+`123407b65e3f5127ed4d78fc46b5dc46b6f7af64cf501391b0b17cc59dbd584c`.
+
+The freeze contains the exact windowed atom transition at every schedule
+index, its `indexOf` readback and s-finiteness, the literal `List.ofFn`
+representation with length/get/member laws, all bounded prefixes with exact
+zero/successor/fiber/`lintegral` direction, and the full maximal-prefix
+composition. Prefix and full s-finiteness, including the empty molecule, are
+frozen.
+
+All geometric, schedule and fixed-state dependencies are explicit. One fixed
+`tMin` and one unchanged original-molecule carrier are frozen at every step.
+No dynamic endpoint, deletion/reindexing, event selector, compatibility
+support, normalization, Markov property, schedule independence, full (7.15),
+Proposition 7.5 or Theorem 1 is frozen.
+
+Exactly 16 public declarations are frozen and registered once in source
+order. Worker and root strict trust-zero compilation, named build, exact
+audit and independent semantic review pass. The audit source has 18 lines /
+1,744 bytes / SHA256
+`e75e5b09b9e7b06c2b3611938dd5ff8b691c230509cc2c28882f663869eb7542`;
+its 48-line, 2,460-byte output has SHA256
+`39497e31c66baf2ce7d72d7a554f157eca9e7199be6565304188bc5e8ac35ccc`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Final staged
+ten-gate verification passes with 10,191 build jobs, 1,536 trust-scanned
+files, 1,535 production modules, 3,150 import edges, 11,871 public axiom
+checks and 14,024 blueprint declarations. The 646-line, 57,326-byte log has
+SHA256
+`87df549325d925618a207903e9b86bb8b35478215ea78b61e8548a4e15e176a7`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 346: scheduled-kernel-s-finiteness statement freeze (2026-09-14)
 
 Base: verified C345 at `73eac16`. Locked-paper SHA256:
