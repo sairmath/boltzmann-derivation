@@ -19461,6 +19461,36 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 338: Definition-7.3 state-kernel recursion source map (2026-09-14)
+
+Locked source: Definition 7.3, Remark 7.4 and Proposition 7.5 proof part 3,
+especially the descendant-first sequential integration on printed pages
+64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| State-dependent update | `definition73StateUpdateJointKernel`, `definition73StateUpdateKernel` and their five fiber/integral/s-finite laws | Couples a local output kernel with the old state through `compProd` and a measurable deterministic update. |
+| Forward recursion direction | `definition73ForwardKernelComposition` and its four laws | Executes the list from left to right and proves the exact successor bind/integral formula. It does not yet choose the schedule list. |
+| Literal fixed state | `Definition73LocalPhaseTimeOutput`, `Definition73FixedPhaseTimeState`, the forgetful map and measurability law | Retains all-edge phases, actual atom times and the proof that supplied fixed-end phases are unchanged. |
+| Raw atom fiber | raw all-edge/fixed-state atom kernels and four apply/s-finite laws | Reads the existing ordered incoming pair and uses the already constructed regular-contact phase--time kernel. |
+| Exact compatibility restriction | compatible output set/subtype, measurability/embedding laws, compatible kernel and its four restriction/mass laws | Ambient pushforward equals the raw fiber restricted to the fixed-compatible locus. The loss of mass remains visible. |
+
+The production source has 456 lines / 21,485 bytes / 32 registered public
+declarations, SHA256
+`93d6b81b5d73031950e6c4e4295ec31eaa5cb42c4077d9a23dbddefbe26efcb2`.
+Strict compilation, named build and all-public audit pass; the audit uses only
+`propext`, `Classical.choice` and `Quot.sound`. Independent semantic
+review is CLOSED PASS. Final staged ten-gate verification passes with 10,182
+build jobs, 1,527 trust-scanned files, 1,526 production modules, 3,136 import
+edges, 11,712 public axiom checks and 13,865 blueprint declarations. The
+646-line, 57,328-byte log has SHA256
+`309c1d71e2ae7a23009dcc8199956c166a8f9fcc555fc3c41e72654cb952ae78`
+and ends with `All local verification checks passed.`
+
+No fixed-state mutation, scheduled full fold, compatibility support, Markov
+claim, complete `Delta_n`, equation (7.15), Proposition 7.5 or Theorem 1 is
+mapped here.
 ## CYCLE 337: Proposition-7.5 chronological-sector source map (2026-09-14)
 
 Locked source: Proposition 7.5 proof parts 2--3, equations (7.11)--(7.15),
