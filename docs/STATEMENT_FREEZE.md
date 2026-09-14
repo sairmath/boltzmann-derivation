@@ -23221,6 +23221,47 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 310: marked raw-term provenance statement freeze (2026-09-14)
+
+Base commit:
+`92a16be0c84333cc3f88ca4893bc614bc783d0f8`. Locked paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+
+- `Definition514MarkedPenroseRawTermProvenance.lean`: 775 lines,
+  40,185 bytes, SHA256
+  `b08d6ff79bdb2117f7f86505baa7f4c94fcb8eb1242e6e7b5e4ff481c5c973dc`.
+
+The single-source checksum-manifest SHA256 is
+`0956513fe740a37a995cad6a9bc0933f23435c38cbadc67da38aafe5c9fbd3aa`.
+The exact public census is 24 authored names plus ten audited structure
+constructor/projection names, for 34 registrations in each public registry.
+
+The frozen provenance is pointwise on every genuine marked nonroot
+permutation and retains exact integrability and coordinate data. It proves
+the unmarked fixed-carrier class average equals the actual marked orbit
+average and supplies the retained and single canonical component endpoints.
+The root-coordinate bridge is an explicit equivalence induced by the exact
+root-label-set theorem.
+
+The orbit-collapse predicate and its adapter are frozen only as strong
+conditional diagnostics. They are not consequences of order-preserving
+equation-(5.15) covariance and are not paper assumptions. No nonconstant
+orbit reindexing, global equation (5.61), Proposition 5.16 or Theorem 1 is
+frozen. The production closure has no Scratch import. Independent semantic
+review, strict trust-zero compilation and all 34 public axiom checks pass with
+only `propext`, `Classical.choice` and `Quot.sound`. The unrelated
+`docs/PARALLEL_WORK_SPLIT.md` edit is excluded.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,148 jobs, checked 1,492
+umbrella modules and 3,091 internal edges, trust-scanned 1,493 Lean files,
+audited 10,730 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,883 blueprint
+declarations. The log has 646 lines and 57,327 bytes; SHA256:
+`5340c4ea9f061f1f514dc341bed9ba716f2a253ce2c25cb28e7ddce4cc17154d`.
+
 ## CYCLE 309: terminal summand carrier statement freeze (2026-09-14)
 
 Base commit:

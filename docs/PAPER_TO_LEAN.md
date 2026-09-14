@@ -19461,6 +19461,36 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 310: marked raw-term provenance source map (2026-09-14)
+
+Locked source: Definition 5.7(2c), equation (5.15), equation (5.42), Remark
+5.13 and the component-average part of equations (5.61)--(5.69) on printed
+pages 40 and 44--54 of the v3 paper. The implementation base is verified
+C309 at `92a16be0c84333cc3f88ca4893bc614bc783d0f8`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Fine-carrier equation-(5.15) covariance | `definition514MarkedEquation542UncheckedPenroseWeight_natural` | The actual unchecked marked weight is natural under a marked order-preserving isomorphism; target integrability and cumulant pullback are derived. It says nothing about arbitrary nonroot permutations. |
+| Pointwise raw-term provenance | `Definition514MarkedPenroseRawTermProvenance`, `definition514Remark513Average_eq_markedEquation542OrbitAverage` | Every genuine marked permutation term is identified pointwise with one unmarked raw function. The resulting fixed-carrier average equals the actual marked orbit average; aggregate equality is not assumed termwise. |
+| Definition-5.11 quotient endpoint | `definition514PaperRootMarkedExactFToExactF`, `definition514Definition511FRemark513Average_eq_markedOrbitAverage` | Forgetting the marking on an exact paper-root representative reaches the existing exact-F class. Under pointwise provenance its quotient average equals the marked orbit average. |
+| Canonical retained and single endpoints | `definition514CanonicalRetainedComponentClassAverage_eq_actualOrbitAverage`, `definition514CanonicalSingleComponentClassAverage_eq_actualOrbitAverage` | The actual retained and each normalized-single class average are tied to their corresponding normalized marked orbit. Neither orbit is replaced by one selected representative term. |
+| Exact root-coordinate chart | `definition514MarkedRootConfigurationLabelEquiv`, `definition514CanonicalRetainedNormalizedRootLabels`, `definition514CanonicalSingleNormalizedRootLabels` | Intrinsic root lines are bijective with the literal root-label set using the exact `roots` theorem. Root configurations are transported through this equivalence. |
+| Strong diagnostic orbit collapse | `Definition514MarkedPenroseOrbitCollapsesToScalar`, `Definition514CanonicalMarkedPenroseRawTermBridgeData.toClassAverageBridge` | Pointwise constancy on all root-fixing permutations implies factorial collapse and recovers C307's scalar adapter. This condition is not equation (5.15), not a paper premise and not the correct route to (5.61). |
+
+The production source contains 775 lines, 40,185 bytes and 34 exact new
+public declarations. The remaining source arrow is an orbit-retaining
+finite-family reindexing compatible with independently chosen components,
+followed by the global series identity. No completed equation (5.61),
+Proposition 5.16 or Theorem 1 is mapped here.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,148 jobs, checked 1,492
+umbrella modules and 3,091 internal edges, trust-scanned 1,493 Lean files,
+audited 10,730 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,883 blueprint
+declarations. The log has 646 lines and 57,327 bytes; SHA256:
+`5340c4ea9f061f1f514dc341bed9ba716f2a253ce2c25cb28e7ddce4cc17154d`.
+
 ## CYCLE 309: terminal summand carrier source map (2026-09-14)
 
 Locked source: Definition 5.7(2b) and the component reconstruction used in
