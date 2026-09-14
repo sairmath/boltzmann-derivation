@@ -23221,6 +23221,48 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 328: Definition-7.3 actual phase-attachment statement freeze (2026-09-14)
+
+Base: verified C327 at `5d5eace`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73AllEdgePhaseAttachment.lean`, 404 lines,
+17,145 bytes, SHA256
+`3dbeee19e1c84bacb4c76b035776440c51d65a3ea3249d73ac685e1939d99b96`.
+
+The freeze contains actual bottom/top `portEdge` pairs, their all-edge phase
+readers, and all component and measurability laws. It also contains exact
+local kernel input and output readers, with diameter unchanged and the event
+time read at the literal atom.
+
+Direct presentation covariance is frozen as equality. Simultaneous-swap
+covariance is frozen as exchange of both input and output phase pairs while
+diameter and time remain fixed. Combining those laws with C327 freezes the
+actual-input phase-before-time local fiber as equal in the direct case and as
+the correctly oriented output-swap pushforward in the swapped case. The
+general two-presentation dichotomy retains `LinePathWellFormed` explicitly.
+
+Exactly 39 public declarations are frozen and registered. Strict production
+compilation is silent. The 49-line, 2,085-byte exact audit source has SHA256
+`22b977e66344061175d185b68b21904c67898a6bb5025f41a1b6764387f58b7b`;
+its 117-line, 6,267-byte output has SHA256
+`b4fe902f2e017096a88bd81c00c91225b0d6a594ce7620ce0bb476a84b4f091c`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Two independent
+semantic/API reviews are PASS, and the import closure contains no
+`Molecule.Cutting.*`. Final staged verification passes all ten gates: 10,172
+build jobs, 1,517 trust-scanned Lean files, 1,516 production modules with
+3,123 internal edges, 11,425 public axiom checks and 13,578 blueprint
+declarations. The 646-line, 57,320-byte verification log has SHA256
+`edcdfed7a02502a6f0cf82e52a4ec4d988710e54628aa9059bb9e3461de3d844`
+and ends with `All local verification checks passed.`
+
+The all-edge/real-time product is frozen only as a reader carrier, not the
+paper's `E_*` integration carrier. This freeze contains no phase insertion,
+fixed-parameter fiber bridge, global presentation choice, atom-wise product,
+shared-bond gluing, complete `Delta_n`, equation (7.15), `I_M`, Proposition
+7.5 or Theorem 1.
+
 ## CYCLE 327: Definition-7.3 simultaneous branch-swap statement freeze (2026-09-14)
 
 Base: verified C326 at `09c2d5a`. Locked-paper SHA256:
