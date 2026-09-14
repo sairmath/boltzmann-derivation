@@ -19461,6 +19461,35 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 309: terminal summand carrier source map (2026-09-14)
+
+Locked source: Definition 5.7(2b) and the component reconstruction used in
+the fourth part of Proposition 5.16's proof on printed pages 40 and 52--53 of
+the v3 paper. The implementation base is verified C308 at
+`59e3fce12a57f226029efebd5d45496fc400b7e2`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Atom and line fibers of either terminal summand | `definition57TerminalDisjointUnionClusterAtomEquiv_inl`, `definition57TerminalDisjointUnionClusterAtomEquiv_inr`, `definition57TerminalDisjointUnionClusterLineEquiv_inl`, `definition57TerminalDisjointUnionClusterLineEquiv_inr` | Each exact subtype equivalence computes to the raw left/right injection. Wrong-summand membership is excluded directly. |
+| Bottom- and top-end fibers | `definition57TerminalDisjointUnionClusterBottomEndEquiv_inl`, `definition57TerminalDisjointUnionClusterBottomEndEquiv_inr`, `definition57TerminalDisjointUnionClusterTopEndEquiv_inl`, `definition57TerminalDisjointUnionClusterTopEndEquiv_inr` | Endpoint carriers are obtained from the actual raw edge coproduct and endpoint predicates, with no cardinality or nonempty assumption. |
+| Link fibers and existing edge/port value laws | `definition57TerminalDisjointUnionClusterLinkEquiv_inl`, `definition57TerminalDisjointUnionClusterLinkEquiv_inr`, `definition57TerminalDisjointUnionClusterEdgeEquiv_inl_val`, `definition57TerminalDisjointUnionClusterPortEquiv_inr_val` | All seven carrier maps are tied to literal ambient injections. Primitive link incidence and other commuting laws are not inferred from these carrier maps. |
+| Seven-carrier packaging | `Definition57DeletedClusterSevenCarrierEquiv`, `definition57TerminalDisjointUnionClusterSevenCarrierEquiv_inl`, `definition57TerminalDisjointUnionClusterSevenCarrierEquiv_inr` | The package contains exactly seven equivalences and their composition operation. It is not a `Definition57ExactClusterCarrierIso` or reconstruction-family witness. |
+| Actual recursive terminal target | `definition57LeftTerminalClusterToRecursiveTargetSevenCarrierEquiv`, `definition57RightTerminalClusterToRecursiveTargetSevenCarrierEquiv` | Composition with `AllODeletion.disjointUnionToCMoleculeTargetIso` reaches the concrete target chosen by the combined deletion. Arbitrary-deletion confluence and source-map coherence are not asserted. |
+
+The production source contains 1,479 lines, 72,574 bytes and 56 exact new
+public declarations. Remaining arrows are all primitive commuting laws,
+selected-target cluster-image equality, combined deletion edge/line maps,
+the resulting complete reconstruction family and the Penrose operator
+product. No Proposition 5.16 or Theorem 1 conclusion is mapped here.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,147 jobs, checked 1,491
+umbrella modules and 3,090 internal edges, trust-scanned 1,492 Lean files,
+audited 10,696 public declarations using only `propext`,
+`Classical.choice` and `Quot.sound`, and checked 12,849 blueprint
+declarations. The log has 646 lines and 57,387 bytes; SHA256:
+`961c889a7acf516f40796c1b5aecc4941e75bff649aa7be97c1307aeb2725708`.
+
 ## CYCLE 308: independent marked-component source map (2026-09-14)
 
 Locked source: Definition 5.14 and the fourth part of Proposition 5.16's
