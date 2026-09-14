@@ -37122,6 +37122,64 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 315: terminal summand primitive structure factorization (2026-09-14)
+
+Base: verified C314 at `b593a7f`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+This cycle closes the concrete primitive carrier transport needed beneath
+Definition 5.7(2b)'s disconnected-component factorization on printed page 41.
+It does not identify that structural transport with the Penrose operator
+identity (5.14).
+
+Five production modules first prove that `Precedes` is preserved and
+reflected by both literal disjoint-union injections. They package the seven
+selected deleted-cluster carriers and their actual raw maps together with
+atom/edge/port/line incidence, layer and lifespan data, top and bottom ends,
+link endpoints, strict order and root status. The original pathological
+thirty-field dependent record is represented by four smaller certificates;
+this is an elaboration-safe representation change with no lost field or
+widened quantifier.
+
+The ambient adapter constructs all four certificates from an existing exact
+`DeletedClusterCarrierIso`. The left and right summand constructors then use
+the literal coproduct injections. Finally, the actual recursively selected
+terminal target is represented by an exact two-stage factorization: summand
+injection into the canonical terminal union followed by its proved ambient
+target isomorphism. No bare count equality replaces any carrier map.
+
+The direct composite source-to-recursive-target presentation is deliberately
+not asserted. Its remaining source-deletion coherence is isolated on each
+side as exactly three named fields: equality of the recursive target cluster
+image, selected-cluster edge-map naturality and selected-cluster line-map
+naturality. The edge and line quantifiers range only over the selected
+deleted-cluster subtypes.
+
+The five sources contain 1,031 lines and 49,785 bytes. Their SHA256 values in
+dependency order are:
+
+- `52053addeb32c9457b8554a527b092b1386f6e28f27fcb750e5ebe3d39370622`;
+- `a64cdd31c47e7a9db3ac56498e57604c129da11fb38ee270f1b3d9defe537f04`;
+- `f4364fea747eba470d7b69a4127f7f538422d276783a406c55f36feb4dae6157`;
+- `39e5530fe268927f7c6e356176fcb2acd4460553b3b62d20d2750dbf61a4d13f`;
+- `21033dc905e035dd5e9379d721f46a39db6f3a699ad02bc16c15ae5e66cb1b0f`.
+
+Exactly 77 public declarations, including generated structure constructors
+and projections, are registered once in both registries. Sequential
+production strict compilation and an exact 77-name audit pass using only
+`Classical.choice`, `Quot.sound` and `propext`. All ten shared gates pass:
+10,158 build jobs, 1,502 production modules,
+1,503 trust-scanned Lean files, 3,106 internal import
+edges, 11,072 public axiom checks and 13,225
+blueprint declarations. The final verification log ends with
+`All local verification checks passed.` and has SHA256
+`1279e7e73f9dc851c242f1eac3cb5d5149be8c16a7dedf3b7f5bf444805d37d8`.
+
+This cycle proves no direct composite primitive equivalence, no recursive
+cluster-image or source-map coherence field, no exact-`F` closure, no
+operator factorization (5.14), Proposition 5.16 or Theorem 1. The
+pre-existing `docs/PARALLEL_WORK_SPLIT.md` edit remains preserved and
+unstaged. No push is authorized.
+
 ## CYCLE 314: Definition 7.3 carriers, strict domain and normalization (2026-09-14)
 
 Base: verified C313 at `964b8ad`. The locked v3 paper remains SHA256

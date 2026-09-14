@@ -14325,6 +14325,37 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 315: terminal summand structure handoff (2026-09-14)
+
+Start from verified C314 commit `b593a7f`. Production adds five modules from
+`Definition57TerminalPrecedes` through
+`Definition57TerminalTargetStructureFactorization`.
+
+Use `Definition57DeletedClusterPrimitiveStructureEquiv` as the complete
+primitive selected-cluster package. Its four nested certificates retain the
+seven real carriers/maps, incidence, layers/lifespans/ends and
+link/order/root data. Use the left/right terminal summand constructors for
+literal coproduct injections, and `.ofCarrierIso` for an ambient molecule
+isomorphism. The final left/right factorization theorems connect a terminal
+summand to the actual recursive target in two exact stages.
+
+Do not silently compose these stages into a source-deletion theorem. The
+remaining boundary is exactly
+`Definition57LeftTerminalSummandSourceDeletionCoherence` and its right
+counterpart: target-cluster image equality plus edge- and line-map
+naturality, quantified only on the selected cluster. These fields are not
+proved in this cycle.
+
+The sources total 1,031 lines / 49,785 bytes / 77 registered declarations.
+Sequential strict compilation, exact public audit and all ten shared gates
+pass: 10,158 jobs, 1,502 modules, 1,503 trust
+files, 3,106 edges, 11,072 axiom-audited declarations and
+13,225 blueprint declarations. Final log SHA256:
+`1279e7e73f9dc851c242f1eac3cb5d5149be8c16a7dedf3b7f5bf444805d37d8`.
+This is structural support for Definition
+5.7(2b), not equation (5.14), Proposition 5.16 or Theorem 1. Preserve and
+exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 314: Definition 7.3 domain and normalization handoff (2026-09-14)
 
 Start from verified C313 commit `964b8ad`. Production adds
