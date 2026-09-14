@@ -67,8 +67,9 @@ what moves is the particle line assigned to it:
   `M~_(k+1,0)` met by the old line inside the component `c`;
 * `ascReached` and `ascDrops` are the printed "in play" and "drops out of
   play" conditions, and `ascNeverEnters` is the printed start exception;
-* Remark 10.5(i) is used only once, on the component-to-line map, exactly as
-  printed.
+* Remark 10.5(i) is used on the component-to-line map, exactly as printed --
+  at three places: when a component enters the ascent, when it is carried one
+  level up, and in the drop count.
 
 The exceptions are counted as cardinalities of actual finite objects: the
 `Nat.card` of the subtype of components that drop out at one step is bounded
@@ -84,8 +85,8 @@ inputs `2 R_k` and `(Gamma + 1) R_k` and nothing else.
 each one carrying the bound `(2 Gamma + 4) R`, and all six are PROVED there
 out of
 `ascPLAscentOfRefinement` below; none of them is an assumption any more.  The
-six instances are `pabPLSurvivors`, `pabPLAscentIoi` (used twice, for
-`M~_>zU` and for `M~_>zD`), `pabPLClosed`, `pabPLHalfOpen` and
+six instances are `pabPLSurvivors`, `pabPLAscentIoi` for `M~_>zU`,
+`pabPLAboveD` for `M~_>zD`, `pabPLClosed`, `pabPLHalfOpen` and
 `pabPLMiddleWithoutY` of that file.  What each supplies is the fields of
 `ascRefinementInputs` for its own atom set, together with Proposition
 12.9(1), Proposition 12.9(3), which `b1213Hypotheses` already carries as
@@ -116,7 +117,7 @@ as the printed auxiliary set `extra`; and `M~_(zD:zU) \ Y` is reached from
    `Boltzmann/Molecule/Cutting/Prop1213Bounds.lean`.  Nothing here proves any
    of them.
 2. The field `ascContext.rline_subset_occurs` is the printed inclusion
-   `r(M_l') subset p(M_{l'+1})` of Proposition 10.4(5)-(6).  It is a field,
+   `r(M_l') subset p(M_{l'+1})` of Proposition 10.4(6).  It is a field,
    not a theorem, because the ascent is indexed by bare natural numbers here.
    For `RawIncidence.LayerData` it is a consequence of the definitions of
    `LineCrossesAt` and `LineOccursAt`, and `ascLineCrossesAt_occursAt_succ`
@@ -273,7 +274,7 @@ structure ascContext (M : RawIncidence) where
   printed "by dividing each layer `l' > l1` into thin layers". -/
   ground_cover : ∀ a ∈ ground, ∃ k, lo ≤ k ∧ k ≤ hi ∧
     (a ∈ zeroThin k ∨ a ∈ posThin k)
-  /-- Proposition 10.4(5)-(6), the printed
+  /-- Proposition 10.4(6), the printed
   `r(M_l') subset p(M_{l'+1})`. -/
   rline_subset_occurs : ∀ k, lo ≤ k → k < hi → rline k ⊆ occurs (k + 1)
   /-- Proposition 12.9(6), printed page 137: "each connected component of
@@ -871,7 +872,7 @@ theorem ascPLAscent (C : M.ascContext) (extra : Finset M.Atom) (bound : ℕ)
   refine le_trans ?_ (ascNatCardMissing_le C)
   exact ascNatCardMono _ _ fun _ hcc => hcc.1
 
-/-! ## Proposition 10.4(5)-(6) for layer data
+/-! ## Proposition 10.4(6) for layer data
 
 The one field of `ascContext` that is not a printed proposition of Section 12
 is `rline_subset_occurs`.  For `RawIncidence.LayerData` it is a consequence of
@@ -879,7 +880,7 @@ Definition 3.18, so a caller building an `ascContext` from layer data never
 has to assume it. -/
 
 /-- A particle line crossing into `M_k` occurs in `M_{k+1}`: the printed
-`r(M_l') subset p(M_{l'+1})` of Proposition 10.4(5)-(6). -/
+`r(M_l') subset p(M_{l'+1})` of Proposition 10.4(6). -/
 theorem ascLineCrossesAt_occursAt_succ {data : LayerData M} (p : M.Line)
     (layer next : AtomLayer data.bounds) (hnext : next.1 = layer.1 + 1)
     (h : data.LineCrossesAt p layer) : data.LineOccursAt p next := by
@@ -1011,15 +1012,18 @@ structure ascRefinementInputs (M : RawIncidence) {data : LayerData M}
 /-- **The ascent of (12.17) for a refined molecule.**  Every law of
 `ascContext` is discharged here: Proposition 12.9(6) from
 `RawIncidence.tr129ClauseSix`, Proposition 12.9(7) from
-`RawIncidence.tr129clauseSevenHolds_of_notMem`, Proposition 10.4(5)-(6) from
+`RawIncidence.tr129clauseSevenHolds_of_notMem`, Proposition 10.4(6) from
 `ascLineCrossesAt_occursAt_succ`, and the printed "by dividing each layer
 `l' > l1` into thin layers" from Definition 12.8's index bound.
 
 At the lowest level of the ascent only the thin layers at or above the bottom
 cut are used: below the cut the level contributes no thin layer of `M~_(l,0)`
 and no particle line of `p(M_l)` at all, so the printed step of Proposition
-12.9(7) is simply not taken there.  That level still enters the ascent
-through Proposition 12.9(6), which is what puts a component into play. -/
+12.9(7) is simply not taken there.  When the cut is nonzero that level also
+contributes no component to the ascent at all, because its `zeroThin` and
+`occurs` are empty and Proposition 12.9(6) is then empty-quantified there; the
+components that would have entered at the bottom level are counted instead as
+the start exception `ascNeverEnters`, so the accounting is unchanged. -/
 noncomputable def ascContextOfRefinement (M : RawIncidence)
     {data : LayerData M} (R : data.Refinement) (gamma : ℕ)
     (ground : Finset M.Atom) (lo hi : AtomLayer data.bounds) (cut : ℕ)

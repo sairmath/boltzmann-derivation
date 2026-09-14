@@ -1,6 +1,6 @@
 import Boltzmann.Molecule.Cutting.Section122
 import Boltzmann.Molecule.Cutting.Lemma127Cycle
-import Boltzmann.Molecule.Clusters
+import Boltzmann.Molecule.Definition320
 
 /-!
 # Definition 12.8 as a construction, and Proposition 12.9(1)-(5)
@@ -13,7 +13,15 @@ structure `LayerData.Refinement` whose guarantees are the assumed fields of
 This file runs the deletion process of Definition 12.8(1) as an actual finite
 process, builds the thin layer assignment of Definition 12.8(1)-(2) out of the
 proved Lemma 12.7 (`RawIncidence.cyc127_lemma127`), and proves Proposition
-12.9(1)-(5) of the object so constructed.
+12.9(1), (3), (4) and (5) of the object so constructed.
+
+Proposition 12.9(2) is NOT proved here.  It is derived from two named
+predicates that stand for two printed inputs, Proposition 10.4(4) and the
+rho-accounting sentence of the printed proof; neither is proved anywhere in
+this repository.  The refinement built here refines one single layer, so the
+`forest` field of `LayerData.Refinement.WellFormed`, which quantifies over the
+thin layers of every layer, is out of reach of it; no `WellFormed` is built
+here either.
 
 Definition 12.8 (Layer refining), printed page 137, verbatim:
 
@@ -44,7 +52,7 @@ Definition 12.8 (Layer refining), printed page 137, verbatim:
 > refined, we identify it with `(l', 0)`.  Note that the original layer `l'`
 > precisely contains all the thin layers `(l', k)`.  For any `z` and `x`, we
 > define `M~_z` to be the set of atoms with thin layer `z`; the associated
-> notions `M~_(z:x)`, `M~_[z:x]` etc. are defined similarly."
+> notions `M~_(z:x)`, `M~_[z:h]` etc. are defined similarly."
 
 Proposition 12.9, printed pages 137-138, verbatim:
 
@@ -165,24 +173,70 @@ model: a deletion step replaces the surviving atom set `S` by `S.erase o`, and
 the two replacement bonds of Definition 8.1(1) are simply absent.  This is
 recorded as a gap in the list below.
 
+## The two circuit ranks below are different numbers
+
+Two Definition 3.13 numbers occur below and they must not be confused.
+
+* The `rho` of a *component* of the layer is
+  `RawIncidence.recollisionNumber hbond`, Definition 3.13 evaluated on a set
+  of atoms of `M` counting the bonds of `M` between them.  This is the
+  quantity that Proposition 12.9(2) bounds and that Lemma 12.7 consumes, and
+  it is computed in the surviving-atom model described above.
+* The `rho` of a *cluster* is `MoleculeData.layerClusterRecollisionNumber`,
+  the circuit rank `#bond - #C-atom + 1` of the C-skeleton of the layer
+  restricted to that cluster.  Its vertices are the C-atoms of the layer and
+  its edge identities are the maximal ov-segments of the layer with two
+  retained C-endpoints, so a bond of the cluster that runs through an O-atom
+  is present as the merged bond of Definition 8.1(1), which is what Definition
+  3.11 prescribes and what makes a cluster a C-molecule.
+
+Evaluating Definition 3.13 on the raw C-atoms of a cluster inside `M` itself
+would be a third, wrong, number: every bond of the cluster that runs through
+an O-atom is missing there, while by Proposition 10.4(3) a cycle of a single
+layer is formed by ov-segments joining C-atoms of one cluster, so those merged
+bonds are precisely what carries it.  Both named predicates below use the
+cluster circuit rank, so neither is falsified by a cycle through an O-atom.
+
 ## What is NOT proved here
 
-* The two replacement bonds of Definition 8.1(1); see the paragraph above.
-* The cluster decomposition of Definition 3.11.  As already in `RefinedLayers`,
-  "component containing a cyclic cluster" is read throughout as "cyclic
-  component", which agrees with the printed notion under Proposition 10.4(3).
-* Printed facts (i) and (ii) of Proof part 1.  Both are consequences of
-  Proposition 10.4(3), which this development does not have; they are imposed
-  as legality requirements on a deletion step, see `def128DeletionStep`, which
-  only shrinks the set of legal steps.
+* The two replacement bonds of Definition 8.1(1) inside the surviving-atom
+  model; see the paragraph above.  They are present in the cluster circuit
+  rank, which is computed in the C-skeleton and not in `M`.
+* The cluster decomposition of Definition 3.11 is used for the cluster circuit
+  rank, but "component containing a cyclic cluster" is still read throughout
+  as "cyclic component", as already in `RefinedLayers`; the two agree under
+  Proposition 10.4(3), which this development does not have.
+* Printed facts (i) and (ii) of Proof part 1.  The paper derives (i) from
+  Proposition 10.4(3) and reads (ii) off its construction; neither route is
+  available here.  What survives of them is imposed as the legality
+  requirement `cyclicStays` on a deletion step, see `def128DeletionStep`,
+  which only shrinks the set of legal steps.  The other half of (ii) is not
+  imposed: it is proved in `clr_deletionStep_acyclicFixed`.
 * The printed sentence of Proposition 12.9(2), "the other clusters are trees
   and do not add to the `rho` value, and joining the clusters by O-atoms also
   does not increase the `rho` value": this is the named predicate
   `def128ComponentRankFromCluster`.
 * Proposition 10.4(4) itself: this is the named predicate
   `def128Proposition104Four`.
+* Proposition 10.4(3) is quoted above but appears in no proof.  Two printed
+  steps rest on it and are absorbed by the reading "cyclic cluster = cyclic
+  component": the forest half of Proposition 12.9(4), which becomes the
+  triviality that a set all of whose components are acyclic has circuit rank
+  zero, and printed fact (i) above.
 * Proposition 12.9(6), (7) and (8), which are statements about the particle
   line sets `p(M_l')` and `r(M_l')` and about initial links.
+* No `LayerData.Refinement.WellFormed` is constructed, here or anywhere in the
+  repository.  `LayerData.def128RefinementOfLayer` refines one layer, so for
+  any other layer every atom keeps index `0` and the thin set `(layer2, 0)` is
+  the whole of `atomsAt layer2`, which need not be a forest; the `forest`
+  field of `WellFormed` quantifies over all thin layers and would claim that
+  it is.
+* No legal deletion step is exhibited anywhere in the repository, so nothing
+  here certifies that the process of Definition 12.8(1) can take even one
+  step.  Every statement below about `def128Reaches` would remain true, with
+  `def128_exists_terminal_run` discharged by the reflexive run, if no legal
+  step existed in any model.  This is a repository-wide pattern and not
+  specific to this file.
 
 The cycle-extraction input `RawIncidence.lemma127HasLowestCycleAtom` is not
 assumed anywhere in this file and is not a parameter of anything built here.
@@ -679,7 +733,7 @@ theorem def128_compOf_erase_eq_or_bondAt (M : RawIncidence)
         rcases ih hw with hcase | ⟨bd, hbd, hEq⟩
         · exact Or.inl (hadj.trans hcase)
         · exact Or.inr ⟨bd, hbd, hEq.trans hadj.symm⟩
-  
+
 
 /-- A component of `A.erase a` touches the removed atom when some bond of `A`
 at `a` has its far endpoint in that component. -/
@@ -864,6 +918,150 @@ theorem def128_recollisionNumber_subset_le (M : RawIncidence)
         (M.def128_recollisionNumber_erase_le hbond B x)
 
 
+/-! ## Two printed facts that are consequences of the legality condition
+
+An earlier version of this file carried, as extra fields of a legal deletion
+step, the statement that the component of the deleted O-atom is cyclic and the
+first sentence of printed fact (ii), that a component without a cycle is
+untouched by the deletion.  Neither is an assumption: both are proved below
+out of the legality condition "each deletion disconnects two cyclic clusters"
+alone, so the assumed content of a legal step is smaller than it looks. -/
+
+/-- A component of a selected atom set is closed under the bonds of that
+set. -/
+theorem clr_closedIn_compOf (M : RawIncidence) (S : Finset M.Atom)
+    (x : M.Atom) : M.def128ClosedIn (M.def128CompOf S x) S := by
+  intro u hu v hv hadj
+  have huS : u ∈ S := M.def128_compOf_subset S x hu
+  have h1 : M.def128CompOf S u = M.def128CompOf S x :=
+    M.def128_compOf_eq_of_mem hu
+  have h2 : M.def128CompOf S u = M.def128CompOf S v :=
+    M.def128_compOf_eq_of_bondAdjacent huS hv hadj
+  rw [← h1, h2]
+  exact M.def128_self_mem_compOf hv
+
+/-- Erasing an atom outside the component of `x` leaves that component
+unchanged. -/
+theorem clr_compOf_erase_eq (M : RawIncidence) (S : Finset M.Atom)
+    {o x : M.Atom} (hx : x ∈ S) (hox : o ∉ M.def128CompOf S x) :
+    M.def128CompOf (S.erase o) x = M.def128CompOf S x := by
+  classical
+  have hxA : x ∈ M.def128CompOf S x := M.def128_self_mem_compOf hx
+  have hclosedS : M.def128ClosedIn (M.def128CompOf S x) S :=
+    M.clr_closedIn_compOf S x
+  have hsubS : M.def128CompOf S x ⊆ S := M.def128_compOf_subset S x
+  have hsubS' : M.def128CompOf S x ⊆ S.erase o := by
+    intro y hy
+    exact Finset.mem_erase.mpr ⟨fun hcon => hox (hcon ▸ hy), hsubS hy⟩
+  have hclosedS' : M.def128ClosedIn (M.def128CompOf S x) (S.erase o) := by
+    intro u hu v hv hadj
+    exact hclosedS u hu v (Finset.mem_of_mem_erase hv) hadj
+  have e1 := M.def128_compOf_eq_of_closed hsubS hclosedS hxA
+  have e2 := M.def128_compOf_eq_of_closed hsubS' hclosedS' hxA
+  rw [← e2, e1]
+
+/-- Components only grow when the selected atom set grows. -/
+theorem clr_compOf_mono (M : RawIncidence) {A B : Finset M.Atom} (hAB : A ⊆ B)
+    (x : M.Atom) : M.def128CompOf A x ⊆ M.def128CompOf B x := by
+  intro y hy
+  obtain ⟨hyA, hxA, hsame⟩ := (M.def128_mem_compOf A x y).mp hy
+  exact (M.def128_mem_compOf B x y).mpr
+    ⟨hAB hyA, hAB hxA, M.lemma127_sameBondComponentWithin_mono hAB hsame⟩
+
+/-- **Printed fact (ii), first sentence**, printed page 138:
+
+> "Each component of `M_l'` that does not contain a cyclic cluster remain the
+> same after refining."
+
+Once the component of the erased O-atom is known to be cyclic, a component
+that carries no cycle cannot be the component of that O-atom, so the erasure
+happens outside it and leaves it alone.  No further legality condition is
+needed. -/
+theorem clr_compOf_erase_eq_of_isCyclic (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {S : Finset M.Atom} {o : M.Atom}
+    (hsrc : M.IsCyclic hbond (M.def128CompOf S o)) :
+    ∀ x ∈ S.erase o, ¬ M.IsCyclic hbond (M.def128CompOf S x) →
+      M.def128CompOf (S.erase o) x = M.def128CompOf S x := by
+  intro x hx hacyc
+  have hxS : x ∈ S := Finset.mem_of_mem_erase hx
+  refine M.clr_compOf_erase_eq S hxS ?_
+  intro hcon
+  exact hacyc (by rw [← M.def128_compOf_eq_of_mem hcon]; exact hsrc)
+
+/-- The legality condition of Definition 12.8(1) already forces the component
+of the erased O-atom to carry a cycle.
+
+Every cyclic component of `S.erase o` sits inside a component of `S` whose
+circuit rank is at least as large, by `def128_recollisionNumber_subset_le`, so
+it sits inside a cyclic component of `S`.  Were the component of `o` a forest,
+that assignment would be injective -- two cyclic components of `S.erase o`
+inside one component `C` of `S` force `C` to be the component of `o`, since
+otherwise erasing `o` does not touch `C` -- and the number of cyclic
+components could not go up. -/
+theorem clr_isCyclic_compOf_of_splits (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {S : Finset M.Atom} {o : M.Atom}
+    (hsplit : M.cyclicComponentNumber hbond S <
+      M.cyclicComponentNumber hbond (S.erase o)) :
+    M.IsCyclic hbond (M.def128CompOf S o) := by
+  classical
+  by_contra hacyc
+  set S' := S.erase o with hS'
+  have hS'S : S' ⊆ S := Finset.erase_subset _ _
+  have key : ∀ c : M.BondComponent S',
+      M.IsCyclic hbond (M.componentOfClass S' c) →
+      M.IsCyclic hbond (M.def128CompOf S (Quotient.out c).1) ∧
+        o ∉ M.def128CompOf S (Quotient.out c).1 := by
+    intro c hc
+    have hy : (Quotient.out c).1 ∈ S' := (Quotient.out c).2
+    have hclass : M.atomBondComponent S' ⟨(Quotient.out c).1, hy⟩ = c :=
+      M.def128_compOf_out S' c hy rfl
+    have hEq : M.componentOfClass S' c =
+        M.def128CompOf S' (Quotient.out c).1 := by
+      rw [M.def128_compOf_eq_componentOfClass hy, hclass]
+    have hsub : M.def128CompOf S' (Quotient.out c).1 ⊆
+        M.def128CompOf S (Quotient.out c).1 :=
+      M.clr_compOf_mono hS'S _
+    have hmono := M.def128_recollisionNumber_subset_le hbond hsub
+    have hcyc' : M.IsCyclic hbond (M.def128CompOf S' (Quotient.out c).1) := by
+      rw [← hEq]; exact hc
+    have hcycS : M.IsCyclic hbond (M.def128CompOf S (Quotient.out c).1) := by
+      unfold IsCyclic IsRecollisional at hcyc' ⊢; omega
+    refine ⟨hcycS, ?_⟩
+    intro hcon
+    exact hacyc (by rw [M.def128_compOf_eq_of_mem hcon]; exact hcycS)
+  have hcard := Finset.card_le_card_of_injOn
+    (s := (Finset.univ.filter fun c : M.BondComponent S' =>
+      M.IsCyclic hbond (M.componentOfClass S' c)))
+    (t := (Finset.univ.filter fun c : M.BondComponent S =>
+      M.IsCyclic hbond (M.componentOfClass S c)))
+    (fun c => M.atomBondComponent S
+      ⟨(Quotient.out c).1, hS'S (Quotient.out c).2⟩)
+    ?maps ?inj
+  · unfold cyclicComponentNumber at hsplit
+    omega
+  case maps =>
+    intro c hc
+    rw [Finset.mem_coe, Finset.mem_filter] at hc
+    rw [Finset.mem_coe, Finset.mem_filter]
+    refine ⟨Finset.mem_univ _, ?_⟩
+    rw [← M.def128_compOf_eq_componentOfClass (hS'S (Quotient.out c).2)]
+    exact (key c hc.2).1
+  case inj =>
+    intro c hc c' hc' hEq
+    rw [Finset.mem_coe, Finset.mem_filter] at hc hc'
+    have h1 := key c hc.2
+    have h2 := key c' hc'.2
+    have hcompEq : M.def128CompOf S (Quotient.out c).1 =
+        M.def128CompOf S (Quotient.out c').1 := by
+      rw [M.def128_compOf_eq_componentOfClass (hS'S (Quotient.out c).2),
+        M.def128_compOf_eq_componentOfClass (hS'S (Quotient.out c').2)]
+      exact congrArg (M.componentOfClass S) hEq
+    have e1 := M.clr_compOf_erase_eq S (hS'S (Quotient.out c).2) h1.2
+    have e2 := M.clr_compOf_erase_eq S (hS'S (Quotient.out c').2) h2.2
+    refine M.def128_bondComponent_eq_of_compOf_eq S' ?_
+    exact e1.trans (hcompEq.trans e2.symm)
+
+
 /-! ## Definition 12.8(1): the deletion process
 
 > "(1) Recall all the clusters (i.e. C-molecules) in `M_l'`.  We repeatedly
@@ -886,7 +1084,7 @@ to different components after deletion)", read through the reading of
 "cyclic cluster" as "cyclic component" fixed in `RefinedLayers`: after the
 deletion there is one more cyclic component than before.
 
-The remaining three fields are the printed facts (i) and (ii) of Proof part 1,
+The last field is the second sentence of printed fact (ii) of Proof part 1,
 printed page 138:
 
 > "(i) Deleting any O-atom `o` in `M_l'` always breaks a component of `M_l'`
@@ -895,14 +1093,19 @@ printed page 138:
 >      the same after refining.  Each of the other components after refining
 >      contains a unique cyclic cluster."
 
-`sourceCyclic` is that the deleted O-atom joins two cyclic clusters, so its own
-component carries a cycle; `acyclicFixed` is the first sentence of (ii); and
-`cyclicStays` is the second sentence of (ii), in the form that a component
-which carried a cycle before the deletion still carries one after it, which is
-what fact (i) gives, both pieces of the split containing one of the two
-separated cyclic clusters.  Their printed proofs rest on Proposition 10.4(3),
-which this development does not have, so they are imposed here as requirements
-on a legal step; this only shrinks the set of legal steps. -/
+`cyclicStays` says that a component which carried a cycle before the deletion
+still carries one after it, which is what fact (i) gives, both pieces of the
+split containing one of the two separated cyclic clusters.  Its printed proof
+rests on Proposition 10.4(3), which this development does not have, so it is
+imposed here as a requirement on a legal step; this only shrinks the set of
+legal steps.  It is genuinely needed: in the surviving-atom model the two
+replacement bonds of Definition 8.1(1) are absent, so erasing an O-atom drops
+four bonds and can destroy a cycle outright.
+
+The two remaining printed facts are NOT fields, because they are consequences
+of the five above: that the component of the erased O-atom is cyclic is
+`clr_deletionStep_sourceCyclic`, and the first sentence of (ii) is
+`clr_deletionStep_acyclicFixed`. -/
 structure def128DeletionStep (M : RawIncidence)
     (hbond : M.BondOrientationWellFormed) (S S' : Finset M.Atom)
     (o : M.Atom) : Prop where
@@ -912,19 +1115,37 @@ structure def128DeletionStep (M : RawIncidence)
   isOverlap : M.atomKind o = .O
   /-- The step erases the atom from the surviving set. -/
   erase : S' = S.erase o
-  /-- The erased O-atom joins two cyclic clusters, so its component is
-  cyclic. -/
-  sourceCyclic : M.IsCyclic hbond (M.def128CompOf S o)
   /-- "each deletion disconnects two cyclic clusters `Qj`". -/
   splits : M.cyclicComponentNumber hbond S <
     M.cyclicComponentNumber hbond S'
-  /-- Printed fact (ii): a component without a cycle is untouched. -/
-  acyclicFixed : ∀ x ∈ S', ¬ M.IsCyclic hbond (M.def128CompOf S x) →
-    M.def128CompOf S' x = M.def128CompOf S x
   /-- Printed facts (i) and (ii): both pieces of the split component still
   carry a cycle. -/
   cyclicStays : ∀ x ∈ S', M.IsCyclic hbond (M.def128CompOf S x) →
     M.IsCyclic hbond (M.def128CompOf S' x)
+
+/-- The erased O-atom of a legal step joins two cyclic clusters, so its own
+component carries a cycle.  This is a consequence of the legality condition
+`splits`, not an assumption. -/
+theorem clr_deletionStep_sourceCyclic (M : RawIncidence)
+    {hbond : M.BondOrientationWellFormed} {S S' : Finset M.Atom} {o : M.Atom}
+    (hs : M.def128DeletionStep hbond S S' o) :
+    M.IsCyclic hbond (M.def128CompOf S o) := by
+  refine M.clr_isCyclic_compOf_of_splits hbond ?_
+  rw [← hs.erase]
+  exact hs.splits
+
+/-- Printed fact (ii), first sentence, printed page 138: a component of a
+legal step that carries no cycle is untouched by the deletion.  This is a
+consequence of the fields above, not an assumption. -/
+theorem clr_deletionStep_acyclicFixed (M : RawIncidence)
+    {hbond : M.BondOrientationWellFormed} {S S' : Finset M.Atom} {o : M.Atom}
+    (hs : M.def128DeletionStep hbond S S' o) :
+    ∀ x ∈ S', ¬ M.IsCyclic hbond (M.def128CompOf S x) →
+      M.def128CompOf S' x = M.def128CompOf S x := by
+  intro x hx hacyc
+  have hsrc := M.clr_deletionStep_sourceCyclic hs
+  rw [hs.erase] at hx ⊢
+  exact M.clr_compOf_erase_eq_of_isCyclic hbond hsrc x hx hacyc
 
 /-- One step of the deletion process of Definition 12.8(1), forgetting which
 O-atom was erased. -/
@@ -1084,7 +1305,10 @@ theorem def128_proposition129_one (M : RawIncidence)
 > same after refining."
 
 A component of the terminal set that carries no cycle is already a component of
-the layer before any deletion. -/
+the layer before any deletion.  Each step contributes the derived first
+sentence of (ii), `clr_deletionStep_acyclicFixed`, which is not an assumption;
+the legality field used is `cyclicStays`, the second sentence of (ii) together
+with printed fact (i). -/
 theorem def128_reaches_acyclic_compOf (M : RawIncidence)
     {hbond : M.BondOrientationWellFormed} {S T : Finset M.Atom}
     (h : M.def128Reaches hbond S T) :
@@ -1100,10 +1324,50 @@ theorem def128_reaches_acyclic_compOf (M : RawIncidence)
         exact Finset.mem_of_mem_erase hx
       have hUacyc : ¬ M.IsCyclic hbond (M.def128CompOf U x) := fun hcon =>
         hacyc (hs.cyclicStays x hx hcon)
-      rw [hs.acyclicFixed x hx hUacyc]
+      rw [M.clr_deletionStep_acyclicFixed hs x hx hUacyc]
       exact ih x hxU hUacyc
 
 /-! ## Proposition 12.9(2) -/
+
+/-- The number that the two named predicates below compare against is
+Definition 3.13's `#bond(A) - |A| + #comp(A)` for the cluster, with
+`#comp(A) = 1` because a cluster is one connected component of the layer
+C-skeleton.  Re-exported from `MoleculeData` so that the reading of the two
+predicates can be checked where they are stated. -/
+theorem clr_layerClusterRecollisionNumber_eq_card_excess (data : MoleculeData)
+    (h : data.WellFormed) (layer : AtomLayer data.layers.bounds)
+    (cluster : data.LayerCluster h layer) :
+    data.layerClusterRecollisionNumber h layer cluster =
+      ((data.layerClusterBonds h layer cluster).card : ℤ) -
+        ((data.layerClusterCAtoms h layer cluster).card : ℤ) + 1 :=
+  data.layerClusterRecollisionNumber_eq_card_excess h layer cluster
+
+/-- Every edge counted by that number is a maximal ov-segment of `M` whose two
+retained C-endpoint slots are both present, that is, a bond of the C-molecule
+of Definition 3.11 and not a bond of `M` between two C-atoms.  A segment that
+runs through O-atoms of the layer is therefore counted once, as the merged
+bond of Definition 8.1(1); Definition 3.13 evaluated on the raw C-atoms of the
+cluster inside `M` would drop it. -/
+theorem clr_layerClusterBond_edgeForm (data : MoleculeData)
+    (h : data.WellFormed) (layer : AtomLayer data.layers.bounds)
+    (cluster : data.LayerCluster h layer)
+    (bond : data.LayerClusterBond h layer cluster) :
+    data.incidence.cSkeletonEdgeForm h.linePathWellFormed bond.1.1.1 =
+      .bond :=
+  bond.1.1.2
+
+/-- Proposition 10.4(4)'s "a cluster `Q` or component is cyclic (or
+recollisional) if `rho(Q) > 0`" is decided in the C-skeleton of the layer: the
+cluster rank is zero exactly when that multigraph is a forest.  A cluster
+whose only cycle runs through O-atoms of the layer is therefore cyclic in this
+sense, while Definition 3.13 evaluated on its raw C-atoms inside `M` would not
+see that cycle.  Re-exported from `MoleculeData`. -/
+theorem clr_layerClusterRecollisionNumber_eq_zero_iff (data : MoleculeData)
+    (h : data.WellFormed) (layer : AtomLayer data.layers.bounds)
+    (cluster : data.LayerCluster h layer) :
+    data.layerClusterRecollisionNumber h layer cluster = 0 ↔
+      data.LayerClusterBondGraphIsForest h layer cluster :=
+  data.layerClusterRecollisionNumber_eq_zero_iff_isForest h layer cluster
 
 /-- **Proposition 10.4(4)**, printed page 96, verbatim:
 
@@ -1113,15 +1377,25 @@ theorem def128_reaches_acyclic_compOf (M : RawIncidence)
 
 Proposition 10.4 is not proved anywhere in this development, so its clause (4)
 is this named predicate, taken as an explicit hypothesis by
-`def128_proposition129_two` below.  "Cluster" is Definition 3.11's cluster, as
-formalized by `RawIncidence.cSkeletonClusterAtoms`, and "in each layer `M_l'`"
-is the intersection with the layer `L`. -/
-def def128Proposition104Four (M : RawIncidence)
-    (hbond : M.BondOrientationWellFormed) (hpath : M.LinePathWellFormed)
-    (gamma : ℕ) (L : Finset M.Atom) : Prop :=
-  ∀ cluster : M.CSkeletonCluster hpath,
-    M.recollisionNumber hbond
-      (M.cSkeletonClusterAtoms hpath cluster ∩ L) ≤ (gamma : ℤ)
+`def128_proposition129_two` below.
+
+`Q` ranges over `MoleculeData.LayerCluster`, which is Definition 3.11's
+cluster formed inside the single layer `M_l'`: a connected component of the
+C-skeleton of that layer, whose vertices are the C-atoms of the layer and
+whose edge identities are the maximal ov-segments of the layer with two
+retained C-endpoints.  `rho(Q)` is
+`MoleculeData.layerClusterRecollisionNumber`, the circuit rank
+`#bond - #C-atom + 1` of that connected multigraph, so a bond of `Q` running
+through an O-atom of the layer is counted, as the merged bond of Definition
+8.1(1).  See the module docstring for why Definition 3.13 evaluated on the raw
+C-atoms of `Q` inside `M` is a different and wrong number.
+
+The declaration is placed in the `RawIncidence` namespace, where its name is
+registered, although its subject is a `MoleculeData`. -/
+def def128Proposition104Four (data : MoleculeData) (h : data.WellFormed)
+    (gamma : ℕ) (layer : AtomLayer data.layers.bounds) : Prop :=
+  ∀ cluster : data.LayerCluster h layer,
+    data.layerClusterRecollisionNumber h layer cluster ≤ (gamma : ℤ)
 
 /-- The printed rho-accounting step of **Proposition 12.9(2)**, printed page
 138, verbatim:
@@ -1131,19 +1405,41 @@ def def128Proposition104Four (M : RawIncidence)
 > value, and joining the clusters by O-atoms also does not increase the `rho`
 > value)."
 
-This says that after the deletions the circuit rank of a cyclic component is
-already accounted for by the one cyclic cluster inside it.  The auxiliary
-cluster graph of Definition 3.11, which the printed argument counts with, is
-not available here, so the sentence is this named predicate, taken as an
-explicit hypothesis by `def128_proposition129_two` below. -/
-def def128ComponentRankFromCluster (M : RawIncidence)
-    (hbond : M.BondOrientationWellFormed) (hpath : M.LinePathWellFormed)
-    (S : Finset M.Atom) : Prop :=
-  ∀ x ∈ S, M.IsCyclic hbond (M.def128CompOf S x) →
-    ∃ cluster : M.CSkeletonCluster hpath,
-      M.recollisionNumber hbond (M.def128CompOf S x) ≤
-        M.recollisionNumber hbond
-          (M.cSkeletonClusterAtoms hpath cluster ∩ S)
+This says that after the deletions the circuit rank of a cyclic component `Q`
+of the layer is already accounted for by the one cyclic cluster inside it.
+The auxiliary cluster graph of Definition 3.11, with which the printed
+argument counts, is not available here, so the sentence is this named
+predicate, taken as an explicit hypothesis by `def128_proposition129_two`
+below.
+
+The left-hand side is Definition 3.13 for the component in the surviving-atom
+model, and the right-hand side is the cluster circuit rank of Proposition
+10.4(4) above.  The printed sentence names the unique cyclic cluster of the
+component; this predicate only asks for some cluster of the layer, which is
+the weaker demand, so it is implied by the printed sentence.
+
+An illustration of what the choice of the right-hand side decides, not a
+statement proved here: in the canonical Definition 12.8 picture of a cyclic
+cluster whose cycle runs through one O-atom, `n1 - n2 - n3 - o - n1`, the
+component `{n1, n2, n3, o}` has `4 - 4 + 1 = 1` and the cluster `{n1, n2, n3}`
+has, in the C-skeleton where the segment `n3 - o - n1` is one bond,
+`3 - 3 + 1 = 1`, so the predicate reads `1 <= 1`.  Evaluating Definition 3.13
+on the raw C-atoms `n1, n2, n3` inside `M` instead gives `2 - 3 + 1 = 0`, and
+the predicate would read `1 <= 0`.  Proposition 10.4(3) says a cycle of a
+single layer is formed by ov-segments joining C-atoms of one cluster, so a
+cycle through an O-atom is the ordinary case and not a corner case.
+
+The declaration is placed in the `RawIncidence` namespace, where its name is
+registered, although its subject is a `MoleculeData`. -/
+def def128ComponentRankFromCluster (data : MoleculeData)
+    (h : data.WellFormed) (layer : AtomLayer data.layers.bounds)
+    (T : Finset data.incidence.Atom) : Prop :=
+  ∀ x ∈ T, data.incidence.IsCyclic h.bondOrientation
+      (data.incidence.def128CompOf T x) →
+    ∃ cluster : data.LayerCluster h layer,
+      data.incidence.recollisionNumber h.bondOrientation
+          (data.incidence.def128CompOf T x) ≤
+        data.layerClusterRecollisionNumber h layer cluster
 
 /-- **Proposition 12.9(2)**, printed page 137, verbatim:
 
@@ -1153,23 +1449,25 @@ def def128ComponentRankFromCluster (M : RawIncidence)
 
 The two inputs are the named predicates above: Proposition 10.4(4) itself, and
 the printed sentence that passes from a component to the cyclic cluster inside
-it.  What is proved here is the passage from the cluster inside the terminal
-set `T` to the same cluster inside the original layer `L`, which is the
-circuit-rank monotonicity `def128_recollisionNumber_subset_le`; "component
-containing a cyclic cluster" is read as "cyclic component" as everywhere in
-this development. -/
-theorem def128_proposition129_two (M : RawIncidence)
-    (hbond : M.BondOrientationWellFormed) (hpath : M.LinePathWellFormed)
-    (gamma : ℕ) {L T : Finset M.Atom} (hTL : T ⊆ L)
-    (h104 : M.def128Proposition104Four hbond hpath gamma L)
-    (hcluster : M.def128ComponentRankFromCluster hbond hpath T) :
-    ∀ x ∈ T, M.IsCyclic hbond (M.def128CompOf T x) →
-      M.recollisionNumber hbond (M.def128CompOf T x) ≤ (gamma : ℤ) := by
+it.  Both speak about the same clusters of the same layer and about the same
+cluster circuit rank, so the printed derivation is the transitivity of `<=`
+and nothing else is proved here.  "Component containing a cyclic cluster" is
+read as "cyclic component" as everywhere in this development.
+
+The terminal set `T` is unconstrained: the statement holds for whatever set of
+surviving atoms the two hypotheses are supplied for. -/
+theorem def128_proposition129_two (data : MoleculeData) (h : data.WellFormed)
+    (gamma : ℕ) (layer : AtomLayer data.layers.bounds)
+    {T : Finset data.incidence.Atom}
+    (h104 : def128Proposition104Four data h gamma layer)
+    (hcluster : def128ComponentRankFromCluster data h layer T) :
+    ∀ x ∈ T, data.incidence.IsCyclic h.bondOrientation
+        (data.incidence.def128CompOf T x) →
+      data.incidence.recollisionNumber h.bondOrientation
+        (data.incidence.def128CompOf T x) ≤ (gamma : ℤ) := by
   intro x hx hcyc
   obtain ⟨cluster, hle⟩ := hcluster x hx hcyc
-  refine le_trans hle (le_trans ?_ (h104 cluster))
-  exact M.def128_recollisionNumber_subset_le hbond
-    (Finset.inter_subset_inter (Finset.Subset.refl _) hTL)
+  exact hle.trans (h104 cluster)
 
 /-- **Proposition 12.9(2)**, printed page 137: "in particular Lemma 12.7 is
 applicable in Definition 12.8".
@@ -1468,7 +1766,16 @@ Printed page 138:
 Both halves at once, for every value of the refined index: a component of a
 thin layer is a component of the part of one component of the terminal set
 carrying that index, which is a forest by
-`def128_isForestIn_component_filter`. -/
+`def128_isForestIn_component_filter`.
+
+Only the half for `k >= 1` has content.  For `k = 0` the statement is a
+triviality of the reading "cyclic cluster = cyclic component" adopted
+throughout: `def128ThinIndex` assigns `0` precisely to the atoms of the
+components that carry no cycle, so the thin layer `(l', 0)` is a union of
+components of circuit rank zero.  The printed justification for that half,
+"is a forest because it does not contain any cyclic cluster (cf. Proposition
+10.4 (3))", is the step that the adopted reading absorbs; Proposition 10.4(3)
+is used nowhere in this file. -/
 theorem def128_isForestIn_thinSet (k : ℕ) :
     M.IsForestIn hbond (M.def128ThinSet hbond hacyclic gamma hrank k) := by
   classical
@@ -1934,9 +2241,15 @@ verbatim:
 > "(4) `M~_(l',0)` is a forest, and the number of components of `M~_(l',0)` is
 > not more than the number of components of `M_l'` before refining."
 
-The forest half is `RawIncidence.def128_isForestIn_thinSet` again; the
-component count is `RawIncidence.def128_bondComponentNumber_thinSet_zero_le`,
-which uses printed fact (ii) along the whole execution. -/
+The forest half is `RawIncidence.def128_isForestIn_thinSet` again, where for
+the index `0` it is a triviality of the adopted reading of "cyclic cluster";
+see the docstring there.  The component count is
+`RawIncidence.def128_bondComponentNumber_thinSet_zero_le`, which runs
+`RawIncidence.def128_reaches_acyclic_compOf` along the whole execution.  That
+uses the legality field `cyclicStays`, which is printed fact (i) together with
+the second sentence of (ii), and the first sentence of (ii) in the derived
+form `RawIncidence.clr_deletionStep_acyclicFixed`, which is not an
+assumption. -/
 theorem def128_proposition129_four
     (hreach : M.def128Reaches hbond (data.atomsAt layer) T) :
     M.IsForestIn hbond
@@ -2024,32 +2337,34 @@ theorem def128_exists_terminal_layer_run (data : LayerData M)
 hypothesis that `LayerData.def128Refinement` consumes, so the whole of
 Definition 12.8 is carried out from the two printed inputs of Proposition
 12.9(2): Proposition 10.4(4) and the rho-accounting sentence of its proof.
-Nothing else is assumed about the refinement. -/
-noncomputable def def128RefinementOfLayer (data : LayerData M)
-    (hbond : M.BondOrientationWellFormed)
-    (hacyclic : M.ParentAcyclic)
-    (hpath : M.LinePathWellFormed) (gamma : ℕ)
-    (layer : AtomLayer data.bounds) {T : Finset M.Atom}
-    (hreach : M.def128Reaches hbond (data.atomsAt layer) T)
-    (h104 : M.def128Proposition104Four hbond hpath gamma (data.atomsAt layer))
-    (hcluster : M.def128ComponentRankFromCluster hbond hpath T) :
-    data.Refinement :=
-  data.def128Refinement hbond hacyclic gamma layer
-    (M.def128_proposition129_two hbond hpath gamma
-      (M.def128_reaches_subset hreach) h104 hcluster)
+Nothing else is assumed about the refinement.
 
-/-- The refinement built from the printed inputs deletes exactly the O-atoms
-removed by the execution. -/
-theorem def128_refinementOfLayer_deleted (data : LayerData M)
-    (hbond : M.BondOrientationWellFormed)
-    (hacyclic : M.ParentAcyclic)
-    (hpath : M.LinePathWellFormed) (gamma : ℕ)
-    (layer : AtomLayer data.bounds) {T : Finset M.Atom}
-    (hreach : M.def128Reaches hbond (data.atomsAt layer) T)
-    (h104 : M.def128Proposition104Four hbond hpath gamma (data.atomsAt layer))
-    (hcluster : M.def128ComponentRankFromCluster hbond hpath T) :
-    (data.def128RefinementOfLayer hbond hacyclic hpath gamma layer hreach h104
-      hcluster).deleted = data.atomsAt layer \ T := rfl
+The surviving set `T` is an argument, and it is the caller who ties it to the
+deletion process by `LayerData.def128_exists_terminal_layer_run`; the printed
+inputs no longer need it to be reachable, because both of them now speak about
+the clusters of the layer and not about `T`.
+
+No `LayerData.Refinement.WellFormed` is produced: this refines one layer only,
+and the `forest` field of `WellFormed` quantifies over the thin layers of every
+layer.  See the module docstring. -/
+noncomputable def def128RefinementOfLayer (mol : MoleculeData)
+    (h : mol.WellFormed) (gamma : ℕ)
+    (layer : AtomLayer mol.layers.bounds) {T : Finset mol.incidence.Atom}
+    (h104 : RawIncidence.def128Proposition104Four mol h gamma layer)
+    (hcluster : RawIncidence.def128ComponentRankFromCluster mol h layer T) :
+    mol.layers.Refinement :=
+  mol.layers.def128Refinement h.bondOrientation h.parentAcyclic gamma layer
+    (RawIncidence.def128_proposition129_two mol h gamma layer h104 hcluster)
+
+/-- The refinement built from the printed inputs deletes exactly the atoms of
+the layer that the surviving set leaves out. -/
+theorem def128_refinementOfLayer_deleted (mol : MoleculeData)
+    (h : mol.WellFormed) (gamma : ℕ)
+    (layer : AtomLayer mol.layers.bounds) {T : Finset mol.incidence.Atom}
+    (h104 : RawIncidence.def128Proposition104Four mol h gamma layer)
+    (hcluster : RawIncidence.def128ComponentRankFromCluster mol h layer T) :
+    (def128RefinementOfLayer mol h gamma layer h104 hcluster).deleted =
+      mol.layers.atomsAt layer \ T := rfl
 
 end LayerData
 

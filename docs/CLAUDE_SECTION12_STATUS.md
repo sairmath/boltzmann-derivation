@@ -164,69 +164,82 @@ Proposition 12.2 clause by clause:
 
 ## Remaining gaps
 
-Updated after the second delivery batch and three adversarial review passes.
+Updated after the third delivery batch (commit `4860b9a`) and four adversarial
+review passes.
 
-*Closed since the first batch.* Lemma 12.7 is now unconditional
-(`cyc127_lemma127`); Definition 12.8's deletion is an actual terminating run
-(`def128_exists_terminal_run`); Proposition 12.9(1), (2), (5), (6), (7) and the
-forest halves of (3) and (4) are proved; Lemma 12.6, Proposition 12.10,
-Proposition 12.5's three Choices, Proposition 12.11's (12.15) to (12.22),
-Proposition 12.13's component bounds, Proposition 12.15(1), (2), (3a), (3b) and
-the S1/S2/S3 core of (3c), Proposition 12.17 in both branches, and the four
-previously missing clauses of Proposition 11.24 are proved. Definition 12.14
-Option 1 and Option 2 are real terminating executions, and `opt1UDMolecule`
-CONSTRUCTS a `UDMolecule` from the Option 1 execution. Proposition 12.2(1) now
-holds for DOWN as well as UP, and Proposition 12.2(4) no longer carries the
-dichotomy hypothesis.
+*Closed in the third batch.*  Six things that were assumptions are now
+theorems.  The post-refining (PL) ascent, which both Proposition 12.13 and
+(12.17) assumed, is proved in `PLAscentRecursion.lean`, and all six of its
+fields are deleted from Proposition 12.13's hypothesis record and discharged.
+Lemma 12.7 clause (i) now delivers the printed "tree": `TreeSplitting` carries
+a `fibers_connected` field through `ofForest`, `glue` and the two transport
+lemmas, and `def128FibersConnected` -- previously an assumption about an
+arbitrarily chosen splitting -- is proved.  The cycle-extraction assumption
+`lemma127HasLowestCycleAtom` has left this development entirely: 132 use sites
+and 14 binders now carry `ParentAcyclic`, the Definition 3.1(5b) certificate
+every molecule has, and two theorems lost the hypothesis outright.
+Proposition 12.9(8) is proved.  Proposition 12.15(3b)'s two remaining
+sentences and (3c)'s UD connection bound are proved on the molecule Option 1
+constructs.  Proposition 11.24 clause 2 is restated to the printed reading and
+its first-entry/first-exit construction is proved rather than assumed.
 
-*Structural inputs owed by Section 10, unchanged.* Proposition 10.4 is not
-formalized anywhere in this repository. Its clauses enter as named hypotheses:
-(2) as `NoTwoOvSegments`; (3) as `p125Prop104Three`, `p125NoCycleThrough`,
-`l126BothCAtoms`, `def128Proposition104Four`; (5), (7), (9) as
-`tr129Prop104SevenComponents`, `tr129Prop104SevenLines`, `tr129Prop104Nine`,
-`P1124Ascent`; Remark 10.5 as `b1213Remark105`, `c1215Remark105`,
-`plHypotheses.line_meets_unique`; Remark 10.6 as `o1215Remark106`. Definition
-3.11's cluster decomposition likewise (`P125Joining`,
-`def128ComponentRankFromCluster`).
+*Two deliberate departures from the printed constants, both recorded in the
+modules that carry them.*
+
+1. Proposition 12.9(8) is proved with the bound `6R`, not the printed `2R`.
+   Definition 8.1(1) says that deleting an O-atom removes it and its four edges
+   and ADDS two replacement bonds.  The surviving-atom model of this
+   development never adds them, so an O-atom's four bond neighbours can remain
+   in four distinct components and the printed factor `2` is unobtainable.
+   What is provable is `6`, via "at most four bond neighbours" plus "at most
+   two particle lines through an atom".
+2. Proposition 12.17's Proof part 1 is delivered with `rho'''/16`, not the
+   printed `rho'''/8`.  The printed argument starts from the `rho'''/4`
+   particle lines of Proposition 12.15(1c), then loses those whose atom lies in
+   a `{4}` molecule, and routes others through a `{33A}` branch for which the
+   paper states no bound at all.  `rho'''/8` is therefore not derivable from
+   the printed inputs; the exceptional term is carried explicitly instead.
+
+*Structural inputs owed by Section 10.*  Proposition 10.4 is not formalized
+anywhere in this repository, and neither are Remarks 10.5 and 10.6.  Their
+clauses enter as named hypotheses throughout Section 12 -- `NoTwoOvSegments`
+for 10.4(2); `p125Prop104Three`, `p125NoCycleThrough`, `l126BothCAtoms`,
+`def128Proposition104Four` for 10.4(3); `tr129Prop104SevenComponents`,
+`tr129Prop104SevenLines`, `tr129Prop104Nine`, `P1124Ascent` and
+`pabAscentInputs` for 10.4(5), (7), (9); `b1213Remark105`, `c1215Remark105`
+for Remark 10.5(i); `o1215Remark106` for Remark 10.6.  Definition 3.11's
+cluster decomposition is likewise carried, as `P125Joining` and
+`def128ComponentRankFromCluster`.  All of this is Section 10's work, not this
+task's.
 
 *Open inside Section 12.*
 
-1. The post-refining (PL) ascent's EXCEPTION COUNT, `b1213PLAscent`. The `|H|`
-   half is proved from Remark 10.5, and `plexcAscent` proves the iteration, but
-   the printed induction needs a recursion assigning to each component and each
-   layer the particle line it has reached; `PLAscentData.step_injOn` asks for
-   injectivity of a line-to-line map, which the printed argument never
-   establishes -- it only uses injectivity of component-to-line. Building that
-   recursion is the single largest remaining piece of Proposition 12.13 and of
-   (12.17).
-2. Proposition 12.9(3) and (4) COMPONENT COUNTS. `Refinement.WellFormed`
-   carries only the forest halves. `Definition128.lean` proves the counts for
-   its own constructed refinement under `def128FibersConnected`, which is the
-   connectedness of the Lemma 12.7 fibres; adding a `fibers_connected` field to
-   `TreeSplitting` and carrying it through `ofForest`, `glue` and the two
-   transport lemmas would discharge it.
-3. Proposition 12.15(3c) IN FULL. The S1/S2/S3 counting is proved; the
-   construction of the two bonds `e` and `e'` from the printed path needs
-   `EntryExit.lean` composed with the Option 1 execution, which is not done.
-4. Proposition 12.15(3b), first and third sentences (the bound on the number of
-   full components of `M_U`, and `#comp(M_D) >= G`).
-5. `Option1Run.lean`: "Y has no fixed end" is proved only in the C-top and
-   C-bottom halves; the bottom ports at O-atoms of `Y` are not covered.
-6. `Proposition1210.lean`: the printed degree-3 argument for the atom `p`
-   ("since `MU` is a forest, `p` has at most one parent in `Sq`") is not
-   formalized, and the `/4` fibre count is abstract pigeonhole over a free type
-   rather than over the particle lines of `M`.
-7. `Prop129Transfer.lean`: `tr129AddBackBound`, the printed "adding back one
-   O-atom at most reduces the number of single particle lines by 2".
-8. `Prop1217Proof.lean`: the printed `rho'''/8` of Proof part 1 is NOT
-   derivable from Proposition 12.15(1) -- the printed argument loses lines to
-   `{4}` molecules and routes others through an unbounded `{33A}` branch. What
-   this development proves is `rho'''/16` with the exceptional term carried
-   explicitly.
-9. The multigraph-cycle equivalence noted in `TreeCount.lean`.
-10. Proposition 12.18 and Section 13 are reserved for another worker and are
-    not touched; Proposition 12.18 appears only as the unchanged obligation
-    `proposition1217Prop1218Obligation`.
+1. Proposition 12.15(3c), the survival of the UD connection.  The printed
+   sentence "we know that `e` remains a UD connection after Option 1" is
+   carried as `tc15SegmentSurvives` and `tc15DownComponentStays`.  Closing it
+   needs every cut of the Option 1 execution checked against the maximal
+   ov-segment containing `e`; `Option1Run.lean` has the zone lemmas this
+   argument uses.
+2. `Option1Run.lean`: "Y has no fixed end" is proved only in the C-top and
+   C-bottom halves that Proposition 12.15(3a) needs.  The bottom ports at
+   O-atoms of `Y` are not covered, because in Definition 8.3(2b) a broken
+   segment always fixes the bottom port of an interior O-atom.  Whether the
+   full printed claim is true in this model is not yet settled.
+3. `Prop1213Bounds.lean`: Remark 10.5(i) for the three trimmed intervals
+   (`remark105ClosedBelowOne`, `remark105HalfOpenBelowOne`,
+   `remark105MiddleOne`).  Remark 10.5(i) for a set is not inherited by a
+   subset, so these cannot be derived from the untrimmed versions.
+4. Proposition 12.10's `#{33A} >= #cyc.comp(MD)/4`.  The printed fibre
+   argument needs particle lines attached to `RawIncidence` atoms, which this
+   layer does not have (`particleLineNumber` lives on `LabeledMolecule`).  The
+   clause has been REMOVED from `p1210_conclusion` rather than assumed, so
+   Proposition 12.10 is delivered without it.
+5. Proposition 12.10: `p1210NoThirtyThreeAIn` and `p1210FirstDegTwoCutIn` are
+   over-quantified across executions, and `p1210OvCycle` records the printed
+   cycle as data rather than extracting it from `IsCyclic`.
+6. Proposition 12.18 and Section 13 are reserved for another worker and are not
+   touched.  Proposition 12.18 appears only as the unchanged obligation
+   `proposition1217Prop1218Obligation`.
 
 ## Interface for the Section 13 consumer
 
@@ -502,6 +515,60 @@ New findings acted on:
     printed per-component hypothesis is stronger than `IsForestIn`. They are
     equivalent, by `p1124_recollisionNumber_eq_sum_components` together with
     Remark 3.14. Corrected.
+
+## Review pass 5
+
+The third delivery batch was committed as `4860b9a` before its new modules had
+been independently reviewed, which broke the rule this project otherwise keeps.
+The review was run afterwards, over the five new modules and the three most
+heavily rewritten ones, with reviewers allowed to compile scratch files in
+order to substantiate a refutation.
+
+Verdicts: `PLAscentRecursion.lean`, `PLAscentBase.lean`, `Prop1213Bounds.lean`,
+`Prop1215ThreeB.lean`, `MultigraphCycle.lean` and `Prop129Transfer.lean` sound
+with notes; `Definition128.lean` and `Prop1215ThreeC.lean` defective.
+
+What the review confirmed, by machine rather than by eye:
+
+* `PLAscentRecursion.lean`, the module that turns the (PL) ascent from an
+  assumption into a theorem, has no defects. The reviewer checked that
+  `b1213PLAscent` is a definition and that all six of its occurrences in
+  Proposition 12.13 are discharged, reproduced the printed constant
+  `(Gamma+1) + 2 + (Gamma+1) = 2 Gamma + 4`, and token-diffed the printed page
+  141 quotation against the extraction.
+* `PLAscentBase.lean` was checked for MOVE FIDELITY against a pre-move build of
+  `Prop1213Bounds.olean` that survived in the scratchpad: importing the old
+  olean and the new module and printing all ten moved declarations gives
+  byte-identical output, statements and proof terms alike. Only four docstring
+  passages differ.
+* `Prop129Transfer.lean`'s departure from the printed constant -- clause (8)
+  with bound `6R` rather than `2R` -- was examined and upheld.
+* `Prop1213Bounds.lean`'s exchange of six hypothesis fields for four was
+  examined and judged honest: the four are printed inputs or standing
+  well-formedness, none is a step of the argument.
+
+New findings acted on:
+
+27. `Definition128.lean`, `def128Proposition104Four` and
+    `def128ComponentRankFromCluster`: the cluster's recollision number is
+    computed in the wrong graph. This was first reported in review pass 3 and
+    the repair then made did not close it. The reviewer located the notion the
+    repository already has, `LayerData.layerClusterRecollisionNumber` of
+    `Definition320.lean`, which is the circuit rank of the cluster's
+    `LayerCSkeletonBond` multigraph, that is Definition 3.11's object with the
+    merged bonds present.
+28. `Prop1215ThreeC.lean`, `tc15EntryExitPath`: the predicate forces the
+    particle line to meet `M~_(zD:zU)`, so the main theorem is vacuous when
+    `zD = z0`. Printed page 149 explicitly allows the other case, "either does
+    not intersect `M~_(zD:zU)`, or intersects a unique component `Z` ...".
+    The reviewer compiled a probe deriving the forced intersection from the
+    predicate.
+29. `PLAscentRecursion.lean` docstrings: Remark 10.5(i) is used three times,
+    not once; the third of the six consumers is `pabPLAboveD`, not a second
+    `pabPLAscentIoi`; the claim that the bottom level still enters the ascent
+    through Proposition 12.9(6) is false when the bottom cut is nonzero; and
+    `r(M_l') subset p(M_{l'+1})` is Proposition 10.4(6), not 10.4(5)-(6).
+    All four corrected.
 
 ## Verification recipe
 

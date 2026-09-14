@@ -131,6 +131,50 @@ fixed-end clauses from the printed preservation argument, the parenthood
 clause from the thin-layer order, and the forest clauses through the printed
 one-bond condition and `forestUnion_isForestIn` of `ForestUnion.lean`.
 
+*The printed sentence "`Y` has no fixed end".*  Printed page 148 asserts more
+than the two C-clauses of (3a): not only that `Y` has no C-top and no C-bottom
+fixed end, but that it has no fixed end at all, hence none at the ports of its
+O-atoms either.  In this project Definition 8.3(2b) puts a fixed end on the
+bottom port of an O-atom whose maximal ov-segment a cut breaks, so the half
+the two C-clauses leave open is a bottom port of an O-atom of `Y`, and the
+threat to it is the deg-2 sweep, which legitimately cuts atoms of
+`M~_{zetaU}` and of `M~_{zetaD}` where Remark 8.7 protects only C-atoms.  The
+full printed claim is nevertheless TRUE in this model, and
+`yfe_segment_subset_ycomp` is the reason: at an O-atom a bottom port and its
+serial partner carry edges of ONE maximal ov-segment, so that segment is at
+the same time the segment at a bottom port of `Y u V` and the segment at a top
+port of `Y u M~_{zetaU}`; the two segment clauses of `Opt1Geometry`, the very
+ones the C-clauses already use and no new hypothesis, trap it in the
+intersection of the two zones, and that intersection is `Y` because `zetaD`
+and `zetaU` are different thin layers.  A surviving atom of `Y` that carries
+no fixed end has degree four (`yfe_degreeIn_four`), so the sweep never reaches
+one, that segment is never broken, and no fixed end ever appears in `Y`:
+`yfe_step_noFixedEndIn` and `yfe_noFixedEndIn_of_reaches`.  The same degree
+count shows that `Y` is never cut at all, `yfe_ycomp_subset_of_reaches`, which
+is the printed "`M_UD` consists of parts of `M~_{zetaU}`, parts of
+`M~_{zetaD}`, and `Y`" with no "parts of" in front of `Y`.
+`yfe_exists_terminal_state_of_isFull` runs Option 1 from a full molecule and
+obtains both conclusions with no fixed-end input at all: on a full molecule
+the printed proviso "if there is none initially" is itself a theorem, since
+every maximal ov-segment at a port of either zone stays inside that zone and
+the refinement kept every atom of both (`yfe_noCTopFixedEndIn_start`,
+`yfe_noCBottomFixedEndIn_start`, `yfe_noFixedEndIn_start`).
+
+Footnote 15 of printed page 148, "each component of `Y` has exactly one bond
+connecting to `M~_{zetaU}`", is NOT used for this.  It speaks of bonds and of
+components, whereas what the argument needs is a statement about maximal
+ov-segments, and the serial passage through an O-atom already supplies that.
+The footnote stays what it is below: an input to the forest clause, recorded
+in the gap list.
+
+Nor does the result depend on the canonical choice `Cut.lean` makes for
+Definition 8.3(2b), which of the two serial ports of an interior O-atom
+carries the fixed end of the simple pair.  That choice decides which port of
+an O-atom of `Y` the two C-clauses leave open, but the maximal ov-segment the
+argument traps inside `Y` is one and the same for both ports of the pair, so
+the opposite convention is settled by the same lemma with the two zones
+exchanged.
+
 *Proposition 12.15(3b), second sentence.*  `opt1_downSet_bond_to_upTarget` is
 "each component in `M_D` must have at least one bond connecting to `M_U`
 (otherwise it would have been cut in Option 1 (iii))" and
@@ -2037,6 +2081,453 @@ theorem opt1_downComponent_alternative (M : RawIncidence)
     have hsum := M.degreeIn_add_card_fixedPortsIn htop hbottom st.remaining b
     exact ⟨b, hb, by omega⟩
   · exact Or.inl hcard
+
+/-! ## The printed sentence "`Y` has no fixed end" -/
+
+/-- No port at an atom of the second set carries a fixed end in the state
+given by the first.  This is Definition 3.2's "no fixed end" localised at an
+atom set and read in a cut state; `NoCTopFixedEndIn` and `NoCBottomFixedEndIn`
+of `Mono.lean` are its two halves at the top and bottom ports of C-atoms, and
+the two halves it adds are the ports of O-atoms. -/
+def yfeNoFixedEndIn (M : RawIncidence) (S X : Finset M.Atom) : Prop :=
+  ∀ p : M.Port, M.portAtom p ∈ X → M.portForm S p ≠ .nonemptyEnd .fixed
+
+/-- An atom of `Y` lies in the zone `Y u M~_{zetaU}`. -/
+theorem yfe_mem_upZone (C : M.Opt1Setup) {a : M.Atom} (ha : a ∈ C.Ycomp) :
+    a ∈ C.upZone := by
+  rw [Opt1Setup.upZone]
+  exact Finset.mem_union_left _ ha
+
+/-- An atom of `Y` lies in the zone `Y u V`. -/
+theorem yfe_mem_downZone (C : M.Opt1Setup) {a : M.Atom} (ha : a ∈ C.Ycomp) :
+    a ∈ C.downZone := by
+  rw [Opt1Setup.downZone]
+  exact Finset.mem_union_left _ ha
+
+/-- **The maximal ov-segment at a bottom port of an O-atom of `Y` stays inside
+`Y`.**
+
+At an O-atom a bottom port and its serial partner carry edges of one maximal
+ov-segment (Definition 3.1(4)), so a single segment is at the same time the
+segment at a bottom port of `Y u V` and the segment at a top port of
+`Y u M~_{zetaU}`.  The two segment clauses of `Opt1Geometry` then trap it in
+the intersection of the two zones, and that intersection is `Y` because an
+atom of `M~_{zetaU}` and an atom of `V` sit in different thin layers. -/
+theorem yfe_segment_subset_ycomp (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C) {p : M.Port} (hp : M.portAtom p ∈ C.Ycomp)
+    (hO : M.atomKind (M.portAtom p) = .O) (hside : M.portSide p = .bottom) :
+    M.segmentAtoms (M.portEdge p) ⊆ C.Ycomp := by
+  classical
+  obtain ⟨q, hq⟩ := M.exists_serialPartner hpath p
+  have hqtop : M.portSide q = .top := by
+    cases hsq : M.portSide q with
+    | top => rfl
+    | bottom => exact absurd (hside.trans hsq.symm) hq.2.1
+  have hqY : M.portAtom q ∈ C.Ycomp := by
+    rw [← hq.1]; exact hp
+  have hdown : M.segmentAtoms (M.portEdge p) ⊆ C.downZone :=
+    hgeom.bottomSegment p (yfe_mem_downZone C hp) hside
+  have hup : M.segmentAtoms (M.portEdge p) ⊆ C.upZone := by
+    rw [M.segmentAtoms_congr (M.sameMaximalOvSegment_of_serialPortsAt hO hq)]
+    exact hgeom.topSegment q (yfe_mem_upZone C hqY) hqtop
+  intro a ha
+  have haU := hup ha
+  have haD := hdown ha
+  rw [Opt1Setup.upZone, Finset.mem_union] at haU
+  rw [Opt1Setup.downZone, Finset.mem_union] at haD
+  rcases haU with hY | hU
+  · exact hY
+  · rcases haD with hY | hV
+    · exact hY
+    · exfalso
+      have hVthin := M.ud_definition1214LayerV_subset C.hbond C.refinement
+        C.zetaD C.zetaU C.Ycomp hV
+      rw [C.refinement.mem_atomsAtThin] at hU hVthin
+      have hlt := hgeom.zeta_lt
+      rw [hVthin.2.symm.trans hU.2] at hlt
+      exact ThinLayer.lt_irrefl _ hlt
+
+/-- An atom carrying no fixed end has degree four: Definition 8.1(2) counts
+the non-fixed ports among the four ports of an atom. -/
+theorem yfe_degreeIn_four (M : RawIncidence) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {S X : Finset M.Atom}
+    (hfree : M.yfeNoFixedEndIn S X) {a : M.Atom} (ha : a ∈ X) :
+    M.degreeIn S a = 4 := by
+  classical
+  have hempty : M.fixedPortsIn S a = ∅ := by
+    rw [Finset.eq_empty_iff_forall_notMem]
+    intro p hp
+    rw [M.mem_fixedPortsIn] at hp
+    exact hfree p (by rw [hp.1]; exact ha) hp.2
+  have hsum := M.degreeIn_add_card_fixedPortsIn htop hbottom S a
+  rw [hempty, Finset.card_empty] at hsum
+  omega
+
+/-- **Cutting off the two zones creates no fixed end in `Y`.**  This is the
+printed "cutting any atom in `M~_{(zetaD:zetaU)}\Y` ... does not create a
+fixed end in `Y`": by Definition 8.3(2b) a new end at a port comes from an
+atom of that port's maximal ov-segment being cut, the segment at a top (resp.
+bottom) port of `Y` stays inside `Y u M~_{zetaU}` (resp. `Y u V`) by
+`Opt1Geometry`, and the cut keeps every atom of those two zones. -/
+theorem yfe_noFixedEndIn_off_zones (M : RawIncidence) {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C) {S T : Finset M.Atom} (hsub : T ⊆ S)
+    (hkeepUp : ∀ b ∈ C.upZone, b ∈ S → b ∈ T)
+    (hkeepDown : ∀ b ∈ C.downZone, b ∈ S → b ∈ T)
+    (hfree : M.yfeNoFixedEndIn S (S ∩ C.Ycomp)) :
+    M.yfeNoFixedEndIn T (T ∩ C.Ycomp) := by
+  classical
+  intro p hp hfix
+  rw [Finset.mem_inter] at hp
+  have hold : M.portForm S p ≠ .nonemptyEnd .fixed :=
+    hfree p (Finset.mem_inter.mpr ⟨hsub hp.1, hp.2⟩)
+  obtain ⟨-, -, b, hb, hbS, hbT⟩ :=
+    M.exists_cut_atom_of_mem_newlyFixedPortsAt hsub
+      ((M.mem_newlyFixedPortsAt S T (M.portAtom p) p).mpr ⟨rfl, hold, hfix⟩)
+  cases hside : M.portSide p with
+  | top =>
+      exact hbT (hkeepUp b
+        (hgeom.topSegment p (yfe_mem_upZone C hp.2) hside hb) hbS)
+  | bottom =>
+      exact hbT (hkeepDown b
+        (hgeom.bottomSegment p (yfe_mem_downZone C hp.2) hside hb) hbS)
+
+/-- **Cutting a deg-2 atom creates no fixed end in `Y`.**  This is the printed
+"cutting ... any subsequent deg 2 atom in `M_U` or `M_D` does not create a
+fixed end in `Y`", and it splits into four cases by the kind of the atom of
+`Y` and the side of the port.
+
+At a C-atom the two clauses of the fixed-end invariant say it, and their
+printed reason is Remark 8.7.  At a top port of an O-atom a broken maximal
+ov-segment carries the free half of the simple pair of Definition 8.3(2b), so
+a fixed end there can only be one the state already had.  At a bottom port of
+an O-atom a broken segment does carry a fixed end, and this is the case the
+two C-clauses leave open; here `yfe_segment_subset_ycomp` confines the segment
+to `Y`, whose surviving atoms all have degree four, so the deg-2 atom being
+cut is not on it. -/
+theorem yfe_noFixedEndIn_erase (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C) {S : Finset M.Atom} {n : M.Atom}
+    (hdeg : M.degreeIn S n = 2)
+    (hTop : M.NoCTopFixedEndIn (S.erase n) (S.erase n ∩ C.upZone))
+    (hBottom : M.NoCBottomFixedEndIn (S.erase n) (S.erase n ∩ C.downZone))
+    (hfree : M.yfeNoFixedEndIn S (S ∩ C.Ycomp)) :
+    M.yfeNoFixedEndIn (S.erase n) (S.erase n ∩ C.Ycomp) := by
+  classical
+  intro p hp hfix
+  rw [Finset.mem_inter] at hp
+  cases hkind : M.atomKind (M.portAtom p) with
+  | C =>
+      cases hside : M.portSide p with
+      | top =>
+          exact hTop p (Finset.mem_inter.mpr
+            ⟨hp.1, yfe_mem_upZone C hp.2⟩) hkind hside hfix
+      | bottom =>
+          exact hBottom p (Finset.mem_inter.mpr
+            ⟨hp.1, yfe_mem_downZone C hp.2⟩) hkind hside hfix
+  | O =>
+      have hpS : M.portAtom p ∈ S := Finset.mem_of_mem_erase hp.1
+      have hold : M.portForm S p ≠ .nonemptyEnd .fixed :=
+        hfree p (Finset.mem_inter.mpr ⟨hpS, hp.2⟩)
+      cases hside : M.portSide p with
+      | top =>
+          by_cases hint : M.SegmentIntact (S.erase n) (M.portEdge p)
+          · refine hold ?_
+            rw [M.portForm_of_intact (hint.mono (Finset.erase_subset n S))]
+            rwa [M.portForm_of_intact hint] at hfix
+          · rw [M.portForm_of_broken_oAtom_top hint hkind hside] at hfix
+            exact EndStatus.noConfusion (EdgeForm.nonemptyEnd.inj hfix)
+      | bottom =>
+          obtain ⟨-, -, b, hb, hbS, hbT⟩ :=
+            M.exists_cut_atom_of_mem_newlyFixedPortsAt
+              (Finset.erase_subset n S)
+              ((M.mem_newlyFixedPortsAt S (S.erase n) (M.portAtom p) p).mpr
+                ⟨rfl, hold, hfix⟩)
+          have hbn : b = n := by
+            by_contra hcon
+            exact hbT (Finset.mem_erase.mpr ⟨hcon, hbS⟩)
+          have hbY : b ∈ C.Ycomp :=
+            M.yfe_segment_subset_ycomp hpath hgeom hp.2 hkind hside hb
+          have h4 := M.yfe_degreeIn_four htop hbottom hfree
+            (Finset.mem_inter.mpr ⟨hbS, hbY⟩)
+          rw [hbn] at h4
+          omega
+
+/-- **The printed sentence "`Y` has no fixed end", one legal step at a time.**
+The four bulk cuts of Option 1 miss both zones, and the two deg-2 loops are
+the printed "any subsequent deg 2 atom in `M_U` or `M_D`". -/
+theorem yfe_step_noFixedEndIn (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C) {st : Opt1State M} {A : Finset M.Atom}
+    {st' : Opt1State M} (hstep : M.Opt1Step C st A st')
+    (hmono : M.Opt1MonoInvariant C st)
+    (hfree : M.yfeNoFixedEndIn st.remaining (st.remaining ∩ C.Ycomp)) :
+    M.yfeNoFixedEndIn st'.remaining (st'.remaining ∩ C.Ycomp) := by
+  classical
+  have hmono' : M.Opt1MonoInvariant C st' :=
+    Opt1Step.opt1MonoInvariant M hpath hacyclic hreg htop hbottom hgeom hstep
+      hmono
+  have hbulk : ∀ Acut : Finset M.Atom, (∀ a ∈ C.upZone, a ∉ Acut) →
+      (∀ a ∈ C.downZone, a ∉ Acut) →
+      M.yfeNoFixedEndIn (st.remaining \ Acut)
+        ((st.remaining \ Acut) ∩ C.Ycomp) := by
+    intro Acut hup hdown
+    refine M.yfe_noFixedEndIn_off_zones hgeom Finset.sdiff_subset ?_ ?_ hfree
+    · exact fun b hb hbS => Finset.mem_sdiff.mpr ⟨hbS, hup b hb⟩
+    · exact fun b hb hbS => Finset.mem_sdiff.mpr ⟨hbS, hdown b hb⟩
+  cases hstep with
+  | detach _ => exact hfree
+  | above _ _ _ =>
+      exact hbulk C.above
+        (fun a ha => (opt1_upZone_not_mem_cuts C hgeom ha).1)
+        (fun a ha => (opt1_downZone_not_mem_cuts C hgeom ha).1)
+  | below _ _ _ =>
+      exact hbulk C.below
+        (fun a ha => (opt1_upZone_not_mem_cuts C hgeom ha).2.1)
+        (fun a ha => (opt1_downZone_not_mem_cuts C hgeom ha).2.1)
+  | outside _ _ _ =>
+      exact hbulk C.outside
+        (fun a ha => (opt1_upZone_not_mem_cuts C hgeom ha).2.2.1)
+        (fun a ha => (opt1_downZone_not_mem_cuts C hgeom ha).2.2.1)
+  | @sweepCut n _ _ hdeg =>
+      exact M.yfe_noFixedEndIn_erase hpath htop hbottom hgeom hdeg
+        hmono'.noTop hmono'.noBottom hfree
+  | sweepStop _ _ => exact hfree
+  | isolated _ _ _ =>
+      exact hbulk C.isolated
+        (fun a ha => (opt1_upZone_not_mem_cuts C hgeom ha).2.2.2)
+        (fun a ha => (opt1_downZone_not_mem_cuts C hgeom ha).2.2.2)
+  | @closingCut n _ _ hdeg =>
+      exact M.yfe_noFixedEndIn_erase hpath htop hbottom hgeom hdeg
+        hmono'.noTop hmono'.noBottom hfree
+  | closingStop _ _ => exact hfree
+
+/-- The printed sentence travels along an execution of Option 1. -/
+theorem yfe_noFixedEndIn_of_reaches (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C) {st fin : Opt1State M}
+    (hreach : M.Opt1Reaches C st fin) (hmono : M.Opt1MonoInvariant C st)
+    (hfree : M.yfeNoFixedEndIn st.remaining (st.remaining ∩ C.Ycomp)) :
+    M.yfeNoFixedEndIn fin.remaining (fin.remaining ∩ C.Ycomp) := by
+  induction hreach with
+  | refl => exact hfree
+  | tail hreach' hstep ih =>
+      obtain ⟨A, hA⟩ := hstep
+      exact M.yfe_step_noFixedEndIn hpath hacyclic hreg htop hbottom hgeom hA
+        (opt1_monoInvariant_of_reaches M hpath hacyclic hreg htop hbottom
+          hgeom hreach' hmono) ih
+
+/-- **`Y` is never cut by Option 1, one legal step at a time.**  The four bulk
+cuts of Option 1 miss `Y`, and an atom of `Y` carrying no fixed end has degree
+four, so the two deg-2 loops never reach one. -/
+theorem yfe_step_ycomp_subset (M : RawIncidence)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C) {st : Opt1State M}
+    {A : Finset M.Atom} {st' : Opt1State M} (hstep : M.Opt1Step C st A st')
+    (hfree : M.yfeNoFixedEndIn st.remaining (st.remaining ∩ C.Ycomp)) :
+    st.remaining ∩ C.Ycomp ⊆ st'.remaining := by
+  classical
+  have hbulk : ∀ Acut : Finset M.Atom, (∀ a ∈ C.upZone, a ∉ Acut) →
+      st.remaining ∩ C.Ycomp ⊆ st.remaining \ Acut := by
+    intro Acut hup a ha
+    rw [Finset.mem_inter] at ha
+    exact Finset.mem_sdiff.mpr ⟨ha.1, hup a (yfe_mem_upZone C ha.2)⟩
+  have hsweep : ∀ n : M.Atom, M.degreeIn st.remaining n = 2 →
+      st.remaining ∩ C.Ycomp ⊆ st.remaining.erase n := by
+    intro n hdeg a ha
+    refine Finset.mem_erase.mpr ⟨?_, (Finset.mem_inter.mp ha).1⟩
+    intro hEq
+    have h4 := M.yfe_degreeIn_four htop hbottom hfree ha
+    rw [hEq] at h4
+    omega
+  cases hstep with
+  | detach _ => exact Finset.inter_subset_left
+  | above _ _ _ =>
+      exact hbulk C.above fun a ha => (opt1_upZone_not_mem_cuts C hgeom ha).1
+  | below _ _ _ =>
+      exact hbulk C.below fun a ha =>
+        (opt1_upZone_not_mem_cuts C hgeom ha).2.1
+  | outside _ _ _ =>
+      exact hbulk C.outside fun a ha =>
+        (opt1_upZone_not_mem_cuts C hgeom ha).2.2.1
+  | @sweepCut n _ _ hdeg => exact hsweep n hdeg
+  | sweepStop _ _ => exact Finset.inter_subset_left
+  | isolated _ _ _ =>
+      exact hbulk C.isolated fun a ha =>
+        (opt1_upZone_not_mem_cuts C hgeom ha).2.2.2
+  | @closingCut n _ _ hdeg => exact hsweep n hdeg
+  | closingStop _ _ => exact Finset.inter_subset_left
+
+/-- **`Y` is never cut by Option 1.**  Proposition 12.15(3) says that `M_UD`
+consists of parts of `M~_{zetaU}`, parts of `M~_{zetaD}` and `Y`; this is the
+printed absence of the word "parts" in front of `Y`. -/
+theorem yfe_ycomp_subset_of_reaches (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C) {st fin : Opt1State M}
+    (hreach : M.Opt1Reaches C st fin) (hmono : M.Opt1MonoInvariant C st)
+    (hfree : M.yfeNoFixedEndIn st.remaining (st.remaining ∩ C.Ycomp)) :
+    st.remaining ∩ C.Ycomp ⊆ fin.remaining := by
+  induction hreach with
+  | refl => exact Finset.inter_subset_left
+  | tail hreach' hstep ih =>
+      obtain ⟨A, hA⟩ := hstep
+      intro a ha
+      refine M.yfe_step_ycomp_subset htop hbottom hgeom hA
+        (M.yfe_noFixedEndIn_of_reaches hpath hacyclic hreg htop hbottom hgeom
+          hreach' hmono hfree) ?_
+      exact Finset.mem_inter.mpr ⟨ih ha, (Finset.mem_inter.mp ha).2⟩
+
+/-- Every atom of `Y` survives the refinement of Definition 12.8. -/
+theorem yfe_ycomp_subset_survivors {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C) : C.Ycomp ⊆ C.refinement.survivors := by
+  intro a ha
+  have h := hgeom.ycomp_subset ha
+  rw [C.refinement.mem_atomsThinIoo] at h
+  rw [C.refinement.mem_survivors]
+  exact h.1
+
+/-- Every atom of the zone `Y u M~_{zetaU}` survives the refinement. -/
+theorem yfe_upZone_subset_survivors {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C) : C.upZone ⊆ C.refinement.survivors := by
+  intro a ha
+  rw [Opt1Setup.upZone, Finset.mem_union] at ha
+  rcases ha with hY | hU
+  · exact yfe_ycomp_subset_survivors hgeom hY
+  · rw [C.refinement.mem_atomsAtThin] at hU
+    rw [C.refinement.mem_survivors]
+    exact hU.1
+
+/-- Every atom of the zone `Y u V` survives the refinement. -/
+theorem yfe_downZone_subset_survivors {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C) : C.downZone ⊆ C.refinement.survivors := by
+  intro a ha
+  rw [Opt1Setup.downZone, Finset.mem_union] at ha
+  rcases ha with hY | hV
+  · exact yfe_ycomp_subset_survivors hgeom hY
+  · have h := M.ud_definition1214LayerV_subset C.hbond C.refinement C.zetaD
+      C.zetaU C.Ycomp hV
+    rw [C.refinement.mem_atomsAtThin] at h
+    rw [C.refinement.mem_survivors]
+    exact h.1
+
+/-- **The printed proviso "if there is none initially", C-top half.**  In a
+full molecule (Definition 3.2) the state in which Option 1 starts carries no
+C-top fixed end in `Y u M~_{zetaU}`: by `Opt1Geometry` the maximal ov-segment
+at a top port of that zone stays inside the zone, and the refinement kept
+every atom of the zone, so that segment is intact and the port still carries
+the end form it has in `M`. -/
+theorem yfe_noCTopFixedEndIn_start (M : RawIncidence) (hfull : M.IsFull)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C) :
+    M.NoCTopFixedEndIn C.refinement.survivors
+      (C.refinement.survivors ∩ C.upZone) := by
+  intro p hp _ hside hfix
+  rw [Finset.mem_inter] at hp
+  have hint : M.SegmentIntact C.refinement.survivors (M.portEdge p) :=
+    fun a ha =>
+      yfe_upZone_subset_survivors hgeom (hgeom.topSegment p hp.2 hside ha)
+  rw [M.portForm_of_intact hint] at hfix
+  exact M.isFull_iff_no_fixedEnd.mp hfull _ hfix
+
+/-- **The printed proviso "if there is none initially", C-bottom half.** -/
+theorem yfe_noCBottomFixedEndIn_start (M : RawIncidence) (hfull : M.IsFull)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C) :
+    M.NoCBottomFixedEndIn C.refinement.survivors
+      (C.refinement.survivors ∩ C.downZone) := by
+  intro p hp _ hside hfix
+  rw [Finset.mem_inter] at hp
+  have hint : M.SegmentIntact C.refinement.survivors (M.portEdge p) :=
+    fun a ha =>
+      yfe_downZone_subset_survivors hgeom (hgeom.bottomSegment p hp.2 hside ha)
+  rw [M.portForm_of_intact hint] at hfix
+  exact M.isFull_iff_no_fixedEnd.mp hfull _ hfix
+
+/-- **The printed proviso "if there is none initially" for `Y`.**  In a full
+molecule `Y` carries no fixed end at all in the state in which Option 1
+starts: every maximal ov-segment at a port of `Y` stays inside one of the two
+zones, and the refinement kept every atom of both. -/
+theorem yfe_noFixedEndIn_start (M : RawIncidence) (hfull : M.IsFull)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C) :
+    M.yfeNoFixedEndIn C.refinement.survivors
+      (C.refinement.survivors ∩ C.Ycomp) := by
+  intro p hp hfix
+  rw [Finset.mem_inter] at hp
+  have hint : M.SegmentIntact C.refinement.survivors (M.portEdge p) := by
+    cases hside : M.portSide p with
+    | top =>
+        exact fun a ha => yfe_upZone_subset_survivors hgeom
+          (hgeom.topSegment p (yfe_mem_upZone C hp.2) hside ha)
+    | bottom =>
+        exact fun a ha => yfe_downZone_subset_survivors hgeom
+          (hgeom.bottomSegment p (yfe_mem_downZone C hp.2) hside ha)
+  rw [M.portForm_of_intact hint] at hfix
+  exact M.isFull_iff_no_fixedEnd.mp hfull _ hfix
+
+/-- **Proposition 12.15(3) and the sentence "`Y` has no fixed end" together**,
+printed page 148, verbatim:
+
+> "the other properties are easy to prove, where we also note that `Y` has no
+> fixed end, because cutting any atom in `M~_{(zetaD:zetaU)}\Y`, or any
+> subsequent deg 2 atom in `M_U` or `M_D`, does not create a fixed end in
+> `Y`."
+
+The execution of Option 1 produced by `opt1_exists_terminal_state` leaves `Y`
+whole and with no fixed end at all -- not only with no C-top and no C-bottom
+fixed end.  The hypothesis `hYInit` is the printed proviso "if there is none
+initially" that the same page states for the two C-clauses, read for all four
+kinds of port; the rest of the input is what those two clauses already use. -/
+theorem yfe_exists_terminal_state (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C)
+    (hTopInit : M.NoCTopFixedEndIn C.refinement.survivors
+      (C.refinement.survivors ∩ C.upZone))
+    (hBottomInit : M.NoCBottomFixedEndIn C.refinement.survivors
+      (C.refinement.survivors ∩ C.downZone))
+    (hYInit : M.yfeNoFixedEndIn C.refinement.survivors
+      (C.refinement.survivors ∩ C.Ycomp)) :
+    ∃ fin : Opt1State M, M.Opt1Reaches C (opt1Start C) fin ∧
+      fin.stage = .finished ∧ M.Opt1Invariant C fin ∧
+      M.Opt1MonoInvariant C fin ∧
+      C.refinement.survivors ∩ C.Ycomp ⊆ fin.remaining ∧
+      M.yfeNoFixedEndIn fin.remaining (fin.remaining ∩ C.Ycomp) := by
+  obtain ⟨fin, hreach, hstage, hinv, hmono⟩ :=
+    M.opt1_exists_terminal_state hpath hacyclic hreg htop hbottom hgeom
+      hTopInit hBottomInit
+  refine ⟨fin, hreach, hstage, hinv, hmono, ?_, ?_⟩
+  · exact M.yfe_ycomp_subset_of_reaches hpath hacyclic hreg htop hbottom
+      hgeom hreach ⟨hTopInit, hBottomInit⟩ hYInit
+  · exact M.yfe_noFixedEndIn_of_reaches hpath hacyclic hreg htop hbottom
+      hgeom hreach ⟨hTopInit, hBottomInit⟩ hYInit
+
+/-- **Definition 12.14, Option 1 on a full molecule, and the printed sentence
+"`Y` has no fixed end".**  On a full molecule (Definition 3.2) the whole input
+of `yfe_exists_terminal_state` is available, so Option 1 has an execution that
+performs its whole printed cutting sequence, leaves `Y` whole, and leaves `Y`
+with no fixed end at all.  Nothing about the state after the run is assumed:
+the fixed-end hypotheses of `yfe_exists_terminal_state` are discharged on the
+state the run starts from. -/
+theorem yfe_exists_terminal_state_of_isFull (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) (hfull : M.IsFull)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C) :
+    ∃ fin : Opt1State M, M.Opt1Reaches C (opt1Start C) fin ∧
+      fin.stage = .finished ∧ M.Opt1Invariant C fin ∧
+      M.Opt1MonoInvariant C fin ∧
+      C.refinement.survivors ∩ C.Ycomp ⊆ fin.remaining ∧
+      M.yfeNoFixedEndIn fin.remaining (fin.remaining ∩ C.Ycomp) :=
+  M.yfe_exists_terminal_state hpath hacyclic hreg htop hbottom hgeom
+    (M.yfe_noCTopFixedEndIn_start hfull hgeom)
+    (M.yfe_noCBottomFixedEndIn_start hfull hgeom)
+    (M.yfe_noFixedEndIn_start hfull hgeom)
 
 /-! ## Definition 12.14, Option 2 -/
 
