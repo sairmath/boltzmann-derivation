@@ -14325,6 +14325,30 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 311: maximal ov-segment count handoff (2026-09-14)
+
+Start from verified C310 commit `4d9fc5c`. Worker commit `946bc68` from
+`origin/milestone/segment-count-12-1` is integrated as
+`Boltzmann/Molecule/Cutting/SegmentCount.lean`; the locked-paper SHA256 is
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `RawIncidence.OvSegment.card_bondsInSegment_add_one` only for a nonempty
+maximal oriented ov-segment under the actual line-path and parent-acyclicity
+certificates. Its bond carrier retains identities, and
+`atomsFinset_eq_segmentAtoms` is the explicit representation bridge from the
+ordered traversal to the extensional segment carrier. Do not reinterpret this
+as equation (12.1): global UP trace statistics and the potential increments of
+the `{2}`, `{33A}`, `{3}` and `{4}` operations remain separate obligations.
+
+The source is 714 lines / 32,797 bytes / nine public declarations, SHA256
+`9bb7096ae505fe500722342e78598c265d0b606ac50d508ec195dc1647ec1541`.
+Production strict compilation and all ten shared verification gates pass:
+10,149 build jobs, 1,493 modules, 1,494 trust-scanned Lean files, 3,092 import
+edges, 10,739 axiom-audited declarations and 12,892 blueprint declarations.
+The 647-line full log has SHA256
+`ef55316d3e762bc20f7dfc28529ae522ad168940990b34a35fa4b33b5ee09f49`.
+Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 310: marked raw-term provenance handoff (2026-09-14)
 
 Start from verified C309 commit

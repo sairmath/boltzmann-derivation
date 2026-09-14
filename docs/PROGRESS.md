@@ -37122,6 +37122,46 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 311: maximal ov-segment bond-count kernel (2026-09-14)
+
+Base: verified C310 at
+`4d9fc5c`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+This cycle integrates worker commit `946bc68` from
+`origin/milestone/segment-count-12-1` after an independent source and
+interface review. The source context is the maximal ov-segment convention
+used by Definition 12.1 and the bond count in equation (12.1), printed pages
+127--129.
+
+`Boltzmann/Molecule/Cutting/SegmentCount.lean` constructs the finite carrier
+of actual bond identities in one oriented segment. It proves that its ordered
+low-to-high atom list is repetition-free, that its extensional carrier is
+exactly `segmentAtoms` for a maximal segment, and that every nonempty maximal
+segment has one fewer bond than incident atoms. Bond identities are retained,
+so parallel bonds are not collapsed to endpoint pairs. Endpoint uniqueness,
+empty-end cases, orientation and parent acyclicity are discharged explicitly.
+
+The file has 714 lines and 32,797 bytes, SHA256
+`9bb7096ae505fe500722342e78598c265d0b606ac50d508ec195dc1647ec1541`.
+Its nine public declarations are registered exactly once in both public
+registries; thirteen private lemmas remain outside the public census. This is
+only the local path-counting kernel. It does not prove the trace-potential
+increment law, the global identity (12.1), Proposition 12.2(3), Proposition
+9.7, or Theorem 1.
+
+The merge resolution preserves the complete C310 registries and appends the
+nine worker declarations; the pre-existing edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. Trust-zero
+strict compilation of the production source passed with warnings as errors
+and autoImplicit false. The staged ten-gate verification completed
+successfully and ended with `All local verification checks passed.` It built
+10,149 jobs, checked 1,493 production modules and 3,092 internal import edges,
+trust-scanned 1,494 Lean files, audited 10,739 public declarations using only
+`Classical.choice`, `Quot.sound` and `propext`, and checked 12,892 blueprint
+declarations. The 647-line, 57,393-byte log has SHA256
+`ef55316d3e762bc20f7dfc28529ae522ad168940990b34a35fa4b33b5ee09f49`.
+No push is authorized.
+
 ## CYCLE 310: pointwise marked Penrose raw-term provenance (2026-09-14)
 
 Base: verified C309 at
