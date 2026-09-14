@@ -37122,6 +37122,53 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 324: Definition-7.3 strict-incoming regular-contact kernel (2026-09-14)
+
+Base: verified C323 at `0bbec83`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+The local calculation toward equation (7.15), printed page 66, was reread
+together with the two associated distributions on printed page 64.
+
+`Definition73RegularContactKernel.lean` composes the genuine s-finite
+radial-time kernel with the flux-weighted vector kernel for one chosen serial
+presentation of one C- or O-atom. Its input is the real diameter paired with
+two incoming phases; its output is real event time paired with the two
+outgoing virtual phases. Both factors are jointly measurable and s-finite
+before `Kernel.compProd` is used.
+
+The exact fiber formula exposes the iterated radial-time/vector integral. At
+an actual strict incoming contact, the reciprocal radial Jacobian cancels the
+printed incoming flux and the complete local fiber is exactly the Dirac
+measure at `(t, serialOutput)`. Without such a strict incoming contact the
+totalized fiber is zero. A set-lintegral theorem retains an arbitrary literal
+time window, so no open or closed endpoint is silently discarded.
+
+The production source has 184 lines / 9,541 bytes / SHA256
+`4a4ca9c608fb0d6e2c392ad9acd0e030111f3cfa446528b19af599ff4f7ee34e`.
+All six public declarations are registered in source order in both
+registries. Strict trust-zero compilation is silent. The 15-line, 514-byte
+exact audit source has SHA256
+`2630c8b90afb7281ee81c6ad026aef1f7cae2aa874c9a5bd26038e8d01440413`;
+its 14-line, 742-byte output has SHA256
+`697d5a7c15e06ff993a3b01a1c9369506b5ed049cc23045299cc4f7dd3b3bfd7`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. Independent
+composition/order/Jacobian review is PASS.
+
+Final staged verification passes all ten gates: 10,168 build jobs, 1,513
+trust-scanned Lean files, 1,512 production modules with 3,117 internal edges,
+11,318 public axiom checks and 13,471 blueprint declarations. The 646-line,
+57,336-byte verification log has SHA256
+`d8fa60c8bb9c794ba9a67ea81cbdece67571473d7d21ba48369b7965571da015`
+and ends with `All local verification checks passed.`
+
+This remains a strict-incoming local kernel with `time × phase` output. Its
+zero branch is a totalization, not a grazing-null theorem. It has no actual
+atom-port insertion, branch-choice independence, phase-times-time carrier
+bridge, shared-bond gluing, physical `1_col` equivalence, global `Delta_n`,
+equation (7.15), `I_M`, Proposition 7.5 or Theorem 1. The pre-existing edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 323: jointly measurable Definition-7.3 radial-time kernel (2026-09-14)
 
 Base: verified C322 at `ce3ea8a`. The locked v3 paper remains SHA256

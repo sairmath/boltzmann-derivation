@@ -19461,6 +19461,39 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 324: Definition-7.3 regular-contact kernel source map (2026-09-14)
+
+Locked source: the C/O factors in Definition 7.3(2), equations (7.3)--(7.4),
+printed page 64, and the strict-incoming one-event calculation toward (7.15),
+printed page 66. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Local regular-contact composition | `definition73RegularContactKernel`, `isSFiniteKernel_definition73RegularContactKernel` | Composes C323's real radial-time kernel with C321's flux-weighted C/O serial update. Input is `(epsilon,incoming phases)` and output is `(time,outgoing phases)`; this is a local chosen-branch carrier. |
+| Exact iterated fiber | `lintegral_definition73RegularContactKernel` | Identifies the kernel lintegral with the genuine radial-time integral of the genuine flux-vector lintegral, retaining measurability and s-finiteness premises. |
+| Strict-contact and no-contact fibers | `definition73RegularContactKernel_eq_dirac`, `definition73RegularContactKernel_eq_zero` | Gives the exact event-time/serial-output Dirac under a supplied strict incoming contact and the totalized zero fiber if none exists. The zero theorem is not a physical null-set result. |
+| Literal time-window evaluation | `setLIntegral_definition73RegularContactKernel` | Evaluates an arbitrary time-window restriction after the fiber is identified as a Dirac; no endpoint convention is changed. |
+
+The production source has 184 lines / 9,541 bytes / six registered public
+declarations, SHA256
+`4a4ca9c608fb0d6e2c392ad9acd0e030111f3cfa446528b19af599ff4f7ee34e`.
+Strict trust-zero compilation is silent. The 15-line, 514-byte exact audit
+source has SHA256
+`2630c8b90afb7281ee81c6ad026aef1f7cae2aa874c9a5bd26038e8d01440413`;
+its 14-line, 742-byte output has SHA256
+`697d5a7c15e06ff993a3b01a1c9369506b5ed049cc23045299cc4f7dd3b3bfd7`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+composition/order/Jacobian review is PASS. Final staged verification passes
+all ten gates: 10,168 build jobs, 1,513 trust-scanned Lean files, 1,512
+production modules with 3,117 internal edges, 11,318 public axiom checks and
+13,471 blueprint declarations. The 646-line, 57,336-byte verification log has
+SHA256
+`d8fa60c8bb9c794ba9a67ea81cbdece67571473d7d21ba48369b7965571da015`
+and ends with `All local verification checks passed.` This slice is not the
+full local `Delta_n`, equation (7.15), a grazing-null theorem, the global
+product, Proposition 7.5 or Theorem 1.
+
 ## CYCLE 323: Definition-7.3 radial-time kernel source map (2026-09-14)
 
 Locked source: the scalar radial Dirac and strict-incoming event-time
