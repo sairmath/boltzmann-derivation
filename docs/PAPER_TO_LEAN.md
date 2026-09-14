@@ -19461,6 +19461,38 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 321: Definition-7.3 local vector-Dirac source map (2026-09-14)
+
+Locked source: Definition 7.3(2), equations (7.3)--(7.4), printed page 64.
+Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Printed normal | `definition73ContactNormal`, `norm_definition73ContactNormal` | Uses literal real event time and the printed `epsilon⁻¹` relative position; unit norm is concluded only from positive diameter and actual contact. |
+| C-atom vector constraints | `definition73SerialOutput`, `definition73_collision_constraints_iff`, `definition73SerialOutput_collision_geometry` | Constructs and characterizes the two hard-sphere post-collisional virtual phases in the chosen serial slots; the scalar radial factor is absent. |
+| O-atom vector constraints | `definition73_overlap_constraints_iff` | Characterizes exactly the unchanged incoming/outgoing phase pair printed in (7.4). |
+| Vector-factor normalization | `measurePreserving_definition73CollisionResidual`, `measurePreserving_definition73OverlapResidual`, `definition73VectorDiracKernel_eq_four_diracs` | Proves that both residual changes preserve outgoing phase-pair Lebesgue volume and freezes the vector kernel as four coordinate Dirac measures with no extra Jacobian. |
+| Printed flux weight | `definition73IncomingFlux`, `definition73FluxVectorKernel`, `definition73FluxVectorKernel_mass`, `lintegral_definition73FluxVectorKernel` | Uses `-min ((v₁-v₂) dot omega) 0` exactly and evaluates the flux-weighted vector factors; it does not include the radial Dirac or time integration. |
+
+The production source has 317 lines / 15,410 bytes / 18 registered public
+declarations, SHA256
+`14bacfb460f3f11fbf26ff358f24810123ec08a19ac3f20873b5db1e572aa4c3`.
+Strict trust-zero compilation is silent. The 22-line, 979-byte exact audit
+source has SHA256
+`eb44bc5f34720ffb1d1efcd46ba7efe305b9b8d7b6448d4978f76557a0fa5930`;
+its 26-line, 2,094-byte output has SHA256
+`006dae36f1a53a88b00bfc38bde4c8ad1bbb9a6909d162fb0cf88ca56f90a4a3`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+source review is PASS. Final staged verification passes all ten gates: 10,165
+build jobs, 1,510 trust-scanned Lean files, 1,509 production modules with
+3,114 internal edges, 11,289 public axiom checks and 13,442 blueprint
+declarations. The 646-line, 57,320-byte verification log has SHA256
+`9ca2126bc99b2a278a8a221fa63bbc583efd829f4d172bed282838dc6ffb460b`
+and ends with `All local verification checks passed.` This slice is not the
+scalar radial factor, a complete local `Delta_n`, the global product,
+equation (7.15), Proposition 7.5 or Theorem 1.
+
 ## CYCLE 320: Definition-7.3 full-real time carrier source map (2026-09-14)
 
 Locked source: Definition 7.3 and equations (7.5)--(7.8), printed pages

@@ -14325,6 +14325,47 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 321: Definition-7.3 local vector-Dirac handoff (2026-09-14)
+
+Start from verified C320 commit `0882f2e`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition73ContactNormal` and `definition73SerialOutput` for one atom
+after a concrete ordering of its two serial branches has been supplied. The
+C branch implements the four vector constraints in (7.3), and the O branch
+implements the four vector constraints in (7.4). Their iff theorems are exact
+but deliberately omit the scalar radial contact equation.
+
+`measurePreserving_definition73CollisionResidual` and
+`measurePreserving_definition73OverlapResidual` are the normalization facts
+for the four vector Diracs. Use `definition73VectorDiracKernel` for those
+factors alone. Use `definition73FluxVectorKernel` only when the printed
+negative-part incoming flux is also intended; its total mass is the flux, not
+one and not the mass of a complete collision event.
+
+The source has 317 lines / 15,410 bytes / 18 registered declarations, SHA256
+`14bacfb460f3f11fbf26ff358f24810123ec08a19ac3f20873b5db1e572aa4c3`.
+Strict trust-zero compilation is silent. The 22-line, 979-byte exact audit
+source has SHA256
+`eb44bc5f34720ffb1d1efcd46ba7efe305b9b8d7b6448d4978f76557a0fa5930`;
+its 26-line, 2,094-byte output has SHA256
+`006dae36f1a53a88b00bfc38bde4c8ad1bbb9a6909d162fb0cf88ca56f90a4a3`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+paper/sign/normalization review passes.
+
+Final staged verification passes all ten gates: 10,165 build jobs, 1,510
+trust-scanned Lean files, 1,509 production modules with 3,114 internal edges,
+11,289 public axiom checks and 13,442 blueprint declarations. The 646-line,
+57,320-byte verification log has SHA256
+`9ca2126bc99b2a278a8a221fa63bbc583efd829f4d172bed282838dc6ffb460b`
+and ends with `All local verification checks passed.`
+
+Do not call either kernel `Delta_n` yet. The scalar radial Dirac/time
+Jacobian, actual atom-port coordinates, branch-choice independence,
+shared-bond gluing and global product are still missing. No equation (7.15),
+Proposition 7.5 or Theorem 1 is supplied. Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 320: Definition-7.3 full-real time carrier handoff (2026-09-14)
 
 Start from verified C319 commit `f42a76b`; locked-paper SHA256 remains
