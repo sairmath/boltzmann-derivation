@@ -23221,6 +23221,48 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 345: windowed-atom-state-kernel statement freeze (2026-09-14)
+
+Base: verified C344 at `ecbad19`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source: `Boltzmann/Molecule/Definition75WindowedAtomStateKernel.lean`,
+678 lines, 33,340 bytes, SHA256
+`93f9d00b0f6e3d37dc7c9c0d184719c6a8222faae341beb81c6091221c9ccdc1`.
+
+The freeze contains the measurable ambient and compatible literal closed
+window loci, the exact unnormalized compatible-kernel restriction, and its
+map-val equality with the raw fixed-state kernel restricted to
+`closed-window ∩ compatible-output`. Its output, retained-output update and
+state-only update fibers, nonnegative-integral laws and s-finite instances are
+frozen exactly.
+
+Under explicit integrated top edges, the compatible serial output and its
+closed-window membership law are frozen. A supplied strict incoming affine
+contact with exact radius gives the output Dirac, its test evaluation, and
+both exact state-update Dirac fibers. The literal atom kind and all state,
+window, diameter and fixed-phase dependencies are retained.
+
+Closed endpoints are not replaced AE by a strict window. No dynamic-`tMin`
+package, physical C/O indicator, event selector, schedule/deletion fold,
+normalization, Markov property, schedule independence, full equation (7.15),
+Proposition 7.5 or Theorem 1 is frozen.
+
+Exactly 27 public declarations are frozen and registered once in source
+order. Worker and root strict trust-zero compilation, named build, exact
+audit and independent semantic review pass. The audit source has 29 lines /
+3,953 bytes / SHA256
+`bf064200d84808b7f7db96f3bec608736296f5e5d49ae890ad02cf9b7600d2d4`;
+its 81-line, 5,213-byte output has SHA256
+`22a4085cf8ecc2e0759f62861d5f709c045d7d408fa53f2b1b6c0d99e653c3fe`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Final staged
+ten-gate verification passes with 10,189 build jobs, 1,534 trust-scanned
+files, 1,533 production modules, 3,147 import edges, 11,851 public axiom
+checks and 14,004 blueprint declarations. The 646-line, 57,332-byte log has
+SHA256
+`3bda3874aa6ff89095ebf79d064dca01998c01721665e06e80fb7b72ff76afbb`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 344: physical-affine-contact-bridge statement freeze (2026-09-14)
 
 Base: verified C343 at `ba17402`. Locked-paper SHA256:

@@ -14325,6 +14325,30 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 345: windowed fixed-state atom-transition handoff (2026-09-14)
+
+Start from verified C344 commit `ecbad19`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition75WindowedCompatibleAtomPhaseTimeKernel` for one literal
+closed-window Definition-7.3 transition. Its map-val theorem is the required
+representation bridge: after compatibility proof erasure it is the raw
+fixed-state atom kernel restricted to `closed-window ∩ compatible-output`.
+Do not replace this by equality with the raw windowed kernel unless integrated
+top edges or another exact fullness premise is present.
+
+Use the joint/state kernels for C340 mutation and their terminal Dirac laws
+only with a supplied strict affine contact. The contact laws deliberately
+require `Definition73TopEdgesIntegrated`; otherwise the compatible restriction
+can lose the serial output. They do not select a time or identify a physical
+C/O event. Closed endpoints are literal, not an AE strict-window rewrite.
+
+The next safe continuation is a scheduled composition of these windowed
+state transitions, with exact `Fin`/list and execution-direction laws plus
+composite s-finiteness. Dynamic `tMin`, deletion/reindexing, physical event
+indicators and normalization remain later bridges. Do not claim Proposition
+7.5 or schedule independence from this local module.
+
 ## CYCLE 344: physical-to-affine contact handoff (2026-09-14)
 
 Start from verified C343 commit `ba17402`; locked-paper SHA256 remains

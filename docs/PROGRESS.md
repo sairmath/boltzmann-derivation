@@ -37122,6 +37122,65 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 345: one closed-window fixed-state atom transition (2026-09-14)
+
+Base: verified C344 at `ecbad19`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3 and Proposition 7.5's equation-(7.15) calculation, printed
+pages 64--67, were reread at the literal closed induction window and the
+successive state mutation.
+
+`Definition75WindowedAtomStateKernel.lean` restricts one compatible
+phase-before-time atom kernel to the exact closed window
+`[(ell[n]-1) tau, ell[n] tau] ∩ [tMin,+infinity)`. The ambient and compatible
+window loci are measurable, and membership reads the output's actual time
+coordinate. Mapping away the compatibility proof commutes exactly with the
+window restriction. The resulting ambient measure is the raw fixed-state
+kernel restricted to `closed-window ∩ compatible-output`; no support or
+fullness premise is hidden and no remaining mass is renormalized.
+
+The windowed output is coupled to C340's exact fixed-state mutation. Both the
+retained-output joint kernel and the state-only kernel have exact fiber-map
+and nonnegative-integral formulas and are s-finite. Their atom kind is always
+the literal `M.atomKind atom`, and every dependency on the presentation,
+path well-formedness, layers, positive layer width, lower endpoint, diameter
+and fixed phase block remains explicit.
+
+When both displayed top edges are integrated, a supplied affine contact with
+strict incoming sign, exact radius and time in the closed window gives an
+exact compatible Dirac output. Its nonnegative-test evaluation and the joint
+and state-only Dirac updates are proved. The integrated-top-edge premise is
+essential at this boundary: without it the compatibility restriction may
+discard the contact. Fullness remains only an existing sufficient corollary.
+
+This is one local transition and retains closed endpoints literally; it is
+not an AE replacement by a strict window. It does not package dynamic `tMin`
+through `Definition75AuxiliaryTimeParameters`, select an event, connect the
+physical `1_col`/O indicators, compose a schedule or deletion recursion, prove
+normalization, Markov or schedule-independence laws, or close equation (7.15),
+Proposition 7.5 or Theorem 1.
+
+The frozen production source has 678 lines / 33,340 bytes / SHA256
+`93f9d00b0f6e3d37dc7c9c0d184719c6a8222faae341beb81c6091221c9ccdc1`.
+All 27 public declarations are registered once in source order. Worker and
+root strict trust-zero compilation are silent, the named build succeeds with
+8,729 jobs, and independent semantic review is CLOSED PASS. The 29-line,
+3,953-byte audit source has SHA256
+`bf064200d84808b7f7db96f3bec608736296f5e5d49ae890ad02cf9b7600d2d4`;
+its 81-line, 5,213-byte output has SHA256
+`22a4085cf8ecc2e0759f62861d5f709c045d7d408fa53f2b1b6c0d99e653c3fe`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes all ten gates: 10,189 build jobs, 1,534
+trust-scanned Lean files, 1,533 production modules with 3,147 internal edges,
+11,851 public axiom checks and 14,004 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,332-byte log has SHA256
+`3bda3874aa6ff89095ebf79d064dca01998c01721665e06e80fb7b72ff76afbb`
+and ends with `All local verification checks passed.` The unrelated edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 344: physical-to-affine contact bridge for equation (7.15) (2026-09-14)
 
 Base: verified C343 at `ba17402`. The locked v3 paper remains SHA256
