@@ -19461,6 +19461,36 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 312: finite inverse assembly source map (2026-09-14)
+
+Locked source: Definition 5.14 and the inverse component-family part of the
+proof of Proposition 5.16, especially equations (5.61)--(5.69), printed
+pages 49--54 of the v3 paper. Implementation base: verified C311 merge
+checkpoint `b18960ec48e5161d0b6a254230e340c346707122`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Independently allocated component carriers | `definition514Equation561AllocatedRetainedMolecule`, `definition514Equation561AllocatedSingleMolecule`, `definition514Equation561AllocatedComponent` | Relabels each chosen component onto its literal root and nonroot blocks and proves the exact label carriers. |
+| Finite component assembly | `Definition514Equation561FiniteAssemblyState`, `definition514Equation561FiniteAssemblyStateOfList`, `definition514Equation561FiniteAssembly` | Iterated Definition-5.7 disjoint union with embeddings of atoms, edges, ports, lines and links, the label square and five raw-count identities. |
+| Exact assembled labels and marking | `definition514Equation561AssembledMolecule_rootLabelSet`, `definition514Equation561AssembledMolecule_nonrootLabelSet`, `definition514Equation561AssembledPreviousLabels_subset` | Proves the literal ambient carriers and previous-label subset without inferring carrier facts from counts. |
+| Honest exact-`F` boundary | `Definition514Equation561FiniteAssemblyStructuralClosure`, `definition514Equation561Assembled_exact_of_structuralClosure` | Isolates the four still-open component/cluster gluing statements. No unconditional exact-`F` representative is asserted. |
+| Permutation-robust decoder | `Definition514Equation561PermutationRobustExactFComponentReconstruction`, `Definition514Equation561PermutationRobustExactFComponentReconstruction.componentOrder_perm` | Replaces unjustified equality of independently generated orders by `List.Perm`. |
+| Exact allocation recovery | `allocationBlock_get_decodedPosition`, `allocationBlocks_perm_recovered`, `allocationBlocks_perm_canonical` in the permutation-robust reconstruction namespace | Recovers each component's literal block and the whole block multiset, preserving repeated empty blocks. |
+
+The sources contain 2,575 lines, 130,707 bytes and 147 registered public
+declarations. Their SHA256 values are
+`9ae2397c9afe380a9566e14d5a269e7d50994a7615fce1939b8f85533b11aeda`
+and
+`68b72a0ffeb0730338db28db504d0209e2b8078dd45250386509ef9dbd06478d`.
+The remaining source arrows are exact-`F` cluster gluing, canonical
+restriction isomorphisms and the nonconstant marked-orbit product reindexing.
+No completed equation (5.61), Proposition 5.16 or Theorem 1 is mapped here.
+All ten shared verification gates pass: 10,151 build jobs, 1,495 production
+modules, 1,496 trust-scanned Lean files, 3,095 internal import edges, 10,886
+axiom-audited declarations and 13,039 blueprint declarations. The 648-line
+verification log has SHA256
+`6cce6cb0b1821a3396459b8bec4b683893fd7958bc192c090d70a980038b8fab`.
+
 ## CYCLE 311: maximal ov-segment bond-count source map (2026-09-14)
 
 Locked source: Definition 12.1 and the bond-counting argument leading to
