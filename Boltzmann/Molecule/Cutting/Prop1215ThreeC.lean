@@ -1,6 +1,7 @@
 import Boltzmann.Molecule.Cutting.EntryExit
 import Boltzmann.Molecule.Cutting.Option1Run
 import Boltzmann.Molecule.Cutting.Prop1215Counting
+import Boltzmann.Molecule.Cutting.Remark106
 
 /-!
 # Proposition 12.15(3c): the two UD connections and the quarter density
@@ -177,7 +178,9 @@ from `Y` down into `M~_zD`.
   which carry no fixed end at all and hence have degree four, and
   `srv_three_le_degreeIn_childAtom` at the `M~_zD` endpoint of the bond,
   which carries the bond on a top port and no fixed end on either bottom
-  port.  What is left is `srvSegmentResidualDegTwo`; see gap 2 below.
+  port.  What was left of it, `srvSegmentResidualDegTwo`, is PROVED by
+  `ord_segmentResidualDegTwo` of the `ord` section below, which also proves
+  `srvSegmentNoDegTwo` outright.
 * `srv_mem_intactBonds` and `srv_two_le_intactBonds` count the surviving
   bonds from the component of the `M~_zD` endpoint to `M~_zU u Y`,
   `srv_downComponentStays_of_fixedPort` settles the component from a single
@@ -219,8 +222,9 @@ printed survival sentence comes out with no remainder at all.
   `srv_three_le_degreeIn_childAtom`.
 * `usv_segmentIntact_step`, `usv_segmentIntact_of_reaches`: the printed "each
   cutting in Option 1 (ii) cannot break the maximal ov-segment containing
-  `e`" for these bonds, along a whole execution, with NO deg-2 remainder -
-  unlike the `Y` bonds, where `srvSegmentResidualDegTwo` is left over.
+  `e`" for these bonds, along a whole execution, with NO deg-2 remainder.
+  The `Y` bonds reach the same conclusion, but only by the longer route of
+  the `ord` section below.
 * `usv_upCrossingStays_of_dichotomy` and `usv_upCrossingSurvives_of_reaches`
   add the second printed survival sentence from the printed case split
   `usvUpCrossingDichotomy`, the exact analogue of `srvDownComponentDichotomy`
@@ -231,6 +235,80 @@ printed survival sentence comes out with no remainder at all.
   all: they are the two disclosures of gap 2 below, stated as theorems so
   that what the survival hypotheses of this file actually amount to is on the
   record rather than left to the reader.
+
+## The deg-2 clause for the `Y` bonds, closed
+
+The declarations with the prefix `ord` close, for the bonds running from `Y`
+down into `M~_zD`, the printed sentence "any deg 2 atoms that are
+subsequently cut in Option 1 (ii) must belong to `M~_zD` (resp. `M~_zU`) and
+must be O-atom or have two top (resp. bottom) fixed ends", page 149, which
+the `srv` section left standing as `srvSegmentResidualDegTwo`.
+
+Exactly HALF of the `usv` geometry transfers, and which half matters.
+
+* `ord_not_oSerialNext_of_parentAtom` is the half that transfers.  A serial
+  passage ABOVE such a bond happens at its parent endpoint, which lies in
+  `Y` and hence in the zone `Y u M~_zU`, so the `topSegment` clause of
+  `Opt1Geometry` confines the whole maximal ov-segment to `Y u M~_zU`, which
+  the `M~_zD` endpoint is not in.  Hence `e` is the TOP edge of its segment
+  (`ord_reflTransGen_oSerialNext_top`, through the linearity
+  `reflTransGen_oSerialNext_total` of `SegmentLinear`) and its parent
+  endpoint is a C-atom (`ord_parentAtom_kind_c`).
+* THE `bottomSegment` CLAUSE IS THE ONE THAT FAILS TO FIRE, and that is the
+  whole difference between the two cases.  For a bond from `M~_zU`,
+  `usv_eq_of_sameSegment` rules out a serial passage BELOW it because that
+  clause confines the segment to `Y u V`, which the `M~_zU` endpoint is not
+  in.  Here the parent endpoint lies in `Y`, and `Y` is part of `Y u V` too,
+  so the same step yields no contradiction: the maximal ov-segment of a `Y`
+  bond really may run arbitrarily far DOWN through O-atoms of `V`, and
+  `usv_segmentAtoms_subset_pair` has no analogue at all.  The interior
+  O-atoms that the `srv` section could not handle are therefore genuinely
+  there; what closes the gap is that they cannot reach degree two.
+* `ord_edgeForm_eq_bond_of_segment_top`: every edge of the segment that
+  hangs above an atom is a bond, being either `e` itself or an edge with a
+  serial passage above it, which then carries a port on each side.
+* `ord_three_le_degreeIn_cAtom` settles the C-atoms of the segment outside
+  `Y`.  A C-atom carries only one port of the segment; when that port is a
+  bottom one, `ord_eq_parentAtom_of_segment_bottom` makes the atom the
+  parent endpoint of `e`, which lies in `Y`.  Otherwise the atom hangs below
+  a bond of the segment, and the C-bottom fixed-end clause of Proposition
+  12.15(3a) leaves it at most one fixed end, hence degree at least three
+  (`srv_three_le_degreeIn_of_topPort`).  This subsumes
+  `srv_three_le_degreeIn_childAtom`: the `M~_zD` endpoint of `e` needs no
+  separate case.
+* `ord_three_le_degreeIn_oAtom` settles the O-atoms, and what closes them is
+  Definition 8.2, printed page 68 - the regularity certificate
+  `M.IsRegular`, which the execution already carries through
+  `opt1_monoInvariant_of_reaches`.  An O-atom of the segment carries a
+  serial pair of segment ports (`ord_exists_serial_ports`).  Its top port
+  carries a bond, so it is no fixed end while the segment is intact; its
+  bottom port carries no fixed end either, because Figure 12 forbids a fixed
+  end serial with a bond (`ord_edgeForm_ne_fixed_of_serial_bond`).  The
+  remaining two ports are the serial pair of the OTHER particle line, and
+  they carry at most ONE fixed end between them
+  (`ord_portForm_ne_fixed_of_other_pair`): if their maximal ov-segment is
+  intact then Definition 8.2 makes the partner above a fixed end a free end,
+  and if it is broken then the simple pair of Definition 8.3(2b) contributes
+  one fixed end and one free end, which `Cut.lean` draws on the bottom and
+  the top port respectively - the side is that model's convention, and only
+  the count of fixed ends is used.  So cutting
+  that other line above AND below the atom - the configuration the `srv`
+  section could not exclude - cannot leave two fixed ends there.  The atom
+  keeps degree at least three and neither deg-2 loop of Option 1 reaches it.
+* `ord_segmentNoDegTwo` assembles the three cases into `srvSegmentNoDegTwo`
+  for a real execution of Option 1, and `ord_segmentSurvives_of_reaches` and
+  `ord_survives_and_stays` are `srv_segmentSurvives_of_reaches` and
+  `srv_survives_and_stays` with that hypothesis proved instead of assumed.
+  The first printed survival sentence of page 149 now holds for BOTH
+  families of bonds with no deg-2 remainder whatsoever.
+* `ord_segmentResidualDegTwo` proves `srvSegmentResidualDegTwo` itself, so
+  that the definition earlier rounds left behind is discharged and not
+  merely bypassed.  The residual does not assume the ov-segment of `e`
+  intact in the state it speaks about, but that intactness is not an extra
+  assumption: `ord_segmentSurvives_of_reaches` supplies it in every state
+  Option 1 reaches from `opt1Start`, so the residual follows at every atom
+  of the segment, without even looking at the disjunct that names the
+  residual atoms.
 
 ## What is NOT proved here
 
@@ -348,23 +426,30 @@ printed survival sentence comes out with no remainder at all.
    what it assumes, but it is a route through a configuration the printed
    definition of `M_U` does not single out.  What is still not proved:
 
-   (a) `srvSegmentResidualDegTwo`.  The deg-2 loops of Option 1 cut any atom
-       of degree two, so nothing in the execution stops one of them from
-       cutting an atom of the ov-segment of `e` and breaking it.  The
-       printed reason it cannot is "any deg 2 atoms that are subsequently
-       cut in Option 1 (ii) must belong to `M~_zD` (resp. `M~_zU`) and must
-       be O-atom or have two top (resp. bottom) fixed ends".  Of that,
-       `srv_degreeIn_eq_four_of_cAtom_Ycomp` proves the `Y` half (a C-atom
-       of `Y` carries no fixed end at all, hence has degree four) and
-       `srv_three_le_degreeIn_childAtom` proves it at the `M~_zD` endpoint
-       of `e` when that endpoint is a C-atom.  The atoms left over are the
-       O-atoms of the segment and its C-atoms in `V` other than that
-       endpoint.  At an interior O-atom the OTHER particle line through it
-       contributes the other serial pair of ports, and cutting THAT line
-       above and below the atom lowers its degree to two without touching
-       the ov-segment of `e`; nothing in this development rules that
-       configuration out, and the printed sentence does not argue against
-       it either, since it allows the cut deg 2 atom to be an O-atom.
+   (a) NOTHING IS LEFT of the deg-2 clause for the `Y` bonds.  Earlier
+       rounds carried it as `srvSegmentResidualDegTwo`;
+       `ord_segmentNoDegTwo` now proves `srvSegmentNoDegTwo` outright from
+       Definition 8.2, so neither `srvSegmentResidualDegTwo` nor
+       `srv_segmentNoDegTwo_of_residual` is used by anything.  The `ord`
+       section above says how, and says which clause of `Opt1Geometry` fails
+       to fire here and why that made the `usv` argument not transfer.
+       One thing about the printed proof should be on the record even so.
+       The printed sentence of page 149 is itself silent about the
+       configuration the earlier round named: it allows the swept deg 2 atom
+       to be an O-atom, and it says nothing that would keep such an atom off
+       the maximal ov-segment of `e`.  The source does exclude it, one
+       remark earlier than this file previously claimed: Remark 8.7(i) on
+       printed page 70 reads "any O-atom of deg 2 must not be adjacent to
+       any other atom", and every O-atom of the segment carries a bond of
+       the segment above it (`ord_edgeForm_eq_bond_of_segment_top`), so no
+       such atom has degree two.  The `ord` section proves the same thing
+       from the source of Remark 8.7 itself, Definition 8.2 on printed page
+       68: an O-atom of the segment has one bond of the segment above it,
+       so by Figure 12 the segment edge below it is no fixed end, and the
+       other particle line through it can contribute at most one fixed end,
+       not two.  So this is a compression in the printed argument, which
+       cites the remark it needs elsewhere but not here, and not a gap in
+       it.
    (b) `srvDownComponentDichotomy`, which is the printed sentence "if the
        component `X` is not affected by the cuttings in Option 1 ... then we
        must have `Z1 subset Y` so `e'` is also a UD connection ...; if `X`
@@ -372,7 +457,12 @@ printed survival sentence comes out with no remainder at all.
        will contain at least one deg 3 atom after Option 1 (cf. Remark
        10.6)" carried verbatim as a hypothesis.  Both of its branches are
        about the EXIT bond `e'`, which gap 3 below explains is not tracked
-       here, and its second branch is Remark 10.6, which is not formalized.
+       here.  Its second branch is Remark 10.6, which IS formalized, in
+       `Boltzmann/Molecule/Cutting/Remark106.lean`, and
+       `srv_downComponentDichotomy_of_affected` discharges that branch from
+       it; what stays assumed is the case split itself, and the printed
+       "deg 3" is weakened there to "deg at most 3", which is all Remark
+       10.6 gives and all the two uses need.
        `srv_downComponentStays_of_dichotomy` turns it into
        `tc15DownComponentStays`, and `srv_mem_intactBonds` proves the one
        half that needs no `e'`: the printed "the component `X` has at least
@@ -461,6 +551,16 @@ printed survival sentence comes out with no remainder at all.
      `usv_fullOneBondPart_empty_of_parts` are the two disclosures of gap 2.
      They are deliberately not used anywhere: their point is to state what
      the survival hypotheses of this file amount to.
+   * `ord_parentAtom_kind_c` is Definition 8.3(1) read at the `Y` endpoint
+     of a bond running down into `M~_zD`.  It is kept because it is the
+     exact analogue of `usv_parentAtom_kind_c`, and because the fact that
+     its companion `usv_childAtom_kind_c` has NO analogue here is what makes
+     the `Y` case harder than the `M~_zU` case.
+   * `srv_segmentNoDegTwo_of_residual` is the route through
+     `srvSegmentResidualDegTwo`, whose hypothesis `ord_segmentResidualDegTwo`
+     now discharges; `ord_segmentNoDegTwo` reaches the same conclusion
+     directly, so the pair records a gap that is closed rather than one that
+     is open.
 -/
 
 set_option autoImplicit false
@@ -1933,13 +2033,20 @@ theorem srv_two_le_intactBonds {C : M.Opt1Setup} {state : Finset M.Atom}
 
 The unaffected branch is read through `srv_two_le_intactBonds`: it supplies a
 second surviving bond from the component to `M~_zU u Y`.  The affected branch
-is read as the printed deg 3 atom in the component of `n`. -/
+is read as the printed deg 3 atom in the component of `n`, with the printed
+equality weakened to `at most 3`.  The weakening is forced by the source: the
+printed citation for that branch is Remark 10.6, and Remark 10.6 yields only
+that the component is not full, since a surviving atom of two broken segments
+gains two fixed ends and drops to degree two.  Both uses of this hypothesis
+contradict degree four, so `at most 3` is all they need, and the weaker
+predicate is the weaker assumption.  `srv_downComponentDichotomy_of_affected`
+below discharges this branch outright from `Remark106.lean`. -/
 def srvDownComponentDichotomy (M : RawIncidence) (C : M.Opt1Setup)
     (state : Finset M.Atom) : Prop :=
   ∀ e : M.BondEdge, C.hbond.parentAtom e ∈ C.Ycomp →
     ∀ h : C.hbond.childAtom e ∈ C.downPart state,
       (∃ b ∈ M.componentOfAtomIn (C.downPart state)
-          ⟨C.hbond.childAtom e, h⟩, M.degreeIn state b = 3) ∨
+          ⟨C.hbond.childAtom e, h⟩, M.degreeIn state b ≤ 3) ∨
         2 ≤ (M.udIntactBondsBetween C.hbond state
           (M.componentOfAtomIn (C.downPart state)
             ⟨C.hbond.childAtom e, h⟩) C.upTarget).card
@@ -1965,6 +2072,42 @@ theorem srv_downComponentStays_of_dichotomy (M : RawIncidence)
   · have h4 := hfull b hb
     omega
   · omega
+
+/-- **The printed case split with its second branch discharged**, for the `Y`
+bonds.  The printed sentence splits on whether the component `X` is affected
+by the cuttings of Option 1, and cites Remark 10.6 for what happens when it
+is.  Here the affected branch says only what "affected" means - some atom of
+the component carries a bond to an atom that the state no longer holds, which
+is the printed "a fixed end is created at atoms in `X`" through Remark 8.6(2)
+- and `srv_downComponentDichotomy_of_affected` derives the degree bound from
+`Remark106.lean`.  What stays assumed is the case split, not its conclusion. -/
+def srvDownComponentAffected (M : RawIncidence) (C : M.Opt1Setup)
+    (state : Finset M.Atom) : Prop :=
+  ∀ e : M.BondEdge, C.hbond.parentAtom e ∈ C.Ycomp →
+    ∀ h : C.hbond.childAtom e ∈ C.downPart state,
+      (∃ x ∈ M.componentOfAtomIn (C.downPart state)
+          ⟨C.hbond.childAtom e, h⟩,
+            ∃ y : M.Atom, M.BondAdjacent x y ∧ y ∉ state) ∨
+        2 ≤ (M.udIntactBondsBetween C.hbond state
+          (M.componentOfAtomIn (C.downPart state)
+            ⟨C.hbond.childAtom e, h⟩) C.upTarget).card
+
+/-- **Remark 10.6 discharges the affected branch.**  An affected component
+contains an atom of degree at most three in the surviving state, by
+`r106_exists_degreeIn_le_three_of_bondAdjacent`, which is Remark 10.6 of
+printed pages 98-99.  This is the exact strength the remark carries: it
+produces a fixed end, hence a degree below four, and NOT the printed
+equality `deg = 3`. -/
+theorem srv_downComponentDichotomy_of_affected (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {C : M.Opt1Setup}
+    {state : Finset M.Atom} (haff : srvDownComponentAffected M C state) :
+    srvDownComponentDichotomy M C state := by
+  intro e hpar h
+  rcases haff e hpar h with ⟨x, hx, y, hadj, hy⟩ | h2
+  · exact Or.inl (M.r106_exists_degreeIn_le_three_of_bondAdjacent hpath htop
+      hbottom hx hadj hy)
+  · exact Or.inr h2
 
 /-- **The printed "which creates a fixed end in `M_D` (or a fixed end in each
 newly created component of `W` in the presence of O-atoms)"**, page 148, in
@@ -2412,16 +2555,19 @@ bonds running from `M~_zU` down into `M~_zD`:
 > least one deg 3 atom after Option 1 (cf. Remark 10.6)."
 
 This is `srvDownComponentDichotomy` with the `Y` endpoint replaced by an
-`M~_zU` endpoint, and it is carried for the same reasons: both branches are
+`M~_zU` endpoint, and it is carried for the same reason: both branches are
 about the EXIT bond `e'`, which gap 3 of the header explains is not tracked
-here, and the second branch is Remark 10.6, which is not formalized. -/
+here, so the case split itself is not available.  Its second branch is no
+longer assumed: Remark 10.6 is proved in `Remark106.lean` and
+`usv_upCrossingDichotomy_of_affected` below derives that branch from it, at
+the strength Remark 10.6 actually gives, namely degree at most three. -/
 def usvUpCrossingDichotomy (M : RawIncidence) (C : M.Opt1Setup)
     (state : Finset M.Atom) : Prop :=
   ∀ e : M.BondEdge,
     C.hbond.parentAtom e ∈ C.refinement.atomsAtThin C.zetaU →
     ∀ h : C.hbond.childAtom e ∈ C.downPart state,
       (∃ b ∈ M.componentOfAtomIn (C.downPart state)
-          ⟨C.hbond.childAtom e, h⟩, M.degreeIn state b = 3) ∨
+          ⟨C.hbond.childAtom e, h⟩, M.degreeIn state b ≤ 3) ∨
         2 ≤ (M.udIntactBondsBetween C.hbond state
           (M.componentOfAtomIn (C.downPart state)
             ⟨C.hbond.childAtom e, h⟩) C.upTarget).card
@@ -2448,6 +2594,34 @@ theorem usv_upCrossingStays_of_dichotomy (M : RawIncidence)
   · have h4 := hfull b hb
     omega
   · omega
+
+/-- **The printed case split with its second branch discharged**, for the
+bonds running from `M~_zU` down into `M~_zD`.  This is
+`srvDownComponentAffected` with the `Y` endpoint replaced by an `M~_zU`
+endpoint. -/
+def usvUpCrossingAffected (M : RawIncidence) (C : M.Opt1Setup)
+    (state : Finset M.Atom) : Prop :=
+  ∀ e : M.BondEdge,
+    C.hbond.parentAtom e ∈ C.refinement.atomsAtThin C.zetaU →
+    ∀ h : C.hbond.childAtom e ∈ C.downPart state,
+      (∃ x ∈ M.componentOfAtomIn (C.downPart state)
+          ⟨C.hbond.childAtom e, h⟩,
+            ∃ y : M.Atom, M.BondAdjacent x y ∧ y ∉ state) ∨
+        2 ≤ (M.udIntactBondsBetween C.hbond state
+          (M.componentOfAtomIn (C.downPart state)
+            ⟨C.hbond.childAtom e, h⟩) C.upTarget).card
+
+/-- **Remark 10.6 discharges the affected branch**, for the `M~_zU` bonds. -/
+theorem usv_upCrossingDichotomy_of_affected (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {C : M.Opt1Setup}
+    {state : Finset M.Atom} (haff : usvUpCrossingAffected M C state) :
+    usvUpCrossingDichotomy M C state := by
+  intro e hpar h
+  rcases haff e hpar h with ⟨x, hx, y, hadj, hy⟩ | h2
+  · exact Or.inl (M.r106_exists_degreeIn_le_three_of_bondAdjacent hpath htop
+      hbottom hx hadj hy)
+  · exact Or.inr h2
 
 /-- **`vacUpCrossingSurvives` for a real execution of Option 1.**
 
@@ -2585,6 +2759,521 @@ theorem usv_fullOneBondPart_empty_of_parts
       · exact hstay f hpY hcD.2
     exact hnot (M.opt1_mem_fullOneBondPart_of_sameComponent hbond ha
       (hcompD hc) hmem ((M.mem_componentOfAtomIn _ ⟨a, ha⟩ _).mp hc).2)
+
+/-! ## The deg-2 clause for the `Y` bonds, with no residual -/
+
+/-- An edge that hangs below one atom and above another is a bond: an end
+carries at most one port, by the edge-arity clauses of
+`LinePathWellFormed`. -/
+theorem ord_edgeForm_eq_bond_of_sides (hpath : M.LinePathWellFormed)
+    {f : M.Edge} {low high : M.Atom}
+    (hlow : M.EdgeAtAtomOnSide low .bottom f)
+    (hhigh : M.EdgeAtAtomOnSide high .top f) : M.edgeForm f = .bond := by
+  classical
+  obtain ⟨p, -, hps, hpe⟩ := (M.edgeAtAtomOnSide_iff _ _ _).mp hlow
+  obtain ⟨q, -, hqs, hqe⟩ := (M.edgeAtAtomOnSide_iff _ _ _).mp hhigh
+  have hne : p ≠ q := by
+    intro hEq
+    rw [hEq, hqs] at hps
+    exact Side.noConfusion hps
+  have hsub : ({p, q} : Finset M.Port) ⊆ M.portsOfEdge f := by
+    intro r hr
+    rcases Finset.mem_insert.mp hr with hEq | hEq
+    · rw [hEq]
+      exact (M.mem_portsOfEdge f p).mpr hpe
+    · rw [Finset.mem_singleton] at hEq
+      rw [hEq]
+      exact (M.mem_portsOfEdge f q).mpr hqe
+  have hcard : 2 ≤ (M.portsOfEdge f).card := by
+    calc (2 : ℕ) = ({p, q} : Finset M.Port).card :=
+          (Finset.card_pair hne).symm
+      _ ≤ _ := Finset.card_le_card hsub
+  cases hform : M.edgeForm f with
+  | bond => rfl
+  | nonemptyEnd status =>
+      exfalso
+      have hone := hpath.nonemptyEndArity f status hform
+      omega
+  | emptyEnd =>
+      exfalso
+      have hzero := hpath.emptyEndArity f hform
+      omega
+
+/-- **No serial passage above a bond running from `Y` down into `M~_zD`.**
+
+Such a passage would happen at the parent endpoint of the bond, which lies in
+`Y` and hence in the zone `Y u M~_zU`; the `topSegment` clause of
+`Opt1Geometry` would then confine the whole maximal ov-segment to
+`Y u M~_zU`, which the `M~_zD` endpoint is not in.  This is the half of
+`usv_eq_of_sameSegment` that survives the move from `M~_zU` to `Y`: the other
+half fails, because `Y` lies in the zone `Y u V` as well, so the
+`bottomSegment` clause excludes nothing at the `M~_zD` endpoint. -/
+theorem ord_not_oSerialNext_of_parentAtom {C : M.Opt1Setup}
+    (hpath : M.LinePathWellFormed) (hgeom : M.Opt1Geometry C)
+    {e : M.BondEdge} (hpar : C.hbond.parentAtom e ∈ C.Ycomp)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD)
+    (g : M.Edge) : ¬ M.OSerialNext e.1 g := by
+  intro hnext
+  have hsame : M.SameMaximalOvSegment e.1 g :=
+    M.sameMaximalOvSegment_of_oSerialNext hnext
+  obtain ⟨o, -, hser⟩ := hnext
+  have ho : o = C.hbond.parentAtom e :=
+    hpath.eq_atom_of_edgeAtAtomOnSide hser.1
+      (C.hbond.parentVia_endpoints e).2.1
+  obtain ⟨q, hqa, hqs, hqe⟩ := (M.edgeAtAtomOnSide_iff _ _ _).mp hser.2.1
+  have hzone : M.portAtom q ∈ C.upZone := by
+    rw [hqa, ho, Opt1Setup.upZone]
+    exact Finset.mem_union_left _ hpar
+  have hsub : M.segmentAtoms (M.portEdge q) ⊆ C.upZone :=
+    hgeom.topSegment q hzone hqs
+  rw [hqe, ← M.segmentAtoms_congr hsame] at hsub
+  exact usv_thin_zetaD_not_mem_upZone hgeom hchild
+    (hsub (tc15_childAtom_mem_segmentAtoms C.hbond e))
+
+/-- **The bond `e` is the TOP edge of its maximal ov-segment**, whenever its
+parent endpoint lies in `Y` and its child endpoint in `M~_zD`: every edge of
+the segment reaches `e` by serial passages going up.  The linearity of a
+maximal ov-segment is `reflTransGen_oSerialNext_total` of `SegmentLinear`. -/
+theorem ord_reflTransGen_oSerialNext_top {C : M.Opt1Setup}
+    (hpath : M.LinePathWellFormed) (hgeom : M.Opt1Geometry C)
+    {e : M.BondEdge} (hpar : C.hbond.parentAtom e ∈ C.Ycomp)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD)
+    {f : M.Edge} (hsame : M.SameMaximalOvSegment e.1 f) :
+    Relation.ReflTransGen M.OSerialNext f e.1 := by
+  rcases M.reflTransGen_oSerialNext_total hpath hsame with hup | hdown
+  · rcases Relation.ReflTransGen.cases_head hup with hEq | ⟨g, hstep, -⟩
+    · subst hEq
+      exact Relation.ReflTransGen.refl
+    · exact absurd hstep
+        (ord_not_oSerialNext_of_parentAtom hpath hgeom hpar hchild g)
+  · exact hdown
+
+/-- **Every edge of the segment that hangs above an atom is a bond.**  It is
+either `e` itself, or it has a serial passage above it, and then it carries a
+port on each side. -/
+theorem ord_edgeForm_eq_bond_of_segment_top {C : M.Opt1Setup}
+    (hpath : M.LinePathWellFormed) (hgeom : M.Opt1Geometry C)
+    {e : M.BondEdge} (hpar : C.hbond.parentAtom e ∈ C.Ycomp)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD)
+    {f : M.Edge} (hsame : M.SameMaximalOvSegment e.1 f) {a : M.Atom}
+    (ha : M.EdgeAtAtomOnSide a .top f) : M.edgeForm f = .bond := by
+  by_cases hEq : f = e.1
+  · rw [hEq]
+    exact e.2
+  · have hchain :=
+      ord_reflTransGen_oSerialNext_top hpath hgeom hpar hchild hsame
+    rcases Relation.ReflTransGen.cases_head hchain with hEq' | ⟨g, hstep, -⟩
+    · exact absurd hEq' hEq
+    · obtain ⟨o, -, hser⟩ := hstep
+      exact ord_edgeForm_eq_bond_of_sides hpath hser.1 ha
+
+/-- **A C-atom of the segment that hangs above one of its edges is the parent
+endpoint of `e`.**  A serial passage above that edge would happen at this very
+atom, which is not an O-atom, so the edge is the top edge of the segment and
+hence `e` itself. -/
+theorem ord_eq_parentAtom_of_segment_bottom {C : M.Opt1Setup}
+    (hpath : M.LinePathWellFormed) (hgeom : M.Opt1Geometry C)
+    {e : M.BondEdge} (hpar : C.hbond.parentAtom e ∈ C.Ycomp)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD)
+    {f : M.Edge} (hsame : M.SameMaximalOvSegment e.1 f) {a : M.Atom}
+    (ha : M.EdgeAtAtomOnSide a .bottom f) (hC : M.atomKind a = .C) :
+    a = C.hbond.parentAtom e := by
+  have hchain := ord_reflTransGen_oSerialNext_top hpath hgeom hpar hchild hsame
+  rcases Relation.ReflTransGen.cases_head hchain with hEq | ⟨g, hstep, -⟩
+  · rw [hEq] at ha
+    exact hpath.eq_atom_of_edgeAtAtomOnSide ha
+      (C.hbond.parentVia_endpoints e).2.1
+  · exfalso
+    obtain ⟨o, hO, hser⟩ := hstep
+    have hoa : o = a := hpath.eq_atom_of_edgeAtAtomOnSide hser.1 ha
+    rw [hoa, hC] at hO
+    exact AtomKind.noConfusion hO
+
+/-- **Definition 8.3(1) at the `Y` endpoint**: the parent endpoint of a bond
+running from `Y` down into `M~_zD` is a C-atom, because at an O-atom the
+serial partner of Definition 3.1(4) above the bond exists and would extend the
+maximal ov-segment out of `Y u M~_zU`.
+
+This is the exact analogue of `usv_parentAtom_kind_c`; its companion
+`usv_childAtom_kind_c` has NO analogue here, see
+`ord_not_oSerialNext_of_parentAtom`. -/
+theorem ord_parentAtom_kind_c {C : M.Opt1Setup}
+    (hpath : M.LinePathWellFormed) (hgeom : M.Opt1Geometry C)
+    {e : M.BondEdge} (hpar : C.hbond.parentAtom e ∈ C.Ycomp)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD) :
+    M.atomKind (C.hbond.parentAtom e) = .C := by
+  cases hkind : M.atomKind (C.hbond.parentAtom e) with
+  | C => rfl
+  | O =>
+      exfalso
+      obtain ⟨upper, hserial⟩ := M.exists_serialAt_upper hpath
+        (C.hbond.parentVia_endpoints e).2.1
+      exact ord_not_oSerialNext_of_parentAtom hpath hgeom hpar hchild upper
+        ⟨C.hbond.parentAtom e, hkind, hserial⟩
+
+/-- **Definition 8.2 and Figure 12**, printed page 68: in a regular molecule
+the serial partner above a fixed end at an O-atom is a free end.
+
+Definition 8.2 makes the fixed end one member of a simple pair; the other
+member is serial with it at the atom, and the serial passage of one particle
+line at one atom is unique (`serialAt_unique_of_same_line`).  The alternative
+in which the fixed end is the UPPER member is impossible, since it would put
+the fixed end on both sides of the atom and hence make it a bond. -/
+theorem ord_edgeForm_eq_free_of_fixed_serial (hpath : M.LinePathWellFormed)
+    (hreg : M.IsRegular) {a : M.Atom} (hO : M.atomKind a = .O)
+    {lower upper : M.Edge} (hser : M.SerialAt a lower upper)
+    (hfix : M.edgeForm lower = .nonemptyEnd .fixed) :
+    M.edgeForm upper = .nonemptyEnd .free := by
+  obtain ⟨g, hgfree, hpair⟩ := M.exists_free_of_fixed_at_oAtom hreg hO
+    (e := lower) ⟨M.mem_edgesAtAtom_of_edgeAtAtomOnSide hser.1, hfix⟩
+  rcases hpair with hlow | hhigh
+  · rw [(M.serialAt_unique_of_same_line hpath hser hlow rfl).2]
+    exact hgfree
+  · exfalso
+    have hbond : M.edgeForm lower = .bond :=
+      ord_edgeForm_eq_bond_of_sides hpath hser.1 hhigh.2.1
+    rw [hbond] at hfix
+    exact EdgeForm.noConfusion hfix
+
+/-- **Definition 8.2 read downwards**: in a regular molecule the serial
+partner below a BOND at an O-atom is not a fixed end, since Figure 12 forbids
+a fixed end serial with a bond. -/
+theorem ord_edgeForm_ne_fixed_of_serial_bond (hpath : M.LinePathWellFormed)
+    (hreg : M.IsRegular) {a : M.Atom} (hO : M.atomKind a = .O)
+    {lower upper : M.Edge} (hser : M.SerialAt a lower upper)
+    (hbond : M.edgeForm upper = .bond) :
+    M.edgeForm lower ≠ .nonemptyEnd .fixed := by
+  intro hfix
+  rw [ord_edgeForm_eq_free_of_fixed_serial hpath hreg hO hser hfix] at hbond
+  exact EdgeForm.noConfusion hbond
+
+/-- **The two segment ports of an O-atom of a maximal ov-segment.**
+
+An O-atom of a maximal ov-segment carries one bottom port and one top port of
+that segment, and the two are serial at it: the serial partner supplied by
+Definition 3.1(4) lies in the same segment precisely because the atom is an
+O-atom.  This is the interior picture that `SegmentOrder` records. -/
+theorem ord_exists_serial_ports (hpath : M.LinePathWellFormed) {f : M.Edge}
+    {a : M.Atom} (ha : a ∈ M.segmentAtoms f) (hO : M.atomKind a = .O) :
+    ∃ pb pt : M.Port, M.portAtom pb = a ∧ M.portSide pb = .bottom ∧
+      M.portAtom pt = a ∧ M.portSide pt = .top ∧
+      M.SameMaximalOvSegment f (M.portEdge pb) ∧
+      M.SameMaximalOvSegment f (M.portEdge pt) ∧
+      M.SerialAt a (M.portEdge pb) (M.portEdge pt) := by
+  classical
+  obtain ⟨p, hpa, hsame⟩ := (M.mem_segmentAtoms f a).mp ha
+  cases hside : M.portSide p with
+  | bottom =>
+      have hinc : M.EdgeAtAtomOnSide a .bottom (M.portEdge p) :=
+        (M.edgeAtAtomOnSide_iff _ _ _).mpr ⟨p, hpa, hside, rfl⟩
+      obtain ⟨upper, hser⟩ := M.exists_serialAt_upper hpath hinc
+      obtain ⟨q, hqa, hqs, hqe⟩ :=
+        (M.edgeAtAtomOnSide_iff _ _ _).mp hser.2.1
+      refine ⟨p, q, hpa, hside, hqa, hqs, hsame, ?_, ?_⟩
+      · rw [hqe]
+        exact hsame.trans
+          (M.sameMaximalOvSegment_of_oSerialNext ⟨a, hO, hser⟩)
+      · rw [hqe]
+        exact hser
+  | top =>
+      have hinc : M.EdgeAtAtomOnSide a .top (M.portEdge p) :=
+        (M.edgeAtAtomOnSide_iff _ _ _).mpr ⟨p, hpa, hside, rfl⟩
+      obtain ⟨lower, hser⟩ := M.exists_serialAt_lower hpath hinc
+      obtain ⟨q, hqa, hqs, hqe⟩ := (M.edgeAtAtomOnSide_iff _ _ _).mp hser.1
+      refine ⟨q, p, hqa, hqs, hpa, hside, ?_, hsame, ?_⟩
+      · rw [hqe]
+        exact hsame.trans (M.sameMaximalOvSegment_symm
+          (M.sameMaximalOvSegment_of_oSerialNext ⟨a, hO, hser⟩))
+      · rw [hqe]
+        exact hser
+
+/-- **The OTHER serial pair at an O-atom carries at most one fixed end.**
+
+Let `pb` and `pt` be the serial ports of one particle line at an O-atom, and
+let `qb` and `qt` be a bottom and a top port there that are not `pb` and `pt`.
+Then `qb` and `qt` are serial as well, so if `qb` carries a fixed end then
+`qt` carries a free end: by Definition 8.2 when their maximal ov-segment is
+intact, and by the simple pair of Definition 8.3(2b) when it is broken.
+
+This is the step that stops the deg-2 loops of Option 1 at the interior
+O-atoms of the ov-segment of `e`. -/
+theorem ord_portForm_ne_fixed_of_other_pair (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
+    (htop : M.AtomsHaveTwoTopPorts) {a : M.Atom} (hO : M.atomKind a = .O)
+    {pb pt qb qt : M.Port} (hpba : M.portAtom pb = a)
+    (hpta : M.portAtom pt = a) (hpts : M.portSide pt = .top)
+    (hser : M.SerialAt a (M.portEdge pb) (M.portEdge pt))
+    (hqba : M.portAtom qb = a) (hqbs : M.portSide qb = .bottom)
+    (hqta : M.portAtom qt = a) (hqts : M.portSide qt = .top)
+    (hqbne : qb ≠ pb) (hqtne : qt ≠ pt) {S : Finset M.Atom}
+    (hfix : M.portForm S qb = .nonemptyEnd .fixed) :
+    M.portForm S qt ≠ .nonemptyEnd .fixed := by
+  classical
+  have hqbinc : M.EdgeAtAtomOnSide a .bottom (M.portEdge qb) :=
+    (M.edgeAtAtomOnSide_iff _ _ _).mpr ⟨qb, hqba, hqbs, rfl⟩
+  obtain ⟨u, hu⟩ := M.exists_serialAt_upper hpath hqbinc
+  obtain ⟨r, hra, hrs, hre⟩ := (M.edgeAtAtomOnSide_iff _ _ _).mp hu.2.1
+  have hrne : r ≠ pt := by
+    intro hEq
+    refine hqbne ?_
+    have hline : M.lineOfEdge (M.portEdge qb) =
+        M.lineOfEdge (M.portEdge pb) := by
+      rw [hu.2.2, ← hre, hEq, hser.2.2]
+    have hedge := (M.serialAt_unique_of_same_line hpath hu hser hline).1
+    exact M.portEdge_injOn_portsAtAtom hpath hacyclic a (by simp [hqba])
+      (by simp [hpba]) hedge
+  have hptmem : pt ∈ M.topPortsAt a :=
+    (M.mem_topPortsAt a pt).mpr ⟨hpta, hpts⟩
+  have hcard : ((M.topPortsAt a).erase pt).card ≤ 1 := by
+    have hc := Finset.card_erase_of_mem hptmem
+    rw [M.card_topPortsAt htop a] at hc
+    omega
+  have hrqt : r = qt :=
+    Finset.card_le_one.mp hcard r
+      (Finset.mem_erase.mpr
+        ⟨hrne, (M.mem_topPortsAt a r).mpr ⟨hra, hrs⟩⟩)
+      qt (Finset.mem_erase.mpr
+        ⟨hqtne, (M.mem_topPortsAt a qt).mpr ⟨hqta, hqts⟩⟩)
+  have hqte : M.portEdge qt = u := by rw [← hrqt]; exact hre
+  have hsameq : M.SameMaximalOvSegment (M.portEdge qb) (M.portEdge qt) := by
+    rw [hqte]
+    exact M.sameMaximalOvSegment_of_oSerialNext ⟨a, hO, hu⟩
+  by_cases hint : M.SegmentIntact S (M.portEdge qb)
+  · have hfixedge : M.edgeForm (M.portEdge qb) = .nonemptyEnd .fixed := by
+      rw [← M.portForm_of_intact hint]
+      exact hfix
+    have hfree : M.edgeForm u = .nonemptyEnd .free :=
+      ord_edgeForm_eq_free_of_fixed_serial hpath hreg hO hu hfixedge
+    rw [M.portForm_of_intact ((M.segmentIntact_congr S hsameq).mp hint), hqte,
+      hfree]
+    exact fun h => EdgeForm.noConfusion h EndStatus.noConfusion
+  · have hbroken : ¬ M.SegmentIntact S (M.portEdge qt) := fun h =>
+      hint ((M.segmentIntact_congr S hsameq).mpr h)
+    rw [M.portForm_of_broken_oAtom_top hbroken (by rw [hqta]; exact hO) hqts]
+    exact fun h => EdgeForm.noConfusion h EndStatus.noConfusion
+
+/-- **The printed deg-2 clause of page 149 at the O-atoms of the segment.**
+
+While the maximal ov-segment of `e` is intact, an O-atom of it carries a top
+port of the segment, whose edge is a bond, and a bottom port of the segment,
+whose edge is not a fixed end by Definition 8.2.  Of the two remaining ports
+at most one carries a fixed end, by
+`ord_portForm_ne_fixed_of_other_pair`.  So such an atom has degree at least
+three and neither deg-2 loop of Option 1 can cut it. -/
+theorem ord_three_le_degreeIn_oAtom (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C) {e : M.BondEdge}
+    (hpar : C.hbond.parentAtom e ∈ C.Ycomp)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD)
+    {S : Finset M.Atom} (hintact : M.SegmentIntact S e.1) {a : M.Atom}
+    (ha : a ∈ M.segmentAtoms e.1) (hO : M.atomKind a = .O) :
+    3 ≤ M.degreeIn S a := by
+  classical
+  obtain ⟨pb, pt, hpba, hpbs, hpta, hpts, hpbseg, hptseg, hser⟩ :=
+    ord_exists_serial_ports hpath ha hO
+  have hptinc : M.EdgeAtAtomOnSide a .top (M.portEdge pt) :=
+    (M.edgeAtAtomOnSide_iff _ _ _).mpr ⟨pt, hpta, hpts, rfl⟩
+  have hptbond : M.edgeForm (M.portEdge pt) = .bond :=
+    ord_edgeForm_eq_bond_of_segment_top hpath hgeom hpar hchild hptseg hptinc
+  have hptnf : M.portForm S pt ≠ .nonemptyEnd .fixed := by
+    rw [M.portForm_of_intact ((M.segmentIntact_congr S hptseg).mp hintact),
+      hptbond]
+    exact fun h => EdgeForm.noConfusion h
+  have hpbnf : M.portForm S pb ≠ .nonemptyEnd .fixed := by
+    rw [M.portForm_of_intact ((M.segmentIntact_congr S hpbseg).mp hintact)]
+    exact ord_edgeForm_ne_fixed_of_serial_bond hpath hreg hO hser hptbond
+  have hptmem : pt ∈ M.topPortsAt a :=
+    (M.mem_topPortsAt a pt).mpr ⟨hpta, hpts⟩
+  have hpbmem : pb ∈ M.bottomPortsAt a :=
+    (M.mem_bottomPortsAt a pb).mpr ⟨hpba, hpbs⟩
+  have hcardT : ((M.topPortsAt a).erase pt).card ≤ 1 := by
+    have hc := Finset.card_erase_of_mem hptmem
+    rw [M.card_topPortsAt htop a] at hc
+    omega
+  have hcardB : ((M.bottomPortsAt a).erase pb).card ≤ 1 := by
+    have hc := Finset.card_erase_of_mem hpbmem
+    rw [M.card_bottomPortsAt hbottom a] at hc
+    omega
+  have hfixcard : (M.fixedPortsIn S a).card ≤ 1 := by
+    refine Finset.card_le_one.mpr ?_
+    intro q₁ h₁ q₂ h₂
+    rw [M.mem_fixedPortsIn] at h₁ h₂
+    have hne1t : q₁ ≠ pt := fun hEq => hptnf (hEq ▸ h₁.2)
+    have hne2t : q₂ ≠ pt := fun hEq => hptnf (hEq ▸ h₂.2)
+    have hne1b : q₁ ≠ pb := fun hEq => hpbnf (hEq ▸ h₁.2)
+    have hne2b : q₂ ≠ pb := fun hEq => hpbnf (hEq ▸ h₂.2)
+    cases hs1 : M.portSide q₁ with
+    | bottom =>
+        cases hs2 : M.portSide q₂ with
+        | bottom =>
+            exact Finset.card_le_one.mp hcardB q₁
+              (Finset.mem_erase.mpr
+                ⟨hne1b, (M.mem_bottomPortsAt a q₁).mpr ⟨h₁.1, hs1⟩⟩)
+              q₂ (Finset.mem_erase.mpr
+                ⟨hne2b, (M.mem_bottomPortsAt a q₂).mpr ⟨h₂.1, hs2⟩⟩)
+        | top =>
+            exact absurd h₂.2 (ord_portForm_ne_fixed_of_other_pair hpath
+              hacyclic hreg htop hO hpba hpta hpts hser h₁.1 hs1 h₂.1 hs2
+              hne1b hne2t h₁.2)
+    | top =>
+        cases hs2 : M.portSide q₂ with
+        | bottom =>
+            exact absurd h₁.2 (ord_portForm_ne_fixed_of_other_pair hpath
+              hacyclic hreg htop hO hpba hpta hpts hser h₂.1 hs2 h₁.1 hs1
+              hne2b hne1t h₂.2)
+        | top =>
+            exact Finset.card_le_one.mp hcardT q₁
+              (Finset.mem_erase.mpr
+                ⟨hne1t, (M.mem_topPortsAt a q₁).mpr ⟨h₁.1, hs1⟩⟩)
+              q₂ (Finset.mem_erase.mpr
+                ⟨hne2t, (M.mem_topPortsAt a q₂).mpr ⟨h₂.1, hs2⟩⟩)
+  have hsum := M.degreeIn_add_card_fixedPortsIn htop hbottom S a
+  omega
+
+/-- **The printed deg-2 clause of page 149 at the C-atoms of the segment that
+lie outside `Y`.**
+
+A C-atom of the segment either hangs above one of its edges, and is then the
+parent endpoint of `e` and so lies in `Y`, or hangs below one, and that edge
+is a bond; in the second case the C-bottom fixed-end clause of Proposition
+12.15(3a) leaves the atom at most one fixed end, hence degree at least
+three. -/
+theorem ord_three_le_degreeIn_cAtom (hpath : M.LinePathWellFormed)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C) {e : M.BondEdge}
+    (hpar : C.hbond.parentAtom e ∈ C.Ycomp)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD)
+    {S X : Finset M.Atom} (hmono : M.NoCBottomFixedEndIn S X)
+    (hintact : M.SegmentIntact S e.1) {a : M.Atom}
+    (ha : a ∈ M.segmentAtoms e.1) (haX : a ∈ X) (hC : M.atomKind a = .C)
+    (hY : a ∉ C.Ycomp) : 3 ≤ M.degreeIn S a := by
+  classical
+  obtain ⟨p, hpa, hsame⟩ := (M.mem_segmentAtoms e.1 a).mp ha
+  cases hside : M.portSide p with
+  | bottom =>
+      exfalso
+      have hinc : M.EdgeAtAtomOnSide a .bottom (M.portEdge p) :=
+        (M.edgeAtAtomOnSide_iff _ _ _).mpr ⟨p, hpa, hside, rfl⟩
+      have heq : a = C.hbond.parentAtom e :=
+        ord_eq_parentAtom_of_segment_bottom hpath hgeom hpar hchild hsame hinc
+          hC
+      rw [heq] at hY
+      exact hY hpar
+  | top =>
+      have hinc : M.EdgeAtAtomOnSide a .top (M.portEdge p) :=
+        (M.edgeAtAtomOnSide_iff _ _ _).mpr ⟨p, hpa, hside, rfl⟩
+      have hbond := ord_edgeForm_eq_bond_of_segment_top hpath hgeom hpar
+        hchild hsame hinc
+      refine srv_three_le_degreeIn_of_topPort M htop hbottom hmono haX hC p
+        hpa hside ?_
+      rw [M.portForm_of_intact ((M.segmentIntact_congr S hsame).mp hintact),
+        hbond]
+      exact fun h => EdgeForm.noConfusion h
+
+/-- **The printed deg-2 clause of page 149 for the bonds running from `Y` down
+into `M~_zD`, with NO residual left over.**
+
+The three cases are the C-atoms of the maximal ov-segment that lie in `Y`,
+which carry no fixed end at all and have degree four
+(`srv_degreeIn_eq_four_of_cAtom_Ycomp`); its C-atoms outside `Y`, which hang
+below a bond of the segment and are covered by the C-bottom fixed-end clause
+of Proposition 12.15(3a) (`ord_three_le_degreeIn_cAtom`); and its O-atoms,
+which are covered by Definition 8.2 (`ord_three_le_degreeIn_oAtom`).
+
+This discharges `srvSegmentNoDegTwo` outright, so the hypothesis
+`srvSegmentResidualDegTwo` of `srv_segmentNoDegTwo_of_residual` is not needed
+by anything. -/
+theorem ord_segmentNoDegTwo (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C)
+    (hinit : M.Opt1MonoInvariant C (opt1Start C)) :
+    srvSegmentNoDegTwo M C := by
+  classical
+  intro e hpar hchild st hreach hintact a ha hst
+  have hmono := opt1_monoInvariant_of_reaches M hpath hacyclic hreg htop
+    hbottom hgeom hreach hinit
+  cases hkind : M.atomKind a with
+  | C =>
+      by_cases hY : a ∈ C.Ycomp
+      · have h4 := srv_degreeIn_eq_four_of_cAtom_Ycomp M htop hbottom hmono
+          hst hY hkind
+        omega
+      · have hzone : a ∈ st.remaining ∩ C.downZone :=
+          Finset.mem_inter.mpr
+            ⟨hst, srv_segmentAtoms_subset_downZone hgeom hpar ha⟩
+        have h3 := ord_three_le_degreeIn_cAtom hpath htop hbottom hgeom hpar
+          hchild hmono.noBottom hintact ha hzone hkind hY
+        omega
+  | O =>
+      have h3 := ord_three_le_degreeIn_oAtom hpath hacyclic hreg htop hbottom
+        hgeom hpar hchild hintact ha hkind
+      omega
+
+/-- **The first printed survival sentence of page 149 for the bonds running
+from `Y` down into `M~_zD`, with no remainder**: after a terminating execution
+of Definition 12.14, Option 1, every such bond still has its whole maximal
+ov-segment inside the molecule that Option 1 leaves behind.
+
+This is `srv_segmentSurvives_of_reaches` with its deg-2 hypothesis proved
+rather than assumed. -/
+theorem ord_segmentSurvives_of_reaches (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C)
+    (hinit : M.Opt1MonoInvariant C (opt1Start C)) {fin : Opt1State M}
+    (hreach : M.Opt1Reaches C (opt1Start C) fin) :
+    tc15SegmentSurvives M C.hbond C.refinement C.zetaD C.Ycomp
+      fin.remaining :=
+  srv_segmentSurvives_of_reaches hgeom
+    (ord_segmentNoDegTwo hpath hacyclic hreg htop hbottom hgeom hinit) hreach
+
+/-- **The residual `srvSegmentResidualDegTwo` itself, discharged.**
+
+The residual asks for degree not two at the atoms of the maximal ov-segment of
+`e` in every state Option 1 reaches, WITHOUT assuming the segment intact
+there.  It holds all the same, because `ord_segmentSurvives_of_reaches` shows
+that the segment IS intact in every such state, and `ord_segmentNoDegTwo` then
+applies.  The disjunct that names the residual atoms - the O-atoms of the
+segment and its C-atoms outside `Y` other than the `M~_zD` endpoint of `e` -
+is not used at all: the conclusion holds at every atom of the segment.
+
+Together with `srv_segmentNoDegTwo_of_residual` this closes the last
+hypothesis of the first printed survival sentence of page 149 for the `Y`
+bonds. -/
+theorem ord_segmentResidualDegTwo (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C)
+    (hinit : M.Opt1MonoInvariant C (opt1Start C)) :
+    srvSegmentResidualDegTwo M C := by
+  intro e hpar hchild st hreach a ha hst _
+  exact ord_segmentNoDegTwo hpath hacyclic hreg htop hbottom hgeom hinit e
+    hpar hchild st hreach
+    (ord_segmentSurvives_of_reaches hpath hacyclic hreg htop hbottom hgeom
+      hinit hreach e hpar hchild) a ha hst
+
+/-- **Both printed survival sentences of page 149 for one execution of Option
+1**, for the bonds running from `Y` down into `M~_zD`.
+
+What is left of them after this is the printed case split
+`srvDownComponentDichotomy` alone: the deg-2 clause that
+`srv_survives_and_stays` still carries is now proved. -/
+theorem ord_survives_and_stays (hpath : M.LinePathWellFormed)
+    (hacyclic : M.ParentAcyclic) (hreg : M.IsRegular)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C)
+    (hinit : M.Opt1MonoInvariant C (opt1Start C)) {fin : Opt1State M}
+    (hreach : M.Opt1Reaches C (opt1Start C) fin)
+    (hdich : srvDownComponentDichotomy M C fin.remaining) :
+    tc15SegmentSurvives M C.hbond C.refinement C.zetaD C.Ycomp
+        fin.remaining ∧
+      tc15DownComponentStays M C.hbond C.refinement C.zetaD C.zetaU C.Ycomp
+        fin.remaining :=
+  ⟨ord_segmentSurvives_of_reaches hpath hacyclic hreg htop hbottom hgeom hinit
+      hreach,
+    srv_downComponentStays_of_dichotomy M hdich⟩
 
 end RawIncidence
 

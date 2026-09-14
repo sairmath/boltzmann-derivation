@@ -622,6 +622,90 @@ here the problems were caught before the commit.
     case. The first printed survival sentence is now proved over the whole
     execution.
 
+## Review pass 7
+
+Two modules were finished after review pass 6 and reviewed adversarially
+BEFORE being committed, as the rule requires: `Remark106.lean` (new, Remark
+10.6 proved) and the `ord` section added to `Prop1215ThreeC.lean`. Both
+reviewers wrote and COMPILED probe files rather than arguing in prose, and
+both returned SOUND WITH NOTES. Findings 34 to 40.
+
+34. `Remark106.lean` is NOT a smuggled conclusion, checked with a compiled
+    witness. The hypothesis is fullness in the cut state; the conclusion is
+    that the component does not grow when the cut atoms are restored. The
+    reviewer built a molecule with full well-formedness certificates, a
+    PROPER cut, and a genuinely full surviving component, and applied
+    `r106_full_component_of_full_component` to it, so the theorem is not
+    vacuous.
+
+35. Remark 10.6 does NOT give the printed "deg 3", and this is now proved
+    rather than suspected. The reviewer compiled a three-atom counterexample
+    `u - b - v`: cutting `{u, v}` as free breaks TWO maximal ov-segments at
+    `b`, so `b` gains two fixed ends and has degree two, and NO atom of its
+    component has degree three. The remark yields only "not full", that is
+    "degree at most three". FIXED: `srvDownComponentDichotomy` and
+    `usvUpCrossingDichotomy` now read `M.degreeIn state b <= 3`. That is the
+    weaker assumption, and both consumers only ever contradict degree four,
+    so nothing downstream changed. `UDMolecule.IsGoodConnection`'s `= 3` is
+    left alone -- that one is Proposition 12.15(3c) verbatim and is not
+    derived from Remark 10.6.
+
+36. The affected branch of the page 149 case split is no longer assumed.
+    FIXED: `srvDownComponentAffected` and `usvUpCrossingAffected` state only
+    the printed meaning of "affected" (an atom of the component carries a
+    bond to an atom the state no longer holds), and
+    `srv_downComponentDichotomy_of_affected` /
+    `usv_upCrossingDichotomy_of_affected` derive the degree bound from
+    `r106_exists_degreeIn_le_three_of_bondAdjacent`. What remains assumed is
+    the case split itself, which needs the exit bond `e'` that this
+    development does not track -- not its conclusion.
+
+37. `Prop1215ThreeC.lean` claimed that the printed argument had a shortfall:
+    that page 149 does not exclude a swept deg-2 O-atom on the segment of
+    `e`. That claim was WRONG and is withdrawn. Remark 8.7(i), printed page
+    70, reads "any O-atom of deg 2 must not be adjacent to any other atom",
+    and every O-atom of the segment carries a bond of the segment above it,
+    which this file proves (`ord_edgeForm_eq_bond_of_segment_top`). The
+    source is compressed -- it cites the remark elsewhere and not here -- not
+    incomplete. FIXED in the header; the `ord` proof, which goes through
+    Definition 8.2 directly, is unaffected.
+
+38. Three places still said "Remark 10.6, which is not formalized" after
+    `Remark106.lean` was written. FIXED at `Prop1215ThreeC.lean` (two sites)
+    and `Prop1215Options.lean` (one). What the two `hgrp` clauses of
+    `o1215_option1FourBound` still assume is the charging map from a piece of
+    the group to a component of `M`, not the remark.
+
+39. Two overclaimed citations. `Remark106.lean` gave Remark 8.6(2) as printed
+    page 69; it is on printed page 70 (page 69 carries Figure 13, Definition
+    8.4 and Lemma 8.5). And both files attributed to Definition 8.3(2b) the
+    SIDE on which an O-atom's fixed end is drawn; the printed clause fixes
+    only which half of the simple pair is fixed, and the side is `Cut.lean`'s
+    own convention. FIXED in both files, and only the existence of the fixed
+    port is ever used.
+
+40. `r106_exists_fixed_port_of_segment_broken` drops the printed restriction
+    "that belongs to `M\A`". It is true in the model for every atom of a
+    broken segment, but for a CUT atom the fixed port corresponds to nothing
+    in Definition 8.3, whose clause (2a) gives such an atom a free end.
+    Recorded in the docstring; the printed restriction is carried exactly by
+    `r106_newlyFixedPortsAt_nonempty_of_segment_broken`, whose `hbT : b in T`
+    is "belongs to `M\A`".
+
+Two notes from review pass 7 are NOT fixed and stay on the gap list:
+
+*   `componentOfAtomIn` uses ambient bond adjacency, not post-cut adjacency,
+    which this development has no relation for. For a full component the two
+    agree, but that identification is prose, not a theorem. Inherited by
+    `udFullOneBondPart`, `IsGoodConnection` and both dichotomies.
+*   The reviewer's line-shift analysis found that the round that added the
+    `ord` section also deleted `vac_pathOrCrossing_of_entryExitPath` and
+    `vac_pathOrCrossing_of_lineCrossing` and changed the statement of
+    `vac_udConnectionBound_of_lineCrossing`, contrary to that round's own
+    claim that no existing declaration was altered. The `srv` block was
+    genuinely untouched (uniform +296 shift at all nine anchors). The claim
+    was wrong; the change itself was the intended narrowing.
+
 ## Verification recipe
 
 ```

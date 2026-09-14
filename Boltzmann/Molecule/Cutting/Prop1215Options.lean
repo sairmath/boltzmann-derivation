@@ -184,10 +184,14 @@ counted below are the molecules to which they are applied.
 > get a fixed end at every atom in this ov-segment that belongs to `M\A`, see
 > Remark 8.6."
 
-Remark 10.6 is NOT formalized anywhere in this development, and nothing below
-states it.  It is the printed justification of two of the clauses of the
-hypothesis `hgrp` of `o1215_option1FourBound`, and those two clauses are
-therefore assumed; see the gap list.
+Remark 10.6 is proved in `Boltzmann/Molecule/Cutting/Remark106.lean`:
+`r106_componentOfAtomIn_eq_of_isFullIn` is the printed conclusion and
+`r106_fixedPortsIn_nonempty_of_segment_broken` is the printed reason.  It is
+the printed justification of two of the clauses of the hypothesis `hgrp` of
+`o1215_option1FourBound`.  Those two clauses are still assumed here, but what
+is missing from them is no longer the remark: it is the charging map that
+sends a piece of the group to a component of `M`, which nothing below builds.
+See the gap list.
 
 **Proposition 12.9(8)**, printed page 138, verbatim:
 
@@ -293,7 +297,9 @@ is a tree", is PROVED, by
   that contribute a `{4}` molecule are distinct components of the set whose
   components Proposition 12.13 counts, which is what Definition 12.14 cuts.
   For `belowZetaD` and for `isolatedAtZetaD` it says more, and what it says
-  is a Remark 10.6 argument that is NOT formalized:
+  is a Remark 10.6 argument.  The remark itself is now available - it is
+  proved in `Remark106.lean` - so what these two clauses still assume is the
+  charging map that turns it into a count, not the remark:
   - `belowZetaD`.  Option 1(i) cuts `M~_{<zetaD}` into elementary molecules,
     and Proposition 12.13 bounds no count of components of `M~_{<zetaD}`.
     The printed proof charges the pieces that contribute a `{4}` to the

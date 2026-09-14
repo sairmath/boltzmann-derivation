@@ -1229,6 +1229,7 @@ import Boltzmann.Molecule.Cutting.Proposition122Down
 import Boltzmann.Molecule.Cutting.Proposition125
 import Boltzmann.Molecule.Cutting.RefinedLayers
 import Boltzmann.Molecule.Cutting.Regular
+import Boltzmann.Molecule.Cutting.Remark106
 import Boltzmann.Molecule.Cutting.RunHistory
 import Boltzmann.Molecule.Cutting.Section11Support
 import Boltzmann.Molecule.Cutting.Section122
