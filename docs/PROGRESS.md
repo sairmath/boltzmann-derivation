@@ -37122,6 +37122,67 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 302: canonical residual Definition 5.14 qualification (2026-09-14)
+
+Base: verified C301 at
+`36dffebb75adbf9f6aaa822b45e41113e99de937`. The locked v3 paper remains
+SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 5.14, Remark 5.15 and the residual/single discussion on printed
+pages 49 and 51--52 were independently reread before promotion.
+
+`Definition514CanonicalResidualRootDescent.lean` promotes the reviewed C613
+prototype byte-for-byte: 443 lines, 22,721 bytes, source SHA256
+`377e4c6561a882dcc76b18fa4a1207936bbd866dbc161fbaf80cc8ea7c3dc9cb`.
+It constructs an explicit equivalence between source and canonical-residual
+lines carrying labels in `Hprev`, proves that equivalence preserves the
+literal physical label, and derives
+`Hprev ⊆ residual.labels.labelSet ↔ Hprev ⊆ source.labels.labelSet`.
+
+The raw residual root-descent predicate is proved unconditionally from the
+actual component selection: each retained component either contains a
+previous-label line or at least two source roots. The full label-level
+Definition-5.14 qualification is then equivalent exactly to the paper's
+printed source-label containment premise. A final Prop-valued structure
+packages exact regularity, literal root descent, the retained-root label image
+and the existing discarded-component iff unique-single-root classification.
+No label is identified with a line, and all restriction carriers are crossed
+through the canonical line equivalence.
+
+The exact public API has thirteen declarations when the generated constructor
+and four projections are included. All thirteen are registered in both public
+registries; the umbrella now has 1,474 imports. This closes the structural
+`r(M') \searrow Hprev` qualification, but not the complete residual
+`(f^A) \otimes E_Hprev` integrand, arbitrary-input Penrose identity (5.59),
+equation (5.60), Proposition 5.16 or Theorem 1.
+
+Ignored C611 independently closes the arbitrary-Q, marked-H normalized finite
+orbit average and its genuine marked-quotient descent. It has 999 lines, 50
+public declarations and SHA256
+`f3e3793f420b5866af8e7d07739eb4e7b91547ef45169ec6a9c61df32551e206`.
+It averages the relabeling-coherent marked weight rather than falsely
+descending Remark 5.13's raw weight. The next class-sum frontier is an actual
+equivalence between an ambient marked class and a retained marked class,
+single-root T classes and an ordered label allocation.
+
+Ignored C612 is actively extending C605 toward the missing global-deletion
+field. Its strict-clean prefix constructs left/right O-strand and deletion-site
+injections, complete side-fiber exclusivity, same-maximal-segment reflection
+and cross impossibility, plus the left-deletion retained-atom, edge, line and
+link maps. The surviving-edge/end/layer transports and the recursive merge of
+both deletion sequences remain unfinished; no complete `ODeletion` or
+`AllODeletedCMolecule` is claimed.
+
+Fresh integration prechecks pass: 10,130 build jobs, 11,916 blueprint
+declarations and 9,763 axiom-audited declarations, using only `propext`,
+`Classical.choice` and `Quot.sound`. The final staged ten-gate receipt is
+complete and ends with `All local verification checks passed.` Its 645-line,
+57,283-byte log has SHA256
+`58a071f597396abcb6bd748c660d41323df7546976aa41fe7fe9c06cb7bb4f31`.
+The pre-existing
+`docs/PARALLEL_WORK_SPLIT.md` edit remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 301: Definition 5.14 integral factorization and conditional equations (5.65)--(5.69) (2026-09-14)
 
 Base: verified C300 at

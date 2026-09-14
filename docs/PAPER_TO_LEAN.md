@@ -19461,6 +19461,39 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 302: canonical residual root-descent source map (2026-09-14)
+
+Locked source: Definition 5.14 and Remark 5.15 on printed page 49, together
+with the residual/single decomposition on printed pages 51--52. The promoted
+module is `Definition514CanonicalResidualRootDescent.lean`, based on verified
+C301 commit `36dffebb75adbf9f6aaa822b45e41113e99de937`.
+
+The map is literal. `definition514CanonicalResidualPreviousLineEquiv` is the
+representation bridge between the source and residual carriers restricted to
+physical labels in `Hprev`; its apply theorem proves label equality.
+`definition514CanonicalResidual_previousLabels_subset_iff` retains the
+printed premise `Hprev ⊆ p(M')` in both directions.
+`definition514CanonicalResidual_rootDescends_raw` proves the line-level
+Definition-5.14 alternative, and
+`definition514CanonicalResidual_rootDescendsIntoLabels_iff` states that the
+complete label-level qualification holds exactly when the source containment
+does.
+
+`Definition514CanonicalResidualPaperQualification` also retains exact
+regularity, the precise image of retained root labels and the previously
+proved discarded-component classification. Its iff theorem adds no premise
+beyond the paper's containment. The module does not map the analytic
+`(f^A) \otimes E_Hprev` factor, the arbitrary-input operator equation (5.59),
+(5.60) or Proposition 5.16.
+
+The source has 443 lines, 22,721 bytes and SHA256
+`377e4c6561a882dcc76b18fa4a1207936bbd866dbc161fbaf80cc8ea7c3dc9cb`.
+Its ctor-inclusive API has thirteen registered declarations. Strict compile,
+independent semantic review and thirteen-item axiom audit pass. The final
+staged ten-gate run ends with `All local verification checks passed.` Full-log
+SHA256:
+`58a071f597396abcb6bd748c660d41323df7546976aa41fe7fe9c06cb7bb4f31`.
+
 ## CYCLE 301: source map for Definition 5.14 and equations (5.65)--(5.69) (2026-09-14)
 
 Authoritative source: printed pages 49--54 of the locked v3 paper, SHA256
