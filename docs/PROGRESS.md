@@ -37122,6 +37122,63 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 334: compatible insertion covariance under branch exchange (2026-09-14)
+
+Base: verified C333 at `9bb6dff`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3(2), printed page 64, was reread at the simultaneous exchange of
+the two matched bottom/top branches and its required exchange of the ordered
+outgoing phase pair.
+
+`Definition73CompatibleInsertionSwapCovariance.lean` transports the C330--C331
+fixed-compatible insertion layer across C326's exact presentation dichotomy.
+Simultaneous exchange is proved symmetric. It preserves the proposition that
+both top edges lie in `E_*`, swaps the two actual top star-edge subtype values,
+and carries fixed-output compatibility precisely to compatibility of
+`Prod.swap outgoing`; no unswapped compatibility equality is asserted.
+
+The ambient output-pair/star carrier has an explicit measurable involution
+that swaps only the ordered pair and retains the same literal star tuple. Its
+preimage transports the two compatibility loci exactly. Restricting the
+involution gives a measurable equivalence between the compatible subtypes,
+with forward value, outgoing-pair, original-star and inverse laws. Under
+fullness, this equivalence is proved to commute with C331's ambient/full
+carrier bridges.
+
+At the coordinate level, updates at two distinct raw star edges commute.
+Combining this with `LinePathWellFormed` and the two swapped top-edge identities
+shows that simultaneously swapping both the presentation and outgoing pair
+produces the identical updated literal star tuple. The C331 star update and
+fixed-fiber insertion therefore commute with the explicit compatible-source
+equivalence. The outgoing reader transforms by exactly `Prod.swap`.
+
+The production source has 398 lines / 17,581 bytes / SHA256
+`e9777e46edfbd642e37e9472064c624448cd8be83642cf4684b0272f81473f32`.
+All 21 public declarations are registered in source order in both registries.
+Strict production compilation is silent and the named module build succeeds.
+The 30-line, 1,646-byte exact audit source has SHA256
+`23513e8beedb31919a04e943771f1d0ca6c0efba0b05747d9d68400c13349906`;
+its 63-line, 3,797-byte output has SHA256
+`dcd7f360ad06da0c7ca70743b02b7f506dbea2450664892f9adc03237e7c432a`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. Independent
+semantic/API review is PASS.
+
+Final staged verification passes all ten gates: 10,178 build jobs, 1,523
+trust-scanned Lean files, 1,522 production modules with 3,130 internal edges,
+11,577 public axiom checks and 13,730 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,328-byte verification log has SHA256
+`5b0e8970da2e32d13e2abc16ecb32553101b800e7deb3470bbf5a74e15b45e83`
+and ends with `All local verification checks passed.`
+
+Every equality is after the explicit source swap; this cycle proves neither
+equality of unswapped representations
+nor a pushforward-measure identity. It contains no local-kernel support
+restriction, atom-wise product, shared-bond scheduling, complete `Delta_n`,
+equation (7.15), `I_M`, Proposition 7.5 or Theorem 1. The pre-existing edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 333: edge decomposition into bottom ends and atom outputs (2026-09-14)
 
 Base: verified C332 at `ba8a731`. The locked v3 paper remains SHA256
