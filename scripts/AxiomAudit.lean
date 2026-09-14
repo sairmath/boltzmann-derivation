@@ -11132,3 +11132,12 @@ import Boltzmann.Molecule.Equation589NonrootLineDecomposition
 #print axioms Boltzmann.HardSphere.Definition514CanonicalMarkedPenroseRawTermBridgeData.retainedRawTerm
 #print axioms Boltzmann.HardSphere.Definition514CanonicalMarkedPenroseRawTermBridgeData.singleRawTerm
 #print axioms Boltzmann.HardSphere.Definition514CanonicalMarkedPenroseRawTermBridgeData.toClassAverageBridge
+#print axioms Boltzmann.Molecule.RawIncidence.BondOrientationWellFormed.eq_portOnSide
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.bondsInSegment
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.mem_bondsInSegment
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.lowestAtoms_eq_singleton_of_top_incidence
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.highestAtoms_eq_singleton_of_bottom_incidence
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.atomsLowToHigh_nodup
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.atomsLowToHigh_toFinset
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.atomsFinset_eq_segmentAtoms
+#print axioms Boltzmann.Molecule.RawIncidence.OvSegment.card_bondsInSegment_add_one

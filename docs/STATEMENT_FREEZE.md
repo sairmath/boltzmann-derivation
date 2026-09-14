@@ -23221,6 +23221,35 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 311: maximal ov-segment bond-count statement freeze (2026-09-14)
+
+Base: verified C310 at `4d9fc5c`. Integrated worker commit: `946bc68` from
+`origin/milestone/segment-count-12-1`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Cutting/SegmentCount.lean`, 714 lines, 32,797 bytes,
+SHA256 `9bb7096ae505fe500722342e78598c265d0b606ac50d508ec195dc1647ec1541`.
+
+The terminal frozen statement is
+`Boltzmann.Molecule.RawIncidence.OvSegment.card_bondsInSegment_add_one`.
+Given `LinePathWellFormed`, `ParentAcyclic`, an oriented `OvSegment`, its
+`IsMaximal` proof, and nonemptiness of the literal extensional
+`segmentAtoms segment.firstEdge`, it concludes
+`segment.bondsInSegment.card + 1 =
+ (M.segmentAtoms segment.firstEdge).card`.
+`bondsInSegment` is a subtype-finset of actual bond identities, not an
+endpoint-pair quotient. `atomsFinset_eq_segmentAtoms` is the required bridge
+from the implementation traversal to the paper-facing extensional carrier.
+
+Exactly nine public declarations are frozen. Thirteen implementation lemmas
+are private. No declaration claims the global sigma balance (12.1), any UP
+trace classification/count identity, Proposition 12.2(3), Proposition 9.7 or
+Theorem 1. Production strict compilation passed, and the staged ten-gate run
+ended with `All local verification checks passed.` Its 647-line, 57,393-byte
+log has SHA256
+`ef55316d3e762bc20f7dfc28529ae522ad168940990b34a35fa4b33b5ee09f49`.
+
 ## CYCLE 310: marked raw-term provenance statement freeze (2026-09-14)
 
 Base commit:

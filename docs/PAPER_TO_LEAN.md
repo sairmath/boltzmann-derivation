@@ -19461,6 +19461,26 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 311: maximal ov-segment bond-count source map (2026-09-14)
+
+Locked source: Definition 12.1 and the bond-counting argument leading to
+equation (12.1), printed pages 127--129 of the v3 paper. Implementation base:
+verified C310 at `4d9fc5c`; integrated worker commit `946bc68`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Actual bond carrier on an oriented segment | `RawIncidence.OvSegment.bondsInSegment`, `RawIncidence.OvSegment.mem_bondsInSegment` | Retains bond identities selected from the ordered segment edge carrier. It does not quotient parallel bonds by endpoints. |
+| Ordered atom traversal | `RawIncidence.OvSegment.atomsLowToHigh_nodup`, `RawIncidence.OvSegment.atomsLowToHigh_toFinset` | The low-to-high traversal is repetition-free under parent acyclicity and has the stated implementation finset. |
+| Representation bridge | `RawIncidence.OvSegment.atomsFinset_eq_segmentAtoms` | For a maximal oriented segment, the traversal carrier equals the extensional maximal-segment atom carrier. |
+| Local path count | `RawIncidence.OvSegment.card_bondsInSegment_add_one` | A nonempty maximal segment has bond-cardinality plus one equal to its actual incident-atom cardinality. |
+
+The source contains 714 lines, 32,797 bytes and nine public declarations,
+SHA256 `9bb7096ae505fe500722342e78598c265d0b606ac50d508ec195dc1647ec1541`.
+The global UP potential, stepwise count increments, equation (12.1) and
+Proposition 12.2(3) are not mapped as complete. Production strict compilation
+and all ten shared verification gates pass. The 647-line full log has SHA256
+`ef55316d3e762bc20f7dfc28529ae522ad168940990b34a35fa4b33b5ee09f49`.
+
 ## CYCLE 310: marked raw-term provenance source map (2026-09-14)
 
 Locked source: Definition 5.7(2c), equation (5.15), equation (5.42), Remark
