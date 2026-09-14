@@ -23221,6 +23221,48 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 356: closed-schedule-time-domain statement freeze (2026-09-14)
+
+Base: verified C355 at `06b048b`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition75ClosedScheduleTimeDomain.lean`, 356 lines,
+16,037 bytes, SHA256
+`c9046bc6910e92b6b27115b14b00a226d5d1b6f19aab6704bf781900abecdbaa`.
+
+The freeze contains the adjacent predecessor-time predicate; the literal
+closed real atom-time domain; schedule-coordinate and actual-atom membership
+laws; measurability; exact membership and bidirectional preimage bridges to
+C355's final-state support through `state.2`; and the adjacent/monotone and
+domain/monotone equivalences. The first lower bound is universally guarded,
+and the empty carrier is handled without choosing an index.
+
+No strict time inequality is frozen. There is no strict/closed
+almost-everywhere bridge, dynamic `ellMin`, deleted or suffix carrier,
+reindexing, normalization, physical selector, equation (7.15), Proposition
+7.5 or Theorem 1.
+
+Exactly twelve public declarations are frozen and registered once in source
+order. Worker strict trust-zero compilation is silent, the declaration audit
+uses only `propext`, `Classical.choice` and `Quot.sound`, and independent
+paper/API review is CLOSED PASS. The prepared 17-line, 1,322-byte audit
+source has SHA256
+`0bd3ff5f16afcd8dbf61ccbcabe2965f9f69a5be8d6507edf0344c656bf9db9e`.
+Root strict compilation is silent and the named build succeeds with 8,738
+jobs. The 36-line, 1,784-byte audit output has SHA256
+`9e90bfb1c132d3ead723fb95e3530697a8208e6b8fe8a372f37ca49190d21fe4`
+and confirms the same permitted axiom surface.
+
+Final staged ten-gate verification passes with 10,200 build jobs, 1,545
+trust-scanned Lean files, 1,544 production modules, 3,165 internal import
+edges, 12,003 public axiom-audited declarations and 14,156 blueprint
+declarations. English checks pass for nineteen documentation files and link
+checks for 379 files with eleven local links. The 646-line, 57,327-byte log
+has SHA256
+`8791edf4c8e8d9eff91d1c210d4367d78b8af96371bb25fb6c209003b6198020`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 355: dynamic-lower-scheduled-support statement freeze (2026-09-14)
 
 Base: verified C354 at `7e12056`. Locked-paper SHA256:

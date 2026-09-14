@@ -19461,6 +19461,33 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 356: Proposition-7.5 closed time-domain source map (2026-09-14)
+
+Locked source: Definition 7.3, equations (7.12)--(7.15), Remark 7.4(3) and
+Proposition 7.5 proof parts 2--3, printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Literal time domain | `definition75ClosedScheduleAdjacentTimes`, `definition75ClosedScheduleTimeDomain` and three membership laws | Uses one real time per actual atom, closed layer bands, a guarded first `tMin` bound and represented adjacent non-strict chronology. |
+| Measurability | the two `measurableSet_definition75ClosedSchedule...` theorems | Establishes the exact Borel sets on the finite real product. |
+| Representation bridge | `mem_definition75DynamicLowerScheduledFixedStateSet_iff_time_mem` and the two preimage equalities | Identifies C355's implementation support with the literal time domain only through `state.2`. |
+| Order form | `definition75ClosedScheduleAdjacentTimes_iff_monotone` and the terminal membership theorem | Gives exact monotonicity of explicit schedule coordinates, including an atom-free branch. |
+
+The production source has 356 lines / 16,037 bytes / twelve registered public
+declarations, SHA256
+`c9046bc6910e92b6b27115b14b00a226d5d1b6f19aab6704bf781900abecdbaa`.
+This remains a closed non-strict fixed-carrier domain. Strict-`Dtot` boundary
+transport, dynamic `ellMin`, deletion and suffix reindexing, physical event
+identity, equation (7.15), Proposition 7.5 and Theorem 1 remain open.
+
+The staged ten-gate verification passes with 10,200 build jobs, 1,545
+trust-scanned Lean files, 1,544 production modules, 3,165 internal import
+edges, 12,003 public axiom-audited declarations and 14,156 blueprint
+declarations. The 646-line, 57,327-byte log has SHA256
+`8791edf4c8e8d9eff91d1c210d4367d78b8af96371bb25fb6c209003b6198020`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 355: Proposition-7.5 dynamic scheduled-support source map (2026-09-14)
 
 Locked source: Definition 7.3, equations (7.12)--(7.15), Remark 7.4(3) and
