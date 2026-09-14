@@ -19461,6 +19461,46 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 332: Definition-7.3 shared-bond state source map (2026-09-14)
+
+Locked source: Definition 7.3(1)--(4), Remark 7.4 and proof part 3 of
+Proposition 7.5, especially reuse of one bond phase from a child output as its
+parent input, printed pages 64--66. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Presentation family | `Definition73AtomBranchPresentationFamily` | Selects one literal branch chart at every atom and asserts no independence. |
+| Exact local supports | `incomingEdgeSupport`, `outgoingEdgeSupport`, `definition73IncomingEdgeSupport`, `definition73OutgoingEdgeSupport` and their four membership iff laws | Identifies the two bottom inputs and two top outputs with actual `EdgeAtAtomOnSide` incidences. |
+| Shared-bond orientation | `LinePathWellFormed.definition73EdgeForm_eq_bond_of_bottom_top`, `parentVia_iff_mem_definition73Incoming_outgoing`, `definition73ParentBondSupport`, `mem_definition73ParentBondSupport_iff_parentVia`, `precedes_of_mem_definition73Incoming_outgoing` | Proves parent-input/child-output overlap is exactly one oriented `ParentVia` bond and forces `Precedes child parent`. |
+| Same-side separation | `disjoint_definition73IncomingEdgeSupport_of_ne`, `disjoint_definition73OutgoingEdgeSupport_of_ne` | Distinct atoms cannot share two input roles or two output roles; the intended child-output/parent-input overlap remains. |
+| Literal phase update | `updateOutgoingAllEdgePhase` and its readback, support-external and measurability laws | Jointly measurably writes the ordered output pair into the two literal top-edge coordinates of the all-edge reader carrier. |
+| Literal phase-time state update | `updateAllEdgePhaseTimeState` and its output, time, noninterference and measurability laws | Also writes the selected atom's real time while preserving unrelated phases and other atom times. |
+| Cross-atom readers | `definition73KernelOutputCoordinates_updateState_of_ne`, `definition73IncomingPhasePair_updateState_of_not_parent` | Output readers of distinct atoms are unchanged; an input reader is unchanged unless it is a direct parent of the writer. |
+
+The production source has 536 lines / 23,590 bytes / 30 registered public
+declarations, SHA256
+`f56e1c4c82de19c89991322d830736585e9023e42e40619e46c64f74417dbaa7`.
+Strict production compilation is silent and the named module build succeeds.
+The 35-line, 3,256-byte exact audit source has SHA256
+`af02fafcb37690d002f700fa0db7b6f117e04ec8897f2f0d6499bd422fb7b1da`;
+its 90-line, 4,603-byte output has SHA256
+`5b93829b2b60bf4f059c0da4e72d0072e43950894de8a34869257eea2ffcbf66`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+orientation/API review is PASS. Final staged verification passes all ten
+gates: 10,176 build jobs, 1,521 trust-scanned Lean files, 1,520 production
+modules with 3,128 internal edges, 11,529 public axiom checks and 13,682
+blueprint declarations. English checks pass for nineteen documentation files
+and link checks for 379 files with eleven local links. The 646-line,
+57,336-byte log has SHA256
+`65ccadf55f6db522dc34e6748aef3f725c0122342056bbc423154e0a0d4a7e7b`
+and ends with `All local verification checks passed.`
+
+This map does not place the update on the fixed fiber, construct a
+`ParentAcyclic` linear extension or define a state-dependent kernel bind. It
+supplies no atom-wise product, complete `Delta_n`, equation (7.15),
+Proposition 7.5 or Theorem 1.
+
 ## CYCLE 331: Definition-7.3 measurable compatible-output source map (2026-09-14)
 
 Locked source: Definition 7.3(1)--(4), especially the local outgoing phase

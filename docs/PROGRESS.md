@@ -37122,6 +37122,66 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 332: shared-bond supports and phase-time state update (2026-09-14)
+
+Base: verified C331 at `2edfbdf`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3(1)--(4), Remark 7.4 and proof part 3 of Proposition 7.5,
+printed pages 64--66, were reread at the fact that a child top edge and its
+parent bottom edge are one literal global phase coordinate.
+
+`Definition73SharedBondStateUpdate.lean` introduces only a family of the
+already certified local atom presentations; it builds no independence into
+that family. Each atom's input and output support is the exact two-edge
+finset obtained from its bottom and top ports. Membership is proved equivalent
+to the corresponding literal `EdgeAtAtomOnSide` incidence.
+
+For any line-path well-formed molecule, an edge carrying a bottom incidence
+and a top incidence is proved to be a bond. Consequently, membership in the
+parent's input support and child's output support is equivalent to
+`ParentVia edge parent child`. This orientation is frozen explicitly and
+implies `Precedes child parent`. The shared parent-bond support is the literal
+intersection. Input supports of distinct atoms are pairwise disjoint, as are
+output supports of distinct atoms; no disjointness between a child output and
+parent input is asserted.
+
+The module also defines a jointly measurable update on C328's complete
+all-edge/real-time reader carrier. It writes one ordered output pair to the
+two top raw edges and the time to that atom. Exact readback, support-external
+phase preservation and other-atom time preservation are proved. A distinct
+atom's output reader is unchanged, while an input reader is unchanged exactly
+under the explicit condition that it is not a direct parent of the writer.
+Thus the one case in which an input may change is retained as the intended
+shared-bond data dependency.
+
+The production source has 536 lines / 23,590 bytes / SHA256
+`f56e1c4c82de19c89991322d830736585e9023e42e40619e46c64f74417dbaa7`.
+All 30 public declarations are registered in source order in both registries.
+Strict production compilation is silent and the named module build succeeds.
+The 35-line, 3,256-byte exact audit source has SHA256
+`af02fafcb37690d002f700fa0db7b6f117e04ec8897f2f0d6499bd422fb7b1da`;
+its 90-line, 4,603-byte output has SHA256
+`5b93829b2b60bf4f059c0da4e72d0072e43950894de8a34869257eea2ffcbf66`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`. Independent
+orientation/API review is PASS.
+
+Final staged verification passes all ten gates: 10,176 build jobs, 1,521
+trust-scanned Lean files, 1,520 production modules with 3,128 internal edges,
+11,529 public axiom checks and 13,682 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,336-byte verification log has SHA256
+`65ccadf55f6db522dc34e6748aef3f725c0122342056bbc423154e0a0d4a7e7b`
+and ends with `All local verification checks passed.`
+
+`Precedes` is only a relation here; constructing a linear extension will
+require `ParentAcyclic`. The updater is
+on the all-edge reader carrier and may alter a fixed end; fixed-fiber use still
+requires C330 compatibility or fullness. There is no chronological lower
+bound, schedule, state-dependent kernel bind, atom-wise independence,
+complete `Delta_n`, equation (7.15), `I_M`, Proposition 7.5 or Theorem 1. The
+pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains preserved and
+unstaged. No push is authorized.
+
 ## CYCLE 331: measurable compatible-output insertion carrier (2026-09-14)
 
 Base: verified C330 at `4dc7160`. The locked v3 paper remains SHA256

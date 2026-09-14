@@ -14325,6 +14325,52 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 332: shared-bond state-update handoff (2026-09-14)
+
+Start from verified C331 commit `2edfbdf`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `Definition73AtomBranchPresentationFamily` only as a family of coordinate
+charts. `parentVia_iff_mem_definition73Incoming_outgoing` fixes the critical
+direction: an edge in the input support of `parent` and output support of
+`child` is exactly `ParentVia edge parent child`, and
+`precedes_of_mem_definition73Incoming_outgoing` concludes
+`Precedes child parent`. Never duplicate this edge into two atom-local
+coordinates.
+
+`updateAllEdgePhaseTimeState` is the measurable literal state update on the
+all-edge reader carrier. It writes the writer's two top phases and own time.
+Use `definition73KernelOutputCoordinates_updateState_of_ne` for distinct
+output readers and
+`definition73IncomingPhasePair_updateState_of_not_parent` only when the reader
+is not a direct parent. The omitted parent case is the intended read-after-
+write dependency, not a missing disjointness theorem.
+
+The source has 536 lines / 23,590 bytes / 30 registered declarations, SHA256
+`f56e1c4c82de19c89991322d830736585e9023e42e40619e46c64f74417dbaa7`.
+Strict production compilation is silent and the module build succeeds. The
+35-line, 3,256-byte exact audit source has SHA256
+`af02fafcb37690d002f700fa0db7b6f117e04ec8897f2f0d6499bd422fb7b1da`;
+its 90-line, 4,603-byte output has SHA256
+`5b93829b2b60bf4f059c0da4e72d0072e43950894de8a34869257eea2ffcbf66`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+orientation/API review is PASS. Final staged verification passes all ten
+gates: 10,176 build jobs, 1,521 trust-scanned Lean files, 1,520 production
+modules with 3,128 internal edges, 11,529 public axiom checks and 13,682
+blueprint declarations. English checks pass for nineteen documentation files
+and link checks for 379 files with eleven local links. The 646-line,
+57,336-byte log has SHA256
+`65ccadf55f6db522dc34e6748aef3f725c0122342056bbc423154e0a0d4a7e7b`
+and ends with `All local verification checks passed.`
+
+Next prove exact read-after-write at a `ParentVia` edge and the global
+edge decomposition into bottom ends plus atom top slots. Then add a
+`ParentAcyclic` descendant-first linear extension and a chronological lower
+bound before defining any state-dependent kernel composition. Do not form an
+atom-wise product of local kernels. The updater does not itself preserve a
+fixed fiber. No complete `Delta_n`, (7.15), Proposition 7.5 or Theorem 1 is
+supplied. Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 331: measurable compatible-output insertion handoff (2026-09-14)
 
 Start from verified C330 commit `4dc7160`; locked-paper SHA256 remains
