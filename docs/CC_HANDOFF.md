@@ -14325,6 +14325,31 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 344: physical-to-affine contact handoff (2026-09-14)
+
+Start from verified C343 commit `ba17402`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `Definition715PhysicalAffineContactBridge` as the exact boundary between
+a physical pair event and the virtual phase-before-time kernel. Do not erase
+its two event-time phase alignments: no associated-reduction theorem yet
+identifies edge phases with physical trajectory pieces. For a realized global
+C event, use `ofCollisionAtPair`; for bare/local C or any O event, retain the
+explicit strict coefficient. `CollisionAtPair` is stronger than the paper's
+local `1_col` carrier, so its specialized identity is only a forward
+strong-condition bridge.
+
+The collision-law output equality is not actual trajectory semantics by
+itself. Use `collisionOutput_hasOutgoingPhasePairAt` when an actual outgoing
+right limit is required. The generic local theorem accepts either atom kind
+but does not classify an event; use the specialized C and O theorems to bind
+the branch.
+
+Next work must supply the physical indicator/reverse-realizability and
+measurable-selector boundary, or continue the state-kernel/window composition
+without claiming it. Grazing/null-set and closed-endpoint AE transport remain
+separate. No complete (7.15), Proposition 7.5 or Theorem 1 conclusion follows.
+
 ## CYCLE 343: scheduled fixed-state kernel handoff (2026-09-14)
 
 Start from verified C342 commit `583efdc`; locked-paper SHA256 remains
