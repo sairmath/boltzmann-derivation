@@ -23221,6 +23221,45 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 344: physical-affine-contact-bridge statement freeze (2026-09-14)
+
+Base: verified C343 at `ba17402`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition715PhysicalAffineContactBridge.lean`, 368 lines,
+17,855 bytes, SHA256
+`d8653ae50d95779da29e5530fe1043b6d5e154e59a40282ee367411f0f541ad2`.
+
+The freeze contains the explicit physical/affine contact certificate with
+positive diameter, oriented pre-collision, strict coefficient and both phase
+alignments. Its affine relative-position, incoming-time, radius and normal
+laws are frozen exactly. C collision-law output, back-transported virtual
+output, actual outgoing-witness consequence and unchanged O output are frozen.
+Global C admissibility may discharge strictness; bare/local C and O retain it.
+
+The generic and specialized closed-window local integral identities are
+frozen only in the forward direction. `CollisionAtPair` retains its stronger
+full N-particle Definition-3.7 carrier. No physical-indicator equivalence,
+reverse realizability, local-C strictness adapter, grazing/null-set theorem,
+measurable selector, full equation (7.15), Proposition 7.5 or Theorem 1 is
+frozen.
+
+Exactly 24 public declarations are frozen and registered once in source
+order, including the structure constructor and five projections. Root strict
+trust-zero compilation, the named build, exact audit and two independent
+semantic reviews pass. The audit source has 26 lines / 2,465 bytes / SHA256
+`7fe52e2ecb8fcc6d04b4072b1481c3be2283a6622c189244558a7cbef9277f56`;
+its 70-line, 3,571-byte output has SHA256
+`9c3b1f39c51b74a31f6497042d58188c691ddc5251f24087b7771303fa8a45e2`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Final staged
+ten-gate verification passes with 10,188 build jobs, 1,533 trust-scanned
+files, 1,532 production modules, 3,144 import edges, 11,824 public axiom
+checks and 13,977 blueprint declarations. The 645-line, 57,295-byte log has
+SHA256
+`1b71db264a83f14ab087b07947ca35d20562223e6fe844daa80dc691247ee9d7`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 343: scheduled-fixed-state-kernel statement freeze (2026-09-14)
 
 Base: verified C342 at `583efdc`. Locked-paper SHA256:

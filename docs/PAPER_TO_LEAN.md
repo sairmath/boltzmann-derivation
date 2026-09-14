@@ -19461,6 +19461,27 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 344: equation-(7.15) physical-to-affine source map (2026-09-14)
+
+Locked source: Definition 7.3 and Proposition 7.5's equation-(7.15)
+calculation, printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Virtual outgoing pair | `definition715CollisionOutgoingVirtualPair` | Applies the collision law at physical time and transports both outputs back by the same time; it is not actual trajectory semantics without a collision witness. |
+| Physical/affine certificate | `Definition715PhysicalAffineContactBridge` and its fields | Retains positive diameter, `PrecollisionalAt`, strict coefficient and both phase-alignment equalities explicitly. |
+| Contact geometry | `relativePosition_eq_smul_normal`, `incomingCoefficient_lt_zero`, `time_mem_definition73IncomingTimes`, `separationNorm_eq_diameter`, `definition73ContactNormal_eq`, `closedStrictIncomingContact` | Converts the physical oriented contact into exactly C342's strict affine closed-window event, with no hidden carrier identification. |
+| C output | `collisionOutput_at_event`, `collisionSerialOutput_eq_outgoingVirtualPair`, `collisionOutput_hasOutgoingPhasePairAt` | Identifies the collision-law output first; only the last theorem, with `CollisionAtPair`, supplies the actual outgoing right limit. |
+| O output | `overlapOutput_at_event` | Proves the unchanged O output; strict incoming sign remains explicit elsewhere. |
+| Honest constructors | `ofCollisionAtPair_of_strict`, `ofCollisionAtPair`, `ofOverlapAtPair_of_strict` | Global admissibility removes C grazing; bare/local C and O retain a strict premise. |
+| Local integral consequences | `closedWindowLocalContactIdentity`, `collisionAtPair_closedWindowLocalContactIdentity`, `overlapAtPair_closedWindowLocalContactIdentity_of_strict` | Forward pointwise closed-window evaluations; specialized theorems bind C/O, but there is no physical-indicator iff or reverse direction. |
+
+The production source has 368 lines / 17,855 bytes / 24 registered public
+declarations, SHA256
+`d8653ae50d95779da29e5530fe1043b6d5e154e59a40282ee367411f0f541ad2`.
+This map does not close full equation (7.15), Proposition 7.5 or Theorem 1.
+
 ## CYCLE 343: Definition-7.3 scheduled-state-kernel source map (2026-09-14)
 
 Locked source: Definition 7.3, Remark 7.4(3) and Proposition 7.5 proof parts

@@ -37122,6 +37122,66 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 344: physical-to-affine contact bridge for equation (7.15) (2026-09-14)
+
+Base: verified C343 at `ba17402`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3 and the equation-(7.15) calculation in Proposition 7.5,
+printed pages 64--67, were reread at the physical collision/overlap indicator
+and virtual time-zero phase convention.
+
+`Definition715PhysicalAffineContactBridge.lean` gives the first explicit
+pointwise representation bridge from a labeled physical pair event to C342's
+strict affine-contact kernel. Its certificate retains positive diameter,
+the oriented physical contact, the strict incoming coefficient and both
+event-time phase alignments. From exactly these data it proves the affine
+relative-position equation, strict incoming-time membership, the radius
+equation and equality of the reconstructed Definition-7.3 normal with the
+physical normal.
+
+On the C branch, the serial output transported to the event time is exactly
+the collision-law output. Transporting back gives the virtual outgoing pair
+printed in (7.15), and a separate theorem using `CollisionAtPair` identifies
+that pair with the actual physical outgoing right limit. Global
+`AdmissibleTrajectory` discharges the strict sign for a realized C event;
+bare/local C and O constructors retain it explicitly. The O serial output is
+proved to leave the two incoming virtual phases unchanged.
+
+The bridge feeds C342's closed-window Dirac calculation and yields generic,
+C-event and strict O-event local integral identities. The global
+`CollisionAtPair` carrier is stronger than the paper's local two-body
+indicator because it includes the full Definition-3.7 N-particle event data.
+The generic theorem does not infer an atom kind from a physical event; only
+the specialized consequences bind C and O. Phase alignment remains a named
+premise rather than an inferred identification.
+
+This is a forward pointwise bridge, not the full (7.15) indicator identity.
+No physical-indicator iff, reverse realizability, locally admissible C
+strictness adapter, grazing-null or endpoint-null theorem, measurable event
+selector, complete `Delta_n`, Proposition 7.5 or Theorem 1 is claimed.
+
+The frozen production source has 368 lines / 17,855 bytes / SHA256
+`d8653ae50d95779da29e5530fe1043b6d5e154e59a40282ee367411f0f541ad2`.
+Its 18 source-level declarations expand to exactly 24 public declarations
+after the structure constructor and five projections; all are registered
+once in source order. Root strict trust-zero compilation is silent, the
+named build succeeds with 8,725 jobs, and two independent semantic reviews
+are CLOSED PASS. The 26-line, 2,465-byte exact audit source has SHA256
+`7fe52e2ecb8fcc6d04b4072b1481c3be2283a6622c189244558a7cbef9277f56`;
+its 70-line, 3,571-byte output has SHA256
+`9c3b1f39c51b74a31f6497042d58188c691ddc5251f24087b7771303fa8a45e2`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes all ten gates: 10,188 build jobs, 1,533
+trust-scanned Lean files, 1,532 production modules with 3,144 internal edges,
+11,824 public axiom checks and 13,977 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 645-line, 57,295-byte log has SHA256
+`1b71db264a83f14ab087b07947ca35d20562223e6fe844daa80dc691247ee9d7`
+and ends with `All local verification checks passed.` The unrelated edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 343: descendant-first scheduled fixed-state kernel composition (2026-09-14)
 
 Base: verified C342 at `583efdc`. The locked v3 paper remains SHA256
