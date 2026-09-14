@@ -23221,6 +23221,42 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 338: descendant-kernel-recursion statement freeze (2026-09-14)
+
+Base: verified C337 at `e1fb7f5`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73DescendantKernelRecursion.lean`, 456 lines,
+21,485 bytes, SHA256
+`93d6b81b5d73031950e6c4e4295ec31eaa5cb42c4077d9a23dbddefbe26efcb2`.
+
+The freeze contains exact generic state-dependent joint/update kernels,
+fiber pushforwards, nonnegative-integral formulas and s-finite closure.
+Forward list composition is frozen as left-to-right execution, equivalently
+the reverse-written kernel composite, with exact successor bind semantics.
+
+The literal phase-before-time output, fixed-phase/time state, measurable
+forgetful bridge, raw atom input comaps and compatible local-output subtype
+are frozen. The compatible kernel's ambient map is exactly the raw kernel
+restriction; its retained-mass equality and mass-loss inequality are frozen.
+No normalization or support is assumed.
+
+Exactly 32 public declarations are frozen and registered once in source
+order. Strict production compilation and named build pass. The exact public
+audit has 76 lines / 4,764 bytes, SHA256
+`2da8198516199dbe97238a9ffbd090a29f47eecf84e2df7bf1dd311c7ec2459f`,
+and uses only `propext`, `Classical.choice` and `Quot.sound`.
+Independent semantic review is CLOSED PASS. Final staged ten-gate
+verification passes with 10,182 build jobs, 1,527 trust-scanned files, 1,526
+production modules, 3,136 import edges, 11,712 public axiom checks and 13,865
+blueprint declarations. The 646-line, 57,328-byte log has SHA256
+`309c1d71e2ae7a23009dcc8199956c166a8f9fcc555fc3c41e72654cb952ae78`
+and ends with `All local verification checks passed.`
+
+This freeze contains no fixed-state mutation, schedule-indexed fold,
+compatibility support, Markov claim, chronological restriction, complete
+`Delta_n`, equation (7.15), Proposition 7.5 or Theorem 1.
 ## CYCLE 337: chronological-sector statement freeze (2026-09-14)
 
 Base: verified C336 at `157e1c0`. Locked-paper SHA256:

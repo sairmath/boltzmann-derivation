@@ -37122,6 +37122,62 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 338: descendant-first state kernels with exact compatibility restriction (2026-09-14)
+
+Base: verified C337 at `e1fb7f5`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3 and Proposition 7.5 proof part 3, printed pages 64--67,
+were reread at the state-dependent, child-before-parent integration step.
+
+`Definition73DescendantKernelRecursion.lean` first supplies the exact generic
+kernel operation needed by the induction. A state-dependent output kernel is
+combined with the old state by `Kernel.compProd`, followed by a jointly
+measurable deterministic update and projection to the updated state. Exact
+fiber pushforward and nonnegative-integral formulas are proved, together with
+s-finite closure. This is a genuine state-dependent bind, not an invalid
+atomwise `Measure.pi` construction.
+
+The finite composition API freezes its direction: the list
+`[K0, ..., Kn]` becomes `Kn ∘ₖ ... ∘ₖ K0`, so `K0` executes first.
+Appending a kernel makes it the last transition; the exact successor fiber is
+the preceding fiber bound through that kernel, with its iterated-integral law.
+
+The molecule specialization preserves the actual carriers. It defines a
+fixed-phase/time state and an explicit measurable forgetful map to the
+all-edge real state. Each atom's raw kernel reads the two literal incoming
+edge phases and pulls back the existing phase-before-time regular-contact
+kernel. Fixed-end compatibility is represented by an exact measurable output
+subtype. Mapping the compatible `comapRight` kernel back to the ambient
+output carrier is proved equal to the raw kernel restricted to that locus.
+Its total mass is exactly the raw compatible-locus mass and is at most the raw
+total mass. No normalization or Markov property is inferred.
+
+The production source has 456 lines / 21,485 bytes / SHA256
+`93d6b81b5d73031950e6c4e4295ec31eaa5cb42c4077d9a23dbddefbe26efcb2`.
+All 32 public declarations are registered exactly once in source order in
+both registries. Strict production compilation is silent and the named module
+build succeeds with 8,724 jobs. The 37-line, 3,343-byte exact audit source has
+SHA256
+`36c27f73cd975ca38d576d8068edce04578828bb17d533d528e6af50d78b8d70`;
+its 76-line, 4,764-byte output has SHA256
+`2da8198516199dbe97238a9ffbd090a29f47eecf84e2df7bf1dd311c7ec2459f`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+Independent review of composition direction, carriers and the restriction
+identity is CLOSED PASS.
+
+Final staged verification passes all ten gates: 10,182 build jobs, 1,527
+trust-scanned Lean files, 1,526 production modules with 3,136 internal edges,
+11,712 public axiom checks and 13,865 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,328-byte log has SHA256
+`309c1d71e2ae7a23009dcc8199956c166a8f9fcc555fc3c41e72654cb952ae78`
+and ends with `All local verification checks passed.` This cycle does not
+construct the fixed-state mutation, a schedule-indexed atom fold, a support
+theorem for the compatibility locus, a Markov kernel, chronological-domain
+restriction, the full `Delta_n` product, equation (7.15), Proposition 7.5 or
+Theorem 1.
+The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains preserved and
+unstaged. No push is authorized.
 ## CYCLE 337: chronological sectors and exact induction windows (2026-09-14)
 
 Base: verified C336 at `157e1c0`. The locked v3 paper remains SHA256

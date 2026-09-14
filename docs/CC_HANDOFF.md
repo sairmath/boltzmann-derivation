@@ -14325,6 +14325,48 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 338: descendant-kernel-recursion handoff (2026-09-14)
+
+Start from verified C337 commit `e1fb7f5`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition73StateUpdateJointKernel` when a local state-dependent output
+must be retained beside the updated state, and
+`definition73StateUpdateKernel` when only the updated state is required.
+Both have exact fiber and `lintegral` laws. Do not replace them by an
+independent product of atom measures.
+
+`definition73ForwardKernelComposition [K0, ..., Kn]` executes `K0` first
+and `Kn` last. Its append-singleton theorem is the authoritative orientation
+bridge for the later child-before-parent schedule fold.
+
+For molecule states, use the explicit fixed-state forgetful bridge and raw
+atom comaps. The compatible local kernel is literally a restriction:
+mapping its subtype output back gives the raw kernel restricted to
+`compatibleLocalPhaseTimeOutputSet`. It may lose mass. Do not call it
+Markov or equal to the raw kernel without a separate support theorem.
+
+The frozen source has 456 lines / 21,485 bytes / 32 registered declarations,
+SHA256
+`93d6b81b5d73031950e6c4e4295ec31eaa5cb42c4077d9a23dbddefbe26efcb2`.
+Strict compilation and named build pass. The exact public audit has 76 lines
+/ 4,764 bytes, SHA256
+`2da8198516199dbe97238a9ffbd090a29f47eecf84e2df7bf1dd311c7ec2459f`,
+and uses only `propext`, `Classical.choice` and `Quot.sound`.
+Independent review is CLOSED PASS. Final staged ten-gate verification passes:
+10,182 build jobs, 1,527 trust-scanned files, 1,526 production modules, 3,136
+import edges, 11,712 public axiom checks and 13,865 blueprint declarations.
+The 646-line, 57,328-byte log has SHA256
+`309c1d71e2ae7a23009dcc8199956c166a8f9fcc555fc3c41e72654cb952ae78`
+and ends with `All local verification checks passed.`
+
+The next state-kernel milestone is the measurable fixed-fiber mutation,
+including the exact commuting square with the existing raw all-edge update,
+then schedule-indexed prefix composition and shared-bond persistence. The
+independent time-sector line is the all-schedule/no-tie ambient Lebesgue
+partition. Neither route may infer compatibility support or transport
+ambient null sets through the contact Dirac kernel. Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`; do not push.
 ## CYCLE 337: chronological-sector handoff (2026-09-14)
 
 Start from verified C336 commit `157e1c0`; locked-paper SHA256 remains
