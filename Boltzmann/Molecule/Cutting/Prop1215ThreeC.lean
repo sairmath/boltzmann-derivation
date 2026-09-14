@@ -104,29 +104,56 @@ rho'''`, `UDMolecule` for `M_U`, `M_D`, UD connections and goodness, and
   `p' /= p` and `p' not in S1` such that `p ~_zD p'`", and
   `tc15_entryExitPath_of_linesConnectedVia` turns that relation into the
   printed path, modulo the side conditions of gap 1 below.
-* `tc15AttachedTo` is the printed clause (ii) and
-  `tc15_exists_attached_crossing` produces it: the entry bond's `M_U`
-  endpoint lies in `Y` and its component of `Y` meets `p`.
-* `tc15_isConnection_of_crossesAt` turns the printed survival sentences into
-  `UDMolecule.IsConnection`, so the entry bond really is a UD connection of
-  the molecule that Option 1 leaves behind.
+* `tc15AttachedTo` is the printed clause (ii).  Its second alternative is
+  produced by `tc15_exists_attached_crossing`, which puts the entry bond's
+  `M_U` endpoint in `Y` inside a component of `Y` meeting `p`; its first
+  alternative, "`e` belongs to `p`", is produced by
+  `vac_exists_connection_of_lineCrossing` and by
+  `usv_exists_connection_of_lineCrossing` out of the printed first case of
+  page 149, in which `p` does not intersect `M~_(zD:zU)` at all; the two
+  differ only in how much survival they ask for, see gap 2 below.
+* `vacEntryPathOrLineCrossing` is the printed case split of page 149
+  itself: `p` "either does not intersect `M~_(zD:zU)`, or intersects a
+  unique component `Z` of `M~_(zD:zU)` contained in `Y`".  In the second
+  case the printed path leaves `p` at an atom outside `M~_zD`, which is
+  `tc15EntryExitPath`; in the first case every atom of `p` inside
+  `M~_[zD:z0]` lies in `M~_zD`, and the bond clause (ii) names is the bond
+  of `p` itself running from `M~_zD` to `M~_zU`, which is
+  `vacLineCrossesToUp`.
+* `vac_isConnection_of_upEnd` turns the printed survival sentences into
+  `UDMolecule.IsConnection` for a bond whose `M_U` endpoint lies anywhere in
+  `M~_zU u Y`, the set of the printed "the component `X` has at least one
+  bond connecting to `M~_zU u Y`"; `tc15_isConnection_of_crossesAt` is its
+  case `Y`.  The cut state is a free variable in both: nothing in either
+  statement ties it to a run of Option 1.
 * `tc15_line_eq_of_attachedTo` is the printed "the UD connection obtained
   for different `p` must be different (because each `Y` intersects a unique
   `p`)", and `tc15_card_le_card_udConnections` is the resulting injection
   of `S3` into the set of UD connections.
-* `tc15_udConnectionBound_of_entryExitPath` is Proposition 12.15(3c) itself:
-  a quarter of `rho'''` bounds the number of UD connections, because eight
-  tenths of it bounds the size of `S3`, and every UD connection is good by
-  Proposition 12.15(3b).  `tc15_opt1UDMolecule_up` and
-  `tc15_opt1UDMolecule_down` identify `M_U` and `M_D` of the UD molecule
-  that the execution of Option 1 in `Option1Run` builds with the sets that
-  Proposition 12.15(3) defines, so that theorem applies to it verbatim.
+* `tc15_udConnectionBound_of_entryExitPath` is Proposition 12.15(3c) under
+  the hypotheses that the gap list below enumerates: a quarter of `rho'''`
+  bounds the number of UD connections, because eight tenths of it bounds the
+  size of `S3`, and every UD connection is good by Proposition 12.15(3b).
+  `vac_udConnectionBound_of_lineCrossing` is the same conclusion with the
+  printed path alternative dropped, which is all that is left of the printed
+  case split when `zD` is the highest thin layer below `zU`.  It asks the two
+  printed survival sentences only of the ONE bond that this alternative
+  produces for the line in hand, which is `usvLineCrossesToUpStays`, and not
+  of every bond attached to that line; see gap 2 below.
+* `tc15_opt1UDMolecule_up` and `tc15_opt1UDMolecule_down` identify `M_U` and
+  `M_D` of the UD molecule that the execution of Option 1 in `Option1Run`
+  builds with the sets that Proposition 12.15(3) defines.  They discharge
+  the hypotheses `hup` and `hdown` of that theorem and nothing else: an
+  `Opt1Setup` carries `zD`, `zU` and `Y` as free fields, so identifying them
+  with the layers of Definition 12.12 and the set of Proposition 12.13 is
+  not done here, and neither is any other hypothesis of the theorem.
 
 ## The survival sentences against the execution of Option 1
 
-The last section of this file, whose declarations carry the prefix `srv`,
-reads the two printed survival sentences of page 149 off the terminating
-execution of Definition 12.14, Option 1, that `Option1Run` builds.
+The section of this file whose declarations carry the prefix `srv` reads the
+two printed survival sentences of page 149 off the terminating execution of
+Definition 12.14, Option 1, that `Option1Run` builds, for the bonds running
+from `Y` down into `M~_zD`.
 
 * `srv_remaining_eq_sdiff` and `srv_cut_mem` say what a legal step of Option
   1 does: it removes exactly the atoms it records, and every recorded atom
@@ -159,27 +186,167 @@ execution of Definition 12.14, Option 1, that `Option1Run` builds.
   `tc15DownComponentStays`.
 * `srv_survives_and_stays` states both survival sentences for one execution.
 
+## The bond from `M~_zU` down into `M~_zD` against the execution
+
+The declarations with the prefix `usv` do for the bond of the printed first
+case of page 149 - the bond of `p` itself, running from `M~_zU` down into
+`M~_zD` - what the `srv` section does for the bonds from `Y`.  Here the first
+printed survival sentence comes out with no remainder at all.
+
+* `usv_eq_of_sameSegment` is the geometric heart.  A serial passage out of
+  such a bond would have to happen at one of its two endpoints, by the
+  edge-arity clause of `LinePathWellFormed`; a passage at the `M~_zU`
+  endpoint hands the whole maximal ov-segment to the `topSegment` clause of
+  `Opt1Geometry`, which confines it to `Y u M~_zU`, and a passage at the
+  `M~_zD` endpoint hands it to the `bottomSegment` clause, which confines it
+  to `Y u V`.  But the `M~_zD` endpoint of the bond is not in `Y u M~_zU`
+  and its `M~_zU` endpoint is not in `Y u V`, so neither confinement is
+  possible and no passage happens.  Hence `usv_segmentAtoms_subset_pair`:
+  the maximal ov-segment of such a bond is the bond itself.
+* `usv_parentAtom_kind_c` and `usv_childAtom_kind_c` are the same argument
+  read as the printed Definition 8.3(1): both endpoints of such a bond are
+  C-atoms, because at an O-atom the serial partner of Definition 3.1(4)
+  exists (`exists_serialAt_upper`, `exists_serialAt_lower`) and would extend
+  the segment.
+* `usv_segmentAtoms_not_mem_cuts` puts the two endpoints out of reach of the
+  four named sets of Option 1, through `opt1_upZone_not_mem_cuts` and
+  `opt1_downZone_not_mem_cuts`, and `usv_degreeIn_ne_two` puts them out of
+  reach of the two printed deg-2 loops: the `M~_zU` endpoint is a C-atom of
+  `Y u M~_zU` carrying the bond on a bottom port, so Proposition 12.15(3a)
+  leaves it at most one fixed end and degree at least three
+  (`usv_three_le_degreeIn_of_bottomPort`), and the `M~_zD` endpoint is a
+  C-atom of `Y u V` carrying the bond on a top port, which is
+  `srv_three_le_degreeIn_childAtom`.
+* `usv_segmentIntact_step`, `usv_segmentIntact_of_reaches`: the printed "each
+  cutting in Option 1 (ii) cannot break the maximal ov-segment containing
+  `e`" for these bonds, along a whole execution, with NO deg-2 remainder -
+  unlike the `Y` bonds, where `srvSegmentResidualDegTwo` is left over.
+* `usv_upCrossingStays_of_dichotomy` and `usv_upCrossingSurvives_of_reaches`
+  add the second printed survival sentence from the printed case split
+  `usvUpCrossingDichotomy`, the exact analogue of `srvDownComponentDichotomy`
+  for these bonds, and so discharge `vacUpCrossingSurvives` for the state
+  Option 1 leaves behind.
+* `usv_attachedSurvives_iff_isConnection` and
+  `usv_fullOneBondPart_empty_of_parts` are not steps of the printed proof at
+  all: they are the two disclosures of gap 2 below, stated as theorems so
+  that what the survival hypotheses of this file actually amount to is on the
+  record rather than left to the reader.
+
 ## What is NOT proved here
 
-1. The printed side conditions on the path are hypotheses, collected in
-   `tc15EntryExitPath`: that the first atom and the last atom of the path
-   lie outside `M~_zD`, and that the path meets `M~_zD`.  The printed reason
-   for meeting `M~_zD` is `p /~_z p'` for every thin layer `z > zD`, which
-   is the defining clause of `S2`; turning that clause into the
-   non-connectivity hypothesis of `tc15_meets_of_not_sameComponent` needs a
-   successor thin layer of `zD` inside the printed range `zD < z <= z0` of
-   (12.25), which the `ThinLayer` order of Definition 12.8 does not supply
-   here.  The printed reason for the last atom lying outside `M~_zD` is that
-   the path "in the end reaches `p'` which contains an atom in either
-   `M~_(zD:zU)` or `M~_zU`", which selects a particular atom of `p'` that
-   the relation `~_zD` does not name.
-2. The printed survival step is the pair `tc15SegmentSurvives` ("each
-   cutting in Option 1 (ii) cannot break the maximal ov-segment containing
-   `e`") and `tc15DownComponentStays` ("this component within `W` must stay
-   in `M_D` instead of being included in `M_U`").  Both are now discharged
-   from the execution of Option 1 in `Option1Run`, each against ONE named
-   remainder; see the `srv` section below and the summary above.  What is
-   still not proved:
+1. The printed case split of page 149 is a hypothesis,
+   `vacEntryPathOrLineCrossing`, and so is each of its two alternatives.
+   (a) `tc15EntryExitPath` is the alternative in which `p` "intersects a
+       unique component `Z` of `M~_(zD:zU)` contained in `Y`", where the
+       printed path can leave `p` at an atom outside `M~_zD`.  It carries
+       three printed side conditions on the path: that the first atom and
+       the last atom lie outside `M~_zD`, and that the path meets `M~_zD`.
+       The printed reason the first atom lies outside `M~_zD` is that it
+       lies on `p` inside `M~_[zD:z0]` while this alternative has `p`
+       meeting `M~_(zD:zU)`, which is a clause of Definition 12.12(3) and
+       Proposition 12.13 about `Y`.  The printed reason for meeting `M~_zD`
+       is `p /~_z p'` for every thin layer `z > zD`, which is the defining
+       clause of `S2`; turning that clause into the non-connectivity
+       hypothesis of `tc15_meets_of_not_sameComponent` needs a successor
+       thin layer of `zD` inside the printed range `zD < z <= z0` of
+       (12.25), which the `ThinLayer` order of Definition 12.8 does not
+       supply here.  The printed reason for the last atom lying outside
+       `M~_zD` is that the path "in the end reaches `p'` which contains an
+       atom in either `M~_(zD:zU)` or `M~_zU`", which selects a particular
+       atom of `p'` that the relation `~_zD` does not name.
+   (b) `vacLineCrossesToUp` is the alternative in which `p` "does not
+       intersect `M~_(zD:zU)`".  There every atom of `p` inside
+       `M~_[zD:z0]` lies in `M~_zD`, so the printed path starts inside
+       `M~_zD` and the bond that clause (ii) names is the bond of `p`
+       itself that leaves `M~_zD`; its other endpoint lies in `M~_zU`,
+       because `p` "intersects `M~_zU`" and misses `M~_(zD:zU)` altogether.
+       That such a bond of `p` exists is not derived here: the print reads
+       it off `p in S3 subset S2 subset S` and the particle line structure
+       of `p`, neither of which is formalized in this file.
+       `usvLineCrossesToUpStays` is this alternative together with the two
+       printed survival sentences of page 149 for THAT one bond, which is
+       the form `vac_udConnectionBound_of_lineCrossing` takes; see item 2.
+   Nothing here derives either alternative for a given `p`.  What is proved
+   is that each of them, with the survival hypotheses of item 2, yields the
+   printed clause (ii) for `p`: `tc15_exists_connection_of_entryExitPath`.
+   When `zD` is the highest thin layer below `zU`, so that `zD = z0`, the
+   first alternative is empty - `vac_not_entryExitPath_of_eq` - and the
+   case split reduces to the second, which is
+   `vac_pathOrCrossing_iff_of_eq`; the main theorem then runs through
+   `vac_udConnectionBound_of_lineCrossing`, which never mentions a path.
+2. The printed survival step enters the main theorem as
+   `vacAttachedSurvives`: the two printed sentences "each cutting in Option
+   1 (ii) cannot break the maximal ov-segment containing `e`" and "this
+   component within `W` must stay in `M_D` instead of being included in
+   `M_U`", asked of the bonds that the printed construction attaches to the
+   line `p` in hand.  It runs over both printed cases of page 149, so the
+   `M_U` endpoint of such a bond is allowed to lie anywhere in `M~_zU u Y`,
+   which is the set the printed sentence "the component `X` has at least one
+   bond connecting to `M~_zU u Y`" names.
+
+   THE FIRST DISCLOSURE, and it is the important one.  Those two printed
+   sentences are not side conditions here: under the four hypotheses that
+   the main theorem carries beside them - `hup`, `hdown`, `hYsub` and
+   `zD < zU` - their conjunction for a bond IS `UDMolecule.IsConnection` of
+   that bond.  `usv_attachedSurvives_iff_isConnection` proves the
+   equivalence outright:
+
+     `vacAttachedSurvives ... p` if and only if every bond attached to `p`
+     that runs from `M~_zU u Y` down into `M~_zD` is a UD connection of `U`.
+
+   The conclusion of `tc15_exists_connection_of_entryExitPath` is that SOME
+   such bond is a UD connection of `U`.  So in the line-crossing branch the
+   statement reads "(for all e, P e implies IsConnection e) and (some e has
+   P e), therefore (some e has IsConnection e and clause (ii))": the
+   hypothesis is the conclusion, universally quantified, and everything
+   the proof does with it is to instantiate it at the witness.  The printed
+   sentence being carried is real - "we know that `e` remains a UD
+   connection after Option 1", page 149 - but the print ARGUES it, from the
+   two sentences before it, while this file assumes it.
+   The quantifier is weakened where the file can weaken it.
+   `vac_udConnectionBound_of_lineCrossing`, the entry point that the case
+   `zD = z0` runs through, no longer takes `vacAttachedSurvives` at all: it
+   takes `usvLineCrossesToUpStays`, which asks the two printed sentences of
+   the SINGLE bond the printed first case produces for the line in hand.
+   That is as close to the printed quantification as this file gets, and it
+   is still, by the same equivalence read existentially, the conclusion for
+   that one bond.  `tc15_udConnectionBound_of_entryExitPath`, which serves
+   both printed cases, still takes the universally quantified form, because
+   the path case reaches its bond only through
+   `tc15_exists_attached_crossing` and so cannot name it in advance.
+
+   THE SECOND DISCLOSURE.  `vac_attachedSurvives_of_parts` splits
+   `vacAttachedSurvives` into the half whose endpoint lies in `Y`, which is
+   the pair `tc15SegmentSurvives` and `tc15DownComponentStays`, and the half
+   whose endpoint lies in `M~_zU`, which is `vacUpCrossingSurvives`.  Each of
+   those three ranges over EVERY bond of its shape, not over the one bond of
+   the printed construction, and the two "stays" halves together are strictly
+   more than the print says.  `usv_fullOneBondPart_empty_of_parts` proves
+   what they amount to: from `tc15DownComponentStays` and
+   `vacUpCrossingSurvives`, with `hparent`, `zD < zU` and `hYsub`,
+
+     `M.udFullOneBondPart ... = emptyset`,
+
+   that is, `M_U` is exactly `M_UD n (M~_zU u Y)`.  This erases the second
+   half of the printed definition of `M_U`, page 147:
+
+   > "Define `M_U` to be the union of `M~_{zU}` and `Y`, and all the
+   > components in `M~_{zD}` that are full (after Option 1) and have exactly
+   > one bond connecting to `M~_{zU} u Y`."
+
+   and with it the printed step of page 148 that presupposes such components
+   occur, "it must either have 2 bonds connecting to `M_U`, or contain a deg
+   3 atom (otherwise it would have been included in `M_U` by the definition
+   of `M_U`)".  That is a restriction on the configuration which the print
+   does not state, it is not implied by anything printed, and a legitimate
+   `M_UD` can violate it.  It is also load-bearing: it is exactly what makes
+   the bond of `vacLineCrossesToUp` come out as a UD connection.  Anyone
+   reading this file for the printed content of Proposition 12.15(3c) should
+   read that theorem first.
+   These two halves are how the `srv` and `usv` sections discharge the
+   survival step from a real execution of Option 1; the route is honest about
+   what it assumes, but it is a route through a configuration the printed
+   definition of `M_U` does not single out.  What is still not proved:
 
    (a) `srvSegmentResidualDegTwo`.  The deg-2 loops of Option 1 cut any atom
        of degree two, so nothing in the execution stops one of them from
@@ -210,6 +377,13 @@ execution of Definition 12.14, Option 1, that `Option1Run` builds.
        `tc15DownComponentStays`, and `srv_mem_intactBonds` proves the one
        half that needs no `e'`: the printed "the component `X` has at least
        one bond connecting to `M~_zU u Y`", which is `e` itself.
+   (c) `usvUpCrossingDichotomy`, the same printed sentence for the bonds
+       running from `M~_zU` down into `M~_zD`, carried as a hypothesis for
+       the same reasons.  `usv_upCrossingStays_of_dichotomy` turns it into
+       the second half of `vacUpCrossingSurvives`.  The FIRST half of
+       `vacUpCrossingSurvives` is no longer assumed: it is proved outright
+       for a real execution, with no deg-2 remainder, by
+       `usv_segmentIntact_of_reaches`; see the `usv` summary above.
 3. Printed clause (iii) - "either `e'` belongs to `p'` or the other endpoint
    of `e'` belongs to a component `Z1` of `M~_(zD:zU)` other than `Z`" - is
    not proved, and neither is the case split "if the component `X` is not
@@ -246,6 +420,47 @@ execution of Definition 12.14, Option 1, that `Option1Run` builds.
    run of Option 1 beyond the two `rfl` lemmas named in the summary, and no
    module imports this one, so nothing printed is discharged downstream by
    it.
+8. Two further hypotheses of the main theorem are printed propositions
+   carried as assumptions.  `hparent`, that a child never lies in a higher
+   thin layer than its parent, is Definition 12.8's refinement of Definition
+   3.1(5c).  `RefinedLayers` proves it as
+   `Refinement.WellFormed.thinLayer_le_of_parent`, but only for atoms that
+   survive the refining, only from a `Refinement.WellFormed`, whose field
+   `parent_index_le` is Lemma 12.7(ii) assumed outright and which nothing in
+   this repository constructs, and only together with Definition 3.1(5c) in
+   the form `data.ParentLayersMonotone`; and `hparent` here is asked of ALL
+   atoms, not only of survivors.  It is not a proof either way at an Option-1
+   run: there `hparent` is literally the field `Opt1Geometry.parentThin` of
+   `Option1Run`, that is, the same assumption made upstream.  `hRemark` is
+   Remark 10.5 for the interval `M~_[zD:z0]`, in the form `c1215Remark105` of
+   `Prop1215Counting`: two atoms of `M~_[zD:z0]` on one particle line lie in
+   one component of `M~_[zD:z0]`.  Neither is proved anywhere in this
+   development.
+9. Declarations of this file that no chain into the two main theorems uses.
+   They are kept because each records a printed sentence that the printed
+   proof needs and that a later module would have to supply, and none of them
+   is used to justify anything claimed above.
+   * `tc15_exists_distinct_crossing_of_walk` and
+     `tc15_entryExitPath_of_closed_walk` serve the printed cycle case, which
+     gap 5 says is not built.
+   * `tc15_exists_partner_of_mem_S3` and
+     `tc15_entryExitPath_of_linesConnectedVia` serve the printed `p'` and the
+     printed path, which gap 1(a) says are not derived.
+   * `tc15_isConnection_of_crossesAt` is the case `Y` of
+     `vac_isConnection_of_upEnd`; the main chain goes through the general
+     statement instead.
+   * `srv_downComponentStays_of_fixedPort` settles a component of `M~_zD`
+     off a single fixed end inside it.  It is the printed parenthesis of
+     page 148 rather than a step of (3c), and
+     `srv_downComponentStays_of_dichotomy` is what the `srv` section uses.
+   * `usv_lineCrossesToUp_of_stays` records that
+     `usvLineCrossesToUpStays` really is the printed first case of page 149
+     with an extra clause, so that the collapse of the case split at
+     `zD = z0` can be read against it.
+   * `usv_attachedSurvives_iff_isConnection` and
+     `usv_fullOneBondPart_empty_of_parts` are the two disclosures of gap 2.
+     They are deliberately not used anywhere: their point is to state what
+     the survival hypotheses of this file amount to.
 -/
 
 set_option autoImplicit false
@@ -593,15 +808,20 @@ theorem tc15_childAtom_mem_segmentAtoms
   rw [hbond.portEdge_portOnSide e .top] at h
   exact h
 
-/-- **The printed "`e` remains a UD connection after Option 1"**, page 149.
+/-- **The printed "`e` remains a UD connection after Option 1"**, page 149,
+for both printed cases.
 
-A bond whose parent endpoint lies in `Y` and whose child endpoint lies in
-`M~_zD` is a UD connection of the molecule `M_UD` left by Option 1, as soon
-as its maximal ov-segment is intact there and its child endpoint was not
-swept into `M_U` with a full one-bond component of `M~_zD`.  Those two
-provisos are the printed survival sentences; everything else is read off the
-definitions of `M_U` and `M_D`. -/
-theorem tc15_isConnection_of_crossesAt
+A bond whose parent endpoint lies in `M~_zU u Y` - the set of the printed
+"the component `X` has at least one bond connecting to `M~_zU u Y`" - and
+whose child endpoint lies in `M~_zD` is a UD connection of the molecule
+`M_UD` left by Option 1, as soon as its maximal ov-segment is intact there
+and its child endpoint was not swept into `M_U` with a full one-bond
+component of `M~_zD`.  Those two provisos are the printed survival
+sentences; everything else is read off the definitions of `M_U` and `M_D`.
+
+The cut state `state` is a free variable: nothing here ties it to a run of
+Option 1. -/
+theorem vac_isConnection_of_upEnd
     {hbond : M.BondOrientationWellFormed} {data : LayerData M}
     {Rf : data.Refinement} {zetaD zetaU : ThinLayer data.bounds}
     {Y state : Finset M.Atom} {U : M.UDMolecule hbond}
@@ -610,7 +830,7 @@ theorem tc15_isConnection_of_crossesAt
     (hYsub : Y ⊆ Rf.atomsThinIoo zetaD zetaU) (hlt : zetaD.Lt zetaU)
     {e : M.BondEdge}
     (hchild : hbond.childAtom e ∈ Rf.atomsAtThin zetaD)
-    (hmY : hbond.parentAtom e ∈ Y)
+    (hmU : hbond.parentAtom e ∈ Rf.atomsAtThin zetaU ∪ Y)
     (hintact : M.SegmentIntact state e.1)
     (hstay : hbond.childAtom e ∉ M.udFullOneBondPart hbond
       (state ∩ Rf.atomsAtThin zetaD) (Rf.atomsAtThin zetaU ∪ Y) state) :
@@ -628,8 +848,7 @@ theorem tc15_isConnection_of_crossesAt
   · rw [hcarrier]
     exact hintact
   · rw [hup, udUpSet]
-    exact Finset.mem_union_left _
-      (Finset.mem_inter.mpr ⟨hpstate, Finset.mem_union_right _ hmY⟩)
+    exact Finset.mem_union_left _ (Finset.mem_inter.mpr ⟨hpstate, hmU⟩)
   · rw [hdown, udDownSet, Finset.mem_sdiff]
     refine ⟨hcstate, ?_⟩
     rw [udUpSet, Finset.mem_union]
@@ -644,6 +863,27 @@ theorem tc15_isConnection_of_crossesAt
         rw [Rf.mem_atomsThinIoo, hthin] at hIoo
         exact ThinLayer.lt_irrefl zetaD hIoo.2.1
     · exact hstay hmem
+
+/-- **The printed "`e` remains a UD connection after Option 1"**, page 149,
+in the printed case in which the `M_U` endpoint of `e` lies in `Y`: the first
+entry bond of the printed path, whose outer endpoint the printed clause (ii)
+places in the component `Z` of `M~_(zD:zU)`, and `Z` is contained in `Y`. -/
+theorem tc15_isConnection_of_crossesAt
+    {hbond : M.BondOrientationWellFormed} {data : LayerData M}
+    {Rf : data.Refinement} {zetaD zetaU : ThinLayer data.bounds}
+    {Y state : Finset M.Atom} {U : M.UDMolecule hbond}
+    (hup : U.up = M.udUpSet hbond Rf zetaD zetaU Y state)
+    (hdown : U.down = M.udDownSet hbond Rf zetaD zetaU Y state)
+    (hYsub : Y ⊆ Rf.atomsThinIoo zetaD zetaU) (hlt : zetaD.Lt zetaU)
+    {e : M.BondEdge}
+    (hchild : hbond.childAtom e ∈ Rf.atomsAtThin zetaD)
+    (hmY : hbond.parentAtom e ∈ Y)
+    (hintact : M.SegmentIntact state e.1)
+    (hstay : hbond.childAtom e ∉ M.udFullOneBondPart hbond
+      (state ∩ Rf.atomsAtThin zetaD) (Rf.atomsAtThin zetaU ∪ Y) state) :
+    U.IsConnection e :=
+  vac_isConnection_of_upEnd hup hdown hYsub hlt hchild
+    (Finset.mem_union_right _ hmY) hintact hstay
 
 /-! ## The injection from `S3` into the set of UD connections -/
 
@@ -748,6 +988,156 @@ def tc15DownComponentStays (M : RawIncidence)
       hbond.childAtom e ∉ M.udFullOneBondPart hbond
         (state ∩ Rf.atomsAtThin zetaD) (Rf.atomsAtThin zetaU ∪ Y) state
 
+/-! ## The printed case split of page 149 -/
+
+/-- **The printed first case of page 149**: `p` "does not intersect
+`M~_(zD:zU)`".
+
+In that case every atom of `p` inside `M~_[zD:z0]` lies in `M~_zD`, because
+`M~_[zD:z0]` outside `M~_zD` is part of `M~_(zD:zU)` whenever `z0 < zU`,
+which is `tc15_sdiff_subset_atomsThinIoo`.  So the printed path starts
+inside `M~_zD`, and the bond that the printed clause (ii) names is the bond
+of `p` itself that leaves `M~_zD`: its other endpoint lies in `M~_zU`, since
+`p` "intersects `M~_zU`" and misses `M~_(zD:zU)` altogether.  This predicate
+names that bond. -/
+def vacLineCrossesToUp (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (Rf : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (p : M.Line) : Prop :=
+  ∃ e : M.BondEdge, M.lineOfEdge e.1 = p ∧
+    hbond.childAtom e ∈ Rf.atomsAtThin zetaD ∧
+      hbond.parentAtom e ∈ Rf.atomsAtThin zetaU
+
+/-- **The printed case split of page 149**, verbatim:
+
+> "Since `p in S3 subset S2 subset S` and `p' not in S1`, we know that `p`
+> intersects `M~_zU`, and either does not intersect `M~_(zD:zU)`, or
+> intersects a unique component `Z` of `M~_(zD:zU)` contained in `Y`"
+
+In the second alternative the printed path can leave `p` at an atom of
+`M~_(zD:zU)`, which is `tc15EntryExitPath`; in the first it cannot, and what
+the printed clause (ii) delivers is the bond of `p` running from `M~_zD` to
+`M~_zU`, which is `vacLineCrossesToUp`.  Both alternatives deliver the
+printed clause (ii), the second through its second half and the first
+through its first half "`e` belongs to `p`". -/
+def vacEntryPathOrLineCrossing (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (Rf : data.Refinement) (zetaD zetaZero zetaU : ThinLayer data.bounds)
+    (p : M.Line) : Prop :=
+  tc15EntryExitPath M hbond Rf zetaD zetaZero p ∨
+    vacLineCrossesToUp M hbond Rf zetaD zetaU p
+
+/-- When the printed interval `M~_[zD:z0]` collapses, that is when `z0 = zD`,
+the printed path alternative is empty: every atom of `M~_[zD:zD]` lies in
+`M~_zD`, while `tc15EntryExitPath` asks the first atom of its walk to lie
+outside `M~_zD`.
+
+This is why the printed first case has to be carried as well.  Definition
+12.12(3) asks only `zD <= z0` of the thin layer it selects, so `zD = z0` is
+allowed, and there the whole construction rests on that case. -/
+theorem vac_not_entryExitPath_of_eq (hbond : M.BondOrientationWellFormed)
+    {data : LayerData M} (Rf : data.Refinement)
+    (zetaD : ThinLayer data.bounds) (p : M.Line) :
+    ¬ tc15EntryExitPath M hbond Rf zetaD zetaD p := by
+  rintro ⟨head, steps, -, hmem, -, hstart, -, -⟩
+  have hh := hmem head List.mem_cons_self
+  rw [Rf.mem_atomsThinIcc] at hh
+  exact hstart ((Rf.mem_atomsAtThin _ _).mpr
+    ⟨hh.1, ThinLayer.le_antisymm hh.2.2 hh.2.1⟩)
+
+/-- In the case `zD = z0` the printed case split is exactly its first
+alternative: the bond of `p` running from `M~_zD` to `M~_zU`. -/
+theorem vac_pathOrCrossing_iff_of_eq (hbond : M.BondOrientationWellFormed)
+    {data : LayerData M} (Rf : data.Refinement)
+    (zetaD zetaU : ThinLayer data.bounds) (p : M.Line) :
+    vacEntryPathOrLineCrossing M hbond Rf zetaD zetaD zetaU p ↔
+      vacLineCrossesToUp M hbond Rf zetaD zetaU p := by
+  constructor
+  · rintro (hwalk | hcross)
+    · exact absurd hwalk (vac_not_entryExitPath_of_eq hbond Rf zetaD p)
+    · exact hcross
+  · exact Or.inr
+
+/-- **The two printed survival sentences of page 149**, carried for the
+bonds that the printed construction attaches to one particle line `p`.
+
+A bond of the printed construction runs from `M~_zU u Y` down into `M~_zD`
+and satisfies the printed clause (ii) for `p`; this predicate asks of every
+such bond that its maximal ov-segment survive Option 1 ("each cutting in
+Option 1 (ii) cannot break the maximal ov-segment containing `e`") and that
+its `M~_zD` endpoint not be swept into `M_U` with a full one-bond component
+of `M~_zD` ("this component within `W` must stay in `M_D` instead of being
+included in `M_U`").
+
+DISCLOSURE.  These are not two side conditions on the way to the conclusion:
+they ARE the conclusion.  Under the hypotheses that the main theorem carries
+beside this one - `hup`, `hdown`, `hYsub` and `zD < zU` - the conjunction of
+the two is exactly `UDMolecule.IsConnection` of the bond, so this predicate
+is equivalent to "every bond attached to `p` running from `M~_zU u Y` down
+into `M~_zD` is a UD connection of `U`", while
+`tc15_exists_connection_of_entryExitPath` concludes that SOME such bond is.
+`usv_attachedSurvives_iff_isConnection` proves that equivalence; gap 2 of the
+header spells out what it costs.  The narrower
+`usvLineCrossesToUpStays` asks the same two sentences of the one bond that
+the printed first case of page 149 produces, which is what
+`vac_udConnectionBound_of_lineCrossing` takes instead of this. -/
+def vacAttachedSurvives (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (Rf : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y state : Finset M.Atom) (p : M.Line) : Prop :=
+  ∀ e : M.BondEdge, tc15AttachedTo M hbond Y e p →
+    hbond.parentAtom e ∈ Rf.atomsAtThin zetaU ∪ Y →
+      hbond.childAtom e ∈ Rf.atomsAtThin zetaD →
+        M.SegmentIntact state e.1 ∧
+          hbond.childAtom e ∉ M.udFullOneBondPart hbond
+            (state ∩ Rf.atomsAtThin zetaD) (Rf.atomsAtThin zetaU ∪ Y) state
+
+/-- The two printed survival sentences of page 149 for the bonds running
+from `M~_zU` down into `M~_zD`, which are the ones the printed first case
+produces.
+
+Both halves are discharged for a real execution of Option 1 by
+`usv_upCrossingSurvives_of_reaches`.  The first half needs nothing beyond the
+execution: `usv_segmentAtoms_subset_pair` shows that the maximal ov-segment
+of such a bond is the bond itself, because a serial passage at either
+endpoint would hand the whole segment to one of the two ov-segment clauses of
+`Opt1Geometry` and confine it to a set that the other endpoint misses.  The
+second half is the printed case split, carried as `usvUpCrossingDichotomy`
+exactly as `srvDownComponentDichotomy` is carried for the `Y` bonds.
+
+DISCLOSURE.  Quantified over all bonds of this shape and taken together with
+`tc15DownComponentStays`, this predicate makes the set
+`M.udFullOneBondPart` empty - `usv_fullOneBondPart_empty_of_parts` - and so
+erases the second half of the printed definition of `M_U` on page 147, "and
+all the components in `M~_{zD}` that are full (after Option 1) and have
+exactly one bond connecting to `M~_{zU} u Y`".  See gap 2 of the header. -/
+def vacUpCrossingSurvives (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (Rf : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y state : Finset M.Atom) : Prop :=
+  ∀ e : M.BondEdge, hbond.parentAtom e ∈ Rf.atomsAtThin zetaU →
+    hbond.childAtom e ∈ Rf.atomsAtThin zetaD →
+      M.SegmentIntact state e.1 ∧
+        hbond.childAtom e ∉ M.udFullOneBondPart hbond
+          (state ∩ Rf.atomsAtThin zetaD) (Rf.atomsAtThin zetaU ∪ Y) state
+
+/-- The survival hypothesis of the printed construction splits along the two
+printed cases: the bonds from `Y`, which are `tc15SegmentSurvives` and
+`tc15DownComponentStays`, and the bonds from `M~_zU`, which are
+`vacUpCrossingSurvives`. -/
+theorem vac_attachedSurvives_of_parts {hbond : M.BondOrientationWellFormed}
+    {data : LayerData M} {Rf : data.Refinement}
+    {zetaD zetaU : ThinLayer data.bounds} {Y state : Finset M.Atom}
+    (hseg : tc15SegmentSurvives M hbond Rf zetaD Y state)
+    (hstay : tc15DownComponentStays M hbond Rf zetaD zetaU Y state)
+    (hcross : vacUpCrossingSurvives M hbond Rf zetaD zetaU Y state)
+    (p : M.Line) :
+    vacAttachedSurvives M hbond Rf zetaD zetaU Y state p := by
+  intro e _ hmU hchild
+  rcases Finset.mem_union.mp hmU with hU | hY
+  · exact hcross e hU hchild
+  · exact ⟨hseg e hY hchild, hstay e hY hchild⟩
+
 /-- The printed path out of the printed relation between two lines: two atoms
 of `M~_[zD:z0]` in one component of it, the first on `p`, both outside
 `M~_zD`, and not connected inside `M~_(zD:z0]`.  The last clause is the
@@ -830,7 +1220,14 @@ on `p` to an atom on `p'` within `M~_[zD:z0]`"**, page 149.
 The printed relation supplies a pair of atoms of `M~_[zD:z0]`, one on each
 line, in one component of `M~_[zD:z0]`; the printed side conditions on that
 pair - that neither end lies in `M~_zD`, and that the two are not connected
-inside `M~_(zD:z0]` - are the hypothesis `hside`. -/
+inside `M~_(zD:z0]` - are the hypothesis `hside`.
+
+Two caveats.  `hside` is asked of EVERY such pair, while the print picks one
+path ("we consider a path going from an atom on `p` to an atom on `p'`"); the
+version for a single chosen pair is `tc15_entryExitPath_of_sameComponent`.
+And its clause "the end on `p` does not lie in `M~_zD`" holds only in the
+second printed case of page 149, the one in which `p` meets `M~_(zD:zU)`; in
+the first case `vacLineCrossesToUp` replaces the path altogether. -/
 theorem tc15_entryExitPath_of_linesConnectedVia
     (hbond : M.BondOrientationWellFormed) {data : LayerData M}
     (Rf : data.Refinement) {zetaD zetaZero : ThinLayer data.bounds}
@@ -857,10 +1254,39 @@ theorem tc15_entryExitPath_of_linesConnectedVia
 
 /-! ## The printed claim for one particle line -/
 
+/-- **The printed clause (ii) in its first half, "it either belongs to
+`p`"**, page 148, out of the printed first case of page 149.
+
+In that case the bond of `p` leaving `M~_zD` has its `M_U` endpoint in
+`M~_zU`, so it is a UD connection of `M_UD` once the printed survival
+sentences hold for it, and it is attached to `p` because `p` owns it. -/
+theorem vac_exists_connection_of_lineCrossing
+    {hbond : M.BondOrientationWellFormed} {data : LayerData M}
+    {Rf : data.Refinement} {zetaD zetaU : ThinLayer data.bounds}
+    {Y state : Finset M.Atom} {U : M.UDMolecule hbond}
+    (hup : U.up = M.udUpSet hbond Rf zetaD zetaU Y state)
+    (hdown : U.down = M.udDownSet hbond Rf zetaD zetaU Y state)
+    (hYsub : Y ⊆ Rf.atomsThinIoo zetaD zetaU) (hlt : zetaD.Lt zetaU)
+    {p : M.Line}
+    (hsurv : vacAttachedSurvives M hbond Rf zetaD zetaU Y state p)
+    (hcross : vacLineCrossesToUp M hbond Rf zetaD zetaU p) :
+    ∃ e : M.BondEdge, U.IsConnection e ∧ tc15AttachedTo M hbond Y e p := by
+  obtain ⟨e, hline, hchild, hpar⟩ := hcross
+  have hattach : tc15AttachedTo M hbond Y e p := Or.inl hline
+  obtain ⟨hintact, hstay⟩ :=
+    hsurv e hattach (Finset.mem_union_left _ hpar) hchild
+  exact ⟨e, vac_isConnection_of_upEnd hup hdown hYsub hlt hchild
+    (Finset.mem_union_left _ hpar) hintact hstay, hattach⟩
+
 /-- **The printed claim of page 148 for one line `p`**: "after Option 1 ...
 there exists a UD connection `e` in `M_UD` such that ... (ii) it either
 belongs to `p`, or its `M_U` endpoint belongs to a connected component of `Y`
 intersecting `p`".
+
+Both printed cases of page 149 are served, and each serves one half of the
+printed clause (ii): the path case puts the `M_U` endpoint of the first
+entry bond in a component of `Y` meeting `p`, and the case in which `p`
+misses `M~_(zD:zU)` hands over a bond of `p` itself.
 
 Clause (i) is not part of this statement: it is supplied for every UD
 connection at once by Proposition 12.15(3b). -/
@@ -875,19 +1301,79 @@ theorem tc15_exists_connection_of_entryExitPath
     (hYclosed : tc15YComponentClosed M Rf zetaD zetaU Y)
     (hparent : ∀ d u : M.Atom, M.Parent d u →
       (Rf.thinLayer u).Le (Rf.thinLayer d))
-    (hseg : tc15SegmentSurvives M hbond Rf zetaD Y state)
-    (hstay : tc15DownComponentStays M hbond Rf zetaD zetaU Y state)
     {p : M.Line}
+    (hsurv : vacAttachedSurvives M hbond Rf zetaD zetaU Y state p)
     (hcapture : ∀ a ∈ Rf.atomsThinIoo zetaD zetaU, M.AtomOnLine a p → a ∈ Y)
-    (hpath : tc15EntryExitPath M hbond Rf zetaD zetaZero p) :
+    (hpath : vacEntryPathOrLineCrossing M hbond Rf zetaD zetaZero zetaU p) :
     ∃ e : M.BondEdge, U.IsConnection e ∧ tc15AttachedTo M hbond Y e p := by
-  obtain ⟨head, steps, hwalk, hmem, hhead, hstart, hend, hmeet⟩ := hpath
-  obtain ⟨e, hchild, hmY, hattach⟩ :=
-    tc15_exists_attached_crossing hbond hZU hcapture hYclosed hparent hwalk
-      hmem hhead hstart hend hmeet
-  exact ⟨e, tc15_isConnection_of_crossesAt hup hdown hYsub
-    (ThinLayer.lt_of_le_of_lt hDZ hZU) hchild hmY (hseg e hmY hchild)
-    (hstay e hmY hchild), hattach⟩
+  rcases hpath with hwalk | hcross
+  · obtain ⟨head, steps, hwalk', hmem, hhead, hstart, hend, hmeet⟩ := hwalk
+    obtain ⟨e, hchild, hmY, hattach⟩ :=
+      tc15_exists_attached_crossing hbond hZU hcapture hYclosed hparent
+        hwalk' hmem hhead hstart hend hmeet
+    obtain ⟨hintact, hstay⟩ :=
+      hsurv e hattach (Finset.mem_union_right _ hmY) hchild
+    exact ⟨e, vac_isConnection_of_upEnd hup hdown hYsub
+      (ThinLayer.lt_of_le_of_lt hDZ hZU) hchild
+      (Finset.mem_union_right _ hmY) hintact hstay, hattach⟩
+  · exact vac_exists_connection_of_lineCrossing hup hdown hYsub
+      (ThinLayer.lt_of_le_of_lt hDZ hZU) hsurv hcross
+
+/-! ## The printed first case, with the survival of its own bond -/
+
+/-- **The printed first case of page 149 together with the two printed
+survival sentences for the bond it produces.**
+
+`vacLineCrossesToUp` names the bond of `p` that leaves `M~_zD` upwards; the
+print then argues, of THAT bond and of no other, that "each cutting in Option
+1 (ii) cannot break the maximal ov-segment containing `e`" and that the
+component of its `M~_zD` endpoint "must stay in `M_D` instead of being
+included in `M_U`".  This predicate is the pair of them for that one bond,
+which is as close to the printed quantification as this file gets.
+
+It is weaker than `vacAttachedSurvives`, which asks the same two sentences of
+every bond attached to `p`.  It is still, by
+`usv_attachedSurvives_iff_isConnection` read for the single bond, the
+statement that this bond is a UD connection of `U`; the print derives that
+statement, this file assumes it.  Gap 2 of the header says so in full. -/
+def usvLineCrossesToUpStays (M : RawIncidence)
+    (hbond : M.BondOrientationWellFormed) {data : LayerData M}
+    (Rf : data.Refinement) (zetaD zetaU : ThinLayer data.bounds)
+    (Y state : Finset M.Atom) (p : M.Line) : Prop :=
+  ∃ e : M.BondEdge, M.lineOfEdge e.1 = p ∧
+    hbond.childAtom e ∈ Rf.atomsAtThin zetaD ∧
+      hbond.parentAtom e ∈ Rf.atomsAtThin zetaU ∧
+        M.SegmentIntact state e.1 ∧
+          hbond.childAtom e ∉ M.udFullOneBondPart hbond
+            (state ∩ Rf.atomsAtThin zetaD) (Rf.atomsAtThin zetaU ∪ Y) state
+
+/-- Forgetting the two survival sentences leaves the printed first case of
+page 149, so this predicate really is that case with an extra clause. -/
+theorem usv_lineCrossesToUp_of_stays
+    {hbond : M.BondOrientationWellFormed} {data : LayerData M}
+    {Rf : data.Refinement} {zetaD zetaU : ThinLayer data.bounds}
+    {Y state : Finset M.Atom} {p : M.Line}
+    (h : usvLineCrossesToUpStays M hbond Rf zetaD zetaU Y state p) :
+    vacLineCrossesToUp M hbond Rf zetaD zetaU p := by
+  obtain ⟨e, hline, hchild, hpar, -, -⟩ := h
+  exact ⟨e, hline, hchild, hpar⟩
+
+/-- **The printed clause (ii) in its first half, "it either belongs to
+`p`"**, page 148, out of the printed first case of page 149, with the two
+printed survival sentences asked only of the bond that case produces. -/
+theorem usv_exists_connection_of_lineCrossing
+    {hbond : M.BondOrientationWellFormed} {data : LayerData M}
+    {Rf : data.Refinement} {zetaD zetaU : ThinLayer data.bounds}
+    {Y state : Finset M.Atom} {U : M.UDMolecule hbond}
+    (hup : U.up = M.udUpSet hbond Rf zetaD zetaU Y state)
+    (hdown : U.down = M.udDownSet hbond Rf zetaD zetaU Y state)
+    (hYsub : Y ⊆ Rf.atomsThinIoo zetaD zetaU) (hlt : zetaD.Lt zetaU)
+    {p : M.Line}
+    (hcross : usvLineCrossesToUpStays M hbond Rf zetaD zetaU Y state p) :
+    ∃ e : M.BondEdge, U.IsConnection e ∧ tc15AttachedTo M hbond Y e p := by
+  obtain ⟨e, hline, hchild, hpar, hintact, hstay⟩ := hcross
+  exact ⟨e, vac_isConnection_of_upEnd hup hdown hYsub hlt hchild
+    (Finset.mem_union_left _ hpar) hintact hstay, Or.inl hline⟩
 
 /-! ## Proposition 12.15(3c) -/
 
@@ -901,10 +1387,14 @@ theorem tc15_exists_connection_of_entryExitPath
 > UD connection via `M_D`, or has its `M_D` endpoint belonging to component
 > of `M_D` that contains a deg 3 atom."
 
-The printed proof is carried out: the bound on the size of `S3` comes from
+The printed proof is carried out from the hypotheses that the gap list of
+the header enumerates: the bound on the size of `S3` comes from
 `Prop1215Counting`, each line of `S3` yields a UD connection attached to it
-by the printed first entry construction, the attachment makes the map
-injective, and Proposition 12.15(3b) makes every UD connection good. -/
+by whichever of the two printed cases of page 149 `hpath` supplies for that
+line, the attachment makes the map injective, and Proposition 12.15(3b), in
+the form `halt`, makes every UD connection good.  Assumed and not proved
+here are `halt`, `hRemark`, `hparent`, the four clauses about `Y`, and the
+printed case split `hpath` with its survival step `hsurv`. -/
 theorem tc15_udConnectionBound_of_entryExitPath
     {hbond : M.BondOrientationWellFormed} {data : LayerData M}
     {Rf : data.Refinement} {gamma : ℕ} {K : LayerSelectionConstants}
@@ -923,10 +1413,11 @@ theorem tc15_udConnectionBound_of_entryExitPath
     (hYuniq : tc15YMeetsUniqueLine M Y sel.upper.lineSet)
     (hparent : ∀ d u : M.Atom, M.Parent d u →
       (Rf.thinLayer u).Le (Rf.thinLayer d))
-    (hseg : tc15SegmentSurvives M hbond Rf zetaD Y state)
-    (hstay : tc15DownComponentStays M hbond Rf zetaD zetaU Y state)
+    (hsurv : ∀ p ∈ c1215S3 sel.upper zetaD,
+      vacAttachedSurvives M hbond Rf zetaD zetaU Y state p)
     (hpath : ∀ p ∈ c1215S3 sel.upper zetaD,
-      tc15EntryExitPath M hbond Rf zetaD sel.upper.zetaZero p) :
+      vacEntryPathOrLineCrossing M hbond Rf zetaD sel.upper.zetaZero zetaU
+        p) :
     U.UDConnectionBound (sel.rhoThird : ℝ) := by
   have hsub : c1215S3 sel.upper zetaD ⊆ sel.upper.lineSet := fun q hq =>
     c1215S2_subset_lineSet sel.upper zetaD
@@ -934,16 +1425,68 @@ theorem tc15_udConnectionBound_of_entryExitPath
   refine tc15_udConnectionBound_of_attached halt hsub hYuniq
     (fun q hq => ?_) ?_
   · exact tc15_exists_connection_of_entryExitPath hup hdown hZU
-      (sel.zetaD_le zetaD hzD) hYsub hYclosed hparent hseg hstay
+      (sel.zetaD_le zetaD hzD) hYsub hYclosed hparent (hsurv q hq)
       (fun a haIoo hal => hcapture q (hsub hq) a haIoo hal) (hpath q hq)
+  · exact tc15_quarter_le_of_eight_tenths
+      (c1215card_S3_ge sel hK hzD hRemark)
+
+/-- **Proposition 12.15(3c) through the printed first case of page 149**, in
+which `p` "does not intersect `M~_(zD:zU)`" and the UD connection attached to
+`p` is a bond of `p` itself.
+
+This entry point mentions no path at all, which is exactly what the printed
+case split leaves when `zD` is the highest thin layer below `zU`: there
+`vac_not_entryExitPath_of_eq` empties the path alternative and
+`vac_pathOrCrossing_iff_of_eq` collapses the hypothesis `hpath` of
+`tc15_udConnectionBound_of_entryExitPath` to the printed first case, which
+`usv_lineCrossesToUp_of_stays` recovers from the hypothesis `hcross` below.
+
+The survival step enters here per line and per bond: `hcross` asks the two
+printed survival sentences of page 149 of the ONE bond that the printed first
+case produces for each line of `S3`, not of every bond attached to that line,
+so `vacAttachedSurvives` is not needed and neither are the hypotheses that
+only the path alternative uses - `hparent`, `hcapture` and `hYclosed`.  What
+`hcross` asks is still, by `usv_attachedSurvives_iff_isConnection` read for
+that single bond, that the bond be a UD connection; gap 2 of the header says
+what that costs and what the print argues instead. -/
+theorem vac_udConnectionBound_of_lineCrossing
+    {hbond : M.BondOrientationWellFormed} {data : LayerData M}
+    {Rf : data.Refinement} {gamma : ℕ} {K : LayerSelectionConstants}
+    {zetaD zetaU : ThinLayer data.bounds} {Y state : Finset M.Atom}
+    {U : M.UDMolecule hbond} (halt : U.DownComponentAlternative)
+    (hup : U.up = M.udUpSet hbond Rf zetaD zetaU Y state)
+    (hdown : U.down = M.udDownSet hbond Rf zetaD zetaU Y state)
+    (sel : Definition1212 data hbond Rf gamma K)
+    (hK : C1215Constants data.bounds gamma K)
+    (hzD : sel.zetaD = some zetaD)
+    (hRemark : c1215Remark105 M (Rf.atomsThinIcc zetaD sel.upper.zetaZero))
+    (hZU : sel.upper.zetaZero.Lt zetaU)
+    (hYsub : Y ⊆ Rf.atomsThinIoo zetaD zetaU)
+    (hYuniq : tc15YMeetsUniqueLine M Y sel.upper.lineSet)
+    (hcross : ∀ p ∈ c1215S3 sel.upper zetaD,
+      usvLineCrossesToUpStays M hbond Rf zetaD zetaU Y state p) :
+    U.UDConnectionBound (sel.rhoThird : ℝ) := by
+  have hsub : c1215S3 sel.upper zetaD ⊆ sel.upper.lineSet := fun q hq =>
+    c1215S2_subset_lineSet sel.upper zetaD
+      (c1215S3_subset_S2 sel.upper zetaD hq)
+  have hlt : zetaD.Lt zetaU :=
+    ThinLayer.lt_of_le_of_lt (sel.zetaD_le zetaD hzD) hZU
+  refine tc15_udConnectionBound_of_attached halt hsub hYuniq
+    (fun q hq => ?_) ?_
+  · exact usv_exists_connection_of_lineCrossing hup hdown hYsub hlt
+      (hcross q hq)
   · exact tc15_quarter_le_of_eight_tenths
       (c1215card_S3_ge sel hK hzD hRemark)
 
 /-! ## The UD molecule that Option 1 builds -/
 
 /-- The set `M_U` of the UD molecule that the execution of Option 1 in
-`Option1Run` leaves behind is the set `M_U` of Proposition 12.15(3), so
-`tc15_udConnectionBound_of_entryExitPath` applies to it verbatim. -/
+`Option1Run` leaves behind is the set `M_U` of Proposition 12.15(3).
+
+This discharges the hypothesis `hup` of the two main theorems and nothing
+else.  An `Opt1Setup` carries `zD`, `zU` and `Y` as free fields, so nothing
+here identifies them with the layers of Definition 12.12 or with the set of
+Proposition 12.13, and no other hypothesis of either theorem is touched. -/
 theorem tc15_opt1UDMolecule_up (M : RawIncidence)
     (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
     {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C) {st : Opt1State M}
@@ -1461,6 +2004,587 @@ theorem srv_survives_and_stays {C : M.Opt1Setup} (hgeom : M.Opt1Geometry C)
         fin.remaining :=
   ⟨srv_segmentSurvives_of_reaches hgeom hdeg hreach,
     srv_downComponentStays_of_dichotomy M hdich⟩
+
+/-! ## The bond from `M~_zU` down into `M~_zD` under Option 1 -/
+
+/-- An atom of `M~_zD` is not in the zone `Y u M~_zU` of Proposition
+12.15(3a): `Y` avoids both thin layers and the two thin layers are
+disjoint. -/
+theorem usv_thin_zetaD_not_mem_upZone {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C) {a : M.Atom}
+    (ha : a ∈ C.refinement.atomsAtThin C.zetaD) : a ∉ C.upZone := by
+  rw [Opt1Setup.upZone, Finset.mem_union]
+  rintro (hY | hU)
+  · exact (opt1_ycomp_not_mem_thin C hgeom hY).2 ha
+  · exact opt1_thin_disjoint C hgeom ha hU
+
+/-- An atom of `M~_zU` is not in the zone `Y u V` of Proposition 12.15(3a):
+`Y` avoids both thin layers and `V` is part of `M~_zD`. -/
+theorem usv_thin_zetaU_not_mem_downZone {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C) {a : M.Atom}
+    (ha : a ∈ C.refinement.atomsAtThin C.zetaU) : a ∉ C.downZone := by
+  rw [Opt1Setup.downZone, Finset.mem_union]
+  rintro (hY | hV)
+  · exact (opt1_ycomp_not_mem_thin C hgeom hY).1 ha
+  · exact opt1_thin_disjoint C hgeom
+      (M.ud_definition1214LayerV_subset C.hbond C.refinement C.zetaD C.zetaU
+        C.Ycomp hV) ha
+
+/-- **The printed "the component `X` has at least one bond connecting to
+`M~_zU u Y`"**, page 149, for a bond from `M~_zU`: that bond puts its `M~_zD`
+endpoint into the set `V` of Definition 12.14, which is the printed reason
+the component of that endpoint "is thus not cut as free in Option 1
+(iii)". -/
+theorem usv_childAtom_mem_bandV {C : M.Opt1Setup} {e : M.BondEdge}
+    (hpar : C.hbond.parentAtom e ∈ C.refinement.atomsAtThin C.zetaU)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD) :
+    C.hbond.childAtom e ∈ C.bandV := by
+  classical
+  rw [Opt1Setup.bandV, definition1214LayerV, M.ud_mem_definition1214V]
+  refine ⟨hchild, e, ?_⟩
+  rw [M.ud_mem_udBondsBetween]
+  exact Or.inr ⟨Finset.mem_union_left _ hpar,
+    M.mem_componentOfAtomIn_self _ ⟨C.hbond.childAtom e, hchild⟩⟩
+
+/-- **The maximal ov-segment of a bond from `M~_zU` down into `M~_zD` does not
+grow.**
+
+A serial passage of Definition 3.1(4) out of such a bond happens at an O-atom
+carrying the bond on one side, and the edge-arity clause of
+`LinePathWellFormed` makes that atom an endpoint of the bond.  A passage at
+the `M~_zU` endpoint sends the whole maximal ov-segment through the
+`topSegment` clause of `Opt1Geometry` into `Y u M~_zU`, which the `M~_zD`
+endpoint is not in; a passage at the `M~_zD` endpoint sends it through the
+`bottomSegment` clause into `Y u V`, which the `M~_zU` endpoint is not in.
+So no passage happens at all, and every edge of the segment is the bond. -/
+theorem usv_eq_of_sameSegment {C : M.Opt1Setup}
+    (hpath : M.LinePathWellFormed) (hgeom : M.Opt1Geometry C)
+    {e : M.BondEdge}
+    (hpar : C.hbond.parentAtom e ∈ C.refinement.atomsAtThin C.zetaU)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD)
+    {f : M.Edge} (hsame : M.SameMaximalOvSegment e.1 f) : f = e.1 := by
+  induction hsame with
+  | refl => rfl
+  | @tail b c _ hbc ih =>
+      exfalso
+      rw [ih] at hbc
+      have hcsame : M.SameMaximalOvSegment e.1 c :=
+        M.sameMaximalOvSegment_of_oSerialAdjacent hbc
+      rcases hbc with ⟨o, -, hser⟩ | ⟨o, -, hser⟩
+      · have ho : o = C.hbond.parentAtom e :=
+          hpath.eq_atom_of_edgeAtAtomOnSide hser.1
+            (C.hbond.parentVia_endpoints e).2.1
+        obtain ⟨q, hqa, hqs, hqe⟩ :=
+          (M.edgeAtAtomOnSide_iff _ _ _).mp hser.2.1
+        have hzone : M.portAtom q ∈ C.upZone := by
+          rw [hqa, ho, Opt1Setup.upZone]
+          exact Finset.mem_union_right _ hpar
+        have hsub : M.segmentAtoms (M.portEdge q) ⊆ C.upZone :=
+          hgeom.topSegment q hzone hqs
+        rw [hqe, ← M.segmentAtoms_congr hcsame] at hsub
+        exact usv_thin_zetaD_not_mem_upZone hgeom hchild
+          (hsub (tc15_childAtom_mem_segmentAtoms C.hbond e))
+      · have ho : o = C.hbond.childAtom e :=
+          hpath.eq_atom_of_edgeAtAtomOnSide hser.2.1
+            (C.hbond.parentVia_endpoints e).2.2
+        obtain ⟨q, hqa, hqs, hqe⟩ := (M.edgeAtAtomOnSide_iff _ _ _).mp hser.1
+        have hzone : M.portAtom q ∈ C.downZone := by
+          rw [hqa, ho, Opt1Setup.downZone]
+          exact Finset.mem_union_right _ (usv_childAtom_mem_bandV hpar hchild)
+        have hsub : M.segmentAtoms (M.portEdge q) ⊆ C.downZone :=
+          hgeom.bottomSegment q hzone hqs
+        rw [hqe, ← M.segmentAtoms_congr hcsame] at hsub
+        exact usv_thin_zetaU_not_mem_downZone hgeom hpar
+          (hsub (tc15_parentAtom_mem_segmentAtoms C.hbond e))
+
+/-- A port carrying a bond on a given side is the unique such port of the
+bond, since a bond has exactly one port on each side. -/
+theorem usv_eq_portOnSide (hbond : M.BondOrientationWellFormed)
+    (bond : M.BondEdge) {p : M.Port} {side : Side}
+    (hedge : M.portEdge p = bond.1) (hside : M.portSide p = side) :
+    p = hbond.portOnSide bond side := by
+  classical
+  have hcard : (M.portsOfEdgeOnSide bond.1 side).card = 1 := by
+    cases side with
+    | bottom => exact hbond.bottomPort_card bond.1 bond.2
+    | top => exact hbond.topPort_card bond.1 bond.2
+  refine Finset.card_le_one.mp (le_of_eq hcard) p ?_ _
+    (hbond.portOnSide_mem bond side)
+  exact (M.mem_portsOfEdgeOnSide bond.1 side p).mpr ⟨hedge, hside⟩
+
+/-- **Definition 8.3(1) for this bond**: "each maximal ov-segment is just a
+bond".  The maximal ov-segment of a bond from `M~_zU` down into `M~_zD`
+carries no atom beyond the bond's own two endpoints. -/
+theorem usv_segmentAtoms_subset_pair {C : M.Opt1Setup}
+    (hpath : M.LinePathWellFormed) (hgeom : M.Opt1Geometry C)
+    {e : M.BondEdge}
+    (hpar : C.hbond.parentAtom e ∈ C.refinement.atomsAtThin C.zetaU)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD) :
+    M.segmentAtoms e.1 ⊆ {C.hbond.parentAtom e, C.hbond.childAtom e} := by
+  classical
+  intro a ha
+  obtain ⟨p, hp, hsame⟩ := (M.mem_segmentAtoms e.1 a).mp ha
+  have hedge : M.portEdge p = e.1 :=
+    usv_eq_of_sameSegment hpath hgeom hpar hchild hsame
+  cases hside : M.portSide p with
+  | bottom =>
+      have hport : p = C.hbond.portOnSide e .bottom :=
+        usv_eq_portOnSide C.hbond e hedge hside
+      refine Finset.mem_insert.mpr (Or.inl ?_)
+      rw [← hp, hport]
+      rfl
+  | top =>
+      have hport : p = C.hbond.portOnSide e .top :=
+        usv_eq_portOnSide C.hbond e hedge hside
+      refine Finset.mem_insert.mpr (Or.inr ?_)
+      rw [Finset.mem_singleton, ← hp, hport]
+      rfl
+
+/-- The `M~_zU` endpoint of a bond running down into `M~_zD` is a C-atom: at
+an O-atom the serial partner above the bond exists, and the `topSegment`
+clause of `Opt1Geometry` would then confine the whole maximal ov-segment to
+`Y u M~_zU`, which the `M~_zD` endpoint is not in. -/
+theorem usv_parentAtom_kind_c {C : M.Opt1Setup}
+    (hpath : M.LinePathWellFormed) (hgeom : M.Opt1Geometry C)
+    {e : M.BondEdge}
+    (hpar : C.hbond.parentAtom e ∈ C.refinement.atomsAtThin C.zetaU)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD) :
+    M.atomKind (C.hbond.parentAtom e) = .C := by
+  cases hkind : M.atomKind (C.hbond.parentAtom e) with
+  | C => rfl
+  | O =>
+      exfalso
+      obtain ⟨upper, hserial⟩ := M.exists_serialAt_upper hpath
+        (C.hbond.parentVia_endpoints e).2.1
+      have hsame : M.SameMaximalOvSegment e.1 upper :=
+        M.sameMaximalOvSegment_of_oSerialNext ⟨_, hkind, hserial⟩
+      obtain ⟨q, hqa, hqs, hqe⟩ :=
+        (M.edgeAtAtomOnSide_iff _ _ _).mp hserial.2.1
+      have hzone : M.portAtom q ∈ C.upZone := by
+        rw [hqa, Opt1Setup.upZone]
+        exact Finset.mem_union_right _ hpar
+      have hsub : M.segmentAtoms (M.portEdge q) ⊆ C.upZone :=
+        hgeom.topSegment q hzone hqs
+      rw [hqe, ← M.segmentAtoms_congr hsame] at hsub
+      exact usv_thin_zetaD_not_mem_upZone hgeom hchild
+        (hsub (tc15_childAtom_mem_segmentAtoms C.hbond e))
+
+/-- The `M~_zD` endpoint of a bond running down from `M~_zU` is a C-atom: at
+an O-atom the serial partner below the bond exists, and the `bottomSegment`
+clause of `Opt1Geometry` would then confine the whole maximal ov-segment to
+`Y u V`, which the `M~_zU` endpoint is not in. -/
+theorem usv_childAtom_kind_c {C : M.Opt1Setup}
+    (hpath : M.LinePathWellFormed) (hgeom : M.Opt1Geometry C)
+    {e : M.BondEdge}
+    (hpar : C.hbond.parentAtom e ∈ C.refinement.atomsAtThin C.zetaU)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD) :
+    M.atomKind (C.hbond.childAtom e) = .C := by
+  cases hkind : M.atomKind (C.hbond.childAtom e) with
+  | C => rfl
+  | O =>
+      exfalso
+      obtain ⟨lower, hserial⟩ := M.exists_serialAt_lower hpath
+        (C.hbond.parentVia_endpoints e).2.2
+      have hsame : M.SameMaximalOvSegment e.1 lower :=
+        M.sameMaximalOvSegment_symm
+          (M.sameMaximalOvSegment_of_oSerialNext ⟨_, hkind, hserial⟩)
+      obtain ⟨q, hqa, hqs, hqe⟩ := (M.edgeAtAtomOnSide_iff _ _ _).mp hserial.1
+      have hzone : M.portAtom q ∈ C.downZone := by
+        rw [hqa, Opt1Setup.downZone]
+        exact Finset.mem_union_right _ (usv_childAtom_mem_bandV hpar hchild)
+      have hsub : M.segmentAtoms (M.portEdge q) ⊆ C.downZone :=
+        hgeom.bottomSegment q hzone hqs
+      rw [hqe, ← M.segmentAtoms_congr hsame] at hsub
+      exact usv_thin_zetaU_not_mem_downZone hgeom hpar
+        (hsub (tc15_parentAtom_mem_segmentAtoms C.hbond e))
+
+/-- A C-atom with no top fixed end that carries one non-fixed bottom port
+has at most one fixed end, hence degree at least three: the printed "two
+bottom fixed ends" case of the deg-2 clause of page 149 is excluded at it.
+This is the mirror of `srv_three_le_degreeIn_of_topPort`. -/
+theorem usv_three_le_degreeIn_of_bottomPort (M : RawIncidence)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {S X : Finset M.Atom} (hmono : M.NoCTopFixedEndIn S X) {a : M.Atom}
+    (haX : a ∈ X) (hC : M.atomKind a = .C) (p : M.Port)
+    (hatom : M.portAtom p = a) (hside : M.portSide p = .bottom)
+    (hnf : M.portForm S p ≠ .nonemptyEnd .fixed) : 3 ≤ M.degreeIn S a := by
+  classical
+  have hpmem : p ∈ M.bottomPortsAt a :=
+    (M.mem_bottomPortsAt a p).mpr ⟨hatom, hside⟩
+  have hsub : M.fixedPortsIn S a ⊆ (M.bottomPortsAt a).erase p := by
+    intro q hq
+    rw [M.mem_fixedPortsIn] at hq
+    obtain ⟨hqa, hqf⟩ := hq
+    have hqbot : M.portSide q = .bottom := by
+      cases hq2 : M.portSide q with
+      | bottom => rfl
+      | top =>
+          refine absurd hqf (hmono q ?_ ?_ hq2)
+          · rw [hqa]; exact haX
+          · rw [hqa]; exact hC
+    refine Finset.mem_erase.mpr
+      ⟨?_, (M.mem_bottomPortsAt a q).mpr ⟨hqa, hqbot⟩⟩
+    intro hEq
+    exact hnf (hEq ▸ hqf)
+  have hcard := Finset.card_le_card hsub
+  rw [Finset.card_erase_of_mem hpmem, M.card_bottomPortsAt hbottom a] at hcard
+  have hsum := M.degreeIn_add_card_fixedPortsIn htop hbottom S a
+  omega
+
+/-- **The printed "`e` remains a UD connection after Option 1", read at its
+`M~_zU` endpoint**, page 149.
+
+While the maximal ov-segment of `e` is intact the `M~_zU` endpoint of `e`
+carries the bond `e` on a bottom port, so if it is a C-atom of a zone with no
+C-top fixed end then it has degree at least three and neither deg-2 loop of
+Option 1 can cut it. -/
+theorem usv_three_le_degreeIn_parentAtom (M : RawIncidence)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    {C : M.Opt1Setup} {S X : Finset M.Atom}
+    (hmono : M.NoCTopFixedEndIn S X) {e : M.BondEdge}
+    (haX : C.hbond.parentAtom e ∈ X)
+    (hC : M.atomKind (C.hbond.parentAtom e) = .C)
+    (hintact : M.SegmentIntact S e.1) :
+    3 ≤ M.degreeIn S (C.hbond.parentAtom e) := by
+  have hsegp : M.SegmentIntact S
+      (M.portEdge (C.hbond.portOnSide e Side.bottom)) := by
+    rw [C.hbond.portEdge_portOnSide e Side.bottom]
+    exact hintact
+  refine usv_three_le_degreeIn_of_bottomPort M htop hbottom hmono haX hC
+    (C.hbond.portOnSide e Side.bottom) rfl
+    (C.hbond.portSide_portOnSide e Side.bottom) ?_
+  rw [M.portForm_of_intact hsegp, C.hbond.portEdge_portOnSide e Side.bottom,
+    e.2]
+  exact fun h => EdgeForm.noConfusion h
+
+/-- **The printed deg-2 clause of page 149, with nothing left over**, for a
+bond running from `M~_zU` down into `M~_zD`.
+
+The maximal ov-segment of such a bond is the bond itself, and both of its
+endpoints are C-atoms of a zone carrying one of the two fixed-end clauses of
+Proposition 12.15(3a): the `M~_zU` endpoint carries the bond on a bottom port
+inside `Y u M~_zU`, the `M~_zD` endpoint on a top port inside `Y u V`.  Both
+therefore have degree at least three in every configuration Option 1 passes
+through, so neither deg-2 loop can reach the segment. -/
+theorem usv_degreeIn_ne_two (M : RawIncidence)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    (hpath : M.LinePathWellFormed) {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C) {st : Opt1State M}
+    (hmono : M.Opt1MonoInvariant C st) {e : M.BondEdge}
+    (hpar : C.hbond.parentAtom e ∈ C.refinement.atomsAtThin C.zetaU)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD)
+    (hintact : M.SegmentIntact st.remaining e.1) {a : M.Atom}
+    (ha : a ∈ M.segmentAtoms e.1) : M.degreeIn st.remaining a ≠ 2 := by
+  classical
+  rcases Finset.mem_insert.mp
+    (usv_segmentAtoms_subset_pair hpath hgeom hpar hchild ha) with hEq | hEq
+  · subst hEq
+    have hzone : M.portAtom (C.hbond.portOnSide e Side.bottom) ∈
+        st.remaining ∩ C.upZone := by
+      refine Finset.mem_inter.mpr
+        ⟨hintact (tc15_parentAtom_mem_segmentAtoms C.hbond e), ?_⟩
+      rw [Opt1Setup.upZone]
+      exact Finset.mem_union_right _ hpar
+    have h3 := usv_three_le_degreeIn_parentAtom M htop hbottom (C := C)
+      hmono.noTop hzone (usv_parentAtom_kind_c hpath hgeom hpar hchild)
+      hintact
+    omega
+  · rw [Finset.mem_singleton] at hEq
+    subst hEq
+    have hzone : M.portAtom (C.hbond.portOnSide e Side.top) ∈
+        st.remaining ∩ C.downZone := by
+      refine Finset.mem_inter.mpr
+        ⟨hintact (tc15_childAtom_mem_segmentAtoms C.hbond e), ?_⟩
+      rw [Opt1Setup.downZone]
+      exact Finset.mem_union_right _ (usv_childAtom_mem_bandV hpar hchild)
+    have h3 := srv_three_le_degreeIn_childAtom M htop hbottom (C := C)
+      hmono.noBottom hzone (usv_childAtom_kind_c hpath hgeom hpar hchild)
+      hintact
+    omega
+
+/-- **The printed "we only cut components not contained in `Y`"**, page 149,
+for a bond from `M~_zU`: neither endpoint of such a bond lies in one of the
+four named sets of Option 1, the `M~_zU` endpoint because it lies in
+`Y u M~_zU` and the `M~_zD` endpoint because it lies in `Y u V`. -/
+theorem usv_segmentAtoms_not_mem_cuts {C : M.Opt1Setup}
+    (hpath : M.LinePathWellFormed) (hgeom : M.Opt1Geometry C)
+    {e : M.BondEdge}
+    (hpar : C.hbond.parentAtom e ∈ C.refinement.atomsAtThin C.zetaU)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD)
+    {a : M.Atom} (ha : a ∈ M.segmentAtoms e.1) :
+    a ∉ C.above ∧ a ∉ C.below ∧ a ∉ C.outside ∧ a ∉ C.isolated := by
+  classical
+  rcases Finset.mem_insert.mp
+    (usv_segmentAtoms_subset_pair hpath hgeom hpar hchild ha) with hEq | hEq
+  · subst hEq
+    refine opt1_upZone_not_mem_cuts C hgeom ?_
+    rw [Opt1Setup.upZone]
+    exact Finset.mem_union_right _ hpar
+  · rw [Finset.mem_singleton] at hEq
+    subst hEq
+    refine opt1_downZone_not_mem_cuts C hgeom ?_
+    rw [Opt1Setup.downZone]
+    exact Finset.mem_union_right _ (usv_childAtom_mem_bandV hpar hchild)
+
+/-- The maximal ov-segment of a bond from `M~_zU` down into `M~_zD` is intact
+when Option 1 starts: both of its atoms lie in a thin layer and so survive
+the refining of Definition 12.8. -/
+theorem usv_segmentIntact_start {C : M.Opt1Setup}
+    (hpath : M.LinePathWellFormed) (hgeom : M.Opt1Geometry C)
+    {e : M.BondEdge}
+    (hpar : C.hbond.parentAtom e ∈ C.refinement.atomsAtThin C.zetaU)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD) :
+    M.SegmentIntact (opt1Start C).remaining e.1 := by
+  classical
+  have hsurv : M.segmentAtoms e.1 ⊆ C.refinement.survivors := by
+    intro a ha
+    rcases Finset.mem_insert.mp
+      (usv_segmentAtoms_subset_pair hpath hgeom hpar hchild ha) with hEq | hEq
+    · subst hEq
+      rw [C.refinement.mem_survivors]
+      exact ((C.refinement.mem_atomsAtThin _ _).mp hpar).1
+    · rw [Finset.mem_singleton] at hEq
+      subst hEq
+      rw [C.refinement.mem_survivors]
+      exact ((C.refinement.mem_atomsAtThin _ _).mp hchild).1
+  exact hsurv
+
+/-- **The printed "each cutting in Option 1 (ii) cannot break the maximal
+ov-segment containing `e`"**, page 149, for ONE legal step and a bond running
+from `M~_zU` down into `M~_zD`. -/
+theorem usv_segmentIntact_step (M : RawIncidence)
+    (htop : M.AtomsHaveTwoTopPorts) (hbottom : M.AtomsHaveTwoBottomPorts)
+    (hpath : M.LinePathWellFormed) {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C) {st : Opt1State M}
+    (hmono : M.Opt1MonoInvariant C st) {e : M.BondEdge}
+    (hpar : C.hbond.parentAtom e ∈ C.refinement.atomsAtThin C.zetaU)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD)
+    {A : Finset M.Atom} {st' : Opt1State M} (hstep : M.Opt1Step C st A st')
+    (hintact : M.SegmentIntact st.remaining e.1) :
+    M.SegmentIntact st'.remaining e.1 := by
+  classical
+  intro a ha
+  obtain ⟨hab, hbe, hou, his⟩ :=
+    usv_segmentAtoms_not_mem_cuts hpath hgeom hpar hchild ha
+  rw [srv_remaining_eq_sdiff hstep, Finset.mem_sdiff]
+  refine ⟨hintact ha, fun hA => ?_⟩
+  rcases srv_cut_mem hstep hA with h | h | h | h | h
+  · exact hab h
+  · exact hbe h
+  · exact hou h
+  · exact his h
+  · exact usv_degreeIn_ne_two M htop hbottom hpath hgeom hmono hpar hchild
+      hintact ha h
+
+/-- **The first printed survival sentence of page 149 for the bonds running
+from `M~_zU` down into `M~_zD`, with no remainder.**
+
+Along a whole execution of Option 1 the maximal ov-segment of such a bond
+stays inside the surviving molecule.  Unlike the `Y` bonds of the `srv`
+section, this needs no extra deg-2 hypothesis: the segment is the bond itself
+and both of its endpoints have degree at least three throughout. -/
+theorem usv_segmentIntact_of_reaches (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C)
+    (hinit : M.Opt1MonoInvariant C (opt1Start C)) {e : M.BondEdge}
+    (hpar : C.hbond.parentAtom e ∈ C.refinement.atomsAtThin C.zetaU)
+    (hchild : C.hbond.childAtom e ∈ C.refinement.atomsAtThin C.zetaD)
+    {fin : Opt1State M} (hreach : M.Opt1Reaches C (opt1Start C) fin) :
+    M.SegmentIntact fin.remaining e.1 := by
+  induction hreach with
+  | refl => exact usv_segmentIntact_start hpath hgeom hpar hchild
+  | @tail b c hab hbc ih =>
+      obtain ⟨A, hA⟩ := hbc
+      exact usv_segmentIntact_step M htop hbottom hpath hgeom
+        (opt1_monoInvariant_of_reaches M hpath hacyclic hreg htop hbottom
+          hgeom hab hinit) hpar hchild hA ih
+
+/-- **The printed case split of page 149**, carried as a hypothesis for the
+bonds running from `M~_zU` down into `M~_zD`:
+
+> "Moreover, if the component `X` is not affected by the cuttings in Option 1
+> (i.e. no atom in `X` is cut, and no fixed end is created at atoms in `X`),
+> then we must have `Z1 subset Y` so `e'` is also a UD connection that is
+> still connected to `e` via `M_D` even after Option 1; if `X` is affected,
+> then the (possibly new) component of `X` containing `n` will contain at
+> least one deg 3 atom after Option 1 (cf. Remark 10.6)."
+
+This is `srvDownComponentDichotomy` with the `Y` endpoint replaced by an
+`M~_zU` endpoint, and it is carried for the same reasons: both branches are
+about the EXIT bond `e'`, which gap 3 of the header explains is not tracked
+here, and the second branch is Remark 10.6, which is not formalized. -/
+def usvUpCrossingDichotomy (M : RawIncidence) (C : M.Opt1Setup)
+    (state : Finset M.Atom) : Prop :=
+  ∀ e : M.BondEdge,
+    C.hbond.parentAtom e ∈ C.refinement.atomsAtThin C.zetaU →
+    ∀ h : C.hbond.childAtom e ∈ C.downPart state,
+      (∃ b ∈ M.componentOfAtomIn (C.downPart state)
+          ⟨C.hbond.childAtom e, h⟩, M.degreeIn state b = 3) ∨
+        2 ≤ (M.udIntactBondsBetween C.hbond state
+          (M.componentOfAtomIn (C.downPart state)
+            ⟨C.hbond.childAtom e, h⟩) C.upTarget).card
+
+/-- **The second printed survival sentence of page 149** for a bond running
+from `M~_zU` down into `M~_zD`: under the printed case split its `M~_zD`
+endpoint is not swept into `M_U` with a full one-bond component, because the
+affected branch gives an atom of degree three, which is not four, and the
+unaffected branch gives two surviving bonds to `M~_zU u Y`, which is not
+one. -/
+theorem usv_upCrossingStays_of_dichotomy (M : RawIncidence)
+    {C : M.Opt1Setup} {state : Finset M.Atom}
+    (hdich : usvUpCrossingDichotomy M C state) (e : M.BondEdge)
+    (hpar : C.hbond.parentAtom e ∈ C.refinement.atomsAtThin C.zetaU) :
+    C.hbond.childAtom e ∉ M.udFullOneBondPart C.hbond
+      (state ∩ C.refinement.atomsAtThin C.zetaD)
+      (C.refinement.atomsAtThin C.zetaU ∪ C.Ycomp) state := by
+  classical
+  intro hmem
+  obtain ⟨hD, hfull, hcard⟩ :=
+    (M.opt1_mem_udFullOneBondPart C.hbond (C.downPart state) C.upTarget state
+      (C.hbond.childAtom e)).mp hmem
+  rcases hdich e hpar hD with ⟨b, hb, hb3⟩ | h2
+  · have h4 := hfull b hb
+    omega
+  · omega
+
+/-- **`vacUpCrossingSurvives` for a real execution of Option 1.**
+
+The first printed survival sentence is proved outright from the execution;
+the second is the printed case split `usvUpCrossingDichotomy`, carried as a
+hypothesis exactly as `srvDownComponentDichotomy` is for the `Y` bonds.  This
+is the half of `vac_attachedSurvives_of_parts` that the previous version of
+this file carried as an assumption in full. -/
+theorem usv_upCrossingSurvives_of_reaches (M : RawIncidence)
+    (hpath : M.LinePathWellFormed) (hacyclic : M.ParentAcyclic)
+    (hreg : M.IsRegular) (htop : M.AtomsHaveTwoTopPorts)
+    (hbottom : M.AtomsHaveTwoBottomPorts) {C : M.Opt1Setup}
+    (hgeom : M.Opt1Geometry C)
+    (hinit : M.Opt1MonoInvariant C (opt1Start C)) {fin : Opt1State M}
+    (hreach : M.Opt1Reaches C (opt1Start C) fin)
+    (hdich : usvUpCrossingDichotomy M C fin.remaining) :
+    vacUpCrossingSurvives M C.hbond C.refinement C.zetaD C.zetaU C.Ycomp
+      fin.remaining := by
+  intro e hpar hchild
+  exact ⟨usv_segmentIntact_of_reaches M hpath hacyclic hreg htop hbottom
+      hgeom hinit hpar hchild hreach,
+    usv_upCrossingStays_of_dichotomy M hdich e hpar⟩
+
+/-! ## What the survival hypotheses of this file amount to -/
+
+/-- **The first disclosure of gap 2: the survival hypothesis IS the
+conclusion.**
+
+Under the four hypotheses that `tc15_udConnectionBound_of_entryExitPath`
+carries beside it - `hup`, `hdown`, `hYsub` and `zD < zU` - the predicate
+`vacAttachedSurvives` is equivalent to "every bond attached to `p` running
+from `M~_zU u Y` down into `M~_zD` is a UD connection of `U`", while the
+conclusion of `tc15_exists_connection_of_entryExitPath` is that SOME such
+bond is.  The printed sentence "we know that `e` remains a UD connection
+after Option 1" of page 149 is therefore not a side condition of the
+formalization: it is the thing to be proved, assumed universally.
+
+This theorem is used nowhere.  It is here so that the reader does not have to
+work the equivalence out. -/
+theorem usv_attachedSurvives_iff_isConnection
+    {hbond : M.BondOrientationWellFormed} {data : LayerData M}
+    {Rf : data.Refinement} {zetaD zetaU : ThinLayer data.bounds}
+    {Y state : Finset M.Atom} {U : M.UDMolecule hbond}
+    (hup : U.up = M.udUpSet hbond Rf zetaD zetaU Y state)
+    (hdown : U.down = M.udDownSet hbond Rf zetaD zetaU Y state)
+    (hYsub : Y ⊆ Rf.atomsThinIoo zetaD zetaU) (hlt : zetaD.Lt zetaU)
+    (p : M.Line) :
+    vacAttachedSurvives M hbond Rf zetaD zetaU Y state p ↔
+      ∀ e : M.BondEdge, tc15AttachedTo M hbond Y e p →
+        hbond.parentAtom e ∈ Rf.atomsAtThin zetaU ∪ Y →
+          hbond.childAtom e ∈ Rf.atomsAtThin zetaD → U.IsConnection e := by
+  have hcarrier : U.carrier = state := by
+    rw [UDMolecule.carrier, hup, hdown,
+      M.ud_udUpSet_union_udDownSet hbond Rf zetaD zetaU Y state]
+  constructor
+  · intro h e hatt hmU hchild
+    obtain ⟨hintact, hstay⟩ := h e hatt hmU hchild
+    exact vac_isConnection_of_upEnd hup hdown hYsub hlt hchild hmU hintact
+      hstay
+  · intro h e hatt hmU hchild
+    obtain ⟨hseg, -⟩ := h e hatt hmU hchild
+    rw [hcarrier] at hseg
+    refine ⟨hseg, ?_⟩
+    have hdn : hbond.childAtom e ∈ U.down :=
+      (UDMolecule.ud_isConnection_orientation (h e hatt hmU hchild)).2
+    rw [hdown, udDownSet, Finset.mem_sdiff] at hdn
+    intro hmem
+    exact hdn.2 (by rw [udUpSet]; exact Finset.mem_union_right _ hmem)
+
+/-- **The second disclosure of gap 2: the two "stays" halves empty the second
+clause of the printed `M_U`.**
+
+`tc15DownComponentStays` and `vacUpCrossingSurvives`, quantified over all
+bonds of their shapes as `vac_attachedSurvives_of_parts` and the `srv` and
+`usv` sections use them, together force
+
+> "all the components in `M~_{zD}` that are full (after Option 1) and have
+> exactly one bond connecting to `M~_{zU} u Y`"
+
+of the printed definition of `M_U`, page 147, to be empty, so that `M_U` is
+`M_UD n (M~_zU u Y)` on the nose.  The mechanism is that the one bond of such
+a component has its `M~_zU u Y` endpoint on the parent side, by `hparent`
+together with `zD < zU` and `hYsub`, so one of the two hypotheses applies to
+it and excludes its `M~_zD` endpoint, and the set is closed under the
+components of `M~_zD`.
+
+The print does not state that restriction, nothing printed implies it, and
+page 148 argues "it must either have 2 bonds connecting to `M_U`, or contain
+a deg 3 atom (otherwise it would have been included in `M_U` by the
+definition of `M_U`)", which presupposes that such components can occur.
+
+This theorem is used nowhere.  It is here so that the restriction that the
+discharge route of this file imposes is on the record. -/
+theorem usv_fullOneBondPart_empty_of_parts
+    {hbond : M.BondOrientationWellFormed} {data : LayerData M}
+    {Rf : data.Refinement} {zetaD zetaU : ThinLayer data.bounds}
+    {Y state : Finset M.Atom}
+    (hparent : ∀ d u : M.Atom, M.Parent d u →
+      (Rf.thinLayer u).Le (Rf.thinLayer d))
+    (hlt : zetaD.Lt zetaU) (hYsub : Y ⊆ Rf.atomsThinIoo zetaD zetaU)
+    (hstay : tc15DownComponentStays M hbond Rf zetaD zetaU Y state)
+    (hsurv : vacUpCrossingSurvives M hbond Rf zetaD zetaU Y state) :
+    M.udFullOneBondPart hbond (state ∩ Rf.atomsAtThin zetaD)
+      (Rf.atomsAtThin zetaU ∪ Y) state = ∅ := by
+  classical
+  rw [Finset.eq_empty_iff_forall_notMem]
+  intro a hmem
+  obtain ⟨ha, -, hcard⟩ :=
+    (M.opt1_mem_udFullOneBondPart hbond (state ∩ Rf.atomsAtThin zetaD)
+      (Rf.atomsAtThin zetaU ∪ Y) state a).mp hmem
+  obtain ⟨f, hfeq⟩ := Finset.card_eq_one.mp hcard
+  have hf : f ∈ M.udIntactBondsBetween hbond state
+      (M.componentOfAtomIn (state ∩ Rf.atomsAtThin zetaD) ⟨a, ha⟩)
+      (Rf.atomsAtThin zetaU ∪ Y) := by
+    rw [hfeq]
+    exact Finset.mem_singleton_self f
+  rw [M.ud_mem_udIntactBondsBetween] at hf
+  have hcompD : M.componentOfAtomIn (state ∩ Rf.atomsAtThin zetaD) ⟨a, ha⟩ ⊆
+      state ∩ Rf.atomsAtThin zetaD := fun x hx =>
+    ((M.mem_componentOfAtomIn _ ⟨a, ha⟩ x).mp hx).1
+  rcases hf.1 with ⟨hp, hc⟩ | ⟨hp, hc⟩
+  · have hpD := Finset.mem_inter.mp (hcompD hp)
+    have hle := hparent _ _ ⟨f.1, hbond.parentVia_endpoints f⟩
+    rw [((Rf.mem_atomsAtThin _ _).mp hpD.2).2] at hle
+    rcases Finset.mem_union.mp hc with hcU | hcY
+    · rw [((Rf.mem_atomsAtThin _ _).mp hcU).2] at hle
+      exact ThinLayer.lt_irrefl _ (ThinLayer.lt_of_lt_of_le hlt hle)
+    · have hIoo := (Rf.mem_atomsThinIoo _ _ _).mp (hYsub hcY)
+      exact ThinLayer.lt_irrefl _ (ThinLayer.lt_of_lt_of_le hIoo.2.1 hle)
+  · have hcD := Finset.mem_inter.mp (hcompD hc)
+    have hnot : hbond.childAtom f ∉ M.udFullOneBondPart hbond
+        (state ∩ Rf.atomsAtThin zetaD) (Rf.atomsAtThin zetaU ∪ Y) state := by
+      rcases Finset.mem_union.mp hp with hpU | hpY
+      · exact (hsurv f hpU hcD.2).2
+      · exact hstay f hpY hcD.2
+    exact hnot (M.opt1_mem_fullOneBondPart_of_sameComponent hbond ha
+      (hcompD hc) hmem ((M.mem_componentOfAtomIn _ ⟨a, ha⟩ _).mp hc).2)
 
 end RawIncidence
 

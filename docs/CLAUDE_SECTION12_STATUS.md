@@ -570,6 +570,58 @@ New findings acted on:
     `r(M_l') subset p(M_{l'+1})` is Proposition 10.4(6), not 10.4(5)-(6).
     All four corrected.
 
+## Review pass 6
+
+Run BEFORE the commit this time, over the two repairs of round 7, with the
+reviewers allowed to compile probes. Verdicts: `Prop1213Bounds.lean` sound with
+notes, the repair genuine; `Prop1215ThreeC.lean` defective, but explicitly NOT
+on the repair under test -- the vacuity was confirmed gone and the new branch
+shown satisfiable in a compiled model.
+
+This pass justified the rule it enforces. The previous batch was committed
+without review and two of its repairs turned out to introduce fresh problems;
+here the problems were caught before the commit.
+
+30. `Prop1213Bounds.lean`: the three trimmed-interval fields
+    `remark105ClosedBelowOne`, `remark105HalfOpenBelowOne` and
+    `remark105MiddleOne` are gone, and the removal is genuine -- they occur
+    nowhere in the repository. They were not derived from the untrimmed
+    single-instance fields, which is impossible: for `B` a subset of `A` the
+    components of `B` refine those of `A`, so an instance for `A` says nothing
+    about `B`. They were removed by reading `remark105Closed` and
+    `remark105HalfOpen` at the generality Remark 10.5 is printed at, over the
+    FAMILY of intervals, and then proving the set identities
+    `M~_[zD:zU] \ survivingLayer l1 = M~_[zD:(l1-1,Gamma+1)]` and its two
+    companions -- the last of which makes the trimmed open and half-open
+    intervals literally the same set. Ten `remark105` fields became seven.
+31. `Prop1215ThreeC.lean`: `vacAttachedSurvives` is, under the file's own
+    accompanying hypotheses, EQUIVALENT to "every attached crossing bond of `p`
+    is a UD connection", so the line-crossing branch read
+    `(forall e, P e -> IsConnection e) -> (exists e, P e) ->
+    (exists e, IsConnection e and ...)`. The entry point for the `zD = z0`
+    regime no longer takes it at all; it takes a per-line, per-bond predicate
+    instead. Where the universal form survives, the disclosure is PROVED rather
+    than asserted: `usv_attachedSurvives_iff_isConnection` is the reviewer's
+    probe, in the file.
+32. `Prop1215ThreeC.lean`: the only available discharge route derives
+    `udFullOneBondPart = emptyset`, which erases the second half of printed page
+    147's definition of `M_U` ("and all the components in `M~_zD` that are full
+    and have exactly one bond connecting to `M~_zU u Y`") and the page 148
+    sentence that presupposes such components occur. Not fixable by dropping
+    the route, since it is the only one; stated plainly, with both printed
+    sentences quoted, and proved in the file as
+    `usv_fullOneBondPart_empty_of_parts`.
+33. `Prop1215ThreeC.lean`: the reviewer supplied a route to the new gap
+    `vacUpCrossingSurvives`, and it gave more than expected. A serial passage
+    out of a bond straddling `M~_zU` and `M~_zD` must sit at one of its
+    endpoints; at the upper end `Opt1Geometry.topSegment` confines the segment
+    to `Y u M~_zU`, which the lower endpoint misses, and at the lower end
+    `bottomSegment` confines it to `Y u V`, which the upper endpoint misses.
+    So `segmentAtoms e` is contained in the two endpoints, both are C-atoms,
+    and the degree-two cases close outright -- with NO residual, unlike the `Y`
+    case. The first printed survival sentence is now proved over the whole
+    execution.
+
 ## Verification recipe
 
 ```

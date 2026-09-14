@@ -75,6 +75,17 @@ proves them.
 > we see that the number of components of `M~_(zD:zU)` that are not contained
 > in `Y` is at most `2 (C5*)^{-1} . rho'''`, as desired."
 
+## Definition 10.3, printed page 96, verbatim
+
+> "**Definition 10.3.**  Let `M_l'` be the layers of `M`.  Define the layer
+> intervals
+>       `M_[l1:l2] := U_{l1 <= l' <= l2} M_l'`,
+>       `M_(l1:l2) := U_{l1 < l' < l2} M_l'`,
+>       `M_<l1 = U_{l' < l1} M_l'`, etc.
+> After defining the refined layers `M~_z` (Definition 12.8) below. we will
+> use the same notations `M~_[z1:z2]` etc. for the intervals of refined
+> layers."
+
 ## Remark 10.5, printed page 98, verbatim
 
 > "**Remark 10.5.**  Let `A` be a layer interval `M_[l1:l2]` (Definition
@@ -111,8 +122,13 @@ inputs, collected as the fields of `b1213Hypotheses`, are:
   `tr129Prop104SevenComponents`;
 * `prop129Three` and `prop129Four`, the component counts of Proposition
   12.9(3) and (4);
-* the ten `remark105...` fields, Remark 10.5(i) for the ten atom sets the
-  printed argument applies it to, through the predicate `b1213Remark105`;
+* the seven `remark105...` fields, Remark 10.5(i) through the predicate
+  `b1213Remark105`: for the five single atom sets `M_l1`, the refined `M`,
+  `M~_>zU`, `M~_>zD` and `M~_(zD:zU)`, and for the two FAMILIES of thin layer
+  intervals `M~_[zD:x]` and `M~_(zD:x]`, at the generality Remark 10.5 is
+  printed at.  The three fields this record used to carry for the trimmed
+  intervals are gone, proved in `trmRemark105ClosedBelowOne`,
+  `trmRemark105HalfOpenBelowOne` and `trmRemark105MiddleOne` below;
 * `ascent`, the remaining printed inputs of the (PL) ascent, bundled as
   `pabAscentInputs`: Proposition 10.4(7) second sentence, Proposition
   12.9(1), the printed "`M~_(l',0)` is not affected by layer refining" behind
@@ -129,8 +145,9 @@ Proved here: the decomposition of the thin layer intervals, the location of
 positivity of `rho`, `rho'`, `rho''` and `rho'''`, the whole scale chain
 relating them, the existence and the exception count of `eta`, all the
 exception counting, the printed sentence of clause (2)
-(`b1213Isolated_le_closedBelow`), all the real arithmetic, and the six
-instances of the (PL) ascent.
+(`b1213Isolated_le_closedBelow`), all the real arithmetic, the six instances
+of the (PL) ascent, and Remark 10.5(i) for the three trimmed intervals the
+ascent runs on.
 
 Every exception count is the cardinality of an explicit finite set: a set of
 particle lines, or a `Nat.card` of an explicit subcollection of the component
@@ -196,12 +213,18 @@ ascent outright.
 
 ## The gap
 
-Remark 10.5(i) is assumed, here as the ten `remark105...` fields and
-downstream as `ascContext.remark105`: its printed justification is that a
-particle line cannot leave and re-enter a layer interval, which this
-development does not formalize.  Proposition 10.4(7), Proposition 12.9(1),
-Proposition 12.9(3) and Proposition 12.9(4) are likewise named hypotheses, as
-allowed.  Nothing else of the printed proof is assumed.
+Remark 10.5(i) is assumed, here as the seven `remark105...` fields and
+downstream as `ascContext.remark105`: its printed justification is the
+sentence before it in Remark 10.5, that a particle line cannot leave and
+re-enter a layer interval, which this development does not formalize.  That
+sentence is the only reason the remark is not inherited by subsets, and it is
+why the trimmed intervals of the (PL) ascent are handled by showing they are
+again thin layer intervals (`trmClosedBelow_sdiff_survivingLayer`,
+`trmHalfOpenBelow_sdiff_survivingLayer`, `trmMiddle_sdiff_survivingLayer`)
+rather than by restricting the remark from the untrimmed set.  Proposition
+10.4(7), Proposition 12.9(1), Proposition 12.9(3) and Proposition 12.9(4) are
+likewise named hypotheses, as allowed.  Nothing else of the printed proof is
+assumed.
 -/
 
 set_option autoImplicit false
@@ -3036,6 +3059,232 @@ theorem pabPLMiddleWithoutY (M : RawIncidence) {data : LayerData M}
 
 end Ascent
 
+/-! ## Remark 10.5(i) for the trimmed thin layer intervals
+
+The three (PL) ascents of Proposition 12.13(1) and (3) run on the interval
+with the surviving atoms of the refined layer `l1` trimmed off, since that is
+where the ascent lives.  Remark 10.5(i) for a set is not inherited by a
+subset, so the trimmed sets need it in their own right; they have it without
+any new assumption, because a trimmed thin layer interval is again a thin
+layer interval.
+
+`M~_[zD:zU]` and `M~_(zD:zU]` reach into the layer `l1` exactly up to the
+thin layer `zU`, and `M~_(zD:zU)` exactly up to the thin layer below it.
+Removing the surviving atoms of `l1` therefore leaves, in all three cases,
+the atoms whose thin layer runs from `zD` up to the top of the layer
+`l1 - 1`, which is the thin layer `(l1-1, Gamma+1)` because Definition 12.8
+uses no larger index.  So the trimmed closed interval is
+`M~_[zD:(l1-1,Gamma+1)]` and the two other trimmed intervals are both
+`M~_(zD:(l1-1,Gamma+1)]`, and Remark 10.5, printed for every layer interval,
+applies to them as it stands. -/
+
+section Trimmed
+
+/-- Remark 10.5(i) reads only the atom set, so it transfers along an equality
+of atom sets. -/
+theorem trmRemark105_of_eq (M : RawIncidence) {A B : Finset M.Atom}
+    (hEq : A = B) (huniq : M.b1213Remark105 A) : M.b1213Remark105 B := by
+  rw [← hEq]
+  exact huniq
+
+/-- **The trimmed closed interval is again a closed thin layer interval:**
+`M~_[zD:zU]` with the surviving atoms of the refined layer `l1` removed is
+`M~_[zD:(l1-1,Gamma+1)]`.
+
+The upper endpoint `zU` lies in the layer `l1`, so an undeleted atom of
+`M~_[zD:zU]` outside the layer `l1` is one of layer at most `l1 - 1`; and
+every such atom has thin layer at most `(l1-1, Gamma+1)`, by Definition
+12.8's bound on the refined index. -/
+theorem trmClosedBelow_sdiff_survivingLayer (M : RawIncidence)
+    {data : LayerData M} {hbond : M.BondOrientationWellFormed}
+    {Rf : data.Refinement} {gamma : ℕ} (hwf : Rf.WellFormed hbond gamma)
+    (zetaD : Option (ThinLayer data.bounds))
+    (zetaU : ThinLayer data.bounds)
+    (layerBelow layerOne : AtomLayer data.bounds)
+    (hsucc : layerBelow.1 + 1 = layerOne.1)
+    (hzU : zetaU.layer.1 = layerOne.1) :
+    layerSelectionClosedBelow Rf zetaD zetaU \ Rf.survivingLayer layerOne =
+      layerSelectionClosedBelow Rf zetaD
+        (ThinLayer.mk layerBelow (gamma + 1)) := by
+  ext a
+  rw [Finset.mem_sdiff, b1213mem_closedBelow, b1213mem_closedBelow,
+    Rf.mem_survivingLayer]
+  have hv : (Rf.thinLayer a).layer.1 = (data.atomLayer a).1 := rfl
+  have hidx : (Rf.thinLayer a).index ≤ gamma + 1 := hwf.index_le a
+  have hb : (ThinLayer.mk layerBelow (gamma + 1) :
+      ThinLayer data.bounds).layer.1 = layerBelow.1 := rfl
+  have hbi : (ThinLayer.mk layerBelow (gamma + 1) :
+      ThinLayer data.bounds).index = gamma + 1 := rfl
+  constructor
+  · rintro ⟨⟨hdel, hlow, hup⟩, hne⟩
+    refine ⟨hdel, hlow, ?_⟩
+    have hlayer : (data.atomLayer a).1 ≠ layerOne.1 := fun hEq =>
+      hne ⟨hdel, Subtype.ext hEq⟩
+    rw [pabLe_iff] at hup ⊢
+    omega
+  · rintro ⟨hdel, hlow, hup⟩
+    rw [pabLe_iff] at hup
+    refine ⟨⟨hdel, hlow, ?_⟩, ?_⟩
+    · rw [pabLe_iff]
+      omega
+    · rintro ⟨-, hEq⟩
+      have hval : (data.atomLayer a).1 = layerOne.1 := by rw [hEq]
+      omega
+
+/-- **The trimmed half-open interval is again a half-open thin layer
+interval:** `M~_(zD:zU]` with the surviving atoms of the refined layer `l1`
+removed is `M~_(zD:(l1-1,Gamma+1)]`.  The lower endpoint is untouched. -/
+theorem trmHalfOpenBelow_sdiff_survivingLayer (M : RawIncidence)
+    {data : LayerData M} {hbond : M.BondOrientationWellFormed}
+    {Rf : data.Refinement} {gamma : ℕ} (hwf : Rf.WellFormed hbond gamma)
+    (zetaD : Option (ThinLayer data.bounds))
+    (zetaU : ThinLayer data.bounds)
+    (layerBelow layerOne : AtomLayer data.bounds)
+    (hsucc : layerBelow.1 + 1 = layerOne.1)
+    (hzU : zetaU.layer.1 = layerOne.1) :
+    layerSelectionHalfOpenBelow Rf zetaD zetaU \ Rf.survivingLayer layerOne =
+      layerSelectionHalfOpenBelow Rf zetaD
+        (ThinLayer.mk layerBelow (gamma + 1)) := by
+  ext a
+  rw [Finset.mem_sdiff, b1213mem_halfOpenBelow, b1213mem_halfOpenBelow,
+    Rf.mem_survivingLayer]
+  have hv : (Rf.thinLayer a).layer.1 = (data.atomLayer a).1 := rfl
+  have hidx : (Rf.thinLayer a).index ≤ gamma + 1 := hwf.index_le a
+  have hb : (ThinLayer.mk layerBelow (gamma + 1) :
+      ThinLayer data.bounds).layer.1 = layerBelow.1 := rfl
+  have hbi : (ThinLayer.mk layerBelow (gamma + 1) :
+      ThinLayer data.bounds).index = gamma + 1 := rfl
+  constructor
+  · rintro ⟨⟨hdel, hlow, hup⟩, hne⟩
+    refine ⟨hdel, hlow, ?_⟩
+    have hlayer : (data.atomLayer a).1 ≠ layerOne.1 := fun hEq =>
+      hne ⟨hdel, Subtype.ext hEq⟩
+    rw [pabLe_iff] at hup ⊢
+    omega
+  · rintro ⟨hdel, hlow, hup⟩
+    rw [pabLe_iff] at hup
+    refine ⟨⟨hdel, hlow, ?_⟩, ?_⟩
+    · rw [pabLe_iff]
+      omega
+    · rintro ⟨-, hEq⟩
+      have hval : (data.atomLayer a).1 = layerOne.1 := by rw [hEq]
+      omega
+
+/-- **The trimmed open interval is a half-open thin layer interval:**
+`M~_(zD:zU)` with the surviving atoms of the refined layer `l1` removed is
+`M~_(zD:(l1-1,Gamma+1)]`, the same set as the trimmed `M~_(zD:zU]`.
+
+The open interval stops one thin layer below `zU`, but both `zU` and the thin
+layer below it lie in the layer `l1`, so the trimming removes the difference
+between the two intervals. -/
+theorem trmMiddle_sdiff_survivingLayer (M : RawIncidence)
+    {data : LayerData M} {hbond : M.BondOrientationWellFormed}
+    {Rf : data.Refinement} {gamma : ℕ} (hwf : Rf.WellFormed hbond gamma)
+    (zetaD : Option (ThinLayer data.bounds))
+    (zetaU : ThinLayer data.bounds)
+    (layerBelow layerOne : AtomLayer data.bounds)
+    (hsucc : layerBelow.1 + 1 = layerOne.1)
+    (hzU : zetaU.layer.1 = layerOne.1) :
+    layerSelectionMiddle Rf zetaD zetaU \ Rf.survivingLayer layerOne =
+      layerSelectionHalfOpenBelow Rf zetaD
+        (ThinLayer.mk layerBelow (gamma + 1)) := by
+  ext a
+  rw [Finset.mem_sdiff, b1213mem_middle, b1213mem_halfOpenBelow,
+    Rf.mem_survivingLayer]
+  have hv : (Rf.thinLayer a).layer.1 = (data.atomLayer a).1 := rfl
+  have hidx : (Rf.thinLayer a).index ≤ gamma + 1 := hwf.index_le a
+  have hb : (ThinLayer.mk layerBelow (gamma + 1) :
+      ThinLayer data.bounds).layer.1 = layerBelow.1 := rfl
+  have hbi : (ThinLayer.mk layerBelow (gamma + 1) :
+      ThinLayer data.bounds).index = gamma + 1 := rfl
+  constructor
+  · rintro ⟨⟨hdel, hlow, hup⟩, hne⟩
+    refine ⟨hdel, hlow, ?_⟩
+    have hlayer : (data.atomLayer a).1 ≠ layerOne.1 := fun hEq =>
+      hne ⟨hdel, Subtype.ext hEq⟩
+    rw [pabLt_iff] at hup
+    rw [pabLe_iff]
+    omega
+  · rintro ⟨hdel, hlow, hup⟩
+    rw [pabLe_iff] at hup
+    refine ⟨⟨hdel, hlow, ?_⟩, ?_⟩
+    · rw [pabLt_iff]
+      omega
+    · rintro ⟨-, hEq⟩
+      have hval : (data.atomLayer a).1 = layerOne.1 := by rw [hEq]
+      omega
+
+/-- **Remark 10.5(i) for the trimmed `M~_[zD:zU]`**, printed page 98: "any
+particle line `p` can intersect at most one component of `A`".
+
+No longer a hypothesis of `b1213Hypotheses`: the trimmed set is the closed
+thin layer interval `M~_[zD:(l1-1,Gamma+1)]`, so this is the assumed Remark
+10.5(i) for the closed intervals `M~_[zD:x]` read at one more endpoint. -/
+theorem trmRemark105ClosedBelowOne (M : RawIncidence) {data : LayerData M}
+    {hbond : M.BondOrientationWellFormed} {Rf : data.Refinement} {gamma : ℕ}
+    (hwf : Rf.WellFormed hbond gamma)
+    (zetaD : Option (ThinLayer data.bounds))
+    (zetaU : ThinLayer data.bounds)
+    (layerBelow layerOne : AtomLayer data.bounds)
+    (hsucc : layerBelow.1 + 1 = layerOne.1)
+    (hzU : zetaU.layer.1 = layerOne.1)
+    (huniq : ∀ xi : ThinLayer data.bounds,
+      M.b1213Remark105 (layerSelectionClosedBelow Rf zetaD xi)) :
+    M.b1213Remark105
+      (layerSelectionClosedBelow Rf zetaD zetaU \
+        Rf.survivingLayer layerOne) :=
+  M.trmRemark105_of_eq
+    (M.trmClosedBelow_sdiff_survivingLayer hwf zetaD zetaU layerBelow
+      layerOne hsucc hzU).symm
+    (huniq (ThinLayer.mk layerBelow (gamma + 1)))
+
+/-- **Remark 10.5(i) for the trimmed `M~_(zD:zU]`**, printed page 98.
+
+No longer a hypothesis of `b1213Hypotheses`: the trimmed set is the half-open
+thin layer interval `M~_(zD:(l1-1,Gamma+1)]`. -/
+theorem trmRemark105HalfOpenBelowOne (M : RawIncidence) {data : LayerData M}
+    {hbond : M.BondOrientationWellFormed} {Rf : data.Refinement} {gamma : ℕ}
+    (hwf : Rf.WellFormed hbond gamma)
+    (zetaD : Option (ThinLayer data.bounds))
+    (zetaU : ThinLayer data.bounds)
+    (layerBelow layerOne : AtomLayer data.bounds)
+    (hsucc : layerBelow.1 + 1 = layerOne.1)
+    (hzU : zetaU.layer.1 = layerOne.1)
+    (huniq : ∀ xi : ThinLayer data.bounds,
+      M.b1213Remark105 (layerSelectionHalfOpenBelow Rf zetaD xi)) :
+    M.b1213Remark105
+      (layerSelectionHalfOpenBelow Rf zetaD zetaU \
+        Rf.survivingLayer layerOne) :=
+  M.trmRemark105_of_eq
+    (M.trmHalfOpenBelow_sdiff_survivingLayer hwf zetaD zetaU layerBelow
+      layerOne hsucc hzU).symm
+    (huniq (ThinLayer.mk layerBelow (gamma + 1)))
+
+/-- **Remark 10.5(i) for the trimmed `M~_(zD:zU)`**, printed page 98.
+
+No longer a hypothesis of `b1213Hypotheses`: the trimmed set is again the
+half-open thin layer interval `M~_(zD:(l1-1,Gamma+1)]`, so the same assumed
+family covers it. -/
+theorem trmRemark105MiddleOne (M : RawIncidence) {data : LayerData M}
+    {hbond : M.BondOrientationWellFormed} {Rf : data.Refinement} {gamma : ℕ}
+    (hwf : Rf.WellFormed hbond gamma)
+    (zetaD : Option (ThinLayer data.bounds))
+    (zetaU : ThinLayer data.bounds)
+    (layerBelow layerOne : AtomLayer data.bounds)
+    (hsucc : layerBelow.1 + 1 = layerOne.1)
+    (hzU : zetaU.layer.1 = layerOne.1)
+    (huniq : ∀ xi : ThinLayer data.bounds,
+      M.b1213Remark105 (layerSelectionHalfOpenBelow Rf zetaD xi)) :
+    M.b1213Remark105
+      (layerSelectionMiddle Rf zetaD zetaU \ Rf.survivingLayer layerOne) :=
+  M.trmRemark105_of_eq
+    (M.trmMiddle_sdiff_survivingLayer hwf zetaD zetaU layerBelow layerOne
+      hsucc hzU).symm
+    (huniq (ThinLayer.mk layerBelow (gamma + 1)))
+
+end Trimmed
+
+
 /-! ## Proposition 12.13(1)-(3) -/
 
 section Record
@@ -3080,33 +3329,27 @@ structure b1213Hypotheses (sel : Definition1212 data hbond Rf gamma K) :
   remark105AboveU : M.b1213Remark105 (Rf.atomsThinIoi sel.upper.zetaU)
   /-- Remark 10.5(i) for `M~_>zD`. -/
   remark105AboveD : M.b1213Remark105 (layerSelectionAboveZetaD Rf sel.zetaD)
-  /-- Remark 10.5(i) for `M~_[zD:zU]`. -/
-  remark105Closed : M.b1213Remark105
-    (layerSelectionClosedBelow Rf sel.zetaD sel.upper.zetaU)
-  /-- Remark 10.5(i) for `M~_(zD:zU]`. -/
-  remark105HalfOpen : M.b1213Remark105
-    (layerSelectionHalfOpenBelow Rf sel.zetaD sel.upper.zetaU)
+  /-- Remark 10.5(i) for the closed thin layer intervals `M~_[zD:x]`, at the
+  generality it is printed at: the printed remark is a statement about every
+  layer interval, and the proof of Proposition 12.13 uses two members of this
+  family.  One is `x = zU`.  The other is `x = (l1-1,Gamma+1)`: the (PL)
+  ascent runs on `M~_[zD:zU]` with the surviving atoms of the layer `l1`
+  trimmed off, which is that interval by
+  `trmClosedBelow_sdiff_survivingLayer`.  The second instance cannot be
+  derived from the first, because Remark 10.5(i) for a set says nothing about
+  its subsets. -/
+  remark105Closed : ∀ xi : ThinLayer data.bounds,
+    M.b1213Remark105 (layerSelectionClosedBelow Rf sel.zetaD xi)
+  /-- Remark 10.5(i) for the half-open thin layer intervals `M~_(zD:x]`, at
+  the generality it is printed at, for the same reason as `remark105Closed`.
+  The trimmed `M~_(zD:zU]` and the trimmed `M~_(zD:zU)` are both the member
+  `x = (l1-1,Gamma+1)`, by `trmHalfOpenBelow_sdiff_survivingLayer` and
+  `trmMiddle_sdiff_survivingLayer`. -/
+  remark105HalfOpen : ∀ xi : ThinLayer data.bounds,
+    M.b1213Remark105 (layerSelectionHalfOpenBelow Rf sel.zetaD xi)
   /-- Remark 10.5(i) for `M~_(zD:zU)`. -/
   remark105Middle : M.b1213Remark105
     (layerSelectionMiddle Rf sel.zetaD sel.upper.zetaU)
-  /-- Remark 10.5(i) for the thin layer interval `M~_[zD:(l1-1,Gamma+1)]`,
-  which is `M~_[zD:zU]` with the surviving atoms of the layer `l1`
-  removed. -/
-  remark105ClosedBelowOne : M.b1213Remark105
-    (layerSelectionClosedBelow Rf sel.zetaD sel.upper.zetaU \
-      Rf.survivingLayer sel.upper.layerOne)
-  /-- Remark 10.5(i) for the thin layer interval `M~_(zD:(l1-1,Gamma+1)]`,
-  which is `M~_(zD:zU]` with the surviving atoms of the layer `l1`
-  removed. -/
-  remark105HalfOpenBelowOne : M.b1213Remark105
-    (layerSelectionHalfOpenBelow Rf sel.zetaD sel.upper.zetaU \
-      Rf.survivingLayer sel.upper.layerOne)
-  /-- Remark 10.5(i) for the thin layer interval `M~_(zD:(l1-1,Gamma+1)]`,
-  which is `M~_(zD:zU)` with the surviving atoms of the layer `l1`
-  removed. -/
-  remark105MiddleOne : M.b1213Remark105
-    (layerSelectionMiddle Rf sel.zetaD sel.upper.zetaU \
-      Rf.survivingLayer sel.upper.layerOne)
   /-- The remaining printed inputs of the (PL) ascent: Proposition 10.4(7)
   second sentence, the closure property behind Proposition 12.9(6),
   Proposition 12.9(1), and the port well-formedness of the molecule.  These
@@ -3135,17 +3378,26 @@ theorem b1213Proposition1213Bounds
     have h1 : z.layer.1 < sel.upper.layerOne.1 ∨
         (z.layer.1 = sel.upper.layerOne.1 ∧ z.index < 0) := hzD z hz
     omega
+  have huniqClosedOne := M.trmRemark105ClosedBelowOne hyp.wellFormed
+    sel.zetaD sel.upper.zetaU sel.upper.layerBelow sel.upper.layerOne hsucc
+    hzUval hyp.remark105Closed
+  have huniqHalfOpenOne := M.trmRemark105HalfOpenBelowOne hyp.wellFormed
+    sel.zetaD sel.upper.zetaU sel.upper.layerBelow sel.upper.layerOne hsucc
+    hzUval hyp.remark105HalfOpen
+  have huniqMiddleOne := M.trmRemark105MiddleOne hyp.wellFormed sel.zetaD
+    sel.upper.zetaU sel.upper.layerBelow sel.upper.layerOne hsucc hzUval
+    hyp.remark105HalfOpen
   have hplClosed := pabPLClosed M hbond Rf gamma hyp.ascent hyp.wellFormed
     hyp.prop104Seven hyp.prop129Three sel.zetaD sel.upper.zetaU
     sel.upper.layerBelow sel.upper.layerOne hsucc hzUval hzDval
-    hyp.remark105ClosedBelowOne
+    huniqClosedOne
   have hclosedBound :
       (M.bondComponentNumber
         (layerSelectionClosedBelow Rf sel.zetaD sel.upper.zetaU) : ℝ) ≤
         10 * K.cFive⁻¹ * (sel.rhoThird : ℝ) :=
     b1213Components_thinInterval sel hyp.reduction hyp.constants
       hyp.wellFormed hyp.prop129Three hyp.prop129Four hyp.prop104Seven
-      hyp.remark105AtomsAt _ hyp.remark105Closed
+      hyp.remark105AtomsAt _ (hyp.remark105Closed sel.upper.zetaU)
       (b1213ThinRange_subset_closedBelow Rf sel.zetaD sel.upper.layerOne
         sel.upper.thinIndex hzD)
       (fun a ha hl => b1213closedBelow_layerOne Rf sel.zetaD
@@ -3168,7 +3420,8 @@ theorem b1213Proposition1213Bounds
       hyp.prop129Three hyp.prop129Four hyp.prop104Seven hyp.remark105AtomsAt
   · exact b1213Components_thinInterval sel hyp.reduction hyp.constants
       hyp.wellFormed hyp.prop129Three hyp.prop129Four hyp.prop104Seven
-      hyp.remark105AtomsAt _ hyp.remark105HalfOpen
+      hyp.remark105AtomsAt _
+      (hyp.remark105HalfOpen sel.upper.zetaU)
       (b1213ThinRange_subset_halfOpenBelow Rf sel.zetaD sel.upper.layerOne
         sel.upper.thinIndex hzD)
       (fun a ha hl => b1213halfOpenBelow_layerOne Rf sel.zetaD
@@ -3176,7 +3429,7 @@ theorem b1213Proposition1213Bounds
       (pabPLHalfOpen M hbond Rf gamma hyp.ascent hyp.wellFormed
         hyp.prop104Seven hyp.prop129Three sel.zetaD sel.upper.zetaU
         sel.upper.layerBelow sel.upper.layerOne hsucc hzUval hzDval
-        hyp.remark105HalfOpenBelowOne)
+        huniqHalfOpenOne)
   · refine le_trans ?_ hclosedBound
     exact_mod_cast b1213Isolated_le_closedBelow sel
   · exact b1213Components_middleWithoutY sel hyp.reduction hyp.constants
@@ -3186,7 +3439,7 @@ theorem b1213Proposition1213Bounds
         hyp.prop104Seven hyp.prop129Three sel.zetaD sel.upper.zetaU
         sel.upper.layerBelow sel.upper.layerOne
         (data.linesCrossingAt sel.upper.layerBelow) sel.upper.lineSet hsucc
-        hzUval hzDval hyp.remark105MiddleOne)
+        hzUval hzDval huniqMiddleOne)
       hyp.hasEta
 
 end Record
