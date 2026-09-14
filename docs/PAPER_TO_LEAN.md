@@ -19461,6 +19461,35 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 355: Proposition-7.5 dynamic scheduled-support source map (2026-09-14)
+
+Locked source: Definition 7.3, equations (7.12)--(7.15), Remark 7.4(3) and
+Proposition 7.5 proof parts 2--3, printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| One-index dynamic support | `definition75DynamicLowerScheduledFixedStateIndexSet`, its membership and measurability laws | Tests the current stored time in its closed layer window with the dynamic lower recomputed on the same state. |
+| Pointwise mutation bridge | the four `...update_later` and `...mem_dynamicLowerScheduled...` theorems | Preserves both earlier coordinates and identifies the current mutation preimage exactly. |
+| One-step and prefix support | the five `...AtomKernel_apply_compl...` and `...PrefixKernel_apply...` theorems | Propagates complement-zero support through the actual prior-prefix-then-current bind; support mass equals total mass, not one. |
+| Complete support | `definition75DynamicLowerScheduledFixedStateSet` and its six laws | Gives the measurable full intersection, maximal-prefix equality and full-kernel concentration, including the empty carrier. |
+
+The production source has 720 lines / 35,294 bytes / 24 registered public
+declarations, SHA256
+`6c5799669e956788da733a4b708cc3c53e81339b0c896a00483ad78f8f02a74f`.
+The chronology is closed and non-strict on one fixed ambient molecule. A
+literal real-time-domain bridge, evolving `ellMin`, actual deletion and
+suffix reindexing, strict-boundary transport, physical event identity,
+equations (7.13)/(7.15), Proposition 7.5 and Theorem 1 remain outside this
+source.
+
+The staged ten-gate verification passes with 10,199 build jobs, 1,544
+trust-scanned Lean files, 1,543 production modules, 3,164 internal import
+edges, 11,991 public axiom-audited declarations and 14,144 blueprint
+declarations. The 646-line, 57,323-byte log has SHA256
+`546120bf60558b41cc4e94a1a8b15d08cb54da8abd10d4e9268882df5a130e4f`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 354: Proposition-7.5 dynamic scheduled-kernel source map (2026-09-14)
 
 Locked source: Definition 7.3, equations (7.13)--(7.15), Remark 7.4(3) and

@@ -37122,6 +37122,71 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 355: exact support of the dynamic-lower scheduled kernel (2026-09-14)
+
+Base: verified C354 at `7e12056`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3, equations (7.12)--(7.15), Remark 7.4(3) and Proposition 7.5
+proof parts 2--3, printed pages 64--67, remain the source boundary.
+
+`Definition75DynamicLowerScheduledStateSupport.lean` defines the exact
+self-dependent closed-window set at one schedule index. Index zero reads the
+original `tMin`; every positive index reads the stored time of its immediate
+schedule predecessor. The lower endpoint is recomputed on the same final
+state whose current stored time is tested, rather than frozen at the input to
+the first transition.
+
+The bounded prefix sets include both zero and the maximal atom count. Exact
+successor membership adds the current condition to the earlier prefix.
+Updating the current atom preserves every earlier condition by two separate
+pointwise readbacks: the earlier atom's own time and, when present, the time
+of its immediate predecessor. The current condition uses exact own-time
+readback and stability of its dynamic lower endpoint. No coordinate fact is
+inferred from a measure identity.
+
+One-step complement-zero support is propagated through the composed kernel
+by `Fin.induction`. The preceding prefix's complement-zero theorem is used
+only to obtain almost-everywhere membership before applying the pointwise
+one-step support result. The complete kernel is concentrated on the
+intersection over all schedule indices, and its mass on that set equals its
+mass on `univ`. This is not a unit-mass or Markov statement. The atom-free
+case gives `univ` on both sides without selecting a first atom.
+
+All windows are the literal closed interval in (7.15), so the resulting
+chronology is non-strict. No layer-compatibility hypothesis is needed for
+this concentration theorem: an incompatible branch may simply have zero
+mass. The carrier remains the original fixed molecule; there is no dynamic
+`ellMin`, deletion/reindexing, strict-boundary or Dirac-null transport,
+physical `1_col`, equation (7.13), full equation (7.15), Proposition 7.5 or
+Theorem 1 claim.
+
+The frozen production source has 720 lines / 35,294 bytes / SHA256
+`6c5799669e956788da733a4b708cc3c53e81339b0c896a00483ad78f8f02a74f`.
+All 24 public declarations are registered once in source order. Worker and
+root strict trust-zero compilation are silent, and an independent complete
+paper/API review is CLOSED PASS. The 29-line, 2,845-byte production-import
+audit source has SHA256
+`c8e878d4386f654fed57356bbe0164a96e4b8544ef76ac5a5ab1a4b751e46d32`;
+its 72-line, 3,886-byte output has SHA256
+`bf5cb4c7ef61b5cedf2a82c7c20d19e407e0792e502daa12e58eeac9eab401d5`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes with 10,199 build jobs, 1,544 trust-scanned
+Lean files, 1,543 production modules, 3,164 internal import edges, 11,991
+public axiom-audited declarations and 14,144 blueprint declarations. English
+checks pass for nineteen documentation files and link checks for 379 files
+with eleven local links. The 646-line, 57,323-byte log has SHA256
+`546120bf60558b41cc4e94a1a8b15d08cb54da8abd10d4e9268882df5a130e4f`
+and ends with `All local verification checks passed.`
+
+The next exact representation frontier is the literal real atom-time domain
+and its preimage equality with this final-state support. The subsequent
+paper-facing frontier is an actual smallest-atom removal, restricted first
+to the genuine O-atom branch; a C-atom cannot be represented by the existing
+`ODeletion` certificate because its two sides need not share a maximal
+ov-segment. The unrelated edit to `docs/PARALLEL_WORK_SPLIT.md` remains
+preserved and unstaged. No push is authorized.
+
 ## CYCLE 354: child-before-parent dynamic-lower scheduled kernels (2026-09-14)
 
 Base: verified C353 at `9b1e50b`. The locked v3 paper remains SHA256
