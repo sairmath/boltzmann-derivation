@@ -23221,6 +23221,59 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 305: disjoint-union deletion and canonical factorization statement freeze (2026-09-14)
+
+Base commit:
+`1a18b0837c2ffc027efd1c4acaf07ddd4e2e1793`. Locked paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen sources:
+
+- `Definition57DisjointUnionExactCluster.lean`: 2,108 lines, 94,039 bytes,
+  SHA256
+  `ae115b35a87c7a2c5c5f8cda423dd8a19fe0cec77a49d9d54c98796a5bbf5d7f`;
+- `Definition57DisjointUnionODeletion.lean`: 2,932 lines, 134,391 bytes,
+  SHA256
+  `3ce2879b176259e234a29d5b8819c9c6bad9e12f87545180239389a0dd0c1be3`;
+- `Definition514CanonicalEquation569Factorization.lean`: 464 lines,
+  23,545 bytes, SHA256
+  `a0d3896c3ee1c19f4e2e3ccff836b99aea2aecbc88fd7e487c0ff30f49da6cae`.
+
+The sorted three-source checksum-manifest SHA256 is
+`0bc3ae4a1d26f438b181283865c1817f651ed2f26560f1c402415e097c692d01`.
+The exact new public census is 83, 84 and 16 declarations, respectively,
+for 183 registrations in each public registry. C612's scratch-local duplicate
+of the already registered `AllODeletion.bounds_eq` is not part of production.
+
+The Definition-5.7 freeze uses the literal C594 disjoint union. Its
+deleted-cluster equivalence is constructed from representative paths; its
+O-deletion lift transports the complete one-step witness; and its
+`AllODeletion` construction concatenates both genuine source deletions via an
+explicit summand-swap isomorphism. It freezes the ambient `globalDeletion`,
+not the downstream deleted-edge/oriented-segment reconstruction coherence.
+
+The Definition-5.14 freeze distinguishes the ambient root count `Q.card`
+from the retained count `|H_ell|`. The canonical nonroot label pool follows
+all ambient roots. Its two allocation implementations are related only by
+independent pointwise cancellation to the same component product. Exact
+finite quotients discharge discrete summability and freeze the abstract
+raw-term factorization pattern of (5.67)--(5.69).
+
+This freeze has no ambient marked-class inverse, no Penrose raw-term
+identification, no equation (5.61), no completed paper (5.69), no Proposition
+5.16 and no Theorem 1. C618 and C619 remain ignored concurrent work. The
+production closure has no Scratch import. Strict trust-zero compilation,
+independent source review and the complete umbrella build pass. The unrelated
+`docs/PARALLEL_WORK_SPLIT.md` edit is excluded.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,140 jobs, checked 1,484
+umbrella modules and 3,075 internal edges, trust-scanned 1,485 Lean files,
+audited 10,184 public declarations using only `propext`, `Classical.choice`
+and `Quot.sound`, and checked 12,337 blueprint declarations. Its 649-line,
+57,599-byte log has SHA256
+`b63069d98e70495433c9c269fa4c13dc28e6fdce1e4f0e20cd0fb0eecd63f29b`.
+
 ## CYCLE 304: canonical component-class forward statement freeze (2026-09-14)
 
 Base commit:

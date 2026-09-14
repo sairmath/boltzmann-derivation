@@ -7,32 +7,39 @@ audit trail.
 
 ## Current operational frontier (2026-09-14)
 
-C304 is the current production candidate, based on verified C303 commit
-`b661b712982051d77f1be1b3e3e521ee8b233556`. Three reviewed modules now
-connect one actual marked exact-F representative to the concrete component
-carriers used by the conditional equation-(5.69) algebra. The ambient
-nonroot labels are equivalent to the dependent sum of the literal component
-nonroot labels, the induced blocks are disjoint and exhaustive, and their
-actual counts instantiate the finite equation-(5.67) factorial cancellation.
+C305 is the current production candidate, based on verified C304 commit
+`1a18b0837c2ffc027efd1c4acaf07ddd4e2e1793`. It promotes the exact
+disjoint-union deleted-cluster and O-deletion developments and instantiates
+the C301 class-series algebra on C304's actual Definition-5.14 component
+classes.
 
-The retained root set is normalized by an explicit permutation to `[1,s]`;
-the same permutation transports `Hprev`, and the old and new pulled-back
-line finsets are proved equal. The normalized residual is an exact
-Definition-5.11 F class satisfying a quotient-stable existential
-Definition-5.14 eligibility predicate. Every discarded single-root component
-is a normalized Definition-5.11 T class. These objects form a genuine point
-of C301's dependent component-class `ActualClassFiber`, with every slot count
-identified with its literal allocation block.
+For a genuine one-layer disjoint union, deleted clusters, C-atoms, component
+lines, labels and atom-on-line incidence are transported through explicit
+left/right injections and an actual quotient coproduct equivalence. A
+one-step O-deletion is transported through the full literal union carrier;
+the right-hand case uses an explicit summand-swap isomorphism, and the two
+complete deletion sequences are concatenated into an ambient
+`AllODeletedCMolecule`. This closes the union `globalDeletion` field, but not
+the cluster-owned deleted-edge, ordered maximal-ov-segment or reconstruction
+coherence fields. C619 owns that remaining structural layer.
 
-This is only the canonical representative-level forward direction. Do not
-report equation (5.61), Proposition 5.16 or equation (5.69) as closed. There
-is no independent quotient-family codomain, covariance/descent of this full
-forward package, inverse disjoint-union assembly, raw-weight component-product
-factorization, or infinite class-sum interchange. C612 continues the exact
-disjoint-union `AllODeletion` route; C618 owns marked-family covariance and
-quotient descent. Preserve the external `docs/PARALLEL_WORK_SPLIT.md` edit
-and the owner-controlled `Boltzmann/Molecule/Cutting/SegmentCount.lean`; do
-not push without explicit authorization.
+The class-series module keeps the paper's two root counts distinct. Its
+canonical nonroot label pool is `(Q.card,Q.card+n]`, following all ambient
+roots, while C301's residual parameter remains the retained count `|H_ell|`.
+The literal ambient allocation term and the C301 canonical fiber term are
+proved pointwise equal only after each is independently reduced to the same
+component product. Finiteness of the exact Definition-5.11 quotients then
+discharges the purely discrete summability hypotheses and yields the abstract
+raw-term factorization pattern of (5.67)--(5.69).
+
+Do not report equation (5.61), the paper's full (5.69), Proposition 5.16 or
+Theorem 1 as closed. The current theorem neither supplies the ambient marked
+class inverse nor identifies its abstract raw terms with the paper's Penrose
+integrals. C618 owns marked-family covariance and quotient descent; C619 owns
+deleted-edge/oriented-segment coherence. Preserve the external
+`docs/PARALLEL_WORK_SPLIT.md` edit and the owner-controlled
+`Boltzmann/Molecule/Cutting/SegmentCount.lean`; do not push without explicit
+authorization.
 
 ## Historical operational frontier (2026-09-13)
 Current integration is C299. Its production code and semantic-calibration
@@ -14317,6 +14324,53 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 305: disjoint-union deletion and class-factorization handoff (2026-09-14)
+
+Start from verified C304 commit
+`1a18b0837c2ffc027efd1c4acaf07ddd4e2e1793`; locked-paper SHA256 is
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Production adds, in dependency-respecting order,
+`Definition57DisjointUnionExactCluster`,
+`Definition57DisjointUnionODeletion`, and
+`Definition514CanonicalEquation569Factorization`.
+
+Use the first module's explicit deleted-cluster coproduct and C-atom/line
+fiber equivalences; do not treat its reconstructed-molecule selector as a
+full family. The second module supplies the genuine disjoint-union
+`globalDeletion` by transporting one-step O-deletions and recursively
+concatenating both complete sequences, including an explicit summand swap.
+It still does not supply cluster-owned deleted-edge or ordered-segment
+coherence. C619 owns that exact seam.
+
+For class algebra, keep `Q.card` and the retained root count separate. The
+canonical paper nonroot interval starts at `Q.card + 1`; only C301's residual
+class parameter uses `|H_ell|`. The ambient allocation implementation and
+the C301 fiber implementation are related through two separate pointwise
+factorial cancellations, not through an unproved carrier identification.
+Finite Definition-5.11 quotients discharge the discrete summability inputs.
+
+The result is an abstract raw-term factorization pattern of (5.67)--(5.69).
+It is not equation (5.61), a Penrose-integral identification, the full paper
+(5.69), Proposition 5.16 or Theorem 1. C618 owns the independent RHS family
+and quotient descent; even after that work, an inverse ambient-class assembly
+and the raw Penrose weight product remain necessary.
+
+The batch has 5,504 lines, 251,975 bytes and exactly 183 newly registered
+public declarations (`83 + 84 + 16`). The three-source checksum-manifest
+SHA256 is
+`0bc3ae4a1d26f438b181283865c1817f651ed2f26560f1c402415e097c692d01`.
+Targeted strict builds, the 1,484-import umbrella build and independent
+paper/API reviews pass. Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`.
+Do not push.
+
+The staged ten-gate verification completed successfully and ended with
+`All local verification checks passed.` It built 10,140 jobs, checked 1,484
+umbrella modules and 3,075 internal edges, trust-scanned 1,485 Lean files,
+audited 10,184 public declarations using only `propext`, `Classical.choice`
+and `Quot.sound`, and checked 12,337 blueprint declarations. Its 649-line,
+57,599-byte log has SHA256
+`b63069d98e70495433c9c269fa4c13dc28e6fdce1e4f0e20cd0fb0eecd63f29b`.
 
 ## CYCLE 304: canonical component-class forward handoff (2026-09-14)
 
