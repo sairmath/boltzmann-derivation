@@ -1340,6 +1340,7 @@ import Boltzmann.Molecule.Definition73SharedBondStateUpdate
 import Boltzmann.Molecule.Definition73TopOutputInsertion
 import Boltzmann.Molecule.Definition75AllScheduleTimePartition
 import Boltzmann.Molecule.Definition75ChronologicalTimeSector
+import Boltzmann.Molecule.Definition75WindowedAtomStateKernel
 import Boltzmann.Molecule.DeletedClusterGraph
 import Boltzmann.Molecule.DeletedClusterGraphComponents
 import Boltzmann.Molecule.DeletedClusterGraphIsomorphism

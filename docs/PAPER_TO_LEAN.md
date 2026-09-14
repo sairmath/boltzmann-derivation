@@ -19461,6 +19461,27 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 345: Proposition-7.5 windowed-atom-transition source map (2026-09-14)
+
+Locked source: Definition 7.3 and Proposition 7.5, especially equation (7.15),
+printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Literal output window | `definition75ClosedInductionPhaseTimeOutputSet`, `definition75ClosedInductionCompatibleOutputSet` and membership/measurability laws | Uses the closed interval and actual output-time coordinate on both ambient and compatible carriers. |
+| Windowed local kernel | `definition75WindowedCompatibleAtomPhaseTimeKernel`, its apply/map/ambient-restriction and `lintegral` laws | Exact unnormalized restriction; mapped output is raw mass on `closed-window ∩ compatible-output`. |
+| Local s-finiteness | `isSFiniteKernel_definition75WindowedCompatibleAtomPhaseTimeKernel` | Restriction preserves s-finiteness; it does not prove finite or unit mass. |
+| Exact state transition | `definition75WindowedCompatibleAtomStateUpdateJointKernel`, `definition75WindowedCompatibleAtomStateUpdateKernel` and fiber/integral/s-finite laws | Couples the compatible output to C340's literal phase/time mutation, retaining or discarding the local output. |
+| Compatible serial output | `definition75CompatibleSerialPhaseTimeOutputOfTopEdgesIntegrated` and its val/window laws | Uses the explicit measurable equivalence available when both top edges are integrated. |
+| Supplied-contact evaluation | the four terminal Dirac and `lintegral` theorems | A supplied strict affine contact in the closed window yields exact output, joint-update and state-update Dirac fibers. |
+
+The production source has 678 lines / 33,340 bytes / 27 registered public
+declarations, SHA256
+`93f9d00b0f6e3d37dc7c9c0d184719c6a8222faae341beb81c6091221c9ccdc1`.
+No physical indicator, event selector, chronological schedule, dynamic lower
+endpoint, Markov normalization, Proposition 7.5 or Theorem 1 is supplied.
+
 ## CYCLE 344: equation-(7.15) physical-to-affine source map (2026-09-14)
 
 Locked source: Definition 7.3 and Proposition 7.5's equation-(7.15)
