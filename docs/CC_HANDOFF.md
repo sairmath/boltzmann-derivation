@@ -14325,6 +14325,34 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 341: compatible-kernel fullness handoff (2026-09-14)
+
+Start from verified C340 commit `4768235`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+When a presentation has `Definition73TopEdgesIntegrated`, use
+`compatibleLocalPhaseTimeOutputSet_eq_univ_of_topEdgesIntegrated` and the
+explicit `topEdgesIntegratedLocalPhaseTimeMeasurableEquivCompatible` bridge.
+The compatible kernel then maps exactly to the full raw fixed-state atom
+kernel, and raw maps back to compatible through that equivalence. For a full
+molecule, consume only the named `_of_full` corollaries.
+
+These results remove the fixed-end compatibility restriction but do not prove
+that the raw contact kernel has unit mass. Do not infer a Markov kernel from
+mass equality, and do not apply these theorems when either top edge is a fixed
+parameter. The schedule fold still needs a presentation family, C340's
+state update, and successor-level shared-bond persistence.
+
+The frozen source has 218 lines / 10,275 bytes / 12 declarations, SHA256
+`6467944a34aa2be19219cbfef250c7f7d178d25b2c0cabe45d1f5bc10aba0da0`.
+Strict compilation, named build, exact audit and independent review pass.
+Final staged ten-gate verification passes with 10,185 build jobs, 1,530 trust
+files, 1,529 production modules, 3,139 import edges, 11,779 public axiom checks
+and 13,932 blueprint declarations. The 646-line, 57,323-byte log has SHA256
+`51683fdde5d2da877902935be000d049acb7a19b6016d3c23f83f7c16fdbb8ac`
+and ends with `All local verification checks passed.` Preserve and exclude the
+unrelated `docs/PARALLEL_WORK_SPLIT.md` edit; do not push.
+
 ## CYCLE 340: fixed-state mutation handoff (2026-09-14)
 
 Start from verified C339 commit `a22cb05`; locked-paper SHA256 remains

@@ -23221,6 +23221,39 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 341: compatible-kernel-fullness statement freeze (2026-09-14)
+
+Base: verified C340 at `4768235`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73CompatibleKernelFullness.lean`, 218 lines,
+10,275 bytes, SHA256
+`6467944a34aa2be19219cbfef250c7f7d178d25b2c0cabe45d1f5bc10aba0da0`.
+
+The freeze contains exact equality of the compatibility locus with `univ`
+when both displayed top edges are integrated, its explicit measurable
+ambient/subtype equivalence, and all fullness corollaries. The mapped
+compatible kernel equals the raw fixed-state atom kernel and the reverse
+conjugacy through the measurable equivalence is frozen. Total-mass equality
+is only relative to the raw fiber.
+
+Exactly 12 public declarations are frozen and registered once in source
+order. Root and worker strict trust-zero compilation, the named build, exact
+public audit and independent semantic review pass. The exact audit source has
+14 lines / 1,848 bytes / SHA256
+`9e435a18814dfa0792cdbaf92e9dc2486da3c808f0c16e3a0751c864ac9c6bb1`;
+its 36-line, 2,372-byte output has SHA256
+`9aae6a7a1f3ab1cfeaa28f4611f9c056b50703d9b3d394444f76674cc6d05d3b`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. No normalization,
+Markov, general support, scheduled fold, equation-(7.15), Proposition-7.5 or
+Theorem-1 assertion is frozen. Final staged ten-gate verification passes with
+10,185 build jobs, 1,530 trust-scanned files, 1,529 production modules, 3,139
+import edges, 11,779 public axiom checks and 13,932 blueprint declarations.
+The 646-line, 57,323-byte log has SHA256
+`51683fdde5d2da877902935be000d049acb7a19b6016d3c23f83f7c16fdbb8ac`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 340: fixed-state-mutation statement freeze (2026-09-14)
 
 Base: verified C339 at `a22cb05`. Locked-paper SHA256:

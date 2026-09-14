@@ -19461,6 +19461,33 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 341: Definition-7.3 compatible-fullness source map (2026-09-14)
+
+Locked source: Definition 7.3 and Remark 7.4, printed page 64, specifically
+the split between integrated `E_*` coordinates and fixed-end parameters.
+Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Vacuous compatibility | the two `compatibleLocalPhaseTimeOutputSet_eq_univ_*` theorems | Proves the output locus is the whole ambient carrier when both displayed top edges are integrated; fullness is only a sufficient special case. |
+| Representation equivalence | `compatibleLocalPhaseTimeOutputOfTopEdgesIntegrated`, `topEdgesIntegratedLocalPhaseTimeMeasurableEquivCompatible` and its two coordinate laws | Gives an explicit two-sided measurable bridge between the ambient carrier and compatibility subtype. |
+| Raw/compatible kernel equality | the four `definition73CompatibleAtomPhaseTimeKernel_*` map and mass theorems | Mapping compatible outputs back gives the whole raw kernel, and compatible total mass equals raw total mass, under the explicit integration premise. |
+| Reverse conjugacy | the two `definition73RawFixedAtomPhaseTimeKernel_map_equiv_eq_compatible_*` theorems | Maps the raw kernel through the explicit equivalence to recover the compatible kernel exactly. |
+
+The production source has 218 lines / 10,275 bytes / 12 registered public
+declarations, SHA256
+`6467944a34aa2be19219cbfef250c7f7d178d25b2c0cabe45d1f5bc10aba0da0`.
+Strict compilation, named build, complete public audit and independent review
+pass; only `propext`, `Classical.choice` and `Quot.sound` occur in the audit.
+Final staged ten-gate verification passes with 10,185 build jobs, 1,530 trust
+files, 1,529 production modules, 3,139 import edges, 11,779 public axiom checks
+and 13,932 blueprint declarations. The 646-line, 57,323-byte log has SHA256
+`51683fdde5d2da877902935be000d049acb7a19b6016d3c23f83f7c16fdbb8ac`
+and ends with `All local verification checks passed.` This source map makes no
+raw normalization, Markov, global support, scheduled-fold, equation-(7.15),
+Proposition-7.5 or Theorem-1 claim.
+
 ## CYCLE 340: Definition-7.3 fixed-state mutation source map (2026-09-14)
 
 Locked source: Definition 7.3, Remark 7.4 and Proposition 7.5 proof part 3,

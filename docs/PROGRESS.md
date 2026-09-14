@@ -37122,6 +37122,51 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 341: exact removal of the compatible restriction for integrated top edges (2026-09-14)
+
+Base: verified C340 at `4768235`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3(1)--(4) and Remark 7.4 on printed page 64 were reread at the
+distinction between integrated star edges and supplied fixed-end parameters.
+
+`Definition73CompatibleKernelFullness.lean` isolates the exact weakest local
+condition under which C338's compatibility restriction disappears: both
+displayed top edges belong to `E_*`. Then a top edge cannot simultaneously be
+a fixed-end coordinate, so every ambient phase-before-time output satisfies
+the compatibility predicate. The compatible output set is exactly `univ`, and
+an explicit measurable equivalence identifies its subtype with the ambient
+local-output carrier. Fullness is used only as a sufficient corollary through
+the previously proved top-edge integration theorem.
+
+Mapping the compatible local kernel through `Subtype.val` now recovers the
+entire raw fixed-state atom kernel under that explicit condition. Conversely,
+mapping the raw kernel through the ambient-to-compatible measurable equivalence
+recovers the compatible kernel. Exact total-mass equality follows relative to
+the raw fiber. No theorem says that raw mass is one; therefore this cycle does
+not assert Markov normalization, general support, schedule independence,
+equation (7.15), Proposition 7.5 or Theorem 1.
+
+The frozen production source has 218 lines / 10,275 bytes / SHA256
+`6467944a34aa2be19219cbfef250c7f7d178d25b2c0cabe45d1f5bc10aba0da0`.
+All 12 public declarations are registered exactly once in source order in
+both registries. Root and worker strict trust-zero compilation are silent and
+the named module build succeeds with 8,725 jobs. Independent semantic review
+is CLOSED PASS. The 14-line, 1,848-byte audit source has SHA256
+`9e435a18814dfa0792cdbaf92e9dc2486da3c808f0c16e3a0751c864ac9c6bb1`;
+its 36-line, 2,372-byte output has SHA256
+`9aae6a7a1f3ab1cfeaa28f4611f9c056b50703d9b3d394444f76674cc6d05d3b`
+and exposes only `propext`, `Classical.choice` and `Quot.sound`.
+
+Final staged verification passes all ten gates: 10,185 build jobs, 1,530
+trust-scanned Lean files, 1,529 production modules with 3,139 internal edges,
+11,779 public axiom checks and 13,932 blueprint declarations. English checks
+pass for nineteen documentation files and link checks for 379 files with
+eleven local links. The 646-line, 57,323-byte log has SHA256
+`51683fdde5d2da877902935be000d049acb7a19b6016d3c23f83f7c16fdbb8ac`
+and ends with `All local verification checks passed.` The unrelated edit to
+`docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push is
+authorized.
+
 ## CYCLE 340: exact fixed-fiber state mutation for Definition 7.3 (2026-09-14)
 
 Base: verified C339 at `a22cb05`. The locked v3 paper remains SHA256
