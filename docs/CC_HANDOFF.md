@@ -14325,6 +14325,51 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 331: measurable compatible-output insertion handoff (2026-09-14)
+
+Start from verified C330 commit `4dc7160`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `Definition73CompatibleOutgoingStarSource` as the exact source carrier
+when a local outgoing pair is inserted while the fixed-end block is held
+constant. Its ambient representation is
+`Definition73OutgoingStarAmbient`; the coercion is a measurable embedding.
+For a full molecule, use
+`fullOutgoingStarAmbientMeasurableEquivCompatible` to remove the compatibility
+subtype without assuming any measure-preserving property.
+
+`insertCompatibleOutgoingIntoFixedFiber` is the measurable C330 update
+followed by C329 gluing. Its theorem interfaces prove fixed agreement,
+outgoing-pair readback, exact restriction to the updated star tuple and
+noninterference at every unrelated star edge. The updater requires
+`LinePathWellFormed` because it uses the proved inequality of the two top raw
+edges.
+
+The source has 382 lines / 17,249 bytes / 25 registered declarations, SHA256
+`bbc6c63fff9752aef45be5b76c399c4b7adf0242a9b53c03f64ac5f1ef0ebb3d`.
+Strict production compilation is silent and the module build succeeds. The
+34-line, 1,635-byte exact audit source has SHA256
+`58b7d459046e28b06c309deef732ce38e8c0c360e89f9466a77b511c500aef3d`;
+its 75-line, 4,258-byte output has SHA256
+`b6146a39492b6c4464928a36585daaf572d7dbf6792f1b7bd62dd6e0a15d22be`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+semantic/API review is PASS. Final staged verification passes all ten gates:
+10,175 build jobs, 1,520 trust-scanned Lean files, 1,519 production modules
+with 3,127 internal edges, 11,499 public axiom checks and 13,652 blueprint
+declarations. English checks pass for nineteen documentation files and link
+checks for 379 files with eleven local links. The 646-line, 57,328-byte log
+has SHA256
+`a0a1a6de07cb2b1c7bdc341404b55cc8645db87a22f03434175a7e4f0b947400`
+and ends with `All local verification checks passed.`
+
+For the paper's full-molecule route, next pair the measurable insertion with
+the actual atom time and map the local phase-time output kernel. In parallel,
+prove the parent/child shared-bond geometry before any sequential composition:
+the child top output writes the unique edge coordinate read by the parent's
+bottom input. Never form an atom-wise product of local kernels. No complete
+`Delta_n`, (7.15), Proposition 7.5 or Theorem 1 is supplied. Preserve and
+exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 330: Definition-7.3 top-output insertion handoff (2026-09-14)
 
 Start from verified C329 commit `d232178`; locked-paper SHA256 remains

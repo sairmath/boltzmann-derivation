@@ -23221,6 +23221,53 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 331: measurable compatible-output insertion statement freeze (2026-09-14)
+
+Base: verified C330 at `4dc7160`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/Molecule/Definition73CompatibleOutputInsertion.lean`, 382 lines,
+17,249 bytes, SHA256
+`bbc6c63fff9752aef45be5b76c399c4b7adf0242a9b53c03f64ac5f1ef0ebb3d`.
+
+The freeze contains the ambient outgoing-pair/star-phase carrier and its exact
+fixed-compatible subtype. The compatibility locus is frozen measurable, and
+its subtype coercion is frozen as a measurable embedding. Under fullness, the
+locus is frozen equal to the whole ambient carrier and the two carriers are
+measurably equivalent without a measure-preserving claim.
+
+The proposed pair and original star-phase projections and their measurability
+are frozen. The ordered two-edge star update is frozen measurable on the exact
+subtype; its proof uses top-edge inequality to respect overwrite order. The
+glued map into the fixed phase fiber and its measurability are also frozen.
+
+Fixed agreement, outgoing-coordinate readback, star-coordinate restriction
+and unrelated-edge noninterference are frozen pointwise on the exact source
+and target carriers.
+
+Exactly 25 public declarations are frozen and registered. Strict production
+compilation is silent and the named module build succeeds. The 34-line,
+1,635-byte exact audit source has SHA256
+`58b7d459046e28b06c309deef732ce38e8c0c360e89f9466a77b511c500aef3d`;
+its 75-line, 4,258-byte output has SHA256
+`b6146a39492b6c4464928a36585daaf572d7dbf6792f1b7bd62dd6e0a15d22be`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+semantic/API review is PASS. Final staged verification passes all ten gates:
+10,175 build jobs, 1,520 trust-scanned Lean files, 1,519 production modules
+with 3,127 internal edges, 11,499 public axiom checks and 13,652 blueprint
+declarations. English checks pass for nineteen documentation files and link
+checks for 379 files with eleven local links. The 646-line, 57,328-byte log
+has SHA256
+`a0a1a6de07cb2b1c7bdc341404b55cc8645db87a22f03434175a7e4f0b947400`
+and ends with `All local verification checks passed.`
+
+This freeze assigns no measure to the compatibility subtype, does not assert
+general non-full local-kernel support there, and contains no time pairing,
+kernel pushforward, presentation-swap covariance, multi-atom schedule,
+shared-bond composition, complete `Delta_n`, equation (7.15), `I_M`,
+Proposition 7.5 or Theorem 1.
+
 ## CYCLE 330: Definition-7.3 top-output insertion statement freeze (2026-09-14)
 
 Base: verified C329 at `d232178`. Locked-paper SHA256:

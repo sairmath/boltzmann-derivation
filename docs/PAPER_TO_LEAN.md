@@ -19461,6 +19461,45 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 331: Definition-7.3 measurable compatible-output source map (2026-09-14)
+
+Locked source: Definition 7.3(1)--(4), especially the local outgoing phase
+pair and the global integration over phase variables indexed by `E_*`, printed
+page 64. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Ambient and compatible carriers | `Definition73OutgoingStarAmbient`, `compatibleOutgoingStarSet`, `Definition73CompatibleOutgoingStarSource` | Represents a proposed ordered output paired with the original star tuple and cuts out exactly C330 compatibility. |
+| Measurable fiber boundary | `measurableSet_compatibleOutgoingStarSet`, `measurableEmbedding_compatibleOutgoingStarSource_val` | Proves the exact equality-fiber locus measurable and records its subtype coercion as a measurable embedding. |
+| Full specialization | `compatibleOutgoingStarSet_eq_univ_of_full`, `compatibleOutgoingStarSourceOfFull`, `fullOutgoingStarAmbientMeasurableEquivCompatible` and its value law | For a full molecule compatibility is unrestricted; the result is a measurable carrier equivalence, not measure preservation. |
+| Source projections | `compatibleOutgoingPair`, `compatibleOriginalStarPhase`, their value, compatibility and measurability laws | Recovers the literal output pair and original `E_*` phase tuple without changing carriers. |
+| Measurable insertion | `insertedCompatibleStarPhase`, `measurable_insertedCompatibleStarPhase`, `insertCompatibleOutgoingIntoFixedFiber`, `measurable_insertCompatibleOutgoingIntoFixedFiber` | Applies C330's ordered two-coordinate update and C329 gluing as a measurable map into the exact fixed fiber. |
+| Exact target laws | `insertCompatibleOutgoingIntoFixedFiber_val`, `insertCompatibleOutgoingIntoFixedFiber_agrees`, `outgoingPhasePair_insertCompatibleOutgoingIntoFixedFiber`, `restrictStarPhase_insertCompatibleOutgoingIntoFixedFiber`, `insertCompatibleOutgoingIntoFixedFiber_apply_of_ne` | Freezes the target representation, fixed agreement, output readback, star restriction and unrelated-coordinate noninterference. |
+
+The production source has 382 lines / 17,249 bytes / 25 registered public
+declarations, SHA256
+`bbc6c63fff9752aef45be5b76c399c4b7adf0242a9b53c03f64ac5f1ef0ebb3d`.
+Strict production compilation is silent and the named module build succeeds.
+The 34-line, 1,635-byte exact audit source has SHA256
+`58b7d459046e28b06c309deef732ce38e8c0c360e89f9466a77b511c500aef3d`;
+its 75-line, 4,258-byte output has SHA256
+`b6146a39492b6c4464928a36585daaf572d7dbf6792f1b7bd62dd6e0a15d22be`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+semantic/API review is PASS. Final staged verification passes all ten gates:
+10,175 build jobs, 1,520 trust-scanned Lean files, 1,519 production modules
+with 3,127 internal edges, 11,499 public axiom checks and 13,652 blueprint
+declarations. English checks pass for nineteen documentation files and link
+checks for 379 files with eleven local links. The 646-line, 57,328-byte log
+has SHA256
+`a0a1a6de07cb2b1c7bdc341404b55cc8645db87a22f03434175a7e4f0b947400`
+and ends with `All local verification checks passed.`
+
+This map does not put a measure on the compatible subtype or prove that a
+general non-full local kernel is supported there. It supplies no time-paired
+kernel map, global atom schedule, shared-bond composition, complete
+`Delta_n`, equation (7.15), Proposition 7.5 or Theorem 1.
+
 ## CYCLE 330: Definition-7.3 top-output insertion source map (2026-09-14)
 
 Locked source: Definition 7.3(1)--(4) and Remark 7.4, especially the outgoing
