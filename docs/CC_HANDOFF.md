@@ -14325,6 +14325,49 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 335: shared-bond read-after-write handoff (2026-09-14)
+
+Start from verified C334 commit `8e64954`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `existsUnique_definition73ChildTopSlot_of_parentVia` and
+`existsUnique_definition73ParentBottomSlot_of_parentVia` to recover the two
+coordinate witnesses for an oriented shared bond. Then
+`definition73SharedBond_readAfterWrite` proves the parent's bottom-slot reader
+after the child update equals the matching child output component. The unique
+pair package retains both raw-edge equations; the final alternatives theorem
+places the value in the exact first or second component of the existing
+ordered incoming pair.
+
+Do not infer these facts from support cardinalities or an aggregate phase
+identity. The proofs use actual `Fin 2` slots, same-side raw-edge injectivity
+and `ParentVia edge parent child`. The child remains the writer and the parent
+the later reader.
+
+The source has 407 lines / 17,362 bytes / 25 registered declarations, SHA256
+`484a859139fa4ea31ab0915805a2c179eec691ba87c2807794b1cdb478151bfc`.
+Strict production compilation is silent and the module build succeeds. The
+30-line, 2,646-byte exact audit source has SHA256
+`5f3346b64839e976a5ab11a7fef656cca532eb6b139b3dc1ba8330f6253f1675`;
+its 69-line, 3,739-byte output has SHA256
+`76b9810fc608e39423073b621ba028229af998e65658fd9336fc7aa5a5f341c1`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+coordinate/orientation review is PASS. Final staged verification passes all
+ten gates: 10,179 build jobs, 1,524 trust-scanned Lean files, 1,523 production
+modules with 3,131 internal edges, 11,602 public axiom checks and 13,755
+blueprint declarations. English checks pass for nineteen documentation files
+and link checks for 379 files with eleven local links. The 646-line,
+57,336-byte log has SHA256
+`f84ba342a39682d863df91be0722148607b0ce8272c579d2be6dbd62471a169b`
+and ends with `All local verification checks passed.`
+
+Next combine this data dependency with a `ParentAcyclic` descendant-first atom
+linearization. Only then define chronological state-dependent kernel binds.
+The current update remains on the all-edge reader carrier and does not by
+itself preserve the fixed fiber. No complete `Delta_n`, (7.15), Proposition
+7.5 or Theorem 1 is supplied. Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 334: compatible-insertion swap-covariance handoff (2026-09-14)
 
 Start from verified C333 commit `9bb6dff`; locked-paper SHA256 remains
