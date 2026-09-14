@@ -14325,6 +14325,47 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 327: Definition-7.3 simultaneous branch-swap handoff (2026-09-14)
+
+Start from verified C326 commit `09c2d5a`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition73LocalIncomingBranchSwap` for simultaneous exchange of the
+two incoming phase branches while retaining time. Use
+`definition73LocalTimePhaseBranchSwap` or
+`definition73LocalPhaseTimeBranchSwap` for the covariant exchange of the two
+output branches in the corresponding carrier order. None of these maps
+reverses bottom and top.
+
+The pointwise normal, coefficient, flux and C/O output theorems provide the
+exact equations needed to lift the relabeling to the vector, radial-time and
+assembled regular-contact fibers. In `time × phase` and `phase × time` order,
+the output is a literal pushforward through the correctly typed branch swap.
+The final commuting square keeps this operation separate from C325's carrier
+reorder.
+
+The source has 342 lines / 16,351 bytes / 20 registered declarations, SHA256
+`dae9c161093f0733c8170a137f576a1657cd1a4d6a75913e2a680441373e59f8`.
+Strict production compilation is silent. The 29-line, 1,263-byte exact audit
+source has SHA256
+`976f9960a9190fe3523bec8ea705fb53df2ece8f39e141970d7e69b2933ac381`;
+its 36-line, 2,424-byte output has SHA256
+`17f8bca73d14e887e0a527387728bdf7b0816bce11c48f5d28b010f047386a14`
+and uses only `propext`, `Classical.choice` and `Quot.sound`. Independent
+semantic and dependency reviews are PASS. The 14-module import closure has no
+`Molecule.Cutting.*`. Final staged verification passes all ten gates: 10,171
+build jobs, 1,516 trust-scanned Lean files, 1,515 production modules with
+3,120 internal edges, 11,386 public axiom checks and 13,539 blueprint
+declarations. The 646-line, 57,326-byte verification log has SHA256
+`db7aa1cad3b6ecc11a575c6640f15a089f77cd43d0d7cb8b007050c51852e948`
+and ends with `All local verification checks passed.`
+
+Next compose this local covariance with C326's actual-port presentation and
+all-edge phase extraction. That will still not authorize arbitrary insertion
+at fixed top ends or an atom-wise product over shared bonds. No complete
+`Delta_n`, (7.15), Proposition 7.5 or Theorem 1 is supplied. Preserve and
+exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 326: Definition-7.3 atom-branch coordinate handoff (2026-09-14)
 
 Start from verified C325 commit `bcb7003`; locked-paper SHA256 remains
