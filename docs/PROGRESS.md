@@ -37122,6 +37122,70 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 356: literal closed schedule-time domain and exact state bridge (2026-09-14)
+
+Base: verified C355 at `06b048b`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Definition 7.3, equations (7.12)--(7.15), Remark 7.4(3) and Proposition 7.5
+proof parts 2--3, printed pages 64--67, remain the source boundary.
+
+`Definition75ClosedScheduleTimeDomain.lean` separates C355's final-state
+support onto the literal real atom-time carrier `M.Atom → ℝ`. Its domain
+retains exactly three requirements: every atom time lies in that atom's
+closed layer band, the possible schedule index zero is no earlier than the
+original `tMin`, and every represented immediate predecessor is no later
+than the current time.
+
+The first-index clause is universally guarded by `index.val = 0`, so it is
+vacuous for an atom-free molecule and never selects a nonexistent first atom.
+The file supplies schedule-coordinate and actual-atom membership formulas,
+and proves Borel measurability of both the adjacent-time predicate and the
+complete finite-coordinate domain.
+
+The implementation bridge is literal: membership in C355's full fixed-state
+support is equivalent to membership of `state.2` in the real time domain,
+and both orientations of the resulting preimage set equality are exposed.
+No phase carrier is identified with a time carrier. The adjacent
+predecessor conditions are also proved equivalent to `Monotone` on the
+explicit schedule-coordinate measurable equivalence. The empty carrier has
+a separate `Fin.elim0` branch.
+
+Every inequality remains non-strict. This source does not identify its
+closed domain with strict `Dtot` (7.12), transport boundary nullity through a
+Dirac fiber, evolve `ellMin`, delete or reindex atoms, normalize a kernel,
+construct the physical selector, prove equation (7.15), Proposition 7.5 or
+Theorem 1.
+
+The frozen production source has 356 lines / 16,037 bytes / SHA256
+`c9046bc6910e92b6b27115b14b00a226d5d1b6f19aab6704bf781900abecdbaa`.
+All twelve public declarations are registered once in source order. Worker
+strict trust-zero compilation is silent, its exact declaration audit uses
+only `propext`, `Classical.choice` and `Quot.sound`, and an independent full
+paper/API review is CLOSED PASS. The prepared 17-line, 1,322-byte
+production-import audit source has SHA256
+`0bd3ff5f16afcd8dbf61ccbcabe2965f9f69a5be8d6507edf0344c656bf9db9e`.
+Root strict compilation is silent and the named build succeeds with 8,738
+jobs. The 36-line, 1,784-byte audit output has SHA256
+`9e90bfb1c132d3ead723fb95e3530697a8208e6b8fe8a372f37ca49190d21fe4`
+and confirms the same permitted axiom surface.
+
+Final staged verification passes with 10,200 build jobs, 1,545 trust-scanned
+Lean files, 1,544 production modules, 3,165 internal import edges, 12,003
+public axiom-audited declarations and 14,156 blueprint declarations. English
+checks pass for nineteen documentation files and link checks for 379 files
+with eleven local links. The 646-line, 57,327-byte log has SHA256
+`8791edf4c8e8d9eff91d1c210d4367d78b8af96371bb25fb6c209003b6198020`
+and ends with `All local verification checks passed.`
+
+The next structural frontier is the paper's genuine removal of the smallest
+atom. The first safe branch is an actual smallest O-atom deletion with exact
+replacement-end classification and auxiliary update
+`ellMin := layer n`, `tMin := t_n`. The C-atom branch requires a separate
+kind-neutral removal or an explicit retag-and-project construction; it cannot
+reuse the maximal-ov-segment field of `ODeletion` unchanged. The unrelated
+edit to `docs/PARALLEL_WORK_SPLIT.md` remains preserved and unstaged. No push
+is authorized.
+
 ## CYCLE 355: exact support of the dynamic-lower scheduled kernel (2026-09-14)
 
 Base: verified C354 at `7e12056`. The locked v3 paper remains SHA256

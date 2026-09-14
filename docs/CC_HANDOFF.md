@@ -14325,6 +14325,43 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 356: literal closed schedule-time-domain handoff (2026-09-14)
+
+Start from verified C355 commit `06b048b`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition75ClosedScheduleTimeDomain` as the exact paper-facing real
+atom-time carrier corresponding to C355's dynamic scheduled support. It is
+the conjunction of closed layer bands, a universally guarded index-zero
+`tMin` lower bound and immediate-predecessor non-strict inequalities. The
+terminal monotone theorem gives the equivalent schedule-coordinate form.
+
+The authoritative implementation bridge is
+`mem_definition75DynamicLowerScheduledFixedStateSet_iff_time_mem`; the two
+set equalities expose both preimage orientations through `state.2`. Do not
+silently identify the phase--time state with its time projection. Empty
+molecules are explicit and no first coordinate is chosen.
+
+The next task is a genuine smallest-O-atom deletion boundary. Prove the two
+bottom edges are source free ends, construct the canonical deletion, classify
+replacement edges as new free bottom or empty ends according to the source
+upper edge, retain target fullness and strict atom-count decrease, and update
+auxiliary values exactly to the removed layer and time. Do not apply the
+same-maximal-ov-segment certificate to a C-atom; its removal needs a separate
+kind-neutral bridge.
+
+This cycle proves only closed non-strict chronology. Strict-domain/Dirac
+boundary transport, evolving suffix order, phase-space reindexing, physical
+`1_col`, equations (7.13)/(7.15), Proposition 7.5 and Theorem 1 remain open.
+Preserve `docs/PARALLEL_WORK_SPLIT.md`; do not push without authorization.
+
+The staged ten-gate verification passes with 10,200 build jobs, 1,545
+trust-scanned Lean files, 1,544 production modules, 3,165 internal import
+edges, 12,003 public axiom-audited declarations and 14,156 blueprint
+declarations. Its 646-line, 57,327-byte log has SHA256
+`8791edf4c8e8d9eff91d1c210d4367d78b8af96371bb25fb6c209003b6198020`
+and ends with `All local verification checks passed.`
+
 ## CYCLE 355: dynamic-lower scheduled-support handoff (2026-09-14)
 
 Start from verified C354 commit `7e12056`; locked-paper SHA256 remains
