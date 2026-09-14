@@ -23221,6 +23221,43 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 313: nonconstant marked-orbit reindexing statement freeze (2026-09-14)
+
+Base: verified C312 at `3d922bc`. Locked-paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen source:
+`Boltzmann/HardSphere/Definition514MarkedOrbitProductReindexing.lean`, 1,176
+lines, 61,991 bytes, SHA256
+`5ebecd4e6adbbaf196a607556d6cefbe9c9e9132b8f9ffd163d2a1a22e0e600e`.
+
+The frozen finite carrier is the sigma of a genuine ordered nonroot-label
+allocation and the dependent product of all realized component
+root-fixing-permutation types. The frozen coefficient theorem proves
+allocation cardinality times component factorials equals the ambient
+factorial. The normalized finite Fubini theorem retains nonconstant marked
+equation-(5.42) terms and yields the product of genuine component orbit
+averages.
+
+The terminal ambient equality is frozen only under an explicit semantic
+carrier equivalence and pointwise term-product compatibility. Equal
+cardinalities are only a consistency check and never an implementation
+bridge. C312 `List.Perm` remains the order invariant and preserves block
+multiplicity.
+
+Exactly 59 public declarations are frozen: 54 authored names plus the
+constructor and four projections of the ambient allocation certificate.
+Production strict compilation passes with trust zero, warnings as errors and
+autoImplicit false. All ten shared gates pass, including 10,152 build jobs,
+1,497 trust-scanned Lean files, 10,945 public axiom checks using only
+`Classical.choice`, `Quot.sound` and `propext`, and 13,098 blueprint
+declarations. The 647-line log ends with
+`All local verification checks passed.` and has SHA256
+`3ec716819c639dff585872a80d5e78e734481bc5355a67edf34456d3b6fd3485`.
+No statement freezes the required semantic certificates, outer class/size
+summation, infinite series exchange, complete equation (5.61), Proposition
+5.16 or Theorem 1.
+
 ## CYCLE 312: finite inverse assembly statement freeze (2026-09-14)
 
 Base: verified C311 merge checkpoint

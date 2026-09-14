@@ -19461,6 +19461,34 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 313: nonconstant marked-orbit reindexing source map (2026-09-14)
+
+Locked source: the finite allocation, factorial and component-average passage
+in equations (5.61)--(5.67), printed pages 49--53 of the v3 paper.
+Implementation base: verified C312 at `3d922bc`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Realized component orbits | `definition514Equation561ActualMarkedComponentOrbitTerm`, `definition514Equation561ActualMarkedComponentProductAverage_eq` | Uses the genuine marked equation-(5.42) weight on every root-fixing permutation; no orbit is collapsed to one summand. |
+| Ordered allocation carrier | `Definition514Equation561AllocationCarrier`, `definition514Equation561AnyAllocationComponentBlock` | Carries every literal ordered block allocation with the stored size vector and exact per-component block. |
+| Factorial cancellation | `definition514Equation561AllocationCard_mul_componentFactorials`, `definition514Equation561AllocationComponentOrbitAverage_independent_eq` | Proves the multinomial/component-factorial cancellation first in `Nat`, then the normalized real identity. |
+| Order representation bridge | `definition514Equation561CanonicalDecodedOrder_product_eq_fintypeProduct`, `definition514Equation561AllocationBlockProduct_eq_canonical` | Consumes `List.Perm`; preserves repeated empty blocks and does not assert list equality. |
+| Ambient carrier certificate | `Definition514Equation561AmbientAllocatedPermutationCertificate` | Requires an actual ambient-permutation equivalence, identity anchors and pointwise allocation-block recovery. Equal cardinality alone is insufficient. |
+| Pointwise product bridge | `Definition514Equation561ReconstructedAmbientPenroseCompatibility`, `definition514Equation561ReconstructedAmbientMarkedOrbitAverage_eq` | Under pointwise compatibility, reindexes the genuine ambient marked orbit average to the product of component orbit averages. No aggregate-to-termwise inference occurs. |
+
+The source contains 1,176 lines, 61,991 bytes and 59 registered public
+declarations, SHA256
+`5ebecd4e6adbbaf196a607556d6cefbe9c9e9132b8f9ffd163d2a1a22e0e600e`.
+The remaining arrows are construction of the permutation-robust ambient
+representative, the semantic carrier equivalence and pointwise Penrose
+product law, then the outer class/size sums and infinite-series exchange. No
+completed equation (5.61), Proposition 5.16 or Theorem 1 is mapped here.
+All ten shared gates pass: 10,152 build jobs, 1,496 production modules, 1,497
+trust-scanned Lean files, 3,097 internal import edges, 10,945 axiom-audited
+declarations and 13,098 blueprint declarations. The 647-line verification
+log has SHA256
+`3ec716819c639dff585872a80d5e78e734481bc5355a67edf34456d3b6fd3485`.
+
 ## CYCLE 312: finite inverse assembly source map (2026-09-14)
 
 Locked source: Definition 5.14 and the inverse component-family part of the
