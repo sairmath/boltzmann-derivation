@@ -19461,6 +19461,83 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 301: source map for Definition 5.14 and equations (5.65)--(5.69) (2026-09-14)
+
+Authoritative source: printed pages 49--54 of the locked v3 paper, SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+The implementation base is verified C300 at
+`a1275c3fd8c40081ae9628ee32df4f16c8764aea`.
+
+The fifty-one `Definition514*` production modules extend the literal
+Definition-5.14 residual/single-root component partition from structural
+support to normalized configuration coordinates, actual projected flows,
+signed associated transports and product integration. The exact terminal
+map is
+`definition514LabeledAssociatedTransport_fixedRoot_epsilonIntegral_factorization`.
+Its quantifiers retain the fixed exact-F representative, previous-label set,
+positive layer width, normalized charts and a compatible family of genuine
+flows. It maps the fixed-family integral factorization in the discussion of
+(5.58)--(5.60); it does not map the arbitrary-input operator equality (5.59).
+It also does not yet package the canonical residual as satisfying the paper's
+`r(M') \searrow Hprev` relation or construct the complete
+`(f^A) \otimes E_Hprev` residual factor. The epsilon-positivity input is
+obtained from the genuine prescription context.
+
+Ignored C613 now proves the missing residual qualification as an exact
+source/residual representation theorem: raw root descent holds, physical
+labels are preserved, and the complete label-level qualification is
+equivalent to the paper's original source-label containment. Its SHA256 is
+`377e4c6561a882dcc76b18fa4a1207936bbd866dbc161fbaf80cc8ea7c3dc9cb`.
+Because C613 is not in the production DAG in this freeze, downstream paper
+maps must still cite it as a reviewed prototype rather than a production
+dependency.
+
+`Definition57OneLayerDisjointUnionRealization.lean` maps the one-layer
+disjoint-union carrier needed before the paper's decomposition step. The
+explicit line and configuration equivalences prevent an implementation
+coproduct from being identified with the paper carrier by definitional
+equality.
+
+The class-sum modules map as follows:
+
+- `Proposition516Equation565ClassOrbitFactorial.lean` is the exact physical
+  orbit-factor identity used separately in (5.65) and (5.66).
+- `Proposition516Equation567LabelAllocationCount.lean` and
+  `Proposition516Equation567ActualLabelAllocationCancellation.lean` give the
+  ordered disjoint/exhaustive allocation carrier, its cardinality and the
+  actual fixed-size cancellation in (5.67).
+- `Proposition516Equation567MultinomialCancellation.lean` isolates the exact
+  multinomial/factorial coefficient identity.
+- `Proposition516Equation568InfiniteSumReordering.lean` and
+  `Proposition516Equation568ActualInfiniteFactorization.lean` give the
+  total-size sigma-fiber reindexing and finite-component Fubini theorem under
+  explicit absolute-summability hypotheses. They are a conditional template,
+  not the paper's instantiated (5.68).
+- `Proposition516Equation569ClassSizeRecombination.lean` removes fixed
+  nonroot-size grading for the canonical single-root Definition-5.11 T carrier
+  and for a retained Definition-5.11 F carrier with an explicit eligibility
+  predicate.
+- `Proposition516Equations567To569ClassAverageFactorization.lean` assembles
+  those interfaces over the exact dependent residual/single class family and
+  exposes its `Option`-to-product equivalence.
+
+The missing source arrows are explicit. No theorem yet identifies an ambient
+Definition-5.7 molecule with a label allocation and component-class tuple;
+no theorem supplies the arbitrary-Q marked normalized orbit average required
+by Remark 5.13; no theorem derives the paper's class-series absolute
+summability; and no theorem constructs quotient-stable retained eligibility,
+arbitrary singleton-root normalization or fixed-size grading compatibility.
+Hence the current declarations must not be cited as completed equations
+(5.64)--(5.69), (5.61), Proposition 5.16 or Theorem 1.
+
+The exact production freeze is sixty modules, 12,467 lines, 627,061 bytes and
+343 registered public declarations. The sorted source-manifest SHA256 is
+`eeccb60b3863085ef724e641a2c4d2ca98f3d5791c2740b03a44cb08efd9dba1`.
+Strict build, umbrella, declaration and axiom checks pass. The final staged
+ten-gate run ended with `All local verification checks passed.` Its full-log
+SHA256 is
+`a8ac8e9839a02392cdadba66d80ec82880beab2d3658d22e3f6146e09c0ed6d4`.
+
 ## CYCLE 300: exact Definition 5.14 labeled-support factorization (2026-09-14)
 
 Base: verified and synchronized C299 at
