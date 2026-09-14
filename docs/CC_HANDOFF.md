@@ -14325,6 +14325,56 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 319: source-correct equation (7.8) and lockstep deletion handoff (2026-09-14)
+
+Start from verified C318 commit `e207513`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+For Definition 7.3, use `associatedInputQMLiteralEquation78` only for the
+literal printed-minus formula with pointwise `|f^A|`. Use
+`associatedInputQMLiteralMinusRaw` for the signed auxiliary. Their equality
+requires `Definition73ApproximateDensityNonnegative`. On product carriers use
+`definition73AllEdgeLiteralEquation78Input` or
+`definition73FullLiteralEquation78Input`; raw and proof-compatible-plus
+variants remain explicitly distinct. Never reintroduce the superseded claim
+that (7.8) prints raw `f^A`.
+
+For terminal disjoint-union deletion, use
+`AllODeletion.disjointUnionToCMoleculeLockstep`. Its returned bundle owns one
+exact dependent deletion result, one target isomorphism and all four
+left/right pointwise edge/line laws. The two
+`definition57DisjointUnionLockstepTargetCluster_*` theorems and the bundle's
+`.leftSourceDeletionCoherence` / `.rightSourceDeletionCoherence` methods
+specialize those universal laws without changing carriers.
+
+The method `.legacyTargetIso` is only an ambient terminal-molecule
+isomorphism. Do not use it as if it proved equality of deletion results,
+deletion sequences, map naturality, or either pre-existing legacy coherence
+structure. A future legacy migration must prove those commuting laws or
+rebase the old definitions onto the lockstep projections explicitly.
+
+The corrected Definition-7.3 sources have SHA256
+`363929a6b375e3443369d3a71672cbd47b4ed9e9df48e163bbfc575bdd0143fd`
+and `fad2a57133b2557e8dd52c41abab684a206cc62dce506d015bc1c19c10f49045`.
+The new lockstep source has SHA256
+`2155e78403d6327fa28e857940c32e159051cf0d50d41b72dd707cc022c2dc59`;
+its strict compile and exact 26-name audit pass using only `propext`,
+`Classical.choice` and `Quot.sound`, and independent semantic review passes.
+
+Final staged verification passes all ten gates: 10,163 build jobs, 1,508
+trust-scanned Lean files, 1,507 production modules with 3,111 internal edges,
+11,174 public axiom checks and 13,327 blueprint declarations. The 646-line,
+57,334-byte verification log has SHA256
+`143b487487d677ebc8a38cf7b9265df5e143b363fc3f3f78b7b6315a3ec08157`
+and ends with `All local verification checks passed.`
+
+Do not promote C640 as a paper time measure or slice. It is an externally
+fixed Dirac tuple, not Lebesgue `dt_M`, and its specialized totalized phase
+integrals omit `Delta_n`. C643 owns the faithful nonnegative-Lebesgue time
+carrier and strict-domain restriction continuation. No equation (5.14),
+`I_M`, Proposition 5.16, Proposition 7.5 or Theorem 1 is closed here. Preserve
+and exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
+
 ## CYCLE 318: constructed ambient-orbit endpoint handoff (2026-09-14)
 
 Start from verified C317 commit `e5a2d60`; locked-paper SHA256 remains
@@ -14364,16 +14414,18 @@ separate semantic obligation; do not infer it from this carrier result or
 from equality of orbit sums.
 
 For Definition 7.3 consume the four `definition73Full*Input` functions and
-their measurability theorems on the actual `E_* x AtomTimes` carrier. Raw and
-magnitude values and the two spatial signs remain distinct. The generic
+their measurability theorems on the actual `E_* x AtomTimes` carrier. The
+literal equation-(7.8) name is reserved for the printed-minus,
+absolute-density input; signed raw and proof-compatible-plus variants are
+explicitly named and remain distinct. The generic
 measure-level transport accepts the same explicit `[SFinite mu_t]` on both
 sides; it supplies no canonical `dt_M`. Do not call the totalized generic
 integral `I_M`: the product of associated distributions is not defined here.
 
-The production sources have hashes
+The allocation production source has hash
 `99eba2587368fbd8d89ce73c2e7d3a9fcfafaf27e4786f86fd394d94d53dccc8`
-and
-`09c8b1cc664c78cccd3ba3d88048f8ff65a4be32cf880df059fda1030d0c959b`;
+and the source-corrected input-measurability module now has hash
+`fad2a57133b2557e8dd52c41abab684a206cc62dce506d015bc1c19c10f49045`;
 their 27 public declarations pass strict compilation and an exact audit using
 only `propext`, `Classical.choice` and `Quot.sound`. All ten shared gates
 pass: 10,161 jobs, 1,506 trust files, 3,109 import edges, 11,142 axiom checks
@@ -14395,10 +14447,11 @@ Preserve and exclude `docs/PARALLEL_WORK_SPLIT.md`; do not push.
 Start from verified C315 commit `64c70d0`. Production adds
 `Boltzmann/Molecule/Definition73InputSignIsolation.lean`.
 
-Use this module for the exact bottom-end coordinate reindexing and for the four
-distinct pointwise readings of equation (7.8): raw literal minus, raw
-proof-compatible plus, and their separately named magnitude versions. Never
-rewrite the minus and plus functions unconditionally. The only raw bridge is
+Use this module for the exact bottom-end coordinate reindexing and for four
+distinct pointwise readings related to equation (7.8): the literal
+printed-minus/absolute-density input, a signed printed-minus auxiliary, and
+the raw/magnitude proof-compatible-plus inputs. Never rewrite the minus and
+plus functions unconditionally. The only raw bridge is
 guarded by `Definition73Equation78ShiftReflectionCompatible`; the magnitude
 bridge has a different absolute-value predicate. Raw-to-magnitude conversion
 requires `Definition73ApproximateDensityNonnegative`.
@@ -14409,16 +14462,11 @@ The absolute-input bridge also requires positive epsilon. Bottom ends are
 transported by the actual line equivalence and normalized labeling; do not
 replace either map with a cardinality equality.
 
-The source is 782 lines / 37,412 bytes / 43 registered declarations, SHA256
-`403e2ff93fa1673c4e8d029ec2fcca53272cd6af0ac1b68a15598e51fce48d7f`.
-Strict production compilation and exact public audit pass with trust zero,
-warnings as errors and autoImplicit false. The audit log has SHA256
-`4c2e556dd7ba4951fe6ff0d3979686b7cfb8db5bee0643a89a50588c5e755a5a`
-and exposes only `propext`, `Classical.choice` and `Quot.sound`. All ten
-shared gates pass: 10,159 jobs, 1,503 modules, 1,504 trust files, 3,107
-edges, 11,115 audited declarations and 13,268 blueprint declarations. Final
-verification log SHA256:
-`08a821de8bf5c85b606ea3c1e4fc1a8262a5c43b8ce9a72d3288f8fecb2351be`.
+The original C316 freeze is superseded by the C319 source correction. The
+current source is 830 lines / 39,715 bytes / 45 registered declarations,
+SHA256
+`363929a6b375e3443369d3a71672cbd47b4ed9e9df48e163bbfc575bdd0143fd`.
+Use the C319 trust and project-gate receipt for this corrected API.
 
 Next, bundle these functions on the genuine full associated-variable carrier
 and prove their measurable pullbacks. Do not invent a canonical measure on

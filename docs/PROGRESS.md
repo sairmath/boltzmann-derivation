@@ -37122,6 +37122,76 @@ assignment remain disjoint from this Section-5 work. No Claude/Fable file was
 modified. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
 preserved and unstaged. No push is authorized in this cycle.
 
+## CYCLE 319: equation-(7.8) source correction and terminal deletion lockstep (2026-09-14)
+
+Base: verified C318 at `e207513`. The locked v3 paper remains SHA256
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Printed pages 41 and 64--65 were reread in full, including Definition 5.7(2b),
+Definition 7.3, equations (7.5)--(7.10), Remark 7.4 and the opening of the
+Proposition 7.5 proof.
+
+The Definition-7.3 audit found and corrected a genuine source-mapping error:
+equation (7.8) prints pointwise `|f^A|`, and the proof identifies
+`Q_M = |Q| * 1_D`. The public name `associatedInputQMLiteralEquation78` now
+denotes exactly the printed-minus, absolute-density input. The former signed
+version is renamed `associatedInputQMLiteralMinusRaw`, and its equality with
+the literal input requires the existing pointwise nonnegativity certificate.
+The all-edge and actual-`E_*` wrappers are correspondingly renamed
+`definition73AllEdgeLiteralEquation78Input` and
+`definition73FullLiteralEquation78Input`. New in-domain and out-of-domain
+evaluation theorems expose the exact printed product. The proof-compatible
+plus raw/magnitude variants remain separate, and no sign equality is inferred
+from an aggregate identity.
+
+`Definition57TerminalSourceDeletionLockstepCoherence.lean` constructs a new
+combined all-O deletion, its canonical-terminal target isomorphism, and the
+left/right pointwise edge and line laws in one dependent
+`AllODeletion.DisjointUnionToCMoleculeLockstep` bundle. A private fixed-right
+recursion handles the exchanged right-deletion phase. Exact source-cluster
+image theorems follow from the pointwise edge laws, and the selected left and
+right source-cluster coherence packages retain the original edge and line
+subtypes and source well-formedness dependencies.
+
+This is intentionally a parallel lockstep representation. The explicit
+`legacyTargetIso` compares its terminal molecule with the pre-existing
+`disjointUnionToCMolecule` terminal molecule through their common canonical
+terminal union. It asserts no equality of the two dependent results or
+deletion sequences, no edge/line/cluster-map naturality across that bridge,
+and no inhabitant of the two legacy source-deletion coherence structures.
+Thus the representation bridge is explicit without disguising the remaining
+implementation-naturality obligation.
+
+The corrected Definition-7.3 sources have respectively 830 lines / 39,715
+bytes / SHA256
+`363929a6b375e3443369d3a71672cbd47b4ed9e9df48e163bbfc575bdd0143fd`
+and 616 lines / 29,686 bytes / SHA256
+`fad2a57133b2557e8dd52c41abab684a206cc62dce506d015bc1c19c10f49045`.
+The new lockstep source has 717 lines / 34,491 bytes / SHA256
+`2155e78403d6327fa28e857940c32e159051cf0d50d41b72dd707cc022c2dc59`.
+Its exact 26-name audit uses only `propext`, `Classical.choice` and
+`Quot.sound`; the independently reviewed source is a semantic PASS. All new
+and renamed public declarations are registered exactly once in both public
+registries.
+
+Final staged verification passes all ten gates: 10,163 build jobs, 1,508
+trust-scanned Lean files, 1,507 production modules with 3,111 internal edges,
+11,174 public axiom checks and 13,327 blueprint declarations. The 646-line,
+57,334-byte verification log has SHA256
+`143b487487d677ebc8a38cf7b9265df5e143b363fc3f3f78b7b6315a3ec08157`
+and ends with `All local verification checks passed.`
+
+The ignored C640 fixed-time Dirac prototype is not promoted: its pure Dirac
+measure identities are correct, but its measure is not the Lebesgue `dt_M`
+of (7.6), and its terminal totalized phase integrals omit `Delta_n` and do not
+establish integrability. C643 instead develops the faithful explicit
+nonnegative Lebesgue product and strict-domain restriction as the next
+independent Definition-7.3 frontier.
+
+This cycle closes neither cross-representation deletion-map naturality nor
+equation (5.14), `Delta_n`, `I_M`, (7.10), Proposition 5.16, Proposition 7.5
+or Theorem 1. The pre-existing edit to `docs/PARALLEL_WORK_SPLIT.md` remains
+preserved and unstaged. No push is authorized.
+
 ## CYCLE 318: constructed ambient-orbit endpoint (2026-09-14)
 
 Base: verified C317 at `e5a2d60`. The locked v3 paper remains SHA256
@@ -37173,20 +37243,21 @@ allocation and identity component permutations, and every selected block is
 proved equal to the block of the actual marked relabeling. No factorial or
 cardinality equality is converted into an equivalence.
 
-`Definition73InputMeasurability.lean` proves Borel measurability for all four
-separate Definition-7.3 input readings: printed-minus/proof-compatible-plus
-and raw/magnitude. For a full molecule it pulls these functions from the
+`Definition73InputMeasurability.lean` proves Borel measurability for four
+separate Definition-7.3-related input readings: the literal
+printed-minus/absolute-density equation-(7.8) input, its signed raw auxiliary,
+and the proof-compatible-plus raw/magnitude variants. For a full molecule it pulls these functions from the
 literal all-edge carrier back to the actual `E_*` carrier through the genuine
 measurable equivalence. Generic measure-preserving, integrability and integral
 transport use an explicit arbitrary measure `mu_t` on the exact atom-time
 carrier on both sides. No default volume on `Atom -> NNReal` is used, and
 `mu_t` is not identified with the paper's `dt_M`.
 
-The two production sources contain 2,060 lines and 99,223 bytes. Their SHA256
-values are respectively
-`99eba2587368fbd8d89ce73c2e7d3a9fcfafaf27e4786f86fd394d94d53dccc8`
-and
-`09c8b1cc664c78cccd3ba3d88048f8ff65a4be32cf880df059fda1030d0c959b`.
+The allocation source remains frozen at SHA256
+`99eba2587368fbd8d89ce73c2e7d3a9fcfafaf27e4786f86fd394d94d53dccc8`.
+The original 611-line input-measurability freeze is superseded by C319's
+source-accurate naming correction; its current 616-line SHA256 is
+`fad2a57133b2557e8dd52c41abab684a206cc62dce506d015bc1c19c10f49045`.
 Exactly 27 public declarations are registered once in both registries.
 Both production files pass strict trust-zero compilation with warnings as
 errors and autoImplicit false. The exact 27-declaration audit uses only
@@ -37226,14 +37297,15 @@ normalized line labeling. The start time is read from each bottom end's exact
 initial layer. The full-molecule hypothesis remains an explicit argument of
 all four paper-facing input functions.
 
-The raw literal function retains the minus sign printed in (7.8). A separately
-named raw proof-compatible function retains the plus sign used in (3.13),
-Remark 7.4 and the proof of Proposition 7.5. Two further, separately named
-magnitude functions use pointwise absolute values. No raw formula is silently
-identified with its magnitude formula. Pointwise nonnegativity is an explicit
-certificate for those equalities, and the two spatial signs are equated only
-under a pointwise shift/reflection compatibility predicate. Raw compatibility
-implies magnitude compatibility, never conversely.
+The literal equation-(7.8) function retains both the printed minus sign and
+the printed pointwise absolute values `|f^A|`. A separately named signed
+printed-minus auxiliary retains raw `f^A`, while raw and magnitude
+proof-compatible functions retain the plus sign used in (3.13), Remark 7.4
+and the proof of Proposition 7.5. No raw formula is silently identified with
+its magnitude formula. Pointwise nonnegativity is an explicit certificate for
+those equalities, and the two spatial signs are equated only under a pointwise
+shift/reflection compatibility predicate. Raw compatibility implies
+magnitude compatibility, never conversely.
 
 Under the explicit condition that the lowest physical layer is one, exact
 carrier reindexing identifies the raw plus bottom-end product with equation
@@ -37242,14 +37314,13 @@ then identifies the plus-magnitude product with `absoluteAssociatedInputQ` on
 the strict domain (7.5). These are pointwise identities, not consequences of
 aggregate integrals or finite cardinalities.
 
-The production source has 782 lines and 37,412 bytes, SHA256
-`403e2ff93fa1673c4e8d029ec2fcca53272cd6af0ac1b68a15598e51fce48d7f`.
-Exactly 43 public declarations, including both generated constructors and
-field projections, are registered once in each declaration registry.
-Production strict compilation passes with trust zero, warnings as errors and
-autoImplicit false. The exact 43-declaration audit uses only `propext`,
-`Classical.choice` and `Quot.sound`; its log has 117 lines and SHA256
-`4c2e556dd7ba4951fe6ff0d3979686b7cfb8db5bee0643a89a50588c5e755a5a`.
+The original C316 freeze used ambiguous raw/magnitude names and is superseded
+by the C319 source correction. The current production source has 830 lines,
+39,715 bytes and SHA256
+`363929a6b375e3443369d3a71672cbd47b4ed9e9df48e163bbfc575bdd0143fd`.
+It has 45 public declarations, including the new exact in-domain and
+out-of-domain evaluation theorems for the literal equation-(7.8) input. The
+C319 verification receipt is authoritative for this corrected source.
 
 All ten shared gates pass: 10,159 build jobs, 1,503 production modules,
 1,504 trust-scanned Lean files, 3,107 internal import edges, 11,115 public

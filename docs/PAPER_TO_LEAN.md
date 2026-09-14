@@ -19461,6 +19461,37 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 319: equation-(7.8) correction and terminal lockstep source map (2026-09-14)
+
+Locked source: Definition 5.7(2b), printed page 41; Definition 7.3,
+equations (7.5)--(7.10), Remark 7.4 and Proposition 7.5, printed pages 64--65.
+Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Literal (7.8) input | `associatedInputQMLiteralEquation78`, `associatedInputQMLiteralEquation78_of_mem`, `associatedInputQMLiteralEquation78_of_not_mem` | Keeps the printed minus sign, every pointwise `|f^A|`, `1_D`, `1_epsilon^L`, exact bottom ends and explicit fullness. |
+| Signed auxiliary | `associatedInputQMLiteralMinusRaw`, `associatedInputQMLiteralMinusRaw_eq_literalEquation78_of_nonnegative` | Raw signed density values are separately named and become the literal input only under pointwise nonnegativity. |
+| Exact product-carrier pullback | `definition73AllEdgeLiteralEquation78Input`, `definition73FullLiteralEquation78Input` and measurability theorems | Uses the genuine full `E_* ≃ E` measurable equivalence; it introduces no `dt_M` or `Delta_n`. |
+| Parallel terminal deletion | `AllODeletion.DisjointUnionToCMoleculeLockstep`, `AllODeletion.disjointUnionToCMoleculeLockstep` | Constructs one dependent combined deletion result, its canonical-terminal target isomorphism and all four left/right pointwise edge/line laws in lockstep. |
+| Exact source-cluster images | `definition57DisjointUnionLockstepTargetCluster_inl`, `definition57DisjointUnionLockstepTargetCluster_inr` | Derived from the pointwise edge laws for every actual deleted cluster, not from a component count. |
+| Selected source coherence | `Definition57LeftTerminalSummandSourceDeletionLockstepCoherence`, `Definition57RightTerminalSummandSourceDeletionLockstepCoherence` and the bundle methods | Specializes the same-result laws to the exact selected edge/line subtypes with source well-formedness retained. |
+| Explicit representation bridge | `AllODeletion.DisjointUnionToCMoleculeLockstep.legacyTargetIso` | Ambient terminal-molecule isomorphism through the common canonical union only; no result/deletion equality or deletion-map naturality is claimed. |
+
+The corrected Definition-7.3 sources have SHA256
+`363929a6b375e3443369d3a71672cbd47b4ed9e9df48e163bbfc575bdd0143fd`
+and `fad2a57133b2557e8dd52c41abab684a206cc62dce506d015bc1c19c10f49045`.
+The lockstep source has SHA256
+`2155e78403d6327fa28e857940c32e159051cf0d50d41b72dd707cc022c2dc59`.
+Final staged verification passes all ten gates: 10,163 build jobs, 1,508
+trust-scanned Lean files, 1,507 production modules with 3,111 internal edges,
+11,174 public axiom checks and 13,327 blueprint declarations. The 646-line,
+57,334-byte verification log has SHA256
+`143b487487d677ebc8a38cf7b9265df5e143b363fc3f3f78b7b6315a3ec08157`
+and ends with `All local verification checks passed.`
+No equation (5.14), `Delta_n`, Lebesgue `dt_M`, `I_M`, (7.10), Proposition
+5.16, Proposition 7.5 or Theorem 1 is mapped as complete.
+
 ## CYCLE 318: constructed ambient-orbit endpoint source map (2026-09-14)
 
 Locked source: equations (5.61)--(5.67), printed pages 49--53 of the v3 paper.
@@ -19492,15 +19523,16 @@ Proposition 7.5, printed pages 64--67. Locked v3 SHA256:
 | Ambient allocation carrier in (5.61) | `definition514Equation561ConstructedAmbientAllocatedPermutationEquiv` | Actual equivalence built from disjoint exhaustive label blocks, canonical increasing block charts and genuine realized-component line labels; no card-to-equivalence step. |
 | Identity and relabeled blocks | `definition514Equation561ConstructedAmbientAllocatedPermutationEquiv_one`, `definition514Equation561ConstructedAllocation_componentBlock_eq` | Recovers the stored allocation at identity and the literal component block after actual marked relabeling. |
 | C313 certificate | `definition514Equation561ConstructedAmbientAllocatedPermutationCertificate` | Discharges only the ambient carrier certificate; pointwise Penrose product compatibility remains open. |
-| Four equation-(7.8) readings on `E x AtomTimes` | `definition73AllEdgeLiteralMinusRawInput`, `definition73AllEdgeProofPlusRawInput`, `definition73AllEdgeLiteralMinusMagnitudeInput`, `definition73AllEdgeProofPlusMagnitudeInput` | Keeps both spatial signs and raw/magnitude values separate and proves Borel measurability on the strict time domain. |
+| Four equation-(7.8)-related readings on `E x AtomTimes` | `definition73AllEdgeLiteralEquation78Input`, `definition73AllEdgeLiteralMinusRawInput`, `definition73AllEdgeProofPlusRawInput`, `definition73AllEdgeProofPlusMagnitudeInput` | The first is the literal printed-minus/absolute-density input. The other three are explicitly named auxiliary readings. All retain the strict time-domain indicator and are Borel measurable. |
 | Full `E_*` carrier pullback | `definition73FullAssociatedVariablesAllEdgeMeasurableEquiv` and the four `definition73Full*Input` declarations | Uses literal fullness and a genuine measurable carrier equivalence; fixed ends are not silently erased. |
 | Measure transport | `measurePreserving_definition73FullAssociatedVariablesAllEdgeMeasurableEquiv`, `integrable_comp_definition73FullAssociatedVariablesAllEdgeMeasurableEquiv_iff`, `integral_comp_definition73FullAssociatedVariablesAllEdgeMeasurableEquiv`, `lintegral_comp_definition73FullAssociatedVariablesAllEdgeMeasurableEquiv` | Holds for the same explicitly supplied `[SFinite mu_t]`; it does not define or characterize paper `dt_M`. |
 
-The sources contain 2,060 lines, 99,223 bytes and 27 registered public
-declarations, with SHA256 values
-`99eba2587368fbd8d89ce73c2e7d3a9fcfafaf27e4786f86fd394d94d53dccc8`
-and
-`09c8b1cc664c78cccd3ba3d88048f8ff65a4be32cf880df059fda1030d0c959b`.
+The allocation source remains at SHA256
+`99eba2587368fbd8d89ce73c2e7d3a9fcfafaf27e4786f86fd394d94d53dccc8`.
+The input-measurability source is superseded by C319's naming correction and
+now has 616 lines, 29,686 bytes and SHA256
+`fad2a57133b2557e8dd52c41abab684a206cc62dce506d015bc1c19c10f49045`.
+The C317 public-declaration count remains unchanged.
 Strict compilation and the exact public audit pass. All ten shared gates pass
 with 10,161 jobs, 1,506 trust files, 11,142 public axiom checks and 13,295
 blueprint declarations; the first staged verification log has SHA256
@@ -19516,16 +19548,18 @@ and Proposition 7.5 equations (7.7)--(7.10).
 | Paper object | Lean declarations | Exact status |
 |---|---|---|
 | Bottom ends and normalized input coordinates | `definition73BottomEndToNormalizedConfigurationMeasurableEquiv`, `definition73NormalizedBottomEndConfiguration` | Uses the actual line/bottom-end bijection and normalized labeling; empty ends remain in the carrier. |
-| Printed (7.8) | `associatedInputQMLiteralEquation78`, `associatedInputQMLiteralEquation78Phase` | Retains raw `f^A`, the printed minus sign, exact initial layers, `1_D`, `1_epsilon^L`, and an explicit full-molecule proof. |
-| Proof-side reading | `associatedInputQMProofCompatiblePlus`, `associatedInputQMProofCompatiblePlusPhase` | Retains the plus free-flight convention in (3.13) and Remark 7.4 under an explicit `ellLo = 1` certificate. |
-| Absolute input | `associatedInputQMLiteralEquation78Magnitude`, `associatedInputQMProofCompatiblePlusMagnitude`, `Definition73ApproximateDensityNonnegative` | Magnitude functions are separately named; equality with raw values requires pointwise nonnegativity. |
+| Printed (7.8) | `associatedInputQMLiteralEquation78`, `associatedInputQMLiteralEquation78Phase` | Retains every printed pointwise absolute value `|f^A|`, the printed minus sign, exact initial layers, `1_D`, `1_epsilon^L`, and an explicit full-molecule proof. |
+| Signed printed-minus auxiliary | `associatedInputQMLiteralMinusRaw`, `associatedInputQMLiteralMinusRaw_eq_literalEquation78_of_nonnegative` | Replaces the printed `|f^A|` factors by raw signed values only as an explicitly named auxiliary; equality with (7.8) requires pointwise nonnegativity. |
+| Proof-side readings | `associatedInputQMProofCompatiblePlus`, `associatedInputQMProofCompatiblePlusMagnitude`, `associatedInputQMProofCompatiblePlusPhase` | Retain the plus free-flight convention in (3.13) and Remark 7.4; the raw and absolute-value readings remain distinct. |
 | Sign comparison | `Definition73Equation78ShiftReflectionCompatible`, `Definition73Equation78MagnitudeShiftReflectionCompatible` and their comparison theorems | Raw equality requires raw pointwise compatibility. Absolute-value equality is kept distinct and does not imply raw equality. |
 | Equation-(3.13) bridge | `associatedInputQMProofCompatiblePlus_eq_associatedInputQ`, `associatedInputQMProofCompatiblePlusMagnitude_eq_absoluteAssociatedInputQ` | Exact bottom-end-to-line product reindexing; the magnitude bridge retains positive epsilon. |
 
-The source conflict is substantive: (7.8) prints
+The source conflict is substantive: (7.8) prints pointwise `|f^A|` and
 `x_e - (ell_1[e]-1) tau v_e`, while (3.13), Remark 7.4 and the proof's
 identification use the plus transported-to-time-zero convention. The Lean
-mapping records both and supplies no unconditional equality. This slice does
+mapping now assigns the equation-(7.8) name only to the printed-minus,
+absolute-density formula, records every auxiliary reading separately, and
+supplies no unconditional sign equality. This slice does
 not map `Delta_n`, `I_M`, (7.7), (7.10)--(7.15), Proposition 7.5 or Theorem 1.
 
 ## CYCLE 315: terminal summand primitive structure source map (2026-09-14)
