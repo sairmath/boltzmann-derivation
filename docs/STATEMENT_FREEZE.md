@@ -23221,6 +23221,59 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 303: marked normalized-orbit statement freeze (2026-09-14)
+
+Base commit:
+`3f666c66959a22157171246b97a3acd4a12f2a55`. Locked paper SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Frozen sources:
+
+- `Definition514MarkedExactFRelabeling.lean`: 535 lines, 26,280 bytes,
+  SHA256 `d3f5dd6d11d72c776208720447f0a1df71717a2ea8563b9934df952877459c7e`;
+- `Definition514MarkedComponentDecoderNaturality.lean`: 280 lines, 13,136
+  bytes, SHA256
+  `ae2d6f732f51423dce0f085b583c1dbbb5170fb213d990680a0500ccfa5ec1b9`;
+- `Definition514MarkedPenroseSummandNaturality.lean`: 765 lines, 37,360
+  bytes, SHA256
+  `22bcf9176a9ffff8159dfab190b6811615e50989e06a53f8d2b64e8346dfe5ea`;
+- `Definition514MarkedNormalizedOrbitAverage.lean`: 954 lines, 47,800
+  bytes, SHA256
+  `20baf5a8f75096b4620a6aac32b43e7a1642cae620da048f02a9218183eac5fa`.
+
+The frozen marked quotient retains the literal `Hprev` subset and transports
+membership along the same line equivalence as the molecule. The raw marked
+weight is frozen only under the finer Definition-5.7(2c) order-preserving
+isomorphism and explicit equation-(5.15) plus integrability premises. There
+is no raw-weight lift through the coarser quotient.
+
+The quotient-level value is frozen as the normalized finite nonroot orbit
+average for arbitrary root set `Q`. Root labels are fixed, marked lines are
+transported, corresponding summands are related by explicit physical-label
+preserving isomorphisms, and the denominator is exactly
+`nonrootLineNumber! = (|M|_p - |Q|)!`. No cardinality-only surrogate replaces
+any label, line, component or configuration carrier.
+
+`Definition514RelabelingCoherentCumulant` is frozen as a stronger explicit
+sufficient input, not as a theorem obtained from Proposition 5.16's
+carrierwise symmetry. Its cross-carrier naturality corresponds to the
+depends-only-on-`|H|` discussion in Remark 5.17. It does not include the
+separate paper normalization `E_∅ = 1`.
+
+The exact ctor/projection-inclusive census is 31 declarations in C599, 11 in
+C603, 31 in C607 and 53 in C611, totaling 126 names registered once in each
+public registry. The production closure has no Scratch import. This freeze
+does not promote equation (5.61), Proposition 5.16, (5.65), (5.66), or
+Theorem 1 to proved status. The ambient-class decomposition, retained
+eligibility, class-series summability and complete residual cumulant factor
+remain explicit later obligations. The unrelated
+`docs/PARALLEL_WORK_SPLIT.md` edit is excluded.
+
+The staged ten-gate verification ends with
+`All local verification checks passed.` Its 645-line, 57,292-byte log has
+SHA256
+`2dd58bc4f0740d32e7a4dec8ed31d3246df092611c908390d9b6e475ad130180`.
+
 ## CYCLE 302: canonical residual qualification statement freeze (2026-09-14)
 
 Base commit:

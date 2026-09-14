@@ -5,7 +5,37 @@ the need to reconstruct the current state from the chronological appendices
 in `PROGRESS.md` and `FABLE5_HANDOFF.md`; those files remain the detailed
 audit trail.
 
-## Current operational frontier (2026-09-13)
+## Current operational frontier (2026-09-14)
+
+C303 is the current production candidate, based on verified C302 commit
+`3f666c66959a22157171246b97a3acd4a12f2a55`. It promotes the complete
+C599--C611 marked-normalized-orbit chain as four production modules. The
+literal `Hprev` marking now survives Definition-3.3 relabeling, the raw
+equation-(5.42) weight is covariant only under the correct finer
+Definition-5.7(2c) order-preserving isomorphism, and the normalized finite
+orbit average genuinely descends to the coarser marked quotient. The exact
+denominator is `(|M|_p - |Q|)!` for arbitrary `Q`.
+
+Do not report Proposition 5.16 or equation (5.61) as closed. The cumulant
+naturality interface is an explicit stronger sufficient premise combining
+carrierwise symmetry with the cross-carrier consistency described in Remark
+5.17; it is not derived from Proposition 5.16 alone and does not encode
+`E_∅ = 1`. The four-module ctor-inclusive API is 126 declarations
+(`31 + 11 + 31 + 53`), with no Scratch import in its production closure.
+
+Ignored C614 now supplies the genuine representative-level forward map to a
+retained marked class, discarded singleton-root Definition-5.11 T classes
+and the actual ordered nonroot-label allocation. It is under independent
+production review and is not a quotient-family equivalence: its inverse still
+needs exact-F disjoint-union reconstruction and arbitrary-root retained-class
+normalization. C616 independently owns retained eligibility and singleton-root
+qualification. C612 continues the disjoint-union ODeletion transport needed
+by the separate exact reconstruction route. Preserve the
+external `docs/PARALLEL_WORK_SPLIT.md` edit and the owner-controlled
+`Boltzmann/Molecule/Cutting/SegmentCount.lean`; do not push without explicit
+authorization.
+
+## Historical operational frontier (2026-09-13)
 Current integration is C299. Its production code and semantic-calibration
 checkpoint is `b893ff528e3af0c51f8d080b8e5a53fe697fa020`, following verified C298 at
 `2991cabc5b47d9772e2ffdc7686fb3ba9eff8d14`; the current ledger commit changes
@@ -14288,6 +14318,50 @@ Full verification log SHA256:
 Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
+
+## CYCLE 303: marked normalized-orbit quotient handoff (2026-09-14)
+
+Start from verified C302 commit
+`3f666c66959a22157171246b97a3acd4a12f2a55`; locked-paper SHA256 is
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+Production adds four modules in the exact order
+`Definition514MarkedExactFRelabeling`,
+`Definition514MarkedComponentDecoderNaturality`,
+`Definition514MarkedPenroseSummandNaturality`, and
+`Definition514MarkedNormalizedOrbitAverage`.
+
+Use the class-level normalized orbit average, not a raw marked weight. C599's
+marked setoid is deliberately the coarse Definition-3.3 relation; C607's
+raw covariance requires the finer within-component order law from Definition
+5.7(2c). C611 first chooses an arbitrary-`Q` normalized representative, then
+reindexes every root-fixing nonroot permutation term by an explicit
+physical-label-preserving isomorphism, and only then performs the quotient
+lift. The marked `Hprev` carrier is transported through intrinsic lines
+throughout.
+
+The cumulant coherence is a stronger explicit sufficient input. It includes
+cross-carrier consistency from Remark 5.17 in addition to carrierwise
+symmetry; do not say Proposition 5.16 alone supplies it, and do not infer
+`E_∅ = 1`. The exact denominator theorems give both orbit cardinality and
+`(|M|_p - |Q|)!`.
+
+The production set has 2,534 lines, 124,576 bytes and 126 registered public
+declarations. Independent paper/API review passes after the documentation
+attribution correction. Fresh build and trust/declaration/axiom prechecks
+pass with 1,478 imports, 12,042 blueprint declarations and 9,889 audited
+declarations using only `propext`, `Classical.choice` and `Quot.sound`.
+
+Next: review and promote C614's representative-level component package,
+consume C616's retained and singleton-root qualification, then prove the
+actual class-series
+summability and instantiate the conditional (5.65)--(5.69) algebra. The
+complete residual `(f^A) \otimes E_Hprev` and arbitrary-input equations
+(5.59)--(5.60) remain separate analytic obligations. Preserve and exclude
+`docs/PARALLEL_WORK_SPLIT.md`. Do not push.
+
+The staged ten-gate verification ends with
+`All local verification checks passed.` Full-log SHA256:
+`2dd58bc4f0740d32e7a4dec8ed31d3246df092611c908390d9b6e475ad130180`.
 
 ## CYCLE 302: canonical residual root-descent handoff (2026-09-14)
 
