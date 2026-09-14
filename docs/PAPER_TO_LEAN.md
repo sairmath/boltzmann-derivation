@@ -19461,6 +19461,33 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 340: Definition-7.3 fixed-state mutation source map (2026-09-14)
+
+Locked source: Definition 7.3, Remark 7.4 and Proposition 7.5 proof part 3,
+printed pages 64--67. Locked v3 SHA256:
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+| Paper-facing role | Lean declarations | Exact scope |
+| --- | --- | --- |
+| Compatible insertion source | `compatibleOutgoingStarSourceOfFixedPhaseTimeState` and its three readback/measurability laws | Couples the local phase pair to the current state's literal restricted star phase; the subtype proof supplies fixed-end compatibility. |
+| Fixed phase/time mutation | `definition73UpdateFixedPhaseTimeState` and its five preservation/readback/measurability laws | Inserts both outgoing phases and overwrites exactly the actual atom time; all other atom times are unchanged. |
+| Representation bridge | `insertCompatibleOutgoingIntoFixedFiber_val_eq_updateOutgoingAllEdgePhase`, the phase noninterference law and `definition73ForgetFixedPhaseTimeState_update_commuting_square` | Proves exact equality with the existing raw all-edge update after forgetting the fixed-fiber witness. |
+| State-dependent compatible kernels | the two `definition73CompatibleAtomStateUpdate*Kernel` definitions and their six fiber/integral/s-finite laws | Specializes C338's joint and state-only recursion to the exact fixed mutation. It preserves possible mass loss and asserts no support or Markov normalization. |
+
+The production source has 470 lines / 22,540 bytes / 21 registered public
+declarations, SHA256
+`fa1a8eb5174a85a2bac9752107177740a1bde2d5b502633ed47ca2dd02cca5a0`.
+Root strict compilation and named build pass; independent semantic review is
+CLOSED PASS. The exact public audit passes and exposes only `propext`,
+`Classical.choice` and `Quot.sound`. Final staged ten-gate verification passes
+with 10,184 build jobs, 1,529 trust-scanned files, 1,528 production modules,
+3,138 import edges, 11,767 public axiom checks and 13,920 blueprint
+declarations. The 646-line, 57,333-byte log has SHA256
+`8cdec6bfd85cac72a79e08f3035284e817dd77dbb1ce0b0ee0f17525189acc2b`
+and ends with `All local verification checks passed.` This map supplies no
+scheduled full fold, compatibility support, Markov claim, complete `Delta_n`,
+equation (7.15), Proposition 7.5 or Theorem 1.
+
 ## CYCLE 339: Proposition-7.5 all-schedule partition source map (2026-09-14)
 
 Locked source: Proposition 7.5 proof part 2, equations (7.10)--(7.13), and the

@@ -14325,6 +14325,39 @@ Independent staged-14-blob preflight passed. Only these four Verification
 suffixes are updated after gates; final saved-blob QA is required before
 the local checkpoint. The production freeze remains unchanged. No push.
 
+## CYCLE 340: fixed-state mutation handoff (2026-09-14)
+
+Start from verified C339 commit `a22cb05`; locked-paper SHA256 remains
+`61cc39d44eabf2f119880a9f1bd0cbb9409382ac3f67beff4c952f69290a30ed`.
+
+Use `definition73UpdateFixedPhaseTimeState` for one compatible atom update in
+the literal fixed phase fiber. Its output writes the supplied phase pair and
+actual atom time only. The authoritative representation bridge is
+`definition73ForgetFixedPhaseTimeState_update_commuting_square`: forgetting
+the fiber witness commutes exactly with the raw all-edge update.
+
+Use `definition73CompatibleAtomStateUpdateJointKernel` when the local output
+must be retained and `definition73CompatibleAtomStateUpdateKernel` when only
+the next state is required. Their exact fiber and `lintegral` laws are ready
+for a descendant-first schedule fold. These kernels inherit the compatibility
+restriction and can lose mass. Do not call them Markov or replace them by raw
+kernels until a separate support theorem proves the restriction has full
+fiber mass.
+
+The frozen source has 470 lines / 22,540 bytes / 21 registered declarations,
+SHA256
+`fa1a8eb5174a85a2bac9752107177740a1bde2d5b502633ed47ca2dd02cca5a0`.
+Root strict compilation, named build and independent review pass. Exact audit
+passes with only the three allowed axioms. Final staged verification passes
+all ten gates: 10,184 build jobs, 1,529 trust files, 1,528 production modules,
+3,138 import edges, 11,767 public axiom checks and 13,920 blueprint
+declarations. The 646-line, 57,333-byte log has SHA256
+`8cdec6bfd85cac72a79e08f3035284e817dd77dbb1ce0b0ee0f17525189acc2b`
+and ends with `All local verification checks passed.` The immediate safe
+frontier is the schedule-indexed prefix/full kernel construction, with
+shared-bond persistence proved at each successor. Preserve and exclude the
+unrelated `docs/PARALLEL_WORK_SPLIT.md` edit; do not push.
+
 ## CYCLE 339: all-schedule time-partition handoff (2026-09-14)
 
 Start from verified C338 commit `0cc6f51`; locked-paper SHA256 remains
